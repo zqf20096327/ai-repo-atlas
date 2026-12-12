@@ -1,6 +1,6 @@
 # spdlearn/spd_learn
 
-⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/spdlearn/spd_learn) · [官网](https://spdlearn.org) · 组织维护
+⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/spdlearn/spd_learn) · [官网](https://spdlearn.org) · 组织维护
 
 **面向神经解码的 SPD 矩阵几何深度学习 PyTorch 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spdlearn/spd_learn 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-12 42 → 2026-12-11 43（+1）
+2026-11-13 42 → 2026-12-12 43（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Return7-T/yt-decision-scout
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Return7-T/yt-decision-scout) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Return7-T/yt-decision-scout) · 个人维护 · 中文 README
 
 **给 YouTube 封面叠加 Gemini AI 评分的 Chrome 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Return7-T/yt-decision-scout 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
 ```
 
-2026-12-10 12 → 2026-12-11 12（+0）
+2026-12-10 12 → 2026-12-12 14（+2）
 
 
 ---

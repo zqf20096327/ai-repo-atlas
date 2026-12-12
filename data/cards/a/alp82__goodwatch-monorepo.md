@@ -1,6 +1,6 @@
 # alp82/goodwatch-monorepo
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alp82/goodwatch-monorepo) · [官网](https://goodwatch.app/) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/alp82/goodwatch-monorepo) · [官网](https://goodwatch.app/) · 个人维护
 
 **面向影迷的影视发现与流媒体查找站，含 AI 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alp82/goodwatch-monorepo 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-29", "2026-12-12"]
     y-axis "stars" 48 --> 52
     line [49, 50, 51, 51]
 ```
 
-2026-11-12 49 → 2026-12-11 51（+2）
+2026-11-13 49 → 2026-12-12 51（+2）
 
 
 ---

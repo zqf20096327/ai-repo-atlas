@@ -1,6 +1,6 @@
 # KraXen72/genanki-web
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/KraXen72/genanki-web) · [官网](https://kraxen72.github.io/genanki-web/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内验证 LLM 生成的 TOML 并构建 Anki 卡组的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # GeoloeG-IsT/agents-reverse-engineer
 
-⭐ 24 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/GeoloeG-IsT/agents-reverse-engineer) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/GeoloeG-IsT/agents-reverse-engineer) · 个人维护
 
 **为 AI 编码助手生成代码库文档的工具（AGENTS.md/.sum）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeoloeG-IsT/agents-reverse-engineer 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-12 22 → 2026-12-11 24（+2）
+2026-11-13 22 → 2026-12-12 25（+3）
 
 
 ---

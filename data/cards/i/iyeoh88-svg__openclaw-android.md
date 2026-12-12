@@ -1,6 +1,6 @@
 # iyeoh88-svg/openclaw-android
 
-⭐ 128 · Shell · MIT · 推送 2026-04-02 · [GitHub](https://github.com/iyeoh88-svg/openclaw-android) · 个人维护
+⭐ 129 · Shell · MIT · 推送 2026-04-02 · [GitHub](https://github.com/iyeoh88-svg/openclaw-android) · 个人维护
 
 **在 Android Termux 上自动安装 OpenClaw AI agent 系统的脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iyeoh88-svg/openclaw-android 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 125 --> 129
-    line [126, 127, 128, 128]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 125 --> 130
+    line [126, 127, 128, 129]
 ```
 
-2026-11-12 126 → 2026-12-11 128（+2）
+2026-11-13 126 → 2026-12-12 129（+3）
 
 
 ---

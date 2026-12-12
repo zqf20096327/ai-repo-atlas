@@ -1,6 +1,6 @@
 # clarkhjc/qllama
 
-⭐ 12 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clarkhjc/qllama) · 个人维护 · 中文 README
+⭐ 13 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clarkhjc/qllama) · 个人维护 · 中文 README
 
 **macOS 本地 LLM 聊天客户端，离线对话与模型下载**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "clarkhjc/qllama 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 13
-    line [6, 7, 8, 10, 12, 12]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 14
+    line [6, 7, 8, 10, 12, 13]
 ```
 
-2026-12-05 6 → 2026-12-11 12（+6）
+2026-12-05 6 → 2026-12-12 13（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Event-AHU/HARDVS
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/Event-AHU/HARDVS) · 组织维护 · 中文 README
+⭐ 61 · Python · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/Event-AHU/HARDVS) · 组织维护 · 中文 README
 
 **事件相机人体活动识别的大规模数据集与基准（300 类、100K+ 序列）**
 
@@ -45,12 +45,12 @@ AAAI-2024 论文配套仓库，提供 HARDVS 大规模事件流人体活动识�
 ```mermaid
 xychart-beta
     title "Event-AHU/HARDVS 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 57 --> 62
+    line [58, 59, 60, 61]
 ```
 
-2026-11-12 58 → 2026-12-11 60（+2）
+2026-11-13 58 → 2026-12-12 61（+3）
 
 
 ---

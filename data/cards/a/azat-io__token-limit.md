@@ -1,6 +1,6 @@
 # azat-io/token-limit
 
-⭐ 65 · TypeScript · MIT · 推送 2026-04-26 · [GitHub](https://github.com/azat-io/token-limit) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-04-26 · [GitHub](https://github.com/azat-io/token-limit) · 个人维护
 
 **监控代码与配置文件 token 消耗并设置预算告警的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "azat-io/token-limit 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 63 --> 66
+    line [65, 64]
 ```
 
-2026-11-12 65 → 2026-12-11 65（+0）
+2026-11-13 65 → 2026-12-12 64（-1）
 
 
 ---

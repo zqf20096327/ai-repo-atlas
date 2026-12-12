@@ -1,6 +1,6 @@
 # NJUIS-Students/NJUIS-Students.github.io
 
-⭐ 160 · 推送 2026-10-29 · [GitHub](https://github.com/NJUIS-Students/NJUIS-Students.github.io) · [官网](https://njuis-students.github.io/) · 组织维护 · 中文 README
+⭐ 162 · 推送 2026-10-29 · [GitHub](https://github.com/NJUIS-Students/NJUIS-Students.github.io) · [官网](https://njuis-students.github.io/) · 组织维护 · 中文 README
 
 **南大智能学院学生的课程资料与经验民间 Wiki 站点**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NJUIS-Students/NJUIS-Students.github.io 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 157 --> 161
-    line [158, 159, 160, 160]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 157 --> 163
+    line [158, 159, 160, 162]
 ```
 
-2026-11-12 158 → 2026-12-11 160（+2）
+2026-11-13 158 → 2026-12-12 162（+4）
 
 
 ---

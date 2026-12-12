@@ -1,6 +1,6 @@
 # chemmhi/FishAgent
 
-⭐ 492 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/chemmhi/FishAgent) · [官网](https://xy.chemhi.top/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **闲鱼卖家自托管 AI 运营平台：客服回复、发布与自动发货**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

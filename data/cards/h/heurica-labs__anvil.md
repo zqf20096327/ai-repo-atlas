@@ -1,6 +1,6 @@
 # heurica-labs/anvil
 
-⭐ 57 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
+⭐ 57 · Swift · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
 
 **给 macOS 开发者的本地编码 Agent：探索仓库、改码、跑测试直至完成**
 
@@ -47,12 +47,12 @@ Anvil 是用 SwiftUI 构建的原生 macOS 编码 Agent 应用，另附跨平台
 ```mermaid
 xychart-beta
     title "heurica-labs/anvil 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 48 --> 58
     line [49, 50, 51, 53, 55, 56, 57, 57]
 ```
 
-2026-11-28 49 → 2026-12-11 57（+8）
+2026-11-28 49 → 2026-12-12 57（+8）
 
 
 ---

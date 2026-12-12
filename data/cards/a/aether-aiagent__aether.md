@@ -1,6 +1,6 @@
 # aether-aiagent/aether
 
-⭐ 51 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aether-aiagent/aether) · [官网](https://aether-aiagent.github.io/aether/) · 组织维护
+⭐ 53 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aether-aiagent/aether) · [官网](https://aether-aiagent.github.io/aether/) · 组织维护
 
 **在 Android 手机上运行的 AI 编程代理与聊天助手**
 
@@ -46,12 +46,12 @@ Kotlin + Jetpack Compose 编写的原生 Android 应用，分 Code（编程代�
 ```mermaid
 xychart-beta
     title "aether-aiagent/aether 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 37 --> 52
-    line [38, 41, 40, 41, 42, 43, 45, 46, 48, 51, 51]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 37 --> 54
+    line [38, 41, 40, 41, 42, 43, 45, 46, 48, 51, 53]
 ```
 
-2026-11-21 38 → 2026-12-11 51（+13）
+2026-11-21 38 → 2026-12-12 53（+15）
 
 
 ---

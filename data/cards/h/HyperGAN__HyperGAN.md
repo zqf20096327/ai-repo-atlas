@@ -1,6 +1,6 @@
 # HyperGAN/HyperGAN
 
-⭐ 1,182 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
+⭐ 1,182 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
 
 **面向开发者的 GAN 训练框架：TOML 配方训练并导出生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HyperGAN/HyperGAN 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-09", "2026-12-12"]
     y-axis "stars" 1180 --> 1184
     line [1183, 1181, 1182, 1182]
 ```
 
-2026-11-12 1,183 → 2026-12-11 1,182（-1）
+2026-11-13 1,183 → 2026-12-12 1,182（-1）
 
 
 ---

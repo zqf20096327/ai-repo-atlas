@@ -1,6 +1,6 @@
 # QuanBlue/k9w
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/QuanBlue/k9w) · [官网](https://k9w.dev/) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/QuanBlue/k9w) · [官网](https://k9w.dev/) · 个人维护
 
 **面向运维的浏览器版 k9s 风格 Kubernetes Web UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QuanBlue/k9w 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-11 4（+0）
+2026-12-09 4 → 2026-12-12 4（+0）
 
 
 ---

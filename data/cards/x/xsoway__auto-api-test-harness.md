@@ -1,6 +1,6 @@
 # xsoway/auto-api-test-harness
 
-⭐ 8 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xsoway/auto-api-test-harness) · [官网](https://xsoway.github.io/auto-api-test-harness/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xsoway/auto-api-test-harness) · [官网](https://xsoway.github.io/auto-api-test-harness/) · 个人维护 · 中文 README
 
 **面向 Agent 的 API 测试与用例演化框架：契约转用例、失败转演化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xsoway/auto-api-test-harness 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 7, 8, 8]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 7, 8, 10]
 ```
 
-2026-11-22 3 → 2026-12-11 8（+5）
+2026-11-22 3 → 2026-12-12 10（+7）
 
 
 ---

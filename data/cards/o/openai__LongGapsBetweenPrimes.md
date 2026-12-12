@@ -1,6 +1,6 @@
 # openai/LongGapsBetweenPrimes
 
-⭐ 49 · Lean · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/openai/LongGapsBetweenPrimes) · 组织维护
+⭐ 50 · Lean · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/openai/LongGapsBetweenPrimes) · 组织维护
 
 **素数长间隙定理的 Lean 4 形式化证明（OpenAI 论文）**
 
@@ -44,12 +44,12 @@ OpenAI 论文《Improved Long Gaps Between Primes》结果的 Lean 4 形式化�
 ```mermaid
 xychart-beta
     title "openai/LongGapsBetweenPrimes 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 45 --> 50
-    line [46, 47, 48, 49, 49]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 45 --> 51
+    line [46, 47, 48, 49, 50]
 ```
 
-2026-11-12 46 → 2026-12-11 49（+3）
+2026-11-13 46 → 2026-12-12 50（+4）
 
 
 ---

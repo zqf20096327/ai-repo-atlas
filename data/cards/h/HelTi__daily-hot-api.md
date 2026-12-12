@@ -1,6 +1,6 @@
 # HelTi/daily-hot-api
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HelTi/daily-hot-api) · [官网](https://helti.github.io/daily-hot-api/) · 个人维护 · 中文 README
+⭐ 131 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HelTi/daily-hot-api) · [官网](https://helti.github.io/daily-hot-api/) · 个人维护 · 中文 README
 
 **给开发者与站长：聚合 60+ 平台热榜并生成 AI 每日简报的自托管 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HelTi/daily-hot-api 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 121 --> 131
-    line [122, 129, 130, 130]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 121 --> 132
+    line [122, 129, 130, 131]
 ```
 
-2026-12-07 122 → 2026-12-11 130（+8）
+2026-12-07 122 → 2026-12-12 131（+9）
 
 
 ---

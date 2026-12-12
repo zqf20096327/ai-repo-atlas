@@ -1,6 +1,6 @@
 # M-kadi/AgnosticRag-Q
 
-⭐ 35 · 推送 2026-11-18 · [GitHub](https://github.com/M-kadi/AgnosticRag-Q) · 个人维护
+⭐ 35 · 推送 2026-12-10 · [GitHub](https://github.com/M-kadi/AgnosticRag-Q) · 个人维护
 
 **面向企业的可配置多模态 RAG 与 Agentic 工作流平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "M-kadi/AgnosticRag-Q 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-12 35 → 2026-12-11 35（+0）
+2026-11-13 35 → 2026-12-12 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # answerLoops/answerLoops
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
 **把社区知识库变成 AI 自动回答的支持系统**
 
@@ -47,12 +47,12 @@ answerLoops 是面向社区与客服场景的开源问答系统：接入 Discord
 ```mermaid
 xychart-beta
     title "answerLoops/answerLoops 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-12"]
     y-axis "stars" 27 --> 32
     line [28, 29, 28, 29, 30, 31, 31]
 ```
 
-2026-11-12 28 → 2026-12-11 31（+3）
+2026-11-13 28 → 2026-12-12 31（+3）
 
 
 ---

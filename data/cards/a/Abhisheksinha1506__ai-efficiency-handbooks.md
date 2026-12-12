@@ -1,6 +1,6 @@
 # Abhisheksinha1506/ai-efficiency-handbooks
 
-⭐ 202 · 推送 2026-01-17 · [GitHub](https://github.com/Abhisheksinha1506/ai-efficiency-handbooks) · 个人维护
+⭐ 203 · 推送 2026-01-17 · [GitHub](https://github.com/Abhisheksinha1506/ai-efficiency-handbooks) · 个人维护
 
 **面向 AI 辅助开发者的 7 册高性能 AI 开发手册合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abhisheksinha1506/ai-efficiency-handbooks 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 201 --> 203
-    line [202, 202]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 201 --> 204
+    line [202, 203]
 ```
 
-2026-12-09 202 → 2026-12-11 202（+0）
+2026-12-09 202 → 2026-12-12 203（+1）
 
 
 ---

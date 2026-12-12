@@ -1,6 +1,6 @@
 # joshrotenberg/tower-mcp
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/joshrotenberg/tower-mcp) · [官网](https://docs.rs/tower-mcp) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/joshrotenberg/tower-mcp) · [官网](https://docs.rs/tower-mcp) · 个人维护
 
 **基于 Tower 的 Rust MCP 协议实现库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joshrotenberg/tower-mcp 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-12-12"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nishant9083/shell-ai
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nishant9083/shell-ai) · [官网](https://www.npmjs.com/package/@shell-ai/cli) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nishant9083/shell-ai) · [官网](https://www.npmjs.com/package/@shell-ai/cli) · 个人维护
 
 **终端里的本地模型编码助手：读改代码、执行命令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nishant9083/shell-ai 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-07 15 → 2026-12-11 15（+0）
+2026-12-07 15 → 2026-12-12 15（+0）
 
 
 ---

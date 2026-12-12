@@ -1,6 +1,6 @@
 # FaceOnLive/Face-Liveness-Detection-SDK-Android
 
-⭐ 221 · Kotlin · 推送 2026-12-09 · [GitHub](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Android) · [官网](https://solutions.faceonlive.si) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Android 端离线人脸识别与活体检测 SDK（AAR）**
 

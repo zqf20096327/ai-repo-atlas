@@ -1,6 +1,6 @@
 # MinusZoneAI/ComfyUI-Kolors-MZ
 
-⭐ 575 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/MinusZoneAI/ComfyUI-Kolors-MZ) · 个人维护 · 中文 README
+⭐ 574 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/MinusZoneAI/ComfyUI-Kolors-MZ) · 个人维护 · 中文 README
 
 **ComfyUI 的 Kolors 文生图原生采样器节点集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MinusZoneAI/ComfyUI-Kolors-MZ 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-11"]
-    y-axis "stars" 574 --> 576
-    line [575, 575]
+    x-axis ["2026-11-28", "2026-12-12"]
+    y-axis "stars" 573 --> 576
+    line [575, 574]
 ```
 
-2026-11-28 575 → 2026-12-11 575（+0）
+2026-11-28 575 → 2026-12-12 574（-1）
 
 
 ---

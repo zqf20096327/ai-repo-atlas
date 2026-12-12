@@ -1,6 +1,6 @@
 # Xuepoo/carryctx
 
-⭐ 28 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Xuepoo/carryctx) · [官网](https://carryctx.xuepoo.xyz) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xuepoo/carryctx) · [官网](https://carryctx.xuepoo.xyz) · 个人维护 · 中文 README
 
 **本地优先的编码代理项目状态持久化与管理 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Xuepoo/carryctx 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-12 28 → 2026-12-11 28（+0）
+2026-11-13 28 → 2026-12-12 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # UnimeType/unimetype
 
-⭐ 13 · Shell · 推送 2026-11-27 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护
+⭐ 14 · Shell · 推送 2026-11-27 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护
 
 **双语者输入法：ASCII 打字后一键转写为母语文字**
 
@@ -46,12 +46,12 @@ UnimeType 是覆盖 macOS/Windows/Linux/iOS/Android/ChromeOS 的输入法客户�
 ```mermaid
 xychart-beta
     title "UnimeType/unimetype 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 14
-    line [3, 5, 7, 9, 11, 13, 13]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 15
+    line [3, 5, 7, 9, 11, 13, 14]
 ```
 
-2026-11-25 3 → 2026-12-11 13（+10）
+2026-11-25 3 → 2026-12-12 14（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/Inside-the-Game
 
-⭐ 4 · Python · 推送 2026-10-26 · [GitHub](https://github.com/mirzayasirabdullahbaig07/Inside-the-Game) · [官网](https://inside-the-game.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多 Agent 足球比赛解说与复盘生成应用，基于合成赛事数据**
 

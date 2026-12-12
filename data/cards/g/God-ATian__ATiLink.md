@@ -1,6 +1,6 @@
 # God-ATian/ATiLink
 
-⭐ 4 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/God-ATian/ATiLink) · [官网](https://1816549061.share.123pan.cn/123pan/Fg36Vv-D7ldh) · 个人维护 · 中文 README
+⭐ 5 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/God-ATian/ATiLink) · [官网](https://gitee.com/ata-is-not-serious/atilink-update) · 个人维护 · 中文 README
 
 **Windows 本地 AI 聊天客户端，内置记忆星图与 SnowLuma**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "God-ATian/ATiLink 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-04 3 → 2026-12-11 4（+1）
+2026-12-04 3 → 2026-12-12 5（+2）
 
 
 ---

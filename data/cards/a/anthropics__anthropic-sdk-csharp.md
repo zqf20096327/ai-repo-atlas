@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-csharp
 
-⭐ 352 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
+⭐ 352 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
 
 **供 C# 开发者接入 Claude API 的官方 SDK**
 
@@ -44,12 +44,12 @@ Anthropic 官方维护的 C# SDK，使 .NET 应用可调用 Claude API；通过 
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-csharp 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12"]
     y-axis "stars" 345 --> 353
     line [346, 347, 348, 347, 348, 349, 351, 352, 352]
 ```
 
-2026-11-12 346 → 2026-12-11 352（+6）
+2026-11-13 346 → 2026-12-12 352（+6）
 
 
 ---

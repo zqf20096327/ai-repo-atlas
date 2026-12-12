@@ -41,12 +41,12 @@ LlamaPReview 的官方网站仓库，该项目为 AI 驱动的 GitHub PR 代码�
 ```mermaid
 xychart-beta
     title "JetXu-LLM/LlamaPReview-site 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

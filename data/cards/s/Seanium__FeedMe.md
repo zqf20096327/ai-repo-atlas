@@ -1,6 +1,6 @@
 # Seanium/FeedMe
 
-⭐ 751 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Seanium/FeedMe) · [官网](http://seanium.github.io/FeedMe/) · 个人维护 · 中文 README
+⭐ 751 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Seanium/FeedMe) · [官网](http://seanium.github.io/FeedMe/) · 个人维护 · 中文 README
 
 **AI 自动摘要的轻量自托管 RSS 阅读器，静态页面多平台部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Seanium/FeedMe 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 745 --> 752
     line [748, 749, 746, 747, 746, 748, 750, 751, 751]
 ```
 
-2026-11-12 748 → 2026-12-11 751（+3）
+2026-11-13 748 → 2026-12-12 751（+3）
 
 
 ---

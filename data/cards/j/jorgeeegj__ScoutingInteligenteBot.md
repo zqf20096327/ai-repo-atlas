@@ -1,6 +1,6 @@
 # jorgeeegj/ScoutingInteligenteBot
 
-⭐ 10 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/jorgeeegj/ScoutingInteligenteBot) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/jorgeeegj/ScoutingInteligenteBot) · 个人维护
 
 **足球球探的多智能体 RAG 球员检索与解读 Telegram 机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jorgeeegj/ScoutingInteligenteBot 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

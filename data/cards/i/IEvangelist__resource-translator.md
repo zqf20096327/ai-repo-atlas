@@ -1,6 +1,6 @@
 # IEvangelist/resource-translator
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/IEvangelist/resource-translator) · [官网](https://ievangelist.github.io/resource-translator/) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/IEvangelist/resource-translator) · [官网](https://ievangelist.github.io/resource-translator/) · 个人维护
 
 **GitHub Action：为资源文件自动生成机器翻译的 PR**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IEvangelist/resource-translator 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-12 70 → 2026-12-11 70（+0）
+2026-11-13 70 → 2026-12-12 71（+1）
 
 
 ---

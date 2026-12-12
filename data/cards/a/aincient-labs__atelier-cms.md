@@ -1,6 +1,6 @@
 # aincient-labs/atelier-cms
 
-⭐ 26 · PHP · GPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/aincient-labs/atelier-cms) · [官网](https://aincient-labs.com) · 组织维护
+⭐ 26 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/aincient-labs/atelier-cms) · [官网](https://aincient-labs.com) · 组织维护
 
 **自托管 AI 原生 CMS：通过对话管理 Drupal 站点并导出静态站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aincient-labs/atelier-cms 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-12 26 → 2026-12-11 26（+0）
+2026-11-13 26 → 2026-12-12 26（+0）
 
 
 ---

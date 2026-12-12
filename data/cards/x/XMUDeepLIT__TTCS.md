@@ -1,6 +1,6 @@
 # XMUDeepLIT/TTCS
 
-⭐ 56 · Python · 推送 2026-10-23 · [GitHub](https://github.com/XMUDeepLIT/TTCS) · [官网](https://arxiv.org/abs/2601.22628) · 组织维护
+⭐ 57 · Python · 推送 2026-10-23 · [GitHub](https://github.com/XMUDeepLIT/TTCS) · [官网](https://arxiv.org/abs/2601.22628) · 组织维护
 
 **面向科研者的 LLM 数学推理测试时自进化训练框架**
 
@@ -46,12 +46,12 @@ NeurIPS 2026 论文的代码实现：TTCS 在测试时通过 Synthesizer 与 Sol
 ```mermaid
 xychart-beta
     title "XMUDeepLIT/TTCS 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 55 --> 58
-    line [57, 56, 56]
+    line [57, 56, 57]
 ```
 
-2026-11-12 57 → 2026-12-11 56（-1）
+2026-11-13 57 → 2026-12-12 57（+0）
 
 
 ---

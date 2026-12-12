@@ -1,6 +1,6 @@
 # guowei-3399/dingtu-client
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/guowei-3399/dingtu-client) · [官网](https://dingtu.noyapi.cn/demo?utm_source=github&utm_medium=repo_about&utm_campaign=oss_v022) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/guowei-3399/dingtu-client) · [官网](https://dingtu.noyapi.cn/demo?utm_source=github&utm_medium=repo_about&utm_campaign=oss_v022) · 组织维护 · 中文 README
 
 **17 款 AI 工具的多账号切换、多开隔离与配额监控工作台**
 
@@ -47,12 +47,12 @@ Electron 桌面端与 Android Kotlin 端双客户端，为 17 款 AI 编程助�
 ```mermaid
 xychart-beta
     title "guowei-3399/dingtu-client 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

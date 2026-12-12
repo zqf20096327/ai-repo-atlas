@@ -1,6 +1,6 @@
 # saratbanik/Predict-House-Price
 
-⭐ 6 · Python · 推送 2026-10-27 · [GitHub](https://github.com/saratbanik/Predict-House-Price) · 个人维护
+⭐ 7 · Python · 推送 2026-10-27 · [GitHub](https://github.com/saratbanik/Predict-House-Price) · 个人维护
 
 **三特征线性回归预测房价的教学项目（Streamlit 界面）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saratbanik/Predict-House-Price 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 5 → 2026-12-12 7（+2）
 
 
 ---

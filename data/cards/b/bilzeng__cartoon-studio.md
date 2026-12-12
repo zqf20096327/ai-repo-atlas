@@ -1,6 +1,6 @@
 # bilzeng/cartoon-studio
 
-⭐ 26 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bilzeng/cartoon-studio) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bilzeng/cartoon-studio) · 个人维护 · 中文 README
 
 **给个人创作者的本地分镜编排与 AI 漫剧生成工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bilzeng/cartoon-studio 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 20 --> 27
-    line [21, 23, 24, 26, 26]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 20 --> 28
+    line [21, 23, 24, 26, 27]
 ```
 
-2026-11-23 21 → 2026-12-11 26（+5）
+2026-11-23 21 → 2026-12-12 27（+6）
 
 
 ---

@@ -44,12 +44,12 @@ Chrome/Firefox/Edge 浏览器扩展，在 GitHub 仓库页面上添加跳转 Cod
 ```mermaid
 xychart-beta
     title "yamadashy/github-code-wiki-button 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

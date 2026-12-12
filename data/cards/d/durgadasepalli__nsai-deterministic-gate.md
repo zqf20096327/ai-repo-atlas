@@ -1,6 +1,6 @@
 # durgadasepalli/nsai-deterministic-gate
 
-⭐ 10 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/durgadasepalli/nsai-deterministic-gate) · 个人维护
+⭐ 10 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/durgadasepalli/nsai-deterministic-gate) · 个人维护
 
 **Spring Boot 库：LLM 回答在展示前按 YAML 业务规则做确定性校验**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "durgadasepalli/nsai-deterministic-gate 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

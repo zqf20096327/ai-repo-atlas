@@ -45,12 +45,12 @@ RotBench 是一个由 UNC Chapel Hill 团队发布的基准，评测多模态大
 ```mermaid
 xychart-beta
     title "tianyiniu/RotBench 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

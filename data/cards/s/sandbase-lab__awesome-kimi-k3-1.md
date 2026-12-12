@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-kimi-k3-1
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-kimi-k3-1) · [官网](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1) · 组织维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-kimi-k3-1) · [官网](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1) · 组织维护 · 中文 README
 
 **Kimi K3.1 创作示例策展清单：视频、提示词与教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-kimi-k3-1 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

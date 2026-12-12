@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brain-tree-dev/brain-tree-os 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    title "brain-tree-dev/brain-tree-os 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
 ```
 
-2026-11-12 74 → 2026-12-11 75（+1）
+2026-11-13 75 → 2026-12-12 75（+0）
 
 
 ---

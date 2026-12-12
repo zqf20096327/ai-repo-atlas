@@ -1,6 +1,6 @@
 # sudokar/openspec-plus
 
-⭐ 221 · MIT · 推送 2026-09-03 · [GitHub](https://github.com/sudokar/openspec-plus) · [官网](https://github.com/sudokar/openspec-plus) · 个人维护
+⭐ 222 · MIT · 推送 2026-09-03 · [GitHub](https://github.com/sudokar/openspec-plus) · [官网](https://github.com/sudokar/openspec-plus) · 个人维护
 
 **增强 OpenSpec 规范驱动开发的 agent 技能集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sudokar/openspec-plus 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-22", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 214 --> 222
-    line [215, 216, 218, 219, 220, 221, 221]
+    title "sudokar/openspec-plus 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-22", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 215 --> 223
+    line [216, 218, 219, 220, 221, 222]
 ```
 
-2026-11-12 215 → 2026-12-11 221（+6）
+2026-11-13 216 → 2026-12-12 222（+6）
 
 
 ---

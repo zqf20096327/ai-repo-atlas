@@ -46,12 +46,12 @@ agent-bridge 让运行中的 agent harness 会话（Claude Code、OpenClaw、Cod
 ```mermaid
 xychart-beta
     title "EthanSK/agent-bridge 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-05", "2026-12-12"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 14（+2）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

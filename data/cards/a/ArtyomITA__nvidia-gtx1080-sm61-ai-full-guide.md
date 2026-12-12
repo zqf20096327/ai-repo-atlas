@@ -1,6 +1,6 @@
 # ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide) · [官网](https://artyomita.github.io) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide) · [官网](https://artyomita.github.io) · 个人维护
 
 **GTX 1080 (sm_61, 8GB) 上运行与训练 AI 模型的实测优化指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-26 3 → 2026-12-11 6（+3）
+2026-11-26 3 → 2026-12-12 7（+4）
 
 
 ---

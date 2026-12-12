@@ -1,6 +1,6 @@
 # NayakwadiS/NSE-Neuron
 
-⭐ 30 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/NayakwadiS/NSE-Neuron) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/NayakwadiS/NSE-Neuron) · 个人维护
 
 **深度学习预测印度 NSE 股票未来 5 日行情的应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NayakwadiS/NSE-Neuron 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-12 28 → 2026-12-11 30（+2）
+2026-11-13 28 → 2026-12-12 31（+3）
 
 
 ---

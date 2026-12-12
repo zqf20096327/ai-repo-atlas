@@ -1,6 +1,6 @@
 # beasaltfish/bot-reborn
 
-⭐ 70 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/beasaltfish/bot-reborn) · [官网](https://bot-reborn.agentlenshq.com) · 个人维护 · 中文 README
+⭐ 71 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/beasaltfish/bot-reborn) · [官网](https://bot-reborn.agentlenshq.com) · 个人维护 · 中文 README
 
 **为 DIY 语音机器人配置 AI 大脑并烧录 ESP32 的工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "beasaltfish/bot-reborn 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 55 --> 75
-    line [56, 58, 59, 62, 63, 67, 69, 74, 71, 72, 69, 70, 70]
+    title "beasaltfish/bot-reborn 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 57 --> 75
+    line [58, 59, 62, 63, 67, 69, 74, 71, 72, 69, 70, 71]
 ```
 
-2026-11-12 56 → 2026-12-11 70（+14）
+2026-11-13 58 → 2026-12-12 71（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # auscaster/silvertongue
 
-⭐ 112 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/auscaster/silvertongue) · [官网](https://silvertongue.dev) · 个人维护
+⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/auscaster/silvertongue) · [官网](https://silvertongue.dev) · 个人维护
 
 **为 agent 与 PR 提供 65+ 名人文风的改写目录与代码评审 Action**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "auscaster/silvertongue 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 111 --> 116
-    line [114, 115, 114, 113, 114, 113, 112, 112]
+    title "auscaster/silvertongue 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 110 --> 116
+    line [115, 114, 113, 114, 113, 112, 111]
 ```
 
-2026-11-12 114 → 2026-12-11 112（-2）
+2026-11-13 115 → 2026-12-12 111（-4）
 
 
 ---

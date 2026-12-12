@@ -44,12 +44,12 @@ Python 库，读取符合标准 schema 的间隔重复复习日志（卡片 ID�
 ```mermaid
 xychart-beta
     title "open-spaced-repetition/fsrs-optimizer 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 112 --> 114
     line [113, 113]
 ```
 
-2026-11-12 113 → 2026-12-11 113（+0）
+2026-11-13 113 → 2026-12-12 113（+0）
 
 
 ---

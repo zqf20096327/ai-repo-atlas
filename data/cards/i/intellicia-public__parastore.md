@@ -1,6 +1,6 @@
 # intellicia-public/parastore
 
-⭐ 396 · TypeScript · MIT · 推送 2026-05-21 · [GitHub](https://github.com/intellicia-public/parastore) · 组织维护
+⭐ 397 · TypeScript · MIT · 推送 2026-05-21 · [GitHub](https://github.com/intellicia-public/parastore) · 组织维护
 
 **等距 3D 零售沙盒：LLM 生成虚拟顾客模拟逛店消费**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "intellicia-public/parastore 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-05", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-05", "2026-12-07", "2026-12-12"]
     y-axis "stars" 394 --> 422
-    line [420, 399, 397, 396, 397, 396, 396]
+    line [420, 399, 397, 396, 397, 396, 397]
 ```
 
-2026-11-12 420 → 2026-12-11 396（-24）
+2026-11-13 420 → 2026-12-12 397（-23）
 
 
 ---

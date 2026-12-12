@@ -1,6 +1,6 @@
 # TuringLang/Turing.jl
 
-⭐ 2,264 · Julia · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TuringLang/Turing.jl) · [官网](https://turinglang.org) · 组织维护
+⭐ 2,264 · Julia · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TuringLang/Turing.jl) · [官网](https://turinglang.org) · 组织维护
 
 **Julia 概率编程包，做贝叶斯与似然推断**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TuringLang/Turing.jl 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-11"]
+    title "TuringLang/Turing.jl 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-12"]
     y-axis "stars" 2260 --> 2266
-    line [2263, 2265, 2263, 2262, 2261, 2263, 2264, 2264]
+    line [2265, 2263, 2262, 2261, 2263, 2264, 2264]
 ```
 
-2026-11-12 2,263 → 2026-12-11 2,264（+1）
+2026-11-13 2,265 → 2026-12-12 2,264（-1）
 
 
 ---

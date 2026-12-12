@@ -1,6 +1,6 @@
 # google-deepmind/aloha_sim
 
-⭐ 322 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/aloha_sim) · 组织维护
+⭐ 326 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/aloha_sim) · 组织维护
 
 **Aloha 机器人的 MuJoCo 桌面任务仿真与评测环境库**
 
@@ -45,12 +45,12 @@ DeepMind 维护的 Python 库，为 Aloha 桌面机器人定义 MuJoCo 仿真环
 ```mermaid
 xychart-beta
     title "google-deepmind/aloha_sim 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-22", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 318 --> 323
-    line [320, 319, 321, 322, 322]
+    x-axis ["2026-10-18", "2026-10-22", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 318 --> 327
+    line [320, 319, 321, 322, 326]
 ```
 
-2026-10-18 320 → 2026-12-11 322（+2）
+2026-10-18 320 → 2026-12-12 326（+6）
 
 
 ---

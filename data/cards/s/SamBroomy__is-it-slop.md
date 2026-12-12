@@ -1,6 +1,6 @@
 # SamBroomy/is-it-slop
 
-⭐ 18 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/SamBroomy/is-it-slop) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SamBroomy/is-it-slop) · 个人维护
 
 **检测文本是否为 AI 生成的轻量分类器（Rust 二进制+多语言绑定）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SamBroomy/is-it-slop 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-12 18 → 2026-12-11 18（+0）
+2026-11-13 18 → 2026-12-12 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SkyG-Org/LoopRail
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SkyG-Org/LoopRail) · [官网](https://looprails.skyg.ca/) · 组织维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SkyG-Org/LoopRail) · [官网](https://looprails.skyg.ca/) · 组织维护
 
 **面向 agent 的受控工作流运行器：强制检查门与断点续跑**
 
@@ -46,12 +46,12 @@ Looprail 把 agent 的长任务流程写入一个 TOML 文件，由程序而非�
 ```mermaid
 xychart-beta
     title "SkyG-Org/LoopRail 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-06 3 → 2026-12-11 4（+1）
+2026-12-06 3 → 2026-12-12 4（+1）
 
 
 ---

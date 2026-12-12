@@ -1,6 +1,6 @@
 # Wellux/awesome-ai-models
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/Wellux/awesome-ai-models) · [官网](https://well-ux.com) · 组织维护
+⭐ 3 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/Wellux/awesome-ai-models) · [官网](https://well-ux.com) · 组织维护
 
 **AI 模型运行/路由/训练工具的 awesome 精选清单（625 仓库 12 类）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Wellux/awesome-ai-models 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-11"]
+    x-axis ["2026-11-18", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-12-11 3（+0）
+2026-11-18 3 → 2026-12-12 3（+0）
 
 
 ---

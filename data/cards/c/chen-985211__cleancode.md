@@ -1,6 +1,6 @@
 # chen-985211/cleancode
 
-⭐ 117 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chen-985211/cleancode) · 个人维护 · 中文 README
+⭐ 117 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chen-985211/cleancode) · 个人维护 · 中文 README
 
 **人机协作的画布式 ADE：在统一画布上编排多个编码 Agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chen-985211/cleancode 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 112 --> 118
-    line [113, 114, 115, 116, 117, 117]
+    title "chen-985211/cleancode 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 113 --> 118
+    line [114, 115, 116, 117, 117]
 ```
 
-2026-11-12 113 → 2026-12-11 117（+4）
+2026-11-13 114 → 2026-12-12 117（+3）
 
 
 ---

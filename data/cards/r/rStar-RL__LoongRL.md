@@ -1,6 +1,6 @@
 # rStar-RL/LoongRL
 
-⭐ 40 · Python · 推送 2026-02-20 · [GitHub](https://github.com/rStar-RL/LoongRL) · [官网](https://loongrl.github.io/) · 组织维护
+⭐ 39 · Python · 推送 2026-02-20 · [GitHub](https://github.com/rStar-RL/LoongRL) · [官网](https://loongrl.github.io/) · 组织维护
 
 **面向长上下文推理的 LLM 强化学习训练框架（ICLR 2026 Oral）**
 
@@ -45,12 +45,12 @@ LoongRL 是基于定制版 veRL（HybridFlow）的强化学习训练框架，用
 ```mermaid
 xychart-beta
     title "rStar-RL/LoongRL 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 38 --> 41
+    line [40, 39]
 ```
 
-2026-11-12 40 → 2026-12-11 40（+0）
+2026-11-13 40 → 2026-12-12 39（-1）
 
 
 ---

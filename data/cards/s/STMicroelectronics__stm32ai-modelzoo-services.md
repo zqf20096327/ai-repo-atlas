@@ -1,6 +1,6 @@
 # STMicroelectronics/stm32ai-modelzoo-services
 
-⭐ 175 · C · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/STMicroelectronics/stm32ai-modelzoo-services) · 组织维护
+⭐ 177 · C · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/STMicroelectronics/stm32ai-modelzoo-services) · 组织维护
 
 **面向嵌入式工程师的 STM32 边缘 AI 模型库与工作流服务**
 
@@ -47,12 +47,12 @@ ST Model Factory 旗下的 STM32 AI Model Zoo 服务仓库：提供覆盖计算�
 ```mermaid
 xychart-beta
     title "STMicroelectronics/stm32ai-modelzoo-services 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 169 --> 176
-    line [170, 171, 172, 174, 175, 175]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 169 --> 178
+    line [170, 171, 172, 174, 175, 177]
 ```
 
-2026-11-12 170 → 2026-12-11 175（+5）
+2026-11-13 170 → 2026-12-12 177（+7）
 
 
 ---

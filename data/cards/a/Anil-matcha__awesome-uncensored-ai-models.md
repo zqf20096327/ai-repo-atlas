@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-uncensored-ai-models
 
-⭐ 18 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-ai-models) · 个人维护
+⭐ 20 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-ai-models) · 个人维护
 
 **低过滤/去审查化 AI 模型的溯源索引清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-uncensored-ai-models 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 9 --> 19
-    line [10, 13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 9 --> 21
+    line [10, 13, 14, 15, 16, 17, 18, 20]
 ```
 
-2026-11-12 10 → 2026-12-11 18（+8）
+2026-11-13 10 → 2026-12-12 20（+10）
 
 
 ---

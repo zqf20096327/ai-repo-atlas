@@ -1,6 +1,6 @@
 # wtfzambo/speak-like-you-eat
 
-⭐ 152 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/wtfzambo/speak-like-you-eat) · [官网](https://www.npmjs.com/package/speak-like-you-eat) · 个人维护
+⭐ 153 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/wtfzambo/speak-like-you-eat) · [官网](https://www.npmjs.com/package/speak-like-you-eat) · 个人维护
 
 **为 Pi/OMP 用户把 AI 回答改写成平实语言的插件**
 
@@ -44,13 +44,13 @@ SLYE 是 Pi 与 Oh My Pi (OMP) 的扩展包：AI 回答完成后运行 /slye，�
 
 ```mermaid
 xychart-beta
-    title "wtfzambo/speak-like-you-eat 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 137 --> 154
-    line [138, 143, 145, 147, 148, 149, 150, 151, 152, 153, 152, 153, 152, 152]
+    title "wtfzambo/speak-like-you-eat 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 142 --> 154
+    line [143, 145, 147, 148, 149, 150, 151, 152, 153, 152, 153, 152, 153]
 ```
 
-2026-11-12 138 → 2026-12-11 152（+14）
+2026-11-13 143 → 2026-12-12 153（+10）
 
 
 ---

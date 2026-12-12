@@ -1,6 +1,6 @@
 # zhoujun94511/TestPilot-vue
 
-⭐ 17 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zhoujun94511/TestPilot-vue) · [官网](https://github.com/zhoujun94511/TestPilot-vue) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zhoujun94511/TestPilot-vue) · [官网](https://github.com/zhoujun94511/TestPilot-vue) · 个人维护 · 中文 README
 
 **基于 LLM+RAG 的测试用例生成与管理 Web 平台**
 
@@ -46,12 +46,12 @@ Flask + Vue 3 的 Web 应用：读取 TXT/DOC/PDF/Markdown 等需求文档，自
 ```mermaid
 xychart-beta
     title "zhoujun94511/TestPilot-vue 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lobehub/chat-plugins-gateway
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/chat-plugins-gateway) · [官网](http://chat-plugins-gateway.lobehub.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **LobeChat 插件网关后端服务：运行插件 Function Calling**
 
@@ -11,7 +11,7 @@ LobeHub 维护的后端网关服务，为 LobeChat 插件生态提供统一的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # YaJing0412/comfyui-ref-lookbook
 
-⭐ 11 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/YaJing0412/comfyui-ref-lookbook) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/YaJing0412/comfyui-ref-lookbook) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户提供参考图册节点库与组合出图工作流**
 
@@ -45,12 +45,12 @@ ComfyUI 节点包：把六套公开 AI 参考素材（服装/姿势/脸部/深�
 ```mermaid
 xychart-beta
     title "YaJing0412/comfyui-ref-lookbook 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 8 --> 12
-    line [9, 11, 11]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 8 --> 13
+    line [9, 11, 12]
 ```
 
-2026-11-12 9 → 2026-12-11 11（+2）
+2026-11-13 9 → 2026-12-12 12（+3）
 
 
 ---

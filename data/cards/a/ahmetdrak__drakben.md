@@ -1,6 +1,6 @@
 # ahmetdrak/drakben
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/ahmetdrak/drakben) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/ahmetdrak/drakben) · 个人维护
 
 **自然语言驱动的自主渗透测试框架，覆盖侦察到报告全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahmetdrak/drakben 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-12 30 → 2026-12-11 31（+1）
+2026-11-13 30 → 2026-12-12 32（+2）
 
 
 ---

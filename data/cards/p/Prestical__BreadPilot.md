@@ -1,6 +1,6 @@
 # Prestical/BreadPilot
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Prestical/BreadPilot) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Prestical/BreadPilot) · 个人维护
 
 **把硬件点子变成 3D 面包板接线步骤与 MicroPython 代码的桌面应用**
 
@@ -45,13 +45,13 @@ BreadPilot 是面向 Raspberry Pi Pico 2 W 的桌面应用（Electron，macOS/Wi
 
 ```mermaid
 xychart-beta
-    title "Prestical/BreadPilot 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 7 --> 19
-    line [8, 9, 11, 12, 14, 17, 18, 18]
+    title "Prestical/BreadPilot 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 8 --> 20
+    line [9, 11, 12, 14, 17, 18, 19]
 ```
 
-2026-11-12 8 → 2026-12-11 18（+10）
+2026-11-13 9 → 2026-12-12 19（+10）
 
 
 ---

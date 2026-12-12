@@ -1,6 +1,6 @@
 # ikks/libreoffice-stable-diffusion
 
-⭐ 15 · Python · MPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/ikks/libreoffice-stable-diffusion) · 个人维护
+⭐ 16 · Python · MPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/ikks/libreoffice-stable-diffusion) · 个人维护
 
 **LibreOffice 扩展：通过 AIHorde 生成 stable-diffusion 图像**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ikks/libreoffice-stable-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

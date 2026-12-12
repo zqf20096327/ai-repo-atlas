@@ -1,6 +1,6 @@
 # Fabian-Galvez/DensePack
 
-⭐ 45 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Fabian-Galvez/DensePack) · [官网](https://fabian-galvez.github.io/DensePack/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Fabian-Galvez/DensePack) · [官网](https://fabian-galvez.github.io/DensePack/) · 个人维护
 
 **把文本打包成图像供 Claude Code 读取以降低 token 成本的插件**
 
@@ -45,12 +45,12 @@ DensePack 将 agent 需要读取的文件与 Bash 输出渲染为 PNG 图像（�
 ```mermaid
 xychart-beta
     title "Fabian-Galvez/DensePack 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 38 --> 46
     line [39, 43, 44, 45, 45]
 ```
 
-2026-11-12 39 → 2026-12-11 45（+6）
+2026-11-13 39 → 2026-12-12 45（+6）
 
 
 ---

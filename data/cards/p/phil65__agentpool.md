@@ -1,6 +1,6 @@
 # phil65/agentpool
 
-⭐ 204 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
+⭐ 204 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
 
 **多 AI agent 的统一编排枢纽：YAML 配置、标准协议暴露**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phil65/agentpool 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-12"]
     y-axis "stars" 199 --> 205
     line [200, 201, 202, 203, 204, 204]
 ```
 
-2026-11-12 200 → 2026-12-11 204（+4）
+2026-11-13 200 → 2026-12-12 204（+4）
 
 
 ---

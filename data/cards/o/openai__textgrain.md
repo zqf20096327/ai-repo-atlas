@@ -1,6 +1,6 @@
 # openai/textgrain
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openai/textgrain) · 个人维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/openai/textgrain) · 个人维护
 
 **语言模型文本水印的熵校准算法参考实现**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "openai/textgrain 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 35 --> 52
+    line [36, 51]
 ```
 
-2026-12-10 36 → 2026-12-11 36（+0）
+2026-12-10 36 → 2026-12-12 51（+15）
 
 
 ---

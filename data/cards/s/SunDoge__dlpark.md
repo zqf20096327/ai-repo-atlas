@@ -1,6 +1,6 @@
 # SunDoge/dlpark
 
-⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/SunDoge/dlpark) · [官网](https://crates.io/crates/dlpark) · 个人维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SunDoge/dlpark) · [官网](https://crates.io/crates/dlpark) · 个人维护
 
 **Rust 开发者的 DLPack 零拷贝张量互操作库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SunDoge/dlpark 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 67, 68, 67, 67]
 ```
 
-2026-11-12 66 → 2026-12-11 67（+1）
+2026-11-13 66 → 2026-12-12 67（+1）
 
 
 ---

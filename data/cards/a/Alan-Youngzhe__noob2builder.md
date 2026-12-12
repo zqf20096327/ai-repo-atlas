@@ -1,6 +1,6 @@
 # Alan-Youngzhe/noob2builder
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/Alan-Youngzhe/noob2builder) · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/Alan-Youngzhe/noob2builder) · 个人维护 · 中文 README
 
 **纯小白在 Claude Code 里由 Agent 带学的 AI 构建课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alan-Youngzhe/noob2builder 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 10（-1）
 
 
 ---

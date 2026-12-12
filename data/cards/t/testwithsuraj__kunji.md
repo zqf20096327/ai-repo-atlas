@@ -1,6 +1,6 @@
 # testwithsuraj/kunji
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/testwithsuraj/kunji) · [官网](http://kunji.iamsuraj.me) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/testwithsuraj/kunji) · [官网](http://kunji.iamsuraj.me) · 个人维护
 
 **BYOK 终端 AI 聊天客户端：接入多家模型并跟踪费用与预算**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "testwithsuraj/kunji 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 5 → 2026-12-12 6（+1）
 
 
 ---

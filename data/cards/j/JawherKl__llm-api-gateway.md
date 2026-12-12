@@ -1,6 +1,6 @@
 # JawherKl/llm-api-gateway
 
-⭐ 56 · Go · 推送 2026-12-06 · [GitHub](https://github.com/JawherKl/llm-api-gateway) · [官网](https://medium.com/@jawherkl/unified-llm-api-gateway-one-api-to-rule-them-all-f9c585d20923) · 个人维护
+⭐ 71 · Go · 推送 2026-12-06 · [GitHub](https://github.com/JawherKl/llm-api-gateway) · [官网](https://medium.com/@jawherkl/unified-llm-api-gateway-one-api-to-rule-them-all-f9c585d20923) · 个人维护
 
 **为开发者聚合多家 LLM API 的 Go 网关：统一端点+缓存+限流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/llm-api-gateway 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 27 --> 58
-    line [29, 36, 54, 56, 56]
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 25 --> 75
+    line [29, 36, 54, 56, 71]
 ```
 
-2026-11-26 29 → 2026-12-11 56（+27）
+2026-11-26 29 → 2026-12-12 71（+42）
 
 
 ---

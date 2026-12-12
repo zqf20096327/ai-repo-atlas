@@ -1,6 +1,6 @@
 # WecoAI/weco-cli
 
-⭐ 128 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/WecoAI/weco-cli) · [官网](https://weco.ai) · 组织维护
+⭐ 129 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/WecoAI/weco-cli) · [官网](https://weco.ai) · 组织维护
 
 **LLM 驱动的自动代码优化 CLI：按评估指标迭代改进代码**
 
@@ -46,13 +46,13 @@ weco 是一个命令行工具，用 LLM 引导的树搜索对用户代码做迭�
 
 ```mermaid
 xychart-beta
-    title "WecoAI/weco-cli 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 123 --> 129
-    line [124, 125, 126, 127, 128, 128]
+    title "WecoAI/weco-cli 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 124 --> 130
+    line [125, 126, 127, 128, 129]
 ```
 
-2026-11-12 124 → 2026-12-11 128（+4）
+2026-11-13 125 → 2026-12-12 129（+4）
 
 
 ---

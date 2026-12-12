@@ -1,6 +1,6 @@
 # asale-ai/asale
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/asale-ai/asale) · [官网](https://asale.ai) · 组织维护 · 中文 README
+⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/asale-ai/asale) · [官网](https://asale.ai) · 组织维护 · 中文 README
 
 **AI 订阅额度共享网络桌面客户端：出售闲置额度或代付购量**
 
@@ -46,12 +46,12 @@ Asale 代币共享网络的桌面客户端（Rust/Tauri），连接订阅额度�
 ```mermaid
 xychart-beta
     title "asale-ai/asale 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-12-12"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-11-12 21 → 2026-12-11 23（+2）
+2026-11-13 21 → 2026-12-12 23（+2）
 
 
 ---

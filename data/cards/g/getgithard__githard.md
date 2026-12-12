@@ -1,6 +1,6 @@
 # getgithard/githard
 
-⭐ 3 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/getgithard/githard) · [官网](https://githard.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开源新维护者提供 GitHub 仓库搭建与运营的 Claude Code 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

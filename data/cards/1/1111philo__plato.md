@@ -1,6 +1,6 @@
 # 1111philo/plato
 
-⭐ 26 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/1111philo/plato) · [官网](https://philosophers.group/plato-agentic-classroom/) · 组织维护
+⭐ 26 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/1111philo/plato) · [官网](https://philosophers.group/plato-agentic-classroom/) · 组织维护
 
 **开源 AI 微学习平台：AI 教练对话式带学习者完成示范式课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1111philo/plato 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 26（+1）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qsumm/TestOPS
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/qsumm/TestOPS) · 个人维护 · 中文 README
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/qsumm/TestOPS) · [官网](https://github.com/qsumm/TestOPS) · 个人维护 · 中文 README
 
 **开源自托管 AIOps 平台：监控告警收敛后由 AI 带证据链诊断根因**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qsumm/TestOPS 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-12 32 → 2026-12-11 32（+0）
+2026-11-13 32 → 2026-12-12 33（+1）
 
 
 ---

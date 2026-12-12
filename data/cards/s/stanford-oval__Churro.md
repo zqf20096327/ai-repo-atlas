@@ -1,6 +1,6 @@
 # stanford-oval/Churro
 
-⭐ 90 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/stanford-oval/Churro) · [官网](https://stanford-oval.github.io/Churro/) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/stanford-oval/Churro) · [官网](https://stanford-oval.github.io/Churro/) · 组织维护
 
 **历史文献 OCR 工具包：把手写/印刷扫描件转成可靠文本**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stanford-oval/Churro 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 86 --> 91
-    line [87, 88, 89, 90, 90]
+    title "stanford-oval/Churro 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 87 --> 92
+    line [88, 89, 90, 91]
 ```
 
-2026-11-12 87 → 2026-12-11 90（+3）
+2026-11-13 88 → 2026-12-12 91（+3）
 
 
 ---

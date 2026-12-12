@@ -1,6 +1,6 @@
 # caTTo1in/imglingo
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/caTTo1in/imglingo) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/caTTo1in/imglingo) · 个人维护 · 中文 README
 
 **开源浏览器扩展：原位翻译网页图片/图表/SVG 并保留排版**
 
@@ -46,12 +46,12 @@ ImgLingo 是浏览器扩展（Chrome/Edge/Firefox，Manifest V3），对网页�
 ```mermaid
 xychart-beta
     title "caTTo1in/imglingo 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 8, 8]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 8, 10]
 ```
 
-2026-12-06 4 → 2026-12-11 8（+4）
+2026-12-06 4 → 2026-12-12 10（+6）
 
 
 ---

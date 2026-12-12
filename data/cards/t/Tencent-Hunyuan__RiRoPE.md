@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/RiRoPE
 
-⭐ 28 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/RiRoPE) · 组织维护
+⭐ 31 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/RiRoPE) · 组织维护
 
 **面向稀疏注意力研究者的位置编码重索引训练与评测代码库**
 
@@ -46,12 +46,12 @@ RiRoPE（ReIndexing RoPE）将位置编码与稀疏注意力协同设计：训�
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/RiRoPE 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 24 --> 29
-    line [25, 27, 28, 28]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 24 --> 32
+    line [25, 27, 28, 31]
 ```
 
-2026-12-03 25 → 2026-12-11 28（+3）
+2026-12-03 25 → 2026-12-12 31（+6）
 
 
 ---

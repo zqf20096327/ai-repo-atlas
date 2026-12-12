@@ -1,6 +1,6 @@
 # deepqmc/deepqmc
 
-⭐ 424 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/deepqmc/deepqmc) · 组织维护
+⭐ 425 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/deepqmc/deepqmc) · 组织维护
 
 **深度学习变分量子蒙特卡罗软件套件：求解分子电子基态与激发态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deepqmc/deepqmc 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 422 --> 425
-    line [423, 424, 424]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 422 --> 426
+    line [423, 424, 425]
 ```
 
-2026-11-12 423 → 2026-12-11 424（+1）
+2026-11-13 423 → 2026-12-12 425（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # paccafelipe/itau-quant-challenge-2025
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-02-28 · [GitHub](https://github.com/paccafelipe/itau-quant-challenge-2025) · 个人维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-02-28 · [GitHub](https://github.com/paccafelipe/itau-quant-challenge-2025) · 个人维护
 
 **面向 Ibovespa 的拓扑数据分析量化配置策略框架**
 
@@ -45,12 +45,12 @@ Itaú Quant Challenge 2025 的参赛项目（自称排名 40/953）：纯多头�
 ```mermaid
 xychart-beta
     title "paccafelipe/itau-quant-challenge-2025 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 24（+1）
 
 
 ---

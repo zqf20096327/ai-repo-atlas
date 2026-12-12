@@ -1,6 +1,6 @@
 # google-marketing-solutions/ariel
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-marketing-solutions/ariel) · [官网](https://github.com/google-marketing-solutions/ariel) · 组织维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-marketing-solutions/ariel) · [官网](https://github.com/google-marketing-solutions/ariel) · 组织维护
 
 **广告视频 AI 配音翻译工具：上传视频生成多语言配音**
 
@@ -46,12 +46,12 @@ Google gTech 出品的视频语音翻译重配音工具：通过 Web 界面上�
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/ariel 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
     y-axis "stars" 65 --> 68
     line [67, 66, 66]
 ```
 
-2026-11-12 67 → 2026-12-11 66（-1）
+2026-11-13 67 → 2026-12-12 66（-1）
 
 
 ---

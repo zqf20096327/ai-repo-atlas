@@ -1,6 +1,6 @@
 # MiniMax-AI/Finance-Last-Exam
 
-⭐ 15 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MiniMax-AI/Finance-Last-Exam) · 组织维护 · 中文 README
+⭐ 18 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MiniMax-AI/Finance-Last-Exam) · 组织维护 · 中文 README
 
 **评测金融 AI agent 能否通过资深从业者评审的基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MiniMax-AI/Finance-Last-Exam 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 19
+    line [15, 18]
 ```
 
-2026-12-10 15 → 2026-12-11 15（+0）
+2026-12-10 15 → 2026-12-12 18（+3）
 
 
 ---

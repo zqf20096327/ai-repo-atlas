@@ -1,6 +1,6 @@
 # MindrLabs/image-editing-qwen-image-multiple-angles
 
-⭐ 4 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MindrLabs/image-editing-qwen-image-multiple-angles) · 组织维护 · 中文 README
+⭐ 5 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MindrLabs/image-editing-qwen-image-multiple-angles) · 组织维护 · 中文 README
 
 **用 Qwen-Image-Edit 与多角度 LoRA 改变照片相机角度的服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MindrLabs/image-editing-qwen-image-multiple-angles 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 5（+1）
 
 
 ---

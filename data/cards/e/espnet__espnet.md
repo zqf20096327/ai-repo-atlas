@@ -1,10 +1,10 @@
 # espnet/espnet
 
-⭐ 10,036 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/espnet/espnet) · [官网](https://espnet.github.io/espnet/) · 组织维护
+⭐ 10,037 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/espnet/espnet) · [官网](https://espnet.github.io/espnet/) · 组织维护
 
-**面向研究者的端到端语音处理工具包：识别/合成/翻译等**
+**给语音研究者/开发者的端到端语音处理工具包**
 
-基于 PyTorch 的端到端语音处理工具包，覆盖语音识别、文本转语音、语音翻译、语音增强、说话人日志、歌唱合成、语音语言模型等任务。提供 Kaldi 风格的可复现 recipe（从数据准备到评分）、200+ 语料模板与数百个 Hugging Face 预训练模型。提供 CLI、Python API、MCP server 与 Docker 镜像四种调用方式；ESPnet1 已不再支持，需使用 ESPnet2 或 ESPnet3。
+基于 PyTorch 的端到端语音处理工具包，覆盖语音识别、TTS、语音翻译、语音增强、说话人日志、歌唱合成、口语理解等任务。提供 Kaldi 风格的可复现 recipe（数据准备到评分）、200+ 语料模板，以及 Hugging Face 上的数百个预训练模型。可通过 pip、CLI（espnet transcribe 等六类命令）、Python API、MCP server 或 Docker 镜像运行；训练支持 DDP、多节点、Slurm/MPI、DeepSpeed。ESPnet1 已不再支持。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- CLI/Python/MCP/Docker 四种方式调用同一批模型
-- Kaldi 风格 recipe：每个语料一个 run.sh，从下载到评分
-- 支持 ASR/TTS/SVS/SE/SS/ST/SLU/SPK/LID/SSL/SpeechLM/Codec 等任务模板
-- 训练可扩展：DDP、多节点、Slurm/MPI、DeepSpeed
+- CLI 提供 transcribe/translate/synthesize/enhance/phonemize/align 六类命令
+- MCP server 使 Claude、Cursor 等 agent 可调用同样六类任务
+- 200+ 语料的 Kaldi 风格 run.sh 可复现 pipeline
+- Docker 提供 CPU/GPU 推理镜像
 
 ## 适用场景
 
-- 对音频做转写、翻译或合成语音
-- 在公开语料上复现或训练语音模型
-- 让 Claude/Cursor 等 agent 通过 MCP 调用语音任务
-- 本地运行语音对话系统（sds1 recipe）
+- 跑语音识别或翻译的预训练模型转写音频
+- 用同一套 recipe 训练和评测不同语料的模型
+- 把训练好的模型打包成 Gradio demo 发布到 Hugging Face Spaces
 
 ## 场景标签
 
-`语音识别` `语音合成` · 领域:内容生成
+`语音识别` `语音合成` `模型训练` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: ### End-to-end speech processing toolkit
 > L20: ESPnet is an end-to-end speech processing toolkit built on PyTorch. It covers speech recognition, text-to-speech, s
-> L28: pip install espnet              # run pretrained models
-> L101: An MCP server offering the same six tasks as tools, so Claude, Cursor or another agent calls them itself.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "espnet/espnet 星数(近 19 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 10014 --> 10038
-    line [10016, 10017, 10019, 10020, 10022, 10020, 10022, 10023, 10024, 10026, 10027, 10030, 10031, 10029, 10031, 10033, 10032, 10036, 10036]
+    title "espnet/espnet 星数(近 18 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 10015 --> 10039
+    line [10017, 10019, 10020, 10022, 10020, 10022, 10023, 10024, 10026, 10027, 10030, 10031, 10029, 10031, 10033, 10032, 10036, 10037]
 ```
 
-2026-11-12 10,016 → 2026-12-11 10,036（+20）
+2026-11-13 10,017 → 2026-12-12 10,037（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b32531b40b49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `671c3b8c82e4` · [字段定义](../../DATASET.md)*

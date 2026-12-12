@@ -1,6 +1,6 @@
 # hireshBrem/cad-ai
 
-⭐ 33 · TypeScript · 推送 2025-12-15 · [GitHub](https://github.com/hireshBrem/cad-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言生成 CAD 模型的 AI 设计助手（'Cursor for CAD'）**
 

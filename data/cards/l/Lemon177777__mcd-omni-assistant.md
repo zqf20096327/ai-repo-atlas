@@ -1,6 +1,6 @@
 # Lemon177777/mcd-omni-assistant
 
-⭐ 98 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lemon177777/mcd-omni-assistant) · 个人维护 · 中文 README
+⭐ 97 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lemon177777/mcd-omni-assistant) · 个人维护 · 中文 README
 
 **基于麦当劳中国 MCP 的点餐 Agent Skill 与 CLI 通道**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lemon177777/mcd-omni-assistant 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 97 --> 100
-    line [99, 98, 98]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 96 --> 100
+    line [99, 98, 97]
 ```
 
-2026-11-12 99 → 2026-12-11 98（-1）
+2026-11-13 99 → 2026-12-12 97（-2）
 
 
 ---

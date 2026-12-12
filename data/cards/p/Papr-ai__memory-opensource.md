@@ -1,6 +1,6 @@
 # Papr-ai/memory-opensource
 
-⭐ 74 · Python · AGPL-3.0 · 推送 2026-04-16 · [GitHub](https://github.com/Papr-ai/memory-opensource) · [官网](https://papr.ai) · 组织维护
+⭐ 75 · Python · AGPL-3.0 · 推送 2026-04-16 · [GitHub](https://github.com/Papr-ai/memory-opensource) · [官网](https://papr.ai) · 组织维护
 
 **面向 AI agent 的预测性记忆层，存储/检索/关联记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Papr-ai/memory-opensource 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-11-12 73 → 2026-12-11 74（+1）
+2026-11-13 73 → 2026-12-12 75（+2）
 
 
 ---

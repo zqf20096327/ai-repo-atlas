@@ -1,6 +1,6 @@
 # charlieviettq/awesome-agent-skill
 
-⭐ 27 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/charlieviettq/awesome-agent-skill) · [官网](https://charlieviettq.github.io/awesome-agent-skill/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/charlieviettq/awesome-agent-skill) · [官网](https://charlieviettq.github.io/awesome-agent-skill/) · 个人维护
 
 **面向 AI 编程 agent 的可复用技能库与技能市场（598 个 SKILL.md）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charlieviettq/awesome-agent-skill 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-12 27 → 2026-12-11 27（+0）
+2026-11-13 27 → 2026-12-12 28（+1）
 
 
 ---

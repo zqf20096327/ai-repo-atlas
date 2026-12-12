@@ -1,6 +1,6 @@
 # ymybxx/tulpa
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ymybxx/tulpa) · [官网](https://github.com/ymybxx/tulpa/releases/latest) · 组织维护 · 中文 README
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ymybxx/tulpa) · [官网](https://github.com/ymybxx/tulpa/releases/latest) · 组织维护 · 中文 README
 
 **桌面 AI 陪伴应用：看屏、听声、长期记忆、Live2D 形象**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ymybxx/tulpa 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 17
-    line [11, 16, 16]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 22
+    line [11, 16, 21]
 ```
 
-2026-12-09 11 → 2026-12-11 16（+5）
+2026-12-09 11 → 2026-12-12 21（+10）
 
 
 ---

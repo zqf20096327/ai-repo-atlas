@@ -1,6 +1,6 @@
 # cochranblock/pixel-forge
 
-⭐ 14 · Rust · Unlicense · 推送 2026-07-22 · [GitHub](https://github.com/cochranblock/pixel-forge) · 个人维护
+⭐ 15 · Rust · Unlicense · 推送 2026-07-22 · [GitHub](https://github.com/cochranblock/pixel-forge) · 个人维护
 
 **生成 32×32 像素风精灵图的 Rust 扩散模型工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cochranblock/pixel-forge 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

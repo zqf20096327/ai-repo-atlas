@@ -1,6 +1,6 @@
 # featureform/featureform
 
-⭐ 1,988 · Go · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/featureform/featureform) · [官网](https://www.featureform.com) · 组织维护
+⭐ 1,987 · Go · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/featureform/featureform) · [官网](https://www.featureform.com) · 组织维护
 
 **把现有数据基础设施编排成特征存储的虚拟特征平台**
 
@@ -47,12 +47,12 @@ Featureform 是一个虚拟特征存储：数据科学家以标准形式定义�
 ```mermaid
 xychart-beta
     title "featureform/featureform 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-11"]
-    y-axis "stars" 1987 --> 1989
-    line [1988, 1988]
+    x-axis ["2026-12-06", "2026-12-12"]
+    y-axis "stars" 1986 --> 1989
+    line [1988, 1987]
 ```
 
-2026-12-06 1,988 → 2026-12-11 1,988（+0）
+2026-12-06 1,988 → 2026-12-12 1,987（-1）
 
 
 ---

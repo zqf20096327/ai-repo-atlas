@@ -1,6 +1,6 @@
 # ilyassyaf/polypix64
 
-⭐ 3 · Rust · 推送 2026-12-10 · [GitHub](https://github.com/ilyassyaf/polypix64) · [官网](https://ilyassyaf.github.io/polypix64/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ilyassyaf/polypix64) · [官网](https://ilyassyaf.github.io/polypix64/) · 个人维护
 
 **游戏开发者与像素画师的本地 AI 像素画工作台与 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ilyassyaf/polypix64 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

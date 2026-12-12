@@ -1,6 +1,6 @@
 # explosion/thinc
 
-⭐ 2,890 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/explosion/thinc) · [官网](https://thinc.ai) · 组织维护
+⭐ 2,889 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/explosion/thinc) · [官网](https://thinc.ai) · 组织维护
 
 **面向开发者的函数式深度学习库，可组合 PyTorch/TensorFlow/MXNet 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "explosion/thinc 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2889 --> 2892
-    line [2890, 2891, 2890, 2891, 2890, 2890]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2888 --> 2892
+    line [2890, 2891, 2890, 2891, 2890, 2889]
 ```
 
-2026-11-12 2,890 → 2026-12-11 2,890（+0）
+2026-11-13 2,890 → 2026-12-12 2,889（-1）
 
 
 ---

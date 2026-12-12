@@ -47,12 +47,12 @@ Membrane 为 LLM agent 提供持久、结构化的记忆基底：以 Go 库嵌�
 ```mermaid
 xychart-beta
     title "BennettSchwartz/membrane 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-11-12 97 → 2026-12-11 97（+0）
+2026-11-13 97 → 2026-12-12 97（+0）
 
 
 ---

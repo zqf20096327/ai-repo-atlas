@@ -1,6 +1,6 @@
 # shen-shanshan/vllm-dev-skills
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
 
 **面向 vLLM 开发者的 Claude Code 技能集，覆盖开发全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shen-shanshan/vllm-dev-skills 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-16", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 32 --> 39
     line [33, 35, 36, 37, 38, 38]
 ```
 
-2026-11-16 33 → 2026-12-11 38（+5）
+2026-11-16 33 → 2026-12-12 38（+5）
 
 
 ---

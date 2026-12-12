@@ -1,6 +1,6 @@
 # MichaelSyvovol/gamedev-career-agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MichaelSyvovol/gamedev-career-agent) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MichaelSyvovol/gamedev-career-agent) · 个人维护
 
 **游戏行业求职的 Claude Code 插件：抓取评分岗位、看板跟踪、人工审批外发**
 
@@ -45,12 +45,12 @@ Career Hunter 是一个开源 Claude Code 插件，面向游戏行业求职者�
 ```mermaid
 xychart-beta
     title "MichaelSyvovol/gamedev-career-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

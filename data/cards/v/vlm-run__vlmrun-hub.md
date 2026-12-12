@@ -1,6 +1,6 @@
 # vlm-run/vlmrun-hub
 
-⭐ 555 · Python · Apache-2.0 · 推送 2025-12-15 · [GitHub](https://github.com/vlm-run/vlmrun-hub) · [官网](https://docs.vlm.run/hub) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 VLM 的行业结构化抽取 Pydantic 模式库**
 
@@ -11,7 +11,7 @@ VLM Run Hub 收录预先定义的 Pydantic 数据模型（schema），用于从�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zcsnrgkh8c-ux/VoltPilot
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zcsnrgkh8c-ux/VoltPilot) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zcsnrgkh8c-ux/VoltPilot) · 个人维护 · 中文 README
 
 **面向 AI Agent 的零许可证 OpenDSS 配电网计算 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zcsnrgkh8c-ux/VoltPilot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
 ```
 
-2026-12-10 7 → 2026-12-11 7（+0）
+2026-12-10 7 → 2026-12-12 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # yenava/wayfarer-3d
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yenava/wayfarer-3d) · [官网](https://yenava.github.io/wayfarer-3d/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yenava/wayfarer-3d) · [官网](https://yenava.github.io/wayfarer-3d/) · 个人维护 · 中文 README
 
 **让 AI Agent 规划并 3D 预演自由行路线的静态地图应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yenava/wayfarer-3d 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

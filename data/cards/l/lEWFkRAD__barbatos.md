@@ -1,6 +1,6 @@
 # lEWFkRAD/barbatos
 
-⭐ 3 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lEWFkRAD/barbatos) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lEWFkRAD/barbatos) · 个人维护
 
 **单张 Blackwell GPU 上双 MoE 模型共驻推理引擎**
 
@@ -45,12 +45,12 @@ Rust + CUDA 13.0（sm_120a）实现的单进程单 GPU 推理引擎，在一张 
 ```mermaid
 xychart-beta
     title "lEWFkRAD/barbatos 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-11 3（+0）
+2026-12-07 3 → 2026-12-12 3（+0）
 
 
 ---

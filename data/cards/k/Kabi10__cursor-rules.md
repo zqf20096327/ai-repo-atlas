@@ -1,6 +1,6 @@
 # Kabi10/cursor-rules
 
-⭐ 22 · JavaScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Kabi10/cursor-rules) · [官网](https://www.npmjs.com/package/cursor-compose) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Kabi10/cursor-rules) · [官网](https://www.npmjs.com/package/cursor-compose) · 个人维护
 
 **扫描项目依赖并自动生成 AI 编辑器规则文件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kabi10/cursor-rules 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 21（-1）
 
 
 ---

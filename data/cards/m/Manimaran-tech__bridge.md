@@ -1,6 +1,6 @@
 # Manimaran-tech/bridge
 
-⭐ 109 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
+⭐ 117 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
 
 **把本地代码工作区安全接入 Claude/ChatGPT/Gemini/DeepSeek 的 MCP 桥**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Manimaran-tech/bridge 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 119
-    line [6, 25, 44, 56, 79, 83, 90, 92, 94, 98, 109, 109]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 128
+    line [6, 25, 44, 56, 79, 83, 90, 92, 94, 98, 109, 117]
 ```
 
-2026-11-21 6 → 2026-12-11 109（+103）
+2026-11-21 6 → 2026-12-12 117（+111）
 
 
 ---

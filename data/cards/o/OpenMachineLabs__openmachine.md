@@ -1,6 +1,6 @@
 # OpenMachineLabs/openmachine
 
-⭐ 52 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
+⭐ 54 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
 
 **为多台机器上的 AI agent 提供本地共享记忆与技能**
 
@@ -46,12 +46,12 @@ OpenMachine 是面向 AI 编码/ML agent 的跨机器记忆与技能共享基础
 ```mermaid
 xychart-beta
     title "OpenMachineLabs/openmachine 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 51 --> 55
+    line [52, 54]
 ```
 
-2026-12-10 52 → 2026-12-11 52（+0）
+2026-12-10 52 → 2026-12-12 54（+2）
 
 
 ---

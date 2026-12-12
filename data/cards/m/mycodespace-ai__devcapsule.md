@@ -47,12 +47,12 @@ DevCapsule 用 Docker 容器承载编码 agent 与完整 IDE（PyCharm、Intelli
 ```mermaid
 xychart-beta
     title "mycodespace-ai/devcapsule 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-11 3（+0）
+2026-12-03 3 → 2026-12-12 3（+0）
 
 
 ---

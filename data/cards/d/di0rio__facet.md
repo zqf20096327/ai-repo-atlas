@@ -1,6 +1,6 @@
 # di0rio/facet
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/di0rio/facet) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/di0rio/facet) · 个人维护
 
 **在一个桌面窗口统一运行 Claude/Codex 等多个 AI CLI 的客户端**
 
@@ -45,12 +45,12 @@ Rust（Tauri）编写的桌面客户端，在同一窗口与 Claude、Codex、Ge
 ```mermaid
 xychart-beta
     title "di0rio/facet 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-02", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-02 5 → 2026-12-11 5（+0）
+2026-12-02 5 → 2026-12-12 6（+1）
 
 
 ---

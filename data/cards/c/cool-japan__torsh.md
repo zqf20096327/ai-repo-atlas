@@ -45,12 +45,12 @@ ToRSh（Tensor Operations in Rust with Sharding）是以 Rust 实现的深度学
 ```mermaid
 xychart-beta
     title "cool-japan/torsh 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 12（+1）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

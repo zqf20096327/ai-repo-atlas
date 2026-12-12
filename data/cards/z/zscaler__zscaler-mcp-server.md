@@ -1,6 +1,6 @@
 # zscaler/zscaler-mcp-server
 
-⭐ 56 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zscaler/zscaler-mcp-server) · [官网](https://pypi.org/project/zscaler-mcp/) · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zscaler/zscaler-mcp-server) · [官网](https://pypi.org/project/zscaler-mcp/) · 组织维护
 
 **连接 AI 代理与 Zscaler 零信任平台的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zscaler/zscaler-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-12 55 → 2026-12-11 56（+1）
+2026-11-13 55 → 2026-12-12 56（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # shiker1996/wechat-editroom
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shiker1996/wechat-editroom) · [官网](https://wechat-newsroom-guide.vercel.app/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shiker1996/wechat-editroom) · [官网](https://wechat-newsroom-guide.vercel.app/) · 个人维护 · 中文 README
 
 **公众号作者的本地内容采集、编辑与排版工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shiker1996/wechat-editroom 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-20", "2026-11-29", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-29", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 10 --> 17
     line [11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-12 11 → 2026-12-11 16（+5）
+2026-11-13 11 → 2026-12-12 16（+5）
 
 
 ---

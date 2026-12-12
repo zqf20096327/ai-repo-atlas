@@ -1,6 +1,6 @@
 # agentprojectcontext/apx
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agentprojectcontext/apx) · [官网](https://apxagent.app/) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agentprojectcontext/apx) · [官网](https://apxagent.app/) · 组织维护
 
 **本地自托管的多智能体团队运行时：多渠道对话与任务协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentprojectcontext/apx 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 33 --> 43
-    line [34, 35, 36, 37, 40, 41, 42, 42]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 33 --> 44
+    line [34, 35, 36, 37, 40, 41, 42, 43]
 ```
 
-2026-11-12 34 → 2026-12-11 42（+8）
+2026-11-13 34 → 2026-12-12 43（+9）
 
 
 ---

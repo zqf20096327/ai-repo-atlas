@@ -1,6 +1,6 @@
 # ePlus-DEV/free-tier-hub
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ePlus-DEV/free-tier-hub) · [官网](http://free-tier.eplus.dev/) · 组织维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ePlus-DEV/free-tier-hub) · [官网](http://free-tier.eplus.dev/) · 组织维护
 
 **免费额度云服务与开发工具的社区维护目录站点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ePlus-DEV/free-tier-hub 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 21
-    line [10, 11, 12, 13, 14, 15, 17, 20, 20]
+    x-axis ["2026-11-12", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 22
+    line [10, 11, 12, 13, 14, 15, 17, 20, 21]
 ```
 
-2026-11-11 10 → 2026-12-11 20（+10）
+2026-11-12 10 → 2026-12-12 21（+11）
 
 
 ---

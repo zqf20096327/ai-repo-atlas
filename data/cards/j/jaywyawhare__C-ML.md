@@ -1,6 +1,6 @@
 # jaywyawhare/C-ML
 
-⭐ 122 · C · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/jaywyawhare/C-ML) · [官网](https://jaywyawhare.github.io/C-ML/) · 个人维护
+⭐ 122 · C · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jaywyawhare/C-ML) · [官网](https://jaywyawhare.github.io/C-ML/) · 个人维护
 
 **C11 编写的从零实现机器学习库，含 LLM 推理与 GPU 编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaywyawhare/C-ML 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-28", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-28", "2026-12-06", "2026-12-12"]
     y-axis "stars" 118 --> 123
     line [119, 120, 121, 122, 122]
 ```
 
-2026-11-12 119 → 2026-12-11 122（+3）
+2026-11-13 119 → 2026-12-12 122（+3）
 
 
 ---

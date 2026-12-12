@@ -1,6 +1,6 @@
 # zhaoxinyi02/ClawPanel
 
-⭐ 855 · Go · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/zhaoxinyi02/ClawPanel) · [官网](https://clawpanel.cc) · 个人维护 · 中文 README
+⭐ 854 · Go · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/zhaoxinyi02/ClawPanel) · [官网](https://clawpanel.cc) · 个人维护 · 中文 README
 
 **OpenClaw AI 助手的可视化管理面板：单二进制管理多通道运行时**
 
@@ -45,13 +45,13 @@ Go 单二进制 + React 18 的 Web 管理面板，用于安装、接管与观测
 
 ```mermaid
 xychart-beta
-    title "zhaoxinyi02/ClawPanel 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 854 --> 862
-    line [860, 861, 860, 859, 858, 857, 855, 855]
+    title "zhaoxinyi02/ClawPanel 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 853 --> 862
+    line [861, 860, 859, 858, 857, 855, 854]
 ```
 
-2026-11-12 860 → 2026-12-11 855（-5）
+2026-11-13 861 → 2026-12-12 854（-7）
 
 
 ---

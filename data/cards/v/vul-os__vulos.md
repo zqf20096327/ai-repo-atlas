@@ -1,6 +1,6 @@
 # vul-os/vulos
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/vul-os/vulos) · [官网](https://vulos.org) · 组织维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/vul-os/vulos) · [官网](https://vulos.org) · 组织维护
 
 **自托管的开源个人云操作系统：浏览器中的完整桌面与私有 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vul-os/vulos 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 25（+0）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

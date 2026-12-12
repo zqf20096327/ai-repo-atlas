@@ -46,12 +46,12 @@ Kahrman 是一个面向 WhatsApp 的 AI Agent 框架与起步模板：通过 web
 ```mermaid
 xychart-beta
     title "amdnaji/WhatsApp-Agent 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-11 3（+0）
+2026-11-28 3 → 2026-12-12 3（+0）
 
 
 ---

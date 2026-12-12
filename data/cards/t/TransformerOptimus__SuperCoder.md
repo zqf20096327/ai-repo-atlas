@@ -1,6 +1,6 @@
 # TransformerOptimus/SuperCoder
 
-⭐ 1,006 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/TransformerOptimus/SuperCoder) · [官网](https://superagi.com) · 个人维护
+⭐ 1,005 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/TransformerOptimus/SuperCoder) · [官网](https://superagi.com) · 个人维护
 
 **本地优先的开源桌面 AI 编程助手，自带 LLM key 使用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TransformerOptimus/SuperCoder 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 1000 --> 1007
-    line [1001, 1002, 1003, 1004, 1003, 1004, 1005, 1006, 1005, 1006, 1006]
+    title "TransformerOptimus/SuperCoder 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 1001 --> 1007
+    line [1002, 1003, 1004, 1003, 1004, 1005, 1006, 1005, 1006, 1005]
 ```
 
-2026-11-12 1,001 → 2026-12-11 1,006（+5）
+2026-11-13 1,002 → 2026-12-12 1,005（+3）
 
 
 ---

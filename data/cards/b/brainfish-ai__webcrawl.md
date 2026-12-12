@@ -1,6 +1,6 @@
 # brainfish-ai/webcrawl
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/brainfish-ai/webcrawl) · [官网](https://webcrawl.app) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brainfish-ai/webcrawl) · [官网](https://webcrawl.app) · 组织维护
 
 **给 AI agent 提供本地网页搜索抓取的 CLI/MCP 工具**
 
@@ -45,12 +45,12 @@ Webcrawl 是一个本地网页抓取工具，通过 MCP server 和 Agent Skills�
 ```mermaid
 xychart-beta
     title "brainfish-ai/webcrawl 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-12-02 15 → 2026-12-11 16（+1）
+2026-12-02 15 → 2026-12-12 17（+2）
 
 
 ---

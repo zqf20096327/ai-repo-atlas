@@ -1,6 +1,6 @@
 # MedX-PKU/OneEHR
 
-⭐ 10 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/MedX-PKU/OneEHR) · [官网](https://medx-pku.github.io/OneEHR/) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/MedX-PKU/OneEHR) · [官网](https://medx-pku.github.io/OneEHR/) · 组织维护 · 中文 README
 
 **EHR 纵向预测实验的 Python 一站式库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MedX-PKU/OneEHR 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-28", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-11 10（+0）
+2026-11-28 10 → 2026-12-12 11（+1）
 
 
 ---

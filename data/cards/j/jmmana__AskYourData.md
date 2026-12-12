@@ -1,6 +1,6 @@
 # jmmana/AskYourData
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jmmana/AskYourData) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmmana/AskYourData) · 个人维护
 
 **让业务人员用自然语言查询数据库的 AI 聊天（NL2SQL）**
 
@@ -46,12 +46,12 @@ AskYourData 是一个面向数据库自然语言问答的 AI 聊天应用：用�
 ```mermaid
 xychart-beta
     title "jmmana/AskYourData 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-10 8 → 2026-12-11 8（+0）
+2026-12-10 8 → 2026-12-12 8（+0）
 
 
 ---

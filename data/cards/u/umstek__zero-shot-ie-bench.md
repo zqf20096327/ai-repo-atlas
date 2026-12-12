@@ -1,6 +1,6 @@
 # umstek/zero-shot-ie-bench
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/umstek/zero-shot-ie-bench) · [官网](https://zsib.umstek.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/umstek/zero-shot-ie-bench) · [官网](https://zsib.umstek.com) · 个人维护
 
 **零样本信息抽取与分类基准：评测 88 个模型并公开榜单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "umstek/zero-shot-ie-bench 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-10-18", "2026-12-07", "2026-12-12"]
     y-axis "stars" 6 --> 11
     line [7, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-11 10（+3）
+2026-10-18 7 → 2026-12-12 10（+3）
 
 
 ---

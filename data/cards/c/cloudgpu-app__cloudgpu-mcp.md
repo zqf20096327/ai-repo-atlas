@@ -46,12 +46,12 @@ CloudGPU 以本地 stdio 与远程 Streamable HTTP 两种方式提供 MCP 服务
 ```mermaid
 xychart-beta
     title "cloudgpu-app/cloudgpu-mcp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bhavik-Jikadara/Content-Generation-Workflow 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-26", "2026-12-12"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-26 29 → 2026-12-11 29（+0）
+2026-11-26 29 → 2026-12-12 29（+0）
 
 
 ---

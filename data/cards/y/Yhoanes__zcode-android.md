@@ -1,6 +1,6 @@
 # Yhoanes/zcode-android
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/zcode-android) · [官网](https://yhoanes.github.io/zcode-android/) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/zcode-android) · [官网](https://yhoanes.github.io/zcode-android/) · 个人维护
 
 **在 Android 手机本地原生运行 ZCode 自主编程 agent 的 IDE**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yhoanes/zcode-android 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-04 3 → 2026-12-11 4（+1）
+2026-12-04 3 → 2026-12-12 6（+3）
 
 
 ---

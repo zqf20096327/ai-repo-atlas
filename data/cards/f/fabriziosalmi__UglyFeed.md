@@ -1,6 +1,6 @@
 # fabriziosalmi/UglyFeed
 
-⭐ 324 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/fabriziosalmi/UglyFeed) · [官网](https://fabriziosalmi.github.io/UglyFeed/) · 个人维护
+⭐ 324 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/fabriziosalmi/UglyFeed) · [官网](https://fabriziosalmi.github.io/UglyFeed/) · 个人维护
 
 **用 LLM 抓取、聚合、改写并发布 RSS 订阅源的应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fabriziosalmi/UglyFeed 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-09", "2026-12-12"]
     y-axis "stars" 322 --> 325
     line [324, 323, 324, 324]
 ```
 
-2026-11-12 324 → 2026-12-11 324（+0）
+2026-11-13 324 → 2026-12-12 324（+0）
 
 
 ---

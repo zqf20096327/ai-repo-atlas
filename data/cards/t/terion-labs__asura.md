@@ -1,6 +1,6 @@
 # terion-labs/asura
 
-⭐ 12 · C# · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/terion-labs/asura) · [官网](https://asura.sh/) · 组织维护
+⭐ 12 · C# · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/terion-labs/asura) · [官网](https://asura.sh/) · 组织维护
 
 **给开发者的桌面终端工作区：集成 AI agent、浏览器与开发工具面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "terion-labs/asura 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 12（+1）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

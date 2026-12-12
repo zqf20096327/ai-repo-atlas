@@ -1,6 +1,6 @@
 # OkbaBenatia/move-openlab-framework
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/OkbaBenatia/move-openlab-framework) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/OkbaBenatia/move-openlab-framework) · 个人维护
 
 **可持续交通优化实验的可复现框架：含 GUI/CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OkbaBenatia/move-openlab-framework 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-11 4（+1）
+2026-12-04 3 → 2026-12-12 4（+1）
 
 
 ---

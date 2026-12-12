@@ -1,6 +1,6 @@
 # swarmbaserecord93/FreqtradeEnhanced
 
-⭐ 587 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/swarmbaserecord93/FreqtradeEnhanced) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Windows 用户的加密货币交易机器人免配置发行包**
 
@@ -11,7 +11,7 @@ Freqtrade 加密货币交易机器人的非官方 Windows 打包发行，以安�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

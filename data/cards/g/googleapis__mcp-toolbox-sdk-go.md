@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox-sdk-go
 
-⭐ 62 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-go) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 62 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-go) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
 **Go SDK：让 Go 应用加载并调用 MCP Toolbox 管理的工具**
 
@@ -43,12 +43,12 @@ googleapis 维护的 MCP Toolbox 官方 Go SDK 集合，作为 MCP Toolbox 服�
 ```mermaid
 xychart-beta
     title "googleapis/mcp-toolbox-sdk-go 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-12 62 → 2026-12-11 62（+0）
+2026-11-13 62 → 2026-12-12 62（+0）
 
 
 ---

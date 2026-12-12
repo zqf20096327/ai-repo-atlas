@@ -1,6 +1,6 @@
 # ZumingHuang/awesome-ocr-resources
 
-⭐ 448 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 组织维护
+⭐ 449 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 组织维护
 
 **OCR 与 Document AI 资源策展清单：论文/数据集/模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZumingHuang/awesome-ocr-resources 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 440 --> 449
-    line [442, 441, 443, 444, 445, 447, 448, 448]
+    title "ZumingHuang/awesome-ocr-resources 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 440 --> 450
+    line [441, 443, 444, 445, 447, 448, 449]
 ```
 
-2026-11-12 442 → 2026-12-11 448（+6）
+2026-11-13 441 → 2026-12-12 449（+8）
 
 
 ---

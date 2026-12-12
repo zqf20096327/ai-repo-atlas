@@ -45,12 +45,12 @@ Project Elements 将 Entity-Component-System（ECS）架构与场景图结合，
 ```mermaid
 xychart-beta
     title "papagiannakis/Elements 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-12 37 → 2026-12-11 37（+0）
+2026-11-13 37 → 2026-12-12 37（+0）
 
 
 ---

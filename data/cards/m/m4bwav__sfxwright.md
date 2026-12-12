@@ -1,6 +1,6 @@
 # m4bwav/sfxwright
 
-⭐ 13 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
 
 **游戏/影视音效生产技能：AI agent 规划、合成、检测并记录来源**
 
@@ -46,12 +46,12 @@ sfxwright 是面向 AI 编码 agent 的技能包加一个 Python 标准库脚本
 ```mermaid
 xychart-beta
     title "m4bwav/sfxwright 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 14
-    line [6, 7, 8, 13, 13]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 15
+    line [6, 7, 8, 13, 14]
 ```
 
-2026-12-05 6 → 2026-12-11 13（+7）
+2026-12-05 6 → 2026-12-12 14（+8）
 
 
 ---

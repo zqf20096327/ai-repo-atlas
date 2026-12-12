@@ -46,12 +46,12 @@ Python 工具包，用几行代码构建 RAG 管线：经 MarkItDown 摄取 PDF/
 ```mermaid
 xychart-beta
     title "laxmimerit/RAGWire 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-12 51 → 2026-12-11 51（+0）
+2026-11-13 51 → 2026-12-12 51（+0）
 
 
 ---

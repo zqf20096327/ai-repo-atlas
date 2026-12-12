@@ -1,6 +1,6 @@
 # AyanamiiiRei/agent-interactive-terminal
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/AyanamiiiRei/agent-interactive-terminal) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AyanamiiiRei/agent-interactive-terminal) · 个人维护
 
 **让 LLM agent 与人共享同一终端会话的 PTY 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AyanamiiiRei/agent-interactive-terminal 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-12 4 → 2026-12-11 5（+1）
+2026-11-13 4 → 2026-12-12 5（+1）
 
 
 ---

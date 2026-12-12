@@ -1,6 +1,6 @@
 # skupperr/Prove-My-Point
 
-⭐ 61 · JavaScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/skupperr/Prove-My-Point) · [官网](https://prove-my-point.vercel.app) · 个人维护
+⭐ 65 · JavaScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/skupperr/Prove-My-Point) · [官网](https://prove-my-point.vercel.app) · 个人维护
 
 **基于学术论文检索的 RAG 问答 Web 助手，回答附引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skupperr/Prove-My-Point 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 54 --> 62
-    line [55, 56, 57, 58, 59, 60, 61, 61]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 54 --> 66
+    line [55, 56, 57, 58, 59, 60, 61, 65]
 ```
 
-2026-11-12 55 → 2026-12-11 61（+6）
+2026-11-13 55 → 2026-12-12 65（+10）
 
 
 ---

@@ -45,12 +45,12 @@ Python 库 Open-Lyrics：用 faster-whisper 转录音频，再调用 OpenAI/Anth
 ```mermaid
 xychart-beta
     title "zh-plus/openlrc 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 683 --> 686
     line [685, 684, 684]
 ```
 
-2026-11-12 685 → 2026-12-11 684（-1）
+2026-11-13 685 → 2026-12-12 684（-1）
 
 
 ---

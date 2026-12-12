@@ -1,6 +1,6 @@
 # vercel-labs/workflow-builder-template
 
-⭐ 1,254 · TypeScript · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/vercel-labs/workflow-builder-template) · [官网](https://workflow-builder.dev) · 组织维护
+⭐ 1,255 · TypeScript · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/vercel-labs/workflow-builder-template) · [官网](https://workflow-builder.dev) · 组织维护
 
 **可视化 AI 工作流自动化平台模板：拖拽搭建流程并生成代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vercel-labs/workflow-builder-template 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1237 --> 1255
-    line [1238, 1239, 1241, 1242, 1245, 1244, 1245, 1246, 1247, 1248, 1249, 1250, 1254, 1254]
+    title "vercel-labs/workflow-builder-template 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1238 --> 1256
+    line [1239, 1241, 1242, 1245, 1244, 1245, 1246, 1247, 1248, 1249, 1250, 1254, 1255]
 ```
 
-2026-11-12 1,238 → 2026-12-11 1,254（+16）
+2026-11-13 1,239 → 2026-12-12 1,255（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # edlontech/dsxir
 
-⭐ 14 · Elixir · MIT · 推送 2026-12-08 · [GitHub](https://github.com/edlontech/dsxir) · 个人维护
+⭐ 14 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/edlontech/dsxir) · 个人维护
 
 **给 Elixir 开发者的声明式 LM 编程框架（DSPy 移植）**
 
@@ -45,12 +45,12 @@ DSPy 的 Elixir 移植版，提供类型化签名（Signature）、可组合模�
 ```mermaid
 xychart-beta
     title "edlontech/dsxir 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 10 --> 15
     line [11, 14, 14]
 ```
 
-2026-12-09 11 → 2026-12-11 14（+3）
+2026-12-09 11 → 2026-12-12 14（+3）
 
 
 ---

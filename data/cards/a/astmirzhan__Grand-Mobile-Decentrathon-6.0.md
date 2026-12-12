@@ -45,12 +45,12 @@ locqa 对 Flutter ARB 翻译文件做质量检查：与源文件逐键对比，�
 ```mermaid
 xychart-beta
     title "astmirzhan/Grand-Mobile-Decentrathon-6.0 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-29 3 → 2026-12-11 4（+1）
+2026-11-29 3 → 2026-12-12 4（+1）
 
 
 ---

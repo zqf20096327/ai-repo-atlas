@@ -1,6 +1,6 @@
 # xavidop/genkitx-github
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/xavidop/genkitx-github) · [官网](https://xavidop.github.io/genkitx-github/) · 个人维护
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/xavidop/genkitx-github) · [官网](https://xavidop.github.io/genkitx-github/) · 个人维护
 
 **Firebase Genkit 的 GitHub Models 社区插件：接入 GitHub Models API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xavidop/genkitx-github 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-11-12 45 → 2026-12-11 44（-1）
+2026-11-13 45 → 2026-12-12 44（-1）
 
 
 ---

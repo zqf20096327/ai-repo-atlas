@@ -1,6 +1,6 @@
 # Oiltheexemplify/ai-crypto-signals
 
-⭐ 176 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Oiltheexemplify/ai-crypto-signals) · 个人维护
+⭐ 171 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Oiltheexemplify/ai-crypto-signals) · 个人维护
 
 **给加密交易者生成带置信度评分的本地模型交易信号**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Oiltheexemplify/ai-crypto-signals 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 175 --> 181
-    line [180, 177, 176, 176]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 170 --> 181
+    line [180, 177, 176, 171]
 ```
 
-2026-12-06 180 → 2026-12-11 176（-4）
+2026-12-06 180 → 2026-12-12 171（-9）
 
 
 ---

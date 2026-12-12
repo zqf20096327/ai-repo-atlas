@@ -1,6 +1,6 @@
 # ml-tooling/best-of-jupyter
 
-⭐ 1,249 · CC-BY-SA-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/ml-tooling/best-of-jupyter) · 组织维护
+⭐ 1,250 · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/ml-tooling/best-of-jupyter) · 组织维护
 
 **Jupyter 生态项目排名清单：300 个项目每周自动更新**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ml-tooling/best-of-jupyter 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 1247 --> 1250
-    line [1248, 1249, 1248, 1249, 1249]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 1247 --> 1251
+    line [1248, 1249, 1248, 1249, 1250]
 ```
 
-2026-11-12 1,248 → 2026-12-11 1,249（+1）
+2026-11-13 1,248 → 2026-12-12 1,250（+2）
 
 
 ---

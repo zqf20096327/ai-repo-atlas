@@ -1,6 +1,6 @@
 # mishka-group/mishka_cms
 
-⭐ 36 · Elixir · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mishka-group/mishka_cms) · [官网](https://mishka.tools/cms) · 组织维护
+⭐ 36 · Elixir · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mishka-group/mishka_cms) · [官网](https://mishka.tools/cms) · 组织维护
 
 **多租户实时 CMS：一次部署运行多个网站，带可视化建页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mishka-group/mishka_cms 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-12"]
     y-axis "stars" 29 --> 37
     line [30, 31, 33, 34, 36, 36]
 ```
 
-2026-11-12 30 → 2026-12-11 36（+6）
+2026-11-13 30 → 2026-12-12 36（+6）
 
 
 ---

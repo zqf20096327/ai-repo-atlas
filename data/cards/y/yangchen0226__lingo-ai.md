@@ -1,6 +1,6 @@
 # yangchen0226/lingo-ai
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yangchen0226/lingo-ai) · [官网](https://lingo.newpm.ai) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yangchen0226/lingo-ai) · [官网](https://lingo.newpm.ai) · 个人维护 · 中文 README
 
 **给产品经理托管 AI 生成的 HTML 原型，并提供批注、PRD 与 MCP 接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yangchen0226/lingo-ai 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 8]
 ```
 
-2026-12-09 4 → 2026-12-11 5（+1）
+2026-12-09 4 → 2026-12-12 8（+4）
 
 
 ---

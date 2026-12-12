@@ -1,6 +1,6 @@
 # nomie7/nano-banana-slides-prompter
 
-⭐ 73 · TypeScript · GPL-3.0 · 推送 2026-01-10 · [GitHub](https://github.com/nomie7/nano-banana-slides-prompter) · [官网](https://slides.jo3.ai) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · GPL-3.0 · 推送 2026-01-10 · [GitHub](https://github.com/nomie7/nano-banana-slides-prompter) · [官网](https://slides.jo3.ai) · 个人维护 · 中文 README
 
 **为 Nano Banana Pro Slides 生成优化 AI 提示词的 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nomie7/nano-banana-slides-prompter 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 71 --> 75
+    line [72, 73, 74]
 ```
 
-2026-11-12 72 → 2026-12-11 73（+1）
+2026-11-13 72 → 2026-12-12 74（+2）
 
 
 ---

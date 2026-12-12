@@ -1,6 +1,6 @@
 # benthecoder/yt-channels-DS-AI-ML-CS
 
-⭐ 1,737 · 推送 2026-07-19 · [GitHub](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS) · [官网](https://benthecoder.github.io/yt-channels-DS-AI-ML-CS/) · 个人维护
+⭐ 1,738 · 推送 2026-07-19 · [GitHub](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS) · [官网](https://benthecoder.github.io/yt-channels-DS-AI-ML-CS/) · 个人维护
 
 **数据科学与 AI 学习类 YouTube 频道清单（180+）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "benthecoder/yt-channels-DS-AI-ML-CS 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 1731 --> 1738
-    line [1732, 1733, 1734, 1732, 1733, 1735, 1736, 1737, 1737]
+    title "benthecoder/yt-channels-DS-AI-ML-CS 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 1731 --> 1739
+    line [1733, 1734, 1732, 1733, 1735, 1736, 1737, 1738]
 ```
 
-2026-11-12 1,732 → 2026-12-11 1,737（+5）
+2026-11-13 1,733 → 2026-12-12 1,738（+5）
 
 
 ---

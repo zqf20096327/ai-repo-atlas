@@ -1,6 +1,6 @@
 # qiantongtech/qKnow
 
-⭐ 303 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
+⭐ 304 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
 
 **面向企业的知识增强 AI agent 平台：知识库+知识图谱+可视化编排**
 
@@ -46,13 +46,13 @@ qKnow 是一个以知识增强为核心的开源 AI agent 平台，将文档与�
 
 ```mermaid
 xychart-beta
-    title "qiantongtech/qKnow 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 296 --> 304
-    line [297, 298, 299, 301, 300, 299, 300, 301, 302, 303, 303]
+    title "qiantongtech/qKnow 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 297 --> 305
+    line [298, 299, 301, 300, 299, 300, 301, 302, 303, 304]
 ```
 
-2026-11-12 297 → 2026-12-11 303（+6）
+2026-11-13 298 → 2026-12-12 304（+6）
 
 
 ---

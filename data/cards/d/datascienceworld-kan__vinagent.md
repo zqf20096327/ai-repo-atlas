@@ -1,6 +1,6 @@
 # datascienceworld-kan/vinagent
 
-⭐ 78 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/datascienceworld-kan/vinagent) · [官网](https://datascienceworld-kan.github.io/vinagent) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/datascienceworld-kan/vinagent) · [官网](https://datascienceworld-kan.github.io/vinagent) · 个人维护
 
 **构建智能 Agent 的 Python 库：工具、记忆、工作流、观测一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datascienceworld-kan/vinagent 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-11-12 76 → 2026-12-11 78（+2）
+2026-11-13 76 → 2026-12-12 79（+3）
 
 
 ---

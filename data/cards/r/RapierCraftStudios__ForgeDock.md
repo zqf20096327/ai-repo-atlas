@@ -1,6 +1,6 @@
 # RapierCraftStudios/ForgeDock
 
-⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
+⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
 
 **用 Claude Code 把 GitHub issue 自主变成已合并 PR 的流水线**
 
@@ -46,12 +46,12 @@ ForgeDock 是一个编排层：每条 GitHub issue 进入一个 lane，由 build
 ```mermaid
 xychart-beta
     title "RapierCraftStudios/ForgeDock 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-12"]
     y-axis "stars" 115 --> 120
     line [119, 117, 118, 117, 116, 116]
 ```
 
-2026-11-12 119 → 2026-12-11 116（-3）
+2026-11-13 119 → 2026-12-12 116（-3）
 
 
 ---

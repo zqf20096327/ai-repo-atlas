@@ -1,6 +1,6 @@
 # shubh-techie/AeglysAI
 
-⭐ 42 · Python · 推送 2026-11-02 · [GitHub](https://github.com/shubh-techie/AeglysAI) · 个人维护
+⭐ 41 · Python · 推送 2026-11-02 · [GitHub](https://github.com/shubh-techie/AeglysAI) · 个人维护
 
 **实验性自适应授权研究平台：RBAC/ABAC/风险分级决策与行为异常检测探索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shubh-techie/AeglysAI 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-12"]
     y-axis "stars" 40 --> 45
-    line [44, 42, 41, 42, 42]
+    line [44, 42, 41, 42, 41]
 ```
 
-2026-11-12 44 → 2026-12-11 42（-2）
+2026-11-13 44 → 2026-12-12 41（-3）
 
 
 ---

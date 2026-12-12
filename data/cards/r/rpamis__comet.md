@@ -1,10 +1,10 @@
 # rpamis/comet
 
-⭐ 3,338 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rpamis/comet) · [官网](https://docs.comet.rpamis.com) · 组织维护 · 中文 README
+⭐ 3,341 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rpamis/comet) · [官网](https://docs.comet.rpamis.com) · 组织维护 · 中文 README
 
-**面向 agent 的可恢复长任务工作流与 Skill 平台**
+**给 agent 的可恢复长任务工作流与 Skill 平台，含评测**
 
-Comet 是面向 agent 的可恢复长时任务工作流与 Skill 平台：提供 Native（强模型自由规划）与 Classic（OpenSpec+Superpowers 五阶段治理）两条工作流，通过 SDK 组合工具与 Skill、支持用户确认、结果校验与中断恢复，任务状态存于项目内可跨会话续跑；附带 Supervisor Changes 多 agent 并行交付、Personal/Project Memory、Dashboard，以及基于 Rubric、Pass@k、Pass^k 的 Skill 评测。以 npm 包分发，纯 Node.js 运行时支持 Windows/macOS/Linux。
+面向使用 Codex、Claude Code 等 agent 平台的开发者，把想法变成经评测的工作流。核心机制：Native 与 Classic 两条工作流（后者为 OpenSpec + Superpowers 五阶段状态机）、可恢复的任务状态存于项目目录、纯 Node.js 运行时免 Bash/WSL、SDK 编排 Skill 与工具并持久化执行记录、Supervisor Change 以 DAG 拆分多 agent 并行交付、Rubric/Pass@k/Pass^k 评测，另提供 Dashboard 与记忆/知识管理。以 npm 包分发。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Comet 是面向 agent 的可恢复长时任务工作流与 Skill 平台：提供
 
 ## 能力要点
 
-- 可恢复长任务工作流：状态存于项目，中断或换会话后可续跑
-- Native/Classic 双工作流，配置驱动统一入口 /comet
-- Supervisor Changes 将目标拆为 DAG 子变更，多 agent 在隔离 worktree 实现并按序集成
-- Comet Eval 用 Rubric、Pass@k、Pass^k 对 Skill 打分，支持接入 LangSmith
+- 可恢复长任务工作流：状态存项目目录，中断或换会话后可续
+- 纯 Node.js 运行时，Windows/macOS/Linux 无需 Bash 或 WSL
+- Comet Eval 用 Rubric、Pass@k、Pass^k 对 Skill 打分
+- SDK（JavaScript/TypeScript）编排工具、Skill、用户确认与子流程
 
 ## 适用场景
 
-- 把需求到验收归档的开发任务交给 agent 分阶段推进
-- 在多个 agent 会话间保持任务状态并中断续跑
-- 为自己的 Skill 建立可复现的评测与迭代流程
-- 沉淀个人偏好与项目知识供后续任务复用
+- 从需求到验收归档跑通开发任务的 agent 工作流
+- 复杂需求拆分为多个 agent 在隔离 worktree 并行实现与集成
+- 为自建 Skill 做系统化评测与迭代
+- 跨任务保留个人偏好与项目知识供后续会话复用
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `模型评测` `Agent 框架` · 领域:Agent 开发
+`多智能体` `模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L61: **Comet is a resumable long-running task workflow and Skill platform for agents.**
-> L76: > - **Comet SDK**: Combine tools, Skills, user confirmation, parallel tasks, and subflows through public JavaScript
-> L103: - **Composable Skill Runtime SDK** — `@rpamis/comet/runtime` orchestrates Skill/tool steps, approval, outcome vali
+> L52: **Comet is a resumable long-running task workflow and Skill platform for agents.**
+> L94: - **Composable Skill Runtime SDK** — `@rpamis/comet/runtime` orchestrates Skill/tool steps, approval, outcome valid
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rpamis/comet 星数(近 23 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3290 --> 3342
-    line [3294, 3295, 3298, 3299, 3298, 3303, 3306, 3305, 3307, 3311, 3313, 3316, 3322, 3324, 3322, 3326, 3330, 3332, 3333, 3335, 3336, 3338, 3338]
+    title "rpamis/comet 星数(近 22 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3291 --> 3345
+    line [3295, 3298, 3299, 3298, 3303, 3306, 3305, 3307, 3311, 3313, 3316, 3322, 3324, 3322, 3326, 3330, 3332, 3333, 3335, 3336, 3338, 3341]
 ```
 
-2026-11-12 3,294 → 2026-12-11 3,338（+44）
+2026-11-13 3,295 → 2026-12-12 3,341（+46）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ec8b89486bcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `334978b47584` · [字段定义](../../DATASET.md)*

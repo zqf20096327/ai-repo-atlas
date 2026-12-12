@@ -46,12 +46,12 @@ reef 是一个 Rust CLI，在自有服务器上用 microsandbox microVM 运行 O
 ```mermaid
 xychart-beta
     title "skalenetwork/microsandbox-reef 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-12 26 → 2026-12-11 27（+1）
+2026-11-13 26 → 2026-12-12 27（+1）
 
 
 ---

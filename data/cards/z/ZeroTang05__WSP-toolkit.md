@@ -1,6 +1,6 @@
 # ZeroTang05/WSP-toolkit
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/ZeroTang05/WSP-toolkit) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/ZeroTang05/WSP-toolkit) · 个人维护
 
 **给 AI 客户端与研究者的权重空间编程工具集：检查、编辑、评估开源模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZeroTang05/WSP-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 4（+1）
 
 
 ---

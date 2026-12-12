@@ -1,6 +1,6 @@
 # PFund-Software-Ltd/pfund
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.pfund.ai) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.pfund.ai) · 组织维护
 
 **面向个人交易者的 ML 算法交易框架：回测到实盘一体**
 
@@ -46,12 +46,12 @@ Python 算法交易框架，覆盖向量化回测、事件驱动回测、模拟�
 ```mermaid
 xychart-beta
     title "PFund-Software-Ltd/pfund 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-12 69 → 2026-12-11 69（+0）
+2026-11-13 69 → 2026-12-12 69（+0）
 
 
 ---

@@ -44,12 +44,12 @@ NESC 3505《Neural Data Science》课程的教科书源码仓库，内容覆盖�
 ```mermaid
 xychart-beta
     title "neural-data-science/NESC_3505_textbook 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-11-12 141 → 2026-12-11 141（+0）
+2026-11-13 141 → 2026-12-12 141（+0）
 
 
 ---

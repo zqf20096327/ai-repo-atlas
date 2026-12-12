@@ -45,12 +45,12 @@ Node.js CLI 工具：监视代码库中以 @ai 开头的注释（如 // @ai fix 
 ```mermaid
 xychart-beta
     title "joseferben/hands-please 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-12 32 → 2026-12-11 32（+0）
+2026-11-13 32 → 2026-12-12 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ynnyh/jarvis-write
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/ynnyh/jarvis-write) · [官网](https://ynnyh.github.io/jarvis-write/) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ynnyh/jarvis-write) · [官网](https://ynnyh.github.io/jarvis-write/) · 个人维护 · 中文 README
 
 **面向长篇网文作者的 AI 小说创作系统：控制层包裹 LLM，管事实、伏笔、大纲与文风**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ynnyh/jarvis-write 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-12 16 → 2026-12-11 15（-1）
+2026-11-13 16 → 2026-12-12 15（-1）
 
 
 ---

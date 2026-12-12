@@ -1,6 +1,6 @@
 # gaffo/jorb
 
-⭐ 17 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gaffo/jorb) · [官网](https://pkg.go.dev/github.com/gaffo/jorb) · 个人维护
+⭐ 17 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gaffo/jorb) · [官网](https://pkg.go.dev/github.com/gaffo/jorb) · 个人维护
 
 **给 Go 开发者的单机批处理/工作流引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gaffo/jorb 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-09 17 → 2026-12-11 17（+0）
+2026-12-09 17 → 2026-12-12 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # DelosLiang/masse
 
-⭐ 13 · Python · 推送 2025-12-15 · [GitHub](https://github.com/DelosLiang/masse) · [官网](https://arxiv.org/abs/2510.11004) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给结构工程师：LLM 多智能体自动化规范解读与验算流程**
 

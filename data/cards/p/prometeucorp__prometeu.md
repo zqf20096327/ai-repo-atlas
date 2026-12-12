@@ -1,6 +1,6 @@
 # prometeucorp/prometeu
 
-⭐ 66 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/prometeucorp/prometeu) · [官网](https://prometeu.co) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/prometeucorp/prometeu) · [官网](https://prometeu.co) · 个人维护
 
 **让开发者并行运行多个 CLI 编码 agent 的桌面管理端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "prometeucorp/prometeu 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-05", "2026-12-12"]
     y-axis "stars" 65 --> 68
     line [66, 67, 66, 66]
 ```
 
-2026-11-12 66 → 2026-12-11 66（+0）
+2026-11-13 66 → 2026-12-12 66（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # barbarabax/sonora-studio
 
-⭐ 44 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/barbarabax/sonora-studio) · [官网](https://barichord.com) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/barbarabax/sonora-studio) · [官网](https://barichord.com) · 个人维护
 
 **面向音乐创作者的本地优先 AI 音乐工作室界面**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "barbarabax/sonora-studio 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-23", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 33 --> 45
-    line [34, 36, 37, 38, 39, 40, 43, 44, 44]
+    title "barbarabax/sonora-studio 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-23", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 35 --> 46
+    line [36, 37, 38, 39, 40, 43, 44, 45]
 ```
 
-2026-11-12 34 → 2026-12-11 44（+10）
+2026-11-13 36 → 2026-12-12 45（+9）
 
 
 ---

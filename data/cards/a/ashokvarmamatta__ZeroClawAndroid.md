@@ -1,6 +1,6 @@
 # ashokvarmamatta/ZeroClawAndroid
 
-⭐ 17 · Kotlin · MIT · 推送 2026-05-04 · [GitHub](https://github.com/ashokvarmamatta/ZeroClawAndroid) · 个人维护
+⭐ 16 · Kotlin · MIT · 推送 2026-05-04 · [GitHub](https://github.com/ashokvarmamatta/ZeroClawAndroid) · 个人维护
 
 **Android 常驻 AI agent 应用：手机 24/7 连接聊天平台与多 LLM**
 
@@ -46,12 +46,12 @@ Kotlin/Compose 编写的 Android 前台服务应用，后台 24/7 运行 AI agen
 ```mermaid
 xychart-beta
     title "ashokvarmamatta/ZeroClawAndroid 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 16（-1）
 
 
 ---

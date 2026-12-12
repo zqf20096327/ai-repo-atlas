@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY-WorldPlay
 
-⭐ 1,645 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Tencent-Hunyuan/HY-WorldPlay) · [官网](https://3d-models.hunyuan.tencent.com/world/) · 组织维护 · 中文 README
+⭐ 1,646 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Tencent-Hunyuan/HY-WorldPlay) · [官网](https://3d-models.hunyuan.tencent.com/world/) · 组织维护 · 中文 README
 
 **腾讯开源的实时交互式 3D 世界模型，输入图像/文本生成可操作视频**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/HY-WorldPlay 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1625 --> 1646
-    line [1626, 1627, 1628, 1629, 1630, 1634, 1637, 1636, 1639, 1640, 1641, 1645, 1645]
+    title "Tencent-Hunyuan/HY-WorldPlay 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1626 --> 1647
+    line [1627, 1628, 1629, 1630, 1634, 1637, 1636, 1639, 1640, 1641, 1645, 1646]
 ```
 
-2026-11-12 1,626 → 2026-12-11 1,645（+19）
+2026-11-13 1,627 → 2026-12-12 1,646（+19）
 
 
 ---

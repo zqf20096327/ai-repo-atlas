@@ -1,6 +1,6 @@
 # Liquid4All/docs
 
-⭐ 34 · MDX · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Liquid4All/docs) · [官网](https://docs.liquid.ai) · 组织维护
+⭐ 34 · MDX · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Liquid4All/docs) · [官网](https://docs.liquid.ai) · 组织维护
 
 **Liquid AI LFM 开放权重模型的官方文档库**
 
@@ -45,12 +45,12 @@ Liquid AI 的官方文档仓库，托管于 docs.liquid.ai，内容覆盖在笔�
 ```mermaid
 xychart-beta
     title "Liquid4All/docs 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 33 --> 36
     line [34, 35, 34, 35, 34, 34]
 ```
 
-2026-11-12 34 → 2026-12-11 34（+0）
+2026-11-13 34 → 2026-12-12 34（+0）
 
 
 ---

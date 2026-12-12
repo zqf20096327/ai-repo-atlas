@@ -1,6 +1,6 @@
 # day50-dev/sidechat
 
-⭐ 103 · Shell · MIT · 推送 2026-11-04 · [GitHub](https://github.com/day50-dev/sidechat) · [官网](https://day50.dev) · 组织维护
+⭐ 103 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/day50-dev/sidechat) · [官网](https://day50.dev) · 组织维护
 
 **给终端用户的 tmux 内 LLM 对话面板：在问题发生处诊断**
 
@@ -46,12 +46,12 @@ DAY50 套件中的 tmux AI 助手：以 LLM 对话面板形式附着于 tmux，�
 ```mermaid
 xychart-beta
     title "day50-dev/sidechat 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 102 --> 104
     line [103, 103]
 ```
 
-2026-11-12 103 → 2026-12-11 103（+0）
+2026-11-13 103 → 2026-12-12 103（+0）
 
 
 ---

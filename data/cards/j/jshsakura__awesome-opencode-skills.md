@@ -1,6 +1,6 @@
 # jshsakura/awesome-opencode-skills
 
-⭐ 35 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/jshsakura/awesome-opencode-skills) · [官网](https://github.com/VoltAgent/awesome-codex-subagents) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/jshsakura/awesome-opencode-skills) · [官网](https://github.com/VoltAgent/awesome-codex-subagents) · 个人维护
 
 **给 OpenCode 用户的 176+ 开发向 Codex 子代理技能移植集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jshsakura/awesome-opencode-skills 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-20", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-12 31 → 2026-12-11 35（+4）
+2026-11-13 31 → 2026-12-12 36（+5）
 
 
 ---

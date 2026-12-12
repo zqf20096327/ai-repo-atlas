@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 95,256 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 95,327 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**自托管的编码 agent 控制中心：管理多 agent 与自动化**
+**自托管 coding agent 控制中心：运行与管理多个编码 agent**
 
-Agent Canvas 是面向开发者的自托管控制中心，用于启动与编码 agent 的对话并自动化日常任务（如生成报告推送 Slack、拆解 GitHub issue 为任务）。默认本地运行，可连接多个 agent 后端（Docker、VM、公司基础设施或 OpenHands Cloud）。开箱运行 OpenHands agent，也支持通过 ACP 协议接入第三方 agent。提供四种安装方式：npm 全局安装、Docker 沙箱、多 Docker 沙箱、源码运行；Node.js 24+ 与 uv 为前置条件。
+Agent Canvas 是一个自托管的开发者控制中心，用于启动对话和自动化日常任务，如生成发布到 Slack 的报告、将 GitHub issue 分解为任务。默认在本地运行，可连接多个 agent 后端（本地、Docker 容器、VM、公司基础设施），开箱即用 OpenHands agent，也可接入 Claude Code、Codex、Gemini CLI 等 ACP 兼容第三方 agent。提供 npm 包与 Docker 镜像安装方式，支持定时与 webhook 触发的自动化工作流。
 
 ## 筛选速览
 
@@ -26,39 +26,39 @@ Agent Canvas 是面向开发者的自托管控制中心，用于启动与编码 
 
 ## 能力要点
 
-- 支持 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 或任意 ACP 兼容 agent
-- 后端可在本地、Docker、VM、云端间切换
-- 自动化工作流可集成 Slack、GitHub、Linear、Notion，按计划或 webhook 触发
-- OpenHands Agent Server 提供单机运行多 agent 的 REST API
+- 支持运行 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 等 ACP 兼容 agent
+- 本地、Docker、VM、云端等多种后端环境间切换
+- 定时或 webhook 触发的自动化，集成 Slack/GitHub/Linear/Notion
+- 支持接入任意 LLM
 
 ## 适用场景
 
-- 把编码 agent 部署为团队共享的代码审查与依赖更新服务
-- 定时或按 webhook 事件自动执行日常开发任务
-- 在本地与云后端之间切换管理多个 agent 会话
+- 自托管管理团队和个人的编码 agent 会话
+- 配置定时或事件触发的 agent 自动化任务
+- 在多台机器/后端之间切换使用不同 agent
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `代码审查` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
-> L6:  Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and clou
-> L37: |**Use with any agent**|Use with OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any agent with Agent-Clien
+> L24: OpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer co
+> L197: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OpenHands/OpenHands 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 93150 --> 95447
-    line [93341, 93421, 93467, 93523, 93606, 93665, 93759, 93846, 93922, 93962, 94075, 94165, 94336, 94414, 94461, 94498, 94557, 94647, 94745, 94820, 94891, 94949, 95020, 95105, 95256, 95256]
+    title "OpenHands/OpenHands 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 93231 --> 95517
+    line [93421, 93467, 93523, 93606, 93665, 93759, 93846, 93922, 93962, 94075, 94165, 94336, 94414, 94461, 94498, 94557, 94647, 94745, 94820, 94891, 94949, 95020, 95105, 95256, 95327]
 ```
 
-2026-11-12 93,341 → 2026-12-11 95,256（+1,915）
+2026-11-13 93,421 → 2026-12-12 95,327（+1,906）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `688f53d00f9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a482711f1380` · [字段定义](../../DATASET.md)*

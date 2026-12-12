@@ -1,6 +1,6 @@
 # NieLingfeng/Nautilus
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NieLingfeng/Nautilus) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/NieLingfeng/Nautilus) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加跨会话记忆与多会话协作的插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NieLingfeng/Nautilus 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 6（+0）
 
 
 ---

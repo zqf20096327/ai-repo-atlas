@@ -1,6 +1,6 @@
 # atharvotech/FreeDeepseekAPI-EN
 
-⭐ 111 · JavaScript · NOASSERTION · 推送 2026-09-06 · [GitHub](https://github.com/atharvotech/FreeDeepseekAPI-EN) · [官网](https://instagram.com/atharvotech) · 组织维护 · 中文 README
+⭐ 114 · JavaScript · NOASSERTION · 推送 2026-09-06 · [GitHub](https://github.com/atharvotech/FreeDeepseekAPI-EN) · [官网](https://instagram.com/atharvotech) · 组织维护 · 中文 README
 
 **将 DeepSeek 网页聊天封装为本地 OpenAI 兼容 API 的代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "atharvotech/FreeDeepseekAPI-EN 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 73 --> 114
-    line [76, 77, 86, 94, 95, 96, 97, 98, 103, 104, 105, 107, 108, 111, 111]
+    title "atharvotech/FreeDeepseekAPI-EN 星数(近 14 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 74 --> 117
+    line [77, 86, 94, 95, 96, 97, 98, 103, 104, 105, 107, 108, 111, 114]
 ```
 
-2026-11-12 76 → 2026-12-11 111（+35）
+2026-11-13 77 → 2026-12-12 114（+37）
 
 
 ---

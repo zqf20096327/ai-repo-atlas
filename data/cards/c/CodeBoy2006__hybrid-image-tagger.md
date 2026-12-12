@@ -1,6 +1,6 @@
 # CodeBoy2006/hybrid-image-tagger
 
-⭐ 24 · Python · 推送 2026-07-17 · [GitHub](https://github.com/CodeBoy2006/hybrid-image-tagger) · 个人维护
+⭐ 23 · Python · 推送 2026-07-17 · [GitHub](https://github.com/CodeBoy2006/hybrid-image-tagger) · 个人维护
 
 **混合 WD Tagger 与 VLM 为图像数据集批量生成描述标签的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CodeBoy2006/hybrid-image-tagger 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 23（-1）
 
 
 ---

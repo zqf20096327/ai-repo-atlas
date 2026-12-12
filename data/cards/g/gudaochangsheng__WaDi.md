@@ -1,6 +1,6 @@
 # gudaochangsheng/WaDi
 
-⭐ 126 · Python · 推送 2026-05-26 · [GitHub](https://github.com/gudaochangsheng/WaDi) · [官网](https://gudaochangsheng.github.io/WaDi-Page/) · 组织维护 · 中文 README
+⭐ 126 · Python · 推送 2026-12-11 · [GitHub](https://github.com/gudaochangsheng/WaDi) · [官网](https://gudaochangsheng.github.io/WaDi-Page/) · 组织维护 · 中文 README
 
 **给科研/开发者：一步图像生成的扩散蒸馏训练框架**
 
@@ -46,12 +46,12 @@ CVPR 2026 论文的官方 PyTorch 实现：提出 LoRaD 低秩旋转适配器建
 ```mermaid
 xychart-beta
     title "gudaochangsheng/WaDi 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 121 --> 130
     line [129, 128, 127, 126, 124, 122, 126, 126]
 ```
 
-2026-11-12 129 → 2026-12-11 126（-3）
+2026-11-13 129 → 2026-12-12 126（-3）
 
 
 ---

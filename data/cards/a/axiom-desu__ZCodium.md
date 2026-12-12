@@ -1,6 +1,6 @@
 # axiom-desu/ZCodium
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/axiom-desu/ZCodium) · [官网](https://axiom-desu.github.io/ZCodium/) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/axiom-desu/ZCodium) · [官网](https://axiom-desu.github.io/ZCodium/) · 个人维护 · 中文 README
 
 **ZCode AI 编程工作台的社区 fork：补全官方包独有功能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "axiom-desu/ZCodium 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-09", "2026-12-12"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 37, 36, 37, 38, 38]
 ```
 
-2026-11-12 36 → 2026-12-11 38（+2）
+2026-11-13 36 → 2026-12-12 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jeremieLouvaert/ComfyUI-Darkroom
 
-⭐ 143 · Python · 推送 2026-11-15 · [GitHub](https://github.com/jeremieLouvaert/ComfyUI-Darkroom) · 个人维护
+⭐ 143 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremieLouvaert/ComfyUI-Darkroom) · 个人维护
 
 **ComfyUI 调色与胶片模拟节点套件：59 个节点、161 种胶片**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeremieLouvaert/ComfyUI-Darkroom 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 132 --> 144
-    line [133, 134, 135, 137, 138, 139, 140, 141, 143, 143]
+    title "jeremieLouvaert/ComfyUI-Darkroom 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 133 --> 144
+    line [134, 135, 137, 138, 139, 140, 141, 143, 143]
 ```
 
-2026-11-12 133 → 2026-12-11 143（+10）
+2026-11-13 134 → 2026-12-12 143（+9）
 
 
 ---

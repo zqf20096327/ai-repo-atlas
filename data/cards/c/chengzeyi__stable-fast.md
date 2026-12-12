@@ -1,6 +1,6 @@
 # chengzeyi/stable-fast
 
-⭐ 1,305 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chengzeyi/stable-fast) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=stable-fast) · 个人维护
+⭐ 1,304 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chengzeyi/stable-fast) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=stable-fast) · 个人维护
 
 **NVIDIA GPU 上 HuggingFace Diffusers 的推理优化框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chengzeyi/stable-fast 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1303 --> 1306
-    line [1305, 1304, 1305, 1305]
+    line [1305, 1304, 1305, 1304]
 ```
 
-2026-11-23 1,305 → 2026-12-11 1,305（+0）
+2026-11-23 1,305 → 2026-12-12 1,304（-1）
 
 
 ---

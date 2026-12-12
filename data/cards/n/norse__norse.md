@@ -1,6 +1,6 @@
 # norse/norse
 
-⭐ 829 · Python · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/norse/norse) · [官网](https://norse.github.io/norse/) · 组织维护
+⭐ 830 · Python · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/norse/norse) · [官网](https://norse.github.io/norse/) · 组织维护
 
 **在 PyTorch 中构建脉冲神经网络（SNN）的深度学习库**
 
@@ -46,12 +46,12 @@ Norse 是一个扩展 PyTorch 的脉冲神经网络（SNN）库：提供生物�
 ```mermaid
 xychart-beta
     title "norse/norse 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 826 --> 830
-    line [827, 828, 827, 828, 829, 829]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 826 --> 831
+    line [827, 828, 827, 828, 829, 830]
 ```
 
-2026-11-12 827 → 2026-12-11 829（+2）
+2026-11-13 827 → 2026-12-12 830（+3）
 
 
 ---

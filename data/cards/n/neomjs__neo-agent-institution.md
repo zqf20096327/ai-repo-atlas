@@ -1,6 +1,6 @@
 # neomjs/neo-agent-institution
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/neomjs/neo-agent-institution) · [官网](https://neomjs.com/) · 组织维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/neomjs/neo-agent-institution) · [官网](https://neomjs.com/) · 组织维护
 
 **AI agent 团队的运营驾驶舱：查看与管控 agent 舰队**
 
@@ -45,12 +45,12 @@ Neo.mjs 组织的 Agent Institution 是面向操作员（operator）的 Web 应�
 ```mermaid
 xychart-beta
     title "neomjs/neo-agent-institution 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

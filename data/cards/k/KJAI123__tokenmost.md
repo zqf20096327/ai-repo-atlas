@@ -1,6 +1,6 @@
 # KJAI123/tokenmost
 
-⭐ 4 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/KJAI123/tokenmost) · [官网](https://tokenmost.com) · 个人维护 · 中文 README
+⭐ 4 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/KJAI123/tokenmost) · [官网](https://tokenmost.com) · 个人维护 · 中文 README
 
 **为开发者聚合各平台大模型免费额度与折扣码情报**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KJAI123/tokenmost 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-11 4（+1）
+2026-12-09 3 → 2026-12-12 4（+1）
 
 
 ---

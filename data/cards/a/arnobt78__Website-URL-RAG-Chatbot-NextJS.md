@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arnobt78/Website-URL-RAG-Chatbot-NextJS 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-11"]
+    title "arnobt78/Website-URL-RAG-Chatbot-NextJS 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23, 23]
+    line [24, 23, 23]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 24 → 2026-12-12 23（-1）
 
 
 ---

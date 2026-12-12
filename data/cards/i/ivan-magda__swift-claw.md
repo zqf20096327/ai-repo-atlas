@@ -1,6 +1,6 @@
 # ivan-magda/swift-claw
 
-⭐ 17 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ivan-magda/swift-claw) · [官网](https://swift-claw.ivanmagda.dev) · 个人维护
+⭐ 17 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ivan-magda/swift-claw) · [官网](https://swift-claw.ivanmagda.dev) · 个人维护
 
 **单二进制 Swift 常驻个人 AI 助手，经 Telegram 交互**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ivan-magda/swift-claw 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-07", "2026-12-12"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-12 15 → 2026-12-11 17（+2）
+2026-11-13 15 → 2026-12-12 17（+2）
 
 
 ---

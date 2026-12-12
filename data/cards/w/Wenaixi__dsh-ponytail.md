@@ -1,6 +1,6 @@
 # Wenaixi/dsh-ponytail
 
-⭐ 60 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
+⭐ 62 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
 
 **DSH 插件：将 ponytail 懒人 senior 模式移植到 DeepSeek Harness**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wenaixi/dsh-ponytail 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 44 --> 61
-    line [45, 46, 47, 49, 50, 51, 52, 54, 55, 56, 57, 58, 60, 60]
+    title "Wenaixi/dsh-ponytail 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 45 --> 63
+    line [46, 47, 49, 50, 51, 52, 54, 55, 56, 57, 58, 60, 62]
 ```
 
-2026-11-12 45 → 2026-12-11 60（+15）
+2026-11-13 46 → 2026-12-12 62（+16）
 
 
 ---

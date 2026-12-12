@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,204 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,235 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**AI 笔记与知识库应用：Evernote/Obsidian 替代，全平台同步**
+**给个人知识管理者的开源笔记库，可免费用 Cloudflare 部署**
 
-开源三栏式（目录树·列表·编辑器）笔记与知识库工作区，支持富文本/Markdown 双模式编辑、白板、思维导图、Mermaid 图表与海报笔记；通过 Cloudflare Workers 免费额度或 Docker 自托管部署，提供 macOS/Windows/Linux/Android/iOS 客户端与 Chrome/Edge/Firefox 网页剪藏扩展，内置 20+ 平台结构化解析与 Evernote/Obsidian/Notion 等迁移导入。AI 部分包括侧栏助手（BYOK 接 OpenAI/Anthropic/Gemini 等端点）、对话式生成表格/思维导图/信息图、音视频转录，以及原生 MCP/ACP 协议供外部 Agent 读写笔记。
+开源的笔记与知识库工作区，保留三栏布局（目录树·笔记列表·编辑器），支持富文本与 Markdown 双模式编辑、白板、思维导图、Mermaid 图表与海报笔记。提供全平台客户端与浏览器剪藏扩展，可从 Evernote、Obsidian、Notion 等迁移数据。AI 侧提供侧边栏助手（BYOK，兼容 OpenAI/Anthropic/Gemini 及自定义端点）、内置 Remote MCP 与桌面 ACP 协议、音视频转写。可部署在 Cloudflare 免费额度或通过 Docker 自托管。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 三栏工作流 + 富文本/Markdown 双模式编辑，支持 10,000+ 笔记规模
-- Cloudflare 免费额度或 Docker 两种部署方式，无服务器也可运行
-- 内置 Remote MCP 与桌面 ACP，外部 Agent 可按白名单权限读写笔记
-- 20+ 平台网页剪藏解析与 Evernote/Obsidian/Notion/SiYuan 一键迁移
+- Cloudflare 免费额度或 Docker 两种部署路径，无服务器也可运行
+- 内置 Remote MCP（全局/按笔记本白名单权限）与桌面 ACP 驱动本地 Agent
+- 20+ 平台结构化剪藏解析器与 Evernote/Obsidian/Notion 等一键迁移
+- 富文本/Markdown 双模式编辑、无限层级目录与全文搜索
 
 ## 适用场景
 
-- 替代 Evernote/Obsidian 做多设备云同步笔记
-- 把微信公众号聊天记录、网页文章、播客归档进知识库
-- 让 Claude Code 等 Agent 通过 MCP 读写个人笔记
-- 零成本在 Cloudflare 上自托管私人知识库
+- 自托管一个多端同步的个人知识库
+- 把网页文章和小红书/B站等内容剪藏进笔记
+- 让跨设备 AI Agent 通过 MCP 直接读写我的笔记
+- 从 Evernote/Obsidian/Joplin 迁移旧笔记与附件
 
 ## 场景标签
 
-`知识库管理` `文档解析` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
-> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
 > L83: |**AI & Agent Collaboration**|• **Companion AI Assistant & BYOK**: Sidebar AI for summaries, proofreading, translat
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tianma-if/edgeever 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3120 --> 4302
-    line [3218, 3231, 3243, 3252, 3278, 3328, 3392, 3436, 3458, 3475, 3495, 3524, 3559, 3605, 3666, 3732, 3801, 3846, 3872, 3918, 3989, 4030, 4069, 4133, 4204, 4204]
+    title "tianma-if/edgeever 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3131 --> 4335
+    line [3231, 3243, 3252, 3278, 3328, 3392, 3436, 3458, 3475, 3495, 3524, 3559, 3605, 3666, 3732, 3801, 3846, 3872, 3918, 3989, 4030, 4069, 4133, 4204, 4235]
 ```
 
-2026-11-12 3,218 → 2026-12-11 4,204（+986）
+2026-11-13 3,231 → 2026-12-12 4,235（+1,004）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5674e1f3d35e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `622ff6084173` · [字段定义](../../DATASET.md)*

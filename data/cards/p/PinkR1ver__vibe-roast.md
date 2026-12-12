@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PinkR1ver/vibe-roast 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    title "PinkR1ver/vibe-roast 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
 ```
 
-2026-11-12 44 → 2026-12-11 45（+1）
+2026-11-13 45 → 2026-12-12 45（+0）
 
 
 ---

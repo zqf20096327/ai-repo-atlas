@@ -1,10 +1,10 @@
 # openai/mcp-extensions
 
-⭐ 1,216 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/openai/mcp-extensions) · 组织维护
+⭐ 1,216 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openai/mcp-extensions) · 组织维护
 
-**为 ChatGPT 构建 MCP 插件扩展的 SDK，含侧边栏入口、文件查看器等能力**
+**为开发者扩展 MCP 以构建 ChatGPT 原生插件**
 
-OpenAI 官方的 MCP Extensions 项目：在 MCP 协议之上添加 ChatGPT 专属能力，使开发者能构建像原生功能一样的插件。支持的扩展包括侧边栏入口、自定义文件查看器、Composer 内资源提及、含缩略图选择的扩展表单。提供 TypeScript（@openai/mcp-extensions）与 Python（openai-mcp-extensions）SDK，配合 docs/spec.md、patterns.md 与 Bits & Bolts 示例源码使用；插件构建可借助 Codex 中的 @Plugin Creator。Apache 2.0 许可。
+OpenAI 发布的 MCP 扩展规范与 SDK，在 MCP 协议上增加 ChatGPT 专属能力，使开发者构建的应用可作为插件呈现于 ChatGPT 中。扩展能力包括侧边栏入口、自定义文件类型查看器、composer 中搜索插件资源并引用、以及缩略图选择式扩展表单。提供 TypeScript（@openai/mcp-extensions）与 Python（openai-mcp-extensions）SDK，附示例应用 Bits & Bolts 的源码作为集成参考，规范与最佳实践文档分别位于 docs/spec.md 与 docs/patterns.md。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ OpenAI 官方的 MCP Extensions 项目：在 MCP 协议之上添加 ChatGPT 专�
 
 ## 能力要点
 
-- 为 MCP 添加 ChatGPT 专属扩展能力（侧边栏入口、文件处理器、composer 提及、扩展表单）
-- 提供 TypeScript 与 Python SDK
-- 附带规范文档、模式指南与 Bits & Bolts 实例源码
+- 在 MCP 协议上定义 ChatGPT 专属扩展（侧边栏入口、文件处理器、composer mentions、扩展表单）
+- 提供 TypeScript 与 Python 双语言 SDK
+- 附 Bits & Bolts 示例应用源码展示实际集成方式
+- 提供 spec/patterns/CHANGELOG 文档跟踪扩展规范与 API 变更
 
 ## 适用场景
 
-- 为自己的 MCP 插件添加 ChatGPT 原生感 UI 扩展
-- 让用户从 ChatGPT 侧边栏直接打开我的应用
-- 在 Composer 中让用户搜索并引用插件资源
+- 将自有应用接入 ChatGPT 侧边栏入口
+- 在 ChatGPT 中渲染自定义文件类型查看器
+- 让用户在 composer 中搜索并引用插件资源
 
 ## 场景标签
 
@@ -44,14 +45,14 @@ OpenAI 官方的 MCP Extensions 项目：在 MCP 协议之上添加 ChatGPT 专�
 
 ```mermaid
 xychart-beta
-    title "openai/mcp-extensions 星数(近 18 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 1171 --> 1220
-    line [1175, 1185, 1189, 1194, 1197, 1198, 1200, 1201, 1204, 1207, 1208, 1209, 1211, 1212, 1213, 1214, 1216, 1216]
+    title "openai/mcp-extensions 星数(近 17 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 1182 --> 1219
+    line [1185, 1189, 1194, 1197, 1198, 1200, 1201, 1204, 1207, 1208, 1209, 1211, 1212, 1213, 1214, 1216, 1216]
 ```
 
-2026-11-12 1,175 → 2026-12-11 1,216（+41）
+2026-11-13 1,185 → 2026-12-12 1,216（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d2e050d6ea85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e1c61d6e551b` · [字段定义](../../DATASET.md)*

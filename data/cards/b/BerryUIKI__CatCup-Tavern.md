@@ -1,6 +1,6 @@
 # BerryUIKI/CatCup-Tavern
 
-⭐ 83 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/BerryUIKI/CatCup-Tavern) · [官网](https://berryuiki.github.io/CatCup-Tavern/) · 个人维护 · 中文 README
+⭐ 84 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/BerryUIKI/CatCup-Tavern) · [官网](https://berryuiki.github.io/CatCup-Tavern/) · 个人维护 · 中文 README
 
 **兼容 SillyTavern 格式的本地优先 AI 角色扮演客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerryUIKI/CatCup-Tavern 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 0 --> 90
-    line [7, 12, 19, 35, 42, 52, 64, 72, 82, 83, 83]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 0 --> 91
+    line [7, 12, 19, 35, 42, 52, 64, 72, 82, 83, 84]
 ```
 
-2026-11-22 7 → 2026-12-11 83（+76）
+2026-11-22 7 → 2026-12-12 84（+77）
 
 
 ---

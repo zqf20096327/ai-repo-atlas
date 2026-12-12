@@ -1,6 +1,6 @@
 # FiammettaC/AI-for-Chemical-Engineers
 
-⭐ 98 · Jupyter Notebook · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/FiammettaC/AI-for-Chemical-Engineers) · 组织维护
+⭐ 99 · Jupyter Notebook · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/FiammettaC/AI-for-Chemical-Engineers) · 组织维护
 
 **面向化学工程师的 7 周 Python 与 AI 实践课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FiammettaC/AI-for-Chemical-Engineers 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 96 --> 99
-    line [97, 98, 98]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 96 --> 100
+    line [97, 98, 99]
 ```
 
-2026-11-12 97 → 2026-12-11 98（+1）
+2026-11-13 97 → 2026-12-12 99（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AbdulAhad-2005/Osprey
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/AbdulAhad-2005/Osprey) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/AbdulAhad-2005/Osprey) · 个人维护
 
 **带可选 LLM 层的 AI 渗透测试平台（侦察/漏洞/利用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AbdulAhad-2005/Osprey 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

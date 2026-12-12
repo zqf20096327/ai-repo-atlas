@@ -1,6 +1,6 @@
 # JawherKl/sentinel-ai
 
-⭐ 14 · Go · 推送 2026-12-05 · [GitHub](https://github.com/JawherKl/sentinel-ai) · [官网](https://sentinel-ai-nine.vercel.app) · 个人维护
+⭐ 18 · Go · 推送 2026-12-05 · [GitHub](https://github.com/JawherKl/sentinel-ai) · [官网](https://sentinel-ai-nine.vercel.app) · 个人维护
 
 **给开发者的 AI 安全扫描与代码助手（Go 后端 API）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/sentinel-ai 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-06", "2026-12-12"]
+    y-axis "stars" 13 --> 19
+    line [14, 18]
 ```
 
-2026-12-06 14 → 2026-12-11 14（+0）
+2026-12-06 14 → 2026-12-12 18（+4）
 
 
 ---

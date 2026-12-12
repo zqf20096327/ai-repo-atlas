@@ -1,6 +1,6 @@
 # lsjsj92/keras_basic
 
-⭐ 49 · Jupyter Notebook · 推送 2026-03-11 · [GitHub](https://github.com/lsjsj92/keras_basic) · 个人维护
+⭐ 48 · Jupyter Notebook · 推送 2026-03-11 · [GitHub](https://github.com/lsjsj92/keras_basic) · 个人维护
 
 **Keras 深度学习基础教学示例集（韩文）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lsjsj92/keras_basic 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 47 --> 50
+    line [49, 48]
 ```
 
-2026-11-12 49 → 2026-12-11 49（+0）
+2026-11-13 49 → 2026-12-12 48（-1）
 
 
 ---

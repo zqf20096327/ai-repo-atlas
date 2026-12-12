@@ -1,6 +1,6 @@
 # Soba-noodl/qualia
 
-⭐ 10 · TypeScript · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Soba-noodl/qualia) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Soba-noodl/qualia) · 组织维护
 
 **面向设计团队的 AI UX 审计工具：截图生成评分与改进建议**
 
@@ -45,12 +45,12 @@ Vite/React 网页应用加 Figma 插件，后端为 Supabase。用户创建项�
 ```mermaid
 xychart-beta
     title "Soba-noodl/qualia 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

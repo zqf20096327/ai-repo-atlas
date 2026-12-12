@@ -1,6 +1,6 @@
 # langchain-ai/langchain-aws
 
-⭐ 355 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/langchain-aws) · 组织维护
+⭐ 355 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langchain-ai/langchain-aws) · 组织维护
 
 **为 LangChain/LangGraph 提供 AWS 服务集成组件的 Python 库**
 
@@ -45,12 +45,12 @@ LangChain 官方团队维护的 monorepo，发布三个 PyPI 包：langchain-aws
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-aws 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-22", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-22", "2026-11-27", "2026-12-12"]
     y-axis "stars" 352 --> 356
     line [354, 353, 354, 355, 355]
 ```
 
-2026-11-12 354 → 2026-12-11 355（+1）
+2026-11-13 354 → 2026-12-12 355（+1）
 
 
 ---

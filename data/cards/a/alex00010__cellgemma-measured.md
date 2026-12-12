@@ -1,6 +1,6 @@
 # alex00010/cellgemma-measured
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alex00010/cellgemma-measured) · [官网](https://huggingface.co/google/cellgemma-e4b/discussions/30) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alex00010/cellgemma-measured) · [官网](https://huggingface.co/google/cellgemma-e4b/discussions/30) · 个人维护
 
 **对 google/cellgemma-e4b 的 37 项可复现实测声明与 17 项撤回记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alex00010/cellgemma-measured 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

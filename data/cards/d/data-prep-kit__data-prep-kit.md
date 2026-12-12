@@ -1,6 +1,6 @@
 # data-prep-kit/data-prep-kit
 
-⭐ 975 · HTML · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/data-prep-kit/data-prep-kit) · [官网](https://data-prep-kit.github.io/data-prep-kit/) · 组织维护
+⭐ 976 · HTML · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/data-prep-kit/data-prep-kit) · [官网](https://data-prep-kit.github.io/data-prep-kit/) · 组织维护
 
 **面向 LLM 应用的非结构化数据预处理框架（清洗/转换/丰富）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "data-prep-kit/data-prep-kit 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 966 --> 976
-    line [969, 968, 967, 968, 969, 971, 972, 973, 975, 975]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 966 --> 977
+    line [969, 968, 967, 968, 969, 971, 972, 973, 975, 976]
 ```
 
-2026-11-12 969 → 2026-12-11 975（+6）
+2026-11-13 969 → 2026-12-12 976（+7）
 
 
 ---

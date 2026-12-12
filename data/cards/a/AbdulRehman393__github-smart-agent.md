@@ -45,12 +45,12 @@ Python 编写的 AI 开发者工具：输入 GitHub 仓库地址后，解析并�
 ```mermaid
 xychart-beta
     title "AbdulRehman393/github-smart-agent 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 17（+0）
 
 
 ---

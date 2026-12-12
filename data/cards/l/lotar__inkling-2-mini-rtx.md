@@ -1,6 +1,6 @@
 # lotar/inkling-2-mini-rtx
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lotar/inkling-2-mini-rtx) · 个人维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lotar/inkling-2-mini-rtx) · 个人维护
 
 **在单张 RTX 5090/PRO 6000 上本地运行 Inkling-2-Mini 的完整推理配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lotar/inkling-2-mini-rtx 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 51 --> 64
-    line [52, 63, 63]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 51 --> 65
+    line [52, 63, 64]
 ```
 
-2026-12-09 52 → 2026-12-11 63（+11）
+2026-12-09 52 → 2026-12-12 64（+12）
 
 
 ---

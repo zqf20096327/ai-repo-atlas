@@ -1,6 +1,6 @@
 # john-rocky/swift-litert-lm
 
-⭐ 31 · Swift · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/john-rocky/swift-litert-lm) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 32 · Swift · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/john-rocky/swift-litert-lm) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **开发者在 iPhone 上以 Swift 包形式运行 Gemma 等端侧模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/swift-litert-lm 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    line [32, 31, 32]
 ```
 
-2026-11-12 32 → 2026-12-11 31（-1）
+2026-11-13 32 → 2026-12-12 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # konic-labs/kubic
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/konic-labs/kubic) · [官网](https://konic.io) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/konic-labs/kubic) · [官网](https://konic.io) · 组织维护
 
 **面向团队/企业的终端 AI 编程代理，可控可撤销**
 
@@ -45,12 +45,12 @@ Konic 开源的终端编码代理（TUI，Node 22.19+）：用户自选模型（
 ```mermaid
 xychart-beta
     title "konic-labs/kubic 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-12 35 → 2026-12-11 34（-1）
+2026-11-13 35 → 2026-12-12 34（-1）
 
 
 ---

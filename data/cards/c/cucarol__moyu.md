@@ -1,6 +1,6 @@
 # cucarol/moyu
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cucarol/moyu) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cucarol/moyu) · 个人维护 · 中文 README
 
 **让 AI agent 在 3D 像素牌桌上自动与你玩游戏的插件**
 
@@ -46,12 +46,12 @@ moyu（意为"摸鱼"）是 Claude Code / DeepSeek Harness 的插件：用户说
 ```mermaid
 xychart-beta
     title "cucarol/moyu 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-12 3 → 2026-12-11 4（+1）
+2026-11-13 3 → 2026-12-12 4（+1）
 
 
 ---

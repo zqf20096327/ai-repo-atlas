@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "doITmagic/rag-code-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    title "doITmagic/rag-code-mcp 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
 ```
 
-2026-11-12 55 → 2026-12-11 56（+1）
+2026-11-13 56 → 2026-12-12 56（+0）
 
 
 ---

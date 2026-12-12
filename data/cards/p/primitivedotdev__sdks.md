@@ -1,6 +1,6 @@
 # primitivedotdev/sdks
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/primitivedotdev/sdks) · [官网](https://www.primitive.dev/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/primitivedotdev/sdks) · [官网](https://www.primitive.dev/) · 组织维护
 
 **面向 AI agent 的邮件平台 Primitive 官方多语言 SDK 与 CLI**
 
@@ -45,12 +45,12 @@ Primitive（收发邮件平台，面向 AI agent）官方 SDK 的 monorepo，由
 ```mermaid
 xychart-beta
     title "primitivedotdev/sdks 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

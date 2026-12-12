@@ -43,12 +43,12 @@ Pixel Perception 团队开源的 Python 库 pixion，附带 hue-picker 额外工
 ```mermaid
 xychart-beta
     title "saurabheights/Pixion 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 17（+0）
 
 
 ---

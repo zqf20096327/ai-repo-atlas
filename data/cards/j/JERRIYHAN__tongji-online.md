@@ -1,6 +1,6 @@
 # JERRIYHAN/tongji-online
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/JERRIYHAN/tongji-online) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/JERRIYHAN/tongji-online) · 个人维护 · 中文 README
 
 **同济学生的 AI 技能包：自然语言查询校园服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JERRIYHAN/tongji-online 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

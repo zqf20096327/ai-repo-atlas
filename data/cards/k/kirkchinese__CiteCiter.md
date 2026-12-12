@@ -46,13 +46,13 @@ CiteCiter 是 DeepSeek Harness（DSH）的插件，面向想理解 Agent 工作�
 
 ```mermaid
 xychart-beta
-    title "kirkchinese/CiteCiter 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-02", "2026-12-04", "2026-12-11"]
+    title "kirkchinese/CiteCiter 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-04", "2026-12-12"]
     y-axis "stars" 42 --> 46
-    line [44, 43, 44, 45, 45]
+    line [43, 44, 45, 45]
 ```
 
-2026-11-12 44 → 2026-12-11 45（+1）
+2026-11-13 43 → 2026-12-12 45（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # bobmatnyc/trusty-tools
 
-⭐ 24 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bobmatnyc/trusty-tools) · [官网](https://trustytools.dev) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bobmatnyc/trusty-tools) · [官网](https://trustytools.dev) · 个人维护
 
 **Rust 编写的 AI 开发者工具集：代码搜索、记忆、分析、PR 审查与多 agent 编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bobmatnyc/trusty-tools 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-02", "2026-12-12"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-12 22 → 2026-12-11 24（+2）
+2026-11-13 22 → 2026-12-12 24（+2）
 
 
 ---

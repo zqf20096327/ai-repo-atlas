@@ -46,12 +46,12 @@ Radicalbit 维护的 AI 模型监控平台，面向在生产环境中运行机�
 ```mermaid
 xychart-beta
     title "radicalbit/radicalbit-ai-monitoring 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-12 92 → 2026-12-11 92（+0）
+2026-11-13 92 → 2026-12-12 92（+0）
 
 
 ---

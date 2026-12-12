@@ -1,6 +1,6 @@
 # anneschuth/claude-threads
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/anneschuth/claude-threads) · [官网](https://claude-threads.run) · 个人维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anneschuth/claude-threads) · [官网](https://claude-threads.run) · 个人维护
 
 **在 Slack/Mattermost 中运行 Claude Code 会话的团队聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anneschuth/claude-threads 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-11-12 47 → 2026-12-11 48（+1）
+2026-11-13 47 → 2026-12-12 48（+1）
 
 
 ---

@@ -43,12 +43,12 @@ SSW 公司开发的 GPT 问答机器人：用 OpenAI embeddings 检索匹配的 
 ```mermaid
 xychart-beta
     title "SSWConsulting/SSW.Rules.GPT 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 24（+0）
 
 
 ---

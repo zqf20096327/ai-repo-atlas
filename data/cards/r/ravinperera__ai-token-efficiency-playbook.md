@@ -1,6 +1,6 @@
 # ravinperera/ai-token-efficiency-playbook
 
-⭐ 21 · Python · 推送 2026-12-07 · [GitHub](https://github.com/ravinperera/ai-token-efficiency-playbook) · 个人维护
+⭐ 21 · Python · 推送 2026-12-10 · [GitHub](https://github.com/ravinperera/ai-token-efficiency-playbook) · 个人维护
 
 **降低 AI 编程代理 token 消耗的即用指令与工作流手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ravinperera/ai-token-efficiency-playbook 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-12 20 → 2026-12-11 21（+1）
+2026-11-13 20 → 2026-12-12 21（+1）
 
 
 ---

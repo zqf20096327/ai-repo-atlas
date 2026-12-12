@@ -1,6 +1,6 @@
 # b0dea/cockpit
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/b0dea/cockpit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为多编码代理统一环境与守则的 CLI：一套配置驱动 Claude Code、Codex、OpenCode**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -45,12 +45,12 @@ Chainstack 团队开源的独立 CLI，用于在 Solana 上的 pump.fun 发币�
 ```mermaid
 xychart-beta
     title "chainstacklabs/pumpfun-cli 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 24（+0）
 
 
 ---

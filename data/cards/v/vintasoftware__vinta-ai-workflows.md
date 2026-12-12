@@ -1,6 +1,6 @@
 # vintasoftware/vinta-ai-workflows
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vintasoftware/vinta-ai-workflows) · [官网](https://vintasoftware.github.io/vinta-ai-workflows/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vintasoftware/vinta-ai-workflows) · [官网](https://vintasoftware.github.io/vinta-ai-workflows/) · 组织维护
 
 **向项目注入 AI 工作流引导技能与多厂商配置的 npm CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vintasoftware/vinta-ai-workflows 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "vintasoftware/vinta-ai-workflows 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

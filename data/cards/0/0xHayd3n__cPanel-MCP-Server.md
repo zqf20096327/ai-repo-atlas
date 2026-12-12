@@ -1,6 +1,6 @@
 # 0xHayd3n/cPanel-MCP-Server
 
-⭐ 27 · TypeScript · 推送 2026-09-10 · [GitHub](https://github.com/0xHayd3n/cPanel-MCP-Server) · 个人维护
+⭐ 28 · TypeScript · 推送 2026-09-10 · [GitHub](https://github.com/0xHayd3n/cPanel-MCP-Server) · 个人维护
 
 **让 AI 助手通过 MCP 管理 cPanel 主机账户的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xHayd3n/cPanel-MCP-Server 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-12 26 → 2026-12-11 27（+1）
+2026-11-13 26 → 2026-12-12 28（+2）
 
 
 ---

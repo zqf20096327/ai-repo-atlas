@@ -1,6 +1,6 @@
 # spitfireuptown/datalinkx
 
-⭐ 400 · Java · NOASSERTION · 推送 2026-06-29 · [GitHub](https://github.com/spitfireuptown/datalinkx) · 个人维护 · 中文 README
+⭐ 401 · Java · NOASSERTION · 推送 2026-06-29 · [GitHub](https://github.com/spitfireuptown/datalinkx) · 个人维护 · 中文 README
 
 **异构数据源同步系统：MySQL/ES/HTTP/Oracle 间全量与增量流转**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spitfireuptown/datalinkx 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 377 --> 402
-    line [379, 380, 381, 379, 380, 400, 400]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 377 --> 403
+    line [379, 380, 381, 379, 380, 400, 401]
 ```
 
-2026-11-12 379 → 2026-12-11 400（+21）
+2026-11-13 379 → 2026-12-12 401（+22）
 
 
 ---

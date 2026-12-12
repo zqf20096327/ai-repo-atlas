@@ -1,6 +1,6 @@
 # volcengine/volcengine-agent-toolkit
 
-⭐ 46 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
 
 **给 AI coding agent 用的火山引擎云资源管理技能市场**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "volcengine/volcengine-agent-toolkit 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 29 --> 47
-    line [30, 31, 34, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 46]
+    title "volcengine/volcengine-agent-toolkit 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 30 --> 48
+    line [31, 34, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47]
 ```
 
-2026-11-12 30 → 2026-12-11 46（+16）
+2026-11-13 31 → 2026-12-12 47（+16）
 
 
 ---

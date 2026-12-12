@@ -1,6 +1,6 @@
 # nvidia-holoscan/holohub
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/nvidia-holoscan/holohub) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nvidia-holoscan/holohub) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
 
 **NVIDIA Holoscan 生态的中央项目注册与索引仓库**
 
@@ -47,12 +47,12 @@ HoloHub 作为 Holoscan 生态的中央注册表，连接 SDK、应用、教程�
 ```mermaid
 xychart-beta
     title "nvidia-holoscan/holohub 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-26", "2026-12-12"]
     y-axis "stars" 245 --> 249
     line [246, 247, 248, 248]
 ```
 
-2026-11-12 246 → 2026-12-11 248（+2）
+2026-11-13 246 → 2026-12-12 248（+2）
 
 
 ---

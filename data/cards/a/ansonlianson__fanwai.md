@@ -1,6 +1,6 @@
 # ansonlianson/fanwai
 
-⭐ 9 · Swift · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ansonlianson/fanwai) · [官网](https://fanwai.xyz) · 个人维护 · 中文 README
+⭐ 9 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ansonlianson/fanwai) · [官网](https://fanwai.xyz) · 个人维护 · 中文 README
 
 **iPhone 歌曲溯源 App：从正在听的歌找原曲、翻唱与出处**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ansonlianson/fanwai 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 10
     line [3, 9, 9]
 ```
 
-2026-12-03 3 → 2026-12-11 9（+6）
+2026-12-03 3 → 2026-12-12 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # FirebaseExtended/FriendlyMeals-Android
 
-⭐ 28 · Kotlin · 推送 2026-11-18 · [GitHub](https://github.com/FirebaseExtended/FriendlyMeals-Android) · [官网](https://www.youtube.com/playlist?list=PLl-K7zZEsYLnfwBe4WgEw9ao0J0N1LYDR) · 组织维护
+⭐ 29 · Kotlin · 推送 2026-11-18 · [GitHub](https://github.com/FirebaseExtended/FriendlyMeals-Android) · [官网](https://www.youtube.com/playlist?list=PLl-K7zZEsYLnfwBe4WgEw9ao0J0N1LYDR) · 组织维护
 
 **Firebase Android 示例应用：演示集成 Firebase AI Logic 等 Firebase 功能**
 
@@ -46,12 +46,12 @@ Firebase 官方 quickstart 示例应用（配合 Firebase Fundamentals 视频系
 ```mermaid
 xychart-beta
     title "FirebaseExtended/FriendlyMeals-Android 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-12 25 → 2026-12-11 28（+3）
+2026-11-13 25 → 2026-12-12 29（+4）
 
 
 ---

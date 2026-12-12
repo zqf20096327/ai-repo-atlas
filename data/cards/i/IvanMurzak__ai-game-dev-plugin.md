@@ -1,6 +1,6 @@
 # IvanMurzak/ai-game-dev-plugin
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IvanMurzak/ai-game-dev-plugin) · [官网](https://ai-game.dev) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IvanMurzak/ai-game-dev-plugin) · [官网](https://ai-game.dev) · 个人维护
 
 **让 AI 编码代理创建并驱动 Unity/Unreal/Godot 项目开发的插件与技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IvanMurzak/ai-game-dev-plugin 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-09 10 → 2026-12-11 11（+1）
+2026-12-09 10 → 2026-12-12 12（+2）
 
 
 ---

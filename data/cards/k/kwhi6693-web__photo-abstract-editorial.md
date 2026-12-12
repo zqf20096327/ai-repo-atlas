@@ -1,6 +1,6 @@
 # kwhi6693-web/photo-abstract-editorial
 
-⭐ 139 · Python · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/kwhi6693-web/photo-abstract-editorial) · 个人维护 · 中文 README
+⭐ 140 · Python · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/kwhi6693-web/photo-abstract-editorial) · 个人维护 · 中文 README
 
 **把照片转成忠实于原图的编辑式艺术作品的 Agent Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kwhi6693-web/photo-abstract-editorial 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 129 --> 140
-    line [130, 131, 132, 133, 135, 136, 139, 139]
+    title "kwhi6693-web/photo-abstract-editorial 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 130 --> 141
+    line [131, 132, 133, 135, 136, 139, 140]
 ```
 
-2026-11-12 130 → 2026-12-11 139（+9）
+2026-11-13 131 → 2026-12-12 140（+9）
 
 
 ---

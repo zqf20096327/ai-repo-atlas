@@ -1,6 +1,6 @@
 # jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide
 
-⭐ 19 · 推送 2026-12-08 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 35 · 推送 2026-12-08 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **CoreGold USDT 虚拟卡的开卡与云算力付款教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 18 --> 36
+    line [19, 35]
 ```
 
-2026-12-10 19 → 2026-12-11 19（+0）
+2026-12-10 19 → 2026-12-12 35（+16）
 
 
 ---

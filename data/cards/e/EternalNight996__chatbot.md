@@ -46,12 +46,12 @@ Windows 桌面控制台（Tauri 2 + Python sidecar），把多个 QQ 机器人�
 ```mermaid
 xychart-beta
     title "EternalNight996/chatbot 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-07 5 → 2026-12-11 5（+0）
+2026-12-07 5 → 2026-12-12 5（+0）
 
 
 ---

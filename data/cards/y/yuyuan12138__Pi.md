@@ -1,6 +1,6 @@
 # yuyuan12138/Pi
 
-⭐ 3 · TypeScript · 推送 2026-11-14 · [GitHub](https://github.com/yuyuan12138/Pi) · [官网](https://yuyuan12138.github.io/2026/11/09/pi-agent-architecture/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/yuyuan12138/Pi) · [官网](https://yuyuan12138.github.io/2026/11/09/pi-agent-architecture/) · 个人维护 · 中文 README
 
 **个人 AI 工作舰队操作系统：一个路由会话调度数十个 AI 工作者**
 
@@ -46,12 +46,12 @@ PiAgents 是基于 Pi 框架的个人 AI 工作者协调系统：主路由会话
 ```mermaid
 xychart-beta
     title "yuyuan12138/Pi 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-11 3（+0）
+2026-11-25 3 → 2026-12-12 3（+0）
 
 
 ---

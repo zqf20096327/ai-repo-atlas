@@ -1,6 +1,6 @@
 # huanweide/storyloom-ai
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/huanweide/storyloom-ai) · [官网](https://huanweide.github.io/storyloom-ai/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/huanweide/storyloom-ai) · [官网](https://huanweide.github.io/storyloom-ai/) · 个人维护 · 中文 README
 
 **本地优先的 AI 长篇网文写作与互动游戏本桌面工坊**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huanweide/storyloom-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-10 13 → 2026-12-11 13（+0）
+2026-12-10 13 → 2026-12-12 14（+1）
 
 
 ---

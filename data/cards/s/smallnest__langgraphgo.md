@@ -1,6 +1,6 @@
 # smallnest/langgraphgo
 
-⭐ 311 · Go · MIT · 推送 2026-07-16 · [GitHub](https://github.com/smallnest/langgraphgo) · [官网](https://lango.rpcx.io) · 个人维护 · 中文 README
+⭐ 312 · Go · MIT · 推送 2026-07-16 · [GitHub](https://github.com/smallnest/langgraphgo) · [官网](https://lango.rpcx.io) · 个人维护 · 中文 README
 
 **Go 语言的 LangGraph 风格 agent 工作流框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "smallnest/langgraphgo 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 309 --> 313
-    line [310, 311, 312, 311, 311]
+    title "smallnest/langgraphgo 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 310 --> 313
+    line [311, 312, 311, 312]
 ```
 
-2026-11-12 310 → 2026-12-11 311（+1）
+2026-11-13 311 → 2026-12-12 312（+1）
 
 
 ---

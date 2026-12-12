@@ -1,6 +1,6 @@
 # FishCodeTech/ctf-agent-benchmark
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-03-14 · [GitHub](https://github.com/FishCodeTech/ctf-agent-benchmark) · 组织维护 · 中文 README
+⭐ 24 · Python · GPL-3.0 · 推送 2026-03-14 · [GitHub](https://github.com/FishCodeTech/ctf-agent-benchmark) · 组织维护 · 中文 README
 
 **评估 LLM Agent 在 CTF 安全挑战中攻防能力的竞赛平台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "FishCodeTech/ctf-agent-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 24（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # manufosela/karajan-code
 
-⭐ 43 · JavaScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
+⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
 
 **给 AI 编码代理装上治理层：TDD 优先、跨 AI 审查与 git 门禁**
 
@@ -46,13 +46,13 @@ Karajan 是运行在 AI 编码代理之上的开发治理环境：它为代理�
 
 ```mermaid
 xychart-beta
-    title "manufosela/karajan-code 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    title "manufosela/karajan-code 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 41 --> 47
+    line [42, 43, 46]
 ```
 
-2026-11-12 41 → 2026-12-11 43（+2）
+2026-11-13 42 → 2026-12-12 46（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # labsai/EDDI
 
-⭐ 416 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
+⭐ 421 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
 **自托管 AI agent 管理服务器：运行、限制、审批并审计每一步**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "labsai/EDDI 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 390 --> 418
-    line [392, 393, 394, 393, 394, 416, 416]
+    title "labsai/EDDI 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 391 --> 423
+    line [393, 394, 393, 394, 416, 421]
 ```
 
-2026-11-12 392 → 2026-12-11 416（+24）
+2026-11-13 393 → 2026-12-12 421（+28）
 
 
 ---

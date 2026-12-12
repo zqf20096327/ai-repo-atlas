@@ -1,6 +1,6 @@
 # The-FinAI/PIXIU
 
-⭐ 898 · Jupyter Notebook · MIT · 推送 2026-10-08 · [GitHub](https://github.com/The-FinAI/PIXIU) · [官网](https://huggingface.co/collections/TheFinAI/finben-and-pixiu-english-financial-evaluation-658f515911f68f12ea193194) · 组织维护 · 中文 README
+⭐ 899 · Jupyter Notebook · MIT · 推送 2026-10-08 · [GitHub](https://github.com/The-FinAI/PIXIU) · [官网](https://huggingface.co/collections/TheFinAI/finben-and-pixiu-english-financial-evaluation-658f515911f68f12ea193194) · 组织维护 · 中文 README
 
 **金融领域 LLM 评测基准、指令数据集与微调模型的开放资源**
 
@@ -45,13 +45,13 @@ PIXIU 聚合三大组件：FinBen 金融语言理解与预测评测基准（覆�
 
 ```mermaid
 xychart-beta
-    title "The-FinAI/PIXIU 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 894 --> 899
-    line [896, 895, 896, 895, 896, 897, 898, 898]
+    title "The-FinAI/PIXIU 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 894 --> 900
+    line [895, 896, 895, 896, 897, 898, 899]
 ```
 
-2026-11-12 896 → 2026-12-11 898（+2）
+2026-11-13 895 → 2026-12-12 899（+4）
 
 
 ---

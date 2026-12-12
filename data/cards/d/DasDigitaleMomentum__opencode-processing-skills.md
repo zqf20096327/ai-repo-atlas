@@ -1,6 +1,6 @@
 # DasDigitaleMomentum/opencode-processing-skills
 
-⭐ 61 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/DasDigitaleMomentum/opencode-processing-skills) · [官网](https://www.das-digitale-momentum.de/en/open-source/#opencode-processing-skills) · 个人维护
+⭐ 61 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DasDigitaleMomentum/opencode-processing-skills) · [官网](https://www.das-digitale-momentum.de/en/open-source/#opencode-processing-skills) · 个人维护
 
 **面向 OpenCode/Codex/Claude Code 的结构化 AI 辅助开发技能与模板集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DasDigitaleMomentum/opencode-processing-skills 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-12 61 → 2026-12-11 61（+0）
+2026-11-13 61 → 2026-12-12 61（+0）
 
 
 ---

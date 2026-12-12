@@ -1,6 +1,6 @@
 # openvaffel/openvaffel
 
-⭐ 20 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
 
 **让本地大模型把一句话描述变成 macOS/Windows 桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "openvaffel/openvaffel 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 15 --> 21
     line [16, 17, 19, 20, 20]
 ```
 
-2026-12-04 16 → 2026-12-11 20（+4）
+2026-12-04 16 → 2026-12-12 20（+4）
 
 
 ---

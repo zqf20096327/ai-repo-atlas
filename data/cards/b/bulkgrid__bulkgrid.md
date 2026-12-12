@@ -1,6 +1,6 @@
 # bulkgrid/bulkgrid
 
-⭐ 91 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/bulkgrid/bulkgrid) · [官网](https://bulkgrid.com) · 组织维护
+⭐ 91 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/bulkgrid/bulkgrid) · [官网](https://bulkgrid.com) · 组织维护
 
 **为应用与 AI agent 提供网页搜索、抓取与索引检索的开发者工具**
 
@@ -47,12 +47,12 @@ Bulkgrid 是一个托管型 Web 数据平台的公共开发者工具仓库，能
 ```mermaid
 xychart-beta
     title "bulkgrid/bulkgrid 星数(近 8 点)"
-    x-axis ["2026-10-24", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-10-25", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-12"]
     y-axis "stars" 0 --> 103
     line [3, 66, 60, 94, 91, 92, 91, 91]
 ```
 
-2026-10-24 3 → 2026-12-11 91（+88）
+2026-10-25 3 → 2026-12-12 91（+88）
 
 
 ---

@@ -1,6 +1,6 @@
 # fitchmultz/pi-posthorse
 
-⭐ 298 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
+⭐ 297 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
 **为 Pi 编码 agent 提供无摘要的上下文滚动续接**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fitchmultz/pi-posthorse 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 286 --> 299
-    line [287, 288, 289, 288, 289, 295, 297, 298, 298]
+    title "fitchmultz/pi-posthorse 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 287 --> 299
+    line [288, 289, 288, 289, 295, 297, 298, 297]
 ```
 
-2026-11-12 287 → 2026-12-11 298（+11）
+2026-11-13 288 → 2026-12-12 297（+9）
 
 
 ---

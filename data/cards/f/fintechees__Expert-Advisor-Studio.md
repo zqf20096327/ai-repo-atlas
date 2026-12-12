@@ -1,6 +1,6 @@
 # fintechees/Expert-Advisor-Studio
 
-⭐ 367 · JavaScript · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/fintechees/Expert-Advisor-Studio) · [官网](https://www.fintechee.com/web-trader/) · 组织维护 · 中文 README
+⭐ 367 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/fintechees/Expert-Advisor-Studio) · [官网](https://www.fintechee.com/web-trader/) · 组织维护 · 中文 README
 
 **浏览器端外汇/加密 EA（交易机器人）开发与自动交易平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fintechees/Expert-Advisor-Studio 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-12"]
     y-axis "stars" 364 --> 368
     line [366, 367, 366, 365, 367, 367]
 ```
 
-2026-11-12 366 → 2026-12-11 367（+1）
+2026-11-13 366 → 2026-12-12 367（+1）
 
 
 ---

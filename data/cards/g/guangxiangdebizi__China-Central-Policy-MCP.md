@@ -1,6 +1,6 @@
 # guangxiangdebizi/China-Central-Policy-MCP
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/guangxiangdebizi/China-Central-Policy-MCP) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/guangxiangdebizi/China-Central-Policy-MCP) · 个人维护 · 中文 README
 
 **面向 gov.cn 的中央政策检索与解析 MCP 服务器**
 
@@ -47,12 +47,12 @@ MCP 服务器，连接中国政府网官方栏目与检索接口，提供政策�
 ```mermaid
 xychart-beta
     title "guangxiangdebizi/China-Central-Policy-MCP 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-11"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-25", "2026-12-12"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-25 29 → 2026-12-11 29（+0）
+2026-11-25 29 → 2026-12-12 30（+1）
 
 
 ---

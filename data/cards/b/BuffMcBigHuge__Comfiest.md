@@ -1,6 +1,6 @@
 # BuffMcBigHuge/Comfiest
 
-⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/BuffMcBigHuge/Comfiest) · [官网](https://Comfie.st) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/BuffMcBigHuge/Comfiest) · [官网](https://Comfie.st) · 个人维护
 
 **让 AI Agent 在自有 GPU 上运行 ComfyUI 图像/视频/语音/音乐工作流的生产套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BuffMcBigHuge/Comfiest 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-21", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-21", "2026-12-03", "2026-12-12"]
     y-axis "stars" 7 --> 12
     line [8, 9, 10, 11, 11]
 ```
 
-2026-11-12 8 → 2026-12-11 11（+3）
+2026-11-13 8 → 2026-12-12 11（+3）
 
 
 ---

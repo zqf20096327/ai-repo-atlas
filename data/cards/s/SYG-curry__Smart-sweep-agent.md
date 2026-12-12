@@ -1,6 +1,6 @@
 # SYG-curry/Smart-sweep-agent
 
-⭐ 15 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/SYG-curry/Smart-sweep-agent) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/SYG-curry/Smart-sweep-agent) · 个人维护 · 中文 README
 
 **扫地机器人领域的 RAG 智能客服 Agent 前后端应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SYG-curry/Smart-sweep-agent 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

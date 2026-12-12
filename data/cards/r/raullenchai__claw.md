@@ -1,6 +1,6 @@
 # raullenchai/claw
 
-⭐ 25 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/raullenchai/claw) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/raullenchai/claw) · 个人维护
 
 **通过浏览器远程监控与操控 Claude Code 会话的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raullenchai/claw 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 25（+0）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

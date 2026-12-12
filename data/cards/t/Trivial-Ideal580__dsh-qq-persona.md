@@ -1,6 +1,6 @@
 # Trivial-Ideal580/dsh-qq-persona
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Trivial-Ideal580/dsh-qq-persona) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 QQ 官方机器人装上可编辑人设的 DeepSeek Harness 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

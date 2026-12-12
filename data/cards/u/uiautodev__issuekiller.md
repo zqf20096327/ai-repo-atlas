@@ -1,6 +1,6 @@
 # uiautodev/issuekiller
 
-⭐ 4 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/uiautodev/issuekiller) · 组织维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/uiautodev/issuekiller) · 组织维护 · 中文 README
 
 **看板式守护进程：从 GitHub issue 驱动编码 agent 自动开 PR 并合并**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uiautodev/issuekiller 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-05 3 → 2026-12-11 4（+1）
+2026-12-05 3 → 2026-12-12 4（+1）
 
 
 ---

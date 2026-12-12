@@ -1,6 +1,6 @@
 # microsoft/PhysioPro
 
-⭐ 111 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/microsoft/PhysioPro) · 组织维护
+⭐ 111 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/PhysioPro) · 组织维护
 
 **微软的生理信号深度学习处理与理解框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/PhysioPro 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 109 --> 112
     line [110, 111, 111]
 ```
 
-2026-11-12 110 → 2026-12-11 111（+1）
+2026-11-13 110 → 2026-12-12 111（+1）
 
 
 ---

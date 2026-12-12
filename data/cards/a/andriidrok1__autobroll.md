@@ -1,6 +1,6 @@
 # andriidrok1/autobroll
 
-⭐ 27 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/andriidrok1/autobroll) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/andriidrok1/autobroll) · 个人维护
 
 **浏览器内 AI 短视频剪辑器：自动排序、去静音、字幕与 B-roll**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "andriidrok1/autobroll 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "andriidrok1/autobroll 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-12 25 → 2026-12-11 27（+2）
+2026-11-13 26 → 2026-12-12 28（+2）
 
 
 ---

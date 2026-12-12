@@ -46,12 +46,12 @@ StillDesk 通过一个 CLI 和一个 MCP server，为运行在用户机器上的
 ```mermaid
 xychart-beta
     title "YangBY-117/stilldesk 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-12 4 → 2026-12-11 4（+0）
+2026-11-13 4 → 2026-12-12 4（+0）
 
 
 ---

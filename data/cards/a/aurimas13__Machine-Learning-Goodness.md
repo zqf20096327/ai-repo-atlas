@@ -1,6 +1,6 @@
 # aurimas13/Machine-Learning-Goodness
 
-⭐ 287 · Jupyter Notebook · MIT · 推送 2026-01-05 · [GitHub](https://github.com/aurimas13/Machine-Learning-Goodness) · 个人维护
+⭐ 288 · Jupyter Notebook · MIT · 推送 2026-01-05 · [GitHub](https://github.com/aurimas13/Machine-Learning-Goodness) · 个人维护
 
 **ML 学习资源聚合仓库：书籍、工具、速查表与笔记清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aurimas13/Machine-Learning-Goodness 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 286 --> 288
-    line [287, 287]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 286 --> 289
+    line [287, 288]
 ```
 
-2026-11-12 287 → 2026-12-11 287（+0）
+2026-11-13 287 → 2026-12-12 288（+1）
 
 
 ---

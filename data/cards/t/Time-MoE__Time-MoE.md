@@ -1,6 +1,6 @@
 # Time-MoE/Time-MoE
 
-⭐ 1,013 · Python · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/Time-MoE/Time-MoE) · [官网](https://arxiv.org/abs/2409.16040) · 组织维护 · 中文 README
+⭐ 1,014 · Python · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/Time-MoE/Time-MoE) · [官网](https://arxiv.org/abs/2409.16040) · 组织维护 · 中文 README
 
 **十亿参数级时序基础模型（MoE 架构）官方实现，用于时序预测**
 
@@ -46,12 +46,12 @@ ICLR 2025 Spotlight 论文 Time-MoE 的官方代码：提供 decoder-only、混�
 ```mermaid
 xychart-beta
     title "Time-MoE/Time-MoE 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-12"]
     y-axis "stars" 1008 --> 1015
-    line [1009, 1012, 1013, 1014, 1013, 1013]
+    line [1009, 1012, 1013, 1014, 1013, 1014]
 ```
 
-2026-11-12 1,009 → 2026-12-11 1,013（+4）
+2026-11-13 1,009 → 2026-12-12 1,014（+5）
 
 
 ---

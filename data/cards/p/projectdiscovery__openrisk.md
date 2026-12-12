@@ -1,6 +1,6 @@
 # projectdiscovery/openrisk
 
-⭐ 180 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/projectdiscovery/openrisk) · 组织维护
+⭐ 180 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/projectdiscovery/openrisk) · 组织维护
 
 **读取 Nuclei 扫描结果并用 OpenAI 模型生成主机风险评分**
 
@@ -43,12 +43,12 @@ ProjectDiscovery Research Team 发布的实验性工具：读取 Nuclei 扫描�
 ```mermaid
 xychart-beta
     title "projectdiscovery/openrisk 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-27", "2026-12-12"]
     y-axis "stars" 178 --> 181
     line [179, 180, 179, 180, 180]
 ```
 
-2026-11-12 179 → 2026-12-11 180（+1）
+2026-11-13 179 → 2026-12-12 180（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # skyzh/vector-db-from-scratch
 
-⭐ 816 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/skyzh/vector-db-from-scratch) · [官网](https://skyzh.github.io/vector-db-from-scratch/) · 个人维护
+⭐ 817 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/skyzh/vector-db-from-scratch) · [官网](https://skyzh.github.io/vector-db-from-scratch/) · 个人维护
 
 **Rust 实战课程：从零构建内存向量数据库并接入 SQL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skyzh/vector-db-from-scratch 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 813 --> 818
-    line [814, 816, 815, 816, 817, 816, 816]
+    line [814, 816, 815, 816, 817, 816, 817]
 ```
 
-2026-11-12 814 → 2026-12-11 816（+2）
+2026-11-13 814 → 2026-12-12 817（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # google-deepmind/mujoco_playground
 
-⭐ 2,380 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/mujoco_playground) · [官网](https://playground.mujoco.org) · 组织维护
+⭐ 2,386 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/mujoco_playground) · [官网](https://playground.mujoco.org) · 组织维护
 
-**给机器人研究者提供仿真与真机端到端的 RL 环境/工作流**
+**面向机器人研究者的仿真与真机 RL 训练环境库**
 
-MuJoCo 团队基于 MuJoCo/MuJoCo Warp 构建的机器人环境、强化学习任务与硬件工作流套件，覆盖全身运动跟踪、遥操作、系统辨识、Sim2Real 与桌面操作任务，机器人定义配对仿真与硬件实体。通过 CLI 提供 train/play/deploy/teleop/sysid/view_log 命令，可训练 PPO 策略并在 MuJoCo Studio 网页查看器中检查、零样本部署到从动臂；硬件 SDK 以可选 extras 按需安装。RSS 2025 的 JAX/MJX 环境保留于 rss2025 但不再上传 PyPI。
+MuJoCo 团队在 MuJoCo/MuJoCo Warp 之上构建的机器人环境套件，包含仿真与真机配对环境、强化学习任务与硬件工作流，覆盖 SO-101/YAM 等机器人的遥操作、系统辨识、sim2real 部署与全身运动跟踪。提供 train/eval/play/deploy/teleop/sysid/view_log 等 CLI 命令，可用 RSL-RL 训练 PPO 策略并零样本部署到实体机械臂；硬件 SDK 以可选 extra 按需安装。支持 PyPI 安装、uvx 直接运行与 Colab 快速开始。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ MuJoCo 团队基于 MuJoCo/MuJoCo Warp 构建的机器人环境、强化学习�
 
 ## 能力要点
 
-- 仿真与真机配对的端到端工作流（sim/real 切换）
-- CLI 支持 train/play/deploy/teleop/sysid/view_log
-- 支持用编码 agent 通过提示词启动桌面操作任务
-- GPU 上 8,192 并行环境训练，支持 CUDA 12/13
+- 仿真与真机配对的端到端机器人环境与硬件工作流
+- RSL-RL 训练 RL 策略，支持 CPU/GPU 并行训练并部署到真机
+- 通过 coding agent 以提示词启动机器人操作任务（AGENT_PROMPT.md）
+- 硬件 SDK 为可选 extra，仿真-only 安装保持轻量
 
 ## 适用场景
 
-- 在仿真中训练 RL 策略并部署到 SO-101 真机臂
-- 用编码 agent 通过自然语言指令控制仿真/真机机器人
-- 做 Sim2Real 迁移与系统辨识实验
+- 在仿真中训练操作策略并零样本部署到 SO-101 实体机械臂
+- 用 Colab 快速体验机器人环境而无需本地安装
+- 通过编码代理对话式控制仿真或真机机器人
+- 做 sim2real 与系统辨识实验
 
 ## 场景标签
 
@@ -38,20 +39,20 @@ MuJoCo 团队基于 MuJoCo/MuJoCo Warp 构建的机器人环境、强化学习�
 ## 证据(README 行号)
 
 > L10: MuJoCo Playground is a suite of robot environments, reinforcement learning tasks, and hardware workflows built by t
-> L49: Try the interactive Quickstart Colab (no local install required), control a sim/real robot with your coding agent, 
+> L102: Optionally set up the SO-101 hardware, train the wrist-camera policy (`SO101PickCubeVision`), and deploy zero-shot
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/mujoco_playground 星数(近 25 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2294 --> 2387
-    line [2301, 2304, 2306, 2308, 2312, 2316, 2321, 2323, 2324, 2327, 2331, 2337, 2348, 2349, 2353, 2354, 2356, 2359, 2360, 2362, 2368, 2370, 2372, 2380, 2380]
+    title "google-deepmind/mujoco_playground 星数(近 24 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2296 --> 2394
+    line [2304, 2306, 2308, 2312, 2316, 2321, 2323, 2324, 2327, 2331, 2337, 2348, 2349, 2353, 2354, 2356, 2359, 2360, 2362, 2368, 2370, 2372, 2380, 2386]
 ```
 
-2026-11-12 2,301 → 2026-12-11 2,380（+79）
+2026-11-13 2,304 → 2026-12-12 2,386（+82）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `65d9b7868a42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `434e718f5629` · [字段定义](../../DATASET.md)*

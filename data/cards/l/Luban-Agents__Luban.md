@@ -1,6 +1,6 @@
 # Luban-Agents/Luban
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
+⭐ 110 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
 
 **面向机器人任务的具身智能体组装框架：规划-执行-验证闭环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Luban-Agents/Luban 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 11 --> 116
-    line [19, 108, 108]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 119
+    line [19, 108, 110]
 ```
 
-2026-12-09 19 → 2026-12-11 108（+89）
+2026-12-09 19 → 2026-12-12 110（+91）
 
 
 ---

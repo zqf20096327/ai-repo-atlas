@@ -1,6 +1,6 @@
 # JourniOne-ai/JourniOne-Planning-Skills
 
-⭐ 1,206 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) · [官网](https://journione.ai/) · 组织维护 · 中文 README
+⭐ 1,209 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) · [官网](https://journione.ai/) · 组织维护 · 中文 README
 
 **面向旅行者的规划 Skill：逐日路线、酒店比价与可分享旅行指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JourniOne-ai/JourniOne-Planning-Skills 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1183 --> 1208
-    line [1185, 1186, 1187, 1188, 1189, 1190, 1191, 1192, 1193, 1197, 1198, 1206, 1206]
+    title "JourniOne-ai/JourniOne-Planning-Skills 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1184 --> 1211
+    line [1186, 1187, 1188, 1189, 1190, 1191, 1192, 1193, 1197, 1198, 1206, 1209]
 ```
 
-2026-11-12 1,185 → 2026-12-11 1,206（+21）
+2026-11-13 1,186 → 2026-12-12 1,209（+23）
 
 
 ---

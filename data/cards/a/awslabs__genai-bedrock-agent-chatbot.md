@@ -46,12 +46,12 @@ AWS Labs 出品的 GenAI 聊天机器人演示应用：用 Amazon Bedrock Agent 
 ```mermaid
 xychart-beta
     title "awslabs/genai-bedrock-agent-chatbot 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 131 --> 133
     line [132, 132]
 ```
 
-2026-11-12 132 → 2026-12-11 132（+0）
+2026-11-13 132 → 2026-12-12 132（+0）
 
 
 ---

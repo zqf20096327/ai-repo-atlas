@@ -1,6 +1,6 @@
 # murongg/ai-accounts-hub
 
-⭐ 58 · Rust · MIT · 推送 2026-05-25 · [GitHub](https://github.com/murongg/ai-accounts-hub) · [官网](https://ai-accounts-hub.vercel.app) · 个人维护 · 中文 README
+⭐ 59 · Rust · MIT · 推送 2026-05-25 · [GitHub](https://github.com/murongg/ai-accounts-hub) · [官网](https://ai-accounts-hub.vercel.app) · 个人维护 · 中文 README
 
 **AI CLI 账号管理工具：统一托管并切换 Codex/Claude/Gemini 登录态**
 
@@ -46,12 +46,12 @@ Tauri 桌面端与 npm 安装的 aah CLI 双形态工具，面向同时使用多
 ```mermaid
 xychart-beta
     title "murongg/ai-accounts-hub 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 57 --> 60
-    line [59, 58, 58]
+    line [59, 58, 59]
 ```
 
-2026-11-12 59 → 2026-12-11 58（-1）
+2026-11-13 59 → 2026-12-12 59（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ItsJazii/pane
 
-⭐ 99 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
+⭐ 100 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
 
 **把 24 个 AI 订阅用量聚合到 Windows 托盘的追踪器**
 
@@ -46,12 +46,12 @@ OpenUsage 的 Windows 移植版，用 Tauri v2（Rust 核心 + TypeScript UI）�
 ```mermaid
 xychart-beta
     title "ItsJazii/pane 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 88 --> 100
-    line [89, 91, 93, 92, 93, 94, 96, 97, 99, 99]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 88 --> 101
+    line [89, 91, 93, 92, 93, 94, 96, 97, 99, 100]
 ```
 
-2026-11-12 89 → 2026-12-11 99（+10）
+2026-11-13 89 → 2026-12-12 100（+11）
 
 
 ---

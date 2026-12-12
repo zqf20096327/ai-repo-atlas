@@ -1,6 +1,6 @@
 # miquido/draive
 
-⭐ 111 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/miquido/draive) · [官网](https://www.miquido.com/) · 组织维护
+⭐ 111 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/miquido/draive) · [官网](https://www.miquido.com/) · 组织维护
 
 **Python LLM agent 框架：构建生产级 agent 与工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "miquido/draive 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-12 111 → 2026-12-11 111（+0）
+2026-11-13 111 → 2026-12-12 111（+0）
 
 
 ---

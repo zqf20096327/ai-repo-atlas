@@ -1,6 +1,6 @@
 # Abolfazlrwm/forecastforge
 
-⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Abolfazlrwm/forecastforge) · [官网](https://abolfazlrwm.github.io/forecastforge/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Abolfazlrwm/forecastforge) · [官网](https://abolfazlrwm.github.io/forecastforge/) · 个人维护
 
 **给数据/量化开发者用的防泄漏时间序列预测与回测库**
 
@@ -48,12 +48,12 @@ Python 3.12+ 的时序预测库（MIT，BETA）：数据摄取（合成数据、
 ```mermaid
 xychart-beta
     title "Abolfazlrwm/forecastforge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 6（+0）
 
 
 ---

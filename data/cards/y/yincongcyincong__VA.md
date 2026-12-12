@@ -1,6 +1,6 @@
 # yincongcyincong/VA
 
-⭐ 80 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yincongcyincong/VA) · 组织维护 · 中文 README
+⭐ 87 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yincongcyincong/VA) · 组织维护 · 中文 README
 
 **给本地 AI agent 会话加上可语音交互的 3D 桌面虚拟形象**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yincongcyincong/VA 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 8 --> 86
-    line [14, 22, 30, 38, 48, 62, 80, 80]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 94
+    line [14, 22, 30, 38, 48, 62, 80, 87]
 ```
 
-2026-12-03 14 → 2026-12-11 80（+66）
+2026-12-03 14 → 2026-12-12 87（+73）
 
 
 ---

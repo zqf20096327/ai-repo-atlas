@@ -1,6 +1,6 @@
 # ariaramin/flutter-skills
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ariaramin/flutter-skills) · [官网](https://ariaramin.github.io/flutter-skills/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ariaramin/flutter-skills) · [官网](https://ariaramin.github.io/flutter-skills/) · 个人维护
 
 **面向 Flutter/Dart 开发的 AI 编程助手技能合集（72 个）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ariaramin/flutter-skills 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-15 10 → 2026-12-11 11（+1）
+2026-11-15 10 → 2026-12-12 12（+2）
 
 
 ---

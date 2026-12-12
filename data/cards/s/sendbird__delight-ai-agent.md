@@ -1,6 +1,6 @@
 # sendbird/delight-ai-agent
 
-⭐ 22 · Swift · 推送 2026-12-10 · [GitHub](https://github.com/sendbird/delight-ai-agent) · [官网](https://sendbird.com/ai-agent) · 组织维护
+⭐ 22 · Swift · 推送 2026-12-11 · [GitHub](https://github.com/sendbird/delight-ai-agent) · [官网](https://sendbird.com/ai-agent) · 组织维护
 
 **Sendbird Delight AI agent 的客户端集成 SDK 与示例工程**
 
@@ -44,12 +44,12 @@ Sendbird 公司的 Delight AI agent 产品配套仓库：提供 JavaScript（Rea
 ```mermaid
 xychart-beta
     title "sendbird/delight-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

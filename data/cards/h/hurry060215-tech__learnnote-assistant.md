@@ -1,6 +1,6 @@
 # hurry060215-tech/learnnote-assistant
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/hurry060215-tech/learnnote-assistant) · [官网](https://hurry060215-tech.github.io/learnnote-assistant/) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/hurry060215-tech/learnnote-assistant) · [官网](https://hurry060215-tech.github.io/learnnote-assistant/) · 个人维护 · 中文 README
 
 **本地优先的 AI 学习助手：把视频转成可回溯的学习笔记**
 
@@ -45,12 +45,12 @@ LearnNote 是一款本地优先的学习笔记应用：用户粘贴视频链接�
 ```mermaid
 xychart-beta
     title "hurry060215-tech/learnnote-assistant 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-09 10 → 2026-12-11 10（+0）
+2026-12-09 10 → 2026-12-12 11（+1）
 
 
 ---

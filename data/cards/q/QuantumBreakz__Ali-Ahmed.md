@@ -1,6 +1,6 @@
 # QuantumBreakz/Ali-Ahmed
 
-⭐ 3 · MDX · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QuantumBreakz/Ali-Ahmed) · [官网](https://aliahmed.si/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人网站源码：LLM 工程、RAG、KYC 视觉主题博客**
 
@@ -11,7 +11,7 @@ aliahmed.si 网站的源码，基于 Astro、React 与 Fumadocs 构建，改编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mayukh4/perch
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mayukh4/perch) · [官网](https://perchondesk.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mayukh4/perch) · [官网](https://perchondesk.com) · 个人维护
 
 **树莓派桌面仪表盘：小组件、触摸屏与可接任意 AI 的语音按钮**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "mayukh4/perch 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

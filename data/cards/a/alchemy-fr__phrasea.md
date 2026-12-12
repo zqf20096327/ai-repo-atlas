@@ -1,6 +1,6 @@
 # alchemy-fr/phrasea
 
-⭐ 30 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alchemy-fr/phrasea) · [官网](https://phrasea.com) · 组织维护
+⭐ 31 · PHP · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alchemy-fr/phrasea) · [官网](https://phrasea.com) · 组织维护
 
 **面向组织机构的开源数字资产管理（DAM）平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alchemy-fr/phrasea 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 25 --> 31
-    line [26, 27, 28, 29, 30, 30]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 25 --> 32
+    line [26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-12 26 → 2026-12-11 30（+4）
+2026-11-13 26 → 2026-12-12 31（+5）
 
 
 ---

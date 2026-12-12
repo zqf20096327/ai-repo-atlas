@@ -1,6 +1,6 @@
 # microsoft/experiment-catalog
 
-⭐ 10 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/experiment-catalog) · 组织维护
+⭐ 10 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/experiment-catalog) · 组织维护
 
 **团队级 AI/ML 实验结果编目与基线对比工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/experiment-catalog 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 10（+0）
 
 
 ---

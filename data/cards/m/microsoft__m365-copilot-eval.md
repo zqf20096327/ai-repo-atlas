@@ -1,6 +1,6 @@
 # microsoft/m365-copilot-eval
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/m365-copilot-eval) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/m365-copilot-eval) · 组织维护
 
 **评估 M365 Copilot Agent 回答质量的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/m365-copilot-eval 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-12 17 → 2026-12-11 19（+2）
+2026-11-13 17 → 2026-12-12 20（+3）
 
 
 ---

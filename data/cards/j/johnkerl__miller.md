@@ -1,6 +1,6 @@
 # johnkerl/miller
 
-⭐ 10,074 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
+⭐ 10,074 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
 
 **面向 CSV/TSV/JSON 等键值数据的命令行处理工具集**
 
@@ -47,12 +47,12 @@ Miller（mlr）是处理命名索引数据（CSV、TSV、JSON、JSON Lines、位
 ```mermaid
 xychart-beta
     title "johnkerl/miller 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 10072 --> 10075
     line [10073, 10074, 10074]
 ```
 
-2026-12-06 10,073 → 2026-12-11 10,074（+1）
+2026-12-06 10,073 → 2026-12-12 10,074（+1）
 
 
 ---

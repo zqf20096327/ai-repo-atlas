@@ -1,6 +1,6 @@
 # elastic/example-mcp-app-security
 
-⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/elastic/example-mcp-app-security) · [官网](https://modelcontextprotocol.io/extensions/apps/overview) · 组织维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/elastic/example-mcp-app-security) · [官网](https://modelcontextprotocol.io/extensions/apps/overview) · 组织维护
 
 **为 SOC 分析师在 Claude/Cursor 内提供交互式安全运营面板的 MCP 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elastic/example-mcp-app-security 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-12 25 → 2026-12-11 28（+3）
+2026-11-13 25 → 2026-12-12 28（+3）
 
 
 ---

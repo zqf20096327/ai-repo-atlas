@@ -1,6 +1,6 @@
 # wechat2ipad/wechat-ipad-protocol
 
-⭐ 358 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wechat2ipad/wechat-ipad-protocol) · 个人维护 · 中文 README
+⭐ 359 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/wechat2ipad/wechat-ipad-protocol) · 个人维护 · 中文 README
 
 **给AI客服/私域运营系统的微信iPad协议接口**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wechat2ipad/wechat-ipad-protocol 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 349 --> 359
-    line [350, 351, 350, 352, 353, 354, 355, 356, 358, 358]
+    title "wechat2ipad/wechat-ipad-protocol 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 349 --> 360
+    line [351, 350, 352, 353, 354, 355, 356, 358, 359]
 ```
 
-2026-11-12 350 → 2026-12-11 358（+8）
+2026-11-13 351 → 2026-12-12 359（+8）
 
 
 ---

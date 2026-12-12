@@ -1,6 +1,6 @@
 # psychology-of-AI/Personality-Illusion
 
-⭐ 74 · Jupyter Notebook · MIT · 推送 2026-06-23 · [GitHub](https://github.com/psychology-of-AI/Personality-Illusion) · [官网](https://psychology-of-ai.github.io/) · 组织维护
+⭐ 75 · Jupyter Notebook · MIT · 推送 2026-06-23 · [GitHub](https://github.com/psychology-of-AI/Personality-Illusion) · [官网](https://psychology-of-ai.github.io/) · 组织维护
 
 **论文官方代码库：LLM 自我报告与行为的人格一致性研究**
 
@@ -45,12 +45,12 @@ ICML 2026 论文 'The Personality Illusion' 的官方代码仓库，研究 LLM �
 ```mermaid
 xychart-beta
     title "psychology-of-AI/Personality-Illusion 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-11-12 74 → 2026-12-11 74（+0）
+2026-11-13 74 → 2026-12-12 75（+1）
 
 
 ---

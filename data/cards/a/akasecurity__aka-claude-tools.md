@@ -1,6 +1,6 @@
 # akasecurity/aka-claude-tools
 
-⭐ 11 · Shell · MIT · 推送 2026-11-05 · [GitHub](https://github.com/akasecurity/aka-claude-tools) · [官网](https://akasecurity.github.io) · 组织维护
+⭐ 11 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/akasecurity/aka-claude-tools) · [官网](https://akasecurity.github.io) · 组织维护
 
 **为 Claude Code 提供安全加固配置的 CLI 工具集**
 
@@ -46,12 +46,12 @@ AKA Security 出品的 Claude Code 安全加固套件：通过独立隔离的 pr
 ```mermaid
 xychart-beta
     title "akasecurity/aka-claude-tools 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

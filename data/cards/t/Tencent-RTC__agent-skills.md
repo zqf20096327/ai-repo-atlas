@@ -1,6 +1,6 @@
 # Tencent-RTC/agent-skills
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-RTC/agent-skills) · [官网](https://trtc.io) · 组织维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-RTC/agent-skills) · [官网](https://trtc.io) · 组织维护 · 中文 README
 
 **面向开发者的 TRTC SDK 集成引导 agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-RTC/agent-skills 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-12 15 → 2026-12-11 17（+2）
+2026-11-13 15 → 2026-12-12 18（+3）
 
 
 ---

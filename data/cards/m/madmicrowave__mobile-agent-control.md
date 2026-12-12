@@ -1,6 +1,6 @@
 # madmicrowave/mobile-agent-control
 
-⭐ 3 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/madmicrowave/mobile-agent-control) · [官网](https://domonk.com) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/madmicrowave/mobile-agent-control) · [官网](https://domonk.com) · 个人维护
 
 **macOS 菜单栏应用：通过 Telegram 远程操控本机 AI 编码代理与 CI/CD**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "madmicrowave/mobile-agent-control 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 3（+0）
 
 
 ---

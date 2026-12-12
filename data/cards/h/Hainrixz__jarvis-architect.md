@@ -1,6 +1,6 @@
 # Hainrixz/jarvis-architect
 
-⭐ 26 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/jarvis-architect) · [官网](https://tododeia.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude Code 插件：通过面试为你选定运行时/模型/托管并搭建个人 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

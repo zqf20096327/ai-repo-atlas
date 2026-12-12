@@ -1,6 +1,6 @@
 # naver/bergen
 
-⭐ 284 · Jupyter Notebook · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/naver/bergen) · 组织维护
+⭐ 285 · Jupyter Notebook · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/naver/bergen) · 组织维护
 
 **RAG 系统评测基准库：统一评测检索与生成各组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "naver/bergen 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 281 --> 285
-    line [282, 283, 284, 284]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 281 --> 286
+    line [282, 283, 284, 285]
 ```
 
-2026-11-12 282 → 2026-12-11 284（+2）
+2026-11-13 282 → 2026-12-12 285（+3）
 
 
 ---

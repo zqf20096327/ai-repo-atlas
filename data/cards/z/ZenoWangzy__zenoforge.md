@@ -1,6 +1,6 @@
 # ZenoWangzy/zenoforge
 
-⭐ 5 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ZenoWangzy/zenoforge) · 个人维护 · 中文 README
+⭐ 5 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ZenoWangzy/zenoforge) · 个人维护 · 中文 README
 
 **自托管编码代理流水线：把 GitHub issue 自动推进到合并**
 
@@ -45,12 +45,12 @@ Zenoforge 以 npm 包形式安装，将用户已有的编码代理 CLI（codex�
 ```mermaid
 xychart-beta
     title "ZenoWangzy/zenoforge 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-12"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-06 4 → 2026-12-11 5（+1）
+2026-12-06 4 → 2026-12-12 5（+1）
 
 
 ---

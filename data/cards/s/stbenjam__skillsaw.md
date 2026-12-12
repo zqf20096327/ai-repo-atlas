@@ -1,6 +1,6 @@
 # stbenjam/skillsaw
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
 
 **AI 编码代理配置文件的 linter：检查 skills/hooks/MCP 配置**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stbenjam/skillsaw 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 69 --> 78
-    line [71, 70, 72, 73, 74, 73, 74, 76, 77, 77]
+    title "stbenjam/skillsaw 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 69 --> 79
+    line [70, 72, 73, 74, 73, 74, 76, 77, 78]
 ```
 
-2026-11-12 71 → 2026-12-11 77（+6）
+2026-11-13 70 → 2026-12-12 78（+8）
 
 
 ---

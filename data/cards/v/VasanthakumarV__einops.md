@@ -1,6 +1,6 @@
 # VasanthakumarV/einops
 
-⭐ 35 · Rust · 推送 2026-06-22 · [GitHub](https://github.com/VasanthakumarV/einops) · [官网](https://docs.rs/einops) · 个人维护
+⭐ 36 · Rust · 推送 2026-06-22 · [GitHub](https://github.com/VasanthakumarV/einops) · [官网](https://docs.rs/einops) · 个人维护
 
 **Rust 版 einops：深度学习张量维度操作库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "VasanthakumarV/einops 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 34 --> 38
-    line [37, 35, 35]
+    line [37, 35, 36]
 ```
 
-2026-11-12 37 → 2026-12-11 35（-2）
+2026-11-13 37 → 2026-12-12 36（-1）
 
 
 ---

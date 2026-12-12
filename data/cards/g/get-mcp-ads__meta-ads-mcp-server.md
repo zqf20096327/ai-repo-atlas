@@ -1,6 +1,6 @@
 # get-mcp-ads/meta-ads-mcp-server
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/get-mcp-ads/meta-ads-mcp-server) · [官网](https://www.getmcpads.com/tools/meta-ads) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/get-mcp-ads/meta-ads-mcp-server) · [官网](https://www.getmcpads.com/tools/meta-ads) · 组织维护
 
 **面向 MCP 客户端的 Meta 广告账户查询与修改工具服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "get-mcp-ads/meta-ads-mcp-server 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-11 4（+1）
+2026-12-03 3 → 2026-12-12 4（+1）
 
 
 ---

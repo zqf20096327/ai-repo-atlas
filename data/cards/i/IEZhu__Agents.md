@@ -1,6 +1,6 @@
 # IEZhu/Agents
 
-⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/IEZhu/Agents) · [官网](https://agents-core.ai) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/IEZhu/Agents) · [官网](https://agents-core.ai) · 个人维护
 
 **为 AI 编码客户端提供专家角色、工作流与项目记忆的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IEZhu/Agents 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-04", "2026-12-12"]
     y-axis "stars" 13 --> 18
     line [14, 15, 17, 17]
 ```
 
-2026-11-12 14 → 2026-12-11 17（+3）
+2026-11-13 14 → 2026-12-12 17（+3）
 
 
 ---

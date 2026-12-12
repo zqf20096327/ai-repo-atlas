@@ -1,6 +1,6 @@
 # dliedke/ClaudeCodeExtension
 
-⭐ 89 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
+⭐ 90 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
 
 **VS 内嵌多 AI 编码 Agent 的客户端扩展**
 
@@ -45,12 +45,12 @@ Visual Studio 2022/2026 扩展，把 Claude Code、OpenAI Codex、Cursor Agent�
 ```mermaid
 xychart-beta
     title "dliedke/ClaudeCodeExtension 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 82 --> 90
-    line [83, 84, 85, 84, 86, 89, 89]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 82 --> 91
+    line [83, 84, 85, 84, 86, 89, 90]
 ```
 
-2026-11-12 83 → 2026-12-11 89（+6）
+2026-11-13 83 → 2026-12-12 90（+7）
 
 
 ---

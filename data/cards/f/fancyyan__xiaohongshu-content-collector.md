@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fancyyan/xiaohongshu-content-collector 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-12-11"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    title "fancyyan/xiaohongshu-content-collector 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-25", "2026-12-12"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35, 35]
 ```
 
-2026-11-12 32 → 2026-12-11 35（+3）
+2026-11-13 33 → 2026-12-12 35（+2）
 
 
 ---

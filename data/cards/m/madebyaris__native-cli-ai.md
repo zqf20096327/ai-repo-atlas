@@ -1,6 +1,6 @@
 # madebyaris/native-cli-ai
 
-⭐ 212 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
+⭐ 213 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
 
 **Rust 单二进制编码 agent CLI，可编排多 provider 与后台会话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "madebyaris/native-cli-ai 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 207 --> 213
-    line [208, 209, 210, 211, 212, 212]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 207 --> 214
+    line [208, 209, 210, 211, 212, 213]
 ```
 
-2026-11-12 208 → 2026-12-11 212（+4）
+2026-11-13 208 → 2026-12-12 213（+5）
 
 
 ---

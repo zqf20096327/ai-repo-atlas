@@ -1,10 +1,10 @@
 # vercel/streamdown
 
-⭐ 5,807 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/vercel/streamdown) · [官网](https://streamdown.ai) · 组织维护
+⭐ 5,810 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/vercel/streamdown) · [官网](https://streamdown.ai) · 组织维护
 
-**面向 AI 流式输出的 react-markdown 替代 React 组件**
+**为 AI 流式输出设计的 Markdown React 渲染组件**
 
-npm 包形式的 React Markdown 渲染组件，定位为 react-markdown 的 drop-in replacement，针对 AI 模型流式输出场景处理不完整或未闭合的 Markdown 语法（基于 remend 构建）。支持 GitHub Flavored Markdown、KaTeX 数学公式、Mermaid 图表、Shiki 代码高亮，并通过 rehype-harden 提供安全渲染。它为 AI Elements 的 Message 组件提供底层渲染，也可独立安装使用。安装需配合 Tailwind CSS（@source 指令）与 shadcn/ui 设计令牌，Monorepo 需调整相对路径。
+react-markdown 的直接替换组件，针对 AI 模型流式输出 Markdown 的场景：处理未结束/不完整的 Markdown 块，提供 GFM 表格、KaTeX 数学公式、Mermaid 图表、Shiki 代码高亮与安全渲染。作为独立 npm 包安装，可配合 AI SDK 在 React 应用中使用，也可为 AI Elements Message 组件提供渲染能力。使用需在 Tailwind globals.css 配置 @source，样式依赖 shadcn/ui 设计变量。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ npm 包形式的 React Markdown 渲染组件，定位为 react-markdown 的 drop
 
 ## 能力要点
 
-- react-markdown 的 drop-in replacement，可替换使用
-- 流式优化：处理不完整/未终止的 Markdown 语法块
-- 内置 GFM、KaTeX 数学、Mermaid 图表、Shiki 代码高亮渲染
-- 基于 rehype-harden 的安全渲染与 memoized 性能优化
+- 针对流式场景解析未终止的 Markdown 块（remend）
+- 支持 GFM 表格、KaTeX 公式、Mermaid 图表、Shiki 高亮
+- 内置 rehype-harden 安全渲染与 memoized 性能优化
+- 提供 streamdown/core 无原始 HTML 入口与 fallbackComponent
 
 ## 适用场景
 
-- 在聊天应用中渲染 LLM 流式输出的 Markdown 文本
-- 替换 react-markdown 以支持流式增量渲染
-- 渲染带表格、公式、图表的 AI 回复内容
+- 在聊天界面中流式渲染 AI 回复的 Markdown
+- 替换现有 react-markdown 组件以支持流式内容
+- 渲染含代码高亮、公式与图表的模型输出
 
 ## 场景标签
 
- · 领域:前端/AI 界面组件
+ · 领域:前端组件/AI 应用开发
 
 ## 证据(README 行号)
 
 > L3: A drop-in replacement for react-markdown, designed for AI-powered streaming.
-> L9: Formatting Markdown is easy, but when you tokenize and stream it, new challenges arise. Streamdown is built specific
 > L11: Streamdown powers the AI Elements Message component but can be installed as a standalone package for your own strea
+> L16: - 🔄 **Streaming-optimized** - Handles incomplete Markdown gracefully
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vercel/streamdown 星数(近 24 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5752 --> 5812
-    line [5757, 5763, 5764, 5765, 5769, 5772, 5775, 5778, 5780, 5781, 5780, 5786, 5789, 5790, 5791, 5792, 5797, 5799, 5801, 5802, 5803, 5804, 5807, 5807]
+    title "vercel/streamdown 星数(近 23 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5759 --> 5814
+    line [5763, 5764, 5765, 5769, 5772, 5775, 5778, 5780, 5781, 5780, 5786, 5789, 5790, 5791, 5792, 5797, 5799, 5801, 5802, 5803, 5804, 5807, 5810]
 ```
 
-2026-11-12 5,757 → 2026-12-11 5,807（+50）
+2026-11-13 5,763 → 2026-12-12 5,810（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `5fbf217c204d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8c0674d6850a` · [字段定义](../../DATASET.md)*

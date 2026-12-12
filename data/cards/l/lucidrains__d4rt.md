@@ -43,12 +43,12 @@ lucidrains 对 DeepMind 论文《Efficiently Reconstructing Dynamic Scenes One D
 ```mermaid
 xychart-beta
     title "lucidrains/d4rt 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
     y-axis "stars" 75 --> 78
     line [76, 77, 77]
 ```
 
-2026-11-12 76 → 2026-12-11 77（+1）
+2026-11-13 76 → 2026-12-12 77（+1）
 
 
 ---

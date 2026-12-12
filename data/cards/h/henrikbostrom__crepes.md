@@ -1,6 +1,6 @@
 # henrikbostrom/crepes
 
-⭐ 587 · Python · BSD-3-Clause · 推送 2026-07-08 · [GitHub](https://github.com/henrikbostrom/crepes) · 个人维护
+⭐ 588 · Python · BSD-3-Clause · 推送 2026-07-08 · [GitHub](https://github.com/henrikbostrom/crepes) · 个人维护
 
 **共形预测 Python 库：把分类/回归模型输出转为带覆盖保证的预测集与区间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "henrikbostrom/crepes 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 585 --> 588
-    line [586, 587, 587]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 585 --> 589
+    line [586, 587, 588]
 ```
 
-2026-11-12 586 → 2026-12-11 587（+1）
+2026-11-13 586 → 2026-12-12 588（+2）
 
 
 ---

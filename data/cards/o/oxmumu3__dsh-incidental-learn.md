@@ -1,6 +1,6 @@
 # oxmumu3/dsh-incidental-learn
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：协作中顺手攒经验沉淀个人技能库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oxmumu3/dsh-incidental-learn 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-12"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-03 3 → 2026-12-11 5（+2）
+2026-12-03 3 → 2026-12-12 5（+2）
 
 
 ---

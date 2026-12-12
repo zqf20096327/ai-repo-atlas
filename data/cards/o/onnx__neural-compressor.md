@@ -1,6 +1,6 @@
 # onnx/neural-compressor
 
-⭐ 105 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/onnx/neural-compressor) · 组织维护
+⭐ 104 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/onnx/neural-compressor) · 组织维护
 
 **ONNX 模型压缩 Python 库：量化推理模型供 ONNX Runtime 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onnx/neural-compressor 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 100 --> 106
-    line [103, 101, 102, 103, 105, 105]
+    line [103, 101, 102, 103, 105, 104]
 ```
 
-2026-11-12 103 → 2026-12-11 105（+2）
+2026-11-13 103 → 2026-12-12 104（+1）
 
 
 ---

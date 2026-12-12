@@ -1,6 +1,6 @@
 # dinosn/security-knowledge-base
 
-⭐ 10 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/dinosn/security-knowledge-base) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/dinosn/security-knowledge-base) · 个人维护
 
 **本地优先的安全知识库模板：AI 可读检索，人工审核变更**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dinosn/security-knowledge-base 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

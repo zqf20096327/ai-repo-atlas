@@ -1,6 +1,6 @@
 # dongsheng123132/ai-tungke
 
-⭐ 30 · TypeScript · 推送 2026-11-06 · [GitHub](https://github.com/dongsheng123132/ai-tungke) · [官网](https://www.tungke.com) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · 推送 2026-11-06 · [GitHub](https://github.com/dongsheng123132/ai-tungke) · [官网](https://www.tungke.com) · 个人维护 · 中文 README
 
 **基于双地图引擎的外贸 B2B AI 获客平台前端项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "dongsheng123132/ai-tungke 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-12 29 → 2026-12-11 30（+1）
+2026-11-13 29 → 2026-12-12 31（+2）
 
 
 ---

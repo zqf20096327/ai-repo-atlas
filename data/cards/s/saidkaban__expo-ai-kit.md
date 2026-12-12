@@ -1,6 +1,6 @@
 # saidkaban/expo-ai-kit
 
-⭐ 95 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/saidkaban/expo-ai-kit) · [官网](https://expo-ai-kit.dev) · 个人维护
+⭐ 96 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/saidkaban/expo-ai-kit) · [官网](https://expo-ai-kit.dev) · 个人维护
 
 **给 Expo/React Native 开发者的设备端 AI 能力库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saidkaban/expo-ai-kit 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 93 --> 97
+    line [94, 95, 96]
 ```
 
-2026-11-12 94 → 2026-12-11 95（+1）
+2026-11-13 94 → 2026-12-12 96（+2）
 
 
 ---

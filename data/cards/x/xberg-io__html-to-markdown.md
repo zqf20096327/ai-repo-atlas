@@ -1,6 +1,6 @@
 # xberg-io/html-to-markdown
 
-⭐ 899 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/xberg-io/html-to-markdown) · [官网](https://docs.html-to-markdown.xberg.io) · 组织维护
+⭐ 900 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/xberg-io/html-to-markdown) · [官网](https://docs.html-to-markdown.xberg.io) · 组织维护
 
 **多语言 HTML→Markdown 转换库，供开发者在各类语言中调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xberg-io/html-to-markdown 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 886 --> 900
-    line [887, 888, 889, 890, 891, 894, 896, 898, 899, 899]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 886 --> 901
+    line [887, 888, 889, 890, 891, 894, 896, 898, 899, 900]
 ```
 
-2026-11-12 887 → 2026-12-11 899（+12）
+2026-11-13 887 → 2026-12-12 900（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # Michael-Jiahao-Zhang/game-the-llm-reviewer
 
-⭐ 228 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Michael-Jiahao-Zhang/game-the-llm-reviewer) · 个人维护 · 中文 README
+⭐ 229 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Michael-Jiahao-Zhang/game-the-llm-reviewer) · 个人维护 · 中文 README
 
 **投稿前防御性润色 agent 技能：按 LLM 审稿偏好改写论文措辞**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Michael-Jiahao-Zhang/game-the-llm-reviewer 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 218 --> 229
-    line [220, 219, 220, 222, 223, 224, 225, 227, 228, 228]
+    title "Michael-Jiahao-Zhang/game-the-llm-reviewer 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 218 --> 230
+    line [219, 220, 222, 223, 224, 225, 227, 228, 229]
 ```
 
-2026-11-12 220 → 2026-12-11 228（+8）
+2026-11-13 219 → 2026-12-12 229（+10）
 
 
 ---

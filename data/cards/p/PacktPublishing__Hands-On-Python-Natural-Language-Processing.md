@@ -1,6 +1,6 @@
 # PacktPublishing/Hands-On-Python-Natural-Language-Processing
 
-⭐ 92 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/PacktPublishing/Hands-On-Python-Natural-Language-Processing) · 组织维护
+⭐ 91 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/PacktPublishing/Hands-On-Python-Natural-Language-Processing) · 组织维护
 
 **Packt 图书《Hands-On Python NLP》配套代码仓库**
 
@@ -43,12 +43,12 @@ Packt Publishing 出版图书 Hands-On Python Natural Language Processing 的代
 ```mermaid
 xychart-beta
     title "PacktPublishing/Hands-On-Python-Natural-Language-Processing 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 90 --> 93
+    line [92, 91]
 ```
 
-2026-11-12 92 → 2026-12-11 92（+0）
+2026-11-13 92 → 2026-12-12 91（-1）
 
 
 ---

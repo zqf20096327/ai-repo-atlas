@@ -1,6 +1,6 @@
 # haddocking/deeprank-ab
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/haddocking/deeprank-ab) · 组织维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/haddocking/deeprank-ab) · 组织维护
 
 **抗体-抗原对接模型打分工具：预测 DockQ 分数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "haddocking/deeprank-ab 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 31（+1）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

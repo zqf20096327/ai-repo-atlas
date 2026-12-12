@@ -1,6 +1,6 @@
 # wwenj/zu-article-image-skill
 
-⭐ 59 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/wwenj/zu-article-image-skill) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/wwenj/zu-article-image-skill) · 个人维护 · 中文 README
 
 **给 Markdown 文章自动配图的 Agent Skill：两步生成插图并回写正文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wwenj/zu-article-image-skill 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-12 58 → 2026-12-11 59（+1）
+2026-11-13 58 → 2026-12-12 60（+2）
 
 
 ---

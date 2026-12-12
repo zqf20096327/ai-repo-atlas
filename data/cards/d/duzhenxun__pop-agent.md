@@ -1,6 +1,6 @@
 # duzhenxun/pop-agent
 
-⭐ 168 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
+⭐ 168 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
 
 **本地 web UI，让你查看并介入编码 agent 的运行过程**
 
@@ -46,12 +46,12 @@ PopAgent 是一个运行在本地的编码 agent 前端：读取 pi、Codex、Cl
 ```mermaid
 xychart-beta
     title "duzhenxun/pop-agent 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 150 --> 169
     line [151, 158, 163, 164, 165, 166, 167, 168, 168]
 ```
 
-2026-11-28 151 → 2026-12-11 168（+17）
+2026-11-28 151 → 2026-12-12 168（+17）
 
 
 ---

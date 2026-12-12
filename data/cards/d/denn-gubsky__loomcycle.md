@@ -1,6 +1,6 @@
 # denn-gubsky/loomcycle
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/denn-gubsky/loomcycle) · [官网](https://loomcycle.dev) · 个人维护
+⭐ 18 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/denn-gubsky/loomcycle) · [官网](https://loomcycle.dev) · 个人维护
 
 **自托管的 agent 系统内核：单 Go 二进制运行多 agent 循环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "denn-gubsky/loomcycle 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-12 18 → 2026-12-11 18（+0）
+2026-11-13 18 → 2026-12-12 18（+0）
 
 
 ---

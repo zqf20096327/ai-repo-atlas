@@ -1,6 +1,6 @@
 # koteshrv/career-agent
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/koteshrv/career-agent) · [官网](https://careeragent.fyi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管求职助手：抓取职位、按简历排序、生成定制简历**
 
@@ -11,7 +11,7 @@ CareerAgent 是一个可自托管的求职工具链：抓取用户选择的公�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

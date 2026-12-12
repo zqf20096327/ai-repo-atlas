@@ -1,6 +1,6 @@
 # cncf/k8s-ai-conformance
 
-⭐ 328 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cncf/k8s-ai-conformance) · 组织维护
+⭐ 329 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cncf/k8s-ai-conformance) · 组织维护
 
 **为 Kubernetes 平台运行 AI 负载提供一致性认证标准**
 
@@ -45,12 +45,12 @@ CNCF 下的 Kubernetes AI Conformance 项目，定义 Kubernetes 平台可靠运
 ```mermaid
 xychart-beta
     title "cncf/k8s-ai-conformance 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 321 --> 329
-    line [322, 323, 324, 325, 327, 328, 328]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 321 --> 330
+    line [322, 323, 324, 325, 327, 328, 329]
 ```
 
-2026-11-12 322 → 2026-12-11 328（+6）
+2026-11-13 322 → 2026-12-12 329（+7）
 
 
 ---

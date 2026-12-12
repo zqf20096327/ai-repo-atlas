@@ -1,6 +1,6 @@
 # raold/second-brain
 
-⭐ 39 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/raold/second-brain) · [官网](https://raold.github.io/second-brain/) · 个人维护
+⭐ 40 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/raold/second-brain) · [官网](https://raold.github.io/second-brain/) · 个人维护
 
 **本地自托管的个人 AI 知识管理系统，多模态存取与检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raold/second-brain 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-11-12 37 → 2026-12-11 39（+2）
+2026-11-13 37 → 2026-12-12 40（+3）
 
 
 ---

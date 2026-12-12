@@ -1,10 +1,10 @@
 # NVIDIA/aistore
 
-⭐ 1,983 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/aistore) · [官网](https://docs.nvidia.com/aistore) · 组织维护
+⭐ 1,983 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/aistore) · [官网](https://docs.nvidia.com/aistore) · 组织维护
 
-**为 AI 应用提供的可弹性伸缩的分布式对象存储**
+**面向 AI 应用的可扩展分布式对象存储系统**
 
-AIStore 是面向 AI 应用负载的轻量级分布式存储栈，以弹性集群形式运行，可在运行时增减节点，部署范围覆盖单台 Linux 机器到任意规模的裸金属集群，支持有或没有 Kubernetes 的部署方式。它原生操作集群内与远端（多云）数据，提供 S3 兼容 API 与 Go/Python SDK、集成 CLI、Prometheus/Grafana 监控、n-way 镜像与纠删码的高可用机制，并包含 30 多种批处理作业（复制、预取、ETL、Get-Batch 等）。针对 ML 训练场景提供 PyTorch 数据集/采样器/dataloader 集成。
+AIStore 是 NVIDIA 开源的轻量级分布式存储栈，以弹性集群形式运行，可在运行时扩缩节点，支持从单台 Linux 机器到裸金属集群的部署，可选 Kubernetes。它原生操作集群内与远程（多云后端）数据，提供 S3 兼容 API、Go/Python SDK、集成 CLI，支持纠删码、n 路镜像等高可用机制。面向 AI 训练场景提供 Get-Batch 一次性取整批训练数据、ETL 卸载、TAR 等归档格式的一等支持，以及 PyTorch 数据集/采样器/数据加载器集成。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ AIStore 是面向 AI 应用负载的轻量级分布式存储栈，以弹性集�
 
 ## 能力要点
 
-- 多云后端访问（AWS S3、GCS、Azure、OCI）与统一命名空间
-- S3 兼容 API 加原生 HTTP API（Go/Python SDK 与 CLI）
-- ETL Offload 与 Get-Batch：在数据近端执行转换、单次调用取回整个训练批次
-- 支持 TAR/TGZ/TAR.LZ4/ZIP 归档的分片序列化与 PyTorch 数据加载集成
+- 多云后端统一访问（AWS S3、GCS、Azure、OCI）与 S3 兼容 API
+- Get-Batch 单次调用取整批训练数据并按序组装 TAR
+- ETL 卸载：inline 或 offline 在数据近旁执行数据变换
+- PyTorch 集成（数据集、采样器、dataloaders）与 Python SDK
 
 ## 适用场景
 
-- 为 ML 训练流水线提供高吞吐的数据读取与批次获取
-- 在本地或 K8s 集群上部署分布式对象存储并挂接多云桶
-- 对数据集执行近数据端的批量转换（ETL）
-- 用 PyTorch dataloader 直接读取 AIS 中的训练数据
+- 为大规模 ML 训练提供训练数据的批量读取与存储
+- 统一管理分布在不同云厂商桶中的数据集
+- 在数据近旁执行 ETL 变换以减少数据搬运
+- 用 Kubernetes Operator/Helm 在生产环境部署存储集群
 
 ## 场景标签
 
- · 领域:AI 基础设施/存储
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L6: AIStore (AIS) is a lightweight distributed storage stack tailored for AI applications. It's an elastic cluster that 
 > L27: * ✅ **Get-Batch:** Retrieve multiple objects and/or archived files with a single call. Designed for ML/AI pipelines
-> L79: * PyTorch integration and usage examples
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/aistore 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 1968 --> 1984
     line [1970, 1969, 1971, 1972, 1974, 1975, 1976, 1977, 1981, 1982, 1983, 1983]
 ```
 
-2026-11-12 1,970 → 2026-12-11 1,983（+13）
+2026-11-13 1,970 → 2026-12-12 1,983（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f640c20e3b13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2e873a6d94c5` · [字段定义](../../DATASET.md)*

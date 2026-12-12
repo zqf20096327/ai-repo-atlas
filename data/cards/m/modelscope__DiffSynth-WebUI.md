@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-WebUI
 
-⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/modelscope/DiffSynth-WebUI) · 组织维护 · 中文 README
+⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/modelscope/DiffSynth-WebUI) · 组织维护 · 中文 README
 
 **面向开发者的浏览器端 Diffusion 模型 LoRA 训练工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "modelscope/DiffSynth-WebUI 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 61]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 58 --> 63
+    line [59, 60, 61, 62]
 ```
 
-2026-11-12 59 → 2026-12-11 61（+2）
+2026-11-13 59 → 2026-12-12 62（+3）
 
 
 ---

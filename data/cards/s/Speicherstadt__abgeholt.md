@@ -1,6 +1,6 @@
 # Speicherstadt/abgeholt
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Speicherstadt/abgeholt) · [官网](https://speicherstadt.org/abgeholt/) · 组织维护
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Speicherstadt/abgeholt) · [官网](https://speicherstadt.org/abgeholt/) · 组织维护
 
 **自托管的账单抓取工具：从在线门户取回发票并转发**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Speicherstadt/abgeholt 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 18
-    line [5, 9, 11, 12, 13, 17, 17]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 19
+    line [5, 9, 11, 12, 13, 17, 18]
 ```
 
-2026-12-03 5 → 2026-12-11 17（+12）
+2026-12-03 5 → 2026-12-12 18（+13）
 
 
 ---

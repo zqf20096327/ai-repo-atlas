@@ -1,6 +1,6 @@
 # aklid01/manhua
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/aklid01/manhua) · 个人维护 · 中文 README
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/aklid01/manhua) · 个人维护 · 中文 README
 
 **把中文漫画页本地翻译为英文页的流水线工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aklid01/manhua 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-12 10 → 2026-12-11 12（+2）
+2026-11-13 10 → 2026-12-12 13（+3）
 
 
 ---

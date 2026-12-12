@@ -1,6 +1,6 @@
 # saeyslab/harpy
 
-⭐ 89 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/saeyslab/harpy) · [官网](https://harpy.readthedocs.io/en/latest/) · 组织维护
+⭐ 89 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/saeyslab/harpy) · [官网](https://harpy.readthedocs.io/en/latest/) · 组织维护
 
 **面向科研的单细胞空间组学分析 Python 库**
 
@@ -47,12 +47,12 @@ scverse 生态中的空间转录组学与空间蛋白质组学分析库，桥接
 ```mermaid
 xychart-beta
     title "saeyslab/harpy 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-25", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-25", "2026-12-07", "2026-12-12"]
     y-axis "stars" 87 --> 91
     line [88, 89, 90, 89, 89]
 ```
 
-2026-11-12 88 → 2026-12-11 89（+1）
+2026-11-13 88 → 2026-12-12 89（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kevinjohncutler/omnipose
 
-⭐ 166 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/kevinjohncutler/omnipose) · [官网](https://omnipose.readthedocs.io) · 个人维护
+⭐ 166 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/kevinjohncutler/omnipose) · [官网](https://omnipose.readthedocs.io) · 个人维护
 
 **Omnipose 细胞分割库的精简重构版（进行中）**
 
@@ -45,12 +45,12 @@ Omnipose（显微图像细胞实例分割）代码库的重构工程（README �
 ```mermaid
 xychart-beta
     title "kevinjohncutler/omnipose 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
     y-axis "stars" 165 --> 168
     line [167, 166, 166]
 ```
 
-2026-11-12 167 → 2026-12-11 166（-1）
+2026-11-13 167 → 2026-12-12 166（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Cameleering/cameleer
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Cameleering/cameleer) · [官网](https://cameleer.ing) · 组织维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Cameleering/cameleer) · [官网](https://cameleer.ing) · 组织维护
 
 **为 AI Agent 提供 Rust 实现的可靠动作层：路由即 MCP 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Cameleering/cameleer 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-11-12 3 → 2026-12-11 5（+2）
+2026-11-13 3 → 2026-12-12 6（+3）
 
 
 ---

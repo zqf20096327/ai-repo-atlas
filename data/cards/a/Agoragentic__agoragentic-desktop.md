@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-desktop
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
 
 **在本地电脑运行多智能体团队的工作台应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Agoragentic/agoragentic-desktop 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 7 --> 13
     line [8, 11, 12, 12]
 ```
 
-2026-12-05 8 → 2026-12-11 12（+4）
+2026-12-05 8 → 2026-12-12 12（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # BerryUIKI/CowBot
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/BerryUIKI/CowBot) · [官网](https://cowbot.top) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/BerryUIKI/CowBot) · [官网](https://cowbot.top) · 个人维护
 
 **本地优先的 Rust 多智能体协作工作台，含 CLI/桌面/自托管服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BerryUIKI/CowBot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 11（+6）
 
 
 ---

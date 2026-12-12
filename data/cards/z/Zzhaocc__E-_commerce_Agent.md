@@ -1,6 +1,6 @@
 # Zzhaocc/E-_commerce_Agent
 
-⭐ 7 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Zzhaocc/E-_commerce_Agent) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Zzhaocc/E-_commerce_Agent) · 个人维护 · 中文 README
 
 **跨境电商运营团队的 7 Agent 自动化素材流水线平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zzhaocc/E-_commerce_Agent 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 2 --> 8
-    line [3, 7, 7]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 2 --> 9
+    line [3, 7, 8]
 ```
 
-2026-11-27 3 → 2026-12-11 7（+4）
+2026-11-27 3 → 2026-12-12 8（+5）
 
 
 ---

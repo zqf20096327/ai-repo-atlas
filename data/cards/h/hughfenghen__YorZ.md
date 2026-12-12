@@ -1,6 +1,6 @@
 # hughfenghen/YorZ
 
-⭐ 21 · TypeScript · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hughfenghen/YorZ) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hughfenghen/YorZ) · 个人维护 · 中文 README
 
 **面向 AI Coding Agent 的 Spec 驱动开发与可视化定制 UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hughfenghen/YorZ 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-12 19 → 2026-12-11 21（+2）
+2026-11-13 19 → 2026-12-12 22（+3）
 
 
 ---

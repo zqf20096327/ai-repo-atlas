@@ -1,6 +1,6 @@
 # SocAIty/APIPod
 
-⭐ 29 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SocAIty/APIPod) · 组织维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SocAIty/APIPod) · 组织维护
 
 **面向 AI 服务的 FastAPI 风格框架：本地开发到 GPU 云部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SocAIty/APIPod 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-12 29 → 2026-12-11 29（+0）
+2026-11-13 29 → 2026-12-12 30（+1）
 
 
 ---

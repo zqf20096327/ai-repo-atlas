@@ -1,6 +1,6 @@
 # Skyzi000/open-webui-extensions
 
-⭐ 83 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Skyzi000/open-webui-extensions) · 个人维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Skyzi000/open-webui-extensions) · 个人维护 · 中文 README
 
 **为 Open WebUI 提供的子代理、并行工具等工具与过滤器集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Skyzi000/open-webui-extensions 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 82 --> 85
     line [84, 83, 83]
 ```
 
-2026-11-12 84 → 2026-12-11 83（-1）
+2026-11-13 84 → 2026-12-12 83（-1）
 
 
 ---

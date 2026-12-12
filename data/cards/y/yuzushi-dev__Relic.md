@@ -1,6 +1,6 @@
 # yuzushi-dev/Relic
 
-⭐ 49 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/yuzushi-dev/Relic) · [官网](https://yuzushi-dev.github.io/Relic/) · 个人维护
+⭐ 50 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/yuzushi-dev/Relic) · [官网](https://yuzushi-dev.github.io/Relic/) · 个人维护
 
 **为反思型 agent 提供纵向关系建模与运行时治理的层**
 
@@ -46,12 +46,12 @@ Relic 是面向反思型 agent 的运行时治理与纵向建模层：从对话�
 ```mermaid
 xychart-beta
     title "yuzushi-dev/Relic 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-11-12 48 → 2026-12-11 49（+1）
+2026-11-13 48 → 2026-12-12 50（+2）
 
 
 ---

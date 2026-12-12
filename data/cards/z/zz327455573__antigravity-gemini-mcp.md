@@ -1,6 +1,6 @@
 # zz327455573/antigravity-gemini-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zz327455573/antigravity-gemini-mcp) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zz327455573/antigravity-gemini-mcp) · 个人维护 · 中文 README
 
 **让 Gemini 手机应用远程驱动本地 Antigravity IDE 的 MCP 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zz327455573/antigravity-gemini-mcp 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 14
-    line [5, 7, 10, 11, 13, 13]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 15
+    line [5, 7, 10, 11, 13, 14]
 ```
 
-2026-12-03 5 → 2026-12-11 13（+8）
+2026-12-03 5 → 2026-12-12 14（+9）
 
 
 ---

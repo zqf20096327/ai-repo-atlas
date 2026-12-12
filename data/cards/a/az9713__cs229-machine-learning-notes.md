@@ -1,6 +1,6 @@
 # az9713/cs229-machine-learning-notes
 
-⭐ 10 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/az9713/cs229-machine-learning-notes) · [官网](https://az9713.github.io/cs229-machine-learning-notes/) · 个人维护
+⭐ 11 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/az9713/cs229-machine-learning-notes) · [官网](https://az9713.github.io/cs229-machine-learning-notes/) · 个人维护
 
 **斯坦福 CS229 课程笔记：带推导、习题与视频时间戳的学习教材**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "az9713/cs229-machine-learning-notes 星数(近 8 点)"
-    x-axis ["2026-10-18", "2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 3, 7, 10, 10]
+    x-axis ["2026-10-18", "2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 3, 7, 10, 11]
 ```
 
-2026-10-18 3 → 2026-12-11 10（+7）
+2026-10-18 3 → 2026-12-12 11（+8）
 
 
 ---

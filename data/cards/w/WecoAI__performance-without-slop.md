@@ -1,6 +1,6 @@
 # WecoAI/performance-without-slop
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/WecoAI/performance-without-slop) · [官网](https://lab.weco.ai/published/performance-without-slop-how-good-are-agents-at-sh-eb9e877b26c6af91) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/WecoAI/performance-without-slop) · [官网](https://lab.weco.ai/published/performance-without-slop-how-good-are-agents-at-sh-eb9e877b26c6af91) · 组织维护
 
 **衡量编码 agent 能产出可合并性能优化的基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WecoAI/performance-without-slop 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

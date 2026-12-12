@@ -45,12 +45,12 @@ CLASSIX（CLustering by Aggregation with Sorting-based Indexing）是一个 Pyth
 ```mermaid
 xychart-beta
     title "nla-group/classix 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
     y-axis "stars" 130 --> 133
     line [131, 132, 132]
 ```
 
-2026-11-12 131 → 2026-12-11 132（+1）
+2026-11-13 131 → 2026-12-12 132（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # fazxes/Claude-code
 
-⭐ 249 · TypeScript · 推送 2026-04-03 · [GitHub](https://github.com/fazxes/Claude-code) · 个人维护
+⭐ 248 · TypeScript · 推送 2026-04-03 · [GitHub](https://github.com/fazxes/Claude-code) · 个人维护
 
 **从泄露源码重建的 Claude Code 终端 AI 编程助手 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fazxes/Claude-code 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 246 --> 250
-    line [247, 248, 249, 249]
+    title "fazxes/Claude-code 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 247 --> 250
+    line [248, 249, 248]
 ```
 
-2026-11-12 247 → 2026-12-11 249（+2）
+2026-11-13 248 → 2026-12-12 248（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # qianhaoq/dota2.ai
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
 **AI 赛后复盘教练：解析 .dem 录像给 Dota 2 玩家逐条举证的复盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "qianhaoq/dota2.ai 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 11 --> 36
-    line [13, 27, 30, 31, 32, 33, 34, 34]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 11 --> 37
+    line [13, 27, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-12-02 13 → 2026-12-11 34（+21）
+2026-12-02 13 → 2026-12-12 35（+22）
 
 
 ---

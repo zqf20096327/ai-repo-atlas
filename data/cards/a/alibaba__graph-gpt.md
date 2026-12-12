@@ -1,6 +1,6 @@
 # alibaba/graph-gpt
 
-⭐ 108 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/alibaba/graph-gpt) · 组织维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/alibaba/graph-gpt) · 组织维护 · 中文 README
 
 **面向科研的图学习生成式预训练模型（ICML2025 官方实现）**
 
@@ -45,12 +45,12 @@ GraphGPT 论文（ICML2025）的 PyTorch 官方实现：将图经欧拉路径可
 ```mermaid
 xychart-beta
     title "alibaba/graph-gpt 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-12 108 → 2026-12-11 108（+0）
+2026-11-13 108 → 2026-12-12 109（+1）
 
 
 ---

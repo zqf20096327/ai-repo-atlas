@@ -1,6 +1,6 @@
 # jlucaso1/whatsapp-mcp-ts
 
-⭐ 76 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/jlucaso1/whatsapp-mcp-ts) · 个人维护
+⭐ 77 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/jlucaso1/whatsapp-mcp-ts) · 个人维护
 
 **把个人 WhatsApp 账号接入 AI 客户端的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jlucaso1/whatsapp-mcp-ts 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-11-12 76 → 2026-12-11 76（+0）
+2026-11-13 76 → 2026-12-12 77（+1）
 
 
 ---

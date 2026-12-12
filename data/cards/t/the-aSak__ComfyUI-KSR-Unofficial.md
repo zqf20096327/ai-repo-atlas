@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-KSR-Unofficial
 
-⭐ 19 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/the-aSak/ComfyUI-KSR-Unofficial) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/the-aSak/ComfyUI-KSR-Unofficial) · 个人维护
 
 **在 ComfyUI 中原生运行 Kandinsky 图像超分模型的节点包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "the-aSak/ComfyUI-KSR-Unofficial 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 3 --> 20
-    line [4, 8, 9, 11, 16, 19, 19]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 3 --> 21
+    line [4, 8, 9, 11, 16, 19, 20]
 ```
 
-2026-11-27 4 → 2026-12-11 19（+15）
+2026-11-27 4 → 2026-12-12 20（+16）
 
 
 ---

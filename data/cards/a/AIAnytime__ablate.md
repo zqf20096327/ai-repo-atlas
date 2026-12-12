@@ -1,6 +1,6 @@
 # AIAnytime/ablate
 
-⭐ 14 · HTML · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/AIAnytime/ablate) · [官网](https://aianytime.github.io/ablate/) · 组织维护
+⭐ 16 · HTML · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/AIAnytime/ablate) · [官网](https://aianytime.github.io/ablate/) · 组织维护
 
 **本地聊天的开源 SLM 及其 abliteration 去审查工具包**
 
@@ -46,12 +46,12 @@ Python 工具包与应用的组合：通过在残差流中定位拒绝方向并�
 ```mermaid
 xychart-beta
     title "AIAnytime/ablate 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 14, 16]
 ```
 
-2026-11-26 10 → 2026-12-11 14（+4）
+2026-11-26 10 → 2026-12-12 16（+6）
 
 
 ---

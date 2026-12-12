@@ -1,6 +1,6 @@
 # Sadami3066/Sora
 
-⭐ 79 · Kotlin · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Sadami3066/Sora) · [官网](https://sadami3066.github.io/Sora/zh/) · 个人维护 · 中文 README
+⭐ 80 · Kotlin · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Sadami3066/Sora) · [官网](https://sadami3066.github.io/Sora/zh/) · 个人维护 · 中文 README
 
 **跨 Android/桌面/自建 Relay 的本地优先个人 AI Agent**
 
@@ -46,12 +46,12 @@ Sora 是一个本地优先的多设备个人 AI Agent 系统，覆盖 Android、
 ```mermaid
 xychart-beta
     title "Sadami3066/Sora 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 56 --> 81
-    line [58, 60, 65, 70, 71, 72, 79, 79]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 56 --> 82
+    line [58, 60, 65, 70, 71, 72, 79, 80]
 ```
 
-2026-11-30 58 → 2026-12-11 79（+21）
+2026-11-30 58 → 2026-12-12 80（+22）
 
 
 ---

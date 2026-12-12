@@ -1,6 +1,6 @@
 # kyyyyraa/SelaBar
 
-⭐ 6 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kyyyyraa/SelaBar) · [官网](https://github.com/kyyyyraa/SelaBar/releases/latest) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kyyyyraa/SelaBar) · [官网](https://github.com/kyyyyraa/SelaBar/releases/latest) · 个人维护
 
 **Windows 桌面灵动岛/刘海小组件，带语音文本屏幕 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyyyyraa/SelaBar 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-03 5 → 2026-12-11 6（+1）
+2026-12-03 5 → 2026-12-12 6（+1）
 
 
 ---

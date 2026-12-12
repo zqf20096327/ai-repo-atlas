@@ -1,6 +1,6 @@
 # bardak971/afflatus
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bardak971/afflatus) · 个人维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bardak971/afflatus) · 个人维护
 
 **自托管的图片/视频生成工作室，运行在自己的 ComfyUI 之上**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bardak971/afflatus 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 20 --> 35
+    line [21, 22, 23, 34]
 ```
 
-2026-11-12 21 → 2026-12-11 23（+2）
+2026-11-13 21 → 2026-12-12 34（+13）
 
 
 ---

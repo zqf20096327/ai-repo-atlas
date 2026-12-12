@@ -1,6 +1,6 @@
 # Baobababab/ai-benchmark-check
 
-⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Baobababab/ai-benchmark-check) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Baobababab/ai-benchmark-check) · 个人维护
 
 **基于公开榜单与价格推荐性价比 AI 模型的命令行工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Baobababab/ai-benchmark-check 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    title "Baobababab/ai-benchmark-check 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 6 → 2026-12-12 6（+0）
 
 
 ---

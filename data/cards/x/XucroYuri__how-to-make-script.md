@@ -1,6 +1,6 @@
 # XucroYuri/how-to-make-script
 
-⭐ 21 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/XucroYuri/how-to-make-script) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/XucroYuri/how-to-make-script) · 个人维护 · 中文 README
 
 **面向写作者与 AI agent 的剧本创作知识基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XucroYuri/how-to-make-script 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
     y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    line [22, 21, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 21（-1）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

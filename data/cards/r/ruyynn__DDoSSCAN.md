@@ -1,6 +1,6 @@
 # ruyynn/DDoSSCAN
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-03-31 · [GitHub](https://github.com/ruyynn/DDoSSCAN) · [官网](https://github.com/ruyynn/DDoSSCAN) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-03-31 · [GitHub](https://github.com/ruyynn/DDoSSCAN) · [官网](https://github.com/ruyynn/DDoSSCAN) · 个人维护
 
 **面向授权测试的 Python 网络可用性与压力测试工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruyynn/DDoSSCAN 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-12 18 → 2026-12-11 19（+1）
+2026-11-13 18 → 2026-12-12 20（+2）
 
 
 ---

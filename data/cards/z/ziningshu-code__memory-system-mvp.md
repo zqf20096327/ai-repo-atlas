@@ -1,6 +1,6 @@
 # ziningshu-code/memory-system-mvp
 
-⭐ 231 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ziningshu-code/memory-system-mvp) · [官网](https://github.com/ziningshu-code/memory-system-mvp#install) · 个人维护 · 中文 README
+⭐ 232 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ziningshu-code/memory-system-mvp) · [官网](https://github.com/ziningshu-code/memory-system-mvp#install) · 个人维护 · 中文 README
 
 **为 Node.js 聊天应用提供跨会话对话记忆检索的 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ziningshu-code/memory-system-mvp 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 251
-    line [22, 55, 77, 100, 123, 151, 185, 231, 231]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1 --> 253
+    line [22, 55, 77, 100, 123, 151, 185, 231, 232]
 ```
 
-2026-12-02 22 → 2026-12-11 231（+209）
+2026-12-02 22 → 2026-12-12 232（+210）
 
 
 ---

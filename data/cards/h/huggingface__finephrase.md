@@ -1,6 +1,6 @@
 # huggingface/finephrase
 
-⭐ 46 · Python · 推送 2026-06-05 · [GitHub](https://github.com/huggingface/finephrase) · 组织维护
+⭐ 47 · Python · 推送 2026-06-05 · [GitHub](https://github.com/huggingface/finephrase) · 组织维护
 
 **486B token 合成预训练数据集及其改写/训练流水线**
 
@@ -46,12 +46,12 @@ Hugging Face 维护的合成预训练数据项目：通过对网页语料（Fine
 ```mermaid
 xychart-beta
     title "huggingface/finephrase 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-12 44 → 2026-12-11 46（+2）
+2026-11-13 44 → 2026-12-12 47（+3）
 
 
 ---

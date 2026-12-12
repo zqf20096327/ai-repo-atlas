@@ -1,6 +1,6 @@
 # steventsvik/Tellurion
 
-⭐ 151 · Zig · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
+⭐ 151 · Zig · MIT · 推送 2026-12-11 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
 **面向多 AI 编码 agent 的 macOS 终端监控与编排**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "steventsvik/Tellurion 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-26", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-26", "2026-12-10", "2026-12-12"]
     y-axis "stars" 140 --> 152
     line [141, 143, 144, 151, 151]
 ```
 
-2026-11-12 141 → 2026-12-11 151（+10）
+2026-11-13 141 → 2026-12-12 151（+10）
 
 
 ---

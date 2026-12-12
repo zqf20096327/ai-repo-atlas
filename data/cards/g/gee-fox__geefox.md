@@ -1,6 +1,6 @@
 # gee-fox/geefox
 
-⭐ 265 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/gee-fox/geefox) · [官网](https://geefox.org) · 个人维护 · 中文 README
+⭐ 308 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/gee-fox/geefox) · [官网](https://geefox.org) · 个人维护 · 中文 README
 
 **AI Agent 驱动的无代码可视化爬虫桌面应用**
 
@@ -47,12 +47,12 @@ GeeFox Desktop 是跨平台桌面应用，集成可视化流程编排画布、AI
 ```mermaid
 xychart-beta
     title "gee-fox/geefox 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 32 --> 286
-    line [53, 117, 175, 201, 207, 230, 265, 265]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 28 --> 333
+    line [53, 117, 175, 201, 207, 230, 265, 308]
 ```
 
-2026-12-03 53 → 2026-12-11 265（+212）
+2026-12-03 53 → 2026-12-12 308（+255）
 
 
 ---

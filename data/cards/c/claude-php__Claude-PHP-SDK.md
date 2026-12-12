@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "claude-php/Claude-PHP-SDK 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 146 --> 149
-    line [147, 148, 148]
+    title "claude-php/Claude-PHP-SDK 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 147 --> 149
+    line [148, 148]
 ```
 
-2026-11-12 147 → 2026-12-11 148（+1）
+2026-11-13 148 → 2026-12-12 148（+0）
 
 
 ---

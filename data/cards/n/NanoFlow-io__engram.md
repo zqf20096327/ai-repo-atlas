@@ -1,6 +1,6 @@
 # NanoFlow-io/engram
 
-⭐ 65 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/NanoFlow-io/engram) · 组织维护
+⭐ 66 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/NanoFlow-io/engram) · 组织维护
 
 **OpenClaw agent 的混合长期记忆插件：SQLite+FTS5 与 LanceDB 双存储**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NanoFlow-io/engram 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 64 --> 71
-    line [70, 65, 65]
+    line [70, 65, 66]
 ```
 
-2026-11-12 70 → 2026-12-11 65（-5）
+2026-11-13 70 → 2026-12-12 66（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide
 
-⭐ 49 · 推送 2026-12-01 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 57 · 推送 2026-12-01 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI 开发者的虚拟信用卡服务指南：控制 Gemini API 支出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 15 --> 52
-    line [18, 31, 40, 48, 49, 49]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 15 --> 60
+    line [18, 31, 40, 48, 49, 57]
 ```
 
-2026-12-03 18 → 2026-12-11 49（+31）
+2026-12-03 18 → 2026-12-12 57（+39）
 
 
 ---

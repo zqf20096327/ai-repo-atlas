@@ -1,6 +1,6 @@
 # ashishpatel26/VectorDB-Schema
 
-⭐ 3 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/ashishpatel26/VectorDB-Schema) · 个人维护
+⭐ 4 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/ashishpatel26/VectorDB-Schema) · 个人维护
 
 **面向多行业 RAG 的向量库 schema 蓝图与入库守门实践**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashishpatel26/VectorDB-Schema 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 4（+1）
 
 
 ---

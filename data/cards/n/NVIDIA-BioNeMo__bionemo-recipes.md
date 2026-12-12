@@ -1,6 +1,6 @@
 # NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ 878 · Python · 推送 2026-12-09 · [GitHub](https://github.com/NVIDIA-BioNeMo/bionemo-recipes) · [官网](https://nvidia-bionemo.github.io/bionemo-recipes/) · 组织维护
+⭐ 879 · Python · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA-BioNeMo/bionemo-recipes) · [官网](https://nvidia-bionemo.github.io/bionemo-recipes/) · 组织维护
 
 **生物基础模型训练配方库：供研究者扩展适配模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA-BioNeMo/bionemo-recipes 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 876 --> 879
-    line [877, 878, 877, 878, 878]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 876 --> 880
+    line [877, 878, 877, 878, 879]
 ```
 
-2026-11-12 877 → 2026-12-11 878（+1）
+2026-11-13 877 → 2026-12-12 879（+2）
 
 
 ---

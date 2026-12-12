@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "akshitsrivastava04/NeuroLens 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-11 3（+0）
+2026-12-07 3 → 2026-12-12 3（+0）
 
 
 ---

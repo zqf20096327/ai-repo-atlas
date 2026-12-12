@@ -1,6 +1,6 @@
 # jhdcho/nvspool
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jhdcho/nvspool) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jhdcho/nvspool) · 个人维护
 
 **Apple Silicon 本地推理运行时：用 NVMe 换出 MoE 专家，6–10 GB 内存跑 26B–56B 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jhdcho/nvspool 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 5（+2）
 
 
 ---

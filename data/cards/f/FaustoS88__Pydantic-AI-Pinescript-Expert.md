@@ -1,6 +1,6 @@
 # FaustoS88/Pydantic-AI-Pinescript-Expert
 
-⭐ 71 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert) · 个人维护
 
 **基于 Pydantic AI 的 Pine Script v6 问答与代码生成 RAG agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FaustoS88/Pydantic-AI-Pinescript-Expert 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 70, 71, 71]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 70, 71, 72]
 ```
 
-2026-11-12 70 → 2026-12-11 71（+1）
+2026-11-13 70 → 2026-12-12 72（+2）
 
 
 ---

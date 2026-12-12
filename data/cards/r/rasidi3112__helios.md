@@ -46,12 +46,12 @@ Helios Collective 是一个构建在 Model Context Protocol 上的知识合成�
 ```mermaid
 xychart-beta
     title "rasidi3112/helios 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-12"]
     y-axis "stars" 5 --> 9
     line [6, 8, 8]
 ```
 
-2026-11-30 6 → 2026-12-11 8（+2）
+2026-11-30 6 → 2026-12-12 8（+2）
 
 
 ---

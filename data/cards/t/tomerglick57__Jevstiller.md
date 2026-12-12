@@ -1,6 +1,6 @@
 # tomerglick57/Jevstiller
 
-⭐ 90 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
 
 **给重复调用 Jev 分类接口的服务，在本地蒸馏出替代小模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tomerglick57/Jevstiller 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 79 --> 91
-    line [80, 81, 83, 84, 85, 86, 87, 88, 89, 90, 90]
+    title "tomerglick57/Jevstiller 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 80 --> 93
+    line [81, 83, 84, 85, 86, 87, 88, 89, 90, 92]
 ```
 
-2026-11-12 80 → 2026-12-11 90（+10）
+2026-11-13 81 → 2026-12-12 92（+11）
 
 
 ---

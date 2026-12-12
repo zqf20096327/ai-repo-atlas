@@ -1,6 +1,6 @@
 # mickyarun/glideship
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mickyarun/glideship) · [官网](https://glideship.ai/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mickyarun/glideship) · [官网](https://glideship.ai/) · 个人维护
 
 **面向 AI 原生团队的自主托管项目管理平台，替代 Jira/Scrum**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mickyarun/glideship 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-12 29 → 2026-12-11 29（+0）
+2026-11-13 29 → 2026-12-12 30（+1）
 
 
 ---

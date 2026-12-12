@@ -1,6 +1,6 @@
 # ukkit/memcord
 
-⭐ 74 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/ukkit/memcord) · [官网](https://github.com/ukkit/memcord/releases) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/ukkit/memcord) · [官网](https://github.com/ukkit/memcord/releases) · 个人维护
 
 **自托管隐私优先的 MCP 服务器：本地保存与检索 AI 对话长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ukkit/memcord 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-11-12 74 → 2026-12-11 74（+0）
+2026-11-13 74 → 2026-12-12 75（+1）
 
 
 ---

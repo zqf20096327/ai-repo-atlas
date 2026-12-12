@@ -1,6 +1,6 @@
 # jiteshgurav/asof
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jiteshgurav/asof) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jiteshgurav/asof) · 个人维护
 
 **LLM 记忆审计与遗忘测试库：测量模型记住了什么并测试能否使其遗忘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiteshgurav/asof 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Prism-Shadow/model-message-stream-protocol
 
-⭐ 125 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Prism-Shadow/model-message-stream-protocol) · [官网](https://mmsp.penguin.ooo/) · 组织维护 · 中文 README
+⭐ 125 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Prism-Shadow/model-message-stream-protocol) · [官网](https://mmsp.penguin.ooo/) · 组织维护 · 中文 README
 
 **为开发者统一 1000+ LLM 接入接口的 SDK，零代码切换并内置追踪**
 
@@ -46,13 +46,13 @@ MMSP 是 Python 与 TypeScript 双语言的 LLM 接入 SDK，核心类 AutoLLMCl
 
 ```mermaid
 xychart-beta
-    title "Prism-Shadow/model-message-stream-protocol 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 122 --> 126
-    line [123, 124, 125, 124, 125, 125]
+    title "Prism-Shadow/model-message-stream-protocol 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 123 --> 126
+    line [124, 125, 124, 125, 125]
 ```
 
-2026-11-12 123 → 2026-12-11 125（+2）
+2026-11-13 124 → 2026-12-12 125（+1）
 
 
 ---

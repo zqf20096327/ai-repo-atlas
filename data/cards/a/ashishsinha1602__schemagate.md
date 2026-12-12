@@ -1,6 +1,6 @@
 # ashishsinha1602/schemagate
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
 
 **Text-to-SQL 的 schema 访问控制库：按调用者权限裁剪提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashishsinha1602/schemagate 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
+    title "ashishsinha1602/schemagate 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 126 --> 141
-    line [136, 137, 128, 127, 128, 129, 140, 140]
+    line [137, 128, 127, 128, 129, 140, 140]
 ```
 
-2026-11-12 136 → 2026-12-11 140（+4）
+2026-11-13 137 → 2026-12-12 140（+3）
 
 
 ---

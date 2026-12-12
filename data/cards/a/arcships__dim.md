@@ -1,6 +1,6 @@
 # arcships/dim
 
-⭐ 682 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
+⭐ 682 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
 **面向开发者的插件化事件驱动通用 agent 运行时**
 
@@ -47,12 +47,12 @@ Dim 是一个通用 agent 范式的实现，核心是事件驱动的 Timeline �
 ```mermaid
 xychart-beta
     title "arcships/dim 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 679 --> 683
     line [680, 681, 682, 682]
 ```
 
-2026-12-05 680 → 2026-12-11 682（+2）
+2026-12-05 680 → 2026-12-12 682（+2）
 
 
 ---

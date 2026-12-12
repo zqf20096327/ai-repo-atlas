@@ -1,6 +1,6 @@
 # KrintCoding/Translato
 
-⭐ 21 · C# · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/KrintCoding/Translato) · 个人维护
+⭐ 23 · C# · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/KrintCoding/Translato) · 个人维护
 
 **屏幕文字就地翻译覆盖工具，面向游戏与视频字幕用户**
 
@@ -46,12 +46,12 @@ Windows 桌面应用（WinUI 3，GPL-3.0-or-later）：按 F8 框选屏幕任意
 ```mermaid
 xychart-beta
     title "KrintCoding/Translato 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 22
-    line [3, 7, 15, 17, 21, 21]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1 --> 25
+    line [3, 7, 15, 17, 21, 23]
 ```
 
-2026-11-30 3 → 2026-12-11 21（+18）
+2026-11-30 3 → 2026-12-12 23（+20）
 
 
 ---

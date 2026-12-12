@@ -1,6 +1,6 @@
 # 0xaron/agentdoor
 
-⭐ 46 · TypeScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/0xaron/agentdoor) · [官网](https://0xaron.github.io/agentdoor/) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/0xaron/agentdoor) · [官网](https://0xaron.github.io/agentdoor/) · 个人维护
 
 **给 SaaS 提供 AI agent 无头注册认证付费的中间件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0xaron/agentdoor 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-12"]
     y-axis "stars" 45 --> 54
-    line [53, 48, 47, 46, 46]
+    line [53, 48, 47, 46, 47]
 ```
 
-2026-11-15 53 → 2026-12-11 46（-7）
+2026-11-15 53 → 2026-12-12 47（-6）
 
 
 ---

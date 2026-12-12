@@ -1,6 +1,6 @@
 # Popcornnnnnnnn/wechat-mcp
 
-⭐ 37 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
+⭐ 38 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
 
 **macOS 微信数据的 MCP 服务器：解密数据库供 AI 客户端查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Popcornnnnnnnn/wechat-mcp 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 29 --> 38
-    line [30, 37, 37]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 29 --> 39
+    line [30, 37, 38]
 ```
 
-2026-12-09 30 → 2026-12-11 37（+7）
+2026-12-09 30 → 2026-12-12 38（+8）
 
 
 ---

@@ -44,12 +44,12 @@ VS Code 扩展，为 GitHub Copilot 的 @data 代理提供代码执行工具：�
 ```mermaid
 xychart-beta
     title "microsoft/vscode-data-analysis-for-copilot 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-12 56 → 2026-12-11 56（+0）
+2026-11-13 56 → 2026-12-12 56（+0）
 
 
 ---

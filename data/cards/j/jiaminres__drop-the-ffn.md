@@ -1,6 +1,6 @@
 # jiaminres/drop-the-ffn
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jiaminres/drop-the-ffn) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jiaminres/drop-the-ffn) · 个人维护 · 中文 README
 
 **用列注意力替换 FFN 的 107M TinyStories 语言模型及训练工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jiaminres/drop-the-ffn 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-12"]
     y-axis "stars" 10 --> 15
     line [11, 14, 14]
 ```
 
-2026-12-06 11 → 2026-12-11 14（+3）
+2026-12-06 11 → 2026-12-12 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # philffm/kaivo
 
-⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/philffm/kaivo) · [官网](http://kaivo.byphil.eu/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器阅读助手：本地或自选模型总结网页/PDF/YouTube**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

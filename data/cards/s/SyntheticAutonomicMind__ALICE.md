@@ -46,12 +46,12 @@ Python 编写的本地生成服务，运行 Stable Diffusion（SD1.5/2.x/SDXL/FL
 ```mermaid
 xychart-beta
     title "SyntheticAutonomicMind/ALICE 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-12 19 → 2026-12-11 19（+0）
+2026-11-13 19 → 2026-12-12 19（+0）
 
 
 ---

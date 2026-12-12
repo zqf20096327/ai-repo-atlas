@@ -1,6 +1,6 @@
 # qdrant/skills
 
-⭐ 272 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/qdrant/skills) · [官网](https://skills.qdrant.tech) · 组织维护
+⭐ 273 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/qdrant/skills) · [官网](https://skills.qdrant.tech) · 组织维护
 
 **为编码 agent 提供 Qdrant 向量检索工程知识的技能集**
 
@@ -47,12 +47,12 @@ Qdrant 官方维护的 agent skills 仓库，将向量检索的工程决策知�
 ```mermaid
 xychart-beta
     title "qdrant/skills 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 268 --> 273
-    line [270, 269, 271, 270, 271, 272, 272]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 268 --> 274
+    line [270, 269, 271, 270, 271, 272, 273]
 ```
 
-2026-11-12 270 → 2026-12-11 272（+2）
+2026-11-13 270 → 2026-12-12 273（+3）
 
 
 ---

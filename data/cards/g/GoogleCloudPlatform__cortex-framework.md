@@ -45,13 +45,13 @@ Google Cloud 维护的企业数据框架 v7：基于 BigQuery、Dataform 与 Kno
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/cortex-framework 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-11"]
+    title "GoogleCloudPlatform/cortex-framework 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-12"]
     y-axis "stars" 16 --> 20
-    line [17, 18, 17, 18, 19, 19]
+    line [18, 17, 18, 19, 19]
 ```
 
-2026-11-12 17 → 2026-12-11 19（+2）
+2026-11-13 18 → 2026-12-12 19（+1）
 
 
 ---

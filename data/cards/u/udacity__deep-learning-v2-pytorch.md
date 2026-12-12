@@ -1,6 +1,6 @@
 # udacity/deep-learning-v2-pytorch
 
-⭐ 5,528 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/udacity/deep-learning-v2-pytorch) · 组织维护
+⭐ 5,529 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/udacity/deep-learning-v2-pytorch) · 组织维护
 
 **Udacity 深度学习纳米学位的 PyTorch 教程与项目笔记本集**
 
@@ -45,12 +45,12 @@ Udacity Deep Learning Nanodegree (ND101 v7) 配套仓库，提供覆盖神经网
 ```mermaid
 xychart-beta
     title "udacity/deep-learning-v2-pytorch 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 5521 --> 5529
-    line [5522, 5523, 5522, 5523, 5524, 5525, 5526, 5527, 5528, 5528]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 5521 --> 5530
+    line [5522, 5523, 5522, 5523, 5524, 5525, 5526, 5527, 5528, 5529]
 ```
 
-2026-11-12 5,522 → 2026-12-11 5,528（+6）
+2026-11-13 5,522 → 2026-12-12 5,529（+7）
 
 
 ---

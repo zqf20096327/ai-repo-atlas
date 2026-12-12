@@ -1,6 +1,6 @@
 # G0ldd1/ruby-gfx906
 
-⭐ 16 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
+⭐ 21 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
 
 **在 AMD gfx906 GPU（MI50 等）上运行 GGUF 模型的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "G0ldd1/ruby-gfx906 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 7 --> 17
-    line [8, 9, 16, 16]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 22
+    line [8, 9, 16, 21]
 ```
 
-2026-12-07 8 → 2026-12-11 16（+8）
+2026-12-07 8 → 2026-12-12 21（+13）
 
 
 ---

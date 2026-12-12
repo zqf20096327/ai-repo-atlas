@@ -1,6 +1,6 @@
 # xuya227939/full-stack
 
-⭐ 118 · TypeScript · 推送 2026-11-21 · [GitHub](https://github.com/xuya227939/full-stack) · [官网](https://course.jchencode.com) · 个人维护 · 中文 README
+⭐ 118 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/xuya227939/full-stack) · [官网](https://course.jchencode.com) · 个人维护 · 中文 README
 
 **全栈造站学习项目：Next.js+React 的 SaaS 模板与教程配套仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xuya227939/full-stack 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 115 --> 119
     line [116, 118, 117, 118, 118]
 ```
 
-2026-11-12 116 → 2026-12-11 118（+2）
+2026-11-13 116 → 2026-12-12 118（+2）
 
 
 ---

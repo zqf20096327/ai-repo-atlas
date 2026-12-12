@@ -1,6 +1,6 @@
 # diffsec/sibyl
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/diffsec/sibyl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一体化私有 AI 推理服务器：把 GPU 主机变成本地 LLM 服务**
 
@@ -11,7 +11,7 @@ Sibyl 将一台或多 GPU 计算机部署为私有推理服务器，基于 Fedor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

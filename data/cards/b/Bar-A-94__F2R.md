@@ -1,6 +1,6 @@
 # Bar-A-94/F2R
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Bar-A-94/F2R) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Bar-A-94/F2R) · 个人维护
 
 **F2R：让 LLM 多数投票在首个重复答案即停止的自适应采样库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bar-A-94/F2R 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

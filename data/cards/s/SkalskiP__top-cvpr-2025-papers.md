@@ -1,6 +1,6 @@
 # SkalskiP/top-cvpr-2025-papers
 
-⭐ 898 · Python · CC0-1.0 · 推送 2026-04-15 · [GitHub](https://github.com/SkalskiP/top-cvpr-2025-papers) · 个人维护
+⭐ 899 · Python · CC0-1.0 · 推送 2026-04-15 · [GitHub](https://github.com/SkalskiP/top-cvpr-2025-papers) · 个人维护
 
 **CVPR 2025 精选论文清单：按主题组织并附代码/演示链接**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SkalskiP/top-cvpr-2025-papers 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-12-12"]
     y-axis "stars" 896 --> 900
-    line [897, 899, 898, 898]
+    line [897, 899, 898, 899]
 ```
 
-2026-11-12 897 → 2026-12-11 898（+1）
+2026-11-13 897 → 2026-12-12 899（+2）
 
 
 ---

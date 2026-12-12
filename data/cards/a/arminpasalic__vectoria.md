@@ -1,6 +1,6 @@
 # arminpasalic/vectoria
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/arminpasalic/vectoria) · [官网](https://vectoria.app) · 个人维护
+⭐ 30 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/arminpasalic/vectoria) · [官网](https://vectoria.app) · 个人维护
 
 **浏览器内本地文本探索、聚类与 RAG 问答工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arminpasalic/vectoria 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "arminpasalic/vectoria 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-12 29 → 2026-12-11 30（+1）
+2026-11-13 30 → 2026-12-12 30（+0）
 
 
 ---

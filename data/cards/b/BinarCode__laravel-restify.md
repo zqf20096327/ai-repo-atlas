@@ -1,6 +1,6 @@
 # BinarCode/laravel-restify
 
-⭐ 682 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BinarCode/laravel-restify) · [官网](https://laravel-restify.com) · 组织维护
+⭐ 682 · PHP · MIT · 推送 2026-12-10 · [GitHub](https://github.com/BinarCode/laravel-restify) · [官网](https://laravel-restify.com) · 组织维护
 
 **Laravel API 框架：一套代码同时输出 JSON:API 与 MCP 接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BinarCode/laravel-restify 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-12"]
     y-axis "stars" 681 --> 685
     line [683, 684, 683, 682, 682]
 ```
 
-2026-11-12 683 → 2026-12-11 682（-1）
+2026-11-13 683 → 2026-12-12 682（-1）
 
 
 ---

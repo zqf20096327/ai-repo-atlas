@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/the-harness
 
-⭐ 193 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://agent.lmms-lab.com) · 组织维护 · 中文 README
+⭐ 209 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://agent.lmms-lab.com) · 组织维护 · 中文 README
 
 **自主运行的开源 Agent（Ghost Bot）及其本地运行时（The Harness）**
 
@@ -45,12 +45,12 @@ LMMs-Lab 开源的两层产品：The Harness 是一个本地最小运行时，�
 ```mermaid
 xychart-beta
     title "EvolvingLMMs-Lab/the-harness 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 192 --> 194
-    line [193, 193]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 192 --> 210
+    line [193, 209]
 ```
 
-2026-12-10 193 → 2026-12-11 193（+0）
+2026-12-10 193 → 2026-12-12 209（+16）
 
 
 ---

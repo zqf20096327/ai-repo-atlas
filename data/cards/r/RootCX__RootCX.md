@@ -1,6 +1,6 @@
 # RootCX/RootCX
 
-⭐ 50 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/RootCX/RootCX) · [官网](https://rootcx.com) · 组织维护
+⭐ 49 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/RootCX/RootCX) · [官网](https://rootcx.com) · 组织维护
 
 **给 AI 编写的内部工具提供治理化部署运行的自托管平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RootCX/RootCX 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 48 --> 51
+    line [50, 49]
 ```
 
-2026-11-12 50 → 2026-12-11 50（+0）
+2026-11-13 50 → 2026-12-12 49（-1）
 
 
 ---

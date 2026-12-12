@@ -1,6 +1,6 @@
 # bydtesla1609/intent-debugger
 
-⭐ 126 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bydtesla1609/intent-debugger) · 个人维护 · 中文 README
+⭐ 127 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bydtesla1609/intent-debugger) · 个人维护 · 中文 README
 
 **需求澄清 Skill：把模糊想法整理成可核对的需求清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bydtesla1609/intent-debugger 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 122 --> 127
-    line [124, 123, 124, 126, 126]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 122 --> 128
+    line [124, 123, 124, 126, 127]
 ```
 
-2026-11-12 124 → 2026-12-11 126（+2）
+2026-11-13 124 → 2026-12-12 127（+3）
 
 
 ---

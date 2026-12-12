@@ -1,6 +1,6 @@
 # iPythoning/b2b-sdr-agent-template
 
-⭐ 196 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template) · [官网](https://pulseagent.io/app) · 个人维护 · 中文 README
+⭐ 197 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template) · [官网](https://pulseagent.io/app) · 个人维护 · 中文 README
 
 **B2B 销售团队的 AI SDR 模板：六名数字工人跑完整销售流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iPythoning/b2b-sdr-agent-template 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 189 --> 197
-    line [190, 191, 192, 193, 194, 195, 196, 196]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 189 --> 198
+    line [190, 191, 192, 193, 194, 195, 196, 197]
 ```
 
-2026-11-13 190 → 2026-12-11 196（+6）
+2026-11-13 190 → 2026-12-12 197（+7）
 
 
 ---

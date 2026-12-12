@@ -1,6 +1,6 @@
 # NanoNets/docstrange
 
-⭐ 1,590 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NanoNets/docstrange) · [官网](https://docstrange.nanonets.com/) · 组织维护
+⭐ 1,592 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NanoNets/docstrange) · [官网](https://docstrange.nanonets.com/) · 组织维护
 
 **开发者文档解析库：PDF/图片/Office 转 Markdown/JSON 等格式**
 
@@ -46,12 +46,12 @@ DocStrange 是 Nanonets 开发的 Python 库，将 PDF、DOCX、PPTX、XLSX、�
 ```mermaid
 xychart-beta
     title "NanoNets/docstrange 星数(近 10 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-11-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1576 --> 1591
-    line [1577, 1579, 1580, 1579, 1578, 1577, 1578, 1577, 1590, 1590]
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-11-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1576 --> 1593
+    line [1577, 1579, 1580, 1579, 1578, 1577, 1578, 1577, 1590, 1592]
 ```
 
-2026-10-18 1,577 → 2026-12-11 1,590（+13）
+2026-10-18 1,577 → 2026-12-12 1,592（+15）
 
 
 ---

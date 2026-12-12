@@ -1,6 +1,6 @@
 # agent360dev/browser-mcp
 
-⭐ 70 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 组织维护
+⭐ 70 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 组织维护
 
 **让 AI agent 控制用户已登录 Chrome 的 MCP 浏览器工具**
 
@@ -46,12 +46,12 @@ MCP 服务器与 Chrome 扩展组合：MCP 客户端（Claude Code、Cursor、VS
 ```mermaid
 xychart-beta
     title "agent360dev/browser-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 67 --> 71
     line [68, 69, 70, 70]
 ```
 
-2026-11-30 68 → 2026-12-11 70（+2）
+2026-11-30 68 → 2026-12-12 70（+2）
 
 
 ---

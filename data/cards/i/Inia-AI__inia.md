@@ -1,6 +1,6 @@
 # Inia-AI/inia
 
-⭐ 3 · C# · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Inia-AI/inia) · [官网](https://www.inia.ai) · 组织维护
+⭐ 3 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Inia-AI/inia) · [官网](https://www.inia.ai) · 组织维护
 
 **面向分析师的文档生成带引用草稿报告平台**
 
@@ -46,12 +46,12 @@ Inia AI 将一批文档转换为书面报告：分析师用工作流编辑器预
 ```mermaid
 xychart-beta
     title "Inia-AI/inia 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-11 3（+0）
+2026-12-03 3 → 2026-12-12 3（+0）
 
 
 ---

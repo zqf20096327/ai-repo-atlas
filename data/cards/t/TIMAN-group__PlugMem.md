@@ -1,6 +1,6 @@
 # TIMAN-group/PlugMem
 
-⭐ 314 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/TIMAN-group/PlugMem) · 组织维护
+⭐ 313 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/TIMAN-group/PlugMem) · 组织维护
 
 **LLM agent 的即插即用长期记忆模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TIMAN-group/PlugMem 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-20", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-12-02", "2026-12-12"]
     y-axis "stars" 309 --> 315
-    line [310, 311, 312, 313, 314, 314]
+    line [310, 311, 312, 313, 314, 313]
 ```
 
-2026-11-12 310 → 2026-12-11 314（+4）
+2026-11-13 310 → 2026-12-12 313（+3）
 
 
 ---

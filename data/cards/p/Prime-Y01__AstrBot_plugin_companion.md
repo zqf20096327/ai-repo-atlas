@@ -1,6 +1,6 @@
 # Prime-Y01/AstrBot_plugin_companion
 
-⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Prime-Y01/AstrBot_plugin_companion) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Prime-Y01/AstrBot_plugin_companion) · 个人维护 · 中文 README
 
 **给 AstrBot AI 伴偶加作息/情绪/记忆状态系统的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Prime-Y01/AstrBot_plugin_companion 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 7 --> 10
     line [8, 9, 9]
 ```
 
-2026-11-12 8 → 2026-12-11 9（+1）
+2026-11-13 8 → 2026-12-12 9（+1）
 
 
 ---

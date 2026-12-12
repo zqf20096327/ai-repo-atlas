@@ -45,12 +45,12 @@ Python 库 jax_dataloader，将 PyTorch 风格的 DataLoader API 引入 JAX：�
 ```mermaid
 xychart-beta
     title "BirkhoffG/jax-dataloader 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 103 --> 106
     line [105, 104, 104]
 ```
 
-2026-11-12 105 → 2026-12-11 104（-1）
+2026-11-13 105 → 2026-12-12 104（-1）
 
 
 ---

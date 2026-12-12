@@ -1,6 +1,6 @@
 # microsoft/intelligence-toolkit
 
-⭐ 116 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/intelligence-toolkit) · 组织维护
+⭐ 117 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/intelligence-toolkit) · 组织维护
 
 **供领域专家从案例/实体/文本数据生成 AI 情报报告的交互式工作流套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/intelligence-toolkit 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 111 --> 117
-    line [112, 113, 114, 115, 116, 116]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 111 --> 118
+    line [112, 113, 114, 115, 116, 117]
 ```
 
-2026-11-12 112 → 2026-12-11 116（+4）
+2026-11-13 112 → 2026-12-12 117（+5）
 
 
 ---

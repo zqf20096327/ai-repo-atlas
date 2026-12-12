@@ -45,12 +45,12 @@ LREC 2020 论文《Training a Broad-Coverage German Sentiment Classification Mod
 ```mermaid
 xychart-beta
     title "oliverguhr/german-sentiment 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-12 69 → 2026-12-11 69（+0）
+2026-11-13 69 → 2026-12-12 69（+0）
 
 
 ---

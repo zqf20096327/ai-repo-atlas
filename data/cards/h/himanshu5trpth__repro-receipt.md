@@ -1,6 +1,6 @@
 # himanshu5trpth/repro-receipt
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/himanshu5trpth/repro-receipt) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/himanshu5trpth/repro-receipt) · 个人维护
 
 **给科研实验记录可验证溯源凭证的 CLI 与 agent 技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "himanshu5trpth/repro-receipt 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-07", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-07 4 → 2026-12-11 4（+0）
+2026-12-07 4 → 2026-12-12 5（+1）
 
 
 ---

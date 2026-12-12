@@ -44,13 +44,13 @@ TurnsAPI 是用 Go 编写的多提供商大模型 API 代理：支持 OpenAI、G
 
 ```mermaid
 xychart-beta
-    title "sligter/TurnsApi 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "sligter/TurnsApi 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-12 27 → 2026-12-11 28（+1）
+2026-11-13 28 → 2026-12-12 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # melihbirim/csvql
 
-⭐ 32 · Zig · MIT · 推送 2026-12-10 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
+⭐ 32 · Zig · MIT · 推送 2026-12-11 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
 
 **让 AI agent 在本地以只读 SQL 查询 CSV 文件的 MCP 服务器**
 
@@ -44,12 +44,12 @@ csvql 以单个 Zig 二进制运行 SELECT 于 CSV/TSV/xlsx 原地，无需导�
 ```mermaid
 xychart-beta
     title "melihbirim/csvql 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-12 31 → 2026-12-11 32（+1）
+2026-11-13 31 → 2026-12-12 32（+1）
 
 
 ---

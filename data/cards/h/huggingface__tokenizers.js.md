@@ -1,6 +1,6 @@
 # huggingface/tokenizers.js
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/tokenizers.js) · [官网](https://www.npmjs.com/package/@huggingface/tokenizers) · 组织维护
+⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/tokenizers.js) · [官网](https://www.npmjs.com/package/@huggingface/tokenizers) · 组织维护
 
 **纯 JS/TS 实现的分词器库，浏览器/Node 直接运行主流 tokenizer**
 
@@ -45,13 +45,13 @@ Hugging Face 官方维护的轻量分词器库，用纯 JavaScript/TypeScript �
 
 ```mermaid
 xychart-beta
-    title "huggingface/tokenizers.js 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 60 --> 64
-    line [61, 62, 63, 63]
+    title "huggingface/tokenizers.js 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 61 --> 64
+    line [62, 63, 63]
 ```
 
-2026-11-12 61 → 2026-12-11 63（+2）
+2026-11-13 62 → 2026-12-12 63（+1）
 
 
 ---

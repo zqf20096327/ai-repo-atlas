@@ -46,12 +46,12 @@ IWBF'20 论文 Deepfakes Detection with Metric Learning 的官方 Python 实现�
 ```mermaid
 xychart-beta
     title "AKASH2907/deepfakes_video_classification 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 66 --> 69
     line [68, 67, 67]
 ```
 
-2026-11-12 68 → 2026-12-11 67（-1）
+2026-11-13 68 → 2026-12-12 67（-1）
 
 
 ---

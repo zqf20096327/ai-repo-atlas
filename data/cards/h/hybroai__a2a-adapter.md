@@ -1,6 +1,6 @@
 # hybroai/a2a-adapter
 
-⭐ 110 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
 
 **把各种 agent 框架与本地 agent 包装成 A2A 协议服务器的 SDK/CLI**
 
@@ -46,12 +46,12 @@ a2a-adapter 通过官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生�
 ```mermaid
 xychart-beta
     title "hybroai/a2a-adapter 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 104 --> 111
-    line [105, 106, 107, 108, 109, 110, 110]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 104 --> 113
+    line [105, 106, 107, 108, 109, 110, 112]
 ```
 
-2026-11-12 105 → 2026-12-11 110（+5）
+2026-11-13 105 → 2026-12-12 112（+7）
 
 
 ---

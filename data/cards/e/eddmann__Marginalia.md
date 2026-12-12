@@ -1,6 +1,6 @@
 # eddmann/Marginalia
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-03-25 · [GitHub](https://github.com/eddmann/Marginalia) · 个人维护
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-03-25 · [GitHub](https://github.com/eddmann/Marginalia) · 个人维护
 
 **给读书人的桌面电子书阅读器：划选即可与 AI 对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eddmann/Marginalia 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-12 11 → 2026-12-11 15（+4）
+2026-11-13 11 → 2026-12-12 16（+5）
 
 
 ---

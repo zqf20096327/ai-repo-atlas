@@ -1,6 +1,6 @@
 # RunTerror/prism
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/RunTerror/prism) · [官网](https://runterror.github.io/prism/#/components) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 App 内 AI 以原生界面回答的 generative-UI 工具包**
 
@@ -11,7 +11,7 @@ Prism 为应用开发者提供一套 generative-UI 机制：向自己接入的 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

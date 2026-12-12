@@ -1,6 +1,6 @@
 # EXXETA/exxperts
 
-⭐ 468 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
+⭐ 511 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
 
 **记忆可见可控的桌面 AI 工作台：保存前先审阅**
 
@@ -46,12 +46,12 @@ Exxeta 开发的 Electron 桌面应用，围绕"房间"组织 AI 对话：每个
 ```mermaid
 xychart-beta
     title "EXXETA/exxperts 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 462 --> 469
-    line [463, 464, 465, 466, 467, 468, 468]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 459 --> 515
+    line [463, 464, 465, 466, 467, 468, 511]
 ```
 
-2026-11-12 463 → 2026-12-11 468（+5）
+2026-11-13 463 → 2026-12-12 511（+48）
 
 
 ---

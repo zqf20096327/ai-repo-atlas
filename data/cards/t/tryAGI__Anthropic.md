@@ -1,6 +1,6 @@
 # tryAGI/Anthropic
 
-⭐ 44 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tryAGI/Anthropic) · [官网](https://tryagi.github.io/Anthropic/) · 组织维护
+⭐ 44 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tryAGI/Anthropic) · [官网](https://tryagi.github.io/Anthropic/) · 组织维护
 
 **面向 .NET 开发者的 Anthropic Claude API C# SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tryAGI/Anthropic 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "tryAGI/Anthropic 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-12 43 → 2026-12-11 44（+1）
+2026-11-13 44 → 2026-12-12 44（+0）
 
 
 ---

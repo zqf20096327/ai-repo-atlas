@@ -1,6 +1,6 @@
 # cmb211087/azure-diagrams-skill
 
-⭐ 157 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/cmb211087/azure-diagrams-skill) · [官网](https://www.linkedin.com/in/carl-brindle-88623764/) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/cmb211087/azure-diagrams-skill) · [官网](https://www.linkedin.com/in/carl-brindle-88623764/) · 个人维护
 
 **面向编码 agent 的 Azure/技术图表生成技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cmb211087/azure-diagrams-skill 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 153 --> 158
-    line [154, 155, 156, 157, 157]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 153 --> 159
+    line [154, 155, 156, 157, 158]
 ```
 
-2026-11-12 154 → 2026-12-11 157（+3）
+2026-11-13 154 → 2026-12-12 158（+4）
 
 
 ---

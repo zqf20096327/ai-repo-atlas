@@ -1,6 +1,6 @@
 # NeoTechify/video-editing-skill
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/NeoTechify/video-editing-skill) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NeoTechify/video-editing-skill) · 组织维护
 
 **让 AI 编码代理自动剪辑原始视频的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NeoTechify/video-editing-skill 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

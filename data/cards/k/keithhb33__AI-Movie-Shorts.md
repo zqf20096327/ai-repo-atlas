@@ -1,6 +1,6 @@
 # keithhb33/AI-Movie-Shorts
 
-⭐ 74 · C · 推送 2025-12-15 · [GitHub](https://github.com/keithhb33/AI-Movie-Shorts) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将整部电影自动转成 AI 解说回顾短视频的桌面工具**
 

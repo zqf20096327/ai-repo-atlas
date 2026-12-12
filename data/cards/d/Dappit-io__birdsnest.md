@@ -1,6 +1,6 @@
 # Dappit-io/birdsnest
 
-⭐ 18 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/Dappit-io/birdsnest) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/Dappit-io/birdsnest) · 组织维护
 
 **面向 Mac 的非 Transformer 本地 AI 聊天与生成工具集**
 
@@ -47,12 +47,12 @@ macOS 本地 AI 应用：以浏览器界面（localhost:7861）运行 RWKV、Mam
 ```mermaid
 xychart-beta
     title "Dappit-io/birdsnest 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 17 --> 22
-    line [21, 18, 18]
+    line [21, 18, 19]
 ```
 
-2026-11-12 21 → 2026-12-11 18（-3）
+2026-11-13 21 → 2026-12-12 19（-2）
 
 
 ---

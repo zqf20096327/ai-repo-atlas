@@ -1,6 +1,6 @@
 # govinargo-labs/cheesedb
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/govinargo-labs/cheesedb) · [官网](https://cheesedb.dev) · 组织维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/govinargo-labs/cheesedb) · [官网](https://cheesedb.dev) · 组织维护
 
 **面向 AI 记忆的嵌入式 Go 数据库：溯源、可撤销、哈希链**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "govinargo-labs/cheesedb 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 5 --> 15
-    line [6, 12, 14, 14]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 5 --> 16
+    line [6, 12, 14, 15]
 ```
 
-2026-11-12 6 → 2026-12-11 14（+8）
+2026-11-13 6 → 2026-12-12 15（+9）
 
 
 ---

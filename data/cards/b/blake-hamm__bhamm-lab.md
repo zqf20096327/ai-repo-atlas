@@ -1,6 +1,6 @@
 # blake-hamm/bhamm-lab
 
-⭐ 46 · Nix · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/blake-hamm/bhamm-lab) · [官网](https://docs.bhamm-lab.com/) · 个人维护
+⭐ 46 · Nix · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/blake-hamm/bhamm-lab) · [官网](https://docs.bhamm-lab.com/) · 个人维护
 
 **个人 homelab 基础设施即代码仓库：5 台服务器上的 AI/ML 与 DevOps 平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blake-hamm/bhamm-lab 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-12 45 → 2026-12-11 46（+1）
+2026-11-13 45 → 2026-12-12 46（+1）
 
 
 ---

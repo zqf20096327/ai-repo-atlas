@@ -1,6 +1,6 @@
 # antgroup/agentic-ai-landscape
 
-⭐ 566 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/antgroup/agentic-ai-landscape) · [官网](https://insights.inclusion-ai.org/) · 组织维护 · 中文 README
+⭐ 566 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/antgroup/agentic-ai-landscape) · [官网](https://insights.inclusion-ai.org/) · 组织维护 · 中文 README
 
 **数据驱动的 Agentic AI 生态全景图与洞察报告（蚂蚁开源）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antgroup/agentic-ai-landscape 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 559 --> 567
     line [560, 561, 562, 564, 565, 566, 566]
 ```
 
-2026-11-12 560 → 2026-12-11 566（+6）
+2026-11-13 560 → 2026-12-12 566（+6）
 
 
 ---

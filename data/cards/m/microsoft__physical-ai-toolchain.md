@@ -1,6 +1,6 @@
 # microsoft/physical-ai-toolchain
 
-⭐ 142 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/physical-ai-toolchain) · 组织维护
+⭐ 142 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/physical-ai-toolchain) · 组织维护
 
 **机器人/物理 AI 全生命周期工具链：采集→训练→评估→部署**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/physical-ai-toolchain 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 136 --> 143
-    line [137, 138, 139, 140, 139, 140, 141, 142, 142]
+    title "microsoft/physical-ai-toolchain 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 137 --> 143
+    line [138, 139, 140, 139, 140, 141, 142, 142]
 ```
 
-2026-11-12 137 → 2026-12-11 142（+5）
+2026-11-13 138 → 2026-12-12 142（+4）
 
 
 ---

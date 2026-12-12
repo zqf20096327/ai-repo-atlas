@@ -1,6 +1,6 @@
 # itzzritik/OrderWorder
 
-⭐ 142 · Python · 推送 2026-09-29 · [GitHub](https://github.com/itzzritik/OrderWorder) · [官网](https://orderworder.ritik.me) · 个人维护
+⭐ 141 · Python · 推送 2026-09-29 · [GitHub](https://github.com/itzzritik/OrderWorder) · [官网](https://orderworder.ritik.me) · 个人维护
 
 **AI 餐厅助手赋能的无接触扫码点餐全栈 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itzzritik/OrderWorder 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 141 --> 143
-    line [142, 142]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 140 --> 143
+    line [142, 141]
 ```
 
-2026-11-12 142 → 2026-12-11 142（+0）
+2026-11-13 142 → 2026-12-12 141（-1）
 
 
 ---

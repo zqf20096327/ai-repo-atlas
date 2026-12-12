@@ -1,6 +1,6 @@
 # aowang-ai/awesome-finance-agents
 
-⭐ 116 · JavaScript · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
+⭐ 116 · JavaScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
 
 **开源金融 Agent 策展清单：按金融职能组织的双语目录**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aowang-ai/awesome-finance-agents 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 68 --> 120
-    line [72, 78, 88, 96, 109, 110, 111, 110, 111, 112, 113, 114, 116, 116]
+    title "aowang-ai/awesome-finance-agents 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 75 --> 119
+    line [78, 88, 96, 109, 110, 111, 110, 111, 112, 113, 114, 116, 116]
 ```
 
-2026-11-12 72 → 2026-12-11 116（+44）
+2026-11-13 78 → 2026-12-12 116（+38）
 
 
 ---

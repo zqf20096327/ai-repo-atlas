@@ -1,6 +1,6 @@
 # gmberton/CosPlace
 
-⭐ 405 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/gmberton/CosPlace) · 个人维护
+⭐ 406 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/gmberton/CosPlace) · 个人维护
 
 **CVPR 2022 视觉地理定位方法 CosPlace 官方 PyTorch 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gmberton/CosPlace 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 402 --> 406
-    line [403, 404, 405, 404, 405, 405]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 402 --> 407
+    line [403, 404, 405, 404, 405, 406]
 ```
 
-2026-11-12 403 → 2026-12-11 405（+2）
+2026-11-13 403 → 2026-12-12 406（+3）
 
 
 ---

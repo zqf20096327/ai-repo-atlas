@@ -1,6 +1,6 @@
 # 111aligiant/xiaokun-learn
 
-⭐ 4 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/111aligiant/xiaokun-learn) · [官网](https://111aligiant.github.io/xiaokun-learn/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **手机上的 AI 编程私教：本地真跑 Python/SQLite 的开源教学模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ivanimmanuel-dev/TraCast
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ivanimmanuel-dev/TraCast) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **交通速度预测研究项目：METR-LA 数据上的循环与联邦图模型实验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

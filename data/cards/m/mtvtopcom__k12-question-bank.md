@@ -1,6 +1,6 @@
 # mtvtopcom/k12-question-bank
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mtvtopcom/k12-question-bank) · [官网](https://github.com/mtvtopcom/k12-question-bank/releases/latest) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mtvtopcom/k12-question-bank) · [官网](https://github.com/mtvtopcom/k12-question-bank/releases/latest) · 个人维护 · 中文 README
 
 **给老师/家长的 K12 课标知识点库与大模型批量出题工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mtvtopcom/k12-question-bank 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-11 5（+2）
+2026-12-03 3 → 2026-12-12 6（+3）
 
 
 ---

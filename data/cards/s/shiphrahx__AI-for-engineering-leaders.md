@@ -1,6 +1,6 @@
 # shiphrahx/AI-for-engineering-leaders
 
-⭐ 79 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/shiphrahx/AI-for-engineering-leaders) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/shiphrahx/AI-for-engineering-leaders) · 个人维护
 
 **面向工程管理者的 100 条提示词与 84 条 Agent 技能库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shiphrahx/AI-for-engineering-leaders 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 75 --> 80
-    line [76, 77, 78, 79, 79]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 75 --> 81
+    line [76, 77, 78, 79, 80]
 ```
 
-2026-11-12 76 → 2026-12-11 79（+3）
+2026-11-13 76 → 2026-12-12 80（+4）
 
 
 ---

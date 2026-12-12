@@ -1,6 +1,6 @@
 # Fly143/ultimate-novel-creation-skill
 
-⭐ 59 · PowerShell · 推送 2026-11-14 · [GitHub](https://github.com/Fly143/ultimate-novel-creation-skill) · 个人维护 · 中文 README
+⭐ 60 · PowerShell · 推送 2026-11-14 · [GitHub](https://github.com/Fly143/ultimate-novel-creation-skill) · 个人维护 · 中文 README
 
 **面向 AI Agent 的全流程长篇小说创作技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fly143/ultimate-novel-creation-skill 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-11-12 57 → 2026-12-11 59（+2）
+2026-11-13 57 → 2026-12-12 60（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ramakm/AI-Engineering
 
-⭐ 1,494 · Jupyter Notebook · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Ramakm/AI-Engineering) · [官网](https://growtechie.substack.com/) · 个人维护
+⭐ 1,496 · Jupyter Notebook · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Ramakm/AI-Engineering) · [官网](https://growtechie.substack.com/) · 个人维护
 
 **AI 工程动手学习仓库：从数学到 RAG/OCR 的成套教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ramakm/AI-Engineering 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1467 --> 1496
-    line [1469, 1470, 1469, 1470, 1471, 1472, 1474, 1478, 1487, 1494, 1494]
+    title "Ramakm/AI-Engineering 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1467 --> 1498
+    line [1470, 1469, 1470, 1471, 1472, 1474, 1478, 1487, 1494, 1496]
 ```
 
-2026-11-12 1,469 → 2026-12-11 1,494（+25）
+2026-11-13 1,470 → 2026-12-12 1,496（+26）
 
 
 ---

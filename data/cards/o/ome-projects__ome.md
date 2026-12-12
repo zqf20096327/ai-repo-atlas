@@ -1,6 +1,6 @@
 # ome-projects/ome
 
-⭐ 528 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ome-projects/ome) · [官网](http://ome-projects.github.io/ome/) · 组织维护
+⭐ 528 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ome-projects/ome) · [官网](http://ome-projects.github.io/ome/) · 组织维护
 
 **面向企业的 LLM 服务 Kubernetes Operator：模型管理与 GPU 调度**
 
@@ -45,12 +45,12 @@ Kubernetes operator，以自定义资源（BaseModel、ServingRuntime、Inferenc
 ```mermaid
 xychart-beta
     title "ome-projects/ome 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-12"]
     y-axis "stars" 523 --> 530
     line [524, 525, 527, 528, 529, 528, 529, 528, 528]
 ```
 
-2026-11-12 524 → 2026-12-11 528（+4）
+2026-11-13 524 → 2026-12-12 528（+4）
 
 
 ---

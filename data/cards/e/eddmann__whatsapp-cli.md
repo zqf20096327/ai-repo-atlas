@@ -1,6 +1,6 @@
 # eddmann/whatsapp-cli
 
-⭐ 30 · Go · MIT · 推送 2026-05-26 · [GitHub](https://github.com/eddmann/whatsapp-cli) · [官网](https://eddmann.com/whatsapp-cli/) · 个人维护
+⭐ 31 · Go · MIT · 推送 2026-05-26 · [GitHub](https://github.com/eddmann/whatsapp-cli) · [官网](https://eddmann.com/whatsapp-cli/) · 个人维护
 
 **终端 WhatsApp 客户端 CLI，可作 AI agent 技能使用**
 
@@ -46,12 +46,12 @@ Go 编写、基于 whatsmeow 的 WhatsApp 命令行工具：以 QR 码登录后�
 ```mermaid
 xychart-beta
     title "eddmann/whatsapp-cli 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

@@ -46,12 +46,12 @@ WACV 2026 论文 Uplifting Table Tennis 的官方代码：从单目视频出发�
 ```mermaid
 xychart-beta
     title "KieDani/UpliftingTableTennis 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-12 52 → 2026-12-11 53（+1）
+2026-11-13 52 → 2026-12-12 53（+1）
 
 
 ---

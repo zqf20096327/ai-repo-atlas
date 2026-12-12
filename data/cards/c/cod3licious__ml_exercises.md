@@ -1,6 +1,6 @@
 # cod3licious/ml_exercises
 
-⭐ 10 · Jupyter Notebook · 推送 2025-12-15 · [GitHub](https://github.com/cod3licious/ml_exercises) · [官网](https://franziskahorn.de/mlbook/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习图书配套的 Python 编程练习集**
 

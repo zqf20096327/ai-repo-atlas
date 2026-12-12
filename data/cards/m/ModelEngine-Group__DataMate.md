@@ -1,6 +1,6 @@
 # ModelEngine-Group/DataMate
 
-⭐ 375 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ModelEngine-Group/DataMate) · [官网](https://github.com/ModelEngine-Group/DataMate) · 组织维护 · 中文 README
+⭐ 374 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ModelEngine-Group/DataMate) · [官网](https://github.com/ModelEngine-Group/DataMate) · 组织维护 · 中文 README
 
 **面向微调与 RAG 的企业级数据处理一体平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ModelEngine-Group/DataMate 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-23", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-23", "2026-11-25", "2026-12-12"]
     y-axis "stars" 373 --> 376
-    line [374, 375, 374, 375, 375]
+    line [374, 375, 374, 375, 374]
 ```
 
-2026-11-12 374 → 2026-12-11 375（+1）
+2026-11-13 374 → 2026-12-12 374（+0）
 
 
 ---

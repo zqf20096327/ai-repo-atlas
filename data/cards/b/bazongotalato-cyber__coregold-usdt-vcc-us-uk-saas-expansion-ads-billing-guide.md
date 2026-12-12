@@ -1,6 +1,6 @@
 # bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide
 
-⭐ 68 · 推送 2026-11-30 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 70 · 推送 2026-11-30 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海团队的 CoreGold USDT 虚拟卡开卡与绑定指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 0 --> 74
-    line [4, 34, 48, 57, 68, 68]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 0 --> 76
+    line [4, 34, 48, 57, 68, 70]
 ```
 
-2026-12-02 4 → 2026-12-11 68（+64）
+2026-12-02 4 → 2026-12-12 70（+66）
 
 
 ---

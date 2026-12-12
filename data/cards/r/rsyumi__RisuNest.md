@@ -1,6 +1,6 @@
 # rsyumi/RisuNest
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/rsyumi/RisuNest) · 组织维护
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/rsyumi/RisuNest) · 组织维护
 
 **面向桌面与移动端的本地 AI 角色扮演聊天应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rsyumi/RisuNest 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-12"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-19 10 → 2026-12-11 12（+2）
+2026-11-19 10 → 2026-12-12 12（+2）
 
 
 ---

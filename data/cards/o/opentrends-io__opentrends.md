@@ -1,6 +1,6 @@
 # opentrends-io/opentrends
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/opentrends-io/opentrends) · [官网](https://opentrends.io) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/opentrends-io/opentrends) · [官网](https://opentrends.io) · 个人维护 · 中文 README
 
 **自托管 AI 资讯雷达：一手源聚合、翻译、摘要，供人与 agent 阅读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opentrends-io/opentrends 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 72, 72]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 68 --> 75
+    line [69, 70, 72, 74]
 ```
 
-2026-12-06 69 → 2026-12-11 72（+3）
+2026-12-06 69 → 2026-12-12 74（+5）
 
 
 ---

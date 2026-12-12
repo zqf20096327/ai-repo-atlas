@@ -1,10 +1,10 @@
 # mindee/doctr
 
-⭐ 6,455 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mindee/doctr) · [官网](https://mindee.github.io/doctr/) · 组织维护
+⭐ 6,457 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mindee/doctr) · [官网](https://mindee.github.io/doctr/) · 组织维护
 
-**开发者用深度学习 OCR 库：从文档图片/PDF 定位并识别文字**
+**开发者的深度学习 OCR 库：定位并识别文档文本**
 
-docTR 是基于 PyTorch 的文档文字识别库，采用两阶段流水线（文本检测定位词、文本识别输出字符），支持 PDF 与图片输入。除基础 OCR 外还提供版面检测（Title/Text/Table 等区域）、表格结构重建、公式转 LaTeX、旋转页面处理、KIE 多类检测预测器，结果可导出 JSON 或重建文档。以 Python 包分发，附 FastAPI 服务模板、Streamlit demo、Jupyter notebooks 与 Docker 镜像；维护方为 t2k GmbH（原作者 Mindee），提供商业定制服务，Apache 2.0 许可。
+基于 PyTorch 的 OCR 库，采用两阶段流水线（文本检测+文本识别）解析 PDF 与图像中的文字，可选布局检测（Title/Table/Page-header 等区域）、表格结构重建、公式转 LaTeX，并支持 KIE 多类别检测预测器与旋转文档处理。预置 DBNet、CRNN、PARSeq 等多种论文架构。以 pip 包分发，提供 Docker 镜像（GPU 基于 CUDA 12.2）、Streamlit 演示、FastAPI 模板与 Jupyter 示例，由 t2k GmbH 维护并围绕它提供商业服务。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ docTR 是基于 PyTorch 的文档文字识别库，采用两阶段流水线（�
 
 ## 能力要点
 
-- 两阶段 OCR 流水线，检测/识别架构可分别选择（DBNet、CRNN、PARSeq 等）
-- 版面检测、表格结构识别与公式转 LaTeX 能力
-- KIE 预测器支持多类目标检测（如日期、地址）
-- 提供 GPU-ready Docker 镜像与 FastAPI 部署模板
+- 两阶段 OCR 流水线：文本检测+识别，检测/识别架构可分别选择
+- 可选布局检测、表格结构重建与公式转 LaTeX 输出
+- KIE 预测器支持多类别检测的端到端流水线
+- 提供 pypi 安装、Docker GPU 镜像与 FastAPI 部署模板
 
 ## 适用场景
 
-- 从扫描件或 PDF 中批量提取文字内容
-- 解析文档版面结构、表格与公式
-- 将 OCR 能力集成到自己的 API 服务中
-- 处理含旋转页面的文档识别任务
+- 从 PDF 或图片中提取结构化文字与 JSON 导出
+- 文档表格重建与公式识别转 LaTeX
+- 搭建文档解析 REST API 服务
 
 ## 场景标签
 
@@ -38,21 +37,21 @@ docTR 是基于 PyTorch 的文档文字识别库，采用两阶段流水线（�
 
 ## 证据(README 行号)
 
-> L3: **Optical Character Recognition made seamless & accessible to anyone, powered by PyTorch**
 > L22: End-to-End OCR is achieved in docTR using a two-stage approach: text detection (localizing words), then text recogn
+> L146: pip install python-doctr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mindee/doctr 星数(近 18 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 6428 --> 6457
-    line [6430, 6431, 6433, 6434, 6436, 6432, 6434, 6435, 6441, 6443, 6444, 6445, 6447, 6449, 6450, 6451, 6455, 6455]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 6428 --> 6459
+    line [6430, 6431, 6433, 6434, 6436, 6432, 6434, 6435, 6441, 6443, 6444, 6445, 6447, 6449, 6450, 6451, 6455, 6457]
 ```
 
-2026-11-12 6,430 → 2026-12-11 6,455（+25）
+2026-11-13 6,430 → 2026-12-12 6,457（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `2b28c989be47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `68c649378b3d` · [字段定义](../../DATASET.md)*

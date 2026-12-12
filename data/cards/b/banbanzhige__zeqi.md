@@ -1,6 +1,6 @@
 # banbanzhige/zeqi
 
-⭐ 231 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
+⭐ 242 · Java · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
 
 **面向求职者的本地招聘信息聚合与 AI 求职决策工作台**
 
@@ -47,12 +47,12 @@ Tauri + Spring Boot 构建的 Windows 桌面应用：只读采集聚合 Boss 直
 ```mermaid
 xychart-beta
     title "banbanzhige/zeqi 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 15 --> 250
-    line [34, 231, 231]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 262
+    line [34, 231, 242]
 ```
 
-2026-12-09 34 → 2026-12-11 231（+197）
+2026-12-09 34 → 2026-12-12 242（+208）
 
 
 ---

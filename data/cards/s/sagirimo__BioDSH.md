@@ -1,6 +1,6 @@
 # sagirimo/BioDSH
 
-⭐ 69 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sagirimo/BioDSH) · 个人维护 · 中文 README
+⭐ 70 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sagirimo/BioDSH) · 个人维护 · 中文 README
 
 **给临床医生和湿实验科研人员的自然语言生信分析桌面 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sagirimo/BioDSH 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-12"]
     y-axis "stars" 67 --> 71
-    line [68, 69, 70, 69, 69]
+    line [68, 69, 70, 69, 70]
 ```
 
-2026-11-12 68 → 2026-12-11 69（+1）
+2026-11-13 68 → 2026-12-12 70（+2）
 
 
 ---

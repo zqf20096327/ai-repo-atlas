@@ -1,6 +1,6 @@
 # fdkevin0/XeDeek
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/fdkevin0/XeDeek) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/fdkevin0/XeDeek) · 个人维护
 
 **面向 Intel Arc A770 与 CPU MoE 的 Rust LLM 推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fdkevin0/XeDeek 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

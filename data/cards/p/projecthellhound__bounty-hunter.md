@@ -1,6 +1,6 @@
 # projecthellhound/bounty-hunter
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/projecthellhound/bounty-hunter) · 组织维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/projecthellhound/bounty-hunter) · 组织维护
 
 **自主漏洞赏金/渗透测试 AI agent：从侦察到利用到报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "projecthellhound/bounty-hunter 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-18", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-18 12 → 2026-12-11 13（+1）
+2026-11-18 12 → 2026-12-12 14（+2）
 
 
 ---

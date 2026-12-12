@@ -1,6 +1,6 @@
 # mrnote-ai/MRNote
 
-⭐ 1,190 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) · 组织维护
+⭐ 1,237 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) · 组织维护
 
 **集笔记、画布与 Office 文件编辑于一体的 AI 工作区**
 
@@ -47,12 +47,12 @@ MRNote 是一个基于开源编辑器构建的一体化工作区，提供笔记�
 ```mermaid
 xychart-beta
     title "mrnote-ai/MRNote 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 1308
-    line [3, 150, 316, 1190, 1190]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 1360
+    line [3, 150, 316, 1190, 1237]
 ```
 
-2026-12-06 3 → 2026-12-11 1,190（+1,187）
+2026-12-06 3 → 2026-12-12 1,237（+1,234）
 
 
 ---

@@ -1,6 +1,6 @@
 # QuantumLeaps/ai-statechart
 
-⭐ 29 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/QuantumLeaps/ai-statechart) · [官网](https://www.state-machine.com/ai-statechart) · 组织维护
+⭐ 30 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/QuantumLeaps/ai-statechart) · [官网](https://www.state-machine.com/ai-statechart) · 组织维护
 
 **人机协作的状态机线性记法交互式演示工具**
 
@@ -46,12 +46,12 @@ Quantum Leaps 发布的 Linear Statechart Notation 参考实现演示：以缩�
 ```mermaid
 xychart-beta
     title "QuantumLeaps/ai-statechart 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 7 --> 31
-    line [9, 11, 19, 22, 27, 28, 29, 29]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 32
+    line [9, 11, 19, 22, 27, 28, 29, 30]
 ```
 
-2026-12-03 9 → 2026-12-11 29（+20）
+2026-12-03 9 → 2026-12-12 30（+21）
 
 
 ---

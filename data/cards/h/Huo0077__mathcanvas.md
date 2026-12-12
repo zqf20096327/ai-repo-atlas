@@ -1,6 +1,6 @@
 # Huo0077/mathcanvas
 
-⭐ 30 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Huo0077/mathcanvas) · [官网](https://huo0077.github.io/mathcanvas/) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Huo0077/mathcanvas) · [官网](https://huo0077.github.io/mathcanvas/) · 个人维护 · 中文 README
 
 **面向师生与研究者的多领域 AI 数学/数电/财务作图工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Huo0077/mathcanvas 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 25 --> 31
-    line [26, 28, 30, 30]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 25 --> 32
+    line [26, 28, 30, 31]
 ```
 
-2026-12-06 26 → 2026-12-11 30（+4）
+2026-12-06 26 → 2026-12-12 31（+5）
 
 
 ---

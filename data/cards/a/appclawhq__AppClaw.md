@@ -1,6 +1,6 @@
 # appclawhq/AppClaw
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/appclawhq/AppClaw) · [官网](https://appclaw.in/) · 组织维护
+⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/appclawhq/AppClaw) · [官网](https://appclaw.in/) · 组织维护
 
 **面向 Android/iOS 的自然语言移动自动化 Agent，LLM 驱动设备操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "appclawhq/AppClaw 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 119 --> 123
-    line [120, 122, 122]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 119 --> 124
+    line [120, 122, 123]
 ```
 
-2026-11-12 120 → 2026-12-11 122（+2）
+2026-11-13 120 → 2026-12-12 123（+3）
 
 
 ---

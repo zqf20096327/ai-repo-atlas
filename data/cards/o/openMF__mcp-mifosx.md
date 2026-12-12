@@ -1,6 +1,6 @@
 # openMF/mcp-mifosx
 
-⭐ 32 · Java · MPL-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/openMF/mcp-mifosx) · [官网](https://ai.mifos.community/)
+⭐ 32 · Java · MPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openMF/mcp-mifosx) · [官网](https://ai.mifos.community/)
 
 **让 AI 代理通过 MCP 访问 Mifos X/Fineract 银行数据与操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openMF/mcp-mifosx 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-12"]
     y-axis "stars" 27 --> 33
     line [28, 29, 30, 32, 31, 32, 32]
 ```
 
-2026-11-12 28 → 2026-12-11 32（+4）
+2026-11-13 28 → 2026-12-12 32（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # juyterman1000/entroly
 
-⭐ 493 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护 · 中文 README
+⭐ 495 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护 · 中文 README
 
 **给编码 agent 与 LLM 应用做本地上下文预算与核验的效率层**
 
@@ -47,12 +47,12 @@ Entroly 是面向 AI 编码 agent 与 LLM 应用的本地优先工具：在 toke
 ```mermaid
 xychart-beta
     title "juyterman1000/entroly 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 484 --> 494
-    line [485, 486, 488, 489, 491, 492, 493, 493]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 484 --> 496
+    line [485, 486, 488, 489, 491, 492, 493, 495]
 ```
 
-2026-11-12 485 → 2026-12-11 493（+8）
+2026-11-13 485 → 2026-12-12 495（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # mukul975/mcp-windows-automation
 
-⭐ 62 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/mukul975/mcp-windows-automation) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/mukul975/mcp-windows-automation) · 个人维护
 
 **通过 MCP 让 AI 助手控制 Windows 的自动化服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mukul975/mcp-windows-automation 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-09", "2026-12-12"]
     y-axis "stars" 61 --> 64
-    line [62, 63, 62, 62]
+    line [62, 63, 62, 63]
 ```
 
-2026-11-12 62 → 2026-12-11 62（+0）
+2026-11-13 62 → 2026-12-12 63（+1）
 
 
 ---

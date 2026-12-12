@@ -1,6 +1,6 @@
 # Parv3/SynapseGateway
 
-⭐ 5 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Parv3/SynapseGateway) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 推理网关：语义缓存、PII 拦截与故障转移**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

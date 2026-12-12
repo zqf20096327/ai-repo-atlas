@@ -1,6 +1,6 @@
 # AyushPandey218/swift-speak
 
-⭐ 35 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AyushPandey218/swift-speak) · 个人维护
+⭐ 35 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AyushPandey218/swift-speak) · 个人维护
 
 **Windows 本地离线语音听写应用，按键说话即转文字**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AyushPandey218/swift-speak 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-12"]
     y-axis "stars" 32 --> 36
     line [33, 35, 35]
 ```
 
-2026-12-03 33 → 2026-12-11 35（+2）
+2026-12-03 33 → 2026-12-12 35（+2）
 
 
 ---

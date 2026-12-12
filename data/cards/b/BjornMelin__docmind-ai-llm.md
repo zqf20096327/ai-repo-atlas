@@ -1,6 +1,6 @@
 # BjornMelin/docmind-ai-llm
 
-⭐ 155 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/BjornMelin/docmind-ai-llm) · [官网](https://github.com/BjornMelin/docmind-ai-llm) · 个人维护
+⭐ 156 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/BjornMelin/docmind-ai-llm) · [官网](https://github.com/BjornMelin/docmind-ai-llm) · 个人维护
 
 **本地优先的文档分析应用：本地 LLM 加持的解析、检索与多智能体问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BjornMelin/docmind-ai-llm 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 153 --> 156
-    line [155, 154, 155, 155]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 153 --> 157
+    line [155, 154, 155, 156]
 ```
 
-2026-11-12 155 → 2026-12-11 155（+0）
+2026-11-13 155 → 2026-12-12 156（+1）
 
 
 ---

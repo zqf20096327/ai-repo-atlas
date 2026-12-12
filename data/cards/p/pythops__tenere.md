@@ -1,6 +1,6 @@
 # pythops/tenere
 
-⭐ 688 · Rust · GPL-3.0 · 推送 2026-05-10 · [GitHub](https://github.com/pythops/tenere) · [官网](https://crates.io/crates/tenere) · 个人维护
+⭐ 689 · Rust · GPL-3.0 · 推送 2026-05-10 · [GitHub](https://github.com/pythops/tenere) · [官网](https://crates.io/crates/tenere) · 个人维护
 
 **Rust 编写的终端 LLM 聊天客户端，支持多后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pythops/tenere 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 684 --> 689
-    line [687, 685, 686, 687, 688, 688]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 684 --> 690
+    line [687, 685, 686, 687, 688, 689]
 ```
 
-2026-11-12 687 → 2026-12-11 688（+1）
+2026-11-13 687 → 2026-12-12 689（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sbryngelson/ANEForge
 
-⭐ 86 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sbryngelson/ANEForge) · [官网](https://aneforge.com) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sbryngelson/ANEForge) · [官网](https://aneforge.com) · 个人维护
 
 **让开发者在 Apple Neural Engine 上直接训练和运行神经网络的 Python 运行时**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sbryngelson/ANEForge 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 71 --> 87
-    line [72, 73, 76, 77, 78, 79, 81, 83, 85, 86, 86]
+    title "sbryngelson/ANEForge 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 72 --> 88
+    line [73, 76, 77, 78, 79, 81, 83, 85, 86, 87]
 ```
 
-2026-11-12 72 → 2026-12-11 86（+14）
+2026-11-13 73 → 2026-12-12 87（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # facex-engine/facex
 
-⭐ 356 · C · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/facex-engine/facex) · [官网](https://facex-engine.github.io/facex/demo/) · 组织维护
+⭐ 356 · C · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/facex-engine/facex) · [官网](https://facex-engine.github.io/facex/demo/) · 组织维护
 
 **浏览器与本地运行的人脸检测、识别、防伪全栈库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "facex-engine/facex 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-11"]
+    title "facex-engine/facex 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-12"]
     y-axis "stars" 350 --> 357
-    line [352, 351, 352, 353, 356, 356]
+    line [351, 352, 353, 356, 356]
 ```
 
-2026-11-12 352 → 2026-12-11 356（+4）
+2026-11-13 351 → 2026-12-12 356（+5）
 
 
 ---

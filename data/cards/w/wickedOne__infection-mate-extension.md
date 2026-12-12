@@ -45,12 +45,12 @@ Symfony Mate 的扩展插件，将 Infection 变异测试暴露为 agent 可调�
 ```mermaid
 xychart-beta
     title "wickedOne/infection-mate-extension 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 3（+0）
 
 
 ---

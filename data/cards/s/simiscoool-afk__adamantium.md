@@ -1,6 +1,6 @@
 # simiscoool-afk/adamantium
 
-⭐ 3 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/simiscoool-afk/adamantium) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/simiscoool-afk/adamantium) · 个人维护
 
 **面向消费级 NVIDIA 卡的本地推理引擎：在 Ada/Ampere 上运行 Qwen3.8-Flash-Next**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "simiscoool-afk/adamantium 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

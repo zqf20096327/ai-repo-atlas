@@ -1,6 +1,6 @@
 # karizteam/KTOperator
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/karizteam/KTOperator) · [官网](karizteam.ir) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **终端里的多 provider AI agent，带策略引擎与沙箱执行**
 
@@ -11,7 +11,7 @@ ktOperator 是运行在终端的交互式 AI agent：用户用自然语言描述
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

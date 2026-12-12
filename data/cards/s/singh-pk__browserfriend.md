@@ -1,6 +1,6 @@
 # singh-pk/browserfriend
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/singh-pk/browserfriend) · [官网](https://browserfriend.pages.dev) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/singh-pk/browserfriend) · [官网](https://browserfriend.pages.dev) · 个人维护
 
 **让 AI agent 以人类节奏操作真实 Chrome 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "singh-pk/browserfriend 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 4（+0）
 
 
 ---

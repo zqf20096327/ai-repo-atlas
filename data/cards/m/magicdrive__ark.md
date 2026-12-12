@@ -1,6 +1,6 @@
 # magicdrive/ark
 
-⭐ 26 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/magicdrive/ark) · 个人维护 · 中文 README
+⭐ 26 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/magicdrive/ark) · 个人维护 · 中文 README
 
 **面向 AI 编码 agent 的代码智能引擎（MCP 服务器）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "magicdrive/ark 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 26（+1）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # shixuanaa11/SKU-Lint
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shixuanaa11/SKU-Lint) · [官网](https://sku-lint.vercel.app) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shixuanaa11/SKU-Lint) · [官网](https://www.sku-lint.cn) · 个人维护 · 中文 README
 
 **跨境电商卖家/团队：本地检测商品图平台合规并写AI披露元数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shixuanaa11/SKU-Lint 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-11 3（+0）
+2026-12-06 3 → 2026-12-12 3（+0）
 
 
 ---

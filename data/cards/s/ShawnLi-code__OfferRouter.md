@@ -1,6 +1,6 @@
 # ShawnLi-code/OfferRouter
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ShawnLi-code/OfferRouter) · [官网](https://shawnli-code.github.io/offerrouter-site/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ShawnLi-code/OfferRouter) · [官网](https://shawnli-code.github.io/offerrouter-site/) · 个人维护 · 中文 README
 
 **求职者本地优先的 AI 选岗、企业背调与多平台投递桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ShawnLi-code/OfferRouter 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-09 5 → 2026-12-11 5（+0）
+2026-12-09 5 → 2026-12-12 5（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # kornia/kornia
 
-⭐ 12,542 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护
+⭐ 12,547 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护 · 中文 README
 
-**基于 PyTorch 的可微几何计算机视觉库**
+**基于 PyTorch 的可微分几何计算机视觉库**
 
-Kornia 是构建在 PyTorch 之上的可微计算机视觉库，提供 1200+ 公开算子，覆盖图像处理、数据增强、特征检测与匹配、相机几何、位姿估计、光流与立体视觉等。核心机制包括批内逐样本参数、设备端 RANSAC 鲁棒估计、保持梯度的可微几何变换，以及可同时变换图像/掩码/框/关键点的 AugmentationSequential。算子支持 CPU/CUDA/MPS 与半精度，多数可编译导出 ONNX；也内置 YuNet、LoFTR、SAM 等预训练模型。通过 pip 安装，开发环境用 pixi 管理。
+Kornia 提供可微分图像处理与几何视觉算法，构建于 PyTorch 之上，可批量运行、自动微分并利用 GPU 加速。包含 1,200+ 公开算子：相机模型、对极几何、RANSAC 鲁棒估计、特征检测/描述/匹配（SIFT、DISK、LoFTR、LightGlue 等）、形态学操作与图像度量；AugmentationSequential 支持对图像、掩码、框和关键点施加同一变换并可逆。另提供预训练模型（人脸检测 YuNet、分割 SAM、分类 MobileViT 等），超过 1,000 个算子可导出 ONNX。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Kornia 是构建在 PyTorch 之上的可微计算机视觉库，提供 1200+ 公
 
 ## 能力要点
 
-- 1,200+ 公开算子，覆盖几何视觉、特征匹配、增强与损失函数
-- 可微几何：depth_to_3d、Lie 群等对深度/位姿/相机参数保持梯度
-- 批式极小解算器与设备端 RANSAC 鲁棒估计
-- 支持 CPU/CUDA/MPS 与 float16/bfloat16，1000+ 算子可导出 ONNX
+- 1,200+ 可微分视觉算子，覆盖几何、特征、形态学与增强
+- 批量最小求解器（7/8 点法、PnP、RANSAC）在设备上采样与评分
+- AugmentationSequential 对图像/掩码/框/关键点同步变换并可逆
+- 多数算子支持 torch.compile，1,000+ 算子可导出 ONNX
 
 ## 适用场景
 
-- 训练管线中做带标注的批量几何数据增强
-- SLAM/机器人视觉中做相机标定、本质矩阵与 PnP 求解
-- 特征检测描述与图像匹配（LoFTR、LightGlue、DISK 等）
-- 把视觉算子编译导出为 ONNX 部署
+- 训练管线中做可微分数据增强与图像变换
+- 相机标定、位姿估计与立体视觉等几何视觉任务
+- GPU 上批量特征检测与图像匹配
+- 将视觉算子导出 ONNX 部署
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `人脸识别` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L21: **Kornia** is a differentiable computer vision library that provides a rich set of differentiable image processing 
-> L29: - **Breadth.** 1,200+ public operators, most with no torchvision equivalent: camera models and
-> L83: 3. **AI Models**
+> L83: Leverage pre-trained AI models optimized for a variety of vision tasks, all within the Kornia ecosystem.
+> L96: |**Feature Detection**|- Detector (Harris, GFTT, Hessian, DoG, KeyNet, DISK and DeDoDe) - Descriptor (SIFT, HardNet
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kornia/kornia 星数(近 25 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 12361 --> 12558
-    line [12377, 12380, 12383, 12387, 12390, 12392, 12395, 12396, 12401, 12402, 12406, 12409, 12412, 12445, 12452, 12457, 12487, 12498, 12503, 12511, 12516, 12518, 12527, 12542, 12542]
+    title "kornia/kornia 星数(近 24 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 12364 --> 12563
+    line [12380, 12383, 12387, 12390, 12392, 12395, 12396, 12401, 12402, 12406, 12409, 12412, 12445, 12452, 12457, 12487, 12498, 12503, 12511, 12516, 12518, 12527, 12542, 12547]
 ```
 
-2026-11-12 12,377 → 2026-12-11 12,542（+165）
+2026-11-13 12,380 → 2026-12-12 12,547（+167）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `459f6296ccad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `07fb4aae6ef8` · [字段定义](../../DATASET.md)*

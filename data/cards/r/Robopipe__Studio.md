@@ -1,6 +1,6 @@
 # Robopipe/Studio
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Robopipe/Studio) · [官网](https://robopipe.io) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Robopipe/Studio) · [官网](https://robopipe.io) · 组织维护
 
 **生产线 AI 质检 Web 应用：采集、标注、训练并部署到边缘相机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Robopipe/Studio 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    line [23, 22, 23]
 ```
 
-2026-11-12 23 → 2026-12-11 22（-1）
+2026-11-13 23 → 2026-12-12 23（+0）
 
 
 ---

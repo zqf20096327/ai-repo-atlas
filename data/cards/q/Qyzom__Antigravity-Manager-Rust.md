@@ -1,6 +1,6 @@
 # Qyzom/Antigravity-Manager-Rust
 
-⭐ 4 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Qyzom/Antigravity-Manager-Rust) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Qyzom/Antigravity-Manager-Rust) · 个人维护
 
 **为 AI 编码工具提供多账号配额管理的 API 网关**
 
@@ -47,12 +47,12 @@ AMR 是一个用 Rust 与 Slint 编写的 API 网关与多账号配额管理器�
 ```mermaid
 xychart-beta
     title "Qyzom/Antigravity-Manager-Rust 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-11 4（+1）
+2026-12-04 3 → 2026-12-12 4（+1）
 
 
 ---

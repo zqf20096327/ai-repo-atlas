@@ -1,6 +1,6 @@
 # ESA-PhiLab/iris
 
-⭐ 173 · JavaScript · GPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/ESA-PhiLab/iris) · 组织维护
+⭐ 174 · JavaScript · GPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/ESA-PhiLab/iris) · 组织维护
 
 **卫星图像人工标注工具：AI 辅助加速地学训练集制作**
 
@@ -45,12 +45,12 @@ ESA PhiLab 维护的半自动图像分割标注工具，面向地球观测机器
 ```mermaid
 xychart-beta
     title "ESA-PhiLab/iris 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 169 --> 174
-    line [170, 172, 173, 173]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 169 --> 175
+    line [170, 172, 173, 174]
 ```
 
-2026-11-12 170 → 2026-12-11 173（+3）
+2026-11-13 170 → 2026-12-12 174（+4）
 
 
 ---

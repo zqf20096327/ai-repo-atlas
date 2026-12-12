@@ -45,13 +45,13 @@ Node.js + SQLite 的自托管新闻摘要管道：用户在 Perplexity Discover 
 
 ```mermaid
 xychart-beta
-    title "AI-agents-incubator/news 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    title "AI-agents-incubator/news 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 84 --> 87
+    line [85, 86, 86]
 ```
 
-2026-11-12 84 → 2026-12-11 86（+2）
+2026-11-13 85 → 2026-12-12 86（+1）
 
 
 ---

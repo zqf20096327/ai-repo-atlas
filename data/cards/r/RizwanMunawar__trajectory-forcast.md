@@ -1,6 +1,6 @@
 # RizwanMunawar/trajectory-forcast
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/RizwanMunawar/trajectory-forcast) · [官网](https://rizwanai.com) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RizwanMunawar/trajectory-forcast) · [官网](https://rizwanai.com) · 个人维护
 
 **视频目标跟踪与轨迹预测包：YOLO 检测加卡尔曼预测未来位置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RizwanMunawar/trajectory-forcast 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-12 26 → 2026-12-11 26（+0）
+2026-11-13 26 → 2026-12-12 26（+0）
 
 
 ---

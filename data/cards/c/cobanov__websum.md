@@ -1,6 +1,6 @@
 # cobanov/websum
 
-⭐ 128 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/cobanov/websum) · [官网](https://pypi.org/project/websum/) · 个人维护
+⭐ 128 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cobanov/websum) · [官网](https://pypi.org/project/websum/) · 个人维护
 
 **网页与 YouTube 视频摘要工具，可插拔 LLM 后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cobanov/websum 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-12 128 → 2026-12-11 128（+0）
+2026-11-13 128 → 2026-12-12 128（+0）
 
 
 ---

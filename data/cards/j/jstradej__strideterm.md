@@ -1,6 +1,6 @@
 # jstradej/strideterm
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jstradej/strideterm) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jstradej/strideterm) · 个人维护
 
 **把终端、AI 编码代理、Git、Docker 组织进工作区的桌面终端管理器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jstradej/strideterm 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-12 21 → 2026-12-11 22（+1）
+2026-11-13 21 → 2026-12-12 22（+1）
 
 
 ---

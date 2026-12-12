@@ -1,6 +1,6 @@
 # mupt-ai/self-bench
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mupt-ai/self-bench) · [官网](https://selfbench.dev) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mupt-ai/self-bench) · [官网](https://selfbench.dev) · 组织维护
 
 **从仓库已合并 PR 生成私有评测，测编码 agent 与模型**
 
@@ -46,12 +46,12 @@ SelfBench 从仓库已合并的 PR 重建任务：PR 描述转为指令，由编
 ```mermaid
 xychart-beta
     title "mupt-ai/self-bench 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-12 34 → 2026-12-11 35（+1）
+2026-11-13 34 → 2026-12-12 35（+1）
 
 
 ---

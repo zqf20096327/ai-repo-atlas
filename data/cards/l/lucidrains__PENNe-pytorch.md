@@ -43,12 +43,12 @@ PENNe（Enabling Quantum-Mechanical Accuracy at Biomolecular Scale）论文方�
 ```mermaid
 xychart-beta
     title "lucidrains/PENNe-pytorch 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 7 --> 17
     line [8, 11, 15, 16, 16]
 ```
 
-2026-12-05 8 → 2026-12-11 16（+8）
+2026-12-05 8 → 2026-12-12 16（+8）
 
 
 ---

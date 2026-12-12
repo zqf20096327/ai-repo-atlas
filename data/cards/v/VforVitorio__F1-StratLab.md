@@ -1,6 +1,6 @@
 # VforVitorio/F1-StratLab
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/VforVitorio/F1-StratLab) · [官网](https://f1stratlab.com/) · 个人维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/VforVitorio/F1-StratLab) · [官网](https://f1stratlab.com/) · 个人维护
 
 **面向 F1 车迷与研究者：六智能体逐圈推演回放并解释比赛策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VforVitorio/F1-StratLab 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 31 --> 39
     line [32, 34, 35, 37, 38, 38]
 ```
 
-2026-11-12 32 → 2026-12-11 38（+6）
+2026-11-13 32 → 2026-12-12 38（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # himanshu5trpth/seed-of-doubt
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/himanshu5trpth/seed-of-doubt) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/himanshu5trpth/seed-of-doubt) · 个人维护
 
 **为 ML/科学实验提供种子协议审计与多 seed 复现检验的 CLI 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "himanshu5trpth/seed-of-doubt 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

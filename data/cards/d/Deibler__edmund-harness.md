@@ -46,12 +46,12 @@ macOS 守护进程，将 Claude Code 或 Codex CLI 封装为可通过 iMessage �
 ```mermaid
 xychart-beta
     title "Deibler/edmund-harness 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nevenfo/kicad-agentic-mcp
 
-⭐ 18 · Rust · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/nevenfo/kicad-agentic-mcp) · [官网](https://github.com/nevenfo/kicad-agentic-mcp/releases/latest) · 个人维护
+⭐ 19 · Rust · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/nevenfo/kicad-agentic-mcp) · [官网](https://github.com/nevenfo/kicad-agentic-mcp/releases/latest) · 个人维护
 
 **KiCad 10 的 MCP 服务器与 agent 控制层：LLM 规划+确定性执行 PCB 设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nevenfo/kicad-agentic-mcp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-12"]
     y-axis "stars" 14 --> 20
-    line [15, 18, 19, 18, 18]
+    line [15, 18, 19, 18, 19]
 ```
 
-2026-11-12 15 → 2026-12-11 18（+3）
+2026-11-13 15 → 2026-12-12 19（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ccde141/4torm
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ccde141/4torm) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ccde141/4torm) · 个人维护 · 中文 README
 
 **多 agent 协作桌面平台：对话、会议、工作流与定时任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ccde141/4torm 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 10（+0）
 
 
 ---

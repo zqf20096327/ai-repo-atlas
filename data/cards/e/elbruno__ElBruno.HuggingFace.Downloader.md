@@ -1,6 +1,6 @@
 # elbruno/ElBruno.HuggingFace.Downloader
 
-⭐ 10 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/ElBruno.HuggingFace.Downloader) · [官网](https://elbruno.github.io/ElBruno.HuggingFace.Downloader/) · 个人维护
+⭐ 11 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/ElBruno.HuggingFace.Downloader) · [官网](https://elbruno.github.io/ElBruno.HuggingFace.Downloader/) · 个人维护
 
 **供 .NET 开发者从 Hugging Face 下载模型与分词器文件的库与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elbruno/ElBruno.HuggingFace.Downloader 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

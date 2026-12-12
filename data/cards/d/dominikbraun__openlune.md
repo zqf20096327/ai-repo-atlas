@@ -1,6 +1,6 @@
 # dominikbraun/openlune
 
-⭐ 159 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dominikbraun/openlune) · [官网](https://openlune.io) · 个人维护
+⭐ 162 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dominikbraun/openlune) · [官网](https://openlune.io) · 个人维护
 
 **为多 AI 客户端统一声明并配置指令、Agent、技能与 MCP 服务器的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dominikbraun/openlune 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 174
-    line [4, 33, 44, 57, 69, 159, 159]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 177
+    line [4, 33, 44, 57, 69, 159, 162]
 ```
 
-2026-12-03 4 → 2026-12-11 159（+155）
+2026-12-03 4 → 2026-12-12 162（+158）
 
 
 ---

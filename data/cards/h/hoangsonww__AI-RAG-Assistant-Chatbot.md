@@ -1,6 +1,6 @@
 # hoangsonww/AI-RAG-Assistant-Chatbot
 
-⭐ 55 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/AI-RAG-Assistant-Chatbot) · [官网](https://lumina-david.vercel.app) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/AI-RAG-Assistant-Chatbot) · [官网](https://lumina-david.vercel.app) · 个人维护
 
 **个人 AI 助手全栈应用：混合 RAG 问答与聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/AI-RAG-Assistant-Chatbot 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 51 --> 56
-    line [52, 53, 55, 55]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 51 --> 57
+    line [52, 53, 55, 56]
 ```
 
-2026-11-12 52 → 2026-12-11 55（+3）
+2026-11-13 52 → 2026-12-12 56（+4）
 
 
 ---

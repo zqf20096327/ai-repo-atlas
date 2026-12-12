@@ -1,6 +1,6 @@
 # mekedron/ClipSlop
 
-⭐ 39 · Swift · MIT · 推送 2026-07-28 · [GitHub](https://github.com/mekedron/ClipSlop) · [官网](https://mekedron.github.io/ClipSlop/) · 个人维护
+⭐ 41 · Swift · MIT · 推送 2026-07-28 · [GitHub](https://github.com/mekedron/ClipSlop) · [官网](https://mekedron.github.io/ClipSlop/) · 个人维护
 
 **macOS 全局快捷键 AI 文本改写工具：选中文本一键修语法/翻译/排版**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mekedron/ClipSlop 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 38 --> 42
+    line [39, 41]
 ```
 
-2026-11-12 39 → 2026-12-11 39（+0）
+2026-11-13 39 → 2026-12-12 41（+2）
 
 
 ---

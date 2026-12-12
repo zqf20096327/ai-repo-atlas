@@ -1,6 +1,6 @@
 # RyanWeb31110/paraline
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RyanWeb31110/paraline) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RyanWeb31110/paraline) · 个人维护 · 中文 README
 
 **自备 API key 的浏览器双语翻译与多语言写作扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RyanWeb31110/paraline 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

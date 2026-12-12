@@ -1,6 +1,6 @@
 # 888newstep/ai-agent-platform
 
-⭐ 127 · Java · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/888newstep/ai-agent-platform) · 个人维护 · 中文 README
+⭐ 128 · Java · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/888newstep/ai-agent-platform) · 个人维护 · 中文 README
 
 **给开发者的 Java 企业 AI Agent 服务端：RAG+ReAct+评测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "888newstep/ai-agent-platform 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-12"]
     y-axis "stars" 125 --> 129
-    line [126, 127, 128, 127, 126, 127, 127]
+    line [126, 127, 128, 127, 126, 127, 128]
 ```
 
-2026-11-12 126 → 2026-12-11 127（+1）
+2026-11-13 126 → 2026-12-12 128（+2）
 
 
 ---

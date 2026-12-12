@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-megathreads
 
-⭐ 76 · 推送 2026-11-19 · [GitHub](https://github.com/AtlasOmnia/hermes-megathreads) · [官网](https://www.reddit.com/r/hermesagent/) · 组织维护
+⭐ 77 · 推送 2026-11-19 · [GitHub](https://github.com/AtlasOmnia/hermes-megathreads) · [官网](https://www.reddit.com/r/hermesagent/) · 组织维护
 
 **Hermes Agent 社区维护的 Reddit 超级帖 Markdown 参考汇编**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AtlasOmnia/hermes-megathreads 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 66 --> 77
-    line [67, 68, 69, 70, 71, 72, 73, 74, 76, 76]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 66 --> 78
+    line [67, 68, 69, 70, 71, 72, 73, 74, 76, 77]
 ```
 
-2026-11-12 67 → 2026-12-11 76（+9）
+2026-11-13 67 → 2026-12-12 77（+10）
 
 
 ---

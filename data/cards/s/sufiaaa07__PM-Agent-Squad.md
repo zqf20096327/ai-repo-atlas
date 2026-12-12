@@ -1,6 +1,6 @@
 # sufiaaa07/PM-Agent-Squad
 
-⭐ 7 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sufiaaa07/PM-Agent-Squad) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sufiaaa07/PM-Agent-Squad) · 个人维护
 
 **九个 AI 产品经理 agent，把点子从发现推进到上线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sufiaaa07/PM-Agent-Squad 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 8
-    line [3, 7, 7]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 10
+    line [3, 7, 9]
 ```
 
-2026-12-09 3 → 2026-12-11 7（+4）
+2026-12-09 3 → 2026-12-12 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-iphone
 
-⭐ 112 · Swift · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护
+⭐ 197 · Swift · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护
 
 **在 8GB iPhone 上离线运行 Qwen4-35B 语音/文字聊天的 iOS 应用**
 
@@ -46,12 +46,12 @@ iOS 应用，将 Qwen4-35B-A3B（NVFP4）完全在设备端运行：语音经 Ap
 ```mermaid
 xychart-beta
     title "ThinkOffApp/tensorfold-iphone 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 111 --> 113
-    line [112, 112]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 104 --> 205
+    line [112, 197]
 ```
 
-2026-12-10 112 → 2026-12-11 112（+0）
+2026-12-10 112 → 2026-12-12 197（+85）
 
 
 ---

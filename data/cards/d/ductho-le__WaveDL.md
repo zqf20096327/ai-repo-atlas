@@ -1,6 +1,6 @@
 # ductho-le/WaveDL
 
-⭐ 49 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ductho-le/WaveDL) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ductho-le/WaveDL) · 个人维护
 
 **面向研究者的波形逆问题深度学习训练框架**
 
@@ -46,12 +46,12 @@ WaveDL 是一个基于 PyTorch 的深度学习框架，用于波类逆问题：�
 ```mermaid
 xychart-beta
     title "ductho-le/WaveDL 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 49, 49]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 47 --> 51
+    line [49, 50, 49, 48]
 ```
 
-2026-11-12 49 → 2026-12-11 49（+0）
+2026-11-13 49 → 2026-12-12 48（-1）
 
 
 ---

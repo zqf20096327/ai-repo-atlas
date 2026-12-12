@@ -1,6 +1,6 @@
 # Kuble-Lab/open-creative-director
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kuble-Lab/open-creative-director) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kuble-Lab/open-creative-director) · 组织维护
 
 **本地优先的聊天式 AI 创意制作工具：规划并生成图像、视频、语音与动图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Kuble-Lab/open-creative-director 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 12（+2）
 
 
 ---

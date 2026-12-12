@@ -1,6 +1,6 @@
 # NJU-SOARLAB/soar-devflow
 
-⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NJU-SOARLAB/soar-devflow) · [官网](https://soar-lab.org/soar-devflow/) · 组织维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NJU-SOARLAB/soar-devflow) · [官网](https://soar-lab.org/soar-devflow/) · 组织维护 · 中文 README
 
 **面向大项目开发的飞书进度管理与 VitePress 文档工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NJU-SOARLAB/soar-devflow 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 13
+    line [3, 10, 12]
 ```
 
-2026-12-02 3 → 2026-12-11 10（+7）
+2026-12-02 3 → 2026-12-12 12（+9）
 
 
 ---

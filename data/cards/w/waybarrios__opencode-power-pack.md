@@ -1,6 +1,6 @@
 # waybarrios/opencode-power-pack
 
-⭐ 563 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/waybarrios/opencode-power-pack) · [官网](https://skills.waybarrios.com) · 个人维护
+⭐ 564 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/waybarrios/opencode-power-pack) · [官网](https://skills.waybarrios.com) · 个人维护
 
 **为 Claude Code/Codex/OpenCode/Pi 提供 55 个编码工作流技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "waybarrios/opencode-power-pack 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 553 --> 564
-    line [554, 556, 557, 558, 559, 558, 560, 562, 561, 563, 563]
+    title "waybarrios/opencode-power-pack 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 555 --> 565
+    line [556, 557, 558, 559, 558, 560, 562, 561, 563, 564]
 ```
 
-2026-11-12 554 → 2026-12-11 563（+9）
+2026-11-13 556 → 2026-12-12 564（+8）
 
 
 ---

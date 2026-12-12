@@ -1,6 +1,6 @@
 # origin-corps/origin-router
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/origin-corps/origin-router) · [官网](https://origin-labs-ai.vercel.app/projects/side-projects/origin-router) · 组织维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/origin-corps/origin-router) · [官网](https://origin-labs-ai.vercel.app/projects/side-projects/origin-router) · 组织维护
 
 **本地 AI 网关：一个端点接入 192+ 提供商并自动路由回退**
 
@@ -46,12 +46,12 @@ OriginRouter 是运行在本机的 OpenAI/Anthropic 兼容网关，将 Claude Co
 ```mermaid
 xychart-beta
     title "origin-corps/origin-router 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-06 3 → 2026-12-11 5（+2）
+2026-12-06 3 → 2026-12-12 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vincent-Xi08/IntentRoute-AI
 
-⭐ 241 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Vincent-Xi08/IntentRoute-AI) · 个人维护 · 中文 README
+⭐ 197 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Vincent-Xi08/IntentRoute-AI) · 个人维护 · 中文 README
 
 **Windows 分应用代理路由工具：AI 起草 sing-box TUN 路由规则**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vincent-Xi08/IntentRoute-AI 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 240 --> 261
-    line [260, 259, 241, 241]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 191 --> 266
+    line [260, 259, 241, 197]
 ```
 
-2026-11-12 260 → 2026-12-11 241（-19）
+2026-11-13 260 → 2026-12-12 197（-63）
 
 
 ---

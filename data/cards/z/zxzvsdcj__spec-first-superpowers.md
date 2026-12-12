@@ -1,6 +1,6 @@
 # zxzvsdcj/spec-first-superpowers
 
-⭐ 20 · Python · 推送 2026-12-09 · [GitHub](https://github.com/zxzvsdcj/spec-first-superpowers) · 个人维护
+⭐ 19 · Python · 推送 2026-12-09 · [GitHub](https://github.com/zxzvsdcj/spec-first-superpowers) · 个人维护
 
 **Cursor Agent 技能：强制 AI 先写规范再写代码的工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zxzvsdcj/spec-first-superpowers 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    line [19, 20, 19]
 ```
 
-2026-11-12 19 → 2026-12-11 20（+1）
+2026-11-13 19 → 2026-12-12 19（+0）
 
 
 ---

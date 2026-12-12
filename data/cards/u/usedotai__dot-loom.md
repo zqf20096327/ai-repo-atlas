@@ -1,6 +1,6 @@
 # usedotai/dot-loom
 
-⭐ 136 · JavaScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/usedotai/dot-loom) · [官网](https://app.usedot.xyz) · 组织维护
+⭐ 137 · JavaScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/usedotai/dot-loom) · [官网](https://app.usedot.xyz) · 组织维护
 
 **面向开发者的多模型自适应推理编排运行时**
 
@@ -45,12 +45,12 @@ Dot Loom 是一个开源、供应商可插拔的自适应推理编排运行时�
 ```mermaid
 xychart-beta
     title "usedotai/dot-loom 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-12"]
     y-axis "stars" 134 --> 147
-    line [146, 137, 136, 135, 136, 136]
+    line [146, 137, 136, 135, 136, 137]
 ```
 
-2026-11-12 146 → 2026-12-11 136（-10）
+2026-11-13 146 → 2026-12-12 137（-9）
 
 
 ---

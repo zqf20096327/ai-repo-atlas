@@ -1,6 +1,6 @@
 # triody-ai/trio
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/triody-ai/trio) · [官网](https://triody.io) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/triody-ai/trio) · [官网](https://triody.io) · 组织维护
 
 **实时推理引擎：为语音/视频实时会话模型提供低延迟服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "triody-ai/trio 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
 ```
 
-2026-12-10 19 → 2026-12-11 19（+0）
+2026-12-10 19 → 2026-12-12 21（+2）
 
 
 ---

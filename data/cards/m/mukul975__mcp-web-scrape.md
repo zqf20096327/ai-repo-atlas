@@ -1,6 +1,6 @@
 # mukul975/mcp-web-scrape
 
-⭐ 51 · TypeScript · MIT · 推送 2026-02-16 · [GitHub](https://github.com/mukul975/mcp-web-scrape) · [官网](https://github.com/mukul975/mcp-web-scrape#readme) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-02-16 · [GitHub](https://github.com/mukul975/mcp-web-scrape) · [官网](https://github.com/mukul975/mcp-web-scrape#readme) · 个人维护
 
 **面向 AI agent 的网页内容抓取 MCP 服务器：抓取 URL 输出带引用的 Markdown**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mukul975/mcp-web-scrape 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 49 --> 54
+    line [50, 51, 53]
 ```
 
-2026-11-12 50 → 2026-12-11 51（+1）
+2026-11-13 50 → 2026-12-12 53（+3）
 
 
 ---

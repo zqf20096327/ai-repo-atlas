@@ -1,6 +1,6 @@
 # leefrane-creator/xhs-trending-cards
 
-⭐ 12 · HTML · MIT · 推送 2026-05-30 · [GitHub](https://github.com/leefrane-creator/xhs-trending-cards) · [官网](https://github.com/leefrane-creator/xhs-trending-cards) · 个人维护 · 中文 README
+⭐ 13 · HTML · MIT · 推送 2026-05-30 · [GitHub](https://github.com/leefrane-creator/xhs-trending-cards) · [官网](https://github.com/leefrane-creator/xhs-trending-cards) · 个人维护 · 中文 README
 
 **AI Agent 技能：从小红书榜单数据生成社交传播卡片**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "leefrane-creator/xhs-trending-cards 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

@@ -47,12 +47,12 @@ PRAXO-CORE AI Agent 框架契约的 Julia 实现，提供工具调用解析、po
 ```mermaid
 xychart-beta
     title "axisvela/PraxoCore.jl 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-11"]
+    x-axis ["2026-12-02", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-11 3（+0）
+2026-12-02 3 → 2026-12-12 3（+0）
 
 
 ---

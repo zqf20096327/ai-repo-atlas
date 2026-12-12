@@ -1,10 +1,10 @@
 # microsoft/SkillOpt
 
-⭐ 19,818 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/SkillOpt) · [官网](https://aka.ms/skillopt) · 组织维护
+⭐ 19,845 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/SkillOpt) · [官网](https://aka.ms/skillopt) · 组织维护 · 中文 README
 
 **为冻结 LLM agent 训练可复用自然语言技能的文本空间优化器**
 
-SkillOpt 将技能文档视作冻结 agent 的可训练状态，用优化器模型把带评分的 rollout 转成对单个技能文档的受限增删改编辑，默认路径要求候选编辑在留出验证集上严格提升才被接受，另含文本学习率预算、被拒编辑缓冲与逐 epoch 慢/元更新。部署产物为 300–2,000 token 的 best_skill.md，推理阶段零额外模型调用。提供 PyPI 包、WebUI 监控面板、六个内置基准与多后端支持，附 SkillOpt-Sleep 离线自我演化 CLI。属微软 AgentOpt 系列项目。
+SkillOpt 将技能文档视为冻结 agent 的可训练状态，用独立的优化器模型把打分 rollout 转换为对单个技能文档的有界增删改编辑；默认路径要求候选编辑严格提升 held-out 验证分数才被接受，并配有文本学习率预算、被拒编辑缓冲与按 epoch 的慢/元更新。部署产物为 300–2,000 token 的 best_skill.md，在推理期不增加模型调用。支持 OpenAI/Azure/Claude/Qwen/MiniMax 后端、六个内置基准与可选 WebUI 监控面板，v0.2.0 附带 nightly 离线自我演化引擎 skillopt-sleep。安装方式为 pip（Python 3.10+）。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@ SkillOpt 将技能文档视作冻结 agent 的可训练状态，用优化器模�
 
 ## 能力要点
 
-- 以验证门控的轨迹驱动编辑训练技能文档，不改模型权重
-- 部署产物为 300–2,000 token 的 best_skill.md，推理时零额外模型调用
-- 多后端支持：OpenAI/Azure/Claude/Qwen/MiniMax，含 openai_compatible 通用后端
-- 提供 WebUI 监控面板与 skillopt-sleep 离线自我演化 CLI
+- 以 rollout→reflect→aggregate→select→update→evaluate 的训练循环优化技能文档
+- 验证门控更新：候选编辑需严格提升 held-out 验证分数
+- 多后端支持（OpenAI/Azure/Claude/Qwen/MiniMax）与 openai_compatible 兼容协议
+- 部署产物 best_skill.md 在推理期零额外模型调用
 
 ## 适用场景
 
-- 为冻结的 LLM agent 系统训练可复用技能文档
-- 在多个基准上对 agent 技能做系统化训练与评测
-- 对本地编码 agent 的历史会话做离线技能沉淀与整合
+- 为编码 agent（Claude Code/Codex CLI）训练可复用的任务技能文档
+- 在不改动模型权重的前提下按基准迭代优化 agent 表现
+- 通过 nightly 离线引擎复盘历史会话并沉淀已验证技能
 
 ## 场景标签
 
-`模型评测` `提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: **SkillOpt treats the skill document as the trainable state of a frozen
-> L63: A backend = a chat / exec target (e.g. `openai_chat`, `claude_chat`,
-> L101: SkillOpt is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent sys
+> L24: - **[2026-06-02]** 🎉 **SkillOpt v0.1.0 is now available on PyPI!** Install with `pip install skillopt`. This initia
+> L33: **SkillOpt treats the skill document as the trainable state of a frozen
+> L102: SkillOpt is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent sys
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/SkillOpt 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 18960 --> 19896
-    line [19038, 19067, 19078, 19088, 19108, 19123, 19150, 19163, 19169, 19179, 19180, 19193, 19262, 19300, 19321, 19338, 19407, 19457, 19509, 19545, 19575, 19598, 19672, 19741, 19818, 19818]
+    title "microsoft/SkillOpt 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 18990 --> 19922
+    line [19067, 19078, 19088, 19108, 19123, 19150, 19163, 19169, 19179, 19180, 19193, 19262, 19300, 19321, 19338, 19407, 19457, 19509, 19545, 19575, 19598, 19672, 19741, 19818, 19845]
 ```
 
-2026-11-12 19,038 → 2026-12-11 19,818（+780）
+2026-11-13 19,067 → 2026-12-12 19,845（+778）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ee3c0dac7ce4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5ae3a71c730c` · [字段定义](../../DATASET.md)*

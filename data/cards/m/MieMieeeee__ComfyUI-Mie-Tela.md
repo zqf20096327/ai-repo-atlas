@@ -1,6 +1,6 @@
 # MieMieeeee/ComfyUI-Mie-Tela
 
-⭐ 88 · Python · 推送 2026-12-10 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
+⭐ 99 · Python · 推送 2026-12-11 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
 **ComfyUI 插件：用 Tela 运行时生成带音频的 MiniMax H3 视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MieMieeeee/ComfyUI-Mie-Tela 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 87 --> 100
+    line [88, 99]
 ```
 
-2026-12-10 88 → 2026-12-11 88（+0）
+2026-12-10 88 → 2026-12-12 99（+11）
 
 
 ---

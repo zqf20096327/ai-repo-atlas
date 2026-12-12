@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YeStarOne/feiyuos-stardew-ai-farmer 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    title "YeStarOne/feiyuos-stardew-ai-farmer 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6, 6]
 ```
 
-2026-11-12 3 → 2026-12-11 6（+3）
+2026-11-13 4 → 2026-12-12 6（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jahangeer-dev7/cleanyourphone
 
-⭐ 3 · Python · 推送 2026-10-26 · [GitHub](https://github.com/jahangeer-dev7/cleanyourphone) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 AI 编码代理通过 ADB 冻结 Android 预装软件的工具集**
 

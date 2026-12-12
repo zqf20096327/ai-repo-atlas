@@ -1,6 +1,6 @@
 # pavlovfilmdirector/ComfyUI-VFX-Suite
 
-⭐ 24 · JavaScript · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/pavlovfilmdirector/ComfyUI-VFX-Suite) · 个人维护
+⭐ 25 · JavaScript · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/pavlovfilmdirector/ComfyUI-VFX-Suite) · 个人维护
 
 **ComfyUI 内本地 VFX 工作室：素材进、成片出，全程开源权重模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pavlovfilmdirector/ComfyUI-VFX-Suite 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-12 22 → 2026-12-11 24（+2）
+2026-11-13 22 → 2026-12-12 25（+3）
 
 
 ---

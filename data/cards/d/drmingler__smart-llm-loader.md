@@ -1,6 +1,6 @@
 # drmingler/smart-llm-loader
 
-⭐ 237 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/drmingler/smart-llm-loader) · 个人维护
+⭐ 238 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/drmingler/smart-llm-loader) · 个人维护
 
 **把各类文档转为 LLM 可用 chunk 的 Python 文档处理库**
 
@@ -46,12 +46,12 @@ Python 包，将 PDF 等文档转换为 markdown 并切分为面向 LLM 的 chun
 ```mermaid
 xychart-beta
     title "drmingler/smart-llm-loader 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-12"]
     y-axis "stars" 236 --> 254
-    line [253, 242, 241, 239, 238, 237, 237]
+    line [253, 242, 241, 239, 238, 237, 238]
 ```
 
-2026-11-12 253 → 2026-12-11 237（-16）
+2026-11-13 253 → 2026-12-12 238（-15）
 
 
 ---

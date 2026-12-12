@@ -1,6 +1,6 @@
 # jackwener/boss-cli
 
-⭐ 1,081 · Python · 推送 2026-10-09 · [GitHub](https://github.com/jackwener/boss-cli) · 个人维护 · 中文 README
+⭐ 1,082 · Python · 推送 2026-10-09 · [GitHub](https://github.com/jackwener/boss-cli) · 个人维护 · 中文 README
 
 **求职者与招聘方在终端管理 BOSS 直聘的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jackwener/boss-cli 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 1080 --> 1082
-    line [1081, 1081]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 1080 --> 1083
+    line [1081, 1082]
 ```
 
-2026-12-10 1,081 → 2026-12-11 1,081（+0）
+2026-12-10 1,081 → 2026-12-12 1,082（+1）
 
 
 ---

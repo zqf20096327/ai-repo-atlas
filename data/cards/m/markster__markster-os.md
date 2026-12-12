@@ -1,6 +1,6 @@
 # markster/markster-os
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/markster/markster-os) · [官网](https://markster.ai/) · 组织维护
+⭐ 55 · Python · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/markster/markster-os) · [官网](https://markster.ai/) · 组织维护
 
 **在 AI agent 内运行的 B2B 销售/GTM 方法论与技能体系**
 
@@ -46,12 +46,12 @@ Markster OS 是一套基于 ScaleOS 方法论的 B2B GTM（进入市场）操作
 ```mermaid
 xychart-beta
     title "markster/markster-os 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 52 --> 56
+    line [53, 54, 55]
 ```
 
-2026-11-12 53 → 2026-12-11 54（+1）
+2026-11-13 53 → 2026-12-12 55（+2）
 
 
 ---

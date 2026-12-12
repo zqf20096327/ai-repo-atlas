@@ -1,6 +1,6 @@
 # Narwhal-Lab/MagicSkills
 
-⭐ 324 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/Narwhal-Lab/MagicSkills) · 组织维护 · 中文 README
+⭐ 326 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/Narwhal-Lab/MagicSkills) · 组织维护 · 中文 README
 
 **跨 agent 复用 SKILL.md 技能的本地共享技能池基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Narwhal-Lab/MagicSkills 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 318 --> 325
-    line [319, 320, 321, 322, 323, 324, 324]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 318 --> 327
+    line [319, 320, 321, 322, 323, 324, 326]
 ```
 
-2026-11-12 319 → 2026-12-11 324（+5）
+2026-11-13 319 → 2026-12-12 326（+7）
 
 
 ---

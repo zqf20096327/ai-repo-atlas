@@ -1,6 +1,6 @@
 # mathaix/harness203
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mathaix/harness203) · [官网](https://claramap.com) · 组织维护
+⭐ 9 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mathaix/harness203) · [官网](https://claramap.com) · 组织维护
 
 **基于 Pi 的开源 Chrome 扩展：对话式操作网页研究、摘要与提取**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mathaix/harness203 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 9（+4）
 
 
 ---

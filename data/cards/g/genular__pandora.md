@@ -1,6 +1,6 @@
 # genular/pandora
 
-⭐ 141 · Vue · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/genular/pandora) · [官网](https://atomic-lab.org) · 组织维护
+⭐ 141 · Vue · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/genular/pandora) · [官网](https://atomic-lab.org) · 组织维护
 
 **面向生物医学研究者的预测建模与组学数据分析平台**
 
@@ -45,12 +45,12 @@ PANDORA 是由 aTomic Lab 开发维护的研究平台，针对生物医学高维
 ```mermaid
 xychart-beta
     title "genular/pandora 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-12-10 141 → 2026-12-11 141（+0）
+2026-12-10 141 → 2026-12-12 141（+0）
 
 
 ---

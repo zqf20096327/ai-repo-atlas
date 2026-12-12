@@ -1,6 +1,6 @@
 # shiyan688/padnote
 
-⭐ 11 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shiyan688/padnote) · 个人维护 · 中文 README
+⭐ 11 · Java · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shiyan688/padnote) · 个人维护 · 中文 README
 
 **平板开源手写笔记：圈选纸面内容向自选模型提问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shiyan688/padnote 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-05 10 → 2026-12-11 11（+1）
+2026-12-05 10 → 2026-12-12 11（+1）
 
 
 ---

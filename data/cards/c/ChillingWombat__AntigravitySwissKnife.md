@@ -1,6 +1,6 @@
 # ChillingWombat/AntigravitySwissKnife
 
-⭐ 20 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ChillingWombat/AntigravitySwissKnife) · 个人维护
+⭐ 21 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ChillingWombat/AntigravitySwissKnife) · 个人维护
 
 **Google Antigravity 的跨平台桌面伴生工具与后台守护进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChillingWombat/AntigravitySwissKnife 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 21（+1）
 
 
 ---

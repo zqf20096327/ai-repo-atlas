@@ -1,6 +1,6 @@
 # System64fumo/kappai
 
-⭐ 20 · C · MIT · 推送 2026-12-09 · [GitHub](https://github.com/System64fumo/kappai) · 个人维护
+⭐ 21 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/System64fumo/kappai) · 个人维护
 
 **面向低端硬件优化的本地 LLM 推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "System64fumo/kappai 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-02", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-02", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-12 17 → 2026-12-11 20（+3）
+2026-11-13 17 → 2026-12-12 21（+4）
 
 
 ---

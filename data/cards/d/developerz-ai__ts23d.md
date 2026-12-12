@@ -1,6 +1,6 @@
 # developerz-ai/ts23d
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/developerz-ai/ts23d) · [官网](https://developerz-ai.github.io/ts23d/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给编码 agent 的免费 3D 资产生成器：TS DSL 编译为游戏可用 glTF**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

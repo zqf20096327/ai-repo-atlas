@@ -1,6 +1,6 @@
 # KRLabsOrg/rulechef
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/KRLabsOrg/rulechef) · [官网](https://krlabsorg.github.io/rulechef/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/KRLabsOrg/rulechef) · [官网](https://krlabsorg.github.io/rulechef/) · 组织维护
 
 **用 LLM 从示例合成规则的 Python 库，推理期免 LLM**
 
@@ -46,12 +46,12 @@ RuleChef 从用户提供的标注示例出发，通过 LLM 合成 regex、Python
 ```mermaid
 xychart-beta
     title "KRLabsOrg/rulechef 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-04", "2026-12-12"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 39]
 ```
 
-2026-11-12 37 → 2026-12-11 39（+2）
+2026-11-13 37 → 2026-12-12 39（+2）
 
 
 ---

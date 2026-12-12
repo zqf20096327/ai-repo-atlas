@@ -1,6 +1,6 @@
 # shoaibyazdani/leo-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shoaibyazdani/leo-agent) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shoaibyazdani/leo-agent) · 个人维护
 
 **模块化自主智能体平台：持久任务、分层记忆、多智能体协作**
 
@@ -46,12 +46,12 @@ LEO 是一个模块化、与供应商无关的个人自主智能体平台，提�
 ```mermaid
 xychart-beta
     title "shoaibyazdani/leo-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 4（+0）
 
 
 ---

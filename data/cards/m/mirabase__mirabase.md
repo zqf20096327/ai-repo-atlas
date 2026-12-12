@@ -1,6 +1,6 @@
 # mirabase/mirabase
 
-⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
 
 **AI agent 的文件系统+知识库+长期记忆引擎**
 
@@ -46,12 +46,12 @@ Mirabase 提供一个自托管或托管的引擎：agent 通过 REST 或 MCP 读
 ```mermaid
 xychart-beta
     title "mirabase/mirabase 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 77 --> 92
+    line [78, 91]
 ```
 
-2026-12-10 78 → 2026-12-11 78（+0）
+2026-12-10 78 → 2026-12-12 91（+13）
 
 
 ---

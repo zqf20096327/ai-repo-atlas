@@ -1,6 +1,6 @@
 # gethrbr/harbor
 
-⭐ 80 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gethrbr/harbor) · [官网](https://gethrbr.com) · 组织维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gethrbr/harbor) · [官网](https://gethrbr.com) · 组织维护
 
 **为 AI 编码 agent 提供本地运行的记忆与护栏系统**
 
@@ -46,12 +46,12 @@ Harbor 是在本地运行的工具，为 Claude Code、Codex、Cursor 和 GitHub
 ```mermaid
 xychart-beta
     title "gethrbr/harbor 星数(近 7 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 87
-    line [5, 9, 12, 32, 75, 80, 80]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 90
+    line [5, 9, 12, 32, 75, 80, 83]
 ```
 
-2026-12-04 5 → 2026-12-11 80（+75）
+2026-12-04 5 → 2026-12-12 83（+78）
 
 
 ---

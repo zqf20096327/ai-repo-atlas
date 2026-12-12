@@ -1,6 +1,6 @@
 # EnragedAntelope/comfyui-stylebook
 
-⭐ 16 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EnragedAntelope/comfyui-stylebook) · [官网](https://enragedantelope.github.io/comfyui-stylebook/docs/gallery/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EnragedAntelope/comfyui-stylebook) · [官网](https://enragedantelope.github.io/comfyui-stylebook/docs/gallery/) · 个人维护
 
 **ComfyUI 风格/艺术家/修饰词提示词节点包，含预览图库**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点包，提供 700+ 视觉风格（每个含描述、关键
 ```mermaid
 xychart-beta
     title "EnragedAntelope/comfyui-stylebook 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    x-axis ["2026-11-13", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-12 12 → 2026-12-11 16（+4）
+2026-11-13 12 → 2026-12-12 17（+5）
 
 
 ---

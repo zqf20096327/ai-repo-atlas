@@ -46,12 +46,12 @@ PerpetualBooster 是一个梯度提升机（GBM）实现，通过 `budget` 参�
 ```mermaid
 xychart-beta
     title "deadsoul44/perpetual 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 720 --> 722
     line [721, 721]
 ```
 
-2026-12-10 721 → 2026-12-11 721（+0）
+2026-12-10 721 → 2026-12-12 721（+0）
 
 
 ---

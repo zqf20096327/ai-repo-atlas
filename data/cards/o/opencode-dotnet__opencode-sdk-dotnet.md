@@ -1,6 +1,6 @@
 # opencode-dotnet/opencode-sdk-dotnet
 
-⭐ 46 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
 
 **面向 .NET 开发者的 opencode HTTP API 类型化客户端 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opencode-dotnet/opencode-sdk-dotnet 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-12 46 → 2026-12-11 46（+0）
+2026-11-13 46 → 2026-12-12 47（+1）
 
 
 ---

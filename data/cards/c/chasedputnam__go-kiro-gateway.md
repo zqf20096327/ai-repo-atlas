@@ -1,6 +1,6 @@
 # chasedputnam/go-kiro-gateway
 
-⭐ 13 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/chasedputnam/go-kiro-gateway) · 个人维护
+⭐ 14 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/chasedputnam/go-kiro-gateway) · 个人维护
 
 **把 Kiro（Amazon Q）模型转成 OpenAI/Anthropic 兼容 API 的网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chasedputnam/go-kiro-gateway 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 14（+1）
 
 
 ---

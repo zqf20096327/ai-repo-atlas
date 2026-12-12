@@ -1,6 +1,6 @@
 # klausners/course-builder
 
-⭐ 21 · Shell · MIT · 推送 2026-10-27 · [GitHub](https://github.com/klausners/course-builder) · 个人维护
+⭐ 22 · Shell · MIT · 推送 2026-10-27 · [GitHub](https://github.com/klausners/course-builder) · 个人维护
 
 **Claude Code 插件：基于真实文章研究并生成结构化课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "klausners/course-builder 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-12 18 → 2026-12-11 21（+3）
+2026-11-13 18 → 2026-12-12 22（+4）
 
 
 ---

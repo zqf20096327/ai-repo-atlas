@@ -46,12 +46,12 @@ AAAI-2025 论文 ChangeDiff 的官方 PyTorch 实现：基于扩散模型，通�
 ```mermaid
 xychart-beta
     title "DZhaoXd/ChangeDiff 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-12 55 → 2026-12-11 55（+0）
+2026-11-13 55 → 2026-12-12 55（+0）
 
 
 ---

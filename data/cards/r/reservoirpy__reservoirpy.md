@@ -1,6 +1,6 @@
 # reservoirpy/reservoirpy
 
-⭐ 663 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/reservoirpy/reservoirpy) · [官网](https://reservoirpy.readthedocs.io/) · 组织维护
+⭐ 666 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/reservoirpy/reservoirpy) · [官网](https://reservoirpy.readthedocs.io/) · 组织维护
 
 **面向研究者的储层计算库：构建回声状态网络并做时序预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reservoirpy/reservoirpy 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 662 --> 665
-    line [664, 663, 663]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 662 --> 667
+    line [664, 663, 666]
 ```
 
-2026-11-12 664 → 2026-12-11 663（-1）
+2026-11-13 664 → 2026-12-12 666（+2）
 
 
 ---

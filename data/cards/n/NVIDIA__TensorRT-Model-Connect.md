@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-Model-Connect
 
-⭐ 309 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/TensorRT-Model-Connect) · [官网](https://nvidia.github.io/TensorRT-Model-Connect/) · 组织维护
+⭐ 311 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/TensorRT-Model-Connect) · [官网](https://nvidia.github.io/TensorRT-Model-Connect/) · 组织维护
 
 **将 HuggingFace 模型经 TensorRT 端到端部署的 C++ 参考实现集**
 
@@ -44,13 +44,13 @@ NVIDIA 维护的 TensorRT 之上的 AI 模型参考实现集合：从 Hugging Fa
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/TensorRT-Model-Connect 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 293 --> 310
-    line [294, 295, 297, 298, 299, 300, 301, 303, 305, 306, 307, 308, 309, 309]
+    title "NVIDIA/TensorRT-Model-Connect 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 294 --> 312
+    line [295, 297, 298, 299, 300, 301, 303, 305, 306, 307, 308, 309, 311]
 ```
 
-2026-11-12 294 → 2026-12-11 309（+15）
+2026-11-13 295 → 2026-12-12 311（+16）
 
 
 ---

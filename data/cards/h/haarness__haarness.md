@@ -1,6 +1,6 @@
 # haarness/haarness
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/haarness/haarness) · [官网](https://haarness.ai) · 组织维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/haarness/haarness) · [官网](https://haarness.ai) · 组织维护
 
 **开源 AI 编码代理：终端、桌面与编辑器多端协作**
 
@@ -47,12 +47,12 @@ Haarness 是一个支持任意模型的开源 AI 编码代理，以单个 Rust �
 ```mermaid
 xychart-beta
     title "haarness/haarness 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-11-12 7 → 2026-12-11 8（+1）
+2026-11-13 7 → 2026-12-12 8（+1）
 
 
 ---

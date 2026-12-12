@@ -1,6 +1,6 @@
 # nbonamy/multi-llm-ts
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/nbonamy/multi-llm-ts) · [官网](https://nbonamy.github.io/multi-llm-ts) · 个人维护
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/nbonamy/multi-llm-ts) · [官网](https://nbonamy.github.io/multi-llm-ts) · 个人维护
 
 **统一调用多家 LLM 提供商 API 的 TypeScript 库**
 
@@ -45,12 +45,12 @@ TypeScript 库，为 12 家 LLM 提供商（Anthropic、Azure AI、Cerebras、De
 ```mermaid
 xychart-beta
     title "nbonamy/multi-llm-ts 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 83 --> 86
+    line [85, 84]
 ```
 
-2026-11-12 85 → 2026-12-11 85（+0）
+2026-11-13 85 → 2026-12-12 84（-1）
 
 
 ---

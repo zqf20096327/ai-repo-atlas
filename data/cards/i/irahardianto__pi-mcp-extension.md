@@ -45,12 +45,12 @@ TypeScript 编写的 Model Context Protocol 客户端扩展，供 Pi coding agen
 ```mermaid
 xychart-beta
     title "irahardianto/pi-mcp-extension 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 12（+1）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

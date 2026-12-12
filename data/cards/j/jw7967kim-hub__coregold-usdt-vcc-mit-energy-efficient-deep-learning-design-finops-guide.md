@@ -1,6 +1,6 @@
 # jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide
 
-⭐ 9 · 推送 2026-12-09 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-12-09 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 CoreGold USDT 虚拟卡开卡充值教程**
 
@@ -46,12 +46,12 @@ README 以 MIT 深度学习节能设计研究的新闻叙述为引子，正文�
 ```mermaid
 xychart-beta
     title "jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 8 --> 26
+    line [9, 25]
 ```
 
-2026-12-10 9 → 2026-12-11 9（+0）
+2026-12-10 9 → 2026-12-12 25（+16）
 
 
 ---

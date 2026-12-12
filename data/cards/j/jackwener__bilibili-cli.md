@@ -1,6 +1,6 @@
 # jackwener/bilibili-cli
 
-⭐ 1,187 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/bilibili-cli) · 个人维护 · 中文 README
+⭐ 1,190 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/bilibili-cli) · 个人维护 · 中文 README
 
 **终端里的 Bilibili CLI：供人类与 AI agent 浏览、检索、交互 B 站内容**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jackwener/bilibili-cli 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 1186 --> 1188
-    line [1187, 1187]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 1186 --> 1191
+    line [1187, 1190]
 ```
 
-2026-12-10 1,187 → 2026-12-11 1,187（+0）
+2026-12-10 1,187 → 2026-12-12 1,190（+3）
 
 
 ---

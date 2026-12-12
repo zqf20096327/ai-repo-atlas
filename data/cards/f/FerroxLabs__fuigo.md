@@ -1,6 +1,6 @@
 # FerroxLabs/fuigo
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/FerroxLabs/fuigo) · [官网](https://www.npmjs.com/package/fuigo) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/FerroxLabs/fuigo) · [官网](https://www.npmjs.com/package/fuigo) · 组织维护
 
 **开源编码 agent：任意模型、沙箱化、可脚本化可嵌入**
 
@@ -45,12 +45,12 @@ Rust 编写的命令行编码 agent，单一引擎提供三种使用界面：全
 ```mermaid
 xychart-beta
     title "FerroxLabs/fuigo 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-12 21 → 2026-12-11 21（+0）
+2026-11-13 21 → 2026-12-12 21（+0）
 
 
 ---

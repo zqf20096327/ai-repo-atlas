@@ -1,6 +1,6 @@
 # mingfeng6684/nxopen-mcp
 
-⭐ 24 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/mingfeng6684/nxopen-mcp) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/mingfeng6684/nxopen-mcp) · 个人维护 · 中文 README
 
 **为 AI 编码 agent 提供 NXOpen .NET API 知识检索的 MCP server**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingfeng6684/nxopen-mcp 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24, 24]
+    title "mingfeng6684/nxopen-mcp 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-12 20 → 2026-12-11 24（+4）
+2026-11-13 21 → 2026-12-12 25（+4）
 
 
 ---

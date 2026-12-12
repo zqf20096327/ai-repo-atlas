@@ -1,6 +1,6 @@
 # beamonic/awesome-pickle
 
-⭐ 7 · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/beamonic/awesome-pickle) · 个人维护
+⭐ 9 · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/beamonic/awesome-pickle) · 个人维护
 
 **Pickle AI 助手的生活自动化社区配方与提示词合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beamonic/awesome-pickle 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 10
+    line [4, 7, 9]
 ```
 
-2026-12-09 4 → 2026-12-11 7（+3）
+2026-12-09 4 → 2026-12-12 9（+5）
 
 
 ---

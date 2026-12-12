@@ -1,6 +1,6 @@
 # szymmirr/Zombie-Annihilator
 
-⭐ 14 · C++ · GPL-3.0 · 推送 2025-12-15 · [GitHub](https://github.com/szymmirr/Zombie-Annihilator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenGL 制作的 3D 俯视角丧尸生存射击游戏**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

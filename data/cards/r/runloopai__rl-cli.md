@@ -1,6 +1,6 @@
 # runloopai/rl-cli
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/runloopai/rl-cli) · [官网](https://runloop.ai) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/runloopai/rl-cli) · [官网](https://runloop.ai) · 组织维护
 
 **Runloop.ai 平台的交互式终端 CLI/TUI，含 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "runloopai/rl-cli 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-12 16 → 2026-12-11 15（-1）
+2026-11-13 16 → 2026-12-12 15（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # instavm/coderunner
 
-⭐ 903 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 个人维护
+⭐ 904 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 个人维护
 
 **在本地设备运行沙箱 AI 助手并为其他 agent 提供沙箱与文件搜索**
 
@@ -47,12 +47,12 @@ CodeRunner 运行在用户自己的电脑上：安装时读取芯片与内存自
 ```mermaid
 xychart-beta
     title "instavm/coderunner 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-23", "2026-12-12"]
     y-axis "stars" 901 --> 905
-    line [902, 903, 904, 903, 903]
+    line [902, 903, 904, 903, 904]
 ```
 
-2026-11-12 902 → 2026-12-11 903（+1）
+2026-11-13 902 → 2026-12-12 904（+2）
 
 
 ---

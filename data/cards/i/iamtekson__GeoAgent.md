@@ -1,6 +1,6 @@
 # iamtekson/GeoAgent
 
-⭐ 51 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/iamtekson/GeoAgent) · [官网](https://plugins.qgis.org/plugins/geo_agent/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/iamtekson/GeoAgent) · [官网](https://plugins.qgis.org/plugins/geo_agent/) · 个人维护
 
 **QGIS 插件：用自然语言执行地理空间分析流程**
 
@@ -45,12 +45,12 @@ GeoAgent 是一个 QGIS 插件，用户以自然语言下达指令，插件自�
 ```mermaid
 xychart-beta
     title "iamtekson/GeoAgent 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 51]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 47 --> 53
+    line [48, 49, 50, 51, 52]
 ```
 
-2026-11-12 48 → 2026-12-11 51（+3）
+2026-11-13 48 → 2026-12-12 52（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # bbartling/pybog
 
-⭐ 21 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
 
 **面向楼宇控制工程师：用 Python 生成 Niagara kitControl 线图 .bog 文件**
 
@@ -45,12 +45,12 @@ PyBog 是一个 Python 库，将 Niagara kitControl 线图构建为带类型校�
 ```mermaid
 xychart-beta
     title "bbartling/pybog 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 16 --> 22
     line [17, 18, 20, 21, 21]
 ```
 
-2026-12-06 17 → 2026-12-11 21（+4）
+2026-12-06 17 → 2026-12-12 21（+4）
 
 
 ---

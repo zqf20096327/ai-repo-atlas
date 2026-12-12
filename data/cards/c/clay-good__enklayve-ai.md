@@ -1,6 +1,6 @@
 # clay-good/enklayve-ai
 
-⭐ 12 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clay-good/enklayve-ai) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/clay-good/enklayve-ai) · 个人维护
 
 **本地运行 AI 模型的隐私文档问答桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clay-good/enklayve-ai 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 12（+0）
 
 
 ---

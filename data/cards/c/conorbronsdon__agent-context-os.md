@@ -1,6 +1,6 @@
 # conorbronsdon/agent-context-os
 
-⭐ 35 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
 
 **为编码 Agent 提供跨宿主的 Git 持久化上下文与工作流层**
 
@@ -46,12 +46,12 @@ Context OS 将项目持久上下文（身份、进行中工作、决策记录、
 ```mermaid
 xychart-beta
     title "conorbronsdon/agent-context-os 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-12"]
     y-axis "stars" 31 --> 37
-    line [32, 33, 34, 35, 36, 35, 35]
+    line [32, 33, 34, 35, 36, 35, 36]
 ```
 
-2026-11-12 32 → 2026-12-11 35（+3）
+2026-11-13 32 → 2026-12-12 36（+4）
 
 
 ---

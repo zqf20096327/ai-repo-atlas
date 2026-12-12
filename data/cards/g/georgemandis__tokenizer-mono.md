@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "georgemandis/tokenizer-mono 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 5 --> 11
-    line [6, 8, 10, 10]
+    title "georgemandis/tokenizer-mono 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 7 --> 11
+    line [8, 10, 10]
 ```
 
-2026-11-12 6 → 2026-12-11 10（+4）
+2026-11-13 8 → 2026-12-12 10（+2）
 
 
 ---

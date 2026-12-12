@@ -45,12 +45,12 @@ TCS Labs 在 Meshery Academy 平台上的官方学习内容仓库：以 Markdown
 ```mermaid
 xychart-beta
     title "meshery-extensions/tcslabs-academy 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 24（+0）
 
 
 ---

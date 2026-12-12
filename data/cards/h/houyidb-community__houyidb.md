@@ -1,6 +1,6 @@
 # houyidb-community/houyidb
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/houyidb-community/houyidb) · [官网](https://houyidb.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 RAG/嵌入检索场景的单机向量数据库**
 
@@ -11,7 +11,7 @@ Rust 编写的单机内存优先向量数据库，核心机制为 HNSW 向量索
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

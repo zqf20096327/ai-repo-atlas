@@ -1,6 +1,6 @@
 # PyModel/designer-skill
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PyModel/designer-skill) · [官网](https://niblet.pymodel.com/) · 组织维护
+⭐ 56 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/PyModel/designer-skill) · [官网](https://niblet.pymodel.com/) · 组织维护
 
 **给编码 Agent 提供 UI 设计能力的即插即用 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PyModel/designer-skill 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-12"]
     y-axis "stars" 51 --> 57
     line [52, 53, 54, 56, 56]
 ```
 
-2026-11-12 52 → 2026-12-11 56（+4）
+2026-11-13 52 → 2026-12-12 56（+4）
 
 
 ---

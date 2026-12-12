@@ -1,6 +1,6 @@
 # DocAILab/XRAG
 
-⭐ 612 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/DocAILab/XRAG) · [官网](https://docailab.github.io/XRAG/) · 组织维护 · 中文 README
+⭐ 611 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/DocAILab/XRAG) · [官网](https://docailab.github.io/XRAG/) · 组织维护 · 中文 README
 
 **面向研究者的 RAG 核心组件基准评测框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DocAILab/XRAG 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-10", "2026-12-12"]
     y-axis "stars" 610 --> 614
-    line [612, 613, 612, 611, 612, 612]
+    line [612, 613, 612, 611, 612, 611]
 ```
 
-2026-11-12 612 → 2026-12-11 612（+0）
+2026-11-13 612 → 2026-12-12 611（-1）
 
 
 ---

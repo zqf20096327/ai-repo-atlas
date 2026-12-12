@@ -1,6 +1,6 @@
 # FonaTech/TCAD-Simulator
 
-⭐ 15 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FonaTech/TCAD-Simulator) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FonaTech/TCAD-Simulator) · 个人维护 · 中文 README
 
 **面向半导体工艺研发的体素化 TCAD-like 工艺仿真平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FonaTech/TCAD-Simulator 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-12 11 → 2026-12-11 15（+4）
+2026-11-13 11 → 2026-12-12 16（+5）
 
 
 ---

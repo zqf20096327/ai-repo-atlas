@@ -1,6 +1,6 @@
 # Jordanwei1/jiaojie-skill
 
-⭐ 93 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Jordanwei1/jiaojie-skill) · [官网](https://jordanwei1.github.io/jiaojie-skill/) · 个人维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Jordanwei1/jiaojie-skill) · [官网](https://jordanwei1.github.io/jiaojie-skill/) · 个人维护 · 中文 README
 
 **跨窗口/模型/设备/语言的 AI 上下文交接 Skill，让新 AI 从停止点继续**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jordanwei1/jiaojie-skill 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 90 --> 94
-    line [91, 92, 93, 93]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 90 --> 95
+    line [91, 92, 93, 94]
 ```
 
-2026-11-12 91 → 2026-12-11 93（+2）
+2026-11-13 91 → 2026-12-12 94（+3）
 
 
 ---

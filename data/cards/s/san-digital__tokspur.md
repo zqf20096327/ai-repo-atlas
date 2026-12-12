@@ -1,6 +1,6 @@
 # san-digital/tokspur
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
 **Mac 本地运行 Qwen3.8 Flash-Next 的私有推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "san-digital/tokspur 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 12 --> 31
-    line [13, 14, 24, 25, 26, 29, 30, 30]
+    title "san-digital/tokspur 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 13 --> 31
+    line [14, 24, 25, 26, 29, 30, 30]
 ```
 
-2026-11-12 13 → 2026-12-11 30（+17）
+2026-11-13 14 → 2026-12-12 30（+16）
 
 
 ---

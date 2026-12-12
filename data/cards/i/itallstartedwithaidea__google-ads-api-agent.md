@@ -1,6 +1,6 @@
 # itallstartedwithaidea/google-ads-api-agent
 
-⭐ 33 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-api-agent) · [官网](https://itallstartedwithaidea.com/work/buddy-google-ads-agent/) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-api-agent) · [官网](https://itallstartedwithaidea.com/work/buddy-google-ads-agent/) · 个人维护 · 中文 README
 
 **广告投放者的 Claude 驱动 Google Ads 管理 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itallstartedwithaidea/google-ads-api-agent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-12 32 → 2026-12-11 33（+1）
+2026-11-13 32 → 2026-12-12 33（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # vyogotech/vyogodesk-frappe
 
-⭐ 11 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/vyogotech/vyogodesk-frappe) · [官网](vyogo.tech) · 组织维护
+⭐ 13 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/vyogotech/vyogodesk-frappe) · [官网](vyogo.tech) · 组织维护
 
 **React 版 Frappe Desk 界面替代品，可扩展构建 ERP 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vyogotech/vyogodesk-frappe 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
 ```
 
-2026-12-10 11 → 2026-12-11 11（+0）
+2026-12-10 11 → 2026-12-12 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ronitgupta138/Aero-Linux
 
-⭐ 74 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ronitgupta138/Aero-Linux) · [官网](https://ronitgupta138.github.io/Aero-Linux/) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ronitgupta138/Aero-Linux) · [官网](https://ronitgupta138.github.io/Aero-Linux/) · 个人维护
 
 **面向开发者的轻量 Linux 发行版：低内存占用并集成一键本地 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ronitgupta138/Aero-Linux 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-11-12 74 → 2026-12-11 74（+0）
+2026-11-13 74 → 2026-12-12 75（+1）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "growth-marketer-builds/fairanswer 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-11 4（+0）
+2026-12-09 4 → 2026-12-12 4（+0）
 
 
 ---

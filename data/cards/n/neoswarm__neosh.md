@@ -1,6 +1,6 @@
 # neoswarm/neosh
 
-⭐ 33 · Rust · MIT · 推送 2026-10-17 · [GitHub](https://github.com/neoswarm/neosh) · [官网](https://neoswarm.dev) · 组织维护
+⭐ 34 · Rust · MIT · 推送 2026-10-17 · [GitHub](https://github.com/neoswarm/neosh) · [官网](https://neoswarm.dev) · 组织维护
 
 **面向高级用户的终端 AI agent 编排工作区（TUI）**
 
@@ -47,12 +47,12 @@ Rust 编写的终端工作区，用于运行与控制多个编码 agent 会话�
 ```mermaid
 xychart-beta
     title "neoswarm/neosh 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-12 32 → 2026-12-11 33（+1）
+2026-11-13 32 → 2026-12-12 34（+2）
 
 
 ---

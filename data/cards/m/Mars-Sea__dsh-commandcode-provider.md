@@ -1,6 +1,6 @@
 # Mars-Sea/dsh-commandcode-provider
 
-⭐ 504 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
+⭐ 504 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
 
 **为 dsh 接入 Command Code 模型的插件：目录、配额与多账号**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mars-Sea/dsh-commandcode-provider 星数(近 18 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 475 --> 506
-    line [477, 482, 483, 486, 487, 488, 489, 490, 491, 494, 495, 497, 496, 499, 501, 502, 504, 504]
+    title "Mars-Sea/dsh-commandcode-provider 星数(近 17 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 480 --> 506
+    line [482, 483, 486, 487, 488, 489, 490, 491, 494, 495, 497, 496, 499, 501, 502, 504, 504]
 ```
 
-2026-11-12 477 → 2026-12-11 504（+27）
+2026-11-13 482 → 2026-12-12 504（+22）
 
 
 ---

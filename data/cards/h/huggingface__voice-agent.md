@@ -1,6 +1,6 @@
 # huggingface/voice-agent
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/voice-agent) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/voice-agent) · 组织维护
 
 **桌面像素吉祥物语音助手，语音启动和管理编程代理任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/voice-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 25 --> 29
+    line [26, 28]
 ```
 
-2026-12-10 26 → 2026-12-11 26（+0）
+2026-12-10 26 → 2026-12-12 28（+2）
 
 
 ---

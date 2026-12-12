@@ -1,6 +1,6 @@
 # Sam-2610/agentic-rag
 
-⭐ 10 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/agentic-rag) · 个人维护
+⭐ 11 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/agentic-rag) · 个人维护
 
 **多 agent RAG 问答系统：路由到引文问答、代码分析或聊天**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sam-2610/agentic-rag 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 10, 10]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 10, 11]
 ```
 
-2026-11-12 6 → 2026-12-11 10（+4）
+2026-11-13 6 → 2026-12-12 11（+5）
 
 
 ---

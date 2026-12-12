@@ -1,6 +1,6 @@
 # hildlabs/openrig-studio
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hildlabs/openrig-studio) · [官网](https://hildlabs.github.io/openrig-studio/) · 个人维护
+⭐ 32 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hildlabs/openrig-studio) · [官网](https://hildlabs.github.io/openrig-studio/) · 个人维护
 
 **用已订阅的 AI 为 Roblox R15/R6 生成动画的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hildlabs/openrig-studio 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-12"]
     y-axis "stars" 18 --> 33
     line [19, 20, 22, 24, 25, 26, 27, 28, 30, 32, 32]
 ```
 
-2026-11-12 19 → 2026-12-11 32（+13）
+2026-11-13 19 → 2026-12-12 32（+13）
 
 
 ---

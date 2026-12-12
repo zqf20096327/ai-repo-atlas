@@ -1,6 +1,6 @@
 # DaizeDong/shopping-aggregator
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DaizeDong/shopping-aggregator) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DaizeDong/shopping-aggregator) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
 
 **面向购物者的 Claude Code 比价技能：跨店比出含税费折后到手价**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DaizeDong/shopping-aggregator 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 11（+1）
 
 
 ---

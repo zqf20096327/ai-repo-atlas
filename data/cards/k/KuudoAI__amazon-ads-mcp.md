@@ -1,6 +1,6 @@
 # KuudoAI/amazon-ads-mcp
 
-⭐ 79 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
 
 **开源 Amazon Ads MCP 服务器：让 AI 客户端调用广告 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KuudoAI/amazon-ads-mcp 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 72 --> 80
-    line [73, 75, 76, 77, 78, 79, 79]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 72 --> 82
+    line [73, 75, 76, 77, 78, 79, 81]
 ```
 
-2026-11-18 73 → 2026-12-11 79（+6）
+2026-11-18 73 → 2026-12-12 81（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # rstudio/vetiver-python
 
-⭐ 71 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/rstudio/vetiver-python) · [官网](https://rstudio.github.io/vetiver-python/stable/) · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rstudio/vetiver-python) · [官网](https://rstudio.github.io/vetiver-python/stable/) · 组织维护
 
 **训练模型的版本化、部署与监控工具库（MLOps）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rstudio/vetiver-python 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-12 71 → 2026-12-11 71（+0）
+2026-11-13 71 → 2026-12-12 71（+0）
 
 
 ---

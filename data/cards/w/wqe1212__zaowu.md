@@ -1,6 +1,6 @@
 # wqe1212/zaowu
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/wqe1212/zaowu) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/wqe1212/zaowu) · 个人维护 · 中文 README
 
 **给创作者的本地桌面多智能体工作流工作室，明文 SOP 驱动图文视频生产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wqe1212/zaowu 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

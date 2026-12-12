@@ -1,6 +1,6 @@
 # ChrystianSchutz/ThreadShelf
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ChrystianSchutz/ThreadShelf) · [官网](https://chrystianschutz.github.io/ThreadShelf/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ChrystianSchutz/ThreadShelf) · [官网](https://chrystianschutz.github.io/ThreadShelf/) · 个人维护
 
 **本地优先的 AI 对话归档、语义搜索与续写工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChrystianSchutz/ThreadShelf 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-12"]
     y-axis "stars" 21 --> 26
     line [22, 23, 24, 25, 25]
 ```
 
-2026-11-12 22 → 2026-12-11 25（+3）
+2026-11-13 22 → 2026-12-12 25（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # jofizcd/Soul-of-Waifu
 
-⭐ 1,515 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/jofizcd/Soul-of-Waifu) · [官网](https://jofizcd.github.io/soul-of-waifu-site/) · 个人维护
+⭐ 1,520 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jofizcd/Soul-of-Waifu) · [官网](https://jofizcd.github.io/soul-of-waifu-site/) · 个人维护
 
-**桌面 AI 角色扮演与陪伴应用：创建角色并多形态互动**
+**桌面 AI 角色扮演与陪伴应用：角色创建、聊天、群聊、跑团与桌面伴侣**
 
-面向终端用户的桌面 AI 角色扮演应用，涵盖角色创建（TavernCard V2/V3 导入导出）、私聊与语音通话、2-5 角色群聊房间、AI Game Master 主持的桌面 RPG、2.5D/VRM 动态头像制作与桌面陪伴浮层。通过 Soul Memory 保留事件与关系上下文以维持跨对话连续性。可接入本地运行模型或云端供应商；18+ 内容分级，采用非开源许可（SoW-SAL 1.0），需阅读 EULA。
+面向终端用户的桌面角色扮演应用，覆盖角色创建与导入（兼容 TavernCard V2/V3 PNG/JSON 卡）、私人聊天与语音通话、2–5 个角色的群聊房间、由 AI Game Master 主持的桌上 RPG 战役（任务/地图/阵营/骰子检定）、2.5D 与 VRM 动态头像制作，以及常驻桌面的伴侣模式。角色记忆系统可跨会话保留事件与关系上下文。支持本地模型推理或接入云服务商，无需账号与订阅、不含遥测。以二进制发行版分发，声明非开源并受 EULA 约束。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 私聊、语音通话、群聊房间、RPG 战役、桌面陪伴等多种互动形态
-- TavernCard V2/V3 PNG/JSON 角色卡导入导出
-- AI Game Master 主持的桌面 RPG（骰子检定或自由叙事）
-- 支持本地推理或云端模型供应商
+- 兼容 TavernCard V2/V3 的角色卡导入导出与 lorebook 世界观设定
+- Soul Lounge 支持 2–5 个 AI 角色同房间群聊并各自配置语音
+- Soul Stage 提供 AI Game Master 主持的桌上 RPG 战役系统
+- Soul Companion 桌面常驻头像，含提醒与用户授权的桌面操作
 
 ## 适用场景
 
-- 创建有背景与世界观的角色并长期保持对话连续性
-- 与 2-5 个 AI 角色进行群聊或跑团
-- 把动态头像放到桌面上作为陪伴角色
-- 通过 Web Bridge 在手机浏览器继续桌面端对话
+- 创建并长期养成一个有语音和形象的角色
+- 和多个 AI 角色在同一个房间里群聊
+- 用自己的角色玩一场 AI 主持的跑团战役
+- 让角色头像常驻桌面陪伴并设置提醒
 
 ## 场景标签
 
@@ -38,22 +38,21 @@
 
 ## 证据(README 行号)
 
-> L29:  18+ · Not an open-source project. Please read the EULA (SoW-SAL 1.0) before using Soul of Waifu.
-> L33: Soul of Waifu is a desktop application for AI roleplay, character creation, and ongoing interaction.
-> L210: ## Local AI or cloud providers — you choose
+> L33: Soul of Waifu is a desktop application for AI roleplay, character creation, and ongoing interaction. Create a chara
+> L170: Soul of Waifu can use an AI model running directly on your computer or connect to a cloud provider. **Local models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jofizcd/Soul-of-Waifu 星数(近 21 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1453 --> 1520
-    line [1458, 1460, 1465, 1466, 1470, 1472, 1475, 1476, 1479, 1484, 1488, 1494, 1496, 1499, 1498, 1499, 1501, 1504, 1511, 1515, 1515]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1452 --> 1526
+    line [1458, 1460, 1465, 1466, 1470, 1472, 1475, 1476, 1479, 1484, 1488, 1494, 1496, 1499, 1498, 1499, 1501, 1504, 1511, 1515, 1520]
 ```
 
-2026-11-12 1,458 → 2026-12-11 1,515（+57）
+2026-11-13 1,458 → 2026-12-12 1,520（+62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `219aa8b68fe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `129e992d9fb5` · [字段定义](../../DATASET.md)*

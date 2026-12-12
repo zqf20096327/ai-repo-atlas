@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vivek100/oneShotCodeGen 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 249 --> 252
-    line [250, 251, 251]
+    title "vivek100/oneShotCodeGen 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 250 --> 252
+    line [251, 251]
 ```
 
-2026-11-12 250 → 2026-12-11 251（+1）
+2026-11-13 251 → 2026-12-12 251（+0）
 
 
 ---

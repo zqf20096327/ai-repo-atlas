@@ -1,6 +1,6 @@
 # microsoft/mcp-interviewer
 
-⭐ 158 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/mcp-interviewer) · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/mcp-interviewer) · 组织维护
 
 **MCP server 问题检测 CLI：在 agent 接入前完成审查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/mcp-interviewer 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 157 --> 159
-    line [158, 158]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 157 --> 160
+    line [158, 159]
 ```
 
-2026-11-12 158 → 2026-12-11 158（+0）
+2026-11-13 158 → 2026-12-12 159（+1）
 
 
 ---

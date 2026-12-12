@@ -1,6 +1,6 @@
 # BBC6BAE9/a2ui-swift
 
-⭐ 71 · Swift · MIT · 推送 2026-09-24 · [GitHub](https://github.com/BBC6BAE9/a2ui-swift) · [官网](https://bbc6bae9.github.io/a2ui-swift/documentation/) · 个人维护
+⭐ 72 · Swift · MIT · 推送 2026-09-24 · [GitHub](https://github.com/BBC6BAE9/a2ui-swift) · [官网](https://bbc6bae9.github.io/a2ui-swift/documentation/) · 个人维护
 
 **把 AI 生成的 A2UI JSON 渲染为 Apple 原生 UI 的 Swift SDK**
 
@@ -45,12 +45,12 @@ A2UI 协议（Google 开源的 agent-to-user 界面协议）在 Apple 平台的�
 ```mermaid
 xychart-beta
     title "BBC6BAE9/a2ui-swift 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 67 --> 72
-    line [68, 69, 70, 71, 71]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 67 --> 73
+    line [68, 69, 70, 71, 72]
 ```
 
-2026-11-12 68 → 2026-12-11 71（+3）
+2026-11-13 68 → 2026-12-12 72（+4）
 
 
 ---

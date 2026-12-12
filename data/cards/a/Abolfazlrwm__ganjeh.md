@@ -1,6 +1,6 @@
 # Abolfazlrwm/ganjeh
 
-⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Abolfazlrwm/ganjeh) · [官网](https://abolfazlrwm.github.io/ganjeh) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Abolfazlrwm/ganjeh) · [官网](https://abolfazlrwm.github.io/ganjeh) · 个人维护
 
 **面向波斯语用户的 Telegram/Bale 第二大脑，可检索并引用作答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Abolfazlrwm/ganjeh 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

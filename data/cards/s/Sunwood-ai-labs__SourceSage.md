@@ -45,12 +45,12 @@ SourceSage 是一个 Python CLI 工具，面向需要让 AI 助手快速理解�
 ```mermaid
 xychart-beta
     title "Sunwood-ai-labs/SourceSage 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-12 71 → 2026-12-11 71（+0）
+2026-11-13 71 → 2026-12-12 71（+0）
 
 
 ---

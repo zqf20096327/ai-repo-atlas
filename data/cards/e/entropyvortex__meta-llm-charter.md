@@ -1,6 +1,6 @@
 # entropyvortex/meta-llm-charter
 
-⭐ 246 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/entropyvortex/meta-llm-charter) · 个人维护
+⭐ 246 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/entropyvortex/meta-llm-charter) · 个人维护
 
 **约束 LLM 编码代理行为的精简操作宪章（核心 2,399 字节）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "entropyvortex/meta-llm-charter 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 245 --> 248
     line [247, 246, 246]
 ```
 
-2026-11-12 247 → 2026-12-11 246（-1）
+2026-11-13 247 → 2026-12-12 246（-1）
 
 
 ---

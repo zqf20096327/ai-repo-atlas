@@ -1,6 +1,6 @@
 # NiobiumInc/niobium-skills
 
-⭐ 14 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NiobiumInc/niobium-skills) · 组织维护
+⭐ 15 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NiobiumInc/niobium-skills) · 组织维护
 
 **指导 AI 编程代理构建 FHE 加密计算应用的技能包**
 
@@ -46,12 +46,12 @@ Niobium 维护的 Agent Skills 集合：以 SKILL.md 便携包形式，为支持
 ```mermaid
 xychart-beta
     title "NiobiumInc/niobium-skills 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

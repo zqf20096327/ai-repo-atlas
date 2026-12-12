@@ -43,12 +43,12 @@ meatbag 是一个提示词文件：把 MEATBAG.md 放入项目并在 CLAUDE.md/A
 ```mermaid
 xychart-beta
     title "meatbag-md/meatbag 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-10 9 → 2026-12-11 9（+0）
+2026-12-10 9 → 2026-12-12 9（+0）
 
 
 ---

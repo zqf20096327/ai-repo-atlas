@@ -1,6 +1,6 @@
 # xcota/pos
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/xcota/pos) · 个人维护 · 中文 README
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/xcota/pos) · 个人维护 · 中文 README
 
 **给 Claude Code 加持久记忆的本地 Markdown 文件夹（面向普通用户）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xcota/pos 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 25 --> 33
-    line [32, 28, 26, 26]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 24 --> 33
+    line [32, 28, 26, 25]
 ```
 
-2026-11-12 32 → 2026-12-11 26（-6）
+2026-11-13 32 → 2026-12-12 25（-7）
 
 
 ---

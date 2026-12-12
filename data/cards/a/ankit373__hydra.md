@@ -1,6 +1,6 @@
 # ankit373/hydra
 
-⭐ 12 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
 
 **面向开发者的 LLM 路由控制平面：按能力与成本分发并校验回答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ankit373/hydra 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 12（+0）
 
 
 ---

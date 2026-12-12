@@ -1,6 +1,6 @@
 # toriihq/claude-review-action
 
-⭐ 33 · Shell · MIT · 推送 2026-10-18 · [GitHub](https://github.com/toriihq/claude-review-action) · 组织维护
+⭐ 33 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toriihq/claude-review-action) · 组织维护
 
 **给开发者的 GitHub Action：用 Claude 自动审查 PR 代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "toriihq/claude-review-action 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-12 33 → 2026-12-11 33（+0）
+2026-11-13 33 → 2026-12-12 33（+0）
 
 
 ---

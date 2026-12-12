@@ -1,6 +1,6 @@
 # bydeng01/student-gpt-tools
 
-⭐ 90 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bydeng01/student-gpt-tools) · 个人维护 · 中文 README
+⭐ 90 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bydeng01/student-gpt-tools) · 个人维护 · 中文 README
 
 **学生与研究人员的 AI 工具策展清单（写作/学习/科研/编程）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bydeng01/student-gpt-tools 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 87 --> 91
-    line [88, 89, 90, 90]
+    title "bydeng01/student-gpt-tools 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 88 --> 91
+    line [89, 90, 90]
 ```
 
-2026-11-12 88 → 2026-12-11 90（+2）
+2026-11-13 89 → 2026-12-12 90（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cap-js/mcp
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cap-js/mcp) · 组织维护
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cap-js/mcp) · 组织维护
 
 **将 CAP 服务通过 MCP 协议暴露给 AI agent 的适配器插件**
 
@@ -45,12 +45,12 @@ SAP CAP（Cloud Application Programming Model）的协议适配器插件，把 C
 ```mermaid
 xychart-beta
     title "cap-js/mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

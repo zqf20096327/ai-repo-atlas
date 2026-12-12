@@ -1,6 +1,6 @@
 # chenxuniu/TokenPowerBench
 
-⭐ 19 · Python · 推送 2026-09-14 · [GitHub](https://github.com/chenxuniu/TokenPowerBench) · 组织维护
+⭐ 20 · Python · 推送 2026-09-14 · [GitHub](https://github.com/chenxuniu/TokenPowerBench) · 组织维护
 
 **测量 LLM 推理功耗/能耗/吞吐的基准测试库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenxuniu/TokenPowerBench 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-12 19 → 2026-12-11 19（+0）
+2026-11-13 19 → 2026-12-12 20（+1）
 
 
 ---

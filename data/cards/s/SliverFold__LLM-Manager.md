@@ -1,6 +1,6 @@
 # SliverFold/LLM-Manager
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SliverFold/LLM-Manager) · [官网](https://sliverfold.github.io/LLM-Manager/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SliverFold/LLM-Manager) · [官网](https://sliverfold.github.io/LLM-Manager/) · 个人维护
 
 **本地 LLM 全栈 Web 管理面板：启停模型、监控 GPU、聊天与测速**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SliverFold/LLM-Manager 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 5（+2）
 
 
 ---

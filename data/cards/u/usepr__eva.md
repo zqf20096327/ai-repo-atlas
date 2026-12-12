@@ -1,6 +1,6 @@
 # usepr/eva
 
-⭐ 432 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/usepr/eva) · 个人维护 · 中文 README
+⭐ 432 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/usepr/eva) · 个人维护 · 中文 README
 
 **单文件零依赖命令行 AI Agent，帮用户执行运维与脚本任务**
 
@@ -46,12 +46,12 @@ EVA 是一个仅由 eva.py 单文件构成的 Agent，需 Python 即可运行，
 ```mermaid
 xychart-beta
     title "usepr/eva 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-03", "2026-12-12"]
     y-axis "stars" 429 --> 433
     line [431, 430, 432, 432]
 ```
 
-2026-11-12 431 → 2026-12-11 432（+1）
+2026-11-13 431 → 2026-12-12 432（+1）
 
 
 ---

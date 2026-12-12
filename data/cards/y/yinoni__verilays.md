@@ -1,6 +1,6 @@
 # yinoni/verilays
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yinoni/verilays) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/yinoni/verilays) · 个人维护
 
 **核验 agent 声称的数据库写操作是否真实发生的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yinoni/verilays 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 8 --> 14
-    line [9, 10, 11, 13, 13]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 8 --> 18
+    line [9, 10, 11, 13, 17]
 ```
 
-2026-11-26 9 → 2026-12-11 13（+4）
+2026-11-26 9 → 2026-12-12 17（+8）
 
 
 ---

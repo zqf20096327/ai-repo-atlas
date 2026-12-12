@@ -1,6 +1,6 @@
 # ArgusLabs-ai/ARGUS
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
+⭐ 38 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
 
 **捕获 AI agent 流水线静默失败的调试与监控 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArgusLabs-ai/ARGUS 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "ArgusLabs-ai/ARGUS 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-12 36 → 2026-12-11 37（+1）
+2026-11-13 37 → 2026-12-12 38（+1）
 
 
 ---

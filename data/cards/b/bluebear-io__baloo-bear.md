@@ -1,6 +1,6 @@
 # bluebear-io/baloo-bear
 
-⭐ 39 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bluebear-io/baloo-bear) · [官网](https://bluebear.io/projects/baloo-bear) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bluebear-io/baloo-bear) · [官网](https://bluebear.io/projects/baloo-bear) · 组织维护
 
 **自托管的 GitHub PR AI 代码审查 Agent，供开发团队使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bluebear-io/baloo-bear 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-12 39 → 2026-12-11 39（+0）
+2026-11-13 39 → 2026-12-12 39（+0）
 
 
 ---

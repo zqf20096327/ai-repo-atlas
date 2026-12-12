@@ -1,6 +1,6 @@
 # zhiyuanvision-lang/BothPage
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/zhiyuanvision-lang/BothPage) · [官网](https://zhiyuanv.com/bothpage.html) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开发者与 ML 研究者的本地 Markdown+Git 笔记，与 AI agent 共同维护**
 
@@ -11,7 +11,7 @@ BothPage 是一个本地优先的 Markdown + Git 笔记库（~/Bothpage），供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # torch-points3d/torch-points3d
 
-⭐ 2,712 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/torch-points3d/torch-points3d) · [官网](https://torch-points3d.readthedocs.io/en/latest/) · 组织维护
+⭐ 2,713 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/torch-points3d/torch-points3d) · [官网](https://torch-points3d.readthedocs.io/en/latest/) · 组织维护
 
 **面向研究者的点云深度学习 PyTorch 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "torch-points3d/torch-points3d 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2710 --> 2715
-    line [2714, 2713, 2714, 2713, 2712, 2711, 2712, 2712]
+    line [2714, 2713, 2714, 2713, 2712, 2711, 2712, 2713]
 ```
 
-2026-11-12 2,714 → 2026-12-11 2,712（-2）
+2026-11-13 2,714 → 2026-12-12 2,713（-1）
 
 
 ---

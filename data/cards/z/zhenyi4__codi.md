@@ -1,6 +1,6 @@
 # zhenyi4/codi
 
-⭐ 115 · Python · 推送 2025-12-15 · [GitHub](https://github.com/zhenyi4/codi) · [官网](https://arxiv.org/abs/2502.21074) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **EMNLP 2025 论文 CODI 官方实现：自蒸馏压缩思维链为连续潜变量**
 

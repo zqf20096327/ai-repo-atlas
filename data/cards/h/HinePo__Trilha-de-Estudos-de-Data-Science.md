@@ -1,6 +1,6 @@
 # HinePo/Trilha-de-Estudos-de-Data-Science
 
-⭐ 75 · 推送 2025-12-15 · [GitHub](https://github.com/HinePo/Trilha-de-Estudos-de-Data-Science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学学习路径资源清单：从基础到进阶的策展链接**
 

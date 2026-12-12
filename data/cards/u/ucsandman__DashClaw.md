@@ -1,6 +1,6 @@
 # ucsandman/DashClaw
 
-⭐ 320 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ucsandman/DashClaw) · [官网](https://www.dashclaw.io/) · 个人维护
+⭐ 320 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ucsandman/DashClaw) · [官网](https://www.dashclaw.io/) · 个人维护
 
 **为无人值守 AI agent 提供远程审批、策略拦截与执行留痕**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ucsandman/DashClaw 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 317 --> 321
     line [318, 319, 320, 318, 319, 320, 320]
 ```
 
-2026-11-12 318 → 2026-12-11 320（+2）
+2026-11-13 318 → 2026-12-12 320（+2）
 
 
 ---

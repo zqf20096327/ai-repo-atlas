@@ -1,6 +1,6 @@
 # OTT-Cybersecurity-LLC/lyrie-ai
 
-⭐ 327 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OTT-Cybersecurity-LLC/lyrie-ai) · [官网](https://lyrie.ai) · 组织维护
+⭐ 328 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OTT-Cybersecurity-LLC/lyrie-ai) · [官网](https://lyrie.ai) · 组织维护
 
 **自主 AI 网络安全 agent：自动渗透测试与 LLM 红队**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OTT-Cybersecurity-LLC/lyrie-ai 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-11"]
+    title "OTT-Cybersecurity-LLC/lyrie-ai 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-12"]
     y-axis "stars" 325 --> 331
-    line [328, 329, 330, 327, 328, 326, 327, 327]
+    line [329, 330, 327, 328, 326, 327, 328]
 ```
 
-2026-11-12 328 → 2026-12-11 327（-1）
+2026-11-13 329 → 2026-12-12 328（-1）
 
 
 ---

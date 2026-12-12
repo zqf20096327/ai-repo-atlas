@@ -1,6 +1,6 @@
 # crisandrews/claude-whatsapp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/crisandrews/claude-whatsapp) · [官网](https://github.com/crisandrews/claude-whatsapp#quick-setup) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/crisandrews/claude-whatsapp) · [官网](https://github.com/crisandrews/claude-whatsapp#quick-setup) · 个人维护
 
 **把 WhatsApp 号码接入 Claude Code 的通道插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "crisandrews/claude-whatsapp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-12 18 → 2026-12-11 21（+3）
+2026-11-13 18 → 2026-12-12 22（+4）
 
 
 ---

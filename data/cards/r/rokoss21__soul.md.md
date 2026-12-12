@@ -1,6 +1,6 @@
 # rokoss21/soul.md
 
-⭐ 148 · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/rokoss21/soul.md) · [官网](https://github.com/rokoss21/soul.md) · 个人维护
+⭐ 149 · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/rokoss21/soul.md) · [官网](https://github.com/rokoss21/soul.md) · 个人维护
 
 **AI agent 人设的跨平台可移植规范（Soul.md RFC-1）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rokoss21/soul.md 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-23", "2026-12-12"]
     y-axis "stars" 146 --> 158
-    line [157, 147, 148, 148]
+    line [157, 147, 148, 149]
 ```
 
-2026-11-12 157 → 2026-12-11 148（-9）
+2026-11-13 157 → 2026-12-12 149（-8）
 
 
 ---

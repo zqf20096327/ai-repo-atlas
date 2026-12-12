@@ -1,6 +1,6 @@
 # arrase/ollama-agent
 
-⭐ 31 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/arrase/ollama-agent) · [官网](https://arrase.github.io/ollama-agent/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/arrase/ollama-agent) · [官网](https://arrase.github.io/ollama-agent/) · 个人维护
 
 **基于 Ollama 本地模型的通用命令行 AI Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "arrase/ollama-agent 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 30 --> 34
-    line [31, 32, 33, 32, 31, 31]
+    line [31, 32, 33, 32, 31, 32]
 ```
 
-2026-11-12 31 → 2026-12-11 31（+0）
+2026-11-13 31 → 2026-12-12 32（+1）
 
 
 ---

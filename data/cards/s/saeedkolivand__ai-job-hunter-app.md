@@ -1,6 +1,6 @@
 # saeedkolivand/ai-job-hunter-app
 
-⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/saeedkolivand/ai-job-hunter-app) · [官网](https://aijobhunter.app) · 个人维护
+⭐ 68 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/saeedkolivand/ai-job-hunter-app) · [官网](https://aijobhunter.app) · 个人维护
 
 **本地优先 AI 桌面求职助手：抓职位、匹配简历、生成文书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saeedkolivand/ai-job-hunter-app 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 62 --> 68
-    line [63, 64, 65, 66, 67, 67]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 62 --> 69
+    line [63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-12 63 → 2026-12-11 67（+4）
+2026-11-13 63 → 2026-12-12 68（+5）
 
 
 ---

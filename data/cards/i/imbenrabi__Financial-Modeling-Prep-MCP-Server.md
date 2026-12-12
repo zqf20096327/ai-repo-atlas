@@ -1,6 +1,6 @@
 # imbenrabi/Financial-Modeling-Prep-MCP-Server
 
-⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) · 个人维护
+⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) · 个人维护
 
 **面向 AI 助手的 Financial Modeling Prep 财经数据 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imbenrabi/Financial-Modeling-Prep-MCP-Server 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 148 --> 150
     line [149, 149]
 ```
 
-2026-11-12 149 → 2026-12-11 149（+0）
+2026-11-13 149 → 2026-12-12 149（+0）
 
 
 ---

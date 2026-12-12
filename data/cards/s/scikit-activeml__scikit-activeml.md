@@ -1,6 +1,6 @@
 # scikit-activeml/scikit-activeml
 
-⭐ 210 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/scikit-activeml/scikit-activeml) · [官网](https://scikit-activeml.github.io) · 组织维护
+⭐ 210 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/scikit-activeml/scikit-activeml) · [官网](https://scikit-activeml.github.io) · 组织维护
 
 **给研究者的 Python 主动学习库：用更少标注达到高性能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scikit-activeml/scikit-activeml 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-10", "2026-12-12"]
     y-axis "stars" 207 --> 211
     line [208, 209, 210, 210]
 ```
 
-2026-11-12 208 → 2026-12-11 210（+2）
+2026-11-13 208 → 2026-12-12 210（+2）
 
 
 ---

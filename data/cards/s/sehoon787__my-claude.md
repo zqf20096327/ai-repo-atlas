@@ -1,6 +1,6 @@
 # sehoon787/my-claude
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sehoon787/my-claude) · [官网](https://sehoon787.github.io/my-claude/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sehoon787/my-claude) · [官网](https://sehoon787.github.io/my-claude/) · 个人维护
 
 **Claude Code 一体化 agent 编组套件：Boss 编排器+32 agents+139 skills**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sehoon787/my-claude 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 17（+1）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

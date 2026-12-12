@@ -1,6 +1,6 @@
 # DecartAI/decart-python
 
-⭐ 23 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/DecartAI/decart-python) · [官网](https://docs.platform.decart.ai/sdks/python) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DecartAI/decart-python) · [官网](https://docs.platform.decart.ai/sdks/python) · 组织维护
 
 **Decart AI 平台的 Python SDK：接入图像/视频编辑与实时模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DecartAI/decart-python 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-12 21 → 2026-12-11 23（+2）
+2026-11-13 21 → 2026-12-12 24（+3）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/github-copilot-vibe-coding-workshop 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 146 --> 148
     line [147, 147]
 ```
 
-2026-11-12 147 → 2026-12-11 147（+0）
+2026-11-13 147 → 2026-12-12 147（+0）
 
 
 ---

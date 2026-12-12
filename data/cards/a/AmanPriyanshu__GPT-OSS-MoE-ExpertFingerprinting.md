@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AmanPriyanshu/GPT-OSS-MoE-ExpertFingerprinting 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "AmanPriyanshu/GPT-OSS-MoE-ExpertFingerprinting 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-12 31 → 2026-12-11 32（+1）
+2026-11-13 32 → 2026-12-12 32（+0）
 
 
 ---

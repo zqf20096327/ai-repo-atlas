@@ -1,6 +1,6 @@
 # sepandhaghighi/pycm
 
-⭐ 1,507 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sepandhaghighi/pycm) · [官网](http://pycm.io) · 个人维护
+⭐ 1,506 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sepandhaghighi/pycm) · [官网](http://pycm.io) · 个人维护
 
 **多分类混淆矩阵 Python 库：分类模型评估指标计算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sepandhaghighi/pycm 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-02", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-02", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1505 --> 1509
-    line [1508, 1507, 1506, 1507, 1507]
+    line [1508, 1507, 1506, 1507, 1506]
 ```
 
-2026-11-12 1,508 → 2026-12-11 1,507（-1）
+2026-11-13 1,508 → 2026-12-12 1,506（-2）
 
 
 ---

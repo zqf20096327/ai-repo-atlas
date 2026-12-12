@@ -1,6 +1,6 @@
 # mirror29/inalpha
 
-⭐ 54 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/mirror29/inalpha) · [官网](https://inalpha.dev/) · 个人维护 · 中文 README
+⭐ 55 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/mirror29/inalpha) · [官网](https://inalpha.dev/) · 个人维护 · 中文 README
 
 **开源量化 agent 框架：LLM 研究选因子写策略，机器审批下单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirror29/inalpha 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    title "mirror29/inalpha 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-12 53 → 2026-12-11 54（+1）
+2026-11-13 54 → 2026-12-12 55（+1）
 
 
 ---

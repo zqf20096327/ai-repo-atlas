@@ -1,6 +1,6 @@
 # bxybfy-hash/kurolace-memory-models
 
-⭐ 15 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
+⭐ 18 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
 
 **陪伴式 AI 记忆库用的中文端侧嵌入与重排模型系列**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bxybfy-hash/kurolace-memory-models 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 16
-    line [3, 6, 15, 15]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 19
+    line [3, 6, 15, 18]
 ```
 
-2026-12-07 3 → 2026-12-11 15（+12）
+2026-12-07 3 → 2026-12-12 18（+15）
 
 
 ---

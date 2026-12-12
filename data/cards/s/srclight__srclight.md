@@ -1,6 +1,6 @@
 # srclight/srclight
 
-⭐ 61 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 个人维护
 
 **为 AI 编码代理提供本地代码库索引与查询的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Srclight 用 SQLite FTS5、tree-sitter 与嵌入向量构建代码库索引，�
 ```mermaid
 xychart-beta
     title "srclight/srclight 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-26", "2026-12-12"]
     y-axis "stars" 58 --> 62
     line [59, 60, 61, 61]
 ```
 
-2026-11-12 59 → 2026-12-11 61（+2）
+2026-11-13 59 → 2026-12-12 61（+2）
 
 
 ---

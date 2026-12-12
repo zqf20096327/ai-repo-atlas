@@ -1,6 +1,6 @@
 # alexpiar/be-ambitious-harness
 
-⭐ 22 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/alexpiar/be-ambitious-harness) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/alexpiar/be-ambitious-harness) · 个人维护
 
 **Claude Code 技能：planner/worker/verifier 三角色工作流框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexpiar/be-ambitious-harness 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-10", "2026-12-12"]
     y-axis "stars" 19 --> 25
-    line [24, 21, 20, 22, 22]
+    line [24, 21, 20, 22, 21]
 ```
 
-2026-11-12 24 → 2026-12-11 22（-2）
+2026-11-13 24 → 2026-12-12 21（-3）
 
 
 ---

@@ -1,10 +1,10 @@
 # FranciscoMoretti/chat-js
 
-⭐ 1,207 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
+⭐ 1,208 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
 
-**AI 聊天应用脚手架：生成可自有的聊天代码与 Agent 运行时**
+**AI 应用的脚手架构建工具：选界面、配 Agent、加工具**
 
-ChatJS 提供 CLI 脚手架（npx chat-js@beta create），生成基于 Next.js/TypeScript/shadcn/ui 的聊天应用，含流式响应、会话保存与 Better Auth 认证；内置 EVE 持久化 Agent 运行时，负责运行对话与工具、保存执行状态、处理审批并支持客户端重连进行中的响应。可选能力包括上传、项目、分享、网页搜索、代码执行、图像生成与 MCP 连接器，工具与插件以可编辑源文件形式安装。要求 Node.js 24+，配置 PostgreSQL，可部署至 Vercel 或自托管，当前处于 1.0 beta，API 与生成代码可能变动。
+ChatJS 提供 AI 应用的基础构建模块：用户选择界面、配置 Agent、添加所需工具，源码可自行编辑。通过 npx 命令创建项目，需 Node.js 24 及以上，主题标签显示基于 Next.js，支持多提供商与 MCP。1.0 版本处于 beta 阶段，需使用 beta 标签安装，API、配置与生成代码在稳定版发布前可能变更。采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ ChatJS 提供 CLI 脚手架（npx chat-js@beta create），生成基于 Next.js/
 
 ## 能力要点
 
-- CLI 脚手架生成可编辑、可提交到仓库的完整聊天应用源码
-- EVE Agent 运行时持久化执行状态、处理审批、支持重连进行中的响应
-- 多模型网关选择：Vercel AI Gateway、OpenRouter、OpenAI、LiteLLM 或 OpenAI 兼容端点
-- 通过 npx chat-js@beta add mcp 添加 MCP 连接器
+- npx 一条命令创建 AI 应用项目
+- 可选界面 + 可配置 Agent + 可插拔工具的模块化结构
+- 支持多提供商（multi-provider）与 MCP
+- 生成代码归用户所有，可自由编辑
 
 ## 适用场景
 
-- 快速生成一个自己掌握源码的 AI 聊天应用
-- 搭建需要工具调用与人工审批的 Agent 应用
-- 部署到 Vercel 或自托管的对话产品原型
+- 快速搭建一个可自定义的 AI 聊天应用
+- 基于脚手架开发多模型接入的 Agent 应用
+- 以 MCP 工具扩展自己的 AI 助手
 
 ## 场景标签
 
-`聊天机器人` `Agent 框架` · 领域:Agent 开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: ChatJS — The building blocks for your AI app
-> L36: - **A working chat app.** Next.js, TypeScript, and shadcn/ui with streaming responses, saved conversations, and Bet
-> L37: - **A durable agent runtime.** EVE runs conversations and tools, persists execution state, handles approvals, and l
+> L5: **The building blocks for your AI app.**
+> L7: Choose an interface, configure your agent, and add the tools you need. The source is yours to edit.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "FranciscoMoretti/chat-js 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1201 --> 1209
-    line [1202, 1203, 1204, 1205, 1206, 1208, 1207, 1206, 1205, 1206, 1207, 1207]
+    title "FranciscoMoretti/chat-js 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1202 --> 1209
+    line [1203, 1204, 1205, 1206, 1208, 1207, 1206, 1205, 1206, 1207, 1208]
 ```
 
-2026-11-12 1,202 → 2026-12-11 1,207（+5）
+2026-11-13 1,203 → 2026-12-12 1,208（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cd810c748e28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e0018afe3d6c` · [字段定义](../../DATASET.md)*

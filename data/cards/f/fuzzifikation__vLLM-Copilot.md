@@ -1,6 +1,6 @@
 # fuzzifikation/vLLM-Copilot
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/fuzzifikation/vLLM-Copilot) · 个人维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fuzzifikation/vLLM-Copilot) · 个人维护
 
 **把 vLLM 自托管模型接入 GitHub Copilot 的 VS Code 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fuzzifikation/vLLM-Copilot 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

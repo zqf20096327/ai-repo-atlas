@@ -1,6 +1,6 @@
 # lorenzofamiglini/CalFram
 
-⭐ 17 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/lorenzofamiglini/CalFram) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/lorenzofamiglini/CalFram) · 个人维护
 
 **校准评估框架：用 ECI 等度量评估分类模型的概率校准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lorenzofamiglini/CalFram 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

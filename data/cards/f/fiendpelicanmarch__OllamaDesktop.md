@@ -1,6 +1,6 @@
 # fiendpelicanmarch/OllamaDesktop
 
-⭐ 592 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fiendpelicanmarch/OllamaDesktop) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Windows 用户提供 Ollama 本地大模型聊天的桌面界面**
 
@@ -11,7 +11,7 @@ OllamaDesktop 是一个 Windows 原生桌面应用，为 Ollama 提供图形界�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

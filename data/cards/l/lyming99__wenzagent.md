@@ -1,6 +1,6 @@
 # lyming99/wenzagent
 
-⭐ 65 · Dart · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/lyming99/wenzagent) · [官网](https://wenzflow.com) · 个人维护 · 中文 README
+⭐ 66 · Dart · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/lyming99/wenzagent) · [官网](https://wenzflow.com) · 个人维护 · 中文 README
 
 **纯 Dart 的 AI Agent 管理框架：生命周期·局域网·RPC**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lyming99/wenzagent 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 62 --> 66
-    line [63, 64, 65, 65]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 62 --> 67
+    line [63, 64, 65, 66]
 ```
 
-2026-11-12 63 → 2026-12-11 65（+2）
+2026-11-13 63 → 2026-12-12 66（+3）
 
 
 ---

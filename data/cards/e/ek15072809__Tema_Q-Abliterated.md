@@ -1,6 +1,6 @@
 # ek15072809/Tema_Q-Abliterated
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ek15072809/Tema_Q-Abliterated) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ek15072809/Tema_Q-Abliterated) · 个人维护
 
 **LLM 拒绝行为移除的自动化研究工具，CPU 可运行**
 
@@ -45,12 +45,12 @@ Tema_Q-Abliterated 实现名为 SCAPE 的搜索式 abliteration 流程，自动�
 ```mermaid
 xychart-beta
     title "ek15072809/Tema_Q-Abliterated 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-15", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-15", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 11
     line [3, 6, 7, 8, 10, 10]
 ```
 
-2026-11-01 3 → 2026-12-11 10（+7）
+2026-11-01 3 → 2026-12-12 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # impactbrussels/FounderOS
 
-⭐ 13 · Shell · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/impactbrussels/FounderOS) · [官网](https://impact.brussels) · 个人维护
+⭐ 14 · Shell · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/impactbrussels/FounderOS) · [官网](https://impact.brussels) · 个人维护
 
 **给初次创业者的开源 AI 技能集：覆盖从验证到融资全旅程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "impactbrussels/FounderOS 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13, 13]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 13, 14]
 ```
 
-2026-12-04 10 → 2026-12-11 13（+3）
+2026-12-04 10 → 2026-12-12 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # giulianireg-spec/dosync-app-beta
 
-⭐ 7 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/giulianireg-spec/dosync-app-beta) · [官网](https://dosync.dev/app/) · 个人维护
+⭐ 7 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/giulianireg-spec/dosync-app-beta) · [官网](https://dosync.dev/app/) · 个人维护
 
 **以手机为中控、用自然语言操控智能家居的 Android 应用**
 
@@ -47,13 +47,13 @@ DoSync 是免费的 Android 应用（8.0+），将手机作为智能家居中枢
 
 ```mermaid
 xychart-beta
-    title "giulianireg-spec/dosync-app-beta 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    title "giulianireg-spec/dosync-app-beta 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 8
+    line [6, 7, 7]
 ```
 
-2026-11-12 5 → 2026-12-11 7（+2）
+2026-11-13 6 → 2026-12-12 7（+1）
 
 
 ---

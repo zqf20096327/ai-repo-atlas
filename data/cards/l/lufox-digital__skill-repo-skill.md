@@ -1,6 +1,6 @@
 # lufox-digital/skill-repo-skill
 
-⭐ 25 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
+⭐ 25 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
 
 **给 agent 的技能仓库结构规范：统一布局、分发与校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/skill-repo-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-05 25 → 2026-12-11 25（+0）
+2026-12-05 25 → 2026-12-12 25（+0）
 
 
 ---

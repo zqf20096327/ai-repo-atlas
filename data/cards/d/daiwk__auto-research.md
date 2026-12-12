@@ -1,6 +1,6 @@
 # daiwk/auto-research
 
-⭐ 51 · Python · 推送 2026-12-09 · [GitHub](https://github.com/daiwk/auto-research) · [官网](https://daiwk.github.io/auto-research/) · 个人维护 · 中文 README
+⭐ 53 · Python · 推送 2026-12-11 · [GitHub](https://github.com/daiwk/auto-research) · [官网](https://daiwk.github.io/auto-research/) · 个人维护 · 中文 README
 
 **给 AI 研究者：410+ 论文代码实现、精读卡片与实验看板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daiwk/auto-research 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 40 --> 52
-    line [41, 43, 44, 45, 49, 51, 51]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 40 --> 54
+    line [41, 43, 44, 45, 49, 51, 53]
 ```
 
-2026-11-26 41 → 2026-12-11 51（+10）
+2026-11-26 41 → 2026-12-12 53（+12）
 
 
 ---

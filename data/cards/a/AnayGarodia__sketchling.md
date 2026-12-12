@@ -1,6 +1,6 @@
 # AnayGarodia/sketchling
 
-⭐ 31 · TypeScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/AnayGarodia/sketchling) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/AnayGarodia/sketchling) · 个人维护
 
 **供 LLM/编码代理使用的手绘插画与动画语言**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnayGarodia/sketchling 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-23", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-23", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 27 --> 33
+    line [28, 29, 30, 31, 32]
 ```
 
-2026-11-12 28 → 2026-12-11 31（+3）
+2026-11-13 28 → 2026-12-12 32（+4）
 
 
 ---

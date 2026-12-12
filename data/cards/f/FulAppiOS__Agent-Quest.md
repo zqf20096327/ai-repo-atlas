@@ -1,6 +1,6 @@
 # FulAppiOS/Agent-Quest
 
-⭐ 193 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/FulAppiOS/Agent-Quest) · [官网](https://www.fulvioscichilone.it/agent-quest/) · 个人维护
+⭐ 194 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/FulAppiOS/Agent-Quest) · [官网](https://www.fulvioscichilone.it/agent-quest/) · 个人维护
 
 **把 Claude Code 与 Codex 会话可视化为幻想村庄的监控仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FulAppiOS/Agent-Quest 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 184 --> 194
-    line [185, 186, 187, 188, 189, 190, 192, 193, 193]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 184 --> 195
+    line [185, 186, 187, 188, 189, 190, 192, 193, 194]
 ```
 
-2026-11-12 185 → 2026-12-11 193（+8）
+2026-11-13 185 → 2026-12-12 194（+9）
 
 
 ---

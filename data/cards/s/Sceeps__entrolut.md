@@ -46,12 +46,12 @@ EntroLUT 提供训练后压缩格式 .elut 与融合 CUDA GEMV 推理引擎：�
 ```mermaid
 xychart-beta
     title "Sceeps/entrolut 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-11 4（+0）
+2026-12-04 4 → 2026-12-12 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fswolf/luna-local-agent
 
-⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/fswolf/luna-local-agent) · [官网](https://github.com/fswolf/luna-local-agent/wiki) · 个人维护
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/fswolf/luna-local-agent) · [官网](https://github.com/fswolf/luna-local-agent/wiki) · 个人维护
 
 **全本地私有 AI 语音伴侣：语音进出、记忆、工具与可视化推理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fswolf/luna-local-agent 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 33
-    line [11, 12, 17, 18, 21, 23, 27, 30, 31, 31]
+    title "fswolf/luna-local-agent 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 11 --> 32
+    line [12, 17, 18, 21, 23, 27, 30, 31, 31]
 ```
 
-2026-11-12 11 → 2026-12-11 31（+20）
+2026-11-13 12 → 2026-12-12 31（+19）
 
 
 ---

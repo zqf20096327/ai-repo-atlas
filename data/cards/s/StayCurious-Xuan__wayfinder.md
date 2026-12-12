@@ -1,6 +1,6 @@
 # StayCurious-Xuan/wayfinder
 
-⭐ 92 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/StayCurious-Xuan/wayfinder) · [官网](https://wayfinder-ai.pages.dev) · 个人维护
+⭐ 92 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/StayCurious-Xuan/wayfinder) · [官网](https://wayfinder-ai.pages.dev) · 个人维护
 
 **本地优先桌面应用：把 AI 协作过程可视化为目标与分支的历史图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StayCurious-Xuan/wayfinder 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-12 92 → 2026-12-11 92（+0）
+2026-11-13 92 → 2026-12-12 92（+0）
 
 
 ---

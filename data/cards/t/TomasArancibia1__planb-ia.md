@@ -1,6 +1,6 @@
 # TomasArancibia1/planb-ia
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TomasArancibia1/planb-ia) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TomasArancibia1/planb-ia) · 个人维护
 
 **本地优先的编程助手：免费模型间自动故障切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TomasArancibia1/planb-ia 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 4（+1）
 
 
 ---

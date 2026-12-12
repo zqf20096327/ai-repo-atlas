@@ -1,6 +1,6 @@
 # boringstack-xyz/tsforge
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/boringstack-xyz/tsforge) · [官网](https://tsforge.dev) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/boringstack-xyz/tsforge) · [官网](https://tsforge.dev) · 组织维护
 
 **TypeScript 全栈开发构建工具：指向仓库持续构建直至通过门禁**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "boringstack-xyz/tsforge 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 40 --> 46
     line [41, 42, 43, 44, 45, 45]
 ```
 
-2026-11-12 41 → 2026-12-11 45（+4）
+2026-11-13 41 → 2026-12-12 45（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # sudoingX/qwen4-35b-mtp
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
 
 **让 llama.cpp 打开 Qwen4-35B MTP 头的本地推理加速脚本与基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sudoingX/qwen4-35b-mtp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 26 --> 30
+    line [27, 29]
 ```
 
-2026-12-10 27 → 2026-12-11 27（+0）
+2026-12-10 27 → 2026-12-12 29（+2）
 
 
 ---

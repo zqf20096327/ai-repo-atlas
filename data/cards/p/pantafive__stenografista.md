@@ -1,6 +1,6 @@
 # pantafive/stenografista
 
-⭐ 14 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pantafive/stenografista) · [官网](https://stenografista.com) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pantafive/stenografista) · [官网](https://stenografista.com) · 个人维护
 
 **macOS 通话录制应用：本地转录、说话人分离与摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pantafive/stenografista 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 15
     line [10, 12, 13, 14, 14]
 ```
 
-2026-12-05 10 → 2026-12-11 14（+4）
+2026-12-05 10 → 2026-12-12 14（+4）
 
 
 ---

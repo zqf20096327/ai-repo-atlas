@@ -1,6 +1,6 @@
 # Dr-Beck/minimax-studio-lite
 
-⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Dr-Beck/minimax-studio-lite) · 个人维护
+⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Dr-Beck/minimax-studio-lite) · 个人维护
 
 **NVIDIA 显卡上本地生成与剪辑 AI 视频，无需搭节点图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dr-Beck/minimax-studio-lite 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 9
+    line [4, 7, 8]
 ```
 
-2026-12-09 4 → 2026-12-11 7（+3）
+2026-12-09 4 → 2026-12-12 8（+4）
 
 
 ---

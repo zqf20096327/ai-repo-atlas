@@ -1,6 +1,6 @@
 # aditeyabaral/MechInterpLens
 
-⭐ 11 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aditeyabaral/MechInterpLens) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aditeyabaral/MechInterpLens) · 个人维护
 
 **小模型机制可解释性研究的起步模板：训练玩具模型并定位关键神经元**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aditeyabaral/MechInterpLens 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-23", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-11 11（+0）
+2026-11-23 11 → 2026-12-12 11（+0）
 
 
 ---

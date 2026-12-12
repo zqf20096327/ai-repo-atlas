@@ -1,6 +1,6 @@
 # wujing855/academic-workbench
 
-⭐ 55 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/wujing855/academic-workbench) · 个人维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/wujing855/academic-workbench) · 个人维护 · 中文 README
 
 **本地自托管的学术文献工作台：聚合、PDF转写、摘要、精读、日志**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wujing855/academic-workbench 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 51 --> 57
-    line [52, 54, 56, 55, 55]
+    title "wujing855/academic-workbench 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 53 --> 57
+    line [54, 56, 55, 56]
 ```
 
-2026-11-12 52 → 2026-12-11 55（+3）
+2026-11-13 54 → 2026-12-12 56（+2）
 
 
 ---

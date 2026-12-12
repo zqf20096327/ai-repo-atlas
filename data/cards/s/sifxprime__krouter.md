@@ -1,6 +1,6 @@
 # sifxprime/krouter
 
-⭐ 37 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sifxprime/krouter) · [官网](https://krouter.kodelyth.com) · 组织维护
+⭐ 37 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sifxprime/krouter) · [官网](https://krouter.kodelyth.com) · 组织维护
 
 **自托管通用 AI 路由网关：统一接入 95+ 提供商并自动故障切换**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sifxprime/krouter 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 33 --> 38
     line [34, 35, 36, 37, 37]
 ```
 
-2026-11-12 34 → 2026-12-11 37（+3）
+2026-11-13 34 → 2026-12-12 37（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # opsworks-co/origin-cli
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/opsworks-co/origin-cli) · [官网](https://getorigin.io) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/opsworks-co/origin-cli) · [官网](https://getorigin.io) · 组织维护
 
 **AI 编码行为的归因与治理 CLI：记录哪个 agent 写了哪行代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opsworks-co/origin-cli 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

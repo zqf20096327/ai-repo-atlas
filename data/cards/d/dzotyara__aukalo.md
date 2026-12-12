@@ -1,6 +1,6 @@
 # dzotyara/aukalo
 
-⭐ 3 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/dzotyara/aukalo) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/dzotyara/aukalo) · 个人维护 · 中文 README
 
 **用 Discord/Telegram 远程批准并引导 Claude Code/Codex 会话**
 
@@ -46,12 +46,12 @@ Aukalo 是一个 Claude Code 插件与本地后台服务的组合：当 Claude C
 ```mermaid
 xychart-beta
     title "dzotyara/aukalo 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-11 3（+0）
+2026-11-26 3 → 2026-12-12 4（+1）
 
 
 ---

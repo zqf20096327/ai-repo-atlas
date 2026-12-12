@@ -1,6 +1,6 @@
 # golololologol/LLM-Distillery
 
-⭐ 120 · Python · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/golololologol/LLM-Distillery) · 个人维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/golololologol/LLM-Distillery) · 个人维护
 
 **LLM 知识蒸馏流水线：把教师模型蒸馏给学生模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "golololologol/LLM-Distillery 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 119 --> 121
-    line [120, 120]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 118 --> 121
+    line [120, 119]
 ```
 
-2026-11-12 120 → 2026-12-11 120（+0）
+2026-11-13 120 → 2026-12-12 119（-1）
 
 
 ---

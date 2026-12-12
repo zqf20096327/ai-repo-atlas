@@ -1,6 +1,6 @@
 # Curated-Awesome-Lists/Awesome-Google-Gemini-AI
 
-⭐ 81 · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/Awesome-Google-Gemini-AI) · 个人维护
+⭐ 82 · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/Awesome-Google-Gemini-AI) · 个人维护
 
 **Google Gemini AI 资源策展清单：项目、文章、课程与书籍**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Curated-Awesome-Lists/Awesome-Google-Gemini-AI 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-11-12 81 → 2026-12-11 81（+0）
+2026-11-13 81 → 2026-12-12 82（+1）
 
 
 ---

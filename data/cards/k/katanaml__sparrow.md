@@ -1,6 +1,6 @@
 # katanaml/sparrow
 
-⭐ 5,235 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/katanaml/sparrow) · [官网](https://sparrow.katanaml.io) · 组织维护
+⭐ 5,233 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/katanaml/sparrow) · [官网](https://sparrow.katanaml.io) · 组织维护
 
 **企业文档智能平台：从发票/报表提取结构化数据并提供 agent 工作流**
 
@@ -46,12 +46,12 @@ Sparrow 是 API-first 的企业文档智能平台：通过 REST API 将发票、
 ```mermaid
 xychart-beta
     title "katanaml/sparrow 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-03", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-03", "2026-12-06", "2026-12-12"]
     y-axis "stars" 5232 --> 5237
-    line [5233, 5234, 5236, 5235, 5235]
+    line [5233, 5234, 5236, 5235, 5233]
 ```
 
-2026-11-12 5,233 → 2026-12-11 5,235（+2）
+2026-11-13 5,233 → 2026-12-12 5,233（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Robusr/Vulcan
 
-⭐ 26 · C# · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Robusr/Vulcan) · [官网](https://robusr.github.io/Vulcan/) · 个人维护 · 中文 README
+⭐ 26 · C# · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Robusr/Vulcan) · [官网](https://robusr.github.io/Vulcan/) · 个人维护 · 中文 README
 
 **SolidWorks AI 插件：自然语言生成可编辑参数化特征**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Robusr/Vulcan 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 26（+1）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

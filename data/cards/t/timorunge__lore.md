@@ -1,6 +1,6 @@
 # timorunge/lore
 
-⭐ 20 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/timorunge/lore) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/timorunge/lore) · 个人维护
 
 **本地知识库 CLI：索引 90+ 格式文档，经 MCP 供 AI 助手检索**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "timorunge/lore 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-09 20 → 2026-12-11 20（+0）
+2026-12-09 20 → 2026-12-12 20（+0）
 
 
 ---

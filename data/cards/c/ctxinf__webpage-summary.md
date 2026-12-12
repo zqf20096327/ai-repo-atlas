@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ctxinf/webpage-summary 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 70 --> 73
-    line [72, 71, 71]
+    title "ctxinf/webpage-summary 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-11-12 72 → 2026-12-11 71（-1）
+2026-11-13 71 → 2026-12-12 71（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vorota-ai/shodan-mcp
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-02-12 · [GitHub](https://github.com/Vorota-ai/shodan-mcp) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-02-12 · [GitHub](https://github.com/Vorota-ai/shodan-mcp) · 组织维护
 
 **让 AI agent 在 IDE 中调用 Shodan 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vorota-ai/shodan-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 25（+1）
 
 
 ---

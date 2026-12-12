@@ -1,6 +1,6 @@
 # iamaanahmad/everything-muse
 
-⭐ 22 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/iamaanahmad/everything-muse) · 个人维护
+⭐ 54 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/iamaanahmad/everything-muse) · [官网](https://muse.ai/) · 个人维护
 
 **Meta Muse AI agent 及周边工具的非官方中文指南仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iamaanahmad/everything-muse 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 19 --> 57
+    line [22, 54]
 ```
 
-2026-12-10 22 → 2026-12-11 22（+0）
+2026-12-10 22 → 2026-12-12 54（+32）
 
 
 ---

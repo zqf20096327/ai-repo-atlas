@@ -1,6 +1,6 @@
 # A79-ai/ampup-memory
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/ampup-memory) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
 **给 AI agent 用的记忆库：从成功运行中学习建议并在下次运行前提供**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "A79-ai/ampup-memory 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 30
-    line [4, 8, 13, 28, 28]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 32
+    line [4, 8, 13, 28, 30]
 ```
 
-2026-11-26 4 → 2026-12-11 28（+24）
+2026-11-26 4 → 2026-12-12 30（+26）
 
 
 ---

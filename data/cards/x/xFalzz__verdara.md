@@ -1,6 +1,6 @@
 # xFalzz/verdara
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/xFalzz/verdara) · [官网](https://verdaraa.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把住宅街区变成物理计算驱动的 3D 生态孪生平台**
 
@@ -11,7 +11,7 @@ Verdara 将住宅或街区照片转化为可交互的 3D 生态社区：先经�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

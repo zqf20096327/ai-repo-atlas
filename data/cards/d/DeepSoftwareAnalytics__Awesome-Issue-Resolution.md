@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DeepSoftwareAnalytics/Awesome-Issue-Resolution 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-11"]
+    title "DeepSoftwareAnalytics/Awesome-Issue-Resolution 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-12"]
     y-axis "stars" 88 --> 92
-    line [89, 90, 91, 90, 89, 89]
+    line [90, 91, 90, 89, 89]
 ```
 
-2026-11-12 89 → 2026-12-11 89（+0）
+2026-11-13 90 → 2026-12-12 89（-1）
 
 
 ---

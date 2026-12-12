@@ -46,12 +46,12 @@ WebDataset 标准的 Julia 实现：以 tar 分片（shards）表示训练数据
 ```mermaid
 xychart-beta
     title "webdataset/WebDataset.jl 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # moonoops/Droy
 
-⭐ 359 · Java · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/moonoops/Droy) · 个人维护 · 中文 README
+⭐ 360 · Java · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/moonoops/Droy) · 个人维护 · 中文 README
 
 **安卓手机上的 AI 助手：陪伴对话与自动操作手机任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moonoops/Droy 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 356 --> 360
-    line [357, 359, 359]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 356 --> 361
+    line [357, 359, 360]
 ```
 
-2026-12-09 357 → 2026-12-11 359（+2）
+2026-12-09 357 → 2026-12-12 360（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # needle-ai/needle-mcp
 
-⭐ 109 · 推送 2026-12-03 · [GitHub](https://github.com/needle-ai/needle-mcp) · [官网](https://needle.app) · 组织维护
+⭐ 110 · 推送 2026-12-03 · [GitHub](https://github.com/needle-ai/needle-mcp) · [官网](https://needle.app) · 组织维护
 
 **面向外呼销售的 MCP 服务器：让 AI 客户端执行找线索与触达**
 
@@ -44,13 +44,13 @@ Needle 的外呼引擎以 MCP 工具形式提供的托管服务，服务器地�
 
 ```mermaid
 xychart-beta
-    title "needle-ai/needle-mcp 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 103 --> 110
-    line [104, 105, 106, 107, 108, 109, 109]
+    title "needle-ai/needle-mcp 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 104 --> 111
+    line [105, 106, 107, 108, 109, 110]
 ```
 
-2026-11-12 104 → 2026-12-11 109（+5）
+2026-11-13 105 → 2026-12-12 110（+5）
 
 
 ---

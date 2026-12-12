@@ -1,6 +1,6 @@
 # cobriensr/Options-Strike-Calculator
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/cobriensr/Options-Strike-Calculator) · [官网](https://theta-options.com/) · 个人维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/cobriensr/Options-Strike-Calculator) · [官网](https://theta-options.com/) · 个人维护
 
 **0DTE SPX 期权分析平台：定价、策略计算与 AI 图表分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cobriensr/Options-Strike-Calculator 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-12 22 → 2026-12-11 23（+1）
+2026-11-13 22 → 2026-12-12 23（+1）
 
 
 ---

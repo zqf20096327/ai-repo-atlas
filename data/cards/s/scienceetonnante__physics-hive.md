@@ -45,12 +45,12 @@ PhysicsHive 组织科学家以领队/贡献者角色驱动编码代理（Claude 
 ```mermaid
 xychart-beta
     title "scienceetonnante/physics-hive 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-10 12 → 2026-12-11 12（+0）
+2026-12-10 12 → 2026-12-12 12（+0）
 
 
 ---

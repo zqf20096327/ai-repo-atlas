@@ -1,6 +1,6 @@
 # mrodobbe/chemperium
 
-⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mrodobbe/chemperium) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mrodobbe/chemperium) · 个人维护
 
 **面向化学研究者的分子性质深度学习预测工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrodobbe/chemperium 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-03 12 → 2026-12-11 12（+0）
+2026-12-03 12 → 2026-12-12 12（+0）
 
 
 ---

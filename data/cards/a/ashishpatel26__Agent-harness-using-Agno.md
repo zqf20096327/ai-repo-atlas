@@ -1,6 +1,6 @@
 # ashishpatel26/Agent-harness-using-Agno
 
-⭐ 8 · Python · 推送 2026-11-19 · [GitHub](https://github.com/ashishpatel26/Agent-harness-using-Agno) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Agno+本地 Ollama 分层教学构建 agent 工程能力的示例集**
 

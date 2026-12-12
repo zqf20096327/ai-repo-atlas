@@ -1,6 +1,6 @@
 # idwts/Crayotter
 
-⭐ 260 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/idwts/Crayotter) · [官网](https://idwts.github.io/Crayotter/) · 个人维护 · 中文 README
+⭐ 261 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/idwts/Crayotter) · [官网](https://idwts.github.io/Crayotter/) · 个人维护 · 中文 README
 
 **文字需求到成片的端到端 AI 视频剪辑智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "idwts/Crayotter 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 252 --> 261
-    line [253, 254, 256, 257, 258, 259, 260, 260]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 252 --> 262
+    line [253, 254, 256, 257, 258, 259, 260, 261]
 ```
 
-2026-11-12 253 → 2026-12-11 260（+7）
+2026-11-13 253 → 2026-12-12 261（+8）
 
 
 ---

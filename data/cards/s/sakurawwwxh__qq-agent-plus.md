@@ -1,6 +1,6 @@
 # sakurawwwxh/qq-agent-plus
 
-⭐ 112 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
+⭐ 111 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
 
 **面向 Linux 服务器的 QQ 群聊 Agent，支持分条发言与贴纸**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sakurawwwxh/qq-agent-plus 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 107 --> 113
-    line [108, 109, 110, 109, 110, 111, 112, 112]
+    line [108, 109, 110, 109, 110, 111, 112, 111]
 ```
 
-2026-11-12 108 → 2026-12-11 112（+4）
+2026-11-13 108 → 2026-12-12 111（+3）
 
 
 ---

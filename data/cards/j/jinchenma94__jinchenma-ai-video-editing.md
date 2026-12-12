@@ -1,6 +1,6 @@
 # jinchenma94/jinchenma-ai-video-editing
 
-⭐ 106 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jinchenma94/jinchenma-ai-video-editing) · 个人维护 · 中文 README
+⭐ 113 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jinchenma94/jinchenma-ai-video-editing) · 个人维护 · 中文 README
 
 **给 AI Agent 用的中文口播视频剪辑 Skill，产出字幕版或动效成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jinchenma94/jinchenma-ai-video-editing 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 80 --> 108
-    line [82, 89, 101, 106, 106]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 79 --> 116
+    line [82, 89, 101, 106, 113]
 ```
 
-2026-12-06 82 → 2026-12-11 106（+24）
+2026-12-06 82 → 2026-12-12 113（+31）
 
 
 ---

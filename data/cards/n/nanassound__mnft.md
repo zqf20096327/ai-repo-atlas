@@ -1,6 +1,6 @@
 # nanassound/mnft
 
-⭐ 50 · Elixir · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nanassound/mnft) · [官网](https://www.nanas.build) · 组织维护
+⭐ 51 · Elixir · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nanassound/mnft) · [官网](https://www.nanas.build) · 组织维护
 
 **用自然语言生成 CAD 模型的 Elixir 工具，输出 STL/STEP**
 
@@ -47,13 +47,13 @@ mnft 是一个 Text-to-CAD 工具链：用户以自然语言描述零件，语�
 
 ```mermaid
 xychart-beta
-    title "nanassound/mnft 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 39 --> 51
-    line [40, 41, 42, 47, 48, 49, 50, 50]
+    title "nanassound/mnft 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 40 --> 52
+    line [41, 42, 47, 48, 49, 50, 51]
 ```
 
-2026-11-12 40 → 2026-12-11 50（+10）
+2026-11-13 41 → 2026-12-12 51（+10）
 
 
 ---

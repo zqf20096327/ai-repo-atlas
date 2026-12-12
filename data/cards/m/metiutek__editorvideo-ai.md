@@ -1,6 +1,6 @@
 # metiutek/editorvideo-ai
 
-⭐ 45 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 操控的非线性视频编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "metiutek/editorvideo-ai 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 18 --> 47
-    line [20, 21, 22, 25, 29, 39, 40, 41, 43, 44, 45, 45]
+    title "metiutek/editorvideo-ai 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 19 --> 48
+    line [21, 22, 25, 29, 39, 40, 41, 43, 44, 45, 46]
 ```
 
-2026-11-12 20 → 2026-12-11 45（+25）
+2026-11-13 21 → 2026-12-12 46（+25）
 
 
 ---

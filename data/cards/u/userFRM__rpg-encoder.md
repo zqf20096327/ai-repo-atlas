@@ -45,12 +45,12 @@ Rust + Tree-sitter 实现的 MCP server：对代码库建立语义图（实体�
 ```mermaid
 xychart-beta
     title "userFRM/rpg-encoder 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-12 33 → 2026-12-11 33（+0）
+2026-11-13 33 → 2026-12-12 33（+0）
 
 
 ---

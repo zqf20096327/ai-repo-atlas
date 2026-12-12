@@ -1,6 +1,6 @@
 # do-md/homekb
 
-⭐ 17 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/do-md/homekb) · [官网](https://www.homekb.app) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/do-md/homekb) · [官网](https://www.homekb.app) · 个人维护 · 中文 README
 
 **本地优先的个人 Markdown 知识库：语义搜索、带引用问答与 MCP 接入**
 
@@ -46,12 +46,12 @@ HomeKB 把本地 Markdown 文件夹编译为 sqlite-vec 语义索引，提供含
 ```mermaid
 xychart-beta
     title "do-md/homekb 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 16, 17, 17]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 16, 17, 18]
 ```
 
-2026-11-12 13 → 2026-12-11 17（+4）
+2026-11-13 13 → 2026-12-12 18（+5）
 
 
 ---

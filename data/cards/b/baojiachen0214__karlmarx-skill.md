@@ -1,6 +1,6 @@
 # baojiachen0214/karlmarx-skill
 
-⭐ 24 · MIT · 推送 2026-04-05 · [GitHub](https://github.com/baojiachen0214/karlmarx-skill) · 个人维护 · 中文 README
+⭐ 25 · MIT · 推送 2026-04-05 · [GitHub](https://github.com/baojiachen0214/karlmarx-skill) · 个人维护 · 中文 README
 
 **给 AI 注入马克思主义方法论的深度结构分析技能**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "baojiachen0214/karlmarx-skill 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-12 23 → 2026-12-11 24（+1）
+2026-11-13 23 → 2026-12-12 25（+2）
 
 
 ---

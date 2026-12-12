@@ -1,6 +1,6 @@
 # parth-thakre/exl3-rdna4-recipes
 
-⭐ 17 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
+⭐ 18 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
 **AMD RX 9070 XT 上运行 EXL3 量化模型的本地推理方案集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "parth-thakre/exl3-rdna4-recipes 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 18
-    line [15, 17, 17]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 19
+    line [15, 17, 18]
 ```
 
-2026-12-04 15 → 2026-12-11 17（+2）
+2026-12-04 15 → 2026-12-12 18（+3）
 
 
 ---

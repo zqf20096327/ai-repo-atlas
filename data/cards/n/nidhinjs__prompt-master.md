@@ -1,10 +1,10 @@
 # nidhinjs/prompt-master
 
-⭐ 16,775 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/nidhinjs/prompt-master) · 个人维护
+⭐ 16,808 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nidhinjs/prompt-master) · 个人维护
 
-**为各类 AI 工具生成精准提示词的 Claude 技能**
+**为任意 AI 工具生成精准提示词的 Claude 技能**
 
-一个安装到 Claude 的 skill：当用户需要给其他 AI 工具写提示词时被调用，运行 8 步结构化流水线——检测目标工具、提取 9 个意图维度、最多提 3 个澄清问题、自动路由到 14 种提示词模板之一、应用仅限 5 种安全技巧、做 token 效率审计后输出单块可复制提示词。内置 30+ 工具画像（覆盖 LLM、编码 agent、图像/视频/3D 生成、语音、工作流自动化等），未知工具走 Universal Fingerprint 4 问流程。安装方式为 claude.ai 上传 ZIP 或 clone 到 Claude Code skills 目录。
+以 Claude Skill 形式安装到 claude.ai 或 Claude Code 的提示词生成技能：对每次请求运行结构化流程——识别目标工具、抽取 9 维意图、最多 3 个澄清问题、自动路由到 14 种提示模板之一、执行 token 精简审计后输出单个可复制提示词块。内置 20+ 工具专属画像（LLM、编程 agent、图像/视频/语音 AI 等），未收录工具用 4 问 Universal Fingerprint 处理。声明只采用效果有界的 5 种技术，排除 Tree of Thought 等易幻觉方法。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 8 步流水线：意图提取→澄清提问→模板路由→token 效率审计
-- 30+ 工具画像与 14 种自动选择的提示词模板
-- 仅采用 5 种声明有界效果的技巧，明确排除易致幻觉的方法
-- 通过 claude.ai 上传 ZIP 或 clone 至 Claude Code skills 目录安装
+- 结构化流水线：目标工具检测→意图抽取→澄清提问→模板路由→token 审计
+- 20+ 工具专属画像，未收录工具走 4 问 Universal Fingerprint
+- 14 种提示模板自动选择，输出单个可复制提示词块
+- 检测并改写 37 种浪费额度的提示词模式
 
 ## 适用场景
 
-- 给 Cursor 或 Claude Code 写重构/开发任务的提示词
-- 为 Midjourney、Stable Diffusion 生成图像提示词并支持参考图编辑
-- 把写坏的工具提示词粘贴进来改写优化
+- 为 Cursor/Claude Code 等编程 agent 写清重构或开发任务的提示词
+- 生成 Midjourney/Stable Diffusion 的图像生成提示词
+- 把自己写的差提示词交给它改写，减少反复重试
 
 ## 场景标签
 
@@ -44,21 +44,21 @@
 ## 证据(README 行号)
 
 > L1: A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and mem
-> L73: 1. **Detects the target tool** — figures out which AI system the prompt is for and routes silently to the right app
+> L71: Prompt Master runs a structured pipeline on every request:
 > L120: Prompt Master includes specific profiles for 20+ tools. For anything not on the list, it uses a **Universal Finger
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nidhinjs/prompt-master 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 15799 --> 16863
-    line [15887, 15923, 15970, 16020, 16064, 16103, 16130, 16153, 16177, 16210, 16238, 16272, 16326, 16354, 16384, 16406, 16450, 16482, 16513, 16552, 16577, 16595, 16642, 16706, 16775, 16775]
+    title "nidhinjs/prompt-master 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 15835 --> 16896
+    line [15923, 15970, 16020, 16064, 16103, 16130, 16153, 16177, 16210, 16238, 16272, 16326, 16354, 16384, 16406, 16450, 16482, 16513, 16552, 16577, 16595, 16642, 16706, 16775, 16808]
 ```
 
-2026-11-12 15,887 → 2026-12-11 16,775（+888）
+2026-11-13 15,923 → 2026-12-12 16,808（+885）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `36cd233f74e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f98137ae2d53` · [字段定义](../../DATASET.md)*

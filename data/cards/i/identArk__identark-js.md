@@ -1,6 +1,6 @@
 # identArk/identark-js
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 组织维护
 
 **面向 AI agent 的 TypeScript SDK：零密钥执行与治理路由**
 
@@ -46,12 +46,12 @@ IdentArk AgentGateway 的 TypeScript SDK，供构建不持有密钥、不维护�
 ```mermaid
 xychart-beta
     title "identArk/identark-js 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-12 27 → 2026-12-11 28（+1）
+2026-11-13 27 → 2026-12-12 28（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mvplab-ai/agentdream
 
-⭐ 41 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
 
 **给 AI agent 做睡眠期记忆整理的 CLI/库/MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mvplab-ai/agentdream 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 17 --> 43
-    line [19, 21, 24, 33, 34, 37, 40, 41, 41]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 17 --> 44
+    line [19, 21, 24, 33, 34, 37, 40, 41, 42]
 ```
 
-2026-11-28 19 → 2026-12-11 41（+22）
+2026-11-28 19 → 2026-12-12 42（+23）
 
 
 ---

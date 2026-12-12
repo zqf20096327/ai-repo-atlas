@@ -1,6 +1,6 @@
 # pm-bhatt/everything-gemini-cli
 
-⭐ 37 · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/pm-bhatt/everything-gemini-cli) · 个人维护
+⭐ 38 · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/pm-bhatt/everything-gemini-cli) · 个人维护
 
 **面向 Gemini CLI 的开发命令/技能/规范扩展包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pm-bhatt/everything-gemini-cli 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-11-12 35 → 2026-12-11 37（+2）
+2026-11-13 35 → 2026-12-12 38（+3）
 
 
 ---

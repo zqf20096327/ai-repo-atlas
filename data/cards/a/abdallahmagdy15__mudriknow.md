@@ -45,13 +45,13 @@ Electron 构建的开源 Windows 桌面 AI agent：按 Alt+Space 读取活动窗
 
 ```mermaid
 xychart-beta
-    title "abdallahmagdy15/mudriknow 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "abdallahmagdy15/mudriknow 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-11-12 43 → 2026-12-11 45（+2）
+2026-11-13 44 → 2026-12-12 45（+1）
 
 
 ---

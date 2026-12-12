@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Image-Generation
 
-⭐ 60 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ishandutta2007/Awesome-Image-Generation) · 个人维护
+⭐ 61 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ishandutta2007/Awesome-Image-Generation) · 个人维护
 
 **面向研究者/开发者/AI 艺术家的图像生成模型与工具策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ishandutta2007/Awesome-Image-Generation 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 51 --> 61
-    line [52, 53, 56, 57, 59, 58, 57, 58, 60, 60]
+    title "ishandutta2007/Awesome-Image-Generation 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 52 --> 62
+    line [53, 56, 57, 59, 58, 57, 58, 60, 61]
 ```
 
-2026-11-12 52 → 2026-12-11 60（+8）
+2026-11-13 53 → 2026-12-12 61（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # portable-ai-memory/portable-ai-memory
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-02-19 · [GitHub](https://github.com/portable-ai-memory/portable-ai-memory) · [官网](https://portable-ai-memory.org) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-02-19 · [GitHub](https://github.com/portable-ai-memory/portable-ai-memory) · [官网](https://portable-ai-memory.org) · 个人维护
 
 **AI 用户记忆的跨厂商 JSON 交换格式规范（类 vCard）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "portable-ai-memory/portable-ai-memory 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

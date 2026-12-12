@@ -1,6 +1,6 @@
 # uttam-gelot/payo
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
 
 **通过访谈为项目生成 AGENTS.md 与 agent skills 并加钩子强制的 CLI**
 
@@ -47,12 +47,12 @@ Payo 是一个交互式 CLI：先向开发者询问项目的技术栈（语言�
 ```mermaid
 xychart-beta
     title "uttam-gelot/payo 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 29 --> 46
     line [30, 34, 36, 37, 40, 39, 42, 45, 45]
 ```
 
-2026-11-12 30 → 2026-12-11 45（+15）
+2026-11-13 30 → 2026-12-12 45（+15）
 
 
 ---

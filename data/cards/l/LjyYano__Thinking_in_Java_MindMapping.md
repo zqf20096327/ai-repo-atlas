@@ -1,6 +1,6 @@
 # LjyYano/Thinking_in_Java_MindMapping
 
-⭐ 1,698 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/LjyYano/Thinking_in_Java_MindMapping) · [官网](https://yano-nankai.notion.site/Yano-Space-ff42bde7acd1467eb3ae63dc0d4a9f8c) · 个人维护 · 中文 README
+⭐ 1,699 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/LjyYano/Thinking_in_Java_MindMapping) · [官网](https://yano-nankai.notion.site/Yano-Space-ff42bde7acd1467eb3ae63dc0d4a9f8c) · 个人维护 · 中文 README
 
 **个人技术知识库：Java 后端与 AI/Agent 工程笔记及思维导图**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LjyYano/Thinking_in_Java_MindMapping 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 1691 --> 1699
-    line [1692, 1693, 1694, 1693, 1695, 1696, 1697, 1698, 1698]
+    title "LjyYano/Thinking_in_Java_MindMapping 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 1692 --> 1700
+    line [1693, 1694, 1693, 1695, 1696, 1697, 1698, 1699]
 ```
 
-2026-11-12 1,692 → 2026-12-11 1,698（+6）
+2026-11-13 1,693 → 2026-12-12 1,699（+6）
 
 
 ---

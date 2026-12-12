@@ -1,6 +1,6 @@
 # traveler3022/Hermes-Pocket
 
-⭐ 20 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/traveler3022/Hermes-Pocket) · 个人维护
+⭐ 21 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/traveler3022/Hermes-Pocket) · 个人维护
 
 **在 Android 上运行/连接 Hermes Agent 的全功能客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "traveler3022/Hermes-Pocket 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 21
-    line [14, 15, 16, 17, 18, 19, 20, 20]
+    title "traveler3022/Hermes-Pocket 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-11-12 14 → 2026-12-11 20（+6）
+2026-11-13 15 → 2026-12-12 21（+6）
 
 
 ---

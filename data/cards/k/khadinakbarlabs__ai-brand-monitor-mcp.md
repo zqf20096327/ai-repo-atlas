@@ -1,6 +1,6 @@
 # khadinakbarlabs/ai-brand-monitor-mcp
 
-⭐ 22 · TypeScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/khadinakbarlabs/ai-brand-monitor-mcp) · [官网](https://apify.com/khadinakbar/ai-search-brand-monitor) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/khadinakbarlabs/ai-brand-monitor-mcp) · [官网](https://apify.com/khadinakbar/ai-search-brand-monitor) · 个人维护
 
 **MCP 服务器：让 AI agent 追踪品牌在四大 AI 搜索中的可见度**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khadinakbarlabs/ai-brand-monitor-mcp 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-12"]
     y-axis "stars" 21 --> 25
-    line [24, 23, 22, 22]
+    line [24, 23, 22, 24]
 ```
 
-2026-11-12 24 → 2026-12-11 22（-2）
+2026-11-13 24 → 2026-12-12 24（+0）
 
 
 ---

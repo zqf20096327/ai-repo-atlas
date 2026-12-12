@@ -1,6 +1,6 @@
 # ai-in-pm/Titans---Learning-to-Memorize-at-Test-Time
 
-⭐ 250 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/ai-in-pm/Titans---Learning-to-Memorize-at-Test-Time) · 个人维护
+⭐ 251 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/ai-in-pm/Titans---Learning-to-Memorize-at-Test-Time) · 个人维护
 
 **Titans 论文的多 agent 交互演示桌面平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-in-pm/Titans---Learning-to-Memorize-at-Test-Time 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-12"]
     y-axis "stars" 249 --> 264
-    line [263, 251, 250, 250]
+    line [263, 251, 250, 251]
 ```
 
-2026-11-12 263 → 2026-12-11 250（-13）
+2026-11-13 263 → 2026-12-12 251（-12）
 
 
 ---

@@ -1,6 +1,6 @@
 # agentscope-ai/agentscope-studio
 
-⭐ 677 · TypeScript · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/agentscope-ai/agentscope-studio) · [官网](https://agentscope-ai.github.io/agentscope-studio/) · 组织维护
+⭐ 678 · TypeScript · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/agentscope-ai/agentscope-studio) · [官网](https://agentscope-ai.github.io/agentscope-studio/) · 组织维护
 
 **面向 AgentScope 开发者的多智能体应用本地可视化工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentscope-ai/agentscope-studio 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 668 --> 679
-    line [669, 670, 671, 672, 673, 674, 676, 677, 678, 677, 677]
+    title "agentscope-ai/agentscope-studio 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 669 --> 679
+    line [670, 671, 672, 673, 674, 676, 677, 678, 677, 678]
 ```
 
-2026-11-12 669 → 2026-12-11 677（+8）
+2026-11-13 670 → 2026-12-12 678（+8）
 
 
 ---

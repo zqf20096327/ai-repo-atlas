@@ -1,6 +1,6 @@
 # Needy1100/d2l-pytorch-crash-course
 
-⭐ 3 · 推送 2026-11-06 · [GitHub](https://github.com/Needy1100/d2l-pytorch-crash-course) · [官网](https://github.com/Needy1100/d2l-pytorch-crash-course/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-10 · [GitHub](https://github.com/Needy1100/d2l-pytorch-crash-course) · [官网](https://github.com/Needy1100/d2l-pytorch-crash-course/releases/latest) · 个人维护 · 中文 README
 
 **D2L 学习者：读 PyTorch 代码前先懂的速成八讲**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Needy1100/d2l-pytorch-crash-course 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 3（+0）
 
 
 ---

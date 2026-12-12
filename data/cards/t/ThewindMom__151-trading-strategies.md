@@ -1,6 +1,6 @@
 # ThewindMom/151-trading-strategies
 
-⭐ 34 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ThewindMom/151-trading-strategies) · 个人维护
+⭐ 35 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ThewindMom/151-trading-strategies) · 个人维护
 
 **量化研究者：以 REST API 实现 68 个非期权交易策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThewindMom/151-trading-strategies 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 28 --> 36
+    line [29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-12 29 → 2026-12-11 34（+5）
+2026-11-13 29 → 2026-12-12 35（+6）
 
 
 ---

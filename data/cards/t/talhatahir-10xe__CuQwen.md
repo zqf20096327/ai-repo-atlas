@@ -1,6 +1,6 @@
 # talhatahir-10xe/CuQwen
 
-⭐ 14 · Cuda · MIT · 推送 2026-10-14 · [GitHub](https://github.com/talhatahir-10xe/CuQwen) · [官网](https://www.linkedin.com/in/talha-tahir-46318420a/) · 个人维护
+⭐ 15 · Cuda · MIT · 推送 2026-10-14 · [GitHub](https://github.com/talhatahir-10xe/CuQwen) · [官网](https://www.linkedin.com/in/talha-tahir-46318420a/) · 个人维护
 
 **从零用 C++/CUDA 编写的 Qwen 模型本地推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "talhatahir-10xe/CuQwen 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

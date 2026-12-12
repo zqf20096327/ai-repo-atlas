@@ -1,6 +1,6 @@
 # neverinfamous/memory-journal-mcp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/neverinfamous/memory-journal-mcp) · [官网](https://adamic.tech/articles/memory-journal-mcp-server) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/neverinfamous/memory-journal-mcp) · [官网](https://adamic.tech/articles/memory-journal-mcp-server) · 个人维护
 
 **为 AI 会话提供持久项目记忆与 GitHub 集成的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "neverinfamous/memory-journal-mcp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 19 --> 22
     line [21, 20, 21, 20, 20]
 ```
 
-2026-11-12 21 → 2026-12-11 20（-1）
+2026-11-13 21 → 2026-12-12 20（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # blorpleapp/blorple
 
-⭐ 48 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
+⭐ 49 · Dart · MIT · 推送 2026-12-10 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
 
 **Android 离线 AI 聊天应用：手机本地运行 GGUF 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "blorpleapp/blorple 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 35 --> 49
-    line [36, 40, 42, 43, 44, 48, 48]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 35 --> 50
+    line [36, 40, 42, 43, 44, 48, 49]
 ```
 
-2026-12-03 36 → 2026-12-11 48（+12）
+2026-12-03 36 → 2026-12-12 49（+13）
 
 
 ---

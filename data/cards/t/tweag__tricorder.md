@@ -1,6 +1,6 @@
 # tweag/tricorder
 
-⭐ 74 · Haskell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tweag/tricorder) · 组织维护
+⭐ 74 · Haskell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tweag/tricorder) · 组织维护
 
 **为 Haskell 开发者与 LLM 编码代理提供构建诊断反馈的 CLI/TUI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tweag/tricorder 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 69 --> 75
     line [70, 71, 72, 73, 74, 74]
 ```
 
-2026-11-12 70 → 2026-12-11 74（+4）
+2026-11-13 70 → 2026-12-12 74（+4）
 
 
 ---

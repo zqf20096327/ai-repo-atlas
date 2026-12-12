@@ -1,6 +1,6 @@
 # omergocmen/vibe-coder-kit
 
-⭐ 102 · MIT · 推送 2026-06-04 · [GitHub](https://github.com/omergocmen/vibe-coder-kit) · 个人维护
+⭐ 103 · MIT · 推送 2026-06-04 · [GitHub](https://github.com/omergocmen/vibe-coder-kit) · 个人维护
 
 **把 AI 代码助手配置成结构化开发团队的 agent 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "omergocmen/vibe-coder-kit 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-23", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 100 --> 103
-    line [101, 102, 101, 102, 102]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-23", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 100 --> 104
+    line [101, 102, 101, 102, 103]
 ```
 
-2026-11-12 101 → 2026-12-11 102（+1）
+2026-11-13 101 → 2026-12-12 103（+2）
 
 
 ---

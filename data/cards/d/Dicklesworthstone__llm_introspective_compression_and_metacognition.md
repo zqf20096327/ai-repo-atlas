@@ -1,6 +1,6 @@
 # Dicklesworthstone/llm_introspective_compression_and_metacognition
 
-⭐ 35 · NOASSERTION · 推送 2026-03-22 · [GitHub](https://github.com/Dicklesworthstone/llm_introspective_compression_and_metacognition) · 个人维护
+⭐ 36 · NOASSERTION · 推送 2026-03-22 · [GitHub](https://github.com/Dicklesworthstone/llm_introspective_compression_and_metacognition) · 个人维护
 
 **面向研究者的 transformer 内部状态压缩与内省方法提案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/llm_introspective_compression_and_metacognition 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-12 35 → 2026-12-11 35（+0）
+2026-11-13 35 → 2026-12-12 36（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # luminarylane/fal-mcp-server
 
-⭐ 65 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/luminarylane/fal-mcp-server) · [官网](https://luminarylane.github.io/fal-mcp-server/) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/luminarylane/fal-mcp-server) · [官网](https://luminarylane.github.io/fal-mcp-server/) · 个人维护
 
 **让 Claude 等 MCP 客户端调用 Fal.ai 生成图像/视频/音乐的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luminarylane/fal-mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-12"]
     y-axis "stars" 60 --> 66
-    line [61, 62, 63, 64, 65, 65]
+    line [61, 62, 63, 64, 65, 64]
 ```
 
-2026-11-12 61 → 2026-12-11 65（+4）
+2026-11-13 61 → 2026-12-12 64（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide
 
-⭐ 52 · 推送 2026-12-01 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 60 · 推送 2026-12-01 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向硬件/AI 团队的 CoreGold USDT 虚拟卡开卡与使用教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 15 --> 55
-    line [18, 32, 41, 51, 52, 52]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 64
+    line [18, 32, 41, 51, 52, 60]
 ```
 
-2026-12-03 18 → 2026-12-11 52（+34）
+2026-12-03 18 → 2026-12-12 60（+42）
 
 
 ---

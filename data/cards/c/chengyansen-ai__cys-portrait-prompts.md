@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chengyansen-ai/cys-portrait-prompts 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 37 --> 42
-    line [38, 40, 41, 40, 40]
+    title "chengyansen-ai/cys-portrait-prompts 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 39 --> 42
+    line [40, 41, 40, 40]
 ```
 
-2026-11-12 38 → 2026-12-11 40（+2）
+2026-11-13 40 → 2026-12-12 40（+0）
 
 
 ---

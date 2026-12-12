@@ -1,6 +1,6 @@
 # PacktPublishing/Master-Retrieval-Augmented-Generation-RAG-Systems
 
-⭐ 28 · Python · MIT · 推送 2025-12-15 · [GitHub](https://github.com/PacktPublishing/Master-Retrieval-Augmented-Generation-RAG-Systems) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Packt 视频课程配套代码库：RAG 系统实现与优化**
 
@@ -11,7 +11,7 @@ Packt 出版的《Master Retrieval-Augmented Generation (RAG) Systems》视频�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

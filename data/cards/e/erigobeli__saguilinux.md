@@ -1,6 +1,6 @@
 # erigobeli/saguilinux
 
-⭐ 42 · HTML · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/erigobeli/saguilinux) · [官网](https://erigobeli.github.io/saguilinux/) · 个人维护
+⭐ 43 · HTML · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/erigobeli/saguilinux) · [官网](https://erigobeli.github.io/saguilinux/) · 个人维护
 
 **由 AI（Claude）按 LFS/BLFS 从零编译的教育性 Linux 发行版**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erigobeli/saguilinux 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 32 --> 43
-    line [33, 36, 38, 39, 40, 41, 42, 42]
+    title "erigobeli/saguilinux 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 35 --> 44
+    line [36, 38, 39, 40, 41, 42, 43]
 ```
 
-2026-11-12 33 → 2026-12-11 42（+9）
+2026-11-13 36 → 2026-12-12 43（+7）
 
 
 ---

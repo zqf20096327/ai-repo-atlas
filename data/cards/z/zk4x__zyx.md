@@ -1,6 +1,6 @@
 # zk4x/zyx
 
-⭐ 74 · Rust · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/zk4x/zyx) · 个人维护
+⭐ 75 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/zk4x/zyx) · 个人维护
 
 **面向多硬件的 Rust/Python 张量与机器学习库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zk4x/zyx 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 73 --> 76
-    line [74, 75, 74, 74]
+    line [74, 75, 74, 75]
 ```
 
-2026-11-12 74 → 2026-12-11 74（+0）
+2026-11-13 74 → 2026-12-12 75（+1）
 
 
 ---

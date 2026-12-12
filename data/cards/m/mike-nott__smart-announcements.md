@@ -46,12 +46,12 @@ Home Assistant 自定义集成，通过设备追踪器或房间存在传感器�
 ```mermaid
 xychart-beta
     title "mike-nott/smart-announcements 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-06 10 → 2026-12-11 10（+0）
+2026-12-06 10 → 2026-12-12 10（+0）
 
 
 ---

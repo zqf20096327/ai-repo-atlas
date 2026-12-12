@@ -1,6 +1,6 @@
 # eDurphy/QATNN-HFP
 
-⭐ 3 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/eDurphy/QATNN-HFP) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **三值整数量化神经网络训练与推理的学术论文阅读指南**
 
@@ -11,7 +11,7 @@ README 本身是论文 QATNN-HFP-EN.pdf 的导读文件，介绍一项三值（-
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

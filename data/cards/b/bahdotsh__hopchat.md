@@ -1,6 +1,6 @@
 # bahdotsh/hopchat
 
-⭐ 14 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bahdotsh/hopchat) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bahdotsh/hopchat) · 个人维护
 
 **局域网端到端加密终端聊天应用，附带本地 AI 与智能家居控制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bahdotsh/hopchat 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 13 → 2026-12-12 15（+2）
 
 
 ---

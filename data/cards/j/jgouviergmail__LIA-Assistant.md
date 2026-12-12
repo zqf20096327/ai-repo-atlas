@@ -1,6 +1,6 @@
 # jgouviergmail/LIA-Assistant
 
-⭐ 83 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jgouviergmail/LIA-Assistant) · [官网](https://lia.jeyswork.com/) · 个人维护
+⭐ 82 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/jgouviergmail/LIA-Assistant) · [官网](https://lia.jeyswork.com/) · 个人维护
 
 **自托管个人 AI 助手平台：聚合邮件/会议/待办并准备下一步行动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jgouviergmail/LIA-Assistant 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 79 --> 84
-    line [80, 83, 83]
+    line [80, 83, 82]
 ```
 
-2026-11-12 80 → 2026-12-11 83（+3）
+2026-11-13 80 → 2026-12-12 82（+2）
 
 
 ---

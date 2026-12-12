@@ -1,6 +1,6 @@
 # Kaval-AI/kavalai
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Kaval-AI/kavalai) · [官网](http://docs.kaval.ai/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kaval-AI/kavalai) · [官网](http://docs.kaval.ai/) · 组织维护
 
 **构建类型化、可测试 agentic 工作流的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kaval-AI/kavalai 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 13 → 2026-12-12 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # battlesbudz/Faraday
 
-⭐ 21 · Kotlin · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/battlesbudz/Faraday) · 个人维护
+⭐ 21 · Kotlin · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/battlesbudz/Faraday) · 个人维护
 
 **安卓端完全离线的私人语音助手应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "battlesbudz/Faraday 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-04", "2026-12-12"]
     y-axis "stars" 14 --> 22
     line [15, 18, 19, 20, 21, 21]
 ```
 
-2026-11-12 15 → 2026-12-11 21（+6）
+2026-11-13 15 → 2026-12-12 21（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # mrexodia/logging-proxy
 
-⭐ 21 · Go · 推送 2026-12-07 · [GitHub](https://github.com/mrexodia/logging-proxy) · 个人维护
+⭐ 24 · Go · 推送 2026-12-07 · [GitHub](https://github.com/mrexodia/logging-proxy) · 个人维护
 
 **记录 LLM 流量的反向/正向代理，附只读 Web 查看器**
 
@@ -45,12 +45,12 @@ Go 编写的 HTTP 代理工具：同一二进制可启动基于路由规则的�
 ```mermaid
 xychart-beta
     title "mrexodia/logging-proxy 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 20 --> 25
+    line [21, 24]
 ```
 
-2026-11-12 21 → 2026-12-11 21（+0）
+2026-11-13 21 → 2026-12-12 24（+3）
 
 
 ---

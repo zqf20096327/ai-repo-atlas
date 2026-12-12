@@ -1,6 +1,6 @@
 # markslorach/invoice-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-08-07 · [GitHub](https://github.com/markslorach/invoice-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/markslorach/invoice-mcp) · 个人维护
 
 **用自然语言生成专业 PDF 发票的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "markslorach/invoice-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

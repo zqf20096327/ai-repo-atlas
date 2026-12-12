@@ -1,6 +1,6 @@
 # pguso/voice-agents-from-scratch
 
-⭐ 51 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/pguso/voice-agents-from-scratch) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/pguso/voice-agents-from-scratch) · 个人维护
 
 **Python 实时语音 agent 从零构建教程：麦克风→STT→LLM→TTS 全链路**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pguso/voice-agents-from-scratch 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 49 --> 53
+    line [50, 51, 52]
 ```
 
-2026-11-12 50 → 2026-12-11 51（+1）
+2026-11-13 50 → 2026-12-12 52（+2）
 
 
 ---

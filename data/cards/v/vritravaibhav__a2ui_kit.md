@@ -1,6 +1,6 @@
 # vritravaibhav/a2ui_kit
 
-⭐ 3 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/vritravaibhav/a2ui_kit) · [官网](https://pub.dev/packages/a2ui_kit) · 个人维护
+⭐ 3 · Dart · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vritravaibhav/a2ui_kit) · [官网](https://pub.dev/packages/a2ui_kit) · 个人维护
 
 **把 AI Agent 的 A2UI JSON 渲染为 Flutter 原生组件的 UI 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vritravaibhav/a2ui_kit 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

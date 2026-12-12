@@ -1,6 +1,6 @@
 # mmschlk/shapiq
 
-⭐ 801 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mmschlk/shapiq) · [官网](https://shapiq.readthedocs.io) · 组织维护
+⭐ 802 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mmschlk/shapiq) · [官网](https://shapiq.readthedocs.io) · 组织维护
 
 **机器学习 Shapley 交互值计算库：解释特征协同效应**
 
@@ -47,12 +47,12 @@ Python 包，提供三方面功能：近似任意阶 Shapley 交互值、对机�
 ```mermaid
 xychart-beta
     title "mmschlk/shapiq 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 793 --> 802
-    line [794, 796, 797, 799, 801, 801]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 793 --> 803
+    line [794, 796, 797, 799, 801, 802]
 ```
 
-2026-11-12 794 → 2026-12-11 801（+7）
+2026-11-13 794 → 2026-12-12 802（+8）
 
 
 ---

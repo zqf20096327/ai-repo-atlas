@@ -1,6 +1,6 @@
 # nisconder/npm-safe
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nisconder/npm-safe) · [官网](https://www.npmjs.com/package/@npm-safe/core) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nisconder/npm-safe) · [官网](https://www.npmjs.com/package/@npm-safe/core) · 组织维护 · 中文 README
 
 **npm 供应链安全扫描器：装前检查包风险，支持 CLI/CI/桌面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nisconder/npm-safe 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-25 10 → 2026-12-11 10（+0）
+2026-11-25 10 → 2026-12-12 10（+0）
 
 
 ---

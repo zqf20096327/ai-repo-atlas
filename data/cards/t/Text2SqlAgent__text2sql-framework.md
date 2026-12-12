@@ -1,6 +1,6 @@
 # Text2SqlAgent/text2sql-framework
 
-⭐ 164 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Text2SqlAgent/text2sql-framework) · 组织维护
+⭐ 165 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Text2SqlAgent/text2sql-framework) · 组织维护
 
 **Agentic text-to-SQL SDK：给 LLM 一个 execute_sql 工具自主探索模式并写 SQL**
 
@@ -46,12 +46,12 @@ Python SDK：不预做模式检索、不用 RAG 或语义层，将单个 execute
 ```mermaid
 xychart-beta
     title "Text2SqlAgent/text2sql-framework 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 163 --> 165
-    line [164, 164]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 163 --> 166
+    line [164, 165]
 ```
 
-2026-11-12 164 → 2026-12-11 164（+0）
+2026-11-13 164 → 2026-12-12 165（+1）
 
 
 ---

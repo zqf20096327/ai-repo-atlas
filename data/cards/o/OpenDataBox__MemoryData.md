@@ -1,6 +1,6 @@
 # OpenDataBox/MemoryData
 
-⭐ 153 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenDataBox/MemoryData) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护 · 中文 README
+⭐ 154 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenDataBox/MemoryData) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护 · 中文 README
 
 **记忆增强 Agent 的统一基准评测套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenDataBox/MemoryData 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 151 --> 154
-    line [153, 152, 153, 153]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 151 --> 155
+    line [153, 152, 153, 154]
 ```
 
-2026-11-12 153 → 2026-12-11 153（+0）
+2026-11-13 153 → 2026-12-12 154（+1）
 
 
 ---

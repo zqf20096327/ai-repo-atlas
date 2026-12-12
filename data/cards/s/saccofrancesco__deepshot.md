@@ -1,6 +1,6 @@
 # saccofrancesco/deepshot
 
-⭐ 177 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/saccofrancesco/deepshot) · 个人维护
+⭐ 177 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/saccofrancesco/deepshot) · 个人维护
 
 **面向 NBA 爱好者的机器学习比赛胜负预测工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saccofrancesco/deepshot 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-05", "2026-12-12"]
     y-axis "stars" 174 --> 178
     line [175, 176, 177, 177]
 ```
 
-2026-11-12 175 → 2026-12-11 177（+2）
+2026-11-13 175 → 2026-12-12 177（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # GET-Foundation/get_model
 
-⭐ 117 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/GET-Foundation/get_model) · 组织维护
+⭐ 118 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/GET-Foundation/get_model) · 组织维护
 
 **跨人类细胞类型转录调控基础模型（General Expression Transformer）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GET-Foundation/get_model 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 113 --> 118
-    line [114, 115, 116, 117, 117]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 113 --> 119
+    line [114, 115, 116, 117, 118]
 ```
 
-2026-11-12 114 → 2026-12-11 117（+3）
+2026-11-13 114 → 2026-12-12 118（+4）
 
 
 ---

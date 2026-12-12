@@ -1,6 +1,6 @@
 # pennant-dev/pennant
 
-⭐ 16 · Swift · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/pennant-dev/pennant) · [官网](https://pennant.dev) · 个人维护
+⭐ 16 · Swift · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pennant-dev/pennant) · [官网](https://pennant.dev) · 个人维护
 
 **Mac/iPhone 本地优先的 AI agent 应用：定时任务、审批与电脑操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pennant-dev/pennant 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

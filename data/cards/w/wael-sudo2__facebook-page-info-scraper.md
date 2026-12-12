@@ -1,6 +1,6 @@
 # wael-sudo2/facebook-page-info-scraper
 
-⭐ 73 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/wael-sudo2/facebook-page-info-scraper) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/wael-sudo2/facebook-page-info-scraper) · 个人维护
 
 **免登录免 API key 的 Facebook 公共主页信息爬取库**
 
@@ -46,12 +46,12 @@ Python 库，输入 Facebook 主页 URL，返回名称、类别、邮箱、电�
 ```mermaid
 xychart-beta
     title "wael-sudo2/facebook-page-info-scraper 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-22", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 69 --> 74
-    line [70, 71, 72, 73, 73]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-22", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 69 --> 75
+    line [70, 71, 72, 73, 74]
 ```
 
-2026-11-12 70 → 2026-12-11 73（+3）
+2026-11-13 70 → 2026-12-12 74（+4）
 
 
 ---

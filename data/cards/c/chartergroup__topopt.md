@@ -1,6 +1,6 @@
 # chartergroup/topopt
 
-⭐ 31 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/chartergroup/topopt) · [官网](https://topopt.ai) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/chartergroup/topopt) · [官网](https://topopt.ai) · 组织维护
 
 **供 AI agent 调用的拓扑优化 MCP 服务器：输入载荷与区域，输出可打印 STL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chartergroup/topopt 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-30", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 26 --> 32
-    line [27, 29, 30, 31, 31]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-30", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 26 --> 33
+    line [27, 29, 30, 31, 32]
 ```
 
-2026-11-12 27 → 2026-12-11 31（+4）
+2026-11-13 27 → 2026-12-12 32（+5）
 
 
 ---

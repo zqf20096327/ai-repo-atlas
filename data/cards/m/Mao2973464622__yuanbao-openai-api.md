@@ -1,6 +1,6 @@
 # Mao2973464622/yuanbao-openai-api
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/Mao2973464622/yuanbao-openai-api) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/Mao2973464622/yuanbao-openai-api) · 个人维护 · 中文 README
 
 **把腾讯元宝网页版转成本地 OpenAI 兼容 API 的 Node 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mao2973464622/yuanbao-openai-api 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-11-18 3 → 2026-12-11 4（+1）
+2026-11-18 3 → 2026-12-12 3（+0）
 
 
 ---

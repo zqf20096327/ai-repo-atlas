@@ -1,6 +1,6 @@
 # ionic-team/capacitor-local-llm
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/ionic-team/capacitor-local-llm) · 组织维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ionic-team/capacitor-local-llm) · 组织维护
 
 **Capacitor 插件：在 iOS/Android 应用内运行端侧 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ionic-team/capacitor-local-llm 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-12 26 → 2026-12-11 26（+0）
+2026-11-13 26 → 2026-12-12 26（+0）
 
 
 ---

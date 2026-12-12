@@ -1,6 +1,6 @@
 # hamedghaderi/review
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hamedghaderi/review) · [官网](https://review-code.dev/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hamedghaderi/review) · [官网](https://review-code.dev/) · 个人维护
 
 **本地桌面代码审查工具：审 Git 分支与 GitHub PR，可选 AI 审查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hamedghaderi/review 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-03", "2026-12-12"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-12 11 → 2026-12-11 13（+2）
+2026-11-13 11 → 2026-12-12 13（+2）
 
 
 ---

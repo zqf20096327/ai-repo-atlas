@@ -1,6 +1,6 @@
 # Chaoses-Ib/ComfyScript
 
-⭐ 709 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Chaoses-Ib/ComfyScript) · [官网](https://discord.gg/arqJbtEg7w) · 个人维护
+⭐ 710 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Chaoses-Ib/ComfyScript) · [官网](https://discord.gg/arqJbtEg7w) · 个人维护
 
 **ComfyUI 的 Python 前端与库：以脚本编写、运行与转换工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chaoses-Ib/ComfyScript 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 706 --> 710
-    line [708, 707, 708, 709, 709]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 706 --> 711
+    line [708, 707, 708, 709, 710]
 ```
 
-2026-11-12 708 → 2026-12-11 709（+1）
+2026-11-13 708 → 2026-12-12 710（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/Planetary-Explorer
 
-⭐ 202 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/Planetary-Explorer) · 组织维护
+⭐ 203 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/Planetary-Explorer) · 组织维护
 
 **微软的AI地理空间应用：用自然语言探索地球科学数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Planetary-Explorer 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 199 --> 203
-    line [201, 200, 201, 202, 202]
+    x-axis ["2026-11-13", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 199 --> 204
+    line [201, 200, 201, 202, 203]
 ```
 
-2026-11-12 201 → 2026-12-11 202（+1）
+2026-11-13 201 → 2026-12-12 203（+2）
 
 
 ---

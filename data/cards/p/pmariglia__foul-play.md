@@ -1,6 +1,6 @@
 # pmariglia/foul-play
 
-⭐ 389 · Python · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/pmariglia/foul-play) · 个人维护
+⭐ 390 · Python · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/pmariglia/foul-play) · 个人维护
 
 **在 Pokemon Showdown 平台自动打对战的宝可梦对战机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pmariglia/foul-play 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 384 --> 390
-    line [389, 385, 387, 388, 389, 389]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 384 --> 391
+    line [389, 385, 387, 388, 389, 390]
 ```
 
-2026-11-12 389 → 2026-12-11 389（+0）
+2026-11-13 389 → 2026-12-12 390（+1）
 
 
 ---

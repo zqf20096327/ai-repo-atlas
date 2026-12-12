@@ -1,6 +1,6 @@
 # Gradiated/grad
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
 **给开发者的开源后训练栈：训练、评估并部署任务专用小模型**
 
@@ -47,12 +47,12 @@ grad 将生产环境的 trace 数据转化为小型任务专用模型（100M-27B
 ```mermaid
 xychart-beta
     title "Gradiated/grad 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-12-10 8 → 2026-12-11 8（+0）
+2026-12-10 8 → 2026-12-12 9（+1）
 
 
 ---

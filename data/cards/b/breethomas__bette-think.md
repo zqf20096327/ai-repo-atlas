@@ -1,6 +1,6 @@
 # breethomas/bette-think
 
-⭐ 18 · NOASSERTION · 推送 2026-03-09 · [GitHub](https://github.com/breethomas/bette-think) · 个人维护
+⭐ 19 · NOASSERTION · 推送 2026-03-09 · [GitHub](https://github.com/breethomas/bette-think) · 个人维护
 
 **面向 Claude Code 的产品管理技能与框架集合（30 技能+7 agent）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "breethomas/bette-think 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-12 17 → 2026-12-11 18（+1）
+2026-11-13 17 → 2026-12-12 19（+2）
 
 
 ---

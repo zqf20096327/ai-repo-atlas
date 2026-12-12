@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuliaTrustworthyAI/LaplaceRedux.jl 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "JuliaTrustworthyAI/LaplaceRedux.jl 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-12 49 → 2026-12-11 50（+1）
+2026-11-13 50 → 2026-12-12 50（+0）
 
 
 ---

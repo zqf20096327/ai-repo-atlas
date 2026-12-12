@@ -1,6 +1,6 @@
 # Vaishnaviapshetty/PhishGuard
 
-⭐ 8 · Python · 推送 2026-11-19 · [GitHub](https://github.com/Vaishnaviapshetty/PhishGuard) · 个人维护
+⭐ 9 · Python · 推送 2026-11-19 · [GitHub](https://github.com/Vaishnaviapshetty/PhishGuard) · 个人维护
 
 **检测钓鱼邮件的机器学习 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vaishnaviapshetty/PhishGuard 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-05", "2026-12-12"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-12-05 8 → 2026-12-11 8（+0）
+2026-12-05 8 → 2026-12-12 9（+1）
 
 
 ---

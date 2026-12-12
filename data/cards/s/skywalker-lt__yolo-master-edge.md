@@ -1,6 +1,6 @@
 # skywalker-lt/yolo-master-edge
 
-⭐ 20 · Swift · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/skywalker-lt/yolo-master-edge) · 个人维护
+⭐ 25 · Swift · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/skywalker-lt/yolo-master-edge) · 个人维护
 
 **YOLO 检测/分割模型的跨平台边缘推理运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skywalker-lt/yolo-master-edge 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 21
-    line [11, 20, 20]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 26
+    line [11, 20, 25]
 ```
 
-2026-12-09 11 → 2026-12-11 20（+9）
+2026-12-09 11 → 2026-12-12 25（+14）
 
 
 ---

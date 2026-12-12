@@ -1,6 +1,6 @@
 # kemalyy/edumints-scorm-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kemalyy/edumints-scorm-mcp) · [官网](https://mcp.edumints.com) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kemalyy/edumints-scorm-mcp) · [官网](https://mcp.edumints.com) · 组织维护
 
 **面向 AI 用户的 SCORM 在线课程编译 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kemalyy/edumints-scorm-mcp 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-27 10 → 2026-12-11 10（+0）
+2026-11-27 10 → 2026-12-12 11（+1）
 
 
 ---

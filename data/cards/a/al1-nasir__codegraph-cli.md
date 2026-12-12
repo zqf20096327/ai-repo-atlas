@@ -1,6 +1,6 @@
 # al1-nasir/codegraph-cli
 
-⭐ 27 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/al1-nasir/codegraph-cli) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/al1-nasir/codegraph-cli) · 个人维护
 
 **终端代码智能 CLI：语义搜索、影响分析、对话式编码与多 agent 改码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "al1-nasir/codegraph-cli 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-12 27 → 2026-12-11 27（+0）
+2026-11-13 27 → 2026-12-12 28（+1）
 
 
 ---

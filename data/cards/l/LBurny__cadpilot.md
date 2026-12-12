@@ -1,6 +1,6 @@
 # LBurny/cadpilot
 
-⭐ 27 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/LBurny/cadpilot) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/LBurny/cadpilot) · 个人维护 · 中文 README
 
 **让 AI 客户端通过 MCP 操控 FreeCAD 建模的服务器**
 
@@ -45,12 +45,12 @@ CADPilot 由 FreeCAD 插件（XML-RPC 服务端，监听 localhost:9875）与 MC
 ```mermaid
 xychart-beta
     title "LBurny/cadpilot 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-25", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-25", "2026-11-27", "2026-12-12"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28, 27, 27]
+    line [26, 27, 28, 27, 28]
 ```
 
-2026-11-12 26 → 2026-12-11 27（+1）
+2026-11-13 26 → 2026-12-12 28（+2）
 
 
 ---

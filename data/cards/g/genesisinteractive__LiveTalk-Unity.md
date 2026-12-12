@@ -1,6 +1,6 @@
 # genesisinteractive/LiveTalk-Unity
 
-⭐ 56 · C# · MIT · 推送 2026-10-25 · [GitHub](https://github.com/genesisinteractive/LiveTalk-Unity) · 组织维护
+⭐ 57 · C# · MIT · 推送 2026-10-25 · [GitHub](https://github.com/genesisinteractive/LiveTalk-Unity) · 组织维护
 
 **Unity 开发者的端侧数字人库：照片+文本生成语音口型视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "genesisinteractive/LiveTalk-Unity 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-12 56 → 2026-12-11 56（+0）
+2026-11-13 56 → 2026-12-12 57（+1）
 
 
 ---

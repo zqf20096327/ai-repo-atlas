@@ -1,6 +1,6 @@
 # Ironsail-llc/genus-os
 
-⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Ironsail-llc/genus-os) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ironsail-llc/genus-os) · 组织维护
 
 **自托管的 AI agent 运行平台：企业可自有基础设施部署**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ironsail-llc/genus-os 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

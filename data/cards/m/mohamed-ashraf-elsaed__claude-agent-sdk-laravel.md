@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohamed-ashraf-elsaed/claude-agent-sdk-laravel 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-03", "2026-12-06", "2026-12-11"]
+    title "mohamed-ashraf-elsaed/claude-agent-sdk-laravel 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-06", "2026-12-12"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 19, 20, 20]
+    line [20, 19, 20, 20]
 ```
 
-2026-11-12 19 → 2026-12-11 20（+1）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

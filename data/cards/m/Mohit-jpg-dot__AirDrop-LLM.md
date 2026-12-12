@@ -1,6 +1,6 @@
 # Mohit-jpg-dot/AirDrop-LLM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Mohit-jpg-dot/AirDrop-LLM) · 个人维护
 
 **将本地多台笔记本池化为分布式 LLM 推理集群的网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mohit-jpg-dot/AirDrop-LLM 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 6 --> 10
-    line [9, 7, 9, 9]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-12"]
+    y-axis "stars" 6 --> 11
+    line [9, 7, 9, 10]
 ```
 
-2026-11-01 9 → 2026-12-04 9（+0）
+2026-11-02 9 → 2026-12-12 10（+1）
 
 
 ---

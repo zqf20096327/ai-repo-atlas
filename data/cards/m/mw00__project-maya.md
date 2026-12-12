@@ -1,10 +1,10 @@
 # mw00/project-maya
 
-⭐ 3,840 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
+⭐ 3,862 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
 
-**本地 GPU 运行多个超大 MoE 模型的推理引擎，配网页仪表盘与 API**
+**在自有 GPU 上本地运行多个大型开源 LLM 并提供兼容 API**
 
-Project Maya 为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash 等 9 个模型各提供专用推理引擎，按对话使用情况把专家权重在 GPU、RAM 与 NVMe SSD 之间调度，并依据机器的 GPU/CPU/RAM/SSD 自动调优。提供 OpenAI 与 Anthropic 兼容 API（含工具调用）、浏览器内聊天与监控、模型下载/加载/删除页面，支持最多 8 个并发请求。源码方式安装，./setup.sh 询问模型后自动下载并启动，服务地址 127.0.0.1:8080；另提供 Windows 的 START-MAYA.bat。
+Project Maya 是一个本地 LLM 推理项目，为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash、Hy4-Flash、Ling-3.2-air、Inkling 2 等模型各提供专用引擎，采用专家权重在 GPU/RAM/NVMe SSD 间分层调度的方式运行，并按显存+内存池大小提供 XS/S/M/L 多档量化。提供浏览器聊天界面、模型下载管理页、多请求并发（最多 8 个）以及 OpenAI/Anthropic 兼容 API。面向想在自有硬件上运行这些模型的用户；不同模型的硬件门槛从 8 GB 显卡到数百 GB 内存池不等。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Project Maya 为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash 等 9 个模
 
 ## 能力要点
 
-- 为 9 个模型各建专用引擎，专家权重按热度在 GPU/RAM/SSD 间调度
-- OpenAI 与 Anthropic 兼容 API，含工具调用，面向 coding agents
-- 最多 8 个请求并发，浏览器内聊天、监控与模型管理页
-- 提供 Maya 自有量化（XS/S/M/L 档）并公布与原模型的 token 一致率
+- 每个模型配备专用引擎，专家权重按使用频率在 GPU/RAM/SSD 间分层调度
+- 提供 OpenAI- 和 Anthropic 兼容 API，支持工具调用与最多 8 个并发请求
+- 内置浏览器聊天界面、实时监控、模型下载/加载/删除管理页
+- 量化与原模型的一致率以数据标出（如 Maya-S 对原模型 next-token 一致率 92.6%）
 
 ## 适用场景
 
-- 在单张 8-24 GB 消费级 GPU 的 PC 上本地运行 744B 级大模型
-- 为 coding agents 提供本地 Anthropic/OpenAI 兼容 API 后端
-- 一台 PC 上多人或多个 agent 会话共用同一模型服务
+- 在自有工作站 GPU 上本地运行超大参数开源模型
+- 为本地运行的 coding agent 提供 OpenAI/Anthropic 兼容接口
+- 用 --bench 命令测量并分享自己在特定硬件上的推理速度
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Project Maya 为 GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash 等 9 个模
 
 ## 证据(README 行号)
 
-> L28: Models this size usually need a datacenter. Maya runs seven of them on the hardware you already have:
-> L30: keeps the experts your conversation uses most on the GPU, the next ones in RAM and the rest on your NVMe SSD, and m
-> L38: - **Plugs into your tools:** OpenAI- and Anthropic-compatible API with tool calls, ready for coding agents.
+> L29: Models this size usually need a datacenter. Maya runs seven of them on the hardware you already have:
+> L39: - **Plugs into your tools:** OpenAI- and Anthropic-compatible API with tool calls, ready for coding agents.
+> L56: The setup asks which model you want, downloads it, builds everything once and **starts the model**. Then open
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mw00/project-maya 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2732 --> 3940
-    line [2832, 2873, 2895, 2931, 2966, 2995, 3028, 3067, 3120, 3153, 3218, 3283, 3355, 3399, 3457, 3500, 3542, 3577, 3608, 3677, 3711, 3734, 3764, 3799, 3840, 3840]
+    title "mw00/project-maya 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2775 --> 3960
+    line [2873, 2895, 2931, 2966, 2995, 3028, 3067, 3120, 3153, 3218, 3283, 3355, 3399, 3457, 3500, 3542, 3577, 3608, 3677, 3711, 3734, 3764, 3799, 3840, 3862]
 ```
 
-2026-11-12 2,832 → 2026-12-11 3,840（+1,008）
+2026-11-13 2,873 → 2026-12-12 3,862（+989）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `06fe0c73c728` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `21882783a2c5` · [字段定义](../../DATASET.md)*

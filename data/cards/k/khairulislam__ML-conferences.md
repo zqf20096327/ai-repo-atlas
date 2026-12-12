@@ -1,6 +1,6 @@
 # khairulislam/ML-conferences
 
-⭐ 265 · Jupyter Notebook · MIT · 推送 2026-11-12 · [GitHub](https://github.com/khairulislam/ML-conferences) · [官网](https://khairulislam.github.io/ML-conferences) · 个人维护
+⭐ 266 · Jupyter Notebook · MIT · 推送 2026-11-12 · [GitHub](https://github.com/khairulislam/ML-conferences) · [官网](https://khairulislam.github.io/ML-conferences) · 个人维护
 
 **ML/数据挖掘会议时间与接收论文清单，供投稿查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khairulislam/ML-conferences 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 261 --> 266
-    line [262, 263, 264, 265, 265]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 261 --> 267
+    line [262, 263, 264, 265, 266]
 ```
 
-2026-11-12 262 → 2026-12-11 265（+3）
+2026-11-13 262 → 2026-12-12 266（+4）
 
 
 ---

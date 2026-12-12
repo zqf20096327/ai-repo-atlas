@@ -1,6 +1,6 @@
 # kemkum53/project-aurora
 
-⭐ 8 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kemkum53/project-aurora) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kemkum53/project-aurora) · 个人维护
 
 **自托管语音家庭助手：中枢大脑加设备经协议配对**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kemkum53/project-aurora 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 10]
 ```
 
-2026-12-03 6 → 2026-12-11 8（+2）
+2026-12-03 6 → 2026-12-12 10（+4）
 
 
 ---

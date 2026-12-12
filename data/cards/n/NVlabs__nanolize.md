@@ -1,6 +1,6 @@
 # NVlabs/nanolize
 
-⭐ 716 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 907 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
 **让编码 Agent 将仓库改写为保留指定行为的精简版本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NVlabs/nanolize 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 182 --> 764
-    line [230, 716, 716]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 163 --> 974
+    line [230, 716, 907]
 ```
 
-2026-12-09 230 → 2026-12-11 716（+486）
+2026-12-09 230 → 2026-12-12 907（+677）
 
 
 ---

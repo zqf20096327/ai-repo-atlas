@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xkkkkkkm/e-commerce-copy-quality-inspection-agent 星数(近 3 点)"
-    x-axis ["2026-10-24", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-10-25", "2026-11-21", "2026-12-12"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-24 9 → 2026-12-11 10（+1）
+2026-10-25 9 → 2026-12-12 10（+1）
 
 
 ---

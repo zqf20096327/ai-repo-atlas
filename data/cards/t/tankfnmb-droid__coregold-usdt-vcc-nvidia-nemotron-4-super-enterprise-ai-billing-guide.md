@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide
 
-⭐ 42 · 推送 2026-12-02 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 57 · 推送 2026-12-02 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向开发团队的 USDT 虚拟卡开卡与云服务支付流程指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 45
-    line [3, 19, 27, 36, 42, 42]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 62
+    line [3, 19, 27, 36, 42, 57]
 ```
 
-2026-12-03 3 → 2026-12-11 42（+39）
+2026-12-03 3 → 2026-12-12 57（+54）
 
 
 ---

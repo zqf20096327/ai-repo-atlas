@@ -46,12 +46,12 @@ jev-mcp 是一个 Model Context Protocol 服务器，配合 JEV（TypeSafe Syste
 ```mermaid
 xychart-beta
     title "legostin/jev-mcp 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-10-18", "2026-12-09", "2026-12-12"]
     y-axis "stars" 4 --> 11
     line [5, 10, 10]
 ```
 
-2026-10-18 5 → 2026-12-11 10（+5）
+2026-10-18 5 → 2026-12-12 10（+5）
 
 
 ---

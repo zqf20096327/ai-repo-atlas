@@ -1,6 +1,6 @@
 # dialectmaterial/extensa
 
-⭐ 188 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
+⭐ 199 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
 
 **面向 8GB+ 消费级 GPU 的 C++/CUDA 本地 LLM 推理引擎**
 
@@ -45,12 +45,12 @@ Extensa 是一个从零构建的 C++20/CUDA 推理引擎，目标是在 8GB 级�
 ```mermaid
 xychart-beta
     title "dialectmaterial/extensa 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 205
-    line [16, 136, 188, 188]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 217
+    line [16, 136, 188, 199]
 ```
 
-2026-12-07 16 → 2026-12-11 188（+172）
+2026-12-07 16 → 2026-12-12 199（+183）
 
 
 ---

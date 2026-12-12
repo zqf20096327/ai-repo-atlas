@@ -1,6 +1,6 @@
 # polylint/uncomment
 
-⭐ 149 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/polylint/uncomment) · [官网](https://github.com/polylint/uncomment#readme) · 组织维护
+⭐ 150 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/polylint/uncomment) · [官网](https://github.com/polylint/uncomment#readme) · 组织维护
 
 **给开发者的 AST 级注释删除与标签注释检查工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "polylint/uncomment 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 140 --> 150
-    line [141, 142, 143, 144, 145, 146, 148, 149, 149]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 140 --> 151
+    line [141, 142, 143, 144, 145, 146, 148, 149, 150]
 ```
 
-2026-11-16 141 → 2026-12-11 149（+8）
+2026-11-16 141 → 2026-12-12 150（+9）
 
 
 ---

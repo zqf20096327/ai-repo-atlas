@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "doganarif/LLMDog 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    title "doganarif/LLMDog 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
 ```
 
-2026-11-12 79 → 2026-12-11 80（+1）
+2026-11-13 80 → 2026-12-12 80（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/nccl-extensions
 
-⭐ 85 · Cuda · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
+⭐ 86 · Cuda · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
 
 **基于 NCCL 的 AI 通信模式库：加速 MoE 与 RL 张量通信**
 
@@ -46,12 +46,12 @@ NVIDIA 维护的通信模式仓库，构建于 NCCL 设备与主机 API 之上�
 ```mermaid
 xychart-beta
     title "NVIDIA/nccl-extensions 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-30", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 77 --> 86
-    line [78, 79, 80, 82, 83, 84, 85, 85]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-30", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 77 --> 87
+    line [78, 79, 80, 82, 83, 84, 85, 86]
 ```
 
-2026-11-12 78 → 2026-12-11 85（+7）
+2026-11-13 78 → 2026-12-12 86（+8）
 
 
 ---

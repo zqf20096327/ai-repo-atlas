@@ -1,6 +1,6 @@
 # langchain-ai/modular-workshops
 
-⭐ 18 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/langchain-ai/modular-workshops) · 组织维护
+⭐ 18 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/modular-workshops) · 组织维护
 
 **LangChain/LangGraph/DeepAgents 实操教程仓库（模块化工作坊）**
 
@@ -45,12 +45,12 @@ LangChain 官方团队维护的动手教程仓库，是 LangChain Academy 的精
 ```mermaid
 xychart-beta
     title "langchain-ai/modular-workshops 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-10", "2026-12-12"]
     y-axis "stars" 13 --> 19
     line [14, 15, 18, 18]
 ```
 
-2026-11-12 14 → 2026-12-11 18（+4）
+2026-11-13 14 → 2026-12-12 18（+4）
 
 
 ---

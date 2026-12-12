@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vibheksoni/t3router 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    title "vibheksoni/t3router 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
 ```
 
-2026-11-12 77 → 2026-12-11 78（+1）
+2026-11-13 78 → 2026-12-12 78（+0）
 
 
 ---

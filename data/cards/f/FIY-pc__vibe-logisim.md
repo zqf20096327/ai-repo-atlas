@@ -1,6 +1,6 @@
 # FIY-pc/vibe-logisim
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/FIY-pc/vibe-logisim) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/FIY-pc/vibe-logisim) · 个人维护 · 中文 README
 
 **计算机组成原理课程的 AI 电路工作台：画图仿真兼 AI 排错讲解**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FIY-pc/vibe-logisim 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-12 11 → 2026-12-11 10（-1）
+2026-11-13 11 → 2026-12-12 10（-1）
 
 
 ---

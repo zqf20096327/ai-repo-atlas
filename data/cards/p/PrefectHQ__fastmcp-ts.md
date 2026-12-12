@@ -1,6 +1,6 @@
 # PrefectHQ/fastmcp-ts
 
-⭐ 101 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/PrefectHQ/fastmcp-ts) · [官网](https://fastmcp-ts.docs.prefect.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建 MCP 服务器、客户端与交互应用的 TypeScript 框架**
 

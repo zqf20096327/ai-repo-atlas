@@ -1,6 +1,6 @@
 # abhisheks008/DL-Simplified
 
-⭐ 599 · Jupyter Notebook · MIT · 推送 2026-10-23 · [GitHub](https://github.com/abhisheks008/DL-Simplified) · [官网](https://quine.sh/repo/abhisheks008-DL-Simplified-499023976) · 个人维护
+⭐ 598 · Jupyter Notebook · MIT · 推送 2026-10-23 · [GitHub](https://github.com/abhisheks008/DL-Simplified) · [官网](https://quine.sh/repo/abhisheks008-DL-Simplified-499023976) · 个人维护
 
 **面向贡献者的深度学习入门项目合集仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abhisheks008/DL-Simplified 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-27", "2026-12-12"]
     y-axis "stars" 597 --> 600
-    line [599, 598, 599, 599]
+    line [599, 598, 599, 598]
 ```
 
-2026-11-12 599 → 2026-12-11 599（+0）
+2026-11-13 599 → 2026-12-12 598（-1）
 
 
 ---

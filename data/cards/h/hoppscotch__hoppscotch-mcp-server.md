@@ -1,6 +1,6 @@
 # hoppscotch/hoppscotch-mcp-server
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hoppscotch/hoppscotch-mcp-server) · [官网](https://docs.hoppscotch.io/documentation/clients/mcp-server) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoppscotch/hoppscotch-mcp-server) · [官网](https://docs.hoppscotch.io/documentation/clients/mcp-server) · 组织维护
 
 **让 AI agent 操作 Hoppscotch API 工作区的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Hoppscotch 官方维护的 Model Context Protocol 服务器，供 Claude Code、
 ```mermaid
 xychart-beta
     title "hoppscotch/hoppscotch-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-10", "2026-12-12"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-12 15 → 2026-12-11 17（+2）
+2026-11-13 15 → 2026-12-12 17（+2）
 
 
 ---

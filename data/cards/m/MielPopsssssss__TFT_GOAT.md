@@ -46,12 +46,12 @@ TFT_GOAT 按 Riot 在 GDC 2024 描述的思路构建 TFT agent：用强化学习
 ```mermaid
 xychart-beta
     title "MielPopsssssss/TFT_GOAT 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-10 11 → 2026-12-11 11（+0）
+2026-12-10 11 → 2026-12-12 11（+0）
 
 
 ---

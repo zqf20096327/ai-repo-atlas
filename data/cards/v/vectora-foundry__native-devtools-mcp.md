@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vectora-foundry/native-devtools-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 140 --> 143
-    line [141, 142, 142]
+    title "vectora-foundry/native-devtools-mcp 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 141 --> 143
+    line [142, 142]
 ```
 
-2026-11-12 141 → 2026-12-11 142（+1）
+2026-11-13 142 → 2026-12-12 142（+0）
 
 
 ---

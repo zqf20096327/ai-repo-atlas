@@ -1,6 +1,6 @@
 # pointsgame/oppai-rs
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/pointsgame/oppai-rs) · 个人维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/pointsgame/oppai-rs) · 个人维护
 
 **Points 棋类游戏的 AI 引擎：搜索最优落子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pointsgame/oppai-rs 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

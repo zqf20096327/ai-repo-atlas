@@ -1,6 +1,6 @@
 # abi-aryan/awesome-cogsci
 
-⭐ 136 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/abi-aryan/awesome-cogsci) · [官网](https://abi-aryan.github.io/awesome-cogsci/) · 个人维护
+⭐ 135 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/abi-aryan/awesome-cogsci) · [官网](https://abi-aryan.github.io/awesome-cogsci/) · 个人维护
 
 **认知科学交叉领域学习资源清单：书、课程、实验室与研究者**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "abi-aryan/awesome-cogsci 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 134 --> 137
-    line [135, 136, 136]
+    line [135, 136, 135]
 ```
 
-2026-11-12 135 → 2026-12-11 136（+1）
+2026-11-13 135 → 2026-12-12 135（+0）
 
 
 ---

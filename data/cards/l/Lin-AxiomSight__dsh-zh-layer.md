@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lin-AxiomSight/dsh-zh-layer 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "Lin-AxiomSight/dsh-zh-layer 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-12 4 → 2026-12-11 5（+1）
+2026-11-13 5 → 2026-12-12 5（+0）
 
 
 ---

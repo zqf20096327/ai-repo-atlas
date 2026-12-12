@@ -1,6 +1,6 @@
 # toffu-ai/playbooks
 
-⭐ 15 · 推送 2026-12-09 · [GitHub](https://github.com/toffu-ai/playbooks) · [官网](https://toffu.ai/playbooks) · 组织维护
+⭐ 15 · 推送 2026-12-11 · [GitHub](https://github.com/toffu-ai/playbooks) · [官网](https://toffu.ai/playbooks) · 组织维护
 
 **供 AI Agent 执行的营销策略手册集合（Markdown 格式）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "toffu-ai/playbooks 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 15（+0）
 
 
 ---

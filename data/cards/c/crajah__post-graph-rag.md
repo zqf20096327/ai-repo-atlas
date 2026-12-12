@@ -1,6 +1,6 @@
 # crajah/post-graph-rag
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/crajah/post-graph-rag) · [官网](https://crajah.github.io/post-graph-rag/) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/crajah/post-graph-rag) · [官网](https://crajah.github.io/post-graph-rag/) · 个人维护
 
 **Python GraphRAG 库：在 PostgreSQL 内做图+向量+全文混合检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crajah/post-graph-rag 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-16", "2026-12-12"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-11 13（+0）
+2026-11-16 13 → 2026-12-12 14（+1）
 
 
 ---

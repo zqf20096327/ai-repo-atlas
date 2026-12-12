@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/rag-cookbook-2026 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    title "FareedKhan-dev/rag-cookbook-2026 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 31（+1）
+2026-11-13 31 → 2026-12-12 31（+0）
 
 
 ---

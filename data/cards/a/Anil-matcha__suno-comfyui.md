@@ -1,6 +1,6 @@
 # Anil-matcha/suno-comfyui
 
-⭐ 22 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Anil-matcha/suno-comfyui) · [官网](https://muapi.ai) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Anil-matcha/suno-comfyui) · [官网](https://muapi.ai) · 个人维护
 
 **ComfyUI 的 Suno 音乐生成自定义节点包，经 muapi.ai API 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/suno-comfyui 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 23（+1）
 
 
 ---

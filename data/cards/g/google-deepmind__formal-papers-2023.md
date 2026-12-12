@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-2023
 
-⭐ 50 · Lean · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/formal-papers-2023) · 组织维护
+⭐ 51 · Lean · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/formal-papers-2023) · 组织维护
 
 **面向数学/CS 研究者的 2023 论文 Lean 4 形式化合集**
 
@@ -43,12 +43,12 @@ DeepMind 维护的独立 Lean 4 形式化仓库，收录 2023 年数学与计算
 ```mermaid
 xychart-beta
     title "google-deepmind/formal-papers-2023 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 53
-    line [17, 45, 49, 50, 50]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 54
+    line [17, 45, 49, 50, 51]
 ```
 
-2026-12-06 17 → 2026-12-11 50（+33）
+2026-12-06 17 → 2026-12-12 51（+34）
 
 
 ---

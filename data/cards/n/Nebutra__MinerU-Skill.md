@@ -1,6 +1,6 @@
 # Nebutra/MinerU-Skill
 
-⭐ 140 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Nebutra/MinerU-Skill) · [官网](https://smithery.ai/skills/nebutra/mineru-skill) · 个人维护 · 中文 README
+⭐ 141 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Nebutra/MinerU-Skill) · [官网](https://smithery.ai/skills/nebutra/mineru-skill) · 个人维护 · 中文 README
 
 **面向 AI agent 的零依赖文档解析 CLI/技能：PDF/Office/图片转 Markdown**
 
@@ -44,13 +44,13 @@ MinerU 云端 API 之上的零配置、零依赖封装层：单个约 54KB 的�
 
 ```mermaid
 xychart-beta
-    title "Nebutra/MinerU-Skill 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 132 --> 141
-    line [133, 134, 135, 136, 138, 139, 140, 140]
+    title "Nebutra/MinerU-Skill 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 133 --> 142
+    line [134, 135, 136, 138, 139, 140, 141]
 ```
 
-2026-11-12 133 → 2026-12-11 140（+7）
+2026-11-13 134 → 2026-12-12 141（+7）
 
 
 ---

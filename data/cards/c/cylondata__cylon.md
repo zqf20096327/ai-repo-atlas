@@ -1,6 +1,6 @@
 # cylondata/cylon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 302 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/cylondata/cylon) · [官网](https://cylondata.org) · 组织维护
 
 **分布式内存并行 DataFrame 库：用类 Pandas 接口处理结构化数据**
 
@@ -11,7 +11,7 @@ C++/C++ 系核心实现的分布式内存数据并行库，提供关系算子（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ C++/C++ 系核心实现的分布式内存数据并行库，提供关系算子（
 ```mermaid
 xychart-beta
     title "cylondata/cylon 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 300 --> 302
-    line [301, 301]
+    x-axis ["2026-11-11", "2026-12-12"]
+    y-axis "stars" 300 --> 303
+    line [301, 302]
 ```
 
-2026-11-10 301 → 2026-12-09 301（+0）
+2026-11-11 301 → 2026-12-12 302（+1）
 
 
 ---

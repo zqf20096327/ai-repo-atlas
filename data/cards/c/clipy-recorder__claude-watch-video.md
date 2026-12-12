@@ -1,6 +1,6 @@
 # clipy-recorder/claude-watch-video
 
-⭐ 10 · PowerShell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/claude-watch-video) · [官网](https://clipy.online/ai-watch-videos) · 组织维护
+⭐ 20 · PowerShell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/claude-watch-video) · [官网](https://clipy.online/ai-watch-videos) · 组织维护
 
 **给 Claude Code 等 agent 加 /watch 命令看视频并带时间戳回答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "clipy-recorder/claude-watch-video 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 21
+    line [10, 20]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 20（+10）
 
 
 ---

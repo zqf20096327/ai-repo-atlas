@@ -1,6 +1,6 @@
 # anishreddy3/Crack-Semantic-Segmentation
 
-⭐ 65 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/anishreddy3/Crack-Semantic-Segmentation) · [官网](https://docs.google.com/document/d/1gJtviJ3ks5ddoKysCEBuZs0xUSVYecq-EYUO7ba8fp4/edit?usp=sharing) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/anishreddy3/Crack-Semantic-Segmentation) · [官网](https://docs.google.com/document/d/1gJtviJ3ks5ddoKysCEBuZs0xUSVYecq-EYUO7ba8fp4/edit?usp=sharing) · 个人维护
 
 **用 U-Net 做实时裂缝分割：训练、导出 ONNX、图像/视频推理**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anishreddy3/Crack-Semantic-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-12 65 → 2026-12-11 65（+0）
+2026-11-13 65 → 2026-12-12 66（+1）
 
 
 ---

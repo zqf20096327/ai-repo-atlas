@@ -45,12 +45,12 @@ Facebook Research Segment Anything 2 的浏览器端 WebGPU 实现，基于 ONNX
 ```mermaid
 xychart-beta
     title "lucasgelfond/webgpu-sam2 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-22", "2026-12-12"]
     y-axis "stars" 183 --> 186
     line [185, 184, 185, 185]
 ```
 
-2026-11-12 185 → 2026-12-11 185（+0）
+2026-11-13 185 → 2026-12-12 185（+0）
 
 
 ---

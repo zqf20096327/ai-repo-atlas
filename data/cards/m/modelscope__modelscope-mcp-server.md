@@ -1,6 +1,6 @@
 # modelscope/modelscope-mcp-server
 
-⭐ 25 · Python · Apache-2.0 · 推送 2025-12-15 · [GitHub](https://github.com/modelscope/modelscope-mcp-server) · [官网](https://modelscope.cn/mcp/servers/@modelscope/modelscope-mcp-server) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ModelScope 官方 MCP Server：让 Agent 访问其模型与数据集生态**
 
@@ -11,7 +11,7 @@ ModelScope 官方维护的 MCP 服务器，基于 FastMCP v2 构建，向 AI age
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

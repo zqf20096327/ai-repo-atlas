@@ -2,9 +2,9 @@
 
 ⭐ 3,299 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/MAIF/shapash) · [官网](https://maif.github.io/shapash/) · 组织维护
 
-**Python 库：让机器学习模型可解释，产出 Webapp 与审计报告**
+**机器学习模型可解释性 Python 库，生成解释可视化与审计报告**
 
-MAIF 维护的机器学习可解释性 Python 库，作为 SHAP/Lime 等贡献计算库的上层封装：编译模型与数据后生成交互式 Webapp（全局/局部解释导航、特征筛选、样本挑选）、汇总局部解释并用明确标签展示、输出独立 HTML 审计报告供合规/风控团队共享。兼容回归/二分类/多分类及 CatBoost/Xgboost/LightGBM/Sklearn 等模型，支持 category-encoders 与 ColumnTransformer，提供 SmartPredictor 对象以 API/批处理方式部署局部解释，并含稳定性/一致性/紧凑性三个解释质量指标。需 Python 3.11-3.14。
+Python 库，为监督学习模型（回归、二分类、多分类）提供可解释性与可读性支持：基于 Shap 或 Lime 后端计算贡献值，通过 Webapp 在全局与局部解释之间导航，支持特征分组、子群体分析、解释质量指标（Stability/Consistency/Compacity），并生成独立 HTML 审计报告；SmartPredictor 对象支持 API 或批量模式部署局部解释。兼容 CatBoost、XGBoost、LightGBM、sklearn 集成、线性模型与 SVM，支持 Python 3.11–3.14，另有面向文本分类器的 NLP 解释模块（预览）。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ MAIF 维护的机器学习可解释性 Python 库，作为 SHAP/Lime 等贡献�
 
 ## 能力要点
 
-- 生成交互式 Webapp，在全局与局部解释间导航
-- 生成独立 HTML 审计报告，可共享给合规/风控等非数据团队
-- SmartPredictor 对象支持 API/批处理模式部署局部解释
-- 基于 SHAP/Lime 后端计算贡献，兼容多种主流模型与编码器
+- 基于 SHAP/Lime 后端计算贡献值，兼容多种模型类型
+- Webapp 支持全局与局部解释导航及样本筛选
+- 生成独立 HTML 审计报告，布局可用 YAML 配置
+- NLP 模块提供 token 级文本分类解释与 What-if Lab
 
 ## 适用场景
 
-- 为已训练模型生成全局与局部解释可视化
-- 向非技术干系人共享模型解释与审计文档
-- 在生产环境以 API/批处理方式提供预测附带解释
+- 训练后向团队和非数据背景同事展示模型特征贡献
+- 生成模型审计文档供内审、风控、合规部门使用
+- 部署时通过 API 或批处理输出局部解释摘要
+- 分析文本分类器中哪些词驱动了预测
 
 ## 场景标签
 
- · 领域:机器学习可解释性/可信 AI
+ · 领域:机器学习/模型可解释性
 
 ## 证据(README 行号)
 
-> L31: Shapash is a Python library designed to **make machine learning interpretable and comprehensible for everyone**. It
-> L93: **Shapash** is an overlay package for libraries focused on model interpretability. It uses Shap or Lime backend
+> L17: Shapash is a Python library designed to **make machine learning interpretable and comprehensible for everyone**. It
+> L86: **Shapash** is an overlay package for libraries focused on model interpretability. It uses Shap or Lime backend
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MAIF/shapash 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 3268 --> 3305
     line [3271, 3272, 3275, 3290, 3294, 3297, 3298, 3300, 3301, 3302, 3300, 3299, 3300, 3299, 3299]
 ```
 
-2026-11-12 3,271 → 2026-12-11 3,299（+28）
+2026-11-13 3,271 → 2026-12-12 3,299（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `d6db020475ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b65a2d5616f2` · [字段定义](../../DATASET.md)*

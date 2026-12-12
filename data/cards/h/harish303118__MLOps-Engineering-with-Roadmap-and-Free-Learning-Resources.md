@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-12-11"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    title "harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
+    y-axis "stars" 65 --> 68
+    line [66, 67, 67]
 ```
 
-2026-11-12 65 → 2026-12-11 67（+2）
+2026-11-13 66 → 2026-12-12 67（+1）
 
 
 ---

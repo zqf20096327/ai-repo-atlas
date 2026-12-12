@@ -1,6 +1,6 @@
 # Zhu755873628/intent-navigator-dsh
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Zhu755873628/intent-navigator-dsh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 DeepSeek Harness 提供意图诊断、任务简报与执行授权的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的任务入口插件，早期实现阶段。提供任务简报
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

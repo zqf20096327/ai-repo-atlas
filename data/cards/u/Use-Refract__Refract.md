@@ -1,6 +1,6 @@
 # Use-Refract/Refract
 
-⭐ 11 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Use-Refract/Refract) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Use-Refract/Refract) · 组织维护
 
 **自托管 LaTeX 工作区：AI 以 diff 提案方式协助写作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Use-Refract/Refract 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 7 --> 12
-    line [8, 10, 11, 11]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 7 --> 13
+    line [8, 10, 11, 12]
 ```
 
-2026-11-26 8 → 2026-12-11 11（+3）
+2026-11-26 8 → 2026-12-12 12（+4）
 
 
 ---

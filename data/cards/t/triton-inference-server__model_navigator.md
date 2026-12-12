@@ -1,6 +1,6 @@
 # triton-inference-server/model_navigator
 
-⭐ 227 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/triton-inference-server/model_navigator) · [官网](https://triton-inference-server.github.io/model_navigator/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习模型优化部署工具包：转 TensorRT 并部署 Triton**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的推理工具包，将 PyTorch、TensorFlow、ONNX 模型与 Pyth
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ChaoYue0307/awesome-graph-engineering
 
-⭐ 47 · Python · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/ChaoYue0307/awesome-graph-engineering) · [官网](https://chaoyue0307.github.io/awesome-graph-engineering/) · 个人维护 · 中文 README
+⭐ 48 · Python · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/ChaoYue0307/awesome-graph-engineering) · [官网](https://chaoyue0307.github.io/awesome-graph-engineering/) · 个人维护 · 中文 README
 
 **图结构多智能体系统工程的资源策展清单与开放数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChaoYue0307/awesome-graph-engineering 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 42 --> 48
-    line [43, 45, 46, 47, 47]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 42 --> 49
+    line [43, 45, 46, 47, 48]
 ```
 
-2026-11-12 43 → 2026-12-11 47（+4）
+2026-11-13 43 → 2026-12-12 48（+5）
 
 
 ---

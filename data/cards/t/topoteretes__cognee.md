@@ -1,10 +1,10 @@
 # topoteretes/cognee
 
-⭐ 33,911 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/topoteretes/cognee) · [官网](https://www.cognee.ai) · 组织维护 · 中文 README
+⭐ 33,947 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/topoteretes/cognee) · [官网](https://www.cognee.ai) · 组织维护
 
-**为 AI agent 提供持久长期记忆的开源知识图谱平台**
+**给 AI agent 提供持久长期记忆的开源 SDK**
 
-Cognee 将文档、代码与会话内容转换为可检索、可复用的持久知识图谱，供 agent 跨会话使用。提供 remember/recall/improve/forget 四种记忆操作，检索支持图、向量与代码上下文路由。默认路径用本地 GLiNER 抽取与本地嵌入模型，在 CPU 上运行且无需 API key；配置 LLM key 后可获得生成式回答。以 Python 包分发，另带 CLI、本地 UI、REST API 与 Docker 部署方式，提供 Claude Code/Codex/MCP 插件及 TypeScript/Rust SDK。
+将文档、代码与会话内容摄取为可自托管的知识图谱，提供 remember/recall/forget/improve 四个操作，支持会话记忆蒸馏为长期知识。以 Python 包、CLI、REST API、Docker 镜像及 TypeScript/Rust SDK 形式提供；可接入 Claude Code、Codex、Cursor 等 MCP 客户端。配 LLM API key 可生成答案，无 key 时用本地 GLiNER 小模型在 CPU 上完成图抽取与段落检索。基于 Postgres 的统一存储为 demo 特性，生产版本需许可。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@ Cognee 将文档、代码与会话内容转换为可检索、可复用的持久�
 
 ## 能力要点
 
-- 无 LLM key 时用本地 GLiNER 模型完成图谱抽取与检索
-- remember/recall/improve/forget 四类记忆操作与会话知识蒸馏
-- 支持从 Mem0、Letta、Zep、Graphiti 经 COGX 格式导入记忆
-- 提供 Docker 镜像、docker compose 部署及 Claude Code/Codex/MCP 插件
+- remember/recall/forget/improve 四操作记忆 API，支持会话蒸馏
+- 无 API key 时用本地 GLiNER 与嵌入模型在 CPU 运行
+- 提供 Claude Code/Codex 插件及 MCP 服务器、REST API、TS/Rust SDK
+- cognee 1.0 起可在单个 Postgres 实例上运行整个记忆层（demo 特性）
 
 ## 适用场景
 
-- 给我的 agent 加上跨会话的持久项目记忆
-- 把团队文档、工单和代码汇成可查询的 Company Brain
-- 在单机 CPU 上无 API key 地构建和检索知识图谱
-- 用 Docker Compose 在自己服务器上跑记忆 API 服务
+- 为多轮 agent 保留项目上下文、决策与修正记录
+- 把团队文档、工单、代码汇入共享知识图谱供检索
+- 在没有付费 LLM key 的环境下用本地模型构建记忆库
+- 从 Mem0/Letta/Zep 等导入既有记忆数据
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `RAG` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32:  Cognee is a free open-source AI memory platform that gives AI agents persistent long-term memory across sessions. 
-> L65: |Give an existing agent memory|Plugins and MCP|
-> L134: At query time, retrieval selects relevant graph, vector, or code context. Your application can inspect the retriev
+> L83: Any provider works: Anthropic, Gemini, Azure OpenAI, AWS Bedrock, Ollama, OpenRouter and other OpenAI-compatible en
+> L139: 4. **Understand.** `recall` picks a retrieval strategy for the question, pulls the relevant graph, vector or code 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "topoteretes/cognee 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 33220 --> 33973
-    line [33282, 33296, 33314, 33331, 33352, 33376, 33393, 33416, 33434, 33452, 33468, 33528, 33614, 33653, 33676, 33693, 33719, 33760, 33800, 33825, 33839, 33857, 33869, 33889, 33911, 33911]
+    title "topoteretes/cognee 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 33231 --> 34012
+    line [33296, 33314, 33331, 33352, 33376, 33393, 33416, 33434, 33452, 33468, 33528, 33614, 33653, 33676, 33693, 33719, 33760, 33800, 33825, 33839, 33857, 33869, 33889, 33911, 33947]
 ```
 
-2026-11-12 33,282 → 2026-12-11 33,911（+629）
+2026-11-13 33,296 → 2026-12-12 33,947（+651）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `afe5a9004f26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a85dfef80b23` · [字段定义](../../DATASET.md)*

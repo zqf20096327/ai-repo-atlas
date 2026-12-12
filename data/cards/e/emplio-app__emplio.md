@@ -1,6 +1,6 @@
 # emplio-app/emplio
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/emplio-app/emplio) · [官网](https://emplio.app) · 组织维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/emplio-app/emplio) · [官网](https://emplio.app) · 组织维护
 
 **给整个团队共享的开源 AI 员工，自动干活并自我学习**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "emplio-app/emplio 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    title "emplio-app/emplio 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-11-12 20 → 2026-12-11 22（+2）
+2026-11-13 21 → 2026-12-12 22（+1）
 
 
 ---

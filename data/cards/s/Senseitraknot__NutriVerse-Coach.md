@@ -1,6 +1,6 @@
 # Senseitraknot/NutriVerse-Coach
 
-⭐ 87 · 推送 2026-12-09 · [GitHub](https://github.com/Senseitraknot/NutriVerse-Coach) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向个人用户的情绪与时间感知健康饮食规划应用**
 

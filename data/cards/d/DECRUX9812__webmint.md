@@ -1,6 +1,6 @@
 # DECRUX9812/webmint
 
-⭐ 9 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/DECRUX9812/webmint) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Hermes Agent 用户把网站固化成可复用工具的插件**
 
@@ -11,7 +11,7 @@ Hermes Agent 插件：用宿主 agent 已接入的模型对目标网页做一次
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

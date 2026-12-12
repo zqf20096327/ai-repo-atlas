@@ -1,6 +1,6 @@
 # ZeroTang05/easytts
 
-⭐ 149 · Python · 推送 2026-10-20 · [GitHub](https://github.com/ZeroTang05/easytts) · 个人维护 · 中文 README
+⭐ 150 · Python · 推送 2026-10-20 · [GitHub](https://github.com/ZeroTang05/easytts) · 个人维护 · 中文 README
 
 **一键将小说转为多人有声书的 TTS 服务与 GUI 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZeroTang05/easytts 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-02", "2026-12-12"]
     y-axis "stars" 148 --> 151
-    line [149, 150, 149, 149]
+    line [149, 150, 149, 150]
 ```
 
-2026-11-12 149 → 2026-12-11 149（+0）
+2026-11-13 149 → 2026-12-12 150（+1）
 
 
 ---

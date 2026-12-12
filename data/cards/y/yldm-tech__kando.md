@@ -1,6 +1,6 @@
 # yldm-tech/kando
 
-⭐ 129 · Go · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
+⭐ 129 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
 
 **从目标语言视频学语言的桌面应用：转录、翻译、双语字幕**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yldm-tech/kando 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 122 --> 130
     line [123, 124, 125, 128, 129, 129]
 ```
 
-2026-12-03 123 → 2026-12-11 129（+6）
+2026-12-03 123 → 2026-12-12 129（+6）
 
 
 ---

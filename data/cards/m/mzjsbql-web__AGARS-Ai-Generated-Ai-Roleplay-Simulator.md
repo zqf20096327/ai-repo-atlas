@@ -1,6 +1,6 @@
 # mzjsbql-web/AGARS-Ai-Generated-Ai-Roleplay-Simulator
 
-⭐ 27 · Python · AGPL-3.0 · 推送 2026-04-11 · [GitHub](https://github.com/mzjsbql-web/AGARS-Ai-Generated-Ai-Roleplay-Simulator) · 个人维护 · 中文 README
+⭐ 28 · Python · AGPL-3.0 · 推送 2026-04-11 · [GitHub](https://github.com/mzjsbql-web/AGARS-Ai-Generated-Ai-Roleplay-Simulator) · 个人维护 · 中文 README
 
 **多智能体分离式 AI 角色扮演模拟器：知识图谱记忆+剧本规划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mzjsbql-web/AGARS-Ai-Generated-Ai-Roleplay-Simulator 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-12 25 → 2026-12-11 27（+2）
+2026-11-13 25 → 2026-12-12 28（+3）
 
 
 ---

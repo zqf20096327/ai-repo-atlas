@@ -1,6 +1,6 @@
 # Lingximo/Lysmor
 
-⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Lingximo/Lysmor) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **可自托管的 AI 伴侣系统：长期记忆、情绪模拟与多端界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

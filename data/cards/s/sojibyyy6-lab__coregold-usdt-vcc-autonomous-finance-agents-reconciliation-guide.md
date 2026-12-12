@@ -1,6 +1,6 @@
 # sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide
 
-⭐ 63 · 推送 2026-11-30 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 65 · 推送 2026-11-30 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向财务操作者：用 USDT 充值与虚拟卡整理报销结构的操作指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 28 --> 66
-    line [31, 44, 52, 63, 63]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 28 --> 68
+    line [31, 44, 52, 63, 65]
 ```
 
-2026-12-03 31 → 2026-12-11 63（+32）
+2026-12-03 31 → 2026-12-12 65（+34）
 
 
 ---

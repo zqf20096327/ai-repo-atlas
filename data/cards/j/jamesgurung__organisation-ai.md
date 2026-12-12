@@ -1,6 +1,6 @@
 # jamesgurung/organisation-ai
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jamesgurung/organisation-ai) · 个人维护
+⭐ 10 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jamesgurung/organisation-ai) · 个人维护
 
 **为组织全员提供 OpenAI 聊天的开源 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jamesgurung/organisation-ai 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

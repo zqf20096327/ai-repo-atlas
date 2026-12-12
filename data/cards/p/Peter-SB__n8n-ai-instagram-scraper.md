@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Peter-SB/n8n-ai-instagram-scraper 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "Peter-SB/n8n-ai-instagram-scraper 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-12 39 → 2026-12-11 40（+1）
+2026-11-13 40 → 2026-12-12 40（+0）
 
 
 ---

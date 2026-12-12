@@ -1,6 +1,6 @@
 # shawnrushefsky/comfyui-mcp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-01-28 · [GitHub](https://github.com/shawnrushefsky/comfyui-mcp) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-01-28 · [GitHub](https://github.com/shawnrushefsky/comfyui-mcp) · 个人维护
 
 **让 Claude 等 AI 助手通过 MCP 操控 ComfyUI 生成图像/视频/音频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shawnrushefsky/comfyui-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-12 19 → 2026-12-11 20（+1）
+2026-11-13 19 → 2026-12-12 21（+2）
 
 
 ---

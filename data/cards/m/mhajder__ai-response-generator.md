@@ -1,6 +1,6 @@
 # mhajder/ai-response-generator
 
-⭐ 13 · PHP · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mhajder/ai-response-generator) · 个人维护
+⭐ 13 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mhajder/ai-response-generator) · 个人维护
 
 **osTicket 客服工单系统的 AI 回复生成插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mhajder/ai-response-generator 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-26", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-11 13（+0）
+2026-11-26 13 → 2026-12-12 13（+0）
 
 
 ---

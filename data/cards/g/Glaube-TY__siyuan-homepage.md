@@ -1,6 +1,6 @@
 # Glaube-TY/siyuan-homepage
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Glaube-TY/siyuan-homepage) · [官网](https://glaube-ty.top/sites/siyuan-homepage/index.html) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Glaube-TY/siyuan-homepage) · [官网](https://glaube-ty.top/sites/siyuan-homepage/index.html) · 个人维护 · 中文 README
 
 **为思源笔记用户提供可自由组合的首页信息聚合插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Glaube-TY/siyuan-homepage 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-12 42 → 2026-12-11 42（+0）
+2026-11-13 42 → 2026-12-12 42（+0）
 
 
 ---

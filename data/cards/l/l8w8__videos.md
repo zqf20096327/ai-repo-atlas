@@ -1,6 +1,6 @@
 # l8w8/videos
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/l8w8/videos) · [官网](https://www.youtube.com/@l8w8ai) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/l8w8/videos) · [官网](https://www.youtube.com/@l8w8ai) · 个人维护
 
 **为 l8w8 本地 AI 视频频道提供可复现基准数据与配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "l8w8/videos 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pankajgarkoti/magi
 
-⭐ 7 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pankajgarkoti/magi) · [官网](https://computerreinvention.com/magi) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pankajgarkoti/magi) · [官网](https://computerreinvention.com/magi) · 个人维护
 
 **围绕 LLM agent 编排的 Fedora/Hyprland 桌面环境配置**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pankajgarkoti/magi 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-11-12 6 → 2026-12-11 7（+1）
+2026-11-13 6 → 2026-12-12 7（+1）
 
 
 ---

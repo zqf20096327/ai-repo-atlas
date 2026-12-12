@@ -1,6 +1,6 @@
 # tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide
 
-⭐ 50 · 推送 2026-12-01 · [GitHub](https://github.com/tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 60 · 推送 2026-12-01 · [GitHub](https://github.com/tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 USDT 充值开虚拟卡支付指南（CoreGold）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tdelowar17-tech/coregold-usdt-vcc-ubs-tech-ai-conference-frontier-rd-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 13 --> 53
-    line [16, 30, 39, 50, 50]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 12 --> 64
+    line [16, 30, 39, 50, 60]
 ```
 
-2026-12-03 16 → 2026-12-11 50（+34）
+2026-12-03 16 → 2026-12-12 60（+44）
 
 
 ---

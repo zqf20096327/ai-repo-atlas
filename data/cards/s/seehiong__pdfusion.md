@@ -1,6 +1,6 @@
 # seehiong/pdfusion
 
-⭐ 69 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/seehiong/pdfusion) · [官网](https://seehiong.github.io/pdfusion/) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/seehiong/pdfusion) · [官网](https://seahill.studio/projects/pdfusion) · 个人维护
 
 **浏览器内 PDF 解析与 Markdown 转换工具（BYOK 视觉 OCR）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/pdfusion 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-27", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-27", "2026-12-04", "2026-12-12"]
     y-axis "stars" 67 --> 71
     line [68, 69, 70, 69, 69]
 ```
 
-2026-11-12 68 → 2026-12-11 69（+1）
+2026-11-13 68 → 2026-12-12 69（+1）
 
 
 ---

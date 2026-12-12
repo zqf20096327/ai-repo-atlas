@@ -1,6 +1,6 @@
 # vayaan-labs/cache-maxxer
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/vayaan-labs/cache-maxxer) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vayaan-labs/cache-maxxer) · 组织维护
 
 **为 Claude Code 用户保持提示缓存温热的插件，降低重读会话成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vayaan-labs/cache-maxxer 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    title "vayaan-labs/cache-maxxer 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-12 10 → 2026-12-11 14（+4）
+2026-11-13 11 → 2026-12-12 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # pndh/rundoc
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pndh/rundoc) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pndh/rundoc) · 个人维护
 
 **监控 ML 训练进程，由 LLM 诊断故障并自动止损**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pndh/rundoc 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-11 4（+0）
+2026-12-09 4 → 2026-12-12 4（+0）
 
 
 ---

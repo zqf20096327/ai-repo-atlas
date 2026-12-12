@@ -1,6 +1,6 @@
 # stefany-cn/DL_final_project
 
-⭐ 3 · Python · 推送 2026-11-30 · [GitHub](https://github.com/stefany-cn/DL_final_project) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习课程项目：对比 ResNet-18 四种迁移学习策略**
 

@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 55 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
 
 **在 Blackwell GPU 上用 Basalt 量化部署 Qwen4-35B-A3B 的验证配方集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aktor-lab/Qwen4-Basalt-NVFP4 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 32 --> 57
-    line [34, 45, 48, 55, 55]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 32 --> 62
+    line [34, 45, 48, 55, 60]
 ```
 
-2026-12-06 34 → 2026-12-11 55（+21）
+2026-12-06 34 → 2026-12-12 60（+26）
 
 
 ---

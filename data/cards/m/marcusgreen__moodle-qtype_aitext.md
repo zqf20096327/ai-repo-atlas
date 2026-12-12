@@ -1,6 +1,6 @@
 # marcusgreen/moodle-qtype_aitext
 
-⭐ 32 · PHP · 推送 2026-12-08 · [GitHub](https://github.com/marcusgreen/moodle-qtype_aitext) · [官网](https://moodle.org/plugins/qtype_aitext) · 个人维护
+⭐ 32 · PHP · 推送 2026-12-10 · [GitHub](https://github.com/marcusgreen/moodle-qtype_aitext) · [官网](https://moodle.org/plugins/qtype_aitext) · 个人维护
 
 **Moodle 题型插件：用远程 LLM 批改自由文本答案**
 
@@ -45,12 +45,12 @@ Moodle 4.5+ 的自由文本问答题型，将学生答案提交给外部 LLM（�
 ```mermaid
 xychart-beta
     title "marcusgreen/moodle-qtype_aitext 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
     y-axis "stars" 31 --> 34
     line [33, 32, 32]
 ```
 
-2026-11-12 33 → 2026-12-11 32（-1）
+2026-11-13 33 → 2026-12-12 32（-1）
 
 
 ---

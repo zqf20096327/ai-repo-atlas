@@ -1,6 +1,6 @@
 # JiamingShi-JsPhys/dsh-token-steward
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/JiamingShi-JsPhys/dsh-token-steward) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JiamingShi-JsPhys/dsh-token-steward) · 个人维护 · 中文 README
 
 **给 DSH 用户的本地 LLM 网关：按任务自动选路并容灾**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JiamingShi-JsPhys/dsh-token-steward 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jcouser/spellmind
 
-⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/jcouser/spellmind) · [官网](https://github.com/jcouser/spellmind) · 个人维护
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jcouser/spellmind) · [官网](https://github.com/jcouser/spellmind) · 个人维护
 
 **给魔兽世界玩家用的游戏内 AI 问答伴侣插件+桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jcouser/spellmind 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-11-26 3 → 2026-12-11 6（+3）
+2026-11-26 3 → 2026-12-12 6（+3）
 
 
 ---

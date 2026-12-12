@@ -1,6 +1,6 @@
 # enieuwy/showy-quota
 
-⭐ 27 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/enieuwy/showy-quota) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/enieuwy/showy-quota) · 个人维护
 
 **在 SketchyBar/Zellij/tmux 常驻显示 AI 套餐配额的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "enieuwy/showy-quota 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-12 27 → 2026-12-11 27（+0）
+2026-11-13 27 → 2026-12-12 27（+0）
 
 
 ---

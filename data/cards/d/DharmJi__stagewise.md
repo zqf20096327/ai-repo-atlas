@@ -1,6 +1,6 @@
 # DharmJi/stagewise
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/DharmJi/stagewise) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给演讲者的本地演示问答引擎：扫码收集问题并基于幻灯片引用作答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

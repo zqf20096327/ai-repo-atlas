@@ -1,6 +1,6 @@
 # AAitorG/napari-DINOSim
 
-⭐ 31 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/AAitorG/napari-DINOSim) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AAitorG/napari-DINOSim) · 组织维护
 
 **基于 DINOv2 的零样本显微图像分割 napari 插件**
 
@@ -45,12 +45,12 @@ napari 插件，利用预训练 DINOv2 视觉变换器做零样本图像分割�
 ```mermaid
 xychart-beta
     title "AAitorG/napari-DINOSim 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-12"]
     y-axis "stars" 26 --> 32
     line [27, 28, 30, 31, 31]
 ```
 
-2026-11-12 27 → 2026-12-11 31（+4）
+2026-11-13 27 → 2026-12-12 31（+4）
 
 
 ---

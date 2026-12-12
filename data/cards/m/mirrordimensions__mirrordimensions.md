@@ -1,6 +1,6 @@
 # mirrordimensions/mirrordimensions
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mirrordimensions/mirrordimensions) · [官网](https://mirrordimensions.com) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mirrordimensions/mirrordimensions) · [官网](https://mirrordimensions.com) · 组织维护
 
 **自托管 agent 测试靶场：沙盒合成公司中记录并评分 agent 行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mirrordimensions/mirrordimensions 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-09 4 → 2026-12-11 4（+0）
+2026-12-09 4 → 2026-12-12 5（+1）
 
 
 ---

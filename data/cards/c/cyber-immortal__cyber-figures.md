@@ -1,6 +1,6 @@
 # cyber-immortal/cyber-figures
 
-⭐ 80 · HTML · 推送 2026-04-10 · [GitHub](https://github.com/cyber-immortal/cyber-figures) · 个人维护 · 中文 README
+⭐ 81 · HTML · 推送 2026-04-10 · [GitHub](https://github.com/cyber-immortal/cyber-figures) · 个人维护 · 中文 README
 
 **AI 人物蒸馏 Skill 库：把中国互联网人物还原成可用的 Claude Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyber-immortal/cyber-figures 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 76 --> 81
-    line [77, 78, 79, 80, 80]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 76 --> 82
+    line [77, 78, 79, 80, 81]
 ```
 
-2026-11-12 77 → 2026-12-11 80（+3）
+2026-11-13 77 → 2026-12-12 81（+4）
 
 
 ---

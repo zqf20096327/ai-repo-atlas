@@ -1,6 +1,6 @@
 # Junliu1066/vibe-coding-kit
 
-⭐ 100 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/Junliu1066/vibe-coding-kit) · 个人维护 · 中文 README
+⭐ 99 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/Junliu1066/vibe-coding-kit) · 个人维护 · 中文 README
 
 **给非技术产品人的 vibe coding 规划技能包：先想清需求再让 AI 写码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Junliu1066/vibe-coding-kit 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
     y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    line [99, 100, 99]
 ```
 
-2026-11-12 99 → 2026-12-11 100（+1）
+2026-11-13 99 → 2026-12-12 99（+0）
 
 
 ---

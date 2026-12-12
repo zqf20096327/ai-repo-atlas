@@ -1,6 +1,6 @@
 # sony/sampleid
 
-⭐ 34 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/sony/sampleid) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/sony/sampleid) · 组织维护
 
 **论文代码：检测音乐采样片段并检索其原始来源**
 
@@ -45,12 +45,12 @@ Sony 研究团队发布的 ICASSP 2025 论文官方实现，任务为自动音�
 ```mermaid
 xychart-beta
     title "sony/sampleid 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 32 --> 35
-    line [34, 33, 34, 34]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 32 --> 36
+    line [34, 33, 34, 35]
 ```
 
-2026-11-12 34 → 2026-12-11 34（+0）
+2026-11-13 34 → 2026-12-12 35（+1）
 
 
 ---

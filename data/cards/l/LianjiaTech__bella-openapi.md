@@ -1,6 +1,6 @@
 # LianjiaTech/bella-openapi
 
-⭐ 241 · Java · MIT · 推送 2026-11-10 · [GitHub](https://github.com/LianjiaTech/bella-openapi) · [官网](https://api.bella.top) · 组织维护 · 中文 README
+⭐ 242 · Java · MIT · 推送 2026-11-10 · [GitHub](https://github.com/LianjiaTech/bella-openapi) · [官网](https://api.bella.top) · 组织维护 · 中文 README
 
 **企业级 AI API 网关：聚合聊天、语音、图像多种 AI 能力并计费限流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LianjiaTech/bella-openapi 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 240 --> 242
-    line [241, 241]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 240 --> 243
+    line [241, 242]
 ```
 
-2026-11-12 241 → 2026-12-11 241（+0）
+2026-11-13 241 → 2026-12-12 242（+1）
 
 
 ---

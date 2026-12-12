@@ -1,6 +1,6 @@
 # legostin/piomio
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管的多智能体团队，代你处理邮件与日常事务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

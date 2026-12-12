@@ -1,6 +1,6 @@
 # niuwoai/willdeep-cli
 
-⭐ 252 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 个人维护 · 中文 README
+⭐ 252 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 个人维护 · 中文 README
 
 **自托管多智能体编码 Agent，面向私有化部署的 Rust CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "niuwoai/willdeep-cli 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 173 --> 274
-    line [181, 201, 263, 266, 262, 253, 252, 252]
+    title "niuwoai/willdeep-cli 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 195 --> 272
+    line [201, 263, 266, 262, 253, 252, 252]
 ```
 
-2026-11-12 181 → 2026-12-11 252（+71）
+2026-11-13 201 → 2026-12-12 252（+51）
 
 
 ---

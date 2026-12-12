@@ -1,6 +1,6 @@
 # axocoatl/axocoatl
 
-⭐ 74 · Rust · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/axocoatl/axocoatl) · [官网](https://axocoatl.ai) · 个人维护
+⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/axocoatl/axocoatl) · [官网](https://axocoatl.ai) · 个人维护
 
 **无人值守运行编码 agent 的宿主：执行检查、评审并出具签收回执**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axocoatl/axocoatl 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-12 74 → 2026-12-11 74（+0）
+2026-11-13 74 → 2026-12-12 74（+0）
 
 
 ---

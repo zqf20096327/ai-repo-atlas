@@ -1,6 +1,6 @@
 # vijaydeepsinha/harbor
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vijaydeepsinha/harbor) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vijaydeepsinha/harbor) · 个人维护
 
 **MCP 网关：让 AI 客户端无需改代码接入现有后端 API**
 
@@ -46,12 +46,12 @@ TypeScript 实现的 Model Context Protocol 网关，在 AI 客户端（Cursor�
 ```mermaid
 xychart-beta
     title "vijaydeepsinha/harbor 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

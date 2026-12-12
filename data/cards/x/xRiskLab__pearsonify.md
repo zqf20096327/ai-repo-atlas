@@ -1,6 +1,6 @@
 # xRiskLab/pearsonify
 
-⭐ 26 · Python · MIT · 推送 2026-02-20 · [GitHub](https://github.com/xRiskLab/pearsonify) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-02-20 · [GitHub](https://github.com/xRiskLab/pearsonify) · 组织维护
 
 **二分类预测概率的置信区间生成库：Pearson 残差+保形预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xRiskLab/pearsonify 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-12 26 → 2026-12-11 26（+0）
+2026-11-13 26 → 2026-12-12 27（+1）
 
 
 ---

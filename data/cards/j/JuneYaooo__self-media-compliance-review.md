@@ -1,6 +1,6 @@
 # JuneYaooo/self-media-compliance-review
 
-⭐ 145 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/JuneYaooo/self-media-compliance-review) · 个人维护 · 中文 README
+⭐ 146 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/JuneYaooo/self-media-compliance-review) · 个人维护 · 中文 README
 
 **自媒体视频发布前违规风险审核 Skill：输出五级风险报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuneYaooo/self-media-compliance-review 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 127 --> 146
-    line [128, 131, 132, 134, 136, 137, 138, 140, 142, 145, 145]
+    title "JuneYaooo/self-media-compliance-review 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 130 --> 147
+    line [131, 132, 134, 136, 137, 138, 140, 142, 145, 146]
 ```
 
-2026-11-12 128 → 2026-12-11 145（+17）
+2026-11-13 131 → 2026-12-12 146（+15）
 
 
 ---

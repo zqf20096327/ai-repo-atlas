@@ -1,6 +1,6 @@
 # ThomasBury/arfs
 
-⭐ 146 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
 **给机器学习开发者的全相关特征选择 Python 库**
 
@@ -46,12 +46,12 @@ ARFS 提供 Python 特征选择工具集：包含 Leshy（基于 Boruta/BorutaPy
 ```mermaid
 xychart-beta
     title "ThomasBury/arfs 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 144 --> 147
     line [145, 146, 146]
 ```
 
-2026-11-12 145 → 2026-12-11 146（+1）
+2026-11-13 145 → 2026-12-12 146（+1）
 
 
 ---

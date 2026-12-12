@@ -1,6 +1,6 @@
 # tensorflow/graphics
 
-⭐ 2,785 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tensorflow/graphics) · 组织维护
+⭐ 2,785 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tensorflow/graphics) · 组织维护
 
 **面向 TensorFlow 的可微图形与几何层库：训练 3D 视觉模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tensorflow/graphics 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2781 --> 2786
     line [2783, 2782, 2783, 2784, 2785, 2785]
 ```
 
-2026-11-12 2,783 → 2026-12-11 2,785（+2）
+2026-11-13 2,783 → 2026-12-12 2,785（+2）
 
 
 ---

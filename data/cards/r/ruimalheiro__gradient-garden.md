@@ -1,6 +1,6 @@
 # ruimalheiro/gradient-garden
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ruimalheiro/gradient-garden) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ruimalheiro/gradient-garden) · 个人维护
 
 **面向研究的模型训练/评测一体化实验代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruimalheiro/gradient-garden 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-25", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-25", "2026-12-09", "2026-12-12"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 27, 27]
 ```
 
-2026-11-12 26 → 2026-12-11 27（+1）
+2026-11-13 26 → 2026-12-12 27（+1）
 
 
 ---

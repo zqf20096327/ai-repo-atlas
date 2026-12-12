@@ -1,6 +1,6 @@
 # kevaday/alphazero-general
 
-⭐ 92 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/kevaday/alphazero-general) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/kevaday/alphazero-general) · 个人维护
 
 **AlphaZero 的 PyTorch 通用化实现，可训练任意棋盘游戏 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kevaday/alphazero-general 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 91 --> 94
+    line [92, 93]
 ```
 
-2026-11-12 92 → 2026-12-11 92（+0）
+2026-11-13 92 → 2026-12-12 93（+1）
 
 
 ---

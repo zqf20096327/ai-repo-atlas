@@ -1,6 +1,6 @@
 # ainto-labs/ainto-app
 
-⭐ 33 · Swift · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/ainto-labs/ainto-app) · [官网](https://ainto.app) · 组织维护 · 中文 README
+⭐ 34 · Swift · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/ainto-labs/ainto-app) · [官网](https://ainto.app) · 组织维护 · 中文 README
 
 **macOS 原生启动器：应用搜索、剪贴板历史、文本扩展与内置 AI 命令**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ainto-labs/ainto-app 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 29 --> 34
-    line [30, 33, 33]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 29 --> 35
+    line [30, 33, 34]
 ```
 
-2026-11-12 30 → 2026-12-11 33（+3）
+2026-11-13 30 → 2026-12-12 34（+4）
 
 
 ---

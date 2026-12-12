@@ -1,6 +1,6 @@
 # teolex2020/aura-memory
 
-⭐ 86 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/teolex2020/aura-memory) · [官网](https://aurasdk.dev) · 组织维护
+⭐ 86 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/teolex2020/aura-memory) · [官网](https://aurasdk.dev) · 组织维护
 
 **给 AI agent 的本地认知记忆运行时：持久召回与可审计记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "teolex2020/aura-memory 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-12 85 → 2026-12-11 86（+1）
+2026-11-13 85 → 2026-12-12 86（+1）
 
 
 ---

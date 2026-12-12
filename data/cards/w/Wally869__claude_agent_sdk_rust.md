@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wally869/claude_agent_sdk_rust 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "Wally869/claude_agent_sdk_rust 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 26（+1）
+2026-11-13 26 → 2026-12-12 26（+0）
 
 
 ---

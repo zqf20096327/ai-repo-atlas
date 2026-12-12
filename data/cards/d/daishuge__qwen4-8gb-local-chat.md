@@ -1,6 +1,6 @@
 # daishuge/qwen4-8gb-local-chat
 
-⭐ 5 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/daishuge/qwen4-8gb-local-chat) · 个人维护 · 中文 README
+⭐ 6 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/daishuge/qwen4-8gb-local-chat) · 个人维护 · 中文 README
 
 **在 8GB 显存笔记本上运行 Qwen4-35B-A3B 的本地聊天服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daishuge/qwen4-8gb-local-chat 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MIMIFY/skill_everyone
 
-⭐ 70 · HTML · MIT · 推送 2026-04-13 · [GitHub](https://github.com/MIMIFY/skill_everyone) · 个人维护 · 中文 README
+⭐ 71 · HTML · MIT · 推送 2026-04-13 · [GitHub](https://github.com/MIMIFY/skill_everyone) · 个人维护 · 中文 README
 
 **为 Claude Code 生成可对话角色 Skill 的角色扮演工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MIMIFY/skill_everyone 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 66 --> 71
-    line [67, 69, 70, 70]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 66 --> 72
+    line [67, 69, 70, 71]
 ```
 
-2026-11-12 67 → 2026-12-11 70（+3）
+2026-11-13 67 → 2026-12-12 71（+4）
 
 
 ---

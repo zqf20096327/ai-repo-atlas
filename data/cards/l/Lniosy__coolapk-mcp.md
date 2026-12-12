@@ -1,6 +1,6 @@
 # Lniosy/coolapk-mcp
 
-⭐ 53 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lniosy/coolapk-mcp) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lniosy/coolapk-mcp) · 个人维护 · 中文 README
 
 **把酷安社区接进 Cursor/Claude 的 MCP Server 与 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lniosy/coolapk-mcp 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 46 --> 54
-    line [47, 48, 50, 51, 52, 53, 53]
+    title "Lniosy/coolapk-mcp 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 47 --> 55
+    line [48, 50, 51, 52, 53, 54]
 ```
 
-2026-11-12 47 → 2026-12-11 53（+6）
+2026-11-13 48 → 2026-12-12 54（+6）
 
 
 ---

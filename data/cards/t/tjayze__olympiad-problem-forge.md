@@ -1,6 +1,6 @@
 # tjayze/olympiad-problem-forge
 
-⭐ 57 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/tjayze/olympiad-problem-forge) · 个人维护
+⭐ 57 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/tjayze/olympiad-problem-forge) · 个人维护
 
 **跨平台桌面应用：按模板生成奥赛级数学题并管理题库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tjayze/olympiad-problem-forge 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-12 57 → 2026-12-11 57（+0）
+2026-11-13 57 → 2026-12-12 57（+0）
 
 
 ---

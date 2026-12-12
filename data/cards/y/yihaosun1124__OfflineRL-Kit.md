@@ -1,6 +1,6 @@
 # yihaosun1124/OfflineRL-Kit
 
-⭐ 398 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yihaosun1124/OfflineRL-Kit) · 个人维护
+⭐ 398 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yihaosun1124/OfflineRL-Kit) · 个人维护
 
 **面向研究者的 PyTorch 离线强化学习算法库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yihaosun1124/OfflineRL-Kit 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 392 --> 399
     line [393, 394, 395, 396, 398, 398]
 ```
 
-2026-11-12 393 → 2026-12-11 398（+5）
+2026-11-13 393 → 2026-12-12 398（+5）
 
 
 ---

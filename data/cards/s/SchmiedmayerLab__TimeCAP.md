@@ -1,6 +1,6 @@
 # SchmiedmayerLab/TimeCAP
 
-⭐ 14 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/SchmiedmayerLab/TimeCAP) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SchmiedmayerLab/TimeCAP) · 组织维护
 
 **把多通道传感器记录转为带描述文本的时序数据集管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SchmiedmayerLab/TimeCAP 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

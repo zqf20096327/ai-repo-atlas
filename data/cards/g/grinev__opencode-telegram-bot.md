@@ -1,10 +1,10 @@
 # grinev/opencode-telegram-bot
 
-⭐ 1,399 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
+⭐ 1,400 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
 
-**通过 Telegram 手机端远程运行与监控 OpenCode 编码任务**
+**给开发者的 OpenCode Telegram 移动端：手机上远程运行与监控 AI 编码任务**
 
-运行在本地机器上的 Telegram 机器人，作为 OpenCode CLI 的移动客户端：发送编码任务、实时监控进度、切换模型、管理会话与 worktree、处理交互问答与权限确认。功能覆盖定时任务、消息队列、语音转写（经 Whisper 兼容 API）、文件与图片收发、成本与上下文查看。安全机制为用户 ID 白名单，无开放端口。通过 npx 或 npm 全局安装运行，支持 Docker 部署，界面支持 14 种语言。
+运行在本地机器上的 Telegram 客户端，连接本地 OpenCode CLI/服务器，用户通过手机发送编码提示、查看实时状态、切换模型与 Plan/Build 模式、管理会话与 git worktree、审批权限问答、发送文件附件与语音（经 Whisper 兼容 API 转写）。通信仅经 Telegram Bot API 与本地 OpenCode API，无开放端口；采用用户 ID 白名单控制访问。通过 npm/npx 运行，Node.js 22.14+，提供 Docker 部署与 14 种界面语言。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 远程发送提示并接收含代码文件的完整结果，支持会话管理
-- 实时状态：固定消息显示项目、模型、上下文用量与变更文件
-- 语音消息经 Whisper 兼容 API 转写为提示
-- 严格用户 ID 白名单，仅连接本地 OpenCode 服务与 Telegram Bot API
+- 从 Telegram 远程发送提示并接收代码结果，支持 OpenCode V1/V2
+- 实时状态：项目/worktree、模型、上下文用量、变更文件、子代理进度
+- 语音消息转写（Whisper 兼容 API）与文件/PDF/图片附件发送
+- 用户 ID 白名单与无开放端口的本地运行方式
 
 ## 适用场景
 
-- 在手机上远程给本地 OpenCode 发起并监控编码任务
-- 定时或周期性执行编码提示
-- 通过语音消息下发任务
+- 在手机上远程下发和监控本地机器上的 AI 编码任务
+- 会话中断后继续任务、排队消息或用 /goal 设定目标自动推进
+- 浏览并运行 OpenCode 的自定义命令、skills 与 MCP 服务器
+- 定时/周期性运行编码提示
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L11: OpenCode Telegram Bot is a secure Telegram client for OpenCode CLI that runs on your local machine.
 > L13: Run AI coding tasks, monitor progress, switch models, and manage sessions from your phone.
+> L30: - **OpenCode V2 support** — works with the new OpenCode V2 as well as the classic V1; for setup details, see Old an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "grinev/opencode-telegram-bot 星数(近 24 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1349 --> 1403
-    line [1353, 1355, 1356, 1359, 1363, 1365, 1368, 1370, 1371, 1370, 1373, 1375, 1379, 1381, 1382, 1384, 1386, 1389, 1391, 1392, 1394, 1396, 1399, 1399]
+    title "grinev/opencode-telegram-bot 星数(近 23 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1351 --> 1404
+    line [1355, 1356, 1359, 1363, 1365, 1368, 1370, 1371, 1370, 1373, 1375, 1379, 1381, 1382, 1384, 1386, 1389, 1391, 1392, 1394, 1396, 1399, 1400]
 ```
 
-2026-11-12 1,353 → 2026-12-11 1,399（+46）
+2026-11-13 1,355 → 2026-12-12 1,400（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4e6b0bc5bf3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9476b2c917ba` · [字段定义](../../DATASET.md)*

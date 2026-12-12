@@ -1,6 +1,6 @@
 # jmbarrancoml/awesome-european-ai
 
-⭐ 48 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/jmbarrancoml/awesome-european-ai) · 个人维护
+⭐ 48 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmbarrancoml/awesome-european-ai) · 个人维护
 
 **欧洲 AI 生态策展清单：收录公司、研究实验室与开源项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jmbarrancoml/awesome-european-ai 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-12"]
     y-axis "stars" 42 --> 50
     line [43, 44, 46, 47, 48, 49, 48, 48]
 ```
 
-2026-11-12 43 → 2026-12-11 48（+5）
+2026-11-13 43 → 2026-12-12 48（+5）
 
 
 ---

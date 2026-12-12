@@ -1,6 +1,6 @@
 # youming-ai/umuo
 
-⭐ 7 · Swift · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
+⭐ 7 · Swift · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
 
 **给 macOS 用户的 BYOK 划词/截图/语音翻译工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youming-ai/umuo 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 6 --> 9
     line [7, 8, 7, 7]
 ```
 
-2026-12-03 7 → 2026-12-11 7（+0）
+2026-12-03 7 → 2026-12-12 7（+0）
 
 
 ---

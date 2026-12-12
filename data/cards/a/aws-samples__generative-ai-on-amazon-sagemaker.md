@@ -1,6 +1,6 @@
 # aws-samples/generative-ai-on-amazon-sagemaker
 
-⭐ 119 · Jupyter Notebook · MIT-0 · 推送 2026-12-04 · [GitHub](https://github.com/aws-samples/generative-ai-on-amazon-sagemaker) · 组织维护
+⭐ 120 · Jupyter Notebook · MIT-0 · 推送 2026-12-04 · [GitHub](https://github.com/aws-samples/generative-ai-on-amazon-sagemaker) · 组织维护
 
 **面向开发者的 SageMaker/Bedrock 生成式 AI 示例与教程集**
 
@@ -46,12 +46,12 @@ AWS 官方维护的示例仓库，围绕 Amazon SageMaker 与 Amazon Bedrock 组
 ```mermaid
 xychart-beta
     title "aws-samples/generative-ai-on-amazon-sagemaker 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 115 --> 120
-    line [116, 117, 119, 119]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 115 --> 121
+    line [116, 117, 119, 120]
 ```
 
-2026-11-12 116 → 2026-12-11 119（+3）
+2026-11-13 116 → 2026-12-12 120（+4）
 
 
 ---

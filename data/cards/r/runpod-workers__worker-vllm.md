@@ -1,6 +1,6 @@
 # runpod-workers/worker-vllm
 
-⭐ 474 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/runpod-workers/worker-vllm) · 组织维护
+⭐ 475 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/runpod-workers/worker-vllm) · 组织维护
 
 **在 RunPod Serverless 上以 vLLM 部署 OpenAI 兼容 LLM 端点的 worker 模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "runpod-workers/worker-vllm 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-12-12"]
     y-axis "stars" 473 --> 476
-    line [474, 475, 474, 474]
+    line [474, 475, 474, 475]
 ```
 
-2026-11-12 474 → 2026-12-11 474（+0）
+2026-11-13 474 → 2026-12-12 475（+1）
 
 
 ---

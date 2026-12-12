@@ -1,6 +1,6 @@
 # InternLM/xtuner
 
-⭐ 5,223 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/InternLM/xtuner) · [官网](https://xtuner.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
+⭐ 5,224 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/InternLM/xtuner) · [官网](https://xtuner.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
 **面向超大规模 MoE 模型的 LLM 训练引擎**
 
@@ -45,13 +45,13 @@ XTuner V1 是一个面向超大规模 MoE 模型的 LLM 训练引擎，针对预
 
 ```mermaid
 xychart-beta
-    title "InternLM/xtuner 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 5220 --> 5225
-    line [5221, 5223, 5224, 5223, 5224, 5222, 5223, 5222, 5223, 5223]
+    title "InternLM/xtuner 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 5221 --> 5225
+    line [5223, 5224, 5223, 5224, 5222, 5223, 5222, 5223, 5224]
 ```
 
-2026-11-12 5,221 → 2026-12-11 5,223（+2）
+2026-11-13 5,223 → 2026-12-12 5,224（+1）
 
 
 ---

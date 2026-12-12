@@ -1,6 +1,6 @@
 # Souheil007/Rag_Full_Version
 
-⭐ 11 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Souheil007/Rag_Full_Version) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Souheil007/Rag_Full_Version) · 个人维护
 
 **生产级文档 RAG 引擎：AST 解析、混合检索与多层护栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Souheil007/Rag_Full_Version 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

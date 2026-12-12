@@ -1,6 +1,6 @@
 # Li-Jinsong/DAEDAL
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-02-16 · [GitHub](https://github.com/Li-Jinsong/DAEDAL) · 组织维护
+⭐ 174 · Python · Apache-2.0 · 推送 2026-02-16 · [GitHub](https://github.com/Li-Jinsong/DAEDAL) · 组织维护
 
 **扩散式大语言模型的无训练变长去噪推理策略（ICLR 2026 论文代码）**
 
@@ -46,12 +46,12 @@ ICLR 2026 论文 DAEDAL 的官方代码库：面向扩散式大语言模型（DL
 ```mermaid
 xychart-beta
     title "Li-Jinsong/DAEDAL 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 174 --> 177
-    line [176, 175, 175]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 173 --> 177
+    line [176, 175, 174]
 ```
 
-2026-11-12 176 → 2026-12-11 175（-1）
+2026-11-13 176 → 2026-12-12 174（-2）
 
 
 ---

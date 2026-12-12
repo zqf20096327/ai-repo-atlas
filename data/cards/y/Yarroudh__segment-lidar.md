@@ -1,6 +1,6 @@
 # Yarroudh/segment-lidar
 
-⭐ 369 · Python · BSD-3-Clause · 推送 2026-10-24 · [GitHub](https://github.com/Yarroudh/segment-lidar) · [官网](https://yarroudh.github.io/segment-lidar/) · 组织维护
+⭐ 370 · Python · BSD-3-Clause · 推送 2026-10-24 · [GitHub](https://github.com/Yarroudh/segment-lidar) · [官网](https://yarroudh.github.io/segment-lidar/) · 组织维护
 
 **给 LiDAR 点云做实例分割的 Python 包，基于 Meta SAM 模型**
 
@@ -46,12 +46,12 @@ segment-lidar 将 3D 点云投影为图像，用 Meta AI 的 SAM 3 找到目标�
 ```mermaid
 xychart-beta
     title "Yarroudh/segment-lidar 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-11-21", "2026-12-12"]
     y-axis "stars" 367 --> 371
-    line [368, 369, 370, 369, 369]
+    line [368, 369, 370, 369, 370]
 ```
 
-2026-11-12 368 → 2026-12-11 369（+1）
+2026-11-13 368 → 2026-12-12 370（+2）
 
 
 ---

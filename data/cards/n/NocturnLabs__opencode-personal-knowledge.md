@@ -1,6 +1,6 @@
 # NocturnLabs/opencode-personal-knowledge
 
-⭐ 17 · TypeScript · 推送 2025-12-15 · [GitHub](https://github.com/NocturnLabs/opencode-personal-knowledge) · [官网](https://nocturnlabs.github.io/docs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Opencode 提供个人知识与会话记忆的本地 MCP 服务器**
 

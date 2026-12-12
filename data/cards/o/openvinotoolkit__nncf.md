@@ -1,10 +1,10 @@
 # openvinotoolkit/nncf
 
-⭐ 1,224 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/openvinotoolkit/nncf) · 组织维护
+⭐ 1,225 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openvinotoolkit/nncf) · 组织维护
 
-**面向 OpenVINO 推理的神经网络压缩框架，服务开发者优化模型**
+**面向开发者的神经网络压缩框架：优化 OpenVINO 推理**
 
-OpenVINO 工具套件配套的 Python 压缩框架，提供训练后量化、权重压缩、量化感知训练（含 LoRA/NLS）、剪枝等算法，作用于 PyTorch、TorchFX、ONNX 与 OpenVINO 模型，以最小精度损失换取推理加速。PTQ 仅需模型与约 300 条校准样本；支持分布式训练与 GPU 加速层，可导出 ONNX/SavedModel 供 OpenVINO 使用。被 HuggingFace Optimum Intel、ExecuTorch、torch.compile、Microsoft Olive 等用作量化后端。
+NNCF 以 Python 包形式提供后训练量化、权重压缩、量化感知训练、剪枝等压缩算法，支持 PyTorch、TorchFX、ONNX 与 OpenVINO 四种后端，可在独立模式下构建使用。后训练量化只需约 300 个样本的校准数据集即可执行 8-bit 量化；提供统一接口的模型图自动变换、分布式训练支持与压缩模型导出。被 HuggingFace Optimum Intel、Ultralytics、ExecuTorch、Microsoft Olive 等第三方仓库集成为压缩后端。系统要求取决于所用后端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ OpenVINO 工具套件配套的 Python 压缩框架，提供训练后量化、权
 
 ## 能力要点
 
-- 训练后量化（含精度控制）仅需模型与约 300 条校准样本
-- 支持 PyTorch/TorchFX/ONNX/OpenVINO 四种后端
-- 量化感知训练（含 Weight-Only QAT + LoRA/NLS）、剪枝算法
-- 被 Optimum Intel、ExecuTorch、Microsoft Olive 集成为量化后端
+- 后训练量化与权重压缩支持 OpenVINO/PyTorch/TorchFX/ONNX 后端
+- 训练时压缩支持 QAT、带 LoRA/NLS 的权重量化与剪枝（PyTorch）
+- 提供 Jupyter notebook 教程、压缩示例脚本与 Model Zoo 页面
+- 作为压缩后端集成于 HuggingFace Optimum Intel 等第三方管线
 
 ## 适用场景
 
-- 把 LLM 权重量化为 INT4 以在 OpenVINO 上部署
-- 对检测/分类/分割模型做 8-bit 训练后量化加速推理
-- 在自有 PyTorch 训练管线中集成量化感知训练
+- 将 PyTorch/ONNX 模型量化后部署到 OpenVINO 推理
+- 压缩 LLM 权重（如 TinyLlama 的 INT4 权重压缩）
+- 通过 optimum-cli 导出带 INT4 量化权重的模型
+- 在训练管线中集成量化感知训练以保持精度
 
 ## 场景标签
 
@@ -38,20 +39,21 @@ OpenVINO 工具套件配套的 Python 压缩框架，提供训练后量化、权
 ## 证据(README 行号)
 
 > L20: Neural Network Compression Framework (NNCF) provides a suite of post-training and training-time algorithms for
-> L21: optimizing inference of neural networks in OpenVINO&trade; with a minimal accuracy drop.
+> L30: The framework is organized as a Python\* package that can be built and used in a standalone mode. The framework
+> L186: - HuggingFace Optimum Intel
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openvinotoolkit/nncf 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1218 --> 1226
-    line [1219, 1220, 1221, 1222, 1221, 1223, 1224, 1225, 1224, 1224]
+    title "openvinotoolkit/nncf 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1219 --> 1226
+    line [1220, 1221, 1222, 1221, 1223, 1224, 1225, 1224, 1225]
 ```
 
-2026-11-12 1,219 → 2026-12-11 1,224（+5）
+2026-11-13 1,220 → 2026-12-12 1,225（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `bb58a34b38fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6bb3c0e70142` · [字段定义](../../DATASET.md)*

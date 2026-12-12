@@ -1,6 +1,6 @@
 # Manuteaa/dbd_autoSkillCheck
 
-⭐ 139 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/Manuteaa/dbd_autoSkillCheck) · 个人维护
+⭐ 140 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/Manuteaa/dbd_autoSkillCheck) · 个人维护
 
 **AI 检测并自动命中黎明杀机完美技能校验的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Manuteaa/dbd_autoSkillCheck 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-12"]
     y-axis "stars" 135 --> 141
-    line [137, 136, 138, 139, 140, 139, 139]
+    line [137, 136, 138, 139, 140, 139, 140]
 ```
 
-2026-11-12 137 → 2026-12-11 139（+2）
+2026-11-13 137 → 2026-12-12 140（+3）
 
 
 ---

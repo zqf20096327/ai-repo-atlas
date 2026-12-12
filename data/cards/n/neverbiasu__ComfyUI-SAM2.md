@@ -45,12 +45,12 @@ ComfyUI 自定义节点扩展，把 SAM2（Segment Anything 2）适配进 ComfyU
 ```mermaid
 xychart-beta
     title "neverbiasu/ComfyUI-SAM2 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
     y-axis "stars" 264 --> 267
     line [265, 266, 266]
 ```
 
-2026-11-12 265 → 2026-12-11 266（+1）
+2026-11-13 265 → 2026-12-12 266（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmitVaisman/Turbo-DDCM
 
-⭐ 17 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/AmitVaisman/Turbo-DDCM) · [官网](https://amitvaisman.github.io/turbo_ddcm/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/AmitVaisman/Turbo-DDCM) · [官网](https://amitvaisman.github.io/turbo_ddcm/) · 组织维护
 
 **基于扩散模型的零样本图像压缩论文官方代码（ICLR 2026）**
 
@@ -45,12 +45,12 @@ Turbo-DDCM 论文的官方 PyTorch 实现，用扩散模型对图像做零样本
 ```mermaid
 xychart-beta
     title "AmitVaisman/Turbo-DDCM 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 19]
 ```
 
-2026-11-12 15 → 2026-12-11 17（+2）
+2026-11-13 15 → 2026-12-12 19（+4）
 
 
 ---

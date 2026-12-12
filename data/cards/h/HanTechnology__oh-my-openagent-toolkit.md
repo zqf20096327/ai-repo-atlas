@@ -1,6 +1,6 @@
 # HanTechnology/oh-my-openagent-toolkit
 
-⭐ 39 · JavaScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/HanTechnology/oh-my-openagent-toolkit) · 组织维护
+⭐ 40 · JavaScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/HanTechnology/oh-my-openagent-toolkit) · 组织维护
 
 **oh-my-openagent 的 OpenCode 项目伴生工具包：路由与技能组织**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HanTechnology/oh-my-openagent-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-12 38 → 2026-12-11 39（+1）
+2026-11-13 38 → 2026-12-12 40（+2）
 
 
 ---

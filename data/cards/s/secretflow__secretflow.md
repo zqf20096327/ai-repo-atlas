@@ -1,6 +1,6 @@
 # secretflow/secretflow
 
-⭐ 2,721 · Python · Apache-2.0 · 推送 2026-04-24 · [GitHub](https://github.com/secretflow/secretflow) · [官网](https://www.secretflow.org.cn/docs/secretflow/en/) · 组织维护 · 中文 README
+⭐ 2,722 · Python · Apache-2.0 · 推送 2026-04-24 · [GitHub](https://github.com/secretflow/secretflow) · [官网](https://www.secretflow.org.cn/docs/secretflow/en/) · 组织维护 · 中文 README
 
 **隐私保护数据分析与机器学习的统一框架**
 
@@ -45,12 +45,12 @@ SecretFlow 提供隐私保护数据智能与机器学习的统一框架，采用
 ```mermaid
 xychart-beta
     title "secretflow/secretflow 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2717 --> 2722
-    line [2719, 2718, 2719, 2720, 2719, 2720, 2721, 2721]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2717 --> 2723
+    line [2719, 2718, 2719, 2720, 2719, 2720, 2721, 2722]
 ```
 
-2026-11-12 2,719 → 2026-12-11 2,721（+2）
+2026-11-13 2,719 → 2026-12-12 2,722（+3）
 
 
 ---

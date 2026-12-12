@@ -1,6 +1,6 @@
 # mattmaas/Jarvis-Assistant-for-HASS
 
-⭐ 11 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/mattmaas/Jarvis-Assistant-for-HASS) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/mattmaas/Jarvis-Assistant-for-HASS) · 个人维护
 
 **接入 Home Assistant 的 AI 语音助手，支持智能家居控制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mattmaas/Jarvis-Assistant-for-HASS 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

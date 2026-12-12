@@ -1,6 +1,6 @@
 # AwesomeDog/soma
 
-⭐ 18 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/AwesomeDog/soma) · [官网](https://awesomedog.github.io/soma/) · 个人维护
+⭐ 18 · Java · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AwesomeDog/soma) · [官网](https://awesomedog.github.io/soma/) · 个人维护
 
 **本地优先的文件语义搜索引擎：离线索引文档与多媒体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AwesomeDog/soma 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 16 --> 19
     line [17, 18, 17, 18, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 18（+1）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # saqif-i/ccar-f-study-guide
 
-⭐ 12 · 推送 2026-08-11 · [GitHub](https://github.com/saqif-i/ccar-f-study-guide) · 个人维护
+⭐ 13 · 推送 2026-08-11 · [GitHub](https://github.com/saqif-i/ccar-f-study-guide) · 个人维护
 
 **Claude 认证架构师（CCAR-F）考试的免费学习资料集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saqif-i/ccar-f-study-guide 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-09 11 → 2026-12-11 12（+1）
+2026-12-09 11 → 2026-12-12 13（+2）
 
 
 ---

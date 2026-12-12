@@ -1,6 +1,6 @@
 # actonos/actonos
 
-⭐ 53 · Go · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/actonos/actonos) · [官网](https://actonos.github.io/docs/) · 组织维护
+⭐ 52 · Go · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/actonos/actonos) · [官网](https://actonos.github.io/docs/) · 组织维护
 
 **给个人/开发者的 24/7 自治 AI agent 内核操作系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "actonos/actonos 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 52 --> 56
-    line [55, 54, 53, 53]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 51 --> 56
+    line [55, 54, 53, 52]
 ```
 
-2026-11-12 55 → 2026-12-11 53（-2）
+2026-11-13 55 → 2026-12-12 52（-3）
 
 
 ---

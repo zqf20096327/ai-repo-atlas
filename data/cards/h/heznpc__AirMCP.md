@@ -1,6 +1,6 @@
 # heznpc/AirMCP
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/heznpc/AirMCP) · [官网](https://heznpc.github.io/AirMCP/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/heznpc/AirMCP) · [官网](https://heznpc.github.io/AirMCP/) · 个人维护
 
 **面向 Apple 生态的受治理 MCP 运行时：让 AI 助手操作本机真实应用**
 
@@ -45,12 +45,12 @@ AirMCP 是连接与控制层，而非独立 agent：把 Notes、Mail、Calendar�
 ```mermaid
 xychart-beta
     title "heznpc/AirMCP 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
     y-axis "stars" 15 --> 18
     line [17, 16, 16]
 ```
 
-2026-11-12 17 → 2026-12-11 16（-1）
+2026-11-13 17 → 2026-12-12 16（-1）
 
 
 ---

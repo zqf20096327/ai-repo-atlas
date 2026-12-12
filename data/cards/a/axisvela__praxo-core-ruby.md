@@ -46,12 +46,12 @@ PRAXO-CORE 的 Ruby 实现：可嵌入 Ruby 应用的 MIT 许可 agent 框架，
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-ruby 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-11 3（+0）
+2026-11-29 3 → 2026-12-12 3（+0）
 
 
 ---

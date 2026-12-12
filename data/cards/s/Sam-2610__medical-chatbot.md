@@ -1,6 +1,6 @@
 # Sam-2610/medical-chatbot
 
-⭐ 4 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/medical-chatbot) · [官网](https://medical-chatbot2610.streamlit.app) · 个人维护
+⭐ 5 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/medical-chatbot) · [官网](https://medical-chatbot2610.streamlit.app) · 个人维护
 
 **基于 PDF 指南回答健康问题的 RAG 聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sam-2610/medical-chatbot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 5（+1）
 
 
 ---

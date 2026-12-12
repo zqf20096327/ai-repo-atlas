@@ -1,6 +1,6 @@
 # DanielSYN/SAFEAI
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DanielSYN/SAFEAI) · 个人维护
+⭐ 123 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DanielSYN/SAFEAI) · 个人维护
 
 **AI 安全审计 agent：从攻击者视角审计自有 Web 应用与 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DanielSYN/SAFEAI 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 23 --> 132
+    line [32, 123]
 ```
 
-2026-12-10 32 → 2026-12-11 32（+0）
+2026-12-10 32 → 2026-12-12 123（+91）
 
 
 ---

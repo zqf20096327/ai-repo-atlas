@@ -1,6 +1,6 @@
 # OrihuelaConde/LiteRtLmSharp
 
-⭐ 14 · C# · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OrihuelaConde/LiteRtLmSharp) · [官网](https://orihuelaconde.github.io/LiteRtLmSharp/) · 个人维护
+⭐ 15 · C# · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OrihuelaConde/LiteRtLmSharp) · [官网](https://orihuelaconde.github.io/LiteRtLmSharp/) · 个人维护
 
 **LiteRT-LM 的 .NET 绑定：让 .NET 应用端上运行 Gemma 等 LLM**
 
@@ -46,12 +46,12 @@ Google LiteRT-LM C API 的非官方 .NET 10 绑定，通过源码生成 P/Invoke
 ```mermaid
 xychart-beta
     title "OrihuelaConde/LiteRtLmSharp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

@@ -47,12 +47,12 @@ QA-Core 是基于 Claude 的 Playwright 测试生成 AI agent，通过 OpenClaw 
 ```mermaid
 xychart-beta
     title "sprintsynergyio/qa-core-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-16", "2026-12-10", "2026-12-12"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-16 26 → 2026-12-11 27（+1）
+2026-11-16 26 → 2026-12-12 27（+1）
 
 
 ---

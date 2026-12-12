@@ -1,6 +1,6 @@
 # shubzkothekar/antigravity-acp
 
-⭐ 95 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/shubzkothekar/antigravity-acp) · 个人维护
+⭐ 96 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/shubzkothekar/antigravity-acp) · 个人维护
 
 **让 ACP 兼容编辑器驱动 Google Antigravity `agy` CLI 的协议服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shubzkothekar/antigravity-acp 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 83 --> 96
-    line [85, 84, 85, 86, 85, 86, 87, 88, 91, 93, 94, 95, 95]
+    title "shubzkothekar/antigravity-acp 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 83 --> 97
+    line [84, 85, 86, 85, 86, 87, 88, 91, 93, 94, 95, 96]
 ```
 
-2026-11-12 85 → 2026-12-11 95（+10）
+2026-11-13 84 → 2026-12-12 96（+12）
 
 
 ---

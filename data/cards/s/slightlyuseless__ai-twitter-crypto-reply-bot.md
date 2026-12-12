@@ -1,6 +1,6 @@
 # slightlyuseless/ai-twitter-crypto-reply-bot
 
-⭐ 24 · JavaScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/slightlyuseless/ai-twitter-crypto-reply-bot) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/slightlyuseless/ai-twitter-crypto-reply-bot) · 个人维护
 
 **自动回复 Crypto Twitter 的 AI 回复机器人（Claude/OpenAI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slightlyuseless/ai-twitter-crypto-reply-bot 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 23 --> 27
-    line [26, 24, 24]
+    line [26, 24, 25]
 ```
 
-2026-11-12 26 → 2026-12-11 24（-2）
+2026-11-13 26 → 2026-12-12 25（-1）
 
 
 ---

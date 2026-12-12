@@ -1,6 +1,6 @@
 # Juniper/jvd
 
-⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Juniper/jvd) · [官网](https://juniper.github.io/jvd/portal/) · 组织维护
+⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Juniper/jvd) · [官网](https://juniper.github.io/jvd/portal/) · 组织维护
 
 **Juniper 网络经验证设计库：配置加交互门户与 BYOAI 助手**
 
@@ -45,12 +45,12 @@ HPE Juniper 官方维护的经验证网络设计（JVD）仓库：按分支、�
 ```mermaid
 xychart-beta
     title "Juniper/jvd 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-12 38 → 2026-12-11 39（+1）
+2026-11-13 38 → 2026-12-12 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sqs404/dsh-portable
 
-⭐ 30 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/sqs404/dsh-portable) · 个人维护 · 中文 README
+⭐ 31 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/sqs404/dsh-portable) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Windows 免安装便携版构建工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sqs404/dsh-portable 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # alloevil/weibo-chat-auto
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alloevil/weibo-chat-auto) · [官网](https://github.com/alloevil/weibo-chat-auto/releases/latest) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alloevil/weibo-chat-auto) · [官网](https://github.com/alloevil/weibo-chat-auto/releases/latest) · 个人维护 · 中文 README
 
 **微博群聊消息自动归档的本地桌面应用，含 AI 摘要与问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alloevil/weibo-chat-auto 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-12 36 → 2026-12-11 36（+0）
+2026-11-13 36 → 2026-12-12 37（+1）
 
 
 ---

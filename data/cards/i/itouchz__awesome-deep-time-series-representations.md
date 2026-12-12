@@ -45,12 +45,12 @@ KAIST 团队维护的论文清单仓库，配套论文《Universal Time-Series R
 ```mermaid
 xychart-beta
     title "itouchz/awesome-deep-time-series-representations 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 210 --> 214
     line [211, 212, 213, 213]
 ```
 
-2026-11-12 211 → 2026-12-11 213（+2）
+2026-11-13 211 → 2026-12-12 213（+2）
 
 
 ---

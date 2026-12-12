@@ -46,12 +46,12 @@ AWS 官方示例仓库，构建于 AWS CDK 无服务器架构（Cognito、Lambda
 ```mermaid
 xychart-beta
     title "aws-samples/serverless-genai-food-analyzer-app 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
     y-axis "stars" 94 --> 97
     line [95, 96, 96]
 ```
 
-2026-11-12 95 → 2026-12-11 96（+1）
+2026-11-13 95 → 2026-12-12 96（+1）
 
 
 ---

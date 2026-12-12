@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Mohamed2821/Chronic-Kidney-Disease-project 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

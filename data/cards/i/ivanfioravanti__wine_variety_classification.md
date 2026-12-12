@@ -1,6 +1,6 @@
 # ivanfioravanti/wine_variety_classification
 
-⭐ 129 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/ivanfioravanti/wine_variety_classification) · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/ivanfioravanti/wine_variety_classification) · 个人维护
 
 **多 LLM 提供商对比示例：用酒评预测葡萄品种并评测各模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ivanfioravanti/wine_variety_classification 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 128 --> 130
-    line [129, 129]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 128 --> 131
+    line [129, 130]
 ```
 
-2026-11-12 129 → 2026-12-11 129（+0）
+2026-11-13 129 → 2026-12-12 130（+1）
 
 
 ---

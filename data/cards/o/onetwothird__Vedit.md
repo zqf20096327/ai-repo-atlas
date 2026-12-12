@@ -1,6 +1,6 @@
 # onetwothird/Vedit
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/onetwothird/Vedit) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/onetwothird/Vedit) · 个人维护
 
 **面向内容创作者的开源 AI 视频剪辑工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "onetwothird/Vedit 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 7, 8]
 ```
 
-2026-11-25 3 → 2026-12-11 7（+4）
+2026-11-25 3 → 2026-12-12 8（+5）
 
 
 ---

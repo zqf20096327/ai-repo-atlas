@@ -1,6 +1,6 @@
 # milvus-io/talon
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/milvus-io/talon) · 组织维护
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/milvus-io/talon) · 组织维护
 
 **为对象存储提供分布式缓存，元数据不随数据增长**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/talon 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-10", "2026-12-12"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-12 34 → 2026-12-11 36（+2）
+2026-11-13 34 → 2026-12-12 36（+2）
 
 
 ---

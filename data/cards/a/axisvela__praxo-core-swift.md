@@ -1,6 +1,6 @@
 # axisvela/praxo-core-swift
 
-⭐ 4 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/axisvela/praxo-core-swift) · [官网](https://axisvela.github.io/praxo-core/languages/swift/) · 组织维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/axisvela/praxo-core-swift) · [官网](https://axisvela.github.io/praxo-core/languages/swift/) · 组织维护 · 中文 README
 
 **Swift 可嵌入 AI agent 框架：策略、工具、事件与检查点**
 
@@ -47,12 +47,12 @@ PRAXO-CORE 合约的 Swift 实现，面向在自己应用中嵌入 agent 执行�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-swift 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-12-11 4（+0）
+2026-11-29 4 → 2026-12-12 4（+0）
 
 
 ---

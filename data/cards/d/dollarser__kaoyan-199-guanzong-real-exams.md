@@ -1,6 +1,6 @@
 # dollarser/kaoyan-199-guanzong-real-exams
 
-⭐ 42 · Python · 推送 2026-09-15 · [GitHub](https://github.com/dollarser/kaoyan-199-guanzong-real-exams) · 个人维护 · 中文 README
+⭐ 43 · Python · 推送 2026-12-11 · [GitHub](https://github.com/dollarser/kaoyan-199-guanzong-real-exams) · 个人维护 · 中文 README
 
 **考研管综 199 历年真题结构化题库，附 RAG 切分库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dollarser/kaoyan-199-guanzong-real-exams 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 31 --> 43
-    line [32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 42]
+    title "dollarser/kaoyan-199-guanzong-real-exams 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 33 --> 44
+    line [34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
 ```
 
-2026-11-12 32 → 2026-12-11 42（+10）
+2026-11-13 34 → 2026-12-12 43（+9）
 
 
 ---

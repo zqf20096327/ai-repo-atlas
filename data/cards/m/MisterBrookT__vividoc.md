@@ -1,6 +1,6 @@
 # MisterBrookT/vividoc
 
-⭐ 10 · HTML · MIT · 推送 2026-06-09 · [GitHub](https://github.com/MisterBrookT/vividoc) · [官网](https://vividoc.vercel.app) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-06-09 · [GitHub](https://github.com/MisterBrookT/vividoc) · [官网](https://vividoc.vercel.app) · 个人维护
 
 **把任意主题生成单文件可交互教学 HTML 文档的工具**
 
@@ -46,12 +46,12 @@ ViviDoc 接受单个主题输入，生成自包含的交互式 HTML 教学文档
 ```mermaid
 xychart-beta
     title "MisterBrookT/vividoc 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-11 10（+0）
+2026-11-26 10 → 2026-12-12 11（+1）
 
 
 ---

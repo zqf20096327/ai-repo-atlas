@@ -1,6 +1,6 @@
 # AkagawaTsurunaki/ZerolanLiveRobot
 
-⭐ 840 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/AkagawaTsurunaki/ZerolanLiveRobot) · [官网](https://github.com/AkagawaTsurunaki/ZerolanLiveRobot) · 个人维护 · 中文 README
+⭐ 841 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/AkagawaTsurunaki/ZerolanLiveRobot) · [官网](https://github.com/AkagawaTsurunaki/ZerolanLiveRobot) · 个人维护 · 中文 README
 
 **开源 AI VTuber：直播、聊天与 Minecraft 游玩的直播机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkagawaTsurunaki/ZerolanLiveRobot 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 829 --> 841
-    line [830, 832, 833, 834, 835, 836, 837, 838, 837, 838, 837, 838, 840, 840]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 829 --> 842
+    line [830, 832, 833, 834, 835, 836, 837, 838, 837, 838, 837, 838, 840, 841]
 ```
 
-2026-11-12 830 → 2026-12-11 840（+10）
+2026-11-13 830 → 2026-12-12 841（+11）
 
 
 ---

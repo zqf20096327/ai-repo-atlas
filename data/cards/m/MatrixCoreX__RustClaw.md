@@ -1,6 +1,6 @@
 # MatrixCoreX/RustClaw
 
-⭐ 28 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/MatrixCoreX/RustClaw) · [官网](https://rustclaw.matrixai.one/) · 组织维护 · 中文 README
+⭐ 28 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/MatrixCoreX/RustClaw) · [官网](https://rustclaw.matrixai.one/) · 组织维护 · 中文 README
 
 **树莓派/Ubuntu/macOS 可自托管的 Rust AI agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MatrixCoreX/RustClaw 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-09", "2026-12-12"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-11-25 26 → 2026-12-11 28（+2）
+2026-11-25 26 → 2026-12-12 28（+2）
 
 
 ---

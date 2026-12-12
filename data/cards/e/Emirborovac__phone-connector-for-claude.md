@@ -1,6 +1,6 @@
 # Emirborovac/phone-connector-for-claude
 
-⭐ 96 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Emirborovac/phone-connector-for-claude) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Emirborovac/phone-connector-for-claude) · 个人维护
 
 **让 Claude Code 控制安卓手机/模拟器的插件，代管应用操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Emirborovac/phone-connector-for-claude 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 88 --> 97
-    line [94, 92, 89, 92, 95, 96, 95, 96, 96]
+    line [94, 92, 89, 92, 95, 96, 95, 96, 95]
 ```
 
-2026-11-28 94 → 2026-12-11 96（+2）
+2026-11-28 94 → 2026-12-12 95（+1）
 
 
 ---

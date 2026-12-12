@@ -1,6 +1,6 @@
 # kallebl0mquist/ChatST
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-04-17 · [GitHub](https://github.com/kallebl0mquist/ChatST) · 个人维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-04-17 · [GitHub](https://github.com/kallebl0mquist/ChatST) · 个人维护
 
 **让 Atari ST 老电脑通过串口连接现代 LLM 的 GEM 聊天客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kallebl0mquist/ChatST 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/openai-structured-outputs-samples
 
-⭐ 689 · TypeScript · MIT · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-structured-outputs-samples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 结构化输出官方示例应用集（NextJS，3 个示例）**
 
@@ -11,7 +11,7 @@ OpenAI 维护的示例代码仓库，演示 Structured Outputs API 特性：通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

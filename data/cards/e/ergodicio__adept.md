@@ -1,6 +1,6 @@
 # ergodicio/adept
 
-⭐ 38 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ergodicio/adept) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ergodicio/adept) · 组织维护
 
 **科研用可微分等离子体输运模拟代码库（JAX）**
 
@@ -46,12 +46,12 @@ ADEPT 是基于 JAX 编写的等离子体输运模拟代码，求解器涵盖 Vl
 ```mermaid
 xychart-beta
     title "ergodicio/adept 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-12 38 → 2026-12-11 38（+0）
+2026-11-13 38 → 2026-12-12 38（+0）
 
 
 ---

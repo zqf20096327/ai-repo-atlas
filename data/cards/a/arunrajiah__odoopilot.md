@@ -1,6 +1,6 @@
 # arunrajiah/odoopilot
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/arunrajiah/odoopilot) · [官网](https://apps.odoo.com/apps/modules/18.0/odoopilot) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/arunrajiah/odoopilot) · [官网](https://apps.odoo.com/apps/modules/18.0/odoopilot) · 个人维护
 
 **Odoo 内部团队 AI 助手：Telegram/WhatsApp 聊天操作 ERP**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arunrajiah/odoopilot 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-25", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-25", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 26, 27, 28]
 ```
 
-2026-11-12 24 → 2026-12-11 27（+3）
+2026-11-13 24 → 2026-12-12 28（+4）
 
 
 ---

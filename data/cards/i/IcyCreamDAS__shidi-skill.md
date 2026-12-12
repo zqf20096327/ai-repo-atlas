@@ -1,6 +1,6 @@
 # IcyCreamDAS/shidi-skill
 
-⭐ 15 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/IcyCreamDAS/shidi-skill) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/IcyCreamDAS/shidi-skill) · 个人维护 · 中文 README
 
 **跑在 AI IDE 里的科研工作流 skill：想法进、文件出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IcyCreamDAS/shidi-skill 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

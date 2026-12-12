@@ -44,12 +44,12 @@ Deep Learning Do It Yourself 教学站点的源码仓库：以模块形式组织
 ```mermaid
 xychart-beta
     title "dataflowr/website 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-12 65 → 2026-12-11 65（+0）
+2026-11-13 65 → 2026-12-12 65（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LucasAlegre/sumo-rl
 
-⭐ 1,106 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/LucasAlegre/sumo-rl) · [官网](https://lucasalegre.github.io/sumo-rl) · 个人维护
+⭐ 1,107 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/LucasAlegre/sumo-rl) · [官网](https://lucasalegre.github.io/sumo-rl) · 个人维护
 
 **给研究者的交通信号控制强化学习环境库（基于 SUMO）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LucasAlegre/sumo-rl 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 1102 --> 1107
-    line [1103, 1104, 1103, 1104, 1103, 1104, 1106, 1106]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 1102 --> 1108
+    line [1103, 1104, 1103, 1104, 1103, 1104, 1106, 1107]
 ```
 
-2026-11-12 1,103 → 2026-12-11 1,106（+3）
+2026-11-13 1,103 → 2026-12-12 1,107（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # zjmdong/studypal
 
-⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/zjmdong/studypal) · 个人维护 · 中文 README
+⭐ 60 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zjmdong/studypal) · 个人维护 · 中文 README
 
 **看纸面指尖指向的多模态 AI 学习辅导应用**
 
@@ -46,12 +46,12 @@ StudyPal 是面向学生作业辅导的桌面应用：摄像头检测纸面并�
 ```mermaid
 xychart-beta
     title "zjmdong/studypal 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 60
-    line [24, 37, 57, 57]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 21 --> 63
+    line [24, 37, 57, 60]
 ```
 
-2026-12-07 24 → 2026-12-11 57（+33）
+2026-12-07 24 → 2026-12-12 60（+36）
 
 
 ---

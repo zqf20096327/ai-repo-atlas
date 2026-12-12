@@ -1,6 +1,6 @@
 # pental-io/report
 
-⭐ 11 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/pental-io/report) · [官网](https://pental.io/report) · 组织维护
+⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/pental-io/report) · [官网](https://pental.io/report) · 组织维护
 
 **渗透测试团队自托管的漏洞报告编写与 PDF/Word 交付平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pental-io/report 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 12（+2）
 
 
 ---

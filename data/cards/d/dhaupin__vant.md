@@ -1,6 +1,6 @@
 # dhaupin/vant
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
 
 **面向长期运行 agent 的记忆优先操作系统与运行时**
 
@@ -47,12 +47,12 @@ Vant 是一个用 Node.js 编写的 agent OS：将 agent 的身份、目标、�
 ```mermaid
 xychart-beta
     title "dhaupin/vant 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 16（+0）
 
 
 ---

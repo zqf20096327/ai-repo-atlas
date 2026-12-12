@@ -46,12 +46,12 @@ pnpm workspace 形式的 pi coding agent 扩展合集，每个 extensions/ 下�
 ```mermaid
 xychart-beta
     title "emanuelcasco/pi-mono-extensions 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-04", "2026-12-12"]
     y-axis "stars" 109 --> 112
     line [110, 111, 110, 110]
 ```
 
-2026-11-12 110 → 2026-12-11 110（+0）
+2026-11-13 110 → 2026-12-12 110（+0）
 
 
 ---

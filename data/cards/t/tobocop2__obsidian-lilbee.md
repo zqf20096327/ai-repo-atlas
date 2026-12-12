@@ -1,6 +1,6 @@
 # tobocop2/obsidian-lilbee
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
 
 **把 Obsidian 仓库变成可对话的本地 RAG 搜索引擎的插件**
 
@@ -46,12 +46,12 @@ Obsidian 社区插件，在 Obsidian 内运行 lilbee 本地引擎：对整个 v
 ```mermaid
 xychart-beta
     title "tobocop2/obsidian-lilbee 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

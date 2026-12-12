@@ -1,6 +1,6 @@
 # open-agent-power/offer-laolao-plugin
 
-⭐ 90 · TypeScript · 推送 2026-10-10 · [GitHub](https://github.com/open-agent-power/offer-laolao-plugin) · [官网](https://offer-laolao-plugin.vercel.app) · 组织维护 · 中文 README
+⭐ 89 · TypeScript · 推送 2026-10-10 · [GitHub](https://github.com/open-agent-power/offer-laolao-plugin) · [官网](https://offer-laolao-plugin.vercel.app) · 组织维护 · 中文 README
 
 **帮求职者在招聘网站自动填写简历的 Chrome 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open-agent-power/offer-laolao-plugin 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 89 --> 91
-    line [90, 90]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 88 --> 91
+    line [90, 89]
 ```
 
-2026-11-12 90 → 2026-12-11 90（+0）
+2026-11-13 90 → 2026-12-12 89（-1）
 
 
 ---

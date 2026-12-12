@@ -1,6 +1,6 @@
 # sixb-ai/sixb
 
-⭐ 141 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sixb-ai/sixb) · [官网](https://docs.sixb.ai) · 组织维护
+⭐ 141 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sixb-ai/sixb) · [官网](https://docs.sixb.ai) · 组织维护
 
 **面向开发者与 AI agent 的 TypeScript 本体驱动应用框架**
 
@@ -45,13 +45,13 @@ Sixb 是一个 TypeScript 框架，用于构建由本体（ontology）驱动的�
 
 ```mermaid
 xychart-beta
-    title "sixb-ai/sixb 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 136 --> 142
-    line [137, 138, 139, 140, 141, 141]
+    title "sixb-ai/sixb 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 137 --> 142
+    line [138, 139, 140, 141, 141]
 ```
 
-2026-11-12 137 → 2026-12-11 141（+4）
+2026-11-13 138 → 2026-12-12 141（+3）
 
 
 ---

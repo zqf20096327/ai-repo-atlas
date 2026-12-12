@@ -1,6 +1,6 @@
 # Heybinshao/book-distiller
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Heybinshao/book-distiller) · 个人维护 · 中文 README
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Heybinshao/book-distiller) · 个人维护 · 中文 README
 
 **非技术用户的 AI 拆书 Skill：epub/pdf/md 拆成结构化知识并可整合成手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Heybinshao/book-distiller 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 26 --> 35
-    line [27, 28, 29, 30, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 26 --> 36
+    line [27, 28, 29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-12 27 → 2026-12-11 34（+7）
+2026-11-13 27 → 2026-12-12 35（+8）
 
 
 ---

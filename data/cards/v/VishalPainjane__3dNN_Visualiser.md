@@ -46,12 +46,12 @@ Web 端神经网络架构可视化工具：读取 PyTorch、ONNX、Keras/TF、Te
 ```mermaid
 xychart-beta
     title "VishalPainjane/3dNN_Visualiser 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-11 10（+0）
+2026-12-09 10 → 2026-12-12 10（+0）
 
 
 ---

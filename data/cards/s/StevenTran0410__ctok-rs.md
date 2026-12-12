@@ -45,12 +45,12 @@ sanderland/ctok 的非官方 Rust 移植，以 Python（Pyo3）与 Rust crate �
 ```mermaid
 xychart-beta
     title "StevenTran0410/ctok-rs 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-07 5 → 2026-12-11 5（+0）
+2026-12-07 5 → 2026-12-12 5（+0）
 
 
 ---

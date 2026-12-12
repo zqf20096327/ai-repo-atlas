@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "haseeb-heaven/open-agent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 277 --> 280
-    line [278, 279, 279]
+    title "haseeb-heaven/open-agent 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 278 --> 280
+    line [279, 279]
 ```
 
-2026-11-12 278 → 2026-12-11 279（+1）
+2026-11-13 279 → 2026-12-12 279（+0）
 
 
 ---

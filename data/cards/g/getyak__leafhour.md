@@ -1,6 +1,6 @@
 # getyak/leafhour
 
-⭐ 64 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
 
 **开源个人阅读 agent：在书页上提问并溯源回原文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "getyak/leafhour 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 17 --> 73
-    line [21, 64, 69, 64, 64]
+    line [21, 64, 69, 64, 69]
 ```
 
-2026-12-05 21 → 2026-12-11 64（+43）
+2026-12-05 21 → 2026-12-12 69（+48）
 
 
 ---

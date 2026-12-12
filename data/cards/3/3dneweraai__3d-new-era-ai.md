@@ -1,6 +1,6 @@
 # 3dneweraai/3d-new-era-ai
 
-⭐ 358 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
+⭐ 379 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
 
 **Rust 开源家装与户型编辑器，内置 MCP 服务器供 AI 智能体操作设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "3dneweraai/3d-new-era-ai 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 306 --> 362
-    line [310, 358, 358]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 304 --> 385
+    line [310, 358, 379]
 ```
 
-2026-12-09 310 → 2026-12-11 358（+48）
+2026-12-09 310 → 2026-12-12 379（+69）
 
 
 ---

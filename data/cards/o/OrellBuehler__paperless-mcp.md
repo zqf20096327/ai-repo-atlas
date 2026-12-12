@@ -1,6 +1,6 @@
 # OrellBuehler/paperless-mcp
 
-⭐ 34 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
 
 **把 Paperless-ngx 文档库接入 AI 助手的 MCP 服务器（126 个工具）**
 
@@ -45,12 +45,12 @@ Rust 编写的 Model Context Protocol 服务器，将 Paperless-ngx REST API 封
 ```mermaid
 xychart-beta
     title "OrellBuehler/paperless-mcp 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-12"]
     y-axis "stars" 22 --> 35
     line [23, 24, 25, 26, 29, 31, 32, 33, 34, 34]
 ```
 
-2026-11-12 23 → 2026-12-11 34（+11）
+2026-11-13 23 → 2026-12-12 34（+11）
 
 
 ---

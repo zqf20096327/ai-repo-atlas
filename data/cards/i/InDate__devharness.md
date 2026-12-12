@@ -45,12 +45,12 @@ MCP server，通过 Chrome DevTools Protocol 驱动 Chrome 与 Node.js：为 AI 
 ```mermaid
 xychart-beta
     title "InDate/devharness 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-09", "2026-12-12"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-12 19 → 2026-12-11 21（+2）
+2026-11-13 19 → 2026-12-12 21（+2）
 
 
 ---

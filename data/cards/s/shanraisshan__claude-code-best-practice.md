@@ -1,10 +1,10 @@
 # shanraisshan/claude-code-best-practice
 
-⭐ 69,790 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 69,817 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**面向开发者的 Claude Code 最佳实践与工作流编目**
+**Claude Code 用户的最佳实践与工作流知识库**
 
-收录 Claude Code 的功能概念表（Subagents、Commands、Skills、Hooks、MCP、Plugins、Memory 等）及其配置文件位置，整理 13 套社区开发工作流方法论（Research→Plan→Execute→Review→Ship 模式）、跨模型协作机制（Plugin/MCP/Router 三种桥接方式）、SKILL.md 技能集合仓库与 subagent 集合仓库列表，以及 84 条来自 Boris Cherny、Thariq 等来源的使用技巧，按 Prompting/Planning/Context 等主题分类。
+汇总 Claude Code 使用方法的知识型仓库：按概念（Subagents、Commands、Skills、Hooks、MCP、Plugins、Memory 等）给出配置位置与实践条目，收录 Command→Agent→Skill 编排工作流、13 套社区开发工作流、跨模型协作机制（Plugin/MCP/Router）、技能与子代理清单仓库索引，以及 84 条来自 Boris Cherny、Thariq 等来源的使用技巧。内容持续随 Claude Code 版本更新，面向使用 Claude Code 进行工程开发的用户。
 
 ## 筛选速览
 
@@ -26,40 +26,39 @@
 
 ## 能力要点
 
-- Claude Code 功能概念表：Subagents/Commands/Skills/Hooks/MCP 等的配置位置
-- 13 套社区工作流方法论汇总，统一为 Research→Plan→Execute→Review→Ship 模式
-- 跨模型协作三种机制：Plugin、MCP、Router（含 claude-code-router 等工具表）
-- 84 条使用技巧按主题分类（Prompting/Planning/Context 等）
+- 按概念分类的 Claude Code 配置位置与实践清单（Agents/Commands/Skills/Hooks/MCP 等）
+- 收录 Command → Agent → Skill 编排工作流的实现说明
+- 跨模型协作三种机制：Plugin、MCP、Router，并列举路由工具
+- 84 条来源标注的提示、规划、上下文管理技巧
 
 ## 适用场景
 
-- 上手 Claude Code 时查阅各功能的概念与配置位置
-- 为团队挑选一套社区验证的 agent 工作流方法论
-- 配置 Claude Code 调用其他模型（Codex、Gemini、本地模型）
-- 学习上下文管理与子代理使用等实操技巧
+- 学习 Claude Code 的子代理、技能、钩子等特性的配置方式
+- 为自己的开发流程挑选一套社区工作流方法论
+- 让 Claude Code 与其他模型（如 Codex、Ollama 本地模型）协作开发
 
 ## 场景标签
 
-`编码 Agent` `精选清单` · 领域:编码与开发
+`编码 Agent` `教程课程` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L20: ## 🧠 CONCEPTS
-> L100: All major workflows converge on the same architectural pattern: **Research → Plan → Execute → Review → Ship**
+> L83: See orchestration-workflow for implementation details of **Command** → **Agent** → **Skill** pattern.
 > L178: ## 💡 TIPS AND TRICKS (84)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "shanraisshan/claude-code-best-practice 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 68926 --> 69868
-    line [69004, 69038, 69059, 69081, 69114, 69167, 69210, 69232, 69266, 69290, 69315, 69362, 69411, 69442, 69463, 69474, 69510, 69557, 69607, 69634, 69657, 69677, 69708, 69735, 69790, 69790]
+    title "shanraisshan/claude-code-best-practice 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 68961 --> 69894
+    line [69038, 69059, 69081, 69114, 69167, 69210, 69232, 69266, 69290, 69315, 69362, 69411, 69442, 69463, 69474, 69510, 69557, 69607, 69634, 69657, 69677, 69708, 69735, 69790, 69817]
 ```
 
-2026-11-12 69,004 → 2026-12-11 69,790（+786）
+2026-11-13 69,038 → 2026-12-12 69,817（+779）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `090352abe553` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8c7df26246a2` · [字段定义](../../DATASET.md)*

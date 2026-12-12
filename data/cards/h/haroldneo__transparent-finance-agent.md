@@ -1,6 +1,6 @@
 # haroldneo/transparent-finance-agent
 
-⭐ 90 · TypeScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/haroldneo/transparent-finance-agent) · [官网](https://transparent-finance-agent.harold1998z.chatgpt.site) · 个人维护 · 中文 README
+⭐ 91 · TypeScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/haroldneo/transparent-finance-agent) · [官网](https://transparent-finance-agent.harold1998z.chatgpt.site) · 个人维护 · 中文 README
 
 **面向一人公司的财务报税 Agent：票据记账、分析与报税闭环**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "haroldneo/transparent-finance-agent 星数(近 20 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 29 --> 95
-    line [34, 39, 43, 44, 46, 48, 51, 58, 66, 67, 71, 75, 77, 78, 83, 86, 87, 88, 90, 90]
+    title "haroldneo/transparent-finance-agent 星数(近 19 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 34 --> 96
+    line [39, 43, 44, 46, 48, 51, 58, 66, 67, 71, 75, 77, 78, 83, 86, 87, 88, 90, 91]
 ```
 
-2026-11-12 34 → 2026-12-11 90（+56）
+2026-11-13 39 → 2026-12-12 91（+52）
 
 
 ---

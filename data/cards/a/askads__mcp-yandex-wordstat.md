@@ -1,6 +1,6 @@
 # askads/mcp-yandex-wordstat
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/askads/mcp-yandex-wordstat) · [官网](https://www.npmjs.com/package/mcp-yandex-wordstat) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/askads/mcp-yandex-wordstat) · [官网](https://www.npmjs.com/package/mcp-yandex-wordstat) · 组织维护
 
 **把 Yandex Wordstat 搜索需求数据接入 AI 应用的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "askads/mcp-yandex-wordstat 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 14
     line [10, 11, 13, 13]
 ```
 
-2026-11-25 10 → 2026-12-11 13（+3）
+2026-11-25 10 → 2026-12-12 13（+3）
 
 
 ---

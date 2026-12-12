@@ -1,6 +1,6 @@
 # turtlesoupy/this-word-does-not-exist
 
-⭐ 1,023 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/turtlesoupy/this-word-does-not-exist) · [官网](https://www.thisworddoesnotexist.com) · 个人维护
+⭐ 1,024 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/turtlesoupy/this-word-does-not-exist) · [官网](https://www.thisworddoesnotexist.com) · 个人维护
 
 **训练 GPT-2 变体从零生成虚构单词、定义与例句**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "turtlesoupy/this-word-does-not-exist 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-06", "2026-12-11"]
+    title "turtlesoupy/this-word-does-not-exist 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-06", "2026-12-12"]
     y-axis "stars" 1021 --> 1025
-    line [1024, 1023, 1022, 1023, 1023]
+    line [1023, 1022, 1023, 1024]
 ```
 
-2026-11-12 1,024 → 2026-12-11 1,023（-1）
+2026-11-13 1,023 → 2026-12-12 1,024（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/TypeAgent
 
-⭐ 755 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/TypeAgent) · 组织维护
+⭐ 754 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/TypeAgent) · 组织维护
 
 **微软的示例代码：用 LLM 构建统一自然语言个人 agent 架构**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/TypeAgent 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-07", "2026-12-11"]
+    title "microsoft/TypeAgent 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-07", "2026-12-12"]
     y-axis "stars" 750 --> 757
-    line [752, 751, 752, 753, 755, 756, 755, 755]
+    line [751, 752, 753, 755, 756, 755, 754]
 ```
 
-2026-11-12 752 → 2026-12-11 755（+3）
+2026-11-13 751 → 2026-12-12 754（+3）
 
 
 ---

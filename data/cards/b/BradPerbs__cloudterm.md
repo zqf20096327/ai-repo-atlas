@@ -1,6 +1,6 @@
 # BradPerbs/cloudterm
 
-⭐ 74 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/BradPerbs/cloudterm) · [官网](https://cloudblast.io/terminal) · 组织维护 · 中文 README
+⭐ 76 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/BradPerbs/cloudterm) · [官网](https://cloudblast.io/terminal) · 组织维护 · 中文 README
 
 **集成 AI agent 的多协议终端：SSH/SFTP/Telnet/RDP 同窗**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BradPerbs/cloudterm 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 70 --> 75
-    line [72, 71, 72, 73, 74, 74]
+    title "BradPerbs/cloudterm 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 70 --> 77
+    line [71, 72, 73, 74, 76]
 ```
 
-2026-11-12 72 → 2026-12-11 74（+2）
+2026-11-13 71 → 2026-12-12 76（+5）
 
 
 ---

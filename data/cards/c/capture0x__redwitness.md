@@ -1,6 +1,6 @@
 # capture0x/redwitness
 
-⭐ 159 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
+⭐ 165 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
 
 **给 LLM 应用做渗透测试的 AI 安全平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "capture0x/redwitness 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 174
-    line [7, 39, 74, 121, 136, 146, 148, 151, 159, 159]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 180
+    line [7, 39, 74, 121, 136, 146, 148, 151, 159, 165]
 ```
 
-2026-11-30 7 → 2026-12-11 159（+152）
+2026-11-30 7 → 2026-12-12 165（+158）
 
 
 ---

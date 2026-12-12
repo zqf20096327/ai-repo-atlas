@@ -1,6 +1,6 @@
 # casama-ai/casama
 
-⭐ 8 · Dart · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/casama-ai/casama) · [官网](https://casama.ai) · 组织维护
+⭐ 8 · Dart · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/casama-ai/casama) · [官网](https://casama.ai) · 组织维护
 
 **开源自托管 AI Agent 平台：每个机器人配独立沙箱 Linux 电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "casama-ai/casama 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 9
     line [5, 7, 8, 8]
 ```
 
-2026-12-04 5 → 2026-12-11 8（+3）
+2026-12-04 5 → 2026-12-12 8（+3）
 
 
 ---

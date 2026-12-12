@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thecoder8890/forward-deployed-engineer-roadmap 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-12-10 97 → 2026-12-11 97（+0）
+2026-12-10 97 → 2026-12-12 97（+0）
 
 
 ---

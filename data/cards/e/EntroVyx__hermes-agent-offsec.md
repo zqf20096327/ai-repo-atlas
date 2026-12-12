@@ -1,6 +1,6 @@
 # EntroVyx/hermes-agent-offsec
 
-⭐ 11 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/EntroVyx/hermes-agent-offsec) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/EntroVyx/hermes-agent-offsec) · 个人维护
 
 **面向授权渗透测试与漏洞赏金的 AI 安全操作 agent**
 
@@ -47,12 +47,12 @@ HERMES-AGENT 的进攻性安全分支，将原通用个人 AI agent 的多面基
 ```mermaid
 xychart-beta
     title "EntroVyx/hermes-agent-offsec 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

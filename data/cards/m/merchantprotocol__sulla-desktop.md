@@ -1,6 +1,6 @@
 # merchantprotocol/sulla-desktop
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/merchantprotocol/sulla-desktop) · [官网](https://sulladesktop.com) · 组织维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/merchantprotocol/sulla-desktop) · [官网](https://sulladesktop.com) · 组织维护
 
 **运行在本机的 AI 执行助理桌面应用，按自然语言构建并定时运行自动化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "merchantprotocol/sulla-desktop 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-25", "2026-12-11"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "merchantprotocol/sulla-desktop 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-12 13 → 2026-12-11 15（+2）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

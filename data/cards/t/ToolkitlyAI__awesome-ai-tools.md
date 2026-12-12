@@ -1,6 +1,6 @@
 # ToolkitlyAI/awesome-ai-tools
 
-⭐ 37 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ToolkitlyAI/awesome-ai-tools) · [官网](https://www.toolkitly.com) · 组织维护
+⭐ 37 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ToolkitlyAI/awesome-ai-tools) · [官网](https://www.toolkitly.com) · 组织维护
 
 **650+ AI 工具分类目录，按类别浏览与社区投稿**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ToolkitlyAI/awesome-ai-tools 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-12 36 → 2026-12-11 37（+1）
+2026-11-13 36 → 2026-12-12 37（+1）
 
 
 ---

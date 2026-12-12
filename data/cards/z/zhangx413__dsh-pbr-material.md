@@ -46,12 +46,12 @@ DeepSeek Harness 的插件，把一张表面照片转换为一套可平铺 PBR �
 ```mermaid
 xychart-beta
     title "zhangx413/dsh-pbr-material 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 12（+0）
 
 
 ---

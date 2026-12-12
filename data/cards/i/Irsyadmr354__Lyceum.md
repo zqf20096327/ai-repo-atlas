@@ -1,6 +1,6 @@
 # Irsyadmr354/Lyceum
 
-⭐ 118 · 推送 2026-12-09 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
+⭐ 118 · 推送 2026-12-11 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
 **145 行的模型无关系统提示词文件，粘贴即用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Irsyadmr354/Lyceum 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 112 --> 119
     line [113, 114, 115, 118, 118]
 ```
 
-2026-12-04 113 → 2026-12-11 118（+5）
+2026-12-04 113 → 2026-12-12 118（+5）
 
 
 ---

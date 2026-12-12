@@ -1,6 +1,6 @@
 # fchangjun/AI-Zero-Token
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fchangjun/AI-Zero-Token) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fchangjun/AI-Zero-Token) · 个人维护 · 中文 README
 
 **本地 OpenAI 兼容网关：把 ChatGPT/Codex OAuth 账号转成本地 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fchangjun/AI-Zero-Token 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-12 29 → 2026-12-11 29（+0）
+2026-11-13 29 → 2026-12-12 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AliAkrami1375/Li-Translate
 
-⭐ 26 · Vue · 推送 2026-07-19 · [GitHub](https://github.com/AliAkrami1375/Li-Translate) · [官网](https://dibachain.ir/) · 个人维护
+⭐ 25 · Vue · 推送 2026-07-19 · [GitHub](https://github.com/AliAkrami1375/Li-Translate) · [官网](https://dibachain.ir/) · 个人维护
 
 **自托管的 AI 视频字幕生成与多语言翻译工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AliAkrami1375/Li-Translate 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 25 --> 43
-    line [41, 42, 34, 28, 27, 26, 26]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 24 --> 43
+    line [41, 42, 34, 28, 27, 26, 25]
 ```
 
-2026-11-12 41 → 2026-12-11 26（-15）
+2026-11-13 41 → 2026-12-12 25（-16）
 
 
 ---

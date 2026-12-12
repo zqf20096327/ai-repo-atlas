@@ -44,13 +44,13 @@ Stability-AI 维护的音乐/音频生成模型评测工具：将既有序列适
 
 ```mermaid
 xychart-beta
-    title "Stability-AI/stable-audio-metrics 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 304 --> 308
-    line [305, 306, 307, 307]
+    title "Stability-AI/stable-audio-metrics 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 305 --> 308
+    line [306, 307, 307]
 ```
 
-2026-11-12 305 → 2026-12-11 307（+2）
+2026-11-13 306 → 2026-12-12 307（+1）
 
 
 ---

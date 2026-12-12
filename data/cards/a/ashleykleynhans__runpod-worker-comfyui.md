@@ -46,12 +46,12 @@ RunPod Serverless worker 源码，通过 ComfyUI API 执行 Stable Diffusion 推
 ```mermaid
 xychart-beta
     title "ashleykleynhans/runpod-worker-comfyui 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 23（+0）
 
 
 ---

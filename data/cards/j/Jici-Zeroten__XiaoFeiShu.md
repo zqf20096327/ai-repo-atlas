@@ -1,6 +1,6 @@
 # Jici-Zeroten/XiaoFeiShu
 
-⭐ 535 · 推送 2026-08-01 · [GitHub](https://github.com/Jici-Zeroten/XiaoFeiShu) · [官网](https://jici-zeroten.github.io/XiaoFeiShu/) · 组织维护 · 中文 README
+⭐ 538 · 推送 2026-08-01 · [GitHub](https://github.com/Jici-Zeroten/XiaoFeiShu) · [官网](https://jici-zeroten.github.io/XiaoFeiShu/) · 组织维护 · 中文 README
 
 **面向小红书运营者的账号自动化运营软件（已结项）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jici-Zeroten/XiaoFeiShu 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 532 --> 536
-    line [535, 534, 533, 534, 535, 535]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 532 --> 539
+    line [535, 534, 533, 534, 535, 538]
 ```
 
-2026-11-12 535 → 2026-12-11 535（+0）
+2026-11-13 535 → 2026-12-12 538（+3）
 
 
 ---

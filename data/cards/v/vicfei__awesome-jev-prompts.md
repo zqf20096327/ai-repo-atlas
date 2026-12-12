@@ -1,6 +1,6 @@
 # vicfei/awesome-jev-prompts
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
 
 **Jev 类型化决策模型的提问模式与校准笔记策展清单**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vicfei/awesome-jev-prompts 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 12 --> 19
-    line [13, 14, 15, 16, 17, 18, 18]
+    title "vicfei/awesome-jev-prompts 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18, 18]
 ```
 
-2026-11-12 13 → 2026-12-11 18（+5）
+2026-11-13 14 → 2026-12-12 18（+4）
 
 
 ---

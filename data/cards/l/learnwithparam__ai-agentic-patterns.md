@@ -1,6 +1,6 @@
 # learnwithparam/ai-agentic-patterns
 
-⭐ 37 · Python · 推送 2026-12-09 · [GitHub](https://github.com/learnwithparam/ai-agentic-patterns) · [官网](https://www.learnwithparam.com/ai-bootcamp) · 个人维护
+⭐ 37 · Python · 推送 2026-12-10 · [GitHub](https://github.com/learnwithparam/ai-agentic-patterns) · [官网](https://www.learnwithparam.com/ai-bootcamp) · 个人维护
 
 **面向开发者的 AI 智能体模式动手实验教程集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "learnwithparam/ai-agentic-patterns 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-12 37 → 2026-12-11 37（+0）
+2026-11-13 37 → 2026-12-12 37（+0）
 
 
 ---

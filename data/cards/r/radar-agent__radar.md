@@ -1,6 +1,6 @@
 # radar-agent/radar
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/radar-agent/radar) · [官网](https://radar-agent.dev) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/radar-agent/radar) · [官网](https://radar-agent.dev) · 组织维护
 
 **编排多个编码 AI agent 接管开发任务的本地工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "radar-agent/radar 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

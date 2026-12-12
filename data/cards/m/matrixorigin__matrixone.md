@@ -1,6 +1,6 @@
 # matrixorigin/matrixone
 
-⭐ 2,072 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/matrixorigin/matrixone) · [官网](https://docs.matrixorigin.cn/mo/en/) · 组织维护 · 中文 README
+⭐ 2,071 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/matrixorigin/matrixone) · [官网](https://docs.matrixorigin.cn/mo/en/) · 组织维护 · 中文 README
 
 **面向 AI 应用的 MySQL 兼容 HTAP 数据库，内置向量与全文搜索**
 
@@ -46,12 +46,12 @@ MatrixOne 是单引擎超融合的 HTAP 数据库，在同一系统内提供 OLT
 ```mermaid
 xychart-beta
     title "matrixorigin/matrixone 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2064 --> 2073
-    line [2065, 2066, 2067, 2068, 2069, 2070, 2072, 2072]
+    line [2065, 2066, 2067, 2068, 2069, 2070, 2072, 2071]
 ```
 
-2026-11-12 2,065 → 2026-12-11 2,072（+7）
+2026-11-13 2,065 → 2026-12-12 2,071（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Semantic-Infrastructure-Lab/reveal
 
-⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Semantic-Infrastructure-Lab/reveal) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Semantic-Infrastructure-Lab/reveal) · 组织维护
 
 **供 AI agent 与工程师渐进式查看代码库结构的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Semantic-Infrastructure-Lab/reveal 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 12（+0）
 
 
 ---

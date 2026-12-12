@@ -46,12 +46,12 @@ MovingPandas 团队维护的 Python 机器学习框架，面向移动/轨迹数�
 ```mermaid
 xychart-beta
     title "movingpandas/mobiml 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

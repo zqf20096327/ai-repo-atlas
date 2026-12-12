@@ -1,6 +1,6 @@
 # Giordyfish/evokai
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Giordyfish/evokai) · [官网](https://giordyfish.github.io/evokai/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Giordyfish/evokai) · [官网](https://giordyfish.github.io/evokai/) · 个人维护
 
 **给产品内置受治理 AI 助手的开源后端服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Giordyfish/evokai 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 3（+0）
 
 
 ---

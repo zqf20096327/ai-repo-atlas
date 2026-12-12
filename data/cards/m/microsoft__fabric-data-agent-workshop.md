@@ -1,6 +1,6 @@
 # microsoft/fabric-data-agent-workshop
 
-⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/fabric-data-agent-workshop) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/fabric-data-agent-workshop) · 组织维护
 
 **面向数据分析从业者的 Fabric Data Agent 动手工作坊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/fabric-data-agent-workshop 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-10 11 → 2026-12-11 11（+0）
+2026-12-10 11 → 2026-12-12 12（+1）
 
 
 ---

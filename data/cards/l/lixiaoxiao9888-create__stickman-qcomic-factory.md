@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/stickman-qcomic-factory
 
-⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lixiaoxiao9888-create/stickman-qcomic-factory) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lixiaoxiao9888-create/stickman-qcomic-factory) · 个人维护 · 中文 README
 
 **给小说作者/漫剧创作者：把小说原文转成条漫逐格生图提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lixiaoxiao9888-create/stickman-qcomic-factory 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 7（+3）
 
 
 ---

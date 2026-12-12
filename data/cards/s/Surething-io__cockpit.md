@@ -1,6 +1,6 @@
 # Surething-io/cockpit
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 个人维护 · 中文 README
 
 **面向开发者的开源 Claude Code GUI，支持多 LLM 引擎与多项目并行会话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Surething-io/cockpit 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 45 --> 50
-    line [46, 48, 49, 49]
+    title "Surething-io/cockpit 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 47 --> 50
+    line [48, 49, 49]
 ```
 
-2026-11-12 46 → 2026-12-11 49（+3）
+2026-11-13 48 → 2026-12-12 49（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # termly-dev/termly-cli
 
-⭐ 321 · JavaScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/termly-dev/termly-cli) · [官网](https://termly.dev) · 组织维护
+⭐ 322 · JavaScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/termly-dev/termly-cli) · [官网](https://termly.dev) · 组织维护
 
 **从手机远程访问终端 AI 编码助手的 CLI 通道，端到端加密**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "termly-dev/termly-cli 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 319 --> 322
-    line [320, 321, 321]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 319 --> 323
+    line [320, 321, 322]
 ```
 
-2026-11-12 320 → 2026-12-11 321（+1）
+2026-11-13 320 → 2026-12-12 322（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sunrainyg/RandOpt
 
-⭐ 660 · Python · 推送 2026-11-22 · [GitHub](https://github.com/sunrainyg/RandOpt) · 个人维护
+⭐ 659 · Python · 推送 2026-11-22 · [GitHub](https://github.com/sunrainyg/RandOpt) · 个人维护
 
 **ICML 2026 论文 RandOpt 官方代码：围绕预训练权重的多样任务专家后训练方法**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sunrainyg/RandOpt 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-12-02", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 657 --> 661
-    line [658, 659, 660, 659, 660, 660]
+    title "sunrainyg/RandOpt 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-02", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 658 --> 661
+    line [659, 660, 659, 660, 659]
 ```
 
-2026-11-12 658 → 2026-12-11 660（+2）
+2026-11-13 659 → 2026-12-12 659（+0）
 
 
 ---

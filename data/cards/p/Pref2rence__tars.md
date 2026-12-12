@@ -1,6 +1,6 @@
 # Pref2rence/tars
 
-⭐ 3 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Pref2rence/tars) · [官网](tars.inceptae.com) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Pref2rence/tars) · [官网](tars.inceptae.com) · 个人维护
 
 **面向终端与脚本用户的单二进制终端 AI 编码代理**
 
@@ -45,12 +45,12 @@ Rust 编写的终端 AI 代理，以单一原生二进制发布，无需 Node.js
 ```mermaid
 xychart-beta
     title "Pref2rence/tars 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

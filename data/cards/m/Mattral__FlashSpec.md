@@ -1,6 +1,6 @@
 # Mattral/FlashSpec
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
 
 **无损投机解码库：加速 HuggingFace 因果语言模型的单请求推理**
 
@@ -45,12 +45,12 @@ Python 库，包裹已有的 HuggingFace 因果语言模型与共享 tokenizer �
 ```mermaid
 xychart-beta
     title "Mattral/FlashSpec 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 16 --> 23
-    line [17, 22, 22]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 16 --> 27
+    line [17, 22, 26]
 ```
 
-2026-11-12 17 → 2026-12-11 22（+5）
+2026-11-13 17 → 2026-12-12 26（+9）
 
 
 ---

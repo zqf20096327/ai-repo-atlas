@@ -1,6 +1,6 @@
 # Narrator-AI/NarratorAI
 
-⭐ 250 · TypeScript · NOASSERTION · 推送 2026-07-06 · [GitHub](https://github.com/Narrator-AI/NarratorAI) · [官网](https://ai.jieshuo.cn/) · 组织维护 · 中文 README
+⭐ 251 · TypeScript · NOASSERTION · 推送 2026-07-06 · [GitHub](https://github.com/Narrator-AI/NarratorAI) · [官网](https://ai.jieshuo.cn/) · 组织维护 · 中文 README
 
 **视频翻译与字幕处理平台：字幕提取、擦除、翻译、压制一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Narrator-AI/NarratorAI 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 249 --> 251
-    line [250, 250]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 249 --> 252
+    line [250, 251]
 ```
 
-2026-11-12 250 → 2026-12-11 250（+0）
+2026-11-13 250 → 2026-12-12 251（+1）
 
 
 ---

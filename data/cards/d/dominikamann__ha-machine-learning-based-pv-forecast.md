@@ -1,6 +1,6 @@
 # dominikamann/ha-machine-learning-based-pv-forecast
 
-⭐ 13 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) · 个人维护
 
 **从自有发电历史学习的 Home Assistant 光伏发电量预测集成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dominikamann/ha-machine-learning-based-pv-forecast 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-12"]
     y-axis "stars" 4 --> 14
     line [5, 6, 7, 8, 9, 11, 12, 13, 13]
 ```
 
-2026-11-12 5 → 2026-12-11 13（+8）
+2026-11-13 5 → 2026-12-12 13（+8）
 
 
 ---

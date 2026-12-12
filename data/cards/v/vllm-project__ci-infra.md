@@ -1,6 +1,6 @@
 # vllm-project/ci-infra
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vllm-project/ci-infra) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/ci-infra) · 组织维护
 
 **为 vLLM 项目 CI 与性能基准提供基础设施代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vllm-project/ci-infra 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 63 --> 70
     line [64, 65, 66, 68, 69, 69]
 ```
 
-2026-11-12 64 → 2026-12-11 69（+5）
+2026-11-13 64 → 2026-12-12 69（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # pixelinfinito/rio
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pixelinfinito/rio) · [官网](https://getrio.dev) · 组织维护
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pixelinfinito/rio) · [官网](https://getrio.dev) · 组织维护
 
 **终端优先的开源 AI 代码审查 CLI 与 TUI**
 
@@ -47,12 +47,12 @@ Rio 在终端中运行分阶段代码审查流水线：默认本地执行确定�
 ```mermaid
 xychart-beta
     title "pixelinfinito/rio 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-11 4（+0）
+2026-12-04 4 → 2026-12-12 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iannini25/open-security-agent
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/iannini25/open-security-agent) · [官网](https://opensec.bernardoiannini.com/) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/iannini25/open-security-agent) · [官网](https://opensec.bernardoiannini.com/) · 个人维护
 
 **给编码 AI agent 用的开源安全审查插件与 CLI 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iannini25/open-security-agent 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 3 --> 10
+    line [4, 7, 9]
 ```
 
-2026-12-06 4 → 2026-12-11 7（+3）
+2026-12-06 4 → 2026-12-12 9（+5）
 
 
 ---

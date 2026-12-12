@@ -1,6 +1,6 @@
 # XuexGao/free-llm-router
 
-⭐ 81 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/XuexGao/free-llm-router) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/XuexGao/free-llm-router) · 个人维护 · 中文 README
 
 **把 15 家供应商账号池聚合成一个 OpenAI/Anthropic 兼容 API 的网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XuexGao/free-llm-router 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-12-10 81 → 2026-12-11 81（+0）
+2026-12-10 81 → 2026-12-12 82（+1）
 
 
 ---

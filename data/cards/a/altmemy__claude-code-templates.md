@@ -1,6 +1,6 @@
 # altmemy/claude-code-templates
 
-⭐ 25 · Shell · 推送 2026-03-26 · [GitHub](https://github.com/altmemy/claude-code-templates) · 个人维护 · 中文 README
+⭐ 26 · Shell · 推送 2026-03-26 · [GitHub](https://github.com/altmemy/claude-code-templates) · 个人维护 · 中文 README
 
 **面向 Claude Code 的三套项目模板，内置 agents/skills/rules/hooks**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "altmemy/claude-code-templates 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 25（+0）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

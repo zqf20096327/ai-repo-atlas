@@ -1,6 +1,6 @@
 # FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2) · 个人维护 · 中文 README
 
 **面向32-48G家用机的中文写作/RP剪枝量化GGUF模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 8
     line [5, 6, 7, 7]
 ```
 
-2026-12-04 5 → 2026-12-11 7（+2）
+2026-12-04 5 → 2026-12-12 7（+2）
 
 
 ---

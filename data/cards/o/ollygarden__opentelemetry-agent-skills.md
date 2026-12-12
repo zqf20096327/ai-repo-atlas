@@ -1,6 +1,6 @@
 # ollygarden/opentelemetry-agent-skills
 
-⭐ 130 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ollygarden/opentelemetry-agent-skills) · [官网](https://ollygarden.com/resources/agent-skills) · 组织维护
+⭐ 131 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ollygarden/opentelemetry-agent-skills) · [官网](https://ollygarden.com/resources/agent-skills) · 组织维护
 
 **给 AI 编码代理提供 OpenTelemetry 知识的技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ollygarden/opentelemetry-agent-skills 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 125 --> 131
-    line [126, 127, 128, 130, 130]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 125 --> 132
+    line [126, 127, 128, 130, 131]
 ```
 
-2026-11-12 126 → 2026-12-11 130（+4）
+2026-11-13 126 → 2026-12-12 131（+5）
 
 
 ---

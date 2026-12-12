@@ -1,6 +1,6 @@
 # langchain-ai/agent-protocol
 
-⭐ 704 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/agent-protocol) · [官网](https://langchain-ai.github.io/agent-protocol/api.html) · 组织维护
+⭐ 706 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/agent-protocol) · [官网](https://langchain-ai.github.io/agent-protocol/api.html) · 组织维护
 
 **框架无关的 LLM agent 生产服务 API 协议规范**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/agent-protocol 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 696 --> 705
-    line [697, 698, 700, 701, 703, 704, 704]
+    title "langchain-ai/agent-protocol 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 697 --> 707
+    line [698, 700, 701, 703, 704, 706]
 ```
 
-2026-11-12 697 → 2026-12-11 704（+7）
+2026-11-13 698 → 2026-12-12 706（+8）
 
 
 ---

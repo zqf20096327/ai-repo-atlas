@@ -1,6 +1,6 @@
 # EliasOenal/term-cli
 
-⭐ 105 · Python · BSD-3-Clause-Clear · 推送 2026-08-04 · [GitHub](https://github.com/EliasOenal/term-cli) · 个人维护
+⭐ 106 · Python · BSD-3-Clause-Clear · 推送 2026-08-04 · [GitHub](https://github.com/EliasOenal/term-cli) · 个人维护
 
 **让 AI agent 运行交互式终端程序的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EliasOenal/term-cli 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 102 --> 106
-    line [103, 104, 105, 105]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 102 --> 107
+    line [103, 104, 105, 106]
 ```
 
-2026-11-12 103 → 2026-12-11 105（+2）
+2026-11-13 103 → 2026-12-12 106（+3）
 
 
 ---

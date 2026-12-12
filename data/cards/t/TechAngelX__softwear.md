@@ -1,6 +1,6 @@
 # TechAngelX/softwear
 
-⭐ 11 · JavaScript · 推送 2026-06-13 · [GitHub](https://github.com/TechAngelX/softwear) · [官网](https://softwear.techangelx.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器端实时虚拟试穿平台：摄像头捕捉动作并叠加 3D 数字服装**
 

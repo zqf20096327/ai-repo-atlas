@@ -1,6 +1,6 @@
 # KimJeju/cpguard
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/KimJeju/cpguard) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/KimJeju/cpguard) · 个人维护
 
 **离线 CPG 污点分析 SAST 工具：扫描到审计报告一站式交付**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KimJeju/cpguard 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-12 24 → 2026-12-11 25（+1）
+2026-11-13 24 → 2026-12-12 25（+1）
 
 
 ---

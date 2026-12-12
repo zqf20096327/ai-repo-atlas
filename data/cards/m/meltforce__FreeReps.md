@@ -1,6 +1,6 @@
 # meltforce/FreeReps
 
-⭐ 31 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/meltforce/FreeReps) · [官网](https://freereps.meltforce.org/) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/meltforce/FreeReps) · [官网](https://freereps.meltforce.org/) · 个人维护
 
 **自托管健康数据服务器：聚合多源数据并以 MCP 接口供 LLM 查询**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "meltforce/FreeReps 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 23 --> 32
-    line [24, 25, 27, 28, 30, 31, 31]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 23 --> 33
+    line [24, 25, 27, 28, 30, 31, 32]
 ```
 
-2026-11-12 24 → 2026-12-11 31（+7）
+2026-11-13 24 → 2026-12-12 32（+8）
 
 
 ---

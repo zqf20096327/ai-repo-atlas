@@ -1,6 +1,6 @@
 # tokenprice-cc/ai-coding-prices
 
-⭐ 5 · JavaScript · 推送 2026-12-09 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 组织维护 · 中文 README
 
 **API 中转站每日比价榜：帮 AI 编程用户找低价通道**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tokenprice-cc/ai-coding-prices 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-11-29 3 → 2026-12-11 5（+2）
+2026-11-29 3 → 2026-12-12 5（+2）
 
 
 ---

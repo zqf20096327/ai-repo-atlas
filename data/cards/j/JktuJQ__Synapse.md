@@ -1,6 +1,6 @@
 # JktuJQ/Synapse
 
-⭐ 11 · Haskell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JktuJQ/Synapse) · 个人维护
+⭐ 11 · Haskell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JktuJQ/Synapse) · 个人维护
 
 **纯 Haskell 的机器学习库：构建与训练神经网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JktuJQ/Synapse 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

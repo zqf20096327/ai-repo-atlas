@@ -1,6 +1,6 @@
 # KyaniteHQ/threadsift
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/KyaniteHQ/threadsift) · 组织维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/KyaniteHQ/threadsift) · 组织维护
 
 **自托管的个人阅读库：贴入链接，agent 提炼要点并生成小型 wiki**
 
@@ -47,12 +47,12 @@ Threadsift 是一个可自行部署的阅读库应用：用户贴入保存的链
 ```mermaid
 xychart-beta
     title "KyaniteHQ/threadsift 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-11 4（+0）
+2026-12-09 4 → 2026-12-12 4（+0）
 
 
 ---

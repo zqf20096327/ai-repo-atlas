@@ -1,6 +1,6 @@
 # PunGrumpy/logixlysia
 
-⭐ 277 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
+⭐ 277 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
 
 **ElysiaJS 应用的日志插件：记录请求并支持多后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PunGrumpy/logixlysia 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 275 --> 278
     line [276, 277, 277]
 ```
 
-2026-11-12 276 → 2026-12-11 277（+1）
+2026-11-13 276 → 2026-12-12 277（+1）
 
 
 ---

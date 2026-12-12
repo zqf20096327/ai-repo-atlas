@@ -1,6 +1,6 @@
 # HeZeBang/keybearer
 
-⭐ 16 · Rust · 推送 2026-06-12 · [GitHub](https://github.com/HeZeBang/keybearer) · 个人维护 · 中文 README
+⭐ 17 · Rust · 推送 2026-06-12 · [GitHub](https://github.com/HeZeBang/keybearer) · 个人维护 · 中文 README
 
 **SSH 凭据转发工具：LLM API Key 留本地，远端安全使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HeZeBang/keybearer 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # roboflow/maestro
 
-⭐ 2,696 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/roboflow/maestro) · [官网](https://maestro.roboflow.com) · 组织维护
+⭐ 2,697 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/roboflow/maestro) · [官网](https://maestro.roboflow.com) · 组织维护
 
 **多模态视觉语言模型（Florence-2/PaliGemma 2/Qwen2.5-VL）微调工具**
 
@@ -45,12 +45,12 @@ Roboflow 维护的多模态模型微调工具：封装配置、数据加载、�
 ```mermaid
 xychart-beta
     title "roboflow/maestro 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-27", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 2694 --> 2697
-    line [2695, 2696, 2695, 2696, 2696]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-27", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 2694 --> 2698
+    line [2695, 2696, 2695, 2696, 2697]
 ```
 
-2026-11-12 2,695 → 2026-12-11 2,696（+1）
+2026-11-13 2,695 → 2026-12-12 2,697（+2）
 
 
 ---

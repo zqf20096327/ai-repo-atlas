@@ -1,6 +1,6 @@
 # The-17/agentsecrets
 
-⭐ 203 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/The-17/agentsecrets) · [官网](https://agentsecrets.tech) · 个人维护
+⭐ 203 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/The-17/agentsecrets) · [官网](https://agentsecrets.tech) · 个人维护
 
 **面向 AI agent 的零知识凭证基础设施：agent 只引用键名不接触明文**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-17/agentsecrets 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 196 --> 204
-    line [197, 198, 200, 201, 202, 203, 203]
+    title "The-17/agentsecrets 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 197 --> 204
+    line [198, 200, 201, 202, 203, 203]
 ```
 
-2026-11-12 197 → 2026-12-11 203（+6）
+2026-11-13 198 → 2026-12-12 203（+5）
 
 
 ---

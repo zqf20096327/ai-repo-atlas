@@ -46,13 +46,13 @@ Docker 容器形式的 CLI 环境，集成可执行文件分析器、加壳检�
 
 ```mermaid
 xychart-beta
-    title "packing-box/docker-packing-box 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "packing-box/docker-packing-box 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-12 69 → 2026-12-11 70（+1）
+2026-11-13 70 → 2026-12-12 70（+0）
 
 
 ---

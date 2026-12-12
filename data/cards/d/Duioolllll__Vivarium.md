@@ -1,6 +1,6 @@
 # Duioolllll/Vivarium
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Duioolllll/Vivarium) · 个人维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Duioolllll/Vivarium) · 个人维护 · 中文 README
 
 **为并行 AI 编码代理做内存预留与准入控制的 Linux/WSL2 守护进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Duioolllll/Vivarium 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 5（+1）
 
 
 ---

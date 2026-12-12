@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AliceLJY/telegram-ai-bridge 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "AliceLJY/telegram-ai-bridge 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-12 16 → 2026-12-11 18（+2）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

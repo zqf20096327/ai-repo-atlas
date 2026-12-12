@@ -1,6 +1,6 @@
 # google-deepmind/gemini-robotics-sdk
 
-⭐ 629 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google-deepmind/gemini-robotics-sdk) · 组织维护
+⭐ 637 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google-deepmind/gemini-robotics-sdk) · 组织维护
 
 **Gemini Robotics 模型全生命周期 SDK：访问/服务/评测/微调**
 
@@ -46,13 +46,13 @@ Google DeepMind 发布的 Python SDK，为 Gemini Robotics 系列模型提供访
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/gemini-robotics-sdk 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 612 --> 630
-    line [614, 613, 614, 615, 619, 626, 629, 629]
+    title "google-deepmind/gemini-robotics-sdk 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 611 --> 639
+    line [613, 614, 615, 619, 626, 629, 637]
 ```
 
-2026-11-12 614 → 2026-12-11 629（+15）
+2026-11-13 613 → 2026-12-12 637（+24）
 
 
 ---

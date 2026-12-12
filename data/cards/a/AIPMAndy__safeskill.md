@@ -46,12 +46,12 @@ SafeSkill 是面向 AI Skill / Agent Skill 的静态安全扫描器（SAST）：
 ```mermaid
 xychart-beta
     title "AIPMAndy/safeskill 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

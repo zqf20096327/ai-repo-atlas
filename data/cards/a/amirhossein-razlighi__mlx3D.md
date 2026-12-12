@@ -1,6 +1,6 @@
 # amirhossein-razlighi/mlx3D
 
-⭐ 46 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/amirhossein-razlighi/mlx3D) · [官网](https://amirhossein-razlighi.github.io/mlx3D/) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/amirhossein-razlighi/mlx3D) · [官网](https://amirhossein-razlighi.github.io/mlx3D/) · 个人维护
 
 **Apple Silicon 上的可微 3D 视觉库：NeRF 与 3DGS**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "amirhossein-razlighi/mlx3D 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 42 --> 47
-    line [43, 45, 46, 46]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 42 --> 49
+    line [43, 45, 46, 48]
 ```
 
-2026-11-12 43 → 2026-12-11 46（+3）
+2026-11-13 43 → 2026-12-12 48（+5）
 
 
 ---

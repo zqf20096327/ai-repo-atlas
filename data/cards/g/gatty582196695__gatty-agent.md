@@ -1,6 +1,6 @@
 # gatty582196695/gatty-agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gatty582196695/gatty-agent) · [官网](https://api.gattycheng.cloud) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gatty582196695/gatty-agent) · [官网](https://api.gattycheng.cloud) · 个人维护 · 中文 README
 
 **面向 AI agent 的香港金融/合规数据 API：SFC 名单、港股公告、微信抓取与 PDF OCR**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gatty582196695/gatty-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

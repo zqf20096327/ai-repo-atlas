@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "dznass-cmd/RadarRSS 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 65 --> 70
-    line [66, 69, 69]
+    title "dznass-cmd/RadarRSS 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 68 --> 70
+    line [69, 69]
 ```
 
-2026-11-12 66 → 2026-12-11 69（+3）
+2026-11-13 69 → 2026-12-12 69（+0）
 
 
 ---

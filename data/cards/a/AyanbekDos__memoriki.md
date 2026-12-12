@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AyanbekDos/memoriki 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 122 --> 125
-    line [124, 123, 123]
+    title "AyanbekDos/memoriki 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 122 --> 124
+    line [123, 123]
 ```
 
-2026-11-12 124 → 2026-12-11 123（-1）
+2026-11-13 123 → 2026-12-12 123（+0）
 
 
 ---

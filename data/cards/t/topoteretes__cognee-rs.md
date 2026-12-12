@@ -1,6 +1,6 @@
 # topoteretes/cognee-rs
 
-⭐ 79 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
+⭐ 80 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
 
 **Rust 版 AI 记忆引擎：将文本/文件/URL 变为可查询记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "topoteretes/cognee-rs 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 72 --> 80
-    line [73, 74, 75, 76, 78, 79, 79]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 72 --> 81
+    line [73, 74, 75, 76, 78, 79, 80]
 ```
 
-2026-11-12 73 → 2026-12-11 79（+6）
+2026-11-13 73 → 2026-12-12 80（+7）
 
 
 ---

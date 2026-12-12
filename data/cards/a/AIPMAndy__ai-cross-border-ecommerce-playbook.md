@@ -1,6 +1,6 @@
 # AIPMAndy/ai-cross-border-ecommerce-playbook
 
-⭐ 7 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook) · [官网](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/) · 个人维护
+⭐ 8 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook) · [官网](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/) · 个人维护
 
 **面向零基础者的 AI 跨境电商开源实战手册（24 章/96 卡）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/ai-cross-border-ecommerce-playbook 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-12 4 → 2026-12-11 7（+3）
+2026-11-13 4 → 2026-12-12 8（+4）
 
 
 ---

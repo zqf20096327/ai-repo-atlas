@@ -1,6 +1,6 @@
 # fainir/most-capable-agent-system-prompt
 
-⭐ 898 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
+⭐ 900 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
 
 **给编程 agent 用户的系统提示词：让 agent 自建自我改进系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fainir/most-capable-agent-system-prompt 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 887 --> 899
-    line [888, 889, 890, 889, 890, 891, 893, 895, 896, 898, 898]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 887 --> 901
+    line [888, 889, 890, 889, 890, 891, 893, 895, 896, 898, 900]
 ```
 
-2026-11-12 888 → 2026-12-11 898（+10）
+2026-11-13 888 → 2026-12-12 900（+12）
 
 
 ---

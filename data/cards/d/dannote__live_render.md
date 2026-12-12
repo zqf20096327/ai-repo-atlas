@@ -1,6 +1,6 @@
 # dannote/live_render
 
-⭐ 65 · Elixir · MIT · 推送 2026-03-14 · [GitHub](https://github.com/dannote/live_render) · 个人维护
+⭐ 66 · Elixir · MIT · 推送 2026-03-14 · [GitHub](https://github.com/dannote/live_render) · 个人维护
 
 **为 Phoenix LiveView 提供 AI 生成 UI 的 Elixir 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dannote/live_render 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-12 65 → 2026-12-11 65（+0）
+2026-11-13 65 → 2026-12-12 66（+1）
 
 
 ---

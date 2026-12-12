@@ -1,6 +1,6 @@
 # 913688905/Qwen4-8G-32G-Six-Modes
 
-⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/913688905/Qwen4-8G-32G-Six-Modes) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/913688905/Qwen4-8G-32G-Six-Modes) · 个人维护 · 中文 README
 
 **低显存笔电部署 Qwen4-35B-A3B 的六套实测配置包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "913688905/Qwen4-8G-32G-Six-Modes 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 13 --> 24
+    line [14, 23]
 ```
 
-2026-12-10 14 → 2026-12-11 14（+0）
+2026-12-10 14 → 2026-12-12 23（+9）
 
 
 ---

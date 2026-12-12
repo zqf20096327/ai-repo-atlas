@@ -1,6 +1,6 @@
 # Rexoplanets/layout-studio-moss-image-regional-loras-adapter
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter) · [官网](https://rexoplanets.github.io/layout-studio-moss-image/Layout_Studio_for_MOSS_Image.html) · 个人维护
+⭐ 5 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-regional-loras-adapter) · [官网](https://rexoplanets.github.io/layout-studio-moss-image/Layout_Studio_for_MOSS_Image.html) · 个人维护
 
 **ComfyUI 适配节点：为 MOSS-Image 提供多角色 LoRA 区域绘制重绘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rexoplanets/layout-studio-moss-image-regional-loras-adapter 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-05", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-05 4 → 2026-12-11 4（+0）
+2026-12-05 4 → 2026-12-12 5（+1）
 
 
 ---

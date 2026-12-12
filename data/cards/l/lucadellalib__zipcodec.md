@@ -1,6 +1,6 @@
 # lucadellalib/zipcodec
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/lucadellalib/zipcodec) · [官网](https://lucadellalib.github.io/zipcodec-web/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/lucadellalib/zipcodec) · [官网](https://lucadellalib.github.io/zipcodec-web/) · 个人维护
 
 **6.25 Hz 低码率流式神经音频编解码器，基于 WavLM**
 
@@ -45,12 +45,12 @@ PyTorch 实现的流式神经音频编解码模型：以 16 kHz 采样率、6.25
 ```mermaid
 xychart-beta
     title "lucadellalib/zipcodec 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

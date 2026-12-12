@@ -1,6 +1,6 @@
 # easystats/performance
 
-⭐ 1,162 · R · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
+⭐ 1,162 · R · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
 
 **R 包：统一计算回归模型质量与拟合指标**
 
@@ -45,12 +45,12 @@ easystats 生态中的 R 包，把分散在各包中的模型质量评估功能�
 ```mermaid
 xychart-beta
     title "easystats/performance 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1159 --> 1163
     line [1161, 1160, 1161, 1162, 1162]
 ```
 
-2026-11-12 1,161 → 2026-12-11 1,162（+1）
+2026-11-13 1,161 → 2026-12-12 1,162（+1）
 
 
 ---

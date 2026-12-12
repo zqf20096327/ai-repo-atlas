@@ -1,6 +1,6 @@
 # liventruth/UL-SMF-Cache-Compression
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/liventruth/UL-SMF-Cache-Compression) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/liventruth/UL-SMF-Cache-Compression) · 个人维护
 
 **长上下文推理的 KV cache 压缩库，降低显存占用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liventruth/UL-SMF-Cache-Compression 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

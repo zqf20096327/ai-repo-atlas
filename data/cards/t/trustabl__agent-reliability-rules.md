@@ -1,6 +1,6 @@
 # trustabl/agent-reliability-rules
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/trustabl/agent-reliability-rules) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/trustabl/agent-reliability-rules) · 组织维护
 
 **Trustabl 扫描器读取的 agent 可靠性检测规则包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "trustabl/agent-reliability-rules 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 66 --> 74
-    line [67, 68, 73, 72, 72]
+    title "trustabl/agent-reliability-rules 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 67 --> 74
+    line [68, 73, 72, 72]
 ```
 
-2026-11-12 67 → 2026-12-11 72（+5）
+2026-11-13 68 → 2026-12-12 72（+4）
 
 
 ---

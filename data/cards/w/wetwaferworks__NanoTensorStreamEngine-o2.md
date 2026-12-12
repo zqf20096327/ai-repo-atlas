@@ -1,6 +1,6 @@
 # wetwaferworks/NanoTensorStreamEngine-o2
 
-⭐ 3 · C · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wetwaferworks/NanoTensorStreamEngine-o2) · 个人维护
+⭐ 3 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wetwaferworks/NanoTensorStreamEngine-o2) · 个人维护
 
 **本地 LLM 流式推理引擎：模型打包后超出内存也能在本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wetwaferworks/NanoTensorStreamEngine-o2 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-11 3（+0）
+2026-12-03 3 → 2026-12-12 3（+0）
 
 
 ---

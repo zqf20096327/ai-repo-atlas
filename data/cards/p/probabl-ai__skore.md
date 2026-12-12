@@ -1,6 +1,6 @@
 # probabl-ai/skore
 
-⭐ 687 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/probabl-ai/skore) · [官网](https://docs.skore.probabl.ai) · 组织维护
+⭐ 687 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/probabl-ai/skore) · [官网](https://docs.skore.probabl.ai) · 组织维护
 
 **加速 ML 模型开发的 Python 库：结构化实验与自动评估报告**
 
@@ -46,12 +46,12 @@ skore 是面向数据科学工作流的开源 Python 库，定位为将零散的
 ```mermaid
 xychart-beta
     title "probabl-ai/skore 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 682 --> 688
     line [684, 683, 684, 685, 686, 687, 687]
 ```
 
-2026-11-12 684 → 2026-12-11 687（+3）
+2026-11-13 684 → 2026-12-12 687（+3）
 
 
 ---

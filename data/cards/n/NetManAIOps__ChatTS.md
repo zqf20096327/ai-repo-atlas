@@ -1,6 +1,6 @@
 # NetManAIOps/ChatTS
 
-⭐ 498 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/NetManAIOps/ChatTS) · [官网](https://huggingface.co/spaces/xiezhe22/ChatTS) · 组织维护 · 中文 README
+⭐ 499 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/NetManAIOps/ChatTS) · [官网](https://huggingface.co/spaces/xiezhe22/ChatTS) · 组织维护 · 中文 README
 
 **面向时间序列理解与推理问答的多模态 LLM（8B/14B）**
 
@@ -45,12 +45,12 @@ ChatTS 是 VLDB'25 论文的官方实现：一个以多元时间序列为原生�
 ```mermaid
 xychart-beta
     title "NetManAIOps/ChatTS 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 489 --> 499
-    line [490, 492, 493, 494, 493, 494, 495, 496, 498, 498]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 489 --> 500
+    line [490, 492, 493, 494, 493, 494, 495, 496, 498, 499]
 ```
 
-2026-11-12 490 → 2026-12-11 498（+8）
+2026-11-13 490 → 2026-12-12 499（+9）
 
 
 ---

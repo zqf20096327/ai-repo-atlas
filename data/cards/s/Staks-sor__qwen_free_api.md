@@ -43,13 +43,13 @@ Python 模块，通过代理 aikit.club 以 OpenAI 兼容方式访问 Qwen API�
 
 ```mermaid
 xychart-beta
-    title "Staks-sor/qwen_free_api 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-02", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 21, 21]
+    title "Staks-sor/qwen_free_api 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 21, 21]
 ```
 
-2026-11-12 20 → 2026-12-11 21（+1）
+2026-11-13 21 → 2026-12-12 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ludengz/awesome-epub-translator-skill
 
-⭐ 13 · 推送 2026-03-26 · [GitHub](https://github.com/ludengz/awesome-epub-translator-skill) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-03-26 · [GitHub](https://github.com/ludengz/awesome-epub-translator-skill) · 个人维护 · 中文 README
 
 **给 Claude Code 用户的 ePub 整书翻译技能插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ludengz/awesome-epub-translator-skill 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

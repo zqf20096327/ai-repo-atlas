@@ -1,6 +1,6 @@
 # Minyus/pipelinex
 
-⭐ 228 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/Minyus/pipelinex) · [官网](https://pipelinex.readthedocs.io/) · 个人维护
+⭐ 229 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/Minyus/pipelinex) · [官网](https://pipelinex.readthedocs.io/) · 个人维护
 
 **构建 ML 实验流水线的 Python 包：Kedro 插件集 + YAML 配置扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Minyus/pipelinex 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 227 --> 229
-    line [228, 228]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 227 --> 230
+    line [228, 229]
 ```
 
-2026-11-12 228 → 2026-12-11 228（+0）
+2026-11-13 228 → 2026-12-12 229（+1）
 
 
 ---

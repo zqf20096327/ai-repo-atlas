@@ -1,6 +1,6 @@
 # Sachin7456/ollama-local-coding-agent
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Sachin7456/ollama-local-coding-agent) · 个人维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Sachin7456/ollama-local-coding-agent) · 个人维护
 
 **面向本地 Qwen 模型的离线终端编码 Agent（经 Ollama 运行）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sachin7456/ollama-local-coding-agent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-12 19 → 2026-12-11 20（+1）
+2026-11-13 19 → 2026-12-12 21（+2）
 
 
 ---

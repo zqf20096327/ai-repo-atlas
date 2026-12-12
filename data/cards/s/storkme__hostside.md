@@ -1,6 +1,6 @@
 # storkme/hostside
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/storkme/hostside) · [官网](https://hostside.dev) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/storkme/hostside) · [官网](https://hostside.dev) · 个人维护
 
 **在 Firecracker microVM 中运行 AI agent 代码、凭证留在宿主机**
 
@@ -46,12 +46,12 @@ hostside 在用户自管的 Linux 宿主机上为每个 agent 分配独立 Firec
 ```mermaid
 xychart-beta
     title "storkme/hostside 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-10 11 → 2026-12-11 11（+0）
+2026-12-10 11 → 2026-12-12 11（+0）
 
 
 ---

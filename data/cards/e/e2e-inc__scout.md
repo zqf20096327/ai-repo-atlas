@@ -1,6 +1,6 @@
 # e2e-inc/scout
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/e2e-inc/scout) · 组织维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/e2e-inc/scout) · 组织维护
 
 **为 AI agent 设计的 OpenAPI 驱动 API 测试 CLI**
 
@@ -45,12 +45,12 @@ scout 是一个面向 AI agent 的 API 测试命令行工具：解析 OpenAPI �
 ```mermaid
 xychart-beta
     title "e2e-inc/scout 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 74, 74]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 71 --> 76
+    line [72, 73, 74, 75]
 ```
 
-2026-11-12 72 → 2026-12-11 74（+2）
+2026-11-13 72 → 2026-12-12 75（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/esmeralda
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/esmeralda) · [官网](https://google.github.io/esmeralda/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google/esmeralda) · [官网](https://google.github.io/esmeralda/) · 组织维护
 
 **企业团队在 Google Cloud 部署治理型多智能体平台的参考架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google/esmeralda 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 26 --> 39
-    line [27, 29, 30, 34, 35, 36, 37, 38, 38]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 26 --> 40
+    line [27, 29, 30, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-12 27 → 2026-12-11 38（+11）
+2026-11-13 27 → 2026-12-12 39（+12）
 
 
 ---

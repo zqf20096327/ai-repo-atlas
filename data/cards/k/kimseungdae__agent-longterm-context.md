@@ -1,6 +1,6 @@
 # kimseungdae/agent-longterm-context
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kimseungdae/agent-longterm-context) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kimseungdae/agent-longterm-context) · 个人维护
 
 **给 AI agent 提供单文件 SQLite 长期记忆的 MCP 服务器与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kimseungdae/agent-longterm-context 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-12-09 3 → 2026-12-11 6（+3）
+2026-12-09 3 → 2026-12-12 6（+3）
 
 
 ---

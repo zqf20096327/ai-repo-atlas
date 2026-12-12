@@ -44,13 +44,13 @@ AskWell 是一个配套 JavaScript Mastery YouTube 教程的 SaaS 项目代码�
 
 ```mermaid
 xychart-beta
-    title "jsmastery-pro/askwell 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12, 12]
+    title "jsmastery-pro/askwell 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-11-12 9 → 2026-12-11 12（+3）
+2026-11-13 10 → 2026-12-12 12（+2）
 
 
 ---

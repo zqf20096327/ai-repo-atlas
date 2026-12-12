@@ -1,6 +1,6 @@
 # lemoncrow-lab/lemoncrow
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/lemoncrow-lab/lemoncrow) · [官网](https://lemoncrow.com) · 组织维护
+⭐ 71 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/lemoncrow-lab/lemoncrow) · [官网](https://lemoncrow.com) · 组织维护
 
 **为 Claude Code 等编程代理提供本地代码智能与变更评审的运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lemoncrow-lab/lemoncrow 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 70 --> 73
-    line [71, 72, 72]
+    line [71, 72, 71]
 ```
 
-2026-11-12 71 → 2026-12-11 72（+1）
+2026-11-13 71 → 2026-12-12 71（+0）
 
 
 ---

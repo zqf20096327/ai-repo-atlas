@@ -1,6 +1,6 @@
 # fantasyxxj/aibutler
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
 
 **带持久图记忆与持久身份的桌面 AI agent 运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fantasyxxj/aibutler 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-11 10（+0）
+2026-12-05 10 → 2026-12-12 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # EarthlyAlien/Document-Assistant
 
-⭐ 20 · Python · MIT · 推送 2026-02-19 · [GitHub](https://github.com/EarthlyAlien/Document-Assistant) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-02-19 · [GitHub](https://github.com/EarthlyAlien/Document-Assistant) · 个人维护
 
 **基于 RAG 的 PDF 文档问答助手（Streamlit 界面）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EarthlyAlien/Document-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 21（+1）
 
 
 ---

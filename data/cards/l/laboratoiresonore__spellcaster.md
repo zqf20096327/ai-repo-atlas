@@ -1,6 +1,6 @@
 # laboratoiresonore/spellcaster
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/laboratoiresonore/spellcaster) · 个人维护
+⭐ 61 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/laboratoiresonore/spellcaster) · 个人维护
 
 **面向 GIMP/Darktable/Resolve 的本地 AI 图像视频生成插件套件（75 工具）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "laboratoiresonore/spellcaster 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-12 61 → 2026-12-11 61（+0）
+2026-11-13 61 → 2026-12-12 61（+0）
 
 
 ---

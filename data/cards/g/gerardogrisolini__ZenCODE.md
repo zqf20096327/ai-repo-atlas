@@ -1,6 +1,6 @@
 # gerardogrisolini/ZenCODE
 
-⭐ 13 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gerardogrisolini/ZenCODE) · [官网](https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gerardogrisolini/ZenCODE) · [官网](https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md) · 个人维护
 
 **终端与 ACP 客户端的原生 Swift 编码 agent，单二进制运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gerardogrisolini/ZenCODE 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-10", "2026-12-12"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 13, 13]
 ```
 
-2026-11-12 11 → 2026-12-11 13（+2）
+2026-11-13 11 → 2026-12-12 13（+2）
 
 
 ---

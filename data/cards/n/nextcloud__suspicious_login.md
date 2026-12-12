@@ -1,6 +1,6 @@
 # nextcloud/suspicious_login
 
-⭐ 113 · PHP · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/nextcloud/suspicious_login) · 组织维护
+⭐ 113 · PHP · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nextcloud/suspicious_login) · 组织维护
 
 **检测并告警 Nextcloud 可疑 IP 登录的应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nextcloud/suspicious_login 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
     y-axis "stars" 111 --> 114
     line [112, 113, 113]
 ```
 
-2026-11-12 112 → 2026-12-11 113（+1）
+2026-11-13 112 → 2026-12-12 113（+1）
 
 
 ---

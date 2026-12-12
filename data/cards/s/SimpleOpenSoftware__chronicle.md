@@ -1,6 +1,6 @@
 # SimpleOpenSoftware/chronicle
 
-⭐ 79 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/SimpleOpenSoftware/chronicle) · 组织维护
+⭐ 78 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/SimpleOpenSoftware/chronicle) · 组织维护
 
 **自托管的个人 AI 记忆系统：从可穿戴设备音频生成记忆与待办**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimpleOpenSoftware/chronicle 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 77 --> 80
-    line [78, 79, 79]
+    line [78, 79, 78]
 ```
 
-2026-11-12 78 → 2026-12-11 79（+1）
+2026-11-13 78 → 2026-12-12 78（+0）
 
 
 ---

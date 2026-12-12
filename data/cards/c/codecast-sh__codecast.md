@@ -1,6 +1,6 @@
 # codecast-sh/codecast
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/codecast-sh/codecast) · [官网](https://codecast.sh) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/codecast-sh/codecast) · [官网](https://codecast.sh) · 组织维护
 
 **团队与编码 agent 共用的协作工作区：会话、任务、决策统一管理**
 
@@ -45,13 +45,13 @@ Codecast 以后台守护进程监视本机或云主机上已有编码 agent 写�
 
 ```mermaid
 xychart-beta
-    title "codecast-sh/codecast 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 46 --> 55
-    line [47, 48, 50, 51, 52, 53, 54, 54]
+    title "codecast-sh/codecast 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 47 --> 55
+    line [48, 50, 51, 52, 53, 54, 54]
 ```
 
-2026-11-12 47 → 2026-12-11 54（+7）
+2026-11-13 48 → 2026-12-12 54（+6）
 
 
 ---

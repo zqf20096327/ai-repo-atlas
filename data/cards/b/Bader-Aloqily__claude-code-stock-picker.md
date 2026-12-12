@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bader-Aloqily/claude-code-stock-picker 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "Bader-Aloqily/claude-code-stock-picker 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-12 11 → 2026-12-11 14（+3）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

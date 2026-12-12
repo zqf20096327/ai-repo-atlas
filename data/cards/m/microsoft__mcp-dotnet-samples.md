@@ -1,6 +1,6 @@
 # microsoft/mcp-dotnet-samples
 
-⭐ 205 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/mcp-dotnet-samples) · [官网](https://aka.ms/mcp/dotnet/samples) · 组织维护
+⭐ 206 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/mcp-dotnet-samples) · [官网](https://aka.ms/mcp/dotnet/samples) · 组织维护
 
 **微软官方的 .NET MCP 服务器/客户端示例集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/mcp-dotnet-samples 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 201 --> 206
-    line [202, 203, 204, 205, 205]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 201 --> 207
+    line [202, 203, 204, 205, 206]
 ```
 
-2026-11-12 202 → 2026-12-11 205（+3）
+2026-11-13 202 → 2026-12-12 206（+4）
 
 
 ---

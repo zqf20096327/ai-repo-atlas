@@ -1,6 +1,6 @@
 # kirobani/ai-draw-guess
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kirobani/ai-draw-guess) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kirobani/ai-draw-guess) · 个人维护 · 中文 README
 
 **本地运行的你画我猜游戏：多个大模型角色互画互猜**
 
@@ -46,12 +46,12 @@ Node.js 本地网页游戏：玩家与多位 AI 选手玩你画我猜、画画�
 ```mermaid
 xychart-beta
     title "kirobani/ai-draw-guess 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-11-12 16 → 2026-12-11 19（+3）
+2026-11-13 16 → 2026-12-12 20（+4）
 
 
 ---

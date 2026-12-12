@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 975 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,095 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**Rust 单二进制文档转换器，替代 Pandoc 并内置 PDF 引擎**
+**给文档转换用户替代 Pandoc 的单二进制 Rust 工具**
 
-用 Rust 编写的单二进制文档转换与发布工具：读取 56 种、输出 83 种格式，兼容 Pandoc 3.14 命令行（v0.3.0 基线测试 99.96% 通过，0 回归）。以 `weavon` 运行解锁原生功能：无需 TeX 的内置 PDF 引擎、HTML 书籍、RAG 分块、语义 diff、Word redlines、MCP/HTTP 服务器、Lua 5.4 与沙箱 WASM 过滤器。安装途径覆盖 macOS/Linux/Windows 安装脚本、Homebrew、Scoop、crates.io、GHCR 容器镜像，并可作为 Rust 库使用；另有 `--as-pandoc` 模式让既有 Pandoc 脚本直接运行。
+用 Rust 编写的单二进制文档转换与发布工具，自称 Pandoc 3.14 的 drop-in 替代品：native 模式读取 56 种格式、写入 83 种，兼容模式可镜像 Pandoc 3.14 行为（基线测试 66,997/67,022 通过）。内建无需 TeX 的 PDF 引擎、Lua 5.4 与沙箱 WebAssembly 过滤器、citeproc 引用处理，并提供 RAG chunking、语义 diff、lint、MCP/HTTP 服务器等 native 功能。面向需要批量转换与发布文档的开发者和写作者，支持 CLI、GitHub Actions、容器与多语言绑定。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 单一 8.98 MB 二进制实现 Pandoc 3.14 兼容（基线 99.96% 通过）
-- 内置 PDF 引擎无需 TeX，支持 PDF/A-2u 与 PDF/UA-1 检查
-- 读取 56 种格式、输出 83 种格式，支持 Lua 5.4 与 WASM 过滤器
-- 提供 RAG chunker、MCP/HTTP 服务器与 LSP
+- 单二进制 8.98 MB，读取 56 种格式、写入 83 种格式
+- 内建 PDF 引擎，PDF 输出无需安装 TeX
+- 提供 RAG chunking、语义 diff、lint、MCP 与 HTTP 服务器等 native 功能
+- 以 `--as-pandoc` 链接后可作为 pandoc 命令直接运行
 
 ## 适用场景
 
-- 把现有 Pandoc 文档转换脚本无改动切换到 Rust 实现
-- 无 TeX 环境下从 Markdown 生成 PDF 与电子书
-- 为 RAG 流水线做文档分块预处理
-- 在 CI 中通过 GitHub Actions step 替换 Pandoc 步骤
+- 在无 TeX 环境的 CI 中将 Markdown 批量转为 HTML/Word/PDF
+- 把现有依赖 Pandoc 的构建管线切换为同一命令行接口
+- 为 RAG 管线把文档切分为语块
+- 将 Word、LaTeX、HTML 等格式互相转换发布
 
 ## 场景标签
 
- · 领域:文档处理/出版工具
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "weavon/weavon 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 116 --> 1053
-    line [194, 608, 774, 893, 975, 975]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 104 --> 1185
+    line [194, 608, 774, 893, 975, 1095]
 ```
 
-2026-12-05 194 → 2026-12-11 975（+781）
+2026-12-05 194 → 2026-12-12 1,095（+901）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `8717e90c2cca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `c2f725d99279` · [字段定义](../../DATASET.md)*

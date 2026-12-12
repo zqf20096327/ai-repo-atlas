@@ -1,6 +1,6 @@
 # prajwalshettydev/UnrealGenAISupport
 
-⭐ 692 · C++ · MIT · 推送 2026-04-28 · [GitHub](https://github.com/prajwalshettydev/UnrealGenAISupport) · [官网](https://muddyterrain.com/docs/) · 个人维护
+⭐ 691 · C++ · MIT · 推送 2026-04-28 · [GitHub](https://github.com/prajwalshettydev/UnrealGenAISupport) · [官网](https://muddyterrain.com/docs/) · 个人维护
 
 **Unreal Engine 的 LLM/GenAI 接入插件与 MCP 服务器**
 
@@ -46,12 +46,12 @@ C++ 编写的 Unreal Engine 免费插件，把 LLM/GenAI API 集成层封装为�
 ```mermaid
 xychart-beta
     title "prajwalshettydev/UnrealGenAISupport 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 685 --> 693
-    line [686, 687, 686, 687, 688, 689, 690, 691, 692, 692]
+    line [686, 687, 686, 687, 688, 689, 690, 691, 692, 691]
 ```
 
-2026-11-12 686 → 2026-12-11 692（+6）
+2026-11-13 686 → 2026-12-12 691（+5）
 
 
 ---

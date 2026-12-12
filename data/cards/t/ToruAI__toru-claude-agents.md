@@ -47,12 +47,12 @@ ToruAI 发布的 Claude Code 插件，包含 7 个专职代理（规划、构建
 ```mermaid
 xychart-beta
     title "ToruAI/toru-claude-agents 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 15（+0）
 
 
 ---

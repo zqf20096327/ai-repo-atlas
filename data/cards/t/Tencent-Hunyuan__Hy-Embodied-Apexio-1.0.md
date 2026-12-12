@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Embodied-Apexio-1.0
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [官网](https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0) · 组织维护 · 中文 README
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [官网](https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0) · 组织维护 · 中文 README
 
 **机器人持续运行的分层具身智能架构与模型权重**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 27
-    line [14, 16, 19, 25, 26, 26]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 13 --> 28
+    line [14, 16, 19, 25, 26, 27]
 ```
 
-2026-12-05 14 → 2026-12-11 26（+12）
+2026-12-05 14 → 2026-12-12 27（+13）
 
 
 ---

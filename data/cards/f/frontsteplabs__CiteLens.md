@@ -1,6 +1,6 @@
 # frontsteplabs/CiteLens
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/frontsteplabs/CiteLens) · [官网](https://frontsteplabs.github.io/CiteLens/) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/frontsteplabs/CiteLens) · [官网](https://frontsteplabs.github.io/CiteLens/) · 组织维护
 
 **帮助研究者找出一篇论文最值得读的施引文献**
 
@@ -46,12 +46,12 @@ CiteLens 是一个文献引文分析工具：输入 arXiv ID/DOI/Semantic Schola
 ```mermaid
 xychart-beta
     title "frontsteplabs/CiteLens 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-10 22 → 2026-12-11 22（+0）
+2026-12-10 22 → 2026-12-12 23（+1）
 
 
 ---

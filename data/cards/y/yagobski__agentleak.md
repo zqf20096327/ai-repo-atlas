@@ -1,6 +1,6 @@
 # yagobski/agentleak
 
-⭐ 172 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
 
 **给 LLM agent 与多智能体系统做隐私泄漏测试的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yagobski/agentleak 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 0 --> 189
     line [11, 173, 172, 172]
 ```
 
-2026-11-12 11 → 2026-12-11 172（+161）
+2026-11-13 11 → 2026-12-12 172（+161）
 
 
 ---

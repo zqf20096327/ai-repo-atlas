@@ -1,6 +1,6 @@
 # wwhenxuan/S2Generator
 
-⭐ 152 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wwhenxuan/S2Generator) · 组织维护 · 中文 README
+⭐ 152 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wwhenxuan/S2Generator) · 组织维护 · 中文 README
 
 **面向时序基础模型预训练的序列-符号双模态数据生成库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wwhenxuan/S2Generator 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 151 --> 153
     line [152, 152]
 ```
 
-2026-11-12 152 → 2026-12-11 152（+0）
+2026-11-13 152 → 2026-12-12 152（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # im-xiangda-li/ProxmoxMCP-Plus
 
-⭐ 687 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · [官网](https://github.com/RekklesNA/ProxmoxMCP-Plus#readme) · 个人维护
+⭐ 689 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · [官网](https://github.com/RekklesNA/ProxmoxMCP-Plus#readme) · 个人维护
 
 **让 LLM/AI agent 通过 MCP 与 OpenAPI 安全管理 Proxmox VE**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "im-xiangda-li/ProxmoxMCP-Plus 星数(近 10 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 668 --> 688
-    line [669, 672, 674, 677, 682, 683, 684, 686, 687, 687]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 667 --> 691
+    line [669, 672, 674, 677, 682, 683, 684, 686, 687, 689]
 ```
 
-2026-11-27 669 → 2026-12-11 687（+18）
+2026-11-27 669 → 2026-12-12 689（+20）
 
 
 ---

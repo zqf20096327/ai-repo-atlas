@@ -1,6 +1,6 @@
 # TensorTonic/llm-optimization-handbook
 
-⭐ 105 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/TensorTonic/llm-optimization-handbook) · [官网](https://www.tensortonic.com) · 个人维护
+⭐ 106 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/TensorTonic/llm-optimization-handbook) · [官网](https://www.tensortonic.com) · 个人维护
 
 **LLM 推理优化学习路线图：48 主题、7 阶段、配套练习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TensorTonic/llm-optimization-handbook 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 36 --> 111
-    line [42, 76, 97, 98, 100, 101, 102, 103, 104, 105, 105]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 36 --> 112
+    line [42, 76, 97, 98, 100, 101, 102, 103, 104, 105, 106]
 ```
 
-2026-11-19 42 → 2026-12-11 105（+63）
+2026-11-19 42 → 2026-12-12 106（+64）
 
 
 ---

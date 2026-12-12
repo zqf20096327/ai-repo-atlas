@@ -1,6 +1,6 @@
 # TheAlegreGroup/robert
 
-⭐ 58 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TheAlegreGroup/robert) · 组织维护
+⭐ 58 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TheAlegreGroup/robert) · 组织维护
 
 **面向化学研究的一条命令自动机器学习工作流**
 
@@ -45,12 +45,12 @@ ROBERT 从描述符或 SMILES 的 CSV 数据出发，自动化运行回归机器
 ```mermaid
 xychart-beta
     title "TheAlegreGroup/robert 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-12-12"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-29 58 → 2026-12-11 58（+0）
+2026-11-29 58 → 2026-12-12 58（+0）
 
 
 ---

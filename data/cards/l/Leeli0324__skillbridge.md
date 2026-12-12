@@ -1,6 +1,6 @@
 # Leeli0324/skillbridge
 
-⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Leeli0324/skillbridge) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Leeli0324/skillbridge) · 个人维护
 
 **把一份 SKILL.md 编译到 45+ 个 AI 编码代理的技能分发 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Leeli0324/skillbridge 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 19 --> 44
-    line [21, 31, 42, 42]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 18 --> 55
+    line [21, 31, 42, 52]
 ```
 
-2026-12-07 21 → 2026-12-11 42（+21）
+2026-12-07 21 → 2026-12-12 52（+31）
 
 
 ---

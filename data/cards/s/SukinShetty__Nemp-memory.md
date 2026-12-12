@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SukinShetty/Nemp-memory 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 139 --> 142
-    line [140, 141, 141]
+    title "SukinShetty/Nemp-memory 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 140 --> 142
+    line [141, 141]
 ```
 
-2026-11-12 140 → 2026-12-11 141（+1）
+2026-11-13 141 → 2026-12-12 141（+0）
 
 
 ---

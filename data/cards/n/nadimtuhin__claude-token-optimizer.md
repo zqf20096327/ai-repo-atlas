@@ -1,6 +1,6 @@
 # nadimtuhin/claude-token-optimizer
 
-⭐ 683 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nadimtuhin/claude-token-optimizer) · [官网](https://www.npmjs.com/package/claude-token-optimizer) · 个人维护
+⭐ 684 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nadimtuhin/claude-token-optimizer) · [官网](https://www.npmjs.com/package/claude-token-optimizer) · 个人维护
 
 **缩减 Claude Code 会话启动加载 token 的 CLI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nadimtuhin/claude-token-optimizer 星数(近 17 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 650 --> 686
-    line [653, 654, 655, 658, 661, 662, 664, 671, 673, 674, 675, 677, 678, 679, 681, 683, 683]
+    title "nadimtuhin/claude-token-optimizer 星数(近 16 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 651 --> 687
+    line [654, 655, 658, 661, 662, 664, 671, 673, 674, 675, 677, 678, 679, 681, 683, 684]
 ```
 
-2026-11-12 653 → 2026-12-11 683（+30）
+2026-11-13 654 → 2026-12-12 684（+30）
 
 
 ---

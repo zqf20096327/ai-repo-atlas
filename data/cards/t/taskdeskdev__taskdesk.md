@@ -1,6 +1,6 @@
 # taskdeskdev/taskdesk
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
 
 **自托管的后台 AI agent 编排平台：任务跑完才来找你**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taskdeskdev/taskdesk 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 15
-    line [11, 14, 14]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 27
+    line [11, 14, 26]
 ```
 
-2026-12-09 11 → 2026-12-11 14（+3）
+2026-12-09 11 → 2026-12-12 26（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # igeng/awesome-drl-cloud-scheduling
 
-⭐ 13 · 推送 2026-08-27 · [GitHub](https://github.com/igeng/awesome-drl-cloud-scheduling) · 个人维护
+⭐ 14 · 推送 2026-08-27 · [GitHub](https://github.com/igeng/awesome-drl-cloud-scheduling) · 个人维护
 
 **DRL 云资源调度与弹性伸缩研究的论文与代码策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "igeng/awesome-drl-cloud-scheduling 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

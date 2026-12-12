@@ -1,6 +1,6 @@
 # swuecho/chat
 
-⭐ 573 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/swuecho/chat) · 个人维护 · 中文 README
+⭐ 573 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/swuecho/chat) · 个人维护 · 中文 README
 
 **面向团队的 ChatGPT 式聊天 Web 应用，含用户管理与限流**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "swuecho/chat 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 572 --> 576
-    line [575, 574, 573, 573]
+    title "swuecho/chat 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 572 --> 575
+    line [574, 573, 573]
 ```
 
-2026-11-12 575 → 2026-12-11 573（-2）
+2026-11-13 574 → 2026-12-12 573（-1）
 
 
 ---

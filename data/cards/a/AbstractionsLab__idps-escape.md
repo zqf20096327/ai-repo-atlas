@@ -45,12 +45,12 @@ CyFORT 子项目，基于 MAPE-K 架构的 SOAR 系统，面向 SME、CERT/CSIRT
 ```mermaid
 xychart-beta
     title "AbstractionsLab/idps-escape 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 17（+1）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

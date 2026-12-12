@@ -1,6 +1,6 @@
 # open-gitagent/clawless
 
-⭐ 546 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/open-gitagent/clawless) · [官网](https://play.clawless.io) · 组织维护
+⭐ 545 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/open-gitagent/clawless) · [官网](https://play.clawless.io) · 组织维护
 
 **浏览器内运行 Claw AI Agent 的无服务器沙箱运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "open-gitagent/clawless 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-12"]
     y-axis "stars" 544 --> 548
-    line [545, 546, 545, 546, 547, 546, 546]
+    line [545, 546, 545, 546, 547, 546, 545]
 ```
 
-2026-11-12 545 → 2026-12-11 546（+1）
+2026-11-13 545 → 2026-12-12 545（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # okesipoke/manuscript-phoneme-decipher
 
-⭐ 117 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/okesipoke/manuscript-phoneme-decipher) · 个人维护
+⭐ 117 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/okesipoke/manuscript-phoneme-decipher) · 个人维护
 
 **面向未解读文字的语音转写重建引擎：输出 IPA 假设与置信度**
 
@@ -46,12 +46,12 @@ LinguaCryptum 是一个将未知文字视为语音记录而非字母密码的推
 ```mermaid
 xychart-beta
     title "okesipoke/manuscript-phoneme-decipher 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-12 117 → 2026-12-11 117（+0）
+2026-11-13 117 → 2026-12-12 117（+0）
 
 
 ---

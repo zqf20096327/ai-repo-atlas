@@ -1,6 +1,6 @@
 # dataforseo/mcp-server-typescript
 
-⭐ 265 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dataforseo/mcp-server-typescript) · [官网](http://dataforseo.com/) · 组织维护
+⭐ 266 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dataforseo/mcp-server-typescript) · [官网](http://dataforseo.com/) · 组织维护
 
 **供 LLM agent 查阅 DataForSEO 文档并发起 API 请求的 MCP 服务器/CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dataforseo/mcp-server-typescript 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-22", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 260 --> 266
-    line [261, 262, 263, 262, 263, 264, 265, 265]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-22", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 260 --> 267
+    line [261, 262, 263, 262, 263, 264, 265, 266]
 ```
 
-2026-11-12 261 → 2026-12-11 265（+4）
+2026-11-13 261 → 2026-12-12 266（+5）
 
 
 ---

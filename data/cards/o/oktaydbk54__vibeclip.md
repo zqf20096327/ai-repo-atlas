@@ -1,6 +1,6 @@
 # oktaydbk54/vibeclip
 
-⭐ 74 · Python · AGPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/oktaydbk54/vibeclip) · [官网](https://vibeclip.dev) · 个人维护
+⭐ 75 · Python · AGPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/oktaydbk54/vibeclip) · [官网](https://vibeclip.dev) · 个人维护
 
 **自托管 AI 视频编辑器：长视频切成竖屏短片，聊天改片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oktaydbk54/vibeclip 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 69 --> 75
-    line [70, 71, 70, 72, 73, 74, 74]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 69 --> 76
+    line [70, 71, 70, 72, 73, 74, 75]
 ```
 
-2026-11-12 70 → 2026-12-11 74（+4）
+2026-11-13 70 → 2026-12-12 75（+5）
 
 
 ---

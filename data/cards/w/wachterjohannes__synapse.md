@@ -46,12 +46,12 @@ Synapse 将一个 markdown 笔记目录做成第二大脑：capture 类 agent �
 ```mermaid
 xychart-beta
     title "wachterjohannes/synapse 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-12"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-23 4 → 2026-12-11 5（+1）
+2026-11-23 4 → 2026-12-12 5（+1）
 
 
 ---

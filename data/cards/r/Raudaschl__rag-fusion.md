@@ -1,6 +1,6 @@
 # Raudaschl/rag-fusion
 
-⭐ 961 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Raudaschl/rag-fusion) · [官网](https://adrianraudaschl.com/projects/rag-fusion/) · 个人维护
+⭐ 963 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Raudaschl/rag-fusion) · [官网](https://adrianraudaschl.com/projects/rag-fusion/) · 个人维护
 
 **面向开发者的 RAG-Fusion 检索技术实现与评测工具集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Raudaschl/rag-fusion 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 959 --> 963
-    line [962, 961, 960, 961, 961]
+    title "Raudaschl/rag-fusion 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 959 --> 964
+    line [961, 960, 961, 963]
 ```
 
-2026-11-12 962 → 2026-12-11 961（-1）
+2026-11-13 961 → 2026-12-12 963（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # cbro33/Faster-Whisper-XXL-GUI
 
-⭐ 140 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/cbro33/Faster-Whisper-XXL-GUI) · [官网](https://cbro33.github.io/faster-whisper-xxl-gui-site) · 个人维护
+⭐ 142 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/cbro33/Faster-Whisper-XXL-GUI) · [官网](https://cbro33.github.io/faster-whisper-xxl-gui-site) · 个人维护
 
 **Faster-Whisper-XXL 转录引擎的桌面 GUI：本地文件与 YouTube 语音转文字**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cbro33/Faster-Whisper-XXL-GUI 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 136 --> 141
-    line [137, 138, 139, 140, 140]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 136 --> 143
+    line [137, 138, 139, 140, 142]
 ```
 
-2026-11-12 137 → 2026-12-11 140（+3）
+2026-11-13 137 → 2026-12-12 142（+5）
 
 
 ---

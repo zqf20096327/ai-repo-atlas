@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Unity
 
-⭐ 14 · C# · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Unity) · [官网](https://platform.xmax.ai/docs) · 组织维护
+⭐ 14 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Unity) · [官网](https://platform.xmax.ai/docs) · 组织维护
 
 **面向 Unity 开发者的 Xmax 实时交互视频生成接入 SDK**
 
@@ -45,12 +45,12 @@ Unity 包形式分发的 SDK，接入 Xmax 模型实现端到端实时交互视�
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-Unity 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

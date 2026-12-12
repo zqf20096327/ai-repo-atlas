@@ -1,6 +1,6 @@
 # rosenthj/Winter
 
-⭐ 100 · C++ · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/rosenthj/Winter) · 个人维护
+⭐ 101 · C++ · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/rosenthj/Winter) · 个人维护
 
 **UCI 国际象棋引擎：搜索加小型神经网络评估对局**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rosenthj/Winter 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 99 --> 102
+    line [100, 101]
 ```
 
-2026-11-12 100 → 2026-12-11 100（+0）
+2026-11-13 100 → 2026-12-12 101（+1）
 
 
 ---

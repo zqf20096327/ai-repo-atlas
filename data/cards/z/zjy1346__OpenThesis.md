@@ -1,6 +1,6 @@
 # zjy1346/OpenThesis
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/zjy1346/OpenThesis) · [官网](https://openthesis.cc.cd/) · 个人维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/zjy1346/OpenThesis) · [官网](https://openthesis.cc.cd/) · 个人维护 · 中文 README
 
 **面向长期投资者的开源 Windows 公司研究桌面应用**
 
@@ -45,12 +45,12 @@ Windows x64 桌面应用，为长期投资者做公司基本面研究：先从 S
 ```mermaid
 xychart-beta
     title "zjy1346/OpenThesis 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-12-12"]
     y-axis "stars" 63 --> 68
     line [64, 66, 67, 67]
 ```
 
-2026-11-12 64 → 2026-12-11 67（+3）
+2026-11-13 64 → 2026-12-12 67（+3）
 
 
 ---

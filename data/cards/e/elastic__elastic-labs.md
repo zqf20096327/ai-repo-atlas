@@ -1,6 +1,6 @@
 # elastic/elastic-labs
 
-⭐ 1,144 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/elastic/elastic-labs) · 组织维护
+⭐ 1,144 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/elastic/elastic-labs) · 组织维护
 
 **Elastic 官方示例库：搜索/可观测/安全场景的笔记本与应用**
 
@@ -46,12 +46,12 @@ Elastic 团队维护的可执行 Python notebook 与示例应用集合，覆盖 
 ```mermaid
 xychart-beta
     title "elastic/elastic-labs 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1139 --> 1145
     line [1140, 1141, 1140, 1141, 1142, 1143, 1144, 1144]
 ```
 
-2026-11-12 1,140 → 2026-12-11 1,144（+4）
+2026-11-13 1,140 → 2026-12-12 1,144（+4）
 
 
 ---

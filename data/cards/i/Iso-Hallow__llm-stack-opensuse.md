@@ -1,6 +1,6 @@
 # Iso-Hallow/llm-stack-opensuse
 
-⭐ 7 · 推送 2026-10-26 · [GitHub](https://github.com/Iso-Hallow/llm-stack-opensuse) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **openSUSE 无 GPU 本地 LLM 部署教程（Ollama+Open WebUI）**
 

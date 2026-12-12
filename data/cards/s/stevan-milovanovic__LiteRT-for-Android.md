@@ -1,6 +1,6 @@
 # stevan-milovanovic/LiteRT-for-Android
 
-⭐ 23 · Kotlin · Apache-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/stevan-milovanovic/LiteRT-for-Android) · [官网](https://stevan-milovanovic.github.io/LiteRT-for-Android/) · 个人维护
+⭐ 24 · Kotlin · Apache-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/stevan-milovanovic/LiteRT-for-Android) · [官网](https://stevan-milovanovic.github.io/LiteRT-for-Android/) · 个人维护
 
 **Android 端侧 AI 示例应用：图像分类、描述生成与 LLM 推理**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "stevan-milovanovic/LiteRT-for-Android 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 24（+1）
 
 
 ---

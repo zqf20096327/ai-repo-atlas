@@ -1,6 +1,6 @@
 # yuchanns/copilot-openai-api
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/yuchanns/copilot-openai-api) · 个人维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/yuchanns/copilot-openai-api) · 个人维护
 
 **把 GitHub Copilot 能力转为 OpenAI 兼容 API 的 FastAPI 代理服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuchanns/copilot-openai-api 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-12 60 → 2026-12-11 60（+0）
+2026-11-13 60 → 2026-12-12 61（+1）
 
 
 ---

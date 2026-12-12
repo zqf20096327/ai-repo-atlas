@@ -1,6 +1,6 @@
 # Blushyes/reef
 
-⭐ 84 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Blushyes/reef) · [官网](https://blushyes.github.io/reef-site) · 个人维护 · 中文 README
+⭐ 83 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Blushyes/reef) · [官网](https://blushyes.github.io/reef-site) · 个人维护 · 中文 README
 
 **面向 AI 编码时代的精简终端工作台：浏览、审查与交付代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Blushyes/reef 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-25", "2026-12-12"]
     y-axis "stars" 82 --> 85
-    line [84, 83, 84, 84]
+    line [84, 83, 84, 83]
 ```
 
-2026-11-12 84 → 2026-12-11 84（+0）
+2026-11-13 84 → 2026-12-12 83（-1）
 
 
 ---

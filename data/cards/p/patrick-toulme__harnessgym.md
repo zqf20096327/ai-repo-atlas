@@ -1,6 +1,6 @@
 # patrick-toulme/harnessgym
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/patrick-toulme/harnessgym) · [官网](https://harnessgym.com) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/patrick-toulme/harnessgym) · [官网](https://harnessgym.com) · 个人维护
 
 **迭代改进编码 agent 工具链的开源框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "patrick-toulme/harnessgym 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 49 --> 59
-    line [50, 51, 52, 53, 54, 55, 54, 55, 56, 57, 58, 58]
+    title "patrick-toulme/harnessgym 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 50 --> 61
+    line [51, 52, 53, 54, 55, 54, 55, 56, 57, 58, 60]
 ```
 
-2026-11-12 50 → 2026-12-11 58（+8）
+2026-11-13 51 → 2026-12-12 60（+9）
 
 
 ---

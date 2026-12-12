@@ -1,6 +1,6 @@
 # sarvarbekabdupattoyev/dictator-win
 
-⭐ 821 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz/) · 个人维护
+⭐ 826 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz/) · 个人维护
 
 **Windows 开源 AI agent：桌面/Chrome/文件控制与 Telegram 任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sarvarbekabdupattoyev/dictator-win 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 744 --> 828
-    line [751, 758, 755, 819, 821, 821]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 744 --> 833
+    line [751, 758, 755, 819, 821, 826]
 ```
 
-2026-12-05 751 → 2026-12-11 821（+70）
+2026-12-05 751 → 2026-12-12 826（+75）
 
 
 ---

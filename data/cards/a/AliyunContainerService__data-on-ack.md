@@ -1,6 +1,6 @@
 # AliyunContainerService/data-on-ack
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/AliyunContainerService/data-on-ack) · [官网](https://aliyuncontainerservice.github.io/data-on-ack/) · 组织维护 · 中文 README
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AliyunContainerService/data-on-ack) · [官网](https://aliyuncontainerservice.github.io/data-on-ack/) · 组织维护 · 中文 README
 
 **面向 ML 工程师的阿里云 ACK 云原生 AI/ML 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AliyunContainerService/data-on-ack 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 12（+1）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

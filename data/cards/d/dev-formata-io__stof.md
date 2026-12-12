@@ -1,6 +1,6 @@
 # dev-formata-io/stof
 
-⭐ 68 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
+⭐ 68 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
 
 **给开发者一个数据与逻辑同文档的沙箱 DSL，AI 按需补全函数体**
 
@@ -47,12 +47,12 @@ Stof 是一种数据与逻辑共存于单一文档的 DSL 及其多语言运行�
 ```mermaid
 xychart-beta
     title "dev-formata-io/stof 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-12"]
     y-axis "stars" 63 --> 69
     line [64, 65, 66, 67, 68, 68]
 ```
 
-2026-11-12 64 → 2026-12-11 68（+4）
+2026-11-13 64 → 2026-12-12 68（+4）
 
 
 ---

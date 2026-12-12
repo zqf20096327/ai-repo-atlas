@@ -1,6 +1,6 @@
 # sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide
 
-⭐ 32 · 推送 2026-12-07 · [GitHub](https://github.com/sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 48 · 推送 2026-12-07 · [GitHub](https://github.com/sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向量化与金融数据团队的 USDT 充值虚拟卡使用指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 8 --> 34
-    line [10, 32, 32]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 51
+    line [10, 32, 48]
 ```
 
-2026-12-09 10 → 2026-12-11 32（+22）
+2026-12-09 10 → 2026-12-12 48（+38）
 
 
 ---

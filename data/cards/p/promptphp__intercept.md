@@ -1,6 +1,6 @@
 # promptphp/intercept
 
-⭐ 68 · PHP · MIT · 推送 2026-10-21 · [GitHub](https://github.com/promptphp/intercept) · [官网](https://intercept.promptphp.com/) · 组织维护
+⭐ 69 · PHP · MIT · 推送 2026-10-21 · [GitHub](https://github.com/promptphp/intercept) · [官网](https://intercept.promptphp.com/) · 组织维护
 
 **Laravel AI SDK 代理的可复用中间件集合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "promptphp/intercept 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 66 --> 69
-    line [67, 68, 68]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 66 --> 70
+    line [67, 68, 69]
 ```
 
-2026-11-12 67 → 2026-12-11 68（+1）
+2026-11-13 67 → 2026-12-12 69（+2）
 
 
 ---

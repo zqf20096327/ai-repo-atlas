@@ -1,6 +1,6 @@
 # Lyrcaxis/KokoroSharp
 
-⭐ 254 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lyrcaxis/KokoroSharp) · 个人维护
+⭐ 255 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lyrcaxis/KokoroSharp) · 个人维护
 
 **C#/.NET 本地 Kokoro TTS 推理库：多说话人多语言语音合成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lyrcaxis/KokoroSharp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 250 --> 255
-    line [251, 252, 253, 254, 254]
+    title "Lyrcaxis/KokoroSharp 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 251 --> 256
+    line [252, 253, 254, 255]
 ```
 
-2026-11-12 251 → 2026-12-11 254（+3）
+2026-11-13 252 → 2026-12-12 255（+3）
 
 
 ---

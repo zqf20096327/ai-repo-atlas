@@ -1,6 +1,6 @@
 # Hainrixz/whatsapp-agentkit
 
-⭐ 591 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Hainrixz/whatsapp-agentkit) · [官网](https://hainrixz.github.io/whatsapp-agentkit/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **不写代码也能生成 WhatsApp 客服 Agent 的指令系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

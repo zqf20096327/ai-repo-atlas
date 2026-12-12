@@ -1,6 +1,6 @@
 # pioneerjeff-labs/emotion-engine
 
-⭐ 30 · Python · MIT · 推送 2026-08-29 · [GitHub](https://github.com/pioneerjeff-labs/emotion-engine) · [官网](https://pioneerjeff-labs.github.io/emotion-engine/) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-08-29 · [GitHub](https://github.com/pioneerjeff-labs/emotion-engine) · [官网](https://pioneerjeff-labs.github.io/emotion-engine/) · 组织维护 · 中文 README
 
 **给 LLM Agent 的情绪连续性状态层（PAD/信任/衰减）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pioneerjeff-labs/emotion-engine 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-12 29 → 2026-12-11 30（+1）
+2026-11-13 29 → 2026-12-12 31（+2）
 
 
 ---

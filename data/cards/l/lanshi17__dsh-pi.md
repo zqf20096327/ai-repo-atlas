@@ -1,6 +1,6 @@
 # lanshi17/dsh-pi
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lanshi17/dsh-pi) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lanshi17/dsh-pi) · 个人维护 · 中文 README
 
 **DeepSeek Harness 代理的 omp 风格终端 TUI 皮肤与扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lanshi17/dsh-pi 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-26", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-11 4（+0）
+2026-11-26 4 → 2026-12-12 4（+0）
 
 
 ---

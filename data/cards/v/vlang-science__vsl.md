@@ -1,6 +1,6 @@
 # vlang-science/vsl
 
-⭐ 410 · V · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vlang-science/vsl) · [官网](https://vlang-science.github.io/vsl/) · 组织维护
+⭐ 410 · V · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vlang-science/vsl) · [官网](https://vlang-science.github.io/vsl/) · 组织维护
 
 **面向 V 开发者的纯 V 科学计算库：线性代数、数值方法与 GPU 计算**
 
@@ -47,12 +47,12 @@ VSL 是 V 语言的 AI 与高性能科学计算库，MIT 许可。核心能力�
 ```mermaid
 xychart-beta
     title "vlang-science/vsl 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 409 --> 411
     line [410, 410]
 ```
 
-2026-12-10 410 → 2026-12-11 410（+0）
+2026-12-10 410 → 2026-12-12 410（+0）
 
 
 ---

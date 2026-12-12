@@ -1,6 +1,6 @@
 # aicell-lab/bioengine
 
-⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aicell-lab/bioengine) · [官网](https://bioimage.io/#/bioengine) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aicell-lab/bioengine) · [官网](https://bioimage.io/#/bioengine) · 组织维护
 
 **生物图像 AI 的可扩展执行与适配平台**
 
@@ -46,12 +46,12 @@ BioEngine 是连接精选生物图像 AI 模型与可扩展算力的执行层：
 ```mermaid
 xychart-beta
     title "aicell-lab/bioengine 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 11（+1）
 
 
 ---

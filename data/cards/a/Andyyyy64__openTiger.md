@@ -1,6 +1,6 @@
 # Andyyyy64/openTiger
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Andyyyy64/openTiger) · [官网](https://opentiger.dev/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Andyyyy64/openTiger) · [官网](https://opentiger.dev/) · 个人维护
 
 **多 agent 自主开发编排系统：需求到 PR 的持续收敛流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Andyyyy64/openTiger 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 14（+1）
 
 
 ---

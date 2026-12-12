@@ -1,6 +1,6 @@
 # mit-han-lab/torchquantum
 
-⭐ 1,686 · Jupyter Notebook · MIT · 推送 2026-07-06 · [GitHub](https://github.com/mit-han-lab/torchquantum) · [官网](https://torchquantum.org) · 组织维护
+⭐ 1,687 · Jupyter Notebook · MIT · 推送 2026-07-06 · [GitHub](https://github.com/mit-han-lab/torchquantum) · [官网](https://torchquantum.org) · 组织维护
 
 **基于 PyTorch 的量子经典模拟与量子机器学习框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mit-han-lab/torchquantum 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1679 --> 1687
-    line [1681, 1680, 1681, 1682, 1683, 1684, 1686, 1686]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1679 --> 1688
+    line [1681, 1680, 1681, 1682, 1683, 1684, 1686, 1687]
 ```
 
-2026-11-12 1,681 → 2026-12-11 1,686（+5）
+2026-11-13 1,681 → 2026-12-12 1,687（+6）
 
 
 ---

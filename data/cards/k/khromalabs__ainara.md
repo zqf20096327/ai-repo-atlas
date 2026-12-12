@@ -1,6 +1,6 @@
 # khromalabs/ainara
 
-⭐ 34 · Python · LGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/khromalabs/ainara) · [官网](https://ainara.app) · 组织维护
+⭐ 34 · Python · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/khromalabs/ainara) · [官网](https://ainara.app) · 组织维护
 
 **本地优先的桌面 AI 伙伴框架：编排 AI agent 并热切换本地/远程模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khromalabs/ainara 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-12 34 → 2026-12-11 34（+0）
+2026-11-13 34 → 2026-12-12 34（+0）
 
 
 ---

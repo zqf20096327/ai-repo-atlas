@@ -1,6 +1,6 @@
 # nazek52/tuneproof
 
-⭐ 3 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/nazek52/tuneproof) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/nazek52/tuneproof) · 个人维护
 
 **可复现的 LoRA 微调实验教程：CPU 可跑、带负对照与数据审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nazek52/tuneproof 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-21", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-21 3 → 2026-12-11 3（+0）
+2026-11-21 3 → 2026-12-12 4（+1）
 
 
 ---

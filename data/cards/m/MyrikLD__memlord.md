@@ -1,6 +1,6 @@
 # MyrikLD/memlord
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/MyrikLD/memlord) · 组织维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/MyrikLD/memlord) · 组织维护
 
 **自托管多用户 MCP 记忆服务器，供个人与团队使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MyrikLD/memlord 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 33
+    line [30, 32]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 32（+2）
 
 
 ---

@@ -46,12 +46,12 @@ MagicQuant 是面向 llama.cpp 的混合精度 GGUF 发现引擎：读取现有�
 ```mermaid
 xychart-beta
     title "magiccodingman/MagicQuant 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-12 49 → 2026-12-11 49（+0）
+2026-11-13 49 → 2026-12-12 49（+0）
 
 
 ---

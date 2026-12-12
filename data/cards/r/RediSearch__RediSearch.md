@@ -1,6 +1,6 @@
 # RediSearch/RediSearch
 
-⭐ 6,248 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/RediSearch/RediSearch) · [官网](https://redis.io/docs/latest/develop/ai/search-and-query/) · 组织维护
+⭐ 6,250 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/RediSearch/RediSearch) · [官网](https://redis.io/docs/latest/develop/ai/search-and-query/) · 组织维护
 
 **Redis 的查询与索引引擎：二级索引、全文与向量搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RediSearch/RediSearch 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 6243 --> 6249
-    line [6244, 6245, 6246, 6245, 6244, 6247, 6246, 6248, 6248]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 6243 --> 6251
+    line [6244, 6245, 6246, 6245, 6244, 6247, 6246, 6248, 6250]
 ```
 
-2026-11-12 6,244 → 2026-12-11 6,248（+4）
+2026-11-13 6,244 → 2026-12-12 6,250（+6）
 
 
 ---

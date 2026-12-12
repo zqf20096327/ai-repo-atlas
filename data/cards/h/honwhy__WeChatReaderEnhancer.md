@@ -1,6 +1,6 @@
 # honwhy/WeChatReaderEnhancer
 
-⭐ 35 · TypeScript · 推送 2025-12-15 · [GitHub](https://github.com/honwhy/WeChatReaderEnhancer) · [官网](https://wxreader.honwhy.wang) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **增强电脑端微信公众号阅读的 Chrome 扩展**
 

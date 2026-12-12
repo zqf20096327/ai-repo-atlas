@@ -1,6 +1,6 @@
 # tezra-io/fermix
 
-⭐ 24 · Elixir · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tezra-io/fermix) · [官网](https://fermix.ai) · 组织维护
+⭐ 24 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tezra-io/fermix) · [官网](https://fermix.ai) · 组织维护
 
 **自托管的个人多 agent AI 守护进程：通过你已在用的聊天渠道触达**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tezra-io/fermix 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    title "tezra-io/fermix 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [23, 24, 24]
 ```
 
-2026-11-12 22 → 2026-12-11 24（+2）
+2026-11-13 23 → 2026-12-12 24（+1）
 
 
 ---

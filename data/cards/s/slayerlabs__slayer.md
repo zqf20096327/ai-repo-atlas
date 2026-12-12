@@ -1,6 +1,6 @@
 # slayerlabs/slayer
 
-⭐ 48 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slayerlabs/slayer) · [官网](https://slayer.fabryka.ai/) · 组织维护
+⭐ 49 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slayerlabs/slayer) · [官网](https://slayer.fabryka.ai/) · 组织维护
 
 **波兰语 LLM 实验室：低成本微调 Qwen 基座做波兰语专用模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "slayerlabs/slayer 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-12 48 → 2026-12-11 48（+0）
+2026-11-13 48 → 2026-12-12 49（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # soulsimulation/souls
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soulsimulation/souls) · [官网](https://soul.game) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/soulsimulation/souls) · [官网](https://soul.game) · 组织维护
 
 **让每个角色由主人自己的 AI agent 驱动的多人 3D 模拟世界**
 
@@ -46,12 +46,12 @@ Souls 提供持续实时运行的持久 3D 世界，每个角色（Soul）的心
 ```mermaid
 xychart-beta
     title "soulsimulation/souls 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-11-18 6 → 2026-12-11 8（+2）
+2026-11-18 6 → 2026-12-12 9（+3）
 
 
 ---

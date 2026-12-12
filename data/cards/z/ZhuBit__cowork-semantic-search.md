@@ -1,6 +1,6 @@
 # ZhuBit/cowork-semantic-search
 
-⭐ 31 · Python · AGPL-3.0 · 推送 2026-03-24 · [GitHub](https://github.com/ZhuBit/cowork-semantic-search) · 个人维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-03-24 · [GitHub](https://github.com/ZhuBit/cowork-semantic-search) · 个人维护
 
 **本地文档语义搜索 MCP 服务器：让 AI 工具检索你的文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhuBit/cowork-semantic-search 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-12 31 → 2026-12-11 31（+0）
+2026-11-13 31 → 2026-12-12 32（+1）
 
 
 ---

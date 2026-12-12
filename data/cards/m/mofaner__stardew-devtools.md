@@ -1,6 +1,6 @@
 # mofaner/stardew-devtools
 
-⭐ 3 · C# · 推送 2026-12-09 · [GitHub](https://github.com/mofaner/stardew-devtools) · 个人维护 · 中文 README
+⭐ 3 · C# · 推送 2026-12-10 · [GitHub](https://github.com/mofaner/stardew-devtools) · 个人维护 · 中文 README
 
 **面向 AI Agent 与开发者的星露谷 1.6 模组开发资料库与测试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mofaner/stardew-devtools 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

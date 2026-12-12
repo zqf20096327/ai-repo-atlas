@@ -1,6 +1,6 @@
 # sljeff/anycast
 
-⭐ 64 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sljeff/anycast) · [官网](https://anycast.website) · 个人维护
+⭐ 64 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sljeff/anycast) · [官网](https://anycast.website) · 个人维护
 
 **AI 播客应用：RSS 订阅与 AI 转录翻译**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "sljeff/anycast 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-12 63 → 2026-12-11 64（+1）
+2026-11-13 63 → 2026-12-12 64（+1）
 
 
 ---

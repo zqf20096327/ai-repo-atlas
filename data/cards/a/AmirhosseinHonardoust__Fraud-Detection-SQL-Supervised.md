@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Fraud-Detection-SQL-Supervised 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 31 --> 34
     line [33, 32, 32]
 ```
 
-2026-11-12 33 → 2026-12-11 32（-1）
+2026-11-13 33 → 2026-12-12 32（-1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pinkpixel-dev/mem0-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    title "pinkpixel-dev/mem0-mcp 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 96 --> 98
+    line [97, 97]
 ```
 
-2026-11-12 96 → 2026-12-11 97（+1）
+2026-11-13 97 → 2026-12-12 97（+0）
 
 
 ---

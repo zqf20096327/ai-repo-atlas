@@ -1,6 +1,6 @@
 # Tools2U/AI-Website-Audit-CLI
 
-⭐ 65 · Python · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Tools2U/AI-Website-Audit-CLI) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Tools2U/AI-Website-Audit-CLI) · 个人维护
 
 **网站审计 CLI：确定性规则检查加 OpenAI 生成改进报告**
 
@@ -45,12 +45,12 @@ Python 命令行工具，将公开网站 URL 转为结构化审计包：抓取�
 ```mermaid
 xychart-beta
     title "Tools2U/AI-Website-Audit-CLI 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-12 64 → 2026-12-11 65（+1）
+2026-11-13 64 → 2026-12-12 66（+2）
 
 
 ---

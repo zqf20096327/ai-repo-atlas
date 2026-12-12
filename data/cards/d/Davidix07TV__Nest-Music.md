@@ -1,6 +1,6 @@
 # Davidix07TV/Nest-Music
 
-⭐ 17 · Kotlin · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Davidix07TV/Nest-Music) · [官网](https://davidix07tv.github.io/Nest-Music/) · 个人维护
+⭐ 17 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Davidix07TV/Nest-Music) · [官网](https://davidix07tv.github.io/Nest-Music/) · 个人维护
 
 **YouTube Music 第三方客户端，支持 Android/Windows/Linux**
 
@@ -46,12 +46,12 @@ Nest Music 是 Metrolist 与 Kodama 项目的 fork，为终端用户提供 YouTu
 ```mermaid
 xychart-beta
     title "Davidix07TV/Nest-Music 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-11-30", "2026-12-12"]
     y-axis "stars" 12 --> 18
     line [13, 16, 17, 17]
 ```
 
-2026-11-12 13 → 2026-12-11 17（+4）
+2026-11-13 13 → 2026-12-12 17（+4）
 
 
 ---

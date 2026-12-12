@@ -1,6 +1,6 @@
 # xgpxg/aiway
 
-⭐ 57 · Rust · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/xgpxg/aiway) · [官网](https://xgpxg.github.io/aiway/) · 个人维护 · 中文 README
+⭐ 58 · Rust · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/xgpxg/aiway) · [官网](https://xgpxg.github.io/aiway/) · 个人维护 · 中文 README
 
 **Rust 编写的 API + AI 融合网关，供开发/运维转发管理请求**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xgpxg/aiway 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-12 57 → 2026-12-11 57（+0）
+2026-11-13 57 → 2026-12-12 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ammarkassabli/ai-site-cloner
 
-⭐ 121 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ammarkassabli/ai-site-cloner) · 个人维护
+⭐ 121 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ammarkassabli/ai-site-cloner) · 个人维护
 
 **把在线网站测量式克隆为可维护 Next.js 应用的平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ammarkassabli/ai-site-cloner 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-12"]
     y-axis "stars" 36 --> 128
     line [43, 121, 121]
 ```
 
-2026-12-05 43 → 2026-12-11 121（+78）
+2026-12-05 43 → 2026-12-12 121（+78）
 
 
 ---

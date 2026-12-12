@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "una-auxme/ros2smolvla_docker 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 26, 26]
+    title "una-auxme/ros2smolvla_docker 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 23 --> 27
+    line [24, 26, 26]
 ```
 
-2026-11-12 23 → 2026-12-11 26（+3）
+2026-11-13 24 → 2026-12-12 26（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # leggedrobotics/wild_visual_navigation
 
-⭐ 335 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/leggedrobotics/wild_visual_navigation) · [官网](https://sites.google.com/leggedrobotics.com/wild-visual-navigation) · 组织维护
+⭐ 336 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/leggedrobotics/wild_visual_navigation) · [官网](https://sites.google.com/leggedrobotics.com/wild-visual-navigation) · 组织维护
 
 **移动机器人视觉可通行性自监督在线学习系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leggedrobotics/wild_visual_navigation 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 330 --> 336
-    line [331, 332, 333, 334, 335, 335]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 330 --> 337
+    line [331, 332, 333, 334, 335, 336]
 ```
 
-2026-11-12 331 → 2026-12-11 335（+4）
+2026-11-13 331 → 2026-12-12 336（+5）
 
 
 ---

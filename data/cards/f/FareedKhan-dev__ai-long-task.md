@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/ai-long-task 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    title "FareedKhan-dev/ai-long-task 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
 ```
 
-2026-11-12 56 → 2026-12-11 57（+1）
+2026-11-13 57 → 2026-12-12 57（+0）
 
 
 ---

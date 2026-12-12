@@ -1,6 +1,6 @@
 # IvenKooLab/loci
 
-⭐ 101 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
 
 **给 AI 编码工具的共享记忆库：混合检索、带引文问答、MCP 接入**
 
@@ -46,12 +46,12 @@ loci 把散落的笔记、项目文档与 agent 记忆整合为本机知识库�
 ```mermaid
 xychart-beta
     title "IvenKooLab/loci 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-27", "2026-12-12"]
     y-axis "stars" 100 --> 103
     line [101, 102, 101, 101]
 ```
 
-2026-11-12 101 → 2026-12-11 101（+0）
+2026-11-13 101 → 2026-12-12 101（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nodemode-dev/formAT
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/nodemode-dev/formAT) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nodemode-dev/formAT) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **用自有 API Key 运行的本地聊天与 agent 工作台，替代 Claude Desktop**
 
@@ -46,12 +46,12 @@ FormAT 是 FormAI 系列中的聊天与 agent 工作台应用：以用户自己�
 ```mermaid
 xychart-beta
     title "nodemode-dev/formAT 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-12"]
     y-axis "stars" 7 --> 11
     line [8, 10, 10]
 ```
 
-2026-12-03 8 → 2026-12-11 10（+2）
+2026-12-03 8 → 2026-12-12 10（+2）
 
 
 ---

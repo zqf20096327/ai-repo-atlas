@@ -1,6 +1,6 @@
 # model-delivery/registry
 
-⭐ 7 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
 
 **自托管模型注册表：镜像一次，从自有基础设施向 HF 客户端提供下载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "model-delivery/registry 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 10]
 ```
 
-2026-11-21 5 → 2026-12-11 7（+2）
+2026-11-21 5 → 2026-12-12 10（+5）
 
 
 ---

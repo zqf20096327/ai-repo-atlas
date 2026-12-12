@@ -1,6 +1,6 @@
 # ymcrcat/rgpu
 
-⭐ 81 · C++ · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ymcrcat/rgpu) · [官网](https://rgpu.dev) · 个人维护
+⭐ 82 · C++ · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ymcrcat/rgpu) · [官网](https://rgpu.dev) · 个人维护
 
 **远程 GPU 运行时：本机 Python/PyTorch 程序在远端 NVIDIA GPU 上执行**
 
@@ -45,12 +45,12 @@ rGPU 让客户端程序（如在无 CUDA 的 Mac 上）将 GPU 计算卸载到�
 ```mermaid
 xychart-beta
     title "ymcrcat/rgpu 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 77 --> 82
-    line [78, 79, 80, 81, 81]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 77 --> 83
+    line [78, 79, 80, 81, 82]
 ```
 
-2026-11-12 78 → 2026-12-11 81（+3）
+2026-11-13 78 → 2026-12-12 82（+4）
 
 
 ---

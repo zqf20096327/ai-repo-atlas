@@ -1,6 +1,6 @@
 # zeronesun/cybernetic-your-agent
 
-⭐ 30 · MIT · 推送 2026-10-03 · [GitHub](https://github.com/zeronesun/cybernetic-your-agent) · 个人维护 · 中文 README
+⭐ 31 · MIT · 推送 2026-10-03 · [GitHub](https://github.com/zeronesun/cybernetic-your-agent) · 个人维护 · 中文 README
 
 **用钱学森工程控制论重组 AI Agent 记忆与技能架构的教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeronesun/cybernetic-your-agent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 27 --> 31
-    line [28, 30, 30]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 27 --> 32
+    line [28, 30, 31]
 ```
 
-2026-11-12 28 → 2026-12-11 30（+2）
+2026-11-13 28 → 2026-12-12 31（+3）
 
 
 ---

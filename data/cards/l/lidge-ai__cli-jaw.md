@@ -1,6 +1,6 @@
 # lidge-ai/cli-jaw
 
-⭐ 219 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lidge-ai/cli-jaw) · [官网](https://lidge-ai.github.io/cli-jaw/) · 组织维护 · 中文 README
+⭐ 220 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lidge-ai/cli-jaw) · [官网](https://lidge-ai.github.io/cli-jaw/) · 组织维护 · 中文 README
 
 **把多个 AI 编码 CLI 统一到一个助手与仪表盘的管理工具**
 
@@ -46,12 +46,12 @@ CLI-JAW 通过 npm 或安装包运行，将 Claude、Codex、Cursor、Grok、Cop
 ```mermaid
 xychart-beta
     title "lidge-ai/cli-jaw 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 214 --> 220
-    line [215, 216, 218, 219, 219]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 214 --> 221
+    line [215, 216, 218, 219, 220]
 ```
 
-2026-11-12 215 → 2026-12-11 219（+4）
+2026-11-13 215 → 2026-12-12 220（+5）
 
 
 ---

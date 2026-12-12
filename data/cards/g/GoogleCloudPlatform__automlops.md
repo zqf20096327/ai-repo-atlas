@@ -45,13 +45,13 @@ AutoMLOps 是 Google Cloud Platform 组织下的 MLOps 流水线生成与运维�
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/automlops 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-11"]
+    title "GoogleCloudPlatform/automlops 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-12"]
     y-axis "stars" 256 --> 261
-    line [258, 259, 260, 257, 258, 258]
+    line [259, 260, 257, 258, 258]
 ```
 
-2026-11-12 258 → 2026-12-11 258（+0）
+2026-11-13 259 → 2026-12-12 258（-1）
 
 
 ---

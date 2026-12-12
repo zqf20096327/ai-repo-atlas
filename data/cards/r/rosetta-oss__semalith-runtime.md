@@ -45,13 +45,13 @@ Semalith Runtime 以 Docker 镜像发布（仓库不含源码），在数据与 
 
 ```mermaid
 xychart-beta
-    title "rosetta-oss/semalith-runtime 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "rosetta-oss/semalith-runtime 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-12 4 → 2026-12-11 6（+2）
+2026-11-13 5 → 2026-12-12 6（+1）
 
 
 ---

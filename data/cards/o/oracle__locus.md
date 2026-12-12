@@ -1,6 +1,6 @@
 # oracle/locus
 
-⭐ 22 · Python · UPL-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
+⭐ 22 · Python · UPL-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
 
 **给开发者用的多 Agent 编排 SDK，每个关键动作前设准入门**
 
@@ -47,12 +47,12 @@ Oracle 开源（UPL-1.0）的 Python 多 Agent 推理编排 SDK，提供单一 A
 ```mermaid
 xychart-beta
     title "oracle/locus 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-12-09 21 → 2026-12-11 22（+1）
+2026-12-09 21 → 2026-12-12 22（+1）
 
 
 ---

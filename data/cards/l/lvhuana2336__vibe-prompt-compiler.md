@@ -1,6 +1,6 @@
 # lvhuana2336/vibe-prompt-compiler
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lvhuana2336/vibe-prompt-compiler) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 AI 编程工具用户把自然语言想法编译成可执行开发提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # polyrabbit/hacker-news-digest
 
-⭐ 754 · Python · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/polyrabbit/hacker-news-digest) · [官网](http://hackernews.betacat.io/) · 个人维护 · 中文 README
+⭐ 754 · Python · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/polyrabbit/hacker-news-digest) · [官网](http://hackernews.betacat.io/) · 个人维护 · 中文 README
 
 **为 Hacker News 首页新闻生成 AI 摘要的静态站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "polyrabbit/hacker-news-digest 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-12"]
     y-axis "stars" 753 --> 756
     line [754, 755, 754, 755, 754, 754]
 ```
 
-2026-11-12 754 → 2026-12-11 754（+0）
+2026-11-13 754 → 2026-12-12 754（+0）
 
 
 ---

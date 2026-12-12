@@ -1,6 +1,6 @@
 # anymouschina/TapCanvas
 
-⭐ 748 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anymouschina/TapCanvas) · [官网](https://tapcanvas.uk/) · 个人维护 · 中文 README
+⭐ 750 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anymouschina/TapCanvas) · [官网](https://tapcanvas.uk/) · 个人维护 · 中文 README
 
 **面向AI影视与漫剧创作者的Agent原生无限画布，一键成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anymouschina/TapCanvas 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 747 --> 749
-    line [748, 748]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 747 --> 751
+    line [748, 750]
 ```
 
-2026-12-10 748 → 2026-12-11 748（+0）
+2026-12-10 748 → 2026-12-12 750（+2）
 
 
 ---

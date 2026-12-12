@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 47,322 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 47,730 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**多订阅池化本地网关：让任一 agent 用所有已购模型额度**
+**把已购的各 AI 订阅池化到本地网关，供任意 agent 使用**
 
-以本地应用与本地网关（127.0.0.1:3425）形式管理用户已订阅的各家模型服务：汇总订阅账号、按量计费 key 与本地模型为统一模型列表，改写各 agent 自身配置文件中的关键项实现任选模型；额度耗尽时按路由组规则（smart/order/rotate/usage/pace）切换账号或供应商；提供本地隐私脱敏、订阅账号发现、每日预热与插件机制。支持 macOS/Windows/Linux、Docker、Termux，含 GUI、TUI、Web UI 与 CLI。面向同时使用多个 agent、多个供应商或多账号的用户。
+本地运行的网关应用：将用户已付费的 Claude/ChatGPT/Copilot/GLM/Kimi 等订阅与 API key 汇聚到 127.0.0.1:3425 网关，翻译 OpenAI/Anthropic/Gemini 协议并互相转发（含流式、工具调用、推理）。支持为每个 agent 改写其配置中的 base URL/key、配额用尽后按路由组故障转移（smart/order/rotate/usage/pace 五种模式）、本地离线掩码隐私信息、插件扩展。提供菜单栏、GUI、TUI、Web UI、CLI 与 Docker 形态，支持 macOS/Windows/Linux/Termux。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 本地网关翻译 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议，含流式、工具调用与推理内容
-- 路由组五种模式在账号与供应商间自动接管，agent 侧不报错
-- 本地脱敏：key/邮箱等在请求发出前替换为占位符、回复中还原
-- 订阅账号发现可关闭（MAGPIE_NO_ACCOUNTS=1 或设置开关）
+- 本地网关翻译 OpenAI Chat/Responses、Anthropic Messages、Gemini 协议
+- 路由组故障转移与意图路由，配额用尽自动切换账号/模型
+- 本地掩码敏感值（规则+可选本机模型），响应中原样还原
+- 支持约百种 agent，任一接受 base URL 的工具亦可接入
 
 ## 适用场景
 
-- 让 Claude Code 使用 ChatGPT 订阅里的模型
-- 一个额度用完后自动切换到下一个账号或供应商
-- 在把 prompt 发给供应商前掩盖本机 key 与密码
+- 在 Claude Code 中使用 ChatGPT 订阅的模型
+- 多账号/多订阅配额自动接力，避免中断
+- 发送前在本机掩码 prompt 中的密钥与邮箱
 
 ## 场景标签
 
@@ -45,19 +45,20 @@
 
 > L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
+> L80:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:3425, which routes them thr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yetone/magpie 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 34194 --> 48515
-    line [35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268, 45723, 45983, 46204, 46660, 47322, 47322]
+    title "yetone/magpie 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 34918 --> 48894
+    line [36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268, 45723, 45983, 46204, 46660, 47322, 47730]
 ```
 
-2026-11-12 35,387 → 2026-12-11 47,322（+11,935）
+2026-11-13 36,082 → 2026-12-12 47,730（+11,648）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ea65e84113d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `33418b3baae6` · [字段定义](../../DATASET.md)*

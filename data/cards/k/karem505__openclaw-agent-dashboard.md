@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "karem505/openclaw-agent-dashboard 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-25", "2026-12-11"]
-    y-axis "stars" 47 --> 51
-    line [48, 49, 50, 50]
+    title "karem505/openclaw-agent-dashboard 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
+    y-axis "stars" 48 --> 51
+    line [49, 50, 50]
 ```
 
-2026-11-12 48 → 2026-12-11 50（+2）
+2026-11-13 49 → 2026-12-12 50（+1）
 
 
 ---

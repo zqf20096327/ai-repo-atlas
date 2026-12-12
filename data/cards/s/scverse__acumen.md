@@ -1,6 +1,6 @@
 # scverse/acumen
 
-⭐ 20 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
 
 **为 Python 包训练和优化编码 agent 技能的工具包**
 
@@ -46,12 +46,12 @@ acumen 是一个 Python 包，用于为任意 Python 包构建、基准测试和
 ```mermaid
 xychart-beta
     title "scverse/acumen 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

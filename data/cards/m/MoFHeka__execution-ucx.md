@@ -1,6 +1,6 @@
 # MoFHeka/execution-ucx
 
-⭐ 35 · C++ · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/MoFHeka/execution-ucx) · 个人维护
+⭐ 35 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MoFHeka/execution-ucx) · 个人维护
 
 **面向现代 C++ 的 RDMA 通信后端：std::execution 风格的 UCX 运行时与 RPC**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MoFHeka/execution-ucx 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-12 34 → 2026-12-11 35（+1）
+2026-11-13 34 → 2026-12-12 35（+1）
 
 
 ---

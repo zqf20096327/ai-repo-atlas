@@ -1,6 +1,6 @@
 # edrin09/boki
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/edrin09/boki) · [官网](https://edrin09.github.io/boki/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/edrin09/boki) · [官网](https://edrin09.github.io/boki/) · 个人维护 · 中文 README
 
 **离线优先的开源财务软件，AI 帮小微企业记账**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "edrin09/boki 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 9, 10, 11, 11]
+    title "edrin09/boki 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 10, 11, 12]
 ```
 
-2026-11-12 7 → 2026-12-11 11（+4）
+2026-11-13 8 → 2026-12-12 12（+4）
 
 
 ---

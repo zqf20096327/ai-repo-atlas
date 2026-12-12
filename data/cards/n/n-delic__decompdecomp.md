@@ -1,6 +1,6 @@
 # n-delic/decompdecomp
 
-⭐ 287 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/n-delic/decompdecomp) · [官网](http://decomp.ndelic.com/) · 组织维护
+⭐ 288 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/n-delic/decompdecomp) · [官网](http://decomp.ndelic.com/) · 组织维护
 
 **AI agent 辅助反编译自有游戏为可逐字节重建的 C/C++ 的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "n-delic/decompdecomp 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 283 --> 288
-    line [284, 285, 287, 287]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 283 --> 289
+    line [284, 285, 287, 288]
 ```
 
-2026-12-05 284 → 2026-12-11 287（+3）
+2026-12-05 284 → 2026-12-12 288（+4）
 
 
 ---

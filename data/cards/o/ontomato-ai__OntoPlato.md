@@ -1,6 +1,6 @@
 # ontomato-ai/OntoPlato
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
+⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
 
 **面向企业的开源本体平台：治理数据身份权限并用 Agent 查询分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ontomato-ai/OntoPlato 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 8 --> 35
-    line [10, 13, 15, 16, 22, 33, 33]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 8 --> 37
+    line [10, 13, 15, 16, 22, 33, 35]
 ```
 
-2026-12-03 10 → 2026-12-11 33（+23）
+2026-12-03 10 → 2026-12-12 35（+25）
 
 
 ---

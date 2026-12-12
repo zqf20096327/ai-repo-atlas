@@ -45,12 +45,12 @@ Python/Flask Web 应用：粘贴公开 GitHub URL 后自动克隆仓库、递归
 ```mermaid
 xychart-beta
     title "gauravvij/GithubRepoAgent 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

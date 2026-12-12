@@ -1,6 +1,6 @@
 # MatsMoll/aligned
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/MatsMoll/aligned) · [官网](https://www.aligned.codes) · 个人维护
+⭐ 61 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/MatsMoll/aligned) · [官网](https://www.aligned.codes) · 个人维护
 
 **面向 ML 的数据/模型契约管理工具，降低数据债**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MatsMoll/aligned 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-12 61 → 2026-12-11 61（+0）
+2026-11-13 61 → 2026-12-12 61（+0）
 
 
 ---

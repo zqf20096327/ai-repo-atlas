@@ -1,6 +1,6 @@
 # Damkohler/jlc-comfyui-nodes
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/Damkohler/jlc-comfyui-nodes) · 个人维护
+⭐ 27 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/Damkohler/jlc-comfyui-nodes) · 个人维护
 
 **ComfyUI 自定义节点集：非递归多 ControlNet 组合与 Flux 工作流工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Damkohler/jlc-comfyui-nodes 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-12 26 → 2026-12-11 26（+0）
+2026-11-13 26 → 2026-12-12 27（+1）
 
 
 ---

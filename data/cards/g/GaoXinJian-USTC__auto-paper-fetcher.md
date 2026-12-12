@@ -1,6 +1,6 @@
 # GaoXinJian-USTC/auto-paper-fetcher
 
-⭐ 3 · Python · 推送 2026-10-26 · [GitHub](https://github.com/GaoXinJian-USTC/auto-paper-fetcher) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给研究者的 arXiv 论文自动追踪与深读本地工作台**
 

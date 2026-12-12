@@ -1,6 +1,6 @@
 # Novartis/torchsurv
 
-⭐ 218 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Novartis/torchsurv) · [官网](http://opensource.nibr.com/torchsurv/) · 组织维护
+⭐ 219 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Novartis/torchsurv) · [官网](http://opensource.nibr.com/torchsurv/) · 组织维护
 
 **PyTorch 生态的深度生存分析工具包，供自定义神经生存模型使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Novartis/torchsurv 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 216 --> 219
-    line [217, 218, 218]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 216 --> 220
+    line [217, 218, 219]
 ```
 
-2026-11-12 217 → 2026-12-11 218（+1）
+2026-11-13 217 → 2026-12-12 219（+2）
 
 
 ---

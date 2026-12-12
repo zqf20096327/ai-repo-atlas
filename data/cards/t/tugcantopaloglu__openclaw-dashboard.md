@@ -1,6 +1,6 @@
 # tugcantopaloglu/openclaw-dashboard
 
-⭐ 703 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/tugcantopaloglu/openclaw-dashboard) · [官网](https://github.com/tugcantopaloglu/openclaw-dashboard/releases/latest) · 个人维护
+⭐ 704 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/tugcantopaloglu/openclaw-dashboard) · [官网](https://github.com/tugcantopaloglu/openclaw-dashboard/releases/latest) · 个人维护
 
 **为 OpenClaw AI agent 提供安全实时监控面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tugcantopaloglu/openclaw-dashboard 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-12"]
     y-axis "stars" 702 --> 705
-    line [703, 704, 703, 703]
+    line [703, 704, 703, 704]
 ```
 
-2026-11-12 703 → 2026-12-11 703（+0）
+2026-11-13 703 → 2026-12-12 704（+1）
 
 
 ---

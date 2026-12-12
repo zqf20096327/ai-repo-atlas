@@ -1,6 +1,6 @@
 # togethercomputer/open-data-scientist
 
-⭐ 190 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/togethercomputer/open-data-scientist) · 组织维护
+⭐ 189 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/togethercomputer/open-data-scientist) · 组织维护
 
 **执行数据分析任务并生成报告的 ReAct 数据科学 AI Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "togethercomputer/open-data-scientist 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 189 --> 191
-    line [190, 190]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 188 --> 191
+    line [190, 189]
 ```
 
-2026-11-12 190 → 2026-12-11 190（+0）
+2026-11-13 190 → 2026-12-12 189（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cloudwego/eino-ext
 
-⭐ 843 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cloudwego/eino-ext) · [官网](https://www.cloudwego.io/zh/docs/eino/core_modules/components/) · 组织维护 · 中文 README
+⭐ 844 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cloudwego/eino-ext) · [官网](https://www.cloudwego.io/zh/docs/eino/core_modules/components/) · 组织维护 · 中文 README
 
 **Eino LLM 框架的官方扩展集合：组件实现、回调、DevOps 工具**
 
@@ -46,12 +46,12 @@ CloudWeGo（字节跳动）维护的 Eino 框架扩展仓库，收录 Eino 各�
 ```mermaid
 xychart-beta
     title "cloudwego/eino-ext 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 835 --> 844
-    line [836, 837, 838, 840, 841, 842, 843, 842, 843, 843]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 835 --> 845
+    line [836, 837, 838, 840, 841, 842, 843, 842, 843, 844]
 ```
 
-2026-11-12 836 → 2026-12-11 843（+7）
+2026-11-13 836 → 2026-12-12 844（+8）
 
 
 ---

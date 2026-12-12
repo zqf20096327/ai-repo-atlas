@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 530 --> 535
-    line [531, 532, 533, 534, 533, 533]
+    title "Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 531 --> 535
+    line [532, 533, 534, 533, 533]
 ```
 
-2026-11-12 531 → 2026-12-11 533（+2）
+2026-11-13 532 → 2026-12-12 533（+1）
 
 
 ---

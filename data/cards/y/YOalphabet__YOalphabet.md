@@ -1,6 +1,6 @@
 # YOalphabet/YOalphabet
 
-⭐ 23 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/YOalphabet/YOalphabet) · [官网](https://yoalphabet.github.io/YOalphabet/) · 个人维护
+⭐ 23 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/YOalphabet/YOalphabet) · [官网](https://yoalphabet.github.io/YOalphabet/) · 个人维护
 
 **16 字符的 4-bit 几何文字系统：字形由二进制码生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YOalphabet/YOalphabet 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12"]
     y-axis "stars" 21 --> 24
     line [22, 23, 22, 23, 23]
 ```
 
-2026-11-12 22 → 2026-12-11 23（+1）
+2026-11-13 22 → 2026-12-12 23（+1）
 
 
 ---

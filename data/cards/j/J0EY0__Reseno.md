@@ -1,6 +1,6 @@
 # J0EY0/Reseno
 
-⭐ 10 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/J0EY0/Reseno) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/J0EY0/Reseno) · 个人维护 · 中文 README
 
 **自托管简历工作台：AI 以提案方式撰写与定制简历**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "J0EY0/Reseno 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

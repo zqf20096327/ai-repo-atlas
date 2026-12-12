@@ -1,6 +1,6 @@
 # Poptin-LTD/Poptin-MCP
 
-⭐ 36 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Poptin-LTD/Poptin-MCP) · [官网](https://poptin.com/) · 组织维护
+⭐ 37 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Poptin-LTD/Poptin-MCP) · [官网](https://poptin.com/) · 组织维护
 
 **让 AI agent 通过自然语言管理 Poptin 邮件营销与弹窗的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Poptin 官方 MCP 服务器，托管在 https://mcp.popt.in/mcp，通过 Streama
 ```mermaid
 xychart-beta
     title "Poptin-LTD/Poptin-MCP 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-11"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-16", "2026-12-12"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-16 36 → 2026-12-11 36（+0）
+2026-11-16 36 → 2026-12-12 37（+1）
 
 
 ---

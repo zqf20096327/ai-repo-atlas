@@ -1,6 +1,6 @@
 # microsoft/TransformerCompression
 
-⭐ 468 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/microsoft/TransformerCompression) · 组织维护
+⭐ 469 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/microsoft/TransformerCompression) · 组织维护
 
 **SliceGPT 官方代码库：通过正交变换剪切压缩 Transformer/LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/TransformerCompression 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 464 --> 469
-    line [465, 466, 465, 466, 468, 468]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 464 --> 470
+    line [465, 466, 465, 466, 468, 469]
 ```
 
-2026-11-12 465 → 2026-12-11 468（+3）
+2026-11-13 465 → 2026-12-12 469（+4）
 
 
 ---

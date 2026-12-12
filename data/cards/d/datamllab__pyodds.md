@@ -1,6 +1,6 @@
 # datamllab/pyodds
 
-⭐ 257 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/datamllab/pyodds) · 组织维护
+⭐ 258 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/datamllab/pyodds) · 组织维护
 
 **面向数据挖掘用户的端到端离群点检测 Python 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datamllab/pyodds 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-11"]
-    y-axis "stars" 256 --> 258
-    line [257, 257]
+    x-axis ["2026-12-02", "2026-12-12"]
+    y-axis "stars" 256 --> 259
+    line [257, 258]
 ```
 
-2026-12-02 257 → 2026-12-11 257（+0）
+2026-12-02 257 → 2026-12-12 258（+1）
 
 
 ---

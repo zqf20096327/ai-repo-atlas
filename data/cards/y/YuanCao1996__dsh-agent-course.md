@@ -1,6 +1,6 @@
 # YuanCao1996/dsh-agent-course
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/YuanCao1996/dsh-agent-course) · [官网](https://yuancao1996.github.io/dsh-agent-course/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/YuanCao1996/dsh-agent-course) · [官网](https://yuancao1996.github.io/dsh-agent-course/) · 个人维护 · 中文 README
 
 **面向 Agent 初学者的 22 章 DSH 插件与游戏 Agent 阅读课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuanCao1996/dsh-agent-course 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

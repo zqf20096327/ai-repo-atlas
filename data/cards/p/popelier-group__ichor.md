@@ -1,6 +1,6 @@
 # popelier-group/ichor
 
-⭐ 22 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/popelier-group/ichor) · [官网](https://ichor.readthedocs.io/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/popelier-group/ichor) · [官网](https://ichor.readthedocs.io/) · 组织维护
 
 **计算化学数据管理 Python 库，辅助机器学习力场开发**
 
@@ -45,12 +45,12 @@ Python 包，面向计算化学与机器学习力场开发场景的数据管理�
 ```mermaid
 xychart-beta
     title "popelier-group/ichor 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

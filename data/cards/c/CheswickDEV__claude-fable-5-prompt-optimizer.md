@@ -1,6 +1,6 @@
 # CheswickDEV/claude-fable-5-prompt-optimizer
 
-⭐ 14 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/CheswickDEV/claude-fable-5-prompt-optimizer) · 个人维护
+⭐ 15 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/CheswickDEV/claude-fable-5-prompt-optimizer) · 个人维护
 
 **面向 Claude Fable 5 的提示词优化器（claude.ai Project 形式）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CheswickDEV/claude-fable-5-prompt-optimizer 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

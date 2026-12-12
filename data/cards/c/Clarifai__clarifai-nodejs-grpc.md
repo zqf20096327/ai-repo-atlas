@@ -44,12 +44,12 @@ Clarifai 官方维护的 Node.js gRPC 客户端库，用于访问 Clarifai 平�
 ```mermaid
 xychart-beta
     title "Clarifai/clarifai-nodejs-grpc 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 48 --> 51
     line [50, 49, 49]
 ```
 
-2026-11-12 50 → 2026-12-11 49（-1）
+2026-11-13 50 → 2026-12-12 49（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yukkcat/gemini-business2api
 
-⭐ 1,332 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/yukkcat/gemini-business2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
+⭐ 1,333 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/yukkcat/gemini-business2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
 
 **把 Gemini Business 转为 OpenAI 兼容接口的网关服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yukkcat/gemini-business2api 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1331 --> 1334
-    line [1333, 1332, 1332]
+    line [1333, 1332, 1333]
 ```
 
-2026-12-09 1,333 → 2026-12-11 1,332（-1）
+2026-12-09 1,333 → 2026-12-12 1,333（+0）
 
 
 ---

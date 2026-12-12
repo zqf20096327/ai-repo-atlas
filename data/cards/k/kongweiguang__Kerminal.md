@@ -1,6 +1,6 @@
 # kongweiguang/Kerminal
 
-⭐ 37 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护
+⭐ 41 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护
 
 **给开发者和运维的原生终端工作台，集成 SSH/容器与 AI Agent 面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kongweiguang/Kerminal 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 37, 37]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 33 --> 42
+    line [34, 35, 37, 41]
 ```
 
-2026-11-12 34 → 2026-12-11 37（+3）
+2026-11-13 34 → 2026-12-12 41（+7）
 
 
 ---

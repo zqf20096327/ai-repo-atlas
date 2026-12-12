@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-iOS
 
-⭐ 73 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-iOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 74 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-iOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **面向 iOS 开发者接入 Xmax 实时交互视频生成的原生 SDK**
 
@@ -46,13 +46,13 @@ XmaxSDK 是接入 Xmax 模型的原生 iOS SDK，覆盖媒体采集、视频流�
 
 ```mermaid
 xychart-beta
-    title "Xmax-AI/XmaxSDK-iOS 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 71 --> 74
-    line [73, 72, 73, 73]
+    title "Xmax-AI/XmaxSDK-iOS 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 71 --> 75
+    line [72, 73, 74]
 ```
 
-2026-11-12 73 → 2026-12-11 73（+0）
+2026-11-13 72 → 2026-12-12 74（+2）
 
 
 ---

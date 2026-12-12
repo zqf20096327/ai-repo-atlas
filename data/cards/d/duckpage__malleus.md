@@ -1,6 +1,6 @@
 # duckpage/malleus
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/duckpage/malleus) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/duckpage/malleus) · 组织维护
 
 **面向 AMD Strix APU 的本地 LLM 推理引擎，针对长 prompt**
 
@@ -46,12 +46,12 @@ DuckPage 开源的 LLM 推理引擎，用 Rust 主机与手写 HIP 内核实现�
 ```mermaid
 xychart-beta
     title "duckpage/malleus 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-11 3（+0）
+2026-12-05 3 → 2026-12-12 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Razee4315/neurix
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Razee4315/neurix) · [官网](https://razee4315.github.io/neurix/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Razee4315/neurix) · [官网](https://razee4315.github.io/neurix/) · 个人维护
 
 **手机/桌面离线运行本地大模型的聊天应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Razee4315/neurix 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-12 18 → 2026-12-11 20（+2）
+2026-11-13 18 → 2026-12-12 21（+3）
 
 
 ---

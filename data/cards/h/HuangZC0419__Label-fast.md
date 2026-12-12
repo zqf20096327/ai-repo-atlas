@@ -1,6 +1,6 @@
 # HuangZC0419/Label-fast
 
-⭐ 717 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HuangZC0419/Label-fast) · 个人维护 · 中文 README
+⭐ 721 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HuangZC0419/Label-fast) · 个人维护 · 中文 README
 
 **离线多模态数据标注平台：文本/图像/PDF 与 LLM 语料标注**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HuangZC0419/Label-fast 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 693 --> 719
-    line [695, 717, 717]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 693 --> 723
+    line [695, 717, 721]
 ```
 
-2026-12-09 695 → 2026-12-11 717（+22）
+2026-12-09 695 → 2026-12-12 721（+26）
 
 
 ---

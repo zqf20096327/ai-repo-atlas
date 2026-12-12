@@ -1,6 +1,6 @@
 # Seren0721/Biaz
 
-⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Seren0721/Biaz) · 个人维护 · 中文 README
+⭐ 7 · Go · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Seren0721/Biaz) · 个人维护 · 中文 README
 
 **面向安全测试人员的 Android 应用与 API 本地审查工作台**
 
@@ -46,12 +46,12 @@ Go 后端 + React 前端的本地工作台，把移动应用安全审查拆成�
 ```mermaid
 xychart-beta
     title "Seren0721/Biaz 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 7（+2）
 
 
 ---

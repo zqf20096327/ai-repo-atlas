@@ -1,6 +1,6 @@
 # chenjunxing888-beep/FREE-huangguo-ai-drama-
 
-⭐ 12 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/chenjunxing888-beep/FREE-huangguo-ai-drama-) · 个人维护 · 中文 README
+⭐ 13 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/chenjunxing888-beep/FREE-huangguo-ai-drama-) · 个人维护 · 中文 README
 
 **面向新手的 AI 短剧制作资料整理与黄果短剧入口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chenjunxing888-beep/FREE-huangguo-ai-drama- 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 5 --> 13
-    line [6, 7, 8, 10, 11, 12, 12]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 5 --> 14
+    line [6, 7, 8, 10, 11, 12, 13]
 ```
 
-2026-11-21 6 → 2026-12-11 12（+6）
+2026-11-21 6 → 2026-12-12 13（+7）
 
 
 ---

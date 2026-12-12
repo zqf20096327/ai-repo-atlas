@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "domschl/HuggingFaceGuidedTourForMac 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 204 --> 206
     line [205, 205]
 ```
 
-2026-11-12 205 → 2026-12-11 205（+0）
+2026-11-13 205 → 2026-12-12 205（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tangredtea/Spring-Blog
 
-⭐ 250 · Java · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/tangredtea/Spring-Blog) · 个人维护 · 中文 README
+⭐ 250 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tangredtea/Spring-Blog) · 个人维护 · 中文 README
 
 **Spring Boot 个人博客系统，可选接入 AI 做摘要与标签**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tangredtea/Spring-Blog 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 247 --> 251
     line [248, 249, 250, 250]
 ```
 
-2026-11-12 248 → 2026-12-11 250（+2）
+2026-11-13 248 → 2026-12-12 250（+2）
 
 
 ---

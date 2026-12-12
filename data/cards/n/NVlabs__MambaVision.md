@@ -1,6 +1,6 @@
 # NVlabs/MambaVision
 
-⭐ 2,257 · Python · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/NVlabs/MambaVision) · [官网](https://arxiv.org/abs/2407.08083) · 组织维护
+⭐ 2,256 · Python · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/NVlabs/MambaVision) · [官网](https://arxiv.org/abs/2407.08083) · 组织维护
 
 **混合 Mamba-Transformer 视觉骨干的 PyTorch 官方实现**
 
@@ -45,13 +45,13 @@ NVIDIA 发布的 CVPR 2025 论文官方 PyTorch 实现：提出结合自注意�
 
 ```mermaid
 xychart-beta
-    title "NVlabs/MambaVision 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-11"]
+    title "NVlabs/MambaVision 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-12"]
     y-axis "stars" 2253 --> 2258
-    line [2256, 2255, 2254, 2255, 2256, 2257, 2257]
+    line [2255, 2254, 2255, 2256, 2257, 2256]
 ```
 
-2026-11-12 2,256 → 2026-12-11 2,257（+1）
+2026-11-13 2,255 → 2026-12-12 2,256（+1）
 
 
 ---

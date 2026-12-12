@@ -1,6 +1,6 @@
 # Hankaws/aperture
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Hankaws/aperture) · [官网](https://aperturesais.grok.me) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Hankaws/aperture) · [官网](https://aperturesais.grok.me) · 个人维护
 
 **为 AI agent 的 PR 提供确定性检查的代码审查工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hankaws/aperture 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-11 10（+0）
+2026-12-09 10 → 2026-12-12 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # DC-ET/mao
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DC-ET/mao) · [官网](https://mao.etarch.cn/welcome) · 组织维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DC-ET/mao) · [官网](https://mao.etarch.cn/welcome) · 组织维护 · 中文 README
 
 **团队级 AI Agent 自托管平台：一次部署全员共用岗位智能体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DC-ET/mao 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 30 --> 35
     line [31, 32, 34, 34]
 ```
 
-2026-12-07 31 → 2026-12-11 34（+3）
+2026-12-07 31 → 2026-12-12 34（+3）
 
 
 ---

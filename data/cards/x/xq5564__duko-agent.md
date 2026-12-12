@@ -1,6 +1,6 @@
 # xq5564/duko-agent
 
-⭐ 4 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xq5564/duko-agent) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xq5564/duko-agent) · 个人维护 · 中文 README
 
 **Android 端侧 AI 个人智能体客户端：沙箱执行与手机 GUI 操控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xq5564/duko-agent 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-05", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-12-05 4 → 2026-12-11 4（+0）
+2026-12-05 4 → 2026-12-12 3（-1）
 
 
 ---

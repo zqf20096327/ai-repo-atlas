@@ -1,6 +1,6 @@
 # Martinqi826/dida-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Martinqi826/dida-mcp) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Martinqi826/dida-mcp) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 协议操控滴答清单的本地服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Martinqi826/dida-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 12（-1）
 
 
 ---

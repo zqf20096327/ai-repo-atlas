@@ -1,6 +1,6 @@
 # nay-cat/ChromeChat
 
-⭐ 16 · JavaScript · 推送 2026-05-22 · [GitHub](https://github.com/nay-cat/ChromeChat) · [官网](https://nay-cat.github.io/ChromeChat/) · 个人维护
+⭐ 17 · JavaScript · 推送 2026-05-22 · [GitHub](https://github.com/nay-cat/ChromeChat) · [官网](https://nay-cat.github.io/ChromeChat/) · 个人维护
 
 **浏览器内离线聊天 PWA：调用 Chrome 内置 Gemini Nano，无需服务器或 API key**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nay-cat/ChromeChat 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 17（+2）
 
 
 ---

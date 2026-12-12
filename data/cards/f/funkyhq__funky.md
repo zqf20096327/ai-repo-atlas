@@ -1,6 +1,6 @@
 # funkyhq/funky
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
 
 **面向 AI agent 的并行批量任务运行时引擎**
 
@@ -46,12 +46,12 @@ Funky 是运行并行、长生命周期 agent 工作负载的批处理引擎：�
 ```mermaid
 xychart-beta
     title "funkyhq/funky 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-12 28 → 2026-12-11 29（+1）
+2026-11-13 28 → 2026-12-12 29（+1）
 
 
 ---

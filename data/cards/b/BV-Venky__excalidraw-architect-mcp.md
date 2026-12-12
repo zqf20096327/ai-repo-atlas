@@ -1,6 +1,6 @@
 # BV-Venky/excalidraw-architect-mcp
 
-⭐ 164 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/BV-Venky/excalidraw-architect-mcp) · 个人维护
+⭐ 165 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/BV-Venky/excalidraw-architect-mcp) · 个人维护
 
 **为 AI IDE 生成 25 类 Excalidraw 手绘图的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BV-Venky/excalidraw-architect-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
-    y-axis "stars" 162 --> 165
-    line [163, 164, 164]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
+    y-axis "stars" 162 --> 166
+    line [163, 164, 165]
 ```
 
-2026-11-12 163 → 2026-12-11 164（+1）
+2026-11-13 163 → 2026-12-12 165（+2）
 
 
 ---

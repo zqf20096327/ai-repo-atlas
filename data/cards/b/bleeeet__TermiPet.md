@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bleeeet/TermiPet 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 84 --> 87
-    line [86, 85, 85]
+    title "bleeeet/TermiPet 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
 ```
 
-2026-11-12 86 → 2026-12-11 85（-1）
+2026-11-13 85 → 2026-12-12 85（+0）
 
 
 ---

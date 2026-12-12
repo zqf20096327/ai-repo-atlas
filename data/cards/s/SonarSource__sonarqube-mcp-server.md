@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-mcp-server
 
-⭐ 698 · Java · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
+⭐ 698 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
 
 **让 AI agent 接入 SonarQube 获取代码质量与安全结果的 MCP 服务器**
 
@@ -47,12 +47,12 @@ SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server �
 ```mermaid
 xychart-beta
     title "SonarSource/sonarqube-mcp-server 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-12"]
     y-axis "stars" 685 --> 699
     line [686, 688, 690, 691, 692, 693, 694, 695, 696, 697, 698, 698]
 ```
 
-2026-11-12 686 → 2026-12-11 698（+12）
+2026-11-13 686 → 2026-12-12 698（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Dankpaws/DankAttn
 
-⭐ 28 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
+⭐ 29 · Objective-C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
 
 **Apple Silicon 上的 Metal 4 本地推理引擎，提供 OpenAI 兼容接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dankpaws/DankAttn 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-12-10 28 → 2026-12-11 28（+0）
+2026-12-10 28 → 2026-12-12 29（+1）
 
 
 ---

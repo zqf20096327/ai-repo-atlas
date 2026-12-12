@@ -1,6 +1,6 @@
 # BusySloths/mlox
 
-⭐ 15 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BusySloths/mlox) · [官网](https://busysloths.github.io/mlox/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/BusySloths/mlox) · [官网](https://busysloths.github.io/mlox/) · 组织维护
 
 **自有服务器上部署管理 ML/AI 基础设施的一体化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BusySloths/mlox 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 15（+1）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

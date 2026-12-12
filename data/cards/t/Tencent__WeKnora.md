@@ -1,10 +1,10 @@
 # Tencent/WeKnora
 
-⭐ 39,225 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Tencent/WeKnora) · [官网](https://weknora.weixin.qq.com) · 组织维护 · 中文 README
+⭐ 39,313 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Tencent/WeKnora) · [官网](https://weknora.weixin.qq.com) · 组织维护 · 中文 README
 
-**面向企业的开源 LLM 知识库平台：RAG、Agent 与 Wiki 三合一**
+**企业文档知识平台：RAG 问答、agent 任务与 Wiki 三合一**
 
-腾讯开源的 LLM 知识框架，将团队文档转为可检索、可推理的知识库，提供 RAG 问答、多步推理 Agent 与知识 Wiki 三种模式，共享同一知识库。技术栈为 Go 后端加 Web UI，支持混合检索、多模态解析与答案引用；Agent 技能在 Docker/E2B/Cube 沙箱运行，可接入 MCP 工具与本地浏览器。部署支持 Docker Compose、Kubernetes Helm、Lite 单二进制与桌面应用（需源码构建）。限制方面：生产环境建议内网部署，桌面应用暂无安装包，旧版升级需阅读升级说明。
+腾讯开源的 LLM 知识框架，面向企业文档理解、语义检索与推理，RAG、agent、Wiki 三种模式共享同一知识库。机制上包含混合检索与多模态解析并附引用、多步推理 agent（技能沙箱、MCP、本地浏览器控制）、知识图谱 Wiki 与回滚；数据源自动同步飞书/Confluence/Notion 等十余种，支持 PDF/Word 等 10+ 格式；31 个内置模型供应商可切换，向量库与存储后端可替换。部署提供 Docker Compose、Helm、Lite 单二进制与桌面应用（需自行从源码构建）。
 
 ## 筛选速览
 
@@ -26,40 +26,40 @@
 
 ## 能力要点
 
-- RAG 混合检索、多模态解析与可溯源引用
-- Agent 支持多步推理、技能沙箱（Docker/E2B/Cube）、本地浏览器控制与 MCP 工具
-- 31 家内置模型厂商目录，含 OpenAI、DeepSeek、Qwen、Ollama 等，可替换
-- 多工作区 RBAC、跨会话长期记忆与 Langfuse 追踪
+- RAG / Agent / Wiki 三模式共享同一知识库
+- 31 个内置模型供应商目录，LLM、向量库、存储后端均可替换
+- agent 技能在 Docker/E2B/Cube 沙箱运行，支持 MCP 与本地浏览器接管
+- 多工作区 RBAC 与 Langfuse 追踪
 
 ## 适用场景
 
-- 把团队文档建成可检索问答的知识库
-- 让 Agent 在沙箱中执行多步知识任务
-- 将文档自动整理为带知识图谱的 Wiki
-- 私有化部署并接入企业微信/飞书等 IM 做问答
+- 把团队文档导入后做带引用的可核查问答
+- 让 agent 执行多步知识任务并操作浏览器
+- 自动同步飞书/Confluence 等知识源并维护 Wiki
+- 私有化部署并保留数据在自有环境
 
 ## 场景标签
 
-`RAG` `聊天机器人` `文档问答` · 领域:对话与助手
+`RAG` `文档问答` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L32: WeKnora is an open-source, LLM-powered knowledge framework for enterprise document understanding, semantic retrieva
 > L38: Use RAG to look things up, the agent for multi-step tasks, and the wiki to organize knowledge. All three work on th
-> L42: **The agent's toolbox.** Skills installed from ClawHub / SkillHub / Git / ZIP run in session-persistent Docker / E2
+> L49: - **Models**: 31 built-in vendors with a generated model catalog, including OpenAI, DeepSeek, Qwen (Alibaba Cloud),
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Tencent/WeKnora 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 37123 --> 39416
-    line [37314, 37394, 37428, 37471, 37547, 37660, 37750, 37812, 37901, 37953, 38000, 38087, 38216, 38291, 38370, 38417, 38445, 38526, 38665, 38769, 38860, 38917, 38968, 39076, 39225, 39225]
+    title "Tencent/WeKnora 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 37203 --> 39504
+    line [37394, 37428, 37471, 37547, 37660, 37750, 37812, 37901, 37953, 38000, 38087, 38216, 38291, 38370, 38417, 38445, 38526, 38665, 38769, 38860, 38917, 38968, 39076, 39225, 39313]
 ```
 
-2026-11-12 37,314 → 2026-12-11 39,225（+1,911）
+2026-11-13 37,394 → 2026-12-12 39,313（+1,919）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dbf3133fbb93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1b675ada5471` · [字段定义](../../DATASET.md)*

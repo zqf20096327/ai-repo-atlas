@@ -1,6 +1,6 @@
 # hemekci/AIE640
 
-⭐ 91 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/hemekci/AIE640) · [官网](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · 组织维护
+⭐ 94 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/hemekci/AIE640) · [官网](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · 组织维护
 
 **面向研究生的 LLM 实践课程资料库：覆盖 transformer 到微调部署**
 
@@ -46,12 +46,12 @@ Hacettepe 大学信息学研究所 14 周研究生课程 AIE640 的配套仓库�
 ```mermaid
 xychart-beta
     title "hemekci/AIE640 星数(近 12 点)"
-    x-axis ["2026-10-20", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 99
-    line [6, 7, 6, 7, 47, 72, 79, 80, 85, 87, 91, 91]
+    x-axis ["2026-10-21", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 102
+    line [6, 7, 6, 7, 47, 72, 79, 80, 85, 87, 91, 94]
 ```
 
-2026-10-20 6 → 2026-12-11 91（+85）
+2026-10-21 6 → 2026-12-12 94（+88）
 
 
 ---

@@ -1,6 +1,6 @@
 # pallakatos/neurogit-gfn
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/pallakatos/neurogit-gfn) · [官网](https://pallakatos.github.io/neurogit-gfn/demo/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pallakatos/neurogit-gfn) · [官网](https://pallakatos.github.io/neurogit-gfn/demo/) · 个人维护
 
 **为开源权重 LLM 做 Git 式知识编辑与回滚的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pallakatos/neurogit-gfn 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-06 3 → 2026-12-11 4（+1）
+2026-12-06 3 → 2026-12-12 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pglejzer/kitvas
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/pglejzer/kitvas) · 个人维护
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/pglejzer/kitvas) · 个人维护
 
 **Claude Code 插件：用自家设计系统生成 UI 原型并可视化编辑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pglejzer/kitvas 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

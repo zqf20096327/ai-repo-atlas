@@ -1,6 +1,6 @@
 # IGNF/myria3d
 
-⭐ 300 · Python · BSD-3-Clause · 推送 2026-10-29 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
+⭐ 301 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
 
 **面向开发者的大规模航空激光点云语义分割深度学习库**
 
@@ -45,12 +45,12 @@ Myria3D 是一个聚焦范围明确的 PyTorch 深度学习库，用于大规模
 ```mermaid
 xychart-beta
     title "IGNF/myria3d 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 298 --> 301
-    line [299, 300, 300]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 298 --> 302
+    line [299, 300, 301]
 ```
 
-2026-11-12 299 → 2026-12-11 300（+1）
+2026-11-13 299 → 2026-12-12 301（+2）
 
 
 ---

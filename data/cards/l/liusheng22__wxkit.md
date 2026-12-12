@@ -1,6 +1,6 @@
 # liusheng22/wxkit
 
-⭐ 3 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liusheng22/wxkit) · [官网](https://github.com/liusheng22/wxkit/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liusheng22/wxkit) · [官网](https://github.com/liusheng22/wxkit/blob/main/README.md) · 个人维护 · 中文 README
 
 **微信电脑版本地数据 CLI：查询导出聊天记录、盘点清理磁盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liusheng22/wxkit 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 5（+2）
 
 
 ---

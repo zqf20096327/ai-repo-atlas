@@ -1,6 +1,6 @@
 # matusstas/openai-whisper-microservice
 
-⭐ 25 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/matusstas/openai-whisper-microservice) · [官网](https://hub.docker.com/r/matusstas/openai-whisper-microservice) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/matusstas/openai-whisper-microservice) · [官网](https://hub.docker.com/r/matusstas/openai-whisper-microservice) · 个人维护
 
 **自托管 Whisper 语音转文字 API：Docker 内提供转写与字幕输出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matusstas/openai-whisper-microservice 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-04 25 → 2026-12-11 25（+0）
+2026-12-04 25 → 2026-12-12 25（+0）
 
 
 ---

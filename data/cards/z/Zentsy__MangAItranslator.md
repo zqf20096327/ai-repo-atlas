@@ -1,6 +1,6 @@
 # Zentsy/MangAItranslator
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Zentsy/MangAItranslator) · [官网](https://zentsy.github.io/MangAItranslator/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Zentsy/MangAItranslator) · [官网](https://zentsy.github.io/MangAItranslator/) · 个人维护
 
 **面向扫描汉化组的漫画 AI 辅助翻译桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zentsy/MangAItranslator 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

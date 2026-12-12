@@ -1,6 +1,6 @@
 # Ayanami0730/arag
 
-⭐ 370 · Python · 推送 2026-02-06 · [GitHub](https://github.com/Ayanami0730/arag) · [官网](https://agentresearchlab.org/agents/a-rag) · 组织维护
+⭐ 369 · Python · 推送 2026-02-06 · [GitHub](https://github.com/Ayanami0730/arag) · [官网](https://agentresearchlab.org/agents/a-rag) · 组织维护
 
 **给研究者的 Agentic RAG 框架：分层检索工具支持多跳问答**
 
@@ -44,13 +44,13 @@ A-RAG 是一个 Agentic RAG 框架，向模型直接暴露分层检索接口：k
 
 ```mermaid
 xychart-beta
-    title "Ayanami0730/arag 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 364 --> 371
-    line [365, 366, 367, 368, 367, 368, 369, 370, 370]
+    title "Ayanami0730/arag 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 365 --> 371
+    line [366, 367, 368, 367, 368, 369, 370, 369]
 ```
 
-2026-11-12 365 → 2026-12-11 370（+5）
+2026-11-13 366 → 2026-12-12 369（+3）
 
 
 ---

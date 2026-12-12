@@ -1,6 +1,6 @@
 # jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy
 
-⭐ 40 · 推送 2026-12-02 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 60 · 推送 2026-12-02 · [GitHub](https://github.com/jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **给 AI 开发者用的 USDT 充值 Visa/Mastercard 虚拟卡服务介绍**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 17 --> 42
-    line [19, 26, 33, 40, 40]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 15 --> 64
+    line [19, 26, 33, 40, 60]
 ```
 
-2026-12-04 19 → 2026-12-11 40（+21）
+2026-12-04 19 → 2026-12-12 60（+41）
 
 
 ---

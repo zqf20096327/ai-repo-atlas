@@ -1,6 +1,6 @@
 # courtois-neuromod/algonauts_2025.competitors
 
-⭐ 71 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/courtois-neuromod/algonauts_2025.competitors) · [官网](https://algonautsproject.com/) · 组织维护
+⭐ 72 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/courtois-neuromod/algonauts_2025.competitors) · [官网](https://algonautsproject.com/) · 组织维护
 
 **为计算神经科学研究者提供 fMRI 编码模型挑战赛的数据与代码**
 
@@ -45,12 +45,12 @@ Algonauts Project 2025 挑战赛的官方仓库，提供多模态电影刺激与
 ```mermaid
 xychart-beta
     title "courtois-neuromod/algonauts_2025.competitors 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-12-03", "2026-12-12"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-12-03 71 → 2026-12-11 71（+0）
+2026-12-03 71 → 2026-12-12 72（+1）
 
 
 ---

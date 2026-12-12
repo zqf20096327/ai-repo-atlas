@@ -1,6 +1,6 @@
 # prasenjeet-symon/ogcode
 
-⭐ 148 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/prasenjeet-symon/ogcode) · [官网](https://ogcode.in) · 个人维护
+⭐ 148 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/prasenjeet-symon/ogcode) · [官网](https://ogcode.in) · 个人维护
 
 **本地优先、自托管的编码 agent：浏览器中完成编码任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "prasenjeet-symon/ogcode 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-12 148 → 2026-12-11 148（+0）
+2026-11-13 148 → 2026-12-12 148（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # liliang-cn/agent-go
 
-⭐ 11 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/liliang-cn/agent-go) · [官网](https://liliang-cn.github.io/agent-go/) · 个人维护 · 中文 README
+⭐ 11 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/liliang-cn/agent-go) · [官网](https://liliang-cn.github.io/agent-go/) · 个人维护 · 中文 README
 
 **Go 开发者的 AI Agent SDK：嵌入程序的 agent 循环库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liliang-cn/agent-go 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

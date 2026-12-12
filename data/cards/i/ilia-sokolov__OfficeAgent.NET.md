@@ -1,6 +1,6 @@
 # ilia-sokolov/OfficeAgent.NET
 
-⭐ 31 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ilia-sokolov/OfficeAgent.NET) · [官网](https://www.nuget.org/packages/OfficeAgent.Mcp) · 个人维护
+⭐ 31 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ilia-sokolov/OfficeAgent.NET) · [官网](https://www.nuget.org/packages/OfficeAgent.Mcp) · 个人维护
 
 **让 AI agent/.NET 应用安全编辑 Word/PPT/Excel 的 MCP 服务器与库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ilia-sokolov/OfficeAgent.NET 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-12"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-06 31 → 2026-12-11 31（+0）
+2026-12-06 31 → 2026-12-12 31（+0）
 
 
 ---

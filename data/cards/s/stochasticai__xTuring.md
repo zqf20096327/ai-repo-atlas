@@ -1,6 +1,6 @@
 # stochasticai/xTuring
 
-⭐ 2,681 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/stochasticai/xTuring) · [官网](https://xturing.stochastic.ai) · 组织维护
+⭐ 2,682 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/stochasticai/xTuring) · [官网](https://xturing.stochastic.ai) · 组织维护
 
 **开源 LLM 微调/评测/推理库，本地或私有云个性化模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stochasticai/xTuring 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-11"]
+    title "stochasticai/xTuring 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-12"]
     y-axis "stars" 2678 --> 2683
-    line [2680, 2681, 2682, 2679, 2680, 2681, 2680, 2681, 2681]
+    line [2681, 2682, 2679, 2680, 2681, 2680, 2681, 2682]
 ```
 
-2026-11-12 2,680 → 2026-12-11 2,681（+1）
+2026-11-13 2,681 → 2026-12-12 2,682（+1）
 
 
 ---

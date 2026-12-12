@@ -1,6 +1,6 @@
 # Ademking/SkillPrompts
 
-⭐ 174 · TypeScript · MIT · 推送 2026-05-17 · [GitHub](https://github.com/Ademking/SkillPrompts) · [官网](https://skillprompts.surge.sh) · 个人维护
+⭐ 175 · TypeScript · MIT · 推送 2026-05-17 · [GitHub](https://github.com/Ademking/SkillPrompts) · [官网](https://skillprompts.surge.sh) · 个人维护
 
 **跨 AI 聊天平台复用提示词的浏览器扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ademking/SkillPrompts 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 172 --> 175
-    line [173, 174, 174]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 172 --> 176
+    line [173, 174, 175]
 ```
 
-2026-11-12 173 → 2026-12-11 174（+1）
+2026-11-13 173 → 2026-12-12 175（+2）
 
 
 ---

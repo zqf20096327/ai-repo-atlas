@@ -43,12 +43,12 @@ AMD Research 维护的 AMD University Program（AUP）AI 教程仓库，内容�
 ```mermaid
 xychart-beta
     title "AMDResearch/aup-ai-tutorials 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 17（+1）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

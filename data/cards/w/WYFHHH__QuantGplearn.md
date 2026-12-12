@@ -1,6 +1,6 @@
 # WYFHHH/QuantGplearn
 
-⭐ 13 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/WYFHHH/QuantGplearn) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/WYFHHH/QuantGplearn) · 个人维护 · 中文 README
 
 **量化研究员的遗传规划因子挖掘框架，产出可读公式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "WYFHHH/QuantGplearn 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

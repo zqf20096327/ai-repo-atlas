@@ -1,10 +1,10 @@
 # ClaudioDrews/memory-os
 
-⭐ 1,431 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/ClaudioDrews/memory-os) · 个人维护
+⭐ 1,432 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ClaudioDrews/memory-os) · 个人维护
 
-**给 Hermes Agent 的 7 层本地持久记忆系统**
+**为 Hermes Agent 提供七层持久记忆的本地记忆系统**
 
-面向 Hermes Agent 用户的记忆基础设施：以 7 层架构组织记忆（工作区文件、会话 FTS5 搜索、结构化事实与信任评分、Fabric/Qdrant 多源召回、自维护 Wiki、Ground Truth 指令层），在 pre_llm_call 时按相关性阈值做上下文注入，post_llm_call 自动提取学习内容。记忆栈（Qdrant + Redis + ARQ Worker）通过 Docker 本地运行，LLM 提供方可选（OpenRouter/OpenAI/Anthropic/Ollama/本地模型）。要求 Hermes Agent + Docker + Python 3.11+，v0.2.0 提供一键安装脚本。
+围绕 Hermes Agent 构建的记忆基础设施：以 Qdrant 存储向量索引，每 10 分钟索引会话历史，维护带信任评分的结构化事实、Fabric 记忆条目、自动整理的 wiki 与创作状态块，并在会话首轮注入相关上下文；各来源设置相关性门槛，Qdrant 或嵌入端点不可用时回退到词法检索。通过 setup.sh 安装，worker 以 cron 运行，嵌入模型可本地（qwen3-embedding:0.6b）或付费 API。README 记录了自动事实提取在一次性会话中不生效、近主题阈值余量薄等已知限制。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 7 层记忆架构：从文件到向量库的多源召回与注入
-- Ground Truth 层级指示 agent 将注入记忆视为权威来源
-- 结构化事实库带信任评分与反馈回路
-- 本地 Docker 栈运行，LLM 提供方可选
+- 七层记忆：事实/Fabric/wiki/会话语义检索/创作状态等
+- 每 10 分钟索引会话历史并对已知格式的密钥脱敏
+- 各记忆来源设置相关性门槛与词法回退
+- 提供离线测试套件（333 个 unittest 用例）与回归测试记录
 
 ## 适用场景
 
-- 让 Hermes Agent 跨会话记住项目、决策与偏好
-- 本地私有运行记忆栈，不依赖云记忆订阅
-- 为 agent 按需注入相关历史上下文以节省 token
+- 让 Hermes Agent 在后续会话中回忆此前对话内容
+- 本地自托管运行 agent 记忆基础设施，避免订阅与锁定
+- 对注入上下文做密钥脱敏与无关内容过滤
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L41: **Requirements:** Hermes Agent + Docker (Qdrant + Redis + ARQ Worker) + Python 3.11+.
+> L10: Memory OS turns Hermes Agent into a real long-term collaborator — one that remembers your projects, your decisions,
 > L12: **Memory infrastructure runs entirely on your machine. Works with any LLM provider — OpenRouter, OpenAI, Anthropic,
 
 ## 星数曲线
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "ClaudioDrews/memory-os 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1393 --> 1434
-    line [1397, 1398, 1396, 1398, 1400, 1398, 1399, 1431, 1431]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1393 --> 1435
+    line [1397, 1398, 1396, 1398, 1400, 1398, 1399, 1431, 1432]
 ```
 
-2026-11-12 1,397 → 2026-12-11 1,431（+34）
+2026-11-13 1,397 → 2026-12-12 1,432（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `fa8957a31bdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `89c2a25408a4` · [字段定义](../../DATASET.md)*

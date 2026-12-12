@@ -1,6 +1,6 @@
 # NicoKhaghani/nexus-ai-sdk
 
-⭐ 73 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/NicoKhaghani/nexus-ai-sdk) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/NicoKhaghani/nexus-ai-sdk) · 个人维护
 
 **TypeScript 的 Quest 式 AI 执行编排运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NicoKhaghani/nexus-ai-sdk 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 70 --> 113
-    line [110, 96, 74, 73, 73]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 69 --> 113
+    line [110, 96, 74, 73, 72]
 ```
 
-2026-11-12 110 → 2026-12-11 73（-37）
+2026-11-13 110 → 2026-12-12 72（-38）
 
 
 ---

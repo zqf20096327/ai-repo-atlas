@@ -1,6 +1,6 @@
 # ClementRingot/LISA
 
-⭐ 10 · ABAP · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ClementRingot/LISA) · 个人维护
+⭐ 10 · ABAP · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ClementRingot/LISA) · [官网](lisa.abaper.app) · 个人维护
 
 **面向 ABAP 开发者的 SAP 对象翻译 MCP 服务器**
 
@@ -45,12 +45,12 @@ LISA 是一个 Model Context Protocol 服务器，让 Claude、Cursor、VS Code 
 ```mermaid
 xychart-beta
     title "ClementRingot/LISA 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-11 10（+0）
+2026-12-09 10 → 2026-12-12 10（+0）
 
 
 ---

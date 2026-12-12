@@ -1,6 +1,6 @@
 # phenomenon0/eureka-engine
 
-⭐ 4 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/phenomenon0/eureka-engine) · [官网](https://phenomenon0.github.io/eureka-engine/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地多模态 AI 引擎：聊天/视觉/语音/转录，OpenAI 兼容 API，无云**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Necolizer/awesome-rl-for-agents
 
-⭐ 118 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
+⭐ 118 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
 
 **面向研究者与开发者的 Agent 强化学习论文资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Necolizer/awesome-rl-for-agents 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-22", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-22", "2026-12-02", "2026-12-12"]
     y-axis "stars" 114 --> 119
     line [115, 116, 117, 118, 118]
 ```
 
-2026-11-12 115 → 2026-12-11 118（+3）
+2026-11-13 115 → 2026-12-12 118（+3）
 
 
 ---

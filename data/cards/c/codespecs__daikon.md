@@ -1,6 +1,6 @@
 # codespecs/daikon
 
-⭐ 272 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/codespecs/daikon) · [官网](http://plse.cs.washington.edu/daikon/) · 组织维护
+⭐ 272 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/codespecs/daikon) · [官网](http://plse.cs.washington.edu/daikon/) · 组织维护
 
 **从程序运行轨迹中动态检测可能不变式的工具**
 
@@ -44,12 +44,12 @@ Daikon 是一个不变式检测器发行版（版本 5.9.3，2026-12-01 发布�
 ```mermaid
 xychart-beta
     title "codespecs/daikon 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-12"]
     y-axis "stars" 268 --> 273
     line [269, 270, 271, 272, 272]
 ```
 
-2026-11-12 269 → 2026-12-11 272（+3）
+2026-11-13 269 → 2026-12-12 272（+3）
 
 
 ---

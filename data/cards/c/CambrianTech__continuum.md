@@ -1,6 +1,6 @@
 # CambrianTech/continuum
 
-⭐ 40 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
+⭐ 40 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
 
 **在自有硬件上托管持续学习 AI 公民的开源运行时**
 
@@ -47,12 +47,12 @@ Continuum 提供持久化 AI 公民的运行基底：公民具备身份、关系
 ```mermaid
 xychart-beta
     title "CambrianTech/continuum 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-09", "2026-12-12"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-11-12 38 → 2026-12-11 40（+2）
+2026-11-13 38 → 2026-12-12 40（+2）
 
 
 ---

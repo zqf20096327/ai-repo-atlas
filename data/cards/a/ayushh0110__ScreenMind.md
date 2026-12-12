@@ -1,6 +1,6 @@
 # ayushh0110/ScreenMind
 
-⭐ 251 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ayushh0110/ScreenMind) · [官网](https://screenmind.space/) · 个人维护
+⭐ 250 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ayushh0110/ScreenMind) · [官网](https://screenmind.space/) · 个人维护
 
 **本地屏幕记忆工具：截图分析、可搜索历史与对话**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ayushh0110/ScreenMind 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 246 --> 252
-    line [247, 248, 249, 250, 251, 250, 251, 251]
+    title "ayushh0110/ScreenMind 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 247 --> 252
+    line [248, 249, 250, 251, 250, 251, 250]
 ```
 
-2026-11-12 247 → 2026-12-11 251（+4）
+2026-11-13 248 → 2026-12-12 250（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # comply54/comply54
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/comply54/comply54) · [官网](https://comply54.io) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/comply54/comply54) · [官网](https://comply54.io) · 个人维护
 
 **面向非洲法规的 AI agent 工具调用运行时合规拦截库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "comply54/comply54 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

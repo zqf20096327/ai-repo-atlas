@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kucherenko/gangsta 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 86 --> 90
-    line [87, 89, 89]
+    title "kucherenko/gangsta 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-11-12 87 → 2026-12-11 89（+2）
+2026-11-13 89 → 2026-12-12 89（+0）
 
 
 ---

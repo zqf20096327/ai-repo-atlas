@@ -44,12 +44,12 @@ RunPod 提供的官方 Serverless Worker 集合，将 Stable Diffusion v1/v2、D
 ```mermaid
 xychart-beta
     title "runpod/serverless-workers 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 61 --> 64
     line [63, 62, 62]
 ```
 
-2026-11-12 63 → 2026-12-11 62（-1）
+2026-11-13 63 → 2026-12-12 62（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sandesh-engineering/context-engine
 
-⭐ 16 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/sandesh-engineering/context-engine) · 组织维护
+⭐ 16 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/sandesh-engineering/context-engine) · 组织维护
 
 **自托管 RAG 知识问答系统：内部 PDF 提问并溯源引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandesh-engineering/context-engine 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-09 16 → 2026-12-11 16（+0）
+2026-12-09 16 → 2026-12-12 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BrainRTP/byoglot-translator
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BrainRTP/byoglot-translator) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/BrainRTP/byoglot-translator) · 个人维护
 
 **复用你自有模型与提示词的浏览器页面/划词翻译扩展**
 
@@ -47,12 +47,12 @@ Manifest V3 的 Chrome/Firefox 扩展，按需翻译网页与选中文本，模�
 ```mermaid
 xychart-beta
     title "BrainRTP/byoglot-translator 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 3（+0）
 
 
 ---

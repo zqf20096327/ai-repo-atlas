@@ -1,6 +1,6 @@
 # Unknown-Future1/astrbot_plugin_breeze_tts
 
-⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Unknown-Future1/astrbot_plugin_breeze_tts) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Unknown-Future1/astrbot_plugin_breeze_tts) · 个人维护 · 中文 README
 
 **AstrBot 插件：用本地克隆音色让 QQ 机器人发语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Unknown-Future1/astrbot_plugin_breeze_tts 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-11-23 4 → 2026-12-11 6（+2）
+2026-11-23 4 → 2026-12-12 7（+3）
 
 
 ---

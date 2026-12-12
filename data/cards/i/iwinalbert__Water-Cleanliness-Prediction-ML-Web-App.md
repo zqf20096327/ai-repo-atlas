@@ -45,12 +45,12 @@ Flask Web 应用：用户输入 22 项水质参数（pH、氯含量、浊度、�
 ```mermaid
 xychart-beta
     title "iwinalbert/Water-Cleanliness-Prediction-ML-Web-App 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-09 58 → 2026-12-11 58（+0）
+2026-12-09 58 → 2026-12-12 58（+0）
 
 
 ---

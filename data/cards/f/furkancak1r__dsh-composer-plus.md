@@ -1,6 +1,6 @@
 # furkancak1r/dsh-composer-plus
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/furkancak1r/dsh-composer-plus) · [官网](https://www.npmjs.com/package/dsh-composer-plus) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/furkancak1r/dsh-composer-plus) · [官网](https://www.npmjs.com/package/dsh-composer-plus) · 个人维护 · 中文 README
 
 **DeepSeek Harness (dsh) 的社区插件：为 coding agent 界面补足一批操作功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "furkancak1r/dsh-composer-plus 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-12"]
     y-axis "stars" 2 --> 11
     line [4, 3, 6, 7, 10, 10]
 ```
 
-2026-11-01 4 → 2026-12-11 10（+6）
+2026-11-02 4 → 2026-12-12 10（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # hculap/awesome-ai-gtm
 
-⭐ 29 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/hculap/awesome-ai-gtm) · [官网](https://szymonpaluch.com) · 个人维护
+⭐ 30 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/hculap/awesome-ai-gtm) · [官网](https://szymonpaluch.com) · 个人维护
 
 **AI 驱动的 Go-to-Market 工具与 agent 策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hculap/awesome-ai-gtm 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 21 --> 30
-    line [22, 23, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 21 --> 31
+    line [22, 23, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-11-12 22 → 2026-12-11 29（+7）
+2026-11-13 22 → 2026-12-12 30（+8）
 
 
 ---

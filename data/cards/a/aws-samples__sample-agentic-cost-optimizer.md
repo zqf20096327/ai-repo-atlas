@@ -1,6 +1,6 @@
 # aws-samples/sample-agentic-cost-optimizer
 
-⭐ 18 · Python · MIT-0 · 推送 2026-12-07 · [GitHub](https://github.com/aws-samples/sample-agentic-cost-optimizer) · 组织维护
+⭐ 18 · Python · MIT-0 · 推送 2026-12-10 · [GitHub](https://github.com/aws-samples/sample-agentic-cost-optimizer) · 组织维护
 
 **分析 AWS Lambda 成本并生成优化建议报告的 AI agent 示例**
 
@@ -45,12 +45,12 @@ AWS 官方 samples 组织的示例项目：基于 Strands Agents 与 Amazon Bedr
 ```mermaid
 xychart-beta
     title "aws-samples/sample-agentic-cost-optimizer 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 18（+1）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

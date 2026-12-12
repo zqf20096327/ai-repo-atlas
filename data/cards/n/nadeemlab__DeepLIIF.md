@@ -1,6 +1,6 @@
 # nadeemlab/DeepLIIF
 
-⭐ 266 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/nadeemlab/DeepLIIF) · [官网](https://deepliif.org) · 组织维护
+⭐ 267 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/nadeemlab/DeepLIIF) · [官网](https://deepliif.org) · 组织维护
 
 **IHC 病理图像的染色解卷积、细胞分割与定量评分工具**
 
@@ -46,12 +46,12 @@ DeepLIIF 是一个多任务深度学习框架，对免疫组化（IHC）图像�
 ```mermaid
 xychart-beta
     title "nadeemlab/DeepLIIF 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 264 --> 267
-    line [265, 266, 266]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 264 --> 268
+    line [265, 266, 267]
 ```
 
-2026-11-12 265 → 2026-12-11 266（+1）
+2026-11-13 265 → 2026-12-12 267（+2）
 
 
 ---

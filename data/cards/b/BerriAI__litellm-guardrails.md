@@ -1,6 +1,6 @@
 # BerriAI/litellm-guardrails
 
-⭐ 18 · Svelte · 推送 2026-02-07 · [GitHub](https://github.com/BerriAI/litellm-guardrails) · 组织维护
+⭐ 19 · Svelte · 推送 2026-02-07 · [GitHub](https://github.com/BerriAI/litellm-guardrails) · 组织维护
 
 **LiteLLM 代理服务器的社区自定义代码护栏注册表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/litellm-guardrails 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-12 17 → 2026-12-11 18（+1）
+2026-11-13 17 → 2026-12-12 19（+2）
 
 
 ---

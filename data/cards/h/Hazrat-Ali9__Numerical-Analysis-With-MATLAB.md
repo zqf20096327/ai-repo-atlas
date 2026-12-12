@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Numerical-Analysis-With-MATLAB
 
-⭐ 87 · MIT · 推送 2025-12-31 · [GitHub](https://github.com/Hazrat-Ali9/Numerical-Analysis-With-MATLAB) · [官网](https://github.com/Hazrat-Ali9/Numerical-Analysis-With-MATLAB) · 个人维护
+⭐ 88 · MIT · 推送 2025-12-31 · [GitHub](https://github.com/Hazrat-Ali9/Numerical-Analysis-With-MATLAB) · [官网](https://github.com/Hazrat-Ali9/Numerical-Analysis-With-MATLAB) · 个人维护
 
 **MATLAB 数值分析算法代码集：欧拉法、Simpson、龙格-库塔等**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/Numerical-Analysis-With-MATLAB 星数(近 16 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 48 --> 90
-    line [51, 55, 57, 59, 60, 64, 65, 66, 67, 68, 77, 79, 84, 85, 87, 87]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 48 --> 91
+    line [51, 55, 57, 59, 60, 64, 65, 66, 67, 68, 77, 79, 84, 85, 87, 88]
 ```
 
-2026-11-12 51 → 2026-12-11 87（+36）
+2026-11-13 51 → 2026-12-12 88（+37）
 
 
 ---

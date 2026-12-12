@@ -1,6 +1,6 @@
 # SawyerHood/do-computer
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SawyerHood/do-computer) · [官网](https://do.computer) · 个人维护
+⭐ 82 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SawyerHood/do-computer) · [官网](https://do.computer) · 个人维护
 
 **可自托管的常驻个人 AI agent，每个 agent 拥有自己的电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SawyerHood/do-computer 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 65 --> 80
-    line [66, 67, 68, 70, 71, 72, 73, 79, 79]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 65 --> 83
+    line [66, 67, 68, 70, 71, 72, 73, 79, 82]
 ```
 
-2026-11-12 66 → 2026-12-11 79（+13）
+2026-11-13 66 → 2026-12-12 82（+16）
 
 
 ---

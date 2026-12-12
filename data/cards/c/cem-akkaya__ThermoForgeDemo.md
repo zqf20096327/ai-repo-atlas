@@ -1,6 +1,6 @@
 # cem-akkaya/ThermoForgeDemo
 
-⭐ 10 · C++ · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/cem-akkaya/ThermoForgeDemo) · [官网](https://github.com/cem-akkaya/ThermoForge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 UE 开发者的热学模拟插件示例项目**
 
@@ -11,7 +11,7 @@ ThermoForge 插件的 Unreal Engine 5 示例工程：插件提供热成像视图
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

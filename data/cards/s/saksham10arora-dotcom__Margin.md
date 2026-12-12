@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/Margin
 
-⭐ 82 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/saksham10arora-dotcom/Margin) · [官网](https://saksham.digital/margin) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/saksham10arora-dotcom/Margin) · [官网](https://saksham.digital/margin) · 个人维护
 
 **看视频课自动生成 Obsidian 学习笔记的 Chrome 扩展**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "saksham10arora-dotcom/Margin 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 71 --> 84
-    line [72, 74, 75, 77, 78, 82, 83, 82, 82]
+    title "saksham10arora-dotcom/Margin 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 73 --> 84
+    line [74, 75, 77, 78, 82, 83, 82, 80]
 ```
 
-2026-11-12 72 → 2026-12-11 82（+10）
+2026-11-13 74 → 2026-12-12 80（+6）
 
 
 ---

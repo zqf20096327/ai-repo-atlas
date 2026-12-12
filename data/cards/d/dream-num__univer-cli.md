@@ -1,6 +1,6 @@
 # dream-num/univer-cli
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护 · 中文 README
 
 **给 AI agent 用的本地 Office 命令行工具：创建/编辑/审阅文档表格幻灯片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dream-num/univer-cli 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-10", "2026-12-12"]
     y-axis "stars" 17 --> 25
     line [18, 20, 21, 22, 23, 24, 23, 23]
 ```
 
-2026-11-12 18 → 2026-12-11 23（+5）
+2026-11-13 18 → 2026-12-12 23（+5）
 
 
 ---

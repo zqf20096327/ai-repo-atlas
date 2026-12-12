@@ -1,6 +1,6 @@
 # rush86999/atom
 
-⭐ 914 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/rush86999/atom) · [官网](https://github.com/rush86999/atom/blob/main/docs/getting_started/quick-start.md) · 个人维护
+⭐ 914 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/rush86999/atom) · [官网](https://github.com/rush86999/atom/blob/main/docs/getting_started/quick-start.md) · 个人维护
 
 **自托管业务流程 AI agent 工作区：教规则、审来源、人审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rush86999/atom 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-10", "2026-12-12"]
     y-axis "stars" 911 --> 916
     line [914, 915, 914, 913, 912, 913, 914, 914]
 ```
 
-2026-11-12 914 → 2026-12-11 914（+0）
+2026-11-13 914 → 2026-12-12 914（+0）
 
 
 ---

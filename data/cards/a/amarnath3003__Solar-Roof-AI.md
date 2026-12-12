@@ -1,6 +1,6 @@
 # amarnath3003/Solar-Roof-AI
 
-⭐ 135 · TypeScript · 推送 2026-07-05 · [GitHub](https://github.com/amarnath3003/Solar-Roof-AI) · [官网](https://solar-roof-ai-frontend.vercel.app/) · 个人维护
+⭐ 135 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/amarnath3003/Solar-Roof-AI) · [官网](https://solar-roof-ai-frontend.vercel.app/) · 个人维护
 
 **交互式太阳能屋顶规划工作台：AI 屋顶检测与排板估算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amarnath3003/Solar-Roof-AI 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-29", "2026-12-12"]
     y-axis "stars" 132 --> 136
     line [133, 134, 135, 135]
 ```
 
-2026-11-12 133 → 2026-12-11 135（+2）
+2026-11-13 133 → 2026-12-12 135（+2）
 
 
 ---

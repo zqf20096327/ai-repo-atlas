@@ -1,6 +1,6 @@
 # RemergentSky/ergotamine
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/RemergentSky/ergotamine) · [官网](https://huggingface.co/RemergentSky/ergotamine-v5.7b) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/RemergentSky/ergotamine) · [官网](https://huggingface.co/RemergentSky/ergotamine-v5.7b) · 组织维护
 
 **面向 Apple Silicon 本地运行的 Python/Rust/Swift 编码模型与蒸馏管线**
 
@@ -46,12 +46,12 @@ Remergent Sky 发布的开源权重编码模型（26.4B 总参数/3.4B 激活 Mo
 ```mermaid
 xychart-beta
     title "RemergentSky/ergotamine 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
 ```
 
-2026-12-10 7 → 2026-12-11 7（+0）
+2026-12-10 7 → 2026-12-12 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ajhamdi/MVTN
 
-⭐ 109 · Python · 推送 2025-12-15 · [GitHub](https://github.com/ajhamdi/MVTN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICCV'21 论文 MVTN 的 PyTorch 实现：3D 形状识别多视角变换网络**
 

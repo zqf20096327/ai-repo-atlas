@@ -46,12 +46,12 @@ Django REST 实现的 RAG 知识库后端：上传 PDF/TXT 后经 Celery 异步�
 ```mermaid
 xychart-beta
     title "Abolfazlrwm/docubot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 6（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # JemaOS/hermes-onyx
 
-⭐ 14 · Kotlin · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/JemaOS/hermes-onyx) · [官网](https://jemaos.github.io/hermes-onyx/) · 组织维护 · 中文 README
+⭐ 15 · Kotlin · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/JemaOS/hermes-onyx) · [官网](https://jemaos.github.io/hermes-onyx/) · 组织维护 · 中文 README
 
 **自托管 Hermes agent 的 Android 客户端：流式聊天、机器人房间与语音**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JemaOS/hermes-onyx 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 15
-    line [6, 10, 11, 12, 13, 14, 14]
+    title "JemaOS/hermes-onyx 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-12 6 → 2026-12-11 14（+8）
+2026-11-13 10 → 2026-12-12 15（+5）
 
 
 ---

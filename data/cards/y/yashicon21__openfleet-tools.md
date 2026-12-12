@@ -1,6 +1,6 @@
 # yashicon21/openfleet-tools
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/yashicon21/openfleet-tools) · [官网](https://openfleet.tools) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让多 agent 并行跨仓库/多包执行同一大型代码变更**
 
@@ -11,7 +11,7 @@ OpenFleet 以 CLI 工具形式协调一个大型变更在多个仓库、monorepo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

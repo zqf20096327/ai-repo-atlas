@@ -1,6 +1,6 @@
 # chainbase-labs/manuscript-core
 
-⭐ 694 · Rust · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/chainbase-labs/manuscript-core) · [官网](https://chainbase.com) · 组织维护
+⭐ 693 · Rust · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/chainbase-labs/manuscript-core) · [官网](https://chainbase.com) · 组织维护
 
 **面向 Chainbase 网络的区块链数据流处理框架，支持链上/链下数据入仓查询**
 
@@ -46,12 +46,12 @@ Chainbase 团队维护的区块链数据流处理框架：用户以 manuscript.y
 ```mermaid
 xychart-beta
     title "chainbase-labs/manuscript-core 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 693 --> 696
-    line [695, 694, 694]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 692 --> 696
+    line [695, 694, 693]
 ```
 
-2026-11-12 695 → 2026-12-11 694（-1）
+2026-11-13 695 → 2026-12-12 693（-2）
 
 
 ---

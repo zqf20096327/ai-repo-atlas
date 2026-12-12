@@ -1,6 +1,6 @@
 # Koko-boya/Comfyui-GeminiWeb
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/Koko-boya/Comfyui-GeminiWeb) · 个人维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/Koko-boya/Comfyui-GeminiWeb) · 个人维护
 
 **让 ComfyUI 经 Gemini 网页接口生成/编辑图像的节点**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集，通过 Gemini 网页接口实现文生图、图生�
 ```mermaid
 xychart-beta
     title "Koko-boya/Comfyui-GeminiWeb 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-11-12 53 → 2026-12-11 53（+0）
+2026-11-13 53 → 2026-12-12 54（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # royalplugins/royal-mcp
 
-⭐ 10 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/royalplugins/royal-mcp) · [官网](https://royalplugins.com/royal-mcp/) · 组织维护
+⭐ 10 · PHP · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/royalplugins/royal-mcp) · [官网](https://royalplugins.com/royal-mcp/) · 组织维护
 
 **面向 WordPress 站长：把站点变成 MCP 服务器供 AI 代理读写管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "royalplugins/royal-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

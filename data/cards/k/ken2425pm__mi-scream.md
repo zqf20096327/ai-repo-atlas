@@ -1,6 +1,6 @@
 # ken2425pm/mi-scream
 
-⭐ 5 · Cuda · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ken2425pm/mi-scream) · 个人维护
+⭐ 5 · Cuda · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ken2425pm/mi-scream) · 个人维护
 
 **在 AMD MI-25/MI-50 旧卡上运行 MoE 大模型的双卡分片推理引擎**
 
@@ -46,12 +46,12 @@ Scream-P100 双卡分片引擎的 HIP 移植：每层拆分到两张卡、专家
 ```mermaid
 xychart-beta
     title "ken2425pm/mi-scream 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 5（+0）
 
 
 ---

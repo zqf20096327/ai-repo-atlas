@@ -1,6 +1,6 @@
 # raphaelmansuy/opengenie
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/raphaelmansuy/opengenie) · [官网](https://raphaelmansuy.github.io/opengenie/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/raphaelmansuy/opengenie) · [官网](https://raphaelmansuy.github.io/opengenie/) · 个人维护
 
 **自托管 Databricks 编码代理应用：可见工作区、自选模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raphaelmansuy/opengenie 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 12]
 ```
 
-2026-11-12 9 → 2026-12-11 11（+2）
+2026-11-13 9 → 2026-12-12 12（+3）
 
 
 ---

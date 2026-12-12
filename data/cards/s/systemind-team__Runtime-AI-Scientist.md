@@ -1,6 +1,6 @@
 # systemind-team/Runtime-AI-Scientist
 
-⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/systemind-team/Runtime-AI-Scientist) · [官网](https://systemind-team.github.io/Runtime-AI-Scientist/) · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/systemind-team/Runtime-AI-Scientist) · [官网](https://systemind-team.github.io/Runtime-AI-Scientist/) · 组织维护 · 中文 README
 
 **多智能体 AI 科学家的运行时协调与评测层（论文官方代码）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "systemind-team/Runtime-AI-Scientist 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-12 12 → 2026-12-11 14（+2）
+2026-11-13 12 → 2026-12-12 15（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # aciderix/gemini-android-app
 
-⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/aciderix/gemini-android-app) · [官网](https://github.com/aciderix/gemini-android-app/releases/latest) · 个人维护
+⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/aciderix/gemini-android-app) · [官网](https://github.com/aciderix/gemini-android-app/releases/latest) · 个人维护
 
 **Android 原生 Gemini 编程客户端：手机上读写文件跑命令**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aciderix/gemini-android-app 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-12 11 → 2026-12-11 14（+3）
+2026-11-13 11 → 2026-12-12 15（+4）
 
 
 ---

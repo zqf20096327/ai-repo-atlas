@@ -1,6 +1,6 @@
 # KingHsp/vram-sage-training
 
-⭐ 57 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/KingHsp/vram-sage-training) · 个人维护 · 中文 README
+⭐ 57 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/KingHsp/vram-sage-training) · 个人维护 · 中文 README
 
 **在 12GB 显存上微调 SDXL 级扩散模型的训练套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KingHsp/vram-sage-training 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-12 57 → 2026-12-11 57（+0）
+2026-11-13 57 → 2026-12-12 57（+0）
 
 
 ---

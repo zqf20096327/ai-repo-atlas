@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "steven-shoemaker/hunch 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 6 --> 11
-    line [7, 10, 10]
+    title "steven-shoemaker/hunch 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-07 7 → 2026-12-11 10（+3）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

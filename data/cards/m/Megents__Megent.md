@@ -1,6 +1,6 @@
 # Megents/Megent
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Megents/Megent) · [官网](https://www.megent.dev) · 个人维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Megents/Megent) · [官网](https://www.megent.dev) · 个人维护
 
 **为 AI Agent 工具调用提供策略拦截的安全中间件**
 
@@ -47,12 +47,12 @@ Magent 是一个开源的 AI Agent 安全中间件，位于 Agent 与工具调�
 ```mermaid
 xychart-beta
     title "Megents/Megent 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 93 --> 100
-    line [94, 95, 96, 97, 98, 99, 99]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 93 --> 102
+    line [94, 95, 96, 97, 98, 99, 101]
 ```
 
-2026-12-03 94 → 2026-12-11 99（+5）
+2026-12-03 94 → 2026-12-12 101（+7）
 
 
 ---

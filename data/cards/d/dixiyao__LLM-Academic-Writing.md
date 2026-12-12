@@ -1,6 +1,6 @@
 # dixiyao/LLM-Academic-Writing
 
-⭐ 144 · TypeScript · Apache-2.0 · 推送 2026-05-24 · [GitHub](https://github.com/dixiyao/LLM-Academic-Writing) · 个人维护
+⭐ 145 · TypeScript · Apache-2.0 · 推送 2026-05-24 · [GitHub](https://github.com/dixiyao/LLM-Academic-Writing) · 个人维护
 
 **学术写作 LLM 工具集：PDF 论文多智能体审稿与语法润色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dixiyao/LLM-Academic-Writing 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 143 --> 145
-    line [144, 144]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 143 --> 146
+    line [144, 145]
 ```
 
-2026-11-12 144 → 2026-12-11 144（+0）
+2026-11-13 144 → 2026-12-12 145（+1）
 
 
 ---

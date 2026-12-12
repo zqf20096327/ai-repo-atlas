@@ -1,6 +1,6 @@
 # salesforce/OmniXAI
 
-⭐ 975 · Jupyter Notebook · BSD-3-Clause · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/OmniXAI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学家的机器学习可解释性（XAI）Python 库**
 
@@ -11,7 +11,7 @@ OmniXAI 是 Salesforce 维护的可解释 AI Python 库，为数据科学家、M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

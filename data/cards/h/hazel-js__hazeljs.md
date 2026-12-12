@@ -1,6 +1,6 @@
 # hazel-js/hazeljs
 
-⭐ 93 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hazel-js/hazeljs) · [官网](https://hazeljs.ai) · 组织维护
+⭐ 112 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hazel-js/hazeljs) · [官网](https://hazeljs.ai) · 组织维护
 
 **TypeScript 后端中运行治理型 Agent 的 Agent OS 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hazel-js/hazeljs 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 51 --> 96
-    line [54, 58, 59, 62, 63, 66, 67, 93, 93]
+    title "hazel-js/hazeljs 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 53 --> 117
+    line [58, 59, 62, 63, 66, 67, 93, 112]
 ```
 
-2026-11-12 54 → 2026-12-11 93（+39）
+2026-11-13 58 → 2026-12-12 112（+54）
 
 
 ---

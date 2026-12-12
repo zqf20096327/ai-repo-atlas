@@ -1,6 +1,6 @@
 # TheAndreyZakharov/UrbanFlow-AI
 
-⭐ 15 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/UrbanFlow-AI) · 个人维护
+⭐ 16 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/UrbanFlow-AI) · 个人维护
 
 **面向城市交通研究者：从真实 OSM 区域生成 3D 交通仿真并训练 AI 信号控制**
 
@@ -46,12 +46,12 @@ Web 应用：用户在地图上选择真实 OpenStreetMap 区域，后端导入 
 ```mermaid
 xychart-beta
     title "TheAndreyZakharov/UrbanFlow-AI 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-07", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-07 15 → 2026-12-11 15（+0）
+2026-12-07 15 → 2026-12-12 16（+1）
 
 
 ---

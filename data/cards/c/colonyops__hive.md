@@ -1,6 +1,6 @@
 # colonyops/hive
 
-⭐ 42 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/colonyops/hive) · [官网](https://colonyops.github.io/hive/) · 组织维护
+⭐ 42 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/colonyops/hive) · [官网](https://colonyops.github.io/hive/) · 组织维护
 
 **管理多个 AI agent 隔离 git 会话的 CLI/TUI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "colonyops/hive 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-10", "2026-12-12"]
     y-axis "stars" 41 --> 44
     line [42, 43, 42, 42]
 ```
 
-2026-11-12 42 → 2026-12-11 42（+0）
+2026-11-13 42 → 2026-12-12 42（+0）
 
 
 ---

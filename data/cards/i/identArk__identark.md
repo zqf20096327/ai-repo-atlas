@@ -1,6 +1,6 @@
 # identArk/identark
 
-⭐ 18 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
 
 **给 AI agent 开发者的凭据隔离网关 SDK：代理持密钥、带审批与审计**
 
@@ -47,12 +47,12 @@ identark 是实现 AgentGateway Protocol 的 Python SDK，在 agent 逻辑与外
 ```mermaid
 xychart-beta
     title "identArk/identark 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-12 16 → 2026-12-11 18（+2）
+2026-11-13 16 → 2026-12-12 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # thilomichael/llama-buddy
 
-⭐ 14 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/thilomichael/llama-buddy) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/thilomichael/llama-buddy) · 个人维护
 
 **llama.cpp 的 CLI 封装：一条命令管理、下载并本地运行 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thilomichael/llama-buddy 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-12 14 → 2026-12-11 14（+0）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

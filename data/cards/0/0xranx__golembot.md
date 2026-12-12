@@ -1,6 +1,6 @@
 # 0xranx/golembot
 
-⭐ 323 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/0xranx/golembot) · [官网](https://0xranx.github.io/golembot/) · 个人维护 · 中文 README
+⭐ 322 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/0xranx/golembot) · [官网](https://0xranx.github.io/golembot/) · 个人维护 · 中文 README
 
 **把 Coding Agent 接入 IM 渠道的网关，支持任意 LLM 提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xranx/golembot 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-12"]
     y-axis "stars" 321 --> 326
-    line [325, 324, 323, 322, 323, 323]
+    line [325, 324, 323, 322, 323, 322]
 ```
 
-2026-11-12 325 → 2026-12-11 323（-2）
+2026-11-13 325 → 2026-12-12 322（-3）
 
 
 ---

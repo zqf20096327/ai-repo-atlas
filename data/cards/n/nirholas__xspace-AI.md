@@ -1,6 +1,6 @@
 # nirholas/xspace-AI
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nirholas/xspace-AI) · [官网](https://nirholas.github.io/xspace-AI/) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nirholas/xspace-AI) · [官网](https://nirholas.github.io/xspace-AI/) · 个人维护
 
 **构建能自主加入并发言于 X/Twitter Spaces 的 AI 语音 agent 的 SDK/CLI**
 
@@ -46,12 +46,12 @@ TypeScript SDK 与 CLI，用于构建自动加入、监听并参与 X/Twitter Sp
 ```mermaid
 xychart-beta
     title "nirholas/xspace-AI 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 26（+1）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

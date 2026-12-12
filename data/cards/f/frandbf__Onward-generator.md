@@ -1,6 +1,6 @@
 # frandbf/Onward-generator
 
-⭐ 8 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/frandbf/Onward-generator) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/frandbf/Onward-generator) · 个人维护
 
 **把地球上任意街道生成 Onward（Meta Quest）可玩地图的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frandbf/Onward-generator 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 7, 6, 7, 8, 8]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 6, 7, 6, 7, 8, 9]
 ```
 
-2026-11-12 4 → 2026-12-11 8（+4）
+2026-11-13 4 → 2026-12-12 9（+5）
 
 
 ---

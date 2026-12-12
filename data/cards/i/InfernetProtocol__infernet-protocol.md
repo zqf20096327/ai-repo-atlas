@@ -1,6 +1,6 @@
 # InfernetProtocol/infernet-protocol
 
-⭐ 31 · JavaScript · ISC · 推送 2026-12-08 · [GitHub](https://github.com/InfernetProtocol/infernet-protocol) · [官网](https://infernetprotocol.com) · 组织维护
+⭐ 31 · JavaScript · ISC · 推送 2026-12-10 · [GitHub](https://github.com/InfernetProtocol/infernet-protocol) · [官网](https://infernetprotocol.com) · 组织维护
 
 **去中心化 GPU 推理市场协议：出租 GPU 获取加密货币报酬**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InfernetProtocol/infernet-protocol 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-12 31 → 2026-12-11 31（+0）
+2026-11-13 31 → 2026-12-12 31（+0）
 
 
 ---

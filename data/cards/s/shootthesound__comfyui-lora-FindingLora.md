@@ -46,12 +46,12 @@ ComfyUI 自定义节点包，替代原生 LoRA Loader 的交互：以模态选�
 ```mermaid
 xychart-beta
     title "shootthesound/comfyui-lora-FindingLora 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 12（+0）
 
 
 ---

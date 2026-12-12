@@ -1,6 +1,6 @@
 # swedishembedded/brain
 
-⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/swedishembedded/brain) · [官网](https://swedishembedded.com/products/brain) · 组织维护
+⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/swedishembedded/brain) · [官网](https://swedishembedded.com/products/brain) · 组织维护
 
 **面向本地/边缘部署的 Rust 训练与推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "swedishembedded/brain 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 60 --> 75
-    line [62, 61, 64, 65, 66, 67, 68, 69, 70, 74, 74]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 60 --> 76
+    line [62, 61, 64, 65, 66, 67, 68, 69, 70, 74, 75]
 ```
 
-2026-11-12 62 → 2026-12-11 74（+12）
+2026-11-13 62 → 2026-12-12 75（+13）
 
 
 ---

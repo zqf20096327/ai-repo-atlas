@@ -1,6 +1,6 @@
 # mohamedsabith/setupscore
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mohamedsabith/setupscore) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mohamedsabith/setupscore) · 个人维护
 
 **为 Claude Code 配置文件做体检与基准评测的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mohamedsabith/setupscore 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-12 9 → 2026-12-11 10（+1）
+2026-11-13 9 → 2026-12-12 10（+1）
 
 
 ---

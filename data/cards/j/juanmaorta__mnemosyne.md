@@ -46,12 +46,12 @@ Mnemosyne 是一个本地优先、以纯 Markdown 文件为存储的记忆库，
 ```mermaid
 xychart-beta
     title "juanmaorta/mnemosyne 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-12 4 → 2026-12-11 4（+0）
+2026-11-13 4 → 2026-12-12 4（+0）
 
 
 ---

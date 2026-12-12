@@ -1,6 +1,6 @@
 # logan0116/tableflow
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/logan0116/tableflow) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/logan0116/tableflow) · 个人维护 · 中文 README
 
 **面向 AI Agent 协作的研发治理看板：人只读、Agent 写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "logan0116/tableflow 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 4（+1）
 
 
 ---

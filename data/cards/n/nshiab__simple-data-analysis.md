@@ -1,6 +1,6 @@
 # nshiab/simple-data-analysis
 
-⭐ 361 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
+⭐ 361 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
 
 **基于 DuckDB 的 TypeScript 数据分析库，含 AI 与地理空间功能**
 
@@ -47,12 +47,12 @@ SDA 是一个运行在 Node.js 上的 TypeScript 库，基于 DuckDB 提供表�
 ```mermaid
 xychart-beta
     title "nshiab/simple-data-analysis 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-12"]
     y-axis "stars" 358 --> 362
     line [360, 359, 360, 361, 361]
 ```
 
-2026-11-12 360 → 2026-12-11 361（+1）
+2026-11-13 360 → 2026-12-12 361（+1）
 
 
 ---

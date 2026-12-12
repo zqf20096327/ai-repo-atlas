@@ -1,6 +1,6 @@
 # nazarli-shabnam/Cue
 
-⭐ 3 · Rust · 推送 2026-12-08 · [GitHub](https://github.com/nazarli-shabnam/Cue) · 个人维护
+⭐ 3 · Rust · 推送 2026-12-10 · [GitHub](https://github.com/nazarli-shabnam/Cue) · 个人维护
 
 **Windows 桌面 AI 助手：隐形 HUD 实时转写答疑 + 点击式视觉教程引导**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nazarli-shabnam/Cue 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

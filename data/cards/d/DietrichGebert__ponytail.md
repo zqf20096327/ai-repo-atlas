@@ -1,10 +1,10 @@
 # DietrichGebert/ponytail
 
-⭐ 207,986 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护 · 中文 README
+⭐ 208,672 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护 · 中文 README
 
-**给 AI 编码代理注入最小化编码风格的技术栈提示词与技能包**
+**让 AI 编码代理按极简原则写代码的提示词技能包**
 
-Ponytail 是一个以提示词为核心的技能包：主体是 skills/ponytail/SKILL.md 与精简版 AGENTS.md，通过插件市场或复制文件加载到 Claude Code、Codex 及其他技能型代理中。写入代理遵循七级复用阶梯（不新写、复用库内代码、标准库、平台特性、已有依赖、一行实现、最小实现），并保留校验、安全与测试。附带 /ponytail-review、/ponytail-audit、/ponytail-debt 等命令，以及在 Claude Code 中显示成本/令牌/复用率的 band 面板。需支持技能的宿主代理，仅 MIT 单许可。
+Ponytail 是一个以单一提示词（SKILL.md/AGENTS.md）为核心的 AI 编码代理技能包：在代理写代码前按七级阶梯（复用现有代码→标准库→平台特性→依赖→一行→最小实现）选择实现路径，并保证校验、错误处理、安全与可访问性不被削减。提供 /ponytail-review 差异评审、/ponytail-audit 全库审计、/ponytail-debt 技术债收集等命令；在 Claude Code 中附带成本/token/复用率状态栏与本地看板。安装方式为 Claude Code/Codex 插件市场，或复制规则文件到任意代理。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ Ponytail 是一个以提示词为核心的技能包：主体是 skills/ponytail/
 
 ## 能力要点
 
-- 七级复用阶梯：优先复用现有代码/标准库/平台特性，仅写任务所需代码
-- /ponytail-review 读取变更触及的全部代码，检查 bug、安全、负载、缺测试
-- Claude Code 专属 band 面板显示成本、令牌、代理时间与复用率
-- 单个提示词文件分发：SKILL.md / AGENTS.md 适配 20 种代理
+- 七级复用阶梯决定写码路径，逻辑代码附带小测试
+- /ponytail-review 读取变更触及的代码而非仅 diff，覆盖 bug/安全/负载/测试
+- Claude Code 专属状态栏显示成本、token、agent 时间与复用率
+- 单一提示词文件（SKILL.md）可在多种代理间移植
 
 ## 适用场景
 
-- 让编码代理少写不必要的代码并降低成本与令牌消耗
-- 对当前 diff 或整个仓库做缺陷与安全审查
-- 收集代码中的 shortcut 注释形成技术债台账
+- 让 Claude Code/Codex 等编码代理少写冗余代码、降低 token 成本
+- 对当前 diff 或整个仓库做侧重安全与测试的代码评审
+- 收集代理留下的 shortcut 注释形成技术债台账
 
 ## 场景标签
 
@@ -43,21 +43,21 @@ Ponytail 是一个以提示词为核心的技能包：主体是 skills/ponytail/
 
 ## 证据(README 行号)
 
-> L106: Ponytail is one prompt: `skills/ponytail/SKILL.md`. The compact version, for agents that read a rules file, is `AG
-> L149: Commands need a skill-capable host (Claude Code, Codex, Devin CLI, OpenCode, Gemini, Antigravity CLI, pi, Hermes A
+> L108: Ponytail is one prompt: `skills/ponytail/SKILL.md`. The compact version, for agents that read a rules file, is `AG
+> L151: Commands need a skill-capable host (Claude Code, Codex, Devin CLI, OpenCode, Gemini, Antigravity CLI, pi, Hermes A
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "DietrichGebert/ponytail 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 187898 --> 209812
-    line [189724, 190310, 190787, 191344, 192140, 192965, 193971, 194791, 195533, 196267, 196817, 197524, 198681, 199332, 200077, 200733, 201380, 202369, 203325, 204128, 204831, 205371, 205894, 206703, 207986, 207986]
+    title "DietrichGebert/ponytail 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 188474 --> 210508
+    line [190310, 190787, 191344, 192140, 192965, 193971, 194791, 195533, 196267, 196817, 197524, 198681, 199332, 200077, 200733, 201380, 202369, 203325, 204128, 204831, 205371, 205894, 206703, 207986, 208672]
 ```
 
-2026-11-12 189,724 → 2026-12-11 207,986（+18,262）
+2026-11-13 190,310 → 2026-12-12 208,672（+18,362）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `247186191877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `58d507f10d47` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ijgvt/short-drama-director-dsh
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/ijgvt/short-drama-director-dsh) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/ijgvt/short-drama-director-dsh) · 个人维护 · 中文 README
 
 **面向短剧创作者的 DSH 插件：剧本到分镜、提示词与 ComfyUI 生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ijgvt/short-drama-director-dsh 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-11 3（+0）
+2026-11-26 3 → 2026-12-12 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tomaspavlin/rohlik-mcp
 
-⭐ 122 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/tomaspavlin/rohlik-mcp) · 个人维护
+⭐ 121 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/tomaspavlin/rohlik-mcp) · 个人维护
 
 **让 LLM 在 Rohlik 集团平台购买生鲜杂货的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tomaspavlin/rohlik-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
+    title "tomaspavlin/rohlik-mcp 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 120 --> 123
-    line [121, 122, 122]
+    line [122, 121]
 ```
 
-2026-11-12 121 → 2026-12-11 122（+1）
+2026-11-13 122 → 2026-12-12 121（-1）
 
 
 ---

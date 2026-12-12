@@ -1,6 +1,6 @@
 # shootthesound/torch-nvenc-compress
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/shootthesound/torch-nvenc-compress) · 个人维护
+⭐ 35 · Python · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/shootthesound/torch-nvenc-compress) · 个人维护
 
 **用 GPU 空闲 NVENC 单元压缩神经网络状态的编解码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shootthesound/torch-nvenc-compress 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 31 --> 36
+    line [32, 35]
 ```
 
-2026-11-12 32 → 2026-12-11 32（+0）
+2026-11-13 32 → 2026-12-12 35（+3）
 
 
 ---

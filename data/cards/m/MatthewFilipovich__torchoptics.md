@@ -1,6 +1,6 @@
 # MatthewFilipovich/torchoptics
 
-⭐ 185 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/MatthewFilipovich/torchoptics) · [官网](https://torchoptics.readthedocs.io) · 个人维护
+⭐ 186 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/MatthewFilipovich/torchoptics) · [官网](https://torchoptics.readthedocs.io) · 个人维护
 
 **基于 PyTorch 的可微傅里叶光学仿真库，供光学系统建模与优化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MatthewFilipovich/torchoptics 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-28", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 179 --> 186
-    line [180, 181, 182, 183, 185, 185]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-28", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 179 --> 187
+    line [180, 181, 182, 183, 185, 186]
 ```
 
-2026-11-12 180 → 2026-12-11 185（+5）
+2026-11-13 180 → 2026-12-12 186（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # hayagrivai-labs/sciproof
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hayagrivai-labs/sciproof) · [官网](https://hayagrivai-labs.github.io/sciproof/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hayagrivai-labs/sciproof) · [官网](https://hayagrivai-labs.github.io/sciproof/) · 组织维护
 
 **科研计算实验的证据记录与机器可验证工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hayagrivai-labs/sciproof 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

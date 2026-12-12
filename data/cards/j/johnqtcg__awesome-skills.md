@@ -1,6 +1,6 @@
 # johnqtcg/awesome-skills
 
-⭐ 32 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/johnqtcg/awesome-skills) · [官网](https://johnqtcg.github.io/awesome-skills/) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/johnqtcg/awesome-skills) · [官网](https://johnqtcg.github.io/awesome-skills/) · 个人维护 · 中文 README
 
 **面向 Claude Code 的生产级 AI 技能策展库：51 个技能+评估与测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "johnqtcg/awesome-skills 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-04", "2026-12-12"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-12 30 → 2026-12-11 32（+2）
+2026-11-13 30 → 2026-12-12 32（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # edgeclaw-chat/edgeclaw
 
-⭐ 5 · C · MIT · 推送 2026-12-09 · [GitHub](https://github.com/edgeclaw-chat/edgeclaw) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/edgeclaw-chat/edgeclaw) · 个人维护
 
 **给终端用户的单文件 AI Agent：并发任务、管道与全屏 TUI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "edgeclaw-chat/edgeclaw 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-06 3 → 2026-12-11 5（+2）
+2026-12-06 3 → 2026-12-12 5（+2）
 
 
 ---

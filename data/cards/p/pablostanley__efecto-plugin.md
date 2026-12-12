@@ -1,6 +1,6 @@
 # pablostanley/efecto-plugin
 
-⭐ 25 · 推送 2026-08-08 · [GitHub](https://github.com/pablostanley/efecto-plugin) · [官网](https://efecto.app/docs/skills) · 个人维护
+⭐ 26 · 推送 2026-08-08 · [GitHub](https://github.com/pablostanley/efecto-plugin) · [官网](https://efecto.app/docs/skills) · 个人维护
 
 **让 AI agent 在 Efecto 画布上做设计的技能与 MCP 工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pablostanley/efecto-plugin 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 25（+0）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

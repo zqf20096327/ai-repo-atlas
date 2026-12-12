@@ -1,6 +1,6 @@
 # FelixIsaac/whatsapp-mcp-extended
 
-⭐ 45 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FelixIsaac/whatsapp-mcp-extended) · 个人维护
+⭐ 46 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FelixIsaac/whatsapp-mcp-extended) · 个人维护
 
 **WhatsApp 的 MCP 服务器扩展版：为 AI agent 提供消息、群组与媒体工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FelixIsaac/whatsapp-mcp-extended 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-11-12 44 → 2026-12-11 45（+1）
+2026-11-13 44 → 2026-12-12 46（+2）
 
 
 ---

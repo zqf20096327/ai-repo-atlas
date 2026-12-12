@@ -1,10 +1,10 @@
 # xerj-org/xerj
 
-⭐ 26,741 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
+⭐ 26,897 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
 
-**给 AI agent 用的单二进制搜索引擎与 MCP 服务器**
+**面向 agent 与 bot 的本地 AI 搜索引擎与 MCP 服务器**
 
-单个 Rust 二进制的本地搜索引擎与 MCP 服务器：索引代码、文档、日志、JSONL/CSV 和 PDF，提供 BM25、向量与混合检索、基于 tree-sitter 的代码搜索，以及 /_memory 的 agent 记忆接口，对外暴露 Elasticsearch 兼容 API，可与 Claude Code、Cursor 及任意 MCP 客户端配合。引擎源码为 Apache-2.0；rc.101 起发布二进制中的 XERJ Query-1 模型 crate 为专有、训练数据未公开。主要场景为参考编码与 RAG，定位单用户开发机使用。
+单个 Rust 二进制提供本地优先的搜索引擎：自动索引代码、文档、日志、JSONL/CSV 与 PDF，支持 BM25 全文、向量与混合检索、基于 tree-sitter 的代码搜索，以及经 /_memory 提供的 agent 记忆，接口与 Elasticsearch API 兼容（无 JVM）。rc.101 引入专有的 XERJ Query-1 模型：把问题编译为对已存事实的程序，输出 UNKNOWN/CONFLICT，CPU 离线运行。引擎源码 Apache-2.0，模型 crates 随发布二进制分发但闭源，源码构建不含该模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单 Rust 二进制：BM25 全文、向量与混合搜索，代码搜索经 tree-sitter 提取符号与行号
-- Elasticsearch 兼容 API，ES-YAML 一致性 1448/1458，无 JVM
-- 通过 /_memory 与 MCP 工具（xerj_facts_ask 等）提供 agent 记忆与检索
-- autoindex 自动识别文件夹内容并生成类型化索引
+- 单二进制 BM25/向量/混合检索与代码搜索，Elasticsearch 兼容 API 无 JVM
+- /_memory 与 MCP 工具对接 Claude Code、Cursor 等客户端
+- autoindex 命令一键索引任意文件夹（代码/文档/日志/PDF/SQLite/CSV）
+- XERJ Query-1 模型 CPU 离线运行，默认关闭，需发布版二进制与 --facts-model-dir
 
 ## 适用场景
 
-- 给编码 agent 建参考编码：索引相近开源仓库供其检索而非逐文件读
-- 为 agent 接入本地代码/文档/日志的检索与 RAG
-- 用 /_memory 给 agent 提供可写入的记忆存储
-- 在无 JVM 环境获得 Elasticsearch 兼容的搜索接口
+- 给编码 agent 建参考代码库索引，检索他人解决方案再写码
+- 为 agent 提供本地记忆与 RAG 检索后端
+- 替代 Elasticsearch 做本地全文检索
+- 对本地数据集生成离线数据地图（HTML/Markdown）
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L30:  An AI-native search engine in one Rust binary.
 > L102: **Local-first search engine and MCP server for AI agents.** One Rust binary indexes code, docs,
+> L103: logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search and agent
 > L104: memory, behind an Elasticsearch-compatible API. Works with Claude Code, Cursor and any MCP client.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xerj-org/xerj 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 17116 --> 27616
-    line [18965, 19034, 19071, 19115, 19155, 19203, 19239, 17991, 19080, 19239, 19411, 20257, 21505, 21639, 22281, 22529, 22739, 23021, 23315, 23543, 23736, 24199, 25114, 25672, 26741, 26741]
+    title "xerj-org/xerj 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 17101 --> 27787
+    line [19034, 19071, 19115, 19155, 19203, 19239, 17991, 19080, 19239, 19411, 20257, 21505, 21639, 22281, 22529, 22739, 23021, 23315, 23543, 23736, 24199, 25114, 25672, 26741, 26897]
 ```
 
-2026-11-12 18,965 → 2026-12-11 26,741（+7,776）
+2026-11-13 19,034 → 2026-12-12 26,897（+7,863）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `862b2d7ad481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `57209adeb126` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sjoerdvanderhoorn/hassio_custom_integrations 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-04 9 → 2026-12-11 9（+0）
+2026-12-04 9 → 2026-12-12 9（+0）
 
 
 ---

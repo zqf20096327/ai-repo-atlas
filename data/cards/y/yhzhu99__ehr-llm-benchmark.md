@@ -1,6 +1,6 @@
 # yhzhu99/ehr-llm-benchmark
 
-⭐ 15 · Python · 推送 2026-05-25 · [GitHub](https://github.com/yhzhu99/ehr-llm-benchmark) · [官网](https://yhzhu99.github.io/ehr-llm-benchmark/) · 组织维护
+⭐ 16 · Python · 推送 2026-05-25 · [GitHub](https://github.com/yhzhu99/ehr-llm-benchmark) · [官网](https://yhzhu99.github.io/ehr-llm-benchmark/) · 组织维护
 
 **临床预测任务的 LLM 基准评测代码：LLM 对比传统 ML**
 
@@ -46,12 +46,12 @@ npj Digital Medicine 2026 论文 ClinicRealm 的官方代码仓库：在 MIMIC-I
 ```mermaid
 xychart-beta
     title "yhzhu99/ehr-llm-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

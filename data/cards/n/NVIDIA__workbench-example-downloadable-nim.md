@@ -1,6 +1,6 @@
 # NVIDIA/workbench-example-downloadable-nim
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-06-20 · [GitHub](https://github.com/NVIDIA/workbench-example-downloadable-nim) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-06-20 · [GitHub](https://github.com/NVIDIA/workbench-example-downloadable-nim) · 组织维护
 
 **在 AI Workbench 中测试 NVIDIA 端点与本地 NIM 的聊天应用示例**
 
@@ -45,12 +45,12 @@ NVIDIA AI Workbench 官方示例项目：一个 Streamlit 聊天应用，可切�
 ```mermaid
 xychart-beta
     title "NVIDIA/workbench-example-downloadable-nim 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-12 18 → 2026-12-11 18（+0）
+2026-11-13 18 → 2026-12-12 17（-1）
 
 
 ---

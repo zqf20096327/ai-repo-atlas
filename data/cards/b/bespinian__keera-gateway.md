@@ -1,6 +1,6 @@
 # bespinian/keera-gateway
 
-⭐ 13 · Go · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/bespinian/keera-gateway) · [官网](https://keera.ch/en/gateway) · 组织维护
+⭐ 13 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/bespinian/keera-gateway) · [官网](https://keera.ch/en/gateway) · 组织维护
 
 **给企业所有 AI 模型请求提供统一端点的 LLM 网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bespinian/keera-gateway 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-12"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 12, 13, 13]
 ```
 
-2026-11-12 11 → 2026-12-11 13（+2）
+2026-11-13 11 → 2026-12-12 13（+2）
 
 
 ---

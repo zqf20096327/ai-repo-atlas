@@ -1,6 +1,6 @@
 # newtosh/kie-ai-skill
 
-⭐ 11 · Python · MIT · 推送 2026-02-20 · [GitHub](https://github.com/newtosh/kie-ai-skill) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-02-20 · [GitHub](https://github.com/newtosh/kie-ai-skill) · 个人维护
 
 **为 OpenClaw agent 提供 kie.ai 统一 AI 模型调用的技能封装**
 
@@ -45,12 +45,12 @@ kie.ai API 的命令行封装，设计为 OpenClaw 的技能模块：通过 kie-
 ```mermaid
 xychart-beta
     title "newtosh/kie-ai-skill 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

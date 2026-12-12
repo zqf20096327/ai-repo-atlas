@@ -1,6 +1,6 @@
 # ErBharatMalhotra/open-source-ai-radar
 
-⭐ 21 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ErBharatMalhotra/open-source-ai-radar) · [官网](https://radar.bharatdn.com) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ErBharatMalhotra/open-source-ai-radar) · [官网](https://radar.bharatdn.com) · 个人维护
 
 **开源 AI 仓库追踪平台：10,438 个仓库的三轴评分与趋势发现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ErBharatMalhotra/open-source-ai-radar 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21, 21]
+    title "ErBharatMalhotra/open-source-ai-radar 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21, 21]
 ```
 
-2026-11-12 17 → 2026-12-11 21（+4）
+2026-11-13 18 → 2026-12-12 21（+3）
 
 
 ---

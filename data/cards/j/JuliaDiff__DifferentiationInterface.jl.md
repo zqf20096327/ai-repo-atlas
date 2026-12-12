@@ -1,6 +1,6 @@
 # JuliaDiff/DifferentiationInterface.jl
 
-⭐ 320 · Julia · MIT · 推送 2026-12-09 · [GitHub](https://github.com/JuliaDiff/DifferentiationInterface.jl) · [官网](https://juliadiff.org/DifferentiationInterface.jl/DifferentiationInterface) · 组织维护
+⭐ 321 · Julia · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JuliaDiff/DifferentiationInterface.jl) · [官网](https://juliadiff.org/DifferentiationInterface.jl/DifferentiationInterface) · 组织维护
 
 **给 Julia 开发者的自动微分后端统一接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JuliaDiff/DifferentiationInterface.jl 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 317 --> 321
-    line [318, 319, 320, 320]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 317 --> 322
+    line [318, 319, 320, 321]
 ```
 
-2026-11-12 318 → 2026-12-11 320（+2）
+2026-11-13 318 → 2026-12-12 321（+3）
 
 
 ---

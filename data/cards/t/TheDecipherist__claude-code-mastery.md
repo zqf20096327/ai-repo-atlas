@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheDecipherist/claude-code-mastery 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 558 --> 562
-    line [559, 560, 561, 561]
+    title "TheDecipherist/claude-code-mastery 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 559 --> 562
+    line [560, 561, 561]
 ```
 
-2026-11-12 559 → 2026-12-11 561（+2）
+2026-11-13 560 → 2026-12-12 561（+1）
 
 
 ---

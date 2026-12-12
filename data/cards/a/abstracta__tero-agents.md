@@ -45,12 +45,12 @@ Abstracta 维护的 Tero agents 开源社区仓库：收录社区贡献的 agent
 ```mermaid
 xychart-beta
     title "abstracta/tero-agents 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-12 36 → 2026-12-11 36（+0）
+2026-11-13 36 → 2026-12-12 36（+0）
 
 
 ---

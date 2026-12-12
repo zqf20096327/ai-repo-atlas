@@ -43,12 +43,12 @@ Python 微调工具包（ft-suite）：基于 QLoRA、BitsAndBytes、LoRA、PEFT
 ```mermaid
 xychart-beta
     title "kyegomez/Finetuning-Suite 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-12 59 → 2026-12-11 59（+0）
+2026-11-13 59 → 2026-12-12 59（+0）
 
 
 ---

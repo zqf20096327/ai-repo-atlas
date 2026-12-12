@@ -1,6 +1,6 @@
 # CyberPunk-2022/PaperButterfly
 
-⭐ 6 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CyberPunk-2022/PaperButterfly) · [官网](https://github.com/CyberPunk-2022/PaperButterfly/releases) · 个人维护 · 中文 README
+⭐ 6 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CyberPunk-2022/PaperButterfly) · [官网](https://github.com/CyberPunk-2022/PaperButterfly/releases) · 个人维护 · 中文 README
 
 **BYOK 的 iOS/Android 原生 AI 聊天客户端，支持交互卡片与自定义角色**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CyberPunk-2022/PaperButterfly 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 6（+0）
 
 
 ---

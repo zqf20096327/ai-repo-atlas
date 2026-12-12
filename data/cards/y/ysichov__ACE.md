@@ -1,6 +1,6 @@
 # ysichov/ACE
 
-⭐ 50 · ABAP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ysichov/ACE) · 个人维护
+⭐ 51 · ABAP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ysichov/ACE) · 个人维护
 
 **面向 ABAP 开发者的静态代码流与度量分析工具**
 
@@ -47,12 +47,12 @@ ACE 是运行在 SAP GUI 中的 ABAP 静态分析工具：解析源码生成调�
 ```mermaid
 xychart-beta
     title "ysichov/ACE 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-11-12 49 → 2026-12-11 50（+1）
+2026-11-13 49 → 2026-12-12 51（+2）
 
 
 ---

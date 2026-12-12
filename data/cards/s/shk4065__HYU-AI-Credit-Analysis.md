@@ -1,6 +1,6 @@
 # shk4065/HYU-AI-Credit-Analysis
 
-⭐ 7 · Python · 推送 2026-12-09 · [GitHub](https://github.com/shk4065/HYU-AI-Credit-Analysis) · [官网](https://hyu-ai-credit-analysis.streamlit.app/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/shk4065/HYU-AI-Credit-Analysis) · [官网](https://hyu-ai-credit-analysis.streamlit.app/) · 组织维护
 
 **AI 企业信用分析辅助 Web 应用：从 PDF/公告生成审查报告草稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shk4065/HYU-AI-Credit-Analysis 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 11
+    line [4, 7, 10]
 ```
 
-2026-12-05 4 → 2026-12-11 7（+3）
+2026-12-05 4 → 2026-12-12 10（+6）
 
 
 ---

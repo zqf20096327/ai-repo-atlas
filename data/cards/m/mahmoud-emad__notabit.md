@@ -1,6 +1,6 @@
 # mahmoud-emad/notabit
 
-⭐ 16 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mahmoud-emad/notabit) · [官网](https://mahmoud-emad.github.io/notabit/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mahmoud-emad/notabit) · [官网](https://mahmoud-emad.github.io/notabit/) · 个人维护
 
 **自托管的开源 NotebookLM 替代：把资料变成带引用的解说课件与音视频概览**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mahmoud-emad/notabit 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-07", "2026-12-12"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-25 14 → 2026-12-11 16（+2）
+2026-11-25 14 → 2026-12-12 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # robscc/ginno
 
-⭐ 18 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/robscc/ginno) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/robscc/ginno) · 个人维护 · 中文 README
 
 **本地优先的个人 AI agent 桌面应用，含可视化工作流与本地知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robscc/ginno 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-12"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-11-12 15 → 2026-12-11 18（+3）
+2026-11-13 15 → 2026-12-12 18（+3）
 
 
 ---

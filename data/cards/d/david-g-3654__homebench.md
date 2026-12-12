@@ -1,6 +1,6 @@
 # david-g-3654/homebench
 
-⭐ 59 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/david-g-3654/homebench) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/david-g-3654/homebench) · 个人维护
 
 **单命令评测本地 LLM 的速度/内存/质量并出 TUI 排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "david-g-3654/homebench 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-12 59 → 2026-12-11 59（+0）
+2026-11-13 59 → 2026-12-12 60（+1）
 
 
 ---

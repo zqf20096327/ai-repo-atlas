@@ -1,6 +1,6 @@
 # joostvanwollingen/opencode-personality
 
-⭐ 38 · TypeScript · MIT · 推送 2026-02-23 · [GitHub](https://github.com/joostvanwollingen/opencode-personality) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-02-23 · [GitHub](https://github.com/joostvanwollingen/opencode-personality) · 个人维护
 
 **为 OpenCode 助手配置多性格与心情状态的插件**
 
@@ -45,12 +45,12 @@ OpenCode 编辑器的第三方插件，通过 JSON 配置文件定义多个性�
 ```mermaid
 xychart-beta
     title "joostvanwollingen/opencode-personality 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-12 37 → 2026-12-11 38（+1）
+2026-11-13 37 → 2026-12-12 39（+2）
 
 
 ---

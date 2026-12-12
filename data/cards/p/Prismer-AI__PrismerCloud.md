@@ -1,6 +1,6 @@
 # Prismer-AI/PrismerCloud
 
-⭐ 1,363 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Prismer-AI/PrismerCloud) · [官网](https://prismer.cloud) · 组织维护 · 中文 README
+⭐ 1,364 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Prismer-AI/PrismerCloud) · [官网](https://prismer.cloud) · 组织维护 · 中文 README
 
 **面向 AI Agent 的云端运行时：进化学习、记忆、消息与身份**
 
@@ -46,12 +46,12 @@ Prismer Cloud 是一个面向 AI Agent 的托管服务平台（Intelligence Runt
 ```mermaid
 xychart-beta
     title "Prismer-AI/PrismerCloud 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1362 --> 1367
-    line [1364, 1365, 1366, 1365, 1363, 1363]
+    line [1364, 1365, 1366, 1365, 1363, 1364]
 ```
 
-2026-11-12 1,364 → 2026-12-11 1,363（-1）
+2026-11-13 1,364 → 2026-12-12 1,364（+0）
 
 
 ---

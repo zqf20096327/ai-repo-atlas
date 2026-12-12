@@ -1,6 +1,6 @@
 # oa7779/AetherCockpit
 
-⭐ 20 · C# · MIT · 推送 2026-11-19 · [GitHub](https://github.com/oa7779/AetherCockpit) · 个人维护
+⭐ 20 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oa7779/AetherCockpit) · 个人维护
 
 **Windows 系统管理驾驶舱，集成硬件监控、诊断与本地 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oa7779/AetherCockpit 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-11"]
+    x-axis ["2026-11-19", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-19 20 → 2026-12-11 20（+0）
+2026-11-19 20 → 2026-12-12 20（+0）
 
 
 ---

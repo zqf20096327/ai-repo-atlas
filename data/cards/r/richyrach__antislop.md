@@ -1,6 +1,6 @@
 # richyrach/antislop
 
-⭐ 3 · HTML · MIT · 推送 2026-11-12 · [GitHub](https://github.com/richyrach/antislop) · [官网](https://richyrach.github.io/antislop/) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-11-12 · [GitHub](https://github.com/richyrach/antislop) · [官网](https://richyrach.github.io/antislop/) · 个人维护
 
 **供 AI 在设计与生成 UI 前阅读的 Markdown 指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "richyrach/antislop 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-13 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 4（+1）
 
 
 ---

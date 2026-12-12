@@ -46,12 +46,12 @@ DRAGON 是围绕既有 AI 编码 agent（OpenCode、OpenAI Codex、Google Antigr
 ```mermaid
 xychart-beta
     title "dragon-aurora-labs/dragon-public 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yzxingtu2026/novusai-saas
 
-⭐ 33 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yzxingtu2026/novusai-saas) · [官网](https://nvuai.cc) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yzxingtu2026/novusai-saas) · [官网](https://nvuai.cc) · 个人维护 · 中文 README
 
 **给企业开发者提供带 AI Agent/RAG 链路的多租户 SaaS 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzxingtu2026/novusai-saas 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33, 33]
+    title "yzxingtu2026/novusai-saas 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33, 33]
 ```
 
-2026-11-12 29 → 2026-12-11 33（+4）
+2026-11-13 30 → 2026-12-12 33（+3）
 
 
 ---

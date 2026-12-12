@@ -1,6 +1,6 @@
 # isaachinman/encephalon
 
-⭐ 94 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/isaachinman/encephalon) · [官网](https://github.com/isaachinman/encephalon) · 个人维护
+⭐ 95 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/isaachinman/encephalon) · [官网](https://github.com/isaachinman/encephalon) · 个人维护
 
 **为编码 agent 提供随 Git 存储的可检索本地知识库**
 
@@ -45,12 +45,12 @@ npm 包形式的 CLI 与同步 JavaScript API：知识以 JSON 记录随代码�
 ```mermaid
 xychart-beta
     title "isaachinman/encephalon 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-09", "2026-12-12"]
     y-axis "stars" 92 --> 102
-    line [101, 96, 95, 94, 93, 94, 94]
+    line [101, 96, 95, 94, 93, 94, 95]
 ```
 
-2026-11-12 101 → 2026-12-11 94（-7）
+2026-11-13 101 → 2026-12-12 95（-6）
 
 
 ---

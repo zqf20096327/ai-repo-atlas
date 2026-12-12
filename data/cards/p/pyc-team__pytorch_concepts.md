@@ -1,6 +1,6 @@
 # pyc-team/pytorch_concepts
 
-⭐ 351 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pyc-team/pytorch_concepts) · [官网](https://pytorch-concepts.readthedocs.io/en/latest/) · 组织维护
+⭐ 351 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pyc-team/pytorch_concepts) · [官网](https://pytorch-concepts.readthedocs.io/en/latest/) · 组织维护
 
 **基于 PyTorch 的概念化可解释深度学习模型构建库**
 
@@ -44,13 +44,13 @@ PyC（PyTorch Concepts）是构建在 PyTorch 与 PyTorch Lightning 之上的库
 
 ```mermaid
 xychart-beta
-    title "pyc-team/pytorch_concepts 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 335 --> 352
-    line [336, 338, 342, 343, 345, 347, 348, 349, 350, 351, 351]
+    title "pyc-team/pytorch_concepts 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 337 --> 352
+    line [338, 342, 343, 345, 347, 348, 349, 350, 351, 351]
 ```
 
-2026-11-12 336 → 2026-12-11 351（+15）
+2026-11-13 338 → 2026-12-12 351（+13）
 
 
 ---

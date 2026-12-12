@@ -1,6 +1,6 @@
 # Benboerba620/ai-signal
 
-⭐ 86 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Benboerba620/ai-signal) · 个人维护 · 中文 README
+⭐ 86 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Benboerba620/ai-signal) · 个人维护 · 中文 README
 
 **给 AI Agent 用户提供的 AI 一线信息源清单，Agent 据此生成个性化日报**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Benboerba620/ai-signal 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-12-10 86 → 2026-12-11 86（+0）
+2026-12-10 86 → 2026-12-12 86（+0）
 
 
 ---

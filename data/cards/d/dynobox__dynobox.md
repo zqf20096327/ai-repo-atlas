@@ -1,6 +1,6 @@
 # dynobox/dynobox
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dynobox/dynobox) · [官网](https://dynobox.xyz) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dynobox/dynobox) · [官网](https://dynobox.xyz) · 组织维护
 
 **跨 harness 的编码 agent 与技能测试运行器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dynobox/dynobox 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

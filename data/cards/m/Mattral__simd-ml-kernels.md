@@ -1,6 +1,6 @@
 # Mattral/simd-ml-kernels
 
-⭐ 16 · C++ · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Mattral/simd-ml-kernels) · 个人维护
+⭐ 14 · C++ · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Mattral/simd-ml-kernels) · 个人维护
 
 **面向开发者的手写 x86 SIMD 神经网络算术内核 C++/Python 库**
 
@@ -46,12 +46,12 @@ C++17 编写的 x86 SIMD 内核库，覆盖 GEMM、decode 用矩阵-向量乘（
 ```mermaid
 xychart-beta
     title "Mattral/simd-ml-kernels 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 17
+    line [16, 14]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 14（-2）
 
 
 ---

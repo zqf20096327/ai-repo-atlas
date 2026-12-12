@@ -1,6 +1,6 @@
 # Tavris1/AI-Toolkit-Easy-Install
 
-⭐ 547 · Batchfile · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Tavris1/AI-Toolkit-Easy-Install) · 个人维护
+⭐ 548 · Batchfile · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Tavris1/AI-Toolkit-Easy-Install) · 个人维护
 
 **为 Windows 用户提供 Ostris AI-Toolkit 的一键便携安装器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tavris1/AI-Toolkit-Easy-Install 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 542 --> 548
-    line [543, 544, 545, 544, 545, 547, 547]
+    title "Tavris1/AI-Toolkit-Easy-Install 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 543 --> 549
+    line [544, 545, 544, 545, 547, 548]
 ```
 
-2026-11-12 543 → 2026-12-11 547（+4）
+2026-11-13 544 → 2026-12-12 548（+4）
 
 
 ---

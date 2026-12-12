@@ -1,6 +1,6 @@
 # barakmich/bbqvec
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/barakmich/bbqvec) · 个人维护
+⭐ 36 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/barakmich/bbqvec) · 个人维护
 
 **Go/Rust 嵌入式向量索引库，提供近似最近邻检索**
 
@@ -43,12 +43,12 @@ BBQvec 是开源的嵌入式向量数据库索引库，同时提供 Go 与 Rust 
 ```mermaid
 xychart-beta
     title "barakmich/bbqvec 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-12 36 → 2026-12-11 36（+0）
+2026-11-13 36 → 2026-12-12 36（+0）
 
 
 ---

@@ -46,12 +46,12 @@ cc-memory 是 Claude Code 插件：六个 hooks、CLI、MCP server、桌面 dash
 ```mermaid
 xychart-beta
     title "skymanbp/cc-memory 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

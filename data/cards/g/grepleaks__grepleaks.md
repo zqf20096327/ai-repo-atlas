@@ -1,6 +1,6 @@
 # grepleaks/grepleaks
 
-⭐ 44 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/grepleaks/grepleaks) · [官网](https://grepleaks.com) · 个人维护
+⭐ 44 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/grepleaks/grepleaks) · [官网](https://grepleaks.com) · 个人维护
 
 **终端里的 AI 渗透测试 agent，面向授权安全测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "grepleaks/grepleaks 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-12 44 → 2026-12-11 44（+0）
+2026-11-13 44 → 2026-12-12 44（+0）
 
 
 ---

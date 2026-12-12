@@ -1,6 +1,6 @@
 # mrAndreyIsachenko/tenet-lab
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mrAndreyIsachenko/tenet-lab) · [官网](https://tenet-lab.org) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mrAndreyIsachenko/tenet-lab) · [官网](https://tenet-lab.org) · 个人维护
 
 **面向 LLM 研究者的免训练子空间权重手术与量化工具链**
 
@@ -46,12 +46,12 @@ Tenet Lab 提供 tenet CLI，对本地或 Hugging Face 上的 Dense/Sparse MoE/L
 ```mermaid
 xychart-beta
     title "mrAndreyIsachenko/tenet-lab 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-11 4（+1）
+2026-12-03 3 → 2026-12-12 4（+1）
 
 
 ---

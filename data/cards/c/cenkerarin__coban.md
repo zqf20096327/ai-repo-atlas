@@ -1,6 +1,6 @@
 # cenkerarin/coban
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cenkerarin/coban) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cenkerarin/coban) · 个人维护
 
 **终端多 agent 编排器：把任务分派给多个 AI 编码 CLI 并集中监督**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cenkerarin/coban 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-12 5 → 2026-12-11 5（+0）
+2026-11-13 5 → 2026-12-12 5（+0）
 
 
 ---

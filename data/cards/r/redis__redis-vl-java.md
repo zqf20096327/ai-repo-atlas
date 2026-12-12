@@ -45,13 +45,13 @@ Redis 官方维护的 Java 17+ 向量库客户端，构建于 Jedis 之上，供
 
 ```mermaid
 xychart-beta
-    title "redis/redis-vl-java 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "redis/redis-vl-java 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-12 23 → 2026-12-11 24（+1）
+2026-11-13 24 → 2026-12-12 24（+0）
 
 
 ---

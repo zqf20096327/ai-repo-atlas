@@ -1,6 +1,6 @@
 # theohmwoa/coral-rs
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/theohmwoa/coral-rs) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/theohmwoa/coral-rs) · 个人维护
 
 **Coral USB 加速器的纯 Rust 驱动与推理运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "theohmwoa/coral-rs 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    line [10, 11, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

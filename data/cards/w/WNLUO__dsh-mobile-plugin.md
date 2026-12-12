@@ -1,6 +1,6 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 869 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 886 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
 **让手机远程查看会话、审批、传文件的自托管 AI 客户端**
 
@@ -47,12 +47,12 @@ DeepSeek Harness 的移动端插件，由 iOS/Android/鸿蒙 App 与电脑侧插
 ```mermaid
 xychart-beta
     title "WNLUO/dsh-mobile-plugin 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 413 --> 910
-    line [454, 506, 557, 612, 662, 707, 756, 815, 869, 869]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 411 --> 929
+    line [454, 506, 557, 612, 662, 707, 756, 815, 869, 886]
 ```
 
-2026-11-30 454 → 2026-12-11 869（+415）
+2026-11-30 454 → 2026-12-12 886（+432）
 
 
 ---

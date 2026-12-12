@@ -1,6 +1,6 @@
 # kdeps/kdeps
 
-⭐ 38 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
+⭐ 38 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
 
 **给开发者的 YAML 声明式 AI agent 工作流编排框架**
 
@@ -47,12 +47,12 @@ kdeps 将单个 workflow.yaml 编译为自托管的 AI agent：定时任务、�
 ```mermaid
 xychart-beta
     title "kdeps/kdeps 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-12 38 → 2026-12-11 38（+0）
+2026-11-13 38 → 2026-12-12 38（+0）
 
 
 ---

@@ -45,12 +45,12 @@ noname 是用 Rust 与 ratatui 构建的 Claude Code 终端界面（TUI），替
 ```mermaid
 xychart-beta
     title "noname-tools/noname 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-09 5 → 2026-12-11 5（+0）
+2026-12-09 5 → 2026-12-12 5（+0）
 
 
 ---

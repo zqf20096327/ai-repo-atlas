@@ -1,6 +1,6 @@
 # monteslu/agentgate
 
-⭐ 48 · JavaScript · 推送 2026-05-08 · [GitHub](https://github.com/monteslu/agentgate) · 个人维护
+⭐ 48 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/monteslu/agentgate) · 个人维护
 
 **自托管 API 网关：让 AI agent 经人工审批访问个人数据服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "monteslu/agentgate 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-21", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-21", "2026-11-28", "2026-12-12"]
     y-axis "stars" 44 --> 49
     line [45, 46, 47, 48, 48]
 ```
 
-2026-11-12 45 → 2026-12-11 48（+3）
+2026-11-13 45 → 2026-12-12 48（+3）
 
 
 ---

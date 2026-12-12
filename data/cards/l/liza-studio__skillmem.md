@@ -1,6 +1,6 @@
 # liza-studio/skillmem
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/liza-studio/skillmem) · [官网](https://skillmem.dev) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/liza-studio/skillmem) · [官网](https://skillmem.dev) · 个人维护
 
 **给编码 agent 的本地自改进技能记忆层：学习、召回、衰减**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liza-studio/skillmem 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-12 11 → 2026-12-11 13（+2）
+2026-11-13 11 → 2026-12-12 14（+3）
 
 
 ---

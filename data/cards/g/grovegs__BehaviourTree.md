@@ -1,6 +1,6 @@
 # grovegs/BehaviourTree
 
-⭐ 35 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
+⭐ 35 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
 
 **给 .NET/Unity/Godot 开发者的 C# 行为树框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "grovegs/BehaviourTree 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-12 34 → 2026-12-11 35（+1）
+2026-11-13 34 → 2026-12-12 35（+1）
 
 
 ---

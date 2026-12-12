@@ -1,6 +1,6 @@
 # alishobeiri/thread-notebook
 
-⭐ 1,105 · JavaScript · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/alishobeiri/thread-notebook) · 个人维护
+⭐ 1,106 · JavaScript · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/alishobeiri/thread-notebook) · 个人维护
 
 **带 AI 助手的 Jupyter Notebook 替代品：生成/编辑代码、修错、对话**
 
@@ -45,12 +45,12 @@ Thread 是一个本地运行的 Jupyter Notebook 替代编辑器，在熟悉的 
 ```mermaid
 xychart-beta
     title "alishobeiri/thread-notebook 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-21", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-21", "2026-12-03", "2026-12-12"]
     y-axis "stars" 1104 --> 1109
-    line [1108, 1107, 1106, 1105, 1105]
+    line [1108, 1107, 1106, 1105, 1106]
 ```
 
-2026-11-12 1,108 → 2026-12-11 1,105（-3）
+2026-11-13 1,108 → 2026-12-12 1,106（-2）
 
 
 ---

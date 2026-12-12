@@ -1,10 +1,10 @@
 # BBuf/how-to-optim-algorithm-in-cuda
 
-⭐ 3,375 · Cuda · 推送 2026-12-09 · [GitHub](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) · 个人维护 · 中文 README
+⭐ 3,375 · Cuda · 推送 2026-12-10 · [GitHub](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) · 个人维护 · 中文 README
 
-**CUDA/GPU 内核与 LLM 推理优化的学习笔记仓库**
+**CUDA kernel 优化与 LLM 推理的学习笔记合集**
 
-个人维护的 GPU 系统工程学习笔记集合，内容涵盖手写 CUDA 内核（reduce/softmax/GEMV/线性注意力等）、CUDA-MODE 课程笔记、CUTLASS/CuTe DSL 笔记、Triton 内核与 PyTorch 互操作示例、PTX ISA 与 PyTorch internals 笔记，以及 LLM serving/训练优化材料和 GPU 架构论文笔记，按目录组织，另含小型辅助脚本与 deprecated 归档。面向学习 GPU 优化与 AI 基础设施的开发者与研究人员。
+以笔记与实验代码形式组织的学习仓库：覆盖手写 CUDA kernel（reduce 从 v0 到 v8 的九个变体及 A100 实测计时）、RMSNorm 精度问题排查、CUTLASS/CuTe DSL、Triton、PTX ISA、PyTorch 内部机制、LLM serving 与推理优化、ML 系统论文笔记等 11 个目录。提供三条带练习的阅读路线，kernel 需在 CUDA 机器上用 nvcc 编译运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手写 CUDA 内核覆盖 reduce、softmax、GEMV、线性注意力等算法
-- CUTLASS/CuTe DSL、Triton、PTX ISA 多层次笔记
-- LLM serving 与训练的系统优化笔记
-- GPU 架构与 ML systems 论文笔记
+- reduce kernel v0 到 v8 的九个变体及 A100 计时表与逐步分析
+- RMSNorm 精度问题溯源笔记与推理 notebook
+- CuTe、Triton、PTX ISA 等带注释的阅读清单
+- H200 skinny BF16 projection 研究含逐 shape 内核名与 SGLang 计时
 
 ## 适用场景
 
-- 学习 CUDA 内核编写与优化技巧
-- 查阅 CUTLASS/CuTe/Triton 的工程笔记
-- 了解 LLM 推理与训练的系统优化方法
+- 学习 CUDA reduction、GEMV 等核子的优化手法
+- 排查 LLM 推理中的数值精度问题
+- 按主题查找 GPU 架构与 ML 系统论文及工程博客
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: CUDA, GPU kernel, and AI infrastructure optimization notes.
-> L5: This repository collects hands-on CUDA kernels, CUTLASS/CuTe notes, Triton examples, PTX ISA notes, PyTorch internal
+> L5: - **Find a paper or engineering blog.** Browse the annotated reading list on CuTe, Triton, PTX, PyTorch, distributed
+> L26: - `cuda-kernels/` — handwritten CUDA kernels for reduce, softmax, elementwise, GEMV, indexing, atomic add, upsampli
+> L32: - `papers/` — GPU architecture and ML systems paper notes.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "BBuf/how-to-optim-algorithm-in-cuda 星数(近 17 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3345 --> 3377
-    line [3347, 3348, 3350, 3352, 3354, 3355, 3356, 3358, 3360, 3361, 3362, 3363, 3366, 3367, 3370, 3375, 3375]
+    title "BBuf/how-to-optim-algorithm-in-cuda 星数(近 16 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3346 --> 3377
+    line [3348, 3350, 3352, 3354, 3355, 3356, 3358, 3360, 3361, 3362, 3363, 3366, 3367, 3370, 3375, 3375]
 ```
 
-2026-11-12 3,347 → 2026-12-11 3,375（+28）
+2026-11-13 3,348 → 2026-12-12 3,375（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `42081dd0e0b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a44846ac036c` · [字段定义](../../DATASET.md)*

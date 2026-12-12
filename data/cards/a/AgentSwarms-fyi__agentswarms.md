@@ -1,6 +1,6 @@
 # AgentSwarms-fyi/agentswarms
 
-⭐ 314 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
+⭐ 314 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
 **自托管智能体与数据一体化平台：agent、RAG、ETL、湖仓与 BI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgentSwarms-fyi/agentswarms 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 299 --> 315
-    line [300, 301, 302, 303, 304, 305, 306, 310, 311, 312, 313, 314, 314]
+    title "AgentSwarms-fyi/agentswarms 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 300 --> 315
+    line [301, 302, 303, 304, 305, 306, 310, 311, 312, 313, 314, 314]
 ```
 
-2026-11-12 300 → 2026-12-11 314（+14）
+2026-11-13 301 → 2026-12-12 314（+13）
 
 
 ---

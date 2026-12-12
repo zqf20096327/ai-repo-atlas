@@ -1,6 +1,6 @@
 # fmind/cookiecutter-mlops-package
 
-⭐ 445 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fmind/cookiecutter-mlops-package) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 445 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fmind/cookiecutter-mlops-package) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
 **MLOps 开发者的 Python 包与 Docker 项目脚手架模板**
 
@@ -46,12 +46,12 @@ Cookiecutter 模板，用于生成面向 MLOps 任务的 Python 包与 Docker �
 ```mermaid
 xychart-beta
     title "fmind/cookiecutter-mlops-package 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-12"]
     y-axis "stars" 442 --> 446
     line [444, 443, 444, 445, 445]
 ```
 
-2026-11-12 444 → 2026-12-11 445（+1）
+2026-11-13 444 → 2026-12-12 445（+1）
 
 
 ---

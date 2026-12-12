@@ -1,6 +1,6 @@
 # proj-airi/airi-android
 
-⭐ 16 · TypeScript · MIT · 推送 2026-01-14 · [GitHub](https://github.com/proj-airi/airi-android) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/proj-airi/airi-android) · 组织维护
 
 **让 LLM 通过 MCP 控制安卓设备的 MCP 服务器**
 
@@ -45,12 +45,12 @@ airi 项目的子项目，一个基于 MCP 协议的服务器，使 LLM/agent �
 ```mermaid
 xychart-beta
     title "proj-airi/airi-android 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

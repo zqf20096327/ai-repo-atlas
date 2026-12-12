@@ -1,6 +1,6 @@
 # xavierpuigf/virtualhome
 
-⭐ 648 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/xavierpuigf/virtualhome) · [官网](http://virtual-home.org) · 组织维护
+⭐ 647 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/xavierpuigf/virtualhome) · [官网](http://virtual-home.org) · 组织维护
 
 **多智能体家庭活动模拟器：供具身 AI 研究训练与评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xavierpuigf/virtualhome 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-12"]
     y-axis "stars" 644 --> 649
-    line [645, 646, 647, 648, 648]
+    line [645, 646, 647, 648, 647]
 ```
 
-2026-11-12 645 → 2026-12-11 648（+3）
+2026-11-13 645 → 2026-12-12 647（+2）
 
 
 ---

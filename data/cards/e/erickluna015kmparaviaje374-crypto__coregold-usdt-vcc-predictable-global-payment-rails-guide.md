@@ -1,6 +1,6 @@
 # erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide
 
-⭐ 118 · 推送 2026-11-25 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 121 · 推送 2026-11-25 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工具付费用户的 USDT 虚拟卡自注册操作指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 129
-    line [10, 25, 37, 54, 70, 98, 107, 114, 119, 118, 118]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 132
+    line [10, 25, 37, 54, 70, 98, 107, 114, 119, 118, 121]
 ```
 
-2026-11-26 10 → 2026-12-11 118（+108）
+2026-11-26 10 → 2026-12-12 121（+111）
 
 
 ---

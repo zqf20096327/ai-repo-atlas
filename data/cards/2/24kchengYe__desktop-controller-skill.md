@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "24kchengYe/desktop-controller-skill 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 11 --> 16
-    line [12, 14, 15, 15]
+    title "24kchengYe/desktop-controller-skill 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-12 12 → 2026-12-11 15（+3）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

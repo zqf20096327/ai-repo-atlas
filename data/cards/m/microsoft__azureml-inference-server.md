@@ -43,12 +43,12 @@ azureml-inference-server-http Python 包封装了基于 Flask 或 Sanic 的 HTTP
 ```mermaid
 xychart-beta
     title "microsoft/azureml-inference-server 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-12 28 → 2026-12-11 28（+0）
+2026-11-13 28 → 2026-12-12 28（+0）
 
 
 ---

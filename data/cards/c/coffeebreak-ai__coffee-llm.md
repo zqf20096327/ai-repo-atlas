@@ -1,6 +1,6 @@
 # coffeebreak-ai/coffee-llm
 
-⭐ 9 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/coffeebreak-ai/coffee-llm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向个人开发者的 LLM 网关：压缩上下文以节省昂贵模型的输入 token**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

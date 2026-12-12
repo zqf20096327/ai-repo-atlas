@@ -1,6 +1,6 @@
 # ellivien/ellivien-pulsetap
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/ellivien/ellivien-pulsetap) · 个人维护
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/ellivien/ellivien-pulsetap) · 个人维护
 
 **AI 伴侣主动发起 Web Push 通知的参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ellivien/ellivien-pulsetap 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-10 18 → 2026-12-11 18（+0）
+2026-12-10 18 → 2026-12-12 19（+1）
 
 
 ---

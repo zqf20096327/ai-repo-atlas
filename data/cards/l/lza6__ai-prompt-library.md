@@ -1,6 +1,6 @@
 # lza6/ai-prompt-library
 
-⭐ 11 · Python · 推送 2026-11-20 · [GitHub](https://github.com/lza6/ai-prompt-library) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-11-20 · [GitHub](https://github.com/lza6/ai-prompt-library) · 个人维护 · 中文 README
 
 **面向 AI 使用者的中文提示词与技能聚合知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lza6/ai-prompt-library 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 12
-    line [6, 7, 8, 9, 11, 11]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 8, 9, 11, 12]
 ```
 
-2026-11-21 6 → 2026-12-11 11（+5）
+2026-11-21 6 → 2026-12-12 12（+6）
 
 
 ---

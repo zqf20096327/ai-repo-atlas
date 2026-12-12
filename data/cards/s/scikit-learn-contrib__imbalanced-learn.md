@@ -1,6 +1,6 @@
 # scikit-learn-contrib/imbalanced-learn
 
-⭐ 7,145 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/scikit-learn-contrib/imbalanced-learn) · [官网](https://imbalanced-learn.org) · 组织维护
+⭐ 7,146 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/scikit-learn-contrib/imbalanced-learn) · [官网](https://imbalanced-learn.org) · 组织维护
 
 **处理类别不平衡数据的 Python 重采样工具箱**
 
@@ -45,12 +45,12 @@ imbalanced-learn 是 scikit-learn-contrib 下的 Python 包，提供针对类别
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/imbalanced-learn 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 7137 --> 7146
-    line [7140, 7141, 7139, 7138, 7139, 7140, 7139, 7138, 7139, 7141, 7145, 7145]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7137 --> 7147
+    line [7140, 7141, 7139, 7138, 7139, 7140, 7139, 7138, 7139, 7141, 7145, 7146]
 ```
 
-2026-11-12 7,140 → 2026-12-11 7,145（+5）
+2026-11-13 7,140 → 2026-12-12 7,146（+6）
 
 
 ---

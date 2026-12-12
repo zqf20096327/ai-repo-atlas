@@ -46,12 +46,12 @@ SkillsAllYouNeed 是一个可搜索、可过滤的参考目录，收录 Claude�
 ```mermaid
 xychart-beta
     title "frontsteplabs/SkillsAllYouNeed 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-10 26 → 2026-12-11 26（+0）
+2026-12-10 26 → 2026-12-12 26（+0）
 
 
 ---

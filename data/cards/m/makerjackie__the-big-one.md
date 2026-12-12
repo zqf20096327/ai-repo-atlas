@@ -1,6 +1,6 @@
 # makerjackie/the-big-one
 
-⭐ 18 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/makerjackie/the-big-one) · [官网](https://makerjackie.com) · 个人维护 · 中文 README
+⭐ 19 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/makerjackie/the-big-one) · [官网](https://makerjackie.com) · 个人维护 · 中文 README
 
 **由 Claude 编写代码生成的 39 秒动画短片（单 HTML 文件）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "makerjackie/the-big-one 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-12 16 → 2026-12-11 18（+2）
+2026-11-13 16 → 2026-12-12 19（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # atliliw/langchainrust
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/atliliw/langchainrust) · 个人维护 · 中文 README
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
 **Rust 编写的 LLM 应用构建框架：Agent、RAG、工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "atliliw/langchainrust 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 19 --> 26
     line [20, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-12 20 → 2026-12-11 25（+5）
+2026-11-13 20 → 2026-12-12 25（+5）
 
 
 ---

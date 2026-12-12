@@ -46,12 +46,12 @@ Civitai 官方维护的 AgentSkills 格式技能：以零 npm 依赖的 Node.js 
 ```mermaid
 xychart-beta
     title "civitai/civitai-gen-skill 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-12 19 → 2026-12-11 19（+0）
+2026-11-13 19 → 2026-12-12 19（+0）
 
 
 ---

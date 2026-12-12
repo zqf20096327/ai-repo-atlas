@@ -1,6 +1,6 @@
 # FireBird-Technologies/blog2video
 
-⭐ 120 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/FireBird-Technologies/blog2video) · [官网](https://blog2video.app) · 组织维护
+⭐ 121 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/FireBird-Technologies/blog2video) · [官网](https://blog2video.app) · 组织维护
 
 **把博客文章自动转换为 AI 生成视频的在线工具**
 
@@ -45,12 +45,12 @@ Blog2Video 是一个面向内容创作者的博客转视频应用：用户粘贴
 ```mermaid
 xychart-beta
     title "FireBird-Technologies/blog2video 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 119 --> 121
-    line [120, 120]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 119 --> 122
+    line [120, 121]
 ```
 
-2026-11-12 120 → 2026-12-11 120（+0）
+2026-11-13 120 → 2026-12-12 121（+1）
 
 
 ---

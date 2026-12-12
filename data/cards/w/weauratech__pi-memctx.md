@@ -1,6 +1,6 @@
 # weauratech/pi-memctx
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/weauratech/pi-memctx) · [官网](https://weauratech.github.io/pi-memctx) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/weauratech/pi-memctx) · [官网](https://weauratech.github.io/pi-memctx) · 组织维护
 
 **给 Pi 编程代理的本地 Markdown 记忆层扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weauratech/pi-memctx 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-02", "2026-12-12"]
     y-axis "stars" 22 --> 25
     line [23, 24, 23, 23]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 23（+0）
 
 
 ---

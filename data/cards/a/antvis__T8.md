@@ -1,6 +1,6 @@
 # antvis/T8
 
-⭐ 57 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/antvis/T8) · [官网](https://t8.antv.vision/en/examples.html) · 组织维护 · 中文 README
+⭐ 59 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/antvis/T8) · [官网](https://t8.antv.vision/en/examples.html) · 组织维护 · 中文 README
 
 **AntV 生态的非结构化数据叙事文本可视化渲染库**
 
@@ -45,12 +45,12 @@ AntV 技术栈下的文本可视化解决方案：定义一套声明式 markdown
 ```mermaid
 xychart-beta
     title "antvis/T8 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 55 --> 60
+    line [56, 57, 59]
 ```
 
-2026-11-12 56 → 2026-12-11 57（+1）
+2026-11-13 56 → 2026-12-12 59（+3）
 
 
 ---

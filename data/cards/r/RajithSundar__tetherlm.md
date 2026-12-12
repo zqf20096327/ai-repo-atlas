@@ -46,12 +46,12 @@ TetherLM 是一个 MCP 服务器，将 Claude Code、Cursor 等编码代理的�
 ```mermaid
 xychart-beta
     title "RajithSundar/tetherlm 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-04 4 → 2026-12-11 5（+1）
+2026-12-04 4 → 2026-12-12 5（+1）
 
 
 ---

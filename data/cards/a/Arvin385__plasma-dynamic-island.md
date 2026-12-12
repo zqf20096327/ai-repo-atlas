@@ -1,6 +1,6 @@
 # Arvin385/plasma-dynamic-island
 
-⭐ 11 · QML · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Arvin385/plasma-dynamic-island) · 个人维护
+⭐ 12 · QML · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Arvin385/plasma-dynamic-island) · 个人维护
 
 **KDE Plasma 6 面板动态岛小组件：显示本地 LLM、媒体与系统状态**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arvin385/plasma-dynamic-island 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # topk-io/topk
 
-⭐ 99 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/topk-io/topk) · [官网](https://docs.topk.io) · 组织维护
+⭐ 99 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/topk-io/topk) · [官网](https://docs.topk.io) · 组织维护
 
 **面向 AI 应用的统一检索引擎：混合/向量/关键词检索一体**
 
@@ -45,12 +45,12 @@ TopK 是统一检索引擎，在单一 API 中提供混合检索、向量检索�
 ```mermaid
 xychart-beta
     title "topk-io/topk 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
     y-axis "stars" 97 --> 100
     line [98, 99, 99]
 ```
 
-2026-11-12 98 → 2026-12-11 99（+1）
+2026-11-13 98 → 2026-12-12 99（+1）
 
 
 ---

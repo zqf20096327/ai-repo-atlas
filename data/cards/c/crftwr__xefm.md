@@ -1,6 +1,6 @@
 # crftwr/xefm
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/crftwr/xefm) · [官网](https://crftwr.github.io/xefm/) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/crftwr/xefm) · [官网](https://crftwr.github.io/xefm/) · 个人维护
 
 **键盘驱动的双栏文件管理器，桌面端与终端端皆可运行**
 
@@ -47,12 +47,12 @@ XeFM 是跨平台双栏文件管理器：Windows/macOS 提供原生桌面应用�
 ```mermaid
 xychart-beta
     title "crftwr/xefm 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 15（+0）
 
 
 ---

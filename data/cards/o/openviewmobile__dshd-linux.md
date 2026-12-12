@@ -1,6 +1,6 @@
 # openviewmobile/dshd-linux
 
-⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/openviewmobile/dshd-linux) · [官网](https://openviewmobile.github.io/dshd-linux/) · 组织维护
+⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openviewmobile/dshd-linux) · [官网](https://openviewmobile.github.io/dshd-linux/) · 组织维护
 
 **为 Linux 用户打包分发 DeepSeek Harness 桌面客户端**
 
@@ -46,12 +46,12 @@ DSHD 是一个独立的打包与分发项目，将 DeepSeek Harness Desktop 以 
 ```mermaid
 xychart-beta
     title "openviewmobile/dshd-linux 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 3（+0）
 
 
 ---

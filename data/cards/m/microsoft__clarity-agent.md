@@ -1,6 +1,6 @@
 # microsoft/clarity-agent
 
-⭐ 284 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/clarity-agent) · 组织维护
+⭐ 285 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/clarity-agent) · 组织维护
 
 **微软出品的 AI 思考伙伴：通过追问澄清意图并沉淀决策文档**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/clarity-agent 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 278 --> 285
-    line [279, 280, 281, 282, 283, 284, 284]
+    title "microsoft/clarity-agent 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 279 --> 286
+    line [280, 281, 282, 283, 284, 285]
 ```
 
-2026-11-12 279 → 2026-12-11 284（+5）
+2026-11-13 280 → 2026-12-12 285（+5）
 
 
 ---

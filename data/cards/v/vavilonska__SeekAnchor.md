@@ -1,6 +1,6 @@
 # vavilonska/SeekAnchor
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/vavilonska/SeekAnchor) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vavilonska/SeekAnchor) · 个人维护 · 中文 README
 
 **在 Pi/OMP/OpenCode 中引导 DeepSeek V4 Pro 推理轨迹的适配器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vavilonska/SeekAnchor 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 17（+0）
 
 
 ---

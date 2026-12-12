@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tghamm/Anthropic.SDK 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 220 --> 223
-    line [221, 222, 222]
+    title "tghamm/Anthropic.SDK 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 221 --> 223
+    line [222, 222]
 ```
 
-2026-11-12 221 → 2026-12-11 222（+1）
+2026-11-13 222 → 2026-12-12 222（+0）
 
 
 ---

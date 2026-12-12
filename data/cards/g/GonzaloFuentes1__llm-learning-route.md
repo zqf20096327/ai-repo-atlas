@@ -1,6 +1,6 @@
 # GonzaloFuentes1/llm-learning-route
 
-⭐ 11 · HTML · 推送 2026-10-20 · [GitHub](https://github.com/GonzaloFuentes1/llm-learning-route) · [官网](https://gonzalofuentes1.github.io/llm-learning-route/) · 个人维护
+⭐ 11 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/GonzaloFuentes1/llm-learning-route) · [官网](https://gonzalofuentes1.github.io/llm-learning-route/) · 个人维护
 
 **LLM 工程学习路线图与 44 篇西语实战指南合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GonzaloFuentes1/llm-learning-route 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

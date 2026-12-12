@@ -1,6 +1,6 @@
 # pixelaigc/ComfyUI-MiniMax-H3-Studio
 
-⭐ 45 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/pixelaigc/ComfyUI-MiniMax-H3-Studio) · 组织维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/pixelaigc/ComfyUI-MiniMax-H3-Studio) · 组织维护 · 中文 README
 
 **面向新手的 MiniMax H3 本地视频生成 Web 工作台（免节点图）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pixelaigc/ComfyUI-MiniMax-H3-Studio 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 35 --> 46
-    line [36, 37, 39, 40, 41, 42, 43, 45, 45]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 35 --> 47
+    line [36, 37, 39, 40, 41, 42, 43, 45, 46]
 ```
 
-2026-11-12 36 → 2026-12-11 45（+9）
+2026-11-13 36 → 2026-12-12 46（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # shinthink/blitzstrike
 
-⭐ 563 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
+⭐ 564 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
 
 **MCP 安全审计工具服务器：给 AI agent 提供侦察、分析与验证工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shinthink/blitzstrike 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 513 --> 567
-    line [517, 518, 520, 522, 523, 560, 563, 563]
+    title "shinthink/blitzstrike 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 514 --> 568
+    line [518, 520, 522, 523, 560, 563, 564]
 ```
 
-2026-11-12 517 → 2026-12-11 563（+46）
+2026-11-13 518 → 2026-12-12 564（+46）
 
 
 ---

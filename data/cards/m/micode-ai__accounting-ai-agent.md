@@ -1,6 +1,6 @@
 # micode-ai/accounting-ai-agent
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/micode-ai/accounting-ai-agent) · [官网](https://eksiegowyai.pl) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/micode-ai/accounting-ai-agent) · [官网](https://eksiegowyai.pl) · 组织维护
 
 **面向波兰中小企业的 AI 会计与记账 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "micode-ai/accounting-ai-agent 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-18 10 → 2026-12-11 12（+2）
+2026-11-18 10 → 2026-12-12 13（+3）
 
 
 ---

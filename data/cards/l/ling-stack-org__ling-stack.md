@@ -1,6 +1,6 @@
 # ling-stack-org/ling-stack
 
-⭐ 985 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ling-stack-org/ling-stack) · 组织维护 · 中文 README
+⭐ 985 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ling-stack-org/ling-stack) · 组织维护 · 中文 README
 
 **为多模型 AI 协作者提供本地工作区的桌面/CLI 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ling-stack-org/ling-stack 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-29", "2026-12-12"]
     y-axis "stars" 979 --> 986
     line [980, 981, 983, 985, 985]
 ```
 
-2026-11-12 980 → 2026-12-11 985（+5）
+2026-11-13 980 → 2026-12-12 985（+5）
 
 
 ---

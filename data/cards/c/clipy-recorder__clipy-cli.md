@@ -1,6 +1,6 @@
 # clipy-recorder/clipy-cli
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clipy-recorder/clipy-cli) · [官网](https://clipy.online/docs/cli) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clipy-recorder/clipy-cli) · [官网](https://clipy.online/docs/cli) · 组织维护
 
 **给终端与 AI agent 读取 Clipy 屏幕录像内容的官方 CLI**
 
@@ -47,12 +47,12 @@ Clipy（AI 屏幕录制服务）的终端客户端：列出、搜索、读取录
 ```mermaid
 xychart-beta
     title "clipy-recorder/clipy-cli 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 13 --> 27
+    line [14, 26]
 ```
 
-2026-12-10 14 → 2026-12-11 14（+0）
+2026-12-10 14 → 2026-12-12 26（+12）
 
 
 ---

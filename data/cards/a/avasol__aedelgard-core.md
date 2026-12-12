@@ -1,6 +1,6 @@
 # avasol/aedelgard-core
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/avasol/aedelgard-core) · [官网](https://aedelgard.com) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/avasol/aedelgard-core) · [官网](https://aedelgard.com) · 个人维护
 
 **本地优先的持久化 AI 记忆与治理架构，记忆归用户所有**
 
@@ -46,12 +46,12 @@ Aedelgard 将对话记录、时序知识图谱、项目走廊、可复用技能�
 ```mermaid
 xychart-beta
     title "avasol/aedelgard-core 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

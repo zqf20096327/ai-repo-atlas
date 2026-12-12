@@ -1,6 +1,6 @@
 # salalaslam/toucan-router
 
-⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/salalaslam/toucan-router) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 WhatsApp/Teams/邮件请求路由到编码代理线程并跟踪回复**
 
@@ -11,7 +11,7 @@ Toucan Router 是一个命令行路由工具，把同事通过 WhatsApp、Micros
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

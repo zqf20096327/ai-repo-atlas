@@ -1,6 +1,6 @@
 # makimoto-ai/kawa
 
-⭐ 19 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/makimoto-ai/kawa) · [官网](https://www.makimoto.ai/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/makimoto-ai/kawa) · [官网](https://www.makimoto.ai/) · 组织维护
 
 **新加坡托管的亚太多语言语音转文字转录 API**
 
@@ -45,12 +45,12 @@ Makimoto 公司运营的托管转录服务：提交录音后轮询作业，返�
 ```mermaid
 xychart-beta
     title "makimoto-ai/kawa 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-12 18 → 2026-12-11 19（+1）
+2026-11-13 18 → 2026-12-12 19（+1）
 
 
 ---

@@ -47,12 +47,12 @@ Python 库与 CLI，从任意新闻 URL 提取标题、正文、Markdown、作�
 ```mermaid
 xychart-beta
     title "santhoshse7en/news-fetch 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 230 --> 232
     line [231, 231]
 ```
 
-2026-12-10 231 → 2026-12-11 231（+0）
+2026-12-10 231 → 2026-12-12 231（+0）
 
 
 ---

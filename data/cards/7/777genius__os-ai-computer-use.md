@@ -1,6 +1,6 @@
 # 777genius/os-ai-computer-use
 
-⭐ 186 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/777genius/os-ai-computer-use) · 个人维护
+⭐ 187 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/777genius/os-ai-computer-use) · 个人维护
 
 **让 AI 直接操控桌面（点击/输入/截屏）的跨平台代理应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "777genius/os-ai-computer-use 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 181 --> 187
-    line [182, 183, 184, 185, 186, 186]
+    title "777genius/os-ai-computer-use 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 182 --> 188
+    line [183, 184, 185, 186, 187]
 ```
 
-2026-11-12 182 → 2026-12-11 186（+4）
+2026-11-13 183 → 2026-12-12 187（+4）
 
 
 ---

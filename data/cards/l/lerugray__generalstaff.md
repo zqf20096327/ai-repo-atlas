@@ -1,6 +1,6 @@
 # lerugray/generalstaff
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lerugray/generalstaff) · 个人维护
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/lerugray/generalstaff) · 个人维护
 
 **面向自主编码 agent 的本地验证门调度器：测试不过即回滚**
 
@@ -46,12 +46,12 @@ BYOK、local-first 的自主编码 agent 调度器：以自然语言描述任务
 ```mermaid
 xychart-beta
     title "lerugray/generalstaff 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

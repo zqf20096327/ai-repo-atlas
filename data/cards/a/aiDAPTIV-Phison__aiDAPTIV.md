@@ -45,13 +45,13 @@ Phison Pascari 的 aiDAPTIV 存储加速平台：以高性能 NVMe SSD（aiDAPTI
 
 ```mermaid
 xychart-beta
-    title "aiDAPTIV-Phison/aiDAPTIV 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    title "aiDAPTIV-Phison/aiDAPTIV 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-12 21 → 2026-12-11 24（+3）
+2026-11-13 22 → 2026-12-12 24（+2）
 
 
 ---

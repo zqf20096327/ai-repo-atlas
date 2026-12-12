@@ -1,10 +1,10 @@
 # ashhart/TensorFold
 
-⭐ 2,686 · Zig · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,705 · Zig · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
-**在 Apple Silicon 与 NVIDIA GPU 上以 Zig 二进制服务本地 LLM 的推理引擎**
+**开发者在 Metal/CUDA/HIP GPU 上本地运行 LLM 的推理引擎**
 
-TensorFold 用单个 Zig 二进制在 Metal 与 CUDA 后端上服务语言模型：读取 checkpoint、对请求分词并直接运行 Metal/CUDA kernel，服务端无需 Python 或 MLX 安装。提供 OpenAI 风格 chat/completions、completions、Responses 与 Anthropic Messages API，附 tensorfold chat 终端对话命令与 --check 快速验证流程。模型权重有独立许可证；Linux 需 glibc 2.28+ 与 NVIDIA 驱动 R580+（CUDA 13.0），Windows 需 Zig 0.17.0 从源码构建。
+以单个 Zig 二进制提供 LLM 推理服务：读取模型 checkpoint、对请求分词，直接运行 Metal、CUDA 或 HIP 内核，无需 Python 或 MLX 安装。覆盖 Apple Silicon、NVIDIA、AMD GPU 平台，提供 chat/completions、Responses、Anthropic Messages API，内置 chat 命令与 MCP 工具接入 AI 编码助手。AMD 与 Windows NVIDIA 路径需从源码用 Zig 构建；模型权重许可证独立。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TensorFold 用单个 Zig 二进制在 Metal 与 CUDA 后端上服务语言模型
 
 ## 能力要点
 
-- 单 Zig 二进制服务模型，无需 Python 或 MLX 安装
-- 支持 Metal（Apple Silicon）与 CUDA（NVIDIA）内核
-- API 兼容 chat/completions、Responses 与 Anthropic Messages 格式
-- 内置 tensorfold chat 终端流式对话与脚本管道用法
+- 单 Zig 二进制推理，Metal/CUDA/HIP 内核直连，无需 Python
+- 提供 chat/completions、Responses、Anthropic Messages 兼容 API
+- MCP 工具供 Claude Code/Codex/Cursor 管理本地模型与服务
+- 实验性 Living Weights：在运行中的模型权重内注入新知识
 
 ## 适用场景
 
-- 在 Mac 或 NVIDIA GPU 本地起一个 OpenAI 兼容 API 服务
-- 用一条命令在终端与本地模型对话
-- 让 Claude Code 等编码代理连接本地推理服务
+- 在 Apple Silicon Mac 上本地部署并服务开源模型
+- 为本地开发工作流提供 OpenAI/Anthropic 兼容推理端点
+- 通过 MCP 让 AI 编码助手管理本机模型与服务器
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ TensorFold 用单个 Zig 二进制在 Metal 与 CUDA 后端上服务语言模型
 
 ## 证据(README 行号)
 
-> L8: TensorFold serves language models from a Zig binary on Apple Silicon and NVIDIA GPUs.
-> L9: The engine reads checkpoints, tokenizes requests and runs Metal or CUDA kernels directly.
-> L60: The API also serves completions, Responses and Anthropic Messages. `/v1/models` lists the served name.
+> L8: TensorFold serves language models from a Zig binary on Apple Silicon, NVIDIA and AMD GPUs.
+> L9: The engine reads checkpoints, tokenizes requests and runs Metal, CUDA or HIP kernels directly.
+> L72: The API also serves completions, Responses and Anthropic Messages. `/v1/models` lists the served name.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ashhart/TensorFold 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1836 --> 2763
-    line [1913, 2072, 2127, 2253, 2283, 2314, 2326, 2344, 2356, 2368, 2376, 2388, 2431, 2480, 2507, 2522, 2533, 2553, 2578, 2595, 2606, 2620, 2637, 2646, 2686, 2686]
+    title "ashhart/TensorFold 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2009 --> 2768
+    line [2072, 2127, 2253, 2283, 2314, 2326, 2344, 2356, 2368, 2376, 2388, 2431, 2480, 2507, 2522, 2533, 2553, 2578, 2595, 2606, 2620, 2637, 2646, 2686, 2705]
 ```
 
-2026-11-12 1,913 → 2026-12-11 2,686（+773）
+2026-11-13 2,072 → 2026-12-12 2,705（+633）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f2ff1676253c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5b1eb6e2b9ab` · [字段定义](../../DATASET.md)*

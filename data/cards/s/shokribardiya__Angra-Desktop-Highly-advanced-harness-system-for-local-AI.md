@@ -47,12 +47,12 @@ ANGRA Desktop 将本地语言模型（默认经 LM Studio 本地服务器）接�
 ```mermaid
 xychart-beta
     title "shokribardiya/Angra-Desktop-Highly-advanced-harness-system-for-local-AI 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 6（+0）
 
 
 ---

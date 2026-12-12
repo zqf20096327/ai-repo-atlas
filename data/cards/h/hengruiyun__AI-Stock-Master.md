@@ -1,6 +1,6 @@
 # hengruiyun/AI-Stock-Master
 
-⭐ 399 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/hengruiyun/AI-Stock-Master) · [官网](https://ttfox.com) · 组织维护 · 中文 README
+⭐ 399 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/hengruiyun/AI-Stock-Master) · [官网](https://ttfox.com) · 组织维护 · 中文 README
 
 **面向投资者的 AI 股票趋势分析平台，解读中美港三地市场**
 
@@ -44,13 +44,13 @@ AI 驱动的股票趋势分析系统，整合 LLM 解读与三个自研算法：
 
 ```mermaid
 xychart-beta
-    title "hengruiyun/AI-Stock-Master 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 395 --> 400
-    line [396, 397, 398, 399, 398, 399, 399]
+    title "hengruiyun/AI-Stock-Master 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 396 --> 400
+    line [397, 398, 399, 398, 399, 399]
 ```
 
-2026-11-12 396 → 2026-12-11 399（+3）
+2026-11-13 397 → 2026-12-12 399（+2）
 
 
 ---

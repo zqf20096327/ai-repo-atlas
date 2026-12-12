@@ -1,6 +1,6 @@
 # mechubsec/fwskillsshare
 
-⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mechubsec/fwskillsshare) · [官网](https://mechub.org) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mechubsec/fwskillsshare) · [官网](https://mechub.org) · 组织维护
 
 **面向防火墙/网络安全工程师的 34 个 agent 技能合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mechubsec/fwskillsshare 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 12, 12]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 10 --> 14
+    line [12, 11, 12, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

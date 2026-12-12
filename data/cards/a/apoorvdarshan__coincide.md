@@ -1,6 +1,6 @@
 # apoorvdarshan/coincide
 
-⭐ 4 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/apoorvdarshan/coincide) · [官网](https://coincide.dev) · 个人维护
+⭐ 5 · HTML · 推送 2026-12-07 · [GitHub](https://github.com/apoorvdarshan/coincide) · [官网](https://coincide.dev) · 个人维护
 
 **macOS 上的开源 AI 垃圾邮件过滤器：本地模型判定 Apple Mail 邮件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apoorvdarshan/coincide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 5（+1）
 
 
 ---

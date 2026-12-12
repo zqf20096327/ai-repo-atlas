@@ -1,6 +1,6 @@
 # HErkanuzun/AssetForge
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护 · 中文 README
 
 **把文本描述变成 UE5 游戏资产的桌面 AI 流水线**
 
@@ -47,12 +47,12 @@ AssetForge 是面向 Windows 的开源桌面应用，把一段文字需求经节
 ```mermaid
 xychart-beta
     title "HErkanuzun/AssetForge 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 13
     line [4, 6, 7, 8, 12, 12]
 ```
 
-2026-11-12 4 → 2026-12-11 12（+8）
+2026-11-13 4 → 2026-12-12 12（+8）
 
 
 ---

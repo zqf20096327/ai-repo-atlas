@@ -1,6 +1,6 @@
 # juanmanueldaza/linkedin2md
 
-⭐ 51 · Python · GPL-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/juanmanueldaza/linkedin2md) · [官网](https://linkedin2md.daza.ar) · 个人维护
+⭐ 52 · Python · GPL-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/juanmanueldaza/linkedin2md) · [官网](https://linkedin2md.daza.ar) · 个人维护
 
 **把 LinkedIn 数据导出转为 Markdown 与 PDF 简历的零依赖 Python CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "juanmanueldaza/linkedin2md 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 50, 51, 51]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 49 --> 53
+    line [50, 51, 50, 51, 52]
 ```
 
-2026-11-12 50 → 2026-12-11 51（+1）
+2026-11-13 50 → 2026-12-12 52（+2）
 
 
 ---

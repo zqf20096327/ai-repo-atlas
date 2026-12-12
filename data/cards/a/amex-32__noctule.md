@@ -1,6 +1,6 @@
 # amex-32/noctule
 
-⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/amex-32/noctule) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/amex-32/noctule) · 个人维护
 
 **本地优先的桌面 OSINT 启动器：调查、实体图与报告，可选本地 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amex-32/noctule 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 12
+    line [8, 11]
 ```
 
-2026-12-10 8 → 2026-12-11 8（+0）
+2026-12-10 8 → 2026-12-12 11（+3）
 
 
 ---

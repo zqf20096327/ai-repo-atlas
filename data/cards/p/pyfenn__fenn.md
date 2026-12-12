@@ -1,6 +1,6 @@
 # pyfenn/fenn
 
-⭐ 89 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/pyfenn/fenn) · [官网](https://pyfenn.com) · 组织维护
+⭐ 90 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/pyfenn/fenn) · [官网](https://pyfenn.com) · 组织维护
 
 **简化深度学习工作流的 Python 框架：配置/日志/训练器/模板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pyfenn/fenn 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 83 --> 90
-    line [85, 84, 85, 88, 89, 89]
+    title "pyfenn/fenn 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 83 --> 91
+    line [84, 85, 88, 89, 90]
 ```
 
-2026-11-12 85 → 2026-12-11 89（+4）
+2026-11-13 84 → 2026-12-12 90（+6）
 
 
 ---

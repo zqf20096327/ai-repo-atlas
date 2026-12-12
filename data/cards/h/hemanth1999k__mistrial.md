@@ -1,6 +1,6 @@
 # hemanth1999k/mistrial
 
-⭐ 7 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/hemanth1999k/mistrial) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测 LLM-as-a-judge 评估器稳定性的 CLI 工具**
 
@@ -11,7 +11,7 @@ mistrial 是一个 Python CLI 与 GitHub Action，用于测量 LLM 评审器（j
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

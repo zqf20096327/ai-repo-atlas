@@ -1,6 +1,6 @@
 # lucas-maes/tinytrack
 
-⭐ 3 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lucas-maes/tinytrack) · [官网](https://lucasmaes.me/tinytrack) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lucas-maes/tinytrack) · [官网](https://lucasmaes.me/tinytrack) · 个人维护
 
 **深度学习实验跟踪终端工具：统一查看与记录训练 runs**
 
@@ -45,12 +45,12 @@ tinytrack 是一个开源的深度学习实验跟踪 CLI，提供 Rust 编写的
 ```mermaid
 xychart-beta
     title "lucas-maes/tinytrack 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

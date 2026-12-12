@@ -1,6 +1,6 @@
 # buyddy/llama-mc
 
-⭐ 10 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/buyddy/llama-mc) · 个人维护
+⭐ 10 · C++ · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/buyddy/llama-mc) · 个人维护
 
 **在 Intel Mac 上同时用 NVIDIA CUDA 与 AMD Metal 运行本地 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buyddy/llama-mc 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 10（+0）
 
 
 ---

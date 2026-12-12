@@ -1,6 +1,6 @@
 # kogakure/hotaru
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/kogakure/hotaru) · [官网](https://hotaru.rocks) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/kogakure/hotaru) · [官网](https://hotaru.rocks) · 个人维护
 
 **自托管 RSS 阅读器：按 Signal/Facts/Hype 打分排序信息流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kogakure/hotaru 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-07 3 → 2026-12-11 4（+1）
+2026-12-07 3 → 2026-12-12 4（+1）
 
 
 ---

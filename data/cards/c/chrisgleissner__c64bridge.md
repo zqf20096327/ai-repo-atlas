@@ -1,6 +1,6 @@
 # chrisgleissner/c64bridge
 
-⭐ 53 · JavaScript · GPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
+⭐ 54 · JavaScript · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
 
 **连接编码 agent 与 C64 模拟器/硬件的 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chrisgleissner/c64bridge 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 40 --> 54
-    line [41, 43, 47, 48, 50, 51, 52, 53, 53]
+    title "chrisgleissner/c64bridge 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 42 --> 55
+    line [43, 47, 48, 50, 51, 52, 53, 54]
 ```
 
-2026-11-12 41 → 2026-12-11 53（+12）
+2026-11-13 43 → 2026-12-12 54（+11）
 
 
 ---

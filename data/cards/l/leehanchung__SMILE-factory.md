@@ -1,6 +1,6 @@
 # leehanchung/SMILE-factory
 
-⭐ 106 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
+⭐ 106 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
 **合成数据与 RL 训练工厂：生成任务、跑 agent、评测并回喂训练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leehanchung/SMILE-factory 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-12 106 → 2026-12-11 106（+0）
+2026-11-13 106 → 2026-12-12 106（+0）
 
 
 ---

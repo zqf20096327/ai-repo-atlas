@@ -1,6 +1,6 @@
 # yusifeng/formax
 
-⭐ 183 · TypeScript · MIT · 推送 2026-07-24 · [GitHub](https://github.com/yusifeng/formax) · [官网](https://github.com/yusifeng/formax) · 个人维护 · 中文 README
+⭐ 182 · TypeScript · MIT · 推送 2026-07-24 · [GitHub](https://github.com/yusifeng/formax) · [官网](https://github.com/yusifeng/formax) · 个人维护 · 中文 README
 
 **终端优先的软件工程 AI 助手，复刻 Claude Code 工作流**
 
@@ -45,12 +45,12 @@ Formax 是开源的 Claude Code 风格 AI 编程助手，提供终端 TUI 与 We
 ```mermaid
 xychart-beta
     title "yusifeng/formax 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 182 --> 185
-    line [184, 183, 183]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 181 --> 185
+    line [184, 183, 182]
 ```
 
-2026-11-12 184 → 2026-12-11 183（-1）
+2026-11-13 184 → 2026-12-12 182（-2）
 
 
 ---

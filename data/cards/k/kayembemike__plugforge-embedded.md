@@ -1,6 +1,6 @@
 # kayembemike/plugforge-embedded
 
-⭐ 53 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/kayembemike/plugforge-embedded) · 个人维护 · 中文 README
+⭐ 53 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/kayembemike/plugforge-embedded) · 个人维护 · 中文 README
 
 **面向嵌入式 Linux 的可插拔 AI 技能集框架，自动化重复工程任务**
 
@@ -46,12 +46,12 @@ Plumb-Link 是一个面向嵌入式 Linux 开发的可插拔 AI 技能集框架�
 ```mermaid
 xychart-beta
     title "kayembemike/plugforge-embedded 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-12 53 → 2026-12-11 53（+0）
+2026-11-13 53 → 2026-12-12 53（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Wellux/awesome-agent-memory
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/Wellux/awesome-agent-memory) · [官网](https://well-ux.com) · 个人维护
+⭐ 3 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/Wellux/awesome-agent-memory) · [官网](https://well-ux.com) · 个人维护
 
 **Agent 记忆相关仓库精选清单：312 个项目按任务分类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wellux/awesome-agent-memory 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-11"]
+    x-axis ["2026-11-18", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-12-11 3（+0）
+2026-11-18 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hyparam/hyperparam-cli
 
-⭐ 29 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/hyparam/hyperparam-cli) · [官网](https://hyperparam.app) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hyparam/hyperparam-cli) · [官网](https://hyperparam.app) · 组织维护
 
 **在浏览器中浏览分析本地大数据集的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyparam/hyperparam-cli 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-12 29 → 2026-12-11 29（+0）
+2026-11-13 29 → 2026-12-12 29（+0）
 
 
 ---

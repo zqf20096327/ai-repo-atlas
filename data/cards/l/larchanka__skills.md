@@ -1,6 +1,6 @@
 # larchanka/skills
 
-⭐ 98 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/larchanka/skills) · [官网](https://larchanka.com) · 个人维护
+⭐ 104 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/larchanka/skills) · [官网](https://larchanka.com) · 个人维护
 
 **面向开发自动化的 13 个独立 agent 技能集合**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "larchanka/skills 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 52 --> 102
-    line [56, 57, 62, 64, 65, 66, 72, 98, 98]
+    title "larchanka/skills 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 53 --> 108
+    line [57, 62, 64, 65, 66, 72, 98, 104]
 ```
 
-2026-11-12 56 → 2026-12-11 98（+42）
+2026-11-13 57 → 2026-12-12 104（+47）
 
 
 ---

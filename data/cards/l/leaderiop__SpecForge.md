@@ -1,6 +1,6 @@
 # leaderiop/SpecForge
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/leaderiop/SpecForge) · 个人维护
+⭐ 50 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/leaderiop/SpecForge) · 个人维护
 
 **面向 AI agent 的规则编译器：把团队规则变成可强制执行的检查**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leaderiop/SpecForge 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 41 --> 50
-    line [42, 43, 45, 47, 49, 49]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 41 --> 51
+    line [42, 43, 45, 47, 49, 50]
 ```
 
-2026-11-12 42 → 2026-12-11 49（+7）
+2026-11-13 42 → 2026-12-12 50（+8）
 
 
 ---

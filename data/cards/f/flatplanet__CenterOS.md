@@ -1,6 +1,6 @@
 # flatplanet/CenterOS
 
-⭐ 62 · HTML · MIT · 推送 2026-09-01 · [GitHub](https://github.com/flatplanet/CenterOS) · [官网](https://CenterOS.ai) · 个人维护
+⭐ 63 · HTML · MIT · 推送 2026-09-01 · [GitHub](https://github.com/flatplanet/CenterOS) · [官网](https://CenterOS.ai) · 个人维护
 
 **给个人/小团队的可克隆 AI 工作系统：让 AI 有持久记忆与工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flatplanet/CenterOS 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 61 --> 64
+    line [62, 63]
 ```
 
-2026-11-12 62 → 2026-12-11 62（+0）
+2026-11-13 62 → 2026-12-12 63（+1）
 
 
 ---

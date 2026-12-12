@@ -1,6 +1,6 @@
 # Anmulzhao/DSH-AGINT
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Anmulzhao/DSH-AGINT) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Anmulzhao/DSH-AGINT) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的自进化智能体插件框架**
 
@@ -46,12 +46,12 @@ AGINT 定位为 dsh（DeepSeek Harness）之上的规范与插件集合，明确
 ```mermaid
 xychart-beta
     title "Anmulzhao/DSH-AGINT 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-19 10 → 2026-12-11 11（+1）
+2026-11-19 10 → 2026-12-12 11（+1）
 
 
 ---

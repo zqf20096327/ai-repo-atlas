@@ -1,6 +1,6 @@
 # badmuriss/unslop
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badmuriss/unslop) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badmuriss/unslop) · 个人维护
 
 **模型无关的 LLM 写作技能：清除 AI 文风痕迹并检测评分**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "badmuriss/unslop 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 24（+1）
 
 
 ---

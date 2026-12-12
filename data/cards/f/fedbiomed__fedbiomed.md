@@ -1,6 +1,6 @@
 # fedbiomed/fedbiomed
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/fedbiomed/fedbiomed) · [官网](https://fedbiomed.org) · 组织维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fedbiomed/fedbiomed) · [官网](https://fedbiomed.org) · 组织维护
 
 **面向生物医学研究的联邦学习协作框架**
 
@@ -45,12 +45,12 @@ Fed-BioMed 是一个开源项目，基于 Python、PyTorch 与 Scikit-learn，�
 ```mermaid
 xychart-beta
     title "fedbiomed/fedbiomed 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-12"]
     y-axis "stars" 90 --> 94
     line [93, 92, 91, 92, 92]
 ```
 
-2026-11-12 93 → 2026-12-11 92（-1）
+2026-11-13 93 → 2026-12-12 92（-1）
 
 
 ---

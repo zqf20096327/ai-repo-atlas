@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ru4ls/ComfyUI_Nano_Banana 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    title "ru4ls/ComfyUI_Nano_Banana 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
 ```
 
-2026-11-12 61 → 2026-12-11 62（+1）
+2026-11-13 62 → 2026-12-12 62（+0）
 
 
 ---

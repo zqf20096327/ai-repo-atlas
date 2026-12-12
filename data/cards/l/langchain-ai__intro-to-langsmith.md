@@ -1,6 +1,6 @@
 # langchain-ai/intro-to-langsmith
 
-⭐ 169 · Jupyter Notebook · MIT · 推送 2026-09-25 · [GitHub](https://github.com/langchain-ai/intro-to-langsmith) · 组织维护
+⭐ 170 · Jupyter Notebook · MIT · 推送 2026-09-25 · [GitHub](https://github.com/langchain-ai/intro-to-langsmith) · 组织维护
 
 **LangSmith 入门课程配套代码仓库（教程资源）**
 
@@ -45,12 +45,12 @@ LangChain Academy 的 Introduction to LangSmith 课程配套仓库，以五个�
 ```mermaid
 xychart-beta
     title "langchain-ai/intro-to-langsmith 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 168 --> 171
-    line [170, 169, 169]
+    line [170, 169, 170]
 ```
 
-2026-11-12 170 → 2026-12-11 169（-1）
+2026-11-13 170 → 2026-12-12 170（+0）
 
 
 ---

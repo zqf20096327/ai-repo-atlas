@@ -1,6 +1,6 @@
 # Solarrr007/dan-koe-skill
 
-⭐ 28 · MIT · 推送 2026-04-12 · [GitHub](https://github.com/Solarrr007/dan-koe-skill) · 个人维护 · 中文 README
+⭐ 29 · MIT · 推送 2026-04-12 · [GitHub](https://github.com/Solarrr007/dan-koe-skill) · 个人维护 · 中文 README
 
 **给 Codex agent 的 Dan Koe 创作者思维技能包（中英双语）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Solarrr007/dan-koe-skill 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-12 28 → 2026-12-11 28（+0）
+2026-11-13 28 → 2026-12-12 29（+1）
 
 
 ---

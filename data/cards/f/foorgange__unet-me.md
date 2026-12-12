@@ -1,6 +1,6 @@
 # foorgange/unet-me
 
-⭐ 10 · Python · 推送 2026-12-03 · [GitHub](https://github.com/foorgange/unet-me) · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-12-10 · [GitHub](https://github.com/foorgange/unet-me) · 个人维护 · 中文 README
 
 **面向 Vaihingen 六类分割的 PyTorch U-Net 训练评估代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "foorgange/unet-me 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-11 10（+0）
+2026-12-04 10 → 2026-12-12 10（+0）
 
 
 ---

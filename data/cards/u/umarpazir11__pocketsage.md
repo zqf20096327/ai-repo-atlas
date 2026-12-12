@@ -1,6 +1,6 @@
 # umarpazir11/pocketsage
 
-⭐ 13 · Kotlin · 推送 2026-05-08 · [GitHub](https://github.com/umarpazir11/pocketsage) · 个人维护
+⭐ 14 · Kotlin · 推送 2026-05-08 · [GitHub](https://github.com/umarpazir11/pocketsage) · 个人维护
 
 **Android 端全离线 PDF 问答应用：本地 RAG，数据不出手机**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "umarpazir11/pocketsage 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 14（+1）
 
 
 ---

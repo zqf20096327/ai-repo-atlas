@@ -1,6 +1,6 @@
 # AiursoftWeb/OllamaGateway
 
-⭐ 11 · C# · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AiursoftWeb/OllamaGateway) · [官网](https://ollama.aiursoft.com/) · 组织维护
+⭐ 11 · C# · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AiursoftWeb/OllamaGateway) · [官网](https://ollama.aiursoft.com/) · 组织维护
 
 **为 Ollama 添加企业级鉴权、审计与虚拟模型的 API 网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AiursoftWeb/OllamaGateway 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

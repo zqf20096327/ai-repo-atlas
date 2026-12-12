@@ -1,6 +1,6 @@
 # microsoft/prompty
 
-⭐ 1,287 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/prompty) · [官网](https://prompty.ai) · 组织维护
+⭐ 1,288 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/prompty) · [官网](https://prompty.ai) · 组织维护
 
 **面向开发者的跨语言 LLM 提示词文件格式与运行时**
 
@@ -45,13 +45,13 @@ Prompty 定义 .prompty Markdown 文件格式，用于编写、管理与调试 L
 
 ```mermaid
 xychart-beta
-    title "microsoft/prompty 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-27", "2026-12-06", "2026-12-10", "2026-12-11"]
+    title "microsoft/prompty 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-27", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1286 --> 1290
-    line [1288, 1289, 1288, 1289, 1288, 1287, 1287]
+    line [1289, 1288, 1289, 1288, 1287, 1288]
 ```
 
-2026-11-12 1,288 → 2026-12-11 1,287（-1）
+2026-11-13 1,289 → 2026-12-12 1,288（-1）
 
 
 ---

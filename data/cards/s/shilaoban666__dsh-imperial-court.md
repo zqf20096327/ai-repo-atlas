@@ -1,6 +1,6 @@
 # shilaoban666/dsh-imperial-court
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/shilaoban666/dsh-imperial-court) · [官网](https://shilaoban666.github.io/dsh-imperial-court/) · 个人维护 · 中文 README
 
 **DSH 多工具协作插件：一家 AI 工具拟方案、另一家审、批红才合并**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shilaoban666/dsh-imperial-court 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-09"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-09 3（+0）
+2026-12-05 3 → 2026-12-12 3（+0）
 
 
 ---

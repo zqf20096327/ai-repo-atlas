@@ -1,6 +1,6 @@
 # Bhanunamikaze/AI-Dataset-Generator
 
-⭐ 23 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/Bhanunamikaze/AI-Dataset-Generator) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/Bhanunamikaze/AI-Dataset-Generator) · 个人维护
 
 **给 AI 编程助手的训练数据集生成技能，产出 SFT/DPO 数据**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bhanunamikaze/AI-Dataset-Generator 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
+    title "Bhanunamikaze/AI-Dataset-Generator 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    line [23, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 23（+1）
+2026-11-13 23 → 2026-12-12 22（-1）
 
 
 ---

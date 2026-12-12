@@ -1,6 +1,6 @@
 # microsoft/Agents-for-python
 
-⭐ 219 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/Agents-for-python) · 组织维护
+⭐ 220 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Agents-for-python) · 组织维护
 
 **用 Python 构建 M365/Teams 等多渠道企业 Agent 的 SDK**
 
@@ -45,12 +45,12 @@ Microsoft 365 Agent SDK 的 Python 开发仓库，提供 PyPI 包用于构建面
 ```mermaid
 xychart-beta
     title "microsoft/Agents-for-python 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 217 --> 220
-    line [218, 219, 219]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 217 --> 221
+    line [218, 219, 220]
 ```
 
-2026-11-12 218 → 2026-12-11 219（+1）
+2026-11-13 218 → 2026-12-12 220（+2）
 
 
 ---

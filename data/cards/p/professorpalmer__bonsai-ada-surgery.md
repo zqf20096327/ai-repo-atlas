@@ -1,6 +1,6 @@
 # professorpalmer/bonsai-ada-surgery
 
-⭐ 109 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/professorpalmer/bonsai-ada-surgery) · [官网](https://github.com/professorpalmer/bonsai-ada-surgery/releases/latest) · 个人维护
+⭐ 110 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/professorpalmer/bonsai-ada-surgery) · [官网](https://github.com/professorpalmer/bonsai-ada-surgery/releases/latest) · 个人维护
 
 **在 12/8 GB 消费级显卡上以全 262k 上下文运行 Bonsai 2 27B 的服务包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "professorpalmer/bonsai-ada-surgery 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 98 --> 110
-    line [99, 100, 101, 102, 103, 104, 105, 106, 108, 109, 109]
+    title "professorpalmer/bonsai-ada-surgery 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 99 --> 111
+    line [100, 101, 102, 103, 104, 105, 106, 108, 109, 110]
 ```
 
-2026-11-12 99 → 2026-12-11 109（+10）
+2026-11-13 100 → 2026-12-12 110（+10）
 
 
 ---

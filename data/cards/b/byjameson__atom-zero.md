@@ -1,6 +1,6 @@
 # byjameson/atom-zero
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/byjameson/atom-zero) · [官网](https://byjameson.github.io/atom-zero/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/byjameson/atom-zero) · [官网](https://byjameson.github.io/atom-zero/) · 个人维护
 
 **本地小模型个人助手：引用式文档问答加自验证编码循环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "byjameson/atom-zero 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-11 4（+1）
+2026-12-03 3 → 2026-12-12 4（+1）
 
 
 ---

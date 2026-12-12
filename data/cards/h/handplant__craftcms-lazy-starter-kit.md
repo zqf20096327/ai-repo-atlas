@@ -1,6 +1,6 @@
 # handplant/craftcms-lazy-starter-kit
 
-⭐ 42 · Twig · MIT · 推送 2026-12-01 · [GitHub](https://github.com/handplant/craftcms-lazy-starter-kit) · [官网](https://craft-kit.dev) · 个人维护
+⭐ 42 · Twig · MIT · 推送 2026-12-10 · [GitHub](https://github.com/handplant/craftcms-lazy-starter-kit) · [官网](https://craft-kit.dev) · 个人维护
 
 **面向机构与开发者的 Craft CMS 5 网站启动模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "handplant/craftcms-lazy-starter-kit 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-12 42 → 2026-12-11 42（+0）
+2026-11-13 42 → 2026-12-12 42（+0）
 
 
 ---

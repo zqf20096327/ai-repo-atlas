@@ -1,6 +1,6 @@
 # NVIDIA/digital-biology-examples
 
-⭐ 257 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/digital-biology-examples) · 组织维护
+⭐ 255 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/digital-biology-examples) · 组织维护
 
 **NVIDIA 数字生物学与药物发现示例集合：蛋白折叠到虚拟筛选**
 
@@ -44,12 +44,12 @@ NVIDIA 维护的数字生物学与计算药物发现示例仓库，覆盖 AI 蛋
 ```mermaid
 xychart-beta
     title "NVIDIA/digital-biology-examples 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 253 --> 259
-    line [254, 255, 256, 257, 258, 257, 257]
+    line [254, 255, 256, 257, 258, 257, 255]
 ```
 
-2026-11-12 254 → 2026-12-11 257（+3）
+2026-11-13 254 → 2026-12-12 255（+1）
 
 
 ---

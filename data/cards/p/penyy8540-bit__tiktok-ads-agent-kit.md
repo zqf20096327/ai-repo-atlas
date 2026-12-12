@@ -1,6 +1,6 @@
 # penyy8540-bit/tiktok-ads-agent-kit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/penyy8540-bit/tiktok-ads-agent-kit) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/penyy8540-bit/tiktok-ads-agent-kit) · 个人维护 · 中文 README
 
 **给 AI 接入 TikTok 广告数据的工具包：报表、盯盘、导出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "penyy8540-bit/tiktok-ads-agent-kit 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 3（+0）
 
 
 ---

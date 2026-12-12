@@ -1,6 +1,6 @@
 # vamsipujitha-lab/skill-to-income
 
-⭐ 3 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/vamsipujitha-lab/skill-to-income) · [官网](https://vamsipujitha-lab.github.io/skill-to-income/) · 个人维护
+⭐ 3 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/vamsipujitha-lab/skill-to-income) · [官网](https://vamsipujitha-lab.github.io/skill-to-income/) · 个人维护
 
 **面向工科学生的免费就业路线图静态站点（18 个就业项目、40 门课程，英/印地语视频）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vamsipujitha-lab/skill-to-income 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CacinieP/video2knowledge
 
-⭐ 11 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/CacinieP/video2knowledge) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CacinieP/video2knowledge) · 个人维护 · 中文 README
 
 **视频转字幕/笔记/Anki 卡片的 Agent Skill，全本地处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CacinieP/video2knowledge 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    line [10, 11, 10]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 10（+0）
 
 
 ---

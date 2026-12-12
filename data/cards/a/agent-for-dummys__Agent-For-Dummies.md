@@ -1,6 +1,6 @@
 # agent-for-dummys/Agent-For-Dummies
 
-⭐ 206 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/agent-for-dummys/Agent-For-Dummies) · 个人维护 · 中文 README
+⭐ 207 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/agent-for-dummys/Agent-For-Dummies) · 个人维护 · 中文 README
 
 **面向零基础学习者的 Agent/RAG 中文学习笔记与编程平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agent-for-dummys/Agent-For-Dummies 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 189 --> 207
-    line [190, 197, 199, 200, 201, 202, 203, 204, 205, 206, 206]
+    title "agent-for-dummys/Agent-For-Dummies 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 196 --> 208
+    line [197, 199, 200, 201, 202, 203, 204, 205, 206, 207]
 ```
 
-2026-11-12 190 → 2026-12-11 206（+16）
+2026-11-13 197 → 2026-12-12 207（+10）
 
 
 ---

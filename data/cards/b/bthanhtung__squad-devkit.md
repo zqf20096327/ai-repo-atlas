@@ -1,6 +1,6 @@
 # bthanhtung/squad-devkit
 
-⭐ 9 · Shell · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/bthanhtung/squad-devkit) · [官网](https://squad-devkit.tungdadev.com/) · 个人维护
+⭐ 9 · Shell · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/bthanhtung/squad-devkit) · [官网](https://squad-devkit.tungdadev.com/) · 个人维护
 
 **多 agent 编码编排 CLI：经理规划、worker 隔离构建、合并前校验**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bthanhtung/squad-devkit 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 3 --> 10
-    line [4, 6, 8, 9, 9]
+    title "bthanhtung/squad-devkit 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9, 9]
 ```
 
-2026-11-12 4 → 2026-12-11 9（+5）
+2026-11-13 6 → 2026-12-12 9（+3）
 
 
 ---

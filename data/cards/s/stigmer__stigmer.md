@@ -1,6 +1,6 @@
 # stigmer/stigmer
 
-⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
+⭐ 115 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
 
 **给产品内 AI agent 提供多租户自托管后端**
 
@@ -46,12 +46,12 @@ Stigmer 是嵌入应用后端的 agent 运行平台：每个终端客户获得�
 ```mermaid
 xychart-beta
     title "stigmer/stigmer 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 38 --> 116
-    line [44, 46, 59, 60, 64, 110, 110]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 37 --> 122
+    line [44, 46, 59, 60, 64, 110, 115]
 ```
 
-2026-11-29 44 → 2026-12-11 110（+66）
+2026-11-29 44 → 2026-12-12 115（+71）
 
 
 ---

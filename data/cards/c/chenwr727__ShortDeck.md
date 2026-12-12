@@ -1,6 +1,6 @@
 # chenwr727/ShortDeck
 
-⭐ 260 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chenwr727/ShortDeck) · 个人维护 · 中文 README
+⭐ 260 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chenwr727/ShortDeck) · 个人维护 · 中文 README
 
 **把文章链接转成可发布竖屏短视频的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenwr727/ShortDeck 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12"]
     y-axis "stars" 257 --> 261
     line [258, 259, 260, 260]
 ```
 
-2026-11-29 258 → 2026-12-11 260（+2）
+2026-11-29 258 → 2026-12-12 260（+2）
 
 
 ---

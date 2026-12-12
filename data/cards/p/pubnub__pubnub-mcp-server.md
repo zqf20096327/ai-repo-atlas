@@ -1,6 +1,6 @@
 # pubnub/pubnub-mcp-server
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/pubnub/pubnub-mcp-server) · [官网](https://www.npmjs.com/package/@pubnub/mcp) · 组织维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/pubnub/pubnub-mcp-server) · [官网](https://www.npmjs.com/package/@pubnub/mcp) · 组织维护
 
 **向 AI 编码工具暴露 PubNub SDK 文档与 API 的 MCP 服务器**
 
@@ -45,12 +45,12 @@ PubNub 官方提供的 Model Context Protocol 服务器，供 Cursor、Claude De
 ```mermaid
 xychart-beta
     title "pubnub/pubnub-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-12 33 → 2026-12-11 33（+0）
+2026-11-13 33 → 2026-12-12 33（+0）
 
 
 ---

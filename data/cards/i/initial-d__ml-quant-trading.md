@@ -1,6 +1,6 @@
 # initial-d/ml-quant-trading
 
-⭐ 118 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
+⭐ 118 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
 
 **PyTorch 多因子量化研究流水线：因子构建到成本感知回测**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "initial-d/ml-quant-trading 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 106 --> 119
-    line [107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 118]
+    title "initial-d/ml-quant-trading 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 107 --> 119
+    line [108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 118]
 ```
 
-2026-11-12 107 → 2026-12-11 118（+11）
+2026-11-13 108 → 2026-12-12 118（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # sualci/storyback
 
-⭐ 3 · C · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sualci/storyback) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sualci/storyback) · 个人维护
 
 **为 PocketBook 阅读器生成无剧透读书进度摘要的应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sualci/storyback 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 5（+2）
 
 
 ---

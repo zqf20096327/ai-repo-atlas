@@ -1,6 +1,6 @@
 # miladrezanezhad/story-toolkit
 
-⭐ 10 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/miladrezanezhad/story-toolkit) · [官网](https://miladrezanezhad.github.io/story-toolkit/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/miladrezanezhad/story-toolkit) · [官网](https://miladrezanezhad.github.io/story-toolkit/) · 个人维护
 
 **面向作者与开发者的故事创作 Python 工具包，可选接入 LLM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "miladrezanezhad/story-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

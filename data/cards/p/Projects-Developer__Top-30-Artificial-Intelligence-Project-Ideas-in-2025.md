@@ -1,6 +1,6 @@
 # Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025
 
-⭐ 50 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025) · [官网](https://www.finalproject.in) · 个人维护
+⭐ 51 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025) · [官网](https://www.finalproject.in) · 个人维护
 
 **面向学生的 30 个 AI 毕业设计项目选题清单（附视频教程）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Projects-Developer/Top-30-Artificial-Intelligence-Project-Ideas-in-2025 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 49 --> 52
-    line [51, 50, 50]
+    line [51, 50, 51]
 ```
 
-2026-11-12 51 → 2026-12-11 50（-1）
+2026-11-13 51 → 2026-12-12 51（+0）
 
 
 ---

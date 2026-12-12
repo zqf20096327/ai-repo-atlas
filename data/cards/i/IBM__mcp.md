@@ -1,6 +1,6 @@
 # IBM/mcp
 
-⭐ 421 · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/IBM/mcp) · [官网](https://www.ibm.com/think/topics/model-context-protocol) · 组织维护
+⭐ 422 · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/IBM/mcp) · [官网](https://www.ibm.com/think/topics/model-context-protocol) · 组织维护
 
 **IBM 维护的 MCP 服务器与开发者工具集合，连接 IBM 产品与 AI Agent**
 
@@ -46,12 +46,12 @@ IBM 官方维护的 Model Context Protocol 资源集合，收录数十个 MCP �
 ```mermaid
 xychart-beta
     title "IBM/mcp 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 418 --> 422
-    line [419, 420, 421, 421]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 418 --> 423
+    line [419, 420, 421, 422]
 ```
 
-2026-11-12 419 → 2026-12-11 421（+2）
+2026-11-13 419 → 2026-12-12 422（+3）
 
 
 ---

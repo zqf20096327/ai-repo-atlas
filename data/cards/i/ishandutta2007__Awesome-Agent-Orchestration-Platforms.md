@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ishandutta2007/Awesome-Agent-Orchestration-Platforms 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    title "ishandutta2007/Awesome-Agent-Orchestration-Platforms 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-12 11 → 2026-12-11 13（+2）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

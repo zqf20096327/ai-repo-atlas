@@ -1,6 +1,6 @@
 # microsoft/Copilot-Managed-Runtime
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Copilot-Managed-Runtime) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Copilot-Managed-Runtime) · 组织维护
 
 **为 Copilot Managed Runtime 应用提供模板与编码代理插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Copilot-Managed-Runtime 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 23
     line [10, 13, 14, 15, 16, 17, 19, 20, 21, 22, 22]
 ```
 
-2026-11-14 10 → 2026-12-11 22（+12）
+2026-11-14 10 → 2026-12-12 22（+12）
 
 
 ---

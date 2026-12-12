@@ -1,6 +1,6 @@
 # saratbanik/Hand-Gesture-Recognition-Model
 
-⭐ 6 · Python · 推送 2026-10-28 · [GitHub](https://github.com/saratbanik/Hand-Gesture-Recognition-Model) · 个人维护
+⭐ 7 · Python · 推送 2026-10-28 · [GitHub](https://github.com/saratbanik/Hand-Gesture-Recognition-Model) · 个人维护
 
 **CNN 手势图像识别项目：训练、评估并预测 10 类手势**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saratbanik/Hand-Gesture-Recognition-Model 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-11"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-12"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 5 → 2026-12-12 7（+2）
 
 
 ---

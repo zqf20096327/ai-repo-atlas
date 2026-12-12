@@ -46,12 +46,12 @@ Simon Willison 的 LLM 工具的插件，用于通过 Azure AI Foundry 访问模
 ```mermaid
 xychart-beta
     title "fabge/llm-azure 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

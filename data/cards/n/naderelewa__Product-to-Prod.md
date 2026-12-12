@@ -1,6 +1,6 @@
 # naderelewa/Product-to-Prod
 
-⭐ 49 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/naderelewa/Product-to-Prod) · [官网](https://new.naderelewa.com) · 个人维护
+⭐ 49 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/naderelewa/Product-to-Prod) · [官网](https://new.naderelewa.com) · 个人维护
 
 **面向 AI agent 的产品管理技能插件：从需求到发布产出证据标注文档**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "naderelewa/Product-to-Prod 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 43 --> 50
     line [44, 45, 46, 47, 48, 49, 49]
 ```
 
-2026-11-12 44 → 2026-12-11 49（+5）
+2026-11-13 44 → 2026-12-12 49（+5）
 
 
 ---

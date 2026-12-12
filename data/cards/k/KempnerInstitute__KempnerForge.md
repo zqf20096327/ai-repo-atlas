@@ -1,6 +1,6 @@
 # KempnerInstitute/KempnerForge
 
-⭐ 25 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/KempnerInstitute/KempnerForge) · [官网](https://kempnerinstitute.github.io/KempnerForge/) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/KempnerInstitute/KempnerForge) · [官网](https://kempnerinstitute.github.io/KempnerForge/) · 组织维护
 
 **面向 AI 集群的基础模型容错分布式训练框架**
 
@@ -46,13 +46,13 @@ Kempner Institute 维护的 PyTorch 原生训练框架：通过 TOML 配置切�
 
 ```mermaid
 xychart-beta
-    title "KempnerInstitute/KempnerForge 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "KempnerInstitute/KempnerForge 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-12 24 → 2026-12-11 25（+1）
+2026-11-13 25 → 2026-12-12 25（+0）
 
 
 ---

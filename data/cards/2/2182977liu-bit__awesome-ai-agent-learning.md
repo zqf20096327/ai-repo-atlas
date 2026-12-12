@@ -1,6 +1,6 @@
 # 2182977liu-bit/awesome-ai-agent-learning
 
-⭐ 104 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/2182977liu-bit/awesome-ai-agent-learning) · [官网](https://github.com/2182977liu-bit/awesome-ai-agent-learning#readme) · 个人维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/2182977liu-bit/awesome-ai-agent-learning) · [官网](https://github.com/2182977liu-bit/awesome-ai-agent-learning#readme) · 个人维护 · 中文 README
 
 **中文 AI Agent 从零到实战教学：纯 Python 不依赖框架手写**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "2182977liu-bit/awesome-ai-agent-learning 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 92 --> 105
-    line [93, 94, 95, 96, 99, 100, 101, 104, 104]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 92 --> 108
+    line [93, 94, 95, 96, 99, 100, 101, 104, 107]
 ```
 
-2026-11-12 93 → 2026-12-11 104（+11）
+2026-11-13 93 → 2026-12-12 107（+14）
 
 
 ---

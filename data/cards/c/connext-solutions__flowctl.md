@@ -1,6 +1,6 @@
 # connext-solutions/flowctl
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/connext-solutions/flowctl) · [官网](https://www.npmjs.com/package/@flowctl/cli) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/connext-solutions/flowctl) · [官网](https://www.npmjs.com/package/@flowctl/cli) · 组织维护
 
 **AI 探索、断言判定的确定性 Web 流程测试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "connext-solutions/flowctl 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-03 7 → 2026-12-11 7（+0）
+2026-12-03 7 → 2026-12-12 7（+0）
 
 
 ---

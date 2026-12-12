@@ -1,6 +1,6 @@
 # JackLuciano/cairn
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/JackLuciano/cairn) · 个人维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/JackLuciano/cairn) · 个人维护
 
 **面向进阶开发者的 Windows 原生 git 图形客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JackLuciano/cairn 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-16 3 → 2026-12-11 4（+1）
+2026-11-16 3 → 2026-12-12 5（+2）
 
 
 ---

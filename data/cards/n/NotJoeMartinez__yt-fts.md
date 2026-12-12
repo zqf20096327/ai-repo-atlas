@@ -1,6 +1,6 @@
 # NotJoeMartinez/yt-fts
 
-⭐ 1,814 · Python · Unlicense · 推送 2026-01-22 · [GitHub](https://github.com/NotJoeMartinez/yt-fts) · 个人维护
+⭐ 1,815 · Python · Unlicense · 推送 2026-01-22 · [GitHub](https://github.com/NotJoeMartinez/yt-fts) · 个人维护
 
 **命令行抓取 YouTube 频道字幕并做全文/语义检索的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NotJoeMartinez/yt-fts 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 1810 --> 1815
-    line [1811, 1812, 1811, 1812, 1814, 1814]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 1810 --> 1816
+    line [1811, 1812, 1811, 1812, 1814, 1815]
 ```
 
-2026-11-12 1,811 → 2026-12-11 1,814（+3）
+2026-11-13 1,811 → 2026-12-12 1,815（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # LudwigKienle/ai-video-production-editor
 
-⭐ 214 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
+⭐ 215 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
 
 **给电影人与 AI 创作者的本地优先 AI 视频制作工作站**
 
@@ -46,13 +46,13 @@ Electron + React 桌面应用，把脚本→导演处理→分镜→生成拍摄
 
 ```mermaid
 xychart-beta
-    title "LudwigKienle/ai-video-production-editor 星数(近 21 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 175 --> 217
-    line [178, 181, 183, 184, 185, 189, 190, 192, 194, 195, 197, 198, 199, 200, 203, 204, 205, 206, 210, 214, 214]
+    title "LudwigKienle/ai-video-production-editor 星数(近 20 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 178 --> 218
+    line [181, 183, 184, 185, 189, 190, 192, 194, 195, 197, 198, 199, 200, 203, 204, 205, 206, 210, 214, 215]
 ```
 
-2026-11-12 178 → 2026-12-11 214（+36）
+2026-11-13 181 → 2026-12-12 215（+34）
 
 
 ---

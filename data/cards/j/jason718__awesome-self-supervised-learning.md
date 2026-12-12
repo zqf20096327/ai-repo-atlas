@@ -1,6 +1,6 @@
 # jason718/awesome-self-supervised-learning
 
-⭐ 6,447 · 推送 2026-02-24 · [GitHub](https://github.com/jason718/awesome-self-supervised-learning) · 个人维护
+⭐ 6,448 · 推送 2026-02-24 · [GitHub](https://github.com/jason718/awesome-self-supervised-learning) · 个人维护
 
 **自监督学习论文资源清单，覆盖理论、视觉等领域**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jason718/awesome-self-supervised-learning 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-12"]
     y-axis "stars" 6445 --> 6449
-    line [6448, 6447, 6448, 6447, 6446, 6447, 6447]
+    line [6448, 6447, 6448, 6447, 6446, 6447, 6448]
 ```
 
-2026-11-12 6,448 → 2026-12-11 6,447（-1）
+2026-11-13 6,448 → 2026-12-12 6,448（+0）
 
 
 ---

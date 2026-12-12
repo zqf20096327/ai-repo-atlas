@@ -1,6 +1,6 @@
 # sofiakholina/sofiakholina-3D-Generation
 
-⭐ 32 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Generation) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
+⭐ 33 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Generation) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
 
 **ComfyUI 单图/多视图生成无纹理 3D 模型的工作流合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sofiakholina/sofiakholina-3D-Generation 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 3 --> 34
-    line [5, 10, 14, 15, 24, 25, 26, 27, 28, 29, 32, 32]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 3 --> 35
+    line [5, 10, 14, 15, 24, 25, 26, 27, 28, 29, 32, 33]
 ```
 
-2026-11-21 5 → 2026-12-11 32（+27）
+2026-11-21 5 → 2026-12-12 33（+28）
 
 
 ---

@@ -1,6 +1,6 @@
 # zkonduit/ezkl
 
-⭐ 1,239 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/zkonduit/ezkl) · [官网](https://docs.ezkl.xyz/) · 组织维护
+⭐ 1,240 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/zkonduit/ezkl) · [官网](https://docs.ezkl.xyz/) · 组织维护
 
 **面向开发者的深度学习模型 zk-SNARK 推理与证明库**
 
@@ -46,12 +46,12 @@ ezkl 是一个库和命令行工具，将 PyTorch/TensorFlow 等导出的 .onnx 
 ```mermaid
 xychart-beta
     title "zkonduit/ezkl 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 1236 --> 1240
-    line [1237, 1238, 1239, 1239]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 1236 --> 1241
+    line [1237, 1238, 1239, 1240]
 ```
 
-2026-11-12 1,237 → 2026-12-11 1,239（+2）
+2026-11-13 1,237 → 2026-12-12 1,240（+3）
 
 
 ---

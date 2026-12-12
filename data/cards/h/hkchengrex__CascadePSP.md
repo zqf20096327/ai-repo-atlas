@@ -1,6 +1,6 @@
 # hkchengrex/CascadePSP
 
-⭐ 890 · Python · MIT · 推送 2026-01-02 · [GitHub](https://github.com/hkchengrex/CascadePSP) · [官网](https://hkchengrex.com/CascadePSP/) · 个人维护
+⭐ 892 · Python · MIT · 推送 2026-01-02 · [GitHub](https://github.com/hkchengrex/CascadePSP) · [官网](https://hkchengrex.com/CascadePSP/) · 个人维护
 
 **高分辨率分割掩码精修的 PyTorch 模型与训练代码**
 
@@ -45,12 +45,12 @@ CVPR 2020 论文的官方 PyTorch 实现：CascadePSP 是一个类别无关的�
 ```mermaid
 xychart-beta
     title "hkchengrex/CascadePSP 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 889 --> 891
-    line [890, 890]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 889 --> 893
+    line [890, 892]
 ```
 
-2026-11-12 890 → 2026-12-11 890（+0）
+2026-11-13 890 → 2026-12-12 892（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # TabularisDB/tabularis
 
-⭐ 5,643 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
+⭐ 5,649 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
 
-**面向数据库使用者的开源桌面 SQL 工作台，内置 MCP 服务器供 AI 客户端读取**
+**给开发者的桌面 SQL 工作台，内置 MCP 服务器供 AI 代理读库**
 
-跨平台桌面 SQL 工作台：内置 PostgreSQL、MySQL/MariaDB、SQLite 三种驱动，另提供 30 个可安装驱动插件（DuckDB、ClickHouse、Redis 等）。功能包括连接管理（SSH 隧道、Keychain 密码存储）、ER 图、SQL 笔记本（SQL+Markdown 单元格、跨单元格变量与图表）、可视化查询构建器与可视化 EXPLAIN。通过 JSON-RPC over stdio 的插件系统可支持任意语言的驱动。内置 MCP 服务器，使 Claude、Cursor、Devin 等客户端可读取 schema 并执行查询；支持 Ollama 本地模型的文本转 SQL。通过 WinGet/Homebrew/Snap/Flatpak/AppImage/AUR 等方式安装。
+桌面 SQL 工作台，内置 PostgreSQL、MySQL/MariaDB、SQLite 三种驱动，另提供 30 个可安装驱动插件（DuckDB、ClickHouse、Redis、SQL Server 等）。功能包括 SQL 编辑器（Monaco）、SQL 笔记本、ER 图、可视化查询构建器、可视化 EXPLAIN 与数据网格。内置 MCP 服务器，使 Claude、Cursor、Devin 可读取模式并执行查询；支持通过本地模型 Ollama 做 AI text-to-SQL。跨平台分发：winget、Homebrew、Snap、Flatpak、AppImage、AUR、eopkg 及安装包。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器，供 Claude/Cursor/Devin 等客户端读取 schema 并执行查询
-- 3 个内置驱动 + 30 个驱动插件，插件以 JSON-RPC over stdio 用任意语言编写
-- SQL 笔记本：SQL+Markdown 单元格、跨单元格变量、参数类型化与图表
-- 支持 Ollama 本地模型的文本转 SQL 与 AI 辅助编辑覆盖层
+- 内置 MCP 服务器，Claude/Cursor/Devin 可读模式并执行查询
+- AI text-to-SQL 支持本地模型（Ollama）
+- 30 个可安装驱动插件，插件以 JSON-RPC 2.0 over stdio 用任意语言编写
+- SQL 笔记本（SQL+Markdown 单元格、跨单元格变量、图表）与可视化 EXPLAIN
 
 ## 适用场景
 
-- 在统一桌面客户端中管理 PostgreSQL、MySQL、SQLite 及插件数据库连接
-- 让 Claude/Cursor 等 AI 客户端通过 MCP 读取数据库 schema 并执行查询
-- 用 SQL 笔记本组合查询、文档与图表并导出为 HTML/CSV/JSON
-- 以可视化方式构建查询并查看交互式执行计划图
+- 在一个桌面应用里连接多种数据库并编写、执行 SQL
+- 让 AI 代理通过 MCP 读取表结构并代为查询
+- 用 SQL 笔记本组织带图表和参数的分析文档
+- 通过可视化查询构建器和 EXPLAIN 图排查慢查询
 
 ## 场景标签
 
- · 领域:数据库工具/开发者工具
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L6: Tabularis is an open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins
-> L71: |Built-in MCP server for AI agents|✅|❌|❌|❌|
+> L215: - Support for **MySQL/MariaDB**, **PostgreSQL** (with multi-schema support) and **SQLite**, with multi-database se
 > L290: Tabularis is **hackable with an external plugin system**. Plugins are standalone executables that communicate with
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TabularisDB/tabularis 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5444 --> 5661
-    line [5462, 5466, 5470, 5475, 5482, 5491, 5497, 5507, 5513, 5518, 5521, 5531, 5543, 5547, 5555, 5557, 5568, 5582, 5596, 5603, 5615, 5618, 5622, 5629, 5643, 5643]
+    title "TabularisDB/tabularis 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5448 --> 5667
+    line [5466, 5470, 5475, 5482, 5491, 5497, 5507, 5513, 5518, 5521, 5531, 5543, 5547, 5555, 5557, 5568, 5582, 5596, 5603, 5615, 5618, 5622, 5629, 5643, 5649]
 ```
 
-2026-11-12 5,462 → 2026-12-11 5,643（+181）
+2026-11-13 5,466 → 2026-12-12 5,649（+183）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `6a4838c6addb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `4c0bb21c3759` · [字段定义](../../DATASET.md)*

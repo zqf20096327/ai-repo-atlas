@@ -1,6 +1,6 @@
 # lueluelue12138/ComfyUI-SHARP-Portrait
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lueluelue12138/ComfyUI-SHARP-Portrait) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lueluelue12138/ComfyUI-SHARP-Portrait) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：单张人物照片换视角生成与细节精修**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lueluelue12138/ComfyUI-SHARP-Portrait 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 10 --> 19
-    line [11, 12, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 10 --> 20
+    line [11, 12, 15, 16, 17, 18, 19]
 ```
 
-2026-11-26 11 → 2026-12-11 18（+7）
+2026-11-26 11 → 2026-12-12 19（+8）
 
 
 ---

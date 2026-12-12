@@ -1,6 +1,6 @@
 # zwang4/awesome-machine-learning-in-compilers
 
-⭐ 1,709 · CC0-1.0 · 推送 2026-08-26 · [GitHub](https://github.com/zwang4/awesome-machine-learning-in-compilers) · 个人维护
+⭐ 1,710 · CC0-1.0 · 推送 2026-08-26 · [GitHub](https://github.com/zwang4/awesome-machine-learning-in-compilers) · 个人维护
 
 **机器学习用于编译器与程序优化的论文/数据集/工具策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zwang4/awesome-machine-learning-in-compilers 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1704 --> 1710
-    line [1707, 1706, 1705, 1707, 1708, 1709, 1709]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1704 --> 1711
+    line [1707, 1706, 1705, 1707, 1708, 1709, 1710]
 ```
 
-2026-11-12 1,707 → 2026-12-11 1,709（+2）
+2026-11-13 1,707 → 2026-12-12 1,710（+3）
 
 
 ---

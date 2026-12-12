@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "corticalstack/awesome-foundry-nextgen 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-27", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    title "corticalstack/awesome-foundry-nextgen 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32, 32]
 ```
 
-2026-11-12 29 → 2026-12-11 32（+3）
+2026-11-13 30 → 2026-12-12 32（+2）
 
 
 ---

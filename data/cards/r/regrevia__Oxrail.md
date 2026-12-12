@@ -1,6 +1,6 @@
 # regrevia/Oxrail
 
-⭐ 87 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/regrevia/Oxrail) · [官网](https://regrevia.com/oxrail) · 个人维护 · 中文 README
+⭐ 87 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/regrevia/Oxrail) · [官网](https://regrevia.com/oxrail) · 个人维护 · 中文 README
 
 **为 agent 提供受限浏览器控制层：驱动已登录 Chrome 并约束其行为**
 
@@ -46,12 +46,12 @@ Oxrail 是面向 agent 的浏览器控制层，通过 MCP stdio 提供四十个�
 ```mermaid
 xychart-beta
     title "regrevia/Oxrail 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-12-10 87 → 2026-12-11 87（+0）
+2026-12-10 87 → 2026-12-12 87（+0）
 
 
 ---

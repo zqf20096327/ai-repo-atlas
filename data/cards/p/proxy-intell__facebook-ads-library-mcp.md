@@ -1,6 +1,6 @@
 # proxy-intell/facebook-ads-library-mcp
 
-⭐ 338 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/proxy-intell/facebook-ads-library-mcp) · [官网](https://useproxy.dev/) · 组织维护
+⭐ 339 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/proxy-intell/facebook-ads-library-mcp) · [官网](https://useproxy.dev/) · 组织维护
 
 **把 Meta 广告库接入 Claude/Cursor 的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "proxy-intell/facebook-ads-library-mcp 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 326 --> 339
-    line [327, 328, 330, 332, 331, 332, 330, 331, 332, 334, 335, 337, 338, 338]
+    title "proxy-intell/facebook-ads-library-mcp 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 327 --> 340
+    line [328, 330, 332, 331, 332, 330, 331, 332, 334, 335, 337, 338, 339]
 ```
 
-2026-11-12 327 → 2026-12-11 338（+11）
+2026-11-13 328 → 2026-12-12 339（+11）
 
 
 ---

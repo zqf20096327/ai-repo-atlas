@@ -1,6 +1,6 @@
 # shmuel310/awesome-bible-ai-dev
 
-⭐ 14 · HTML · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/shmuel310/awesome-bible-ai-dev) · [官网](https://shmuel310.github.io/awesome-bible-ai-dev/) · 个人维护 · 中文 README
+⭐ 15 · HTML · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/shmuel310/awesome-bible-ai-dev) · [官网](https://shmuel310.github.io/awesome-bible-ai-dev/) · 个人维护 · 中文 README
 
 **面向 AI 开发者的圣经语料、MCP 服务器与 RAG 资源目录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shmuel310/awesome-bible-ai-dev 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-12-10 14 → 2026-12-11 14（+0）
+2026-12-10 14 → 2026-12-12 15（+1）
 
 
 ---

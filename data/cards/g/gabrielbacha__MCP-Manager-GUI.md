@@ -1,6 +1,6 @@
 # gabrielbacha/MCP-Manager-GUI
 
-⭐ 18 · 推送 2026-11-14 · [GitHub](https://github.com/gabrielbacha/MCP-Manager-GUI) · [官网](https://www.mindfulapps.xyz/mcp?utm_source=github&utm_medium=referral&utm_campaign=github_mcp) · 个人维护
+⭐ 18 · 推送 2026-12-10 · [GitHub](https://github.com/gabrielbacha/MCP-Manager-GUI) · [官网](https://www.mindfulapps.xyz/mcp?utm_source=github&utm_medium=referral&utm_campaign=github_mcp&utm_content=repo_homepage) · 个人维护
 
 **跨客户端统一管理 MCP 服务器配置的本地 GUI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gabrielbacha/MCP-Manager-GUI 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-12 18 → 2026-12-11 18（+0）
+2026-11-13 18 → 2026-12-12 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # itallstartedwithaidea/ai-agents-crash-course
 
-⭐ 15 · HTML · MIT · 推送 2026-10-11 · [GitHub](https://github.com/itallstartedwithaidea/ai-agents-crash-course) · [官网](https://googleadsagent.ai/course/) · 个人维护 · 中文 README
+⭐ 15 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/itallstartedwithaidea/ai-agents-crash-course) · [官网](https://googleadsagent.ai/course/) · 个人维护 · 中文 README
 
 **免费 42 页 AI agents 五天速成课程，含测验与游戏化学习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itallstartedwithaidea/ai-agents-crash-course 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 15（+1）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

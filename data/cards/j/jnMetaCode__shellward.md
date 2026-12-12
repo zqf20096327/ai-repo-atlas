@@ -1,6 +1,6 @@
 # jnMetaCode/shellward
 
-⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/jnMetaCode/shellward) · [官网](https://jnmetacode.github.io/shellward/) · 个人维护 · 中文 README
+⭐ 142 · TypeScript · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/jnMetaCode/shellward) · [官网](https://jnmetacode.github.io/shellward/) · 个人维护 · 中文 README
 
 **面向中国监管的 AI Agent 安全合规网关与扫描器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jnMetaCode/shellward 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 138 --> 142
-    line [139, 140, 141, 141]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 138 --> 143
+    line [139, 140, 141, 142]
 ```
 
-2026-11-12 139 → 2026-12-11 141（+2）
+2026-11-13 139 → 2026-12-12 142（+3）
 
 
 ---

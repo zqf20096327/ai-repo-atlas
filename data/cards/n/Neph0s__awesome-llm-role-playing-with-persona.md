@@ -1,6 +1,6 @@
 # Neph0s/awesome-llm-role-playing-with-persona
 
-⭐ 1,093 · 推送 2026-06-19 · [GitHub](https://github.com/Neph0s/awesome-llm-role-playing-with-persona) · 组织维护 · 中文 README
+⭐ 1,094 · 推送 2026-06-19 · [GitHub](https://github.com/Neph0s/awesome-llm-role-playing-with-persona) · 组织维护 · 中文 README
 
 **LLM 角色扮演（Persona）研究论文策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Neph0s/awesome-llm-role-playing-with-persona 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 1088 --> 1094
-    line [1089, 1090, 1091, 1090, 1092, 1093, 1093]
+    title "Neph0s/awesome-llm-role-playing-with-persona 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 1089 --> 1095
+    line [1090, 1091, 1090, 1092, 1093, 1094]
 ```
 
-2026-11-12 1,089 → 2026-12-11 1,093（+4）
+2026-11-13 1,090 → 2026-12-12 1,094（+4）
 
 
 ---

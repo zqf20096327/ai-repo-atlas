@@ -1,6 +1,6 @@
 # numindai/nuextract
 
-⭐ 276 · Jupyter Notebook · MIT · 推送 2026-08-17 · [GitHub](https://github.com/numindai/nuextract) · 组织维护
+⭐ 277 · Jupyter Notebook · MIT · 推送 2026-08-17 · [GitHub](https://github.com/numindai/nuextract) · 组织维护
 
 **4B 视觉语言模型：从文档/图像抽取结构化信息并转 Markdown**
 
@@ -46,12 +46,12 @@ NuMind 发布的 4B 统一视觉语言推理模型 NuExtract3，面向文档理�
 ```mermaid
 xychart-beta
     title "numindai/nuextract 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-12-03", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 272 --> 277
-    line [273, 274, 273, 274, 276, 276]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-12-03", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 272 --> 278
+    line [273, 274, 273, 274, 276, 277]
 ```
 
-2026-11-12 273 → 2026-12-11 276（+3）
+2026-11-13 273 → 2026-12-12 277（+4）
 
 
 ---

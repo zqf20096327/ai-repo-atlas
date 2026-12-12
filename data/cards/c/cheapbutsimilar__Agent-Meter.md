@@ -1,6 +1,6 @@
 # cheapbutsimilar/Agent-Meter
 
-⭐ 13 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cheapbutsimilar/Agent-Meter) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cheapbutsimilar/Agent-Meter) · 个人维护
 
 **为多 AI 编码 CLI 用户聚合显示配额、燃速与 API 成本的桌面小组件**
 
@@ -45,12 +45,12 @@ Rust + Tauri 2 编写的 Windows 任务栏/macOS 菜单栏小组件，读取本�
 ```mermaid
 xychart-beta
     title "cheapbutsimilar/Agent-Meter 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12"]
     y-axis "stars" 4 --> 14
     line [5, 9, 10, 9, 10, 11, 13, 13]
 ```
 
-2026-11-27 5 → 2026-12-11 13（+8）
+2026-11-27 5 → 2026-12-12 13（+8）
 
 
 ---

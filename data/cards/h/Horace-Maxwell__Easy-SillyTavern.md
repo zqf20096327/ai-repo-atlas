@@ -1,6 +1,6 @@
 # Horace-Maxwell/Easy-SillyTavern
 
-⭐ 14 · PowerShell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Horace-Maxwell/Easy-SillyTavern) · 个人维护 · 中文 README
+⭐ 14 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Horace-Maxwell/Easy-SillyTavern) · 个人维护 · 中文 README
 
 **给非技术用户的 SillyTavern 一键安装与维护工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Horace-Maxwell/Easy-SillyTavern 星数(近 12 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 15
     line [3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 14]
 ```
 
-2026-11-13 3 → 2026-12-11 14（+11）
+2026-11-13 3 → 2026-12-12 14（+11）
 
 
 ---

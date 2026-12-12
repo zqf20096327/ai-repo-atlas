@@ -1,6 +1,6 @@
 # PNNL-CompBio/coderdata
 
-⭐ 22 · Jupyter Notebook · BSD-2-Clause · 推送 2026-12-08 · [GitHub](https://github.com/PNNL-CompBio/coderdata) · [官网](https://pnnl-compbio.github.io/coderdata/) · 组织维护
+⭐ 22 · Jupyter Notebook · BSD-2-Clause · 推送 2026-12-10 · [GitHub](https://github.com/PNNL-CompBio/coderdata) · [官网](https://pnnl-compbio.github.io/coderdata/) · 组织维护
 
 **癌症模型药敏基准数据集包：供机器学习训练测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PNNL-CompBio/coderdata 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

@@ -45,12 +45,12 @@ ERR-EVAL（Epistemic Reasoning & Reliability Evaluation）是一个认知可靠�
 ```mermaid
 xychart-beta
     title "BennettSchwartz/ERR-EVAL 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

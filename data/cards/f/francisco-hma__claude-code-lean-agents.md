@@ -1,6 +1,6 @@
 # francisco-hma/claude-code-lean-agents
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/francisco-hma/claude-code-lean-agents) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/francisco-hma/claude-code-lean-agents) · 个人维护
 
 **Claude Code 插件：按角色分配模型以降低编码配额消耗**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "francisco-hma/claude-code-lean-agents 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 5（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Windows 桌面应用（Electron + Node.js），通过 Chrome DevTools 协议控�
 ```mermaid
 xychart-beta
     title "KuroNya39/boss-candidate-tool 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

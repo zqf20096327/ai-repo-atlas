@@ -44,13 +44,13 @@ Managed Code 维护的 AI 编码代理工程框架：定义将代码、文档、
 
 ```mermaid
 xychart-beta
-    title "managedcode/MCAF 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 54 --> 57
-    line [56, 55, 55]
+    title "managedcode/MCAF 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-11-12 56 → 2026-12-11 55（-1）
+2026-11-13 55 → 2026-12-12 55（+0）
 
 
 ---

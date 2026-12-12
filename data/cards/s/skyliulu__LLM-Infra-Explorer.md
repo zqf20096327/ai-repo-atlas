@@ -1,6 +1,6 @@
 # skyliulu/LLM-Infra-Explorer
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/skyliulu/LLM-Infra-Explorer) · [官网](http://skyliulu.github.io/LLM-Infra-Explorer/) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/skyliulu/LLM-Infra-Explorer) · [官网](http://skyliulu.github.io/LLM-Infra-Explorer/) · 个人维护 · 中文 README
 
 **LLM 推理系统与底层机制的交互式可视化教学工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skyliulu/LLM-Infra-Explorer 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-07", "2026-12-12"]
     y-axis "stars" 11 --> 16
     line [12, 14, 15, 15]
 ```
 
-2026-11-12 12 → 2026-12-11 15（+3）
+2026-11-13 12 → 2026-12-12 15（+3）
 
 
 ---

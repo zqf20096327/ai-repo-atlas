@@ -1,6 +1,6 @@
 # jasoncheng7115/jt-waf-mgr
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/jasoncheng7115/jt-waf-mgr) · [官网](https://jasoncheng7115.github.io/jt-waf-mgr/) · 组织维护 · 中文 README
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/jasoncheng7115/jt-waf-mgr) · [官网](https://jasoncheng7115.github.io/jt-waf-mgr/) · 组织维护 · 中文 README
 
 **给 nginx+ModSecurity WAF 的自托管管理器：审计、变更审批与 LLM 分诊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jasoncheng7115/jt-waf-mgr 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-02", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-02", "2026-12-10", "2026-12-12"]
     y-axis "stars" 7 --> 18
     line [8, 13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-16 8 → 2026-12-11 17（+9）
+2026-11-16 8 → 2026-12-12 17（+9）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ocatak/6g-channel-estimation-dataset 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-11"]
+    x-axis ["2026-12-02", "2026-12-12"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-02 64 → 2026-12-11 64（+0）
+2026-12-02 64 → 2026-12-12 64（+0）
 
 
 ---

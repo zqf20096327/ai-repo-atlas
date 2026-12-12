@@ -1,6 +1,6 @@
 # Songzhi-lab/chinese-font-selector
 
-⭐ 85 · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Songzhi-lab/chinese-font-selector) · 个人维护 · 中文 README
+⭐ 86 · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Songzhi-lab/chinese-font-selector) · 个人维护 · 中文 README
 
 **给 AI Agent 的中文字体选配知识包：授权分级+选字矩阵+混排规则**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Songzhi-lab/chinese-font-selector 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86]
 ```
 
-2026-11-12 83 → 2026-12-11 85（+2）
+2026-11-13 83 → 2026-12-12 86（+3）
 
 
 ---

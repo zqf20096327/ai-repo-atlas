@@ -1,6 +1,6 @@
 # zae-bayern/elpv-dataset
 
-⭐ 319 · Python · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/zae-bayern/elpv-dataset) · 组织维护
+⭐ 319 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/zae-bayern/elpv-dataset) · 组织维护
 
 **太阳能电池 EL 图像缺陷基准数据集（2,624 张带标注）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zae-bayern/elpv-dataset 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-07", "2026-12-12"]
     y-axis "stars" 316 --> 320
     line [317, 318, 319, 319]
 ```
 
-2026-11-12 317 → 2026-12-11 319（+2）
+2026-11-13 317 → 2026-12-12 319（+2）
 
 
 ---

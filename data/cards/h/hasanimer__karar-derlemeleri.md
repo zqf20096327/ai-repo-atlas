@@ -1,6 +1,6 @@
 # hasanimer/karar-derlemeleri
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/hasanimer/karar-derlemeleri) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/hasanimer/karar-derlemeleri) · 个人维护
 
 **面向 AI/RAG 的土耳其判例汇编数据集（35 册，约13.4万条判决）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hasanimer/karar-derlemeleri 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12"]
     y-axis "stars" 3 --> 20
     line [4, 10, 7, 17, 19, 19]
 ```
 
-2026-11-28 4 → 2026-12-11 19（+15）
+2026-11-28 4 → 2026-12-12 19（+15）
 
 
 ---

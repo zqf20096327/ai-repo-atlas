@@ -1,6 +1,6 @@
 # yukimemi/omp-term.nvim
 
-⭐ 3 · Lua · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yukimemi/omp-term.nvim) · 个人维护
+⭐ 3 · Lua · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yukimemi/omp-term.nvim) · 个人维护
 
 **在 Neovim 终端缓冲区中运行 omp 编码代理的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yukimemi/omp-term.nvim 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

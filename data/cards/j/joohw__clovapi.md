@@ -1,6 +1,6 @@
 # joohw/clovapi
 
-⭐ 13 · Go · 推送 2026-09-21 · [GitHub](https://github.com/joohw/clovapi) · [官网](https://clovapi.com) · 个人维护 · 中文 README
+⭐ 13 · Go · 推送 2026-12-11 · [GitHub](https://github.com/joohw/clovapi) · [官网](https://clovapi.com) · 个人维护 · 中文 README
 
 **共享模型 API 网络：平台 Key 调用在线共享模型，CLI 做贡献节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joohw/clovapi 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

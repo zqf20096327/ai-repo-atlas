@@ -1,6 +1,6 @@
 # p2plabsxyz/peersky-browser
 
-⭐ 95 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/p2plabsxyz/peersky-browser) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
+⭐ 95 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peersky-browser) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
 
 **本地优先的 P2P 网页浏览器：把电脑变成网络节点**
 
@@ -45,12 +45,12 @@ PeerSky Browser（PeerSky Browser）是支持点对点协议的桌面浏览器�
 ```mermaid
 xychart-beta
     title "p2plabsxyz/peersky-browser 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-12"]
     y-axis "stars" 91 --> 96
     line [92, 93, 94, 95, 95]
 ```
 
-2026-11-12 92 → 2026-12-11 95（+3）
+2026-11-13 92 → 2026-12-12 95（+3）
 
 
 ---

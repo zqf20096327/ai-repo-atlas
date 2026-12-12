@@ -1,6 +1,6 @@
 # 1bit-MONSTER/engine
 
-⭐ 12 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/1bit-MONSTER/engine) · [官网](https://1bit.gg/) · 个人维护
+⭐ 12 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/1bit-MONSTER/engine) · [官网](https://1bit.gg/) · 个人维护
 
 **AMD Strix Halo 上的本地 LLM 推理引擎：单二进制跑 GPU 与 NPU**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1bit-MONSTER/engine 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-19", "2026-12-03", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-19", "2026-12-03", "2026-12-06", "2026-12-12"]
     y-axis "stars" 4 --> 13
     line [5, 6, 5, 10, 11, 12, 12]
 ```
 
-2026-10-29 5 → 2026-12-11 12（+7）
+2026-10-30 5 → 2026-12-12 12（+7）
 
 
 ---

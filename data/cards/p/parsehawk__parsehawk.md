@@ -1,6 +1,6 @@
 # parsehawk/parsehawk
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/parsehawk/parsehawk) · [官网](https://docs.parsehawk.com/) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/parsehawk/parsehawk) · [官网](https://docs.parsehawk.com/) · 组织维护
 
 **本地优先的文档 AI：将 PDF/图像转为 Markdown 或校验后的 JSON**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parsehawk/parsehawk 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 72 --> 76
-    line [73, 74, 75, 75]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 72 --> 77
+    line [73, 74, 75, 76]
 ```
 
-2026-11-12 73 → 2026-12-11 75（+2）
+2026-11-13 73 → 2026-12-12 76（+3）
 
 
 ---

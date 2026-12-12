@@ -43,12 +43,12 @@ Qdrant 官方维护的 Apache Spark 连接器，以 Spark 数据源（JAR 包）
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-spark 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-12 50 → 2026-12-11 50（+0）
+2026-11-13 50 → 2026-12-12 50（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # epics-lab/BrainFMBench
 
-⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](https://www.epics-lab.ca/BrainFMBench/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](https://www.epics-lab.ca/BrainFMBench/) · 组织维护
 
 **结构脑 MRI 基础模型的持续评测基准与公开排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "epics-lab/BrainFMBench 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-10 22 → 2026-12-11 22（+0）
+2026-12-10 22 → 2026-12-12 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmrDab/clawdcursor
 
-⭐ 408 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
+⭐ 408 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
 
 **MCP 服务器：让任意 AI agent 安全操控桌面 GUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmrDab/clawdcursor 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 405 --> 410
     line [408, 407, 406, 407, 408, 409, 407, 408, 408]
 ```
 
-2026-11-12 408 → 2026-12-11 408（+0）
+2026-11-13 408 → 2026-12-12 408（+0）
 
 
 ---

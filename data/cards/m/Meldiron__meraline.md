@@ -1,6 +1,6 @@
 # Meldiron/meraline
 
-⭐ 11 · Swift · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Meldiron/meraline) · [官网](https://github.com/Meldiron/meraline/releases/latest) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Meldiron/meraline) · [官网](https://github.com/Meldiron/meraline/releases/latest) · 个人维护
 
 **Mac 全局快捷键唤起的临时 AI 问答窗口**
 
@@ -47,12 +47,12 @@ Meraline 是一个 macOS 快捷问答回答应用：按 ⌥ Space 在任意应�
 ```mermaid
 xychart-beta
     title "Meldiron/meraline 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

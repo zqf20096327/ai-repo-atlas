@@ -46,12 +46,12 @@ ChemBFN 的 PyTorch 实现仓库，以单一模型覆盖 SMILES/SELFIES 从头�
 ```mermaid
 xychart-beta
     title "Augus1999/bayesian-flow-network-for-chemistry 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-12 32 → 2026-12-11 32（+0）
+2026-11-13 32 → 2026-12-12 32（+0）
 
 
 ---

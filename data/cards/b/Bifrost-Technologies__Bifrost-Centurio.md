@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Bifrost-Technologies/Bifrost-Centurio 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-12 48 → 2026-12-11 48（+0）
+2026-11-13 48 → 2026-12-12 48（+0）
 
 
 ---

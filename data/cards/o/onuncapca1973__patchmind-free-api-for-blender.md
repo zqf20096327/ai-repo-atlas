@@ -1,6 +1,6 @@
 # onuncapca1973/patchmind-free-api-for-blender
 
-⭐ 714 · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/onuncapca1973/patchmind-free-api-for-blender) · 组织维护
+⭐ 715 · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/onuncapca1973/patchmind-free-api-for-blender) · 组织维护
 
 **Blender 插件：AI 只编辑选中区域的贴图与细节**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onuncapca1973/patchmind-free-api-for-blender 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 291 --> 752
-    line [329, 714, 714]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 291 --> 753
+    line [329, 714, 715]
 ```
 
-2026-12-09 329 → 2026-12-11 714（+385）
+2026-12-09 329 → 2026-12-12 715（+386）
 
 
 ---

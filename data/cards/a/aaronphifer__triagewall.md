@@ -1,6 +1,6 @@
 # aaronphifer/triagewall
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/aaronphifer/triagewall) · [官网](https://triagewall.io) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/aaronphifer/triagewall) · [官网](https://triagewall.io) · 个人维护
 
 **面向自托管 SOC 的本地 LLM 告警分诊工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aaronphifer/triagewall 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # davidfischer-ch/pytoolbox
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/davidfischer-ch/pytoolbox) · 个人维护
+⭐ 43 · Python · EUPL-1.2 · 推送 2026-12-10 · [GitHub](https://github.com/davidfischer-ch/pytoolbox) · 个人维护
 
 **面向 Python 脚本的多模块工具箱库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | EUPL-1.2 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "davidfischer-ch/pytoolbox 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-12 43 → 2026-12-11 43（+0）
+2026-11-13 43 → 2026-12-12 43（+0）
 
 
 ---

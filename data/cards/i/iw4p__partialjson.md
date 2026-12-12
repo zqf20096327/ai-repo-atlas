@@ -1,6 +1,6 @@
 # iw4p/partialjson
 
-⭐ 104 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/iw4p/partialjson) · 个人维护
+⭐ 104 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/iw4p/partialjson) · 个人维护
 
 **解析 LLM 流式输出中不完整 JSON 的 Python 库**
 
@@ -45,12 +45,12 @@ Python 解析库，用于解析部分到达或不完整的 JSON 文本，常用�
 ```mermaid
 xychart-beta
     title "iw4p/partialjson 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-12 104 → 2026-12-11 104（+0）
+2026-11-13 104 → 2026-12-12 104（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tensorlakeai/tensorlake
 
-⭐ 1,054 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/tensorlakeai/tensorlake) · [官网](https://tensorlake.ai) · 组织维护
+⭐ 1,054 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tensorlakeai/tensorlake) · [官网](https://tensorlake.ai) · 组织维护
 
 **为 AI agent 提供沙箱执行的 serverless 基础设施平台**
 
@@ -45,12 +45,12 @@ Tensorlake 提供基于 MicroVM 的沙箱计算平台，供运行 agent、执行
 ```mermaid
 xychart-beta
     title "tensorlakeai/tensorlake 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 1043 --> 1055
     line [1044, 1046, 1047, 1046, 1047, 1051, 1052, 1053, 1054, 1054]
 ```
 
-2026-11-12 1,044 → 2026-12-11 1,054（+10）
+2026-11-13 1,044 → 2026-12-12 1,054（+10）
 
 
 ---

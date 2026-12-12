@@ -1,6 +1,6 @@
 # musnows/scriverse
 
-⭐ 233 · TypeScript · AGPL-3.0 · 推送 2026-10-17 · [GitHub](https://github.com/musnows/scriverse) · [官网](https://scriverse.top) · 个人维护 · 中文 README
+⭐ 234 · TypeScript · AGPL-3.0 · 推送 2026-10-17 · [GitHub](https://github.com/musnows/scriverse) · [官网](https://scriverse.top) · 个人维护 · 中文 README
 
 **面向长篇小说的本地 AI 创作工作台（自部署 Web 应用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "musnows/scriverse 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 229 --> 234
-    line [231, 232, 231, 230, 231, 232, 233, 233]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 229 --> 235
+    line [231, 232, 231, 230, 231, 232, 233, 234]
 ```
 
-2026-11-12 231 → 2026-12-11 233（+2）
+2026-11-13 231 → 2026-12-12 234（+3）
 
 
 ---

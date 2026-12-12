@@ -1,6 +1,6 @@
 # atryx/ai-engineer-roadmap-2026
 
-⭐ 18 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/atryx/ai-engineer-roadmap-2026) · 个人维护
+⭐ 19 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/atryx/ai-engineer-roadmap-2026) · 个人维护
 
 **2026 年 AI 工程师学习路线图：LLM/RAG/Agent/微调/评测分阶段清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "atryx/ai-engineer-roadmap-2026 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-12 17 → 2026-12-11 18（+1）
+2026-11-13 17 → 2026-12-12 19（+2）
 
 
 ---

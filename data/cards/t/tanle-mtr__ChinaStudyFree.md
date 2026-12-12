@@ -1,6 +1,6 @@
 # tanle-mtr/ChinaStudyFree
 
-⭐ 238 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tanle-mtr/ChinaStudyFree) · [官网](https://chinastudy.tanle.cc.cd/) · 个人维护 · 中文 README
+⭐ 240 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tanle-mtr/ChinaStudyFree) · [官网](https://chinastudy.tanle.cc.cd/) · 个人维护 · 中文 README
 
 **面向小学到大学学生的免费公益 AI 学习平台（四端）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tanle-mtr/ChinaStudyFree 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 222 --> 239
-    line [223, 225, 230, 233, 236, 238, 238]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 222 --> 241
+    line [223, 225, 230, 233, 236, 238, 240]
 ```
 
-2026-11-30 223 → 2026-12-11 238（+15）
+2026-11-30 223 → 2026-12-12 240（+17）
 
 
 ---

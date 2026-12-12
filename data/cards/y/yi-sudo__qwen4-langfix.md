@@ -1,6 +1,6 @@
 # yi-sudo/qwen4-langfix
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix) · 个人维护 · 中文 README
 
 **免训练修正 Qwen4-35B-A3B 非英文回答中的乱入字符**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yi-sudo/qwen4-langfix 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 12
-    line [3, 7, 9, 11, 11]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 13
+    line [3, 7, 9, 11, 12]
 ```
 
-2026-12-06 3 → 2026-12-11 11（+8）
+2026-12-06 3 → 2026-12-12 12（+9）
 
 
 ---

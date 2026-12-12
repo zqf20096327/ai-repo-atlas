@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,255 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,256 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向学习者的提示工程与上下文学习论文资源清单**
+**面向 LLM 学习者的上下文学习与提示工程论文资源清单**
 
-由 EgoAlpha Lab 维护的 awesome 类资源清单：持续更新关于 In-Context Learning、Prompt Engineering、Agent 与基础模型的论文列表，按综述、提示设计、思维链、检索增强生成、评测可靠性、多模态提示等类别组织；同时收录可用于提示实验的 Playground、提示工程技巧、可应用于工作与日常的 ChatGPT 提示示例，以及基于 LangChain 的大语言模型入门使用指南。
+EgoAlpha Lab 维护的 Awesome 类资源仓库，聚合 In-Context Learning、Prompt Engineering、Agent 与基础模型相关论文，按 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation、Agent、多模态提示等类别组织，并设有每日更新的 Trending Research Papers 专栏。除论文列表外还包含提示实验 Playground 入口、ChatGPT 提示示例和基于 LangChain 的大模型上手指南。仓库本身不提供可运行模型或安装流程，以链接索引为主。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 按 Survey/Prompt Design/Chain of Thought/In-context Learning/RAG/Evaluation/Agent/Multimodal 等类别组织论文列表
-- 收录 ChatGPT 提示示例与提示工程技巧
-- 提供 LangChain 的 LLM 使用入门指南与 Playground 链接
+- 按 9 个主题类别组织提示工程与上下文学习论文链接
+- 每日更新的 Trending Research Papers 专栏
+- 包含 ChatGPT 提示示例与 LangChain 上手指南板块
+- 提供提示实验 Playground 入口
 
 ## 适用场景
 
-- 查找提示工程与上下文学习方向的最新论文
-- 收集可复用的 ChatGPT 提示示例
-- 按 LangChain 入门使用大语言模型
+- 查找上下文学习与思维链方向的论文
+- 为提示工程学习收集参考资料
+- 跟踪 Agent 与多模态提示的最新研究
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`精选清单` `提示工程` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: > **⭐️ Shining ⭐️:** This is fresh, daily-updated resources for in-context learning and prompt engineering. As Arti
+> L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
+> L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
 > L76: # 📜 Papers
-> L26: *🎉LLMs Usage Guide🎉*: The method for quickly getting started with large language models by using LangChain.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EgoAlpha/prompt-in-context-learning 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2250 --> 2256
-    line [2252, 2253, 2251, 2252, 2253, 2254, 2255, 2255]
+    title "EgoAlpha/prompt-in-context-learning 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2250 --> 2257
+    line [2253, 2251, 2252, 2253, 2254, 2255, 2256]
 ```
 
-2026-11-12 2,252 → 2026-12-11 2,255（+3）
+2026-11-13 2,253 → 2026-12-12 2,256（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9a3d52b87bc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `593f3434e25b` · [字段定义](../../DATASET.md)*

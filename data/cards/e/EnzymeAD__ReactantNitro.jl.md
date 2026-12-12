@@ -1,6 +1,6 @@
 # EnzymeAD/ReactantNitro.jl
 
-⭐ 28 · Julia · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EnzymeAD/ReactantNitro.jl) · [官网](https://enzymead.github.io/ReactantNitro.jl/dev) · 组织维护
+⭐ 28 · Julia · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EnzymeAD/ReactantNitro.jl) · [官网](https://enzymead.github.io/ReactantNitro.jl/dev) · 组织维护
 
 **面向 Lux 模型的 Reactant/XLA 训练框架，Julia 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EnzymeAD/ReactantNitro.jl 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-12"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-12 25 → 2026-12-11 28（+3）
+2026-11-13 25 → 2026-12-12 28（+3）
 
 
 ---

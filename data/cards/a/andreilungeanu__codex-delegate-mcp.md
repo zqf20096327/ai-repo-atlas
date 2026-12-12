@@ -1,6 +1,6 @@
 # andreilungeanu/codex-delegate-mcp
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/andreilungeanu/codex-delegate-mcp) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/andreilungeanu/codex-delegate-mcp) · 个人维护
 
 **让编程 agent 通过 MCP 把任务委托给 Codex CLI 的桥接服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andreilungeanu/codex-delegate-mcp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 10（+0）
 
 
 ---

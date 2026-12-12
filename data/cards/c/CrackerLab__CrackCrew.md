@@ -1,6 +1,6 @@
 # CrackerLab/CrackCrew
 
-⭐ 5 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CrackerLab/CrackCrew) · 组织维护 · 中文 README
+⭐ 6 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CrackerLab/CrackCrew) · 组织维护 · 中文 README
 
 **多模型 AI 群聊与本地多 Agent 协作原生 macOS 桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CrackerLab/CrackCrew 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

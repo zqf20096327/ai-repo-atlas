@@ -1,6 +1,6 @@
 # RepomanWu/WeChatInsight
 
-⭐ 4 · Python · 推送 2026-12-09 · [GitHub](https://github.com/RepomanWu/WeChatInsight) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-10 · [GitHub](https://github.com/RepomanWu/WeChatInsight) · 个人维护 · 中文 README
 
 **本地解密并分析微信聊天记录的 Windows Web 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RepomanWu/WeChatInsight 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 5（+1）
 
 
 ---

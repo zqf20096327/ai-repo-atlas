@@ -1,6 +1,6 @@
 # fancive/obsidian-parallel-reader
 
-⭐ 21 · JavaScript · MIT · 推送 2026-08-01 · [GitHub](https://github.com/fancive/obsidian-parallel-reader) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fancive/obsidian-parallel-reader) · 个人维护 · 中文 README
 
 **Obsidian 阅读辅助插件：原文旁显示 AI 摘要卡片并滚动同步**
 
@@ -45,12 +45,12 @@ Obsidian 社区插件，提供分屏阅读：左侧原笔记，右侧 AI 生成�
 ```mermaid
 xychart-beta
     title "fancive/obsidian-parallel-reader 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-12 21 → 2026-12-11 21（+0）
+2026-11-13 21 → 2026-12-12 21（+0）
 
 
 ---

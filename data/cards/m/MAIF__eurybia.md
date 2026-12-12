@@ -1,6 +1,6 @@
 # MAIF/eurybia
 
-⭐ 224 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/MAIF/eurybia) · [官网](https://maif.github.io/eurybia/) · 组织维护
+⭐ 224 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/MAIF/eurybia) · [官网](https://maif.github.io/eurybia/) · 组织维护
 
 **为数据科学团队检测模型数据漂移并生成校验报告**
 
@@ -46,12 +46,12 @@ Python 库，检测数据漂移与模型漂移，并在模型上线前校验生�
 ```mermaid
 xychart-beta
     title "MAIF/eurybia 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 223 --> 225
     line [224, 224]
 ```
 
-2026-11-12 224 → 2026-12-11 224（+0）
+2026-11-13 224 → 2026-12-12 224（+0）
 
 
 ---

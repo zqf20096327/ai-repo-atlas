@@ -1,6 +1,6 @@
 # nyo16/conduit_mcp
 
-⭐ 11 · Elixir · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/nyo16/conduit_mcp) · 个人维护
+⭐ 11 · Elixir · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nyo16/conduit_mcp) · 个人维护
 
 **Elixir 的 MCP 协议实现：构建向 LLM 应用暴露工具/资源/提示的服务端**
 
@@ -45,12 +45,12 @@ Model Context Protocol 的 Elixir 实现，同一服务端同时支持现代 202
 ```mermaid
 xychart-beta
     title "nyo16/conduit_mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

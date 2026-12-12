@@ -1,6 +1,6 @@
 # openucx/ucc
 
-⭐ 325 · C · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/openucx/ucc) · [官网](https://openucx.github.io/ucc/) · 组织维护
+⭐ 325 · C · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/openucx/ucc) · [官网](https://openucx.github.io/ucc/) · 组织维护
 
 **面向 HPC/AI/ML 负载的集合通信操作 API 与库**
 
@@ -45,12 +45,12 @@ UCC 提供非阻塞集合通信操作 API 与库，设计目标覆盖高可扩�
 ```mermaid
 xychart-beta
     title "openucx/ucc 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-02", "2026-12-12"]
     y-axis "stars" 322 --> 326
     line [323, 324, 325, 325]
 ```
 
-2026-11-12 323 → 2026-12-11 325（+2）
+2026-11-13 323 → 2026-12-12 325（+2）
 
 
 ---

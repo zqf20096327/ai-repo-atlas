@@ -1,10 +1,10 @@
 # langfuse/langfuse
 
-⭐ 38,435 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/langfuse/langfuse) · [官网](https://langfuse.com) · 组织维护
+⭐ 38,493 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/langfuse/langfuse) · [官网](https://langfuse.com) · 组织维护 · 中文 README
 
 **面向 AI 工程团队的 LLM 可观测、评测与网关平台**
 
-开源 AI 工程平台，核心功能包括：基于 OpenTelemetry 的可观测性（追踪 LLM 调用、检索、agent 动作等）、Prompt 版本管理与 Playground、技能版本管理、多种评测方式（LLM-as-a-judge、代码评测、用户反馈、人工标注）、AI Gateway（统一接入各模型供应商并记录每笔调用的花费）、指标仪表盘与告警。提供 Python/JS SDK、CLI、MCP 服务，可通过 Langfuse Cloud 使用或以 Docker Compose/Kubernetes/Helm 自托管。MIT 许可，公司由 Y Combinator W23 孵化、2026 年 1 月起隶属 ClickHouse。
+开源 AI 工程平台，功能包括：基于 OpenTelemetry 的追踪（LLM 调用、检索、agent 动作）、提示词版本管理与 Playground、SKILL.md 技能管理、评测（LLM-as-a-judge、用户反馈、数据集与实验）、AI 网关（统一端点、集中管理密钥与支出）、指标看板与告警。提供 Python/JS SDK、OpenAPI、CLI 与 MCP 服务。可云端使用或自托管（Docker Compose、Kubernetes Helm、Terraform）。面向构建和运维 AI 应用/agent 的工程团队。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -28,16 +28,16 @@
 ## 能力要点
 
 - 基于 OpenTelemetry 的 LLM/agent 追踪与调试
-- Prompt 版本管理与 LLM Playground 迭代
-- AI Gateway：统一端点、集中管理供应商密钥与花费追踪
-- 支持 LLM-as-a-judge、数据集与实验等评测工作流
+- 提示词与技能（SKILL.md）的版本管理
+- AI Gateway 统一端点、集中管理密钥与按用户/模型计费追踪
+- 评测支持 LLM-as-a-judge、数据集与实验
 
 ## 适用场景
 
-- 对生产环境的 LLM/agent 调用做追踪、成本统计与质量监控
-- 集中管理和迭代 Prompt 并通过 Playground 测试
-- 在部署前用数据集和实验构建测试基准
-- 通过 AI Gateway 统一接入多个模型供应商并按用户/密钥追踪花费
+- 追踪并调试生产环境中的 LLM 应用与 agent 日志
+- 集中管理和版本化提示词与 agent 技能
+- 按用户/密钥/模型追踪 AI 成本与用量
+- 部署前用数据集与实验跑基准测试
 
 ## 场景标签
 
@@ -46,21 +46,21 @@
 ## 证据(README 行号)
 
 > L49: Langfuse is an **open source AI engineering platform** for **agent evals and observability**. It is one open platfo
-> L64: - AI Observability: Instrument your app and start ingesting traces to Langfuse, thereby tracking LLM calls and othe
-> L74: - AI Gateway (beta) gives your organization one endpoint for calls to your model providers. Keep provider credentia
+> L74: - AI Gateway gives your organization one endpoint for calls to your model providers. Keep provider credentials in o
+> L118: Langfuse is built on OpenTelemetry, so any OpenTelemetry-instrumented application, framework, or collector can sen
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "langfuse/langfuse 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 37257 --> 38542
-    line [37364, 37398, 37428, 37453, 37505, 37557, 37603, 37641, 37677, 37705, 37727, 37765, 37850, 37895, 37928, 37953, 37983, 38027, 38109, 38174, 38221, 38243, 38284, 38339, 38435, 38435]
+    title "langfuse/langfuse 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 37289 --> 38602
+    line [37398, 37428, 37453, 37505, 37557, 37603, 37641, 37677, 37705, 37727, 37765, 37850, 37895, 37928, 37953, 37983, 38027, 38109, 38174, 38221, 38243, 38284, 38339, 38435, 38493]
 ```
 
-2026-11-12 37,364 → 2026-12-11 38,435（+1,071）
+2026-11-13 37,398 → 2026-12-12 38,493（+1,095）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `62363e5d025b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e69af7a276ea` · [字段定义](../../DATASET.md)*

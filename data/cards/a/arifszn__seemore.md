@@ -1,6 +1,6 @@
 # arifszn/seemore
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/arifszn/seemore) · [官网](https://arifszn.github.io/seemore) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/arifszn/seemore) · [官网](https://arifszn.github.io/seemore) · 个人维护
 
 **零配置 Markdown 文档渲染工具：把现有文件夹变文档站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arifszn/seemore 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

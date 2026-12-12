@@ -1,6 +1,6 @@
 # gianlucamazza/langchain-rag-tutorial
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gianlucamazza/langchain-rag-tutorial) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gianlucamazza/langchain-rag-tutorial) · 个人维护
 
 **LangChain RAG 动手教程：20 个 notebook 覆盖从基础到高级模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gianlucamazza/langchain-rag-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

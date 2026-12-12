@@ -1,6 +1,6 @@
 # basetenlabs/loops-cookbook
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/basetenlabs/loops-cookbook) · [官网](https://docs.baseten.co/loops/overview) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/basetenlabs/loops-cookbook) · [官网](https://docs.baseten.co/loops/overview) · 组织维护
 
 **面向 Baseten Loops 用户的 RL/SFT 后训练模板与配方集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "basetenlabs/loops-cookbook 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 6 --> 10
-    line [9, 8, 7, 7]
+    title "basetenlabs/loops-cookbook 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 6 --> 9
+    line [8, 7, 7]
 ```
 
-2026-11-12 9 → 2026-12-11 7（-2）
+2026-11-13 8 → 2026-12-12 7（-1）
 
 
 ---

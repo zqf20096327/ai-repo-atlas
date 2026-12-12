@@ -1,6 +1,6 @@
 # langchain-ai/async-deep-agents
 
-⭐ 48 · Python · 推送 2026-10-19 · [GitHub](https://github.com/langchain-ai/async-deep-agents) · 组织维护
+⭐ 49 · Python · 推送 2026-10-19 · [GitHub](https://github.com/langchain-ai/async-deep-agents) · 组织维护
 
 **LangSmith 上异步子代理编排的参考架构：监督者后台启动子代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/async-deep-agents 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 43 --> 49
-    line [44, 45, 46, 47, 48, 48]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 43 --> 50
+    line [44, 45, 46, 47, 48, 49]
 ```
 
-2026-11-12 44 → 2026-12-11 48（+4）
+2026-11-13 44 → 2026-12-12 49（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # tomtom215/a2a-rust
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tomtom215/a2a-rust) · [官网](https://a2a-rust.com/) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/tomtom215/a2a-rust) · [官网](https://a2a-rust.com/) · 个人维护
 
 **Rust 版 A2A 协议 SDK：构建互操作 AI agent 的客户端与服务端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tomtom215/a2a-rust 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-12 21 → 2026-12-11 21（+0）
+2026-11-13 21 → 2026-12-12 21（+0）
 
 
 ---

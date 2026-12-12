@@ -1,6 +1,6 @@
 # KiidxAtlas/dial
 
-⭐ 20 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KiidxAtlas/dial) · [官网](https://dial.rootatlas.dev/) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/KiidxAtlas/dial) · [官网](https://dial.rootatlas.dev/) · 个人维护
 
 **终端沙箱编码 agent：每次编辑可撤销，完成前先跑测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KiidxAtlas/dial 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 21
-    line [3, 20, 20]
+    x-axis ["2026-11-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1 --> 26
+    line [3, 20, 24]
 ```
 
-2026-11-02 3 → 2026-12-11 20（+17）
+2026-11-02 3 → 2026-12-12 24（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # ghcardhq/skills
 
-⭐ 3 · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ghcardhq/skills) · [官网](https://githubcard.com) · 组织维护
+⭐ 3 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ghcardhq/skills) · [官网](https://githubcard.com) · 组织维护
 
 **为 Claude Code 用户提供 GitHub 个人页/仓库卡片生成技能**
 
@@ -46,12 +46,12 @@ GitHubCard 发布的 Claude Code 插件市场包，内含 Skill（SKILL.md 指�
 ```mermaid
 xychart-beta
     title "ghcardhq/skills 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 3（+0）
 
 
 ---

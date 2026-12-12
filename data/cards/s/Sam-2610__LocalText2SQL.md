@@ -1,6 +1,6 @@
 # Sam-2610/LocalText2SQL
 
-⭐ 3 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Sam-2610/LocalText2SQL) · [官网](https://huggingface.co/Sam-2610/Llama-3.2-3B-Text2SQL-QLoRA) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Sam-2610/LocalText2SQL) · [官网](https://huggingface.co/Sam-2610/Llama-3.2-3B-Text2SQL-QLoRA) · 个人维护
 
 **QLoRA 微调 Llama-3.2-3B 做 text-to-SQL 的项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sam-2610/LocalText2SQL 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # neo4j/graph-data-science-client
 
-⭐ 249 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/neo4j/graph-data-science-client) · [官网](https://neo4j.com/product/graph-data-science/) · 组织维护
+⭐ 249 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/neo4j/graph-data-science-client) · [官网](https://neo4j.com/product/graph-data-science/) · 组织维护
 
 **Neo4j 图数据科学库的 Python 客户端：Python 代码操作图算法**
 
@@ -45,12 +45,12 @@ Neo4j 官方提供的 graphdatascience Python 客户端，让用户以纯 Python
 ```mermaid
 xychart-beta
     title "neo4j/graph-data-science-client 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-12"]
     y-axis "stars" 247 --> 251
     line [248, 249, 250, 249, 249]
 ```
 
-2026-11-12 248 → 2026-12-11 249（+1）
+2026-11-13 248 → 2026-12-12 249（+1）
 
 
 ---

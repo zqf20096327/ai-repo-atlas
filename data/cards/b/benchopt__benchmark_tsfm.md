@@ -1,6 +1,6 @@
 # benchopt/benchmark_tsfm
 
-⭐ 20 · Python · 推送 2026-12-09 · [GitHub](https://github.com/benchopt/benchmark_tsfm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 benchopt 的时间序列基础模型评测基准**
 

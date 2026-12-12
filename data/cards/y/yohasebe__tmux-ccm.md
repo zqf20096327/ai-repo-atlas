@@ -1,6 +1,6 @@
 # yohasebe/tmux-ccm
 
-⭐ 18 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
 
 **管理多项目并行 Claude Code 会话的 tmux 注意力管理插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yohasebe/tmux-ccm 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 18（+1）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

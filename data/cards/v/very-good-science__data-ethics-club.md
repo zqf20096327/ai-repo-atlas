@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "very-good-science/data-ethics-club 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-12 88 → 2026-12-11 88（+0）
+2026-11-13 88 → 2026-12-12 88（+0）
 
 
 ---

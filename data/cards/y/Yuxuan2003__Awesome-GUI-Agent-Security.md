@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yuxuan2003/Awesome-GUI-Agent-Security 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 61]
+    title "Yuxuan2003/Awesome-GUI-Agent-Security 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 59 --> 62
+    line [60, 61, 61]
 ```
 
-2026-11-12 59 → 2026-12-11 61（+2）
+2026-11-13 60 → 2026-12-12 61（+1）
 
 
 ---

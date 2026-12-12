@@ -45,13 +45,13 @@ LocalBench SMB v2.0 是一个本地小模型评测基准：针对 9 类日常业
 
 ```mermaid
 xychart-beta
-    title "atxatlarge-code/localbench-smb 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    title "atxatlarge-code/localbench-smb 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 6 → 2026-12-12 6（+0）
 
 
 ---

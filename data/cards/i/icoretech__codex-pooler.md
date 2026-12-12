@@ -1,6 +1,6 @@
 # icoretech/codex-pooler
 
-⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
+⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
 
 **自托管 Codex 网关：为团队聚合多账号 Codex 访问**
 
@@ -44,13 +44,13 @@ Codex Pooler 是一个自托管网关，供团队与 agent 通过稳定的 Pool 
 
 ```mermaid
 xychart-beta
-    title "icoretech/codex-pooler 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 239 --> 249
-    line [240, 242, 243, 245, 244, 245, 246, 247, 248, 248]
+    title "icoretech/codex-pooler 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 241 --> 249
+    line [242, 243, 245, 244, 245, 246, 247, 248, 248]
 ```
 
-2026-11-12 240 → 2026-12-11 248（+8）
+2026-11-13 242 → 2026-12-12 248（+6）
 
 
 ---

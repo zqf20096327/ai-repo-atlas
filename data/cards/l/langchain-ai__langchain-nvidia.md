@@ -1,6 +1,6 @@
 # langchain-ai/langchain-nvidia
 
-⭐ 217 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langchain-ai/langchain-nvidia) · 组织维护
+⭐ 216 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/langchain-nvidia) · 组织维护
 
 **NVIDIA 与 LangChain 集成的官方包合集**
 
@@ -45,12 +45,12 @@ langchain-ai 维护的仓库，包含五个 Python 包：langchain-nvidia-ai-end
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-nvidia 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
     y-axis "stars" 215 --> 218
-    line [216, 217, 217]
+    line [216, 217, 216]
 ```
 
-2026-11-12 216 → 2026-12-11 217（+1）
+2026-11-13 216 → 2026-12-12 216（+0）
 
 
 ---

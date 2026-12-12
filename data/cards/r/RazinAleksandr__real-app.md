@@ -1,6 +1,6 @@
 # RazinAleksandr/real-app
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://razinaleksandr.github.io/real-app/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://razinaleksandr.github.io/real-app/) · 个人维护
 
 **为开发者集中管理 Claude Code/Codex 会话的 macOS 原生应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RazinAleksandr/real-app 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-09 3 → 2026-12-11 5（+2）
+2026-12-09 3 → 2026-12-12 5（+2）
 
 
 ---

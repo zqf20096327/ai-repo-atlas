@@ -1,6 +1,6 @@
 # cresohq/cresoedit
 
-⭐ 9 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/cresohq/cresoedit) · 组织维护
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/cresohq/cresoedit) · 组织维护
 
 **面向开发者的原生 macOS 代码编辑器，内置多家编码 agent 接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cresohq/cresoedit 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 10
-    line [6, 8, 9, 9]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 14
+    line [6, 8, 9, 13]
 ```
 
-2026-12-05 6 → 2026-12-11 9（+3）
+2026-12-05 6 → 2026-12-12 13（+7）
 
 
 ---

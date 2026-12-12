@@ -1,6 +1,6 @@
 # china-cdw/dsh-soul-memory
 
-⭐ 7 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/china-cdw/dsh-soul-memory) · [官网](https://ambervouch.com/soul-memory) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/china-cdw/dsh-soul-memory) · [官网](https://ambervouch.com/soul-memory) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 装分层长期记忆的插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "china-cdw/dsh-soul-memory 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 8
     line [3, 5, 7, 7]
 ```
 
-2026-11-26 3 → 2026-12-11 7（+4）
+2026-11-26 3 → 2026-12-12 7（+4）
 
 
 ---

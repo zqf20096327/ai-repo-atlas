@@ -1,6 +1,6 @@
 # Cvar1984/sussyfinder
 
-⭐ 78 · PHP · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
+⭐ 78 · PHP · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
 
 **给站长用的单文件 PHP webshell 扫描器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cvar1984/sussyfinder 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
     y-axis "stars" 76 --> 79
     line [77, 78, 78]
 ```
 
-2026-11-12 77 → 2026-12-11 78（+1）
+2026-11-13 77 → 2026-12-12 78（+1）
 
 
 ---

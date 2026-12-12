@@ -44,12 +44,12 @@ ComfyUI 的自定义节点扩展，将 SDNQ 量化能力接入 ComfyUI 工作流
 ```mermaid
 xychart-beta
     title "kanttouchthis/ComfyUI-SDNQ 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

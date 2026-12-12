@@ -1,6 +1,6 @@
 # 123caiji/ai-world
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/123caiji/ai-world) · [官网](https://123caiji.github.io/ai-world/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/123caiji/ai-world) · [官网](https://123caiji.github.io/ai-world/) · 个人维护 · 中文 README
 
 **面向 AI 从业者的实时情报站：聚合多源新闻/论文/涨星，附核验证据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "123caiji/ai-world 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-11 3（+0）
+2026-12-03 3 → 2026-12-12 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # deerwork-ai/deer-workflow
 
-⭐ 565 · TypeScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/deerwork-ai/deer-workflow) · [官网](https://deerwork-ai.github.io/deer-workflow/) · 组织维护 · 中文 README
+⭐ 566 · TypeScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/deerwork-ai/deer-workflow) · [官网](https://deerwork-ai.github.io/deer-workflow/) · 组织维护 · 中文 README
 
 **TypeScript 编排的动态工作流运行时，节点内语义工作交给可替换 Agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "deerwork-ai/deer-workflow 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 556 --> 566
-    line [557, 558, 559, 560, 561, 562, 563, 564, 565, 565]
+    title "deerwork-ai/deer-workflow 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 557 --> 567
+    line [558, 559, 560, 561, 562, 563, 564, 565, 566]
 ```
 
-2026-11-12 557 → 2026-12-11 565（+8）
+2026-11-13 558 → 2026-12-12 566（+8）
 
 
 ---

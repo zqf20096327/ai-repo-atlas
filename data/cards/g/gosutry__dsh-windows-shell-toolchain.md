@@ -1,6 +1,6 @@
 # gosutry/dsh-windows-shell-toolchain
 
-⭐ 12 · PowerShell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/gosutry/dsh-windows-shell-toolchain) · 个人维护 · 中文 README
+⭐ 12 · PowerShell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gosutry/dsh-windows-shell-toolchain) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 在 Windows 配置可用 bash 执行器的 agent skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gosutry/dsh-windows-shell-toolchain 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 13
     line [5, 6, 7, 8, 10, 11, 12, 12]
 ```
 
-2026-11-14 5 → 2026-12-11 12（+7）
+2026-11-14 5 → 2026-12-12 12（+7）
 
 
 ---

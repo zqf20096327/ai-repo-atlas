@@ -1,6 +1,6 @@
 # lucaperl/paperless-local-ai
 
-⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucaperl/paperless-local-ai) · [官网](https://lucaperl.github.io/paperless-local-ai/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucaperl/paperless-local-ai) · [官网](https://lucaperl.github.io/paperless-local-ai/) · 个人维护
 
 **为 Paperless-ngx 提供本地 OCR、元数据自动化与文档对话的 AI 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucaperl/paperless-local-ai 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    line [22, 21, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 21（-1）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

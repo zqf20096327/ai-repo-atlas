@@ -1,6 +1,6 @@
 # yubu0866-ux/clawbot-companion
 
-⭐ 5 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/yubu0866-ux/clawbot-companion) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **微信一对一 AI 陪伴聊天机器人桥接程序**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

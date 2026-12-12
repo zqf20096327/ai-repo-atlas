@@ -1,6 +1,6 @@
 # MilaMatos/agentic-rag-customer-support
 
-⭐ 3 · Python · 推送 2026-12-09 · [GitHub](https://github.com/MilaMatos/agentic-rag-customer-support) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 B2B ERP 客服的多智能体 RAG Copilot**
 

@@ -1,6 +1,6 @@
 # boldaxolotl/booley
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/boldaxolotl/booley) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/boldaxolotl/booley) · 组织维护
 
 **面向 RTL 设计与验证的开源 Agent 开发环境**
 
@@ -45,13 +45,13 @@ Booley 将 agentic 工作流与确定性 EDA 检查结合，用于 RTL 设计与
 
 ```mermaid
 xychart-beta
-    title "boldaxolotl/booley 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 25 --> 34
-    line [26, 27, 28, 31, 33, 33]
+    title "boldaxolotl/booley 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 31, 33, 33]
 ```
 
-2026-11-12 26 → 2026-12-11 33（+7）
+2026-11-13 27 → 2026-12-12 33（+6）
 
 
 ---

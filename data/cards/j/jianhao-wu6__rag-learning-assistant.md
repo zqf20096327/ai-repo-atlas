@@ -1,6 +1,6 @@
 # jianhao-wu6/rag-learning-assistant
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jianhao-wu6/rag-learning-assistant) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jianhao-wu6/rag-learning-assistant) · 个人维护 · 中文 README
 
 **基于 RAG 全链路的教程知识库学习问答助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jianhao-wu6/rag-learning-assistant 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 7 --> 15
-    line [8, 9, 10, 11, 13, 14, 14]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 7 --> 16
+    line [8, 9, 10, 11, 13, 14, 15]
 ```
 
-2026-11-12 8 → 2026-12-11 14（+6）
+2026-11-13 8 → 2026-12-12 15（+7）
 
 
 ---

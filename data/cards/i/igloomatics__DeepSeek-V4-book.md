@@ -1,6 +1,6 @@
 # igloomatics/DeepSeek-V4-book
 
-⭐ 15 · HTML · MIT · 推送 2026-07-24 · [GitHub](https://github.com/igloomatics/DeepSeek-V4-book) · [官网](https://igloomatics.github.io/DeepSeek-V4-book/) · 个人维护 · 中文 README
+⭐ 16 · HTML · MIT · 推送 2026-07-24 · [GitHub](https://github.com/igloomatics/DeepSeek-V4-book) · [官网](https://igloomatics.github.io/DeepSeek-V4-book/) · 个人维护 · 中文 README
 
 **DeepSeek-V4 技术报告的中文交互式网页拆解书（20 章+2 附录）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "igloomatics/DeepSeek-V4-book 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

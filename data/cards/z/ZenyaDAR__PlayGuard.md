@@ -1,6 +1,6 @@
 # ZenyaDAR/PlayGuard
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ZenyaDAR/PlayGuard) · [官网](https://playguard.dev/) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ZenyaDAR/PlayGuard) · [官网](https://playguard.dev/) · 个人维护
 
 **给 AI agent 用的 MCP 代理：优化 Playwright/Figma 工具响应**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZenyaDAR/PlayGuard 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 25（+1）
 
 
 ---

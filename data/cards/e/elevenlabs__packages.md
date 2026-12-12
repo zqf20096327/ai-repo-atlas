@@ -1,6 +1,6 @@
 # elevenlabs/packages
 
-⭐ 124 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/elevenlabs/packages) · [官网](https://elevenlabs.io/docs) · 组织维护
+⭐ 124 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elevenlabs/packages) · [官网](https://elevenlabs.io/docs) · 组织维护
 
 **面向 TS/React 开发者的 ElevenLabs 多模态语音 Agent SDK**
 
@@ -45,12 +45,12 @@ ElevenLabs 官方维护的 monorepo，提供 5 个 npm 包：核心 TS/JS 客户
 ```mermaid
 xychart-beta
     title "elevenlabs/packages 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-12"]
     y-axis "stars" 118 --> 125
     line [119, 120, 121, 122, 123, 124, 124]
 ```
 
-2026-11-12 119 → 2026-12-11 124（+5）
+2026-11-13 119 → 2026-12-12 124（+5）
 
 
 ---

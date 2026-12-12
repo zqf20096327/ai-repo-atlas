@@ -1,6 +1,6 @@
 # SAP/ai-sdk-js
 
-⭐ 132 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SAP/ai-sdk-js) · 组织维护
+⭐ 132 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SAP/ai-sdk-js) · 组织维护
 
 **SAP 官方 AI SDK：接入 SAP AI Core 与生成式 AI Hub 的 JS/TS 工具包**
 
@@ -45,13 +45,13 @@ SAP 官方维护的 JavaScript/TypeScript SDK，面向在业务应用中集成 S
 
 ```mermaid
 xychart-beta
-    title "SAP/ai-sdk-js 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 129 --> 133
-    line [130, 131, 132, 132]
+    title "SAP/ai-sdk-js 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 130 --> 133
+    line [131, 132, 132]
 ```
 
-2026-11-12 130 → 2026-12-11 132（+2）
+2026-11-13 131 → 2026-12-12 132（+1）
 
 
 ---

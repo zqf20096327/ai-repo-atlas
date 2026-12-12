@@ -1,6 +1,6 @@
 # Kevin-Liu-01/Jarhead
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
 
 **语音优先的 Mac 助手：用语音让 AI 替你操作电脑**
 
@@ -46,12 +46,12 @@ macOS 桌面语音助手：喊唤醒词、过 Touch ID 后用 GPT-Live-1 语音�
 ```mermaid
 xychart-beta
     title "Kevin-Liu-01/Jarhead 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

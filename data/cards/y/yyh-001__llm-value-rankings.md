@@ -1,6 +1,6 @@
 # yyh-001/llm-value-rankings
 
-⭐ 32 · CSS · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yyh-001/llm-value-rankings) · [官网](https://yyh-001.github.io/llm-value-rankings/) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yyh-001/llm-value-rankings) · [官网](https://yyh-001.github.io/llm-value-rankings/) · 个人维护 · 中文 README
 
 **每日更新的 300+ 大模型性价比排行榜静态站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yyh-001/llm-value-rankings 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 30, 31, 32, 32]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 30, 31, 32, 33]
 ```
 
-2026-11-12 30 → 2026-12-11 32（+2）
+2026-11-13 30 → 2026-12-12 33（+3）
 
 
 ---

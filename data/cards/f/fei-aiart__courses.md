@@ -1,6 +1,6 @@
 # fei-aiart/courses
 
-⭐ 505 · HTML · 推送 2026-09-07 · [GitHub](https://github.com/fei-aiart/courses) · [官网](https://github.com/fei-aiart/courses) · 个人维护 · 中文 README
+⭐ 506 · HTML · 推送 2026-09-07 · [GitHub](https://github.com/fei-aiart/courses) · [官网](https://github.com/fei-aiart/courses) · 个人维护 · 中文 README
 
 **个人教学课件汇总：深度学习、CV、机器学习等课程讲义**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fei-aiart/courses 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 500 --> 506
-    line [502, 501, 502, 503, 504, 505, 505]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 500 --> 507
+    line [502, 501, 502, 503, 504, 505, 506]
 ```
 
-2026-11-12 502 → 2026-12-11 505（+3）
+2026-11-13 502 → 2026-12-12 506（+4）
 
 
 ---

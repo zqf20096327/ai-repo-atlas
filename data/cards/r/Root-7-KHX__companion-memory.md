@@ -45,12 +45,12 @@ DeepSeek Harness 的插件，为角色扮演/伴侣型对话提供按对话隔�
 ```mermaid
 xychart-beta
     title "Root-7-KHX/companion-memory 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-11 3（+0）
+2026-11-13 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # koed-labs/koed
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
 
 **为 Codex/Claude Code/Pi 提供本地长期记忆的代理记忆层**
 
@@ -46,12 +46,12 @@ Koed 是一个在后台自动捕获 AI 编码会话的记忆层，将决策、�
 ```mermaid
 xychart-beta
     title "koed-labs/koed 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 14 --> 26
-    line [15, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 14 --> 27
+    line [15, 22, 23, 24, 25, 26]
 ```
 
-2026-11-26 15 → 2026-12-11 25（+10）
+2026-11-26 15 → 2026-12-12 26（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # metaid-developers/IDBots
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/metaid-developers/IDBots) · [官网](https://idbots.ai) · 组织维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/metaid-developers/IDBots) · [官网](https://idbots.ai) · 组织维护 · 中文 README
 
 **本地优先桌面应用：养育有链上身份的自主 AI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metaid-developers/IDBots 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

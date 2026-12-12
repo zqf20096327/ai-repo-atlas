@@ -1,6 +1,6 @@
 # ICME-Lab/jolt-atlas
 
-⭐ 83 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ICME-Lab/jolt-atlas) · [官网](https://blog.icme.io/sumcheck-good-lookups-good-jolt-good-particularly-for-zero-knowledge-machine-learning/) · 组织维护
+⭐ 84 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ICME-Lab/jolt-atlas) · [官网](https://blog.icme.io/sumcheck-good-lookups-good-jolt-good-particularly-for-zero-knowledge-machine-learning/) · 组织维护
 
 **为 ONNX 模型推理生成可验证证明的研究型 zkVM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ICME-Lab/jolt-atlas 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 82 --> 85
+    line [83, 84]
 ```
 
-2026-11-12 83 → 2026-12-11 83（+0）
+2026-11-13 83 → 2026-12-12 84（+1）
 
 
 ---

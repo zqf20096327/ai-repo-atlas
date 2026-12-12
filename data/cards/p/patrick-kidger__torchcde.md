@@ -1,6 +1,6 @@
 # patrick-kidger/torchcde
 
-⭐ 499 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/patrick-kidger/torchcde) · 个人维护
+⭐ 500 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/patrick-kidger/torchcde) · 个人维护
 
 **面向 PyTorch 的可微分 CDE 求解库：构建不规则时间序列的 Neural CDE 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patrick-kidger/torchcde 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 497 --> 500
-    line [498, 499, 499]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 497 --> 501
+    line [498, 499, 500]
 ```
 
-2026-12-03 498 → 2026-12-11 499（+1）
+2026-12-03 498 → 2026-12-12 500（+2）
 
 
 ---

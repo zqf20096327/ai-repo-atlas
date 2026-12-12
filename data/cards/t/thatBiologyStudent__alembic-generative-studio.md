@@ -1,6 +1,6 @@
 # thatBiologyStudent/alembic-generative-studio
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/thatBiologyStudent/alembic-generative-studio) · [官网](https://thatbio.vercel.app/tools/alembic/) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/thatBiologyStudent/alembic-generative-studio) · [官网](https://thatbio.vercel.app/tools/alembic/) · 个人维护
 
 **本地优先的 AI 图像生成工作室：对话式生成、检查与编辑图片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thatBiologyStudent/alembic-generative-studio 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-11 3（+0）
+2026-12-05 3 → 2026-12-12 3（+0）
 
 
 ---

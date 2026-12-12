@@ -45,12 +45,12 @@ PingCAP 维护的 Python SDK，封装 TiDB 作为 AI 应用与 Agent 的统一�
 ```mermaid
 xychart-beta
     title "pingcap/pytidb 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-12 34 → 2026-12-11 34（+0）
+2026-11-13 34 → 2026-12-12 34（+0）
 
 
 ---

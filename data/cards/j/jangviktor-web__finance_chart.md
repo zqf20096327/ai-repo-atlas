@@ -1,6 +1,6 @@
 # jangviktor-web/finance_chart
 
-⭐ 57 · Dart · 推送 2026-09-20 · [GitHub](https://github.com/jangviktor-web/finance_chart) · 个人维护 · 中文 README
+⭐ 58 · Dart · 推送 2026-09-20 · [GitHub](https://github.com/jangviktor-web/finance_chart) · 个人维护 · 中文 README
 
 **开源免费的 A 股量化分析 Android APP，含 AI 选股诊断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jangviktor-web/finance_chart 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 49 --> 58
-    line [50, 51, 52, 53, 54, 56, 57, 57]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 49 --> 59
+    line [50, 51, 52, 53, 54, 56, 57, 58]
 ```
 
-2026-11-12 50 → 2026-12-11 57（+7）
+2026-11-13 50 → 2026-12-12 58（+8）
 
 
 ---

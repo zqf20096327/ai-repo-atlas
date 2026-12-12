@@ -1,6 +1,6 @@
 # tencentmusic/jugg
 
-⭐ 604 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
+⭐ 606 · Java · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
 
 **Android 开发者的大仓库增量编译热重载插件，3 秒看变更**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tencentmusic/jugg 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 594 --> 605
-    line [595, 599, 602, 604, 604]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 594 --> 607
+    line [595, 599, 602, 604, 606]
 ```
 
-2026-12-03 595 → 2026-12-11 604（+9）
+2026-12-03 595 → 2026-12-12 606（+11）
 
 
 ---

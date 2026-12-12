@@ -1,6 +1,6 @@
 # darkroomengineering/cc-settings
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/darkroomengineering/cc-settings) · 组织维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/darkroomengineering/cc-settings) · 组织维护
 
 **给 Claude Code/Codex 安装 Darkroom 团队工作流与安全配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "darkroomengineering/cc-settings 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12"]
     y-axis "stars" 52 --> 58
     line [53, 54, 55, 56, 57, 56, 57, 57]
 ```
 
-2026-11-12 53 → 2026-12-11 57（+4）
+2026-11-13 53 → 2026-12-12 57（+4）
 
 
 ---

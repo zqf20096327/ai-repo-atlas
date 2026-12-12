@@ -1,16 +1,16 @@
 # supabase/supabase-py
 
-⭐ 2,645 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
+⭐ 2,645 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
 
-**Supabase 官方 Python SDK：在 Python 中访问 Postgres、认证、存储与实时流**
+**为 Python 开发者提供的 Supabase 官方客户端库**
 
-Supabase 的 Python 单体仓库，包含 supabase、realtime、supabase_functions、storage3、postgrest、supabase_auth、supabase_utils、supabase_typegen 等子包，供 Flask、Django、FastAPI 等应用查询 Postgres、进行用户认证、执行边缘函数、读写文件存储与实时数据流。支持 Python 3.12+（仅 CPython），纯 Python 实现并在 Linux 上测试。main 分支为 v3 早期开发版本且不接受外部贡献，v2 分支仅接受关键 bug 与安全修复。本地开发需 uv、make，测试需 Supabase CLI 与 Docker。
+Supabase 全部 Python 库的 monorepo，包含 supabase、realtime、storage3、postgrest、supabase_auth、supabase_functions、supabase_utils、supabase_typegen 八个包。用途是在 Flask、Django、FastAPI 等应用中查询 Postgres、进行用户认证、文件存储、边缘函数调用与实时数据流订阅。纯 Python 实现，仅支持 CPython（3.12 及未 EOL 版本）；`main` 分支的 v3 处于早期开发且不接受外部贡献，v2 分支仅接收关键缺陷与安全修复。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@ Supabase 的 Python 单体仓库，包含 supabase、realtime、supabase_functio
 
 ## 能力要点
 
-- 单仓库包含 8 个子包，覆盖认证、存储、PostgREST、Realtime、函数与类型生成
-- 支持 Flask、Django、FastAPI 中查询 Postgres
-- 纯 Python 实现，可在任何 CPython 可运行的环境使用
-- 提供各服务最低兼容版本表与自托管升级提示
+- 8 个子包覆盖认证、存储、PostgREST、Realtime、边缘函数、类型生成
+- 纯 Python 实现，仅支持 CPython，支持 Python 3.12 及未 EOL 版本
+- 本地开发需 uv、make、Node.js（npx）与 Docker，对接本地 Supabase 技术栈
 
 ## 适用场景
 
-- 在 FastAPI 后端接入 Supabase 数据库查询与用户认证
-- 用 Python 客户端订阅 Supabase 实时数据流
-- 管理 Supabase 文件存储与调用边缘函数
+- 在 Flask/Django/FastAPI 应用中查询与操作 Postgres
+- 为 Python 应用接入 Supabase 用户认证与安全策略
+- 通过客户端订阅 Supabase 实时数据流
 
 ## 场景标签
 
- · 领域:数据库/后端开发工具
+ · 领域:软件开发/数据库访问
 
 ## 证据(README 行号)
 
 > L7: Python monorepo for all Supabase libraries.
 > L16: - supabase
-> L44: The SDK supports the latest release of each Supabase service, unless a lowest
+> L30: We support Python 3.12 and every later version that has not reached end of life.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "supabase/supabase-py 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 2633 --> 2646
-    line [2634, 2635, 2636, 2637, 2636, 2638, 2639, 2638, 2639, 2643, 2642, 2643, 2644, 2645, 2645]
+    title "supabase/supabase-py 星数(近 14 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 2634 --> 2646
+    line [2635, 2636, 2637, 2636, 2638, 2639, 2638, 2639, 2643, 2642, 2643, 2644, 2645, 2645]
 ```
 
-2026-11-12 2,634 → 2026-12-11 2,645（+11）
+2026-11-13 2,635 → 2026-12-12 2,645（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `08af18e6e481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `87409e72f471` · [字段定义](../../DATASET.md)*

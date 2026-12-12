@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-android
 
-⭐ 13 · Java · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
+⭐ 80 · Java · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
 **在 Android 手机 GPU 上离线运行 Qwen4-35B 的语音/文字聊天应用**
 
@@ -45,12 +45,12 @@ Android 应用，在手机本地运行 Qwen4-35B-A3B（NVFP4）离线语音与�
 ```mermaid
 xychart-beta
     title "ThinkOffApp/tensorfold-android 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 86
+    line [13, 80]
 ```
 
-2026-12-10 13 → 2026-12-11 13（+0）
+2026-12-10 13 → 2026-12-12 80（+67）
 
 
 ---

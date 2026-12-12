@@ -1,6 +1,6 @@
 # OxWearables/asleep
 
-⭐ 63 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/OxWearables/asleep) · 组织维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OxWearables/asleep) · 组织维护
 
 **用深度学习从腕部加速度计数据分类睡眠阶段的 Python 包**
 
@@ -44,13 +44,13 @@ Python 包，读取腕戴式三轴加速度计数据（AX3 .cwa 文件或含 tim
 
 ```mermaid
 xychart-beta
-    title "OxWearables/asleep 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 59 --> 64
-    line [60, 61, 62, 63, 63]
+    title "OxWearables/asleep 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63, 63]
 ```
 
-2026-11-12 60 → 2026-12-11 63（+3）
+2026-11-13 61 → 2026-12-12 63（+2）
 
 
 ---

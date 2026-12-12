@@ -1,6 +1,6 @@
 # VioletCranberry/coco-search
 
-⭐ 37 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/VioletCranberry/coco-search) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/VioletCranberry/coco-search) · 个人维护
 
 **本地优先的混合语义代码搜索工具，供开发者与 AI 助手检索代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VioletCranberry/coco-search 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-12 37 → 2026-12-11 37（+0）
+2026-11-13 37 → 2026-12-12 37（+0）
 
 
 ---

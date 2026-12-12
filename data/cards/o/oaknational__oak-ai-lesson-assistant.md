@@ -1,6 +1,6 @@
 # oaknational/oak-ai-lesson-assistant
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/oaknational/oak-ai-lesson-assistant) · [官网](https://labs.thenational.academy) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oaknational/oak-ai-lesson-assistant) · [官网](https://labs.thenational.academy) · 组织维护
 
 **Oak 国家学院的教师 AI 备课助手（Aila）开发仓库**
 
@@ -46,12 +46,12 @@ Oak National Academy 的 AI 项目集合，核心为 AI 备课助手 Aila，采�
 ```mermaid
 xychart-beta
     title "oaknational/oak-ai-lesson-assistant 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-12 35 → 2026-12-11 35（+0）
+2026-11-13 35 → 2026-12-12 35（+0）
 
 
 ---

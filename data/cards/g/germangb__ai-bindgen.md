@@ -1,6 +1,6 @@
 # germangb/ai-bindgen
 
-⭐ 123 · Rust · MIT · 推送 2026-02-18 · [GitHub](https://github.com/germangb/ai-bindgen) · 个人维护
+⭐ 124 · Rust · MIT · 推送 2026-02-18 · [GitHub](https://github.com/germangb/ai-bindgen) · 个人维护
 
 **Rust 编译期调用 LLM API 生成代码的过程宏**
 
@@ -43,12 +43,12 @@ Rust 过程宏 crate，在编译阶段调用 OpenAI（或兼容）API 生成 Rus
 ```mermaid
 xychart-beta
     title "germangb/ai-bindgen 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 121 --> 124
-    line [122, 123, 123]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 121 --> 125
+    line [122, 123, 124]
 ```
 
-2026-11-12 122 → 2026-12-11 123（+1）
+2026-11-13 122 → 2026-12-12 124（+2）
 
 
 ---

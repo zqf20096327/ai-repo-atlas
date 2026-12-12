@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HKUSTGZ-ML4Health-Lab/APCyc 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 17, 17]
+    title "HKUSTGZ-ML4Health-Lab/APCyc 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 14 --> 18
+    line [15, 17, 17]
 ```
 
-2026-11-12 14 → 2026-12-11 17（+3）
+2026-11-13 15 → 2026-12-12 17（+2）
 
 
 ---

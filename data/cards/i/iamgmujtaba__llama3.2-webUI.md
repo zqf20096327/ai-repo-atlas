@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamgmujtaba/llama3.2-webUI 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 33 --> 36
-    line [35, 34, 34]
+    title "iamgmujtaba/llama3.2-webUI 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-12 35 → 2026-12-11 34（-1）
+2026-11-13 34 → 2026-12-12 34（+0）
 
 
 ---

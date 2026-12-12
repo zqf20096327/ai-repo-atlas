@@ -1,6 +1,6 @@
 # ParamThakkar123/simulusion
 
-⭐ 48 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
 
 **面向 RL 研究者的 PyTorch 世界模型库：多算法统一 API 训练与部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ParamThakkar123/simulusion 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-12"]
     y-axis "stars" 41 --> 49
     line [42, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-11-12 42 → 2026-12-11 48（+6）
+2026-11-13 42 → 2026-12-12 48（+6）
 
 
 ---

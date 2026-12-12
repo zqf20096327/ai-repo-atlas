@@ -1,6 +1,6 @@
 # ralis-ai/weir
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ralis-ai/weir) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ralis-ai/weir) · 组织维护
 
 **检测 AI agent 泄露 API key 的安全测试与审计工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ralis-ai/weir 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-12 19 → 2026-12-11 18（-1）
+2026-11-13 19 → 2026-12-12 18（-1）
 
 
 ---

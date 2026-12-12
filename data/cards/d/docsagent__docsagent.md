@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "docsagent/docsagent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 578 --> 581
-    line [579, 580, 580]
+    title "docsagent/docsagent 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 579 --> 581
+    line [580, 580]
 ```
 
-2026-11-12 579 → 2026-12-11 580（+1）
+2026-11-13 580 → 2026-12-12 580（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # greekr4/rever-browser
 
-⭐ 75 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护
+⭐ 76 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护
 
 **供开发者配合编码 agent 做网页 API 逆向的 Rust 桌面浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "greekr4/rever-browser 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 53 --> 77
-    line [55, 56, 60, 61, 62, 63, 65, 73, 74, 75, 75]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 53 --> 78
+    line [55, 56, 60, 61, 62, 63, 65, 73, 74, 75, 76]
 ```
 
-2026-11-12 55 → 2026-12-11 75（+20）
+2026-11-13 55 → 2026-12-12 76（+21）
 
 
 ---

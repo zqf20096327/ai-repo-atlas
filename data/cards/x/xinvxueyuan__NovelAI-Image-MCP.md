@@ -1,6 +1,6 @@
 # xinvxueyuan/NovelAI-Image-MCP
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xinvxueyuan/NovelAI-Image-MCP) · [官网](https://xinvxueyuan.github.io/NovelAI-Image-MCP/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/xinvxueyuan/NovelAI-Image-MCP) · [官网](https://xinvxueyuan.github.io/NovelAI-Image-MCP/) · 个人维护 · 中文 README
 
 **将 NovelAI 图像生成以 MCP 工具形式接入 AI agent 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xinvxueyuan/NovelAI-Image-MCP 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-12"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-12 12 → 2026-12-11 15（+3）
+2026-11-13 12 → 2026-12-12 15（+3）
 
 
 ---

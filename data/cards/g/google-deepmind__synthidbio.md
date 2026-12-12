@@ -46,12 +46,12 @@ Google DeepMind 开发的生物序列与结构水印方法族：SynthID Bio-stru
 ```mermaid
 xychart-beta
     title "google-deepmind/synthidbio 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-12 28 → 2026-12-11 28（+0）
+2026-11-13 28 → 2026-12-12 28（+0）
 
 
 ---

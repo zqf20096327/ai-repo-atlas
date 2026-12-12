@@ -1,6 +1,6 @@
 # DaoyuanLi2816/can-i-finetune-this
 
-⭐ 796 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护
+⭐ 796 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护
 
 **单卡 LLM 微调预检工具：估算显存并生成可运行的 LoRA/QLoRA 方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/can-i-finetune-this 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
     y-axis "stars" 794 --> 797
     line [795, 796, 796]
 ```
 
-2026-11-12 795 → 2026-12-11 796（+1）
+2026-11-13 795 → 2026-12-12 796（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ir2O5/cocode-desktop
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Ir2O5/cocode-desktop) · [官网](https://cocode.one) · 组织维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Ir2O5/cocode-desktop) · [官网](https://cocode.one) · 组织维护 · 中文 README
 
 **多引擎桌面 AI Agent 客户端，统一管理 Codex/Claude/Gemini 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ir2O5/cocode-desktop 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 4（+0）
 
 
 ---

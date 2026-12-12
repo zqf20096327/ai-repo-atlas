@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chunonesoft/open-superagent 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-25", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "chunonesoft/open-superagent 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8, 8]
 ```
 
-2026-11-12 5 → 2026-12-11 8（+3）
+2026-11-13 6 → 2026-12-12 8（+2）
 
 
 ---

@@ -45,13 +45,13 @@ zapzero 以只读方式复制 Mac 上 WhatsApp Desktop 的本地 SQLite 数据�
 
 ```mermaid
 xychart-beta
-    title "vibegui/zapzero 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 6, 6]
+    title "vibegui/zapzero 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 5 --> 8
+    line [6, 7, 6, 6]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 6 → 2026-12-12 6（+0）
 
 
 ---

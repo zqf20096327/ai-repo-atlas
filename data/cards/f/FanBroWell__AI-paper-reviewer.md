@@ -1,6 +1,6 @@
 # FanBroWell/AI-paper-reviewer
 
-⭐ 52 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FanBroWell/AI-paper-reviewer) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/FanBroWell/AI-paper-reviewer) · 个人维护 · 中文 README
 
 **顶会论文投稿前自审的 prompt 工具箱（Claude/ChatGPT 可用）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FanBroWell/AI-paper-reviewer 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-06", "2026-12-12"]
     y-axis "stars" 49 --> 53
     line [50, 51, 52, 52]
 ```
 
-2026-11-12 50 → 2026-12-11 52（+2）
+2026-11-13 50 → 2026-12-12 52（+2）
 
 
 ---

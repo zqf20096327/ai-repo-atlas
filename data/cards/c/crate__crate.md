@@ -1,6 +1,6 @@
 # crate/crate
 
-⭐ 4,460 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/crate/crate) · [官网](https://cratedb.com/database) · 组织维护
+⭐ 4,460 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/crate/crate) · [官网](https://cratedb.com/database) · 组织维护
 
 **分布式 SQL 数据库：海量数据近实时存储与分析**
 
@@ -44,13 +44,13 @@ CrateDB 是基于 Lucene 的分布式 SQL 数据库，兼容 PostgreSQL wire pro
 
 ```mermaid
 xychart-beta
-    title "crate/crate 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 4451 --> 4461
-    line [4452, 4453, 4455, 4456, 4458, 4459, 4460, 4460]
+    title "crate/crate 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 4452 --> 4461
+    line [4453, 4455, 4456, 4458, 4459, 4460, 4460]
 ```
 
-2026-11-12 4,452 → 2026-12-11 4,460（+8）
+2026-11-13 4,453 → 2026-12-12 4,460（+7）
 
 
 ---

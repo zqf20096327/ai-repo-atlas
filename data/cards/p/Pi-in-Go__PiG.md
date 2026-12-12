@@ -1,6 +1,6 @@
 # Pi-in-Go/PiG
 
-⭐ 949 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 959 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
 **Pi 编码代理的 Go 原生单二进制重实现，面向终端开发者**
 
@@ -47,12 +47,12 @@ PiG 是终端编码代理 Pi（TypeScript）的 Go 移植版，以行为对齐�
 ```mermaid
 xychart-beta
     title "Pi-in-Go/PiG 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 939 --> 950
-    line [940, 943, 949, 949]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 939 --> 960
+    line [940, 943, 949, 959]
 ```
 
-2026-12-07 940 → 2026-12-11 949（+9）
+2026-12-07 940 → 2026-12-12 959（+19）
 
 
 ---

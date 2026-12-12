@@ -1,6 +1,6 @@
 # sigstore/model-transparency
 
-⭐ 253 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sigstore/model-transparency) · 组织维护
+⭐ 253 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sigstore/model-transparency) · 组织维护
 
 **为 ML 模型提供签名与验证的供应链安全库**
 
@@ -47,12 +47,12 @@ Sigstore 旗下的模型签名项目，为 ML 供应链提供可验证的完整�
 ```mermaid
 xychart-beta
     title "sigstore/model-transparency 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12"]
     y-axis "stars" 248 --> 254
     line [249, 250, 249, 250, 251, 252, 253, 253]
 ```
 
-2026-11-12 249 → 2026-12-11 253（+4）
+2026-11-13 249 → 2026-12-12 253（+4）
 
 
 ---

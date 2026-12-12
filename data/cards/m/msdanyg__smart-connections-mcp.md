@@ -1,6 +1,6 @@
 # msdanyg/smart-connections-mcp
 
-⭐ 58 · TypeScript · MIT · 推送 2026-08-22 · [GitHub](https://github.com/msdanyg/smart-connections-mcp) · [官网](https://cmoconfessions.com) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-08-22 · [GitHub](https://github.com/msdanyg/smart-connections-mcp) · [官网](https://cmoconfessions.com) · 个人维护
 
 **MCP 服务器：让 Claude 语义搜索本地 Obsidian 笔记库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "msdanyg/smart-connections-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 57 --> 60
-    line [59, 58, 58]
+    line [59, 58, 59]
 ```
 
-2026-11-12 59 → 2026-12-11 58（-1）
+2026-11-13 59 → 2026-12-12 59（+0）
 
 
 ---

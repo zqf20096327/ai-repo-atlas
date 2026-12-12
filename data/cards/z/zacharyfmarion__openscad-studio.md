@@ -1,6 +1,6 @@
 # zacharyfmarion/openscad-studio
 
-⭐ 256 · TypeScript · GPL-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/zacharyfmarion/openscad-studio) · [官网](https://openscad-studio.pages.dev/) · 个人维护
+⭐ 257 · TypeScript · GPL-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/zacharyfmarion/openscad-studio) · [官网](https://openscad-studio.pages.dev/) · 个人维护
 
 **带 AI 助手的 OpenSCAD 代码编辑器（Web 与 macOS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zacharyfmarion/openscad-studio 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 251 --> 257
-    line [252, 253, 252, 253, 254, 255, 256, 256]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 251 --> 258
+    line [252, 253, 252, 253, 254, 255, 256, 257]
 ```
 
-2026-11-12 252 → 2026-12-11 256（+4）
+2026-11-13 252 → 2026-12-12 257（+5）
 
 
 ---

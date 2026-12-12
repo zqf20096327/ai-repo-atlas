@@ -1,6 +1,6 @@
 # software-mansion-labs/executorch-export-recipes
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/software-mansion-labs/executorch-export-recipes) · [官网](https://executorch.swmansion.com) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/software-mansion-labs/executorch-export-recipes) · [官网](https://executorch.swmansion.com) · 组织维护
 
 **为开发者提供面向 ExecuTorch 的模型导出、验证与优化的配方集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "software-mansion-labs/executorch-export-recipes 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-12 3 → 2026-12-11 4（+1）
+2026-11-13 3 → 2026-12-12 4（+1）
 
 
 ---

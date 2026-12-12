@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-agio
 
-⭐ 15 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nsgo-dev/nsgo-agio) · [官网](https://nsgo-dev.github.io/nsgo-agio/) · 组织维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nsgo-dev/nsgo-agio) · [官网](https://nsgo-dev.github.io/nsgo-agio/) · 组织维护 · 中文 README
 
 **NSGo 应用的 agent 核心：运行编程 agent 并在手机/桌面展示**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nsgo-dev/nsgo-agio 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-10 15 → 2026-12-11 15（+0）
+2026-12-10 15 → 2026-12-12 16（+1）
 
 
 ---

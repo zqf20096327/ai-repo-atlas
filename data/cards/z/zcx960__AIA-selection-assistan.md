@@ -1,6 +1,6 @@
 # zcx960/AIA-selection-assistan
 
-⭐ 60 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/zcx960/AIA-selection-assistan) · 个人维护 · 中文 README
+⭐ 61 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/zcx960/AIA-selection-assistan) · 个人维护 · 中文 README
 
 **系统全局 AI 划词助手：划词、截图识图、接自定义 LLM API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zcx960/AIA-selection-assistan 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 54 --> 61
-    line [55, 56, 57, 58, 59, 60, 60]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 54 --> 62
+    line [55, 56, 57, 58, 59, 60, 61]
 ```
 
-2026-11-12 55 → 2026-12-11 60（+5）
+2026-11-13 55 → 2026-12-12 61（+6）
 
 
 ---

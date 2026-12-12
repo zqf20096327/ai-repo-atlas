@@ -1,6 +1,6 @@
 # dhpradeep/aegis
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/dhpradeep/aegis) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/dhpradeep/aegis) · 个人维护
 
 **自托管服务器：把 Claude 订阅封装为多租户 agent API**
 
@@ -46,12 +46,12 @@ Aegis 是一个自托管 FastAPI 服务器，通过捆绑的 claude CLI 以订�
 ```mermaid
 xychart-beta
     title "dhpradeep/aegis 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-11 10（+0）
+2026-12-02 10 → 2026-12-12 11（+1）
 
 
 ---

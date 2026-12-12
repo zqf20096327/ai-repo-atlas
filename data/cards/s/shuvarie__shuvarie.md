@@ -1,6 +1,6 @@
 # shuvarie/shuvarie
 
-⭐ 10 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shuvarie/shuvarie) · [官网](https://shuvarie.org) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shuvarie/shuvarie) · [官网](https://shuvarie.org) · 个人维护
 
 **终端里的 AI 编程 Agent：Rust TUI，读写文件与运行命令需用户许可**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shuvarie/shuvarie 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-19", "2026-11-27", "2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 10, 10]
 ```
 
-2026-11-19 10 → 2026-12-11 10（+0）
+2026-11-19 10 → 2026-12-12 10（+0）
 
 
 ---

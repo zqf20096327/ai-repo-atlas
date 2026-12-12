@@ -1,6 +1,6 @@
 # GoSlowPoke168/obsidian-clean-ai-paste
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/GoSlowPoke168/obsidian-clean-ai-paste) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GoSlowPoke168/obsidian-clean-ai-paste) · 个人维护
 
 **Obsidian 插件：自动清理粘贴自 AI 聊天界面的杂乱文本**
 
@@ -46,12 +46,12 @@ Obsidian 社区插件，拦截外部粘贴事件，将剪贴板 HTML 转换为�
 ```mermaid
 xychart-beta
     title "GoSlowPoke168/obsidian-clean-ai-paste 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

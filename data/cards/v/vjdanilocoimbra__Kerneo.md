@@ -1,6 +1,6 @@
 # vjdanilocoimbra/Kerneo
 
-⭐ 17 · JavaScript · MIT · 推送 2026-05-05 · [GitHub](https://github.com/vjdanilocoimbra/Kerneo) · [官网](https://vjdanilocoimbra.github.io/ia/) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-05-05 · [GitHub](https://github.com/vjdanilocoimbra/Kerneo) · [官网](https://vjdanilocoimbra.github.io/ia/) · 个人维护
 
 **运行在本机的葡语自进化 AI 助手：对话创建技能并操作电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vjdanilocoimbra/Kerneo 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

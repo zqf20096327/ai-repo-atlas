@@ -1,6 +1,6 @@
 # thuml/OpenLTM
 
-⭐ 568 · Jupyter Notebook · MIT · 推送 2026-03-22 · [GitHub](https://github.com/thuml/OpenLTM) · 组织维护 · 中文 README
+⭐ 569 · Jupyter Notebook · MIT · 推送 2026-03-22 · [GitHub](https://github.com/thuml/OpenLTM) · 组织维护 · 中文 README
 
 **大型时间序列模型的实现、预训练代码与数据集代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thuml/OpenLTM 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-12-12"]
     y-axis "stars" 567 --> 571
-    line [569, 570, 568, 568]
+    line [569, 570, 568, 569]
 ```
 
-2026-11-12 569 → 2026-12-11 568（-1）
+2026-11-13 569 → 2026-12-12 569（+0）
 
 
 ---

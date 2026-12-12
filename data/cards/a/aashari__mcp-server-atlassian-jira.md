@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aashari/mcp-server-atlassian-jira 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 77 --> 80
-    line [78, 79, 79]
+    title "aashari/mcp-server-atlassian-jira 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 78 --> 80
+    line [79, 79]
 ```
 
-2026-11-12 78 → 2026-12-11 79（+1）
+2026-11-13 79 → 2026-12-12 79（+0）
 
 
 ---

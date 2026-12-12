@@ -1,6 +1,6 @@
 # hamzahossainX/Bizora
 
-⭐ 4 · Python · 推送 2026-12-09 · [GitHub](https://github.com/hamzahossainX/Bizora) · [官网](https://frontend-alpha-ruby-16.vercel.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **电商与客服企业的一体化业务数据与运营平台**
 

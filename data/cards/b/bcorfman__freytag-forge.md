@@ -1,6 +1,6 @@
 # bcorfman/freytag-forge
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bcorfman/freytag-forge) · [官网](https://bcorfman.github.io/freytag-forge/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bcorfman/freytag-forge) · [官网](https://bcorfman.github.io/freytag-forge/) · 个人维护
 
 **基于 LLM 叙事与事实校验世界模型的自由文字冒险引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bcorfman/freytag-forge 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-12 13 → 2026-12-11 12（-1）
+2026-11-13 13 → 2026-12-12 12（-1）
 
 
 ---

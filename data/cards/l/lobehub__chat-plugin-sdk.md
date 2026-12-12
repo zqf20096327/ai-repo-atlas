@@ -1,6 +1,6 @@
 # lobehub/chat-plugin-sdk
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/chat-plugin-sdk) · [官网](https://chat-plugin-sdk.lobehub.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **帮助开发者构建 LobeChat Function Calling 插件的 SDK**
 
@@ -11,7 +11,7 @@ LobeHub 维护的 TypeScript SDK，用于创建 LobeChat 的 Function Calling �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # abstracta/tero
 
-⭐ 134 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/abstracta/tero) · [官网](https://abstracta.github.io/tero/) · 组织维护
+⭐ 135 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/abstracta/tero) · [官网](https://abstracta.github.io/tero/) · 组织维护
 
 **创建、共享与运行 AI agent 的平台，面向软件质量流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abstracta/tero 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 124 --> 135
-    line [125, 126, 127, 128, 133, 134, 134]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 124 --> 136
+    line [125, 126, 127, 128, 133, 134, 135]
 ```
 
-2026-11-12 125 → 2026-12-11 134（+9）
+2026-11-13 125 → 2026-12-12 135（+10）
 
 
 ---

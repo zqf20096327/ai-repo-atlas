@@ -1,6 +1,6 @@
 # mlte-team/mlte
 
-⭐ 22 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mlte-team/mlte) · [官网](http://mlte.rtfd.io/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mlte-team/mlte) · [官网](http://mlte.rtfd.io/) · 组织维护
 
 **机器学习模型测试与评估框架（Python 库+Web UI）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlte-team/mlte 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

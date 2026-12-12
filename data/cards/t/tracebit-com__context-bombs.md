@@ -1,6 +1,6 @@
 # tracebit-com/context-bombs
 
-⭐ 175 · 推送 2026-09-14 · [GitHub](https://github.com/tracebit-com/context-bombs) · [官网](https://agentic.tracebit.com/context-bombs) · 组织维护
+⭐ 176 · 推送 2026-09-14 · [GitHub](https://github.com/tracebit-com/context-bombs) · [官网](https://agentic.tracebit.com/context-bombs) · 组织维护
 
 **可触发攻击方 AI 安全护栏的诱饵字符串集合，用于检测与阻断恶意 agent**
 
@@ -45,13 +45,13 @@ Tracebit 发布的 context bomb 字符串资源库：将此类字符串部署为
 
 ```mermaid
 xychart-beta
-    title "tracebit-com/context-bombs 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 165 --> 176
-    line [166, 167, 166, 168, 169, 170, 171, 172, 173, 174, 175, 175]
+    title "tracebit-com/context-bombs 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 165 --> 177
+    line [167, 166, 168, 169, 170, 171, 172, 173, 174, 175, 176]
 ```
 
-2026-11-12 166 → 2026-12-11 175（+9）
+2026-11-13 167 → 2026-12-12 176（+9）
 
 
 ---

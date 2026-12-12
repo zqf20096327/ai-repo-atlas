@@ -1,6 +1,6 @@
 # skyphusion-labs/postern
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/skyphusion-labs/postern) · [官网](https://demo.posternonline.com) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/skyphusion-labs/postern) · [官网](https://demo.posternonline.com) · 组织维护
 
 **自托管邮箱服务：给人类和 agent 各自独立地址与凭证**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "skyphusion-labs/postern 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    title "skyphusion-labs/postern 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-12 11 → 2026-12-11 13（+2）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

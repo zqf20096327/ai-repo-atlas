@@ -1,6 +1,6 @@
 # AdsPower/adspower-browser
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
+⭐ 166 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
 
 **AdsPower 反指纹浏览器的 Skill/MCP/CLI 接入工具包**
 
@@ -46,12 +46,12 @@ AdsPower 官方为 Local API 提供的三件套接入工具：Skill 包（可装
 ```mermaid
 xychart-beta
     title "AdsPower/adspower-browser 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 154 --> 167
     line [155, 156, 157, 159, 161, 162, 163, 164, 166, 166]
 ```
 
-2026-11-12 155 → 2026-12-11 166（+11）
+2026-11-13 155 → 2026-12-12 166（+11）
 
 
 ---

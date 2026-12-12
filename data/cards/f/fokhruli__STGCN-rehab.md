@@ -1,6 +1,6 @@
 # fokhruli/STGCN-rehab
 
-⭐ 47 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/fokhruli/STGCN-rehab) · [官网](https://fokhruli.github.io/STGCN-rehab/) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fokhruli/STGCN-rehab) · [官网](https://fokhruli.github.io/STGCN-rehab/) · 个人维护
 
 **面向论文的康复动作评分模型：STGCN 训练与评估代码**
 
@@ -44,12 +44,12 @@ IEEE TNSRE 2022 论文官方实现，提供基于时空图卷积网络（STGCN�
 ```mermaid
 xychart-beta
     title "fokhruli/STGCN-rehab 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-09", "2026-12-12"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-11-12 45 → 2026-12-11 47（+2）
+2026-11-13 45 → 2026-12-12 47（+2）
 
 
 ---

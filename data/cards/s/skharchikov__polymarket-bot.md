@@ -1,6 +1,6 @@
 # skharchikov/polymarket-bot
 
-⭐ 41 · Rust · 推送 2026-12-06 · [GitHub](https://github.com/skharchikov/polymarket-bot) · [官网](https://t.me/Polymarket_rs_bot) · 个人维护
+⭐ 41 · Rust · 推送 2026-12-10 · [GitHub](https://github.com/skharchikov/polymarket-bot) · [官网](https://t.me/Polymarket_rs_bot) · 个人维护
 
 **Polymarket 预测市场自动交易机器人：ML 集成模型 + LLM 信号**
 
@@ -46,12 +46,12 @@ Rust Cargo workspace 中的两个独立交易机器人：trading-bot 通过 XGBo
 ```mermaid
 xychart-beta
     title "skharchikov/polymarket-bot 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-12 40 → 2026-12-11 41（+1）
+2026-11-13 40 → 2026-12-12 41（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tara-vision/taracode
 
-⭐ 51 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tara-vision/taracode) · [官网](https://code.tara.vision) · 组织维护
+⭐ 51 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tara-vision/taracode) · [官网](https://code.tara.vision) · 组织维护
 
 **本地运行的 DevOps 与云 SI 助手 CLI，提供隐私优先的基础设施问答与操作**
 
@@ -47,12 +47,12 @@ Go 编写的命令行 DevOps/云 SI 助手，依赖同厂 taraengine 本地推�
 ```mermaid
 xychart-beta
     title "tara-vision/taracode 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-12 51 → 2026-12-11 51（+0）
+2026-11-13 51 → 2026-12-12 51（+0）
 
 
 ---

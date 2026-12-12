@@ -1,6 +1,6 @@
 # GetSHIM/shim
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GetSHIM/shim) · [官网](https://getshim.tech) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/GetSHIM/shim) · [官网](https://getshim.tech) · 组织维护
 
 **面向 OpenAI/Anthropic/Gemini 流量的信任边界网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GetSHIM/shim 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-11 10（+0）
+2026-12-07 10 → 2026-12-12 10（+0）
 
 
 ---

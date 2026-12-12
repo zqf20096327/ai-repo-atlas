@@ -1,10 +1,10 @@
 # jgravelle/jcodemunch-mcp
 
-⭐ 2,900 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
+⭐ 2,899 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
 
-**给 AI agent 按符号检索代码的本地 MCP 服务器**
+**为 AI agent 提供符号级代码检索的 MCP 服务器**
 
-基于 tree-sitter AST 解析的 MCP 服务器，将代码库索引为符号级元数据（签名、类型、限定名、字节偏移），agent 通过 search_symbols/get_symbol_source 等工具按需取回单个函数或类的实现，而非整个文件，以减少上下文窗口消耗。新安装默认暴露六个工具，完整工具集分层开放；支持 Claude Code、Cursor、VS Code 等 MCP 客户端，init 自动写入各客户端配置。免费供个人使用，商业用途需购买许可。
+基于 tree-sitter AST 解析的 MCP 服务器，将代码库索引一次后按符号（函数、类、方法）而非整个文件检索源码，提供 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius 等工具。索引与元数据存储在本地。通过 uv tool install 安装，init 自动写入各客户端配置；支持 Claude Desktop bundle、pipx 等安装方式。README 自述基准测试显示相比 grep-and-read 平均减少 96.3% token。免费用于个人用途，商业用途需购买许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 按符号检索：返回单个函数/类的源码与字节级精确上下文
-- 结构化查询工具：get_call_hierarchy、get_blast_radius、get_file_outline
-- 本地索引一次，后续查询按符号取回，附 get_session_stats 统计 token 用量
-- starter pack 预建索引，跳过常用框架的初始索引
+- 基于 tree-sitter AST 的符号级代码检索，本地索引运行
+- 提供 get_blast_radius、get_call_hierarchy 等结构化查询工具
+- 提供 starter pack 预建索引（jcodemunch-mcp install-pack）
+- init 命令自动写入各客户端配置
 
 ## 适用场景
 
-- 让 agent 在大型代码库中定位并读取特定函数实现
-- 评估修改某函数会波及哪些文件与符号
-- 为团队共享一份 .mcp.json 统一 agent 的代码检索工具
+- 让 coding agent 只取所需函数源码而不是整个文件
+- 分析修改某函数会影响哪些文件和符号
+- 在多个已索引仓库间查询代码结构
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码辅助
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "jgravelle/jcodemunch-mcp 星数(近 21 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2838 --> 2906
-    line [2843, 2850, 2852, 2857, 2858, 2859, 2858, 2856, 2859, 2872, 2871, 2874, 2877, 2875, 2874, 2889, 2897, 2898, 2901, 2900, 2900]
+    title "jgravelle/jcodemunch-mcp 星数(近 20 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2845 --> 2906
+    line [2850, 2852, 2857, 2858, 2859, 2858, 2856, 2859, 2872, 2871, 2874, 2877, 2875, 2874, 2889, 2897, 2898, 2901, 2900, 2899]
 ```
 
-2026-11-12 2,843 → 2026-12-11 2,900（+57）
+2026-11-13 2,850 → 2026-12-12 2,899（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `38485aaad948` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6405eff2c224` · [字段定义](../../DATASET.md)*

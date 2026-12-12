@@ -1,6 +1,6 @@
 # bxmaximum/bitrix_ai_challenge
 
-⭐ 37 · PHP · 推送 2026-11-17 · [GitHub](https://github.com/bxmaximum/bitrix_ai_challenge) · [官网](https://t.me/bxmaximum) · 组织维护
+⭐ 37 · PHP · 推送 2026-12-10 · [GitHub](https://github.com/bxmaximum/bitrix_ai_challenge) · [官网](https://t.me/bxmaximum) · 组织维护
 
 **1С-Битрикс 开发场景下 AI 编程模型的基准评测集**
 
@@ -45,12 +45,12 @@ BXMax 社区维护的 AI agent 基准评测：给各参赛的"应用+模型+技�
 ```mermaid
 xychart-beta
     title "bxmaximum/bitrix_ai_challenge 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-12 37 → 2026-12-11 37（+0）
+2026-11-13 37 → 2026-12-12 37（+0）
 
 
 ---

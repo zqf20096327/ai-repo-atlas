@@ -1,6 +1,6 @@
 # JensBender/hate-speech-detection
 
-⭐ 17 · PureBasic · MIT · 推送 2026-02-06 · [GitHub](https://github.com/JensBender/hate-speech-detection) · 个人维护
+⭐ 17 · PureBasic · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JensBender/hate-speech-detection) · 个人维护
 
 **面向社交媒体评论的 BERT 仇恨言论检测项目（含 Web 应用与 API 部署）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JensBender/hate-speech-detection 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-12 17 → 2026-12-11 17（+0）
+2026-11-13 17 → 2026-12-12 17（+0）
 
 
 ---

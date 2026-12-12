@@ -1,6 +1,6 @@
 # YouMind-OpenLab/awesome-gemini-3-prompts
 
-⭐ 529 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts) · [官网](https://youmind.com/gemini-3-prompts) · 组织维护 · 中文 README
+⭐ 530 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts) · [官网](https://youmind.com/gemini-3-prompts) · 组织维护 · 中文 README
 
 **面向 Gemini 3 用户的社区创意提示词收藏库（49 条）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YouMind-OpenLab/awesome-gemini-3-prompts 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 521 --> 530
-    line [522, 524, 525, 526, 527, 528, 527, 526, 528, 527, 528, 529, 529]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 521 --> 531
+    line [522, 524, 525, 526, 527, 528, 527, 526, 528, 527, 528, 529, 530]
 ```
 
-2026-11-12 522 → 2026-12-11 529（+7）
+2026-11-13 522 → 2026-12-12 530（+8）
 
 
 ---

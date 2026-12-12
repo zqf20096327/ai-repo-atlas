@@ -1,6 +1,6 @@
 # charoiteai/Charoite_audio
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/charoiteai/Charoite_audio) · [官网](https://github.com/charoiteai/Charoite_audio/releases/latest) · 组织维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/charoiteai/Charoite_audio) · [官网](https://github.com/charoiteai/Charoite_audio/releases/latest) · 组织维护 · 中文 README
 
 **macOS 全本地 AI 会议助手：转写+说话人分离+自更新知识图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charoiteai/Charoite_audio 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 15 --> 18
     line [16, 17, 16, 16]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 16（+0）
 
 
 ---

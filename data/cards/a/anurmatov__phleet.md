@@ -1,6 +1,6 @@
 # anurmatov/phleet
 
-⭐ 22 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/anurmatov/phleet) · 个人维护
+⭐ 22 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anurmatov/phleet) · 个人维护
 
 **自托管多 agent 平台：Docker 化 agent 由 Claude/Codex 驱动，Temporal 编排，Telegram 协调**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anurmatov/phleet 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-12 21 → 2026-12-11 22（+1）
+2026-11-13 21 → 2026-12-12 22（+1）
 
 
 ---

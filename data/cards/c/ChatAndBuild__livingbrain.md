@@ -1,6 +1,6 @@
 # ChatAndBuild/livingbrain
 
-⭐ 8 · 推送 2026-10-27 · [GitHub](https://github.com/ChatAndBuild/livingbrain) · [官网](https://livingbrain.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨 AI 工具携带的持久记忆层：MCP/API 接入**
 

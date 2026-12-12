@@ -1,6 +1,6 @@
 # opensolon/solon-ai
 
-⭐ 476 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/opensolon/solon-ai) · [官网](https://solon.noear.org) · 组织维护 · 中文 README
+⭐ 477 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/opensolon/solon-ai) · [官网](https://solon.noear.org) · 组织维护 · 中文 README
 
 **面向 Java 开发者的 LLM/RAG/MCP/Agent 应用开发框架**
 
@@ -46,12 +46,12 @@ Solon 项目核心子项目，Java 全场景 AI 开发框架，提供 ChatModel 
 ```mermaid
 xychart-beta
     title "opensolon/solon-ai 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 472 --> 478
-    line [473, 474, 475, 477, 476, 476]
+    line [473, 474, 475, 477, 476, 477]
 ```
 
-2026-11-12 473 → 2026-12-11 476（+3）
+2026-11-13 473 → 2026-12-12 477（+4）
 
 
 ---

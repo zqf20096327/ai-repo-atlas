@@ -1,6 +1,6 @@
 # yuan-phd/askfiles
 
-⭐ 67 · JavaScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/yuan-phd/askfiles) · [官网](https://github.com/yuan-phd/askfiles/releases/latest) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yuan-phd/askfiles) · [官网](https://github.com/yuan-phd/askfiles/releases/latest) · 个人维护 · 中文 README
 
 **Mac/Windows 本地文档问答应用：引用可核验的私有 RAG**
 
@@ -47,12 +47,12 @@ Electron 桌面应用，对本机文档（PDF/Office/Markdown/文本）提问，
 ```mermaid
 xychart-beta
     title "yuan-phd/askfiles 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-12"]
     y-axis "stars" 8 --> 72
     line [13, 16, 22, 37, 48, 56, 66, 67, 67]
 ```
 
-2026-11-22 13 → 2026-12-11 67（+54）
+2026-11-22 13 → 2026-12-12 67（+54）
 
 
 ---

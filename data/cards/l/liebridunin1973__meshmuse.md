@@ -1,6 +1,6 @@
 # liebridunin1973/meshmuse
 
-⭐ 1,419 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/liebridunin1973/meshmuse) · 组织维护
+⭐ 1,429 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liebridunin1973/meshmuse) · 组织维护
 
 **Blender 内置 AI 助手与 MCP 桥：对话驱动建模布光**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liebridunin1973/meshmuse 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 393 --> 1512
-    line [486, 1419, 1419]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 392 --> 1523
+    line [486, 1419, 1429]
 ```
 
-2026-12-09 486 → 2026-12-11 1,419（+933）
+2026-12-09 486 → 2026-12-12 1,429（+943）
 
 
 ---

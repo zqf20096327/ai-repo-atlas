@@ -1,6 +1,6 @@
 # selimozten/elek
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/selimozten/elek) · [官网](https://elek.sh) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/selimozten/elek) · [官网](https://elek.sh) · 个人维护
 
 **自托管的只读 AI 代码审查 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "selimozten/elek 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-12 19 → 2026-12-11 19（+0）
+2026-11-13 19 → 2026-12-12 19（+0）
 
 
 ---

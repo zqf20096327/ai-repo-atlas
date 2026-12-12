@@ -1,6 +1,6 @@
 # zenineasa/Konjugate
 
-⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
 
 **以 LaTeX 方程建图的常微分系统模拟器，可数字孪生与导出 FMU**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zenineasa/Konjugate 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
     y-axis "stars" 33 --> 50
     line [34, 35, 39, 40, 41, 47, 49, 49]
 ```
 
-2026-11-12 34 → 2026-12-11 49（+15）
+2026-11-13 34 → 2026-12-12 49（+15）
 
 
 ---

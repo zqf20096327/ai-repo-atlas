@@ -1,6 +1,6 @@
 # datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR
 
-⭐ 305 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR) · [官网](https://datadrivenconstruction.io/) · 组织维护
+⭐ 306 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR) · [官网](https://datadrivenconstruction.io/) · 组织维护
 
 **面向 AI Agent 的多语言建筑成本数据库：55K+ 分项与语义检索**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 280 --> 307
-    line [282, 284, 285, 287, 289, 290, 291, 292, 294, 295, 297, 300, 305, 305]
+    title "datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 282 --> 308
+    line [284, 285, 287, 289, 290, 291, 292, 294, 295, 297, 300, 305, 306]
 ```
 
-2026-11-12 282 → 2026-12-11 305（+23）
+2026-11-13 284 → 2026-12-12 306（+22）
 
 
 ---

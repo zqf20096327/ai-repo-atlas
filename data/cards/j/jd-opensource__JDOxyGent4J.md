@@ -44,13 +44,13 @@ OxyGent 的 Java 版本，将 Agent/LLM/Tool 统一为可组合的 Oxy 组件，
 
 ```mermaid
 xychart-beta
-    title "jd-opensource/JDOxyGent4J 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 106 --> 110
-    line [107, 108, 109, 109]
+    title "jd-opensource/JDOxyGent4J 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 107 --> 110
+    line [108, 109, 109]
 ```
 
-2026-11-12 107 → 2026-12-11 109（+2）
+2026-11-13 108 → 2026-12-12 109（+1）
 
 
 ---

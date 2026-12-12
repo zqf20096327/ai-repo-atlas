@@ -1,6 +1,6 @@
 # yarik-contr/mcp-forge-studio-bridge
 
-⭐ 75 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/yarik-contr/mcp-forge-studio-bridge) · 个人维护
+⭐ 75 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/yarik-contr/mcp-forge-studio-bridge) · 个人维护
 
 **连接 AI 编码助手与 Roblox Studio 的 MCP 服务器及配套插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yarik-contr/mcp-forge-studio-bridge 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-12 74 → 2026-12-11 75（+1）
+2026-11-13 74 → 2026-12-12 75（+1）
 
 
 ---

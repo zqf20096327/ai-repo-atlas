@@ -1,6 +1,6 @@
 # colinhacks/frizz
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
 
 **本地运行的浏览器端 agent 会话控制台，集中管理多个 agent CLI 线程**
 
@@ -45,12 +45,12 @@ Frizz 是一个运行在 localhost 的浏览器界面工具，把 Claude Code、
 ```mermaid
 xychart-beta
     title "colinhacks/frizz 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 28 --> 38
     line [29, 30, 31, 32, 33, 34, 36, 37, 37]
 ```
 
-2026-11-12 29 → 2026-12-11 37（+8）
+2026-11-13 29 → 2026-12-12 37（+8）
 
 
 ---

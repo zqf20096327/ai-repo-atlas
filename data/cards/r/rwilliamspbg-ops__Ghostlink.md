@@ -1,6 +1,6 @@
 # rwilliamspbg-ops/Ghostlink
 
-⭐ 86 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rwilliamspbg-ops/Ghostlink) · [官网](https://rwilliamspbg-ops.github.io/Ghostlink/) · 个人维护
+⭐ 86 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rwilliamspbg-ops/Ghostlink) · [官网](https://rwilliamspbg-ops.github.io/Ghostlink/) · 个人维护
 
 **局域网异构集群上的分布式 LLM 推理编排工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rwilliamspbg-ops/Ghostlink 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-12 85 → 2026-12-11 86（+1）
+2026-11-13 85 → 2026-12-12 86（+1）
 
 
 ---

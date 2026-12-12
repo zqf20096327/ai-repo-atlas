@@ -1,6 +1,6 @@
 # skylight-org/skylight-research
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/skylight-org/skylight-research) · [官网](https://sky-light.eecs.berkeley.edu) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/skylight-org/skylight-research) · [官网](https://sky-light.eecs.berkeley.edu) · 组织维护
 
 **研究者的稀疏注意力框架：实现、组合与长文本评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skylight-org/skylight-research 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72]
 ```
 
-2026-11-12 70 → 2026-12-11 71（+1）
+2026-11-13 70 → 2026-12-12 72（+2）
 
 
 ---

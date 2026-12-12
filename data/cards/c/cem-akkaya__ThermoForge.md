@@ -1,6 +1,6 @@
 # cem-akkaya/ThermoForge
 
-⭐ 25 · C++ · MIT · 推送 2025-12-15 · [GitHub](https://github.com/cem-akkaya/ThermoForge) · [官网](https://github.com/cem-akkaya/ThermoForge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Unreal Engine 热与气候模拟查询插件，供游戏开发者构建温度系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

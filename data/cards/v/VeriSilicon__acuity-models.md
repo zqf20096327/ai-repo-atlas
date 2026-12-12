@@ -1,6 +1,6 @@
 # VeriSilicon/acuity-models
 
-⭐ 163 · JavaScript · 推送 2026-09-10 · [GitHub](https://github.com/VeriSilicon/acuity-models) · [官网](https://verisilicon.github.io/acuity-models/) · 组织维护
+⭐ 164 · JavaScript · 推送 2026-09-10 · [GitHub](https://github.com/VeriSilicon/acuity-models) · [官网](https://verisilicon.github.io/acuity-models/) · 组织维护
 
 **面向 Vivante NPU 硬件的神经网络模型库（Acuity Model Zoo）**
 
@@ -46,12 +46,12 @@ VeriSilicon 维护的 Acuity 模型库，收录分类、检测、人脸识别、
 ```mermaid
 xychart-beta
     title "VeriSilicon/acuity-models 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 162 --> 164
-    line [163, 163]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 162 --> 165
+    line [163, 164]
 ```
 
-2026-11-12 163 → 2026-12-11 163（+0）
+2026-11-13 163 → 2026-12-12 164（+1）
 
 
 ---

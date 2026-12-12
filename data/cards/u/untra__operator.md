@@ -1,6 +1,6 @@
 # untra/operator
 
-⭐ 44 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/untra/operator) · [官网](http://operator.untra.io/) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/untra/operator) · [官网](http://operator.untra.io/) · 个人维护
 
 **给用 AI 编码工具的开发者做多 agent 工单编排的 TUI 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "untra/operator 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-12 43 → 2026-12-11 44（+1）
+2026-11-13 43 → 2026-12-12 44（+1）
 
 
 ---

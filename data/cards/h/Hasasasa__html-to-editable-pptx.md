@@ -1,6 +1,6 @@
 # Hasasasa/html-to-editable-pptx
 
-⭐ 103 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Hasasasa/html-to-editable-pptx) · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Hasasasa/html-to-editable-pptx) · 个人维护 · 中文 README
 
 **把 HTML 幻灯片转换为可编辑 .pptx 的工具/Agent 技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hasasasa/html-to-editable-pptx 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 96 --> 104
-    line [97, 98, 99, 100, 101, 102, 103, 103]
+    title "Hasasasa/html-to-editable-pptx 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 97 --> 105
+    line [98, 99, 100, 101, 102, 103, 104]
 ```
 
-2026-11-12 97 → 2026-12-11 103（+6）
+2026-11-13 98 → 2026-12-12 104（+6）
 
 
 ---

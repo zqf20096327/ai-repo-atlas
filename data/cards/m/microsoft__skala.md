@@ -1,6 +1,6 @@
 # microsoft/skala
 
-⭐ 276 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/skala) · [官网](https://aka.ms/dft) · 组织维护
+⭐ 276 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/skala) · [官网](https://aka.ms/dft) · 组织维护
 
 **基于深度学习的 DFT 交换相关泛函，供量子化学计算使用**
 
@@ -46,12 +46,12 @@ Microsoft Research AI for Science 开发的神经网络交换相关泛函，从�
 ```mermaid
 xychart-beta
     title "microsoft/skala 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-12"]
     y-axis "stars" 272 --> 277
     line [273, 274, 275, 276, 275, 276, 276]
 ```
 
-2026-11-12 273 → 2026-12-11 276（+3）
+2026-11-13 273 → 2026-12-12 276（+3）
 
 
 ---

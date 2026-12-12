@@ -1,6 +1,6 @@
 # prashanthgit19/homie
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/prashanthgit19/homie) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/prashanthgit19/homie) · 个人维护
 
 **给编码 agent 换聊天语气的插件：yo/dawg/mafa/off 四级**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "prashanthgit19/homie 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-12 25 → 2026-12-11 25（+0）
+2026-11-13 25 → 2026-12-12 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # agentistics/agentistics
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/agentistics/agentistics) · [官网](https://agentistics.com.br) · 个人维护
+⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/agentistics/agentistics) · [官网](https://agentistics.com.br) · 个人维护
 
 **本机分析 AI 编码助手使用数据的仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentistics/agentistics 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-12 49 → 2026-12-11 49（+0）
+2026-11-13 49 → 2026-12-12 49（+0）
 
 
 ---

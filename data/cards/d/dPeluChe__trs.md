@@ -1,6 +1,6 @@
 # dPeluChe/trs
 
-⭐ 18 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 组织维护
 
 **压缩终端输出以降低 AI 编程 agent 的 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dPeluChe/trs 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 13 --> 19
     line [14, 15, 16, 18, 18]
 ```
 
-2026-11-12 14 → 2026-12-11 18（+4）
+2026-11-13 14 → 2026-12-12 18（+4）
 
 
 ---

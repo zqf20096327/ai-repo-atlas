@@ -1,6 +1,6 @@
 # microsoft/amplifier
 
-⭐ 3,128 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/amplifier) · [官网](https://microsoft.github.io/amplifier/) · 组织维护
+⭐ 3,128 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/amplifier) · [官网](https://microsoft.github.io/amplifier/) · 组织维护
 
 **面向个人创意、项目与日常工作的 AI 工作区**
 
@@ -43,12 +43,12 @@ Microsoft 出品的 AI 工作区应用，定位为承载用户想法、项目与
 ```mermaid
 xychart-beta
     title "microsoft/amplifier 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-12"]
     y-axis "stars" 3124 --> 3129
     line [3125, 3128, 3128]
 ```
 
-2026-12-04 3,125 → 2026-12-11 3,128（+3）
+2026-12-04 3,125 → 2026-12-12 3,128（+3）
 
 
 ---

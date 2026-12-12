@@ -1,6 +1,6 @@
 # Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning) · [官网](https://huggingface.co/spaces/Mattral/induction-circuit-stability) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning) · [官网](https://huggingface.co/spaces/Mattral/induction-circuit-stability) · 个人维护
 
 **研究论文仓库：追踪微调下归纳头电路的稳定性变化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 12 --> 16
-    line [15, 13, 13]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 11 --> 16
+    line [15, 13, 12]
 ```
 
-2026-11-12 15 → 2026-12-11 13（-2）
+2026-11-13 15 → 2026-12-12 12（-3）
 
 
 ---

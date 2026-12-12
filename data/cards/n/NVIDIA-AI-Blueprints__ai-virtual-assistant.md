@@ -1,6 +1,6 @@
 # NVIDIA-AI-Blueprints/ai-virtual-assistant
 
-⭐ 285 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/ai-virtual-assistant) · [官网](https://build.nvidia.com/nvidia/ai-virtual-assistant-for-customer-service) · 组织维护
+⭐ 284 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/ai-virtual-assistant) · [官网](https://build.nvidia.com/nvidia/ai-virtual-assistant-for-customer-service) · 组织维护
 
 **面向客服的 AI 虚拟助手参考蓝图（NVIDIA NIM + RAG）**
 
@@ -46,12 +46,12 @@ NVIDIA AI Blueprint 系列的客服虚拟助手参考方案：基于 NIM 微服�
 ```mermaid
 xychart-beta
     title "NVIDIA-AI-Blueprints/ai-virtual-assistant 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 283 --> 286
-    line [284, 285, 285]
+    line [284, 285, 284]
 ```
 
-2026-11-12 284 → 2026-12-11 285（+1）
+2026-11-13 284 → 2026-12-12 284（+0）
 
 
 ---

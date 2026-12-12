@@ -1,6 +1,6 @@
 # GitHamza0206/simba
 
-⭐ 1,546 · TypeScript · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/GitHamza0206/simba) · [官网](https://simba.mintlify.app) · 个人维护
+⭐ 1,547 · TypeScript · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/GitHamza0206/simba) · [官网](https://simba.mintlify.app) · 个人维护
 
 **开源自托管 AI 客服助手，内置评估与监控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GitHamza0206/simba 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 1543 --> 1547
-    line [1546, 1545, 1544, 1546, 1546]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 1543 --> 1548
+    line [1546, 1545, 1544, 1546, 1547]
 ```
 
-2026-11-12 1,546 → 2026-12-11 1,546（+0）
+2026-11-13 1,546 → 2026-12-12 1,547（+1）
 
 
 ---

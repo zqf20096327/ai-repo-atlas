@@ -1,6 +1,6 @@
 # cetra-ai/cetra
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/cetra-ai/cetra) · [官网](https://cetra.sh/) · 组织维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/cetra-ai/cetra) · [官网](https://cetra.sh/) · 组织维护
 
 **自托管 LLM 与 AI agent 可观测性平台（单 Rust 二进制）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cetra-ai/cetra 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 5（+2）
 
 
 ---

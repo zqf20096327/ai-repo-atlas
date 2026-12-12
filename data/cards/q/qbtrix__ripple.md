@@ -1,6 +1,6 @@
 # qbtrix/ripple
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/qbtrix/ripple) · [官网](https://ripple.pocketpaw.xyz) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/qbtrix/ripple) · [官网](https://ripple.pocketpaw.xyz) · 组织维护
 
 **生成式 UI 引擎：模型输出 JSON spec，边流式边渲染成可用界面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qbtrix/ripple 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 14 --> 23
-    line [15, 17, 18, 21, 22, 22]
+    title "qbtrix/ripple 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 21, 22, 22]
 ```
 
-2026-11-12 15 → 2026-12-11 22（+7）
+2026-11-13 17 → 2026-12-12 22（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # denfry/claude-skills
 
-⭐ 11 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/denfry/claude-skills) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/denfry/claude-skills) · 个人维护
 
 **为 Claude Code 与 claude.ai 提供的 token 效率技能集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "denfry/claude-skills 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-06 10 → 2026-12-11 11（+1）
+2026-12-06 10 → 2026-12-12 11（+1）
 
 
 ---

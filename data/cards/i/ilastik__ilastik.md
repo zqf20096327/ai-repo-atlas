@@ -1,6 +1,6 @@
 # ilastik/ilastik
 
-⭐ 422 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ilastik/ilastik) · [官网](https://ilastik.org) · 组织维护
+⭐ 423 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ilastik/ilastik) · [官网](https://ilastik.org) · 组织维护
 
 **交互式机器学习工具：生物图像的分割、分类、追踪与计数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ilastik/ilastik 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 418 --> 423
-    line [419, 420, 419, 421, 422, 422]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 418 --> 424
+    line [419, 420, 419, 421, 422, 423]
 ```
 
-2026-11-12 419 → 2026-12-11 422（+3）
+2026-11-13 419 → 2026-12-12 423（+4）
 
 
 ---

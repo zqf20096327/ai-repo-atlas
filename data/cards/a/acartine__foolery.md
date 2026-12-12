@@ -1,6 +1,6 @@
 # acartine/foolery
 
-⭐ 60 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/acartine/foolery) · [官网](https://thecartine.substack.com/p/foolery-04?r=1rb8nt&triedRedirect=true) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/acartine/foolery) · [官网](https://thecartine.substack.com/p/foolery-04?r=1rb8nt&triedRedirect=true) · 个人维护
 
 **键盘优先的多 Agent 软件工作编排 Web UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "acartine/foolery 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-12 60 → 2026-12-11 60（+0）
+2026-11-13 60 → 2026-12-12 61（+1）
 
 
 ---

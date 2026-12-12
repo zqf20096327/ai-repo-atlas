@@ -1,6 +1,6 @@
 # DraconDev/pi-goal-list-loop-audit
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DraconDev/pi-goal-list-loop-audit) · [官网](https://pi.dev/packages/pi-goal-list-loop-audit) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DraconDev/pi-goal-list-loop-audit) · [官网](https://pi.dev/packages/pi-goal-list-loop-audit) · 个人维护
 
 **为 Pi 编码 agent 提供目标监督、独立审计与中断恢复的扩展**
 
@@ -47,12 +47,12 @@ GLLA 是 Pi 编码 agent 的扩展包，把长期工作转为受监督流程：�
 ```mermaid
 xychart-beta
     title "DraconDev/pi-goal-list-loop-audit 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-22", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-22", "2026-11-23", "2026-12-12"]
     y-axis "stars" 27 --> 32
     line [28, 29, 30, 31, 31]
 ```
 
-2026-11-12 28 → 2026-12-11 31（+3）
+2026-11-13 28 → 2026-12-12 31（+3）
 
 
 ---

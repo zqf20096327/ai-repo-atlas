@@ -1,6 +1,6 @@
 # EliranG/claude-duet
 
-⭐ 171 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/EliranG/claude-duet) · [官网](https://www.npmjs.com/package/claude-duet) · 个人维护
+⭐ 172 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/EliranG/claude-duet) · [官网](https://www.npmjs.com/package/claude-duet) · 个人维护
 
 **双人实时共享 Claude Code 会话的 P2P 加密协作 CLI 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "EliranG/claude-duet 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 160 --> 172
-    line [161, 163, 164, 165, 166, 167, 168, 169, 170, 171, 171]
+    title "EliranG/claude-duet 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 162 --> 173
+    line [163, 164, 165, 166, 167, 168, 169, 170, 171, 172]
 ```
 
-2026-11-12 161 → 2026-12-11 171（+10）
+2026-11-13 163 → 2026-12-12 172（+9）
 
 
 ---

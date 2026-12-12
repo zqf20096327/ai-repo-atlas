@@ -1,6 +1,6 @@
 # ashishpatel26/agent-harness-engineering-pattern
 
-⭐ 8 · HTML · 推送 2026-10-27 · [GitHub](https://github.com/ashishpatel26/agent-harness-engineering-pattern) · [官网](https://ashishpatel26.github.io/agent-harness-engineering-pattern/) · 个人维护
+⭐ 9 · HTML · 推送 2026-10-27 · [GitHub](https://github.com/ashishpatel26/agent-harness-engineering-pattern) · [官网](https://ashishpatel26.github.io/agent-harness-engineering-pattern/) · 个人维护
 
 **agent 运行框架工程模式知识仓库**
 
@@ -39,12 +39,12 @@
 ```mermaid
 xychart-beta
     title "ashishpatel26/agent-harness-engineering-pattern 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 7 --> 10
-    line [9, 8, 8]
+    line [9, 8, 9]
 ```
 
-2026-11-12 9 → 2026-12-11 8（-1）
+2026-11-13 9 → 2026-12-12 9（+0）
 
 
 ---

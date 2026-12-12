@@ -1,6 +1,6 @@
 # AdvisorPraise/FormAI-Coach-Elevate
 
-⭐ 87 · 推送 2026-12-10 · [GitHub](https://github.com/AdvisorPraise/FormAI-Coach-Elevate) · 组织维护
+⭐ 85 · 推送 2026-12-10 · [GitHub](https://github.com/AdvisorPraise/FormAI-Coach-Elevate) · 组织维护
 
 **给开发者与自托管者的健身动作轨迹预测引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdvisorPraise/FormAI-Coach-Elevate 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 84 --> 88
+    line [87, 85]
 ```
 
-2026-12-10 87 → 2026-12-11 87（+0）
+2026-12-10 87 → 2026-12-12 85（-2）
 
 
 ---

@@ -46,12 +46,12 @@ Rust 编写的 Mixture-of-Experts 推理基础设施：将专家分片（expert 
 ```mermaid
 xychart-beta
     title "antonygiomarxdev/synapse 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-12 12 → 2026-12-11 11（-1）
+2026-11-13 12 → 2026-12-12 11（-1）
 
 
 ---

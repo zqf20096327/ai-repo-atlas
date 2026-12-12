@@ -1,6 +1,6 @@
 # ml4t/models
 
-⭐ 26 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ml4t/models) · [官网](https://www.ml4trading.io/docs/models/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ml4t/models) · [官网](https://www.ml4trading.io/docs/models/) · 组织维护
 
 **面向实证资产定价与组合学习的金融专用模型库**
 
@@ -45,12 +45,12 @@ Python 库，为量化金融研究提供论文复现级模型族：潜在因子�
 ```mermaid
 xychart-beta
     title "ml4t/models 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-21", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 19 --> 27
-    line [20, 21, 22, 24, 26, 26]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-21", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 19 --> 28
+    line [20, 21, 22, 24, 26, 27]
 ```
 
-2026-11-12 20 → 2026-12-11 26（+6）
+2026-11-13 20 → 2026-12-12 27（+7）
 
 
 ---

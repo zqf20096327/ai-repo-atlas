@@ -44,13 +44,13 @@ TypeScript 编写的 Slack 应用，通过 Socket Mode 将 Anthropic Claude Agen
 
 ```mermaid
 xychart-beta
-    title "Innei/Kagura 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    title "Innei/Kagura 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
 ```
 
-2026-11-12 55 → 2026-12-11 56（+1）
+2026-11-13 56 → 2026-12-12 56（+0）
 
 
 ---

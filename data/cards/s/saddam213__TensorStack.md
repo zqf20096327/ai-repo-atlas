@@ -1,6 +1,6 @@
 # saddam213/TensorStack
 
-⭐ 51 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/saddam213/TensorStack) · [官网](https://www.tensorstack.ai) · 个人维护
+⭐ 51 · C# · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/saddam213/TensorStack) · [官网](https://www.tensorstack.ai) · 个人维护
 
 **给 .NET 开发者在 Windows 上做本地 AI 应用的模块化 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "saddam213/TensorStack 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 44 --> 52
-    line [45, 46, 48, 49, 50, 51, 51]
+    title "saddam213/TensorStack 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 45 --> 52
+    line [46, 48, 49, 50, 51, 51]
 ```
 
-2026-11-12 45 → 2026-12-11 51（+6）
+2026-11-13 46 → 2026-12-12 51（+5）
 
 
 ---

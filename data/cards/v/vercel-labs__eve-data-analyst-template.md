@@ -1,6 +1,6 @@
 # vercel-labs/eve-data-analyst-template
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vercel-labs/eve-data-analyst-template) · [官网](https://vercel.com/templates/other/eve-data-analyst) · 组织维护
 
 **基于 eve 的 Slack 数据分析 Agent 模板，用自然语言查询 Postgres**
 
@@ -11,7 +11,7 @@ Vercel 提供的 Agent 模板：在 Slack 中 @机器人提问（如上月 MRR�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ Vercel 提供的 Agent 模板：在 Slack 中 @机器人提问（如上月 MRR�
 
 ```mermaid
 xychart-beta
-    title "vercel-labs/eve-data-analyst-template 星数(近 5 点)"
-    x-axis ["2026-10-23", "2026-10-24", "2026-11-08", "2026-11-20", "2026-11-25"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 7, 8, 8]
+    title "vercel-labs/eve-data-analyst-template 星数(近 4 点)"
+    x-axis ["2026-10-24", "2026-11-08", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 4 --> 11
+    line [5, 7, 8, 10]
 ```
 
-2026-10-23 4 → 2026-11-25 8（+4）
+2026-10-24 5 → 2026-12-12 10（+5）
 
 
 ---

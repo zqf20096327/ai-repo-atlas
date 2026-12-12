@@ -1,10 +1,10 @@
 # kyegomez/swarms
 
-⭐ 7,433 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护 · 中文 README
+⭐ 7,439 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护 · 中文 README
 
-**面向企业的多智能体编排框架：构建、部署与扩展 swarm 系统**
+**企业级多智能体编排 Python 框架：构建部署多 Agent 系统**
 
-Swarms 是一个 Python 多智能体编排框架，提供 Agent（LLM+工具+内存）基础构件与多种预置多智能体架构：SequentialWorkflow、ConcurrentWorkflow、GraphWorkflow（DAG）、MixtureOfAgents、GroupChat、HierarchicalSwarm、HeavySwarm 等，共 60+ 种结构。支持 MCP 集成（接入 MCP 服务器取工具，或经 MCPDeployer 将 agent 反向暴露为带鉴权的 MCP server）、AutoSwarmBuilder 按任务描述自动生成 agent 团队、自定义 Social Algorithms。通过 pip 或 Docker 分发，运行需配置各家模型 API key。
+Swarms 是一个 Python 多智能体编排框架，用户通过 Agent 类创建由 LLM、工具与记忆构成的自主智能体，再以 SequentialWorkflow、ConcurrentWorkflow、GraphWorkflow、HierarchicalSwarm 等多种预置结构组合运行，README 称共有 60+ 种结构。支持 MCP 集成（作为客户端取工具，或经 MCPDeployer 将 Agent 发布为 MCP 服务器）、max_loops=auto 自主循环、AutoSwarmBuilder 从任务描述自动生成智能体团队。经 pip、源码或 Docker 镜像安装，模型调用需配置 OpenAI/Anthropic/Groq 等 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Swarms 是一个 Python 多智能体编排框架，提供 Agent（LLM+工具+内
 
 ## 能力要点
 
-- 60+ 预置多智能体架构（顺序/并发/DAG/层级/群聊等）
-- MCP 双向集成：接入 MCP 工具服务器，或用 MCPDeployer 将 agent 发布为 MCP server
-- AutoSwarmBuilder 从任务描述自动生成 agent、提示词与工作流
-- swarms[fast] 可选加速：LLM 网关与 rustworkx 图后端
+- 10 种预置多智能体编排结构（顺序/并发/DAG/层级/群聊等），另有 60+ 种可用
+- MCP 双向集成：Agent 可接入 MCP 服务器取工具，也可经 MCPDeployer 发布为带鉴权的 MCP 服务器
+- AutoSwarmBuilder 从任务描述自动生成 Agent、提示词与工作流
+- 提供 llms.txt 与 Docs MCP server 供 AI 编码助手检索文档
 
 ## 适用场景
 
-- 将研究、写作等多角色 agent 串成流水线生成报告
-- 批量并行处理高吞吐任务（ConcurrentWorkflow）
-- 用层级式 director/worker 结构做项目分解与任务分发
-- 把已有 agent 发布为 MCP server 供其他系统调用
+- 将研究员、写手等多个 Agent 串成顺序工作流生成报告
+- 用 DAG 或并发结构编排高吞吐的批量分析任务
+- 把已有 Agent 发布为 MCP 服务供其他 Agent 调用
+- 从任务描述快速自动生成一套多 Agent 团队做原型
 
 ## 场景标签
 
@@ -39,20 +39,21 @@ Swarms 是一个 Python 多智能体编排框架，提供 Agent（LLM+工具+内
 ## 证据(README 行号)
 
 > L37: > Swarms, The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework
+> L39: Build, deploy, and scale high-performance multi-agent systems with Swarms Python, a fast, flexible, and optimized a
 > L163: `swarms` provides a variety of powerful, pre-built multi-agent architectures enabling you to orchestrate agents in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kyegomez/swarms 星数(近 24 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 7366 --> 7439
-    line [7372, 7375, 7378, 7382, 7383, 7386, 7389, 7387, 7388, 7387, 7388, 7394, 7400, 7404, 7407, 7408, 7414, 7417, 7422, 7423, 7426, 7428, 7433, 7433]
+    title "kyegomez/swarms 星数(近 23 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7369 --> 7445
+    line [7375, 7378, 7382, 7383, 7386, 7389, 7387, 7388, 7387, 7388, 7394, 7400, 7404, 7407, 7408, 7414, 7417, 7422, 7423, 7426, 7428, 7433, 7439]
 ```
 
-2026-11-12 7,372 → 2026-12-11 7,433（+61）
+2026-11-13 7,375 → 2026-12-12 7,439（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `c50a2abb5944` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `014fca3626fe` · [字段定义](../../DATASET.md)*

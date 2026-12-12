@@ -1,6 +1,6 @@
 # slng-ai/unmute
 
-⭐ 30 · Go · MIT · 推送 2026-10-20 · [GitHub](https://github.com/slng-ai/unmute) · [官网](https://unmute.ai) · 组织维护
+⭐ 31 · Go · MIT · 推送 2026-10-20 · [GitHub](https://github.com/slng-ai/unmute) · [官网](https://unmute.ai) · 组织维护
 
 **语音 agent 编译器：用 YAML 声明，编译为 Pipecat/LiveKit 等运行时代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "slng-ai/unmute 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

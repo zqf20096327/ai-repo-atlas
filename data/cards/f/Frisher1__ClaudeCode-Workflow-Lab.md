@@ -1,6 +1,6 @@
 # Frisher1/ClaudeCode-Workflow-Lab
 
-⭐ 115 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Frisher1/ClaudeCode-Workflow-Lab) · 个人维护
+⭐ 115 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/Frisher1/ClaudeCode-Workflow-Lab) · 个人维护
 
 **面向 AI 系统的对抗性验证框架：预算约束验证环 + 15 章课程与 14 个实验**
 
@@ -45,12 +45,12 @@ AdversarialFlow Engine 是一个测试与验证框架及配套工具包，将测
 ```mermaid
 xychart-beta
     title "Frisher1/ClaudeCode-Workflow-Lab 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 114 --> 117
     line [116, 115, 115]
 ```
 
-2026-11-12 116 → 2026-12-11 115（-1）
+2026-11-13 116 → 2026-12-12 115（-1）
 
 
 ---

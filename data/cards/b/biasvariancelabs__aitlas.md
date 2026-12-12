@@ -46,12 +46,12 @@ AiTLAS（Artificial Intelligence Toolbox for Earth Observation）提供用于卫
 ```mermaid
 xychart-beta
     title "biasvariancelabs/aitlas 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 231 --> 235
     line [232, 234, 234]
 ```
 
-2026-11-12 232 → 2026-12-11 234（+2）
+2026-11-13 232 → 2026-12-12 234（+2）
 
 
 ---

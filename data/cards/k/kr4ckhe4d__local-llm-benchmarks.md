@@ -1,6 +1,6 @@
 # kr4ckhe4d/local-llm-benchmarks
 
-⭐ 21 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kr4ckhe4d/local-llm-benchmarks) · [官网](https://covfefe.au/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kr4ckhe4d/local-llm-benchmarks) · [官网](https://covfefe.au/) · 个人维护
 
 **AMD RDNA4 显卡上 llama.cpp 本地 LLM 实测基准记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kr4ckhe4d/local-llm-benchmarks 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-06", "2026-12-12"]
     y-axis "stars" 17 --> 22
     line [18, 19, 21, 21]
 ```
 
-2026-11-12 18 → 2026-12-11 21（+3）
+2026-11-13 18 → 2026-12-12 21（+3）
 
 
 ---

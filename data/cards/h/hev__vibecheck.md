@@ -45,12 +45,12 @@ vibecheck 是一个用 npm 安装的命令行 agent 评测框架：以 YAML DSL 
 ```mermaid
 xychart-beta
     title "hev/vibecheck 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

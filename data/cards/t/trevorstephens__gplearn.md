@@ -1,6 +1,6 @@
 # trevorstephens/gplearn
 
-⭐ 1,902 · Python · BSD-3-Clause · 推送 2026-08-14 · [GitHub](https://github.com/trevorstephens/gplearn) · [官网](http://gplearn.readthedocs.io/) · 个人维护
+⭐ 1,901 · Python · BSD-3-Clause · 推送 2026-08-14 · [GitHub](https://github.com/trevorstephens/gplearn) · [官网](http://gplearn.readthedocs.io/) · 个人维护
 
 **Python 遗传编程库：面向符号回归与二分类**
 
@@ -44,13 +44,13 @@ gplearn 用 Python 实现遗传编程（GP），刻意限定于符号回归问�
 
 ```mermaid
 xychart-beta
-    title "trevorstephens/gplearn 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 1896 --> 1903
-    line [1897, 1899, 1898, 1899, 1900, 1901, 1902, 1902]
+    title "trevorstephens/gplearn 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 1897 --> 1903
+    line [1899, 1898, 1899, 1900, 1901, 1902, 1901]
 ```
 
-2026-11-12 1,897 → 2026-12-11 1,902（+5）
+2026-11-13 1,899 → 2026-12-12 1,901（+2）
 
 
 ---

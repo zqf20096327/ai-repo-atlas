@@ -1,6 +1,6 @@
 # deeptelar/telar
 
-⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/deeptelar/telar) · [官网](https://deeptelar.github.io/telar/) · 个人维护
+⭐ 16 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/deeptelar/telar) · [官网](https://deeptelar.github.io/telar/) · 个人维护
 
 **Kotlin 多平台 AI agent 与工作流框架：类型化图编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deeptelar/telar 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-12 14 → 2026-12-11 15（+1）
+2026-11-13 14 → 2026-12-12 16（+2）
 
 
 ---

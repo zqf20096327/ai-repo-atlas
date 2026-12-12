@@ -1,6 +1,6 @@
 # cognisrun/mnemory
 
-⭐ 288 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/cognisrun/mnemory) · 组织维护
+⭐ 288 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/cognisrun/mnemory) · 组织维护
 
 **自托管的 AI agent 长期记忆 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cognisrun/mnemory 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 287 --> 289
     line [288, 288]
 ```
 
-2026-12-10 288 → 2026-12-11 288（+0）
+2026-12-10 288 → 2026-12-12 288（+0）
 
 
 ---

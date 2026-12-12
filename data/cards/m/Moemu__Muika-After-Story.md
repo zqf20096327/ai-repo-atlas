@@ -1,6 +1,6 @@
 # Moemu/Muika-After-Story
 
-⭐ 13 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/Moemu/Muika-After-Story) · [官网](https://mas.snowy.moe) · 组织维护 · 中文 README
+⭐ 13 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/Moemu/Muika-After-Story) · [官网](https://mas.snowy.moe) · 组织维护 · 中文 README
 
 **基于情感状态机与事件循环的拟角色 LLM 聊天机器人框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Moemu/Muika-After-Story 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "Moemu/Muika-After-Story 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

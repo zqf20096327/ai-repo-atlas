@@ -1,6 +1,6 @@
 # 4paradigm/phanthymotus
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/4paradigm/phanthymotus) · [官网](https://motus.phanthy.com/) · 组织维护 · 中文 README
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/4paradigm/phanthymotus) · [官网](https://motus.phanthy.com/) · 组织维护 · 中文 README
 
 **给具身 AI 智能体提供感知-决策-执行框架的平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "4paradigm/phanthymotus 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-12"]
     y-axis "stars" 53 --> 62
     line [54, 55, 56, 57, 59, 60, 61, 61]
 ```
 
-2026-11-12 54 → 2026-12-11 61（+7）
+2026-11-13 54 → 2026-12-12 61（+7）
 
 
 ---

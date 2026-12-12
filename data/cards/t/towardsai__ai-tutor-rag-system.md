@@ -1,6 +1,6 @@
 # towardsai/ai-tutor-rag-system
 
-⭐ 244 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/towardsai/ai-tutor-rag-system) · [官网](https://academy.towardsai.net/courses/beginner-to-advanced-llm-dev) · 组织维护
+⭐ 243 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/towardsai/ai-tutor-rag-system) · [官网](https://academy.towardsai.net/courses/beginner-to-advanced-llm-dev) · 组织维护
 
 **RAG 课程配套 Jupyter 教学笔记本合集**
 
@@ -44,12 +44,12 @@ Towards AI 的 'From Beginner to LLM Developer' 课程仓库，内容为一组 J
 ```mermaid
 xychart-beta
     title "towardsai/ai-tutor-rag-system 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 243 --> 245
-    line [244, 244]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 242 --> 245
+    line [244, 243]
 ```
 
-2026-11-12 244 → 2026-12-11 244（+0）
+2026-11-13 244 → 2026-12-12 243（-1）
 
 
 ---

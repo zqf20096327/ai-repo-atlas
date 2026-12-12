@@ -1,6 +1,6 @@
 # grafana/o11y-bench
 
-⭐ 82 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/grafana/o11y-bench) · [官网](https://o11ybench.ai/) · 组织维护
+⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/grafana/o11y-bench) · [官网](https://o11ybench.ai/) · 组织维护
 
 **基于 Harbor 的可观测性 LLM agent 开源基准评测套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "grafana/o11y-bench 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-21", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 77 --> 83
-    line [78, 80, 81, 82, 82]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-21", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 77 --> 85
+    line [78, 80, 81, 82, 84]
 ```
 
-2026-11-12 78 → 2026-12-11 82（+4）
+2026-11-13 78 → 2026-12-12 84（+6）
 
 
 ---

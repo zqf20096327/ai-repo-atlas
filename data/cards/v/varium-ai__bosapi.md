@@ -1,6 +1,6 @@
 # varium-ai/bosapi
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/varium-ai/bosapi) · [官网](https://bosapi.net/) · 组织维护
 
 **自托管 AI 网关：团队模型访问控制、内容检查与用量核算**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "varium-ai/bosapi 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-27", "2026-12-05", "2026-12-09"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-11", "2026-11-27", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 1 --> 34
+    line [3, 4, 5, 32]
 ```
 
-2026-11-10 3 → 2026-12-09 5（+2）
+2026-11-11 3 → 2026-12-12 32（+29）
 
 
 ---

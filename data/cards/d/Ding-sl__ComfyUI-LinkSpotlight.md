@@ -1,6 +1,6 @@
 # Ding-sl/ComfyUI-LinkSpotlight
 
-⭐ 20 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Ding-sl/ComfyUI-LinkSpotlight) · [官网](https://www.patreon.com/Dingsl) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Ding-sl/ComfyUI-LinkSpotlight) · [官网](https://www.patreon.com/Dingsl) · 个人维护
 
 **ComfyUI 前端扩展：一键高亮选中节点相关连线，隐藏其余连线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ding-sl/ComfyUI-LinkSpotlight 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-12 19 → 2026-12-11 20（+1）
+2026-11-13 19 → 2026-12-12 21（+2）
 
 
 ---

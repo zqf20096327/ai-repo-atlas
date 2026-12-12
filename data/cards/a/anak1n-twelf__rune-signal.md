@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-signal
 
-⭐ 9 · Luau · MIT · 推送 2026-12-05 · [GitHub](https://github.com/anak1n-twelf/rune-signal) · 个人维护
+⭐ 10 · Luau · MIT · 推送 2026-12-05 · [GitHub](https://github.com/anak1n-twelf/rune-signal) · 个人维护
 
 **OpenCode Rune 插件：在首页与新会话页展示用量、节奏与点阵动效**
 
@@ -46,12 +46,12 @@ Signal 是 OpenCode Rune 宿主应用的插件，在 Home 会话列表上方与�
 ```mermaid
 xychart-beta
     title "anak1n-twelf/rune-signal 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-12-06 8 → 2026-12-11 9（+1）
+2026-12-06 8 → 2026-12-12 10（+2）
 
 
 ---

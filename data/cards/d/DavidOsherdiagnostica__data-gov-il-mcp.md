@@ -45,12 +45,12 @@ TypeScript 实现的 Model Context Protocol 服务器，通过官方 CKAN API �
 ```mermaid
 xychart-beta
     title "DavidOsherdiagnostica/data-gov-il-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-12 111 → 2026-12-11 111（+0）
+2026-11-13 111 → 2026-12-12 111（+0）
 
 
 ---

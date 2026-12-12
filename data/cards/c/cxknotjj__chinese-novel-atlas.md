@@ -1,6 +1,6 @@
 # cxknotjj/chinese-novel-atlas
 
-⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cxknotjj/chinese-novel-atlas) · [官网](https://deerfect.me/chinese-novel-atlas/demo/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cxknotjj/chinese-novel-atlas) · [官网](https://deerfect.me/chinese-novel-atlas/demo/) · 个人维护 · 中文 README
 
 **把长篇网文拆成可按阅读进度截断、不剧透的小说设定地图集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cxknotjj/chinese-novel-atlas 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6, 6]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 6, 7]
 ```
 
-2026-12-07 3 → 2026-12-11 6（+3）
+2026-12-07 3 → 2026-12-12 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide
 
-⭐ 29 · 推送 2026-12-07 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 45 · 推送 2026-12-07 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向内容创作者的 CoreGold 虚拟卡注册与绑卡操作指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 31
-    line [5, 29, 29]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1 --> 49
+    line [5, 29, 45]
 ```
 
-2026-12-09 5 → 2026-12-11 29（+24）
+2026-12-09 5 → 2026-12-12 45（+40）
 
 
 ---

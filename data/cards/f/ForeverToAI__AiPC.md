@@ -1,6 +1,6 @@
 # ForeverToAI/AiPC
 
-⭐ 42 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/ForeverToAI/AiPC) · [官网](https://aipc.sysik.mom) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 通过 MCP 获得真实 PC 控制能力的本地服务**
 
@@ -11,7 +11,7 @@ AiPC 是本地服务加控制台工具，通过 MCP（Model Context Protocol）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

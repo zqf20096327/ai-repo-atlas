@@ -1,6 +1,6 @@
 # samuelrms/omni-ai-cli
 
-⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/samuelrms/omni-ai-cli) · [官网](https://omni.samuelramos.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code/Codex/OpenRouter 等多工具接入统一终端聊天并按成本路由的 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/mscclpp
 
-⭐ 579 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/mscclpp) · [官网](https://microsoft.github.io/mscclpp/) · 组织维护
+⭐ 581 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/mscclpp) · [官网](https://microsoft.github.io/mscclpp/) · 组织维护
 
 **面向分布式 GPU 应用的 GPU 驱动通信栈，供 AI 系统集成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/mscclpp 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 571 --> 580
-    line [572, 575, 576, 577, 578, 579, 579]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 571 --> 582
+    line [572, 575, 576, 577, 578, 579, 581]
 ```
 
-2026-11-12 572 → 2026-12-11 579（+7）
+2026-11-13 572 → 2026-12-12 581（+9）
 
 
 ---

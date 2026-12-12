@@ -1,6 +1,6 @@
 # poloclub/wordflow
 
-⭐ 274 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/poloclub/wordflow) · [官网](https://poloclub.github.io/wordflow/) · 组织维护
+⭐ 276 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/poloclub/wordflow) · [官网](https://poloclub.github.io/wordflow/) · 组织维护
 
 **社交化 AI 写作助手：运行提示词、分享提示词社区**
 
@@ -46,12 +46,12 @@ Wordflow 是面向写作用户的 Web 端 AI 助手，支持存储与运行提�
 ```mermaid
 xychart-beta
     title "poloclub/wordflow 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 272 --> 275
-    line [273, 274, 274]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 272 --> 277
+    line [273, 274, 276]
 ```
 
-2026-11-12 273 → 2026-12-11 274（+1）
+2026-11-13 273 → 2026-12-12 276（+3）
 
 
 ---

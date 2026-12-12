@@ -1,6 +1,6 @@
 # cluster1900/apexo-code
 
-⭐ 263 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cluster1900/apexo-code) · 个人维护
+⭐ 263 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cluster1900/apexo-code) · 个人维护
 
 **开源通用编码 agent，提供终端/Web/桌面三端界面**
 
@@ -45,13 +45,13 @@ Apexo 是一个通用编码 agent，由本地 agent 运行时统一驱动终端 
 
 ```mermaid
 xychart-beta
-    title "cluster1900/apexo-code 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 258 --> 308
-    line [304, 303, 292, 287, 262, 263, 263]
+    title "cluster1900/apexo-code 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 258 --> 307
+    line [303, 292, 287, 262, 263, 263]
 ```
 
-2026-11-12 304 → 2026-12-11 263（-41）
+2026-11-13 303 → 2026-12-12 263（-40）
 
 
 ---

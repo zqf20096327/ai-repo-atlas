@@ -1,6 +1,6 @@
 # Deep-Spark/DeepSparkHub
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
 
 **面向智能计算场景的开源算法与模型库目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Deep-Spark/DeepSparkHub 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-12 76 → 2026-12-11 76（+0）
+2026-11-13 76 → 2026-12-12 76（+0）
 
 
 ---

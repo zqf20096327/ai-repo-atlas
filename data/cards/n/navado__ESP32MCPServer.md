@@ -1,6 +1,6 @@
 # navado/ESP32MCPServer
 
-⭐ 68 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/navado/ESP32MCPServer) · 个人维护
+⭐ 69 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/navado/ESP32MCPServer) · 个人维护
 
 **让 AI 助手经 MCP 读取 ESP32 传感器与总线数据的固件服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "navado/ESP32MCPServer 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68, 68]
+    title "navado/ESP32MCPServer 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 65 --> 70
+    line [66, 67, 68, 69]
 ```
 
-2026-11-12 65 → 2026-12-11 68（+3）
+2026-11-13 66 → 2026-12-12 69（+3）
 
 
 ---

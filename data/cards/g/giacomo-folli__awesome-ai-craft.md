@@ -1,6 +1,6 @@
 # giacomo-folli/awesome-ai-craft
 
-⭐ 11 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/giacomo-folli/awesome-ai-craft) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/giacomo-folli/awesome-ai-craft) · 个人维护
 
 **AI 净室逆向重实现软件产品的策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "giacomo-folli/awesome-ai-craft 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 7, 8, 9, 10, 11, 11]
+    title "giacomo-folli/awesome-ai-craft 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-12 5 → 2026-12-11 11（+6）
+2026-11-13 6 → 2026-12-12 12（+6）
 
 
 ---

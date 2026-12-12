@@ -1,6 +1,6 @@
 # OoneBreath/project-brain
 
-⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OoneBreath/project-brain) · [官网](https://fixflex.co.uk/project-brain.html) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OoneBreath/project-brain) · [官网](https://fixflex.co.uk/project-brain.html) · 个人维护
 
 **给 AI 编程 agent 的持久化项目记忆：Markdown 地图+索引**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OoneBreath/project-brain 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 13 → 2026-12-12 14（+1）
 
 
 ---

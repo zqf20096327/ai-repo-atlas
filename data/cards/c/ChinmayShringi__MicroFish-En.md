@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChinmayShringi/MicroFish-En 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 149 --> 155
-    line [150, 151, 154, 154]
+    title "ChinmayShringi/MicroFish-En 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 150 --> 155
+    line [151, 154, 154]
 ```
 
-2026-11-12 150 → 2026-12-11 154（+4）
+2026-11-13 151 → 2026-12-12 154（+3）
 
 
 ---

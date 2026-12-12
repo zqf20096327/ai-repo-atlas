@@ -1,6 +1,6 @@
 # wildsurfer/your-mail-mcp
 
-⭐ 21 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wildsurfer/your-mail-mcp) · [官网](https://github.com/wildsurfer/your-mail-mcp#readme) · 个人维护
+⭐ 21 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wildsurfer/your-mail-mcp) · [官网](https://github.com/wildsurfer/your-mail-mcp#readme) · 个人维护
 
 **只读 MCP 服务器：把 IMAP 邮件镜像到本地并供 AI 助手检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wildsurfer/your-mail-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-12 20 → 2026-12-11 21（+1）
+2026-11-13 20 → 2026-12-12 21（+1）
 
 
 ---

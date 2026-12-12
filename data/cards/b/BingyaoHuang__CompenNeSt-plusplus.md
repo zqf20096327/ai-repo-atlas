@@ -1,6 +1,6 @@
 # BingyaoHuang/CompenNeSt-plusplus
 
-⭐ 25 · Python · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/BingyaoHuang/CompenNeSt-plusplus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **投影仪补偿研究代码：端到端学习几何+光度校正**
 
@@ -11,7 +11,7 @@ TPAMI 2022 论文 CompenNeSt++ 的 PyTorch 实现，面向计算摄影与投影-
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # tenhkspark/langguard
 
-⭐ 21 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
 
 **让日语用户保持 LLM 输出为日文表记的检查与钩子工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tenhkspark/langguard 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 15 --> 22
     line [16, 20, 21, 21]
 ```
 
-2026-12-06 16 → 2026-12-11 21（+5）
+2026-12-06 16 → 2026-12-12 21（+5）
 
 
 ---

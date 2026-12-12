@@ -1,6 +1,6 @@
 # kaderkck/hewn-forge
 
-⭐ 116 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/kaderkck/hewn-forge) · 个人维护
+⭐ 116 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/kaderkck/hewn-forge) · 个人维护
 
 **对话输出塑形工具：按五种答案形态路由并纠正每轮漂移**
 
@@ -45,12 +45,12 @@ HEWN 定位为对话回答形态塑形系统：预定义 IR 检索、Prose+Code�
 ```mermaid
 xychart-beta
     title "kaderkck/hewn-forge 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 115 --> 117
     line [116, 116]
 ```
 
-2026-11-12 116 → 2026-12-11 116（+0）
+2026-11-13 116 → 2026-12-12 116（+0）
 
 
 ---

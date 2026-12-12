@@ -1,6 +1,6 @@
 # sugurutakahashi-1234/ai-chat-md-export
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sugurutakahashi-1234/ai-chat-md-export) · [官网](https://www.npmjs.com/package/ai-chat-md-export) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 ChatGPT/Claude 聊天记录导出为可读 Markdown 的离线 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # seehiong/eduvis
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/seehiong/eduvis) · [官网](https://seehiong.github.io/eduvis/showcase/) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/seehiong/eduvis) · [官网](https://seehiong.github.io/eduvis/showcase/) · 个人维护
 
 **课程感知的教育内容规范：教学中间表示、编译校验与 SVG 渲染**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/eduvis 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 26 --> 32
-    line [27, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 26 --> 33
+    line [27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-12 27 → 2026-12-11 31（+4）
+2026-11-13 27 → 2026-12-12 32（+5）
 
 
 ---

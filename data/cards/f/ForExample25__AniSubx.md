@@ -1,6 +1,6 @@
 # ForExample25/AniSubx
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/ForExample25/AniSubx) · 个人维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/ForExample25/AniSubx) · 个人维护
 
 **自托管 Web 应用：视频语音转波斯语字幕并 LLM 翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ForExample25/AniSubx 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 11 --> 22
-    line [12, 17, 21, 21]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 11 --> 23
+    line [12, 17, 21, 22]
 ```
 
-2026-11-12 12 → 2026-12-11 21（+9）
+2026-11-13 12 → 2026-12-12 22（+10）
 
 
 ---

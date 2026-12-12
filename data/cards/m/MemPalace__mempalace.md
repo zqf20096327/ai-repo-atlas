@@ -1,10 +1,10 @@
 # MemPalace/mempalace
 
-⭐ 60,892 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 60,904 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
-**本地优先的 AI 对话记忆存储与检索系统（MCP 服务器）**
+**本地优先的 AI 对话记忆系统：原样存储并语义检索历史**
 
-以逐字文本存储对话历史并用语义检索取回的本地记忆库，不做摘要或改写；索引按 wing/room/drawer 层级结构化以便范围化搜索。检索后端可插拔，默认 ChromaDB，另有 sqlite_exact、rust_exact、milvus、qdrant、pgvector。默认路径零 API 调用、数据不出本机。通过 uv/pipx/pip 安装 CLI，提供 Docker 镜像（含 GPU 变体需自行构建），以 MCP stdio 服务器接入 Claude Code 等客户端，含 47 个 MCP 工具、知识图谱、自动保存 hooks 与基准测试复现脚本。
+MemPalace 将用户的 AI 对话历史以原文形式存储并用语义检索，不摘要不改写；索引按人/项目（wings）、主题（rooms）分层（drawers），检索可按范围限定。检索后端可插拔，默认 ChromaDB，另支持 sqlite_exact、rust_exact、milvus、qdrant、pgvector。以 Python CLI、MCP stdio 服务器与 Docker 镜像分发，可接入 Claude Code 等 MCP 客户端。默认路径无需 API 调用，数据默认留在本地；Android 原生安装暂不支持，GPU 镜像仅 x86_64。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- 逐字存储+语义检索，raw 模式无 LLM、无 API key（LongMemEval R@5 96.6%）
-- 可插拔检索后端：ChromaDB 默认，另支持 Milvus/Qdrant/pgvector/SQLite/Rust 原生引擎
-- 47 个 MCP 工具与时间性知识图谱（本地 SQLite）
-- 为 Claude Code、Codex CLI、Cursor IDE 提供自动保存 hooks
+- 原文逐字存储加语义检索，默认路径无 API key、无 LLM 调用
+- 可插拔检索后端：ChromaDB 默认，另含 Milvus/Qdrant/pgvector 等
+- 通过 MCP stdio/HTTP 接入 Claude Code 等 MCP 客户端
+- 提供 GPU Docker 镜像（CUDA，x86_64-only）与 Rust 原生向量引擎
 
 ## 适用场景
 
-- 给 Claude Code 等编码 agent 加上跨会话长期记忆
-- 在本地离线环境存储并检索历史对话与项目文件
-- 团队共享记忆的 hub/客户端部署
+- 让编码 Agent 在回答前先检索过往会话记录
+- 团队共享一个记忆枢纽（shared-brain hub）
+- 把 Claude Code 会话历史按项目归档并可搜索
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: MemPalace stores your conversation history as verbatim text and retrieves
-> L264: 47 MCP tools cover palace reads/writes, knowledge-graph operations,
-> L199: For Claude Code, Gemini CLI, Antigravity,
+> L125: Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
+> L196: ChromaDB is the default and needs no configuration. MemPalace also ships a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MemPalace/mempalace 星数(近 25 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 60502 --> 60927
-    line [60537, 60549, 60556, 60568, 60578, 60597, 60607, 60628, 60642, 60648, 60661, 60674, 60698, 60730, 60743, 60756, 60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60892]
+    title "MemPalace/mempalace 星数(近 24 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 60514 --> 60939
+    line [60549, 60556, 60568, 60578, 60597, 60607, 60628, 60642, 60648, 60661, 60674, 60698, 60730, 60743, 60756, 60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904]
 ```
 
-2026-11-12 60,537 → 2026-12-11 60,892（+355）
+2026-11-13 60,549 → 2026-12-12 60,904（+355）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `a3a7e7e7727e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `441ac3486179` · [字段定义](../../DATASET.md)*

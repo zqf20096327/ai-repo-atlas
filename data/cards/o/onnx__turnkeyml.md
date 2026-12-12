@@ -1,6 +1,6 @@
 # onnx/turnkeyml
 
-⭐ 247 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/onnx/turnkeyml) · 组织维护
+⭐ 247 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/onnx/turnkeyml) · 组织维护
 
 **面向 ONNX 工作流的无代码 CLI 工具链**
 
@@ -45,12 +45,12 @@ TurnkeyML 提供 `turnkey` 命令行工具，用于发现 PyTorch 模型、将�
 ```mermaid
 xychart-beta
     title "onnx/turnkeyml 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-12-06", "2026-12-12"]
     y-axis "stars" 246 --> 249
     line [247, 248, 247, 247]
 ```
 
-2026-11-12 247 → 2026-12-11 247（+0）
+2026-11-13 247 → 2026-12-12 247（+0）
 
 
 ---

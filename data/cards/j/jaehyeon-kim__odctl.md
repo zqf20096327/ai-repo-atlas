@@ -1,6 +1,6 @@
 # jaehyeon-kim/odctl
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jaehyeon-kim/odctl) · [官网](https://jaehyeon.me/odctl) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jaehyeon-kim/odctl) · [官网](https://jaehyeon.me/odctl) · 个人维护
 
 **本地一键启动开源数据栈的 CLI：Docker Compose 编排大数据/MLOps 服务**
 
@@ -45,12 +45,12 @@ odctl 是一个命令行工具，用 Docker Compose 在本机运行 Kafka、Flin
 ```mermaid
 xychart-beta
     title "jaehyeon-kim/odctl 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

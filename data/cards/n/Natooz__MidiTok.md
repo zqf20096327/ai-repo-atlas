@@ -1,6 +1,6 @@
 # Natooz/MidiTok
 
-⭐ 911 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Natooz/MidiTok) · [官网](https://miditok.readthedocs.io/) · 个人维护
+⭐ 913 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Natooz/MidiTok) · [官网](https://miditok.readthedocs.io/) · 个人维护
 
 **面向深度学习的 MIDI/符号音乐分词 Python 库**
 
@@ -45,12 +45,12 @@ Python 库，将 MIDI 与 abc 文件转换为可输入 Transformer 等模型的 
 ```mermaid
 xychart-beta
     title "Natooz/MidiTok 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 906 --> 912
-    line [907, 908, 909, 908, 909, 910, 911, 911]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 906 --> 914
+    line [907, 908, 909, 908, 909, 910, 911, 913]
 ```
 
-2026-11-12 907 → 2026-12-11 911（+4）
+2026-11-13 907 → 2026-12-12 913（+6）
 
 
 ---

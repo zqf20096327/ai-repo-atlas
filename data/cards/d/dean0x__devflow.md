@@ -1,6 +1,6 @@
 # dean0x/devflow
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
 **Claude Code 的元工具框架：编入 agent 团队与工程流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dean0x/devflow 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
     y-axis "stars" 20 --> 24
     line [21, 23, 23]
 ```
 
-2026-11-12 21 → 2026-12-11 23（+2）
+2026-11-13 21 → 2026-12-12 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # SalesforceAIResearch/Elastic-Reasoning
 
-⭐ 51 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/SalesforceAIResearch/Elastic-Reasoning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让推理模型可伸缩的训练框架：思考与解答分阶段预算控制**
 
@@ -11,7 +11,7 @@ Salesforce AI Research 发布的可伸缩链式推理研究框架：将推理显
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

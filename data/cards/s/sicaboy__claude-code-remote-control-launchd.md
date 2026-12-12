@@ -1,6 +1,6 @@
 # sicaboy/claude-code-remote-control-launchd
 
-⭐ 4 · Shell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sicaboy/claude-code-remote-control-launchd) · 个人维护 · 中文 README
+⭐ 5 · Shell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sicaboy/claude-code-remote-control-launchd) · 个人维护 · 中文 README
 
 **把 Claude Code 远程控制常驻为 macOS launchd 后台服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sicaboy/claude-code-remote-control-launchd 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-12 4 → 2026-12-11 4（+0）
+2026-11-13 4 → 2026-12-12 5（+1）
 
 
 ---

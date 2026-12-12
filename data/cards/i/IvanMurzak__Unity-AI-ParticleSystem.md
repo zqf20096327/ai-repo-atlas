@@ -1,6 +1,6 @@
 # IvanMurzak/Unity-AI-ParticleSystem
 
-⭐ 64 · C# · MIT · 推送 2026-10-16 · [GitHub](https://github.com/IvanMurzak/Unity-AI-ParticleSystem) · [官网](https://ai-game.dev) · 个人维护
+⭐ 65 · C# · MIT · 推送 2026-10-16 · [GitHub](https://github.com/IvanMurzak/Unity-AI-ParticleSystem) · [官网](https://ai-game.dev) · 个人维护
 
 **Unity 粒子系统 MCP 工具：让 AI 通过自然语言编辑粒子特效**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IvanMurzak/Unity-AI-ParticleSystem 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 59 --> 65
-    line [60, 61, 62, 63, 64, 64]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 59 --> 66
+    line [60, 61, 62, 63, 64, 65]
 ```
 
-2026-11-12 60 → 2026-12-11 64（+4）
+2026-11-13 60 → 2026-12-12 65（+5）
 
 
 ---

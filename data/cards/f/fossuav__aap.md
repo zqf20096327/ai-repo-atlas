@@ -1,6 +1,6 @@
 # fossuav/aap
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/fossuav/aap) · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/fossuav/aap) · 组织维护
 
 **ArduPilot 平台的 LLM 代码生成规则手册与技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fossuav/aap 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

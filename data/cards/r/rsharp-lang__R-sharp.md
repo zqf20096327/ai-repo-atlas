@@ -1,6 +1,6 @@
 # rsharp-lang/R-sharp
 
-⭐ 36 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/rsharp-lang/R-sharp) · [官网](https://rsharp.net/) · 个人维护
+⭐ 36 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/rsharp-lang/R-sharp) · [官网](https://rsharp.net/) · 个人维护
 
 **基于 .NET 的类 R 向量化语言，用于生物信息数据分析**
 
@@ -45,12 +45,12 @@ R# 是实现于 .NET 运行时上的类 R 向量化脚本语言，解释器与 .
 ```mermaid
 xychart-beta
     title "rsharp-lang/R-sharp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-12 36 → 2026-12-11 36（+0）
+2026-11-13 36 → 2026-12-12 36（+0）
 
 
 ---

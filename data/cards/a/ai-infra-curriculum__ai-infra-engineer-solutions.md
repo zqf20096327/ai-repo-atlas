@@ -46,12 +46,12 @@ AI Career Curriculum 生态中 Engineer 轨道的解决方案仓库：为 10 个
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-engineer-solutions 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

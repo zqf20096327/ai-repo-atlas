@@ -1,6 +1,6 @@
 # deepseek-ai/dsh-libreoffice-kit
 
-⭐ 246 · JavaScript · MPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/deepseek-ai/dsh-libreoffice-kit) · [官网](https://deepseek.com/harness/) · 组织维护 · 中文 README
+⭐ 247 · JavaScript · MPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/deepseek-ai/dsh-libreoffice-kit) · [官网](https://deepseek.com/harness/) · 组织维护 · 中文 README
 
 **Node.js 的 Office 文档转 PDF/渲染/编辑库，注重字体控制**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepseek-ai/dsh-libreoffice-kit 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 216 --> 248
-    line [218, 220, 221, 223, 224, 225, 226, 227, 239, 242, 245, 246, 246]
+    title "deepseek-ai/dsh-libreoffice-kit 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 218 --> 249
+    line [220, 221, 223, 224, 225, 226, 227, 239, 242, 245, 246, 247]
 ```
 
-2026-11-12 218 → 2026-12-11 246（+28）
+2026-11-13 220 → 2026-12-12 247（+27）
 
 
 ---

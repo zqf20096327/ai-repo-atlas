@@ -1,6 +1,6 @@
 # black-yt/skills
 
-⭐ 18 · Python · 推送 2026-12-07 · [GitHub](https://github.com/black-yt/skills) · [官网](https://black-yt.github.io/skills/) · 个人维护 · 中文 README
+⭐ 18 · Python · 推送 2026-12-11 · [GitHub](https://github.com/black-yt/skills) · [官网](https://black-yt.github.io/skills/) · 个人维护 · 中文 README
 
 **个人维护的可复用 agent skills 集合，覆盖论文写作与文档处理等**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "black-yt/skills 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "black-yt/skills 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-12 16 → 2026-12-11 18（+2）
+2026-11-13 17 → 2026-12-12 18（+1）
 
 
 ---

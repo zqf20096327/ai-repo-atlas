@@ -46,12 +46,12 @@ TransitShortcut 是一套科学评估软件，用于审计系外行星分类模�
 ```mermaid
 xychart-beta
     title "ranajahanzaib/transit-shortcut 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-12 4 → 2026-12-11 4（+0）
+2026-11-13 4 → 2026-12-12 4（+0）
 
 
 ---

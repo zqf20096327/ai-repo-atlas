@@ -1,6 +1,6 @@
 # JawherKl/llm-foundations
 
-⭐ 48 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JawherKl/llm-foundations) · 个人维护
+⭐ 70 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JawherKl/llm-foundations) · 个人维护
 
 **面向软件工程师的 28 步 LLM 学习路径与项目实践清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/llm-foundations 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-12-07", "2026-12-12"]
+    y-axis "stars" 46 --> 72
+    line [48, 70]
 ```
 
-2026-12-07 48 → 2026-12-11 48（+0）
+2026-12-07 48 → 2026-12-12 70（+22）
 
 
 ---

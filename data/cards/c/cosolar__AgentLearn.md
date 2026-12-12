@@ -1,6 +1,6 @@
 # cosolar/AgentLearn
 
-⭐ 37 · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/cosolar/AgentLearn) · [官网](https://docs.minims.cn/share/agentlearn) · 个人维护 · 中文 README
+⭐ 38 · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/cosolar/AgentLearn) · [官网](https://docs.minims.cn/share/agentlearn) · 个人维护 · 中文 README
 
 **AI Agent 从零到工程实战的开源系统学习教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cosolar/AgentLearn 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 25 --> 38
-    line [26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 37]
+    title "cosolar/AgentLearn 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 26 --> 39
+    line [27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 38]
 ```
 
-2026-11-12 26 → 2026-12-11 37（+11）
+2026-11-13 27 → 2026-12-12 38（+11）
 
 
 ---

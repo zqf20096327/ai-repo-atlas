@@ -1,6 +1,6 @@
 # Forrest404/forrest-notes
 
-⭐ 25 · C · MIT · 推送 2026-06-24 · [GitHub](https://github.com/Forrest404/forrest-notes) · 个人维护
+⭐ 26 · C · MIT · 推送 2026-06-24 · [GitHub](https://github.com/Forrest404/forrest-notes) · 个人维护
 
 **ESP32-S3 墨水屏语音笔记硬件固件：录音转写并用 AI 整理成 Markdown 同步 GitHub**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Forrest404/forrest-notes 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 19 --> 26
-    line [20, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 19 --> 27
+    line [20, 22, 23, 24, 25, 26]
 ```
 
-2026-11-12 20 → 2026-12-11 25（+5）
+2026-11-13 20 → 2026-12-12 26（+6）
 
 
 ---

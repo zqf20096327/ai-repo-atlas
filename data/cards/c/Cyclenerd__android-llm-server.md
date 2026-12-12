@@ -1,6 +1,6 @@
 # Cyclenerd/android-llm-server
 
-⭐ 33 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Cyclenerd/android-llm-server) · 个人维护
+⭐ 36 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Cyclenerd/android-llm-server) · 个人维护
 
 **把 Android 手机变成本地 LLM 服务器的应用**
 
@@ -46,12 +46,12 @@ Android 应用，基于 Google LiteRT 推理引擎在手机 GPU 上本地运行 
 ```mermaid
 xychart-beta
     title "Cyclenerd/android-llm-server 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 36]
 ```
 
-2026-11-12 32 → 2026-12-11 33（+1）
+2026-11-13 32 → 2026-12-12 36（+4）
 
 
 ---

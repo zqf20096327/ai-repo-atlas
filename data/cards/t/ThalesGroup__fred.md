@@ -1,6 +1,6 @@
 # ThalesGroup/fred
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ThalesGroup/fred) · [官网](https://fredk8.dev) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ThalesGroup/fred) · [官网](https://fredk8.dev) · 组织维护
 
 **企业级开源 AI Agent 平台：在私有数据与权限管控下部署运行团队 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThalesGroup/fred 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-12"]
     y-axis "stars" 73 --> 80
     line [74, 75, 76, 78, 79, 78, 78]
 ```
 
-2026-11-12 74 → 2026-12-11 78（+4）
+2026-11-13 74 → 2026-12-12 78（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # oracle-samples/oracle-aidp-samples
 
-⭐ 64 · Python · UPL-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/oracle-samples/oracle-aidp-samples) · [官网](https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html) · 组织维护
+⭐ 65 · Python · UPL-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/oracle-samples/oracle-aidp-samples) · [官网](https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html) · 组织维护
 
 **Oracle AI 数据平台 Workbench 的示例笔记本集：示范数据管道、ML 与 AI 集成**
 
@@ -46,13 +46,13 @@ Oracle 维护的示例笔记本集合，演示如何使用 Oracle AI Data Platfo
 
 ```mermaid
 xychart-beta
-    title "oracle-samples/oracle-aidp-samples 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-12-03", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 59 --> 65
-    line [60, 61, 62, 63, 64, 64]
+    title "oracle-samples/oracle-aidp-samples 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-03", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 60 --> 66
+    line [61, 62, 63, 64, 65]
 ```
 
-2026-11-12 60 → 2026-12-11 64（+4）
+2026-11-13 61 → 2026-12-12 65（+4）
 
 
 ---

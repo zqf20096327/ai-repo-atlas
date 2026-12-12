@@ -1,6 +1,6 @@
 # Nuclear-Marmalade/dataforge
 
-⭐ 61 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Nuclear-Marmalade/dataforge) · [官网](https://nuclearmarmalade.com) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Nuclear-Marmalade/dataforge) · [官网](https://nuclearmarmalade.com) · 个人维护
 
 **给开发者免费补充企业业务数据的开源数据富化引擎**
 
@@ -46,12 +46,12 @@ FORGE 以 PostgreSQL 表为输入，填充企业数据的空白字段：邮箱�
 ```mermaid
 xychart-beta
     title "Nuclear-Marmalade/dataforge 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 58 --> 62
-    line [59, 61, 61]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 58 --> 63
+    line [59, 61, 62]
 ```
 
-2026-11-12 59 → 2026-12-11 61（+2）
+2026-11-13 59 → 2026-12-12 62（+3）
 
 
 ---

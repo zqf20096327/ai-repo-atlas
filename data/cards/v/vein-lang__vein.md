@@ -1,6 +1,6 @@
 # vein-lang/vein
 
-⭐ 72 · C# · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/vein-lang/vein) · [官网](https://vein-lang.org) · 组织维护
+⭐ 73 · C# · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/vein-lang/vein) · [官网](https://vein-lang.org) · 组织维护
 
 **面向量子计算与通用开发的高层次强类型编程语言**
 
@@ -43,12 +43,12 @@ Vein 是一门开源高层次强类型编程语言，定位为量子计算与通
 ```mermaid
 xychart-beta
     title "vein-lang/vein 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-30", "2026-12-12"]
     y-axis "stars" 71 --> 90
-    line [89, 74, 72, 72]
+    line [89, 74, 72, 73]
 ```
 
-2026-11-12 89 → 2026-12-11 72（-17）
+2026-11-13 89 → 2026-12-12 73（-16）
 
 
 ---

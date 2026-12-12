@@ -1,6 +1,6 @@
 # adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide
 
-⭐ 78 · 推送 2026-11-30 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 81 · 推送 2026-11-30 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跑高强度计算任务的开发者的 USDT 虚拟卡开卡与用卡指南**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 9 --> 84
-    line [15, 44, 58, 67, 78, 78]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 87
+    line [15, 44, 58, 67, 78, 81]
 ```
 
-2026-12-02 15 → 2026-12-11 78（+63）
+2026-12-02 15 → 2026-12-12 81（+66）
 
 
 ---

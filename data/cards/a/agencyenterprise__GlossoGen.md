@@ -1,6 +1,6 @@
 # agencyenterprise/GlossoGen
 
-⭐ 30 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
 
 **运行多 LLM agent 团队受控实验的平台**
 
@@ -45,12 +45,12 @@ GlossoGen 是一个用于在 LLM agent 团队上开展受控实验的平台：�
 ```mermaid
 xychart-beta
     title "agencyenterprise/GlossoGen 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
     y-axis "stars" 27 --> 31
     line [28, 30, 30]
 ```
 
-2026-11-12 28 → 2026-12-11 30（+2）
+2026-11-13 28 → 2026-12-12 30（+2）
 
 
 ---

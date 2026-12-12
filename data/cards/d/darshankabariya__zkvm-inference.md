@@ -1,6 +1,6 @@
 # darshankabariya/zkvm-inference
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/darshankabariya/zkvm-inference) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/darshankabariya/zkvm-inference) · 个人维护
 
 **研究者：在通用 zkVM 中为 LLM 推理生成可验证证明**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "darshankabariya/zkvm-inference 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-12"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-05 4 → 2026-12-11 5（+1）
+2026-12-05 4 → 2026-12-12 5（+1）
 
 
 ---

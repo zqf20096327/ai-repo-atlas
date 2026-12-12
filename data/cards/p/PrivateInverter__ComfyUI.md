@@ -1,6 +1,6 @@
 # PrivateInverter/ComfyUI
 
-⭐ 205 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PrivateInverter/ComfyUI) · 组织维护
+⭐ 198 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PrivateInverter/ComfyUI) · 组织维护
 
 **本地运行的节点式扩散模型生成图形界面与后端**
 
@@ -46,12 +46,12 @@ ComfyUI 提供一个图编辑器：加载 checkpoint、编码提示词、采样�
 ```mermaid
 xychart-beta
     title "PrivateInverter/ComfyUI 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 204 --> 215
-    line [214, 213, 212, 208, 205, 205]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 197 --> 215
+    line [214, 213, 212, 208, 205, 198]
 ```
 
-2026-12-04 214 → 2026-12-11 205（-9）
+2026-12-04 214 → 2026-12-12 198（-16）
 
 
 ---

@@ -1,6 +1,6 @@
 # vstaln/gray
 
-⭐ 28 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
 
 **单文件 Rust 编写的常驻 AI agent 运行框架，任意模型可接入**
 
@@ -46,12 +46,12 @@ Gray 是以单个静态 Rust 二进制分发的编码与自动化 agent 框架�
 ```mermaid
 xychart-beta
     title "vstaln/gray 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-12 27 → 2026-12-11 28（+1）
+2026-11-13 27 → 2026-12-12 29（+2）
 
 
 ---

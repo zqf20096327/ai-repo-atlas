@@ -1,6 +1,6 @@
 # hmziqrs/claude-multi
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hmziqrs/claude-multi) · [官网](https://claude-multi.hmziq.xyz) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hmziqrs/claude-multi) · [官网](https://claude-multi.hmziq.xyz) · 个人维护 · 中文 README
 
 **为 Claude Code 运行多套隔离实例，各接不同模型提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hmziqrs/claude-multi 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-12 32 → 2026-12-11 32（+0）
+2026-11-13 32 → 2026-12-12 32（+0）
 
 
 ---

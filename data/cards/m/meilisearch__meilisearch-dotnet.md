@@ -1,6 +1,6 @@
 # meilisearch/meilisearch-dotnet
 
-⭐ 345 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/meilisearch/meilisearch-dotnet) · [官网](https://meilisearch.com) · 组织维护
+⭐ 344 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/meilisearch/meilisearch-dotnet) · [官网](https://meilisearch.com) · 组织维护
 
 **.NET 开发者的 Meilisearch 搜索引擎 API 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "meilisearch/meilisearch-dotnet 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 343 --> 346
-    line [344, 345, 345]
+    line [344, 345, 344]
 ```
 
-2026-11-12 344 → 2026-12-11 345（+1）
+2026-11-13 344 → 2026-12-12 344（+0）
 
 
 ---

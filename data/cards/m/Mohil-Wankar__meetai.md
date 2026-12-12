@@ -1,6 +1,6 @@
 # Mohil-Wankar/meetai
 
-⭐ 27 · TypeScript · 推送 2026-06-06 · [GitHub](https://github.com/Mohil-Wankar/meetai) · [官网](https://meetai-ten-lake.vercel.app) · 个人维护
+⭐ 30 · TypeScript · 推送 2026-06-06 · [GitHub](https://github.com/Mohil-Wankar/meetai) · [官网](https://meetai-ten-lake.vercel.app) · 个人维护
 
 **与专项 AI 角色实时语音对话的对话平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mohil-Wankar/meetai 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 16 --> 28
-    line [17, 18, 19, 20, 21, 22, 24, 25, 27, 27]
+    title "Mohil-Wankar/meetai 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 17 --> 31
+    line [18, 19, 20, 21, 22, 24, 25, 27, 30]
 ```
 
-2026-11-12 17 → 2026-12-11 27（+10）
+2026-11-13 18 → 2026-12-12 30（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # anandapurva55/agentic-claims-adjudication-aws
 
-⭐ 283 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/anandapurva55/agentic-claims-adjudication-aws) · [官网](https://anandapurva55.github.io/agentic-claims-adjudication-aws/) · 个人维护
+⭐ 284 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/anandapurva55/agentic-claims-adjudication-aws) · [官网](https://anandapurva55.github.io/agentic-claims-adjudication-aws/) · 个人维护
 
 **面向车险理赔审核员的多 Agent 辅助理赔系统（AWS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anandapurva55/agentic-claims-adjudication-aws 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 0 --> 310
-    line [22, 23, 46, 97, 144, 160, 159, 284, 283, 283]
+    line [22, 23, 46, 97, 144, 160, 159, 284, 283, 284]
 ```
 
-2026-11-25 22 → 2026-12-11 283（+261）
+2026-11-25 22 → 2026-12-12 284（+262）
 
 
 ---

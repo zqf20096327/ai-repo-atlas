@@ -1,6 +1,6 @@
 # Janrupf/stable-diffusion-webui-nix
 
-⭐ 30 · Nix · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Janrupf/stable-diffusion-webui-nix) · 个人维护
+⭐ 31 · Nix · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Janrupf/stable-diffusion-webui-nix) · 个人维护
 
 **在 NixOS 上打包 Stable Diffusion Web UI 的可复现 flake**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Janrupf/stable-diffusion-webui-nix 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # loootai/looot
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/loootai/looot) · [官网](https://looot.ai) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/loootai/looot) · [官网](https://looot.ai) · 组织维护
 
 **给 AI agent 接入 4,500+ 数据 API 的连接器路由网关**
 
@@ -45,12 +45,12 @@ looot 提供一组 JSON 格式的连接器定义与零依赖运行引擎，让 a
 ```mermaid
 xychart-beta
     title "loootai/looot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-10 22 → 2026-12-11 22（+0）
+2026-12-10 22 → 2026-12-12 23（+1）
 
 
 ---

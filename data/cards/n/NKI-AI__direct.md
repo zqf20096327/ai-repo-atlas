@@ -1,6 +1,6 @@
 # NKI-AI/direct
 
-⭐ 322 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NKI-AI/direct) · [官网](https://docs.aiforoncology.nl/direct) · 组织维护
+⭐ 323 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NKI-AI/direct) · [官网](https://docs.aiforoncology.nl/direct) · 组织维护
 
 **面向科研人员的加速 MRI 重建 PyTorch 工具包**
 
@@ -47,12 +47,12 @@ DIRECT 是处理欠采样多线圈 k-space 的端到端工具链，覆盖采样�
 ```mermaid
 xychart-beta
     title "NKI-AI/direct 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 320 --> 323
-    line [321, 322, 322]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 320 --> 324
+    line [321, 322, 323]
 ```
 
-2026-11-12 321 → 2026-12-11 322（+1）
+2026-11-13 321 → 2026-12-12 323（+2）
 
 
 ---

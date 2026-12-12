@@ -1,6 +1,6 @@
 # ioi-studio/IOI-LottoLab
 
-⭐ 10 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/ioi-studio/IOI-LottoLab) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/ioi-studio/IOI-LottoLab) · 组织维护 · 中文 README
 
 **双色球/大乐透量化研究与回测审计平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ioi-studio/IOI-LottoLab 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-09 10 → 2026-12-11 10（+0）
+2026-12-09 10 → 2026-12-12 11（+1）
 
 
 ---

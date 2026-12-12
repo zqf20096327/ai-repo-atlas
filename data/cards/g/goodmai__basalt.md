@@ -1,6 +1,6 @@
 # goodmai/basalt
 
-⭐ 17 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
+⭐ 18 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
 
 **把 Mac 变成本地 LLM 服务器的 Swift 推理服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "goodmai/basalt 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 18
-    line [11, 16, 17, 17]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 19
+    line [11, 16, 17, 18]
 ```
 
-2026-12-06 11 → 2026-12-11 17（+6）
+2026-12-06 11 → 2026-12-12 18（+7）
 
 
 ---

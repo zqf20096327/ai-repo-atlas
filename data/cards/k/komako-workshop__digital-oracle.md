@@ -1,6 +1,6 @@
 # komako-workshop/digital-oracle
 
-⭐ 924 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护 · 中文 README
+⭐ 938 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护 · 中文 README
 
 **给 AI agent 用的技能：读 24 个免密钥金融数据源回答市场概率问题**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "komako-workshop/digital-oracle 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 911 --> 925
-    line [912, 913, 914, 915, 916, 917, 916, 917, 919, 920, 924, 924]
+    title "komako-workshop/digital-oracle 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 911 --> 940
+    line [913, 914, 915, 916, 917, 916, 917, 919, 920, 924, 938]
 ```
 
-2026-11-12 912 → 2026-12-11 924（+12）
+2026-11-13 913 → 2026-12-12 938（+25）
 
 
 ---

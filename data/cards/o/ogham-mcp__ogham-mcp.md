@@ -1,6 +1,6 @@
 # ogham-mcp/ogham-mcp
 
-⭐ 121 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ogham-mcp/ogham-mcp) · [官网](https://ogham-mcp.dev) · 个人维护
+⭐ 121 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ogham-mcp/ogham-mcp) · [官网](https://ogham-mcp.dev) · 个人维护
 
 **为 AI 编码 agent 提供跨客户端持久共享记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ogham-mcp/ogham-mcp 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-12"]
     y-axis "stars" 115 --> 122
     line [116, 117, 119, 120, 121, 121]
 ```
 
-2026-11-12 116 → 2026-12-11 121（+5）
+2026-11-13 116 → 2026-12-12 121（+5）
 
 
 ---

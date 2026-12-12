@@ -1,6 +1,6 @@
 # omprxz/daily-build-blogs
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/omprxz/daily-build-blogs) · [官网](https://blogs.dailybuild.tech) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/omprxz/daily-build-blogs) · [官网](https://blogs.dailybuild.tech) · 个人维护
 
 **面向技术出版团队的自动化 AI 新闻发布平台**
 
@@ -47,12 +47,12 @@ Node.js/React 自托管的内容发布平台：自动抓取 RSS 源、SHA-256 �
 ```mermaid
 xychart-beta
     title "omprxz/daily-build-blogs 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    line [11, 10, 11, 10]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 10（-1）
 
 
 ---

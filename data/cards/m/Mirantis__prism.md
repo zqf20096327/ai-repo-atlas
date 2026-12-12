@@ -1,6 +1,6 @@
 # Mirantis/prism
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://mirantis.github.io/prism) · 组织维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://mirantis.github.io/prism) · 组织维护
 
 **自托管的持久 AI agent：记忆、定时任务、文件与命令操作**
 
@@ -46,12 +46,12 @@ Mirantis 构建并内部使用的自托管 AI agent，在对话结束后继续�
 ```mermaid
 xychart-beta
     title "Mirantis/prism 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12"]
     y-axis "stars" 20 --> 39
     line [21, 24, 25, 33, 36, 37, 38, 38]
 ```
 
-2026-11-27 21 → 2026-12-11 38（+17）
+2026-11-27 21 → 2026-12-12 38（+17）
 
 
 ---

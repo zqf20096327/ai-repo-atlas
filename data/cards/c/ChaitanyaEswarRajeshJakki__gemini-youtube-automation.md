@@ -1,6 +1,6 @@
 # ChaitanyaEswarRajeshJakki/gemini-youtube-automation
 
-⭐ 398 · Python · 推送 2026-12-09 · [GitHub](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) · [官网](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) · 个人维护
+⭐ 399 · Python · 推送 2026-12-10 · [GitHub](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) · [官网](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) · 个人维护
 
 **全自动 Python 流水线：用 Gemini 生成教学内容视频并上传 YouTube**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChaitanyaEswarRajeshJakki/gemini-youtube-automation 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 381 --> 399
-    line [382, 383, 384, 386, 387, 389, 390, 391, 395, 397, 398, 398]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 381 --> 400
+    line [382, 383, 384, 386, 387, 389, 390, 391, 395, 397, 398, 399]
 ```
 
-2026-11-12 382 → 2026-12-11 398（+16）
+2026-11-13 382 → 2026-12-12 399（+17）
 
 
 ---

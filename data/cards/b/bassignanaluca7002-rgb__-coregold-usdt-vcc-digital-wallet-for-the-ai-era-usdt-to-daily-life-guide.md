@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide
 
-⭐ 44 · 推送 2026-12-03 · [GitHub](https://github.com/bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 60 · 推送 2026-12-03 · [GitHub](https://github.com/bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 从业者的 USDT 虚拟卡（CoreGold）开卡与绑卡实操指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 6 --> 47
-    line [9, 18, 29, 44, 44]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 65
+    line [9, 18, 29, 44, 60]
 ```
 
-2026-12-04 9 → 2026-12-11 44（+35）
+2026-12-04 9 → 2026-12-12 60（+51）
 
 
 ---

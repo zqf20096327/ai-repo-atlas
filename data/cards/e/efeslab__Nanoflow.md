@@ -1,6 +1,6 @@
 # efeslab/Nanoflow
 
-⭐ 983 · Jupyter Notebook · 推送 2026-03-29 · [GitHub](https://github.com/efeslab/Nanoflow) · [官网](https://arxiv.org/abs/2408.12757) · 组织维护
+⭐ 984 · Jupyter Notebook · 推送 2026-03-29 · [GitHub](https://github.com/efeslab/Nanoflow) · [官网](https://arxiv.org/abs/2408.12757) · 组织维护
 
 **面向吞吐的 LLM 推理服务框架（研究原型，论文配套）**
 
@@ -45,12 +45,12 @@ NanoFlow 是 C++ 后端 + Python 前端（约 4K 行）的 LLM 服务框架，�
 ```mermaid
 xychart-beta
     title "efeslab/Nanoflow 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 977 --> 984
-    line [978, 979, 980, 981, 982, 983, 983]
+    x-axis ["2026-11-13", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 977 --> 985
+    line [978, 979, 980, 981, 982, 983, 984]
 ```
 
-2026-11-12 978 → 2026-12-11 983（+5）
+2026-11-13 978 → 2026-12-12 984（+6）
 
 
 ---

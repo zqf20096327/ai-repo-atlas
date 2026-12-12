@@ -1,6 +1,6 @@
 # BrenchCC/Awesome-LLM-Research-Collections
 
-⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BrenchCC/Awesome-LLM-Research-Collections) · [官网](https://brenchcc.github.io/Awesome-LLM-Research-Collections/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BrenchCC/Awesome-LLM-Research-Collections) · [官网](https://brenchcc.github.io/Awesome-LLM-Research-Collections/) · 个人维护 · 中文 README
 
 **LLM 研究论文与仓库的个人策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrenchCC/Awesome-LLM-Research-Collections 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-12 18 → 2026-12-11 18（+0）
+2026-11-13 18 → 2026-12-12 19（+1）
 
 
 ---

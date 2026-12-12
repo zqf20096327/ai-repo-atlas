@@ -1,6 +1,6 @@
 # ArthurQQQQ/yuelao-chatgpt-plugin
 
-⭐ 5 · Python · 推送 2026-11-16 · [GitHub](https://github.com/ArthurQQQQ/yuelao-chatgpt-plugin) · [官网](https://yuelao-trial-feedback.arthurqiu50.chatgpt.site/) · 个人维护 · 中文 README
+⭐ 6 · Python · 推送 2026-11-16 · [GitHub](https://github.com/ArthurQQQQ/yuelao-chatgpt-plugin) · [官网](https://yuelao-trial-feedback.arthurqiu50.chatgpt.site/) · 个人维护 · 中文 README
 
 **面向中文用户的多聊法月老连麦对话插件，可检索相似连麦案例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArthurQQQQ/yuelao-chatgpt-plugin 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-21", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-21 5 → 2026-12-11 5（+0）
+2026-11-21 5 → 2026-12-12 6（+1）
 
 
 ---

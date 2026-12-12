@@ -1,6 +1,6 @@
 # kar0777/KaroX
 
-⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kar0777/KaroX) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kar0777/KaroX) · 个人维护
 
 **轻量编码 agent CLI：无头运行、聊天与 MCP 接任意模型**
 
@@ -46,12 +46,12 @@ Python 3.12+ 的编码 agent 命令行工具（uv 安装，包名 karox6，命�
 ```mermaid
 xychart-beta
     title "kar0777/KaroX 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-11 10（+0）
+2026-12-09 10 → 2026-12-12 10（+0）
 
 
 ---

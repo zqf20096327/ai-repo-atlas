@@ -1,6 +1,6 @@
 # microsoft/simplechat
 
-⭐ 161 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/simplechat) · [官网](https://microsoft.github.io/simplechat/) · 组织维护
+⭐ 161 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/simplechat) · [官网](https://microsoft.github.io/simplechat/) · 组织维护
 
 **在自管 Azure 上部署的安全 RAG 对话与工作流平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/simplechat 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-07", "2026-12-11"]
+    title "microsoft/simplechat 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-07", "2026-12-12"]
     y-axis "stars" 156 --> 162
-    line [158, 159, 158, 157, 158, 159, 161, 161]
+    line [159, 158, 157, 158, 159, 161, 161]
 ```
 
-2026-11-12 158 → 2026-12-11 161（+3）
+2026-11-13 159 → 2026-12-12 161（+2）
 
 
 ---

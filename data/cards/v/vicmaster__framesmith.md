@@ -1,6 +1,6 @@
 # vicmaster/framesmith
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vicmaster/framesmith) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vicmaster/framesmith) · 个人维护
 
 **MCP 服务器：让 AI 编码代理产出经质量门把关的 UI 设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vicmaster/framesmith 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-10", "2026-12-12"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-12 16 → 2026-12-11 18（+2）
+2026-11-13 16 → 2026-12-12 18（+2）
 
 
 ---

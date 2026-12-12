@@ -1,6 +1,6 @@
 # clawpai/mi-paiai
 
-⭐ 41 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/clawpai/mi-paiai) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/clawpai/mi-paiai) · 个人维护 · 中文 README
 
 **把小爱音箱接入任意 OpenAI 兼容大模型的自托管网关**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "clawpai/mi-paiai 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 32 --> 42
-    line [33, 34, 35, 40, 41, 41]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 32 --> 43
+    line [33, 34, 35, 40, 41, 42]
 ```
 
-2026-11-12 33 → 2026-12-11 41（+8）
+2026-11-13 33 → 2026-12-12 42（+9）
 
 
 ---

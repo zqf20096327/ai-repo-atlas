@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AndorinaAI/Andorina-WhatsApp-Agent-for-Hermes 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 66 --> 71
-    line [67, 68, 69, 70, 70]
+    title "AndorinaAI/Andorina-WhatsApp-Agent-for-Hermes 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70, 70]
 ```
 
-2026-11-12 67 → 2026-12-11 70（+3）
+2026-11-13 68 → 2026-12-12 70（+2）
 
 
 ---

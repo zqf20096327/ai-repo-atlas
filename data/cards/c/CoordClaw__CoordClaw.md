@@ -1,6 +1,6 @@
 # CoordClaw/CoordClaw
 
-⭐ 162 · TypeScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/CoordClaw/CoordClaw) · 组织维护 · 中文 README
+⭐ 163 · TypeScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/CoordClaw/CoordClaw) · 组织维护 · 中文 README
 
 **多智能体协作系统：用自然语言定义 AI 团队模拟一人公司**
 
@@ -46,12 +46,12 @@ CoordClaw 是运行于 OpenClaw 运行时之上的多智能体协作系统：团
 ```mermaid
 xychart-beta
     title "CoordClaw/CoordClaw 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 161 --> 163
-    line [162, 162]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 161 --> 164
+    line [162, 163]
 ```
 
-2026-11-12 162 → 2026-12-11 162（+0）
+2026-11-13 162 → 2026-12-12 163（+1）
 
 
 ---

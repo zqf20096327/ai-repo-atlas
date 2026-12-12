@@ -45,12 +45,12 @@ NeurIPS'21 与 IJCV'22 论文的官方仓库，提供 ViTAE 与 ViTAEv2 的代�
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/ViTAE-Transformer 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 280 --> 282
     line [281, 281]
 ```
 
-2026-11-12 281 → 2026-12-11 281（+0）
+2026-11-13 281 → 2026-12-12 281（+0）
 
 
 ---

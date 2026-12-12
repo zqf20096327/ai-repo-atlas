@@ -1,6 +1,6 @@
 # wiseaser/qwen4-35b-on-8gb-vram-80toks
 
-⭐ 320 · 推送 2026-12-08 · [GitHub](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) · 个人维护 · 中文 README
+⭐ 380 · 推送 2026-12-08 · [GitHub](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) · 个人维护 · 中文 README
 
 **在 8GB 显存显卡上运行 Qwen4-35B MoE 的实测配置与数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wiseaser/qwen4-35b-on-8gb-vram-80toks 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 16 --> 347
-    line [43, 176, 320, 320]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 413
+    line [43, 176, 320, 380]
 ```
 
-2026-12-07 43 → 2026-12-11 320（+277）
+2026-12-07 43 → 2026-12-12 380（+337）
 
 
 ---

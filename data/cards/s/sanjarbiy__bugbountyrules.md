@@ -1,6 +1,6 @@
 # sanjarbiy/bugbountyrules
 
-⭐ 38 · Shell · MIT · 推送 2026-08-18 · [GitHub](https://github.com/sanjarbiy/bugbountyrules) · 个人维护
+⭐ 41 · Shell · MIT · 推送 2026-08-18 · [GitHub](https://github.com/sanjarbiy/bugbountyrules) · 个人维护
 
 **AI agent 行为约束技能：42 条规则约束授权渗透测试流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanjarbiy/bugbountyrules 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 35 --> 42
+    line [36, 37, 38, 41]
 ```
 
-2026-11-12 36 → 2026-12-11 38（+2）
+2026-11-13 36 → 2026-12-12 41（+5）
 
 
 ---

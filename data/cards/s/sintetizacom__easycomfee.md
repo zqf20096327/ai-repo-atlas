@@ -1,6 +1,6 @@
 # sintetizacom/easycomfee
 
-⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sintetizacom/easycomfee) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sintetizacom/easycomfee) · 组织维护
 
 **面向创作者的 ComfyUI 一键式图像/视频/音频生成工作室**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sintetizacom/easycomfee 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 19 --> 26
-    line [20, 21, 22, 23, 24, 25, 25]
+    title "sintetizacom/easycomfee 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-12 20 → 2026-12-11 25（+5）
+2026-11-13 21 → 2026-12-12 25（+4）
 
 
 ---

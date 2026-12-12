@@ -1,6 +1,6 @@
 # buttercannfly/heizi-shuohua
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/buttercannfly/heizi-shuohua) · [官网](https://heizi-shuohua.pages.dev) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/buttercannfly/heizi-shuohua) · [官网](https://heizi-shuohua.pages.dev) · 个人维护 · 中文 README
 
 **让 AI 编码助手只凭证据毒舌审计网站/仓库/代码的 Agent 技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "buttercannfly/heizi-shuohua 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # papercopilot/paperlists
 
-⭐ 973 · Python · 推送 2026-12-09 · [GitHub](https://github.com/papercopilot/paperlists) · [官网](https://papercopilot.com/) · 组织维护
+⭐ 974 · Python · 推送 2026-12-11 · [GitHub](https://github.com/papercopilot/paperlists) · [官网](https://papercopilot.com/) · 组织维护
 
 **学术会议论文数据集：聚合多源论文记录供检索与统计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "papercopilot/paperlists 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 966 --> 974
-    line [967, 968, 969, 970, 971, 972, 973, 973]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 966 --> 975
+    line [967, 968, 969, 970, 971, 972, 973, 974]
 ```
 
-2026-11-12 967 → 2026-12-11 973（+6）
+2026-11-13 967 → 2026-12-12 974（+7）
 
 
 ---

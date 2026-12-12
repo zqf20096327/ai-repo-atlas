@@ -1,6 +1,6 @@
 # byenzinoai/ComfyUI-Enzino-Video2Prompt
 
-⭐ 11 · Python · 推送 2026-11-21 · [GitHub](https://github.com/byenzinoai/ComfyUI-Enzino-Video2Prompt) · 个人维护
+⭐ 12 · Python · 推送 2026-11-21 · [GitHub](https://github.com/byenzinoai/ComfyUI-Enzino-Video2Prompt) · 个人维护
 
 **ComfyUI 节点：本地视觉模型把视频转写为 MiniMax H3 提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "byenzinoai/ComfyUI-Enzino-Video2Prompt 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 12
-    line [3, 5, 6, 10, 11, 11]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 13
+    line [3, 5, 6, 10, 11, 12]
 ```
 
-2026-12-02 3 → 2026-12-11 11（+8）
+2026-12-02 3 → 2026-12-12 12（+9）
 
 
 ---

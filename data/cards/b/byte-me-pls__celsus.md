@@ -1,6 +1,6 @@
 # byte-me-pls/celsus
 
-⭐ 3 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/byte-me-pls/celsus) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/byte-me-pls/celsus) · 个人维护
 
 **保持排版翻译整本 PDF 书籍的桌面应用/MCP/自托管服务**
 
@@ -46,12 +46,12 @@ Celsus 接收 PDF 书籍并输出目标语言（约 130 种）的同版式译本
 ```mermaid
 xychart-beta
     title "byte-me-pls/celsus 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 4（+1）
 
 
 ---

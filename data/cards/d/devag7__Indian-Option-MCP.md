@@ -1,6 +1,6 @@
 # devag7/Indian-Option-MCP
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/devag7/Indian-Option-MCP) · [官网](https://www.npmjs.com/package/indian-option-mcp) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/devag7/Indian-Option-MCP) · [官网](https://www.npmjs.com/package/indian-option-mcp) · 个人维护
 
 **为交易者提供接入 AI 助手的 NSE 期权数据与分析 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "devag7/Indian-Option-MCP 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-03", "2026-12-12"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-12-03 27 → 2026-12-11 27（+0）
+2026-12-03 27 → 2026-12-12 28（+1）
 
 
 ---

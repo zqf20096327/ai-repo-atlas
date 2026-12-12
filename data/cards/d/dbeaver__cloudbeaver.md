@@ -1,6 +1,6 @@
 # dbeaver/cloudbeaver
 
-⭐ 5,261 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
+⭐ 5,262 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
 
 **开源 Web 端云数据库管理平台，多库统一管理与 SQL 操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dbeaver/cloudbeaver 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5256 --> 5262
-    line [5257, 5258, 5260, 5261, 5261]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5256 --> 5263
+    line [5257, 5258, 5260, 5261, 5262]
 ```
 
-2026-12-04 5,257 → 2026-12-11 5,261（+4）
+2026-12-04 5,257 → 2026-12-12 5,262（+5）
 
 
 ---

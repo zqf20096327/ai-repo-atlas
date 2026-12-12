@@ -1,6 +1,6 @@
 # deep-copilot/DeepCopilot
 
-⭐ 79 · JavaScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/deep-copilot/DeepCopilot) · [官网](https://marketplace.visualstudio.com/items?itemName=ZhouChaunge.deep-copilot) · 个人维护 · 中文 README
+⭐ 80 · JavaScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/deep-copilot/DeepCopilot) · [官网](https://marketplace.visualstudio.com/items?itemName=ZhouChaunge.deep-copilot) · 个人维护 · 中文 README
 
 **VS Code 侧边栏 AI 编程助手：DeepSeek 驱动的对话式 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deep-copilot/DeepCopilot 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-12 79 → 2026-12-11 79（+0）
+2026-11-13 79 → 2026-12-12 80（+1）
 
 
 ---

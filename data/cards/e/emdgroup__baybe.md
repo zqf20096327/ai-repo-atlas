@@ -1,6 +1,6 @@
 # emdgroup/baybe
 
-⭐ 540 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/emdgroup/baybe) · [官网](https://emdgroup.github.io/baybe/) · 组织维护
+⭐ 541 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/emdgroup/baybe) · [官网](https://emdgroup.github.io/baybe/) · 组织维护
 
 **科研与工程人员的贝叶斯实验设计（DOE）工具箱**
 
@@ -47,12 +47,12 @@ BayBE 是一个用于贝叶斯实验设计（Design of Experiments）的 Python 
 ```mermaid
 xychart-beta
     title "emdgroup/baybe 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 527 --> 541
-    line [528, 529, 530, 535, 538, 539, 540, 540]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 527 --> 542
+    line [528, 529, 530, 535, 538, 539, 540, 541]
 ```
 
-2026-11-12 528 → 2026-12-11 540（+12）
+2026-11-13 528 → 2026-12-12 541（+13）
 
 
 ---

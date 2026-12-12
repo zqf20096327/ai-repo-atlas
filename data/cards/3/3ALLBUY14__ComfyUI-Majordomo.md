@@ -1,6 +1,6 @@
 # 3ALLBUY14/ComfyUI-Majordomo
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/3ALLBUY14/ComfyUI-Majordomo) · [官网](https://space.bilibili.com/14642527?spm_id_from=333.1007.0.0) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/3ALLBUY14/ComfyUI-Majordomo) · [官网](https://space.bilibili.com/14642527?spm_id_from=333.1007.0.0) · 个人维护 · 中文 README
 
 **ComfyUI 工作流节点整理插件：对齐、排列、配色与分组**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3ALLBUY14/ComfyUI-Majordomo 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 24
-    line [15, 19, 21, 23, 23]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 14 --> 25
+    line [15, 19, 21, 23, 24]
 ```
 
-2026-12-06 15 → 2026-12-11 23（+8）
+2026-12-06 15 → 2026-12-12 24（+9）
 
 
 ---

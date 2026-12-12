@@ -2,9 +2,9 @@
 
 ⭐ 4,038 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) · [官网](https://synapsa.realai.eu) · 组织维护
 
-**免费动手式 AI 课程合集：浏览器/笔记本即可运行的 notebook 教程**
+**面向学习者的免费 AI 实操课程集，笔记本可在云端与本地运行**
 
-由构建 Synapsa 学习平台的团队维护的免费 AI 课程仓库，含 114 个课程 notebook，覆盖 EU AI Act 合规证据、模型验证、预测性维护、文档抽取、检索与 RAG、agent 与 MCP、人形机器人仿真等。每课通过 14 项质量门槛并经独立评审；练习内置自检（自动评分），每个数字由运行代码计算并引用原始来源。第一单元格自动安装依赖，可在 Colab、Kaggle、Binder、Codespaces 或本地 Jupyter 打开。8 个 C/C++ 课程另需 make 与编译器；旧教程（2017-2025）已退役。
+原教程仓库退役后重建的 Synapsa Commons 课程集：115 个带自动评分的实操笔记本课程，覆盖 EU AI Act 合规证据、文档抽取、预测性维护、模型风险验证、检索与 RAG、agent 与 MCP、模拟人形机器人等方向。每课在 Colab/Kaggle/Binder/Codespaces/本地 Jupyter 打开，练习随单元运行即时自检并给出提示；每课通过 14 项质量门与独立评审。本地运行需 Python 3.11/3.12，8 节 C/C++ 课另需 make 与编译器。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 114 个课程全部通过 QUALITY.md 的 14 项门槛并独立评审
-- 练习自动评分，未完成/通过/失败有进度面板，附两级提示
-- 在 Colab、Kaggle、Binder、Codespaces、本地 Jupyter 均可运行
-- 8 GB 轨道仅需笔记本 CPU 与 8 GiB RAM，无 GPU、无下载
+- 115 个课程笔记本，每个练习随单元格运行即时自动判分并给出两级提示
+- 笔记本可在 Colab、Kaggle、Binder、Codespaces 或本地 Jupyter 打开运行
+- 七个职业方向 programme：EU AI Act 合规、文档智能、预测性维护、模型风险等
+- 8 节 C/C++ 动手课（如 BPE 合并循环），另需 make 与 clang/gcc
 
 ## 适用场景
 
-- 我想在笔记本 CPU 上从零动手学 AI 与 agent 开发
-- 为受监管行业准备可复跑的 EU AI Act 合规证据课程
-- 学模型验证、信用风控、预测性维护等领域 AI 落地方法
+- 我想从零开始系统学习 Python 与机器学习基础
+- 我需要为 EU AI Act 合规准备可复跑的证据材料
+- 我想在笔记本上亲手实现 RAG、agent 循环和推理系统
+- 我从事风控/信审/蛋白质组学，想学 AI 在本领域的落地方法
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3:  Free, hands-on AI courses that run anywhere , from the team building Synapsa, an AI-native learning platform.
-> L52: **114 lessons, every one passing all 14 gates in `QUALITY.md` and independently reviewed.** 8 are compiled C or C++
+> L52: **115 lessons, every one passing all 14 gates in `QUALITY.md` and independently reviewed.** 8 are compiled C or C++
 > L111: Every lesson here is a notebook you *do*, not one you read. You fill in the exercises, and each
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 4024 --> 4039
-    line [4025, 4026, 4027, 4028, 4027, 4028, 4027, 4029, 4031, 4033, 4037, 4036, 4038, 4038]
+    title "TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 4025 --> 4039
+    line [4026, 4027, 4028, 4027, 4028, 4027, 4029, 4031, 4033, 4037, 4036, 4038, 4038]
 ```
 
-2026-11-12 4,025 → 2026-12-11 4,038（+13）
+2026-11-13 4,026 → 2026-12-12 4,038（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cce1d8be4747` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6fc0f974a00b` · [字段定义](../../DATASET.md)*

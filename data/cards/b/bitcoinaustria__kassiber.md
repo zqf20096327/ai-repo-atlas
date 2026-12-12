@@ -1,6 +1,6 @@
 # bitcoinaustria/kassiber
 
-⭐ 13 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/bitcoinaustria/kassiber) · [官网](https://kassiber.app) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bitcoinaustria/kassiber) · [官网](https://kassiber.app) · 组织维护
 
 **本地优先的 Bitcoin 记账与税务报告工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bitcoinaustria/kassiber 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-10 13 → 2026-12-11 13（+0）
+2026-12-10 13 → 2026-12-12 14（+1）
 
 
 ---

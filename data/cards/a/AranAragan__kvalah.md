@@ -1,6 +1,6 @@
 # AranAragan/kvalah
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AranAragan/kvalah) · [官网](https://github.com/AranAragan/kvalah/releases) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AranAragan/kvalah) · [官网](https://github.com/AranAragan/kvalah/releases) · 个人维护
 
 **本地开源模型（7–32B）的桌面编码 agent，单机家用 GPU 运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AranAragan/kvalah 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-27", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-11 4（+0）
+2026-11-27 4 → 2026-12-12 4（+0）
 
 
 ---

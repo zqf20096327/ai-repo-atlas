@@ -1,6 +1,6 @@
 # shpitdev/sketchi
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shpitdev/sketchi) · [官网](https://sketchi.app) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shpitdev/sketchi) · [官网](https://sketchi.app) · 组织维护
 
 **面向人与 AI agent 的提示词生成可编辑图表工具**
 
@@ -46,12 +46,12 @@ Sketchi 将自然语言提示转换为经验证的类型化中间表示，再经
 ```mermaid
 xychart-beta
     title "shpitdev/sketchi 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

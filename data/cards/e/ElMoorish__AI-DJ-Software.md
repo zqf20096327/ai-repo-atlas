@@ -1,6 +1,6 @@
 # ElMoorish/AI-DJ-Software
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/ElMoorish/AI-DJ-Software) · [官网](https://www.moorish.dev) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ElMoorish/AI-DJ-Software) · [官网](https://www.moorish.dev) · 个人维护
 
 **本地离线运行的 AI 桌面 DJ 应用：自动混音与子流派分类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ElMoorish/AI-DJ-Software 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

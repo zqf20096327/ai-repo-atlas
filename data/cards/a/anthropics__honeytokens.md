@@ -1,6 +1,6 @@
 # anthropics/honeytokens
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/anthropics/honeytokens) · 组织维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/anthropics/honeytokens) · 组织维护
 
 **为 Claude 推理 hooks 提供蜜罐令牌拦截的参考服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anthropics/honeytokens 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 17 --> 70
-    line [21, 44, 53, 63, 66, 66]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 17 --> 71
+    line [21, 44, 53, 63, 66, 67]
 ```
 
-2026-12-05 21 → 2026-12-11 66（+45）
+2026-12-05 21 → 2026-12-12 67（+46）
 
 
 ---

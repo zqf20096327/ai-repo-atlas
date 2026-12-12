@@ -1,6 +1,6 @@
 # timothy-agent/timothy
 
-⭐ 61 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/timothy-agent/timothy) · [官网](https://timothy-agent.github.io/docs/) · 组织维护
+⭐ 61 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/timothy-agent/timothy) · [官网](https://timothy-agent.github.io/docs/) · 组织维护
 
 **自托管个人 AI 代理控制平面：在自己的基础设施上运行私人代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "timothy-agent/timothy 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-12 61 → 2026-12-11 61（+0）
+2026-11-13 61 → 2026-12-12 61（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Code Together（原 DevGPT，因 OpenAI 政策更名）是一套自定义 GPT/�
 ```mermaid
 xychart-beta
     title "fabriziosalmi/DevGPT 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-12 71 → 2026-12-11 71（+0）
+2026-11-13 71 → 2026-12-12 71（+0）
 
 
 ---

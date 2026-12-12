@@ -1,6 +1,6 @@
 # liyupi/ai-code-helper
 
-⭐ 777 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/ai-code-helper) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
+⭐ 778 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/ai-code-helper) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
 
 **Java AI 全栈实战教程项目：编程学习与求职辅导助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/ai-code-helper 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 770 --> 778
-    line [771, 773, 774, 775, 777, 777]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 770 --> 779
+    line [771, 773, 774, 775, 777, 778]
 ```
 
-2026-11-25 771 → 2026-12-11 777（+6）
+2026-11-25 771 → 2026-12-12 778（+7）
 
 
 ---

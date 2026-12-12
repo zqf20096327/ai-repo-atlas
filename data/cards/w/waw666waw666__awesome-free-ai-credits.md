@@ -1,6 +1,6 @@
 # waw666waw666/awesome-free-ai-credits
 
-⭐ 21 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/waw666waw666/awesome-free-ai-credits) · 个人维护 · 中文 README
+⭐ 21 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/waw666waw666/awesome-free-ai-credits) · 个人维护 · 中文 README
 
 **给 AI 应用接免费搜索/语音/抓取 API 的实测额度清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "waw666waw666/awesome-free-ai-credits 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 18 --> 22
     line [19, 21, 21]
 ```
 
-2026-12-09 19 → 2026-12-11 21（+2）
+2026-12-09 19 → 2026-12-12 21（+2）
 
 
 ---

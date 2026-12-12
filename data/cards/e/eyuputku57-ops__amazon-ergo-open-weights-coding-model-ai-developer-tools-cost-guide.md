@@ -1,6 +1,6 @@
 # eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide
 
-⭐ 44 · 推送 2026-12-03 · [GitHub](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 61 · 推送 2026-12-03 · [GitHub](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 开发者的模型选型与海外工具成本指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 46
-    line [15, 24, 34, 44, 44]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 11 --> 65
+    line [15, 24, 34, 44, 61]
 ```
 
-2026-12-04 15 → 2026-12-11 44（+29）
+2026-12-04 15 → 2026-12-12 61（+46）
 
 
 ---

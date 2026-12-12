@@ -1,6 +1,6 @@
 # jcartu/WARMIND
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jcartu/WARMIND) · [官网](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jcartu/WARMIND) · [官网](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) · 个人维护
 
 **为本地推理工程师生成降低拒答的模型检查点与 SM120 运行核心**
 
@@ -46,12 +46,12 @@ WARMIND 提供一组经弃权与能力评测的本地模型检查点、独立残
 ```mermaid
 xychart-beta
     title "jcartu/WARMIND 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 7]
 ```
 
-2026-12-06 4 → 2026-12-11 5（+1）
+2026-12-06 4 → 2026-12-12 7（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # x-zheng16/System-Prompt-Open
 
-⭐ 45 · HTML · 推送 2026-04-04 · [GitHub](https://github.com/x-zheng16/System-Prompt-Open) · [官网](https://x-zheng16.github.io/System-Prompt-Open/) · 组织维护
+⭐ 45 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/x-zheng16/System-Prompt-Open) · [官网](https://x-zheng16.github.io/System-Prompt-Open/) · 组织维护
 
 **前沿 LLM 系统提示词提取结果开放数据库（45 条）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "x-zheng16/System-Prompt-Open 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-12 45 → 2026-12-11 45（+0）
+2026-11-13 45 → 2026-12-12 45（+0）
 
 
 ---

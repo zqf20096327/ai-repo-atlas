@@ -1,6 +1,6 @@
 # Zonghang-FU/Meeting-Me
 
-⭐ 14 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护 · 中文 README
+⭐ 18 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护 · 中文 README
 
 **macOS 原生 Swift 会议助手：本地双语实时翻译、转录与 RAG 问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Zonghang-FU/Meeting-Me 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 13 --> 19
+    line [14, 18]
 ```
 
-2026-12-10 14 → 2026-12-11 14（+0）
+2026-12-10 14 → 2026-12-12 18（+4）
 
 
 ---

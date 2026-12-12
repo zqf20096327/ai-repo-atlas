@@ -1,6 +1,6 @@
 # wzxsph/Novel-Claude
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-08-09 · [GitHub](https://github.com/wzxsph/Novel-Claude) · 个人维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-08-09 · [GitHub](https://github.com/wzxsph/Novel-Claude) · 个人维护 · 中文 README
 
 **长篇网文生成框架：CLI/REPL 组织从世界观到章节写作的 LLM 流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wzxsph/Novel-Claude 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 14（+2）
 
 
 ---

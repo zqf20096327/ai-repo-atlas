@@ -46,12 +46,12 @@ aanio.org / AI Talent Hub 主办的 2025 年公开硕士课程，主题为通过
 ```mermaid
 xychart-beta
     title "aanio-org/masters-course-vibe-coding 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-12-10 56 → 2026-12-11 56（+0）
+2026-12-10 56 → 2026-12-12 56（+0）
 
 
 ---

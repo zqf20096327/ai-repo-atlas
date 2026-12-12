@@ -1,6 +1,6 @@
 # blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide
 
-⭐ 99 · 推送 2026-11-27 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 103 · 推送 2026-11-27 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向独立电商卖家的虚拟卡使用教程：按店铺分账并阻止插件续费**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 0 --> 108
-    line [4, 21, 38, 67, 82, 91, 99, 99]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 0 --> 112
+    line [4, 21, 38, 67, 82, 91, 99, 103]
 ```
 
-2026-11-28 4 → 2026-12-11 99（+95）
+2026-11-28 4 → 2026-12-12 103（+99）
 
 
 ---

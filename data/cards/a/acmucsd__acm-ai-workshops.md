@@ -1,6 +1,6 @@
 # acmucsd/acm-ai-workshops
 
-⭐ 19 · Jupyter Notebook · 推送 2026-04-06 · [GitHub](https://github.com/acmucsd/acm-ai-workshops) · [官网](https://wiki.ai.acmucsd.com) · 组织维护
+⭐ 19 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/acmucsd/acm-ai-workshops) · [官网](https://wiki.ai.acmucsd.com) · 组织维护
 
 **UCSD ACM AI 社团工作坊的教学代码与资料合集**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "acmucsd/acm-ai-workshops 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-12 19 → 2026-12-11 19（+0）
+2026-11-13 19 → 2026-12-12 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AnctyEnly453/mc-architect-mcp
 
-⭐ 20 · Java · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AnctyEnly453/mc-architect-mcp) · 个人维护 · 中文 README
+⭐ 19 · Java · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AnctyEnly453/mc-architect-mcp) · 个人维护 · 中文 README
 
 **让 AI 在 Minecraft 存档中设计、施工与调试建筑的 MCP 服务器与 Fabric Mod**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnctyEnly453/mc-architect-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 19（-1）
 
 
 ---

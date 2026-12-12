@@ -1,6 +1,6 @@
 # cognicore-dev/cognicore-env
 
-⭐ 93 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
 
 **为 AI 编码 agent 提供本地持久记忆与会话交接的 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cognicore-dev/cognicore-env 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 82 --> 94
-    line [83, 84, 85, 86, 87, 88, 89, 91, 93, 93]
+    title "cognicore-dev/cognicore-env 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 83 --> 95
+    line [84, 85, 86, 87, 88, 89, 91, 93, 94]
 ```
 
-2026-11-12 83 → 2026-12-11 93（+10）
+2026-11-13 84 → 2026-12-12 94（+10）
 
 
 ---

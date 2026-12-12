@@ -1,6 +1,6 @@
 # Rhythmvopyre/plumb-core
 
-⭐ 87 · 推送 2026-12-09 · [GitHub](https://github.com/Rhythmvopyre/plumb-core) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向嵌入式 Linux 工程师的 AI 技能编排框架**
 

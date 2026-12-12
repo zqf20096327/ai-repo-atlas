@@ -1,6 +1,6 @@
 # dboudreau00/Countersign
 
-⭐ 59 · JavaScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/dboudreau00/Countersign) · 个人维护
+⭐ 58 · JavaScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/dboudreau00/Countersign) · 个人维护
 
 **自托管 RFP 应答工具：从自有文档生成带引用的投标答复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dboudreau00/Countersign 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-05", "2026-12-12"]
     y-axis "stars" 57 --> 77
-    line [76, 58, 59, 59]
+    line [76, 58, 59, 58]
 ```
 
-2026-11-20 76 → 2026-12-11 59（-17）
+2026-11-20 76 → 2026-12-12 58（-18）
 
 
 ---

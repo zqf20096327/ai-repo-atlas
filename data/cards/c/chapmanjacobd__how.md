@@ -1,6 +1,6 @@
 # chapmanjacobd/how
 
-⭐ 4 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/chapmanjacobd/how) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chapmanjacobd/how) · 个人维护
 
 **本地离线终端助手：把自然语言请求转成 shell 命令**
 
@@ -48,12 +48,12 @@ how 是一个 Go 编写的命令行工具，将自然语言描述映射为 shell
 ```mermaid
 xychart-beta
     title "chapmanjacobd/how 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-11 4（+0）
+2026-12-09 4 → 2026-12-12 4（+0）
 
 
 ---

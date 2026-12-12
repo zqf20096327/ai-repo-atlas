@@ -1,6 +1,6 @@
 # br0ny4/artex-redev
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/br0ny4/artex-redev) · 个人维护 · 中文 README
+⭐ 7 · Go · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/br0ny4/artex-redev) · 个人维护 · 中文 README
 
 **面向授权安全测试者的 AI 作业台：在线测试/逆向/审计/样本分诊统一策略执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "br0ny4/artex-redev 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6, 6]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 6, 7]
 ```
 
-2026-11-26 3 → 2026-12-11 6（+3）
+2026-11-26 3 → 2026-12-12 7（+4）
 
 
 ---

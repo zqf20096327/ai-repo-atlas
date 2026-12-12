@@ -1,6 +1,6 @@
 # HzcIrving/SOTAFollow
 
-⭐ 25 · Python · 推送 2026-06-03 · [GitHub](https://github.com/HzcIrving/SOTAFollow) · 个人维护 · 中文 README
+⭐ 26 · Python · 推送 2026-06-03 · [GitHub](https://github.com/HzcIrving/SOTAFollow) · 个人维护 · 中文 README
 
 **AI/机器人前沿论文追踪笔记库：VLA、世界模型、RL、LLM 分类精读**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HzcIrving/SOTAFollow 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-12 25 → 2026-12-11 25（+0）
+2026-11-13 25 → 2026-12-12 26（+1）
 
 
 ---

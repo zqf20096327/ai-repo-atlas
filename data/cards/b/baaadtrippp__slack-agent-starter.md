@@ -1,6 +1,6 @@
 # baaadtrippp/slack-agent-starter
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/baaadtrippp/slack-agent-starter) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/baaadtrippp/slack-agent-starter) · 个人维护
 
 **在 Vercel 上运行自己的 Slack AI agent 参考实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baaadtrippp/slack-agent-starter 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-11"]
+    x-axis ["2026-11-16", "2026-12-12"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-16 7 → 2026-12-11 7（+0）
+2026-11-16 7 → 2026-12-12 7（+0）
 
 
 ---

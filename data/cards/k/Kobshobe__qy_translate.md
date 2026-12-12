@@ -1,6 +1,6 @@
 # Kobshobe/qy_translate
 
-⭐ 87 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Kobshobe/qy_translate) · [官网](https://rolemate.vip/qy_translate/) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Kobshobe/qy_translate) · [官网](https://rolemate.vip/qy_translate/) · 个人维护 · 中文 README
 
 **浏览器翻译扩展：多引擎与 AI 大模型网页翻译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kobshobe/qy_translate 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
     y-axis "stars" 85 --> 88
-    line [86, 87, 87]
+    line [86, 87, 86]
 ```
 
-2026-11-12 86 → 2026-12-11 87（+1）
+2026-11-13 86 → 2026-12-12 86（+0）
 
 
 ---

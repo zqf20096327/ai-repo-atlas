@@ -1,6 +1,6 @@
 # DjangoPeng/GitHubSentinel
 
-⭐ 370 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/DjangoPeng/GitHubSentinel) · 个人维护 · 中文 README
+⭐ 371 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/DjangoPeng/GitHubSentinel) · 个人维护 · 中文 README
 
 **AI Agent：自动追踪 GitHub 开源项目动态并生成报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DjangoPeng/GitHubSentinel 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
-    y-axis "stars" 367 --> 371
-    line [368, 370, 370]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
+    y-axis "stars" 367 --> 372
+    line [368, 370, 371]
 ```
 
-2026-11-12 368 → 2026-12-11 370（+2）
+2026-11-13 368 → 2026-12-12 371（+3）
 
 
 ---

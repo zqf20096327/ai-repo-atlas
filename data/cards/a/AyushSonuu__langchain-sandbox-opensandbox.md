@@ -1,6 +1,6 @@
 # AyushSonuu/langchain-sandbox-opensandbox
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/AyushSonuu/langchain-sandbox-opensandbox) · [官网](https://pypi.org/project/langchain-sandbox-opensandbox/) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/AyushSonuu/langchain-sandbox-opensandbox) · [官网](https://pypi.org/project/langchain-sandbox-opensandbox/) · 个人维护
 
 **让 LangChain Deep Agents 在 OpenSandbox 沙箱中执行代码与文件操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AyushSonuu/langchain-sandbox-opensandbox 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-12 14 → 2026-12-11 15（+1）
+2026-11-13 14 → 2026-12-12 16（+2）
 
 
 ---

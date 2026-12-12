@@ -1,6 +1,6 @@
 # t4zxxx1/colibri-mcp
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/t4zxxx1/colibri-mcp) · [官网](https://github.com/t4zxxx1/colibri-mcp#readme) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/t4zxxx1/colibri-mcp) · [官网](https://github.com/t4zxxx1/colibri-mcp#readme) · 个人维护
 
 **为 AI agent 提供网页浏览的 MCP 服务器：页面转紧凑文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "t4zxxx1/colibri-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-12 3 → 2026-12-11 4（+1）
+2026-11-13 3 → 2026-12-12 4（+1）
 
 
 ---

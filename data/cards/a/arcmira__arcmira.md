@@ -46,12 +46,12 @@ Arcmira 平台的官方 TypeScript/JavaScript SDK 与 CLI：通过 API 拉取 Yo
 ```mermaid
 xychart-beta
     title "arcmira/arcmira 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 15 --> 18
     line [17, 16, 16]
 ```
 
-2026-11-12 17 → 2026-12-11 16（-1）
+2026-11-13 17 → 2026-12-12 16（-1）
 
 
 ---

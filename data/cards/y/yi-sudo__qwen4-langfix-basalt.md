@@ -1,6 +1,6 @@
 # yi-sudo/qwen4-langfix-basalt
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix-basalt) · 个人维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix-basalt) · 个人维护 · 中文 README
 
 **修复 Qwen4-35B-A3B 语言混杂问题的 Basalt 推理引擎补丁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yi-sudo/qwen4-langfix-basalt 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 9
+    line [5, 7, 8]
 ```
 
-2026-12-09 5 → 2026-12-11 7（+2）
+2026-12-09 5 → 2026-12-12 8（+3）
 
 
 ---

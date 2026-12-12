@@ -45,13 +45,13 @@ Alan Code 是用 Python 实现的终端编码 agent，功能含异步 agent 循�
 
 ```mermaid
 xychart-beta
-    title "tboulet/Alan-Code-agent 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 28, 28]
+    title "tboulet/Alan-Code-agent 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 25 --> 29
+    line [26, 28, 28]
 ```
 
-2026-11-12 25 → 2026-12-11 28（+3）
+2026-11-13 26 → 2026-12-12 28（+2）
 
 
 ---

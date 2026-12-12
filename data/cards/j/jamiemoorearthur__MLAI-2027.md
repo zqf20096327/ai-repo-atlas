@@ -1,6 +1,6 @@
 # jamiemoorearthur/MLAI-2027
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/jamiemoorearthur/MLAI-2027) · 组织维护
+⭐ 3 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/jamiemoorearthur/MLAI-2027) · 组织维护
 
 **基于 2,000 种氧化物的机器学习带隙预测课程项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jamiemoorearthur/MLAI-2027 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

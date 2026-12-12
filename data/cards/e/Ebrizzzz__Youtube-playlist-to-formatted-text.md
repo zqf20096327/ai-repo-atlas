@@ -1,6 +1,6 @@
 # Ebrizzzz/Youtube-playlist-to-formatted-text
 
-⭐ 591 · Python · MIT · 推送 2026-02-17 · [GitHub](https://github.com/Ebrizzzz/Youtube-playlist-to-formatted-text) · 个人维护
+⭐ 592 · Python · MIT · 推送 2026-02-17 · [GitHub](https://github.com/Ebrizzzz/Youtube-playlist-to-formatted-text) · 个人维护
 
 **把 YouTube 播放列表字幕经 Gemini 精炼成结构化电子书文本的桌面工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ebrizzzz/Youtube-playlist-to-formatted-text 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 586 --> 592
-    line [587, 588, 589, 590, 591, 591]
+    title "Ebrizzzz/Youtube-playlist-to-formatted-text 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 587 --> 593
+    line [588, 589, 590, 591, 592]
 ```
 
-2026-11-12 587 → 2026-12-11 591（+4）
+2026-11-13 588 → 2026-12-12 592（+4）
 
 
 ---

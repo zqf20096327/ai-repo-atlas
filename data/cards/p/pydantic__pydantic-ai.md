@@ -1,10 +1,10 @@
 # pydantic/pydantic-ai
 
-⭐ 21,623 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
+⭐ 21,643 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
 
-**Python 类型安全的 AI Agent SDK：构建、运行与评测 AI 应用**
+**Python 开发者的类型化 AI agent SDK：接入各模型构建代理应用**
 
-Pydantic AI 是一个 Python AI SDK，提供带类型约束的 agent 循环，模型可通过字符串切换并支持失败回退。同一 agent 可部署于 Web 前端、终端、语音通话、后台队列等场景，覆盖结构化数据抽取、实时语音、图像生成与嵌入。配套 Pydantic AI Harness 提供记忆、guardrails、子 agent、持久化等能力，另有 Evals 评测、Graph 控制流、Logfire 可观测性与 Gateway 统一接入等独立包。安装基于 uv/pip，无需 API key 即可用内置 test 模型起步。
+Pydantic AI 是一个 Python AI SDK，提供类型化的 agent 循环，支持函数工具、结构化输出与依赖注入；同一 agent 可运行于终端、Web 前端、语音会话、持久化工作流引擎等前端。附带 Harness 能力集（记忆、护栏、子代理、规划等）、Pydantic Evals 评测、Graph 控制流，以及基于 OpenTelemetry 的可观测性。安装通过 uv/pip 从 PyPI 完成，内置 'test' 模型可不带 API key 启动。配套商业组件 Logfire 与 Gateway 另行提供。
 
 ## 筛选速览
 
@@ -26,40 +26,40 @@ Pydantic AI 是一个 Python AI SDK，提供带类型约束的 agent 循环，�
 
 ## 能力要点
 
-- 类型端到端：结构化输出、类型化依赖注入与工具签名校验
-- 模型以字符串切换，支持多 provider 与失败回退
-- 十种持久化引擎（Temporal/DBOS/Prefect 等）支持 durable execution
-- OpenTelemetry 原生埋点，配合 Logfire/Evals 做追踪与评测
+- 类型化端到端：结构化输出、类型化依赖注入与工具签名校验
+- 模型以字符串切换，支持故障回退，不锁定单一厂商
+- 能力（capability）机制组合工具、指令与设置，可组装成完整 agent
+- 十种持久化执行引擎集成（Temporal、DBOS、Prefect 等）
 
 ## 适用场景
 
-- 构建带类型校验的结构化数据抽取 agent
-- 在终端或 Web 前端部署编码 agent
-- 将 agent 运行于持久化工作流以处理长任务
-- 对 agent 输出与工具调用轨迹做数据集/线上评测
+- 用 Python 构建带类型校验的结构化数据抽取 agent
+- 把 agent 部署到后台队列做可恢复的长时任务
+- 给 agent 加实时语音或图像生成前端
+- 在终端运行 coding agent（Pax TUI）
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: **Pydantic AI** is the Python AI SDK: a typed, extensible agent loop with every model a string swap away, and anoth
-> L20: **Pydantic AI Harness** has everything an agent needs for complex, long-running work, snapped on as capabilities, f
 > L164: - **Any model, one Python API.** Virtually every model and provider (OpenAI, Anthropic, Google, Bedrock, Azure AI 
+> L206: - Pydantic AI: the type-safe AI SDK
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pydantic/pydantic-ai 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 21128 --> 21668
-    line [21173, 21194, 21209, 21224, 21247, 21261, 21278, 21295, 21316, 21328, 21337, 21357, 21388, 21415, 21431, 21436, 21452, 21476, 21503, 21521, 21545, 21548, 21556, 21591, 21623, 21623]
+    title "pydantic/pydantic-ai 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 21150 --> 21687
+    line [21194, 21209, 21224, 21247, 21261, 21278, 21295, 21316, 21328, 21337, 21357, 21388, 21415, 21431, 21436, 21452, 21476, 21503, 21521, 21545, 21548, 21556, 21591, 21623, 21643]
 ```
 
-2026-11-12 21,173 → 2026-12-11 21,623（+450）
+2026-11-13 21,194 → 2026-12-12 21,643（+449）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `92461d57f938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3e0fd0947b67` · [字段定义](../../DATASET.md)*

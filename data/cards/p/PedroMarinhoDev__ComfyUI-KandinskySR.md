@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-KandinskySR
 
-⭐ 89 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-KandinskySR) · [官网](https://huggingface.co/PedroMarinhoDev/Kandinsky-SR-ComfyUI) · 个人维护
+⭐ 92 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-KandinskySR) · [官网](https://huggingface.co/PedroMarinhoDev/Kandinsky-SR-ComfyUI) · 个人维护
 
 **在 ComfyUI 内原生运行 Kandinsky 视频/图像超分辨率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PedroMarinhoDev/ComfyUI-KandinskySR 星数(近 13 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 97
-    line [7, 36, 44, 55, 59, 65, 71, 74, 75, 79, 84, 89, 89]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 100
+    line [7, 36, 44, 55, 59, 65, 71, 74, 75, 79, 84, 89, 92]
 ```
 
-2026-11-27 7 → 2026-12-11 89（+82）
+2026-11-27 7 → 2026-12-12 92（+85）
 
 
 ---

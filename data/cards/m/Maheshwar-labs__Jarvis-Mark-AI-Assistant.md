@@ -1,6 +1,6 @@
 # Maheshwar-labs/Jarvis-Mark-AI-Assistant
 
-⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Maheshwar-labs/Jarvis-Mark-AI-Assistant) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Maheshwar-labs/Jarvis-Mark-AI-Assistant) · 个人维护
 
 **跨平台语音优先的桌面 AI 助手，支持本地与云引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Maheshwar-labs/Jarvis-Mark-AI-Assistant 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-11 4（+1）
+2026-12-04 3 → 2026-12-12 4（+1）
 
 
 ---

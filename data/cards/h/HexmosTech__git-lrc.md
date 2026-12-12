@@ -1,10 +1,10 @@
 # HexmosTech/git-lrc
 
-⭐ 1,496 · Go · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/HexmosTech/git-lrc) · [官网](https://hexmos.com/livereview/git-lrc/) · 组织维护
+⭐ 1,496 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/HexmosTech/git-lrc) · [官网](https://hexmos.com/livereview/git-lrc/) · 组织维护 · 中文 README
 
-**Git 提交时自动运行 AI 代码审查的钩子工具**
+**在 git commit 时自动运行 AI 代码审查的钩子工具**
 
-git-lrc 以钩子形式挂接 git commit，在每次提交落库前对暂存 diff 运行 AI 审查，覆盖 10 个风险类别与 100+ 失败模式（凭据泄漏、云成本、错误处理等）。审查结果在浏览器 UI 中以行内评论、严重度徽章与风险评分视图呈现，支持迭代/人工担保（vouch）/跳过（skip）三种决策，并生成摘要幻灯片。提供 claude-lrc 作为 Claude Code 内的 slash 命令形态，以及面向 CI 与编码代理的 --agent-mode JSON 非交互输出。免费层每月 30k LOC，Premium 从 $32/100k LOC 起，企业版支持自托管。
+git-lrc 通过 git hook 在每次 commit 前对暂存 diff 运行 AI 审查，覆盖 10 个风险类别与 100+ 失败模式。审查结果在浏览器 UI 中以 GitHub 风格 diff 与行内 AI 评论呈现，并提供 Issue Navigator 按严重度/类别过滤、Summary Deck 幻灯摘要、风险评分视图。支持手动 review/vouch/skip 工作流与面向编码代理和 CI 的 --agent-mode JSON 输出。安装后一次性 setup 绑定 LiveReview 与 Gemini API key，机器级生效。计费按 LOC：每月 30k 免费，Premium 起价 $32/100k LOC。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ git-lrc 以钩子形式挂接 git commit，在每次提交落库前对暂存 dif
 
 ## 能力要点
 
-- 钩入 git commit，提交前自动运行 AI 审查，10 类风险、100+ 失败模式
-- 三种决策路径：AI 迭代审查、人工 vouch、skip，git log 记录覆盖统计
-- claude-lrc 在 Claude Code 内提供 /lrc:review 等 slash 命令
-- --agent-mode 面向编码代理/CI 输出 JSON，写入 agent-reviewed 凭证
+- commit 时自动触发 AI 审查，无需逐仓库配置
+- Issue Navigator 按 10 个风险类别、严重度过滤审查结果
+- vouch/skip/agent-reviewed 三种提交前认证机制
+- 附 claude-lrc：在 Claude Code 内以 slash 命令运行同一审查流程
 
 ## 适用场景
 
-- 用 AI 代理生成代码后，提交前自动拦截凭据泄漏、错误逻辑等问题
-- 把审查发现复制回代理修复，迭代直至满意再 vouch 提交
-- CI 或编码代理流水线中非交互运行审查并输出 JSON 结果
-- 新工程师通过摘要幻灯片快速了解每次变更的内容与风险
+- 在 AI 生成代码合入前拦截凭据泄露、错误处理缺失等问题
+- 编码代理产出代码后用 --agent-mode 做非交互审查
+- 团队留存每次变更的审查摘要与迭代覆盖记录
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L18: **`git-lrc` is your braking system.** It hooks into `git commit` and runs an AI review on every diff _before_ it la
-> L135: 2. **Free Gemini API key** — grab one from Google AI Studio
-> L236: browser-based review UI. `--agent-mode` runs a real AI review non-interactively
+> L9:  Free, Micro AI Code Reviews That Run on Commit
+> L20: **`git-lrc` is your braking system.** It hooks into `git commit` and runs an AI review on every diff _before_ it la
+> L24: **At a glance:** 10 risk categories &middot; 100+ failure patterns tracked &middot; every commit scanned automatica
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HexmosTech/git-lrc 星数(近 16 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1489 --> 1498
-    line [1490, 1492, 1493, 1494, 1495, 1494, 1493, 1494, 1495, 1497, 1494, 1493, 1494, 1495, 1496, 1496]
+    title "HexmosTech/git-lrc 星数(近 15 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1491 --> 1498
+    line [1492, 1493, 1494, 1495, 1494, 1493, 1494, 1495, 1497, 1494, 1493, 1494, 1495, 1496, 1496]
 ```
 
-2026-11-12 1,490 → 2026-12-11 1,496（+6）
+2026-11-13 1,492 → 2026-12-12 1,496（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `e5d2cca0210d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `1a85e6d18bf6` · [字段定义](../../DATASET.md)*

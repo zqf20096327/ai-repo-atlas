@@ -1,6 +1,6 @@
 # spacepacket1/e3d-pod2vid
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/spacepacket1/e3d-pod2vid) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/spacepacket1/e3d-pod2vid) · 个人维护
 
 **将播客音频自动转为成片并发布 YouTube/社媒的流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spacepacket1/e3d-pod2vid 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-12 15 → 2026-12-11 15（+0）
+2026-11-13 15 → 2026-12-12 15（+0）
 
 
 ---

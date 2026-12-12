@@ -1,6 +1,6 @@
 # DaoSword/Time-Series-Forecasting-and-Deep-Learning
 
-⭐ 814 · Python · 推送 2026-12-09 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · 个人维护
+⭐ 814 · Python · 推送 2026-12-11 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · 个人维护
 
 **时序预测与深度学习研究资源清单（648 篇论文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DaoSword/Time-Series-Forecasting-and-Deep-Learning 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-25", "2026-12-12"]
     y-axis "stars" 811 --> 815
     line [812, 813, 814, 814]
 ```
 
-2026-11-12 812 → 2026-12-11 814（+2）
+2026-11-13 812 → 2026-12-12 814（+2）
 
 
 ---

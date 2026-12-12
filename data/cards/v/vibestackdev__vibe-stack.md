@@ -1,6 +1,6 @@
 # vibestackdev/vibe-stack
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/vibestackdev/vibe-stack) · [官网](https://vibestack0.gumroad.com/l/vibe-stack) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vibestackdev/vibe-stack) · [官网](https://vibestack0.gumroad.com/l/vibe-stack) · 个人维护
 
 **带 29 条架构规则的 Next.js 15 + Supabase 样板，约束 AI 编码助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vibestackdev/vibe-stack 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jontsai/openclaw-command-center
 
-⭐ 250 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jontsai/openclaw-command-center) · [官网](https://clawhub.ai/jontsai/command-center) · 个人维护 · 中文 README
+⭐ 251 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jontsai/openclaw-command-center) · [官网](https://clawhub.ai/jontsai/command-center) · 个人维护 · 中文 README
 
 **OpenClaw AI agent 部署的实时监控仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jontsai/openclaw-command-center 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 249 --> 251
-    line [250, 250]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 249 --> 252
+    line [250, 251]
 ```
 
-2026-11-12 250 → 2026-12-11 250（+0）
+2026-11-13 250 → 2026-12-12 251（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # timothystewart6/vllm-gb10
 
-⭐ 65 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/timothystewart6/vllm-gb10) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/timothystewart6/vllm-gb10) · 个人维护
 
 **面向 NVIDIA DGX Spark (GB10) 的 vLLM Docker 镜像构建与验证仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "timothystewart6/vllm-gb10 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-12"]
     y-axis "stars" 60 --> 66
     line [61, 62, 63, 64, 65, 65]
 ```
 
-2026-11-12 61 → 2026-12-11 65（+4）
+2026-11-13 61 → 2026-12-12 65（+4）
 
 
 ---

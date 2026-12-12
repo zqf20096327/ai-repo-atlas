@@ -1,6 +1,6 @@
 # BerriAI/agentchat
 
-⭐ 161 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BerriAI/agentchat) · 组织维护
+⭐ 161 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/BerriAI/agentchat) · 组织维护
 
 **将 AI agent 连接到 Slack/Teams 等聊天渠道的 Python SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/agentchat 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-12"]
     y-axis "stars" 154 --> 162
     line [155, 159, 160, 161, 161]
 ```
 
-2026-11-12 155 → 2026-12-11 161（+6）
+2026-11-13 155 → 2026-12-12 161（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # iTroy0/Keyhole
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
 **在 16GB AMD GPU 上运行超大 MoE 模型的推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iTroy0/Keyhole 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # spingras/hue-md
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/spingras/hue-md) · [官网](https://spingras.github.io/hue-md/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/spingras/hue-md) · [官网](https://spingras.github.io/hue-md/) · 个人维护
 
 **供开发者的 Markdown 状态扩展语法，AI 代理输出可读**
 
@@ -46,12 +46,12 @@ Hue MD 在 Markdown 中加入颜色跨度、diff 跨度、按键帽、进度条�
 ```mermaid
 xychart-beta
     title "spingras/hue-md 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-11 3（+0）
+2026-12-05 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TimeMachineLab/awesome-deepseek-harness-zh
 
-⭐ 27 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/TimeMachineLab/awesome-deepseek-harness-zh) · [官网](https://orbiorbi.com) · 组织维护 · 中文 README
+⭐ 28 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/TimeMachineLab/awesome-deepseek-harness-zh) · [官网](https://orbiorbi.com) · 组织维护 · 中文 README
 
 **DeepSeek Harness（dsh）中文使用指南与资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TimeMachineLab/awesome-deepseek-harness-zh 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 21 --> 28
-    line [22, 23, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 21 --> 29
+    line [22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-12 22 → 2026-12-11 27（+5）
+2026-11-13 22 → 2026-12-12 28（+6）
 
 
 ---

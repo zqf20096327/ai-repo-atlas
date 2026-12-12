@@ -1,6 +1,6 @@
 # litefuse/litefuse
 
-⭐ 120 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/litefuse/litefuse) · [官网](https://litefuse.ai) · 组织维护 · 中文 README
+⭐ 120 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/litefuse/litefuse) · [官网](https://litefuse.ai) · 组织维护 · 中文 README
 
 **开源 LLM 工程平台：团队协作开发、监控、评测与调试 AI 应用**
 
@@ -45,13 +45,13 @@ Langfuse 的 fork，将分析后端替换为 Apache Doris，并保持与上游 L
 
 ```mermaid
 xychart-beta
-    title "litefuse/litefuse 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 110 --> 121
-    line [111, 113, 114, 116, 117, 118, 119, 120, 120]
+    title "litefuse/litefuse 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 112 --> 121
+    line [113, 114, 116, 117, 118, 119, 120, 120]
 ```
 
-2026-11-12 111 → 2026-12-11 120（+9）
+2026-11-13 113 → 2026-12-12 120（+7）
 
 
 ---

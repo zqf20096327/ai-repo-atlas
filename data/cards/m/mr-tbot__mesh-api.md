@@ -1,6 +1,6 @@
 # mr-tbot/mesh-api
 
-⭐ 191 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/mr-tbot/mesh-api) · [官网](https://mesh-api.dev) · 个人维护
+⭐ 192 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/mr-tbot/mesh-api) · [官网](https://mesh-api.dev) · 个人维护
 
 **连接 LoRa mesh 与 AI/API 的路由桥接器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mr-tbot/mesh-api 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 186 --> 192
-    line [187, 188, 189, 190, 191, 191]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 186 --> 193
+    line [187, 188, 189, 190, 191, 192]
 ```
 
-2026-11-12 187 → 2026-12-11 191（+4）
+2026-11-13 187 → 2026-12-12 192（+5）
 
 
 ---

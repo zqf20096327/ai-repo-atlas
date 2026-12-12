@@ -1,6 +1,6 @@
 # VisualxIntelligence/motion-tools-and-skills
 
-⭐ 31 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 个人维护
 
 **为 AI agent 做动态设计提供的技能、提示词与工具集合**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VisualxIntelligence/motion-tools-and-skills 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 8 --> 33
-    line [10, 11, 12, 14, 15, 17, 22, 24, 25, 27, 28, 29, 30, 31, 31]
+    title "VisualxIntelligence/motion-tools-and-skills 星数(近 14 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 34
+    line [11, 12, 14, 15, 17, 22, 24, 25, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-12 10 → 2026-12-11 31（+21）
+2026-11-13 11 → 2026-12-12 32（+21）
 
 
 ---

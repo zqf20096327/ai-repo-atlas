@@ -46,12 +46,12 @@ Zanryo 跟踪 Codex、Claude Code、Antigravity、Grok Build 订阅的配额窗�
 ```mermaid
 xychart-beta
     title "kyaemma/Zanryo 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

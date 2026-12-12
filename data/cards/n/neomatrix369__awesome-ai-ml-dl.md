@@ -1,6 +1,6 @@
 # neomatrix369/awesome-ai-ml-dl
 
-⭐ 1,723 · Jupyter Notebook · NOASSERTION · 推送 2026-09-13 · [GitHub](https://github.com/neomatrix369/awesome-ai-ml-dl) · 个人维护
+⭐ 1,722 · Jupyter Notebook · NOASSERTION · 推送 2026-09-13 · [GitHub](https://github.com/neomatrix369/awesome-ai-ml-dl) · 个人维护
 
 **AI/ML/DL 学习资源与学习笔记的策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neomatrix369/awesome-ai-ml-dl 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-11"]
+    title "neomatrix369/awesome-ai-ml-dl 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-12"]
     y-axis "stars" 1719 --> 1724
-    line [1721, 1722, 1721, 1720, 1721, 1722, 1723, 1723]
+    line [1722, 1721, 1720, 1721, 1722, 1723, 1722]
 ```
 
-2026-11-12 1,721 → 2026-12-11 1,723（+2）
+2026-11-13 1,722 → 2026-12-12 1,722（+0）
 
 
 ---

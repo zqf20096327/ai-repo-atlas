@@ -1,6 +1,6 @@
 # OnlyTerp/opengrok
 
-⭐ 518 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/OnlyTerp/opengrok) · [官网](https://github.com/OnlyTerp/opengrok#-quick-start) · 个人维护
+⭐ 519 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/OnlyTerp/opengrok) · [官网](https://github.com/OnlyTerp/opengrok#-quick-start) · 个人维护
 
 **让 Grok Bot 使用任意模型的配置工具与模型切换面板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OnlyTerp/opengrok 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 511 --> 520
-    line [512, 514, 516, 517, 518, 519, 518, 519, 518, 517, 518, 518]
+    title "OnlyTerp/opengrok 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 513 --> 520
+    line [514, 516, 517, 518, 519, 518, 519, 518, 517, 518, 519]
 ```
 
-2026-11-12 512 → 2026-12-11 518（+6）
+2026-11-13 514 → 2026-12-12 519（+5）
 
 
 ---

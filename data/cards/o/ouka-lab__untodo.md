@@ -1,6 +1,6 @@
 # ouka-lab/untodo
 
-⭐ 36 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ouka-lab/untodo) · [官网](https://ouka-lab.github.io/untodo/) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ouka-lab/untodo) · [官网](https://ouka-lab.github.io/untodo/) · 个人维护 · 中文 README
 
 **给开发者与 AI 编程助手的类型安全 TODO 函数库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ouka-lab/untodo 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-12 36 → 2026-12-11 36（+0）
+2026-11-13 36 → 2026-12-12 36（+0）
 
 
 ---

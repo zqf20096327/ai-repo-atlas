@@ -1,6 +1,6 @@
 # Pupok462/open-geo
 
-⭐ 33 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Pupok462/open-geo) · [官网](https://pupok462.github.io/open-geo/) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Pupok462/open-geo) · [官网](https://pupok462.github.io/open-geo/) · 个人维护 · 中文 README
 
 **测量品牌在七大 AI 引擎答案中可见度的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pupok462/open-geo 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33, 33]
+    line [29, 30, 31, 32, 33, 32]
 ```
 
-2026-11-12 29 → 2026-12-11 33（+4）
+2026-11-13 29 → 2026-12-12 32（+3）
 
 
 ---

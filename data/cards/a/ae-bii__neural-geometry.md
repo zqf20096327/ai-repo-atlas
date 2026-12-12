@@ -44,12 +44,12 @@ Neural Geometry 是一个 Python 库，用于探索与操纵神经网络潜空�
 ```mermaid
 xychart-beta
     title "ae-bii/neural-geometry 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-12 19 → 2026-12-11 19（+0）
+2026-11-13 19 → 2026-12-12 19（+0）
 
 
 ---

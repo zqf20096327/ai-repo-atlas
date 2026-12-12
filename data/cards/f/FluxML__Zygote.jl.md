@@ -1,6 +1,6 @@
 # FluxML/Zygote.jl
 
-⭐ 1,587 · Julia · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/FluxML/Zygote.jl) · [官网](https://fluxml.ai/Zygote.jl/) · 组织维护
+⭐ 1,587 · Julia · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/FluxML/Zygote.jl) · [官网](https://fluxml.ai/Zygote.jl/) · 组织维护
 
 **Julia 语言的源到源自动微分库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FluxML/Zygote.jl 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1580 --> 1588
     line [1582, 1581, 1582, 1583, 1584, 1585, 1587, 1587]
 ```
 
-2026-11-12 1,582 → 2026-12-11 1,587（+5）
+2026-11-13 1,582 → 2026-12-12 1,587（+5）
 
 
 ---

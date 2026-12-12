@@ -1,6 +1,6 @@
 # paradigmxyz/evmbench
 
-⭐ 473 · TypeScript · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/paradigmxyz/evmbench) · [官网](https://paradigm.xyz/evmbench) · 组织维护
+⭐ 474 · TypeScript · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/paradigmxyz/evmbench) · [官网](https://paradigm.xyz/evmbench) · 组织维护
 
 **智能合约漏洞挖掘的基准评测与 agent 运行框架**
 
@@ -46,12 +46,12 @@ evmbench 提供一套面向智能合约漏洞检测的评测基准与 agent 运�
 ```mermaid
 xychart-beta
     title "paradigmxyz/evmbench 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 468 --> 474
-    line [470, 469, 471, 472, 473, 471, 472, 473, 473]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 468 --> 475
+    line [470, 469, 471, 472, 473, 471, 472, 473, 474]
 ```
 
-2026-11-12 470 → 2026-12-11 473（+3）
+2026-11-13 470 → 2026-12-12 474（+4）
 
 
 ---

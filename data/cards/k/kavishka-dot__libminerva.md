@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kavishka-dot/libminerva 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    title "kavishka-dot/libminerva 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
 ```
 
-2026-11-12 58 → 2026-12-11 59（+1）
+2026-11-13 59 → 2026-12-12 59（+0）
 
 
 ---

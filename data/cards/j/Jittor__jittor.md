@@ -1,6 +1,6 @@
 # Jittor/jittor
 
-⭐ 3,242 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Jittor/jittor) · [官网](https://cg.cs.tsinghua.edu.cn/jittor/) · 组织维护 · 中文 README
+⭐ 3,243 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Jittor/jittor) · [官网](https://cg.cs.tsinghua.edu.cn/jittor/) · 组织维护 · 中文 README
 
 **基于 JIT 编译与元算子的深度学习框架，面向研究者与开发者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jittor/jittor 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 3240 --> 3243
-    line [3242, 3241, 3242, 3241, 3242, 3242]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 3240 --> 3244
+    line [3242, 3241, 3242, 3241, 3242, 3243]
 ```
 
-2026-11-12 3,242 → 2026-12-11 3,242（+0）
+2026-11-13 3,242 → 2026-12-12 3,243（+1）
 
 
 ---

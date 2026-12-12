@@ -1,6 +1,6 @@
 # davidchris/fafycat
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/davidchris/fafycat) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/davidchris/fafycat) · 个人维护
 
 **本地机器学习分类银行交易 CSV 的隐私记账工具**
 
@@ -46,12 +46,12 @@ FafyCat 是一个本地优先的银行交易分类工具：导入银行 CSV 导�
 ```mermaid
 xychart-beta
     title "davidchris/fafycat 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 11（+1）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

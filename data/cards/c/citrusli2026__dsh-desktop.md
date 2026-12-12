@@ -1,6 +1,6 @@
 # citrusli2026/dsh-desktop
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/citrusli2026/dsh-desktop) · [官网](https://dsh-desktop.com) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/citrusli2026/dsh-desktop) · [官网](https://dsh-desktop.com) · 个人维护 · 中文 README
 
 **DeepSeek Harness 官方 WebUI 的非官方 Electron 桌面封装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "citrusli2026/dsh-desktop 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 21 --> 28
     line [22, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-12 22 → 2026-12-11 27（+5）
+2026-11-13 22 → 2026-12-12 27（+5）
 
 
 ---

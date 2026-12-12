@@ -1,6 +1,6 @@
 # redis-developer/ArXivChatGuru
 
-⭐ 561 · Python · MIT · 推送 2026-03-18 · [GitHub](https://github.com/redis-developer/ArXivChatGuru) · 组织维护
+⭐ 562 · Python · MIT · 推送 2026-03-18 · [GitHub](https://github.com/redis-developer/ArXivChatGuru) · 组织维护
 
 **面向 arXiv 论文的 RAG 问答演示应用（Streamlit+Redis）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "redis-developer/ArXivChatGuru 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 559 --> 562
-    line [561, 560, 561, 560, 561, 561]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 559 --> 563
+    line [561, 560, 561, 560, 561, 562]
 ```
 
-2026-11-12 561 → 2026-12-11 561（+0）
+2026-11-13 561 → 2026-12-12 562（+1）
 
 
 ---

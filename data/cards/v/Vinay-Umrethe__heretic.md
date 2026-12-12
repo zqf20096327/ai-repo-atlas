@@ -1,6 +1,6 @@
 # Vinay-Umrethe/heretic
 
-⭐ 953 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
+⭐ 982 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
 
 **本地对开源 LLM 做免训练行为修改的工具**
 
@@ -46,12 +46,12 @@ Heretic 是一个免训练的语言模型修改工具，用数学技术与对比
 ```mermaid
 xychart-beta
     title "Vinay-Umrethe/heretic 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 608 --> 984
-    line [639, 678, 821, 885, 953, 953]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 605 --> 1016
+    line [639, 678, 821, 885, 953, 982]
 ```
 
-2026-12-05 639 → 2026-12-11 953（+314）
+2026-12-05 639 → 2026-12-12 982（+343）
 
 
 ---

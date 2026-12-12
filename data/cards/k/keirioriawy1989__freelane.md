@@ -1,6 +1,6 @@
 # keirioriawy1989/freelane
 
-⭐ 177 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/keirioriawy1989/freelane) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开发者免费 AI API：13 个模型共用一个 OpenAI 兼容端点**
 
@@ -11,7 +11,7 @@ Freelane 将 13 个模型放在同一个 OpenAI 兼容端点之后，无需注�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

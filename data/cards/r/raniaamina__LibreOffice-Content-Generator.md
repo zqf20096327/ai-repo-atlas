@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raniaamina/LibreOffice-Content-Generator 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-12-05 69 → 2026-12-11 69（+0）
+2026-12-05 69 → 2026-12-12 69（+0）
 
 
 ---

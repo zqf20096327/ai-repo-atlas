@@ -1,6 +1,6 @@
 # LnYo-Cly/ai4j
 
-⭐ 444 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/LnYo-Cly/ai4j) · [官网](https://lnyo-cly.github.io/ai4j/) · 个人维护 · 中文 README
+⭐ 444 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/LnYo-Cly/ai4j) · [官网](https://lnyo-cly.github.io/ai4j/) · 个人维护 · 中文 README
 
 **面向 Java/Spring 开发者的 AI Agent 开发框架与桌面/终端 Agent 工作台**
 
@@ -46,12 +46,12 @@ AI4J 提供两条使用路径：一是 Java 8+ SDK，通过 Maven 依赖接入�
 ```mermaid
 xychart-beta
     title "LnYo-Cly/ai4j 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-12"]
     y-axis "stars" 440 --> 445
     line [441, 442, 443, 444, 444]
 ```
 
-2026-11-12 441 → 2026-12-11 444（+3）
+2026-11-13 441 → 2026-12-12 444（+3）
 
 
 ---

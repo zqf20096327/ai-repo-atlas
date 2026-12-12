@@ -1,6 +1,6 @@
 # poliakarmai/bybit-ws
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/poliakarmai/bybit-ws) · [官网](https://t.me/Gridbolbot) · 个人维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/poliakarmai/bybit-ws) · [官网](https://t.me/Gridbolbot) · 个人维护
 
 **面向 Bybit 合约的布林带网格自动交易引擎，带 ML 过滤与 MCP 接口**
 
@@ -46,12 +46,12 @@ Python 编写的 7x24 自动交易引擎：基于 Bollinger Bands 在日线级�
 ```mermaid
 xychart-beta
     title "poliakarmai/bybit-ws 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-12"]
     y-axis "stars" 21 --> 24
     line [22, 23, 22, 23, 22, 22]
 ```
 
-2026-11-12 22 → 2026-12-11 22（+0）
+2026-11-13 22 → 2026-12-12 22（+0）
 
 
 ---

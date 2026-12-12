@@ -1,6 +1,6 @@
 # carsaimz/xcoder
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/carsaimz/xcoder) · [官网](https://xcoderapp.vercel.app) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/carsaimz/xcoder) · [官网](https://xcoderapp.vercel.app) · 个人维护
 
 **面向 Android 的离线优先移动代码编辑器，内置 AI agent 与终端**
 
@@ -46,12 +46,12 @@ Acode 的 fork，基于 Cordova 与 CodeMirror 6 构建。提供 100+ 语言语�
 ```mermaid
 xychart-beta
     title "carsaimz/xcoder 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-11 10（+0）
+2026-12-10 10 → 2026-12-12 11（+1）
 
 
 ---

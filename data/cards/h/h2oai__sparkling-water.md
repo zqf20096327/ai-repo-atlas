@@ -1,6 +1,6 @@
 # h2oai/sparkling-water
 
-⭐ 982 · Scala · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/h2oai/sparkling-water) · [官网](https://docs.h2o.ai/sparkling-water/3.3/latest-stable/doc/index.html) · 组织维护
+⭐ 982 · Scala · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/h2oai/sparkling-water) · [官网](https://docs.h2o.ai/sparkling-water/3.3/latest-stable/doc/index.html) · 组织维护
 
 **将 H2O-3 机器学习引擎集成进 Spark 集群的库**
 
@@ -45,12 +45,12 @@ Sparkling Water 将 H2O-3 机器学习引擎与 Apache Spark 集成：提供 Spa
 ```mermaid
 xychart-beta
     title "h2oai/sparkling-water 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-11"]
+    x-axis ["2026-10-18", "2026-12-12"]
     y-axis "stars" 981 --> 983
     line [982, 982]
 ```
 
-2026-10-18 982 → 2026-12-11 982（+0）
+2026-10-18 982 → 2026-12-12 982（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jolovicdev/bowerbird
 
-⭐ 20 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jolovicdev/bowerbird) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jolovicdev/bowerbird) · 个人维护
 
 **开源本地优先研究笔记应用：问答 PDF/网页/视频，引文逐句核验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jolovicdev/bowerbird 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 20, 20]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 14 --> 23
+    line [15, 16, 17, 18, 20, 22]
 ```
 
-2026-11-12 15 → 2026-12-11 20（+5）
+2026-11-13 15 → 2026-12-12 22（+7）
 
 
 ---

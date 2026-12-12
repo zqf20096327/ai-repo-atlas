@@ -1,6 +1,6 @@
 # push-based/ai-life-performance-coach
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/push-based/ai-life-performance-coach) · [官网](https://push-based.github.io/ai-life-performance-coach/) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/push-based/ai-life-performance-coach) · [官网](https://push-based.github.io/ai-life-performance-coach/) · 组织维护
 
 **基于 Obsidian 笔记库的 AI 目标规划与深度学习教练系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "push-based/ai-life-performance-coach 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 28 --> 55
-    line [30, 34, 35, 36, 38, 39, 51, 52, 53, 53]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 28 --> 58
+    line [30, 34, 35, 36, 38, 39, 51, 52, 53, 56]
 ```
 
-2026-11-26 30 → 2026-12-11 53（+23）
+2026-11-26 30 → 2026-12-12 56（+26）
 
 
 ---

@@ -1,6 +1,6 @@
 # clawplays/ospec
 
-⭐ 392 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/clawplays/ospec) · [官网](https://ospec.ai) · 组织维护 · 中文 README
+⭐ 393 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/clawplays/ospec) · [官网](https://ospec.ai) · 组织维护 · 中文 README
 
 **面向 AI 编码代理的规格驱动工作流框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clawplays/ospec 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12"]
     y-axis "stars" 390 --> 394
-    line [391, 392, 393, 392, 392]
+    line [391, 392, 393, 392, 393]
 ```
 
-2026-11-12 391 → 2026-12-11 392（+1）
+2026-11-13 391 → 2026-12-12 393（+2）
 
 
 ---

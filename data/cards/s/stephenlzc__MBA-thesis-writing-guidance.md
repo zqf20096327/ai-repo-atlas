@@ -1,6 +1,6 @@
 # stephenlzc/MBA-thesis-writing-guidance
 
-⭐ 12 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/stephenlzc/MBA-thesis-writing-guidance) · [官网](https://stephenlzc.github.io/MBA-thesis-writing-guidance/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/stephenlzc/MBA-thesis-writing-guidance) · [官网](https://stephenlzc.github.io/MBA-thesis-writing-guidance/) · 个人维护 · 中文 README
 
 **中国 MBA/EMBA 毕业论文的 AI 辅助写作规范与技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stephenlzc/MBA-thesis-writing-guidance 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 12, 12]
+    line [10, 11, 12, 13, 12, 13]
 ```
 
-2026-11-15 10 → 2026-12-11 12（+2）
+2026-11-15 10 → 2026-12-12 13（+3）
 
 
 ---

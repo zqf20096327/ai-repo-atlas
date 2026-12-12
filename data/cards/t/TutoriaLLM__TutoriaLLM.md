@@ -1,6 +1,6 @@
 # TutoriaLLM/TutoriaLLM
 
-⭐ 304 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TutoriaLLM/TutoriaLLM) · [官网](https://tutoriallm.com) · 组织维护
+⭐ 304 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/TutoriaLLM/TutoriaLLM) · [官网](https://tutoriallm.com) · 组织维护
 
 **面向 K-12 的自托管 LLM 编程学习平台**
 
@@ -44,12 +44,12 @@ TutoriaLLM 是可在 Web 上使用的自托管编程学习平台，面向 K-12 �
 ```mermaid
 xychart-beta
     title "TutoriaLLM/TutoriaLLM 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 302 --> 305
     line [303, 304, 304]
 ```
 
-2026-11-12 303 → 2026-12-11 304（+1）
+2026-11-13 303 → 2026-12-12 304（+1）
 
 
 ---

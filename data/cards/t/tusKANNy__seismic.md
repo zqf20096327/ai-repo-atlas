@@ -1,6 +1,6 @@
 # tusKANNy/seismic
 
-⭐ 144 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tusKANNy/seismic) · 组织维护
+⭐ 145 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tusKANNy/seismic) · 组织维护
 
 **面向学习型稀疏向量的微秒级检索引擎（Rust+Python）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tusKANNy/seismic 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 141 --> 145
-    line [142, 143, 144, 144]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 141 --> 146
+    line [142, 143, 144, 145]
 ```
 
-2026-11-12 142 → 2026-12-11 144（+2）
+2026-11-13 142 → 2026-12-12 145（+3）
 
 
 ---

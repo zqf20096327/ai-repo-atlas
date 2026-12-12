@@ -1,6 +1,6 @@
 # duskly-jpg/data-agent
 
-⭐ 23 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/duskly-jpg/data-agent) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/duskly-jpg/data-agent) · 个人维护 · 中文 README
 
 **自然语言问数 DataAgent：自动出 SQL 与结论并治理幻觉**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duskly-jpg/data-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 21 --> 46
+    line [23, 44]
 ```
 
-2026-12-10 23 → 2026-12-11 23（+0）
+2026-12-10 23 → 2026-12-12 44（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # krewbot-organization/LocalMuse
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
 
 **自托管的个人 AI 助手：数据留在你自己的机器上**
 
@@ -46,12 +46,12 @@ Krewbot 的开源代码（localmuse），包含服务器、Mac 与 iPhone 应用
 ```mermaid
 xychart-beta
     title "krewbot-organization/LocalMuse 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 5, 7, 7]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 9
+    line [5, 7, 5, 7, 8]
 ```
 
-2026-12-05 5 → 2026-12-11 7（+2）
+2026-12-05 5 → 2026-12-12 8（+3）
 
 
 ---

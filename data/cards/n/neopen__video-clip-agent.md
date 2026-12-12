@@ -1,6 +1,6 @@
 # neopen/video-clip-agent
 
-⭐ 47 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/neopen/video-clip-agent) · [官网](https://clip.helpenx.com/) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/neopen/video-clip-agent) · [官网](https://clip.helpenx.com/) · 个人维护 · 中文 README
 
 **自然语言驱动的视频混剪智能体：分析、筛选、裁剪、合成多个视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neopen/video-clip-agent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-12 46 → 2026-12-11 47（+1）
+2026-11-13 46 → 2026-12-12 48（+2）
 
 
 ---

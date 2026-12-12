@@ -1,6 +1,6 @@
 # jmmana/sqlguardllm
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 个人维护
 
 **为 LLM 应用校验并改写 AI 生成 SQL 的防火墙库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jmmana/sqlguardllm 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12"]
     y-axis "stars" 8 --> 27
     line [9, 16, 19, 20, 22, 24, 26, 26]
 ```
 
-2026-11-27 9 → 2026-12-11 26（+17）
+2026-11-27 9 → 2026-12-12 26（+17）
 
 
 ---

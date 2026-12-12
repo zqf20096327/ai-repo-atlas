@@ -1,6 +1,6 @@
 # daugf2527/maiyulao-cad
 
-⭐ 28 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/daugf2527/maiyulao-cad) · [官网](https://github.com/daugf2527/maiyulao-cad) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/daugf2527/maiyulao-cad) · [官网](https://github.com/daugf2527/maiyulao-cad) · 个人维护 · 中文 README
 
 **给 AI Agent 提供免 AutoCAD/ODA 的 DWG/DXF 解析与 MCP 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "daugf2527/maiyulao-cad 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 27 --> 47
+    line [28, 46]
 ```
 
-2026-12-10 28 → 2026-12-11 28（+0）
+2026-12-10 28 → 2026-12-12 46（+18）
 
 
 ---

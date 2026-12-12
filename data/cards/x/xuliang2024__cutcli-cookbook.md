@@ -1,6 +1,6 @@
 # xuliang2024/cutcli-cookbook
 
-⭐ 207 · JavaScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/xuliang2024/cutcli-cookbook) · [官网](https://docs.cutcli.com) · 组织维护 · 中文 README
+⭐ 206 · JavaScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/xuliang2024/cutcli-cookbook) · [官网](https://docs.cutcli.com) · 组织维护 · 中文 README
 
 **cutcli 的官方食谱库：示例、JSON 模板与 AI 提示词，用于代码生成剪映草稿**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xuliang2024/cutcli-cookbook 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 200 --> 208
-    line [201, 203, 204, 205, 206, 207, 207]
+    title "xuliang2024/cutcli-cookbook 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 202 --> 208
+    line [203, 204, 205, 206, 207, 206]
 ```
 
-2026-11-12 201 → 2026-12-11 207（+6）
+2026-11-13 203 → 2026-12-12 206（+3）
 
 
 ---

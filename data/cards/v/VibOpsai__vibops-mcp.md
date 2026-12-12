@@ -1,6 +1,6 @@
 # VibOpsai/vibops-mcp
 
-⭐ 20 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/VibOpsai/vibops-mcp) · [官网](https://vibops.ai) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/VibOpsai/vibops-mcp) · [官网](https://vibops.ai) · 组织维护
 
 **MCP 服务器：让 AI 助手操作 GPU 基础设施与 Agent FinOps**
 
@@ -46,12 +46,12 @@ vibops-mcp 是连接 AI 助手与 VibOps 平台的 MCP 服务器，通过 pip �
 ```mermaid
 xychart-beta
     title "VibOpsai/vibops-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

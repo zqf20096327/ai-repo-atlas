@@ -1,6 +1,6 @@
 # jszmajda/lid
 
-⭐ 123 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jszmajda/lid) · [官网](https://linked-intent.dev) · 个人维护
+⭐ 124 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jszmajda/lid) · [官网](https://linked-intent.dev) · 个人维护
 
 **面向 agentic coding 的规格驱动开发方法论与 Claude Code 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jszmajda/lid 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 117 --> 124
-    line [118, 119, 120, 121, 122, 123, 123]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 117 --> 125
+    line [118, 119, 120, 121, 122, 123, 124]
 ```
 
-2026-11-12 118 → 2026-12-11 123（+5）
+2026-11-13 118 → 2026-12-12 124（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # lemconn/openlynx
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护
 
 **自托管 LLM/MCP 网关：让模型客户端接入任意上游提供商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lemconn/openlynx 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 199 --> 201
     line [200, 200]
 ```
 
-2026-12-09 200 → 2026-12-11 200（+0）
+2026-12-09 200 → 2026-12-12 200（+0）
 
 
 ---

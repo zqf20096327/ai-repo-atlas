@@ -1,6 +1,6 @@
 # Impertio-Studio/Three.js-Claude-Skill-Package
 
-⭐ 47 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package) · [官网](https://threejs.org/) · 组织维护
+⭐ 50 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package) · [官网](https://threejs.org/) · 组织维护
 
 **给 Claude Code 用的 Three.js 开发技能包（24 个 SKILL.md）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Impertio-Studio/Three.js-Claude-Skill-Package 星数(近 13 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 29 --> 48
-    line [30, 31, 33, 34, 37, 38, 39, 40, 41, 42, 46, 47, 47]
+    title "Impertio-Studio/Three.js-Claude-Skill-Package 星数(近 12 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 30 --> 51
+    line [31, 33, 34, 37, 38, 39, 40, 41, 42, 46, 47, 50]
 ```
 
-2026-11-12 30 → 2026-12-11 47（+17）
+2026-11-13 31 → 2026-12-12 50（+19）
 
 
 ---

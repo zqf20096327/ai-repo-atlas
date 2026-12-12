@@ -1,6 +1,6 @@
 # professorpalmer/kintsugi-method
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/professorpalmer/kintsugi-method) · [官网](https://doi.org/10.5281/zenodo.24455575) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/professorpalmer/kintsugi-method) · [官网](https://doi.org/10.5281/zenodo.24455575) · 个人维护
 
 **定位 LLM agent 决策错误并在最便宜层面修复的方法论文与证据档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "professorpalmer/kintsugi-method 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-12-04 21 → 2026-12-11 22（+1）
+2026-12-04 21 → 2026-12-12 23（+2）
 
 
 ---

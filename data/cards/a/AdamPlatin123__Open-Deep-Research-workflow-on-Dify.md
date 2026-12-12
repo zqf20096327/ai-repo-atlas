@@ -1,6 +1,6 @@
 # AdamPlatin123/Open-Deep-Research-workflow-on-Dify
 
-⭐ 322 · 推送 2026-08-18 · [GitHub](https://github.com/AdamPlatin123/Open-Deep-Research-workflow-on-Dify) · 个人维护 · 中文 README
+⭐ 323 · 推送 2026-08-18 · [GitHub](https://github.com/AdamPlatin123/Open-Deep-Research-workflow-on-Dify) · 个人维护 · 中文 README
 
 **Dify 平台上的 Deep Research 工作流：多源检索生成带引用长文报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdamPlatin123/Open-Deep-Research-workflow-on-Dify 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 320 --> 323
-    line [321, 322, 322]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 320 --> 324
+    line [321, 322, 323]
 ```
 
-2026-11-12 321 → 2026-12-11 322（+1）
+2026-11-13 321 → 2026-12-12 323（+2）
 
 
 ---

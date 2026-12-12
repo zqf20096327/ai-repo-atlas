@@ -1,6 +1,6 @@
 # duanemay/chatgpt-cli
 
-⭐ 38 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/duanemay/chatgpt-cli) · 个人维护
+⭐ 38 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/duanemay/chatgpt-cli) · 个人维护
 
 **命令行调用 ChatGPT 的 CLI 工具：聊天/图像/语音/转录/嵌入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "duanemay/chatgpt-cli 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-12 38 → 2026-12-11 38（+0）
+2026-11-13 38 → 2026-12-12 38（+0）
 
 
 ---

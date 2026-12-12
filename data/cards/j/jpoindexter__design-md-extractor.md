@@ -1,6 +1,6 @@
 # jpoindexter/design-md-extractor
 
-⭐ 75 · TypeScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/jpoindexter/design-md-extractor) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jpoindexter/design-md-extractor) · 个人维护
 
 **从网站提取设计系统并生成 DESIGN.md 与设计 tokens 的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jpoindexter/design-md-extractor 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-12"]
     y-axis "stars" 69 --> 76
     line [70, 71, 73, 74, 75, 75]
 ```
 
-2026-11-12 70 → 2026-12-11 75（+5）
+2026-11-13 70 → 2026-12-12 75（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # jakubsuplicki/codument
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/jakubsuplicki/codument) · [官网](https://www.npmjs.com/package/codument) · 个人维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jakubsuplicki/codument) · [官网](https://www.npmjs.com/package/codument) · 个人维护
 
 **给 AI 编码代理变更加文档护栏的 CLI 安全层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jakubsuplicki/codument 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-12 48 → 2026-12-11 48（+0）
+2026-11-13 48 → 2026-12-12 48（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # FlorianBruniaux/claude-code-ultimate-guide
 
-⭐ 7,662 · Python · CC-BY-SA-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
+⭐ 7,671 · Python · CC-BY-SA-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
 
-**面向工程师的 Claude Code 使用指南：从入门到规模化落地**
+**面向工程师的 Claude Code 学习指南与 MCP 检索服务**
 
-一份大型 Claude Code 中文之外的英文综合指南，网站为主阅读界面，仓库存放 Markdown 源文件、可复用模板与机器可读索引。内容按 Start/Build/Scale 组织：安装与首个任务、学习路径、Agent 与 harness 工程、上下文与记忆、工作流（TDD、Plan-Driven、Best-of-N 等）、安全加固与沙箱隔离、可观测性、团队采用与成本核算。另提供 MCP server（17 工具、7 资源、1 prompt），可从 Claude Code、Codex、Cursor、VS Code 等客户端查询指南内容。许可为 CC BY-SA 4.0。
+以 Claude Code 为主题的系统性指南：仓库保存指南的 Markdown 源文件、机器可读索引与导航契约，网站为主要阅读界面。内容按 Start/Build/Scale 组织，覆盖安装、首个任务、学习路径、Agent 工程、上下文与记忆、工作流、安全加固、可观测性、团队采纳与成本核算等章节。指南本身通过 npx 提供 stdio MCP server，含 17 个工具与 7 个资源，可从 Claude Code、Codex、Cursor 等 MCP 客户端查询。许可证为 CC BY-SA 4.0。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 430K+ 行指南，含 Markdown 源、机器可读 navigation.json/llms.txt 索引
-- MCP server 形式发布（npx），提供 17 个工具供任意 MCP 客户端查询
-- 按角色划分学习路径：开发者、技术负责人、管理者、安全/平台、产品、非开发者
-- 覆盖安全加固、沙箱隔离、提示注入防护与企业治理章节
+- 内容按 Start/Build/Scale 分层，覆盖从入门到企业治理的章节
+- 提供 stdio MCP server（17 个工具、7 个资源、1 个 prompt），可从多种 MCP 客户端查询指南内容
+- 机器可读索引（navigation.json、llms.txt、reference.yaml）与网站共享同一意图模型
+- 提供 Markdown、速查表、PDF/EPUB、测验、图表等多种格式
 
 ## 适用场景
 
-- 从零学习 Claude Code 安装、认证与第一个任务
-- 为团队制定 AI 辅助开发的方法论与安全边界
-- 通过 MCP server 在编码客户端中随时检索指南内容
-- 评估 Claude Code 的团队采用成本与订阅策略
+- 按角色选择学习路径系统学习 Claude Code
+- 在设计 agent 工作流和安全边界时查阅权衡与操作步骤
+- 把指南接入 MCP 客户端在编码过程中检索参考内容
 
 ## 场景标签
 
@@ -39,20 +38,20 @@
 ## 证据(README 行号)
 
 > L17: Learn Claude Code, build reliable agents, and scale their use safely. The website is the primary reading and discov
-> L238: |Machine-readable index|Search and retrieval by an AI assistant|Guide MCP|llms.txt and reference.yaml|
+> L240: ## MCP Server: Use the guide from any coding client
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "FlorianBruniaux/claude-code-ultimate-guide 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 6300 --> 7785
-    line [6423, 6434, 6440, 6447, 6458, 6468, 6475, 6484, 6494, 6508, 6922, 7261, 7432, 7467, 7491, 7511, 7542, 7568, 7588, 7607, 7616, 7627, 7634, 7644, 7662, 7662]
+    title "FlorianBruniaux/claude-code-ultimate-guide 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 6311 --> 7794
+    line [6434, 6440, 6447, 6458, 6468, 6475, 6484, 6494, 6508, 6922, 7261, 7432, 7467, 7491, 7511, 7542, 7568, 7588, 7607, 7616, 7627, 7634, 7644, 7662, 7671]
 ```
 
-2026-11-12 6,423 → 2026-12-11 7,662（+1,239）
+2026-11-13 6,434 → 2026-12-12 7,671（+1,237）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `53939998539e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ac1f2a7dd55c` · [字段定义](../../DATASET.md)*

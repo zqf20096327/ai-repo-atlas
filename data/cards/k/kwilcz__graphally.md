@@ -1,6 +1,6 @@
 # kwilcz/graphally
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kwilcz/graphally) · 个人维护
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kwilcz/graphally) · 个人维护
 
 **让 AI agent 生成可编辑 SVG 技术架构图的技能与渲染引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kwilcz/graphally 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-12 24 → 2026-12-11 27（+3）
+2026-11-13 24 → 2026-12-12 27（+3）
 
 
 ---

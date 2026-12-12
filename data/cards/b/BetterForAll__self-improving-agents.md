@@ -1,6 +1,6 @@
 # BetterForAll/self-improving-agents
 
-⭐ 140 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/BetterForAll/self-improving-agents) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/BetterForAll/self-improving-agents) · 个人维护
 
 **四级自我改进代码 agent 研究框架：从简单循环到对抗演化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BetterForAll/self-improving-agents 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-12"]
     y-axis "stars" 137 --> 146
-    line [145, 139, 138, 139, 140, 140]
+    line [145, 139, 138, 139, 140, 141]
 ```
 
-2026-11-12 145 → 2026-12-11 140（-5）
+2026-11-13 145 → 2026-12-12 141（-4）
 
 
 ---

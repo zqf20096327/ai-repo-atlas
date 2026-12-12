@@ -1,6 +1,6 @@
 # JudgmentLabs/judgeval
 
-⭐ 1,073 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/JudgmentLabs/judgeval) · [官网](https://judgmentlabs.ai/) · 组织维护
+⭐ 1,073 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/JudgmentLabs/judgeval) · [官网](https://judgmentlabs.ai/) · 组织维护
 
 **为 LLM agent 用户提供追踪与评估的开源 SDK**
 
@@ -46,13 +46,13 @@ Judgeval 是 Judgment Labs 维护的开源 Python SDK，面向构建 LLM agent �
 
 ```mermaid
 xychart-beta
-    title "JudgmentLabs/judgeval 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-11"]
+    title "JudgmentLabs/judgeval 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1072 --> 1076
-    line [1075, 1074, 1075, 1074, 1073, 1074, 1073, 1074, 1073, 1073]
+    line [1074, 1075, 1074, 1073, 1074, 1073, 1074, 1073, 1073]
 ```
 
-2026-11-12 1,075 → 2026-12-11 1,073（-2）
+2026-11-13 1,074 → 2026-12-12 1,073（-1）
 
 
 ---

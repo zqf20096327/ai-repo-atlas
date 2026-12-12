@@ -1,6 +1,6 @@
 # google-deepmind/loft
 
-⭐ 237 · Python · Apache-2.0 · 推送 2026-04-13 · [GitHub](https://github.com/google-deepmind/loft) · 组织维护
+⭐ 238 · Python · Apache-2.0 · 推送 2026-04-13 · [GitHub](https://github.com/google-deepmind/loft) · 组织维护
 
 **百万级 token 长上下文评测基准（35 数据集，4 模态）**
 
@@ -46,12 +46,12 @@ Google DeepMind 发布的 LOFT 长上下文基准，配套论文《Can Long-Cont
 ```mermaid
 xychart-beta
     title "google-deepmind/loft 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-12"]
     y-axis "stars" 235 --> 240
-    line [239, 237, 236, 237, 237]
+    line [239, 237, 236, 237, 238]
 ```
 
-2026-11-12 239 → 2026-12-11 237（-2）
+2026-11-13 239 → 2026-12-12 238（-1）
 
 
 ---

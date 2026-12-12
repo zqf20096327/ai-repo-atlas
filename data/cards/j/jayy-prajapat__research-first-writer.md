@@ -1,6 +1,6 @@
 # jayy-prajapat/research-first-writer
 
-⭐ 5 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jayy-prajapat/research-first-writer) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jayy-prajapat/research-first-writer) · 个人维护
 
 **让 AI 按真实搜索结果写作并核查事实的文章撰写 skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jayy-prajapat/research-first-writer 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 6（+1）
 
 
 ---

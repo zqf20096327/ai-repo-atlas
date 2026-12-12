@@ -1,6 +1,6 @@
 # pinecone-io/pinecone-ts-client
 
-⭐ 278 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/pinecone-io/pinecone-ts-client) · [官网](https://www.pinecone.io) · 组织维护
+⭐ 278 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pinecone-io/pinecone-ts-client) · [官网](https://www.pinecone.io) · 组织维护
 
 **Pinecone 向量数据库的官方 TypeScript/Node 客户端 SDK**
 
@@ -45,12 +45,12 @@ Pinecone 官方维护的 TypeScript SDK，面向在服务端构建全文检索�
 ```mermaid
 xychart-beta
     title "pinecone-io/pinecone-ts-client 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
     y-axis "stars" 277 --> 280
     line [279, 278, 278]
 ```
 
-2026-11-12 279 → 2026-12-11 278（-1）
+2026-11-13 279 → 2026-12-12 278（-1）
 
 
 ---

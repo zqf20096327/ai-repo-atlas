@@ -1,6 +1,6 @@
 # utakamo/oasis
 
-⭐ 42 · Lua · MIT · 推送 2026-11-08 · [GitHub](https://github.com/utakamo/oasis) · [官网](https://utakamo.com/article/openwrt/myapp/oasis/intro.html) · 个人维护 · 中文 README
+⭐ 43 · Lua · MIT · 推送 2026-11-08 · [GitHub](https://github.com/utakamo/oasis) · [官网](https://utakamo.com/article/openwrt/myapp/oasis/intro.html) · 个人维护 · 中文 README
 
 **OpenWrt 路由器上的 AI 聊天助手，用 AI 生成并校验路由器配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "utakamo/oasis 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-11-12 41 → 2026-12-11 42（+1）
+2026-11-13 41 → 2026-12-12 43（+2）
 
 
 ---

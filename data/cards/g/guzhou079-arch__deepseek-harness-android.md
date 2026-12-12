@@ -1,6 +1,6 @@
 # guzhou079-arch/deepseek-harness-android
 
-⭐ 136 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/guzhou079-arch/deepseek-harness-android) · [官网](https://github.com/guzhou079-arch/deepseek-harness-android/releases) · 个人维护 · 中文 README
+⭐ 138 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/guzhou079-arch/deepseek-harness-android) · [官网](https://github.com/guzhou079-arch/deepseek-harness-android/releases) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 打包成免 root 直装的安卓 APK**
 
@@ -45,13 +45,13 @@ DeepSeek Harness 的安卓移植增强版：通过 APK 安装后填 API Key 即�
 
 ```mermaid
 xychart-beta
-    title "guzhou079-arch/deepseek-harness-android 星数(近 21 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 92 --> 140
-    line [96, 99, 102, 109, 110, 111, 113, 115, 119, 121, 123, 124, 125, 126, 128, 132, 133, 134, 135, 136, 136]
+    title "guzhou079-arch/deepseek-harness-android 星数(近 20 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 96 --> 141
+    line [99, 102, 109, 110, 111, 113, 115, 119, 121, 123, 124, 125, 126, 128, 132, 133, 134, 135, 136, 138]
 ```
 
-2026-11-12 96 → 2026-12-11 136（+40）
+2026-11-13 99 → 2026-12-12 138（+39）
 
 
 ---

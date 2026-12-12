@@ -1,6 +1,6 @@
 # GetBelki/SEO-GEO-Playbook
 
-⭐ 8 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/GetBelki/SEO-GEO-Playbook) · [官网](https://getbelki.com) · 个人维护
+⭐ 8 · CC-BY-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/GetBelki/SEO-GEO-Playbook) · [官网](https://getbelki.com) · 个人维护
 
 **面向电商的 SEO/GEO 知识库：AI 助手可引用的带出处参考**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GetBelki/SEO-GEO-Playbook 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-11-12 8 → 2026-12-11 8（+0）
+2026-11-13 8 → 2026-12-12 8（+0）
 
 
 ---

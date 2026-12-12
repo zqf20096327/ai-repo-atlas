@@ -1,6 +1,6 @@
 # ayushcmd/AyushLM
 
-⭐ 60 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ayushcmd/AyushLM) · [官网](https://ayushlm.pages.dev) · 个人维护
+⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ayushcmd/AyushLM) · [官网](https://ayushlm.pages.dev) · 个人维护
 
 **个人版 AI 助手平台：让访客通过对话了解 Ayush Raj**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ayushcmd/AyushLM 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
     y-axis "stars" 48 --> 62
-    line [49, 59, 61, 60, 60]
+    line [49, 59, 61, 60, 59]
 ```
 
-2026-12-03 49 → 2026-12-11 60（+11）
+2026-12-03 49 → 2026-12-12 59（+10）
 
 
 ---

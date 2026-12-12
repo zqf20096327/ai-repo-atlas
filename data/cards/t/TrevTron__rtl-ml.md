@@ -1,6 +1,6 @@
 # TrevTron/rtl-ml
 
-⭐ 253 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/TrevTron/rtl-ml) · 个人维护
+⭐ 253 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TrevTron/rtl-ml) · 个人维护
 
 **RTL-SDR 无线电信号机器学习分类器，运行于 ARM 单板机**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TrevTron/rtl-ml 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-23", "2026-12-12"]
     y-axis "stars" 250 --> 254
     line [251, 252, 253, 253]
 ```
 
-2026-11-12 251 → 2026-12-11 253（+2）
+2026-11-13 251 → 2026-12-12 253（+2）
 
 
 ---

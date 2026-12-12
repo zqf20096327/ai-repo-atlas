@@ -1,6 +1,6 @@
 # deverman/FocusRelayMCP
 
-⭐ 62 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deverman/FocusRelayMCP) · 个人维护
+⭐ 63 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deverman/FocusRelayMCP) · 个人维护
 
 **给 OmniFocus 用户的 AI 助手桥：安全读写任务与项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deverman/FocusRelayMCP 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 58 --> 63
-    line [59, 60, 61, 62, 62]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 58 --> 64
+    line [59, 60, 61, 62, 63]
 ```
 
-2026-11-12 59 → 2026-12-11 62（+3）
+2026-11-13 59 → 2026-12-12 63（+4）
 
 
 ---

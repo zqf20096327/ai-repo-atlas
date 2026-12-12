@@ -46,12 +46,12 @@ agentswarm.space 项目的任务仓库：列出摘要生成、重复标题识别
 ```mermaid
 xychart-beta
     title "andrewsiah/agentswarm-data-tasks 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

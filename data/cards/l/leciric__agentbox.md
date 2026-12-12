@@ -1,6 +1,6 @@
 # leciric/agentbox
 
-⭐ 22 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
 
 **在本地电脑运行 AI 编程 agent 团队并逐一隔离的开源应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leciric/agentbox 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12"]
     y-axis "stars" 16 --> 23
     line [17, 18, 19, 22, 22]
 ```
 
-2026-11-28 17 → 2026-12-11 22（+5）
+2026-11-28 17 → 2026-12-12 22（+5）
 
 
 ---

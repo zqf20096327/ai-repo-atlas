@@ -1,10 +1,10 @@
 # wzyn20051216/solidworks-automation-skill
 
-⭐ 3,136 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
+⭐ 3,164 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
 
 **让 Codex/Claude/Cursor 等 Agent 经 Skill/MCP 驱动桌面 CAD 并验证结果**
 
-面向 Windows 桌面 CAD 自动化的 AI Skill 与 MCP 工具包：Agent 经自然语言下发任务，通过 COM 操作 SolidWorks/AutoCAD，产出 SLDPRT/工程图/STEP 等文件并附带执行证据。核心机制是 verification-first completion（工具调用成功不等于任务完成）、Backend Router 失败恢复、Capability Gap 结构化交还与结构化执行 Trace；含 43 个确定性可靠性场景基准。提供 Skill、MCP、CAD Studio 桌面版三个平级入口；原生建模需本机 SolidWorks 许可，非 Windows 仅开放格式能力。
+面向 Agent 客户端的桌面 CAD 自动化工具包，提供 Skill、MCP、CAD Studio 桌面版三个平级入口，共用同一能力清单（capabilities.yaml）。核心机制为 Verification-first completion：工具调用成功不视为任务完成，需经结果验证、失败恢复决策与结构化执行追踪后交付；能力缺失时结构化返回 CAPABILITY_GAP 交还 Agent 查证。附带 43 个确定性可靠性场景与分层验证边界。限制：原生 SLDPRT/SLDDRW 需 Windows 10/11 与本机已许可的 SolidWorks；真机验收仅维护者本机。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三个平级入口（Skill/MCP/CAD Studio）共享 capabilities.yaml 能力清单
-- 43 个 deterministic reliability scenarios 与验证分层（L1 离线回归到 L3 真机）
+- 三入口（Skill/MCP/CAD Studio）共用同一 capabilities.yaml 能力清单
+- Verification-first completion：结构化 Trace、失败恢复决策、假完成检测
 - 完整模式 72 个命名工具，默认发现模式仅暴露 3 个检索入口
-- 无 SolidWorks 时经 OCCT 仍可写 STEP/STL/DXF 等开放格式
+- 无 SolidWorks 时可通过 OCCT 隔离进程写入 STEP/BREP/STL/OBJ/GLB 等开放格式
 
 ## 适用场景
 
-- 用自然语言让 Agent 生成 SolidWorks 零件、装配与 GB/T 工程图
-- 对 Agent 驱动的 CAD 任务做结果验证与执行追踪
-- 无 SolidWorks 环境下经 OCCT 写 STEP/STL/OBJ 等开放格式文件
-- DWG/DXF 二维绘图与制图检查报告生成
+- 用自然语言让 Agent 生成 SolidWorks 零件、装配与 GB/T 工程图并导出 PDF
+- DWG/DXF 二维绘图与制图检查（需 AutoCAD）
+- 运动算例、FEA（CalculiX）编排与设计规则复核
+- 无 SolidWorks 环境下生成 STEP/STL 等开放格式文件
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: 让 Codex、Claude、Cursor 等 Agent 通过自然语言调用真实 CAD 软件，并对执行结果进行验证与追踪。
-> L23: User → Agent (Codex / Claude / Cursor) → Skill / MCP → Execution Core → CAD → Artifacts + Evidence
-> L149: |自然语言 → 真实操作|Skill / MCP 接入真实 COM 与后端|
+> L3: **AI Skill + MCP toolkit for reliable desktop CAD automation.**
+> L25: User → Agent (Codex / Claude / Cursor) → Skill / MCP → Execution Core → CAD → Artifacts + Evidence
+> L135: 三者是**平级入口**，共用同一套能力清单（`capabilities.yaml`）、脚本与证据系统。安装后可用 `python scripts/cad_doctor.py` 做环境诊断；详细安装与 CLI 见 `docs/CA
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wzyn20051216/solidworks-automation-skill 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1884 --> 3249
-    line [1997, 2045, 2080, 2105, 2137, 2160, 2194, 2215, 2235, 2254, 2278, 2370, 2707, 2757, 2787, 2810, 2831, 2872, 2931, 2960, 2987, 3010, 3034, 3072, 3136, 3136]
+    title "wzyn20051216/solidworks-automation-skill 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1934 --> 3275
+    line [2045, 2080, 2105, 2137, 2160, 2194, 2215, 2235, 2254, 2278, 2370, 2707, 2757, 2787, 2810, 2831, 2872, 2931, 2960, 2987, 3010, 3034, 3072, 3136, 3164]
 ```
 
-2026-11-12 1,997 → 2026-12-11 3,136（+1,139）
+2026-11-13 2,045 → 2026-12-12 3,164（+1,119）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f3c6e3220366` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8b9855acece7` · [字段定义](../../DATASET.md)*

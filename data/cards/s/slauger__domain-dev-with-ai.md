@@ -1,6 +1,6 @@
 # slauger/domain-dev-with-ai
 
-⭐ 3 · CSS · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/slauger/domain-dev-with-ai) · [官网](https://slauger.github.io/domain-dev-with-ai/) · 个人维护
+⭐ 3 · CSS · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/slauger/domain-dev-with-ai) · [官网](https://slauger.github.io/domain-dev-with-ai/) · 个人维护
 
 **面向非IT领域专家的AI协作软件开发培训教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slauger/domain-dev-with-ai 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-11 3（+0）
+2026-12-04 3 → 2026-12-12 3（+0）
 
 
 ---

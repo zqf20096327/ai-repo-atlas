@@ -1,6 +1,6 @@
 # neurodanzelus-cmd/ComfyUI-TeleStyle
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/neurodanzelus-cmd/ComfyUI-TeleStyle) · 个人维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/neurodanzelus-cmd/ComfyUI-TeleStyle) · 个人维护
 
 **ComfyUI 节点：基于 Wan2.1-T2V 的视频风格迁移**
 
@@ -45,12 +45,12 @@ TeleStyle 的非官方 ComfyUI 节点实现，聚焦视频风格迁移：使用 
 ```mermaid
 xychart-beta
     title "neurodanzelus-cmd/ComfyUI-TeleStyle 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-12 45 → 2026-12-11 45（+0）
+2026-11-13 45 → 2026-12-12 46（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lovnishverma/Python-Getting-Started
 
-⭐ 50 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/lovnishverma/Python-Getting-Started) · 个人维护
+⭐ 50 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/lovnishverma/Python-Getting-Started) · 个人维护
 
 **面向学习者的 Python 数据科学/ML/DL 实践笔记本合集（50+）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lovnishverma/Python-Getting-Started 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-12 49 → 2026-12-11 50（+1）
+2026-11-13 49 → 2026-12-12 50（+1）
 
 
 ---

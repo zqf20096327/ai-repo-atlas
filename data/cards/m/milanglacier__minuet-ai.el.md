@@ -1,6 +1,6 @@
 # milanglacier/minuet-ai.el
 
-⭐ 386 · Emacs Lisp · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/milanglacier/minuet-ai.el) · 个人维护
+⭐ 387 · Emacs Lisp · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/milanglacier/minuet-ai.el) · 个人维护
 
 **Emacs 的 LLM 代码补全插件：边打字边从多家模型取建议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milanglacier/minuet-ai.el 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-12"]
     y-axis "stars" 384 --> 388
-    line [385, 387, 386, 385, 386, 386]
+    line [385, 387, 386, 385, 386, 387]
 ```
 
-2026-11-12 385 → 2026-12-11 386（+1）
+2026-11-13 385 → 2026-12-12 387（+2）
 
 
 ---

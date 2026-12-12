@@ -1,10 +1,10 @@
 # hhyqhh/inno-agent
 
-⭐ 1,729 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hhyqhh/inno-agent) · [官网](https://hhyqhh.github.io/inno-agent-website) · 个人维护 · 中文 README
+⭐ 1,729 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hhyqhh/inno-agent) · [官网](https://hhyqhh.github.io/inno-agent-website) · 个人维护 · 中文 README
 
-**面向个人学习者的 AI 学习助手：分层记忆+调度+练习实验室**
+**面向个人学习者的 AI 学习代理：分层记忆+主动调度**
 
-基于 Pi coding-agent SDK 构建的单用户学习 agent，不改内核、通过注册工具与扩展钩子实现教学行为。核心机制是三层记忆：L1 学习者画像（可编辑、需证据支撑）、L2 原生 wiki 知识库（BM25+知识图混合检索、PDF/Office/图片摄取）、L3 会话记录（SQLite FTS5 索引、跨会话检索）。配 cron 调度器、飞书/微信个人 IM 通道与带浏览器终端的 Practice Lab。明确非目标：无多用户并发、无鉴权与租户隔离，团队场景需每人一实例。提供桌面（Electron）、Web UI、终端 CLI 三种形态。
+基于 Pi coding-agent SDK 构建的单用户学习代理，未修改 SDK 内核，学习行为通过注册工具与扩展钩子实现。核心机制为三层记忆：L1 学习者画像（可检视、可编辑）、L2 wiki 知识库（BM25+知识图混合检索、PDF/Office 摄取）、L3 会话记录（SQLite FTS5 跨对话检索）；外层包裹 cron 调度器、飞书/微信 IM 通道与 Practice Lab 网页终端。架构上明确单进程单会话、无多用户并发与横向扩展，提供桌面端（Electron）、Web UI 与终端 CLI 三种形态。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- L1/L2/L3 三层记忆：学习者画像、wiki 知识库、跨会话召回
-- 自然语言创建 cron 任务，飞书原生+微信通道接入
-- 权限层（allow/ask/deny）与可选 OS 级沙箱双护栏
-- 桌面版支持计算机操作（辅助功能树观察+审批卡控制）
+- 三层记忆：学习者画像 / wiki 知识库 / 跨对话召回
+- 自然语言创建 cron 任务的主动调度器
+- 飞书（原生）与微信 iLink 登录的个人 IM 通道
+- 可插拔 provider：任意 openai-completions 或 anthropic-messages 端点
 
 ## 适用场景
 
-- 让 AI 持续跟踪我的学习进度并生成练习与复习计划
-- 把课件 PDF/文档导入个人知识库供 agent 检索问答
-- 通过飞书或微信接收 agent 的主动提醒与对话
-- 在浏览器终端的 Practice Lab 里练习编程并获得反馈
+- 作为长期学习伴侣记录学习目标、误区与偏好
+- 通过微信/飞书接收主动复习提醒
+- 在 Practice Lab 终端里做练习并获得可追溯的个性化讲解
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L3: > An open-source **personal learning agent** with layered memory, a proactive scheduler, multi-channel messaging, an
 > L18: Inno Agent is a single-learner companion that organizes long-term learning support into three explicit memory layer
-> L28: General-purpose coding agents optimize for open-ended software engineering. Education is a different target: the va
 > L57: - 🔌 **Pluggable providers** — any `openai-completions` or `anthropic-messages` endpoint (Anthropic, OpenAI, DeepSee
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hhyqhh/inno-agent 星数(近 26 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1429 --> 1756
-    line [1456, 1468, 1480, 1494, 1510, 1519, 1530, 1533, 1538, 1543, 1550, 1567, 1585, 1590, 1602, 1613, 1624, 1639, 1652, 1663, 1675, 1684, 1693, 1708, 1729, 1729]
+    title "hhyqhh/inno-agent 星数(近 25 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1442 --> 1755
+    line [1468, 1480, 1494, 1510, 1519, 1530, 1533, 1538, 1543, 1550, 1567, 1585, 1590, 1602, 1613, 1624, 1639, 1652, 1663, 1675, 1684, 1693, 1708, 1729, 1729]
 ```
 
-2026-11-12 1,456 → 2026-12-11 1,729（+273）
+2026-11-13 1,468 → 2026-12-12 1,729（+261）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0757aa903c78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `224a214976a0` · [字段定义](../../DATASET.md)*

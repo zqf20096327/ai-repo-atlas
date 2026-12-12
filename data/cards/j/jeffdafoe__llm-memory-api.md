@@ -1,6 +1,6 @@
 # jeffdafoe/llm-memory-api
 
-⭐ 14 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jeffdafoe/llm-memory-api) · [官网](https://www.llm-memory.net/) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeffdafoe/llm-memory-api) · [官网](https://www.llm-memory.net/) · 个人维护
 
 **为 AI agent 提供持久记忆与多 agent 通信的 MCP 平台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jeffdafoe/llm-memory-api 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 13 → 2026-12-12 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ContextJet-ai/awesome-llm-observability
 
-⭐ 55 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ContextJet-ai/awesome-llm-observability) · 组织维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ContextJet-ai/awesome-llm-observability) · 组织维护
 
 **LLM 可观测性工具策展清单 + 26 个可安装的 agent 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ContextJet-ai/awesome-llm-observability 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 47 --> 56
-    line [48, 49, 50, 52, 53, 55, 55]
+    title "ContextJet-ai/awesome-llm-observability 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 48 --> 57
+    line [49, 50, 52, 53, 55, 56]
 ```
 
-2026-11-12 48 → 2026-12-11 55（+7）
+2026-11-13 49 → 2026-12-12 56（+7）
 
 
 ---

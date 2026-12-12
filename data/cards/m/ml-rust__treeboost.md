@@ -1,6 +1,6 @@
 # ml-rust/treeboost
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ml-rust/treeboost) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ml-rust/treeboost) · 个人维护
 
 **面向表格数据的 Rust 梯度提升树训练与推理库**
 
@@ -46,12 +46,12 @@ TreeBoost 是用 Rust 实现的表格数据梯度提升库，训练 GBDT、线�
 ```mermaid
 xychart-beta
     title "ml-rust/treeboost 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-11 10（+0）
+2026-11-28 10 → 2026-12-12 10（+0）
 
 
 ---

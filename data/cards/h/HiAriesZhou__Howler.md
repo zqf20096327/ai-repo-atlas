@@ -1,6 +1,6 @@
 # HiAriesZhou/Howler
 
-⭐ 23 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HiAriesZhou/Howler) · [官网](https://howler.arieszhou.com) · 个人维护 · 中文 README
+⭐ 23 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HiAriesZhou/Howler) · [官网](https://howler.arieszhou.com) · 个人维护 · 中文 README
 
 **macOS 菜单栏阅后即焚式 AI 问答信件应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HiAriesZhou/Howler 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-27", "2026-12-12"]
     y-axis "stars" 19 --> 24
     line [21, 20, 21, 23, 23]
 ```
 
-2026-11-12 21 → 2026-12-11 23（+2）
+2026-11-13 21 → 2026-12-12 23（+2）
 
 
 ---

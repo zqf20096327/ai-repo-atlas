@@ -46,13 +46,13 @@ Capawesome 团队发布的面向 AI Agent 的技能集合，覆盖 Capacitor 应
 
 ```mermaid
 xychart-beta
-    title "capawesome-team/skills 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 53 --> 60
-    line [54, 56, 58, 59, 59]
+    title "capawesome-team/skills 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 55 --> 60
+    line [56, 58, 59, 59]
 ```
 
-2026-11-12 54 → 2026-12-11 59（+5）
+2026-11-13 56 → 2026-12-12 59（+3）
 
 
 ---

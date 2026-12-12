@@ -1,6 +1,6 @@
 # pytorch/cppdocs
 
-⭐ 260 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/pytorch/cppdocs) · [官网](https://pytorch.org/cppdocs) · 组织维护
+⭐ 260 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/pytorch/cppdocs) · [官网](https://pytorch.org/cppdocs) · 组织维护
 
 **PyTorch C++ API 文档网站的自动生成源码仓库**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "pytorch/cppdocs 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 258 --> 262
-    line [259, 261, 260, 260]
+    title "pytorch/cppdocs 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 259 --> 262
+    line [261, 260, 260]
 ```
 
-2026-11-12 259 → 2026-12-11 260（+1）
+2026-11-13 261 → 2026-12-12 260（-1）
 
 
 ---

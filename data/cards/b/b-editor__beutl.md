@@ -1,6 +1,6 @@
 # b-editor/beutl
 
-⭐ 1,254 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 组织维护
+⭐ 1,255 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 组织维护
 
 **人机共用时间轴的开源动态图形与视频合成软件**
 
@@ -47,12 +47,12 @@ Beutl 是面向 Windows/macOS/Linux 的开源视频编辑与合成软件，以�
 ```mermaid
 xychart-beta
     title "b-editor/beutl 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 1253 --> 1255
-    line [1254, 1254]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 1253 --> 1256
+    line [1254, 1255]
 ```
 
-2026-12-10 1,254 → 2026-12-11 1,254（+0）
+2026-12-10 1,254 → 2026-12-12 1,255（+1）
 
 
 ---

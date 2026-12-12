@@ -1,6 +1,6 @@
 # selim163/reel-lens-mcp
 
-⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/selim163/reel-lens-mcp) · [官网](https://pypi.org/project/reel-lens-mcp/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/selim163/reel-lens-mcp) · [官网](https://pypi.org/project/reel-lens-mcp/) · 个人维护 · 中文 README
 
 **本地 MCP 服务器：让 AI 助手观看并理解视频内容**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "selim163/reel-lens-mcp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 6（+0）
 
 
 ---

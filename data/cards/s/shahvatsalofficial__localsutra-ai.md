@@ -1,6 +1,6 @@
 # shahvatsalofficial/localsutra-ai
 
-⭐ 6 · HTML · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/shahvatsalofficial/localsutra-ai) · [官网](https://shahvatsalofficial.github.io/localsutra-ai/) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/shahvatsalofficial/localsutra-ai) · [官网](https://shahvatsalofficial.github.io/localsutra-ai/) · 个人维护
 
 **本地 AI 就绪度 CLI：检测硬件、估算模型适配、诊断本地运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shahvatsalofficial/localsutra-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-12"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-11-16 4 → 2026-12-11 6（+2）
+2026-11-16 4 → 2026-12-12 6（+2）
 
 
 ---

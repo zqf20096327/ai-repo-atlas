@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kevindegila/construire-un-llm-de-zero 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-26", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 45 --> 51
-    line [46, 47, 48, 50, 50]
+    title "kevindegila/construire-un-llm-de-zero 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 46 --> 51
+    line [47, 48, 50, 50]
 ```
 
-2026-11-12 46 → 2026-12-11 50（+4）
+2026-11-13 47 → 2026-12-12 50（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # StevenLiu-95/MayaAgent
 
-⭐ 22 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/StevenLiu-95/MayaAgent) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/StevenLiu-95/MayaAgent) · 个人维护 · 中文 README
 
 **面向 Maya 游戏开发管线的自然语言 AI Agent 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StevenLiu-95/MayaAgent 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-06", "2026-12-12"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-12 20 → 2026-12-11 22（+2）
+2026-11-13 20 → 2026-12-12 22（+2）
 
 
 ---

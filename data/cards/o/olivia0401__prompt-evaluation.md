@@ -1,6 +1,6 @@
 # olivia0401/prompt-evaluation
 
-⭐ 15 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/olivia0401/prompt-evaluation) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/olivia0401/prompt-evaluation) · 个人维护
 
 **面向开发者的 prompt/模型配对评估流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "olivia0401/prompt-evaluation 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 14, 15, 15]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 14, 15, 16]
 ```
 
-2026-11-25 11 → 2026-12-11 15（+4）
+2026-11-25 11 → 2026-12-12 16（+5）
 
 
 ---

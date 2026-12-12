@@ -1,6 +1,6 @@
 # blue-idea/liorui
 
-⭐ 64 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://blueecho-six.vercel.app/products/liorui) · 个人维护
+⭐ 118 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://blueecho-six.vercel.app/products/liorui) · 个人维护
 
 **面向开发者的本地优先桌面 AI UI 原型生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blue-idea/liorui 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 70
-    line [4, 9, 13, 14, 17, 20, 64, 64]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 129
+    line [4, 9, 13, 14, 17, 20, 64, 118]
 ```
 
-2026-12-02 4 → 2026-12-11 64（+60）
+2026-12-02 4 → 2026-12-12 118（+114）
 
 
 ---

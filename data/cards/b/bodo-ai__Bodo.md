@@ -1,6 +1,6 @@
 # bodo-ai/Bodo
 
-⭐ 386 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bodo-ai/Bodo) · [官网](https://docs.bodo.ai) · 组织维护
+⭐ 387 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bodo-ai/Bodo) · [官网](https://docs.bodo.ai) · 组织维护
 
 **大规模 Python 数据处理的 Pandas 替代库**
 
@@ -46,12 +46,12 @@ Bodo DataFrames 是面向大规模 Python 数据处理与 AI/ML 负载的 DataFr
 ```mermaid
 xychart-beta
     title "bodo-ai/Bodo 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-12"]
     y-axis "stars" 383 --> 388
-    line [384, 385, 386, 387, 386, 386]
+    line [384, 385, 386, 387, 386, 387]
 ```
 
-2026-11-12 384 → 2026-12-11 386（+2）
+2026-11-13 384 → 2026-12-12 387（+3）
 
 
 ---

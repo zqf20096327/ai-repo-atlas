@@ -1,6 +1,6 @@
 # ai4co/reevo
 
-⭐ 312 · Python · MIT · 推送 2026-01-24 · [GitHub](https://github.com/ai4co/reevo) · [官网](https://ai4co.github.io/reevo/) · 组织维护 · 中文 README
+⭐ 313 · Python · MIT · 推送 2026-01-24 · [GitHub](https://github.com/ai4co/reevo) · [官网](https://ai4co.github.io/reevo/) · 组织维护 · 中文 README
 
 **用 LLM 反思进化自动生成组合优化启发式算法的研究框架**
 
@@ -45,12 +45,12 @@ NeurIPS 2024 论文 ReEvo 的官方代码库：提出 Language Hyper-Heuristics 
 ```mermaid
 xychart-beta
     title "ai4co/reevo 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 310 --> 313
-    line [311, 312, 312]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 310 --> 314
+    line [311, 312, 313]
 ```
 
-2026-11-12 311 → 2026-12-11 312（+1）
+2026-11-13 311 → 2026-12-12 313（+2）
 
 
 ---

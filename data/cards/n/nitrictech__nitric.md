@@ -1,6 +1,6 @@
 # nitrictech/nitric
 
-⭐ 2,018 · Go · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/nitrictech/nitric) · [官网](https://nitric.io) · 组织维护
+⭐ 2,019 · Go · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/nitrictech/nitric) · [官网](https://nitric.io) · 组织维护
 
 **多语言云端应用框架：从代码推断并自动部署基础设施**
 
@@ -45,12 +45,12 @@ Nitric 是一个开源的多语言云应用框架，采用 infrastructure from c
 ```mermaid
 xychart-beta
     title "nitrictech/nitric 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 2016 --> 2019
-    line [2018, 2017, 2018, 2017, 2018, 2018]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 2016 --> 2020
+    line [2018, 2017, 2018, 2017, 2018, 2019]
 ```
 
-2026-11-12 2,018 → 2026-12-11 2,018（+0）
+2026-11-13 2,018 → 2026-12-12 2,019（+1）
 
 
 ---

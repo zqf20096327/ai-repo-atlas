@@ -1,6 +1,6 @@
 # Zijian-Ni/awesome-ai-agents-2026
 
-⭐ 257 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护 · 中文 README
+⭐ 257 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护 · 中文 README
 
 **面向开发者的 2026 年 AI Agent 模型/框架/工具策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zijian-Ni/awesome-ai-agents-2026 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-12"]
     y-axis "stars" 248 --> 258
     line [250, 249, 251, 253, 254, 255, 257, 257]
 ```
 
-2026-11-12 250 → 2026-12-11 257（+7）
+2026-11-13 250 → 2026-12-12 257（+7）
 
 
 ---

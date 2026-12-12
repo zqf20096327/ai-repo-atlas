@@ -1,6 +1,6 @@
 # joeseesun/qiaomu-agent
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/joeseesun/qiaomu-agent) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/joeseesun/qiaomu-agent) · 个人维护 · 中文 README
 
 **Obsidian 插件：用本机 Agent 或模型 API 问答、改写笔记并审阅改动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joeseesun/qiaomu-agent 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 11（+1）
 
 
 ---

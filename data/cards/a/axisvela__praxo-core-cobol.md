@@ -47,12 +47,12 @@ PRAXO-CORE 的 GnuCOBOL 原生实现，以 COBOL 语言实现进程内 agent 循
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-cobol 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-28", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-11 3（+0）
+2026-11-28 3 → 2026-12-12 3（+0）
 
 
 ---

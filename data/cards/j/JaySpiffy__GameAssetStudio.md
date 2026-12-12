@@ -1,6 +1,6 @@
 # JaySpiffy/GameAssetStudio
 
-⭐ 258 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · 个人维护
+⭐ 311 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · 个人维护
 
 **本地 GPU 上的 2D 游戏资产生成套件，直出 Godot 4/Unity**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JaySpiffy/GameAssetStudio 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 11 --> 280
-    line [33, 186, 258, 258]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 6 --> 338
+    line [33, 186, 258, 311]
 ```
 
-2026-12-07 33 → 2026-12-11 258（+225）
+2026-12-07 33 → 2026-12-12 311（+278）
 
 
 ---

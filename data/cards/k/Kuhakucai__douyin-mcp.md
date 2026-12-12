@@ -1,6 +1,6 @@
 # Kuhakucai/douyin-mcp
 
-⭐ 95 · Python · AGPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/Kuhakucai/douyin-mcp) · 个人维护 · 中文 README
+⭐ 96 · Python · AGPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/Kuhakucai/douyin-mcp) · 个人维护 · 中文 README
 
 **本地运行的抖音创作者数据 MCP Server，供 AI 读取并复盘作品表现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kuhakucai/douyin-mcp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-12-11"]
-    y-axis "stars" 89 --> 96
-    line [90, 91, 94, 95, 95]
+    title "Kuhakucai/douyin-mcp 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-12-12"]
+    y-axis "stars" 90 --> 97
+    line [91, 94, 95, 96]
 ```
 
-2026-11-12 90 → 2026-12-11 95（+5）
+2026-11-13 91 → 2026-12-12 96（+5）
 
 
 ---

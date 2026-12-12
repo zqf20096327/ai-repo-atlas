@@ -1,6 +1,6 @@
 # matthewsinclair/intent
 
-⭐ 26 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发团队在仓库中记录代码意图并供编码 agent 读取的 CLI**
 
@@ -11,7 +11,7 @@ Rust 编写的 CLI，在仓库内管理"钢线"（steel thread）等持久对象
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

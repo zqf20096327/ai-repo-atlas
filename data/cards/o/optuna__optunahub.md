@@ -1,6 +1,6 @@
 # optuna/optunahub
 
-⭐ 66 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/optuna/optunahub) · [官网](https://hub.optuna.org) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/optuna/optunahub) · [官网](https://hub.optuna.org) · 组织维护
 
 **使用与发布 OptunaHub 优化算法包的 Python 客户端库**
 
@@ -45,12 +45,12 @@ OptunaHub 是基于 Optuna 的黑盒优化算法共享平台，本仓库为其�
 ```mermaid
 xychart-beta
     title "optuna/optunahub 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-11-12 65 → 2026-12-11 66（+1）
+2026-11-13 65 → 2026-12-12 66（+1）
 
 
 ---

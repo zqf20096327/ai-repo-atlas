@@ -1,6 +1,6 @@
 # jiiim/ds-menu-bar
 
-⭐ 19 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
 
 **macOS 菜单栏控制工具：启停并监控本地 ds4-server 进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jiiim/ds-menu-bar 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-12 18 → 2026-12-11 19（+1）
+2026-11-13 18 → 2026-12-12 19（+1）
 
 
 ---

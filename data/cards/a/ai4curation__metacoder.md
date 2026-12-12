@@ -1,6 +1,6 @@
 # ai4curation/metacoder
 
-⭐ 22 · Python · 推送 2025-12-15 · [GitHub](https://github.com/ai4curation/metacoder) · [官网](https://ai4curation.github.io/metacoder/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多种命令行 AI 编码助手的统一接口与评测框架**
 

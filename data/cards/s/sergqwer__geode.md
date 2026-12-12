@@ -1,6 +1,6 @@
 # sergqwer/geode
 
-⭐ 8 · C++ · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/sergqwer/geode) · [官网](https://geode.tifu.xyz) · 个人维护
+⭐ 9 · C++ · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/sergqwer/geode) · [官网](https://geode.tifu.xyz) · 个人维护
 
 **在 Android 手机本地离线运行大模型的聊天、作曲与生图应用**
 
@@ -47,12 +47,12 @@ Geode 是一个 Android 应用，在手机本地运行语言、多模态、歌�
 ```mermaid
 xychart-beta
     title "sergqwer/geode 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 7, 8, 8]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 7, 8, 9]
 ```
 
-2026-11-21 3 → 2026-12-11 8（+5）
+2026-11-21 3 → 2026-12-12 9（+6）
 
 
 ---

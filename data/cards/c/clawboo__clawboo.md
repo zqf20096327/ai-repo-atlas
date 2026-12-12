@@ -1,6 +1,6 @@
 # clawboo/clawboo
 
-⭐ 174 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clawboo/clawboo) · [官网](https://www.claw.boo) · 组织维护
+⭐ 175 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clawboo/clawboo) · [官网](https://www.claw.boo) · 组织维护
 
 **自托管的多 AI agent 团队编排工作室：一次提问自动分派协作**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "clawboo/clawboo 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 169 --> 175
-    line [170, 171, 172, 173, 171, 173, 174, 174]
+    title "clawboo/clawboo 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 170 --> 176
+    line [171, 172, 173, 171, 173, 174, 175]
 ```
 
-2026-11-12 170 → 2026-12-11 174（+4）
+2026-11-13 171 → 2026-12-12 175（+4）
 
 
 ---

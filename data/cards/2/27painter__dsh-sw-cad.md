@@ -1,6 +1,6 @@
 # 27painter/dsh-sw-cad
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
 
 **让 AI agent 驱动 SolidWorks/AutoCAD 出图并自检交付**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "27painter/dsh-sw-cad 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 8 --> 24
-    line [9, 10, 12, 15, 17, 19, 22, 23, 23]
+    title "27painter/dsh-sw-cad 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 26
+    line [10, 12, 15, 17, 19, 22, 23, 25]
 ```
 
-2026-11-12 9 → 2026-12-11 23（+14）
+2026-11-13 10 → 2026-12-12 25（+15）
 
 
 ---

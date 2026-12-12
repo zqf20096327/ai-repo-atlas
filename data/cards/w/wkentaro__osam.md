@@ -1,6 +1,6 @@
 # wkentaro/osam
 
-⭐ 134 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/wkentaro/osam) · 个人维护
+⭐ 134 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wkentaro/osam) · 个人维护
 
 **本地运行 SAM/SAM2/SAM3 等可提示视觉模型的 Python 库与 CLI**
 
@@ -46,13 +46,13 @@ Osam 是在本地运行开源可提示视觉模型（SAM、SAM2、SAM3、Efficie
 
 ```mermaid
 xychart-beta
-    title "wkentaro/osam 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 119 --> 135
-    line [120, 122, 132, 133, 134, 134]
+    title "wkentaro/osam 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 121 --> 135
+    line [122, 132, 133, 134, 134]
 ```
 
-2026-11-12 120 → 2026-12-11 134（+14）
+2026-11-13 122 → 2026-12-12 134（+12）
 
 
 ---

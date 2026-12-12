@@ -1,6 +1,6 @@
 # yaojingang/boss-ai
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yaojingang/boss-ai) · 组织维护 · 中文 README
+⭐ 99 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yaojingang/boss-ai) · 组织维护 · 中文 README
 
 **给团队的 AI 用量台账与 OKR 目标管理系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yaojingang/boss-ai 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 41 --> 102
-    line [46, 49, 52, 53, 57, 97, 97]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 41 --> 104
+    line [46, 49, 52, 53, 57, 97, 99]
 ```
 
-2026-12-03 46 → 2026-12-11 97（+51）
+2026-12-03 46 → 2026-12-12 99（+53）
 
 
 ---

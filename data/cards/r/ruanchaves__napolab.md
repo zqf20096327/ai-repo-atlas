@@ -45,12 +45,12 @@ Napolab 汇总多个葡萄牙语数据集（ASSIN、HateBR、FaQUAD-NLI 等 7 �
 ```mermaid
 xychart-beta
     title "ruanchaves/napolab 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-12-10 71 → 2026-12-11 71（+0）
+2026-12-10 71 → 2026-12-12 71（+0）
 
 
 ---

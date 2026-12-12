@@ -1,6 +1,6 @@
 # a-zou666/codex-supervisor
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/a-zou666/codex-supervisor) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/a-zou666/codex-supervisor) · 个人维护 · 中文 README
 
 **约束 Codex/GPT 编码子智能体行为的督工规则与门禁脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "a-zou666/codex-supervisor 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

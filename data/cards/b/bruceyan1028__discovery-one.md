@@ -1,6 +1,6 @@
 # bruceyan1028/discovery-one
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/bruceyan1028/discovery-one) · [官网](https://bruceyan1028.github.io/discovery-one/) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/bruceyan1028/discovery-one) · [官网](https://bruceyan1028.github.io/discovery-one/) · 个人维护 · 中文 README
 
 **面向 AI 从业者的多平台资讯聚合与情报工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bruceyan1028/discovery-one 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 17
+    line [4, 16]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 16（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # txl16095/MiniClaude
 
-⭐ 169 · TypeScript · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/txl16095/MiniClaude) · [官网](https://txl16095.github.io/MiniClaude/) · 个人维护 · 中文 README
+⭐ 168 · TypeScript · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/txl16095/MiniClaude) · [官网](https://txl16095.github.io/MiniClaude/) · 个人维护 · 中文 README
 
 **删除云服务的本地化 Claude Code 精简版编程助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "txl16095/MiniClaude 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 168 --> 170
-    line [169, 169]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 167 --> 170
+    line [169, 168]
 ```
 
-2026-11-12 169 → 2026-12-11 169（+0）
+2026-11-13 169 → 2026-12-12 168（-1）
 
 
 ---

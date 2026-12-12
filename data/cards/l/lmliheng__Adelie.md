@@ -1,6 +1,6 @@
 # lmliheng/Adelie
 
-⭐ 163 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lmliheng/Adelie) · [官网](https://lmliheng.github.io/Adelie/docs/) · 个人维护 · 中文 README
+⭐ 163 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lmliheng/Adelie) · [官网](https://lmliheng.github.io/Adelie/docs/) · 个人维护 · 中文 README
 
 **本地优先的多智能体应用开发平台，自动串联创建评测部署**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lmliheng/Adelie 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-12-11"]
-    y-axis "stars" 160 --> 164
-    line [161, 162, 163, 163]
+    title "lmliheng/Adelie 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
+    y-axis "stars" 161 --> 164
+    line [162, 163, 163]
 ```
 
-2026-11-12 161 → 2026-12-11 163（+2）
+2026-11-13 162 → 2026-12-12 163（+1）
 
 
 ---

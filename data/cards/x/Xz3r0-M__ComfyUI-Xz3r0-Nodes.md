@@ -1,6 +1,6 @@
 # Xz3r0-M/ComfyUI-Xz3r0-Nodes
 
-⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Xz3r0-M/ComfyUI-Xz3r0-Nodes) · [官网](https://xz3r0-m.github.io/ComfyUI-Xz3r0-Nodes/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Xz3r0-M/ComfyUI-Xz3r0-Nodes) · [官网](https://xz3r0-m.github.io/ComfyUI-Xz3r0-Nodes/) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点集：工作流基础功能节点与多媒体数据中枢 XDataHub**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Xz3r0-M/ComfyUI-Xz3r0-Nodes 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-12 18 → 2026-12-11 19（+1）
+2026-11-13 18 → 2026-12-12 19（+1）
 
 
 ---

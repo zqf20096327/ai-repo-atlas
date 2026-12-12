@@ -1,6 +1,6 @@
 # withinJoel/Elsa
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/withinJoel/Elsa) · [官网](https://elsaai.vercel.app) · 个人维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/withinJoel/Elsa) · [官网](https://elsaai.vercel.app) · 个人维护
 
 **终端里的网页浏览器，带 AI 检测与编程语言功能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "withinJoel/Elsa 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-12 18 → 2026-12-11 18（+0）
+2026-11-13 18 → 2026-12-12 18（+0）
 
 
 ---

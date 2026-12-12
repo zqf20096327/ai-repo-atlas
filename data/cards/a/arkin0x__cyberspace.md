@@ -1,6 +1,6 @@
 # arkin0x/cyberspace
 
-⭐ 71 · JavaScript · CC-BY-SA-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/arkin0x/cyberspace) · [官网](https://onosendai.tech) · 个人维护
+⭐ 71 · JavaScript · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/arkin0x/cyberspace) · [官网](https://onosendai.tech) · 个人维护
 
 **用数学 impose 局部性的数字空间协议规范**
 
@@ -45,12 +45,12 @@ Cyberspace 是一个协议规范：通过计算随距离缩放的 Cantor pairing
 ```mermaid
 xychart-beta
     title "arkin0x/cyberspace 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-12"]
     y-axis "stars" 70 --> 74
     line [71, 72, 73, 71, 71]
 ```
 
-2026-11-12 71 → 2026-12-11 71（+0）
+2026-11-13 71 → 2026-12-12 71（+0）
 
 
 ---

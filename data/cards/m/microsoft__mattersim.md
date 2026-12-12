@@ -1,6 +1,6 @@
 # microsoft/mattersim
 
-⭐ 616 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/mattersim) · [官网](https://microsoft.github.io/mattersim/) · 组织维护
+⭐ 617 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/mattersim) · [官网](https://microsoft.github.io/mattersim/) · 组织维护
 
 **面向材料研究者跨元素/温度/压力的深度学习原子模拟模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/mattersim 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 609 --> 617
-    line [610, 611, 612, 613, 615, 616, 615, 616, 616]
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 609 --> 618
+    line [610, 611, 612, 613, 615, 616, 615, 616, 617]
 ```
 
-2026-11-12 610 → 2026-12-11 616（+6）
+2026-11-13 610 → 2026-12-12 617（+7）
 
 
 ---

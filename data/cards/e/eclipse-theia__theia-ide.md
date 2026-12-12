@@ -1,6 +1,6 @@
 # eclipse-theia/theia-ide
 
-⭐ 621 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/eclipse-theia/theia-ide) · [官网](https://theia-ide.org/) · 组织维护
+⭐ 621 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/eclipse-theia/theia-ide) · [官网](https://theia-ide.org/) · 组织维护
 
 **面向云与桌面的开源 AI IDE，支持自带 LLM 密钥**
 
@@ -45,12 +45,12 @@ Eclipse Theia IDE 是基于 Theia 平台构建的开源 IDE，提供桌面安装
 ```mermaid
 xychart-beta
     title "eclipse-theia/theia-ide 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-07", "2026-12-12"]
     y-axis "stars" 618 --> 622
     line [620, 619, 620, 619, 620, 621, 621]
 ```
 
-2026-11-19 620 → 2026-12-11 621（+1）
+2026-11-19 620 → 2026-12-12 621（+1）
 
 
 ---

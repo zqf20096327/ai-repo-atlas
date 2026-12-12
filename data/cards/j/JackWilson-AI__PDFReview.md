@@ -1,6 +1,6 @@
 # JackWilson-AI/PDFReview
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/JackWilson-AI/PDFReview) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JackWilson-AI/PDFReview) · 个人维护 · 中文 README
 
 **VS Code 内 Word 式 PDF 批注，同步 AI 清单与流式翻译**
 
@@ -11,7 +11,7 @@ VS Code 扩展，在编辑器内对 PDF 做红色删改、插入、提问、图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ VS Code 扩展，在编辑器内对 PDF 做红色删改、插入、提问、图�
 ```mermaid
 xychart-beta
     title "JackWilson-AI/PDFReview 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

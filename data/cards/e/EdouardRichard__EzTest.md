@@ -1,6 +1,6 @@
 # EdouardRichard/EzTest
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/EdouardRichard/EzTest) · 个人维护 · 中文 README
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/EdouardRichard/EzTest) · 个人维护 · 中文 README
 
 **面向小型 QA 团队的 AI 端到端测试平台：需求到报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EdouardRichard/EzTest 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 15
-    line [4, 10, 14, 14]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 16
+    line [4, 10, 14, 15]
 ```
 
-2026-12-07 4 → 2026-12-11 14（+10）
+2026-12-07 4 → 2026-12-12 15（+11）
 
 
 ---

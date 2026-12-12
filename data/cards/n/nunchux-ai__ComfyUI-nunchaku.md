@@ -1,6 +1,6 @@
 # nunchux-ai/ComfyUI-nunchaku
 
-⭐ 2,934 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/nunchux-ai/ComfyUI-nunchaku) · [官网](https://nunchaku.tech/docs/ComfyUI-nunchaku/) · 组织维护 · 中文 README
+⭐ 2,933 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/nunchux-ai/ComfyUI-nunchaku) · [官网](https://nunchaku.tech/docs/ComfyUI-nunchaku/) · 组织维护 · 中文 README
 
 **Nunchaku 4-bit 推理引擎的 ComfyUI 插件，低显存跑图**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nunchux-ai/ComfyUI-nunchaku 星数(近 14 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2930 --> 2939
-    line [2931, 2932, 2933, 2934, 2933, 2934, 2935, 2936, 2938, 2937, 2936, 2935, 2934, 2934]
+    title "nunchux-ai/ComfyUI-nunchaku 星数(近 13 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2931 --> 2939
+    line [2932, 2933, 2934, 2933, 2934, 2935, 2936, 2938, 2937, 2936, 2935, 2934, 2933]
 ```
 
-2026-11-12 2,931 → 2026-12-11 2,934（+3）
+2026-11-13 2,932 → 2026-12-12 2,933（+1）
 
 
 ---

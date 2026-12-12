@@ -1,6 +1,6 @@
 # tjx666/vscode-mcp
 
-⭐ 105 · TypeScript · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/tjx666/vscode-mcp) · 个人维护
+⭐ 106 · TypeScript · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/tjx666/vscode-mcp) · 个人维护
 
 **让 AI 编程代理实时获取 VSCode LSP 诊断与代码导航的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tjx666/vscode-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 104 --> 106
-    line [105, 105]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 104 --> 107
+    line [105, 106]
 ```
 
-2026-11-12 105 → 2026-12-11 105（+0）
+2026-11-13 105 → 2026-12-12 106（+1）
 
 
 ---

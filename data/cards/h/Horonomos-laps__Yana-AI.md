@@ -1,6 +1,6 @@
 # Horonomos-laps/Yana-AI
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Horonomos-laps/Yana-AI) · [官网](https://horonomos.com) · 组织维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Horonomos-laps/Yana-AI) · [官网](https://horonomos.com) · 组织维护 · 中文 README
 
 **给 AI agent 加治理控制层的本地运行时：限制其可执行的操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Horonomos-laps/Yana-AI 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-09", "2026-12-12"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # discourselab/scrapai-cli
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/discourselab/scrapai-cli) · [官网](https://docs.scrapai.dev) · 组织维护
+⭐ 116 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/discourselab/scrapai-cli) · [官网](https://docs.scrapai.dev) · 组织维护
 
 **用自然语言描述需求、由 AI agent 生成可复用 Scrapy 爬虫的 CLI**
 
@@ -46,12 +46,12 @@ scrapai 是构建在 Scrapy 之上的自托管爬虫编排层：用户以英文�
 ```mermaid
 xychart-beta
     title "discourselab/scrapai-cli 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 115 --> 118
+    line [117, 116]
 ```
 
-2026-11-12 117 → 2026-12-11 117（+0）
+2026-11-13 117 → 2026-12-12 116（-1）
 
 
 ---

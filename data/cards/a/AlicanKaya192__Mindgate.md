@@ -1,6 +1,6 @@
 # AlicanKaya192/Mindgate
 
-⭐ 3 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/AlicanKaya192/Mindgate) · [官网](https://alican-kaya.com/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AlicanKaya192/Mindgate) · [官网](https://alican-kaya.com/) · 个人维护
 
 **为 Claude Code 提供护栏与 AI 维护的 Obsidian 第二大脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlicanKaya192/Mindgate 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

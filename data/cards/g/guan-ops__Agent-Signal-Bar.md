@@ -1,6 +1,6 @@
 # guan-ops/Agent-Signal-Bar
 
-⭐ 72 · Swift · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护
+⭐ 73 · Swift · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护
 
 **给开发者的本地 AI Agent 状态信号灯（macOS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guan-ops/Agent-Signal-Bar 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 70 --> 73
-    line [72, 71, 72, 72]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 70 --> 74
+    line [72, 71, 72, 73]
 ```
 
-2026-11-12 72 → 2026-12-11 72（+0）
+2026-11-13 72 → 2026-12-12 73（+1）
 
 
 ---

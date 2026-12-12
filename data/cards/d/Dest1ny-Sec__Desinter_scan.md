@@ -1,6 +1,6 @@
 # Dest1ny-Sec/Desinter_scan
 
-⭐ 65 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Dest1ny-Sec/Desinter_scan) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Dest1ny-Sec/Desinter_scan) · 个人维护 · 中文 README
 
 **面向授权渗透测试的多 Agent 侦察扫描与 AI 评分系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dest1ny-Sec/Desinter_scan 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65, 65]
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 61 --> 67
+    line [62, 63, 64, 65, 66]
 ```
 
-2026-11-12 62 → 2026-12-11 65（+3）
+2026-11-13 62 → 2026-12-12 66（+4）
 
 
 ---

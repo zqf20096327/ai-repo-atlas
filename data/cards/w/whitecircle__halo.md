@@ -1,10 +1,10 @@
 # whitecircle/halo
 
-⭐ 2,559 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
+⭐ 2,618 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
 
-**给开发者训练大语言与多模态模型的分布式框架**
+**面向开发者的大语言与多模态模型分布式训练框架**
 
-White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化与全异步多轮强化学习（GRPO）。训练代码直接作用于 Hugging Face 模型，检查点保持标准 SafeTensors；同一代码可在单 GPU 到多节点运行，提供 EP/CP/TP/ETT/PP 并行与 FSDP2。RL 侧训练与 rollout 分进程，经 Ray actor 对接 vLLM 或 SGLang 推理服务器，通过 NCCL 推送权重。提供 PyPI 启动器 whitehalo 与面向 Blackwell/Hopper 的 Docker 镜像，另附供编码 agent 使用的 agent-docs 与技能包。
+White Circle 开发的开源训练框架，支持预训练、SFT、偏好优化、全异步多轮 RL（GRPO）等方法。直接训练 Hugging Face 模型，checkpoint 保持标准 SafeTensors。单一代码库可在单 GPU 到多节点运行，提供 EP/CP/TP/ETT/PP 并行、FSDP2、BF16 训练。RL 部分训练与 rollout 分进程，多轮环境 rollout 以 Ray actor 对接 vLLM 或 SGLang 服务，经 NCCL 推送权重。通过 whitehalo PyPI 启动器配合 Docker/Podman 镜像运行，宿主机无需 torch 环境。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化�
 
 ## 能力要点
 
-- 支持预训练、SFT、偏好优化与全异步多轮 RL（GRPO）
-- 单 GPU 到多节点同一代码库，支持 EP/CP/TP/ETT/PP 并行与 FSDP2
-- 异步 RL 以 Ray actor 对接 vLLM/SGLang rollout 服务器并经 NCCL 推送权重
-- 提供 whitehalo PyPI 启动器与 Blackwell/Hopper 专用 Docker 镜像
+- 支持预训练、SFT、偏好优化、蒸馏与全异步多轮 RL，共享同一并行与 checkpoint 基础设施
+- EP/CP/TP/ETP/PP 五轴可独立配置组合的并行，基于 PyTorch FSDP2/DTensor/DeviceMesh 与 DeepEP
+- 直接训练 Hugging Face 模型，checkpoint 兼容 from_pretrained 与标准 SafeTensors
+- 训练镜像内置面向 Claude Code 和 Codex 的 agent skills 及 agent-docs 技术参考
 
 ## 适用场景
 
-- 对 Qwen 等 Hugging Face 模型做 LoRA 或全参微调
-- 在多节点集群上运行分布式预训练
-- 搭建带多轮环境交互的异步 GRPO 强化学习训练
-- 用编码 agent 辅助配置并行策略与调试分布式训练
+- 对开源 LLM 或 VLM 做单机 LoRA 微调或多节点全量预训练
+- 跑全异步 GRPO：环境 rollout 对接 vLLM/SGLang 服务并按环境评分奖励
+- 在 B200/B300 或 H100/H200 上训练 MoE 模型并用 Expert Parallelism 切分
+- 用 coding agent 按内置 skills 启动训练任务、调并行配置、调试分布式运行
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化�
 ## 证据(README 行号)
 
 > L16: Halo is an open-source framework built by White Circle for training large language and multimodal models. It suppor
-> L18: The same codebase runs on one GPU or across multiple nodes, with expert, context, tensor, expert-tensor and pipelin
 > L59: - RL is asynchronous, with training and rollout serving in separate processes. Multi-turn environment rollouts run 
+> L148: - `whitehalo` (`pip install whitehalo`, CLI + Python SDK) runs on your host, which needs no `torch` or CUDA instal
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "whitecircle/halo 星数(近 23 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 687 --> 2729
-    line [857, 860, 861, 862, 863, 864, 867, 868, 869, 1151, 1198, 1250, 1288, 1321, 1631, 2182, 2361, 2409, 2430, 2437, 2479, 2559, 2559]
+    title "whitecircle/halo 星数(近 22 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 685 --> 2793
+    line [860, 861, 862, 863, 864, 867, 868, 869, 1151, 1198, 1250, 1288, 1321, 1631, 2182, 2361, 2409, 2430, 2437, 2479, 2559, 2618]
 ```
 
-2026-11-12 857 → 2026-12-11 2,559（+1,702）
+2026-11-13 860 → 2026-12-12 2,618（+1,758）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fa939ab8b432` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `55f0d8d49bca` · [字段定义](../../DATASET.md)*

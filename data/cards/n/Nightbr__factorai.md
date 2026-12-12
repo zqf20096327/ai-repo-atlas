@@ -1,6 +1,6 @@
 # Nightbr/factorai
 
-⭐ 34 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 个人维护
 
 **以会话为单位运行 Claude/Codex CLI 的代理式开发环境**
 
@@ -45,12 +45,12 @@ Rust 编写的桌面端 Agentic Development Environment（ADE）：将每个会�
 ```mermaid
 xychart-beta
     title "Nightbr/factorai 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-12 32 → 2026-12-11 34（+2）
+2026-11-13 32 → 2026-12-12 35（+3）
 
 
 ---

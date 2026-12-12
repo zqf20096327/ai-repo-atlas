@@ -1,6 +1,6 @@
 # PyModel/verdict
 
-⭐ 117 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/PyModel/verdict) · [官网](https://verdict.pymodel.com/) · 组织维护
+⭐ 120 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/PyModel/verdict) · [官网](https://verdict.pymodel.com/) · 组织维护
 
 **在 Apple silicon 上本地运行 Decider 决策模型的 macOS 菜单栏应用**
 
@@ -46,12 +46,12 @@ Verdict 是一个 macOS 菜单栏应用，在本机运行 Perplexity 的 Decider
 ```mermaid
 xychart-beta
     title "PyModel/verdict 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 16 --> 127
-    line [25, 118, 117, 117]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 16 --> 129
+    line [25, 118, 117, 120]
 ```
 
-2026-12-02 25 → 2026-12-11 117（+92）
+2026-12-02 25 → 2026-12-12 120（+95）
 
 
 ---

@@ -1,6 +1,6 @@
 # RBLN-SW/torch-rbln
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/RBLN-SW/torch-rbln) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/RBLN-SW/torch-rbln) · 组织维护
 
 **让 PyTorch 在 Rebellions NPU 上运行的 PyTorch 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RBLN-SW/torch-rbln 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

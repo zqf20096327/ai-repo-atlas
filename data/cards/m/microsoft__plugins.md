@@ -1,6 +1,6 @@
 # microsoft/plugins
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/plugins) · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/plugins) · 组织维护
 
 **为开发者编写的 Microsoft 365 Copilot 插件示例与教程集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/plugins 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-11 10（+0）
+2026-12-05 10 → 2026-12-12 10（+0）
 
 
 ---

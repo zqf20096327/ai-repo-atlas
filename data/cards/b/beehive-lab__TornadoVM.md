@@ -1,16 +1,16 @@
 # beehive-lab/TornadoVM
 
-⭐ 1,579 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/beehive-lab/TornadoVM) · [官网](https://www.tornadovm.org) · 组织维护
+⭐ 1,579 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/beehive-lab/TornadoVM) · [官网](https://www.tornadovm.org) · 组织维护
 
-**让 Java 代码 JIT 编译到 GPU 上运行的编程框架**
+**让 Java 代码在 GPU/多核 CPU 上运行的编程框架**
 
-TornadoVM 是面向 Java 的 GPU 编程框架，支持 JDK 21-27，运行时将 Java 字节码 JIT 编译为 NVIDIA CUDA、AMD HIP、OpenCL C 和 Apple Metal (MSL) 代码，使 Java 程序可在 NVIDIA/AMD/Intel/Apple Silicon GPU、集成 GPU 与多核 CPU 上执行。提供三种编写 GPU 内核的 Java API（@Parallel、KernelContext、TileContext），可混合在同一个 TaskGraph 中；在 NVIDIA 硬件上可从纯 Java 调用 cuBLAS/cuFFT/cuDNN/cuDF 库并暴露 Tensor Core 指令。通过 SDKMAN!、Maven Central 或 JBang 获取，构建需 JDK 21+ 与 GCC/G++ ≥13。
+面向 Java 开发者的 GPU 编程框架，支持 JDK 21-27，在运行时将 Java 字节码 JIT 编译为 NVIDIA CUDA、AMD HIP、OpenCL C 和 Apple Metal (MSL) 代码，使既有 Java 程序可在 NVIDIA、AMD、Intel、Apple Silicon GPU 及多核 CPU 上执行。提供三种渐进式编程 API（@Parallel、KernelContext、TileContext）；在 NVIDIA 硬件上可从 Java 调用 cuBLAS、cuFFT、cuDNN、cuDF 等库并暴露 Tensor Core mma.sync 指令。要求 JDK 21+、GCC/G++ ≥13 及目标后端对应的驱动/工具包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ TornadoVM 是面向 Java 的 GPU 编程框架，支持 JDK 21-27，运行时将 
 
 ## 能力要点
 
-- 三种 Java API 编写 GPU 内核，可在同一 TaskGraph 中混合使用
-- JIT 编译到四种后端：CUDA、HIP（实验性）、OpenCL、Metal
-- 纯 Java 调用 cuBLAS/cuFFT/cuDNN/cuDF 与 Tensor Core mma.sync 指令
+- JIT 将 Java 字节码编译为 CUDA/HIP/OpenCL/Metal，运行于多厂商 GPU 与多核 CPU
+- 三种编程 API（@Parallel、KernelContext、TileContext）可在同一 TaskGraph 中混用
+- NVIDIA 库任务：Java 直接调用 cuBLAS/cuFFT/cuDNN/cuDF 与 Tensor Core mma.sync 指令
 - 支持 Project Leyden AOT 缓存与 GraalVM native image 加速启动
 
 ## 适用场景
 
-- 用 Java 加速机器学习与深度学习计算
-- 在 GPU 上运行计算机视觉与物理仿真流水线
-- 为 LangChain4j/Quarkus 提供纯 Java 的 LLM 推理 GPU 引擎
-- 在消费级 GPU 上做实时光线追踪渲染
+- 将已有的 Java 计算密集代码迁移到 GPU 上运行
+- 在纯 Java 中实现 LLM 推理与深度学习算子加速
+- 在 Apple Silicon 或 AMD GPU 上用 Java 做 GPU 计算
+- 计算机视觉、物理模拟、信号处理等 Java 高性能计算场景
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:高性能计算/GPU 编程框架
 
 ## 证据(README 行号)
 
 > L5: TornadoVM is a GPU programming framework for Java that works with JDK 21+ (currently JDK 21-27). It JIT-compiles Jav
-> L84: |**cuDNN** library tasks|Deep-learning primitives through the cuDNN graph API, including fused scaled-dot-product (
 > L124: TornadoVM is used to accelerate machine learning and deep learning, computer vision, physics simulations, financia
 
 ## 星数曲线
@@ -47,13 +46,13 @@ TornadoVM 是面向 Java 的 GPU 编程框架，支持 JDK 21-27，运行时将 
 ```mermaid
 xychart-beta
     title "beehive-lab/TornadoVM 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1559 --> 1580
     line [1560, 1561, 1564, 1565, 1566, 1568, 1569, 1572, 1573, 1572, 1574, 1576, 1578, 1579, 1579]
 ```
 
-2026-11-12 1,560 → 2026-12-11 1,579（+19）
+2026-11-13 1,560 → 2026-12-12 1,579（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c850a88cb3f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `b48c66061729` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # astro-informatics/harmonic
 
-⭐ 92 · Jupyter Notebook · GPL-3.0 · 推送 2026-03-18 · [GitHub](https://github.com/astro-informatics/harmonic) · [官网](https://astro-informatics.github.io/harmonic/) · 组织维护
+⭐ 92 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/astro-informatics/harmonic) · [官网](https://astro-informatics.github.io/harmonic/) · 组织维护
 
 **给科研/统计用户：机器学习辅助的贝叶斯证据（边际似然）估计库**
 
@@ -45,12 +45,12 @@ Python 实现的 learned harmonic mean estimator（McEwen et al. 2021），用�
 ```mermaid
 xychart-beta
     title "astro-informatics/harmonic 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-12 92 → 2026-12-11 92（+0）
+2026-11-13 92 → 2026-12-12 92（+0）
 
 
 ---

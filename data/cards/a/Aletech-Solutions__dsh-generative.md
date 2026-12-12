@@ -1,6 +1,6 @@
 # Aletech-Solutions/dsh-generative
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Aletech-Solutions/dsh-generative) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Aletech-Solutions/dsh-generative) · 组织维护
 
 **dsh 网页界面的本地生成工作室：图像/视频/音乐/语音/3D 全走自建 ComfyUI**
 
@@ -45,12 +45,12 @@ dsh web UI 的插件页面，通过用户自己运行的 ComfyUI 服务器在本
 ```mermaid
 xychart-beta
     title "Aletech-Solutions/dsh-generative 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 4（+1）
 
 
 ---

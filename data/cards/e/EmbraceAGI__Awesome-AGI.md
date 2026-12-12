@@ -1,6 +1,6 @@
 # EmbraceAGI/Awesome-AGI
 
-⭐ 584 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/EmbraceAGI/Awesome-AGI) · 组织维护 · 中文 README
+⭐ 584 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/EmbraceAGI/Awesome-AGI) · 组织维护 · 中文 README
 
 **AGI 框架与资源的策展清单：前沿模型、agent 工具与论文聚合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EmbraceAGI/Awesome-AGI 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-10", "2026-12-12"]
     y-axis "stars" 581 --> 585
     line [582, 583, 582, 583, 584, 584]
 ```
 
-2026-11-12 582 → 2026-12-11 584（+2）
+2026-11-13 582 → 2026-12-12 584（+2）
 
 
 ---

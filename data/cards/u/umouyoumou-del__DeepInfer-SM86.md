@@ -1,6 +1,6 @@
 # umouyoumou-del/DeepInfer-SM86
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/umouyoumou-del/DeepInfer-SM86) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/umouyoumou-del/DeepInfer-SM86) · 个人维护 · 中文 README
 
 **在 SM86 GPU 上以 CUDA kernel 本地运行 Qwen2.5/DeepSeek 的推理后端与 API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "umouyoumou-del/DeepInfer-SM86 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 12, 12]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 10 --> 14
+    line [12, 11, 12, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 12（+0）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

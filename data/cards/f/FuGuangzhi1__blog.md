@@ -1,6 +1,6 @@
 # FuGuangzhi1/blog
 
-⭐ 4 · C# · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/FuGuangzhi1/blog) · 个人维护 · 中文 README
+⭐ 4 · C# · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/FuGuangzhi1/blog) · 个人维护 · 中文 README
 
 **给个人博客作者的一站式全栈博客系统，含 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FuGuangzhi1/blog 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-11 4（+0）
+2026-12-10 4 → 2026-12-12 4（+0）
 
 
 ---

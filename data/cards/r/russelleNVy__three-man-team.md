@@ -1,6 +1,6 @@
 # russelleNVy/three-man-team
 
-⭐ 957 · Shell · MIT · 推送 2026-06-09 · [GitHub](https://github.com/russelleNVy/three-man-team) · 个人维护
+⭐ 958 · Shell · MIT · 推送 2026-06-09 · [GitHub](https://github.com/russelleNVy/three-man-team) · 个人维护
 
 **给 AI 编码工具的 3 agent 结构化开发团队模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "russelleNVy/three-man-team 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    title "russelleNVy/three-man-team 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 953 --> 959
-    line [955, 954, 956, 957, 958, 957, 958, 957, 957]
+    line [954, 956, 957, 958, 957, 958, 957, 958]
 ```
 
-2026-11-12 955 → 2026-12-11 957（+2）
+2026-11-13 954 → 2026-12-12 958（+4）
 
 
 ---

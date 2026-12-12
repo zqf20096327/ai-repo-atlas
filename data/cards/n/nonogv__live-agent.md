@@ -1,6 +1,6 @@
 # nonogv/live-agent
 
-⭐ 15 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/nonogv/live-agent) · [官网](https://youtu.be/AFiYc4WvxQU) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/nonogv/live-agent) · [官网](https://youtu.be/AFiYc4WvxQU) · 个人维护
 
 **Ableton Live 内置 AI 助手：对话控制音轨、片段与设备**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nonogv/live-agent 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "nonogv/live-agent 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-12 14 → 2026-12-11 15（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

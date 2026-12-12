@@ -1,6 +1,6 @@
 # pasekahq/paseka
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/pasekahq/paseka) · 个人维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/pasekahq/paseka) · 个人维护
 
 **个人 AI 助手的 agent 生态 Rust 工作区：自管 agent 循环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pasekahq/paseka 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-12"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-30 5 → 2026-12-11 6（+1）
+2026-11-30 5 → 2026-12-12 6（+1）
 
 
 ---

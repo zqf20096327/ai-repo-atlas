@@ -1,6 +1,6 @@
 # petrludwig-collab/Agent2Telegram
 
-⭐ 23 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/petrludwig-collab/Agent2Telegram) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/petrludwig-collab/Agent2Telegram) · 组织维护
 
 **把编码代理（Claude Code/Codex）接入 Telegram 的本地桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "petrludwig-collab/Agent2Telegram 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 24（+1）
 
 
 ---

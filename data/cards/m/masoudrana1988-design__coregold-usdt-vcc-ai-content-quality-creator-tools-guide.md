@@ -1,6 +1,6 @@
 # masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide
 
-⭐ 74 · 推送 2026-11-30 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 76 · 推送 2026-11-30 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向内容创作者的 CoreGold 虚拟卡开卡绑卡使用指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 4 --> 80
-    line [10, 40, 54, 63, 74, 74]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 4 --> 82
+    line [10, 40, 54, 63, 74, 76]
 ```
 
-2026-12-02 10 → 2026-12-11 74（+64）
+2026-12-02 10 → 2026-12-12 76（+66）
 
 
 ---

@@ -1,6 +1,6 @@
 # mayukh4/jansky
 
-⭐ 10 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/mayukh4/jansky) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/mayukh4/jansky) · 个人维护
 
 **树莓派 5 上离线运行的常驻语音 AI 助手**
 
@@ -46,12 +46,12 @@ Jansky 是运行在 Raspberry Pi 5 + AI HAT+ 2（Hailo-10H）上的语音助手�
 ```mermaid
 xychart-beta
     title "mayukh4/jansky 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-11-12 10 → 2026-12-11 10（+0）
+2026-11-13 10 → 2026-12-12 12（+2）
 
 
 ---

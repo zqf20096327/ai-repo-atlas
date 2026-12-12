@@ -45,12 +45,12 @@ Agent Vector Protocol 的 Python SDK：在 LLM 智能体交接时传输 KV-cache
 ```mermaid
 xychart-beta
     title "VectorArc/avp-python 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-12 29 → 2026-12-11 30（+1）
+2026-11-13 29 → 2026-12-12 30（+1）
 
 
 ---

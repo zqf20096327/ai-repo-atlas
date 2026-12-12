@@ -1,6 +1,6 @@
 # R0k1e/perdura-agent
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **自托管个人 agent：等待文件/时间/决策后交付带回执的结果**
 
@@ -11,7 +11,7 @@ Perdura 是一个在本地运行的 CodeAct agent harness：用户下达一次�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

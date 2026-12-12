@@ -1,6 +1,6 @@
 # JunLin615/os-optics
 
-⭐ 62 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
 
 **给工程师与 AI 编码代理的本地 Python 光学设计与仿真引擎**
 
@@ -46,12 +46,12 @@ MIT 许可的本地优先光学设计与物理仿真引擎，可在 Python、CLI
 ```mermaid
 xychart-beta
     title "JunLin615/os-optics 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 45 --> 63
-    line [46, 49, 51, 53, 57, 62, 62]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 45 --> 65
+    line [46, 49, 51, 53, 57, 62, 64]
 ```
 
-2026-12-02 46 → 2026-12-11 62（+16）
+2026-12-02 46 → 2026-12-12 64（+18）
 
 
 ---

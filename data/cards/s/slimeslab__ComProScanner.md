@@ -1,6 +1,6 @@
 # slimeslab/ComProScanner
 
-⭐ 21 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/slimeslab/ComProScanner) · [官网](https://slimeslab.github.io/ComProScanner/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/slimeslab/ComProScanner) · [官网](https://slimeslab.github.io/ComProScanner/) · 组织维护
 
 **材料学文献中提取组成-性能数据的 Python 多智能体框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slimeslab/ComProScanner 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-12 21 → 2026-12-11 21（+0）
+2026-11-13 21 → 2026-12-12 22（+1）
 
 
 ---

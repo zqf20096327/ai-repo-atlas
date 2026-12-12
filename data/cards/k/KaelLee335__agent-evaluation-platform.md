@@ -1,6 +1,6 @@
 # KaelLee335/agent-evaluation-platform
 
-⭐ 67 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KaelLee335/agent-evaluation-platform) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KaelLee335/agent-evaluation-platform) · 个人维护 · 中文 README
 
 **面向 tool-calling agent 的黑盒评测平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KaelLee335/agent-evaluation-platform 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 14 --> 71
-    line [18, 66, 67, 67]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 13 --> 73
+    line [18, 66, 67, 68]
 ```
 
-2026-12-07 18 → 2026-12-11 67（+49）
+2026-12-07 18 → 2026-12-12 68（+50）
 
 
 ---

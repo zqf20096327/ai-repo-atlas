@@ -1,6 +1,6 @@
 # HappyHackingSpace/ai-tools
 
-⭐ 12 · MIT · 推送 2026-11-20 · [GitHub](https://github.com/HappyHackingSpace/ai-tools) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HappyHackingSpace/ai-tools) · 个人维护
 
 **按用例分类的 AI 应用策展清单，方便快速查找工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "HappyHackingSpace/ai-tools 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 12（+1）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

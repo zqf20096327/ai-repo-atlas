@@ -1,6 +1,6 @@
 # severity1/claude-agent-sdk-go
 
-⭐ 181 · Go · MIT · 推送 2026-10-05 · [GitHub](https://github.com/severity1/claude-agent-sdk-go) · 个人维护
+⭐ 180 · Go · MIT · 推送 2026-10-05 · [GitHub](https://github.com/severity1/claude-agent-sdk-go) · 个人维护
 
 **Claude Code CLI 的非官方 Go SDK，封装查询与多轮会话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "severity1/claude-agent-sdk-go 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 177 --> 182
-    line [178, 179, 180, 181, 181]
+    title "severity1/claude-agent-sdk-go 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 178 --> 182
+    line [179, 180, 181, 180]
 ```
 
-2026-11-12 178 → 2026-12-11 181（+3）
+2026-11-13 179 → 2026-12-12 180（+1）
 
 
 ---

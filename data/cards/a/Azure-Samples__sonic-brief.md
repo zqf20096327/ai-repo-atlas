@@ -1,6 +1,6 @@
 # Azure-Samples/sonic-brief
 
-⭐ 38 · TypeScript · 推送 2026-04-11 · [GitHub](https://github.com/Azure-Samples/sonic-brief) · 组织维护
+⭐ 39 · TypeScript · 推送 2026-04-11 · [GitHub](https://github.com/Azure-Samples/sonic-brief) · 组织维护
 
 **Azure 上的语音转写与摘要报告生成系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/sonic-brief 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-12 38 → 2026-12-11 38（+0）
+2026-11-13 38 → 2026-12-12 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # anycode-ade/anycode
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/anycode-ade/anycode) · [官网](https://anycode-ade.github.io/anycode/) · 组织维护
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/anycode-ade/anycode) · [官网](https://anycode-ade.github.io/anycode/) · 组织维护
 
 **多设备协作的 Web 编辑器平台，供人与 AI agent 共同开发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anycode-ade/anycode 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 59 --> 64
-    line [60, 61, 62, 63, 63]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-12"]
+    y-axis "stars" 59 --> 65
+    line [60, 61, 62, 63, 64]
 ```
 
-2026-11-12 60 → 2026-12-11 63（+3）
+2026-11-13 60 → 2026-12-12 64（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # osmanuygar/sqlatte
 
-⭐ 32 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/osmanuygar/sqlatte) · [官网](https://osmanuygar.github.io/sqlatte-docs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为数据团队提供带治理与审计的自然语言转 SQL 层**
 
@@ -11,7 +11,7 @@ SQLatte 定位于 AI 代理与分析师之间的治理数据层：人类的聊�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

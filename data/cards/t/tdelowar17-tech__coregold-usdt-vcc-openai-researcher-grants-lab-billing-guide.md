@@ -1,6 +1,6 @@
 # tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide
 
-⭐ 121 · 推送 2026-11-23 · [GitHub](https://github.com/tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 123 · 推送 2026-11-23 · [GitHub](https://github.com/tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向科研团队的海外虚拟卡（CoreGold）使用教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 0 --> 135
-    line [11, 38, 54, 67, 84, 100, 112, 113, 119, 124, 121, 121]
+    line [11, 38, 54, 67, 84, 100, 112, 113, 119, 124, 121, 123]
 ```
 
-2026-11-25 11 → 2026-12-11 121（+110）
+2026-11-25 11 → 2026-12-12 123（+112）
 
 
 ---

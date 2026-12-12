@@ -1,6 +1,6 @@
 # WSTxda/Google-Shortcuts-Launcher
 
-⭐ 741 · Kotlin · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/WSTxda/Google-Shortcuts-Launcher) · 个人维护
+⭐ 742 · Kotlin · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/WSTxda/Google-Shortcuts-Launcher) · 个人维护
 
 **在启动器抽屉中直达 Google 应用功能的快捷方式合集**
 
@@ -45,13 +45,13 @@ Android 应用，向系统启动器应用抽屉注入一组快捷方式，调用
 
 ```mermaid
 xychart-beta
-    title "WSTxda/Google-Shortcuts-Launcher 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-11"]
-    y-axis "stars" 729 --> 742
-    line [730, 731, 732, 733, 734, 738, 739, 740, 741, 741]
+    title "WSTxda/Google-Shortcuts-Launcher 星数(近 9 点)"
+    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-12"]
+    y-axis "stars" 730 --> 743
+    line [731, 732, 733, 734, 738, 739, 740, 741, 742]
 ```
 
-2026-11-11 730 → 2026-12-11 741（+11）
+2026-11-12 731 → 2026-12-12 742（+11）
 
 
 ---

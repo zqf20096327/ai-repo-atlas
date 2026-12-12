@@ -1,6 +1,6 @@
 # pccxai/pccx
 
-⭐ 11 · SystemVerilog · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/pccxai/pccx) · [官网](https://docs.pccx.ai/) · 组织维护 · 中文 README
+⭐ 12 · SystemVerilog · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/pccxai/pccx) · [官网](https://docs.pccx.ai/) · 组织维护 · 中文 README
 
 **面向边缘 FPGA 的 LLM 推理 NPU 开源架构与文档项目**
 
@@ -45,12 +45,12 @@ PCCX 是由 Altifigence 公司主导的开源半导体项目，本仓库承载�
 ```mermaid
 xychart-beta
     title "pccxai/pccx 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 12（+1）
 
 
 ---

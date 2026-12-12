@@ -1,6 +1,6 @@
 # xavidop/tamesu
 
-⭐ 8 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xavidop/tamesu) · [官网](https://xavidop.github.io/tamesu/) · 个人维护
+⭐ 9 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/xavidop/tamesu) · [官网](https://xavidop.github.io/tamesu/) · 个人维护
 
 **AI Agent 与 Web 应用的 YAML 化测试 CLI：CI 中模拟用户验证**
 
@@ -46,13 +46,13 @@ Go 编写的开源 agentic 测试框架与 CLI：用 YAML 定义 persona、scena
 
 ```mermaid
 xychart-beta
-    title "xavidop/tamesu 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "xavidop/tamesu 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-11-12 5 → 2026-12-11 8（+3）
+2026-11-13 6 → 2026-12-12 9（+3）
 
 
 ---

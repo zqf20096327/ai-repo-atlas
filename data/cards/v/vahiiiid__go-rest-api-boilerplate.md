@@ -1,6 +1,6 @@
 # vahiiiid/go-rest-api-boilerplate
 
-⭐ 74 · Go · MIT · 推送 2026-08-17 · [GitHub](https://github.com/vahiiiid/go-rest-api-boilerplate) · [官网](https://vahiiiid.github.io/go-rest-api-docs/) · 个人维护
+⭐ 75 · Go · MIT · 推送 2026-08-17 · [GitHub](https://github.com/vahiiiid/go-rest-api-boilerplate) · [官网](https://vahiiiid.github.io/go-rest-api-docs/) · 个人维护
 
 **面向 AI 编码助手优化的 Go REST API 脚手架**
 
@@ -46,12 +46,12 @@ Go 语言 REST API 项目模板（GRAB），提供 Clean Architecture 分层、J
 ```mermaid
 xychart-beta
     title "vahiiiid/go-rest-api-boilerplate 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-11-12 73 → 2026-12-11 74（+1）
+2026-11-13 73 → 2026-12-12 75（+2）
 
 
 ---

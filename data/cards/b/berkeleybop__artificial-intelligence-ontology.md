@@ -44,13 +44,13 @@ Berkeleybop 维护的人工智能本体（AIO）：以 OWL 形式对深度学习
 
 ```mermaid
 xychart-beta
-    title "berkeleybop/artificial-intelligence-ontology 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    title "berkeleybop/artificial-intelligence-ontology 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 64 --> 67
+    line [65, 66, 66]
 ```
 
-2026-11-12 64 → 2026-12-11 66（+2）
+2026-11-13 65 → 2026-12-12 66（+1）
 
 
 ---

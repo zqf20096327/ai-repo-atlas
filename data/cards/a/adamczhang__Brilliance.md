@@ -1,6 +1,6 @@
 # adamczhang/Brilliance
 
-⭐ 27 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 个人维护
+⭐ 31 · C++ · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 个人维护
 
 **AMD R9700 显卡的 Windows 原生 LLM 推理服务器**
 
@@ -46,12 +46,12 @@ Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建分支，面向
 ```mermaid
 xychart-beta
     title "adamczhang/Brilliance 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 28
-    line [22, 27, 27]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 21 --> 32
+    line [22, 27, 31]
 ```
 
-2026-12-09 22 → 2026-12-11 27（+5）
+2026-12-09 22 → 2026-12-12 31（+9）
 
 
 ---

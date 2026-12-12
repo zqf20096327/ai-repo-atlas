@@ -1,6 +1,6 @@
 # shihabshahrier/freelm
 
-⭐ 31 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shihabshahrier/freelm) · [官网](https://shahriarlabs.com/products/freelm/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/shihabshahrier/freelm) · [官网](https://shahriarlabs.com/products/freelm/) · 个人维护
 
 **聚合各厂商免费 LLM 额度的 OpenAI 兼容库与本地网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shihabshahrier/freelm 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 19 --> 32
-    line [20, 21, 22, 23, 24, 25, 26, 29, 28, 31, 31]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 19 --> 33
+    line [20, 21, 22, 23, 24, 25, 26, 29, 28, 31, 32]
 ```
 
-2026-11-12 20 → 2026-12-11 31（+11）
+2026-11-13 20 → 2026-12-12 32（+12）
 
 
 ---

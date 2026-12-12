@@ -1,6 +1,6 @@
 # 0xhimanshu/governor
 
-⭐ 133 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/0xhimanshu/governor) · [官网](https://github.com/0xhimanshu/governor) · 个人维护
+⭐ 133 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/0xhimanshu/governor) · [官网](https://github.com/0xhimanshu/governor) · 个人维护
 
 **面向 AI 编码代理的上下文治理插件：工具输出过滤与记忆压缩**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0xhimanshu/governor 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 132 --> 134
     line [133, 133]
 ```
 
-2026-11-12 133 → 2026-12-11 133（+0）
+2026-11-13 133 → 2026-12-12 133（+0）
 
 
 ---

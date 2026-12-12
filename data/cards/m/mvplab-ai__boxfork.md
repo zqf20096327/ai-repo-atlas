@@ -1,6 +1,6 @@
 # mvplab-ai/boxfork
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mvplab-ai/boxfork) · [官网](https://boxfork.dev) · 组织维护
+⭐ 9 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mvplab-ai/boxfork) · [官网](https://boxfork.dev) · 组织维护
 
 **自托管的 agent 代码沙箱服务：可快照/分叉的 CPU/GPU 隔离环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mvplab-ai/boxfork 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 3 --> 9
-    line [4, 7, 8, 8]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 3 --> 10
+    line [4, 7, 8, 9]
 ```
 
-2026-12-07 4 → 2026-12-11 8（+4）
+2026-12-07 4 → 2026-12-12 9（+5）
 
 
 ---

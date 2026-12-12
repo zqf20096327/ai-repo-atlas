@@ -1,6 +1,6 @@
 # AMC-official/Ollama-tui
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/AMC-official/Ollama-tui) · [官网](https://github.com/AMC-official/Ollama-tui/releases) · 个人维护
+⭐ 3 · Go · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/AMC-official/Ollama-tui) · [官网](https://github.com/AMC-official/Ollama-tui/releases) · 个人维护
 
 **为 Ollama 提供键盘优先的终端聊天客户端（TUI）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AMC-official/Ollama-tui 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-11"]
+    x-axis ["2026-12-07", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-11 3（+0）
+2026-12-07 3 → 2026-12-12 3（+0）
 
 
 ---

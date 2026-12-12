@@ -1,6 +1,6 @@
 # e0ipso/strikethroo
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/e0ipso/strikethroo) · [官网](https://strikethroo.canpicasoft.com) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/e0ipso/strikethroo) · [官网](https://strikethroo.canpicasoft.com) · 个人维护
 
 **为 AI 编码助手提供规格驱动任务分解与计划审批的工作流工具**
 
@@ -47,12 +47,12 @@ Strikethroo 以 npm CLI 形式为支持 Agent Skills 格式的 AI 编码助手�
 ```mermaid
 xychart-beta
     title "e0ipso/strikethroo 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
     y-axis "stars" 58 --> 62
     line [59, 61, 61]
 ```
 
-2026-11-12 59 → 2026-12-11 61（+2）
+2026-11-13 59 → 2026-12-12 61（+2）
 
 
 ---

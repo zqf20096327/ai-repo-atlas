@@ -1,6 +1,6 @@
 # paulrobello/par_ai_core
 
-⭐ 19 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulrobello/par_ai_core) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/paulrobello/par_ai_core) · 个人维护
 
 **基于 LangChain 的 LLM 接入 Python 工具库，统一多模型调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paulrobello/par_ai_core 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-12 18 → 2026-12-11 19（+1）
+2026-11-13 18 → 2026-12-12 19（+1）
 
 
 ---

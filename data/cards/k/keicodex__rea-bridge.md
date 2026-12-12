@@ -1,6 +1,6 @@
 # keicodex/rea-bridge
 
-⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/keicodex/rea-bridge) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/keicodex/rea-bridge) · 个人维护
 
 **教 AI agent 将网页聊天/客户端逆向为 OpenAI 兼容 API 的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "keicodex/rea-bridge 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-04 3 → 2026-12-11 6（+3）
+2026-12-04 3 → 2026-12-12 6（+3）
 
 
 ---

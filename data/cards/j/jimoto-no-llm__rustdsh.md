@@ -1,6 +1,6 @@
 # jimoto-no-llm/rustdsh
 
-⭐ 110 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
+⭐ 110 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
 
 **本地 LLM agent 推理进程的 Rust 微编排器与启动器**
 
@@ -47,12 +47,12 @@ rdsh 以 Rust 实现的微编排器，为本地 LLM agent 管理与隔离推理�
 ```mermaid
 xychart-beta
     title "jimoto-no-llm/rustdsh 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-12"]
     y-axis "stars" 106 --> 111
     line [108, 107, 108, 110, 110]
 ```
 
-2026-11-12 108 → 2026-12-11 110（+2）
+2026-11-13 108 → 2026-12-12 110（+2）
 
 
 ---

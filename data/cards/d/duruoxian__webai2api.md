@@ -1,6 +1,6 @@
 # duruoxian/webai2api
 
-⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/duruoxian/webai2api) · [官网](https://github.com/duruoxian/webai2api/releases/latest) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/duruoxian/webai2api) · [官网](https://github.com/duruoxian/webai2api/releases/latest) · 个人维护 · 中文 README
 
 **把四家 AI 网页版反代成 OpenAI 兼容 API 的本地网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duruoxian/webai2api 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 9 --> 16
     line [10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-12 10 → 2026-12-11 15（+5）
+2026-11-13 10 → 2026-12-12 15（+5）
 
 
 ---

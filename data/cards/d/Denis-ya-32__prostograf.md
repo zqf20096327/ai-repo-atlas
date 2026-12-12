@@ -1,6 +1,6 @@
 # Denis-ya-32/prostograf
 
-⭐ 13 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Denis-ya-32/prostograf) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Denis-ya-32/prostograf) · 个人维护 · 中文 README
 
 **自托管多用户图 RAG 文档问答系统（LightRAG 深度分支）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Denis-ya-32/prostograf 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-12 12 → 2026-12-11 13（+1）
+2026-11-13 12 → 2026-12-12 13（+1）
 
 
 ---

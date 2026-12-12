@@ -1,6 +1,6 @@
 # sauravpanda/BrowserAI
 
-⭐ 1,452 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/sauravpanda/BrowserAI) · [官网](https://browserai.dev) · 个人维护
+⭐ 1,453 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/sauravpanda/BrowserAI) · [官网](https://browserai.dev) · 个人维护
 
 **在浏览器内本地运行 LLM、语音识别与 TTS 的 JS SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sauravpanda/BrowserAI 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 1448 --> 1453
-    line [1451, 1450, 1449, 1450, 1451, 1452, 1452]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 1448 --> 1454
+    line [1451, 1450, 1449, 1450, 1451, 1452, 1453]
 ```
 
-2026-11-12 1,451 → 2026-12-11 1,452（+1）
+2026-11-13 1,451 → 2026-12-12 1,453（+2）
 
 
 ---

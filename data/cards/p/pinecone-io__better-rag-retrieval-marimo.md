@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pinecone-io/better-rag-retrieval-marimo 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-28", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    title "pinecone-io/better-rag-retrieval-marimo 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19, 19]
 ```
 
-2026-11-12 16 → 2026-12-11 19（+3）
+2026-11-13 17 → 2026-12-12 19（+2）
 
 
 ---

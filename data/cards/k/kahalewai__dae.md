@@ -45,12 +45,12 @@ DAE（Deterministic Agent Execution）是一份面向 AI Agent 的开放、厂�
 ```mermaid
 xychart-beta
     title "kahalewai/dae 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

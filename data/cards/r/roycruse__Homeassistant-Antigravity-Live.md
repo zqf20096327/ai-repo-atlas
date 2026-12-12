@@ -46,12 +46,12 @@ Home Assistant 自定义集成（HACS 可装），把手机或浏览器 PWA 变�
 ```mermaid
 xychart-beta
     title "roycruse/Homeassistant-Antigravity-Live 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-11 3（+0）
+2026-12-09 3 → 2026-12-12 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PromptPotter/prompt-potter-optimizer
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/PromptPotter/prompt-potter-optimizer) · [官网](https://promptpotter.com/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/PromptPotter/prompt-potter-optimizer) · [官网](https://promptpotter.com/) · 个人维护
 
 **面向开发者的 LLM 驱动提示词与管线参数优化器**
 
@@ -47,12 +47,12 @@ PromptPotter 以标注数据为输入，通过 LLM 提出候选版本、贝叶�
 ```mermaid
 xychart-beta
     title "PromptPotter/prompt-potter-optimizer 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-09 11 → 2026-12-11 12（+1）
+2026-12-09 11 → 2026-12-12 12（+1）
 
 
 ---

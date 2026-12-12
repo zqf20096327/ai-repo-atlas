@@ -1,6 +1,6 @@
 # call518/MCP-PostgreSQL-Ops
 
-⭐ 165 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/call518/MCP-PostgreSQL-Ops) · [官网](https://deepwiki.com/call518/MCP-PostgreSQL-Ops) · 组织维护
+⭐ 165 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/call518/MCP-PostgreSQL-Ops) · [官网](https://deepwiki.com/call518/MCP-PostgreSQL-Ops) · 组织维护
 
 **MCP 服务器：让 AI 客户端以自然语言只读巡检 PostgreSQL**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "call518/MCP-PostgreSQL-Ops 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 163 --> 166
     line [164, 165, 165]
 ```
 
-2026-11-12 164 → 2026-12-11 165（+1）
+2026-11-13 164 → 2026-12-12 165（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openvetta/magpie-vetta
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/openvetta/magpie-vetta) · [官网](https://github.com/openvetta/open-vetta) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/openvetta/magpie-vetta) · [官网](https://github.com/openvetta/open-vetta) · 组织维护 · 中文 README
 
 **Vetta 官方 Magpie 插件：接入 Magpie 模型、MCP 与 Skills**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openvetta/magpie-vetta 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 3（+0）
 
 
 ---

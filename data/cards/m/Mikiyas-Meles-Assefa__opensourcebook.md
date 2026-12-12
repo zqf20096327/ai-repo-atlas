@@ -1,6 +1,6 @@
 # Mikiyas-Meles-Assefa/opensourcebook
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护 · 中文 README
 
 **开源 NotebookLM 替代品：把 PDF 等资料生成讲解视频与测验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mikiyas-Meles-Assefa/opensourcebook 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 60
-    line [3, 6, 27, 33, 42, 48, 55, 55]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 63
+    line [3, 6, 27, 33, 42, 48, 55, 58]
 ```
 
-2026-12-02 3 → 2026-12-11 55（+52）
+2026-12-02 3 → 2026-12-12 58（+55）
 
 
 ---

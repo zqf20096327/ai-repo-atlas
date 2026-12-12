@@ -1,6 +1,6 @@
 # clipy-recorder/video-to-markdown
 
-⭐ 5 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/video-to-markdown) · [官网](https://arecformat.org) · 组织维护
+⭐ 13 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/clipy-recorder/video-to-markdown) · [官网](https://arecformat.org) · 组织维护
 
 **把视频转为 AI agent 可读的 Markdown（转录+关键时刻+截图）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clipy-recorder/video-to-markdown 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
 ```
 
-2026-12-10 5 → 2026-12-11 5（+0）
+2026-12-10 5 → 2026-12-12 13（+8）
 
 
 ---

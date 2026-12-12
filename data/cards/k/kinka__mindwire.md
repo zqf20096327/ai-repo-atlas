@@ -1,6 +1,6 @@
 # kinka/mindwire
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kinka/mindwire) · [官网](https://kinka.github.io/mindwire/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kinka/mindwire) · [官网](https://kinka.github.io/mindwire/) · 个人维护 · 中文 README
 
 **让 AI 智能体调用网页函数而非点击像素的前端 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kinka/mindwire 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-09 3 → 2026-12-11 5（+2）
+2026-12-09 3 → 2026-12-12 6（+3）
 
 
 ---

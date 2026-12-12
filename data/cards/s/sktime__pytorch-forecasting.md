@@ -1,6 +1,6 @@
 # sktime/pytorch-forecasting
 
-⭐ 5,019 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sktime/pytorch-forecasting) · [官网](https://pytorch-forecasting.readthedocs.io/) · 组织维护
+⭐ 5,019 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sktime/pytorch-forecasting) · [官网](https://pytorch-forecasting.readthedocs.io/) · 组织维护
 
 **面向研究人员与开发者的 PyTorch 时间序列预测库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sktime/pytorch-forecasting 星数(近 12 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-11"]
+    title "sktime/pytorch-forecasting 星数(近 11 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 5009 --> 5020
-    line [5011, 5012, 5013, 5011, 5010, 5011, 5012, 5015, 5016, 5018, 5019, 5019]
+    line [5012, 5013, 5011, 5010, 5011, 5012, 5015, 5016, 5018, 5019, 5019]
 ```
 
-2026-11-12 5,011 → 2026-12-11 5,019（+8）
+2026-11-13 5,012 → 2026-12-12 5,019（+7）
 
 
 ---

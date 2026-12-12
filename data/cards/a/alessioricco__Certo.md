@@ -1,6 +1,6 @@
 # alessioricco/Certo
 
-⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alessioricco/Certo) · [官网](https://github.com/alessioricco/certo/blob/main/docs/README.md) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alessioricco/Certo) · [官网](https://github.com/alessioricco/certo/blob/main/docs/README.md) · 个人维护
 
 **不绑定单一模型的编码 Agent 运行层：按任务选模型并自验结果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alessioricco/Certo 星数(近 7 点)"
-    x-axis ["2026-10-23", "2026-10-24", "2026-10-28", "2026-11-06", "2026-12-06", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-10-23", "2026-10-24", "2026-10-28", "2026-11-06", "2026-12-06", "2026-12-07", "2026-12-12"]
     y-axis "stars" 4 --> 13
     line [5, 7, 8, 7, 10, 12, 12]
 ```
 
-2026-10-23 5 → 2026-12-11 12（+7）
+2026-10-23 5 → 2026-12-12 12（+7）
 
 
 ---

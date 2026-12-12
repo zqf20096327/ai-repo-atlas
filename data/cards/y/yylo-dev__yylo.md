@@ -1,6 +1,6 @@
 # yylo-dev/yylo
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yylo-dev/yylo) · [官网](https://yylo.dev) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yylo-dev/yylo) · [官网](https://yylo.dev) · 个人维护
 
 **为开发者编排 AI 编码代理的命令行工具**
 
@@ -46,12 +46,12 @@ YYLO 是一个命令行编排器，用于管理编码代理的可重复工作流
 ```mermaid
 xychart-beta
     title "yylo-dev/yylo 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-12-12"]
     y-axis "stars" 65 --> 70
     line [66, 67, 68, 69, 69]
 ```
 
-2026-11-12 66 → 2026-12-11 69（+3）
+2026-11-13 66 → 2026-12-12 69（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # gymaira1990-jpg/Mnemosyne-OS
 
-⭐ 31 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gymaira1990-jpg/Mnemosyne-OS) · [官网](https://g-cat.cn) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gymaira1990-jpg/Mnemosyne-OS) · [官网](https://g-cat.cn) · 个人维护 · 中文 README
 
 **给 AI agent 的自托管长期记忆系统，对话编目为可溯源卡片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gymaira1990-jpg/Mnemosyne-OS 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-12 31 → 2026-12-11 31（+0）
+2026-11-13 31 → 2026-12-12 32（+1）
 
 
 ---

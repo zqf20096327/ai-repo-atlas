@@ -45,12 +45,12 @@ CRASH 是一个 Model Context Protocol 服务器，让 AI 助手将复杂问题�
 ```mermaid
 xychart-beta
     title "nikkoxgonzales/crash-mcp 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-12 72 → 2026-12-11 72（+0）
+2026-11-13 72 → 2026-12-12 72（+0）
 
 
 ---

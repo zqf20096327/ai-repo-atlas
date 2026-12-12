@@ -1,6 +1,6 @@
 # TINYWAI/LFR2P-Net
 
-⭐ 10 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/TINYWAI/LFR2P-Net) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/TINYWAI/LFR2P-Net) · 组织维护 · 中文 README
 
 **灾害遥感科研网络：光学+SAR 多模态建筑损毁评估**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TINYWAI/LFR2P-Net 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-11 10（+0）
+2026-11-26 10 → 2026-12-12 11（+1）
 
 
 ---

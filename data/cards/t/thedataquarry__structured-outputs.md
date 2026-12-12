@@ -1,6 +1,6 @@
 # thedataquarry/structured-outputs
 
-⭐ 29 · Python · MIT · 推送 2025-12-23 · [GitHub](https://github.com/thedataquarry/structured-outputs) · 个人维护
+⭐ 30 · Python · MIT · 推送 2025-12-23 · [GitHub](https://github.com/thedataquarry/structured-outputs) · 个人维护
 
 **结构化输出基准：对比 DSPy 与 BAML 在多数据集上的表现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thedataquarry/structured-outputs 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-12 29 → 2026-12-11 29（+0）
+2026-11-13 29 → 2026-12-12 30（+1）
 
 
 ---

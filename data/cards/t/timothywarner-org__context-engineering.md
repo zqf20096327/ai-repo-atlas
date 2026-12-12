@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "timothywarner-org/context-engineering 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "timothywarner-org/context-engineering 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-11-12 27 → 2026-12-11 29（+2）
+2026-11-13 28 → 2026-12-12 29（+1）
 
 
 ---

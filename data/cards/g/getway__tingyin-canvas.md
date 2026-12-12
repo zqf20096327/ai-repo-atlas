@@ -1,6 +1,6 @@
 # getway/tingyin-canvas
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/getway/tingyin-canvas) · [官网](https://demo.oneops.top/) · 个人维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/getway/tingyin-canvas) · [官网](https://demo.oneops.top/) · 个人维护 · 中文 README
 
 **面向 AI 视频创作的开源无限画布分镜工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "getway/tingyin-canvas 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 7, 8, 8]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 6, 7, 8, 9]
 ```
 
-2026-12-02 4 → 2026-12-11 8（+4）
+2026-12-02 4 → 2026-12-12 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # YuJonny/AI-Commander
 
-⭐ 16 · Swift · MIT · 推送 2026-07-27 · [GitHub](https://github.com/YuJonny/AI-Commander) · 个人维护 · 中文 README
+⭐ 17 · Swift · MIT · 推送 2026-07-27 · [GitHub](https://github.com/YuJonny/AI-Commander) · 个人维护 · 中文 README
 
 **把耳机播放键变成语音输入键的桌面工具（macOS/Windows）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YuJonny/AI-Commander 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

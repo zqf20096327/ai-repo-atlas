@@ -1,6 +1,6 @@
 # grichard99/omalumo
 
-⭐ 3 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/grichard99/omalumo) · [官网](https://lumo.proton.me) · 个人维护
+⭐ 6 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/grichard99/omalumo) · [官网](https://lumo.proton.me) · 个人维护
 
 **Omarchy 插件：一键安装并以快捷键调出 Proton Lumo 桌面 AI**
 
@@ -45,12 +45,12 @@ OmaLumo 是一个 Omarchy 原生插件，将 Proton 官方 Lumo 桌面应用集�
 ```mermaid
 xychart-beta
     title "grichard99/omalumo 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-10 3 → 2026-12-11 3（+0）
+2026-12-10 3 → 2026-12-12 6（+3）
 
 
 ---

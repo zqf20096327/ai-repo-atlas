@@ -1,6 +1,6 @@
 # VoDaiLocz/kilo-kit-mcp
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/VoDaiLocz/kilo-kit-mcp) · [官网](https://glama.ai/mcp/servers/VoDaiLocz/kilo-kit-mcp/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/VoDaiLocz/kilo-kit-mcp) · [官网](https://glama.ai/mcp/servers/VoDaiLocz/kilo-kit-mcp/) · 个人维护
 
 **MCP 服务器与监督引擎：为 AI 编码 agent 加治理护栏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VoDaiLocz/kilo-kit-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-12 27 → 2026-12-11 28（+1）
+2026-11-13 27 → 2026-12-12 29（+2）
 
 
 ---

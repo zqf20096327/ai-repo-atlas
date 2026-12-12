@@ -46,12 +46,12 @@ Tauri + Rust + SolidJS 构建的桌面应用，用于并行运行 AI 编码代�
 ```mermaid
 xychart-beta
     title "neuralforgeone/Nova-Code 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-06", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-11 3（+0）
+2026-12-06 3 → 2026-12-12 3（+0）
 
 
 ---

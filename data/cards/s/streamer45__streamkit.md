@@ -1,6 +1,6 @@
 # streamer45/streamkit
 
-⭐ 25 · Rust · MPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/streamer45/streamkit) · [官网](http://streamkit.dev) · 个人维护
+⭐ 27 · Rust · MPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/streamer45/streamkit) · [官网](http://streamkit.dev) · 个人维护
 
 **自托管实时媒体处理引擎：节点图构建视频合成与语音管道**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "streamer45/streamkit 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 27]
 ```
 
-2026-11-12 24 → 2026-12-11 25（+1）
+2026-11-13 24 → 2026-12-12 27（+3）
 
 
 ---

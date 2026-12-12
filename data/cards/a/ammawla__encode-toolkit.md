@@ -1,6 +1,6 @@
 # ammawla/encode-toolkit
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/ammawla/encode-toolkit) · [官网](https://pypi.org/project/encode-toolkit/) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/ammawla/encode-toolkit) · [官网](https://pypi.org/project/encode-toolkit/) · 个人维护
 
 **面向 Claude 的 ENCODE 基因组数据 MCP 服务器与插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ammawla/encode-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 21（+1）
 
 
 ---

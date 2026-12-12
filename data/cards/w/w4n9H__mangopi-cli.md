@@ -1,6 +1,6 @@
 # w4n9H/mangopi-cli
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/w4n9H/mangopi-cli) · [官网](http://mangopi.chat/) · 个人维护 · 中文 README
+⭐ 43 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/w4n9H/mangopi-cli) · [官网](http://mangopi.chat/) · 个人维护 · 中文 README
 
 **单文件零依赖的终端 AI 编码代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "w4n9H/mangopi-cli 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-11"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    x-axis ["2026-11-13", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-12"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43]
 ```
 
-2026-11-12 39 → 2026-12-11 42（+3）
+2026-11-13 39 → 2026-12-12 43（+4）
 
 
 ---

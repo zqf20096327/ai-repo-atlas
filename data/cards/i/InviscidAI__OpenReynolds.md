@@ -1,6 +1,6 @@
 # InviscidAI/OpenReynolds
 
-⭐ 215 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/InviscidAI/OpenReynolds) · [官网](https://tryreynolds.com) · 组织维护
+⭐ 215 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/InviscidAI/OpenReynolds) · [官网](https://tryreynolds.com) · 组织维护
 
 **让无CFD背景者用自然语言描述流体/传热问题并获得求解结果**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "InviscidAI/OpenReynolds 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 120 --> 223
     line [128, 184, 194, 198, 204, 212, 215, 215]
 ```
 
-2026-12-03 128 → 2026-12-11 215（+87）
+2026-12-03 128 → 2026-12-12 215（+87）
 
 
 ---

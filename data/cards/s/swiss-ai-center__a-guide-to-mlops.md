@@ -1,6 +1,6 @@
 # swiss-ai-center/a-guide-to-mlops
 
-⭐ 63 · Dockerfile · CC-BY-SA-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/swiss-ai-center/a-guide-to-mlops) · [官网](https://mlops.swiss-ai-center.ch) · 组织维护
+⭐ 64 · Dockerfile · CC-BY-SA-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/swiss-ai-center/a-guide-to-mlops) · [官网](https://mlops.swiss-ai-center.ch) · 组织维护
 
 **MLOps 工具与实践指南：面向 ML 项目的教程站点源码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "swiss-ai-center/a-guide-to-mlops 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-12 63 → 2026-12-11 63（+0）
+2026-11-13 63 → 2026-12-12 64（+1）
 
 
 ---

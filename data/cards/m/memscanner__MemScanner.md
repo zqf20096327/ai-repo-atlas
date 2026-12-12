@@ -1,6 +1,6 @@
 # memscanner/MemScanner
 
-⭐ 3 · 推送 2026-11-15 · [GitHub](https://github.com/memscanner/MemScanner) · [官网](https://memscanner.nixiang.tech) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-11-15 · [GitHub](https://github.com/memscanner/MemScanner) · [官网](https://memscanner.nixiang.tech) · 组织维护 · 中文 README
 
 **给 Android 开发者与安全研究者的内核级内存调试台，可交 AI 操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "memscanner/MemScanner 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-11 3（+0）
+2026-11-29 3 → 2026-12-12 4（+1）
 
 
 ---

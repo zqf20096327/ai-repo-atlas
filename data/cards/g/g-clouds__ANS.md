@@ -46,12 +46,12 @@ Agent Network System（ANS）是一套开放规范及配套实现，为 AI agent
 ```mermaid
 xychart-beta
     title "g-clouds/ANS 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-12 28 → 2026-12-11 28（+0）
+2026-11-13 28 → 2026-12-12 28（+0）
 
 
 ---

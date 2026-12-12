@@ -1,6 +1,6 @@
 # mytechnotalent/python_zero_to_hero
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-01-19 · [GitHub](https://github.com/mytechnotalent/python_zero_to_hero) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-01-19 · [GitHub](https://github.com/mytechnotalent/python_zero_to_hero) · 个人维护
 
 **面向初学者的 Python 与神经网络入门教程（含 PyTorch 与 GPT）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mytechnotalent/python_zero_to_hero 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-11-12 18 → 2026-12-11 19（+1）
+2026-11-13 18 → 2026-12-12 18（+0）
 
 
 ---

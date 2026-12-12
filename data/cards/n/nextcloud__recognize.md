@@ -1,6 +1,6 @@
 # nextcloud/recognize
 
-⭐ 701 · PHP · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/nextcloud/recognize) · [官网](https://apps.nextcloud.com/apps/recognize) · 组织维护
+⭐ 701 · PHP · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nextcloud/recognize) · [官网](https://apps.nextcloud.com/apps/recognize) · 组织维护
 
 **为 Nextcloud 媒体库自动识别人脸、物体、地标、音乐流派并打标签**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nextcloud/recognize 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-21", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-12-06", "2026-12-12"]
     y-axis "stars" 699 --> 702
     line [700, 701, 700, 701, 701]
 ```
 
-2026-11-12 700 → 2026-12-11 701（+1）
+2026-11-13 700 → 2026-12-12 701（+1）
 
 
 ---

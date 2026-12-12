@@ -1,6 +1,6 @@
 # devmount/GermanWordEmbeddings
 
-⭐ 245 · Jupyter Notebook · MIT · 推送 2026-11-03 · [GitHub](https://github.com/devmount/GermanWordEmbeddings) · [官网](https://devmount.github.io/GermanWordEmbeddings/) · 个人维护
+⭐ 244 · Jupyter Notebook · MIT · 推送 2026-11-03 · [GitHub](https://github.com/devmount/GermanWordEmbeddings) · [官网](https://devmount.github.io/GermanWordEmbeddings/) · 个人维护
 
 **德语词向量训练工具：语料获取、预处理、训练与评估**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devmount/GermanWordEmbeddings 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 244 --> 246
-    line [245, 245]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 243 --> 246
+    line [245, 244]
 ```
 
-2026-11-12 245 → 2026-12-11 245（+0）
+2026-11-13 245 → 2026-12-12 244（-1）
 
 
 ---

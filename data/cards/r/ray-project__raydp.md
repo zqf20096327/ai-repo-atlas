@@ -1,6 +1,6 @@
 # ray-project/raydp
 
-⭐ 382 · Scala · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ray-project/raydp) · 组织维护
+⭐ 383 · Scala · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ray-project/raydp) · 组织维护
 
 **在 Ray 上运行 Spark 并衔接 AI 训练库的 Python API**
 
@@ -45,12 +45,12 @@ RayDP 提供 API 将 Spark 运行于 Ray 之上（Ray 作为 Spark 资源管理�
 ```mermaid
 xychart-beta
     title "ray-project/raydp 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-12"]
     y-axis "stars" 380 --> 384
-    line [381, 382, 383, 382, 382]
+    line [381, 382, 383, 382, 383]
 ```
 
-2026-11-12 381 → 2026-12-11 382（+1）
+2026-11-13 381 → 2026-12-12 383（+2）
 
 
 ---

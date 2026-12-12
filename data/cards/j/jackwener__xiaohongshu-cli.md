@@ -1,6 +1,6 @@
 # jackwener/xiaohongshu-cli
 
-⭐ 2,769 · Python · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/xiaohongshu-cli) · 个人维护 · 中文 README
+⭐ 2,770 · Python · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/xiaohongshu-cli) · 个人维护 · 中文 README
 
 **面向人类与 AI Agent 的小红书终端 CLI：搜索、阅读、互动与发布**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jackwener/xiaohongshu-cli 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 2768 --> 2770
-    line [2769, 2769]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 2768 --> 2771
+    line [2769, 2770]
 ```
 
-2026-12-10 2,769 → 2026-12-11 2,769（+0）
+2026-12-10 2,769 → 2026-12-12 2,770（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # datawhalechina/key-book
 
-⭐ 1,737 · Jupyter Notebook · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/datawhalechina/key-book) · [官网](https://datawhalechina.github.io/key-book/) · 组织维护 · 中文 README
+⭐ 1,738 · Jupyter Notebook · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/datawhalechina/key-book) · [官网](https://datawhalechina.github.io/key-book/) · 组织维护 · 中文 README
 
 **《机器学习理论导引》伴读笔记：概念、证明与案例补充**
 
@@ -46,13 +46,13 @@ Datawhale 组织编写的开源伴读笔记，针对周志华等著《机器学�
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/key-book 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-11"]
+    title "datawhalechina/key-book 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12"]
     y-axis "stars" 1732 --> 1739
-    line [1737, 1738, 1737, 1736, 1735, 1733, 1734, 1737, 1737]
+    line [1738, 1737, 1736, 1735, 1733, 1734, 1737, 1738]
 ```
 
-2026-11-12 1,737 → 2026-12-11 1,737（+0）
+2026-11-13 1,738 → 2026-12-12 1,738（+0）
 
 
 ---

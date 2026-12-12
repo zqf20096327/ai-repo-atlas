@@ -44,13 +44,13 @@ Obsidian 社区插件，通过本地 LLM（默认 Ollama 或 LM Studio，无需 
 
 ```mermaid
 xychart-beta
-    title "DuckTapeKiller/horme 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-28", "2026-12-11"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    title "DuckTapeKiller/horme 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 25]
 ```
 
-2026-11-12 23 → 2026-12-11 25（+2）
+2026-11-13 24 → 2026-12-12 25（+1）
 
 
 ---

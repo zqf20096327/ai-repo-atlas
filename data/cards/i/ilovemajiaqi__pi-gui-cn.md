@@ -1,6 +1,6 @@
 # ilovemajiaqi/pi-gui-cn
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ilovemajiaqi/pi-gui-cn) · [官网](https://ilovemajiaqi.github.io/pi-gui-cn/) · 组织维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ilovemajiaqi/pi-gui-cn) · [官网](https://ilovemajiaqi.github.io/pi-gui-cn/) · 组织维护 · 中文 README
 
 **pi coding agent 桌面客户端的完整简体中文本地化版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ilovemajiaqi/pi-gui-cn 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-12-11"]
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-20 3 → 2026-12-11 4（+1）
+2026-11-20 3 → 2026-12-12 4（+1）
 
 
 ---

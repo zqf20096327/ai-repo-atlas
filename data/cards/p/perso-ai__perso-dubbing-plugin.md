@@ -1,6 +1,6 @@
 # perso-ai/perso-dubbing-plugin
 
-⭐ 40 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/perso-ai/perso-dubbing-plugin) · [官网](https://perso.ai/dubbing) · 组织维护
+⭐ 40 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/perso-ai/perso-dubbing-plugin) · [官网](https://perso.ai/dubbing) · 组织维护
 
 **供编程 Agent 使用的视频配音/字幕/剪辑技能插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "perso-ai/perso-dubbing-plugin 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-12 40 → 2026-12-11 40（+0）
+2026-11-13 40 → 2026-12-12 40（+0）
 
 
 ---

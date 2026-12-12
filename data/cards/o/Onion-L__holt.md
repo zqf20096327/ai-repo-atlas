@@ -1,6 +1,6 @@
 # Onion-L/holt
 
-⭐ 22 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Onion-L/holt) · [官网](https://holtagent.cc) · 个人维护 · 中文 README
+⭐ 22 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Onion-L/holt) · [官网](http://holt.onionl.dev) · 个人维护 · 中文 README
 
 **macOS 本地编码 agent 桌面应用：崩溃恢复与任意步骤回退**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Onion-L/holt 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-12 21 → 2026-12-11 22（+1）
+2026-11-13 21 → 2026-12-12 22（+1）
 
 
 ---

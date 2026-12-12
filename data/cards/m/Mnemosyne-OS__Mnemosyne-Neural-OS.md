@@ -1,6 +1,6 @@
 # Mnemosyne-OS/Mnemosyne-Neural-OS
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) · [官网](https://mnemosyne-os.io) · 组织维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) · [官网](https://mnemosyne-os.io) · 组织维护
 
 **本地优先的 AI 记忆操作系统：统一管理文件与对话形成可检索记忆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mnemosyne-OS/Mnemosyne-Neural-OS 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 21 --> 40
-    line [22, 23, 24, 25, 26, 28, 29, 39, 39]
+    title "Mnemosyne-OS/Mnemosyne-Neural-OS 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 22 --> 40
+    line [23, 24, 25, 26, 28, 29, 39, 39]
 ```
 
-2026-11-12 22 → 2026-12-11 39（+17）
+2026-11-13 23 → 2026-12-12 39（+16）
 
 
 ---

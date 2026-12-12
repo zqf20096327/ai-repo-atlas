@@ -1,6 +1,6 @@
 # rendeirolab/LazySlide
 
-⭐ 338 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rendeirolab/LazySlide) · [官网](https://lazyslide.rtfd.io/) · 组织维护
+⭐ 339 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rendeirolab/LazySlide) · [官网](https://lazyslide.rtfd.io/) · 组织维护
 
 **数字病理 WSI 分析 Python 框架：切片到特征与分割**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rendeirolab/LazySlide 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 332 --> 339
-    line [334, 333, 335, 338, 338]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 332 --> 340
+    line [334, 333, 335, 338, 339]
 ```
 
-2026-11-12 334 → 2026-12-11 338（+4）
+2026-11-13 334 → 2026-12-12 339（+5）
 
 
 ---

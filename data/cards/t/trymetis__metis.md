@@ -1,6 +1,6 @@
 # trymetis/metis
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/trymetis/metis) · [官网](https://www.trymetis.email) · 组织维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/trymetis/metis) · [官网](https://www.trymetis.email) · 组织维护
 
 **自托管邮件/日历/网盘客户端，整合多账户并带 BYOM AI 助手**
 
@@ -45,13 +45,13 @@ Metis Suite 是一个开源的邮件、日历与网盘客户端，将 Gmail、Ou
 
 ```mermaid
 xychart-beta
-    title "trymetis/metis 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 17 --> 36
-    line [18, 19, 20, 21, 22, 23, 24, 34, 35, 35]
+    title "trymetis/metis 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 18 --> 37
+    line [19, 20, 21, 22, 23, 24, 34, 35, 36]
 ```
 
-2026-11-12 18 → 2026-12-11 35（+17）
+2026-11-13 19 → 2026-12-12 36（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # membaseai/membase
 
-⭐ 197 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/membaseai/membase) · [官网](https://membase.com) · 组织维护
+⭐ 198 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/membaseai/membase) · [官网](https://membase.com) · 组织维护
 
 **给 AI agent 提供统一记忆层的 SDK/CLI/MCP 服务**
 
@@ -45,12 +45,12 @@ Membase 为 AI agent 提供记忆层：用户与 agent 的事实、文档、网�
 ```mermaid
 xychart-beta
     title "membaseai/membase 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 138 --> 202
-    line [143, 144, 146, 154, 164, 176, 197, 197]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 138 --> 203
+    line [143, 144, 146, 154, 164, 176, 197, 198]
 ```
 
-2026-11-22 143 → 2026-12-11 197（+54）
+2026-11-22 143 → 2026-12-12 198（+55）
 
 
 ---

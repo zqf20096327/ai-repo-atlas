@@ -1,6 +1,6 @@
 # nikshepsvn/bankai
 
-⭐ 90 · Python · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/nikshepsvn/bankai) · [官网](https://github.com/nikshepsvn/bankai) · 个人维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/nikshepsvn/bankai) · [官网](https://github.com/nikshepsvn/bankai) · 个人维护
 
 **面向真 1-bit LLM 的 XOR 稀疏补丁后训练适配方法与工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nikshepsvn/bankai 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
-    y-axis "stars" 89 --> 92
-    line [91, 90, 90]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    y-axis "stars" 88 --> 92
+    line [91, 90, 89]
 ```
 
-2026-11-12 91 → 2026-12-11 90（-1）
+2026-11-13 91 → 2026-12-12 89（-2）
 
 
 ---

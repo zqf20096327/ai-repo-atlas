@@ -1,6 +1,6 @@
 # Aarv-1o/Attentry
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Aarv-1o/Attentry) · [官网](https://attentry.js.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地静态分析器：审查 Claude Code/Codex 的每次代码编辑**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

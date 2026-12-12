@@ -1,6 +1,6 @@
 # starai-platform/starai
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/starai-platform/starai) · [官网](https://star-ai.life) · 组织维护 · 中文 README
+⭐ 69 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/starai-platform/starai) · [官网](https://star-ai.life) · 组织维护 · 中文 README
 
 **开源 AI 聚合平台：对话、多媒体生成、智能体与计费一体化建站**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "starai-platform/starai 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 57 --> 69
-    line [58, 59, 60, 61, 62, 65, 66, 67, 68, 68]
+    title "starai-platform/starai 星数(近 9 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 58 --> 70
+    line [59, 60, 61, 62, 65, 66, 67, 68, 69]
 ```
 
-2026-11-12 58 → 2026-12-11 68（+10）
+2026-11-13 59 → 2026-12-12 69（+10）
 
 
 ---

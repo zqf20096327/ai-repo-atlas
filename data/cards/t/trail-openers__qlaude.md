@@ -1,6 +1,6 @@
 # trail-openers/qlaude
 
-⭐ 3 · Shell · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/trail-openers/qlaude) · 组织维护
+⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/trail-openers/qlaude) · 组织维护
 
 **一键配置启动器：用自己的模型服务器运行 Claude Code**
 
@@ -46,12 +46,12 @@ qlaude 是一个 POSIX sh 单脚本启动器，用于将 Claude Code（Anthropic
 ```mermaid
 xychart-beta
     title "trail-openers/qlaude 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-11 3（+0）
+2026-12-03 3 → 2026-12-12 3（+0）
 
 
 ---

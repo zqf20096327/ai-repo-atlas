@@ -1,6 +1,6 @@
 # BarbCabbieConform/ChatGPT-Ultimate-Tools
 
-⭐ 34 · 推送 2026-12-09 · [GitHub](https://github.com/BarbCabbieConform/ChatGPT-Ultimate-Tools) · 个人维护
+⭐ 32 · 推送 2026-12-09 · [GitHub](https://github.com/BarbCabbieConform/ChatGPT-Ultimate-Tools) · 个人维护
 
 **非官方 ChatGPT 对话导出工具，支持 PDF/MD/TXT/JSON**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "BarbCabbieConform/ChatGPT-Ultimate-Tools 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 31 --> 35
+    line [34, 32]
 ```
 
-2026-12-10 34 → 2026-12-11 34（+0）
+2026-12-10 34 → 2026-12-12 32（-2）
 
 
 ---

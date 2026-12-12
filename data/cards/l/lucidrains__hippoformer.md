@@ -1,6 +1,6 @@
 # lucidrains/hippoformer
 
-⭐ 58 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/lucidrains/hippoformer) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/hippoformer) · 个人维护
 
 **Hippoformer 的非官方实现：海马体启发的空间记忆与 Transformer 结合**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/hippoformer 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-12 57 → 2026-12-11 58（+1）
+2026-11-13 57 → 2026-12-12 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zyeonheenim/kaomoji-picker-mcp
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/zyeonheenim/kaomoji-picker-mcp) · [官网](https://github.com/zyeonheenim/kaomoji-picker-mcp) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zyeonheenim/kaomoji-picker-mcp) · [官网](https://github.com/zyeonheenim/kaomoji-picker-mcp) · 个人维护 · 中文 README
 
 **给 MCP 客户端按情绪挑颜文字的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zyeonheenim/kaomoji-picker-mcp 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 3 --> 10
     line [4, 5, 9, 9]
 ```
 
-2026-12-03 4 → 2026-12-11 9（+5）
+2026-12-03 4 → 2026-12-12 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # thisissaditya/Class-Snap
 
-⭐ 5 · Dart · 推送 2026-12-05 · [GitHub](https://github.com/thisissaditya/Class-Snap) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给学生的离线课件库与端上 RAG 学习助手**
 

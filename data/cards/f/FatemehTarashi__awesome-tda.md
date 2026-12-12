@@ -1,6 +1,6 @@
 # FatemehTarashi/awesome-tda
 
-⭐ 231 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/FatemehTarashi/awesome-tda) · 个人维护
+⭐ 230 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/FatemehTarashi/awesome-tda) · 个人维护
 
 **拓扑数据分析（TDA）工具与资源的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FatemehTarashi/awesome-tda 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 230 --> 232
-    line [231, 231]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 229 --> 232
+    line [231, 230]
 ```
 
-2026-11-12 231 → 2026-12-11 231（+0）
+2026-11-13 231 → 2026-12-12 230（-1）
 
 
 ---

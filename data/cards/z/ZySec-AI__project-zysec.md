@@ -1,6 +1,6 @@
 # ZySec-AI/project-zysec
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ZySec-AI/project-zysec) · [官网](https://www.zysec.ai) · 个人维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ZySec-AI/project-zysec) · [官网](https://www.zysec.ai) · 个人维护
 
 **面向安全专业人员的私有化网络安全 AI 助手（ZySec 7B）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZySec-AI/project-zysec 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-12 81 → 2026-12-11 81（+0）
+2026-11-13 81 → 2026-12-12 81（+0）
 
 
 ---

@@ -44,13 +44,13 @@ HuggingFace 团队随 FinePDFs 数据集发布的代码库：对大规模 Common
 
 ```mermaid
 xychart-beta
-    title "huggingface/finepdfs 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-05", "2026-12-11"]
+    title "huggingface/finepdfs 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
     y-axis "stars" 189 --> 192
-    line [191, 190, 191, 191]
+    line [190, 191, 191]
 ```
 
-2026-11-12 191 → 2026-12-11 191（+0）
+2026-11-13 190 → 2026-12-12 191（+1）
 
 
 ---

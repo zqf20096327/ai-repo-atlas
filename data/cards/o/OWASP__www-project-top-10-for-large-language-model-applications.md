@@ -1,6 +1,6 @@
 # OWASP/www-project-top-10-for-large-language-model-applications
 
-⭐ 1,530 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) · [官网](http://genai.owasp.org) · 组织维护
+⭐ 1,533 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) · [官网](http://genai.owasp.org) · 组织维护
 
 **OWASP LLM 应用 Top 10 安全风险清单的历史归档仓库**
 
@@ -44,13 +44,13 @@ OWASP Top 10 for Large Language Model Applications 的原始项目页仓库，�
 
 ```mermaid
 xychart-beta
-    title "OWASP/www-project-top-10-for-large-language-model-applications 星数(近 21 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1486 --> 1534
-    line [1490, 1491, 1490, 1492, 1495, 1497, 1500, 1505, 1506, 1513, 1512, 1515, 1513, 1514, 1516, 1519, 1522, 1524, 1527, 1530, 1530]
+    title "OWASP/www-project-top-10-for-large-language-model-applications 星数(近 20 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1486 --> 1537
+    line [1491, 1490, 1492, 1495, 1497, 1500, 1505, 1506, 1513, 1512, 1515, 1513, 1514, 1516, 1519, 1522, 1524, 1527, 1530, 1533]
 ```
 
-2026-11-12 1,490 → 2026-12-11 1,530（+40）
+2026-11-13 1,491 → 2026-12-12 1,533（+42）
 
 
 ---

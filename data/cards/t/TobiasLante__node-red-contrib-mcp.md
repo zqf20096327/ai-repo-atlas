@@ -47,12 +47,12 @@ npm 安装的 Node-RED 扩展节点包，提供 mcp server/mcp tool/mcp resource
 ```mermaid
 xychart-beta
     title "TobiasLante/node-red-contrib-mcp 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-22", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-22", "2026-12-12"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-12 15 → 2026-12-11 16（+1）
+2026-11-13 15 → 2026-12-12 16（+1）
 
 
 ---

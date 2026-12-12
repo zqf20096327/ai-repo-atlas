@@ -1,6 +1,6 @@
 # yuuichieguchi/Phollama
 
-⭐ 5 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
 **单二进制本地 LLM 运行时，提供 OpenAI/Ollama 兼容服务**
 
@@ -45,12 +45,12 @@ C++20 编写的单二进制本地 LLM 推理运行时与服务器，统一两个
 ```mermaid
 xychart-beta
     title "yuuichieguchi/Phollama 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-11"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-09", "2026-12-12"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-09 5 → 2026-12-11 5（+0）
+2026-12-09 5 → 2026-12-12 6（+1）
 
 
 ---

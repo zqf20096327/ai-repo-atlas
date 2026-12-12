@@ -1,6 +1,6 @@
 # ancilis/bedlam
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/ancilis/bedlam) · [官网](https://ancilis.ai) · 组织维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/ancilis/bedlam) · [官网](https://ancilis.ai) · 组织维护
 
 **本地优先的 AI agent 团队编排控制平台（Paperclip fork）**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ancilis/bedlam 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-12 16 → 2026-12-11 16（+0）
+2026-11-13 16 → 2026-12-12 17（+1）
 
 
 ---

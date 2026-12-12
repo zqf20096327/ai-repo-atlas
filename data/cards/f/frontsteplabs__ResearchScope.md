@@ -1,6 +1,6 @@
 # frontsteplabs/ResearchScope
 
-⭐ 113 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/frontsteplabs/ResearchScope) · [官网](https://frontsteplabs.github.io/ResearchScope/) · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/frontsteplabs/ResearchScope) · [官网](https://frontsteplabs.github.io/ResearchScope/) · 组织维护
 
 **CS 论文研究情报平台：评分排序、缺口检测与投稿推荐**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "frontsteplabs/ResearchScope 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 112 --> 114
-    line [113, 113]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 112 --> 115
+    line [113, 114]
 ```
 
-2026-12-10 113 → 2026-12-11 113（+0）
+2026-12-10 113 → 2026-12-12 114（+1）
 
 
 ---

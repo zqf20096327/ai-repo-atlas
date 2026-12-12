@@ -1,6 +1,6 @@
 # wll8/ai-proxy
 
-⭐ 65 · HTML · 推送 2026-01-14 · [GitHub](https://github.com/wll8/ai-proxy) · [官网](https://wll8.github.io/ai-proxy/) · 个人维护 · 中文 README
+⭐ 66 · HTML · 推送 2026-01-14 · [GitHub](https://github.com/wll8/ai-proxy) · [官网](https://wll8.github.io/ai-proxy/) · 个人维护 · 中文 README
 
 **AI API 公益/收费中转站收集清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "wll8/ai-proxy 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-12 65 → 2026-12-11 65（+0）
+2026-11-13 65 → 2026-12-12 66（+1）
 
 
 ---

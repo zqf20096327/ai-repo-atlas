@@ -1,6 +1,6 @@
 # expectedparrot/edsl
 
-⭐ 525 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/expectedparrot/edsl) · [官网](https://docs.expectedparrot.com) · 组织维护
+⭐ 525 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/expectedparrot/edsl) · [官网](https://docs.expectedparrot.com) · 组织维护
 
 **用 AI 代理和 LLM 设计、运行并分析调查与实验的 Python 库**
 
@@ -47,12 +47,12 @@ MIT 许可的 Python 库，用于设计与运行 AI 驱动的问卷调查和社�
 ```mermaid
 xychart-beta
     title "expectedparrot/edsl 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 518 --> 526
     line [519, 521, 522, 521, 522, 523, 524, 525, 525]
 ```
 
-2026-11-12 519 → 2026-12-11 525（+6）
+2026-11-13 519 → 2026-12-12 525（+6）
 
 
 ---

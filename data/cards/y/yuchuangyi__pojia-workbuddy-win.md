@@ -1,6 +1,6 @@
 # yuchuangyi/pojia-workbuddy-win
 
-⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yuchuangyi/pojia-workbuddy-win) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yuchuangyi/pojia-workbuddy-win) · 个人维护 · 中文 README
 
 **给 WorkBuddy Windows 版装载提示词层的脚本工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuchuangyi/pojia-workbuddy-win 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-12 3 → 2026-12-11 4（+1）
+2026-11-13 3 → 2026-12-12 4（+1）
 
 
 ---

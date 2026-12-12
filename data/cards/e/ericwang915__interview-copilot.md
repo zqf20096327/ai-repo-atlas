@@ -1,6 +1,6 @@
 # ericwang915/interview-copilot
 
-⭐ 14 · JavaScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/ericwang915/interview-copilot) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/ericwang915/interview-copilot) · 个人维护 · 中文 README
 
 **实时面试练习助手：双声道转写+LLM 草拟第一人称答案**
 
@@ -46,12 +46,12 @@ Electron 单窗口桌面应用，面向面试练习与复盘场景：将麦克�
 ```mermaid
 xychart-beta
     title "ericwang915/interview-copilot 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-11"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-12"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 13 → 2026-12-12 15（+2）
 
 
 ---

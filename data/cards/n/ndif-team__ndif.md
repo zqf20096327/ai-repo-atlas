@@ -1,6 +1,6 @@
 # ndif-team/ndif
 
-⭐ 51 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ndif-team/ndif) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ndif-team/ndif) · 组织维护
 
 **nnsight 的远程深度推理服务端：研究者在大模型上运行干预实验**
 
@@ -46,12 +46,12 @@ NDIF 是 nnsight 客户端的服务端后端：接收用户提交的干预代码
 ```mermaid
 xychart-beta
     title "ndif-team/ndif 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-12 51 → 2026-12-11 51（+0）
+2026-11-13 51 → 2026-12-12 51（+0）
 
 
 ---

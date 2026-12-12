@@ -1,6 +1,6 @@
 # repowise-dev/repowise
 
-⭐ 8,572 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/repowise-dev/repowise) · [官网](https://repowise.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI 编码代理索引代码库，提供健康分与 MCP 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

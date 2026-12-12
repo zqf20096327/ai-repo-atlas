@@ -1,6 +1,6 @@
 # momozi1996/DirectorAgents
 
-⭐ 72 · Shell · MIT · 推送 2026-05-11 · [GitHub](https://github.com/momozi1996/DirectorAgents) · 个人维护 · 中文 README
+⭐ 73 · Shell · MIT · 推送 2026-05-11 · [GitHub](https://github.com/momozi1996/DirectorAgents) · 个人维护 · 中文 README
 
 **31位导演风格的多Agent创意协作技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "momozi1996/DirectorAgents 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-11"]
-    y-axis "stars" 67 --> 73
-    line [68, 69, 70, 71, 72, 72]
+    title "momozi1996/DirectorAgents 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-12"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 72, 73]
 ```
 
-2026-11-12 68 → 2026-12-11 72（+4）
+2026-11-13 69 → 2026-12-12 73（+4）
 
 
 ---

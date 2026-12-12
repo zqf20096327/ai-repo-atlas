@@ -1,6 +1,6 @@
 # HaojingChen/ClipAnyVideo
 
-⭐ 8 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HaojingChen/ClipAnyVideo) · [官网](https://haojingchen.github.io/ClipAnyVideo/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让编码 agent 按流程替换视频中角色的操作规程**
 
@@ -11,7 +11,7 @@ ClipAnyVideo 是一套由编码 agent 执行的视频重铸（recast）流程：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

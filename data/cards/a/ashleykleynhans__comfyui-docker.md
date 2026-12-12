@@ -1,6 +1,6 @@
 # ashleykleynhans/comfyui-docker
 
-⭐ 60 · Shell · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
+⭐ 61 · Shell · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
 
 **为 ComfyUI 提供预装环境的 Docker 镜像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/comfyui-docker 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-12 60 → 2026-12-11 60（+0）
+2026-11-13 60 → 2026-12-12 61（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/Agents-for-net
 
-⭐ 187 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Agents-for-net) · 组织维护
+⭐ 187 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/Agents-for-net) · 组织维护
 
 **.NET 构建 M365/Teams 等平台多渠道 agent 的 SDK**
 
@@ -45,12 +45,12 @@ Microsoft 365 Agent SDK 的 C#/.NET 实现，用于构建覆盖 M365、Teams、C
 ```mermaid
 xychart-beta
     title "microsoft/Agents-for-net 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-12"]
     y-axis "stars" 182 --> 188
     line [183, 184, 186, 187, 187]
 ```
 
-2026-11-12 183 → 2026-12-11 187（+4）
+2026-11-13 183 → 2026-12-12 187（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Caleb196x/ReactorUMG
 
-⭐ 43 · C++ · MIT · 推送 2026-02-04 · [GitHub](https://github.com/Caleb196x/ReactorUMG) · [官网](https://caleb196x.github.io/ReactorUMGOnlineDoc) · 个人维护 · 中文 README
+⭐ 44 · C++ · MIT · 推送 2026-02-04 · [GitHub](https://github.com/Caleb196x/ReactorUMG) · [官网](https://caleb196x.github.io/ReactorUMGOnlineDoc) · 个人维护 · 中文 README
 
 **用 React + TypeScript 构建 Unreal Engine UMG 界面的插件**
 
@@ -46,12 +46,12 @@ Unreal Engine 插件，基于 PuerTS 脚本桥接，让开发者用原生 React�
 ```mermaid
 xychart-beta
     title "Caleb196x/ReactorUMG 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-11"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-12 42 → 2026-12-11 43（+1）
+2026-11-13 42 → 2026-12-12 44（+2）
 
 
 ---

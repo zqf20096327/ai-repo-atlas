@@ -1,6 +1,6 @@
 # PriorLabs/tabpfn-client
 
-⭐ 260 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PriorLabs/tabpfn-client) · [官网](https://www.priorlabs.ai) · 组织维护
+⭐ 260 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/PriorLabs/tabpfn-client) · [官网](https://www.priorlabs.ai) · 组织维护
 
 **为数据科学工作者提供表格基础模型 TabPFN 的 API 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PriorLabs/tabpfn-client 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-25", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-25", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-12"]
     y-axis "stars" 254 --> 261
     line [255, 256, 257, 258, 259, 260, 260]
 ```
 
-2026-11-12 255 → 2026-12-11 260（+5）
+2026-11-13 255 → 2026-12-12 260（+5）
 
 
 ---

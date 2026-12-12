@@ -44,12 +44,12 @@ OrcaLoca（前名 Orcar）是用于软件 issue 定位的 LLM agent 框架，整
 ```mermaid
 xychart-beta
     title "fishmingyu/OrcaLoca 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-12 47 → 2026-12-11 47（+0）
+2026-11-13 47 → 2026-12-12 47（+0）
 
 
 ---

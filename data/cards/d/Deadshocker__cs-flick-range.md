@@ -1,6 +1,6 @@
 # Deadshocker/cs-flick-range
 
-⭐ 57 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Deadshocker/cs-flick-range) · 个人维护
+⭐ 57 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/Deadshocker/cs-flick-range) · 个人维护
 
 **浏览器端 FPS 瞄准训练工具，含自适应难度与练习遥测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Deadshocker/cs-flick-range 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-12 57 → 2026-12-11 57（+0）
+2026-11-13 57 → 2026-12-12 57（+0）
 
 
 ---

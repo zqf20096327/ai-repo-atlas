@@ -1,6 +1,6 @@
 # metergraph/ezswap
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/metergraph/ezswap) · [官网](https://www.metergraph.dev) · 组织维护
+⭐ 8 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/metergraph/ezswap) · [官网](https://www.metergraph.dev) · 组织维护
 
 **评测工具：用自身流量测试应用/Agent 换用更便宜模型的可行性**
 
@@ -46,12 +46,12 @@ Go 编写的 CLI 工具，通过两种方式评估换模型的影响：一是重
 ```mermaid
 xychart-beta
     title "metergraph/ezswap 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-12"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-12-04 7 → 2026-12-11 8（+1）
+2026-12-04 7 → 2026-12-12 8（+1）
 
 
 ---

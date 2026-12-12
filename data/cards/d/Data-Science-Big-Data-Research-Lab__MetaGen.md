@@ -1,6 +1,6 @@
 # Data-Science-Big-Data-Research-Lab/MetaGen
 
-⭐ 33 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Data-Science-Big-Data-Research-Lab/MetaGen) · [官网](https://pymetagen.readthedocs.io/) · 组织维护
+⭐ 33 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Data-Science-Big-Data-Research-Lab/MetaGen) · [官网](https://pymetagen.readthedocs.io/) · 组织维护
 
 **为研究者与开发者提供元启发式开发与超参数优化的框架**
 
@@ -47,12 +47,12 @@ MetaGen 是一个用于开发元启发式算法和对机器学习/深度学习�
 ```mermaid
 xychart-beta
     title "Data-Science-Big-Data-Research-Lab/MetaGen 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-12 33 → 2026-12-11 33（+0）
+2026-11-13 33 → 2026-12-12 33（+0）
 
 
 ---

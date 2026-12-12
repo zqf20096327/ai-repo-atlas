@@ -1,6 +1,6 @@
 # markhuangai/dense-mem
 
-⭐ 42 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护 · 中文 README
+⭐ 42 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护 · 中文 README
 
 **自托管 MCP 记忆服务器：为 AI 客户端提供带证据溯源的记忆存取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "markhuangai/dense-mem 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-30", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-30", "2026-12-09", "2026-12-12"]
     y-axis "stars" 38 --> 43
     line [39, 40, 41, 42, 42]
 ```
 
-2026-11-12 39 → 2026-12-11 42（+3）
+2026-11-13 39 → 2026-12-12 42（+3）
 
 
 ---

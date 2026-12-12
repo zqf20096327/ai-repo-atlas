@@ -1,6 +1,6 @@
 # hoodini/yuv-studio
 
-⭐ 56 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
+⭐ 61 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
 
 **给视频创作者与 AI Agent 的浏览器端视频编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hoodini/yuv-studio 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 0 --> 61
-    line [3, 4, 5, 40, 56, 56]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 0 --> 66
+    line [3, 4, 5, 40, 56, 61]
 ```
 
-2026-11-25 3 → 2026-12-11 56（+53）
+2026-11-25 3 → 2026-12-12 61（+58）
 
 
 ---

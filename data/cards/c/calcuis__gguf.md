@@ -1,6 +1,6 @@
 # calcuis/gguf
 
-⭐ 285 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/calcuis/gguf) · [官网](https://pypi.org/project/gguf-node) · 个人维护
+⭐ 286 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/calcuis/gguf) · [官网](https://pypi.org/project/gguf-node) · 个人维护
 
 **ComfyUI 的 GGUF 节点：加载与转换 GGUF/ safetensors 模型**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "calcuis/gguf 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 278 --> 286
-    line [279, 280, 281, 283, 284, 285, 285]
+    title "calcuis/gguf 星数(近 6 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 279 --> 287
+    line [280, 281, 283, 284, 285, 286]
 ```
 
-2026-11-12 279 → 2026-12-11 285（+6）
+2026-11-13 280 → 2026-12-12 286（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # eduardoabreu81/forge-neo-extensions
 
-⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/eduardoabreu81/forge-neo-extensions) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/eduardoabreu81/forge-neo-extensions) · 个人维护
 
 **为 Forge Neo WebUI 提供默认的扩展索引清单**
 
@@ -45,12 +45,12 @@ Stable Diffusion WebUI Forge Neo 的默认扩展索引：以 AUTOMATIC1111 经�
 ```mermaid
 xychart-beta
     title "eduardoabreu81/forge-neo-extensions 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-09", "2026-12-12"]
     y-axis "stars" 8 --> 15
     line [9, 10, 12, 13, 14, 14]
 ```
 
-2026-11-16 9 → 2026-12-11 14（+5）
+2026-11-16 9 → 2026-12-12 14（+5）
 
 
 ---

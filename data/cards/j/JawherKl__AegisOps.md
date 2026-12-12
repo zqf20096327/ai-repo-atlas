@@ -1,6 +1,6 @@
 # JawherKl/AegisOps
 
-⭐ 33 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
 
 **研究 LLM 辅助 DevOps 自动化的可复现实验平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/AegisOps 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 2 --> 35
-    line [4, 11, 15, 30, 33, 33]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 0 --> 61
+    line [4, 11, 15, 30, 33, 56]
 ```
 
-2026-11-25 4 → 2026-12-11 33（+29）
+2026-11-25 4 → 2026-12-12 56（+52）
 
 
 ---

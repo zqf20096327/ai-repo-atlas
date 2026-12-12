@@ -1,6 +1,6 @@
 # stephenleo/OpenMicro
 
-⭐ 137 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/stephenleo/OpenMicro) · 个人维护
+⭐ 138 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/stephenleo/OpenMicro) · 个人维护
 
 **把游戏手柄连接到 Claude Code 和 Codex CLI 的控制工具**
 
@@ -46,12 +46,12 @@ OpenMicro 通过 npm 全局安装，将游戏手柄按键映射为编码代理 C
 ```mermaid
 xychart-beta
     title "stephenleo/OpenMicro 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 134 --> 138
-    line [135, 136, 137, 137]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 134 --> 139
+    line [135, 136, 137, 138]
 ```
 
-2026-11-12 135 → 2026-12-11 137（+2）
+2026-11-13 135 → 2026-12-12 138（+3）
 
 
 ---

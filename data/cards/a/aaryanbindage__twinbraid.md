@@ -1,6 +1,6 @@
 # aaryanbindage/twinbraid
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/aaryanbindage/twinbraid) · [官网](https://aaryanbindage.github.io/twinbraid/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/aaryanbindage/twinbraid) · [官网](https://aaryanbindage.github.io/twinbraid/) · 个人维护
 
 **让两个编码 agent 在同一工作区协作的桌面编排器**
 
@@ -45,12 +45,12 @@ Electron 桌面应用与 CLI，将两个已有编码 agent（Claude Code、Codex
 ```mermaid
 xychart-beta
     title "aaryanbindage/twinbraid 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-11"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-12"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-28 4 → 2026-12-11 5（+1）
+2026-11-28 4 → 2026-12-12 6（+2）
 
 
 ---

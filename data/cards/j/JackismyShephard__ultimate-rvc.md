@@ -1,6 +1,6 @@
 # JackismyShephard/ultimate-rvc
 
-⭐ 351 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/JackismyShephard/ultimate-rvc) · 个人维护
+⭐ 350 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/JackismyShephard/ultimate-rvc) · 个人维护
 
 **面向用户的 RVC 语音转换应用：生成歌曲翻唱与语音**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JackismyShephard/ultimate-rvc 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-11"]
-    y-axis "stars" 342 --> 352
-    line [343, 344, 345, 346, 348, 350, 351, 351]
+    title "JackismyShephard/ultimate-rvc 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-12"]
+    y-axis "stars" 343 --> 352
+    line [344, 345, 346, 348, 350, 351, 350]
 ```
 
-2026-11-12 343 → 2026-12-11 351（+8）
+2026-11-13 344 → 2026-12-12 350（+6）
 
 
 ---

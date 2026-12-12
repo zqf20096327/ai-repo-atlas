@@ -1,6 +1,6 @@
 # ryuhq/ryu
 
-⭐ 47 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ryuhq/ryu) · [官网](https://ryuhq.com) · 组织维护
+⭐ 47 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ryuhq/ryu) · [官网](https://ryuhq.com) · 组织维护
 
 **给开发者的 agent 部署运行平台：托管、监控与权限控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ryuhq/ryu 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-11"]
+    x-axis ["2026-12-02", "2026-12-12"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-02 47 → 2026-12-11 47（+0）
+2026-12-02 47 → 2026-12-12 47（+0）
 
 
 ---

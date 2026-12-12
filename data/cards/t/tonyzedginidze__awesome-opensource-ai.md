@@ -1,6 +1,6 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,113 · Python · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
+⭐ 5,115 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
 
 **开源 AI 项目精选清单：帮助 AI 开发者查找模型、库与工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tonyzedginidze/awesome-opensource-ai 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5094 --> 5114
-    line [5095, 5100, 5104, 5107, 5113, 5113]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5093 --> 5117
+    line [5095, 5100, 5104, 5107, 5113, 5115]
 ```
 
-2026-12-05 5,095 → 2026-12-11 5,113（+18）
+2026-12-05 5,095 → 2026-12-12 5,115（+20）
 
 
 ---

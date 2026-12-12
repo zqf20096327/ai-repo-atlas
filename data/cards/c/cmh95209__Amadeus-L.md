@@ -1,6 +1,6 @@
 # cmh95209/Amadeus-L
 
-⭐ 20 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cmh95209/Amadeus-L) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cmh95209/Amadeus-L) · 个人维护
 
 **还原《命运石之门0》Amadeus 的本地 AI 桌面伴侣应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cmh95209/Amadeus-L 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 22]
 ```
 
-2026-11-23 18 → 2026-12-11 20（+2）
+2026-11-23 18 → 2026-12-12 22（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # lobehub/chat-plugin-web-crawler
 
-⭐ 67 · HTML · MIT · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/chat-plugin-web-crawler) · [官网](http://web-crawler.chat-plugin.lobehub.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **LobeChat 网页抓取插件：抓取指定 URL 正文作对话上下文**
 
@@ -11,7 +11,7 @@ LobeChat 的 Function Calling 插件，接收指定 URL，抓取该网页的主�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

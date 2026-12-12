@@ -1,6 +1,6 @@
 # receptron/graphai
 
-⭐ 375 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/receptron/graphai) · [官网](https://graphai.info) · 组织维护
+⭐ 374 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/receptron/graphai) · [官网](https://graphai.info) · 组织维护
 
 **异步数据流执行引擎：用 YAML/JSON 声明式构建 agent 应用**
 
@@ -45,12 +45,12 @@ GraphAI 是一个 TypeScript/Node.js 的异步数据流执行引擎，开发者�
 ```mermaid
 xychart-beta
     title "receptron/graphai 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-12"]
     y-axis "stars" 373 --> 376
-    line [375, 374, 375, 374, 375, 375]
+    line [375, 374, 375, 374, 375, 374]
 ```
 
-2026-11-12 375 → 2026-12-11 375（+0）
+2026-11-13 375 → 2026-12-12 374（-1）
 
 
 ---

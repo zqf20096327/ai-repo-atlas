@@ -1,6 +1,6 @@
 # endink/Mediapipe4u-plugin
 
-⭐ 513 · 推送 2026-09-04 · [GitHub](https://github.com/endink/Mediapipe4u-plugin) · 个人维护 · 中文 README
+⭐ 514 · 推送 2026-09-04 · [GitHub](https://github.com/endink/Mediapipe4u-plugin) · 个人维护 · 中文 README
 
 **给 UE 开发者的 AI 能力插件：动作/表情捕捉、TTS、ASR、LLM 集成**
 
@@ -46,12 +46,12 @@ Unreal Engine 插件（支持 UE 5.1-5.8，Windows/Android，Linux 标注即将�
 ```mermaid
 xychart-beta
     title "endink/Mediapipe4u-plugin 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-11"]
-    y-axis "stars" 511 --> 514
-    line [512, 513, 513]
+    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    y-axis "stars" 511 --> 515
+    line [512, 513, 514]
 ```
 
-2026-11-12 512 → 2026-12-11 513（+1）
+2026-11-13 512 → 2026-12-12 514（+2）
 
 
 ---

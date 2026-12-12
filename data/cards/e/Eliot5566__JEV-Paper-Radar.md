@@ -1,6 +1,6 @@
 # Eliot5566/JEV-Paper-Radar
 
-⭐ 48 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Eliot5566/JEV-Paper-Radar) · [官网](https://eliot5566.github.io/JEV-Paper-Radar/try/) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Eliot5566/JEV-Paper-Radar) · [官网](https://eliot5566.github.io/JEV-Paper-Radar/try/) · 个人维护 · 中文 README
 
 **面向科研者：按研究兴趣筛选新论文并生成带理由的排序阅读清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eliot5566/JEV-Paper-Radar 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 40 --> 49
-    line [41, 42, 43, 45, 46, 47, 48, 48]
+    title "Eliot5566/JEV-Paper-Radar 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 41 --> 49
+    line [42, 43, 45, 46, 47, 48, 48]
 ```
 
-2026-11-12 41 → 2026-12-11 48（+7）
+2026-11-13 42 → 2026-12-12 48（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # AaronKal-ECU/offline-ai-agent
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/AaronKal-ECU/offline-ai-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在自有 PC 上离线运行 AI 的入门指南与定制工具展示**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

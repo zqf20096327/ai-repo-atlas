@@ -1,6 +1,6 @@
 # bjkim95/harness-your-brain
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bjkim95/harness-your-brain) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bjkim95/harness-your-brain) · 个人维护
 
 **给科研人员的编码 agent 插件：留存预测与盲点，保住判断力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bjkim95/harness-your-brain 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-11"]
+    x-axis ["2026-12-03", "2026-12-12"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-11 4（+0）
+2026-12-03 4 → 2026-12-12 4（+0）
 
 
 ---

@@ -1,16 +1,16 @@
 # mybigday/llama.rn
 
-⭐ 1,085 · C · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mybigday/llama.rn) · 个人维护
+⭐ 1,085 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mybigday/llama.rn) · 组织维护
 
-**给 React Native 开发者的 llama.cpp 绑定，实现移动端本地 LLM 推理**
+**React Native 开发者在移动端运行 llama.cpp 推理的绑定库**
 
-llama.cpp 的 React Native 绑定库，将 C/C++ LLM 推理接入 iOS/Android 应用。关键机制：postinstall 阶段按 SHA-256 校验下载预编译的 iOS xcframework 与 Android jniLibs 原生库，也可源码编译；v0.10 起要求 React Native New Architecture。API 仿照 llama.cpp server.cpp 设计，提供 completion、tokenize、embedding、rerank 等方法；模型需自备 GGUF 格式（可从 HuggingFace 搜索）。支持 Metal（iOS）与 Hexagon NPU/OpenCL（Android）加速，含实验性 TTS。
+为 React Native 应用提供 llama.cpp 的原生绑定，使 LLM 推理在 iOS/Android 设备本地运行。API 参照 llama.cpp server.cpp 设计，提供 completion、tokenize、embedding、rerank 等方法；支持 Metal（iOS）与 Hexagon NPU/OpenCL（Android）加速、通过 mmproj 集成的视觉/音频/视频多模态输入、基于 codec.cpp 的端侧 TTS、Jinja 模板工具调用、GBNF/JSON Schema 约束生成、槽位式并行解码，以及 MTP 与 draft-simple 投机解码。默认下载预构建原生库，也可从源码构建；v0.10 起要求 React Native New Architecture。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ llama.cpp 的 React Native 绑定库，将 C/C++ LLM 推理接入 iOS/Android �
 
 ## 能力要点
 
-- iOS Metal 与 Android Hexagon NPU（实验性）/OpenCL 端侧推理加速
-- 多模态支持：经 mmproj projector 处理图像（JPEG/PNG 等）、音频（WAV/MP3）与平台解码的视频
-- 通用工具调用（基于 minja/Jinja 模板与 chat.cpp）与 GBNF/JSON Schema 语法约束输出
-- slot 并行解码与 MTP 投机解码（draft-simple 经典草稿模型对）
+- iOS Metal 加速与 Android OpenCL/Hexagon NPU（实验性）端侧推理
+- 视觉/音频/视频多模态支持（mmproj projector 集成）
+- GBNF 与 JSON Schema 约束输出、Jinja 模板通用工具调用
+- 槽位式并行解码与 MTP/draft-simple 投机解码
 
 ## 适用场景
 
-- 在 React Native 应用中离线运行本地 GGUF 大模型
-- 开发端侧图文/语音理解的多模态应用
-- 为移动应用构建带结构化输出与工具调用的本地 AI 功能
-- 在手机上用并行 slot 同时处理多个推理请求
+- 在 iOS/Android App 中离线运行 GGUF 格式的 LLM
+- 移动端构建支持图片/音频输入的多模态对话应用
+- 需要模型输出结构化 JSON 的端侧功能开发
+- 端侧 TTS 与参考音频声音克隆
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ llama.cpp 的 React Native 绑定库，将 C/C++ LLM 推理接入 iOS/Android �
 ```mermaid
 xychart-beta
     title "mybigday/llama.rn 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12"]
     y-axis "stars" 1072 --> 1086
     line [1073, 1074, 1073, 1074, 1075, 1076, 1077, 1078, 1080, 1081, 1082, 1083, 1084, 1085, 1085]
 ```
 
-2026-11-12 1,073 → 2026-12-11 1,085（+12）
+2026-11-13 1,073 → 2026-12-12 1,085（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5766b4ba1ad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6cf4f037d5cf` · [字段定义](../../DATASET.md)*

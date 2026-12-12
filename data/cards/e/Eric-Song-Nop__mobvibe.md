@@ -1,6 +1,6 @@
 # Eric-Song-Nop/mobvibe
 
-⭐ 148 · TypeScript · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/Eric-Song-Nop/mobvibe) · [官网](https://app.mobvibe.net) · 个人维护 · 中文 README
+⭐ 147 · TypeScript · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/Eric-Song-Nop/mobvibe) · [官网](https://app.mobvibe.net) · 个人维护 · 中文 README
 
 **远程连接本地 AI 编程代理的跨设备 ACP WebUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Eric-Song-Nop/mobvibe 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-15", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-26", "2026-12-12"]
     y-axis "stars" 145 --> 149
-    line [147, 146, 147, 148, 148]
+    line [147, 146, 147, 148, 147]
 ```
 
-2026-11-12 147 → 2026-12-11 148（+1）
+2026-11-13 147 → 2026-12-12 147（+0）
 
 
 ---

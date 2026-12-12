@@ -46,12 +46,12 @@ Asctrl 是面向 AI agent 的 computer-use 框架，由 Windows 驱动（读取 
 ```mermaid
 xychart-beta
     title "yalosaws/Asctrl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-11"]
+    x-axis ["2026-11-30", "2026-12-12"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-11 3（+0）
+2026-11-30 3 → 2026-12-12 3（+0）
 
 
 ---

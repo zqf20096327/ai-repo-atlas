@@ -1,6 +1,6 @@
 # AprileNunzio/Nuxiva
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AprileNunzio/Nuxiva) · [官网](https://nunziotech.com/) · 个人维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AprileNunzio/Nuxiva) · [官网](https://nunziotech.com/) · 个人维护
 
 **Linux 自托管本地优先家庭/办公 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AprileNunzio/Nuxiva 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 37 --> 42
+    line [38, 41]
 ```
 
-2026-12-10 38 → 2026-12-11 38（+0）
+2026-12-10 38 → 2026-12-12 41（+3）
 
 
 ---

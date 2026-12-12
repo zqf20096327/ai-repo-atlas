@@ -1,6 +1,6 @@
 # zrg-team/memorall
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zrg-team/memorall) · [官网](https://chromewebstore.google.com/detail/memorall/kcienfpnencfkniagcjlpaehofblfhab) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zrg-team/memorall) · [官网](https://chromewebstore.google.com/detail/memorall/kcienfpnencfkniagcjlpaehofblfhab) · 组织维护
 
 **本地优先的浏览器 Agent 工作台：把浏览内容变成可检索记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zrg-team/memorall 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-11"]
+    x-axis ["2026-11-27", "2026-12-12"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-11 10（+0）
+2026-11-27 10 → 2026-12-12 10（+0）
 
 
 ---

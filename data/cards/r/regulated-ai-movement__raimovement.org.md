@@ -44,12 +44,12 @@ raimovement.org 网站的代码库与静态内容仓库，基于 Next.js 与 nex
 ```mermaid
 xychart-beta
     title "regulated-ai-movement/raimovement.org 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-12 11 → 2026-12-11 11（+0）
+2026-11-13 11 → 2026-12-12 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CorvusCodex/LotteryAi
 
-⭐ 159 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CorvusCodex/LotteryAi) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CorvusCodex/LotteryAi) · 个人维护
 
 **用机器学习预测彩票开奖号码的 Python 脚本工具**
 
@@ -45,12 +45,12 @@ LotteryAi 是一个彩票号码预测脚本：读取以逗号分隔的历史开�
 ```mermaid
 xychart-beta
     title "CorvusCodex/LotteryAi 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-07", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
     y-axis "stars" 157 --> 160
-    line [158, 159, 159]
+    line [158, 159, 158]
 ```
 
-2026-11-12 158 → 2026-12-11 159（+1）
+2026-11-13 158 → 2026-12-12 158（+0）
 
 
 ---

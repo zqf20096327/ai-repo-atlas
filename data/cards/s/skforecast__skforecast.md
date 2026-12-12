@@ -1,6 +1,6 @@
 # skforecast/skforecast
 
-⭐ 1,556 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护 · 中文 README
+⭐ 1,556 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护 · 中文 README
 
 **时间序列预测 Python 库：统一接口训练、评估与部署预测模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skforecast/skforecast 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
     y-axis "stars" 1545 --> 1557
     line [1546, 1547, 1548, 1549, 1551, 1552, 1554, 1556, 1556]
 ```
 
-2026-11-12 1,546 → 2026-12-11 1,556（+10）
+2026-11-13 1,546 → 2026-12-12 1,556（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # tmwgsicp/voicetype
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/tmwgsicp/voicetype) · 个人维护 · 中文 README
+⭐ 27 · Python · AGPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/tmwgsicp/voicetype) · 个人维护 · 中文 README
 
 **本地/云双模式的 AI 语音输入桌面工具，含声纹与唤醒**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tmwgsicp/voicetype 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-02", "2026-12-11"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-13", "2026-11-19", "2026-12-02", "2026-12-12"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-12 24 → 2026-12-11 26（+2）
+2026-11-13 24 → 2026-12-12 27（+3）
 
 
 ---

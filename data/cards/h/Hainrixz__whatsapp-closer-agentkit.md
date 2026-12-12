@@ -1,6 +1,6 @@
 # Hainrixz/whatsapp-closer-agentkit
 
-⭐ 44 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/whatsapp-closer-agentkit) · [官网](https://hainrixz.github.io/whatsapp-closer-agentkit/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供 Claude Code 按蓝图逐步构建 WhatsApp 销售 closer agent 的指令包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # silver-flight-group/kakaocli
 
-⭐ 202 · Swift · MIT · 推送 2026-03-30 · [GitHub](https://github.com/silver-flight-group/kakaocli) · 组织维护
+⭐ 204 · Swift · MIT · 推送 2026-03-30 · [GitHub](https://github.com/silver-flight-group/kakaocli) · 组织维护
 
 **macOS KakaoTalk CLI：让 AI agent 读写本地消息**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "silver-flight-group/kakaocli 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 189 --> 203
-    line [190, 192, 193, 194, 195, 196, 197, 198, 199, 202, 202]
+    title "silver-flight-group/kakaocli 星数(近 10 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 191 --> 205
+    line [192, 193, 194, 195, 196, 197, 198, 199, 202, 204]
 ```
 
-2026-11-12 190 → 2026-12-11 202（+12）
+2026-11-13 192 → 2026-12-12 204（+12）
 
 
 ---

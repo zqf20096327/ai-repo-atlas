@@ -1,6 +1,6 @@
 # jafarinia/maxsoft
 
-⭐ 24 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/jafarinia/maxsoft) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/jafarinia/maxsoft) · 组织维护
 
 **全切片图像分类论文官方实现：MaxSoft 灵活池化 MIL**
 
@@ -44,12 +44,12 @@ NeurIPS 2025 论文 Navigating the MIL Trade-Off: Flexible Pooling for Whole Sli
 ```mermaid
 xychart-beta
     title "jafarinia/maxsoft 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 25（+1）
 
 
 ---

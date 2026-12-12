@@ -1,6 +1,6 @@
 # containers/podman-desktop-extension-ai-lab
 
-⭐ 305 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/containers/podman-desktop-extension-ai-lab) · [官网](https://podman-desktop.io/extensions/ai-lab) · 组织维护
+⭐ 305 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/containers/podman-desktop-extension-ai-lab) · [官网](https://podman-desktop.io/extensions/ai-lab) · 组织维护
 
 **Podman Desktop 扩展：在本地容器中运行 LLM 并提供示例应用目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "containers/podman-desktop-extension-ai-lab 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-12-09", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-12-09", "2026-12-12"]
     y-axis "stars" 301 --> 306
     line [302, 303, 304, 305, 305]
 ```
 
-2026-11-12 302 → 2026-12-11 305（+3）
+2026-11-13 302 → 2026-12-12 305（+3）
 
 
 ---

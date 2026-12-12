@@ -1,6 +1,6 @@
 # lab-emi/OpenDPD
 
-⭐ 186 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
+⭐ 186 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
 
 **PyTorch 功放建模与数字预失真训练框架**
 
@@ -47,12 +47,12 @@ TU Delft EMI Lab 开发的 PyTorch 框架，用于功率放大器行为建模与
 ```mermaid
 xychart-beta
     title "lab-emi/OpenDPD 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-12"]
     y-axis "stars" 181 --> 187
     line [182, 183, 184, 185, 186, 186]
 ```
 
-2026-11-12 182 → 2026-12-11 186（+4）
+2026-11-13 182 → 2026-12-12 186（+4）
 
 
 ---

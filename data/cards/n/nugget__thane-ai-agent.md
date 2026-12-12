@@ -1,6 +1,6 @@
 # nugget/thane-ai-agent
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nugget/thane-ai-agent) · 个人维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nugget/thane-ai-agent) · 个人维护
 
 **Home Assistant 的自主 AI 代理：感知家居数据并自主执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nugget/thane-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-12 13 → 2026-12-11 13（+0）
+2026-11-13 13 → 2026-12-12 13（+0）
 
 
 ---

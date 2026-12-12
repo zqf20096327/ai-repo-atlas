@@ -1,6 +1,6 @@
 # tmcfarlane/flowchart
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/tmcfarlane/flowchart) · [官网](https://flowchart.zeroclickdev.ai) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/tmcfarlane/flowchart) · [官网](https://flowchart.zeroclickdev.ai) · 个人维护
 
 **开源流程图编辑器：手绘或用 AI 生成、共享与自托管图表**
 
@@ -46,12 +46,12 @@ MIT 许可的图表编辑器，含 Flowchart、Architecture、Draw 三种模式�
 ```mermaid
 xychart-beta
     title "tmcfarlane/flowchart 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-27 10 → 2026-12-11 11（+1）
+2026-11-27 10 → 2026-12-12 12（+2）
 
 
 ---

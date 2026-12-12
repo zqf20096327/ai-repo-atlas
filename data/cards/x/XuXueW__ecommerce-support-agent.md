@@ -1,6 +1,6 @@
 # XuXueW/ecommerce-support-agent
 
-⭐ 14 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/XuXueW/ecommerce-support-agent) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/XuXueW/ecommerce-support-agent) · 个人维护 · 中文 README
 
 **面向电商客服的政策问答与工单协同 Agent 项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XuXueW/ecommerce-support-agent 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-13 10 → 2026-12-11 14（+4）
+2026-11-13 10 → 2026-12-12 15（+5）
 
 
 ---

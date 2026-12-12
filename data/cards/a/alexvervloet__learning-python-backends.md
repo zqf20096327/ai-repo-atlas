@@ -1,6 +1,6 @@
 # alexvervloet/learning-python-backends
 
-⭐ 10 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/alexvervloet/learning-python-backends) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/alexvervloet/learning-python-backends) · 个人维护
 
 **Python 后端工程自学教程库：CS 基础到 FastAPI 毕业项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexvervloet/learning-python-backends 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-12"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-11 10（+0）
+2026-12-05 10 → 2026-12-12 11（+1）
 
 
 ---

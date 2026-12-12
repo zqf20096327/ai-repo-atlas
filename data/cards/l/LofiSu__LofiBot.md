@@ -1,6 +1,6 @@
 # LofiSu/LofiBot
 
-⭐ 170 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
+⭐ 170 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LofiSu/LofiBot) · [官网](lofisu.github.io/LofiBot) · 个人维护 · 中文 README
 
 **本地运行的个人 AI 代理：跨会话记忆、定时任务与原生桌面端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LofiSu/LofiBot 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12"]
     y-axis "stars" 161 --> 171
     line [162, 166, 168, 169, 170, 170]
 ```
 
-2026-11-29 162 → 2026-12-11 170（+8）
+2026-11-29 162 → 2026-12-12 170（+8）
 
 
 ---

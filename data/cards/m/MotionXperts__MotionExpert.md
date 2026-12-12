@@ -45,13 +45,13 @@ CoachMe 是一篇 ACL 2025 论文的配套代码库，实现一个基于参考�
 
 ```mermaid
 xychart-beta
-    title "MotionXperts/MotionExpert 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    title "MotionXperts/MotionExpert 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 31（+1）
+2026-11-13 31 → 2026-12-12 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kiycoh/silica-core
 
-⭐ 70 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
 
 **给 coding agent 提供本地检索 MCP 工具，不在回路中调用模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kiycoh/silica-core 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-12 70 → 2026-12-11 70（+0）
+2026-11-13 70 → 2026-12-12 71（+1）
 
 
 ---

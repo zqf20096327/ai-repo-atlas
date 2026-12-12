@@ -1,6 +1,6 @@
 # EvilFreelancer/docker-whisper-server
 
-⭐ 30 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/EvilFreelancer/docker-whisper-server) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/EvilFreelancer/docker-whisper-server) · 个人维护 · 中文 README
 
 **whisper.cpp 语音转录服务的 Docker 化 OpenAI 兼容 API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EvilFreelancer/docker-whisper-server 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-12 30 → 2026-12-11 30（+0）
+2026-11-13 30 → 2026-12-12 31（+1）
 
 
 ---

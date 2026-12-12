@@ -1,6 +1,6 @@
 # 0PeterAdel/free-device-to-mcp
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/0PeterAdel/free-device-to-mcp) · [官网](https://0peteradel.github.io/free-device-to-mcp/) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/0PeterAdel/free-device-to-mcp) · [官网](https://0peteradel.github.io/free-device-to-mcp/) · 个人维护
 
 **自托管 MCP 桥，把 ChatGPT 接到本机执行命令与读文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0PeterAdel/free-device-to-mcp 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 2 --> 8
-    line [3, 6, 7, 7]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 2 --> 10
+    line [3, 6, 7, 9]
 ```
 
-2026-12-05 3 → 2026-12-11 7（+4）
+2026-12-05 3 → 2026-12-12 9（+6）
 
 
 ---

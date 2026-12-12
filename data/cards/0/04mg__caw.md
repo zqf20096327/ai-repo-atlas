@@ -1,6 +1,6 @@
 # 04mg/caw
 
-⭐ 112 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/04mg/caw) · [官网](https://caw.rocks) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/04mg/caw) · [官网](https://caw.rocks) · 个人维护
 
 **在浏览器中并排运行与管理多个 AI 编程 Agent 的 Web 界面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "04mg/caw 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 109 --> 113
-    line [110, 111, 112, 112]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 109 --> 114
+    line [110, 111, 112, 113]
 ```
 
-2026-11-12 110 → 2026-12-11 112（+2）
+2026-11-13 110 → 2026-12-12 113（+3）
 
 
 ---

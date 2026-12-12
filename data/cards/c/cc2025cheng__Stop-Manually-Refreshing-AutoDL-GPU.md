@@ -1,6 +1,6 @@
 # cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
 
 **AutoDL 用户监控空闲 GPU 并自动创建开机的本地工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 26 --> 55
-    line [28, 30, 31, 32, 36, 39, 40, 41, 43, 44, 45, 47, 50, 53, 53]
+    title "cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU 星数(近 14 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 28 --> 56
+    line [30, 31, 32, 36, 39, 40, 41, 43, 44, 45, 47, 50, 53, 54]
 ```
 
-2026-11-12 28 → 2026-12-11 53（+25）
+2026-11-13 30 → 2026-12-12 54（+24）
 
 
 ---

@@ -1,6 +1,6 @@
 # sernote/drylay
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
 
 **为 Agent 仿真 LLM 流量、延迟、容量与成本的模型工具**
 
@@ -46,12 +46,12 @@ drylay 将 LLM 平台建模为 JSON 图，配合流量轨迹做离散事件仿�
 ```mermaid
 xychart-beta
     title "sernote/drylay 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-09", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 25
-    line [6, 17, 24, 24]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 26
+    line [6, 17, 24, 25]
 ```
 
-2026-12-04 6 → 2026-12-11 24（+18）
+2026-12-04 6 → 2026-12-12 25（+19）
 
 
 ---

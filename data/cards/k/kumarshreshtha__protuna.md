@@ -1,6 +1,6 @@
 # kumarshreshtha/protuna
 
-⭐ 58 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kumarshreshtha/protuna) · [官网](https://protuna.org) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kumarshreshtha/protuna) · [官网](https://protuna.org) · 个人维护
 
 **面向蛋白质工程的迭代优化框架：提出下一批待测变体**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kumarshreshtha/protuna 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 55 --> 59
-    line [56, 57, 58, 58]
+    title "kumarshreshtha/protuna 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 56 --> 59
+    line [57, 58, 58]
 ```
 
-2026-11-12 56 → 2026-12-11 58（+2）
+2026-11-13 57 → 2026-12-12 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgentLineHQ/AgentLine
 
-⭐ 65 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/AgentLineHQ/AgentLine) · [官网](https://agentline.cloud) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/AgentLineHQ/AgentLine) · [官网](https://agentline.cloud) · 组织维护
 
 **给 AI agent 提供真实电话号码的开源电话 API 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgentLineHQ/AgentLine 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-23", "2026-11-25", "2026-12-05", "2026-12-11"]
-    y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65, 65]
+    x-axis ["2026-11-13", "2026-11-23", "2026-11-25", "2026-12-05", "2026-12-12"]
+    y-axis "stars" 61 --> 67
+    line [62, 63, 64, 65, 66]
 ```
 
-2026-11-12 62 → 2026-12-11 65（+3）
+2026-11-13 62 → 2026-12-12 66（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ualberta-rcg/aleph
 
-⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ualberta-rcg/aleph) · [官网](https://www.ualberta.ca/en/information-services-and-technology/research-computing/index.html) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ualberta-rcg/aleph) · [官网](https://www.ualberta.ca/en/information-services-and-technology/research-computing/index.html) · 组织维护
 
 **科研推理集群：百余个科学与语言模型统一到一个兼容端点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ualberta-rcg/aleph 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-04", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-12 14 → 2026-12-11 15（+1）
+2026-11-13 14 → 2026-12-12 15（+1）
 
 
 ---

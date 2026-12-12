@@ -1,6 +1,6 @@
 # Soumya-Chakraborty/VL-JEPA
 
-⭐ 24 · Python · 推送 2026-02-20 · [GitHub](https://github.com/Soumya-Chakraborty/VL-JEPA) · 个人维护
+⭐ 25 · Python · 推送 2026-02-20 · [GitHub](https://github.com/Soumya-Chakraborty/VL-JEPA) · 个人维护
 
 **VL-JEPA 视觉-语言联合嵌入预测架构的论文复现实现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Soumya-Chakraborty/VL-JEPA 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-12 24 → 2026-12-11 24（+0）
+2026-11-13 24 → 2026-12-12 25（+1）
 
 
 ---

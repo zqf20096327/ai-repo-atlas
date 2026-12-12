@@ -1,6 +1,6 @@
 # recursionpharma/gflownet
 
-⭐ 295 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/recursionpharma/gflownet) · 组织维护
+⭐ 296 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/recursionpharma/gflownet) · 组织维护
 
 **面向图与分子数据的 GFlowNet 训练与环境库**
 
@@ -45,12 +45,12 @@ Recursion 维护的 GFlowNet（Generative Flow Network）库，专注于图（�
 ```mermaid
 xychart-beta
     title "recursionpharma/gflownet 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-11-22", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 292 --> 296
-    line [294, 293, 294, 295, 295]
+    x-axis ["2026-11-13", "2026-11-21", "2026-11-22", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 292 --> 297
+    line [294, 293, 294, 295, 296]
 ```
 
-2026-11-12 294 → 2026-12-11 295（+1）
+2026-11-13 294 → 2026-12-12 296（+2）
 
 
 ---

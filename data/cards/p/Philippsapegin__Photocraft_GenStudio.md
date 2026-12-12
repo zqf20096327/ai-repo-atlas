@@ -1,6 +1,6 @@
 # Philippsapegin/Photocraft_GenStudio
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/Philippsapegin/Photocraft_GenStudio) · 个人维护
+⭐ 21 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Philippsapegin/Photocraft_GenStudio) · 个人维护
 
 **为 PhotoCraft 增加 AI 生成/填充/抠图等工具的插件套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Philippsapegin/Photocraft_GenStudio 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-03", "2026-12-11"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 19, 20, 21, 21]
+    title "Philippsapegin/Photocraft_GenStudio 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-12-03", "2026-12-12"]
+    y-axis "stars" 16 --> 22
+    line [17, 19, 20, 21, 21]
 ```
 
-2026-11-12 16 → 2026-12-11 21（+5）
+2026-11-13 17 → 2026-12-12 21（+4）
 
 
 ---

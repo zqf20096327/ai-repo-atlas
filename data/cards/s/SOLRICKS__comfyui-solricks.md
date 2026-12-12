@@ -1,6 +1,6 @@
 # SOLRICKS/comfyui-solricks
 
-⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
 
 **ComfyUI 的视频/图像抗锯齿与细节增强节点包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SOLRICKS/comfyui-solricks 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-11"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "SOLRICKS/comfyui-solricks 星数(近 2 点)"
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-12 13 → 2026-12-11 14（+1）
+2026-11-13 14 → 2026-12-12 14（+0）
 
 
 ---

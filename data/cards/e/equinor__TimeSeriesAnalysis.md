@@ -1,6 +1,6 @@
 # equinor/TimeSeriesAnalysis
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/equinor/TimeSeriesAnalysis) · [官网](https://equinor.github.io/TimeSeriesAnalysis) · 组织维护
+⭐ 23 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/equinor/TimeSeriesAnalysis) · [官网](https://equinor.github.io/TimeSeriesAnalysis) · 组织维护
 
 **工业过程时间序列的系统辨识与动态仿真 .NET 库**
 
@@ -46,12 +46,12 @@ Equinor 维护的 C#/.NET 库，从工业过程的时间序列数据出发，基
 ```mermaid
 xychart-beta
     title "equinor/TimeSeriesAnalysis 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-12 23 → 2026-12-11 23（+0）
+2026-11-13 23 → 2026-12-12 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # DiegoLopez0208/RpgMakerMVUltimate-MCP
 
-⭐ 34 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP) · [官网](https://www.npmjs.com/package/rpgmaker-mv-mcp) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP) · [官网](https://www.npmjs.com/package/rpgmaker-mv-mcp) · 个人维护
 
 **让 AI agent 检查、编辑并试玩 RPG Maker MV 项目的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DiegoLopez0208/RpgMakerMVUltimate-MCP 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 30 --> 35
-    line [32, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 30 --> 36
+    line [32, 31, 32, 33, 34, 35]
 ```
 
-2026-11-12 32 → 2026-12-11 34（+2）
+2026-11-13 32 → 2026-12-12 35（+3）
 
 
 ---

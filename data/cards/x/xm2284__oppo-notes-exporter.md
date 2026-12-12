@@ -1,6 +1,6 @@
 # xm2284/oppo-notes-exporter
 
-⭐ 10 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/oppo-notes-exporter) · [官网](https://github.com/xm2284/oppo-notes-exporter#readme) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/oppo-notes-exporter) · [官网](https://github.com/xm2284/oppo-notes-exporter#readme) · 个人维护 · 中文 README
 
 **OPPO/一加便签全量导出工具：一键导出 Markdown/CSV/JSON**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xm2284/oppo-notes-exporter 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-12-11"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-11-12 9 → 2026-12-11 10（+1）
+2026-11-13 9 → 2026-12-12 11（+2）
 
 
 ---

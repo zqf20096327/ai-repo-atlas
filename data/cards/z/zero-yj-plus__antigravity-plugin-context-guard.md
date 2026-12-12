@@ -1,6 +1,6 @@
 # zero-yj-plus/antigravity-plugin-context-guard
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zero-yj-plus/antigravity-plugin-context-guard) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/zero-yj-plus/antigravity-plugin-context-guard) · 个人维护 · 中文 README
 
 **为 Google Antigravity 用户提供 60s SSE 重试死循环与上下文膨胀的防护插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zero-yj-plus/antigravity-plugin-context-guard 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-10 6 → 2026-12-11 6（+0）
+2026-12-10 6 → 2026-12-12 7（+1）
 
 
 ---

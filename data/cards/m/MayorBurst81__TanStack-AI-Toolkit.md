@@ -46,12 +46,12 @@ TanStack AI 为 TypeScript 开发者提供 provider-agnostic 的 SDK，覆盖流
 ```mermaid
 xychart-beta
     title "MayorBurst81/TanStack-AI-Toolkit 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-10", "2026-12-12"]
     y-axis "stars" 115 --> 117
     line [116, 116]
 ```
 
-2026-12-10 116 → 2026-12-11 116（+0）
+2026-12-10 116 → 2026-12-12 116（+0）
 
 
 ---

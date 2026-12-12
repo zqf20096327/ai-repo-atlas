@@ -1,10 +1,10 @@
 # anthropics/anthropic-sdk-go
 
-⭐ 1,266 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/anthropics/anthropic-sdk-go) · 组织维护
+⭐ 1,268 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-go) · 组织维护
 
-**供 Go 开发者接入 Claude API 的官方 SDK**
+**Anthropic Claude API 的官方 Go SDK**
 
-Anthropic 官方提供的 Go 语言 SDK，通过导入 github.com/anthropics/anthropic-sdk-go/v2 模块在 Go 应用中访问 Claude API。README 提供 go get 依赖安装命令、入门示例代码，要求 Go 1.25 及以上版本，完整文档托管于 platform.claude.com。许可为 Apache 2.0，更早发布的版本保留 MIT 许可。
+由 Anthropic 维护的 Go 语言 SDK，提供从 Go 应用程序访问 Claude API 的能力。README 给出 go get 依赖安装与导入方式，附入门示例代码，要求 Go 1.25 及以上版本，文档指向 platform.claude.com。采用 Apache License 2.0 许可，早期版本及此前合并的第三方贡献保留 MIT 许可。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@ Anthropic 官方提供的 Go 语言 SDK，通过导入 github.com/anthropics/ant
 
 ## 能力要点
 
-- 官方 Go SDK，模块路径 anthropic-sdk-go/v2
-- go get 安装并附入门示例代码
-- 要求 Go 1.25+，文档在 platform.claude.com
+- 提供从 Go 应用访问 Claude API 的官方 SDK
+- 通过 go get 安装，当前版本 v2.21.0
+- 要求 Go 1.25+，附入门示例代码
+- Apache 2.0 许可，历史版本保留 MIT 许可
 
 ## 适用场景
 
-- 在 Go 后端服务中调用 Claude API
-- 为 Go 应用添加模型接入层
+- 在 Go 服务中调用 Claude API 生成文本
+- 为 Go 项目集成 Anthropic 语言模型能力
 
 ## 场景标签
 
@@ -36,20 +37,20 @@ Anthropic 官方提供的 Go 语言 SDK，通过导入 github.com/anthropics/ant
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Go provides access to the Claude API from Go applications.
-> L22: go get -u 'github.com/anthropics/anthropic-sdk-go/v2@v2.20.0'
+> L22: go get -u 'github.com/anthropics/anthropic-sdk-go/v2@v2.21.0'
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-go 星数(近 16 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-11"]
-    y-axis "stars" 1243 --> 1268
-    line [1246, 1245, 1247, 1246, 1247, 1252, 1253, 1252, 1253, 1254, 1258, 1259, 1263, 1264, 1266, 1266]
+    title "anthropics/anthropic-sdk-go 星数(近 15 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    y-axis "stars" 1243 --> 1270
+    line [1245, 1247, 1246, 1247, 1252, 1253, 1252, 1253, 1254, 1258, 1259, 1263, 1264, 1266, 1268]
 ```
 
-2026-11-12 1,246 → 2026-12-11 1,266（+20）
+2026-11-13 1,245 → 2026-12-12 1,268（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ff4e79ce1256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `542607f46411` · [字段定义](../../DATASET.md)*

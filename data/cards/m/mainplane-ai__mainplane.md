@@ -1,6 +1,6 @@
 # mainplane-ai/mainplane
 
-⭐ 1,041 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
+⭐ 1,042 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
 
 **自托管 agent 编排平台：在自己的机器上运行并管理多个 AI bot**
 
@@ -47,12 +47,12 @@ Mainplane 是开源的 agent harness 与多机工作区：用户接入自己的 
 ```mermaid
 xychart-beta
     title "mainplane-ai/mainplane 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 1040 --> 1042
-    line [1041, 1041]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 1040 --> 1043
+    line [1041, 1042]
 ```
 
-2026-12-10 1,041 → 2026-12-11 1,041（+0）
+2026-12-10 1,041 → 2026-12-12 1,042（+1）
 
 
 ---

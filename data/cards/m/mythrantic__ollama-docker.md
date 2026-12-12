@@ -1,6 +1,6 @@
 # mythrantic/ollama-docker
 
-⭐ 1,434 · HTML · NOASSERTION · 推送 2026-05-26 · [GitHub](https://github.com/mythrantic/ollama-docker) · [官网](https://ollama-docker.valiantlynx.com/) · 个人维护
+⭐ 1,434 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/mythrantic/ollama-docker) · [官网](https://ollama-docker.valiantlynx.com/) · 个人维护
 
 **用 Docker Compose 一键部署 Ollama 及其 WebUI 的脚手架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mythrantic/ollama-docker 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-11"]
+    title "mythrantic/ollama-docker 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-12"]
     y-axis "stars" 1433 --> 1437
-    line [1434, 1436, 1435, 1434, 1435, 1436, 1435, 1434, 1434]
+    line [1436, 1435, 1434, 1435, 1436, 1435, 1434, 1434]
 ```
 
-2026-11-12 1,434 → 2026-12-11 1,434（+0）
+2026-11-13 1,436 → 2026-12-12 1,434（-2）
 
 
 ---

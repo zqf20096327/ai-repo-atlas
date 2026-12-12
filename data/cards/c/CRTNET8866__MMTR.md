@@ -1,6 +1,6 @@
 # CRTNET8866/MMTR
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/CRTNET8866/MMTR) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CRTNET8866/MMTR) · 个人维护 · 中文 README
 
 **给 agent 用的仿人脑记忆层：带遗忘曲线与联想图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CRTNET8866/MMTR 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-12 6 → 2026-12-11 6（+0）
+2026-11-13 6 → 2026-12-12 6（+0）
 
 
 ---

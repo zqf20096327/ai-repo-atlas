@@ -1,6 +1,6 @@
 # hpdss-group/CCL-D
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hpdss-group/CCL-D) · 组织维护 · 中文 README
+⭐ 4 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/hpdss-group/CCL-D) · 组织维护 · 中文 README
 
 **面向分布式 GPU 训练的诊断工具：定位慢速/挂起的集合通信**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hpdss-group/CCL-D 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-11"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-12"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-11 3（+0）
+2026-12-05 3 → 2026-12-12 4（+1）
 
 
 ---

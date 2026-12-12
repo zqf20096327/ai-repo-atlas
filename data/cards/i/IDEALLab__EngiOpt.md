@@ -1,6 +1,6 @@
 # IDEALLab/EngiOpt
 
-⭐ 21 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/IDEALLab/EngiOpt) · [官网](https://engibench.ethz.ch/) · 组织维护
+⭐ 21 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/IDEALLab/EngiOpt) · [官网](https://engibench.ethz.ch/) · 组织维护
 
 **工程设计问题的逆向设计与优化算法基准库（EngiBench 兼容）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IDEALLab/EngiOpt 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-26", "2026-12-12"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-12 19 → 2026-12-11 21（+2）
+2026-11-13 19 → 2026-12-12 21（+2）
 
 
 ---

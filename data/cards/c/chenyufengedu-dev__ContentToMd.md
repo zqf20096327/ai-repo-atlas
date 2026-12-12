@@ -1,6 +1,6 @@
 # chenyufengedu-dev/ContentToMd
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chenyufengedu-dev/ContentToMd) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把视频、音频、截图、PDF 整理成 Markdown 笔记存入 Obsidian 的 Windows 工具**
 
@@ -11,7 +11,7 @@ Tauri + Vue 构建的 Windows 桌面应用：将本地视频、音频、截图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

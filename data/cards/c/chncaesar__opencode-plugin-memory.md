@@ -1,6 +1,6 @@
 # chncaesar/opencode-plugin-memory
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/chncaesar/opencode-plugin-memory) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chncaesar/opencode-plugin-memory) · 个人维护 · 中文 README
 
 **OpenCode 插件：LLM 提议项目记忆，人工合 PR 才生效**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chncaesar/opencode-plugin-memory 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-12"]
     y-axis "stars" 12 --> 36
     line [14, 34, 34]
 ```
 
-2026-12-04 14 → 2026-12-11 34（+20）
+2026-12-04 14 → 2026-12-12 34（+20）
 
 
 ---

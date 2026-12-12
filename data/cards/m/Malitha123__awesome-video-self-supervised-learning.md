@@ -1,6 +1,6 @@
 # Malitha123/awesome-video-self-supervised-learning
 
-⭐ 176 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/Malitha123/awesome-video-self-supervised-learning) · 组织维护
+⭐ 177 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/Malitha123/awesome-video-self-supervised-learning) · 组织维护
 
 **视频自监督学习方法论文策展清单（源自综述论文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Malitha123/awesome-video-self-supervised-learning 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
-    y-axis "stars" 175 --> 177
-    line [176, 176]
+    x-axis ["2026-11-13", "2026-12-12"]
+    y-axis "stars" 175 --> 178
+    line [176, 177]
 ```
 
-2026-11-12 176 → 2026-12-11 176（+0）
+2026-11-13 176 → 2026-12-12 177（+1）
 
 
 ---

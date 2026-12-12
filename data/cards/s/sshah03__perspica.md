@@ -1,6 +1,6 @@
 # sshah03/perspica
 
-⭐ 44 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
 
 **面向 PR 作者与评审者的代码变更意图审查与学习 CLI 工具**
 
@@ -45,12 +45,12 @@ Rust 编写的单二进制 CLI：基于 tree-sitter 解析 diff 前后两版并�
 ```mermaid
 xychart-beta
     title "sshah03/perspica 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-12"]
     y-axis "stars" 41 --> 45
     line [42, 43, 42, 44, 44]
 ```
 
-2026-11-12 42 → 2026-12-11 44（+2）
+2026-11-13 42 → 2026-12-12 44（+2）
 
 
 ---

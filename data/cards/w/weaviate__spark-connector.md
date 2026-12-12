@@ -1,6 +1,6 @@
 # weaviate/spark-connector
 
-⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
+⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
 
 **Apache Spark 向 Weaviate 向量库写入数据的连接器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/spark-connector 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-11"]
+    x-axis ["2026-11-07", "2026-12-12"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-06 35 → 2026-12-11 35（+0）
+2026-11-07 35 → 2026-12-12 35（+0）
 
 
 ---

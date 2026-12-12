@@ -1,6 +1,6 @@
 # SlideSpeak/slide-design-skill
 
-⭐ 47 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/SlideSpeak/slide-design-skill) · [官网](https://slidespeak.co) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/SlideSpeak/slide-design-skill) · [官网](https://slidespeak.co) · 组织维护
 
 **为 agent 提供的 AI 演示文稿引擎：从简报生成 1920×1080 HTML 幻灯片**
 
@@ -45,12 +45,12 @@ SlideSpeak 开发的演示文稿生成引擎，以 agent skill 形式发布：�
 ```mermaid
 xychart-beta
     title "SlideSpeak/slide-design-skill 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-11"]
-    y-axis "stars" 40 --> 48
-    line [41, 42, 43, 44, 47, 47]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12"]
+    y-axis "stars" 40 --> 49
+    line [41, 42, 43, 44, 47, 48]
 ```
 
-2026-11-12 41 → 2026-12-11 47（+6）
+2026-11-13 41 → 2026-12-12 48（+7）
 
 
 ---

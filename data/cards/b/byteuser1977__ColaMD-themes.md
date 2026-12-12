@@ -1,6 +1,6 @@
 # byteuser1977/ColaMD-themes
 
-⭐ 51 · CSS · MIT · 推送 2026-12-10 · [GitHub](https://github.com/byteuser1977/ColaMD-themes) · [官网](https://colamd-themes.traesite.cn/) · 个人维护 · 中文 README
+⭐ 81 · CSS · MIT · 推送 2026-12-10 · [GitHub](https://github.com/byteuser1977/ColaMD-themes) · [官网](https://colamd-themes.traesite.cn/) · 个人维护 · 中文 README
 
 **给 ColaMD 用户的 69 套 Markdown 主题与多格式导出工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "byteuser1977/ColaMD-themes 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-11"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-12-10", "2026-12-12"]
+    y-axis "stars" 48 --> 84
+    line [51, 81]
 ```
 
-2026-12-10 51 → 2026-12-11 51（+0）
+2026-12-10 51 → 2026-12-12 81（+30）
 
 
 ---

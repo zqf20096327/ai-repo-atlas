@@ -1,6 +1,6 @@
 # molsuit/Rem3Di
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/molsuit/Rem3Di) · [官网](https://arxiv.org/abs/2607.19977) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/molsuit/Rem3Di) · [官网](https://arxiv.org/abs/2607.19977) · 组织维护
 
 **从原子级基础模型学习平滑手性 3D 分子表示的研究库**
 
@@ -46,12 +46,12 @@ Rem3Di 是基于等变原子间基础模型（MACE）学习平滑、手性 3D �
 ```mermaid
 xychart-beta
     title "molsuit/Rem3Di 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-11"]
+    x-axis ["2026-11-13", "2026-12-12"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-12 20 → 2026-12-11 20（+0）
+2026-11-13 20 → 2026-12-12 20（+0）
 
 
 ---

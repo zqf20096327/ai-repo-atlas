@@ -1,6 +1,6 @@
 # risense-ai/respire-magpie
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/risense-ai/respire-magpie) · 组织维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/risense-ai/respire-magpie) · 组织维护 · 中文 README
 
 **给 AI Agent 装上持续记忆的 Magpie 插件**
 
@@ -46,12 +46,12 @@ respire-memory 是 Magpie 网关的记忆插件：每轮对话先召回并读取
 ```mermaid
 xychart-beta
     title "risense-ai/respire-magpie 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-11"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-12 5 → 2026-12-11 6（+1）
+2026-11-13 5 → 2026-12-12 7（+2）
 
 
 ---
