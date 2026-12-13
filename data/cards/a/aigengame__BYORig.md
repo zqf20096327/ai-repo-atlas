@@ -41,6 +41,18 @@
 > L19: **BYORig** (**B**uild **Y**our **O**wn **Rig**) is the geometry & rigging sister pipeline to **BYOMocap** (**B**uil
 > L56:  - **Default stack**: ComfyUI native **Pixal3D Multi-View + TRELLIS.2 + BiRefNet** driven by a declarative JSON `As
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aigengame/BYORig 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `54bc20a0addf` · [字段定义](../../DATASET.md)*

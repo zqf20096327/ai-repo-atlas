@@ -41,6 +41,18 @@
 > L310: *Human approval is required where the task's risk or permissions demand it. This architecture is conceptual and in
 > L365: *This is a proposed technology ecosystem for exploration, not a claim that every listed technology is currently im
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hazrat-Ali9/Agentic-Engineering 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 51 --> 57
+    line [52, 56]
+```
+
+2026-12-12 52 → 2026-12-13 56（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8722fe7a0b06` · [字段定义](../../DATASET.md)*

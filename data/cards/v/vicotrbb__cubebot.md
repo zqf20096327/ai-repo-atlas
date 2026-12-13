@@ -42,6 +42,18 @@
 > L29: - **It runs on your hardware, with your keys.** One command installs it on a laptop, a server or a Kubernetes clust
 > L40: - **Any model.** Anthropic, OpenAI, Google Gemini, xAI Grok, OpenRouter, MiniMax, or your own Ollama, vLLM or other
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vicotrbb/cubebot 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 173 --> 175
+    line [174, 174]
+```
+
+2026-12-12 174 → 2026-12-13 174（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `928425da5116` · [字段定义](../../DATASET.md)*

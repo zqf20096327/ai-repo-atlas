@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KJLdefeated/RL.cu 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    title "KJLdefeated/RL.cu 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-11-13 42 → 2026-12-12 43（+1）
+2026-11-14 43 → 2026-12-13 43（+0）
 
 
 ---

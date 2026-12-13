@@ -41,6 +41,18 @@
 > L13: A complete, production-tested runbook for running **Strata** (`Qwen3.8-Flash-Next IQ3_XXS` + `DFlash2` + `strata-vi
 > L26: Official ROCm 6.0.2 requires Ubuntu 22.04, and prebuilt Strata releases (AppImage/installers) do not include `gfx90
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stopcrim007-dot/strata-gfx906-ubuntu26-guide 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `04e0f8519e3d` · [字段定义](../../DATASET.md)*

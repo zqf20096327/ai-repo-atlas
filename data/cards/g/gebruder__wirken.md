@@ -1,10 +1,10 @@
 # gebruder/wirken
 
-⭐ 224 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gebruder/wirken) · [官网](https://wirken.ai) · 组织维护
+⭐ 224 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gebruder/wirken) · [官网](https://wirken.ai) · 个人维护
 
-**为自主 agent 提供身份隔离、凭据保管与审计的企业网关**
+**面向企业的自主 agent 安全网关：隔离、审计与凭据管控**
 
-位于团队消息渠道与 AI agent 之间的网关：接入 Telegram/Discord/Slack/Teams/Matrix 等渠道，为每个渠道隔离运行 agent，对文件读取、API 调用与工具执行逐项管控。凭据保存在加密 vault 中不暴露给模型；每次工具调用写入哈希链审计日志并附签名链头；shell 命令默认在无网络的临时容器中运行；提供三级权限模型与按 agent 的调用预算。还以代理模式为外部 agent 记录模型调用并管控 MCP 工具调用。以单个静态 Rust 二进制分发，MIT 许可。
+以单个静态 Rust 二进制分发的企业级 agent 网关：作为团队消息渠道（Telegram/Discord/Slack/Teams/Matrix 等）与 AI agent 之间的交换机，也以代理模式为不自带的 coding agent 转发模型调用与 MCP 工具调用。核心机制：加密凭据库使密钥不接触模型、三级权限与逐次审批、默认无网络的容器沙箱执行 shell、哈希链审计日志、按 agent 的预算上限。面向需要为 agent 行为负责的安全团队。模型连接不绑定特定供应商，本地权重经 Ollama 等后端可互换。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 凭据存于加密 vault，agent 与 LLM 不可见
-- 哈希链审计日志，支持离机密钥校验（wirken audit verify）
-- shell 默认在无网络临时容器中执行，出口可按允许清单管控
-- 代理模式为外部客户端记录模型调用并网关化 MCP 工具调用
+- 凭据留在加密 vault，agent 与 LLM 均不可见
+- 哈希链审计日志，支持签名锚点离机校验
+- shell 默认在无网络的一次性容器沙箱执行
+- 代理模式记录外部客户端的模型调用与 MCP 工具调用
 
 ## 适用场景
 
-- 安全团队为接入聊天渠道的 agent 建立最小权限与审批流
-- 对 agent 的每次工具调用留存可验证的审计记录
-- 让外部编码 agent 经代理使用托管凭据并记录全部调用
+- 安全团队为接入消息渠道的 AI agent 建立统一管控与审计
+- 让 coding agent 通过代理模式调用模型与工具而不持有原始密钥
+- 在隔离网络/气隙环境内部署受控 agent
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Wirken is the enterprise gateway for autonomous agents: the switchboard
-> L34: A message comes in on a channel, Wirken wakes an agent to handle it, and every
+> L59: - **Clients Wirken does not run get the same record and the same gate.** In
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gebruder/wirken 星数(近 13 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 212 --> 224
-    line [213, 214, 215, 217, 218, 219, 220, 221, 222, 223, 222, 223, 223]
+    title "gebruder/wirken 星数(近 12 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 213 --> 225
+    line [214, 215, 217, 218, 219, 220, 221, 222, 223, 222, 223, 224]
 ```
 
-2026-11-13 213 → 2026-12-12 223（+10）
+2026-11-14 214 → 2026-12-13 224（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ab9f91300b85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `48baaaa35a5b` · [字段定义](../../DATASET.md)*

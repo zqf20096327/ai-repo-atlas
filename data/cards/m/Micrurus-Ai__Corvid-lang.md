@@ -2,9 +2,9 @@
 
 ⭐ 258 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · 组织维护
 
-**用一门语言构建含 AI 的全栈应用，编译期校验模型调用**
+**面向开发者的全栈编程语言：接口、后端、数据库与 AI 一体编译**
 
-Corvid 是一门通用编程语言，目标是让界面、后端与 AI 层在同一程序内声明：类型、表、动作只定义一次，由编译器派生出表单、HTTP 端点、生成的客户端 SDK 与助手可调用工具。针对 AI 场景的机制包括：prompt 返回声明类型并在不匹配时带错误重试、编译期成本预算、不可逆工具的 approve 步骤、不可信文本的污点检查、Grounded<T> 来源标注、调用记录与 corvid replay 复现、内建测试/评估/mock。数据层支持 SQLite 与 Postgres 的类型化表与迁移。项目处于 pre-1.0 活跃开发阶段，提供 macOS/Linux 安装脚本、VS Code 系编辑器扩展、tour 示例与 quickstart。
+Corvid 是一种编译型编程语言，用一个程序和编译器替代前端、后端、数据库层与 AI 库四套代码：声明类型、表与 action 后，由编译器生成网页、JSON API（含 OpenAPI spec）、数据库迁移、各端 typed 客户端（TypeScript/Python/Swift/Kotlin）及测试。AI 调用以 typed prompt 函数内建于语言，支持错误修复重试、调用录制与 `corvid replay` 精确重放、编译期 AI 成本预算检查。当前为 pre-1.0，原生编译、组件 UI 层与包注册表仍在开发中，未装 C 编译器时 `corvid run` 回退到解释器。
 
 ## 筛选速览
 
@@ -13,47 +13,46 @@ Corvid 是一门通用编程语言，目标是让界面、后端与 AI 层在同
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- prompt 返回声明类型，回复不匹配时发送错误重试并计入预算
-- 编译期检查成本预算、approve 步骤与不可信文本流向
-- 模型/工具调用记录后可用 corvid replay 无模型复现
-- 类型/表/动作一次声明，生成客户端 SDK 与 OpenAPI 模式
+- 一份声明同时驱动数据库、API、界面与 AI 调用，重命名字段可跨层检查影响
+- typed prompt 函数与 `with repair` 机制：模型输出形状错误时自动指出并重试
+- 录制模型/工具调用、时间与随机性，`corvid replay` 无需调模型即可复现线上 bug
+- 编译期根据模型价格与 token 上限计算最坏情况 AI 花费，超预算代码不通过编译
 
 ## 适用场景
 
-- 构建带 agent 与 typed 工具调用的后端服务
-- 需要成本上限与审批门禁的 AI 功能开发
-- 用录制回放替代真实模型调用来做测试与调试
-- 用 SQLite/Postgres 类型化表管理应用数据
+- 用单一语言构建带 AI 调用的全栈应用，替代 TypeScript/Python/SQL 多栈拼接
+- 需要精确复现和测试 AI 调用行为的开发流程
+- 对 AI 调用成本设预算并在编译/运行期强制执行
 
 ## 场景标签
 
- · 领域:编程语言/AI 应用开发
+ · 领域:开发工具/编程语言
 
 ## 证据(README 行号)
 
-> L3: **Build the whole application — interface, backend and AI — in one language, where people and AI agents use the same
-> L5: Corvid is a general-purpose programming language. A small app takes a few lines, and a team can build a large AI app
-> L106: - **Agents** with typed tools, approvals, budgets, step limits, evaluations and replay. Prompts
+> L3: ### Build the whole app in one language. Interface, backend, database and AI.
+> L7: Corvid replaces all of it with one program and one compiler. You write the app once. Corvid gives you the web pages,
+> L47: **AI is part of the language, not a library.** A prompt is a typed function. Ask for a `Priority` and you get a `Pr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Micrurus-Ai/Corvid-lang 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-27", "2026-11-29", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-27", "2026-11-29", "2026-12-13"]
     y-axis "stars" 256 --> 259
     line [258, 257, 258, 258]
 ```
 
-2026-11-13 258 → 2026-12-12 258（+0）
+2026-11-14 258 → 2026-12-13 258（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `aaf3cec08d6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `2d41127dcfd0` · [字段定义](../../DATASET.md)*

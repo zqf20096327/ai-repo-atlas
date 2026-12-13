@@ -2,9 +2,9 @@
 
 ⭐ 334 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/freeman42x/awesome-artificial-general-intelligence) · 个人维护
 
-**AGI（通用人工智能）主题的资源导航清单**
+**AGI 学习资料策展清单：文章、书籍、论文、课程与社区入口**
 
-一个 awesome 类策展清单，收录与通用人工智能（AGI/强 AI）相关的学习与研究资源，按类别组织：入门介绍、文章、书籍、科学论文、播客、课程、视频、组织/项目（OpenAI、DeepMind、OpenCog 等）、论坛社区、竞赛、会议、影视动漫及教育规划。条目以链接列表形式呈现，不提供软件安装或运行方式，仓库以 CC0 许可发布并接受贡献。
+以 awesome-list 形式组织的 AGI 资源索引，按主题分类收录通用介绍、文章、书籍、科学论文、播客、课程、视频、组织与项目、论坛社区、竞赛、会议、影视作品及教育计划等条目，每条附名称与简介或链接；README 提供 AGI 概念定义作为背景，采用 CC0 许可并接受社区贡献。面向希望系统了解 AGI 领域的学习者与研究者，本身不提供软件功能或安装运行方式。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖书籍、论文、课程、组织、论坛等多类 AGI 资源
-- 收录 OpenCog、Open-NARS、Numenta 等 AGI 相关开源项目条目
-- 含 AGI 研究者教育规划与课程资源
+- 按 16 个主题板块组织 AGI 相关资源
+- 收录论文、书籍与 MIT/GeorgiaTech 等课程链接
+- 汇总 AGI 相关组织、社区论坛与竞赛会议信息
+- 包含面向未来 AGI 研究者的教育计划与课程表
 
 ## 适用场景
 
-- 系统查找 AGI 相关的书籍、论文与课程
-- 了解 AGI 领域的研究组织与社区
-- 为进入 AGI 研究方向制定学习路线
+- 系统了解 AGI 概念、发展脉络与研究前沿
+- 查找 AGI 方向的入门课程与学习路径
+- 寻找 AGI 研究社区、论坛与会议以参与讨论
 
 ## 场景标签
 
@@ -37,20 +38,21 @@
 ## 证据(README 行号)
 
 > L1: # Awesome Artificial General Intelligence
-> L7: ## General Introductions
+> L5: ## Contents
+> L171: * Suggested Education for Future AGI Researchers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "freeman42x/awesome-artificial-general-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-13"]
     y-axis "stars" 332 --> 336
     line [333, 334, 335, 334, 334]
 ```
 
-2026-11-13 333 → 2026-12-12 334（+1）
+2026-11-14 333 → 2026-12-13 334（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `f3aa0177684b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c2b46305f69f` · [字段定义](../../DATASET.md)*

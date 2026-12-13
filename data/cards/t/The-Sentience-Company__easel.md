@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Sentience-Company/easel 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-13 61 → 2026-12-12 61（+0）
+2026-11-14 61 → 2026-12-13 62（+1）
 
 
 ---

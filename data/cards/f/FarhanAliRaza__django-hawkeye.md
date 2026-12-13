@@ -45,12 +45,12 @@ Django 库，通过 BM25Searchable Mixin 和 BM25Index 为模型提供 .search()
 ```mermaid
 xychart-beta
     title "FarhanAliRaza/django-hawkeye 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-11-13 79 → 2026-12-12 80（+1）
+2026-11-14 79 → 2026-12-13 80（+1）
 
 
 ---

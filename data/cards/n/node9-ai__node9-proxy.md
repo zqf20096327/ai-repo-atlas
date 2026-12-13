@@ -2,9 +2,9 @@
 
 ⭐ 228 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
-**AI agent 工具调用的访问控制与安全审计网关**
+**为 AI agent 工具调用提供访问控制与审计的安全网关**
 
-以 CLI、GitHub Action 与团队仪表盘三种形态提供 AI agent 安全控制：CLI 通过 agent hook 拦截每次工具调用，按规则放行、拦截或等待人工审批；Action 扫描仓库中的 agent 配置（workflows、MCP 服务器、指令文件）报告可被利用的风险点；团队模式汇总多机审计记录与 OWASP Agentic Top 10 报告。命令经 shell AST 解析判定，默认拦截 ~/.ssh、~/.aws、.env 读取，本地模式离线运行，需 Node.js 22+。
+node9 位于 agent 与其工具调用之间，对每次调用判定允许、拦截或挂起待审批，并记录审计日志。默认拦截读取 ~/.ssh、~/.aws、.env 及私钥，对破坏性 git、无 WHERE 的 SQL、curl|bash、未授权 sudo 挂起等待人工批准；命令以 shell AST 解析而非文本匹配。提供 CLI 本地防护（离线可用、无需账号）、GitHub Action 仓库扫描、团队仪表盘三种接入方式，也可作为 MCP server 运行。支持十二种 agent 客户端与任意 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 以 hook 方式拦截 agent 工具调用：放行/拦截/人工审批三态判定
-- shell AST 解析命令语义，防止包装绕过凭据读取规则
-- GitHub Action 扫描 PR 中可被利用的 agent 配置
-- 可作为 MCP server 运行，供 agent 查询状态、审计记录与策略
+- 拦截/挂起/放行三种策略：凭证文件默认拦截，破坏性操作挂起待审批
+- shell AST 解析判定，包装命令不绕过规则
+- 三种接入：本地 CLI、GitHub Action PR 扫描、团队仪表盘
+- 可作为 MCP server 暴露状态、审计记录与策略解释
 
 ## 适用场景
 
-- 阻止 AI 编程助手读取 SSH 密钥与云凭据等敏感文件
-- 删除文件、破坏性 git 操作等高风险动作先人工审批
-- 团队集中查看各机器 agent 行为记录与安全态势
-- CI 中扫描 PR 引入的可被劫持的 agent workflow
+- 防止被入侵的 agent 读取 SSH 密钥与云凭证
+- 在 agent 会话中审批危险操作（删文件、force push）
+- CI 中扫描 PR 是否可劫持仓库内的 agent
+- 团队集中查看所有机器上 agent 的操作记录
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L2:  Access control for AI agents
 > L20: |**On your machine**|The `node9` CLI sits in front of every tool call your agents make: allowed, blocked, or held f
-> L149: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
+> L151: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "node9-ai/node9-proxy 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-28", "2026-12-10", "2026-12-12"]
+    title "node9-ai/node9-proxy 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 224 --> 229
-    line [225, 226, 227, 228]
+    line [225, 226, 227, 228, 228]
 ```
 
-2026-11-13 225 → 2026-12-12 228（+3）
+2026-11-14 225 → 2026-12-13 228（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `20256bc3b3e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a314f0ba4c6c` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zcsnrgkh8c-ux/VoltPilot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 6 --> 10
-    line [7, 9]
+    title "zcsnrgkh8c-ux/VoltPilot 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 12
+    line [7, 9, 11]
 ```
 
-2026-12-10 7 → 2026-12-12 9（+2）
+2026-12-10 7 → 2026-12-13 11（+4）
 
 
 ---

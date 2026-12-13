@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "miyago9267/pilotfish-codex 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 53 --> 56
-    line [55, 54, 54]
+    title "miyago9267/pilotfish-codex 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-11-13 55 → 2026-12-12 54（-1）
+2026-11-14 54 → 2026-12-13 54（+0）
 
 
 ---

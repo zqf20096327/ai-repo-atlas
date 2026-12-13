@@ -47,12 +47,12 @@ AMR 是一个用 Rust 与 Slint 编写的 API 网关与多账号配额管理器�
 ```mermaid
 xychart-beta
     title "Qyzom/Antigravity-Manager-Rust 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-13"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-04 3 → 2026-12-12 4（+1）
+2026-12-04 3 → 2026-12-13 5（+2）
 
 
 ---

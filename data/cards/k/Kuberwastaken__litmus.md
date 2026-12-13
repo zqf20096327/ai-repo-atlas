@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kuberwastaken/litmus 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "Kuberwastaken/litmus 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 71 --> 74
-    line [72, 73]
+    line [72, 73, 73]
 ```
 
-2026-11-13 72 → 2026-12-12 73（+1）
+2026-11-14 72 → 2026-12-13 73（+1）
 
 
 ---

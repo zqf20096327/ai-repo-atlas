@@ -40,6 +40,18 @@
 > L3: Türkçe talimat takibi için doğrulanabilir ödülle eğitim. Küçük bir dil modeline, cevabın kurala uyup uymadığını kodl
 > L5: *Alt başlık: küçük dil modellerinde Türkçe talimat takibi için doğrulanabilir ödüllü pekiştirmeli öğrenme.*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "makio-san/harfiyen 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-12 6 → 2026-12-13 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `f6c23936bbd8` · [字段定义](../../DATASET.md)*

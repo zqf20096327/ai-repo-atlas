@@ -41,6 +41,18 @@
 > L18: 2. **Builds a detailed, optimized prompt** using a proven formula
 > L48: Claude automatically picks up the prompt-architect agent and knowledge base from this project. It will ask you a co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/claude-banana 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 116 --> 118
+    line [117, 117]
+```
+
+2026-12-12 117 → 2026-12-13 117（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `244bbafa0940` · [字段定义](../../DATASET.md)*

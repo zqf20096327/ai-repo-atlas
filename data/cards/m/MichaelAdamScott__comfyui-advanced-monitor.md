@@ -45,12 +45,12 @@ ComfyUI 的 custom_nodes 插件，在顶部工具栏以"pill"形式实时显示 
 ```mermaid
 xychart-beta
     title "MichaelAdamScott/comfyui-advanced-monitor 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-13 12 → 2026-12-12 11（-1）
+2026-11-14 12 → 2026-12-13 11（-1）
 
 
 ---

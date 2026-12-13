@@ -41,6 +41,18 @@
 > L21: The first part of these models is a `feature_extractor`, pre-trained using self-supervised learning. The second par
 > L60: ## Pre-trained Models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OxWearables/ssl-wearables 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 173 --> 176
+    line [174, 175]
+```
+
+2026-12-12 174 → 2026-12-13 175（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b2d5f32e378a` · [字段定义](../../DATASET.md)*

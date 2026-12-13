@@ -2,9 +2,9 @@
 
 ⭐ 250 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tangredtea/Spring-Blog) · 个人维护 · 中文 README
 
-**Spring Boot 个人博客系统，可选接入 AI 做摘要与标签**
+**Spring Boot 个人博客系统，可选集成 AI 内容辅助功能**
 
-基于 Spring Boot 2.7.x + MyBatis + MySQL + Redis + Thymeleaf 的个人博客系统，提供 Markdown 编辑器、草稿、分类标签、评论、留言板、后台管理仪表盘、SEO 优化、企业微信错误通知与 Docker Compose 部署。AI 功能为可选模块：通过配置 OpenAI API key 实现自动摘要、标签推荐、文章质量评分与智能搜索；未配置时系统回退到默认行为。安全方面使用 BCrypt、参数化查询与登录拦截器。
+基于 Spring Boot 2.7 + MyBatis + Redis + Thymeleaf 的个人博客系统，提供 Markdown 编辑器、草稿、分类标签、评论、留言板与管理后台统计。AI 部分为可选功能：通过 OpenAI Chat Completions API 生成文章摘要、推荐标签、文章质量评分与关键词搜索，未配置 API key 时回退默认行为不报错。支持 Docker Compose 一键部署（含 MySQL/Redis），默认绑定 localhost，公开暴露前需移除演示账号。标注为适合学习/毕设/二次开发的全栈实战项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可选 OpenAI 集成：自动摘要、标签推荐、质量评分、智能搜索
-- Redis 缓存、HikariCP 连接池、数据库索引优化
-- 后台仪表盘含 AI 服务可用性监控
-- 未配置 AI key 时优雅回退默认行为
+- 可选 AI 功能：自动摘要、标签推荐、质量评分、关键词搜索
+- 未配置 AI_API_KEY 时优雅回退，无报错
+- Docker Compose 部署，主机无需安装 Maven/JDK，含健康检查端点
+- Redis 缓存、BCrypt 加密、SQL 注入防护、企业微信 webhook 异常通知
 
 ## 适用场景
 
-- 搭建带 AI 辅助写作能力的个人博客
-- 学习 Spring Boot 全栈开发或用于毕设
-- 通过 Docker Compose 快速部署博客站点
+- 搭建个人博客并用 AI 自动生成摘要与标签
+- 作为 Spring Boot 全栈学习或毕业设计项目
+- 二次开发定制自己的博客功能
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L8: > A personal blog system built with Spring Boot + MyBatis, featuring AI-powered content assistance, Redis caching, a
-> L127: AI features are optional. To enable them, set the following in `application-dev.yml` or via environment variables:
-> L137: When AI is not configured, the system gracefully falls back to default behavior (no errors).
+> L14: ### AI Integration
+> L151: When AI is not configured, the system gracefully falls back to default behavior (no errors).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tangredtea/Spring-Blog 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-09", "2026-12-13"]
     y-axis "stars" 247 --> 251
     line [248, 249, 250, 250]
 ```
 
-2026-11-13 248 → 2026-12-12 250（+2）
+2026-11-14 248 → 2026-12-13 250（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `f2ea6edaba99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c7353e33f833` · [字段定义](../../DATASET.md)*

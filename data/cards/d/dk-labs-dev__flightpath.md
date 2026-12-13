@@ -41,6 +41,18 @@
 > L17: Flightpath also needs a current Claude Code. Version 1.0 is tested on Claude Code 2.1.318.
 > L22: /plugin marketplace add dk-labs-dev/flightpath
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dk-labs-dev/flightpath 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-12 8 → 2026-12-13 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `36990eb6a865` · [字段定义](../../DATASET.md)*

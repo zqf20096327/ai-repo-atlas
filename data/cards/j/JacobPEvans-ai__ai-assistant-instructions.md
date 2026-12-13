@@ -41,6 +41,18 @@
 > L54: Once installed, the AI assistants read `CLAUDE.md` / `AGENTS.md` / `GEMINI.md`
 > L71: ## Supported AI Assistants
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JacobPEvans-ai/ai-assistant-instructions 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `1f71780d1780` · [字段定义](../../DATASET.md)*

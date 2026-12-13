@@ -41,6 +41,18 @@
 > L8: 随着 Google Minis 这类轻量化 AI 应用生成工具普及，AI 体验正从“只用一两个聊天框”变成“每天尝试各种垂直小工具 + 挂载底层 API”。但海外应用生态普遍存在两个支付摩擦：**① 无论是 Google 生态高阶订
 > L13: 在 **CoreGold「卡片管理」** 中，把每天必用的 Google AI / ChatGPT / Claude 等主力会员放在一张长期卡里并留足余额；而遇到新出的微型应用、插件或 7 天试用工具，专门用一张小额尝鲜卡绑定，评
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 31
+    line [6, 29]
+```
+
+2026-12-12 6 → 2026-12-13 29（+23）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `3e2dcc5b53b8` · [字段定义](../../DATASET.md)*

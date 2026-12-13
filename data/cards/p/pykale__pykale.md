@@ -2,9 +2,9 @@
 
 ⭐ 493 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
 
-**面向跨学科研究的知识感知多源机器学习 PyTorch 库**
+**面向跨学科科研的多模态知识感知 PyTorch 机器学习库**
 
-PyKale 是 PyTorch 生态中的库，目标是让跨学科研究者更易使用机器学习，连接数据、软件与终端用户。采用统一的 pipeline 式 API（loaddata/prepdata/embed/predict/evaluate/interpret/pipeline），当前聚焦图、图像与视频的多模态学习与迁移学习，配套深度学习与降维模型。设计遵循 green ML 的减少重复、复用资源、跨领域回收模型原则。支持 Python 3.11/3.12 与 PyTorch <2.16，可从 PyPI 安装；提供教程、示例与 Jupyter/Colab/Binder 笔记本。
+PyKale 是 PyTorch 生态中的 Python 库，定位为降低跨学科研究的机器学习使用门槛，聚焦图、图像、视频的多模态学习与迁移学习，支持深度学习与降维模型。核心机制是统一的 pipeline 式 API（loaddata/prepdata/embed/predict/evaluate/interpret/pipeline 七模块），宣称遵循减少冗余、复用资源、跨领域回收模型的绿色机器学习原则。需自行安装匹配硬件的 PyTorch；提供示例、Jupyter/Colab/Binder 教程，并附 CIKM2022 引用条目。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ PyKale 是 PyTorch 生态中的库，目标是让跨学科研究者更易使用�
 
 ## 能力要点
 
-- 统一的 pipeline 式 API：数据加载、预处理、嵌入、预测、评估、解释
+- 统一的 pipeline 式 API：loaddata→prepdata→embed→predict→evaluate→interpret
 - 聚焦图、图像、视频的多模态学习与迁移学习
-- 被 PyTorch Landscape 列于 Multimodal 类别
-- 提供交互式 Jupyter 教程，可经 Colab/Binder 打开
+- 列入 PyTorch Landscape 的 Multimodal 分类
+- 提供示例、交互式 Jupyter notebook 教程与 Colab/Binder 入口
 
 ## 适用场景
 
-- 在生物信息学、医学影像等跨学科领域做多模态预测任务
-- 构建可复用的机器学习工作流与部署系统
-- 迁移学习/域适应研究
-- 图数据分析与图像视频识别实验
+- 在生物信息学、医学影像等跨学科任务中搭建多模态预测流程
+- 做图分析、图像/视频识别或领域自适应研究
+- 复用标准化 pipeline 快速开展可解释的预测实验
 
 ## 场景标签
 
-`科研工具` `多模态` `微调` · 领域:学习与行业
+`科研工具` `多模态` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L22: PyKale is a library in the PyTorch ecosystem aiming to make machine learning more accessible to interdisciplinary r
-> L26: PyKale enforces *standardization* and *minimalism*, via green machine learning concepts of *reducing* repetitions a
+> L34: #### Pipeline-based API
+> L52: PyKale supports Python 3.11, 3.12 or 3.13 and PyTorch <2.16. Before installing `pykale`, we suggest you to first in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pykale/pykale 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-13"]
     y-axis "stars" 492 --> 495
     line [493, 494, 493, 493]
 ```
 
-2026-11-13 493 → 2026-12-12 493（+0）
+2026-11-14 493 → 2026-12-13 493（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0b2911e1f050` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `16a1e014fd11` · [字段定义](../../DATASET.md)*

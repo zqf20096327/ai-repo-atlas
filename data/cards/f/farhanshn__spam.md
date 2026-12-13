@@ -41,6 +41,18 @@
 > L50: - Logistic Regression
 > L105: *This project is part of my Machine Learning learning journey.*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "farhanshn/spam 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-12 116 → 2026-12-13 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6ccc4a734ae5` · [字段定义](../../DATASET.md)*

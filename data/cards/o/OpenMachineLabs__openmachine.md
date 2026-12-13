@@ -45,13 +45,13 @@ OpenMachine 是面向 AI 编码/ML agent 的跨机器记忆与技能共享基础
 
 ```mermaid
 xychart-beta
-    title "OpenMachineLabs/openmachine 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 51 --> 55
-    line [52, 54]
+    title "OpenMachineLabs/openmachine 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 51 --> 56
+    line [52, 54, 55]
 ```
 
-2026-12-10 52 → 2026-12-12 54（+2）
+2026-12-10 52 → 2026-12-13 55（+3）
 
 
 ---

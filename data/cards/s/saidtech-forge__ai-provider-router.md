@@ -41,6 +41,18 @@
 > L7: `http://127.0.0.1:8787`; the router picks the account that serves the model, swaps on limits,
 > L29: The router keeps a list of accounts, what each lists, its limits and its state. For every request
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saidtech-forge/ai-provider-router 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2803140818dd` · [字段定义](../../DATASET.md)*

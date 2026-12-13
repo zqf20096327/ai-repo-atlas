@@ -2,9 +2,9 @@
 
 ⭐ 469 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**给编码 agent 编排持久化工作流的 TypeScript 引擎**
+**面向开发者的持久化 TypeScript 编码 agent 工作流引擎**
 
-基于 Effect 4 的持久化 TypeScript 工作流引擎，用于编排编码 agent：先以纯 schema 声明生成可打印的步骤图再执行；步骤以读取内容（SHA-256 文件摘要、幂等键、实现版本声明）识别，输入不变时跨运行复用已完成步骤，修改流程或上游重跑可保留缓存。附带 smithers-ci 读取既有 GitHub Actions YAML 做增量回放缓存，并在隔离沙箱中校验缓存与基线一致性。需要 Node.js 22.19+，经认证的平台为 Linux。
+基于 Effect 4 的持久化工作流引擎：以类型化 flow 定义编码 agent 流程，先在内存中构建可打印的步骤图再执行；步骤通过 idempotencyKey、fileBoundary 哈希与 implementationVersion 标识，上游输出字节未变时复用已完成步骤而非重跑。提供 smthrs CLI、@smthrs/* SDK、smithers-ci 增量 CI 工具（bubblewrap 隔离回放校验），支持 Node.js 22.19+，库从 npm 安装，许可为 MIT。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 步骤按输入字节哈希识别，改流程可复用已完成步骤
-- 执行前在内存构建可打印的步骤计划图
-- smithers-ci 读取现有 GitHub Actions YAML 并在隔离副本回放校验缓存一致性
-- 提供 smthrs CLI、@smthrs/* Effect SDK 与 Smithers Cloud
+- 步骤按读取内容的哈希标识，输入不变时复用已完成步骤
+- Flow.make 先构建步骤图并打印，再执行
+- smithers-ci 读取现有 GitHub Actions YAML 并回放校验缓存正确性
+- 支持通过 BYOA MCP 附加 Claude Code、Codex、Cursor 等 agent
 
 ## 适用场景
 
-- 把 issue 交给编码 agent 流程产出可审查的代码变更
-- 为 agent 流程构建带步骤级缓存的快速 CI
-- 在崩溃恢复或流程调整后避免从头重跑 agent 步骤
+- 把 issue 转为带测试的代码变更供人工审查
+- 为编码 agent 流程提供崩溃后可续跑的持久化执行
+- 为含 agent 步骤的仓库做增量 CI 缓存回放校验
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "smithersai/smithers 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12"]
+    title "smithersai/smithers 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13"]
     y-axis "stars" 447 --> 471
-    line [449, 450, 451, 450, 451, 452, 454, 460, 468, 469]
+    line [449, 450, 451, 450, 451, 452, 454, 460, 468, 469, 469]
 ```
 
-2026-11-13 449 → 2026-12-12 469（+20）
+2026-11-14 449 → 2026-12-13 469（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fca7c8b08430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `4312d2da01f6` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "mgroncki/IPythonScripts 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 180 --> 183
-    line [181, 182, 182]
+    title "mgroncki/IPythonScripts 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
 ```
 
-2026-11-13 181 → 2026-12-12 182（+1）
+2026-11-14 182 → 2026-12-13 182（+0）
 
 
 ---

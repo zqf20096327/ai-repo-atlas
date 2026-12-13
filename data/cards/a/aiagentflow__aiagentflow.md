@@ -46,12 +46,12 @@ Node.js 编写的 CLI 工具，在用户代码库上运行一组分工 AI agent�
 ```mermaid
 xychart-beta
     title "aiagentflow/aiagentflow 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-13 44 → 2026-12-12 44（+0）
+2026-11-14 44 → 2026-12-13 44（+0）
 
 
 ---

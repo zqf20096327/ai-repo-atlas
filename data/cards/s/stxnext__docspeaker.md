@@ -41,6 +41,18 @@ DocSpeaker 是一个模块化 RAG 平台，将 Parsing、Chunking、Retrieval、
 > L22: with local LLMs (Ollama / DeepSeek R1, Bielik) and cloud providers. All LLM and embedding traffic
 > L24: control-plane layer. Production deployment runs as a Docker Compose stack of microservices.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stxnext/docspeaker 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 8 --> 13
+    line [9, 12]
+```
+
+2026-12-12 9 → 2026-12-13 12（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `abeb878926a9` · [字段定义](../../DATASET.md)*

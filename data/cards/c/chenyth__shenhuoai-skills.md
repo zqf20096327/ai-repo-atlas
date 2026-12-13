@@ -41,6 +41,18 @@
 > L9: - 根据设计需求匹配合适的神火 AI 虚拟设计师，也可按公开名称、ID 或擅长方向选择特定设计师。
 > L19: - 使用支持 Agent Skills 规范的 Agent 软件。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenyth/shenhuoai-skills 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2e2ffe9f9d4d` · [字段定义](../../DATASET.md)*

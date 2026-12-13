@@ -45,13 +45,13 @@ TESS 是论文《From Text to Forecasts》的官方实现，将新闻、天气�
 
 ```mermaid
 xychart-beta
-    title "olivia3395/TESS 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 14 --> 17
-    line [15, 16]
+    title "olivia3395/TESS 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 14 --> 23
+    line [15, 16, 22]
 ```
 
-2026-12-10 15 → 2026-12-12 16（+1）
+2026-12-10 15 → 2026-12-13 22（+7）
 
 
 ---

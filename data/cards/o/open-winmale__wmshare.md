@@ -42,6 +42,18 @@ wmshare 是开放平台 winmale.com 的官方 Python SDK，提供 36 个数据�
 > L16: - **AI 亲和**：机器可读目录 + llms.txt + MCP server + Agent 技能，AI 可直接引用
 > L221: - **先查目录再写代码**：`python3 -c "import wmshare; print(wmshare.load().search('股息'))"`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-winmale/wmshare 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-12 46 → 2026-12-13 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b30818438090` · [字段定义](../../DATASET.md)*

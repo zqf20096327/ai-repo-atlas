@@ -2,9 +2,9 @@
 
 ⭐ 250 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ayushh0110/ScreenMind) · [官网](https://screenmind.space/) · 个人维护
 
-**本地屏幕记忆工具：截图分析、可搜索历史与对话**
+**本地屏幕记忆工具：截图分析+可搜索对话**
 
-持续捕获屏幕内容，用本地运行的 Gemma 4 多模态模型生成结构化分析（应用识别、活动分类、场景描述、布局区域），构建可语义与关键词混合检索的屏幕历史，并支持 RAG 对话、语音备忘与会议转写。模型经 llama.cpp 生态的 llama-server 运行，全部推理在本机完成，截图以 AES 加密存储并提供敏感信息自动脱敏、无痕模式与自动保留期删除。首次启动时自动下载 AI 依赖包与 llama-server，通过内置 Model Hub 下载 GGUF 模型。提供 MCP Server 将屏幕历史暴露给 Claude Desktop、Cursor、VS Code。
+持续捕获屏幕截图并用本地多模态模型（Gemma 4，经 llama-server 运行）分析内容，构建可搜索的屏幕历史记忆；支持内容变化触发的智能捕获、语义+关键词混合搜索、对话式 RAG 问答、语音备忘录与会议转录、每日摘要及 Markdown/Python 自动化 Agent。数据全部本地处理，提供 AES 加密、敏感信息自动脱敏、PIN 锁与保留期清理。经 pip 安装，支持 Windows/macOS/Linux，要求 Python 3.10+，推荐 4GB+ VRAM GPU（可纯 CPU）。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单模型（Gemma 4 E2B/E4B/12B）覆盖视觉分析、音频转写与推理
-- 内容变化触发的智能捕获，带 pHash 缓存与重负载应用自动暂停
-- 语义（MiniLM）+ FTS5 关键词混合搜索与对话式 RAG
-- MCP Server 可对接 Claude Desktop、Cursor、VS Code
+- 截图经 Gemma 4 视觉分析生成结构化 JSON（应用、活动类别、场景描述、布局区域）
+- 混合搜索：MiniLM 语义嵌入 + FTS5 关键词，支持对话式 RAG 追问
+- 语音备忘录与会议转录由 Gemma 4 音频编码器本地完成
+- MCP Server 暴露屏幕历史给 Claude Desktop/Cursor/VS Code，Obsidian/Notion 同步
 
 ## 适用场景
 
-- 回顾一天中看过或用过的屏幕内容
-- 直接询问屏幕历史中的具体信息（如某条消息内容）
-- 录制并转写会议，生成结构化摘要
-- 通过 MCP 让编辑器/助手读取屏幕历史
+- 回顾并搜索我过去看过的屏幕内容
+- 对会议录音生成结构化摘要
+- 在本地构建基于屏幕历史的自动化 Agent
 
 ## 场景标签
 
-`RAG` `语音识别` `知识库管理` · 领域:知识与检索
+`RAG` `多模态` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **Captures your screen → Analyzes with Gemma 4 → Builds a searchable AI memory**
 > L39: - **💬 Chat with Memory** — Conversational RAG with follow-up support. Ask "what did Alex say on Discord?" → get the
-> L195: - Auto-detect your GPU and download `llama-server` if not found (CUDA/CPU auto-selected)
+> L58: - **100% Local** — All data stays on your machine. No telemetry. Ever. The network is only used to download llama-s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ayushh0110/ScreenMind 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 247 --> 252
-    line [248, 249, 250, 251, 250, 251, 250]
+    x-axis ["2026-11-14", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 248 --> 252
+    line [249, 250, 251, 250, 251, 250, 250]
 ```
 
-2026-11-13 248 → 2026-12-12 250（+2）
+2026-11-14 249 → 2026-12-13 250（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `8841a900593b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `26e81675f29d` · [字段定义](../../DATASET.md)*

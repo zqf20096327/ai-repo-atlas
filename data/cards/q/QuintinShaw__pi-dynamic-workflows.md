@@ -2,9 +2,9 @@
 
 ⭐ 622 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/QuintinShaw/pi-dynamic-workflows) · [官网](https://quintinshaw.github.io/pi-dynamic-workflows/) · 个人维护
 
-**Pi 编码 agent 的动态多子代理编排扩展包**
+**给 Pi 编码代理增加多子代理动态编排工作流的扩展包**
 
-面向 Pi 编码代理的扩展：将一个提示编译为确定性的 JavaScript 编排脚本，向最多 16 个并发子代理分发任务，按 small/medium/big 分层或指定 provider/model 路由，支持 git worktree 分支隔离、中断后按日志回放已完成的 agent、逐会话 token 与成本核算，并提供 /workflows 交互面板、关键词触发、5 个内置工作流（/deep-research、/code-review 等）与 /ultracode 常驻模式。通过 npm 以 pi-package 形式安装。
+面向 Pi 编码代理的扩展包：把一个请求转成 JavaScript 编排脚本，通过 agent/parallel/pipeline/phase 等运行时函数将任务分发到隔离的子代理会话，支持按 small/medium/big 分层或指定 provider/model 路由、git worktree 隔离、日志化断点续跑与 token/成本统计。提供 /workflows 交互导航、5 个内置工作流（deep-research、code-review 等）、关键词触发与 /ultracode 常开模式。通过 npm 安装，需在 Pi 环境中运行。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- agent()/parallel()/pipeline() 等 20 余个编排 API 生成确定性 JS 脚本
-- 日志化 resume：编辑脚本后未变更的 agent 调用从缓存回放
-- git worktree 隔离与逐会话 token/成本计量
-- /workflows TUI、关键词触发与 5 个内置工作流模式
+- JavaScript 编排脚本：agent/parallel/pipeline/verify/judgePanel 等运行时函数
+- 最多 16 并发/1000 总量子代理，支持 git worktree 分支隔离
+- 日志化断点续跑（prefix 与 replay-completed 两种恢复模式）
+- 逐会话记录真实 token 与成本，支持 run/phase/agent 预算
 
 ## 适用场景
 
-- 对整个代码库做权限缺失等审计类大范围检查
-- 多视角代码评审与大型重构
-- 带来源核查的研究问题检索
-- 中断后按预算恢复续跑长任务编排
+- 对整个代码库的路由做缺失鉴权检查等范围较大的审计
+- 多视角代码评审与对抗式评审
+- 大型重构拆分给并行子代理执行
+- 带来源核验与引用的深度研究
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` `科研工具` · 领域:Agent 开发
+`多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: pi-dynamic-workflows turns one prompt into a routed, resumable, cross-checked fleet of Pi subagents
 > L11: Turn one request into a JavaScript orchestration script that fans work out across isolated subagents, routes each t
-> L53: - **Per-agent model routing** — use `small`, `medium`, or `big` tiers, or choose an exact provider/model and thinki
+> L20: pi install npm:@quintinshaw/pi-dynamic-workflows
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "QuintinShaw/pi-dynamic-workflows 星数(近 20 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 593 --> 623
-    line [595, 596, 597, 596, 597, 595, 596, 602, 604, 605, 606, 605, 608, 611, 612, 611, 612, 615, 619, 621]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 593 --> 624
+    line [596, 597, 596, 597, 595, 596, 602, 604, 605, 606, 605, 608, 611, 612, 611, 612, 615, 619, 621, 622]
 ```
 
-2026-11-13 595 → 2026-12-12 621（+26）
+2026-11-14 596 → 2026-12-13 622（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `31714cd919b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1c489db3fb5f` · [字段定义](../../DATASET.md)*

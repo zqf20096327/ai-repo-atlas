@@ -44,13 +44,13 @@ Agent Skills 格式的技能：宿主 agent（如 Claude Code）写任务简报�
 
 ```mermaid
 xychart-beta
-    title "realspqrk/harness-subagent 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "realspqrk/harness-subagent 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-11-13 18 → 2026-12-12 19（+1）
+2026-11-14 18 → 2026-12-13 19（+1）
 
 
 ---

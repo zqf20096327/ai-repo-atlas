@@ -2,9 +2,9 @@
 
 ⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**自 2018 年维护的 Kubernetes 与云原生/AI 资源策展档案**
+**Kubernetes 与云原生资源的 AI 辅助策展档案库**
 
-一个覆盖 Kubernetes、云原生与 Agentic AI 生态的策展型清单仓库，收录 21,786+ 技术链接，分布于 193 个 Markdown 页面与 162+ 个专题分类。采用双版本结构：V1 详尽档案与 V2 经 AI 评分（Impact ≥ 3.5）筛选的精选门户；自 2026 年起由 Python 3.11 编写的 agentic 引擎（基于 Google Gemini 与 MCP）通过 GitHub Actions 自动抓取、评分、分类与链接健康检查。内容以英文为主，另含西班牙语等翻译资源与 YouTube 系列短视频。
+自 2018 年起持续维护的 Kubernetes/云原生/Agentic AI 资源清单，现由基于 Google Gemini 与 MCP 的自动化策展引擎驱动：按 GitHub Actions 调度执行链接健康检查、AI 评分分类、许可证合规监控与去重。组织为双版本：V1 档案含 18,600+ 链接、162 个分类页面；V2 门户为 AI 评分（Impact ≥ 3.5）后的精选内容，另含视频学习中心与 Python 3.11+ 源码目录。面向需要查找云原生技术资料的工程师。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 21,786+ 条技术链接，覆盖 162+ 专题分类，Kubernetes 相关占 2,000+ 条
-- V1 详尽档案与 V2 AI 评分精选门户的双版本结构
-- 基于 Google Gemini 与 MCP 的自动策展引擎，由 GitHub Actions 调度运行
-- 自动化的链接健康检查、许可合规监控与失效资源抢救流程
+- 21,862+ 条技术资源链接，193 个分类页面（截至 README 声明的统计日期）
+- 基于 GitHub Actions 调度的自动健康检查与 AI 评分策展管线
+- 许可证合规监控：转向限制性许可的资源自动标记
+- V1 全量档案与 V2 精选门户的双版本组织
 
 ## 适用场景
 
-- 查找 Kubernetes 与云原生领域各专题的学习与参考资料
-- 按类别浏览 AWS/Azure/GCP 等云平台的工具与实践资源
-- 跟踪 AI Agents、MCP 等新兴方向的生态资源
+- 查找 Kubernetes 及云原生领域的分类技术资料
+- 按 AI 评分与成熟度标记快速筛选工具参考
+- 跟踪生态内资源的许可证变更与维护状态
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
-> L83: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
+> L33: |**Production Decisions & Rapid Curation**|**V2: Agentic Elite Portal**|`v2-docs/`|AI-scored (Impact ≥ 3.5), dedupl
+> L200: |**Intelligence**|Google Gemini (Multi-model)|Resource evaluation, scoring, and classification.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nubenetes/awesome-kubernetes 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-13"]
     y-axis "stars" 674 --> 678
     line [676, 675, 676, 677, 677]
 ```
 
-2026-11-13 676 → 2026-12-12 677（+1）
+2026-11-14 676 → 2026-12-13 677（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `9f538020d611` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3a755c98806a` · [字段定义](../../DATASET.md)*

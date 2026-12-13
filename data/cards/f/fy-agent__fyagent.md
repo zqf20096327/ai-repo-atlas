@@ -2,9 +2,9 @@
 
 ⭐ 218 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/fy-agent/fyagent) · [官网](https://github.com/fy-agent/fyagent/releases/latest) · 组织维护 · 中文 README
 
-**本地桌面应用：集中管理各 AI 编码工具的模型、账号与配置**
+**集中管理本机 AI 工具配置的桌面控制中心**
 
-面向使用 AI Agent、AI Worker 和智能助手的用户，把多个 AI 桌面/CLI 软件（QoderWork CN、TRAE Work CN、Codex、Claude Code、OpenCode 等）的模型与 Provider 设置、账号认证、Skills、MCP 服务、提示词和长期记忆集中到一个本地桌面应用管理，写入前可预览变更。工作数据默认保存在本机 ~/.fyagent。提供 Windows（NSIS）与 macOS 安装包，macOS 构建经 Apple 公证；为源码可用软件，自有组件采用 PolyForm Noncommercial 许可证，商业使用须书面授权。项目自称仍在持续开发。
+本地桌面应用，把散落在多个 AI 软件中的模型与 Provider 设置、AI 账号认证、Skills、MCP 服务、提示词和长期记忆集中管理：扫描本机已安装的 AI 软件，提供安装、更新、启动入口；写入前预览变更并在保存后检查结果。数据默认保存在本机 ~/.fyagent。提供 Windows/macOS 安装包，macOS 经 Apple 签名公证，Windows 安装包尚未 Authenticode 签名。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 扫描并管理 7 种 AI 软件的模型/Provider/认证配置
-- Skills 安装与分配、MCP 服务管理、提示词与长期记忆编辑
-- 写入前预览变更，工作数据保存在本机 ~/.fyagent
-- macOS 构建经 Apple Developer ID 签名与公证，发布附校验和与构建证明
+- 扫描并管理多个 AI 软件（Claude Code、Codex、OpenCode 等）的配置入口
+- 模型与 Provider 设置写入前预览变更、保存后检查结果
+- Skills/MCP 统一安装、导入并分配给支持的软件
+- 管理 OpenClaw 与 Hermes 的提示词和长期记忆文件
 
 ## 适用场景
 
-- 在一处查看和修改多个 AI 编码工具的模型与账号设置
-- 为不同 AI 软件安装和分配 Skills 与 MCP 服务
-- 管理 Claude Code/OpenClaw 等工具的提示词与长期记忆
-- 检查本机 AI 软件的安装与连接状态
+- 在一处管理本机多个 AI 编码工具的模型与账号配置
+- 为多个 AI 软件统一下发 Skills 和 MCP 服务
+- 集中编辑各 AI 工具的系统提示词与记忆文件
+- 安装前用校验和与构建证明核对安装包完整性
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:AI 工具链/配置管理
 
 ## 证据(README 行号)
 
+> L17: ## AI 时代的个人智能控制中心
 > L19: FyAgent 面向正在使用 AI Agent、AI Worker 和智能助手的人。它把模型从哪里来、能连接哪些工具、会哪些技能、遵循什么指令、保存怎样的配置，集中到一个本地桌面应用里。
 > L29: |AI 软件配置|扫描 QoderWork CN、TRAE Work CN、WorkBuddy、Grok Build、Codex、Claude Code 和 OpenCode；在支持时提供安装、更新、启动、认证和资源分配入口|
-> L32: |模型管理|为上述软件查看或修改模型与 Provider 设置；写入前预览变更，并在保存后检查结果|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fy-agent/fyagent 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
     y-axis "stars" 217 --> 220
-    line [218, 219, 219]
+    line [218, 219, 218]
 ```
 
-2026-11-13 218 → 2026-12-12 219（+1）
+2026-11-14 218 → 2026-12-13 218（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2f030e56b87e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `dc24acbf91c3` · [字段定义](../../DATASET.md)*

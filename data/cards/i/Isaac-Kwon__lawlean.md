@@ -42,6 +42,18 @@
 > L18: - **Order:** clone sources → 19 rule-based stages (01–03g, 06 collect, 07 dashboards) → LLM batch (04) → conflict r
 > L59: `server/` has scripts to tune Ollama or switch to vLLM (OpenAI-compatible, `LAWLEAN_BACKEND=openai`). See server/RE
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Isaac-Kwon/lawlean 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-12 11 → 2026-12-13 14（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `73ec503f93f2` · [字段定义](../../DATASET.md)*

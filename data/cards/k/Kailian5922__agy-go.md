@@ -42,6 +42,18 @@
 > L15: > **English Summary:** **AGY Go** is an unofficial open-source Android client and on-device runtime for Google **An
 > L48:  - **默认原生模式**：直接拉取并校验（SHA-512）Google 官方发布的 Android 原生 Bionic `agy` 二进制，由 Android 前台服务（`AgyService`）托管 `agy acp` 并通过
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kailian5922/agy-go 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-12 3 → 2026-12-13 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6034cb9e940c` · [字段定义](../../DATASET.md)*

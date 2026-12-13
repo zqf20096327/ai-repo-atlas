@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CombineProsecutor/free-ai-api-proxy 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-28", "2026-12-05", "2026-12-12"]
+    title "CombineProsecutor/free-ai-api-proxy 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-13"]
     y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12]
+    line [9, 10, 11, 12, 12]
 ```
 
-2026-11-13 9 → 2026-12-12 12（+3）
+2026-11-14 9 → 2026-12-13 12（+3）
 
 
 ---

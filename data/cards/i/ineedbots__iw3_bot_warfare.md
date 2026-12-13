@@ -40,6 +40,18 @@ Bot Warfare 是面向 CoD4x 项目的 GSC 模组，目标是为 CoD4 多人游�
 > L4: Bot Warfare is a GSC mod for the CoD4x project.
 > L6: It aims to add playable AI to the multiplayer games of CoD4.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ineedbots/iw3_bot_warfare 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
+```
+
+2026-12-12 81 → 2026-12-13 81（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d6c6fd048f85` · [字段定义](../../DATASET.md)*

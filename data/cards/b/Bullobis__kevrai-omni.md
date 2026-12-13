@@ -44,13 +44,13 @@ Electron + 原生 JS 前端搭配本地 FastAPI Python sidecar 的桌面应用�
 
 ```mermaid
 xychart-beta
-    title "Bullobis/kevrai-omni 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-03", "2026-12-12"]
+    title "Bullobis/kevrai-omni 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 17, 17]
+    line [18, 17, 17]
 ```
 
-2026-11-13 17 → 2026-12-12 17（+0）
+2026-11-14 18 → 2026-12-13 17（-1）
 
 
 ---

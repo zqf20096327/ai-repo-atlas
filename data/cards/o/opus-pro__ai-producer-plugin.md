@@ -46,12 +46,12 @@ OpusClip 官方发布的 MCP 插件，让 ChatGPT、Codex、Claude Code、Claude
 ```mermaid
 xychart-beta
     title "opus-pro/ai-producer-plugin 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-23", "2026-11-07"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-10-18", "2026-10-23", "2026-12-13"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 10]
 ```
 
-2026-10-18 5 → 2026-11-07 6（+1）
+2026-10-18 5 → 2026-12-13 10（+5）
 
 
 ---

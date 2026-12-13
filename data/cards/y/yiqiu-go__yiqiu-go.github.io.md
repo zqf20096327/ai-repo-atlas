@@ -45,12 +45,12 @@ Windows/macOS 桌面应用（Tauri 2）：加载棋谱或手动摆棋，由本�
 ```mermaid
 xychart-beta
     title "yiqiu-go/yiqiu-go.github.io 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-12 3（+0）
+2026-12-09 3 → 2026-12-13 4（+1）
 
 
 ---

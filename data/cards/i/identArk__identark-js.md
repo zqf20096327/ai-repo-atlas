@@ -46,12 +46,12 @@ IdentArk AgentGateway 的 TypeScript SDK，供构建不持有密钥、不维护�
 ```mermaid
 xychart-beta
     title "identArk/identark-js 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-13 27 → 2026-12-12 28（+1）
+2026-11-14 27 → 2026-12-13 28（+1）
 
 
 ---

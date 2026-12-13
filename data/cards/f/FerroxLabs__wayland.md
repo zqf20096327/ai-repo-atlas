@@ -2,15 +2,15 @@
 
 ⭐ 622 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/FerroxLabs/wayland) · [官网](https://getwayland.com) · 组织维护
 
-**本地优先的桌面 AI agent，统一驱动各 AI CLI 协同完成整项工作**
+**本地优先的桌面 AI agent 指挥中心，统一驱动机器上的各 AI CLI**
 
-Rust/Electron 桌面应用，含内置 Fuigo 引擎：以单一命令中心驱动 Claude Code、Codex、Gemini、Qwen、Goose 等 AI CLI，密钥与文件留在本机。提供 Cowork 协作模式（文件读写、Bash 等内置工具、Plan 只读模式）、自组装多 agent 团队、178 个现成工作流、预训练领域专家助手、cron 定时任务、跨会话 SQLite 五分区记忆（工作/情景/语义/程序/用户模型）与 MCP 集成。可选接入 Flux Router 或任意 OpenAI/Anthropic/Gemini/Ollama 密钥，无强制后端。桌面安装包覆盖 macOS/Windows/Linux，另有 npm 包支持 VPS 自托管。
+Wayland 是一个 local-first 的桌面 AI agent 应用（Rust 引擎 + Electron 桌面端），既可独立执行任务，也可从单一界面驱动 Claude Code、Codex、Gemini、Qwen、Goose 等 CLI agent。提供文件读写/Shell 等内置工具、跨 agent 共享的 SQLite 记忆（五个分区）、多 agent 团队协作、177 个工作流、定时任务与 Mission Control 监控面板。支持 MCP 协议接入外部服务，自托管走 npm 包，桌面端提供多平台安装包，许可证为 AGPL-3.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,40 @@ Rust/Electron 桌面应用，含内置 Fuigo 引擎：以单一命令中心驱�
 
 ## 能力要点
 
-- 统一驱动 Claude Code、Codex、Gemini、Qwen、Goose 等十余个 AI CLI
-- Cowork 模式含 Read/Write/Edit/Bash/Grep/Glob 内置工具与 Plan 只读模式
-- SQLite 五分区跨会话持久记忆，分 session/project/global 三层
-- 178 个现成工作流、预训练专家助手与自组装多 agent 团队、cron 定时调度
+- 单一指挥中心驱动 Claude Code、Codex、Gemini、Qwen、Goose 等多个 AI CLI
+- 跨会话持久记忆：五个 SQLite 分区（工作/情景/语义/程序/用户画像）
+- 自然语言组建多 agent 团队，在共享 blackboard 上协作
+- 支持通过 stdio/SSE/streamable-HTTP 添加任意 MCP server
 
 ## 适用场景
 
-- 用单个本地命令中心替代在多个 AI CLI 之间切换
-- 让多 agent 团队协作完成跨多周的项目并保持跨会话记忆
-- 通过 MCP 连接 Gmail/Slack/Asana 等工具让 agent 代为操作
-- 在 VPS 上自托管 24/7 运行的 agent 并从手机访问
+- 在一个界面里统一管理我已订阅的多个 AI CLI 工具
+- 把跨数周的项目文件、对话和记忆放在一处持续推进
+- 用定时任务让 agent 在我离开时自动完成周期性工作
+- 在 VPS 上自托管一个随时在线、手机可访问的 agent
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
+`多智能体` `工作流自动化` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Wayland is a local-first desktop AI agent that runs on your machine and drives Claude Code, Codex, Gemini, Qwen, Go
 > L26: Wayland is the command center for every AI CLI on your machine. It is a full agent in its own right, and it also dr
-> L36: AI finally gets useful when it stops answering one question at a time and starts doing the whole job. That is Cowor
+> L123: Drive Claude Code, Codex, Gemini, Qwen, Goose and a dozen more from a single command center, on your own keys, nev
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FerroxLabs/wayland 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 616 --> 622
-    line [619, 618, 617, 618, 619, 618, 619, 620, 621, 621]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 616 --> 623
+    line [619, 618, 617, 618, 619, 618, 619, 620, 621, 622]
 ```
 
-2026-11-13 619 → 2026-12-12 621（+2）
+2026-11-14 619 → 2026-12-13 622（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `963d77cf4ff7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `da1b181ee50b` · [字段定义](../../DATASET.md)*

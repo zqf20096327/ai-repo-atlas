@@ -41,6 +41,18 @@
 > L21: **ExLlamaV3 via TabbyAPI**, **SGLang**, or **Hugging Face TGI**.
 > L25: Every setting is rated 🟢 / 🟡 / 🔴 (green / yellow / red) **against your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jimdawdy-hub/Local-LLM-Launcher-GUI 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-12 51 → 2026-12-13 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `5c9e00b754ba` · [字段定义](../../DATASET.md)*

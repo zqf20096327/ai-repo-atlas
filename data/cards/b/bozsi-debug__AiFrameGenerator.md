@@ -42,6 +42,18 @@
 > L13: - **TensorRT or DirectML.** NVIDIA RTX cards run the network with TensorRT after a one-click download from NVIDIA. 
 > L22: 1. Download `AIVideoFrameGeneration-portable.zip` from the releases and extract the whole file to a normal folder.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bozsi-debug/AiFrameGenerator 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 18 --> 50
+    line [20, 48]
+```
+
+2026-12-12 20 → 2026-12-13 48（+28）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ff7cb6213d4b` · [字段定义](../../DATASET.md)*

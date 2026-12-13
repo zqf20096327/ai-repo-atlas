@@ -2,9 +2,9 @@
 
 ⭐ 217 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drajb/whisper-local) · [官网](https://gekro.com) · 个人维护
 
-**Windows/macOS 全离线语音听写工具：按键说话即出文字**
+**为 Windows/macOS 用户提供完全离线的本地语音听写工具**
 
-基于 faster-whisper（CTranslate2）的桌面听写应用：全局按键说话、自动粘贴到光标处，支持语音命令、内联标点口述、写作风格、片段（snippets）、逐词纠错词典、翻译模式与按应用规则。音频全程不离开本机，无账号与订阅；首次启动下载约 141 MB 模型后离线运行。Windows 提供独立 exe（含构建溯源证明），也可 pipx/pip 安装。AI 改写与清理功能依赖本地 Ollama，默认关闭。
+基于 faster-whisper（CTranslate2）构建的开源 AI 听写工具，按住快捷键说话，文字直接出现在光标处，运行于本地不联网。功能包括全局按住说话热键、语音命令、文本改写转换、多语言自动检测、录音文件转录（输出文本/Markdown/SRT/VTT）、GPU 加速（NVIDIA/AMD/Intel）与 CPU 运行。首次启动需下载 141 MB 模型，之后完全离线。提供 Windows 安装包，macOS 与两种平台均可通过 pipx 安装。MIT 许可，个人开发者维护的社区工具，无支持 SLA。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 全局 push-to-talk 热键，在任何应用的光标处输出转写文本
-- 基于 faster-whisper 的本地转写，支持 NVIDIA CUDA 与 AMD ROCm 加速
-- 本地 Ollama 实现文本改写与可选的转写清理（默认关闭）
-- 本地 OpenAI 兼容 API（localhost:7777 /v1/audio/transcriptions）
+- 按住说话热键 + 预录缓冲，任意应用中光标处输出文字
+- 完全本地运行，无网络调用，无账号/API key/遥测
+- 本地 Ollama 改写文本与可选 LLM 清理（默认关闭）
+- 录音文件离线转录为文本/Markdown/SRT/VTT 字幕
 
 ## 适用场景
 
-- 在聊天、编辑器、终端等任意应用中语音输入文字
-- 离线或隔离网络环境下进行语音转写
-- 会议或视频中把系统声音转成文字（实验性，Windows）
+- 不想把语音上传云端时在任何应用里进行语音输入
+- 离线转录会议、访谈和语音备忘录
+- 用语音命令触发快捷键或运行 shell 命令
+- 隐私敏感场景下的无障碍语音打字
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L32: Whisper Local is a **free, open-source, fully offline alternative to Wispr Flow, Dragon, and Otter** for power user
-> L92: - 🤖 **AI rephrase** — dedicated `Ctrl+Shift+Win` hotkey: select text, hold, speak your instruction, release — local
+> L3: ### Free, Open-Source, **100% Offline** AI Dictation for Windows & macOS
+> L33: Whisper Local is a **free, open-source, fully offline alternative to Wispr Flow, Dragon, and Otter** for power user
+> L76: - 🎧 **Transcribe recordings** — meetings, interviews and voice memos (mp3, m4a, wav, mp4, mov and more) to text, Ma
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "drajb/whisper-local 星数(近 21 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 180 --> 219
-    line [183, 188, 189, 190, 193, 195, 196, 197, 199, 202, 204, 206, 207, 209, 208, 210, 211, 212, 213, 215, 216]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 186 --> 219
+    line [188, 189, 190, 193, 195, 196, 197, 199, 202, 204, 206, 207, 209, 208, 210, 211, 212, 213, 215, 216, 217]
 ```
 
-2026-11-13 183 → 2026-12-12 216（+33）
+2026-11-14 188 → 2026-12-13 217（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2e8fb3ac09b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `42fa95fae942` · [字段定义](../../DATASET.md)*

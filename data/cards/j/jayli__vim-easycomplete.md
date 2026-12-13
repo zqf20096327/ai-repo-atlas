@@ -2,9 +2,9 @@
 
 ⭐ 434 · Vim Script · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jayli/vim-easycomplete) · [官网](https://github.com/jayli/vim-easycomplete/wiki) · 个人维护 · 中文 README
 
-**Vim/Neovim 开箱即用代码补全插件，含 LSP 与 Tabnine AI 补全**
+**给 Vim/Neovim 用户的开箱即用代码补全插件，集成 LSP 与 Tabnine**
 
-面向 vim/nvim 用户的补全插件：兼容 Vim（vimscript）与 Neovim（lua），macOS 上提供 Rust 编写的高性能模块。功能覆盖 LSP 补全（一条命令安装各语言 LSP server，支持 20+ 语言）、关键词/路径/片段/命令行补全、诊断跳转、重命名等。AI 部分：内置 Tabnine 补全（含 inline suggestion，可免 APIKey 使用），并说明可与 copilot.nvim 配合使用。无需安装 Node 及一堆 Node 模块即可运行。
+面向 vim/nvim 的补全插件，宣称 Linux/macOS 上开箱即用，vim 侧以 vimscript 实现保证兼容性、nvim 侧以 lua 实现并带 Rust 性能模式。提供完整 LSP 支持、一键安装各语言 LSP Server（`:InstallLspServer`，也可经 mason.nvim）、路径/关键字/片段/cmdline 补全、诊断跳转与定义跳转等。AI 部分为集成的 Tabnine 补全与行内建议（默认开启，可配置关闭），也可搭配 copilot.nvim。各语言 LSP Server 与片段引擎（ultisnips/LuaSnip）需按需另装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Vim/Neovim 双兼容，开箱即用
-- 一条命令安装 LSP server，支持 20+ 编程语言
-- 内置 Tabnine AI 补全（含 inline suggestion，无 APIKey 可用）
-- macOS 提供 Rust 高性能模块，无需 Node 依赖
+- 完整 LSP 支持，一条命令安装对应语言服务器
+- 集成 Tabnine 的 AI 补全与行内建议（nvim）
+- 支持路径、关键字、snippet 与 cmdline 补全，含诊断/定义跳转命令集
+- Rust 实现的性能模式（macOS x86）与 nvim lua 路径
 
 ## 适用场景
 
-- 在 vim/nvim 中获得开箱即用的多语言代码补全
-- 一条命令安装并使用各语言的 LSP server
-- 用 Tabnine 获得 AI 行内补全建议
+- 在 Vim/Neovim 里一站式配置多语言代码补全与诊断
+- 用 Tabnine 在编辑器内获得 AI 行内代码建议
+- 希望通过 mason.nvim 统一管理 LSP 服务器
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L11: Vim-easycomplete is a fast and minimalism style completion plugin for vim/nvim. It aims to be available out of the 
 > L21: - AI coding assistant via tabnine.
+> L275: Vim-easycomplete integrates Tabnine already. Install TabNine: `:InstallLspServer tabnine`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jayli/vim-easycomplete 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
     y-axis "stars" 433 --> 436
     line [435, 434, 434]
 ```
 
-2026-11-13 435 → 2026-12-12 434（-1）
+2026-11-14 435 → 2026-12-13 434（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `dc1d97ab35c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `e64d2403d234` · [字段定义](../../DATASET.md)*

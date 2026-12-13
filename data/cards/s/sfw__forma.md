@@ -41,6 +41,18 @@ Forma 是一个仍在研究原型阶段的编程语言与编译器，围绕'代�
 > L7: Forma asks a concrete question: if software agents generate and revise code faster
 > L11: Version 0.2 explores one answer: a small language with affine ownership,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sfw/forma 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-12 12 → 2026-12-13 13（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `6fcfcc06d229` · [字段定义](../../DATASET.md)*

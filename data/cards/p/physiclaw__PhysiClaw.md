@@ -1,10 +1,10 @@
 # physiclaw/PhysiClaw
 
-⭐ 443 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/physiclaw/PhysiClaw) · [官网](https://physiclaw.ai) · 组织维护 · 中文 README
+⭐ 443 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/physiclaw/PhysiClaw) · [官网](https://physiclaw.ai) · 个人维护 · 中文 README
 
-**用机械臂+摄像头实体操控手机的具身 AI 代理**
+**用机械臂实体操作手机的 AI 代理**
 
-PhysiClaw 是一个具身 AI 代理：通过摄像头读取手机屏幕、用触控笔以物理点击方式操作手机，不依赖 API、OAuth 或 ADB，手机端无需安装任何软件。用户将专用手机上的 WhatsApp 账号加为联系人，用自然语言下达任务（点外卖、购物、叫车、回消息等），代理的运行时循环按计划任务或新消息唤醒，解锁手机执行任务并在涉及支付等操作时暂停确认。代价是速度：每个动作耗时数秒。使用需要 PhysiClaw 硬件（机械臂、触控笔、摄像头）及一部 iPhone；CLI 跨 macOS/Windows/Linux。CAD 与软件均以 MIT 许可。
+PhysiClaw 通过摄像头读取手机屏幕，用实体触控笔完成点击与滑动，无需在手机安装软件、无需 ADB 线缆或应用 OAuth 授权。用户通过 WhatsApp 向它发消息下达任务（点外卖、买菜、叫车、缴费、回消息），运行时在定时任务或新消息亮屏时唤醒代理，敏感操作前要求确认，完成后回复结果并保存记忆。需 PhysiClaw 机械臂、摄像头和一部 iPhone，CLI 支持 macOS/Windows/Linux。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ PhysiClaw 是一个具身 AI 代理：通过摄像头读取手机屏幕、用触
 
 ## 能力要点
 
-- 摄像头读屏+触控笔物理点击，手机端零安装、无 API/ADB 依赖
-- 通过 WhatsApp 用自然语言下达任务，运行时按计划或新消息唤醒执行
-- 涉及支付等关键操作时暂停等待确认
-- MIT 许可，含 CAD-as-code 硬件与代理软件
+- 摄像头观察屏幕+触控笔实体点击滑动，手机端零安装
+- 经 WhatsApp 自然语言下达任务并接收结果
+- 支付等敏感操作前请求确认，任务后保存记忆
+- MIT 许可同时覆盖硬件 CAD 代码与代理软件
 
 ## 适用场景
 
-- 让代理代替我在手机上完成点外卖、买菜、叫车等日常事务
-- 在无公开 API 的封闭 App 上执行自动化操作
-- 通过 WhatsApp 对话远程指挥代理执行定时任务
+- 代为完成无公开 API 的日常手机应用操作
+- 定时或消息触发自动执行外卖、打车、缴费等任务
+- 需要避开应用自动化检测的场景下用实体操作替代注入
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: PhysiClaw watches a phone's screen with a camera and taps it with a stylus,
-> L43: or the screen lights up with a new message. The agent unlocks the phone, reads
+> L3: **An AI agent that physically operates a phone the way you do.**
+> L9: PhysiClaw watches the screen through a camera and uses a stylus to tap and
+> L13: You can ask it to order takeout, shop for groceries, book a ride, pay a bill,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "physiclaw/PhysiClaw 星数(近 13 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 422 --> 443
-    line [423, 424, 426, 429, 431, 433, 435, 436, 437, 439, 440, 441, 442]
+    title "physiclaw/PhysiClaw 星数(近 14 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 421 --> 445
+    line [423, 424, 426, 429, 431, 433, 435, 436, 437, 439, 440, 441, 442, 443]
 ```
 
-2026-11-13 423 → 2026-12-12 442（+19）
+2026-11-14 423 → 2026-12-13 443（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `6f5c6aaf661c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f749e02beff3` · [字段定义](../../DATASET.md)*

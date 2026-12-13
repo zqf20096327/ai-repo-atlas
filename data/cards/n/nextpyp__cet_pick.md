@@ -39,6 +39,18 @@ MiLoPYP 是面向冷冻电子显微镜断层成像（cryo-ET）数据的对比�
 > L3: MiLoPYP is a dataset-specific contrastive learning-based framework that enables two-step fast molecular pattern visu
 > L5: MiLoPYP can be run as a standalone application or through nextPYP (coming soon).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nextpyp/cet_pick 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `ff7030df1662` · [字段定义](../../DATASET.md)*

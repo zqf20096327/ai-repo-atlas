@@ -45,12 +45,12 @@ FisherQuant 是一条自主 AI agent 选股流水线的公开代码与结果仓�
 ```mermaid
 xychart-beta
     title "fisher-admin/stock-report 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-13 12 → 2026-12-12 12（+0）
+2026-11-14 12 → 2026-12-13 12（+0）
 
 
 ---

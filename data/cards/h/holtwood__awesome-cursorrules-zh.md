@@ -43,13 +43,13 @@ Awesome Cursor Rules 的中文本地化版本，收录 132 个 .cursorrules 规�
 
 ```mermaid
 xychart-beta
-    title "holtwood/awesome-cursorrules-zh 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-21", "2026-11-26", "2026-12-12"]
+    title "holtwood/awesome-cursorrules-zh 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-21", "2026-11-26", "2026-12-12", "2026-12-13"]
     y-axis "stars" 241 --> 245
-    line [242, 243, 244, 243]
+    line [242, 243, 244, 243, 243]
 ```
 
-2026-11-13 242 → 2026-12-12 243（+1）
+2026-11-14 242 → 2026-12-13 243（+1）
 
 
 ---

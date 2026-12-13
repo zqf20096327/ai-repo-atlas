@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imohitmayank/a_lazy_data_science_guide 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-11-13 141 → 2026-12-12 141（+0）
+2026-11-14 141 → 2026-12-13 141（+0）
 
 
 ---

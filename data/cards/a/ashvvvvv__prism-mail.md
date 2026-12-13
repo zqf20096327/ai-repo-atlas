@@ -46,12 +46,12 @@ PrismMail 是一套自托管邮件管理系统：在部署 Postfix 与 Dovecot �
 ```mermaid
 xychart-beta
     title "ashvvvvv/prism-mail 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-10", "2026-12-13"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-12-10 25 → 2026-12-12 25（+0）
+2026-12-10 25 → 2026-12-13 26（+1）
 
 
 ---

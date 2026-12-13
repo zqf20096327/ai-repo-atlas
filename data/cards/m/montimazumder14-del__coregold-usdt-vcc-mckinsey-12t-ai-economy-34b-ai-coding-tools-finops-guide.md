@@ -40,6 +40,18 @@
 > L2: 麦肯锡全球研究院最新报告显示，AI 经济蕴含 12 万亿美元潜在价值，2026 年企业向 AI 编程工具投入约 340 亿美元且 AI 原生公司占据 96% 份额——深度拆解研发团队与独立开发者怎么用 CoreGold 虚拟卡 管好
 > L8: 无论是几百人的软件研发中心，还是三五人的独立出海团队，如今工程师的标配已经从单一代码编辑器升级为全栈 AI 编程矩阵：**Cursor / Claude Code 等 AI 原生 IDE 席位 + OpenAI / Anthropi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 32
+    line [5, 30]
+```
+
+2026-12-12 5 → 2026-12-13 30（+25）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `b8d8e038716c` · [字段定义](../../DATASET.md)*

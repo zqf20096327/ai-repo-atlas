@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DIAGNijmegen/pathology-whole-slide-data 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
-    y-axis "stars" 118 --> 120
-    line [119, 119]
+    x-axis ["2026-10-18", "2026-12-13"]
+    y-axis "stars" 118 --> 122
+    line [119, 121]
 ```
 
-2026-10-18 119 → 2026-11-07 119（+0）
+2026-10-18 119 → 2026-12-13 121（+2）
 
 
 ---

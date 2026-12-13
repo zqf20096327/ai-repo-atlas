@@ -47,12 +47,12 @@ Python CLI 工具 localcaption，用 yt-dlp 下载 YouTube/Vimeo/Twitch 等 1000
 ```mermaid
 xychart-beta
     title "jatinkrmalik/localcaption 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-13 17 → 2026-12-12 17（+0）
+2026-11-14 17 → 2026-12-13 17（+0）
 
 
 ---

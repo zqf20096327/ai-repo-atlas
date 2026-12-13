@@ -41,6 +41,18 @@
 > L17: shaft hole no longer fits any movement you own. This skill scales the *body*
 > L88: 3. The edit runs through the bundled scripts or short trimesh/build123d code.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TrillyD13/3d-printing-skill 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 low · 依据 README sha `a782d75a7f34` · [字段定义](../../DATASET.md)*

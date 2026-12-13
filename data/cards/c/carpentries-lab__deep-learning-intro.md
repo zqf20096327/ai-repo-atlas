@@ -44,12 +44,12 @@ The Carpentries Lab 的开源课程仓库，提供用 Python（Keras）讲授深
 ```mermaid
 xychart-beta
     title "carpentries-lab/deep-learning-intro 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-13 40 → 2026-12-12 40（+0）
+2026-11-14 40 → 2026-12-13 40（+0）
 
 
 ---

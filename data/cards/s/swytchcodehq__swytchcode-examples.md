@@ -44,13 +44,13 @@ Swytchcode 官方示例仓库，收录可直接脚手架生成的入门模板与
 
 ```mermaid
 xychart-beta
-    title "swytchcodehq/swytchcode-examples 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    title "swytchcodehq/swytchcode-examples 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-04", "2026-12-12", "2026-12-13"]
     y-axis "stars" 402 --> 406
-    line [405, 404, 403]
+    line [405, 404, 403, 403]
 ```
 
-2026-11-13 405 → 2026-12-12 403（-2）
+2026-11-14 405 → 2026-12-13 403（-2）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vfaner/intelligent-customer-service 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    title "vfaner/intelligent-customer-service 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-11-13 14 → 2026-12-12 16（+2）
+2026-11-14 14 → 2026-12-13 16（+2）
 
 
 ---

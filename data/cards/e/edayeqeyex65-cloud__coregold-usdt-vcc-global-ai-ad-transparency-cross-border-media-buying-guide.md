@@ -45,13 +45,13 @@ README 描述 CoreGold 平台面向跨境媒体购买者与电商卖家的虚拟
 
 ```mermaid
 xychart-beta
-    title "edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 5 --> 50
-    line [8, 31, 47]
+    title "edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 75
+    line [8, 31, 47, 69]
 ```
 
-2026-12-09 8 → 2026-12-12 47（+39）
+2026-12-09 8 → 2026-12-13 69（+61）
 
 
 ---

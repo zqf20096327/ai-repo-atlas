@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dextermiguel/brood 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
+    title "dextermiguel/brood 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 4 --> 14
-    line [5, 13]
+    line [5, 13, 13]
 ```
 
-2026-12-09 5 → 2026-12-12 13（+8）
+2026-12-09 5 → 2026-12-13 13（+8）
 
 
 ---

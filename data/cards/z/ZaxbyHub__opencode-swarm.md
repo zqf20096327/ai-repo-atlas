@@ -2,9 +2,9 @@
 
 ⭐ 558 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ZaxbyHub/opencode-swarm) · 组织维护
 
-**OpenCode 插件：架构师智能体分派编码任务并做质量门禁**
+**OpenCode 的多智能体编码编排插件：架构师分派、门禁评审后交付**
 
-为 OpenCode 提供的插件，采用 hub-and-spoke 编排：architect 智能体规划工作并分派任务给 26 个专职智能体（coder/reviewer/test_engineer/critic 等），每个任务需通过审查、测试与安全检查（SAST、密钥扫描、依赖审计等本地工具门禁）才算完成，门禁结果以证据形式记录在 .swarm/ 目录，支持会话中断后恢复。提供多种执行模式（Balanced/Turbo/Full-Auto/Epic）、GitHub/GitLab PR 审查和 GitHub Action 工作流。要求 Bun 或 Node.js 及 OpenCode 1.x/2.x。
+面向 OpenCode 用户的插件：由架构师 agent 制定分阶段实现计划，将任务委派给 26 个专职 agent（coder、reviewer、test_engineer、critic、sme 等），任务需通过评审与测试门禁（SAST、密钥扫描、树-sitter 语法校验、质量预算等本地工具）才算完成，证据存于 `.swarm/` 目录支持会话恢复。提供 Balanced/Turbo/Lean Turbo/Full-Auto/Epic 五种执行模式、GitHub/GitLab PR 审查与 GitHub Action 工作流。要求 Bun 1.3.13+ 或 Node.js 22.13+ 与 OpenCode 1.x/2.x，模型可任意指定，部分 OpenCode Zen 模型无需 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 26 个专职智能体的 hub-and-spoke 编排，写代码与审查分离
-- 任务级门禁流水线：审查+测试+安全扫描通过才算完成，证据可检查
-- 计划/证据/上下文存于 .swarm/，会话可恢复
-- 支持任意 OpenCode 接入的模型，可按智能体分别设置
+- hub-and-spoke 编排：architect 计划分派，读写与评审由不同 agent 分离
+- 任务级门禁流水线：QA、SAST、密钥扫描、变异测试等，通过才计入完成
+- 五种执行模式，独立任务可在隔离 worktree 并行
+- 26 个 agent 含 critic 家族（幻觉/漂移/架构校验）与知识策展 agent
 
 ## 适用场景
 
-- 在 OpenCode 中以多智能体流水线生成带测试的代码
-- 让独立的 reviewer/test_engineer 智能体把关每项改动
-- 通过 GitHub Action 对 issue 自动跑门禁实现流水线
+- 让多个 agent 分工完成带测试的功能开发
+- 对工作树或提交区间做整体 diff 评审
+- 通过 GitHub Action 对 issue 触发门禁式自动实现
+- 跨会话恢复中断的编码计划与证据记录
 
 ## 场景标签
 
@@ -38,20 +39,21 @@
 ## 证据(README 行号)
 
 > L12: OpenCode Swarm is a plugin for OpenCode. An architect agent plans the work and delegates each task to specialized a
-> L16: - **Separate agents write and review.** One agent writes the code, a different agent reviews it, and a test enginee
+> L38: Follow progress with `/swarm status` and inspect test and review results with `/swarm evidence`. Requirements: Bun 
+> L189: Swarm works with any provider that OpenCode supports. On OpenCode 1 the architect's model is chosen in the OpenCod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ZaxbyHub/opencode-swarm 星数(近 21 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 524 --> 562
-    line [527, 529, 531, 533, 536, 537, 540, 539, 540, 542, 544, 545, 548, 549, 550, 551, 555, 556, 558, 559, 557]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 526 --> 562
+    line [529, 531, 533, 536, 537, 540, 539, 540, 542, 544, 545, 548, 549, 550, 551, 555, 556, 558, 559, 557, 558]
 ```
 
-2026-11-13 527 → 2026-12-12 557（+30）
+2026-11-14 529 → 2026-12-13 558（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `657fa3538bff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `beaa4498de4c` · [字段定义](../../DATASET.md)*

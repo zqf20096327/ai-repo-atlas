@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12"]
+    title "GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-13"]
     y-axis "stars" 9 --> 17
-    line [10, 12, 15, 16]
+    line [10, 12, 15, 16, 16]
 ```
 
-2026-12-02 10 → 2026-12-12 16（+6）
+2026-12-02 10 → 2026-12-13 16（+6）
 
 
 ---

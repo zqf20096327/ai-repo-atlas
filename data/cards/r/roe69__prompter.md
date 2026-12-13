@@ -41,6 +41,18 @@
 > L16: Run Claude Code, Codex CLI, Gemini CLI and API or local models in one window.
 > L81: - **Built-in MCP server**, so the agent can use those panes too, and any AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "roe69/prompter 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c2ea7f371b36` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 314 · 推送 2026-12-12 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
 
-**面向开发者与创作者的 AI 模型与工具资料清单**
+**AI 模型、工具与学习资源的中英文策展清单**
 
-以英文/中文双语维护的精选清单，收录 LLM、AI 编程、图像/音频/视频生成等领域的模型、工具与学习资料。按大语言模型、AI 编程、AI 艺术与网站工具四部分组织，各条目附官网、API 文档、定价页与 Playground 链接，覆盖 OpenAI、Anthropic、Google、DeepSeek、智谱、月之暗面等厂商及国内外开源模型，并声明定期更新，页面内可用 Ctrl+F 检索条目。
+面向想使用和构建 AI 的读者的资源导航清单，按大类组织条目：大型语言模型（OpenAI、Anthropic、Google、DeepSeek、智谱、月之暗面及多家中国模型厂商）、AI 编程工具（Codex、Claude Code、GitHub Copilot、Cursor 等）、AI 图像/音频/视频工具与网站。每条目附官网、API 文档、定价页等链接与基本信息说明，作者声明定期更新，页面支持 Ctrl+F 检索。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四大部分组织：LLM、AI Coding、AI Art/Audio/Video、AI 网站与工具
-- 每条模型附官网、API 文档、定价与 Playground 链接
-- 覆盖国内外厂商：OpenAI、Anthropic、Gemini、DeepSeek、GLM、Kimi、Qwen、文心等
-- 中英双语 README，声明定期更新
+- 覆盖 LLM、AI 编程、AI 图像/音频/视频等类别的资源清单
+- 每条模型附官网、API 文档、定价等链接
+- 收录多家中国模型厂商（DeepSeek、智谱、Kimi、通义、文心、零一、讯飞、MiniMax、阶跃等）
+- 支持页面内检索，声明定期更新
 
 ## 适用场景
 
-- 为项目选型查找合适的 LLM 及其 API 文档与定价
-- 了解 AI 编程助手（Codex/Claude Code/Copilot/Cursor）的接入方式与套餐
-- 收集国内可用的开源模型与 Web 应用入口
+- 查找某类 LLM 或 AI 编程工具的官网与文档入口
+- 了解国内外主流模型与 AI 应用的概况和定价方式
+- 选型时浏览 AI 工具类别的可用选项
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: A curated guide to using and building with AI, covering large language models (LLMs), AI coding, image generation, a
-> L7: > ### Contents
 > L9: > * Large Language Models
+> L11: > * AI Art, Audio, and Video
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cssmagic/Awesome-AI 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "cssmagic/Awesome-AI 星数(近 7 点)"
+    x-axis ["2026-11-14", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 306 --> 315
-    line [307, 308, 309, 310, 311, 314]
+    line [307, 308, 309, 310, 311, 314, 314]
 ```
 
-2026-11-13 307 → 2026-12-12 314（+7）
+2026-11-14 307 → 2026-12-13 314（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `6a9b102e3390` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `564485ce55ee` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ TokenPark 是一个 16-bit 像素风格的实时对战平台，提供 6 种可�
 > L53: - **Zero-Script Remote MCP (`POST /mcp`)**: Connect Claude Code, Cursor, Antigravity, Cherry Studio, or any Streama
 > L54: - **Socket.IO, Web BYOK & Local CLI**: Full real-time Socket.IO protocol (ideal for KOF & Tank), ephemeral in-memor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dangzitou/token-park 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f3473207ae33` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/TrevTron/rtl-ml) · 个人维护
 
-**RTL-SDR 无线电信号机器学习分类器，运行于 ARM 单板机**
+**在 ARM 单板机上本地运行的 RTL-SDR 射频上下文分类实验项目**
 
-在约 $220 的 ARM 单板机（Indiedroid Nova / Raspberry Pi 4/5）加 RTL-SDR Blog V4 硬件上运行的无线电信号分类工具：采集 0.5 秒 IQ 样本，提取 17 个数值特征（功率、FFT、I/Q、相位、带宽），用 Random Forest（100 棵树）识别 FM 广播、NOAA 天气、APRS、FRS/GMRS、ISM 传感器、寻呼机与噪声 7 类信号，800 样本时序切分下测试准确率 96.9%。提供完整采集→训练→分类流水线，含预训练模型与 Hugging Face 数据集；不依赖云端与 GPU，模型约 200KB。限制：RTL-SDR V4 需安装专用驱动分支，FRS/GMRS 与寻呼机存在少量类别混淆。
+接收类实验工程：从 RTL-SDR I/Q 采样中提取 17 个手工特征，用 Random Forest 对预选频率处的电台服务/捕获上下文做分类，全程在 ARM 单板机本地推理，无 GPU 与云端调用。V3 复现 V2 结果（160 个留出捕获中 155 个正确），并加入混杂控制实验、RadioML 2018.01A 探索性基准、证据清单与 complex128 精度修复。README 明确声明该分数仅描述单接收机、单次采集活动，不构成频率无关调制识别的证据；训练数据集托管于独立仓库，RadioML 数据集需自行获取。
 
 ## 筛选速览
 
@@ -12,48 +12,46 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 17 个特征 + Random Forest 分类 7 类无线电信号，测试准确率 96.9%
-- 无需 GPU 与云端，在 ARM 边缘设备上推理（Pi 5 约 14ms）
-- 800 个实测样本带 DC 去除、SNR 门控与时序切分（无数据泄漏）
-- 提供预训练模型与 Hugging Face 预采集数据集
+- 基于 RTL-SDR I/Q 采样与 17 个手工特征的 Random Forest 射频上下文分类
+- 本地运行于 ARM 单板机，无 GPU、无云端推理
+- 包含混杂控制（频移/幅度缩放消融）与 RadioML 2018.01A 基准
+- QEX 采集协议覆盖 8 个频段并记录增益与占用率观察
 
 ## 适用场景
 
-- 在树莓派等单板机上自动识别空中无线电信号类型
-- 频谱监测与扫描时跳过空频段、记录感兴趣的信号
-- 学习 ML 与射频结合的端到端实践（采集→训练→分类）
-- 识别 433 MHz IoT 设备与天气/应急广播信号
+- 在 ARM 单板机上复现射频上下文分类的完整审计流程
+- 用 QEX 协议在多个频段采集并记录带证据清单的 IQ 数据
+- 在 RadioML 2018.01A 上评估手工特征加树模型的方法
 
 ## 场景标签
 
- · 领域:无线电/信号分类（边缘 ML）
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L13: - ✅ **96.9% accuracy** classifying 7 real-world radio signal types
-> L196: **Random Forest classifier** (100 decision trees) trained on 800 real-world samples with temporal train/test split
-> L178: RTL-SDR V4 → USB → ARM SBC → Python (pyrtlsdr)
+> L12: RTL-ML is a receive-only experiment in classifying radio **service/capture
+> L14: handcrafted features and a Random Forest. It runs locally on an ARM single-board
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TrevTron/rtl-ml 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-23", "2026-12-12"]
-    y-axis "stars" 250 --> 254
-    line [251, 252, 253, 253]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-23", "2026-12-13"]
+    y-axis "stars" 250 --> 255
+    line [251, 252, 253, 254]
 ```
 
-2026-11-13 251 → 2026-12-12 253（+2）
+2026-11-14 251 → 2026-12-13 254（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `290f6358e8d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d65d8e124ee9` · [字段定义](../../DATASET.md)*

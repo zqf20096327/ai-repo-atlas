@@ -2,9 +2,9 @@
 
 ⭐ 518 · Shell · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mxyhi/ok-skills) · 个人维护 · 中文 README
 
-**为 AI 编码 agent 提供的 33 个技能与 AGENTS.md 模板集合**
+**AI 编程 agent 的技能策展仓库：为 Codex/Claude Code 等提供 26 个可复用技能**
 
-以 git clone 方式安装到 ~/.agents/skills 的技能集合仓库，收录 33 个顶层技能目录与一份 CLAUDE_AGENTS.md 播种文件，适配 Codex、Claude Code、Cursor、OpenClaw 等 SKILL.md 兼容工具。技能按研究与文档、规划与提示、自动化与 QA、前端设计、工具与写作分类，多数技能从上游仓库 vendored 并跟踪上游迁移说明。运行前提包括 gh 认证、Chrome/CDP 环境等，逐个 SKILL.md 说明。
+以 SKILL.md/AGENTS.md 格式组织的技能聚合仓库，收录 26 个技能与 Claude Code/Codex 指令 playbook，克隆到 ~/.agents/skills/ 即可被兼容工具读取。技能按研究文档、规划提示、自动化 QA、前端设计分类，含文件式规划、文档检索、浏览器与桌面自动化、安全审计等；部分技能自上游仓库 vendored 并保留原许可。使用前需自行安装 gh、ax CLI 等前置工具。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 33 个可复用技能目录，clone 后即符合 AGENTS.md 布局
-- CLAUDE_AGENTS.md 提供 Claude Code/Codex 全局指令播种文件
-- 技能按研究与文档、规划、自动化 QA、前端设计等用例分类
-- vendored 技能带上游基线与迁移说明（版本化更新记录）
+- 26 个顶级目录技能，克隆即用，匹配 AGENTS.md 工作流布局
+- 提供 CLAUDE_AGENTS.md 播本供 Claude Code/Codex 全局指令复用
+- 多个技能 vendored 自 vercel-labs、mattpocock 等上游并保留原许可
+- 按研究/规划/QA/前端四类用例组织，多语言 README
 
 ## 适用场景
 
-- 给 Codex/Claude Code 等编码 agent 添加文档查询、浏览器自动化等现成技能
-- 跨项目复用 CLAUDE.md/AGENTS.md 工作流指令
-- 查找 SKILL.md 实际示例作为编写参考
+- 为 Codex/Claude Code/Cursor 等 agent 查找可复用技能而非临时 prompt
+- 维护跨项目可移植的 CLAUDE.md/AGENTS.md 工作流
+- 让 agent 获得浏览器自动化、桌面操作、安全审计等现成能力
 
 ## 场景标签
 
-`提示工程` `浏览器自动化` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Curated AI coding agent skills and `CLAUDE.md` / `AGENTS.md` playbooks for Codex, Claude Code, Cursor, OpenClaw, Aut
-> L9: This repo currently bundles **33 reusable skills**, all maintained as top-level skill directories in this repo. Clon
+> L9: Curated AI coding agent skills and `CLAUDE.md` / `AGENTS.md` playbooks for Codex, Claude Code, Cursor, OpenClaw, Aut
+> L11: This repo currently bundles **26 reusable skills**, all maintained as top-level skill directories in this repo. Clo
+> L13: If you are looking for **Codex skills**, **Claude Code skills**, **Cursor skills**, **OpenClaw skills**, reusable *
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mxyhi/ok-skills 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-13"]
     y-axis "stars" 515 --> 520
     line [516, 517, 518, 519, 518, 518]
 ```
 
-2026-11-13 516 → 2026-12-12 518（+2）
+2026-11-14 516 → 2026-12-13 518（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `fe692f506d05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6d7ba3476830` · [字段定义](../../DATASET.md)*

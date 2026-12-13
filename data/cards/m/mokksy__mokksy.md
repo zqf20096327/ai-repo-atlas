@@ -41,6 +41,18 @@ Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock 服务器，模拟 Ope
 > L17: Mokksy is a mock server with support for response streaming and Server-Sent Events (SSE).
 > L18: This repository mocks LLM and agent APIs with it, for tests and development.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mokksy/mokksy 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
+```
+
+2026-12-12 53 → 2026-12-13 53（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4bce7a4f2307` · [字段定义](../../DATASET.md)*

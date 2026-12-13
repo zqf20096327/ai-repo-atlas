@@ -41,6 +41,18 @@
 > L25: Cold outreach for freelance work usually breaks down at the same two places: **finding the right businesses** (the 
 > L36: |**Multi-channel drafts**|Gemini drafts a `cold_email`, a `whatsapp_dm`, and a `linkedin_dm` per lead. Tone + servi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hatimhtm/LeadSniper 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cb8323a89b1b` · [字段定义](../../DATASET.md)*

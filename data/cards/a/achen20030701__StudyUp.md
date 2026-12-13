@@ -41,6 +41,18 @@
 > L39: - 纯 SPA、无后端、无 Electron：构建产物是纯静态文件，任何静态服务器可托管，可 PWA 离线安装。
 > L41: - 11 家模型服务商开箱即用（Kimi / MiMo / GLM / 千问 / DeepSeek / OpenAI / Gemini / Claude / SiliconFlow / Ollama / LM Studio，任意 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "achen20030701/StudyUp 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `01aa4f3f2491` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Web 平台，用户上传支付宝/微信等账单后自动转换为可审计的
 
 ```mermaid
 xychart-beta
-    title "Beancount-Trans/Beancount-Trans 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "Beancount-Trans/Beancount-Trans 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 81 --> 84
-    line [82, 83]
+    line [82, 83, 83]
 ```
 
-2026-11-13 82 → 2026-12-12 83（+1）
+2026-11-14 82 → 2026-12-13 83（+1）
 
 
 ---

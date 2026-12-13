@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cheiineeey/companion-embodiment 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-30", "2026-12-12"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    title "Cheiineeey/companion-embodiment 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-30", "2026-12-13"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46, 46]
 ```
 
-2026-11-13 43 → 2026-12-12 46（+3）
+2026-11-14 44 → 2026-12-13 46（+2）
 
 
 ---

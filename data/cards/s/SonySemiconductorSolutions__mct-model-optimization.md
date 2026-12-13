@@ -2,9 +2,9 @@
 
 ⭐ 452 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SonySemiconductorSolutions/mct-model-optimization) · [官网](https://sonysemiconductorsolutions.github.io/mct-model-optimization/) · 组织维护
 
-**面向边缘硬件的神经网络量化压缩工具库**
+**面向开发者的神经网络量化压缩工具库**
 
-Sony 半导体团队开源的模型压缩工具包，在算力与存储受限的硬件上优化神经网络以供边缘部署。提供 PTQ、GPTQ、QAT 三种量化流程，配合混合精度搜索、图优化、结构化剪枝、无数据量化（Data Generation）、网络编辑器与 TensorBoard 可视化/XQuant 调试报告等能力。通过 TPC（Target Platform Capabilities）描述目标硬件约束实现硬件感知量化。需用户提供 PyTorch/Keras 预训练浮点模型作为输入，支持将 32-bit 浮点模型量化为 8-bit（或更低）定点模型。
+Sony 半导体开源的模型压缩工具库（Python 包），对预训练浮点模型（PyTorch/Keras）执行面向受限硬件的量化优化。提供 PTQ、GPTQ、QAT 三种量化流程，配合混合精度搜索、图优化、结构化剪枝、无数据量化（Data Generation）、TensorBoard 可视化与 XQuant 可解释性报告。通过 TPC（Target Platform Capabilities）描述目标硬件约束实现硬件感知优化，并与 IMX500 Converter 配套测试。需 Python>=3.10 与 PyTorch>=2.3 或 Tensorflow>=2.14，以 pip 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Sony 半导体团队开源的模型压缩工具包，在算力与存储受限的
 
 ## 能力要点
 
-- PTQ/GPTQ/QAT 三种量化流程，附 API 与教程笔记本
-- TPC 硬件感知优化，可描述目标硬件约束
-- 结构化剪枝与无数据量化（基于 BN 层统计生成合成图像）
-- XQuant 可解释量化报告与逐层错误排查工具
+- 支持 PTQ/GPTQ/QAT 三种量化流程，覆盖不同计算成本
+- TPC 机制描述目标硬件约束，实现硬件感知量化
+- 混合精度搜索、结构化剪枝、无数据量化（Data Generation）
+- XQuant 可解释性报告与 TensorBoard 调试可视化
 
 ## 适用场景
 
-- 将训练好的模型量化后部署到边缘设备
-- 对量化后精度下降的模型做逐层错误定位与调优
-- 没有训练数据时基于模型统计做无数据量化
+- 将 32 位浮点模型量化为 8 位（或更低）定点模型用于边缘部署
+- 在没有训练数据时用 Data Generation 生成合成图像做量化
+- 针对特定目标硬件做混合精度量化
+- 剪枝压缩 ResNet50 等模型参数并对比精度
 
 ## 场景标签
 
@@ -46,13 +47,13 @@ Sony 半导体团队开源的模型压缩工具包，在算力与存储受限的
 ```mermaid
 xychart-beta
     title "SonySemiconductorSolutions/mct-model-optimization 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-12-03", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-03", "2026-12-13"]
     y-axis "stars" 449 --> 453
     line [450, 451, 450, 452, 452]
 ```
 
-2026-11-13 450 → 2026-12-12 452（+2）
+2026-11-14 450 → 2026-12-13 452（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `01b1ee5dac8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `7b3093297079` · [字段定义](../../DATASET.md)*

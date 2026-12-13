@@ -2,9 +2,9 @@
 
 ⭐ 398 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-java) · 组织维护
 
-**Java 应用接入 Claude API 的官方 SDK**
+**Java 应用访问 Claude API 的官方 SDK**
 
-Anthropic 官方的 Java SDK，通过 Maven Central 分发，提供从 Java 应用调用 Claude API 的客户端。提供同步与异步客户端（含基于 OkHttp 的 AnthropicOkHttpClient）、消息模型类等 API 封装。要求 Java 8 及以上。文档位于 platform.claude.com。许可证为 Apache 2.0，早期版本及此前合并的第三方贡献保留 MIT 许可。
+Anthropic 官方提供的 Java SDK，让 Java 应用通过 SDK 调用 Claude API。通过 Maven Central 发布，支持 Gradle 与 Maven 两种依赖引入方式，要求 Java 8 及以上，示例使用 OkHttp 客户端构造 AnthropicClient 并处理 Message 模型。文档托管于 platform.claude.com。许可证为 Apache 2.0，此前的历史版本及已合并的第三方贡献保留 MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Anthropic 官方的 Java SDK，通过 Maven Central 分发，提供从 Java 应�
 
 ## 能力要点
 
-- 通过 Gradle 或 Maven 依赖引入（com.anthropic:anthropic-java）
-- 提供 AnthropicClient 与基于 OkHttp 的客户端实现
-- 要求 Java 8+，发布于 Maven Central
-- Apache 2.0 许可，历史版本保留 MIT 许可
+- 官方 Java SDK，提供对 Claude API 的访问
+- 通过 Maven Central 发布，支持 Gradle 与 Maven 引入
+- 基于 OkHttp 的客户端实现
+- 要求 Java 8+
 
 ## 适用场景
 
-- 在 Java 后端服务中调用 Claude API 生成文本
-- 为现有 Java 应用添加大模型消息交互能力
+- 在 Java 后端服务中调用 Claude API
+- 为现有 Java 应用接入大模型消息能力
 
 ## 场景标签
 
@@ -37,20 +37,20 @@ Anthropic 官方的 Java SDK，通过 Maven Central 分发，提供从 Java 应�
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Java provides access to the Claude API from Java applications.
-> L31: ```java
+> L40: Java 8+
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-java 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 390 --> 398
-    line [394, 393, 392, 393, 391, 392, 394, 396, 397, 396, 396]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 390 --> 399
+    line [394, 393, 392, 393, 391, 392, 394, 396, 397, 396, 398]
 ```
 
-2026-11-13 394 → 2026-12-12 396（+2）
+2026-11-14 394 → 2026-12-13 398（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `aa8909823dbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `4fd57169d03d` · [字段定义](../../DATASET.md)*

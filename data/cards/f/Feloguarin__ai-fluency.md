@@ -41,6 +41,18 @@
 > L116: 1. **Read.** The engine reads your AI tools' logs. It never changes them.
 > L121: ## Works with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Feloguarin/ai-fluency 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
+```
+
+2026-12-12 85 → 2026-12-13 85（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `a0bba9a16109` · [字段定义](../../DATASET.md)*

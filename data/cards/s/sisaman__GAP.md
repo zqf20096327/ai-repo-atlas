@@ -45,12 +45,12 @@ USENIX Security 2023 论文 GAP（Aggregation Perturbation 差分隐私图神经
 ```mermaid
 xychart-beta
     title "sisaman/GAP 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-13 50 → 2026-12-12 50（+0）
+2026-11-14 50 → 2026-12-13 50（+0）
 
 
 ---

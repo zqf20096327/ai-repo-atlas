@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 19 --> 37
-    line [20, 36]
+    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 59
+    line [20, 36, 56]
 ```
 
-2026-12-10 20 → 2026-12-12 36（+16）
+2026-12-10 20 → 2026-12-13 56（+36）
 
 
 ---

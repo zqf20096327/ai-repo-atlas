@@ -40,6 +40,18 @@ Rust 编写的零依赖 CLI 二进制，读取系统硬件信息（DMI/SMBIOS、
 > L3: A fast, zero-dependency, gaming-HUD & neofetch-style CLI binary written in Rust that inspects your system's hardware
 > L129: - **Gaming & Local AI/LLM Capabilities (`--caps`, `--context`)**: Scores gaming resolution/FPS tier and computes p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bhanuprassad/lifefetch 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 25
+    line [6, 24]
+```
+
+2026-12-12 6 → 2026-12-13 24（+18）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `697ec454ee8c` · [字段定义](../../DATASET.md)*

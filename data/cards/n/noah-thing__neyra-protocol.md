@@ -42,6 +42,18 @@ Neyra 是一个终端工具，用于修改本地语言模型并度量修改效�
 > L84: `tune train` lints the data, runs a LoRA through mlx-lm and saves the change as a patch beside the adapter. Your ba
 > L181: |`neyra mcp`|MCP server for agents, with a fixed budget, a sealed holdout and a hash chained ledger|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noah-thing/neyra-protocol 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0f2c23888f65` · [字段定义](../../DATASET.md)*

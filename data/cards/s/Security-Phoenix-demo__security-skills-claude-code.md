@@ -42,6 +42,18 @@
 > L79: This repository is a **curated collection of security skills, plugins, and automation pipelines** for Claude Code —
 > L99: Everything ships as a Claude Code plugin. One `/plugin install` per plugin — no copying
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Security-Phoenix-demo/security-skills-claude-code 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
+```
+
+2026-12-12 88 → 2026-12-13 88（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2ebf25116240` · [字段定义](../../DATASET.md)*

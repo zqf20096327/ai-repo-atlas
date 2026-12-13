@@ -2,9 +2,9 @@
 
 ⭐ 318 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/m92vyas/llm-reader) · [官网](https://parseextract.com) · 个人维护
 
-**把网页转为 LLM 友好文本的 Python 库，服务于 RAG 与抓取**
+**把网页转为 LLM 友好输入文本的 Python 库**
 
-一个 Python 库，提供 url_to_llm_text 一行式调用，将任意网页 URL 或 HTML 源码处理为适合 LLM 输入的文本，重点保留电商抓取所需的商品链接、图片链接与表格信息。底层从 Selenium 切换到 Playwright 以支持异步/并发抓取；支持代码传入、环境变量、配置文件三种代理配置方式，并可屏蔽媒体/字体/跟踪器以节省代理流量；通过 crawl_url 提供带 BFS 深度控制、关键词/正则过滤与失败 URL 报告的全站爬取。以 MIT 许可开源，文档存于 GitHub Wiki。
+提供网页 URL 到 LLM 友好文本的转换：默认 HTTP 优先抓取，必要时回退浏览器渲染 JS 页面，输出去头尾、防 SSRF、带 TTL 缓存的 Markdown。以 Python 库、CLI、FastAPI 自托管 API 及 MCP 服务器（read_url/crawl_site 两个工具）四种形态提供，支持网站 BFS 爬取与代理配置。定位为 firecrawl 与 Jina Reader API 的开源替代；JS 重页面需另装 Playwright Chromium。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一行式 URL→LLM 文本转换，可拆分 get_page_source 与 get_processed_text 两步使用
-- Playwright 并发抓取与三种代理配置方式（代码/环境变量/YAML 或 JSON 配置文件）
-- crawl_url 全站爬取：BFS 深度/数量控制、URL 过滤、重试与失败 URL 报告
-- block_media/block_fonts/block_trackers 节省代理流量
+- Python 库、CLI、自托管 FastAPI API、MCP 服务器四种使用形态
+- HTTP 优先抓取并按需回退浏览器渲染
+- read_url 与 crawl_site 两个 MCP 工具（BFS 爬取、路径过滤）
+- 内置代理配置：代码直传/环境变量/配置文件三种方式
 
 ## 适用场景
 
-- 抓取电商页面并提取商品名、链接、图片与价格给 LLM
-- 为 RAG 管道预处理网页内容
-- 配合代理对目标站点进行全站爬取
+- 为 RAG 系统预处理网页输入
+- AI 网页抓取中提取商品名、链接、表格等结构化信息
+- 通过 MCP 在 Claude Desktop/Cursor 等客户端中读取与爬取网页
+- 自托管网页转 Markdown 服务
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3: Pre-processing webpage before giving it as input to the LLM improves extraction/scraping accuracy especially if you 
-> L5: Use this library to turn any webpage/url to LLM friendly text. Fully open source alternative to firecrawl and jina r
-> L131: `llm-reader` also supports full website crawling via `crawl_url` with BFS depth/limit controls, keyword & regex UR
+> L5: Pre-processing webpage before giving it as input to the LLM improves extraction/scraping accuracy especially if you 
+> L7: Use this library to turn any webpage/url to LLM friendly text. Fully open source alternative to firecrawl and jina r
+> L21: ### MCP Server (Claude Desktop, Cursor, Windsurf, Antigravity, Claude Code):
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "m92vyas/llm-reader 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-21", "2026-12-03", "2026-12-12"]
-    y-axis "stars" 314 --> 318
-    line [316, 315, 317, 317]
+    x-axis ["2026-11-14", "2026-11-21", "2026-12-03", "2026-12-13"]
+    y-axis "stars" 314 --> 319
+    line [316, 315, 317, 318]
 ```
 
-2026-11-13 316 → 2026-12-12 317（+1）
+2026-11-14 316 → 2026-12-13 318（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eefa168f4498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `908911b286e1` · [字段定义](../../DATASET.md)*

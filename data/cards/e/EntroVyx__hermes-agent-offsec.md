@@ -46,13 +46,13 @@ HERMES-AGENT 的进攻性安全分支，将原通用个人 AI agent 的多面基
 
 ```mermaid
 xychart-beta
-    title "EntroVyx/hermes-agent-offsec 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "EntroVyx/hermes-agent-offsec 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-13 11 → 2026-12-12 12（+1）
+2026-11-14 11 → 2026-12-13 12（+1）
 
 
 ---

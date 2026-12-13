@@ -42,6 +42,18 @@
 > L36: Thêm vào `~/.gemini/config/mcp_config.json` (Antigravity), `claude_desktop_config.json` (Claude) hoặc `.cursor/mcp.
 > L22: |**Độ nặng Context Schema**|30–40 tool rời rạc tốn ~12,000+ tokens mỗi lượt chat|**3 chế độ trọng lượng (`lite`: 4 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thanhdo1110/CTDO-YTB-MCP 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9cbceedafe56` · [字段定义](../../DATASET.md)*

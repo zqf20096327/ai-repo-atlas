@@ -2,9 +2,9 @@
 
 ⭐ 538 · Python · 推送 2026-12-12 · [GitHub](https://github.com/LeDat98/NexusRAG) · 个人维护
 
-**带引用与知识图谱的混合 RAG 知识库问答系统**
+**面向文档知识库的混合 RAG 系统：上传文档，获得带引用的回答**
 
-面向构建知识库问答的用户：上传 PDF/DOCX/PPTX 等文档，经 Docling 或 Marker 解析（保留标题、页码、公式结构），图像与表格由视觉 LLM 生成描述并嵌入向量；检索为三路并行——bge-m3 向量检索（ChromaDB）+ LightRAG 知识图谱实体查找 + bge-reranker-v2-m3 交叉编码器重排。回答带 4 字符内联引用，可跳转到文档查看器对应位置；聊天为半 Agent 架构、SSE 流式。LLM 可选 Gemini 云端或本地 Ollama，KG 嵌入可完全本地（sentence-transformers）。前端 React、后端 FastAPI，Docker 提供。限制：Docling 公式富化需约 18-20GB 显存，小模型（4B）在复杂文档上可能抽取不到实体。
+前后端完整的 RAG 应用：文档解析（Docling/Marker 可切换）、混合语义+结构分块、双嵌入模型（bge-m3 向量检索 + KG 嵌入）、ChromaDB 向量搜索、LightRAG 知识图谱、交叉编码器重排三路并行检索。图片与表格经视觉/文本 LLM 生成说明后嵌入向量，回答带 4 字符内联引用与来源卡片，支持文档查看器跳转。LLM 可经环境变量在 Gemini、Anthropic Claude、本地 Ollama 或全本地 sentence-transformers 间切换。
 
 ## 筛选速览
 
@@ -12,47 +12,48 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | — |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 向量检索 + LightRAG 知识图谱 + 交叉编码器重排的三路混合检索
-- Docling/Marker 双解析器，保留标题层级、页码与公式结构
-- 图像/表格由 LLM 生成描述并嵌入向量，可随文本检索
-- 内联 4 字符引用，含页码、标题路径，可跳转文档原文
+- 向量搜索 + LightRAG 知识图谱 + 交叉编码器重排的三路并行检索
+- 图片/表格由 LLM 生成说明并嵌入向量，可被语义搜索命中
+- 4 字符内联引用，含页码、标题路径与文档查看器跳转
+- LLM 与 KG 嵌入 Provider 均可配置切换，支持全本地离线运行
 
 ## 适用场景
 
-- 上传企业文档建带引用溯源的知识库问答
-- 在图表密集的报告中通过描述检索图片和表格
-- 用本地 Ollama + sentence-transformers 搭全离线 RAG
+- 上传 PDF/DOCX 等文档建立可问答的知识库
+- 对企业报告做带页码引用的问答，便于核查出处
+- 无法访问云端 API 时用 Ollama/sentence-transformers 全本地搭建
+- 以知识图谱可视化方式浏览文档实体与关系
 
 ## 场景标签
 
-`文档问答` `RAG` · 领域:知识与检索
+`RAG` `文档问答` `知识图谱` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12: **Upload documents. Ask questions. Get cited answers.**
 > L14: NexusRAG combines vector search, knowledge graph, and cross-encoder reranking into one seamless RAG pipeline — powe
-> L28: Most RAG systems follow a simple pipeline: split text → embed → retrieve → generate. NexusRAG goes further at every
+> L36: |**Retrieval**|Vector similarity only|3-way parallel: Vector over-fetch + KG entity lookup + Cross-encoder rerank|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LeDat98/NexusRAG 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-13"]
     y-axis "stars" 531 --> 539
     line [532, 533, 534, 535, 534, 537, 538, 538]
 ```
 
-2026-11-13 532 → 2026-12-12 538（+6）
+2026-11-14 532 → 2026-12-13 538（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `4f0ea15b9481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `da26d896ab7a` · [字段定义](../../DATASET.md)*

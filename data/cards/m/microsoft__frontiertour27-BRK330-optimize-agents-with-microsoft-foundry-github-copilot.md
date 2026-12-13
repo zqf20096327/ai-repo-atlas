@@ -41,6 +41,18 @@ Microsoft Frontier Tour 2027 的 BRK330 分会场配套仓库，为讲授者与�
 > L19: If you will be delivering this session, see the `delivery-resources/` folder for the checklist and presenter materi
 > L23: 1. Fork this repository and open it in a supported Codespace or dev container.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/frontiertour27-BRK330-optimize-agents-with-microsoft-foundry-github-copilot 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-12 11 → 2026-12-13 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `033078b2d2ea` · [字段定义](../../DATASET.md)*

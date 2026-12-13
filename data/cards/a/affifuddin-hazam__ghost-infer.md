@@ -2,9 +2,9 @@
 
 ⭐ 276 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/affifuddin-hazam/ghost-infer) · 个人维护
 
-**单消费者 GPU 上的本地 GGUF LLM 推理运行时，含 OpenAI 兼容服务**
+**消费级 NVIDIA GPU 上的本地 GGUF 模型推理服务器与桌面应用**
 
-单个 Rust 二进制程序，在 NVIDIA 消费级 GPU 上运行 GGUF 模型，提供 OpenAI 兼容的 /v1/chat/completions 服务（流式与工具调用）及 Windows 桌面应用。针对单用户、单 GPU、单模型场景设计：注意力放 GPU、MoE 专家放 RAM 并做 GPU 缓存，支持推测解码与张量核心加速。桌面应用含文件 agent、语音通话与夜间 LoRA 训练（实验性，需源码构建）。
+单个 Rust 程序，在 NVIDIA 显卡上运行 GGUF 模型，提供 OpenAI 兼容的 /v1/chat/completions 服务器（含流式与工具调用），并附带 Windows 桌面应用：可读写文件的 Agent、语音通话（TTS/ASR 同卡运行）、界面中英文切换，以及夜间将聊天事实训练进 LoRA 适配器的实验性功能。针对单用户单显卡场景设计：MoE 模型专家驻留 RAM、常用专家缓存进 GPU；支持投机解码。Windows 提供安装包，源码构建需 CUDA toolkit 的 NVRTC；桌面应用仅 Windows。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- MoE 模型专家驻留 RAM、GPU 缓存热点专家，超显存模型可运行
-- OpenAI 兼容 API（流式与工具调用），现有客户端无需改动
-- 精确推测解码（lookup 与 draft 模型），输出与普通贪心解码一致
-- 单 3.8 MB 二进制，无 Python 与 Docker 依赖
+- OpenAI 兼容服务器，流式与工具调用，客户端无需改动
+- MoE 大模型超显存运行：专家驻留 RAM、按需缓存进 GPU
+- 精确投机解码（lookup 与 --draft 小模型）
+- 桌面应用含文件 Agent、语音通话与夜间 LoRA 学习（实验性，源码构建）
 
 ## 适用场景
 
-- 在 8 GB 消费级显卡上运行超过显存大小的 MoE 模型
-- 为编辑器插件、聊天应用和 agent 框架提供本地 OpenAI 兼容后端
-- 桌面端让模型读写本地文件、运行命令完成编码任务
+- 在没有数据中心级显卡的本地机器上运行 30B+ 级别 MoE 模型
+- 为编辑器插件、聊天应用和 agent harness 提供本地 OpenAI 兼容后端
+- 通过桌面应用让模型读写本地文件并执行命令
+- 与可朗读应答的语音伴侣进行通话
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`语音合成` `语音识别` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8:  One small Rust program that runs GGUF models on an NVIDIA card, serves an OpenAI-compatible API,
 > L81: An OpenAI-compatible `/v1/chat/completions` with streaming and tool calls, so editor plugins, chat apps and agent
+> L86:  Instead of Python, pip packages, a CUDA toolkit and Docker: one 3.8 MB file with two dependencies that starts a se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "affifuddin-hazam/ghost-infer 星数(近 20 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13"]
     y-axis "stars" 210 --> 282
     line [216, 237, 239, 241, 242, 244, 246, 258, 261, 264, 268, 271, 273, 272, 273, 271, 272, 274, 276, 276]
 ```
 
-2026-11-14 216 → 2026-12-12 276（+60）
+2026-11-14 216 → 2026-12-13 276（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e333ed24a51e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b8b19efa7ebd` · [字段定义](../../DATASET.md)*

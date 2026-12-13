@@ -45,12 +45,12 @@ MediSense AI 是一个单文件 HTML 应用，供社区卫生工作者（CHW）�
 ```mermaid
 xychart-beta
     title "Hamna-Munir/MediSense-AI 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-13 24 → 2026-12-12 24（+0）
+2026-11-14 24 → 2026-12-13 24（+0）
 
 
 ---

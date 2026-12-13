@@ -41,6 +41,18 @@
 > L3: A desktop interface made for one model: **Qwen4-35B-A3B** running on your own Windows PC. The model does the thinkin
 > L7: Defaults such as the 128k context, the mixture-of-experts offload settings and the reasoning levels are tuned for Qw
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 19 --> 26
+    line [20, 25]
+```
+
+2026-12-12 20 → 2026-12-13 25（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `468d855d4783` · [字段定义](../../DATASET.md)*

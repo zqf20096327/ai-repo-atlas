@@ -2,9 +2,9 @@
 
 ⭐ 370 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
 
-**可复现 ML/优化方法基准测试框架：同数据同指标公平比较**
+**为科研与 ML 社区提供可复现、可对比的基准测试框架**
 
-Python 编写的基准测试框架，将数据、指标与方法组织成 benchmark，自动运行各方法并生成图表。每个方法声明自身依赖并运行于独立环境，框架负责缓存结果、固定随机种子、重复实验与一致性评分。支持本地或 SLURM 并行运行、性能剖析与交互式报告，方法可用 Python、R、Julia 或 C/C++ 编译二进制实现。通过 pip 安装，官方维护多个现成 benchmark 仓库供克隆复用。
+benchopt 是一个用于构建可复现基准的 Python 框架：用户以一个文件添加方法或数据集，框架以相同数据和相同评分代码运行全部方法，缓存结果并生成论文用图表，支持在笔记本或集群运行。每个方法声明自身依赖，内置 seeding、重复运行与每方法独立环境等机制。典型用途包括论文方法对比、在 Codabench 上运行竞赛、维护领域参考基准；社区维护多个模板基准，另提供面向编程 agent 的 skill 与 Discord 社区支持。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 编写的基准测试框架，将数据、指标与方法组织成 benchm
 
 ## 能力要点
 
-- 一个命令安装并重跑整个基准比较，结果可在他人机器上复现
-- 并行运行（本地/SLURM）、缓存与检查点、固定种子与组件测试
-- 方法可用 Python、R、Julia、C/C++ 等多种语言实现
-- 提供面向编程 agent 的 agent skills
+- 一个文件添加方法或数据集，自动重跑全部基线并缓存结果
+- 相同数据与相同评分代码保证公平比较，支持 seeding、重复运行、每方法独立环境
+- 一条命令安装并重跑整个比较，附交互式报告
+- 支持论文基准、竞赛排行榜与领域参考基准三种场景，提供 ML/optimization 模板
 
 ## 适用场景
 
-- 为自己的优化方法与基线在同数据同指标下做可复现比较
-- 组织竞赛：用同一代码对隐藏测试集评分并生成排行榜
-- 维护领域参考 benchmark，经 PR 持续收录方法与数据集
+- 论文里把自己的方法与基线在同一数据和指标下对比并生成图表
+- 组织算法竞赛，用同一评分代码对提交在隐藏测试数据上排名
+- 维护领域内持续更新的参考基准，接受社区 PR 扩充方法与数据集
+- 从已有论文或评测代码出发，为项目搭建一个新基准
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ Python 编写的基准测试框架，将数据、指标与方法组织成 benchm
 
 ## 证据(README 行号)
 
-> L5: **Compare AI and optimization methods, fairly and reproducibly.**
-> L16: - **Code others can actually rerun.** Each method declares its dependencies,
-> L71: - methods in `many programming languages <https://benchopt.github.io/dev/user_guide/solver_languages.html>`_:
+> L6: **Compare AI and optimization methods, fairly and reproducibly.**
+> L186: ``Benchopt`` is a continuous effort to make reproducible and transparent ML and optimization benchmarks.
+> L199:  title = {Benchopt: Reproducible, efficient and collaborative optimization benchmarks},
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "benchopt/benchopt 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    title "benchopt/benchopt 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 358 --> 371
-    line [360, 359, 360, 361, 363, 364, 365, 369, 370]
+    line [360, 359, 360, 361, 363, 364, 365, 369, 370, 370]
 ```
 
-2026-11-13 360 → 2026-12-12 370（+10）
+2026-11-14 360 → 2026-12-13 370（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0b78519a556a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `532d849d4b28` · [字段定义](../../DATASET.md)*

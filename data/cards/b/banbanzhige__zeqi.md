@@ -2,15 +2,15 @@
 
 ⭐ 248 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
 
-**面向求职者的本地招聘信息聚合与 AI 求职决策工作台**
+**普通人的本地 AI 求职工作台：聚合招聘平台并背调选岗**
 
-Tauri + Spring Boot 构建的 Windows 桌面应用：只读采集聚合 Boss 直聘、智联、猎聘、51job 四平台在招岗位，本地计算薪资分位、技能热榜与 10 维评分筛岗，后台蹲岗并通过 8 个通道推送；接入 DeepSeek、通义千问、Kimi、Ollama 等模型执行联网背调、零编造简历改写与面试备战。日常打分与蹲岗不消耗模型 Token，仅深度分析按需调用，外发前本地脱敏。许可为 PolyForm Noncommercial，禁止商用。
+面向个人求职者的 Windows 本地桌面应用（Tauri + Spring Boot），聚合 Boss 直聘、智联、猎聘、51job、免登录央国企与外聘网共 6 个渠道。本地完成 10 维量化筛岗、薪资分位统计、托盘蹲岗与 8 通道推送，均不消耗大模型 Token；接入 DeepSeek、通义千问、GLM、Kimi、OpenAI 或本地 Ollama 后按需调用 AI 做联网背调、零编造简历优化、面试备战与 Offer 对比。数据仅存本机，外发前支持脱敏核对。PolyForm Noncommercial 许可，个人免费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,40 @@ Tauri + Spring Boot 构建的 Windows 桌面应用：只读采集聚合 Boss 直
 
 ## 能力要点
 
-- 跨 4 平台岗位聚合、去重、薪资分位（P25/中位/P75）与商圈地图
-- 本地 0 Token 的 10 维评分与红线一票否决筛岗，5 套策略预设
-- AI 联网背调、零编造简历优化、STAR 面试腹稿与多 Offer 时薪对比
-- 托盘蹲岗 + 邮箱/Bark/企微/飞书/钉钉等 8 通道推送，3 档防风控护栏
+- 跨 6 招聘平台去重聚合，输出 P25/中位/P75 薪资分位与技能热榜
+- 本地 0 Token 的 10 维打分、红线排雷与托盘水位闸蹲岗推送
+- 接入 DeepSeek/千问/GLM/Kimi/OpenAI/Ollama 做联网背调与简历优化，外发前脱敏核对
+- 内置 JDK/Node/Chromium 的 Windows 便携包，解压双击即用
 
 ## 适用场景
 
-- 求职前摸清同城真实薪资与技能需求行情
-- 后台蹲守好岗并即时推送到手机
-- 用 AI 做公司背调、改简历和面试准备
-- 多 Offer 之间折算时薪做量化对比决策
+- 毕业后想看清同城真实薪资和学历门槛再筛岗
+- 长期蹲守心仪岗位并在新岗出现时收到推送
+- 求职前对公司做联网背调、按真实经历改简历备面试
+- 多份 Offer 之间按有效时薪做横向对比
 
 ## 场景标签
 
- · 领域:求职招聘/个人效率工具
+ · 领域:求职/招聘工具
 
 ## 证据(README 行号)
 
-> L63: 纯聊天 AI 像一位聪明但两手空空的顾问——你得自己跑腿找岗位、复制粘贴、记笔记，聊完关掉窗口它就忘了。择栖做的不是“再套一个聊天框”，而是**给 AI 配齐真实数据、工具、标尺与长期记忆的本地工作台（AI Harness）**：
-> L137: 不用学写 Prompt、不用来回复制粘贴 JD。接上 **DeepSeek、通义千问、智谱 GLM、Kimi / Moonshot、OpenAI 或本地 Ollama**，全套专业顾问流程点一下就能跑通：
-> L165: 1. 前往 Releases 发布页 下载 Windows 全内置便携包 **`ZeQi-Portable-Full-*.zip`**（内置 Java、Node.js 与开源 Chromium）。桌面窗口依赖 Windows 1
+> L144: 不用学写 Prompt、不用来回复制粘贴 JD。接上 **DeepSeek、通义千问、智谱 GLM、Kimi / Moonshot、OpenAI 或本地 Ollama**，全套专业顾问流程点一下就能跑通：
+> L172: 1. 前往 Releases 发布页 下载 Windows 全内置便携包 **`ZeQi-Portable-Full-*.zip`**（内置 Java、Node.js 与开源 Chromium）。桌面窗口依赖 Windows 1
+> L214: - **后端**：JDK 21 · Spring Boot 3.5 · Gradle 9.7 · MyBatis-Plus · SQLite 3 (WAL)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "banbanzhige/zeqi 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 14 --> 262
-    line [34, 231, 242]
+    title "banbanzhige/zeqi 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 13 --> 269
+    line [34, 231, 242, 248]
 ```
 
-2026-12-09 34 → 2026-12-12 242（+208）
+2026-12-09 34 → 2026-12-13 248（+214）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `647a5860b0a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `59d04ab42532` · [字段定义](../../DATASET.md)*

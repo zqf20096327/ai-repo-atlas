@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pavlovfilmdirector/ComfyUI-VFX-Suite 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-12-12"]
+    title "pavlovfilmdirector/ComfyUI-VFX-Suite 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-23", "2026-12-12", "2026-12-13"]
     y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25]
+    line [22, 23, 24, 25, 25]
 ```
 
-2026-11-13 22 → 2026-12-12 25（+3）
+2026-11-14 22 → 2026-12-13 25（+3）
 
 
 ---

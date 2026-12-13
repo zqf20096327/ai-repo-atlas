@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sahilrajpurkar03/nlp-pnp-robotic-arm 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-13 73 → 2026-12-12 73（+0）
+2026-11-14 73 → 2026-12-13 73（+0）
 
 
 ---

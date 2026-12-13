@@ -46,12 +46,12 @@ SMACT（Semiconducting Materials by Analogy and Chemical Theory）是基于化�
 ```mermaid
 xychart-beta
     title "WMD-group/SMACT 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-12-10", "2026-12-13"]
     y-axis "stars" 147 --> 151
     line [148, 149, 150, 150]
 ```
 
-2026-11-13 148 → 2026-12-12 150（+2）
+2026-11-14 148 → 2026-12-13 150（+2）
 
 
 ---

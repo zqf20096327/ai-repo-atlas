@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/azure-ai-search-multimodal-sample 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-13 68 → 2026-12-12 68（+0）
+2026-11-14 68 → 2026-12-13 68（+0）
 
 
 ---

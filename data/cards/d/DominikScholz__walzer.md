@@ -2,9 +2,9 @@
 
 ⭐ 726 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DominikScholz/walzer) · [官网](https://dominikscholz.github.io/walzer/) · 个人维护
 
-**用几行 JavaScript 写歌并在应用内渲染播放的音频库**
+**让开发者与 AI 用几行 JS 写歌并在应用中播放的音乐引擎**
 
-Walzer 由两部分组成：浏览器交互编辑器（实时试听每次编辑）和渲染库（歌曲以短文本文件表示，由约 350 KB gzipped 的 WASM 引擎或原生 Rust crate/C 库在运行时用采样乐器、滤波器、混响与 sidechain 混音渲染）。歌曲编译为不含 JavaScript 的 JSON score，同一 Rust 引擎保证浏览器与原生渲染一致。其设计假定大量曲目将由 agent 编写：错误报行号、可命令行渲染 WAV 供 agent 校验，并要求 AI agent 引用所使用版本的最新文档。处于早期阶段，语言符号可能变更；需 Node.js 22.12+。
+Walzer 提供两部分：浏览器交互式编辑器（人或 agent 写歌并实时试听）与小型渲染引擎（浏览器 WASM、Rust crate、C 库或 CLI），歌曲编译为不含 JavaScript 的 JSON score 后由同一 Rust 代码渲染相同音频。设计假定 agent 写多数曲目：报错带行号、score 可被 agent 读取检查、CLI 可渲染 WAV 且缺样本时按名称报错。语言记法源自 Tidal Cycles，标注为实验性、版本间可能变动；运行需 Node.js 22.12+。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ Walzer 由两部分组成：浏览器交互编辑器（实时试听每次编辑�
 
 ## 能力要点
 
-- 歌曲为几行 JavaScript，编译为可移植的 JSON score，由约 350 KB gzipped 的 Rust/WASM 引擎运行时渲染
-- 提供浏览器 WASM、Rust crate、C 库和 CLI 四种运行途径，渲染结果一致
-- 面向 agent 的设计：报错含行号、npm run render 输出 WAV 供校验
-- 编辑器在无网络沙箱中编译歌曲
+- 歌曲为短文本文件，由约 350 KB gzipped WASM 引擎运行时渲染采样乐器与效果
+- AI-first 设计：报错带行号、score 可检查、`npm run render` 支持 agent 无浏览器渲染
+- 浏览器 WASM 与原生 Rust/C 引擎渲染相同音频，CLI 输出 WAV 即应用播放内容
+- 编辑器在无网络沙箱中编译每首歌
 
 ## 适用场景
 
-- 在网页或原生应用/游戏中内嵌程序化背景音乐
-- 用实时编辑器边写边听地创作短曲
-- 让 AI agent 编写并渲染歌曲后校验 WAV 输出
+- 为应用或游戏嵌入跟随强度的程序化背景音乐
+- 用几行 JavaScript 进行 live coding 写作歌曲
+- 让 AI agent 生成曲目并用 CLI 渲染 WAV 自检
 
 ## 场景标签
 
- · 领域:音频/音乐编程
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L18: Walzer aims to be the three.js of audio. It has two parts:
 > L21: - **A rendering library** that plays the finished song inside your app: in the browser as WASM, or natively as a Ru
 > L25: Walzer is **AI-first**. Its design assumes an agent will write many of the tracks:
 
@@ -45,14 +44,14 @@ Walzer 由两部分组成：浏览器交互编辑器（实时试听每次编辑�
 
 ```mermaid
 xychart-beta
-    title "DominikScholz/walzer 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 0 --> 761
-    line [48, 652, 697]
+    title "DominikScholz/walzer 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 793
+    line [48, 652, 697, 726]
 ```
 
-2026-12-09 48 → 2026-12-12 697（+649）
+2026-12-09 48 → 2026-12-13 726（+678）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8e0cb3c40280` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `27c1ce713262` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 231 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/weaviate/weaviate-python-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/python) · 组织维护
 
-**Weaviate 向量数据库的官方 Python 客户端库**
+**Weaviate 向量数据库的官方 Python 客户端**
 
-Weaviate 的 Python 原生客户端，用于与 Weaviate 实例交互，发布于 PyPI（包名 weaviate-client），提供官方文档、参考手册与社区支持渠道。要求 Python 3.11 及以上；4.X 版本处于活跃支持状态，3.X 已弃用、仅接收关键修复与依赖更新。README 本身较简短，具体 API 用法指向 weaviate.io 的官方文档与 ReadTheDocs 参考页。
+连接 Weaviate 向量数据库的官方 Python 客户端：提供同步与异步两套 API，通过 REST 与 gRPC 通信，支持集合管理及向量、关键词、混合搜索。主包 weaviate-client 面向 CPython 应用与数据写入；另提供 weaviate-client-web 在 Pyodide（浏览器 WebAssembly）环境运行异步客户端，经由 gRPC-Web 访问。支持连接本地实例、Weaviate Cloud，并可在 Linux/macOS 从 Python 进程内嵌启动 Weaviate 二进制；需 Python 3.11+，浏览器端存在密钥暴露与 CORS、服务端批处理不可用等限制。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Weaviate 的 Python 原生客户端，用于与 Weaviate 实例交互，发布�
 
 ## 能力要点
 
-- 与 Weaviate 实例交互的 Python 原生客户端
-- 要求 Python 3.11 及以上版本
-- 4.X 活跃支持，3.X 仅关键修复与依赖更新
-- 提供 ReadTheDocs 参考文档与社区论坛支持
+- 同步与异步客户端，经 REST 和 gRPC 与服务器通信
+- Pyodide 浏览器构建（weaviate-client-web，gRPC-Web 通道）
+- 支持向量、关键词与混合搜索及集合管理
+- Embedded Weaviate：从 Python 进程内嵌启动 Weaviate（Linux/macOS）
 
 ## 适用场景
 
-- 在 Python 应用中读写 Weaviate 向量数据库
-- 构建语义检索/向量搜索流程的客户端接入层
-- 维护旧版 3.X 客户端的项目获取关键修复
+- 为应用脚本接入 Weaviate 向量数据库并管理集合
+- 在浏览器页面、marimo 笔记本或 Web Worker 中查询 Weaviate
+- 编写向量化数据并执行向量/混合检索的数据写入脚本
 
 ## 场景标签
 
- · 领域:数据库/向量搜索基础设施
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: A python native client for easy interaction with a Weaviate instance.
-> L21: The client is tested for python 3.11 and higher.
+> L3: The official Python client for Weaviate, the open-source vector database.
+> L14: |`weaviate-client`|Apps, scripts and data ingestion. Has a sync client and an async client. Talks to Weaviate over 
+> L15: |`weaviate-client-web`|Running the async client in a browser page, a marimo notebook or a Web Worker. Talks to Weav
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-python-client 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-06", "2026-12-13"]
     y-axis "stars" 229 --> 232
     line [230, 231, 231]
 ```
 
-2026-11-13 230 → 2026-12-12 231（+1）
+2026-11-14 230 → 2026-12-13 231（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `3d73c815f099` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `83205bee3f29` · [字段定义](../../DATASET.md)*

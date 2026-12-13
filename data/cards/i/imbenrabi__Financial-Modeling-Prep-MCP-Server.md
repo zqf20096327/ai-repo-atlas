@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imbenrabi/Financial-Modeling-Prep-MCP-Server 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 148 --> 150
     line [149, 149]
 ```
 
-2026-11-13 149 → 2026-12-12 149（+0）
+2026-11-14 149 → 2026-12-13 149（+0）
 
 
 ---

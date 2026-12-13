@@ -2,9 +2,9 @@
 
 ⭐ 380 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/niaka3dayo/agent-skills-vrc-udon) · 个人维护
 
-**教 AI 编码代理生成正确 UdonSharp 代码的技能知识库**
+**教 AI 编码代理正确生成 VRChat UdonSharp 代码的技能与规则库**
 
-面向 AI 编码代理的 VRChat UdonSharp 知识库，包含技能文件（SKILL.md）、约束规则与验证钩子三类内容：技能覆盖编译限制、网络同步、事件、SDK 版本特性与 17 个代码模板；规则文件在代码生成前约束代理行为；PostToolUse 钩子检查代理写入的每个 .cs 文件并将发现反馈给代理，且从不阻止编辑。仅支持最新稳定 SDK 3.10.6，旧版条目标为历史参考。不分发 VRChat SDK 或 UdonSharp，不含可执行代码。
+面向 AI 编码代理的知识包：以 skills、规则文件与校验钩子三种形式提供 UdonSharp 编译约束、网络同步模式、SDK 版本特性表等知识，使代理在生成 C# 代码时规避运行时不支持的特性（List<T>、async/await、try/catch 等）。PostToolUse 钩子检查代理写入的每个 .cs 文件并将发现回传给代理，支持 Bash 与 PowerShell 校验器。通过 skills CLI、Claude Code 插件或 git clone 安装到 VRChat Unity 项目；不接受外部 PR，仅支持最新稳定 SDK 3.10.7。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 技能+规则+验证钩子三层结构，钩子检查代理写入的每个 .cs 文件
-- 覆盖 Udon 运行时禁用的 C# 特性及其替代方案（List<T>→DataList 等）
-- 包含同步决策树、数据预算目标与反模式库
-- 同时支持 Bash 与 PowerShell 验证器，兼容 Codex 的 apply_patch 输入
+- 技能+规则+校验钩子三层结构，钩子将检查结果回传给代理
+- Udon 运行时被阻断 C# 特性清单及替代写法（List<T>→DataList 等）
+- 17 个 UdonSharp 代码模板与同步决策树、数据预算目标
+- 支持 Claude Code 插件、skills CLI、git clone 三种安装方式
 
 ## 适用场景
 
-- 在 VRChat Unity 项目中让 Claude Code/Codex/Gemini CLI 生成符合 Udon 约束的代码
-- 为世界开发查找 SDK 3.10.6 特性参考与同步模式模板
-- 用验证钩子自动检测 AI 生成代码中的运行时禁用特性与同步膨胀
+- 在 VRChat Unity 项目中让 AI 代理生成符合 Udon 编译约束的代码
+- 用校验钩子自动检查代理写入的 .cs 文件中的同步与网络反模式
+- 查询各 VRChat SDK 版本特性引入情况做迁移参考
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L14:  Skills, rules, and validation hooks that teach AI coding agents to generate correct UdonSharp code
 > L29: This repository provides AI coding agents with the knowledge to generate correct UdonSharp code from the start.
-> L248: > This repository is a **personal knowledge base** for AI coding agents to generate correct UdonSharp code. It doe
+> L149: A PostToolUse hook checks every `.cs` file the agent writes or edits and reports what it finds back to the agent.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "niaka3dayo/agent-skills-vrc-udon 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12"]
+    title "niaka3dayo/agent-skills-vrc-udon 星数(近 12 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 366 --> 381
-    line [368, 367, 369, 370, 371, 372, 374, 377, 378, 379, 380]
+    line [368, 367, 369, 370, 371, 372, 374, 377, 378, 379, 380, 380]
 ```
 
-2026-11-13 368 → 2026-12-12 380（+12）
+2026-11-14 368 → 2026-12-13 380（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `891f0c122266` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e28c56581bb9` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L33: Every request returns a JSON audit trace containing the proof trees, the temporal network, the plan DAG, the routin
 > L31: - A **reinforcement-learned router** sends each request to the cheapest LLM tier likely to handle it, and a **behav
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saberfazliahmadi/neurosymbolic-llm-orchestrator 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-12 5 → 2026-12-13 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d292ec481193` · [字段定义](../../DATASET.md)*

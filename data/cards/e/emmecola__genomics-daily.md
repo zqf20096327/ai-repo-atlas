@@ -45,12 +45,12 @@ Genomics Daily 是一个 Python 脚本工具：按 keywords.txt 中的关键词�
 ```mermaid
 xychart-beta
     title "emmecola/genomics-daily 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-13 12 → 2026-12-12 12（+0）
+2026-11-14 12 → 2026-12-13 12（+0）
 
 
 ---

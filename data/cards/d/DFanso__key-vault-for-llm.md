@@ -41,6 +41,18 @@ kv 是运行在本机的加密保险库与 MCP stdio 服务器：把 API token�
 > L9:  MCP stdio server
 > L44: - **Works with any MCP client:** Claude Code, Cursor, Codex, Windsurf, VS Code
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DFanso/key-vault-for-llm 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `815e1d9a0c48` · [字段定义](../../DATASET.md)*

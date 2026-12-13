@@ -45,13 +45,13 @@ Unreal Engine 插件（支持 UE 5.1-5.8，Windows/Android，Linux 标注即将�
 
 ```mermaid
 xychart-beta
-    title "endink/Mediapipe4u-plugin 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    title "endink/Mediapipe4u-plugin 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-27", "2026-12-12", "2026-12-13"]
     y-axis "stars" 511 --> 515
-    line [512, 513, 514]
+    line [512, 513, 514, 514]
 ```
 
-2026-11-13 512 → 2026-12-12 514（+2）
+2026-11-14 512 → 2026-12-13 514（+2）
 
 
 ---

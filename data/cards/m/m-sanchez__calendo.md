@@ -42,6 +42,18 @@
 > L32: Search boxes, chatbots, AI assistants, report filters, log queries: anywhere people type when they mean, calendo tu
 > L55: Language models don't know what day it is unless you tell them, and when a date could mean two things they tend to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m-sanchez/calendo 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-12 6 → 2026-12-13 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6e7c5ffc79ea` · [字段定义](../../DATASET.md)*

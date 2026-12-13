@@ -44,13 +44,13 @@ Rust 编写的 CLI 与 MCP 服务器，让 Claude Code、Codex 等 AI agent 经 
 
 ```mermaid
 xychart-beta
-    title "axwith/agent-galaxy 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "axwith/agent-galaxy 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 28 --> 32
-    line [29, 31]
+    line [29, 31, 31]
 ```
 
-2026-12-10 29 → 2026-12-12 31（+2）
+2026-12-10 29 → 2026-12-13 31（+2）
 
 
 ---

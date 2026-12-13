@@ -41,6 +41,18 @@ Rust + wgpu 编写的 3D 引擎，agent 用类型化 TypeScript 场景文档（d
 > L22: Agents write a scene as typed TypeScript with `@motion-sdk/scene`, not a renderer program. The types catch mistakes
 > L154: The `skills/` folder holds Agent Skills that teach an agent to use Motion SDK. They work with Claude Code, Cursor,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brainfish-ai/motion 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 25
+    line [6, 24]
+```
+
+2026-12-12 6 → 2026-12-13 24（+18）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b5a767bad69a` · [字段定义](../../DATASET.md)*

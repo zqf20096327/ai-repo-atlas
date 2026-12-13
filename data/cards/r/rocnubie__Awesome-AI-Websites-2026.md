@@ -39,6 +39,18 @@
 > L3: > A curated list of the best **free AI websites** and **online AI tools** in 2026 — AI image generators, AI video ge
 > L9: ## Contents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rocnubie/Awesome-AI-Websites-2026 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cad476d81c94` · [字段定义](../../DATASET.md)*

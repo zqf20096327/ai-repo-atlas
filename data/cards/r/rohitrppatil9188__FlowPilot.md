@@ -40,6 +40,18 @@
 > L42: - **Fast Local Lane:** Everyday Windows commands (`brightness`, `sound`, `open app/folder`, `copy folder`, `maximiz
 > L44: - **Smart App Lane (Jev + Vision):** Uses **Microsoft UI Automation (UIA)** and built-in **Microsoft Windows OCR** 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rohitrppatil9188/FlowPilot 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-12 7 → 2026-12-13 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d0c072f07190` · [字段定义](../../DATASET.md)*

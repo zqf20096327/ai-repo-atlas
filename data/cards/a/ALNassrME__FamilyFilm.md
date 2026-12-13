@@ -41,6 +41,18 @@ Windows 桌面程序（单文件 exe，免安装），将影片交给 Claude 分
 > L28: 1. **Reviews the whole movie with Claude** (Anthropic's AI): Claude looks at pictures of the scenes and reads
 > L33: 3. **Makes a new copy of the movie** without the scenes you choose. The picture and sound are copied as they
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ALNassrME/FamilyFilm 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7d735f778372` · [字段定义](../../DATASET.md)*

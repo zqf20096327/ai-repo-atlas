@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lufox-digital/agent-rules-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-12"]
+    title "lufox-digital/agent-rules-skill 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-13"]
     y-axis "stars" 93 --> 96
-    line [94, 95]
+    line [94, 95, 95]
 ```
 
-2026-12-05 94 → 2026-12-12 95（+1）
+2026-12-05 94 → 2026-12-13 95（+1）
 
 
 ---

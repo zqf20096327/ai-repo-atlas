@@ -44,13 +44,13 @@ Awesome List 形式的论文与资源汇总，收录 Mixture of Experts (MoE) �
 
 ```mermaid
 xychart-beta
-    title "SuperBruceJia/Awesome-Mixture-of-Experts 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-12"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 77, 77]
+    title "SuperBruceJia/Awesome-Mixture-of-Experts 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-12-13"]
+    y-axis "stars" 76 --> 79
+    line [77, 78, 77, 77]
 ```
 
-2026-11-13 76 → 2026-12-12 77（+1）
+2026-11-14 77 → 2026-12-13 77（+0）
 
 
 ---

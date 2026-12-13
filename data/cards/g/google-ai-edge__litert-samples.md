@@ -2,9 +2,9 @@
 
 ⭐ 516 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-ai-edge/litert-samples) · [官网](https://developers.google.com/edge/litert) · 组织维护
 
-**Google LiteRT 端侧推理的示例应用、模型转换配方与基准测试中心**
+**为移动/边缘开发者提供 LiteRT 端侧推理示例、模型转换配方与 Agent 技能**
 
-google-ai-edge 组织下的开发者示例仓库，覆盖 LiteRT（端侧推理运行时）与 LiteRT-LM（LLM 编排层）的参考应用、模型转换/量化/验证流水线、真机基准测试以及面向 AI 编码代理的 SKILL.md 技能集。样本横跨 Android/iOS/Flutter/Web/Linux/Raspberry Pi，模型从 Hugging Face litert-community 在线拉取，配套 WebGPU 浏览器演示与 Colab 云端真机基准。仓库本身不含核心运行时，需配合 LiteRT-CLI 等生态工具使用。
+Google AI Edge 的官方示例仓库，收录运行在 LiteRT 与 LiteRT-LM 之上的参考应用（Android/iOS/Flutter/Web/Linux/树莓派）、端到端模型转换与量化验证配方、真机基准测试笔记本，以及供 AI 编码 Agent 使用的 SKILL.md 技能。样例与 Hugging Face litert-community 上 400+ 预转换模型联动，可通过 litert CLI 下载、运行与基准测试，或直接在浏览器端以 WebGPU/WASM 运行演示。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ google-ai-edge 组织下的开发者示例仓库，覆盖 LiteRT（端侧推理�
 
 ## 能力要点
 
-- 34 任务的 Model Zoo 单应用（21 视觉/8 音频/5 文本）
-- 端到端模型转换配方（转换/量化/验证/基准）覆盖多个开源模型
-- 9 个 SKILL.md 代理技能用于自动化模型生命周期
-- 5 个零服务器 WebGPU 浏览器演示与 Chrome 扩展
+- 覆盖 34 个任务的 LiteRT Model Zoo 示例应用（视觉/音频/文本）
+- 针对多个模型家族的可复现转换、量化与验证配方
+- 9 个供 AI 编码 Agent 安装的端到端 SKILL.md 技能
+- 5 个纯客户端 WebGPU 浏览器演示与 Chrome 扩展
 
 ## 适用场景
 
-- 在手机或树莓派上跑通端侧 LLM/语音/视觉模型
-- 把 Hugging Face checkpoint 转换为 .litertlm/.tflite 并量化验证
-- 用云真机平台对模型做实机基准测试
-- 为编码代理配置端侧模型工作流技能
+- 把 Hugging Face 上的预转换模型接入手机或桌面应用
+- 在浏览器里零安装体验端侧分割、OCR、TTS 等演示
+- 用 AI 编码 Agent 借助技能模板搭建端侧 AI 应用
+- 在真机或云端设备平台上基准测试模型性能
 
 ## 场景标签
 
-`模型评测` `模型量化` `推理引擎` · 领域:评测与运维
+`模型评测` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5:  **Official sample applications, end-to-end model conversion recipes, model benchmarks, and AI coding agent skills f
-> L62: |**`google-ai-edge/litert-samples`** *(You are here)*|Reference apps (Android, iOS, Flutter, Web, Linux/Pi), conver
+> L21: Welcome to **`litert-samples`** — the central developer hub for
 > L22: * **LiteRT** (Google's high-performance, cross-platform, production-proven on-device inference, powering Google and
+> L72: |**`google-ai-edge/litert-samples`** *(You are here)*|Reference apps (Android, iOS, Flutter, Web, Linux/Pi), conver
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "google-ai-edge/litert-samples 星数(近 17 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 492 --> 518
-    line [494, 495, 496, 498, 499, 500, 499, 500, 505, 506, 505, 508, 511, 512, 513, 514, 516]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 493 --> 518
+    line [495, 496, 498, 499, 500, 499, 500, 505, 506, 505, 508, 511, 512, 513, 514, 516, 516]
 ```
 
-2026-11-13 494 → 2026-12-12 516（+22）
+2026-11-14 495 → 2026-12-13 516（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `52157fa419c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `74a73b39546f` · [字段定义](../../DATASET.md)*

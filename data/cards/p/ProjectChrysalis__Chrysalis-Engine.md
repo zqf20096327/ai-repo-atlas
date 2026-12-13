@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ProjectChrysalis/Chrysalis-Engine 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-12-12"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34]
+    title "ProjectChrysalis/Chrysalis-Engine 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35]
 ```
 
-2026-11-13 31 → 2026-12-12 34（+3）
+2026-11-14 31 → 2026-12-13 35（+4）
 
 
 ---

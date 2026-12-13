@@ -2,9 +2,9 @@
 
 ⭐ 312 · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
 
-**面向计算生物研究者的 AI 分子构象与分子动力学论文清单**
+**AI 生成分子构象与分子动力学研究的论文与数据集清单**
 
-以 GitHub 清单形式收录利用生成式人工智能与深度学习研究分子构象（小分子、RNA、肽、蛋白质、酶、抗体、PPI）与分子动力学（力场）的文献资源。按 Reviews、数据集与软件包、分子动力学、神经网络力场、各类生成方法（AlphaFold/VAE/GAN/Flow/Diffusion/LLM-MD 等）分类组织，并按分子类型的构象动力学细分条目；条目附论文出处及 code/data 链接。GPL 许可，标注 Updating 状态。
+覆盖小分子、RNA、肽、蛋白质、酶、抗体及 PPI 的构象生成与分子动力学（力场）文献清单，按深度学习构象生成（AlphaFold/VAE/GAN/扩散/流匹配等）、神经网络势、AI4MD 引擎、数据集与软件包等类别组织条目，每条附论文出处与年份。收录综述、基准数据集（PED、OMol25 等）与 Python 包 MMolearn。面向计算生物学与化学研究者做文献检索与选型参考，无安装运行内容。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 覆盖 8 类分子对象的构象与动力学文献目录
-- 按生成式方法分类（AlphaFold/自回归/LSTM/Transformer/VAE/GAN/Flow/Diffusion/Score 等）
-- 收录数据集与软件包条目并附 code/data 链接
-- 另含神经网络势、AI-QuantumChem、Agent-based-MD 等专题
+- 按生成方法分类的分子构象生成文献（AlphaFold/VAE/GAN/Flow/Diffusion 等 10+ 类）
+- 收录机器学习原子间势与神经分子力场文献条目
+- 整理分子动力学构象数据集（PED、DynaRepo、OMol25、QMe14S 等）
+- 按分子类型（小分子/RNA/肽/蛋白/酶/抗体/PPI）组织构象动力学条目
 
 ## 适用场景
 
-- 查找分子构象生成与分子动力学方向的 AI 论文
-- 为机器学习势/力场研究寻找公开数据集
-- 了解生成式模型在生物分子模拟中的应用脉络
+- 查找用生成模型采样蛋白构象的论文与基准数据集
+- 调研机器学习势函数在分子动力学中的应用进展
+- 为分子模拟研究寻找可用的公开数据集
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: ## awesome-AI4MolConformation-MD
 > L4: List of **molecules ( small molecules, RNA, peptide, protein, enzymes, antibody, and PPIs) conformations** and **mol
-> L16: |Reviews|Datasets and Package|Molecular dynamics|Molecular Force Fields|
+> L36: ## Reviews
+> L160: ### Datasets
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AspirinCode/awesome-AI4MolConformation-MD 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-13"]
     y-axis "stars" 306 --> 313
     line [307, 308, 310, 311, 312, 312]
 ```
 
-2026-11-13 307 → 2026-12-12 312（+5）
+2026-11-14 307 → 2026-12-13 312（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4b36ec822e57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9bc0860d1208` · [字段定义](../../DATASET.md)*

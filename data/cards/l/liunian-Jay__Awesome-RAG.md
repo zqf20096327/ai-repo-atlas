@@ -1,10 +1,10 @@
 # liunian-Jay/Awesome-RAG
 
-⭐ 522 · 推送 2026-12-11 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 组织维护 · 中文 README
+⭐ 522 · 推送 2026-12-11 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
 
-**面向研究者的 RAG 论文与资源追踪清单**
+**RAG 研究进展的论文清单：按月整理 LLM 检索增强生成文献**
 
-收录检索增强生成（RAG）方向的学术论文清单：按会议（NIPS/EMNLP/ACL/ICML/ICLR）与年月组织已接收及最新论文条目，附评测数据集列表（HotpotQA、SQuAD 等）、综述链接和开源项目资源页。维护者同时发布自身的 RAG 研究成果（CoCoA、GainRAG、QAgent 等）并在 News 区更新。README 声明近期未积极维护，征集接手者。
+以清单形式收录面向大语言模型的检索增强生成（RAG）研究资源：按年份与月份整理 2024-2026 年论文条目，汇总 NIPS/EMNLP/ACL/ICML/ICLR 等会议收录论文，附评估数据集列表（HotpotQA、SQuAD、MuSiQue 等）、综述合集与相关开源项目（LightRAG、RAGFlow、ApeRAG 等）。README 声明该仓库近期未活跃维护，欢迎贡献者接手。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 按会议与年月索引的 RAG 论文清单（2024-2026）
-- 收录 7 篇 RAG 综述链接
-- RAG 评测数据集列表（HotpotQA、2WikiMultiHopQA 等）
-- 相关开源项目资源页（LightRAG、RAGFlow、ApeRAG 等）
+- 按月份组织 2024-2026 年 RAG 论文条目
+- 汇总五大会议（NIPS/EMNLP/ACL/ICML/ICLR）收录论文
+- 收录 RAG 评估数据集与综述论文链接
+- 附带相关开源 RAG 项目列表
 
 ## 适用场景
 
-- 调研 RAG 方向的最新论文进展
-- 查找 RAG 评测基准数据集
-- 浏览 RAG 相关开源项目资源
+- 查找特定月份发表的 RAG 研究论文
+- 调研 RAG 领域综述与评估数据集
+- 了解 Agentic RAG、GraphRAG 等方向的研究进展
 
 ## 场景标签
 
-`RAG` `精选清单` · 领域:知识与检索
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: 💡 List of recent developments in Retrieval-Augmented Generation (RAG) for large language models (LLM).
-> L11: ### 📌 Accepted papers
-> L84: ## 🔥Latest Papers
+> L7: 🤗 We welcome and encourage researchers to submit pull requests to update information in their papers!
+> L86: ## 🔥Latest Papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "liunian-Jay/Awesome-RAG 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-13"]
     y-axis "stars" 519 --> 523
     line [521, 520, 521, 522, 522]
 ```
 
-2026-11-13 521 → 2026-12-12 522（+1）
+2026-11-14 521 → 2026-12-13 522（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d03862f49925` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `08f70d045e54` · [字段定义](../../DATASET.md)*

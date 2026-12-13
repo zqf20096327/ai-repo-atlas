@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kazama-Suichiku/Houdini-Agent 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
-    y-axis "stars" 375 --> 378
-    line [376, 377]
+    title "Kazama-Suichiku/Houdini-Agent 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 375 --> 379
+    line [376, 377, 378]
 ```
 
-2026-12-09 376 → 2026-12-12 377（+1）
+2026-12-09 376 → 2026-12-13 378（+2）
 
 
 ---

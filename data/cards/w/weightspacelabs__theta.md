@@ -45,13 +45,13 @@ Theta 是权重空间学习基础模型：将 PyTorch 模型权重编码进可�
 
 ```mermaid
 xychart-beta
-    title "weightspacelabs/theta 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 485 --> 637
-    line [497, 625]
+    title "weightspacelabs/theta 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 479 --> 702
+    line [497, 625, 684]
 ```
 
-2026-12-10 497 → 2026-12-12 625（+128）
+2026-12-10 497 → 2026-12-13 684（+187）
 
 
 ---

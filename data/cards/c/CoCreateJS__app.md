@@ -41,6 +41,18 @@
 > L25: * **Zero Build Step:** Runs directly in the browser via standard HTML files—no Webpack, Vite, or client-side compil
 > L120: `CoCreate-app` includes node management controls capable of managing, provisioning, and auto-scaling server nodes 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoCreateJS/app 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-12 54 → 2026-12-13 54（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `89700a852cac` · [字段定义](../../DATASET.md)*

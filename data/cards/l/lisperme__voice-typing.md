@@ -42,6 +42,18 @@
 > L7: With **BYOK** (bring your own key), Lisper is free. You connect it to a speech recognition service and a text model 
 > L71: No. Lisper is free to download, and the app is proprietary. This repository hosts documentation, setup guides and t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lisperme/voice-typing 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
+```
+
+2026-12-12 8 → 2026-12-13 12（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0d46bbb18a7c` · [字段定义](../../DATASET.md)*

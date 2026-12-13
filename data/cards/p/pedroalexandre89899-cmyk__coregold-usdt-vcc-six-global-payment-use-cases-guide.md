@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 3 --> 63
-    line [8, 16, 27, 42, 58]
+    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 1 --> 85
+    line [8, 16, 27, 42, 58, 78]
 ```
 
-2026-12-04 8 → 2026-12-12 58（+50）
+2026-12-04 8 → 2026-12-13 78（+70）
 
 
 ---

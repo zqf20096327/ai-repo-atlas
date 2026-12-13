@@ -45,12 +45,12 @@ ModelScope 官方的 Python 客户端：通过单一 HubApi 类或 ms-hub 命令
 ```mermaid
 xychart-beta
     title "modelscope/modelscope_hub 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-13 16 → 2026-12-12 16（+0）
+2026-11-14 16 → 2026-12-13 17（+1）
 
 
 ---

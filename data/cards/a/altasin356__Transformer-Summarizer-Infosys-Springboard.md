@@ -45,12 +45,12 @@ LumenScribe 提供抽象式（Transformer 生成）与抽取式（规则打分�
 ```mermaid
 xychart-beta
     title "altasin356/Transformer-Summarizer-Infosys-Springboard 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-13 56 → 2026-12-12 56（+0）
+2026-11-14 56 → 2026-12-13 56（+0）
 
 
 ---

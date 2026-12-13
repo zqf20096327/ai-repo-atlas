@@ -2,9 +2,9 @@
 
 ⭐ 412 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/deemo0666/pallas-agent) · [官网](https://pallas-agent.com) · 个人维护 · 中文 README
 
-**跨 iPhone/iPad/Mac 的个人 AI 助手：代打电话、控屏、跑代码**
+**iOS/iPad/Mac 个人 AI 助手：代操作已登录应用与 AI 打电话**
 
-原生 Swift/SwiftUI 应用，内建移动版 DeepSeek Harness 引擎，本地任务在设备上运行，模型推理用用户选择的在线服务。功能包括：以 Twilio 号码代打真实电话并转写录音、读取屏幕并代操作其他应用、内建 arm64 Linux 虚拟机（bash/Python/Node.js 等）运行脚本处理文件、多设备配对群聊派发任务、日历/提醒与定时任务、内置浏览器代填表单。通过 TestFlight 安装，需 iOS 18+；AI 电话与手机控制需另行配置。
+以 Swift/SwiftUI 编写的原生个人 AI 代理，覆盖 iPhone、iPad 与 Mac。用户在 Main Chat 中下达任务，代理可在设备上读取屏幕并点击、滑动、输入来操作已登录应用而无需交出密码；可通过 Twilio 号码发起真实 AI 电话并随时人工接管；内置浏览器自动填表；支持设备配对与群聊协作、日历/提醒、定时任务、本地 Linux 虚拟机中运行代码。执行与会话数据留在本机，模型推理直连用户自选的提供方。电话功能需单独配置云端号码与 API key，手机控制组件在 iOS 18–26 需经 Mac 安装器安装且免费签名 7 天过期。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 以 Twilio 号码代打真实电话，带实时字幕、录音转写与中途接管
-- 屏幕读取+点击/滑动/输入的应用控制，关键操作默认先询问
-- 内建 arm64 Linux 虚拟机，预装 Python/Node.js/ pandas/NumPy/DuckDB 等
-- 多设备配对与群聊 @-mention 派发任务，结果回传原聊天
+- 读取屏幕并模拟点击/滑动/输入，代操作已登录应用而无需提供密码
+- AI 电话拨打（Twilio 号码）配实时字幕、监听与人工接管
+- 本地 arm64 Linux 虚拟机预装 Python/Node 及 pandas/NumPy/DuckDB 等用于运行脚本
+- 多设备配对与端到端加密群聊，可跨 iPhone/iPad/Mac 分派任务
 
 ## 适用场景
 
-- 让 AI 代打餐厅订位电话并收听/接管通话
-- 让手机自动清理表格、生成报告并回传文件
-- 在 iPad 上发任务让配对的 Mac 下载安装包并生成网页简报
-- 定时自动执行天气播报与提醒任务
+- 让代理替我在 App 里完成填表、记账、写便签等日常操作
+- 让 AI 打电话替我订餐厅并全程监听必要时接管
+- 在手机上运行 Python 清洗表格并生成报告文件
+- 把任务分派给家里的 iPad 或 Mac 执行并回传结果
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  An AI assistant that works across iPhone, iPad, and Mac
-> L6: Each of your devices has its own Pallas. You talk to it in one Main Chat that carries on from day to day, and the wo
-> L8: Pallas Agent is a native Swift and SwiftUI app with a mobile-adapted DeepSeek Harness engine built in. The engine an
+> L3:  A personal AI agent for iPhone, iPad, and Mac — handles chores in your signed-in apps, on the web, and over the pho
+> L6: **Pallas Agent** (pallas-agent.com) is a native Swift and SwiftUI personal AI agent for **iPhone, iPad, and Mac**. E
+> L8: Execution, signed-in app sessions, long-term memory, and authorized files stay on your own devices. Model inference 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "deemo0666/pallas-agent 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "deemo0666/pallas-agent 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 73 --> 442
-    line [103, 104, 144, 265, 409, 412]
+    line [103, 104, 144, 265, 409, 412, 412]
 ```
 
-2026-12-03 103 → 2026-12-12 412（+309）
+2026-12-03 103 → 2026-12-13 412（+309）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `d2d9782d4493` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `82e4801ec503` · [字段定义](../../DATASET.md)*

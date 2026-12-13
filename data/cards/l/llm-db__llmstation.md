@@ -46,12 +46,12 @@ USENIX ATC 2025 论文《Resource Multiplexing in Tuning and Serving Large Langu
 ```mermaid
 xychart-beta
     title "llm-db/llmstation 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-13 10 → 2026-12-12 10（+0）
+2026-11-14 10 → 2026-12-13 10（+0）
 
 
 ---

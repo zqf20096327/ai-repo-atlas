@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seeyouagain-laoda/comfy-minimax-h3-tutorial 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-11-10", "2026-11-19", "2026-12-12"]
+    title "seeyouagain-laoda/comfy-minimax-h3-tutorial 星数(近 5 点)"
+    x-axis ["2026-10-19", "2026-11-10", "2026-11-19", "2026-12-12", "2026-12-13"]
     y-axis "stars" 5 --> 11
-    line [6, 7, 8, 10]
+    line [6, 7, 8, 10, 10]
 ```
 
-2026-10-18 6 → 2026-12-12 10（+4）
+2026-10-19 6 → 2026-12-13 10（+4）
 
 
 ---

@@ -47,12 +47,12 @@ Python 特征工程框架，将预处理流程声明为按序步骤（recipe）�
 ```mermaid
 xychart-beta
     title "tidymodels/mlfeatures 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-10", "2026-12-13"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-10 11 → 2026-12-12 11（+0）
+2026-12-10 11 → 2026-12-13 12（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L20: **Cyber Neo** is a comprehensive cybersecurity analysis agent that runs inside Claude Code. Point it at any project
 > L176: Cyber Neo is built as a Claude Code **skill** — a markdown-based prompt that orchestrates Claude's analysis capabi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/cyber-neo 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 303 --> 305
+    line [304, 304]
+```
+
+2026-12-12 304 → 2026-12-13 304（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `397ca9f90019` · [字段定义](../../DATASET.md)*

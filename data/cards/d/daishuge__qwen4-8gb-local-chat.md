@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "daishuge/qwen4-8gb-local-chat 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "daishuge/qwen4-8gb-local-chat 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-10 5 → 2026-12-12 6（+1）
+2026-12-10 5 → 2026-12-13 7（+2）
 
 
 ---

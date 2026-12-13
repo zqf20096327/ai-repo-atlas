@@ -40,6 +40,18 @@ Pallas Agent（TestFlight）的可选插件，让 AI 通过无障碍树、OCR �
 > L5: Phone Control is an optional plugin for Pallas Agent. It lets the AI operate other apps on your iPhone or iPad. Setu
 > L25: In an on-device chat, say **"Set up phone control"**. The agent checks what is already done, skips those steps, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deemo0666/pallas-phone-control 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-12 22 → 2026-12-13 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0b9cdd801e23` · [字段定义](../../DATASET.md)*

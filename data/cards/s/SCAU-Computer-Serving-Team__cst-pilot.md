@@ -41,6 +41,18 @@
 > L50: |`app/`|随发行包只读分发的运行期提示词、诊断技能、默认模板与遥测配置|
 > L24: 1. **只读软硬件诊断**：覆盖整机负载、进程与 GPU 占用、硬件传感、开机自启、Windows 事件日志、设备与驱动，以及纯 Rust `$MFT` / Win32 并行磁盘扫描与全电脑文件检索。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SCAU-Computer-Serving-Team/cst-pilot 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-12 18 → 2026-12-13 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `38f8efbbc595` · [字段定义](../../DATASET.md)*

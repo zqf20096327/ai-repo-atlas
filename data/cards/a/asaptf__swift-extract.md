@@ -46,12 +46,12 @@ Swift 库，开发者声明 @Extractable 类型后，可从 PDF、照片截图�
 ```mermaid
 xychart-beta
     title "asaptf/swift-extract 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-13 34 → 2026-12-12 34（+0）
+2026-11-14 34 → 2026-12-13 34（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 257 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
 
-**vLLM 的注意力-FFN 分离插件，面向 GPU/NPU 部署**
+**面向 vLLM 的注意力-FFN 分离（AFD）外置插件**
 
-afd-plugin 是 vLLM 官方组织下的外部插件，为 Attention-FFN 分离（AFD）架构提供 plugin-owned 的 worker 类、model runner、模型包装器、connector、配置校验、兼容 shim 与硬件门控集成测试，支持 GPU 与昇腾 NPU 部署。通过 vLLM 通用插件入口扩展，不修改 vLLM 源码树。项目自述仍处于实验阶段，需在更多硬件后端做大规模测试；模型与 connector 的适用范围见支持矩阵。
+afd-plugin 通过 vLLM 的通用插件入口点扩展 vLLM，提供插件自有的 worker 类、model runner、模型 wrapper、connector、配置校验、兼容 shim 以及面向 GPU 与 Ascend NPU 部署的硬件门控集成测试，无需修改 vLLM 源码树。使用方式为：安装对应硬件的 AFD、选择 connector 与受支持模型并按部署 recipe 操作、通过 --additional-config 传入角色与拓扑设置。README 注明项目仍处于实验阶段，需在不同硬件后端上做更大规模测试；模型、connector 与已测配置的支持范围需另行查阅支持矩阵。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ afd-plugin 是 vLLM 官方组织下的外部插件，为 Attention-FFN 分离（
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 通过 vLLM 通用插件入口扩展，不修改 vLLM 源码
-- 支持 GPU 与 Ascend NPU 两种硬件后端
-- 提供 connector 机制分离 Attention 与 FFN 服务
-- 提供支持矩阵与已知精度/停机限制说明
+- 通过 vLLM 通用插件入口扩展，不修改 vLLM 源码树
+- 提供 worker 类、model runner、connector 与配置校验等组件
+- 支持 GPU 与 Ascend NPU 部署，含硬件门控集成测试
+- 提供 DeepSeek V4.1 Flash A5 八卡 NPU 示例 recipe
 
 ## 适用场景
 
-- 在 GPU 集群上部署注意力与 FFN 分离的 vLLM 推理
-- 在昇腾 NPU 环境下运行 AFD 部署
-- 为 vLLM 开发新的 AFD connector 与后端适配
+- 在 vLLM 上部署 Attention 与 FFN 分离的推理架构
+- 在 Ascend NPU 或 GPU 环境运行 AFD 配置
+- 按官方 recipe 部署受支持的模型与 connector
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ afd-plugin 是 vLLM 官方组织下的外部插件，为 Attention-FFN 分离（
 
 ## 证据(README 行号)
 
-> L7: **afd-plugin** is a vLLM
+> L8: external plugin for **Attention-FFN Disaggregation (AFD)**. It provides
 > L17: The plugin extends vLLM through its general-plugin entry point without
 
 ## 星数曲线
@@ -45,13 +45,13 @@ afd-plugin 是 vLLM 官方组织下的外部插件，为 Attention-FFN 分离（
 ```mermaid
 xychart-beta
     title "vllm-project/afd-plugin 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-13"]
     y-axis "stars" 248 --> 258
     line [249, 251, 252, 254, 256, 257, 257]
 ```
 
-2026-11-13 249 → 2026-12-12 257（+8）
+2026-11-14 249 → 2026-12-13 257（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b5d708616ff8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `578249e0ffdc` · [字段定义](../../DATASET.md)*

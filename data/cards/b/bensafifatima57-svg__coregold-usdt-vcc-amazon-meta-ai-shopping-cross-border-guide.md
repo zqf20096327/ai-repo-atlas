@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 0 --> 92
-    line [6, 23, 50, 63, 72, 83, 85]
+    title "bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide 星数(近 8 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 95
+    line [6, 23, 50, 63, 72, 83, 85, 87]
 ```
 
-2026-11-29 6 → 2026-12-12 85（+79）
+2026-11-29 6 → 2026-12-13 87（+81）
 
 
 ---

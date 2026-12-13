@@ -41,6 +41,18 @@ inaba（因幡）让开发者在自己机器上运行编码 agent，并通过浏
 > L6: It runs coding agents on **your own** machines and lets you drive them from whatever browser you have around. Start 
 > L32: Agents talk over ACP, so Claude Code, Gemini CLI and friends work. If yours doesn't speak it, run it as a plain ter
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alex4386/inaba 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3fb709501e19` · [字段定义](../../DATASET.md)*

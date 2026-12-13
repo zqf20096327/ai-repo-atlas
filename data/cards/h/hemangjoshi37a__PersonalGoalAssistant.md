@@ -45,12 +45,12 @@ Flask 后端加 Vite 前端的单页应用，调用 Gemini 1.5 Flash 进行战�
 ```mermaid
 xychart-beta
     title "hemangjoshi37a/PersonalGoalAssistant 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-27", "2026-12-13"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-13 22 → 2026-12-12 23（+1）
+2026-11-14 22 → 2026-12-13 23（+1）
 
 
 ---

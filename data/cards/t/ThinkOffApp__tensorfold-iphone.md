@@ -2,9 +2,9 @@
 
 ⭐ 305 · Swift · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护
 
-**在 8GB iPhone 上离线运行 Qwen4-35B 语音/文字聊天的 iOS 应用**
+**在 8 GB iPhone 上离线运行 Qwen 35B 的语音文字聊天应用**
 
-iOS 应用，将 Qwen4-35B-A3B（NVFP4）完全在设备端运行：语音经 Apple SFSpeechRecognizer（禁网）识别，句子分块后由 AVSpeechSynthesizer 朗读，实现免提对话；模型权重仅将激活的 MoE 专家从闪存流式读入 1536 MB 缓存，实测峰值内存约 4.3 GiB、4-6 tok/s。应用仓库为 AGPL-3.0，底层 TensorFold 引擎独立仓库为 Apache 2.0。预览版仅在 iPhone 16 Pro Max 上验证，需 47 GB 存储与付费开发者账号的内存扩展 entitlement。
+iOS 应用：在 iPhone 本地运行 Qwen4-35B-A3B（NVFP4）模型，提供语音与文字聊天，无服务器、无云端调用。语音链路使用 Apple 设备端 SFSpeechRecognizer 识别、AVSpeechSynthesizer 朗读，边生成边播报，支持免提连续对话与打断。引擎经 Metal 将仅活跃的 MoE 专家从闪存流式读入 1536 MB 缓存，峰值内存约 4.3 GiB。需从源码构建签名，需付费 Apple 开发者账号的内存扩展 entitlement；目前仅在 iPhone 16 Pro Max 上实测过。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ iOS 应用，将 Qwen4-35B-A3B（NVFP4）完全在设备端运行：语音经 Ap
 
 ## 能力要点
 
-- 语音识别、生成与朗读全部离线完成，无服务器与云调用
-- MoE 专家按需从闪存流式加载，峰值内存约 4.3 GiB
-- 应用内模型下载带 SHA-256 校验与断点续传，或经 USB 拷贝
-- 提供实时遥测（prefill/decode tok/s、峰值内存）与 34 个 macOS 单元测试
+- 模型、语音识别与语音合成全部本地运行，飞行模式可对话
+- 仅活跃专家流式读取的 Metal 引擎，峰值内存约 4.3 GiB，实测 4-6 tok/s
+- 应用内 Hugging Face 模型下载，SHA-256 校验、断点续传，或 USB 拷贝
+- 实测数据表：tok/s、首 token 延迟、加载时间、峰值内存
 
 ## 适用场景
 
-- 飞行模式下在 iPhone 上进行离线语音对话
-- 在无网络的设备上本地运行大参数量 MoE 模型
-- 研究闪存流式推理与内存受限部署方案
+- 无网络环境下在手机上进行语音对话
+- 在设备端运行大参数 MoE 模型做文本问答
+- 研究 iOS 上大模型闪存流式加载的工程实现
 
 ## 场景标签
 
-`语音 Agent` `聊天机器人` · 领域:对话与助手
+`语音 Agent` `聊天机器人` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Offline voice and text chat for iPhone running Qwen4-35B-A3B (NVFP4) completely on device
 > L37: No server and no cloud calls: the 35B language model, speech recognition, and spoken replies all run locally on you
-> L39: - **On-device voice chat (`Sources/Voice/`):** `SpeechCapture` streams microphone input through Apple's on-device `
+> L40: - **Flash-streamed 35B engine (`Sources/Engine/`):** `Qwen4Engine` adapts the prebuilt `libtfqwen4.a` Metal engine 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/tensorfold-iphone 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 104 --> 205
-    line [112, 197]
+    title "ThinkOffApp/tensorfold-iphone 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 93 --> 324
+    line [112, 197, 305]
 ```
 
-2026-12-10 112 → 2026-12-12 197（+85）
+2026-12-10 112 → 2026-12-13 305（+193）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f03f07e38959` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `03f76c5def9f` · [字段定义](../../DATASET.md)*

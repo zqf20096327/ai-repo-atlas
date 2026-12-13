@@ -46,12 +46,12 @@ ImagineArt 官方命令行工具：通过 imagine image/video/music/ad/fashion �
 ```mermaid
 xychart-beta
     title "imagine-art/cli 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13"]
     y-axis "stars" 13 --> 22
     line [14, 21, 21]
 ```
 
-2026-12-09 14 → 2026-12-12 21（+7）
+2026-12-09 14 → 2026-12-13 21（+7）
 
 
 ---

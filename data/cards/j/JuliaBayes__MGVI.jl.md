@@ -40,6 +40,18 @@ Metric Gaussian Variational Inference 算法的 Julia 实现：通过一系列�
 > L9: *This is an implementation of the Metric Gaussian Variational Inference (MGVI) algorithm in julia*
 > L11: MGVI is an iterative method that performs a series of Gaussian approximations to the posterior. It alternates betwe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JuliaBayes/MGVI.jl 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `36a8c1b4219d` · [字段定义](../../DATASET.md)*

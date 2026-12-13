@@ -2,58 +2,57 @@
 
 ⭐ 683 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
-**面向开发者的插件化事件驱动通用 agent 运行时**
+**在终端里运行的插件化通用 agent，可自主扩写工具**
 
-Dim 是一个通用 agent 范式的实现，核心是事件驱动的 Timeline 与完全插件化的运行时：Rust/TypeScript/Python 插件可为 agent 提供新动作与使用信号，并支持在同一会话内自我编写、加载与重载 TypeScript 工具。提供 CLI、Web workspace、App Server 与 ACP/MCP 协议接入，支持只读权限模式、分支会话与事件回放观测。当前以 Rust alpha（npm 包 dimcode-alpha）与独立 nightly 构建分发，早期 TypeScript CLI 经 dimcode npm 包分发。
+基于事件驱动 Timeline 与全插件化 runtime 的通用 agent 范式，以 Rust 编写的终端 CLI 形态发布（npm 包 dimcode）。插件可用 Rust/TypeScript/Python 编写，agent 可在会话内为自己生成新工具插件、加载并在同会话中编辑重载。通过 Aimux 接入 OpenAI/Anthropic/Gemini 等聊天协议端点，支持 ACP 与 MCP 协议、只读权限模式、分支会话与持久化 App Server。限制：当前处于 Rust alpha/beta 阶段，npm 包名 dim 为无关包，须用 dimcode/dimcode-alpha 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 事件驱动 Timeline 连接感知与行动，分支可恢复状态且不重复已执行动作
-- 插件运行时：Rust/TypeScript/Python 三语言插件，会话内自写工具并热重载
-- 接入 ACP 与 MCP 协议，Rust harness 可作为库嵌入
-- 只读权限模式与项目自带条目默认禁用的安全机制
+- agent 可在会话内为自己编写、加载并热重载 TypeScript 工具插件
+- Rust/TypeScript/Python 插件通过命名服务跨语言调用
+- 只读权限模式：允许工作区读取、拒绝文件写入与 shell 命令
+- Aimux 网关连接 OpenAI/Anthropic/Gemini 及兼容端点，支持 ACP 与 MCP
 
 ## 适用场景
 
-- 在代码仓库中做只读调查并跨文件追踪问题
-- 为 agent 编写自定义插件扩展其动作与理解能力
-- 通过 ACP 客户端托管 dima 会话
-- 用分支并行探索两条调查线索并共享工作区
+- 在终端里让 agent 调查代码库并只读分析测试覆盖
+- 为 agent 动态编写新工具插件以扩展其能力
+- 通过 ACP 客户端或 MCP 服务器扩展 agent 的接入方式
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Dim is a paradigm for general-purpose agents that grow into the environments they inhabit.**
 > L11: An event-driven Timeline connects what an agent senses to what it does next. The runtime is built entirely from plu
-> L60: |Model providers|Aimux connects the harness to OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemin
+> L79: |Model providers|Aimux connects the harness to OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arcships/dim 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 679 --> 683
-    line [680, 681, 682, 682]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 679 --> 684
+    line [680, 681, 682, 683]
 ```
 
-2026-12-05 680 → 2026-12-12 682（+2）
+2026-12-05 680 → 2026-12-13 683（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bcba709ea594` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `84d7d80144df` · [字段定义](../../DATASET.md)*

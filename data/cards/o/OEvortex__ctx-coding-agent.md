@@ -41,6 +41,18 @@ Ctx 是一个编程 agent harness：给定目标和工作目录后读取文件�
 > L17: The coding agent is published as `ctx-agent`, built on `ctx-sdk` and `ctx-term`. It
 > L62: **67 providers, 3 API families.** The catalog ships 67 providers (61 from `provider.yaml`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OEvortex/ctx-coding-agent 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-12 11 → 2026-12-13 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `429cce30ccfd` · [字段定义](../../DATASET.md)*

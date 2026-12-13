@@ -44,13 +44,13 @@ GraphGPT 论文（ICML2025）的 PyTorch 官方实现：将图经欧拉路径可
 
 ```mermaid
 xychart-beta
-    title "alibaba/graph-gpt 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "alibaba/graph-gpt 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 107 --> 110
-    line [108, 109]
+    line [108, 109, 109]
 ```
 
-2026-11-13 108 → 2026-12-12 109（+1）
+2026-11-14 108 → 2026-12-13 109（+1）
 
 
 ---

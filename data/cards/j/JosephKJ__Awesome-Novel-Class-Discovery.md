@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JosephKJ/Awesome-Novel-Class-Discovery 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
+    title "JosephKJ/Awesome-Novel-Class-Discovery 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-02", "2026-12-12", "2026-12-13"]
     y-axis "stars" 538 --> 541
-    line [539, 540, 539]
+    line [539, 540, 539, 539]
 ```
 
-2026-11-13 539 → 2026-12-12 539（+0）
+2026-11-14 539 → 2026-12-13 539（+0）
 
 
 ---

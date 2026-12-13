@@ -42,6 +42,18 @@
 > L18:  The agent harness: every control sits between the user, the model and its tools.
 > L124: The model **must support tool calling**: `qwen2.5:7b`, `qwen3:8b`, `llama3.1:8b` and `mistral-nemo` all do.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashishpatel26/Responsible-AI-for-AI-Agent-Harness 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8b8677fd8fa6` · [字段定义](../../DATASET.md)*

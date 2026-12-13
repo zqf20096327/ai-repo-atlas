@@ -40,6 +40,18 @@
 > L10: An end-to-end computer vision pipeline for automated vehicle damage inspection, part detection, instance segmentati
 > L55: |`/AIEstimate`|`AIPredictCost`|Estimate repair cost from detected part damage|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "christopherohit/CarInspectionDamage 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-12 24 → 2026-12-13 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `32dc8948640d` · [字段定义](../../DATASET.md)*

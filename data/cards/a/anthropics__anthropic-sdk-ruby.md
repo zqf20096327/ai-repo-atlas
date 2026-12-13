@@ -4,7 +4,7 @@
 
 **Ruby 应用接入 Claude API 的官方 SDK**
 
-Anthropic 官方维护的 Ruby SDK，让 Ruby 应用调用 Claude API。以 gem 形式分发，通过 Gemfile 添加依赖并 require 后即可使用；文档托管在 platform.claude.com，要求 Ruby 3.2.0 及以上。许可为 Apache-2.0，更早发布的版本及此前的第三方贡献仍保留 MIT 许可，即存在双许可的历史沿革。README 另致谢社区开发者捐赠 gem 名称并先行构建了首个 Anthropic Ruby SDK。
+Anthropic 官方的 Ruby 语言 SDK，让 Ruby 应用通过 Claude API 调用模型服务。安装方式为在 Gemfile 中添加 gem 依赖（当前版本 ~2.20.0），要求 Ruby 3.2.0 及以上。完整文档托管在 platform.claude.com。项目采用 Apache 2.0 许可，此前的发布版本及更早合并的第三方贡献仍保留 MIT 许可。致谢部分说明该 gem 名称来自社区开发者 @alexrudall 的捐赠，其构建了首个 Anthropic Ruby SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Anthropic 官方维护的 Ruby SDK，让 Ruby 应用调用 Claude API。以 gem 
 
 ## 能力要点
 
-- 官方 Ruby SDK，从 Ruby 应用访问 Claude API
-- 通过 Gemfile 以 gem "anthropic" 方式安装
+- 官方维护的 Ruby 语言 Claude API SDK
+- 通过 Gemfile/Bundler 集成，当前版本 ~2.20.0
 - 要求 Ruby 3.2.0+
-- Apache-2.0 许可，旧版本保留 MIT 许可
+- Apache 2.0 许可，历史版本保留 MIT 许可
 
 ## 适用场景
 
-- 在 Ruby/Rails 应用中集成 Claude API
-- 为 Ruby 项目添加大模型对话能力
-- 查阅 Anthropic SDK 的 Ruby 文档与入门示例
+- 在 Ruby/Rails 项目中调用 Claude API
+- 为 Ruby 应用添加大模型对话能力
 
 ## 场景标签
 
@@ -38,19 +37,21 @@ Anthropic 官方维护的 Ruby SDK，让 Ruby 应用调用 Claude API。以 gem 
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Ruby provides access to the Claude API from Ruby applications.
+> L13: Add to your application's Gemfile:
+> L30: Ruby 3.2.0+
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-ruby 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
-    y-axis "stars" 377 --> 383
-    line [379, 380, 379, 378, 379, 380, 382, 382]
+    title "anthropics/anthropic-sdk-ruby 星数(近 7 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13"]
+    y-axis "stars" 377 --> 384
+    line [380, 379, 378, 379, 380, 382, 383]
 ```
 
-2026-11-13 379 → 2026-12-12 382（+3）
+2026-11-14 380 → 2026-12-13 383（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5f1e75fa1c40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `660f5fa1b4a2` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L28: - **IA incluida** — Clasifica leads, analiza tu pipeline, sugiere proximos pasos. Sin necesidad de API key.
 > L200: |**Terminal**|No|Comandos en Claude Code (`/add-lead`, `/analyze-pipeline`)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/auto-crm 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
+```
+
+2026-12-12 86 → 2026-12-13 86（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `fb0aa450d079` · [字段定义](../../DATASET.md)*

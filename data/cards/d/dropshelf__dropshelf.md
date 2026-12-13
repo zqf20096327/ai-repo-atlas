@@ -41,6 +41,18 @@
 > L41:  What dropshelf works with. Publish from AI agents over MCP, from a terminal or CI with the CLI, from scripts over 
 > L97: Paste one line into Claude Code, Codex or any agent with a terminal:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dropshelf/dropshelf 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 19 --> 30
+    line [20, 29]
+```
+
+2026-12-12 20 → 2026-12-13 29（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `89c1b38d473b` · [字段定义](../../DATASET.md)*

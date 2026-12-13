@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ScalaConsultants/Aspect-Based-Sentiment-Analysis 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-25", "2026-12-12"]
+    title "ScalaConsultants/Aspect-Based-Sentiment-Analysis 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-25", "2026-12-12", "2026-12-13"]
     y-axis "stars" 583 --> 586
-    line [585, 584, 585]
+    line [585, 584, 585, 585]
 ```
 
-2026-11-13 585 → 2026-12-12 585（+0）
+2026-11-14 585 → 2026-12-13 585（+0）
 
 
 ---

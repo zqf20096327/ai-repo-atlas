@@ -41,6 +41,18 @@
 > L26: **Bint** là **meta-harness và trình quản lý tác vụ** cho coding agent. Thay vì thay thế Claude Code, Codex, Antigra
 > L27: omp, Bint đứng trên chúng như một lớp điều phối chung (CLI + giao diện terminal):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qxbao/bint 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `59e838126b4b` · [字段定义](../../DATASET.md)*

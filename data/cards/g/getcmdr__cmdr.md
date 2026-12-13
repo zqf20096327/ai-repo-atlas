@@ -2,9 +2,9 @@
 
 ⭐ 268 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/getcmdr/cmdr) · [官网](https://getcmdr.com) · 个人维护
 
-**macOS 双栏键盘驱动文件管理器，可选 AI 功能**
+**macOS 双栏键盘文件管理器，AI 功能完全可选**
 
-用 Rust+Tauri+（前端 Svelte/TypeScript）编写的 macOS 双栏文件管理器，提供键盘快捷键驱动的复制、移动、重命名、删除等文件操作。AI 功能默认关闭且完全可选：开启后提供自然语言搜索与智能选择，支持本地或云端模型，关闭 AI 即为常规双栏管理器。通过 Homebrew 或官网 DMG 分发，个人使用免费，商业使用需付费许可。目前仅支持 macOS。
+用 Rust + Tauri（前端 Svelte + TypeScript）编写的 macOS 双栏文件管理器，主打键盘驱动操作：Tab 切换面板、F5-F8 完成复制/移动/建目录/删除。AI 为可选且默认关闭：开启后提供自然语言搜索与智能选择（本地运行），智能重命名与自动整理在开发中；本地与云端 AI 均需主动开启，文件数据默认不出本机。个人使用免费，商用需购买许可；源码在发布 3 年后转为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双栏布局与键盘优先操作（Tab/F5-F8 快捷键）
-- 可选的自然语言文件搜索与智能选择（本地/云端均可）
-- AI 默认关闭，文件数据不离开 Mac 除非用户选择开启
-- 提供 Apple silicon 与 Intel 的 DMG 及 universal 包
+- 键盘驱动的双栏布局，支持常见文件操作快捷键
+- 可选的自然语言搜索与智能选择（默认关闭）
+- 隐私优先：本地与云端 AI 均为 opt-in，数据默认不离开 Mac
+- 提供 Homebrew Cask 与 DMG（Apple silicon/Intel/universal）安装
 
 ## 适用场景
 
-- 在 macOS 上用键盘高效管理文件
-- 用自然语言搜索和批量选择文件
-- 寻找 Total Commander 风格的双栏管理器
+- 在 macOS 上用键盘完成日常文件复制、移动、重命名
+- 喜欢 Total Commander 双栏工作流的迁移用户
+- 希望用自然语言搜索和选取文件的 Mac 用户
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L28: Then there is AI. With LLMs, some really cool features became possible that never were. I'm experimenting with addi
-> L31: and (human-approved!) auto-organization coming soon. AI features are off by default, and both local and cloud AI ar
-> L84: Cmdr is **source-available** under the Business Source License 1.1.
+> L6: An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for pers
+> L25: Then there is AI. With LLMs, some really cool features became possible that never were. I'm experimenting with addi
+> L29: opt-in, so no files or other data leave your Mac unless you choose to.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "getcmdr/cmdr 星数(近 19 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "getcmdr/cmdr 星数(近 20 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 119 --> 281
-    line [132, 135, 137, 139, 140, 147, 152, 195, 208, 212, 222, 232, 239, 242, 244, 246, 248, 259, 268]
+    line [132, 135, 137, 139, 140, 147, 152, 195, 208, 212, 222, 232, 239, 242, 244, 246, 248, 259, 268, 268]
 ```
 
-2026-11-13 132 → 2026-12-12 268（+136）
+2026-11-14 132 → 2026-12-13 268（+136）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb48597b7566` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b24f4deb7892` · [字段定义](../../DATASET.md)*

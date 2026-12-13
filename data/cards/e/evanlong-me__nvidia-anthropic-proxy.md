@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "evanlong-me/nvidia-anthropic-proxy 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
+    title "evanlong-me/nvidia-anthropic-proxy 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-30", "2026-12-12", "2026-12-13"]
     y-axis "stars" 37 --> 41
-    line [40, 39, 38]
+    line [40, 39, 38, 38]
 ```
 
-2026-11-13 40 → 2026-12-12 38（-2）
+2026-11-14 40 → 2026-12-13 38（-2）
 
 
 ---

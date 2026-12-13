@@ -45,13 +45,13 @@ scrapai 是构建在 Scrapy 之上的自托管爬虫编排层：用户以英文�
 
 ```mermaid
 xychart-beta
-    title "discourselab/scrapai-cli 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "discourselab/scrapai-cli 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 115 --> 118
-    line [117, 116]
+    line [117, 116, 116]
 ```
 
-2026-11-13 117 → 2026-12-12 116（-1）
+2026-11-14 117 → 2026-12-13 116（-1）
 
 
 ---

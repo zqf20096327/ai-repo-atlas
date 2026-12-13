@@ -41,6 +41,18 @@
 > L76: 安装后在 Codex 里直接说：
 > L222: - `SKILL.md`: 触发说明和主工作流
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhengzhentao86/reverse-video-prompt 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
+```
+
+2026-12-12 68 → 2026-12-13 69（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `11c2c27a6f96` · [字段定义](../../DATASET.md)*

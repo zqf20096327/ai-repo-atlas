@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SAKURAfan1023/dafeiyu-bot 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "SAKURAfan1023/dafeiyu-bot 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-13 32 → 2026-12-12 33（+1）
+2026-11-14 33 → 2026-12-13 33（+0）
 
 
 ---

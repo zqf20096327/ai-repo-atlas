@@ -44,13 +44,13 @@ aws-samples 维护的示例工程，演示如何用 Amazon SageMaker Pipeline、
 
 ```mermaid
 xychart-beta
-    title "aws-samples/mlops-e2e 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "aws-samples/mlops-e2e 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 164 --> 167
-    line [165, 166]
+    line [165, 166, 166]
 ```
 
-2026-11-13 165 → 2026-12-12 166（+1）
+2026-11-14 165 → 2026-12-13 166（+1）
 
 
 ---

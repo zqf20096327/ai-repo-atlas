@@ -41,6 +41,18 @@ Rust 开发的桌面 Agent 应用（Windows/Linux，Beta）：用户以自然语
 > L21: GÉNESIS es un agente de escritorio. No es un chat: le pides algo en palabras normales y **lo hace en tu computadora
 > L37: Cada orden corre en un proceso nuevo del motor (OpenCode, Claude, ChatGPT, Gemini o tu modelo local), y ese proceso
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SystemOrlando/genesis-app 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4b32ed28a389` · [字段定义](../../DATASET.md)*

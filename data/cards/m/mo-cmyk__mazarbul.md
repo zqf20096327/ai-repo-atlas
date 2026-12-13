@@ -42,6 +42,18 @@
 > L23: And it runs headless. One lean binary gives you a CLI and an MCP server, with no separate database server to stand 
 > L36: The agent that calls Mazarbul over MCP (Claude Code, Cursor, your own) is already a strong model, so let it do the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mo-cmyk/mazarbul 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `fa12dc622539` · [字段定义](../../DATASET.md)*

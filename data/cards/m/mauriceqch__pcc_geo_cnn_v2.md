@@ -46,12 +46,12 @@ Université Paris-Saclay 团队发布的论文《Improved Deep Point Cloud Geome
 ```mermaid
 xychart-beta
     title "mauriceqch/pcc_geo_cnn_v2 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-13 78 → 2026-12-12 78（+0）
+2026-11-14 78 → 2026-12-13 78（+0）
 
 
 ---

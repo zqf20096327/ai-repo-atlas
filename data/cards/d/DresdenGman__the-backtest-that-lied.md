@@ -40,6 +40,18 @@
 > L5: A research project demonstrating that clean negative results are more valuable than profitable-looking lies.
 > L11: Daily OHLCV features contain genuine cross-sectional ranking information concentrated in the lowest-liquidity A-sha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DresdenGman/the-backtest-that-lied 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-12 22 → 2026-12-13 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8905e8276476` · [字段定义](../../DATASET.md)*

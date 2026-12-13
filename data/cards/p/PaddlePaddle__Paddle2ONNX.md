@@ -44,13 +44,13 @@ Paddle2ONNX 提供将 PaddlePaddle 部署模型（json 结构文件 + pdiparams 
 
 ```mermaid
 xychart-beta
-    title "PaddlePaddle/Paddle2ONNX 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-25", "2026-12-12"]
-    y-axis "stars" 947 --> 951
-    line [950, 949, 948, 949]
+    title "PaddlePaddle/Paddle2ONNX 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-25", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 946 --> 951
+    line [950, 949, 948, 949, 947]
 ```
 
-2026-11-13 950 → 2026-12-12 949（-1）
+2026-11-14 950 → 2026-12-13 947（-3）
 
 
 ---

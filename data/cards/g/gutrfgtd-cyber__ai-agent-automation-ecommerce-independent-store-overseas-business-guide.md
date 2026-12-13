@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 10 --> 65
-    line [14, 23, 34, 44, 61]
+    title "gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 8 --> 88
+    line [14, 23, 34, 44, 61, 82]
 ```
 
-2026-12-04 14 → 2026-12-12 61（+47）
+2026-12-04 14 → 2026-12-13 82（+68）
 
 
 ---

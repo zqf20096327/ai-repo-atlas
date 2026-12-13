@@ -2,19 +2,19 @@
 
 ⭐ 13,494 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
 
-**面向开发者的开源 Diffusion 模型推理与训练引擎**
+**开源 Diffusion 模型引擎：整合图像/视频/音频生成与训练**
 
-由 ModelScope 社区团队维护的 Diffusion 模型引擎，集成图像、视频、音频生成与画质评估类开源模型。提供跨磁盘/内存/显存的动态显存管理、NF4/INT8 等量化（含自研 EntroPack 压缩库）、统一多 GPU 并行推理，以及覆盖基模型/LoRA/Adapter 的训练与分阶段拆分训练。开发者文档提供中英文版，并提供面向 AI 的 Agent Skills；另有 ComfyUI 节点包与 WebUI 训练工具等衍生项目。维护人力有限，旧版本特性不再维护。
+由 ModelScope 社区团队维护的开源 Diffusion 模型引擎，集成主流开源扩散模型，覆盖图像生成、视频生成、音频生成与图像质量评估。框架提供显存管理（参数在磁盘/内存/显存间动态调度）、NF4/INT8 等参数量化、以及覆盖基础模型与 LoRA/Adapter 的训练支持，使低显存消费级 GPU 可运行大模型推理与训练。另提供 ComfyUI 节点包与 LoRA 训练 WebUI 等周边项目。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
@@ -26,17 +26,16 @@
 
 ## 能力要点
 
-- 集成图像/视频/音频生成与画质评估的开源 Diffusion 模型
-- 跨磁盘/内存/显存调度，低显存消费级 GPU 可运行大模型
-- NF4/INT8/EntroPack 多后端量化，支持在线量化与量化+LoRA 训练
-- 统一多 GPU 并行推理与分阶段拆分训练
+- 集成主流开源 Diffusion 模型：图像/视频/音频生成与图像质量评估
+- 显存动态调度与 NF4/INT8 量化，低显存消费级 GPU 可推理大模型
+- 支持基础模型、LoRA 及 Adapter 的训练与分阶段拆分训练
+- 发布 EntroPack 张量压缩库作为量化后端，支持任意目标码率压缩
 
 ## 适用场景
 
-- 在低显存消费级 GPU 上推理大型 Diffusion 模型
-- 对基模型或 LoRA/Adapter 进行训练与微调
-- 在 ComfyUI 中以节点工作流运行 DiffSynth 推理
-- 对模型权重做低比特量化以降低显存需求
+- 在低显存消费级 GPU 上运行大模型图像/视频生成推理
+- 为扩散模型做 LoRA 微调与量化训练
+- 通过 ComfyUI 节点构建生成模型工作流
 
 ## 场景标签
 
@@ -46,20 +45,20 @@
 
 > L16: Welcome to the magical world of Diffusion models! DiffSynth-Studio is an open-source Diffusion model engine develop
 > L20: * Model Support: The framework integrates mainstream open-source Diffusion models, covering image generation, video
-> L23: * Arbitrary Training: Almost every model that supports inference also supports training, whether base models, LoRAs
+> L21: * VRAM Management: Dynamically schedules model parameters across disk, memory, and VRAM, allowing consumer-grade GP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "modelscope/DiffSynth-Studio 星数(近 24 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 13352 --> 13499
-    line [13364, 13367, 13368, 13373, 13378, 13385, 13411, 13422, 13424, 13429, 13438, 13442, 13446, 13447, 13448, 13452, 13457, 13462, 13465, 13468, 13470, 13473, 13483, 13487]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 13355 --> 13506
+    line [13367, 13368, 13373, 13378, 13385, 13411, 13422, 13424, 13429, 13438, 13442, 13446, 13447, 13448, 13452, 13457, 13462, 13465, 13468, 13470, 13473, 13483, 13487, 13494]
 ```
 
-2026-11-13 13,364 → 2026-12-12 13,487（+123）
+2026-11-14 13,367 → 2026-12-13 13,494（+127）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3a85c7a5b390` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `302b000e928a` · [字段定义](../../DATASET.md)*

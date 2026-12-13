@@ -41,6 +41,18 @@
 > L23:  - 内置基于 RAG 技术的 AI 伴学助手。AI 在回答时会精准定位并回溯到教材的原文出处，避免“幻觉”，辅导更精准。
 > L66: 本项目是一款重度依赖优质 LLM 的 RAG 聚合应用。您可以自主使用任何支持标准 OpenAI API 接口格式的模型。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIOS-Lab/knowledge-platform-oss 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e5b32cf44de0` · [字段定义](../../DATASET.md)*

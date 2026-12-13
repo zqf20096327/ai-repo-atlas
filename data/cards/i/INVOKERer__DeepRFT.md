@@ -2,9 +2,9 @@
 
 ⭐ 274 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/INVOKERer/DeepRFT) · 组织维护 · 中文 README
 
-**图像去模糊研究代码：深度残差傅里叶变换网络**
+**图像去模糊模型 DeepRFT 的 PyTorch 实现，面向研究者**
 
-AAAI 2023 Oral 论文《Intriguing Findings of Frequency Selection for Image Deblurring》及其早期版本《Deep Residual Fourier Transformation for Single Image Deblurring》的 PyTorch 官方实现。模型基于 PyTorch 1.8.0 构建，在 Ubuntu 18.04、Python3.8、CUDA11.1 环境测试。提供预训练模型（Google Drive 与百度网盘）用于单图去模糊与散焦去模糊的推理测试，并附训练脚本。面向复现论文实验的深度学习研究者。
+论文《Intriguing Findings of Frequency Selection for Image Deblurring》（AAAI 2023 Oral）与《Deep Residual Fourier Transformation for Single Image Deblurring》的官方代码。基于 PyTorch 实现 DeepRFT 网络，将傅里叶频率选择机制嵌入 ResBlock 用于单图像去模糊与散焦去模糊。提供预训练权重的测试脚本（test.py，支持去模糊与散焦两种模式及 small/plus 变体）、训练脚本（train.py），权重可通过 Google Drive 或百度网盘获取；README 附 GoPro 数据集实验结果、引用信息与相关工作链接。使用需自建 conda 环境。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ AAAI 2023 Oral 论文《Intriguing Findings of Frequency Selection for Image Deb
 
 ## 能力要点
 
-- 深度残差傅里叶变换用于单图去模糊
-- 提供去模糊与散焦去模糊的预训练模型测试命令
-- 包含训练脚本与 conda 环境安装说明
+- 基于 Fourier 频率选择的 DeepRFT 去模糊网络实现
+- 提供 test.py 对自有图片运行预训练模型（去模糊/散焦）
+- 提供 train.py 训练脚本
+- 论文被 AAAI 2023 接收（Oral）
 
 ## 适用场景
 
-- 复现 AAAI 2023 论文的去模糊实验结果
-- 用预训练模型对自己的模糊图像做去模糊测试
-- 在 GoPro 等数据集上训练去模糊模型
+- 在 GoPro 等数据集上复现图像去模糊实验
+- 对自己的模糊图片运行预训练模型做去模糊测试
+- 在频率选择去模糊方法基础上开展后续研究
 
 ## 场景标签
 
@@ -38,20 +39,20 @@ AAAI 2023 Oral 论文《Intriguing Findings of Frequency Selection for Image Deb
 
 > L3: # Intriguing Findings of Frequency Selection for Image Deblurring (AAAI 2023 Oral)
 > L10: # Deep Residual Fourier Transformation for Single Image Deblurring
-> L20: The model is built in PyTorch 1.8.0 and tested on Ubuntu 18.04 environment (Python3.8, CUDA11.1).
+> L22: The model is built in PyTorch 1.8.0 and tested on Ubuntu 18.04 environment (Python3.8, CUDA11.1).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "INVOKERer/DeepRFT 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 273 --> 275
     line [274, 274]
 ```
 
-2026-11-13 274 → 2026-12-12 274（+0）
+2026-11-14 274 → 2026-12-13 274（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `fe1fb39cd8ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a7b1cf1f4983` · [字段定义](../../DATASET.md)*

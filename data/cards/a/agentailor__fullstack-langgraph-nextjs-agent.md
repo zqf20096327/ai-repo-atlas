@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentailor/fullstack-langgraph-nextjs-agent 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 134 --> 136
-    line [135, 135]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 134 --> 137
+    line [135, 136]
 ```
 
-2026-11-13 135 → 2026-12-12 135（+0）
+2026-11-14 135 → 2026-12-13 136（+1）
 
 
 ---

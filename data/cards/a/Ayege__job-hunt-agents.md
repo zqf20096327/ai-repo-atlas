@@ -41,6 +41,18 @@
 > L36: - **Any model, any provider.** Agents are defined without naming a vendor. They run on the Claude
 > L82: All orchestration is plain Python. Every agent call goes through one runtime that picks the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ayege/job-hunt-agents 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8981fc521eca` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Android 应用，在手机本地运行 Qwen4-35B-A3B（NVFP4）离线语音与�
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/tensorfold-android 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 7 --> 86
-    line [13, 80]
+    title "ThinkOffApp/tensorfold-android 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 125
+    line [13, 80, 115]
 ```
 
-2026-12-10 13 → 2026-12-12 80（+67）
+2026-12-10 13 → 2026-12-13 115（+102）
 
 
 ---

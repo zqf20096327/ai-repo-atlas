@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NihadMemmedli/quorvex_ai 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-12-12"]
-    y-axis "stars" 44 --> 49
-    line [45, 47, 48, 48]
+    title "NihadMemmedli/quorvex_ai 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-12-13"]
+    y-axis "stars" 46 --> 49
+    line [47, 48, 48]
 ```
 
-2026-11-07 45 → 2026-12-12 48（+3）
+2026-11-08 47 → 2026-12-13 48（+1）
 
 
 ---

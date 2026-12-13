@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nya-Angle/CDUT-Studio 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 13 --> 17
-    line [16, 14, 14]
+    title "Nya-Angle/CDUT-Studio 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-13 16 → 2026-12-12 14（-2）
+2026-11-14 14 → 2026-12-13 14（+0）
 
 
 ---

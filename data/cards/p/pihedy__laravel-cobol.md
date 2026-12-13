@@ -2,9 +2,9 @@
 
 ⭐ 272 · COBOL · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pihedy/laravel-cobol) · [官网](https://pihedy.github.io/laravel-cobol/) · 个人维护 · 中文 README
 
-**把 Laravel 开发体验移植到 COBOL 的恶搞性 Web 框架**
+**用 COBOL 仿写 Laravel 的恶搞 Web 框架，主打 AI 代理编写代码**
 
-自称非官方讽刺项目的全栈 Web 框架，将 Laravel 的路由、Eloquent 模型、中间件、Blade 模板、Cobtisan 命令行等概念以 COBOL 语法实现，数据默认存于 GnuCOBOL 索引文件。运行时基于 Docker（镜像内置 GnuCOBOL 3.1 与 lighttpd），通过 git clone 后以 ./cobtisan serve 启动。项目宣称面向 AI agent 编码时代设计，提供 benchmark 命令与 Laravel (PHP) 的性能对比数据，采用 MIT 许可。
+自称非官方讽刺项目的全栈 Web 框架，将 Laravel 的路由、Eloquent ORM、中间件、Blade、队列等概念用 COBOL（GnuCOBOL 3.1）实现，队列以 JCL 批处理作业形式写入 storage/queue。通过 Docker 镜像运行，内含 GnuCOBOL 编译器与 lighttpd，每个请求由 index.cgi 启动 COBOL 前置控制器进程。README 位置为开发者提供 benchmark 脚本与 Agentic development 流程，声明由 AI 代理生成代码、无需人工理解。DB2 驱动与 IBM Enterprise COBOL 支持标注为 planned。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 以 COBOL 实现 Laravel 风格路由、模型、中间件与 Blade 模板
-- Docker 镜像内置 GnuCOBOL 3.1 与 lighttpd，clone 后即可运行
-- 内置 ./cobtisan benchmark，与 Laravel (PHP) 做同配置对比测试
-- 提供 RACF 兼容鉴权、VSAM 风格文件存储等主机式组件
+- 用 COBOL 实现 Laravel 式路由、ORM、中间件、队列与 Blade 模板
+- Docker 镜像内置 GnuCOBOL 3.1 与 lighttpd，无需自行安装编译器
+- 提供 ./cobtisan serve/benchmark/test 等 CLI 工具与 JES2 风格队列
+- README 声明设计为 AI 代理生成的代码库
 
 ## 适用场景
 
-- 体验以 COBOL 编写 Web 应用的完整框架流程
-- 复现或扩展其与 Laravel 的性能对比基准
-- 作为 AI agent 生成代码的练习项目使用
+- 体验用 COBOL 编写 Laravel 风格 Web 应用
+- 让 AI 代理生成并维护 COBOL 代码
+- 在相同 VPS 上对比两套框架的基准性能
 
 ## 场景标签
 
- · 领域:Web 开发框架（讽刺项目）
+ · 领域:开发工具/编程语言框架
 
 ## 证据(README 行号)
 
-> L42: > **Laravel for COBOL is an unofficial, satirical project.** It is not affiliated with, endorsed by, or connected t
-> L50: Laravel for COBOL is a modern, **AI-first, full-stack web framework** built on over six decades of proven enterpris
-> L88: - 🤖 **AI-powered development workflows** — the only way anyone will write this
+> L47: > **Laravel for COBOL is an unofficial, satirical project.** It is not affiliated with, endorsed by, or connected t
+> L51: Software development is changing. As AI agents become increasingly capable of writing and maintaining application c
+> L316: Laravel for COBOL is designed to be written by AI agents from day one. For the best results:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pihedy/laravel-cobol 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 204 --> 276
-    line [210, 220, 225, 244, 266, 270]
+    title "pihedy/laravel-cobol 星数(近 7 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 204 --> 278
+    line [210, 220, 225, 244, 266, 270, 272]
 ```
 
-2026-12-05 210 → 2026-12-12 270（+60）
+2026-12-05 210 → 2026-12-13 272（+62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f23ce49a6a28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `5534f24e6786` · [字段定义](../../DATASET.md)*

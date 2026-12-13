@@ -46,12 +46,12 @@ ITU Racing Driverless 团队维护的土耳其交通标志图像与标注数据�
 ```mermaid
 xychart-beta
     title "ituracingdriverless/TTVS 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-13 80 → 2026-12-12 80（+0）
+2026-11-14 80 → 2026-12-13 80（+0）
 
 
 ---

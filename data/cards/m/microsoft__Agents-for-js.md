@@ -46,13 +46,13 @@ Microsoft 365 Agents SDK 的 NodeJS/TypeScript 实现，提供一组 NPM 包用�
 
 ```mermaid
 xychart-beta
-    title "microsoft/Agents-for-js 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-02", "2026-12-12"]
-    y-axis "stars" 89 --> 93
-    line [92, 91, 90, 91, 91]
+    title "microsoft/Agents-for-js 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-02", "2026-12-13"]
+    y-axis "stars" 89 --> 92
+    line [91, 90, 91, 91]
 ```
 
-2026-11-13 92 → 2026-12-12 91（-1）
+2026-11-14 91 → 2026-12-13 91（+0）
 
 
 ---

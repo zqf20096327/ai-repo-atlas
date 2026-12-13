@@ -40,6 +40,18 @@ Pixie-QA 是一个安装到编码 Agent（如 Claude Code、Cursor）上的 skil
 > L8: Pixie-QA is an agent skill that let your coding agent to systematically improve the quality of your AI application w
 > L26: The skill guides your coding agent (Claude Code, Cursor, GitHub Copilot, etc.) through a 6-step pipeline:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yiouli/pixie-qa 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2e005bb94986` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Signal 是 OpenCode Rune 宿主应用的插件，在 Home 会话列表上方与�
 
 ```mermaid
 xychart-beta
-    title "anak1n-twelf/rune-signal 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-12"]
+    title "anak1n-twelf/rune-signal 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 7 --> 11
-    line [8, 9, 10]
+    line [8, 9, 10, 10]
 ```
 
-2026-12-06 8 → 2026-12-12 10（+2）
+2026-12-06 8 → 2026-12-13 10（+2）
 
 
 ---

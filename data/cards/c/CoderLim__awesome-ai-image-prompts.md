@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CoderLim/awesome-ai-image-prompts 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-10", "2026-12-13"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-10 30 → 2026-12-12 30（+0）
+2026-12-10 30 → 2026-12-13 30（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duckmartians/G-Labs-Studio 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-12"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-06", "2026-12-13"]
+    y-axis "stars" 25 --> 33
+    line [26, 32]
 ```
 
-2026-12-06 26 → 2026-12-12 26（+0）
+2026-12-06 26 → 2026-12-13 32（+6）
 
 
 ---

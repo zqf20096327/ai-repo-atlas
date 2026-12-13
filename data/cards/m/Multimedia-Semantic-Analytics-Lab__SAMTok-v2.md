@@ -40,6 +40,18 @@
 > L9: SAMTok-v2 represents any image region with two discrete tokens (`<|mt_start|><|mt_XXXX|><|mt_YYYY|><|mt_end|>`), ena
 > L13: - **Flexible-prompt object tokenizer (`t2d2k2048`).** Built on SAM 2.1 Hiera-L with a 2×2,048 residual VQ codebook;
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Multimedia-Semantic-Analytics-Lab/SAMTok-v2 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-12 13 → 2026-12-13 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `62bb3cc71f07` · [字段定义](../../DATASET.md)*

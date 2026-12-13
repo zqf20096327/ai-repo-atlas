@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "detroittommy879/aicodeprep-gui 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 272 --> 275
-    line [273, 274, 274]
+    title "detroittommy879/aicodeprep-gui 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 273 --> 275
+    line [274, 274]
 ```
 
-2026-11-13 273 → 2026-12-12 274（+1）
+2026-11-14 274 → 2026-12-13 274（+0）
 
 
 ---

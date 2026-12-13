@@ -46,13 +46,13 @@ Featureform 是一个虚拟特征存储：数据科学家以标准形式定义�
 
 ```mermaid
 xychart-beta
-    title "featureform/featureform 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-12"]
+    title "featureform/featureform 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-12", "2026-12-13"]
     y-axis "stars" 1986 --> 1989
-    line [1988, 1987]
+    line [1988, 1987, 1988]
 ```
 
-2026-12-06 1,988 → 2026-12-12 1,987（-1）
+2026-12-06 1,988 → 2026-12-13 1,988（+0）
 
 
 ---

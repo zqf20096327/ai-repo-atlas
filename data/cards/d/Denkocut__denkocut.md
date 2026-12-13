@@ -41,6 +41,18 @@ DenkoCut 将口播素材文件夹转为带字幕的成品视频：先分析镜�
 > L40: - **One engine for people and agents:** the app, the CLI and MCP.
 > L116: Other MCP clients run `denkocut mcp`. The Claude Code plugin adds editing skills. In the app, the built-in agent r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Denkocut/denkocut 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 9
+    line [3, 8]
+```
+
+2026-12-12 3 → 2026-12-13 8（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `66e19e930144` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@ README 为 www.gitcc.com 的推广页，声称网站会员可下载大量企业�
 
 ```mermaid
 xychart-beta
-    title "fafaniuniu/awesome-make-money-projects 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-12-04", "2026-12-12"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 17, 18, 18]
+    title "fafaniuniu/awesome-make-money-projects 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-12-04", "2026-12-13"]
+    y-axis "stars" 14 --> 19
+    line [15, 17, 18, 18]
 ```
 
-2026-11-13 14 → 2026-12-12 18（+4）
+2026-11-14 15 → 2026-12-13 18（+3）
 
 
 ---

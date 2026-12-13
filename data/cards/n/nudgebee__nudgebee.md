@@ -4,7 +4,7 @@
 
 **面向云/SRE/DevOps/FinOps 团队的自托管 agentic 运维平台**
 
-自托管的 agentic 运维平台，把 AI agent 用于事件调查、云与 Kubernetes 资源浪费削减、数据库诊断和 runbook 自动化：Nubi 助手从日志、指标、追踪与实时集群给出带证据的根因；Kubernetes agent 集成 kubectl/Helm/Argo CD 工具，并支持 AWS/Azure/GCP 与多种数据库。提供人工审批门、审计日志、无使用遥测，可接入 Slack/Teams/Jira 等渠道。支持 Helm 部署到 Kubernetes 或从源码运行，可自选 LLM 提供商。
+自托管的 agentic 运维平台，将 AI agent 用于重复性运维工作：Nubi 助手从日志、指标、链路与变更中调查告警并给出根因；发现云与 Kubernetes 的闲置/超配资源并给出右侘建议；提供带 kubectl/Helm/Argo CD 工具的 K8s agent 与 AWS/Azure/GCP agent；诊断 Postgres/MySQL/SQL Server/Oracle/ClickHouse；在 Temporal 上运行带审批门禁的自动化 runbook。平台仓库之外，agent、CLI（兼 MCP server）、文档分属独立仓库；源码运行需 Go 1.26+、Node 25+、Docker Compose，生产环境通过 Helm OCI chart 部署。许可为 BSL 1.1。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI 助手 Nubi 对告警做分诊并给出带证据的根因分析
-- Temporal 上的持久化 runbook，支持审批门触发
-- Kubernetes/cloud/数据库多类 agent，含 eBPF 节点采集
-- 自托管、无使用遥测、自带模型接入
+- AI 助手 Nubi 基于日志/指标/链路/变更做告警分诊与根因调查
+- 修复与 runbook 步骤支持人工审批门禁与审计日志
+- runbook 运行在 Temporal 上，可由告警、计划或聊天触发
+- 自托管、无使用遥测，可自选 LLM 提供方
 
 ## 适用场景
 
-- 让 AI agent 调查生产环境的告警与故障
-- 发现云和 Kubernetes 中未使用或超配的资源
+- 让 AI agent 分诊告警并产出带证据的根因分析
+- 排查云与 Kubernetes 集群中的闲置与超配资源以降低成本
 - 把重复性修复固化为带审批的自动化 runbook
+- 在 Slack/Teams/Jira 等现有协作渠道中执行运维操作
 
 ## 场景标签
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "nudgebee/nudgebee 星数(近 12 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 521 --> 526
-    line [523, 524, 525, 524, 522, 524, 523, 524, 525, 524, 523, 523]
+    title "nudgebee/nudgebee 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 520 --> 526
+    line [524, 525, 524, 522, 524, 523, 524, 525, 524, 523, 521]
 ```
 
-2026-11-13 523 → 2026-12-12 523（+0）
+2026-11-14 524 → 2026-12-13 521（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bf98a188281f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `eac14fce63ad` · [字段定义](../../DATASET.md)*

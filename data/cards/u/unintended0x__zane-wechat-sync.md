@@ -40,6 +40,18 @@
 > L3: 把微信公众号的文章抓取归档到本地——标题清单、正文 Markdown、配图一次存下来，方便用 Obsidian 阅读，或交给 AI agent 做摘要和跨篇对比。
 > L18: 这是一个符合 Agent Skills 规范的 skill（`SKILL.md` + `scripts/`），兼容 Claude Code、WorkBuddy、Codex 等支持该规范的 agent。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "unintended0x/zane-wechat-sync 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `3aef995468f9` · [字段定义](../../DATASET.md)*

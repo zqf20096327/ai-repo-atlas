@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZhuBit/cowork-semantic-search 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "ZhuBit/cowork-semantic-search 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-11-13 31 → 2026-12-12 32（+1）
+2026-11-14 31 → 2026-12-13 32（+1）
 
 
 ---

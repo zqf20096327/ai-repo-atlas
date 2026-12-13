@@ -43,13 +43,13 @@ Google Workspace 官方维护的插件（Add-ons）示例仓库，覆盖 Gmail�
 
 ```mermaid
 xychart-beta
-    title "googleworkspace/add-ons-samples 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-05", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 354 --> 359
-    line [355, 356, 357, 358, 358]
+    title "googleworkspace/add-ons-samples 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-05", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 355 --> 359
+    line [356, 357, 358, 358]
 ```
 
-2026-11-13 355 → 2026-12-12 358（+3）
+2026-11-14 356 → 2026-12-13 358（+2）
 
 
 ---

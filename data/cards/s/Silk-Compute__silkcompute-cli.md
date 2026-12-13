@@ -40,6 +40,18 @@
 > L3: Add Silk Compute's uncensored models to your coding agents with one command.
 > L11: Plain `claude` and `codex` keep their models and settings. `claude-silk` runs your Claude Code setup on Silk Comput
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Silk-Compute/silkcompute-cli 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 27 --> 42
+    line [28, 41]
+```
+
+2026-12-12 28 → 2026-12-13 41（+13）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ce8ba058c36d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 589 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lucidrains/pi-zero-pytorch) · 个人维护
 
-**π₀ 机器人基础模型架构的 PyTorch 实现**
+**给研究者复现 π₀ 机器人基础模型架构的 PyTorch 实现**
 
-Physical Intelligence 提出的机器人基础模型 π₀ 的第三方 PyTorch 实现：在预训练视觉语言模型 PaliGemma 2B 之上，采用流匹配（flow matching）替代扩散生成机器人动作策略，并借鉴 Stable Diffusion 3 的参数分离（mmDIT 的 Joint Attention）。提供 EFPO 类封装以支持在线强化学习。以 pip 安装的 Python 库形式发布，主要面向机器人与深度学习研究者；README 大量为参考文献引用，无训练或部署细节。
+Physical Intelligence 提出的机器人基础模型 π₀ 的 PyTorch 架构实现：以 Transfusion 为基础，采用 flow matching 生成策略、参数分离的 Joint Attention（源自 mmDIT），并构建在预训练视觉语言模型 PaliGemma 2B 之上。提供 π0 模型类与 EFPO 在线学习封装，需使用者自行提供训练环境。通过 pip 安装，README 主要内容为安装、用法示例与大量相关论文引用。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Physical Intelligence 提出的机器人基础模型 π₀ 的第三方 PyTorch 
 
 ## 能力要点
 
-- π₀ 架构的简化 PyTorch 实现
-- 以流匹配替代扩散进行动作策略生成
-- 基于 PaliGemma 2B 预训练视觉语言模型
-- 提供 EFPO 类支持在线强化学习
+- π₀ 架构的 PyTorch 实现：flow matching 策略生成 + 参数分离 Joint Attention
+- 构建在预训练视觉语言模型 PaliGemma 2B 之上
+- 提供 EFPO 类封装以支持在线学习
+- pip install pi-zero-pytorch 一行安装
 
 ## 适用场景
 
-- 研究机器人基础模型的代码结构与实现细节
-- 复现或扩展 π₀ 架构进行机器人策略学习实验
-- 学习流匹配策略在 VLA 模型中的应用
+- 复现或研究 π₀ 机器人基础模型架构
+- 在自己的机器人环境中做策略模型训练
+- 基于 flow matching / VLA 思路做研究实验
 
 ## 场景标签
 
-`科研工具` `强化学习` · 领域:学习与行业
+`多模态` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Implementation of π₀ the robotic foundation model architecture proposed by Physical Intelligence
 > L7: Summary of this work would be that it is a simplified Transfusion (Zhou et al.) with influence from Stable Diffusion
+> L28: $ pip install pi-zero-pytorch
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lucidrains/pi-zero-pytorch 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-20", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-10", "2026-12-13"]
     y-axis "stars" 587 --> 591
     line [589, 590, 588, 589, 589]
 ```
 
-2026-11-13 589 → 2026-12-12 589（+0）
+2026-11-14 589 → 2026-12-13 589（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `77afb8c356f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ca15b60c0c30` · [字段定义](../../DATASET.md)*

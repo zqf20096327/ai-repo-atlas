@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Curated-Awesome-Lists/awesome-llms-fine-tuning 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-21", "2026-12-12"]
+    title "Curated-Awesome-Lists/awesome-llms-fine-tuning 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-13"]
     y-axis "stars" 531 --> 535
-    line [532, 533, 534, 532, 532]
+    line [533, 534, 532, 532]
 ```
 
-2026-11-13 532 → 2026-12-12 532（+0）
+2026-11-14 533 → 2026-12-13 532（-1）
 
 
 ---

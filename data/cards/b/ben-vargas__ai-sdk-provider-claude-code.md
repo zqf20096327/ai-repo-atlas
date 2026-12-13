@@ -2,9 +2,9 @@
 
 ⭐ 375 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ben-vargas/ai-sdk-provider-claude-code) · 个人维护
 
-**让 Vercel AI SDK 通过 Claude Agent SDK 使用 Claude 的社区 provider**
+**让 Vercel AI SDK 通过 Claude Agent SDK 调用 Claude 的社区 provider**
 
-一个连接 Vercel AI SDK 与官方 @anthropic-ai/claude-agent-sdk 及 Claude Code CLI 的社区 provider，声明为非官方、与 Anthropic/Vercel 无隶属关系。按 AI SDK v4–v7 维护多条版本线（4.x 稳定、3.x 维护、更早为 legacy），要求 Node.js ≥22、Zod ^4.1.8，仅支持 ESM。提供会话管理、MCP、回调、图像 part 转发，以及经 CLI outputFormat 的原生结构化输出（含 format 关键词剥离缓解）。安装需先装并认证 Claude Code CLI，再 npm 安装 provider。
+非官方社区维护的 Vercel AI SDK provider：通过官方 @anthropic-ai/claude-agent-sdk 与 Claude Code CLI 接入 Claude 模型，支持 AI SDK v4–v7 多版本线（4.x 稳定支持 v7，旧版本线分别打 tag 维护）。提供会话管理（创建/恢复/分叉/删除）、流式输出、原生结构化输出（CLI 校验 schema 并自动重试），并逐版本记录破坏性变更与迁移指南。运行需 Node.js ≥22、Zod ^4.1.8，ESM-only；部分 V4 接口（files/skills/workflow 序列化）尚未实现。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过官方 @anthropic-ai/claude-agent-sdk 与 Claude Code CLI 接入 Vercel AI SDK
-- 按 AI SDK v4–v7 提供多版本支持线与对应 npm tag
-- 经 CLI outputFormat 支持原生结构化输出并缓解 schema format 回退问题
-- 支持会话管理、MCP、回调与图像 part 转发
+- 多版本线并行维护：4.x/AI SDK v7 稳定，v4–v6 各有 npm tag
+- 会话管理：创建、恢复、分叉、检查与删除
+- 原生结构化输出：CLI 校验 schema 并请求模型重试，客户端剥离 format 关键字缓解静默回退
+- 支持 Claude Agent SDK 的回调、query-controller、MCP 与图像输入
 
 ## 适用场景
 
-- 在已有 Vercel AI SDK 应用中把模型接入 Claude
-- 需要 schema 校验的结构化输出生成任务
-- CI/CD 与多租户场景下显式配置系统提示与设置源
+- 在 Vercel AI SDK 应用中以统一接口调用 Claude 模型
+- 需要结构化输出的生成任务（对象/数组/choice schema）
+- 多租户或 CI/CD 环境下显式配置系统提示与设置来源
+- 从旧版 provider 迁移并追踪破坏性变更
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK 接入
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **ai-sdk-provider-claude-code** lets you use Claude via the Vercel AI SDK through the official `@anthropic-ai/claud
-> L60: **This is an unofficial community provider** and is not affiliated with or endorsed by Anthropic or Vercel. By usin
+> L101: This release ports the provider to AI SDK v7 / `LanguageModelV4`, adds first-class Claude Agent SDK callback, quer
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ben-vargas/ai-sdk-provider-claude-code 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-22", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-22", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-13"]
     y-axis "stars" 372 --> 376
     line [373, 374, 373, 374, 375, 375]
 ```
 
-2026-11-13 373 → 2026-12-12 375（+2）
+2026-11-14 373 → 2026-12-13 375（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e400789ed4b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `34eed278f703` · [字段定义](../../DATASET.md)*

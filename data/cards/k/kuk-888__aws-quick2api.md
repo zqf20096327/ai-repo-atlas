@@ -45,13 +45,13 @@ Node.js + TypeScript 编写的自托管 API 网关，将个人自有 AWS Quick �
 
 ```mermaid
 xychart-beta
-    title "kuk-888/aws-quick2api 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "kuk-888/aws-quick2api 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 125 --> 132
-    line [126, 131]
+    line [126, 131, 131]
 ```
 
-2026-12-10 126 → 2026-12-12 131（+5）
+2026-12-10 126 → 2026-12-13 131（+5）
 
 
 ---

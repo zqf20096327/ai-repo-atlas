@@ -42,6 +42,18 @@
 > L19:    └── OpenAI client ──▶  local LLM (LM Studio / any OpenAI-compatible server)
 > L28: - **The LLM controls the device** by emitting inline commands that fire the moment
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhanp199/ButtplugLLM 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a160400494a0` · [字段定义](../../DATASET.md)*

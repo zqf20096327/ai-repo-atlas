@@ -2,9 +2,9 @@
 
 ⭐ 479 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/datamllab/HarborRL) · 组织维护 · 中文 README
 
-**训练工具使用型 agent 的轻量级强化学习框架**
+**训练工具调用型 agent 的轻量级强化学习框架**
 
-面向可验证沙箱任务的 agentic 强化学习训练框架，将模型服务、轨迹生成、工具执行、验证器奖励与策略更新整合为单一可复现流水线。支持 Models×Algorithms×Tasks×Harnesses 四维组合：以 Qwen/GLM 为基座模型、GRPO/DAPO 为算法、200+ Harbor 格式任务（Terminal-Bench、SWE-Bench 等）、40+ harness 框架。CPU 开发环境无需 CUDA、Docker、模型权重；原生训练需另装后端栈（Slime、Megatron-LM、SGLang）。提供 CLI、本地 Web 控制台与 YAML 配置向导。MIT 许可。
+HarborRL 将模型服务、轨迹生成、工具执行、验证器奖励与策略更新整合为一条可复现流水线，用于在沙箱化可验证任务上做 agent 强化学习训练。支持模型×算法×任务×harness 四个维度的组合：Qwen/GLM 基座模型、GRPO/DAPO 算法、200+ Harbor 格式任务、40+ harness 框架。默认 CPU 安装无需 CUDA、Docker、模型权重或集群账户；提供 CLI、YAML 配置与本地 Web 控制台两种使用方式，训练命令支持四维度速记组合或完整 YAML 定义。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 四维组合：Models×Algorithms×Tasks×Harnesses
-- 200+ Harbor 格式任务与 40+ harness 框架
-- CPU 开发安装无需 CUDA/Docker/模型权重
-- CLI 与本地 Web 控制台两种操作界面
+- 模型×算法×任务×harness 四维度可组合的训练配置
+- 200+ Harbor 格式沙箱任务与 40+ harness 框架（Claude Code、Codex、LangGraph、SWE-agent 等）
+- GRPO 与 DAPO 算法，统一在共享 Slime 流水线上
+- uv 锁定的 CPU 开发环境安装，本地 Web 控制台与离线配置向导
 
 ## 适用场景
 
-- 对工具调用型 agent 做 GRPO/DAPO 强化学习训练
-- 在沙箱化的编码任务基准上训练模型
-- 本地演练 Hello World 了解 RL 训练流水线
+- 在 Terminal-Bench、SWE-Bench 等可验证任务上训练工具调用 agent
+- 用 GRPO/DAPO 对 Qwen、GLM 基座模型做强化学习
+- 通过 CLI 或 Web 控制台完成配置、验证、dry-run 与训练启动
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L29: HarborRL is a lightweight framework for training tool-using agents on verifiable, sandboxed tasks. It makes model s
-> L31: HarborRL supports flexible combinations of **Models × Algorithms × Tasks × Harnesses (MATH)**:
+> L30: HarborRL is a lightweight framework for training tool-using agents on verifiable, sandboxed tasks. It makes model s
+> L32: HarborRL supports flexible combinations of **Models × Algorithms × Tasks × Harnesses (MATH)**:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "datamllab/HarborRL 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 189 --> 497
-    line [214, 224, 239, 251, 265, 272, 273, 276, 282, 290, 304, 325, 332, 343, 354, 361, 373, 388, 402, 410, 423, 432, 447, 468, 472]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 199 --> 504
+    line [224, 239, 251, 265, 272, 273, 276, 282, 290, 304, 325, 332, 343, 354, 361, 373, 388, 402, 410, 423, 432, 447, 468, 472, 479]
 ```
 
-2026-11-13 214 → 2026-12-12 472（+258）
+2026-11-14 224 → 2026-12-13 479（+255）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7f3653b4dd54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `248f8944be9b` · [字段定义](../../DATASET.md)*

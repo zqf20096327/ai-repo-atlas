@@ -44,13 +44,13 @@ CVPR 2020 论文的官方 PyTorch 实现：CascadePSP 是一个类别无关的�
 
 ```mermaid
 xychart-beta
-    title "hkchengrex/CascadePSP 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "hkchengrex/CascadePSP 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 889 --> 893
-    line [890, 892]
+    line [890, 892, 892]
 ```
 
-2026-11-13 890 → 2026-12-12 892（+2）
+2026-11-14 890 → 2026-12-13 892（+2）
 
 
 ---

@@ -47,12 +47,12 @@ identark 是实现 AgentGateway Protocol 的 Python SDK，在 agent 逻辑与外
 ```mermaid
 xychart-beta
     title "identArk/identark 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-10", "2026-12-13"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-13 16 → 2026-12-12 18（+2）
+2026-11-14 16 → 2026-12-13 18（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StevSant/HireSense 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 13 --> 18
-    line [14, 17, 17]
+    title "StevSant/HireSense 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-13 14 → 2026-12-12 17（+3）
+2026-11-14 17 → 2026-12-13 17（+0）
 
 
 ---

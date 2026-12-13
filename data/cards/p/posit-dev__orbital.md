@@ -44,12 +44,12 @@ Python 库：解析已训练的 scikit-learn 流水线和 PyTorch 前馈神经�
 ```mermaid
 xychart-beta
     title "posit-dev/orbital 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 121 --> 123
-    line [122, 122]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 121 --> 125
+    line [122, 124]
 ```
 
-2026-11-13 122 → 2026-12-12 122（+0）
+2026-11-14 122 → 2026-12-13 124（+2）
 
 
 ---

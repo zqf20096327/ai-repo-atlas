@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "portable-ai-memory/portable-ai-memory 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    title "portable-ai-memory/portable-ai-memory 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-05", "2026-12-12", "2026-12-13"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-13 12 → 2026-12-12 14（+2）
+2026-11-14 12 → 2026-12-13 14（+2）
 
 
 ---

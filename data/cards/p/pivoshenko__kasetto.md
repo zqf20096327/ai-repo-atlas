@@ -2,9 +2,9 @@
 
 ⭐ 223 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
 
-**为多 AI Agent 环境提供声明式、可复现的统一管理工具**
+**面向 AI agent 用户的声明式环境管理器：一份 YAML 管多 agent 的技能与配置**
 
-Rust 编写的声明式 AI agent 环境管理器：将 skills、commands、subagents、MCP、instructions、plugins 收敛到单个 YAML 配置，支持 extends 继承组合，可全局或按项目作用域应用。同步时读取锁文件、只更新变更内容，并把资产转换为各 agent 的原生格式。支持从 GitHub/GitLab/Bitbucket 等 6 类托管平台拉取公开或私有仓库，提供占位符密钥注入（对接 1Password、Vault 等）。单二进制分发，CI 场景提供 --json 输出与退出码。
+以 Rust 编写的命令行工具，把 AI agent 的 skills、commands、subagents、MCP、instructions、plugins 统一在一个 YAML 配置中声明，通过 kst sync 安装到各 agent 的原生目录并生成锁文件以保证跨机器、跨团队的可复现环境。支持从 GitHub/GitLab/Bitbucket 等公开或私有仓库拉取资产，按 `extends` 组合配置，提供 `${kst_...}` 占位符接入多种密钥管理器，并含 kst audit 安全审计与 kst doctor 诊断命令。分发为 macOS/Linux/Windows 单一静态二进制。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Rust 编写的声明式 AI agent 环境管理器：将 skills、commands、subag
 
 ## 能力要点
 
-- skills/commands/subagents/MCP/instructions 五类资产一处声明，自动转换各 agent 原生格式
-- 锁文件机制：kasetto.yaml 与 kasetto.lock 共同提交实现团队环境一致
-- 密钥以 ${kst_...} 占位符声明，同步时从环境变量或外部密钥管理器解析注入
-- 支持 23 个 agent 目标，kst audit 对 skills 与 MCP 提供安全检测
+- 一份 YAML 声明 skills/commands/subagents/MCPs/instructions/plugins，自动转换合并为各 agent 原生格式
+- 锁文件机制（kasetto.lock）与 cargo/uv 风格的 add/remove/lock 工作流
+- 支持 25 个 agent 的安装路径，私有权 GitHub/GitLab/Bitbucket/Codeberg/Gitea 及自托管实例
+- 密钥占位符注入，支持 1Password/Vault/AWS/GCP/Azure/KeePassXC 等外部密钥源
 
 ## 适用场景
 
-- 让团队所有成员通过一份共享配置获得一致的 AI agent 环境
-- 在多个 agent（Claude Code/Cursor/Codex 等）之间切换而不重建配置
-- CI 中用 --locked 校验环境未被漂移
-- 为 MCP 配置注入 token 而不把密钥提交进仓库
+- 为团队统一分发 agent 技能与指令，新成员一条命令搭好环境
+- 在 Claude Code、Cursor、Codex 等多个 agent 之间切换而不重建配置
+- 在 CI 中用 --locked 与 --json 校验 agent 环境版本一致性
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+ · 领域:AI agent 工具链/开发效率
 
 ## 证据(README 行号)
 
 > L25: Kasetto is a **community-first** project for a different problem: **declarative, reproducible AI environment manage
 > L29: - **Agent-agnostic**: use Claude Code, Cursor, Codex, Windsurf, Copilot, Gemini CLI, or any supported agent, and sw
+> L133: |`kst sync`|Install skills, MCPs, commands, subagents, and instructions, enable plugins, honoring the lock|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pivoshenko/kasetto 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 216 --> 224
-    line [217, 218, 219, 220, 221, 223, 223]
+    title "pivoshenko/kasetto 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-13"]
+    y-axis "stars" 217 --> 224
+    line [218, 219, 220, 221, 223, 223]
 ```
 
-2026-11-13 217 → 2026-12-12 223（+6）
+2026-11-14 218 → 2026-12-13 223（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `572e97ff4cdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3f5158601d6a` · [字段定义](../../DATASET.md)*

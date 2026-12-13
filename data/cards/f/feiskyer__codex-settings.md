@@ -2,9 +2,9 @@
 
 ⭐ 246 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feiskyer/codex-settings) · 个人维护 · 中文 README
 
-**为 Codex CLI 用户提供开箱即用的多模型配置与技能模板集**
+**为 Codex CLI 用户提供开箱即用的配置、Profiles 与 Skills 合集**
 
-面向 Codex CLI 用户的配置与技能集合，包含多模型切换 Profiles（copilot-gateway/ChatGPT/Azure OpenAI/OpenRouter/LiteLLM）、12 个 Skills（深度调研、图像生成、代码简化、Issue 修复、PR 审查、YouTube 字幕提取等）以及 Chrome DevTools MCP 浏览器自动化配置。支持三种安装方式：Codex Plugin Marketplace、npx skills CLI、克隆到 ~/.codex。默认权限为 approval_policy=never 和 danger-full-access，需注意安全。
+面向 Codex CLI 的配置与技能仓库：提供整套可克隆为 ~/.codex 的 config.toml、多个模型提供商 Profiles（copilot-gateway/ChatGPT/Azure/OpenRouter/LiteLLM）以及 12 个 Skills（深度调研、图像生成、YouTube 字幕提取、Issue 修复、PR 审查、会话交接等）。支持以 Codex Plugin Marketplace 方式按需安装 Skills，或整体克隆；默认权限为 approval_policy=never 与 danger-full-access，README 提示在信任环境使用。MIT 许可，含中文 FAQ 与安全提醒。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 预置 5 种模型接入 Profiles 并支持 --profile 切换
-- 12 个 Skills 覆盖调研、图像生成、GitHub 工作流等场景
-- 通过 LiteLLM 网关桥接 GitHub Copilot 等第三方提供商
-- 提供 codex plugin marketplace 一键安装与更新脚本
+- 12 个 Skills：深度调研、图像生成、GitHub Issue/PR 处理、会话交接等
+- 5 套模型提供商 Profiles 与 LiteLLM 兼容层配置
+- 支持 Codex Plugin Marketplace 安装或整仓克隆为 Codex Home
+- 附 copilot-gateway 与 LiteLLM 两种本地网关认证路径
 
 ## 适用场景
 
-- 为 Codex CLI 快速配置多模型切换环境
-- 用深度调研技能生成研究报告
-- 通过 Chrome DevTools MCP 调试网页并执行浏览器自动化
-- 在 Codex 中调用 GPT Image/Gemini/MiniMax 生成图片
+- 为 Codex CLI 配置多模型切换与本地网关认证
+- 给 Codex 添加深度调研、图像生成等技能
+- 按需复制单个 Profile 或 Skill 到已有 Codex 配置
 
 ## 场景标签
 
-`浏览器自动化` `图像生成` `代码审查` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Codex CLI Skills & Profiles
 > L9: 给 Codex CLI 加上深度调研、图片生成、浏览器调试等能力，配好多模型切换，开箱即用。
 > L17: - **灵活切换模型**：预置 copilot-gateway、ChatGPT、Azure OpenAI、OpenRouter 和 LiteLLM/GitHub Copilot Profiles。
+> L267: ## Skills（技能）
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "feiskyer/codex-settings 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-13"]
     y-axis "stars" 244 --> 251
     line [249, 250, 249, 248, 246, 245, 246, 246]
 ```
 
-2026-11-13 249 → 2026-12-12 246（-3）
+2026-11-14 249 → 2026-12-13 246（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `439a02240170` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `929a4a22d51a` · [字段定义](../../DATASET.md)*

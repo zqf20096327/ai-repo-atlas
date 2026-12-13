@@ -2,9 +2,9 @@
 
 ⭐ 401 · C# · BSD-2-Clause · 推送 2026-12-11 · [GitHub](https://github.com/CodeAlta/CodeAlta) · [官网](https://codealta.io) · 组织维护
 
-**为开发者在统一工作区运行与管理多个 AI 编码 agent 的环境**
+**本地与分布式的 AI 编码 agent 开发工作区**
 
-开源的 agentic 开发环境，把 AI 编码 agent、代码、终端与 Git 集中在一个工作区，支持本机或跨机器分布式运行，覆盖 Windows/macOS/Linux，提供 Desktop、TUI、CLI、Node 与 Server 多种形态。核心机制包括会话分叉与回滚、worktree 隔离、跨机器会话迁移、`alta llama` 管理本地模型服务器（按 GPU 架构安装 llama.cpp 构建）、设备签名的权限规则与端到端加密中继；声明无遥测数据上报。
+开源 agentic development environment，将 AI 编码 agent、代码、终端与 Git 集中于一个工作区，支持从单机到跨组织的分布式运行。提供桌面应用、终端 UI、命令行三种形态，另有 Node（常驻机器跑会话/自动化）与 Server（团队汇聚）。可中途迁移会话到其他机器，通过 llama.cpp 模型服务器按 GPU 构建（CUDA/ROCm/Vulkan/Metal）本地运行 GGUF 模型；支持多 provider 登录、自动化调度、评审与本地统计。无遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Desktop/TUI/CLI/Node/Server 多形态，一套 profile 与会话共享
-- 跨机器会话迁移与自动化调度，按标签选择机器
-- 本地模型服务器：按 CUDA/ROCm/Vulkan/Metal 安装 llama.cpp，从 Hugging Face 下载 GGUF 模型
-- 声明不发送使用分析遥测
+- 桌面/TUI/CLI 三种形态共享 profile、provider 与会话
+- Fleet：会话跨机器迁移、按标签调度自动化、设备签名规则与审计日志
+- 本地模型服务器按机器 GPU 安装 llama.cpp 构建，从 Hugging Face 下载 GGUF
+- 本地语音输入与语义搜索模型在本机运行，声明无遥测
 
 ## 适用场景
 
-- 在一个界面里并行管理多个 AI 编码 agent 会话
-- 在团队多台机器上分发和迁移 agent 任务
-- 用本地 GPU 机器运行 llama.cpp 模型作为会话后端
+- 在一台笔记本上管理本机与其他机器上的编码 agent 会话
+- 团队通过 Server 汇聚人员与机器，按预算和标签分配任务
+- 在带 GPU 的构建机上用本地模型跑会话
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L5: CodeAlta is an open-source agentic development environment, local and distributed: AI coding agents, your code, term
 > L53: - **Local models on your machines**: model servers install the llama.cpp build that fits each machine's GPUs (CUDA,
-> L66: - **Sessions & delegation**: run agents in split panes; resume, queue, steer and delegate work; archive finished se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CodeAlta/CodeAlta 星数(近 21 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 332 --> 400
-    line [337, 338, 340, 344, 347, 349, 351, 354, 359, 361, 362, 365, 367, 376, 379, 383, 385, 389, 391, 393, 395]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 332 --> 407
+    line [338, 340, 344, 347, 349, 351, 354, 359, 361, 362, 365, 367, 376, 379, 383, 385, 389, 391, 393, 395, 401]
 ```
 
-2026-11-13 337 → 2026-12-12 395（+58）
+2026-11-14 338 → 2026-12-13 401（+63）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `977898a93fe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8f9760034551` · [字段定义](../../DATASET.md)*

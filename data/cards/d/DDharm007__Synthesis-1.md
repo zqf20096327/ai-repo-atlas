@@ -41,6 +41,18 @@
 > L15: - **Live Neural Instrumentation**: Real PyTorch forward hooks and TensorFlow multi-output extractors with numerical
 > L19: - **2D/3D Neural Visualization**: Interactive Three.js WebGL and 2D schematic canvas with deterministic IDs (`L-001
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DDharm007/Synthesis-1 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-12 5 → 2026-12-13 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c4b1f6bf335e` · [字段定义](../../DATASET.md)*

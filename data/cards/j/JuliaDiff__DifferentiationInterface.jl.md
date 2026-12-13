@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuliaDiff/DifferentiationInterface.jl 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-12-07", "2026-12-10", "2026-12-12"]
+    title "JuliaDiff/DifferentiationInterface.jl 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 317 --> 322
-    line [318, 319, 320, 321]
+    line [318, 319, 320, 321, 321]
 ```
 
-2026-11-13 318 → 2026-12-12 321（+3）
+2026-11-14 318 → 2026-12-13 321（+3）
 
 
 ---

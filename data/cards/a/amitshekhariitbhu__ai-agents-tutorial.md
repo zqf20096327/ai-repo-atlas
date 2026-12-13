@@ -2,9 +2,9 @@
 
 ⭐ 235 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**从零学习 AI Agent 的系列教程：函数调用到多智能体**
+**面向开发者从零学习 AI Agent 的系列教程索引**
 
-由 Outcome School 创始人维护的 AI Agent 教程合集，以博客与视频形式按主题组织：LLM/RAG/MCP 基础、函数调用机制、Agent Loop、ReAct/Reflection/Plan-and-Execute 等各类 Agent 构建方式、记忆机制、Context Engineering、Agentic RAG、GraphRAG、多智能体系统、编排模式、A2A 协议与计算机使用 Agent。作者声明该系列会随新博客和视频持续扩充，README 各节均链接到对应的教程内容。
+由 Outcome School 创始人 Amit Shekhar 维护的博客/视频教程合集，按学习路径组织章节：从 LLM、RAG、MCP 基础，到 function calling、agent loop、ReAct/Reflection/Plan-and-Execute 各类 agent 模式，再到记忆、上下文工程、Agentic RAG、GraphRAG、多智能体系统、MCP 与 A2A 协议、编排与评估。README 本身不含代码安装步骤，每节链接到对应博客或视频，作者声明系列会持续更新。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从函数调用、Agent Loop 到多智能体系统与评估的完整学习路径
-- 分别讲解 ReAct、Reflection、Plan-and-Execute 等 Agent 构建范式及其失败模式
-- 包含 MCP、A2A 协议与 Agent 通信机制的专题讲解
-- 以博客+视频形式组织，作者声明持续更新
+- 按 function calling → agent loop → 多智能体 → 编排与评估的递进路径组织教程
+- 覆盖 ReAct、Reflection、Plan-and-Execute 等多种 agent 模式并给出 trace 示例
+- 包含 MCP、A2A 协议、Agent 通信与 Computer-Use Agent 等专题章节
+- 以博客与视频形式提供，作者声明内容持续扩充
 
 ## 适用场景
 
-- 想从零理解 AI Agent 的开发者系统学习
-- 学习如何实现 ReAct 或 Plan-and-Execute Agent
-- 了解 MCP 与 A2A 协议的工作原理
-- 为多智能体系统设计准备知识
+- 想从零系统学习 AI Agent 概念与实现原理
+- 查某个具体主题（如 MCP、A2A、GraphRAG）的入门讲解
+- 在构建多智能体系统前学习通信与编排模式
 
 ## 场景标签
 
@@ -39,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5: **Learn AI Agents step by step, from scratch - from function calling to agent loops to multi-agent systems, orchestr
-> L28: In this blog, we will learn about the AI Agent - what it is, how it is different from a plain LLM, its five core pa
+> L9: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/ai-agents-tutorial 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-13"]
     y-axis "stars" 210 --> 237
     line [212, 213, 214, 226, 230, 231, 232, 233, 234, 235, 235]
 ```
 
-2026-11-13 212 → 2026-12-12 235（+23）
+2026-11-14 212 → 2026-12-13 235（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `23a86aacd9a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ef3aeed7748b` · [字段定义](../../DATASET.md)*

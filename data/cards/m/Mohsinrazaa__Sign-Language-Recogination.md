@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mohsinrazaa/Sign-Language-Recogination 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 131 --> 134
-    line [132, 133]
+    title "Mohsinrazaa/Sign-Language-Recogination 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 131 --> 135
+    line [132, 133, 134]
 ```
 
-2026-11-13 132 → 2026-12-12 133（+1）
+2026-11-14 132 → 2026-12-13 134（+2）
 
 
 ---

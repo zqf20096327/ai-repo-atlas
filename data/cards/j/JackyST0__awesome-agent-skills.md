@@ -2,9 +2,9 @@
 
 ⭐ 675 · JavaScript · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
 
-**AI 编程工具可用的 Agent Skills 精选目录**
+**面向 AI 编程工具用户的 Agent Skills 精选目录**
 
-以 awesome-list 形式收录面向 AI 编程工具的 Agent Skills 与技能集合，按用途分为开发测试、任务效率、部署运维、数据处理、写作、设计等分类，逐条列出名称、类型、描述、兼容工具与来源链接。提供在线目录支持按关键词、兼容工具、用例与技能类型筛选，并提示使用者阅读上游 SKILL.md 检查安装方式、依赖与权限。面向使用 Cursor、Claude Code、GitHub Copilot 等工具的开发者。
+以表格形式编目 AI 编程工具可用的 Agent Skills 与技能集合，按使用场景分为开发测试、任务效率、部署运维、数据处理、写作、设计六类，每条列出类型、描述、兼容工具、星数与来源链接。说明 Compatible tools 指上游项目支持的工具而非所用模型。README 提供在线目录可按关键词、兼容工具、用例与技能类型检索，并提示安装前需阅读上游 SKILL.md、依赖与权限说明，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按用例分类组织 Skills 与 Skills Collection 两种类型
-- 在线目录支持按关键词、兼容工具、用例筛选
-- 每条标注兼容工具（Claude Code/Copilot/Cursor 等）与上游来源
-- 提供英文与简体中文双语 README
+- 按六类使用场景组织技能条目，区分单个技能与集合
+- 在线目录支持按关键词、兼容工具、用例与类型筛选
+- 每条标注兼容工具、星数与 GitHub 来源链接
+- 中英双语 README，接受 PR 贡献
 
 ## 适用场景
 
-- 为 Claude Code 查找可安装的技能集合
-- 为 Cursor 或 Copilot 挑选代码审查、测试类技能
-- 浏览 Agent Skills 生态的收录情况
+- 为 Claude Code 或 Cursor 查找可安装的技能
+- 按开发、写作、数据分析等用例筛选技能集合
+- 安装前核对技能的上游依赖与所需权限
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L10: > A directory of Agent Skills and collections for code review, data analysis, writing, and more.
 > L24: Choose a section by what you want to do. **Type** distinguishes a single skill from a collection. **Compatible tool
+> L28: |Name|Type|Description|Compatible tools|Stars|Source|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "JackyST0/awesome-agent-skills 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13"]
     y-axis "stars" 668 --> 676
     line [669, 670, 671, 673, 672, 673, 674, 675, 675]
 ```
 
-2026-11-13 669 → 2026-12-12 675（+6）
+2026-11-14 669 → 2026-12-13 675（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `80935fb9d4cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f31af53edb5a` · [字段定义](../../DATASET.md)*

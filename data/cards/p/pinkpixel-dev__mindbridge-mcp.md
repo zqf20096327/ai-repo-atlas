@@ -45,12 +45,12 @@ Model Context Protocol (MCP) 服务器，使 MCP 兼容应用（如 Claude Deskt
 ```mermaid
 xychart-beta
     title "pinkpixel-dev/mindbridge-mcp 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-13 41 → 2026-12-12 41（+0）
+2026-11-14 41 → 2026-12-13 41（+0）
 
 
 ---

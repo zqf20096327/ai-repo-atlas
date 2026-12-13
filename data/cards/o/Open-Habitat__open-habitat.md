@@ -41,6 +41,18 @@
 > L8:  Open Habitat gives everyone on your team a real coding agent with its own Linux account, in a browser tab.
 > L137: The agent is Pi.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Open-Habitat/open-habitat 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-12 4 → 2026-12-13 8（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `81cf2f93337a` · [字段定义](../../DATASET.md)*

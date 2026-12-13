@@ -42,6 +42,18 @@
 > L52: ## AI Agent 原生协作
 > L54: 小黑笔记把 AI Agent 视为一等协作者，而不只是外挂脚本：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liu-zhengdong/heinote 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 24 --> 31
+    line [25, 30]
+```
+
+2026-12-12 25 → 2026-12-13 30（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bbe5db5ca4c1` · [字段定义](../../DATASET.md)*

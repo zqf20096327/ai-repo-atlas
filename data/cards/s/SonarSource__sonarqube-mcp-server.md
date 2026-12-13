@@ -2,9 +2,9 @@
 
 ⭐ 700 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
 
-**让 AI agent 接入 SonarQube 获取代码质量与安全结果的 MCP 服务器**
+**给 AI agent 接入 SonarQube 代码质量与安全数据的 MCP 服务器**
 
-SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server 或 Cloud 的代码质量与安全能力接入各类 AI agent 客户端，并支持在 agent 上下文中直接分析代码片段。README 提供 VS Code、Zed 等一键安装入口，并逐一给出 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot、Kiro、Windsurf 等客户端的手动配置方式；运行方式以容器镜像 sonarsource/sonarqube-mcp 为主，需配置 SonarQube token 等环境变量，且支持 SonarQube US/AU 区域端点。README 还包含 token 安全实践与 SonarQube for IDE 集成说明。
+SonarSource 官方发布的 Model Context Protocol 服务器，将 SonarQube Server 或 Cloud 的代码质量与安全信息接入各类 AI agent 客户端，并支持在 agent 上下文中直接分析代码片段。运行方式为 OCI 容器镜像（sonarsource/sonarqube-mcp），通过环境变量传入 SonarQube token、组织键与 URL；README 给出 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot、Kiro、VS Code、Windsurf、Zed 等客户端的逐步配置说明，并提供交互式配置生成器；token 管理章节强调不硬编码、不入版本控制。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server �
 
 ## 能力要点
 
-- 官方 MCP 服务器，连接 SonarQube Server 或 Cloud
+- 官方 MCP 服务器，连接 SonarQube Server 与 Cloud
 - 支持在 agent 上下文中直接分析代码片段
-- 提供交互式配置生成器与多种客户端安装方式
-- 支持 SonarQube Cloud US/AU 区域端点配置
+- 提供 10 余个 AI 客户端的逐步安装配置
+- 配置生成器一键产出客户端配置
 
 ## 适用场景
 
-- 在 AI 编码助手中查询代码质量与安全问题
-- 在 GitHub Copilot coding agent 的 CI/CD 中接入 SonarQube
-- 让 agent 直接分析代码片段的质量
-- 在 IDE 中结合 SonarQube for IDE 获取分析结果
+- 在 AI 编码助手中查询项目的质量门与安全告警
+- 让 agent 在对话中分析代码片段的问题
+- 在 GitHub Copilot coding agent 的 CI/CD 流程中接入 SonarQube
 
 ## 场景标签
 
@@ -46,14 +45,14 @@ SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server �
 
 ```mermaid
 xychart-beta
-    title "SonarSource/sonarqube-mcp-server 星数(近 12 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-12"]
-    y-axis "stars" 685 --> 699
-    line [686, 688, 690, 691, 692, 693, 694, 695, 696, 697, 698, 698]
+    title "SonarSource/sonarqube-mcp-server 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-13"]
+    y-axis "stars" 687 --> 701
+    line [688, 690, 691, 692, 693, 694, 695, 696, 697, 698, 700]
 ```
 
-2026-11-13 686 → 2026-12-12 698（+12）
+2026-11-14 688 → 2026-12-13 700（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1501aa853b04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `7745a0637867` · [字段定义](../../DATASET.md)*

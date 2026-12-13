@@ -46,12 +46,12 @@ Kreasof AI 开源的库，用于在 AMD、Intel、Apple Silicon 等 GPU 上运�
 ```mermaid
 xychart-beta
     title "kreasof-ai/OpenFormer 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-29", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-29", "2026-12-13"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-11-13 30 → 2026-12-12 29（-1）
+2026-11-14 30 → 2026-12-13 29（-1）
 
 
 ---

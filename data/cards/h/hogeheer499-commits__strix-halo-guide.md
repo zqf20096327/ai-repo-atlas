@@ -2,9 +2,9 @@
 
 ⭐ 381 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
-**AMD Strix Halo 本地大模型部署教程与实测基准**
+**面向 Strix Halo 硬件用户的本地 LLM 部署指南与基准集**
 
-面向 AMD Ryzen AI MAX+ 395（Strix Halo）设备所有者的部署指南仓库：提供 128GB 内存机型上以 Ubuntu 24.04 + Ollama + Vulkan/RADV 运行 Qwen 系列模型的安装脚本、启动向导、自检脚本，并附一台 Beelink GTR9 Pro 与 13 台社区设备的 llama-bench 吞吐实测数据。指南代码为 MIT 许可，文本与数据为 CC BY 4.0；脚本仅限 128GB 机型 Ubuntu 24.04，无自动回滚。
+针对 AMD Strix Halo（Ryzen AI MAX+ 395）平台的本地大模型部署指南：提供一键安装脚本、128GB 内存专用启动参数、Qwen4 向导脚本，并附 GPU（Vulkan/RADV）与 NPU 两条运行路径的实测吞吐数据、MTP 投机解码调优、Ollama 与 llama.cpp 配置配方。数据来自一台 128GB Beelink GTR9 Pro 及 13 个社区系统，含原始日志。脚本仅限 Ubuntu 24.04 且约 128GB 内存机型，无自动回滚。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 一键设置脚本配置内核参数、Mesa/RADV 与 Ollama Vulkan 环境变量
-- Qwen4 启动向导（Python 脚本）检查环境并引导下载与启动
-- 包含单机 55 项测试与 13 台社区设备的吞吐量实测及原始日志
-- boot/answer 自检脚本验证 GPU 运行状态
+- Qwen4 一键向导脚本（git clone + python3 运行）
+- GPU（Vulkan/RADV）与 NPU 两条运行路径的实测吞吐数据
+- Ollama 3 行调优配方（92.2 tok/s）与 MTP 投机解码设置
+- 含原始日志与 13 个社区系统交叉验证结果
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上从零配置本地 LLM 运行环境
-- 选购前查阅不同内存容量机型的实测吞吐数据
-- 按内存大小挑选可运行的模型与量化档位
+- 在 Strix Halo 迷你主机上部署并调优本地 Qwen4 模型
+- 对比不同后端（Ollama/llama.cpp）与量化的推理速度
+- 购买前按 RAM 容量选择合适的 Strix Halo 系统
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型评测` `教程课程` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Strix Halo Guide: AMD Ryzen AI MAX+ 395 Local LLM Setup & Benchmarks
-> L54: This guide gives you one setup script and measurements from one 128GB Beelink GTR9 Pro. Community results are kept 
-> L63: ## Quick Start (6 Steps)
+> L71: Run a local LLM on the GPU of a 128GB AMD Strix Halo / Ryzen AI MAX+ 395 (Radeon 8060S) with Ubuntu 24.04, Ollama a
+> L157: ## Community-Tested Rules Of Thumb
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hogeheer499-commits/strix-halo-guide 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12"]
-    y-axis "stars" 371 --> 380
-    line [373, 372, 373, 374, 373, 374, 375, 376, 379]
+    title "hogeheer499-commits/strix-halo-guide 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 371 --> 382
+    line [373, 372, 373, 374, 373, 374, 375, 376, 379, 381]
 ```
 
-2026-11-13 373 → 2026-12-12 379（+6）
+2026-11-14 373 → 2026-12-13 381（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `665b02cb2eea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c11a24a96f7b` · [字段定义](../../DATASET.md)*

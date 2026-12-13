@@ -43,12 +43,12 @@ Prodia 官方 TypeScript 库，封装其 AI 推理 API（txt2img 等），支持
 ```mermaid
 xychart-beta
     title "prodialabs/prodia-js 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-13 29 → 2026-12-12 29（+0）
+2026-11-14 29 → 2026-12-13 29（+0）
 
 
 ---

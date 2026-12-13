@@ -42,6 +42,18 @@ Nodus Compute 开源的 GPU 虚拟化与本地 AI 编排工具，以 CLI 形式�
 > L60: |**CLI (`open-vgpu`)**|Inventory, local PyTorch training, vLLM/SGLang serving, MIG splits, and cloud burst|`open-vg
 > L68: - **One-command local inference.** Launch digest-pinned **vLLM** or **SGLang** servers bound to loopback with read-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nodus-compute/open-vgpu 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `75e37b213f89` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "diegosouzapw/OmniAntigravityRemoteChat 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-30", "2026-12-10", "2026-12-12"]
+    title "diegosouzapw/OmniAntigravityRemoteChat 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-30", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 244 --> 247
-    line [245, 246, 245, 246]
+    line [245, 246, 245, 246, 246]
 ```
 
-2026-11-13 245 → 2026-12-12 246（+1）
+2026-11-14 245 → 2026-12-13 246（+1）
 
 
 ---

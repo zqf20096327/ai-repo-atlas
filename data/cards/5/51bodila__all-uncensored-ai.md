@@ -41,6 +41,18 @@ uai 是一个安装调优工具：读取本机 GPU、内存与磁盘，从按无
 > L14: - It installs Ollama and the model, then builds `my-ai` with a context sized to your free memory (8K to 64K).
 > L68: 3. It installs Ollama and the model, tunes it, tests the speed, and you chat in the terminal (`ollama run my-ai`) o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "51bodila/all-uncensored-ai 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2192 --> 5569
+    line [2473, 5288]
+```
+
+2026-12-12 2,473 → 2026-12-13 5,288（+2,815）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2fe9febaf52d` · [字段定义](../../DATASET.md)*

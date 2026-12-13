@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tomaspavlin/rohlik-mcp 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "tomaspavlin/rohlik-mcp 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 120 --> 123
-    line [122, 121]
+    line [122, 121, 121]
 ```
 
-2026-11-13 122 → 2026-12-12 121（-1）
+2026-11-14 122 → 2026-12-13 121（-1）
 
 
 ---

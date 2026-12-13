@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 0 --> 57
-    line [4, 14, 36, 53]
+    title "lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 83
+    line [4, 14, 36, 53, 76]
 ```
 
-2026-12-05 4 → 2026-12-12 53（+49）
+2026-12-05 4 → 2026-12-13 76（+72）
 
 
 ---

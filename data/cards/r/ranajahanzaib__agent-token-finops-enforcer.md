@@ -40,6 +40,18 @@ TokenGuard 是一个早期阶段的开源项目，由三部分组成：Go 网关
 > L3: TokenGuard is an early-stage open-source project exploring cost attribution and runtime spending controls for AI app
 > L27: The local gateway provides a deterministic mock endpoint and a PostgreSQL-backed project budget check. Analytics ac
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ranajahanzaib/agent-token-finops-enforcer 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `42f029130e51` · [字段定义](../../DATASET.md)*

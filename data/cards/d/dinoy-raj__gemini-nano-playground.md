@@ -44,13 +44,13 @@ Android 应用，通过 ML Kit GenAI Prompt API（com.google.mlkit:genai-prompt�
 
 ```mermaid
 xychart-beta
-    title "dinoy-raj/gemini-nano-playground 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "dinoy-raj/gemini-nano-playground 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-11-13 17 → 2026-12-12 18（+1）
+2026-11-14 17 → 2026-12-13 18（+1）
 
 
 ---

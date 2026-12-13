@@ -41,6 +41,18 @@
 > L91: Acestes drives the coding agents already installed and signed in on your machine, keeping their native tools behind
 > L106: |**Local models**|LM Studio, Ollama, vLLM, or any OpenAI-compatible server|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BradPerbs/acestes-agent 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
+```
+
+2026-12-12 81 → 2026-12-13 82（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8ca89e1da980` · [字段定义](../../DATASET.md)*

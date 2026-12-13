@@ -44,13 +44,13 @@ dsh web UI 的插件页面，通过用户自己运行的 ComfyUI 服务器在本
 
 ```mermaid
 xychart-beta
-    title "Aletech-Solutions/dsh-generative 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "Aletech-Solutions/dsh-generative 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-12 4（+1）
+2026-12-10 3 → 2026-12-13 4（+1）
 
 
 ---

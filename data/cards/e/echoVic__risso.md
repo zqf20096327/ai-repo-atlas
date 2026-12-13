@@ -1,10 +1,10 @@
 # echoVic/risso
 
-⭐ 521 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护 · 中文 README
+⭐ 521 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护
 
-**DeepSeek 原生的终端编码 agent，读码改码跑命令直至完成任务**
+**面向终端的 DeepSeek 原生编码 Agent，读码改文件跑命令直至完成任务**
 
-以 Rust 编写、本地运行的终端编码 agent：接收任务后读取代码、编辑文件、运行命令并验证结果，TUI 用于交互操作，`orca exec` 用于脚本与 CI。首次运行需信任工作区并配置 DeepSeek API key。机制包括四级审批模式（suggest/auto-edit/full-auto/plan）、OS 沙箱隔离、MCP 服务器接入、子代理与后台任务、文件检查点回滚（保留最近 100 个）、会话记忆、定时提醒与周期任务。npm 包支持 macOS/Linux/Windows 的 ARM64 与 x64。
+Risso Agent（前名 Orca）是运行于终端的 DeepSeek 原生编码 agent：接收任务后读取代码、编辑文件、运行命令并验证结果，直至任务完成或需要用户介入。提供 TUI 交互模式与 `risso exec` 脚本/CI 模式，用 Rust 编写、本地运行、MIT 许可。支持 MCP 服务器接入、文件定义的子 agent、后台任务、审批模式分级（suggest/auto-edit/full-auto/plan）、会话持久化与恢复，以及 macOS 上的 computer use 操作其他应用。支持从 Orca 迁移配置与会话数据。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- TUI 交互与 `orca exec` 无头两种运行方式，支持 CI 集成
-- MCP 服务器后台连接，工具可按调用/会话/永久粒度授权
-- 编辑前内容寻址检查点，`/rewind` 恢复文件或会话到指定轮次
-- macOS 14+ 支持 computer use 操作其他应用，另有定时提醒与周期任务
+- 任务式编码 agent：读代码、编辑文件、运行命令、验证结果
+- TUI 与 `risso exec` 脚本/CI 两种使用方式
+- MCP 服务器接入、子 agent、后台任务与工作流
+- 四档审批模式（suggest→auto-edit→full-auto→plan）与 macOS computer use
 
 ## 适用场景
 
-- 在终端里交给 agent 完成跨多文件的编码任务
-- 在 CI 脚本中通过 orca exec 执行自动化修改
-- 接入 MCP 工具服务器扩展 agent 能力
+- 在终端里把一个编码任务交给 agent 自动完成
+- 在 CI/脚本中用 `risso exec` 以无头模式运行 agent
+- 通过 MCP 服务器扩展 agent 的工具能力
+- 在 macOS 上让 agent 检查和操作其他应用 UI
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: Orca Agent is a DeepSeek-native coding agent for your terminal.
-> L12: Give Orca Agent a task and it reads code, edits files, runs commands, verifies the
-> L14: for interactive work or `orca exec` for scripts and CI. Orca is built in Rust,
+> L12: Risso Agent is a DeepSeek-native coding agent for your terminal.
+> L16: for interactive work or `risso exec` for scripts and CI. Risso is built in Rust,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "echoVic/risso 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-12"]
+    x-axis ["2026-12-06", "2026-12-13"]
     y-axis "stars" 520 --> 522
     line [521, 521]
 ```
 
-2026-12-06 521 → 2026-12-12 521（+0）
+2026-12-06 521 → 2026-12-13 521（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `73c6f527f6ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `95d9271b4fc3` · [字段定义](../../DATASET.md)*

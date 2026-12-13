@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erkamyaman/ionic-capacitor-skills 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-06", "2026-12-12"]
+    title "erkamyaman/ionic-capacitor-skills 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-06", "2026-12-12", "2026-12-13"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 20]
+    line [17, 18, 20, 20]
 ```
 
-2026-11-13 17 → 2026-12-12 20（+3）
+2026-11-14 17 → 2026-12-13 20（+3）
 
 
 ---

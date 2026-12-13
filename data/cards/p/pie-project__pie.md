@@ -2,9 +2,9 @@
 
 ⭐ 250 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
-**模型推理服务引擎：以可编程 inferlet 方式驱动模型**
+**面向 LLM 等模型服务的高性能可编程推理引擎**
 
-Pie 是一个模型服务系统，运行 WebAssembly 程序 inferlet，紧邻模型执行，每个 inferlet 驱动前向传播、持有状态，并把自定义 epilogue 编译为 GPU kernel，解码、采样、缓存与 agent 循环可用 Python/JavaScript/Rust 编写。模型以 Poem 语言编写，覆盖语言、视觉、图像、视频。整体发布为单个约 60 MB 二进制，不含 Python/PyTorch 运行时，支持 CUDA、ROCm、Metal、Vulkan、XLA、WebGPU 后端，并可兼容 OpenAI/Anthropic/Gemini API。
+Pie 通过运行在模型旁的 WebAssembly 程序（inferlet）来驱动推理：inferlet 拥有自己的状态，可将自定义 epilogue 编译为 GPU kernel，解码、采样、缓存与 agent 循环可用 Python/JavaScript/Rust 按应用编写。模型本身也以 Poem 语言编写，覆盖语言、视觉、图像与视频。整体打包为约 60 MB 单一二进制，不依赖 Python 或 PyTorch 运行时。提供 install 脚本安装、pie serve 服务及 OpenAI/Anthropic/Gemini 兼容 API，并可从源码用 cargo 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Pie 是一个模型服务系统，运行 WebAssembly 程序 inferlet，紧邻模
 
 ## 能力要点
 
-- inferlet 以 WebAssembly 形式紧邻模型运行，解码/采样/缓存按应用编写
-- 单二进制约 60 MB，无 Python 或 PyTorch 运行时
-- 兼容 OpenAI、Anthropic、Gemini API 于同一端口
-- WorkingSet 状态句柄可 fork 与跨程序传递
+- inferlet 以 WebAssembly 形式运行在模型旁，可编译自定义 epilogue 为 GPU kernel
+- 单一 ~60 MB 二进制，无需 Python/PyTorch 运行时
+- 同一端口兼容 OpenAI、Anthropic、Gemini 三种 API
+- WorkingSet 句柄支持状态跨轮持有与零设备内存 fork
 
 ## 适用场景
 
-- 部署本地推理服务并用 OpenAI 兼容客户端调用
-- 为应用编写自定义解码、采样与 agent 循环逻辑
-- 在浏览器 Playground 中运行推理
+- 为 LLM 应用搭建自托管推理服务
+- 按应用定制解码、采样与缓存策略
+- 多轮对话中跨轮持有并 fork 会话状态
+- 语言、视觉、图像与视频模型的统一服务
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Pie 是一个模型服务系统，运行 WebAssembly 程序 inferlet，紧邻模
 ## 证据(README 行号)
 
 > L7: Pie runs WebAssembly programs—*inferlets*—directly next to the
-> L12: Models are programs too, written in Poem across language, vision,
+> L13: image, and video. Everything ships as one ~60 MB binary with no Python or
 > L68: `pie serve` also speaks the
 
 ## 星数曲线
@@ -46,13 +47,13 @@ Pie 是一个模型服务系统，运行 WebAssembly 程序 inferlet，紧邻模
 ```mermaid
 xychart-beta
     title "pie-project/pie 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13"]
     y-axis "stars" 239 --> 251
     line [240, 242, 244, 245, 246, 247, 249, 250, 250]
 ```
 
-2026-11-13 240 → 2026-12-12 250（+10）
+2026-11-14 240 → 2026-12-13 250（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5b5341ebf8e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a9f3c8d3eb22` · [字段定义](../../DATASET.md)*

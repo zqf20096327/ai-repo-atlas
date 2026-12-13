@@ -2,9 +2,9 @@
 
 ⭐ 715 · C# · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
 
-**给 .NET 开发者的本地 GGUF 模型推理引擎与 Agent 运行时**
+**.NET 本地 GGUF 大模型推理引擎与 Agent 运行时**
 
-TensorSharp 是面向本地 GGUF 模型及部分 Safetensors 权重的 .NET 10 推理引擎，提供 CLI、浏览器聊天、Ollama/OpenAI 兼容 HTTP API 与可嵌入 .NET 应用的库形态，覆盖文本与推理、多模态输入、嵌入、图像/视频生成、语音识别合成及带代码工具的 Agent Skills（TensorSharp.AgentHost，含 17 个内置技能）。运行于 Windows/macOS/Linux/iOS，支持 C# CPU 内核与 CUDA/Metal/Vulkan 后端；连续批处理、分页 Radix KV 缓存默认开启。无 Docker 方式；服务器默认无认证与 TLS，文档建议置于防火墙或认证反代之后。
+面向 .NET 生态的本地 GGUF 模型推理引擎，支持文本/推理、多模态输入、嵌入、图像/视频生成、音频识别合成与 Agent Skills（含代码工具）。提供 CLI、浏览器聊天界面、Ollama/OpenAI/Anthropic 兼容 HTTP API 四种使用方式，后端覆盖托管 C# CPU 内核与 CUDA/Metal/Vulkan 原生加速，内置连续批处理、分页 Radix KV cache 与投机解码。Releases 提供自包含二进制，也可从源码构建；服务器默认无认证与 TLS。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ TensorSharp 是面向本地 GGUF 模型及部分 Safetensors 权重的 .NET 10 �
 
 ## 能力要点
 
-- 一个引擎提供 CLI、浏览器聊天与 Ollama/OpenAI 兼容 API 三种接口
-- 支持托管 C# CPU 内核与 CUDA/Metal/Vulkan 原生加速后端
-- AgentHost 提供 17 个内置技能及文件/shell/文档工作流
-- 支持连续批处理、分页 Radix 前缀共享 KV 缓存、投机解码与多 GPU
+- 一个引擎提供 CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API
+- CPU 内核及 CUDA/Metal/Vulkan 原生加速后端，支持多 GPU
+- 内置 17 个 Agent Skills，支持文件/Shell/文档工作流与子 Agent 委派
+- 个人知识集合：BM25 默认检索，可选 GGUF 嵌入语义搜索
 
 ## 适用场景
 
-- 在本地通过 CLI 或浏览器聊天运行 GGUF 模型
-- 为 .NET 应用嵌入本地 LLM 推理能力
-- 通过兼容 API 让现有 Ollama/OpenAI 客户端接入本地模型
-- 用 Agent Skills 执行文件、shell 与文档工作流
+- 在 Windows/macOS/Linux 本地运行 GGUF 与部分 Safetensors 模型
+- 通过 OpenAI 兼容 API 将本地模型接入现有应用
+- 在 .NET 应用中嵌入 LLM 推理能力
+- 本地个人知识库的引用式问答与文档检索
 
 ## 场景标签
 
-`推理引擎` `视频生成` `语音识别` `多模态` · 领域:内容生成
+`推理引擎` `视频生成` `语义搜索` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: **TensorSharp is a .NET 10 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it on
+> L7: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it on
 > L9: Current source covers text and reasoning, multimodal input, embeddings, image generation/editing, video with audio, 
-> L63: Host the same model as a server: a browser chat at <http://localhost:5000> plus Ollama- and OpenAI-compatible APIs.
+> L16: - **Local models, several interfaces.** One engine for CLI use, browser chat and Ollama/OpenAI/Anthropic-compatible
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zhongkaifu/TensorSharp 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 675 --> 717
-    line [679, 678, 680, 681, 682, 684, 686, 687, 685, 686, 690, 693, 707, 714]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 675 --> 718
+    line [678, 680, 681, 682, 684, 686, 687, 685, 686, 690, 693, 707, 714, 715]
 ```
 
-2026-11-13 679 → 2026-12-12 714（+35）
+2026-11-14 678 → 2026-12-13 715（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2ee2ae71ccb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `2f3a5e18bc7e` · [字段定义](../../DATASET.md)*

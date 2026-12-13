@@ -44,13 +44,13 @@ Obsidian 插件，连接本地 LM Studio 服务端，提供 AI 聊天界面与�
 
 ```mermaid
 xychart-beta
-    title "joepetrakovich/obsidian-lmstudio-connect 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-12"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "joepetrakovich/obsidian-lmstudio-connect 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-11-13 25 → 2026-12-12 27（+2）
+2026-11-14 26 → 2026-12-13 27（+1）
 
 
 ---

@@ -45,12 +45,12 @@ EpochForge 是包裹 PyTorch nn.Module、DataLoader 与优化器的薄编排层�
 ```mermaid
 xychart-beta
     title "khaledali2702-prog/torch-trainer-forge 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-13 53 → 2026-12-12 53（+0）
+2026-11-14 53 → 2026-12-13 53（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 7,222 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
 
-**让编码 agent 操控真实 iPhone/Android 的 CLI 工具**
+**让 coding agent 操控真实手机：滚动、点击、输入、读屏**
 
-phone-harness 提供 CLI、MCP 端点与插件，使 Claude Code、Codex 等 agent 能通过统一的 helper 函数（tap/type/find_text/screen 等）操控真实手机：iPhone 经 macOS iPhone Mirroring 窗口截图加 Vision OCR，Android 经 adb 与无障碍树读取，无需越狱或在手机上安装软件。另提供托管的 Phone Harness Cloud（按需 Android 与月租 iPhone，Stripe 押金预订）。依赖用户自行完成手机连接与权限授予。
+提供 CLI 与 MCP 服务，使 Claude Code、Codex 等编码 agent 能通过统一 helpers 操控真实手机：打开应用、点击坐标、输入文本、读取屏幕。iPhone 走 macOS iPhone Mirroring（Vision OCR），Android 走 adb（截图+无障碍树），另有 Phone Harness Cloud 托管云 Android/iPhone。手机端无需安装任何内容，无需越狱。OCR 有限制：仅识别文本，无多点触控、摄像头/Face ID 流程。安装依赖 uv 与 Python 3.12，由 agent 引导完成配置。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ phone-harness 提供 CLI、MCP 端点与插件，使 Claude Code、Codex 等 age
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- iPhone/Android/云手机共用同一套 helper 接口，脚本可跨平台复用
-- 支持 CLI 脚本、MCP 端点、Hermes 与 OpenClaw 插件多种接入方式
-- iPhone 路径使用 Apple Vision OCR，Android 路径使用 adb 与无障碍树
-- 配套 phone-harness doctor 检查安装与连接状态
+- 统一 helpers 抽象 iPhone/Android/云手机，脚本跨平台复用
+- MCP 服务端点可接入任意 MCP 客户端
+- 支持 Claude Code、Codex、Grok Bot 等编码 agent 的引导式安装流程
+- 提供 Hermes Agent 与 OpenClaw 插件集成
 
 ## 适用场景
 
-- 让编码 agent 代我在真机上完成点击、输入等操作
-- 在云端 Android/iPhone 上自动化测试自己的应用
-- 用脚本批量读取手机屏幕文本
+- 让 agent 代为操作手机完成下单等真实任务
+- 在云端手机上做 App 自动化测试
+- 无本地手机时用托管 iPhone/Android 供 agent 使用
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ phone-harness 提供 CLI、MCP 端点与插件，使 Claude Code、Codex 等 age
 
 > L14: Enable Claude Code, Codex, or any agent to use your real phone. The agent can
 > L60: **MCP:** add `https://mcp.phone-harness.com/mcp` to any MCP client (setup). Cloud Android and iPhone only for now.
+> L111: - **iPhone:** captures the iPhone Mirroring window, reads it with Apple's Vision OCR, and sends taps, swipes and t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "phone-harness/phone-harness 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 4742 --> 7402
-    line [4963, 4986, 5017, 5043, 5061, 5095, 5133, 5349, 5437, 5510, 5593, 5810, 5913, 6090, 6325, 6433, 6529, 6614, 6683, 6749, 6779, 6811, 6847, 7122, 7181]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 4763 --> 7445
+    line [4986, 5017, 5043, 5061, 5095, 5133, 5349, 5437, 5510, 5593, 5810, 5913, 6090, 6325, 6433, 6529, 6614, 6683, 6749, 6779, 6811, 6847, 7122, 7181, 7222]
 ```
 
-2026-11-13 4,963 → 2026-12-12 7,181（+2,218）
+2026-11-14 4,986 → 2026-12-13 7,222（+2,236）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `022b6847b376` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9e7c46bc025e` · [字段定义](../../DATASET.md)*

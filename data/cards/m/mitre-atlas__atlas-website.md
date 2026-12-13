@@ -43,12 +43,12 @@ MITRE ATLAS（Adversarial Threat Landscape for AI Systems）网站的源码仓�
 ```mermaid
 xychart-beta
     title "mitre-atlas/atlas-website 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-13 21 → 2026-12-12 22（+1）
+2026-11-14 21 → 2026-12-13 22（+1）
 
 
 ---

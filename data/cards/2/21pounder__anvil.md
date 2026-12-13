@@ -40,6 +40,18 @@
 > L5: Anvil is an AI coding agent that runs in your terminal. Describe what you want to build or fix, and it can explore t
 > L23: - **Choose your model.** Use a built-in provider or an OpenAI-compatible gateway. Review account and model selectio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "21pounder/anvil 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 120 --> 122
+    line [121, 121]
+```
+
+2026-12-12 121 → 2026-12-13 121（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7ee7ba09fe9d` · [字段定义](../../DATASET.md)*

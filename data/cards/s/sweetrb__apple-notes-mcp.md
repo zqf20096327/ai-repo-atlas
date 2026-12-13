@@ -2,9 +2,9 @@
 
 ⭐ 218 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sweetrb/apple-notes-mcp) · 个人维护
 
-**macOS 上的 Apple Notes MCP 服务器，供 AI 助手读写管理笔记**
+**让 AI 助手读写整理 macOS Apple Notes 的 MCP 服务器**
 
-在 macOS 本地运行的 Model Context Protocol 服务器，通过 AppleScript、Apple Shortcuts 与只读数据库访问，让 Claude Code、Claude Desktop、Codex 等 MCP 客户端读取、搜索、创建、编辑、整理并导出 Apple Notes 笔记。功能覆盖文件夹与账户管理、原生标签、清单、表格、置顶、附件，支持以 Markdown/HTML/JSON 导出，提供本地 Web 模板编辑器与查询语言。需 macOS、Node.js 20+、自动化与完全磁盘访问权限，部分功能依赖 macOS 版本与 iCloud 账户。
+本地运行的 MCP 服务器，通过 AppleScript、签名的 Apple Shortcuts 和只读数据库访问操作 macOS 上的 Apple Notes：创建/搜索/编辑笔记，管理文件夹、账户、原生标签、清单、表格、置顶与附件，并支持导出 Markdown/HTML/JSON、读取音频转录与绘画、运行查询语言。通过 stdio 供 Claude Code、Claude Desktop、Codex、Hermes、Antigravity、Gemini Spark 等 MCP 客户端注册使用，依赖 Node.js 20+ 及 macOS 自动化权限、完全磁盘访问等系统授权，仅支持 macOS。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持 Claude Code、Claude Desktop、Codex、Hermes、Antigravity 等多种客户端注册方式
-- 管理标签、清单、表格、置顶、链接与附件，支持 Markdown/HTML/JSON 导出
-- 本地通过 AppleScript 与签名的 Apple Shortcuts 操作 Notes，语音转录在设备端运行
-- 提供 npm 包分发，v2.15.1 含可选权限 broker
+- MCP stdio 服务器，支持 Claude Code/Desktop、Codex、Hermes、Antigravity、Gemini Spark 等客户端注册
+- 通过 AppleScript、Apple Shortcuts 与只读数据库访问操作 Notes，全部本地运行
+- 管理标签、清单、表格、置顶、链接、附件，导出 Markdown/HTML/JSON
+- get-capabilities 报告当前 macOS 版本的功能可用性
 
 ## 适用场景
 
-- 让 AI 助手把对话内容保存为 Apple Notes 笔记
-- 用自然语言搜索和整理 Mac 上的笔记库
-- 将笔记批量导出为 Markdown 或 HTML
+- 让 AI 把对话内容保存为 Apple Notes 笔记
+- 用自然语言搜索和读取个人笔记库
+- 批量整理笔记到不同文件夹
+- 将笔记导出为 Markdown/HTML/JSON
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol (MCP) server that lets Claude (Claude Code and Claude Desktop), Codex, and other MCP client
-> L34: Apple Notes MCP runs on the Mac that holds your Notes library. Your assistant starts a local MCP server over **stdi
+> L30: The AI assistant communicates with this server, which then uses AppleScript to interact with the Notes app on your 
 > L46: - A client that can launch a local stdio MCP server on this Mac. The configurations below cover Claude Code, Claude
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sweetrb/apple-notes-mcp 星数(近 20 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 187 --> 217
-    line [189, 191, 193, 195, 196, 197, 198, 199, 200, 201, 202, 204, 206, 207, 208, 209, 211, 212, 215, 215]
+    title "sweetrb/apple-notes-mcp 星数(近 19 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 189 --> 220
+    line [191, 193, 195, 196, 197, 198, 199, 200, 201, 202, 204, 206, 207, 208, 209, 211, 212, 215, 218]
 ```
 
-2026-11-13 189 → 2026-12-12 215（+26）
+2026-11-14 191 → 2026-12-13 218（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `591d3525b27e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f5a5e0970688` · [字段定义](../../DATASET.md)*

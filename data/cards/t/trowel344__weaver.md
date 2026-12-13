@@ -41,6 +41,18 @@
 > L11: Rust + CUDA, zero dependencies, Linux.
 > L23: otherwise. It needs only the NVIDIA driver, not the CUDA toolkit.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "trowel344/weaver 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5622db32b09c` · [字段定义](../../DATASET.md)*

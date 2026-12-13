@@ -2,9 +2,9 @@
 
 ⭐ 265 · MDX · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langfuse/langfuse-docs) · [官网](https://langfuse.com/docs) · 组织维护
 
-**Langfuse 官方文档站的源码仓库，含 LLM 应用可读文档与 MCP 接口**
+**Langfuse 官方文档站源码仓库：面向 LLM 应用开发者的文档**
 
-该仓库存放 langfuse.com 文档站源码，使用 Fumadocs 与 Next.js App Router 构建。README 内容以文档站维护为主：本地开发流程（Node.js 24 + pnpm）、Prettier 格式化、Jupyter cookbook 渲染管线、媒体资源管理。面向 LLM 与 AI 工具的可访问性机制包括：任意 URL 加 .md 后缀获取原始 Markdown、页面上的 Copy as Markdown 按钮，以及在 /api/mcp 提供 MCP Server（含文档 RAG 搜索、页面抓取、概览三个工具）。
+langfuse.com 文档站的源码仓库，基于 Fumadocs 与 Next.js App Router 构建。内容包含文档站点的本地开发流程（Node.js 24 + pnpm）、Jupyter cookbook 笔记本的渲染与转换脚本、图片与视频资源管理规范。文档站提供面向 LLM 的特性：任意 URL 加 .md 后缀获取原始 Markdown、页面上的 Copy as Markdown 按钮，以及在 /api/mcp 提供 MCP Server（文档搜索、页面获取、概览三个工具），搜索与 AI 问答使用 Inkeep 集成。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 任意文档 URL 追加 .md 获取静态 Markdown 文件
-- 提供 MCP Server（/api/mcp），含搜索/取页/概览三个工具
-- Jupyter cookbook 经 nbconvert 自动渲染为文档页
-- 集成 Inkeep 的搜索与 Ask AI 聊天组件
+- 任意文档 URL 加 .md 后缀返回原始 Markdown（编译时从 MDX 生成静态文件）
+- /api/mcp 提供 MCP Server，含文档 RAG 搜索、页面获取、概览三个工具
+- Python cookbook 以 Jupyter 笔记本维护，经脚本转换为 Markdown 渲染
+- 文档站内嵌 Inkeep 搜索与 Ask AI 问答组件
 
 ## 适用场景
 
-- 为 Langfuse 文档站做本地开发与内容贡献
+- 查阅 Langfuse 平台的文档与使用指南
 - 通过 MCP Server 让 AI 工具检索 Langfuse 文档
-- 把文档页面复制为 Markdown 粘贴到 LLM 工具中使用
+- 把文档页面以 Markdown 形式粘贴到 ChatGPT/Claude/Cursor 中使用
 
 ## 场景标签
 
- · 领域:开发者文档/LLM 基础设施文档
+ · 领域:LLM 基础设施/文档
 
 ## 证据(README 行号)
 
-> L3: # Langfuse Docs
-> L78: The docs site includes three interconnected features designed to make documentation accessible to LLMs and AI tools
+> L5: Repo for langfuse.com. Built with Fumadocs and Next.js App Router.
 > L84: 3. **MCP Server**: Model Context Protocol server at `/api/mcp` with three tools:
+> L36: To render them within the documentation site, we convert them to markdown using `jupyter nbconvert`, move them to t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "langfuse/langfuse-docs 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 252 --> 265
-    line [253, 255, 257, 258, 259, 260, 262, 263, 264]
+    title "langfuse/langfuse-docs 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 252 --> 266
+    line [253, 255, 257, 258, 259, 260, 262, 263, 264, 265]
 ```
 
-2026-11-13 253 → 2026-12-12 264（+11）
+2026-11-14 253 → 2026-12-13 265（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `df042629af3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `58f092ae34b6` · [字段定义](../../DATASET.md)*

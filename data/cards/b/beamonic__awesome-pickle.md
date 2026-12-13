@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "beamonic/awesome-pickle 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 3 --> 10
-    line [4, 7, 9]
+    title "beamonic/awesome-pickle 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 12
+    line [4, 7, 9, 11]
 ```
 
-2026-12-09 4 → 2026-12-12 9（+5）
+2026-12-09 4 → 2026-12-13 11（+7）
 
 
 ---

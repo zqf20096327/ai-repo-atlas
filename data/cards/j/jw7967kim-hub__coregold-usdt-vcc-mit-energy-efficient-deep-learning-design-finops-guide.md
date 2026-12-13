@@ -45,13 +45,13 @@ README 以 MIT 深度学习节能设计研究的新闻叙述为引子，正文�
 
 ```mermaid
 xychart-beta
-    title "jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 8 --> 26
-    line [9, 25]
+    title "jw7967kim-hub/coregold-usdt-vcc-mit-energy-efficient-deep-learning-design-finops-guide 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 49
+    line [9, 25, 46]
 ```
 
-2026-12-10 9 → 2026-12-12 25（+16）
+2026-12-10 9 → 2026-12-13 46（+37）
 
 
 ---

@@ -45,12 +45,12 @@ NeurIPS'24 LanGame workshop 论文的官方仓库，主题为 OpenAI o1 模型�
 ```mermaid
 xychart-beta
     title "VITA-Group/o1-planning 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-13 42 → 2026-12-12 42（+0）
+2026-11-14 42 → 2026-12-13 42（+0）
 
 
 ---

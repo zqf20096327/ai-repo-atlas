@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "BarbCabbieConform/ChatGPT-Ultimate-Tools 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 31 --> 35
-    line [34, 32]
+    title "BarbCabbieConform/ChatGPT-Ultimate-Tools 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 29 --> 35
+    line [34, 32, 30]
 ```
 
-2026-12-10 34 → 2026-12-12 32（-2）
+2026-12-10 34 → 2026-12-13 30（-4）
 
 
 ---

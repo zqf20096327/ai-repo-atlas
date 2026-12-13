@@ -45,13 +45,13 @@ Jansky 是运行在 Raspberry Pi 5 + AI HAT+ 2（Hailo-10H）上的语音助手�
 
 ```mermaid
 xychart-beta
-    title "mayukh4/jansky 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "mayukh4/jansky 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-11-13 10 → 2026-12-12 12（+2）
+2026-11-14 10 → 2026-12-13 12（+2）
 
 
 ---

@@ -42,6 +42,18 @@ AiLoom 是一个自托管的 AI 客户支持平台，将知识索引检索（Pos
 > L44: - **Grounded support:** index help pages, files, and text; test retrieval; inspect answer sources and traces.
 > L100: The Docker Compose deployment uses Caddy, a NestJS API, a background worker, and PostgreSQL with pgvector. Postgre
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "li4nee/Ailoom 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-12 5 → 2026-12-13 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `141492550a1b` · [字段定义](../../DATASET.md)*

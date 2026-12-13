@@ -41,6 +41,18 @@
 > L22: prompt que le da personalidad.
 > L256: |IA|Claude (`claude-sonnet-5-5` por default)|Genera las respuestas|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/whatsapp-agentkit 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 590 --> 592
+    line [591, 591]
+```
+
+2026-12-12 591 → 2026-12-13 591（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `ec639917258e` · [字段定义](../../DATASET.md)*

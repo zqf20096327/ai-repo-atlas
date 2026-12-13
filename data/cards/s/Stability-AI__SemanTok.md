@@ -41,6 +41,18 @@ Stability AI 发布的 SemanTok 推理与评测代码库：提供 tokenizer 重�
 > L41: frame decodes to a video. The AR model predicts tokens coarse to fine, up to the budget *k* chosen
 > L58: video. A CUDA GPU and Python >= 3.10 are required.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Stability-AI/SemanTok 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c97a78b1a76a` · [字段定义](../../DATASET.md)*

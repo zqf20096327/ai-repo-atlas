@@ -46,12 +46,12 @@ nanobot 的 OpenViking 知识库集成插件：在用户消息送达 LLM 前检�
 ```mermaid
 xychart-beta
     title "tankyhsu/nanobot-viking 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-13 10 → 2026-12-12 10（+0）
+2026-11-14 10 → 2026-12-13 10（+0）
 
 
 ---

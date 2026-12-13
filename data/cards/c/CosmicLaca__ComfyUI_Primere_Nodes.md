@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CosmicLaca/ComfyUI_Primere_Nodes 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-12"]
+    title "CosmicLaca/ComfyUI_Primere_Nodes 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-12", "2026-12-13"]
     y-axis "stars" 152 --> 155
-    line [153, 154]
+    line [153, 154, 154]
 ```
 
-2026-11-19 153 → 2026-12-12 154（+1）
+2026-11-19 153 → 2026-12-13 154（+1）
 
 
 ---

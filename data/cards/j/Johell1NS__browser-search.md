@@ -2,9 +2,9 @@
 
 ⭐ 557 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
 
-**给 AI agent 的网页搜索+浏览+反爬绕过技能包**
+**AI agent 的技能：用 SearXNG/Camoufox/CloakBrowser 搜索、浏览并绕过反爬**
 
-面向 OpenCode、Claude Code、Cursor 等 AI agent 的 SKILL.md 技能包：通过三阶段流程让 agent 检索与浏览网页——SearXNG 元搜索（Docker 容器、JSON 输出）、Camofox REST 浏览标准站点（含 Readability.js 正文提取）、CloakBrowser 应对 Cloudflare/Akamai/DataDome 等反爬站点，agent 被阻断时自动升级工具。强制使用确定性脚本，模型只做工具选择，执行由脚本完成。安装方式为 npx skills add 或 git clone，需手动 npm install 与运行 Docker 容器。
+面向 AI coding agent 的 SKILL.md 型技能：编排三个自托管工具——SearXNG 元搜索（Docker, :8080）、Camoufox REST API 浏览器（Docker, :9377，含 Readability.js 正文提取）、CloakBrowser（npm, Playwright 系，针对反爬站点）。执行由确定性脚本约束，模型不直接生成命令。站点触发 Cloudflare/Akamai 等挑战时自动从 Camofox 升级到 CloakBrowser。支持 OpenCode、Claude Code、Cursor 等 70+ agent，经 npx skills 安装后需手动 npm install。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三阶段流程：SearXNG 搜索 → Camofox 浏览 → CloakBrowser 绕过反爬
-- 确定性脚本执行，模型仅做工具选择，不能出错命令或误读输出
-- Camofox 含 Readability.js 正文提取，宣称约减少 70% token
-- 自托管运行，无需付费 API key，可在树莓派等低功耗硬件上运行
+- SearXNG 搜索 → Camofox 浏览 → CloakBrowser 绕过反爬的三层流程
+- 反爬挑战自动检测与升级切换（Cloudflare/Akamai/DataDome/Imperva/PerimeterX/DDoS-Guard）
+- Readability.js 正文提取，自称约 70% token 节省；快照约为原始 HTML 的 10%
+- 全自托管，无 API key、无速率限制；SKILL.md 为纯文本可编辑
 
 ## 适用场景
 
-- 让我的 AI agent 在回答前先搜索并核验实时网页信息
-- agent 需要访问带 Cloudflare 等反爬保护的网站内容
-- 低成本自托管方案替代付费搜索/浏览 API
+- 让 Claude Code/Cursor 等 agent 自主联网搜索和浏览网页
+- 抓取有 Cloudflare 等反爬保护的页面内容
+- 在 Raspberry Pi 等低功耗设备上长期运行 agent 的联网层
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L13: > **A skill for AI agents.** OpenCode, Claude Code, Cursor, OpenClaw and
-> L30: The skill enforces the exclusive use of deterministic scripts.
+> L38: 1. **SearXNG** — metasearch engine for the search phase (multi-source, JSON)
+> L232: npx skills add Johell1NS/browser-search
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Johell1NS/browser-search 星数(近 13 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
+    title "Johell1NS/browser-search 星数(近 14 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 545 --> 558
-    line [546, 547, 548, 549, 551, 552, 553, 554, 555, 556, 557, 556, 557]
+    line [546, 547, 548, 549, 551, 552, 553, 554, 555, 556, 557, 556, 557, 557]
 ```
 
-2026-11-13 546 → 2026-12-12 557（+11）
+2026-11-14 546 → 2026-12-13 557（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `914cc81baee2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `48ed2b17a304` · [字段定义](../../DATASET.md)*

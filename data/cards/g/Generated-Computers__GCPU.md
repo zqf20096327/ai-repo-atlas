@@ -41,6 +41,18 @@ GCPU 将推理控制平面与 agent 执行环境放入单个常驻 CUDA graph：
 > L48: - **Zero-CPU serving as step times shrink:** GCPU reuses **vLLM's exact model math, quantization (FP8/AWQ/BF16), an
 > L147: - **Agent supervisor & policy (`sandbox/csrc/agentd.cu`, `sbx_agent.h`, `sandbox/py/policy.py`):** `agentd` runs a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Generated-Computers/GCPU 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 16 --> 26
+    line [17, 25]
+```
+
+2026-12-12 17 → 2026-12-13 25（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `cfa9462c5d88` · [字段定义](../../DATASET.md)*

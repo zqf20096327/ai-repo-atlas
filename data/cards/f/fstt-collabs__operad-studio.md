@@ -40,6 +40,18 @@ Operad Studio 是运行在本地的桌面式应用，通过浏览器连接本地
 > L3: Operad Studio is a local app for building data and machine learning pipelines on a visual canvas. Connect blocks to 
 > L6: - Train scikit-learn and PyTorch models and reuse fitted models and other artifacts in later pipelines.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fstt-collabs/operad-studio 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0e64dec737fd` · [字段定义](../../DATASET.md)*

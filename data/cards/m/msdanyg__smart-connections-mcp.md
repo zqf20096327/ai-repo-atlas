@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "msdanyg/smart-connections-mcp 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
-    y-axis "stars" 57 --> 60
-    line [59, 58, 59]
+    title "msdanyg/smart-connections-mcp 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-05", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 57 --> 61
+    line [59, 58, 59, 60]
 ```
 
-2026-11-13 59 → 2026-12-12 59（+0）
+2026-11-14 59 → 2026-12-13 60（+1）
 
 
 ---

@@ -44,13 +44,13 @@ SillyTavern 角色扮演前端的扩展：每次 AI 回复后自动解析 LLM �
 
 ```mermaid
 xychart-beta
-    title "xenofei/SillyTavern-ScenePulse 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-06", "2026-12-12"]
+    title "xenofei/SillyTavern-ScenePulse 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-13"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-13 24 → 2026-12-12 27（+3）
+2026-11-14 24 → 2026-12-13 27（+3）
 
 
 ---

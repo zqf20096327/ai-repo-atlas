@@ -42,6 +42,18 @@
 > L91: 系统采用 **零构建前端（原生 ES Modules + CesiumJS 1.119）+ 零 Cesium Ion Token + 免 API Key 本地确定性规则引擎**，克隆后三条命令即可体验全部三维可视化、多轮消歧、3D
 > L119: 不配置 `.env` 即可 100% 流畅运行。如需启用真实大模型的 OpenAI 兼容 Function Calling（增强高口语表达的语义泛化），复制模板并填入本机密钥后重启服务：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Qua-Drant/VoxAero 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6de46ea467f3` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ DataCanvas 开源的 Python 工具包，将 FM、DeepFM、Wide&Deep、DCN、PNN 
 ```mermaid
 xychart-beta
     title "DataCanvasIO/DeepTables 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-04", "2026-12-13"]
     y-axis "stars" 704 --> 707
     line [706, 705, 705]
 ```
 
-2026-11-13 706 → 2026-12-12 705（-1）
+2026-11-14 706 → 2026-12-13 705（-1）
 
 
 ---

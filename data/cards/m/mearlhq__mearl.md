@@ -41,6 +41,18 @@
 > L19: 让 Agent 在浏览器里操作页面、查看网络请求和控制台日志，并验证结果。可接入日常使用的 Chrome，沿用已有标签页和登录态；安装官方 Provider 后，还能用同一套命令控制桌面原生 App 与手机。
 > L28: - **低上下文接入与流程复用**。默认支持 CLI、Skill 与 `mearl run` 批量脚本，也提供 TypeScript SDK 与可选 MCP Server；重复任务可封装为带命令或工具箱界面的 Skill。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mearlhq/mearl 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 15 --> 28
+    line [16, 27]
+```
+
+2026-12-12 16 → 2026-12-13 27（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `07b2f150e59a` · [字段定义](../../DATASET.md)*

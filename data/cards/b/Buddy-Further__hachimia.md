@@ -42,6 +42,18 @@ Android 原生应用，在本机以无 root、无 proot 方式运行约 250 个 
 > L39: |**Every model in parallel — zero middleman**|Mix & match **official unmodified Google `agy`** (Free / Pro / Ultra 
 > L67: > hachimia is an independent, third-party project and is not affiliated with Google. It runs the **official, unmodi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Buddy-Further/hachimia 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 22 --> 33
+    line [23, 32]
+```
+
+2026-12-12 23 → 2026-12-13 32（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4dcafdc052cd` · [字段定义](../../DATASET.md)*

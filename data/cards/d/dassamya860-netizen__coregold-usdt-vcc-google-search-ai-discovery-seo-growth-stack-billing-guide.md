@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/coregold-usdt-vcc-google-search-ai-discovery-seo-growth-stack-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 19 --> 36
-    line [20, 35]
+    title "dassamya860-netizen/coregold-usdt-vcc-google-search-ai-discovery-seo-growth-stack-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 59
+    line [20, 35, 56]
 ```
 
-2026-12-10 20 → 2026-12-12 35（+15）
+2026-12-10 20 → 2026-12-13 56（+36）
 
 
 ---

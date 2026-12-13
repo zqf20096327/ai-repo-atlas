@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-usdt-vcc-ai-model-safety-boundaries-account-compliance-guide 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    title "lashbrookauda-design/coregold-usdt-vcc-ai-model-safety-boundaries-account-compliance-guide 星数(近 11 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 0 --> 128
-    line [4, 17, 25, 43, 60, 89, 100, 108, 113, 117]
+    line [4, 17, 25, 43, 60, 89, 100, 108, 113, 117, 117]
 ```
 
-2026-11-26 4 → 2026-12-12 117（+113）
+2026-11-26 4 → 2026-12-13 117（+113）
 
 
 ---

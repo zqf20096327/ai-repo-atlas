@@ -45,13 +45,13 @@ Mirabase 提供一个自托管或托管的引擎：agent 通过 REST 或 MCP 读
 
 ```mermaid
 xychart-beta
-    title "mirabase/mirabase 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 77 --> 92
-    line [78, 91]
+    title "mirabase/mirabase 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 75 --> 116
+    line [78, 91, 113]
 ```
 
-2026-12-10 78 → 2026-12-12 91（+13）
+2026-12-10 78 → 2026-12-13 113（+35）
 
 
 ---

@@ -1,10 +1,10 @@
 # hanishrao/collective-ai-tools
 
-⭐ 265 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/)
+⭐ 265 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
-**AI 工具与资源分类清单：按类别与定价标签浏览检索**
+**面向开发者与研究者策展的 AI 工具与资源检索清单**
 
-collectiveai.tools 的开源社区维护仓库，收录按类别（3D、农业、应用构建、艺术、音频、头像、浏览器、商业、聊天机器人等）组织的 AI 工具与资源条目，每条附一句话说明与定价标签（#free/#freemium/#paid/#opensource），可在其网站上按标签检索。社区以 Pull Request 方式贡献条目，需遵循贡献指南。README 内容为条目列表与分类目录，不包含安装或运行说明。
+collectiveai.tools 的开源仓库，以 awesome-list 形式收集并分类 AI 工具与资源，覆盖 3D、农业、应用构建、艺术、音频语音、头像、浏览器、商业、聊天机器人等类别，按 `#free/#freemium/#paid/#opensource` 等标签供搜索过滤；条目含工具简介与官网信息，通过 Pull Request 与贡献指南进行社区协作维护，仓库附带贡献者统计、license 与 CI 徽章。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ collectiveai.tools 的开源社区维护仓库，收录按类别（3D、农业�
 
 ## 能力要点
 
-- 按 3D、农业、App Builder、艺术、音频等多类别组织的 AI 工具清单
-- 每条目带定价标签（#free/#freemium/#paid/#opensource）供检索过滤
-- 面向开发者、研究者与爱好者开放 PR 贡献，附贡献指南
-- 部分条目标注 MCP 支持（如 MCP server 相关条目）
+- 按类别组织的策展工具清单，含 3D、农业、音频、商业等分类
+- 以 #free/#freemium/#paid/#opensource 等标签支持搜索过滤
+- 社区协作维护，通过 PR 与贡献指南接受新增条目
 
 ## 适用场景
 
-- 为某个应用领域查找可用的 AI 工具并按预算筛选
-- 以开源贡献方式向清单添加新工具
-- 浏览某一类别（如音频转录、图像生成）的工具选项
+- 按价格或开源属性筛选特定领域的 AI 工具
+- 为某个工作流寻找候选 AI 工具清单
+- 通过提交 PR 向社区贡献新工具条目
 
 ## 场景标签
 
@@ -39,19 +38,20 @@ collectiveai.tools 的开源社区维护仓库，收录按类别（3D、农业�
 
 > L3: > Explore a curated selection of AI tools and resources.
 > L21: Use these hashtags in search to filter out the tools
+> L27: # Table of Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hanishrao/collective-ai-tools 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-13"]
     y-axis "stars" 257 --> 266
     line [258, 259, 260, 261, 262, 263, 265, 265]
 ```
 
-2026-11-13 258 → 2026-12-12 265（+7）
+2026-11-14 258 → 2026-12-13 265（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `31894d7cda4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `21edd25ce527` · [字段定义](../../DATASET.md)*

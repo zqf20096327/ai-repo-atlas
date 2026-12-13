@@ -2,9 +2,9 @@
 
 ⭐ 296 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
 
-**连接 AI agent 与 KiCad 原理图/PCB 设计流程的 MCP 服务器**
+**把 AI agent 接入 KiCad 原理图与 PCB 工作流的 MCP server**
 
-面向 KiCad EDA 工作流的 Model Context Protocol 服务器，将原理图编辑、PCB 操作、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出以工具、资源和 prompt 形式暴露给 MCP 客户端。默认以 25 个只读评审工具的 default 配置启动，另提供 build（受控写入）、release（人工把关的制造交接）等配置档。ERC/DRC 与导出管线调用 KiCad 自身引擎；信号完整性等工具为闭式估算，README 声明其非签核替代。支持 stdio 与 Streamable HTTP 传输，经 PyPI/npm 分发，本地使用无需云账号。
+面向 KiCad EDA 工作流的 Model Context Protocol 服务器，暴露工具、资源与 prompt，覆盖原理图、PCB、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出。默认以只读 review 档启动 25 个工具，可切换 build（受控写入）、release（人工把关交付）与 expert/full 档位；ERC/DRC 与导出调用 KiCad 自身引擎，信号/电源完整性等工具为一阶闭式估算。支持 stdio 与 Streamable HTTP 传输，提供 uvx/npx 安装与浏览器 dashboard，可选 Cloud 远程接入。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 暴露原理图、PCB、ERC/DRC、DFM、BOM 与制造导出工具给 MCP 客户端
-- 渐进式工具配置档：default（25 只读）/ build / release / expert
-- 支持 stdio 与 Streamable HTTP 传输及本地浏览器 dashboard
-- 内建 KiCad 能力覆盖率矩阵（当前报告 76.6%）与 capability_parity 工具
+- 25 个只读 review 工具起步的渐进披露档位（default/build/release/expert）
+- ERC/DRC 与导出管线驱动 KiCad 自身引擎，写入编辑带人工把关
+- stdio 与 Streamable HTTP 双传输，含本地浏览器 dashboard
+- 遥测默认关闭，Cloud 远程为可选项且本地使用无需账号
 
 ## 适用场景
 
-- 在 Cursor、Claude Code 等 IDE/CLI 中让 AI agent 读取和校验 KiCad 工程
-- BOM 分析与元器件目录检索（默认 JLCPCB，可配 Nexar/DigiKey/Mouser）
-- 带人工把关的制造交付与 Gerber 导出流程
-- 通过本地浏览器 dashboard 查看 PCB 工程
+- 让 Claude Desktop/Cursor 等 MCP 客户端读取和校验 KiCad 工程
+- 在 PCB 设计流程中运行 ERC/DRC、DFM 与 BOM 分析
+- 为制造准备生成 Gerber 等导出并做人工把关交付
 
 ## 场景标签
 
- · 领域:EDA 自动化/开发者工具
+ · 领域:EDA/电子设计自动化
 
 ## 证据(README 行号)
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "oaslananka/kicad-mcp-pro 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 204 --> 303
-    line [212, 215, 220, 222, 223, 225, 227, 229, 230, 232, 233, 238, 242, 245, 244, 250, 252, 255, 257, 262, 268, 274, 287, 292, 295]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 207 --> 304
+    line [215, 220, 222, 223, 225, 227, 229, 230, 232, 233, 238, 242, 245, 244, 250, 252, 255, 257, 262, 268, 274, 287, 292, 295, 296]
 ```
 
-2026-11-13 212 → 2026-12-12 295（+83）
+2026-11-14 215 → 2026-12-13 296（+81）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b6787498bbe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b21e0b47f164` · [字段定义](../../DATASET.md)*

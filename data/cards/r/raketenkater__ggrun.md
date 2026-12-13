@@ -2,9 +2,9 @@
 
 ⭐ 286 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
 
-**跨不均质多 GPU 分层加载大 MoE 模型的 llama.cpp 启动器**
+**llama.cpp/ik_llama.cpp 启动器：跨多 GPU 精确分配大 MoE 模型**
 
-为 llama.cpp 和 ik_llama.cpp 提供的启动器：读取 GGUF 模型与硬件信息（CPU、RAM、GPU、PCIe 链路），为不均质的多 GPU+RAM 环境计算显存/内存布局，生成 llama-server 启动命令并在启动前用后端自身的内存测量校验可行性。按带宽加权放置专家层，Linux 下通过 systemd cgroup v2 限制后端内存。支持模型推荐与下载、--dry-run、OpenAI 兼容端点，以及为 Claude Code 长会话预配置参数。测试路径为 Linux+NVIDIA，Go 语言编写，Linux 源码构建、Windows 提供 CUDA 预构建。
+为 llama.cpp 与 ik_llama.cpp 提供的启动器：读取 GGUF 与本机硬件（CPU/RAM/GPU/PCIe），推荐适合机器的模型与量化，按带宽权重把层放置到规格不一的 GPU 与内存上，启动前用后端自身的内存测量校验方案。提供模型下载（校验哈希、检查磁盘空间）、终端 UI、OpenAI 兼容 /v1 端点，以及面向 Claude Code 长会话的配置与远程客户端模式。Linux+NVIDIA 为已测试路径；Linux 上从发布标签源码构建（自动获取 Go）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 GGUF 逐设备核算 KV cache/SWA/compute buffer 的带宽加权分层放置
-- 启动前用 llama-fit-params 或 dry-run 做 admission 检查，不合适则重新规划
-- Linux 下每个后端运行在独立 cgroup v2 scope 中防止内存击穿整机
-- 按模型架构选择已安装后端，无则提供固定 fork 配方或主线 CUDA 构建
+- 按带宽加权的跨不匹配 GPU 层放置与启动前准入校验
+- Linux 上通过 cgroup v2/systemd 做主机内存遏制
+- 按模型架构选择已装后端，必要时提供 fork 构建配方
+- 模型推荐（按 Artificial Analysis 排名）与带哈希校验的下载
 
 ## 适用场景
 
-- 用多个不匹配的旧 GPU 跑大 MoE 模型
-- 为 Claude Code agent 会话搭建本地长上下文推理后端
-- 在一台机器上按当前显存/内存推荐可运行的模型与量化版本
+- 在 VRAM 不一致的多 GPU 机器上运行大 MoE 模型
+- 为 Claude Code 等长 agent 会话提供本地模型网关
+- 一键推荐并下载适配本机显存/内存的量化模型
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: A launcher for llama.cpp and ik_llama.cpp. It recommends a model for your machine, places it across mismatched GPUs 
 > L5: ggrun is not an inference engine. It reads the GGUF and the hardware: CPU, RAM, GPUs and PCIe links. From those it b
+> L64: ## What it adds on top of llama-server
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "raketenkater/ggrun 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-13"]
     y-axis "stars" 283 --> 287
     line [284, 285, 284, 285, 286, 286]
 ```
 
-2026-11-13 284 → 2026-12-12 286（+2）
+2026-11-14 284 → 2026-12-13 286（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `dda861339d1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `996b3e37a394` · [字段定义](../../DATASET.md)*

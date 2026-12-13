@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "saltysalrua/Novelai-harness 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-12"]
+    title "saltysalrua/Novelai-harness 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-13"]
     y-axis "stars" 23 --> 26
-    line [25, 24]
+    line [25, 24, 24]
 ```
 
-2026-11-27 25 → 2026-12-12 24（-1）
+2026-11-27 25 → 2026-12-13 24（-1）
 
 
 ---

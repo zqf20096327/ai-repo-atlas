@@ -44,13 +44,13 @@ memhole 在本机自动保存 Claude Code、Codex、Antigravity、pi、opencode 
 
 ```mermaid
 xychart-beta
-    title "nanafy/memhole 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 3 --> 19
-    line [4, 18]
+    title "nanafy/memhole 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 1 --> 38
+    line [4, 18, 35]
 ```
 
-2026-12-10 4 → 2026-12-12 18（+14）
+2026-12-10 4 → 2026-12-13 35（+31）
 
 
 ---

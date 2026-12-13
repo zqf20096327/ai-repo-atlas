@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bxybfy-hash/kurolace-memory-models 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 2 --> 19
-    line [3, 6, 15, 18]
+    title "bxybfy-hash/kurolace-memory-models 星数(近 5 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 20
+    line [3, 6, 15, 18, 19]
 ```
 
-2026-12-07 3 → 2026-12-12 18（+15）
+2026-12-07 3 → 2026-12-13 19（+16）
 
 
 ---

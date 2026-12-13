@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MinusZoneAI/ComfyUI-Kolors-MZ 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-12"]
+    title "MinusZoneAI/ComfyUI-Kolors-MZ 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-13"]
     y-axis "stars" 573 --> 576
-    line [575, 574]
+    line [575, 574, 574]
 ```
 
-2026-11-28 575 → 2026-12-12 574（-1）
+2026-11-28 575 → 2026-12-13 574（-1）
 
 
 ---

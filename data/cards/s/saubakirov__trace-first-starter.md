@@ -45,13 +45,13 @@ Trace-First Workflow（TFW）是一套人机协作方法论及其入门工程：
 
 ```mermaid
 xychart-beta
-    title "saubakirov/trace-first-starter 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-28", "2026-12-12"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    title "saubakirov/trace-first-starter 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-28", "2026-12-13"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-13 30 → 2026-12-12 33（+3）
+2026-11-14 31 → 2026-12-13 33（+2）
 
 
 ---

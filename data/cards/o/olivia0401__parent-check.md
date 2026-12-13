@@ -46,12 +46,12 @@ ScamShield for Parents（爸妈求证）是一个中英双语 Web 应用，帮�
 ```mermaid
 xychart-beta
     title "olivia0401/parent-check 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-10", "2026-12-13"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-12 10（+0）
+2026-12-10 10 → 2026-12-13 10（+0）
 
 
 ---

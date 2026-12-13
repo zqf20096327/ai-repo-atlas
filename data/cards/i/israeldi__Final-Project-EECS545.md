@@ -37,6 +37,18 @@
 
 > L4: This Fall 2019 University of Michigan project compared methods for selecting stock pairs and classifying spread dire
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "israeldi/Final-Project-EECS545 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
+```
+
+2026-12-12 78 → 2026-12-13 78（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `78b35ebe4605` · [字段定义](../../DATASET.md)*

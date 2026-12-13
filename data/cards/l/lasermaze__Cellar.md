@@ -46,12 +46,12 @@ macOS 上的免费开源工具，提供 Web UI 与 CLI，通过 AI agent 自动�
 ```mermaid
 xychart-beta
     title "lasermaze/Cellar 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-13 14 → 2026-12-12 14（+0）
+2026-11-14 14 → 2026-12-13 15（+1）
 
 
 ---

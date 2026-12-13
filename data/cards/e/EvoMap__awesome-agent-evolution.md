@@ -1,10 +1,10 @@
 # EvoMap/awesome-agent-evolution
 
-⭐ 253 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护 · 中文 README
+⭐ 253 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护
 
-**AI Agent 进化、记忆系统与多智能体协议的开源项目清单**
+**AI Agent 自进化与记忆系统项目的策展清单**
 
-由 EvoMap 维护的 awesome 类清单，按分类法组织收录的 GitHub 项目：Agent 进化与自我改进、记忆系统、Agent 间协议（A2A/MCP）、Agent 开发平台等类别，每个条目附一句话描述、作者与 star 数。清单面向需要查找 agent 自演化与记忆相关开源项目的开发者，本身不含可安装运行的软件，仅提供链接式目录与 mermaid 分类图。
+以 awesome-list 形式收录 AI Agent 自进化、记忆系统、多智能体协议与开发平台相关的开源项目，按自检分类法（Taxonomy）组织为 Agent Evolution and Self-Improvement、Memory Systems、Agent-to-Agent Protocols、Agent Development Platforms 等章节，每个条目附一句话描述、作者与 star 数。清单由 EvoMap 维护，与 evomap.ai 关联，内容为目录与链接聚合，不提供可运行代码或安装说明。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按分类法组织：进化/记忆/协议/开发平台等类别
-- 条目含项目描述、作者与 star 数
-- 收录 Google A2A、MCP 等 Agent 间协议项目
-- 含 mermaid 分类图与目录索引
+- 按四层 Taxonomy（单智能体优化/基础设施与协议等）组织条目
+- 覆盖自进化智能体、记忆系统、A2A/MCP 协议与开发平台多个类别
+- 每条目含项目简介、维护者与 star 数
 
 ## 适用场景
 
-- 查找 agent 自我进化/自改进相关的开源框架
-- 为 agent 选型调研记忆系统方案
-- 了解 Agent 间通信协议（A2A/MCP）生态
+- 为智能体项目选型时查找自进化或记忆方向的候选项目
+- 调研 Agent 记忆系统生态的代表性开源实现
+- 了解 Agent 间通信协议（A2A/MCP）的相关项目
 
 ## 场景标签
 
@@ -37,22 +36,22 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Agent Evolution Awesome
 > L3: > AI Agent self-evolution, memory systems, autonomous self-improvement, and the infrastructure that powers them.
 > L5: ## Contents
-> L16: ## Agent Evolution and Self-Improvement
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EvoMap/awesome-agent-evolution 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12"]
-    y-axis "stars" 239 --> 253
-    line [240, 241, 242, 243, 244, 245, 246, 247, 249, 250, 252]
+    title "EvoMap/awesome-agent-evolution 星数(近 12 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 239 --> 254
+    line [240, 241, 242, 243, 244, 245, 246, 247, 249, 250, 252, 253]
 ```
 
-2026-11-13 240 → 2026-12-12 252（+12）
+2026-11-14 240 → 2026-12-13 253（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2280f9796318` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `be2abadfe462` · [字段定义](../../DATASET.md)*

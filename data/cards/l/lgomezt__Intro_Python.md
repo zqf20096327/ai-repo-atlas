@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lgomezt/Intro_Python 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    title "lgomezt/Intro_Python 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
 ```
 
-2026-11-13 94 → 2026-12-12 95（+1）
+2026-11-14 95 → 2026-12-13 95（+0）
 
 
 ---

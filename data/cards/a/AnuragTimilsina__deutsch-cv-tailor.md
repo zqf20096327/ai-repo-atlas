@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnuragTimilsina/deutsch-cv-tailor 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "AnuragTimilsina/deutsch-cv-tailor 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 17 --> 24
-    line [18, 23]
+    line [18, 23, 23]
 ```
 
-2026-12-10 18 → 2026-12-12 23（+5）
+2026-12-10 18 → 2026-12-13 23（+5）
 
 
 ---

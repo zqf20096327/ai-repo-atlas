@@ -45,13 +45,13 @@ Web 应用：用户在地图上选择真实 OpenStreetMap 区域，后端导入 
 
 ```mermaid
 xychart-beta
-    title "TheAndreyZakharov/UrbanFlow-AI 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-12"]
+    title "TheAndreyZakharov/UrbanFlow-AI 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-13"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-12-07 15 → 2026-12-12 16（+1）
+2026-12-07 15 → 2026-12-13 16（+1）
 
 
 ---

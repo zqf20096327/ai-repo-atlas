@@ -41,6 +41,18 @@ Tirion 提供 Desktop 与 CLI 两种形态的编码 agent：在会话中回答�
 > L7: By Sonar, now in beta: Tirion Desktop and Tirion CLI use your own model provider, whose usual charges apply, or a lo
 > L11: Tirion Desktop, in a session named Shipping fee. A prompt is typed: Which function decides the shipping fee, and wh
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tirioncode/tirion 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-12 14 → 2026-12-13 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `78f3b0f933fa` · [字段定义](../../DATASET.md)*

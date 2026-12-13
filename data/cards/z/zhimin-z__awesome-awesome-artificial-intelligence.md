@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhimin-z/awesome-awesome-artificial-intelligence 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 226 --> 228
     line [227, 227]
 ```
 
-2026-11-13 227 → 2026-12-12 227（+0）
+2026-11-14 227 → 2026-12-13 227（+0）
 
 
 ---

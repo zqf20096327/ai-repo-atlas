@@ -44,12 +44,12 @@ npm 包 prompt-lists，内容为按类别组织的名词列表（如 animal.mamm
 ```mermaid
 xychart-beta
     title "ai-prompts/prompt-lists 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 82 --> 85
+    line [83, 84]
 ```
 
-2026-11-13 83 → 2026-12-12 83（+0）
+2026-11-14 83 → 2026-12-13 84（+1）
 
 
 ---

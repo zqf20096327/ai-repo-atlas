@@ -43,12 +43,12 @@ Google DeepMind 发布的 Python 库，用于计算图像分割任务的表面�
 ```mermaid
 xychart-beta
     title "google-deepmind/surface-distance 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 604 --> 606
-    line [605, 605]
+    x-axis ["2026-12-10", "2026-12-13"]
+    y-axis "stars" 604 --> 607
+    line [605, 606]
 ```
 
-2026-12-10 605 → 2026-12-12 605（+0）
+2026-12-10 605 → 2026-12-13 606（+1）
 
 
 ---

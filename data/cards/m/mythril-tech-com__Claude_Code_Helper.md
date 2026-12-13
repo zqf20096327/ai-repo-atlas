@@ -45,12 +45,12 @@ VS Code 扩展，为 Claude Code 提供类似 Cursor 的 'Add to chat' 操作：
 ```mermaid
 xychart-beta
     title "mythril-tech-com/Claude_Code_Helper 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-07", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-07", "2026-12-13"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-13 3 → 2026-12-12 4（+1）
+2026-11-14 3 → 2026-12-13 4（+1）
 
 
 ---

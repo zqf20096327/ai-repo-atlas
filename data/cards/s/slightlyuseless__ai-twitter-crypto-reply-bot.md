@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "slightlyuseless/ai-twitter-crypto-reply-bot 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    title "slightlyuseless/ai-twitter-crypto-reply-bot 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-20", "2026-12-12", "2026-12-13"]
     y-axis "stars" 23 --> 27
-    line [26, 24, 25]
+    line [26, 24, 25, 25]
 ```
 
-2026-11-13 26 → 2026-12-12 25（-1）
+2026-11-14 26 → 2026-12-13 25（-1）
 
 
 ---

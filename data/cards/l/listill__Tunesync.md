@@ -42,6 +42,18 @@
 > L84: |**Matching & Pluggable AI**|Studio / Live / Strict version policies · ISRC & MusicBrainz backfill · CJK/English al
 > L93: Built-in **Model Context Protocol (MCP)** exposing **61 tools, 3 resources, and 3 workflow prompts** for **Antigrav
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "listill/Tunesync 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 44 --> 56
+    line [45, 55]
+```
+
+2026-12-12 45 → 2026-12-13 55（+10）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `485916416abe` · [字段定义](../../DATASET.md)*

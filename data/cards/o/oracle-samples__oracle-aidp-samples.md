@@ -46,13 +46,13 @@ Oracle 维护的示例笔记本集合，演示如何使用 Oracle AI Data Platfo
 
 ```mermaid
 xychart-beta
-    title "oracle-samples/oracle-aidp-samples 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-22", "2026-12-03", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 60 --> 66
-    line [61, 62, 63, 64, 65]
+    title "oracle-samples/oracle-aidp-samples 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-22", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 60 --> 67
+    line [61, 62, 63, 64, 65, 66]
 ```
 
-2026-11-13 61 → 2026-12-12 65（+4）
+2026-11-14 61 → 2026-12-13 66（+5）
 
 
 ---

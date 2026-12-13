@@ -46,12 +46,12 @@ Flutter + Kotlin 构建的 Android 应用：在设备端通过 Google Gemini 理
 ```mermaid
 xychart-beta
     title "blankarrayy/heybro 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-13 36 → 2026-12-12 36（+0）
+2026-11-14 36 → 2026-12-13 36（+0）
 
 
 ---

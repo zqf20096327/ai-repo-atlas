@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aminekago-web/Paradigm-Survival-Arena 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "aminekago-web/Paradigm-Survival-Arena 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 115 --> 118
-    line [116, 117]
+    line [116, 117, 117]
 ```
 
-2026-11-13 116 → 2026-12-12 117（+1）
+2026-11-14 116 → 2026-12-13 117（+1）
 
 
 ---

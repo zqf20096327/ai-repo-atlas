@@ -42,6 +42,18 @@
 > L20: - 🎯 **One interface across four evaluation tracks.** Visual understanding, media generation, interactive world resp
 > L33: - **Independent integration** relies solely on shared protocols. If a model implements at least one protocol accept
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MassLab-SII/WorldAAKit 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 78 --> 146
+    line [83, 141]
+```
+
+2026-12-12 83 → 2026-12-13 141（+58）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c7fa317414bc` · [字段定义](../../DATASET.md)*

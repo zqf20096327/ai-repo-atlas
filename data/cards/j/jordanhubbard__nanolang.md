@@ -2,15 +2,15 @@
 
 ⭐ 640 · C · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jordanhubbard/nanolang) · 个人维护
 
-**面向编码 LLM 设计的实验编程语言与安全运行时**
+**为 LLM 编写而设计的实验性编程语言与安全运行时**
 
-一门设计为『机器编写、人类阅读』的小型编程语言，配套 NanoISA 验证字节码虚拟机（161 个操作码、FFI 隔离在协同进程）、可转译为 C 的编译器、LSP/DAP 与 VS Code 扩展、浏览器 Playground。核心语义在 Coq 中机械证明（类型可靠性、确定性、大小步等价），提供能力、版本化服务契约与 POSIX 服务构造。面向编码 LLM 与语言设计/形式化验证方向的开发者；v5.1 路线图（如 NanoISA-only 编译）未完成。
+一种转译到 C 的实验性编程语言，配套 NanoISA 字节码虚拟机（161 个可移植操作码，FFI 调用隔离在独立进程）。核心语义在 Coq 中完成类型可靠性、进展性与确定性证明。语言特性包括引用计数内存管理、代数效应、async/await、模式匹配、双记法运算符。提供 LSP、DAP、VS Code 扩展与浏览器 Playground。面向被 LLM 生成代码的场景，附 MEMORY.md 与 spec.json 供机器读取。作者标注部分架构门（NanoISA-only 编译等）尚未完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 核心语义在 Coq 中机械证明且无 Axiom/Admitted
-- NanoISA 字节码 VM：运行前验证、FFI 协同进程隔离、守护进程模式
-- 转译到 C 的原生路径与 profile-guided 内联优化
-- 自带 LSP、DAP 调试器、VS Code 扩展与 Web Playground
+- Coq 机械证明的核心语义，无 Admitted/Axiom
+- NanoISA 字节码 VM 将 FFI 调用隔离在协进程中
+- 附 MEMORY.md 与 spec.json 机器可读规范供 LLM 训练使用
+- 提供 LSP/DAP/VS Code 扩展与 Web Playground
 
 ## 适用场景
 
-- 让编码 LLM 生成语法无歧义、可测试验证的程序
-- 研究面向 AI 的语言设计与形式化语义
-- 在最小权限运行时中托管服务
+- 让编码 LLM 生成 NanoLang 程序并经证明的语义运行
+- 需要确定性内存管理与进程级 FFI 隔离的服务托管
+- 通过 LSP/DAP 在 IDE 中开发 NanoLang 项目
 
 ## 场景标签
 
- · 领域:编程语言/编译器
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **I am a programming language designed for machines to write and humans to read, and a secure runtime that hosts lea
-> L203: I was designed to be written by machines.
+> L201: ## For LLM Training
+> L204: - **MEMORY.md** - My training reference for patterns and idioms.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jordanhubbard/nanolang 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
-    y-axis "stars" 628 --> 640
-    line [629, 630, 632, 633, 634, 635, 636, 637, 639]
+    title "jordanhubbard/nanolang 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 628 --> 641
+    line [629, 630, 632, 633, 634, 635, 636, 637, 639, 640]
 ```
 
-2026-11-13 629 → 2026-12-12 639（+10）
+2026-11-14 629 → 2026-12-13 640（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `691445b223f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c2f1a096b904` · [字段定义](../../DATASET.md)*

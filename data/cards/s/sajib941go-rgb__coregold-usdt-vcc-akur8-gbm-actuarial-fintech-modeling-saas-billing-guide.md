@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 7 --> 51
-    line [10, 32, 48]
+    title "sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 74
+    line [10, 32, 48, 69]
 ```
 
-2026-12-09 10 → 2026-12-12 48（+38）
+2026-12-09 10 → 2026-12-13 69（+59）
 
 
 ---

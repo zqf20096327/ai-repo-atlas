@@ -42,12 +42,12 @@ lucidrains 维护的关于价值网络（value networks）新研究的探索性�
 ```mermaid
 xychart-beta
     title "lucidrains/value-network 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-13 16 → 2026-12-12 16（+0）
+2026-11-14 16 → 2026-12-13 16（+0）
 
 
 ---

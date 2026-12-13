@@ -45,13 +45,13 @@ Go 编写的自托管事件关联平台：从 Docker 事件、配置文件变更
 
 ```mermaid
 xychart-beta
-    title "maxjb-xyz/blackbox 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    title "maxjb-xyz/blackbox 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-13 73 → 2026-12-12 74（+1）
+2026-11-14 74 → 2026-12-13 74（+0）
 
 
 ---

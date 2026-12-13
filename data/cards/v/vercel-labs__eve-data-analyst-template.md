@@ -45,13 +45,13 @@ Vercel 提供的 Agent 模板：在 Slack 中 @机器人提问（如上月 MRR�
 
 ```mermaid
 xychart-beta
-    title "vercel-labs/eve-data-analyst-template 星数(近 4 点)"
-    x-axis ["2026-10-24", "2026-11-08", "2026-11-20", "2026-12-12"]
+    title "vercel-labs/eve-data-analyst-template 星数(近 5 点)"
+    x-axis ["2026-10-25", "2026-11-08", "2026-11-20", "2026-12-12", "2026-12-13"]
     y-axis "stars" 4 --> 11
-    line [5, 7, 8, 10]
+    line [5, 7, 8, 10, 10]
 ```
 
-2026-10-24 5 → 2026-12-12 10（+5）
+2026-10-25 5 → 2026-12-13 10（+5）
 
 
 ---

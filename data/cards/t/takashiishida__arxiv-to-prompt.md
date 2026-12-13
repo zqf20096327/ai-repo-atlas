@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "takashiishida/arxiv-to-prompt 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-12"]
-    y-axis "stars" 171 --> 175
-    line [172, 173, 174, 174]
+    title "takashiishida/arxiv-to-prompt 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
+    y-axis "stars" 172 --> 175
+    line [173, 174, 174]
 ```
 
-2026-11-13 172 → 2026-12-12 174（+2）
+2026-11-14 173 → 2026-12-13 174（+1）
 
 
 ---

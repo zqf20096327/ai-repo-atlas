@@ -1,10 +1,10 @@
 # yasakani-dev/yasakani
 
-⭐ 208 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 208 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护 · 中文 README
 
-**本地 LLM 推理引擎：单张 RTX 跑 Qwen/Gemma 模型并供工具接入**
+**在单张 RTX GPU 上本地运行 Qwen/Gemma 等模型的推理引擎**
 
-面向 Windows/Linux PC 的本地推理引擎，支持在单张 NVIDIA RTX GPU 上运行 Qwen3.8-27B、Qwen4-35B-A3B 等模型（另实验性支持 Inkling-2 Mini 与 Gemma 4 31B）。提供零终端浏览器设置，用户可在浏览器中聊天、分支对话、附加文件、编辑代码，并完全离线运行；同时通过 OpenAI 兼容 API（127.0.0.1:8765/v1）与 Anthropic Messages API 供 Cursor、Cline 等工具接入。支持 4-bit RotG4 KV、2-GPU 张量并行、FP8 WMMA、条件激活转向等机制。开发者声明仅在 RTX 5090 上做过实体测试。
+面向 Windows/Linux PC 的本地 LLM 推理引擎，支持 Qwen3.8-27B、Qwen4-35B-A3B 及实验性 Inkling-2 Mini、Gemma 4 31B。提供浏览器 GUI（离线聊天、分支对话、诊断、文件附件、代码编辑）与 OpenAI 兼容 API（127.0.0.1:8765/v1），可接入编码工具。技术包括 4-bit RotG4 KV、Tensor 并行（TP=2）、host-RAM 专家卸载与多轮前缀缓存。Windows 提供 CUDA 构建，Linux 提供 ROCm HIP 源码构建；开发者声明仅在 RTX 5090 上实测。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 单张 NVIDIA RTX GPU 运行 27B/35B 级模型，支持 2-GPU TP=N 张量并行
-- 浏览器 GUI：聊天、分支对话、诊断、附件与代码编辑，可完全离线
-- OpenAI 兼容 API 与 Anthropic Messages API，供编码工具接入
-- Windows CUDA 二进制与 Linux/V100/AMD ROCm HIP 源码构建路径
+- OpenAI 兼容 API 与浏览器 GUI，支持完全离线运行
+- 4-bit RotG4 KV 量化与 TP=2 双 GPU 张量并行
+- host-RAM 专家层卸载、VRAM 缓存与 131K+ 上下文 prefill
+- 多轮编码 agent 前缀缓存复用与条件激活引导（CAST）
 
 ## 适用场景
 
-- 在本地 PC 上完全离线运行大参数 LLM 进行对话
-- 为 Cursor/Cline 等编码工具提供本地 OpenAI 兼容 API 后端
-- 在 AMD ROCm 显卡上构建并运行本地推理引擎
+- 在本地 GPU 上离线运行 Qwen/Gemma 模型对话
+- 为 Cursor/Cline/Claude Code 等编码工具提供本地模型后端
+- 在 16 GB VRAM 消费级 GPU 上运行 27B-35B 级模型
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L23:  * **Anthropic `/v1/messages`, OpenAI `/v1/responses`, `--seed`, `--steer` & `--suppress-tokens` (#54, #55, #57, #6
+> L8:  * **Qwen4-35B-A3B 12 GB Opt-In Host-RAM Expert Offload, VRAM Cache & >131K Prefill Restoration (#75, #77, #78, #79,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yasakani-dev/yasakani 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 162 --> 211
-    line [166, 180, 183, 194, 204, 207]
+    title "yasakani-dev/yasakani 星数(近 7 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 162 --> 212
+    line [166, 180, 183, 194, 204, 207, 208]
 ```
 
-2026-12-05 166 → 2026-12-12 207（+41）
+2026-12-05 166 → 2026-12-13 208（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `eef1aac4ce95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e6bcb7fc6783` · [字段定义](../../DATASET.md)*

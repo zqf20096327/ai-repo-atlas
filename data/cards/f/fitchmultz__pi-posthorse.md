@@ -2,9 +2,9 @@
 
 ⭐ 297 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
-**为 Pi 编码 agent 提供无摘要的上下文滚动续接**
+**给 Pi 编码代理做无摘要上下文滚动续接的扩展**
 
-一个 Pi 编码 agent 的扩展包，在长任务上下文窗口将满时滚动到新窗口，不做模型自动生成的工作摘要，改为通过任务笔记与有界恢复记录延续任务状态。向模型提供 new_context、get_context_remaining、notes、history 四个工具，支持检索历史会话（含图片）。依赖官方 Pi 1.0+ 或 fitchmultz/pi fork，需先更新 Pi 再通过 pi install 安装。无独立设置，复用 Pi 的 compaction 配置；过量输入或截断响应仍可能先到达 provider。
+Posthorse 是 Pi 编码代理的扩展包（npm 包形式），在长任务中将对话滚动到全新上下文窗口，且不使用模型自动生成的摘要替代压缩；改为依赖显式任务笔记（notes 工具）、完整会话转录与有界恢复记录，模型继续前需自行读取笔记并核对现场状态。自动滚动保留近期消息尾部并复用 Pi 的 compaction 配置，另提供 new_context、get_context_remaining、history 等工具与 /new-context 手动命令。README 明确支持官方 Pi 1.0+ 与 fitchmultz/pi 分支，Windows 为 best-effort 支持；不联网，笔记以明文存放于 .pi/notes/。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 无自动摘要的上下文滚动：保留近期消息尾部加有界恢复记录
-- notes/history 工具支持笔记的读写搜索与跨会话历史检索
-- fitchmultz/pi 上 Claude 模型额外写入一行指向任务笔记的记录
-- 本地运行无网络请求，笔记为 .pi/notes/ 下的明文文件
+- 无摘要滚动：自动滚动不调用模型总结，依赖任务笔记与恢复记录
+- 提供 new_context / get_context_remaining / notes / history 四个模型可调用工具
+- history 搜索支持图片，可跨同项目其他会话与嵌套子代理运行
+- 零网络请求，笔记为明文文件且 fork 拥有独立私有副本
 
 ## 适用场景
 
-- 长编码任务中让 agent 在多个上下文窗口间延续工作
-- 避免自动摘要丢失细节，用笔记与历史检索恢复任务状态
-- 一次会话试用：pi -e npm:pi-posthorse 临时加载扩展
+- 长编码任务中让 Pi 在新上下文窗口继续而不丢任务状态
+- 希望保留完整原始转录而非摘要式压缩的工作流
+- 在仓库 fork 与父仓库间分别维护各自的任务笔记
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Posthorse
 > L3: Posthorse starts fresh context windows for long Pi tasks without an automatic model-generated summary of the work. O
-> L14: pi install npm:pi-posthorse
+> L16: pi install npm:pi-posthorse
+> L48: These tools are available to the model:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fitchmultz/pi-posthorse 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12"]
+    title "fitchmultz/pi-posthorse 星数(近 9 点)"
+    x-axis ["2026-11-14", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13"]
     y-axis "stars" 287 --> 299
-    line [288, 289, 288, 289, 295, 297, 298, 297]
+    line [288, 289, 288, 289, 295, 297, 298, 297, 297]
 ```
 
-2026-11-13 288 → 2026-12-12 297（+9）
+2026-11-14 288 → 2026-12-13 297（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a32c227371e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c0d2343baf35` · [字段定义](../../DATASET.md)*

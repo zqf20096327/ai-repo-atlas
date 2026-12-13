@@ -42,6 +42,18 @@ Sectr 定位为 agent 前端与计算之间的数据库与协调器：为基于 
 > L24: Every agent you write gets the same APIs, durability, observability and debugging, whatever its framework or comput
 > L40: - **Bring your framework:** the OpenAI Agents SDK, LangGraph and Pydantic AI, with more planned.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sectr-dev/sectr 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `a0c19feb346d` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ ViralFactory 提供一套由编码 Agent 执行的角色换装（recasting）流
 > L91: 🔌 **Bring your provider.** Wan 3.0 through Alibaba Cloud DashScope or any OpenAI-compatible `/v1/videos` relay. Job
 > L104: - [x] MiniMax H3 run locally (ComfyUI), whole films end to end
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HaojingChen/ViralFactory 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-12 8 → 2026-12-13 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7c1d9267fa48` · [字段定义](../../DATASET.md)*

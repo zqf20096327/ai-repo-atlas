@@ -2,9 +2,9 @@
 
 ⭐ 486 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Nayjest/Gito) · [官网](http://gito.bot/) · 个人维护
 
-**开源 AI 代码审查工具：审查 GitHub PR 与本地改动**
+**给开发者用的 AI 代码审查工具，自动检测 PR 中的问题**
 
-面向开发者的开源 AI 代码审查器：用 LLM 检测 GitHub pull request 或本地代码变更中的安全漏洞、缺陷与可维护性问题。厂商无关，支持 OpenAI 兼容 API、Anthropic、Google 及 Ollama/vLLM/llama.cpp 等本地运行时，代码直连所选推理提供方，无中间服务器。可通过 GitHub Actions 等 CI/CD 自动审查并以 PR 评论回帖，也可用 CLI 本地运行（gito review）。以 pip 包与 Windows 独立安装器分发；已知限制：无法经默认 GITHUB_TOKEN 修改 workflow 文件。
+Gito 是一个开源 AI 代码审查命令行工具：对 GitHub pull request 或本地代码变更调用 LLM，检测安全漏洞、缺陷与可维护性问题，并通过 CI/CD 工作流自动审查 PR、以评论形式发布结果、响应维护者评论。支持 OpenAI 兼容 API、Anthropic、Google API、本地推理服务（Ollama/vLLM/llama.cpp 等）以及基于 CLI 的编码代理。定位为无状态客户端工具，代码直接发送到用户配置的推理提供方。已知限制：默认 GITHUB_TOKEN 下无法修改 .github/workflows 文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 厂商无关：支持 OpenAI 兼容 API/Anthropic/Google 及 Ollama、vLLM、llama.cpp 等本地推理
-- 并行 LLM 处理，支持 GitHub/GitLab CI/CD 自动审查并以 PR 评论交付结果
-- 双层配置模型（环境 + 项目 .gito/config.toml），可自定义审查规则、提示词与输出模板
-- 无状态客户端工具，代码不经过中间服务器，零留存
+- 支持 OpenAI 兼容 API、Anthropic、Google API 与本地 LLM 服务等多种提供方
+- 提供 GitHub Actions / GitLab CI 现成工作流，自动审查 PR 并发布评论
+- 无状态客户端设计，代码直接发往用户配置的 LLM 提供方
+- 通过 .gito/config.toml 自定义审查提示词、输出模板与后处理
 
 ## 适用场景
 
-- 在 PR 流程中自动获得 LLM 代码审查
-- 本地分支改动提交前先跑一轮 AI 审查
-- 开源项目或团队在 CI/CD 中设置自动化质量门禁
+- 在 GitHub/GitLab 上对 pull request 做自动化 AI 审查
+- 本地开发时审查当前分支相对主干的改动
+- 在 CI/CD 流水线中设置自动化质量关卡
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: **Gito** is an open-source **AI code reviewer** that works with any language model provider.
-> L32: - [🔧] **Vendor Agnostic:** Works with any language model provider (OpenAI, Anthropic, Google, local models, etc.)
 > L63: ### 🤖 LLM Providers / Runtimes
+> L69: |Local LLM Services `Ollama, vLLM, llama.cpp, SGLang, LM Studio, etc.`|✅ Supported|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Nayjest/Gito 星数(近 16 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 470 --> 487
-    line [471, 472, 473, 474, 475, 476, 475, 476, 478, 479, 480, 482, 483, 485, 486, 486]
+    title "Nayjest/Gito 星数(近 15 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 471 --> 487
+    line [472, 473, 474, 475, 476, 475, 476, 478, 479, 480, 482, 483, 485, 486, 486]
 ```
 
-2026-11-13 471 → 2026-12-12 486（+15）
+2026-11-14 472 → 2026-12-13 486（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `7a717440f236` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a57ca60afba5` · [字段定义](../../DATASET.md)*

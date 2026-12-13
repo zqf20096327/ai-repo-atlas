@@ -2,9 +2,9 @@
 
 ⭐ 744 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/elastic/mcp-server-elasticsearch) · [官网](https://www.elastic.co/elasticsearch) · 组织维护
 
-**连接 AI 代理与 Elasticsearch 数据的 MCP 服务器**
+**连接 AI agent 与 Elasticsearch 数据的 MCP 服务器**
 
-Elastic 官方维护的 Model Context Protocol 服务器，以 Docker 容器形式从 AWS Marketplace 部署，让 Claude Desktop、Cursor、VS Code 等 MCP 客户端通过自然语言查询 Elasticsearch 索引。支持 stdio 与 streamable-HTTP 两种协议（SSE 已弃用），提供 list_indices、get_mappings、search、esql、get_shards 五个工具，通过 API key 或用户名密码认证。README 顶部声明本服务器已弃用，仅接收关键安全更新，由 Elastic 9.2.0+ 的 Agent Builder MCP 端点接替。
+官方提供的 MCP 服务器，以 Docker 容器镜像分发，将 AI agent 接入 Elasticsearch 集群，使 agent 能通过自然语言查询、分析与检索索引数据而无需自建 API。支持 stdio 与 streamable-HTTP 两种协议，通过环境变量配置集群地址与 API key/用户名密码认证，提供 list_indices、get_mappings、search、esql、get_shards 五个工具。凭据仅存于环境变量，容器不在本地持久化数据。README 声明该项目已弃用，仅接收关键安全更新，由 Elastic Agent Builder MCP endpoint 接替。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Elastic 官方维护的 Model Context Protocol 服务器，以 Docker 容器形�
 
 ## 能力要点
 
-- 以 Docker 容器镜像从 AWS Marketplace 部署
-- 支持 stdio 与 streamable-HTTP 两种协议
-- 提供 list_indices/search/esql 等 5 个 Elasticsearch 查询工具
-- 支持 API key 与用户名密码认证，凭据仅存于环境变量
+- 提供 5 个 MCP 工具：list_indices/get_mappings/search/esql/get_shards
+- 支持 stdio 与 streamable-HTTP 两种协议及健康检查端点
+- 支持 API key 与用户名密码两种认证方式
+- 以 Docker 容器镜像分发（AWS Marketplace/docker.elastic.co）
 
 ## 适用场景
 
-- 让 Claude Desktop 或 Cursor 直接查询我的 Elasticsearch 索引
-- 通过自然语言对 Elasticsearch 数据做检索与分析，无需自建 API
-- 在 AWS 环境中以容器方式为多个 MCP 客户端提供数据访问
+- 让 Claude Desktop、Cursor 等 MCP 客户端用自然语言查询 Elasticsearch 索引
+- 通过 ES|QL 与 query DSL 让 agent 分析集群数据
+- 在 AWS 环境中为 AI agent 部署数据访问通道
 
 ## 场景标签
 
@@ -38,21 +38,20 @@ Elastic 官方维护的 Model Context Protocol 服务器，以 Docker 容器形�
 ## 证据(README 行号)
 
 > L9: The Elasticsearch MCP Server connects your AI agents to Elasticsearch data using the Model Context Protocol (MCP).
-> L33: The Elasticsearch MCP Server is provided as a Docker container image available from AWS Marketplace. You can run it
-> L237: Once connected, the MCP server provides these tools to your agent:
+> L239: Once connected, the MCP server provides these tools to your agent:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "elastic/mcp-server-elasticsearch 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12"]
+    title "elastic/mcp-server-elasticsearch 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 732 --> 745
-    line [733, 734, 735, 736, 737, 739, 740, 741, 742, 744]
+    line [733, 734, 735, 736, 737, 739, 740, 741, 742, 744, 744]
 ```
 
-2026-11-13 733 → 2026-12-12 744（+11）
+2026-11-14 733 → 2026-12-13 744（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `5f495c410e46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `245a76daf632` · [字段定义](../../DATASET.md)*

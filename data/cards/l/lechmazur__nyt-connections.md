@@ -2,9 +2,9 @@
 
 ⭐ 253 · Python · 推送 2026-12-11 · [GitHub](https://github.com/lechmazur/nyt-connections) · 个人维护
 
-**用940个扩展版NYT Connections谜题评测LLM词语关联推理**
+**用 940 个加难 NYT Connections 谜题评测 LLM 词语联想推理的基准**
 
-基于NYT Connections字谜构建的LLM评测基准：在原谜题基础上为每题添加至多4个不匹配任何类别的干扰词，考察词汇文化知识、文字游戏识别、全局约束求解与抗诱导能力。README给出940题完整排行榜、最新100题榜、成本与输出token对比图表，并说明二次方计分规则（g/4）²与图表 suppression 政策。README明示它并非通用智能的综合度量，不直接测试软件工程等技能。
+以《纽约时报》Connections 字谜为载体的 LLM 基准：在原谜题上加入经校验的额外干扰词，构成 940 题（描述为 759 题）的扩展版本，测试词法与文化知识、文字游戏识别、全局约束求解与抗诱饵能力。采用 quadratic-v1 计分（猜对组数的平方/16），README 公布含 150 个模型的成绩榜、最新 100 题榜、成本估算及模型代际对比散点图。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 940个谜题，每题添加至多4个经验证的干扰词
-- quadratic-v1计分：0-4组对应0%至100%的平方梯度
-- 完整排行榜（146个模型条目）与最新100题榜单
-- 输出token用量与按标准价格的每题成本对比
+- 940 个扩展谜题，每题加入最多 4 个经校验不落入原类别的干扰词
+- quadratic-v1 计分：0/1/2/3/4 组对应 0%–100% 阶梯
+- 主榜仅收录完成全部 940 题的模型，另设最新 100 题榜与成本图
+- 提供模型代际对比、输出 token 用量与标准价成本估算
 
 ## 适用场景
 
-- 对比不同LLM在词语关联推理任务上的表现
-- 查看各模型在此基准上的解题率与推理成本
-- 跟踪同一模型系列新旧版本的得分变化
+- 测试我关注的大模型在词语联想推理上的表现
+- 比较不同模型的成绩、推理 token 消耗与单题成本
+- 了解各厂商新模型相比前代在该基准上的变化
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: This benchmark evaluates large language models (LLMs) using 940 NYT Connections puzzles, with additional words inclu
 > L7: It is a focused test of verbal associative reasoning under combinatorial
+> L43: |Rank|Model|Score %|#Puzzles|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lechmazur/nyt-connections 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-13"]
     y-axis "stars" 249 --> 254
     line [250, 251, 253, 252, 253, 253]
 ```
 
-2026-11-13 250 → 2026-12-12 253（+3）
+2026-11-14 250 → 2026-12-13 253（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ba30b8baa7e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `94ef8f608bdd` · [字段定义](../../DATASET.md)*

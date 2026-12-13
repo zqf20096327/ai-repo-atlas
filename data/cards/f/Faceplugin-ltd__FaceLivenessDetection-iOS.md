@@ -44,13 +44,13 @@ FacePlugin 面向 iOS 的人脸活体检测 SDK 的官方演示工程：纯设�
 
 ```mermaid
 xychart-beta
-    title "Faceplugin-ltd/FaceLivenessDetection-iOS 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-27", "2026-12-12"]
+    title "Faceplugin-ltd/FaceLivenessDetection-iOS 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-27", "2026-12-12", "2026-12-13"]
     y-axis "stars" 17 --> 21
-    line [19, 18, 19, 20]
+    line [19, 18, 19, 20, 20]
 ```
 
-2026-11-13 19 → 2026-12-12 20（+1）
+2026-11-14 19 → 2026-12-13 20（+1）
 
 
 ---

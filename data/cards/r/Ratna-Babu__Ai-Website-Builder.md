@@ -2,34 +2,35 @@
 
 ⭐ 227 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
 
-**面向无编程经验用户的自然语言生成网站工具**
+**给普通用户/开发者：自然语言与截图即时生成可运行 React 网站**
 
-基于 Next.js、Tailwind CSS 与 Convex 的 AI 网站生成应用：用户输入自然语言描述（如落地页、hero 区、定价卡片），调用 Gemini Flash 2.0 生成完整 React 组件与响应式 Tailwind 样式，内置实时预览、主题切换、导出与 SEO 优化内容。面向不需要编码经验的用户。需配置 GEMINI_API_KEY 与 NEXT_PUBLIC_CONVEX_URL，通过 git clone 与 npm 安装运行，可部署到 Vercel；README 注明部署版预览可能因 Vercel API 超时受限。
+浏览器内运行的 AI 网站构建应用：将一句话或截图交给所选大模型，流式生成完整 Next.js/Vite 项目，并经 WebContainers 在浏览器标签页内执行 npm install 与热更新预览。用户自带各服务商 API key（服务端 AES-256-GCM 加密存储）；支持先出设计方案再构建、视觉选中元素改样式、增量编辑、版本快照与模型过载自动回退。后端依赖 Supabase（数据库、认证、限流），可一键发布到自有 Netlify 账户或导出 zip。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 许可风险 | `none` | — |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言生成 React 组件与响应式 Tailwind 样式
-- 基于 Convex 后端的实时更新
-- 内置实时预览、主题切换与导出
-- 生成 SEO 优化内容与交互元素
+- Node/npm/Vite 经 WebContainers 在浏览器内实时运行生成项目
+- 多模型接入：Anthropic/OpenAI/Google/Groq 等，含任意 OpenAI 兼容端点
+- 视觉编辑：选中预览元素做 AST 级 JSX 精确修改，可撤销
+- 模型过载自动回退备份模型、回复中断自动续写、错误一键 AI 修复
 
 ## 适用场景
 
-- 用自然语言描述直接生成落地页或营销网站
-- 无需编码经验快速获得可导出的网站代码
-- 在本地开发环境实时预览并调整 AI 生成结果
+- 用自然语言快速生成一个可直接运行的落地页或原型站
+- 把设计稿截图交给视觉模型重建为工作页面
+- 在线调整生成代码的样式与文案后一键发布到 Netlify
+- 浏览社区作品库并 fork 他人项目继续修改
 
 ## 场景标签
 
@@ -37,21 +38,21 @@
 
 ## 证据(README 行号)
 
-> L24:  > 🌟 **AI Website Builder** is a cutting-edge platform that revolutionizes web development by combining the power o
-> L128: - ✅ Complete React Components
+> L7: Turn a sentence (or a screenshot) into a real, running React app — built live in your browser,
+> L35: - 🧠 **Any model, your keys.** Claude, GPT, Gemini, Grok, Groq, DeepSeek, Mistral, OpenRouter — or any OpenAI-compat
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ratna-Babu/Ai-Website-Builder 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-13"]
     y-axis "stars" 222 --> 228
     line [223, 224, 225, 224, 225, 226, 227, 227]
 ```
 
-2026-11-13 223 → 2026-12-12 227（+4）
+2026-11-14 223 → 2026-12-13 227（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `334963944dc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `55c55e604b7a` · [字段定义](../../DATASET.md)*

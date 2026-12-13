@@ -40,6 +40,18 @@ Herd 是面向 Claude Code 与 Codex 的插件，把软件开发流程交给 age
 > L18: Herd is a plugin for Claude Code and Codex. It is done only when **runnable checks prove the criteria pass** (`herd
 > L31: You need Claude Code or Codex, Python 3.11 or newer as `python3`, and a git repository; `herd pr` also needs `gh`. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Beovulfo/herd-sdlc 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fc6941d0c55d` · [字段定义](../../DATASET.md)*

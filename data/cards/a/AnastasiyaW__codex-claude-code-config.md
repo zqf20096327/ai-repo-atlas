@@ -2,9 +2,9 @@
 
 ⭐ 220 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AnastasiyaW/codex-claude-code-config) · 个人维护
 
-**给使用 Claude Code/Codex 的开发者的 agent 配置系统**
+**给 Claude Code/Codex 编码 agent 的配置套件：原则、钩子与技能**
 
-一套面向 Claude Code 与 Codex 等编码 agent 的配置套件，包含架构原则、enforcement hooks、skills、drop-in 规则、模板与动态工作流命令，按项目类型给出最小安装组合。配置源自真实事故记录，每条写明测量值、推断与未覆盖范围；机制包括 Generator/Evaluator 分离、proof artifacts、多 agent 分解、供应链与 prompt injection 防护 hook、50 分钟等待上限与 1 小时 prompt cache 设置。支持插件市场、全局安装、项目本地三种安装路径。
+一套面向 Claude Code、Codex 等编码 agent 的配置工具包，包含架构原则、强制执行的 hooks、技能、可直接套用的规则、启动模板与动态工作流命令。支持三种安装方式：Claude Code 插件市场、全局安装、项目本地安装，并按项目类型（Web 应用、ML 流水线、多 agent 会话等）给出最小安装组合。配套文档记录每条规则来源的事件复盘（Notes 章节），另附带属工具 Crossweft 用于检查手写连接两侧的一致性。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 五种安全 hook：破坏性命令、密钥泄漏、git 破坏性操作、自动备份、会话漂移校验
-- Generator/Evaluator 分离与 durable proof artifacts 的 proof loop 机制
-- 供应链防护（拦截发布不足 7 天的包）与六层 prompt injection 防护
-- 按项目类型（Web/ML/多 agent/库）给出最小安装组合表
+- 三种安装路径：Claude Code 插件市场、全局 hooks+skills、项目本地 .claude 目录
+- 5 个安全默认 hooks（破坏性命令、密钥泄漏、git 破坏性操作等）
+- 按项目类型给出最小可行安装组合的对照表
+- 每条规则附带事件复盘文档，说明测量依据与修复未覆盖的部分
 
 ## 适用场景
 
-- 为团队项目配置统一的 Claude Code/Codex 安全 hooks 与规则
-- 让 coding agent 从已验证的工作模式起步而非每次重新摸索
-- 多 agent 并行会话时的协调与通信原则配置
-- 防范供应链攻击与 repo/MCP/web 的 prompt 注入
+- 为团队项目配置一套开箱即用的编码 agent 安全钩子
+- 让 agent 在新项目会话中直接使用已验证的工作模式
+- 管理多个并行 agent 会话与子 agent 协作
 
 ## 场景标签
 
-`编码 Agent` `提示工程` `多智能体` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "AnastasiyaW/codex-claude-code-config 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12"]
+    title "AnastasiyaW/codex-claude-code-config 星数(近 8 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 213 --> 221
-    line [214, 215, 216, 217, 218, 219, 220]
+    line [214, 215, 216, 217, 218, 219, 220, 220]
 ```
 
-2026-11-13 214 → 2026-12-12 220（+6）
+2026-11-14 214 → 2026-12-13 220（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `921874e8a54b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `5d23de4b6cd0` · [字段定义](../../DATASET.md)*

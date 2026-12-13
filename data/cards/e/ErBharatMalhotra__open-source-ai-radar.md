@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ErBharatMalhotra/open-source-ai-radar 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    title "ErBharatMalhotra/open-source-ai-radar 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21, 21]
 ```
 
-2026-11-13 18 → 2026-12-12 21（+3）
+2026-11-14 19 → 2026-12-13 21（+2）
 
 
 ---

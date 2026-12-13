@@ -41,6 +41,18 @@
 > L52:  - 填入以 `/v1`（或 `/vN`）结尾的地址 → **浏览器直连模式**，直接由 `GM_xmlhttpRequest` 调用任意 OpenAI 兼容 `/v1/chat/completions` 与 `/v1/model
 > L63:  - **OpenAI 兼容**（`/v1/audio/transcriptions`，`Bearer` 鉴权，兼容硅基流动、Groq、本机回环 Whisper 等）；
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaoran7/tangwg-chaoxing 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e2bffbfd8d5a` · [字段定义](../../DATASET.md)*

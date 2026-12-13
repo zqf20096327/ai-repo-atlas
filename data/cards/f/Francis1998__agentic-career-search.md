@@ -46,13 +46,13 @@ FastAPI 后端服务，通过 119 个 ATS 与招聘板适配器（Greenhouse、L
 
 ```mermaid
 xychart-beta
-    title "Francis1998/agentic-career-search 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 100 --> 103
-    line [101, 102, 102]
+    title "Francis1998/agentic-career-search 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
 ```
 
-2026-11-13 101 → 2026-12-12 102（+1）
+2026-11-14 102 → 2026-12-13 102（+0）
 
 
 ---

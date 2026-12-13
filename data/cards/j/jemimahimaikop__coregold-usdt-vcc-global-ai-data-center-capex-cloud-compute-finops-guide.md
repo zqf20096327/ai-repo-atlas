@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 18 --> 36
-    line [19, 35]
+    title "jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 16 --> 60
+    line [19, 35, 57]
 ```
 
-2026-12-10 19 → 2026-12-12 35（+16）
+2026-12-10 19 → 2026-12-13 57（+38）
 
 
 ---

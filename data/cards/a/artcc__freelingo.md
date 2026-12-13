@@ -1,10 +1,10 @@
 # artcc/freelingo
 
-⭐ 361 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 组织维护
+⭐ 361 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 个人维护
 
-**自托管语言学习平台：AI 导师、语音对话与间隔复习**
+**自托管 AI 语言学习平台：A1–C2 课程计划与语音 AI 导师 Lingu**
 
-开源语言学习平台，含 A1–C2 结构化课程、自适应分级测试、按 4–16 周生成学习计划，以及 AI 导师 Lingu 的文本与语音对话、50 个日常情景语音角色扮演、SM-2 间隔重复闪卡与语法练习。LLM、TTS、STT 集成在后端，支持本地（Ollama/Kokoro/faster-whisper）或云服务。单体仓库为 Next.js 前端加 FastAPI 后端，以 Docker Compose 部署；自托管在 AGPL-3.0 下免费，另提供商业许可与托管云服务。
+开源语言学习平台，包含结构化 A1–C2 课程、自适应分级测试、SM-2 间隔重复闪卡、语法练习库、50 个日常场景语音角色扮演及三个学习游戏。AI 导师 Lingu 支持文字与语音对话，课程内容由 LLM 在课程边界内生成。架构为 Next.js 前端 + FastAPI 后端，Docker Compose 部署，存储用 PostgreSQL 16 与 Redis 7。LLM 可选 Ollama 本地或云端 API；TTS/STT 支持本地（Kokoro、faster-whisper，默认需 NVIDIA GPU）或云服务。自托管版 AGPL-3.0，另有托管云服务与商业许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 20 种学习语言各配 A1–C2 课程、分级测试与语法库
-- AI 导师 Lingu 支持文本/语音对话与用户可控记忆
-- SM-2 闪卡、50 个语音情景角色扮演与 XP/连击进度体系
-- LLM 支持 Ollama/OpenAI/Anthropic/DeepSeek，TTS/STT 可选本地或云
+- A1–C2 结构化课程与 4/8/12/16 周学习计划，含自适应分级测试
+- AI 导师 Lingu 的文字/语音对话，支持用户可控记忆
+- SM-2 闪卡间隔重复与 50 个语音角色扮演场景
+- 支持 20 种学习语言变体，各语言独立进度与课程
 
 ## 适用场景
 
-- 自托管一套不依赖单一厂商的语言学习平台
-- 按 CEFR 等级生成个人学习计划并跟练
-- 用语音对话和情景角色扮演练习口语
-- 用闪卡与间隔重复巩固词汇
+- 自托管一套不依赖第三方账号的语言学习平台
+- 用本地 Ollama 模型离线练习口语对话
+- 按 CEFR 等级制定多周学习计划并跟踪进度
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: FreeLingo is an open-source language learning platform with a structured A1–C2 curriculum and an AI
-> L27: 3. **Practise with Lingu.** Use text and voice tutoring with user-controlled memories. Completed
-> L112: - **LLM:** Ollama, OpenAI, Anthropic, or DeepSeek
+> L19: tutor, **Lingu**. Use the managed service or run the application on your own infrastructure.
+> L114: - **LLM:** Ollama, OpenAI, Anthropic, or DeepSeek
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "artcc/freelingo 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 262 --> 367
-    line [270, 275, 278, 287, 290, 292, 296, 298, 302, 305, 312, 319, 325, 326, 327, 328, 327, 331, 336, 338, 340, 344, 347, 354, 359]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 267 --> 369
+    line [275, 278, 287, 290, 292, 296, 298, 302, 305, 312, 319, 325, 326, 327, 328, 327, 331, 336, 338, 340, 344, 347, 354, 359, 361]
 ```
 
-2026-11-13 270 → 2026-12-12 359（+89）
+2026-11-14 275 → 2026-12-13 361（+86）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7a6e8387dcc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `30324c9979b6` · [字段定义](../../DATASET.md)*

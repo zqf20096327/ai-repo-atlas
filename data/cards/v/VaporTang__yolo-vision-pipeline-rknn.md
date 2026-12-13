@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VaporTang/yolo-vision-pipeline-rknn 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    title "VaporTang/yolo-vision-pipeline-rknn 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-12", "2026-12-13"]
     y-axis "stars" 49 --> 52
-    line [51, 50, 51]
+    line [51, 50, 51, 51]
 ```
 
-2026-11-13 51 → 2026-12-12 51（+0）
+2026-11-14 51 → 2026-12-13 51（+0）
 
 
 ---

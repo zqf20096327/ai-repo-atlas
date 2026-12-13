@@ -2,9 +2,9 @@
 
 ⭐ 505 · HTML · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**面向普通用户的 AI 工具策展清单（500+ 条，40+ 类）**
+**面向普通用户的 500+ AI 工具在线目录清单**
 
-以 awesome-list 形式维护的 AI 工具与模型编目仓库，收录 500+ 条目、覆盖 40+ 类别（文生图、多模态助手、LLM、写作/摘要、开发工具、教育等），每条附免费/付费/免费增值标签，并提供可搜索、可过滤的 GitHub Pages 在线浏览页。作者自述手动收集、更新周期不定；无安装与运行内容，本质是链接清单与分类目录。
+一个 awesome 类型的策展清单仓库：收录 500+ AI 工具、平台与资源，按 40+ 类别组织（创意生成、助手与聊天、LLM、内容写作、开发工具、教育等），每条带 Free/Paid/Freemium 等标签，并提供可搜索、可筛选的 GitHub Pages 在线浏览页。条目由维护者自行浏览网络收集，声明更新周期较长；接受社区 PR，支持渠道包括 Discussions、Issues 与邮件。仓库本身不提供代码或安装流程，用途限于目录检索。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 500+ 工具条目按 40+ 类别组织
-- 每条带 Free/Paid/Freemium 等标签图例
-- 提供在线可搜索、可过滤的目录站点
-- 包含 Self-Hosted 与 Open Source 专类
+- 收录 500+ AI 工具，按 40+ 类别组织
+- 条目带 Free/Paid/Freemium/New/Popular 标签图例
+- 提供可搜索、可筛选的在线浏览页面
+- 面向消费者的工具发现清单，非代码项目
 
 ## 适用场景
 
-- 按类别查找某类 AI 工具的候选
-- 浏览开源/自托管 LLM 相关项目
-- 了解各领域 AI 工具的收录概况
+- 按类别查找某领域的 AI 工具
+- 对比付费/免费/Freemium 的 AI 产品选项
+- 跟踪新收录的 AI 工具条目
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
+> L220: - **Ollama** 🆓 - Run LLMs locally with ease
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mehmetkahya0/AI-Catalog 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-13"]
     y-axis "stars" 503 --> 506
     line [505, 504, 505, 504, 505, 505]
 ```
 
-2026-11-13 505 → 2026-12-12 505（+0）
+2026-11-14 505 → 2026-12-13 505（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d98e0335e5fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `052dfc435fec` · [字段定义](../../DATASET.md)*

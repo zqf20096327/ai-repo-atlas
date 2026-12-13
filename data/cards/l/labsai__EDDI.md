@@ -2,9 +2,9 @@
 
 ⭐ 421 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
-**自托管 AI agent 管理服务器：运行、限制、审批并审计每一步**
+**自托管 AI agent 管理服务器：运行、限制、审批、审计**
 
-以 Java/Quarkus 实现的自托管 agent 管理服务器，介于用户、LLM 与业务系统之间。Agent 以版本化 JSON 配置定义模型、提示词、工具、知识与审批门槛。支持 19 家模型提供商与本地模型、多 agent 群组讨论、持久记忆、RAG（8 种嵌入、6 种向量库）。安全机制包括工具白名单、无 eval/脚本引擎、信封加密密钥库、逐级审批门与 HMAC 签名的追加式审计账本，内置 GDPR/CCPA 删除导出。一个 Docker 镜像提供 REST API、管理台与聊天 UI。
+EDDI 是部署在自有基础设施上的 AI agent 管理系统，agent 以版本化 JSON 配置定义模型、提示词、工具与审批门槛。核心机制包括四类治理：运行（19 个模型供应商、多 agent 群组协作）、限制（速率与成本预算、密钥加密保管库、禁止任意代码执行）、审批（按轮次/工具调用/群组阶段的 human-in-the-loop 门槛）、审计（HMAC 签名的 append-only 台账，内置 GDPR/CCPA 删除导出）。单 Docker 镜像提供 REST API、管理面板与聊天 UI，支持 Kubernetes/OpenShift 部署，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Agent 即配置：版本化 JSON 文档，可 diff、导出 ZIP、跨实例同步
-- 审批门：整轮、单次工具调用或群组讨论阶段可等待人工批准
-- 追加式审计账本（HMAC 签名）与 GDPR/CCPA 删除导出
-- MCP server（123 工具）与 MCP client、A2A、OpenAI 兼容 /v1 API
+- agent 即配置：模型、提示词、工具、知识库均为可 diff/导出/同步的版本化 JSON
+- MCP server（133 工具）与 MCP client、A2A、OpenAI 兼容 API 等开放协议
+- human-in-the-loop 审批门槛，可在 Manager、Slack 或 MCP 中处理
+- append-only 审计台账（HMAC 签名）与 GDPR/CCPA 删除导出
 
 ## 适用场景
 
-- 在企业自有服务器上运行需要人工审批环节的 agent
-- 为 agent 操作建立完整可审计记录以满足合规要求
-- 用 Claude/Cursor 等 MCP 客户端远程创建和管理 agent
-- 组建多 agent 群组进行带投票与共享产物的协作讨论
+- 在企业自有服务器上托管带审批与审计的 AI agent 团队
+- 让现有助手（Claude/Cursor 等）通过 MCP 管理和调用可访问内部系统的 agent
+- 多 agent 群组讨论、投票与人类成员参与的协作场景
+- 有合规留痕要求的 agent 部署（HIPAA/EU AI Act 部署指南）
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `RAG` · 领域:Agent 开发
+`多智能体` `Agent 框架` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The open-source AI agent management system.** Run teams of AI agents on your own infrastructure, limit what they 
+> L29: - **Open protocols.** EDDI is an MCP server (133 tools) and an MCP client, speaks A2A, and can serve deployed agent
 > L31: EDDI is a service you deploy, not a library you import. If you want agent logic inside your own Java application, a
-> L129: |🧠 **LLMs**|19 providers, among them OpenAI, Anthropic, Gemini, Mistral, Azure OpenAI, Bedrock, Vertex AI and Olla
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "labsai/EDDI 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-19", "2026-12-07", "2026-12-10", "2026-12-12"]
+    title "labsai/EDDI 星数(近 7 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 391 --> 423
-    line [393, 394, 393, 394, 416, 421]
+    line [393, 394, 393, 394, 416, 421, 421]
 ```
 
-2026-11-13 393 → 2026-12-12 421（+28）
+2026-11-14 393 → 2026-12-13 421（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9765d3736a44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ff51865467a1` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ Kled.io 是一个开源平台，用于管理 Kubernetes 工作区、集群与策
 > L3: Kled.io is an open-source platform for managing Kubernetes workspaces, clusters, and policies. It provides a unified
 > L7: - **Desktop App**: Cross-platform desktop application for managing Kubernetes workspaces
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swcstudiospace/autobots.ai 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-12 38 → 2026-12-13 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `aca223be073d` · [字段定义](../../DATASET.md)*

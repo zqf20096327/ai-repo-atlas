@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12"]
+    title "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 5 --> 126
-    line [15, 32, 49, 80, 94, 103, 114, 116]
+    line [15, 32, 49, 80, 94, 103, 114, 116, 116]
 ```
 
-2026-11-28 15 → 2026-12-12 116（+101）
+2026-11-28 15 → 2026-12-13 116（+101）
 
 
 ---

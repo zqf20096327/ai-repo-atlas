@@ -43,12 +43,12 @@ USC 本科/研究生课程 CSCE 585（Machine Learning Systems）的课程笔记
 ```mermaid
 xychart-beta
     title "pooyanjamshidi/mls 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-13 39 → 2026-12-12 39（+0）
+2026-11-14 39 → 2026-12-13 39（+0）
 
 
 ---

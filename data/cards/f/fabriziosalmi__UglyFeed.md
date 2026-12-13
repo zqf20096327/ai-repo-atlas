@@ -2,9 +2,9 @@
 
 ⭐ 324 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/UglyFeed) · [官网](https://fabriziosalmi.github.io/UglyFeed/) · 个人维护
 
-**用 LLM 抓取、聚合、改写并发布 RSS 订阅源的应用**
+**用 LLM 抓取、聚合、改写并重新发布 RSS 源的应用**
 
-面向 RSS 内容处理的应用：从配置的源抓取订阅条目，按相似度聚合，经 LLM API 改写（支持翻译、后置审核过滤），保存为 JSON 并转换为合法 RSS XML，可通过内置 HTTP 服务器、GitHub/GitLab 部署等方式供 RSS 阅读器订阅。提供 Streamlit Web UI 与内容质量评估脚本。支持 OpenAI、Ollama、Groq、Anthropic、Google Gemini 等 API 及任意 OpenAI 兼容服务端。以 Docker 镜像、pip 包或源码分发，AGPL3 许可。README 附滥用风险免责声明。
+面向个人与研究用途的内容流水线：检索 RSS 源、按相似度聚合条目、调用 LLM API 改写与翻译内容、保存为 JSON 再转成合法 RSS/XML，并通过 HTTP 服务器或 GitHub/GitLab 部署对外提供最终 feed；附带 Streamlit Web UI、内容评估脚本与简单后过滤审核。README 声明仅供娱乐、研究与学习用途，并在免责声明中提示改写可能生成误导性内容。提供 Docker、PyPI 包与源码三种获取方式。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- RSS 抓取、相似度聚合、LLM 改写、XML 输出与 HTTP 服务的完整流水线
-- 支持 OpenAI/Ollama/Groq/Anthropic/Gemini 等多种 LLM API 及 OpenAI 兼容服务端
-- Streamlit Web UI 配置与一键顺序执行脚本
-- 改写后的 XML 可部署到 GitHub/GitLab CDN 供阅读器订阅
+- RSS 检索→相似度聚合→LLM 改写→JSON 转 RSS→HTTP 服务完整流水线
+- 支持多类 LLM API（OpenAI/Ollama/Groq/Anthropic/Google Gemini），可接自建 OpenAI 兼容服务
+- Streamlit Web UI 配置、运行脚本与部署到 GitHub/GitLab
+- 内置内容评估脚本与简单后过滤审核
 
 ## 适用场景
 
-- 把我关注的多源 RSS 聚合成一个经 LLM 改写摘要的个性化订阅源
-- 将国际资讯自动翻译成母语后通过 RSS 阅读
-- 聚合并汇总品牌相关报道供营销团队跟踪
+- 把多个信息源聚合改写成自己定制的新闻源
+- 自动改写文章生成博客内容
+- 将外文内容翻译改写后订阅阅读
+- 为假新闻检测研究生成改写数据集
 
 ## 场景标签
 
-`网页抓取` `AI 写作` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: UglyFeed is a **simple** application designed to **retrieve**, **aggregate**, **filter**, **rewrite**, **evaluate** 
 > L11: - ✨ Rewrite content using LLM API
+> L17: - 🖥️ Web UI based on Streamlit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fabriziosalmi/UglyFeed 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-25", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-25", "2026-12-09", "2026-12-13"]
     y-axis "stars" 322 --> 325
     line [324, 323, 324, 324]
 ```
 
-2026-11-13 324 → 2026-12-12 324（+0）
+2026-11-14 324 → 2026-12-13 324（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `35001b46bc1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e4bc321e36f5` · [字段定义](../../DATASET.md)*

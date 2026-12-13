@@ -41,6 +41,18 @@
 > L15: Editor Pro Max turns Claude Code into a professional video editor. Instead of dragging clips on a timeline, you des
 > L131: |Claude Code|AI agent that writes and edits compositions|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/editor-pro-max 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 323 --> 325
+    line [324, 324]
+```
+
+2026-12-12 324 → 2026-12-13 324（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a986c4b6f9a8` · [字段定义](../../DATASET.md)*

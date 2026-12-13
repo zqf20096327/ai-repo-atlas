@@ -40,6 +40,18 @@ Bun workspace monorepo，核心是发布到 npm 的 MIT 开源 CLI：通过 Open
 > L13: |`openllmrank`|`packages/cli`|The open-source CLI. Tracks brand visibility across grounded OpenAI, Anthropic, Gemin
 > L31: The OpenLLMRank plugin bundles the hosted MCP server with skills for checking AI crawler access, running a visibili
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "foodaka/openllmrank 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-12 11 → 2026-12-13 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e45b00af8306` · [字段定义](../../DATASET.md)*

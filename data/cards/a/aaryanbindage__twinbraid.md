@@ -44,13 +44,13 @@ Electron 桌面应用与 CLI，将两个已有编码 agent（Claude Code、Codex
 
 ```mermaid
 xychart-beta
-    title "aaryanbindage/twinbraid 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-12"]
+    title "aaryanbindage/twinbraid 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-12", "2026-12-13"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-11-28 4 → 2026-12-12 6（+2）
+2026-11-28 4 → 2026-12-13 6（+2）
 
 
 ---

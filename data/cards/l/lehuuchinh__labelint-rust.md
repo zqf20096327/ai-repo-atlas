@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lehuuchinh/labelint-rust 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-09", "2026-12-13"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-12-09 8 → 2026-12-12 8（+0）
+2026-12-09 8 → 2026-12-13 9（+1）
 
 
 ---

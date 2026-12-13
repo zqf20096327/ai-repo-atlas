@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 142 --> 144
     line [143, 143]
 ```
 
-2026-11-13 143 → 2026-12-12 143（+0）
+2026-11-14 143 → 2026-12-13 143（+0）
 
 
 ---

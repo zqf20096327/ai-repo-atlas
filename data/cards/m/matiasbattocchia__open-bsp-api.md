@@ -2,9 +2,9 @@
 
 ⭐ 686 · TypeScript · Unlicense · 推送 2026-12-11 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**自托管多租户 WhatsApp/Instagram/TikTok 消息平台，支持 AI agent**
+**自托管 WhatsApp/Instagram 消息平台，多租户且可接入 AI agent**
 
-基于 Deno 与 Postgres（Supabase）构建的开源消息平台：连接官方 WhatsApp 与 Instagram API 收发消息，存储在 Supabase 数据库，所有表经 PostgREST 直接暴露为 REST 端点。支持多租户组织隔离、webhook 通知（Standard Webhooks 签名、失败重试 12 小时）、媒体与文档处理，并内置轻量级 AI agent（MCP/SQL/HTTP 客户端工具）与 LLM 网关。提供 n8n 节点、CLI、Claude Code 插件与 MCP 服务器两种认证方式。定位为个人商家或向 Meta Business Partner 转型的服务商。
+基于 Deno 与 Postgres（Supabase 托管）的多租户消息平台，通过 WhatsApp、Instagram 官方 API 收发消息并存入数据库，API 以 PostgREST 暴露，每张表即端点。支持 webhook 接收、Standard Webhooks 签名验证、12 小时重试。AI 部分：可创建轻量 agent（内置 MCP/SQL/HTTP 客户端、计算器工具）或对接外部 agent 协议（chat-completions/responses）；提供 MCP 服务器、Claude Code 插件、n8n 节点与 CLI。含托管版（免费到 $99/月四级套餐）与 License: Unlicense。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- PostgREST 架构：每张表即一个 API 端点，兼容任意 Supabase SDK
-- MCP server over Streamable HTTP，支持 OAuth 2.1 与 API key 两种认证
-- 轻量 agent 内置 MCP/SQL/HTTP 客户端与计算器工具，支持 chat-completions 与 responses 协议
-- 通讯与 agent 逻辑解耦：高级 agent 以外部服务形式部署
+- PostgREST 形式的 API，每张表即一个端点，支持任意 Supabase SDK
+- MCP 服务器（Streamable HTTP）提供 inbox/reply/publish/metrics 等工具
+- 多租户架构与 OAuth 2.1 / API key 双认证（RLS 作用域）
+- 轻量 agent 与外部 agent 解耦：支持 chat-completions 与 responses 协议
 
 ## 适用场景
 
-- 自托管统一管理 WhatsApp、Instagram、TikTok 与 Slack 的消息收发
-- 通过 webhook 将新消息接入自己的自动化或 AI 回复流程
-- 让 Claude/ChatGPT/Cursor 经 MCP 读取并代答各渠道消息
-- 作为服务商向多个组织提供消息托管服务
+- 企业统一管理 WhatsApp 与 Instagram 的客户消息收发
+- 让 Claude/Cursor 等 MCP 客户端代读代回复消息
+- 用 n8n 触发器把带完整上下文的对话交给 AI 节点处理
+- 服务提供商以多租户方式向其他组织提供消息服务
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L3:  Open-source WhatsApp and Instagram Business Platform
 > L159: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
 > L177: Create lightweight agents or connect to external, more advanced agents using
-> L188: > This project prioritizes a decoupled architecture between communication and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "matiasbattocchia/open-bsp-api 星数(近 19 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 647 --> 688
-    line [650, 651, 652, 653, 654, 655, 659, 660, 661, 663, 667, 669, 672, 673, 677, 678, 681, 684, 685]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 648 --> 689
+    line [651, 652, 653, 654, 655, 659, 660, 661, 663, 667, 669, 672, 673, 677, 678, 681, 684, 685, 686]
 ```
 
-2026-11-13 650 → 2026-12-12 685（+35）
+2026-11-14 651 → 2026-12-13 686（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `96c57d92299f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `dff4eea4df8a` · [字段定义](../../DATASET.md)*

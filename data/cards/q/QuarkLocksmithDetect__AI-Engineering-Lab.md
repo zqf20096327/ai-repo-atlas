@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuarkLocksmithDetect/AI-Engineering-Lab 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "QuarkLocksmithDetect/AI-Engineering-Lab 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 118 --> 122
-    line [119, 121]
+    line [119, 121, 121]
 ```
 
-2026-12-10 119 → 2026-12-12 121（+2）
+2026-12-10 119 → 2026-12-13 121（+2）
 
 
 ---

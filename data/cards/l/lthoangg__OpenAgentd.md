@@ -2,57 +2,56 @@
 
 ⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
 
-**本地运行的编码 agent 桌面应用，全程展示工具调用与改动**
+**本地运行的桌面编程代理客户端：可视化监督每步工具调用与代码改动**
 
-OpenAgentd 是在自己机器上运行编码 agent 的桌面应用：给定文件夹与任务，agent 会规划、读写文件、运行测试，用户可查看每次工具调用的参数与耗时、每个 diff 和成本。提供 Plan/Code 两种模式、MCP 服务器接入、子 agent 分工、手机端远程查看与审批，后端为单一 Rust 二进制。模型通过 19 个内置 provider、已有订阅或任意 OpenAI 兼容本地服务器接入，会话与遥测保留在本机。CLI 模式支持管道输入、脚本与 CI 使用；服务器模式无内置 TLS，暴露到外网需自行加反向代理。
+开源桌面应用，内嵌编码代理：用户指定文件夹与任务，代理进行规划、读取、编辑代码并运行测试，界面展示每次工具调用、diff 与花费。机制包括先出计划再执行（Plan 标签页可逐段评论并批准）、将子任务分派给多份代理副本（本目录/worktree/其他仓库）、/btw 侧问不污染代理上下文，以及扫码连接手机端远程跟进。自带后端无需额外启动，也提供纯 CLI 模式用于脚本与 CI。从源码构建需 Bun、Rust 与 Zig。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 19 个内置模型 provider，支持 API key、订阅登录与 OpenAI 兼容本地服务器
-- Plan mode 只读探索并生成可评论、可批准的计划
-- 多 agent 协作：主 agent 把任务分派给子 agent 会话并汇总报告
-- CLI server 模式支持管道输入、JSON 输出、退出码与定时任务
+- Plan 标签页逐段评论计划，支持 Approve 与 Approve and keep going
+- 多代理分派：子任务交给自己副本，各自独立会话并回传报告
+- /btw 侧问机制，回答不进入代理上下文
+- 扫码连接手机应用，可远程回复、批准或停止
 
 ## 适用场景
 
-- 让 agent 在本地仓库中改代码、跑测试，改动留在未提交状态供审查
-- 在手机上查看和审批家中电脑上运行的 agent 会话
-- 在 CI 或脚本中用 agentd run 做代码审查与摘要
+- 让代理在本机为项目添加功能并跑测试，改动留待人工审查
+- 在 CI 中用 agentd run 脚本化执行代码审查或总结任务
+- 离开电脑时通过手机端跟进并批准代理的请求
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`编码 Agent` `多智能体` `代码审查` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **OpenAgentd is a desktop app for running a coding agent on your own machine.** You give it a folder and a task. It
-> L26: - **Your models, your keys.** 19 built-in providers: Anthropic, OpenAI, Gemini, OpenRouter, Bedrock, DeepSeek and m
-> L29: - **Local-first, and small.** A single native Rust backend: a 46 MB binary that starts in about 50 ms. Sessions, se
+> L15: **OpenAgentd is an open-source coding agent that runs on your own computer and shows its work.** Give it a folder a
+> L63: Open **OpenAgentd**, connect a model on the first screen (an API key, a ChatGPT, Copilot or Grok sign-in, or a loca
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lthoangg/OpenAgentd 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-09", "2026-12-13"]
     y-axis "stars" 215 --> 221
     line [216, 217, 218, 219, 220, 220]
 ```
 
-2026-11-13 216 → 2026-12-12 220（+4）
+2026-11-14 216 → 2026-12-13 220（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d606ff1ad395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a3b91833ce17` · [字段定义](../../DATASET.md)*

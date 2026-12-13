@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SidK2003/Quick-Meaning-Finder 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-12"]
-    y-axis "stars" 2 --> 15
-    line [3, 14]
+    title "SidK2003/Quick-Meaning-Finder 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 18
+    line [3, 14, 17]
 ```
 
-2026-12-06 3 → 2026-12-12 14（+11）
+2026-12-06 3 → 2026-12-13 17（+14）
 
 
 ---

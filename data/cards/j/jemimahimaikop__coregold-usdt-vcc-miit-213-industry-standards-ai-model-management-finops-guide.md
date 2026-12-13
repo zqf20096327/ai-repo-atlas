@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 3 --> 47
-    line [6, 30, 44]
+    title "jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 72
+    line [6, 30, 44, 66]
 ```
 
-2026-12-09 6 → 2026-12-12 44（+38）
+2026-12-09 6 → 2026-12-13 66（+60）
 
 
 ---

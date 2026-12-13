@@ -41,6 +41,18 @@
 > L23: Give a goal, and an AI manager plans it. Specialist agents build it across your own machines, an AI reviewer and a 
 > L29: - **A team, not a chat.** A manager plans, specialists (backend, frontend, QA, security, or ones you describe) work
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "worklyn-ai/worklyn 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-12 12 → 2026-12-13 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3b501353ff8c` · [字段定义](../../DATASET.md)*

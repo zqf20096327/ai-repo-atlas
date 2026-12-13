@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "clipy-recorder/video-to-markdown 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 4 --> 14
-    line [5, 13]
+    title "clipy-recorder/video-to-markdown 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 69
+    line [5, 13, 64]
 ```
 
-2026-12-10 5 → 2026-12-12 13（+8）
+2026-12-10 5 → 2026-12-13 64（+59）
 
 
 ---

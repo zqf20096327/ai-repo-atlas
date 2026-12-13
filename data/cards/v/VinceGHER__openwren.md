@@ -42,6 +42,18 @@
 > L9: Free and open source, for Linux, Windows and macOS.
 > L47: The AI is optional and off until you switch it on. **OpenWren AI** costs $9 a month
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VinceGHER/openwren 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 225 --> 232
+    line [226, 231]
+```
+
+2026-12-12 226 → 2026-12-13 231（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `da4d6bf8230f` · [字段定义](../../DATASET.md)*

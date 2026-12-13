@@ -2,15 +2,15 @@
 
 ⭐ 429 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
 
-**神经科学研究者的多模态 Neuro AI Python 套件**
+**神经科学研究者的跨模态 Python 工具套件**
 
-Meta 神经 AI 研究团队的模块化 Python 套件，由五个可独立安装的子包组成：NeuralSet 负责数据加载、NeuralFetch 获取策展数据集、NeuralTrain 大规模训练模型、NeuralBench 提供统一基准、NeuralReport 验证研究并生成交互式报告。要求 Python 3.12+，采用 MIT 许可，底层依赖 exca 执行与缓存框架，并附 BibTeX 引用条目供论文引用。
+面向神经科学研究的 Python 套件，由多个子包组成：NeuralSet 提供数据加载器，NeuralFetch 提供策展数据集获取，NeuralTrain 支持大规模模型训练，NeuralBench 提供统一的 NeuroAI 模型基准测试，NeuralReport 用于校验神经研究并生成交互式报告。各子包通过 pip 独立安装，底层由 exca 执行与缓存框架支撑，MIT 许可，要求 Python 3.12+，并提供完整文档、教程与 API 参考。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,38 @@ Meta 神经 AI 研究团队的模块化 Python 套件，由五个可独立安装
 
 ## 能力要点
 
-- 五个子包覆盖数据加载、数据集获取、训练、基准与报告全流程
+- 五个子包覆盖数据加载、数据集获取、训练、基准测试与研究报告
 - 各子包通过 pip 独立安装
-- 统一基准 NeuralBench 用于 NeuroAI 模型评测
-- 基于 exca 执行与缓存框架
+- 底层使用 exca 执行与缓存框架
+- 提供论文引用信息与完整文档
 
 ## 适用场景
 
-- 加载和处理多模态神经科学数据
-- 获取策展的 Neuro AI 数据集用于实验
-- 大规模训练 Neuro AI 模型并在统一基准上评测
-- 验证神经科学研究结果并生成交互式报告
+- 加载和获取神经科学数据集用于建模研究
+- 大规模训练 NeuroAI 模型
+- 对模型做统一基准测试并生成研究校验报告
 
 ## 场景标签
 
-`模型评测` `多模态` `模型训练` `科研工具` · 领域:评测与运维
+`模型评测` `教程课程` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L12: ## Packages
-> L32: Train Neuro AI models at scale.
-> L40: Unified benchmark for NeuroAI models.
+> L33: Train NeuroAI models at scale.
+> L41: Unified benchmark for NeuroAI models.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/neuroai 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 336 --> 426
-    line [343, 345, 346, 347, 348, 351, 352, 355, 358, 395, 419]
+    title "facebookresearch/neuroai 星数(近 12 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 335 --> 437
+    line [343, 345, 346, 347, 348, 351, 352, 355, 358, 395, 419, 429]
 ```
 
-2026-11-13 343 → 2026-12-12 419（+76）
+2026-11-14 343 → 2026-12-13 429（+86）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fe2f40ab2288` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `eeae5082dac4` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L62: - Each step is a separate Claude Code (or Codex) session. Sessions do not talk to each other; they pick up the work
 > L64: - With the AgentKing app, ③ · ④ · ⑥ each start with one button, and you watch every session on one screen. Each ste
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "withoutthem/agent_king 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-12 4 → 2026-12-13 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `06538083a030` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L19: ## How Ledger Works
 > L61: ## Installation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mr-Skeleton-Max/Ledger 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 40 --> 72
+    line [42, 70]
+```
+
+2026-12-12 42 → 2026-12-13 70（+28）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5bbae842ec87` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L11: **RIP USAGE LIMITS** puts an uncensored model on your computer behind the agents you already use. One file, the bat
 > L84: |**Claude Code**|"You've hit your session limit"|**Automatic.** Its `StopFailure` hook (matcher `rate_limit`) opens
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Carm1ne6/rip-usage-limits 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 33 --> 98
+    line [38, 93]
+```
+
+2026-12-12 38 → 2026-12-13 93（+55）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `26792e206474` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L32: Sparelay sits between your application and search APIs. Register the providers you already pay for, put them in the
 > L34: It ships with a web UI for provider management, a search playground, usage analytics, search logs, and an MCP endpo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sparelay/sparelay 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `889cc39924b6` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ Mainplane 是开源的 agent harness 与多机工作区：用户接入自己的 
 
 ```mermaid
 xychart-beta
-    title "mainplane-ai/mainplane 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "mainplane-ai/mainplane 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 1040 --> 1043
-    line [1041, 1042]
+    line [1041, 1042, 1042]
 ```
 
-2026-12-10 1,041 → 2026-12-12 1,042（+1）
+2026-12-10 1,041 → 2026-12-13 1,042（+1）
 
 
 ---

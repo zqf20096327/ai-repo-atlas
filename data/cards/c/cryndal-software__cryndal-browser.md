@@ -40,6 +40,18 @@
 > L7:  A fast, privacy-first, open-source Android browser rebuilt in Kotlin &amp; Jetpack Compose.
 > L69: - **Bring-Your-Own-Key (BYOK) AI Assistant**: Connect your own API keys (stored locally on your device) across **72
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cryndal-software/cryndal-browser 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c8d72139732d` · [字段定义](../../DATASET.md)*

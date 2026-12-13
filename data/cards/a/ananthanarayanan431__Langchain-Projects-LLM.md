@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ananthanarayanan431/Langchain-Projects-LLM 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-12-12"]
-    y-axis "stars" 121 --> 125
-    line [122, 123, 124, 124]
+    title "ananthanarayanan431/Langchain-Projects-LLM 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-12-13"]
+    y-axis "stars" 122 --> 125
+    line [123, 124, 124]
 ```
 
-2026-11-13 122 → 2026-12-12 124（+2）
+2026-11-14 123 → 2026-12-13 124（+1）
 
 
 ---

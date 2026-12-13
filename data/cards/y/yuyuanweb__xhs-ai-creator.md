@@ -40,6 +40,18 @@
 > L9: 这是一套以 **AI 内容生产和浏览器排版引擎** 为核心的全栈项目教程，基于 TypeScript 全栈（NestJS + Prisma + React + MCP）。你只需要导入一篇 Markdown 长文，AI 就会写出卡片初
 > L69: - 如何用 OpenAI 兼容协议接入 AI 模型，用结构化输出拿到可以直接渲染的 JSON？
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuyuanweb/xhs-ai-creator 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 23
+    line [18, 22]
+```
+
+2026-12-12 18 → 2026-12-13 22（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `941396411ab7` · [字段定义](../../DATASET.md)*

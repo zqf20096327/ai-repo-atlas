@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 1 --> 58
-    line [5, 16, 38, 54]
+    title "hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 82
+    line [5, 16, 38, 54, 75]
 ```
 
-2026-12-05 5 → 2026-12-12 54（+49）
+2026-12-05 5 → 2026-12-13 75（+70）
 
 
 ---

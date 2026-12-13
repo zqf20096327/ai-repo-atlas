@@ -46,13 +46,13 @@ IG5 是面向 DeepSeek Harness、Claude Code、Google Antigravity、OpenAI Codex
 
 ```mermaid
 xychart-beta
-    title "Minglink/dsh-infinite-gen-5 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 4831 --> 4969
-    line [4842, 4866, 4890, 4940, 4958]
+    title "Minglink/dsh-infinite-gen-5 星数(近 6 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 4829 --> 4985
+    line [4842, 4866, 4890, 4940, 4958, 4972]
 ```
 
-2026-12-06 4,842 → 2026-12-12 4,958（+116）
+2026-12-06 4,842 → 2026-12-13 4,972（+130）
 
 
 ---

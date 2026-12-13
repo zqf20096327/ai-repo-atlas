@@ -43,12 +43,12 @@ Polyaxon 官方的语言 SDK 仓库，提供 Python、GoLang、TypeScript、Node
 ```mermaid
 xychart-beta
     title "polyaxon/sdks 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-13 15 → 2026-12-12 15（+0）
+2026-11-14 15 → 2026-12-13 15（+0）
 
 
 ---

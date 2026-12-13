@@ -46,12 +46,12 @@ Python 编写的终端编程 agent，面向开发者。核心机制 Gigacode：�
 ```mermaid
 xychart-beta
     title "kolega-ai/kolega-code 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-13 22 → 2026-12-12 22（+0）
+2026-11-14 22 → 2026-12-13 22（+0）
 
 
 ---

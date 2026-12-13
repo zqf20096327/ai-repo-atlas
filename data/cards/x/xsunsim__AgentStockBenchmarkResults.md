@@ -45,12 +45,12 @@ S&P 500 股票预测的公开 benchmark 结果仓库：各家 LLM agent（OpenAI
 ```mermaid
 xychart-beta
     title "xsunsim/AgentStockBenchmarkResults 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-13 17 → 2026-12-12 17（+0）
+2026-11-14 17 → 2026-12-13 17（+0）
 
 
 ---

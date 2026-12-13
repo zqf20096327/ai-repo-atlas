@@ -43,13 +43,13 @@ CoreGold 平台的一篇选卡教程/宣传内容：围绕 VISA 与 Mastercard �
 
 ```mermaid
 xychart-beta
-    title "chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 8 --> 58
-    line [12, 20, 28, 38, 54]
+    title "chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 83
+    line [12, 20, 28, 38, 54, 77]
 ```
 
-2026-12-04 12 → 2026-12-12 54（+42）
+2026-12-04 12 → 2026-12-13 77（+65）
 
 
 ---

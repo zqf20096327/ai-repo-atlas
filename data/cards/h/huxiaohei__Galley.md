@@ -41,6 +41,18 @@
 > L3:  一句描述，出一张能直接入库的游戏美术资源 · ComfyUI 节点包 + 命令行 <code>ga</code>
 > L27: - **不绑定厂商**：厂商和模型名只写在配置文件里，任何 OpenAI 兼容接口都能用，另外支持 Gemini 原生出图接口。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huxiaohei/Galley 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `399cac63cd90` · [字段定义](../../DATASET.md)*

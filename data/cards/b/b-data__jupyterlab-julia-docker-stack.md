@@ -46,12 +46,12 @@ b-data GmbH 维护的 JupyterLab Julia Docker 镜像系列，覆盖 linux/amd64 
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-julia-docker-stack 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-05", "2026-12-13"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-13 15 → 2026-12-12 16（+1）
+2026-11-14 15 → 2026-12-13 16（+1）
 
 
 ---

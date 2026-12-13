@@ -2,9 +2,9 @@
 
 ⭐ 731 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/xai-org/xai-cookbook) · 组织维护
 
-**xAI Grok API 官方示例集：25 个可运行应用覆盖语音/视频/Agent**
+**面向开发者的 Grok API 示例集：25 个应用从入门到进阶**
 
-xAI 官方维护的 Grok API 示例代码库，含 25 个基于 SpaceXSI TypeScript SDK 构建的应用与 Python notebook，按 Recipes/Guides/Apps 三类组织并标注难度。覆盖实时语音（Web/iOS/Android/电话）、图像与视频生成（Grok Imagine）、X 实时数据检索、MCP、批处理、评测等主题。运行需 Node.js 22.13+ 或 Python 3.12+ 与 SpaceXSI Console 的 API key；示例为教学用途，非生产就绪。
+xAI 官方示例集合，收录 25 个基于 @grok/sdk 的 TypeScript 应用与 Python notebook，按 Recipes/Guides/Apps 三类组织并标注难度等级；覆盖语音 agent（Web/WebRTC/电话/iOS/Android）、实时 𝕏 情感分析、文档引用问答、CSV 分析、视频生成与配音等场景，每个示例配套讲解 README，代码可直接复制运行。运行需 API key，会消耗 API credits，示例声明非生产就绪。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ xAI 官方维护的 Grok API 示例代码库，含 25 个基于 SpaceXSI TypeScr
 
 ## 能力要点
 
-- 25 个可运行示例，按 Recipes/Guides/Apps 分类并标注 Beginner/Intermediate/Advanced 难度
-- 覆盖实时语音 API（Web/WebRTC/iOS/Android/Twilio 电话）与 Grok Imagine 视频/图像生成
-- 包含 MCP 数据库、提示注入防御、人工审批 Agent、Batch API 等进阶主题
-- 预提交钩子自动运行改动的 notebook 并用 Gitleaks 扫描 API key
+- 25 个基于 @grok/sdk 的 TypeScript 示例应用，按难度分级
+- 覆盖实时语音 agent（WebRTC/Twilio/iOS/Android）多种形态
+- 含 prompt 缓存、注入防御、reasoning effort 评测等进阶指南
+- Python notebook 实时检索 𝕏 数据并输出情感评分
 
 ## 适用场景
 
-- 学习 Grok API 从入门到进阶的各类调用方式
-- 复制示例代码搭建语音 Agent、播客生成或实时情绪分析应用
-- 参考提示缓存、评测与安全防御等工程实践
+- 学习 Grok API 的文本、语音、视频调用方式
+- 参考示例搭建实时语音对话或电话 agent
+- 照着 notebook 对 𝕏 实时帖子做情感分析
 
 ## 场景标签
 
-`语音 Agent` `图像生成` `视频生成` `模型评测` · 领域:对话与助手
+`语音 Agent` `视频生成` `教程课程` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Runnable examples for building with Grok: a TypeScript app that turns articles into podcast episodes, complete voice
 > L19: Every example is a folder under `examples/` with a README that explains what it teaches and how to run it. This lis
+> L43: |Podcast from a Link|Turn an article or a PDF into a two-host podcast episode, and watch it being written and recor
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xai-org/xai-cookbook 星数(近 21 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 637 --> 739
-    line [645, 646, 648, 651, 652, 653, 655, 657, 661, 666, 679, 693, 703, 705, 711, 717, 719, 721, 722, 731, 731]
+    title "xai-org/xai-cookbook 星数(近 20 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 638 --> 739
+    line [646, 648, 651, 652, 653, 655, 657, 661, 666, 679, 693, 703, 705, 711, 717, 719, 721, 722, 731, 731]
 ```
 
-2026-11-13 645 → 2026-12-12 731（+86）
+2026-11-14 646 → 2026-12-13 731（+85）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `708ea5670b07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `cb4d894b7bda` · [字段定义](../../DATASET.md)*

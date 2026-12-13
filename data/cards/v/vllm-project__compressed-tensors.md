@@ -2,9 +2,9 @@
 
 ⭐ 341 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/compressed-tensors) · [官网](https://docs.vllm.ai/projects/compressed-tensors) · 组织维护
 
-**safetensors 扩展库：统一存储稀疏量化张量的磁盘格式**
+**面向 LLM 开发者与研究人员，统一存储多种压缩量化模型的张量格式库**
 
-扩展 safetensors 格式的 Python 库，为多种压缩方案（GPTQ、AWQ、SmoothQuant、SparseGPT 等，覆盖 INT8/FP8/NVFP4/MXFP4/MXFP8）提供统一的检查点格式，支持激活量化、混合精度、KV cache 量化、非均匀方案、2:4 稀疏与旋转变换。可将 AutoAWQ、ModelOpt 等格式互转，支持超出显存的 CPU/磁盘/分布式卸载，设计为与 Hugging Face、PyTorch、vLLM、SGLang 配合使用。面向做模型压缩与部署的开发者和研究者。限制：本身不执行推理，是存储与转换层。
+compressed-tensors 扩展 safetensors 格式，以统一可扩展的格式存储和管理压缩张量数据，覆盖 GPTQ、AWQ、SmoothQuant、SparseGPT、AutoRound 等压缩算法，支持 INT8、FP8、NVFP4、MXFP4 等数据类型。支持激活量化、混合精度、低比特/任意比特、KV cache 量化、非均匀分层方案、非结构化与 2:4 半结构化稀疏、旋转变换量化，并提供检查点格式转换与 CPU/磁盘/分布式模型卸载。设计上与 Hugging Face 模型、PyTorch、vLLM、SGLang 配合使用。以 Python 库形式提供，从 PyPI 安装或源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一格式支持多种量化/稀疏/压缩方案
-- AutoAWQ、ModelOpt NVFP4、FP8 block 等格式间检查点转换
-- 模型超出 VRAM 时的透明 CPU/磁盘/分布式卸载
-- 无需校准数据的 RTN MXFP4 量化示例
+- 统一检查点格式支持多种压缩方案（GPTQ/AWQ/SmoothQuant/SparseGPT 等）
+- 支持非均匀量化：不同层可用不同量化方式
+- 检查点转换（AutoAWQ、ModelOpt NVFP4、FP8 block 之间）
+- CPU/磁盘/分布式透明模型卸载
 
 ## 适用场景
 
-- 把不同量化算法产出的模型统一到一种检查点格式
-- 压缩 Llama 类大模型为 MXFP4 等低精度格式
-- 推理引擎间切换时减少多格式适配成本
+- 以统一格式存储和加载多种量化算法压缩后的模型
+- 在推理引擎间切换压缩方案而不重写加载流程
+- 将模型检查点在不同量化格式间转换
+- 存储大于可用 VRAM 的模型并卸载到 CPU/磁盘
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: The `compressed-tensors` library extends the safetensors format, providing a versatile and efficient way to store an
+> L9: `compressed-tensors` addresses this by providing a single, extensible format that can represent a wide variety of co
 > L23: * **Open-Source Integration**: Designed to work seamlessly with Hugging Face models, PyTorch, vLLM, and SGLang.
-> L25: This allows developers and researchers to easily experiment with composing different quantization methods, simplify
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vllm-project/compressed-tensors 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13"]
     y-axis "stars" 335 --> 342
     line [336, 337, 338, 337, 338, 337, 339, 340, 341, 341]
 ```
 
-2026-11-13 336 → 2026-12-12 341（+5）
+2026-11-14 336 → 2026-12-13 341（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `da636cd3cb9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1176f5f371e0` · [字段定义](../../DATASET.md)*

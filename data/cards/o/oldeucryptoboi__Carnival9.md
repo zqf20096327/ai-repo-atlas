@@ -46,12 +46,12 @@ TypeScript 实现的开源 agent 运行时，将自然语言任务转为显式�
 ```mermaid
 xychart-beta
     title "oldeucryptoboi/Carnival9 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-13 12 → 2026-12-12 12（+0）
+2026-11-14 12 → 2026-12-13 12（+0）
 
 
 ---

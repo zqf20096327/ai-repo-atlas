@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "AmanPriyanshu/Awesome-AI-For-Security 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 154 --> 159
-    line [155, 156, 158, 158]
+    title "AmanPriyanshu/Awesome-AI-For-Security 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 155 --> 159
+    line [156, 158, 158]
 ```
 
-2026-11-13 155 → 2026-12-12 158（+3）
+2026-11-14 156 → 2026-12-13 158（+2）
 
 
 ---

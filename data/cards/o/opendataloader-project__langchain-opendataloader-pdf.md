@@ -42,6 +42,18 @@
 > L17: - **100% local** — No cloud APIs, your documents never leave your machine
 > L23: - Java 11+ available on system `PATH`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opendataloader-project/langchain-opendataloader-pdf 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
+```
+
+2026-12-12 65 → 2026-12-13 65（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3143606bf09c` · [字段定义](../../DATASET.md)*

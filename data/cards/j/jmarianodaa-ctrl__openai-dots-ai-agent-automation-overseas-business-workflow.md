@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 11 --> 64
-    line [15, 24, 35, 44, 60]
+    title "jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 88
+    line [15, 24, 35, 44, 60, 82]
 ```
 
-2026-12-04 15 → 2026-12-12 60（+45）
+2026-12-04 15 → 2026-12-13 82（+67）
 
 
 ---

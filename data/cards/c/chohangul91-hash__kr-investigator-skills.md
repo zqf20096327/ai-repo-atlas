@@ -40,6 +40,18 @@
 > L14: `kr-investigator-skills`는 **신고서 정리부터 문답조서·진술 대조표·조사결과보고서 초안 작성**을 실무 양식에 맞게 도와주고, 초안에 섞일 수 있는 **사실·인용·규정 조항 할루시네이션까
 > L44: - **로컬 LLM (Ollama 등 폐쇄망 — 실제 사건 처리 권장)**: `SKILL.md` 본문(필요 시 `references/` 포함)을 시스템 프롬프트에 넣고, 동봉 스크립트를 전·후처리로 실행
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chohangul91-hash/kr-investigator-skills 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-12 10 → 2026-12-13 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 low · 依据 README sha `18b5ffd9e5d9` · [字段定义](../../DATASET.md)*

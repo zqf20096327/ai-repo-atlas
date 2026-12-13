@@ -45,13 +45,13 @@ Jardinero 是一个自托管的 AI 编排服务，面向希望代理持续维护
 
 ```mermaid
 xychart-beta
-    title "LuxorLabs/jardinero 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "LuxorLabs/jardinero 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 22 --> 25
-    line [23, 24]
+    line [23, 24, 24]
 ```
 
-2026-11-13 23 → 2026-12-12 24（+1）
+2026-11-14 23 → 2026-12-13 24（+1）
 
 
 ---

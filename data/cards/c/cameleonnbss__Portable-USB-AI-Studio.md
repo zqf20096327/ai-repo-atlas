@@ -42,6 +42,18 @@
 > L21: 1. **🎨 Image Generation (Stable Diffusion):** Generate and edit high-quality images offline using `.safetensors`, `
 > L29: * **Zero-Install Portability:** Entire runtime (Node.js, models, GPU backends) is self-contained. Zero global syste
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cameleonnbss/Portable-USB-AI-Studio 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `e3dd5b9bc492` · [字段定义](../../DATASET.md)*

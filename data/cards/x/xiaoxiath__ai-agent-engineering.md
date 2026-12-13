@@ -41,6 +41,18 @@
 > L11: 一本面向一线软件工程师与架构师的 **AI Agent 生产工程开源电子书**（旧版归档于 tag `v1-2026-03`）。全书围绕核心公式展开：
 > L22: - **代码可实测**：code-examples/ 提供零第三方运行时依赖的 TypeScript 参考 Harness、**27 项自动化测试**（含真实 loopback HTTP MCP Server 与 3 个端到端案例
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaoxiath/ai-agent-engineering 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
+```
+
+2026-12-12 15 → 2026-12-13 17（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `14c6122c4f3a` · [字段定义](../../DATASET.md)*

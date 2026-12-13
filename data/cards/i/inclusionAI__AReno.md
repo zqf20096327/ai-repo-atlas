@@ -1,10 +1,10 @@
 # inclusionAI/AReno
 
-⭐ 502 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/inclusionAI/AReno) · 组织维护 · 中文 README
+⭐ 502 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/inclusionAI/AReno) · 组织维护
 
-**单节点 LLM RL 后训练工具包：训练、服务、agentic RL 一体**
+**单节点运行的 LLM RL 后训练工具包**
 
-由蚂蚁集团 ASystem 团队发起、社区维护的本地 LLM 后训练工具包，覆盖 RL（GRPO/GSPO）、SFT/DPO、服务与 agentic RL。采用自包含全栈设计，无外部训练或推理后端，通过 --algo 或 Python Trainer 类切换算法；提供 CLI、SDK、Dashboard 与本地运维 agent。支持 CUDA、Ascend NPU、Apple Silicon MLX 三种后端，Linux x86_64/aarch64 或 macOS arm64，Windows 经 WSL2 走 CUDA 路径。
+AReno 是一个本地 LLM 后训练工具包，覆盖 RL、SFT/DPO 类训练、推理服务与 agentic RL，采用自包含全栈设计，在单节点上集成训练与推理，无需外部训练框架或推理服务器。提供统一 CLI 与 Python Trainer API，支持注册新算法、模型适配器与自定义奖励函数。安装支持源码与 Docker，运行于 NVIDIA GPU、Apple Silicon（MLX）与 Ascend NPU，Windows 经 WSL2 走 CUDA 路径。面向研究人员与开发者，从基础 checkpoint 到训练并部署模型均在单节点完成。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- RL/SFT/DPO 算法经 --algo 标志切换，单节点运行无需集群
-- CUDA、Ascend NPU、Apple Silicon MLX 三后端支持
-- Agentic RL：agent 函数经本地 OpenAI 兼容代理返回轨迹用于训练
-- 原生 LoRA/QLoRA，保存标准 PEFT 产物
+- 通过统一 CLI 或 Python Trainer API 运行 SFT、DPO、GSPO、GRPO、PPO
+- 自包含训练与推理栈，无需独立训练框架、推理服务器或集群启动器
+- 支持 NVIDIA GPU、Apple Silicon（MLX）与 Ascend NPU
+- 算法、模型适配器、奖励函数与硬件后端均有扩展点
 
 ## 适用场景
 
-- 在单节点上从基座 checkpoint 训练到可服务模型
-- 对 agent 任务做多轮 RL 后训练
-- 在 Apple Silicon 本地跑小模型 RL 实验
+- 在单节点上对 LLM 做 RL 后训练（GRPO/GSPO/PPO 等）
+- 本地执行 SFT/DPO 微调并直接部署服务
+- 自定义奖励函数并扩展新算法与硬件后端
 
 ## 场景标签
 
-`强化学习` `微调` · 领域:训练与推理
+`微调` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L16: AReno is a local LLM post-training toolkit for RL, SFT/DPO-style training, serving, and agentic RL. It was original
-> L29: - 🪶 **Lightweight**: one self-contained train/serve stack with CUDA, Ascend NPU, and Apple Silicon MLX backends.
-> L43: AReno supports Linux (x86_64 or aarch64) with an NVIDIA GPU and CUDA-enabled
+> L15: AReno is a local LLM post-training toolkit for RL, SFT/DPO-style training, serving, and agentic RL. It was original
+> L17: Built on a **self-contained, full-stack design**, AReno is optimized to extract maximum performance from a single n
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "inclusionAI/AReno 星数(近 18 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 378 --> 503
-    line [388, 389, 390, 401, 408, 418, 423, 424, 426, 431, 432, 433, 435, 443, 448, 456, 468, 493]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 378 --> 513
+    line [389, 390, 401, 408, 418, 423, 424, 426, 431, 432, 433, 435, 443, 448, 456, 468, 493, 502]
 ```
 
-2026-11-13 388 → 2026-12-12 493（+105）
+2026-11-14 389 → 2026-12-13 502（+113）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `820da6c3c18a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d3456791554c` · [字段定义](../../DATASET.md)*

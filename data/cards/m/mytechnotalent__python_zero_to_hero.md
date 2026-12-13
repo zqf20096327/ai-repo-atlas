@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mytechnotalent/python_zero_to_hero 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-05", "2026-12-12"]
+    title "mytechnotalent/python_zero_to_hero 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-05", "2026-12-12", "2026-12-13"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 18]
+    line [18, 19, 18, 18]
 ```
 
-2026-11-13 18 → 2026-12-12 18（+0）
+2026-11-14 18 → 2026-12-13 18（+0）
 
 
 ---

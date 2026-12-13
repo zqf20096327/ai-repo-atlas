@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "galihru/facemind 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    title "galihru/facemind 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
 ```
 
-2026-11-13 37 → 2026-12-12 38（+1）
+2026-11-14 38 → 2026-12-13 38（+0）
 
 
 ---

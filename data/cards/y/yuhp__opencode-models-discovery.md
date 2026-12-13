@@ -2,9 +2,9 @@
 
 ⭐ 238 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
 
-**OpenCode 插件：自动发现 OpenAI 兼容提供商的模型列表**
+**为 OpenCode 动态发现 OpenAI 兼容提供商模型的插件**
 
-一个 OpenCode 插件，向提供商的模型列表端点（默认 /v1/models）发起查询，经可选过滤后将发现的模型注入 OpenCode 配置。区分 OpenCode v2（plugins/providers 配置，主推）与 v1（遗留适配，含 XDG 缓存与 Mimocode 兼容）。提供刷新/浏览命令与 agent 工具、按提供商的作用域配置（端点覆盖、超时、include/exclude 过滤、缓存），并可选启用元数据丰富以补充限制、推理、工具等字段；未启用时插件不访问外部元数据源。要求宿主 OpenCode 支持插件且至少一个 OpenAI 兼容提供商。
+OpenCode 插件：查询提供商的模型列表端点（默认 /v1/models），应用可选过滤器后，把发现的模型自动注入 OpenCode 配置。支持 OpenCode v2（providers + /connect 凭据、宿主存储、刷新与控制台命令）并保留 v1 旧版适配器。提供提供商级开关、端点覆盖、超时、模型过滤、人类可读名称，以及可选的元数据富化（limits、reasoning、tools、attachments 等 14 种格式）。凭据仅内存使用，不写入配置、缓存或日志；默认无外部元数据请求。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 从 /v1/models 或自定义端点动态发现模型并注入 OpenCode
-- 提供商级配置：端点覆盖、超时、模型过滤与可选缓存
-- 可选元数据丰富，支持 aiproxy/litellm/ollama/vllm 等 13 种格式
-- 提供 /models-discovery-refresh、/models-discovery-console 命令与 agent 工具
+- 从任意返回 OpenAI 兼容模型列表的提供商动态发现模型并注入 OpenCode
+- 14 种元数据富化格式（aiproxy、litellm、ollama、vllm、models.dev 等），opt-in 触发
+- v2 提供 /models-discovery-refresh、/models-discovery-console 命令与 agent 工具
+- 凭据经 /connect 管理，仅在内存解析，不写入配置、缓存或日志
 
 ## 适用场景
 
-- 让 OpenCode 自动读取本地 LM Studio/Ollama/vLLM 等服务的模型列表
-- 统一管理多个 OpenAI 兼容提供商的模型接入
-- 为发现的模型补充元数据（限制、工具、模态等）
+- 本地运行 Ollama/LM Studio 等提供商时自动把可用模型注册进 OpenCode
+- 多提供商环境下按过滤器挑选要暴露给 OpenCode 的模型
+- 为发现的模型补充推理/工具/模组等元数据信息
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型接入
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: > Discover models from OpenAI-compatible providers and add them to OpenCode automatically.
 > L12: This plugin queries a provider's model endpoint, applies optional filters, and injects the discovered models into O
 > L22: - Works with any provider that returns an OpenAI-compatible model-list response
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "yuhp/opencode-models-discovery 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "yuhp/opencode-models-discovery 星数(近 15 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 214 --> 240
-    line [216, 218, 219, 220, 222, 226, 227, 229, 230, 232, 233, 234, 238, 237]
+    line [216, 218, 219, 220, 222, 226, 227, 229, 230, 232, 233, 234, 238, 237, 238]
 ```
 
-2026-11-13 216 → 2026-12-12 237（+21）
+2026-11-14 216 → 2026-12-13 238（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ab93259700e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ced6734325fb` · [字段定义](../../DATASET.md)*

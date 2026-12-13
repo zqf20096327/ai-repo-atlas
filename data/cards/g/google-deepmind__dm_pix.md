@@ -46,12 +46,12 @@ PIX 是 DeepMind 维护的基于 JAX 的图像处理库，提供可在 JAX 中�
 ```mermaid
 xychart-beta
     title "google-deepmind/dm_pix 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 452 --> 454
-    line [453, 453]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 451 --> 454
+    line [453, 452]
 ```
 
-2026-11-13 453 → 2026-12-12 453（+0）
+2026-11-14 453 → 2026-12-13 452（-1）
 
 
 ---

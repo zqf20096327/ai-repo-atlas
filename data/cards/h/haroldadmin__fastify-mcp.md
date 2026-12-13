@@ -44,12 +44,12 @@ Node.js 库，以 Fastify 插件形式将 Model Context Protocol 服务器集成
 ```mermaid
 xychart-beta
     title "haroldadmin/fastify-mcp 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-13 27 → 2026-12-12 28（+1）
+2026-11-14 27 → 2026-12-13 28（+1）
 
 
 ---

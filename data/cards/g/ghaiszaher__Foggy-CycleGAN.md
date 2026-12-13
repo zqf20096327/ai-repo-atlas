@@ -40,6 +40,18 @@ Debrecen 大学计算机硕士论文《Simulating Weather Conditions on Digital 
 > L6: This project is the implementation for my Computer Science MSc thesis in the University of Debrecen.
 > L40: As legacy pre-trained models are no longer compatible with newer Keras/Tensorflow versions, I have retrained the mo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ghaiszaher/Foggy-CycleGAN 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 81 --> 83
+    line [82, 82]
+```
+
+2026-12-12 82 → 2026-12-13 82（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `013f2ec9d2d1` · [字段定义](../../DATASET.md)*

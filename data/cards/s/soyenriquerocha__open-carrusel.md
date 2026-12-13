@@ -40,6 +40,18 @@
 > L27: **Open Carrusel takes a different bet.** You chat with Claude — the same model many designers already trust — and i
 > L92: The in-app agent is the **Claude CLI** spawned as a subprocess from `/api/chat` with `--allowedTools Bash WebFetch`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/open-carrusel 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 544 --> 546
+    line [545, 545]
+```
+
+2026-12-12 545 → 2026-12-13 545（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d5294a79b763` · [字段定义](../../DATASET.md)*

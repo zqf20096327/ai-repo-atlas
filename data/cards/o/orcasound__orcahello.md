@@ -46,12 +46,12 @@ Orcasound 维护的水听器网络实时推断系统：从 Puget Sound 水听器
 ```mermaid
 xychart-beta
     title "orcasound/orcahello 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-13 62 → 2026-12-12 62（+0）
+2026-11-14 62 → 2026-12-13 62（+0）
 
 
 ---

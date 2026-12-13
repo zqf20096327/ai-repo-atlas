@@ -45,12 +45,12 @@ TensorFlow 生态的 Python 库，配套 arXiv 论文。通过递归算法分析
 ```mermaid
 xychart-beta
     title "cognizant-ai-labs/autoinit 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-13 30 → 2026-12-12 30（+0）
+2026-11-14 30 → 2026-12-13 30（+0）
 
 
 ---

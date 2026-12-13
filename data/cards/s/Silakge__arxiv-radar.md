@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "Silakge/arxiv-radar 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "Silakge/arxiv-radar 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-13 9 → 2026-12-12 10（+1）
+2026-11-14 10 → 2026-12-13 10（+0）
 
 
 ---

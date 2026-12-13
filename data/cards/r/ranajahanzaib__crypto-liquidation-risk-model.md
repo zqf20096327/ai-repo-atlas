@@ -41,6 +41,18 @@
 > L5: The system ingests public Hydromancer Hyperliquid Reservoir Parquet partitions, validates schemas with DuckDB, build
 > L14: - **Historical-observation API (`crates/api`)**: Rust Axum service exposing `/health`, `/api/v1/history`, `/api/v1/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ranajahanzaib/crypto-liquidation-risk-model 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d2bdc5d2ca7f` · [字段定义](../../DATASET.md)*

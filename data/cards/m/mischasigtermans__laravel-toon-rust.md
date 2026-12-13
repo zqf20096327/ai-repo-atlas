@@ -40,6 +40,18 @@
 > L6: TOON for Laravel for Rust. TOON encodes JSON in about half the tokens, for data you send to an LLM. It passes all 59
 > L15: cargo add laravel-toon-rust
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mischasigtermans/laravel-toon-rust 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bf45c7427767` · [字段定义](../../DATASET.md)*

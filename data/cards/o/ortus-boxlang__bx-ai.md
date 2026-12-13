@@ -47,12 +47,12 @@ Ortus Solutions 维护的 BoxLang AI 库，为运行在 JVM 上的 BoxLang 语�
 ```mermaid
 xychart-beta
     title "ortus-boxlang/bx-ai 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-13 20 → 2026-12-12 21（+1）
+2026-11-14 20 → 2026-12-13 21（+1）
 
 
 ---

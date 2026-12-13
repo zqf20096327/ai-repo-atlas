@@ -47,12 +47,12 @@ relaycheck 是一个 Node.js CLI，通过行为指纹统计检验 LLM API 中转
 ```mermaid
 xychart-beta
     title "YanYunCY/relaycheck 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-13 3 → 2026-12-12 3（+0）
+2026-11-14 3 → 2026-12-13 3（+0）
 
 
 ---

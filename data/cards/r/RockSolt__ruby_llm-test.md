@@ -45,12 +45,12 @@ RubyLLM::Test 是一个 Ruby gem，为使用 RubyLLM 库的应用提供测试打
 ```mermaid
 xychart-beta
     title "RockSolt/ruby_llm-test 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-13 17 → 2026-12-12 17（+0）
+2026-11-14 17 → 2026-12-13 17（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L12: Comparison of 12 open-source shadow AI discovery tools across ten capabilities: endpoint agents and MCP configs, so
 > L14: ✓ supported · ◐ partial · – not covered. As of December 2026. Maintained by reliableagents.org; open a pull request
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ReliableAgent-Tools/shadow-ai 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-12 6 → 2026-12-13 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `be944bedb9ab` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L12: Mucha gente publica "a ver qué pega". Matriz Viralidad es un agente que corre dentro de Claude Code y hace el traba
 > L14:  matriz de 10 columnas , encuentra el patrón que se repite, escribe cinco guiones nuevos con ese patrón y los simul
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/matriz-viralidad 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-12 20 → 2026-12-13 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4c0647cca544` · [字段定义](../../DATASET.md)*

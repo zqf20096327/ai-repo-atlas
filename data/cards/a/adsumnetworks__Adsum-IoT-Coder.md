@@ -45,12 +45,12 @@ Adsum Networks 开发的 VS Code 扩展：在 Espressif ESP-IDF 与 Nordic nRF C
 ```mermaid
 xychart-beta
     title "adsumnetworks/Adsum-IoT-Coder 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-13 27 → 2026-12-12 28（+1）
+2026-11-14 27 → 2026-12-13 28（+1）
 
 
 ---

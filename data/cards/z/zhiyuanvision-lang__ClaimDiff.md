@@ -46,12 +46,12 @@ ClaimDiff 将 AI 编程智能体生成的改动总结与真实 git diff 逐块�
 ```mermaid
 xychart-beta
     title "zhiyuanvision-lang/ClaimDiff 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-12"]
+    x-axis ["2026-12-05", "2026-12-13"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-05 5 → 2026-12-12 5（+0）
+2026-12-05 5 → 2026-12-13 5（+0）
 
 
 ---

@@ -40,6 +40,18 @@ DayDayOS 是 Nous Research 开源的 Hermes Agent 的客户端插件，以 Herme
 > L21: **DayDayOS** 是为 **Hermes Agent**（Nous Research 开源的 AI Agent）打造的日常工作客户端（以 Hermes 插件形式安装，打开浏览器即可使用），直连本机或远程 Hermes 后端
 > L52: - **单聊与群聊协作清晰**：支持单聊流式回复、思考过程与工具调用折叠、审批/澄清交互面板、右侧产物与工作区文件栏，以及 Hermes 原生 Bot Group 多 BOT 群聊（与官方客户端双向同步）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sobadgirl/DayDayOS 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-12 7 → 2026-12-13 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2efa8e5ccded` · [字段定义](../../DATASET.md)*

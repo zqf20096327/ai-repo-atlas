@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "benthecarman/spellbreaker 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 48 --> 65
-    line [49, 64]
+    title "benthecarman/spellbreaker 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 47 --> 75
+    line [49, 64, 73]
 ```
 
-2026-12-10 49 → 2026-12-12 64（+15）
+2026-12-10 49 → 2026-12-13 73（+24）
 
 
 ---

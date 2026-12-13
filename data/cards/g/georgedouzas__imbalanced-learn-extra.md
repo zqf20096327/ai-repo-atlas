@@ -45,12 +45,12 @@ imbalanced-learn-extra 是一个扩展 imbalanced-learn 的 Python 包，收录�
 ```mermaid
 xychart-beta
     title "georgedouzas/imbalanced-learn-extra 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-10", "2026-12-13"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-10 34 → 2026-12-12 34（+0）
+2026-12-10 34 → 2026-12-13 34（+0）
 
 
 ---

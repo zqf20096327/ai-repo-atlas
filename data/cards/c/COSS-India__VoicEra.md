@@ -2,9 +2,9 @@
 
 ⭐ 325 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/COSS-India/VoicEra) · [官网](https://voicera.mintlify.app/docs/guides) · 组织维护
 
-**自托管语音 AI 平台：组合 STT/TTS/LLM 与电话构建语音代理**
+**自托管语音 AI 基础设施：为运营者搭建电话语音代理**
 
-VoicEra 是一个开源的自托管实时语音 AI 基础设施层，面向需要在自有基础设施上部署电话语音代理的运营方，重点支持印度语言与低资源语言。平台将控制面（API、Dashboard、Workers）与实时执行（Runtime）分离，STT、TTS、LLM 与电话服务通过 provider registry 以适配器形式接入，可替换为云 API 或本地模型。README 明确声明平台本身不提供电话账号或 AI 推理，使用者需自备模型与电话服务。
+以 Apache 2.0 许可发布的自托管语音 AI 平台，将 STT、TTS、LLM 与电话服务整合为可部署系统，支持呼入/呼出电话代理与印度语言及低资源语言。平台分离控制面（API/Dashboard/Workers）与实时执行（Runtime），AI 与电话集成通过 provider registry 以稳定接口注册，可替换而不改核心运行时；不提供电话账号或 AI 推理，用户自备模型、电话账户与基础设施。安装需 Docker，脚本一键启动服务栈。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ VoicEra 是一个开源的自托管实时语音 AI 基础设施层，面向需�
 
 ## 能力要点
 
-- STT/TTS/LLM/电话服务商均可通过 provider registry 替换
-- 支持通过可选模型服务器以通用网关暴露自托管模型
-- 控制面与实时执行分离，含 API、Runtime、Dashboard、Workers、存储组件
-- 面向数字公共基础设施设计，Apache 2.0 许可
+- STT/TTS/LLM/电话 provider 均可替换，经 provider registry 注册
+- 自托管设计，通话媒体、转录与录音保留在用户基础设施
+- 可选 model server 将自托管模型经统一网关暴露
+- 集成 Bhashini、AI4Bharat 等印度语言与低资源语言能力
 
 ## 适用场景
 
-- 自托管部署呼入/呼出电话语音代理
-- 为印度语及低资源语言搭建语音 AI 服务
-- 政府、NGO 等需要数据主权与可独立运营的组织部署语音 AI
+- 搭建支持印度语言的呼入/呼出电话语音代理
+- 政府或 NGO 自托管部署数据不出基础设施的语音 AI
+- 结合云端 API 与本地模型构建混合语音代理
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ VoicEra 是一个开源的自托管实时语音 AI 基础设施层，面向需�
 
 ## 证据(README 行号)
 
+> L3: **Open-source infrastructure for self-hosted, real-time voice AI.**
 > L22: VoicEra is an open infrastructure layer that puts those choices back with the operator.
-> L25: - **Provider neutral** — swap STT, TTS, LLM, and telephony providers without rewriting the platform.
-> L83: - **Providers** — interchangeable AI and telephony integrations.
+> L65: You bring the models and telephony account. VoicEra connects them into a deployable system.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "COSS-India/VoicEra 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "COSS-India/VoicEra 星数(近 8 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 317 --> 326
-    line [319, 318, 319, 322, 323, 324, 325]
+    line [319, 318, 319, 322, 323, 324, 325, 325]
 ```
 
-2026-11-13 319 → 2026-12-12 325（+6）
+2026-11-14 319 → 2026-12-13 325（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `72b6173bb4b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `083267ce3c24` · [字段定义](../../DATASET.md)*

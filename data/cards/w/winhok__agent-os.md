@@ -41,6 +41,18 @@
 > L28: - **Two CLI engines:** Configure Claude Code or Codex as each bot's default engine, or choose one when starting a t
 > L46: Feishu events, cards, and attachments are handled in `src/im/`. The session lifecycle, approval state machine, and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "winhok/agent-os 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
+```
+
+2026-12-12 95 → 2026-12-13 95（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `5324bc54b305` · [字段定义](../../DATASET.md)*

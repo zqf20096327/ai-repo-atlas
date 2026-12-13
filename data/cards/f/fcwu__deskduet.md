@@ -2,9 +2,9 @@
 
 ⭐ 4,217 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
 
-**浏览器中的 Ubuntu/Debian 桌面容器，供人与 AI agent 共同操作**
+**容器化 Ubuntu/Debian 桌面，供人和 AI agent 同屏操作**
 
-以 Docker 镜像形式提供 Ubuntu 26.04/24.04 或 Debian 13 桌面（Xfce/GNOME/labwc），用户在浏览器中通过 VNC 或 WebRTC 使用，入口程序为单个 Rust 程序 vncd。设置 AGENT_API=true 后，AI agent 可通过 HTTP API 或 MCP 执行截图、鼠标、键盘与窗口列表操作。另有窗口尺寸自适应、拖拽上传文件、CJK 输入法透传、双向剪贴板、反向代理与子路径部署等桌面功能。旧名 docker-ubuntu-vnc-desktop，6.x 后停止更新。
+把 Ubuntu 或 Debian 桌面（Xfce/GNOME/labwc）放进 Docker 容器，通过浏览器访问，Wayland 版经 WebRTC 传输视频与声音，用户可随时接管鼠标键盘。AI 部分：内置 Agent API 与 MCP 服务器，提供截图、鼠标、键盘、窗口列表及 DevTools 协议浏览器控制等工具，Claude Code 可直接以 MCP 方式接入。支持密码保护、反向代理与子路径部署、CJK 输入、剪贴板同步、supervisor 托管额外程序。旧名 docker-ubuntu-vnc-desktop，6.x 后镜像不再更新。
 
 ## 筛选速览
 
@@ -20,27 +20,39 @@
 
 ## 能力要点
 
-- AGENT_API=true 后提供截图、点击、键入、拖动、窗口列表的 HTTP API 与 MCP 端点
-- Wayland 桌面（labwc/26.04 GNOME）经 WebRTC 提供 H.264 视频与 Opus 声音
-- 宿主机输入法透传输入中日韩文字，桌面无需自带输入法
-- 支持 Caddy/nginx/Cloudflare Tunnel 反向代理与子路径部署
+- MCP 服务器提供 screenshot/click/drag/key/type 等 8 个桌面操作工具
+- Wayland 版以 H.264+Opus 经 WebRTC 传输画面与声音，无需宿主机声卡
+- 同一屏幕人与 agent 共用，所有操作在浏览器中可见
+- 提供 xfce4/gnome/labwc 多种镜像，最低闲置内存约 80 MiB
 
 ## 适用场景
 
-- 在浏览器里远程使用完整的 Ubuntu/Debian 桌面
-- 让 AI agent 通过 MCP 操作桌面完成截图、打开终端、浏览网页等任务
-- 用自然语言让 Claude 检查本地 Web 应用页面是否显示异常
+- 让 Claude 等 agent 在真实桌面里执行浏览器操作并汇报结果
+- 远程通过浏览器访问带声音的 Linux 桌面
+- 给 agent 搭建可观察、可随时接管的计算机操作环境
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: DeskDuet is a Docker image with an Ubuntu or Debian desktop that a person uses in the browser while an AI agent driv
-> L58: - **Agent API and MCP** for AI agents: screenshots, mouse, keyboard and the window list; see Agent API and MCP.
-> L169: With `AGENT_API=true` the container is a desktop for AI agents: they can take screenshots, click, type and list wi
+> L11: Your AI agent works on the same desktop at the same time, through MCP or an HTTP API: screenshots, mouse, keyboard,
+> L62: - **Agent API and MCP**: screenshots, mouse, keyboard, windows and the browser; see Agent API and MCP.
+> L90: |`AGENT_API`|`true`|`false` turns off the screenshot, input, MCP and browser endpoints for AI agents; see Agent API
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fcwu/deskduet 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4216 --> 4218
+    line [4217, 4217]
+```
+
+2026-12-12 4,217 → 2026-12-13 4,217（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a05d211212b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `14d14d2ab7ed` · [字段定义](../../DATASET.md)*

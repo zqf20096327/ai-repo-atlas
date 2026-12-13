@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sesantanajr/hermes-atlas-evolution 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "sesantanajr/hermes-atlas-evolution 星数(近 5 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 3 --> 34
-    line [5, 21, 26, 32]
+    line [5, 21, 26, 32, 32]
 ```
 
-2026-12-07 5 → 2026-12-12 32（+27）
+2026-12-07 5 → 2026-12-13 32（+27）
 
 
 ---

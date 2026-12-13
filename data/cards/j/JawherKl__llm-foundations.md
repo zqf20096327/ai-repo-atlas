@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JawherKl/llm-foundations 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-12"]
+    title "JawherKl/llm-foundations 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-13"]
     y-axis "stars" 46 --> 72
-    line [48, 70]
+    line [48, 70, 70]
 ```
 
-2026-12-07 48 → 2026-12-12 70（+22）
+2026-12-07 48 → 2026-12-13 70（+22）
 
 
 ---

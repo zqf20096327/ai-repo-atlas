@@ -45,13 +45,13 @@ SillyTavern 第三方扩展，用 LLM 对角色卡执行 Score→Rewrite→Analy
 
 ```mermaid
 xychart-beta
-    title "Inktomi93/SillyTavern-CharacterTools 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "Inktomi93/SillyTavern-CharacterTools 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 25 --> 29
-    line [26, 28]
+    line [26, 28, 28]
 ```
 
-2026-11-13 26 → 2026-12-12 28（+2）
+2026-11-14 26 → 2026-12-13 28（+2）
 
 
 ---

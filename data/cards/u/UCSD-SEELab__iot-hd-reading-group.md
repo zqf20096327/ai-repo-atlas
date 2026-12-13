@@ -44,12 +44,12 @@ UCSD SEELab 维护的论文阅读小组仓库：以表格形式收录 AI 会议�
 ```mermaid
 xychart-beta
     title "UCSD-SEELab/iot-hd-reading-group 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-13 38 → 2026-12-12 38（+0）
+2026-11-14 38 → 2026-12-13 38（+0）
 
 
 ---

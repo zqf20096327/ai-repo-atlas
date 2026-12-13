@@ -45,13 +45,13 @@ Remergent Sky 发布的开源权重编码模型（26.4B 总参数/3.4B 激活 Mo
 
 ```mermaid
 xychart-beta
-    title "RemergentSky/ergotamine 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "RemergentSky/ergotamine 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 6 --> 10
-    line [7, 9]
+    line [7, 9, 9]
 ```
 
-2026-12-10 7 → 2026-12-12 9（+2）
+2026-12-10 7 → 2026-12-13 9（+2）
 
 
 ---

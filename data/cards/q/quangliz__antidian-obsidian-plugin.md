@@ -40,6 +40,18 @@ Obsidian 社区插件，将 Google 的 Antigravity agent 接入笔记库：支�
 > L6:  Chat with your notes and let Google's Antigravity agent read, write, and edit them with you.
 > L22: Antidian brings Google's Antigravity agent into Obsidian and gives it careful, reviewable access to your vault. It 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quangliz/antidian-obsidian-plugin 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-12 6 → 2026-12-13 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0a5e57addd2d` · [字段定义](../../DATASET.md)*

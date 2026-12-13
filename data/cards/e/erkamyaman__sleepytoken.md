@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erkamyaman/sleepytoken 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 558 --> 779
-    line [576, 761]
+    title "erkamyaman/sleepytoken 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 537 --> 1008
+    line [576, 761, 969]
 ```
 
-2026-12-10 576 → 2026-12-12 761（+185）
+2026-12-10 576 → 2026-12-13 969（+393）
 
 
 ---

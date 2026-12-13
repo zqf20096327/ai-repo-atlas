@@ -2,9 +2,9 @@
 
 ⭐ 304 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
-**面向 AI 助手的 PoE2 游戏数据引擎：提供 61 个 MCP 工具与 JSON CLI**
+**给 PoE2 玩家与 AI 助手提供游戏数据与构建计算引擎**
 
-以 Python 3.12+ 实现的 Path of Exile 2 数据引擎，暴露 61 个 MCP 工具与 1:1 JSON CLI 命令，供 Claude Code、Cursor、Codex、Cherry Studio 等 AI 客户端调用。核心机制包括：无头 LuaJIT PathOfBuilding-PoE2 守护进程做 DPS 审计、离线 SQLite + FTS5 数据库（769 条 GGG 关键词弹窗、57 条防幻觉规则）、官方 trade2 定价、精确制造概率求解与自校验的掉落过滤器编译器。不要求 POESESSID cookie，使用本地 PoB2 同步与 GGG OAuth 2.1 PKCE；Windows 无需 C 编译器。
+面向 Path of Exile 2 的 Python 引擎，暴露 61 个 MCP 工具与 96 条 CLI 命令，供玩家直接调用或接入 Claude Code/Cursor 等 AI 客户端。核心机制包括：无头 LuaJIT 运行 PathOfBuilding-PoE2 做 DPS 审计、离线 SQLite+FTS5 数据库做机制与词缀查证、官方 trade2 接口做定价与升级排序、制作概率求解器与拾取过滤器编译器。限制：需 Python 3.12+，数据同步依赖 GitHub Actions 滚动发布。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 61 个 MCP 工具与 JSON CLI 双接口，支持多客户端接入
-- 无头 LuaJIT PoB2 守护进程，输出 Pinnacle DPS 审计与升级瓶颈
-- 离线 SQLite + FTS5 数据库含 57 条 PoE2 防幻觉规则与中英双语数据
-- 自校验 .filter 编译器、NeverSink 重样式与双语语音提示
+- 61 个 MCP 工具与 96 条 CLI 命令（--json 输出）
+- 无头 LuaJIT PoB2 守护进程做可持续 DPS 审计与瓶颈诊断
+- 离线 SQLite+FTS5 数据库：918 条 GGG 弹窗、16,443 条词缀层级、中英繁本地化
+- 精确制作概率求解（MDP + Monte Carlo，p50/p80/p95）
 
 ## 适用场景
 
-- 让 AI 助手回答 PoE2 机制、配装与制造概率问题
-- 用 PoB2 权重搜索 trade2 上的真实 DPS 升级装备
-- 批量检索 sleeper 等预设下的高 DPS 高机动 build
-- 生成并校验不崩溃客户端的 PoE2 掉落过滤器
+- 让 Claude Code/Cursor 通过 MCP 查询 PoE2 机制避免幻觉
+- 用 sleeper 预设在 1 秒内筛出被低估的高 DPS 构建
+- 计算制作词条命中概率并评估交易升级的真实 DPS 增益
+- 生成并校验不会崩溃的 PoE2 拾取过滤器
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "lifan-builds/poe2brain 星数(近 12 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 24 --> 313
-    line [48, 91, 121, 151, 173, 192, 213, 229, 237, 252, 282, 289]
+    title "lifan-builds/poe2brain 星数(近 13 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 23 --> 329
+    line [48, 91, 121, 151, 173, 192, 213, 229, 237, 252, 282, 289, 304]
 ```
 
-2026-11-28 48 → 2026-12-12 289（+241）
+2026-11-28 48 → 2026-12-13 304（+256）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f499e06591dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 low · 依据 README sha `375245d2e326` · [字段定义](../../DATASET.md)*

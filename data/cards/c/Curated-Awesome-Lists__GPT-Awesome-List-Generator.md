@@ -45,12 +45,12 @@ Python 程序：输入关键词与描述，从 GitHub、Google Scholar、YouTube
 ```mermaid
 xychart-beta
     title "Curated-Awesome-Lists/GPT-Awesome-List-Generator 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-13 44 → 2026-12-12 44（+0）
+2026-11-14 44 → 2026-12-13 44（+0）
 
 
 ---

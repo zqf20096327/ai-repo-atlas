@@ -2,9 +2,9 @@
 
 ⭐ 651 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
 
-**桌面工作台：统一编排本机编码 CLI、Rust Agent 与屏幕 AI 工具**
+**编排本地编码 CLI 与内置 Rust Agent 的桌面工作台**
 
-基于 Tauri 的 macOS/Windows 桌面应用，把本机已装的 10 款编码 CLI（Claude Code、Codex、Gemini CLI 等）统一调度、支持会话导入与跨 CLI 派工，并内置纯 Rust 的 kivio-agent-sdk 引擎，可用 API Key、中转或本地模型运行工具循环与 32 路并发子代理。屏幕工具含四重翻译模式、系统/离线双 OCR 与 Lens 视觉问答，另有节点自动化、定时任务、论文双语精读等扩展。数据保存在本机，屏幕功能需授予辅助功能与屏幕录制权限。
+Tauri/Rust 构建的 macOS/Windows 桌面应用，把本机已装的 10 款编码 CLI（Claude Code、Codex、OpenCode 等）纳入同一工作台调度，支持跨 CLI 派工、Git Worktree 隔离与行级 Diff 审查；内置纯 Rust Agent 引擎支持 32 路并发子代理、多模型对比与本地模型接入。另含托盘常驻的翻译、截图 OCR、Lens 视觉问答，以及数字员工、IM 消息渠道、自动化画布与论文精读扩展。数据保存在本机，无需注册账号，自带 API Key 或订阅使用。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 自动探测并接入 10 款本机编码 CLI，支持导入原生会话与跨 CLI 派工（内置本机 MCP 服务）
-- 纯 Rust 引擎 kivio-agent-sdk，单进程内工具循环与最高 32 路并发子代理
-- 四重翻译模式（快速/选中/截图 OCR/替换翻译）与 Lens 冻结屏幕视觉问答
-- 类 n8n 可视化自动化画布、定时任务与 Kivio Study 论文双语对照翻译
+- 自动探测并编排 10 款本地编码 CLI，支持导入原生会话续聊
+- 纯 Rust 内置 Agent 引擎，最高 32 路并发子代理，支持本地模型（Ollama/vLLM/LM Studio）
+- 四重翻译模式与系统/离线双 OCR，全局热键调用
+- 13 大 IM 平台消息渠道接入与类 n8n 自动化画布
 
 ## 适用场景
 
-- 在一个界面切换调用本机多款编码 CLI 并互相派工审查
-- 通过 Git Worktree 隔离多代理并行修改并做行级 Diff 审查
-- 全局热键截图翻译或框选屏幕内容提问
-- 论文 PDF 双语对照精读与多格式导出
+- 在一个工作台里切换和编排本机多个编码 CLI 并审查代码改动
+- 用 API Key 或本地模型跑内置 Agent 与子代理
+- 全局热键做屏幕截图翻译与视觉问答
+- 把 Agent 数字员工接入飞书/微信/QQ 等 IM
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` `OCR` `AI 助手` · 领域:效率与自动化
+`编码 Agent` `OCR` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "kivio-app/kivio 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 616 --> 646
-    line [618, 642, 644]
+    title "kivio-app/kivio 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 615 --> 654
+    line [618, 642, 644, 651]
 ```
 
-2026-12-09 618 → 2026-12-12 644（+26）
+2026-12-09 618 → 2026-12-13 651（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `ace1ba944668` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 low · 依据 README sha `8bb8c0306ce5` · [字段定义](../../DATASET.md)*

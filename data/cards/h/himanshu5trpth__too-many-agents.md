@@ -40,6 +40,18 @@
 > L12: Too Many Agents (`/tma`, terminal command `tma`) is a vendor-neutral terminal control plane for orchestrating heter
 > L16: Teams rarely lose control of AI workflows because models write weak prose. Work breaks when five separate tools hol
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "himanshu5trpth/too-many-agents 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-12 4 → 2026-12-13 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `af5f4b0bdc3f` · [字段定义](../../DATASET.md)*

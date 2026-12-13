@@ -44,13 +44,13 @@ Danijar Hafner Dreamer 系列工作最新迭代的 PyTorch 实现，提供 Video
 
 ```mermaid
 xychart-beta
-    title "lucidrains/dreamer4 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    title "lucidrains/dreamer4 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-04", "2026-12-12", "2026-12-13"]
     y-axis "stars" 220 --> 224
-    line [221, 222, 223]
+    line [221, 222, 223, 223]
 ```
 
-2026-11-13 221 → 2026-12-12 223（+2）
+2026-11-14 221 → 2026-12-13 223（+2）
 
 
 ---

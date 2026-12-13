@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/memo-vs-rag 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "FareedKhan-dev/memo-vs-rag 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 4 --> 9
-    line [5, 8]
+    line [5, 8, 8]
 ```
 
-2026-12-10 5 → 2026-12-12 8（+3）
+2026-12-10 5 → 2026-12-13 8（+3）
 
 
 ---

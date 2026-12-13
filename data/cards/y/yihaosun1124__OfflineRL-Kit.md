@@ -4,7 +4,7 @@
 
 **面向研究者的 PyTorch 离线强化学习算法库**
 
-基于纯 PyTorch 的离线强化学习库，面向研究人员，提供 model-free（CQL、TD3+BC、IQL、EDAC 等）与 model-based（MOPO、MOReL、COMBO、RAMBO 等）算法实现，附 D4RL 基准环境上的四种子基准结果。内置基于 Ray 的并行调参、支持 txt/csv/tfevents/json 多格式的日志系统与绘图脚本。组件化结构便于以少量代码构建新算法；使用需先安装 MuJoCo 引擎与 D4RL 数据集环境。
+基于纯 PyTorch 的离线强化学习库，收录 5 种 model-free 算法（CQL、TD3+BC、IQL、EDAC、MCQ）与 6 种 model-based 算法（MOPO、MOReL、COMBO、RAMBO、MOBILE 等），并给出 D4RL 基准上 4 seeds 的复现结果。提供组件化接口供研究者以少量代码构建新算法、基于 Ray 的并行调参，以及支持 .txt/.csv/.tfevents/.json 输出的日志系统与绘图脚本。依赖 MuJoCo 引擎与 D4RL 数据集，以源码安装方式提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实现 11 种离线 RL 算法，覆盖 model-free 与 model-based 两类
-- 基于 Ray 的并行超参数调参支持
-- 日志系统支持 txt/csv/tensorboard/json 多种记录格式
-- 提供 D4RL 基准上 4 seeds 的基准测试结果
+- 收录 11 种 model-free 与 model-based 离线 RL 算法
+- 提供 D4RL 基准 4 seeds 复现结果与详细训练日志
+- 基于 Ray 的并行调参支持
+- 支持 tensorboard 可视化的多格式日志系统
 
 ## 适用场景
 
-- 复现或对比离线 RL 算法在 MuJoCo 任务上的表现
-- 基于库内组件快速搭建自己的离线 RL 算法
-- 用 Ray 并行调参并管理强化学习实验日志
+- 在 MuJoCo/D4RL 环境中训练和评估离线 RL 算法
+- 基于库内组件快速实现新的离线 RL 算法
+- 用 Ray 并行调参与管理实验日志
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "yihaosun1124/OfflineRL-Kit 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13"]
     y-axis "stars" 392 --> 399
     line [393, 394, 395, 396, 398, 398]
 ```
 
-2026-11-13 393 → 2026-12-12 398（+5）
+2026-11-14 393 → 2026-12-13 398（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e0e4c2f5acca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `258eeafa3217` · [字段定义](../../DATASET.md)*

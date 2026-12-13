@@ -2,9 +2,9 @@
 
 ⭐ 214 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/deepset-ai/haystack-core-integrations) · [官网](https://haystack.deepset.ai) · 组织维护
 
-**为 Haystack 框架扩展组件与文档存储的集成包集合**
+**扩展 Haystack 框架能力的官方集成组件包集合**
 
-由 deepset 维护的仓库，收录扩展 Haystack 能力的集成包，类型涵盖 Generator、Embedder、Document Store、Converter、Ranker、Tracer、Tool、Web Search 等；每个集成为独立自包含的包，附带各自的 README 说明安装、用法与支持方式。仓库提供基于 hatch 的开发环境：进入对应集成目录后用 hatch 运行测试套件，由 hatch 建立隔离的 Python 环境；并给出各包在 PyPI 的版本、测试状态与覆盖率清单。
+由 deepset 维护的 Haystack 集成仓库，收录数十个独立 PyPI 包，按类型分为 Document Store、Generator、Embedder、Converter、Tool、Tracer 等类别，覆盖 Elasticsearch、Chroma、Pinecone 等文档存储与多家模型服务的接入组件。每个集成提供各自的安装、使用与支持说明，仓库用 hatch 管理隔离 Python 环境并运行测试套件，附贡献指南与许可证合规清单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录数十个集成包，覆盖文档存储、模型生成器、嵌入器、转换器等类型
-- 每个集成为自包含包，独立维护并各有专属 README
-- 提供 hatch 驱动的隔离 Python 环境与测试套件运行方式
-- 清单标注各包的 PyPI 版本、测试状态与单元/组合覆盖率
+- 数十个 PyPI 独立集成包，按 Document Store/Generator/Embedder/Converter/Tool 等类型分类
+- 维护方 deepset 提供测试状态与覆盖率追踪
+- hatch 设置隔离 Python 环境运行测试套件
+- 列出已归档集成及替代指向（如 google-genai-haystack）
 
 ## 适用场景
 
-- 为 Haystack 管道接入特定文档存储（如 Chroma、Elasticsearch、Pinecone）
-- 为 Haystack 接入不同模型服务商的生成与嵌入组件
-- 参与集成包开发并运行其测试套件
+- 为 Haystack 管道接入向量数据库文档存储
+- 在 Haystack 中调用各模型服务的生成/嵌入组件
+- 为 Haystack 应用添加追踪、评估与工具集成
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L3: This repository contains integrations to extend the capabilities of Haystack. The code in this repo is maintained by
-> L28: |agent-pack-haystack|Agents|PyPI - Version|Test / agent_pack|Coverage badge|Coverage badge|
+> L28: |a2a-haystack|Tool|PyPI - Version|Test / a2a|Coverage badge|Coverage badge|
+> L46: |chroma-haystack|Document Store|PyPI - Version|Test / chroma|Coverage badge|Coverage badge|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "deepset-ai/haystack-core-integrations 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-28", "2026-12-12"]
+    title "deepset-ai/haystack-core-integrations 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-28", "2026-12-12", "2026-12-13"]
     y-axis "stars" 211 --> 215
-    line [212, 213, 214]
+    line [212, 213, 214, 214]
 ```
 
-2026-11-13 212 → 2026-12-12 214（+2）
+2026-11-14 212 → 2026-12-13 214（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `97f8169f6d3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e1ca1abe4523` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ OpenClaw 的 Bitrix24 渠道插件与配套技能：在 Bitrix24 门户自动注
 ```mermaid
 xychart-beta
     title "rsvbitrix/openclaw-bitrix24 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-13 12 → 2026-12-12 12（+0）
+2026-11-14 12 → 2026-12-13 12（+0）
 
 
 ---

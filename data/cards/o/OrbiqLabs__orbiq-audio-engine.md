@@ -41,6 +41,18 @@
 > L9: A C++20/CUDA runtime for `.omoe` quantized Sparse-MoE models. It runs Fish Audio Drama-3, a 35.9B-parameter, 256-exp
 > L21: - **Four ways in.** Python SDK, `orbiq-cli`, an OpenAI-compatible HTTP server, and a C11 shared library.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OrbiqLabs/orbiq-audio-engine 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-12 20 → 2026-12-13 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7ab1f66fbe92` · [字段定义](../../DATASET.md)*

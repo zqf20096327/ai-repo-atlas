@@ -2,15 +2,15 @@
 
 ⭐ 210 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://agent.lmms-lab.com) · 组织维护 · 中文 README
 
-**自主运行的开源 Agent（Ghost Bot）及其本地运行时（The Harness）**
+**驻留本地的自主 agent 框架：事件驱动+记忆+自建技能**
 
-LMMs-Lab 开源的两层产品：The Harness 是一个本地最小运行时，提供四层架构（语言模型按需推理、本地程序与习得技能、零 token 的 Git 行为树反应层、安全层）；Ghost Bot 是运行其上的自主 Agent，带持久身份、记忆、日历、多渠道聊天与桌面/浏览器/工作区环境。模型侧支持托管 API、Ollama 本地模型与 ACP 编码 Agent；桌面端提供 macOS/Windows/Linux 安装包，CLI 需 Python 3.11+，通过 pip/npm/brew 安装。MIT 许可。
+LMMs-Lab 开发的常驻自主 agent 运行框架（Ghost Bot），基于四层架构：语言模型按需推理、本地规则与自测技能零 token 执行、Git 支撑的行为树响应事件、worker 强制安全层。记忆与技能以本地 Markdown 和 Git 文件持久化，可随时切换模型。核心依赖为 Python 3.11 标准库，15 个官方包按需安装，提供桌面应用与 CLI，支持 MCP server、ACP agent 接入 Zed 等编辑器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,38 +20,40 @@ LMMs-Lab 开源的两层产品：The Harness 是一个本地最小运行时，�
 
 ## 能力要点
 
-- 本地 Git 行为树先处理事件，零 token 成本，语言模型仅在需要判断时唤醒
-- 安全边界机制：位置权限、显式授权、每日预算上限、不可信输入隔离
-- 支持托管 API（OpenRouter/OpenAI/Anthropic/DeepSeek/Qwen）、Ollama 本地模型与 ACP 编码 Agent
-- 包化环境（computer/browser/workspace）首次使用时自动安装
+- 事件驱动的本地反应层：已知事件 0 token 触发本地规则与技能
+- 持久记忆与自建技能以本地 Markdown/Git 文件存储
+- 4 项边界守卫：权限、显式审批、日预算上限、桌面即时让渡
+- 可作 MCP server 或 ACP agent，15 个官方包首次使用自动安装
 
 ## 适用场景
 
-- 让自主 Agent 持续处理通知、日历与消息等日常事件
-- 用本地反应规则低成本自动执行重复性任务
-- 把本地 GPU 上的模型接入统一 Agent 运行时
+- 让 agent 驻留本地自动处理仓库、桌面与消息事件
+- 复用 Claude Code/Codex 已登录账号驱动 agent 而无需 API key
+- 以 MCP/ACP 方式把 agent 接入编辑器与其他应用
+- 维护跨会话的个人记忆与日历自动化
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `浏览器自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: Most agents wait for a prompt, run on a fixed cron script, or drown you in approval dialogs. **The Harness** is a m
-> L30: - **Any model, any coding agent.** Use hosted model APIs (OpenRouter, OpenAI, Anthropic, DeepSeek, Qwen), local mod
+> L16:  Ghost Bot on The Harness : persistent memory, self-built skills, and local automation with Claude Code , Codex , o
+> L64: Ghost Bot runs on The Harness's four-layer architecture. A shared `tick` coordinates the four layers without callin
+> L97: the-harness mcp             # run The Harness as an MCP server
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EvolvingLMMs-Lab/the-harness 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 192 --> 210
-    line [193, 209]
+    title "EvolvingLMMs-Lab/the-harness 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 192 --> 211
+    line [193, 209, 210]
 ```
 
-2026-12-10 193 → 2026-12-12 209（+16）
+2026-12-10 193 → 2026-12-13 210（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `5d166deff741` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `892fce00da9b` · [字段定义](../../DATASET.md)*

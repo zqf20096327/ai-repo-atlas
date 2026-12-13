@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bodepudimuneendra-netizen/ConsciousDB 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-03", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 54 --> 59
-    line [55, 56, 57, 58, 58]
+    title "bodepudimuneendra-netizen/ConsciousDB 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 55 --> 59
+    line [56, 57, 58, 58]
 ```
 
-2026-11-13 55 → 2026-12-12 58（+3）
+2026-11-14 56 → 2026-12-13 58（+2）
 
 
 ---

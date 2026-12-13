@@ -41,6 +41,18 @@
 > L45: 2. **Works in your folder** with real tools — `list_files`, `read_file`, `search`, `edit_file`, `write_file`, `appe
 > L73: ### 🧠 Backends — Ollama + llama.cpp, managed for you
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cod3rx/fxDEV 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-12 5 → 2026-12-13 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a6a2c641b47e` · [字段定义](../../DATASET.md)*

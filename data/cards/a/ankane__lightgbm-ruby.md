@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ankane/lightgbm-ruby 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "ankane/lightgbm-ruby 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 84 --> 87
-    line [85, 86]
+    line [85, 86, 86]
 ```
 
-2026-11-13 85 → 2026-12-12 86（+1）
+2026-11-14 85 → 2026-12-13 86（+1）
 
 
 ---

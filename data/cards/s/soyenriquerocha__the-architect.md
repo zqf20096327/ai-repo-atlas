@@ -41,6 +41,18 @@
 > L12:  Claude Code Plugin
 > L56: **Prerequisites:** Claude Code and a Claude subscription. Nothing else.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/the-architect 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 599 --> 602
+    line [600, 601]
+```
+
+2026-12-12 600 → 2026-12-13 601（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1d55adb231b9` · [字段定义](../../DATASET.md)*

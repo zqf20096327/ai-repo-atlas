@@ -41,6 +41,18 @@
 > L33: Dimensional is the open-source operating system for general robotics. We are a runtime, SDK, and operating system t
 > L178: The `dimos` CLI manages the full lifecycle — run blueprints, inspect state, interact with agents, and call skills 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dimensionalOS/dimos 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4814 --> 4827
+    line [4815, 4826]
+```
+
+2026-12-12 4,815 → 2026-12-13 4,826（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e236cc38cdb4` · [字段定义](../../DATASET.md)*

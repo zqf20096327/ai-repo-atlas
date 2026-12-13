@@ -2,9 +2,9 @@
 
 ⭐ 459 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/caipe-io/ai-platform-engineering) · [官网](https://caipe.io) · 组织维护
 
-**面向团队的开源 AI 平台：构建、治理与运营 Agent 及工作流**
+**构建/治理/运营 AI agent 与工作流的开源平台**
 
-CAIPE 是用于构建、部署和管理 AI agent 与工作流的平台：为 agent 提供工具与知识、控制其访问权限、查看其运行情况。团队可通过 Web、Slack、Webex 或 CLI 使用这些 agent。README 内容以项目介绍与社区协作信息为主，包含每周社区会议（每周一）、Slack 频道、贡献指南（fork/分支/PR 流程）、OpenSSF Baseline Level 1 认证，许可证为 Apache-2.0。安装运行细节未在本 README 中展开，指引指向 caipe.io 与 Getting Started 文档。
+CAIPE 是一个用于构建、部署与管理 AI agent 及工作流的平台：为 agent 提供工具与知识、控制其访问权限，并观察其运行情况；团队可通过 Web、Slack、Webex 或 CLI 使用。README 给出社区例会（每周一 Zoom）、贡献流程（fork/branch/PR）、Apache-2.0 许可与 OpenSSF Baseline Level 1 信息，具体安装步骤指向 caipe.io 的 Getting Started 页面。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ CAIPE 是用于构建、部署和管理 AI agent 与工作流的平台：为 age
 
 ## 能力要点
 
-- 支持从 Web、Slack、Webex、CLI 使用 agent
-- 提供 agent 访问控制与运行可见性
-- OpenSSF Baseline Level 1 认证，Apache-2.0 许可
-- 每周一社区例会与公共日历
+- 支持 Web、Slack、Webex、CLI 多渠道使用 agent
+- 提供 agent 访问控制与运行可观测能力
+- Apache-2.0 许可，通过 OpenSSF Baseline Level 1
+- 每周固定社区例会与公开路线图
 
 ## 适用场景
 
-- 为团队搭建和管理 AI agent 与工作流
-- 通过 Slack/Webex/CLI 在协作工具中调用 agent
+- 为团队构建和部署内部 AI agent 与工作流
 - 对 agent 的工具访问权限做治理管控
+- 从 Slack/Webex/CLI 调用团队 agent
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # CAIPE: An Open-Source Platform for AI Agents
-> L12: **CAIPE** (pronounced *cape*) is a platform for building, deploying, and managing AI agents and workflows. Give age
+> L13: **CAIPE** (pronounced *cape*) is a platform for building, deploying, and managing AI agents and workflows. Give age
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "caipe-io/ai-platform-engineering 星数(近 15 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
     y-axis "stars" 441 --> 460
     line [442, 444, 445, 446, 448, 451, 452, 453, 454, 455, 456, 455, 458, 459, 459]
 ```
 
-2026-11-13 442 → 2026-12-12 459（+17）
+2026-11-14 442 → 2026-12-13 459（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `07d86a32da97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `752989c36287` · [字段定义](../../DATASET.md)*

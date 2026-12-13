@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kainotomic/agent-chief-of-staff 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-07", "2026-12-12"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 8, 9, 9]
+    title "Kainotomic/agent-chief-of-staff 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-07", "2026-12-13"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9, 9]
 ```
 
-2026-11-13 5 → 2026-12-12 9（+4）
+2026-11-14 6 → 2026-12-13 9（+3）
 
 
 ---

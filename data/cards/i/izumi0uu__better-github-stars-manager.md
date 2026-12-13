@@ -2,9 +2,9 @@
 
 ⭐ 273 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
 
-**管理 GitHub Stars 的 Chrome 扩展：搜索、标签、笔记与筛选**
+**GitHub Stars 页面内的标签笔记筛选管理扩展**
 
-基于 Manifest V3 的浏览器扩展，直接挂载在 GitHub Stars 页面：搜索仓库名/描述/topics/笔记，按语言、标签、收藏、Archived 等组合筛选，支持自定义标签、本地笔记、Auto Tags、面板列布局自定义与虚拟化渲染（可处理几千条记录）。可选功能包括 Watch 通知工作区、Following 动态、For You 本地确定性推荐、Secret Gist 同步，以及 Cubby AI 助手（总结资料库、比较项目、提出标签建议，写入前需用户 Apply）。数据默认存本地 IndexedDB，需配置 GitHub Classic PAT。
+Chrome MV3 浏览器扩展，挂载在 GitHub Stars 页面，提供搜索（仓库名、描述、topics、私人笔记）、组合筛选（语言/标签/owner）、排序、自定义标签与笔记、面板布局自定义与虚拟化渲染。核心数据存于浏览器本地 IndexedDB，通过 GitHub Classic PAT 同步；可选启用 Watch 通知、Following 动态、For You 本地确定性排序推荐与 Secret Gist 笔记同步。Cubby AI 助手为可选功能，负责总结资料库、比较项目、给出标签建议并经用户确认后写入。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Stars 页面内搜索、组合筛选、标签/笔记/Auto Tags 与自定义列布局
-- 虚拟化渲染支持几百到几千条记录，增量 Sync 与 Full Sync
-- Cubby AI 助手：只读分析后经用户 Review/Apply 才写入标签
-- 本地优先：无后端/代理/遥测，Token 加密存 chrome.storage.local
+- Stars 页面内搜索、组合筛选、排序与虚拟化列表
+- 自定义标签、私人笔记与基于 topics 的 Auto Tags
+- 可选 Watch/Following/For You/Secret Gist 同步工作区
+- 可选 Cubby AI：资料库总结、项目比较与标签建议（写入需用户确认）
 
 ## 适用场景
 
-- star 数量多到记不住时，搜索和筛选找到收藏的项目
-- 给收藏的仓库打标签、写笔记并同步到 Secret Gist
-- 在一个页面查看关注的人 star 了什么、获取仓库推荐
-- 让 AI 助手归纳资料库并给出标签建议后再确认应用
+- 整理几千条 star 记录并找回遗忘的项目
+- 用标签和笔记维护个人收藏面板
+- 通过 Gist 在多浏览器间同步收藏笔记
+- 让 AI 助手帮忙归纳和给收藏打标签
 
 ## 场景标签
 
@@ -38,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L146: ### 让 Cubby 帮你整理 stars 仓库 Cubby 正在工作
-> L185: Better GitHub Stars Manager 是 Stars 页面的增强层，不是另一个平台：
+> L9: 直接在 GitHub Stars 页面搜索、筛选、添加标签和笔记。需要时再启用 Watch、Following、For You、Secret Gist 同步和 Cubby AI等功能。
+> L154: - **整理标签**：提出有依据的标签建议；全库 **Organize** 会先完成只读分析，再交给你 Review
+> L174: |Cubby 对话、恢复记录和产物|IndexedDB|你配置的 AI 服务|可选|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "izumi0uu/better-github-stars-manager 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12"]
-    y-axis "stars" 252 --> 268
-    line [253, 254, 255, 258, 259, 260, 261, 262, 264, 265, 267]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 253 --> 274
+    line [254, 255, 258, 259, 260, 261, 262, 264, 265, 267, 273]
 ```
 
-2026-11-13 253 → 2026-12-12 267（+14）
+2026-11-14 254 → 2026-12-13 273（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9616a8a20836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a35ed8ddbce9` · [字段定义](../../DATASET.md)*

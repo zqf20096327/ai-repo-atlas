@@ -2,9 +2,9 @@
 
 ⭐ 234 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 组织维护
 
-**AI4AI 领域论文策展清单：约3000篇基准/框架/模型研究**
+**AI4AI（AI 改进 AI）领域论文与资源策展清单：3046 篇论文+动态排名**
 
-每周更新的 AI-for-AI 主题论文聚合仓库：围绕长时程 agent、agent harness、递归自我改进等方向收录约 3000 篇论文，按 Benchmarks、Harness Design、Model Design 三类组织，并附随维护者更新刷新的引用排名（基于 Semantic Scholar 与 OpenAlex）、GitHub star 数据和每周 Top 10 新闻精选。仓库本身含一份 223 篇论文的综述及其项目站点，条目标注引用数与代码链接，声明排名仅为发现辅助而非质量评分。
+围绕 AI-for-AI 主题的 awesome 清单，由配套综述（23 作者、7 机构、223 篇论文）支撑，按 Benchmarks、Harness Design、Model Design 三类组织 3046 条论文记录（1300 基准、1779 harness 研究、831 模型研究）。每周更新：来源可核验的新闻选编、基于 Semantic Scholar/OpenAlex 的引用排名与 GitHub star 排名（标题核验后写入）。README 声明排名仅为发现工具而非质量评分；部分记录缺引用核验或无法刷新。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 收录约 3000 篇论文，按基准/harness/模型设计三类组织
-- 引用排名基于 Semantic Scholar 与 OpenAlex，定期刷新并做标题核验
-- 每周 Top 10 新闻精选，仅引用一手来源
-- 附 223 篇论文的 AI4AI 综述与项目站点
+- 3046 篇论文按 Benchmarks/Harness Design/Model Design 三类组织，完整列表在 catalog/ 目录
+- 基于 Semantic Scholar 与 OpenAlex 的引用排名与 GitHub star 排名，定期快照并做标题核验
+- 每周来源可核验的新闻选编，仅引用一手来源并保留发布方署名
+- 收录工程博客一手来源（Anthropic、OpenAI、Cognition 等 harness 设计实践）
 
 ## 适用场景
 
-- 追踪 AI 研究自动化与递归自我改进方向的新论文
-- 查找 agent 基准与 harness 相关工作的引用排名
-- 实验室组会选读每周 AI4AI 领域动态
+- 查找 AI 自动化研究/递归自我改进方向的论文与基准
+- 跟踪 agent harness 设计的一手工程实践
+- 按引用与 star 排名发现该领域活跃的开源项目
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L14:  Living catalog: 2998 papers · 1285 benchmarks · 1745 harness studies · 825 model studies Collections overlap. The 
-> L61: > Last complete citation snapshot: **2026-10-17**, using Semantic Scholar and OpenAlex. Rankings are discovery aids
-> L9:  AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement
+> L14:  Living catalog: 3046 papers · 1300 benchmarks · 1779 harness studies · 831 model studies Collections overlap. The 
+> L32:  From long-horizon agents to recursive self-improvement across Benchmarks, Harness Design, and Model Design.
+> L42: 5. **Browse the collections →** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this p
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "KaiWU5/Awesome-AI4AI 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    title "KaiWU5/Awesome-AI4AI 星数(近 15 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 220 --> 235
-    line [221, 222, 223, 224, 225, 226, 227, 226, 227, 228, 229, 230, 232, 234]
+    line [221, 222, 223, 224, 225, 226, 227, 226, 227, 228, 229, 230, 232, 234, 234]
 ```
 
-2026-11-13 221 → 2026-12-12 234（+13）
+2026-11-14 221 → 2026-12-13 234（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7fc1ce290c93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `657b74a5bfff` · [字段定义](../../DATASET.md)*

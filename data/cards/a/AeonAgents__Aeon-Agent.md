@@ -40,6 +40,18 @@
 > L5: An open-source personal AI agent built around four ideas: **continuity** (work survives restarts and, later, moves b
 > L17: - Model providers: K-EXAONE 2.5 via the official EXAONE API Platform, Ollama, llama.cpp server, any OpenAI-compatib
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AeonAgents/Aeon-Agent 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cb76447c16a9` · [字段定义](../../DATASET.md)*

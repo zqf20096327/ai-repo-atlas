@@ -41,6 +41,18 @@
 > L59: > The LLM analyzes the user's request, selects the appropriate MCP tool, and the AWX MCP server calls the AWX REST 
 > L77: |145 tools across 20 AWX domains|Inspect inventories, jobs, workflows, projects, RBAC, and system state from one MC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lycorp-jp/awx-mcp 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `c4f7804ccde8` · [字段定义](../../DATASET.md)*

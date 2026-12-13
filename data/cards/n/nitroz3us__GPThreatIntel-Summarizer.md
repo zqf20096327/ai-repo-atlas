@@ -45,12 +45,12 @@ Python 编写的 CTI 报告摘要工具：通过 BeautifulSoup 与 pdfplumber �
 ```mermaid
 xychart-beta
     title "nitroz3us/GPThreatIntel-Summarizer 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-13 21 → 2026-12-12 21（+0）
+2026-11-14 21 → 2026-12-13 21（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "roborick/hermes-vault-memory 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 20 --> 26
-    line [21, 25]
+    title "roborick/hermes-vault-memory 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 20 --> 29
+    line [21, 25, 28]
 ```
 
-2026-12-10 21 → 2026-12-12 25（+4）
+2026-12-10 21 → 2026-12-13 28（+7）
 
 
 ---

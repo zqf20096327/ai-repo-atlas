@@ -40,6 +40,18 @@
 > L3: > Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.
 > L14: |`@djsk/discord-mcp`|`discord-mcp` MCP server (stdio and Streamable HTTP), and a library to host it|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "otnc/discord-mcp-cli 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 32 --> 76
+    line [35, 73]
+```
+
+2026-12-12 35 → 2026-12-13 73（+38）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2850304bf903` · [字段定义](../../DATASET.md)*

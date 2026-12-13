@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "KRLabsOrg/verbatim-rag 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 208 --> 211
-    line [209, 210, 210]
+    title "KRLabsOrg/verbatim-rag 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 209 --> 211
+    line [210, 210]
 ```
 
-2026-11-13 209 → 2026-12-12 210（+1）
+2026-11-14 210 → 2026-12-13 210（+0）
 
 
 ---

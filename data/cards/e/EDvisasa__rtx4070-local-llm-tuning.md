@@ -41,6 +41,18 @@
 > L26: ├── AGENTS.md                  # 四引擎完整部署规范、硬件调优铁律与全量基准表
 > L32: 1. **安装对应上游引擎**：各引擎目录（`strata/`、`polystrata/`、`kvmem-poly/`、`llama-main/`）请先从各自官方仓库获取程序本体，再将本仓库对应路径下的 `.bat` 与 `.js
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EDvisasa/rtx4070-local-llm-tuning 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `414384155d97` · [字段定义](../../DATASET.md)*

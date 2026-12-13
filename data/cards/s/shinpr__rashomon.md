@@ -45,12 +45,12 @@ Rashomon 是一个 Claude Code 插件（Codex 侧仅含 prompt-optimization）�
 ```mermaid
 xychart-beta
     title "shinpr/rashomon 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-13 21 → 2026-12-12 21（+0）
+2026-11-14 21 → 2026-12-13 21（+0）
 
 
 ---

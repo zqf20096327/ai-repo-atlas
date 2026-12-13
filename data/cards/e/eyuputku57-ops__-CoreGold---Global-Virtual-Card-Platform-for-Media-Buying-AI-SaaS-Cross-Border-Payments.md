@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eyuputku57-ops/-CoreGold---Global-Virtual-Card-Platform-for-Media-Buying-AI-SaaS-Cross-Border-Payments 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "eyuputku57-ops/-CoreGold---Global-Virtual-Card-Platform-for-Media-Buying-AI-SaaS-Cross-Border-Payments 星数(近 9 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
     y-axis "stars" 114 --> 134
-    line [119, 118, 115, 117, 119, 120, 127, 133, 130, 130]
+    line [118, 115, 117, 119, 120, 127, 133, 130, 131]
 ```
 
-2026-11-13 119 → 2026-12-12 130（+11）
+2026-11-14 118 → 2026-12-13 131（+13）
 
 
 ---

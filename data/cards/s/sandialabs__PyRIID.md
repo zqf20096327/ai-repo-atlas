@@ -40,6 +40,18 @@ Python 包，为基于机器学习的放射性同位素相关检测、识别与�
 > L6: PyRIID is a Python package providing modeling and data synthesis utilities for machine learning-based research and d
 > L123: 6. Alan Van Omen, Tyler Morrow, et al., *"Multilabel Proportion Prediction and Out-of-distribution Detection on Ga
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sandialabs/PyRIID 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-12 18 → 2026-12-13 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ce39394d6a1c` · [字段定义](../../DATASET.md)*

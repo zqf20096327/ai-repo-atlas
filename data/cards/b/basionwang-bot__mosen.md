@@ -41,6 +41,18 @@ Mosen 是覆盖 Web、桌面（macOS/Windows/Linux）、移动（iOS/Android）�
 > L31: 每一位 Mosen 伙伴都拥有连续统一的身份、一台真实可持续工作的电脑、人类随时可审阅编辑的 Markdown 长期记忆、定时例行任务（Routines）以及严格可控的三级审批边界（`Ask` · `Auto` · `Never`
 > L36: - **核心框架半开源（Open-Core · Apache-2.0）**：把最硬核的**安卓免 Root 电话终端**、**提供商中立沙箱框架与安全守卫**、**跨端 60fps 灵动表情引擎**、**端侧节点安全桥接 SDK*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "basionwang-bot/mosen 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
+```
+
+2026-12-12 4 → 2026-12-13 9（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5eafbd7e31e9` · [字段定义](../../DATASET.md)*

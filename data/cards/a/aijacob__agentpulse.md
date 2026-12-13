@@ -42,6 +42,18 @@
 > L32: AgentPulse records each execution as a **trace**: a tree of agent, LLM, tool, retrieval and HTTP spans with inputs,
 > L47: |🔍 **Agent tracing**|Every run as a hierarchical timeline (waterfall) of agent, LLM, tool, function, retrieval and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aijacob/agentpulse 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `98fae5bd58d2` · [字段定义](../../DATASET.md)*

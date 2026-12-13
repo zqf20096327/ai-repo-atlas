@@ -42,6 +42,18 @@
 > L78: |`TestOAIAzureRelease`|Long-running reliability test for OpenAI/Azure providers. Catches HTTP client lifecycle regr
 > L81: |`TestMCPRelease`|Long-running reliability test for MCP endpoints. Continuously polls `/v1/mcp/tools` and verifies 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BerriAI/litellm-observatory 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ae7d6013fabc` · [字段定义](../../DATASET.md)*

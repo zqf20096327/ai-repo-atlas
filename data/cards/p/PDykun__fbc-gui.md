@@ -42,6 +42,18 @@
 > L31: **FBC GUI** is a fast, native desktop studio (**macOS Apple Silicon & Intel**, **Windows x64 & ARM64**) plus a **Qt
 > L108: |**Spoiler-free AI X-Ray Glossary & Word Wise** (embed + native Kindle `XRAY.entities.*.asc`)|✅ LLM / offline + Ki
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PDykun/fbc-gui 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 6
+    line [5, 4]
+```
+
+2026-12-12 5 → 2026-12-13 4（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `24285237d7f1` · [字段定义](../../DATASET.md)*

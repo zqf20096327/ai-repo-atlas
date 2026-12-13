@@ -44,13 +44,13 @@ PyTorch 实现的 Transfusion 论文（MetaAI，"Predict the Next Token and Diff
 
 ```mermaid
 xychart-beta
-    title "lucidrains/transfusion-pytorch 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-12"]
+    title "lucidrains/transfusion-pytorch 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-12", "2026-12-13"]
     y-axis "stars" 1411 --> 1415
-    line [1413, 1414, 1412, 1413, 1414]
+    line [1413, 1414, 1412, 1413, 1414, 1414]
 ```
 
-2026-11-13 1,413 → 2026-12-12 1,414（+1）
+2026-11-14 1,413 → 2026-12-13 1,414（+1）
 
 
 ---

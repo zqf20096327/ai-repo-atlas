@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/agent-framework-durable-extension 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
+    title "microsoft/agent-framework-durable-extension 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 24 --> 28
-    line [25, 26, 27, 26, 27]
+    line [25, 26, 27, 26, 27, 27]
 ```
 
-2026-11-13 25 → 2026-12-12 27（+2）
+2026-11-14 25 → 2026-12-13 27（+2）
 
 
 ---

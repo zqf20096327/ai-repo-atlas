@@ -2,9 +2,9 @@
 
 ⭐ 248 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-extension) · [官网](https://anythingllm.com) · 组织维护
 
-**AnythingLLM 的浏览器伴侣扩展：在任意网页侧边栏对话**
+**连接 AnythingLLM 的浏览器伴侣扩展：与任意页面对话**
 
-面向 AnythingLLM（Desktop/Docker/Cloud，1.20.0+ 实例）的浏览器伴侣扩展：把当前标签页一键作为上下文对话，支持 @ 引用其他打开的标签页、右键对选中文本执行 Ask/Summarize/Explain/Rewrite 等操作、拖拽或粘贴附件、麦克风语音输入、面板内 Agent 工具调用审批，聊天线程同步回 AnythingLLM 工作区。可从 Chrome Web Store 安装，或用 Node.js 18+ 与 Yarn 自行构建后加载到 Chrome。
+AnythingLLM 的浏览器伴侣扩展，将当前标签页内容一键作为上下文与 AnythingLLM 实例对话：可用 @ 引入多个打开的标签页，提供划词右键操作（Ask/Summarize/Explain/Rewrite/纠错）、文件与图片拖拽附件、麦克风语音输入、面板内 Agent 工具调用审批，聊天以线程形式同步保存到工作区。需运行 1.20.0 以上版本的 AnythingLLM 实例（Desktop/Docker/Cloud 均可），通过 Chrome Web Store 安装或自行构建，支持 Chrome 与 Firefox 140+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 当前标签页一键作为上下文，@ 可引入其他打开的标签页
-- 右键选中文字执行 Ask/Summarize/Explain/Rewrite/纠错
-- 聊天线程自动同步保存到 AnythingLLM 工作区
-- 数据只发送到用户连接的 AnythingLLM 实例
+- 当前标签页一键作为上下文，@ 引入其他打开的标签页
+- 划词右键操作：Ask、Summarize、Explain、Rewrite、拼写语法修正
+- 面板内 Agent：审批工具调用、查看图表/文件/定时任务
+- 聊天线程同步至 AnythingLLM 工作区，可继续对话
 
 ## 适用场景
 
-- 边浏览网页边向自己的 AnythingLLM 工作区提问
-- 选中网页文字后直接调用 AI 总结或改写
-- 把网页或整页内容存入 AnythingLLM 工作区
+- 在浏览器里针对当前网页提问、总结或改写文本
+- 把网页或选区发送/嵌入到 AnythingLLM 工作区
+- 通过语音输入和文件附件与自己的 AnythingLLM 实例对话
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5:  Chat with any page using AnythingLLM from your browser.
 > L14: > The companion needs a running AnythingLLM instance, version **1.20.0 or newer**. Desktop, Docker, and Cloud insta
-> L71: - AnythingLLM: the all-in-one AI app this extension connects to
+> L18: - **Chat with any page.** The tab you're on is one click away as context.
+> L22: - **Agents in the panel.** Approve tool calls, answer clarifying questions, and see charts, files, and scheduled jo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Mintplex-Labs/anythingllm-extension 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 235 --> 247
-    line [236, 237, 238, 239, 240, 242, 243, 242, 243, 244, 243, 244, 246, 246]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 235 --> 249
+    line [236, 237, 238, 239, 240, 242, 243, 242, 243, 244, 243, 244, 246, 248]
 ```
 
-2026-11-13 236 → 2026-12-12 246（+10）
+2026-11-14 236 → 2026-12-13 248（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ed517d500804` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `797493faa760` · [字段定义](../../DATASET.md)*

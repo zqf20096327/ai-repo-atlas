@@ -41,6 +41,18 @@ Orion 从头戴式立体相机的左右视频中追踪佩戴者双手，输入�
 > L24: 2. **Joint model.** Reads the left and right crop of a hand together, lines the two views up in 3D using the camera
 > L35: Python 3.10 or newer and PyTorch 2.1 or newer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abundance-company/orion 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 22
+    line [18, 21]
+```
+
+2026-12-12 18 → 2026-12-13 21（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a7c95f617ad3` · [字段定义](../../DATASET.md)*

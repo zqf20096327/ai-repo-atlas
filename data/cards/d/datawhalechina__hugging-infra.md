@@ -45,13 +45,13 @@ Datawhale 出品的中文/英文双语教程「模型之下」，讲解大模型
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/hugging-infra 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 852 --> 855
-    line [853, 854]
+    title "datawhalechina/hugging-infra 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 852 --> 856
+    line [853, 854, 855]
 ```
 
-2026-12-10 853 → 2026-12-12 854（+1）
+2026-12-10 853 → 2026-12-13 855（+2）
 
 
 ---

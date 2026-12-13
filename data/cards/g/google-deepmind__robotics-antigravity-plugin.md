@@ -2,9 +2,9 @@
 
 ⭐ 561 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
 
-**Google Antigravity 机器人插件：让 agent 编写控制并在仿真与真机上运行**
+**为 Google Antigravity 提供机器人仿真与实机操作的技能插件**
 
-Google DeepMind 维护的 Google Antigravity 机器人技能插件：agent 可在 MuJoCo 仿真中编写并测试机器人控制器，再将同一代码运行于真实机械臂（如 I2RT YAM Pro、LeRobot SO-101、Franka Research 3），也可仅用仿真无需硬件。插件统一提供感知、规划、控制、sim2real、MuJoCo Studio 与机器人 bring-up 能力；调用 Gemini 感知模型的技能需设置 GEMINI_API_KEY。支持从 Marketplace、GitHub 插件安装或 npx 按需安装技能，真实机器人操作附有安全警告。
+Google DeepMind 发布的机器人技能插件，将空间推理、多模态感知与代码生成接入机器人实时控制回路：agent 编写控制器代码，在 MuJoCo 仿真中测试，并可在真实机械臂上运行同一代码；也可仅用仿真、无需机器人硬件。通过 agy plugin install、git clone 手动复制或 npx skills add 三种方式安装，含七个 MuJoCo API 技能；调用 Gemini 感知模型的技能需设置 GEMINI_API_KEY。
 
 ## 筛选速览
 
@@ -21,38 +21,38 @@ Google DeepMind 维护的 Google Antigravity 机器人技能插件：agent 可�
 ## 能力要点
 
 - 同一控制器代码可在 MuJoCo 仿真与真实机械臂上运行
-- 覆盖感知、规划、控制、sim2real、MuJoCo Studio 与 bring-up 的统一机器人插件
-- 含 7 个 MuJoCo API 技能（mujoco-python、rendering、studio 等）
-- 支持仅仿真工作流，无需机器人硬件
+- 支持纯仿真工作流，无需机器人硬件
+- 含七个 MuJoCo API 技能（python/spec-editing/rendering 等）
+- 覆盖感知、规划、控制、sim2real 与机器人 bring-up
 
 ## 适用场景
 
-- 让 Antigravity agent 在 MuJoCo 中生成并测试机器人任务仿真
-- 把仿真中验证的控制器部署到真实机械臂执行抓取分拣
-- 快速完成真实机械臂的 bring-up 与操作演示
+- 在 MuJoCo 中生成并测试机器人操作任务的仿真
+- 为真实机械臂做快速硬件 bring-up 与闭环控制
+- 用自然语言描述任务并让 agent 生成控制代码
 
 ## 场景标签
 
- · 领域:机器人/仿真
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: The Robotics plugin brings frontier spatial reasoning, multimodal perception,
-> L62:     agy plugin install https://github.com/google-deepmind/robotics-antigravity-plugin
-> L114:     └── robotics/                # Unified robotics plugin (perception, planning, control, sim2real, MuJoCo Studio
+> L10: The Robotics plugin brings frontier spatial reasoning, multimodal perception,
+> L63: 2. Install the plugin directly from GitHub, or clone it into your local plugins
+> L120:     └── robotics/                # Unified robotics plugin (perception, planning, control, sim2real, MuJoCo Studio
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/robotics-antigravity-plugin 星数(近 21 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 0 --> 614
-    line [18, 65, 131, 170, 194, 215, 244, 287, 380, 416, 423, 441, 474, 498, 507, 515, 519, 523, 535, 547, 560]
+    title "google-deepmind/robotics-antigravity-plugin 星数(近 22 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 0 --> 615
+    line [18, 65, 131, 170, 194, 215, 244, 287, 380, 416, 423, 441, 474, 498, 507, 515, 519, 523, 535, 547, 560, 561]
 ```
 
-2026-11-18 18 → 2026-12-12 560（+542）
+2026-11-18 18 → 2026-12-13 561（+543）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e50a615c2958` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b526301ffa66` · [字段定义](../../DATASET.md)*

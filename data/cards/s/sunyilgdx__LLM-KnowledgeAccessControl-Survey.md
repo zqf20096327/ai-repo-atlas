@@ -41,6 +41,18 @@
 > L15: > **TL;DR** — Enterprise LLMs must answer differently for different people. Retrofitting "who may see what" onto a 
 > L68: Every study the survey cites in §4, in citation order: **113 citations** resolving to **103 unique papers**, groupe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sunyilgdx/LLM-KnowledgeAccessControl-Survey 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-12 6 → 2026-12-13 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `778a21ff42a0` · [字段定义](../../DATASET.md)*

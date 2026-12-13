@@ -40,6 +40,18 @@
 > L3: A TUI plugin for OpenCode that offers `/enhance`. It rewrites a rough draft into a clearer, more specific prompt and
 > L13: - A configured provider and model. By default the open session's model is used; from the home screen, the currently
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thinakaranmanokaran/opencode_prompt_enhancer 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-12 5 → 2026-12-13 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `70112ade80cc` · [字段定义](../../DATASET.md)*

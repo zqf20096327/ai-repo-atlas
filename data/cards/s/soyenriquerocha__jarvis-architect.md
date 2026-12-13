@@ -41,6 +41,18 @@
 > L101:  Runtime elegido para ti Uno de nueve (Claude Code, Hermes, OpenClaw, Codex, Ollama, Agent SDK, Cowork…), con la v
 > L105:  Herramientas por MCP MCP es la forma estándar de conectar a Jarvis con tus apps: correo, calendario, Notion, CRM,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/jarvis-architect 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
+```
+
+2026-12-12 26 → 2026-12-13 27（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a84a685712de` · [字段定义](../../DATASET.md)*

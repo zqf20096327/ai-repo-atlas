@@ -2,9 +2,9 @@
 
 ⭐ 453 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/arpitg1304/robotics-agent-skills) · 个人维护
 
-**让 AI 编码助手编写机器人软件的 24 个技能集与仿真验证 harness**
+**让 AI 编码助手编写机器人软件的技能集与仿真验证 harness**
 
-以 SKILL.md 文件形式为 AI 编码 agent 提供机器人领域上下文知识，覆盖 ROS 1/ROS 2、感知、测试、bringup、Docker、安全、机器人学习（LeRobot/模仿学习/强化学习）、MuJoCo 与 Isaac Sim 等主题；附带实验性的 rah 闭环 harness：agent 探测装置、编写代码、在 ARMATURE 仿真中运行并对照 held-out seed 验证。README 自述方法技能的效果仍在评估中，仿真结果不代表硬件迁移有效。
+仓库分两部分：一是 17 个 SKILL.md 格式的机器人知识技能，覆盖 ROS 1/ROS 2、感知、测试、部署、安全、LeRobot、模仿与强化学习、MuJoCo 与 Isaac Sim，供读取 SKILL.md 的 agent 加载；二是实验性的 rah harness：agent 将机器人行为写成 Python 策略程序，在 ARMATURE 仿真器中运行、逐步记录证据并据记录迭代修复，以 dev/held-out 种子验证。安装方式包括 git clone 脚本、npx skills add 与 Claude Code plugin。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 24 个 SKILL.md 技能文件，按 7 个插件分组组织
-- 支持 Claude Code 插件、npx skills CLI、install.sh 三种安装方式
-- rah 闭环 harness：仿真运行、评估器报告、dev/held-out seed 分离
-- evals/ 目录提供带技能与不带技能的同 prompt 对比
+- 17 个 SKILL.md 机器人知识技能，按 foundations/middleware/感知/部署/学习/仿真组织
+- rah harness 记录每步输入、结果与检查并按仿真 ground truth 评分
+- 同一策略程序支持 run/live/verify 三种运行方式
+- 提供 install.sh 与 npx skills add 的推荐技能组合
 
 ## 适用场景
 
-- 为 ROS 2 项目安装技能包让编码助手生成带 QoS 与测试的节点代码
-- 用 rah harness 让 agent 在仿真中迭代编写并验证抓放任务程序
-- 为 LeRobot 硬件上的模仿学习项目加载配套技能组合
+- 让 Claude Code/Cursor/Copilot 等 agent 按 ROS 2 生产规范写代码
+- 在仿真中迭代并验证 agent 写出的机器人策略程序
+- 为 LeRobot 硬件或 MuJoCo/Isaac Sim 项目挑选技能组合
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: General-purpose coding agents know ROS syntax, but they miss the robotics details that
-> L20: |**What**|24 `SKILL.md` files an agent loads as context: ROS1/ROS2, perception, testing, bringup, Docker, security,
-> L65: Each skill is a directory with a `SKILL.md` (YAML frontmatter plus guidance, examples and
+> L19: - **Robotics knowledge skills:** 17 `SKILL.md` files covering
+> L24: Both install as Claude Code plugins or with any agent that reads `SKILL.md` files.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "arpitg1304/robotics-agent-skills 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
+    title "arpitg1304/robotics-agent-skills 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 450 --> 454
-    line [451, 453]
+    line [451, 453, 453]
 ```
 
-2026-12-09 451 → 2026-12-12 453（+2）
+2026-12-09 451 → 2026-12-13 453（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `525b8c31e2d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `832297d82b3f` · [字段定义](../../DATASET.md)*

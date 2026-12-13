@@ -45,12 +45,12 @@ unSpeech 是一个用 Go 编写的自托管服务，将 OpenAI、Azure AI Speech
 ```mermaid
 xychart-beta
     title "moeru-ai/unspeech 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-13 110 → 2026-12-12 110（+0）
+2026-11-14 110 → 2026-12-13 110（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L23: 하나의 결정론적 설치기(`install.mjs`)가 사용자의 `~/.gemini/config/plugins/`에 최대 3개의 독립 플러그인을 설치합니다. 기본 설치(`hud,core`)에서는 외부 네트워크 
 > L63: 요구 사항: **Node.js `>= 18.0.0`**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BBsouS/agy-suite 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c6135e698aff` · [字段定义](../../DATASET.md)*

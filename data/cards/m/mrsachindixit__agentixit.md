@@ -41,6 +41,18 @@
 > L21: The content below is a structured textbook-style guide: concepts, diagrams, design patterns, and production trade-o
 > L75: In this course, we use **local LLMs via Ollama** to avoid cloud dependencies. Most of the code demos show only the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrsachindixit/agentixit 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-12 18 → 2026-12-13 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `13f791c6fb20` · [字段定义](../../DATASET.md)*

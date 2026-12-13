@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "liusheng22/wxkit 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "liusheng22/wxkit 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 7]
 ```
 
-2026-12-10 3 → 2026-12-12 5（+2）
+2026-12-10 3 → 2026-12-13 7（+4）
 
 
 ---

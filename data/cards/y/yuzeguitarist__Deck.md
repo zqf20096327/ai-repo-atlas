@@ -43,6 +43,18 @@
 > L27: - Search by keyword, regex, or type — with on-device **semantic search** powered by NLEmbedding.
 > L36: - **OCR** — automatically extracts text from images in the background (Vision framework, multi-language).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuzeguitarist/Deck 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 1541 --> 1544
+    line [1543, 1542]
+```
+
+2026-12-12 1,543 → 2026-12-13 1,542（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bdb30f24099b` · [字段定义](../../DATASET.md)*

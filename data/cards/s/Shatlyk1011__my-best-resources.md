@@ -2,9 +2,9 @@
 
 ⭐ 228 · 推送 2026-12-11 · [GitHub](https://github.com/Shatlyk1011/my-best-resources) · 个人维护
 
-**为前端开发者与设计师整理的设计资源清单**
+**面向前端开发者与设计师的网页设计资源清单**
 
-以表格形式罗列的网页开发与设计资源清单，按设计灵感、AI 技能（Skills）、开源组件库、图库与图标、视频编辑、AI 工具及其他实用来源等分类组织；每条附来源链接与一句描述，部分注明技术栈（Tailwind/React/GSAP 等）。维护者自述为个人偏好筛选，声明后续会更新条目，并提供 YouTube 视频演示这些资源的实际使用。
+一个个人维护的资源聚合清单（opinionated list），按板块收录：设计灵感网站、Claude/AI 技能（Skills）、开源 UI 组件库、库存图片与图标、视频编辑工具、各类 AI 工具及实用站点。每个条目附一句话描述，部分标注技术栈（Tailwind/React/GSAP 等）。以 Markdown 表格形式在 README 中呈现，无安装或运行内容，作者声明后续会持续更新。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按设计灵感/Skills/组件库/图库/视频编辑/AI 工具等类别组织的资源表格
-- 收录带技术栈标注的开源组件库条目（Tailwind、React、GSAP、Motion）
-- 包含 Claude 类 agent 技能与 AI 生成图片、AI 组件生成工具条目
+- 按板块组织的设计资源链接清单：灵感/组件/图片/视频/AI 工具
+- 收录开源 UI 组件库条目并标注技术栈（Tailwind、React、GSAP、Motion）
+- 含 AI Skills 板块（Procedural Film、Anatomy 等 Claude 技能条目）
 
 ## 适用场景
 
-- 找网页设计灵感或参考站点时按类别浏览
-- 为 React/Tailwind 项目挑选开源 UI 组件库
-- 寻找图库、图标与图片压缩等前端配套工具
+- 寻找网页设计灵感与参考案例
+- 为 React/Tailwind 项目挑选现成组件库
+- 查找库存图片与图标资源
+- 了解可用的 AI 设计/开发工具
 
 ## 场景标签
 
@@ -38,20 +39,19 @@
 
 > L1: # The Best Resources for Web Developers and Designers (Opinionated)
 > L6: ### List of Resources
-> L92: This resource will be updated in the future with the best tools, so drop a ⭐️ to keep track!
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Shatlyk1011/my-best-resources 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-12-02", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-02", "2026-12-10", "2026-12-13"]
     y-axis "stars" 225 --> 229
     line [226, 227, 228, 228]
 ```
 
-2026-11-13 226 → 2026-12-12 228（+2）
+2026-11-14 226 → 2026-12-13 228（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9e65122d9c33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d4d887d9cad3` · [字段定义](../../DATASET.md)*

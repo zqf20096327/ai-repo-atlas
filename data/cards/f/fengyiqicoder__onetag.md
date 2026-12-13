@@ -41,6 +41,18 @@ OneTag 提供一个 npm CLI 与共享中继服务：用户在群组添加官方 
 > L22: 2. Tell your Claude Code session to run `npx -y onetagai connect <code>`.
 > L93: - **The CLI** on your machine (`onetag`) starts a small background process that polls the relay, keeps recent chat 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fengyiqicoder/onetag 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-12 5 → 2026-12-13 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `ff90887207f0` · [字段定义](../../DATASET.md)*

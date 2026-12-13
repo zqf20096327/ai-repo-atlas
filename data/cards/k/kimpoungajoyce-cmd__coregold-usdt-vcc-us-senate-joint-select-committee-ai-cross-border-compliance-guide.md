@@ -40,6 +40,18 @@
 > L8: 随着北美及全球市场对 AI 应用与数字商业的规则日益清晰，面向海外市场的 AI 应用开发者、跨境独立站卖家与海外营销团队在日常运营中愈发重视**业务边界清晰与财务账目可追溯**：不同国家/地区的市场主体、不同的海外推广账户、不同的云
 > L10: ### 🔍 核心干货：出海软件与跨境运营团队的 6 个实战用卡法则
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 31
+    line [4, 29]
+```
+
+2026-12-12 4 → 2026-12-13 29（+25）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `80bcac8daa59` · [字段定义](../../DATASET.md)*

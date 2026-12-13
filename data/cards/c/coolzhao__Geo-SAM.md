@@ -45,13 +45,13 @@ QGIS 插件，基于 Segment Anything Model（支持 SAM、SAM 2、SAM 2.1、SAM
 
 ```mermaid
 xychart-beta
-    title "coolzhao/Geo-SAM 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-04", "2026-12-12"]
+    title "coolzhao/Geo-SAM 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-04", "2026-12-12", "2026-12-13"]
     y-axis "stars" 432 --> 436
-    line [433, 434, 435]
+    line [433, 434, 435, 435]
 ```
 
-2026-11-13 433 → 2026-12-12 435（+2）
+2026-11-14 433 → 2026-12-13 435（+2）
 
 
 ---

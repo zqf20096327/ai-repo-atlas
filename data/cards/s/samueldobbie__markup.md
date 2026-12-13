@@ -2,9 +2,9 @@
 
 ⭐ 271 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
 
-**面向 NLP/ML 工作者的 AI 辅助文档标注工具**
+**面向 NLP/ML 工作者的 AI 辅助文本标注工具**
 
-Web 端标注工具，把非结构化文档转换为 NLP/ML 任务所需的结构化数据，面向做命名实体识别等任务的数据标注者。标注过程中调用模型给出实体、属性与文档级标注建议，支持接受或驳回；内置 UMLS、SNOMED-CT、ICD-10 等本体访问并可上传自定义本体做概念映射。安装需克隆仓库、pnpm 安装依赖并启动 Supabase 后端；AI 建议通过配置指向 OpenAI Chat Completions 兼容的 HTTP API 使用，服务端由用户提供。
+网页版文本标注工具，将非结构化文档转为 NER 等任务所需的结构化标注。用户标注时模型在线预测并建议实体、属性与文档级标注，可接受或拒绝；提供 UMLS、SNOMED-CT、ICD-10 等本体接入及自定义本体上传，并基于机器学习建议概念映射。不调用托管模型，每个工作区指向用户自己的 OpenAI Chat Completions 兼容 HTTP 端点；需本地运行 Supabase，前端用 pnpm 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Web 端标注工具，把非结构化文档转换为 NLP/ML 任务所需的结�
 
 ## 能力要点
 
-- 机器学习驱动的预测性标注，边标注边给出实体与属性建议
-- 集成 UMLS、SNOMED-CT、ICD-10 等本体并支持上传自定义本体
-- 自定义 AI 端点：任何 OpenAI Chat Completions 协议的 HTTP API（含本地服务）均可接入
-- 模型列表从供应商端点实时拉取，无需更新工具即可使用新模型
+- 预测式标注：标注过程中模型建议实体与属性
+- 内置 UMLS/SNOMED-CT/ICD-10 等本体接入与自定义本体上传
+- 自定义 AI 端点遵循 OpenAI Chat Completions 协议，支持本地服务器
+- Dockerfile 部署，前端与 API 同进程服务
 
 ## 适用场景
 
 - 为命名实体识别任务标注非结构化文本
-- 借助模型建议提升标注效率并做本体概念映射
-- 接入本地 OpenAI 兼容服务做私有化标注
+- 利用本体映射做医学概念的术语标准化
+- 搭建团队自有的数据标注工作区
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ Web 端标注工具，把非结构化文档转换为 NLP/ML 任务所需的结�
 ## 证据(README 行号)
 
 > L3: Markup is an online annotation tool that can be used to transform unstructured documents into structured formats for
-> L27: To use AI suggestions, open a workspace, click **Configure AI**, and pick Claude or OpenAI (or **Custom** for a loc
+> L7: - **Predictive annotation** - Markup's machine learning-powered predictive annotation feature suggests complex annot
+> L31: Markup does not call a Markup-hosted model. Each workspace points at **your** HTTP API. That API must speak the Ope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "samueldobbie/markup 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 270 --> 272
     line [271, 271]
 ```
 
-2026-11-13 271 → 2026-12-12 271（+0）
+2026-11-14 271 → 2026-12-13 271（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `a2c6ab4360c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `acea181c6ced` · [字段定义](../../DATASET.md)*

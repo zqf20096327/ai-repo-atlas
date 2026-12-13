@@ -45,12 +45,12 @@ Trustworthy ML Lab 发布的 CVPR 2025 论文官方仓库，实现 CB-AE 与 Con
 ```mermaid
 xychart-beta
     title "Trustworthy-ML-Lab/posthoc-generative-cbm 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-13 21 → 2026-12-12 21（+0）
+2026-11-14 21 → 2026-12-13 21（+0）
 
 
 ---

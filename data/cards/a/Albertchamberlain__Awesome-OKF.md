@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Albertchamberlain/Awesome-OKF 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-12"]
+    x-axis ["2026-10-30", "2026-12-13"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-12 10（+0）
+2026-10-30 10 → 2026-12-13 10（+0）
 
 
 ---

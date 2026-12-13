@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "constructelligence-lab/construction-prompts 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-11-08", "2026-12-09", "2026-12-12"]
+    title "constructelligence-lab/construction-prompts 星数(近 5 点)"
+    x-axis ["2026-10-18", "2026-11-08", "2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 4 --> 12
-    line [5, 6, 10, 11]
+    line [5, 6, 10, 11, 11]
 ```
 
-2026-10-18 5 → 2026-12-12 11（+6）
+2026-10-18 5 → 2026-12-13 11（+6）
 
 
 ---

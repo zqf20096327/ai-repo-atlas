@@ -41,6 +41,18 @@ Qwen-SVG 提出用统一的代码表示（SVG）同时生成图像、视频、�
 > L59: CodeAudio represents speech, sound effects, and music through frequency components, energy values, and gain. Each `
 > L90: Qwen-SVG goes beyond an attempt to unify vision, language, and audio generation through pure code. It explores a ne
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QwenLM/Qwen-SVG 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 1902 --> 2786
+    line [1975, 2713]
+```
+
+2026-12-12 1,975 → 2026-12-13 2,713（+738）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `21a9f1ecc1f7` · [字段定义](../../DATASET.md)*

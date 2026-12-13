@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JustineDevs/Public-Github-Repo 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "JustineDevs/Public-Github-Repo 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-13 10 → 2026-12-12 11（+1）
+2026-11-14 11 → 2026-12-13 11（+0）
 
 
 ---

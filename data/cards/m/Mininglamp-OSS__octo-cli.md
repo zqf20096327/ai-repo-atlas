@@ -45,13 +45,13 @@ Octo 生态的命令行客户端，面向 AI Agent 运行时（OpenClaw、Claude
 
 ```mermaid
 xychart-beta
-    title "Mininglamp-OSS/octo-cli 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 922 --> 925
-    line [923, 924, 924]
+    title "Mininglamp-OSS/octo-cli 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 923 --> 925
+    line [924, 924]
 ```
 
-2026-11-13 923 → 2026-12-12 924（+1）
+2026-11-14 924 → 2026-12-13 924（+0）
 
 
 ---

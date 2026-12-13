@@ -45,13 +45,13 @@ MIT 数学系 Fall 2026 课程 Common Ground C25 的仓库，讲师 Alan Edelman
 
 ```mermaid
 xychart-beta
-    title "mitmath/JuliaComputation 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-21", "2026-12-12"]
-    y-axis "stars" 111 --> 116
-    line [112, 113, 114, 115]
+    title "mitmath/JuliaComputation 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 111 --> 117
+    line [112, 113, 114, 115, 116]
 ```
 
-2026-11-13 112 → 2026-12-12 115（+3）
+2026-11-14 112 → 2026-12-13 116（+4）
 
 
 ---

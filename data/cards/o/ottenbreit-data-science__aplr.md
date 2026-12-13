@@ -45,12 +45,12 @@ APLR 是一个 Python 机器学习库，使用由 Mathias von Ottenbreit 开发�
 ```mermaid
 xychart-beta
     title "ottenbreit-data-science/aplr 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-13 28 → 2026-12-12 28（+0）
+2026-11-14 28 → 2026-12-13 28（+0）
 
 
 ---

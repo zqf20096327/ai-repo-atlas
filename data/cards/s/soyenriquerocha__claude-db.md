@@ -41,6 +41,18 @@
 > L5:  The multi-paradigm database expert for Claude Code.
 > L22: `claude-db` is that reviewer. It is honest by construction: every finding ships with observed evidence and a runnab
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/claude-db 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-12 26 → 2026-12-13 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `61b9d479e9c5` · [字段定义](../../DATASET.md)*

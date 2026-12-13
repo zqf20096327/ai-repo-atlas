@@ -1,10 +1,10 @@
 # humanfia/humanize
 
-⭐ 520 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 个人维护
+⭐ 520 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 组织维护
 
-**为 coding agent 多实例调度分配模型与预算的基础设施**
+**给 coding agent 排程与分配环境的运行时基础设施**
 
-Humanize（hmz）定位为运行 agent flow 的基础设施：调度多个 nous（harness+账号+模型+effort 组合），为每个 agent 提供本机、SSH、容器或集群环境，按整体预算控制开销并保存可恢复、可追溯的运行记录。自身不内置任何 flow，flow 从 flowverse 安装或自写。CLI 需 Python 3.12+、uv 与已登录的 coding agent CLI；另提供 macOS/Windows 桌面版与 Web 界面。
+定位为 agent 流程的运行基础设施：本身不提供 flow，而是调度 flow 请求的多个 nous（harness、账号、模型、effort 的组合），为每个 agent 在本机、SSH、容器或集群分配工作环境，统一预算控制，并保留可恢复、可追溯的运行记录。以 CLI（uv 安装的 hmz）与 Desktop 桌面应用两种形式提供，flow 以 Python 程序形式从 flowverse 安装或自行编写。需已登录的 coding agent CLI 配合。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Humanize（hmz）定位为运行 agent flow 的基础设施：调度多个 nous�
 
 ## 能力要点
 
-- 调度多个 nous，支持重试与逐级 fallback
-- agent 环境覆盖本机/SSH/容器/集群，整体预算控制
-- 运行记录支持恢复与追踪
-- 提供 CLI、Web 界面与桌面安装包
+- 多 nous 调度：重试与 fallback 逐个切换
+- 环境可分布于本机、SSH、Docker、Slurm 集群
+- 整次运行统一预算（budget.cost）与可恢复记录
+- 不自带 flow，从 flowverse 安装或自写 Python flow
 
 ## 适用场景
 
-- 用多个 coding agent 并行/接力完成同一任务
-- 按预算控制 agent 集群的任务开销
-- 需要可恢复、可追溯的长时 agent 流程
+- 在单一预算下驱动多个 coding agent 并行完成任务
+- 把 agent 的执行环境放到远程主机或 Slurm 集群
+- 用 Python 编写可复现的多 agent 工作流并追溯运行记录
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Humanize is infrastructure, not a flow. A flow is a Python program that says what to ask and of
 > L8: whom; Humanize is what it runs on. It schedules the many different nous a flow asks for -- a
-> L35: Humanize CLI needs Python 3.12 or newer, uv, and a coding agent
+> L17: done by one model in one session, so what Humanize is built around is the scheduling: many
+> L18: different nous, with retries and fallback from one to the next, on as many machines as the work
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "humanfia/humanize 星数(近 23 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 389 --> 525
-    line [400, 404, 407, 408, 411, 413, 414, 418, 423, 428, 436, 439, 444, 445, 446, 449, 452, 458, 463, 467, 471, 509, 514]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 393 --> 531
+    line [404, 407, 408, 411, 413, 414, 418, 423, 428, 436, 439, 444, 445, 446, 449, 452, 458, 463, 467, 471, 509, 514, 520]
 ```
 
-2026-11-13 400 → 2026-12-12 514（+114）
+2026-11-14 404 → 2026-12-13 520（+116）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9eb334a91e9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d5cf7377589e` · [字段定义](../../DATASET.md)*

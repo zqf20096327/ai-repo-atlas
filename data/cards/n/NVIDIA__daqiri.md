@@ -45,13 +45,13 @@ DAQIRI（Data Acquisition for Integrated Real-time Instruments）是 NVIDIA Holo
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/daqiri 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-12"]
-    y-axis "stars" 48 --> 56
-    line [49, 50, 52, 53, 54, 55, 55]
+    title "NVIDIA/daqiri 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-13"]
+    y-axis "stars" 49 --> 57
+    line [50, 52, 53, 54, 55, 56]
 ```
 
-2026-11-13 49 → 2026-12-12 55（+6）
+2026-11-14 50 → 2026-12-13 56（+6）
 
 
 ---

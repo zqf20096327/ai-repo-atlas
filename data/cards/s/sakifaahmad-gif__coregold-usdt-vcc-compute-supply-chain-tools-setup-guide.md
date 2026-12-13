@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 6 --> 83
-    line [12, 40, 54, 63, 73, 74, 77]
+    title "sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 87
+    line [12, 40, 54, 63, 73, 74, 77, 81]
 ```
 
-2026-12-02 12 → 2026-12-12 77（+65）
+2026-12-02 12 → 2026-12-13 81（+69）
 
 
 ---

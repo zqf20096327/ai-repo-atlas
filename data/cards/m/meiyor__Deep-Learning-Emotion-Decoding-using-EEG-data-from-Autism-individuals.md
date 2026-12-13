@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    title "meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-12", "2026-12-13"]
     y-axis "stars" 58 --> 62
-    line [59, 60, 61]
+    line [59, 60, 61, 61]
 ```
 
-2026-11-13 59 → 2026-12-12 61（+2）
+2026-11-14 59 → 2026-12-13 61（+2）
 
 
 ---

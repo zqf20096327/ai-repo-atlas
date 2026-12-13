@@ -46,12 +46,12 @@ dsh-desktop 以 Electron 壳包裹自托管的 dsh web 服务，网页端功能�
 ```mermaid
 xychart-beta
     title "lai-133/dsh-integration 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-13 10 → 2026-12-12 10（+0）
+2026-11-14 10 → 2026-12-13 10（+0）
 
 
 ---

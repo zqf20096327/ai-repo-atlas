@@ -2,9 +2,9 @@
 
 ⭐ 248 · Elixir · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/icoretech/codex-pooler) · [官网](https://www.codex-pooler.com) · 组织维护
 
-**自托管 Codex 网关：为团队聚合多账号 Codex 访问**
+**自托管 Codex 网关：为团队和 agent 管理账号池与稳定 API key**
 
-Codex Pooler 是一个自托管网关，供团队与 agent 通过稳定的 Pool API key 访问 Codex 兼容服务。客户端发送 Codex 后端或 OpenAI 兼容请求，网关根据模型支持、配额、会话连续性与健康状态选择上游账号，上游账号增减时 Pool key 保持不变。运维侧提供 Pool/账号/API key 管理、请求计费、审计日志、告警与个人用量面板；声明不存储 prompt、文件、音频或原始凭据。支持 Docker Compose 与 Kubernetes 部署。
+面向团队与个人的自托管网关，用于运行 Codex 兼容的 agent 与工具：客户端以 Codex 后端或 OpenAI 兼容请求接入，网关按模型支持、配额、健康度与会话连续性选择上游账号，Pool key 在账号增换时保持不变。运营者集中管理 Pool、账号、密钥、路由、请求计费与审计日志，且不存储提示词、文件、音频等会话内容。提供 Docker Compose 与 Kubernetes 部署路径，并给出 20+ 客户端的配置示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Codex Pooler 是一个自托管网关，供团队与 agent 通过稳定的 Pool 
 
 ## 能力要点
 
-- 稳定 Pool API key，替换上游 Codex 账号无需改客户端配置
-- 基于模型支持、配额与健康的自动账号选择路由
-- 覆盖 Codex CLI/Desktop、OpenCode、OpenClaw、Hermes、Pi、OMP、OMO、Cursor 等多种客户端接入配置
-- 声明不存储 prompt、回复、文件、音频、图片或原始凭据
+- 一个 Pool API key 接入多个客户端，上游账号更换时 key 不变
+- 基于模型支持、配额与健康度的自动账号选择与路由
+- 不存储提示词、回复、文件、图像或音频的用量追踪与排障
+- 支持 Docker Compose 与 Kubernetes 部署，带浏览器管理界面
 
 ## 适用场景
 
-- 团队共享多个 Codex 账号并提供统一的 API key 访问入口
-- 为多个编码 agent 与 IDE 插件统一配置上游接入
-- 按 key 设置请求限额与每日/每周用量配额
+- 团队共享多个 Codex 上游账号并统一发放 API key
+- 为 coding agent 客户端提供稳定的接入端点与配额控制
+- 通过仪表盘、邮件或 webhook 监控账号容量与异常
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ Codex Pooler 是一个自托管网关，供团队与 agent 通过稳定的 Pool 
 
 ## 证据(README 行号)
 
+> L3:  The full featured self-hosted Codex gateway, for teams, agents and you. Works with:
 > L72: Codex Pooler is a self-hosted gateway for running Codex-compatible agents,
-> L78: Clients send familiar Codex backend or OpenAI-compatible requests; Codex Pooler
+> L128: - 🐳 **Run it on your own infrastructure:** start with Docker Compose or deploy
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "icoretech/codex-pooler 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13"]
     y-axis "stars" 241 --> 249
     line [242, 243, 245, 244, 245, 246, 247, 248, 248]
 ```
 
-2026-11-13 242 → 2026-12-12 248（+6）
+2026-11-14 242 → 2026-12-13 248（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `66d428a37709` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `30b937924c27` · [字段定义](../../DATASET.md)*

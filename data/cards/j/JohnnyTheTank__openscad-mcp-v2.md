@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JohnnyTheTank/openscad-mcp-v2 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
+    title "JohnnyTheTank/openscad-mcp-v2 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-09 3 → 2026-12-12 5（+2）
+2026-12-09 3 → 2026-12-13 5（+2）
 
 
 ---

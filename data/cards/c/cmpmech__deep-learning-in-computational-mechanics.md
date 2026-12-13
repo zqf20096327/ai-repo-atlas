@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cmpmech/deep-learning-in-computational-mechanics 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-13 47 → 2026-12-12 47（+0）
+2026-11-14 47 → 2026-12-13 48（+1）
 
 
 ---

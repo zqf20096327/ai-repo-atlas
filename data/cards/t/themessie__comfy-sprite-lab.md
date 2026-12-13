@@ -40,6 +40,18 @@
 > L3: Turn a character design into a **48×64, 4-direction RPG walk sheet that is real pixel art**: every pixel on the grid
 > L25: |1|Walk loops|`gen_wan_walk.py`|Per direction, Wan 2.2 image-to-video walks in place from that view and back to it 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "themessie/comfy-sprite-lab 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `b814a7db26ff` · [字段定义](../../DATASET.md)*

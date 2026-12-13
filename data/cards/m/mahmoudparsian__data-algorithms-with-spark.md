@@ -46,12 +46,12 @@ O'Reilly 图书《Data Algorithms with Spark》的官方配套仓库，托管全
 ```mermaid
 xychart-beta
     title "mahmoudparsian/data-algorithms-with-spark 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-12-04", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-12-04", "2026-12-13"]
     y-axis "stars" 227 --> 231
     line [230, 229, 228, 228]
 ```
 
-2026-11-13 230 → 2026-12-12 228（-2）
+2026-11-14 230 → 2026-12-13 228（-2）
 
 
 ---

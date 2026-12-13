@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "liraelcelebrate-beep/colab-gpu-grabber 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 9 --> 22
-    line [10, 11, 15, 21]
+    title "liraelcelebrate-beep/colab-gpu-grabber 星数(近 5 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 8 --> 33
+    line [10, 11, 15, 21, 31]
 ```
 
-2026-12-07 10 → 2026-12-12 21（+11）
+2026-12-07 10 → 2026-12-13 31（+21）
 
 
 ---

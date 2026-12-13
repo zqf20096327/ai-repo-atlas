@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JMINN0/ai-background-screen 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-12"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-12 3（+0）
+2026-11-29 3 → 2026-12-13 4（+1）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexandephilia/kiro-claude-proxy 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-11-13 27 → 2026-12-12 27（+0）
+2026-11-14 27 → 2026-12-13 26（-1）
 
 
 ---

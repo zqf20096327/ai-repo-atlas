@@ -41,6 +41,18 @@ Kilo for Android 是 Kilo Desktop agentic IDE 工作台在 arm64-v8a Android 上
 > L62: Open **Agent**, **Ghostty WASM Terminal**, **Browser**, and **Files** side-by-side in Split Tiles or touch-swipeabl
 > L43: |**Zero-Electron Desktop Kernel**|Custom `android-kernel.mjs` and `kilo-serve.mjs` run all 13 official Kilo Desktop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yhoanes/kilo-android 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `be48efb0a07d` · [字段定义](../../DATASET.md)*

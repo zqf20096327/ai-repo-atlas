@@ -41,6 +41,18 @@
 > L34: 1. **GWNR Loss**: encourages residuals to behave like Gaussian white noise during training.
 > L35: 2. **ARKS**: uses the learned residual statistics to produce more stable anomaly scores at inference.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "giansha/COGNOS 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2b39f73eb96a` · [字段定义](../../DATASET.md)*

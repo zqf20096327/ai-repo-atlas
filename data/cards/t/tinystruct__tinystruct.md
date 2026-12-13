@@ -2,9 +2,9 @@
 
 ⭐ 369 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
 
-**面向 AI 集成的模块化 Java 应用框架（Web 与 CLI）**
+**面向 Web 与 CLI 的轻量 Java 应用框架，支持 AI 集成**
 
-tinystruct 是一个用于 Java Web 与 CLI 开发的框架，描述中说明其面向 AI 集成与插件化架构。开发者通过 Maven 依赖引入，或用官方脚本创建基础、web、mcp、workflow、agent 等类型的项目骨架；可继承 AbstractApplication 编写应用，通过 bin/dispatcher 以 CLI 方式运行，也可启动内置 HTTP 服务。要求 JDK 17+ 与 Maven。架构特点包括无需 main() 方法、注解路由（@Action）、内置服务器生命周期管理与配置精简。
+tinystruct 是一个 Java 应用开发框架，统一 CLI 与 Web 两种运行方式：通过 bin/dispatcher 命令启动应用，无需编写 main() 方法；内置轻量 HTTP 服务器（集成 Netty/Tomcat 生命周期），提供基于 @Action 注解的路由机制。面向使用 Java 的开发者，可通过 archetype 或一键脚本创建基础、web、mcp、workflow、agent 等类型的项目。运行要求 JDK 17+ 与 Maven；框架以 Maven 依赖形式引入，也可打包为独立命令行 jar。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ tinystruct 是一个用于 Java Web 与 CLI 开发的框架，描述中说明其
 
 ## 能力要点
 
-- 一键脚本创建 tinystruct 项目（可选 basic/web/mcp/workflow/agent 模板）
-- CLI 与 Web 统一设计，通过 bin/dispatcher 运行应用
-- 内置 HTTP 服务器生命周期（集成 Netty/Tomcat）
-- @Action 注解路由，无需 main() 方法启动
+- CLI 与 Web 统一设计，通过 dispatcher 命令直接启动应用
+- 内置轻量 HTTP 服务器，无需单独容器
+- 基于 @Action 注解的路由机制
+- 一键脚本可创建 basic/web/mcp/workflow/agent 类型项目
 
 ## 适用场景
 
-- 用 Java 快速搭建支持 AI 集成的 Web 或 CLI 应用
-- 基于 mcp/agent 模板创建 agent 相关项目
-- 开发插件化架构的 Java 应用
+- 用 Java 构建 CLI 与 Web 一体化的应用
+- 创建基于 agent/mcp 模板的项目
+- 以独立 jar 形式运行命令行工具
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ tinystruct 是一个用于 Java Web 与 CLI 开发的框架，描述中说明其
 ```mermaid
 xychart-beta
     title "tinystruct/tinystruct 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
     y-axis "stars" 364 --> 370
     line [365, 366, 365, 366, 367, 368, 369, 369]
 ```
 
-2026-11-13 365 → 2026-12-12 369（+4）
+2026-11-14 365 → 2026-12-13 369（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f01fa5ed0f42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `556b654a215b` · [字段定义](../../DATASET.md)*

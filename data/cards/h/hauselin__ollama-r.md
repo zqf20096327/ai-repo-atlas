@@ -46,12 +46,12 @@ ollamar 是连接 R 与 Ollama 的 R 语言库，通过 Ollama REST API（httr2 
 ```mermaid
 xychart-beta
     title "hauselin/ollama-r 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 129 --> 131
-    line [130, 130]
+    x-axis ["2026-12-10", "2026-12-13"]
+    y-axis "stars" 129 --> 132
+    line [130, 131]
 ```
 
-2026-12-10 130 → 2026-12-12 130（+0）
+2026-12-10 130 → 2026-12-13 131（+1）
 
 
 ---

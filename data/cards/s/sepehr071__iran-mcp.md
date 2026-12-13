@@ -2,9 +2,9 @@
 
 ⭐ 318 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sepehr071/iran-mcp) · [官网](https://mcpfarsi.ir) · 个人维护
 
-**给 AI agent 接入伊朗互联网服务的 96 个 MCP 服务器集合**
+**为 AI agent 接入伊朗网站服务的 97 个 MCP 服务器集合**
 
-将 Digikala、Divar、Snappfood、Neshan、Jobinja 等伊朗网站的非公开 API 封装为 MCP 工具，统一以 Toman 报价，供 Claude、Cursor、GitHub Copilot 等 MCP 客户端的 agent 调用。服务器多为只读、无需登录与 API key，以 PyPI Python 包形式经 uvx 运行，部分由站点官方托管（OAuth 登录）；支持 Claude Code 插件市场安装、Agent Skills 形式分发及按 bundle 组合。部分经济类服务器仅响应伊朗 IP 连接。
+一组面向波斯语互联网的 MCP 服务器与 Agent Skills，覆盖电商比价、分类信息、出行、地图、招聘、财经、法律、税务、天气等约 30 个类别的本地网站。每个服务器将一个站点的非公开 API 封装为只读 MCP 工具，价格统一以 Toman 计。以 PyPI 上的 Python 包形式发布，可用 uvx 运行，也可作为 Claude Code 插件或其他 agent（Codex、Cursor、Gemini CLI 等）的 Skills 安装；payping、bale、swapwallet 需用户自有账户令牌。许可为 PolyForm Noncommercial。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 96 个 MCP 服务器、1150 个工具，覆盖购物、出行、招聘、法律、税务等类别
-- 多数服务器只读、无需账号和 API key，价格统一为 Toman
-- 支持 Claude Code 插件、npx skills 及任意 MCP 客户端配置接入
-- 提供代理列表与浏览器回退等应对站点反爬的机制
+- 97 个 MCP 服务器、1168 个工具，覆盖 30 余个类别
+- 每个服务器封装一个伊朗网站的真实 API，价格统一为 Toman
+- 可作为 Claude Code 插件市场安装，或以 Agent Skills 形式供 Codex/Cursor/Gemini CLI 使用
+- 支持代理列表轮换与可选浏览器回退以应对机器人检测
 
 ## 适用场景
 
-- 让 Claude 或 Cursor 里的 agent 比价并规划伊朗境内行程
-- 在对话中查询伊朗股价、汇率、法律和税务信息
-- 为波斯语用户聚合招聘、房产、电影票等站点数据
+- 让 Claude/Cursor 等助手查询伊朗网站的商品比价与优惠
+- 组合多个服务器用一句话完成机票、住宿、预约医生等查询
+- 为波斯语用户构建接入本地网站数据的 AI agent
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: 94 unofficial, open-source Persian-web MCP servers for Digikala, Torob, Divar, Snappfood, Jabama, MrBilit, Alibaba, 
-> L153: real (undocumented) API, tests it, and exposes it as clean MCP tools with prices in **Toman**. `exiryab-mcp`,
-> L171: Every server is a small Python package on PyPI, run with `uvx`, except
+> L174: real (undocumented) API, tests it, and exposes it as clean MCP tools with prices in **Toman**. `exiryab-mcp`,
+> L192: Every server is a small Python package on PyPI, run with `uvx`, except
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sepehr071/iran-mcp 星数(近 19 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 248 --> 322
-    line [254, 257, 262, 269, 273, 278, 281, 284, 295, 301, 303, 304, 305, 307, 310, 311, 312, 316, 316]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 248 --> 324
+    line [254, 257, 262, 269, 273, 278, 281, 284, 295, 301, 303, 304, 305, 307, 310, 311, 312, 316, 318]
 ```
 
-2026-11-13 254 → 2026-12-12 316（+62）
+2026-11-14 254 → 2026-12-13 318（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `024059eb4441` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `dfc1910df93c` · [字段定义](../../DATASET.md)*

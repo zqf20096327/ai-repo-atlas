@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 8 --> 27
-    line [9, 26]
+    title "blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 51
+    line [9, 26, 48]
 ```
 
-2026-12-10 9 → 2026-12-12 26（+17）
+2026-12-10 9 → 2026-12-13 48（+39）
 
 
 ---

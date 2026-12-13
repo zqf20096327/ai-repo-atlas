@@ -42,6 +42,18 @@ DSH（DeepSeek Harness）的本地插件：通过 ctx.llm.registerAdapter 把豆
 > L5: 它和 DSH 里其它通用 HTTP 供应商的区别在于：模型是**注册进原生目录**的，和本地模型、官方模型出现在同一个菜单里，享受同一套工具调用、图片输入、流式输出与用量统计。
 > L21: 通过 `ctx.llm.registerAdapter` 把豆包注册成 DSH 的原生供应商——与 Jet Hub 用的是同一个接口。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sjdhdbbf/dsh-doubao-gateway 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `1a3ce25ce55a` · [字段定义](../../DATASET.md)*

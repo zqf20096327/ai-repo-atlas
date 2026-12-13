@@ -41,6 +41,18 @@ TypeScript 框架与可运行的 agent 舰队，针对 Robinhood Chain（chain I
 > L32: - **Framework** (`src/framework/`): agent = strategy + wallet + risk budget + journal. Every tick
 > L38:  Claude, OpenAI, Groq, or OpenRouter and it judges launches the other strategies discover, using
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nirholas/robinhood-chain-trading-bot 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-12 13 → 2026-12-13 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1a7705879dca` · [字段定义](../../DATASET.md)*

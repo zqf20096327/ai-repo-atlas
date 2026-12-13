@@ -45,13 +45,13 @@ Kotlin/Compose 编写的 Android 前台服务应用，后台 24/7 运行 AI agen
 
 ```mermaid
 xychart-beta
-    title "ashokvarmamatta/ZeroClawAndroid 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "ashokvarmamatta/ZeroClawAndroid 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 15 --> 18
-    line [17, 16]
+    line [17, 16, 16]
 ```
 
-2026-11-13 17 → 2026-12-12 16（-1）
+2026-11-14 17 → 2026-12-13 16（-1）
 
 
 ---

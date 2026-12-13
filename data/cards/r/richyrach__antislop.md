@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "richyrach/antislop 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "richyrach/antislop 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-13 3 → 2026-12-12 4（+1）
+2026-11-14 3 → 2026-12-13 4（+1）
 
 
 ---

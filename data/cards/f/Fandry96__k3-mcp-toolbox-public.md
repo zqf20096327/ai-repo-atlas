@@ -42,6 +42,18 @@
 > L14: 1. **Local GPU Semantic Memory (`k3-mrl-memory` + `ensure_embed_server.py`)**:
 > L21: 5. **Local LLM Lifecycle (`k3-local-llm`)**: Manages local `llama-server` daemons and GGUF models with VRAM envelop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fandry96/k3-mcp-toolbox-public 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-12 12 → 2026-12-13 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `aa771a250f3d` · [字段定义](../../DATASET.md)*

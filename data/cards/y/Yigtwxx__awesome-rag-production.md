@@ -2,9 +2,9 @@
 
 ⭐ 304 · Python · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/Yigtwxx/awesome-rag-production) · [官网](https://yigtwxx.github.io/awesome-rag-production/) · 个人维护
 
-**面向工程团队的生产级 RAG 工具与最佳实践清单**
+**生产级 RAG 工具与实践的策展清单**
 
-一份面向生产环境的 RAG 资源策展清单，按框架、向量数据库、嵌入模型、数据解析、评测与可观测性等环节组织条目。每条 benchmark 数字带来源标签（第三方/厂商/作者），配套决策树、三套参考架构（本地/中规模/企业级）及 LinkedIn、DoorDash 案例研究，每周通过 discovery_engine 做新鲜度审计，另提供可搜索的网站版本。受众为搭建可扩展 RAG 系统的工程团队。
+面向构建可扩展生产级 RAG 系统的工程师，收录工具、框架与最佳实践。清单附决策树指南、三套参考架构（本地/中型/企业级）、来自 LinkedIn 与 DoorDash 的案例研究，以及框架与向量数据库对比表。每条 benchmark 数据标注来源（第三方/厂商/作者），每周通过 discovery_engine 做新鲜度审计，并提供可检索的配套网站。许可证为 CC0-1.0。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条目生产用途筛选，benchmark 数字带来源标签或移除
-- 决策树与三套参考架构（本地/中规模/企业级）
-- 每周新鲜度审计并标注条目维护状态（如 R2R、OmniParse）
-- LinkedIn/DoorDash 真实生产案例研究
+- 条目按生产用途筛选，benchmark 数据标注 [3P]/[V]/[A] 来源
+- 提供框架、向量库、嵌入模型、重排序与分块策略的选择决策树
+- 三套参考架构覆盖本地原型到企业级部署（Ollama→Qdrant→Milvus/vLLM）
+- 每周新鲜度审计，附 LinkedIn/DoorDash 真实案例
 
 ## 适用场景
 
-- 为生产 RAG 系统选型框架、向量库、reranker
-- 参考架构规划从原型到企业级的技术栈演进
-- 了解大规模向量检索在生产中的常见模式
+- 搭建生产级 RAG 系统时选型框架和向量数据库
+- 按成熟度阶段选择参考架构（原型/中型/企业）
+- 为 RAG 流水线挑选文档解析与评估工具
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: > A curated collection of battle-tested tools, frameworks, and best practices for building, scaling, and monitoring 
 > L26: **Not a link dump.** Every entry is selected for production use, and every
-> L42: ## Contents
+> L44: ## Decision Guide: How to Choose
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Yigtwxx/awesome-rag-production 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-12"]
-    y-axis "stars" 292 --> 305
-    line [293, 295, 296, 298, 297, 299, 300, 301, 302, 304]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 294 --> 305
+    line [295, 296, 298, 297, 299, 300, 301, 302, 304, 304]
 ```
 
-2026-11-13 293 → 2026-12-12 304（+11）
+2026-11-14 295 → 2026-12-13 304（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d6c4e824a94b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d23766f6c0e4` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L63: 2. Asks **where to run it** (your computer or a cloud like Railway), **which platform your store uses** (Shopify, T
 > L129: With the plugin installed you get **12 skills** (`instalar`, `constructor`, `start`, `conectar`, `pedidos`, `envio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/traxo-agente 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-12 11 → 2026-12-13 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `f8cd61968174` · [字段定义](../../DATASET.md)*

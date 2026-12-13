@@ -2,9 +2,9 @@
 
 ⭐ 309 · MDX · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**Claude 工作流资产的策展目录与注册表：收录并分发 agent/MCP/技能等资源**
+**面向 Claude 开发者的资源策展目录（1484+ 条目）**
 
-HeyClaude 是一个文件化、人工审核的 Claude 资产目录兼注册表，收录 1462+ 条目，分为 Agents、MCP 服务器、工具、技能、规则、命令、钩子、指南、合集、状态栏 10 个分区。条目同时面向人类浏览（awesome-list）与机器读取（JSON/RSS/Atom/LLM 文本导出、只读 MCP 端点、npm MCP 包、Raycast 数据）。社区贡献走 PR 优先的审核门禁，ZIP/MCPB 社区上传不发布，维护者构建的包附带校验和与信任元数据。
+以目录/注册表形式收录 MCP 服务器、agents、skills、hooks、rules、commands、guides 等构建 Claude 应用的资源，共 1484+ 条目，附来源链接、安装说明与安全提示。通过 PR 单条提交、校验脚本与维护者审核治理内容；同时提供只读 MCP 服务器、npm 注册表包、Raycast 扩展、静态数据导出与 API。条目为文件式内容，不直接运行模型。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@ HeyClaude 是一个文件化、人工审核的 Claude 资产目录兼注册表�
 
 ## 能力要点
 
-- 1462+ 条目覆盖 10 个分区（534 个 MCP 服务器、195 个技能包等）
-- 以 JSON/RSS/Atom/LLM 文本/Raycast/只读 MCP 服务器多种格式输出注册表
-- PR 优先的贡献门禁，含内容校验与 AI 审核合并环节
-- 提供 npm MCP 包与远程 MCP 端点作为分发面
+- 收录 1484+ 条目，覆盖 MCP 服务器(546)、agents(106)、skills(201)、hooks(90) 等 11 类
+- 提供只读 MCP 服务器、npm 包、Raycast 扩展与静态数据导出多种分发形式
+- PR 单条提交 + pnpm 校验脚本 + 维护者审核的内容治理流程
 
 ## 适用场景
 
-- 查找可复用的 Claude agent、技能包与 MCP 服务器
-- 以 JSON 或 MCP 端点形式在工具链中消费注册表数据
-- 提交 source-backed 的 Claude 资源进入目录
-- 在 Raycast 中浏览 Claude 工作流资源
+- 查找可复用的 Claude Code agent 与 skill 资源
+- 为 Claude 项目挑选合适的 MCP 服务器与集成
+- 向社区提交并经审核发布自己的 Claude 资源条目
 
 ## 场景标签
 
@@ -38,22 +36,22 @@ HeyClaude 是一个文件化、人工审核的 Claude 资产目录兼注册表�
 
 ## 证据(README 行号)
 
-> L5:  HeyClaude is a file-backed, human-reviewed directory for Claude agents,
-> L9:  1462+ file-backed entries stay useful as both an
-> L29:  10 sections
+> L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
+> L11: ## Explore The Directory
+> L13:  🤖 Agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "JSONbored/awesome-claude 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-13"]
     y-axis "stars" 307 --> 311
     line [310, 309, 310, 309, 308, 309, 309]
 ```
 
-2026-11-13 310 → 2026-12-12 309（-1）
+2026-11-14 310 → 2026-12-13 309（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `5957c8479ad1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `25e5d752dbdc` · [字段定义](../../DATASET.md)*

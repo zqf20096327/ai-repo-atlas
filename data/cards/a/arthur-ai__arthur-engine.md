@@ -46,12 +46,12 @@ Arthur Engine 提供面向 LLM 应用与生成式 AI 工作流的完整服务：
 ```mermaid
 xychart-beta
     title "arthur-ai/arthur-engine 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-13 93 → 2026-12-12 93（+0）
+2026-11-14 93 → 2026-12-13 93（+0）
 
 
 ---

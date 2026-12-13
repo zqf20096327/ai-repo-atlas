@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Reza-Zhu/SUES-200-Benchmark 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "Reza-Zhu/SUES-200-Benchmark 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 95 --> 98
-    line [96, 97]
+    line [96, 97, 97]
 ```
 
-2026-11-13 96 → 2026-12-12 97（+1）
+2026-11-14 96 → 2026-12-13 97（+1）
 
 
 ---

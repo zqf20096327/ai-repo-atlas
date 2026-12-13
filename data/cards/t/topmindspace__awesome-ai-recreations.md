@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "topmindspace/awesome-ai-recreations 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-11-13 9 → 2026-12-12 9（+0）
+2026-11-14 9 → 2026-12-13 9（+0）
 
 
 ---

@@ -42,6 +42,18 @@ NoCompiler 是一个带 Lean 4 可靠性证明的类型化汇编框架，用于�
 > L16: - **Typed assembly:** Assembly with function signatures, memory permissions, and loop invariants.
 > L17: - **Formally verified checker:** Soundness proved in Lean 4 against formal machine semantics.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nocompiler-dev/NoCompiler 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 173 --> 175
+    line [174, 174]
+```
+
+2026-12-12 174 → 2026-12-13 174（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `00c50601c72b` · [字段定义](../../DATASET.md)*

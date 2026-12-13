@@ -2,9 +2,9 @@
 
 ⭐ 349 · Lean · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
 
-**Signal 协议编译后机器代码安全性的 Lean 形式化证明集**
+**libsignal 编译后机器码安全性的 Lean 4 机器检验证明**
 
-为 libsignal（Signal 协议官方 Rust 实现）编译出的 AArch64 机器代码提供两份 AI 生成的安全证明：一份基于符号模型，一份基于计算模型，以 CLI 工具的 ELF 为验证对象，覆盖链接的密码学原语、格式化、I/O 与 panic 路径。仓库组织为 Computational、Symbolic、BugInjection 等目录，提供 lake 构建、comparator 核验、可信闭包审计脚本，并配论文映射文档。面向形式化验证与安全研究者；README 明确列出多处 scope 限制与偏差目录。
+包含两套独立的 Lean 4 机器检验安全证明，对象为 libsignal（v0.105.4 + spqr v1.6.0）编译后的 AArch64 机器码及 libsignal-cli 封装：一套基于符号（Dolev–Yao）模型，一套基于计算（博弈）模型，共 23 条核心定理，零 sorry、仅依赖 Lean 三个标准公理。仓库提供 lake 构建验证流程、comparator 内核重放校验脚本，以及可信基与偏差文档。面向需要审计或复现该证明的形式化验证研究者；验证工具需 Linux 加 bubblewrap 沙箱。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 符号模型与计算模型两份独立证明，11 个计算定理全部完成 kernel 检查（0 sorry）
-- lake comparator 核验定理与可信挑战声明一致并仅用标准 Lean 公理
-- trusted-closure.sh 脚本计算每条定理的传递声明闭包与公理报告
-- 31 个已证明 bug 注入反例覆盖历史、合成与自然套件
+- 23 条核心定理（9 计算 + 14 符号）零 sorry，仅依赖 Lean 三个标准公理
+- 端到端验证链接后的 ELF 二进制，含密码学原语、protobuf 编解码、mallocng 分配与 Rust panic 路径
+- comparator 独立内核重放（leanchecker / con-ron）核验定理与可信挑战陈述一致
+- BugInjection 目录含 33 条 bug 注入反证
 
 ## 适用场景
 
-- 复现或审计 libsignal CLI 机器代码的安全证明
-- 研究 Lean 中计算安全边界的机器代码级细化
-- 按 PAPER_MAP.md 从论文章节定位对应 Lean 形式化代码
+- 复现或审计 libsignal 机器码级安全证明的可信基与公理依赖
+- 在本地用 Lean 4 内核重新核验 23 条核心定理
+- 查阅论文到 Lean 声明的逐节映射（PAPER_MAP）
 
 ## 场景标签
 
-`科研工具` `网络安全` · 领域:学习与行业
+ · 领域:形式化验证/安全研究
 
 ## 证据(README 行号)
 
-> L5: # Formal Verification of Signal's Security in Lean
-> L62: ├── Computational/     # Computational (game-based) security specs, proofs, and headline theorems
-> L55: For more information, please see the associated paper.
+> L7: This repository contains two independent, machine-checked Lean 4 security proofs for compiled AArch64 machine code o
+> L69: Lean 4.35's `lake comparator` (`comparator/run.sh`) checks that all 23 headline theorems match their trusted challe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/code-verification 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 219 --> 356
-    line [230, 240, 249, 262, 268, 281, 288, 289, 291, 294, 297, 300, 307, 312, 316, 319, 324, 328, 329, 330, 333, 336, 337, 345, 345]
+    title "google-deepmind/code-verification 星数(近 24 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 230 --> 359
+    line [240, 249, 262, 268, 281, 288, 289, 291, 294, 297, 300, 307, 312, 316, 319, 324, 328, 329, 330, 333, 336, 337, 345, 349]
 ```
 
-2026-11-13 230 → 2026-12-12 345（+115）
+2026-11-14 240 → 2026-12-13 349（+109）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c8e981ce42ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `b7f909f6de5e` · [字段定义](../../DATASET.md)*

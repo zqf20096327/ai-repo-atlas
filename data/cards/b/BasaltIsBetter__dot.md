@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BasaltIsBetter/dot 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-12"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-06", "2026-12-13"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-06 4 → 2026-12-12 4（+0）
+2026-12-06 4 → 2026-12-13 5（+1）
 
 
 ---

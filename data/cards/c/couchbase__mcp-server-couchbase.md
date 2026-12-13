@@ -46,12 +46,12 @@ Couchbase 官方维护的自托管 MCP 服务器，以 PyPI 包与 Docker 分发
 ```mermaid
 xychart-beta
     title "couchbase/mcp-server-couchbase 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-13 34 → 2026-12-12 34（+0）
+2026-11-14 34 → 2026-12-13 34（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Python 编写的模块化 Agent 构建库，提供连接 LLM 与工具的核心�
 
 ```mermaid
 xychart-beta
-    title "jentic/standard-agent 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "jentic/standard-agent 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-13 69 → 2026-12-12 70（+1）
+2026-11-14 70 → 2026-12-13 70（+0）
 
 
 ---

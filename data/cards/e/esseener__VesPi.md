@@ -45,13 +45,13 @@ Oh My Pi（OMP）的 Windows 桌面外壳：主交互面为内嵌 PTY 运行 `om
 
 ```mermaid
 xychart-beta
-    title "esseener/VesPi 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    title "esseener/VesPi 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-13 15 → 2026-12-12 14（-1）
+2026-11-14 14 → 2026-12-13 14（+0）
 
 
 ---

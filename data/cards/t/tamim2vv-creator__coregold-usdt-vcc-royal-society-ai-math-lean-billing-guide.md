@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 10 --> 88
-    line [16, 46, 59, 68, 79, 80, 82]
+    title "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 90
+    line [16, 46, 59, 68, 79, 80, 82, 84]
 ```
 
-2026-12-02 16 → 2026-12-12 82（+66）
+2026-12-02 16 → 2026-12-13 84（+68）
 
 
 ---

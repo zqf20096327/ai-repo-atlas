@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrancoStino/opencode-skills-collection 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-23", "2026-12-05", "2026-12-12"]
+    title "FrancoStino/opencode-skills-collection 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-23", "2026-12-05", "2026-12-12", "2026-12-13"]
     y-axis "stars" 91 --> 96
-    line [92, 93, 94, 95]
+    line [92, 93, 94, 95, 95]
 ```
 
-2026-11-13 92 → 2026-12-12 95（+3）
+2026-11-14 92 → 2026-12-13 95（+3）
 
 
 ---

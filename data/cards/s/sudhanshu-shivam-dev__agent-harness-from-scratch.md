@@ -41,6 +41,18 @@
 > L3: A minimal, production-shaped **ReAct agent framework** built from first principles in pure Python — no LangChain, no
 > L48: - **Evaluation harness** — runs the agent over a task set, logs full trajectories, and scores with rule-based, **tr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sudhanshu-shivam-dev/agent-harness-from-scratch 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d34981322e04` · [字段定义](../../DATASET.md)*

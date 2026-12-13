@@ -40,6 +40,18 @@
 > L15: **Bridge-DSH** places a native bottom-right control panel (`Settings`, `Tasks`, `Doctor`) directly inside DeepSeek 
 > L57: Requirements: Node.js **22.19+** and DeepSeek Harness **0.2.2+** (`>=0.2.2-rc.1 <0.2.3`). Install the prebuilt `@dr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DRAG0NM/Bridge-DSH 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c4d7f5c308e2` · [字段定义](../../DATASET.md)*

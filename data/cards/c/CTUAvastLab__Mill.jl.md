@@ -45,12 +45,12 @@ Mill.jl（Multiple Instance Learning Library）是基于 Flux.jl 的 Julia 机�
 ```mermaid
 xychart-beta
     title "CTUAvastLab/Mill.jl 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-13 93 → 2026-12-12 93（+0）
+2026-11-14 93 → 2026-12-13 93（+0）
 
 
 ---

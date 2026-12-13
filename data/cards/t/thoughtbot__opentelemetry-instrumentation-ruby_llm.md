@@ -46,12 +46,12 @@ thoughtbot 维护的 Ruby gem，为 RubyLLM 应用接入 OpenTelemetry 追踪：
 ```mermaid
 xychart-beta
     title "thoughtbot/opentelemetry-instrumentation-ruby_llm 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-13 55 → 2026-12-12 55（+0）
+2026-11-14 55 → 2026-12-13 55（+0）
 
 
 ---

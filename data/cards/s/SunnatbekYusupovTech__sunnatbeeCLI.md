@@ -45,12 +45,12 @@ Aidevix CLI 是一个 bash 脚本启动器，用单条 aidevix 命令通过 fzf 
 ```mermaid
 xychart-beta
     title "SunnatbekYusupovTech/sunnatbeeCLI 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-13 21 → 2026-12-12 21（+0）
+2026-11-14 21 → 2026-12-13 21（+0）
 
 
 ---

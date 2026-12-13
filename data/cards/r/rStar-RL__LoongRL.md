@@ -44,13 +44,13 @@ LoongRL 是基于定制版 veRL（HybridFlow）的强化学习训练框架，用
 
 ```mermaid
 xychart-beta
-    title "rStar-RL/LoongRL 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "rStar-RL/LoongRL 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 38 --> 41
-    line [40, 39]
+    line [40, 39, 39]
 ```
 
-2026-11-13 40 → 2026-12-12 39（-1）
+2026-11-14 40 → 2026-12-13 39（-1）
 
 
 ---

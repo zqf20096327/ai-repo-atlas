@@ -41,6 +41,18 @@
 > L52: from jkl import load_jkl, infer_whole_page, prob_to_lineart_u8
 > L69: - **Decoder** — merges back to full resolution with RGB skip connections and outputs a per-pixel ink map.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ElyMeteor/JKLinenet 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `343f5c9bd46b` · [字段定义](../../DATASET.md)*

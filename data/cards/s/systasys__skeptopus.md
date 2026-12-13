@@ -43,6 +43,18 @@ SkeptOpus 是一个本地运行的验证工具：读取 AI 编码代理给出的
 > L51: npx skeptopus install             # hooks every AI coding tool it finds
 > L72: The hook checks what the AI said, after it said it. The MCP server lets the AI check before it speaks. `npx skeptop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "systasys/skeptopus 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `814d6e5bf3ab` · [字段定义](../../DATASET.md)*

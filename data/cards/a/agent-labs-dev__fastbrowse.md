@@ -2,9 +2,9 @@
 
 ⭐ 237 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · 组织维护
 
-**给 agent 接入浏览器的 Python 工具：页面控件索引驱动、回答逐条引用原文**
+**给 Agent 一个浏览器的浏览器代理：逐条引用页面原文作答**
 
-一个浏览器 agent：将页面索引为编号控件，由 LLM 从中点名要执行的动作，配 Jev 决策模型判断代码门控问题（如操作是否不可逆）；完整回答中每条声明都附页面原文引用与跳转链接，可传入 schema 返回校验后的数据。提交/支付/删除/发送等不可逆操作默认由代码拦截，密钥仅按声明的 origin 输入且模型只见名称。提供 CLI、Python 库、Node/Go SDK、MCP server，可用自有模型密钥或本地端点运行，另有 fastbrowse Cloud 托管 API。
+fastbrowse 是一个 MIT 许可的浏览器代理工具：把页面索引为可操作控件，由 LLM 按编号指名动作执行；回答中的每条声明引用页面原文并可滚动定位。提交、支付、删除等不可逆操作默认被代码拦截，密钥仅在对应 origin 上输入且模型只见名称。提供 CLI、Python 库、Node/Go SDK、MCP server 与编码代理技能，可驱动本地已登录 Chrome、扩展或 Browser Use Cloud；另提供 fastbrowse Cloud 托管 API 与 Electron 桌面应用。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 页面索引为编号控件，LLM 从中选择动作，无选择器需维护
-- 回答每条声明引用页面原文并可滚动定位
-- 不可逆操作、密钥、步数/时长/金额限额均由代码强制执行
-- CLI/Python/Node/Go SDK/MCP server 多接口，支持本地模型无密钥运行
+- 页面控件索引化，LLM 只能选择页面上存在的动作
+- 回答中每条声明附带页面原文引用与定位链接
+- 不可逆操作、密钥与花费限额由代码门控
+- 支持 CLI/Python/Node/Go SDK/MCP 多种接口与本地模型端点
 
 ## 适用场景
 
-- 让 agent 在已登录的 Chrome 中完成下单、签到等网页任务
-- 抓取页面信息并得到带原文引用、可核查的答案
-- 在内网用本地模型跑浏览器自动化，数据不出网
-- 为编码 agent 提供 MCP server 或 skill 形式的浏览器能力
+- 用自然语言让代理在你的已登录 Chrome 中完成网页任务
+- 需要答案可逐条溯源到页面原文的网页信息提取
+- 在本地/内网模型上运行浏览器代理以保持数据不出网
+- 通过 MCP server 或 SDK 把浏览器能力接入编码代理
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3: **Give your agent a browser.**
 > L15: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
-> L19: - **Answers you can check.** Every claim in a complete answer cites a verbatim quote from the page, with a link
+> L28: - **One agent, every interface.** A CLI, a Python library, Node and Go SDKs that need no Python, an MCP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "agent-labs-dev/fastbrowse 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 224 --> 238
-    line [225, 229, 230, 231, 232, 234, 235, 236, 237, 237]
+    title "agent-labs-dev/fastbrowse 星数(近 9 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-13"]
+    y-axis "stars" 228 --> 238
+    line [229, 230, 231, 232, 234, 235, 236, 237, 237]
 ```
 
-2026-11-13 225 → 2026-12-12 237（+12）
+2026-11-14 229 → 2026-12-13 237（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2676829c0f03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f250e363f6f7` · [字段定义](../../DATASET.md)*

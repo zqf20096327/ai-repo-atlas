@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Unknown-Future1/astrbot_plugin_breeze_tts 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-12"]
+    title "Unknown-Future1/astrbot_plugin_breeze_tts 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-12", "2026-12-13"]
     y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    line [4, 6, 7, 7]
 ```
 
-2026-11-23 4 → 2026-12-12 7（+3）
+2026-11-23 4 → 2026-12-13 7（+3）
 
 
 ---

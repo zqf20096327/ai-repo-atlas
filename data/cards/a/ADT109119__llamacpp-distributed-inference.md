@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ADT109119/llamacpp-distributed-inference 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-26", "2026-12-12"]
+    title "ADT109119/llamacpp-distributed-inference 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-12", "2026-12-13"]
     y-axis "stars" 94 --> 98
-    line [95, 96, 97]
+    line [95, 96, 97, 97]
 ```
 
-2026-11-13 95 → 2026-12-12 97（+2）
+2026-11-14 95 → 2026-12-13 97（+2）
 
 
 ---

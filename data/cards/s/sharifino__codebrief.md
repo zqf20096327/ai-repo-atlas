@@ -40,6 +40,18 @@ Windows 桌面工具，将仓库整理为无密钥、带精确 token 计数的�
 > L5:  A fast Windows desktop instrument that turns messy repositories into surgical, secret-free, token-counted prompts f
 > L3:  Stop burning coding-agent quotas. Feed clean, verified codebase context to any AI chat in 2 seconds.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sharifino/codebrief 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-12 3 → 2026-12-13 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cf0672dca2ef` · [字段定义](../../DATASET.md)*

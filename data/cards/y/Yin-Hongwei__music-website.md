@@ -41,6 +41,18 @@
 > L69: |**AI 工坊**|多轮对话作词、风格设定（时长/曲风/人声/音色）、AI 作曲、试听与下载、生成历史|
 > L79: |**AI**|Ollama 或任意 OpenAI 兼容 LLM（对话/作词）· ACE-Step 1.5（音频生成，需本地自部署）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yin-Hongwei/music-website 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 6779 --> 6783
+    line [6780, 6782]
+```
+
+2026-12-12 6,780 → 2026-12-13 6,782（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ffe95fb325f4` · [字段定义](../../DATASET.md)*

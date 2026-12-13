@@ -40,6 +40,18 @@
 > L18: 这套开源模板将真实高频工作流（单日稳定承载 170+ 条真实消息）抽象成**零硬编码、完全配置驱动、开箱即用**的本地守护框架与协作规范，支持 **T3 Code / Claude Code / Codex / 任意自定义 Web
 > L128: 本框架通过标准 JSON + `HMAC-SHA256` 签名 Webhook 与本地 CLI 完全解耦（完整说明见 docs/architecture.md）：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alllynnn/lark-doppel 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ca71591fb055` · [字段定义](../../DATASET.md)*

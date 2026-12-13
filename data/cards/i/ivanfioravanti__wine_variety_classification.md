@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivanfioravanti/wine_variety_classification 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "ivanfioravanti/wine_variety_classification 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 128 --> 131
-    line [129, 130]
+    line [129, 130, 130]
 ```
 
-2026-11-13 129 → 2026-12-12 130（+1）
+2026-11-14 129 → 2026-12-13 130（+1）
 
 
 ---

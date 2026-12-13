@@ -2,9 +2,9 @@
 
 ⭐ 361 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
 
-**让 Hermes agent 说话与听话的 Fish Audio 官方插件**
+**让 Hermes agent 说与听的 Fish Audio 语音插件：TTS/STT/语音克隆**
 
-Fish Audio 官方维护的 Hermes Agent 语音插件，为 Hermes CLI、消息应用与 Desktop 语音回复、朗读、语音笔记提供 TTS/STT 通道。支持 80+ 语言的表情语音（情绪/气声/笑等标签控制）、流式语音、社区语音库检索、短样本克隆与文字描述设计声音；语音笔记用 transcribe-2-pro 转写，实时听写逐词出字幕，可输出说话人分离与 SRT。需 Fish Audio API key，合成、转写、克隆按用量计费；发音词典、账户查询等工具免费。
+Fish Audio 官方维护的 Hermes Agent 语音插件：为 agent 提供富有表现力的语音合成（S3/S2/Drama-3 模型，支持情绪与逐词标签，80+ 语言）、实时逐词听写与转写、从样本克隆声音或文字描述设计声音。提供 /fish 聊天命令、hermes fish 脚本化 CLI（--json、退出码稳定）与 fish_audio 工具集。合成/转写/克隆按 Fish API 计费，需 Fish Audio API key，部分操作经 Hermes 审批门控。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Fish Audio 官方维护的 Hermes Agent 语音插件，为 Hermes CLI、消息�
 
 ## 能力要点
 
-- 表情语音：[excited]/[whispering] 等标签与 drama-3 自然语言导演控制
-- 语音克隆与文字描述设计声音，删除操作经 Hermes 审批门
-- 流式语音与实时听写（transcribe-stream-2 逐词字幕）
-- fish_pronunciations 可复用发音词典，支持版本管理与冲突处理
+- 语音合成支持情绪/风格标签与多说话人对话及自定义发音
+- 流式语音回复，CLI 语音模式与 Desktop 逐句播放
+- 声音克隆、文字描述设计声音与社区声音库检索
+- 转写含说话人分轮、时间戳与 SRT 字幕输出
 
 ## 适用场景
 
-- 给 Hermes agent 配置语音回复与朗读能力
-- 从聊天中搜索社区声音或克隆自己的声音
-- 转写会议音频并生成带说话人与时间戳的字幕
-- 定时生成口播简报（配合 Hermes cron）
+- 让 agent 以语音回复消息并朗读内容
+- 把会议录音转成带说话人与字幕的文本
+- 为支持 agent 设计专属声音
+- 定时生成语音晨报推送
 
 ## 场景标签
 
@@ -40,20 +40,19 @@ Fish Audio 官方维护的 Hermes Agent 语音插件，为 Hermes CLI、消息�
 
 > L7: The official Fish Audio plugin for Hermes Agent,
 > L8: maintained by Fish Audio. It works in the Hermes CLI, every messaging app Hermes supports and the Desktop app.
-> L55: Audio the speech and transcription provider where none is set, and replaces another provider only if you confirm
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fishaudio/fish-audio-hermes 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "fishaudio/fish-audio-hermes 星数(近 13 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 32 --> 394
-    line [63, 62, 64, 65, 64, 65, 364, 362, 360, 359, 360, 361]
+    line [63, 62, 64, 65, 64, 65, 364, 362, 360, 359, 360, 361, 361]
 ```
 
-2026-11-20 63 → 2026-12-12 361（+298）
+2026-11-20 63 → 2026-12-13 361（+298）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `86006b3a0128` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `65570ec0297a` · [字段定义](../../DATASET.md)*

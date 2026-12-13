@@ -42,6 +42,18 @@
 > L29: `build-with-ai` solves this by breaking application development into structured, sequential engineering phases. It 
 > L36: - **AI Editor Ready**: Ships with a native Model Context Protocol (MCP) server and automatic editor rules synchroni
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PicadoLabs/build-with-ai 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-12 11 → 2026-12-13 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `953659f8fcde` · [字段定义](../../DATASET.md)*

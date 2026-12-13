@@ -2,9 +2,9 @@
 
 ⭐ 10,075 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
 
-**面向 CSV/TSV/JSON 等键值数据的命令行处理工具集**
+**面向 CSV/TSV/JSON 等表格数据的命令行处理工具**
 
-Miller（mlr）是处理命名索引数据（CSV、TSV、JSON、JSON Lines、位置索引数据）的多功能命令行工具，对标 awk/sed/cut/join/sort 但以键值对为数据结构。支持字段计算、排序、统计聚合、格式转换与美化打印；流式处理单记录驻留内存，可处理超过 RAM 大小的文件。用 Go 编写，零运行时依赖，单一二进制分发。另提供 agent skill、MCP server 与 llms.txt 供 AI 使用。
+Miller 以类 Unix 工具（awk/sed/cut/join/sort）的方式处理按名称索引的数据，支持 CSV、TSV、JSON、JSON Lines 及位置索引格式，提供字段计算、排序、统计聚合、格式转换等操作。采用流式单遍算法，可处理大于内存的文件；用 Go 编写，编译为单一二进制文件，无运行时依赖。提供跨平台包管理器安装与源码构建。附带 AI agent skill、MCP server 与 llms.txt 文档入口。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Miller（mlr）是处理命名索引数据（CSV、TSV、JSON、JSON Lines、位
 
 ## 能力要点
 
-- 处理 CSV/TSV/JSON/JSON Lines 等多种格式并可互相转换
-- 流式处理，文件可大于可用 RAM，支持 tail -f 场景
-- 提供 agent skill、MCP server 和 llms.txt
-- Go 编写，零运行时依赖，单一二进制
+- 支持 CSV/TSV/JSON/JSON Lines/位置索引多种格式及格式间转换
+- 流式单遍处理，可操作超过内存大小的文件
+- 用 Go 编写，单一二进制、零运行时依赖
+- 提供 AI agent skill、MCP server 与 llms.txt
 
 ## 适用场景
 
-- 清洗和准备数据后再导入 R/pandas
-- 处理日志文件并筛选子流转成 CSV
-- 扁平化 LLM 调用日志等嵌套 JSONL 便于分析
-- 数据库进出数据的客户端侧切片与格式化
+- 清洗和准备数据以便导入 R/pandas 等分析工具
+- 处理日志文件并转换为 CSV 做统计分析
+- 扁平化嵌套 JSON Lines（API 日志、微调数据集）为 CSV
+- 数据库查询结果的客户端侧切片与重排
 
 ## 场景标签
 
- · 领域:命令行数据处理工具
+ · 领域:数据处理/命令行工具
 
 ## 证据(README 行号)
 
 > L3: **Miller is like awk, sed, cut, join, and sort for data formats such as CSV, TSV, JSON, JSON Lines, and positionally
-> L141: * Miller is written in portable, modern Go, with **zero runtime dependencies**.
-> L150: * Miller and AI: the Miller agent skill, MCP server, and llms.txt
+> L143: * Miller is written in portable, modern Go, with **zero runtime dependencies**.
+> L152: * Miller and AI: the Miller agent skill, MCP server, and llms.txt
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "johnkerl/miller 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 10072 --> 10075
-    line [10073, 10074, 10074]
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 10072 --> 10076
+    line [10073, 10074, 10075]
 ```
 
-2026-12-06 10,073 → 2026-12-12 10,074（+1）
+2026-12-06 10,073 → 2026-12-13 10,075（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d67735fa1183` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e4236f27d251` · [字段定义](../../DATASET.md)*

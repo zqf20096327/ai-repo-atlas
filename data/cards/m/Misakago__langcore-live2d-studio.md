@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Misakago/langcore-live2d-studio 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 524 --> 2234
-    line [666, 2092]
+    title "Misakago/langcore-live2d-studio 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 461 --> 2924
+    line [666, 2092, 2719]
 ```
 
-2026-12-10 666 → 2026-12-12 2,092（+1,426）
+2026-12-10 666 → 2026-12-13 2,719（+2,053）
 
 
 ---

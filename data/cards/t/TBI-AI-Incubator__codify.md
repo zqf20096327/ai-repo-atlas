@@ -45,12 +45,12 @@ Codify Core 接收 PDF、文本与已有 Akoma Ntoso XML，经 OCR/转录与锚�
 ```mermaid
 xychart-beta
     title "TBI-AI-Incubator/codify 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-13 14 → 2026-12-12 15（+1）
+2026-11-14 14 → 2026-12-13 15（+1）
 
 
 ---

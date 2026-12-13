@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "krishnakumaragrawal/Artificial-Intelligence-based-Online-Exam-Proctoring-System 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 64 --> 67
-    line [65, 66, 66]
+    title "krishnakumaragrawal/Artificial-Intelligence-based-Online-Exam-Proctoring-System 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 65 --> 67
+    line [66, 66]
 ```
 
-2026-11-13 65 → 2026-12-12 66（+1）
+2026-11-14 66 → 2026-12-13 66（+0）
 
 
 ---

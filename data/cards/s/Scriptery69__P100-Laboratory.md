@@ -40,6 +40,18 @@
 > L17: - the **patches** we wrote on top of the open-source engines (llama.cpp, the Strata/sFNX split engine via Scream-P1
 > L9: P100 Laboratory is a one-workstation research log. It covers what it takes to make 2025–2026 frontier-class open mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Scriptery69/P100-Laboratory 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-12 3 → 2026-12-13 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1389da3b566b` · [字段定义](../../DATASET.md)*

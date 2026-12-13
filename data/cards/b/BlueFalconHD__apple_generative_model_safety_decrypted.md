@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BlueFalconHD/apple_generative_model_safety_decrypted 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 317 --> 319
-    line [318, 318]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 316 --> 319
+    line [318, 317]
 ```
 
-2026-11-13 318 → 2026-12-12 318（+0）
+2026-11-14 318 → 2026-12-13 317（-1）
 
 
 ---

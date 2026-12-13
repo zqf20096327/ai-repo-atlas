@@ -2,9 +2,9 @@
 
 ⭐ 432 · JavaScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/SilvaTechB/silva-md-bot) · [官网](https://silva-session-selector.vercel.app/) · 组织维护
 
-**WhatsApp 多设备机器人：1400+ 命令、AI 助手与群组自动化**
+**WhatsApp 多设备机器人：1400+ 命令、AI 助手与自动化功能**
 
-基于 Node.js 与 Baileys 的 WhatsApp 多设备机器人，通过 Session ID 绑定用户账号后运行，提供命令菜单、群组防骚扰套件（防删除/防链接/防刷屏等 9 项）、YouTube/TikTok/Instagram 等媒体下载，以及带工具调用与持久记忆的 Agent v2 助手（默认走 ch.at 无需 API key，可选 OpenAI 兼容接口）。部署支持一键按钮到 Heroku/Railway/Koyeb/Replit 等主机，或本地 git clone 用 PM2 常驻；Postgres 存储为可选，未配置时仍可运行。
+运行于 WhatsApp 多设备协议的机器人，通过 Session ID 绑定用户账号，提供 1,400+ 命令与 19 类功能：群组防护（反删除/反链接/反刷屏）、社交媒体媒体下载（YouTube/TikTok/Instagram 等）、AI 助手（Agent v2，默认经 ch.at 后端，无需 API key，支持工具调用、持久记忆、网络查询）、TTS、翻译、天气等。可一键部署至 Silva Host、Heroku、Railway、Koyeb、Replit，也可本地以 Node.js 20+ 与 PM2 运行；Postgres 存储为可选，聊天内容以 AES-256-GCM 加密。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- Agent v2 助手支持工具调用、网页查询与持久聊天记忆，默认 ch.at 后端免 API key
-- 9 项群组保护功能（anti-call/anti-delete/anti-link/anti-flood 等）
-- 多平台一键部署按钮（Heroku/Railway/Koyeb/Replit/Silva Host）
-- 媒体下载命令覆盖 YouTube、TikTok、Instagram、Facebook、X
+- 1,400+ 命令，含群组防护套件与社交媒体下载
+- Agent v2 助手默认使用 ch.at 后端，无需 API key，支持工具调用与持久聊天记忆
+- 支持 Silva Host/Heroku/Railway/Koyeb/Replit 一键部署
+- 可选 Postgres 存储，会话与 Agent 对话以 AES-256-GCM 加密
 
 ## 适用场景
 
-- 在 WhatsApp 群组中自动管理链接、刷屏与成员变动
-- 聊天中直接调用 AI 助手做计算、查天气、翻译
-- 下载各社交平台视频/音频并发送到聊天
-- 自托管一个长期在线的 WhatsApp 机器人
+- 在 WhatsApp 群组中自动执行防护与消息恢复
+- 在聊天中直接下载 YouTube/TikTok 等平台媒体
+- 通过对话式 AI 助手完成计算、查询与天气获取
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: > **A powerful multi-device WhatsApp bot — 1,400+ commands, AI agent, 19 smart features, anti-ban protection.**
-> L159: Try it with `.autopilot calculate 25 * 4`, `.autopilot weather in Nairobi`, or `.autopilot remember that I prefer 
-> L217: AI
+> L133: Agent v2 is the primary Silva assistant backed by ch.at and does not require an API key. It can use approved tools
+> L252: |`Silva, ...` / `.silva` / `.ask` / `.ai`|Prefix-free or command-based AI assistant with persistent memory|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SilvaTechB/silva-md-bot 星数(近 12 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13"]
     y-axis "stars" 419 --> 433
     line [420, 421, 422, 421, 422, 423, 424, 425, 430, 431, 432, 432]
 ```
 
-2026-11-13 420 → 2026-12-12 432（+12）
+2026-11-14 420 → 2026-12-13 432（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `6d2d2efb7183` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `08fa2f590dbd` · [字段定义](../../DATASET.md)*

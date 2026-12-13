@@ -41,6 +41,18 @@
 > L41:     CORE --> LLM["AI Engine (core/gemini.py · Ollama)"]
 > L59: |**Voice & Wake Word**|Gemini Live, local Whisper STT, Piper TTS, push-to-talk & wake-word|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohitraj8503/JARVIS-Mark-LVII 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 7 --> 18
+    line [8, 17]
+```
+
+2026-12-12 8 → 2026-12-13 17（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2751e263c311` · [字段定义](../../DATASET.md)*

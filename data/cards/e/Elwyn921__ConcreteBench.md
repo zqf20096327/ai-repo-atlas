@@ -40,6 +40,18 @@ ConcreteBench 是一个开放数据集及 Python 加载器：汇总 81 个公开
 > L15: ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, b
 > L16: for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Elwyn921/ConcreteBench 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-12 3 → 2026-12-13 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2a6cbce53e77` · [字段定义](../../DATASET.md)*

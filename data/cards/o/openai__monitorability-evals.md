@@ -44,13 +44,13 @@ OpenAI 发布的监测能力评测数据集，对应 Monitoring Monitorability �
 
 ```mermaid
 xychart-beta
-    title "openai/monitorability-evals 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-03", "2026-12-12"]
-    y-axis "stars" 108 --> 113
-    line [109, 110, 111, 112, 112]
+    title "openai/monitorability-evals 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-03", "2026-12-13"]
+    y-axis "stars" 109 --> 113
+    line [110, 111, 112, 112]
 ```
 
-2026-11-13 109 → 2026-12-12 112（+3）
+2026-11-14 110 → 2026-12-13 112（+2）
 
 
 ---

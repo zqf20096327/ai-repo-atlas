@@ -2,15 +2,15 @@
 
 ⭐ 424 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**在聊天应用内运行的个人 AI agent，构建于已有 AI 订阅之上**
+**在既有聊天软件里运行的开源个人 Agent 机器人**
 
-基于 pi-durable 构建的开源 bot（MIT，Node 24+，npm 分发），把个人 agent 接入 Slack、Discord、Telegram、Feishu/Lark、微信、Teams（预览）、WhatsApp（预览）等渠道。机制：code mode 下 agent 拥有 shell/文件/浏览器等通用工具并自行写脚本执行；三种唤醒方式（被提及、自主判断、定时巡查），可配 judge 分类器过滤群消息；崩溃后断点续跑，跨渠道单一记忆（本地 SQLite 日志）；长任务交给子 agent 后台处理；需人工步骤时向手机发送一次性链接。
+pi-durable-bot（Pots）构建于 pi-durable 之上，把个人 AI Agent 接入 Slack、Discord、Telegram、飞书、微信、邮件等渠道，复用用户已有的订阅或 API key 作为模型来源。机制上包括：跨渠道共享的本地 SQLite 消息日志与记忆、三种唤醒方式（被 @、自行判断是否相关、定时巡视）、代码模式（读写文件、shell、屏幕操作）、崩溃后从断点续跑、以及把长任务交给后台子 Agent。MIT 许可，需 Node 24+，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- code mode：agent 自行编写并运行脚本，工具包括 read/write/edit/bash/screen 等
-- 三种唤醒机制与可配置 judge 分类器（本地模型或快速分类器）
-- 本地 SQLite 消息日志，跨渠道单一记忆，崩溃后续跑
-- 支持订阅登录（ChatGPT/Claude 等）、40+ 提供商 API key 或本地模型
+- 接入 Slack/Discord/Telegram/飞书/微信/邮件等渠道，一个机器人多渠道共享记忆
+- 订阅登录（ChatGPT、Claude、Grok 等）、40+ 提供商 API key 或本地模型（Ollama/llama.cpp）任选
+- 代码模式：Agent 自行编写并运行脚本，具备 shell、文件与屏幕操作能力
+- 本地 SQLite 日志保存全部消息，支持崩溃续跑与后台子 Agent 分工
 
 ## 适用场景
 
-- 在 Slack/Discord/Telegram 群组里放一个按职责主动响应的 bot
-- 用手机指派任务，让 agent 在自己电脑上完成并只在必要时打扰
-- 用已有 AI 订阅或本地模型驱动个人自动化助手，数据留在本机
+- 在手机上通过 Telegram/微信给 Agent 派活，它完成后再通知我
+- 让机器人监听群聊，只在涉及自己职责时发言并处理任务
+- 在自己的电脑/服务器上运行一个不受单一厂商锁定、数据留在本地的个人助理
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L16: Built on pi-durable
-> L40: Sign in with the subscription you have, or use an API key or a local model. Choose the models.
-> L86: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
+> L9: The full personal agent, right inside the chat apps you already use,
+> L45:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
+> L112: Every message in every place you invite it to lands in one inbox: channel messages that never mention it, edits, d
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Crokily/pi-durable-bot 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 25 --> 452
-    line [60, 63, 66, 69, 72, 73, 75, 78, 79, 82, 89, 94, 98, 103, 105, 106, 112, 146, 315, 330, 337, 340, 372, 408, 417]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 27 --> 460
+    line [63, 66, 69, 72, 73, 75, 78, 79, 82, 89, 94, 98, 103, 105, 106, 112, 146, 315, 330, 337, 340, 372, 408, 417, 424]
 ```
 
-2026-11-13 60 → 2026-12-12 417（+357）
+2026-11-14 63 → 2026-12-13 424（+361）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dfbbfeadb977` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f8baa82c725e` · [字段定义](../../DATASET.md)*

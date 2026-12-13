@@ -41,6 +41,18 @@
 > L4: **Samsung Galaxy S24 Ultra** (Snapdragon 8 Gen 3, 12 GB RAM) and **S26 Ultra** (Snapdragon 8 Elite Gen 5), using the
 > L10: - The NPU runs the large dense matrices (own FastRPC skel, HVX int8 tile kernels, dspqueue transport)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrOplus/hexqwen 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-12 6 → 2026-12-13 9（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5dbc094f0d26` · [字段定义](../../DATASET.md)*

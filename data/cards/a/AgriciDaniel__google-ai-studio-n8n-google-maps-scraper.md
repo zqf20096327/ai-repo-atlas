@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/google-ai-studio-n8n-google-maps-scraper 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-13 36 → 2026-12-12 37（+1）
+2026-11-14 36 → 2026-12-13 37（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 217 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
 
-**Algorand 区块链生态资源策展清单，面向开发者**
+**Algorand 区块链资源的策展清单（awesome list）**
 
-由 awesome-algorand 组织维护的 Algorand 区块链资源清单：收录官方资源、AlgoKit 官方工具链与模板、课程教程、社区开源项目、以及 C++/Go/Python/JS/Java/.NET 等多语言 SDK 与开发工具。内容围绕智能合约开发（PyTeal/TEAL）、DApp 构建与链上工具展开，按类别组织为索引式目录，不提供可安装的本体软件，供开发者和学习者按需检索链接。
+围绕 Algorand 区块链的策展资源清单，收录官方资源、AlgoKit 开发工具链（CLI、调试器、编译器、模板）、学习课程与教程、社区项目、以及 C++/Dart/Go/PHP/Python/JavaScript/Java/.NET 等多语言 SDK 链接。面向在 Algorand 网络上构建应用的开发者与学习者，按目录层级组织条目并附一句话说明，本身不提供可安装运行的软件。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录官方资源、AlgoKit 工具链与社区模板
-- 覆盖多语言 SDK（C++/Go/Python/JS/Java/.NET 等）
-- 包含课程、教程与约 30 个社区开源项目条目
+- 收录 AlgoKit 官方工具链：CLI、VSCode 调试器、Python/TS 到 TEAL 的编译器、客户端生成器
+- 提供 crash course、通用课程与实操教程的学习路径
+- 覆盖 C++/Dart/Go/PHP/Python/JS/Java/.NET 多语言 SDK 索引
+- 收录基于 Algorand 的社区开源项目与工具清单
 
 ## 适用场景
 
-- 查找 Algorand 各语言的官方与社区 SDK
-- 入门 Algorand 智能合约开发时寻找课程与教程
-- 发现构建在 Algorand 上的开源项目与工具
+- 查找 Algorand 智能合约开发的官方工具与入门模板
+- 按语言筛选 Algorand SDK 开始接入
+- 寻找 Algorand 学习课程和教程入门区块链开发
 
 ## 场景标签
 
@@ -43,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "awesome-algorand/awesome-algorand 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-26", "2026-12-12"]
+    title "awesome-algorand/awesome-algorand 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-12", "2026-12-13"]
     y-axis "stars" 214 --> 218
-    line [217, 216, 215, 216]
+    line [217, 216, 215, 216, 217]
 ```
 
-2026-11-13 217 → 2026-12-12 216（-1）
+2026-11-14 217 → 2026-12-13 217（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9b337b33ce58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `da08fcdb93fc` · [字段定义](../../DATASET.md)*

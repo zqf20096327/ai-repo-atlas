@@ -40,6 +40,18 @@
 > L7: An open-source AI chatbot app template built with Next.js, the Vercel AI SDK and NVIDIA NIM.
 > L23: This template uses the NVIDIA NIM API to fetch the models and make inferences. The Vercel AI SDK is used to stream 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lakshaybhushan/nextjs-nvidia-chatbot 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-12 14 → 2026-12-13 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b4a2bfa5e94c` · [字段定义](../../DATASET.md)*

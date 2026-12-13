@@ -44,12 +44,12 @@ Pair Adjacent Violators 算法的 Rust 实现，用于保序回归：输入带�
 ```mermaid
 xychart-beta
     title "sanity/pav.rs 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-13 13 → 2026-12-12 13（+0）
+2026-11-14 13 → 2026-12-13 13（+0）
 
 
 ---

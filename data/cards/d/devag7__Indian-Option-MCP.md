@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "devag7/Indian-Option-MCP 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-12"]
-    y-axis "stars" 26 --> 29
-    line [27, 28]
+    title "devag7/Indian-Option-MCP 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-12-03 27 → 2026-12-12 28（+1）
+2026-12-03 27 → 2026-12-13 29（+2）
 
 
 ---

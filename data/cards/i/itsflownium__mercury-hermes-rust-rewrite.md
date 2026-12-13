@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsflownium/mercury-hermes-rust-rewrite 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 27 --> 142
-    line [36, 37, 38, 133]
+    title "itsflownium/mercury-hermes-rust-rewrite 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 23 --> 180
+    line [36, 37, 38, 133, 167]
 ```
 
-2026-12-06 36 → 2026-12-12 133（+97）
+2026-12-06 36 → 2026-12-13 167（+131）
 
 
 ---

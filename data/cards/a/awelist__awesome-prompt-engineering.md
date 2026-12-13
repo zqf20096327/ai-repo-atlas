@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "awelist/awesome-prompt-engineering 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-12"]
+    title "awelist/awesome-prompt-engineering 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 254 --> 258
-    line [255, 256, 257]
+    line [255, 256, 257, 257]
 ```
 
-2026-11-18 255 → 2026-12-12 257（+2）
+2026-11-18 255 → 2026-12-13 257（+2）
 
 
 ---

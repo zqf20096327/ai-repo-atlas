@@ -1,10 +1,10 @@
 # gymcoach-app/gymcoach
 
-⭐ 208 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gymcoach-app/gymcoach) · [官网](https://demo-gymcoach.mesureprivee.com) · 个人维护
+⭐ 208 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gymcoach-app/gymcoach) · [官网](https://demo-gymcoach.mesureprivee.com) · 组织维护
 
-**自托管健身训练追踪器，内置基于个人训练数据的 AI 教练**
+**自托管健身训练追踪应用，接入 LLM 教练**
 
-可自部署的力量与有氧训练追踪应用：记录组数/次数/RIR、内置休息计时器、杠铃配重计算、渐进负荷建议、超.set 组管理、1RM/容量趋势与肌肉热力图，支持从手表文件导入有氧数据（FIT/TCX/GPX）、离线 PWA 与多用户数据隔离。AI 部分包括自然语言训练记录解析、AI 教练周报对话与一句话生成训练计划，运行在用户自选的 LLM key 上；不配置 key 时仍可作为纯追踪器使用。通过 Docker 一条命令部署，数据存自建 Postgres，MIT 许可。
+自托管的健身训练追踪器，覆盖力量与有氧记录：组/次数/RIR 快速记录、e1RM 与容量分析、肌肉热图、手表 FIT/TCX/GPX 文件导入、离线 PWA、多用户数据隔离与 11 种界面语言。未配置 AI key 时仍是完整追踪器；配置 ANTHROPIC_API_KEY、OpenRouter 或本地模型后启用 AI 教练、对话与训练计划生成。通过 Docker 一条命令部署，MIT 许可，仓库由 Claude Code agent 参与维护。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- AI 教练、对话与程序生成，支持 Anthropic/OpenRouter/本地模型 key
-- 自然语言快速录入训练组（由 AI 解析）
-- e1RM/容量/肌肉热力图等进度分析，含停滞性检测与减载建议
-- 离线 PWA 记录、FIT/TCX/GPX 有氧导入、多用户隔离
+- 离线优先 PWA，支持自然语言录入训练组（AI 解析）
+- 接入 Claude/OpenRouter/本地模型，自带 key 运行 AI 教练
+- 无 AI key 时仍为完整可用的训练追踪器
+- 支持 ChatGPT/MCP 连接器与手表 cardio 文件导入
 
 ## 适用场景
 
-- 在自己的服务器上记录力量与有氧训练并查看进度
-- 让 AI 教练基于自己的历史数据给周度指导与训练计划
-- 在健身房无网环境下离线记录训练
-- 替代按订阅收费的云健身应用并保留数据自主权
+- 在家用服务器上自托管替代云端健身订阅应用
+- 用 AI 教练基于自己的训练数据生成计划并解释建议
+- 无网络环境下离线记录健身房训练
+- 从手表文件导入有氧数据并查看力量进度图表
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:健康健身/自托管应用
 
 ## 证据(README 行号)
 
-> L3: **The self-hosted workout tracker with an AI coach that actually knows your training.**
 > L49: With no AI key set, GymCoach is still a clean, fast tracker. Add a key later to
+> L54: All you need is Docker on an x86_64 host (arm64 images are tracked in #411).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gymcoach-app/gymcoach 星数(近 17 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 182 --> 210
-    line [184, 185, 187, 190, 196, 198, 199, 200, 202, 200, 201, 202, 203, 202, 207, 208, 208]
+    title "gymcoach-app/gymcoach 星数(近 16 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 183 --> 210
+    line [185, 187, 190, 196, 198, 199, 200, 202, 200, 201, 202, 203, 202, 207, 208, 208]
 ```
 
-2026-11-13 184 → 2026-12-12 208（+24）
+2026-11-14 185 → 2026-12-13 208（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `917f1e60e5bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3682624c6f36` · [字段定义](../../DATASET.md)*

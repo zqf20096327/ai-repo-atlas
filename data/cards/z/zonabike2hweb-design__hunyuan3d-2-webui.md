@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zonabike2hweb-design/hunyuan3d-2-webui 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-10", "2026-12-13"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-12-10 80 → 2026-12-12 80（+0）
+2026-12-10 80 → 2026-12-13 80（+0）
 
 
 ---

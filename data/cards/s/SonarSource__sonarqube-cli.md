@@ -2,9 +2,9 @@
 
 ⭐ 310 · TypeScript · LGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
 
-**将 SonarQube 静态分析接入终端与 AI coding agent 的 CLI**
+**给开发者与 AI 编码 agent 用的 SonarQube 命令行工具**
 
-把 SonarQube Server/Cloud 接入终端的命令行工具，三种用法：为 Claude Code、Copilot CLI、Codex 等安装 pre-tool-use 钩子（提交代码前扫描硬编码密钥并阻止发送给 LLM 提供方）、交互式执行密钥扫描与 issue 查询、脚本化输出 JSON/toon 格式。需连接 SonarQube Cloud 或自托管 Server 并完成 token 认证；本地变更分析仅支持 SonarQube Cloud；提供 brew/mise/安装脚本三种安装方式。
+将 SonarQube Server/Cloud 的静态分析接入终端工作流的 CLI：提供密钥泄露扫描（发现密钥时以退出码 51 报告）、本地变更的服务端问题检测、JSON/table/csv/toon 多格式输出与脚本化查询。面向使用 SonarQube 的开发者与 AI 编码 agent 用户，通过 `sonar integrate` 为 Claude Code、Copilot CLI 等安装 pre-tool-use 钩子、agentic 分析集成与 MCP server。依赖 SonarQube Cloud 或自托管 Server（v2025.1+）账号认证。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 为 Claude Code/Copilot CLI 等安装 pre-tool-use 密钥扫描钩子，阻止密钥发给 LLM 提供方
-- 内置 MCP server，从 agent 直接访问 SonarQube 数据
-- 默认输出 JSON，另有面向 LLM 的 token 高效 toon 格式
-- 通过 sonar auth login 浏览器流程生成 token，支持环境变量供 CI/agent 使用
+- 密钥扫描并在代码送入 LLM 提供商前拦截硬编码凭据
+- 为 Claude Code/Copilot CLI 安装 pre-tool-use 钩子与 MCP server
+- JSON 默认输出及面向 LLM 的 token 高效 toon 格式
+- Git pre-commit/pre-push 钩子与 CI 非交互模式
 
 ## 适用场景
 
-- 让 AI coding agent 在处理代码前自动扫描硬编码密钥
-- 本地快速查看本次改动引入的代码质量与安全问题
-- 脚本化汇总多项目的 issue 严重度报告
+- 提交前在本地扫描代码中的硬编码密钥
+- 不等 CI 直接在终端查询项目代码质量问题
+- 让 Claude Code 等 agent 在处理代码前自动执行密钥检查
+- 在脚本中批量生成跨项目问题报告
 
 ## 场景标签
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "SonarSource/sonarqube-cli 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
     y-axis "stars" 303 --> 311
     line [304, 305, 306, 308, 309, 310, 310]
 ```
 
-2026-11-13 304 → 2026-12-12 310（+6）
+2026-11-14 304 → 2026-12-13 310（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9a3663bd5e10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `673b67215704` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L17: A single model gives you one opinion, with its own blind spots and its own sense of what matters most. Posterior as
 > L27: The agents are the official command-line tools running on your Mac with your own logins. There are no API keys and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TianyuDu/posterior 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8ce83fea4961` · [字段定义](../../DATASET.md)*

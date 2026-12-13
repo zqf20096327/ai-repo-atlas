@@ -2,9 +2,9 @@
 
 ⭐ 500 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
 
-**Milvus 向量数据库的 Java 客户端 SDK**
+**Java 开发者接入 Milvus 向量数据库的官方 SDK**
 
-面向 Java 开发者提供连接与操作 Milvus 向量数据库的客户端 SDK，通过 Maven 或 Gradle 引入依赖即可使用，要求 Java 8 及以上。README 给出 SDK 与 Milvus 各版本（2.0 至 3.0.x）的兼容对照表；自 v2.5.2 起拆分为 milvus-sdk-java 与 milvus-sdk-java-bulkwriter 两个包；另提供 Spring Boot Starter 自动配置 MilvusClientV2，可选启用 zstd gRPC 压缩。SLF4J 为日志所需依赖，examples 目录提供示例代码。
+Milvus 向量数据库的 Java SDK，通过 Maven Central 发布。README 给出 Milvus 服务端与 SDK 各版本的兼容对照表（2.0 至 3.0.x），提供 Maven/Gradle 依赖配置，并从 v2.5.2 起拆分为核心 SDK 与 BulkWriter 两个包；另提供 Spring Boot starter（Java 17+）自动配置 MilvusClientV2，以及可选的 gRPC zstd 压缩开关。要求 Java 8 以上与 Maven 或 Gradle，日志依赖 SLF4J 需加入 classpath。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Maven Central 发布，Maven/Gradle 三种方式引入依赖
-- SDK 与 Milvus 2.0–3.0.x 版本兼容对照表
-- v2.5.2 起拆分出独立 bulkwriter 包
-- Spring Boot Starter 从 milvus.* 属性自动配置客户端
+- 覆盖 Milvus 2.0–3.0.x 的版本兼容对照表
+- 提供 Maven/Gradle 三种语法（Groovy/Kotlin）的依赖配置
+- Spring Boot starter 按 milvus.* 属性自动配置 MilvusClientV2
+- v2.5.2 起拆分出独立的 milvus-sdk-java-bulkwriter 包
 
 ## 适用场景
 
-- 在 Java 应用中读写 Milvus 向量数据库
-- Spring Boot 项目集成 Milvus 客户端
-- 批量导入数据到 Milvus（BulkWriter）
+- 在 Java 应用中连接和操作 Milvus 向量数据库
+- Spring Boot 项目通过 starter 快速集成 Milvus 客户端
+- 需要批量导入数据时使用 BulkWriter 包
 
 ## 场景标签
 
- · 领域:数据库/基础设施
+ · 领域:数据库/向量检索基础设施
 
 ## 证据(README 行号)
 
 > L1: # Milvus Java SDK
 > L5: Java SDK for Milvus. To contribute to this project, please read our contribution guidelines first.
-> L79: For Spring Boot applications (Java 17+), the `milvus-sdk-java-spring-boot-starter` package auto-configures a `Milvu
+> L14: The following table shows compatibilities between Milvus and Java SDK.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-java 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
     y-axis "stars" 499 --> 502
     line [501, 500, 500]
 ```
 
-2026-11-13 501 → 2026-12-12 500（-1）
+2026-11-14 501 → 2026-12-13 500（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `4695fd548ca4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b5151f04fb58` · [字段定义](../../DATASET.md)*

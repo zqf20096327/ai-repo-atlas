@@ -43,12 +43,12 @@ RUSocial 的 OFM / Fame Panel 产品，README 仅提供 Discord 邀请链接与�
 ```mermaid
 xychart-beta
     title "RUSOCIAL-SU/RUSocial-Panel 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
     y-axis "stars" 135 --> 138
     line [137, 136, 136]
 ```
 
-2026-11-13 137 → 2026-12-12 136（-1）
+2026-11-14 137 → 2026-12-13 136（-1）
 
 
 ---

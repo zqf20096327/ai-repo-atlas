@@ -2,9 +2,9 @@
 
 ⭐ 277 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
 
-**ElysiaJS 应用的日志插件：记录请求并支持多后端**
+**面向 ElysiaJS 开发者的请求日志插件库**
 
-面向 ElysiaJS 框架的日志插件，通过 bun 安装后作为插件挂载，在 handler 中用 log 记录请求上下文，输出含时间戳、方法、路径、状态码与耗时的访问行。支持 logFilter 按路径 glob 过滤日志、dev/prod/json 三种预设、按大小/时间/数量轮转的文件日志、九个内置日志后端适配、采样、PII 自动脱敏、请求 ID 与 OpenTelemetry trace 关联；另提供 logixlysia/testing 内存 transport 用于断言路由日志。兼容 Elysia 1.4 与 2 预发布版，MIT 许可。
+ElysiaJS 的日志插件，通过 bun add 安装后在 handler 中以 log 记录请求。核心机制：log.mergeContext 将字段累积进该请求的访问日志行；logFilter 用路径 glob 排除健康检查与静态资源；支持 dev/prod/json 预设、文件日志与按大小/时间轮转、九个内置日志后端适配器、采样与 PII 脱敏；提供 logixlysia/testing 内存传输用于断言路由日志。运行于 Bun，WebSocket 日志在 Elysia 2 上需 Bun 1.4.4+。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- logFilter 按 include/exclude 路径 glob 过滤日志，exclude 优先
-- 九个内置日志目的地适配：Axiom、Datadog、Loki、ClickHouse、Sentry 等
-- 文件日志支持按大小、年龄或数量轮转
-- logixlysia/testing 提供内存 transport 便于测试断言
+- mergeContext 请求上下文与路径 glob 日志过滤（logFilter）
+- 九个内置日志目的地适配器（Datadog、Loki、Sentry、ClickHouse 等）
+- 文件日志按大小/时间轮转，head/tail 采样控制日志量
+- AI usage 记录 AI SDK 调用的 token 数与耗时，配合价格表输出 costUsd
 
 ## 适用场景
 
-- 为 ElysiaJS/Bun 后端服务添加结构化请求日志
-- 过滤健康检查与静态资源路径的日志噪音
-- 将日志投递到 Loki、Datadog 等集中式日志平台
-- 在测试中验证路由产生的日志内容
+- 为 ElysiaJS 后端记录结构化访问日志
+- 把应用日志投递到 Datadog/Loki/ClickHouse 等平台
+- 统计服务中 AI 调用的 token 用量与成本
+- 在测试中断言路由产生的日志内容
 
 ## 场景标签
 
- · 领域:开发工具/日志
+ · 领域:Web 开发/日志与可观测性
 
 ## 证据(README 行号)
 
 > L2:  Logixlysia is a logging library for ElysiaJS
-> L17: Add the plugin, then log from a handler with `log`. Fields you add with `log.mergeContext` land on that request's a
+> L81: - **AI usage**: token counts and timings from AI SDK calls on the request's log. Docs
+> L70: - **Adapters**: nine built-in destinations, Axiom, Better Stack, ClickHouse, Datadog, HyperDX, Loki, OTLP, PostHog,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PunGrumpy/logixlysia 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-30", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-30", "2026-12-13"]
     y-axis "stars" 275 --> 278
     line [276, 277, 277]
 ```
 
-2026-11-13 276 → 2026-12-12 277（+1）
+2026-11-14 276 → 2026-12-13 277（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bad527755885` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6d75e50b2014` · [字段定义](../../DATASET.md)*

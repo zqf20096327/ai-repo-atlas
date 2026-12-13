@@ -2,9 +2,9 @@
 
 ⭐ 307 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
 
-**面向 ClickHouse 运维者的监控仪表盘与 AI 建议顾问**
+**ClickHouse 集群运维监控仪表盘与 AI 优化建议工具**
 
-读取 ClickHouse `system.*` 表，展示集群的查询、合并、复制、存储与健康状态（30+ 图表），并给出 projections、跳数索引、PREWHERE、物化视图等优化建议；建议不自动执行 DDL。内置 AI agent 可用英文问答，并通过 MCP 接入 Claude / Cursor 等客户端；附带 `chm` CLI（TUI 与 doctor 检查）。以 Docker 镜像分发，支持 Docker/Kubernetes/Cloudflare Workers 等部署，GPL-3.0 自托管，另有付费商业许可（发票与支持服务，功能相同）。
+面向 ClickHouse 的仪表盘与运维顾问：读取 system.* 表展示查询、合并、复制、存储与健康状态，并给出 AI 驱动的优化建议（projections、skip indexes、PREWHERE、物化视图），但不会代为执行 DDL。支持多主机单面板查看，内置 AI agent 与 MCP 供 Claude/Cursor 接入，附带 chm CLI 的 TUI 与 chm doctor。通过 Docker/K8s/Workers 等方式自托管，GPL-3.0 免费，商业许可仅提供发票与支持等服务，功能相同。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 读取 system.* 表的多主机集群监控（?host=0）
-- AI advisor 输出索引/分区/物化视图建议，不自动执行 DDL
-- 内置 AI agent + MCP 接入 Claude / Cursor
-- `chm` CLI 提供终端 TUI 与 `chm doctor`
+- 读取 system.* 表展示查询、合并、复制、存储与健康状态（30+ 图表）
+- AI advisor 给出 projections、skip indexes、PREWHERE、物化视图建议，不代执行 DDL
+- 内置 AI agent 与 MCP，可接入 Claude / Cursor
+- chm CLI 提供实时 TUI 与 chm doctor 检查
 
 ## 适用场景
 
-- 集中查看多个 ClickHouse 主机的查询、复制与存储状态
-- 让 AI 给出索引与物化视图优化建议作为第二意见
-- 在终端用 chm doctor 快速做集群健康检查
+- 自托管监控多个 ClickHouse 集群的运行状况
+- 让 AI 顾问给出索引与分区优化建议作为第二意见
+- 在终端用 chm doctor 快速诊断集群健康
 
 ## 场景标签
 
- · 领域:数据库运维/可观测性
+ · 领域:数据库/运维监控
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "chmonitor/chmonitor 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-26", "2026-12-09", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-12-09", "2026-12-13"]
     y-axis "stars" 303 --> 308
     line [304, 305, 306, 307, 307]
 ```
 
-2026-11-13 304 → 2026-12-12 307（+3）
+2026-11-14 304 → 2026-12-13 307（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6e4dd2fcaae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `54bdc3884857` · [字段定义](../../DATASET.md)*

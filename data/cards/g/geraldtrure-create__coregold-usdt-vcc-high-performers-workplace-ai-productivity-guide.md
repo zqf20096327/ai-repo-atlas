@@ -44,13 +44,13 @@ README 是一篇中文推广性质的说明文章，主题为海外办公、写�
 
 ```mermaid
 xychart-beta
-    title "geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 8 --> 60
-    line [12, 28, 35, 42, 41, 56]
+    title "geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 82
+    line [12, 28, 35, 42, 41, 56, 76]
 ```
 
-2026-12-03 12 → 2026-12-12 56（+44）
+2026-12-03 12 → 2026-12-13 76（+64）
 
 
 ---

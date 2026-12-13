@@ -46,12 +46,12 @@ Open Loops 从 Tracker 取 Task，将每个 Ready 状态的 Task 交给一个编
 ```mermaid
 xychart-beta
     title "anubhavshrimal/open-loops 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-13 3 → 2026-12-12 3（+0）
+2026-11-14 3 → 2026-12-13 3（+0）
 
 
 ---

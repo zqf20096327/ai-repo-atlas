@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BV-Venky/excalidraw-architect-mcp 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-12-12"]
+    title "BV-Venky/excalidraw-architect-mcp 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-12-12", "2026-12-13"]
     y-axis "stars" 162 --> 166
-    line [163, 164, 165]
+    line [163, 164, 165, 165]
 ```
 
-2026-11-13 163 → 2026-12-12 165（+2）
+2026-11-14 163 → 2026-12-13 165（+2）
 
 
 ---

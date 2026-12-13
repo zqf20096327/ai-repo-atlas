@@ -41,6 +41,18 @@
 > L42: |**Validators**|Node checks on `PreToolUse` / `PostToolUse` hooks that **block** an insecure write|The model cannot
 > L125: |**4. BUILD**|The `integration-specialist` subagent writes the files, with the validators watching every write.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soyenriquerocha/agente-pagokit 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
+```
+
+2026-12-12 75 → 2026-12-13 75（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7c4e66e1213d` · [字段定义](../../DATASET.md)*

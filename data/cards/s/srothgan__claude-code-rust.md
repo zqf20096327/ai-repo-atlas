@@ -2,9 +2,9 @@
 
 ⭐ 288 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/srothgan/claude-code-rust) · [官网](https://srothgan.github.io/claude-code-rust/) · 个人维护
 
-**Claude Code 的 Rust 原生终端界面替代前端**
+**为 Claude Code 提供原生 Rust 终端界面的前端客户端**
 
-用 Rust 编写的 Claude Code 终端 UI（claude-rs），基于 Ratatui 构建内联渲染：完成的消息与工具输出一次性写入终端滚动缓冲区，仅底部实时区域重绘，避免闪烁并保留终端原生搜索、tmux 复制与文本选择。通过 Anthropic 官方 Agent SDK 本地桥接运行会话，共享 Claude Code 的账号、模型、工具、权限、MCP 与会话历史。提供安装脚本与 npm 安装，npm 包附带预编译二进制与自带 Bun 运行时。项目处于 pre-1.0 阶段，部分功能仍需调用 claude CLI。
+用 Rust 编写的 Claude Code 终端 UI，基于 Ratatui 构建，通过本地桥接调用 Anthropic 官方 Agent SDK 运行会话，账号、模型、工具、文件编辑、权限、MCP 服务器与技能均沿用 Claude Code 本体，仅替换界面层。渲染采用内联方式：完成的消息写入终端 scrollback，仅底部活动区域重绘，从而避免闪烁并保留终端搜索、tmux copy mode 与原生文本选择。需先安装 Claude Code CLI 并保持在 PATH 上；自带预编译二进制与 Bun 运行时，无需 Rust 工具链。项目处于 pre-1.0 阶段，部分功能仍需调用 claude CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 Ratatui 的内联渲染，会话保留在终端滚动缓冲区
-- 通过 Anthropic 官方 Agent SDK 桥接，复用 Claude Code 账号/工具/权限/会话
-- npm 包附带预编译平台二进制与自带 Bun 运行时，无需 Rust 工具链
-- 会话工具：/resume 可搜索选择与分叉、/rewind、/compact、/export Markdown
+- 内联渲染：会话保留在终端 scrollback，无闪烁，支持终端原生搜索与文本选择
+- 通过 Anthropic 官方 Agent SDK 运行，沿用 Claude Code 账号、模型、工具、MCP 与技能
+- 安装包自带预编译平台二进制与 Bun 运行时，无需 Rust 工具链
+- 提供 /resume、/rewind、/compact、/diff、doctor 诊断等会话与支持工具
 
 ## 适用场景
 
-- 在 tmux、SSH 或分屏环境下使用 Claude Code 并保留原生搜索与复制
+- 在 tmux、SSH 或 Windows Terminal 中使用 Claude Code 并依赖终端自身搜索与复制
+- 需要在大输出流式传输时保持滚动位置稳定的 Claude Code 会话
 - 偏好键盘驱动、单一原生二进制的终端界面
-- 导出会话为 Markdown 或回溯分叉历史会话
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: An alternative terminal frontend for Claude Code, written in Rust. Your conversation stays in your terminal's own sc
 > L12: Claude Code Rust (`claude-rs`) is a terminal UI for Claude Code built on Ratatui. It runs your sessions through Ant
+> L18: Install the Claude Code CLI and keep `claude` on `PATH`. A few features the Agent SDK does not support yet still ca
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "srothgan/claude-code-rust 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 277 --> 289
-    line [278, 279, 280, 281, 282, 284, 286, 287, 288, 288]
+    title "srothgan/claude-code-rust 星数(近 9 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 278 --> 289
+    line [279, 280, 281, 282, 284, 286, 287, 288, 288]
 ```
 
-2026-11-13 278 → 2026-12-12 288（+10）
+2026-11-14 279 → 2026-12-13 288（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `577f4aacfee0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `357735f5d711` · [字段定义](../../DATASET.md)*

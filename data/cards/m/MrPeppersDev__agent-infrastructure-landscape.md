@@ -42,6 +42,18 @@
 > L13: ## Five catalogs in one dataset
 > L59: The MCP server exposes the catalog to Claude Code, Claude Desktop, Cursor or any MCP client. It provides 26 read-on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrPeppersDev/agent-infrastructure-landscape 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e1e0247202d2` · [字段定义](../../DATASET.md)*

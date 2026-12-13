@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nnethercott/hannoy 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    title "nnethercott/hannoy 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-11-13 88 → 2026-12-12 89（+1）
+2026-11-14 89 → 2026-12-13 89（+0）
 
 
 ---

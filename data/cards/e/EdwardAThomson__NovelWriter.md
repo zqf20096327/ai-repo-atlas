@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "EdwardAThomson/NovelWriter 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-02", "2026-12-12"]
-    y-axis "stars" 86 --> 90
-    line [87, 88, 89, 89]
+    title "EdwardAThomson/NovelWriter 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    y-axis "stars" 87 --> 90
+    line [88, 89, 89]
 ```
 
-2026-11-13 87 → 2026-12-12 89（+2）
+2026-11-14 88 → 2026-12-13 89（+1）
 
 
 ---

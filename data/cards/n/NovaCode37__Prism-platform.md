@@ -2,9 +2,9 @@
 
 ⭐ 243 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NovaCode37/Prism-platform) · [官网](https://getprism.su) · 个人维护
 
-**自托管 OSINT 平台：26 模块并行扫描生成报告**
+**自托管 OSINT 平台：输入目标聚合 26 个模块的侦察结果**
 
-自托管的 OSINT 侦察平台：输入域名、IP、邮箱、电话或用户名，26 个模块（WHOIS、DNS、crt.sh、Shodan、VirusTotal、breach lookup、Blackbird、Maigret 等）并行查询，结果经 WebSocket 实时流入仪表盘，附带实体关系图、GeoIP 地图、0-100 OPSEC 暴露分与 HTML/PDF/CSV/Markdown 报告导出。AI 部分为基于 LLM 的发现摘要与追问聊天，需自行配置 LLM 提供方；16/26 模块无需 API key 即可运行。MIT 许可，支持 Docker、CLI 无头运行与 Firefox 扩展。
+自托管的开源情报（OSINT）平台，对域名、IP、邮箱、电话或用户名并行运行 26 个侦察模块（WHOIS、DNS、crt.sh、Shodan、VirusTotal、数据泄露查询、用户名搜索等），结果实时流入 WebSocket 驱动的仪表盘，含实体关系图、GeoIP 地图、0-100 OPSEC 暴露评分及 HTML/PDF/CSV/Markdown 报告导出。AI 部分是基于外部 LLM（OpenRouter 或 Groq）的发现摘要与追问聊天，需用户自备 API key，属可选功能。16/26 模块无需任何 API key，提供 CLI 无头扫描与定时重扫，MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 26 个并行侦察模块，其中 16 个无需 API key
-- WebSocket 实时仪表盘：实体图、GeoIP 地图、OPSEC 暴露分
-- AI 发现摘要与追问聊天（OpenRouter 或 Groq 后端，需自配）
-- 单容器部署（amd64/arm64），另有 CLI watchlist 定时重扫
+- 26 个并行侦察模块，16 个无需 API key
+- AI 摘要与追问聊天（OpenRouter/Groq，自备 key）
+- 实时仪表盘：实体关系图、GeoIP 地图、OPSEC 评分
+- HTML/PDF/CSV/Markdown 报告导出与扫描历史对比
 
 ## 适用场景
 
-- bug bounty 前对目标域名做被动侦察并生成可交付报告
-- 从可疑域名/邮箱入手做钓鱼调查与威胁情报关联
-- 品牌仿冒监控：webhook 驱动扫描检测仿冒子域名与泄露凭据
-- 教学场景中作为自托管 OSINT 流水线参考实现
+- 做 bug bounty 前的子域名、端口与敏感路径侦察
+- 从可疑域名或邮箱入手做钓鱼调查与泄露暴露查询
+- 监控品牌仿冒子域名与暗网提及并通过 webhook 通知
+- 教学中作为被动侦察与威胁情报流程的自托管参考
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `网页抓取` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "NovaCode37/Prism-platform 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-12"]
-    y-axis "stars" 240 --> 243
-    line [241, 242, 242]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-13"]
+    y-axis "stars" 240 --> 244
+    line [241, 242, 243]
 ```
 
-2026-12-05 241 → 2026-12-12 242（+1）
+2026-12-05 241 → 2026-12-13 243（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ad0bb133b718` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `c22f96c3f8b4` · [字段定义](../../DATASET.md)*

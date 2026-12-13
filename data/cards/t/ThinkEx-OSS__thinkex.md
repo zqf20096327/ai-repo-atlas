@@ -46,12 +46,12 @@ ThinkEx 是一个面向源材料密集型学习与研究的全栈 TypeScript 工
 ```mermaid
 xychart-beta
     title "ThinkEx-OSS/thinkex 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-11-13 55 → 2026-12-12 55（+0）
+2026-11-14 55 → 2026-12-13 56（+1）
 
 
 ---

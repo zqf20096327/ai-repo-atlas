@@ -45,12 +45,12 @@ Node.js/TypeScript 编写的交互式 CLI：以单个 .mcpx.json 文件作为项
 ```mermaid
 xychart-beta
     title "gustavodiasdev/mcpx-cli 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-13 12 → 2026-12-12 13（+1）
+2026-11-14 12 → 2026-12-13 13（+1）
 
 
 ---

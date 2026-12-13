@@ -46,12 +46,12 @@ Python 实现的 Model Context Protocol 服务器，把 Open Traffic Generator�
 ```mermaid
 xychart-beta
     title "h4ndzdatm0ld/otg-mcp 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-13 15 → 2026-12-12 15（+0）
+2026-11-14 15 → 2026-12-13 15（+0）
 
 
 ---

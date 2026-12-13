@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）桌面端的插件：不接入 QQ 协议、不注入客
 ```mermaid
 xychart-beta
     title "LesterTown/qq-auto-reply 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-13 7 → 2026-12-12 7（+0）
+2026-11-14 7 → 2026-12-13 7（+0）
 
 
 ---

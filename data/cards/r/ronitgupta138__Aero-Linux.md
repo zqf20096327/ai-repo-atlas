@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ronitgupta138/Aero-Linux 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "ronitgupta138/Aero-Linux 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 73 --> 76
-    line [74, 75]
+    line [74, 75, 75]
 ```
 
-2026-11-13 74 → 2026-12-12 75（+1）
+2026-11-14 74 → 2026-12-13 75（+1）
 
 
 ---

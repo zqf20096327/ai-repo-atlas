@@ -41,6 +41,18 @@ Citewell 是一个文档问答 Web 应用：上传 PDF/DOCX/TXT 后用 RAG 提�
 > L3: Citewell lets you upload a document (PDF, DOCX or TXT), ask questions about it using retrieval-augmented generation 
 > L25: - Backend: FastAPI, ChromaDB (persistent, cosine similarity), pydantic-settings, LangChain text splitters, pypdf, p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nischalk17/Citewell 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-12 4 → 2026-12-13 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `6f725957cac5` · [字段定义](../../DATASET.md)*

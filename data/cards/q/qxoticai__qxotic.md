@@ -1,10 +1,10 @@
 # qxoticai/qxotic
 
-⭐ 215 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/qxoticai/qxotic) · [官网](https://qxotic.ai) · 个人维护
+⭐ 215 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/qxoticai/qxotic) · [官网](https://qxotic.ai) · 组织维护
 
-**JVM 开发者的纯 Java 本地 AI 推理栈**
+**JVM 上的本地 AI 推理栈：纯 Java 运行聊天/语音/嵌入**
 
-面向 JVM 的本地 AI 全栈：包含推理引擎 jinfer（聊天/视觉/音频/embedding/重排/语音合成）、纯 Java 分词器 toknroll、多 ISA 矩阵乘法内核 jam、支持 CUDA/HIP/Metal/OpenCL 等后端的张量引擎 jota，以及 GGUF 与 Safetensors 格式读写模块。AI 全程在 JVM 上运行，无 Python、无 ONNX、无外部服务；支持 GraalVM Native Image 生成自包含二进制。提供 OpenAI 兼容服务器与实时转录演示；构建需 JDK 25、Maven 3.9 与 cmake。
+面向 JVM 开发者的本地 AI 完整开源栈，包含推理引擎 jinfer（聊天、视觉、音频、嵌入、重排、文本转语音）、纯 Java 分词器 toknroll、量化矩阵内核 jam、张量引擎 jota 及 GGUF/Safetensors 读写模块。支持 LangChain4j 与 Spring AI 集成，提供 OpenAI 兼容服务器、CLI 与 C/Python 绑定，CPU 路径含 Vector API 回退与可选 Metal 内核，可构建 GraalVM Native Image。无需 Python、ONNX 或外部服务，Apache 2.0 许可，构建需 JDK 25 与 Maven。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 纯 Java 推理引擎支持聊天、视觉、音频、embedding、重排与 TTS
-- 张量引擎统一 CPU/GPU API，支持 CUDA、HIP、Metal、OpenCL、Mojo 后端
-- GraalVM Native Image 一级支持，自包含二进制、毫秒启动
-- 提供 OpenAI 兼容 server 与基于 Parakeet 的实时语音转录
+- 端到端 JVM 进程内推理：聊天/视觉/音频/嵌入/重排/TTS，无 sidecar 服务或 IPC
+- LangChain4j 与 Spring AI 一级集成，提供 OpenAI 兼容服务器及 C/Python 绑定
+- 纯 Java Vector API 回退，可选手写 CPU 与 Metal 内核
+- 支持 GraalVM Native Image 自包含二进制，毫秒级启动
 
 ## 适用场景
 
-- 在 JVM 应用中嵌入本地 LLM 推理而无需 Python 或外部服务
-- 用 GraalVM 打包成自包含的本地 AI 命令行工具
-- 通过 OpenAI 兼容接口为现有客户端提供本地模型服务
-- 在 JVM 上做实时语音转录
+- 在 Java 应用中内嵌本地 LLM 聊天与嵌入能力
+- 启动 OpenAI 兼容服务器供任意 OpenAI 客户端调用
+- 通过 ffmpeg 管道做麦克风实时语音转录
+- 构建低占用、快速启动的 GraalVM 原生 AI 二进制
 
 ## 场景标签
 
-`推理引擎` `语音识别` `语音合成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L12: Quixotic AI provides a complete, open stack for local AI on the JVM.
-> L34: |`jinfer`|AI inference engine|**Local AI inference for the JVM.** Chat, vision, audio, embeddings, reranking, decis
+> L25: Quixotic AI provides a complete, open stack for local AI on the JVM.
+> L33: - **Drop-in integrations.** First-class providers for LangChain4j and Spring AI, an OpenAI-compatible server, and C
+> L41: |`jinfer`|Inference engine|Chat, vision, audio, embeddings, reranking, decisions and text-to-speech|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "qxoticai/qxotic 星数(近 10 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 191 --> 215
-    line [193, 194, 196, 197, 198, 199, 204, 205, 212, 213]
+    title "qxoticai/qxotic 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 191 --> 217
+    line [193, 194, 196, 197, 198, 199, 204, 205, 212, 213, 215]
 ```
 
-2026-11-13 193 → 2026-12-12 213（+20）
+2026-11-14 193 → 2026-12-13 215（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `58db1c4b5e6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `f78d108293ac` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Prism Coder 是一个 MCP 服务器，为 Claude、Cursor 等 AI 工具提供跨
 ```mermaid
 xychart-beta
     title "dcostenco/prism-coder 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 155 --> 157
     line [156, 156]
 ```
 
-2026-11-13 156 → 2026-12-12 156（+0）
+2026-11-14 156 → 2026-12-13 156（+0）
 
 
 ---

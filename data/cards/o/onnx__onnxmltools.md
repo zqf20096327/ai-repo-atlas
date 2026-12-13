@@ -45,12 +45,12 @@ ONNXMLTools 提供将 LightGBM、XGBoost、CatBoost、Core ML、H2O、libsvm、S
 ```mermaid
 xychart-beta
     title "onnx/onnxmltools 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
     y-axis "stars" 1176 --> 1180
-    line [1177, 1179, 1179]
+    line [1177, 1179, 1178]
 ```
 
-2026-11-13 1,177 → 2026-12-12 1,179（+2）
+2026-11-14 1,177 → 2026-12-13 1,178（+1）
 
 
 ---

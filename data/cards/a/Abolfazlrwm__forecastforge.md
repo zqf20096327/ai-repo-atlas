@@ -48,12 +48,12 @@ Python 3.12+ 的时序预测库（MIT，BETA）：数据摄取（合成数据、
 ```mermaid
 xychart-beta
     title "Abolfazlrwm/forecastforge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-10", "2026-12-13"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-12 6（+0）
+2026-12-10 6 → 2026-12-13 6（+0）
 
 
 ---

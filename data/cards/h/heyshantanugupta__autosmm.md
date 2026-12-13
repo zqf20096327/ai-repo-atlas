@@ -41,6 +41,18 @@ AutoSMM 是一款桌面应用（Windows/Mac 安装包与便携版），将一段
 > L69: - **Has a free tier:** Google Gemini, Groq or OpenRouter. Create a key, paste it in Settings, done. Free tiers have
 > L120: Next.js (App Router) and TypeScript. Anthropic uses forced tool use, so the model returns JSON that matches a sche
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "heyshantanugupta/autosmm 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0b4fba408216` · [字段定义](../../DATASET.md)*

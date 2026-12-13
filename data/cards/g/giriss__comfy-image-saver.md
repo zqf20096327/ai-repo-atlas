@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "giriss/comfy-image-saver 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "giriss/comfy-image-saver 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 346 --> 349
-    line [347, 348]
+    line [347, 348, 348]
 ```
 
-2026-11-13 347 → 2026-12-12 348（+1）
+2026-11-14 347 → 2026-12-13 348（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L23: - **Provider choices:** OpenAI and Gemini support email composition, subjects, summaries, and full-message translat
 > L24: - **Roundcube integration:** The interface uses the Elastic skin, localized labels, and light and dark theme stylin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HercegDoo/AIComposePlugin 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d9e4ea3d6173` · [字段定义](../../DATASET.md)*

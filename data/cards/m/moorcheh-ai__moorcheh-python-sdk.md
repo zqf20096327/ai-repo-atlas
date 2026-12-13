@@ -46,12 +46,12 @@ Moorcheh 官方 Python SDK，封装 Moorcheh 语义搜索 API v1：提供同步�
 ```mermaid
 xychart-beta
     title "moorcheh-ai/moorcheh-python-sdk 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-02", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
     y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    line [52, 53, 52]
 ```
 
-2026-11-13 52 → 2026-12-12 53（+1）
+2026-11-14 52 → 2026-12-13 52（+0）
 
 
 ---

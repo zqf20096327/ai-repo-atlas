@@ -2,9 +2,9 @@
 
 ⭐ 269 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
 
-**给 AI agent 提供可审计治理记忆层与消息协调的本地节点**
+**为 AI Agent 提供带签名、准入与审计的治理型记忆层**
 
-SAGE 是面向 AI agent 的治理型记忆与消息层：每条记忆由 agent 签名写入，经验证准入流程提交，按权限与分级控制访问，并保留可检视的审计轨迹。单节点模式运行一个 CometBFT 验证者，多验证者部署需 BFT 法定人数；存储采用 BadgerDB（共识状态）加 SQLite/PostgreSQL+pgvector（记忆与向量）。通过 MCP、Python SDK 或签名 REST API 接入，本地 CEREBRUM 仪表盘提供记忆可视化、准入、联邦与恢复管理。记忆默认本地存储，联邦、连接器与远程模型提供方可将数据发往配置目的地。
+SAGE 是面向 AI Agent 的治理型记忆与消息层：每条记忆由 Agent 签名、经审查性准入流程提交、按权限范围限定访问，并保留可检查的审计轨迹。本地运行单个 CometBFT 验证者，多验证者网络需 BFT 法定人数。支持 MCP 客户端（Claude Code、Codex、Cursor）、Python SDK 与签名 REST API 三种接入方式，提供 CEREBRUM 本地仪表盘管理链健康、联邦、召回调优与任务；存储层为 BadgerDB 加 SQLite/PostgreSQL+pgvector。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ SAGE 是面向 AI agent 的治理型记忆与消息层：每条记忆由 agent �
 
 ## 能力要点
 
-- agent 签名写入 + 审查准入生命周期 + 审计轨迹
-- MCP / Python SDK / 签名 REST API 三种接入方式
-- CometBFT 共识验证记忆提交，支持多验证者与受控联邦
-- CEREBRUM 本地仪表盘：3D 记忆脑图、链健康、权限与恢复
+- Agent 签名写入 + 审查准入生命周期 + 审计轨迹的记忆治理
+- 支持 MCP、Python SDK 与签名 REST API 三种接入方式
+- 个人节点单验证者，多验证者部署走 BFT 共识，可联邦多链
+- CEREBRUM 本地仪表盘：3D 记忆脑图、召回引擎调优、vault 加密
 
 ## 适用场景
 
-- 让 agent 跨会话保留设计决策与失败教训
-- 团队需要每条 agent 记忆可溯源、可审查、可撤销
-- 多 agent 间的任务分配、收件箱与运行时交接
+- 让 AI 客户端跨会话记录并召回有出处的工作经验
+- 团队对 Agent 记忆的准入、权限与分类做管控
+- 多验证者部署下跨链联邦共享 Agent 记忆
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@ SAGE 是面向 AI agent 的治理型记忆与消息层：每条记忆由 agent �
 
 ```mermaid
 xychart-beta
-    title "l33tdawg/sage 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-12"]
+    title "l33tdawg/sage 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-12", "2026-12-13"]
     y-axis "stars" 264 --> 270
-    line [265, 266, 267, 268, 269]
+    line [265, 266, 267, 268, 269, 269]
 ```
 
-2026-11-13 265 → 2026-12-12 269（+4）
+2026-11-14 265 → 2026-12-13 269（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `008ae71afe10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3fbaeb031c96` · [字段定义](../../DATASET.md)*

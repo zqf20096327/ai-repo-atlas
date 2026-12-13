@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "duskly-jpg/data-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 21 --> 46
-    line [23, 44]
+    title "duskly-jpg/data-agent 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 20 --> 58
+    line [23, 44, 55]
 ```
 
-2026-12-10 23 → 2026-12-12 44（+21）
+2026-12-10 23 → 2026-12-13 55（+32）
 
 
 ---

@@ -43,6 +43,18 @@
 > L30: |🔍 **Vault Search**|Type a question in natural language (any language) and get the most *semantically* relevant not
 > L32: |💬 **Vault Chat**|Chat with your notes (RAG). Three modes: **Vault** (notes only, 100% local & free), **Hybrid** (n
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "drpwchen/ask-your-library 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1aeb746aec34` · [字段定义](../../DATASET.md)*

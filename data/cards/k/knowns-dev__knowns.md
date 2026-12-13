@@ -1,10 +1,10 @@
 # knowns-dev/knowns
 
-⭐ 259 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/knowns-dev/knowns) · [官网](http://knowns.sh) · 组织维护 · 中文 README
+⭐ 259 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/knowns-dev/knowns) · [官网](http://knowns.sh) · 组织维护
 
-**为 AI 编码代理提供项目任务/文档/决策上下文层**
+**为 AI 编码助手提供项目任务/文档/记忆的结构化上下文层**
 
-Knowns 是一个本地优先、可自托管的项目上下文层，用仓库内 `.knowns/` 目录的纯 markdown 文件存储任务（含验收标准）、文档、规格、三层记忆与系统决策，通过 CLI 和 MCP 服务器暴露给 AI 编码助手；附带 LSP 代码智能、基于本地 Ollama+Qdrant 的离线语义搜索、Handlebars 模板生成、Web UI 与多阶段 agent 工作区。安装经 brew/npm。定位是配合既有 AI 助手而非替代它们。
+Knowns 是一个本地优先的项目上下文层与本地 AI worker 工作区：将任务、文档、规格、验收标准与记忆存为仓库内 .knowns/ 目录下的 markdown 文件，通过 CLI 与 MCP 服务器暴露给 AI 编码助手读取，减少每次会话重复粘贴上下文。提供 macOS/Windows 桌面应用（Tauri）与 CLI，可在隔离 git worktree 中启动并监督 Claude Code、Codex、Antigravity 等本地 CLI agent。默认搜索为零依赖 BM25 + 知识图谱，语义 RAG 为可选配置，数据本地存储于 SQLite，无需云服务。
 
 ## 筛选速览
 
@@ -12,48 +12,46 @@ Knowns 是一个本地优先、可自托管的项目上下文层，用仓库内 
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 CLI 与 MCP 服务器向 AI 助手暴露任务、文档、记忆与验证
-- 三层记忆（项目/会话/全局）与可验证生命周期的系统决策记录
-- 基于本地 Ollama 嵌入与本地 Qdrant 的离线语义搜索，无需 API key
-- LSP 代码智能与多阶段 agent 工作区（git worktree 隔离）
+- 通过 CLI 与 MCP 向 AI 助手提供任务、文档、规格与三层记忆的持久化访问
+- 本地 AI worker：在隔离 git worktree 中启动并监督 Claude Code/Codex/Antigravity 等 CLI agent
+- 默认离线 BM25 + 知识图谱搜索，可选接入 OpenAI 兼容 embedding 端点的语义 RAG
+- 桌面应用与 Web UI 提供看板、实时终端与知识图谱可视化
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等助手跨会话记住项目架构与决策
-- 以带验收标准的任务驱动 AI 实现
-- 在本地离线环境对项目知识做语义搜索
-- 为团队统一共享 AI 编码的项目上下文
+- 让 AI 编码助手跨会话记住项目架构、约定与验收标准
+- 在本地并行运行多个 AI agent 处理看板任务并实时干预
+- 用 markdown 文件在仓库中维护团队文档与规格供 AI 读取
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L65: Knowns is a **local-first, self-hostable project context layer** for AI-native development.
-> L67: It stores your project knowledge in structured, AI-readable files - and exposes them to AI assistants through CLI a
-> L227: Knowns does not replace your AI assistant. It gives the assistants you already use one shared project context laye
+> L67: Knowns is a **local-first project context layer and local AI worker workspace** for AI-native development.
+> L69: It stores your project knowledge in structured, AI-readable files — exposed to AI assistants through CLI and MCP (M
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "knowns-dev/knowns 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12"]
-    y-axis "stars" 250 --> 259
-    line [251, 252, 253, 254, 256, 257, 258, 258]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-13"]
+    y-axis "stars" 250 --> 260
+    line [251, 252, 253, 254, 256, 257, 258, 259]
 ```
 
-2026-11-13 251 → 2026-12-12 258（+7）
+2026-11-14 251 → 2026-12-13 259（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6540f7d15980` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d8514270ee44` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ ESP32-S3 屏幕硬件+固件项目，为个人 AI agent 提供桌面实体载体
 > L96: - [x] Open device, wearable, adapter & physical-tool standards (`BBP-Lite/1.0`, `BBP-BLE/1.0`, `Adapter-ABI/1.0`, `
 > L14: **BotBod gives any personal AI a real desk body: one open shell, any AI brain, on a ~\$35 off-the-shelf screen.**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kellyvv/BotBod 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-12 5 → 2026-12-13 8（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0365fb064a3c` · [字段定义](../../DATASET.md)*

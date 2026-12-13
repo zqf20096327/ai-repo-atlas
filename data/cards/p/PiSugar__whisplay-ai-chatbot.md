@@ -2,9 +2,9 @@
 
 ⭐ 549 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
 
-**基于树莓派 Zero 2W/5 的掌上 AI 语音聊天机器人设备**
+**基于树莓派 Zero 2W/5 的口袋 AI 对讲机器人**
 
-运行在 Raspberry Pi Zero 2W / 5 与 PiSugar Whisplay HAT 扩展板上的口袋尺寸语音聊天机器人：按键或唤醒词说话，经 ASR、本地或云端聊天模型、TTS 后语音回答。提供 GitHub Actions 预构建镜像（Basic 与 Pi 5 离线版，离线版捆绑本地语音识别、聊天与语音合成模型），也支持从源码以 Node.js 22 与 Python 脚本安装。支持唤醒词、自动听写、文生图、摄像头拍照、触摸屏 UI、GPIO 按键与多种 AI 加速卡（EAI182X-M2、LLM8850、Hailo-10H）。
+以 Raspberry Pi Zero 2W / 5 为核心的口袋尺寸 AI 聊天设备，按下按钮说话即获得语音回复。语音链路覆盖 ASR、聊天与 TTS（Pi 5 离线镜像内置本地模型），并支持唤醒词、自动收听、文生图与摄像头拍摄。提供 GitHub Actions 预构建镜像（按 HAT 型号与是否捆绑离线模型分四种），也可克隆仓库经 Node.js 22 与脚本手动构建；支持 EAI182X-M2、LLM8850、Hailo-10H 等离线加速卡。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 按键/唤醒词触发的语音问答（ASR+聊天+TTS）
-- 预构建镜像含 Pi 5 离线版，捆绑本地识别、聊天与合成模型
-- 支持 EAI182X-M2、LLM8850、Hailo-10H 三种 AI 加速卡
-- 触摸屏 UI、摄像头拍照与文生图功能
+- 按钮说话即回复的语音交互，支持唤醒词与自动收听
+- 预构建镜像分 Basic 与 Pi 5 Offline（捆绑本地 ASR/聊天/TTS 模型）
+- 支持 EAI182X-M2、LLM8850、Raspberry Pi AI HAT+ 2（Hailo-10H）离线加速卡
+- 触屏 UI 支持音量/亮度调节与摄像头拍照
 
 ## 适用场景
 
-- 做一个可随身携带的语音对话小玩具
-- 在树莓派上搭建离线语音助手
-- 给 Whisplay HAT 设备装上聊天机器人固件
+- 组装一台可手持对话的语音聊天机器人
+- 在无网络环境下用离线模型完成语音对话
+- 在树莓派上体验语音识别、对话与语音合成的完整链路
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`聊天机器人` `语音 Agent` `语音识别` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: This is a pocket-sized AI chatbot device built using a Raspberry Pi Zero 2w / 5. Just press the button, speak, and i
-> L38: The Pi 5 Offline images require a Raspberry Pi 5 and bundle models for local speech recognition, chat, and speech s
+> L223: - Run Whisper ASR, MeloTTS, Qwen3 text inference, Qwen3-VL vision inference, and image generation on LLM8850. LLM8
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "PiSugar/whisplay-ai-chatbot 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 534 --> 550
-    line [535, 536, 539, 540, 541, 545, 546, 547, 548, 549, 549]
+    title "PiSugar/whisplay-ai-chatbot 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-13"]
+    y-axis "stars" 535 --> 550
+    line [536, 539, 540, 541, 545, 546, 547, 548, 549, 549]
 ```
 
-2026-11-13 535 → 2026-12-12 549（+14）
+2026-11-14 536 → 2026-12-13 549（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1873049c6499` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `070d57618518` · [字段定义](../../DATASET.md)*

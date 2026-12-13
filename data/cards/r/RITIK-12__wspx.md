@@ -41,6 +41,18 @@ wspx 以 CLI 与 Python 库形式提供一组权重空间编程工具：对开�
 > L7: wspx gives an AI agent (or you) the tools to change a model's weights the way it
 > L126: The agent that works in a session is its driver, set with `--driver` or in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RITIK-12/wspx 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `a1bce258f4fb` · [字段定义](../../DATASET.md)*

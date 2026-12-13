@@ -46,12 +46,12 @@ CMU-SAFARI 发布的 MICRO 2022 论文（Bera 等）配套研究工件：Hermes 
 ```mermaid
 xychart-beta
     title "CMU-SAFARI/Hermes 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-13 78 → 2026-12-12 78（+0）
+2026-11-14 78 → 2026-12-13 78（+0）
 
 
 ---

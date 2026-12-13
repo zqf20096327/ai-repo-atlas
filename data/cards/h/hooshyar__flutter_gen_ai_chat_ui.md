@@ -44,13 +44,13 @@ Flutter 聊天 UI 组件库，为含 LLM 的应用设计：开发者自行提供
 
 ```mermaid
 xychart-beta
-    title "hooshyar/flutter_gen_ai_chat_ui 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-03", "2026-12-12"]
+    title "hooshyar/flutter_gen_ai_chat_ui 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-12-03", "2026-12-12", "2026-12-13"]
     y-axis "stars" 87 --> 91
-    line [88, 89, 90]
+    line [88, 89, 90, 90]
 ```
 
-2026-11-13 88 → 2026-12-12 90（+2）
+2026-11-14 88 → 2026-12-13 90（+2）
 
 
 ---

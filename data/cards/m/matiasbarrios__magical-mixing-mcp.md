@@ -42,6 +42,18 @@
 > L13: The agent names and colors the channels, patches their sources and sets gain, phantom power, low cut, gate, compres
 > L58: Any MCP client that runs local servers over stdio can use it. Most take a JSON entry like this one:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matiasbarrios/magical-mixing-mcp 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-12 11 → 2026-12-13 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9ce35a31a9ae` · [字段定义](../../DATASET.md)*

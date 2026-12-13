@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aigengame/BYOMocap 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    title "aigengame/BYOMocap 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 7 --> 11
-    line [8, 10]
+    line [8, 10, 10]
 ```
 
-2026-12-10 8 → 2026-12-12 10（+2）
+2026-12-10 8 → 2026-12-13 10（+2）
 
 
 ---

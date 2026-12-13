@@ -46,13 +46,13 @@ Bebok 由 Rust 无头引擎（axum + tokio，HTTP + SSE + WebSocket）承担会�
 
 ```mermaid
 xychart-beta
-    title "henrykbrzoska/bebok 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-12"]
+    title "henrykbrzoska/bebok 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-13"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-12-07 10 → 2026-12-12 12（+2）
+2026-12-07 10 → 2026-12-13 12（+2）
 
 
 ---

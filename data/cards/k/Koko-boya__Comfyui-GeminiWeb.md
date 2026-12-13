@@ -44,13 +44,13 @@ ComfyUI 自定义节点集，通过 Gemini 网页接口实现文生图、图生�
 
 ```mermaid
 xychart-beta
-    title "Koko-boya/Comfyui-GeminiWeb 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "Koko-boya/Comfyui-GeminiWeb 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 52 --> 55
-    line [53, 54]
+    line [53, 54, 54]
 ```
 
-2026-11-13 53 → 2026-12-12 54（+1）
+2026-11-14 53 → 2026-12-13 54（+1）
 
 
 ---

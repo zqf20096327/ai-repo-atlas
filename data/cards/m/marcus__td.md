@@ -2,9 +2,9 @@
 
 ⭐ 262 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/marcus/td) · 个人维护
 
-**AI 编码会话间的任务追踪 CLI，充当外部记忆**
+**AI 编码会话的任务追踪 CLI：跨会话交接状态**
 
-Go 编写的轻量 CLI，为 AI 编码会话（Claude Code、Cursor、Codex、Copilot 等）提供任务与状态的持久化记录：结构化交接（已完成/剩余/决策/不确定）、会话审计与评审工作流、TDQ 查询语言、看板、依赖图与关键路径、epic 树、文件 SHA 追踪，数据存于本地 SQLite 并集成 git 快照。提供 Homebrew、预编译二进制（macOS/Linux amd64/arm64）与 go install 三种安装方式，可作为 Claude Code/Codex skill 使用。
+面向使用 AI 编码代理的开发者的轻量命令行工具，解决会话上下文结束后的状态丢失问题：通过结构化交接（done/remaining/decision/uncertain）、`td usage` 单命令输出当前上下文、基于会话的评审流程，让新会话从准确状态继续。数据存储于本地 SQLite，集成 Git 快照，提供 TDQ 查询语言、查询式看板、依赖图与关键路径、Epic 树、文件 SHA 追踪与全局 JSON 输出。可独立运行，也可嵌入 Sidecar 仪表盘；支持复制 skill 到 Claude 类环境。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Go 编写的轻量 CLI，为 AI 编码会话（Claude Code、Cursor、Codex、Co
 
 ## 能力要点
 
-- 结构化交接：done/remaining/decision/uncertain 四类状态供下一会话续接
-- TDQ 查询语言支持字段过滤、布尔运算符与函数
-- 依赖图与 critical-path 拓扑排序找最优工作顺序
-- 所有命令支持 --json 输出，便于脚本化与 agent 调用
+- 结构化交接字段（done/remaining/decisions/uncertain）供下一会话继续
+- `td usage` 单命令输出当前焦点、待评审、未决问题与近期决策
+- TDQ 查询语言与查询式看板、依赖关键路径分析
+- 全局 `--json` 标志与一致输出信封，便于脚本集成
 
 ## 适用场景
 
-- AI agent 会话结束后让新会话从准确状态继续
-- 对 agent 完成的工作做记录与评审追踪
-- 跨多个相关 issue 组织工作会话并记录共享决策
+- 在 Claude Code/Cursor/Copilot 会话间保留任务进度与决策记录
+- 管理多议题并行工作会话与依赖排期
+- 对代理产出进行会话级评审与审批记录
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:开发工具/任务管理
 
 ## 证据(README 行号)
 
 > L7: A minimalist CLI for tracking tasks across AI coding sessions. When your context window ends, your agent's memory en
 > L11: `td` is a lightweight CLI for tracking tasks across AI coding sessions. It provides structured handoffs (done/remai
-> L101: ## Claude Code / OpenAI Codex Skill
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "marcus/td 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "marcus/td 星数(近 8 点)"
+    x-axis ["2026-11-14", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 257 --> 263
-    line [258, 259, 258, 259, 260, 261, 262]
+    line [258, 259, 258, 259, 260, 261, 262, 262]
 ```
 
-2026-11-13 258 → 2026-12-12 262（+4）
+2026-11-14 258 → 2026-12-13 262（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `5b1f9fd6be20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d94b82905708` · [字段定义](../../DATASET.md)*

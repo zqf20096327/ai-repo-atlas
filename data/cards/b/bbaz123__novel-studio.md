@@ -42,6 +42,18 @@
 > L24: - **Local by default.** The server binds to `127.0.0.1` and the library is a local SQLite database. AI is optional 
 > L66: |**Offline-first and scriptable**|Write without AI; optionally use OpenAI-compatible endpoints or DeepSeek Harness.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bbaz123/novel-studio 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `267d2f8ee0a2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 208 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production) · 组织维护
 
-**教开发者从零到生产构建 AI Agent 的课程**
+**AI Agent 从开发到上线的全生命周期教学课程**
 
-微软官方出品的 AI Agent 开发全生命周期教程，共 7 课，围绕一个 Developer Onboarding Agent 用例展开：设计、用 Microsoft Agent Framework 开发、用 Microsoft Foundry 评估与部署、托管 Agent 生产化、Toolbox 工具治理、多 Agent 与 A2A 协议。每课含可本地运行的代码样例，需 Python 3.12+、Azure CLI 与 Microsoft Foundry 项目中的 GPT-5 系列模型部署，实操会创建真实 Azure 资源并产生费用，需按指引清理。提供 devcontainer/GitHub Codespaces 开发环境与 50+ 语言翻译。
+微软出品的 AI Agent 开发生命周期课程，覆盖设计、开发、评估、部署、托管运行、多智能体与 A2A、监控、CI/CD、记忆与技能等 13 课。各课提供可运行示例，基于 Microsoft Agent Framework 与 Microsoft Foundry（GPT-5 系列模型部署），通过 devcontainer 提供 Python 3.12/Node.js 22/Azure CLI 环境。需 Azure 账号与 Foundry 项目，实操课程会创建真实 Azure 资源并产生费用，课程列出模型退役时间表并每周运行 CI 校验。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 课覆盖 Agent 设计、开发、评估、部署到生产托管全流程
-- 涵盖 MCP Toolbox、A2A 协议、多 Agent 组合等主题
-- 提供 devcontainer 与 Codespaces 一键开发环境
-- 50+ 语言翻译，支持 sparse checkout 减小克隆体积
+- 13 节课程覆盖 Agent 从设计到生产监控的全生命周期
+- 基于 Microsoft Agent Framework 与 Microsoft Foundry 运行示例
+- 提供 devcontainer 配置与 GitHub Codespaces 支持
+- CI 校验模型退役、依赖变更与仓库契约
 
 ## 适用场景
 
-- 系统学习用 Microsoft Agent Framework 构建 Agent
-- 了解如何将 Agent 部署到企业生产环境
-- 学习通过 MCP 单端点集中治理工具
+- 系统学习 AI Agent 的构建与部署流程
+- 了解托管 Agent、MCP 工具箱与 A2A 协议的实践用法
+- 为团队搭建 Agent 评估与 CI/CD 流程提供参考
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L31: ## A course teaching you the fundamentals of the AI Agent Development Lifecycle
-> L57: This course currently uses the following:
-> L122: |**Lesson**|**Description**|
+> L43: This course has lessons covering the fundamentals of building and deploying AI Agents.
+> L59: - Microsoft Agent Framework (MAF)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/Building-AI-Agents-From-Zero-To-Production 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 196 --> 207
-    line [197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 206]
+    title "microsoft/Building-AI-Agents-From-Zero-To-Production 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 197 --> 209
+    line [198, 199, 200, 201, 202, 203, 204, 205, 206, 208]
 ```
 
-2026-11-13 197 → 2026-12-12 206（+9）
+2026-11-14 198 → 2026-12-13 208（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `347e6c88984d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a59ed658f945` · [字段定义](../../DATASET.md)*

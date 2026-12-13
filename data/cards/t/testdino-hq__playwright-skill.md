@@ -2,9 +2,9 @@
 
 ⭐ 434 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/testdino-hq/playwright-skill) · [官网](https://www.testdino.com) · 组织维护
 
-**给 AI 编码代理加载的 79 篇 Playwright 测试最佳实践指南**
+**给 AI 编码代理加载的 Playwright 测试指南集（79 篇）**
 
-一组以 Markdown 形式发布的 Agent Skills：覆盖 E2E、API、组件、视觉、无障碍与安全测试，以及 CI/CD、CLI 自动化、trace 调试、页面对象与迁移等 79 篇指南，附 TypeScript 示例。通过 skills CLI 安装后，AI 编码代理按需读取 SKILL.md 索引，在编写、调试或扩展 Playwright 测试时拉取对应指南。内容跟踪至 Playwright 1.65 的新特性与破坏性变更；MIT 许可，由 testdino.com 维护。
+面向 Playwright 测试编写的 Agent Skills 知识包：79 篇 Markdown 指南，覆盖 E2E、API、组件、视觉、无障碍与安全测试，以及 CI/CD、CLI 自动化、trace 调试、页面对象与迁移，含 TypeScript/JavaScript 示例。通过 npx skills add 安装后，AI 编码代理按需加载对应指南；SKILL.md 为代理读取的索引，含 Golden Rules 与架构决策指南。内容跟进 Playwright 1.63–1.66 的变更并标注破坏性改动。以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 79 篇指南分 7 个技能包（core/qa/frontend/ci/playwright-cli/pom/migration）
-- SKILL.md 作为代理读取的规范索引，含 Golden Rules 与架构决策指南
-- 覆盖 Playwright 1.65 新特性并标注破坏性变更
-- npx skills add 一条命令安装全部或单个技能包
+- 79 篇指南覆盖 E2E/API/组件/视觉/无障碍/安全测试与 CI/CD
+- 以 Agent Skills 形式提供，代理按需加载对应指南
+- 覆盖 Playwright 1.63–1.66 新特性并标注破坏性改动
+- 提供从 Cypress、Selenium 迁移的专项指南
 
 ## 适用场景
 
-- 让 AI 编码代理按最佳实践生成或修复 Playwright 测试
-- QA 工程师将手工用例转为自动化测试
-- 将 Cypress 或 Selenium 测试迁移到 Playwright
-- 为 GitHub Actions/GitLab CI 等配置 Playwright 流水线
+- 让 AI 编码代理按最佳实践编写或调试 Playwright 测试
+- 搭建 Playwright 测试的 CI/CD 流水线（GitHub Actions/GitLab 等）
+- 从 Cypress 或 Selenium 项目迁移到 Playwright
+- 前端工程师为组件添加可稳定定位的 data-testid
 
 ## 场景标签
 
-`浏览器自动化` `代码生成` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "testdino-hq/playwright-skill 星数(近 16 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 416 --> 435
-    line [417, 418, 419, 420, 421, 423, 424, 425, 426, 428, 429, 430, 431, 432, 433, 434]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 417 --> 435
+    line [418, 419, 420, 421, 423, 424, 425, 426, 428, 429, 430, 431, 432, 433, 434, 434]
 ```
 
-2026-11-13 417 → 2026-12-12 434（+17）
+2026-11-14 418 → 2026-12-13 434（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `91f952d479f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `663d2fcce881` · [字段定义](../../DATASET.md)*

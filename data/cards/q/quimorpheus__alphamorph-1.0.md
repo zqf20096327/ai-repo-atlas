@@ -41,6 +41,18 @@ AlphaMorph 的开源仓库，发布其电路脑实现与进化机制：九个命
 > L17: The question behind AlphaMorph is whether an artificial system can improve its own decision architecture (which cir
 > L68: Requirements: CPython 3.9 or later. Standard library only: no network, no credentials, no database, no GPU.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quimorpheus/alphamorph-1.0 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
+```
+
+2026-12-12 78 → 2026-12-13 78（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `9c267ecf1a75` · [字段定义](../../DATASET.md)*

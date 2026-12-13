@@ -40,6 +40,18 @@
 > L5: Pair with, and install the control component on, an iPhone that already has Pallas Agent, right from DSH Web. Once p
 > L11: Requires a configured DSH Web and macOS 13 or later. The iPhone package inside the plugin is Runner `1.1 (2)`. The 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deemo0666/pallas-iphone-dsh-plugin 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-12 19 → 2026-12-13 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `83df77c41903` · [字段定义](../../DATASET.md)*

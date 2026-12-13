@@ -40,6 +40,18 @@
 > L16: An async Python client for Brave Search, providing streaming AI answers and structured web search in a single, type
 > L79: - Real-browser transport with automatic session and proxy rotation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Coding-Doctor-Omar/brave-client 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `4c328551bb4e` · [字段定义](../../DATASET.md)*

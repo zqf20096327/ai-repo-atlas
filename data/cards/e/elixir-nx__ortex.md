@@ -46,12 +46,12 @@ Ortex 是 ONNX Runtime 的 Elixir 封装，基于 ort 实现绑定，提供模�
 ```mermaid
 xychart-beta
     title "elixir-nx/ortex 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 212 --> 214
-    line [213, 213]
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 212 --> 215
+    line [213, 214]
 ```
 
-2026-11-13 213 → 2026-12-12 213（+0）
+2026-11-14 213 → 2026-12-13 214（+1）
 
 
 ---

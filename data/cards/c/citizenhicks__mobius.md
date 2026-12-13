@@ -2,9 +2,9 @@
 
 ⭐ 704 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/citizenhicks/mobius) · [官网](https://mobius.thinkingsand.dev) · 个人维护
 
-**给 coding agent 开发者的前端中立 Rust 运行时框架**
+**面向嵌入式 agent 的前端中立 Rust 运行时框架**
 
-由四个包组成：Rust agent 框架 crate（session 与模型/工具循环，可插拔模型、沙箱、存储与能力）、自托管 gateway 服务、终端客户端与原生 macOS 应用。gateway 承载文件、命令、凭据与会话，客户端渲染同一事件流，可多设备配对续聊。Bot 定义可复用 agent 配置，命令在 Seatbelt/Bubblewrap 沙箱执行并有审批策略；MCP 与 app connector 尚未支持。Apache-2.0 许可，标注为 Prod preview。
+由多个 Rust crate 组成的嵌入式 agent 运行时：核心 mobius crate 提供 agent 循环、模型 provider 接入、沙箱、checkpoint 与中间件栈；配套自托管 gateway（管理工作区、Bot、会话与 provider 密钥）、终端 CLI 与原生 macOS 客户端。默认在 Seatbelt（macOS）/Bubblewrap（Linux）沙箱中执行 shell 命令。通过 crates.io 稳定版、nightly 候选版分发，支持 cargo 嵌入或 Homebrew/预编译包安装；README 还包含与 Codex CLI 在 Terminal-Bench 任务上的自测基准数据。
 
 ## 筛选速览
 
@@ -16,42 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 前端中立的 Rust 框架：实现 Model/Middleware/CheckpointStore/SandboxBackend 接口组合 agent
-- 自托管 gateway 支持多设备配对、Bot、定时 Routine 与子代理
-- 沙箱执行（macOS Seatbelt / Linux Bubblewrap）加 Bot 审批策略
-- 内置多 provider 接入及任何 OpenAI Responses API 端点
+- 前端中立的 Rust 核心库：AgentConfig/ModelRouter/沙箱/中间件可组合
+- 自托管 gateway 支持多设备配对与持久会话、定时例程
+- 默认沙箱执行 shell 命令（Seatbelt/Bubblewrap，不可用即失败）
+- 支持 OpenAI Responses API 等多类 provider 接入
 
 ## 适用场景
 
-- 用 Rust 构建自己的 coding agent 或前端
-- 在终端与 Mac 间同机或远程续接同一 agent 会话
-- 为多个客户端托管 agent 并安排定时任务
+- 在 Rust 项目中嵌入自定义 agent 运行时
+- 在 Mac/Linux 自托管 gateway 管理本地 agent 会话
+- 跨设备配对并保持任务在后台持续运行
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  An open-source runtime for coding agents.
-> L22: |`mobius`|`crates/mobius/`|The agent framework: one session and its model and tool loop, with pluggable models, san
+> L5:  An open-source runtime for embedded agents.
+> L48:  Clients (macOS app and terminal CLI) stream live events to a self-hosted gateway on Mac or Linux, which runs the m
+> L66: Build your own agent or frontend directly on the core `mobius` crate:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "citizenhicks/mobius 星数(近 23 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 517 --> 721
-    line [534, 546, 563, 594, 614, 624, 580, 607, 641, 640, 638, 632, 631, 629, 628, 626, 624, 622, 620, 619, 616, 704, 704]
+    title "citizenhicks/mobius 星数(近 22 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 531 --> 719
+    line [546, 563, 594, 614, 624, 580, 607, 641, 640, 638, 632, 631, 629, 628, 626, 624, 622, 620, 619, 616, 704, 704]
 ```
 
-2026-11-13 534 → 2026-12-12 704（+170）
+2026-11-14 546 → 2026-12-13 704（+158）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5ebd8603e0dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e56150aa7692` · [字段定义](../../DATASET.md)*

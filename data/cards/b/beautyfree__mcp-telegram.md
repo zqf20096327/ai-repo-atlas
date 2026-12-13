@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "beautyfree/mcp-telegram 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 33 --> 36
-    line [34, 35]
+    title "beautyfree/mcp-telegram 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-13 34 → 2026-12-12 35（+1）
+2026-11-14 34 → 2026-12-13 36（+2）
 
 
 ---

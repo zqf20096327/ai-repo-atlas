@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ntakouris/awesome-dronecraft 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 237 --> 240
-    line [238, 239, 239]
+    title "ntakouris/awesome-dronecraft 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 238 --> 240
+    line [239, 239]
 ```
 
-2026-11-13 238 → 2026-12-12 239（+1）
+2026-11-14 239 → 2026-12-13 239（+0）
 
 
 ---

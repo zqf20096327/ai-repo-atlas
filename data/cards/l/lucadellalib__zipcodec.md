@@ -44,13 +44,13 @@ PyTorch 实现的流式神经音频编解码模型：以 16 kHz 采样率、6.25
 
 ```mermaid
 xychart-beta
-    title "lucadellalib/zipcodec 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "lucadellalib/zipcodec 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-13 16 → 2026-12-12 17（+1）
+2026-11-14 16 → 2026-12-13 18（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 626 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hoolulu/deep-research) · [官网](https://www.h33.top) · 个人维护 · 中文 README
 
-**面向 AI 编程工具的深度调研报告生成 Skill，一条命令产出报告**
+**AI 编码工具技能：一条命令十分钟生成深度调研报告**
 
-可装入 Claude Code、Codex CLI、Cursor、OpenCode 等 AI 工具的 skill：输入 /research <主题>，经分析大纲→四层并行搜索→Scrapling 批量抓取→并行写作→校验组装的四阶段流水线，约 10-20 分钟生成带 (N) 可点击引用、置信度分级与对立观点的 Markdown 报告，支持 19 种语言自动检测与中文源（百度/知乎/199IT 等）。面向独立开发者、独立研究者与小团队，提供 quick/standard/deep 三档深度，另有离线本地文件模式与本地报告浏览器页面，PDF/DOCX 纯客户端导出。运行前提是宿主 AI 工具与 Scrapling（离线模式不需要）。
+以 Skill 形式安装到支持 skill/命令机制的 AI 编码工具（OpenCode、Claude Code、Codex CLI、Cursor 等）中的深度调研报告生成技能。流程为四阶段管线：分析大纲→四层优先级并行搜索（工具内置引擎→大纲建议来源→sources.json 30+ 精选来源→免费来源补强）→Scrapling 批量抓取→并行撰写与校验。支持 quick/standard/deep 三档深度与 19 种语言自动检测，输出带可点击引用、正反观点与置信度分级的 Markdown 报告，并生成本地浏览页面。支持读取本地 PDF/DOCX/TXT/MD 的离线模式。面向不依赖付费数据库的独立开发者、独立研究者与小团队。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 四阶段自动化流水线：大纲→搜索抓取→并行写作→校验组装，全程无人工干预
-- 19 种语言自动检测并在同一语言原生写作，非翻译管线
-- 四层优先级并行搜索：内置引擎→大纲建议源→sources.json（30+ 源、启动时健康检查）→免费源兜底
-- 每章含争议与对立观点，末尾输出高/中/低置信度分级表，本地报告浏览器支持搜索筛选与客户端 PDF/DOCX 导出
+- 四层优先级并行搜索管线，sources.json 含 30+ 精选来源并启动时健康检查
+- 三档深度模式（quick/standard/deep），报告时长约 8–25 分钟
+- 19 种语言自动检测并原生撰写，非翻译管线
+- 本地 PDF/DOCX/TXT/MD 离线调研模式与 PDF/DOCX 客户端导出
 
 ## 适用场景
 
-- 让 AI 编程工具一条命令生成可引用的中文行业/政策/技术深度调研报告
-- 无需付费数据库，个人完成券商式结构（结论先行、来源可溯、情景预测）的调研
-- 用本地 PDF/DOCX/TXT/MD 材料离线生成报告
-- 多语言团队按主题语言直接产出对应语种报告
+- 行业研究与趋势前瞻报告生成
+- 竞品扫描与政策分析
+- 为投资备忘录收集带出处的数据
+- 用本地文档做离线材料调研
 
 ## 场景标签
 
-`科研工具` `AI 写作` · 领域:内容生成
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: Multi-agent autonomous search, scrape, write, and QA — feed it a topic, get a citable, browsable, exportable researc
-> L20:  🎯 One command <code>/research &lt;topic&gt;</code> → fully automated research, zero manual intervention
+> L47: This skill follows a **4-stage pipeline** before delivering a report. Not search-and-dump — it's analyze → search+v
+> L143: deep-research is an **all-platform** skill: one codebase, drop it into any AI tool that supports skill/command mec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hoolulu/deep-research 星数(近 13 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
+    title "hoolulu/deep-research 星数(近 14 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 614 --> 627
-    line [615, 616, 615, 617, 618, 620, 618, 619, 620, 621, 623, 624, 626]
+    line [615, 616, 615, 617, 618, 620, 618, 619, 620, 621, 623, 624, 626, 626]
 ```
 
-2026-11-13 615 → 2026-12-12 626（+11）
+2026-11-14 615 → 2026-12-13 626（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `1ea628d90e11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3efa23783e58` · [字段定义](../../DATASET.md)*

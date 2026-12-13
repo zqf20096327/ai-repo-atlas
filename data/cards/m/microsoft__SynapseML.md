@@ -2,9 +2,9 @@
 
 ⭐ 5,263 · Scala · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/SynapseML) · [官网](http://aka.ms/spark) · 组织维护
 
-**构建在 Apache Spark 上的分布式机器学习 Python 库**
+**面向 Spark 的分布式机器学习 Python/R/Scala 库**
 
-SynapseML（前身为 MMLSpark）是简化大规模可扩展机器学习管道构建的开源库，提供文本分析、视觉、异常检测等任务的组合式分布式 API，与 SparkML/MLLib 共享 API，可嵌入现有 Spark 工作流。支持单机、多节点与弹性伸缩集群训练，跨 Python、R、Scala、Java、.NET 使用。安装分语言包装器与 JVM 构件两部分，需按 Spark/Scala 版本选择匹配的 Maven 坐标，并提供 Microsoft Fabric、Synapse、Databricks、pip、Spark Submit、SBT 等多种安装路径。
+基于 Apache Spark 构建的机器学习库（前身为 MMLSpark），提供文本分析、视觉、异常检测等任务的分布式、可组合 API，与 SparkML/MLLib 共享 API，可嵌入既有 Spark 工作流。支持单机、多节点与弹性伸缩集群训练评估，提供 Python、R、Scala、Java、.NET 多语言接口。安装分为 Python 包装器与 JVM 构件两部分，需按 Spark 3.5/4.0/4.1 与 Scala 2.12/2.13 版本矩阵选择对应的 Maven 坐标，否则会出现 JVM 类缺失错误。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ SynapseML（前身为 MMLSpark）是简化大规模可扩展机器学习管道�
 
 ## 能力要点
 
-- 基于 Apache Spark 的分布式 ML 管道 API，兼容 SparkML/MLLib
-- 功能覆盖 LightGBM、ONNX 推理、Vowpal Wabbit、Isolation Forest、CyberML、Spark Serving 等
-- 跨 Python、R、Scala、Java、.NET 多语言可用
-- 支持单节点到弹性伸缩集群的训练与评估
+- 在 Spark 上分布式训练与评估，支持单机、多节点与弹性集群
+- 功能模块覆盖 LightGBM、ONNX 推理、Vowpal Wabbit、Isolation Forest、CyberML、Conditional KNN 等
+- 提供 Python、R、Scala、Java、.NET 多语言 API，兼容 SparkML/MLLib 接口
+- Spark Serving 可将 Spark 计算以亚毫秒延迟作为 Web 服务提供
 
 ## 适用场景
 
-- 在 Spark 集群上分布式训练文本分析、视觉、异常检测模型
-- 在 Databricks/Fabric/Synapse 笔记本中直接使用 ML 算法
-- 将 LightGBM 或 ONNX 推理嵌入现有 Spark 工作流
-- 以微服务形式通过 Spark Serving 提供计算服务
+- 在 Spark 集群上大规模训练梯度提升或深度学习模型
+- 在 Databricks/Microsoft Fabric/Synapse 笔记本中扩展 SparkML 流水线
+- 对大规模数据做异常检测与网络安全相关机器学习分析
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`MLOps` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: SynapseML (previously known as MMLSpark) is an open-source library that simplifies the creation of massively scalabl
 > L7: With SynapseML, you can build scalable and intelligent systems to solve challenges in domains such as anomaly detect
-> L50: SynapseML installation has two parts: the language wrapper and the JVM
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/SynapseML 星数(近 12 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 5254 --> 5265
-    line [5255, 5256, 5257, 5256, 5257, 5260, 5261, 5262, 5263, 5264, 5263, 5263]
+    title "microsoft/SynapseML 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 5255 --> 5265
+    line [5256, 5257, 5256, 5257, 5260, 5261, 5262, 5263, 5264, 5263, 5263]
 ```
 
-2026-11-13 5,255 → 2026-12-12 5,263（+8）
+2026-11-14 5,256 → 2026-12-13 5,263（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1be76600ab72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `4d0d6c6638d9` · [字段定义](../../DATASET.md)*

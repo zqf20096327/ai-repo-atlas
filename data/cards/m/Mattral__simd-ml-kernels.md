@@ -45,13 +45,13 @@ C++17 编写的 x86 SIMD 内核库，覆盖 GEMM、decode 用矩阵-向量乘（
 
 ```mermaid
 xychart-beta
-    title "Mattral/simd-ml-kernels 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "Mattral/simd-ml-kernels 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 13 --> 17
-    line [16, 14]
+    line [16, 14, 14]
 ```
 
-2026-11-13 16 → 2026-12-12 14（-2）
+2026-11-14 16 → 2026-12-13 14（-2）
 
 
 ---

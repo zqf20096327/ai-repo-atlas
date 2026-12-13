@@ -45,12 +45,12 @@ Python 编写的求职自动化 agent：每日抓取 Greenhouse/Lever/Ashby 公�
 ```mermaid
 xychart-beta
     title "hardenbr-personal/JobScoutPublic 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-13 19 → 2026-12-12 19（+0）
+2026-11-14 19 → 2026-12-13 19（+0）
 
 
 ---

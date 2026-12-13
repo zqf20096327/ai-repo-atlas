@@ -41,6 +41,18 @@
 > L29: 1. **SplitFloor**: A deep learning module responsible for detecting structural elements (Walls, Doors, Windows).
 > L31: 3. **ForgeFloor**: The core pipeline that orchestrates the neural networks, processes the geometric data, and extru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashnomad/Blueprint3D 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bd7dad435e39` · [字段定义](../../DATASET.md)*

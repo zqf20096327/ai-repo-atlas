@@ -1,10 +1,10 @@
 # vahapogut/antigravity-add-model
 
-⭐ 321 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护
+⭐ 321 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护 · 中文 README
 
-**为 Google Antigravity 接入自定义 LLM 供应商的代理补丁**
+**给 Google Antigravity 补上自定义/本地 LLM 接入的代理补丁**
 
-针对 Google Antigravity 的非官方插件：通过本地代理拦截其 Cloud Code API 流量，在设置中添加外部 API 供应商与本地模型，并在聊天选择器中切换。提供可选网关（请求历史、fallback 链、浏览器仪表盘）、Google 账号池、子代理自定义模型路由、请求重试与熔断。安装方式为源码构建后打补丁，带备份与回滚机制。README 明确警告该用法可能违反 Google 服务条款，账号存在被暂停的风险。
+非官方附加组件，通过本地代理拦截 Antigravity 的 Cloud Code API 流量，使用户能在桌面应用与 Antigravity IDE 中添加外部 API 供应商与本地模型，并在聊天选择器中切换；提供可选网关，带请求历史、fallback 供应商链与浏览器仪表盘，支持模型发现、配置导入导出、Google 账户池管理与子代理模型路由。安装需 Node.js 22.13+，从源码构建后运行部署脚本打补丁。README 明确提示该用法可能违反 Google 服务条款、存在账号被暂停的风险。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地代理拦截 Cloud Code API，添加 OpenAI/Anthropic/Gemini/Ollama 等供应商
-- 可选网关：路由、历史、fallback 链与浏览器仪表盘
-- 本地模型发现与供应商目录在线拉取
-- 安装器做版本备份并支持回滚
+- 本地代理拦截 Cloud Code API，转发原生请求并修改模型列表
+- 支持 OpenAI/Anthropic/Gemini 等托管 API 与 Ollama/LM Studio/vLLM 等本地服务
+- 可选网关提供路由、fallback 链、历史回放与成本估算的 Web 仪表盘
+- 安装器保留版本备份并支持回滚
 
 ## 适用场景
 
-- 在 Antigravity 中使用本地 Ollama/LM Studio 模型
-- 接入自有 API key 的第三方模型供应商
-- 通过账号池管理多个 Google 账号的配额
+- 在 Antigravity 中接入自己的 API 供应商或本地模型
+- 为多个供应商配置 fallback 切换链
+- 通过网关从其他计算机远程管理模型配置
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L6:  Model management for the desktop app, Antigravity IDE, and an optional gateway.
 > L20: Add external API providers and local models alongside Antigravity's built-in models. Configure them in Settings, sw
-> L44: |**Connect your providers**|OpenAI, Anthropic, Gemini, OpenRouter, Cloudflare Workers AI, and other compatible APIs
+> L46: |**Connect your providers**|OpenAI, Anthropic, Gemini, OpenRouter, Cloudflare Workers AI, and other compatible APIs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vahapogut/antigravity-add-model 星数(近 25 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 179 --> 327
-    line [191, 192, 194, 199, 202, 204, 209, 208, 210, 212, 217, 225, 229, 230, 237, 247, 260, 267, 273, 280, 282, 285, 289, 301, 315]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 180 --> 333
+    line [192, 194, 199, 202, 204, 209, 208, 210, 212, 217, 225, 229, 230, 237, 247, 260, 267, 273, 280, 282, 285, 289, 301, 315, 321]
 ```
 
-2026-11-13 191 → 2026-12-12 315（+124）
+2026-11-14 192 → 2026-12-13 321（+129）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3d4c959f5f78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d899f51e28cc` · [字段定义](../../DATASET.md)*

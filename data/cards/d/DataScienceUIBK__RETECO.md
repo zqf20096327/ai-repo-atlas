@@ -45,13 +45,13 @@ RETECO 是被 SemEval-2027 接纳的共享任务（Task 1），面向需要推�
 
 ```mermaid
 xychart-beta
-    title "DataScienceUIBK/RETECO 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-12"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "DataScienceUIBK/RETECO 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-05 10 → 2026-12-12 11（+1）
+2026-12-05 10 → 2026-12-13 12（+2）
 
 
 ---

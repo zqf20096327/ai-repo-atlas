@@ -46,13 +46,13 @@ Principal 是一个 Linux 桌面应用（Electron + Python 后台），把本机
 
 ```mermaid
 xychart-beta
-    title "zhaoyufei122/Principal 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 17 --> 53
-    line [20, 45, 50]
+    title "zhaoyufei122/Principal 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 17 --> 59
+    line [20, 45, 50, 56]
 ```
 
-2026-12-09 20 → 2026-12-12 50（+30）
+2026-12-09 20 → 2026-12-13 56（+36）
 
 
 ---

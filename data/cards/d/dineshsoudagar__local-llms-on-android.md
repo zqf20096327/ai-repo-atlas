@@ -2,9 +2,9 @@
 
 ⭐ 534 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
 
-**把 Android 手机变成本地 LLM 服务器与离线私人聊天应用**
+**在 Android 手机本地离线运行 LLM 的聊天与服务端应用**
 
-面向 Android 用户的本地推理应用：离线聊天、PDF/图片/音频问答（OCR 与 Whisper 转录）、离线听写，并可作为局域网服务器向同网设备提供 OpenAI 兼容 API 与浏览器 Web UI。内置 Gemma 4、Qwen、DeepSeek R1 Distill 等 LiteRT/ONNX 模型，支持从设备存储导入 .litertlm 自定义模型（beta）。GitHub 提供免费 APK；Google Play 版额外提供 GGUF/Hugging Face 导入与 €2.99 买断的 Pro 工具（翻译、图像工具等）。模型不打包进 APK，需安装后在设备上下载。
+Android 应用，把手机作为本地推理设备：内置 Gemma 4、Qwen3、DeepSeek R1 Distill 等 LiteRT/ONNX 模型，支持多轮流式聊天、PDF/图片/音频附件（含 OCR 与离线 Whisper 转写）、BM25 文档问答。提供 LAN 服务器模式，暴露 OpenAI 兼容 API 与浏览器 Web UI，供同一局域网内其他设备调用。模型不打包在 APK 内，安装后按需在设备上下载。GitHub 版为免费 APK；Google Play 版含 €2.99 一次性付费的 Pro 工具（翻译、图像生成等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 局域网服务器提供 OpenAI 兼容 API 与浏览器 Web UI
-- 离线聊天、OCR 文档问答、Whisper 离线听写与音频转录
-- 内置 LiteRT/ONNX 模型并支持导入 .litertlm 自定义模型
-- 上下文长度按设备内存自动封顶，推荐 8K 基线
+- ONNX 与 LiteRT 双后端，模型可在设备上下载、切换与删除
+- LAN 服务器暴露 OpenAI 兼容 API 与浏览器 Web UI
+- PDF/图片/音频附件处理，含 OCR 与离线 Whisper 转写
+- 导入自定义 .litertlm 模型（beta）
 
 ## 适用场景
 
-- 在无网环境下私人聊天并阅读 PDF/图片/音频
-- 把手机作为家庭局域网的共享推理端点
-- 在低端或高端手机上选择适配型号的模型运行
+- 无网络环境下在手机上私密聊天与文档问答
+- 把手机当作家庭局域网内的共享推理端点
+- 飞行模式下离线翻译或生成图片（Google Play Pro 版）
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: Turn your Android phone into a **local LLM server for your home network**, or chat privately on-device with text, im
 > L76: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
-> L105: - 🌐 **LAN server:** Serve the phone's selected model to devices on the same private network.
 > L108: - 🔌 **OpenAI-compatible API:** Connect compatible clients through model and chat-completion endpoints.
 
 ## 星数曲线
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "dineshsoudagar/local-llms-on-android 星数(近 24 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 484 --> 536
-    line [488, 489, 492, 493, 496, 498, 500, 502, 507, 511, 514, 515, 517, 518, 519, 520, 522, 523, 526, 529, 532, 529, 530, 532]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 485 --> 538
+    line [489, 492, 493, 496, 498, 500, 502, 507, 511, 514, 515, 517, 518, 519, 520, 522, 523, 526, 529, 532, 529, 530, 532, 534]
 ```
 
-2026-11-13 488 → 2026-12-12 532（+44）
+2026-11-14 489 → 2026-12-13 534（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9a4e43eab9e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `929f928ab096` · [字段定义](../../DATASET.md)*

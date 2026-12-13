@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 5 --> 24
-    line [6, 23]
+    title "bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 50
+    line [6, 23, 46]
 ```
 
-2026-12-10 6 → 2026-12-12 23（+17）
+2026-12-10 6 → 2026-12-13 46（+40）
 
 
 ---

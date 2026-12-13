@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bruceyan1028/discovery-one 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 3 --> 17
-    line [4, 16]
+    title "bruceyan1028/discovery-one 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 32
+    line [4, 16, 30]
 ```
 
-2026-12-10 4 → 2026-12-12 16（+12）
+2026-12-10 4 → 2026-12-13 30（+26）
 
 
 ---

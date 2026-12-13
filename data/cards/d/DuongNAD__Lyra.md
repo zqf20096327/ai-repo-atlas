@@ -41,6 +41,18 @@
 > L9: Lyra (formerly called LIVA) is a desktop assistant for Windows 10/11 x64. The project was renamed; code, crates, env
 > L11: - **`liva-native-core`** — a Rust engine for chat (llama.cpp), speech-to-text, text-to-speech, memory, screen captu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DuongNAD/Lyra 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-12 13 → 2026-12-13 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `948fb4031bc7` · [字段定义](../../DATASET.md)*

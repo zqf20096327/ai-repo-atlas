@@ -42,6 +42,18 @@
 > L34: - Skill 聚合入口：只记 `xiaoshuo-studio`，它负责路由到合适的子 skill
 > L63: |为 Claude Code 导出完整 skill bundle|`npm run skills:export -- --target claude --mode full-bundle`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zhao73/xiaoshuo-studio 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3ae8fba40f1d` · [字段定义](../../DATASET.md)*

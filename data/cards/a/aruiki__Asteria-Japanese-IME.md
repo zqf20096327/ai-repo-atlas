@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aruiki/Asteria-Japanese-IME 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-12"]
+    title "aruiki/Asteria-Japanese-IME 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-12", "2026-12-13"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-31 3 → 2026-12-12 10（+7）
+2026-10-31 3 → 2026-12-13 10（+7）
 
 
 ---

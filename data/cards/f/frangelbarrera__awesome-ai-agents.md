@@ -44,13 +44,13 @@ CC0 许可的策展清单（awesome list），收录 AI agent 框架、编程与
 
 ```mermaid
 xychart-beta
-    title "frangelbarrera/awesome-ai-agents 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-23", "2026-12-12"]
+    title "frangelbarrera/awesome-ai-agents 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-23", "2026-12-12", "2026-12-13"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-13 21 → 2026-12-12 23（+2）
+2026-11-14 21 → 2026-12-13 23（+2）
 
 
 ---

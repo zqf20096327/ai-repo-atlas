@@ -46,12 +46,12 @@ ComfyUI 自定义节点与配套 App，模拟真实片场工作流：加载 Foun
 ```mermaid
 xychart-beta
     title "theboord/ComfyUI-Soundstage 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-13 7 → 2026-12-12 7（+0）
+2026-11-14 7 → 2026-12-13 7（+0）
 
 
 ---

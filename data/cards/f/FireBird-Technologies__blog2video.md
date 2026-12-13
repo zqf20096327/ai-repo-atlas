@@ -44,13 +44,13 @@ Blog2Video 是一个面向内容创作者的博客转视频应用：用户粘贴
 
 ```mermaid
 xychart-beta
-    title "FireBird-Technologies/blog2video 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "FireBird-Technologies/blog2video 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 119 --> 122
-    line [120, 121]
+    line [120, 121, 121]
 ```
 
-2026-11-13 120 → 2026-12-12 121（+1）
+2026-11-14 120 → 2026-12-13 121（+1）
 
 
 ---

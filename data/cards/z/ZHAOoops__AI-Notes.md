@@ -42,6 +42,18 @@ Bilibili UP 主“东川路第一可爱猫猫虫”的开源教学课件仓库�
 > L19: ## 📂 1. 大模型基础与前沿 (LLM Architecture & Tuning)
 > L38: ## 🤖 2. 强化学习 (Reinforcement Learning)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZHAOoops/AI-Notes 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 336 --> 339
+    line [338, 337]
+```
+
+2026-12-12 338 → 2026-12-13 337（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e304b6801f35` · [字段定义](../../DATASET.md)*

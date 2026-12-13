@@ -4,7 +4,7 @@
 
 **自托管的 Telegram 个人 AI 助手，带分层长期记忆**
 
-运行在用户自己服务器上的 Telegram AI 助手：语音、照片、转发消息和决定被整理为 Obsidian 兼容的纯 markdown 卡片库。记忆按日/周/月/年分层折叠，核心文件 CORE.md 随每条提示发送；夜间汇总任务将日记提炼为经 schema 校验的卡片。以 systemd 服务运行，长轮询 Telegram 无需公网 webhook。模型与转写走云端 API（六种可选 provider），需要自备 API key 或订阅，Telegram userbot 功能属可选项且存在违反 Telegram ToS 的风险。
+以 Telegram 机器人形式运行的个人 AI 助手，自托管在用户自己的服务器上：语音/文字/照片/转发的消息经模型处理后写入 Obsidian 兼容的 markdown 库，通过日/周/月/年夜间汇总与 CORE.md 核心文件实现跨月记忆。功能覆盖语音转录（Deepgram）、照片描述、个人 CRM、任务提醒、Google Workspace 操作、MCP 扩展与 userbot 代读群聊。安装需 Ubuntu/Debian 环境与 bot token，模型与转录走用户自选的云端 API。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 分层记忆树：逐字日记→周/月/年摘要折叠，CORE.md（≤3600 字符）随每条提示携带
-- 语音/音视频笔记用 Deepgram nova-3 转写，自动检测 ru/uz/en
-- 个人 CRM、任务提醒、决策卡片与语义搜索（BM25+链接图重排，可选向量模式）
-- 提示注入过滤门与密钥脱敏输出门；记忆库为用户自有的私有 git 仓库
+- 分层记忆树：每日逐字日志+夜间汇总+≤3600 字符的 CORE.md 进入每条提示
+- 六种模型提供方可选，含 Ollama Cloud、OpenRouter 与自定义 OpenAI 兼容端点
+- userbot 可从用户本人账号读群聊、代回复，带服务端防封禁护栏
+- prompt 注入清洗门与密钥脱敏输出门
 
 ## 适用场景
 
-- 在 Telegram 里随手记语音，数月后还能查回与客户的约定
-- 把长语音笔记自动变成任务清单和会议卡片
-- 用自己的个人账号让助手代读群聊并整理摘要
+- 在 Telegram 里用语音备忘录生成任务清单和邮件草稿
+- 数月后检索与客户达成的约定和决策记录
+- 让助手代读群聊并汇总需要我处理的消息
+- 通过对话操作 Gmail/Calendar/Drive 等 Google Workspace
 
 ## 场景标签
 
@@ -38,21 +39,20 @@
 ## 证据(README 行号)
 
 > L15: Iva is a self-hosted Telegram AI assistant with layered memory that turns your messages into an Obsidian-compatible
-> L57: - **Layered memory** — remembers across months, long after the chat window has scrolled away.
-> L160: Six model providers. Pick one and fill its block in `.env`:
+> L37: The rest — for business owners, specialists, executives and everyday life: **Use cases**.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "smixs/iva-agent 星数(近 15 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12"]
-    y-axis "stars" 290 --> 321
-    line [292, 293, 295, 296, 297, 301, 303, 306, 309, 312, 314, 315, 317, 318, 319]
+    title "smixs/iva-agent 星数(近 16 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 290 --> 322
+    line [292, 293, 295, 296, 297, 301, 303, 306, 309, 312, 314, 315, 317, 318, 319, 320]
 ```
 
-2026-11-13 292 → 2026-12-12 319（+27）
+2026-11-14 292 → 2026-12-13 320（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5f4185becf60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `bc3e37ee743a` · [字段定义](../../DATASET.md)*

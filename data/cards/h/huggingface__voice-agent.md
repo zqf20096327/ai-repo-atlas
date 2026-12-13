@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/voice-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 25 --> 29
-    line [26, 28]
+    title "huggingface/voice-agent 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 25 --> 31
+    line [26, 28, 30]
 ```
 
-2026-12-10 26 → 2026-12-12 28（+2）
+2026-12-10 26 → 2026-12-13 30（+4）
 
 
 ---

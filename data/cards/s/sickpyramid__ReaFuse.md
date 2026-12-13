@@ -45,13 +45,13 @@ ReaFuse 是构建在 REA（Reverse Engineer Anything）之上的 Node.js CLI 工
 
 ```mermaid
 xychart-beta
-    title "sickpyramid/ReaFuse 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-23", "2026-11-30", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 9 --> 16
-    line [10, 12, 13, 14, 15, 15]
+    title "sickpyramid/ReaFuse 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-23", "2026-11-30", "2026-12-09", "2026-12-13"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15, 15]
 ```
 
-2026-11-13 10 → 2026-12-12 15（+5）
+2026-11-14 12 → 2026-12-13 15（+3）
 
 
 ---

@@ -41,6 +41,18 @@ Microsoft Frontier Tour 2027 的实验课程仓库（ILL392），通过现场演
 > L27: 3. Follow the session guidance in `instructions/`, then work through the 2 notebooks in the `src/` folder sequentia
 > L35: - Assemble a Microsoft Agent Framework agent employing BM25 keyword search, vector similarity (DiskANN), citation-g
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/frontiertour27-ILL392-Build-smarter-AI-agents-with-your-operational-data 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-12 10 → 2026-12-13 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `dbff176f8d25` · [字段定义](../../DATASET.md)*

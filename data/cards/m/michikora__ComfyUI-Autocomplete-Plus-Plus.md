@@ -44,13 +44,13 @@ ComfyUI 自定义节点扩展：为文本输入框提供 Danbooru/e621 标签补
 
 ```mermaid
 xychart-beta
-    title "michikora/ComfyUI-Autocomplete-Plus-Plus 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18, 18]
+    title "michikora/ComfyUI-Autocomplete-Plus-Plus 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-12-10", "2026-12-13"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18, 18]
 ```
 
-2026-11-13 14 → 2026-12-12 18（+4）
+2026-11-14 15 → 2026-12-13 18（+3）
 
 
 ---

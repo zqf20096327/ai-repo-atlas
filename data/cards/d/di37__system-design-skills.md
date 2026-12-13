@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "di37/system-design-skills 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-12"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-07", "2026-12-13"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
 ```
 
-2026-12-07 7 → 2026-12-12 7（+0）
+2026-12-07 7 → 2026-12-13 9（+2）
 
 
 ---

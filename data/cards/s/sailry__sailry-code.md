@@ -41,6 +41,18 @@
 > L18: Run dedicated coding Bots and multi-Bot squads right where your code lives—on your laptop, office machine, or remot
 > L50: |**Multi-Bot Squads & Market**|Specialist Bots with per-Bot models, prompts, and skills; `@` mentions, parallel sub
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sailry/sailry-code 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
+```
+
+2026-12-12 17 → 2026-12-13 18（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `36cd9782a90f` · [字段定义](../../DATASET.md)*

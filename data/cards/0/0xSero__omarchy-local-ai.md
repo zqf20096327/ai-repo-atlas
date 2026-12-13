@@ -2,9 +2,9 @@
 
 ⭐ 211 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/0xSero/omarchy-local-ai) · [官网](https://local.sybilsolutions.ai) · 个人维护
 
-**Omarchy 桌面的本地模型运行面板：按显卡选模型并服务编码 agent**
+**Omarchy 面板插件：一键启停本地模型并接入编码 Agent**
 
-Omarchy（Quattro shell）插件，以面板加栏按钮的形式在本机 GPU/CPU 上运行本地模型：从按硬件验证过的 recipes.json 目录中挑选适配当前显卡（NVIDIA/Intel Arc Pro/AMD）或 AVX2 CPU 的模型，从 Hugging Face 固定 revision 下载权重并逐文件校验哈希，在 Docker 内隔离网络中启动引擎，经带密钥的 OpenAI/Anthropic/Responses 兼容网关对外服务；用户可一键在指定文件夹打开 Claude Code、Codex、Copilot 等 9 种编码 agent 指向该网关，并可用 tailscale serve 在 tailnet 共享模型。限制：仅限 Omarchy 环境，需 Docker 28+ 等依赖。
+面向 Omarchy（Arch 系 Wayland 桌面）用户的顶栏面板插件，本身不运行模型：调用独立的 Local AI 桌面应用，由应用按注册表选择经 GPU 验证的模型、下载权重并在 Docker 中于 127.0.0.1 启动服务，随后可打开 pi/Claude Code/Codex/OpenCode 等编码 Agent 接入。面板仅通过本地 API 读取状态、绘制界面和发送按钮请求，支持 Tailscale 管理多机、用量统计与扩展展示。需 Omarchy 环境、Local AI 应用、用户可访问的 Docker 及 NVIDIA/Intel Arc/AMD GPU（否则 CPU 跑小模型）。
 
 ## 筛选速览
 
@@ -12,46 +12,46 @@ Omarchy（Quattro shell）插件，以面板加栏按钮的形式在本机 GPU/C
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按显卡逐卡验证的模型目录（recipes.json），含正确性与多上下文长度测速
-- 权重从 Hugging Face 固定 revision 下载并做 SHA-256/Git blob SHA-1 逐文件校验
-- 引擎运行于主机不可达的隔离 Docker 网络，带密钥网关兼容 OpenAI/Anthropic/Responses API
-- 一键打开 9 种编码 agent（不改其配置）并用 tailscale serve 共享运行中模型
+- 插件不装服务不起容器：仅经 127.0.0.1 与 Local AI 应用通信
+- 按 GPU 从注册表选模型，Docker 中启动并开放 API 端点
+- 可打开 pi、Claude Code、Codex、OpenCode 接入本地模型
+- 默认关闭的匿名用量上报，DO_NOT_TRACK=1 可强制关闭
 
 ## 适用场景
 
-- 在我的 Omarchy 机器上按显卡挑选并运行已验证的本地模型
-- 让 Claude Code / Codex 等编码 agent 直接用本地模型工作
-- 把运行中的模型通过 tailnet 共享给其他设备
+- 在 Omarchy 桌面顶栏一键启动/停止本地大模型
+- 让 Claude Code 等 Agent 连接本地模型服务
+- 通过 Tailscale 在多台机器间共享本地模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Run a local model on your own GPU or CPU and open a coding agent on it. Local AI picks a model that was tested on yo
-> L52: - **Containers.** The engine runs on its own internal Docker network that the host has no address on, shared only w
+> L7: The panel is a window onto the Local AI app, which does the work. The app picks a model tested on your GPU from the 
+> L94: The plugin holds no model list, starts no containers and stores nothing.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "0xSero/omarchy-local-ai 星数(近 19 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 167 --> 215
-    line [171, 172, 173, 174, 178, 179, 180, 182, 185, 192, 193, 195, 199, 201, 203, 204, 206, 210, 211]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 169 --> 214
+    line [172, 173, 174, 178, 179, 180, 182, 185, 192, 193, 195, 199, 201, 203, 204, 206, 210, 211, 211]
 ```
 
-2026-11-13 171 → 2026-12-12 211（+40）
+2026-11-14 172 → 2026-12-13 211（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `50a54723a919` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0e1299e2159f` · [字段定义](../../DATASET.md)*

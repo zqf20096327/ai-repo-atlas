@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RizwanMunawar/yolov8-object-tracking 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-04", "2026-12-12"]
-    y-axis "stars" 375 --> 380
-    line [376, 377, 379, 379]
+    title "RizwanMunawar/yolov8-object-tracking 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-04", "2026-12-13"]
+    y-axis "stars" 376 --> 380
+    line [377, 379, 379]
 ```
 
-2026-11-13 376 → 2026-12-12 379（+3）
+2026-11-14 377 → 2026-12-13 379（+2）
 
 
 ---

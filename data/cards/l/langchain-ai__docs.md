@@ -2,9 +2,9 @@
 
 ⭐ 469 · MDX · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langchain-ai/docs) · [官网](https://docs.langchain.com) · 组织维护
 
-**LangChain 全家桶官方文档仓库与构建管线**
+**LangChain 项目的统一文档构建流水线仓库**
 
-LangChain 官方统一文档仓库，聚合 LangChain、LangGraph、LangSmith 及 LangChain Labs 项目的文档，托管于 Mintlify 构建的 docs.langchain.com；API reference 站点（reference.langchain.com）在仓库外生成。提供 make 工作流（install/dev/build/lint/test）与 docs CLI（MkDocs/Docusaurus 迁移、移动文件并更新引用），支持 Vale 文风检查、Codespell 拼写检查、离线导出与 htmltest。面向文档贡献者与生态使用者。
+该仓库包含 LangChain 系列项目（LangChain、LangGraph、LangSmith、LangChain Labs）文档站点的构建流水线，托管于 Mintlify。贡献者通过 git clone 获取源码后，使用 Make 命令进行本地预览、构建、死链检查、孤儿文件清理、lint 与格式化；另提供 docs CLI 工具，支持 MkDocs/Docusaurus 格式迁移、文件移动并更新交叉引用。注意 API 参考站点不在本仓库构建，离线导出功能需 Mintlify Enterprise 计划与 Node.js LTS 20/22。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ LangChain 官方统一文档仓库，聚合 LangChain、LangGraph、LangSmith �
 
 ## 能力要点
 
-- 集中 LangChain/LangGraph/LangSmith/Labs 的文档与 Mintlify 构建管线
-- docs CLI 提供 MkDocs 与 Docusaurus 格式迁移及引用更新
-- 完整的 lint/test/断链检查/离线导出工具链
+- Mintlify 流水线：.mdx 源文件在 /src，构建产物在 /build
+- docs CLI 支持 MkDocs/Docusaurus 格式迁移与文件移动
+- make 命令覆盖死链检查、孤儿文件清理、Vale 文风 lint
+- make skills 将 .agents/skills 链接为 Claude Code 技能目录
 
 ## 适用场景
 
-- 本地预览并贡献 LangChain 官方文档
-- 将旧格式文档迁移到 Mintlify 格式
-- 运行断链与文风检查以保证文档质量
+- 为 LangChain 系列文档提交修改并本地预览
+- 将旧 MkDocs/Docusaurus 文档迁移到 Mintlify 格式
+- 检查文档站点的死链与未被引用的页面
 
 ## 场景标签
 
- · 领域:LLM 生态/开发者文档
+ · 领域:开发者工具/文档
 
 ## 证据(README 行号)
 
 > L3: 🦜 **Welcome!** This repository contains the documentation build pipeline for LangChain projects.
 > L5: * 🏠 `docs.langchain.com` is our docs home, centralizing documentation for LangChain, LangGraph, LangSmith, and LangC
-> L6: * 🛠️ `reference.langchain.com` hosts generated API reference for LangChain, LangGraph, LangSmith, and integration pa
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langchain-ai/docs 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 449 --> 469
-    line [450, 451, 452, 455, 456, 457, 459, 458, 460, 461, 462, 465, 467, 468]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 450 --> 470
+    line [451, 452, 455, 456, 457, 459, 458, 460, 461, 462, 465, 467, 468, 469]
 ```
 
-2026-11-13 450 → 2026-12-12 468（+18）
+2026-11-14 451 → 2026-12-13 469（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `feed82b8a5b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `5f3df19be443` · [字段定义](../../DATASET.md)*

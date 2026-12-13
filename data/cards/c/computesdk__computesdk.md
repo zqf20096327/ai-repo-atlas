@@ -2,9 +2,9 @@
 
 ⭐ 311 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/computesdk/computesdk) · [官网](https://www.computesdk.com) · 组织维护
 
-**为应用与 agent 提供沙箱运行他人代码的路由工具包**
+**为 agent 代码执行与 CI 任务路由沙箱计算的开发者 SDK**
 
-ComputeSDK 是一个沙箱路由与执行工具包，支持通过 CLI、TypeScript SDK 或 API 在隔离沙箱中运行生成的代码、测试与脚本，可自动选择 provider、手动指定或设置回退顺序，支持托管计算或自带 provider 密钥（BYOK）。另提供 Actions 功能在同类路由上运行 GitHub 工作流，支持查看日志、下载产物与重跑失败任务。提供 agent skills 安装（含 MCP server 接入）。创建沙箱需可用额度或配置 BYOK 路由，沙箱持续计费直到销毁或到期。
+ComputeSDK 提供一个沙箱路由层：通过 CLI、TypeScript SDK 或 REST API 在隔离沙箱中运行 agent 生成的代码、测试与脚本，支持自动选择 provider、手动指定或设置回退顺序，可选托管计算或自带 provider 密钥（BYOK）。同一路由还运行 GitHub Actions 工作流（查看日志、下载产物、重跑失败任务）。提供 npm 安装的 CLI、TypeScript SDK、MCP server 连接 AI 助手，以及 npx 安装的 agent skills。创建沙箱需要可用额度或配置 BYOK 路由。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ ComputeSDK 是一个沙箱路由与执行工具包，支持通过 CLI、TypeScri
 
 ## 能力要点
 
-- Sandbox Router：通过 CLI、TypeScript SDK 或 API 在隔离沙箱运行代码
-- 支持 provider 自动选择、手动指定与回退顺序，以及 BYOK 模式
-- 提供 MCP server 与 agent skills 安装方式（npx skills add）
-- Actions 支持在沙箱 provider 上运行 GitHub 工作流
+- 沙箱路由：自动选择 provider、手动指定或回退顺序，支持托管计算与 BYOK
+- 通过 CLI、TypeScript SDK、REST API 与 MCP server 四种方式使用
+- 同一路由运行 GitHub 工作流：日志、产物、失败重跑
+- 提供 npx skills add 安装的 agent 技能包
 
 ## 适用场景
 
-- 在应用或 agent 中安全执行 AI 生成的代码
-- 按回退顺序在多个沙箱 provider 之间路由执行
-- 在沙箱 provider 上运行 GitHub 工作流并管理产物
+- 为 AI agent 提供隔离的代码执行沙箱
+- 在多个沙箱 provider 之间做路由与回退
+- 把本地项目同步到沙箱中运行测试
+- 通过 MCP 将沙箱能力接入 AI 助手
 
 ## 场景标签
 
- · 领域:AI 基础设施/代码执行沙箱
+ · 领域:AI 基础设施/沙箱与代码执行
 
 ## 证据(README 行号)
 
@@ -44,14 +45,14 @@ ComputeSDK 是一个沙箱路由与执行工具包，支持通过 CLI、TypeScri
 
 ```mermaid
 xychart-beta
-    title "computesdk/computesdk 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 291 --> 309
-    line [292, 297, 298, 300, 301, 302, 303, 304, 305, 304, 305, 306, 307, 308]
+    title "computesdk/computesdk 星数(近 15 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 291 --> 312
+    line [292, 297, 298, 300, 301, 302, 303, 304, 305, 304, 305, 306, 307, 308, 311]
 ```
 
-2026-11-13 292 → 2026-12-12 308（+16）
+2026-11-14 292 → 2026-12-13 311（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6ff55176e4bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e3869021f411` · [字段定义](../../DATASET.md)*

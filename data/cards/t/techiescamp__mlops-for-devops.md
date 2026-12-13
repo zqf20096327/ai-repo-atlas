@@ -2,9 +2,9 @@
 
 ⭐ 569 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/techiescamp/mlops-for-devops) · [官网](https://devopscube.com/devops-to-mlops/) · 组织维护
 
-**面向 DevOps 工程师的 MLOps 实操教程仓库**
+**面向 DevOps/SRE 工程师的 MLOps 实战教程**
 
-以项目实践方式讲解机器学习运维（MLOps）的教程仓库，目标读者为 DevOps、Platform 和 SRE 工程师，无需 ML 背景，概念通过 DevOps 类比解释。内容分阶段推进：Phase 1 从本地开发与数据管道出发，构建员工流失预测模型并用 KServe 提供 API；Phase 2 覆盖数据版本控制（DVC）、Airflow、Feast、Kubeflow、MLflow、模型监控等企业级编排主题；Capstone 项目标注为 Planned。全部环境运行在 Kubernetes 和 Docker 上。代码按阶段目录组织。
+以项目驱动的 MLOps 教程，读者为 DevOps、Platform、SRE 工程师，无需 ML 背景，概念用 DevOps 类比讲解。全流程贯穿员工流失预测一个端到端用例，分四阶段：本地开发与数据管道、Kubernetes 上的企业级 ML 编排（DVC/Airflow/Feast/Kubeflow/MLflow/KServe）、GPU 调度与共享基础设施、LLMOps/RAG（Phase 4 多条目标注 Planned 未完成）。所有内容运行在 Kubernetes 与 Docker 上，各阶段附代码目录与分步指南链接。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以单一员工流失预测场景贯穿端到端流程
-- 技术栈覆盖 Airflow、Kubeflow、MLflow、KServe、DVC、Feast 等
-- 所有内容运行在 Kubernetes 与 Docker 环境
-- 分阶段教程结构：本地开发→企业编排→Capstone（规划中）
+- 四阶段路线：本地建模→企业级编排→GPU 基础设施→LLMOps/RAG
+- 贯穿员工流失预测一个端到端用例，聚焦基础设施而非数据科学理论
+- 技术栈覆盖 Airflow、Kubeflow、MLflow、KServe、Feast、DVC、Evidently AI、Ollama 等
+- 含 Kubernetes GPU 发现、调度、共享与 DRA 的分步指南
 
 ## 适用场景
 
-- DevOps 工程师系统学习 MLOps 概念与工具链
-- 团队搭建基于 Kubernetes 的 ML 工作流参考路线
-- 了解数据版本控制、实验跟踪、模型监控等 MLOps 实践
+- 从 DevOps 视角学习 ML 工作负载的部署与运维
+- 在 Kubernetes 上搭建训练、部署与监控流水线
+- 了解 K8s 中 GPU 调度与共享策略
+- 学习 RAG 应用的基础设施搭建与评估
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`MLOps` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A hands-on, project-based guide to Machine Learning Operations built specifically for DevOps, Platform, and SRE engi
-> L21: We will start with the basics of building and training a classic ML model, then work our way up to production-ready
 > L25: Everything in this roadmap **runs on Kubernetes and Docker**, and tools you will use in real-world MLOps platforms.
+> L42: ## Phase 1: Local Development & Data Pipelines (Start Here)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "techiescamp/mlops-for-devops 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-12"]
-    y-axis "stars" 558 --> 565
-    line [559, 560, 561, 560, 561, 564]
+    title "techiescamp/mlops-for-devops 星数(近 7 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 558 --> 570
+    line [559, 560, 561, 560, 561, 564, 569]
 ```
 
-2026-11-13 559 → 2026-12-12 564（+5）
+2026-11-14 559 → 2026-12-13 569（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `7b69fcb93bb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `bbb73e2a2ed6` · [字段定义](../../DATASET.md)*

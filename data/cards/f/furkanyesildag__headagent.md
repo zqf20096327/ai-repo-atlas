@@ -40,6 +40,18 @@ headagent 是一个零依赖的 npm CLI，把用户已登录的多个编码 agen
 > L4: Talk to one lead and it runs Claude Code, Codex, Antigravity and OpenCode for you: the lead (say Claude Fable 5.2) a
 > L42: |**Teams**|`team` · `top`|A lead agent on any model asks you first, splits the goal, assigns tasks to members on ot
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "furkanyesildag/headagent 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-12 4 → 2026-12-13 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cb748bf338d3` · [字段定义](../../DATASET.md)*

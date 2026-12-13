@@ -45,12 +45,12 @@ ESG Evidence Studio 是一个证据落地的 RAG 应用：FastAPI 后端 + Strea
 ```mermaid
 xychart-beta
     title "mominalix/ESG-Analysis-Using-Retrieval-Augmented-Generation-Engine 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-29", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-29", "2026-12-13"]
     y-axis "stars" 41 --> 44
     line [43, 42, 43, 43]
 ```
 
-2026-11-13 43 → 2026-12-12 43（+0）
+2026-11-14 43 → 2026-12-13 43（+0）
 
 
 ---

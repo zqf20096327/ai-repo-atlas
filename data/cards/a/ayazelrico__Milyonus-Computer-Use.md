@@ -41,6 +41,18 @@
 > L8: Visible operator controls · Typed contracts · MCP · Bounded agent orchestration
 > L17: Milyonus Computer Use connects an agent host to a visible macOS companion. The host proposes an operation; the comp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayazelrico/Milyonus-Computer-Use 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `eb3a269a2333` · [字段定义](../../DATASET.md)*

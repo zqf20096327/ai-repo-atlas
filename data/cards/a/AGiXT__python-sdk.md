@@ -44,12 +44,12 @@ AGiXT Python SDK 仓库，封装 AGiXT AI 自动化平台的 API 接口：开发
 ```mermaid
 xychart-beta
     title "AGiXT/python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-13 25 → 2026-12-12 25（+0）
+2026-11-14 25 → 2026-12-13 25（+0）
 
 
 ---

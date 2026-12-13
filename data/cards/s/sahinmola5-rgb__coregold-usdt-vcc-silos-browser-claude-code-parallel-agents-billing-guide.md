@@ -41,6 +41,18 @@
 > L21: **CoreGold provides US-issued card BINs** tailored specifically for **AI Tools**, ensuring smooth first-time card b
 > L39: Visit the **CoreGold Official Platform**: https://app.coregold.io/signup?invite_code=ADvlj9b, register using your r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 34
+    line [12, 32]
+```
+
+2026-12-12 12 → 2026-12-13 32（+20）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `86dbbebab0d8` · [字段定义](../../DATASET.md)*

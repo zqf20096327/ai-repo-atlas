@@ -2,9 +2,9 @@
 
 ⭐ 656 · GDScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
-**连接 Claude 等 AI 助手与 Godot 4 编辑器的 MCP 服务器**
+**将 AI 助手接入 Godot 4 编辑器的 MCP 服务器（付费）**
 
-MCP 服务器加 Godot 编辑器插件：AI 助手经 stdio/MCP 连接 Node.js 服务器，服务器经 WebSocket:6505 连接 Godot 插件，提供 194 个工具覆盖项目、场景、节点、脚本、编辑器、输入模拟、运行时分析等类别；支持 Full/3D/Lite/Minimal 四种模式适配不同客户端工具数上限，并提供 CLI 模式作为 MCP 之外的途径。公开仓库只含免费 Godot 插件，MCP 服务器（Node.js 预构建版）随一次性付费包分发。
+MCP 服务器加 Godot 编辑器插件：通过 stdio/MCP 连接 AI 客户端，Node.js 服务器经 WebSocket:6505 与编辑器插件通信，提供 197 个工具覆盖场景、节点、脚本、动画、3D、物理、粒子、音频、shader、输入模拟、运行时分析与测试等；支持 Full/3D/Lite/Minimal 四种模式适配不同客户端的工具数上限，另提供 CLI 模式。公开仓库仅含免费插件，MCP 服务器以一次性付费包分发。需要 Godot 4.4+。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ MCP 服务器加 Godot 编辑器插件：AI 助手经 stdio/MCP 连接 Node.js �
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 194 个工具覆盖场景/节点/脚本/编辑器/输入模拟/运行时分析
-- WebSocket 实时连接，直接调用 Godot 编辑器 API 与 UndoRedo
-- 四种工具模式适配不同客户端的工具数上限
-- CLI 模式支持无 MCP 能力的客户端，经 --help 渐进发现能力
+- 197 个工具覆盖场景/脚本/动画/3D/物理/运行时分析等
+- 四种工具模式（Full/3D/Lite/Minimal）适配不同客户端工具数上限
+- WebSocket 实时连接与编辑器 API、UndoRedo 集成
+- 无 MCP 支持的客户端可用 CLI 模式渐进发现能力
 
 ## 适用场景
 
-- 用 Claude Code 通过自然语言在 Godot 编辑器中搭建游戏
-- 让 AI 通过截图对比与输入回放进行游戏测试
-- 为工具数受限的客户端选择 Lite/Minimal 模式接入编辑器
+- 用 Claude Code 或 Cursor 通过自然语言驱动 Godot 编辑器开发游戏
+- 让 AI 进行试玩测试并自行定位修复 bug
+- 工具数受限的客户端用 Lite/Minimal/CLI 模式接入
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ MCP 服务器加 Godot 编辑器插件：AI 助手经 stdio/MCP 连接 Node.js �
 ## 证据(README 行号)
 
 > L3: Premium MCP (Model Context Protocol) server for AI-powered Godot game development. Connects AI assistants like Claud
-> L17: AI Assistant ←—stdio/MCP—→ Node.js Server ←—WebSocket:6505—→ Godot Editor Plugin
-> L26: > ⚠️ **This public repo only contains the free Godot addon/plugin.** The MCP server (Node.js, required to connect A
+> L19: AI Assistant ←—stdio/MCP—→ Node.js Server ←—WebSocket:6505—→ Godot Editor Plugin
+> L28: > ⚠️ **This public repo only contains the free Godot addon/plugin.** The MCP server (Node.js, required to connect A
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "youichi-uda/godot-mcp-pro 星数(近 15 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
     y-axis "stars" 642 --> 657
     line [643, 644, 645, 647, 648, 649, 650, 651, 650, 649, 650, 652, 653, 656, 656]
 ```
 
-2026-11-13 643 → 2026-12-12 656（+13）
+2026-11-14 643 → 2026-12-13 656（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8dccbcf1dd93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `adbd1865715a` · [字段定义](../../DATASET.md)*

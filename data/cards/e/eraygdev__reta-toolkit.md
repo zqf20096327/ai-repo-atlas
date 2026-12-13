@@ -42,6 +42,18 @@
 > L23: |`reta apply` (`reta a`)|Review AI code edits in a local Web Diff UI or clipboard HUD popup, with `--undo` / `--red
 > L51: - **AI context exporter** — `make export`, `make export-code`, and `make export-c` export source files to Markdown 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eraygdev/reta-toolkit 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2a9aa9a23a8d` · [字段定义](../../DATASET.md)*

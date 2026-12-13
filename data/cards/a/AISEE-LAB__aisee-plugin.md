@@ -47,12 +47,12 @@ Aisee Plugin 是面向 Codex 等 coding agent 的 OpenSpec companion 工具集�
 ```mermaid
 xychart-beta
     title "AISEE-LAB/aisee-plugin 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-13 12 → 2026-12-12 12（+0）
+2026-11-14 12 → 2026-12-13 12（+0）
 
 
 ---

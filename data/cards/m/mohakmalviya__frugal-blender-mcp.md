@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohakmalviya/frugal-blender-mcp 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-12-12"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "mohakmalviya/frugal-blender-mcp 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-13 16 → 2026-12-12 18（+2）
+2026-11-14 17 → 2026-12-13 18（+1）
 
 
 ---

@@ -44,13 +44,13 @@ mOWL 是 Python 机器学习库，将本体（ontologies）作为背景知识用
 
 ```mermaid
 xychart-beta
-    title "bio-ontology-research-group/mowl 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-07", "2026-12-12"]
-    y-axis "stars" 96 --> 101
-    line [97, 98, 99, 100, 100]
+    title "bio-ontology-research-group/mowl 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-07", "2026-12-13"]
+    y-axis "stars" 97 --> 101
+    line [98, 99, 100, 100]
 ```
 
-2026-11-13 97 → 2026-12-12 100（+3）
+2026-11-14 98 → 2026-12-13 100（+2）
 
 
 ---

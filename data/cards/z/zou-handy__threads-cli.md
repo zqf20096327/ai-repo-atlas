@@ -42,6 +42,18 @@
 > L24: - **Agent-First Structured Output**: Unified `{ok, schema_version: "1", data, pagination?, error?}` envelope (SCHEM
 > L128: - **Agent 友好机读契约**：统一 `{ok, schema_version: "1", data, pagination?, error?}` 信封（见 SCHEMA.md），非 TTY 自动 YAML，支持 `-c/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zou-handy/threads-cli 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-12 6 → 2026-12-13 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bb337e87fa58` · [字段定义](../../DATASET.md)*

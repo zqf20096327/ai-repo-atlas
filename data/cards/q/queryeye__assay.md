@@ -41,6 +41,18 @@
 > L18: |`assay files BASE DERIV`|Ways to modify a model other than the weights: the tokenizer (counts and ID ranges of the
 > L25: - **The checks are a necessary condition, not a sufficient one.** Passing them does not remove the need for isolati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "queryeye/assay 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-12 6 → 2026-12-13 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6adce87aedac` · [字段定义](../../DATASET.md)*

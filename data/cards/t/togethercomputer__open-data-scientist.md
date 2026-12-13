@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "togethercomputer/open-data-scientist 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "togethercomputer/open-data-scientist 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 188 --> 191
-    line [190, 189]
+    line [190, 189, 189]
 ```
 
-2026-11-13 190 → 2026-12-12 189（-1）
+2026-11-14 190 → 2026-12-13 189（-1）
 
 
 ---

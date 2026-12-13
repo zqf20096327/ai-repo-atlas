@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vaishnaviapshetty/PhishGuard 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-12"]
+    title "Vaishnaviapshetty/PhishGuard 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-13"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-05 8 → 2026-12-12 9（+1）
+2026-12-05 8 → 2026-12-13 9（+1）
 
 
 ---

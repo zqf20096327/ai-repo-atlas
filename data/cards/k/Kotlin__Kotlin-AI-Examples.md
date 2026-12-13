@@ -2,9 +2,9 @@
 
 ⭐ 274 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kotlin/Kotlin-AI-Examples) · 组织维护
 
-**Kotlin 集成 AI 框架的示例与交互式笔记本集合**
+**为 Kotlin 开发者提供 Spring AI/LangChain4j 等框架示例与 Notebook**
 
-由 Kotlin 官方组织维护的示例仓库：包含 Spring AI、LangChain4j、MCP、xef.ai 等 Kotlin 完整工程，以及按框架分类的交互式 Kotlin Notebook 教程，覆盖提示词、流式输出、工具调用、RAG、文生图/音频、AI Agent 模式（链式/路由/并行/编排/评估器）、本地 Ollama 运行、GPT-2 推理（KIEngine/ORT）等主题。面向 JVM 开发者，通过 git clone 获取，各工程附独立 README 运行说明，需 Java 17+ 与相应 AI 供应商 API key。
+Kotlin 组织维护的示例仓库，收录基于 Kotlin 的 AI 框架集成示例：projects 目录含完整工程（Spring AI 各功能演示、多供应商航班预订 demo、MCP 服务器示例、LangChain4j 与 Spring 集成）；notebooks 目录提供交互式 Kotlin Notebook，覆盖提示词、流式、工具调用、RAG、文本生成图像/语音、本地模型等主题，另有 Agent 模式系列。运行需 Java 17+、Kotlin 环境及相应 AI 服务 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Spring AI / LangChain4j / MCP / xef.ai 等 Kotlin 工程示例
-- Spring AI 十讲系列笔记本（提示词、RAG、文生图、本地 Ollama 等）
-- AI Agent 模式笔记本：链式/路由/并行/编排/评估器优化
-- GPT-2 与分类任务的本地推理笔记本（KIEngine/ORT）
+- Spring AI 示例工程：RAG 聊天、相似度检索、MCP 服务器等
+- 交互式 Kotlin Notebook 教程系列（10 节 Spring AI 系列）
+- Agent 模式 Notebook：链式/路由/并行/编排-工人/评估-优化
+- KInference 与 ORT 推理 Notebook（分类、GPT-2 文本生成）
 
 ## 适用场景
 
-- 用 Kotlin 学习接入 Spring AI 或 LangChain4j
-- 跟做交互式笔记本掌握 RAG、工具调用与 Agent 模式
-- 参考 MCP 服务器与多供应商接入的工程写法
+- 我想在 Kotlin/JVM 项目中学习 Spring AI 或 LangChain4j 的用法
+- 我想通过 Notebook 动手实践 RAG、Agent 模式和工具调用
+- 我想参考 Kotlin 编写的 MCP 服务器与客户端示例
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L7: **Kotlin AI Examples** is a repository showcasing various AI frameworks integrated into Kotlin-based projects.
-> L39: ## Kotlin Notebooks (`/notebooks`)
-> L121: 1. Clone the repository:
+> L8: Here you’ll find ready-to-use examples for Spring AI, LangChain4j, as well as interactive Kotlin notebooks.
+> L131: 2. For **projects** — each project in `projects/` has its own README with setup and run instructions
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Kotlin/Kotlin-AI-Examples 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-23", "2026-11-28", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-23", "2026-11-28", "2026-12-13"]
     y-axis "stars" 271 --> 275
     line [272, 273, 274, 274]
 ```
 
-2026-11-13 272 → 2026-12-12 274（+2）
+2026-11-14 272 → 2026-12-13 274（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `1bf4270a4888` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `7765ccae3a3b` · [字段定义](../../DATASET.md)*

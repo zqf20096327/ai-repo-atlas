@@ -2,9 +2,9 @@
 
 ⭐ 258 · AL · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/BCQuality) · 组织维护
 
-**为 AI 工具提供 Business Central 开发质量知识与技能库**
+**为 Business Central 开发 AI 工具提供知识库与技能内容**
 
-BCQuality 是面向 Business Central（AL 语言）开发的知识与可复用技能仓库，本身不含 agent 或 BC 扩展，由宿主 agent 提供执行能力。内容含 229 篇知识文章与三项能力：AL 代码审查（al-code-review）、带引用的知识问答（al-knowledge）、开发计划指导（al-plan-guidance，预览）。通过 Copilot CLI 插件安装使用，也可由 CI 等集成直接调用 Entry 路由。当前覆盖技术代码审查与 SCM、Finance 部分功能域，明确不替代编译器、分析器、测试或人工审查。
+仓库内容为知识文章与可复用技能，不含 agent 或 Business Central 扩展，宿主环境提供 agent；可安装为 GitHub Copilot CLI 插件使用，也可通过集成调用或直接阅读知识。提供三种能力：AL 代码审查（返回含位置、严重度、置信度的 findings 报告）、带引用的知识问答、计划指导（预览，只读，不修改计划或代码）。知识分 Microsoft、Community、Custom 三层，由 Entry 路由器准备知识索引并选择技能；定位为补充而非替代编译器、分析器、测试与人工审查。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ BCQuality 是面向 Business Central（AL 语言）开发的知识与可复用�
 
 ## 能力要点
 
-- 229 篇社区与 Microsoft 知识文章，分 Microsoft/Community/Custom 三层组织
-- 三项能力：代码审查、带引用知识问答、计划指导（预览）
-- copilot plugin install 一条命令安装，CI 集成可直连 Entry 路由
-- 审查结果含源码位置、严重度、置信度与对应指导引用
+- 341 篇社区知识文章，覆盖 AL 代码审查与 SCM/Finance、制造、E-Documents 等领域
+- al-code-review 审查输出含来源位置、严重度、置信度与指导依据
+- al-knowledge 问答返回带引用的 knowledge-response
+- Microsoft 广域审查组合 31 个领域审查叶，CI 集成可通过 Entry 直接调用
 
 ## 适用场景
 
-- 用 Copilot CLI 对 Business Central AL 应用做 BC 专项代码审查
-- 在 AL-Go 仓库中对拉取请求自动运行代码审查
-- 编码前让 al-plan-guidance 为开发计划补充约束与校验要点
-- 开发中查询 BC 开发问题并获得可追溯引用的回答
+- 审查 Business Central AL 代码，捕获 BC 特有的缺陷
+- 以带引用的方式咨询 Business Central 开发问题
+- 在 AL-Go for GitHub 仓库中自动审查 Pull Request
+- 编码前用 al-plan-guidance 为开发计划补充约束与校验考虑
 
 ## 场景标签
 
-`代码审查` `文档问答` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: BCQuality contains **knowledge and reusable skills**, not agents or a Business
-> L165: Knowledge articles cover one concern each. Skills tell an agent how to find
+> L170: Knowledge articles cover one concern each. Skills tell an agent how to find
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/BCQuality 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-13"]
     y-axis "stars" 243 --> 259
     line [244, 247, 249, 250, 251, 253, 255, 258, 258]
 ```
 
-2026-11-13 244 → 2026-12-12 258（+14）
+2026-11-14 244 → 2026-12-13 258（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5400e993969c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1f5da52379c5` · [字段定义](../../DATASET.md)*

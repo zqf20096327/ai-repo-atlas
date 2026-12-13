@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mzjsbql-web/AGARS-Ai-Generated-Ai-Roleplay-Simulator 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-10", "2026-12-12"]
+    title "mzjsbql-web/AGARS-Ai-Generated-Ai-Roleplay-Simulator 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-10", "2026-12-12", "2026-12-13"]
     y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28]
+    line [25, 26, 27, 28, 28]
 ```
 
-2026-11-13 25 → 2026-12-12 28（+3）
+2026-11-14 25 → 2026-12-13 28（+3）
 
 
 ---

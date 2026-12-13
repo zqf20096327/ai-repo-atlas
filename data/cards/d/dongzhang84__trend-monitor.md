@@ -46,12 +46,12 @@ Python 编写的趋势监控工具：每日从 Product Hunt、Toolify.ai、There
 ```mermaid
 xychart-beta
     title "dongzhang84/trend-monitor 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-13 11 → 2026-12-12 11（+0）
+2026-11-14 11 → 2026-12-13 11（+0）
 
 
 ---

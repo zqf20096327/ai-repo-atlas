@@ -45,13 +45,13 @@ Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建分支，面向
 
 ```mermaid
 xychart-beta
-    title "adamczhang/Brilliance 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12"]
-    y-axis "stars" 21 --> 32
-    line [22, 27, 31]
+    title "adamczhang/Brilliance 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    y-axis "stars" 21 --> 35
+    line [22, 27, 31, 34]
 ```
 
-2026-12-09 22 → 2026-12-12 31（+9）
+2026-12-09 22 → 2026-12-13 34（+12）
 
 
 ---

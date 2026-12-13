@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentcathq/agentcat-typescript-sdk 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-27", "2026-12-12"]
+    title "agentcathq/agentcat-typescript-sdk 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-27", "2026-12-12", "2026-12-13"]
     y-axis "stars" 126 --> 130
-    line [127, 128, 129]
+    line [127, 128, 129, 128]
 ```
 
-2026-11-13 127 → 2026-12-12 129（+2）
+2026-11-14 127 → 2026-12-13 128（+1）
 
 
 ---

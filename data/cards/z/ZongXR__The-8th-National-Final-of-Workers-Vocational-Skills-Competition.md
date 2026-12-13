@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZongXR/The-8th-National-Final-of-Workers-Vocational-Skills-Competition 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-13 39 → 2026-12-12 39（+0）
+2026-11-14 39 → 2026-12-13 39（+0）
 
 
 ---

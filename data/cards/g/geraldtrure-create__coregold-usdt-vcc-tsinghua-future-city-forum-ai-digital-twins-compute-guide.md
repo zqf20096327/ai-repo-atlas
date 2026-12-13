@@ -41,6 +41,18 @@
 > L10: Building urban digital twins, climate simulations, or architectural visualizations requires heavy cloud GPU cluster
 > L36: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 14 --> 42
+    line [16, 40]
+```
+
+2026-12-12 16 → 2026-12-13 40（+24）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `25615383071c` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DanielMartensson/CControl 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-12"]
-    y-axis "stars" 287 --> 291
-    line [288, 290, 290]
+    title "DanielMartensson/CControl 星数(近 2 点)"
+    x-axis ["2026-11-14", "2026-12-13"]
+    y-axis "stars" 289 --> 291
+    line [290, 290]
 ```
 
-2026-11-13 288 → 2026-12-12 290（+2）
+2026-11-14 290 → 2026-12-13 290（+0）
 
 
 ---

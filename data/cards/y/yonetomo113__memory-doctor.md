@@ -41,6 +41,18 @@
 > L5: memory-doctor is a Python CLI for inspecting, organizing, and maintaining file-based AI agent memory.
 > L9: The tool uses Python 3's standard library only. It does not require external dependencies, API keys, network access,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yonetomo113/memory-doctor 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `939b982d1e1c` · [字段定义](../../DATASET.md)*

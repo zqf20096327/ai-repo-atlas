@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "isdaniel/mcp_weather_server 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    title "isdaniel/mcp_weather_server 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
     y-axis "stars" 59 --> 62
-    line [61, 60]
+    line [61, 60, 60]
 ```
 
-2026-11-13 61 → 2026-12-12 60（-1）
+2026-11-14 61 → 2026-12-13 60（-1）
 
 
 ---

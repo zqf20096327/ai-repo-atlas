@@ -41,6 +41,18 @@
 > L7: An AI chat for .NET MAUI in one view. Give it any `IChatClient` from
 > L11: managed code, with no setup call and no framework to adopt.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MykhailoDav/Plugin.Maui.AiChat 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-13 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `8f207e61545b` · [字段定义](../../DATASET.md)*

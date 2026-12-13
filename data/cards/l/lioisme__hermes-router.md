@@ -41,6 +41,18 @@
 > L24: AI providers ship incompatible APIs, quotas and billing models. Hermes Router puts
 > L26: per-user keys, routing policies and a web console — while shipping as a **single
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lioisme/hermes-router 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 10 --> 19
+    line [11, 18]
+```
+
+2026-12-12 11 → 2026-12-13 18（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `eca532d18340` · [字段定义](../../DATASET.md)*

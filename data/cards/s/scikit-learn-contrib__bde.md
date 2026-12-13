@@ -46,12 +46,12 @@ bde 提供 Microcanonical Langevin Ensembles（MILE，ICLR 2025 论文方法）�
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/bde 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
+    x-axis ["2026-11-14", "2026-12-13"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-13 46 → 2026-12-12 46（+0）
+2026-11-14 46 → 2026-12-13 46（+0）
 
 
 ---

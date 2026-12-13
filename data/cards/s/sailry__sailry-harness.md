@@ -41,6 +41,18 @@
 > L23: **Sailry Harness** (`github.com/sailry/sailry-harness`) provides the shared **pure-Go agent runtime, multi-Bot & Gr
 > L45: - **Model Freedom (BYOK) & Managed Model Seams:** Connect mainstream providers, OpenAI/Anthropic-compatible endpoin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sailry/sailry-harness 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 575 --> 578
+    line [576, 577]
+```
+
+2026-12-12 576 → 2026-12-13 577（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0a37c72851b9` · [字段定义](../../DATASET.md)*

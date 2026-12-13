@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abhisheksinha1506/ai-efficiency-handbooks 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
+    title "Abhisheksinha1506/ai-efficiency-handbooks 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13"]
     y-axis "stars" 201 --> 204
-    line [202, 203]
+    line [202, 203, 203]
 ```
 
-2026-12-09 202 → 2026-12-12 203（+1）
+2026-12-09 202 → 2026-12-13 203（+1）
 
 
 ---

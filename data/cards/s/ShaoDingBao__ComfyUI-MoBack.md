@@ -41,6 +41,18 @@
 > L24: - **Mask-Free Background Replacement & Relighting**: Replace video backgrounds in **4 steps** with consistent foreg
 > L29: - **FP8 & BF16 Single-File Checkpoints**: Ready-to-use Scaled-FP8 checkpoints run on **12–24 GB GPUs** with automat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShaoDingBao/ComfyUI-MoBack 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 6 --> 16
+    line [7, 15]
+```
+
+2026-12-12 7 → 2026-12-13 15（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `fffe08a8a198` · [字段定义](../../DATASET.md)*

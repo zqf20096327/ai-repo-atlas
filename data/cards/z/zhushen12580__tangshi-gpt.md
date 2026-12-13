@@ -41,6 +41,18 @@
 > L27: - **Live training**: the loss per step and a smoothed EMA, the validation loss every 50 steps, the random baseline 
 > L99: - **Model** (`src/model.ts`): a decoder-only GPT with pre-LayerNorm, 3 layers, 4 heads, d_model 128, FFN 512, GELU,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhushen12580/tangshi-gpt 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-13"]
+    y-axis "stars" 77 --> 121
+    line [80, 118]
+```
+
+2026-12-12 80 → 2026-12-13 118（+38）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d593e1e7159d` · [字段定义](../../DATASET.md)*
