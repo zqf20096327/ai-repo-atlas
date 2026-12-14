@@ -1,6 +1,6 @@
 # edde746/ompanion
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/edde746/ompanion) · [官网](https://ompanion.app) · 个人维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/edde746/ompanion) · [官网](https://ompanion.app) · 个人维护
 
 **omp 编码 agent 的跨平台 GUI 客户端，支持本地与 SSH/Tailscale 远程**
 

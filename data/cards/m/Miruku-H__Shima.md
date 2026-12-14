@@ -1,6 +1,6 @@
 # Miruku-H/Shima
 
-⭐ 9 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
+⭐ 9 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
 **开源 Windows 灵动岛：AI Agent 额度监控与 AirPods 电量弹窗**
 

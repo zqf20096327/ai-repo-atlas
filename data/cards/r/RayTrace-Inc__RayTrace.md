@@ -1,6 +1,6 @@
 # RayTrace-Inc/RayTrace
 
-⭐ 163 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
+⭐ 165 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
 
 **为编码 agent 提供本地沙箱隔离与全程行为审计记录**
 

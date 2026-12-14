@@ -1,6 +1,6 @@
 # JavadHazbavi/credit-card-fraud-detection
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JavadHazbavi/credit-card-fraud-detection) · 个人维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JavadHazbavi/credit-card-fraud-detection) · 个人维护
 
 **个人项目：高不平衡信用卡欺诈交易的可解释分类检测**
 

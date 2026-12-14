@@ -1,6 +1,6 @@
 # Silasvanceneo/claude-ojousama
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Silasvanceneo/claude-ojousama) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Silasvanceneo/claude-ojousama) · 个人维护 · 中文 README
 
 **Windows/macOS/Linux 像素风 AI 桌宠：看屏幕、主动帮忙、记习惯**
 

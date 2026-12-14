@@ -1,6 +1,6 @@
 # peakflames/PolarionMcpServers
 
-⭐ 43 · C# · MIT · 推送 2026-10-30 · [GitHub](https://github.com/peakflames/PolarionMcpServers) · 个人维护
+⭐ 44 · C# · MIT · 推送 2026-10-30 · [GitHub](https://github.com/peakflames/PolarionMcpServers) · 个人维护
 
 **让 AI 客户端通过 MCP 读取 Polarion ALM 数据的服务器**
 

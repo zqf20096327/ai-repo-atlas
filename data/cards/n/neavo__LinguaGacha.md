@@ -1,6 +1,6 @@
 # neavo/LinguaGacha
 
-⭐ 3,101 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/neavo/LinguaGacha) · [官网](https://github.com/neavo/LinguaGacha/wiki) · 个人维护 · 中文 README
+⭐ 3,128 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/neavo/LinguaGacha) · [官网](https://github.com/neavo/LinguaGacha/wiki) · 个人维护 · 中文 README
 
 **面向创作者的 LLM 翻译应用：漫画游戏音视频电子书一键互译**
 

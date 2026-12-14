@@ -1,6 +1,6 @@
 # Elata-Biosciences/elata-bio-sdk
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Elata-Biosciences/elata-bio-sdk) · [官网](https://docs.elata.bio/sdk/overview) · 组织维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Elata-Biosciences/elata-bio-sdk) · [官网](https://docs.elata.bio/sdk/overview) · 组织维护
 
 **跨平台生物信号 SDK：EEG 管线与浏览器 rPPG 处理**
 

@@ -1,6 +1,6 @@
 # Elfonie/TypePatchLLM
 
-⭐ 76 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
+⭐ 122 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
 
 **Ghidra 本地 LLM 类型恢复插件，agent 可经 MCP 查询结构体**
 

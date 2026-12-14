@@ -1,6 +1,6 @@
 # open-software-network/os-clovy
 
-⭐ 359 · Rust · MIT · 推送 2026-10-26 · [GitHub](https://github.com/open-software-network/os-clovy) · [官网](https://opensoftware.co/clovy) · 组织维护
+⭐ 358 · Rust · MIT · 推送 2026-10-26 · [GitHub](https://github.com/open-software-network/os-clovy) · [官网](https://opensoftware.co/clovy) · 组织维护
 
 **Mac 本地优先的私密 AI 工作台：聊天/听写/会议笔记/本地 agent**
 

@@ -1,6 +1,6 @@
 # langchain-ai/langgraph
 
-⭐ 46,247 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/langchain-ai/langgraph) · [官网](https://docs.langchain.com/oss/python/langgraph/) · 组织维护
+⭐ 46,289 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/langgraph) · [官网](https://docs.langchain.com/oss/python/langgraph/) · 组织维护
 
 **面向构建有状态长期运行 agent 的低层编排框架**
 

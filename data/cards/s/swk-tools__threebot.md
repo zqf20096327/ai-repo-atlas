@@ -1,6 +1,6 @@
 # swk-tools/threebot
 
-⭐ 116 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://threebot.dev/) · 组织维护
+⭐ 124 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://threebot.dev/) · 组织维护
 
 **自托管的个人 AI Agent 应用：用已有订阅在本地运行**
 

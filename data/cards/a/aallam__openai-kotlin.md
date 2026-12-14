@@ -1,6 +1,6 @@
 # aallam/openai-kotlin
 
-⭐ 1,850 · Kotlin · MIT · 推送 2026-10-31 · [GitHub](https://github.com/aallam/openai-kotlin) · 个人维护
+⭐ 1,849 · Kotlin · MIT · 推送 2026-10-31 · [GitHub](https://github.com/aallam/openai-kotlin) · 个人维护
 
 **Kotlin 开发者接入 OpenAI API 的多平台协程客户端**
 

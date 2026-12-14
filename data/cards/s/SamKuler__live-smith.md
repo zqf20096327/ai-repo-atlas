@@ -1,6 +1,6 @@
 # SamKuler/live-smith
 
-⭐ 11 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/SamKuler/live-smith) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/SamKuler/live-smith) · 个人维护 · 中文 README
 
 **Ableton Live 内的对话式 AI 助手：编辑 MIDI、设备与音频**
 

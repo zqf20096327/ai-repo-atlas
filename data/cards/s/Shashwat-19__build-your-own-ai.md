@@ -1,6 +1,6 @@
 # Shashwat-19/build-your-own-ai
 
-⭐ 5 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shashwat-19/build-your-own-ai) · 个人维护
+⭐ 6 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shashwat-19/build-your-own-ai) · 个人维护
 
 **AI/LLM/Agent 学习者的从零构建指南策展清单**
 

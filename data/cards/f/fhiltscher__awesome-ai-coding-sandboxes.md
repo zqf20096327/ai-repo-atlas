@@ -1,6 +1,6 @@
 # fhiltscher/awesome-ai-coding-sandboxes
 
-⭐ 36 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
+⭐ 37 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
 
 **为运行 AI 编码代理代码的沙箱做安全分级策展清单**
 

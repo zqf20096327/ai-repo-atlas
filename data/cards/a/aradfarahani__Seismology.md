@@ -1,6 +1,6 @@
 # aradfarahani/Seismology
 
-⭐ 31 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aradfarahani/Seismology) · 个人维护
+⭐ 31 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aradfarahani/Seismology) · 个人维护
 
 **地震学科研人员的机器学习地震数据分析脚本集**
 

@@ -1,6 +1,6 @@
 # vintasoftware/medplum-ai-concierge
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/vintasoftware/medplum-ai-concierge) · 组织维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/vintasoftware/medplum-ai-concierge) · 组织维护
 
 **医疗仪表盘 Demo：患者对话式查询健康数据并生成图表**
 

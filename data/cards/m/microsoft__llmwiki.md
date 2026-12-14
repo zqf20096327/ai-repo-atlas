@@ -1,6 +1,6 @@
 # microsoft/llmwiki
 
-⭐ 134 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/llmwiki) · 组织维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/llmwiki) · 组织维护
 
 **VS Code 插件：LLM 自动摘要、互链并归档来源的个人知识库**
 

@@ -1,6 +1,6 @@
 # ds-spec/detent-ui
 
-⭐ 145 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
+⭐ 146 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
 
 **为 AI 产品提供 React 界面组件、区块与模板的源码库**
 

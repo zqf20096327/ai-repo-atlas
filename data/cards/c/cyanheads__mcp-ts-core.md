@@ -1,6 +1,6 @@
 # cyanheads/mcp-ts-core
 
-⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/cyanheads/mcp-ts-core) · [官网](https://www.npmjs.com/package/@cyanheads/mcp-ts-core) · 个人维护
+⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/cyanheads/mcp-ts-core) · [官网](https://www.npmjs.com/package/@cyanheads/mcp-ts-core) · 个人维护
 
 **给开发者的 TypeScript 框架：构建 MCP 服务器**
 

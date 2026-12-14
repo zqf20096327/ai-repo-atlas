@@ -1,6 +1,6 @@
 # puranikyashaswin/ferrotensor
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
 
 **纯 Rust GPU 张量/autograd/LoRA 微调框架，无 CUDA 无 Python**
 

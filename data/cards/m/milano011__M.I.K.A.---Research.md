@@ -1,6 +1,6 @@
 # milano011/M.I.K.A.---Research
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/milano011/M.I.K.A.---Research) · 个人维护
+⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/milano011/M.I.K.A.---Research) · 个人维护
 
 **在 8 GB GPU 上运行本地 LLM 的独立研究报告集**
 

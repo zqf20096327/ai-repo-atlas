@@ -1,6 +1,6 @@
 # codemaestroai/advanced-unity-mcp
 
-⭐ 95 · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/codemaestroai/advanced-unity-mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 助手通过自然语言控制 Unity 编辑器的 MCP 桥接工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

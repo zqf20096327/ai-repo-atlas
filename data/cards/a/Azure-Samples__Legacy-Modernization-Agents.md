@@ -1,6 +1,6 @@
 # Azure-Samples/Legacy-Modernization-Agents
 
-⭐ 239 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Azure-Samples/Legacy-Modernization-Agents) · 组织维护
+⭐ 239 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Azure-Samples/Legacy-Modernization-Agents) · 组织维护
 
 **用 AI 智能体将 COBOL 遗留系统迁移到 Java/C# 的框架**
 

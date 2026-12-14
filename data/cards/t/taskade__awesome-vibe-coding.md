@@ -1,6 +1,6 @@
 # taskade/awesome-vibe-coding
 
-⭐ 149 · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/taskade/awesome-vibe-coding) · [官网](https://www.taskade.com/create) · 组织维护
+⭐ 150 · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/taskade/awesome-vibe-coding) · [官网](https://www.taskade.com/create) · 组织维护
 
 **面向开发者的 vibe coding 工具与资源清单（350+ 条）**
 

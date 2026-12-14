@@ -1,6 +1,6 @@
 # apachecn/pytorch-doc-zh
 
-⭐ 4,223 · Shell · 推送 2026-01-07 · [GitHub](https://github.com/apachecn/pytorch-doc-zh) · [官网](https://pytorch.apachecn.org) · 组织维护 · 中文 README
+⭐ 4,222 · Shell · 推送 2026-01-07 · [GitHub](https://github.com/apachecn/pytorch-doc-zh) · [官网](https://pytorch.apachecn.org) · 组织维护 · 中文 README
 
 **PyTorch 官方文档与教程的中文翻译项目**
 

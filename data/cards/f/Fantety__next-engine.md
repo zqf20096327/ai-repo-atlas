@@ -1,6 +1,6 @@
 # Fantety/next-engine
 
-⭐ 27 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Fantety/next-engine) · [官网](https://nextengine.net) · 个人维护 · 中文 README
+⭐ 26 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Fantety/next-engine) · [官网](https://nextengine.net) · 个人维护 · 中文 README
 
 **Godot 分支游戏引擎，内置编辑器 AI Agent 开发助手**
 

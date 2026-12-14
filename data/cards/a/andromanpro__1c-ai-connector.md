@@ -1,6 +1,6 @@
 # andromanpro/1c-ai-connector
 
-⭐ 110 · 1C Enterprise · MIT · 推送 2026-12-09 · [GitHub](https://github.com/andromanpro/1c-ai-connector) · [官网](https://androman.pro) · 个人维护
+⭐ 110 · 1C Enterprise · MIT · 推送 2026-12-13 · [GitHub](https://github.com/andromanpro/1c-ai-connector) · [官网](https://androman.pro) · 个人维护
 
 **为 1С:Предприятие 8.3 提供 LLM 接入的扩展连接器**
 

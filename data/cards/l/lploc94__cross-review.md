@@ -1,6 +1,6 @@
 # lploc94/cross-review
 
-⭐ 176 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/lploc94/cross-review) · [官网](https://cross-review.tlelabs.com) · 个人维护
+⭐ 178 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/lploc94/cross-review) · [官网](https://cross-review.tlelabs.com) · 个人维护
 
 **为 Claude Code/Codex CLI 提供跨模型交叉评审的开发者技能包**
 

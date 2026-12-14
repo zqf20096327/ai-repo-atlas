@@ -1,6 +1,6 @@
 # Ildaron/Laser_control
 
-⭐ 1,637 · Python · 推送 2026-03-30 · [GitHub](https://github.com/Ildaron/Laser_control) · 个人维护
+⭐ 1,636 · Python · 推送 2026-03-30 · [GitHub](https://github.com/Ildaron/Laser_control) · 个人维护
 
 **用激光+机器视觉定位消灭蚊子、害虫、杂草的硬件项目**
 

@@ -1,6 +1,6 @@
 # Marssssss/OneAI
 
-⭐ 45 · Rust · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/Marssssss/OneAI) · 个人维护 · 中文 README
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/Marssssss/OneAI) · 个人维护 · 中文 README
 
 **Rust 跨平台 AI Agent 框架，一套引擎驱动六类官方前端**
 

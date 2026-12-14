@@ -1,6 +1,6 @@
 # webdataset/WebDataset.jl
 
-⭐ 16 · Julia · MIT · 推送 2025-12-18 · [GitHub](https://github.com/webdataset/WebDataset.jl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Jula 实现的 WebDataset 训练数据 I/O 库**
 
@@ -11,7 +11,7 @@ WebDataset 标准的 Julia 实现：以 tar 分片（shards）表示训练数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

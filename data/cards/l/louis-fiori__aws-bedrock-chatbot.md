@@ -1,6 +1,6 @@
 # louis-fiori/aws-bedrock-chatbot
 
-⭐ 20 · HCL · GPL-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/louis-fiori/aws-bedrock-chatbot) · [官网](https://aws.plainenglish.io/deploying-your-own-chatgpt-on-aws-with-amazon-bedrock-and-open-webui-eb4ae62bfc74) · 个人维护
+⭐ 21 · HCL · GPL-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/louis-fiori/aws-bedrock-chatbot) · [官网](https://aws.plainenglish.io/deploying-your-own-chatgpt-on-aws-with-amazon-bedrock-and-open-webui-eb4ae62bfc74) · 个人维护
 
 **自托管生成式 AI 聊天助手：Terraform 一键部署 Bedrock 到 AWS**
 

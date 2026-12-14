@@ -1,6 +1,6 @@
 # xinity-ai/xinity-ai
 
-⭐ 69 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/xinity-ai/xinity-ai) · [官网](https://xinity.ai) · 组织维护
+⭐ 69 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/xinity-ai/xinity-ai) · [官网](https://xinity.ai) · 组织维护
 
 **面向无法上云企业的自托管 AI 平台：编排模型并提供 OpenAI 兼容 API**
 

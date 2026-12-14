@@ -1,6 +1,6 @@
 # ahundt/ai-session-search
 
-⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ahundt/ai-session-search) · [官网](https://github.com/ahundt/ai-session-search) · 个人维护
+⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ahundt/ai-session-search) · [官网](https://github.com/ahundt/ai-session-search) · 个人维护
 
 **为 AI 编程 agent 用户索引检索本地会话历史**
 

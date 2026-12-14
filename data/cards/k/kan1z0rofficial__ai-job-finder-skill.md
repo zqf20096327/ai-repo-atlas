@@ -1,6 +1,6 @@
 # kan1z0rofficial/ai-job-finder-skill
 
-⭐ 3 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/kan1z0rofficial/ai-job-finder-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给求职者的 AI agent 技能文件：按条件检索职位并输出结构化结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

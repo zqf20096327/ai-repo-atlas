@@ -1,6 +1,6 @@
 # lazyprogrammer/machine_learning_examples
 
-⭐ 8,961 · Python · 推送 2026-11-23 · [GitHub](https://github.com/lazyprogrammer/machine_learning_examples) · [官网](https://lazyprogrammer.me) · 个人维护
+⭐ 8,960 · Python · 推送 2026-11-23 · [GitHub](https://github.com/lazyprogrammer/machine_learning_examples) · [官网](https://lazyprogrammer.me) · 个人维护
 
 **机器学习课程配套代码示例集（Python 教学用）**
 

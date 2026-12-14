@@ -1,6 +1,6 @@
 # dogancanyucel/steinra
 
-⭐ 4 · Swift · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/dogancanyucel/steinra) · [官网](https://stonefoldstudio.com) · 个人维护
+⭐ 4 · Swift · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/dogancanyucel/steinra) · [官网](https://stonefoldstudio.com) · 个人维护
 
 **macOS/Windows 菜单栏资源管理器：让 AI 代理重任务排队不卡机**
 

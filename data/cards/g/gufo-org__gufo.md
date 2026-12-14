@@ -1,6 +1,6 @@
 # gufo-org/gufo
 
-⭐ 1,552 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,562 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
 **面向 AMD Strix Halo 单机的开源推理引擎，提供 OpenAI 兼容 API**
 

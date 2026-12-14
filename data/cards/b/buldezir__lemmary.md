@@ -1,6 +1,6 @@
 # buldezir/lemmary
 
-⭐ 128 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/buldezir/lemmary) · [官网](https://lemmary.app) · 个人维护
+⭐ 128 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/buldezir/lemmary) · [官网](https://lemmary.app) · 个人维护
 
 **将扫描件与办公文档组织为可自然语言检索的文档库**
 

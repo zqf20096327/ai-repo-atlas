@@ -1,6 +1,6 @@
 # doganarif/promptpilot
 
-⭐ 77 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/doganarif/promptpilot) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/promptpilot) · 个人维护
 
 **给开发者的提示词版本管理与 A/B 测试 CLI 工具**
 

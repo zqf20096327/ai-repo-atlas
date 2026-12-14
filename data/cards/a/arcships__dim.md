@@ -1,6 +1,6 @@
 # arcships/dim
 
-⭐ 683 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
+⭐ 682 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
 **在终端里运行的插件化通用 agent，可自主扩写工具**
 

@@ -1,6 +1,6 @@
 # seehiong/polyphon-audio
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/seehiong/polyphon-audio) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/seehiong/polyphon-audio) · 个人维护
 
 **本地离线 TTS 与语音克隆工具：多声音朗读、声音设计、音效生成与实时语音对话**
 

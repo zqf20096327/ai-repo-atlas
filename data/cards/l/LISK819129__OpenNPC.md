@@ -1,6 +1,6 @@
 # LISK819129/OpenNPC
 
-⭐ 26 · C# · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/LISK819129/OpenNPC) · [官网](https://lisk819129.github.io/OpenNPC/) · 个人维护
+⭐ 25 · C# · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/LISK819129/OpenNPC) · [官网](https://lisk819129.github.io/OpenNPC/) · 个人维护
 
 **给游戏开发者的性格驱动 NPC 对话 AI 框架**
 

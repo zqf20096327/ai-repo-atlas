@@ -1,6 +1,6 @@
 # rustrum/xepak
 
-⭐ 11 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rustrum/xepak) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rustrum/xepak) · 个人维护
 
 **基于 DSL 的 SQLite 数据库 REST/RPC/MCP 服务生成器**
 

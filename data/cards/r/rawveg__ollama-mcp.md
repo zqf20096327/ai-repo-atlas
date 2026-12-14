@@ -1,6 +1,6 @@
 # rawveg/ollama-mcp
 
-⭐ 183 · TypeScript · AGPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/rawveg/ollama-mcp) · 个人维护
+⭐ 183 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rawveg/ollama-mcp) · 个人维护
 
 **把 Ollama SDK 全量封装为 MCP 工具的服务器**
 

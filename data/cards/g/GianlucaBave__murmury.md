@@ -1,6 +1,6 @@
 # GianlucaBave/murmury
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
 **Mac 视频通话中从自有文档实时生成答案的桌面助手**
 

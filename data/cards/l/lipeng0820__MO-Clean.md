@@ -1,6 +1,6 @@
 # lipeng0820/MO-Clean
 
-⭐ 15 · Swift · 推送 2026-12-12 · [GitHub](https://github.com/lipeng0820/MO-Clean) · [官网](https://ezmodel.cloud) · 个人维护 · 中文 README
+⭐ 20 · Swift · 推送 2026-12-12 · [GitHub](https://github.com/lipeng0820/MO-Clean) · [官网](https://ezmodel.cloud) · 个人维护 · 中文 README
 
 **为 macOS Apple Silicon 用户提供系统故障 AI 定位诊断与本地磁盘可视化清理**
 

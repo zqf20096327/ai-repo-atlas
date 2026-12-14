@@ -1,6 +1,6 @@
 # study8677/architecture-copilot
 
-⭐ 90 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
 
 **给 Claude Code/Cursor/Codex 用的架构引导 skill：写码前想清楚架构**
 

@@ -1,6 +1,6 @@
 # freddy-schuetz/n8n-claw
 
-⭐ 565 · Shell · 推送 2026-11-17 · [GitHub](https://github.com/freddy-schuetz/n8n-claw) · [官网](https://n8n-claw.com) · 个人维护
+⭐ 566 · Shell · 推送 2026-11-17 · [GitHub](https://github.com/freddy-schuetz/n8n-claw) · [官网](https://n8n-claw.com) · 个人维护
 
 **自托管个人 AI agent：n8n 上运行，经 Telegram/HTTP 对话**
 

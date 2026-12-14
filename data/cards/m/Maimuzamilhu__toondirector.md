@@ -1,6 +1,6 @@
 # Maimuzamilhu/toondirector
 
-⭐ 6 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Maimuzamilhu/toondirector) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Maimuzamilhu/toondirector) · 个人维护
 
 **在普通 PC 上把一个主题生成完整 2D 动画视频的开源 Windows 应用**
 

@@ -1,6 +1,6 @@
 # Amet13/shipout
 
-⭐ 27 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Amet13/shipout) · [官网](https://amet13.github.io/shipout/) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Amet13/shipout) · [官网](https://amet13.github.io/shipout/) · 个人维护
 
 **为研究者打包/检查 LaTeX 投稿源的 CLI 工具**
 

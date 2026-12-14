@@ -1,6 +1,6 @@
 # wannabespace/tamery
 
-⭐ 1,472 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/wannabespace/tamery) · [官网](https://tamery.app) · 组织维护
+⭐ 1,472 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/wannabespace/tamery) · [官网](https://tamery.app) · 组织维护
 
 **面向开发者与其 AI 代理的数据库客户端（桌面/Web）**
 
@@ -11,7 +11,7 @@ Tamery 是一个数据库客户端，提供桌面与 Web 两种形态，支持 P
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Omnix-hq/Omnix-CLI
 
-⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Omnix-hq/Omnix-CLI) · [官网](https://www.omni-x.co.in/cli) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Omnix-hq/Omnix-CLI) · [官网](https://www.omnix-cli.site) · 组织维护
 
 **终端里的 AI 编程 agent：把目标变成架构、计划与产物**
 

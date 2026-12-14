@@ -1,6 +1,6 @@
 # phanxuanquang/EngAce
 
-⭐ 99 · TypeScript · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/phanxuanquang/EngAce) · [官网](https://engace.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向越南学习者的生成式 AI 英语学习应用**
 
@@ -11,7 +11,7 @@ EngAce 是一款面向越南英语学习者的生成式 AI 应用，含四大功
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

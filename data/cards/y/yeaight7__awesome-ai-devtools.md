@@ -1,6 +1,6 @@
 # yeaight7/awesome-ai-devtools
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yeaight7/awesome-ai-devtools) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yeaight7/awesome-ai-devtools) · 个人维护
 
 **AI 开发者工具生态地图：收录 388 个工具的策展目录**
 

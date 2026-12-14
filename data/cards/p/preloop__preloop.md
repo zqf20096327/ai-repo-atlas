@@ -1,6 +1,6 @@
 # preloop/preloop
 
-⭐ 105 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
+⭐ 104 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
 
 **给 AI agent 提供 MCP 防火墙、模型网关与审批的控制面**
 

@@ -1,6 +1,6 @@
 # yuga-hashimoto/and-code
 
-⭐ 497 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yuga-hashimoto/and-code) · [官网](https://yuga-hashimoto.github.io/and-code/) · 个人维护
+⭐ 505 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yuga-hashimoto/and-code) · [官网](https://yuga-hashimoto.github.io/and-code/) · 个人维护
 
 **在 Android 本地运行 AI 编码 agent 的原生 GUI 客户端**
 

@@ -1,6 +1,6 @@
 # 0xPratikPatil/NmapMCP
 
-⭐ 10 · Python · 推送 2026-10-11 · [GitHub](https://github.com/0xPratikPatil/NmapMCP) · 个人维护
+⭐ 11 · Python · 推送 2026-10-11 · [GitHub](https://github.com/0xPratikPatil/NmapMCP) · 个人维护
 
 **给安全测试者的 Nmap MCP 服务器：35 个工具供 AI 助手调用扫描**
 

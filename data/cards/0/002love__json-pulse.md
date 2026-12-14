@@ -1,6 +1,6 @@
 # 002love/json-pulse
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/002love/json-pulse) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/002love/json-pulse) · [官网](https://json.dentry.rocks) · 个人维护
 
 **面向前端开发者的流式 JSON 实时检视 React 组件**
 

@@ -1,6 +1,6 @@
 # nitrosend/mcp
 
-⭐ 170 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nitrosend/mcp) · [官网](https://nitrosend.com) · 组织维护
+⭐ 169 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nitrosend/mcp) · [官网](https://nitrosend.com) · 组织维护
 
 **为 MCP 客户端桥接 Nitrosend 邮件营销远程服务**
 

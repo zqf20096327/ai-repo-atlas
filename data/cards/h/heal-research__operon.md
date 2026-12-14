@@ -1,6 +1,6 @@
 # heal-research/operon
 
-⭐ 230 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/heal-research/operon) · [官网](https://operongp.readthedocs.io) · 组织维护
+⭐ 230 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heal-research/operon) · [官网](https://operongp.readthedocs.io) · 组织维护
 
 **C++ 符号回归框架：用遗传编程搜索数学表达式模型**
 

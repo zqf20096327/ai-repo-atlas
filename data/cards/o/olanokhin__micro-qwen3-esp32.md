@@ -1,6 +1,6 @@
 # olanokhin/micro-qwen3-esp32
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/olanokhin/micro-qwen3-esp32) · [官网](https://tensorlupa.com/flash) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/olanokhin/micro-qwen3-esp32) · [官网](https://tensorlupa.com/flash) · 个人维护
 
 **在 ESP32-S3 上离线运行 1M 参数 Qwen3 风格模型的固件与训练代码**
 

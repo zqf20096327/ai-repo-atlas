@@ -1,6 +1,6 @@
 # hive-intel/awesome-crypto-mcp-servers
 
-⭐ 14 · CC0-1.0 · 推送 2026-06-04 · [GitHub](https://github.com/hive-intel/awesome-crypto-mcp-servers) · [官网](https://hiveintelligence.xyz) · 组织维护
+⭐ 15 · CC0-1.0 · 推送 2026-06-04 · [GitHub](https://github.com/hive-intel/awesome-crypto-mcp-servers) · [官网](https://hiveintelligence.xyz) · 组织维护
 
 **面向 AI agent 的加密货币/Web3 MCP 服务器策展清单**
 

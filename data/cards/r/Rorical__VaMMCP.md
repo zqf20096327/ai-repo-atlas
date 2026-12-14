@@ -1,6 +1,6 @@
 # Rorical/VaMMCP
 
-⭐ 32 · C# · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Rorical/VaMMCP) · 个人维护 · 中文 README
+⭐ 33 · C# · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Rorical/VaMMCP) · 个人维护 · 中文 README
 
 **让 MCP 客户端用自然语言控制 Virt-A-Mate 的 BepInEx 插件（63 工具）**
 

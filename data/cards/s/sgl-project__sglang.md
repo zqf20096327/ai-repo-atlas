@@ -1,6 +1,6 @@
 # sgl-project/sglang
 
-⭐ 39,776 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/sgl-project/sglang) · [官网](https://sglang.io) · 组织维护
+⭐ 39,805 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sgl-project/sglang) · [官网](https://sglang.io) · 组织维护
 
 **面向 LLM/多模态模型的推理服务框架**
 

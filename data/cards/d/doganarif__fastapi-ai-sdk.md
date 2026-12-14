@@ -1,6 +1,6 @@
 # doganarif/fastapi-ai-sdk
 
-⭐ 62 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/doganarif/fastapi-ai-sdk) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/fastapi-ai-sdk) · 个人维护
 
 **FastAPI 后端对接 Vercel AI SDK 的流式响应辅助库**
 

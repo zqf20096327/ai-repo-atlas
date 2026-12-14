@@ -1,6 +1,6 @@
 # huggingface/lerobot-dataset-visualizer
 
-⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/lerobot-dataset-visualizer) · [官网](https://huggingface.co/spaces/lerobot/visualize_dataset) · 组织维护
+⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/lerobot-dataset-visualizer) · [官网](https://huggingface.co/spaces/lerobot/visualize_dataset) · 组织维护
 
 **给机器人研究者可视化浏览 LeRobot 格式数据集的 Web 应用**
 

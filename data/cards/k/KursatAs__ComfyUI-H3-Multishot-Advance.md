@@ -1,6 +1,6 @@
 # KursatAs/ComfyUI-H3-Multishot-Advance
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/KursatAs/ComfyUI-H3-Multishot-Advance) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/KursatAs/ComfyUI-H3-Multishot-Advance) · 个人维护
 
 **给 ComfyUI 用户的 MiniMax-H3 多镜头长视频生成节点包**
 

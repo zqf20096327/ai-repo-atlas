@@ -1,6 +1,6 @@
 # AMD-AGI/PrimusClaw
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/AMD-AGI/PrimusClaw) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AMD-AGI/PrimusClaw) · 组织维护
 
 **在自控基础设施上编排 LLM agent 会话的平台**
 

@@ -1,6 +1,6 @@
 # jianhao-wu6/rag-learning-assistant
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jianhao-wu6/rag-learning-assistant) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jianhao-wu6/rag-learning-assistant) · 个人维护 · 中文 README
 
 **基于 RAG 全链路的教程知识库学习问答助手**
 

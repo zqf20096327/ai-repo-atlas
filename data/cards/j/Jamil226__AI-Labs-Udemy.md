@@ -1,6 +1,6 @@
 # Jamil226/AI-Labs-Udemy
 
-⭐ 17 · Jupyter Notebook · 推送 2025-12-18 · [GitHub](https://github.com/Jamil226/AI-Labs-Udemy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Udemy AI 课程的配套实验代码库（Python 到 LLM/视觉）**
 

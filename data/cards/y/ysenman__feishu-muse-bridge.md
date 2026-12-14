@@ -1,6 +1,6 @@
 # ysenman/feishu-muse-bridge
 
-⭐ 26 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
 
 **把 Muse AI 助手接入飞书机器人的桥接网关**
 

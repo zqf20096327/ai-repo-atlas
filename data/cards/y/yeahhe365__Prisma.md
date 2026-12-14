@@ -1,6 +1,6 @@
 # yeahhe365/Prisma
 
-⭐ 335 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/yeahhe365/Prisma) · [官网](https://prisma-8yz.pages.dev/) · 个人维护 · 中文 README
+⭐ 335 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yeahhe365/Prisma) · [官网](https://prisma-8yz.pages.dev/) · 个人维护 · 中文 README
 
 **面向 Gemini 的可视化多智能体深度推理 Web 应用**
 

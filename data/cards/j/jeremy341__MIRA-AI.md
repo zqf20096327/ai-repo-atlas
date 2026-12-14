@@ -1,6 +1,6 @@
 # jeremy341/MIRA-AI
 
-⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremy341/MIRA-AI) · [官网](mira-vision.vercel.app) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremy341/MIRA-AI) · [官网](mira-vision.vercel.app) · 个人维护
 
 **基于 YOLO11n 的废弃物检测管线：识别玻璃/金属/纸/塑料/垃圾**
 

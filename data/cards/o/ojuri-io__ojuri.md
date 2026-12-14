@@ -1,6 +1,6 @@
 # ojuri-io/ojuri
 
-⭐ 12 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ojuri-io/ojuri) · [官网](https://ojuri.io) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ojuri-io/ojuri) · [官网](https://ojuri.io) · 个人维护
 
 **自托管多智能体欺诈检测：实时交易判定与 LLM 调查**
 

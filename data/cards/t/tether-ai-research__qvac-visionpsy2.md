@@ -1,6 +1,6 @@
 # tether-ai-research/qvac-visionpsy2
 
-⭐ 43 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tether-ai-research/qvac-visionpsy2) · 组织维护
+⭐ 44 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tether-ai-research/qvac-visionpsy2) · 组织维护
 
 **QVAC VisionPsy2 端侧 VLM 的官方推理与部署代码库**
 

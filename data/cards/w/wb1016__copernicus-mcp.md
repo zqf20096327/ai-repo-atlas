@@ -1,6 +1,6 @@
 # wb1016/copernicus-mcp
 
-⭐ 11 · Python · LGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/wb1016/copernicus-mcp) · 个人维护
+⭐ 11 · Python · LGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/wb1016/copernicus-mcp) · 个人维护
 
 **让 AI 客户端检索与下载 ESA 哨兵数据的 MCP 服务器**
 

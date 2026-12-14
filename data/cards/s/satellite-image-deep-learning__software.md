@@ -1,6 +1,6 @@
 # satellite-image-deep-learning/software
 
-⭐ 164 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/satellite-image-deep-learning/software) · 个人维护
+⭐ 165 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/satellite-image-deep-learning/software) · 个人维护
 
 **卫星/航空影像机器学习软件清单：按任务分类收录工具**
 

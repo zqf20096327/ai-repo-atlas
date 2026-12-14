@@ -1,6 +1,6 @@
 # microsoft/aspire-skills
 
-⭐ 109 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/aspire-skills) · [官网](https://aspire.dev/get-started/aspire-skills/) · 组织维护
+⭐ 109 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/aspire-skills) · [官网](https://aspire.dev/get-started/aspire-skills/) · 组织维护
 
 **为 AI 编码代理提供 Aspire 分布式应用技能与插件包**
 

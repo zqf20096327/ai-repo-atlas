@@ -1,6 +1,6 @@
 # nextlevelbuilder/goclaw
 
-⭐ 3,730 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nextlevelbuilder/goclaw) · [官网](https://goclaw.sh) · 个人维护 · 中文 README
+⭐ 3,735 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/nextlevelbuilder/goclaw) · [官网](https://goclaw.sh) · 个人维护 · 中文 README
 
 **Go 编写的多租户多 Agent AI 网关平台**
 

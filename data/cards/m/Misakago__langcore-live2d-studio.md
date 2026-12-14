@@ -1,6 +1,6 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 2,963 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
+⭐ 3,133 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
 **浏览器中的开源 Live2D 工作台：一张设定图拆层做会动的角色**
 

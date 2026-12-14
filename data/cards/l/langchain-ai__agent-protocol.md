@@ -1,6 +1,6 @@
 # langchain-ai/agent-protocol
 
-⭐ 706 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langchain-ai/agent-protocol) · [官网](https://langchain-ai.github.io/agent-protocol/api.html) · 组织维护
+⭐ 707 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langchain-ai/agent-protocol) · [官网](https://langchain-ai.github.io/agent-protocol/api.html) · 组织维护
 
 **服务 LLM agent 生产部署的框架无关 API 协议规范**
 

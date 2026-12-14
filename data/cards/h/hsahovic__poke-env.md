@@ -1,6 +1,6 @@
 # hsahovic/poke-env
 
-⭐ 546 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
+⭐ 546 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
 
 **Python 库：在 Pokémon Showdown 上构建对战 bot 与 RL 实验**
 

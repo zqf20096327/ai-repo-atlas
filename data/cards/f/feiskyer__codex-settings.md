@@ -1,6 +1,6 @@
 # feiskyer/codex-settings
 
-⭐ 246 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feiskyer/codex-settings) · 个人维护 · 中文 README
+⭐ 247 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feiskyer/codex-settings) · 个人维护 · 中文 README
 
 **为 Codex CLI 用户提供开箱即用的配置、Profiles 与 Skills 合集**
 

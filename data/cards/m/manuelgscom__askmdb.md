@@ -1,6 +1,6 @@
 # manuelgscom/askmdb
 
-⭐ 5 · C++ · MIT · 推送 2026-10-29 · [GitHub](https://github.com/manuelgscom/askmdb) · [官网](https://manuelgs.com/en/askmdb/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自然语言查询 MongoDB 的离线 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

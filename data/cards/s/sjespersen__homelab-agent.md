@@ -1,6 +1,6 @@
 # sjespersen/homelab-agent
 
-⭐ 31 · Shell · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sjespersen/homelab-agent) · 个人维护
+⭐ 31 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sjespersen/homelab-agent) · 个人维护
 
 **为家庭服务器提供 AI agent 与本地模型服务的一键部署代码**
 

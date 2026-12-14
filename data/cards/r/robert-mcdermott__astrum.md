@@ -1,6 +1,6 @@
 # robert-mcdermott/astrum
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/robert-mcdermott/astrum) · [官网](https://robert-mcdermott.github.io/astrum/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/robert-mcdermott/astrum) · [官网](https://robert-mcdermott.github.io/astrum/) · 个人维护
 
 **持久化终端（标签/分屏/鼠标），内置可操作 shell 的 AI agent**
 

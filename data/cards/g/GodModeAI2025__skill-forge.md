@@ -1,6 +1,6 @@
 # GodModeAI2025/skill-forge
 
-⭐ 20 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/GodModeAI2025/skill-forge) · [官网](https://godmodeai2025.github.io/skill-forge/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/GodModeAI2025/skill-forge) · [官网](https://godmodeai2025.github.io/skill-forge/) · 个人维护
 
 **通过实验循环迭代改进 agent 技能与代码的工具**
 

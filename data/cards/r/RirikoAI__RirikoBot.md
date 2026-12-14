@@ -1,6 +1,6 @@
 # RirikoAI/RirikoBot
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RirikoAI/RirikoBot) · [官网](https://ririko.ai) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/RirikoAI/RirikoBot) · [官网](https://ririko.ai) · 组织维护
 
 **自托管的多功能 Discord 机器人，含 AI 聊天与音乐等功能**
 

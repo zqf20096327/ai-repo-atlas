@@ -1,6 +1,6 @@
 # rebornace/dsh-agent-enhancer
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rebornace/dsh-agent-enhancer) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rebornace/dsh-agent-enhancer) · 个人维护 · 中文 README
 
 **DeepSeek Harness Desktop 的智能体增强插件**
 

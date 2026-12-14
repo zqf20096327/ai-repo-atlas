@@ -1,6 +1,6 @@
 # giulio-leone/harness-os
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-05-17 · [GitHub](https://github.com/giulio-leone/harness-os) · [官网](https://www.giulioleone.com) · 个人维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-05-17 · [GitHub](https://github.com/giulio-leone/harness-os) · [官网](https://www.giulioleone.com) · 个人维护
 
 **自主 AI agent 的执行层：持久化、生命周期与编排框架**
 

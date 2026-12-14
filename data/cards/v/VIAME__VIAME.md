@@ -1,6 +1,6 @@
 # VIAME/VIAME
 
-⭐ 348 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
+⭐ 349 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
 
 **面向 DIY 人工智能的计算机视觉应用套件，覆盖检测/跟踪/标注**
 

@@ -1,6 +1,6 @@
 # itbench-hub/ITBench
 
-⭐ 529 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/itbench-hub/ITBench) · 组织维护
+⭐ 529 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/itbench-hub/ITBench) · 组织维护
 
 **给研究者和开发者在真实 IT 任务上评测 AI agent 的基准框架**
 

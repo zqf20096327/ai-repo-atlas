@@ -1,6 +1,6 @@
 # yuhp/opencode-models-discovery
 
-⭐ 238 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
+⭐ 238 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
 
 **为 OpenCode 动态发现 OpenAI 兼容提供商模型的插件**
 

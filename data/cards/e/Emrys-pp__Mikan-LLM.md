@@ -1,6 +1,6 @@
 # Emrys-pp/Mikan-LLM
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Emrys-pp/Mikan-LLM) · 个人维护 · 中文 README
+⭐ 3 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Emrys-pp/Mikan-LLM) · 个人维护 · 中文 README
 
 **Android 离线本地大模型聊天 App，llama.cpp 驱动**
 

@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Speech.cpp
 
-⭐ 293 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA/NeMo-Speech.cpp) · 组织维护
+⭐ 293 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/NeMo-Speech.cpp) · 组织维护
 
 **NVIDIA Nemotron 语音模型家族的本地 C++ 推理运行时**
 

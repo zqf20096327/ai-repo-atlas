@@ -1,6 +1,6 @@
 # ccc-lean/leanai
 
-⭐ 8 · Lean · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ccc-lean/leanai) · 组织维护 · 中文 README
+⭐ 8 · Lean · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ccc-lean/leanai) · 组织维护 · 中文 README
 
 **为 Lean 4 提供涵盖 ML/神经网络/LLM 推理等的一体化通用工具包**
 

@@ -1,6 +1,6 @@
 # study8677/rename
 
-⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/study8677/rename) · [官网](https://github.com/study8677/rename) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/rename) · [官网](https://github.com/study8677/rename) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex/Cursor 等 8 种 AI 编程会话自动改名与跨工具搜索的 CLI**
 

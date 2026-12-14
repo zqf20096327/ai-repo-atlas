@@ -1,6 +1,6 @@
 # vector-index-bench/vibe
 
-⭐ 83 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
 **向量索引/ANN 算法的可扩展基准测试框架**
 

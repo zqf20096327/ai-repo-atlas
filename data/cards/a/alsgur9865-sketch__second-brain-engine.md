@@ -1,6 +1,6 @@
 # alsgur9865-sketch/second-brain-engine
 
-⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alsgur9865-sketch/second-brain-engine) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alsgur9865-sketch/second-brain-engine) · 个人维护
 
 **面向 agent 与个人的第二大脑引擎：Markdown 索引+语义搜索+图谱**
 

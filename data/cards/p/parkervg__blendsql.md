@@ -1,6 +1,6 @@
 # parkervg/blendsql
 
-⭐ 170 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/parkervg/blendsql) · [官网](https://parkervg.github.io/blendsql/) · 个人维护
+⭐ 170 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/parkervg/blendsql) · [官网](https://parkervg.github.io/blendsql/) · 个人维护
 
 **SQL 超集查询语言：在结构化与非结构化数据上混合 SQL 与本地 LLM**
 

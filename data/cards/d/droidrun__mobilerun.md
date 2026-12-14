@@ -1,6 +1,6 @@
 # droidrun/mobilerun
 
-⭐ 10,269 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
+⭐ 10,270 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
 
 **给 AI agent 一部手机：Android/iOS 自动化框架**
 

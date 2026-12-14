@@ -1,6 +1,6 @@
 # bytedance/InfiniStore
 
-⭐ 460 · C++ · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bytedance/InfiniStore) · [官网](https://bytedance.github.io/InfiniStore/) · 组织维护
+⭐ 459 · C++ · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bytedance/InfiniStore) · [官网](https://bytedance.github.io/InfiniStore/) · 组织维护
 
 **面向 LLM 推理集群的分布式 KV cache 存储与传输服务**
 

@@ -1,6 +1,6 @@
 # paepckehh/aiagent
 
-⭐ 21 · Go · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/paepckehh/aiagent) · [官网](https://paepcke.de/aiagent) · 个人维护
+⭐ 21 · Go · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/paepckehh/aiagent) · [官网](https://paepcke.de/aiagent) · 个人维护
 
 **用 OpenAI GPT 处理订阅服务邮箱请求的 Go 库**
 

@@ -1,6 +1,6 @@
 # spanthetree/hikidashi
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/spanthetree/hikidashi) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/spanthetree/hikidashi) · 个人维护
 
 **自托管 Instagram 收藏归档库：本地模型检索所说所见**
 

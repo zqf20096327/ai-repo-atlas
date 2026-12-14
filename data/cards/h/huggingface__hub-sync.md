@@ -1,6 +1,6 @@
 # huggingface/hub-sync
 
-⭐ 25 · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/huggingface/hub-sync) · 组织维护
+⭐ 26 · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/huggingface/hub-sync) · 组织维护
 
 **把 GitHub 仓库同步到 Hugging Face Hub 的 GitHub Action**
 

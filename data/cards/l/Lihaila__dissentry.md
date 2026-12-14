@@ -1,6 +1,6 @@
 # Lihaila/dissentry
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Lihaila/dissentry) · [官网](https://dissentry.lihaila.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Lihaila/dissentry) · [官网](https://dissentry.lihaila.com) · 个人维护 · 中文 README
 
 **让多个模型互相核查 AI 回答的多模型问答客户端**
 

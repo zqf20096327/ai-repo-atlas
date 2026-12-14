@@ -1,6 +1,6 @@
 # crmne/ruby_llm
 
-⭐ 4,539 · Ruby · MIT · 推送 2026-12-12 · [GitHub](https://github.com/crmne/ruby_llm) · [官网](https://rubyllm.com/) · 个人维护
+⭐ 4,539 · Ruby · MIT · 推送 2026-12-14 · [GitHub](https://github.com/crmne/ruby_llm) · [官网](https://rubyllm.com/) · 个人维护
 
 **Ruby 开发者的统一 AI 框架：一套 API 接入多家模型**
 

@@ -1,6 +1,6 @@
 # sergiud/hogpp
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/sergiud/hogpp) · [官网](https://hogpp.readthedocs.io) · 个人维护
+⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sergiud/hogpp) · [官网](https://hogpp.readthedocs.io) · 个人维护
 
 **R-HOG 特征快速计算的 Python/C++ 库，基于积分直方图**
 

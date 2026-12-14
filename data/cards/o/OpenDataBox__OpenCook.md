@@ -1,6 +1,6 @@
 # OpenDataBox/OpenCook
 
-⭐ 30 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护 · 中文 README
 
 **给编码代理加项目级个性化的框架：规则、配方与多层记忆**
 

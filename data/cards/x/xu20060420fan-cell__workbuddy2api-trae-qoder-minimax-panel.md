@@ -1,6 +1,6 @@
 # xu20060420fan-cell/workbuddy2api-trae-qoder-minimax-panel
 
-⭐ 167 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xu20060420fan-cell/workbuddy2api-trae-qoder-minimax-panel) · 个人维护 · 中文 README
+⭐ 167 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xu20060420fan-cell/workbuddy2api-trae-qoder-minimax-panel) · [官网](https://xspirt.online/portal/resource/workbuddy2api-panel/) · 个人维护 · 中文 README
 
 **自托管多平台账号池网关：统一 OpenAI 兼容接口与管理面板**
 

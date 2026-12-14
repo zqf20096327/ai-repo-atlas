@@ -1,6 +1,6 @@
 # abutnyak/echelon-pc-doctor
 
-⭐ 3 · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/abutnyak/echelon-pc-doctor) · [官网](https://www.echelon-scum.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows 游戏用户的 AI 优化提示词：让 Antigravity 代理清理与调优 PC**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

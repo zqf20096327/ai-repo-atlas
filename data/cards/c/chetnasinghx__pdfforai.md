@@ -1,6 +1,6 @@
 # chetnasinghx/pdfforai
 
-⭐ 10 · TypeScript · MIT · 推送 2026-03-28 · [GitHub](https://github.com/chetnasinghx/pdfforai) · [官网](https://pdfforai.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-03-28 · [GitHub](https://github.com/chetnasinghx/pdfforai) · [官网](https://pdfforai.com) · 个人维护
 
 **终端 PDF 转 AI 可用文本/Markdown 的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # Shreejan-git/ai_ml_companies_in_nepal
 
-⭐ 35 · Python · 推送 2026-04-15 · [GitHub](https://github.com/Shreejan-git/ai_ml_companies_in_nepal) · 个人维护
+⭐ 36 · Python · 推送 2026-04-15 · [GitHub](https://github.com/Shreejan-git/ai_ml_companies_in_nepal) · 个人维护
 
 **尼泊尔 AI/ML 公司名单：供求职者查找相关企业**
 

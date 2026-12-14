@@ -1,6 +1,6 @@
 # noway/diy-llm-bot
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/noway/diy-llm-bot) · [官网](https://diy-llm-bot.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/noway/diy-llm-bot) · [官网](https://diy-llm-bot.com) · 个人维护
 
 **对比 GPT-3 通用聊天机器人与 ChatGPT 回答的网页应用**
 

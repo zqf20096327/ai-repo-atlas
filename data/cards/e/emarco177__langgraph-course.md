@@ -1,6 +1,6 @@
 # emarco177/langgraph-course
 
-⭐ 766 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 767 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
 **面向开发者的 LangGraph 实战课程，动手构建生产级 LLM Agent**
 

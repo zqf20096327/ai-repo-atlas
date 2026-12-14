@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_MiniCPM-OCR-1.0
 
-⭐ 5 · Python · 推送 2026-10-29 · [GitHub](https://github.com/47thtechcorner/RayCodes_MiniCPM-OCR-1.0) · [官网](https://youtu.be/g-bPSGuClr0) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向文档 OCR 场景的 MiniCPM-OCR 1.0 本地推理测试管线**
 

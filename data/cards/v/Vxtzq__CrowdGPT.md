@@ -1,6 +1,6 @@
 # Vxtzq/CrowdGPT
 
-⭐ 642 · HTML · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
+⭐ 645 · HTML · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
 
 **用志愿者闲置算力分布式训练 LLM 的开源框架**
 

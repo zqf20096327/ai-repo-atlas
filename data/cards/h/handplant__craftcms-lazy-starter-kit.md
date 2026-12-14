@@ -1,6 +1,6 @@
 # handplant/craftcms-lazy-starter-kit
 
-⭐ 42 · Twig · MIT · 推送 2026-12-10 · [GitHub](https://github.com/handplant/craftcms-lazy-starter-kit) · [官网](https://craft-kit.dev) · 个人维护
+⭐ 43 · Twig · MIT · 推送 2026-12-13 · [GitHub](https://github.com/handplant/craftcms-lazy-starter-kit) · [官网](https://craft-kit.dev) · 个人维护
 
 **面向机构与开发者的 Craft CMS 5 网站启动模板**
 

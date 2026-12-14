@@ -1,6 +1,6 @@
 # vericontext/vibeframe
 
-⭐ 185 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 组织维护
+⭐ 185 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 组织维护
 
 **让编程 Agent 以自有 API Key 生成视频的 CLI/MCP 工具，带硬性花费上限**
 

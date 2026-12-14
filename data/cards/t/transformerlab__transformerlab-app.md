@@ -1,6 +1,6 @@
 # transformerlab/transformerlab-app
 
-⭐ 5,204 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/transformerlab/transformerlab-app) · [官网](https://lab.cloud) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI 研究者的开源训练/评测/推理一体化平台**
 
@@ -11,7 +11,7 @@ Transformer Lab 是开源机器学习平台，分个人版与团队版：个人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

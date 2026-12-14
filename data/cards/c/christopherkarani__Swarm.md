@@ -1,6 +1,6 @@
 # christopherkarani/Swarm
 
-⭐ 590 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/christopherkarani/Swarm) · [官网](https://christopherkarani.github.io/Swarm/) · 个人维护
+⭐ 590 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/christopherkarani/Swarm) · [官网](https://christopherkarani.github.io/Swarm/) · 个人维护
 
 **Swift 原生 AI agent 运行时：类型安全工具与端侧推理**
 

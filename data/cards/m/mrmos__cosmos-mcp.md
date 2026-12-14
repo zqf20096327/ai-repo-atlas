@@ -1,6 +1,6 @@
 # mrmos/cosmos-mcp
 
-⭐ 25 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
 
 **给 AI 客户端用的 cosmos.so 非官方 MCP 服务器：搜索与收藏视觉素材**
 

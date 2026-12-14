@@ -1,6 +1,6 @@
 # sewenew/redis-llm
 
-⭐ 63 · C++ · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/sewenew/redis-llm) · 个人维护 · 中文 README
+⭐ 64 · C++ · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/sewenew/redis-llm) · 个人维护 · 中文 README
 
 **把 LLM 接入 Redis 的模块：私有数据问答与长历史聊天**
 

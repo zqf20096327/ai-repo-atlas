@@ -1,6 +1,6 @@
 # loganthorneloe/ai-for-software-engineers
 
-⭐ 1,378 · MIT · 推送 2026-08-26 · [GitHub](https://github.com/loganthorneloe/ai-for-software-engineers) · [官网](http://learn.aiforswes.com) · 个人维护
+⭐ 1,378 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/loganthorneloe/ai-for-software-engineers) · [官网](http://learn.aiforswes.com) · 个人维护
 
 **面向软件工程师的 AI 学习资源清单（书籍/教程）**
 

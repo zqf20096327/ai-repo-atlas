@@ -1,6 +1,6 @@
 # HomoLapis/justae-flow
 
-⭐ 8 · TypeScript · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/HomoLapis/justae-flow) · [官网](https://homolapis.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在开源合成软件时间线内运行 ComfyUI 工作流生成视频片段**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

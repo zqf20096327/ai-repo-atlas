@@ -1,6 +1,6 @@
 # swarm-subnet/swarm
 
-⭐ 45 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/swarm-subnet/swarm) · [官网](https://swarm124.com/) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/swarm-subnet/swarm) · [官网](https://swarm124.com/) · 组织维护
 
 **无人机自主导航 AI 竞技场：训练模型并上榜**
 

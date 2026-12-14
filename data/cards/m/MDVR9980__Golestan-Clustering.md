@@ -1,6 +1,6 @@
 # MDVR9980/Golestan-Clustering
 
-⭐ 24 · Jupyter Notebook · 推送 2025-12-18 · [GitHub](https://github.com/MDVR9980/Golestan-Clustering) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对萨迪《蔷薇园》波斯语文本做无监督语义聚类的分析项目**
 

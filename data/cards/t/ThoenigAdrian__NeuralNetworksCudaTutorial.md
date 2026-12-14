@@ -1,6 +1,6 @@
 # ThoenigAdrian/NeuralNetworksCudaTutorial
 
-⭐ 23 · Cuda · 推送 2026-11-29 · [GitHub](https://github.com/ThoenigAdrian/NeuralNetworksCudaTutorial) · [官网](https://www.youtube.com/playlist?list=PLdVoL2No_-X9OK8-20KOyVRki5tBMrGGG) · 个人维护
+⭐ 23 · Cuda · 推送 2026-12-13 · [GitHub](https://github.com/ThoenigAdrian/NeuralNetworksCudaTutorial) · [官网](https://www.youtube.com/playlist?list=PLdVoL2No_-X9OK8-20KOyVRki5tBMrGGG) · 个人维护
 
 **用 CUDA 从零实现神经网络的系列教程**
 

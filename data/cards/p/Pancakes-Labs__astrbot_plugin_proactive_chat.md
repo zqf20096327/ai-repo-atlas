@@ -1,6 +1,6 @@
 # Pancakes-Labs/astrbot_plugin_proactive_chat
 
-⭐ 549 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Pancakes-Labs/astrbot_plugin_proactive_chat) · 个人维护 · 中文 README
+⭐ 549 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Pancakes-Labs/astrbot_plugin_proactive_chat) · 个人维护 · 中文 README
 
 **AstrBot 主动消息插件：让 Bot 按沉默计时主动发起拟人对话**
 

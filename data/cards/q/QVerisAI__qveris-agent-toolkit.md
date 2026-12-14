@@ -1,6 +1,6 @@
 # QVerisAI/qveris-agent-toolkit
 
-⭐ 264 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/QVerisAI/qveris-agent-toolkit) · [官网](https://qveris.ai/) · 组织维护
+⭐ 264 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/QVerisAI/qveris-agent-toolkit) · [官网](https://qveris.ai/) · 组织维护
 
 **让 AI 助手发现并调用专业数据服务的 MCP/CLI/SDK 工具包**
 

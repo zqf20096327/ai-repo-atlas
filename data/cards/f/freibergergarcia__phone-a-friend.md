@@ -1,6 +1,6 @@
 # freibergergarcia/phone-a-friend
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/freibergergarcia/phone-a-friend) · [官网](https://phone-a-friend.space.fast) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/freibergergarcia/phone-a-friend) · [官网](https://phone-a-friend.space.fast) · 个人维护
 
 **让编码 agent 在任务中调用另一模型的 CLI 中继**
 

@@ -1,6 +1,6 @@
 # histeenn/VLESS-PO-GRIBI
 
-⭐ 106 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/histeenn/VLESS-PO-GRIBI) · [官网](https://t.me/histeenn) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/histeenn/VLESS-PO-GRIBI) · [官网](https://t.me/histeenn) · 个人维护
 
 **免费 VPN/VLESS 订阅配置自动收集与验证清单**
 

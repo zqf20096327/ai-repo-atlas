@@ -1,6 +1,6 @@
 # agentvfs/vfs-bench
 
-⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agentvfs/vfs-bench) · [官网](https://agentvfs.org/benchmark) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agentvfs/vfs-bench) · [官网](https://agentvfs.org/benchmark) · 组织维护
 
 **评测 MCP 与虚拟文件系统两种 agent 接口的对比基准**
 

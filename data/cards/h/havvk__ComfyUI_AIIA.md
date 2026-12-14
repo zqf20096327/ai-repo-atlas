@@ -1,6 +1,6 @@
 # havvk/ComfyUI_AIIA
 
-⭐ 14 · Python · 推送 2026-02-24 · [GitHub](https://github.com/havvk/ComfyUI_AIIA) · 个人维护 · 中文 README
+⭐ 15 · Python · 推送 2026-02-24 · [GitHub](https://github.com/havvk/ComfyUI_AIIA) · 个人维护 · 中文 README
 
 **ComfyUI 节点套件：媒体浏览器与长视频生成、数字人节点**
 

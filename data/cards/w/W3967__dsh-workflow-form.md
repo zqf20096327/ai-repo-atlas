@@ -1,6 +1,6 @@
 # W3967/dsh-workflow-form
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/W3967/dsh-workflow-form) · [官网](https://github.com/W3967/dsh-comfyui-panel) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/W3967/dsh-workflow-form) · [官网](https://github.com/W3967/dsh-comfyui-panel) · 个人维护 · 中文 README
 
 **把 ComfyUI 接入 DSH 的插件：工作流自动生成参数表单**
 

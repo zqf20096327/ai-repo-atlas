@@ -1,6 +1,6 @@
 # martinachain/yidu-english-reader
 
-⭐ 35 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/martinachain/yidu-english-reader) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/martinachain/yidu-english-reader) · 个人维护 · 中文 README
 
 **面向中文学习者的英文阅读器：AI 查词拆句加 SRS 复习**
 

@@ -1,6 +1,6 @@
 # jiansnow/OpenLawyer
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/jiansnow/OpenLawyer) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jiansnow/OpenLawyer) · 个人维护 · 中文 README
 
 **面向中国执业律师与当事人的本地案卷脱敏与证据台账引擎**
 

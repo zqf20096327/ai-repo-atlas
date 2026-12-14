@@ -1,6 +1,6 @@
 # Arienax/gxworks-agent
 
-⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护
+⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护
 
 **三菱 PLC 工程工具：MCP 接入自选模型，生成与校验 Ladder/ST 工程**
 

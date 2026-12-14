@@ -1,6 +1,6 @@
 # purshottamrakesh/Class-Snap
 
-⭐ 6 · Dart · 推送 2026-12-12 · [GitHub](https://github.com/purshottamrakesh/Class-Snap) · 个人维护
+⭐ 6 · Dart · 推送 2026-12-13 · [GitHub](https://github.com/purshottamrakesh/Class-Snap) · 个人维护
 
 **离线优先的课件库与端上 RAG 学习助手应用**
 

@@ -1,6 +1,6 @@
 # redlinedtm-jpg/vllm-v100-2080ti-recipes
 
-⭐ 11 · MIT · 推送 2026-08-19 · [GitHub](https://github.com/redlinedtm-jpg/vllm-v100-2080ti-recipes) · [官网](https://nextgen-pc.online/) · 个人维护
+⭐ 10 · MIT · 推送 2026-08-19 · [GitHub](https://github.com/redlinedtm-jpg/vllm-v100-2080ti-recipes) · [官网](https://nextgen-pc.online/) · 个人维护
 
 **在 V100/2080 Ti 等旧 NVIDIA GPU 上运行大型 LLM 的实测指南集**
 

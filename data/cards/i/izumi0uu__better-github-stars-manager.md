@@ -1,6 +1,6 @@
 # izumi0uu/better-github-stars-manager
 
-⭐ 272 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
+⭐ 276 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
 
 **GitHub Stars 页面内的标签笔记筛选管理扩展**
 

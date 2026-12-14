@@ -1,6 +1,6 @@
 # sgl-project/sgl-eval
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/sgl-eval) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/sgl-eval) · 组织维护
 
 **面向 SGLang 的一键准确率评测客户端，指向任意 OpenAI 兼容端点**
 

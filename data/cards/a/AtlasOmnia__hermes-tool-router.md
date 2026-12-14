@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-tool-router
 
-⭐ 146 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 组织维护 · 中文 README
+⭐ 150 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 组织维护 · 中文 README
 
 **Hermes Agent 插件：首轮确定性收敛工具面以降低 token 开销**
 

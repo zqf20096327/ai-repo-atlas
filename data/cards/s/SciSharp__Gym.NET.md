@@ -1,6 +1,6 @@
 # SciSharp/Gym.NET
 
-⭐ 141 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SciSharp/Gym.NET) · [官网](https://scisharp.github.io/Gym.NET/) · 组织维护
+⭐ 142 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SciSharp/Gym.NET) · [官网](https://scisharp.github.io/Gym.NET/) · 组织维护
 
 **.NET 开发者的强化学习环境库：Gymnasium 环境的纯 C# 移植**
 

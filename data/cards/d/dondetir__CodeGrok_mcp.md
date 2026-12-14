@@ -1,6 +1,6 @@
 # dondetir/CodeGrok_mcp
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/dondetir/CodeGrok_mcp) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/dondetir/CodeGrok_mcp) · 个人维护
 
 **让 AI 助手语义检索代码库的 MCP 服务器**
 

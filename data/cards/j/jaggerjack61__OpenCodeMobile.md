@@ -1,6 +1,6 @@
 # jaggerjack61/OpenCodeMobile
 
-⭐ 18 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
+⭐ 19 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
 
 **OpenCode Go 的原生 Android 聊天客户端**
 

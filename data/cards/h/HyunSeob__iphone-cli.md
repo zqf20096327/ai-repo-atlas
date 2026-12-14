@@ -1,6 +1,6 @@
 # HyunSeob/iphone-cli
 
-⭐ 213 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护
+⭐ 216 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护
 
 **让 AI agent 通过无障碍树操控真实 iPhone 的 Rust CLI**
 

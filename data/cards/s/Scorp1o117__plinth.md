@@ -1,6 +1,6 @@
 # Scorp1o117/plinth
 
-⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
+⭐ 124 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
 
 **给 Windows/Linux 用户一键运行本地 LLM 并提供固定 OpenAI 兼容地址**
 

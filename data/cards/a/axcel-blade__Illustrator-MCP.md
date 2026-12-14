@@ -1,6 +1,6 @@
 # axcel-blade/Illustrator-MCP
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/axcel-blade/Illustrator-MCP) · [官网](https://axcel-blade.github.io/Illustrator-MCP/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/axcel-blade/Illustrator-MCP) · [官网](https://axcel-blade.github.io/Illustrator-MCP/) · 个人维护
 
 **让 Claude Desktop/ChatGPT 通过 MCP 在 Adobe Illustrator 中做设计的服务器**
 

@@ -1,6 +1,6 @@
 # glincker/levelrail
 
-⭐ 427 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/glincker/levelrail) · [官网](https://levelrail.com) · 组织维护 · 中文 README
+⭐ 434 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/glincker/levelrail) · [官网](https://levelrail.com) · 组织维护 · 中文 README
 
 **自托管 PaaS：git push 部署应用、数据库、AI 工具与 DNS 到自己服务器**
 

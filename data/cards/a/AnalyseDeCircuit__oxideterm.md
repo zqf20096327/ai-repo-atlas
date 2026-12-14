@@ -1,6 +1,6 @@
 # AnalyseDeCircuit/oxideterm
 
-⭐ 2,222 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AnalyseDeCircuit/oxideterm) · [官网](https://oxideterm.app) · 组织维护 · 中文 README
+⭐ 2,231 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/AnalyseDeCircuit/oxideterm) · [官网](https://oxideterm.app) · 组织维护 · 中文 README
 
 **给开发者的一体化原生 SSH 客户端，含 AI/MCP 能力**
 

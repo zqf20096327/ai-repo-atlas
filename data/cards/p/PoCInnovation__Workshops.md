@@ -1,6 +1,6 @@
 # PoCInnovation/Workshops
 
-⭐ 390 · Jupyter Notebook · MIT · 推送 2025-12-18 · [GitHub](https://github.com/PoCInnovation/Workshops) · [官网](http://poc-innovation.fr) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的技术研讨会主题与材料集合**
 
@@ -11,7 +11,7 @@ PoC Innovation 组织维护的研讨会（Workshop）主题与材料仓库，覆
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Manoj7ar/LogicLoRA
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manoj7ar/LogicLoRA) · [官网](https://huggingface.co/manoj07ar/LogicLoRA-Qwen3-4B) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manoj7ar/LogicLoRA) · [官网](https://huggingface.co/manoj07ar/LogicLoRA-Qwen3-4B) · 个人维护
 
 **用 QLoRA 微调 Qwen3-4B 解逻辑网格谜题的实验项目**
 

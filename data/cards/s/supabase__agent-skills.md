@@ -1,6 +1,6 @@
 # supabase/agent-skills
 
-⭐ 3,230 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/supabase/agent-skills) · [官网](https://supabase.com/docs/guides/getting-started/ai-skills) · 组织维护
+⭐ 3,236 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/supabase/agent-skills) · [官网](https://supabase.com/docs/guides/getting-started/ai-skills) · 组织维护
 
 **给 AI 开发者的 Supabase 技能包：指令与参考文档助 agent 用好 Supabase**
 

@@ -1,6 +1,6 @@
 # doganarif/LLMDog
 
-⭐ 80 · Go · MIT · 推送 2026-06-23 · [GitHub](https://github.com/doganarif/LLMDog) · [官网](https://llmdog.arif.sh) · 个人维护
+⭐ 80 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/LLMDog) · [官网](https://llmdog.arif.sh) · 个人维护
 
 **把项目代码格式化为 Markdown 供 LLM 对话使用的命令行工具**
 

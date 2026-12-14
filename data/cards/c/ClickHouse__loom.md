@@ -1,6 +1,6 @@
 # ClickHouse/loom
 
-⭐ 318 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护 · 中文 README
+⭐ 323 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护 · 中文 README
 
 **给编码 agent 提供团队共享长期记忆与代码索引的自托管服务器**
 

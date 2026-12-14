@@ -1,6 +1,6 @@
 # tak-bro/aicommit2
 
-⭐ 533 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://www.npmjs.com/package/aicommit2) · 个人维护
+⭐ 533 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
 
 **为 Git/Jujutsu 提交自动生成 AI 提交信息的 CLI**
 

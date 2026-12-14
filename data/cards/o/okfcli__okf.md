@@ -1,6 +1,6 @@
 # okfcli/okf
 
-⭐ 34 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 个人维护
+⭐ 34 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 个人维护
 
 **面向 AI Agent 的 OKF 知识目录 CLI：创建、校验、检索与图分析**
 

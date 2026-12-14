@@ -1,6 +1,6 @@
 # begin0808/LiveCaption
 
-⭐ 108 · HTML · 推送 2026-07-31 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
+⭐ 108 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
 
 **本机离线的网页影片实时双语字幕系统（Chrome 扩展+Python 后端）**
 

@@ -1,6 +1,6 @@
 # bcorfman/raven-checkers
 
-⭐ 32 · Python · MIT-0 · 推送 2026-12-06 · [GitHub](https://github.com/bcorfman/raven-checkers) · 个人维护
+⭐ 32 · Python · MIT-0 · 推送 2026-12-13 · [GitHub](https://github.com/bcorfman/raven-checkers) · 个人维护
 
 **开源 Python 跳棋游戏，内置 AI 对手与棋局学习功能**
 

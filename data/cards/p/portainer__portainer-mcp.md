@@ -1,6 +1,6 @@
 # portainer/portainer-mcp
 
-⭐ 242 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/portainer/portainer-mcp) · [官网](https://portainer.io) · 组织维护
+⭐ 243 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/portainer/portainer-mcp) · [官网](https://portainer.io) · 组织维护
 
 **将 Portainer REST API 暴露为 MCP 工具的官方服务器（已停止支持）**
 

@@ -1,6 +1,6 @@
 # RunWield/mnemoteca
 
-⭐ 34 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RunWield/mnemoteca) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RunWield/mnemoteca) · 个人维护
 
 **本地优先的 agent 记忆存储检索 CLI，混合搜索无云端依赖**
 

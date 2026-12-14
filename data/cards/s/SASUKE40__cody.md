@@ -1,6 +1,6 @@
 # SASUKE40/cody
 
-⭐ 5 · Rust · 推送 2026-12-12 · [GitHub](https://github.com/SASUKE40/cody) · [官网](http://edward40.com/cody/) · 个人维护
+⭐ 8 · Rust · 推送 2026-12-14 · [GitHub](https://github.com/SASUKE40/cody) · [官网](http://edward40.com/cody/) · 个人维护
 
 **面向开发者的 Rust 编码 agent，围绕持久 Python 会话运行**
 

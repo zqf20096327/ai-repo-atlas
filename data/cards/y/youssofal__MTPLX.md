@@ -1,6 +1,6 @@
 # youssofal/MTPLX
 
-⭐ 3,022 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
+⭐ 3,025 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
 
 **在 Apple Silicon Mac 上本地运行 Qwen 等 LLM 的推理引擎**
 

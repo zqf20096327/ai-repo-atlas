@@ -1,6 +1,6 @@
 # deepseek-ai/DeepInfer
 
-⭐ 28,014 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/deepseek-ai/DeepInfer) · 组织维护
+⭐ 28,030 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/deepseek-ai/DeepInfer) · 组织维护
 
 **为 DeepSeek 模型提供大规模生产级离线推理的框架**
 

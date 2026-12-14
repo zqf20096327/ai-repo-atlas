@@ -1,6 +1,6 @@
 # mailcopilot/mailcopilot
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mailcopilot/mailcopilot) · [官网](https://mailcopilot.io) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mailcopilot/mailcopilot) · [官网](https://mailcopilot.io) · 组织维护
 
 **AI 助手集成的开源桌面邮件客户端，通过 IMAP/SMTP 接入**
 

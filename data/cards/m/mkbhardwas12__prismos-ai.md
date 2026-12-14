@@ -1,6 +1,6 @@
 # mkbhardwas12/prismos-ai
 
-⭐ 366 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mkbhardwas12/prismos-ai) · [官网](https://github.com/mkbhardwas12/prismos-ai) · 个人维护
+⭐ 365 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mkbhardwas12/prismos-ai) · [官网](https://github.com/mkbhardwas12/prismos-ai) · 个人维护
 
 **本地优先桌面 AI：离线对话文档、生成 3D 场景与日志取证**
 

@@ -1,6 +1,6 @@
 # cheapbutsimilar/Agent-Meter
 
-⭐ 13 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cheapbutsimilar/Agent-Meter) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cheapbutsimilar/Agent-Meter) · 个人维护
 
 **为多 AI 编码 CLI 用户聚合显示配额、燃速与 API 成本的桌面小组件**
 

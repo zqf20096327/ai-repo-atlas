@@ -1,6 +1,6 @@
 # YoutscheenDerEchte/levity
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/YoutscheenDerEchte/levity) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/YoutscheenDerEchte/levity) · 个人维护 · 中文 README
 
 **VS Code 插件：可视化查看与编排 Antigravity CLI 的子代理**
 

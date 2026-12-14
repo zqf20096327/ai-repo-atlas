@@ -1,6 +1,6 @@
 # mila-iqia/ResearchTemplate
 
-⭐ 54 · Python · 推送 2026-05-06 · [GitHub](https://github.com/mila-iqia/ResearchTemplate) · [官网](https://mila-iqia.github.io/ResearchTemplate/) · 组织维护
+⭐ 55 · Python · 推送 2026-05-06 · [GitHub](https://github.com/mila-iqia/ResearchTemplate) · [官网](https://mila-iqia.github.io/ResearchTemplate/) · 组织维护
 
 **Mila 出品的 ML 研究项目模板：快速搭建规范研究代码库**
 

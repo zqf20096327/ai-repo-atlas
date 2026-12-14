@@ -1,6 +1,6 @@
 # longbkit/clisbot
 
-⭐ 144 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/longbkit/clisbot) · [官网](https://github.com/longbkit/clisbot) · 个人维护 · 中文 README
+⭐ 145 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/longbkit/clisbot) · [官网](https://github.com/longbkit/clisbot) · 个人维护 · 中文 README
 
 **运行编码 agent 的跨端工作台：桌面/手机/CLI 一处管理**
 

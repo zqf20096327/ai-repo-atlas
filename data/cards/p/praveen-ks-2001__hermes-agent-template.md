@@ -1,6 +1,6 @@
 # praveen-ks-2001/hermes-agent-template
 
-⭐ 328 · Python · 推送 2026-11-28 · [GitHub](https://github.com/praveen-ks-2001/hermes-agent-template) · [官网](https://railway.com/deploy/hermes-agent-ai?referralCode=QXdhdr) · 个人维护
+⭐ 328 · Python · 推送 2026-12-13 · [GitHub](https://github.com/praveen-ks-2001/hermes-agent-template) · [官网](https://railway.com/deploy/hermes-agent-ai?referralCode=QXdhdr) · 个人维护
 
 **Railway 一键部署 Hermes Agent 的管理面板模板**
 

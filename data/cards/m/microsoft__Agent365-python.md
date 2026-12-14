@@ -1,6 +1,6 @@
 # microsoft/Agent365-python
 
-⭐ 44 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/Agent365-python) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/Agent365-python) · 组织维护
 
 **为企业在 M365/Teams/Copilot 等平台构建 agent 的 Python SDK**
 

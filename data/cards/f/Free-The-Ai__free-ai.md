@@ -1,6 +1,6 @@
 # Free-The-Ai/free-ai
 
-⭐ 39 · Astro · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Free-The-Ai/free-ai) · [官网](https://freetheai.org) · 个人维护
+⭐ 38 · Astro · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Free-The-Ai/free-ai) · [官网](https://freetheai.org) · 个人维护
 
 **一个 API key 接入多供应商模型的 API 网关市场**
 

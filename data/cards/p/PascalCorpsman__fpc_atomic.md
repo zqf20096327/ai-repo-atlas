@@ -1,6 +1,6 @@
 # PascalCorpsman/fpc_atomic
 
-⭐ 63 · Pascal · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/PascalCorpsman/fpc_atomic) · 个人维护
+⭐ 64 · Pascal · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/PascalCorpsman/fpc_atomic) · 个人维护
 
 **开源重实现的 Atomic Bomberman 网络对战游戏（含 AI 对手）**
 

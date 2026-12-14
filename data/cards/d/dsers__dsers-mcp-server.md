@@ -1,6 +1,6 @@
 # dsers/dsers-mcp-server
 
-⭐ 20 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dsers/dsers-mcp-server) · [官网](https://smithery.ai/servers/dsers/mcp-server) · 组织维护 · 中文 README
+⭐ 22 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dsers/dsers-mcp-server) · [官网](https://smithery.ai/servers/dsers/mcp-server) · 组织维护 · 中文 README
 
 **DSers 官方托管的 MCP 服务器：让 AI 客户端操作代发货工作流**
 

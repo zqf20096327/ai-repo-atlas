@@ -1,6 +1,6 @@
 # KID-22/LLM-Unlearning-Paper-List
 
-⭐ 28 · 推送 2025-12-18 · [GitHub](https://github.com/KID-22/LLM-Unlearning-Paper-List) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 机器遗忘（unlearning）论文清单，2020-2025 时间序排列**
 

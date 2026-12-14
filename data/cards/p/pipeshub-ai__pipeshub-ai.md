@@ -1,6 +1,6 @@
 # pipeshub-ai/pipeshub-ai
 
-⭐ 4,205 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护
+⭐ 4,208 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护
 
 **面向企业与 agent 的开源企业搜索与上下文层：跨 50+ 数据源检索并带引用**
 

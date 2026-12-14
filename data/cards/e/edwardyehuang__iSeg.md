@@ -1,6 +1,6 @@
 # edwardyehuang/iSeg
 
-⭐ 18 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/edwardyehuang/iSeg) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/edwardyehuang/iSeg) · 个人维护
 
 **Keras 3 语义分割库：多种 backbone 与预训练权重开箱可用**
 

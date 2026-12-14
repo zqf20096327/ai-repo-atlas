@@ -1,6 +1,6 @@
 # ChengTang1205/signal-brief
 
-⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChengTang1205/signal-brief) · [官网](https://signal-brief-e8i.pages.dev/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ChengTang1205/signal-brief) · [官网](https://signal-brief-e8i.pages.dev/) · 个人维护 · 中文 README
 
 **给个人读者的零服务器双语 AI 财经科技早报与行情终端**
 

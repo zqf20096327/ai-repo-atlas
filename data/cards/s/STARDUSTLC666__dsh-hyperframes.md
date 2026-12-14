@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-hyperframes
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/STARDUSTLC666/dsh-hyperframes) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-hyperframes) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 中用 HTML/GSAP 创作并导出 MP4 视频的插件工作台**
 

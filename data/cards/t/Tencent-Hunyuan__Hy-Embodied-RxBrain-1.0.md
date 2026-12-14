@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0
 
-⭐ 135 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0) · 组织维护
+⭐ 134 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0) · 组织维护
 
 **具身认知多模态基础模型：统一理解、世界状态预测与子目标规划**
 

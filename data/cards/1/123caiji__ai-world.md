@@ -1,6 +1,6 @@
 # 123caiji/ai-world
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/123caiji/ai-world) · [官网](https://123caiji.github.io/ai-world/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI 从业者的实时情报站：聚合多源新闻/论文/涨星，附核验证据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

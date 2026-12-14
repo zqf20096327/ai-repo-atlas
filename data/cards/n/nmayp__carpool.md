@@ -1,6 +1,6 @@
 # nmayp/carpool
 
-⭐ 8 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nmayp/carpool) · [官网](https://nmayp.vercel.app/docs) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nmayp/carpool) · [官网](https://nmayp.vercel.app/docs) · 个人维护
 
 **降低 LLM 调用成本的分组调用与校验工具，面向 Claude Code 用户**
 

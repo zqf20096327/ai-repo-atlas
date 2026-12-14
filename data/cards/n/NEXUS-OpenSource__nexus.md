@@ -1,6 +1,6 @@
 # NEXUS-OpenSource/nexus
 
-⭐ 5 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/NEXUS-OpenSource/nexus) · [官网](https://nexus-opensource.github.io/nexus/) · 组织维护
+⭐ 5 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NEXUS-OpenSource/nexus) · [官网](https://nexus-opensource.github.io/nexus/) · 组织维护
 
 **本地优先的桌面代码库理解工作台，AI 改动须经审批**
 

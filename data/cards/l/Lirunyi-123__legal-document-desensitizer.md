@@ -1,6 +1,6 @@
 # Lirunyi-123/legal-document-desensitizer
 
-⭐ 13 · Python · 推送 2026-09-01 · [GitHub](https://github.com/Lirunyi-123/legal-document-desensitizer) · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Lirunyi-123/legal-document-desensitizer) · 个人维护 · 中文 README
 
 **面向中国律师的法律文书本地脱敏与可还原工具**
 

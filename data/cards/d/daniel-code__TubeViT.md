@@ -1,6 +1,6 @@
 # daniel-code/TubeViT
 
-⭐ 95 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/daniel-code/TubeViT) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/daniel-code/TubeViT) · 个人维护
 
 **TubeViT 视频分类模型的论文非官方 PyTorch 实现**
 

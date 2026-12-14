@@ -1,6 +1,6 @@
 # qufei1993/ai-agent-guide
 
-⭐ 46 · JavaScript · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/qufei1993/ai-agent-guide) · [官网](https://qufei1993.github.io/ai-agent-guide/) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/qufei1993/ai-agent-guide) · [官网](https://qufei1993.github.io/ai-agent-guide/) · 个人维护 · 中文 README
 
 **面向开发者的 LLM/Agent/RAG 双语交互式工程教程**
 

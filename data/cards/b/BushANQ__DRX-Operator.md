@@ -1,6 +1,6 @@
 # BushANQ/DRX-Operator
 
-⭐ 59 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/BushANQ/DRX-Operator) · 个人维护 · 中文 README
+⭐ 59 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/BushANQ/DRX-Operator) · 个人维护 · 中文 README
 
 **LLM 驱动的自主红队渗透测试系统（Agent-First）**
 

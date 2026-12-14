@@ -1,6 +1,6 @@
 # study8677/Agent_View_Controller-AVC
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
 
 **给 CLI 编码 agent 的可视化人机决策管道：JSON 进、改后 JSON 出**
 

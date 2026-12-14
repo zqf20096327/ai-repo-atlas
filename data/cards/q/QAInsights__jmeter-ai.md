@@ -1,6 +1,6 @@
 # QAInsights/jmeter-ai
 
-⭐ 67 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
+⭐ 67 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
 
 **Apache JMeter 的 AI 插件：用自然语言构建和编辑压测计划**
 

@@ -1,6 +1,6 @@
 # Tomotsugu-dev/Backglance
 
-⭐ 314 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Tomotsugu-dev/Backglance) · [官网](https://backglance.kyosweb.com/) · 个人维护 · 中文 README
+⭐ 320 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Tomotsugu-dev/Backglance) · [官网](https://backglance.kyosweb.com/) · 个人维护 · 中文 README
 
 **本地优先的桌面活动追踪器，附设备端 AI 日报**
 

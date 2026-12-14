@@ -1,6 +1,6 @@
 # rockywuest/qdrant-mcp-pi5
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rockywuest/qdrant-mcp-pi5) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rockywuest/qdrant-mcp-pi5) · 个人维护
 
 **树莓派 5 上的 AI agent 本地语义记忆方案（Qdrant+MCP）**
 

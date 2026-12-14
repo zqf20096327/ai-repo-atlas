@@ -1,6 +1,6 @@
 # Lumidarin/agy-capsule
 
-⭐ 515 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Lumidarin/agy-capsule) · 个人维护 · 中文 README
+⭐ 521 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Lumidarin/agy-capsule) · 个人维护 · 中文 README
 
 **Antigravity IDE 的用量监控插件：显示上下文、配额与 Token 统计**
 

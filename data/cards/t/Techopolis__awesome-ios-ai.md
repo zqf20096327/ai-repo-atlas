@@ -1,6 +1,6 @@
 # Techopolis/awesome-ios-ai
 
-⭐ 110 · Shell · CC0-1.0 · 推送 2026-04-25 · [GitHub](https://github.com/Techopolis/awesome-ios-ai) · 组织维护
+⭐ 111 · Shell · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/Techopolis/awesome-ios-ai) · 组织维护
 
 **iOS/Swift 开发的 AI agent 技能与 MCP 工具策展清单**
 

@@ -1,6 +1,6 @@
 # rpatrik96/hallmark
 
-⭐ 17 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rpatrik96/hallmark) · [官网](https://rpatrik96.github.io/research-agora/benchmarks.html) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rpatrik96/hallmark) · [官网](https://rpatrik96.github.io/research-agora/benchmarks.html) · 个人维护
 
 **引用幻觉检测基准：评测论文引用伪造检测工具**
 

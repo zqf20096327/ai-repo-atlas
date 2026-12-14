@@ -1,6 +1,6 @@
 # Cyclenerd/android-llm-server
 
-⭐ 37 · Kotlin · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Cyclenerd/android-llm-server) · 个人维护
+⭐ 37 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Cyclenerd/android-llm-server) · 个人维护
 
 **把 Android 手机变成本地 LLM 服务器的应用**
 

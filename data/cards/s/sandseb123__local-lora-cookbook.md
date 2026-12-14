@@ -1,6 +1,6 @@
 # sandseb123/local-lora-cookbook
 
-⭐ 14 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/sandseb123/local-lora-cookbook) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/sandseb123/local-lora-cookbook) · 个人维护
 
 **本地 LoRA 微调教程工程：用自己的应用数据微调 LLM 并在设备上运行**
 

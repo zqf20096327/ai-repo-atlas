@@ -1,6 +1,6 @@
 # google/paxml
 
-⭐ 565 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google/paxml) · 组织维护
+⭐ 564 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google/paxml) · 组织维护
 
 **给大模型训练研究者的 Jax 大规模训练框架**
 

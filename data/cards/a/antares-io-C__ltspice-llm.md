@@ -1,6 +1,6 @@
 # antares-io-C/ltspice-llm
 
-⭐ 33 · Python · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/antares-io-C/ltspice-llm) · 个人维护 · 中文 README
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/antares-io-C/ltspice-llm) · [官网](https://pypi.org/project/ltspice-llm/) · 个人维护 · 中文 README
 
 **让语言模型与 Python 无界面驱动 LTspice 仿真的工具库**
 
@@ -11,7 +11,7 @@ Python 库，封装 Analog Devices 的 LTspice 电路仿真器：后台无界面
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

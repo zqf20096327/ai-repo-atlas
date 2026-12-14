@@ -1,6 +1,6 @@
 # IGNF/myria3d
 
-⭐ 301 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
+⭐ 302 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
 
 **面向航空激光雷达点云的深度学习语义分割库**
 

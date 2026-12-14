@@ -1,6 +1,6 @@
 # YGZWQZD/LAMDA-SSL
 
-⭐ 208 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/YGZWQZD/LAMDA-SSL) · 组织维护 · 中文 README
+⭐ 207 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/YGZWQZD/LAMDA-SSL) · 组织维护 · 中文 README
 
 **面向研究者的 Python 半监督学习工具包：30 种 SSL 算法统一框架**
 

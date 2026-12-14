@@ -1,6 +1,6 @@
 # dfx-org/dfx
 
-⭐ 16 · F# · BSD-2-Clause · 推送 2026-12-10 · [GitHub](https://github.com/dfx-org/dfx) · [官网](https://docs.dfx.ac/) · 组织维护
+⭐ 17 · F# · BSD-2-Clause · 推送 2026-12-10 · [GitHub](https://github.com/dfx-org/dfx) · [官网](https://docs.dfx.ac/) · 组织维护
 
 **F# 可微编程张量库，面向机器学习与优化**
 

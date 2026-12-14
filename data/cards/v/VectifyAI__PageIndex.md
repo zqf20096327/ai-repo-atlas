@@ -1,6 +1,6 @@
 # VectifyAI/PageIndex
 
-⭐ 41,098 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
+⭐ 41,246 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
 
 **给处理长文档问答的开发者提供无向量库、基于 LLM 推理的树状索引 RAG 引擎**
 

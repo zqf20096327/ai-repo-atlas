@@ -1,6 +1,6 @@
 # andersondanieln/polyglot
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2025-12-29 · [GitHub](https://github.com/andersondanieln/polyglot) · [官网](https://andercoder.com/polyglot) · 个人维护
+⭐ 38 · TypeScript · NOASSERTION · 推送 2025-12-29 · [GitHub](https://github.com/andersondanieln/polyglot) · [官网](https://andercoder.com/polyglot) · 个人维护
 
 **本地 AI 桌面翻译与文本改写工具：划词快捷键即时处理**
 

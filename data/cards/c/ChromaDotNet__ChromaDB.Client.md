@@ -1,6 +1,6 @@
 # ChromaDotNet/ChromaDB.Client
 
-⭐ 37 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client) · [官网](https://chromadotnet.org) · 组织维护
+⭐ 37 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client) · [官网](https://chromadotnet.org) · 组织维护
 
 **给 .NET 开发者提供 Chroma 向量数据库的客户端库**
 

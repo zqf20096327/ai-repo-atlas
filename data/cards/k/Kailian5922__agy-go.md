@@ -1,6 +1,6 @@
 # Kailian5922/agy-go
 
-⭐ 5 · Dart · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Kailian5922/agy-go) · 个人维护 · 中文 README
+⭐ 6 · Dart · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kailian5922/agy-go) · 个人维护 · 中文 README
 
 **在 Android 手机本机运行 Google Antigravity CLI 的客户端**
 

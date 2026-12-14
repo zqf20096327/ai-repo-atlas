@@ -1,6 +1,6 @@
 # Ann-Diana/neurontrail
 
-⭐ 4 · 推送 2026-11-30 · [GitHub](https://github.com/Ann-Diana/neurontrail) · [官网](https://neurontrail.app/en/) · 个人维护
+⭐ 5 · 推送 2026-11-30 · [GitHub](https://github.com/Ann-Diana/neurontrail) · [官网](https://neurontrail.app/en/) · 个人维护
 
 **浏览器交互实验室：改动真实训练好的小神经网络并观察结果**
 

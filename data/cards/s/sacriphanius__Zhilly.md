@@ -1,6 +1,6 @@
 # sacriphanius/Zhilly
 
-⭐ 73 · C++ · MIT · 推送 2026-07-19 · [GitHub](https://github.com/sacriphanius/Zhilly) · 个人维护 · 中文 README
+⭐ 74 · C++ · MIT · 推送 2026-07-19 · [GitHub](https://github.com/sacriphanius/Zhilly) · 个人维护 · 中文 README
 
 **基于小智框架的 ESP32 语音渗透测试硬件固件**
 

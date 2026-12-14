@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-KSR-Unofficial
 
-⭐ 20 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/the-aSak/ComfyUI-KSR-Unofficial) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/the-aSak/ComfyUI-KSR-Unofficial) · 个人维护
 
 **在 ComfyUI 中原生运行 Kandinsky 图像超分模型的节点包**
 

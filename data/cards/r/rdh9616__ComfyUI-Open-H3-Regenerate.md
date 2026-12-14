@@ -1,6 +1,6 @@
 # rdh9616/ComfyUI-Open-H3-Regenerate
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/rdh9616/ComfyUI-Open-H3-Regenerate) · 个人维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/rdh9616/ComfyUI-Open-H3-Regenerate) · 个人维护
 
 **ComfyUI 节点包：用 NVIDIA Open-H3 在 3 步内重生成视频草稿至高分辨率**
 

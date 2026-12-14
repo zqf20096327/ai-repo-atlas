@@ -1,6 +1,6 @@
 # henry1786580051-lang/SubForge
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/henry1786580051-lang/SubForge) · [官网](https://henry1786580051-lang.github.io/SubForge/) · 个人维护 · 中文 README
+⭐ 11 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/henry1786580051-lang/SubForge) · [官网](https://henry1786580051-lang.github.io/SubForge/) · 个人维护 · 中文 README
 
 **本地优先的 AI 双语字幕工作台，面向视频创作者**
 

@@ -1,6 +1,6 @@
 # pablocaeg/sloptotal
 
-⭐ 226 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护 · 中文 README
+⭐ 236 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护 · 中文 README
 
 **自托管 AI 生成文本检测服务：23 个引擎并行打分，输出一个校准分**
 

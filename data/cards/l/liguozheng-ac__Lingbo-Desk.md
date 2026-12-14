@@ -1,6 +1,6 @@
 # liguozheng-ac/Lingbo-Desk
 
-⭐ 218 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/liguozheng-ac/Lingbo-Desk) · 个人维护 · 中文 README
+⭐ 218 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/liguozheng-ac/Lingbo-Desk) · 个人维护 · 中文 README
 
 **Windows 桌面语音 Agent：对话发起可复核的文件任务**
 

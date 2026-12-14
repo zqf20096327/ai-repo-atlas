@@ -1,6 +1,6 @@
 # Shuffle/Singul
 
-⭐ 27 · Go · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Shuffle/Singul) · [官网](https://singul.io) · 组织维护
+⭐ 28 · Go · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Shuffle/Singul) · [官网](https://singul.io) · 组织维护
 
 **一行代码连接各服务的 API 标准化客户端，用 LLM 做请求翻译**
 

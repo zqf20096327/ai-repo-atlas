@@ -1,6 +1,6 @@
 # AMD-AGI/GEAK
 
-⭐ 226 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AMD-AGI/GEAK) · 组织维护
+⭐ 229 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/AMD-AGI/GEAK) · 组织维护
 
 **自动优化 AMD GPU 内核与服务吞吐的多智能体工具**
 

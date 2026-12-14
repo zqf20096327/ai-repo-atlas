@@ -1,6 +1,6 @@
 # smc2315/harness-memory
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/smc2315/harness-memory) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/smc2315/harness-memory) · 个人维护
 
 **给 AI 编码助手的本地项目记忆层插件**
 

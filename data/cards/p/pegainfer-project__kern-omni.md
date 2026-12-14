@@ -1,6 +1,6 @@
 # pegainfer-project/kern-omni
 
-⭐ 54 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/pegainfer-project/kern-omni) · 组织维护
+⭐ 55 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/pegainfer-project/kern-omni) · 组织维护
 
 **面向语音/图像场景的 Rust 推理服务，提供 OpenAI 兼容接口**
 

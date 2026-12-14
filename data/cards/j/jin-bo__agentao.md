@@ -1,6 +1,6 @@
 # jin-bo/agentao
 
-⭐ 317 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
+⭐ 317 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
 **Python 本地优先的受治理 AI agent 运行时，可嵌入/CLI/ACP**
 

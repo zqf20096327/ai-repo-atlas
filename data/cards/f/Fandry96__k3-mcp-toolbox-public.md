@@ -1,6 +1,6 @@
 # Fandry96/k3-mcp-toolbox-public
 
-⭐ 12 · Python · EPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Fandry96/k3-mcp-toolbox-public) · 个人维护
+⭐ 12 · HTML · EPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Fandry96/k3-mcp-toolbox-public) · 个人维护
 
 **为编码 agent 提供 MCP 服务器与本地 GPU 语义记忆的工具箱**
 

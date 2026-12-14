@@ -1,6 +1,6 @@
 # trycompai/comp
 
-⭐ 2,216 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/trycompai/comp) · [官网](https://trycomp.ai) · 组织维护
+⭐ 2,217 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/trycompai/comp) · [官网](https://trycomp.ai) · 组织维护
 
 **开源自托管合规平台，自动化企业合规取证流程**
 

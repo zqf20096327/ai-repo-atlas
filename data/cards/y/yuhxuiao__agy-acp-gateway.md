@@ -1,6 +1,6 @@
 # yuhxuiao/agy-acp-gateway
 
-⭐ 36 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
+⭐ 37 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
 **将 Google Antigravity CLI 转为多协议 API 的 Go 网关**
 

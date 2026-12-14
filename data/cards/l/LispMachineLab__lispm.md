@@ -1,6 +1,6 @@
 # LispMachineLab/lispm
 
-⭐ 10 · Emacs Lisp · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/LispMachineLab/lispm) · [官网](https://lispm.ai/agent/) · 组织维护
+⭐ 10 · Emacs Lisp · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/LispMachineLab/lispm) · [官网](https://lispm.ai/agent/) · 组织维护
 
 **在 GNU Emacs 内运行 AI coding agent 的框架与桌面**
 

@@ -1,6 +1,6 @@
 # LunonAI/lunon-deep-research
 
-⭐ 83 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LunonAI/lunon-deep-research) · [官网](https://lunon.ai) · 组织维护
+⭐ 84 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LunonAI/lunon-deep-research) · [官网](https://lunon.ai) · 组织维护
 
 **自研深度研究 agent：一个问题生成带引用的结构化报告**
 

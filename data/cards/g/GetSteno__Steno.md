@@ -1,6 +1,6 @@
 # GetSteno/Steno
 
-⭐ 11 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/GetSteno/Steno) · [官网](https://getsteno.app) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/GetSteno/Steno) · [官网](https://getsteno.app) · 组织维护
 
 **在 Mac/Linux 本地转录会议并用你的 AI 代理写纪要的助手**
 

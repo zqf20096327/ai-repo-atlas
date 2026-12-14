@@ -1,6 +1,6 @@
 # bicced/ai-engineer-interview-handbook
 
-⭐ 41 · CC-BY-4.0 · 推送 2026-11-03 · [GitHub](https://github.com/bicced/ai-engineer-interview-handbook) · [官网](https://deployprep.vercel.app) · 个人维护
+⭐ 42 · CC-BY-4.0 · 推送 2026-11-03 · [GitHub](https://github.com/bicced/ai-engineer-interview-handbook) · [官网](https://deployprep.vercel.app) · 个人维护
 
 **面向 AI 工程师/FDE 求职者的面试手册（LLM、RAG、Agent 等题型）**
 

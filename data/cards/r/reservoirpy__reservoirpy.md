@@ -1,6 +1,6 @@
 # reservoirpy/reservoirpy
 
-⭐ 666 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/reservoirpy/reservoirpy) · [官网](https://reservoirpy.readthedocs.io/) · 组织维护
+⭐ 667 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/reservoirpy/reservoirpy) · [官网](https://reservoirpy.readthedocs.io/) · 组织维护
 
 **面向研究者的储层计算库：构建回声状态网络并做时序预测**
 

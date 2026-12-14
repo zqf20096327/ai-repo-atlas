@@ -1,6 +1,6 @@
 # yanming22133/quanke-qimo-jijiu
 
-⭐ 5 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yanming22133/quanke-qimo-jijiu) · 个人维护 · 中文 README
+⭐ 5 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yanming22133/quanke-qimo-jijiu) · 个人维护 · 中文 README
 
 **给学生用 AI Agent 从课件教材生成可打印复习资料**
 

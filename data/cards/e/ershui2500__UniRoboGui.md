@@ -1,6 +1,6 @@
 # ershui2500/UniRoboGui
 
-⭐ 11 · C++ · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ershui2500/UniRoboGui) · 个人维护 · 中文 README
+⭐ 12 · C++ · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ershui2500/UniRoboGui) · 个人维护 · 中文 README
 
 **面向 Unitree G1/R1/GO2/A2 的 Web 调试与二次开发工作台**
 

@@ -1,6 +1,6 @@
 # chavansrikar/vibe-coding-tools
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/chavansrikar/vibe-coding-tools) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/chavansrikar/vibe-coding-tools) · 个人维护
 
 **面向编程初学者的 155 个 vibe coding 免费 AI 工具目录**
 

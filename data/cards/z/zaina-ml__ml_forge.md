@@ -1,6 +1,6 @@
 # zaina-ml/ml_forge
 
-⭐ 431 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/zaina-ml/ml_forge) · 个人维护
+⭐ 429 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/zaina-ml/ml_forge) · 个人维护
 
 **可视化节点编辑器：拖拽搭建并训练 PyTorch 图像分类模型**
 

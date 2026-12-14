@@ -1,6 +1,6 @@
 # concertypin/ArisuTalk
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/concertypin/ArisuTalk) · [官网](http://dev.arisutalk.moe/) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/concertypin/ArisuTalk) · [官网](http://dev.arisutalk.moe/) · 个人维护
 
 **本地优先的多 LLM 角色扮演聊天 Web 应用**
 

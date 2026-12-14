@@ -1,6 +1,6 @@
 # QuintinShaw/pi-dynamic-workflows
 
-⭐ 621 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/QuintinShaw/pi-dynamic-workflows) · [官网](https://quintinshaw.github.io/pi-dynamic-workflows/) · 个人维护
+⭐ 620 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/QuintinShaw/pi-dynamic-workflows) · [官网](https://quintinshaw.github.io/pi-dynamic-workflows/) · 个人维护
 
 **给 Pi 编码代理增加多子代理动态编排工作流的扩展包**
 

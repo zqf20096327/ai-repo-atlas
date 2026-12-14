@@ -1,6 +1,6 @@
 # aws-samples/sample-image-generation-on-ecs
 
-⭐ 3 · Python · MIT-0 · 推送 2026-12-12 · [GitHub](https://github.com/aws-samples/sample-image-generation-on-ecs) · [官网](https://aws.amazon.com/blogs/containers/high-quality-cost-effective-ai-image-generation-on-amazon-ecs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 AWS ECS 上用 Inferentia2/GPU 部署文生图服务的示例工程**
 
@@ -11,7 +11,7 @@ AWS 官方示例仓库，部署 Z-Image-Turbo（6B 参数扩散 transformer）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

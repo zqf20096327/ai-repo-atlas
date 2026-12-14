@@ -1,6 +1,6 @@
 # rcarmo/agentbox
 
-⭐ 154 · Dockerfile · MIT · 推送 2026-10-10 · [GitHub](https://github.com/rcarmo/agentbox) · [官网](https://rcarmo.github.io/projects/agentbox/) · 个人维护
+⭐ 155 · Dockerfile · MIT · 推送 2026-10-10 · [GitHub](https://github.com/rcarmo/agentbox) · [官网](https://rcarmo.github.io/projects/agentbox/) · 个人维护
 
 **Docker 化的编程 agent 沙箱容器，隔离运行多个编码代理**
 

@@ -1,6 +1,6 @@
 # zhanghang1989/PyTorch-Encoding
 
-⭐ 2,043 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/zhanghang1989/PyTorch-Encoding) · [官网](https://hangzhang.org/PyTorch-Encoding/) · 个人维护
+⭐ 2,042 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/zhanghang1989/PyTorch-Encoding) · [官网](https://hangzhang.org/PyTorch-Encoding/) · 个人维护
 
 **PyTorch 计算机视觉工具包：论文模型与同步 BatchNorm 等层**
 

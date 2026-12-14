@@ -1,6 +1,6 @@
 # friguzzi/cplint
 
-⭐ 89 · Prolog · NOASSERTION · 推送 2026-08-30 · [GitHub](https://github.com/friguzzi/cplint) · 个人维护
+⭐ 89 · Prolog · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/friguzzi/cplint) · 个人维护
 
 **SWI-Prolog 概率逻辑程序推理与学习套件**
 

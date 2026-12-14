@@ -1,6 +1,6 @@
 # techbysakh963/Lifeline
 
-⭐ 8 · Kotlin · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/techbysakh963/Lifeline) · [官网](https://techbysakh963.github.io/Lifeline/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 root 安卓手机通过 USB 修复无法启动的 PC 的 AI 急救工具**
 
@@ -11,7 +11,7 @@ Lifeline 是一款 Android 应用（APK 分发，Apache-2.0），把已 root 的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

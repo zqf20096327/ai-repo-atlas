@@ -1,6 +1,6 @@
 # FantasyStarry/dsh-todo-time-log
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/FantasyStarry/dsh-todo-time-log) · [官网](https://www.npmjs.com/package/dsh-todo-time-log) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/FantasyStarry/dsh-todo-time-log) · [官网](https://www.npmjs.com/package/dsh-todo-time-log) · 个人维护 · 中文 README
 
 **DeepSeek Harness 待办插件：自动记录每条待办耗时**
 

@@ -1,6 +1,6 @@
 # martian56/redcell
 
-⭐ 519 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/martian56/redcell) · 个人维护
+⭐ 521 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
 **AI agent 在 Kali 容器中端到端执行渗透测试并生成报告**
 

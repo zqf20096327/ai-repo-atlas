@@ -1,6 +1,6 @@
 # insistgang/Luyao_AI_Project
 
-⭐ 11 · Python · 推送 2026-10-05 · [GitHub](https://github.com/insistgang/Luyao_AI_Project) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-12-13 · [GitHub](https://github.com/insistgang/Luyao_AI_Project) · [官网](https://insistgang.top/Luyao_AI_Project/) · 个人维护 · 中文 README
 
 **基于 MiniMax API 的情感陪伴 AI「路遥」，带长期记忆与语音**
 

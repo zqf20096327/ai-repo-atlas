@@ -1,6 +1,6 @@
 # guithepc/cover-letter-tailor
 
-⭐ 16 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/cover-letter-tailor) · 个人维护
+⭐ 17 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/cover-letter-tailor) · 个人维护
 
 **从 CV 和职位描述生成定制求职信的 Claude skill**
 

@@ -1,6 +1,6 @@
 # packing-box/docker-packing-box
 
-⭐ 70 · YARA · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/packing-box/docker-packing-box) · 个人维护
+⭐ 70 · YARA · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/packing-box/docker-packing-box) · 个人维护
 
 **面向安全研究者的加壳检测数据集生成与模型训练 Docker 工具箱**
 

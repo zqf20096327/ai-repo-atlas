@@ -1,6 +1,6 @@
 # nitrosend/cli
 
-⭐ 116 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nitrosend/cli) · [官网](https://www.npmjs.com/package/@nitrosend/cli) · 组织维护
+⭐ 115 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nitrosend/cli) · [官网](https://www.npmjs.com/package/@nitrosend/cli) · 组织维护
 
 **Nitrosend 邮件/短信营销平台的终端 CLI，可调用其 MCP 工具**
 

@@ -1,6 +1,6 @@
 # lirantal/awesome-mcp-best-practices
 
-⭐ 87 · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/lirantal/awesome-mcp-best-practices) · 个人维护
+⭐ 88 · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/lirantal/awesome-mcp-best-practices) · 个人维护
 
 **面向 MCP Server/Client 开发者的最佳实践清单**
 

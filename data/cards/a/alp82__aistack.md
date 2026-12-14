@@ -1,6 +1,6 @@
 # alp82/aistack
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alp82/aistack) · [官网](https://aistack.to) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/alp82/aistack) · [官网](https://aistack.to) · 个人维护
 
 **给开发者和团队的 AI 技术栈发现、比较与分享平台**
 

@@ -1,6 +1,6 @@
 # ashh-droid/AksharaCheck
 
-⭐ 3 · HTML · 推送 2026-10-31 · [GitHub](https://github.com/ashh-droid/AksharaCheck) · [官网](https://ashh-droid.github.io/AksharaCheck/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测印地语/卡纳达语文本渲染缺陷的 Chromium 扫描器**
 

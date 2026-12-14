@@ -1,6 +1,6 @@
 # NVIDIA/Personal-AI-Router
 
-⭐ 1,838 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/Personal-AI-Router) · 组织维护
+⭐ 1,840 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/Personal-AI-Router) · 组织维护
 
 **把本地推理请求分配到家中多台设备的路由器**
 

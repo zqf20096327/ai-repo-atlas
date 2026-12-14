@@ -1,6 +1,6 @@
 # ccch1mneyyy/dsh-Go
 
-⭐ 50,059 · Dart · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
+⭐ 52,260 · Dart · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 编码助手装进 Android 手机的客户端**
 

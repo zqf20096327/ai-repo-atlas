@@ -1,6 +1,6 @@
 # agent-sh/agnix
 
-⭐ 517 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
+⭐ 518 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
 
 **AI 编码助手配置的 linter 与 LSP：校验 CLAUDE.md 等文件**
 

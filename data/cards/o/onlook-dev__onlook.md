@@ -1,6 +1,6 @@
 # onlook-dev/onlook
 
-⭐ 28,295 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/onlook-dev/onlook) · [官网](https://onlook.com) · 组织维护
+⭐ 28,307 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/onlook-dev/onlook) · [官网](https://onlook.com) · 组织维护
 
 **面向设计师的可视化代码画布：连自己的 agent 直接改真实仓库**
 

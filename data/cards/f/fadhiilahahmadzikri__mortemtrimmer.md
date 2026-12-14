@@ -1,6 +1,6 @@
 # fadhiilahahmadzikri/mortemtrimmer
 
-⭐ 17 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/fadhiilahahmadzikri/mortemtrimmer) · [官网](https://mortemtrimmer.pages.dev) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/fadhiilahahmadzikri/mortemtrimmer) · [官网](https://mortemtrimmer.pages.dev) · 个人维护
 
 **给内容创作者的 Python CLI：一键去除音视频静音并降噪**
 

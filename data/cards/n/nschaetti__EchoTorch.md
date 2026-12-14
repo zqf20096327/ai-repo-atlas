@@ -1,6 +1,6 @@
 # nschaetti/EchoTorch
 
-⭐ 502 · Python · GPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/nschaetti/EchoTorch) · [官网](https://nschaetti.github.io/echotorch.github.io/) · 个人维护
+⭐ 503 · Python · GPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/nschaetti/EchoTorch) · [官网](https://nschaetti.github.io/echotorch.github.io/) · 个人维护
 
 **基于 PyTorch 的回声状态网络（ESN）研究实验工具库**
 

@@ -1,6 +1,6 @@
 # eracle/OpenOutFind
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/eracle/OpenOutFind) · [官网](https://openoutreach.app) · 个人维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/eracle/OpenOutFind) · [官网](https://openoutreach.app) · 个人维护
 
 **自托管 CLI：为 B2B 销售生成带理由的潜在客户 CSV**
 

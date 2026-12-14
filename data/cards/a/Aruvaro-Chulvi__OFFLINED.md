@@ -1,6 +1,6 @@
 # Aruvaro-Chulvi/OFFLINED
 
-⭐ 59 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED) · [官网](https://www.offlined.org/) · 组织维护
+⭐ 60 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED) · [官网](https://www.offlined.org/) · 组织维护
 
 **给离线环境用户的本地知识+AI 套件：维基、地图、星空与本地 AI**
 

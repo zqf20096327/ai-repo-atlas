@@ -1,6 +1,6 @@
 # theoria-dataset/theoria-dataset
 
-⭐ 15 · Jupyter Notebook · 推送 2026-04-06 · [GitHub](https://github.com/theoria-dataset/theoria-dataset) · [官网](https://theoria-dataset.github.io/theoria-dataset/) · 组织维护
+⭐ 15 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/theoria-dataset/theoria-dataset) · [官网](https://theoria-dataset.github.io/theoria-dataset/) · 组织维护
 
 **理论物理方程与推导的结构化训练数据集**
 

@@ -1,6 +1,6 @@
 # Quantum3-Labs/ARBuilder
 
-⭐ 24 · TypeScript · MIT · 推送 2026-05-08 · [GitHub](https://github.com/Quantum3-Labs/ARBuilder) · [官网](https://arbuilder.app) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Quantum3-Labs/ARBuilder) · [官网](https://arbuilder.app) · 组织维护
 
 **面向 Arbitrum 生态的 AI 代码生成 MCP 服务器，含 RAG 检索**
 

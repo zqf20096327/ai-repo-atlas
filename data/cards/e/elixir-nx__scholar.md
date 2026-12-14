@@ -1,6 +1,6 @@
 # elixir-nx/scholar
 
-⭐ 500 · Elixir · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/elixir-nx/scholar) · 组织维护
+⭐ 501 · Elixir · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/elixir-nx/scholar) · 组织维护
 
 **给 Elixir 开发者的传统机器学习算法库**
 

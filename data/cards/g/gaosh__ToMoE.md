@@ -1,6 +1,6 @@
 # gaosh/ToMoE
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/gaosh/ToMoE) · 个人维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/gaosh/ToMoE) · 个人维护
 
 **科研代码：通过动态结构剪枝把稠密 LLaMA 转为 MoE 模型**
 

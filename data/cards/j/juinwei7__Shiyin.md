@@ -1,6 +1,6 @@
 # juinwei7/Shiyin
 
-⭐ 226 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
+⭐ 226 · C# · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
 
 **macOS 会议笔记应用：本地转录录音并生成带时间戳的纪要**
 

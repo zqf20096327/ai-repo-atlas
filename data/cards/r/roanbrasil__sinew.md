@@ -1,6 +1,6 @@
 # roanbrasil/sinew
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/roanbrasil/sinew) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/roanbrasil/sinew) · 个人维护
 
 **Rust 版 LLM chains、agent 图与追踪的统一类型化工作区**
 

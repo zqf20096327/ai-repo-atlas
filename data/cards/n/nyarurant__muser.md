@@ -1,6 +1,6 @@
 # nyarurant/muser
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/nyarurant/muser) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nyarurant/muser) · 个人维护
 
 **Windows 终端 CLI：把本机注册为 Muse 设备进行协作编码**
 

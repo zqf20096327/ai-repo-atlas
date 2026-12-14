@@ -1,6 +1,6 @@
 # Ethical-Security-Organization/Ethical-Uncensored-AI
 
-⭐ 4 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ethical-Security-Organization/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
+⭐ 5 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ethical-Security-Organization/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
 
 **AI 平台、开源模型与本地 AI 工具的策展目录**
 

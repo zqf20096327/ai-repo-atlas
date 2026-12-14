@@ -1,6 +1,6 @@
 # DevelopersGlobal/ai-agent-skills
 
-⭐ 222 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/DevelopersGlobal/ai-agent-skills) · [官网](https://developersglobal.github.io/ai-agent-skills/) · 组织维护
+⭐ 222 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DevelopersGlobal/ai-agent-skills) · [官网](https://developersglobal.github.io/ai-agent-skills/) · 组织维护
 
 **面向 AI 编码 agent 的生产级技能提示词清单**
 

@@ -1,6 +1,6 @@
 # openteams-ai/whybook
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openteams-ai/whybook) · [官网](https://whybook.dev) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/openteams-ai/whybook) · [官网](https://whybook.dev) · 组织维护
 
 **研究者向 JupyterLab 扩展：以提问驱动数据分析并披露每个结果的依据**
 

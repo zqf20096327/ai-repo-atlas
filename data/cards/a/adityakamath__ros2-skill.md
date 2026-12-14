@@ -1,6 +1,6 @@
 # adityakamath/ros2-skill
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/adityakamath/ros2-skill) · [官网](kamathrobotics.com) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/adityakamath/ros2-skill) · [官网](kamathrobotics.com) · 个人维护
 
 **让 AI agent 通过自然语言控制 ROS 2 机器人的技能包**
 

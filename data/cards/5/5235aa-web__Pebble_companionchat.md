@@ -1,6 +1,6 @@
 # 5235aa-web/Pebble_companionchat
 
-⭐ 105 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/5235aa-web/Pebble_companionchat) · 个人维护 · 中文 README
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/5235aa-web/Pebble_companionchat) · 个人维护 · 中文 README
 
 **本地优先的沉浸式 AI 角色扮演桌面聊天应用**
 

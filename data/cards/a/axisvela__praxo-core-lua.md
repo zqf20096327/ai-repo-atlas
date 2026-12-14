@@ -1,6 +1,6 @@
 # axisvela/praxo-core-lua
 
-⭐ 3 · Lua · MIT · 推送 2026-12-10 · [GitHub](https://github.com/axisvela/praxo-core-lua) · [官网](https://axisvela.github.io/praxo-core/languages/lua/) · 组织维护 · 中文 README
+⭐ 3 · Lua · MIT · 推送 2026-12-14 · [GitHub](https://github.com/axisvela/praxo-core-lua) · [官网](https://axisvela.github.io/praxo-core/languages/lua/) · 组织维护 · 中文 README
 
 **可嵌入的 Lua AI agent 框架：提供循环、工具、策略与检查点**
 

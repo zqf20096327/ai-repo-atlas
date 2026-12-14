@@ -1,6 +1,6 @@
 # Comzvy/antigravity-arm64-android
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Comzvy/antigravity-arm64-android) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Comzvy/antigravity-arm64-android) · 个人维护
 
 **在 Android ARM64 上原生运行 Antigravity AI 编程代理的 APK 移植**
 

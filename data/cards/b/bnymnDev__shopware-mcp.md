@@ -1,6 +1,6 @@
 # bnymnDev/shopware-mcp
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bnymnDev/shopware-mcp) · [官网](https://www.npmjs.com/package/shopware-mcp) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bnymnDev/shopware-mcp) · [官网](https://www.npmjs.com/package/shopware-mcp) · 个人维护
 
 **面向 Shopware 6 商店的 MCP server：AI 助手运维电商后台**
 

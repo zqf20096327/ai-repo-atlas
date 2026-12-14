@@ -1,6 +1,6 @@
 # Bennowan/ComfyUI-Model-Analytics
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/Bennowan/ComfyUI-Model-Analytics) · 个人维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/Bennowan/ComfyUI-Model-Analytics) · 个人维护
 
 **ComfyUI 扩展：分析模型使用情况并找出未用模型**
 

@@ -1,6 +1,6 @@
 # google/three-live
 
-⭐ 602 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
+⭐ 609 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
 **为 AI 生成的 Three.js 场景提供沙箱、MCP 验证与原生端编译**
 

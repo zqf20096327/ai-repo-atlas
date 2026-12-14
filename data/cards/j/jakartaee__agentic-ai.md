@@ -1,6 +1,6 @@
 # jakartaee/agentic-ai
 
-⭐ 44 · Java · EPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/jakartaee/agentic-ai) · [官网](https://jakartaee.github.io/agentic-ai/) · 组织维护
+⭐ 44 · Java · EPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jakartaee/agentic-ai) · [官网](https://jakartaee.github.io/agentic-ai/) · 组织维护
 
 **Jakarta EE 上的 AI agent 标准 API 规范**
 

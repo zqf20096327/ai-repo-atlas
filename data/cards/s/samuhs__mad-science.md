@@ -1,6 +1,6 @@
 # samuhs/mad-science
 
-⭐ 4 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/samuhs/mad-science) · [官网](https://skills.sh/samuhs/mad-science) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/samuhs/mad-science) · [官网](https://skills.sh/samuhs/mad-science) · 个人维护
 
 **教编码 agent 以假设驱动方式做数据科学/ML 实验的 14 个技能包**
 

@@ -1,6 +1,6 @@
 # XiaoZheBrother/dsh-bilibili-dafeiyu
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) · 个人维护 · 中文 README
 
 **让 AI 角色/Agent 运营 B 站账号的 DSH 插件工作台**
 

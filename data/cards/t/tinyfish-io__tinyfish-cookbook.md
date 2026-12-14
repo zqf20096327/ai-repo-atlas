@@ -1,6 +1,6 @@
 # tinyfish-io/tinyfish-cookbook
 
-⭐ 2,360 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tinyfish-io/tinyfish-cookbook) · [官网](https://tinyfish.ai) · 组织维护
+⭐ 2,361 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/tinyfish-io/tinyfish-cookbook) · [官网](https://tinyfish.ai) · 组织维护
 
 **基于 TinyFish Web Agent 的示例应用与配方集**
 

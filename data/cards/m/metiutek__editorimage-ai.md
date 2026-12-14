@@ -1,6 +1,6 @@
 # metiutek/editorimage-ai
 
-⭐ 17 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/metiutek/editorimage-ai) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/metiutek/editorimage-ai) · 个人维护
 
 **用自然语言驱动的开源 AI 图像编辑器，供个人与 agent 使用**
 

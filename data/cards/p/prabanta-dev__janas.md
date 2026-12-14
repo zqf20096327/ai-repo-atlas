@@ -1,6 +1,6 @@
 # prabanta-dev/janas
 
-⭐ 782 · C · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
+⭐ 783 · C · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
 
 **纯 C 的本地 LLM 推理引擎：让超出内存的大模型在笔记本上运行**
 

@@ -1,6 +1,6 @@
 # yeahhe365/AMC-WebUI
 
-⭐ 926 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yeahhe365/AMC-WebUI) · [官网](https://all-model-chat.pages.dev/) · 个人维护 · 中文 README
+⭐ 926 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yeahhe365/AMC-WebUI) · [官网](https://all-model-chat.pages.dev/) · 个人维护 · 中文 README
 
 **面向 Gemini 用户的本地优先多模型聊天工作台 WebUI**
 

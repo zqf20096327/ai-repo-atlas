@@ -1,6 +1,6 @@
 # google-deepmind/gbench
 
-⭐ 350 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
+⭐ 351 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
 
 **开源 LLM/VLM 的性能与能力基准评测工具**
 

@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-ffmpeg
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/STARDUSTLC666/dsh-ffmpeg) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-ffmpeg) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本机 FFmpeg 音视频处理插件**
 

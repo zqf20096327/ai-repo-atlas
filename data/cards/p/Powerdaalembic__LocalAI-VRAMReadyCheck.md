@@ -1,6 +1,6 @@
 # Powerdaalembic/LocalAI-VRAMReadyCheck
 
-⭐ 33 · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Powerdaalembic/LocalAI-VRAMReadyCheck) · 个人维护
+⭐ 24 · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Powerdaalembic/LocalAI-VRAMReadyCheck) · 个人维护
 
 **检测 Windows PC 能否本地运行 Ollama/LM Studio/ComfyUI 并推荐模型规格**
 

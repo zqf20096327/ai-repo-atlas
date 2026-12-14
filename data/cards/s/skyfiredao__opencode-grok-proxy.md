@@ -1,6 +1,6 @@
 # skyfiredao/opencode-grok-proxy
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/skyfiredao/opencode-grok-proxy) · 个人维护 · 中文 README
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/skyfiredao/opencode-grok-proxy) · 个人维护 · 中文 README
 
 **把 Grok CLI 接入 OpenCode 的本地代理，自动配置连接与模型列表**
 

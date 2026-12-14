@@ -1,6 +1,6 @@
 # gary23w/agent-garrett
 
-⭐ 119 · Zig · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://gary23w.github.io/agent-garrett/) · 个人维护
+⭐ 121 · Zig · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
 **本地执行工具、云端托管的 Agent 桌面客户端**
 

@@ -1,6 +1,6 @@
 # ePlus-DEV/muse-invite-hub
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ePlus-DEV/muse-invite-hub) · [官网](https://muse.eplus.dev/) · 组织维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ePlus-DEV/muse-invite-hub) · [官网](https://muse.eplus.dev/) · 组织维护
 
 **社区共享的 Muse AI 邀请码目录站**
 

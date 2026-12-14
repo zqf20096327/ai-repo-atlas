@@ -1,6 +1,6 @@
 # agoodway/html2markdown
 
-⭐ 39 · Elixir · MIT · 推送 2026-08-11 · [GitHub](https://github.com/agoodway/html2markdown) · 个人维护
+⭐ 39 · Elixir · MIT · 推送 2026-12-13 · [GitHub](https://github.com/agoodway/html2markdown) · 个人维护
 
 **Elixir 库：把 HTML 转成 Markdown，供内容提取与 RAG 使用**
 

@@ -1,6 +1,6 @@
 # Scorp1o117/FIT-GGUF
 
-⭐ 26 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Scorp1o117/FIT-GGUF) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Scorp1o117/FIT-GGUF) · 个人维护 · 中文 README
 
 **按字节预算对 GGUF 做确定性混合量化的规划工具**
 

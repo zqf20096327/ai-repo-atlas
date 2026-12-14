@@ -1,6 +1,6 @@
 # microsoft/mcp-azure-security-guide
 
-⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/mcp-azure-security-guide) · [官网](https://microsoft.github.io/mcp-azure-security-guide/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/mcp-azure-security-guide) · [官网](https://microsoft.github.io/mcp-azure-security-guide/) · 组织维护
 
 **Azure 上 MCP 系统的 OWASP Top 10 安全实施指南文档库**
 

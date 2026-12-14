@@ -1,6 +1,6 @@
 # milvus-io/bootcamp
 
-⭐ 2,462 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/milvus-io/bootcamp) · [官网](https://milvus.io) · 组织维护
+⭐ 2,463 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/milvus-io/bootcamp) · [官网](https://milvus.io) · 组织维护
 
 **Milvus 向量数据库的教程与示例集合（RAG/语义检索等）**
 

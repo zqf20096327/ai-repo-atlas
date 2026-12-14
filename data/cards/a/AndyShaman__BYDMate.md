@@ -1,6 +1,6 @@
 # AndyShaman/BYDMate
 
-⭐ 592 · Kotlin · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AndyShaman/BYDMate) · [官网](https://ai-handler.com/#bydmate) · 个人维护 · 中文 README
+⭐ 595 · Kotlin · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/AndyShaman/BYDMate) · [官网](https://ai-handler.com/#bydmate) · 个人维护 · 中文 README
 
 **BYD DiLink 车机增强应用：真实能耗、行程记录与车载 AI 语音助手**
 

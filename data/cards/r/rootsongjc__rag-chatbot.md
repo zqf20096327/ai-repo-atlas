@@ -1,6 +1,6 @@
 # rootsongjc/rag-chatbot
 
-⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/rootsongjc/rag-chatbot) · [官网](https://jimmysong.io/book/rag-handbook/) · 个人维护 · 中文 README
+⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/rootsongjc/rag-chatbot) · [官网](https://jimmysong.io/book/rag-handbook/) · 个人维护 · 中文 README
 
 **为 Hugo 网站构建可嵌入 RAG 聊天机器人的 Cloudflare Workers 方案**
 

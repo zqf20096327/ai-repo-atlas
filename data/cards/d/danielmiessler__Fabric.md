@@ -1,6 +1,6 @@
 # danielmiessler/Fabric
 
-⭐ 44,915 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 44,931 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
 **用众包 AI 提示词模式解决具体任务的命令行框架**
 

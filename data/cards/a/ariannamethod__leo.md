@@ -1,6 +1,6 @@
 # ariannamethod/leo
 
-⭐ 16 · C · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ariannamethod/leo) · [官网](http://x.com/@olegataeff) · 个人维护
+⭐ 16 · C · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ariannamethod/leo) · [官网](http://x.com/@olegataeff) · 个人维护
 
 **零预训练权重的后 Transformer 语言生成体（纯 C）**
 

@@ -1,6 +1,6 @@
 # tommy0103/obelisk
 
-⭐ 1,000 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护
+⭐ 1,002 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护
 
 **把 coding-agent 会话历史索引成可查询数据库的工具**
 

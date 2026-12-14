@@ -1,6 +1,6 @@
 # sourceblender/musubi
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/sourceblender/musubi) · [官网](https://github.com/sourceblender/musubi) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sourceblender/musubi) · [官网](https://github.com/sourceblender/musubi) · 个人维护
 
 **多 AI Agent 共享记忆服务器：三层记忆与生命周期引擎**
 

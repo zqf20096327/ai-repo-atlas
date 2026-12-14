@@ -1,6 +1,6 @@
 # YanYunCY/relaycheck
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YanYunCY/relaycheck) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YanYunCY/relaycheck) · 个人维护 · 中文 README
 
 **检验 LLM 中转站是否真的在提供所声明模型的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # haplollc/Mirage
 
-⭐ 23 · Swift · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/haplollc/Mirage) · 组织维护
+⭐ 23 · Swift · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/haplollc/Mirage) · 组织维护
 
 **iOS/macOS/visionOS 端侧文生图引擎 Swift 封装库**
 

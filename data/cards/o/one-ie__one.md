@@ -1,6 +1,6 @@
 # one-ie/one
 
-⭐ 135 · Astro · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/one-ie/one) · [官网](https://template.one.ie) · 组织维护
+⭐ 134 · Astro · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/one-ie/one) · [官网](https://template.one.ie) · 组织维护
 
 **开发者用 Markdown 定义 agents/skills/workflows 并随 Astro 站点一起构建部署**
 

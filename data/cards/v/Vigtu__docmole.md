@@ -1,6 +1,6 @@
 # Vigtu/docmole
 
-⭐ 18 · TypeScript · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Vigtu/docmole) · [官网](https://www.npmjs.com/package/docmole) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Vigtu/docmole) · [官网](https://www.npmjs.com/package/docmole) · 个人维护
 
 **让 AI 助手查询任意文档站的 MCP 服务器**
 

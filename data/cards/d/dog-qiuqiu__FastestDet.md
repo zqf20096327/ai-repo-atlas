@@ -1,6 +1,6 @@
 # dog-qiuqiu/FastestDet
 
-⭐ 862 · Python · BSD-3-Clause · 推送 2026-05-12 · [GitHub](https://github.com/dog-qiuqiu/FastestDet) · 个人维护 · 中文 README
+⭐ 861 · Python · BSD-3-Clause · 推送 2026-05-12 · [GitHub](https://github.com/dog-qiuqiu/FastestDet) · 个人维护 · 中文 README
 
 **超轻量 anchor-free 目标检测算法（仅 0.24M 参数）**
 

@@ -1,6 +1,6 @@
 # kirasvg/cutctl
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kirasvg/cutctl) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kirasvg/cutctl) · 个人维护
 
 **本地视频剪辑引擎兼 MCP server，让 AI agent 生成与渲染视频**
 

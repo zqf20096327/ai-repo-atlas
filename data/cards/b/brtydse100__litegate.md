@@ -1,6 +1,6 @@
 # brtydse100/litegate
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/brtydse100/litegate) · [官网](https://brtydse100.github.io/litegate/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/brtydse100/litegate) · [官网](https://brtydse100.github.io/litegate/) · 个人维护
 
 **给组织自助发放管理 LiteLLM API 密钥的门户**
 

@@ -1,6 +1,6 @@
 # manito-systems/manito-spark
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/manito-systems/manito-spark) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/manito-systems/manito-spark) · 个人维护
 
 **针对单张 RX 9070 XT 与单一 Qwen 模型的本地 LLM 推理引擎**
 

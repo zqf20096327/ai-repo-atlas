@@ -1,6 +1,6 @@
 # philffm/kaivou
 
-⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/philffm/kaivou) · [官网](http://kaivo.byphil.eu/) · 个人维护
+⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/philffm/kaivou) · [官网](http://kaivo.byphil.eu/) · 个人维护
 
 **本地或自带密钥的浏览器扩展：总结网页/PDF/YouTube 并管理阅读库**
 

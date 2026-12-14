@@ -1,6 +1,6 @@
 # selfishprimate/seekter
 
-⭐ 90 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/selfishprimate/seekter) · [官网](https://seekter.dev) · 个人维护
+⭐ 91 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/selfishprimate/seekter) · [官网](https://seekter.dev) · 个人维护
 
 **求职者用的 Claude Code 求职代理：搜索、过滤、代填申请**
 

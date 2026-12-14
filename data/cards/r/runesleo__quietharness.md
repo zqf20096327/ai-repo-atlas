@@ -1,6 +1,6 @@
 # runesleo/quietharness
 
-⭐ 716 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
+⭐ 716 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 加可靠性边界的个人工作流工具集**
 

@@ -1,6 +1,6 @@
 # Nystic-Shadow/Opencode2api
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Nystic-Shadow/Opencode2api) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nystic-Shadow/Opencode2api) · 个人维护
 
 **把 OpenCode Zen 免费层转成 OpenAI/Anthropic 兼容 API 的网关**
 

@@ -1,6 +1,6 @@
 # Schraider/ee-skill
 
-⭐ 3 · Python · 推送 2026-10-29 · [GitHub](https://github.com/Schraider/ee-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把本地/云端 LLM 变成电子工程师助手的系统提示词**
 

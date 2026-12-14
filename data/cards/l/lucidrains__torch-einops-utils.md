@@ -1,6 +1,6 @@
 # lucidrains/torch-einops-utils
 
-⭐ 55 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/torch-einops-utils) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/torch-einops-utils) · 个人维护
 
 **面向 ML/AI 开发者的 PyTorch/einops 实用函数集**
 

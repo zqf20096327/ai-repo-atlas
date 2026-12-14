@@ -1,6 +1,6 @@
 # AlexsJones/llmfit
 
-⭐ 39,922 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
+⭐ 40,318 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
 
 **本地 LLM 用户：一条命令找出硬件能跑哪些模型**
 

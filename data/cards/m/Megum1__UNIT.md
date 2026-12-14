@@ -1,6 +1,6 @@
 # Megum1/UNIT
 
-⭐ 10 · Python · MIT · 推送 2025-12-18 · [GitHub](https://github.com/Megum1/UNIT) · [官网](https://www.cs.purdue.edu/homes/cheng535/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的后门缓解防御方法 UNIT 的 PyTorch 实现**
 
@@ -11,7 +11,7 @@ ECCV 2024 论文 UNIT（Automated Neural Distribution Tightening）的官方 PyT
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

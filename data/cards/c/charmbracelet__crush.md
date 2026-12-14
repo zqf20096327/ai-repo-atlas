@@ -1,6 +1,6 @@
 # charmbracelet/crush
 
-⭐ 29,636 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/charmbracelet/crush) · [官网](https://crush.charm.land) · 组织维护 · 中文 README
+⭐ 29,670 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/charmbracelet/crush) · [官网](https://crush.charm.land) · 组织维护 · 中文 README
 
 **给终端开发者的 agentic 编程助手，可接入多款 LLM**
 

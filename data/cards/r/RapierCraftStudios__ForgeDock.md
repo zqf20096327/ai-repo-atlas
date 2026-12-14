@@ -1,6 +1,6 @@
 # RapierCraftStudios/ForgeDock
 
-⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
+⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
 
 **用 Claude Code 把 GitHub issue 自主变成已合并 PR 的流水线**
 

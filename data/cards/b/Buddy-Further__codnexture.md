@@ -1,6 +1,6 @@
 # Buddy-Further/codnexture
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Buddy-Further/codnexture) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Android 上运行官方 Codex app-server 的图形化编程工作台**
 
@@ -11,7 +11,7 @@ coxdragon 是 cccodroid 的分支，在普通 Android 应用内运行 OpenAI 官
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

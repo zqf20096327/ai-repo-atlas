@@ -1,6 +1,6 @@
 # luisg0nc/molda
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/luisg0nc/molda) · [官网](https://molda.luisg.me) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/luisg0nc/molda) · [官网](https://molda.luisg.me) · 个人维护
 
 **让 Claude Code 智能体建造 CAD 零件与电路板的 Linux 桌面工作台**
 

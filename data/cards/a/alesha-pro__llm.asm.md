@@ -1,6 +1,6 @@
 # alesha-pro/llm.asm
 
-⭐ 7,209 · Assembly · MIT · 推送 2026-12-13 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 7,626 · Assembly · MIT · 推送 2026-12-14 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
 **裸机 UEFI Ring-0 AI 操作系统：在 RTX 3090 上本地运行 Qwen 模型**
 

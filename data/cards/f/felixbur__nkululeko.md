@@ -1,6 +1,6 @@
 # felixbur/nkululeko
 
-⭐ 45 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/felixbur/nkululeko) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/felixbur/nkululeko) · 个人维护
 
 **面向语音说话人特性检测的机器学习实验框架**
 

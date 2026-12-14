@@ -1,6 +1,6 @@
 # imaxisXD/iris
 
-⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
 
 **给 Mac 用户的系统级离线语法纠错与语气改写工具**
 

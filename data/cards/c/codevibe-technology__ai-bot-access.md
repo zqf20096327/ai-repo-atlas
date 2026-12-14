@@ -1,6 +1,6 @@
 # codevibe-technology/ai-bot-access
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/codevibe-technology/ai-bot-access) · [官网](https://codevibe.in/tools/ai-bot-access) · 组织维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/codevibe-technology/ai-bot-access) · [官网](https://codevibe.in/tools/ai-bot-access?utm_source=github&utm_medium=repo&utm_campaign=ai-bot-access) · 组织维护
 
 **网站管理员检测 AI 爬虫能否真实读取站点的 CLI 审计工具**
 

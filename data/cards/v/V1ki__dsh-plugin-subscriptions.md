@@ -1,6 +1,6 @@
 # V1ki/dsh-plugin-subscriptions
 
-⭐ 672 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
+⭐ 673 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
 
 **把 ChatGPT/Claude/Grok 等订阅接入 DSH 的 OAuth 登录插件**
 

@@ -1,6 +1,6 @@
 # felixbfx/MuleCreate
 
-⭐ 125 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/felixbfx/MuleCreate) · 个人维护
+⭐ 129 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/felixbfx/MuleCreate) · 个人维护
 
 **3D 线稿草图工具：把草图交给 AI 在 Houdini/Blender 中建模**
 

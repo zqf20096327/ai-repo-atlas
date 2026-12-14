@@ -1,6 +1,6 @@
 # Soutar97/instagui
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Soutar97/instagui) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Soutar97/instagui) · 个人维护
 
 **把任意 CLI 一条命令变成本地 Web 表单的 AI 工具**
 

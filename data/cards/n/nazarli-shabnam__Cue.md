@@ -1,6 +1,6 @@
 # nazarli-shabnam/Cue
 
-⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nazarli-shabnam/Cue) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nazarli-shabnam/Cue) · 个人维护
 
 **Windows 桌面 AI 助手：隐形 HUD 实时转写答疑 + 点击式视觉教程引导**
 

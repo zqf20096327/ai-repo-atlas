@@ -1,6 +1,6 @@
 # t8y2/dbx
 
-⭐ 33,110 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
+⭐ 33,161 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
 
 **面向开发者/DBA的轻量级跨平台数据库管理客户端**
 

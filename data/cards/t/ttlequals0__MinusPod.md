@@ -1,6 +1,6 @@
 # ttlequals0/MinusPod
 
-⭐ 620 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
+⭐ 622 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
 
 **自托管播客/YouTube 服务器：播放前移除广告**
 

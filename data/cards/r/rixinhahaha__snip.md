@@ -1,6 +1,6 @@
 # rixinhahaha/snip
 
-⭐ 356 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/rixinhahaha/snip) · [官网](https://snipit.dev) · 个人维护
+⭐ 357 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/rixinhahaha/snip) · [官网](https://snipit.dev) · 个人维护
 
 **截图标注工具，兼作 AI 编程代理的可视化输出与审核层**
 

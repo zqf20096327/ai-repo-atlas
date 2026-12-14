@@ -1,6 +1,6 @@
 # happy-momo/neo4j-kg-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/happy-momo/neo4j-kg-mcp) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/happy-momo/neo4j-kg-mcp) · 个人维护 · 中文 README
 
 **面向 AI agent 的 Neo4j 知识图谱抽取 MCP 服务器**
 

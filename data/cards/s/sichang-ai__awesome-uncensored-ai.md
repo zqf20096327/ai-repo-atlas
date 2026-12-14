@@ -1,6 +1,6 @@
 # sichang-ai/awesome-uncensored-ai
 
-⭐ 69 · CC-BY-SA-4.0 · 推送 2026-10-15 · [GitHub](https://github.com/sichang-ai/awesome-uncensored-ai) · [官网](https://sichang.xyz) · 组织维护 · 中文 README
+⭐ 70 · CC-BY-SA-4.0 · 推送 2026-10-15 · [GitHub](https://github.com/sichang-ai/awesome-uncensored-ai) · [官网](https://sichang.xyz) · 组织维护 · 中文 README
 
 **中文视角的无审查 AI 平台横评与本地部署指南清单**
 

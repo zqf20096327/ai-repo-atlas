@@ -1,6 +1,6 @@
 # Zero-2X/ScriptWorkbench
 
-⭐ 4 · 推送 2026-12-04 · [GitHub](https://github.com/Zero-2X/ScriptWorkbench) · [官网](https://bianju.webaiproxy.top/) · 组织维护 · 中文 README
+⭐ 5 · 推送 2026-12-04 · [GitHub](https://github.com/Zero-2X/ScriptWorkbench) · [官网](https://bianju.webaiproxy.top/) · 组织维护 · 中文 README
 
 **短剧编剧团队的 AI 编剧 SaaS：拆剧、本土化改编到成稿交付**
 

@@ -1,6 +1,6 @@
 # SD-inst/cozyui
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护
 
 **ComfyUI 的前端界面：更简便地生成 AI 图像/视频/音频**
 

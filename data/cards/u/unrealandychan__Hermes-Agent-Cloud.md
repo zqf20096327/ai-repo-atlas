@@ -1,6 +1,6 @@
 # unrealandychan/Hermes-Agent-Cloud
 
-⭐ 31 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/unrealandychan/Hermes-Agent-Cloud) · [官网](https://hermes-easy-deploy.vercel.app) · 个人维护
+⭐ 30 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/unrealandychan/Hermes-Agent-Cloud) · [官网](https://hermes-easy-deploy.vercel.app) · 个人维护
 
 **一条命令将 Hermes Agent 部署到 AWS/Azure/GCP 的 CLI 工具**
 

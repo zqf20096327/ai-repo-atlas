@@ -1,6 +1,6 @@
 # NVIDIA/cosmos
 
-⭐ 12,607 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
+⭐ 12,611 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
 
 **物理 AI 开发者的世界模型平台：生成、推理、仿真与策略**
 

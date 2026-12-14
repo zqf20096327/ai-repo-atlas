@@ -1,6 +1,6 @@
 # brandokoch/attention-is-all-you-need-paper
 
-⭐ 255 · Jupyter Notebook · MIT · 推送 2026-08-05 · [GitHub](https://github.com/brandokoch/attention-is-all-you-need-paper) · 个人维护
+⭐ 256 · Jupyter Notebook · MIT · 推送 2026-08-05 · [GitHub](https://github.com/brandokoch/attention-is-all-you-need-paper) · 个人维护
 
 **Transformer 原论文的 PyTorch 从零实现，供学习机器翻译**
 

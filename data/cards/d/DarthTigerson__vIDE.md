@@ -1,6 +1,6 @@
 # DarthTigerson/vIDE
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/DarthTigerson/vIDE) · [官网](https://vsuite.tech/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DarthTigerson/vIDE) · [官网](https://vsuite.tech/) · 个人维护
 
 **面向终端 AI 编码代理的 Electron 桌面 IDE，支持本地模型**
 

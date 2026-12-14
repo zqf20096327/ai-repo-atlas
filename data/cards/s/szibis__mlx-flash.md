@@ -1,6 +1,6 @@
 # szibis/mlx-flash
 
-⭐ 14 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/szibis/mlx-flash) · [官网](https://github.com/szibis/MLX-Flash-compress) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/szibis/mlx-flash) · [官网](https://github.com/szibis/MLX-Flash-compress) · 个人维护 · 中文 README
 
 **让 Apple Silicon Mac 运行超出内存大小的 AI 模型的推理运行时**
 

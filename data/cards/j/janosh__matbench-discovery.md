@@ -1,6 +1,6 @@
 # janosh/matbench-discovery
 
-⭐ 266 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
+⭐ 266 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
 
 **评估 ML 模型高通量材料发现能力的交互式排行榜**
 

@@ -1,6 +1,6 @@
 # EvoLinkAI/awesome-happywan-video-use-cases
 
-⭐ 11 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EvoLinkAI/awesome-happywan-video-use-cases) · [官网](https://evolink.ai/happy-wan) · 组织维护
+⭐ 12 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EvoLinkAI/awesome-happywan-video-use-cases) · [官网](https://evolink.ai/happy-wan) · 组织维护
 
 **HappyWan 视频生成模型的创作者用例合集（101 例）**
 

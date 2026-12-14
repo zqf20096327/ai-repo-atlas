@@ -1,6 +1,6 @@
 # seehiong/pdfusion
 
-⭐ 69 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/seehiong/pdfusion) · [官网](https://seahill.studio/projects/pdfusion) · 个人维护
+⭐ 67 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/seehiong/pdfusion) · [官网](https://seahill.studio/projects/pdfusion) · 个人维护
 
 **浏览器内 PDF 解析与 Markdown 转换工具（BYOK 视觉 OCR）**
 

@@ -1,6 +1,6 @@
 # collabdoor/road-anomaly-detection
 
-⭐ 27 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/collabdoor/road-anomaly-detection) · [官网](https://road-anomaly-detection.streamlit.app/) · 组织维护
+⭐ 26 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/collabdoor/road-anomaly-detection) · [官网](https://road-anomaly-detection.streamlit.app/) · 组织维护
 
 **用自训练 YOLOv8 模型检测路面裂缝、坑洼与颠簸**
 

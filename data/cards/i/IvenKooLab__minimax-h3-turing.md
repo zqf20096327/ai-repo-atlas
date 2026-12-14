@@ -1,6 +1,6 @@
 # IvenKooLab/minimax-h3-turing
 
-⭐ 32 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 个人维护 · 中文 README
 
 **在 2080Ti 22G 上本地运行 MiniMax H3 视频生成的实测手册**
 

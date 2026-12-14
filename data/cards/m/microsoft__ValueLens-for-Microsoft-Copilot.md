@@ -1,6 +1,6 @@
 # microsoft/ValueLens-for-Microsoft-Copilot
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/ValueLens-for-Microsoft-Copilot) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/ValueLens-for-Microsoft-Copilot) · 组织维护
 
 **度量 Microsoft 365 Copilot 与 agent 使用价值的 Power BI 模板**
 

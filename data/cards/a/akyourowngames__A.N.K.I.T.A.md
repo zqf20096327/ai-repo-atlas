@@ -1,6 +1,6 @@
 # akyourowngames/A.N.K.I.T.A
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/akyourowngames/A.N.K.I.T.A) · [官网](https://ankita-sable.vercel.app) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/akyourowngames/A.N.K.I.T.A) · [官网](https://ankita-sable.vercel.app) · 个人维护
 
 **开源桌面个人 AI 助手：Electron 应用+浮动伴侣+终端 CLI**
 

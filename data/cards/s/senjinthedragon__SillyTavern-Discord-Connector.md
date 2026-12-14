@@ -1,6 +1,6 @@
 # senjinthedragon/SillyTavern-Discord-Connector
 
-⭐ 21 · JavaScript · AGPL-3.0 · 推送 2026-05-30 · [GitHub](https://github.com/senjinthedragon/SillyTavern-Discord-Connector) · 个人维护
+⭐ 22 · JavaScript · AGPL-3.0 · 推送 2026-05-30 · [GitHub](https://github.com/senjinthedragon/SillyTavern-Discord-Connector) · 个人维护
 
 **将 SillyTavern 角色接入 Discord 实时角色扮演的桥接扩展**
 

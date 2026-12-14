@@ -1,6 +1,6 @@
 # nicedreamzapp/browser-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
 
 **本地浏览器 AI 代理与共享浏览器安全代理（Apple Silicon/MLX）**
 

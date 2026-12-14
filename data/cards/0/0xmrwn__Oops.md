@@ -1,6 +1,6 @@
 # 0xmrwn/Oops
 
-⭐ 3 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmrwn/Oops) · [官网](https://0xmrwn.github.io/Oops/) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/0xmrwn/Oops) · [官网](https://0xmrwn.github.io/Oops/) · 个人维护
 
 **macOS 菜单栏应用：在任意 App 内用 LLM 修正、听写、改写文本**
 

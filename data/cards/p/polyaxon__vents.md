@@ -1,6 +1,6 @@
 # polyaxon/vents
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/polyaxon/vents) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/polyaxon/vents) · 组织维护
 
 **开源的连接目录、集成与告警通知库**
 

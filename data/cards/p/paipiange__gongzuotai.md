@@ -1,6 +1,6 @@
 # paipiange/gongzuotai
 
-⭐ 217 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/paipiange/gongzuotai) · 个人维护 · 中文 README
+⭐ 233 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/paipiange/gongzuotai) · 个人维护 · 中文 README
 
 **内容创作者的多平台 AI 文案配图视频工作台**
 

@@ -1,6 +1,6 @@
 # rmstools/Multinode-Flux2-Klein-for-ComfyUI
 
-⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/rmstools/Multinode-Flux2-Klein-for-ComfyUI) · 组织维护
+⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rmstools/Multinode-Flux2-Klein-for-ComfyUI) · 组织维护
 
 **ComfyUI 单节点工作区：FLUX.2 Klein 图像生成、编辑与合成**
 

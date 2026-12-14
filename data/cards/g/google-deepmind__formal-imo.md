@@ -1,6 +1,6 @@
 # google-deepmind/formal-imo
 
-⭐ 38 · Lean · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/google-deepmind/formal-imo) · 组织维护
+⭐ 39 · Lean · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/google-deepmind/formal-imo) · 组织维护
 
 **Google DeepMind 的 IMO 题目 Lean 形式化基准数据集**
 

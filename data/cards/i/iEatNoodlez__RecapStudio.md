@@ -1,6 +1,6 @@
 # iEatNoodlez/RecapStudio
 
-⭐ 5 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/iEatNoodlez/RecapStudio) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/iEatNoodlez/RecapStudio) · 个人维护
 
 **在本机把漫画/条漫自动转成带旁白解说的回顾视频**
 

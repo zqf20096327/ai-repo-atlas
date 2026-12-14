@@ -1,6 +1,6 @@
 # liunian-Jay/Awesome-RAG
 
-⭐ 523 · 推送 2026-12-11 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
+⭐ 523 · 推送 2026-12-13 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
 
 **RAG 研究进展的论文清单：按月整理 LLM 检索增强生成文献**
 

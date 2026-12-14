@@ -1,6 +1,6 @@
 # sungeuns/foundation-model-engineering
 
-⭐ 26 · MDX · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sungeuns/foundation-model-engineering) · [官网](https://sungeuns.github.io/foundation-model-engineering/) · 个人维护
+⭐ 26 · MDX · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sungeuns/foundation-model-engineering) · [官网](https://sungeuns.github.io/foundation-model-engineering/) · 个人维护
 
 **免费中英韩基础模型工程教材，含 CPU PyTorch 实验**
 

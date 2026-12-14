@@ -1,6 +1,6 @@
 # PlagueKind/ComfyUI-PlagueKind-Nodes
 
-⭐ 233 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes) · 个人维护
+⭐ 234 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes) · 个人维护
 
 **为 ComfyUI 提供 MiniMax H3 视频工作流与图像/遮罩处理的自定义节点包**
 

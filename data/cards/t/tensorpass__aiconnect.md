@@ -1,6 +1,6 @@
 # tensorpass/aiconnect
 
-⭐ 188 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
+⭐ 216 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
 **给网站接入访客自有 AI 账号驱动的聊天/搜索的 SDK**
 

@@ -1,6 +1,6 @@
 # leofan90/Awesome-World-Models
 
-⭐ 2,074 · Python · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/leofan90/Awesome-World-Models) · 个人维护
+⭐ 2,075 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/leofan90/Awesome-World-Models) · 个人维护
 
 **世界模型论文清单：覆盖视频生成、具身智能与自动驾驶**
 

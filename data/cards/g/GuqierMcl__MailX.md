@@ -1,6 +1,6 @@
 # GuqierMcl/MailX
 
-⭐ 308 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 组织维护 · 中文 README
+⭐ 314 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 组织维护 · 中文 README
 
 **本地优先的 AI 原生桌面邮件客户端：统一收件箱与 AI 助手**
 

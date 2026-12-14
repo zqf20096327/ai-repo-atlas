@@ -1,6 +1,6 @@
 # Celaris-dev1/Argo
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Celaris-dev1/Argo) · [官网](https://argoai.top) · 组织维护 · 中文 README
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Celaris-dev1/Argo) · [官网](https://argoai.top) · 组织维护 · 中文 README
 
 **可自托管的持久化 AI 智能体，自带可操作的计算机环境**
 

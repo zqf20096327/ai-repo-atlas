@@ -1,6 +1,6 @@
 # blueokanna/Crabforge
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/blueokanna/Crabforge) · 个人维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/blueokanna/Crabforge) · 个人维护 · 中文 README
 
 **本地 LLM 网关：统一端点、多供应商路由与故障转移**
 

@@ -1,6 +1,6 @@
 # AntonotnaWang/NaviAirway
 
-⭐ 68 · Jupyter Notebook · MIT · 推送 2026-08-12 · [GitHub](https://github.com/AntonotnaWang/NaviAirway) · 个人维护
+⭐ 69 · Jupyter Notebook · MIT · 推送 2026-08-12 · [GitHub](https://github.com/AntonotnaWang/NaviAirway) · 个人维护
 
 **胸部 CT 气管树分割管线：细支气管敏感损失与迭代训练**
 

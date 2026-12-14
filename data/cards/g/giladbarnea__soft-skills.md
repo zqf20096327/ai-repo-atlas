@@ -1,6 +1,6 @@
 # giladbarnea/soft-skills
 
-⭐ 10 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/giladbarnea/soft-skills) · 个人维护
+⭐ 11 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/giladbarnea/soft-skills) · 个人维护
 
 **教 AI 编码代理如何汇报、委派与长期协作的 Markdown 技能包**
 

@@ -1,6 +1,6 @@
 # Sam-2610/LocalText2SQL
 
-⭐ 4 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Sam-2610/LocalText2SQL) · [官网](https://huggingface.co/Sam-2610/Llama-3.2-3B-Text2SQL-QLoRA) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Sam-2610/LocalText2SQL) · [官网](https://huggingface.co/Sam-2610/Llama-3.2-3B-Text2SQL-QLoRA) · 个人维护
 
 **QLoRA 微调 Llama-3.2-3B 做 text-to-SQL 的项目**
 

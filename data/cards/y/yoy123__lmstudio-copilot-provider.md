@@ -1,6 +1,6 @@
 # yoy123/lmstudio-copilot-provider
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/yoy123/lmstudio-copilot-provider) · [官网](https://github.com/yoy123/lmstudio-copilot-provider#readme) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yoy123/lmstudio-copilot-provider) · [官网](https://github.com/yoy123/lmstudio-copilot-provider#readme) · 个人维护
 
 **让 VS Code Copilot Chat 使用本地 LM Studio 模型的扩展**
 

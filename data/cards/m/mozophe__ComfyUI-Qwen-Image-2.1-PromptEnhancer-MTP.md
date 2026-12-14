@@ -1,6 +1,6 @@
 # mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP
 
-⭐ 32 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP) · 个人维护
 
 **ComfyUI 节点：Qwen-Image 2.1 官方提示词增强器**
 

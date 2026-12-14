@@ -1,6 +1,6 @@
 # bhimrazy/receipt-ocr
 
-⭐ 772 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bhimrazy/receipt-ocr) · [官网](https://receipt-ocr.bhimraj.com.np/?utm_source=github&utm_medium=referral&utm_campaign=receipt-ocr-oss) · 个人维护
+⭐ 772 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bhimrazy/receipt-ocr) · [官网](https://receipt-ocr.bhimraj.com.np/?utm_source=github&utm_medium=referral&utm_campaign=receipt-ocr-oss) · 个人维护
 
 **开发者用视觉 LLM 将收据照片转结构化 JSON 的库/CLI/API**
 

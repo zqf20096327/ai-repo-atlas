@@ -1,6 +1,6 @@
 # microsoft/mcp-on-windows-samples
 
-⭐ 30 · JavaScript · MIT · 推送 2026-06-19 · [GitHub](https://github.com/microsoft/mcp-on-windows-samples) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-06-19 · [GitHub](https://github.com/microsoft/mcp-on-windows-samples) · 组织维护
 
 **Windows 上 MCP 服务器/客户端/主机的示例集合**
 

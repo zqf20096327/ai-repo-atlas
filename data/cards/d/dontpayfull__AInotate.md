@@ -1,6 +1,6 @@
 # dontpayfull/AInotate
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/dontpayfull/AInotate) · [官网](https://www.dontpayfull.com/labs/ainotate/) · 组织维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/dontpayfull/AInotate) · [官网](https://www.dontpayfull.com/labs/ainotate/) · 组织维护
 
 **给 AI agent 用的截图标注工具：把操作步骤画在图上**
 

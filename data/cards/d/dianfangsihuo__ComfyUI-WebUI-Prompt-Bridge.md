@@ -1,6 +1,6 @@
 # dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge
 
-⭐ 63 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · [官网](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · 个人维护 · 中文 README
+⭐ 62 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · [官网](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的 WebUI 式提示词编辑工作台**
 

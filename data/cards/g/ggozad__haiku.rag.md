@@ -1,6 +1,6 @@
 # ggozad/haiku.rag
 
-⭐ 683 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ggozad/haiku.rag) · [官网](https://ggozad.github.io/haiku.rag/) · 个人维护
+⭐ 684 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ggozad/haiku.rag) · [官网](https://ggozad.github.io/haiku.rag/) · 个人维护
 
 **本地/自托管文档的 agentic RAG 问答库，带引用**
 

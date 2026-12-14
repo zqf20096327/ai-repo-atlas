@@ -1,6 +1,6 @@
 # olivia0401/battery-disassembly-llm-planning
 
-⭐ 11 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/olivia0401/battery-disassembly-llm-planning) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/olivia0401/battery-disassembly-llm-planning) · 个人维护
 
 **科研仓库：LLM 生成电池拆解机器人 ROS 2 动作及评估**
 

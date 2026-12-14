@@ -1,6 +1,6 @@
 # mw00/project-maya
 
-⭐ 3,896 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
+⭐ 3,954 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
 
 **在自有 GPU 上本地运行大型开源 LLM 并提供兼容 API**
 

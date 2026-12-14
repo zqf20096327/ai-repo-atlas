@@ -1,6 +1,6 @@
 # Nikhil210206/FitYou
 
-⭐ 19 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Nikhil210206/FitYou) · [官网](https://fit-you-six.vercel.app/) · 个人维护
+⭐ 18 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Nikhil210206/FitYou) · [官网](https://fit-you-six.vercel.app/) · 个人维护
 
 **面向健身用户的 AI 个性化训练与饮食计划网站**
 

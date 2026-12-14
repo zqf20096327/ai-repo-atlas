@@ -1,6 +1,6 @@
 # jieyefriic/rp-engine
 
-⭐ 1,205 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/jieyefriic/rp-engine) · [官网](https://crates.io/crates/riceprompt-engine) · 个人维护 · 中文 README
+⭐ 1,205 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/jieyefriic/rp-engine) · [官网](https://crates.io/crates/riceprompt-engine) · 个人维护 · 中文 README
 
 **Rust 编写的 YAML agent 工作流执行引擎**
 

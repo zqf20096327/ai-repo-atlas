@@ -1,6 +1,6 @@
 # ferrumclaudepilgrim/claude-code-android
 
-⭐ 410 · Shell · MIT · 推送 2026-10-26 · [GitHub](https://github.com/ferrumclaudepilgrim/claude-code-android) · [官网](https://ferrumclaudepilgrim.com) · 个人维护
+⭐ 412 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ferrumclaudepilgrim/claude-code-android) · [官网](https://ferrumclaudepilgrim.com) · 个人维护
 
 **在 Android 手机上经 Termux/AVF 本地运行 Claude Code 的安装器**
 

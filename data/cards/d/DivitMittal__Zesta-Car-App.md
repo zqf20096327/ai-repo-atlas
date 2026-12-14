@@ -1,6 +1,6 @@
 # DivitMittal/Zesta-Car-App
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DivitMittal/Zesta-Car-App) · [官网](https://deepwiki.com/DivitMittal/Zesta-Car-App) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DivitMittal/Zesta-Car-App) · [官网](https://deepwiki.com/DivitMittal/Zesta-Car-App) · 个人维护
 
 **跨平台车牌识别应用：拍照即得车辆相关信息**
 

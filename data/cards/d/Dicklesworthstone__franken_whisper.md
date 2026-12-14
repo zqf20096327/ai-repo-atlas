@@ -1,6 +1,6 @@
 # Dicklesworthstone/franken_whisper
 
-⭐ 99 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
+⭐ 99 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
 **Agent-first Rust 语音识别栈：统一接口运行多 Whisper 后端并产出转录**
 

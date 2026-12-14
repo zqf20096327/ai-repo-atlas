@@ -1,6 +1,6 @@
 # KaranocaVe/magpie-fingerprint
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KaranocaVe/magpie-fingerprint) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KaranocaVe/magpie-fingerprint) · 个人维护 · 中文 README
 
 **Magpie 内的模型指纹诊断插件：排查疑似模型替换**
 

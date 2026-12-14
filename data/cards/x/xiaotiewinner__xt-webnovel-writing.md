@@ -1,6 +1,6 @@
 # xiaotiewinner/xt-webnovel-writing
 
-⭐ 26 · TypeScript · 推送 2026-04-30 · [GitHub](https://github.com/xiaotiewinner/xt-webnovel-writing) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · 推送 2026-04-30 · [GitHub](https://github.com/xiaotiewinner/xt-webnovel-writing) · 个人维护 · 中文 README
 
 **中文网文写作 agent skill：从拆解参考到长篇连载的流水线**
 

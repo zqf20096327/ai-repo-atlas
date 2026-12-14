@@ -1,6 +1,6 @@
 # lycorp-jp/awx-mcp
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lycorp-jp/awx-mcp) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lycorp-jp/awx-mcp) · 组织维护
 
 **连接 AI 助手与 AWX 自动化平台的 MCP 服务器**
 

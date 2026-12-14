@@ -1,6 +1,6 @@
 # hodgesmr/calgacus-mlx
 
-⭐ 47 · Python · BSD-3-Clause · 推送 2026-07-01 · [GitHub](https://github.com/hodgesmr/calgacus-mlx) · 个人维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-07-01 · [GitHub](https://github.com/hodgesmr/calgacus-mlx) · 个人维护
 
 **在普通文本中无损隐藏秘密消息的 LLM 隐写术 CLI**
 

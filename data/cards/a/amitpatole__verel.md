@@ -1,6 +1,6 @@
 # amitpatole/verel
 
-⭐ 13 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/amitpatole/verel) · [官网](https://huggingface.co/spaces/amitpatole/verel) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/amitpatole/verel) · [官网](https://huggingface.co/spaces/amitpatole/verel) · 个人维护
 
 **以评分裁决为门槛的 agent 框架：动作须经验证才算完成**
 

@@ -1,6 +1,6 @@
 # unslothai/notebooks
 
-⭐ 5,920 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/unslothai/notebooks) · [官网](https://unsloth.ai/docs) · 组织维护
+⭐ 5,927 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/unslothai/notebooks) · [官网](https://unsloth.ai/docs) · 组织维护
 
 **250+ 按模型分类的微调与强化学习 Colab 笔记本合集**
 

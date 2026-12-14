@@ -1,6 +1,6 @@
 # mekedron/ClipSlop
 
-⭐ 41 · Swift · MIT · 推送 2026-07-28 · [GitHub](https://github.com/mekedron/ClipSlop) · [官网](https://mekedron.github.io/ClipSlop/) · 个人维护
+⭐ 42 · Swift · MIT · 推送 2026-07-28 · [GitHub](https://github.com/mekedron/ClipSlop) · [官网](https://mekedron.github.io/ClipSlop/) · 个人维护
 
 **macOS 全局快捷键 AI 文本改写工具：选中文本一键修语法/翻译/排版**
 

@@ -1,6 +1,6 @@
 # KiWi233333/JiwuChat
 
-⭐ 753 · Vue · AGPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/KiWi233333/JiwuChat) · [官网](https://blog.jiwuchat.top) · 个人维护 · 中文 README
+⭐ 754 · Vue · AGPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/KiWi233333/JiwuChat) · [官网](https://blog.jiwuchat.top) · 个人维护 · 中文 README
 
 **带 AI 助手的多平台轻量即时聊天应用**
 

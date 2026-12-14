@@ -1,6 +1,6 @@
 # mpiton/tauri-pilot
 
-⭐ 90 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mpiton/tauri-pilot) · 个人维护
+⭐ 91 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mpiton/tauri-pilot) · 个人维护
 
 **面向 AI 代理的 Tauri v2 应用交互式测试 CLI**
 

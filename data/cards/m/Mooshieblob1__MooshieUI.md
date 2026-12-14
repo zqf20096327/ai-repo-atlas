@@ -1,6 +1,6 @@
 # Mooshieblob1/MooshieUI
 
-⭐ 239 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Mooshieblob1/MooshieUI) · [官网](https://mooshieui.com) · 个人维护
+⭐ 239 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Mooshieblob1/MooshieUI) · [官网](https://mooshieui.com) · 个人维护
 
 **面向新手的 ComfyUI 图形界面：生成图像/视频/音乐/3D**
 

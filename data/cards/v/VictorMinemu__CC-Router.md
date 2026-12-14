@@ -1,6 +1,6 @@
 # VictorMinemu/CC-Router
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/VictorMinemu/CC-Router) · [官网](https://www.npmjs.com/package/ai-cc-router) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/VictorMinemu/CC-Router) · [官网](https://www.npmjs.com/package/ai-cc-router) · 个人维护
 
 **多账号轮询代理网关：把 Claude/ChatGPT 订阅聚合为 OpenAI 兼容 API**
 

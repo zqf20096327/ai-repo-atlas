@@ -1,6 +1,6 @@
 # DIYgod/pinky
 
-⭐ 3,392 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
+⭐ 3,425 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
 **让 AI agent 经人在回路操控 iPhone/Android 手机的 MCP 工具**
 

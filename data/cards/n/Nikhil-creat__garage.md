@@ -1,6 +1,6 @@
 # Nikhil-creat/garage
 
-⭐ 4 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nikhil-creat/garage) · [官网](https://garage-backend-mauve.vercel.app) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nikhil-creat/garage) · [官网](https://garage-backend-mauve.vercel.app) · 个人维护
 
 **浏览器 3D 驾驶模拟游戏，接入 AI 教练与视觉扫描**
 

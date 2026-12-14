@@ -1,6 +1,6 @@
 # inmve/agentic-coding-practices
 
-⭐ 356 · 推送 2026-12-12 · [GitHub](https://github.com/inmve/agentic-coding-practices) · [官网](https://inmve.github.io/agentic-coding-practices/) · 个人维护
+⭐ 356 · 推送 2026-12-13 · [GitHub](https://github.com/inmve/agentic-coding-practices) · [官网](https://inmve.github.io/agentic-coding-practices/) · 个人维护
 
 **面向用 AI agent 写代码的开发者的实践策展清单**
 

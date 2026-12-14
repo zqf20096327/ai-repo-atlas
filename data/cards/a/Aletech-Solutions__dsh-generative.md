@@ -1,6 +1,6 @@
 # Aletech-Solutions/dsh-generative
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Aletech-Solutions/dsh-generative) · 组织维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Aletech-Solutions/dsh-generative) · 组织维护
 
 **dsh 网页界面的本地生成工作室：图像/视频/音乐/语音/3D 全走自建 ComfyUI**
 

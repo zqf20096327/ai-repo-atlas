@@ -1,6 +1,6 @@
 # rares9301/anomaly-detection
 
-⭐ 162 · MATLAB · MIT · 推送 2026-05-15 · [GitHub](https://github.com/rares9301/anomaly-detection) · [官网](http://raresbyte.com/anomaly-detection/) · 个人维护
+⭐ 161 · MATLAB · MIT · 推送 2026-05-15 · [GitHub](https://github.com/rares9301/anomaly-detection) · [官网](http://raresbyte.com/anomaly-detection/) · 个人维护
 
 **学生课程项目：核回归与异常检测算法实现**
 

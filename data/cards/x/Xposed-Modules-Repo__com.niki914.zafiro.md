@@ -1,6 +1,6 @@
 # Xposed-Modules-Repo/com.niki914.zafiro
 
-⭐ 175 · 推送 2026-11-22 · [GitHub](https://github.com/Xposed-Modules-Repo/com.niki914.zafiro) · 个人维护 · 中文 README
+⭐ 174 · 推送 2026-12-13 · [GitHub](https://github.com/Xposed-Modules-Repo/com.niki914.zafiro) · 个人维护 · 中文 README
 
 **Android 原生 Agent：读屏控机、跨应用完成任务**
 

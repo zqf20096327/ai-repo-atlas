@@ -1,6 +1,6 @@
 # PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits
 
-⭐ 154 · Jupyter Notebook · 推送 2026-11-17 · [GitHub](https://github.com/PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits) · [官网](https://www.packtpub.com/eu/data/hands-on-machine-learning-with-scikit-learn) · 组织维护
+⭐ 154 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits) · [官网](https://www.packtpub.com/eu/data/hands-on-machine-learning-with-scikit-learn) · 组织维护
 
 **机器学习书籍配套代码库：scikit-learn 实战示例**
 

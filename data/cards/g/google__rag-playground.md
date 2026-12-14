@@ -1,6 +1,6 @@
 # google/rag-playground
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google/rag-playground) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google/rag-playground) · 组织维护
 
 **在自有数据上对比实验 RAG 检索方法与 LLM 的平台**
 

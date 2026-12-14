@@ -1,6 +1,6 @@
 # astaxie/TokenHub
 
-⭐ 1,476 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
+⭐ 1,479 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
 
 **给企业提供统一 AI 模型接入与用量治理的私有网关**
 

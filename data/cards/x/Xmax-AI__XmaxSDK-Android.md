@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Android
 
-⭐ 79 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Android) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 81 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Android) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **Android 实时交互视频生成 SDK：接入 Xmax 模型**
 

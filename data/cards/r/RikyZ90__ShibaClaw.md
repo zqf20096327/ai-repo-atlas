@@ -1,6 +1,6 @@
 # RikyZ90/ShibaClaw
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/RikyZ90/ShibaClaw) · [官网](https://rikyz90.github.io/ShibaClaw/) · 个人维护 · 中文 README
+⭐ 85 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/RikyZ90/ShibaClaw) · [官网](https://rikyz90.github.io/ShibaClaw/) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：WebUI、记忆、工具、MCP 与自动化**
 

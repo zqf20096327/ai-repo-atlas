@@ -1,6 +1,6 @@
 # OptiGTO/ForceLookupAI
 
-⭐ 3 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OptiGTO/ForceLookupAI) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OptiGTO/ForceLookupAI) · 个人维护
 
 **把 macOS Force Click 变成由本地 AI CLI 支持的即时查询弹窗**
 

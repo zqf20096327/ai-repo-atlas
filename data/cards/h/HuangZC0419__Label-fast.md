@@ -1,6 +1,6 @@
 # HuangZC0419/Label-fast
 
-⭐ 730 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HuangZC0419/Label-fast) · 个人维护 · 中文 README
+⭐ 731 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HuangZC0419/Label-fast) · 个人维护 · 中文 README
 
 **离线多模态数据标注平台：文本/图像/PDF 与 LLM 语料标注**
 

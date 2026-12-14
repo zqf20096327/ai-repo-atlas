@@ -1,6 +1,6 @@
 # pscly/dsh-api
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://github.com/pscly/dsh-api) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://github.com/pscly/dsh-api) · 个人维护 · 中文 README
 
 **DSH 插件：一次登录把 New API 中转站接入为本地模型入口**
 

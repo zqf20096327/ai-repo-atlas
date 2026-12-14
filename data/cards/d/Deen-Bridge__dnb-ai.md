@@ -1,6 +1,6 @@
 # Deen-Bridge/dnb-ai
 
-⭐ 161 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deen-Bridge/dnb-ai) · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deen-Bridge/dnb-ai) · 组织维护
 
 **为 DeenBridge 平台提供带经文引用校验的伊斯兰知识 AI 问答服务**
 

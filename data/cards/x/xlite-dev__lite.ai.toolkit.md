@@ -1,6 +1,6 @@
 # xlite-dev/lite.ai.toolkit
 
-⭐ 4,454 · C++ · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/xlite-dev/lite.ai.toolkit) · [官网](https://github.com/xlite-dev/lite.ai.toolkit) · 个人维护 · 中文 README
+⭐ 4,452 · C++ · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/xlite-dev/lite.ai.toolkit) · [官网](https://github.com/xlite-dev/lite.ai.toolkit) · 个人维护 · 中文 README
 
 **给 C++ 开发者的 100+ 视觉 AI 模型推理工具包**
 

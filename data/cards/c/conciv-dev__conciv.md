@@ -1,6 +1,6 @@
 # conciv-dev/conciv
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/conciv-dev/conciv) · [官网](https://conciv.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/conciv-dev/conciv) · [官网](https://conciv.dev) · 组织维护
 
 **嵌入运行中应用的 AI 开发代理：聊天、操控页面、跑测试**
 

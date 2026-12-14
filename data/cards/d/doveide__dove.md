@@ -1,6 +1,6 @@
 # doveide/dove
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/doveide/dove) · [官网](https://doveide.com/) · 组织维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/doveide/dove) · [官网](https://doveide.com/) · 组织维护
 
 **内置 agent 团队的原生 Rust 代码编辑器，面向开发者**
 

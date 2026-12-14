@@ -1,6 +1,6 @@
 # jassics/awesome-genai-security
 
-⭐ 94 · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
+⭐ 95 · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
 
 **GenAI/LLM/Agent 安全资源的策展清单**
 

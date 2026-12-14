@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwen_SVG
 
-⭐ 5 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen_SVG) · [官网](https://youtu.be/hKupHv8Cj2Y) · 个人维护
+⭐ 8 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen_SVG) · [官网](https://youtu.be/hKupHv8Cj2Y) · 个人维护
 
 **本地用 Qwen 模型生成含动画与声音的单文件 SVG 图形**
 

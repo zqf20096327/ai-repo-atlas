@@ -1,6 +1,6 @@
 # SungHyunC/video2urdf
 
-⭐ 17 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/SungHyunC/video2urdf) · [官网](https://sunghyunc.github.io/video2urdf/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/SungHyunC/video2urdf) · [官网](https://sunghyunc.github.io/video2urdf/) · 个人维护
 
 **从手机视频生成关节物体测量 URDF/MJDF 模型的工具**
 

@@ -1,6 +1,6 @@
 # reposkein/reposkein
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/reposkein/reposkein) · [官网](https://www.npmjs.com/package/@reposkein/mcp) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/reposkein/reposkein) · [官网](https://www.npmjs.com/package/@reposkein/mcp) · 个人维护
 
 **为 AI 编程 agent 提供代码库代码图谱的本地 MCP 服务**
 

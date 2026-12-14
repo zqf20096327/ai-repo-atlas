@@ -1,6 +1,6 @@
 # zakelfassi/skills-driven-development
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/zakelfassi/skills-driven-development) · [官网](https://skdd.dev) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zakelfassi/skills-driven-development) · [官网](https://skdd.dev) · 个人维护
 
 **让 AI agent 在工作中自创、演化并共享可复用技能的方法学与 CLI**
 

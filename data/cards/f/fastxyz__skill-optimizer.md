@@ -1,6 +1,6 @@
 # fastxyz/skill-optimizer
 
-⭐ 87 · TypeScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/fastxyz/skill-optimizer) · 组织维护
+⭐ 86 · TypeScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/fastxyz/skill-optimizer) · 组织维护
 
 **在 Docker 中对 agent 技能做确定性评测的 CLI 与插件**
 

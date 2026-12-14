@@ -1,6 +1,6 @@
 # lm-webui/lm-webui
 
-⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lm-webui/lm-webui) · [官网](https://lmwebui.com) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lm-webui/lm-webui) · [官网](https://lmwebui.com) · 组织维护
 
 **本地 AI 统一工作台：一站式运行管理模型、运行时与 Agent**
 

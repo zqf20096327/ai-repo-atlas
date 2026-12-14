@@ -1,6 +1,6 @@
 # Madhan230205/token-reducer
 
-⭐ 57 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Madhan230205/token-reducer) · [官网](https://github.com/Madhan230205/token-reducer) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Madhan230205/token-reducer) · [官网](https://github.com/Madhan230205/token-reducer) · 个人维护
 
 **Claude Code 插件：本地压缩代码库上下文以降低 token 消耗**
 

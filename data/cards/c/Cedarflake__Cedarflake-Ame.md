@@ -1,6 +1,6 @@
 # Cedarflake/Cedarflake-Ame
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Cedarflake/Cedarflake-Ame) · 个人维护 · 中文 README
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Cedarflake/Cedarflake-Ame) · 个人维护 · 中文 README
 
 **本地优先的 Windows 照片库：浏览、智能搜索、自动分类与重复清理**
 

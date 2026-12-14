@@ -1,6 +1,6 @@
 # saad-git-007/OmniChat
 
-⭐ 4 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/saad-git-007/OmniChat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 端完全离线的多模态 AI 助手：文本/照片/语音/文档本机处理**
 

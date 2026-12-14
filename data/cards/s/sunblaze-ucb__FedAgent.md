@@ -1,6 +1,6 @@
 # sunblaze-ucb/FedAgent
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/sunblaze-ucb/FedAgent) · [官网](https://fed-agent.github.io) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/sunblaze-ucb/FedAgent) · [官网](https://fed-agent.github.io) · 组织维护
 
 **面向研究者的 LLM agent 联邦强化学习训练库（verl 之上的轻量覆盖层）**
 

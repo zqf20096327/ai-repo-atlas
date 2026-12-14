@@ -1,6 +1,6 @@
 # snyk/agent-scan
 
-⭐ 3,338 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/snyk/agent-scan) · 组织维护
+⭐ 3,340 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/snyk/agent-scan) · 组织维护
 
 **扫描本机 agent 组件的命令行安全工具，检测提示注入等风险**
 

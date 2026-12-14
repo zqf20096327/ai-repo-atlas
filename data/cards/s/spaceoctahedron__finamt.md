@@ -1,6 +1,6 @@
 # spaceoctahedron/finamt
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/spaceoctahedron/finamt) · 个人维护
+⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/spaceoctahedron/finamt) · 个人维护
 
 **本地化处理收据发票并生成德国报税报表的 Python 库**
 

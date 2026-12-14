@@ -1,6 +1,6 @@
 # Proact0/act-operator
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Proact0/act-operator) · [官网](https://www.proact0.org/) · 组织维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Proact0/act-operator) · [官网](https://www.proact0.org/) · 组织维护 · 中文 README
 
 **为 AI 编码代理生成并管理 LangGraph 项目脚手架的开发工具**
 

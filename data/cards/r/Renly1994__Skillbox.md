@@ -1,6 +1,6 @@
 # Renly1994/Skillbox
 
-⭐ 61 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Renly1994/Skillbox) · 个人维护 · 中文 README
+⭐ 62 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Renly1994/Skillbox) · 个人维护 · 中文 README
 
 **为多 AI 编码工具统一管理 Skill 与 MCP 的桌面应用**
 

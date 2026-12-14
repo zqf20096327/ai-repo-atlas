@@ -1,6 +1,6 @@
 # LobsterTrap/lola
 
-⭐ 136 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/LobsterTrap/lola) · [官网](https://getlola.dev/) · 组织维护
+⭐ 138 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/LobsterTrap/lola) · [官网](https://getlola.dev/) · 组织维护
 
 **面向 AI 助手的技能/上下文包管理器，一次编写多处安装**
 

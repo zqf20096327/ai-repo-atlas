@@ -1,6 +1,6 @@
 # onekapisch/easy-write
 
-⭐ 38 · Swift · MIT · 推送 2026-11-13 · [GitHub](https://github.com/onekapisch/easy-write) · [官网](https://www.onekapisch.com/products/easy-write/) · 个人维护
+⭐ 38 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/onekapisch/easy-write) · [官网](https://www.onekapisch.com/products/easy-write/) · 个人维护
 
 **Mac 上免切换应用的原位翻译改写工具，端侧运行无需账号**
 

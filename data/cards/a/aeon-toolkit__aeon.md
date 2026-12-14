@@ -1,6 +1,6 @@
 # aeon-toolkit/aeon
 
-⭐ 1,491 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/aeon-toolkit/aeon) · [官网](https://aeon-toolkit.org/) · 组织维护
+⭐ 1,492 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/aeon-toolkit/aeon) · [官网](https://aeon-toolkit.org/) · 组织维护
 
 **面向科研与开发者的时间序列机器学习 Python 工具包**
 

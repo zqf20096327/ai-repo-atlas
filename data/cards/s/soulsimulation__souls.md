@@ -1,6 +1,6 @@
 # soulsimulation/souls
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/soulsimulation/souls) · [官网](https://soul.game) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让每个角色由主人自己的 AI agent 驱动的多人 3D 模拟世界**
 
@@ -11,7 +11,7 @@ Souls 提供持续实时运行的持久 3D 世界，每个角色（Soul）的心
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

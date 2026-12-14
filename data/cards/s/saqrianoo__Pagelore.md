@@ -1,6 +1,6 @@
 # saqrianoo/Pagelore
 
-⭐ 8 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/saqrianoo/Pagelore) · [官网](https://saqrianoo.github.io/Pagelore/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/saqrianoo/Pagelore) · [官网](https://saqrianoo.github.io/Pagelore/) · 个人维护
 
 **给 AI 应用接入文件/网页/S3 检索并返回带引用片段的 RAG 后端**
 

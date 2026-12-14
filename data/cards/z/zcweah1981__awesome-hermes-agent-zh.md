@@ -1,6 +1,6 @@
 # zcweah1981/awesome-hermes-agent-zh
 
-⭐ 56 · Python · 推送 2026-12-06 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](http://www.hermes-zh.com) · 个人维护 · 中文 README
+⭐ 56 · Python · 推送 2026-12-14 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](http://www.hermes-zh.com) · 个人维护 · 中文 README
 
 **Hermes Agent 的中文实战文档站：上手、国内落地与迁移排障入口**
 

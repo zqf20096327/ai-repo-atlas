@@ -1,6 +1,6 @@
 # caretive-ai/project-careti
 
-⭐ 47 · JavaScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/caretive-ai/project-careti) · [官网](https://careti.ai) · 组织维护
+⭐ 48 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/caretive-ai/project-careti) · [官网](https://careti.ai) · 组织维护
 
 **Cline 兼容的 VS Code AI 编程 agent 扩展，双模式运行**
 

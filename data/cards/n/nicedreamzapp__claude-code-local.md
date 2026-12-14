@@ -1,6 +1,6 @@
 # nicedreamzapp/claude-code-local
 
-⭐ 3,654 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
+⭐ 3,658 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
 **让 Claude Code 在本地模型上继续运行的本地服务与续接工具**
 

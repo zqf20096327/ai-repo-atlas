@@ -1,6 +1,6 @@
 # DeepShah1406/College_RAG_Chatbot
 
-⭐ 15 · Python · MIT · 推送 2025-12-18 · [GitHub](https://github.com/DeepShah1406/College_RAG_Chatbot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向高校知识库的 RAG 聊天机器人，基于院校文档回答提问**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

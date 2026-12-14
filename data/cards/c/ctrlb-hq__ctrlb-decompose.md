@@ -1,6 +1,6 @@
 # ctrlb-hq/ctrlb-decompose
 
-⭐ 306 · Rust · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ctrlb-hq/ctrlb-decompose) · [官网](https://ctrlb.ai/decompose) · 组织维护
+⭐ 307 · Rust · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ctrlb-hq/ctrlb-decompose) · [官网](https://ctrlb.ai/decompose) · 组织维护
 
 **把海量日志压缩为 LLM 可用模式的日志分析 CLI**
 

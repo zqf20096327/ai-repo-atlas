@@ -1,6 +1,6 @@
 # FireBird-Technologies/blog2video
 
-⭐ 121 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/FireBird-Technologies/blog2video) · [官网](https://blog2video.app) · 组织维护
+⭐ 122 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/FireBird-Technologies/blog2video) · [官网](https://blog2video.app) · 组织维护
 
 **把博客文章自动转换为 AI 生成视频的在线工具**
 

@@ -1,6 +1,6 @@
 # winchao110/auto-drama-video
 
-⭐ 18 · Python · 推送 2026-10-25 · [GitHub](https://github.com/winchao110/auto-drama-video) · 个人维护 · 中文 README
+⭐ 20 · Python · 推送 2026-10-25 · [GitHub](https://github.com/winchao110/auto-drama-video) · 个人维护 · 中文 README
 
 **面向短剧创作者的全本地小说转视频生成技能包**
 

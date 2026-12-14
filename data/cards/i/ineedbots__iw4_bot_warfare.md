@@ -1,6 +1,6 @@
 # ineedbots/iw4_bot_warfare
 
-⭐ 191 · GSC · 推送 2026-12-10 · [GitHub](https://github.com/ineedbots/iw4_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
+⭐ 192 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw4_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
 
 **MW2（IW4x）多人游戏加 AI 机器人的 GSC 模组**
 

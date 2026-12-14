@@ -1,6 +1,6 @@
 # ferdinandobons/pockettitan
 
-⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ferdinandobons/pockettitan) · [官网](https://ferdinandobons.github.io/pockettitan/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ferdinandobons/pockettitan) · [官网](https://ferdinandobons.github.io/pockettitan/) · 个人维护
 
 **在 8 GB Apple Silicon Mac 上以流式读取运行 35B 模型的推理引擎**
 

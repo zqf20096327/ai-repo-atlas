@@ -1,6 +1,6 @@
 # dotstell/dotstell
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/dotstell/dotstell) · [官网](https://dotstell.app) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/dotstell/dotstell) · [官网](https://dotstell.app) · 组织维护
 
 **自托管个人知识图谱：笔记/人脉/任务互联并接入 AI**
 

@@ -1,6 +1,6 @@
 # trustabl/trustabl-rulebook
 
-⭐ 70 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/trustabl/trustabl-rulebook) · 组织维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/trustabl/trustabl-rulebook) · 组织维护
 
 **为开发者解析 Agent 可靠性分析器每条规则的威胁模型文档集**
 

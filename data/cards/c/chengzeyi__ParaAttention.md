@@ -1,6 +1,6 @@
 # chengzeyi/ParaAttention
 
-⭐ 436 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/chengzeyi/ParaAttention) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=ParaAttention) · 个人维护
+⭐ 436 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/chengzeyi/ParaAttention) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=ParaAttention) · 个人维护
 
 **为 DiT 扩散模型提供上下文并行与动态缓存的推理加速库**
 

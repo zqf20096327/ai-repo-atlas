@@ -1,6 +1,6 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,408 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
+⭐ 3,420 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
 
 **给开发者的终端 AI 编码代理工作台：编排、审查与记忆一体**
 

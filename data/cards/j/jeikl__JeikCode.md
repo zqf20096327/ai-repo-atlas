@@ -1,6 +1,6 @@
 # jeikl/JeikCode
 
-⭐ 89 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jeikl/JeikCode) · [官网](https://jeikcode.top) · 个人维护 · 中文 README
+⭐ 89 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/jeikl/JeikCode) · [官网](https://jeikcode.top) · 个人维护 · 中文 README
 
 **面向生产级工程的 Rust 跨平台 AI 编程 Agent**
 

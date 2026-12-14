@@ -1,6 +1,6 @@
 # tauadjm/FuturesAI
 
-⭐ 21 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/tauadjm/FuturesAI) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/tauadjm/FuturesAI) · 个人维护 · 中文 README
 
 **LLM 驱动的中国商品期货自动交易与回测系统**
 

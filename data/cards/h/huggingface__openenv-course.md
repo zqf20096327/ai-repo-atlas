@@ -1,6 +1,6 @@
 # huggingface/openenv-course
 
-⭐ 91 · Jupyter Notebook · 推送 2026-03-23 · [GitHub](https://github.com/huggingface/openenv-course) · 组织维护
+⭐ 90 · Jupyter Notebook · 推送 2026-03-23 · [GitHub](https://github.com/huggingface/openenv-course) · 组织维护
 
 **面向 ML 工程师与研究者的 OpenEnv 强化学习环境构建课程（5 模块）**
 

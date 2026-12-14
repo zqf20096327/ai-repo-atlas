@@ -1,6 +1,6 @@
 # Pedal-Intelligence/saypi-userscript
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Pedal-Intelligence/saypi-userscript) · [官网](https://www.saypi.ai/) · 组织维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Pedal-Intelligence/saypi-userscript) · [官网](https://www.saypi.ai/) · 组织维护
 
 **为 Pi/Claude/ChatGPT 添加多语言语音交互的浏览器扩展**
 

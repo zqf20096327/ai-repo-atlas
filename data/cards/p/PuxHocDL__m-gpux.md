@@ -1,6 +1,6 @@
 # PuxHocDL/m-gpux
 
-⭐ 19 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PuxHocDL/m-gpux) · [官网](https://puxhocdl.github.io/m-gpux/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PuxHocDL/m-gpux) · [官网](https://puxhocdl.github.io/m-gpux/) · 个人维护
 
 **Modal GPU 云的 CLI 工作台：开发盒/Jupyter/托管/LLM 服务/计费管理**
 

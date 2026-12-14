@@ -1,6 +1,6 @@
 # mrwadams/stride-gpt
 
-⭐ 1,168 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mrwadams/stride-gpt) · [官网](https://stridegpt.streamlit.app) · 个人维护
+⭐ 1,170 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mrwadams/stride-gpt) · [官网](https://stridegpt.streamlit.app) · 个人维护
 
 **基于 LLM 生成 STRIDE 威胁模型与攻击树的安全工具**
 

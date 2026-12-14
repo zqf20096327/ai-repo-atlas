@@ -1,6 +1,6 @@
 # DDharm007/Orbital-Sentinel
 
-⭐ 5 · Python · 推送 2026-12-08 · [GitHub](https://github.com/DDharm007/Orbital-Sentinel) · 个人维护
+⭐ 6 · Python · 推送 2026-12-08 · [GitHub](https://github.com/DDharm007/Orbital-Sentinel) · 个人维护
 
 **面向研究者的航天器遥测异常检测研究平台**
 

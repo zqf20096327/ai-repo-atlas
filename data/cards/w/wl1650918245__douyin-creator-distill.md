@@ -1,6 +1,6 @@
 # wl1650918245/douyin-creator-distill
 
-⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/wl1650918245/douyin-creator-distill) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/wl1650918245/douyin-creator-distill) · 个人维护 · 中文 README
 
 **本地优先的抖音创作者分析智能体：抓取、转写、爆款拆解与选题**
 

@@ -1,6 +1,6 @@
 # kjarni-ai/kjarni
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
+⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
 
 **给各语言开发者的本地 transformer 推理库，覆盖嵌入/分类/转写等**
 

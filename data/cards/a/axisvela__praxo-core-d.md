@@ -1,6 +1,6 @@
 # axisvela/praxo-core-d
 
-⭐ 4 · D · MIT · 推送 2026-12-12 · [GitHub](https://github.com/axisvela/praxo-core-d) · [官网](https://axisvela.github.io/praxo-core/languages/d/) · 个人维护 · 中文 README
+⭐ 4 · D · MIT · 推送 2026-12-14 · [GitHub](https://github.com/axisvela/praxo-core-d) · [官网](https://axisvela.github.io/praxo-core/languages/d/) · 个人维护 · 中文 README
 
 **为 D 语言开发者提供可嵌入的 AI agent 执行框架**
 

@@ -1,6 +1,6 @@
 # madmicrowave/mobile-agent-control
 
-⭐ 3 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/madmicrowave/mobile-agent-control) · [官网](https://domonk.com) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/madmicrowave/mobile-agent-control) · [官网](https://domonk.com) · 个人维护
 
 **macOS 菜单栏应用：通过 Telegram 远程操控本机 AI 编码代理与 CI/CD**
 

@@ -1,6 +1,6 @@
 # IvenKooLab/loci
 
-⭐ 101 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
 
 **给 AI 编码工具的共享记忆库：混合检索、带引文问答、MCP 接入**
 

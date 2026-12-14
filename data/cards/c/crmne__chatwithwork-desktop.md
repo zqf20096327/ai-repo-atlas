@@ -1,6 +1,6 @@
 # crmne/chatwithwork-desktop
 
-⭐ 12 · Rust · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/crmne/chatwithwork-desktop) · [官网](https://chatwithwork.com) · 组织维护
+⭐ 12 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/crmne/chatwithwork-desktop) · [官网](https://chatwithwork.com) · 组织维护
 
 **让 Chat with Work 的聊天与机器人读写本地文件、跑命令的桌面端**
 

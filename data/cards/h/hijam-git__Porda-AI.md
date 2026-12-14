@@ -1,6 +1,6 @@
 # hijam-git/Porda-AI
 
-⭐ 326 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/hijam-git/Porda-AI) · [官网](https://pordaai.com/) · 个人维护
+⭐ 326 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/hijam-git/Porda-AI) · [官网](https://pordaai.com/) · 个人维护
 
 **面向穆斯林用户的实时屏幕遮挡工具：AI 检测并模糊不当内容**
 

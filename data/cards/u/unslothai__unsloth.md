@@ -1,6 +1,6 @@
 # unslothai/unsloth
 
-⭐ 83,715 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
+⭐ 83,892 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
 
 **本地运行与训练 LLM/扩散模型的桌面应用**
 

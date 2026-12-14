@@ -1,6 +1,6 @@
 # yinxu-xiong/huawei-training-camp-mcp-connector
 
-⭐ 22 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yinxu-xiong/huawei-training-camp-mcp-connector) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yinxu-xiong/huawei-training-camp-mcp-connector) · 个人维护 · 中文 README
 
 **把华为运动健康数据接入 AI 客户端的本地 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # realnaka/alphaloop
 
-⭐ 20 · Shell · MIT · 推送 2026-06-23 · [GitHub](https://github.com/realnaka/alphaloop) · 个人维护 · 中文 README
+⭐ 21 · Shell · MIT · 推送 2026-06-23 · [GitHub](https://github.com/realnaka/alphaloop) · 个人维护 · 中文 README
 
 **装进 AI 助手的人机投研技能套件：AI 查证取数，人做决策**
 

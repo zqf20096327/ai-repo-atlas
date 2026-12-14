@@ -1,6 +1,6 @@
 # AdamBien/lightmetal
 
-⭐ 55 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AdamBien/lightmetal) · 个人维护
+⭐ 55 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AdamBien/lightmetal) · 个人维护
 
 **零依赖 Java 25 单 JAR：在 Apple Silicon 上 GPU 运行 GGUF LLM**
 

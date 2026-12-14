@@ -1,6 +1,6 @@
 # minorcell/mini-claude-code
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/minorcell/mini-claude-code) · [官网](https://minorcell.dev/projects/mini-claude-code) · 个人维护 · 中文 README
+⭐ 72 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/minorcell/mini-claude-code) · [官网](https://minorcell.dev/projects/mini-claude-code) · 个人维护 · 中文 README
 
 **Go 实现的教学向终端 Code Agent（Mini Claude Code）**
 

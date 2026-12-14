@@ -1,6 +1,6 @@
 # MWDLH/ShellSentry-AI
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/MWDLH/ShellSentry-AI) · 组织维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/MWDLH/ShellSentry-AI) · 组织维护 · 中文 README
 
 **恶意代码审计智能体：确定性取证+LLM定性+反证复核**
 

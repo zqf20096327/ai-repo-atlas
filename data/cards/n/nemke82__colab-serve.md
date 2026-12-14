@@ -1,6 +1,6 @@
 # nemke82/colab-serve
 
-⭐ 3 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nemke82/colab-serve) · [官网](https://nemke82.github.io/colab-serve/) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nemke82/colab-serve) · [官网](https://nemke82.github.io/colab-serve/) · 个人维护
 
 **一条命令租用 Colab GPU 并在本地提供 OpenAI/Anthropic 兼容 LLM 端点**
 

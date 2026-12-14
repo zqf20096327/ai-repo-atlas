@@ -1,6 +1,6 @@
 # arklexai/arksim
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/arklexai/arksim) · [官网](https://docs.arklex.ai) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/arklexai/arksim) · [官网](https://docs.arklex.ai) · 组织维护
 
 **在上线前用合成用户多轮对话测试 AI agent 并生成评测报告**
 

@@ -1,6 +1,6 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,517 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
+⭐ 3,521 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
 **面试与会议场景的桌面 AI 助手：实时悬浮回答并生成会议纪要**
 

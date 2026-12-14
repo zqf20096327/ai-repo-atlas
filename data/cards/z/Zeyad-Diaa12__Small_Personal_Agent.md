@@ -1,6 +1,6 @@
 # Zeyad-Diaa12/Small_Personal_Agent
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Zeyad-Diaa12/Small_Personal_Agent) · [官网](https://github.com/Zeyad-Diaa12/Small_Personal_Agent/releases) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Zeyad-Diaa12/Small_Personal_Agent) · [官网](https://github.com/Zeyad-Diaa12/Small_Personal_Agent/releases) · 个人维护
 
 **本地优先的桌面 AI 个人代理，用小模型执行任务与控制电脑**
 

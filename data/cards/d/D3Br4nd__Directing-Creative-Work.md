@@ -1,6 +1,6 @@
 # D3Br4nd/Directing-Creative-Work
 
-⭐ 5 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/D3Br4nd/Directing-Creative-Work) · [官网](https://www.debrandstudio.it) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/D3Br4nd/Directing-Creative-Work) · [官网](https://www.debrandstudio.it) · 个人维护
 
 **让 AI agent 在创意文案中主动选择创作方向的技能**
 

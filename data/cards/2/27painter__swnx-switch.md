@@ -1,6 +1,6 @@
 # 27painter/swnx-switch
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/27painter/swnx-switch) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/27painter/swnx-switch) · 个人维护 · 中文 README
 
 **让 AI 读取与互转 SolidWorks/NX 零件并做公差校验**
 

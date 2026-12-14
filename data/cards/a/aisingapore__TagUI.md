@@ -1,6 +1,6 @@
 # aisingapore/TagUI
 
-⭐ 6,353 · PHP · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/aisingapore/TagUI) · 组织维护 · 中文 README
+⭐ 6,352 · PHP · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/aisingapore/TagUI) · 组织维护 · 中文 README
 
 **开源 RPA 工具：用简单流程语言自动化网页/桌面/命令行任务**
 

@@ -1,6 +1,6 @@
 # ersilia-os/zaira-chem-v1
 
-⭐ 48 · Python · GPL-3.0 · 推送 2026-07-07 · [GitHub](https://github.com/ersilia-os/zaira-chem-v1) · 组织维护
+⭐ 47 · Python · GPL-3.0 · 推送 2026-07-07 · [GitHub](https://github.com/ersilia-os/zaira-chem-v1) · 组织维护
 
 **化学结构的自动机器学习 (Q)SAR 建模库（已归档版本）**
 

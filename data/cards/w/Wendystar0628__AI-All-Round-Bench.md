@@ -1,6 +1,6 @@
 # Wendystar0628/AI-All-Round-Bench
 
-⭐ 419 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Wendystar0628/AI-All-Round-Bench) · [官网](https://octathlon.wendystars.com/) · 个人维护 · 中文 README
+⭐ 450 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Wendystar0628/AI-All-Round-Bench) · [官网](https://octathlon.wendystars.com/) · 个人维护 · 中文 README
 
 **给 AI 编程智能体出的限时挑战评测平台**
 

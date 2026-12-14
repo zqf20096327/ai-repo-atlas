@@ -1,6 +1,6 @@
 # ar27111994/penpot-mcp
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ar27111994/penpot-mcp) · [官网](https://www.skills.sh/ar27111994/penpot-mcp) · 个人维护
+⭐ 32 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ar27111994/penpot-mcp) · [官网](https://www.skills.sh/ar27111994/penpot-mcp) · 个人维护
 
 **让 AI agent 通过 Penpot MCP 创建与维护设计系统的技能包**
 

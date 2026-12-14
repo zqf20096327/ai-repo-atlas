@@ -1,6 +1,6 @@
 # zaharenok/omp-skill
 
-⭐ 11 · Shell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/zaharenok/omp-skill) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/zaharenok/omp-skill) · 个人维护
 
 **教任意 AI agent 驱动 omp 终端编码代理的技能手册**
 

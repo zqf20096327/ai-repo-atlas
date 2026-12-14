@@ -1,6 +1,6 @@
 # 846652073ab-eng/agent-event-hooks
 
-⭐ 93 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 AI agent 运行时加装钩子层与护栏的中间件库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

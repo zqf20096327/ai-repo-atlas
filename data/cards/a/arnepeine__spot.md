@@ -1,6 +1,6 @@
 # arnepeine/spot
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arnepeine/spot) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arnepeine/spot) · 个人维护
 
 **为开发/行业团队提供从自由文本生成有效结构化数据的微型语言模型**
 

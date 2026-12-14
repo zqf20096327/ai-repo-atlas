@@ -1,6 +1,6 @@
 # JayRHa/agent-skills
 
-⭐ 16 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/JayRHa/agent-skills) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JayRHa/agent-skills) · 个人维护
 
 **面向编码 agent 的技能合集：74 个 SKILL.md 即插即用包**
 

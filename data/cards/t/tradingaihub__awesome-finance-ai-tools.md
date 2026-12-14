@@ -1,6 +1,6 @@
 # tradingaihub/awesome-finance-ai-tools
 
-⭐ 5 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/tradingaihub/awesome-finance-ai-tools) · [官网](https://tradingaihub.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向金融交易场景的 MCP 服务器与 AI 技能清单，每周自动核验链接**
 
@@ -11,7 +11,7 @@ TradingAIHub 的 markdown 镜像清单，收录 100+ 条面向金融与交易的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

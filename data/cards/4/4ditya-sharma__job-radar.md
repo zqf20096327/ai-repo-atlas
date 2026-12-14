@@ -1,6 +1,6 @@
 # 4ditya-sharma/job-radar
 
-⭐ 13 · Python · 推送 2026-12-12 · [GitHub](https://github.com/4ditya-sharma/job-radar) · [官网](https://4ditya-sharma.github.io/job-radar/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-13 · [GitHub](https://github.com/4ditya-sharma/job-radar) · [官网](https://4ditya-sharma.github.io/job-radar/) · 个人维护
 
 **面向印度/远程应届生的每日技术职位聚合清单**
 

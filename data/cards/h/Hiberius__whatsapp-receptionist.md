@@ -1,6 +1,6 @@
 # Hiberius/whatsapp-receptionist
 
-⭐ 39 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hiberius/whatsapp-receptionist) · [官网](https://github.com/Hiberius/whatsapp-receptionist) · 组织维护
+⭐ 40 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hiberius/whatsapp-receptionist) · [官网](https://github.com/Hiberius/whatsapp-receptionist) · 组织维护
 
 **给欧洲中小商户的开源 WhatsApp AI 前台：自动预约与转人工**
 

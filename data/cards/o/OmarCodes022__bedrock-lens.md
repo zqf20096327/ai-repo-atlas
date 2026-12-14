@@ -1,6 +1,6 @@
 # OmarCodes022/bedrock-lens
 
-⭐ 50 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/OmarCodes022/bedrock-lens) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OmarCodes022/bedrock-lens) · 个人维护
 
 **AWS Bedrock 用量与成本实时监控 CLI**
 

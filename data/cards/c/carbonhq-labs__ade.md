@@ -1,6 +1,6 @@
 # carbonhq-labs/ade
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/carbonhq-labs/ade) · [官网](https://carbonhq.sh) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/carbonhq-labs/ade) · [官网](https://carbonhq.sh) · 组织维护
 
 **给开发者的 macOS 工作区：并排运行多个编码 AI Agent**
 

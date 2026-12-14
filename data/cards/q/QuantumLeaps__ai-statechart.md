@@ -1,6 +1,6 @@
 # QuantumLeaps/ai-statechart
 
-⭐ 30 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/QuantumLeaps/ai-statechart) · [官网](https://www.state-machine.com/ai-statechart) · 组织维护
+⭐ 31 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/QuantumLeaps/ai-statechart) · [官网](https://www.state-machine.com/ai-statechart) · 组织维护
 
 **人机协作的状态机线性记法交互式演示工具**
 

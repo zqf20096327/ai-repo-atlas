@@ -1,6 +1,6 @@
 # ninocss/UntisPlus
 
-⭐ 46 · Dart · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ninocss/UntisPlus) · [官网](https://nino161er.tech) · 个人维护
+⭐ 47 · Dart · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ninocss/UntisPlus) · [官网](https://nino161er.tech) · 个人维护
 
 **WebUntis 学生端 Flutter 客户端：课表、考试与 AI 助手**
 

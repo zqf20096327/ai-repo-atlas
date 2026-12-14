@@ -1,6 +1,6 @@
 # sradc/SmallPebble
 
-⭐ 135 · Python · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/sradc/SmallPebble) · 个人维护
+⭐ 134 · Python · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/sradc/SmallPebble) · 个人维护
 
 **极简自动微分与深度学习教学库，纯 Python/NumPy 实现**
 

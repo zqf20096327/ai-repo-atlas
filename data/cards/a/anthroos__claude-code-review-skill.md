@@ -1,6 +1,6 @@
 # anthroos/claude-code-review-skill
 
-⭐ 46 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/anthroos/claude-code-review-skill) · 个人维护
+⭐ 47 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/anthroos/claude-code-review-skill) · 个人维护
 
 **给 Claude Code 的代码审查技能：280+ 检查项的本地免费审查**
 

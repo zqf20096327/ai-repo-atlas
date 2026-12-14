@@ -1,6 +1,6 @@
 # beh74/pgassistant-community
 
-⭐ 57 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/beh74/pgassistant-community) · [官网](https://beh74.github.io/pgassistant-blog/) · 个人维护
+⭐ 57 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/beh74/pgassistant-community) · [官网](https://beh74.github.io/pgassistant-blog/) · 个人维护
 
 **面向开发者与 DBA 的 PostgreSQL 持续优化平台**
 

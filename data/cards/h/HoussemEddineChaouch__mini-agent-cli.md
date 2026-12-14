@@ -1,6 +1,6 @@
 # HoussemEddineChaouch/mini-agent-cli
 
-⭐ 10 · HTML · MIT · 推送 2026-07-25 · [GitHub](https://github.com/HoussemEddineChaouch/mini-agent-cli) · [官网](https://mini-agent-cli.vercel.app) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-07-25 · [GitHub](https://github.com/HoussemEddineChaouch/mini-agent-cli) · [官网](https://mini-agent-cli.vercel.app) · 个人维护
 
 **面向学习者的轻量 CLI AI 代理：读文件/写文件/跑命令**
 

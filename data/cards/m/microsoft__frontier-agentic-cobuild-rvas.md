@@ -1,6 +1,6 @@
 # microsoft/frontier-agentic-cobuild-rvas
 
-⭐ 10 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/frontier-agentic-cobuild-rvas) · [官网](https://microsoft.github.io/frontier-agentic-cobuild-rvas) · 组织维护
+⭐ 10 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/frontier-agentic-cobuild-rvas) · [官网](https://microsoft.github.io/frontier-agentic-cobuild-rvas) · 组织维护
 
 **微软的 Agentic 协同构建插件：从想法到 Azure 审核过的构建**
 

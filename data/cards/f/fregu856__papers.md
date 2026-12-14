@@ -1,6 +1,6 @@
 # fregu856/papers
 
-⭐ 415 · 推送 2026-12-11 · [GitHub](https://github.com/fregu856/papers) · [官网](http://www.fregu856.com/) · 个人维护
+⭐ 415 · 推送 2026-12-13 · [GitHub](https://github.com/fregu856/papers) · [官网](http://www.fregu856.com/) · 个人维护
 
 **个人论文阅读清单：600+ 篇深度学习论文的分类、批注与评论**
 

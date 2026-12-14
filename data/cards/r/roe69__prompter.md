@@ -1,6 +1,6 @@
 # roe69/prompter
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/roe69/prompter) · [官网](https://roe69.github.io/prompter/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/roe69/prompter) · [官网](https://roe69.github.io/prompter/) · 个人维护
 
 **给开发者的 AI 编码 agent 桌面客户端：统一管理与控制指令**
 

@@ -1,6 +1,6 @@
 # mohdmahmodi/Spark-X2.6-1.7B-onnx-webgpu
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/mohdmahmodi/Spark-X2.6-1.7B-onnx-webgpu) · [官网](https://huggingface.co/spaces/mohdmahmodi/Spark-X2.6-1.7B-WebGPU) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在浏览器中用 WebGPU 运行 Spark-X2.6-1.7B 的 4-bit ONNX 构建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

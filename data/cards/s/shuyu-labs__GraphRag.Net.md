@@ -1,6 +1,6 @@
 # shuyu-labs/GraphRag.Net
 
-⭐ 230 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shuyu-labs/GraphRag.Net) · [官网](https://antsk.cn) · 个人维护 · 中文 README
+⭐ 230 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/shuyu-labs/GraphRag.Net) · [官网](https://antsk.cn) · 个人维护 · 中文 README
 
 **给 .NET 开发者提供参考 GraphRAG 思路的 RAG 集成库**
 

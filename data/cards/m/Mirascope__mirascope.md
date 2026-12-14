@@ -1,6 +1,6 @@
 # Mirascope/mirascope
 
-⭐ 1,540 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Mirascope/mirascope) · [官网](https://mirascope.com) · 组织维护
+⭐ 1,541 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Mirascope/mirascope) · [官网](https://mirascope.com) · 组织维护
 
 **统一接口调用任意前沿 LLM 的 Python/TypeScript 库**
 

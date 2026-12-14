@@ -1,6 +1,6 @@
 # morning-cml/paper-translator
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/morning-cml/paper-translator) · 个人维护 · 中文 README
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/morning-cml/paper-translator) · 个人维护 · 中文 README
 
 **保留排版的文档翻译工具：PDF/Word/PPT/Markdown/字幕双击即用**
 

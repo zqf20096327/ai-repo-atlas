@@ -1,6 +1,6 @@
 # tickernelz/opencode-mem
 
-⭐ 1,937 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
+⭐ 1,941 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
 
 **为 OpenCode 编码 agent 提供本地向量库持久记忆的插件**
 

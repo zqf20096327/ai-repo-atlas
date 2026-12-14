@@ -1,6 +1,6 @@
 # MrBekoX/root-agent-skill-framework
 
-⭐ 55 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/MrBekoX/root-agent-skill-framework) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MrBekoX/root-agent-skill-framework) · 个人维护
 
 **运行在 Grok Bot 上的多 Bot 协调者技能与模板框架**
 

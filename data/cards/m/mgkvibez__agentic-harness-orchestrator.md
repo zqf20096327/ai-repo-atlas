@@ -1,6 +1,6 @@
 # mgkvibez/agentic-harness-orchestrator
 
-⭐ 5 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/mgkvibez/agentic-harness-orchestrator) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mgkvibez/agentic-harness-orchestrator) · 个人维护
 
 **为开发者按子任务路由到不同模型的 LLM 编排器**
 

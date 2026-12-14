@@ -1,6 +1,6 @@
 # zenml-io/kitaru
 
-⭐ 336 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zenml-io/kitaru) · [官网](https://kitaru.ai) · 组织维护
+⭐ 336 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/zenml-io/kitaru) · [官网](https://kitaru.ai) · 组织维护
 
 **Agent 评测洞察工具：从 trace 中发现模式并回放验证修复**
 

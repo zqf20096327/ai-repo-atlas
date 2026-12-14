@@ -1,6 +1,6 @@
 # boxabirds/awesome-local-ai
 
-⭐ 64 · HTML · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/boxabirds/awesome-local-ai) · [官网](https://ailocal.substack.com) · 个人维护
+⭐ 64 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/boxabirds/awesome-local-ai) · [官网](https://ailocal.substack.com) · 个人维护
 
 **本地 AI 一键安装器集合：按硬件匹配模型+推理栈组合**
 

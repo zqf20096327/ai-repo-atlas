@@ -1,6 +1,6 @@
 # Agora-Lab-AI/Atom
 
-⭐ 16 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Agora-Lab-AI/Atom) · [官网](https://discord.gg/GYbXvDGevY) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Agora-Lab-AI/Atom) · [官网](https://discord.gg/GYbXvDGevY) · 组织维护
 
 **面向精确函数调用微调的 LLM 模型套件**
 

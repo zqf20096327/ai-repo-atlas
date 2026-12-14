@@ -1,6 +1,6 @@
 # thushan/olla
 
-⭐ 352 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/thushan/olla) · [官网](https://tensorfoundry.io/products/olla) · 个人维护
+⭐ 353 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/thushan/olla) · [官网](https://tensorfoundry.io/products/olla) · 个人维护
 
 **自托管 LLM 基础设施的代理与负载均衡器：路由、故障转移、统一模型目录**
 

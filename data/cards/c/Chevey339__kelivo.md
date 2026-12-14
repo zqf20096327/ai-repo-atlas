@@ -1,6 +1,6 @@
 # Chevey339/kelivo
 
-⭐ 4,992 · Dart · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Chevey339/kelivo) · [官网](https://kelivo.psycheas.top) · 个人维护 · 中文 README
+⭐ 5,002 · Dart · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Chevey339/kelivo) · [官网](https://kelivo.psycheas.top) · 个人维护 · 中文 README
 
 **面向手机与桌面的开源多平台 LLM 聊天客户端**
 

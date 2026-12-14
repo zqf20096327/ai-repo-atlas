@@ -1,6 +1,6 @@
 # awslabs/agent-tokenomics-framework
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/awslabs/agent-tokenomics-framework) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/awslabs/agent-tokenomics-framework) · 组织维护
 
 **给多智能体应用提供 token 成本优化、治理与观测的参考实现**
 

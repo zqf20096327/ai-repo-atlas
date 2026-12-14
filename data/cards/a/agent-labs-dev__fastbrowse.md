@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 237 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · 组织维护
+⭐ 238 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · 组织维护
 
 **给 Agent 一个浏览器的浏览器代理：逐条引用页面原文作答**
 

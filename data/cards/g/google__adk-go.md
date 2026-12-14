@@ -1,6 +1,6 @@
 # google/adk-go
 
-⭐ 9,085 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google/adk-go) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 9,089 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google/adk-go) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
 **Go 开发者构建与部署 AI Agent 的代码优先工具包**
 

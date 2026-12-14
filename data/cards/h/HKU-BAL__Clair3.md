@@ -1,6 +1,6 @@
 # HKU-BAL/Clair3
 
-⭐ 402 · Python · 推送 2026-12-11 · [GitHub](https://github.com/HKU-BAL/Clair3) · 组织维护 · 中文 README
+⭐ 402 · Python · 推送 2026-12-13 · [GitHub](https://github.com/HKU-BAL/Clair3) · 组织维护 · 中文 README
 
 **面向长读长测序的种系小变异深度学习检测工具**
 

@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-android
 
-⭐ 30 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elevenlabs/elevenlabs-android) · [官网](https://elevenlabs.io/) · 组织维护
+⭐ 31 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elevenlabs/elevenlabs-android) · [官网](https://elevenlabs.io/) · 组织维护
 
 **Android 版 ElevenLabs 对话 Agent 官方 Kotlin SDK**
 

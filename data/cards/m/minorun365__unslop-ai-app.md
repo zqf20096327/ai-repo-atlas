@@ -1,6 +1,6 @@
 # minorun365/unslop-ai-app
 
-⭐ 51 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/minorun365/unslop-ai-app) · 个人维护
+⭐ 51 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/minorun365/unslop-ai-app) · 个人维护
 
 **给 AI agent 用的界面去AI感规则与检查脚本集**
 

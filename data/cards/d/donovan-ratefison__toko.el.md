@@ -1,6 +1,6 @@
 # donovan-ratefison/toko.el
 
-⭐ 3 · Emacs Lisp · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/donovan-ratefison/toko.el) · [官网](https://donovan-ratefison.github.io/toko/#toko-el) · 个人维护
+⭐ 4 · Emacs Lisp · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/donovan-ratefison/toko.el) · [官网](https://donovan-ratefison.github.io/toko/#toko-el) · 个人维护
 
 **Emacs 中的编码 Agent 提示板：卡片发任务、答案回板**
 

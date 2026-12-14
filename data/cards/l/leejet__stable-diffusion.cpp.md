@@ -1,6 +1,6 @@
 # leejet/stable-diffusion.cpp
 
-⭐ 8,316 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/leejet/stable-diffusion.cpp) · 个人维护
+⭐ 8,328 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/leejet/stable-diffusion.cpp) · 个人维护
 
 **纯 C/C++ 的扩散模型图像/视频生成推理引擎**
 

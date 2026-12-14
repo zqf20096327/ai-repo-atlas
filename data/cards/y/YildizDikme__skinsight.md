@@ -1,6 +1,6 @@
 # YildizDikme/skinsight
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/YildizDikme/skinsight) · [官网](https://analyze-your-skin.vercel.app) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/YildizDikme/skinsight) · [官网](https://analyze-your-skin.vercel.app) · 个人维护
 
 **无需训练模型、调用 YouCam API 的 AI 皮肤分析网站模板**
 

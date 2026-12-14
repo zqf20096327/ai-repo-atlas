@@ -1,6 +1,6 @@
 # webbrain-one/webbrain
 
-⭐ 1,886 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,889 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
 **面向浏览器用户的 AI 代理扩展：对话页面并自动执行多步任务**
 

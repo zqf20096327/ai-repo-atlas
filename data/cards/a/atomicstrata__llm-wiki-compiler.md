@@ -1,6 +1,6 @@
 # atomicstrata/llm-wiki-compiler
 
-⭐ 2,324 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/atomicstrata/llm-wiki-compiler) · [官网](https://llmwiki.atomicstrata.ai) · 个人维护
+⭐ 2,325 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/atomicstrata/llm-wiki-compiler) · [官网](https://llmwiki.atomicstrata.ai) · 个人维护
 
 **面向开发者/研究者：把原始资料编译为可引用溯源的 markdown wiki**
 

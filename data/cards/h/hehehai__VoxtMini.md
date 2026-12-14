@@ -1,6 +1,6 @@
 # hehehai/VoxtMini
 
-⭐ 951 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/hehehai/VoxtMini) · [官网](https://actnow.dev/voxtmini) · 组织维护 · 中文 README
+⭐ 953 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/hehehai/VoxtMini) · [官网](https://actnow.dev/voxtmini) · 组织维护 · 中文 README
 
 **macOS 本地模型语音输入工具：任意应用内转写、翻译与改写**
 

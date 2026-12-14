@@ -1,6 +1,6 @@
 # instadeepai/deeppcb-kicad-plugin
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/instadeepai/deeppcb-kicad-plugin) · [官网](https://deeppcb.com/) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/instadeepai/deeppcb-kicad-plugin) · [官网](https://deeppcb.com/) · 组织维护
 
 **为 KiCad 用户提供 DeepPCB 云端 AI 自动布线插件**
 

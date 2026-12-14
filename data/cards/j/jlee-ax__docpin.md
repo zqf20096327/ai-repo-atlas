@@ -1,6 +1,6 @@
 # jlee-ax/docpin
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/jlee-ax/docpin) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jlee-ax/docpin) · 个人维护 · 中文 README
 
 **面向研究者的 PDF 论文问答 agent，答案可溯源到原文段落**
 

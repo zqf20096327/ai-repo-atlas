@@ -1,6 +1,6 @@
 # scarletkc/TabHere
 
-⭐ 25 · TypeScript · MIT · 推送 2025-12-18 · [GitHub](https://github.com/scarletkc/TabHere) · [官网](https://chromewebstore.google.com/detail/oeokpncnejjfjdbpnchhldjdabhppnlb) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在网页可编辑区域提供 AI 自动续写补全的 Chrome 扩展**
 
@@ -11,7 +11,7 @@ Chrome 浏览器扩展，调用 AI 在网页上几乎所有可编辑区域提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

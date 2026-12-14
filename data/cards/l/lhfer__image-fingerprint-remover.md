@@ -1,6 +1,6 @@
 # lhfer/image-fingerprint-remover
 
-⭐ 36 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/lhfer/image-fingerprint-remover) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/lhfer/image-fingerprint-remover) · 个人维护 · 中文 README
 
 **离线清除图像元数据与 AI 指纹的 CLI + 桌面工具**
 

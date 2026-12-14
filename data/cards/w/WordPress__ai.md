@@ -1,6 +1,6 @@
 # WordPress/ai
 
-⭐ 411 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/WordPress/ai) · [官网](https://wordpress.org/plugins/ai/) · 组织维护
+⭐ 412 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/WordPress/ai) · [官网](https://wordpress.org/plugins/ai/) · 组织维护
 
 **给 WordPress 站点提供可选 AI 功能的模块化插件**
 

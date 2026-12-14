@@ -1,6 +1,6 @@
 # videlalvaro/llm-arithmetic-internals
 
-⭐ 13 · Python · 推送 2026-06-29 · [GitHub](https://github.com/videlalvaro/llm-arithmetic-internals) · [官网](http://alvaro-videla.com/llm-arithmetic-internals/) · 个人维护
+⭐ 12 · Python · 推送 2026-06-29 · [GitHub](https://github.com/videlalvaro/llm-arithmetic-internals) · [官网](http://alvaro-videla.com/llm-arithmetic-internals/) · 个人维护
 
 **研究项目：从 LLM 激活中读出算术运算与操作数并路由到计算器**
 

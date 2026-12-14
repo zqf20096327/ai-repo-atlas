@@ -1,6 +1,6 @@
 # NeoVand/op-xy-agent
 
-⭐ 15 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/NeoVand/op-xy-agent) · [官网](https://neovand.github.io/op-xy-agent/) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/NeoVand/op-xy-agent) · [官网](https://neovand.github.io/op-xy-agent/) · 个人维护
 
 **给 OP-XY 用户：可玩的浏览器复刻加读手册、能编程真机的 AI agent**
 

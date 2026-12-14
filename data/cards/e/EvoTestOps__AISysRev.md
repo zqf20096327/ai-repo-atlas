@@ -1,6 +1,6 @@
 # EvoTestOps/AISysRev
 
-⭐ 23 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/EvoTestOps/AISysRev) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EvoTestOps/AISysRev) · 组织维护
 
 **面向系统综述的 LLM 题录-摘要筛选 Web 应用**
 

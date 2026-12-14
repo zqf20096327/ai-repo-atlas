@@ -1,6 +1,6 @@
 # theonedev/onedev
 
-⭐ 15,406 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/theonedev/onedev) · [官网](https://onedev.io) · 组织维护
+⭐ 15,407 · Java · MIT · 推送 2026-12-08 · [GitHub](https://github.com/theonedev/onedev) · [官网](https://onedev.io) · 组织维护
 
 **自托管 DevOps 平台：Git 托管、CI/CD、issue 一体化**
 

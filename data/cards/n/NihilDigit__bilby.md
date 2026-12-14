@@ -1,6 +1,6 @@
 # NihilDigit/bilby
 
-⭐ 80 · Kotlin · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/NihilDigit/bilby) · 个人维护 · 中文 README
+⭐ 82 · Kotlin · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/NihilDigit/bilby) · 个人维护 · 中文 README
 
 **面向 bilibili 用户的轻量多平台客户端，订阅式无推荐流**
 

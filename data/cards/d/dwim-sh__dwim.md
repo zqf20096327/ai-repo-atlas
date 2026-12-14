@@ -1,6 +1,6 @@
 # dwim-sh/dwim
 
-⭐ 56 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dwim-sh/dwim) · [官网](https://dwim.sh) · 个人维护
+⭐ 56 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dwim-sh/dwim) · [官网](https://dwim.sh) · 个人维护
 
 **本地优先的可控编码 agent：Rust 单程序含推理引擎**
 

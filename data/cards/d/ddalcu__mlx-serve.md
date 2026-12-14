@@ -1,6 +1,6 @@
 # ddalcu/mlx-serve
 
-⭐ 2,845 · Zig · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护 · 中文 README
+⭐ 2,878 · Zig · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护 · 中文 README
 
 **Mac 本地运行开源模型的推理服务器，兼容 OpenAI/Anthropic API**
 

@@ -1,6 +1,6 @@
 # serjofolio/tiktok-ai-ops
 
-⭐ 3 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/serjofolio/tiktok-ai-ops) · [官网](https://tkagent.hyff.cc.cd) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 TikTok 跨境电商卖家的 AI 运营台，覆盖选品到测款**
 

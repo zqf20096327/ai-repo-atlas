@@ -1,6 +1,6 @@
 # Doxahq/doxa
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Doxahq/doxa) · [官网](https://doxa.so) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Doxahq/doxa) · [官网](https://doxa.so) · 组织维护
 
 **面向 AI agent 的文档平台：从代码生成并持续同步文档**
 

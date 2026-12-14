@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-go
 
-⭐ 35 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langchain-ai/langsmith-go) · 组织维护
+⭐ 35 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/langsmith-go) · 组织维护
 
 **LangSmith 官方 Go SDK：在 Go 应用中访问其 REST API**
 

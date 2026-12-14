@@ -1,6 +1,6 @@
 # AgentAnycast/agentanycast
 
-⭐ 81 · Shell · Apache-2.0 · 推送 2026-03-28 · [GitHub](https://github.com/AgentAnycast/agentanycast) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AgentAnycast/agentanycast) · 组织维护
 
 **让 AI agent 跨任意网络互通的 P2P 运行时，免公网 IP**
 

@@ -1,6 +1,6 @@
 # alishobeiri/thread-notebook
 
-⭐ 1,106 · JavaScript · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/alishobeiri/thread-notebook) · 个人维护
+⭐ 1,105 · JavaScript · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/alishobeiri/thread-notebook) · 个人维护
 
 **带 AI 助手的 Jupyter Notebook 替代品：生成/编辑代码、修错、对话**
 

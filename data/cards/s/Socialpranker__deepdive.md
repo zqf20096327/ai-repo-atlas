@@ -1,6 +1,6 @@
 # Socialpranker/deepdive
 
-⭐ 252 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护
+⭐ 252 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护
 
 **Claude Code 的 13 阶段结构化深度研究技能**
 

@@ -1,6 +1,6 @@
 # yukkcat/media2api
 
-⭐ 18 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yukkcat/media2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
+⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yukkcat/media2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
 
 **自托管多厂商生图模型的跨协议 API 网关与控制台**
 

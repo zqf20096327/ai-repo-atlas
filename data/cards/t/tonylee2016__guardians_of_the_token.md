@@ -1,6 +1,6 @@
 # tonylee2016/guardians_of_the_token
 
-⭐ 83 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tonylee2016/guardians_of_the_token) · [官网](https://guardians-of-the-token.pages.dev) · 个人维护
+⭐ 83 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tonylee2016/guardians_of_the_token) · [官网](https://guardians-of-the-token.pages.dev) · 个人维护
 
 **为 Claude Code 与 Codex 提供上下文节省与密钥脱敏的本地守卫**
 

@@ -1,6 +1,6 @@
 # pytorch/cpuinfo
 
-⭐ 1,198 · C · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/pytorch/cpuinfo) · 组织维护
+⭐ 1,199 · C · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/pytorch/cpuinfo) · 组织维护
 
 **给开发者用的主机 CPU 信息检测 C 库**
 

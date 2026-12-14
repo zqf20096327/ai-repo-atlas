@@ -1,6 +1,6 @@
 # MoriTranslates/rpgmaker-translator
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/MoriTranslates/rpgmaker-translator) · [官网](https://github.com/MoriTranslates/rpgmaker-translator/releases/latest) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/MoriTranslates/rpgmaker-translator) · [官网](https://github.com/MoriTranslates/rpgmaker-translator/releases/latest) · 个人维护
 
 **用本地或云端 LLM 翻译 RPG Maker 等引擎日文游戏的桌面工具**
 

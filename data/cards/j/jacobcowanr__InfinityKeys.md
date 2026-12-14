@@ -1,6 +1,6 @@
 # jacobcowanr/InfinityKeys
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jacobcowanr/InfinityKeys) · [官网](https://infinitykeys.app) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jacobcowanr/InfinityKeys) · [官网](https://infinitykeys.app) · 个人维护
 
 **本地 AI 网关与加密密钥库：一个密钥供 coding agent 使用并自动故障转移**
 

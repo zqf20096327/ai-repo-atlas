@@ -1,6 +1,6 @@
 # sreekarrs/JobSearch-Agent
 
-⭐ 71 · Python · GPL-3.0 · 推送 2026-01-19 · [GitHub](https://github.com/sreekarrs/JobSearch-Agent) · 个人维护
+⭐ 73 · Python · GPL-3.0 · 推送 2026-01-19 · [GitHub](https://github.com/sreekarrs/JobSearch-Agent) · 个人维护
 
 **求职者自动化求职工具：LinkedIn 抓取+AI 生成简历与求职信**
 

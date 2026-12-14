@@ -1,6 +1,6 @@
 # arnab-4/Gemini-Ultra
 
-⭐ 12 · TypeScript · MIT · 推送 2026-06-15 · [GitHub](https://github.com/arnab-4/Gemini-Ultra) · [官网](https://gemini-ultra-iota.vercel.app) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/arnab-4/Gemini-Ultra) · [官网](https://gemini-ultra-iota.vercel.app) · 个人维护 · 中文 README
 
 **可一键部署的 Gemini 私有聊天应用，支持图像与语音**
 

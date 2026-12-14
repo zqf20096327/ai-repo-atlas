@@ -1,6 +1,6 @@
 # AMD-AGI/ProfileLens
 
-⭐ 4 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AMD-AGI/ProfileLens) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AMD-AGI/ProfileLens) · 组织维护
 
 **给 AMD GPU 工作负载做内核级性能瓶颈分析的流水线**
 

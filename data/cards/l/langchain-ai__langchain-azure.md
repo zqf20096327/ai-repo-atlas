@@ -1,6 +1,6 @@
 # langchain-ai/langchain-azure
 
-⭐ 148 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langchain-ai/langchain-azure) · 组织维护
+⭐ 148 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/langchain-azure) · 组织维护
 
 **给 LangChain/LangGraph 用户提供 Azure 服务集成包集合**
 

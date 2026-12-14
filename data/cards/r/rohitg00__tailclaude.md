@@ -1,6 +1,6 @@
 # rohitg00/tailclaude
 
-⭐ 272 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/rohitg00/tailclaude) · 个人维护
+⭐ 273 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/rohitg00/tailclaude) · 个人维护
 
 **浏览器使用 Claude Code 的自托管 Web 网关与界面**
 

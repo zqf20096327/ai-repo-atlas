@@ -1,6 +1,6 @@
 # PlanExeOrg/PlanExe
 
-⭐ 405 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PlanExeOrg/PlanExe) · [官网](https://planexe.org) · 组织维护
+⭐ 404 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PlanExeOrg/PlanExe) · [官网](https://planexe.org) · 组织维护
 
 **把项目简述转化为可编辑项目计划基线的本地规划工具**
 

@@ -1,6 +1,6 @@
 # Sam-2610/Text2sql-llmops
 
-⭐ 3 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Sam-2610/Text2sql-llmops) · [官网](https://huggingface.co/Sam-2610/Llama-3.2-3B-Text2SQL-GGUF) · 个人维护
+⭐ 5 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Sam-2610/Text2sql-llmops) · [官网](https://huggingface.co/Sam-2610/Llama-3.2-3B-Text2SQL-GGUF) · 个人维护
 
 **微调 Text-to-SQL 模型的端到端 LLMOps 流水线**
 

@@ -1,6 +1,6 @@
 # ClawLabsAI/free-ai-models
 
-⭐ 317 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
+⭐ 318 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
 **每日更新的免费 LLM API 清单：按质量排名并标注数据政策**
 

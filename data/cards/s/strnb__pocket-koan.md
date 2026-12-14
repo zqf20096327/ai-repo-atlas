@@ -1,6 +1,6 @@
 # strnb/pocket-koan
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/strnb/pocket-koan) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/strnb/pocket-koan) · 个人维护
 
 **在 Android 手机本地运行的 OpenCode 订阅 AI 代理客户端**
 

@@ -1,6 +1,6 @@
 # AstrBotDevs/AstrBot_Plugins_Collection
 
-⭐ 129 · Python · AGPL-3.0 · 推送 2026-09-14 · [GitHub](https://github.com/AstrBotDevs/AstrBot_Plugins_Collection) · [官网](https://cloud.astrbot.app) · 组织维护 · 中文 README
+⭐ 130 · Python · AGPL-3.0 · 推送 2026-09-14 · [GitHub](https://github.com/AstrBotDevs/AstrBot_Plugins_Collection) · [官网](https://cloud.astrbot.app) · 组织维护 · 中文 README
 
 **AstrBot 插件聚合仓库（已弃用），现迁移至云端平台提交**
 

@@ -1,6 +1,6 @@
 # mengysun/DataParasite
 
-⭐ 101 · JavaScript · BSD-3-Clause · 推送 2026-10-23 · [GitHub](https://github.com/mengysun/DataParasite) · 个人维护
+⭐ 101 · JavaScript · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/mengysun/DataParasite) · 个人维护
 
 **基于 coding agent 的可扩展在线数据采集框架**
 

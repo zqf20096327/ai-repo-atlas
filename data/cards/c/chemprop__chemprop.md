@@ -1,6 +1,6 @@
 # chemprop/chemprop
 
-⭐ 2,547 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/chemprop/chemprop) · [官网](https://chemprop.csail.mit.edu) · 组织维护
+⭐ 2,546 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/chemprop/chemprop) · [官网](https://chemprop.csail.mit.edu) · 组织维护
 
 **面向化学/药物研究者的分子性质预测图神经网络库**
 

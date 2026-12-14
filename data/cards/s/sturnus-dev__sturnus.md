@@ -1,6 +1,6 @@
 # sturnus-dev/sturnus
 
-⭐ 14 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sturnus-dev/sturnus) · [官网](https://sturnus.dev) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sturnus-dev/sturnus) · [官网](https://sturnus.dev) · 组织维护
 
 **LLM 多供应商延迟感知负载均衡 sidecar，OpenAI 兼容代理**
 

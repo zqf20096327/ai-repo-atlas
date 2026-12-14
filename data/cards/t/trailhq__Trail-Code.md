@@ -1,6 +1,6 @@
 # trailhq/Trail-Code
 
-⭐ 11,780 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
+⭐ 11,786 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
 
 **为团队编码 agent 提供共享代码图谱与会话记忆的 CLI**
 

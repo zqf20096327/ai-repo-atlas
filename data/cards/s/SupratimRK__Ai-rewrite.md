@@ -1,6 +1,6 @@
 # SupratimRK/Ai-rewrite
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SupratimRK/Ai-rewrite) · [官网](https://smrk.in) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SupratimRK/Ai-rewrite) · [官网](https://smrk.in) · 个人维护
 
 **Chrome 扩展：在任意网页输入框中右键或一键 AI 改写文本**
 

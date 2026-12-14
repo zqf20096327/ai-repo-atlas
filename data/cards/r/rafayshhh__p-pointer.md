@@ -1,6 +1,6 @@
 # rafayshhh/p-pointer
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/rafayshhh/p-pointer) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/rafayshhh/p-pointer) · 个人维护
 
 **用自然语言让 AI 代操作 Photoshop 的桌面代理**
 

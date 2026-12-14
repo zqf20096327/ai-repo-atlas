@@ -1,6 +1,6 @@
 # Boran-Sert/Turkish-TTS
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/Boran-Sert/Turkish-TTS) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/Boran-Sert/Turkish-TTS) · 个人维护 · 中文 README
 
 **土耳其语文本转语音库：封装 Trendyol 微调权重，提供流式合成**
 

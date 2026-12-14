@@ -1,6 +1,6 @@
 # Icecubesaad/OpenLLM-Studio
 
-⭐ 63 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
+⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
 
 **给合规场景用户的本地模型桌面端：链式签名的调用凭证与验证**
 

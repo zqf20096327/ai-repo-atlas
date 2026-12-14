@@ -1,6 +1,6 @@
 # dalisoft/awesome-hosting
 
-⭐ 981 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dalisoft/awesome-hosting) · 个人维护
+⭐ 982 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dalisoft/awesome-hosting) · 个人维护
 
 **按最低套餐价格排序的主机托管服务清单**
 

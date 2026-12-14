@@ -1,6 +1,6 @@
 # mindolph/Mindolph
 
-⭐ 210 · Java · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/mindolph/Mindolph) · 个人维护 · 中文 README
+⭐ 211 · Java · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/mindolph/Mindolph) · 个人维护 · 中文 README
 
 **跨桌面平台的个人知识管理软件，支持思维导图等格式编辑与 Gen-AI 生成**
 

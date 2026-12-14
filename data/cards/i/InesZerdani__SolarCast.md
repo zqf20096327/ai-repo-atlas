@@ -1,6 +1,6 @@
 # InesZerdani/SolarCast
 
-⭐ 5 · Jupyter Notebook · 推送 2026-10-30 · [GitHub](https://github.com/InesZerdani/SolarCast) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **光伏发电功率预测与储能调度优化项目**
 

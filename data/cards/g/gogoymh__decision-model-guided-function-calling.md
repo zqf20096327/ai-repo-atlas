@@ -1,6 +1,6 @@
 # gogoymh/decision-model-guided-function-calling
 
-⭐ 7 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gogoymh/decision-model-guided-function-calling) · [官网](https://goyodrive.com/) · 个人维护
+⭐ 8 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gogoymh/decision-model-guided-function-calling) · [官网](https://goyodrive.com/) · 个人维护
 
 **给 agent 开发者的 function call 验证 SDK：用决策模型过滤错误调用**
 

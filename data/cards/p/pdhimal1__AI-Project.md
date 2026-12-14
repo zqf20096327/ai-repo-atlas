@@ -1,6 +1,6 @@
 # pdhimal1/AI-Project
 
-⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/pdhimal1/AI-Project) · [官网](https://ai-project-tau-ten.vercel.app) · 个人维护
+⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pdhimal1/AI-Project) · [官网](https://ai-project-tau-ten.vercel.app) · 个人维护
 
 **用机器学习预测股价的桌面 GUI 应用**
 

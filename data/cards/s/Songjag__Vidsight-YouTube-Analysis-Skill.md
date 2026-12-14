@@ -1,6 +1,6 @@
 # Songjag/Vidsight-YouTube-Analysis-Skill
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Songjag/Vidsight-YouTube-Analysis-Skill) · [官网](https://weita.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供 AI agent 用的 YouTube 多模态分析工具包与 MCP 服务器**
 
@@ -11,7 +11,7 @@ Python 工具包和 MCP 服务器，将带时间戳的字幕/STT 语音证据与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

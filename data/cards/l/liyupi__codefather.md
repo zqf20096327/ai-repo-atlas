@@ -1,6 +1,6 @@
 # liyupi/codefather
 
-⭐ 9,226 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/liyupi/codefather) · [官网](https://codefather.cn) · 个人维护 · 中文 README
+⭐ 9,232 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/liyupi/codefather) · [官网](https://codefather.cn) · 个人维护 · 中文 README
 
 **面向编程学习者的免费学习路线与求职知识库**
 

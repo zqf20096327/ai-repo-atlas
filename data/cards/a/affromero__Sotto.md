@@ -1,6 +1,6 @@
 # affromero/Sotto
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/affromero/Sotto) · 个人维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/affromero/Sotto) · 个人维护
 
 **自托管开源 AI 语言学习平台：围绕个人语境的 CEFR 课程**
 

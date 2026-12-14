@@ -1,6 +1,6 @@
 # artcc/freelingo
 
-⭐ 362 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 个人维护
+⭐ 364 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 个人维护
 
 **自托管 AI 语言学习平台：A1–C2 课程计划与语音 AI 导师 Lingu**
 

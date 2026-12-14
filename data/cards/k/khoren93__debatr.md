@@ -1,6 +1,6 @@
 # khoren93/debatr
 
-⭐ 17 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/khoren93/debatr) · [官网](https://debatr.tv) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/khoren93/debatr) · [官网](https://debatr.tv) · 个人维护
 
 **让任意 LLM 互辩并生成视频的全栈平台，面向创作者**
 

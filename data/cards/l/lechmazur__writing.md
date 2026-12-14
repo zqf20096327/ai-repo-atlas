@@ -1,6 +1,6 @@
 # lechmazur/writing
 
-⭐ 491 · 推送 2026-12-12 · [GitHub](https://github.com/lechmazur/writing) · 个人维护
+⭐ 494 · 推送 2026-12-12 · [GitHub](https://github.com/lechmazur/writing) · 个人维护
 
 **对 LLM 短篇创意写作能力的约束式基准评测与排行榜**
 

@@ -1,6 +1,6 @@
 # symfony/ai-mate
 
-⭐ 47 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/symfony/ai-mate) · [官网](https://symfony.com/packages/ai-mate) · 组织维护
+⭐ 47 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/symfony/ai-mate) · [官网](https://symfony.com/packages/ai-mate) · 组织维护
 
 **给 Symfony 项目的编码 Agent 暴露项目感知开发工具的 CLI**
 

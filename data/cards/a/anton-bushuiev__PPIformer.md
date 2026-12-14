@@ -1,6 +1,6 @@
 # anton-bushuiev/PPIformer
 
-⭐ 57 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIformer) · [官网](https://arxiv.org/abs/2310.18515) · 组织维护
+⭐ 56 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIformer) · [官网](https://arxiv.org/abs/2310.18515) · 组织维护
 
 **预测突变对蛋白质相互作用结合能影响（ddG）的模型**
 

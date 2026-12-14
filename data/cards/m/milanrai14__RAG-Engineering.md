@@ -1,6 +1,6 @@
 # milanrai14/RAG-Engineering
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/milanrai14/RAG-Engineering) · 个人维护
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/milanrai14/RAG-Engineering) · 个人维护
 
 **RAG 学习笔记仓库：实践 Self-RAG 与 CRAG 检索增强技术**
 

@@ -1,6 +1,6 @@
 # nirholas/PAI
 
-⭐ 127 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
+⭐ 127 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
 
 **可启动 USB 上的离线隐私 AI 桌面系统**
 

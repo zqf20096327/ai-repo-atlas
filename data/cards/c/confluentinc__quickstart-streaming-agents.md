@@ -1,6 +1,6 @@
 # confluentinc/quickstart-streaming-agents
 
-⭐ 97 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/confluentinc/quickstart-streaming-agents) · [官网](https://confluent.io/product/streaming-agents/) · 组织维护
+⭐ 97 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/confluentinc/quickstart-streaming-agents) · [官网](https://confluent.io/product/streaming-agents/) · 组织维护
 
 **在 Confluent Cloud 上构建部署事件驱动流式 Agent 的快速上手教程**
 

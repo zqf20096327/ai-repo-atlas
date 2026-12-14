@@ -1,6 +1,6 @@
 # dev-gaspar/jobhunter
 
-⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dev-gaspar/jobhunter) · [官网](https://dev-gaspar.github.io/jobhunter/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dev-gaspar/jobhunter) · [官网](https://dev-gaspar.github.io/jobhunter/) · 个人维护
 
 **自动化 LinkedIn 求职的 CLI 工具：找岗位、AI 生成简历并发送申请**
 

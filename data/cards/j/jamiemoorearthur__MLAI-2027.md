@@ -1,6 +1,6 @@
 # jamiemoorearthur/MLAI-2027
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-12 · [GitHub](https://github.com/jamiemoorearthur/MLAI-2027) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 2,000 种氧化物的机器学习带隙预测课程项目**
 

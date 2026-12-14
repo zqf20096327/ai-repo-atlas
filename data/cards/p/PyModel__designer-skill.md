@@ -1,6 +1,6 @@
 # PyModel/designer-skill
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/PyModel/designer-skill) · [官网](https://niblet.pymodel.com/) · 组织维护
+⭐ 56 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PyModel/designer-skill) · [官网](https://niblet.pymodel.com/) · 组织维护
 
 **给编码 Agent 提供 UI 设计能力的即插即用 MCP 服务**
 

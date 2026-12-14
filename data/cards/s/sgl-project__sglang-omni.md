@@ -1,6 +1,6 @@
 # sgl-project/sglang-omni
 
-⭐ 2,145 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
+⭐ 2,175 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
 
 **面向开发者的多模态与语音模型多阶段推理服务运行时**
 

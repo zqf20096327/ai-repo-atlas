@@ -1,6 +1,6 @@
 # AlirezaMehrara/note_map
 
-⭐ 36 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/AlirezaMehrara/note_map) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AlirezaMehrara/note_map) · 个人维护
 
 **本地笔记分析工具：聚类整理文本文件并支持与笔记对话**
 

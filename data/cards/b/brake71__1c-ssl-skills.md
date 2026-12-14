@@ -1,6 +1,6 @@
 # brake71/1c-ssl-skills
 
-⭐ 91 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护
 
 **面向 1С:БСП 应用的 AI agent 技能包（Claude Code/Codex）**
 

@@ -1,6 +1,6 @@
 # pierridotite/mobile-agent-testers
 
-⭐ 4,420 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · 个人维护
+⭐ 4,464 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · 个人维护
 
 **在 GitHub Actions 上用 20 个 Claude Code agent 并行众测移动 App**
 

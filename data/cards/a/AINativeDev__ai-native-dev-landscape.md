@@ -1,6 +1,6 @@
 # AINativeDev/ai-native-dev-landscape
 
-⭐ 69 · TypeScript · MIT · 推送 2025-12-18 · [GitHub](https://github.com/AINativeDev/ai-native-dev-landscape) · [官网](https://landscape.ainativedev.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 开发者工具与技术版图的数据仓库，社区共建**
 
@@ -11,7 +11,7 @@ AI Native Dev 维护的社区策展清单（Landscape）的数据仓库，收录
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

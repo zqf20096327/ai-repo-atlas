@@ -1,6 +1,6 @@
 # Agions/luemi
 
-⭐ 141 · Dart · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Agions/luemi) · [官网](https://agions.github.io/luemi/) · 个人维护 · 中文 README
+⭐ 141 · Dart · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Agions/luemi) · [官网](https://agions.github.io/luemi/) · 个人维护 · 中文 README
 
 **面向小说漫剧创作者的 AI 动态漫剧创作工作台**
 

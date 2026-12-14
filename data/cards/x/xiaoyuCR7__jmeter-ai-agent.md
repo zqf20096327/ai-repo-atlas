@@ -1,6 +1,6 @@
 # xiaoyuCR7/jmeter-ai-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/xiaoyuCR7/jmeter-ai-agent) · 个人维护 · 中文 README
 
 **本地 AI agent：将性能测试文档转为可核验的 JMeter 压测判定**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaoyuCR7/jmeter-ai-agent 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-24"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-14"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 10]
 ```
 
-2026-11-21 3 → 2026-11-24 5（+2）
+2026-11-21 3 → 2026-12-14 10（+7）
 
 
 ---

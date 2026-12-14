@@ -1,6 +1,6 @@
 # zhuchongba-01/AgentSessionManager
 
-⭐ 27 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://www.wallpaper26.top/) · 个人维护 · 中文 README
+⭐ 27 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://www.wallpaper26.top/) · 个人维护 · 中文 README
 
 **七种本地编码 Agent 的会话管理桌面工具：浏览/清理历史会话**
 

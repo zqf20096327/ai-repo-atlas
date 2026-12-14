@@ -1,6 +1,6 @@
 # tugcantopaloglu/godot-mcp
 
-⭐ 556 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tugcantopaloglu/godot-mcp) · 个人维护
+⭐ 557 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tugcantopaloglu/godot-mcp) · 个人维护
 
 **给 AI 助手全面控制 Godot 4.x 引擎的 MCP 服务器**
 

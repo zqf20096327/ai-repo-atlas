@@ -1,6 +1,6 @@
 # CerebriumAI/examples
 
-⭐ 525 · Python · 推送 2026-12-06 · [GitHub](https://github.com/CerebriumAI/examples) · [官网](https://docs.cerebrium.ai/) · 组织维护
+⭐ 524 · Python · 推送 2026-12-06 · [GitHub](https://github.com/CerebriumAI/examples) · [官网](https://docs.cerebrium.ai/) · 组织维护
 
 **Cerebrium 无服务器 GPU 平台的官方示例集合**
 

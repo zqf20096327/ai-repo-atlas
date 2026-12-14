@@ -1,6 +1,6 @@
 # doganarif/vectordb
 
-⭐ 12 · Python · 推送 2026-06-23 · [GitHub](https://github.com/doganarif/vectordb) · 个人维护
+⭐ 12 · Python · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/vectordb) · 个人维护
 
 **内存向量数据库：可插拔索引、元数据过滤、FastAPI REST 接口**
 

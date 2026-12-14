@@ -1,6 +1,6 @@
 # xqe-bkflda/dshgo-vmbridge
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xqe-bkflda/dshgo-vmbridge) · [官网](https://github.com/xqe-bkflda/dshgo-vmbridge#readme) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xqe-bkflda/dshgo-vmbridge) · [官网](https://github.com/xqe-bkflda/dshgo-vmbridge#readme) · 个人维护 · 中文 README
 
 **DSH 手机插件：让 AI 通过 adb 操控 AndVM 安卓虚拟机**
 

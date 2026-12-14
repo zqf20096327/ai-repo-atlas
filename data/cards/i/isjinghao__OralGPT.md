@@ -1,6 +1,6 @@
 # isjinghao/OralGPT
 
-⭐ 115 · Python · 推送 2026-12-02 · [GitHub](https://github.com/isjinghao/OralGPT) · [官网](https://arxiv.org/abs/2509.09254) · 组织维护 · 中文 README
+⭐ 115 · Python · 推送 2026-12-14 · [GitHub](https://github.com/isjinghao/OralGPT) · [官网](https://arxiv.org/abs/2509.09254) · 组织维护 · 中文 README
 
 **面向数字牙科的牙科 AI 模型族与基准集合**
 

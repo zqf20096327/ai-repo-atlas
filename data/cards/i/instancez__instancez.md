@@ -1,6 +1,6 @@
 # instancez/instancez
 
-⭐ 69 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
+⭐ 69 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
 
 **给开发者的单二进制 Supabase 开源自托管替代**
 

@@ -1,6 +1,6 @@
 # PacktPublishing/Building-Natural-Language-and-LLM-Pipelines
 
-⭐ 72 · Jupyter Notebook · MIT · 推送 2026-01-01 · [GitHub](https://github.com/PacktPublishing/Building-Natural-Language-and-LLM-Pipelines) · 组织维护
+⭐ 71 · Jupyter Notebook · MIT · 推送 2026-01-01 · [GitHub](https://github.com/PacktPublishing/Building-Natural-Language-and-LLM-Pipelines) · 组织维护
 
 **Packt 图书配套代码：用 Haystack/LangGraph 构建 RAG 与 agent 系统**
 

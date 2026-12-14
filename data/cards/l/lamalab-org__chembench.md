@@ -1,6 +1,6 @@
 # lamalab-org/chembench
 
-⭐ 148 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/lamalab-org/chembench) · [官网](https://chembench.lamalab.org/) · 组织维护
+⭐ 149 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/lamalab-org/chembench) · [官网](https://chembench.lamalab.org/) · 组织维护
 
 **评测 LLM 化学能力的 Python 基准测试套件**
 

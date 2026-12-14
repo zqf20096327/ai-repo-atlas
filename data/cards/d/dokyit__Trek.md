@@ -1,6 +1,6 @@
 # dokyit/Trek
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 组织维护
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 组织维护
 
 **把多个编码 agent 收进统一收件箱的原生桌面客户端**
 

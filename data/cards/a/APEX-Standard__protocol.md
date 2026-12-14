@@ -1,6 +1,6 @@
 # APEX-Standard/protocol
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/APEX-Standard/protocol) · [官网](https://apexstandard.org/) · 组织维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/APEX-Standard/protocol) · [官网](https://apexstandard.org/) · 组织维护
 
 **AI 代理连接金融经纪商的开放 MCP 协议规范**
 

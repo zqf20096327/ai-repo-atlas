@@ -1,6 +1,6 @@
 # ToledoEM/emeansR
 
-⭐ 4 · R · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ToledoEM/emeansR) · [官网](https://toledoem.github.io/emeansR/) · 个人维护
+⭐ 4 · R · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/ToledoEM/emeansR) · [官网](https://toledoem.github.io/emeansR/) · 个人维护
 
 **R 包：为大数据集提供 e-means 聚类实现**
 

@@ -1,6 +1,6 @@
 # sktime/pytorch-forecasting
 
-⭐ 5,020 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sktime/pytorch-forecasting) · [官网](https://pytorch-forecasting.readthedocs.io/) · 组织维护
+⭐ 5,022 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sktime/pytorch-forecasting) · [官网](https://pytorch-forecasting.readthedocs.io/) · 组织维护
 
 **面向研究人员与开发者的 PyTorch 时间序列预测库**
 

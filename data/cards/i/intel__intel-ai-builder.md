@@ -1,6 +1,6 @@
 # intel/intel-ai-builder
 
-⭐ 262 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/intel/intel-ai-builder) · 组织维护
+⭐ 263 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/intel/intel-ai-builder) · 组织维护
 
 **Intel 的 Gen-AI 参考设计平台，含本地优先 Agent 方案 SuperClaw**
 

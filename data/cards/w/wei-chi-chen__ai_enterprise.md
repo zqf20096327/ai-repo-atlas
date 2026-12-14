@@ -1,6 +1,6 @@
 # wei-chi-chen/ai_enterprise
 
-⭐ 5 · Python · 推送 2026-10-31 · [GitHub](https://github.com/wei-chi-chen/ai_enterprise) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **全离线多 agent 自主软件开发框架，本地 Ollama 驱动**
 

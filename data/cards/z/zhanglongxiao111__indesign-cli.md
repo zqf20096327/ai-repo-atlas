@@ -1,6 +1,6 @@
 # zhanglongxiao111/indesign-cli
 
-⭐ 66 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zhanglongxiao111/indesign-cli) · [官网](https://github.com/zhanglongxiao111/indesign-cli/releases/latest) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zhanglongxiao111/indesign-cli) · [官网](https://github.com/zhanglongxiao111/indesign-cli/releases/latest) · 个人维护 · 中文 README
 
 **给 AI Agent 提供 InDesign 自动化能力的命令行工具**
 

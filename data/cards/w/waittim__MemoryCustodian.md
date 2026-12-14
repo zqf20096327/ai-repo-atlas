@@ -1,6 +1,6 @@
 # waittim/MemoryCustodian
 
-⭐ 26 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/waittim/MemoryCustodian) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/waittim/MemoryCustodian) · [官网](https://www.zekun.blog/2026/07/01/memory-custodian/) · 个人维护
 
 **给编码 agent 的项目记忆工具：仓库内 Markdown 持久记忆**
 

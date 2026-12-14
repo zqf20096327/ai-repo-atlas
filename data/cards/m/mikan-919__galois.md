@@ -1,6 +1,6 @@
 # mikan-919/galois
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/mikan-919/galois) · [官网](https://doi.org/10.5281/zenodo.25142663) · 个人维护
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/mikan-919/galois) · [官网](https://doi.org/10.5281/zenodo.25142663) · 个人维护
 
 **面向科研的 O(1) 内存语言模型架构 Rust+CUDA 实验引擎**
 

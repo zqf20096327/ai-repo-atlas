@@ -1,6 +1,6 @@
 # nyldn/claude-octopus
 
-⭐ 4,567 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,570 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
 **面向 Claude Code 的多模型编排插件：让多个 AI 对同一任务给出意见并标记分歧**
 

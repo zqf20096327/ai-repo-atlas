@@ -1,6 +1,6 @@
 # LevRa7/remote-harness-mcp
 
-⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
 
 **把 Gemini/ChatGPT/Claude 变成远程执行节点的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # yannelli/pi-rust
 
-⭐ 58 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
+⭐ 59 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
 **pi 编码 agent 的 Rust 移植版，实现与上游 1:1 对等**
 

@@ -1,6 +1,6 @@
 # wildsurfer/your-mail-mcp
 
-⭐ 21 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wildsurfer/your-mail-mcp) · [官网](https://github.com/wildsurfer/your-mail-mcp#readme) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wildsurfer/your-mail-mcp) · [官网](https://github.com/wildsurfer/your-mail-mcp#readme) · 个人维护
 
 **只读 MCP 服务器：把 IMAP 邮件镜像到本地并供 AI 助手检索**
 

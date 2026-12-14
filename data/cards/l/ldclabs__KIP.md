@@ -1,6 +1,6 @@
 # ldclabs/KIP
 
-⭐ 92 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护
+⭐ 93 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护
 
 **AI agent 持久记忆与学习的开放协议**
 

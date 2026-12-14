@@ -1,6 +1,6 @@
 # nocompiler-dev/NoCompiler
 
-⭐ 174 · Lean · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 175 · Lean · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **为开发者提供机器码层的 Lean 4 形式化验证与类型化汇编框架**
 

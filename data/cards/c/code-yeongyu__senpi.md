@@ -1,6 +1,6 @@
 # code-yeongyu/senpi
 
-⭐ 538 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/code-yeongyu/senpi) · 个人维护
+⭐ 539 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/code-yeongyu/senpi) · 个人维护
 
 **pi-mono 的扩展优先分支：为开发者提供内置扩展的编程 agent CLI**
 

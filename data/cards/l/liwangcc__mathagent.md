@@ -1,6 +1,6 @@
 # liwangcc/mathagent
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/liwangcc/mathagent) · [官网](https://www.mathagent.com.cn) · 个人维护 · 中文 README
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/liwangcc/mathagent) · [官网](https://www.mathagent.com.cn) · 个人维护 · 中文 README
 
 **高中数学教师的私有部署 AI 批阅工作台**
 

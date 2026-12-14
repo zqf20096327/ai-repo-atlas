@@ -1,6 +1,6 @@
 # logan0116/tableflow
 
-⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/logan0116/tableflow) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/logan0116/tableflow) · 个人维护 · 中文 README
 
 **面向 AI Agent 协作的研发治理看板：人只读、Agent 写**
 

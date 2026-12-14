@@ -1,6 +1,6 @@
 # INFOKOM-KI/Wazuh-MCP-Server
 
-⭐ 113 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 组织维护 · 中文 README
+⭐ 112 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 组织维护 · 中文 README
 
 **给蓝队/安全运营者的 Wazuh SIEM MCP 服务器：让 Claude 客户端执行 174 个安全工具**
 

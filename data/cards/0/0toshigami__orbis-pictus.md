@@ -1,6 +1,6 @@
 # 0toshigami/orbis-pictus
 
-⭐ 27 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/0toshigami/orbis-pictus) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/0toshigami/orbis-pictus) · 个人维护
 
 **点击即探索的 AI 绘制图画书浏览器，每页实时生成**
 

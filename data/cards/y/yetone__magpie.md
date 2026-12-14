@@ -1,6 +1,6 @@
 # yetone/magpie
 
-⭐ 48,182 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 48,493 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
 **把已订阅的多家模型套餐池化，供任意 agent 共用与故障切换**
 

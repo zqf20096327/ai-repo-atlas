@@ -1,6 +1,6 @@
 # Neruvik/Neruvik-IDE
 
-⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Neruvik/Neruvik-IDE) · [官网](https://neruvik.github.io/Neruvik-IDE/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Neruvik/Neruvik-IDE) · [官网](https://neruvik.github.io/Neruvik-IDE/) · 个人维护
 
 **开发者用的 Rust 原生桌面 IDE，集成编辑器、Git、数据库与 AI agent**
 

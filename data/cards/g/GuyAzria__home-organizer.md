@@ -1,6 +1,6 @@
 # GuyAzria/home-organizer
 
-⭐ 50 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/GuyAzria/home-organizer) · 个人维护
+⭐ 50 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/GuyAzria/home-organizer) · 个人维护
 
 **Home Assistant 家庭库存管理面板，含 AI 语音助手**
 

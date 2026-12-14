@@ -1,6 +1,6 @@
 # liwidale/diffread
 
-⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/liwidale/diffread) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/liwidale/diffread) · 个人维护
 
 **为编码 Agent 本地文件读取去重，省 token 且不破坏 KV cache**
 

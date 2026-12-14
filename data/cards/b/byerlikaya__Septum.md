@@ -1,6 +1,6 @@
 # byerlikaya/Septum
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/byerlikaya/Septum) · [官网](https://byerlikaya.github.io/Septum) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/byerlikaya/Septum) · [官网](https://byerlikaya.github.io/Septum) · 个人维护
 
 **本地脱敏中间件：让云 LLM 处理文档不泄露个人数据**
 

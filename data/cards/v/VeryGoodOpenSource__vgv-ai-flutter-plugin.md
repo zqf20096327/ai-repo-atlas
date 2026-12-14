@@ -1,6 +1,6 @@
 # VeryGoodOpenSource/vgv-ai-flutter-plugin
 
-⭐ 187 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/VeryGoodOpenSource/vgv-ai-flutter-plugin) · 组织维护
+⭐ 186 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/VeryGoodOpenSource/vgv-ai-flutter-plugin) · 组织维护
 
 **为 Flutter/Dart 开发提供最佳实践技能的 Claude Code 插件**
 

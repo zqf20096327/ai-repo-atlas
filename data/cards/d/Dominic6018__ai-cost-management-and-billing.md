@@ -1,6 +1,6 @@
 # Dominic6018/ai-cost-management-and-billing
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Dominic6018/ai-cost-management-and-billing) · [官网](https://ai-cost-management-and-billing.vercel.app) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Dominic6018/ai-cost-management-and-billing) · [官网](https://ai-cost-management-and-billing.vercel.app) · 个人维护
 
 **给 AI 应用企业追踪每笔 API 成本并按用量向客户计费**
 

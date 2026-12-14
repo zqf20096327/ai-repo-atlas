@@ -1,6 +1,6 @@
 # zyx0814/FilePress
 
-⭐ 1,125 · PHP · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/zyx0814/FilePress) · [官网](https://filepress.cn) · 个人维护 · 中文 README
+⭐ 1,124 · PHP · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/zyx0814/FilePress) · [官网](https://filepress.cn) · 个人维护 · 中文 README
 
 **文件驱动型建站系统：网盘管理与文件发布网站，带 AI 标注**
 

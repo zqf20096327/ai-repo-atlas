@@ -1,6 +1,6 @@
 # mujingquan835/Dawang-ppt
 
-⭐ 192 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mujingquan835/Dawang-ppt) · 个人维护 · 中文 README
+⭐ 194 · JavaScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/mujingquan835/Dawang-ppt) · 个人维护 · 中文 README
 
 **给汇报者的中文 PPT 组版引擎：素材直出可编辑 HTML/PPTX**
 

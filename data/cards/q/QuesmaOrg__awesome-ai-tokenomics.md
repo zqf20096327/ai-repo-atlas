@@ -1,6 +1,6 @@
 # QuesmaOrg/awesome-ai-tokenomics
 
-⭐ 228 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
+⭐ 229 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
 
 **AI token 成本治理的资源清单：计量、优化与预算控制**
 

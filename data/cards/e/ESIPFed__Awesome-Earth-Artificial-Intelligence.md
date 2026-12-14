@@ -1,6 +1,6 @@
 # ESIPFed/Awesome-Earth-Artificial-Intelligence
 
-⭐ 255 · CC0-1.0 · 推送 2026-10-13 · [GitHub](https://github.com/ESIPFed/Awesome-Earth-Artificial-Intelligence) · 组织维护
+⭐ 256 · CC0-1.0 · 推送 2026-10-13 · [GitHub](https://github.com/ESIPFed/Awesome-Earth-Artificial-Intelligence) · 组织维护
 
 **地球科学 AI 资源策展清单：教程、软件、数据集与论文**
 

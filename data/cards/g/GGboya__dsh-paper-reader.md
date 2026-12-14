@@ -1,6 +1,6 @@
 # GGboya/dsh-paper-reader
 
-⭐ 70 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GGboya/dsh-paper-reader) · 个人维护 · 中文 README
+⭐ 71 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/GGboya/dsh-paper-reader) · 个人维护 · 中文 README
 
 **dsh 插件：论文 PDF 伴读工作台，回答自带页码可跳回原文**
 

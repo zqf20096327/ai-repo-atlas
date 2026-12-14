@@ -1,6 +1,6 @@
 # tecno-consultores/llm-lab
 
-⭐ 19 · Shell · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/tecno-consultores/llm-lab) · [官网](https://www.tecnoconsultores.net/) · 组织维护
+⭐ 20 · Shell · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/tecno-consultores/llm-lab) · [官网](https://www.tecnoconsultores.net/) · 组织维护
 
 **Docker Compose 编排：一键部署 n8n、Ollama、OpenWebUI 等 LLM 工具栈**
 

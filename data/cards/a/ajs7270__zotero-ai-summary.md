@@ -1,6 +1,6 @@
 # ajs7270/zotero-ai-summary
 
-⭐ 19 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ajs7270/zotero-ai-summary) · [官网]( https://github.com/ajs7270/zotero-ai-summary/releases/latest) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ajs7270/zotero-ai-summary) · [官网]( https://github.com/ajs7270/zotero-ai-summary/releases/latest) · 个人维护
 
 **Zotero 插件+AI CLI 技能：把 AI 论文笔记存为 Zotero 子笔记**
 

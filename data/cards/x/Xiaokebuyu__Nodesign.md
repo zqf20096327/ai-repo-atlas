@@ -1,6 +1,6 @@
 # Xiaokebuyu/Nodesign
 
-⭐ 40 · JavaScript · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/Xiaokebuyu/Nodesign) · [官网](https://nodesign.xiaobuyu.trade/welcome/) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/Xiaokebuyu/Nodesign) · [官网](https://nodesign.xiaobuyu.trade/welcome/) · 个人维护 · 中文 README
 
 **以无限画布为共同工作台的 Agent 创作工具，生成网站/演示稿/文档**
 

@@ -1,6 +1,6 @@
 # saberfazliahmadi/eu-trustworthy-llm-stack
 
-⭐ 6 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack) · [官网](https://youtu.be/aAaHqpCTtXQ) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack) · [官网](https://youtu.be/aAaHqpCTtXQ) · 个人维护
 
 **EU AI Act 高风险 HR 助手的可信 LLM 参考实现与审计工具集**
 

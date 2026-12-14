@@ -1,6 +1,6 @@
 # Mas-inx/lumen-ai-video-editor
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Mas-inx/lumen-ai-video-editor) · [官网](https://github.com/Mas-inx/lumen-ai-video-editor/releases/latest) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Mas-inx/lumen-ai-video-editor) · [官网](https://github.com/Mas-inx/lumen-ai-video-editor/releases/latest) · 组织维护
 
 **Windows 桌面 AI 视频编辑器：AI 助手可看、听、剪辑时间线**
 

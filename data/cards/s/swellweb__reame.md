@@ -1,6 +1,6 @@
 # swellweb/reame
 
-⭐ 114 · C++ · MIT · 推送 2026-10-12 · [GitHub](https://github.com/swellweb/reame) · [官网](https://swellweb.github.io/reame/) · 组织维护
+⭐ 113 · C++ · MIT · 推送 2026-10-12 · [GitHub](https://github.com/swellweb/reame) · [官网](https://swellweb.github.io/reame/) · 组织维护
 
 **面向普通 CPU 的 LLM 推理服务器，主打三值模型与免费云实例**
 

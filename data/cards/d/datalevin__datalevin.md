@@ -1,6 +1,6 @@
 # datalevin/datalevin
 
-⭐ 1,504 · Clojure · EPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/datalevin/datalevin) · [官网](https://datalevin.org) · 个人维护
+⭐ 1,504 · Clojure · EPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/datalevin/datalevin) · [官网](https://datalevin.org) · 个人维护
 
 **支持内嵌 AI 推理的多模式 Datalog 数据库**
 

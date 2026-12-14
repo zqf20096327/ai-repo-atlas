@@ -1,6 +1,6 @@
 # AnuragTimilsina/deutsch-cv-tailor
 
-⭐ 24 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AnuragTimilsina/deutsch-cv-tailor) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AnuragTimilsina/deutsch-cv-tailor) · 个人维护
 
 **面向德国求职市场的本地 AI 简历定制工作室**
 

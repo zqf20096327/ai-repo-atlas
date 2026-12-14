@@ -1,6 +1,6 @@
 # taigrr/ssh-mcp
 
-⭐ 14 · Go · 0BSD · 推送 2026-12-06 · [GitHub](https://github.com/taigrr/ssh-mcp) · [官网](https://pkg.go.dev/github.com/taigrr/ssh-mcp) · 个人维护
+⭐ 14 · Go · 0BSD · 推送 2026-12-13 · [GitHub](https://github.com/taigrr/ssh-mcp) · [官网](https://pkg.go.dev/github.com/taigrr/ssh-mcp) · 个人维护
 
 **给 AI 编程 agent 提供持久 SSH 会话的 MCP 服务器**
 

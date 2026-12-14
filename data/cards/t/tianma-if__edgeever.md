@@ -1,6 +1,6 @@
 # tianma-if/edgeever
 
-⭐ 4,272 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,292 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
 **自托管 AI 笔记与知识库应用，Evernote/Obsidian 替代品**
 

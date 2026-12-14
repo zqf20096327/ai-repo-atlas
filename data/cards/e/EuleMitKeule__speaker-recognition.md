@@ -1,6 +1,6 @@
 # EuleMitKeule/speaker-recognition
 
-⭐ 58 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/EuleMitKeule/speaker-recognition) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/EuleMitKeule/speaker-recognition) · 个人维护
 
 **为 Home Assistant 提供基于声纹的说话人识别服务**
 

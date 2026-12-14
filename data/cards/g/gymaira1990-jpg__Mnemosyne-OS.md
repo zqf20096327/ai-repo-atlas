@@ -1,6 +1,6 @@
 # gymaira1990-jpg/Mnemosyne-OS
 
-⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gymaira1990-jpg/Mnemosyne-OS) · [官网](https://g-cat.cn) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gymaira1990-jpg/Mnemosyne-OS) · [官网](https://g-cat.cn) · 个人维护 · 中文 README
 
 **给 AI agent 的自托管长期记忆系统，对话编目为可溯源卡片**
 

@@ -1,6 +1,6 @@
 # ewhacc/tandem
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ewhacc/tandem) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ewhacc/tandem) · 个人维护
 
 **在工作站 GPU+CPU 协同上以 vLLM 服务 MoE 大模型的推理引擎**
 

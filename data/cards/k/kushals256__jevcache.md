@@ -1,6 +1,6 @@
 # kushals256/jevcache
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.vercel.app) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.vercel.app) · 个人维护
 
 **OpenAI 兼容的本地聊天响应缓存代理，同意图问题跳过模型调用**
 

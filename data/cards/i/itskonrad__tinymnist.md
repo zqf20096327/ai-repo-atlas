@@ -1,6 +1,6 @@
 # itskonrad/tinymnist
 
-⭐ 1,291 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/itskonrad/tinymnist) · [官网](https://itskonrad.com/blog/neural-network-in-200-lines-of-c/) · 个人维护
+⭐ 1,290 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/itskonrad/tinymnist) · [官网](https://itskonrad.com/blog/neural-network-in-200-lines-of-c/) · 个人维护
 
 **纯 C 实现的极简 MNIST 手写数字分类神经网络**
 

@@ -1,6 +1,6 @@
 # getosmo/osmo-ai-plugins
 
-⭐ 11 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/getosmo/osmo-ai-plugins) · [官网](https://getosmo.app/ai-calls/mcp-phone-calls-for-agents) · 组织维护
+⭐ 11 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/getosmo/osmo-ai-plugins) · [官网](https://getosmo.app/ai-calls/mcp-phone-calls-for-agents) · 组织维护
 
 **让 ChatGPT/Claude 等 AI 客户代打电话并接听的 MCP 服务**
 

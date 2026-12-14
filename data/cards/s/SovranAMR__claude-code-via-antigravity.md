@@ -1,6 +1,6 @@
 # SovranAMR/claude-code-via-antigravity
 
-⭐ 49 · JavaScript · NOASSERTION · 推送 2026-02-13 · [GitHub](https://github.com/SovranAMR/claude-code-via-antigravity) · [官网](https://github.com/SovranAMR/claude-code-via-antigravity#quick-start) · 个人维护
+⭐ 50 · JavaScript · NOASSERTION · 推送 2026-02-13 · [GitHub](https://github.com/SovranAMR/claude-code-via-antigravity) · [官网](https://github.com/SovranAMR/claude-code-via-antigravity#quick-start) · 个人维护
 
 **本地代理：用 Google 订阅免费驱动 Claude Code CLI**
 

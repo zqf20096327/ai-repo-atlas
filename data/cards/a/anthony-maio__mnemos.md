@@ -1,6 +1,6 @@
 # anthony-maio/mnemos
 
-⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
 
 **给编程 agent 的本地分层记忆层（MCP）**
 

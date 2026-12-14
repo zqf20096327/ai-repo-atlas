@@ -1,6 +1,6 @@
 # victoralcazardev/rx7900xtx-local-llm
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护
 
 **单卡 RX 7900 XTX 跑本地 LLM 的配置、启动器与基准文档集**
 

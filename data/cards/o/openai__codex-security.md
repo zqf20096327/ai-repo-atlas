@@ -1,6 +1,6 @@
 # openai/codex-security
 
-⭐ 14,703 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/openai/codex-security) · [官网](https://developers.openai.com/codex/security) · 组织维护
+⭐ 14,714 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/openai/codex-security) · [官网](https://developers.openai.com/codex/security) · 组织维护
 
 **给开发者的 AI 安全扫描 CLI/SDK：查找、验证并修复代码漏洞**
 

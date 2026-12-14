@@ -1,6 +1,6 @@
 # 1jehuang/jcode
 
-⭐ 22,544 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
+⭐ 22,583 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
 
 **面向重负载多智能体开发流程的 Rust 编码代理工具**
 

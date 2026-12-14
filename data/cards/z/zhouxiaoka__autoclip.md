@@ -1,6 +1,6 @@
 # zhouxiaoka/autoclip
 
-⭐ 23,982 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
+⭐ 24,101 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
 
 **开源 AI 视频剪辑桌面工具：长视频一键剪成多平台短视频**
 

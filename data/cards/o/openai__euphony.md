@@ -1,6 +1,6 @@
 # openai/euphony
 
-⭐ 426 · TypeScript · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/openai/euphony) · [官网](https://openai.github.io/euphony/) · 组织维护
+⭐ 428 · TypeScript · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/openai/euphony) · [官网](https://openai.github.io/euphony/) · 组织维护
 
 **在浏览器中可视化 Harmony 对话与 Codex 会话数据的查看器**
 

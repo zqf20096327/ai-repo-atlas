@@ -1,6 +1,6 @@
 # niuniu-869/humanitys-last-math-book
 
-⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/niuniu-869/humanitys-last-math-book) · 个人维护 · 中文 README
+⭐ 19 · Python · CC-BY-SA-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/niuniu-869/humanitys-last-math-book) · 个人维护 · 中文 README
 
 **从中学数学讲到读懂大模型的开源自学教材（11 册 97 章）**
 

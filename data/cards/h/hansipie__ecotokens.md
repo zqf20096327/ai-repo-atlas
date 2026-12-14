@@ -1,6 +1,6 @@
 # hansipie/ecotokens
 
-⭐ 26 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
 
 **AI 编码代理的 token 压缩工具：拦截并精简工具输出，TUI 展示节省额**
 

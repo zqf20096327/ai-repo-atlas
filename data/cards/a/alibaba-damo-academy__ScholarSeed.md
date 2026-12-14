@@ -1,6 +1,6 @@
 # alibaba-damo-academy/ScholarSeed
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/alibaba-damo-academy/ScholarSeed) · [官网](https://scholarseed.damo.alibaba.com/) · 组织维护 · 中文 README
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/alibaba-damo-academy/ScholarSeed) · [官网](https://scholarseed.damo.alibaba.com/) · 组织维护 · 中文 README
 
 **给科研人员的本地优先 AI 科研工作台：检索、阅读、写作一体化**
 

@@ -1,6 +1,6 @@
 # JhCircle/Awesome-LLM-Empathy
 
-⭐ 83 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JhCircle/Awesome-LLM-Empathy) · [官网](https://arxiv.org/abs/2512.01282) · 个人维护
+⭐ 83 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JhCircle/Awesome-LLM-Empathy) · [官网](https://arxiv.org/abs/2512.01282) · 个人维护
 
 **面向研究者的 LLM 共情研究论文清单**
 

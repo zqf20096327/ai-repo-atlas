@@ -1,6 +1,6 @@
 # IWhitebird/claude-jr
 
-⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/IWhitebird/claude-jr) · [官网](https://claudejr.iwhitebird.com) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/IWhitebird/claude-jr) · [官网](https://claudejr.iwhitebird.com) · 个人维护
 
 **终端里的轻量编码 agent：Rust 单二进制替代 Claude Code**
 

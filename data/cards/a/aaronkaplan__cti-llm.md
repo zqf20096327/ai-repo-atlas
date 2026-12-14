@@ -1,6 +1,6 @@
 # aaronkaplan/cti-llm
 
-⭐ 24 · Jupyter Notebook · 推送 2026-09-09 · [GitHub](https://github.com/aaronkaplan/cti-llm) · 个人维护
+⭐ 24 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/aaronkaplan/cti-llm) · 个人维护
 
 **LLM 用于 CTI 报告的用例演示代码集（会议演讲配套）**
 

@@ -1,6 +1,6 @@
 # funsanity/Spine-AI-Generator
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/funsanity/Spine-AI-Generator) · 个人维护 · 中文 README
+⭐ 123 · JavaScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/funsanity/Spine-AI-Generator) · 个人维护 · 中文 README
 
 **给 2D 游戏开发者：AI 把立绘自动拆件、建骨骼、导出 Spine 工程**
 

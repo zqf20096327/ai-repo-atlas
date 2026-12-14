@@ -1,6 +1,6 @@
 # rtrelease/Jetson-Symbolics-Neuromorphics
 
-⭐ 16 · 推送 2026-12-06 · [GitHub](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics) · 个人维护
+⭐ 16 · 推送 2026-12-13 · [GitHub](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics) · 个人维护
 
 **面向 Jetson 边缘实验室的神经符号/神经形态 AI 实验笔记合集（60+ 篇）**
 

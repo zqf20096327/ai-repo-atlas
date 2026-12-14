@@ -1,6 +1,6 @@
 # alepot55/agentrial
 
-⭐ 20 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/alepot55/agentrial) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/alepot55/agentrial) · 个人维护
 
 **AI agent 统计评测框架：多次运行给出置信区间与失败归因**
 

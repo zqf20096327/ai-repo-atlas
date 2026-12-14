@@ -1,6 +1,6 @@
 # kiss-kedaya/chanshui
 
-⭐ 36 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kiss-kedaya/chanshui) · [官网](https://chanshui.dev) · 个人维护 · 中文 README
+⭐ 39 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kiss-kedaya/chanshui) · [官网](https://chanshui.dev) · 个人维护 · 中文 README
 
 **自托管 LLM 网关审计站：核验声称模型是否真被服务**
 

@@ -1,6 +1,6 @@
 # Hsuant/TaiChu
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Hsuant/TaiChu) · [官网](https://blog.devnest.top) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Hsuant/TaiChu) · [官网](https://blog.devnest.top) · 个人维护 · 中文 README
 
 **从零训练 Decoder-Only Transformer 与 BPE 分词器的全流程工程**
 

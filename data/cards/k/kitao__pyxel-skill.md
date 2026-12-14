@@ -1,6 +1,6 @@
 # kitao/pyxel-skill
 
-⭐ 16 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kitao/pyxel-skill) · [官网](https://github.com/kitao/pyxel-mcp) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kitao/pyxel-skill) · [官网](https://github.com/kitao/pyxel-mcp) · 个人维护
 
 **指导 agent 开发与验证 Pyxel 复古游戏的 Claude 技能插件**
 

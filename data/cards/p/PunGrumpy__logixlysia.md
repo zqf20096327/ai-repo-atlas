@@ -1,6 +1,6 @@
 # PunGrumpy/logixlysia
 
-⭐ 277 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
+⭐ 277 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
 
 **面向 ElysiaJS 开发者的请求日志插件库**
 

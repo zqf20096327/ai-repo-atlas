@@ -1,6 +1,6 @@
 # KrisTHL181/zhihu-toolkit
 
-⭐ 33 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/KrisTHL181/zhihu-toolkit) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/KrisTHL181/zhihu-toolkit) · 个人维护
 
 **把终端变成知乎全功能客户端的 CLI 工具包**
 

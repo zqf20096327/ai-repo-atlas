@@ -1,6 +1,6 @@
 # bjornfix/mcp-abilities-rankmath
 
-⭐ 16 · PHP · 推送 2026-11-22 · [GitHub](https://github.com/bjornfix/mcp-abilities-rankmath) · [官网](https://devenia.com/plugins/mcp-abilities-rankmath/) · 个人维护
+⭐ 16 · PHP · 推送 2026-12-13 · [GitHub](https://github.com/bjornfix/mcp-abilities-rankmath) · [官网](https://devenia.com/plugins/mcp-abilities-rankmath/) · 个人维护
 
 **WordPress 插件：让 MCP agent 读写 Rank Math SEO 数据**
 

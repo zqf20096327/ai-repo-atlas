@@ -1,6 +1,6 @@
 # vicky002/AlgoWiki
 
-⭐ 4,227 · CSS · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vicky002/AlgoWiki) · [官网](https://vikeshtiwari.com) · 个人维护
+⭐ 4,226 · CSS · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vicky002/AlgoWiki) · [官网](https://vikeshtiwari.com) · 个人维护
 
 **计算机科学多主题学习资源的链接合集仓库**
 

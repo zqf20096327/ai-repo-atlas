@@ -1,6 +1,6 @@
 # iamtouchskyer/memex
 
-⭐ 144 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iamtouchskyer/memex) · [官网](https://memra.vercel.app) · 个人维护 · 中文 README
+⭐ 144 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iamtouchskyer/memex) · [官网](https://memra.vercel.app) · 个人维护 · 中文 README
 
 **AI 编程 agent 的持久记忆系统，跨会话保存知识卡片**
 

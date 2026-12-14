@@ -1,6 +1,6 @@
 # farhanic017/vision-tool
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/farhanic017/vision-tool) · [官网](https://github.com/farhanic017/vision-tool) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/farhanic017/vision-tool) · [官网](https://github.com/farhanic017/vision-tool) · 个人维护
 
 **为 AI 编码助手和本地 LLM 提供图像/视频理解的 MCP 视觉服务器**
 

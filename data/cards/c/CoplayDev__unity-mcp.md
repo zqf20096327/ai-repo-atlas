@@ -1,6 +1,6 @@
 # CoplayDev/unity-mcp
 
-⭐ 16,641 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CoplayDev/unity-mcp) · [官网](https://coplaydev.github.io/unity-mcp/) · 组织维护 · 中文 README
+⭐ 16,662 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CoplayDev/unity-mcp) · [官网](https://coplaydev.github.io/unity-mcp/) · 组织维护 · 中文 README
 
 **Unity 编辑器的 MCP 桥：让 AI 助手操作资产、场景与脚本**
 

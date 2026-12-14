@@ -1,6 +1,6 @@
 # PdB333/cortex
 
-⭐ 36 · C++ · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PdB333/cortex) · 个人维护
+⭐ 37 · C++ · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PdB333/cortex) · 个人维护
 
 **Windows 逆向分析工作台，AI agent 可经 MCP 驱动**
 

@@ -1,6 +1,6 @@
 # wangkai930418/awesome-diffusion-categorized
 
-⭐ 2,222 · 推送 2026-03-16 · [GitHub](https://github.com/wangkai930418/awesome-diffusion-categorized) · 个人维护
+⭐ 2,221 · 推送 2026-03-16 · [GitHub](https://github.com/wangkai930418/awesome-diffusion-categorized) · 个人维护
 
 **按子领域分类的扩散模型论文清单，供研究者检索**
 

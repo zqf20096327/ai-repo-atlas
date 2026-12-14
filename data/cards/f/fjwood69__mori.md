@@ -1,6 +1,6 @@
 # fjwood69/mori
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/fjwood69/mori) · [官网](https://moriapp.dev/) · 个人维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/fjwood69/mori) · [官网](https://moriapp.dev/) · 个人维护
 
 **给 AI 编程代理提供带来源治理的共享记忆层**
 

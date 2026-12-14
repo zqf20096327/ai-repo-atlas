@@ -1,6 +1,6 @@
 # tinaponting/ai-robots-scrapers
 
-⭐ 12 · 推送 2026-12-11 · [GitHub](https://github.com/tinaponting/ai-robots-scrapers) · 个人维护
+⭐ 12 · 推送 2026-12-13 · [GitHub](https://github.com/tinaponting/ai-robots-scrapers) · 个人维护
 
 **阻挡 AI 爬虫的配置清单：robots.txt/htaccess/nginx 等多格式**
 

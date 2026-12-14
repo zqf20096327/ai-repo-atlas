@@ -1,6 +1,6 @@
 # GeneralSubhra/variant-analysis-evo2
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/GeneralSubhra/variant-analysis-evo2) · 个人维护
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/GeneralSubhra/variant-analysis-evo2) · 个人维护
 
 **用 Evo2 基因组大模型预测 DNA 变异致病性的全栈 Web 应用**
 

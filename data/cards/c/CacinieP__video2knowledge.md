@@ -1,6 +1,6 @@
 # CacinieP/video2knowledge
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CacinieP/video2knowledge) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CacinieP/video2knowledge) · 个人维护 · 中文 README
 
 **视频转字幕/笔记/Anki 卡片的 Agent Skill，全本地处理**
 

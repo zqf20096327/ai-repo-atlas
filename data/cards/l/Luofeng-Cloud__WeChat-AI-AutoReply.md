@@ -1,6 +1,6 @@
 # Luofeng-Cloud/WeChat-AI-AutoReply
 
-⭐ 311 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
+⭐ 314 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
 
 **给 PC 微信用户提供白名单内 AI 自动回复的桌面工具**
 

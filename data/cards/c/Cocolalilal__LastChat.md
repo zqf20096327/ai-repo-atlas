@@ -1,6 +1,6 @@
 # Cocolalilal/LastChat
 
-⭐ 423 · Kotlin · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Cocolalilal/LastChat) · 个人维护
+⭐ 422 · Kotlin · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Cocolalilal/LastChat) · 个人维护
 
 **Android 端多提供商 BYOK AI 聊天助手（RikkaHub 的 fork）**
 

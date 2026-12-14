@@ -1,6 +1,6 @@
 # skybleak333/hindsight-php
 
-⭐ 3 · PHP · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skybleak333/hindsight-php) · 个人维护
+⭐ 4 · PHP · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skybleak333/hindsight-php) · 个人维护
 
 **为 PHP/Laravel AI agent 接入 Hindsight 长期记忆服务器的客户端库**
 

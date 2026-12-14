@@ -1,6 +1,6 @@
 # iree-org/iree
 
-⭐ 4,047 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/iree-org/iree) · [官网](http://iree.dev/) · 组织维护
+⭐ 4,046 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/iree-org/iree) · [官网](http://iree.dev/) · 组织维护
 
 **面向 ML 模型的 MLIR 编译器与运行时工具链**
 

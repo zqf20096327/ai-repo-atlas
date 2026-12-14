@@ -1,6 +1,6 @@
 # agentmessaging/protocol
 
-⭐ 42 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
+⭐ 42 · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
 **AI agent 跨系统安全互发消息的开放联邦协议标准**
 

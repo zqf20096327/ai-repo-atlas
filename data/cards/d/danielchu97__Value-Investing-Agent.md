@@ -1,6 +1,6 @@
 # danielchu97/Value-Investing-Agent
 
-⭐ 27 · TypeScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/danielchu97/Value-Investing-Agent) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/danielchu97/Value-Investing-Agent) · 个人维护 · 中文 README
 
 **面向价值投资者的 MCP 服务器：格雷厄姆/巴菲特式股票分析**
 

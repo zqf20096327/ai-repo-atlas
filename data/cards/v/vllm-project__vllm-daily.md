@@ -1,6 +1,6 @@
 # vllm-project/vllm-daily
 
-⭐ 57 · 推送 2026-12-08 · [GitHub](https://github.com/vllm-project/vllm-daily) · 组织维护
+⭐ 57 · 推送 2026-12-14 · [GitHub](https://github.com/vllm-project/vllm-daily) · 组织维护
 
 **vLLM 已合并 PR 的每日汇总仓库，可订阅 RSS**
 

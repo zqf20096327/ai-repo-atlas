@@ -1,6 +1,6 @@
 # kiycoh/silica-core
 
-⭐ 71 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
+⭐ 71 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
 
 **给 coding agent 提供本地检索 MCP 工具，不在回路中调用模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

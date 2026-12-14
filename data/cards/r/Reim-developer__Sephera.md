@@ -1,6 +1,6 @@
 # Reim-developer/Sephera
 
-⭐ 78 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Reim-developer/Sephera) · [官网](https://sephera.vercel.app) · 个人维护
+⭐ 78 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Reim-developer/Sephera) · [官网](https://sephera.vercel.app) · 个人维护
 
 **给开发者回答“改这个文件会影响什么”的依赖分析 CLI**
 

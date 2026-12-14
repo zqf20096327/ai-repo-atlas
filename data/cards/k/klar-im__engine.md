@@ -1,6 +1,6 @@
 # klar-im/engine
 
-⭐ 13 · C++ · AGPL-3.0 · 推送 2026-10-08 · [GitHub](https://github.com/klar-im/engine) · [官网](https://klar.im/) · 组织维护
+⭐ 13 · C++ · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/klar-im/engine) · [官网](https://klar.im/) · 组织维护
 
 **自建邮件服务器上的 transformer 垃圾邮件过滤引擎**
 

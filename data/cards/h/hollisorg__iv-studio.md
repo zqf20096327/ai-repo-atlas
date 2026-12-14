@@ -1,6 +1,6 @@
 # hollisorg/iv-studio
 
-⭐ 189 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
+⭐ 189 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
 **在本地 PC 生成短片的 AI 电影工作室桌面应用**
 

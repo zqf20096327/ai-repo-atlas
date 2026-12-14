@@ -1,6 +1,6 @@
 # tntexploding/StruInfo
 
-⭐ 92 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/tntexploding/StruInfo) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tntexploding/StruInfo) · 个人维护 · 中文 README
 
 **自托管个人文档知识库：整理检索、问答与图谱**
 

@@ -1,6 +1,6 @@
 # Illusory-moon/bot-mindscape
 
-⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Illusory-moon/bot-mindscape) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Illusory-moon/bot-mindscape) · 个人维护 · 中文 README
 
 **为 AstrBot 群聊 bot 注入长期记忆与人设化表达的插件框架**
 

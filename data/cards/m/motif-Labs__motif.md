@@ -1,6 +1,6 @@
 # motif-Labs/motif
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/motif-Labs/motif) · [官网](https://www.getmotif.dev/) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/motif-Labs/motif) · [官网](https://www.getmotif.dev/) · 组织维护
 
 **自托管的 AI agent 经验图谱：会话记忆、人工审核与评测数据集**
 

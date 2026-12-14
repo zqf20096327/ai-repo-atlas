@@ -1,6 +1,6 @@
 # 001TMF/harness-forge
 
-⭐ 86 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/001TMF/harness-forge) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/001TMF/harness-forge) · 个人维护
 
 **Claude Code 技能：通过 propose→score→Pareto 循环优化模型外围脚手架**
 

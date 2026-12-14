@@ -1,6 +1,6 @@
 # HappyFox001/CleanJepa
 
-⭐ 473 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
+⭐ 489 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
 
 **面向 ML 研究者的纯 PyTorch JEPA 与潜空间世界模型框架**
 

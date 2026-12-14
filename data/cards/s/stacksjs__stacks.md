@@ -1,6 +1,6 @@
 # stacksjs/stacks
 
-⭐ 640 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 个人维护
+⭐ 640 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 个人维护
 
 **全栈开发框架：一站式开发前端、后端、桌面应用与云基础设施**
 

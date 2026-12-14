@@ -1,6 +1,6 @@
 # aws-samples/sample-agentic-attack-tree-generator
 
-⭐ 84 · TypeScript · MIT-0 · 推送 2026-10-30 · [GitHub](https://github.com/aws-samples/sample-agentic-attack-tree-generator) · [官网](http://aws-samples.github.io/sample-agentic-attack-tree-generator/) · 组织维护
+⭐ 85 · TypeScript · MIT-0 · 推送 2026-10-30 · [GitHub](https://github.com/aws-samples/sample-agentic-attack-tree-generator) · [官网](http://aws-samples.github.io/sample-agentic-attack-tree-generator/) · 组织维护
 
 **基于多 Agent 的威胁建模平台：从代码库自动生成攻击树**
 

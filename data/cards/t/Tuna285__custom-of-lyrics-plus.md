@@ -1,6 +1,6 @@
 # Tuna285/custom-of-lyrics-plus
 
-⭐ 19 · JavaScript · LGPL-2.1 · 推送 2026-11-13 · [GitHub](https://github.com/Tuna285/custom-of-lyrics-plus) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · LGPL-2.1 · 推送 2026-12-13 · [GitHub](https://github.com/Tuna285/custom-of-lyrics-plus) · 个人维护 · 中文 README
 
 **Spicetify 歌词插件：AI 翻译歌词并显示注音与视频背景**
 

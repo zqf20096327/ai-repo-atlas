@@ -1,6 +1,6 @@
 # PalakVerma-github/compphish-phishing-detection
 
-⭐ 6 · Jupyter Notebook · 推送 2026-10-31 · [GitHub](https://github.com/PalakVerma-github/compphish-phishing-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习钓鱼网站检测研究：比较 URL/HTML/组合特征**
 

@@ -1,6 +1,6 @@
 # mcpware/ui-annotator-mcp
 
-⭐ 21 · JavaScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/mcpware/ui-annotator-mcp) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/mcpware/ui-annotator-mcp) · 组织维护 · 中文 README
 
 **给网页元素加悬浮标签的 MCP server，让人与 AI 共用元素名**
 

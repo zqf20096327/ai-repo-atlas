@@ -1,6 +1,6 @@
 # JuliaPOMDP/POMDPs.jl
 
-⭐ 772 · Julia · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/JuliaPOMDP/POMDPs.jl) · [官网](http://juliapomdp.github.io/POMDPs.jl/latest/) · 组织维护
+⭐ 772 · Julia · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JuliaPOMDP/POMDPs.jl) · [官网](http://juliapomdp.github.io/POMDPs.jl/latest/) · 组织维护
 
 **Julia 的 MDP/POMDP 定义、求解与仿真接口框架**
 

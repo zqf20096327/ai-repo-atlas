@@ -1,6 +1,6 @@
 # mrconter1/vibemathed
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mrconter1/vibemathed) · [官网](https://vibemathed.com) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mrconter1/vibemathed) · [官网](https://vibemathed.com) · 组织维护
 
 **社区编目的 AI 解决数学问题记录库，含显著性评分与验证标签**
 

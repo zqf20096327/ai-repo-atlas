@@ -1,6 +1,6 @@
 # Dami-wq-k03/nano-lmcache
 
-⭐ 46 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Dami-wq-k03/nano-lmcache) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Dami-wq-k03/nano-lmcache) · 个人维护 · 中文 README
 
 **教学级 KV 缓存复用实现：分步讲解前缀缓存原理**
 

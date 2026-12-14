@@ -1,6 +1,6 @@
 # hamzahossainX/Bizora
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-13 · [GitHub](https://github.com/hamzahossainX/Bizora) · [官网](https://frontend-alpha-ruby-16.vercel.app) · 个人维护 · 中文 README
 
 **电商与客服企业的一体化业务数据与运营平台**
 
@@ -46,12 +46,12 @@ Django/DRF 后端，提供规范化的业务数据管理、确定性身份解析
 ```mermaid
 xychart-beta
     title "hamzahossainX/Bizora 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-11"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-05 3 → 2026-12-11 4（+1）
+2026-12-05 3 → 2026-12-14 3（+0）
 
 
 ---

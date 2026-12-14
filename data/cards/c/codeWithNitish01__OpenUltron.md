@@ -1,6 +1,6 @@
 # codeWithNitish01/OpenUltron
 
-⭐ 159 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
+⭐ 232 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
 
 **本地优先的 PC 语音 AI 助手，免费云端与本地模型兜底**
 

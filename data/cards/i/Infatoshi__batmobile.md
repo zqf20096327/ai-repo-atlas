@@ -1,6 +1,6 @@
 # Infatoshi/batmobile
 
-⭐ 44 · Cuda · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Infatoshi/batmobile) · 个人维护
+⭐ 43 · Cuda · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Infatoshi/batmobile) · 个人维护
 
 **等变图神经网络的 CUDA 核函数库：加速 MACE/NequIP 类模型计算**
 

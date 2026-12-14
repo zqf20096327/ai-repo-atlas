@@ -1,6 +1,6 @@
 # LamantinAI/kaeru
 
-⭐ 99 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/LamantinAI/kaeru) · 组织维护
+⭐ 101 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/LamantinAI/kaeru) · 组织维护
 
 **面向 LLM agent 的跨 agent 认知记忆引擎，本地优先可云共享**
 

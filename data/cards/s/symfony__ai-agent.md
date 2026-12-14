@@ -1,6 +1,6 @@
 # symfony/ai-agent
 
-⭐ 36 · PHP · MIT · 推送 2026-12-03 · [GitHub](https://github.com/symfony/ai-agent) · [官网](https://symfony.com/packages/ai-agent) · 组织维护
+⭐ 36 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/symfony/ai-agent) · [官网](https://symfony.com/packages/ai-agent) · 组织维护
 
 **PHP 库：为 Symfony 生态构建 AI agent 应用**
 

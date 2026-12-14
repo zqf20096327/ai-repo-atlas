@@ -1,6 +1,6 @@
 # jb41/ooz
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jb41/ooz) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jb41/ooz) · 个人维护
 
 **把 AI agent 当容器运行、可分支派生的本地 CLI 编排器**
 

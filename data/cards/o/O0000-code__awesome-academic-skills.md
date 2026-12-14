@@ -1,6 +1,6 @@
 # O0000-code/awesome-academic-skills
 
-⭐ 126 · Python · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/O0000-code/awesome-academic-skills) · 个人维护 · 中文 README
+⭐ 128 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/O0000-code/awesome-academic-skills) · 个人维护 · 中文 README
 
 **学术研究全周期的 Claude/Agent 技能双语索引清单**
 

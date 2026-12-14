@@ -1,6 +1,6 @@
 # metergraph/ezswap
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/metergraph/ezswap) · [官网](https://www.metergraph.dev/reduce-costs/?utm_source=github&utm_medium=referral&utm_campaign=ezswap&utm_content=repo_about) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测工具：用自身流量测试应用/Agent 换用更便宜模型的可行性**
 
@@ -11,7 +11,7 @@ Go 编写的 CLI 工具，通过两种方式评估换模型的影响：一是重
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

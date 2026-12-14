@@ -1,6 +1,6 @@
 # yuyuan12138/Pi
 
-⭐ 3 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/yuyuan12138/Pi) · [官网](https://yuyuan12138.github.io/2026/11/09/pi-agent-architecture/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人 AI 工作舰队操作系统：一个路由会话调度数十个 AI 工作者**
 

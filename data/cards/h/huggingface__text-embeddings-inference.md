@@ -1,6 +1,6 @@
 # huggingface/text-embeddings-inference
 
-⭐ 5,168 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/text-embeddings-inference) · [官网](https://huggingface.co/docs/text-embeddings-inference/quick_tour) · 组织维护
+⭐ 5,170 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/text-embeddings-inference) · [官网](https://huggingface.co/docs/text-embeddings-inference/quick_tour) · 组织维护
 
 **文本嵌入与重排序模型的服务化推理服务器**
 

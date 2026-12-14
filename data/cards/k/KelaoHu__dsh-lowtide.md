@@ -1,6 +1,6 @@
 # KelaoHu/dsh-lowtide
 
-⭐ 181 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
+⭐ 181 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的错峰任务队列插件：闲时排任务，谷时自动跑**
 

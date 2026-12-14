@@ -1,6 +1,6 @@
 # axem-solutions/shaide
 
-⭐ 42 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/axem-solutions/shaide) · [官网](https://www.axem.dev/) · 组织维护
+⭐ 42 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/axem-solutions/shaide) · [官网](https://www.axem.dev/) · 组织维护
 
 **面向企业的自托管分布式多模型 LLM 推理平台**
 

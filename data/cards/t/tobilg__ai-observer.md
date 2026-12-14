@@ -1,6 +1,6 @@
 # tobilg/ai-observer
 
-⭐ 308 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tobilg/ai-observer) · 个人维护
+⭐ 309 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tobilg/ai-observer) · 个人维护
 
 **本地自托管的 AI 编码助手遥测观测后端**
 

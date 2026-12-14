@@ -1,6 +1,6 @@
 # zhige9178/ainiang
 
-⭐ 3 · HTML · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/zhige9178/ainiang) · 个人维护 · 中文 README
+⭐ 3 · HTML · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/zhige9178/ainiang) · 个人维护 · 中文 README
 
 **安卓本地优先的 AI 角色聊天 App，无需服务器与账号**
 

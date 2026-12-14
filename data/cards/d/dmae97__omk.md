@@ -1,6 +1,6 @@
 # dmae97/omk
 
-⭐ 156 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dmae97/omk) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **终端里的开源多模型编码 Agent CLI，目标以自定检查通过才算完成**
 
@@ -11,7 +11,7 @@ TypeScript 编写的 MIT 许可终端 AI 编码 Agent 与终端 IDE 工作区。
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

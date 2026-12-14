@@ -1,6 +1,6 @@
 # xoryouyou/bsi-technical-guidelines-markdown
 
-⭐ 19 · Python · 推送 2026-12-04 · [GitHub](https://github.com/xoryouyou/bsi-technical-guidelines-markdown) · 个人维护
+⭐ 19 · Python · 推送 2026-12-13 · [GitHub](https://github.com/xoryouyou/bsi-technical-guidelines-markdown) · 个人维护
 
 **BSI 技术指南 PDF 转 Markdown 的文档库与同步转换工具**
 

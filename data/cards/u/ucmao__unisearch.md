@@ -1,6 +1,6 @@
 # ucmao/unisearch
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ucmao/unisearch) · [官网](https://unisearch.ucmao.cn/) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ucmao/unisearch) · [官网](https://unisearch.ucmao.cn/) · 个人维护 · 中文 README
 
 **面向创作者与分析师的 AI 多平台采集与深度研报桌面工具**
 

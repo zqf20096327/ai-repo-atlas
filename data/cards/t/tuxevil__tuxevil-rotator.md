@@ -1,6 +1,6 @@
 # tuxevil/tuxevil-rotator
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
+⭐ 88 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
 **面向 agent 用户的多提供商多账号 LLM 代理网关**
 

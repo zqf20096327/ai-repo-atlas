@@ -1,6 +1,6 @@
 # w4n9H/mangopi-cli
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/w4n9H/mangopi-cli) · [官网](http://mangopi.chat/) · 个人维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/w4n9H/mangopi-cli) · [官网](http://mangopi.chat/) · 个人维护 · 中文 README
 
 **单文件零依赖的终端 AI 编码代理**
 

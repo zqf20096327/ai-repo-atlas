@@ -1,6 +1,6 @@
 # pulseaiclub/phi
 
-⭐ 1,018 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://usephiagent.com) · 组织维护
+⭐ 1,018 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://usephiagent.com) · 组织维护
 
 **终端中的轻量 AI 编码 agent，TUI 界面直连主流 LLM**
 

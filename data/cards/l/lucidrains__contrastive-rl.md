@@ -1,6 +1,6 @@
 # lucidrains/contrastive-rl
 
-⭐ 74 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
 **面向研究者的对比强化学习 PyTorch 实现**
 

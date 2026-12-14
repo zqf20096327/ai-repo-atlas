@@ -1,6 +1,6 @@
 # eat-pray-ai/yutu
 
-⭐ 747 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/eat-pray-ai/yutu) · [官网](https://yutu.ifor.dev) · 个人维护 · 中文 README
+⭐ 748 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/eat-pray-ai/yutu) · [官网](https://yutu.ifor.dev) · 个人维护 · 中文 README
 
 **面向 YouTube 创作者的 CLI/MCP server/AI Agent 自动化工具**
 

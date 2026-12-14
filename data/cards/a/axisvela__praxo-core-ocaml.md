@@ -1,6 +1,6 @@
 # axisvela/praxo-core-ocaml
 
-⭐ 3 · OCaml · MIT · 推送 2026-12-12 · [GitHub](https://github.com/axisvela/praxo-core-ocaml) · [官网](https://axisvela.github.io/praxo-core/languages/ocaml/) · 组织维护
+⭐ 3 · OCaml · MIT · 推送 2026-12-14 · [GitHub](https://github.com/axisvela/praxo-core-ocaml) · [官网](https://axisvela.github.io/praxo-core/languages/ocaml/) · 组织维护
 
 **为 OCaml 开发者提供可嵌入的 AI agent 框架核心库**
 

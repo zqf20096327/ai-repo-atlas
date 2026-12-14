@@ -1,6 +1,6 @@
 # lirantal/boxdown
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lirantal/boxdown) · 个人维护
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lirantal/boxdown) · 个人维护
 
 **为编码代理创建隔离 Dev Container 沙箱的 CLI 工具**
 

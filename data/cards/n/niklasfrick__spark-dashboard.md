@@ -1,6 +1,6 @@
 # niklasfrick/spark-dashboard
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
+⭐ 147 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
 
 **面向 Linux/NVIDIA GPU 主机的实时硬件与 LLM 推理监控仪表盘**
 

@@ -1,6 +1,6 @@
 # microsoft/ai-diffusion-report
 
-⭐ 36 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/microsoft/ai-diffusion-report) · 组织维护
+⭐ 37 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/microsoft/ai-diffusion-report) · 组织维护
 
 **微软 AI 采用率数据集与报告：各国及美国各地区生成式 AI 使用份额**
 

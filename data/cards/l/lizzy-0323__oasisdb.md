@@ -1,6 +1,6 @@
 # lizzy-0323/oasisdb
 
-⭐ 99 · Go · Apache-2.0 · 推送 2026-04-14 · [GitHub](https://github.com/lizzy-0323/oasisdb) · 个人维护 · 中文 README
+⭐ 100 · Go · Apache-2.0 · 推送 2026-04-14 · [GitHub](https://github.com/lizzy-0323/oasisdb) · 个人维护 · 中文 README
 
 **轻量级独立部署向量数据库，支持多索引与 RESTful API**
 

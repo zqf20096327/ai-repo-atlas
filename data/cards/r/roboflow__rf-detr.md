@@ -1,6 +1,6 @@
 # roboflow/rf-detr
 
-⭐ 10,314 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/roboflow/rf-detr) · [官网](https://rfdetr.roboflow.com) · 组织维护
+⭐ 10,321 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/roboflow/rf-detr) · [官网](https://rfdetr.roboflow.com) · 组织维护
 
 **实时目标检测/分割/关键点模型架构，面向微调场景**
 

@@ -1,6 +1,6 @@
 # OschAI/VisioFirm
 
-⭐ 448 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 组织维护
+⭐ 448 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 组织维护
 
 **计算机视觉数据集的 AI 辅助标注工具**
 

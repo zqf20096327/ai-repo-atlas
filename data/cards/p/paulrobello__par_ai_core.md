@@ -1,6 +1,6 @@
 # paulrobello/par_ai_core
 
-⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/paulrobello/par_ai_core) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/paulrobello/par_ai_core) · 个人维护
 
 **基于 LangChain 的 LLM 接入 Python 工具库，统一多模型调用**
 

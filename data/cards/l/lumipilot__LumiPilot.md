@@ -1,6 +1,6 @@
 # lumipilot/LumiPilot
 
-⭐ 3 · 推送 2026-11-05 · [GitHub](https://github.com/lumipilot/LumiPilot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **带角色形象的 Windows 桌面编码 Agent 应用**
 

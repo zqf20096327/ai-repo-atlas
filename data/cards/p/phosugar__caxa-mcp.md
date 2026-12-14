@@ -1,6 +1,6 @@
 # phosugar/caxa-mcp
 
-⭐ 20 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/phosugar/caxa-mcp) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/phosugar/caxa-mcp) · 个人维护 · 中文 README
 
 **让大模型驱动 CAXA CAD 自动绘制国标机械图纸的 MCP 服务端**
 

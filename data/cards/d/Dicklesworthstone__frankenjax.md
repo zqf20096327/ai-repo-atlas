@@ -1,6 +1,6 @@
 # Dicklesworthstone/frankenjax
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Dicklesworthstone/frankenjax) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Dicklesworthstone/frankenjax) · 个人维护
 
 **JAX 变换语义（jit/grad/vmap）的 Rust 净室参考实现**
 

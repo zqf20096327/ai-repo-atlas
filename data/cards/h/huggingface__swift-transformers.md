@@ -1,6 +1,6 @@
 # huggingface/swift-transformers
 
-⭐ 1,369 · Swift · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/huggingface/swift-transformers) · 组织维护
+⭐ 1,370 · Swift · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/huggingface/swift-transformers) · 组织维护
 
 **为 Swift 应用提供 transformers 风格 API 的库**
 

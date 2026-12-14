@@ -1,6 +1,6 @@
 # wsz987/dsh-channels
 
-⭐ 16 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/wsz987/dsh-channels) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/wsz987/dsh-channels) · 个人维护 · 中文 README
 
 **将微信/QQ/钉钉/飞书/Telegram 接入 DeepSeek Harness 的插件**
 

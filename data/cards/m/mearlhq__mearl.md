@@ -1,6 +1,6 @@
 # mearlhq/mearl
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
+⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
 
 **让 AI Agent 统一操作浏览器、桌面 App 与手机的接入层**
 

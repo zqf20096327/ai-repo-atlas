@@ -1,6 +1,6 @@
 # d3Ita/prisme
 
-⭐ 7 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/d3Ita/prisme) · [官网](https://d3ita.github.io/prisme/) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/d3Ita/prisme) · [官网](https://d3ita.github.io/prisme/) · 个人维护 · 中文 README
 
 **本地 AI 图像生成与编辑桌面应用，免云免 Python**
 

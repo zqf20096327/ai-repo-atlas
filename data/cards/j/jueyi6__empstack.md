@@ -1,6 +1,6 @@
 # jueyi6/empstack
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jueyi6/empstack) · [官网](https://github.com/jueyi6/empstack#readme) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jueyi6/empstack) · [官网](https://github.com/jueyi6/empstack#readme) · 个人维护
 
 **为 Claude Code 用户提供工程工作流插件，节省 token**
 

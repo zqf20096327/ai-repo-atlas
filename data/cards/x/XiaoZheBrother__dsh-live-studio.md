@@ -1,6 +1,6 @@
 # XiaoZheBrother/dsh-live-studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/XiaoZheBrother/dsh-live-studio) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoZheBrother/dsh-live-studio) · 个人维护 · 中文 README
 
 **让 AI Agent 成为 B 站虚拟主播的 DSH 插件**
 

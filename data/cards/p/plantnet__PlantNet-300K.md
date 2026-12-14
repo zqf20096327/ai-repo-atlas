@@ -1,6 +1,6 @@
 # plantnet/PlantNet-300K
 
-⭐ 273 · Python · BSD-2-Clause · 推送 2026-10-30 · [GitHub](https://github.com/plantnet/PlantNet-300K) · [官网](https://doi.org/10.5281/zenodo.5645731) · 组织维护
+⭐ 275 · Python · BSD-2-Clause · 推送 2026-10-30 · [GitHub](https://github.com/plantnet/PlantNet-300K) · [官网](https://doi.org/10.5281/zenodo.5645731) · 组织维护
 
 **植物图像长尾分类数据集及训练代码：面向植物识别研究者**
 

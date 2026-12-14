@@ -1,6 +1,6 @@
 # leehanchung/awesome-full-stack-machine-learning-courses
 
-⭐ 537 · JavaScript · CC0-1.0 · 推送 2026-06-22 · [GitHub](https://github.com/leehanchung/awesome-full-stack-machine-learning-courses) · 个人维护
+⭐ 538 · JavaScript · CC0-1.0 · 推送 2026-06-22 · [GitHub](https://github.com/leehanchung/awesome-full-stack-machine-learning-courses) · 个人维护
 
 **机器学习工程公开课程策展清单：覆盖基础到生产部署**
 

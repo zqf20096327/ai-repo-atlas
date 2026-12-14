@@ -1,6 +1,6 @@
 # v-eatpizzanot/soccer-dataset
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-07-05 · [GitHub](https://github.com/v-eatpizzanot/soccer-dataset) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-07-05 · [GitHub](https://github.com/v-eatpizzanot/soccer-dataset) · 个人维护
 
 **全球足球比赛清洗数据集：67 万场赛事供 BTTS 与进球建模**
 

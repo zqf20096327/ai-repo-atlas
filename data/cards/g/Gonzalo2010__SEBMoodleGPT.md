@@ -1,6 +1,6 @@
 # Gonzalo2010/SEBMoodleGPT
 
-⭐ 3 · C# · MPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Gonzalo2010/SEBMoodleGPT) · 个人维护
+⭐ 3 · C# · MPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Gonzalo2010/SEBMoodleGPT) · 个人维护
 
 **内嵌 AI 答题功能的修改版 Safe Exam Browser，自动解答 Moodle 测验**
 

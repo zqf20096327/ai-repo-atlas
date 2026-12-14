@@ -1,6 +1,6 @@
 # AgentEra/Agently-Daily-News-Collector
 
-⭐ 646 · Python · Apache-2.0 · 推送 2026-03-10 · [GitHub](https://github.com/AgentEra/Agently-Daily-News-Collector) · [官网](http://agently.tech) · 组织维护
+⭐ 647 · Python · Apache-2.0 · 推送 2026-03-10 · [GitHub](https://github.com/AgentEra/Agently-Daily-News-Collector) · [官网](http://agently.tech) · 组织维护
 
 **基于 Agently v4 的自动每日新闻收集工作流示例**
 

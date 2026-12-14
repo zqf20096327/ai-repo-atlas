@@ -1,6 +1,6 @@
 # Bytgon/bytgon
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Bytgon/bytgon) · [官网](bytgon.com) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Bytgon/bytgon) · [官网](bytgon.com) · 组织维护 · 中文 README
 
 **自托管开源个人 AI agent：对话并在本机执行任务**
 

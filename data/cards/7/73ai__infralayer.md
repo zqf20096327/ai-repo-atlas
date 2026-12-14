@@ -1,6 +1,6 @@
 # 73ai/infralayer
 
-⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/73ai/infralayer) · [官网](https://docs.infragpt.io) · 组织维护
+⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/73ai/infralayer) · [官网](https://docs.infragpt.io) · 组织维护
 
 **云端基础设施管理的 AI SRE 副驾驶（Slack/CLI 接入）**
 

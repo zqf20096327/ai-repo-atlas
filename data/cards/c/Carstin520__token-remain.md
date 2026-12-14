@@ -1,6 +1,6 @@
 # Carstin520/token-remain
 
-⭐ 72 · Swift · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Carstin520/token-remain) · [官网](https://tokenremain.com) · 个人维护 · 中文 README
+⭐ 72 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Carstin520/token-remain) · [官网](https://tokenremain.com) · 个人维护 · 中文 README
 
 **macOS 菜单栏应用：追踪 27+ AI 编码工具的额度、重置时间与成本**
 

@@ -1,6 +1,6 @@
 # KaiWU5/Awesome-AI4AI
 
-⭐ 234 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 组织维护
+⭐ 234 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 组织维护
 
 **AI4AI（AI 改进 AI）领域论文与资源策展清单：3046 篇论文+动态排名**
 

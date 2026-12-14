@@ -1,6 +1,6 @@
 # lufox-digital/t3x-cowriter
 
-⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/lufox-digital/t3x-cowriter)
+⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/lufox-digital/t3x-cowriter)
 
 **为 TYPO3 编辑者提供 CKEditor 内 AI 写作辅助的扩展**
 

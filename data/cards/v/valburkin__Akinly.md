@@ -1,6 +1,6 @@
 # valburkin/Akinly
 
-⭐ 5 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/valburkin/Akinly) · 个人维护
+⭐ 5 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/valburkin/Akinly) · 个人维护
 
 **.NET 短文本增量聚类库，模糊案例可交由 LLM 判定**
 

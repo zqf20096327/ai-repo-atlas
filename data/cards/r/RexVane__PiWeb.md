@@ -1,6 +1,6 @@
 # RexVane/PiWeb
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RexVane/PiWeb) · [官网](https://github.com/RexVane/PiWeb#readme) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/RexVane/PiWeb) · [官网](https://github.com/RexVane/PiWeb#readme) · 个人维护 · 中文 README
 
 **自托管桌面/移动端 Web UI，用于操作 Pi Coding Agent**
 

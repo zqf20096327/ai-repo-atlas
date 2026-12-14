@@ -1,6 +1,6 @@
 # marcusquinn/aidevops
 
-⭐ 485 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
+⭐ 486 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
 **OpenCode 插件与 AI DevOps 框架：从意图到验证交付的 agent 自动化**
 

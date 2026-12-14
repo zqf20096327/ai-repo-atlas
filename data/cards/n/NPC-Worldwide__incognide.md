@@ -1,6 +1,6 @@
 # NPC-Worldwide/incognide
 
-⭐ 531 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/NPC-Worldwide/incognide) · [官网](https://incognide.com) · 组织维护
+⭐ 531 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NPC-Worldwide/incognide) · [官网](https://incognide.com) · 组织维护
 
 **面向个人与团队的 AI 工作区桌面应用：聊天/代码/文档一体**
 

@@ -1,6 +1,6 @@
 # Unknown-Future1/astrbot_plugin_breeze_tts
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Unknown-Future1/astrbot_plugin_breeze_tts) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Unknown-Future1/astrbot_plugin_breeze_tts) · 个人维护 · 中文 README
 
 **AstrBot 插件：用本地克隆音色让 QQ 机器人发语音**
 

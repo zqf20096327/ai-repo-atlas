@@ -1,6 +1,6 @@
 # AhmadHassan-BTed/Jantt
 
-⭐ 6,229 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AhmadHassan-BTed/Jantt) · [官网](https://ahmadhassan-bted.github.io/Jantt/) · 个人维护
+⭐ 6,231 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AhmadHassan-BTed/Jantt) · [官网](https://ahmadhassan-bted.github.io/Jantt/) · 个人维护
 
 **无代码 AI 甘特图工具：自然语言生成并编辑项目时间线**
 

@@ -1,6 +1,6 @@
 # wangyuahn/nori-code
 
-⭐ 19 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/wangyuahn/nori-code) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wangyuahn/nori-code) · 个人维护 · 中文 README
 
 **面向持久多 agent 团队的编码助手（CLI/TUI + Electron 桌面）**
 

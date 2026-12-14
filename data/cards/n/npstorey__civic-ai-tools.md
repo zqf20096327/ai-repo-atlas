@@ -1,6 +1,6 @@
 # npstorey/civic-ai-tools
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/npstorey/civic-ai-tools) · [官网](https://civicaitools.org) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/npstorey/civic-ai-tools) · [官网](https://civicaitools.org) · 个人维护
 
 **通过 MCP 把 AI 助手接入政府开放数据的平台**
 

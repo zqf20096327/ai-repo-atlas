@@ -1,6 +1,6 @@
 # salitronic/eda-agent
 
-⭐ 477 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
+⭐ 479 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
 
 **让 AI 驱动 Altium/KiCad/EasyEDA 实时会话的 MCP 服务器**
 

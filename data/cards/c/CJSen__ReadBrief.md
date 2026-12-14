@@ -1,6 +1,6 @@
 # CJSen/ReadBrief
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CJSen/ReadBrief) · [官网](https://readbrief.936668.xyz) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CJSen/ReadBrief) · [官网](https://readbrief.936668.xyz) · 个人维护 · 中文 README
 
 **划词按键即出 AI 总结的 macOS/Windows 桌面阅读助手**
 

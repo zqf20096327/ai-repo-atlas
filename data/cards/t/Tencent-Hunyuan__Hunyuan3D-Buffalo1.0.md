@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-Buffalo1.0
 
-⭐ 274 · 推送 2026-08-10 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-Buffalo1.0) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-Buffalo1.0) · 组织维护 · 中文 README
+⭐ 275 · 推送 2026-08-10 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-Buffalo1.0) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-Buffalo1.0) · 组织维护 · 中文 README
 
 **腾讯统一多模态 3D 生成、理解与编辑模型（论文发布）**
 

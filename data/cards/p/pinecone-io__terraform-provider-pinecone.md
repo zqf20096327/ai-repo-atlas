@@ -1,6 +1,6 @@
 # pinecone-io/terraform-provider-pinecone
 
-⭐ 32 · Go · MPL-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/pinecone-io/terraform-provider-pinecone) · 组织维护
+⭐ 32 · Go · MPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/pinecone-io/terraform-provider-pinecone) · 组织维护
 
 **用 Terraform 管理 Pinecone 向量数据库资源的官方 Provider**
 

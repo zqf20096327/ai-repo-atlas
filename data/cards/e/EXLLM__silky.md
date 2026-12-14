@@ -1,6 +1,6 @@
 # EXLLM/silky
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/EXLLM/silky) · 个人维护 · 中文 README
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/EXLLM/silky) · 个人维护 · 中文 README
 
 **Rust + wgpu 打造的物理动效 AI 对话客户端（五平台）**
 

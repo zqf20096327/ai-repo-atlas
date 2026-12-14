@@ -1,6 +1,6 @@
 # BBAIGC/ComfyUI-BBAIGC-MiniMax-H3
 
-⭐ 5 · Python · 推送 2026-11-02 · [GitHub](https://github.com/BBAIGC/ComfyUI-BBAIGC-MiniMax-H3) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 工作台：参考图加剧本全自动生成分镜视频**
 

@@ -1,6 +1,6 @@
 # Lynn-zy/antigravity-rail
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Lynn-zy/antigravity-rail) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Lynn-zy/antigravity-rail) · 个人维护 · 中文 README
 
 **为 Antigravity 智能体提供行为护栏与侧边栏控制面板**
 

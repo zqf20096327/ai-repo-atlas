@@ -1,6 +1,6 @@
 # hnrly/pydantic-ai-factory
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hnrly/pydantic-ai-factory) · [官网](https://hnrly.github.io/pydantic-ai-factory/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hnrly/pydantic-ai-factory) · [官网](https://hnrly.github.io/pydantic-ai-factory/) · 个人维护
 
 **基于 Pydantic AI 的 AI 工厂流程编排库**
 

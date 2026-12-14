@@ -1,6 +1,6 @@
 # kulchankas/paranoid
 
-⭐ 49 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kulchankas/paranoid) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kulchankas/paranoid) · 个人维护
 
 **AI 编程 agent 的安全技能：对本地运行的应用做渗透测试并修复**
 

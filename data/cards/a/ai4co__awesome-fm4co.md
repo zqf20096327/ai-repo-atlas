@@ -1,6 +1,6 @@
 # ai4co/awesome-fm4co
 
-⭐ 599 · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ai4co/awesome-fm4co) · 组织维护
+⭐ 600 · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ai4co/awesome-fm4co) · 组织维护
 
 **组合优化的基础模型/LLM 研究论文集合清单**
 

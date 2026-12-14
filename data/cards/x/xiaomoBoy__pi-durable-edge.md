@@ -1,6 +1,6 @@
 # xiaomoBoy/pi-durable-edge
 
-⭐ 21 · JavaScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/xiaomoBoy/pi-durable-edge) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaomoBoy/pi-durable-edge) · 个人维护 · 中文 README
 
 **部署在 Cloudflare Workers 上的持久化个人聊天 Agent**
 

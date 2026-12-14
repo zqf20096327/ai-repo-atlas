@@ -1,6 +1,6 @@
 # NVIDIA/ais-etl
 
-⭐ 23 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/NVIDIA/ais-etl) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/ais-etl) · 组织维护
 
 **在 AIStore 集群上部署自定义 ETL 容器的组件与示例**
 

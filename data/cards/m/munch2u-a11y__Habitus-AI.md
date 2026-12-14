@@ -1,6 +1,6 @@
 # munch2u-a11y/Habitus-AI
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/munch2u-a11y/Habitus-AI) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/munch2u-a11y/Habitus-AI) · 个人维护
 
 **面向 AI Agent 的记忆与认知引擎：纯 Python + SQLite 的结构化记忆系统**
 

@@ -1,6 +1,6 @@
 # ArshdeepGrover/ai-tools-manager
 
-⭐ 42 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ArshdeepGrover/ai-tools-manager) · [官网](https://ai-tool-collection.vercel.app/) · 个人维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ArshdeepGrover/ai-tools-manager) · [官网](https://ai-tool-collection.vercel.app/) · 个人维护
 
 **社区维护的免费 AI 工具目录网站，按分类收录检索**
 

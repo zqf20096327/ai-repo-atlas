@@ -1,6 +1,6 @@
 # dangzitou/token-park
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dangzitou/token-park) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dangzitou/token-park) · 个人维护 · 中文 README
 
 **LLM 与人类同台的像素风棋牌对战竞技场**
 

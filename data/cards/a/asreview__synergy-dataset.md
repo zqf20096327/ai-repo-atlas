@@ -1,6 +1,6 @@
 # asreview/synergy-dataset
 
-⭐ 121 · Python · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/asreview/synergy-dataset) · 组织维护
+⭐ 121 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/asreview/synergy-dataset) · 组织维护
 
 **系统综述文献筛选的开放机器学习数据集（114 篇综述/168,948 条记录）**
 

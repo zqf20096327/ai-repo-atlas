@@ -1,6 +1,6 @@
 # lindenthomaslin/vibeguard
 
-⭐ 24 · Rust · MIT · 推送 2026-10-24 · [GitHub](https://github.com/lindenthomaslin/vibeguard) · [官网](https://thomas-ai.space) · 个人维护 · 中文 README
+⭐ 25 · Rust · MIT · 推送 2026-10-24 · [GitHub](https://github.com/lindenthomaslin/vibeguard) · [官网](https://thomas-ai.space) · 个人维护 · 中文 README
 
 **面向 AI 生成代码的终端安全审阅工具，先看 diff 再落盘**
 

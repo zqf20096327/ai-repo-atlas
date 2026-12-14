@@ -1,6 +1,6 @@
 # bsimone0/vabs
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/bsimone0/vabs) · 个人维护
+⭐ 8 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/bsimone0/vabs) · 个人维护
 
 **终端里轮换免费模型的 AI 编码助手，支持手机与语音控制**
 

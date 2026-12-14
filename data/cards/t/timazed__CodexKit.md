@@ -1,6 +1,6 @@
 # timazed/CodexKit
 
-⭐ 34 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/timazed/CodexKit) · 个人维护
+⭐ 34 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/timazed/CodexKit) · 个人维护
 
 **iOS/macOS 开发者的 Swift AI Agent SDK，免 API key 接入**
 

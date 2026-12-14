@@ -1,6 +1,6 @@
 # rndaom/Hermes3DS
 
-⭐ 4 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rndaom/Hermes3DS) · [官网](https://github.com/rndaom/Hermes3DS/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 3DS 掌机上与 Hermes Agent 对话的家庭brew客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

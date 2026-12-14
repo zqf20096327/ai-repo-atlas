@@ -1,6 +1,6 @@
 # MuhammadTanveerAbbas/ai-summarizer-app
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/MuhammadTanveerAbbas/ai-summarizer-app) · [官网](https://ai-summarizer-gpt.vercel.app/) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MuhammadTanveerAbbas/ai-summarizer-app) · [官网](https://url-ai-summarizer.vercel.app/) · 个人维护
 
 **网页应用：粘贴文章 URL 生成 GPT-4 摘要**
 

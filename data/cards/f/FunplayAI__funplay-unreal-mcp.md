@@ -1,6 +1,6 @@
 # FunplayAI/funplay-unreal-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/FunplayAI/funplay-unreal-mcp) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/FunplayAI/funplay-unreal-mcp) · 组织维护 · 中文 README
 
 **让 AI 客户端通过 MCP 直接操作 Unreal 编辑器的插件服务**
 

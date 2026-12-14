@@ -1,6 +1,6 @@
 # Vasallo94/obsidian-mcp-server
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Vasallo94/obsidian-mcp-server) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Vasallo94/obsidian-mcp-server) · 个人维护
 
 **让 AI agent 读写管理 Obsidian 笔记库的 MCP 服务器**
 

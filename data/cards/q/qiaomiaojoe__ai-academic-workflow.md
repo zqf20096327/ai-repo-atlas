@@ -1,6 +1,6 @@
 # qiaomiaojoe/ai-academic-workflow
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/qiaomiaojoe/ai-academic-workflow) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/qiaomiaojoe/ai-academic-workflow) · 个人维护 · 中文 README
 
 **面向学术研究者的 48 个 AI 学术工作流 skills 库**
 

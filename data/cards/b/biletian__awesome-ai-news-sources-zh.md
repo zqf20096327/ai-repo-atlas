@@ -1,6 +1,6 @@
 # biletian/awesome-ai-news-sources-zh
 
-⭐ 4 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/biletian/awesome-ai-news-sources-zh) · [官网](https://zhiyike.cn/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI 从业者的每日必读 AI 资讯信源清单（176 个，中英双语）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # erickong/aura-agent
 
-⭐ 49 · Python · 推送 2026-05-25 · [GitHub](https://github.com/erickong/aura-agent) · 个人维护
+⭐ 48 · Python · 推送 2026-05-25 · [GitHub](https://github.com/erickong/aura-agent) · 个人维护
 
 **面向长时任务的自主任务编排器，Docker 隔离执行子任务**
 

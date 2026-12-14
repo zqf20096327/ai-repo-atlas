@@ -1,6 +1,6 @@
 # InternLM/Sage-SciPerception
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
 
 **面向科研人员：把晶体/光谱/生信序列等 9 类模态接入语言模型**
 

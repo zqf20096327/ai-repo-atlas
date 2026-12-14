@@ -1,6 +1,6 @@
 # Shenchangxin/yoyo
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Shenchangxin/yoyo) · [官网](https://shenchangxin.github.io/yoyo/) · 个人维护 · 中文 README
+⭐ 32 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Shenchangxin/yoyo) · [官网](https://shenchangxin.github.io/yoyo/) · 个人维护 · 中文 README
 
 **本地桌面 AI agent 工作站：一个窗口接入多个本地 agent**
 

@@ -1,6 +1,6 @@
 # msgi/nlp-journey
 
-⭐ 1,628 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/msgi/nlp-journey) · [官网](https://github.com/msgi/nlp-journey) · 个人维护
+⭐ 1,629 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/msgi/nlp-journey) · [官网](https://github.com/msgi/nlp-journey) · 个人维护
 
 **NLP 论文与学习资源清单：覆盖 12 类研究主题**
 

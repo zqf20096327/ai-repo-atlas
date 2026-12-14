@@ -1,6 +1,6 @@
 # ChiefGyk3D/FrankenLLM
 
-⭐ 37 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ChiefGyk3D/FrankenLLM) · 个人维护
+⭐ 38 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ChiefGyk3D/FrankenLLM) · 个人维护
 
 **多 NVIDIA GPU 上按卡部署 Ollama LLM 服务的安装管理脚本集**
 

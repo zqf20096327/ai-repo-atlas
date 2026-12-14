@@ -1,6 +1,6 @@
 # professorpalmer/kintsugi-method
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/professorpalmer/kintsugi-method) · [官网](https://doi.org/10.5281/zenodo.24455575) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/professorpalmer/kintsugi-method) · [官网](https://doi.org/10.5281/zenodo.24455575) · 个人维护
 
 **定位 LLM agent 决策错误并在最便宜层面修复的方法论文与证据档案**
 

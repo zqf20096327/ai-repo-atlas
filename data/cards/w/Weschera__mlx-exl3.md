@@ -1,6 +1,6 @@
 # Weschera/mlx-exl3
 
-⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Weschera/mlx-exl3) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Weschera/mlx-exl3) · 个人维护
 
 **Apple Silicon 上的 EXL3 量化模型推理运行时与 OpenAI 兼容服务器**
 

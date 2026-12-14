@@ -1,6 +1,6 @@
 # ErdemOzgen/blackdagger
 
-⭐ 121 · Go · GPL-3.0 · 推送 2026-06-21 · [GitHub](https://github.com/ErdemOzgen/blackdagger) · [官网](https://blackdagger.readthedocs.io/) · 个人维护
+⭐ 120 · Go · GPL-3.0 · 推送 2026-06-21 · [GitHub](https://github.com/ErdemOzgen/blackdagger) · [官网](https://blackdagger.readthedocs.io/) · 个人维护
 
 **面向 DevOps/DevSecOps/CART 的 YAML DAG 工作流编排工具**
 

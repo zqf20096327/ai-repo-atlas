@@ -1,6 +1,6 @@
 # Covai-Labs/JobFoundry
 
-⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Covai-Labs/JobFoundry) · [官网](https://jobfoundry.covai.org/) · 个人维护
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Covai-Labs/JobFoundry) · [官网](https://jobfoundry.covai.org/) · 个人维护
 
 **求职者的本地 AI 求职副手：抓取职位、打分并生成真实定制简历**
 

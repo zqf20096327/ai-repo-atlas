@@ -1,6 +1,6 @@
 # samadpls/torchlight
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/samadpls/torchlight) · [官网](https://huggingface.co/datasets/samadpls/torchlight-threads) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 PyTorch 开发者的答疑小模型及数据/训练/评测全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

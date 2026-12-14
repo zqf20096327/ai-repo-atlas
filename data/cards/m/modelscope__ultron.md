@@ -1,6 +1,6 @@
 # modelscope/ultron
 
-⭐ 203 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/modelscope/ultron) · [官网](https://writtingforfun-ultron.ms.show) · 组织维护 · 中文 README
+⭐ 206 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/modelscope/ultron) · [官网](https://writtingforfun-ultron.ms.show) · 组织维护 · 中文 README
 
 **面向通用 AI agent 的共享记忆/技能/配置 collective intelligence 系统**
 

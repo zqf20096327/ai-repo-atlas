@@ -1,6 +1,6 @@
 # BAMresearch/automatic-sem-image-segmentation
 
-⭐ 85 · Jupyter Notebook · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BAMresearch/automatic-sem-image-segmentation) · 组织维护
+⭐ 86 · Jupyter Notebook · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BAMresearch/automatic-sem-image-segmentation) · 组织维护
 
 **训练神经网络自动分割电子显微镜图像的科研工作流**
 

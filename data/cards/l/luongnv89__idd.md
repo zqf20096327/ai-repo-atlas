@@ -1,6 +1,6 @@
 # luongnv89/idd
 
-⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/luongnv89/idd) · [官网](http://luongnv.com/idd/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/luongnv89/idd) · [官网](http://luongnv.com/idd/) · 个人维护
 
 **把 GitHub Issues 结构化为可执行工单的 8 个 agent 技能集**
 

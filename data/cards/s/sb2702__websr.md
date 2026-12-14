@@ -1,6 +1,6 @@
 # sb2702/websr
 
-⭐ 199 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sb2702/websr) · [官网](https://websr.dev) · 个人维护
+⭐ 198 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sb2702/websr) · [官网](https://websr.dev) · 个人维护
 
 **给 Web 开发者在浏览器里实时超分视频与图像的 JS 库**
 

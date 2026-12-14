@@ -1,6 +1,6 @@
 # anthony-chaudhary/fak
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
+⭐ 51 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
 
 **零 Python 依赖的本地推理运行时：在自己硬件上运行模型并开放 API**
 

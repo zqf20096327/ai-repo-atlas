@@ -1,6 +1,6 @@
 # HUST-NingKang-Lab/MGM
 
-⭐ 66 · Jupyter Notebook · MIT · 推送 2026-01-26 · [GitHub](https://github.com/HUST-NingKang-Lab/MGM) · 组织维护 · 中文 README
+⭐ 67 · Jupyter Notebook · MIT · 推送 2026-01-26 · [GitHub](https://github.com/HUST-NingKang-Lab/MGM) · 组织维护 · 中文 README
 
 **面向微生物组数据分析的大规模预训练语言模型**
 

@@ -1,6 +1,6 @@
 # aliyun/alibabacloud-dataworks-mcp-server
 
-⭐ 60 · TypeScript · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) · [官网](https://www.aliyun.com/product/bigdata/ide) · 组织维护 · 中文 README
+⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) · [官网](https://www.aliyun.com/product/bigdata/ide) · 组织维护 · 中文 README
 
 **让 AI agent 通过 MCP 操作阿里云 DataWorks 的服务器**
 

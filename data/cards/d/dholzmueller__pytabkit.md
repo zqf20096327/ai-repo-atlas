@@ -1,6 +1,6 @@
 # dholzmueller/pytabkit
 
-⭐ 410 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/dholzmueller/pytabkit) · 组织维护
+⭐ 411 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/dholzmueller/pytabkit) · 组织维护
 
 **面向表格数据分类回归的现代 ML 模型与基准库**
 

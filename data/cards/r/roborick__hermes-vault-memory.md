@@ -1,6 +1,6 @@
 # roborick/hermes-vault-memory
 
-⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/roborick/hermes-vault-memory) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/roborick/hermes-vault-memory) · 个人维护
 
 **Hermes agent 的记忆方案横向评测及由此产出的 Markdown 库记忆插件**
 

@@ -1,6 +1,6 @@
 # 0xMisterBailey/Boson
 
-⭐ 3 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/0xMisterBailey/Boson) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点包与应用：用 git studio 沉淀图像生成的品味反馈环**
 
@@ -11,7 +11,7 @@ Boson 是一个 ComfyUI 节点包（28 个节点）及随附 Web 应用，围绕
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # crAK1644/orchestrator-mcp
 
-⭐ 11 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/crAK1644/orchestrator-mcp) · [官网](https://pypi.org/project/orchestrator-mcp-server/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/crAK1644/orchestrator-mcp) · [官网](https://pypi.org/project/orchestrator-mcp-server/) · 个人维护
 
 **MCP 服务器：让一个编码 Agent CLI 咨询另一个已登录的 Agent**
 

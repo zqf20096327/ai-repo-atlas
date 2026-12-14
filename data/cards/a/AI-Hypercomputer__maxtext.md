@@ -1,6 +1,6 @@
 # AI-Hypercomputer/maxtext
 
-⭐ 2,502 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
+⭐ 2,504 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
 
 **面向研究/生产团队的 JAX 大模型训练与后训练库**
 

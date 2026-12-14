@@ -1,6 +1,6 @@
 # openai/tunnel-client
 
-⭐ 690 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openai/tunnel-client) · 组织维护
+⭐ 695 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openai/tunnel-client) · 组织维护
 
 **将私有/本地 MCP 服务器安全接入 ChatGPT 等的客户端**
 

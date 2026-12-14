@@ -1,6 +1,6 @@
 # gaoweimax/recallweaver
 
-⭐ 9 · Python · 推送 2026-11-03 · [GitHub](https://github.com/gaoweimax/recallweaver) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 LLM Agent 提供本地 SQLite 动态记忆的 Python 库**
 

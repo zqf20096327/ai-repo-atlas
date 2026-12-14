@@ -1,6 +1,6 @@
 # anton-bushuiev/PPIRef
 
-⭐ 110 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIRef) · [官网](https://ppiref.readthedocs.io) · 组织维护
+⭐ 108 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIRef) · [官网](https://ppiref.readthedocs.io) · 组织维护
 
 **蛋白质相互作用三维结构的数据集与Python工具包**
 

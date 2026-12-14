@@ -1,6 +1,6 @@
 # AKMessi/vex
 
-⭐ 101 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AKMessi/vex) · 个人维护
+⭐ 103 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AKMessi/vex) · 个人维护
 
 **用自然语言在浏览器或终端完成 AI 视频生成与剪辑**
 

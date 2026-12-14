@@ -1,6 +1,6 @@
 # 0xSero/omarchy-local-ai
 
-⭐ 211 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/0xSero/omarchy-local-ai) · [官网](https://local.sybilsolutions.ai) · 个人维护
+⭐ 212 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/0xSero/omarchy-local-ai) · [官网](https://local.sybilsolutions.ai) · 个人维护
 
 **Omarchy 面板插件：一键启停本地模型并接入编码 Agent**
 

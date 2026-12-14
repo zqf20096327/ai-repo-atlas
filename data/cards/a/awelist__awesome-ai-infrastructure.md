@@ -1,6 +1,6 @@
 # awelist/awesome-ai-infrastructure
 
-⭐ 78 · Python · 推送 2026-12-10 · [GitHub](https://github.com/awelist/awesome-ai-infrastructure) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 79 · Python · 推送 2026-12-10 · [GitHub](https://github.com/awelist/awesome-ai-infrastructure) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **面向搭建 AI 基础设施者的工具与资源清单**
 

@@ -1,6 +1,6 @@
 # Kav-K/GPTDiscord
 
-⭐ 1,849 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Kav-K/GPTDiscord) · 个人维护
+⭐ 1,848 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Kav-K/GPTDiscord) · 个人维护
 
 **Discord 服务器的一体化 GPT 机器人：对话、画图、转写、审核、检索**
 

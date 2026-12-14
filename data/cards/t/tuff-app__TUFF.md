@@ -1,6 +1,6 @@
 # tuff-app/TUFF
 
-⭐ 85 · Swift · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/tuff-app/TUFF) · [官网](https://tuff-app.github.io/) · 个人维护
+⭐ 85 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/tuff-app/TUFF) · [官网](https://tuff-app.github.io/) · 个人维护
 
 **面向 Mac 的本地 LLM 聊天应用，支持从 SSD 流式加载超内存 MoE 模型**
 

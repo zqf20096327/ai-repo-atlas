@@ -1,6 +1,6 @@
 # gogoymh/ontology-anything
 
-⭐ 407 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
+⭐ 554 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
 
 **把文本、文档、图像、音视频转成带出处的本体/知识图谱的 Rust 引擎**
 

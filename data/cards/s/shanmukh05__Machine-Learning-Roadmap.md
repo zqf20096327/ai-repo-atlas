@@ -1,6 +1,6 @@
 # shanmukh05/Machine-Learning-Roadmap
 
-⭐ 534 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/shanmukh05/Machine-Learning-Roadmap) · [官网](https://shanmukh05.github.io/Machine-Learning-Roadmap/) · 个人维护
+⭐ 533 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/shanmukh05/Machine-Learning-Roadmap) · [官网](https://shanmukh05.github.io/Machine-Learning-Roadmap/) · 个人维护
 
 **机器学习入门者的课程/书籍/工具学习路线图**
 

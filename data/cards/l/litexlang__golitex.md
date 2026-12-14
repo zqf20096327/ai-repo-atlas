@@ -1,6 +1,6 @@
 # litexlang/golitex
 
-⭐ 700 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/litexlang/golitex) · [官网](https://litexlang.com) · 个人维护 · 中文 README
+⭐ 701 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/litexlang/golitex) · [官网](https://litexlang.com) · 个人维护 · 中文 README
 
 **面向形式化数学的高阶语言，供数学证明的书写与机器检查**
 

@@ -1,6 +1,6 @@
 # IBM/unitxt
 
-⭐ 215 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/IBM/unitxt) · [官网](https://www.unitxt.ai) · 组织维护
+⭐ 215 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/IBM/unitxt) · [官网](https://www.unitxt.ai) · 组织维护
 
 **企业级 AI 评测 Python 库：统一评测文本/表格/视觉/语音/代码**
 

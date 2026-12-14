@@ -1,6 +1,6 @@
 # Morrowmake/qwen38-flash-next-cmp170hx-recipe
 
-⭐ 11 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Morrowmake/qwen38-flash-next-cmp170hx-recipe) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Morrowmake/qwen38-flash-next-cmp170hx-recipe) · 个人维护
 
 **在 2×CMP 170HX 上用 vLLM 部署 Qwen3.8-Flash-Next 的一键配方**
 

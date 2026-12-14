@@ -1,6 +1,6 @@
 # Genius-Society/hoyoMusic
 
-⭐ 29 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/Genius-Society/hoyoMusic) · [官网](https://genius-society-hoyomusic.ms.show) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Genius-Society/hoyoMusic) · [官网](https://genius-society-hoyomusic.ms.show) · 个人维护
 
 **米哈游游戏风格音乐生成的 WebUI**
 

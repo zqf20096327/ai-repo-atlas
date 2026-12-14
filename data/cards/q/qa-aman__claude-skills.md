@@ -1,6 +1,6 @@
 # qa-aman/claude-skills
 
-⭐ 28 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/qa-aman/claude-skills) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/qa-aman/claude-skills) · 个人维护
 
 **按职能组织的 Claude Code 技能合集（166 个技能、19 种角色）**
 

@@ -1,6 +1,6 @@
 # p10node/docflare-ai
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/p10node/docflare-ai) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/p10node/docflare-ai) · 个人维护
 
 **文档站一行脚本嵌入的 RAG 问答挂件，Cloudflare 全家桶免费运行**
 

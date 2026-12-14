@@ -1,6 +1,6 @@
 # Supersynergy/awesome-ai-video-editing
 
-⭐ 11 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/Supersynergy/awesome-ai-video-editing) · 个人维护 · 中文 README
+⭐ 12 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/Supersynergy/awesome-ai-video-editing) · 个人维护 · 中文 README
 
 **面向开发者与创作者的 AI 视频剪辑工具策展清单**
 

@@ -1,6 +1,6 @@
 # inkoalawetrust/KAI
 
-⭐ 15 · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/inkoalawetrust/KAI) · 个人维护
+⭐ 15 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/inkoalawetrust/KAI) · 个人维护
 
 **给 UZDoom 模组开发者创建智能 Doom NPC 的 ZScript AI 库**
 

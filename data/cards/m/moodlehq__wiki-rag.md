@@ -1,6 +1,6 @@
 # moodlehq/wiki-rag
 
-⭐ 55 · Python · BSD-3-Clause · 推送 2026-06-15 · [GitHub](https://github.com/moodlehq/wiki-rag) · 组织维护
+⭐ 56 · Python · BSD-3-Clause · 推送 2026-06-15 · [GitHub](https://github.com/moodlehq/wiki-rag) · 组织维护
 
 **把 MediaWiki 站点变成 RAG 问答服务的实验性系统**
 

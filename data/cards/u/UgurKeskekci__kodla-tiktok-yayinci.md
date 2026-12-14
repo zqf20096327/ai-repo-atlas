@@ -1,6 +1,6 @@
 # UgurKeskekci/kodla-tiktok-yayinci
 
-⭐ 7 · HTML · MIT · 推送 2026-11-07 · [GitHub](https://github.com/UgurKeskekci/kodla-tiktok-yayinci) · 个人维护
+⭐ 8 · HTML · MIT · 推送 2026-11-07 · [GitHub](https://github.com/UgurKeskekci/kodla-tiktok-yayinci) · 个人维护
 
 **TikTok 直播角色：代码逐帧绘制 Canvas 角色，可语音回复评论**
 

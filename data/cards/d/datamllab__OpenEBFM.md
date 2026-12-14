@@ -1,6 +1,6 @@
 # datamllab/OpenEBFM
 
-⭐ 602 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/datamllab/OpenEBFM) · 组织维护 · 中文 README
+⭐ 615 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/datamllab/OpenEBFM) · 组织维护 · 中文 README
 
 **训练与扩展能量基础模型的开源代码库**
 

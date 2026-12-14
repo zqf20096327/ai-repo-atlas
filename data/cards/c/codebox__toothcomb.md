@@ -1,6 +1,6 @@
 # codebox/toothcomb
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/codebox/toothcomb) · [官网](https://codebox.net/toothcomb) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/codebox/toothcomb) · [官网](https://codebox.net/toothcomb) · 个人维护
 
 **实时语音分析与事实核查工具：转录演讲并逐条核查声明**
 

@@ -1,6 +1,6 @@
 # LouisRouss/DiffuLab
 
-⭐ 43 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/LouisRouss/DiffuLab) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/LouisRouss/DiffuLab) · 个人维护
 
 **用于从零训练扩散模型的 PyTorch 库**
 

@@ -1,6 +1,6 @@
 # ailia-ai/ailia-models
 
-⭐ 2,406 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ailia-ai/ailia-models) · 组织维护
+⭐ 2,405 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ailia-ai/ailia-models) · 组织维护
 
 **429 个预训练 AI 模型合集：统一 CLI 运行检测/识别/生成**
 

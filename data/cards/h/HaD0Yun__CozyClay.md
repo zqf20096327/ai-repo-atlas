@@ -1,6 +1,6 @@
 # HaD0Yun/CozyClay
 
-⭐ 1,821 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
+⭐ 1,834 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
 
 **浏览器端 3D 预演软件：AI agent 搭景，导出参考给视频模型**
 

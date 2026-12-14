@@ -1,6 +1,6 @@
 # bnww/dart-sense
 
-⭐ 77 · Python · NOASSERTION · 推送 2026-06-06 · [GitHub](https://github.com/bnww/dart-sense) · 个人维护
+⭐ 78 · Python · NOASSERTION · 推送 2026-06-06 · [GitHub](https://github.com/bnww/dart-sense) · 个人维护
 
 **用手机摄像头自动计分飞镖比赛的计算机视觉应用**
 

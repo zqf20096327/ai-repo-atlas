@@ -1,6 +1,6 @@
 # mkpoli/gmail-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mkpoli/gmail-mcp) · [官网](https://gmail-mcp.mkpo.li) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mkpoli/gmail-mcp) · [官网](https://gmail-mcp.mkpo.li) · 个人维护
 
 **部署在 Cloudflare Workers 上的多账号 Gmail MCP 服务器**
 

@@ -1,6 +1,6 @@
 # NVIDIA/SkillEvaluator
 
-⭐ 4,954 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/SkillEvaluator) · [官网](https://docs.nvidia.com/skills/skillevaluator/) · 组织维护
+⭐ 4,965 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/SkillEvaluator) · [官网](https://docs.nvidia.com/skills/skillevaluator/) · 组织维护
 
 **评测 AI agent 技能与插件质量的 CLI 与 CI 框架**
 

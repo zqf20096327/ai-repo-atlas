@@ -1,6 +1,6 @@
 # codexu/note-gen
 
-⭐ 13,120 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/codexu/note-gen) · [官网](https://notegen.top) · 个人维护 · 中文 README
+⭐ 13,124 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/codexu/note-gen) · [官网](https://notegen.top) · 个人维护 · 中文 README
 
 **本地优先的 Markdown 笔记应用，用 AI 把碎片记录整理成笔记**
 

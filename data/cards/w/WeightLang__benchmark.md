@@ -1,6 +1,6 @@
 # WeightLang/benchmark
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/WeightLang/benchmark) · 组织维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/WeightLang/benchmark) · 组织维护 · 中文 README
 
 **评测 AI agent 编写权重初始化算法能力的 benchmark**
 

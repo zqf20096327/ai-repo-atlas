@@ -1,6 +1,6 @@
 # tsawler/tabula
 
-⭐ 31 · Go · MIT · 推送 2026-06-29 · [GitHub](https://github.com/tsawler/tabula) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-06-29 · [GitHub](https://github.com/tsawler/tabula) · 个人维护
 
 **Go 文本提取库：多格式文档抽取文本与 RAG 分块**
 

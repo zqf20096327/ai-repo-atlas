@@ -1,6 +1,6 @@
 # ZR2021DC/Homesage.ai-Real-Estate-APIs
 
-⭐ 13 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ZR2021DC/Homesage.ai-Real-Estate-APIs) · [官网](https://app.homesage.ai/docs) · 组织维护
+⭐ 14 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ZR2021DC/Homesage.ai-Real-Estate-APIs) · [官网](https://app.homesage.ai/docs) · 组织维护
 
 **面向投资者/贷款方的美国房产估值与投资分析 REST API 和 MCP**
 

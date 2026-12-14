@@ -1,6 +1,6 @@
 # kitao/pyxel-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kitao/pyxel-mcp) · [官网](https://github.com/kitao/pyxel) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kitao/pyxel-mcp) · [官网](https://github.com/kitao/pyxel) · 个人维护
 
 **让 AI agent 通过 MCP 运行、观察 Pyxel 复古游戏的 MCP 服务器**
 

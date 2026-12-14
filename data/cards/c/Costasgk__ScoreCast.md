@@ -1,6 +1,6 @@
 # Costasgk/ScoreCast
 
-⭐ 20 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/Costasgk/ScoreCast) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/Costasgk/ScoreCast) · 个人维护
 
 **自托管的足球/篮球赛事比分与结果预测工具，附对庄家盘口的公开评测**
 

@@ -1,6 +1,6 @@
 # mrtozner/vox
 
-⭐ 59 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/mrtozner/vox) · 个人维护
+⭐ 60 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/mrtozner/vox) · 个人维护
 
 **本地离线语音 AI 运行时：说话人识别+打断式语音对话**
 

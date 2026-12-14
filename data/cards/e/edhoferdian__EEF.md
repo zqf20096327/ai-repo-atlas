@@ -1,6 +1,6 @@
 # edhoferdian/EEF
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/edhoferdian/EEF) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/edhoferdian/EEF) · 个人维护
 
 **面向 Claude Code 等 10+ 编码 agent 的 38 个原生技能集与适配器生态**
 

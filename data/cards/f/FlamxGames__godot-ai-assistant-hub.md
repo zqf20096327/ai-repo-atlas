@@ -1,6 +1,6 @@
 # FlamxGames/godot-ai-assistant-hub
 
-⭐ 324 · GDScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FlamxGames/godot-ai-assistant-hub) · 个人维护
+⭐ 325 · GDScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FlamxGames/godot-ai-assistant-hub) · 个人维护
 
 **在 Godot 编辑器中嵌入 AI 助手的插件：读写代码与场景**
 

@@ -1,6 +1,6 @@
 # Snailclimb/AIGuide
 
-⭐ 783 · 推送 2026-12-10 · [GitHub](https://github.com/Snailclimb/AIGuide) · [官网](https://javaguide.cn/ai/) · 个人维护 · 中文 README
+⭐ 786 · 推送 2026-12-13 · [GitHub](https://github.com/Snailclimb/AIGuide) · [官网](https://javaguide.cn/ai/) · 个人维护 · 中文 README
 
 **面向后端工程师的 AI 应用开发与面试学习指南**
 

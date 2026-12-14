@@ -1,6 +1,6 @@
 # lufox-digital/agent-harness-skill
 
-⭐ 10 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/lufox-digital/agent-harness-skill) · [官网](https://github.com/netresearch/claude-code-marketplace) · 组织维护
+⭐ 10 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/lufox-digital/agent-harness-skill) · [官网](https://github.com/netresearch/claude-code-marketplace) · 组织维护
 
 **给仓库搭建并验证 agent 就绪基础设施的 Claude Code 技能**
 

@@ -1,6 +1,6 @@
 # chengzuopeng/stock-sdk
 
-⭐ 2,027 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/chengzuopeng/stock-sdk) · [官网](https://stock-sdk.linkdiary.cn/) · 个人维护 · 中文 README
+⭐ 2,034 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/chengzuopeng/stock-sdk) · [官网](https://stock-sdk.linkdiary.cn/) · 个人维护 · 中文 README
 
 **给前端/Node 开发者的零依赖股票财经数据 SDK**
 

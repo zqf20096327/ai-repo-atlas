@@ -1,6 +1,6 @@
 # lechmazur/debate
 
-⭐ 39 · 推送 2026-12-12 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
+⭐ 39 · 推送 2026-12-13 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
 
 **LLM 对抗式多轮辩论质量基准与 Bradley-Terry 排名榜**
 

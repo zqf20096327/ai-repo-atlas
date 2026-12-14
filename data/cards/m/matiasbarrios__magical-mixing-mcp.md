@@ -1,6 +1,6 @@
 # matiasbarrios/magical-mixing-mcp
 
-⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/matiasbarrios/magical-mixing-mcp) · 个人维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/matiasbarrios/magical-mixing-mcp) · 个人维护
 
 **让 AI agent 配置 Behringer/Midas 数字调音台的 MCP server**
 

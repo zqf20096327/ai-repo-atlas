@@ -1,6 +1,6 @@
 # Shpigford/nurb
 
-⭐ 713 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
+⭐ 720 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
 **面向 3D 打印用户的 AI 对话式 CAD 建模桌面应用**
 

@@ -1,6 +1,6 @@
 # edkdev/defi-trading-mcp
 
-⭐ 61 · JavaScript · 推送 2026-06-10 · [GitHub](https://github.com/edkdev/defi-trading-mcp) · 个人维护
+⭐ 60 · JavaScript · 推送 2026-06-10 · [GitHub](https://github.com/edkdev/defi-trading-mcp) · 个人维护
 
 **把 AI 助手接入 DeFi 交易的 MCP 服务器（17+ 链）**
 

@@ -1,6 +1,6 @@
 # redhat-community-ai-tools/harness-eval
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/redhat-community-ai-tools/harness-eval) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/redhat-community-ai-tools/harness-eval) · 组织维护
 
 **为 AI 编码 agent 配置提供确定性检查的评估工具**
 

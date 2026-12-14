@@ -1,6 +1,6 @@
 # franklywatson/claude-rig
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/franklywatson/claude-rig) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/franklywatson/claude-rig) · 个人维护
 
 **把 rtk/jcodemunch/graphify 等工具接入 Claude Code 的路由与执行面板**
 

@@ -1,6 +1,6 @@
 # samestrin/llm-interface
 
-⭐ 121 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/samestrin/llm-interface) · [官网](https://www.npmjs.com/package/llm-interface) · 个人维护
+⭐ 121 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/samestrin/llm-interface) · [官网](https://www.npmjs.com/package/llm-interface) · 个人维护
 
 **Node.js 统一 LLM 接口库：一个 API 调用 36 家模型服务商**
 

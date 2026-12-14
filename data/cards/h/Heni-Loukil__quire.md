@@ -1,6 +1,6 @@
 # Heni-Loukil/quire
 
-⭐ 7 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Heni-Loukil/quire) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Heni-Loukil/quire) · 个人维护
 
 **把 git 仓库文件夹变成互链 wiki 与知识图谱的本地 LLM 工具**
 

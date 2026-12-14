@@ -1,6 +1,6 @@
 # onixlas/onixlas.github.io
 
-⭐ 14 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/onixlas/onixlas.github.io) · [官网](https://onixlas.github.io/) · 组织维护
+⭐ 14 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/onixlas/onixlas.github.io) · [官网](https://onixlas.github.io/) · 组织维护
 
 **面向学者的 Jekyll 个人网站主题（al-folio 实例）**
 

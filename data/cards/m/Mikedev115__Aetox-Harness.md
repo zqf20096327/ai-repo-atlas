@@ -1,6 +1,6 @@
 # Mikedev115/Aetox-Harness
 
-⭐ 153 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 组织维护
+⭐ 153 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 组织维护
 
 **让 AI 在本机真实环境里干活的桌面 agent 工作台**
 

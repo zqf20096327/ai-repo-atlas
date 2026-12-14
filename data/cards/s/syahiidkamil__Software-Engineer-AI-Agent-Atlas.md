@@ -1,6 +1,6 @@
 # syahiidkamil/Software-Engineer-AI-Agent-Atlas
 
-⭐ 408 · JavaScript · 推送 2026-11-21 · [GitHub](https://github.com/syahiidkamil/Software-Engineer-AI-Agent-Atlas) · [官网](https://www.npmjs.com/package/swe-atlas) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code 配置为资深软件工程师 agent 的模板与工作区工具**
 

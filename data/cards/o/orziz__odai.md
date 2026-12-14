@@ -1,6 +1,6 @@
 # orziz/odai
 
-⭐ 131 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/orziz/odai) · 个人维护 · 中文 README
+⭐ 131 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/orziz/odai) · 个人维护 · 中文 README
 
 **AI agent 通用任务治理框架：治理执行到可验证交付**
 

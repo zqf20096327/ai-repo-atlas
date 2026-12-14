@@ -1,6 +1,6 @@
 # theelderemo/ai-audio-tools
 
-⭐ 31 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/theelderemo/ai-audio-tools) · [官网](ai-audio-tools.com) · 个人维护
+⭐ 32 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/theelderemo/ai-audio-tools) · [官网](ai-audio-tools.com) · 个人维护
 
 **AI 音频与音乐工具社区策展清单，按任务分类导航**
 

@@ -1,6 +1,6 @@
 # colinhacks/frizz
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
 
 **本地运行的浏览器端 agent 会话控制台，集中管理多个 agent CLI 线程**
 

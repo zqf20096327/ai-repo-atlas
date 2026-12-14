@@ -1,6 +1,6 @@
 # FourBis/4bis.relay-showcase
 
-⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FourBis/4bis.relay-showcase) · [官网](https://fourbis.github.io/4bis.relay-showcase/) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/FourBis/4bis.relay-showcase) · [官网](https://fourbis.github.io/4bis.relay-showcase/) · 组织维护
 
 **本地 AI 工作区：多仓库对话、持久任务与可审查 PR**
 

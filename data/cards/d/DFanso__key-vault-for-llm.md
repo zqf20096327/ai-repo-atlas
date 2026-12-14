@@ -1,6 +1,6 @@
 # DFanso/key-vault-for-llm
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DFanso/key-vault-for-llm) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DFanso/key-vault-for-llm) · 个人维护
 
 **AI agent 的本地密钥代理：让模型用凭证而不见到凭证**
 

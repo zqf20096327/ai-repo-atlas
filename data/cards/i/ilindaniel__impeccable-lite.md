@@ -1,6 +1,6 @@
 # ilindaniel/impeccable-lite
 
-⭐ 29 · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/ilindaniel/impeccable-lite) · 个人维护
+⭐ 28 · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/ilindaniel/impeccable-lite) · 个人维护
 
 **给编码 agent 的单一前端设计判断技能文件（SKILL.md）**
 

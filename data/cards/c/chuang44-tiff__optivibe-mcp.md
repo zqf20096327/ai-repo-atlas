@@ -1,6 +1,6 @@
 # chuang44-tiff/optivibe-mcp
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · 个人维护 · 中文 README
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · 个人维护 · 中文 README
 
 **让 AI agent 通过 ZOS-API 驱动 Zemax OpticStudio 做镜头设计的 MCP 服务器**
 

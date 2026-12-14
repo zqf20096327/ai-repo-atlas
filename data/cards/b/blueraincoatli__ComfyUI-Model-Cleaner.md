@@ -1,6 +1,6 @@
 # blueraincoatli/ComfyUI-Model-Cleaner
 
-⭐ 11 · Python · MIT · 推送 2025-12-18 · [GitHub](https://github.com/blueraincoatli/ComfyUI-Model-Cleaner) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 ComfyUI 用户扫描清理不再使用的模型文件**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点，用于定位并清理因节点卸载或项目结束而
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

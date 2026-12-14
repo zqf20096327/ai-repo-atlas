@@ -1,6 +1,6 @@
 # lynote-ai/lynote-notes
 
-⭐ 16 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/lynote-ai/lynote-notes) · 组织维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/lynote-ai/lynote-notes) · 组织维护 · 中文 README
 
 **本地优先的双语 AI 笔记工具：把文档音视频转成可溯源笔记**
 

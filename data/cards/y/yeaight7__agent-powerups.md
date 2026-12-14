@@ -1,6 +1,6 @@
 # yeaight7/agent-powerups
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/yeaight7/agent-powerups) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yeaight7/agent-powerups) · 个人维护
 
 **为编码 Agent 提供可复用技能、插件与模板的策展集合及 CLI**
 

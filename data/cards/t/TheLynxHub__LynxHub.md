@@ -1,6 +1,6 @@
 # TheLynxHub/LynxHub
 
-⭐ 428 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 个人维护
+⭐ 428 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 个人维护
 
 **面向 AI 重度用户的本地 AI 界面统一管理与运行终端**
 

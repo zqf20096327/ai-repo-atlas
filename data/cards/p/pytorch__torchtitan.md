@@ -1,6 +1,6 @@
 # pytorch/torchtitan
 
-⭐ 6,083 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/pytorch/torchtitan) · 组织维护
+⭐ 6,084 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/pytorch/torchtitan) · 组织维护
 
 **供研究者用 PyTorch 原生方案大规模预训练与后训练生成式 AI 模型**
 

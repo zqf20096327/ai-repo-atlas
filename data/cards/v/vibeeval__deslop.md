@@ -1,6 +1,6 @@
 # vibeeval/deslop
 
-⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vibeeval/deslop) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vibeeval/deslop) · 个人维护
 
 **给 AI 生成文本做两遍改写的 agent 技能，5 个 Python 校验把关**
 

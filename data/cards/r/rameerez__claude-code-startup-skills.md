@@ -1,6 +1,6 @@
 # rameerez/claude-code-startup-skills
 
-⭐ 32 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/rameerez/claude-code-startup-skills) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/rameerez/claude-code-startup-skills) · 个人维护
 
 **面向创业场景的 Claude Code 技能集合（6 个斜杠命令）**
 

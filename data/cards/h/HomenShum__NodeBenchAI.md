@@ -1,6 +1,6 @@
 # HomenShum/NodeBenchAI
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/HomenShum/NodeBenchAI) · [官网](https://www.nodebenchai.com) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HomenShum/NodeBenchAI) · [官网](https://www.nodebenchai.com) · 个人维护
 
 **面向公司/市场问题的研究综合系统，产出可复用带来源档案**
 

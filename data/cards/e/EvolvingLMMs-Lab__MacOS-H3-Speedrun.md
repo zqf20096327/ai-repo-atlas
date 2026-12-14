@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/MacOS-H3-Speedrun
 
-⭐ 34 · Python · 推送 2026-08-21 · [GitHub](https://github.com/EvolvingLMMs-Lab/MacOS-H3-Speedrun) · 组织维护 · 中文 README
+⭐ 35 · Python · 推送 2026-08-21 · [GitHub](https://github.com/EvolvingLMMs-Lab/MacOS-H3-Speedrun) · 组织维护 · 中文 README
 
 **Apple Silicon 上运行 MiniMax-H3 音画同步视频生成的 ComfyUI 工作流套装**
 

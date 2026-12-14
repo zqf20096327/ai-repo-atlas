@@ -1,6 +1,6 @@
 # sx4im/replaylens
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sx4im/replaylens) · [官网](https://www.npmjs.com/package/replaylens) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sx4im/replaylens) · [官网](https://www.npmjs.com/package/replaylens) · 个人维护
 
 **本地 DevTools：检查 Claude Code 等编码 agent 会话日志与 token 浪费**
 

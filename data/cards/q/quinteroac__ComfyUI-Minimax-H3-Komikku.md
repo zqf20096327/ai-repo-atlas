@@ -1,6 +1,6 @@
 # quinteroac/ComfyUI-Minimax-H3-Komikku
 
-⭐ 5 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/quinteroac/ComfyUI-Minimax-H3-Komikku) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/quinteroac/ComfyUI-Minimax-H3-Komikku) · 个人维护
 
 **将 MiniMax H3 多镜头视频转为漫画页的 ComfyUI 节点包**
 

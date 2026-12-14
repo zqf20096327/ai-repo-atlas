@@ -1,6 +1,6 @@
 # moseleydev/swarm-kit
 
-⭐ 16 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/moseleydev/swarm-kit) · [官网](https://moseleydev.github.io/swarm-kit/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/moseleydev/swarm-kit) · [官网](https://moseleydev.github.io/swarm-kit/) · 个人维护
 
 **Python 极简多智能体编排框架：handoff、规划模式与共享状态**
 

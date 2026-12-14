@@ -1,6 +1,6 @@
 # T8RIN/ImageToolbox
 
-⭐ 16,057 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/T8RIN/ImageToolbox) · 个人维护 · 中文 README
+⭐ 16,066 · Kotlin · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/T8RIN/ImageToolbox) · 个人维护 · 中文 README
 
 **面向安卓用户的高级图片编辑工具，含裁剪、滤镜、OCR、抠图**
 

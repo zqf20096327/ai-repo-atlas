@@ -1,6 +1,6 @@
 # koharu-rs/koharu
 
-⭐ 7,005 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/koharu-rs/koharu) · [官网](https://koharu.rs) · 个人维护 · 中文 README
+⭐ 7,025 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/koharu-rs/koharu) · [官网](https://koharu.rs) · 个人维护 · 中文 README
 
 **本地优先的 Rust 漫画翻译器：检测/OCR/修复/LLM 翻译一体**
 

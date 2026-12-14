@@ -1,6 +1,6 @@
 # aisingapore/SEA-HELM
 
-⭐ 43 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/aisingapore/SEA-HELM) · [官网](https://leaderboard.sea-lion.ai/) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/aisingapore/SEA-HELM) · [官网](https://leaderboard.sea-lion.ai/) · 组织维护
 
 **东南亚语言 LLM 评测套件：五大维度评估模型表现**
 

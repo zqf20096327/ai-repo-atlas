@@ -1,6 +1,6 @@
 # Sliverkiss/toolkit
 
-⭐ 19 · Go · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/Sliverkiss/toolkit) · 个人维护 · 中文 README
+⭐ 20 · Go · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/Sliverkiss/toolkit) · 个人维护 · 中文 README
 
 **给不支持函数调用的 LLM API 补上 tool_calls 的 Go 中间件库**
 

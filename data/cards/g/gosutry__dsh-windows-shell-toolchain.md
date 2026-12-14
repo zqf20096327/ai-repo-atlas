@@ -1,6 +1,6 @@
 # gosutry/dsh-windows-shell-toolchain
 
-⭐ 12 · PowerShell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gosutry/dsh-windows-shell-toolchain) · 个人维护 · 中文 README
+⭐ 12 · PowerShell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gosutry/dsh-windows-shell-toolchain) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 在 Windows 配置可用 bash 执行器的 agent skill**
 

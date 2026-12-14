@@ -1,6 +1,6 @@
 # 5235aa-web/pebbleagent
 
-⭐ 124 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/5235aa-web/pebbleagent) · 个人维护 · 中文 README
+⭐ 124 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/5235aa-web/pebbleagent) · 个人维护 · 中文 README
 
 **面向开发者的桌面 AI 编码 agent，带代码知识库与跨会话记忆**
 

@@ -1,6 +1,6 @@
 # hhtower/price-comparison
 
-⭐ 363 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hhtower/price-comparison) · [官网](https://price.yufu.pub) · 个人维护 · 中文 README
+⭐ 366 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hhtower/price-comparison) · [官网](https://price.yufu.pub) · 个人维护 · 中文 README
 
 **AI 订阅与账号卡网比价平台，对话式帮选报价**
 

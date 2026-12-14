@@ -1,6 +1,6 @@
 # hwdsl2/scribecrate-live
 
-⭐ 41 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/scribecrate-live) · [官网](https://scribecrate.live) · 组织维护 · 中文 README
+⭐ 41 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/scribecrate-live) · [官网](https://scribecrate.live) · 组织维护 · 中文 README
 
 **自托管实时语音转写服务器，WebSocket 与 OpenAI 兼容 API**
 

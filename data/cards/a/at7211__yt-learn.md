@@ -1,6 +1,6 @@
 # at7211/yt-learn
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/at7211/yt-learn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 YouTube 影片生成本地英文課：雙字幕＋單字＋複習卡**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

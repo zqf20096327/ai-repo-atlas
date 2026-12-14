@@ -1,6 +1,6 @@
 # Moloch-AI/llm-api-benchmark
 
-⭐ 17 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Moloch-AI/llm-api-benchmark) · [官网](https://molochai.dev/?utm_source=github&utm_medium=oss&utm_campaign=llm-api-benchmark) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Moloch-AI/llm-api-benchmark) · [官网](https://molochai.dev/?utm_source=github&utm_medium=oss&utm_campaign=llm-api-benchmark) · 组织维护
 
 **测量 OpenAI 兼容 LLM API 延迟与成本的开发者基准工具**
 

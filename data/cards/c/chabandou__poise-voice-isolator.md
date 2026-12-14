@@ -1,6 +1,6 @@
 # chabandou/poise-voice-isolator
 
-⭐ 28 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/chabandou/poise-voice-isolator) · [官网](https://chabandou.github.io/poise-voice-isolator/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/chabandou/poise-voice-isolator) · [官网](https://chabandou.github.io/poise-voice-isolator/) · 个人维护
 
 **实时分离系统音频中人声、去除音乐与噪音的本地桌面应用**
 

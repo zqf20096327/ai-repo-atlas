@@ -1,6 +1,6 @@
 # mistr3ated/ai-psychometrics
 
-⭐ 21 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
+⭐ 21 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
 
 **心理学研究者用 AI/深度学习做心理测量配套代码**
 

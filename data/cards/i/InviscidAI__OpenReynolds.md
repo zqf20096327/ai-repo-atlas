@@ -1,6 +1,6 @@
 # InviscidAI/OpenReynolds
 
-⭐ 218 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/InviscidAI/OpenReynolds) · [官网](https://tryreynolds.com) · 组织维护
+⭐ 218 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/InviscidAI/OpenReynolds) · [官网](https://tryreynolds.com) · 组织维护
 
 **让无CFD背景者用自然语言描述流体/传热问题并获得求解结果**
 

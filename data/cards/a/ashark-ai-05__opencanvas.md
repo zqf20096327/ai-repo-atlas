@@ -1,6 +1,6 @@
 # ashark-ai-05/opencanvas
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ashark-ai-05/opencanvas) · [官网](https://opencanvas-production.up.railway.app) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ashark-ai-05/opencanvas) · [官网](https://opencanvas-production.up.railway.app) · 个人维护
 
 **无限画布 AI 工作台：模型把回答组装成可拖拽的小组件**
 

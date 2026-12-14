@@ -1,6 +1,6 @@
 # shootthesound/torch-nvenc-compress
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/shootthesound/torch-nvenc-compress) · 个人维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/shootthesound/torch-nvenc-compress) · 个人维护
 
 **用 GPU 空闲 NVENC 单元压缩神经网络状态的编解码库**
 

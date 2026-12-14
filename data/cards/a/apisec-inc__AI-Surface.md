@@ -1,6 +1,6 @@
 # apisec-inc/AI-Surface
 
-⭐ 146 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/apisec-inc/AI-Surface) · [官网](https://apisec.ai) · 组织维护
+⭐ 146 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/apisec-inc/AI-Surface) · [官网](https://apisec.ai) · 组织维护
 
 **扫描代码库中 AI 攻击面的本地静态分析工具，PR 时与编码工具内可用**
 

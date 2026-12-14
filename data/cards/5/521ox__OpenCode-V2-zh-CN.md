@@ -1,6 +1,6 @@
 # 521ox/OpenCode-V2-zh-CN
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/521ox/OpenCode-V2-zh-CN) · [官网](https://github.com/521ox/OpenCode-V2-zh-CN#readme) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/521ox/OpenCode-V2-zh-CN) · [官网](https://github.com/521ox/OpenCode-V2-zh-CN#readme) · 个人维护 · 中文 README
 
 **OpenCode V2 的简体中文社区汉化版终端编程代理**
 

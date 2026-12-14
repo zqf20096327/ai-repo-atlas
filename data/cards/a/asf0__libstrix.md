@@ -1,6 +1,6 @@
 # asf0/libstrix
 
-⭐ 29 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/asf0/libstrix) · 个人维护
+⭐ 29 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/asf0/libstrix) · 个人维护
 
 **AMD Strix Halo 上加速 vLLM 推理的 HIP 内核插件**
 

@@ -1,6 +1,6 @@
 # mus-taches/comfyui-scene-composer
 
-⭐ 80 · Python · MIT · 推送 2025-12-18 · [GitHub](https://github.com/mus-taches/comfyui-scene-composer) · [官网](https://civitai.com/models/902456) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 自定义节点集：随机程序化生成 NSFW 场景工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

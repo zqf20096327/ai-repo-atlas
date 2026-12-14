@@ -1,6 +1,6 @@
 # backblaze-labs/awesome-image-generation
 
-⭐ 10 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/backblaze-labs/awesome-image-generation) · [官网](https://blze.ai/storage) · 组织维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/backblaze-labs/awesome-image-generation) · [官网](https://blze.ai/storage) · 组织维护
 
 **面向开发者的 AI 图像生成 API、模型与工具清单**
 

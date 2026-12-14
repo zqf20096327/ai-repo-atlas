@@ -1,6 +1,6 @@
 # iamdurant/flowgoogle2api
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/iamdurant/flowgoogle2api) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iamdurant/flowgoogle2api) · 个人维护 · 中文 README
 
 **把 Google Flow 图像生成/编辑封装为 OpenAI 兼容 API**
 

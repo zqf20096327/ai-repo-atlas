@@ -1,6 +1,6 @@
 # KochC/opencode-llm-proxy
 
-⭐ 95 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KochC/opencode-llm-proxy) · [官网](https://www.npmjs.com/package/opencode-llm-proxy) · 个人维护
+⭐ 96 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KochC/opencode-llm-proxy) · [官网](https://www.npmjs.com/package/opencode-llm-proxy) · 个人维护
 
 **本地 LLM 网关插件：让多种 API 格式的工具复用 OpenCode 已配置的模型**
 

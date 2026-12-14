@@ -1,6 +1,6 @@
 # ErikBjare/are-copilots-local-yet
 
-⭐ 596 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ErikBjare/are-copilots-local-yet) · 个人维护
+⭐ 596 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ErikBjare/are-copilots-local-yet) · 个人维护
 
 **面向开发者的本地 LLM 编程助手工具追踪清单**
 

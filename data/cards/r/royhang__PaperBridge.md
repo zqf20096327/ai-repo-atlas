@@ -1,6 +1,6 @@
 # royhang/PaperBridge
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/royhang/PaperBridge) · [官网](https://royhang.github.io/PaperBridge/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/royhang/PaperBridge) · [官网](https://royhang.github.io/PaperBridge/) · 个人维护 · 中文 README
 
 **面向研究生与科研人员的开源保版式双语论文阅读与文献库**
 

@@ -1,6 +1,6 @@
 # langfuse/langfuse-docs
 
-⭐ 265 · MDX · MIT · 推送 2026-12-13 · [GitHub](https://github.com/langfuse/langfuse-docs) · [官网](https://langfuse.com/docs) · 组织维护
+⭐ 266 · MDX · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-docs) · [官网](https://langfuse.com/docs) · 组织维护
 
 **Langfuse 官方文档站源码仓库：面向 LLM 应用开发者的文档**
 

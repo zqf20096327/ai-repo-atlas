@@ -1,6 +1,6 @@
 # mileson/open-vibecoding
 
-⭐ 149 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/mileson/open-vibecoding) · 个人维护 · 中文 README
+⭐ 149 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mileson/open-vibecoding) · 个人维护 · 中文 README
 
 **为编码 Agent 提供可审查工作流的协作框架**
 

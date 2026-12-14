@@ -1,6 +1,6 @@
 # BerryUIKI/CowBot
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/BerryUIKI/CowBot) · [官网](https://cowbot.top) · 个人维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/BerryUIKI/CowBot) · [官网](https://cowbot.top) · 个人维护
 
 **本地优先的 Rust 多智能体协作工作台，含 CLI/桌面/自托管服务器**
 

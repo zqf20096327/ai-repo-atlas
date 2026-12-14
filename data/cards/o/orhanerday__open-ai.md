@@ -1,6 +1,6 @@
 # orhanerday/open-ai
 
-⭐ 2,358 · PHP · MIT · 推送 2026-10-21 · [GitHub](https://github.com/orhanerday/open-ai) · 个人维护
+⭐ 2,357 · PHP · MIT · 推送 2026-10-21 · [GitHub](https://github.com/orhanerday/open-ai) · 个人维护
 
 **给 PHP 开发者的 OpenAI REST API 客户端库**
 

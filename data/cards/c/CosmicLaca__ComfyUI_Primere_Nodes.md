@@ -1,6 +1,6 @@
 # CosmicLaca/ComfyUI_Primere_Nodes
 
-⭐ 154 · Python · GPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/CosmicLaca/ComfyUI_Primere_Nodes) · 个人维护
+⭐ 155 · Python · GPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/CosmicLaca/ComfyUI_Primere_Nodes) · 个人维护
 
 **ComfyUI 全系统节点包：按模型架构自动配置生图参数**
 

@@ -1,6 +1,6 @@
 # gustavorubim/proatc
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gustavorubim/proatc) · [官网](https://github.com/gustavorubim/proatc/releases/latest) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gustavorubim/proatc) · [官网](https://github.com/gustavorubim/proatc/releases/latest) · 个人维护
 
 **面向 X-Plane 12 飞行员的语音 AI 空管模拟应用**
 

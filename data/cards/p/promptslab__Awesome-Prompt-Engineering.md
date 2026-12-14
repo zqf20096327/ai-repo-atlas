@@ -1,6 +1,6 @@
 # promptslab/Awesome-Prompt-Engineering
 
-⭐ 6,483 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/promptslab/Awesome-Prompt-Engineering) · [官网](https://discord.gg/m88xfYMbK6) · 组织维护
+⭐ 6,488 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/promptslab/Awesome-Prompt-Engineering) · [官网](https://discord.gg/m88xfYMbK6) · 组织维护
 
 **提示工程资源策展清单：为 LLM 使用者汇集论文/工具/课程**
 

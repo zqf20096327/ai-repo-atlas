@@ -1,6 +1,6 @@
 # FareedKhan-dev/claude-code-staff-engineer
 
-⭐ 96 · Shell · MIT · 推送 2026-04-13 · [GitHub](https://github.com/FareedKhan-dev/claude-code-staff-engineer) · [官网](https://medium.com/@fareedkhandev/building-a-senior-staff-engineer-with-sub-agent-teams-in-claude-code-771298151392) · 个人维护
+⭐ 97 · Shell · MIT · 推送 2026-04-13 · [GitHub](https://github.com/FareedKhan-dev/claude-code-staff-engineer) · [官网](https://medium.com/@fareedkhandev/building-a-senior-staff-engineer-with-sub-agent-teams-in-claude-code-771298151392) · 个人维护
 
 **教程/博文：用 Claude Code 构建带子代理团队的高级工程师代理**
 

@@ -1,6 +1,6 @@
 # pscly/a-api
 
-⭐ 7 · JavaScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/pscly/a-api) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/a-api) · 个人维护 · 中文 README
 
 **把 New API 中转站接入 DSH 的网关插件：登录即建令牌同步模型**
 

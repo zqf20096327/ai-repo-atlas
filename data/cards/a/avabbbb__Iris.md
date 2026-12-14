@@ -1,6 +1,6 @@
 # avabbbb/Iris
 
-⭐ 152 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/avabbbb/Iris) · [官网](https://iris.avabbbb.com) · 个人维护 · 中文 README
+⭐ 152 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/avabbbb/Iris) · [官网](https://iris.avabbbb.com) · 个人维护 · 中文 README
 
 **人与 Agent 共创的无限画布工作台，本地优先 BYOK 生成图像/视频**
 

@@ -1,6 +1,6 @@
 # staypossesed/PromptOS
 
-⭐ 17 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/staypossesed/PromptOS) · [官网](https://www.umprompt.com/) · 个人维护
+⭐ 17 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/staypossesed/PromptOS) · [官网](https://www.umprompt.com/) · 个人维护
 
 **面向普通用户的 AI 提示词构建工作台，把粗略想法转为可用提示词**
 

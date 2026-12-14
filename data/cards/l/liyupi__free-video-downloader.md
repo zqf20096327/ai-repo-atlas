@@ -1,6 +1,6 @@
 # liyupi/free-video-downloader
 
-⭐ 309 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/free-video-downloader) · [官网](https://www.codefather.cn/course/2027618983506640897) · 组织维护 · 中文 README
+⭐ 310 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/free-video-downloader) · [官网](https://www.codefather.cn/course/2027618983506640897) · 组织维护 · 中文 README
 
 **面向学习者的视频下载加 AI 总结全栈教学项目**
 

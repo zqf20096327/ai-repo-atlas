@@ -1,6 +1,6 @@
 # ewhacc/tandem.cpp
 
-⭐ 194 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
+⭐ 196 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
 
 **llama.cpp 补丁集：让超出显存/内存的 MoE 模型本地推理**
 

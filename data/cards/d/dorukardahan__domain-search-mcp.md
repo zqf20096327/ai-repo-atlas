@@ -1,6 +1,6 @@
 # dorukardahan/domain-search-mcp
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dorukardahan/domain-search-mcp) · [官网](https://www.npmjs.com/package/domain-search-mcp) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dorukardahan/domain-search-mcp) · [官网](https://www.npmjs.com/package/domain-search-mcp) · 个人维护
 
 **零配置域名可用性查询与命名评分 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # DDNdles/dsh-study
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DDNdles/dsh-study) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DDNdles/dsh-study) · 个人维护 · 中文 README
 
 **DSH 平台的刷题/错题复盘与试卷、PPT 生成插件**
 

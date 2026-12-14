@@ -1,6 +1,6 @@
 # leonxger/deepseek-colab
 
-⭐ 71 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/leonxger/deepseek-colab) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/leonxger/deepseek-colab) · 个人维护
 
 **在 Colab G4 GPU 上部署 DeepSeek V4.1 Flash 无审查模型的启动器**
 

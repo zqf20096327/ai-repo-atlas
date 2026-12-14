@@ -1,6 +1,6 @@
 # Dynamis-Labs/spectralquant
 
-⭐ 205 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/Dynamis-Labs/spectralquant) · [官网](https://arxiv.org/abs/XXXX.XXXXX) · 组织维护
+⭐ 206 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/Dynamis-Labs/spectralquant) · [官网](https://arxiv.org/abs/XXXX.XXXXX) · 组织维护
 
 **LLM 推理 KV 缓存压缩方法的研究论文代码（NeurIPS 2026 投稿）**
 

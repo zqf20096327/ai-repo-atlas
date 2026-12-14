@@ -1,6 +1,6 @@
 # Eshpelin/nurby
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/Eshpelin/nurby) · [官网](https://nurby.ai/) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Eshpelin/nurby) · [官网](https://nurby.ai/) · 个人维护
 
 **自托管 NVR：将 IP 摄像头接入视觉模型，支持自然语言查询**
 

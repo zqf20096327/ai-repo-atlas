@@ -1,6 +1,6 @@
 # microsoft/mattergen
 
-⭐ 1,875 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/mattergen) · [官网](https://www.nature.com/articles/s41586-025-08628-5) · 组织维护
+⭐ 1,876 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/mattergen) · [官网](https://www.nature.com/articles/s41586-025-08628-5) · 组织维护
 
 **为科研人员生成满足属性约束的无机材料结构**
 

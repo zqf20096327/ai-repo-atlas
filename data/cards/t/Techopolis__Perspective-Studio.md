@@ -1,6 +1,6 @@
 # Techopolis/Perspective-Studio
 
-⭐ 31 · Swift · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Techopolis/Perspective-Studio) · 个人维护
+⭐ 31 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Techopolis/Perspective-Studio) · 个人维护
 
 **macOS 本地大模型聊天应用，Apple Silicon 端上运行**
 

@@ -1,6 +1,6 @@
 # Xnurta/Xnurta-MCP
 
-⭐ 14 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Xnurta/Xnurta-MCP) · 组织维护
+⭐ 14 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Xnurta/Xnurta-MCP) · 组织维护
 
 **将 Xnurta 亚马逊广告能力接入 AI 助手的 MCP 服务器**
 

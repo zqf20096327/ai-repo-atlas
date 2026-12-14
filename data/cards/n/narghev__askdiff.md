@@ -1,6 +1,6 @@
 # narghev/askdiff
 
-⭐ 11 · TypeScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/narghev/askdiff) · [官网](https://www.npmjs.com/package/askdiff) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/narghev/askdiff) · [官网](https://www.npmjs.com/package/askdiff) · 个人维护
 
 **在 Claude Code 会话内审阅 git diff 并向模型提问的工具**
 

@@ -1,6 +1,6 @@
 # chmouel/liseur
 
-⭐ 272 · Kotlin · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chmouel/liseur) · [官网](https://f-droid.org/en/packages/com.chmouel.liseur/) · 个人维护
+⭐ 274 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/chmouel/liseur) · [官网](https://f-droid.org/en/packages/com.chmouel.liseur/) · 个人维护
 
 **Android 开源 EPUB 阅读器，可连接远程书库同步进度**
 

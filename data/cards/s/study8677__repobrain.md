@@ -1,6 +1,6 @@
 # study8677/repobrain
 
-⭐ 1,364 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
+⭐ 1,365 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
 
 **为 AI 编码 agent 提供本地代码库知识与溯源问答**
 

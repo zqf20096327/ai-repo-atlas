@@ -1,6 +1,6 @@
 # evolution-foundation/evo-crm-community
 
-⭐ 317 · HTML · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/evolution-foundation/evo-crm-community) · [官网](https://evolutionfoundation.com.br) · 组织维护
+⭐ 318 · HTML · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/evolution-foundation/evo-crm-community) · [官网](https://evolutionfoundation.com.br) · 组织维护
 
 **自托管单租户 AI 客服 CRM 平台（Evo CRM 开源版）**
 

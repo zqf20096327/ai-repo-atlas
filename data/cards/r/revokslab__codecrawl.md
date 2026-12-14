@@ -1,6 +1,6 @@
 # revokslab/codecrawl
 
-⭐ 81 · TypeScript · AGPL-3.0 · 推送 2026-01-25 · [GitHub](https://github.com/revokslab/codecrawl) · [官网](https://crawl.revoks.dev) · 组织维护
+⭐ 80 · TypeScript · AGPL-3.0 · 推送 2026-01-25 · [GitHub](https://github.com/revokslab/codecrawl) · [官网](https://crawl.revoks.dev) · 组织维护
 
 **把代码仓库转成 LLM 可用数据的 API 服务**
 

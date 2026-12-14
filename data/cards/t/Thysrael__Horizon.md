@@ -1,6 +1,6 @@
 # Thysrael/Horizon
 
-⭐ 15,904 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
+⭐ 15,931 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
 
 **AI 新闻雷达：聚合多源信息，生成中英文每日简报**
 

@@ -1,6 +1,6 @@
 # oil-oil/wolfcha
 
-⭐ 759 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/oil-oil/wolfcha) · [官网](https://wolf-cha.com) · 个人维护 · 中文 README
+⭐ 758 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/oil-oil/wolfcha) · [官网](https://wolf-cha.com) · 个人维护 · 中文 README
 
 **AI 狼人杀：玩家坐一个座位，LLM 填满其余席位**
 

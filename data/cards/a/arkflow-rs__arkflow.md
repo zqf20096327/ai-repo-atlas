@@ -1,6 +1,6 @@
 # arkflow-rs/arkflow
 
-⭐ 1,318 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/arkflow-rs/arkflow) · [官网](https://arkflow-rs.com/) · 组织维护
+⭐ 1,318 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/arkflow-rs/arkflow) · [官网](https://arkflow-rs.com/) · 组织维护
 
 **给开发者用的 Rust 流处理引擎，集成 LLM/嵌入/向量检索**
 

@@ -1,6 +1,6 @@
 # creative-mode/kixi
 
-⭐ 13 · Java · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/creative-mode/kixi) · [官网](https://kixi.creativemode.ao) · 组织维护
+⭐ 13 · Java · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/creative-mode/kixi) · [官网](https://kixi.creativemode.ao) · 组织维护
 
 **安哥拉考试平台：试题管理、模拟考试、OCR 导入与 AI 导师**
 

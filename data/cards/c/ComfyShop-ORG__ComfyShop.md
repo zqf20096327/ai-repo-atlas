@@ -1,6 +1,6 @@
 # ComfyShop-ORG/ComfyShop
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ComfyShop-ORG/ComfyShop) · [官网](https://comfyshop-org.github.io/ComfyShop/) · 组织维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ComfyShop-ORG/ComfyShop) · [官网](https://comfyshop-org.github.io/ComfyShop/) · 组织维护 · 中文 README
 
 **ComfyUI 团队的开源自托管工作流生成平台**
 

@@ -1,6 +1,6 @@
 # planetf1/otelite
 
-⭐ 102 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/planetf1/otelite) · [官网](https://github.com/planetf1/otelite) · 个人维护
+⭐ 103 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/planetf1/otelite) · [官网](https://github.com/planetf1/otelite) · 个人维护
 
 **本地 LLM 开发用的轻量 OpenTelemetry 接收与可视化工具**
 

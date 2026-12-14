@@ -1,6 +1,6 @@
 # rhymeas/Creativefield
 
-⭐ 84 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rhymeas/Creativefield) · [官网](https://www.creativefield.app) · 个人维护
+⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rhymeas/Creativefield) · [官网](https://www.creativefield.app) · 个人维护
 
 **给创作者的本地开源生成工作室：文字生成视频、图片与 3D**
 

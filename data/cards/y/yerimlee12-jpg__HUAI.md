@@ -1,6 +1,6 @@
 # yerimlee12-jpg/HUAI
 
-⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yerimlee12-jpg/HUAI) · [官网](https://imzabot.streamlit.app) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yerimlee12-jpg/HUAI) · [官网](https://imzabot.streamlit.app) · 组织维护
 
 **AI 访谈离职员工并生成交接文档、代答新人提问的服务**
 

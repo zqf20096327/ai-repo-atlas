@@ -1,6 +1,6 @@
 # virtuehearts/ceti-node
 
-⭐ 25 · Python · 推送 2026-11-28 · [GitHub](https://github.com/virtuehearts/ceti-node) · [官网](ceti.darknet.ca) · 个人维护
+⭐ 25 · Python · 推送 2026-12-13 · [GitHub](https://github.com/virtuehearts/ceti-node) · [官网](ceti.darknet.ca) · 个人维护
 
 **本地 P2P 知识节点：从自有本地存储检索作答，不按 token 计费**
 

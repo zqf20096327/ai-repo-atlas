@@ -1,6 +1,6 @@
 # withceleste/celeste-python
 
-⭐ 229 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/withceleste/celeste-python) · [官网](https://withceleste.ai/) · 组织维护
+⭐ 229 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/withceleste/celeste-python) · [官网](https://withceleste.ai/) · 组织维护
 
 **为 Python 开发者提供多模态多供应商统一的 AI SDK**
 

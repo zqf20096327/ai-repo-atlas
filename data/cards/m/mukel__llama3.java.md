@@ -1,6 +1,6 @@
 # mukel/llama3.java
 
-⭐ 821 · Java · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mukel/llama3.java) · 个人维护
+⭐ 822 · Java · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mukel/llama3.java) · 个人维护
 
 **给 JVM/Java 开发者的单文件 Llama 3+ 本地推理实现**
 

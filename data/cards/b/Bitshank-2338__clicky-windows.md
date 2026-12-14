@@ -1,6 +1,6 @@
 # Bitshank-2338/clicky-windows
 
-⭐ 334 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Bitshank-2338/clicky-windows) · 个人维护
+⭐ 336 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Bitshank-2338/clicky-windows) · 个人维护
 
 **Windows 离屏屏 AI 学习助手：读屏、听问题、语音作答并指屏引导**
 

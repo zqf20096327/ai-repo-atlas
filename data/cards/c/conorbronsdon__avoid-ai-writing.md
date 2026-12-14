@@ -1,6 +1,6 @@
 # conorbronsdon/avoid-ai-writing
 
-⭐ 6,696 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
+⭐ 6,705 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
 
 **给 AI agent 用的写作审查技能：检测并改写 AI 腔文本**
 

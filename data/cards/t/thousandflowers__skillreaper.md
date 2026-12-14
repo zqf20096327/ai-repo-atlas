@@ -1,6 +1,6 @@
 # thousandflowers/skillreaper
 
-⭐ 69 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/thousandflowers/skillreaper) · 个人维护
+⭐ 70 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/thousandflowers/skillreaper) · 个人维护
 
 **从会话记录测量并清理 agent 未使用的技能/MCP/子代理**
 

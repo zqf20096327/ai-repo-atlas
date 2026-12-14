@@ -1,6 +1,6 @@
 # ablanco1950/LicensePlate_Yolov8_Filters_PaddleOCR
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/ablanco1950/LicensePlate_Yolov8_Filters_PaddleOCR) · 个人维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/ablanco1950/LicensePlate_Yolov8_Filters_PaddleOCR) · 个人维护
 
 **YOLOv8+PaddleOCR+滤波管线的车牌识别项目**
 

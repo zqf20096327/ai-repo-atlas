@@ -1,6 +1,6 @@
 # photon-hq/dsh-imessage
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/photon-hq/dsh-imessage) · [官网](https://photon.codes) · 组织维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/photon-hq/dsh-imessage) · [官网](https://photon.codes) · 组织维护
 
 **给 DeepSeek Harness 加 iMessage 通道的 Photon 托管插件**
 

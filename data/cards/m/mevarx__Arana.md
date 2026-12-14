@@ -1,6 +1,6 @@
 # mevarx/Arana
 
-⭐ 12 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mevarx/Arana) · [官网](https://arana.mevarx.xyz/) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mevarx/Arana) · [官网](https://arana.mevarx.xyz/) · 个人维护 · 中文 README
 
 **给 AI Agent 和脚本提供只读网页访问的 Rust CLI 与本地 MCP**
 

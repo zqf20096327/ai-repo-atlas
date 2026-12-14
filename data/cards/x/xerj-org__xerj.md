@@ -1,6 +1,6 @@
 # xerj-org/xerj
 
-⭐ 26,994 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
+⭐ 27,194 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
 
 **为 AI agent 提供本地检索、记忆与 MCP 服务的单二进制搜索引擎**
 

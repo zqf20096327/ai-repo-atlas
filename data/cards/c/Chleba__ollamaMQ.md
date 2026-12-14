@@ -1,6 +1,6 @@
 # Chleba/ollamaMQ
 
-⭐ 133 · Rust · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Chleba/ollamaMQ) · 个人维护
+⭐ 134 · Rust · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Chleba/ollamaMQ) · 个人维护
 
 **为多用户多后端 LLM API 提供排队调度与负载均衡的代理**
 

@@ -1,6 +1,6 @@
 # undsky/doudou-remotion-whiteboard-skill
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/undsky/doudou-remotion-whiteboard-skill) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/undsky/doudou-remotion-whiteboard-skill) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
 
 **供 AI Agent 调用的 Remotion 手绘白板动画技能库**
 

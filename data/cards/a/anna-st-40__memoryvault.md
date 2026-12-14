@@ -1,6 +1,6 @@
 # anna-st-40/memoryvault
 
-⭐ 20 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
+⭐ 20 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
 
 **自托管视频归档：自动转录与语义搜索的本地 AI 记忆库**
 

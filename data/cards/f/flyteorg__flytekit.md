@@ -1,6 +1,6 @@
 # flyteorg/flytekit
 
-⭐ 322 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/flyteorg/flytekit) · [官网](https://docs.flyte.org/en/latest/api/flytekit/docs_index.html) · 组织维护
+⭐ 323 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/flyteorg/flytekit) · [官网](https://docs.flyte.org/en/latest/api/flytekit/docs_index.html) · 组织维护
 
 **Flyte 工作流的 Python SDK：编写、测试、部署任务与工作流**
 

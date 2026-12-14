@@ -1,6 +1,6 @@
 # IBM/regression-transformer
 
-⭐ 160 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/IBM/regression-transformer) · [官网](https://www.nature.com/articles/s42256-023-00639-z) · 组织维护
+⭐ 161 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/IBM/regression-transformer) · [官网](https://www.nature.com/articles/s42256-023-00639-z) · 组织维护
 
 **将回归任务化为条件序列建模的多任务 Transformer 模型实现**
 

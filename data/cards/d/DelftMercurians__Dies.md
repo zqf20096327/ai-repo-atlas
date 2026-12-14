@@ -1,6 +1,6 @@
 # DelftMercurians/Dies
 
-⭐ 11 · Rust · 推送 2026-12-06 · [GitHub](https://github.com/DelftMercurians/Dies) · [官网](https://delftmercurians.nl/) · 组织维护
+⭐ 11 · Rust · 推送 2026-12-13 · [GitHub](https://github.com/DelftMercurians/Dies) · [官网](https://delftmercurians.nl/) · 组织维护
 
 **为 RoboCus SSL 机器人足球队提供视觉跟踪、控制与策略运行的框架**
 

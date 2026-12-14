@@ -1,6 +1,6 @@
 # yuntaeJ/SCIT-MCMT-Tracking
 
-⭐ 57 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/yuntaeJ/SCIT-MCMT-Tracking) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/yuntaeJ/SCIT-MCMT-Tracking) · 个人维护
 
 **CVPRW2023 多摄像头行人跟踪系统，利用未来轨迹预测**
 

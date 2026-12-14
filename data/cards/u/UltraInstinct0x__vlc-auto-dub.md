@@ -1,6 +1,6 @@
 # UltraInstinct0x/vlc-auto-dub
 
-⭐ 13 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/UltraInstinct0x/vlc-auto-dub) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/UltraInstinct0x/vlc-auto-dub) · 个人维护
 
 **VLC 扩展：本地为视频生成翻译配音音轨与字幕**
 

@@ -1,6 +1,6 @@
 # onnx/neural-compressor
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/onnx/neural-compressor) · 组织维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/onnx/neural-compressor) · 组织维护
 
 **ONNX 模型压缩 Python 库：量化推理模型供 ONNX Runtime 使用**
 

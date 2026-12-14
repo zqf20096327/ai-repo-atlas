@@ -1,6 +1,6 @@
 # Sam-2610/agentic-rag
 
-⭐ 11 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/agentic-rag) · 个人维护
+⭐ 13 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/agentic-rag) · 个人维护
 
 **多 agent RAG 问答系统：路由到引文问答、代码分析或聊天**
 

@@ -1,6 +1,6 @@
 # joincalldotco/Call
 
-⭐ 434 · TypeScript · MIT · 推送 2026-01-09 · [GitHub](https://github.com/joincalldotco/Call) · [官网](https://joincall.co) · 组织维护
+⭐ 432 · TypeScript · MIT · 推送 2026-01-09 · [GitHub](https://github.com/joincalldotco/Call) · [官网](https://joincall.co) · 组织维护
 
 **开源视频会议系统：Google Meet/Zoom 的自托管替代**
 

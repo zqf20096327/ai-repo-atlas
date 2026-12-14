@@ -1,6 +1,6 @@
 # ismailperim/briefd
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ismailperim/briefd) · 个人维护
+⭐ 31 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ismailperim/briefd) · 个人维护
 
 **自托管上下文编译器：为编码 agent 提供预算内的团队知识包**
 

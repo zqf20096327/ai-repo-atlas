@@ -1,6 +1,6 @@
 # HAKORADev/Klarity
 
-⭐ 11 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/HAKORADev/Klarity) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/HAKORADev/Klarity) · 组织维护
 
 **本地离线 AI 图像/视频修复工具箱：降噪、去模糊、超分、补帧**
 

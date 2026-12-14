@@ -1,6 +1,6 @@
 # LMD0311/Awesome-World-Model
 
-⭐ 2,308 · 推送 2026-12-12 · [GitHub](https://github.com/LMD0311/Awesome-World-Model) · [官网](https://arxiv.org/abs/2502.10498) · 组织维护
+⭐ 2,309 · 推送 2026-12-12 · [GitHub](https://github.com/LMD0311/Awesome-World-Model) · [官网](https://arxiv.org/abs/2502.10498) · 组织维护
 
 **自动驾驶（含机器人）世界模型论文追踪清单**
 

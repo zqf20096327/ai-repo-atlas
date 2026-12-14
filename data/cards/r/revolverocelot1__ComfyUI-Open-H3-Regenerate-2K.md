@@ -1,6 +1,6 @@
 # revolverocelot1/ComfyUI-Open-H3-Regenerate-2K
 
-⭐ 8 · Python · 推送 2026-11-17 · [GitHub](https://github.com/revolverocelot1/ComfyUI-Open-H3-Regenerate-2K) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 两阶段视频精修工作流：768p 草稿经人工审批后升到 2K**
 

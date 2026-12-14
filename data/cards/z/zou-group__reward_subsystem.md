@@ -1,6 +1,6 @@
 # zou-group/reward_subsystem
 
-⭐ 13 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/zou-group/reward_subsystem) · [官网](https://arxiv.org/abs/2602.00986) · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/zou-group/reward_subsystem) · [官网](https://arxiv.org/abs/2602.00986) · 组织维护 · 中文 README
 
 **研究论文复现代码：定位 LLM 中的稀疏奖励子系统神经元**
 

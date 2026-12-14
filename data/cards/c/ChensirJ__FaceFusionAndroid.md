@@ -1,6 +1,6 @@
 # ChensirJ/FaceFusionAndroid
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ChensirJ/FaceFusionAndroid) · 个人维护 · 中文 README
+⭐ 5 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ChensirJ/FaceFusionAndroid) · 个人维护 · 中文 README
 
 **安卓用户：纯离线照片视频换脸工具，端侧推理不上传**
 

@@ -1,6 +1,6 @@
 # hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai
 
-⭐ 57 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai) · [官网](https://hereandnowai.com) · 组织维护
+⭐ 58 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai) · [官网](https://hereandnowai.com) · 组织维护
 
 **LangGraph 入门教程库：20 个 Python AI agent 实战项目**
 

@@ -1,6 +1,6 @@
 # zzy35150310/agent-hub
 
-⭐ 3 · Python · 推送 2026-12-05 · [GitHub](https://github.com/zzy35150310/agent-hub) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-13 · [GitHub](https://github.com/zzy35150310/agent-hub) · 个人维护 · 中文 README
 
 **把多个 AI coding agent CLI 拉进同一群聊协同干活**
 

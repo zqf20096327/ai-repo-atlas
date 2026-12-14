@@ -1,6 +1,6 @@
 # henrykbrzoska/bebok
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
 
 **本地优先的无头 AI 编码 agent 引擎加 Angular/Tauri 桌面客户端**
 

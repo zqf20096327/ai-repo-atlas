@@ -1,6 +1,6 @@
 # w01fb0ss/PiBot
 
-⭐ 965 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护 · 中文 README
+⭐ 971 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI Bot 团队应用：批准制执行任务**
 

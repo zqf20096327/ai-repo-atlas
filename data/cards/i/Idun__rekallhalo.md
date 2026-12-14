@@ -1,6 +1,6 @@
 # Idun/rekallhalo
 
-⭐ 21 · TypeScript · 推送 2025-12-18 · [GitHub](https://github.com/Idun/rekallhalo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Gemini 驱动的沉浸式 AI 互动小说引擎**
 

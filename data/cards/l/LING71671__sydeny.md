@@ -1,6 +1,6 @@
 # LING71671/sydeny
 
-⭐ 15 · HTML · 推送 2026-09-17 · [GitHub](https://github.com/LING71671/sydeny) · [官网](https://huggingface.co/Ling71671/sydney-minicpm5-2b-lora) · 个人维护 · 中文 README
+⭐ 16 · HTML · 推送 2026-09-17 · [GitHub](https://github.com/LING71671/sydeny) · [官网](https://huggingface.co/Ling71671/sydney-minicpm5-2b-lora) · 个人维护 · 中文 README
 
 **微调 MiniCPM5-2B 的 LoRA 伴侣模型：权重、语料与两部对话文学**
 

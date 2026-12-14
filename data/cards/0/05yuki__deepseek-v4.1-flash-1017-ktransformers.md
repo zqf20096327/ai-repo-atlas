@@ -1,6 +1,6 @@
 # 05yuki/deepseek-v4.1-flash-1017-ktransformers
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/05yuki/deepseek-v4.1-flash-1017-ktransformers) · [官网](https://github.com/05yuki/yuzuri-deepseek-v4.1-flash-1017) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/05yuki/deepseek-v4.1-flash-1017-ktransformers) · [官网](https://github.com/05yuki/yuzuri-deepseek-v4.1-flash-1017) · 个人维护
 
 **单机部署 DeepSeek-V4.1-Flash-1017 的 CPU/GPU 混合推理脚本集**
 

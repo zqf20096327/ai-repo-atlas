@@ -1,6 +1,6 @@
 # nshkrdotcom/synapse
 
-⭐ 51 · Elixir · MIT · 推送 2026-09-30 · [GitHub](https://github.com/nshkrdotcom/synapse) · [官网](https://github.com/nshkrdotcom/synapse) · 组织维护
+⭐ 50 · Elixir · MIT · 推送 2026-09-30 · [GitHub](https://github.com/nshkrdotcom/synapse) · [官网](https://github.com/nshkrdotcom/synapse) · 组织维护
 
 **Elixir 声明式多 agent 编排框架，含信号总线与工作流引擎**
 

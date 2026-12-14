@@ -1,6 +1,6 @@
 # River-Zhang/cvi-base-harness
 
-⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/River-Zhang/cvi-base-harness) · [官网](https://river-zhang.github.io/code-native-visual-intelligence/) · 组织维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/River-Zhang/cvi-base-harness) · [官网](https://river-zhang.github.io/code-native-visual-intelligence/) · 组织维护 · 中文 README
 
 **评测多模态模型能否写程序正确绘制视觉预测的基准框架**
 

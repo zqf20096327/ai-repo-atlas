@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-Studio
 
-⭐ 13,498 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
+⭐ 13,502 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
 
 **开源 Diffusion 模型引擎：整合图像/视频/音频生成与训练**
 

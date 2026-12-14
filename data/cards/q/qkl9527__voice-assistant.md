@@ -1,6 +1,6 @@
 # qkl9527/voice-assistant
 
-⭐ 26 · Python · 推送 2025-12-18 · [GitHub](https://github.com/qkl9527/voice-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 FunASR 的跨平台实时语音识别桌面应用，供普通用户**
 

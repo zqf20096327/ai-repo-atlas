@@ -1,6 +1,6 @@
 # The127/aibox
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/The127/aibox) · [官网](https://the127.github.io/aibox/) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/The127/aibox) · [官网](https://the127.github.io/aibox/) · 组织维护
 
 **在安全微虚拟机中运行 Claude Code 的沙箱工具**
 

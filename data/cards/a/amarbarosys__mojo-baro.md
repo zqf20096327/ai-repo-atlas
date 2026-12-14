@@ -1,6 +1,6 @@
 # amarbarosys/mojo-baro
 
-⭐ 11 · Mojo · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/amarbarosys/mojo-baro) · 个人维护
+⭐ 11 · Mojo · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/amarbarosys/mojo-baro) · 个人维护
 
 **纯 Mojo 编写的本地 LLM 推理引擎，面向 AMD RDNA3 显卡**
 

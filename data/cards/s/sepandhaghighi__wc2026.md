@@ -1,6 +1,6 @@
 # sepandhaghighi/wc2026
 
-⭐ 10 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/sepandhaghighi/wc2026) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/sepandhaghighi/wc2026) · 个人维护
 
 **用多个 LLM 预测世界杯 2026 比赛并排名的基准工具**
 

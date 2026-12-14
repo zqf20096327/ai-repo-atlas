@@ -1,6 +1,6 @@
 # ADT109119/llamacpp-distributed-inference
 
-⭐ 97 · JavaScript · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/ADT109119/llamacpp-distributed-inference) · 个人维护 · 中文 README
+⭐ 96 · JavaScript · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/ADT109119/llamacpp-distributed-inference) · 个人维护 · 中文 README
 
 **基于 llama.cpp 的局域网分布式 LLM 推理桌面应用**
 

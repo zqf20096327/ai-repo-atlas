@@ -1,6 +1,6 @@
 # raminturne/Mind-Cleaner
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/raminturne/Mind-Cleaner) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/raminturne/Mind-Cleaner) · 个人维护
 
 **本地优先思维导图桌面应用，内置 AI 生成子节点**
 

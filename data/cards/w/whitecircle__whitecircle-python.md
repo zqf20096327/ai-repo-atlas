@@ -1,6 +1,6 @@
 # whitecircle/whitecircle-python
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/whitecircle/whitecircle-python) · [官网](https://whitecircle.com/sdk/python) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/whitecircle/whitecircle-python) · [官网](https://whitecircle.com/sdk/python) · 组织维护
 
 **White Circle 策略检查 API 的 Python SDK**
 

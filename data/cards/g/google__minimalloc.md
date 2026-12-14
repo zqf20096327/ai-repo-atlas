@@ -1,6 +1,6 @@
 # google/minimalloc
 
-⭐ 199 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/minimalloc) · 组织维护
+⭐ 200 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/minimalloc) · 组织维护
 
 **面向硬件加速 ML 编译器的静态内存分配求解器**
 

@@ -1,6 +1,6 @@
 # volcengine/volcengine-agent-toolkit
 
-⭐ 47 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
 
 **给 AI coding agent 用的火山引擎云资源管理技能市场**
 

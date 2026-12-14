@@ -1,6 +1,6 @@
 # zai-org/zcode-plugins
 
-⭐ 173 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/zai-org/zcode-plugins) · 组织维护 · 中文 README
+⭐ 173 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/zai-org/zcode-plugins) · 组织维护 · 中文 README
 
 **ZCode 的官方插件市场：浏览、安装与贡献插件**
 

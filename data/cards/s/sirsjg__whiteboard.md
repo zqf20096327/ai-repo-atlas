@@ -1,6 +1,6 @@
 # sirsjg/whiteboard
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sirsjg/whiteboard) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sirsjg/whiteboard) · 个人维护
 
 **本地优先的 Mac 白板应用，支持 iPad/iPhone 局域网同步与手写转文字**
 

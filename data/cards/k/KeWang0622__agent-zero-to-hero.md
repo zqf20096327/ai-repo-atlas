@@ -1,6 +1,6 @@
 # KeWang0622/agent-zero-to-hero
 
-⭐ 57 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/KeWang0622/agent-zero-to-hero) · [官网](https://github.com/KeWang0622/agent-zero-to-hero) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/KeWang0622/agent-zero-to-hero) · [官网](https://github.com/KeWang0622/agent-zero-to-hero) · 个人维护 · 中文 README
 
 **从零构建 agent harness 的 Python 教学课程（20+3 课）**
 

@@ -1,6 +1,6 @@
 # CaptCanadaMan/pi-ollama
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CaptCanadaMan/pi-ollama) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CaptCanadaMan/pi-ollama) · 个人维护
 
 **为 pi 编码代理提供 Ollama 本地模型原生接入的扩展**
 

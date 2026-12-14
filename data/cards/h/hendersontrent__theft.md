@@ -1,6 +1,6 @@
 # hendersontrent/theft
 
-⭐ 47 · R · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/hendersontrent/theft) · [官网](https://hendersontrent.github.io/theft/) · 个人维护
+⭐ 47 · R · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/hendersontrent/theft) · [官网](https://hendersontrent.github.io/theft/) · 个人维护
 
 **R 时间序列特征提取包：统一接口聚合约 6000 个特征**
 

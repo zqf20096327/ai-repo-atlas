@@ -1,6 +1,6 @@
 # jimezsa/opencolab
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jimezsa/opencolab) · [官网](https://opencolab.ai/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jimezsa/opencolab) · [官网](https://opencolab.ai/) · 个人维护
 
 **科研工作者的常驻自主实验室 agent 编排 CLI**
 

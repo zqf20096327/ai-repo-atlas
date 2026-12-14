@@ -1,6 +1,6 @@
 # josharsh/pixelpi
 
-⭐ 19 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/josharsh/pixelpi) · [官网](https://www.npmjs.com/package/pixelpi) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/josharsh/pixelpi) · [官网](https://www.npmjs.com/package/pixelpi) · 个人维护
 
 **面向 agent 的轻量浏览器工具：6 个原语，低 token 占用，可录播回放**
 

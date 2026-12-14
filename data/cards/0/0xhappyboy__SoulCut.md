@@ -1,6 +1,6 @@
 # 0xhappyboy/SoulCut
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/0xhappyboy/SoulCut) · [官网](https://soulcut-art.vercel.app/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/0xhappyboy/SoulCut) · [官网](https://soulcut-art.vercel.app/) · 个人维护 · 中文 README
 
 **给创作者的离线优先本地桌面非线性剪辑系统**
 

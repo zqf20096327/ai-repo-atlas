@@ -1,6 +1,6 @@
 # codewith-aditya/agy-bridge
 
-⭐ 14 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/codewith-aditya/agy-bridge) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/codewith-aditya/agy-bridge) · 个人维护
 
 **协议转换代理：让 Google Antigravity 接任意 OpenAI 兼容模型**
 

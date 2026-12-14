@@ -1,6 +1,6 @@
 # TheAuditorTool/Auditor
 
-⭐ 548 · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/TheAuditorTool/Auditor) · [官网](https://blog.theauditortool.com) · 组织维护
+⭐ 547 · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/TheAuditorTool/Auditor) · [官网](https://blog.theauditortool.com) · 组织维护
 
 **本地数据库优先的代码智能与多语言 SAST 平台（尚未发布）**
 

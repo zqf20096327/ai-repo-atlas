@@ -1,6 +1,6 @@
 # aic0d3r/local-ai-harness
 
-⭐ 44 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
 
 **为 GPU 自动装好本地 LLM 引擎并调优编码 Agent 的工具**
 

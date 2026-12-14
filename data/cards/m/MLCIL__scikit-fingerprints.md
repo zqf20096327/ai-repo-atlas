@@ -1,6 +1,6 @@
 # MLCIL/scikit-fingerprints
 
-⭐ 409 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MLCIL/scikit-fingerprints) · [官网](https://scikit-fingerprints.readthedocs.io/latest/) · 组织维护
+⭐ 408 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MLCIL/scikit-fingerprints) · [官网](https://scikit-fingerprints.readthedocs.io/latest/) · 组织维护
 
 **面向化学信息学开发者的 scikit-learn 兼容分子指纹计算库**
 

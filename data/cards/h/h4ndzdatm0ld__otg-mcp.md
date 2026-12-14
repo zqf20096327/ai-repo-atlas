@@ -1,6 +1,6 @@
 # h4ndzdatm0ld/otg-mcp
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/h4ndzdatm0ld/otg-mcp) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/h4ndzdatm0ld/otg-mcp) · 个人维护
 
 **通过 MCP 协议接入 Open Traffic Generator 的流量测试服务器**
 

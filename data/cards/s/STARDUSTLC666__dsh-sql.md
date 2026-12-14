@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-sql
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/STARDUSTLC666/dsh-sql) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-sql) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用的安全多引擎数据库插件**
 

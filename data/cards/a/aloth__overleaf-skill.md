@@ -1,6 +1,6 @@
 # aloth/overleaf-skill
 
-⭐ 28 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aloth/overleaf-skill) · [官网](https://aloth.github.io/olcli/) · 个人维护
+⭐ 28 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aloth/overleaf-skill) · [官网](https://aloth.github.io/olcli/) · 个人维护
 
 **让 AI 助手管理 Overleaf LaTeX 项目的 Agent 技能与 CLI**
 

@@ -1,6 +1,6 @@
 # EthanChan050430/Saki-Panel
 
-⭐ 185 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/EthanChan050430/Saki-Panel) · [官网](https://dreamstarry.top/saki-panel/) · 个人维护 · 中文 README
+⭐ 185 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/EthanChan050430/Saki-Panel) · [官网](https://dreamstarry.top/saki-panel/) · 个人维护 · 中文 README
 
 **面向运维/homelab 用户的服务器面板，内置 SRE Agent 辅助诊断**
 

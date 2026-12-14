@@ -1,6 +1,6 @@
 # srevinsaju/simkl-mcp
 
-⭐ 10 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/srevinsaju/simkl-mcp) · [官网](https://mcp.simkl.srev.in) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/srevinsaju/simkl-mcp) · [官网](https://mcp.simkl.srev.in) · 个人维护
 
 **给 Claude 等客户端接入 Simkl 追剧数据的 MCP 服务器**
 

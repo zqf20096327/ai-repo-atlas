@@ -1,6 +1,6 @@
 # blueziii/dsh-mc-agent
 
-⭐ 40 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/blueziii/dsh-mc-agent) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/blueziii/dsh-mc-agent) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 中的 AI 提供操作 Minecraft 的 41 个工具的插件**
 

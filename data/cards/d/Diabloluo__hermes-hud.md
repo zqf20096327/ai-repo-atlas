@@ -1,6 +1,6 @@
 # Diabloluo/hermes-hud
 
-⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Diabloluo/hermes-hud) · [官网](https://github.com/Diabloluo/hermes-hud) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Diabloluo/hermes-hud) · [官网](https://github.com/Diabloluo/hermes-hud) · 个人维护 · 中文 README
 
 **给 Hermes Agent 用户的本地实时运行监控面板**
 

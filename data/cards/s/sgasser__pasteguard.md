@@ -1,6 +1,6 @@
 # sgasser/pasteguard
 
-⭐ 860 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/sgasser/pasteguard) · [官网](https://pasteguard.com) · 个人维护
+⭐ 861 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/sgasser/pasteguard) · [官网](https://pasteguard.com) · 个人维护
 
 **本地优先隐私代理：发送给 AI 前掩码 PII 与密钥**
 

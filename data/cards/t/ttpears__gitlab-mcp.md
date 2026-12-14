@@ -1,6 +1,6 @@
 # ttpears/gitlab-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ttpears/gitlab-mcp) · [官网](https://www.npmjs.com/package/@ttpears/gitlab-mcp-server) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ttpears/gitlab-mcp) · [官网](https://www.npmjs.com/package/@ttpears/gitlab-mcp-server) · 个人维护
 
 **社区版 GitLab MCP Server：让 MCP 客户端操作任意 GitLab 版本**
 

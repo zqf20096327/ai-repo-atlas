@@ -1,6 +1,6 @@
 # azrinaldi/zcode-bridge
 
-⭐ 15 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/azrinaldi/zcode-bridge) · 个人维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/azrinaldi/zcode-bridge) · 个人维护 · 中文 README
 
 **把 ZCode 套餐额度转为 OpenAI/Anthropic 兼容 API 的本地网关**
 

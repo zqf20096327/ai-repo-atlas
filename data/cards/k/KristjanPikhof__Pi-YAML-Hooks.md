@@ -1,6 +1,6 @@
 # KristjanPikhof/Pi-YAML-Hooks
 
-⭐ 18 · TypeScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/KristjanPikhof/Pi-YAML-Hooks) · [官网](https://npmjs.com/package/pi-yaml-hooks) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/KristjanPikhof/Pi-YAML-Hooks) · [官网](https://npmjs.com/package/pi-yaml-hooks) · 个人维护
 
 **为 Pi/OMP 编码 agent 提供 YAML 钩子：守卫工具调用与自动化会话事件**
 

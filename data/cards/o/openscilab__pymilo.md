@@ -1,6 +1,6 @@
 # openscilab/pymilo
 
-⭐ 170 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/openscilab/pymilo) · 组织维护
+⭐ 171 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/openscilab/pymilo) · 组织维护
 
 **把训练好的 ML 模型透明导出为 JSON 的 Python 库**
 

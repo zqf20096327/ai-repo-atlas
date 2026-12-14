@@ -1,6 +1,6 @@
 # mebokihq/meboki
 
-⭐ 72 · Swift · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/mebokihq/meboki) · [官网](https://meboki.com/) · 组织维护
+⭐ 73 · Swift · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/mebokihq/meboki) · [官网](https://meboki.com/) · 组织维护
 
 **macOS 本地私有语法检查器：开源 LLM 在本机改写英文**
 

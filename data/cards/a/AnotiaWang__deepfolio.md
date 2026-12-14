@@ -1,6 +1,6 @@
 # AnotiaWang/deepfolio
 
-⭐ 2,233 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
+⭐ 2,233 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
 
 **自托管的 AI 深度研究 agent：把问题变成带引用的报告**
 

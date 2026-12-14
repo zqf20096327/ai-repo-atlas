@@ -1,6 +1,6 @@
 # nazek52/FloodShield
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/nazek52/FloodShield) · [官网](https://nazek52.github.io/FloodShield/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **洪水现场报告 AI 抽取与情景分析研究原型**
 
@@ -11,7 +11,7 @@ Meta 全球 AI 开发者黑客松产出的研究原型，结合径流情景模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

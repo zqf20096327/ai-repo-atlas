@@ -1,6 +1,6 @@
 # google/sequence-layers
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google/sequence-layers) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google/sequence-layers) · 组织维护
 
 **面向序列建模研究者的层式/步式统一神经网络层 API 库**
 

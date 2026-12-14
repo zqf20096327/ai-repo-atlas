@@ -1,6 +1,6 @@
 # Kirby54/whale
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Kirby54/whale) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Kirby54/whale) · 个人维护
 
 **面向交易者的本地优先日志与知识库，AI 从笔记作答**
 

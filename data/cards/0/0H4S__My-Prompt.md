@@ -1,6 +1,6 @@
 # 0H4S/My-Prompt
 
-⭐ 39 · CSS · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/0H4S/My-Prompt) · [官网](https://greasyfork.org/scripts/549921) · 个人维护
+⭐ 40 · CSS · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/0H4S/My-Prompt) · [官网](https://greasyfork.org/scripts/549921) · 个人维护
 
 **管理 AI 对话提示词的浏览器用户脚本**
 

@@ -1,6 +1,6 @@
 # Ztrimus/ResumeFlow
 
-⭐ 230 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/Ztrimus/ResumeFlow) · [官网](https://dl.acm.org/doi/10.1145/3626772.3657680) · 组织维护
+⭐ 231 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/Ztrimus/ResumeFlow) · [官网](https://dl.acm.org/doi/10.1145/3626772.3657680) · 组织维护
 
 **求职者用 LLM 自动生成岗位定制简历与求职信的流水线工具**
 

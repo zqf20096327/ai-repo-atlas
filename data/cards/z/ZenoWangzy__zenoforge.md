@@ -1,6 +1,6 @@
 # ZenoWangzy/zenoforge
 
-⭐ 5 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/ZenoWangzy/zenoforge) · 个人维护 · 中文 README
+⭐ 5 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ZenoWangzy/zenoforge) · 个人维护 · 中文 README
 
 **自托管编码代理流水线：把 GitHub issue 自动推进到合并**
 

@@ -1,6 +1,6 @@
 # BryanOoh/garage-ui
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/BryanOoh/garage-ui) · [官网](https://ui.bryangarage.dev) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/BryanOoh/garage-ui) · [官网](https://ui.bryangarage.dev) · 个人维护
 
 **为 AI agent 产品提供单文件零依赖 React 图表与对话组件**
 

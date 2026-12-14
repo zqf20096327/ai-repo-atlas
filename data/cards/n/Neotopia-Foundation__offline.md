@@ -1,6 +1,6 @@
 # Neotopia-Foundation/offline
 
-⭐ 5 · Shell · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Neotopia-Foundation/offline) · 组织维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Neotopia-Foundation/offline) · 组织维护
 
 **一份 Markdown 指南，让 AI agent 为欧洲家庭构建离线应急资料库**
 

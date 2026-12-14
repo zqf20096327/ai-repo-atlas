@@ -1,6 +1,6 @@
 # norika1207-lab/llm-neuron-atlas
 
-⭐ 22 · HTML · MIT · 推送 2026-10-23 · [GitHub](https://github.com/norika1207-lab/llm-neuron-atlas) · 个人维护
+⭐ 23 · HTML · MIT · 推送 2026-10-23 · [GitHub](https://github.com/norika1207-lab/llm-neuron-atlas) · 个人维护
 
 **给可解释性研究者：3D 逐神经元探索 transformer 内部结构**
 

@@ -1,6 +1,6 @@
 # kaze985/qwen4-35b-strata-tuning
 
-⭐ 3 · 推送 2026-12-09 · [GitHub](https://github.com/kaze985/qwen4-35b-strata-tuning) · 个人维护
+⭐ 3 · 推送 2026-12-13 · [GitHub](https://github.com/kaze985/qwen4-35b-strata-tuning) · 个人维护
 
 **在 16GB AMD 显卡上调优 Qwen4-35B 的实测笔记**
 

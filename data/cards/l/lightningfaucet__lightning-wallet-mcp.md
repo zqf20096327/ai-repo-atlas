@@ -1,6 +1,6 @@
 # lightningfaucet/lightning-wallet-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lightningfaucet/lightning-wallet-mcp) · [官网](https://lightningfaucet.com/ai-agents/) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lightningfaucet/lightning-wallet-mcp) · [官网](https://lightningfaucet.com/ai-agents/) · 组织维护
 
 **给 AI agent 配比特币闪电钱包的 MCP Server 与 CLI**
 

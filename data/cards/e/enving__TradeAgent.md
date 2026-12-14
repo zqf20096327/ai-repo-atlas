@@ -1,6 +1,6 @@
 # enving/TradeAgent
 
-⭐ 12 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/enving/TradeAgent) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/enving/TradeAgent) · 个人维护
 
 **面向个人交易者的 AI 算法交易机器人：动量信号+新闻情感分析**
 

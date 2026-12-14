@@ -1,6 +1,6 @@
 # adhikasp/mcp-git-ingest
 
-⭐ 315 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/adhikasp/mcp-git-ingest) · 个人维护
+⭐ 315 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/adhikasp/mcp-git-ingest) · 个人维护
 
 **供 LLM 读取 GitHub 仓库结构与关键文件的 MCP 服务器**
 

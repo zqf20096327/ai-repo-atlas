@@ -1,6 +1,6 @@
 # Ignema/youtube-music-remover
 
-⭐ 79 · Kotlin · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Ignema/youtube-music-remover) · [官网](https://f-droid.org/packages/com.musicremover.app/) · 个人维护
+⭐ 80 · Kotlin · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Ignema/youtube-music-remover) · [官网](https://f-droid.org/packages/com.musicremover.app/) · 个人维护
 
 **从视频/音频中分离并去除背景音乐、保留人声的工具**
 

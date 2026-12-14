@@ -1,6 +1,6 @@
 # webxtekstudio/hestiacp-mcp
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/webxtekstudio/hestiacp-mcp) · [官网](https://www.npmjs.com/package/@webxtekstudio/hestiacp-mcp) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/webxtekstudio/hestiacp-mcp) · [官网](https://www.npmjs.com/package/@webxtekstudio/hestiacp-mcp) · 组织维护
 
 **面向管理员的 HestiaCP/Linux 主机 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Dagbegnon229/opportunity-hunter
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dagbegnon229/opportunity-hunter) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dagbegnon229/opportunity-hunter) · 个人维护
 
 **帮学生和开发者自动搜集奖学金/远程职位并代写求职信的 Claude agent**
 

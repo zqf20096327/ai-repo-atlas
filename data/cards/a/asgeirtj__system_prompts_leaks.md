@@ -1,6 +1,6 @@
 # asgeirtj/system_prompts_leaks
 
-⭐ 74,572 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/asgeirtj/system_prompts_leaks) · 个人维护
+⭐ 74,622 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/asgeirtj/system_prompts_leaks) · 个人维护
 
 **主流聊天机器人泄露系统提示词的按版本归档合集**
 

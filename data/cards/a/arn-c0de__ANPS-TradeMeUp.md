@@ -1,6 +1,6 @@
 # arn-c0de/ANPS-TradeMeUp
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/arn-c0de/ANPS-TradeMeUp) · 个人维护
+⭐ 43 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/arn-c0de/ANPS-TradeMeUp) · 个人维护
 
 **LLM 驱动的新闻-市场预测系统，含 Dash 仪表盘**
 

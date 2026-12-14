@@ -1,6 +1,6 @@
 # yeahhe365/JustSearch
 
-⭐ 59 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/yeahhe365/JustSearch) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yeahhe365/JustSearch) · 个人维护 · 中文 README
 
 **驱动真实 Chrome 的 AI 深度搜索代理，生成带引用的答案**
 

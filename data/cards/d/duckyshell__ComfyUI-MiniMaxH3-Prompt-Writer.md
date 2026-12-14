@@ -1,6 +1,6 @@
 # duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer
 
-⭐ 343 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer) · 个人维护
+⭐ 344 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer) · 个人维护
 
 **ComfyUI 插件：为 MiniMax H3 视频/图像工作流生成提示词**
 

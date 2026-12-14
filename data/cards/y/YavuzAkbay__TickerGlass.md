@@ -1,6 +1,6 @@
 # YavuzAkbay/TickerGlass
 
-⭐ 60 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/YavuzAkbay/TickerGlass) · [官网](https://github.com/YavuzAkbay/TickerGlass/releases/latest) · 个人维护
+⭐ 61 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/YavuzAkbay/TickerGlass) · [官网](https://github.com/YavuzAkbay/TickerGlass/releases/latest) · 个人维护
 
 **自托管股票图表、选股、回测与持仓追踪工具**
 

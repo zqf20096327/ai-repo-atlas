@@ -1,6 +1,6 @@
 # FranciscoMoretti/ai-registry
 
-⭐ 44 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/FranciscoMoretti/ai-registry) · [官网](https://ai-registry-website.vercel.app) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/FranciscoMoretti/ai-registry) · [官网](https://ai-registry-website.vercel.app) · 个人维护
 
 **浏览 Vercel AI Gateway 模型目录的网站：按厂商/上下文/价格筛选比较**
 

@@ -1,6 +1,6 @@
 # Florencvv/unsubscribe
 
-⭐ 8 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Florencvv/unsubscribe) · [官网](https://florencvv.github.io/unsubscribe/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Florencvv/unsubscribe) · [官网](https://florencvv.github.io/unsubscribe/) · 个人维护
 
 **为付费 AI 订阅用户整理 18 款可自托管的开源替代工具**
 

@@ -1,6 +1,6 @@
 # 6figr-com/jobgpt-mcp-server
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/6figr-com/jobgpt-mcp-server) · [官网](https://6figr.com/jobgpt-ai) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/6figr-com/jobgpt-mcp-server) · [官网](https://6figr.com/jobgpt-ai) · 组织维护
 
 **连接 AI 助手与求职平台的 MCP 服务器：搜索、自动投递、简历生成**
 

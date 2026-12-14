@@ -1,6 +1,6 @@
 # NVIDIA/aicr
 
-⭐ 498 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/aicr) · [官网](https://docs.nvidia.com/aicr/) · 组织维护
+⭐ 499 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/aicr) · [官网](https://docs.nvidia.com/aicr/) · 组织维护
 
 **面向平台团队：生成并验证 Kubernetes GPU 集群 AI 运行时配置**
 

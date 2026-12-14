@@ -1,6 +1,6 @@
 # LawDigital/redink
 
-⭐ 105 · Visual Basic .NET · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/LawDigital/redink) · [官网](https://vischer.com/redink) · 组织维护
+⭐ 105 · Visual Basic .NET · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/LawDigital/redink) · [官网](https://vischer.com/redink) · 组织维护
 
 **Windows Office 加载项：在 Word/Excel/Outlook 内接入自选 LLM API**
 

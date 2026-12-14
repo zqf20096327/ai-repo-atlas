@@ -1,6 +1,6 @@
 # a2ui-project/a2ui
 
-⭐ 19,708 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/a2ui-project/a2ui) · [官网](https://a2ui.org/) · 组织维护
+⭐ 19,730 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/a2ui-project/a2ui) · [官网](https://a2ui.org/) · 组织维护
 
 **面向 agent 开发者的生成式 UI 框架与协议**
 

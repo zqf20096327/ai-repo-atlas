@@ -1,6 +1,6 @@
 # ThirdKeyAI/Symbiont
 
-⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
+⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
 
 **面向团队的策略治理型 agent 运行时：受控执行可审计**
 

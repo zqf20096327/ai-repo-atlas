@@ -1,6 +1,6 @@
 # drawthingsai/local-code-community
 
-⭐ 192 · C · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/drawthingsai/local-code-community) · [官网](https://getlocalcode.app) · 组织维护
+⭐ 194 · C · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/drawthingsai/local-code-community) · [官网](https://getlocalcode.app) · 组织维护
 
 **Mac/iPad/iPhone 上的本地私有 AI agent，设备端运行大模型**
 

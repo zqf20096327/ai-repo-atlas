@@ -1,6 +1,6 @@
 # EnzymeAD/Enzyme.jl
 
-⭐ 597 · Julia · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EnzymeAD/Enzyme.jl) · [官网](https://enzymead.github.io/Enzyme.jl/) · 组织维护
+⭐ 597 · Julia · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EnzymeAD/Enzyme.jl) · [官网](https://enzymead.github.io/Enzyme.jl/) · 组织维护
 
 **Julia 语言的 LLVM 级自动微分绑定库**
 

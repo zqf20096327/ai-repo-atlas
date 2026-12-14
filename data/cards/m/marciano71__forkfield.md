@@ -1,6 +1,6 @@
 # marciano71/forkfield
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/marciano71/forkfield) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把任意视频效果做成可分叉配方并生成个人视频的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

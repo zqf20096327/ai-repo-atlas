@@ -1,6 +1,6 @@
 # STARMEXXX/rip-gpt-6.3-astra
 
-⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/STARMEXXX/rip-gpt-6.3-astra) · [官网](https://x.com/starmexxx) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/STARMEXXX/rip-gpt-6.3-astra) · [官网](https://x.com/starmexxx) · 个人维护
 
 **一条命令为你的电脑选装本地免费大模型，替代付费 Astra**
 

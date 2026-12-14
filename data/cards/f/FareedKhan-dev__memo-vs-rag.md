@@ -1,6 +1,6 @@
 # FareedKhan-dev/memo-vs-rag
 
-⭐ 8 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FareedKhan-dev/memo-vs-rag) · [官网](https://medium.com/gitconnected/44c98908a609) · 个人维护
+⭐ 9 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FareedKhan-dev/memo-vs-rag) · [官网](https://medium.com/gitconnected/44c98908a609) · 个人维护
 
 **复现 MeMo 论文并与 RAG 在 MuSiQue 上对照评测的研究仓库**
 

@@ -1,6 +1,6 @@
 # sergenes/runandread-audiobook
 
-⭐ 69 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/sergenes/runandread-audiobook) · [官网](https://answersolutions.net) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/sergenes/runandread-audiobook) · [官网](https://answersolutions.net) · 个人维护
 
 **在家用开源/云端 TTS 模型生成有声书的开源流水线**
 

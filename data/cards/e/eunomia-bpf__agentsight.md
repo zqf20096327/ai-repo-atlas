@@ -1,6 +1,6 @@
 # eunomia-bpf/agentsight
 
-⭐ 827 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eunomia-bpf/agentsight) · [官网](https://eunomia.dev/agentsight/) · 组织维护 · 中文 README
+⭐ 829 · C · MIT · 推送 2026-12-14 · [GitHub](https://github.com/eunomia-bpf/agentsight) · [官网](https://eunomia.dev/agentsight/) · 组织维护 · 中文 README
 
 **给 AI Agent 做 eBPF 系统级监控的可观测性工具**
 

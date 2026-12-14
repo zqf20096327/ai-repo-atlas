@@ -1,6 +1,6 @@
 # emlearn/emlearn
 
-⭐ 781 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/emlearn/emlearn) · 组织维护
+⭐ 782 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/emlearn/emlearn) · 组织维护
 
 **将 Python 训练的机器学习模型转为 C99 代码，供微控制器推理**
 

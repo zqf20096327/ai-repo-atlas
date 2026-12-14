@@ -1,6 +1,6 @@
 # StaysUp/agentbus
 
-⭐ 280 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 个人维护
+⭐ 281 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 个人维护
 
 **统一网关编排多家编码 agent 并记录每次模型调用与成本**
 

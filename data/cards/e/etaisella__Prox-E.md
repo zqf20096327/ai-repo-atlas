@@ -1,6 +1,6 @@
 # etaisella/Prox-E
 
-⭐ 20 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/etaisella/Prox-E) · [官网](https://etaisella.github.io/Prox-E/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/etaisella/Prox-E) · [官网](https://etaisella.github.io/Prox-E/) · 组织维护
 
 **SIGGRAPH'26 论文官方实现：基于基元抽象的细粒度 3D 形状编辑框架**
 

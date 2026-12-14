@@ -1,6 +1,6 @@
 # BobbyCats/agy-hyper
 
-⭐ 4 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/BobbyCats/agy-hyper) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/BobbyCats/agy-hyper) · 个人维护 · 中文 README
 
 **为 Google Antigravity 用户诊断配额消耗并加速 MCP 调用的本地插件**
 

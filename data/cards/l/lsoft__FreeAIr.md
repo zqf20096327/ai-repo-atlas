@@ -1,6 +1,6 @@
 # lsoft/FreeAIr
 
-⭐ 33 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lsoft/FreeAIr) · [官网](https://github.com/lsoft/FreeAIr) · 个人维护
+⭐ 33 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lsoft/FreeAIr) · [官网](https://github.com/lsoft/FreeAIr) · 个人维护
 
 **给 Visual Studio 用户提供免费接入任意 LLM 的扩展**
 

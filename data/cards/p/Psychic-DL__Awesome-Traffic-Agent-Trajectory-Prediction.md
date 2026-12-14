@@ -1,6 +1,6 @@
 # Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction
 
-⭐ 533 · MIT · 推送 2025-12-30 · [GitHub](https://github.com/Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction) · 个人维护 · 中文 README
+⭐ 534 · MIT · 推送 2025-12-30 · [GitHub](https://github.com/Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction) · 个人维护 · 中文 README
 
 **交通智能体轨迹预测论文与代码的策展清单**
 

@@ -1,6 +1,6 @@
 # AndyLinGo/AutoQuantAI
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-02-22 · [GitHub](https://github.com/AndyLinGo/AutoQuantAI) · [官网](https://qt.iyesdo.com) · 组织维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-02-22 · [GitHub](https://github.com/AndyLinGo/AutoQuantAI) · [官网](https://qt.iyesdo.com) · 组织维护 · 中文 README
 
 **开源 AI 量化交易智能体平台：A股盯盘、RAG 与策略分析**
 

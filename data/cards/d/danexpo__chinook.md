@@ -1,6 +1,6 @@
 # danexpo/chinook
 
-⭐ 16 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/danexpo/chinook) · 个人维护
+⭐ 17 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/danexpo/chinook) · 个人维护
 
 **面向 V100/RX 6900 XT 的投机解码 LLM 推理引擎**
 

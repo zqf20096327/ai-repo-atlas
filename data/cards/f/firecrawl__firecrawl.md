@@ -1,6 +1,6 @@
 # firecrawl/firecrawl
 
-⭐ 219,832 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/firecrawl/firecrawl) · [官网](https://firecrawl.dev) · 组织维护
+⭐ 220,124 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/firecrawl/firecrawl) · [官网](https://firecrawl.dev) · 组织维护
 
 **为 AI agent 提供网页抓取与数据接入的基础设施**
 

@@ -1,6 +1,6 @@
 # stepfun-ai/Step-5-Preview
 
-⭐ 103 · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/stepfun-ai/Step-5-Preview) · 组织维护 · 中文 README
+⭐ 104 · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/stepfun-ai/Step-5-Preview) · 组织维护 · 中文 README
 
 **StepFun 面向 agentic 任务的旗舰大模型（600B MoE）**
 

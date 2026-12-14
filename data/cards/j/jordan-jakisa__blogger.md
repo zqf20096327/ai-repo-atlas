@@ -1,6 +1,6 @@
 # jordan-jakisa/blogger
 
-⭐ 84 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/jordan-jakisa/blogger) · [官网](https://ai-blog-post-generator.streamlit.app/) · 个人维护
+⭐ 83 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/jordan-jakisa/blogger) · [官网](https://ai-blog-post-generator.streamlit.app/) · 个人维护
 
 **基于搜索与 LLM 自动生成 SEO 博客文章的 agent 应用**
 

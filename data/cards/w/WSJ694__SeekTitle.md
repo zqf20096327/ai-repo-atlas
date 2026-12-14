@@ -1,6 +1,6 @@
 # WSJ694/SeekTitle
 
-⭐ 3 · 推送 2026-12-10 · [GitHub](https://github.com/WSJ694/SeekTitle) · [官网](https://github.com/WSJ694/SeekTitle/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-13 · [GitHub](https://github.com/WSJ694/SeekTitle) · [官网](https://github.com/WSJ694/SeekTitle/releases/latest) · 个人维护 · 中文 README
 
 **抖音创作者的搜索词挖掘与 AI 标题生成桌面工具**
 

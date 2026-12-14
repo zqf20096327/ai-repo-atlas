@@ -1,6 +1,6 @@
 # artokun/comfyui-mcp
 
-⭐ 1,009 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 组织维护
+⭐ 1,010 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 组织维护
 
 **用任意 LLM 通过自然语言操控 ComfyUI 的 MCP 服务与侧边栏 Agent**
 

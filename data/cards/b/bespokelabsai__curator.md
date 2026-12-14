@@ -1,6 +1,6 @@
 # bespokelabsai/curator
 
-⭐ 1,768 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/bespokelabsai/curator) · [官网](https://docs.bespokelabs.ai/bespoke-curator) · 组织维护 · 中文 README
+⭐ 1,769 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/bespokelabsai/curator) · [官网](https://docs.bespokelabs.ai/bespoke-curator) · 组织维护 · 中文 README
 
 **面向后训练数据准备的开发者库：批量推理与合成数据生产**
 

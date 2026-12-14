@@ -1,6 +1,6 @@
 # axoviq-ai/synthadoc
 
-⭐ 1,965 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
+⭐ 1,966 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
 
 **把原始文档编译成带引用的可维护本地 Markdown 知识库**
 

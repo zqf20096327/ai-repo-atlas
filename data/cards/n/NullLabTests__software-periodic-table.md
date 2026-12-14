@@ -1,6 +1,6 @@
 # NullLabTests/software-periodic-table
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
 
 **给 LLM 编码 agent 的 115 元素软件本体与组合框架**
 

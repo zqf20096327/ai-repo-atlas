@@ -1,6 +1,6 @@
 # DietrichGebert/ponytail
 
-⭐ 210,829 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护
+⭐ 212,264 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护
 
 **给 AI 编码 agent 加载的极简主义编程风格提示词与技能**
 

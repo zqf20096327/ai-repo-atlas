@@ -1,6 +1,6 @@
 # mrnote-ai/MRNote
 
-⭐ 2,561 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) · 组织维护
+⭐ 2,799 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) · 组织维护
 
 **集笔记、画布与 Office 文件编辑于一体的 AI 工作区**
 

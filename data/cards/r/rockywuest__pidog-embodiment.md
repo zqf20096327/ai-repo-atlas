@@ -1,6 +1,6 @@
 # rockywuest/pidog-embodiment
 
-⭐ 26 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/rockywuest/pidog-embodiment) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rockywuest/pidog-embodiment) · 个人维护
 
 **给树莓派机器狗接上本地 LLM 大脑的开源具身框架**
 

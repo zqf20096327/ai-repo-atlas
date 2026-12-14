@@ -1,6 +1,6 @@
 # daffirds/baileys-cc-bridge
 
-⭐ 3 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/daffirds/baileys-cc-bridge) · [官网](https://www.npmjs.com/package/baileys-cc-bridge) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/daffirds/baileys-cc-bridge) · [官网](https://www.npmjs.com/package/baileys-cc-bridge) · 个人维护
 
 **把 Claude Code/Codex 接入 WhatsApp 群聊的 Mac 桥接守护进程**
 

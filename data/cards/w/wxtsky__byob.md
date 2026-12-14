@@ -1,6 +1,6 @@
 # wxtsky/byob
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wxtsky/byob) · [官网](https://github.com/wxtsky/byob) · 个人维护
+⭐ 150 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wxtsky/byob) · [官网](https://github.com/wxtsky/byob) · 个人维护
 
 **本地 MCP 服务器：让 AI 编码工具直接操控你已登录的 Chrome**
 

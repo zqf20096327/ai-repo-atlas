@@ -1,6 +1,6 @@
 # lihaiya/freeipcc
 
-⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/lihaiya/freeipcc) · [官网](https://www.freeipcc.com) · 组织维护 · 中文 README
+⭐ 135 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/lihaiya/freeipcc) · [官网](https://www.freeipcc.com) · 组织维护 · 中文 README
 
 **面向企业的开源大模型呼叫中心与客服系统**
 

@@ -1,6 +1,6 @@
 # AI21Labs/ai21-typescript
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/AI21Labs/ai21-typescript) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI21 API 的 TypeScript 客户端 SDK**
 
@@ -11,7 +11,7 @@ AI21 Labs 官方的 TypeScript/JavaScript 库，封装 AI21 API 请求：Chat �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

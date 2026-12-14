@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/genai-factory
 
-⭐ 195 · HCL · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/GoogleCloudPlatform/genai-factory) · 组织维护
+⭐ 196 · HCL · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/GoogleCloudPlatform/genai-factory) · 组织维护
 
 **在 GCP 上部署生成式 AI 基础设施的 Terraform 蓝图集**
 

@@ -1,6 +1,6 @@
 # fsferdows/OpenJarvis-Marketing-AI
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/fsferdows/OpenJarvis-Marketing-AI) · [官网](https://youtube.com/@fsferdowsyt?si=03HdUXfd3jfuD0AZ) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 24/7 AI 销售、Meta 广告与增长自动化 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

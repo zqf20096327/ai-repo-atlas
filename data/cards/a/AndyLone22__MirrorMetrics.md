@@ -1,6 +1,6 @@
 # AndyLone22/MirrorMetrics
 
-⭐ 62 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/AndyLone22/MirrorMetrics) · [官网](https://civitai.com/articles/26241) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/AndyLone22/MirrorMetrics) · [官网](https://civitai.com/articles/26241) · 个人维护
 
 **Face LoRA 训练诊断工具：用 InsightFace 生物特征分析过拟合与数据集质量**
 

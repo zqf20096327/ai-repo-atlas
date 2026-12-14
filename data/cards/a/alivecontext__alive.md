@@ -1,6 +1,6 @@
 # alivecontext/alive
 
-⭐ 132 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/alivecontext/alive) · [官网](https://alivecontext.com) · 个人维护
+⭐ 133 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/alivecontext/alive) · [官网](https://alivecontext.com) · 个人维护
 
 **为 Claude Code 提供基于本地文件夹的会话记忆管理插件**
 

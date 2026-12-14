@@ -1,6 +1,6 @@
 # bilalnaseer/wsp-wordpress-mcp
 
-⭐ 79 · PHP · GPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
+⭐ 80 · PHP · GPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
 
 **给 WordPress 站点接 MCP 协议的免费插件，让 AI agent 经聊天管理站点**
 

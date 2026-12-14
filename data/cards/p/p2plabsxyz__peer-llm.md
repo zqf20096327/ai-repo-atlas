@@ -1,6 +1,6 @@
 # p2plabsxyz/peer-llm
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
 
 **把多台设备的内存与算力组成 P2P 网格，共同运行本地 LLM**
 

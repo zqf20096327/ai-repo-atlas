@@ -1,6 +1,6 @@
 # LSH9832/edgeyolo
 
-⭐ 532 · Python · Apache-2.0 · 推送 2026-04-20 · [GitHub](https://github.com/LSH9832/edgeyolo) · 个人维护 · 中文 README
+⭐ 531 · Python · Apache-2.0 · 推送 2026-04-20 · [GitHub](https://github.com/LSH9832/edgeyolo) · 个人维护 · 中文 README
 
 **面向边缘设备的无锚框实时目标检测器（含训练与多平台部署）**
 

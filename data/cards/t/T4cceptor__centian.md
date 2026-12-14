@@ -1,6 +1,6 @@
 # T4cceptor/centian
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/T4cceptor/centian) · [官网](https://centian.ai) · 个人维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/T4cceptor/centian) · [官网](https://centian.ai) · 个人维护
 
 **面向生产 AI agent 的 MCP 控制平面：审计、防护与执行验证**
 

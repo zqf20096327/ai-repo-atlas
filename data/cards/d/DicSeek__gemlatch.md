@@ -1,6 +1,6 @@
 # DicSeek/gemlatch
 
-⭐ 341 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
+⭐ 373 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
 **把 Gemini Web 变成本地编码代理或零等待子代理的 MCP 网关**
 

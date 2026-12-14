@@ -1,6 +1,6 @@
 # Mimikkoro1/comfy-workbench-android
 
-⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/Mimikkoro1/comfy-workbench-android) · 个人维护 · 中文 README
+⭐ 14 · Kotlin · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/Mimikkoro1/comfy-workbench-android) · 个人维护 · 中文 README
 
 **手机直连自己电脑 ComfyUI 出图的安卓客户端**
 

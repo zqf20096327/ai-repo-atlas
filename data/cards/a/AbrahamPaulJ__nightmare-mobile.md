@@ -1,6 +1,6 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 444 · Kotlin · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
+⭐ 448 · Kotlin · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
 **安卓端 NPU 上运行 ComfyUI 式图/视频/音乐生成应用**
 

@@ -1,6 +1,6 @@
 # jaschadub/VectorSmuggle
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/jaschadub/VectorSmuggle) · [官网](https://vectorsmuggle.org) · 个人维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jaschadub/VectorSmuggle) · [官网](https://vectorsmuggle.org) · 个人维护
 
 **量化嵌入隐写数据渗出与统计检测失效的研究框架**
 

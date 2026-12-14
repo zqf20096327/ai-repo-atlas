@@ -1,6 +1,6 @@
 # Exonfang/gdllm-godot-agentic-harness
 
-⭐ 39 · GDScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Exonfang/gdllm-godot-agentic-harness) · 个人维护
+⭐ 40 · GDScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Exonfang/gdllm-godot-agentic-harness) · 个人维护
 
 **Godot 编辑器内的 LLM agentic harness：连接任意模型驱动编辑器内 agent**
 

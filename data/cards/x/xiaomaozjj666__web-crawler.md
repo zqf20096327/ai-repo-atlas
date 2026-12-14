@@ -1,6 +1,6 @@
 # xiaomaozjj666/web-crawler
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xiaomaozjj666/web-crawler) · [官网](https://xiaomaozjj666.github.io/web-crawler/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaomaozjj666/web-crawler) · [官网](https://xiaomaozjj666.github.io/web-crawler/) · 个人维护 · 中文 README
 
 **面向开发者的隐身网页采集与授权安全测试工具集**
 

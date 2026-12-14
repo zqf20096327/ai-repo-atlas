@@ -1,6 +1,6 @@
 # LAMDA-NJU/Deep-Forest
 
-⭐ 962 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/LAMDA-NJU/Deep-Forest) · [官网](https://deep-forest.readthedocs.io) · 组织维护 · 中文 README
+⭐ 961 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/LAMDA-NJU/Deep-Forest) · [官网](https://deep-forest.readthedocs.io) · 组织维护 · 中文 README
 
 **Deep Forest 2021.2.1 的 Python 框架实现，面向表格数据建模**
 

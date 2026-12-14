@@ -1,6 +1,6 @@
 # ogkai11/selene-retrieval
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ogkai11/selene-retrieval) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ogkai11/selene-retrieval) · 个人维护
 
 **让本地 AI 应用隐私搜索本机文件的 Windows 桌面应用与 MCP 服务器**
 

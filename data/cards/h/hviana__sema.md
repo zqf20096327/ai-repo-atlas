@@ -1,6 +1,6 @@
 # hviana/sema
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/hviana/sema) · [官网](https://hviana.github.io/sema/) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hviana/sema) · [官网](https://hviana.github.io/sema/) · 个人维护
 
 **非参数符号推理引擎：以知识沉积替代训练的CPU推理系统**
 

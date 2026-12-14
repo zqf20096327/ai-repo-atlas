@@ -1,6 +1,6 @@
 # alchaincyf/hermes-agent-orange-book
 
-⭐ 5,113 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/hermes-agent-orange-book) · [官网](https://www.huasheng.ai/orange-books/hermes-agent/) · 个人维护 · 中文 README
+⭐ 5,115 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/hermes-agent-orange-book) · [官网](https://www.huasheng.ai/orange-books/hermes-agent/) · 个人维护 · 中文 README
 
 **面向 AI 工具用户的 Nous Research Hermes Agent 框架实战教程电子书**
 

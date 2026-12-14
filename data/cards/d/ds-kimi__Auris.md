@@ -1,6 +1,6 @@
 # ds-kimi/Auris
 
-⭐ 43 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
+⭐ 44 · C++ · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
 
 **为 Garry's Mod 服务器提供实时语音转文字的平台模块**
 

@@ -1,6 +1,6 @@
 # MendCode/MendCode
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端编码 agent：守护进程托管会话，多引擎统一界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

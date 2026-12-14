@@ -1,6 +1,6 @@
 # ottenbreit-data-science/aplr
 
-⭐ 28 · C++ · MIT · 推送 2026-09-13 · [GitHub](https://github.com/ottenbreit-data-science/aplr) · 个人维护
+⭐ 28 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ottenbreit-data-science/aplr) · 个人维护
 
 **Python 可解释回归/分类建模库：自动分段线性回归**
 

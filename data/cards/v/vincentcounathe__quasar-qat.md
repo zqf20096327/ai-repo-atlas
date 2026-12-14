@@ -1,6 +1,6 @@
 # vincentcounathe/quasar-qat
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/vincentcounathe/quasar-qat) · [官网](https://quasar-qat.github.io/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/vincentcounathe/quasar-qat) · [官网](https://quasar-qat.github.io/) · 个人维护
 
 **面向 LLM 的量化感知训练（QAT）方法库，支持 INT2/3/4 与 NVFP4**
 

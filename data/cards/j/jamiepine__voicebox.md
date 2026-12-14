@@ -1,6 +1,6 @@
 # jamiepine/voicebox
 
-⭐ 62,725 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jamiepine/voicebox) · [官网](https://voicebox.sh) · 个人维护
+⭐ 62,778 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jamiepine/voicebox) · [官网](https://voicebox.sh) · 个人维护
 
 **本地运行的 AI 语音工作室：克隆、合成、听写**
 

@@ -1,6 +1,6 @@
 # electricsheephq/heartbeat2
 
-⭐ 237 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
+⭐ 423 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
 
 **为 Hermes agent 提供定时唤醒、监视器与角色管理的插件**
 

@@ -1,6 +1,6 @@
 # Sperax/sperax-crypto-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Sperax/sperax-crypto-mcp) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Sperax/sperax-crypto-mcp) · 组织维护
 
 **Sperax DeFi 生态的 MCP 服务器：让 AI agent 查询链上协议数据**
 

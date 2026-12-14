@@ -1,6 +1,6 @@
 # hauhaut/Knowledge-Wizard
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hauhaut/Knowledge-Wizard) · 个人维护
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hauhaut/Knowledge-Wizard) · 个人维护
 
 **浏览器侧栏问答扩展：对页面/文件/视频提问并核验引用出处**
 

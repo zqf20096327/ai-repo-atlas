@@ -1,6 +1,6 @@
 # jeremiebergel/context-manager-intelligence
 
-⭐ 11 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jeremiebergel/context-manager-intelligence) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jeremiebergel/context-manager-intelligence) · 个人维护
 
 **本地代理：压缩编码 agent 上下文，延长订阅用量降低 API 账单**
 

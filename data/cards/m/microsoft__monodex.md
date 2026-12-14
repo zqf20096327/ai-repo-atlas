@@ -1,6 +1,6 @@
 # microsoft/monodex
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/microsoft/monodex) · 组织维护
+⭐ 19 · Rust · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/microsoft/monodex) · 组织维护
 
 **面向 agent 的大型 monorepo 代码检索索引 CLI**
 

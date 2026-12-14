@@ -1,6 +1,6 @@
 # menicgiulia/MLFoodProcessing
 
-⭐ 23 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/menicgiulia/MLFoodProcessing) · 组织维护
+⭐ 24 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/menicgiulia/MLFoodProcessing) · 组织维护
 
 **用机器学习预测食品加工程度（FPro）的研究代码库**
 

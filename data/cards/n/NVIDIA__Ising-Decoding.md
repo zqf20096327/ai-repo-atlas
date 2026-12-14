@@ -1,6 +1,6 @@
 # NVIDIA/Ising-Decoding
 
-⭐ 126 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/Ising-Decoding) · [官网](https://developer.nvidia.com/ising) · 组织维护
+⭐ 125 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/Ising-Decoding) · [官网](https://developer.nvidia.com/ising) · 组织维护
 
 **为量子纠错解码器提供 AI 训练配方与预训练模型**
 

@@ -1,6 +1,6 @@
 # andreiramani/pgvector_pgsql_windows
 
-⭐ 239 · 推送 2026-12-09 · [GitHub](https://github.com/andreiramani/pgvector_pgsql_windows) · 个人维护
+⭐ 240 · 推送 2026-12-09 · [GitHub](https://github.com/andreiramani/pgvector_pgsql_windows) · 个人维护
 
 **为 Windows x64 用户提供 PostgreSQL pgvector 扩展的预编译二进制**
 

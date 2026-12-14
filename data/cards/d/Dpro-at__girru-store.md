@@ -1,6 +1,6 @@
 # Dpro-at/girru-store
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Dpro-at/girru-store) · [官网](https://girru.dev/apps) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Girru AI 桌面助手的官方内容商店仓库：应用/MCP/技能目录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

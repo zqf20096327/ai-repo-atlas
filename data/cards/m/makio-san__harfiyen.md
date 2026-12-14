@@ -1,6 +1,6 @@
 # makio-san/harfiyen
 
-⭐ 7 · Python · 推送 2026-12-10 · [GitHub](https://github.com/makio-san/harfiyen) · 个人维护
+⭐ 7 · Python · 推送 2026-12-13 · [GitHub](https://github.com/makio-san/harfiyen) · 个人维护
 
 **让小语言模型学会遵循土耳其语指令的训练与评测项目**
 

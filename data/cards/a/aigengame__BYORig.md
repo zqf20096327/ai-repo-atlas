@@ -1,6 +1,6 @@
 # aigengame/BYORig
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/aigengame/BYORig) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/aigengame/BYORig) · 个人维护 · 中文 README
 
 **多视角 2D 图转游戏可用 3D 资产与绑定流水线**
 

@@ -1,6 +1,6 @@
 # huanghfzhufeng/the-last-boring-slide-zh
 
-⭐ 3 · HTML · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/huanghfzhufeng/the-last-boring-slide-zh) · [官网](https://huanghfzhufeng.github.io/the-last-boring-slide-zh/) · 个人维护 · 中文 README
+⭐ 4 · HTML · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/huanghfzhufeng/the-last-boring-slide-zh) · [官网](https://huanghfzhufeng.github.io/the-last-boring-slide-zh/) · 个人维护 · 中文 README
 
 **3D WebGL 交互网页 PPT《最后一张无聊的幻灯片》的中文汉化版**
 

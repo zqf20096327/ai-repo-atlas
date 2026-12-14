@@ -1,6 +1,6 @@
 # Yarroudh/segment-lidar
 
-⭐ 370 · Python · BSD-3-Clause · 推送 2026-10-24 · [GitHub](https://github.com/Yarroudh/segment-lidar) · [官网](https://yarroudh.github.io/segment-lidar/) · 组织维护
+⭐ 371 · Python · BSD-3-Clause · 推送 2026-10-24 · [GitHub](https://github.com/Yarroudh/segment-lidar) · [官网](https://yarroudh.github.io/segment-lidar/) · 组织维护
 
 **给 LiDAR 点云做实例分割的 Python 包，基于 Meta SAM 模型**
 

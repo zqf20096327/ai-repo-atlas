@@ -1,6 +1,6 @@
 # Extraltodeus/ComfyUI-AutomaticCFG
 
-⭐ 433 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/Extraltodeus/ComfyUI-AutomaticCFG) · [官网](https://www.patreon.com/extraltodeus) · 个人维护
+⭐ 434 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/Extraltodeus/ComfyUI-AutomaticCFG) · [官网](https://www.patreon.com/extraltodeus) · 个人维护
 
 **ComfyUI 采样节点：自动重标定 CFG 防过曝并加速生成**
 

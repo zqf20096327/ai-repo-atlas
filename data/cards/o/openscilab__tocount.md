@@ -1,6 +1,6 @@
 # openscilab/tocount
 
-⭐ 23 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/openscilab/tocount) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/openscilab/tocount) · 组织维护
 
 **轻量级 token 数估算库：多种规则与 ML 策略估计文本 token 数**
 

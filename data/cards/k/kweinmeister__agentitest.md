@@ -1,6 +1,6 @@
 # kweinmeister/agentitest
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kweinmeister/agentitest) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kweinmeister/agentitest) · 个人维护
 
 **用自然语言编写浏览器测试的 LLM 测试框架**
 

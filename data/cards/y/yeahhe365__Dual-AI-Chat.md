@@ -1,6 +1,6 @@
 # yeahhe365/Dual-AI-Chat
 
-⭐ 346 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/yeahhe365/Dual-AI-Chat) · [官网](https://c3d98006.dual-ai-chat-dvb.pages.dev/) · 个人维护 · 中文 README
+⭐ 346 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yeahhe365/Dual-AI-Chat) · [官网](https://c3d98006.dual-ai-chat-dvb.pages.dev/) · 个人维护 · 中文 README
 
 **双 AI 角色辩论后综合作答的 React 聊天应用**
 

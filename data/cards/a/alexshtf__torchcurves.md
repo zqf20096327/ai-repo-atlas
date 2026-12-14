@@ -1,6 +1,6 @@
 # alexshtf/torchcurves
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
 
 **给 PyTorch 开发者提供可微参数曲线层，构建连续嵌入、形状受限模型或 KAN**
 

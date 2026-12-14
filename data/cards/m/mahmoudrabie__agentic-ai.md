@@ -1,6 +1,6 @@
 # mahmoudrabie/agentic-ai
 
-⭐ 193 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mahmoudrabie/agentic-ai) · 个人维护
+⭐ 194 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mahmoudrabie/agentic-ai) · 个人维护
 
 **面向研究者与开发者的 Agentic AI 论文/基准/框架策展清单**
 

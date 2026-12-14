@@ -1,6 +1,6 @@
 # xqnode/ai-project-grill
 
-⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/xqnode/ai-project-grill) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/xqnode/ai-project-grill) · 个人维护 · 中文 README
 
 **面向 AI 应用工程师的简历测谎、代码审计与模拟面试 Skill**
 

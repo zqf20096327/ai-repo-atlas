@@ -1,6 +1,6 @@
 # backpropagation6/claude-linkedin-automation
 
-⭐ 35 · Shell · MIT · 推送 2026-04-07 · [GitHub](https://github.com/backpropagation6/claude-linkedin-automation) · [官网](https://giovanniliguori.it) · 个人维护
+⭐ 36 · Shell · MIT · 推送 2026-04-07 · [GitHub](https://github.com/backpropagation6/claude-linkedin-automation) · [官网](https://giovanniliguori.it) · 个人维护
 
 **让 Claude 自主运营 LinkedIn 主页的 agent 技能（含反检测体系）**
 

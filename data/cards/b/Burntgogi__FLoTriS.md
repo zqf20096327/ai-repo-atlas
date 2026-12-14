@@ -1,6 +1,6 @@
 # Burntgogi/FLoTriS
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Burntgogi/FLoTriS) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Burntgogi/FLoTriS) · 个人维护 · 中文 README
 
 **面向本地 Qwen 推理服务器的三段式路由代理与代码验证引擎**
 

@@ -1,6 +1,6 @@
 # a616567126/GPT-WEB-JAVA
 
-⭐ 770 · Java · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/a616567126/GPT-WEB-JAVA) · 个人维护 · 中文 README
+⭐ 769 · Java · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/a616567126/GPT-WEB-JAVA) · 个人维护 · 中文 README
 
 **面向搭建付费 AI 问答网站的 Java 系统：对话、画图与支付一体化**
 

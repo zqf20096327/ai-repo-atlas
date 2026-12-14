@@ -1,6 +1,6 @@
 # cresohq/cresoedit
 
-⭐ 18 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
+⭐ 32 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
 
 **面向开发者的原生 macOS 代码编辑器，内置多家编码 agent 接入**
 

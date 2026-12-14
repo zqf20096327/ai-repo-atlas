@@ -1,6 +1,6 @@
 # Open-Habitat/open-habitat
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Open-Habitat/open-habitat) · [官网](https://open-habitat.ai) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Open-Habitat/open-habitat) · [官网](https://open-habitat.ai) · 个人维护
 
 **团队自托管的浏览器端 coding agent 多用户托管平台**
 

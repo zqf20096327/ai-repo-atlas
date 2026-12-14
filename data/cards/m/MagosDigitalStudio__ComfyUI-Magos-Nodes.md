@@ -1,6 +1,6 @@
 # MagosDigitalStudio/ComfyUI-Magos-Nodes
 
-⭐ 23 · JavaScript · GPL-3.0 · 推送 2026-05-15 · [GitHub](https://github.com/MagosDigitalStudio/ComfyUI-Magos-Nodes) · [官网](http://www.magosdigitalstudio.com) · 组织维护
+⭐ 24 · JavaScript · GPL-3.0 · 推送 2026-05-15 · [GitHub](https://github.com/MagosDigitalStudio/ComfyUI-Magos-Nodes) · [官网](http://www.magosdigitalstudio.com) · 组织维护
 
 **ComfyUI 姿态节点包：DWPose/NLF 骨架提取、编辑与重定向**
 

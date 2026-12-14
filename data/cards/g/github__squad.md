@@ -1,6 +1,6 @@
 # github/squad
 
-⭐ 3,498 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/github/squad) · [官网](https://github.github.io/squad/) · 组织维护
+⭐ 3,501 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/github/squad) · [官网](https://github.github.io/squad/) · 组织维护
 
 **开发者工具：为任意项目组建人主导的 AI agent 团队**
 

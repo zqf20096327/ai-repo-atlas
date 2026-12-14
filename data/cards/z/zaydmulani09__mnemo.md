@@ -1,6 +1,6 @@
 # zaydmulani09/mnemo
 
-⭐ 239 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zaydmulani09/mnemo) · [官网](https://zaydmulani09.github.io/mnemo/) · 个人维护
+⭐ 240 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zaydmulani09/mnemo) · [官网](https://zaydmulani09.github.io/mnemo/) · 个人维护
 
 **LLM 应用的本地记忆服务器：抽取实体存知识图谱，返回检索上下文**
 

@@ -1,6 +1,6 @@
 # jaadehq/jaade-public
 
-⭐ 14 · CSS · 推送 2026-12-10 · [GitHub](https://github.com/jaadehq/jaade-public) · [官网](https://jaade.app) · 组织维护
+⭐ 14 · CSS · 推送 2026-12-13 · [GitHub](https://github.com/jaadehq/jaade-public) · [官网](https://jaade.app) · 组织维护
 
 **本地运行 Claude Code 与 Codex agent 的 macOS 桌面 IDE**
 

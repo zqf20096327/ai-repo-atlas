@@ -1,6 +1,6 @@
 # oluwajubelo1/otellix
 
-⭐ 57 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://github.com/oluwajubelo1/otellix/blob/main/docs/laravel-go.md) · 个人维护
+⭐ 57 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://github.com/oluwajubelo1/otellix/blob/main/docs/laravel-go.md) · 个人维护
 
 **面向 Go 后端的 LLM 成本追踪与用户级预算控制库**
 

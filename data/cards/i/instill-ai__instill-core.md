@@ -1,6 +1,6 @@
 # instill-ai/instill-core
 
-⭐ 2,323 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/instill-ai/instill-core) · [官网](https://www.instill-ai.com) · 组织维护
+⭐ 2,324 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/instill-ai/instill-core) · [官网](https://www.instill-ai.com) · 组织维护
 
 **端到端 AI 平台：数据、模型与流水线编排一体化**
 

@@ -1,6 +1,6 @@
 # Mesh-LLM/mesh-llm
 
-⭐ 4,358 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Mesh-LLM/mesh-llm) · [官网](http://meshllm.cloud/) · 组织维护
+⭐ 4,362 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Mesh-LLM/mesh-llm) · [官网](http://meshllm.cloud/) · 组织维护
 
 **跨机器共享 GPU 运行 LLM 的去中心化网格推理服务**
 

@@ -1,6 +1,6 @@
 # omarfaruk-k/kontaka
 
-⭐ 12 · C++ · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/omarfaruk-k/kontaka) · 个人维护
+⭐ 12 · C++ · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/omarfaruk-k/kontaka) · 个人维护
 
 **视障用户用的孟加拉纸币识别 App，语音播报面额**
 

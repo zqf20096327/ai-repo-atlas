@@ -1,6 +1,6 @@
 # sysid/bkmr
 
-⭐ 271 · Rust · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
+⭐ 271 · Rust · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
 
 **本地优先知识管理 CLI，为人类与 AI 代理提供记忆检索**
 

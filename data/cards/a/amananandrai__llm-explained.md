@@ -1,6 +1,6 @@
 # amananandrai/llm-explained
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/amananandrai/llm-explained) · [官网](https://llm-explained-lovat.vercel.app) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/amananandrai/llm-explained) · [官网](https://llm-explained-lovat.vercel.app) · 个人维护
 
 **讲解大语言模型原理的交互式滚动课程（43 页）**
 

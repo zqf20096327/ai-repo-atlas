@@ -1,6 +1,6 @@
 # qdrant/migration
 
-⭐ 87 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/qdrant/migration) · 组织维护
+⭐ 87 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/qdrant/migration) · 组织维护
 
 **Qdrant 官方数据迁移 CLI：从 17 类来源迁向量数据**
 

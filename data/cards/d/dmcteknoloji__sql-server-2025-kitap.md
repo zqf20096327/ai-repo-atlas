@@ -1,6 +1,6 @@
 # dmcteknoloji/sql-server-2025-kitap
 
-⭐ 20 · TSQL · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/dmcteknoloji/sql-server-2025-kitap) · [官网](https://caglarozenc.com/kitap/sqlserver2025/) · 组织维护
+⭐ 19 · TSQL · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/dmcteknoloji/sql-server-2025-kitap) · [官网](https://caglarozenc.com/kitap/sqlserver2025/) · 组织维护
 
 **土耳其语 SQL Server 2025 手册：书籍+代码示例+勘误社区**
 

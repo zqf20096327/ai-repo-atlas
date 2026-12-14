@@ -1,6 +1,6 @@
 # Rudy-114/wechat-article-reader
 
-⭐ 4 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Rudy-114/wechat-article-reader) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Rudy-114/wechat-article-reader) · 个人维护 · 中文 README
 
 **让 AI Agent 读取微信公众号文章的本地转换工具**
 

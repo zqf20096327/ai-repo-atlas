@@ -1,6 +1,6 @@
 # opus-pro/ai-producer-plugin
 
-⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/opus-pro/ai-producer-plugin) · [官网](https://producer.opus.pro) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/opus-pro/ai-producer-plugin) · [官网](https://producer.opus.pro) · 组织维护
 
 **在 Claude Code/Codex/Cursor 中用 MCP 编辑口播视频的 OpusClip 插件**
 

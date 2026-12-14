@@ -1,6 +1,6 @@
 # pbakaus/impeccable
 
-⭐ 125,849 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
+⭐ 126,215 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
 
 **给编码 agent 用的设计词汇与命令集，检测并修正 AI 风格化设计**
 

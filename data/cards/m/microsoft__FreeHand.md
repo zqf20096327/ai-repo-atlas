@@ -1,6 +1,6 @@
 # microsoft/FreeHand
 
-⭐ 11,043 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
+⭐ 11,446 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
 
 **把决策交给模型的极简 coding agent harness（CLI/桌面）**
 

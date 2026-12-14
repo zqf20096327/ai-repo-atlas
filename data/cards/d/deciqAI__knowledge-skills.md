@@ -1,6 +1,6 @@
 # deciqAI/knowledge-skills
 
-⭐ 20 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/deciqAI/knowledge-skills) · [官网](https://www.deciqai.com/skills) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/deciqAI/knowledge-skills) · [官网](https://www.deciqai.com/skills) · 组织维护
 
 **AI agent 思维框架技能库：253 个可安装的推理心智模型**
 

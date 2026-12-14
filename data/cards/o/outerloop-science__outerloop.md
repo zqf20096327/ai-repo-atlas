@@ -1,6 +1,6 @@
 # outerloop-science/outerloop
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/outerloop-science/outerloop) · [官网](https://outerloop.science) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/outerloop-science/outerloop) · [官网](https://outerloop.science) · 组织维护
 
 **在自有代码库上运行自动科研 agent，以 PR 形式交付基准改进**
 

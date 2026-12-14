@@ -1,6 +1,6 @@
 # huggingface/agent-manager
 
-⭐ 91 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/huggingface/agent-manager) · 组织维护
+⭐ 92 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/huggingface/agent-manager) · 组织维护
 
 **在私有云端集中管理多个 AI 编码 CLI 会话的工作台**
 

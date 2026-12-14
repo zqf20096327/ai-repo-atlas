@@ -1,6 +1,6 @@
 # nshkrdotcom/DSPex
 
-⭐ 21 · Elixir · MIT · 推送 2026-11-11 · [GitHub](https://github.com/nshkrdotcom/DSPex) · 组织维护
+⭐ 20 · Elixir · MIT · 推送 2026-11-11 · [GitHub](https://github.com/nshkrdotcom/DSPex) · 组织维护
 
 **把 DSPy 框架带入 Elixir 的声明式 LLM 编程库**
 

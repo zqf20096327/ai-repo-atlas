@@ -1,6 +1,6 @@
 # benmaster82/Pithos
 
-⭐ 70 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
+⭐ 71 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
 
 **无依赖 C 本地推理引擎：跑 LFM2 系模型并带终端对话与 Agent**
 

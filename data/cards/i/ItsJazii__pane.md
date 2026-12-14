@@ -1,6 +1,6 @@
 # ItsJazii/pane
 
-⭐ 100 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
+⭐ 101 · Rust · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
 
 **把 24 个 AI 订阅用量聚合到 Windows 托盘的追踪器**
 

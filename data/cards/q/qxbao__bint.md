@@ -1,6 +1,6 @@
 # qxbao/bint
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/qxbao/bint) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/qxbao/bint) · 个人维护
 
 **给 coding agent 的元调度层：派任务、核验、沉淀知识**
 

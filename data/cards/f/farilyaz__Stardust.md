@@ -1,6 +1,6 @@
 # farilyaz/Stardust
 
-⭐ 15 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
 **用 Rust 编写的自研国际象棋引擎（双神经网络）**
 

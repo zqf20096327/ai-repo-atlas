@@ -1,6 +1,6 @@
 # SasanukiEdo/FlowMinds-AI-releases
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/SasanukiEdo/FlowMinds-AI-releases) · [官网](https://x.com/FlowMinds_AI) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/SasanukiEdo/FlowMinds-AI-releases) · [官网](https://x.com/FlowMinds_AI) · 个人维护
 
 **Windows 桌面常驻 3D 角色应用，接 Gemini API 进行对话互动**
 

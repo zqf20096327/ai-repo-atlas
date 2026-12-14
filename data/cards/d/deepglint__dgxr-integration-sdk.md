@@ -1,6 +1,6 @@
 # deepglint/dgxr-integration-sdk
 
-⭐ 18 · C# · MIT · 推送 2025-12-18 · [GitHub](https://github.com/deepglint/dgxr-integration-sdk) · [官网](https://openupm.com/packages/com.deepglint.xr/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 Unity 开发者的沉浸式空间（灵境空间）XR 应用开发 SDK**
 
@@ -11,7 +11,7 @@ Deepglint 基于 Unity 引擎开发的 XR 软件开发工具包，面向在沉�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

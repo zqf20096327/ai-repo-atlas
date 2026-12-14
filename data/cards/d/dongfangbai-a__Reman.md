@@ -1,6 +1,6 @@
 # dongfangbai-a/Reman
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dongfangbai-a/Reman) · [官网](https://github.com/dongfangbai-a/Reman#readme) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dongfangbai-a/Reman) · [官网](https://github.com/dongfangbai-a/Reman#readme) · 个人维护 · 中文 README
 
 **浏览器网页中运行与观察多个 AI agent 协作的运行时**
 

@@ -1,6 +1,6 @@
 # mcpspan/mcpspan
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mcpspan/mcpspan) · [官网](https://mcpspan.com) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mcpspan/mcpspan) · [官网](https://mcpspan.com) · 组织维护
 
 **面向 MCP 服务器的自托管开源调用分析平台**
 

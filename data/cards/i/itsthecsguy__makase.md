@@ -1,6 +1,6 @@
 # itsthecsguy/makase
 
-⭐ 40 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
+⭐ 42 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
 **为 Omarchy 桌面提供自然语言到白名单系统操作的本地模型工具**
 

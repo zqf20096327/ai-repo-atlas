@@ -1,6 +1,6 @@
 # tensorflow/java
 
-⭐ 926 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tensorflow/java) · 组织维护
+⭐ 927 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tensorflow/java) · 组织维护
 
 **在 JVM 上构建、训练与运行 TensorFlow 模型的 Java 绑定**
 

@@ -1,6 +1,6 @@
 # SoundByGAIA/usta
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/SoundByGAIA/usta) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/SoundByGAIA/usta) · 组织维护
 
 **面向无编码者与小模型开发者的开源本地 AI 编码代理**
 

@@ -1,6 +1,6 @@
 # getyourguide/abt-core
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/getyourguide/abt-core) · [官网](http://code.getyourguide.com/abt-core/) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/getyourguide/abt-core) · [官网](http://code.getyourguide.com/abt-core/) · 组织维护
 
 **把 Markdown/YAML 定义的 AI agent 编译、测试并交付到生产的框架**
 

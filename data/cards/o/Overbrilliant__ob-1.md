@@ -1,6 +1,6 @@
 # Overbrilliant/ob-1
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Overbrilliant/ob-1) · [官网](https://overbrilliant.com) · 组织维护
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Overbrilliant/ob-1) · [官网](https://overbrilliant.com) · 组织维护
 
 **免账号免 API key 的终端编程 agent CLI**
 

@@ -1,6 +1,6 @@
 # heyhuynhgiabuu/pot
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heyhuynhgiabuu/pot) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heyhuynhgiabuu/pot) · 个人维护
 
 **自托管的个人 AI bot 团队，每个 bot 运行在独立 Linux micro-VM 中**
 

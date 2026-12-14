@@ -1,6 +1,6 @@
 # oceanbase/seekdb
 
-⭐ 3,274 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/oceanbase/seekdb) · [官网](https://seekdb.ai) · 组织维护
+⭐ 3,276 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/oceanbase/seekdb) · [官网](https://seekdb.ai) · 组织维护
 
 **面向 Agent 的 AI 原生搜索数据库，统一向量/全文/结构化检索**
 

@@ -1,6 +1,6 @@
 # simplexai-labs/PolyStrata
 
-⭐ 2,583 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
+⭐ 2,635 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
 
 **在自己 PC 上本地运行大型 AI 模型的推理服务器**
 

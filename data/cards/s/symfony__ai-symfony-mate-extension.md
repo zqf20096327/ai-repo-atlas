@@ -1,6 +1,6 @@
 # symfony/ai-symfony-mate-extension
 
-⭐ 11 · PHP · MIT · 推送 2026-11-21 · [GitHub](https://github.com/symfony/ai-symfony-mate-extension) · [官网](https://symfony.com/packages/ai-symfony-mate-extension) · 组织维护
+⭐ 11 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/symfony/ai-symfony-mate-extension) · [官网](https://symfony.com/packages/ai-symfony-mate-extension) · 组织维护
 
 **Symfony AI Mate 的桥接扩展：容器内省与 profiler 数据访问工具**
 

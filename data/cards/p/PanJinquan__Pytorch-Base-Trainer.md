@@ -1,6 +1,6 @@
 # PanJinquan/Pytorch-Base-Trainer
 
-⭐ 88 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/PanJinquan/Pytorch-Base-Trainer) · 个人维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/PanJinquan/Pytorch-Base-Trainer) · 个人维护 · 中文 README
 
 **基于 PyTorch 的轻量训练框架：多卡/分布式训练、回调、剪枝**
 

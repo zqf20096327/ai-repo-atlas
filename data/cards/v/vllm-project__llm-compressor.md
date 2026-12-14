@@ -1,6 +1,6 @@
 # vllm-project/llm-compressor
 
-⭐ 4,023 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vllm-project/llm-compressor) · [官网](https://docs.vllm.ai/projects/llm-compressor) · 组织维护 · 中文 README
+⭐ 4,024 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/vllm-project/llm-compressor) · [官网](https://docs.vllm.ai/projects/llm-compressor) · 组织维护 · 中文 README
 
 **面向 vLLM 部署的 LLM 压缩量化库**
 

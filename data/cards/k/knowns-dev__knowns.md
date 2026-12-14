@@ -1,6 +1,6 @@
 # knowns-dev/knowns
 
-⭐ 259 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/knowns-dev/knowns) · [官网](http://knowns.sh) · 组织维护
+⭐ 259 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/knowns-dev/knowns) · [官网](https://knowns.sh) · 组织维护
 
 **为 AI 编码助手提供项目任务/文档/记忆的结构化上下文层**
 

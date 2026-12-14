@@ -1,6 +1,6 @@
 # gromhacks/bonsai-ninja
 
-⭐ 26 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/gromhacks/bonsai-ninja) · 组织维护
+⭐ 25 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/gromhacks/bonsai-ninja) · 组织维护
 
 **本地静态分析与代码情报引擎：为开发者和 AI agent 提供编译器级代码事实**
 

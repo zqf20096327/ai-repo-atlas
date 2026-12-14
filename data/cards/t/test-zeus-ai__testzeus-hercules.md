@@ -1,6 +1,6 @@
 # test-zeus-ai/testzeus-hercules
 
-⭐ 1,284 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/test-zeus-ai/testzeus-hercules) · [官网](https://testzeus.com/hercules) · 组织维护
+⭐ 1,283 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/test-zeus-ai/testzeus-hercules) · [官网](https://testzeus.com/hercules) · 组织维护
 
 **开源 QA 测试 agent：用自然语言步骤在真实浏览器跑端到端测试**
 

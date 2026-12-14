@@ -1,6 +1,6 @@
 # liaisonio/liaison
 
-⭐ 210 · Go · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/liaisonio/liaison) · [官网](https://liaison.cloud) · 组织维护 · 中文 README
+⭐ 211 · Go · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/liaisonio/liaison) · [官网](https://liaison.cloud) · 组织维护 · 中文 README
 
 **自托管私有应用与本地 LLM/Agent 的安全访问网关**
 

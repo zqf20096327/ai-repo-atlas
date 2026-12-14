@@ -1,6 +1,6 @@
 # penai-sec/penai-workbench
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/penai-sec/penai-workbench) · 组织维护 · 中文 README
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/penai-sec/penai-workbench) · 组织维护 · 中文 README
 
 **面向安全工程师的 AI 渗透测试操作工作台（前端+BFF 网关）**
 

@@ -1,6 +1,6 @@
 # kmkarakaya/qwen-subagent-for-claude
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kmkarakaya/qwen-subagent-for-claude) · 个人维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kmkarakaya/qwen-subagent-for-claude) · 个人维护
 
 **让本地 Qwen 写代码、Claude 规划与核查的子代理协作配置**
 

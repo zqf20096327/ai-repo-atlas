@@ -1,6 +1,6 @@
 # lingmengcan/lingmengcan
 
-⭐ 53 · Vue · MIT · 推送 2026-03-31 · [GitHub](https://github.com/lingmengcan/lingmengcan) · 个人维护 · 中文 README
+⭐ 55 · Vue · MIT · 推送 2026-03-31 · [GitHub](https://github.com/lingmengcan/lingmengcan) · 个人维护 · 中文 README
 
 **端到端 AI 应用开发平台：知识库、对话、工作流与图像生成**
 

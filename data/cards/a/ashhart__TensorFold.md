@@ -1,6 +1,6 @@
 # ashhart/TensorFold
 
-⭐ 2,733 · Zig · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,748 · Zig · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
 **开发者在 Metal/CUDA/HIP GPU 上本地运行 LLM 的推理引擎**
 

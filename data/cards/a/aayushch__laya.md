@@ -1,6 +1,6 @@
 # aayushch/laya
 
-⭐ 851 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/aayushch/laya) · [官网](https://laya.aay.sh) · 个人维护
+⭐ 852 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/aayushch/laya) · [官网](https://laya.aay.sh) · 个人维护
 
 **本地 LLM 驱动的通知聚合中心：汇集多平台通知并生成可审批行动卡**
 

@@ -1,6 +1,6 @@
 # jraw95/llama-flashalign
 
-⭐ 4 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jraw95/llama-flashalign) · 个人维护
+⭐ 5 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jraw95/llama-flashalign) · 个人维护
 
 **llama.cpp 运行时去对齐工具：不改权重加载控制向量**
 

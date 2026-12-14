@@ -1,6 +1,6 @@
 # saphan-ai/proven
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/saphan-ai/proven) · [官网](https://saphan.ai) · 个人维护
+⭐ 19 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/saphan-ai/proven) · [官网](https://saphan.ai) · 个人维护
 
 **必须出示证据的 AI 代码评审工具：附失败测试或数据查询**
 

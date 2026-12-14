@@ -1,6 +1,6 @@
 # nextpress-ai/nextpress
 
-⭐ 13 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/nextpress-ai/nextpress) · [官网](https://nextpress.ai) · 组织维护
+⭐ 13 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/nextpress-ai/nextpress) · [官网](https://nextpress.ai) · 组织维护
 
 **自托管的 WordPress 兼容 CMS，以 JavaScript/TypeScript 实现**
 

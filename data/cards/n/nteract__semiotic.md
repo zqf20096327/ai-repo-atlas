@@ -1,6 +1,6 @@
 # nteract/semiotic
 
-⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
+⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
 
 **面向 AI 辅助开发与流数据的 React 数据可视化组件库**
 

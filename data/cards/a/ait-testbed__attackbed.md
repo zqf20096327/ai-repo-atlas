@@ -1,6 +1,6 @@
 # ait-testbed/attackbed
 
-⭐ 20 · Jinja · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/ait-testbed/attackbed) · 组织维护
+⭐ 21 · Jinja · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/ait-testbed/attackbed) · 组织维护
 
 **自动化攻击靶场：生成带标签的入侵检测评估数据集**
 

@@ -1,6 +1,6 @@
 # yoloyash/overtchat
 
-⭐ 221 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yoloyash/overtchat) · [官网](https://overtchat.com) · 个人维护
+⭐ 222 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yoloyash/overtchat) · [官网](https://overtchat.com) · 个人维护
 
 **自托管多端 LLM 聊天应用：接本地模型、语音与编码代理**
 

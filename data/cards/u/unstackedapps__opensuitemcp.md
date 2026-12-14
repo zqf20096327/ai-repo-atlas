@@ -1,6 +1,6 @@
 # unstackedapps/opensuitemcp
 
-⭐ 35 · TypeScript · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/unstackedapps/opensuitemcp) · [官网](https://opensuitemcp.com) · 组织维护
+⭐ 36 · TypeScript · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/unstackedapps/opensuitemcp) · [官网](https://opensuitemcp.com) · 组织维护
 
 **NetSuite ERP 的 MCP 客户端：让 AI 模型连接企业业务数据**
 

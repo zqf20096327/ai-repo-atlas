@@ -1,6 +1,6 @@
 # jd1378/oxdm
 
-⭐ 31 · Rust · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/jd1378/oxdm) · 个人维护
+⭐ 32 · Rust · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/jd1378/oxdm) · 个人维护
 
 **支持 AI agent 调用的跨平台下载管理器**
 

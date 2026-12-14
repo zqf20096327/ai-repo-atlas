@@ -1,6 +1,6 @@
 # kweinmeister/notebooks
 
-⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/kweinmeister/notebooks) · 个人维护
+⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kweinmeister/notebooks) · 个人维护
 
 **Google Cloud AI/ML 工具演示与学习的 Jupyter 笔记本合集**
 

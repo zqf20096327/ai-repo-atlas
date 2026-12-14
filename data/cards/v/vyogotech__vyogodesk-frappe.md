@@ -1,6 +1,6 @@
 # vyogotech/vyogodesk-frappe
 
-⭐ 14 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/vyogotech/vyogodesk-frappe) · [官网](vyogo.tech) · 组织维护
+⭐ 15 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/vyogotech/vyogodesk-frappe) · [官网](vyogo.tech) · 组织维护
 
 **React 版 Frappe Desk 界面替代品，可扩展构建 ERP 应用**
 

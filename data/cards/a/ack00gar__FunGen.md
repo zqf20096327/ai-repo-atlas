@@ -1,6 +1,6 @@
 # ack00gar/FunGen
 
-⭐ 29 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ack00gar/FunGen) · [官网](https://fungen.app) · 个人维护
+⭐ 30 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ack00gar/FunGen) · [官网](https://fungen.app) · 个人维护
 
 **本地运行的 funscript 编辑器与 AI 生成器，支持设备直连播放**
 

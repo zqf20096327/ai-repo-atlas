@@ -1,6 +1,6 @@
 # tingruew/DiffusionModels-In-RecSys
 
-⭐ 93 · 推送 2026-08-28 · [GitHub](https://github.com/tingruew/DiffusionModels-In-RecSys) · [官网](https://arxiv.org/abs/2501.10548) · 个人维护
+⭐ 92 · 推送 2026-08-28 · [GitHub](https://github.com/tingruew/DiffusionModels-In-RecSys) · [官网](https://arxiv.org/abs/2501.10548) · 个人维护
 
 **扩散模型在推荐系统中应用的论文综述清单**
 

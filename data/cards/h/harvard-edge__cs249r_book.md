@@ -1,6 +1,6 @@
 # harvard-edge/cs249r_book
 
-⭐ 30,459 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护
+⭐ 30,471 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护
 
 **哈佛 CS249r 机器学习系统开源教材系列（四卷）及配套教学工具**
 

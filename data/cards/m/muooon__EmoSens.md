@@ -1,6 +1,6 @@
 # muooon/EmoSens
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护 · 中文 README
 
 **情感驱动的 PyTorch 系优化器系列（emoPulse 自动学习率）**
 

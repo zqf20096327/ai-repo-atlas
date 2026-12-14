@@ -1,6 +1,6 @@
 # WalkCloud/Synthetix
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/WalkCloud/Synthetix) · [官网](https://synthetix-doc.com) · 组织维护 · 中文 README
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/WalkCloud/Synthetix) · [官网](https://synthetix-doc.com) · 组织维护 · 中文 README
 
 **自托管 AI 知识库与长文写作工作台**
 

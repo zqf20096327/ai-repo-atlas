@@ -1,6 +1,6 @@
 # vlang-science/vsl
 
-⭐ 411 · V · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vlang-science/vsl) · [官网](https://vlang-science.github.io/vsl/) · 组织维护
+⭐ 411 · V · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vlang-science/vsl) · [官网](https://vlang-science.github.io/vsl/) · 组织维护
 
 **V 语言科学计算库：线性代数、数值方法与经典 ML，支持 GPU 加速**
 

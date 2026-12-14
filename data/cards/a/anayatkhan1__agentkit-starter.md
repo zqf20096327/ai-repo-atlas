@@ -1,6 +1,6 @@
 # anayatkhan1/agentkit-starter
 
-⭐ 39 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/anayatkhan1/agentkit-starter) · [官网](https://agentkitt.xyz) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/anayatkhan1/agentkit-starter) · [官网](https://agentkitt.xyz) · 个人维护
 
 **带网页搜索的 AI agent 聊天应用生产级启动模板**
 

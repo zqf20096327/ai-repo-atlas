@@ -1,6 +1,6 @@
 # lucidrains/learn-attention
 
-⭐ 62 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/learn-attention) · [官网](https://lucidrains.github.io/learn-attention/) · 个人维护
+⭐ 62 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/learn-attention) · [官网](https://lucidrains.github.io/learn-attention/) · 个人维护
 
 **面向学生讲解注意力机制的教程仓库**
 

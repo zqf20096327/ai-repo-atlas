@@ -1,6 +1,6 @@
 # bashrusakh/hfdesk
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/bashrusakh/hfdesk) · [官网](https://github.com/bashrusakh/hfdesk/releases) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/bashrusakh/hfdesk) · [官网](https://github.com/bashrusakh/hfdesk/releases) · 个人维护
 
 **本地 Hugging Face 模型搜索、分析与下载管理仪表盘**
 

@@ -1,6 +1,6 @@
 # YunTaiHua/illusion-agent
 
-⭐ 89 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/YunTaiHua/illusion-agent) · [官网](https://github.com/YunTaiHua/illusion-agent/releases/latest) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/YunTaiHua/illusion-agent) · [官网](https://github.com/YunTaiHua/illusion-agent/releases/latest) · 个人维护 · 中文 README
 
 **面向终端与浏览器用户的多模型 AI agent 平台**
 

@@ -1,6 +1,6 @@
 # pulp-platform/picobello
 
-⭐ 20 · C · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/pulp-platform/picobello) · 组织维护
+⭐ 21 · C · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/pulp-platform/picobello) · 组织维护
 
 **面向 AI/ML 加速的开源硬件研究平台（RISC-V/NoC）**
 

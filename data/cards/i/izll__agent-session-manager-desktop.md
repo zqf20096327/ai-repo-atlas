@@ -1,6 +1,6 @@
 # izll/agent-session-manager-desktop
 
-⭐ 30 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/izll/agent-session-manager-desktop) · [官网](https://github.com/izll/agent-session-manager-desktop/releases) · 个人维护
+⭐ 30 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/izll/agent-session-manager-desktop) · [官网](https://github.com/izll/agent-session-manager-desktop/releases) · 个人维护
 
 **AI 编码 agent 多会话桌面管理器：一个窗口跑 Claude/Codex/Gemini 等多个 agent**
 

@@ -1,6 +1,6 @@
 # tddworks/openai-kotlin
 
-⭐ 59 · Kotlin · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/tddworks/openai-kotlin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kotlin 多平台 LLM 客户端 SDK：统一接入多家 AI 提供商**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

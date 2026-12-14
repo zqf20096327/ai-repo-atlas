@@ -1,6 +1,6 @@
 # guilhermeborgesbastos/live-resume
 
-⭐ 493 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/guilhermeborgesbastos/live-resume) · [官网](https://guilhermeborgesbastos.com/) · 个人维护
+⭐ 493 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/guilhermeborgesbastos/live-resume) · [官网](https://guilhermeborgesbastos.com/) · 个人维护
 
 **求职者搭建带 AI 问答助手的专业个人简历网站**
 

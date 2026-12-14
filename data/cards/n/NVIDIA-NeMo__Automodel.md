@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/Automodel
 
-⭐ 1,154 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
+⭐ 1,156 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
 
 **基于 PyTorch 分布式的 LLM/VLM 微调训练库，原生支持 Hugging Face 模型**
 

@@ -1,6 +1,6 @@
 # liyupi/ai-code-helper
 
-⭐ 778 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/ai-code-helper) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
+⭐ 779 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/ai-code-helper) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
 
 **Java AI 全栈实战教程项目：编程学习与求职辅导助手**
 

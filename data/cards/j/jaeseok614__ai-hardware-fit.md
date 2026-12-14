@@ -1,6 +1,6 @@
 # jaeseok614/ai-hardware-fit
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jaeseok614/ai-hardware-fit) · [官网](https://jaeseok614.github.io/ai-hardware-fit/) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jaeseok614/ai-hardware-fit) · [官网](https://jaeseok614.github.io/ai-hardware-fit/) · 个人维护 · 中文 README
 
 **帮用户按 GPU 型号查可运行 AI 模型与运行命令的选型工具**
 

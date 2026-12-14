@@ -1,6 +1,6 @@
 # TensorOpsAI/LLMstudio
 
-⭐ 392 · Python · MPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TensorOpsAI/LLMstudio) · [官网](https://tensorops.ai) · 组织维护
+⭐ 393 · Python · MPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TensorOpsAI/LLMstudio) · [官网](https://tensorops.ai) · 组织维护
 
 **帮助开发者将 LLM 应用推向生产的框架与工具集**
 

@@ -1,6 +1,6 @@
 # nicolasramos/odooclaw
 
-⭐ 80 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
+⭐ 82 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
 
 **本地运行的 Odoo ERP AI 代理：在 Discuss 内对话操作业务**
 

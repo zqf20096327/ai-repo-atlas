@@ -1,6 +1,6 @@
 # Astrotomic/php-deepface
 
-⭐ 57 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Astrotomic/php-deepface) · [官网](https://github.com/serengil/deepface) · 个人维护
+⭐ 57 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Astrotomic/php-deepface) · [官网](https://github.com/serengil/deepface) · 个人维护
 
 **PHP 的人脸识别与面部属性分析适配库（封装 Python deepface）**
 

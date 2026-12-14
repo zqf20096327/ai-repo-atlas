@@ -1,6 +1,6 @@
 # OpenCognit/OpenCognit
 
-⭐ 160 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
+⭐ 179 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
 
 **本地一窗口并排运行多个编程 agent 的桌面编排器**
 

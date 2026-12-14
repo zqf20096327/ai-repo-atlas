@@ -1,6 +1,6 @@
 # microsoft/tui-test
 
-⭐ 331 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/tui-test) · [官网](https://tui-test.dev) · 组织维护
+⭐ 331 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/tui-test) · [官网](https://tui-test.dev) · 组织维护
 
 **为 AI 与开发者提供的 TUI/CLI 会话控制、测试与录制工具**
 

@@ -1,6 +1,6 @@
 # adamski93/fuel-gauge-for-orca
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/adamski93/fuel-gauge-for-orca) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/adamski93/fuel-gauge-for-orca) · 个人维护
 
 **Orca 用户的跨 45 个 agent 提供商用量监控与同层路由插件**
 

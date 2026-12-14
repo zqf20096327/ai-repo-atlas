@@ -1,6 +1,6 @@
 # Neyt/How-To-Backtest-Correctly
 
-⭐ 18 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/Neyt/How-To-Backtest-Correctly) · 个人维护
+⭐ 19 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/Neyt/How-To-Backtest-Correctly) · 个人维护
 
 **量化回测方法论库：实现 AFML 的标签、CV 与统计检验工具**
 

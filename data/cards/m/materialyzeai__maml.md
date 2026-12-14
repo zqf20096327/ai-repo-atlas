@@ -1,6 +1,6 @@
 # materialyzeai/maml
 
-⭐ 469 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/materialyzeai/maml) · 组织维护
+⭐ 470 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/materialyzeai/maml) · 组织维护
 
 **材料科学机器学习 Python 库：描述符、势函数与建模接口**
 

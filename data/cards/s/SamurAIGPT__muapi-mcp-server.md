@@ -1,6 +1,6 @@
 # SamurAIGPT/muapi-mcp-server
 
-⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SamurAIGPT/muapi-mcp-server) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-mcp-server) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/SamurAIGPT/muapi-mcp-server) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-mcp-server) · 组织维护
 
 **将 muapi.ai 百余个生成模型接入 MCP 客户端的 MCP 服务器**
 

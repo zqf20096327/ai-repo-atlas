@@ -1,6 +1,6 @@
 # hwdsl2/whisper-install
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hwdsl2/whisper-install) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/whisper-install) · 个人维护
 
 **Linux 一键安装 Whisper 语音转写 API 服务器脚本**
 

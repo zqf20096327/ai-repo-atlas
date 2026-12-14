@@ -1,6 +1,6 @@
 # PaddlePaddle/FastDeploy
 
-⭐ 3,727 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/PaddlePaddle/FastDeploy) · [官网](https://paddlepaddle.github.io/FastDeploy/) · 组织维护 · 中文 README
+⭐ 3,729 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/PaddlePaddle/FastDeploy) · [官网](https://paddlepaddle.github.io/FastDeploy/) · 组织维护 · 中文 README
 
 **基于飞桨的 LLM/VLM 高性能推理与部署工具包**
 

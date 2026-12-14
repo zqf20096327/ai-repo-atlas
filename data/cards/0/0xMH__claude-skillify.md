@@ -1,6 +1,6 @@
 # 0xMH/claude-skillify
 
-⭐ 47 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/0xMH/claude-skillify) · 个人维护
+⭐ 48 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/0xMH/claude-skillify) · 个人维护
 
 **Claude Code 插件：把会话中的重复流程生成为可复用 SKILL.md**
 

@@ -1,6 +1,6 @@
 # oziriemeka/laravel-llm-suite
 
-⭐ 36 · PHP · MIT · 推送 2026-05-14 · [GitHub](https://github.com/oziriemeka/laravel-llm-suite) · [官网](https://laravel-llm-suite.hashnode.space/) · 个人维护
+⭐ 37 · PHP · MIT · 推送 2026-05-14 · [GitHub](https://github.com/oziriemeka/laravel-llm-suite) · [官网](https://laravel-llm-suite.hashnode.space/) · 个人维护
 
 **给 Laravel 开发者的多 LLM 提供商统一接入工具包**
 

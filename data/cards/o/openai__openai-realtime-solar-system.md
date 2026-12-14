@@ -1,6 +1,6 @@
 # openai/openai-realtime-solar-system
 
-⭐ 520 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/openai/openai-realtime-solar-system) · 组织维护
+⭐ 521 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/openai/openai-realtime-solar-system) · 组织维护
 
 **语音驱动的 3D 太阳系交互 Demo：用 Realtime API 声控场景**
 

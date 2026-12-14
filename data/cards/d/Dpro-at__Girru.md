@@ -1,6 +1,6 @@
 # Dpro-at/Girru
 
-⭐ 2,128 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
+⭐ 2,132 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
 **给个人与团队的本地优先 AI Agent 工作区/桌面应用**
 

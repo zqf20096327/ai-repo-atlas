@@ -1,6 +1,6 @@
 # officecli/officedex
 
-⭐ 1,067 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officecli.io) · 组织维护 · 中文 README
+⭐ 1,067 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officedex.ai/) · 组织维护 · 中文 README
 
 **面向文档用户的 AI 原生桌面 Office 生成工作台**
 

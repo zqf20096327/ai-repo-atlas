@@ -1,6 +1,6 @@
 # IntelPython/scikit-learn_bench
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IntelPython/scikit-learn_bench) · 组织维护
+⭐ 124 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IntelPython/scikit-learn_bench) · 组织维护
 
 **跨框架机器学习算法基准测试工具，面向 sklearn 类 API 库**
 

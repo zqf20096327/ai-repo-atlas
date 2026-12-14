@@ -1,6 +1,6 @@
 # microsoft/waza
 
-⭐ 1,537 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
+⭐ 1,540 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
 **微软出品的 AI agent 评测 CLI：可复现场景、评分与证据**
 

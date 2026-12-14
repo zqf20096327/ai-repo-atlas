@@ -1,6 +1,6 @@
 # code-forge-temple/agentic-signal
 
-⭐ 184 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/code-forge-temple/agentic-signal) · [官网](https://agentic-signal.com) · 个人维护
+⭐ 184 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/code-forge-temple/agentic-signal) · [官网](https://agentic-signal.com) · 个人维护
 
 **面向本地 LLM 用户的可视化 AI 工作流自动化平台**
 

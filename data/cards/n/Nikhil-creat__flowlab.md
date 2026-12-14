@@ -1,6 +1,6 @@
 # Nikhil-creat/flowlab
 
-⭐ 4 · HTML · 推送 2026-10-29 · [GitHub](https://github.com/Nikhil-creat/flowlab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 原生工作流引擎：持久执行、自愈代理与 CNN 检查**
 

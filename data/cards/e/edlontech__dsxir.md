@@ -1,6 +1,6 @@
 # edlontech/dsxir
 
-⭐ 15 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/edlontech/dsxir) · 个人维护
+⭐ 16 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/edlontech/dsxir) · 个人维护
 
 **给 Elixir 开发者的声明式 LM 编程框架（DSPy 移植）**
 

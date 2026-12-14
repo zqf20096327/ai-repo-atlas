@@ -1,6 +1,6 @@
 # lechmazur/writing_styles
 
-⭐ 29 · 推送 2025-12-18 · [GitHub](https://github.com/lechmazur/writing_styles) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **短篇创意写作 LLM 基准的风格侧研究文档：模型风格指纹与多样性分析**
 

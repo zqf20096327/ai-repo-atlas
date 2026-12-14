@@ -1,6 +1,6 @@
 # weslleycapelari/adapter-antigravity-local
 
-⭐ 24 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/weslleycapelari/adapter-antigravity-local) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/weslleycapelari/adapter-antigravity-local) · 个人维护
 
 **让 Paperclip AI 调用本地 Google Antigravity (agy) CLI 的适配器**
 

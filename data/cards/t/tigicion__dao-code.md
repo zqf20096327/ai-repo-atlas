@@ -1,6 +1,6 @@
 # tigicion/dao-code
 
-⭐ 789 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
+⭐ 790 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
 
 **面向 DeepSeek 的开源终端编码 agent，主打低 token 成本**
 

@@ -1,6 +1,6 @@
 # kenqia/bilibili-drum-score-to-pdf
 
-⭐ 66 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kenqia/bilibili-drum-score-to-pdf) · [官网](https://drum.kenqia.top) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kenqia/bilibili-drum-score-to-pdf) · [官网](https://drum.kenqia.top) · 个人维护 · 中文 README
 
 **给鼓手：把B站滚动鼓谱视频整理成可打印A4 PDF**
 

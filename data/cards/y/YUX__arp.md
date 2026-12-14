@@ -1,6 +1,6 @@
 # YUX/arp
 
-⭐ 63 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/YUX/arp) · [官网](https://arp.offgrid.ing) · 个人维护
+⭐ 63 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/YUX/arp) · [官网](https://arp.offgrid.ing) · 个人维护
 
 **为自主 agent 提供加密异步消息中继的 WebSocket 协议与工具**
 

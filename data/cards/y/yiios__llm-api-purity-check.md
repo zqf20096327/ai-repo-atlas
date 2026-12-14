@@ -1,6 +1,6 @@
 # yiios/llm-api-purity-check
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yiios/llm-api-purity-check) · [官网](https://www.aiapipk.com/detect/) · 组织维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yiios/llm-api-purity-check) · [官网](https://www.aiapipk.com/detect/) · 组织维护 · 中文 README
 
 **本地审计第三方 LLM API 中转的纯净度检测 CLI**
 

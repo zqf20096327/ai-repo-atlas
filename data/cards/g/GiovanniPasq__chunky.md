@@ -1,6 +1,6 @@
 # GiovanniPasq/chunky
 
-⭐ 236 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/GiovanniPasq/chunky) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/GiovanniPasq/chunky) · 个人维护
 
 **本地开源的 RAG 文档准备可视化工作台**
 

@@ -1,6 +1,6 @@
 # tsotchke/eshkol
 
-⭐ 178 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
+⭐ 178 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
 **面向科学计算与 AI 的 Scheme 方言编程语言，内建自动微分**
 

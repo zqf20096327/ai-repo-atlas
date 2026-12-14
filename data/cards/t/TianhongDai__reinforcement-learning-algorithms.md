@@ -1,6 +1,6 @@
 # TianhongDai/reinforcement-learning-algorithms
 
-⭐ 697 · Python · 推送 2025-12-18 · [GitHub](https://github.com/TianhongDai/reinforcement-learning-algorithms) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 实现的经典深度强化学习算法集合**
 

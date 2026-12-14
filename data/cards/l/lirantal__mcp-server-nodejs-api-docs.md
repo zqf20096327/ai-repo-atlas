@@ -1,6 +1,6 @@
 # lirantal/mcp-server-nodejs-api-docs
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lirantal/mcp-server-nodejs-api-docs) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lirantal/mcp-server-nodejs-api-docs) · 个人维护
 
 **为 Claude/Cursor 提供 Node.js API 文档查询的 MCP 服务器**
 

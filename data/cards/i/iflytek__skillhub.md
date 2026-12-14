@@ -1,6 +1,6 @@
 # iflytek/skillhub
 
-⭐ 5,560 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/iflytek/skillhub) · [官网](https://skill.xfyun.cn) · 组织维护 · 中文 README
+⭐ 5,564 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/iflytek/skillhub) · [官网](https://skill.xfyun.cn) · 组织维护 · 中文 README
 
 **企业自托管 agent 技能注册表：发布、检索、治理技能包**
 

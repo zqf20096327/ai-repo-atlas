@@ -1,6 +1,6 @@
 # hyeonsang010716/OpenDocKit
 
-⭐ 79 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
 **把 PDF/Office/HWP 等文档转成 LLM 可用的 Markdown 的 Python 库**
 
