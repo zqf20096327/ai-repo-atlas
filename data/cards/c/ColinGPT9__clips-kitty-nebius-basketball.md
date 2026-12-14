@@ -1,6 +1,6 @@
 # ColinGPT9/clips-kitty-nebius-basketball
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/ColinGPT9/clips-kitty-nebius-basketball) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把篮球比赛录像转成竖版集锦片段的开源视频剪辑工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

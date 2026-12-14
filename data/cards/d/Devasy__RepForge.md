@@ -1,6 +1,6 @@
 # Devasy/RepForge
 
-⭐ 11 · Dart · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Devasy/RepForge) · 个人维护
+⭐ 12 · Dart · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Devasy/RepForge) · 个人维护
 
 **开源 Android 健身记录应用，可选接入 Gemini AI 教练分析训练数据**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Devasy/RepForge 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-13"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "Devasy/RepForge 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-19 10 → 2026-12-13 11（+1）
+2026-11-19 10 → 2026-12-14 12（+2）
 
 
 ---

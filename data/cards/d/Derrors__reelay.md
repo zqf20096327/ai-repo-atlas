@@ -1,6 +1,6 @@
 # Derrors/reelay
 
-⭐ 44 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
 
 **自托管工具：把 Telegram 影视资源转存整理进 115 网盘媒体库**
 
@@ -45,13 +45,13 @@ Reelay 是自托管的 Telegram → 115 资源整理工具，面向在 NAS 或�
 
 ```mermaid
 xychart-beta
-    title "Derrors/reelay 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 38 --> 45
-    line [39, 40, 41, 44]
+    title "Derrors/reelay 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-30", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 38 --> 50
+    line [39, 40, 41, 44, 49]
 ```
 
-2026-11-14 39 → 2026-12-13 44（+5）
+2026-11-15 39 → 2026-12-14 49（+10）
 
 
 ---

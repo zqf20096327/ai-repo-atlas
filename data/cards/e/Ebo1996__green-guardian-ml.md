@@ -45,12 +45,12 @@ Next.js + Django + MongoDB 的全栈 Web 平台，内置两个机器学习模型
 ```mermaid
 xychart-beta
     title "Ebo1996/green-guardian-ml 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 17（+0）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

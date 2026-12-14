@@ -1,6 +1,6 @@
 # Jonnyhlkw/muse-skill-fusion
 
-⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Jonnyhlkw/muse-skill-fusion) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jonnyhlkw/muse-skill-fusion) · 个人维护 · 中文 README
 
 **把多个开源工具合并升级为一个更强 Agent 技能的方法论**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jonnyhlkw/muse-skill-fusion 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "Jonnyhlkw/muse-skill-fusion 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 10]
 ```
 
-2026-12-12 5 → 2026-12-13 6（+1）
+2026-12-12 5 → 2026-12-14 10（+5）
 
 
 ---

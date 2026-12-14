@@ -1,6 +1,6 @@
 # alexogeny/cortana
 
-⭐ 53 · Python · 推送 2026-06-22 · [GitHub](https://github.com/alexogeny/cortana) · 个人维护
+⭐ 54 · Python · 推送 2026-06-22 · [GitHub](https://github.com/alexogeny/cortana) · 个人维护
 
 **给个人用户的 Python 语音 AI 助手库：Whisper 转写+GPT 对话+TTS 回答**
 
@@ -45,12 +45,12 @@ Python 库形式的个人 AI 助手：通过 openai-whisper 做语音转文字�
 ```mermaid
 xychart-beta
     title "alexogeny/cortana 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-11-14 53 → 2026-12-13 53（+0）
+2026-11-15 53 → 2026-12-14 54（+1）
 
 
 ---

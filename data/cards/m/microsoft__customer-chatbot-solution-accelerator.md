@@ -1,6 +1,6 @@
 # microsoft/customer-chatbot-solution-accelerator
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/customer-chatbot-solution-accelerator) · 组织维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/customer-chatbot-solution-accelerator) · 组织维护
 
 **面向企业的客户服务聊天机器人部署方案（Azure AI Foundry）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/customer-chatbot-solution-accelerator 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-14 50 → 2026-12-13 50（+0）
+2026-11-15 50 → 2026-12-14 51（+1）
 
 
 ---

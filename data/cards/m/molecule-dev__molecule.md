@@ -1,6 +1,6 @@
 # molecule-dev/molecule
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
 
 **供 AI 代理正确装配的可组合全栈组件包目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "molecule-dev/molecule 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-14"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-14 44 → 2026-12-13 45（+1）
+2026-11-15 44 → 2026-12-14 45（+1）
 
 
 ---

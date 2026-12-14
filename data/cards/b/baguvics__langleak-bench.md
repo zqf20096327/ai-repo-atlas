@@ -1,6 +1,6 @@
 # baguvics/langleak-bench
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/baguvics/langleak-bench) · [官网](https://baguvics.github.io/langleak-bench/) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/baguvics/langleak-bench) · [官网](https://baguvics.github.io/langleak-bench/) · 个人维护 · 中文 README
 
 **LLM 多语言回答语言混杂（中文/英文混入）评测基准**
 
@@ -40,6 +40,18 @@
 > L6: Measures how often a model that answers in Russian, Greek or Thai drops Chinese characters or English words into
 > L154: The repository holds 90 prompts in 15 languages, controls that have to keep working (code, requested translations,
 > L155: names, tool calls), one detector with its rules written down, paired seeds, the statistics and the table scripts,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baguvics/langleak-bench 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

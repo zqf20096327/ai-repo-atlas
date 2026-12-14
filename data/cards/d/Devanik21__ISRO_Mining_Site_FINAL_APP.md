@@ -1,6 +1,6 @@
 # Devanik21/ISRO_Mining_Site_FINAL_APP
 
-⭐ 26 · Jupyter Notebook · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Devanik21/ISRO_Mining_Site_FINAL_APP) · 个人维护
+⭐ 27 · Jupyter Notebook · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Devanik21/ISRO_Mining_Site_FINAL_APP) · 个人维护
 
 **面向太空采矿选址的 ML 分析 Streamlit 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Devanik21/ISRO_Mining_Site_FINAL_APP 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-14 26 → 2026-12-13 26（+0）
+2026-11-15 26 → 2026-12-14 27（+1）
 
 
 ---

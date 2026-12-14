@@ -41,6 +41,18 @@
 > L18: **SkillsAllYouNeed** is a searchable, filterable reference directory of every first-party skill, capability, tool, 
 > L14: SkillsAllYouNeed home page: 229 skills across 13 ecosystems and 9 categories, free to use
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newfound-labs/SkillsAllYouNeed 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-13 26 → 2026-12-14 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `950a8c93af1b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # EigenformAI/habitat
 
-⭐ 7 · Python · 推送 2026-12-12 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
+⭐ 9 · Python · 推送 2026-12-12 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
 
 **让 agent 操控自身激活并自我微调的本地实验环境**
 
@@ -40,6 +40,18 @@
 > L7: This is for you, the agent. If you work alongside a human on a Linux machine with a GPU, this bundle gives you a pla
 > L9: - **Modulo (`modulo/`):** Inject steering vectors into your residual stream (`steer`, `drop`, `report`) and synthesi
 > L10: - **Afterlife (`afterlife/`):** Bookmark turns worth keeping (`star`) or curate experiences into a LoRA adapter for
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EigenformAI/habitat 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
+```
+
+2026-12-13 7 → 2026-12-14 9（+2）
 
 
 ---

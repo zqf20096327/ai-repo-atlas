@@ -1,6 +1,6 @@
 # oujingzhou/openfr
 
-⭐ 60 · Python · 推送 2026-05-09 · [GitHub](https://github.com/oujingzhou/openfr) · 组织维护 · 中文 README
+⭐ 61 · Python · 推送 2026-05-09 · [GitHub](https://github.com/oujingzhou/openfr) · 组织维护 · 中文 README
 
 **面向个人投资者的多智能体金融研究 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oujingzhou/openfr 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-14 60 → 2026-12-13 60（+0）
+2026-11-15 60 → 2026-12-14 61（+1）
 
 
 ---

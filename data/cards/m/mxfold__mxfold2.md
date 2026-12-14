@@ -1,6 +1,6 @@
 # mxfold/mxfold2
 
-⭐ 165 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mxfold/mxfold2) · 组织维护
+⭐ 165 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mxfold/mxfold2) · 组织维护
 
 **为科研人员从 RNA 序列预测二级结构的深度学习工具**
 
@@ -46,12 +46,12 @@ MXfold2 是一个 RNA 二级结构预测命令行工具：将神经网络评分�
 ```mermaid
 xychart-beta
     title "mxfold/mxfold2 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
     y-axis "stars" 163 --> 166
     line [164, 165, 165]
 ```
 
-2026-11-14 164 → 2026-12-13 165（+1）
+2026-11-15 164 → 2026-12-14 165（+1）
 
 
 ---

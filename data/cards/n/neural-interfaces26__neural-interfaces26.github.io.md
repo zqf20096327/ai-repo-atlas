@@ -1,6 +1,6 @@
 # neural-interfaces26/neural-interfaces26.github.io
 
-⭐ 11 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/neural-interfaces26/neural-interfaces26.github.io) · [官网](https://neural-interfaces26.github.io/) · 组织维护
+⭐ 11 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/neural-interfaces26/neural-interfaces26.github.io) · [官网](https://neural-interfaces26.github.io/) · 组织维护
 
 **NeurIPS 2026 神经接口挑战赛的静态网站仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neural-interfaces26/neural-interfaces26.github.io 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-14 10 → 2026-12-13 11（+1）
+2026-11-15 10 → 2026-12-14 11（+1）
 
 
 ---

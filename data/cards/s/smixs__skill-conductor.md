@@ -1,6 +1,6 @@
 # smixs/skill-conductor
 
-⭐ 214 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/smixs/skill-conductor) · [官网](https://t.me/aimastersme) · 个人维护
+⭐ 215 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/smixs/skill-conductor) · [官网](https://t.me/aimastersme) · 个人维护
 
 **为 AI agent 技能提供创建/评测/改进全流程的元级技能工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "smixs/skill-conductor 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
-    y-axis "stars" 211 --> 215
-    line [212, 213, 214]
+    title "smixs/skill-conductor 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 211 --> 216
+    line [212, 213, 214, 215]
 ```
 
-2026-11-14 212 → 2026-12-13 214（+2）
+2026-11-15 212 → 2026-12-14 215（+3）
 
 
 ---

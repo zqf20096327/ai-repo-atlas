@@ -1,6 +1,6 @@
 # robertlmann02/nextcloud-talk-hermes-bridge
 
-⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
 
 **把 Hermes Agent 接入 Nextcloud Talk 的自托管桥接**
 
@@ -40,6 +40,18 @@
 > L9: Connect a Talk bot to an operator-configured Hermes Agent installation. Ask questions, work with supported attachmen
 > L20: - Conditional image access for Hermes vision, local audio transcription, and bounded PDF text extraction.
 > L41: - A separately installed and configured Hermes CLI supporting `chat --query-file`, `--oneshot`, `--quiet`, `--sourc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robertlmann02/nextcloud-talk-hermes-bridge 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-13 19 → 2026-12-14 19（+0）
 
 
 ---

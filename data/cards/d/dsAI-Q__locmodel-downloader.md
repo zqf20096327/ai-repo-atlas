@@ -1,6 +1,6 @@
 # dsAI-Q/locmodel-downloader
 
-⭐ 23 · C# · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dsAI-Q/locmodel-downloader) · 个人维护 · 中文 README
+⭐ 25 · C# · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dsAI-Q/locmodel-downloader) · 个人维护 · 中文 README
 
 **给 LocModel 等本地模型运行器用的三站模型下载器（Windows）**
 
@@ -45,13 +45,13 @@ Windows 下的模型下载工具，从 HuggingFace、魔搭 ModelScope、Civitai
 
 ```mermaid
 xychart-beta
-    title "dsAI-Q/locmodel-downloader 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1 --> 25
-    line [3, 5, 6, 7, 9, 10, 13, 14, 16, 19, 20, 22, 23]
+    title "dsAI-Q/locmodel-downloader 星数(近 14 点)"
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1 --> 27
+    line [3, 5, 6, 7, 9, 10, 13, 14, 16, 19, 20, 22, 23, 25]
 ```
 
-2026-11-16 3 → 2026-12-13 23（+20）
+2026-11-16 3 → 2026-12-14 25（+22）
 
 
 ---

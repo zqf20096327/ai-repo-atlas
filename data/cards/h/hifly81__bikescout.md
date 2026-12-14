@@ -1,6 +1,6 @@
 # hifly81/bikescout
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hifly81/bikescout) · [官网](https://hifly81.github.io/bikescout/) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hifly81/bikescout) · [官网](https://hifly81.github.io/bikescout/) · 个人维护
 
 **面向骑行者的 MCP 骑行路线规划与地形分析工具服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hifly81/bikescout 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-14 23 → 2026-12-13 23（+0）
+2026-11-15 23 → 2026-12-14 23（+0）
 
 
 ---

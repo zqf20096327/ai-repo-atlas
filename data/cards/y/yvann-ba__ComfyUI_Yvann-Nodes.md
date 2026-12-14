@@ -1,6 +1,6 @@
 # yvann-ba/ComfyUI_Yvann-Nodes
 
-⭐ 717 · Python · GPL-3.0 · 推送 2026-02-21 · [GitHub](https://github.com/yvann-ba/ComfyUI_Yvann-Nodes) · [官网](https://youtube.com/@yvann_ba) · 个人维护
+⭐ 718 · Python · GPL-3.0 · 推送 2026-02-21 · [GitHub](https://github.com/yvann-ba/ComfyUI_Yvann-Nodes) · [官网](https://youtube.com/@yvann_ba) · 个人维护
 
 **ComfyUI 音频反应节点包：生成随音乐同步的 AI 动画**
 
@@ -45,12 +45,12 @@ ComfyUI 的自定义节点包，提供音频分析、音源分离、峰值检测
 ```mermaid
 xychart-beta
     title "yvann-ba/ComfyUI_Yvann-Nodes 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 713 --> 718
-    line [714, 715, 714, 715, 716, 717, 717]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 713 --> 719
+    line [714, 715, 714, 715, 716, 717, 718]
 ```
 
-2026-11-14 714 → 2026-12-13 717（+3）
+2026-11-15 714 → 2026-12-14 718（+4）
 
 
 ---

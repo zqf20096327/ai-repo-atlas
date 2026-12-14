@@ -1,6 +1,6 @@
 # elixir-nx/scholar
 
-⭐ 500 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/elixir-nx/scholar) · 组织维护
+⭐ 500 · Elixir · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/elixir-nx/scholar) · 组织维护
 
 **给 Elixir 开发者的传统机器学习算法库**
 
@@ -45,12 +45,12 @@ Scholar 是构建在 Nx 之上的 Elixir 传统机器学习库，实现分类、
 ```mermaid
 xychart-beta
     title "elixir-nx/scholar 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-14"]
     y-axis "stars" 497 --> 501
     line [498, 499, 500, 499, 500, 500]
 ```
 
-2026-11-14 498 → 2026-12-13 500（+2）
+2026-11-15 498 → 2026-12-14 500（+2）
 
 
 ---

@@ -46,12 +46,12 @@ terrytang 自 2012 年起在 GitHub Pages 维护的个人技术资源站，内�
 ```mermaid
 xychart-beta
     title "terrytang0905/TT_Tech_Space 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-14 24 → 2026-12-13 24（+0）
+2026-11-15 24 → 2026-12-14 24（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L33: > **Phase 28 Single-GPU Production Platform (`v5.0.0`, RTX 5090 `sm_120` only · `v5.0.0` · `SINGLE_GPU_DEPLOYMENT.m
 > L31: > **External Comparison (`Qwen/Qwen2.5-0.5B` FP16, Pinned `vLLM 0.34.0` & `SGLang 0.5.23`, Zero Pin Drift):** On id
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samudragupto/cutile-forge 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `1fba04dce33d` · [字段定义](../../DATASET.md)*

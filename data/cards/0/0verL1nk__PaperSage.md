@@ -1,6 +1,6 @@
 # 0verL1nk/PaperSage
 
-⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0verL1nk/PaperSage) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/0verL1nk/PaperSage) · 个人维护 · 中文 README
 
 **本地资料的项目式 AI 研究阅读工作台，回答带可追溯引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0verL1nk/PaperSage 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-10", "2026-12-14"]
     y-axis "stars" 39 --> 43
     line [40, 41, 42, 42]
 ```
 
-2026-11-14 40 → 2026-12-13 42（+2）
+2026-11-15 40 → 2026-12-14 42（+2）
 
 
 ---

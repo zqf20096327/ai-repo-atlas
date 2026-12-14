@@ -1,6 +1,6 @@
 # DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc
 
-⭐ 125 · 推送 2026-11-13 · [GitHub](https://github.com/DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 123 · 推送 2026-11-13 · [GitHub](https://github.com/DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **CoreGold 虚拟卡营销文：用 VCC 隔离 GraphRAG 服务的订阅扣款**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc 星数(近 17 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 0 --> 140
-    line [7, 19, 22, 26, 36, 49, 72, 99, 110, 112, 114, 115, 117, 123, 128, 125, 125]
+    line [7, 19, 22, 26, 36, 49, 72, 99, 110, 112, 114, 115, 117, 123, 128, 125, 123]
 ```
 
-2026-11-14 7 → 2026-12-13 125（+118）
+2026-11-15 7 → 2026-12-14 123（+116）
 
 
 ---

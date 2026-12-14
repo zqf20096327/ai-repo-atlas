@@ -1,6 +1,6 @@
 # AMD-AGI/Instella
 
-⭐ 339 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/AMD-AGI/Instella) · 组织维护
+⭐ 340 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/AMD-AGI/Instella) · 组织维护
 
 **AMD 开源 3B 语言模型及完整训练代码与数据**
 
@@ -45,12 +45,12 @@ AMD GenAI 团队在 Instinct MI300X GPU 上训练的全开放语言模型家族�
 ```mermaid
 xychart-beta
     title "AMD-AGI/Instella 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-05", "2026-12-14"]
     y-axis "stars" 338 --> 341
-    line [340, 339, 339]
+    line [340, 339, 340]
 ```
 
-2026-11-14 340 → 2026-12-13 339（-1）
+2026-11-15 340 → 2026-12-14 340（+0）
 
 
 ---

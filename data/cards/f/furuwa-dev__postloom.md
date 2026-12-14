@@ -41,6 +41,18 @@ Postloom 是一个自托管的社交媒体内容制作工作台，覆盖选题�
 > L59: |**本文**|アカウント別・言語別に生成。ハッシュタグ、文字数上限、問い合わせ導線に対応。すべて手書きでも構いません|
 > L105: 技術スタック：Next.js 15、Supabase（PostgreSQL + 認証）、S3 互換オブジェクトストレージ、Satori + sharp + ffmpeg による描画、OpenAI 互換ゲートウェイ、Postiz。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "furuwa-dev/postloom 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fec8b15ea64e` · [字段定义](../../DATASET.md)*

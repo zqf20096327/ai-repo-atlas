@@ -1,6 +1,6 @@
 # lehuuchinh/labelint-rust
 
-⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lehuuchinh/labelint-rust) · [官网](https://crates.io/crates/labelint) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lehuuchinh/labelint-rust) · [官网](https://crates.io/crates/labelint) · 个人维护
 
 **给 CV 数据集做质检的 Rust linter：查坏标签与泄露**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lehuuchinh/labelint-rust 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
-    y-axis "stars" 7 --> 10
-    line [8, 9]
+    title "lehuuchinh/labelint-rust 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-12-09 8 → 2026-12-13 9（+1）
+2026-12-09 8 → 2026-12-14 10（+2）
 
 
 ---

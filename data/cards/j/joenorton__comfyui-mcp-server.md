@@ -1,6 +1,6 @@
 # joenorton/comfyui-mcp-server
 
-⭐ 413 · Python · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/joenorton/comfyui-mcp-server) · 个人维护
+⭐ 414 · Python · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/joenorton/comfyui-mcp-server) · 个人维护
 
 **让 AI agent 通过 MCP 调用本地 ComfyUI 生成图像音频视频的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joenorton/comfyui-mcp-server 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 409 --> 414
-    line [412, 411, 412, 410, 411, 412, 413]
+    title "joenorton/comfyui-mcp-server 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 409 --> 415
+    line [412, 411, 412, 410, 411, 412, 413, 414]
 ```
 
-2026-11-14 412 → 2026-12-13 413（+1）
+2026-11-15 412 → 2026-12-14 414（+2）
 
 
 ---

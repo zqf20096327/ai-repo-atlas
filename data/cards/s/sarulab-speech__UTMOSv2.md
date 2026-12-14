@@ -1,6 +1,6 @@
 # sarulab-speech/UTMOSv2
 
-⭐ 384 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/sarulab-speech/UTMOSv2) · 组织维护
+⭐ 385 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/sarulab-speech/UTMOSv2) · 组织维护
 
 **预测合成语音自然度 MOS 的模型与 Python 库**
 
@@ -46,12 +46,12 @@ UTokyo-SaruLab 的 MOS（平均意见分）预测系统官方实现，VoiceMOS C
 ```mermaid
 xychart-beta
     title "sarulab-speech/UTMOSv2 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 379 --> 385
-    line [380, 381, 382, 383, 384, 384]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 379 --> 386
+    line [380, 381, 382, 383, 384, 385]
 ```
 
-2026-11-14 380 → 2026-12-13 384（+4）
+2026-11-15 380 → 2026-12-14 385（+5）
 
 
 ---

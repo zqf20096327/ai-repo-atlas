@@ -1,6 +1,6 @@
 # shoebpate1/ai-agent-hacking-writeups
 
-⭐ 53 · CC0-1.0 · 推送 2026-08-22 · [GitHub](https://github.com/shoebpate1/ai-agent-hacking-writeups) · [官网](https://research.shoebpatel.com/how-to-hack-ai-agents/) · 个人维护
+⭐ 52 · CC0-1.0 · 推送 2026-08-22 · [GitHub](https://github.com/shoebpate1/ai-agent-hacking-writeups) · [官网](https://research.shoebpatel.com/how-to-hack-ai-agents/) · 个人维护
 
 **AI agent 攻击公开报告汇编（281 篇），供学习 agent 测试**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "shoebpate1/ai-agent-hacking-writeups 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-09", "2026-12-14"]
     y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    line [51, 52, 53, 52]
 ```
 
-2026-11-14 51 → 2026-12-13 53（+2）
+2026-11-15 51 → 2026-12-14 52（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ryanpmcintire/nfl_py3
 
-⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ryanpmcintire/nfl_py3) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ryanpmcintire/nfl_py3) · 个人维护
 
 **预测 NFL 让分盘（ATS）胜负的可复现机器学习研究管线**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ryanpmcintire/nfl_py3 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "ryanpmcintire/nfl_py3 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-14 16 → 2026-12-13 17（+1）
+2026-11-15 16 → 2026-12-14 17（+1）
 
 
 ---

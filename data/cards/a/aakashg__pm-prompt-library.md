@@ -1,6 +1,6 @@
 # aakashg/pm-prompt-library
 
-⭐ 19 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aakashg/pm-prompt-library) · [官网](https://www.news.aakashg.com/p/pm-prompt-library) · 个人维护
+⭐ 20 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aakashg/pm-prompt-library) · [官网](https://www.news.aakashg.com/p/pm-prompt-library) · 个人维护
 
 **产品经理 AI 提示词集合：25 条免费样本，全库 82 条**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aakashg/pm-prompt-library 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-11-14 16 → 2026-12-13 19（+3）
+2026-11-15 16 → 2026-12-14 20（+4）
 
 
 ---

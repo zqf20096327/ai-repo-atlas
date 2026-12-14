@@ -1,6 +1,6 @@
 # winchxyz/loupe
 
-⭐ 23 · CSS · MIT · 推送 2026-08-06 · [GitHub](https://github.com/winchxyz/loupe) · [官网](https://tryloupe.app/) · 个人维护
+⭐ 24 · CSS · MIT · 推送 2026-08-06 · [GitHub](https://github.com/winchxyz/loupe) · [官网](https://tryloupe.app/) · 个人维护
 
 **Windows 本地 AI 网站构建与设计工作室，AI 生成+人工精修**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "winchxyz/loupe 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-14 20 → 2026-12-13 23（+3）
+2026-11-15 20 → 2026-12-14 24（+4）
 
 
 ---

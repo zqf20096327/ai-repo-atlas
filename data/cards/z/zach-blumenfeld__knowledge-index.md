@@ -1,6 +1,6 @@
 # zach-blumenfeld/knowledge-index
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/zach-blumenfeld/knowledge-index) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/zach-blumenfeld/knowledge-index) · 个人维护
 
 **Markdown 知识库的图索引搜索引擎，供 CLI 与 AI agent 检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zach-blumenfeld/knowledge-index 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 28, 29, 30]
 ```
 
-2026-11-14 26 → 2026-12-13 29（+3）
+2026-11-15 26 → 2026-12-14 30（+4）
 
 
 ---

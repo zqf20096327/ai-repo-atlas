@@ -1,6 +1,6 @@
 # SoySauceJYZ/NebuShell
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SoySauceJYZ/NebuShell) · [官网](https://soysaucejyz.github.io/NebuShell/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SoySauceJYZ/NebuShell) · [官网](https://soysaucejyz.github.io/NebuShell/) · 个人维护 · 中文 README
 
 **给 DevOps 的 AI Agent 驱动 SSH 客户端：终端+SFTP+加密保险库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SoySauceJYZ/NebuShell 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-14 11 → 2026-12-13 13（+2）
+2026-11-15 11 → 2026-12-14 14（+3）
 
 
 ---

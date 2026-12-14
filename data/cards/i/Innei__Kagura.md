@@ -1,6 +1,6 @@
 # Innei/Kagura
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Innei/Kagura) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Innei/Kagura) · 个人维护
 
 **在 Slack 中运行 Claude/Codex 编码 agent 的 Socket Mode 机器人**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Slack 应用，通过 Socket Mode 将 Anthropic Claude Agen
 ```mermaid
 xychart-beta
     title "Innei/Kagura 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-14 56 → 2026-12-13 56（+0）
+2026-11-15 56 → 2026-12-14 56（+0）
 
 
 ---

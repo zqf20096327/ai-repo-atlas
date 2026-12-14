@@ -1,6 +1,6 @@
 # atretador/unswarm
 
-⭐ 17 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/atretador/unswarm) · [官网](https://unswarm.dev/) · 个人维护
+⭐ 18 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/atretador/unswarm) · [官网](https://unswarm.dev/) · 个人维护
 
 **自托管 LLM 推理基础设施控制平面：多机调度与统一 API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atretador/unswarm 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-14 16 → 2026-12-13 17（+1）
+2026-11-15 16 → 2026-12-14 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # danbiocchi/hermes-vcc-engine
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
 
 **Hermes Agent 的毫秒级上下文压缩插件，无需 LLM 调用**
 
@@ -46,12 +46,12 @@ Hermes Agent 的上下文压缩引擎插件：当对话填满上下文窗口时�
 ```mermaid
 xychart-beta
     title "danbiocchi/hermes-vcc-engine 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 27 --> 39
-    line [28, 29, 30, 31, 32, 34, 35, 36, 37, 38]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 28 --> 40
+    line [29, 30, 31, 32, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-14 28 → 2026-12-13 38（+10）
+2026-11-15 29 → 2026-12-14 39（+10）
 
 
 ---

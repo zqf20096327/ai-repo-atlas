@@ -1,6 +1,6 @@
 # pscly/dsh-api
 
-⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://github.com/pscly/dsh-api) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://github.com/pscly/dsh-api) · 个人维护 · 中文 README
 
 **DSH 插件：一次登录把 New API 中转站接入为本地模型入口**
 
@@ -40,6 +40,18 @@
 > L1: # dsh-api · AI 网关
 > L8: 把任意 OpenAI 兼容中转站变成 **DeepSeek Harness 的原生模型入口**。
 > L74: |New API 服务端|**v1.0.0 及以上**（控制面用 Bearer JWT + 刷新 cookie）。更早的 cookie + `New-Api-User` 版本不支持|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pscly/dsh-api 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 12
+    line [6, 11]
+```
+
+2026-12-13 6 → 2026-12-14 11（+5）
 
 
 ---

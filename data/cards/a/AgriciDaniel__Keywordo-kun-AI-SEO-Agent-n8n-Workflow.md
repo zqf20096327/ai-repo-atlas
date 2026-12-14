@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-13"]
+    title "AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-14"]
     y-axis "stars" 84 --> 90
-    line [85, 86, 87, 88, 89]
+    line [85, 86, 87, 88, 89, 89]
 ```
 
-2026-11-14 85 → 2026-12-13 89（+4）
+2026-11-15 85 → 2026-12-14 89（+4）
 
 
 ---

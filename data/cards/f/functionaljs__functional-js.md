@@ -1,6 +1,6 @@
 # functionaljs/functional-js
 
-⭐ 225 · TypeScript · MIT · 推送 2026-01-27 · [GitHub](https://github.com/functionaljs/functional-js) · [官网](https://functionaljs.com) · 个人维护
+⭐ 226 · TypeScript · MIT · 推送 2026-01-27 · [GitHub](https://github.com/functionaljs/functional-js) · [官网](https://functionaljs.com) · 个人维护
 
 **TypeScript 函数式编程库：提供自动柯里化与无点风格工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "functionaljs/functional-js 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 224 --> 226
-    line [225, 225]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 224 --> 227
+    line [225, 226]
 ```
 
-2026-11-14 225 → 2026-12-13 225（+0）
+2026-11-15 225 → 2026-12-14 226（+1）
 
 
 ---

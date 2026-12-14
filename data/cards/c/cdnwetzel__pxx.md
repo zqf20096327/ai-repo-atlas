@@ -1,6 +1,6 @@
 # cdnwetzel/pxx
 
-⭐ 18 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/cdnwetzel/pxx) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cdnwetzel/pxx) · 个人维护
 
 **本地优先 AI 编程 agent 运行时：自托管模型+安全门控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cdnwetzel/pxx 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-14 18 → 2026-12-13 18（+0）
+2026-11-15 18 → 2026-12-14 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # huermi/dsh-deepseek-web-adapter
 
-⭐ 23 · JavaScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/huermi/dsh-deepseek-web-adapter) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/huermi/dsh-deepseek-web-adapter) · 个人维护 · 中文 README
 
 **把 DeepSeek 网页版变成 DSH 免 API Key 模型提供方的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huermi/dsh-deepseek-web-adapter 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 20 --> 25
+    line [21, 23, 24]
 ```
 
-2026-11-14 21 → 2026-12-13 23（+2）
+2026-11-15 21 → 2026-12-14 24（+3）
 
 
 ---

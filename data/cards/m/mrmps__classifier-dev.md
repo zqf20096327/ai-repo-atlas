@@ -1,6 +1,6 @@
 # mrmps/classifier-dev
 
-⭐ 442 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mrmps/classifier-dev) · [官网](https://classifier.dev) · 个人维护
+⭐ 443 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mrmps/classifier-dev) · [官网](https://classifier.dev) · 个人维护
 
 **给开发者的零样本文本分类 HTTP API，无需注册密钥**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrmps/classifier-dev 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 437 --> 443
-    line [438, 439, 440, 441, 442, 440, 441, 442, 442]
+    title "mrmps/classifier-dev 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 438 --> 444
+    line [439, 440, 441, 442, 440, 441, 442, 443]
 ```
 
-2026-11-14 438 → 2026-12-13 442（+4）
+2026-11-15 439 → 2026-12-14 443（+4）
 
 
 ---

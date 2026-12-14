@@ -1,6 +1,6 @@
 # study8677/Agent_View_Controller-AVC
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
 
 **给 CLI 编码 agent 的可视化人机决策管道：JSON 进、改后 JSON 出**
 
@@ -45,12 +45,12 @@ Go 编写的 3MB 单二进制 Unix 管道工具：从 stdin 读取 JSON，弹出
 ```mermaid
 xychart-beta
     title "study8677/Agent_View_Controller-AVC 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-14 69 → 2026-12-13 69（+0）
+2026-11-15 69 → 2026-12-14 69（+0）
 
 
 ---

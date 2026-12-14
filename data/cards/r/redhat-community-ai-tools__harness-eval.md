@@ -1,6 +1,6 @@
 # redhat-community-ai-tools/harness-eval
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/redhat-community-ai-tools/harness-eval) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/redhat-community-ai-tools/harness-eval) · 组织维护
 
 **为 AI 编码 agent 配置提供确定性检查的评估工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "redhat-community-ai-tools/harness-eval 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-14"]
     y-axis "stars" 34 --> 39
     line [35, 36, 37, 38, 38]
 ```
 
-2026-11-14 35 → 2026-12-13 38（+3）
+2026-11-15 35 → 2026-12-14 38（+3）
 
 
 ---

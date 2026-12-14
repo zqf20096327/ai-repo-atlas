@@ -45,12 +45,12 @@ SAP CAP（Cloud Application Programming Model）的协议适配器插件，把 C
 ```mermaid
 xychart-beta
     title "cap-js/mcp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-14 22 → 2026-12-13 22（+0）
+2026-11-15 22 → 2026-12-14 22（+0）
 
 
 ---

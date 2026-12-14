@@ -1,10 +1,10 @@
 # TeleAI-UAGI/Awesome-Agent-Memory
 
-⭐ 752 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
+⭐ 753 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
 
-**LLM/多模态 agent 记忆领域的系统、基准与论文清单**
+**LLM/多模态智能体记忆系统的论文、基准与产品清单**
 
-由 TeleAI Ubiquitous AGI 团队与 Bloo-Mind AI 维护的 awesome 类清单，收录 agent 记忆相关的开源产品、基准、教程、综述与论文，按非参数/参数记忆、agent 演化、记忆安全等类别组织。开源产品按 GitHub star 数排序（CI 校验），不足 100 星的进入 Emerging projects 分区；条目描述要求事实性，失效或争议项目移入 Archival 子区并附状态标签。维护者关联条目以 † 标记，遵循同一排序与格式规则。
+由 TeleAI Ubiquitous AGI 团队与 Bloo-Mind AI 维护的 awesome 清单，收录面向 LLM/多模态智能体的记忆资源：开源记忆产品（按 GitHub star 排序、低于 100 星进入 Emerging 区）、教程、综述、基准（文本/多模态/动态模拟）、非参数与参数记忆论文、智能体演化与记忆安全等内容。收录规则明确：开源资源加粗置顶、API 兼容替代品作为子条目不参与排名、失活项目移入 Archival 子区。以目录导航形式组织，不含运行代码。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 开源产品按 star 数排序并由 CI 校验，非质量排名
-- 覆盖产品、基准、教程、综述、论文等多类资源
-- 维护者关联条目以 † 标记，规则对所有条目一致
-- 失效/存档/争议项目移入 Archival 子区并附证据链接
+- 收录 34+ 开源记忆产品，按 star 数 CI 校验排序
+- 基准分文本/多模态/动态模拟三类组织
+- 参数与非参数记忆论文分章节收录
+- API 兼容替代品以无排名子条目嵌套列出
 
 ## 适用场景
 
-- 为正在开发的 agent 选择记忆层产品
-- 为记忆系统挑选评估基准
-- 了解 agent 记忆领域的研究方向与架构
+- 为正在开发的智能体挑选记忆层产品
+- 为记忆系统评测选择合适的基准
+- 了解智能体记忆方向的研究进展与综述
 
 ## 场景标签
 
-`Agent 记忆` `精选清单` · 领域:Agent 开发
+`Agent 记忆` `模型评测` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: 🧠 Awesome Agent Memory
 > L3:  A curated map of memory for AI agents — the systems, benchmarks, and research that give LLM and multimodal agents l
-> L23:  📋 How this list is curated
 > L25:  - Open-source products are ordered by GitHub star count — an objective, CI-checked popularity signal, not a qualit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TeleAI-UAGI/Awesome-Agent-Memory 星数(近 17 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "TeleAI-UAGI/Awesome-Agent-Memory 星数(近 18 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 708 --> 757
-    line [712, 713, 714, 715, 718, 737, 739, 741, 742, 745, 746, 748, 750, 751, 752, 753, 752]
+    line [712, 713, 714, 715, 718, 737, 739, 741, 742, 745, 746, 748, 750, 751, 752, 753, 752, 753]
 ```
 
-2026-11-14 712 → 2026-12-13 752（+40）
+2026-11-15 712 → 2026-12-14 753（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `c81de8707a11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `46818faa5b1e` · [字段定义](../../DATASET.md)*

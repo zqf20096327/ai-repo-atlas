@@ -1,6 +1,6 @@
 # llmsresearch/llm-flashcards
 
-⭐ 147 · MDX · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/llmsresearch/llm-flashcards) · [官网](https://llmsresearch.com/cards) · 组织维护
+⭐ 148 · MDX · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/llmsresearch/llm-flashcards) · [官网](https://llmsresearch.com/cards) · 组织维护
 
 **LLM 概念可视化学习卡片集（211 张免费，全集 376 张）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "llmsresearch/llm-flashcards 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-23", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 144 --> 148
-    line [146, 145, 146, 147, 146, 147, 147]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 144 --> 149
+    line [146, 145, 146, 147, 146, 147, 148]
 ```
 
-2026-11-14 146 → 2026-12-13 147（+1）
+2026-11-15 146 → 2026-12-14 148（+2）
 
 
 ---

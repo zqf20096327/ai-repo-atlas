@@ -1,6 +1,6 @@
 # mahmoudrabie/agentic-ai
 
-⭐ 193 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/mahmoudrabie/agentic-ai) · 个人维护
+⭐ 193 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mahmoudrabie/agentic-ai) · 个人维护
 
 **面向研究者与开发者的 Agentic AI 论文/基准/框架策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahmoudrabie/agentic-ai 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-28", "2026-12-13"]
+    title "mahmoudrabie/agentic-ai 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-28", "2026-12-14"]
     y-axis "stars" 191 --> 194
-    line [192, 193, 192, 193, 193]
+    line [193, 192, 193, 193]
 ```
 
-2026-11-14 192 → 2026-12-13 193（+1）
+2026-11-15 193 → 2026-12-14 193（+0）
 
 
 ---

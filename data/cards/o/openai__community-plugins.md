@@ -1,6 +1,6 @@
 # openai/community-plugins
 
-⭐ 29 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openai/community-plugins) · 组织维护
+⭐ 31 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/openai/community-plugins) · 组织维护
 
 **面向 Codex 的社区插件市场仓库，供检视后安装**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/community-plugins 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 20 --> 30
-    line [21, 22, 23, 24, 25, 26, 27, 28, 29]
+    title "openai/community-plugins 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 20 --> 32
+    line [21, 22, 23, 24, 25, 26, 27, 28, 29, 31]
 ```
 
-2026-11-14 21 → 2026-12-13 29（+8）
+2026-11-15 21 → 2026-12-14 31（+10）
 
 
 ---

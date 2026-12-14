@@ -1,6 +1,6 @@
 # stubbi/hermes-operator
 
-⭐ 44 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/stubbi/hermes-operator) · [官网](https://paperclip.inc/hermes-agent) · 个人维护
+⭐ 45 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/stubbi/hermes-operator) · [官网](https://paperclip.inc/hermes-agent) · 个人维护
 
 **在 Kubernetes 上声明式部署运维 hermes-agent 的 operator**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stubbi/hermes-operator 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-14"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45, 44, 44]
+    line [43, 44, 45, 44, 45]
 ```
 
-2026-11-14 43 → 2026-12-13 44（+1）
+2026-11-15 43 → 2026-12-14 45（+2）
 
 
 ---

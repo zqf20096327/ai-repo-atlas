@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brandokoch/attention-is-all-you-need-paper 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 254 --> 256
     line [255, 255]
 ```
 
-2026-11-14 255 → 2026-12-13 255（+0）
+2026-11-15 255 → 2026-12-14 255（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 2849236173/tiered-compaction
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/2849236173/tiered-compaction) · [官网](https://github.com/2849236173/tiered-compaction#readme) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 分层上下文压缩插件：前三层零 LLM 成本管理 token**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

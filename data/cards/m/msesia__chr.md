@@ -1,6 +1,6 @@
 # msesia/chr
 
-⭐ 24 · Python · 推送 2026-12-04 · [GitHub](https://github.com/msesia/chr) · 组织维护
+⭐ 25 · Python · 推送 2026-12-04 · [GitHub](https://github.com/msesia/chr) · 组织维护
 
 **非参数回归的共形直方图预测区间 Python 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "msesia/chr 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-05", "2026-12-14"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-12-05 24 → 2026-12-13 24（+0）
+2026-12-05 24 → 2026-12-14 25（+1）
 
 
 ---

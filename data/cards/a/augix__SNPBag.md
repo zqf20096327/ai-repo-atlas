@@ -1,6 +1,6 @@
 # augix/SNPBag
 
-⭐ 22 · Jupyter Notebook · 推送 2025-12-17 · [GitHub](https://github.com/augix/SNPBag) · [官网](https://www.biorxiv.org/content/10.1101/2025.01.29.635579v3) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基因组变异基础模型：SNP 预训练，支持插补/分期等 5 项任务**
 

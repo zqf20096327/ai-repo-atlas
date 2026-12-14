@@ -1,6 +1,6 @@
 # mjjo16/marmonitor
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mjjo16/marmonitor) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mjjo16/marmonitor) · 个人维护 · 中文 README
 
 **tmux 状态栏监控器：实时追踪 Claude/Codex/Gemini 编码会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mjjo16/marmonitor 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-14 27 → 2026-12-13 27（+0）
+2026-11-15 27 → 2026-12-14 27（+0）
 
 
 ---

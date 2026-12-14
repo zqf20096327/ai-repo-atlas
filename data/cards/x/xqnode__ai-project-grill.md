@@ -40,6 +40,18 @@
 > L12: 面向 AI 应用开发工程师的开源 **Agent Skill（`SKILL.md`）+ 0 依赖 Python 静态预检与报告渲染工具**。指向本地项目代码（可选附带简历），完成**简历逐句测谎、8 维工程审计、面试前 3 天抢救
 > L20: > 前置环境：安装到支持 Agent Skills 的 AI 编程工具即可使用；本机安装 **Python 3.10+**（零第三方依赖）后可自动启用确定性静态预检（`prescan.py`）与弹窗 HTML 作战台报告（`ren
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xqnode/ai-project-grill 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `041b68d239e5` · [字段定义](../../DATASET.md)*

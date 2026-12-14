@@ -1,6 +1,6 @@
 # boggspa/TaskWraith
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/boggspa/TaskWraith) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/boggspa/TaskWraith) · 组织维护
 
 **本地优先的桌面控制台：统一运行与审查多家 AI 编码 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "boggspa/TaskWraith 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-14 15 → 2026-12-13 15（+0）
+2026-11-15 15 → 2026-12-14 15（+0）
 
 
 ---

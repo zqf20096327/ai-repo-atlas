@@ -1,6 +1,6 @@
 # Vrooli/Vrooli
 
-⭐ 57 · Go · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Vrooli/Vrooli) · [官网](https://vrooli.com) · 组织维护
+⭐ 57 · Go · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Vrooli/Vrooli) · [官网](https://vrooli.com) · 组织维护
 
 **本地自主 AI 开发团队：在你的硬件上生成完整应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vrooli/Vrooli 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-14 56 → 2026-12-13 57（+1）
+2026-11-15 56 → 2026-12-14 57（+1）
 
 
 ---

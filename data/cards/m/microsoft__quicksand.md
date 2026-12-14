@@ -1,10 +1,10 @@
 # microsoft/quicksand
 
-⭐ 450 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
+⭐ 451 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
 
-**给 AI agent 提供零依赖硬件隔离 Linux VM 沙箱**
+**让 Python 应用/AI agent 无需 Docker 即可启动沙箱 VM 的库**
 
-面向运行 AI agent 的开发者，提供基于 QEMU 的硬件隔离 Linux 沙箱：通过 PyPI 安装后无需 Docker daemon 或 root 权限，即可启动任意 Docker/OCI 容器镜像。核心机制为异步 Python API，控制执行、网络隔离（NetworkPolicy 预设与自定义出入站规则）、主机目录挂载、双向端口转发、多 Linux 用户、快照/恢复与 checkpoint 回滚；内置 QEMU 与共享 guest kernel，并提供 headless 与桌面（Xfce4+浏览器）等六种预构建沙箱包，支持 VM 状态保存后跨机加载。
+一个 Python 库：将 Docker/OCI 容器镜像在硬件隔离的 Linux 虚拟机中启动，用户安装该包时无需 Docker daemon、WSL2、root 权限或云账号，支持 macOS/Windows/Linux。镜像可从 Docker Hub、GHCR 等注册表按需拉取，或以 PyPI wheel 形式离线分发。内置网络策略（默认离线、域名白名单、端口双向转发）、checkpoint/revert、多 Linux 用户、目录挂载与 Xfce4 桌面控制；提供 Alpine/Ubuntu/Agent/Cua 等 6 个预构建沙箱包，底层使用 QEMU。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 零系统依赖启动 Docker/OCI 镜像，无需 Docker daemon 或 root 权限
-- NetworkPolicy 网络防火墙策略（deny_all/public/lan 预设与 Egress/Ingress 规则）
-- checkpoint/revert 与跨机 save/load 的 VM 状态管理
-- 六种预构建沙箱包，含带 Xfce4 桌面与浏览器的 desktop/cua 镜像
+- 无需 Docker daemon/root 即可从 Python 启动 OCI 容器镜像的 VM
+- 沙箱默认离线启动，支持域名/IP 出站白名单与双向端口转发
+- checkpoint/revert 全 VM 状态回滚，磁盘状态可保存并跨机器加载
+- 预构建 6 个沙箱包，含带 Playwright/Chromium 的 CuaSandbox
 
 ## 适用场景
 
-- 为编码 agent 提供隔离执行环境
-- 限制沙箱可访问的域名、IP 与端口
-- 执行高风险命令前打 checkpoint，出错后回滚
-- 在 macOS/Windows/Linux 上无 Docker 环境运行容器镜像
+- 在本地用真实 VM 隔离运行 AI agent 的代码执行
+- 发布带容器化工具的 Python 包而用户零环境配置
+- 实验性操作前打快照，出错后回滚 VM 状态
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/沙箱运行时
 
 ## 证据(README 行号)
 
-> L10: **Quicksand gives AI agents hardware-isolated Linux VMs with zero system dependencies.** Install from PyPI on macOS
-> L14: - **external-sandbox:** Tools for running coding agents against external sandboxes.
+> L10: **Run any Docker container from Python, without requiring Docker on your users' machines.**
+> L12: Add `quick-sandbox` as a Python dependency and your app or AI agent can boot hardware-isolated Linux VMs on macOS, 
+> L29: - **Sandbox AI agents locally with real VMs:** Ship hypervisor isolation directly inside your agent package. Sandbo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/quicksand 星数(近 18 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 408 --> 453
-    line [411, 417, 425, 428, 431, 432, 433, 434, 436, 437, 438, 439, 442, 444, 445, 446, 449, 450]
+    title "microsoft/quicksand 星数(近 19 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 407 --> 455
+    line [411, 417, 425, 428, 431, 432, 433, 434, 436, 437, 438, 439, 442, 444, 445, 446, 449, 450, 451]
 ```
 
-2026-11-14 411 → 2026-12-13 450（+39）
+2026-11-15 411 → 2026-12-14 451（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `bdcd306cc221` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `abf9e9f96dcc` · [字段定义](../../DATASET.md)*

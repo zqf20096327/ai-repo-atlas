@@ -1,10 +1,10 @@
 # rohitg00/agentmemory
 
-⭐ 30,886 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev/docs) · 个人维护 · 中文 README
+⭐ 30,901 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护 · 中文 README
 
-**为 AI 编码代理提供跨会话持久记忆的本地服务器**
+**给 AI 编码 agent 提供跨会话持久记忆的本地服务器**
 
-agentmemory 通过 hooks、MCP 与 REST API 捕获编码代理的会话事件，将决策与修复记录存储为可检索记忆，并提供关键词搜索（默认 BM25、无需 API key）与可选的本地/远程嵌入语义搜索。单个本地记忆服务器可被多个代理共享，提供 54 个 MCP 工具、12 个自动 hooks、live viewer 查看器与离线回放。运行需 Node.js 20+；本地推理嵌入模型首次请求时下载。
+在编码 agent 与模型之间增加一层记忆基础设施：通过 hooks、MCP 与 REST API 捕获会话事件，存储决策与修复记录，供后续会话经 BM25 或嵌入检索召回。提供 54 个 MCP 工具、12 个自动 hooks、本地 viewer 查看与编辑记忆，数据默认存于本机文件，无需外部数据库。Node.js 20+ 运行，经 npx 安装配置；语义检索需配置嵌入 provider 或启用本地嵌入模型。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ agentmemory 通过 hooks、MCP 与 REST API 捕获编码代理的会话事件，
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,17 +27,16 @@ agentmemory 通过 hooks、MCP 与 REST API 捕获编码代理的会话事件，
 
 ## 能力要点
 
-- 54 个 MCP 工具与 12 个自动 hooks，支持任意 MCP/HTTP 客户端接入
-- 无 API key 的 BM25 关键词检索，可选本地嵌入（Xenova/all-MiniLM-L6-v2）实现语义搜索
-- 一个本地记忆服务器跨多个代理共享记忆，带 live viewer 检查/编辑/导出
-- 提供 Docker Sandboxes kit 与数据目录/多实例配置
+- 54 个 MCP 工具与 12 个自动 hooks，支持 25+ 编码 agent 接入
+- 无 API key 的 BM25 关键词召回，本地嵌入可选语义搜索
+- Rust 引擎 + 多语言 worker 架构，REST API 支持任意 HTTP 客户端
+- 本地 viewer 检查、编辑、导出与删除记忆
 
 ## 适用场景
 
-- 让编码代理跨会话记住项目历史与经验教训
-- 在 Claude Code、Cursor、Codex CLI 等工具间共享同一份记忆
-- 离线/无 API key 环境下检索代理会话内容
-- 通过 viewer 审查并管理代理保存的记忆
+- 让 Claude Code、Cursor 等工具共享同一份项目记忆
+- 新会话自动召回历史决策与经验教训
+- 离线环境下不依赖模型 API 做关键词记忆检索
 
 ## 场景标签
 
@@ -46,21 +45,21 @@ agentmemory 通过 hooks、MCP 与 REST API 捕获编码代理的会话事件，
 ## 证据(README 行号)
 
 > L5:  Persistent memory for Claude Code, GitHub Copilot CLI, Cursor, Gemini CLI, Codex CLI, Hermes, OpenClaw, pi, Oh My P
-> L74: AgentMemory captures coding sessions, makes decisions and fixes searchable, and lets your agents recall them later.
-> L145: agentmemory works with any agent that supports hooks, MCP, or REST API. All agents share the same memory server.
+> L75: AgentMemory captures coding sessions, makes decisions and fixes searchable, and lets your agents recall them later.
+> L148: agentmemory works with any agent that supports hooks, MCP, or REST API. All agents share the same memory server.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rohitg00/agentmemory 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 30308 --> 30938
-    line [30360, 30381, 30407, 30428, 30452, 30469, 30499, 30519, 30535, 30550, 30588, 30610, 30635, 30652, 30672, 30700, 30732, 30753, 30763, 30774, 30794, 30812, 30851, 30871, 30886]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 30329 --> 30953
+    line [30381, 30407, 30428, 30452, 30469, 30499, 30519, 30535, 30550, 30588, 30610, 30635, 30652, 30672, 30700, 30732, 30753, 30763, 30774, 30794, 30812, 30851, 30871, 30886, 30901]
 ```
 
-2026-11-14 30,360 → 2026-12-13 30,886（+526）
+2026-11-15 30,381 → 2026-12-14 30,901（+520）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `3f9438c2e452` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `fec5cbbb64fb` · [字段定义](../../DATASET.md)*

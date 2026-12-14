@@ -42,6 +42,18 @@
 > L19: |🧩 Autonomous Tasks|High-level planning for complex multi-step goals via agent mode|
 > L89: |**Microphone**|Required for voice interaction|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hasan8123/Mark-XLVII 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a6f80b6051b4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # vibeeval/deslop
 
-⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vibeeval/deslop) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vibeeval/deslop) · 个人维护
 
 **给 AI 生成文本做两遍改写的 agent 技能，5 个 Python 校验把关**
 
@@ -40,6 +40,18 @@
 
 > L8: **deslop** is an open-source **AI text humanizer and anti-slop agent skill** that rewrites AI-sounding prose using a
 > L10: > **Honest scope:** `deslop` edits for human readers and factual accuracy. It is **not** an AI-detector bypass tool
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vibeeval/deslop 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 14
+    line [7, 13]
+```
+
+2026-12-13 7 → 2026-12-14 13（+6）
 
 
 ---

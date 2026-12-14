@@ -1,6 +1,6 @@
 # georgevibing/conch-agent
 
-⭐ 67 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/georgevibing/conch-agent) · [官网](https://conchagent.com) · 个人维护
+⭐ 67 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/georgevibing/conch-agent) · [官网](https://conchagent.com) · 个人维护
 
 **自托管个人 AI 助手：在一个应用接入你已有的各模型订阅**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georgevibing/conch-agent 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-22", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-22", "2026-12-10", "2026-12-14"]
     y-axis "stars" 64 --> 70
     line [69, 65, 66, 67, 67]
 ```
 
-2026-11-14 69 → 2026-12-13 67（-2）
+2026-11-15 69 → 2026-12-14 67（-2）
 
 
 ---

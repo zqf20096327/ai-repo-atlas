@@ -1,6 +1,6 @@
 # Students-of-Local/smoothstone
 
-⭐ 88 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Students-of-Local/smoothstone) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让本地小模型生成可打印 3D 零件的技能与 CLI**
 
@@ -11,7 +11,7 @@ smoothstone 由技能（skill）与命令行工具 stone 组成：小模型不�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # PixelCookie-zyf/TAAC-2026-SeRankMixer
 
-⭐ 50 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/PixelCookie-zyf/TAAC-2026-SeRankMixer) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/PixelCookie-zyf/TAAC-2026-SeRankMixer) · 组织维护
 
 **TAAC 2026 腾讯 UNI-REC 赛道单模型 pCVR 排序网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PixelCookie-zyf/TAAC-2026-SeRankMixer 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 44 --> 51
-    line [45, 46, 47, 48, 49, 50, 50]
+    line [45, 46, 47, 48, 49, 50, 49]
 ```
 
-2026-11-14 45 → 2026-12-13 50（+5）
+2026-11-15 45 → 2026-12-14 49（+4）
 
 
 ---

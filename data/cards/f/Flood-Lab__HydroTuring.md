@@ -45,13 +45,13 @@ HydroTuring 是一个面向 AI 水文模型的物理守恒基准：任何模型�
 
 ```mermaid
 xychart-beta
-    title "Flood-Lab/HydroTuring 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "Flood-Lab/HydroTuring 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-14 40 → 2026-12-13 41（+1）
+2026-11-15 41 → 2026-12-14 41（+0）
 
 
 ---

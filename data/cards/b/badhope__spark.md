@@ -1,6 +1,6 @@
 # badhope/spark
 
-⭐ 39 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
+⭐ 39 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
 
 **自托管的本地编程 agent：对话驱动读写代码，可审批回滚**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "badhope/spark 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-14"]
     y-axis "stars" 29 --> 40
     line [31, 30, 38, 39, 39]
 ```
 
-2026-11-14 31 → 2026-12-13 39（+8）
+2026-11-15 31 → 2026-12-14 39（+8）
 
 
 ---

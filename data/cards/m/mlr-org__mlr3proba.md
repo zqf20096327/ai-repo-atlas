@@ -1,6 +1,6 @@
 # mlr-org/mlr3proba
 
-⭐ 151 · R · LGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/mlr-org/mlr3proba) · [官网](https://mlr3proba.mlr-org.com/) · 组织维护
+⭐ 152 · R · LGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/mlr-org/mlr3proba) · [官网](https://mlr3proba.mlr-org.com/) · 组织维护
 
 **面向 mlr3 的概率学习 R 包：生存分析、密度估计与概率回归**
 
@@ -45,12 +45,12 @@ mlr3 生态系统中的机器学习工具包，提供三类概率学习能力：
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3proba 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 150 --> 152
-    line [151, 151]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 150 --> 153
+    line [151, 152]
 ```
 
-2026-11-14 151 → 2026-12-13 151（+0）
+2026-11-15 151 → 2026-12-14 152（+1）
 
 
 ---

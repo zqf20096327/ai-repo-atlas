@@ -1,6 +1,6 @@
 # reliefeai/browser-relay
 
-⭐ 137 · JavaScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/reliefeai/browser-relay) · [官网](https://www.npmjs.com/package/@linsoai/browser-relay) · 组织维护 · 中文 README
+⭐ 138 · JavaScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/reliefeai/browser-relay) · [官网](https://www.npmjs.com/package/@linsoai/browser-relay) · 组织维护 · 中文 README
 
 **让 AI agent 共享你已登录 Chrome 的 Skill+CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "reliefeai/browser-relay 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-13"]
+    title "reliefeai/browser-relay 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-13", "2026-12-14"]
     y-axis "stars" 136 --> 140
-    line [139, 138, 137]
+    line [139, 138, 137, 138]
 ```
 
-2026-11-14 139 → 2026-12-13 137（-2）
+2026-11-15 139 → 2026-12-14 138（-1）
 
 
 ---

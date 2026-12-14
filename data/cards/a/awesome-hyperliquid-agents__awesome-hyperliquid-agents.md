@@ -40,6 +40,18 @@
 > L3: A curated list of what an AI agent can use to research, simulate and trade on Hyperliquid: agents, connectors and pl
 > L9: Last reviewed: 2026-12-08. 105 entries. The list is reviewed weekly.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awesome-hyperliquid-agents/awesome-hyperliquid-agents 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `bce97a1a3192` · [字段定义](../../DATASET.md)*

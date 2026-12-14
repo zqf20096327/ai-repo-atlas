@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-BeeLLama-Low
 
-⭐ 33 · Cuda · 推送 2026-12-06 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行 Inkling/Qwen 模型的推理运行时，RTX 30/40/50 适用**
 

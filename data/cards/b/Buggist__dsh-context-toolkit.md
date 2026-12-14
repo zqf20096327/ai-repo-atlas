@@ -1,6 +1,6 @@
 # Buggist/dsh-context-toolkit
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Buggist/dsh-context-toolkit) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Buggist/dsh-context-toolkit) · 个人维护 · 中文 README
 
 **DSH 插件组合包：让 agent 自主管理上下文水位与折叠**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Buggist/dsh-context-toolkit 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-06 3 → 2026-12-13 4（+1）
+2026-12-06 3 → 2026-12-14 5（+2）
 
 
 ---

@@ -42,6 +42,18 @@ Altype 是一个以 fcitx5 模块形式运行的行内文本助手：在任意�
 > L124: For example, I press =Alt+/=, pick *Rewrite* to ask an AI to check my text and
 > L128: *Ready to use, and you can change all of it.* It comes with =Alt+/= (plugin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cycatz/Altype 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `063ba521a810` · [字段定义](../../DATASET.md)*

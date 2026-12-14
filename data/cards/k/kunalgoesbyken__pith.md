@@ -1,6 +1,6 @@
 # kunalgoesbyken/pith
 
-⭐ 24 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/kunalgoesbyken/pith) · [官网](https://pithtype.com) · 个人维护
+⭐ 27 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/kunalgoesbyken/pith) · [官网](https://pithtype.com) · 个人维护
 
 **Windows/Linux 全文本框本地离线自动补全工具，输入不出本机**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kunalgoesbyken/pith 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 16 --> 25
-    line [17, 22, 24]
+    title "kunalgoesbyken/pith 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 16 --> 28
+    line [17, 22, 24, 27]
 ```
 
-2026-12-10 17 → 2026-12-13 24（+7）
+2026-12-10 17 → 2026-12-14 27（+10）
 
 
 ---

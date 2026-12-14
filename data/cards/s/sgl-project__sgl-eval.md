@@ -46,12 +46,12 @@ sgl-eval 是一个 Python CLI 评测工具，用于对任意 OpenAI 兼容端点
 ```mermaid
 xychart-beta
     title "sgl-project/sgl-eval 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-14 23 → 2026-12-13 23（+0）
+2026-11-15 23 → 2026-12-14 23（+0）
 
 
 ---

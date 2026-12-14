@@ -1,10 +1,10 @@
 # CliMA/Oceananigans.jl
 
-⭐ 1,462 · Julia · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
+⭐ 1,462 · Julia · MIT · 推送 2026-12-12 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
 
-**海洋流体动力学 Julia 模拟库：在 CPU/GPU 上求解 Boussinesq 方程**
+**面向海洋流体模拟研究者的 Julia 有限体积求解器**
 
-Oceananigans.jl 是注册于 Julia 生态的有限体积法求解器包，用于在笛卡尔与球壳域上模拟非静压/静压 Boussinesq 方程，支持 CPU 与 Nvidia GPU（通过 CUDA.jl 切换）。安装方式为 Julia Pkg（需 Julia 1.10+），提供稳定版与开发版文档、示例脚本与教程、性能基准看板，并由 Climate Modeling Alliance 提供测试基础设施。社区驱动开发，采用 MIT 许可，附多篇关联论文与引用条目，其中包含机器学习增强的海洋边界层参数化（NORi）等工作。
+Oceananigans 是 Julia 编写的海洋流体动力学软件包，用有限体积法求解非静力与静力 Boussinesq 方程，支持笛卡尔与球壳域的不可压缩流动模拟，可在 CPU 与 GPU 上运行。提供 NonhydrostaticModel、HydrostaticFreeSurfaceModel 等模型，WENO 等平流格式，以及多种垂向混合参数化方案；社区由学术界与工业界贡献者共同维护，附带文档、教程、示例脚本与性能基准面板，采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Oceananigans.jl 是注册于 Julia 生态的有限体积法求解器包，用于
 
 ## 能力要点
 
-- 有限体积法求解非静压/静压 Boussinesq 方程（NonhydrostaticModel/HydrostaticFreeSurfaceModel）
-- 支持 CPU 与 CUDA Nvidia GPU，同一代码切换 CPU()/GPU() 即可
-- 提供 WENO 等平流格式与自动校准的 CATKE 垂直扩散参数化
-- 支持多 GPU Distributed 架构与可微分工作流（Enzyme.jl/Reactant.jl）
+- 有限体积法求解非静力/静力 Boussinesq 方程
+- 同一份代码通过 CPU()/GPU() 切换在 Nvidia GPU 上运行
+- 提供文档、教程、示例脚本与持续更新的性能基准
+- 支持可微分工作流（Enzyme.jl/Reactant.jl 相关论文描述）
 
 ## 适用场景
 
-- 海洋湍流与对流的大涡模拟实验
-- 海洋边界层混合参数化的训练与校准
-- 公里级分辨率全球海洋气候模拟
-- GPU 上运行地球物理流体动力学教学示例
+- 运行二维/三维湍流与海洋对流的数值模拟实验
+- 开展公里级全球海洋气候仿真研究
+- 教学与科研中演示地球流体动力学数值方法
 
 ## 场景标签
 
- · 领域:科学计算/气候与海洋模拟
+ · 领域:气候/海洋科学计算
 
 ## 证据(README 行号)
 
 > L44: Oceananigans is a fast, friendly, flexible software package for finite volume simulations of the nonhydrostatic
 > L86: But there's more: loading CUDA.jl (via `using CUDA`) and changing `CPU()` to `GPU()` makes this code run on a CUDA-
-> L146:  *This paper describes the development of NORi, a machine-learning-augmented parameterization for ocean boundary l
+> L144: * **Lee et al. (2026), "NORi: An ML-augmented ocean boundary layer parameterization".**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "CliMA/Oceananigans.jl 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13"]
+    title "CliMA/Oceananigans.jl 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 1451 --> 1463
-    line [1452, 1453, 1454, 1455, 1456, 1455, 1456, 1458, 1457, 1458, 1457, 1458, 1459, 1461, 1462]
+    line [1452, 1453, 1454, 1455, 1456, 1455, 1456, 1458, 1457, 1458, 1457, 1458, 1459, 1461, 1462, 1462]
 ```
 
-2026-11-14 1,452 → 2026-12-13 1,462（+10）
+2026-11-15 1,452 → 2026-12-14 1,462（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3770de382694` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `56eea01b5b39` · [字段定义](../../DATASET.md)*

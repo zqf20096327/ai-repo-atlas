@@ -1,6 +1,6 @@
 # born-ml/born
 
-⭐ 145 · Go · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/born-ml/born) · [官网](https://pkg.go.dev/github.com/born-ml/born) · 组织维护
+⭐ 144 · Go · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/born-ml/born) · [官网](https://pkg.go.dev/github.com/born-ml/born) · 组织维护
 
 **纯 Go 深度学习框架：单二进制训练与部署模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "born-ml/born 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-14"]
     y-axis "stars" 141 --> 146
-    line [142, 144, 143, 144, 145, 145]
+    line [142, 144, 143, 144, 145, 144]
 ```
 
-2026-11-14 142 → 2026-12-13 145（+3）
+2026-11-15 142 → 2026-12-14 144（+2）
 
 
 ---

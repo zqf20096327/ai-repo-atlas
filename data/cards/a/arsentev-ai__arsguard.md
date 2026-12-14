@@ -1,6 +1,6 @@
 # arsentev-ai/arsguard
 
-⭐ 7 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arsentev-ai/arsguard) · [官网](https://arsentev.ai/research/arsguard) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arsentev-ai/arsguard) · [官网](https://arsentev.ai/research/arsguard) · 个人维护
 
 **在 AI agent 读取前检测英/西/俄文本中提示注入的本地神经网络**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "arsentev-ai/arsguard 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-06 5 → 2026-12-13 7（+2）
+2026-12-06 5 → 2026-12-14 8（+3）
 
 
 ---

@@ -46,12 +46,12 @@ DevProof 是一个 Web 平台（Next.js 前端 + FastAPI 后端）：粘贴 GitH
 ```mermaid
 xychart-beta
     title "dhruv0206/DevProof 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-14 20 → 2026-12-13 20（+0）
+2026-11-15 20 → 2026-12-14 20（+0）
 
 
 ---

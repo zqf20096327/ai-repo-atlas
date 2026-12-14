@@ -1,6 +1,6 @@
 # healthlabstech/opencell
 
-⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/healthlabstech/opencell) · [官网](https://opencell.healthlabs.tech) · 组织维护
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/healthlabstech/opencell) · [官网](https://opencell.healthlabs.tech) · 组织维护
 
 **CellGemma 细胞模型的 3D 可视化界面：展示基因扰动预测结果**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "healthlabstech/opencell 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    title "healthlabstech/opencell 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-10 7 → 2026-12-13 8（+1）
+2026-12-10 7 → 2026-12-14 8（+1）
 
 
 ---

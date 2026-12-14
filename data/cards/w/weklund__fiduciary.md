@@ -1,6 +1,6 @@
 # weklund/fiduciary
 
-⭐ 12 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/weklund/fiduciary) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/weklund/fiduciary) · 个人维护
 
 **本地优先的个人财务顾问：Plaid+SQLite+LLM Agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weklund/fiduciary 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-25", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-25", "2026-12-14"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12, 12]
+    line [12, 13, 12, 13]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 13（+1）
 
 
 ---

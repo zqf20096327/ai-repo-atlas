@@ -41,6 +41,18 @@ Medium 上 AI Agents 系列文章的配套代码库，按部分组织为独立�
 > L25: `build-agent-from-scratch` is a tool-using agent written in plain Python, with no agent framework. The model reads 
 > L27: By default it runs on a local model through Ollama, so you don't need an API key. It can also use OpenAI models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vsingh9076/AI-Agents 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-13 37 → 2026-12-14 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ef0a6f510046` · [字段定义](../../DATASET.md)*

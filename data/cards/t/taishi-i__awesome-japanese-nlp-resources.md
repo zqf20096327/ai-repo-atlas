@@ -1,6 +1,6 @@
 # taishi-i/awesome-japanese-nlp-resources
 
-⭐ 1,038 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
+⭐ 1,038 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
 
 **日语 NLP 资源清单：收录 Python 库、LLM、词典、语料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taishi-i/awesome-japanese-nlp-resources 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 1029 --> 1039
     line [1031, 1030, 1031, 1032, 1033, 1034, 1036, 1037, 1038, 1038]
 ```
 
-2026-11-14 1,031 → 2026-12-13 1,038（+7）
+2026-11-15 1,031 → 2026-12-14 1,038（+7）
 
 
 ---

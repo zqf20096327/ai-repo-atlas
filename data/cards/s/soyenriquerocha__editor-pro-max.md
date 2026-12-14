@@ -1,6 +1,6 @@
 # soyenriquerocha/editor-pro-max
 
-⭐ 324 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/editor-pro-max) · [官网](https://www.tododeia.com) · 个人维护
+⭐ 325 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/editor-pro-max) · [官网](https://www.tododeia.com) · 个人维护
 
 **用自然语言驱动 Claude Code 生成与剪辑视频的 Remotion 工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/editor-pro-max 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 323 --> 325
-    line [324, 324]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 323 --> 326
+    line [324, 325]
 ```
 
-2026-12-12 324 → 2026-12-13 324（+0）
+2026-12-12 324 → 2026-12-14 325（+1）
 
 
 ---

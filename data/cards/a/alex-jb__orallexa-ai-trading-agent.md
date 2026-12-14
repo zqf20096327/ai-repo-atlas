@@ -1,6 +1,6 @@
 # alex-jb/orallexa-ai-trading-agent
 
-⭐ 74 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alex-jb/orallexa-ai-trading-agent) · [官网](https://orallexa-ui.vercel.app) · 个人维护 · 中文 README
+⭐ 75 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alex-jb/orallexa-ai-trading-agent) · [官网](https://orallexa-ui.vercel.app) · 个人维护 · 中文 README
 
 **多智能体 AI 交易决策系统：8 源信号融合与辩论式分析，仅纸面交易**
 
@@ -44,13 +44,13 @@ Orallexa 是一个基于 Python + Next.js 的多智能体股票分析系统：9-
 
 ```mermaid
 xychart-beta
-    title "alex-jb/orallexa-ai-trading-agent 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 74]
+    title "alex-jb/orallexa-ai-trading-agent 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 71 --> 76
+    line [72, 73, 74, 75]
 ```
 
-2026-11-14 72 → 2026-12-13 74（+2）
+2026-11-15 72 → 2026-12-14 75（+3）
 
 
 ---

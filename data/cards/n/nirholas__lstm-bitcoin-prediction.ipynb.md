@@ -1,6 +1,6 @@
 # nirholas/lstm-bitcoin-prediction.ipynb
 
-⭐ 28 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb) · [官网](https://three.ws) · 个人维护
+⭐ 28 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb) · [官网](https://three.ws) · 个人维护
 
 **单文件 Jupyter 笔记本：训练 LSTM 预测比特币日收盘价**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nirholas/lstm-bitcoin-prediction.ipynb 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-14 28 → 2026-12-13 28（+0）
+2026-11-15 28 → 2026-12-14 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ivy-Chen1999/llm-wiki-kit
 
-⭐ 20 · Shell · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Ivy-Chen1999/llm-wiki-kit) · 个人维护
+⭐ 21 · Shell · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Ivy-Chen1999/llm-wiki-kit) · 个人维护
 
 **个人知识库工具包：20 个 agent 技能加 Obsidian 起始 vault**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ivy-Chen1999/llm-wiki-kit 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-14 20 → 2026-12-13 20（+0）
+2026-11-15 20 → 2026-12-14 21（+1）
 
 
 ---

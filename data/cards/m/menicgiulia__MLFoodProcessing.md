@@ -40,6 +40,18 @@
 > L11: **DOI**: https://doi.org/10.1101/2021.05.22.21257615
 > L16: alt text
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "menicgiulia/MLFoodProcessing 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-13 23 → 2026-12-14 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `680849004605` · [字段定义](../../DATASET.md)*

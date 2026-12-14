@@ -1,6 +1,6 @@
 # reunios2024/cortex-sentinel-trading-nexus
 
-⭐ 125 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/reunios2024/cortex-sentinel-trading-nexus) · 组织维护
+⭐ 125 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/reunios2024/cortex-sentinel-trading-nexus) · 组织维护
 
 **多源舆情融合引擎：六渠道信号聚合产出信念加权共识分**
 
@@ -46,12 +46,12 @@ SolaraX 从六个渠道（Polymarket、Kalshi、社交、链上治理投票、�
 ```mermaid
 xychart-beta
     title "reunios2024/cortex-sentinel-trading-nexus 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-11-14 125 → 2026-12-13 125（+0）
+2026-11-15 125 → 2026-12-14 125（+0）
 
 
 ---

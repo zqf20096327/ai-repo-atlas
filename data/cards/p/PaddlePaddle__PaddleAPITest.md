@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleAPITest
 
-⭐ 10 · Python · 推送 2026-12-11 · [GitHub](https://github.com/PaddlePaddle/PaddleAPITest) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 PaddlePaddle 开发者的 API 配置驱动测试框架**
 

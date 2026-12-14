@@ -1,6 +1,6 @@
 # velapulse/deep-code-review
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/velapulse/deep-code-review) · [官网](https://github.com/Luo-root/deep-code-review) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/velapulse/deep-code-review) · [官网](https://github.com/Luo-root/deep-code-review) · 个人维护 · 中文 README
 
 **给 AI Agent 用的证据驱动多维代码审查 skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "velapulse/deep-code-review 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 17 --> 28
-    line [18, 22, 26, 27, 27]
+    line [18, 22, 26, 27, 25]
 ```
 
-2026-12-05 18 → 2026-12-13 27（+9）
+2026-12-05 18 → 2026-12-14 25（+7）
 
 
 ---

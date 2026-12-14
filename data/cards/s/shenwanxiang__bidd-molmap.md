@@ -45,13 +45,13 @@ MolMap 将分子结构经特征提取（描述符/指纹）、成对距离计算
 
 ```mermaid
 xychart-beta
-    title "shenwanxiang/bidd-molmap 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "shenwanxiang/bidd-molmap 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 145 --> 148
-    line [146, 147]
+    line [146, 147, 147]
 ```
 
-2026-11-14 146 → 2026-12-13 147（+1）
+2026-11-15 146 → 2026-12-14 147（+1）
 
 
 ---

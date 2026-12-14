@@ -1,6 +1,6 @@
 # akshinmrv/Voxa
 
-⭐ 27 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 个人维护
 
 **单文件 Python CLI：将视频配音到另一语言且保持同步**
 
@@ -46,12 +46,12 @@ Voxa 是一个 Python 单文件 CLI 工具，对视频执行转录→翻译→�
 ```mermaid
 xychart-beta
     title "akshinmrv/Voxa 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-14"]
     y-axis "stars" 19 --> 28
     line [20, 22, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-14 20 → 2026-12-13 27（+7）
+2026-11-15 20 → 2026-12-14 27（+7）
 
 
 ---

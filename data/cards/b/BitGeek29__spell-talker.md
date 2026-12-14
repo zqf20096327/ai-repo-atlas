@@ -40,6 +40,18 @@ spell-talker 是一个面向推理与任务理解的轻量语言模型项目，R
 > L2: Training and inference pipeline for spell-talker, a lightweight language model for reasoning and task comprehension
 > L45: ### Spell-Talker 117M-A67M (MoE)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BitGeek29/spell-talker 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `47ad5b9ab776` · [字段定义](../../DATASET.md)*

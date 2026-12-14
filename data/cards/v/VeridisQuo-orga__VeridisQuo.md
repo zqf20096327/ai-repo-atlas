@@ -1,6 +1,6 @@
 # VeridisQuo-orga/VeridisQuo
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/VeridisQuo-orga/VeridisQuo) · [官网](https://huggingface.co/spaces/Gazeux33/veridisquo-deepfake-detection) · 组织维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/VeridisQuo-orga/VeridisQuo) · [官网](https://huggingface.co/spaces/Gazeux33/veridisquo-deepfake-detection) · 组织维护
 
 **检测深伪视频并标注篡改区域的可解释深度学习模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VeridisQuo-orga/VeridisQuo 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-14 67 → 2026-12-13 67（+0）
+2026-11-15 67 → 2026-12-14 68（+1）
 
 
 ---

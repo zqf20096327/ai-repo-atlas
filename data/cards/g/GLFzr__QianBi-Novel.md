@@ -1,6 +1,6 @@
 # GLFzr/QianBi-Novel
 
-⭐ 54 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/GLFzr/QianBi-Novel) · [官网](https://github.com/GLFzr/QianBi-Novel/releases/latest) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/GLFzr/QianBi-Novel) · [官网](https://github.com/GLFzr/QianBi-Novel/releases/latest) · 个人维护 · 中文 README
 
 **给网文作者的长篇 AI 共写桌面应用：设定不崩、引证可验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GLFzr/QianBi-Novel 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 54, 54]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 50 --> 56
+    line [51, 52, 54, 55]
 ```
 
-2026-11-14 51 → 2026-12-13 54（+3）
+2026-11-15 51 → 2026-12-14 55（+4）
 
 
 ---

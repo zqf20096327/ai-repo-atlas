@@ -1,6 +1,6 @@
 # RapidSailorFreeze/studsmith
 
-⭐ 96 · 推送 2026-11-13 · [GitHub](https://github.com/RapidSailorFreeze/studsmith) · 个人维护 · 中文 README
+⭐ 97 · 推送 2026-11-13 · [GitHub](https://github.com/RapidSailorFreeze/studsmith) · 个人维护 · 中文 README
 
 **Windows 端 Roblox Studio AI 智能体，用自然语言写 Luau 代码**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RapidSailorFreeze/studsmith 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 94 --> 97
-    line [95, 96, 96]
+    title "RapidSailorFreeze/studsmith 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 95 --> 98
+    line [96, 97]
 ```
 
-2026-11-14 95 → 2026-12-13 96（+1）
+2026-11-15 96 → 2026-12-14 97（+1）
 
 
 ---

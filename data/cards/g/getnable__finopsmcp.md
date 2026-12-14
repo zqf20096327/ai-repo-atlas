@@ -1,6 +1,6 @@
 # getnable/finopsmcp
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/getnable/finopsmcp) · [官网](https://getnable.com) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/getnable/finopsmcp) · [官网](https://getnable.com) · 组织维护
 
 **本地 FinOps 工具：在 AI 代理执行云命令前定价与拦截**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "getnable/finopsmcp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-14 20 → 2026-12-13 20（+0）
+2026-11-15 20 → 2026-12-14 20（+0）
 
 
 ---

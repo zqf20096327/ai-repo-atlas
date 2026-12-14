@@ -1,6 +1,6 @@
 # jiayuqi7813/crack-open-models-dgx-spark
 
-⭐ 75 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/jiayuqi7813/crack-open-models-dgx-spark) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/jiayuqi7813/crack-open-models-dgx-spark) · 个人维护
 
 **在双 DGX Spark 上做开源模型行为干预的 Codex 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jiayuqi7813/crack-open-models-dgx-spark 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 72 --> 76
-    line [73, 75, 75]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 72 --> 77
+    line [73, 75, 76]
 ```
 
-2026-11-14 73 → 2026-12-13 75（+2）
+2026-11-15 73 → 2026-12-14 76（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # fabricioctelles/jump-skills
 
-⭐ 34 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fabricioctelles/jump-skills) · [官网](https://jumpskills.ninja) · 个人维护
+⭐ 35 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fabricioctelles/jump-skills) · [官网](https://jumpskills.ninja) · 个人维护
 
 **为 AI 编码 agent 提供按任务路由到专项技能的元技能库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fabricioctelles/jump-skills 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-14 32 → 2026-12-13 34（+2）
+2026-11-15 32 → 2026-12-14 35（+3）
 
 
 ---

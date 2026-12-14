@@ -1,6 +1,6 @@
 # awslabs/AutoHelix
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/awslabs/AutoHelix) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/awslabs/AutoHelix) · 组织维护
 
 **用协议文件驱动 coding agent 自动迭代优化代码的框架**
 
@@ -45,12 +45,12 @@ AutoHelix 以一个协议配置文件定义目标、可修改范围、通过门�
 ```mermaid
 xychart-beta
     title "awslabs/AutoHelix 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 34 --> 40
-    line [35, 36, 37, 38, 39, 39]
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 34 --> 41
+    line [35, 36, 37, 38, 39, 40]
 ```
 
-2026-11-14 35 → 2026-12-13 39（+4）
+2026-11-15 35 → 2026-12-14 40（+5）
 
 
 ---

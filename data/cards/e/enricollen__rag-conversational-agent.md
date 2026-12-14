@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "enricollen/rag-conversational-agent 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-14 49 → 2026-12-13 49（+0）
+2026-11-15 49 → 2026-12-14 49（+0）
 
 
 ---

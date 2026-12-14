@@ -1,6 +1,6 @@
 # medali047/uncensored-ai-api
 
-⭐ 30 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/medali047/uncensored-ai-api) · [官网](https://apixoai.online/?src=gh-one) · 组织维护
+⭐ 32 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/medali047/uncensored-ai-api) · [官网](https://apixoai.online/?src=gh-one) · 组织维护
 
 **一个 key 调用无审查/去除审查模型与主流模型的付费 API 服务**
 
@@ -46,12 +46,12 @@ Apixo 是一个 LLM API 聚合服务：通过单一 key 提供兼容 OpenAI（/v
 ```mermaid
 xychart-beta
     title "medali047/uncensored-ai-api 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 4 --> 32
-    line [6, 10, 13, 18, 19, 20, 23, 25, 30, 30]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 4 --> 34
+    line [6, 10, 13, 18, 19, 20, 23, 25, 30, 32]
 ```
 
-2026-11-30 6 → 2026-12-13 30（+24）
+2026-11-30 6 → 2026-12-14 32（+26）
 
 
 ---

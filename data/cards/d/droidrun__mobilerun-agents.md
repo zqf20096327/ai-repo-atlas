@@ -41,6 +41,18 @@
 > L3: Run model-guided tasks and guarded macro replay on Mobilerun devices.
 > L18: This version pairs with `mobilerun==1.0.0`, `mobilerun-core==2.0.0`, and `mobilerun-sdk==6.4.0`. Pass a core `Async
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "droidrun/mobilerun-agents 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 484 --> 486
+    line [485, 485]
+```
+
+2026-12-13 485 → 2026-12-14 485（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `de6592e5332d` · [字段定义](../../DATASET.md)*

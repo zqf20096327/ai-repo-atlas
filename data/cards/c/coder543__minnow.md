@@ -46,12 +46,12 @@ Minnow 是用 Rust 编写的 LLaDA2.2-mini 与 LLaDA2.2-flash 推理服务器，
 ```mermaid
 xychart-beta
     title "coder543/minnow 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

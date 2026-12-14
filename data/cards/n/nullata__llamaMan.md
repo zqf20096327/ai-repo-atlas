@@ -1,6 +1,6 @@
 # nullata/llamaMan
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护 · 中文 README
 
 **浏览器 UI 管理/集群化多个 llama.cpp server 实例并代理 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nullata/llamaMan 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-13"]
+    title "nullata/llamaMan 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 19, 20]
+    line [15, 16, 17, 18, 19, 20, 20]
 ```
 
-2026-11-14 15 → 2026-12-13 20（+5）
+2026-11-15 15 → 2026-12-14 20（+5）
 
 
 ---

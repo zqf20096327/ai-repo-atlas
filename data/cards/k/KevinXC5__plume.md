@@ -1,6 +1,6 @@
 # KevinXC5/plume
 
-⭐ 4 · Go · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
+⭐ 5 · Go · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
 
 **给需要多邮箱管理的用户一款轻量原生桌面邮件客户端**
 
@@ -39,6 +39,18 @@
 
 > L7: 基于 Go 与 MyGo 构建的原生桌面邮件客户端，支持 macOS 与 Windows。
 > L60: - **AI 助手**：内置 DeepSeek、OpenAI、通义千问、智谱 GLM、硅基流动、Moonshot Kimi、OpenRouter、Ollama 本地模型及自定义 OpenAI 兼容接口；设置页分为「模型供应商」与「
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KevinXC5/plume 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-13 4 → 2026-12-14 5（+1）
 
 
 ---

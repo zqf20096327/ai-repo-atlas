@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CjBloodZ/sd-webui-creative-prompt-enhancer 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-12", "2026-12-13"]
+    title "CjBloodZ/sd-webui-creative-prompt-enhancer 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-12-03 3 → 2026-12-13 6（+3）
+2026-12-03 3 → 2026-12-14 6（+3）
 
 
 ---

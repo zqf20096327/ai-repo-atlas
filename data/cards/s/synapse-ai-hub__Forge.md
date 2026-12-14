@@ -1,6 +1,6 @@
 # synapse-ai-hub/Forge
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/synapse-ai-hub/Forge) · [官网](https://www.synapseaihub.com.ar) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/synapse-ai-hub/Forge) · [官网](https://www.synapseaihub.com.ar) · 组织维护
 
 **构建、编排并分发 AI agent 应用的开源 Python 框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "synapse-ai-hub/Forge 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-14 11 → 2026-12-13 13（+2）
+2026-11-15 11 → 2026-12-14 14（+3）
 
 
 ---

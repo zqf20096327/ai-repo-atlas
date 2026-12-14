@@ -1,6 +1,6 @@
 # goldener-data/goldener
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/goldener-data/goldener) · [官网](https://www.goldener.ai/) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/goldener-data/goldener) · [官网](https://www.goldener.ai/) · 组织维护
 
 **面向 AI 全生命周期的数据编排 Python 库**
 
@@ -46,12 +46,12 @@ Apache 2 许可的开源 Python 库，基于预训练/基础模型提取的嵌�
 ```mermaid
 xychart-beta
     title "goldener-data/goldener 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-14"]
     y-axis "stars" 17 --> 21
     line [19, 20, 18, 19, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

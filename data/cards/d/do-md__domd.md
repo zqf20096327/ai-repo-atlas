@@ -1,10 +1,10 @@
 # do-md/domd
 
-⭐ 595 · TypeScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 组织维护 · 中文 README
+⭐ 595 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 个人维护 · 中文 README
 
-**面向 AI 流式输出与大型文件的 Markdown 所见即所得编辑器**
+**面向 AI 流式输出与人工编辑的 React Markdown 所见即所得编辑器**
 
-DOMD 提供一个 30+ KB 的 Markdown 原生所见即所得编辑内核（@do-md/core-react），并将内核封装为本地优先的编辑器产品：覆盖 macOS 原生应用（含 Quick Look 预览）、Web 编辑器和面向 agent 的 CLI。内核支持逐块摄入 AI 流式 Markdown 输出并实时渲染、段落内无冲突离线合并（可选 Yjs CRDT 适配器）、多编辑器实时同步与远程光标、可扩展行内语法并绑定 React 组件。运行时依赖仅 React 与 Immer；Windows 原生构建目前不支持。
+DOMD 包含两层：一是自研的 Markdown-native 编辑内核 @do-md/core-react（Brotli 压缩后约 30+ KB，仅依赖 React 与 Immer），支持流式 AI 输出的逐块渲染、段内无冲突离线合并（可选 Yjs CRDT 适配器）、多编辑器实时同步与远程光标、可绑定 React 组件的可扩展行内语法；二是打包内核而成的本地优先编辑器产品，提供 macOS 原生应用（Quick Look 预览）、Web 版与面向 agent 的 domd-cli。Windows 原生构建当前不支持；内核为 GPL-3.0 附加例外，商业许可需联系作者。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ DOMD 提供一个 30+ KB 的 Markdown 原生所见即所得编辑内核（@do-md
 
 ## 能力要点
 
-- 逐块摄入 AI 流式 Markdown，半开语法渲染中流保持正确
-- 段落内无冲突离线合并，提供可选 Yjs CRDT 插件
-- 行内语法为一等扩展点，可绑定 React 组件为活动 UI
-- domd-cli 支持打开窗口、流式写入文档与改写选区
+- 流式渲染：逐块摄取 AI 输出的 Markdown，半开放表格/列表中途正确渲染
+- 段内无冲突离线合并与实时多编辑器同步（可选 Yjs 插件）
+- 行内语法为一等扩展点，可绑定 React 组件成为活 UI
+- 提供 macOS 原生应用、Web 编辑器与 agent 可调用的 domd-cli
 
 ## 适用场景
 
-- 为 AI 对话/生成界面提供渲染 Markdown 流的编辑区
-- 在低配置设备上打开并编辑 1 MB 级 Markdown 文档
-- 多设备离线编辑同一文档后合并且不丢改动
-- 让 agent 通过 CLI 将输出写入本地文档窗口
+- 为 AI 聊天/写作界面嵌入流式渲染的 Markdown 输入与展示
+- 在离线多设备场景下编辑并合并同一篇大型 Markdown 文档
+- 让本地 agent 通过 CLI 将内容流式写入并改写文档选区
+- 在产品中定义高亮、提及、评论等自定义行内语法
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`聊天机器人` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: Built for fast human editing, huge Markdown files, live synchronization, and streaming AI output.
-> L85: AI models emit Markdown token by token, often splitting in the middle of syntax. The kernel ingests those streams c
-> L103: * **Large files:** a 5 KB note and a 1 MB document open at virtually the same perceptual speed, with full WYSIWYG 
+> L87: AI models emit Markdown token by token, often splitting in the middle of syntax. The kernel ingests those streams c
+> L108: * **Agent-friendly CLI:** `domd-cli` can open windows, stream content into a document, and rewrite selections, mak
+> L103: DOMD packages the kernel into a deliberately lean, local-first Markdown editor:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "do-md/domd 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 589 --> 596
-    line [590, 591, 592, 593, 594, 595, 595]
+    title "do-md/domd 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 590 --> 596
+    line [591, 592, 593, 594, 595, 595]
 ```
 
-2026-11-14 590 → 2026-12-13 595（+5）
+2026-11-15 591 → 2026-12-14 595（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a4eebb866876` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `b299300d103d` · [字段定义](../../DATASET.md)*

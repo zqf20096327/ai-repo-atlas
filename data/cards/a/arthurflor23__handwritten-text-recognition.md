@@ -1,6 +1,6 @@
 # arthurflor23/handwritten-text-recognition
 
-⭐ 310 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/arthurflor23/handwritten-text-recognition) · [官网](https://arthurflor23.medium.com/handwritten-text-synthesis-and-recognition-cf5bcf2aaeb8) · 个人维护
+⭐ 311 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/arthurflor23/handwritten-text-recognition) · [官网](https://arthurflor23.medium.com/handwritten-text-synthesis-and-recognition-cf5bcf2aaeb8) · 个人维护
 
 **给研究者的手写文本识别训练与推理工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arthurflor23/handwritten-text-recognition 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 306 --> 311
-    line [307, 308, 310, 310]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 306 --> 312
+    line [307, 308, 310, 311]
 ```
 
-2026-11-14 307 → 2026-12-13 310（+3）
+2026-11-15 307 → 2026-12-14 311（+4）
 
 
 ---

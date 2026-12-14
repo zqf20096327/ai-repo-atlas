@@ -1,6 +1,6 @@
 # gustavoeenriquez/MakerAi
 
-⭐ 220 · Pascal · MIT · 推送 2026-11-24 · [GitHub](https://github.com/gustavoeenriquez/MakerAi) · [官网](https://www.youtube.com/@cimamaker3945) · 个人维护
+⭐ 220 · Pascal · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gustavoeenriquez/MakerAi) · [官网](https://www.youtube.com/@cimamaker3945) · 个人维护
 
 **给 Delphi/Free Pascal 开发者构建 AI 应用的原生框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gustavoeenriquez/MakerAi 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-11-28", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-27", "2026-11-28", "2026-12-14"]
     y-axis "stars" 217 --> 221
     line [218, 219, 220, 220]
 ```
 
-2026-11-14 218 → 2026-12-13 220（+2）
+2026-11-15 218 → 2026-12-14 220（+2）
 
 
 ---

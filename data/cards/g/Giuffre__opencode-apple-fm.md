@@ -1,6 +1,6 @@
 # Giuffre/opencode-apple-fm
 
-⭐ 25 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Giuffre/opencode-apple-fm) · 个人维护
+⭐ 27 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Giuffre/opencode-apple-fm) · 个人维护
 
 **让 OpenCode 使用 macOS 内置 AFM 本地模型的适配插件**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Giuffre/opencode-apple-fm 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 13 --> 26
-    line [14, 23, 25, 25]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 13 --> 28
+    line [14, 23, 25, 27]
 ```
 
-2026-12-06 14 → 2026-12-13 25（+11）
+2026-12-06 14 → 2026-12-14 27（+13）
 
 
 ---

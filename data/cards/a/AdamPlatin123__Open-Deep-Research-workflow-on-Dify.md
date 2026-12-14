@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdamPlatin123/Open-Deep-Research-workflow-on-Dify 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-12", "2026-12-13"]
+    title "AdamPlatin123/Open-Deep-Research-workflow-on-Dify 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 320 --> 324
-    line [321, 322, 323, 322]
+    line [321, 322, 323, 322, 322]
 ```
 
-2026-11-14 321 → 2026-12-13 322（+1）
+2026-11-15 321 → 2026-12-14 322（+1）
 
 
 ---

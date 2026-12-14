@@ -1,10 +1,10 @@
 # electricsheephq/heartbeat2
 
-⭐ 172 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
+⭐ 237 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
 
-**让 Hermes agent 在消息间自主工作的唤醒/看护插件**
+**为 Hermes agent 提供定时唤醒、监视器与角色管理的插件**
 
-面向 Hermes agent 框架的插件，为 agent 提供消息间隔期间的主动工作机制：定时唤醒、确定性文件/进程/URL/事件看护器、长期角色（charter+notebook+rhythm）与自主支配时间，全部在每日轮次、消息数与支出预算内运行。调度状态存于 SQLite，重启后合并错过的触发；看护器条件满足前不消耗模型调用。通过 hermes plugins 命令安装，需 Hermes ≥0.21.6、Python ≥3.11，无需额外 API key。
+Hermes agent 的插件，为其在消息之间提供工作能力：一次性跟进、周期性检查、确定性文件/进程/URL/命令监视器，以及带章程与笔记本的常设角色。调度与声明持久化在 SQLite，无工作时模型不产生调用，设置每日轮次/消息/花费预算与静默时段。需 Hermes ≥ 0.21.6（桌面/TUI 需 0.23+）与 Python ≥ 3.11，经 hermes 插件命令安装，无额外 API key。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 确定性看护器在条件满足前不消耗模型调用
-- 调度与声明持久化于 SQLite，重启后错过的触发合并为一次
-- 每日轮次/消息/支出预算与静默时段控制
-- 34 个确定性场景的基准套件（bench/）
+- 确定性监视器在条件满足前不产生模型调用
+- SQLite 持久化调度，重启/休眠后错过的触发合并为一次
+- 每日轮次、消息、可选花费上限与静默时段预算控制
+- 34 个确定性场景的基准套件对比 naive heartbeat 行为
 
 ## 适用场景
 
-- 让 agent 盯 CI/构建日志，失败时主动发消息
-- 给 agent 分派长期职责如维护发布说明
-- 设置定时提醒与跟进检查
-- 限制 agent 的消息频率与模型开销
+- 让 agent 盯构建/测试日志，失败时主动在会话里报告
+- 让 agent 定时跟进事项（如发票是否已发）
+- 给 agent 分派常设职责（如每周整理发布说明）
+- 限制 agent 每日轮次与花费，避免消息轰炸
 
 ## 场景标签
 
- · 领域:AI Agent 基础设施/插件
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: **Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message c
 > L16: hermes plugins install electricsheephq/heartbeat2 --enable
 > L19: It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platfor
-> L44: - **Same conversation, same model.** Every wake is a turn in the chat it belongs to, on that chat's own model. Ther
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "electricsheephq/heartbeat2 星数(近 17 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 187
-    line [15, 16, 17, 19, 20, 22, 23, 25, 26, 27, 29, 172, 171, 170, 171, 172, 172]
+    title "electricsheephq/heartbeat2 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 0 --> 259
+    line [16, 17, 19, 20, 22, 23, 25, 26, 27, 29, 172, 171, 170, 171, 172, 237]
 ```
 
-2026-11-14 15 → 2026-12-13 172（+157）
+2026-11-15 16 → 2026-12-14 237（+221）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3c9db8a3e06e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `5e9773213351` · [字段定义](../../DATASET.md)*

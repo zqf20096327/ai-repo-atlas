@@ -1,6 +1,6 @@
 # kristofermeyer9-cloud/huggingface-pro-inference-pay
 
-⭐ 129 · 推送 2026-11-04 · [GitHub](https://github.com/kristofermeyer9-cloud/huggingface-pro-inference-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 127 · 推送 2026-11-04 · [GitHub](https://github.com/kristofermeyer9-cloud/huggingface-pro-inference-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡支付 HF 推理端点费用的指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kristofermeyer9-cloud/huggingface-pro-inference-pay 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 56 --> 136
-    line [65, 62, 69, 89, 111, 114, 116, 118, 125, 130, 129, 129]
+    line [65, 62, 69, 89, 111, 114, 116, 118, 125, 130, 129, 127]
 ```
 
-2026-11-14 65 → 2026-12-13 129（+64）
+2026-11-15 65 → 2026-12-14 127（+62）
 
 
 ---

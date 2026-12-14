@@ -1,6 +1,6 @@
 # satellite-image-deep-learning/model-training-and-deployment
 
-⭐ 75 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/satellite-image-deep-learning/model-training-and-deployment) · 个人维护
+⭐ 75 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/satellite-image-deep-learning/model-training-and-deployment) · 个人维护
 
 **遥感影像深度学习训练与部署的资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "satellite-image-deep-learning/model-training-and-deployment 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-14 74 → 2026-12-13 75（+1）
+2026-11-15 74 → 2026-12-14 75（+1）
 
 
 ---

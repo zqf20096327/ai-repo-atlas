@@ -44,13 +44,13 @@ cplint 是基于 SWI-Prolog 的概率逻辑程序套件，提供推理与学习�
 
 ```mermaid
 xychart-beta
-    title "friguzzi/cplint 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    title "friguzzi/cplint 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-11-14 88 → 2026-12-13 89（+1）
+2026-11-15 89 → 2026-12-14 89（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZenHG/ComfyUI-H3-Latent-Relay
 
-⭐ 50 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/ZenHG/ComfyUI-H3-Latent-Relay) · [官网](https://registry.comfy.org/nodes/h3-latent-relay) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/ZenHG/ComfyUI-H3-Latent-Relay) · [官网](https://registry.comfy.org/nodes/h3-latent-relay) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：用 latent 桥把 MiniMax-H3 多段视频拼成长片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ZenHG/ComfyUI-H3-Latent-Relay 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 43 --> 51
-    line [44, 45, 46, 47, 48, 49, 50, 50]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 43 --> 52
+    line [44, 45, 46, 47, 48, 49, 50, 51]
 ```
 
-2026-11-14 44 → 2026-12-13 50（+6）
+2026-11-15 44 → 2026-12-14 51（+7）
 
 
 ---

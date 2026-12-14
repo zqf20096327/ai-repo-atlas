@@ -1,6 +1,6 @@
 # JosephOIbrahim/Comfy-Cozy
 
-⭐ 23 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/JosephOIbrahim/Comfy-Cozy) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/JosephOIbrahim/Comfy-Cozy) · 个人维护
 
 **ComfyUI 的自然语言副驾驶：对话编辑/运行生图工作流，全部可撤销**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JosephOIbrahim/Comfy-Cozy 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-14"]
     y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    line [24, 23, 24]
 ```
 
-2026-11-14 24 → 2026-12-13 23（-1）
+2026-11-15 24 → 2026-12-14 24（+0）
 
 
 ---

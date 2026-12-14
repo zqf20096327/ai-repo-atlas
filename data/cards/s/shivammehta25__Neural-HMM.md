@@ -45,12 +45,12 @@ ICASSP 2022 论文 Neural HMMs are all you need (for high-quality attention-free
 ```mermaid
 xychart-beta
     title "shivammehta25/Neural-HMM 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 163 --> 165
     line [164, 164]
 ```
 
-2026-11-14 164 → 2026-12-13 164（+0）
+2026-11-15 164 → 2026-12-14 164（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # getdummie/dummie
 
-⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/getdummie/dummie) · [官网](https://dummie.dev) · 组织维护
+⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/getdummie/dummie) · [官网](https://dummie.dev) · 组织维护
 
 **自托管 microVM 沙箱：隔离运行不可信与 AI 生成代码**
 
@@ -39,6 +39,18 @@
 
 > L9:  Self-hosted microVM sandboxes for untrusted and AI-generated code.
 > L41:  OpenAI or Anthropic from inside a machine. The host adds the credential on
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getdummie/dummie 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-13 11 → 2026-12-14 11（+0）
 
 
 ---

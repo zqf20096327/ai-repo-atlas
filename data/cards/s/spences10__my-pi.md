@@ -1,6 +1,6 @@
 # spences10/my-pi
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/spences10/my-pi) · [官网](https://my-pi.dev) · 个人维护
+⭐ 147 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/spences10/my-pi) · [官网](https://my-pi.dev) · 个人维护
 
 **给 Pi 编码代理加扩展的开发者配置发行版**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "spences10/my-pi 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 138 --> 148
-    line [139, 140, 141, 144, 147, 147]
+    title "spences10/my-pi 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 139 --> 148
+    line [140, 141, 144, 147, 147]
 ```
 
-2026-11-14 139 → 2026-12-13 147（+8）
+2026-11-15 140 → 2026-12-14 147（+7）
 
 
 ---

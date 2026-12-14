@@ -45,12 +45,12 @@ MaIN.NET（Modular Artificial Intelligence Network）是发布在 NuGet 的 .NET
 ```mermaid
 xychart-beta
     title "mobitouchOS/MaIN.NET 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-02", "2026-12-14"]
     y-axis "stars" 198 --> 201
     line [200, 199, 200, 200]
 ```
 
-2026-11-14 200 → 2026-12-13 200（+0）
+2026-11-15 200 → 2026-12-14 200（+0）
 
 
 ---

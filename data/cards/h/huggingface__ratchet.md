@@ -1,6 +1,6 @@
 # huggingface/ratchet
 
-⭐ 773 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/ratchet) · 组织维护
+⭐ 774 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/ratchet) · 组织维护
 
 **浏览器/原生跨平台 ML 推理工具包，GPU 加速**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/ratchet 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 770 --> 774
-    line [771, 772, 773, 773]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 770 --> 775
+    line [771, 772, 773, 774]
 ```
 
-2026-11-14 771 → 2026-12-13 773（+2）
+2026-11-15 771 → 2026-12-14 774（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ohshinobad/HACKSEEK-DSH
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ohshinobad/HACKSEEK-DSH) · [官网](https://github.com/ohshinobad/HACKSEEK-DSH) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ohshinobad/HACKSEEK-DSH) · [官网](https://github.com/ohshinobad/HACKSEEK-DSH) · 个人维护 · 中文 README
 
 **本机运行的 AI 安全工程工作台，含技能库与漏洞知识**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ohshinobad/HACKSEEK-DSH 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "ohshinobad/HACKSEEK-DSH 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 29]
 ```
 
-2026-12-12 29 → 2026-12-13 30（+1）
+2026-12-12 29 → 2026-12-14 29（+0）
 
 
 ---

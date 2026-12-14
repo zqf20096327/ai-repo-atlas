@@ -1,6 +1,6 @@
 # Princeton-AI2-Lab/Avenir-Web
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/Princeton-AI2-Lab/Avenir-Web) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/Princeton-AI2-Lab/Avenir-Web) · 组织维护
 
 **多模态 Web Agent 框架：长程网页任务的可靠自主执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Princeton-AI2-Lab/Avenir-Web 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-14 32 → 2026-12-13 32（+0）
+2026-11-15 32 → 2026-12-14 33（+1）
 
 
 ---

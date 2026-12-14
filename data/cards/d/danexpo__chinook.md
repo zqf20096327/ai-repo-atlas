@@ -1,6 +1,6 @@
 # danexpo/chinook
 
-⭐ 15 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/danexpo/chinook) · 个人维护
+⭐ 16 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/danexpo/chinook) · 个人维护
 
 **面向 V100/RX 6900 XT 的投机解码 LLM 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "danexpo/chinook 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 3 --> 16
-    line [4, 10, 12, 14, 15]
+    title "danexpo/chinook 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 17
+    line [4, 10, 12, 14, 15, 16]
 ```
 
-2026-12-07 4 → 2026-12-13 15（+11）
+2026-12-07 4 → 2026-12-14 16（+12）
 
 
 ---

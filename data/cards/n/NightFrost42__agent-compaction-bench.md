@@ -41,6 +41,18 @@
 > L19: - **Fairness & Impartiality Commitment**: `agent-compaction-bench` is a neutral, model-agnostic, and plugin-agnosti
 > L59: For a read-only review of an existing run, use `node cli.mjs analyze --run-dir <run> --out-dir <outside-runs>`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NightFrost42/agent-compaction-bench 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `5254033432b2` · [字段定义](../../DATASET.md)*

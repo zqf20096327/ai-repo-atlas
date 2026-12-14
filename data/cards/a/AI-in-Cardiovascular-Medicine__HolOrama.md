@@ -1,6 +1,6 @@
 # AI-in-Cardiovascular-Medicine/HolOrama
 
-⭐ 22 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AI-in-Cardiovascular-Medicine/HolOrama) · [官网](https://holorama.readthedocs.io/en/latest/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AI-in-Cardiovascular-Medicine/HolOrama) · [官网](https://holorama.readthedocs.io/en/latest/) · 组织维护
 
 **心脏影像深度学习分割、修改与融合的图形界面平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-in-Cardiovascular-Medicine/HolOrama 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-13"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-14"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-14 21 → 2026-12-13 22（+1）
+2026-11-15 21 → 2026-12-14 23（+2）
 
 
 ---

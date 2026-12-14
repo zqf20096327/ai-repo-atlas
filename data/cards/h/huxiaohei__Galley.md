@@ -1,6 +1,6 @@
 # huxiaohei/Galley
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/huxiaohei/Galley) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/huxiaohei/Galley) · 个人维护 · 中文 README
 
 **给游戏美术的 AI 出图流水线：ComfyUI 节点 + 命令行 ga**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huxiaohei/Galley 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

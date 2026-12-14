@@ -1,6 +1,6 @@
 # chl-5g/QuantLLM
 
-⭐ 13 · Python · 推送 2026-09-21 · [GitHub](https://github.com/chl-5g/QuantLLM) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-09-21 · [GitHub](https://github.com/chl-5g/QuantLLM) · 个人维护 · 中文 README
 
 **基于微调 LLM 的 A 股量化多 Agent 交易研究系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chl-5g/QuantLLM 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 14（+1）
 
 
 ---

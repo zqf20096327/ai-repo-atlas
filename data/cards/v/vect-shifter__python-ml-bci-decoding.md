@@ -1,6 +1,6 @@
 # vect-shifter/python-ml-bci-decoding
 
-⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vect-shifter/python-ml-bci-decoding) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vect-shifter/python-ml-bci-decoding) · 个人维护
 
 **从零 Python 到 EEG 脑机接口解码的 43 讲 CPU 课程**
 
@@ -39,6 +39,18 @@
 
 > L11: **What this is.** A public course repository: 43 lectures in 7 phases, from the
 > L37: - Students and engineers who want to work on EEG/BCI research and do not know
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vect-shifter/python-ml-bci-decoding 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-13 5 → 2026-12-14 6（+1）
 
 
 ---

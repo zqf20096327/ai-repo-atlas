@@ -44,12 +44,12 @@ CHI 2025 论文《Exploring Empty Spaces》的配套代码。Amplio 可视化输
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-interactive-data-augmentation 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-14 33 → 2026-12-13 33（+0）
+2026-11-15 33 → 2026-12-14 33（+0）
 
 
 ---

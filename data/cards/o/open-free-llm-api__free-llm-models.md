@@ -1,6 +1,6 @@
 # open-free-llm-api/free-llm-models
 
-⭐ 11 · JavaScript · 推送 2026-10-18 · [GitHub](https://github.com/open-free-llm-api/free-llm-models) · [官网](https://freellm.net) · 组织维护
+⭐ 12 · JavaScript · 推送 2026-10-18 · [GitHub](https://github.com/open-free-llm-api/free-llm-models) · [官网](https://freellm.net) · 组织维护
 
 **查询免费 LLM API 目录的 CLI 与 Node.js 数据包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "open-free-llm-api/free-llm-models 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 11, 11]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 11, 12]
 ```
 
-2026-11-14 8 → 2026-12-13 11（+3）
+2026-11-15 8 → 2026-12-14 12（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # wanaku-ai/wanaku
 
-⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/wanaku-ai/wanaku) · [官网](https://wanaku.ai) · 组织维护
+⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/wanaku-ai/wanaku) · [官网](https://wanaku.ai) · 组织维护
 
 **AI agent 的受管治动作代理：拦截并管控 MCP 工具调用**
 
@@ -45,12 +45,12 @@ Wanaku 位于 agent 与其操作的系统之间，拦截 MCP 工具调用、agen
 ```mermaid
 xychart-beta
     title "wanaku-ai/wanaku 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 136 --> 140
     line [137, 139, 139]
 ```
 
-2026-11-14 137 → 2026-12-13 139（+2）
+2026-11-15 137 → 2026-12-14 139（+2）
 
 
 ---

@@ -46,12 +46,12 @@ AWS 官方 samples 项目：用 AWS CDK 部署一套全托管 RAG 后端（API G
 ```mermaid
 xychart-beta
     title "aws-samples/amazon-bedrock-rag 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-13"]
+    x-axis ["2026-11-06", "2026-12-14"]
     y-axis "stars" 212 --> 214
     line [213, 213]
 ```
 
-2026-11-02 213 → 2026-12-13 213（+0）
+2026-11-06 213 → 2026-12-14 213（+0）
 
 
 ---

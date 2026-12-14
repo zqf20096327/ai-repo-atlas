@@ -1,6 +1,6 @@
 # sayomiyori/qwen4-35b-a3b-lab
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · 个人维护
 
 **Qwen4-35B-A3B 在 1/3 张 RTX 3090 上的推理基准实测记录**
 
@@ -40,6 +40,18 @@
 > L1: qwen4-35b-a3b-lab — Qwen4-35B-A3B benchmarks on 1x and 3x RTX 3090
 > L30: Two days of benchmarking **Qwen4-35B-A3B** (35B MoE, ~3B active parameters, 20B n-gram table on NVMe/RAM) on my **3
 > L34: Every number below was measured on this server. Unverified or unstable regimes — **1M context on `int8` KV** (crash
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sayomiyori/qwen4-35b-a3b-lab 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

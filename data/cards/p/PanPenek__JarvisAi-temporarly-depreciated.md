@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PanPenek/JarvisAi-temporarly-depreciated 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 25, 25]
+    title "PanPenek/JarvisAi-temporarly-depreciated 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-02", "2026-12-14"]
+    y-axis "stars" 24 --> 27
+    line [25, 26, 25, 25]
 ```
 
-2026-11-14 24 → 2026-12-13 25（+1）
+2026-11-15 25 → 2026-12-14 25（+0）
 
 
 ---

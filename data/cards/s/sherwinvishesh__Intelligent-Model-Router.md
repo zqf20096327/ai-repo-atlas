@@ -1,6 +1,6 @@
 # sherwinvishesh/Intelligent-Model-Router
 
-⭐ 223 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
+⭐ 559 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
 
 **本地给提示词打分，自动路由到最便宜的可用模型以省费**
 
@@ -40,6 +40,18 @@ imr 是一个开源 LLM 路由工具：在本机运行的小模型（IMR-MODEL�
 > L9: `imr` is a free, open-source router. A small model on your computer reads each prompt you send, works
 > L13: the model changes. It works with Claude Code, with tools that speak the OpenAI API, with any command
 > L104: You need Python 3.11 or newer on macOS, Linux or Windows. An NVIDIA GPU or a Mac GPU makes scoring
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sherwinvishesh/Intelligent-Model-Router 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 190 --> 592
+    line [223, 559]
+```
+
+2026-12-13 223 → 2026-12-14 559（+336）
 
 
 ---

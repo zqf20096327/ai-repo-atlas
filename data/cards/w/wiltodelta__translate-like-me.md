@@ -1,6 +1,6 @@
 # wiltodelta/translate-like-me
 
-⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/wiltodelta/translate-like-me) · [官网](https://wiltodelta.com/projects/translate-like-me/) · 个人维护
+⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/wiltodelta/translate-like-me) · [官网](https://wiltodelta.com/projects/translate-like-me/) · 个人维护
 
 **macOS 菜单栏应用：快捷键原位翻译/改写文本并本地听写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wiltodelta/translate-like-me 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-12-14"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-14 18 → 2026-12-13 20（+2）
+2026-11-15 18 → 2026-12-14 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide
 
-⭐ 80 · 推送 2026-12-02 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 88 · 推送 2026-12-02 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 虚拟卡支付海外算力与模型账单的指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 10 --> 86
-    line [16, 29, 38, 49, 50, 59, 80]
+    title "jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 95
+    line [16, 29, 38, 49, 50, 59, 80, 88]
 ```
 
-2026-12-03 16 → 2026-12-13 80（+64）
+2026-12-03 16 → 2026-12-14 88（+72）
 
 
 ---

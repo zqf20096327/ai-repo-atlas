@@ -45,12 +45,12 @@ SNAD 合作组开发的主动异常检测（active anomaly detection）Python �
 ```mermaid
 xychart-beta
     title "snad-space/coniferest 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-14 18 → 2026-12-13 18（+0）
+2026-11-15 18 → 2026-12-14 18（+0）
 
 
 ---

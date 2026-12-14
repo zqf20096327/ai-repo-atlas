@@ -1,6 +1,6 @@
 # AppsGanin/ai-free-vscode
 
-⭐ 63 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/AppsGanin/ai-free-vscode) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/AppsGanin/ai-free-vscode) · 个人维护
 
 **在 VS Code Copilot Chat 中免 API key 使用免费网页版 AI 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AppsGanin/ai-free-vscode 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 58 --> 64
-    line [59, 60, 61, 62, 63, 63]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 58 --> 65
+    line [59, 60, 61, 62, 63, 64]
 ```
 
-2026-11-14 59 → 2026-12-13 63（+4）
+2026-11-15 59 → 2026-12-14 64（+5）
 
 
 ---

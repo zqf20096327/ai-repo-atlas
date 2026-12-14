@@ -1,6 +1,6 @@
 # ThisTakou/Converter-Python-to-Rust
 
-⭐ 32 · Rust · MIT · 推送 2026-10-03 · [GitHub](https://github.com/ThisTakou/Converter-Python-to-Rust) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-10-03 · [GitHub](https://github.com/ThisTakou/Converter-Python-to-Rust) · 个人维护
 
 **用 LLM 把 Python 项目自动迁移为 Rust 的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThisTakou/Converter-Python-to-Rust 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 31 --> 36
-    line [34, 35, 32, 32]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 30 --> 36
+    line [34, 35, 32, 31]
 ```
 
-2026-11-14 34 → 2026-12-13 32（-2）
+2026-11-15 34 → 2026-12-14 31（-3）
 
 
 ---

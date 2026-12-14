@@ -40,6 +40,18 @@
 > L5: **AI Feature Engineering** is a comprehensive knowledge hub exploring how artificial intelligence capabilities are t
 > L13: ### Core Engineering Domains
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hazrat-Ali9/AI-Feature-Engineering 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-13 55 → 2026-12-14 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9dd2d3e0ada8` · [字段定义](../../DATASET.md)*

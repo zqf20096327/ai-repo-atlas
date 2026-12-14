@@ -1,6 +1,6 @@
 # teydra/OpenAutark
 
-⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 组织维护
+⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 组织维护
 
 **在个人电脑上运行 AI 代理团队的桌面应用**
 
@@ -46,12 +46,12 @@ Electron 桌面应用（含 Android 瘦客户端）：由一个 manager 代理�
 ```mermaid
 xychart-beta
     title "teydra/OpenAutark 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 41 --> 57
     line [42, 43, 44, 43, 53, 56, 56]
 ```
 
-2026-11-30 42 → 2026-12-13 56（+14）
+2026-11-30 42 → 2026-12-14 56（+14）
 
 
 ---

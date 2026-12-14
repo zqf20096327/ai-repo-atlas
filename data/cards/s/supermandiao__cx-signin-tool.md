@@ -1,6 +1,6 @@
 # supermandiao/cx-signin-tool
 
-⭐ 4 · 推送 2026-11-17 · [GitHub](https://github.com/supermandiao/cx-signin-tool) · 个人维护 · 中文 README
+⭐ 5 · 推送 2026-11-17 · [GitHub](https://github.com/supermandiao/cx-signin-tool) · 个人维护 · 中文 README
 
 **学习通外挂：自动签到与 AI 填作业的 Android 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "supermandiao/cx-signin-tool 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-13"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-19", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-19 4 → 2026-12-13 4（+0）
+2026-11-19 4 → 2026-12-14 5（+1）
 
 
 ---

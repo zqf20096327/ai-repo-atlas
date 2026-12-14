@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Marco-Christiani/Zigrad 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "Marco-Christiani/Zigrad 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 197 --> 200
-    line [198, 199]
+    line [198, 199, 199]
 ```
 
-2026-11-14 198 → 2026-12-13 199（+1）
+2026-11-15 198 → 2026-12-14 199（+1）
 
 
 ---

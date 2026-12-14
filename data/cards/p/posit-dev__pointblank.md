@@ -1,6 +1,6 @@
 # posit-dev/pointblank
 
-⭐ 509 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
+⭐ 509 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
 
 **Python 数据质量校验库：定义校验计划并生成可分享报告**
 
@@ -41,6 +41,18 @@ Pointblank 是面向 Python 的数据校验库：用户以校验计划描述数�
 > L93: Pointblank is a data validation library for Python. You describe what your data should look like in a validation pl
 > L181: If you're not sure where to start with a table, `DraftValidation` can have an LLM draft a plan for you. It sends t
 > L144: Other extras add optional features, such as `generate` (for drafting plans with an LLM), `mcp` (the MCP server), a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "posit-dev/pointblank 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 508 --> 510
+    line [509, 509]
+```
+
+2026-12-13 509 → 2026-12-14 509（+0）
 
 
 ---

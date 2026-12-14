@@ -1,6 +1,6 @@
 # Seahan1/hardware-agency-agents
 
-⭐ 43 · PowerShell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
+⭐ 44 · PowerShell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
 
 **为 AI agent 提供硬件工程角色技能文档库（48+16 技能）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Seahan1/hardware-agency-agents 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 33 --> 44
-    line [34, 35, 36, 38, 39, 41, 42, 43, 43]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 33 --> 45
+    line [34, 35, 36, 38, 39, 41, 42, 43, 44]
 ```
 
-2026-11-14 34 → 2026-12-13 43（+9）
+2026-11-15 34 → 2026-12-14 44（+10）
 
 
 ---

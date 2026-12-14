@@ -1,6 +1,6 @@
 # Whosekey-Labs/kr-career-skill
 
-⭐ 20 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Whosekey-Labs/kr-career-skill) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Whosekey-Labs/kr-career-skill) · 个人维护
 
 **韩国求职者用的 AI 代理技能：找岗位、分析公司、写自荐书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Whosekey-Labs/kr-career-skill 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-12-13"]
-    y-axis "stars" 12 --> 21
-    line [13, 18, 20, 20]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-12-14"]
+    y-axis "stars" 12 --> 22
+    line [13, 18, 20, 21]
 ```
 
-2026-11-14 13 → 2026-12-13 20（+7）
+2026-11-15 13 → 2026-12-14 21（+8）
 
 
 ---

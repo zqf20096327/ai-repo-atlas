@@ -1,6 +1,6 @@
 # trustabl/trustabl-cursor
 
-⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/trustabl/trustabl-cursor) · [官网](https://trustabl.ai) · 组织维护
+⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-cursor) · [官网](https://trustabl.ai) · 组织维护
 
 **面向 Cursor 的 MCP server 插件：静态扫描 AI-agent 代码库的可靠性与安全问题**
 
@@ -46,12 +46,12 @@ Trustabl for Cursor 是一个 Cursor 插件，向 Cursor agent 提供 MCP server
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-cursor 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 30（+0）
 
 
 ---

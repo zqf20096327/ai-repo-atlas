@@ -1,6 +1,6 @@
 # palewire/storysniffer
 
-⭐ 40 · Jupyter Notebook · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/palewire/storysniffer) · [官网](https://palewi.re/docs/storysniffer/) · 个人维护
+⭐ 41 · Jupyter Notebook · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/palewire/storysniffer) · [官网](https://palewi.re/docs/storysniffer/) · 个人维护
 
 **检测 URL 并估计其是否包含新闻文章的 Python 工具**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "palewire/storysniffer 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-14 40 → 2026-12-13 40（+0）
+2026-11-15 40 → 2026-12-14 41（+1）
 
 
 ---

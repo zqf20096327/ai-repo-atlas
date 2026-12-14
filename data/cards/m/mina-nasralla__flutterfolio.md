@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mina-nasralla/flutterfolio 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13"]
+    title "mina-nasralla/flutterfolio 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 4 --> 15
-    line [5, 10, 14]
+    line [5, 10, 14, 14]
 ```
 
-2026-12-09 5 → 2026-12-13 14（+9）
+2026-12-09 5 → 2026-12-14 14（+9）
 
 
 ---

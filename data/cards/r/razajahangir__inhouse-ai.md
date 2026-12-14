@@ -1,6 +1,6 @@
 # razajahangir/inhouse-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
 
 **私有硬件上的文档问答自托管问答栈**
 
@@ -40,6 +40,18 @@
 > L17:  Browser to Tailscale, Cloudflare Tunnel or this machine only, then Open WebUI, LiteLLM, Ollama or vLLM, with Postg
 > L22: One Docker Compose file, built on established open-source projects. No AI provider ever sees
 > L48:  Open WebUI talks to LiteLLM, which routes to Ollama on small machines or vLLM on GPU servers.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "razajahangir/inhouse-ai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

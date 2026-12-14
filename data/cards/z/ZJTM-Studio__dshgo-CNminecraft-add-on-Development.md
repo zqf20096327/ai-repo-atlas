@@ -1,6 +1,6 @@
 # ZJTM-Studio/dshgo-CNminecraft-add-on-Development
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ZJTM-Studio/dshgo-CNminecraft-add-on-Development) · 组织维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ZJTM-Studio/dshgo-CNminecraft-add-on-Development) · 组织维护 · 中文 README
 
 **网易 MC 模组开发的 DSH Agent 预设包：产出可导入 MCStudio 的模组包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZJTM-Studio/dshgo-CNminecraft-add-on-Development 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-14 3 → 2026-12-13 3（+0）
+2026-11-15 3 → 2026-12-14 4（+1）
 
 
 ---

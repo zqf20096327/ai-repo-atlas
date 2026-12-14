@@ -1,35 +1,35 @@
 # momasiku/dsh-pilot
 
-⭐ 235 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/momasiku/dsh-pilot) · [官网](https://www.npmjs.com/package/@momasiku/dsh-pilot) · 个人维护 · 中文 README
+⭐ 234 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/momasiku/dsh-pilot) · [官网](https://www.npmjs.com/package/@momasiku/dsh-pilot) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 增加 Windows 桌面操控能力的插件**
+**给 DeepSeek Harness 加屏幕视觉与鼠标键盘操控的 Windows 插件**
 
-以 DSH 插件形式分发（npm scoped 包），为 DeepSeek Harness 提供 screen_view、desktop_control、desktop_sequence 三个工具：截图以图像块交给模型，执行鼠标/键盘/窗口操作，并支持一次调用串行多步动作以减少往返。通过 UI Automation 控件树提供精确坐标的替代路径，带坐标刻度尺、DPI 感知、风险等级前置拦截、dryRun、Esc 中断等机制。要求 Windows、PowerShell 5.1/7、DSH 0.1.5-rc.2 至 0.2.x，以及声明图像输入的模型线路。
+一个 DSH（DeepSeek Harness）插件，为宿主模型注册三个工具：screen_view 抓屏并作为图像块交付，desktop_control 执行鼠标、键盘、窗口聚焦等动作，desktop_sequence 在一次调用里批量执行动作序列。机制上通过 per-monitor DPI 感知与坐标刻度尺保证点击坐标可信，用常驻 PowerShell worker 降低往返延迟，支持 UI Automation 控件树读取、风险级别声明、dryRun 与 Esc 中断。要求 Windows、PowerShell 5.1/7 与支持图像输入的模型线路。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三个工具：屏幕截图、鼠标键盘控制、多步动作批处理
-- UI Automation 控件树读取，提供像素之外的精确点击路径
-- 风险等级前置拦截、dryRun、Esc 取消令牌等安全机制
-- 常驻 PowerShell worker 降低动作延迟，frameHash 去重截图
+- screen_view 以真实图像块交付屏幕截图，附坐标刻度尺与光标/前台窗口信息
+- desktop_sequence 一次调用批量执行动作，配合 frameHash 跳过未变化帧
+- 读取 Windows UI Automation 控件树，按精确矩形点击
+- 风险分级声明、dryRun 校验、遇错即停与 Esc 取消令牌
 
 ## 适用场景
 
-- 让 DSH agent 直接操作 AutoCAD、LibreOffice、Blender 等桌面软件
-- 自动化浏览器操作、发微信等日常桌面任务
-- 通过模型驱动真实鼠标键盘完成 Windows GUI 自动化
+- 让 DSH 模型直接在 AutoCAD 命令行里逐步绘图
+- 自动操作 WPS/LibreOffice 表格并保存
+- 用模型驱动浏览器或桌面应用完成多步操作流程
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L1: ﻿dsh-pilot — desktop control for DeepSeek Harness: hands and eyes on the whole machine
-> L44: |**`screen_view`**|抓取当前屏幕，把 PNG 作为**真正的图像块**交给模型（不是 OCR、不是文字描述），连光标位置、前台窗口、各显示器范围一起给出|
+> L20: > **给 DeepSeek Harness 装上眼睛和手——装在整个桌面上。**
+> L26: **dsh-pilot 把这个环闭上**：模型直接看真实像素，然后自己动手。
 > L159: 要求 DSH **0.1.5-rc.2 至 0.2.x**（即 `package.json` 里的 peer 范围，也是 `dsh plugin add` 在安装前的门禁）。环境要求：**Windows**、PowerShell
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "momasiku/dsh-pilot 星数(近 20 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13"]
+    title "momasiku/dsh-pilot 星数(近 21 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 200 --> 238
-    line [203, 204, 206, 209, 211, 212, 213, 214, 217, 219, 221, 223, 224, 225, 227, 229, 230, 232, 233, 235]
+    line [203, 204, 206, 209, 211, 212, 213, 214, 217, 219, 221, 223, 224, 225, 227, 229, 230, 232, 233, 235, 234]
 ```
 
-2026-11-14 203 → 2026-12-13 235（+32）
+2026-11-15 203 → 2026-12-14 234（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `dcfa039f198b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `e25d1258a42d` · [字段定义](../../DATASET.md)*

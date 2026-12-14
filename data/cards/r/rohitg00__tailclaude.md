@@ -1,6 +1,6 @@
 # rohitg00/tailclaude
 
-⭐ 271 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/rohitg00/tailclaude) · 个人维护
+⭐ 272 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/rohitg00/tailclaude) · 个人维护
 
 **浏览器使用 Claude Code 的自托管 Web 网关与界面**
 
@@ -45,12 +45,12 @@ TailClaude 是基于 iii 引擎的 Claude Code Web 前端/代理：在 Tailscale
 ```mermaid
 xychart-beta
     title "rohitg00/tailclaude 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14"]
     y-axis "stars" 267 --> 273
-    line [268, 269, 270, 271, 272, 271, 271]
+    line [268, 269, 270, 271, 272, 271, 272]
 ```
 
-2026-11-14 268 → 2026-12-13 271（+3）
+2026-11-15 268 → 2026-12-14 272（+4）
 
 
 ---

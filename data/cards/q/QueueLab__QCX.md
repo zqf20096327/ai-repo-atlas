@@ -1,6 +1,6 @@
 # QueueLab/QCX
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/QueueLab/QCX) · [官网](https://www.core.queue.cx) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QueueLab/QCX) · [官网](https://www.core.queue.cx) · 组织维护
 
 **面向情报分析师的行星 Copilot：对话式地理空间智能平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QueueLab/QCX 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

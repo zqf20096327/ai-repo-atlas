@@ -45,12 +45,12 @@ Vercel Labs 出品的开源模板：Fork 后部署到 Vercel，得到一个 AI �
 ```mermaid
 xychart-beta
     title "vercel-labs/community-agent-template 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-14 24 → 2026-12-13 25（+1）
+2026-11-15 24 → 2026-12-14 25（+1）
 
 
 ---

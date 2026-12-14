@@ -1,6 +1,6 @@
 # jlt-commons/writ
 
-⭐ 21 · Clojure · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jlt-commons/writ) · 组织维护
+⭐ 21 · Clojure · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jlt-commons/writ) · 组织维护
 
 **给 Clojure 开发者的规格验证 DSL：用证明和性质检验 LLM 写的代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jlt-commons/writ 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-14"]
     y-axis "stars" 16 --> 22
     line [17, 18, 19, 21, 21]
 ```
 
-2026-11-14 17 → 2026-12-13 21（+4）
+2026-11-15 17 → 2026-12-14 21（+4）
 
 
 ---

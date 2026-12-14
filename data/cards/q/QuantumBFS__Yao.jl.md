@@ -2,15 +2,15 @@
 
 ⭐ 1,049 · Julia · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantumBFS/Yao.jl) · [官网](https://yaoquantum.org) · 组织维护 · 中文 README
 
-**Julia 量子算法设计框架，服务量子信息科研与教学**
+**面向量子信息研究者的 Julia 量子算法设计框架**
 
-Yao 是用 Julia 语言编写的开源量子计算框架，面向量子算法设计、量子软件研究与量子计算教学场景。提供 Quantum Blocks 方式定义量子线路（如 3 行代码实现量子傅里叶变换），配套算法动物园 QuAlgorithmZoo 与教程文档。支持通过 Julia 包管理器安装，CUDA 加速由 CuYao.jl 提供，张量网络模拟由 YaoToEinsum.jl 提供。README 自述处于早期 beta 阶段。
+Yao 是 QuantumBFS 开源组织维护的 Julia 语言量子计算框架，目标是用软件工具支持量子信息研究，覆盖量子算法设计、量子软件 2.0 与量子计算教育三类用途。README 给出 3 行代码实现量子傅里叶变换的示例，通过 Julia REPL 的包模式安装；CUDA 支持由 CuYao.jl 提供，张量网络模拟由 YaoToEinsum.jl 提供。项目声明处于 early-release beta 阶段，可能有不稳定之处；另有 QuAlgorithmZoo 算法集合与在线文档、月度社区会议。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@ Yao 是用 Julia 语言编写的开源量子计算框架，面向量子算法设
 
 ## 能力要点
 
-- Quantum Blocks 定义量子线路，3 行实现 QFT
-- 配套 QuAlgorithmZoo 算法实现集合与教程文档
-- 可选 CuYao.jl CUDA 支持与 YaoToEinsum.jl 张量网络模拟
-- Apache 2 许可，Unitary Fund 资助项目
+- 以 Julia 包形式提供量子算法设计与模拟能力
+- 量子块（Quantum Blocks）组合式写法，3 行实现 QFT 示例
+- CUDA 支持经由 CuYao.jl，张量网络模拟经由 YaoToEinsum.jl
+- 提供教程、算法集合（QuAlgorithmZoo）与稳定/开发版在线文档
 
 ## 适用场景
 
-- 用量子线路搭建与仿真开展量子算法研究
-- 教学中演示量子计算概念与算法
-- 将 Yao 作为基础框架编写新的量子算法实现
+- 设计和模拟量子算法与量子线路
+- 量子计算课程教学与演示
+- 配合 CUDA 加速做量子线路模拟
 
 ## 场景标签
 
-`科研工具` `教程课程` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: Yao is an open source framework that aims to empower quantum information research with software tools. It is design
 > L18: - quantum algorithm design;
+> L22: **We are in an early-release beta. Expect some adventures and rough edges.**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "QuantumBFS/Yao.jl 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-12", "2026-12-13"]
+    title "QuantumBFS/Yao.jl 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 1048 --> 1052
-    line [1049, 1050, 1049, 1050, 1051, 1049]
+    line [1049, 1050, 1049, 1050, 1051, 1049, 1049]
 ```
 
-2026-11-14 1,049 → 2026-12-13 1,049（+0）
+2026-11-15 1,049 → 2026-12-14 1,049（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `6b0a16cf72fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `491e4051c9e8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # JGalego/mayfly
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/JGalego/mayfly) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/JGalego/mayfly) · 个人维护
 
 **给个人用户的本地应用生成器：描述需求即生成并运行小 Web 应用**
 
@@ -45,12 +45,12 @@ Mayfly 是一个 Podman Desktop 扩展：用户用自然语言描述需求，模
 ```mermaid
 xychart-beta
     title "JGalego/mayfly 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-13 3（+0）
+2026-12-05 3 → 2026-12-14 3（+0）
 
 
 ---

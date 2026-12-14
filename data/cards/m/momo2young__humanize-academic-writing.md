@@ -1,6 +1,6 @@
 # momo2young/humanize-academic-writing
 
-⭐ 36 · Python · MIT · 推送 2026-01-25 · [GitHub](https://github.com/momo2young/humanize-academic-writing) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-01-25 · [GitHub](https://github.com/momo2young/humanize-academic-writing) · 个人维护 · 中文 README
 
 **面向社科学者的 AI 技能：将 AI 生成的学术文本改写为自然学术写作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "momo2young/humanize-academic-writing 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 29 --> 37
-    line [30, 33, 34, 35, 36]
+    title "momo2young/humanize-academic-writing 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 29 --> 38
+    line [30, 33, 34, 35, 36, 37]
 ```
 
-2026-11-14 30 → 2026-12-13 36（+6）
+2026-11-15 30 → 2026-12-14 37（+7）
 
 
 ---

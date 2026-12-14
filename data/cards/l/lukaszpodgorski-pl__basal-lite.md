@@ -1,6 +1,6 @@
 # lukaszpodgorski-pl/basal-lite
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/lukaszpodgorski-pl/basal-lite) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **轻量 Python 客户端：在标准 vLLM 服务器上复现 basal 决策逻辑**
 
@@ -11,7 +11,7 @@ basal-lite 将 basal-serve 围绕模型的逻辑（prompt 格式、选项排序�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

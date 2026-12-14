@@ -1,6 +1,6 @@
 # gameworkerkim/vibe-investing
 
-⭐ 372 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/gameworkerkim/vibe-investing) · [官网](https://vibequant.cc/) · 个人维护
+⭐ 372 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/gameworkerkim/vibe-investing) · [官网](https://vibequant.cc/) · 个人维护
 
 **个人维护的 AI 量化投资策展仓库：策略、工具与专栏合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gameworkerkim/vibe-investing 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14"]
     y-axis "stars" 362 --> 373
     line [363, 366, 367, 368, 369, 370, 371, 372, 372]
 ```
 
-2026-11-14 363 → 2026-12-13 372（+9）
+2026-11-15 363 → 2026-12-14 372（+9）
 
 
 ---

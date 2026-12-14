@@ -1,6 +1,6 @@
 # aiconnai/agentshield
 
-⭐ 25 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/aiconnai/agentshield) · [官网](https://aiconnai.github.io/agentshield/) · 组织维护
+⭐ 25 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aiconnai/agentshield) · [官网](https://aiconnai.github.io/agentshield/) · 组织维护
 
 **给 AI agent/MCP 开发团队的离线 Rust 安全扫描引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aiconnai/agentshield 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-14"]
     y-axis "stars" 20 --> 26
     line [21, 23, 24, 25, 25]
 ```
 
-2026-11-14 21 → 2026-12-13 25（+4）
+2026-11-15 21 → 2026-12-14 25（+4）
 
 
 ---

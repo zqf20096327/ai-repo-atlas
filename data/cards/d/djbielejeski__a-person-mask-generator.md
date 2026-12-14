@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "djbielejeski/a-person-mask-generator 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 406 --> 408
     line [407, 407]
 ```
 
-2026-11-14 407 → 2026-12-13 407（+0）
+2026-11-15 407 → 2026-12-14 407（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L5: Levity is a visual agent chat for the Antigravity CLI (`agy`) in VS Code. agy hands work to subagents, teams and swa
 > L113: Levity starts `agy acp` and talks to it over the open Agent Client Protocol.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YoutscheenDerEchte/levity 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-13 4 → 2026-12-14 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9b8865ca37c8` · [字段定义](../../DATASET.md)*

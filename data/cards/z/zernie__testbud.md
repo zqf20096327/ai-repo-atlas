@@ -41,6 +41,18 @@
 > L122: |`audit`|How healthy is my setup? (A to F)|No, it only reads[^audit]|
 > L157: A hook can run and still block nothing. A skill can load and still use tools it didn't declare. A plain "did it ru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zernie/testbud 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-13 18 → 2026-12-14 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fe6ff2fce296` · [字段定义](../../DATASET.md)*

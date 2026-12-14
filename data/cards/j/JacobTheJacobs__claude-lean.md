@@ -40,6 +40,18 @@ Claude Code 的优化插件：通过关闭 next-prompt 建议、自动会话标�
 > L9: **Claude Lean is a free, open-source Claude Code optimizer** that helps reduce this hidden overhead while keeping yo
 > L25: Claude Lean reduces background requests, removes a rarely used tool entry, shortens repeated skill descriptions, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JacobTheJacobs/claude-lean 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-13 9 → 2026-12-14 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2a805e69b71a` · [字段定义](../../DATASET.md)*

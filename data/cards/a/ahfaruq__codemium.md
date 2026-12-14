@@ -1,6 +1,6 @@
 # ahfaruq/codemium
 
-⭐ 13 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/ahfaruq/codemium) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ahfaruq/codemium) · 个人维护
 
 **给 AI 编码代理的持久化工程层：项目知识与变更纪律**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahfaruq/codemium 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

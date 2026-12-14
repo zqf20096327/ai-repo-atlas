@@ -1,6 +1,6 @@
 # zellige-ai/basinkv
 
-⭐ 229 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
+⭐ 230 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
 
 **面向 llama.cpp/SGLang/vLLM 的有界显存稀疏 KV cache 卸载服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zellige-ai/basinkv 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 162 --> 235
-    line [168, 194, 204, 210, 218, 221, 225, 229]
+    title "zellige-ai/basinkv 星数(近 9 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 162 --> 236
+    line [168, 194, 204, 210, 218, 221, 225, 229, 230]
 ```
 
-2026-12-04 168 → 2026-12-13 229（+61）
+2026-12-04 168 → 2026-12-14 230（+62）
 
 
 ---

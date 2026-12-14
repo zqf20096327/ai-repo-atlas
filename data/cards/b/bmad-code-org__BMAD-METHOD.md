@@ -1,16 +1,16 @@
 # bmad-code-org/BMAD-METHOD
 
-⭐ 56,562 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
+⭐ 56,602 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
 
-**为 AI 编码工具提供敏捷 AI 驱动开发的技能模块与方法框架**
+**敏捷 AI 驱动开发方法框架：把想法转化为可交付软件**
 
-BMad Method 是一套面向 AI 驱动开发（AiDD）的敏捷方法与 Agent 技能模块集：通过 npx 安装器或各编码工具的原生插件市场，将专家 Agent（产品、架构、UX、开发等）与工作流装进支持 skills 的 AI 编码工具中，把需求、规格、架构与工单作为上下文在工作会话间传递。核心入口是 `bmad` Agent（负责安装、更新与调度），小改动走一步式 `bmad-build`，复杂工作扩展为共享规格与工单。要求宿主工具支持 skills，依赖 uv、Node.js 22+ 与 Git。
+BMad Method 是一套 AI 驱动开发（AiDD）方法与技能模块集合，以 Agent Skills 格式分发：BMad Agent（bmad）作为入口负责安装、更新与协调，Fast Lane 处理小改动，Full Depth 流程经规格、UX、架构拆解为工单后构建。通过 npx 安装器或各编码工具的原生插件市场部署到 Claude Code、Codex、Cursor 等工具，需 Node.js 22+/npm、uv 与 Git；核心工具必装，Toolsmith、Founder、Creative、TEA、Loop、Game Dev Studio 为可选模块，可在 _bmad/custom/ 中按项目定制且升级时保留。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,16 +26,17 @@ BMad Method 是一套面向 AI 驱动开发（AiDD）的敏捷方法与 Agent �
 
 ## 能力要点
 
-- `bmad` Agent 作为统一入口负责安装、更新与工作流调度
-- 基于开放的 Agent Skills 格式，可与第三方技能并用
-- 支持 Claude Code/Codex/Cursor 等工具的原生插件市场安装
-- 通过 `_bmad/custom/` 做项目级定制且可跨版本保留
+- 单一入口 BMad Agent 协调模块安装、更新与流程选择
+- 基于开放 Agent Skills 格式，可与第三方技能并用
+- 提供 npx 安装器与 Claude Code/Codex/Copilot/Qwen Code/Cursor/Antigravity 原生插件安装
+- v6→v7 升级时自动检测旧文件并经确认后迁移
 
 ## 适用场景
 
-- 在 AI 编码工具中以结构化流程管理需求到构建的全过程
-- 个人开发者在周末原型项目上按需扩展规划深度
-- 团队在既有代码库上共享产品决策与架构上下文
+- 把变更请求走完规划到构建的敏捷交付流程
+- 在已有代码库中引入规格化与工单拆解
+- 按团队需求定制 agent 行为、规则与模板
+- 用可选模块扩展到创业辅导或游戏设计等场景
 
 ## 场景标签
 
@@ -45,20 +46,20 @@ BMad Method 是一套面向 AI 驱动开发（AiDD）的敏捷方法与 Agent �
 
 > L7: **Agile Ai Driven Development — turn an idea or change request into working software without giving up the thinking.
 > L34: You need an AI coding tool that supports skills (such as Claude Code, Codex, or Cursor), uv for BMad setup and Pyth
-> L43: npx bmad-method install -m method -t claude-code -y
+> L53: **Core Tools** holds the `bmad` agent for setup and help plus shared tools, so every install needs it. **BMad Metho
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bmad-code-org/BMAD-METHOD 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 55248 --> 56681
-    line [55367, 55398, 55432, 55480, 55519, 55550, 55578, 55601, 55627, 55670, 55744, 55794, 55842, 55859, 55890, 55967, 56045, 56120, 56195, 56230, 56275, 56335, 56438, 56506, 56562]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 55278 --> 56722
+    line [55398, 55432, 55480, 55519, 55550, 55578, 55601, 55627, 55670, 55744, 55794, 55842, 55859, 55890, 55967, 56045, 56120, 56195, 56230, 56275, 56335, 56438, 56506, 56562, 56602]
 ```
 
-2026-11-14 55,367 → 2026-12-13 56,562（+1,195）
+2026-11-15 55,398 → 2026-12-14 56,602（+1,204）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8033fdaceca2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `444540be80d4` · [字段定义](../../DATASET.md)*

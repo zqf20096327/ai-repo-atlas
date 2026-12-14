@@ -1,6 +1,6 @@
 # abhinaykrupa/cowork-to-code-bridge
 
-⭐ 15 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/abhinaykrupa/cowork-to-code-bridge) · [官网](https://github.com/abhinaykrupa/cowork-to-code-bridge#install--two-pastes-total) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/abhinaykrupa/cowork-to-code-bridge) · [官网](https://github.com/abhinaykrupa/cowork-to-code-bridge#install--two-pastes-total) · 个人维护
 
 **让云端 Claude Cowork 通过 Claude Code 在本机执行任务的桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abhinaykrupa/cowork-to-code-bridge 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-14 15 → 2026-12-13 15（+0）
+2026-11-15 15 → 2026-12-14 16（+1）
 
 
 ---

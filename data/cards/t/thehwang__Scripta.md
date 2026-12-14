@@ -1,6 +1,6 @@
 # thehwang/Scripta
 
-⭐ 19 · Swift · MIT · 推送 2026-09-29 · [GitHub](https://github.com/thehwang/Scripta) · [官网](https://dev.to/thehwang/building-a-100-local-meeting-transcription-app-for-macos-with-whispercpp-and-screencapturekit-33m7) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/thehwang/Scripta) · [官网](https://dev.to/thehwang/building-a-100-local-meeting-transcription-app-for-macos-with-whispercpp-and-screencapturekit-33m7) · 个人维护
 
 **macOS 本地双通道会议转写与 AI 摘要应用**
 
@@ -46,12 +46,12 @@ macOS 原生应用，会议中同时采集麦克风（whisper.cpp、Metal 加速
 ```mermaid
 xychart-beta
     title "thehwang/Scripta 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

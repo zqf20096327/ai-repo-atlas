@@ -1,6 +1,6 @@
 # StructuredLabs/preswald
 
-⭐ 4,263 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/StructuredLabs/preswald) · [官网](https://www.preswald.com/) · 组织维护
+⭐ 4,261 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/StructuredLabs/preswald) · [官网](https://www.preswald.com/) · 组织维护
 
 **用 Python 构建浏览器内单文件交互数据应用的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StructuredLabs/preswald 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 4262 --> 4268
-    line [4266, 4267, 4266, 4264, 4263, 4263]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 4260 --> 4268
+    line [4266, 4267, 4266, 4264, 4263, 4261]
 ```
 
-2026-11-14 4,266 → 2026-12-13 4,263（-3）
+2026-11-15 4,266 → 2026-12-14 4,261（-5）
 
 
 ---

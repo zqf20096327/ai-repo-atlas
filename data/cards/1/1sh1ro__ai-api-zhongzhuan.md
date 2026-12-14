@@ -1,6 +1,6 @@
 # 1sh1ro/ai-api-zhongzhuan
 
-⭐ 85 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/1sh1ro/ai-api-zhongzhuan) · [官网](https://ai.xulas.fun) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI API 免费与低价中转站导航：按模型/倍率比价**
 

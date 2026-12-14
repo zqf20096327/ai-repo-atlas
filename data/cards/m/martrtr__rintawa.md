@@ -1,6 +1,6 @@
 # martrtr/rintawa
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
+⭐ 24 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
 
 **本地优先的持久交互世界运行时引擎**
 
@@ -45,12 +45,12 @@ Rust 编写的本地优先运行时，用于构建持久化交互世界：管理
 ```mermaid
 xychart-beta
     title "martrtr/rintawa 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-14 22 → 2026-12-13 23（+1）
+2026-11-15 22 → 2026-12-14 24（+2）
 
 
 ---

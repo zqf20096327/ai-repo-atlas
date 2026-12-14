@@ -1,6 +1,6 @@
 # yb2460/harness-anything-mac
 
-⭐ 96 · Python · 推送 2026-06-12 · [GitHub](https://github.com/yb2460/harness-anything-mac) · 个人维护 · 中文 README
+⭐ 97 · Python · 推送 2026-06-12 · [GitHub](https://github.com/yb2460/harness-anything-mac) · 个人维护 · 中文 README
 
 **供 AI Agent 调用的办公/设计软件 COM 操控 CLI 工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yb2460/harness-anything-mac 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 93 --> 97
-    line [94, 95, 96, 96]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 93 --> 98
+    line [94, 95, 96, 97]
 ```
 
-2026-11-14 94 → 2026-12-13 96（+2）
+2026-11-15 94 → 2026-12-14 97（+3）
 
 
 ---

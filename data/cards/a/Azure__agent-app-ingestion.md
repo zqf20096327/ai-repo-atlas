@@ -45,13 +45,13 @@ Python 3.12 编写的摄取服务，属于 Agent Landing Zone 体系：对文档
 
 ```mermaid
 xychart-beta
-    title "Azure/agent-app-ingestion 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-13"]
+    title "Azure/agent-app-ingestion 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 186 --> 190
-    line [188, 187, 189]
+    line [188, 187, 189, 189]
 ```
 
-2026-11-02 188 → 2026-12-13 189（+1）
+2026-11-06 188 → 2026-12-14 189（+1）
 
 
 ---

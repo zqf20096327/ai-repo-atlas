@@ -1,6 +1,6 @@
 # procoder-net/notisift
 
-⭐ 3 · Kotlin · MIT · 推送 2026-11-09 · [GitHub](https://github.com/procoder-net/notisift) · [官网](https://github.com/procoder-net/notisift/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **按单条通知分拣的 Android 离线通知整理器，AI 可选**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

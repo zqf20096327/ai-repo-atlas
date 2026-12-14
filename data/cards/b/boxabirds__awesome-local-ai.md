@@ -1,6 +1,6 @@
 # boxabirds/awesome-local-ai
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/boxabirds/awesome-local-ai) · [官网](https://ailocal.substack.com) · 个人维护
+⭐ 64 · HTML · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/boxabirds/awesome-local-ai) · [官网](https://ailocal.substack.com) · 个人维护
 
 **本地 AI 一键安装器集合：按硬件匹配模型+推理栈组合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boxabirds/awesome-local-ai 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-14 63 → 2026-12-13 64（+1）
+2026-11-15 63 → 2026-12-14 64（+1）
 
 
 ---

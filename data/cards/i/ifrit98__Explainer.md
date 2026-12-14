@@ -1,6 +1,6 @@
 # ifrit98/Explainer
 
-⭐ 13 · HTML · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ifrit98/Explainer) · [官网](https://ifrit98.github.io/Explainer/) · 个人维护
+⭐ 14 · HTML · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ifrit98/Explainer) · [官网](https://ifrit98.github.io/Explainer/) · 个人维护
 
 **Claude Code 插件：把问题编译为第一性原理讲解（文本/图/交互页/视频）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ifrit98/Explainer 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 14（+1）
 
 
 ---

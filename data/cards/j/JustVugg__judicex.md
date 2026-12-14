@@ -1,6 +1,6 @@
 # JustVugg/judicex
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/JustVugg/judicex) · 个人维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/JustVugg/judicex) · 个人维护
 
 **给律师与法律团队的开源法律 AI 工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JustVugg/judicex 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 68 --> 72
-    line [69, 70, 71, 71]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 68 --> 73
+    line [69, 70, 71, 72]
 ```
 
-2026-11-14 69 → 2026-12-13 71（+2）
+2026-11-15 69 → 2026-12-14 72（+3）
 
 
 ---

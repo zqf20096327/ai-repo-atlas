@@ -1,6 +1,6 @@
 # microsoft/obeaver
 
-⭐ 42 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/obeaver) · [官网](https://microsoft.github.io/obeaver/) · 组织维护 · 中文 README
+⭐ 43 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/obeaver) · [官网](https://microsoft.github.io/obeaver/) · 组织维护 · 中文 README
 
 **本地 LLM 推理工具包：OpenAI 兼容 API，数据不出本机**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/obeaver 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42]
+    title "microsoft/obeaver 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-02", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43]
 ```
 
-2026-11-14 39 → 2026-12-13 42（+3）
+2026-11-15 39 → 2026-12-14 43（+4）
 
 
 ---

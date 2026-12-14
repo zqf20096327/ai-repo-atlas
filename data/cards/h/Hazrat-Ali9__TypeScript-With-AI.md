@@ -41,6 +41,18 @@
 > L124: *Conceptual architecture for learning and future implementation.*
 > L145: *This is a suggested technology ecosystem, not a list of verified repository dependencies.*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hazrat-Ali9/TypeScript-With-AI 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-13 55 → 2026-12-14 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5ed9f1322727` · [字段定义](../../DATASET.md)*

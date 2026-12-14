@@ -1,6 +1,6 @@
 # NakileSolutions/Steno
 
-⭐ 11 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NakileSolutions/Steno) · [官网](https://getsteno.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Mac/Linux 本地会议助手：转录会议并生成纪要**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

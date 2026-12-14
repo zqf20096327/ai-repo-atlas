@@ -40,6 +40,18 @@
 > L3: AeroGuard AI estimates remaining useful life (RUL) and classifies engine health from simulated turbofan observations
 > L9: The full experiment uses 174 training engines and 44 held-out engines from NASA's PHM08 run-to-failure training memb
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ammaarkhosa/AeroGuard_AI 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3080246a7b4f` · [字段定义](../../DATASET.md)*

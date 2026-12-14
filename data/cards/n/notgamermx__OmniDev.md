@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "notgamermx/OmniDev 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    title "notgamermx/OmniDev 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-11-14 6 → 2026-12-13 8（+2）
+2026-11-15 8 → 2026-12-14 8（+0）
 
 
 ---

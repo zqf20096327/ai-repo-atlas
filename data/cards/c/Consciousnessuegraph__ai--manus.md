@@ -44,13 +44,13 @@ README 描述 Manus 为自主 AI 代理，可代替用户编写并执行脚本�
 
 ```mermaid
 xychart-beta
-    title "Consciousnessuegraph/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 18 --> 298
-    line [275, 169, 41, 41]
+    title "Consciousnessuegraph/ai--manus 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 29 --> 181
+    line [169, 41, 41]
 ```
 
-2026-11-14 275 → 2026-12-13 41（-234）
+2026-11-15 169 → 2026-12-14 41（-128）
 
 
 ---

@@ -1,6 +1,6 @@
 # phareworks/ComfyUI-Photoshoot
 
-⭐ 305 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phareworks/ComfyUI-Photoshoot) · 个人维护
+⭐ 306 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phareworks/ComfyUI-Photoshoot) · 个人维护
 
 **ComfyUI 节点套件：一次定义人物，批量生成系列提示词**
 
@@ -40,6 +40,18 @@ ComfyUI 自定义节点集，将人物定义（Person/Wardrobe，38 个字段）
 > L24: **Build a person once. Now shoot 40 photos of her.** Photoshoot generates structured natural-language prompt series
 > L33: > **Text nodes by design:** Every builder and Series node emits English prompt strings, pixel dimensions, and deter
 > L37: No runtime dependencies beyond ComfyUI itself. Install via **ComfyUI Manager** (*Photoshoot*) or clone directly:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phareworks/ComfyUI-Photoshoot 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 304 --> 307
+    line [305, 306]
+```
+
+2026-12-13 305 → 2026-12-14 306（+1）
 
 
 ---

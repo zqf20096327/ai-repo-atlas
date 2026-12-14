@@ -1,6 +1,6 @@
 # MntDew1031/fusion
 
-⭐ 5 · Swift · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/MntDew1031/fusion) · 个人维护
+⭐ 5 · Swift · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/MntDew1031/fusion) · 个人维护
 
 **面向本地模型的本地优先 AI 代理桌面/网页应用**
 
@@ -40,6 +40,18 @@ Fusion 是一个本地优先的代理客户端，连接用户自有的模型服�
 > L9: A local-first agent for local models.
 > L15: - Connect to Ollama, llama.cpp, LiteLLM, or another OpenAI-compatible model server you control. On Mac, the provide
 > L16: - Ask about a project and review proposed file edits in a diff before applying them.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MntDew1031/fusion 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
 
 
 ---

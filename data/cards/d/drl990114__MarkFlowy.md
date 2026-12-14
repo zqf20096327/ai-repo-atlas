@@ -1,10 +1,10 @@
 # drl990114/MarkFlowy
 
-⭐ 2,465 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/drl990114/MarkFlowy) · [官网](https://www.markflowy.cc) · 个人维护
+⭐ 2,466 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/drl990114/MarkFlowy) · [官网](https://www.markflowy.cc) · 个人维护 · 中文 README
 
-**本地优先的 Markdown/文本编辑器，可按需接入 AI 辅助写作**
+**本地优先的 Markdown/文本编辑器，可选接入 AI 辅助写作**
 
-基于 Tauri/Rust 的跨平台 Markdown 与通用文本编辑器，支持 Windows、macOS、Linux。核心是所见即所得、Markdown 源码与阅读三种模式，支持表格、任务列表、代码、数学、Mermaid 与代码片段；提供工作区文件树、标签页、分屏、书签、大纲、本地历史与草稿恢复，可导出 HTML/图片/PDF，安装 Pandoc 后支持 DOCX/ODT/EPUB，CLI 支持文件与导出自动化。AI 为可选功能：配置 OpenAI 兼容服务、DeepSeek、Google 或本地 Ollama 后可对话、摘要、翻译与启用 Copilot；不配置 AI 或无账户也可完整本地使用。
+基于 Tauri（Rust + Web 前端）构建的跨平台 Markdown 编辑器，支持所见即所得、源码与阅读三种模式，覆盖表格、任务列表、代码、数学公式、Mermaid 图与代码片段；提供工作区文件树、标签与分栏、书签与大纲、本地历史与草稿恢复、主题定制与多语言界面。AI 为可选功能：通过用户配置的 OpenAI 兼容服务、DeepSeek、Google 或 Ollama 提供聊天、摘要、翻译与 Copilot；本地编辑无需账号或 AI 服务商即可使用。三平台提供安装包，另有 Web App Beta。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 本地优先：无账户、无 AI 提供商也可完整编辑
-- 可配置 OpenAI 兼容服务、DeepSeek、Google 或本地 Ollama 作为 AI 提供商
-- 所见即所得/源码/阅读三种模式，支持 Mermaid、数学、代码片段
-- 导出 HTML/图片/PDF，配合 Pandoc 支持 DOCX/ODT/EPUB，含 CLI 自动化
+- 所见即所得/Markdown 源码/阅读三种编辑模式，支持 Mermaid、数学公式与代码片段
+- 本地优先：无需账号或 AI 服务商即可完成本地编辑
+- 可选接入 OpenAI 兼容服务、DeepSeek、Google、Ollama，聊天与 Copilot 分开配置模型
+- 本地历史对比、草稿恢复、工作区搜索与 Quick Open
 
 ## 适用场景
 
-- 管理本地文件夹里的 Markdown 笔记和文档
-- 写完内容后让 AI 帮忙摘要或翻译
-- 把 Markdown 导出为 PDF 或博客可用的 HTML
+- 在 Windows/macOS/Linux 上写和管理个人 Markdown 笔记与文档
+- 需要导出 HTML/PDF/DOCX 等格式发布内容
+- 配置本地 Ollama 模型后离线使用 AI 聊天与辅助功能
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L25: MarkFlowy is a local-first Markdown editor for **macOS, Windows, and Linux**. Write visually or in source, organize
 > L38: - **Use AI on your terms.** Chat, summarize, translate, or enable Copilot with your configured provider: OpenAI-com
-> L41: Cloud AI and remote endpoints receive the context sent to them. Local inference requires a local Ollama endpoint **
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "drl990114/MarkFlowy 星数(近 20 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2434 --> 2467
-    line [2436, 2437, 2439, 2438, 2439, 2442, 2441, 2442, 2445, 2447, 2446, 2448, 2453, 2450, 2453, 2455, 2456, 2461, 2464, 2465]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2435 --> 2468
+    line [2437, 2439, 2438, 2439, 2442, 2441, 2442, 2445, 2447, 2446, 2448, 2453, 2450, 2453, 2455, 2456, 2461, 2464, 2465, 2466]
 ```
 
-2026-11-14 2,436 → 2026-12-13 2,465（+29）
+2026-11-15 2,437 → 2026-12-14 2,466（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4a0f41545af6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a1fa4a601440` · [字段定义](../../DATASET.md)*

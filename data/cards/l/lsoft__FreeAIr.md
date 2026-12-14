@@ -1,6 +1,6 @@
 # lsoft/FreeAIr
 
-⭐ 32 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lsoft/FreeAIr) · [官网](https://github.com/lsoft/FreeAIr) · 个人维护
+⭐ 33 · C# · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lsoft/FreeAIr) · [官网](https://github.com/lsoft/FreeAIr) · 个人维护
 
 **给 Visual Studio 用户提供免费接入任意 LLM 的扩展**
 
@@ -46,12 +46,12 @@ FreeAIr 是 Visual Studio 2022/2026 的扩展，通过 OpenAI 兼容 API 或 Ant
 ```mermaid
 xychart-beta
     title "lsoft/FreeAIr 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-14 31 → 2026-12-13 32（+1）
+2026-11-15 31 → 2026-12-14 33（+2）
 
 
 ---

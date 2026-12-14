@@ -1,6 +1,6 @@
 # pzzzwww/Sign-Language-Translation
 
-⭐ 48 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/pzzzwww/Sign-Language-Translation) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/pzzzwww/Sign-Language-Translation) · 个人维护 · 中文 README
 
 **面向听障用户的实时手语识别转中文语音系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pzzzwww/Sign-Language-Translation 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-14 48 → 2026-12-13 48（+0）
+2026-11-15 48 → 2026-12-14 49（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # thesnarkitecht/rembrandt
 
-⭐ 226 · C++ · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
+⭐ 227 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
 
-**免费本地照片编辑器：RAW 处理与设备端 AI 修图**
+**面向摄影者的免费本地照片编辑器：RAW、蒙版与端侧 AI**
 
-面向 macOS、Windows 和 Linux 的免费照片编辑器，无需账号、订阅或联网追踪。功能覆盖 RAW 显影（支持 1000+ 相机）、AI 蒙版与深度图、文字/语音驱动的修图指令（基于 36 MB 本地语言模型 Needle 3）、Super Resolution、AI 降噪、生成式移除与扩展、CLIP 本地智能搜索、照片库管理及 Lightroom/Google Photos 迁移。支持自托管为浏览器可访问的服务；图形需求仅为 WebGL 2，AI 可整体关闭。
+为 macOS/Windows/Linux 提供的免费照片编辑器，定位无账号、无订阅、无追踪，支持 RAW 解码、蒙版、HDR、图库管理，并可在浏览器中自托管使用。AI 功能在设备端运行：文字/语音指令编辑（Needle 3 本地模型）、AI 主体/深度蒙版、AI 降噪、Super Resolution、生成式移除、CLIP 智能搜索，且可在设置中整体关闭 AI。编辑以 XMP sidecar 保存，原图不被修改；README 注明编辑引擎仍在迭代，版本更新后同一编辑效果可能有差异。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 文字与语音输入修图指令，由设备端 36 MB 语言模型解析
-- RAW 显影、HDR 合成、全景与焦点堆栈合并均在 GPU 上运行
-- 生成式移除/扩展、Super Resolution、AI 降噪不上传照片
-- 支持自托管为无依赖单二进制服务器，浏览器编辑
+- 端侧 AI：本地语言模型 Needle 3（36 MB）解析文字/语音编辑指令
+- Super Resolution 2×/4×、AI Denoise、Refocus 运行于 GPU/Core ML
+- 1,000+ 相机 RAW 解码，编辑保存为标准 XMP sidecar
+- 提供桌面安装包与自托管 server 模式（无依赖单二进制）
 
 ## 适用场景
 
-- 在本地管理并批量编辑 RAW 照片库
-- 用自然语言或语音驱动照片调色与修图
-- 从 Lightroom/Google Photos 迁移照片和编辑记录
-- 在自有服务器上自托管照片编辑服务
+- 在本机离线编辑 RAW 照片并管理图库
+- 把照片库所在电脑开成服务，在浏览器里编辑
+- 用自然语言指令调整影调和色彩
+- 导入 Lightroom 预设和 Lightroom Classic 目录继续工作
 
 ## 场景标签
 
-`图像视频处理` `图像生成` `语义搜索` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  A free photo editor for macOS, Windows and Linux.
 > L79:  Needle 3, a 36 MB language model that runs on your
-> L149: - **On-device AI**: Refocus, background replacement. Nothing is uploaded.
+> L151: - **On-device AI**: Refocus, background replacement. Nothing is uploaded.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "thesnarkitecht/rembrandt 星数(近 16 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "thesnarkitecht/rembrandt 星数(近 17 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 207 --> 228
-    line [208, 209, 210, 211, 212, 214, 216, 217, 218, 219, 220, 221, 223, 224, 227, 226]
+    line [208, 209, 210, 211, 212, 214, 216, 217, 218, 219, 220, 221, 223, 224, 227, 226, 227]
 ```
 
-2026-11-14 208 → 2026-12-13 226（+18）
+2026-11-15 208 → 2026-12-14 227（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3ba9dbfbf69a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `a3d86faa5798` · [字段定义](../../DATASET.md)*

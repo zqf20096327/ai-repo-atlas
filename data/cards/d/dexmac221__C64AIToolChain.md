@@ -1,6 +1,6 @@
 # dexmac221/C64AIToolChain
 
-⭐ 30 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dexmac221/C64AIToolChain) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dexmac221/C64AIToolChain) · 个人维护
 
 **用 AI agent 开发 Commodore 64 汇编游戏的工具链与基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dexmac221/C64AIToolChain 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-14 29 → 2026-12-13 30（+1）
+2026-11-15 29 → 2026-12-14 30（+1）
 
 
 ---

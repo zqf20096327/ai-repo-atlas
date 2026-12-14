@@ -47,12 +47,12 @@ Saturn 定义了一个 mDNS/DNS-SD 服务类型 `_saturn._tcp.local.` 的协议�
 ```mermaid
 xychart-beta
     title "jperrello/Saturn 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

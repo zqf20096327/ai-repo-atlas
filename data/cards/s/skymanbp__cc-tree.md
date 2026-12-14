@@ -1,6 +1,6 @@
 # skymanbp/cc-tree
 
-⭐ 73 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/skymanbp/cc-tree) · [官网](https://github.com/skymanbp/cc-tree#readme) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/skymanbp/cc-tree) · [官网](https://github.com/skymanbp/cc-tree#readme) · 个人维护 · 中文 README
 
 **Claude Code 插件：以可审计的径向树结构做发散与对抗式探索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skymanbp/cc-tree 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-28", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 72 --> 81
-    line [80, 75, 74, 73, 73]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-28", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 71 --> 81
+    line [80, 75, 74, 73, 72]
 ```
 
-2026-11-14 80 → 2026-12-13 73（-7）
+2026-11-15 80 → 2026-12-14 72（-8）
 
 
 ---

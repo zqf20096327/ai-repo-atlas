@@ -1,6 +1,6 @@
 # datawhalechina/llm-cookbook
 
-⭐ 25,001 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/llm-cookbook) · [官网](https://datawhalechina.github.io/llm-cookbook/) · 组织维护 · 中文 README
+⭐ 25,003 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/datawhalechina/llm-cookbook) · [官网](https://datawhalechina.github.io/llm-cookbook/) · 组织维护 · 中文 README
 
 **面向国内开发者的 LLM 入门中文教程（吴恩达课程翻译复现）**
 
@@ -46,13 +46,13 @@ Datawhale 组织维护的开源教程项目，将吴恩达与 OpenAI、DeepLearn
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/llm-cookbook 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 24984 --> 25003
-    line [24985, 24994, 25002, 25001]
+    title "datawhalechina/llm-cookbook 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 24984 --> 25004
+    line [24985, 24994, 25002, 25001, 25003]
 ```
 
-2026-12-09 24,985 → 2026-12-13 25,001（+16）
+2026-12-09 24,985 → 2026-12-14 25,003（+18）
 
 
 ---

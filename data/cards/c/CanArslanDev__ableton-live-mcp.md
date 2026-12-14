@@ -1,6 +1,6 @@
 # CanArslanDev/ableton-live-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CanArslanDev/ableton-live-mcp) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CanArslanDev/ableton-live-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 全面控制 Ableton Live 的服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CanArslanDev/ableton-live-mcp 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-13"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 13, 14, 15, 15]
+    title "CanArslanDev/ableton-live-mcp 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-14"]
+    y-axis "stars" 10 --> 17
+    line [11, 13, 14, 15, 16]
 ```
 
-2026-11-14 10 → 2026-12-13 15（+5）
+2026-11-15 11 → 2026-12-14 16（+5）
 
 
 ---

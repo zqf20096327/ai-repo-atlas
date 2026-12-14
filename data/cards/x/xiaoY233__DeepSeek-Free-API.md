@@ -1,6 +1,6 @@
 # xiaoY233/DeepSeek-Free-API
 
-⭐ 93 · TypeScript · GPL-3.0 · 推送 2026-02-26 · [GitHub](https://github.com/xiaoY233/DeepSeek-Free-API) · [官网](https://platform.deepseek.com/) · 个人维护 · 中文 README
+⭐ 94 · TypeScript · GPL-3.0 · 推送 2026-02-26 · [GitHub](https://github.com/xiaoY233/DeepSeek-Free-API) · [官网](https://platform.deepseek.com/) · 个人维护 · 中文 README
 
 **DeepSeek 网页端逆向免费 API 服务，供自用测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaoY233/DeepSeek-Free-API 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-14 93 → 2026-12-13 93（+0）
+2026-11-15 93 → 2026-12-14 94（+1）
 
 
 ---

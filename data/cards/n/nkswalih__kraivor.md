@@ -1,6 +1,6 @@
 # nkswalih/kraivor
 
-⭐ 53 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nkswalih/kraivor) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nkswalih/kraivor) · 组织维护
 
 **面向工程团队的代码库分析与多 Agent 协作统一工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nkswalih/kraivor 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 52, 53, 53]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 52, 53, 54]
 ```
 
-2026-11-14 52 → 2026-12-13 53（+1）
+2026-11-15 52 → 2026-12-14 54（+2）
 
 
 ---

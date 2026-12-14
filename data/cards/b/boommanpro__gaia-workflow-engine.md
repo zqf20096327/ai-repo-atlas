@@ -2,9 +2,9 @@
 
 ⭐ 224 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 组织维护 · 中文 README
 
-**给开发者的可视化画布 AI 工作流编排引擎，支持对话建流**
+**可视化 AI 工作流引擎：画布编排/对话生成/部署流程**
 
-基于 flowgram.ai 前端与 Java 服务端的可视化工作流平台：无限画布上拖拽编排 LLM 调用、代码执行、HTTP 请求、条件分支与循环等节点；侧栏对话可让 AI 规划并自动创建节点连线，支持单节点测试、整流试运行、token 消耗统计、cron 定时触发与版本 diff/回滚。内置 MCP 服务端，外部 Coding Agent 可接入建流。安装运行细节在 DEVELOPMENT.md，README 本体未含安装命令。
+基于 flowgram.ai 与 Java 服务端的可视化工作流平台：无限画布上拖拽节点（LLM 调用、代码执行、HTTP、条件分支、循环）编排 AI 流程，支持侧栏对话让 AI 自动创建节点连线、节点单独测试与整流试运行、cron 定时触发、版本 diff 与切换。内置 MCP 服务端，外部 Coding Agent 可通过 streamable-http 代为搭建工作流。文档提供快速部署与源码运行指南。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 无限画布拖拽编排，节点含 LLM 调用/代码执行/HTTP/条件分支/循环
-- 对话式建流：AI 分步规划并自动创建节点与连线
-- 内置 MCP 服务端，支持外部 Agent 接入搭建工作流
-- 版本自动记录、两版 diff 对比与 cron 定时自动化
+- 无限画布编排，节点内置 LLM 调用、代码执行、HTTP、条件分支与循环
+- 对话式生成工作流：AI 分步规划、自动创建节点连线
+- MCP 服务端支持外部 Agent 代建工作流
+- cron 定时自动化与版本 diff、一键切换生效版本
 
 ## 适用场景
 
-- 不写代码地设计、测试和部署 AI 工作流
-- 让 Coding Agent 在画布上代为搭建工作流
-- 为工作流配置定时自动运行并回溯历史版本
+- 不写代码，拖拽搭建带 LLM 调用的自动化流程
+- 用自然语言描述需求，让 AI 生成并试跑工作流
+- 为工作流配置 cron 定时任务
+- 让外部 Coding Agent 在画布上代为搭建流程
 
 ## 场景标签
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "boommanpro/gaia-workflow-engine 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
     y-axis "stars" 222 --> 225
     line [223, 224, 224]
 ```
 
-2026-11-14 223 → 2026-12-13 224（+1）
+2026-11-15 223 → 2026-12-14 224（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `76ba99999e43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `3f0a2bf25413` · [字段定义](../../DATASET.md)*

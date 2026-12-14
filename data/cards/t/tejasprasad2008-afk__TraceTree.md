@@ -44,13 +44,13 @@ TraceTree 在隔离的 Docker 沙箱中安装并运行目标包，通过 strace 
 
 ```mermaid
 xychart-beta
-    title "tejasprasad2008-afk/TraceTree 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-13"]
+    title "tejasprasad2008-afk/TraceTree 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-13", "2026-12-14"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45]
+    line [43, 44, 45, 45]
 ```
 
-2026-11-14 43 → 2026-12-13 45（+2）
+2026-11-15 43 → 2026-12-14 45（+2）
 
 
 ---

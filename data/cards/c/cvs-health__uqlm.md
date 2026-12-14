@@ -1,6 +1,6 @@
 # cvs-health/uqlm
 
-⭐ 1,217 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/cvs-health/uqlm) · [官网](https://cvs-health.github.io/uqlm/latest/index.html) · 组织维护
+⭐ 1,216 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/cvs-health/uqlm) · [官网](https://cvs-health.github.io/uqlm/latest/index.html) · 组织维护
 
 **开发者用的 LLM 幻觉检测库：为输出打置信度分**
 
@@ -46,12 +46,12 @@ UQLM 是一个 Python 库，基于不确定性量化技术检测 LLM 输出中�
 ```mermaid
 xychart-beta
     title "cvs-health/uqlm 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-14"]
     y-axis "stars" 1213 --> 1218
-    line [1217, 1216, 1215, 1214, 1215, 1216, 1217, 1217]
+    line [1217, 1216, 1215, 1214, 1215, 1216, 1217, 1216]
 ```
 
-2026-11-14 1,217 → 2026-12-13 1,217（+0）
+2026-11-15 1,217 → 2026-12-14 1,216（-1）
 
 
 ---

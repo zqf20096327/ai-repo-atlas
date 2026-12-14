@@ -1,6 +1,6 @@
 # MurthiNext/ScriptDirector
 
-⭐ 55 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
 
 **把音频与台本自动对齐，生成带时间戳字幕的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MurthiNext/ScriptDirector 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-14 55 → 2026-12-13 55（+0）
+2026-11-15 55 → 2026-12-14 55（+0）
 
 
 ---

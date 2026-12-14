@@ -1,6 +1,6 @@
 # scasella/nanochat-mlx
 
-⭐ 81 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/scasella/nanochat-mlx) · [官网](https://casella.dev/projects.html) · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/scasella/nanochat-mlx) · [官网](https://casella.dev/projects.html) · 个人维护
 
 **在 Apple Silicon 上从零训练并对话自有 ChatGPT 的 MLX 工具**
 
@@ -44,13 +44,13 @@ Karpathy nanochat 的 MLX 移植：在 MacBook 上无 PyTorch 完成数据下载
 
 ```mermaid
 xychart-beta
-    title "scasella/nanochat-mlx 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 77 --> 82
-    line [78, 79, 78, 79, 80, 81, 81]
+    title "scasella/nanochat-mlx 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 77 --> 83
+    line [79, 78, 79, 80, 81, 82]
 ```
 
-2026-11-14 78 → 2026-12-13 81（+3）
+2026-11-15 79 → 2026-12-14 82（+3）
 
 
 ---

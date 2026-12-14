@@ -1,6 +1,6 @@
 # ai-engineering-curriculum/agentic-ai-engineer-learning
 
-⭐ 10 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ai-engineering-curriculum/agentic-ai-engineer-learning) · 组织维护
+⭐ 11 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ai-engineering-curriculum/agentic-ai-engineer-learning) · 组织维护
 
 **面向工程师的多智能体系统构建学习课程（9 模块）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-engineering-curriculum/agentic-ai-engineer-learning 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-13"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-14"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-13 10（+0）
+2026-12-03 10 → 2026-12-14 11（+1）
 
 
 ---

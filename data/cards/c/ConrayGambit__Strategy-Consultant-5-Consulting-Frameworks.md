@@ -1,6 +1,6 @@
 # ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks
 
-⭐ 35 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks) · [官网](https://youtube.com/@conraygambit) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks) · [官网](https://youtube.com/@conraygambit) · 个人维护
 
 **把战略咨询五框架打包成 Claude Skills 与通用 LLM 提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 32 --> 37
+    line [33, 34, 35, 36]
 ```
 
-2026-11-14 33 → 2026-12-13 35（+2）
+2026-11-15 33 → 2026-12-14 36（+3）
 
 
 ---

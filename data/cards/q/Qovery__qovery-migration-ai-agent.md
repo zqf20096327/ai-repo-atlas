@@ -1,6 +1,6 @@
 # Qovery/qovery-migration-ai-agent
 
-⭐ 25 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Qovery/qovery-migration-ai-agent) · [官网](https://migrate.qovery.com) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Qovery/qovery-migration-ai-agent) · [官网](https://migrate.qovery.com) · 组织维护
 
 **用 AI 自动生成配置、把 Heroku 等应用迁移到 Qovery 的工具**
 
@@ -44,12 +44,12 @@ Qovery 维护的应用迁移代理：通过 Heroku 等 API 读取待迁移应用
 ```mermaid
 xychart-beta
     title "Qovery/qovery-migration-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-14 25 → 2026-12-13 25（+0）
+2026-11-15 25 → 2026-12-14 25（+0）
 
 
 ---

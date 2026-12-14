@@ -1,6 +1,6 @@
 # tmlr-group/AlphaHebe
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tmlr-group/AlphaHebe) · [官网](https://alphahebe.org/) · 组织维护 · 中文 README
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tmlr-group/AlphaHebe) · [官网](https://alphahebe.org/) · 组织维护 · 中文 README
 
 **从任务反馈优化 agent harness 与模型权重的研究系统**
 
@@ -45,12 +45,12 @@ AlphaHebe 面向 LLM agent 开发者提供反馈驱动的迭代优化流程：�
 ```mermaid
 xychart-beta
     title "tmlr-group/AlphaHebe 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 4 --> 35
-    line [6, 26, 33, 33]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 1 --> 65
+    line [6, 26, 33, 60]
 ```
 
-2026-12-07 6 → 2026-12-13 33（+27）
+2026-12-07 6 → 2026-12-14 60（+54）
 
 
 ---

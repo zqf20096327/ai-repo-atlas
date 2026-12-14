@@ -1,6 +1,6 @@
 # Thecnfor/cbr-maw
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Thecnfor/cbr-maw) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Thecnfor/cbr-maw) · 个人维护 · 中文 README
 
 **跨境金融风险多智能体研判与学术实验桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Thecnfor/cbr-maw 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-09 13 → 2026-12-13 13（+0）
+2026-12-09 13 → 2026-12-14 13（+0）
 
 
 ---

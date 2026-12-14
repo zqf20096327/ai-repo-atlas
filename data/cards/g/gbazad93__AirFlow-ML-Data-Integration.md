@@ -1,6 +1,6 @@
 # gbazad93/AirFlow-ML-Data-Integration
 
-⭐ 15 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/gbazad93/AirFlow-ML-Data-Integration) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gbazad93/AirFlow-ML-Data-Integration) · 个人维护
 
 **Apache Airflow 天气数据每日 ETL 示例管线，产出供 ML 使用的数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gbazad93/AirFlow-ML-Data-Integration 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-14 15 → 2026-12-13 15（+0）
+2026-11-15 15 → 2026-12-14 15（+0）
 
 
 ---

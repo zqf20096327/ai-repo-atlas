@@ -1,6 +1,6 @@
 # Chen-zexi/open-ptc-agent
 
-⭐ 730 · Python · MIT · 推送 2026-01-21 · [GitHub](https://github.com/Chen-zexi/open-ptc-agent) · 个人维护 · 中文 README
+⭐ 729 · Python · MIT · 推送 2026-01-21 · [GitHub](https://github.com/Chen-zexi/open-ptc-agent) · 个人维护 · 中文 README
 
 **开源实现 Anthropic 程序化工具调用（PTC）的代码执行 Agent 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chen-zexi/open-ptc-agent 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 729 --> 734
-    line [733, 732, 733, 730, 731, 730, 730]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 728 --> 734
+    line [733, 732, 733, 730, 731, 730, 729]
 ```
 
-2026-11-14 733 → 2026-12-13 730（-3）
+2026-11-15 733 → 2026-12-14 729（-4）
 
 
 ---

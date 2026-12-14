@@ -1,6 +1,6 @@
 # Nolan0722/TRAE-Ollama-Bridge
 
-⭐ 220 · JavaScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Nolan0722/TRAE-Ollama-Bridge) · 个人维护 · 中文 README
+⭐ 221 · JavaScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Nolan0722/TRAE-Ollama-Bridge) · 个人维护 · 中文 README
 
 **将本地 Ollama 包装为 OpenAI 兼容接口的桥接代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nolan0722/TRAE-Ollama-Bridge 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 219 --> 221
-    line [220, 220]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 219 --> 222
+    line [220, 221]
 ```
 
-2026-11-14 220 → 2026-12-13 220（+0）
+2026-11-15 220 → 2026-12-14 221（+1）
 
 
 ---

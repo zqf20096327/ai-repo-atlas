@@ -46,12 +46,12 @@ noracu 是一个本地运行的 MCP 服务器，向 Claude Desktop、Claude Code
 ```mermaid
 xychart-beta
     title "sgInnora/noracu 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 5
     line [4, 3, 3]
 ```
 
-2026-11-14 4 → 2026-12-13 3（-1）
+2026-11-15 4 → 2026-12-14 3（-1）
 
 
 ---

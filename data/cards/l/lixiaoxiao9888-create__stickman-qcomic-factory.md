@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lixiaoxiao9888-create/stickman-qcomic-factory 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    title "lixiaoxiao9888-create/stickman-qcomic-factory 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 3 --> 11
-    line [4, 7, 10]
+    line [4, 7, 10, 10]
 ```
 
-2026-12-10 4 → 2026-12-13 10（+6）
+2026-12-10 4 → 2026-12-14 10（+6）
 
 
 ---

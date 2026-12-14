@@ -1,6 +1,6 @@
 # ggml-org/convert
 
-⭐ 83 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/ggml-org/convert) · [官网](https://huggingface.co/ggml-org) · 组织维护
+⭐ 84 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/ggml-org/convert) · [官网](https://huggingface.co/ggml-org) · 组织维护
 
 **将模型批量转换为 GGUF 并上传 Hugging Face 的自动化流水线**
 
@@ -44,13 +44,13 @@ ggml-org 维护的模型转换流水线：通过 convert.sh 将配置在 models/
 
 ```mermaid
 xychart-beta
-    title "ggml-org/convert 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 68 --> 84
-    line [69, 70, 72, 74, 75, 77, 79, 80, 81, 83]
+    title "ggml-org/convert 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 68 --> 85
+    line [69, 70, 72, 74, 75, 77, 79, 80, 81, 83, 84]
 ```
 
-2026-11-14 69 → 2026-12-13 83（+14）
+2026-11-15 69 → 2026-12-14 84（+15）
 
 
 ---

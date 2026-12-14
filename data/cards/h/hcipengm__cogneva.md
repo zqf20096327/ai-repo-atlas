@@ -1,6 +1,6 @@
 # hcipengm/cogneva
 
-⭐ 37 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hcipengm/cogneva) · 个人维护 · 中文 README
+⭐ 37 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hcipengm/cogneva) · 个人维护 · 中文 README
 
 **分布式多智能体自治系统：数字员工长期自主运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hcipengm/cogneva 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-02", "2026-12-13"]
+    title "hcipengm/cogneva 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 36 --> 39
-    line [37, 38, 37, 37]
+    line [38, 37, 37]
 ```
 
-2026-11-14 37 → 2026-12-13 37（+0）
+2026-11-15 38 → 2026-12-14 37（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JustineDevs/roblox-ai-os
 
-⭐ 17 · Lua · 推送 2026-05-12 · [GitHub](https://github.com/JustineDevs/roblox-ai-os) · [官网](https://buymeacoffee.com/justinedevs) · 个人维护
+⭐ 18 · Lua · 推送 2026-05-12 · [GitHub](https://github.com/JustineDevs/roblox-ai-os) · [官网](https://buymeacoffee.com/justinedevs) · 个人维护
 
 **给 Roblox 创作者提供的 Codex CLI 工作流与运行时层**
 
@@ -46,12 +46,12 @@ RCS 是构建在 OpenAI Codex CLI 之上的 Roblox Studio 工作流层，把简�
 ```mermaid
 xychart-beta
     title "JustineDevs/roblox-ai-os 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-14 14 → 2026-12-13 17（+3）
+2026-11-15 14 → 2026-12-14 18（+4）
 
 
 ---

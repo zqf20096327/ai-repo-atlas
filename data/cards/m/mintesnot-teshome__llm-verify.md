@@ -1,6 +1,6 @@
 # mintesnot-teshome/llm-verify
 
-⭐ 50 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mintesnot-teshome/llm-verify) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mintesnot-teshome/llm-verify) · 个人维护
 
 **检测虚假 LLM API：通过行为指纹验证接口是否真在供宣称的模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mintesnot-teshome/llm-verify 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 45 --> 51
-    line [46, 47, 48, 49, 50, 50]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 45 --> 53
+    line [46, 47, 48, 49, 50, 52]
 ```
 
-2026-11-14 46 → 2026-12-13 50（+4）
+2026-11-15 46 → 2026-12-14 52（+6）
 
 
 ---

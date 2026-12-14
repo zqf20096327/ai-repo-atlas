@@ -1,6 +1,6 @@
 # namastexlabs/murmurai
 
-⭐ 47 · Python · MIT · 推送 2025-12-17 · [GitHub](https://github.com/namastexlabs/murmurai) · [官网](https://pypi.org/project/murmurai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管 GPU 转录 API 服务：音频转文字并带说话人分离**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

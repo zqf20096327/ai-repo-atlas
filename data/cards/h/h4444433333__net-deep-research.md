@@ -1,6 +1,6 @@
 # h4444433333/net-deep-research
 
-⭐ 71 · Python · MIT-0 · 推送 2026-08-25 · [GitHub](https://github.com/h4444433333/net-deep-research) · 个人维护 · 中文 README
+⭐ 70 · Python · MIT-0 · 推送 2026-08-25 · [GitHub](https://github.com/h4444433333/net-deep-research) · 个人维护 · 中文 README
 
 **给 AI agent 的网络深度研究技能包：来源核验与证据结构化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "h4444433333/net-deep-research 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 70 --> 74
-    line [73, 72, 71, 71]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 69 --> 74
+    line [73, 72, 71, 70]
 ```
 
-2026-11-14 73 → 2026-12-13 71（-2）
+2026-11-15 73 → 2026-12-14 70（-3）
 
 
 ---

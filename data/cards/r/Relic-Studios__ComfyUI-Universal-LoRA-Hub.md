@@ -1,6 +1,6 @@
 # Relic-Studios/ComfyUI-Universal-LoRA-Hub
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 个人维护
 
 **ComfyUI 多 LoRA 堆叠编排节点，兼容图像/视频模型**
 
@@ -39,6 +39,18 @@
 
 > L3: A standalone, **architecture-agnostic, 100% source-free** ComfyUI Multi-LoRA Stack Orchestrator, Zero-Rewire Inline 
 > L6: > Because `UniversalLoRAHub` and `UniversalLoRAFilter` resolve layer keys dynamically through ComfyUI's native `comf
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Relic-Studios/ComfyUI-Universal-LoRA-Hub 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-13 12 → 2026-12-14 13（+1）
 
 
 ---

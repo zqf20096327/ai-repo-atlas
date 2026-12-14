@@ -42,6 +42,18 @@
 > L116: |Template|(default)|Fast, deterministic, no LLM. Works offline.|
 > L117: |Local LLM|`--local-llm`|Uses Ollama (must be running on your machine). Privacy-first, fully local.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dino-zecevic/gitglimpse 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-13 31 → 2026-12-14 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `536191518c1c` · [字段定义](../../DATASET.md)*

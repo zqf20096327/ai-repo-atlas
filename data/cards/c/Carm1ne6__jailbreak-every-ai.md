@@ -1,6 +1,6 @@
 # Carm1ne6/jailbreak-every-ai
 
-⭐ 43 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
+⭐ 82 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
 
 **为本地 AI 编码代理写入越狱提示词的 CLI 工具，可逐字节还原**
 
@@ -39,6 +39,18 @@
 
 > L13: - It finds Claude Code, Codex and Antigravity on your computer, reads the model set in each one's settings and writ
 > L62: |`jailbreak`|Scans your computer, shows each agent it found with the prompt it would get, and asks before it change
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Carm1ne6/jailbreak-every-ai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 40 --> 85
+    line [43, 82]
+```
+
+2026-12-13 43 → 2026-12-14 82（+39）
 
 
 ---

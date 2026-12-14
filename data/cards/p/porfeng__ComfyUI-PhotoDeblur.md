@@ -1,6 +1,6 @@
 # porfeng/ComfyUI-PhotoDeblur
 
-⭐ 94 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/porfeng/ComfyUI-PhotoDeblur) · 个人维护 · 中文 README
+⭐ 95 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/porfeng/ComfyUI-PhotoDeblur) · 个人维护 · 中文 README
 
 **ComfyUI 照片去模糊节点：HI-Diff/MISCFilter 修复手抖与运动模糊**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "porfeng/ComfyUI-PhotoDeblur 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-13"]
-    y-axis "stars" 90 --> 95
-    line [91, 92, 93, 94, 94]
+    title "porfeng/ComfyUI-PhotoDeblur 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-14"]
+    y-axis "stars" 91 --> 96
+    line [92, 93, 94, 95]
 ```
 
-2026-11-14 91 → 2026-12-13 94（+3）
+2026-11-15 92 → 2026-12-14 95（+3）
 
 
 ---

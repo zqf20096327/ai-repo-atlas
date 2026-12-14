@@ -1,6 +1,6 @@
 # azrinaldi/zcode-bridge
 
-⭐ 14 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/azrinaldi/zcode-bridge) · 个人维护 · 中文 README
+⭐ 15 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/azrinaldi/zcode-bridge) · 个人维护 · 中文 README
 
 **把 ZCode 套餐额度转为 OpenAI/Anthropic 兼容 API 的本地网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "azrinaldi/zcode-bridge 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 15（+1）
 
 
 ---

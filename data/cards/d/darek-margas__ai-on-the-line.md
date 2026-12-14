@@ -1,6 +1,6 @@
 # darek-margas/ai-on-the-line
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/darek-margas/ai-on-the-line) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/darek-margas/ai-on-the-line) · 个人维护
 
 **自托管语音代理：替你打电话问事、代接并甄别来电**
 
@@ -41,6 +41,18 @@
 > L5: The agent is called Jenny, after its voice. Jenny is a conversation agent: she is given a goal, some questions and a
 > L21: So Claude does the thinking around the call: it finds the numbers, writes a brief for each call, and afterwards rea
 > L89: The state lives in the server, not in a chat. Claude and ChatGPT are both connected to it and have both worked on t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darek-margas/ai-on-the-line 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

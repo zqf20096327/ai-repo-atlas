@@ -1,6 +1,6 @@
 # biocontext-ai/knowledgebase-mcp
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/biocontext-ai/knowledgebase-mcp) · [官网](https://biocontext.ai/registry/biocontext-ai/knowledgebase-mcp) · 组织维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/biocontext-ai/knowledgebase-mcp) · [官网](https://biocontext.ai/registry/biocontext-ai/knowledgebase-mcp) · 组织维护
 
 **生物医学 MCP 服务器：让 agentic AI 统一检索生物医学数据库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "biocontext-ai/knowledgebase-mcp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-14"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-14 32 → 2026-12-13 33（+1）
+2026-11-15 32 → 2026-12-14 33（+1）
 
 
 ---

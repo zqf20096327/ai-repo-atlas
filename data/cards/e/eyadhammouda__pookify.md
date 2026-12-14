@@ -1,6 +1,6 @@
 # eyadhammouda/pookify
 
-⭐ 40 · Swift · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/eyadhammouda/pookify) · [官网](https://pookify.vercel.app/) · 个人维护
+⭐ 39 · Swift · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/eyadhammouda/pookify) · [官网](https://pookify.vercel.app/) · 个人维护
 
 **在 MacBook 刘海处显示 Claude Code 会话状态的菜单栏应用**
 
@@ -45,12 +45,12 @@ macOS 原生 SwiftUI 应用，将多个 Claude Code 会话状态以 Dynamic Isla
 ```mermaid
 xychart-beta
     title "eyadhammouda/pookify 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 38 --> 41
+    line [40, 39]
 ```
 
-2026-11-14 40 → 2026-12-13 40（+0）
+2026-11-15 40 → 2026-12-14 39（-1）
 
 
 ---

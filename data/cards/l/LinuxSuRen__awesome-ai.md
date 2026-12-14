@@ -1,6 +1,6 @@
 # LinuxSuRen/awesome-ai
 
-⭐ 19 · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/LinuxSuRen/awesome-ai) · [官网](https://linuxsuren.github.io/awesome-ai/) · 个人维护 · 中文 README
+⭐ 19 · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/LinuxSuRen/awesome-ai) · [官网](https://linuxsuren.github.io/awesome-ai/) · 个人维护 · 中文 README
 
 **AI 工具分类收录清单：对话、编程、开发、图像生成等 82+ 条**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "LinuxSuRen/awesome-ai 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-14 18 → 2026-12-13 19（+1）
+2026-11-15 18 → 2026-12-14 19（+1）
 
 
 ---

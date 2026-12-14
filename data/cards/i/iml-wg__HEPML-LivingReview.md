@@ -1,6 +1,6 @@
 # iml-wg/HEPML-LivingReview
 
-⭐ 458 · TeX · 推送 2026-12-07 · [GitHub](https://github.com/iml-wg/HEPML-LivingReview) · [官网](https://iml-wg.github.io/HEPML-LivingReview) · 组织维护
+⭐ 459 · TeX · 推送 2026-12-07 · [GitHub](https://github.com/iml-wg/HEPML-LivingReview) · [官网](https://iml-wg.github.io/HEPML-LivingReview) · 组织维护
 
 **粒子物理机器学习文献的持续综述清单（已冻结归档）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iml-wg/HEPML-LivingReview 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-23", "2026-12-13"]
-    y-axis "stars" 454 --> 459
-    line [455, 456, 457, 458, 458]
+    title "iml-wg/HEPML-LivingReview 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-12-14"]
+    y-axis "stars" 455 --> 460
+    line [456, 457, 458, 459]
 ```
 
-2026-11-14 455 → 2026-12-13 458（+3）
+2026-11-15 456 → 2026-12-14 459（+3）
 
 
 ---

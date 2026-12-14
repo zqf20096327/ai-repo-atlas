@@ -1,6 +1,6 @@
 # astack-tech/astack
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/astack-tech/astack) · [官网](https://astack.tech) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/astack-tech/astack) · [官网](https://astack.tech) · 个人维护 · 中文 README
 
 **TypeScript 组件化框架：构建 AI 应用与 Agent**
 
@@ -45,13 +45,13 @@ AStack 是面向 AI 应用的 TypeScript 框架，核心规则是一切皆组件
 
 ```mermaid
 xychart-beta
-    title "astack-tech/astack 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 35 --> 46
-    line [36, 38, 44, 45]
+    title "astack-tech/astack 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 35 --> 48
+    line [36, 38, 44, 45, 47]
 ```
 
-2026-11-14 36 → 2026-12-13 45（+9）
+2026-11-15 36 → 2026-12-14 47（+11）
 
 
 ---

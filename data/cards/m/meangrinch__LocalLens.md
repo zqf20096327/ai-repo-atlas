@@ -1,6 +1,6 @@
 # meangrinch/LocalLens
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/meangrinch/LocalLens) · 个人维护 · 中文 README
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/meangrinch/LocalLens) · 个人维护 · 中文 README
 
 **本地图片/视频库的离线语义搜索与去重工具**
 
@@ -45,13 +45,13 @@ LocalLens 是一个离线视觉搜索引擎，将本地图片与视频目录索�
 
 ```mermaid
 xychart-beta
-    title "meangrinch/LocalLens 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 31 --> 39
-    line [32, 33, 34, 35, 36, 37, 38]
+    title "meangrinch/LocalLens 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 31 --> 40
+    line [32, 33, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-14 32 → 2026-12-13 38（+6）
+2026-11-15 32 → 2026-12-14 39（+7）
 
 
 ---

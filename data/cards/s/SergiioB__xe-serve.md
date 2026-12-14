@@ -1,6 +1,6 @@
 # SergiioB/xe-serve
 
-⭐ 78 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
+⭐ 87 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
 **面向 Intel Arc Xe2 GPU 的独立 LLM 推理引擎与 OpenAI 兼容服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SergiioB/xe-serve 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 12 --> 84
-    line [18, 25, 39, 56, 69, 78]
+    title "SergiioB/xe-serve 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 12 --> 93
+    line [18, 25, 39, 56, 69, 78, 87]
 ```
 
-2026-12-06 18 → 2026-12-13 78（+60）
+2026-12-06 18 → 2026-12-14 87（+69）
 
 
 ---

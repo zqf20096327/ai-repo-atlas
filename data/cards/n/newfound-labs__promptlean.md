@@ -41,6 +41,18 @@
 > L19: PromptLean is a curated, open-source library of 120 prompts across 14 categories — from code review and SQL optimiz
 > L123: |Tool|Free|Open source|Token variants|Model benchmarks|14+ categories|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newfound-labs/promptlean 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-13 15 → 2026-12-14 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b2174c5ce6eb` · [字段定义](../../DATASET.md)*

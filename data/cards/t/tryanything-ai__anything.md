@@ -1,6 +1,6 @@
 # tryanything-ai/anything
 
-⭐ 318 · Rust · 推送 2026-06-04 · [GitHub](https://github.com/tryanything-ai/anything) · [官网](https://tryanything.xyz) · 组织维护
+⭐ 319 · Rust · 推送 2026-06-04 · [GitHub](https://github.com/tryanything-ai/anything) · [官网](https://tryanything.xyz) · 组织维护
 
 **Rust 编写的全栈 AI 自动化工作流框架，面向用户**
 
@@ -45,12 +45,12 @@ Anything 是用 Rust 编写的全栈 AI 自动化框架，提供拖拽式 Workfl
 ```mermaid
 xychart-beta
     title "tryanything-ai/anything 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 312 --> 319
-    line [313, 314, 315, 316, 317, 318, 318]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 312 --> 320
+    line [313, 314, 315, 316, 317, 318, 319]
 ```
 
-2026-11-14 313 → 2026-12-13 318（+5）
+2026-11-15 313 → 2026-12-14 319（+6）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/vscode-linux-build-agent 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    title "microsoft/vscode-linux-build-agent 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-13", "2026-12-14"]
     y-axis "stars" 45 --> 49
-    line [46, 47, 48]
+    line [46, 47, 48, 48]
 ```
 
-2026-11-14 46 → 2026-12-13 48（+2）
+2026-11-15 46 → 2026-12-14 48（+2）
 
 
 ---

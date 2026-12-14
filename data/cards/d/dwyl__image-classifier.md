@@ -1,6 +1,6 @@
 # dwyl/image-classifier
 
-⭐ 36 · Jupyter Notebook · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dwyl/image-classifier) · 组织维护
+⭐ 36 · Jupyter Notebook · GPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dwyl/image-classifier) · 组织维护
 
 **Elixir/Phoenix 图像描述与语义搜索的分步教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dwyl/image-classifier 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-14 36 → 2026-12-13 36（+0）
+2026-11-15 36 → 2026-12-14 36（+0）
 
 
 ---

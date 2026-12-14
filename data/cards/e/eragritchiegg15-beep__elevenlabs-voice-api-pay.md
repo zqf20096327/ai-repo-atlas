@@ -1,6 +1,6 @@
 # eragritchiegg15-beep/elevenlabs-voice-api-pay
 
-⭐ 128 · 推送 2026-11-03 · [GitHub](https://github.com/eragritchiegg15-beep/elevenlabs-voice-api-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 126 · 推送 2026-11-03 · [GitHub](https://github.com/eragritchiegg15-beep/elevenlabs-voice-api-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡为 ElevenLabs 等平台付费的营销文**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "eragritchiegg15-beep/elevenlabs-voice-api-pay 星数(近 13 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 61 --> 136
-    line [70, 67, 71, 90, 113, 114, 115, 120, 125, 130, 127, 128, 128]
+    line [70, 67, 71, 90, 113, 114, 115, 120, 125, 130, 127, 128, 126]
 ```
 
-2026-11-14 70 → 2026-12-13 128（+58）
+2026-11-15 70 → 2026-12-14 126（+56）
 
 
 ---

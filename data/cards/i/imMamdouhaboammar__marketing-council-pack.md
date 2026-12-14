@@ -1,6 +1,6 @@
 # imMamdouhaboammar/marketing-council-pack
 
-⭐ 11 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/imMamdouhaboammar/marketing-council-pack) · [官网](https://prepilot.cloud) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/imMamdouhaboammar/marketing-council-pack) · [官网](https://prepilot.cloud) · 个人维护
 
 **面向多 Agent 宿主的营销策略技能包：路由、诊断、证据把关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imMamdouhaboammar/marketing-council-pack 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-04 10 → 2026-12-13 11（+1）
+2026-12-04 10 → 2026-12-14 12（+2）
 
 
 ---

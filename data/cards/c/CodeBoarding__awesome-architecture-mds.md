@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "CodeBoarding/awesome-architecture-mds 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-27", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 169 --> 173
-    line [170, 171, 172, 171, 171]
+    title "CodeBoarding/awesome-architecture-mds 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 170 --> 173
+    line [171, 172, 171, 171]
 ```
 
-2026-11-14 170 → 2026-12-13 171（+1）
+2026-11-15 171 → 2026-12-14 171（+0）
 
 
 ---

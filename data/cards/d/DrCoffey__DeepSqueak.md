@@ -1,6 +1,6 @@
 # DrCoffey/DeepSqueak
 
-⭐ 437 · MATLAB · BSD-3-Clause · 推送 2026-04-08 · [GitHub](https://github.com/DrCoffey/DeepSqueak) · 组织维护
+⭐ 439 · MATLAB · BSD-3-Clause · 推送 2026-04-08 · [GitHub](https://github.com/DrCoffey/DeepSqueak) · 组织维护
 
 **检测啮齿动物超声发声（USV）的 MATLAB 深度学习工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DrCoffey/DeepSqueak 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 436 --> 438
-    line [437, 437]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 436 --> 440
+    line [437, 439]
 ```
 
-2026-11-14 437 → 2026-12-13 437（+0）
+2026-11-15 437 → 2026-12-14 439（+2）
 
 
 ---

@@ -45,12 +45,12 @@ langchain-ai 维护的 Python 模板项目，演示用 LangGraph 的 HTTP 配置
 ```mermaid
 xychart-beta
     title "langchain-ai/langgraph-fullstack-python 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 157 --> 159
     line [158, 158]
 ```
 
-2026-11-14 158 → 2026-12-13 158（+0）
+2026-11-15 158 → 2026-12-14 158（+0）
 
 
 ---

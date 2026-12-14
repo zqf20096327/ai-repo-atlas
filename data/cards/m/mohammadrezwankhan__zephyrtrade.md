@@ -1,6 +1,6 @@
 # mohammadrezwankhan/zephyrtrade
 
-⭐ 13 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mohammadrezwankhan/zephyrtrade) · [官网](https://mktrade.co.business/) · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mohammadrezwankhan/zephyrtrade) · [官网](https://mktrade.co.business/) · 个人维护
 
 **风电市场研究的本地交互实验台：合成预测、报价优化与收益回测**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohammadrezwankhan/zephyrtrade 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 11, 12, 13, 12, 13]
+    title "mohammadrezwankhan/zephyrtrade 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 11, 12, 13, 12, 13, 15]
 ```
 
-2026-11-14 11 → 2026-12-13 13（+2）
+2026-11-15 11 → 2026-12-14 15（+4）
 
 
 ---

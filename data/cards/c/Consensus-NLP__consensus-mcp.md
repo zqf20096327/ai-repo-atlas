@@ -1,6 +1,6 @@
 # Consensus-NLP/consensus-mcp
 
-⭐ 30 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
+⭐ 31 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
 
 **Consensus 学术搜索的官方 MCP 服务器，供 AI 客户端检索 2.2 亿+论文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Consensus-NLP/consensus-mcp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
     y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    line [31, 30, 31]
 ```
 
-2026-11-14 31 → 2026-12-13 30（-1）
+2026-11-15 31 → 2026-12-14 31（+0）
 
 
 ---

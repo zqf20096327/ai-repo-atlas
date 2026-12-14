@@ -1,6 +1,6 @@
 # arcmira/arcmira
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/arcmira/arcmira) · [官网](https://arcmira.com) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/arcmira/arcmira) · [官网](https://arcmira.com) · 组织维护
 
 **Arcmira 官方 TypeScript SDK/CLI：搜索 YouTube 转录与品牌提及**
 
@@ -46,12 +46,12 @@ Arcmira 平台的官方 TypeScript/JavaScript SDK 与 CLI：通过 API 拉取 Yo
 ```mermaid
 xychart-beta
     title "arcmira/arcmira 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 15 --> 18
-    line [17, 16, 16]
+    line [17, 16, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 16（-1）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

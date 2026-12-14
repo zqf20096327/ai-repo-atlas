@@ -1,6 +1,6 @@
 # yoshoku/hnswlib-node
 
-⭐ 139 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yoshoku/hnswlib-node) · [官网](https://www.npmjs.com/package/hnswlib-node) · 个人维护
+⭐ 139 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yoshoku/hnswlib-node) · [官网](https://www.npmjs.com/package/hnswlib-node) · 个人维护
 
 **为 Node.js/TypeScript 提供 Hnswlib 近似最近邻搜索绑定**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yoshoku/hnswlib-node 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-11-14 139 → 2026-12-13 139（+0）
+2026-11-15 139 → 2026-12-14 139（+0）
 
 
 ---

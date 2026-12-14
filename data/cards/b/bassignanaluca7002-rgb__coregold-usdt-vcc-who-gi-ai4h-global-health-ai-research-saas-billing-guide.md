@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide
 
-⭐ 58 · 推送 2026-12-08 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 66 · 推送 2026-12-08 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向科研团队的 USDT 虚拟卡平台 CoreGold 开卡充值指南**
 
@@ -44,13 +44,13 @@ README 以 GI-AI4H 会议资讯为引子，主体是 CoreGold 虚拟卡平台的
 
 ```mermaid
 xychart-beta
-    title "bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 16 --> 61
-    line [19, 36, 58]
+    title "bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 15 --> 70
+    line [19, 36, 58, 66]
 ```
 
-2026-12-10 19 → 2026-12-13 58（+39）
+2026-12-10 19 → 2026-12-14 66（+47）
 
 
 ---

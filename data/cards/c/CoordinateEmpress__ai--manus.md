@@ -44,13 +44,13 @@ Manus 是面向个人用户的自主 AI Agent：接收自然语言指令后代�
 
 ```mermaid
 xychart-beta
-    title "CoordinateEmpress/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 18 --> 300
-    line [277, 169, 41, 41]
+    title "CoordinateEmpress/ai--manus 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 29 --> 181
+    line [169, 41, 41]
 ```
 
-2026-11-14 277 → 2026-12-13 41（-236）
+2026-11-15 169 → 2026-12-14 41（-128）
 
 
 ---

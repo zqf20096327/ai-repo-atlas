@@ -1,10 +1,10 @@
 # cardmagic/classifier
 
-⭐ 746 · Ruby · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 组织维护
+⭐ 747 · Ruby · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 组织维护
 
-**Ruby 文本分类库：五种算法、CLI 与预训练模型注册表**
+**Ruby 文本分类库：贝叶斯/LSI/KNN/逻辑回归/TF-IDF 及 CLI**
 
-Ruby 生态的文本分类库，提供 Naive Bayes、LSI、k-NN、Logistic Regression 四种分类器与 TF-IDF 向量化，附 `classifier` 和 `keywords` 两个命令行工具及预训练模型（如垃圾短信识别）。LSI 采用 Brand 增量算法避免整索引重建，性能部分由内置 C 扩展加速（不可用时回退纯 Ruby）；支持流式训练多 GB 数据集、可插拔持久化后端（文件/内存内置，Redis/S3 等自定义）、n-gram 分词与批量分类。通过 RubyGems 或 Homebrew 安装，另有 Claude Code 插件形式。
+以 Ruby gem 形式提供文本分类能力，包含 Naive Bayes、LSI、k-NN、Logistic Regression 四种分类器与 TF-IDF 向量化，附带 `classifier` 与 `keywords` 两个命令行工具和预训练模型注册表。LSI 用内置 C 扩展加速并支持增量添加文档（Brand 算法），训练支持流式读取多 GB 数据，模型可持久化到文件、内存或自定义后端（Redis/S3/SQL），另提供 Rails 集成生成器与 Claude Code 插件。需 Ruby 3.3+ 才能使用 Ractor 并行批分类。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@ Ruby 生态的文本分类库，提供 Naive Bayes、LSI、k-NN、Logistic Regre
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种分类器 + TF-IDF 向量化，附 classifier/keywords 两个 CLI
-- LSI 增量添加文档无需整索引重建，C 扩展加速并回退纯 Ruby
-- 流式训练支持多 GB 数据集，持久化后端可插拔（文件/内存/自定义）
-- 支持 n-gram、日文/中文分词器与 Ractor 批量并行分类
+- 四种分类器加 TF-IDF 向量化，含 `classifier`/`keywords` CLI 与预训练模型
+- LSI 增量添加文档无需全量重建，C 扩展加速
+- 流式训练支持多 GB 数据集，可插拔存储后端
+- 支持中日文等分词器与 Ractor 并行批分类
 
 ## 适用场景
 
-- 垃圾短信/评论情感等文本二分类
-- 训练自己的分类模型并保存为 JSON 复用
-- 用 TF-IDF 提取语料的重点关键词
-- 在 Claude Code 中以技能方式调用文本分类
+- 训练垃圾短信/评论情感分类模型并即时判别文本类别
+- 用 keywords 命令从语料中提取 TF-IDF 关键词
+- 在 Rails 应用中把训练好的分类模型存入数据库共享
+- 无需 Ruby 项目，直接用 brew 安装 CLI 分类文本
 
 ## 场景标签
 
- · 领域:机器学习/自然语言处理
+ · 领域:自然语言处理/机器学习库
 
 ## 证据(README 行号)
 
 > L7: Text classification in Ruby. Five algorithms, native performance, streaming support.
-> L40: classifier -r sms-spam-filter "You won a free iPhone"
+> L141: classifier = Classifier::Bayes.new(:spam, :ham)
+> L163: lsi.classify("My puppy barks")  # => "dog"
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cardmagic/classifier 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 739 --> 747
-    line [741, 740, 743, 746]
+    title "cardmagic/classifier 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 739 --> 748
+    line [741, 740, 743, 746, 747]
 ```
 
-2026-11-14 741 → 2026-12-13 746（+5）
+2026-11-15 741 → 2026-12-14 747（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c9c320b6739a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b2955b0d65db` · [字段定义](../../DATASET.md)*

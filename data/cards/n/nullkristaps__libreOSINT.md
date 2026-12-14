@@ -1,6 +1,6 @@
 # nullkristaps/libreOSINT
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nullkristaps/libreOSINT) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nullkristaps/libreOSINT) · 个人维护
 
 **本地优先的 OSINT 与关联分析工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nullkristaps/libreOSINT 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-10 7 → 2026-12-13 7（+0）
+2026-12-10 7 → 2026-12-14 8（+1）
 
 
 ---

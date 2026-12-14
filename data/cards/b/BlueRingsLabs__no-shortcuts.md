@@ -1,6 +1,6 @@
 # BlueRingsLabs/no-shortcuts
 
-⭐ 180 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/BlueRingsLabs/no-shortcuts) · 个人维护
+⭐ 181 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/BlueRingsLabs/no-shortcuts) · 个人维护
 
 **面向工程师的免费系统化 AI/ML/DL 课程：173 课、166 可运行实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BlueRingsLabs/no-shortcuts 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 174 --> 181
-    line [175, 176, 177, 178, 179, 180, 180]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 174 --> 182
+    line [175, 176, 177, 178, 179, 180, 181]
 ```
 
-2026-11-14 175 → 2026-12-13 180（+5）
+2026-11-15 175 → 2026-12-14 181（+6）
 
 
 ---

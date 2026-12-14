@@ -1,6 +1,6 @@
 # ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide
 
-⭐ 83 · 推送 2026-12-03 · [GitHub](https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 91 · 推送 2026-12-03 · [GitHub](https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境出海团队的 Gemini 4 Live 实时语音客服解读与支付管理指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 11 --> 89
-    line [17, 26, 37, 44, 61, 83]
+    title "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 98
+    line [17, 26, 37, 44, 61, 83, 91]
 ```
 
-2026-12-04 17 → 2026-12-13 83（+66）
+2026-12-04 17 → 2026-12-14 91（+74）
 
 
 ---

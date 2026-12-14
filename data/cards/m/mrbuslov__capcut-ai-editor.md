@@ -1,6 +1,6 @@
 # mrbuslov/capcut-ai-editor
 
-⭐ 131 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/mrbuslov/capcut-ai-editor) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/mrbuslov/capcut-ai-editor) · 个人维护
 
 **给视频创作者的 MCP 服务器：在剪映工程内自动去静音与重复片段**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrbuslov/capcut-ai-editor 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 124 --> 132
-    line [125, 126, 129, 128, 129, 130, 131, 131]
+    title "mrbuslov/capcut-ai-editor 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 125 --> 133
+    line [126, 129, 128, 129, 130, 131, 132]
 ```
 
-2026-11-14 125 → 2026-12-13 131（+6）
+2026-11-15 126 → 2026-12-14 132（+6）
 
 
 ---

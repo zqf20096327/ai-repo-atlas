@@ -1,6 +1,6 @@
 # e2sy/opencode
 
-⭐ 45 · PowerShell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/e2sy/opencode) · [官网](https://opencode.ai) · 个人维护
+⭐ 47 · PowerShell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/e2sy/opencode) · [官网](https://opencode.ai) · 个人维护
 
 **OpenCode 的人格层套件：一个脚本安装/一键还原固定语气 agent**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "e2sy/opencode 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 5 --> 48
-    line [8, 28, 39, 40, 45]
+    title "e2sy/opencode 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 50
+    line [8, 28, 39, 40, 45, 47]
 ```
 
-2026-12-07 8 → 2026-12-13 45（+37）
+2026-12-07 8 → 2026-12-14 47（+39）
 
 
 ---

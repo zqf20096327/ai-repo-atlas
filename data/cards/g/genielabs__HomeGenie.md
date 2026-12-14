@@ -1,10 +1,10 @@
 # genielabs/HomeGenie
 
-⭐ 461 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/genielabs/HomeGenie) · [官网](https://homegenie.it) · 组织维护
+⭐ 462 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/genielabs/HomeGenie) · [官网](https://homegenie.it) · 组织维护
 
-**本地优先的开源智能家居自动化服务器，内置本地 Agentic AI**
+**本地优先的开源智能家居自动化平台，内置本地 Agentic AI**
 
-面向家庭与楼宇自动化的开源自托管生态：包含 DIY 设备固件、后端服务与移动/平板应用，全部本地运行不依赖云端。设备控制通过 X10、Z-Wave、ZigBee、GPIO 等多协议驱动接入；自动化可用 Visual Editor 无代码搭建，或用 C#/JavaScript/Python 编写程序。AI 部分在本地服务器上运行 LLM 实现自然语言控制与自主推理，集成 YOLO 目标检测/分割/姿态估计于服务器、ESP32-CAM 与 IP 摄像头，并通过 Whisper/Piper 提供本地语音识别与合成。安装为 ZIP 解压即用，支持 systemd/Windows 服务。
+HomeGenie 是一个云无关、本地优先的智能家居自动化生态系统，包含 DIY 设备固件、后端服务与移动/平板应用。自动化可通过 Visual Editor 无代码搭建，或用 C#/JavaScript/Python 编写程序；驱动层支持 X10、Z-Wave、ZigBee、GPIO、SPI、I2C 等多协议。AI 方面提供本地运行的 LLM 对话与自然语言控制、基于 YOLO 的目标检测/分割/姿态估计（服务器端、ESP32-CAM、IP 摄像头）、Whisper/Piper 本地语音识别与合成。分发方式为按平台/架构/GPU 加速区分的 ZIP 包，解压即运行。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 100% 本地运行 LLM 的自然语言控制与调度（Genie Commands）
-- YOLO 系列（检测/实例分割/姿态估计）部署于服务器与 ESP32-CAM/IP 摄像头
+- 100% 本地运行 LLM，提供自主推理与自然语言设备控制
+- YOLO 集成的 AI Vision Suite：目标检测、实例分割、姿态估计
 - C#/JavaScript/Python 可编程 API 与可视化流程编辑器
-- ZIP 解压即用，含内置 demo 配置与 90+ 语言 UI
+- 多协议驱动（X10、Z-Wave、ZigBee、GPIO、IR/RF 等）与 90+ 语言 UI
 
 ## 适用场景
 
-- 自托管家庭自动化中枢，接入 Z-Wave/ZigBee/X10 等设备
-- 用本地摄像头做目标检测的家庭安防场景
-- 离线语音助手控制家中设备，数据不出内网
-- 在树莓派上搭建低功耗自动化服务器
+- 搭建不依赖云服务的本地智能家居系统
+- 在服务器或树莓派上本地运行 LLM 控制家居设备
+- 用 IP 摄像头或 ESP32-CAM 做本地目标检测
+- 用可视化编辑器或 C#/Python 脚本编写自动化场景
 
 ## 场景标签
 
-`语音 Agent` `语音识别` `目标检测` `工作流自动化` · 领域:效率与自动化
+`语音识别` `目标检测` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13: HomeGenie is an open-source, cloud-independent ecosystem for smart automation.
+> L21: Create automations easily with the Visual Editor, or activate the built-in AI features
 > L31: - **100% Local Agentic AI:** Run state-of-the-art LLMs directly on your HomeGenie
-> L43: - **Multi-protocol Support:** Integrated drivers for X10, Z-Wave, ZigBee, GPIO, SPI,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "genielabs/HomeGenie 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 458 --> 462
-    line [459, 460, 459, 460, 461, 460, 461, 461]
+    title "genielabs/HomeGenie 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 458 --> 463
+    line [460, 459, 460, 461, 460, 461, 462]
 ```
 
-2026-11-14 459 → 2026-12-13 461（+2）
+2026-11-15 460 → 2026-12-14 462（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f755d2c2bd6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `62bdfebfea65` · [字段定义](../../DATASET.md)*

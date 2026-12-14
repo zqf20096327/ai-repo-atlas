@@ -1,6 +1,6 @@
 # Nikhil-creat/agentshield-x
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Nikhil-creat/agentshield-x) · [官网](https://nikhil-creat.github.io/agentshield-x/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 LLM/RAG/多 Agent 系统提供零信任安全与治理的防护层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

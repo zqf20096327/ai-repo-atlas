@@ -1,6 +1,6 @@
 # p2plabsxyz/peer-llm
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
 
 **把多台设备的内存与算力组成 P2P 网格，共同运行本地 LLM**
 
@@ -40,6 +40,18 @@
 > L3: Your laptop, desktop and phone each have some memory. peer-llm joins them
 > L105: 6. **Work with your apps.** Each device serves an OpenAI and Ollama
 > L126: |`@p2plabs/peer-llm`|The core: the mesh, the scheduler and the protocol. It runs in Node and in Bare, which is how
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "p2plabsxyz/peer-llm 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-13 4 → 2026-12-14 5（+1）
 
 
 ---

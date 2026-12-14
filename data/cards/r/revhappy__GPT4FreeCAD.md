@@ -1,6 +1,6 @@
 # revhappy/GPT4FreeCAD
 
-⭐ 71 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/revhappy/GPT4FreeCAD) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/revhappy/GPT4FreeCAD) · 个人维护
 
 **FreeCAD 工作台：用自然语言生成可编辑的参数化 CAD 几何**
 
@@ -47,12 +47,12 @@ FreeCAD 插件，把英文描述经 LLM（Gemini/OpenAI/Claude/Grok/OpenRouter �
 ```mermaid
 xychart-beta
     title "revhappy/GPT4FreeCAD 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-14"]
     y-axis "stars" 69 --> 73
-    line [70, 71, 72, 71, 71]
+    line [70, 71, 72, 71, 72]
 ```
 
-2026-11-14 70 → 2026-12-13 71（+1）
+2026-11-15 70 → 2026-12-14 72（+2）
 
 
 ---

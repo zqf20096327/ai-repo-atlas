@@ -1,10 +1,10 @@
 # stefan-jansen/machine-learning-for-trading
 
-⭐ 22,344 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
+⭐ 22,353 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
 
-**给量化研究者提供从数据到实盘的 ML 交易策略代码（27 章配套）**
+**《Machine Learning for Trading》第3版配套代码：27章教程与9个案例研究**
 
-Stefan Jansen 所著《Machine Learning for Trading》第三版的配套代码库，覆盖 27 章、九个贯穿全书的案例研究（ETF、加密永续、日内股票、期权、外汇、期货等），围绕一条从数据基础设施、策略研究、回测评估到部署监控的端到端工作流组织。第三版新增模型工具箱（梯度提升、时间序列深度架构）、生成式 AI（SEC 文件 RAG、知识图谱、多智能体研究系统）、因果机器学习、强化学习与合成金融数据等章节；数据层采用 Polars，每章提供可复现 Docker 环境。配套书籍、课程与 Discord 社区。
+Stefan Jansen 所著《Machine Learning for Trading》第3版的配套代码仓库，按章节组织为 27 章，围绕一条从数据基础设施、策略研究到部署监控的端到端工作流展开，包含九个贯穿全书的案例研究（ETF、加密永续、日内股票、期权、外汇、期货等）。模型工具箱覆盖梯度提升、深度时序架构、生成式 AI（SEC 文件 RAG、Graph RAG、多智能体研究系统）、因果机器学习与强化学习；数据层使用 Polars，每章提供可复现 Docker 环境。面向读者学习将研究想法转化为可运行策略的过程。
 
 ## 筛选速览
 
@@ -25,39 +25,39 @@ Stefan Jansen 所著《Machine Learning for Trading》第三版的配套代码�
 
 ## 能力要点
 
-- 27 章代码与九个贯穿全书的端到端案例研究
-- 每章附可复现 Docker 环境与 Polars 数据层
-- 覆盖生成式 AI、因果 ML、强化学习、合成金融数据等新章节
-- 含实盘交易系统（Interactive Brokers、Alpaca、QuantConnect）与 MLOps 内容
+- 27 章代码与九个贯穿全书端到端管线的案例研究
+- 每章提供可复现 Docker 环境，数据层使用 Polars
+- 覆盖 RAG、知识图谱、多智能体等生成式 AI 内容
+- 方法学主题含 walk-forward 交叉验证与 Deflated Sharpe Ratio
 
 ## 适用场景
 
-- 按书学习如何把一个研究想法变成可运行的交易策略
-- 复现九个不同资产类别的策略研究流水线
-- 搭建 ML 交易策略的研究到生产工作流
+- 跟随书籍章节学习机器学习交易策略的研发流程
+- 参考九个案例研究在不同资产类别上复现策略管线
+- 了解回测过拟合控制与部署监控的工程实践
 
 ## 场景标签
 
-`金融量化` `教程课程` `强化学习` `RAG` · 领域:知识与检索
+`教程课程` `金融量化` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: The code for *Machine Learning for Trading, 3rd Edition* by
 > L8: Stefan Jansen: 27 chapters and nine case studies, rebuilt
-> L40: The whole book traces one path: from data infrastructure and strategy research, across an *evidence boundary* that
+> L36: ## Contents
+> L78: The structural centerpiece of the third edition is **nine case studies** that run the length of the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "stefan-jansen/machine-learning-for-trading 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 21763 --> 22396
-    line [21815, 21826, 21840, 21865, 21891, 21907, 21920, 21934, 21960, 22011, 22053, 22079, 22099, 22106, 22118, 22158, 22187, 22210, 22241, 22254, 22276, 22291, 22320, 22333, 22344]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 21774 --> 22405
+    line [21826, 21840, 21865, 21891, 21907, 21920, 21934, 21960, 22011, 22053, 22079, 22099, 22106, 22118, 22158, 22187, 22210, 22241, 22254, 22276, 22291, 22320, 22333, 22344, 22353]
 ```
 
-2026-11-14 21,815 → 2026-12-13 22,344（+529）
+2026-11-15 21,826 → 2026-12-14 22,353（+527）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `40a41cd8fefc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `97e1c1d3400c` · [字段定义](../../DATASET.md)*

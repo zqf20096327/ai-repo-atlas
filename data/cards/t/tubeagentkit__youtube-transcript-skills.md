@@ -1,6 +1,6 @@
 # tubeagentkit/youtube-transcript-skills
 
-⭐ 41 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-skills) · [官网](https://getyoutubetranscript.com) · 组织维护
+⭐ 41 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-skills) · [官网](https://getyoutubetranscript.com) · 组织维护
 
 **给 AI agent 获取 YouTube 字幕/频道/播放列表数据的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tubeagentkit/youtube-transcript-skills 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-14 41 → 2026-12-13 41（+0）
+2026-11-15 41 → 2026-12-14 41（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "felipebossolani/roadmap-engenharia-ia 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "felipebossolani/roadmap-engenharia-ia 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 57 --> 105
-    line [61, 92, 96, 101]
+    line [61, 92, 96, 101, 101]
 ```
 
-2026-12-09 61 → 2026-12-13 101（+40）
+2026-12-09 61 → 2026-12-14 101（+40）
 
 
 ---

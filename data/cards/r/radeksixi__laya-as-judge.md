@@ -1,6 +1,6 @@
 # radeksixi/laya-as-judge
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/radeksixi/laya-as-judge) · [官网](https://pypi.org/project/laya-as-judge/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/radeksixi/laya-as-judge) · [官网](https://pypi.org/project/laya-as-judge/) · 个人维护
 
 **给 AI 应用与 agent 提供零输出 token 的决策/评判/治理 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "radeksixi/laya-as-judge 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-13"]
+    x-axis ["2026-11-25", "2026-12-14"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-25 19 → 2026-12-13 19（+0）
+2026-11-25 19 → 2026-12-14 19（+0）
 
 
 ---

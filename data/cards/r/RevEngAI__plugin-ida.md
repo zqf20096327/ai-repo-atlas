@@ -1,6 +1,6 @@
 # RevEngAI/plugin-ida
 
-⭐ 163 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RevEngAI/plugin-ida) · [官网](https://reveng.ai) · 组织维护
+⭐ 164 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RevEngAI/plugin-ida) · [官网](https://reveng.ai) · 组织维护
 
 **逆向工程师在 IDA Pro 中调用 RevEng.AI API 分析二进制**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RevEngAI/plugin-ida 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "RevEngAI/plugin-ida 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 162 --> 165
-    line [164, 163]
+    line [164, 163, 164]
 ```
 
-2026-11-14 164 → 2026-12-13 163（-1）
+2026-11-15 164 → 2026-12-14 164（+0）
 
 
 ---

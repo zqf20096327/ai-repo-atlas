@@ -1,6 +1,6 @@
 # Mah3Sec/ForgeGuardian
 
-⭐ 68 · Go · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/Mah3Sec/ForgeGuardian) · [官网](https://forgeguardian.dev/docs/) · 个人维护
+⭐ 69 · Go · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/Mah3Sec/ForgeGuardian) · [官网](https://forgeguardian.dev/docs/) · 个人维护
 
 **本地优先的软件供应链安全扫描平台，含可选 AI 辅助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mah3Sec/ForgeGuardian 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-14"]
     y-axis "stars" 67 --> 73
-    line [72, 70, 69, 68, 68]
+    line [72, 70, 69, 68, 69]
 ```
 
-2026-11-14 72 → 2026-12-13 68（-4）
+2026-11-15 72 → 2026-12-14 69（-3）
 
 
 ---

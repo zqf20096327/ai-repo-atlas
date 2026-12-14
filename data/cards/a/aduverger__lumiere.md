@@ -1,6 +1,6 @@
 # aduverger/lumiere
 
-⭐ 4 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
 **面向 coding agent 的终端并排 diff 审查器：在 diff 内与 agent 双向讨论**
 
@@ -39,6 +39,18 @@ Rust 编写的终端 diff 查看器，支持 Git 与 Jujutsu，用于配合 codi
 
 > L17: Lumiere is a fast, side-by-side terminal diff viewer for reviewing code with your coding agent. Comment on any line
 > L165: - **Agent discovery:** Lumiere detects your terminal or multiplexer (Rex, Herdr Core (`hc`), Herdr TUI, tmux, Zell
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aduverger/lumiere 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-13 4 → 2026-12-14 6（+2）
 
 
 ---

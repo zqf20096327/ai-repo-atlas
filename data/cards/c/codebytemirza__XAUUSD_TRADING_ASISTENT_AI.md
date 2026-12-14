@@ -1,6 +1,6 @@
 # codebytemirza/XAUUSD_TRADING_ASISTENT_AI
 
-⭐ 161 · Python · 推送 2026-01-19 · [GitHub](https://github.com/codebytemirza/XAUUSD_TRADING_ASISTENT_AI) · [官网](https://www.linkedin.com/in/muhammad-abdullah-ai-ml-developer/) · 个人维护
+⭐ 160 · Python · 推送 2026-01-19 · [GitHub](https://github.com/codebytemirza/XAUUSD_TRADING_ASISTENT_AI) · [官网](https://www.linkedin.com/in/muhammad-abdullah-ai-ml-developer/) · 个人维护
 
 **黄金 XAUUSD 交易辅助：LLM 生成交易信号的 Streamlit 面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codebytemirza/XAUUSD_TRADING_ASISTENT_AI 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-14"]
     y-axis "stars" 155 --> 162
-    line [156, 158, 159, 160, 161, 161]
+    line [156, 158, 159, 160, 161, 160]
 ```
 
-2026-11-14 156 → 2026-12-13 161（+5）
+2026-11-15 156 → 2026-12-14 160（+4）
 
 
 ---

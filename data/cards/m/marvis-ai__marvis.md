@@ -1,6 +1,6 @@
 # marvis-ai/marvis
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/marvis-ai/marvis) · [官网](https://getmarvis.com) · 组织维护
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/marvis-ai/marvis) · [官网](https://getmarvis.com) · 组织维护
 
 **桌面隐私优先 AI 助手：看屏幕、听会议、本地留存数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marvis-ai/marvis 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-14"]
     y-axis "stars" 29 --> 36
-    line [35, 30, 31, 31]
+    line [35, 30, 31, 32]
 ```
 
-2026-11-14 35 → 2026-12-13 31（-4）
+2026-11-15 35 → 2026-12-14 32（-3）
 
 
 ---

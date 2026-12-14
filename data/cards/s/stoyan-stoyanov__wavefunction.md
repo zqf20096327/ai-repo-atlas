@@ -1,6 +1,6 @@
 # stoyan-stoyanov/wavefunction
 
-⭐ 24 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/stoyan-stoyanov/wavefunction) · [官网](https://www.wavefunction.si) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/stoyan-stoyanov/wavefunction) · [官网](https://www.wavefunction.si) · 个人维护
 
 **macOS 开源桌面编码 agent：并行会话、MCP 连接器与计算机使用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stoyan-stoyanov/wavefunction 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-13"]
+    title "stoyan-stoyanov/wavefunction 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-13", "2026-12-14"]
     y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24]
+    line [20, 21, 22, 23, 24, 24]
 ```
 
-2026-11-14 20 → 2026-12-13 24（+4）
+2026-11-15 20 → 2026-12-14 24（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/m365-agent-templates
 
-⭐ 60 · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/m365-agent-templates) · 组织维护
+⭐ 61 · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/m365-agent-templates) · 组织维护
 
 **面向 Microsoft 365 的预构建可部署 AI agent 模板集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/m365-agent-templates 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-15", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-14 59 → 2026-12-13 60（+1）
+2026-11-15 59 → 2026-12-14 61（+2）
 
 
 ---

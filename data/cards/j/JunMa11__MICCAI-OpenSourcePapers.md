@@ -1,6 +1,6 @@
 # JunMa11/MICCAI-OpenSourcePapers
 
-⭐ 1,300 · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/JunMa11/MICCAI-OpenSourcePapers) · 个人维护
+⭐ 1,301 · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/JunMa11/MICCAI-OpenSourcePapers) · 个人维护
 
 **MICCAI 2026 开源论文清单：医学影像论文+代码+数据集索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JunMa11/MICCAI-OpenSourcePapers 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 1296 --> 1301
-    line [1297, 1299, 1298, 1299, 1300, 1300]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 1296 --> 1302
+    line [1297, 1299, 1298, 1299, 1300, 1301]
 ```
 
-2026-11-14 1,297 → 2026-12-13 1,300（+3）
+2026-11-15 1,297 → 2026-12-14 1,301（+4）
 
 
 ---

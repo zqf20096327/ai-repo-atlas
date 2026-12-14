@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hit1001/multiagent-visibility-tool 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 14 --> 18
-    line [15, 17, 17]
+    title "hit1001/multiagent-visibility-tool 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-14 15 → 2026-12-13 17（+2）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

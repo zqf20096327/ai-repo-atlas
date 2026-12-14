@@ -1,6 +1,6 @@
 # Alex4386/inaba
 
-⭐ 3 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Alex4386/inaba) · [官网](https://inaba.alex4386.me) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Alex4386/inaba) · [官网](https://inaba.alex4386.me) · 个人维护
 
 **自托管远程编码代理平台：在自有机器上运行 agent 并从浏览器驱动**
 
@@ -46,12 +46,12 @@ inaba（因幡）让开发者在自己机器上运行编码 agent，并通过浏
 ```mermaid
 xychart-beta
     title "Alex4386/inaba 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

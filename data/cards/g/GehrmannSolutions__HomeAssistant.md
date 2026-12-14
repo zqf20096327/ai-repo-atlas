@@ -41,6 +41,18 @@
 > L68: |**Production**|Only features that passed on dev reach a real home, through a separate MCP instance with its own to
 > L98: - **You approve each write** in the web UI chat (approval card with the exact arguments); other MCP clients must
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GehrmannSolutions/HomeAssistant 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e795c07840f7` · [字段定义](../../DATASET.md)*

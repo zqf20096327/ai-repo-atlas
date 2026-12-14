@@ -1,6 +1,6 @@
 # Itay-guttman/ERP4
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Itay-guttman/ERP4) · [官网](https://erp-4.com) · 个人维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Itay-guttman/ERP4) · [官网](https://erp-4.com) · 个人维护
 
 **自托管 AI-native ERP，覆盖会计销售库存等模块**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Itay-guttman/ERP4 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-12-03 20 → 2026-12-13 23（+3）
+2026-12-03 20 → 2026-12-14 24（+4）
 
 
 ---

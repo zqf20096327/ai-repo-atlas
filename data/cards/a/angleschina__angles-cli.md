@@ -1,6 +1,6 @@
 # angleschina/angles-cli
 
-⭐ 59 · Rust · MIT · 推送 2026-09-12 · [GitHub](https://github.com/angleschina/angles-cli) · [官网](https://angleschina.github.io/angles-cli/) · 个人维护 · 中文 README
+⭐ 58 · Rust · MIT · 推送 2026-09-12 · [GitHub](https://github.com/angleschina/angles-cli) · [官网](https://angleschina.github.io/angles-cli/) · 个人维护 · 中文 README
 
 **单文件 Rust 编写的终端 AI 编码代理（1.6MB 静态二进制）**
 
@@ -46,12 +46,12 @@ Angles Code CLI 是编译为单一静态 Rust 二进制（约 1.6 MB）的终端
 ```mermaid
 xychart-beta
     title "angleschina/angles-cli 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 57 --> 60
+    line [59, 58]
 ```
 
-2026-11-14 59 → 2026-12-13 59（+0）
+2026-11-15 59 → 2026-12-14 58（-1）
 
 
 ---

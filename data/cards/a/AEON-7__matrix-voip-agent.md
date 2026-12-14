@@ -1,6 +1,6 @@
 # AEON-7/matrix-voip-agent
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 组织维护
 
 **Matrix 语音/视频通话 AI 代理：自动接听并桥接 STT/LLM/TTS 对话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEON-7/matrix-voip-agent 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 19 --> 22
-    line [20, 21]
+    title "AEON-7/matrix-voip-agent 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-14 20 → 2026-12-13 21（+1）
+2026-11-15 20 → 2026-12-14 22（+2）
 
 
 ---

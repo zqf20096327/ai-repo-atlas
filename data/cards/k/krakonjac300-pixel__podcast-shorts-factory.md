@@ -1,6 +1,6 @@
 # krakonjac300-pixel/podcast-shorts-factory
 
-⭐ 150 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/krakonjac300-pixel/podcast-shorts-factory) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/krakonjac300-pixel/podcast-shorts-factory) · 个人维护
 
 **十个协作 AI agent 把长播客自动切成竖屏短视频并发布**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "krakonjac300-pixel/podcast-shorts-factory 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 138 --> 151
-    line [139, 140, 142, 143, 144, 145, 147, 150, 150]
+    title "krakonjac300-pixel/podcast-shorts-factory 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 139 --> 153
+    line [140, 142, 143, 144, 145, 147, 150, 152]
 ```
 
-2026-11-14 139 → 2026-12-13 150（+11）
+2026-11-15 140 → 2026-12-14 152（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # JCodesMore/fix-claude-code
 
-⭐ 22 · MIT · 推送 2026-08-15 · [GitHub](https://github.com/JCodesMore/fix-claude-code) · [官网](https://dsc.gg/jcodesmore) · 个人维护
+⭐ 23 · MIT · 推送 2026-08-15 · [GitHub](https://github.com/JCodesMore/fix-claude-code) · [官网](https://dsc.gg/jcodesmore) · 个人维护
 
 **交互式 Claude Code 插件：一键检测并优化性能配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JCodesMore/fix-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-14 22 → 2026-12-13 22（+0）
+2026-11-15 22 → 2026-12-14 23（+1）
 
 
 ---

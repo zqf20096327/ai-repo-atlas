@@ -1,6 +1,6 @@
 # yohasebe/openai-chat-api-workflow
 
-⭐ 318 · Ruby · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yohasebe/openai-chat-api-workflow) · [官网](https://github.com/yohasebe/openai-text-completion-workflow) · 个人维护
+⭐ 319 · Ruby · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yohasebe/openai-chat-api-workflow) · [官网](https://github.com/yohasebe/openai-text-completion-workflow) · 个人维护
 
 **Alfred 5 工作流：在 Mac 上调用 OpenAI 模型对话、生图与语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yohasebe/openai-chat-api-workflow 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 317 --> 319
-    line [318, 318]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 317 --> 320
+    line [318, 319]
 ```
 
-2026-11-14 318 → 2026-12-13 318（+0）
+2026-11-15 318 → 2026-12-14 319（+1）
 
 
 ---

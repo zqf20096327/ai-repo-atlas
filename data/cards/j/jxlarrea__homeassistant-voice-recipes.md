@@ -1,6 +1,6 @@
 # jxlarrea/homeassistant-voice-recipes
 
-⭐ 24 · Go · MIT · 推送 2026-06-13 · [GitHub](https://github.com/jxlarrea/homeassistant-voice-recipes) · 个人维护
+⭐ 25 · Go · MIT · 推送 2026-06-13 · [GitHub](https://github.com/jxlarrea/homeassistant-voice-recipes) · 个人维护
 
 **Home Assistant 本地 GPU 语音控制全栈部署配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jxlarrea/homeassistant-voice-recipes 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-29", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-29", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-14 21 → 2026-12-13 24（+3）
+2026-11-15 21 → 2026-12-14 25（+4）
 
 
 ---

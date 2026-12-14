@@ -46,12 +46,12 @@ Spectrum 以 npm 安装的 CLI（spectrumstore@0.1.0-preview.5）提供：将代
 ```mermaid
 xychart-beta
     title "Jimvana/Spectrum 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

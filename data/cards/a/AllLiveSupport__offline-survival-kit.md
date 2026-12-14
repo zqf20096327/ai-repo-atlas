@@ -41,6 +41,18 @@
 > L75: ## 📚 KATMAN 1 — Kiwix, Zengin Medya Web/Video Arşivleme & Internet-in-a-Box (IIAB)
 > L117: Sadece düz HTML kopyalayan `wget` modern video/ses oynatıcıları ve JavaScript sitelerini kaçırır. Aşağıdaki **açık
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AllLiveSupport/offline-survival-kit 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `5b8072475739` · [字段定义](../../DATASET.md)*

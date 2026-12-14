@@ -43,13 +43,13 @@ JuliaML 生态的社区项目，为 Julia 提供访问常用机器学习数据�
 
 ```mermaid
 xychart-beta
-    title "JuliaML/MLDatasets.jl 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "JuliaML/MLDatasets.jl 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 237 --> 240
-    line [239, 238]
+    line [239, 238, 238]
 ```
 
-2026-11-14 239 → 2026-12-13 238（-1）
+2026-11-15 239 → 2026-12-14 238（-1）
 
 
 ---

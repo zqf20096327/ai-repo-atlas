@@ -1,6 +1,6 @@
 # BUG423/other-blocks
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/BUG423/other-blocks) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/BUG423/other-blocks) · 个人维护 · 中文 README
 
 **给 CV 与时序任务开发者提供即插即用 PyTorch 神经网络模块库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BUG423/other-blocks 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-14"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 12（+1）
+2026-11-15 11 → 2026-12-14 12（+1）
 
 
 ---

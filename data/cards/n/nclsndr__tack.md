@@ -1,6 +1,6 @@
 # nclsndr/tack
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nclsndr/tack) · [官网](https://tackup.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nclsndr/tack) · [官网](https://tackup.dev) · 个人维护
 
 **把团队 agent 技能与文档统一链接到各 agent 工具的 CLI**
 
@@ -40,6 +40,18 @@ Tack 是一个开源 CLI，将用户与团队自有的 agent 技能、命令、�
 > L11:  Combine your team's skills and docs with your own. Tack links them into every agent harness you use.
 > L26: Tack combines your own sources with your team's into one setup. It keeps one copy of each skill,
 > L27: where you maintain it, and links it where it is needed: into the agent harness each teammate uses,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nclsndr/tack 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

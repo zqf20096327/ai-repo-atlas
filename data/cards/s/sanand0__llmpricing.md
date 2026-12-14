@@ -1,6 +1,6 @@
 # sanand0/llmpricing
 
-⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sanand0/llmpricing) · [官网](https://sanand0.github.io/llmpricing/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sanand0/llmpricing) · [官网](https://sanand0.github.io/llmpricing/) · 个人维护
 
 **LLM 成本与质量对比图：识别帕累托前沿模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sanand0/llmpricing 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 17（+0）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

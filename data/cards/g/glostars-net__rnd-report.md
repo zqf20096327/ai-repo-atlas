@@ -1,6 +1,6 @@
 # glostars-net/rnd-report
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/glostars-net/rnd-report) · [官网](https://glostars.net) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/glostars-net/rnd-report) · [官网](https://glostars.net) · 组织维护
 
 **给 coding agent 用的技能：一句话需求生成研究型提案 PDF**
 
@@ -40,6 +40,18 @@
 > L3: **Turn a one-line brief into a researched, designed, board-ready proposal PDF.**
 > L5: An open-source agent skill for Claude Code, Codex, Cursor, Gemini CLI and any agent that reads `SKILL.md`.
 > L149: ```text
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "glostars-net/rnd-report 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

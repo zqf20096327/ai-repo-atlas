@@ -1,10 +1,10 @@
 # bytedance/deer-flow
 
-⭐ 86,380 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bytedance/deer-flow) · [官网](https://deerflow.tech) · 组织维护 · 中文 README
+⭐ 86,405 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bytedance/deer-flow) · [官网](https://deerflow.tech) · 组织维护 · 中文 README
 
-**为开发者编排子代理、记忆与沙箱的长时程 SuperAgent 运行框架**
+**编排子代理、记忆与沙箱的开源 SuperAgent 运行时框架**
 
-DeerFlow 是字节跳动开源的 SuperAgent 运行框架（harness），从 Deep Research 框架重写为基于 LangGraph/LangChain 的代理基础设施：内置文件系统、长期记忆、技能系统、沙箱执行，可规划并派生子代理处理分钟到小时级的任务。提供 Web UI（localhost:2026）、TUI 终端、API 与 Python 客户端，支持 MCP 服务器、IM 渠道接入、定时任务与 LangSmith/Langfuse 追踪。模型无关，走 OpenAI 兼容 API；本地运行需 Node.js 22+/pnpm/uv/nginx，官方推荐 Docker 部署。
+DeerFlow 是字节跳动开源的 SuperAgent harness，基于 LangGraph 与 LangChain 构建，内置文件系统、记忆、技能、沙箱执行，可规划并派生子代理处理从数分钟到数小时的多步任务。从 1.x 的 Deep Research 框架重写为 2.0 运行时形态；模型无关，兼容 OpenAI API。支持 Docker 或本地运行（Node.js 22+/pnpm/uv/nginx），提供 IM 通道、MCP、定时任务等扩展，并附安全警示：网关管理员权限等同主机代码执行。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ DeerFlow 是字节跳动开源的 SuperAgent 运行框架（harness），从 Dee
 
 ## 能力要点
 
-- 编排子代理、记忆、技能与沙箱执行的长时程任务框架
-- 基于 LangGraph 与 LangChain 构建，模型无关（OpenAI 兼容 API）
-- 提供 Docker 与本地开发两种运行方式，make setup 交互式配置
-- 支持 MCP 服务器、IM 渠道（飞书/Slack/Telegram 等）与 RAGFlow 私有知识检索
+- 基于 LangGraph/LangChain 的子代理编排与任务委派
+- 沙箱执行（boxd/veFaaS 等 provider）与长期记忆
+- OpenAI 兼容 API 的模型无关接入
+- IM 通道（飞书/Slack/Telegram 等）、MCP 服务器与技能系统集成
 
 ## 适用场景
 
-- 搭建能自主执行多步研究、写代码、做文档的代理系统
-- 通过沙箱让代理安全地执行命令和读写文件
-- 把代理接入飞书/Slack/Telegram 等 IM 渠道运行定时任务
+- 运行长时间的多步研究与编码自动化任务
+- 构建可派生子代理、带沙箱与记忆的 agent 工作流
+- 接入 IM 通道与 GitHub webhooks 驱动 agent 响应
 
 ## 场景标签
 
@@ -46,19 +46,20 @@ DeerFlow 是字节跳动开源的 SuperAgent 运行框架（harness），从 Dee
 
 > L10: DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness
 > L100: DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness — batteries included, fully ex
+> L140: DeerFlow is model-agnostic — it works with any LLM that implements the OpenAI-compatible API. That said, it perfor
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bytedance/deer-flow 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 85238 --> 86483
-    line [85341, 85370, 85406, 85448, 85494, 85529, 85550, 85582, 85614, 85707, 85804, 85856, 85880, 85902, 85955, 86019, 86062, 86102, 86135, 86166, 86186, 86243, 86327, 86361, 86380]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 85267 --> 86508
+    line [85370, 85406, 85448, 85494, 85529, 85550, 85582, 85614, 85707, 85804, 85856, 85880, 85902, 85955, 86019, 86062, 86102, 86135, 86166, 86186, 86243, 86327, 86361, 86380, 86405]
 ```
 
-2026-11-14 85,341 → 2026-12-13 86,380（+1,039）
+2026-11-15 85,370 → 2026-12-14 86,405（+1,035）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `893554bc7501` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `7b6fa2b9fd10` · [字段定义](../../DATASET.md)*

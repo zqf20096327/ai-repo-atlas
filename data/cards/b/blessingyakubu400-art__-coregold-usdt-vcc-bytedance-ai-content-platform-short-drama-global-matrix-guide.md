@@ -1,6 +1,6 @@
 # blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide
 
-⭐ 48 · 推送 2026-12-09 · [GitHub](https://github.com/blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide) · [官网]( https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 56 · 推送 2026-12-09 · [GitHub](https://github.com/blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide) · [官网]( https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海内容团队的 CoreGold 虚拟卡开卡充值使用指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 6 --> 51
-    line [9, 26, 48]
+    title "blessingyakubu400-art/-coregold-usdt-vcc-bytedance-ai-content-platform-short-drama-global-matrix-guide 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 60
+    line [9, 26, 48, 56]
 ```
 
-2026-12-10 9 → 2026-12-13 48（+39）
+2026-12-10 9 → 2026-12-14 56（+47）
 
 
 ---

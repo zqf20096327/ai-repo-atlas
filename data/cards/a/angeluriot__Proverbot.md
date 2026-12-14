@@ -1,6 +1,6 @@
 # angeluriot/Proverbot
 
-⭐ 11 · TypeScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/angeluriot/Proverbot) · [官网](https://twitter.com/TheProverbot) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/angeluriot/Proverbot) · [官网](https://twitter.com/TheProverbot) · 个人维护
 
 **生成随机法语谚语图片并发布到 Twitter 的机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "angeluriot/Proverbot 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

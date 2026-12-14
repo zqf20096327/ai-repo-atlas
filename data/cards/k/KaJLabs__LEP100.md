@@ -1,6 +1,6 @@
 # KaJLabs/LEP100
 
-⭐ 114 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/KaJLabs/LEP100) · [官网](https://lep100.ai) · 组织维护
+⭐ 113 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/KaJLabs/LEP100) · [官网](https://lep100.ai) · 组织维护
 
 **Lithosphere 区块链的 LEP100 智能合约与代币标准规范套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KaJLabs/LEP100 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 113 --> 125
-    line [124, 118, 116, 115, 114, 114]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 112 --> 125
+    line [124, 118, 116, 115, 114, 113]
 ```
 
-2026-11-14 124 → 2026-12-13 114（-10）
+2026-11-15 124 → 2026-12-14 113（-11）
 
 
 ---

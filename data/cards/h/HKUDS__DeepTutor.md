@@ -1,10 +1,10 @@
 # HKUDS/DeepTutor
 
-⭐ 66,981 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
+⭐ 67,101 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
 
-**面向学习者的开源个性化 AI 导师与终身学习伴侣**
+**开源个性化 AI 辅导系统：文档、RAG 与多智能体驱动的终身学习**
 
-HKUDS 开源的多智能体个性化辅导系统：围绕知识库（GraphRAG/LightRAG/PageIndex）、引导学习、阅读、书籍生成、测验与掌握路径等功能组织学习工作区，支持桌面安装包、CLI 与 Docker 部署。用户可接入自有模型提供方，连接外部编码 CLI（Claude Code/Codex 等）作为 Agent，从 PDF/EPUB/网页/GitHub 仓库等多种来源构建知识库。提供 20 余种语言界面，配套 deeptutor.info 文档与在线站点。
+由港大数据智能实验室（HKUDS）维护的开源个性化辅导应用，围绕知识库（RAG 检索、GraphRAG/LightRAG/PageIndex 引擎）、Guided Learning 掌握度路径、Books/阅读/视频课、练习题库与 Anki/日历导出组织学习流程，支持 My Agents 接入 Claude Code/Codex 等编码 CLI 与自定义 Partner 智能体，提供桌面安装包、Docker 部署、CLI 与 20+ 语言界面，并有 deeptutor skill install 社区技能安装机制。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@ HKUDS 开源的多智能体个性化辅导系统：围绕知识库（GraphRAG/Li
 
 ## 能力要点
 
-- 多智能体辅导：引导学习、Mastery Path 掌握门控、测验与题库
-- 知识中心支持 GraphRAG / LightRAG / PageIndex / FAISS 等检索引擎与 Obsidian
-- 提供 macOS（Apple Silicon/Intel）、Windows、Linux 桌面安装包与 CLI（deeptutor skill install 等）
-- 可接入多个模型提供方与搜索/解析/语音提供方，支持提供方故障转移
+- 知识中心支持 GraphRAG / LightRAG / PageIndex / Obsidian 等检索引擎
+- Guided Learning 带按类型掌握度门控的 /learning 仪表盘
+- My Agents 可接入本地 Claude Code / Codex 等编码 CLI 实时问询
+- 桌面安装包覆盖 macOS（双架构）/ Windows / Linux x64，另有 Docker 与 CLI
 
 ## 适用场景
 
-- 把自己的文档、书籍、GitHub 仓库建成知识库并围绕其学习
-- 通过引导式学习与测验跟踪掌握进度
-- 部署私有辅导服务供个人或团队使用
-- 用 CLI 安装社区技能扩展导师能力
+- 把自己的文档/PDF/EPUB 导入知识库，边读边向 AI 提问
+- 用掌握度门控的引导学习路径做题并追踪进度
+- 接入自有编码 CLI 或自定义 Partner 智能体辅助学习
 
 ## 场景标签
 
-`多智能体` `RAG` `知识图谱` `向量数据库` · 领域:Agent 开发
+`多智能体` `RAG` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L2:  DeepTutor: Lifelong Personalized Tutoring
-> L54: > **[2026.12.10]** v1.7.6 — View knowledge-base figures in chat, edit Mastery Path sources, contribute EduHub skill
+> L158: > **[2026.6.17]** v1.4.6 — Four-surface consolidation: a Space learning dashboard with importable **My Agents** an
+> L160: > **[2026.6.14]** v1.4.5 — Guided Learning rebuilt on the chat agent loop with a hard per-type mastery gate and a 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKUDS/DeepTutor 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 58409 --> 67760
-    line [59188, 59453, 59774, 60046, 60460, 60789, 61075, 61330, 61580, 61957, 62760, 63246, 63781, 64003, 64264, 64612, 65055, 65381, 65596, 65766, 65946, 66266, 66662, 66850, 66981]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 58689 --> 67865
+    line [59453, 59774, 60046, 60460, 60789, 61075, 61330, 61580, 61957, 62760, 63246, 63781, 64003, 64264, 64612, 65055, 65381, 65596, 65766, 65946, 66266, 66662, 66850, 66981, 67101]
 ```
 
-2026-11-14 59,188 → 2026-12-13 66,981（+7,793）
+2026-11-15 59,453 → 2026-12-14 67,101（+7,648）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `d4c1a108b95c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `d2a7f16704c5` · [字段定义](../../DATASET.md)*

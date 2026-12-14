@@ -1,6 +1,6 @@
 # ZHAOoops/AI-Notes
 
-⭐ 337 · 推送 2026-09-29 · [GitHub](https://github.com/ZHAOoops/AI-Notes) · 个人维护 · 中文 README
+⭐ 338 · 推送 2026-09-29 · [GitHub](https://github.com/ZHAOoops/AI-Notes) · 个人维护 · 中文 README
 
 **AI 学习者的课件合集：LLM 与强化学习的数学推导与代码实战笔记**
 
@@ -46,13 +46,13 @@ Bilibili UP 主“东川路第一可爱猫猫虫”的开源教学课件仓库�
 
 ```mermaid
 xychart-beta
-    title "ZHAOoops/AI-Notes 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "ZHAOoops/AI-Notes 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 336 --> 339
-    line [338, 337]
+    line [338, 337, 338]
 ```
 
-2026-12-12 338 → 2026-12-13 337（-1）
+2026-12-12 338 → 2026-12-14 338（+0）
 
 
 ---

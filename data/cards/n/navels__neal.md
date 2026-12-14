@@ -1,6 +1,6 @@
 # navels/neal
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/navels/neal) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/navels/neal) · 个人维护
 
 **规划驱动的多智能体编码循环工具：planner/coder/reviewer 协作实现计划**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "navels/neal 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-14"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-14 29 → 2026-12-13 30（+1）
+2026-11-15 29 → 2026-12-14 30（+1）
 
 
 ---

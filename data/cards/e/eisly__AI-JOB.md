@@ -1,6 +1,6 @@
 # eisly/AI-JOB
 
-⭐ 5 · Java · 推送 2026-12-01 · [GitHub](https://github.com/eisly/AI-JOB) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向求职者的简历、岗位匹配与模拟面试 AI 应用**
 

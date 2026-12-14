@@ -1,6 +1,6 @@
 # Comzvy/antigravity-arm64-android
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Comzvy/antigravity-arm64-android) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Comzvy/antigravity-arm64-android) · 个人维护
 
 **在 Android ARM64 上原生运行 Antigravity AI 编程代理的 APK 移植**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Comzvy/antigravity-arm64-android 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-26 3 → 2026-12-13 5（+2）
+2026-11-26 3 → 2026-12-14 6（+3）
 
 
 ---

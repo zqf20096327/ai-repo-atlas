@@ -1,6 +1,6 @@
 # Plural-Organization/Plural
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Plural-Organization/Plural) · [官网](https://plrl.host/) · 组织维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Plural-Organization/Plural) · [官网](https://plrl.host/) · 组织维护
 
 **为编码 agent 提供多人共享会话与权限门的协作 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Plural-Organization/Plural 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 7, 9, 11, 13, 13]
+    title "Plural-Organization/Plural 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 4 --> 14
+    line [5, 7, 9, 11, 13, 13]
 ```
 
-2026-11-14 4 → 2026-12-13 13（+9）
+2026-11-15 5 → 2026-12-14 13（+8）
 
 
 ---

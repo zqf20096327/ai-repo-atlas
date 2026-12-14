@@ -1,10 +1,10 @@
 # johnmarktaylor91/torchlens
 
-⭐ 719 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/johnmarktaylor91/torchlens) · 个人维护
+⭐ 720 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/johnmarktaylor91/torchlens) · 个人维护
 
-**给研究者的神经网络逐操作检查/可视化/干预工具库**
+**给研究者/开发者检查与干预任意神经网络每步运算的工具库**
 
-Python 库，围绕单一入口 tl.trace 记录前向传播中每个张量操作的结果与完整计算图，包含 800+ 元数据属性（形状、FLOPs、代码行号等）。提供激活/梯度选取与提取、计算图可视化（展开/折叠、按元数据着色）、基于 do-calculus 语法的消融与激活修补、多 trace 对比（Bundle）及 20+ 调试函数。无需 hook 或改动模型代码，支持动态控制流模型，在 6400+ 模型上做过验证。首次 trace 开销约为普通前向的数倍到数十倍。
+Python 库，核心函数 tl.trace 可对任意 PyTorch 模型记录前向传播中每个操作的激活与梯度、完整计算图及 800+ 元数据字段，无需修改模型代码、添加 hook 或 wrapper。在此之上提供选择器、多种捕获速度选项、可视化、基于 do-calculus 的干预编辑、多 trace 比对与调试工具（NaN 定位、死单元、梯度健康检查）。支持含循环与条件分支的动态模型，并在 PyPI 发布，附教程与模型集。README 说明了首次 trace 的开销约为普通前向的数倍到数十倍。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 库，围绕单一入口 tl.trace 记录前向传播中每个张量操作
 
 ## 能力要点
 
-- 一次 tl.trace 调用记录全部操作级激活与完整计算图，无需 hook/包装器
-- 选择器语法按函数、模块、因果影响选取激活或梯度
-- do-calculus 风格干预：消融、导向、跨 run 激活修补，20+ 内置编辑
-- 计算图可视化支持 rolled/unrolled、任意深度折叠与元数据映射
+- 一次 tl.trace 记录全部操作级激活、梯度与 800+ 元数据字段
+- 选择器按函数、模块、下游因果影响等条件选取激活
+- do-calculus 语法的干预：消融、激活修补等 20+ 内置编辑
+- 支持 rolled/unrolled 计算图可视化与 Bundle 多 trace 比对
 
 ## 适用场景
 
-- 提取任意模型的中间激活与梯度做机制可解释性分析
-- 定位首个产生 NaN 的操作、排查死神经元与梯度爆炸
-- 对激活做消融/修补并逐操作对比不同 run 的差异
-- 为论文或教学生成模型计算图可视化
+- 提取任意模型每层中间激活用于机制可解释性研究
+- 做消融与激活修补实验并比较干预前后的差异
+- 调试模型：定位产生 NaN 的操作、找死单元与梯度爆炸
+- 绘制模型计算图并按执行时间/内存等元数据着色
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ Python 库，围绕单一入口 tl.trace 记录前向传播中每个张量操作
 ## 证据(README 行号)
 
 > L9: **Inspect, visualize and intervene on any operation in any neural network.**
-> L34: Almost everything you do in TorchLens starts with one function, `tl.trace`. You don't have to set anything up. Pass
-> L51: **Select** activations or gradients by any criteria, from simple ("every LayerNorm in the `transformer.h.5` module"
+> L28: Other aspects are just plumbing, and while tedious, they are finite: the same small set of tasks for every model, l
+> L30: The modest goal of TorchLens is to fix these plumbing problems once and for all, so you and your agents can spend y
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "johnmarktaylor91/torchlens 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 712 --> 720
-    line [714, 713, 714, 715, 716, 718, 719]
+    title "johnmarktaylor91/torchlens 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 712 --> 721
+    line [714, 713, 714, 715, 716, 718, 719, 720]
 ```
 
-2026-11-14 714 → 2026-12-13 719（+5）
+2026-11-15 714 → 2026-12-14 720（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `74bf8e12a9a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `39422e94acd7` · [字段定义](../../DATASET.md)*

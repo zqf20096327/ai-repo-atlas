@@ -1,6 +1,6 @@
 # GeeeekExplorer/transformers-patch
 
-⭐ 39 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/GeeeekExplorer/transformers-patch) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/GeeeekExplorer/transformers-patch) · 个人维护
 
 **HuggingFace Transformers 的内存优化补丁，降低训练显存占用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "GeeeekExplorer/transformers-patch 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-14 38 → 2026-12-13 39（+1）
+2026-11-15 38 → 2026-12-14 40（+2）
 
 
 ---

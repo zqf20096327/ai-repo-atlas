@@ -1,6 +1,6 @@
 # kekko7072/flutter_local_ai
 
-⭐ 53 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
+⭐ 53 · Dart · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
 **Flutter 开发者调用 iOS/Android/Windows 系统自带 AI 模型的统一插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kekko7072/flutter_local_ai 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-12-13"]
+    title "kekko7072/flutter_local_ai 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-13", "2026-12-14"]
     y-axis "stars" 49 --> 54
-    line [50, 51, 52, 53]
+    line [50, 51, 52, 53, 53]
 ```
 
-2026-11-14 50 → 2026-12-13 53（+3）
+2026-11-15 50 → 2026-12-14 53（+3）
 
 
 ---

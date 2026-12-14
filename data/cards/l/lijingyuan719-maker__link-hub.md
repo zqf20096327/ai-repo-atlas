@@ -1,6 +1,6 @@
 # lijingyuan719-maker/link-hub
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lijingyuan719-maker/link-hub) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lijingyuan719-maker/link-hub) · 个人维护 · 中文 README
 
 **自部署多设备 AI Agent 中枢与低带宽远程桌面，手机操控多台电脑**
 
@@ -41,6 +41,18 @@
 > L3: **Self-Hosted Multi-Device AI Agent Hub & Low-Bandwidth Remote Desktop** — Control your **macOS**, **Windows**, and 
 > L21: **Link Hub solves all of these in a single self-hosted Go binary**: let AI run autonomously across your Mac, Window
 > L61: - **Multi-Session Concurrency & Steering**: Per-session WebSocket subscriptions allow running parallel AI tasks acr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lijingyuan719-maker/link-hub 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

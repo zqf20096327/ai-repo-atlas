@@ -1,6 +1,6 @@
 # Kugelaudio/curb.js
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Kugelaudio/curb.js) · [官网](https://curbjs.com) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Kugelaudio/curb.js) · [官网](https://curbjs.com) · 组织维护
 
 **生产级语音 agent 框架：用 React 组件写提示与工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kugelaudio/curb.js 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 10 --> 16
     line [11, 12, 11, 12, 13, 15, 15]
 ```
 
-2026-11-14 11 → 2026-12-13 15（+4）
+2026-11-15 11 → 2026-12-14 15（+4）
 
 
 ---

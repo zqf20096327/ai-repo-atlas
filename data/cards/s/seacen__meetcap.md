@@ -1,6 +1,6 @@
 # seacen/meetcap
 
-⭐ 306 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
+⭐ 306 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
 
 **本地实时转录会议、生成纪元并支持 AI agent 驱动的会议助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seacen/meetcap 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
     y-axis "stars" 304 --> 307
     line [305, 306, 306]
 ```
 
-2026-11-14 305 → 2026-12-13 306（+1）
+2026-11-15 305 → 2026-12-14 306（+1）
 
 
 ---

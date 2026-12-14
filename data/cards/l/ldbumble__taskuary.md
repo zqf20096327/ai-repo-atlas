@@ -1,6 +1,6 @@
 # ldbumble/taskuary
 
-⭐ 157 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
+⭐ 157 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
 **把邮件/聊天/工单聚成一列、由 agent 处理且需人工批准的本地工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ldbumble/taskuary 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-14"]
     y-axis "stars" 149 --> 158
     line [150, 151, 152, 154, 155, 156, 157, 157]
 ```
 
-2026-11-14 150 → 2026-12-13 157（+7）
+2026-11-15 150 → 2026-12-14 157（+7）
 
 
 ---

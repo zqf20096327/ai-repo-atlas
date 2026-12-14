@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide
 
-⭐ 84 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 91 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向个人开发者的虚拟卡（CoreGold）开卡与绑定安全习惯指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 5 --> 91
-    line [12, 40, 54, 63, 73, 75, 78, 84]
+    title "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 98
+    line [12, 40, 54, 63, 73, 75, 78, 84, 91]
 ```
 
-2026-12-02 12 → 2026-12-13 84（+72）
+2026-12-02 12 → 2026-12-14 91（+79）
 
 
 ---

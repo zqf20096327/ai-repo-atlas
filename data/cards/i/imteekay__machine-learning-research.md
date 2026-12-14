@@ -1,6 +1,6 @@
 # imteekay/machine-learning-research
 
-⭐ 459 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/imteekay/machine-learning-research) · [官网](https://www.iamtk.co/ml-ai-learning-path) · 个人维护
+⭐ 460 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/imteekay/machine-learning-research) · [官网](https://www.iamtk.co/ml-ai-learning-path) · 个人维护
 
 **面向 AI/ML 学习者的课程、书籍与论文资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imteekay/machine-learning-research 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 454 --> 460
-    line [457, 455, 456, 457, 458, 459, 459]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 454 --> 461
+    line [457, 455, 456, 457, 458, 459, 460]
 ```
 
-2026-11-14 457 → 2026-12-13 459（+2）
+2026-11-15 457 → 2026-12-14 460（+3）
 
 
 ---

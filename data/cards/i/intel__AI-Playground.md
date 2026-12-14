@@ -1,10 +1,10 @@
 # intel/AI-Playground
 
-⭐ 1,062 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/intel/AI-Playground) · 组织维护
+⭐ 1,062 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/intel/AI-Playground) · 组织维护
 
-**Intel AI PC 用户的本地生成式 AI 应用套件**
+**Intel Arc GPU AI PC 上的本地生图、生视频与聊天应用套件**
 
-Intel 开源的 AI PC 生成式 AI 应用，提供聊天、图像生成与编辑、视频生成、代码辅助、文档检索、语音识别与合成等功能。后端按硬件模式配置 Llama.cpp、OpenVINO、ComfyUI 等组件，支持 Intel Core Ultra/Arc GPU 及实验性 NVIDIA RTX；也可选配置 API key 接入云端模型（Hybrid Cloud）。面向消费者与 AI 爱好者，定位为无需自行管理后端框架的本地/离线单应用。提供 Windows/Linux 安装包及源码构建方式。
+Intel 开源的生成式 AI 桌面应用套件，提供聊天助手、图像生成与编辑、视频生成、代码辅助、语音转换与文档 RAG 等功能，可完全离线运行于带 Intel Core Ultra/Arc GPU 的 PC，也支持 NVIDIA RTX GPU（实验性）。模型侧通过 Llama.cpp（GGUF/Vulkan）与 OpenVINO 加载本地模型，可选 Hybrid Cloud 模式用用户自己的 API key 接入托管的前沿模型。面向消费者与 AI 爱好者，提供 Windows/Linux 安装包，源码方式基于 Node.js/Electron 构建。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Intel 开源的 AI PC 生成式 AI 应用，提供聊天、图像生成与编辑
 
 ## 能力要点
 
-- 集成 Llama.cpp 与 OpenVINO 运行 GGUF/LLM 与图像扩散模型
-- Chat Assistant 预设覆盖视觉、RAG、工具调用与 MCP
-- Home Agent 支持经 Telegram/Slack/LAN 网页远程调用本机 AI Playground
-- 可选 Hybrid Cloud 模式用 API key 接入托管模型
+- 聊天、图像生成/编辑、视频生成、语音与 RAG 集成于单一应用，支持离线运行
+- 本地后端支持 Llama.cpp（Vulkan）与 OpenVINO，含 Model Manager 下载管理模型
+- Agentic 聊天与 MCP 工具调用，可连接内置媒体工具与外部应用（如 Blender）
+- Home Agent 支持经 Telegram/Slack/LAN 网页从手机远程操作家中 PC
 
 ## 适用场景
 
-- 在 Intel Arc GPU 笔记本上离线运行聊天与图像/视频生成
-- 不想把个人数据上传第三方服务的本地生成式 AI 使用
-- 通过手机远程控制家中 PC 的 AI 应用执行任务
+- 在没有网络的 PC 上离线使用聊天、生图、生视频功能
+- 不将个人照片或敏感文档上传第三方服务的前提下本地处理
+- 通过 Game Agent/Quick Coder 生成 HTML 小游戏
+- 用手机经 Telegram 或局域网网页远程调用家里 PC 上的 AI 功能
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `视频生成` `语音识别` · 领域:对话与助手
+`图像生成` `视频生成` `RAG` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@ Intel 开源的 AI PC 生成式 AI 应用，提供聊天、图像生成与编辑
 ```mermaid
 xychart-beta
     title "intel/AI-Playground 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1039 --> 1064
-    line [1041, 1042, 1043, 1044, 1047, 1048, 1049, 1050, 1052, 1054, 1055, 1058, 1060, 1062]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1040 --> 1064
+    line [1042, 1043, 1044, 1047, 1048, 1049, 1050, 1052, 1054, 1055, 1058, 1060, 1062, 1062]
 ```
 
-2026-11-14 1,041 → 2026-12-13 1,062（+21）
+2026-11-15 1,042 → 2026-12-14 1,062（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `91d335efe234` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `97384ba046f8` · [字段定义](../../DATASET.md)*

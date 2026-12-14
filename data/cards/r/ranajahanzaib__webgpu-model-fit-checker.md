@@ -41,6 +41,18 @@ GPUFit 是本地优先的浏览器 AI 就绪度分析器：检查浏览器能力
 > L10: **Current capabilities:** browser capability checks, bounded GPU/WASM microbenchmarks, conservative model-fit estim
 > L30: - Produces an explainable conservative verdict, validated JSON and Markdown reports, and a CLI that re-evaluates im
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ranajahanzaib/webgpu-model-fit-checker 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6f948037c569` · [字段定义](../../DATASET.md)*

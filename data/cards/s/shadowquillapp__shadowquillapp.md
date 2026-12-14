@@ -1,6 +1,6 @@
 # shadowquillapp/shadowquillapp
 
-⭐ 28 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/shadowquillapp/shadowquillapp) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/shadowquillapp/shadowquillapp) · 组织维护
 
 **本地离线提示词工程应用：通过 Ollama 运行 Gemma 生成结构化提示词**
 
@@ -45,12 +45,12 @@ Electron + Next.js 桌面应用，面向需要编写提示词的用户：将粗�
 ```mermaid
 xychart-beta
     title "shadowquillapp/shadowquillapp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-14 28 → 2026-12-13 28（+0）
+2026-11-15 28 → 2026-12-14 29（+1）
 
 
 ---

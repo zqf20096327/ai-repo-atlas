@@ -1,6 +1,6 @@
 # datawhalechina/handy-ollama
 
-⭐ 2,570 · Jupyter Notebook · NOASSERTION · 推送 2026-01-15 · [GitHub](https://github.com/datawhalechina/handy-ollama) · [官网](https://datawhalechina.github.io/handy-ollama/) · 组织维护 · 中文 README
+⭐ 2,571 · Jupyter Notebook · NOASSERTION · 推送 2026-01-15 · [GitHub](https://github.com/datawhalechina/handy-ollama) · [官网](https://datawhalechina.github.io/handy-ollama/) · 组织维护 · 中文 README
 
 **动手学 Ollama 教程：CPU 部署本地大模型的中文开源教程**
 
@@ -45,12 +45,12 @@ Datawhale 维护的中文开源教程，教授用 Ollama 在 CPU 环境下本地
 ```mermaid
 xychart-beta
     title "datawhalechina/handy-ollama 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 2555 --> 2571
-    line [2556, 2557, 2558, 2560, 2561, 2562, 2561, 2563, 2564, 2566, 2568, 2569, 2570, 2570]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 2555 --> 2572
+    line [2556, 2557, 2558, 2560, 2561, 2562, 2561, 2563, 2564, 2566, 2568, 2569, 2570, 2571]
 ```
 
-2026-11-14 2,556 → 2026-12-13 2,570（+14）
+2026-11-15 2,556 → 2026-12-14 2,571（+15）
 
 
 ---

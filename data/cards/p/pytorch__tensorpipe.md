@@ -1,6 +1,6 @@
 # pytorch/tensorpipe
 
-⭐ 289 · C++ · NOASSERTION · 推送 2025-12-17 · [GitHub](https://github.com/pytorch/tensorpipe) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向张量的进程间点对点通信库，为机器学习传输富对象**
 
@@ -11,7 +11,7 @@ PyTorch 组织下的 C++ 库，提供进程间传输包含张量的结构化消�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

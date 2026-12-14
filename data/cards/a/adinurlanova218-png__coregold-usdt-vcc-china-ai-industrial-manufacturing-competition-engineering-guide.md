@@ -1,6 +1,6 @@
 # adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide
 
-⭐ 25 · 推送 2026-12-10 · [GitHub](https://github.com/adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-10 · [GitHub](https://github.com/adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向科创团队与工业 AI 工程师的 CoreGold 虚拟卡使用指南**
 
@@ -40,6 +40,18 @@
 > L2: 2026 年 12 月 10 日，吸引全国 953 个科创团队报名的“AI+工业制造”专项赛在马鞍山开赛，聚焦表面缺陷检测与预测性维护——深度拆解参赛科创团队与工业 AI 工程师怎么用 CoreGold 虚拟卡 便捷采购海外视觉算法
 > L8: 在算法打榜与工业原型开发阶段，科创团队和工程师经常需要快速调用海外高配云端 GPU 集群训练视觉检测模型、订阅海外工业仿真/标注 SaaS、购买境外数据集或代码助手会员。然而，参赛团队在冲刺期最怕被支付环节拖后腿：**对公账户审批周
 > L32: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 24 --> 33
+    line [25, 32]
+```
+
+2026-12-13 25 → 2026-12-14 32（+7）
 
 
 ---

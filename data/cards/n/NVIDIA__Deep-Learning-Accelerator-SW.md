@@ -45,13 +45,13 @@ NVIDIA 官方仓库，提供在 Orin/Xavier SoC 的 DLA 硬件加速核心上运
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/Deep-Learning-Accelerator-SW 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-12", "2026-12-13"]
+    title "NVIDIA/Deep-Learning-Accelerator-SW 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 239 --> 243
-    line [241, 242, 241, 240]
+    line [241, 242, 241, 240, 240]
 ```
 
-2026-11-14 241 → 2026-12-13 240（-1）
+2026-11-15 241 → 2026-12-14 240（-1）
 
 
 ---

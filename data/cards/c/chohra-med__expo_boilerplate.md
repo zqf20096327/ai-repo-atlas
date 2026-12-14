@@ -1,6 +1,6 @@
 # chohra-med/expo_boilerplate
 
-⭐ 36 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/chohra-med/expo_boilerplate) · [官网](https://aimobilelauncher.com) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chohra-med/expo_boilerplate) · [官网](https://aimobilelauncher.com) · 个人维护
 
 **AI 优先的 React Native + Expo 应用脚手架（Lite 版）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chohra-med/expo_boilerplate 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-14 36 → 2026-12-13 36（+0）
+2026-11-15 36 → 2026-12-14 36（+0）
 
 
 ---

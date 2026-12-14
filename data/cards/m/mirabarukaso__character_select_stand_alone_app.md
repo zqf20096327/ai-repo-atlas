@@ -1,16 +1,16 @@
 # mirabarukaso/character_select_stand_alone_app
 
-⭐ 673 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mirabarukaso/character_select_stand_alone_app) · 个人维护
+⭐ 673 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mirabarukaso/character_select_stand_alone_app) · 个人维护
 
-**面向 ComfyUI/WebUI 用户的独立角色选择与提示词组装出图工具**
+**动漫图像生成的角色选择与提示词辅助桌面应用**
 
-Electron 桌面应用，配合 ComfyUI/Forge Neo(WebUI) API 使用：提供基于 waiIllustriousSDXL/waiANIMA 等 thumbList 的角色选择列表（数据自 HuggingFace 下载）、半自动标签补全、Chip Prompt 芯片式提示词编辑、画廊 A/B 滑块对比、Moss 区域条件边界框绘制。AI Prompt 面板可调用 OpenAI 兼容远程后端或本地 llama.cpp server 生成/润色提示词，出图本身不调用语言模型。安装支持 One-Click 整合包或 git clone 后 npm install 运行。
+基于 Electron 的独立桌面应用：内置角色 thumbList（基于 waiIllustriousSDXL 等 SDXL 模型），支持半自动 Tag 补全、芯片式提示词编辑、画廊 A/B 对比、区域条件绘制（Bounding Box）与 Moss 图像支持；通过 API 调用 ComfyUI/Forge Neo (WebUI) 完成图像生成，应用本身不调用语言模型做生成。AI Prompt 面板可调用 OpenAI 兼容远程后端或本地 llama.cpp 服务器润色提示词，用户自行将结果填入提示框。支持 npm 源码运行和一键打包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ Electron 桌面应用，配合 ComfyUI/Forge Neo(WebUI) API 使用：提供基�
 
 ## 能力要点
 
-- 角色选择列表与半自动标签补全，thumbList 可自建
-- AI Prompt 面板支持 OpenAI 兼容远程与 llama.cpp 本地两种后端
-- Moss 区域条件边界框：画布绘制矩形生成结构化区域提示
-- A/B 滑块对比、图像信息查看与可拖拽 UI 布局
+- 通过 ComfyUI/Forge Neo API 生成图像，支持 Refiner、区域条件、ControlNet/IPA、ADetailer
+- AI Prompt 面板支持 OpenAI 兼容远程后端与本地 llama.cpp 服务器
+- 芯片式提示词编辑与 Danbooru 分类查找（支持别名/译名）
+- Bounding Box 画布为 Moss 图像生成区域描述 JSON
 
 ## 适用场景
 
-- 为动漫图像生成快速选取角色并组装提示词
-- 用本地或远程语言模型把简短描述扩写成 SDXL 提示词
-- 多人（Couple）/区域条件生成时绘制边界框控制构图
+- 为 SDXL 类动漫模型快速选择角色并组装提示词
+- 通过 ComfyUI 生成带区域条件的多人/多物图像
+- 用本地或远程 LLM 润色场景与角色提示词
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Electron 桌面应用，配合 ComfyUI/Forge Neo(WebUI) API 使用：提供基�
 
 ## 证据(README 行号)
 
+> L1: # Character Select SAA
 > L2: A Stand Alone App with AI prompt, Semi-auto Tag Complete and ComfyUI/Forge Neo(WebUI) API support.
 > L99: ## AI Prompt
-> L100: Write or polish a prompt in the AI Prompt panel, then put the result into a prompt box yourself. Image generation 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mirabarukaso/character_select_stand_alone_app 星数(近 16 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 651 --> 676
-    line [653, 655, 656, 658, 660, 661, 662, 664, 665, 666, 667, 668, 673, 674, 673, 673]
+    title "mirabarukaso/character_select_stand_alone_app 星数(近 15 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 654 --> 675
+    line [655, 656, 658, 660, 661, 662, 664, 665, 666, 667, 668, 673, 674, 673, 673]
 ```
 
-2026-11-14 653 → 2026-12-13 673（+20）
+2026-11-15 655 → 2026-12-14 673（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e4bffa7e211f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2909be2a7639` · [字段定义](../../DATASET.md)*

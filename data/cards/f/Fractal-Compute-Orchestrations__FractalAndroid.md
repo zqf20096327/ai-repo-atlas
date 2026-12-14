@@ -1,6 +1,6 @@
 # Fractal-Compute-Orchestrations/FractalAndroid
 
-⭐ 4,814 · Kotlin · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid) · [官网](https://play.google.com/store/apps/details?id=org.fractal.app&hl=en) · 组织维护
+⭐ 4,811 · Kotlin · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid) · [官网](https://play.google.com/store/apps/details?id=org.fractal.app&hl=en) · 组织维护
 
 **Android 联邦学习边缘计算客户端节点**
 
@@ -46,12 +46,12 @@ Fractal 去中心化框架的分布式计算客户端与边缘执行运行时，
 ```mermaid
 xychart-beta
     title "Fractal-Compute-Orchestrations/FractalAndroid 星数(近 18 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 4810 --> 4867
-    line [4863, 4857, 4856, 4853, 4851, 4848, 4843, 4841, 4834, 4831, 4830, 4827, 4826, 4823, 4821, 4817, 4815, 4814]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4807 --> 4861
+    line [4857, 4856, 4853, 4851, 4848, 4843, 4841, 4834, 4831, 4830, 4827, 4826, 4823, 4821, 4817, 4815, 4814, 4811]
 ```
 
-2026-11-14 4,863 → 2026-12-13 4,814（-49）
+2026-11-15 4,857 → 2026-12-14 4,811（-46）
 
 
 ---

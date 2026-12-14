@@ -1,6 +1,6 @@
 # guilhermeborgesbastos/live-resume
 
-⭐ 492 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/guilhermeborgesbastos/live-resume) · [官网](https://guilhermeborgesbastos.com/) · 个人维护
+⭐ 493 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/guilhermeborgesbastos/live-resume) · [官网](https://guilhermeborgesbastos.com/) · 个人维护
 
 **求职者搭建带 AI 问答助手的专业个人简历网站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guilhermeborgesbastos/live-resume 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
     y-axis "stars" 491 --> 494
-    line [493, 492, 492]
+    line [493, 492, 493]
 ```
 
-2026-11-14 493 → 2026-12-13 492（-1）
+2026-11-15 493 → 2026-12-14 493（+0）
 
 
 ---

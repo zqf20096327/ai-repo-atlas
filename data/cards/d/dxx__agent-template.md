@@ -1,6 +1,6 @@
 # dxx/agent-template
 
-⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dxx/agent-template) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dxx/agent-template) · 个人维护 · 中文 README
 
 **基于 LangChain/LangGraph 的 AI Agent 服务工程模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dxx/agent-template 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-12-10", "2026-12-14"]
     y-axis "stars" 9 --> 12
     line [11, 10, 11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

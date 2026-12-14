@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThetaCursed/Illustrious-NoobAI-Style-Explorer 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 93 --> 99
-    line [94, 95, 96, 97, 98, 98]
+    title "ThetaCursed/Illustrious-NoobAI-Style-Explorer 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 94 --> 99
+    line [95, 96, 97, 98, 98]
 ```
 
-2026-11-14 94 → 2026-12-13 98（+4）
+2026-11-15 95 → 2026-12-14 98（+3）
 
 
 ---

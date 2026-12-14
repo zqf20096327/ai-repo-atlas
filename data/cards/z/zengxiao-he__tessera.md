@@ -1,6 +1,6 @@
 # zengxiao-he/tessera
 
-⭐ 555 · Python · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/zengxiao-he/tessera) · 个人维护
+⭐ 554 · Python · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/zengxiao-he/tessera) · 个人维护
 
 **从零实现的 LLM 蒸馏与推理服务引擎（训练+内核+服务端）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zengxiao-he/tessera 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 554 --> 558
-    line [557, 556, 555, 555]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 553 --> 558
+    line [557, 556, 555, 554]
 ```
 
-2026-11-14 557 → 2026-12-13 555（-2）
+2026-11-15 557 → 2026-12-14 554（-3）
 
 
 ---

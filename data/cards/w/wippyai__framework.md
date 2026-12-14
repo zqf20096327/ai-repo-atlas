@@ -40,6 +40,18 @@ Wippy 官方的 Lua 组件 monorepo，为 Wippy 运行时上的并发 AI agent �
 > L13: A comprehensive monorepo of essential Lua components that expose Wippy's core functionality and abstractions.
 > L14: Provides the foundational building blocks for developing concurrent AI agent applications,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wippyai/framework 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
+```
+
+2026-12-13 70 → 2026-12-14 70（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a22ec8be929e` · [字段定义](../../DATASET.md)*

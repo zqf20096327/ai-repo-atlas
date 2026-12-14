@@ -1,6 +1,6 @@
 # CodeDaoVietNam/ductien-hub
 
-⭐ 7 · TypeScript · 推送 2026-11-14 · [GitHub](https://github.com/CodeDaoVietNam/ductien-hub) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给企业团队的多智能体编排工作区：一个问题路由到合适的 agent**
 

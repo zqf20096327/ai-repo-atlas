@@ -1,6 +1,6 @@
 # fukuyori/rakukan
 
-⭐ 46 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fukuyori/rakukan) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fukuyori/rakukan) · 个人维护
 
 **Windows 向けローカル LLM 日本語 IME（かな漢字変換）**
 
@@ -44,13 +44,13 @@ Windows の TSF（Text Services Framework）として動作する日本語 IME�
 
 ```mermaid
 xychart-beta
-    title "fukuyori/rakukan 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 42 --> 48
-    line [43, 46, 47, 46, 46]
+    title "fukuyori/rakukan 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 45 --> 48
+    line [46, 47, 46, 47]
 ```
 
-2026-11-14 43 → 2026-12-13 46（+3）
+2026-11-15 46 → 2026-12-14 47（+1）
 
 
 ---

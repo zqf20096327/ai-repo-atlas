@@ -1,6 +1,6 @@
 # atlassian-labs/rovo-dev-action
 
-⭐ 10 · Shell · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/atlassian-labs/rovo-dev-action) · [官网](https://www.atlassian.com/software/rovo-dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 CI/CD 工作流中运行 Rovo Dev AI agent 的 GitHub Action**
 
@@ -11,7 +11,7 @@ Atlassian Labs 发布的 GitHub Action，用于在 GitHub Actions 工作流中�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

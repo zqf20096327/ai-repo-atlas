@@ -1,6 +1,6 @@
 # furey/mongodb-lens
 
-⭐ 207 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/furey/mongodb-lens) · [官网](https://www.npmjs.com/package/mongodb-lens) · 个人维护
+⭐ 208 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/furey/mongodb-lens) · [官网](https://www.npmjs.com/package/mongodb-lens) · 个人维护
 
 **让 LLM 通过自然语言操作 MongoDB 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "furey/mongodb-lens 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 206 --> 208
-    line [207, 207]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 206 --> 209
+    line [207, 208]
 ```
 
-2026-11-14 207 → 2026-12-13 207（+0）
+2026-11-15 207 → 2026-12-14 208（+1）
 
 
 ---

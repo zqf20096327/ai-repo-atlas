@@ -40,6 +40,18 @@
 > L5: **Code Mode** (a.k.a. **programmatic tool calling**) fixes the **MCP context window problem**: instead of your agent
 > L78: |`codemode` sandbox|pi built-in. Scripts wield the session's tools; permission gates apply per nested call|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mnstanchev/pi-codemode-kit 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e770dc0ae8ce` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ SurrealML 提供 .surml 格式，将训练好的 PyTorch、TensorFlow、SKLearn 
 ```mermaid
 xychart-beta
     title "surrealdb/surrealml 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 119 --> 121
     line [120, 120]
 ```
 
-2026-11-14 120 → 2026-12-13 120（+0）
+2026-11-15 120 → 2026-12-14 120（+0）
 
 
 ---

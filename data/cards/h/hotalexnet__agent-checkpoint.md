@@ -1,6 +1,6 @@
 # hotalexnet/agent-checkpoint
 
-⭐ 14 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护 · 中文 README
 
 **给编程 agent 用的仓库级会话检查点与交接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hotalexnet/agent-checkpoint 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 14（+0）
 
 
 ---

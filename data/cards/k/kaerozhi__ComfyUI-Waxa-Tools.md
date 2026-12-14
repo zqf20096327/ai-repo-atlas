@@ -1,6 +1,6 @@
 # kaerozhi/ComfyUI-Waxa-Tools
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kaerozhi/ComfyUI-Waxa-Tools) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kaerozhi/ComfyUI-Waxa-Tools) · 个人维护 · 中文 README
 
 **ComfyUI 资产管理插件：检索评分批量整理并一键发布 Civitai**
 
@@ -41,6 +41,18 @@
 > L5: 给 ComfyUI 补上「出图之后」的那一段：一个能翻全库、能打分打标签、能批量收拾、能一键发到 Civitai 或本机 PicList 图床的资产管理器，外加一个把模型名变成规范保存路径的小节点。
 > L17: 所以这个包不做节点堆砌，只在三个方向上补工具：**能检索**（独立资产浏览器 + 侧车索引）、**能整理**（模板化归档）、**能输出**（Civitai 发布、PicList 上传、模型名规范化）。所有功能共用一个前提：Comf
 > L206: 这一项是**硬依赖**，不是建议：`--enable-assets` 才会启用 ComfyUI 的 `/api/assets`、把磁盘文件登记成带 UUID 的资产。没开时首页、灯箱缩略图这些仍能看，但列表为空、评分和标签没有东
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaerozhi/ComfyUI-Waxa-Tools 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

@@ -1,16 +1,16 @@
 # Han-1413141/dsh-cost-meter
 
-⭐ 815 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
+⭐ 822 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的用量计费插件：会话成本、token 与配额跟踪**
+**为 DeepSeek Harness 提供费用、token 用量与配额追踪的插件**
 
-作为 DeepSeek Harness 的插件运行，按会话、模型和调用记录成本与 token 用量，支持多服务商定价同步、峰谷计费时段提醒、日/月/自定义预算，以及余额与订阅配额卡片展示，可将 API 计费与套餐等价值分开统计。安装方式为 dsh 插件命令或 Windows PowerShell 安装脚本，要求 Node.js ≥ 20 与 pnpm，支持 DSH 0.2.x 与 0.3.0-alpha。提供中英双语界面、深色主题与移动端布局。
+一个 DSH（DeepSeek Harness）插件，按会话、模型与调用记录费用与 token 用量，聚合显示账户余额、订阅配额与预算，区分 API 计费与 Plan 等价额，支持多供应商定价同步、峰谷时段提醒，并可配置侧边栏与输入框显示。提供统计筛选、趋势图、缓存命中率、导出与历史导入功能，中英双语界面与深色主题。安装需 Node.js ≥20 与 pnpm，通过 dsh plugin 命令或 Windows PowerShell 安装脚本部署，安装后需重启 dsh web。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按会话/模型/调用记录成本与 token，含父/子 agent 成本归因
+- 按会话、模型、调用维度记录费用与 token，含 parent/subagent 成本归属
+- 聚合多家供应商余额与订阅配额（五小时/七天/月度用量与重置时间）
 - 峰谷计费时段提醒与日/月/累计/自定义预算控制
-- 同步 DeepSeek 官方价格与 OpenRouter 目录，多服务商定价与倍率编辑
-- 统计趋势、排名、缓存命中率、token 热力图与导出
+- 同步 DeepSeek 官方价格与 OpenRouter 目录，可编辑费率与倍率
 
 ## 适用场景
 
-- 跟踪使用 DeepSeek Harness 时的每会话模型成本与 token 用量
-- 设置预算上限并在峰谷计费切换前收到提醒
-- 在一个面板查看多家服务商余额与套餐配额余量
+- 监控 DeepSeek Harness 各会话的 token 花费与预算
+- 统一查看多家订阅计划的配额与重置时间
+- 导出并分析历史对话的费用趋势与缓存命中率
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3:  Cost tracking and subscription quotas for DeepSeek Harness
 > L14: Track costs and tokens by conversation, model and call. View account balances, subscription quotas and budgets toge
-> L25: The plugin requires **Node.js ≥ 20** and pnpm available to DSH. It supports DSH 0.2.x starting at 0.2.0-rc.1 and DS
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Han-1413141/dsh-cost-meter 星数(近 22 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 683 --> 827
-    line [695, 701, 707, 716, 720, 728, 737, 741, 746, 751, 757, 764, 771, 774, 786, 791, 794, 799, 801, 804, 811, 815]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 689 --> 834
+    line [701, 707, 716, 720, 728, 737, 741, 746, 751, 757, 764, 771, 774, 786, 791, 794, 799, 801, 804, 811, 815, 822]
 ```
 
-2026-11-14 695 → 2026-12-13 815（+120）
+2026-11-15 701 → 2026-12-14 822（+121）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `983e043397e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `0683506a9cdc` · [字段定义](../../DATASET.md)*

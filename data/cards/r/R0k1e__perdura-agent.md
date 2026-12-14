@@ -1,6 +1,6 @@
 # R0k1e/perdura-agent
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
 
 **自托管个人 agent：等待文件/时间/决策后交付带回执的结果**
 
@@ -46,13 +46,13 @@ Perdura 是一个在本地运行的 CodeAct agent harness：用户下达一次�
 
 ```mermaid
 xychart-beta
-    title "R0k1e/perdura-agent 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 4 --> 12
-    line [5, 7, 11]
+    title "R0k1e/perdura-agent 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 13
+    line [5, 7, 11, 12]
 ```
 
-2026-12-09 5 → 2026-12-13 11（+6）
+2026-12-09 5 → 2026-12-14 12（+7）
 
 
 ---

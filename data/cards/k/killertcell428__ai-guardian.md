@@ -43,12 +43,12 @@ ai-guardian 原为面向 Python 的开源 LLM 安全库，用于防护提示注�
 ```mermaid
 xychart-beta
     title "killertcell428/ai-guardian 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 14（+0）
 
 
 ---

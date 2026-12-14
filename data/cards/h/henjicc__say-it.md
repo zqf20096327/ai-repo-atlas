@@ -1,6 +1,6 @@
 # henjicc/say-it
 
-⭐ 43 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/henjicc/say-it) · [官网](https://henjicc.github.io/say-it/) · 个人维护 · 中文 README
+⭐ 85 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/henjicc/say-it) · [官网](https://henjicc.github.io/say-it/) · 个人维护 · 中文 README
 
 **面向桌面用户的免费开源 AI 语音工具：听写润色、字幕生成与实时双语字幕**
 
@@ -41,6 +41,18 @@
 > L20: **说吧！** 是一款免费开源的桌面端 AI 语音工具。
 > L22: 把**语音听写与智能润色、晃鼠悬浮球、选区改写、智能助手、音视频字幕生成校对、实时双语字幕与会议记录**集于一身——既可以完全离线使用本地模型，也可以随时接入主流在线模型，关掉主窗口后自动在托盘里安静待命。
 > L28:  - 内置多款离线语音识别模型（`Cohere Transcribe 2`、`Qwen3-ASR`、`Fun-ASR-Nano`、`SenseVoice` 等），断网也能高精度识别。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "henjicc/say-it 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 39 --> 89
+    line [43, 85]
+```
+
+2026-12-13 43 → 2026-12-14 85（+42）
 
 
 ---

@@ -1,6 +1,6 @@
 # gojue/moling
 
-⭐ 341 · Go · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/gojue/moling) · [官网](https://gojue.cc) · 组织维护 · 中文 README
+⭐ 342 · Go · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/gojue/moling) · [官网](https://gojue.cc) · 组织维护 · 中文 README
 
 **本地办公自动化 MCP 服务器：让 AI 客户端操作文件与浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gojue/moling 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
-    y-axis "stars" 339 --> 342
-    line [340, 341, 341]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
+    y-axis "stars" 339 --> 343
+    line [340, 341, 342]
 ```
 
-2026-11-14 340 → 2026-12-13 341（+1）
+2026-11-15 340 → 2026-12-14 342（+2）
 
 
 ---

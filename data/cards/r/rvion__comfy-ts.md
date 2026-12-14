@@ -1,6 +1,6 @@
 # rvion/comfy-ts
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rvion/comfy-ts) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rvion/comfy-ts) · 个人维护
 
 **给 TypeScript 开发者的 ComfyUI 类型安全 SDK 与 CLI 工具包**
 
@@ -47,12 +47,12 @@ comfy-ts 提供 TypeScript 编写和运行 ComfyUI 工作流的完整工具链�
 ```mermaid
 xychart-beta
     title "rvion/comfy-ts 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 9 --> 28
-    line [10, 11, 22, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 9 --> 29
+    line [10, 11, 22, 24, 25, 26, 27, 28]
 ```
 
-2026-11-14 10 → 2026-12-13 27（+17）
+2026-11-15 10 → 2026-12-14 28（+18）
 
 
 ---

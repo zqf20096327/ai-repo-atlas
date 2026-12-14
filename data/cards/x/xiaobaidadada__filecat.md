@@ -1,6 +1,6 @@
 # xiaobaidadada/filecat
 
-⭐ 114 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
+⭐ 115 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
 
 **自托管 Web 文件服务器与轻量服务器管理工具**
 
@@ -48,12 +48,12 @@ FileCat 是一个自托管 Web 文件服务器与轻量服务器管理工具：�
 ```mermaid
 xychart-beta
     title "xiaobaidadada/filecat 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 105 --> 115
-    line [106, 107, 108, 111, 112, 114, 114]
+    x-axis ["2026-11-15", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 105 --> 116
+    line [106, 107, 108, 111, 112, 114, 115]
 ```
 
-2026-11-14 106 → 2026-12-13 114（+8）
+2026-11-15 106 → 2026-12-14 115（+9）
 
 
 ---

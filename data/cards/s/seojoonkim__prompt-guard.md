@@ -1,6 +1,6 @@
 # seojoonkim/prompt-guard
 
-⭐ 182 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
+⭐ 182 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
 
 **保护 AI agent 免受提示注入攻击的防御库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seojoonkim/prompt-guard 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-09", "2026-12-14"]
     y-axis "stars" 179 --> 183
     line [180, 181, 182, 182]
 ```
 
-2026-11-14 180 → 2026-12-13 182（+2）
+2026-11-15 180 → 2026-12-14 182（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # EL4CTEO/rust-blender-mcp
 
-⭐ 1,342 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
+⭐ 1,383 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
 
 **给 Blender 加 MCP 服务：Rust 实现的 21 个工具供 LLM 客户端调用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EL4CTEO/rust-blender-mcp 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 1467
-    line [84, 112, 168, 783, 1160, 1231, 1342]
+    title "EL4CTEO/rust-blender-mcp 星数(近 8 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 1512
+    line [84, 112, 168, 783, 1160, 1231, 1342, 1383]
 ```
 
-2026-12-05 84 → 2026-12-13 1,342（+1,258）
+2026-12-05 84 → 2026-12-14 1,383（+1,299）
 
 
 ---

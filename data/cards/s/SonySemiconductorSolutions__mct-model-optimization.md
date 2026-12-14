@@ -46,13 +46,13 @@ Sony 半导体开源的模型压缩工具库（Python 包），对预训练浮�
 
 ```mermaid
 xychart-beta
-    title "SonySemiconductorSolutions/mct-model-optimization 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-03", "2026-12-13"]
+    title "SonySemiconductorSolutions/mct-model-optimization 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-03", "2026-12-14"]
     y-axis "stars" 449 --> 453
-    line [450, 451, 450, 452, 452]
+    line [451, 450, 452, 452]
 ```
 
-2026-11-14 450 → 2026-12-13 452（+2）
+2026-11-15 451 → 2026-12-14 452（+1）
 
 
 ---

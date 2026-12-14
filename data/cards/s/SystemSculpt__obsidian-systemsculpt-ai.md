@@ -1,6 +1,6 @@
 # SystemSculpt/obsidian-systemsculpt-ai
 
-⭐ 196 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SystemSculpt/obsidian-systemsculpt-ai) · [官网](https://systemsculpt.com/?utm_source=github&utm_medium=repo&utm_campaign=evergreen&utm_content=obsidian-plugin) · 组织维护
+⭐ 197 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SystemSculpt/obsidian-systemsculpt-ai) · [官网](https://systemsculpt.com/?utm_source=github&utm_medium=repo&utm_campaign=evergreen&utm_content=obsidian-plugin) · 组织维护
 
 **Obsidian 插件：用 Claude Code/Codex 或托管 AI 对话与编辑笔记库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SystemSculpt/obsidian-systemsculpt-ai 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 194 --> 197
-    line [195, 196, 196]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 194 --> 198
+    line [195, 196, 197]
 ```
 
-2026-11-14 195 → 2026-12-13 196（+1）
+2026-11-15 195 → 2026-12-14 197（+2）
 
 
 ---

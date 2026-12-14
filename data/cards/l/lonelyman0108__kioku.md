@@ -1,6 +1,6 @@
 # lonelyman0108/kioku
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
 
 **为编码 Agent 与个人助手提供自托管长期记忆与凭据管理服务**
 
@@ -40,6 +40,18 @@ Kioku 是一个自托管服务（Server + PostgreSQL 双容器），为编码 Ag
 > L7:  Self-hosted long-term memory and managed credentials service for coding agents and personal assistants.
 > L27: - **4D Presence Engine.** Tag memories directly with `envs`, `realms`, `projects`, and `runtimes`. On session start
 > L69: To inject managed credentials into a subprocess without exposing plaintext to an agent, run `kioku run -e VAR=<slug
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lonelyman0108/kioku 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
+```
+
+2026-12-13 15 → 2026-12-14 17（+2）
 
 
 ---

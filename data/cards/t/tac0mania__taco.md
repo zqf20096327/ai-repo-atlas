@@ -1,6 +1,6 @@
 # tac0mania/taco
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/tac0mania/taco) · [官网](https://github.com/tac0mania/taco/releases) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/tac0mania/taco) · [官网](https://github.com/tac0mania/taco/releases) · 个人维护
 
 **用整数算术跑 GPT-2 的跨平台无损压缩器（alpha）**
 
@@ -46,12 +46,12 @@ Taco 是一个以 GPT-2 做预测、配合区间编码的无损压缩器（fold/
 ```mermaid
 xychart-beta
     title "tac0mania/taco 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-14 11 → 2026-12-13 12（+1）
+2026-11-15 11 → 2026-12-14 13（+2）
 
 
 ---

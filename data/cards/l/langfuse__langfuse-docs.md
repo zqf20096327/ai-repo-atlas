@@ -1,6 +1,6 @@
 # langfuse/langfuse-docs
 
-⭐ 265 · MDX · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langfuse/langfuse-docs) · [官网](https://langfuse.com/docs) · 组织维护
+⭐ 265 · MDX · MIT · 推送 2026-12-13 · [GitHub](https://github.com/langfuse/langfuse-docs) · [官网](https://langfuse.com/docs) · 组织维护
 
 **Langfuse 官方文档站源码仓库：面向 LLM 应用开发者的文档**
 
@@ -45,13 +45,13 @@ langfuse.com 文档站的源码仓库，基于 Fumadocs 与 Next.js App Router �
 
 ```mermaid
 xychart-beta
-    title "langfuse/langfuse-docs 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13"]
+    title "langfuse/langfuse-docs 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 252 --> 266
-    line [253, 255, 257, 258, 259, 260, 262, 263, 264, 265]
+    line [253, 255, 257, 258, 259, 260, 262, 263, 264, 265, 265]
 ```
 
-2026-11-14 253 → 2026-12-13 265（+12）
+2026-11-15 253 → 2026-12-14 265（+12）
 
 
 ---

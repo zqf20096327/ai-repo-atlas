@@ -1,6 +1,6 @@
 # kgpp34/KumaBox
 
-⭐ 68 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
+⭐ 69 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
 
 **给 AI agent 与不可信负载提供 KVM microVM 沙箱运行时**
 
@@ -45,12 +45,12 @@ KumaBox 在单台 Linux 主机上以 Cloud Hypervisor 驱动 KVM 隔离的 micro
 ```mermaid
 xychart-beta
     title "kgpp34/KumaBox 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 63 --> 69
-    line [65, 64, 65, 66, 68, 67, 68]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 63 --> 70
+    line [64, 65, 66, 68, 67, 68, 69]
 ```
 
-2026-11-14 65 → 2026-12-13 68（+3）
+2026-11-15 64 → 2026-12-14 69（+5）
 
 
 ---

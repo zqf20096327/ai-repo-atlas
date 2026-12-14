@@ -1,6 +1,6 @@
 # simplyzee/leash
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/simplyzee/leash) · [官网](https://leash.simplyzee.dev) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/simplyzee/leash) · [官网](https://leash.simplyzee.dev) · 个人维护
 
 **K8s 中 AI agent 工作负载的护栏 operator：出网白名单、预算与审批**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "simplyzee/leash 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 3（+0）
 
 
 ---

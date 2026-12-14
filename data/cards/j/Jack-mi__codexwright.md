@@ -41,6 +41,18 @@ codexwright 是面向 Codex SDK 的构建期架构与构造服务，由 Agent Sk
 > L117: No. `codexwright` is a build-time architecture and construction service (Skills + local stdio MCP). Generated work
 > L123: No. Host adapters in Codex, Claude Code, OpenCode, or any stdio MCP client only load the Skills and invoke the `co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jack-mi/codexwright 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `07c04327091d` · [字段定义](../../DATASET.md)*

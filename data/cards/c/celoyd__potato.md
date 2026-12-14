@@ -1,6 +1,6 @@
 # celoyd/potato
 
-⭐ 87 · Python · NOASSERTION · 推送 2026-01-17 · [GitHub](https://github.com/celoyd/potato) · 个人维护
+⭐ 90 · Python · NOASSERTION · 推送 2026-01-17 · [GitHub](https://github.com/celoyd/potato) · 个人维护
 
 **小型卫星影像全色锐化（pansharpening）模型，生成高分辨率彩色影像**
 
@@ -44,13 +44,13 @@ Potato 是一个 pansharpening 研究项目：输入卫星采集的全色（高�
 
 ```mermaid
 xychart-beta
-    title "celoyd/potato 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 85 --> 88
-    line [87, 86, 87]
+    title "celoyd/potato 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 85 --> 91
+    line [87, 86, 87, 90]
 ```
 
-2026-11-14 87 → 2026-12-13 87（+0）
+2026-11-15 87 → 2026-12-14 90（+3）
 
 
 ---

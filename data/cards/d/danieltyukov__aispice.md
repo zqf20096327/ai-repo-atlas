@@ -1,6 +1,6 @@
 # danieltyukov/aispice
 
-⭐ 12 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/danieltyukov/aispice) · [官网](https://danieltyukov.github.io/aispice/) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/danieltyukov/aispice) · [官网](https://danieltyukov.github.io/aispice/) · 个人维护
 
 **模拟混合信号电路 AI agent：改图、仿真、调参到通过规格**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "danieltyukov/aispice 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-09 11 → 2026-12-13 12（+1）
+2026-12-09 11 → 2026-12-14 12（+1）
 
 
 ---

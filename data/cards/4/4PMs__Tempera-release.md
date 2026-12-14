@@ -1,6 +1,6 @@
 # 4PMs/Tempera-release
 
-⭐ 23 · Python · 推送 2026-12-12 · [GitHub](https://github.com/4PMs/Tempera-release) · 组织维护
+⭐ 24 · Python · 推送 2026-12-13 · [GitHub](https://github.com/4PMs/Tempera-release) · 组织维护
 
 **自托管的 AI 安全评估平台：Agent 攻击、人工管控、证据验证**
 
@@ -39,6 +39,18 @@
 
 > L5:  AI 기반 보안 평가를 사용자 통제 아래 수행하는 자체 호스팅 플랫폼입니다.
 > L93: |🤖 **AI 기반 평가**|설정 가능한 모델과 범위가 제한된 Agent Runtime|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "4PMs/Tempera-release 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
+```
+
+2026-12-13 23 → 2026-12-14 24（+1）
 
 
 ---

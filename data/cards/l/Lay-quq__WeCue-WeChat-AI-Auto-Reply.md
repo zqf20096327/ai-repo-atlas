@@ -1,6 +1,6 @@
 # Lay-quq/WeCue-WeChat-AI-Auto-Reply
 
-⭐ 3 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Lay-quq/WeCue-WeChat-AI-Auto-Reply) · [官网](https://wecue.top) · 组织维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Lay-quq/WeCue-WeChat-AI-Auto-Reply) · [官网](https://wecue.top) · 组织维护 · 中文 README
 
 **给微信用户：AI 自动回复私聊群聊消息的桌面软件**
 
@@ -41,6 +41,18 @@
 > L30: **WeCue 是一款帮你自动回复微信消息的 AI 桌面软件（支持 macOS Apple Silicon 与 Windows）。**
 > L95: - **不止看文字**：支持**语音消息转文字理解**、**图片语义识别**、**视频内容理解**与**表情包语境理解**；既可开启 **Gemini 全模态引擎**一站式理解图文音视频，也可为主模型独立挂载专用图片理解 API。
 > L148: |**自定义 OpenAI 兼容接口**|支持任意兼容中转站或本地部署模型，并可为「摘要 / 数字分身提炼 / 图片理解」单独指定低价轻量模型|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lay-quq/WeCue-WeChat-AI-Auto-Reply 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

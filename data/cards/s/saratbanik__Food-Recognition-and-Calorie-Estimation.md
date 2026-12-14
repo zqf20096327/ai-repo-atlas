@@ -1,6 +1,6 @@
 # saratbanik/Food-Recognition-and-Calorie-Estimation
 
-⭐ 6 · Python · 推送 2026-12-10 · [GitHub](https://github.com/saratbanik/Food-Recognition-and-Calorie-Estimation) · [官网](https://foodlensbysb.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向消费者的食物图像识别与卡路里估算 Web 应用**
 

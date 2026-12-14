@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/vertex-ai-samples
 
-⭐ 814 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/GoogleCloudPlatform/vertex-ai-samples) · [官网](https://cloud.google.com/vertex-ai) · 组织维护
+⭐ 815 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/GoogleCloudPlatform/vertex-ai-samples) · [官网](https://cloud.google.com/vertex-ai) · 组织维护
 
 **Vertex AI 官方示例库：notebook 与代码演示 ML/生成式 AI 工作流**
 
@@ -44,13 +44,13 @@ GoogleCloudPlatform 维护的示例资源库，收录 notebook、代码示例、
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/vertex-ai-samples 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 797 --> 815
-    line [798, 799, 801, 800, 801, 802, 803, 806, 809, 810, 812, 814]
+    title "GoogleCloudPlatform/vertex-ai-samples 星数(近 13 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 797 --> 816
+    line [798, 799, 801, 800, 801, 802, 803, 806, 809, 810, 812, 814, 815]
 ```
 
-2026-11-14 798 → 2026-12-13 814（+16）
+2026-11-15 798 → 2026-12-14 815（+17）
 
 
 ---

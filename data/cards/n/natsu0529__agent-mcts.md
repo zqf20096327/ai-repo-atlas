@@ -1,6 +1,6 @@
 # natsu0529/agent-mcts
 
-⭐ 18 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
 
 **给编码 agent 加 MCTS 树搜索的测试时搜索框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "natsu0529/agent-mcts 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18]
+    title "natsu0529/agent-mcts 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-23 14 → 2026-12-13 18（+4）
+2026-11-23 14 → 2026-12-14 19（+5）
 
 
 ---

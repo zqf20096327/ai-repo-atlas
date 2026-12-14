@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "superstresser/claude-jailbreak 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-12-10 44 → 2026-12-13 44（+0）
+2026-12-10 44 → 2026-12-14 44（+0）
 
 
 ---

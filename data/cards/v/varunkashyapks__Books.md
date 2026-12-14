@@ -1,6 +1,6 @@
 # varunkashyapks/Books
 
-⭐ 473 · 推送 2026-08-06 · [GitHub](https://github.com/varunkashyapks/Books) · 个人维护
+⭐ 474 · 推送 2026-08-06 · [GitHub](https://github.com/varunkashyapks/Books) · 个人维护
 
 **AI/ML/数据科学相关书籍与课程的学习资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "varunkashyapks/Books 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-02", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 470 --> 474
-    line [472, 471, 472, 473, 473]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-02", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 470 --> 475
+    line [472, 471, 472, 473, 474]
 ```
 
-2026-11-14 472 → 2026-12-13 473（+1）
+2026-11-15 472 → 2026-12-14 474（+2）
 
 
 ---

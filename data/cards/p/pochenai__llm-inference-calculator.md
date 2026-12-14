@@ -1,6 +1,6 @@
 # pochenai/llm-inference-calculator
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护 · 中文 README
 
 **给 LLM 推理部署者的静态性能估算计算器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pochenai/llm-inference-calculator 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 24 --> 34
-    line [25, 26, 27, 28, 29, 31, 32, 33, 33]
+    title "pochenai/llm-inference-calculator 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 25 --> 34
+    line [26, 27, 28, 29, 31, 32, 33, 33]
 ```
 
-2026-11-14 25 → 2026-12-13 33（+8）
+2026-11-15 26 → 2026-12-14 33（+7）
 
 
 ---

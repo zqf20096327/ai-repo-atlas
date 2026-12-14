@@ -1,6 +1,6 @@
 # cisco-open/network-sketcher
 
-⭐ 433 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cisco-open/network-sketcher) · [官网](https://github.com/cisco-open/network-sketcher) · 组织维护
+⭐ 434 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cisco-open/network-sketcher) · [官网](https://github.com/cisco-open/network-sketcher) · 组织维护
 
 **给网络工程师的 AI 驱动网络设计工具，生成拓扑图与配置表**
 
@@ -45,13 +45,13 @@ Network Sketcher 提供三个版本：Local MCP 版将引擎封装为 MCP 服务
 
 ```mermaid
 xychart-beta
-    title "cisco-open/network-sketcher 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 418 --> 434
-    line [419, 420, 421, 425, 427, 428, 430, 432, 433]
+    title "cisco-open/network-sketcher 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 418 --> 435
+    line [419, 420, 421, 425, 427, 428, 430, 432, 433, 434]
 ```
 
-2026-11-14 419 → 2026-12-13 433（+14）
+2026-11-15 419 → 2026-12-14 434（+15）
 
 
 ---

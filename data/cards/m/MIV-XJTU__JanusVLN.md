@@ -1,6 +1,6 @@
 # MIV-XJTU/JanusVLN
 
-⭐ 599 · Python · 推送 2026-08-17 · [GitHub](https://github.com/MIV-XJTU/JanusVLN) · [官网](https://miv-xjtu.github.io/JanusVLN.github.io/) · 组织维护 · 中文 README
+⭐ 598 · Python · 推送 2026-08-17 · [GitHub](https://github.com/MIV-XJTU/JanusVLN) · [官网](https://miv-xjtu.github.io/JanusVLN.github.io/) · 组织维护 · 中文 README
 
 **视觉语言导航框架：双隐式记忆解耦语义与空间认知**
 
@@ -45,12 +45,12 @@ ICLR 2026 论文的官方实现：JanusVLN 是视觉语言导航（VLN）框架�
 ```mermaid
 xychart-beta
     title "MIV-XJTU/JanusVLN 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 598 --> 601
-    line [600, 599, 600, 599, 600, 599, 599]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 597 --> 601
+    line [600, 599, 600, 599, 600, 599, 598]
 ```
 
-2026-11-14 600 → 2026-12-13 599（-1）
+2026-11-15 600 → 2026-12-14 598（-2）
 
 
 ---

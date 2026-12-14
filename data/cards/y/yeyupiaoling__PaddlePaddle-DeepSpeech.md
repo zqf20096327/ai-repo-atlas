@@ -1,6 +1,6 @@
 # yeyupiaoling/PaddlePaddle-DeepSpeech
 
-⭐ 764 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/yeyupiaoling/PaddlePaddle-DeepSpeech) · [官网](https://yeyupiaoling.blog.csdn.net/article/details/102904306) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 PaddlePaddle 的 DeepSpeech2 中文语音识别训练与预测引擎**
 
@@ -11,7 +11,7 @@ DeepSpeech2 论文的 PaddlePaddle 实现，提供端到端 ASR 训练与推理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

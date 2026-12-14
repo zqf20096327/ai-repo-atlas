@@ -1,6 +1,6 @@
 # OpenVie/OpenVie
 
-⭐ 20 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenVie/OpenVie) · [官网](https://openvie-demo.linkednodedigital.com/) · 组织维护
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenVie/OpenVie) · 组织维护
 
 **越南语优先的自托管企业内部文档 RAG 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenVie/OpenVie 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-14"]
     y-axis "stars" 9 --> 21
     line [10, 11, 19, 20, 20]
 ```
 
-2026-11-14 10 → 2026-12-13 20（+10）
+2026-11-15 10 → 2026-12-14 20（+10）
 
 
 ---

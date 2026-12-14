@@ -1,6 +1,6 @@
 # tajirhas9/pdf2epub-ai
 
-⭐ 339 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/tajirhas9/pdf2epub-ai) · 个人维护
+⭐ 351 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/tajirhas9/pdf2epub-ai) · 个人维护
 
 **把数字版/扫描版 PDF 转成可重排 EPUB3 的转换器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tajirhas9/pdf2epub-ai 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 372
-    line [3, 84, 167, 291, 315, 339]
+    title "tajirhas9/pdf2epub-ai 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 385
+    line [3, 84, 167, 291, 315, 339, 351]
 ```
 
-2026-11-26 3 → 2026-12-13 339（+336）
+2026-11-26 3 → 2026-12-14 351（+348）
 
 
 ---

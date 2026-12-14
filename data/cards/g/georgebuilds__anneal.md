@@ -1,6 +1,6 @@
 # georgebuilds/anneal
 
-⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
+⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
 
 **给 Go 开发者的张量编译器：以图重写做自动微分并出 GPU 内核**
 
@@ -47,12 +47,12 @@ anneal 是 tinygrad 核心的从零 Go 移植：以 UOp 单一不可变 IR 表�
 ```mermaid
 xychart-beta
     title "georgebuilds/anneal 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-14"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-14 34 → 2026-12-13 36（+2）
+2026-11-15 34 → 2026-12-14 36（+2）
 
 
 ---

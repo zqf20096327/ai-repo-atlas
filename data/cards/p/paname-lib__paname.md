@@ -1,6 +1,6 @@
 # paname-lib/paname
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护
 
 **评估 AI 模型训练数据记忆的隐私审计库**
 
@@ -46,13 +46,13 @@ PANAME 聚合并标准化针对 AI 模型的数据抽取技术，用于评估模
 
 ```mermaid
 xychart-beta
-    title "paname-lib/paname 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 38 --> 55
-    line [39, 48, 54]
+    title "paname-lib/paname 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 37 --> 64
+    line [39, 48, 54, 62]
 ```
 
-2026-12-10 39 → 2026-12-13 54（+15）
+2026-12-10 39 → 2026-12-14 62（+23）
 
 
 ---

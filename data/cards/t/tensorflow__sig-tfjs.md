@@ -41,12 +41,12 @@ TensorFlow.js 特别兴趣小组（SIG）的社区仓库，用于承载 TFJS SIG
 ```mermaid
 xychart-beta
     title "tensorflow/sig-tfjs 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 17（+0）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

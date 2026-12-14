@@ -1,6 +1,6 @@
 # superaligned-to/superaligned
 
-⭐ 3 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/superaligned-to/superaligned) · [官网](https://superaligned.to) · 组织维护
+⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/superaligned-to/superaligned) · [官网](https://superaligned.to) · 组织维护
 
 **为人类与 AI agent 提供确定性记忆的 Rust 知识图谱引擎**
 
@@ -41,6 +41,18 @@
 > L3:  A deterministic, bitemporal knowledge graph engine on PostgreSQL.
 > L17:  Works with Claude Code, Codex, OpenCode, OpenClaw, Hermes, Cursor, Gemini CLI, Copilot CLI, Kiro CLI, Amp, Cline C
 > L62: - **Automatic capture & injection via ACLP:** ACLP (Agent Context Lifecycle Protocol) is the open lifecycle hook pr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "superaligned-to/superaligned 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chatshellapp/chatshell-desktop
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/chatshellapp/chatshell-desktop) · [官网](https://chatshell.app) · 组织维护 · 中文 README
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/chatshellapp/chatshell-desktop) · [官网](https://chatshell.app) · 组织维护 · 中文 README
 
 **桌面 AI agent：内置 9 种工具，开箱即用的自主任务执行客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chatshellapp/chatshell-desktop 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-14 26 → 2026-12-13 26（+0）
+2026-11-15 26 → 2026-12-14 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dengzhe-hou/Research-Writing-Prompts
 
-⭐ 29 · Python · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/dengzhe-hou/Research-Writing-Prompts) · [官网](https://dengzhe-hou.github.io/Research-Writing-Prompts/) · 个人维护 · 中文 README
+⭐ 31 · Python · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/dengzhe-hou/Research-Writing-Prompts) · [官网](https://dengzhe-hou.github.io/Research-Writing-Prompts/) · 个人维护 · 中文 README
 
 **面向科研人员的论文写作 Prompt 合集：26 类任务、47 条模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dengzhe-hou/Research-Writing-Prompts 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 14 --> 30
-    line [15, 16, 17, 18, 19, 21, 23, 24, 26, 28, 29]
+    title "dengzhe-hou/Research-Writing-Prompts 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 14 --> 32
+    line [15, 16, 17, 18, 19, 21, 23, 24, 26, 28, 29, 31]
 ```
 
-2026-11-14 15 → 2026-12-13 29（+14）
+2026-11-15 15 → 2026-12-14 31（+16）
 
 
 ---

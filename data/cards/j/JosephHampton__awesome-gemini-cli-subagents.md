@@ -1,6 +1,6 @@
 # JosephHampton/awesome-gemini-cli-subagents
 
-⭐ 148 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/JosephHampton/awesome-gemini-cli-subagents) · [官网](https://josephhampton.github.io/awesome-gemini-cli-subagents/) · 个人维护
+⭐ 149 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/JosephHampton/awesome-gemini-cli-subagents) · [官网](https://josephhampton.github.io/awesome-gemini-cli-subagents/) · 个人维护
 
 **为 Gemini CLI / Antigravity CLI 提供的 81 个子代理清单库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JosephHampton/awesome-gemini-cli-subagents 星数(近 21 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 107 --> 152
-    line [110, 111, 114, 117, 119, 121, 122, 124, 125, 126, 128, 132, 134, 138, 140, 142, 146, 147, 149, 148, 148]
+    title "JosephHampton/awesome-gemini-cli-subagents 星数(近 20 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 108 --> 152
+    line [111, 114, 117, 119, 121, 122, 124, 125, 126, 128, 132, 134, 138, 140, 142, 146, 147, 149, 148, 149]
 ```
 
-2026-11-14 110 → 2026-12-13 148（+38）
+2026-11-15 111 → 2026-12-14 149（+38）
 
 
 ---

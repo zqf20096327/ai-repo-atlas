@@ -1,6 +1,6 @@
 # dragon-aurora-labs/dragon-public
 
-⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/dragon-aurora-labs/dragon-public) · 个人维护
+⭐ 6 · HTML · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/dragon-aurora-labs/dragon-public) · 个人维护
 
 **为现有编码 agent 提供工程编排层的框架**
 
@@ -46,12 +46,12 @@ DRAGON 是围绕既有 AI 编码 agent（OpenCode、OpenAI Codex、Google Antigr
 ```mermaid
 xychart-beta
     title "dragon-aurora-labs/dragon-public 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-10 4 → 2026-12-13 4（+0）
+2026-12-10 4 → 2026-12-14 6（+2）
 
 
 ---

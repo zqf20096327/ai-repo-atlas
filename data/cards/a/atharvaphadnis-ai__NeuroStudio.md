@@ -1,6 +1,6 @@
 # atharvaphadnis-ai/NeuroStudio
 
-⭐ 4 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/atharvaphadnis-ai/NeuroStudio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管本地训练工作台：数据、训练、评估、推理一体**
 
@@ -11,7 +11,7 @@ Go 编写的单二进制本地 AI 训练工作台：提供数据集上传与清�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

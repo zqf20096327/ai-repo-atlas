@@ -1,6 +1,6 @@
 # miniforge-ai/miniforge
 
-⭐ 60 · Clojure · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
+⭐ 60 · Clojure · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
 **自主软件工厂：写一份 spec，自动产出带 PR 的完整开发流程**
 
@@ -46,12 +46,12 @@ Miniforge 是一个自主软件开发系统，用户用自然语言或 EDN 写 s
 ```mermaid
 xychart-beta
     title "miniforge-ai/miniforge 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-12-14"]
     y-axis "stars" 53 --> 61
     line [54, 58, 60, 60]
 ```
 
-2026-11-14 54 → 2026-12-13 60（+6）
+2026-11-15 54 → 2026-12-14 60（+6）
 
 
 ---

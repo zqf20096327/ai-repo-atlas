@@ -1,6 +1,6 @@
 # Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources
 
-⭐ 587 · 推送 2026-12-01 · [GitHub](https://github.com/Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources) · 个人维护
+⭐ 589 · 推送 2026-12-01 · [GitHub](https://github.com/Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources) · 个人维护
 
 **为 ML 学习者汇集 200 本免费机器学习阅读资源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 579 --> 588
-    line [580, 581, 580, 582, 583, 585, 586, 587, 587]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 579 --> 590
+    line [580, 581, 580, 582, 583, 585, 586, 587, 589]
 ```
 
-2026-11-14 580 → 2026-12-13 587（+7）
+2026-11-15 580 → 2026-12-14 589（+9）
 
 
 ---

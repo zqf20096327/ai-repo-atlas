@@ -41,6 +41,18 @@
 > L42: **信号早报（Signal Brief）**用纯 Serverless 架构（GitHub Actions + Cloudflare Pages / 4 个 Workers / D1 / KV / Workers AI）彻底零服务
 > L52: |**全球任意股票搜索 + 自选 AI 简报**|在行情卡片内直接中英文搜索全球任意美/港/A 股、ETF、指数或加密资产（支持 6 位 A 股与 4 位港股代码自动补全），一键收入 **「自选」** 并 60 秒自动刷新；提供 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChengTang1205/signal-brief 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-13 4 → 2026-12-14 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `37b7a939f2ac` · [字段定义](../../DATASET.md)*

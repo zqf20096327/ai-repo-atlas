@@ -1,6 +1,6 @@
 # AdvancingTitans/pain-miner
 
-⭐ 21 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/AdvancingTitans/pain-miner) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/AdvancingTitans/pain-miner) · 组织维护 · 中文 README
 
 **从社区热帖挖用户痛点、产出微型产品创意证据的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdvancingTitans/pain-miner 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-14"]
     y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21, 21]
+    line [16, 17, 18, 19, 20, 21, 20]
 ```
 
-2026-11-14 16 → 2026-12-13 21（+5）
+2026-11-15 16 → 2026-12-14 20（+4）
 
 
 ---

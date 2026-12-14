@@ -45,12 +45,12 @@ ACM MM '24 论文 Multi-Granularity Hand Action Detection 的官方仓库：发�
 ```mermaid
 xychart-beta
     title "superZ678/MG-HAD 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

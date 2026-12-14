@@ -1,6 +1,6 @@
 # opus-pro/ai-producer-plugin
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/opus-pro/ai-producer-plugin) · [官网](https://producer.opus.pro) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/opus-pro/ai-producer-plugin) · [官网](https://producer.opus.pro) · 组织维护
 
 **在 Claude Code/Codex/Cursor 中用 MCP 编辑口播视频的 OpusClip 插件**
 
@@ -45,13 +45,13 @@ OpusClip 官方发布的 MCP 插件，让 ChatGPT、Codex、Claude Code、Claude
 
 ```mermaid
 xychart-beta
-    title "opus-pro/ai-producer-plugin 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-23", "2026-12-13"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 10]
+    title "opus-pro/ai-producer-plugin 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-10-23", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 10, 11]
 ```
 
-2026-10-18 5 → 2026-12-13 10（+5）
+2026-10-18 5 → 2026-12-14 11（+6）
 
 
 ---

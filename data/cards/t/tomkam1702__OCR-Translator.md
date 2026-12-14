@@ -1,6 +1,6 @@
 # tomkam1702/OCR-Translator
 
-⭐ 82 · Python · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/tomkam1702/OCR-Translator) · [官网](https://tomkam1702.github.io/OCR-Translator/) · 个人维护
+⭐ 83 · Python · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/tomkam1702/OCR-Translator) · [官网](https://tomkam1702.github.io/OCR-Translator/) · 个人维护
 
 **给玩家的实时屏幕字幕翻译与离线 AI 配音桌面应用**
 
@@ -46,12 +46,12 @@ Game-Changing Translator (GCT) 是面向游戏/影视内容的桌面应用：通
 ```mermaid
 xychart-beta
     title "tomkam1702/OCR-Translator 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-11-14 81 → 2026-12-13 82（+1）
+2026-11-15 81 → 2026-12-14 83（+2）
 
 
 ---

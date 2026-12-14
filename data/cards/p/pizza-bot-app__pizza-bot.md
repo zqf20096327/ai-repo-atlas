@@ -1,10 +1,10 @@
 # pizza-bot-app/pizza-bot
 
-⭐ 582 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
+⭐ 583 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
 
-**给开发者的本地优先 AI 长任务收件箱，异步运行与审批**
+**本地优先的长期 AI 任务收件箱：异步委派、审批、回来收结果**
 
-一款本地优先的收件箱式桌面应用，用于启动、调度和跟踪长时间运行的 AI 任务：任务在离开会话或断开连接后继续运行，完成的工作进入 Unread 队列，需要人工决策的审批请求进入 Action 队列。支持 Electron 桌面、浏览器与终端 CLI 三种前端，均通过 HTTP/SSE 连接 api-server；带检查点恢复、cron/webhook 触发、MCP 服务器与 Agent Skills 扩展、本地文件夹显式授权。需 Node.js 24+，api-server 须配置至少一个模型提供商。
+一个本地优先的桌面/浏览器/CLI 应用，用于启动或调度长时间运行的 AI agent 任务：任务在用户离开后继续运行，完成结果进入 Unread 队列，需人工决策的审批请求进入 Action 队列。带检查点恢复、cron/webhook 触发、MCP 服务器与 Agent Skills/插件扩展、本地文件夹显式授权。桌面端为 Electron 安装包，后端 api-server 需 Node.js 24+，需自行配置至少一个模型供应商。由 Amazon 开发并以 Apache 2.0 开源。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- Unread/Action 双队列管理异步 AI 任务与人工审批
-- 检查点运行可跨客户端断连恢复，支持 cron/webhook 触发
-- 支持 Amazon Bedrock、Anthropic、Gemini、Ollama 等 14 个提供商
-- MCP 服务器与 Agent Skills/插件扩展机制
+- 异步任务队列：Unread 收结果、Action 收审批请求，检查点在断连后可恢复
+- 支持 Amazon Bedrock、Anthropic、Google Gemini、OpenAI、Ollama 等 15 个模型供应商配置
+- 通过 MCP 服务器、Agent Skills 与插件扩展，Skills 转为工具受限的子代理
+- 本地优先：api-server 默认绑定 127.0.0.1，本地文件夹需显式授权读写
 
 ## 适用场景
 
-- 发起长时 AI 任务后离开，回来查看结果与待审批项
-- 在桌面收件箱中集中管理多个 AI agent 会话
-- 通过 Skills 将任务委派给工具范围内的子 agent
+- 启动长时 AI 任务后离开，回来在收件箱查看完成结果
+- 对敏感操作设置人工审批关卡后再执行
+- 用 cron 或 webhook 在无会话状态下触发 agent 工作
+- 通过 Skills 把任务委派给专门的子代理并跟踪进度
 
 ## 场景标签
 
- · 领域:AI 工作流/Agent 基础设施
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  A local-first inbox for long-running AI work.
-> L27: Agents keep working when you navigate away or disconnect; only the api-server
-> L141: apps/        api-server (Hono) | cli | desktop-shell (Electron) | web (React)
+> L45: - **Bring your model provider.** Amazon Bedrock, Anthropic, Google Gemini,
+> L143: packages/    core | runtime-langgraph | inference-providers | plugin-api | plugin-sdk | storage | logging
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pizza-bot-app/pizza-bot 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 577 --> 583
-    line [578, 579, 580, 581, 580, 581, 582]
+    title "pizza-bot-app/pizza-bot 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 577 --> 584
+    line [578, 579, 580, 581, 580, 581, 582, 583]
 ```
 
-2026-11-26 578 → 2026-12-13 582（+4）
+2026-11-26 578 → 2026-12-14 583（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `50cd73d415ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f034a4ae435e` · [字段定义](../../DATASET.md)*

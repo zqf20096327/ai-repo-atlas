@@ -1,6 +1,6 @@
 # sinfallas/comfy-ui-docker
 
-⭐ 12 · Dockerfile · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/sinfallas/comfy-ui-docker) · [官网](https://hub.docker.com/r/sinfallas/comfyui) · 个人维护
+⭐ 12 · Dockerfile · GPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/sinfallas/comfy-ui-docker) · [官网](https://hub.docker.com/r/sinfallas/comfyui) · 个人维护
 
 **ComfyUI 的非官方 Docker 镜像封装**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sinfallas/comfy-ui-docker 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

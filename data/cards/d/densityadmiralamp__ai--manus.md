@@ -44,13 +44,13 @@ README 宣称 Manus 是一个自主 AI agent 应用：代替用户编写并执�
 
 ```mermaid
 xychart-beta
-    title "densityadmiralamp/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 17 --> 283
-    line [261, 161, 39, 39]
+    title "densityadmiralamp/ai--manus 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 27 --> 173
+    line [161, 39, 39]
 ```
 
-2026-11-14 261 → 2026-12-13 39（-222）
+2026-11-15 161 → 2026-12-14 39（-122）
 
 
 ---

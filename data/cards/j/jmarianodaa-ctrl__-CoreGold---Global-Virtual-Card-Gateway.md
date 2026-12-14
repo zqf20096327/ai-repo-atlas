@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/-CoreGold---Global-Virtual-Card-Gateway
 
-⭐ 131 · 推送 2026-10-29 · [GitHub](https://github.com/jmarianodaa-ctrl/-CoreGold---Global-Virtual-Card-Gateway) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 129 · 推送 2026-10-29 · [GitHub](https://github.com/jmarianodaa-ctrl/-CoreGold---Global-Virtual-Card-Gateway) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向出海业务的 Visa/Mastercard 虚拟信用卡发卡平台**
 
@@ -46,12 +46,12 @@ CoreGold 是一个商业虚拟信用卡（VCC）发卡服务：宣称直连海�
 ```mermaid
 xychart-beta
     title "jmarianodaa-ctrl/-CoreGold---Global-Virtual-Card-Gateway 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 105 --> 135
-    line [110, 107, 109, 120, 121, 122, 129, 133, 131, 131]
+    line [110, 107, 109, 120, 121, 122, 129, 133, 131, 129]
 ```
 
-2026-11-14 110 → 2026-12-13 131（+21）
+2026-11-15 110 → 2026-12-14 129（+19）
 
 
 ---

@@ -41,6 +41,18 @@
 > L20: Kaleidb is a free, open-source desktop app for browsing and editing your databases. It opens SQL, document, key-val
 > L28: - **AI agents:** a built-in MCP server (`kaleidb-mcp`) for Claude Code, Claude Desktop, Cursor and opencode, with a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sudiptacmd/kaleidb 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `15289b682df8` · [字段定义](../../DATASET.md)*

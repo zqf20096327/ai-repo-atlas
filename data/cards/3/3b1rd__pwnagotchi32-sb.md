@@ -1,6 +1,6 @@
 # 3b1rd/pwnagotchi32-sb
 
-⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/3b1rd/pwnagotchi32-sb) · 个人维护
+⭐ 25 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/3b1rd/pwnagotchi32-sb) · 个人维护
 
 **32 位树莓派上的 pwnagotchi 分支：强化学习 WiFi 握手采集**
 
@@ -39,6 +39,18 @@ pwnagotchi（@evilsocket 创建）的分支，运行于 32 位 Raspberry Pi，�
 
 > L5:  Pwnagotchi is an A2C-based "AI" leveraging bettercap that learns from its surrounding WiFi environment to maximize 
 > L23: **The main difference is Stable Baselines3.** In general, all system components have been reworked, but the key hig
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3b1rd/pwnagotchi32-sb 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
+```
+
+2026-12-13 24 → 2026-12-14 25（+1）
 
 
 ---

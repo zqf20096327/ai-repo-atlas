@@ -40,6 +40,18 @@
 > L6: When a user is typing text on a mobile device it can be useful to suggest the next word as this will optimize typing
 > L17: - Model (in progress): character-level text generation trained with Federated Averaging (FedAvg) in TensorFlow Fede
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brunocampos01/federated-learning-for-text-generation 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-13 11 → 2026-12-14 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `9df81ed997b3` · [字段定义](../../DATASET.md)*

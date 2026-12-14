@@ -47,12 +47,12 @@ Python 库，读取问题、检索上下文与回答，输出 faithfulness、rel
 ```mermaid
 xychart-beta
     title "izam-mohammed/ragrank 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-14 47 → 2026-12-13 47（+0）
+2026-11-15 47 → 2026-12-14 47（+0）
 
 
 ---

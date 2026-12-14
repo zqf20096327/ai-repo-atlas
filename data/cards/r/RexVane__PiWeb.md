@@ -1,6 +1,6 @@
 # RexVane/PiWeb
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RexVane/PiWeb) · [官网](https://github.com/RexVane/PiWeb#readme) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RexVane/PiWeb) · [官网](https://github.com/RexVane/PiWeb#readme) · 个人维护 · 中文 README
 
 **自托管桌面/移动端 Web UI，用于操作 Pi Coding Agent**
 
@@ -40,6 +40,18 @@
 > L11: **PiWeb** is an open-source, self-hosted desktop & mobile web UI built on the official `@earendil-works/pi-*` SDK, 
 > L37: - **Session import** — Read-only search &amp; import from Claude Code, Codex, OpenCode, Cursor, Antigravity, Kimi C
 > L39: - **Models, skills &amp; extensions** — Custom/built-in providers with thinking probing, MCP tools, package/skill t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RexVane/PiWeb 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

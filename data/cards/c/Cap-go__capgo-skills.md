@@ -1,6 +1,6 @@
 # Cap-go/capgo-skills
 
-⭐ 79 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Cap-go/capgo-skills) · [官网](https://capgo.app) · 组织维护
+⭐ 80 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Cap-go/capgo-skills) · [官网](https://capgo.app) · 组织维护
 
 **为 AI 编码 agent 提供 Capacitor 移动开发技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cap-go/capgo-skills 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-14 79 → 2026-12-13 79（+0）
+2026-11-15 79 → 2026-12-14 80（+1）
 
 
 ---

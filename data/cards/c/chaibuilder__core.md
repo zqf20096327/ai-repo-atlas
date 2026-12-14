@@ -1,6 +1,6 @@
 # chaibuilder/core
 
-⭐ 497 · TypeScript · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/chaibuilder/core) · [官网](https://chaibuilder.com) · 组织维护
+⭐ 498 · TypeScript · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/chaibuilder/core) · [官网](https://chaibuilder.com) · 组织维护
 
 **给 Next.js 开发者的开源可视化建站工具，含 AI 辅助编辑**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chaibuilder/core 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 490 --> 498
-    line [491, 493, 495, 496, 495, 496, 497, 497]
+    title "chaibuilder/core 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 492 --> 499
+    line [493, 495, 496, 495, 496, 497, 498]
 ```
 
-2026-11-14 491 → 2026-12-13 497（+6）
+2026-11-15 493 → 2026-12-14 498（+5）
 
 
 ---

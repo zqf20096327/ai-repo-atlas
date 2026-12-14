@@ -45,12 +45,12 @@ JACS 2025 论文 Stable and Accurate Orbital-Free Density Functional Theory Powe
 ```mermaid
 xychart-beta
     title "sciai-lab/structures25 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-10", "2026-12-14"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-14 25 → 2026-12-13 27（+2）
+2026-11-15 25 → 2026-12-14 27（+2）
 
 
 ---

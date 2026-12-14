@@ -42,6 +42,18 @@ CPEX 是一个策略执行运行时，充当 agent 与其调用的每项能力�
 > L20: It acts as a deterministic reference monitor between an agent and every capability it invokes: tools, prompts, reso
 > L160: The project is designed as a reusable enforcement layer for agentic systems, integrating with AI gateways, agent f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IBM/cpex 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-13 16 → 2026-12-14 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3fd97235b78b` · [字段定义](../../DATASET.md)*

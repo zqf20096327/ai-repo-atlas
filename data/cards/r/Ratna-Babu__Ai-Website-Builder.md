@@ -1,10 +1,10 @@
 # Ratna-Babu/Ai-Website-Builder
 
-⭐ 227 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
+⭐ 228 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
 
-**给普通用户/开发者：自然语言与截图即时生成可运行 React 网站**
+**自然语言生成 React 网站的浏览器端 AI 构建工具**
 
-浏览器内运行的 AI 网站构建应用：将一句话或截图交给所选大模型，流式生成完整 Next.js/Vite 项目，并经 WebContainers 在浏览器标签页内执行 npm install 与热更新预览。用户自带各服务商 API key（服务端 AES-256-GCM 加密存储）；支持先出设计方案再构建、视觉选中元素改样式、增量编辑、版本快照与模型过载自动回退。后端依赖 Supabase（数据库、认证、限流），可一键发布到自有 Netlify 账户或导出 zip。
+Forgely 是一个网页应用：用户输入一句话或贴截图，AI 流式生成完整的 Vite + React + Tailwind 项目并在浏览器内的 WebContainers 开发环境实时运行。支持 Plan 模式先出设计方案、预览中点选元素直接改源码、版本历史快照与恢复、增量编辑、模型故障自动切换备用模型并续写，一键发布到自己的 Netlify 账户。用户自带 API key（AES-256-GCM 加密存储），需自备 Supabase 数据库，本地部署依赖 Node 22+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Node/npm/Vite 经 WebContainers 在浏览器内实时运行生成项目
-- 多模型接入：Anthropic/OpenAI/Google/Groq 等，含任意 OpenAI 兼容端点
-- 视觉编辑：选中预览元素做 AST 级 JSX 精确修改，可撤销
-- 模型过载自动回退备份模型、回复中断自动续写、错误一键 AI 修复
+- 8 家 AI 供应商加任意 OpenAI 兼容端点，用户自带 key
+- 浏览器内 WebContainers 运行 Node/npm/Vite 开发环境，热更新
+- 每轮对话生成版本快照，支持逐文件 diff 与恢复
+- 生成失败自动切换备用模型并续写被截断的回复
 
 ## 适用场景
 
-- 用自然语言快速生成一个可直接运行的落地页或原型站
-- 把设计稿截图交给视觉模型重建为工作页面
-- 在线调整生成代码的样式与文案后一键发布到 Netlify
-- 浏览社区作品库并 fork 他人项目继续修改
+- 用一句话描述生成一个可运行的 React 网站项目
+- 上传设计稿截图让视觉模型重建为可编辑页面
+- 在预览中点选元素微调样式并保留版本历史
+- 一键将生成的网站发布到自己的 Netlify
 
 ## 场景标签
 
@@ -38,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L7: Turn a sentence (or a screenshot) into a real, running React app — built live in your browser,
-> L35: - 🧠 **Any model, your keys.** Claude, GPT, Gemini, Grok, Groq, DeepSeek, Mistral, OpenRouter — or any OpenAI-compat
+> L11: Forgely writes a real React app, runs it in your browser next to the chat,
+> L33: One prompt in, a finished and running site out. Every file is streamed into a real dev environment inside the brows
+> L181: **You'll need:** Node 22+, a free Supabase project, and an API key for at least one model provider.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ratna-Babu/Ai-Website-Builder 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 222 --> 228
-    line [223, 224, 225, 224, 225, 226, 227, 227]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 222 --> 229
+    line [223, 224, 225, 224, 225, 226, 227, 228]
 ```
 
-2026-11-14 223 → 2026-12-13 227（+4）
+2026-11-15 223 → 2026-12-14 228（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `55c55e604b7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `093bd387b2ec` · [字段定义](../../DATASET.md)*

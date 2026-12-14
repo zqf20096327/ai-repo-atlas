@@ -40,6 +40,18 @@
 > L10: An open-source **prompt engine** for agentic pentesting with human oversight. You point your agent (or agents) at s
 > L23: - API for Agents : Web UI for humans -> same backend
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BuFuuu/shiftgrid 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-13 46 → 2026-12-14 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `39bdc620512c` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Swift/AppKit 菜单栏应用：按住 fn 键本地 Whisper 听写并粘贴到光
 ```mermaid
 xychart-beta
     title "chadwittman/typeroid 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-14 27 → 2026-12-13 27（+0）
+2026-11-15 27 → 2026-12-14 27（+0）
 
 
 ---

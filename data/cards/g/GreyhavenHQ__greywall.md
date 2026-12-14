@@ -1,6 +1,6 @@
 # GreyhavenHQ/greywall
 
-⭐ 320 · Go · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/GreyhavenHQ/greywall) · [官网](https://greywall.io) · 组织维护
+⭐ 321 · Go · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/GreyhavenHQ/greywall) · [官网](https://greywall.io) · 组织维护
 
 **给开发者的 AI 编程代理沙箱：默认拒绝的文件/网络/系统调用隔离**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GreyhavenHQ/greywall 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 314 --> 321
-    line [315, 316, 318, 319, 320, 320]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 314 --> 322
+    line [315, 316, 318, 319, 320, 321]
 ```
 
-2026-11-14 315 → 2026-12-13 320（+5）
+2026-11-15 315 → 2026-12-14 321（+6）
 
 
 ---

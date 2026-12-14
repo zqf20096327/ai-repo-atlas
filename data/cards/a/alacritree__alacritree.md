@@ -1,6 +1,6 @@
 # alacritree/alacritree
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/alacritree/alacritree) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/alacritree/alacritree) · 个人维护
 
 **把 Git worktree 变成工作区的原生终端（Alacritty 分叉）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alacritree/alacritree 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-14 19 → 2026-12-13 20（+1）
+2026-11-15 19 → 2026-12-14 20（+1）
 
 
 ---

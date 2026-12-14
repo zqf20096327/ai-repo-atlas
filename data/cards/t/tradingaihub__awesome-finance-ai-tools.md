@@ -1,6 +1,6 @@
 # tradingaihub/awesome-finance-ai-tools
 
-⭐ 4 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/tradingaihub/awesome-finance-ai-tools) · [官网](https://tradingaihub.com) · 组织维护
+⭐ 5 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/tradingaihub/awesome-finance-ai-tools) · [官网](https://tradingaihub.com) · 组织维护
 
 **面向金融交易场景的 MCP 服务器与 AI 技能清单，每周自动核验链接**
 
@@ -46,12 +46,12 @@ TradingAIHub 的 markdown 镜像清单，收录 100+ 条面向金融与交易的
 ```mermaid
 xychart-beta
     title "tradingaihub/awesome-finance-ai-tools 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-28 3 → 2026-12-13 4（+1）
+2026-11-28 3 → 2026-12-14 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # WhaleCrochet/Claude-Codex-Multi-Agent-Runner
 
-⭐ 63 · 推送 2026-12-11 · [GitHub](https://github.com/WhaleCrochet/Claude-Codex-Multi-Agent-Runner) · 个人维护
+⭐ 62 · 推送 2026-12-11 · [GitHub](https://github.com/WhaleCrochet/Claude-Codex-Multi-Agent-Runner) · 个人维护
 
 **并行运行多个 AI 编码 agent 的桌面启动器**
 
@@ -39,6 +39,18 @@
 
 > L11: **Claude-Codex-Multi-Agent-Runner** is a powerful desktop launcher designed to streamline your AI-assisted developm
 > L15: - **Parallel Agent Execution:** Run multiple AI coding agents simultaneously on different tasks or parts of your co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WhaleCrochet/Claude-Codex-Multi-Agent-Runner 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 61 --> 64
+    line [63, 62]
+```
+
+2026-12-13 63 → 2026-12-14 62（-1）
 
 
 ---

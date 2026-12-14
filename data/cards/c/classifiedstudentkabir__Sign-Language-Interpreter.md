@@ -1,6 +1,6 @@
 # classifiedstudentkabir/Sign-Language-Interpreter
 
-⭐ 74 · JavaScript · 推送 2026-02-01 · [GitHub](https://github.com/classifiedstudentkabir/Sign-Language-Interpreter) · [官网](https://classifiedstudentkabir.github.io/Sign-Language-Interpreter/) · 个人维护
+⭐ 75 · JavaScript · 推送 2026-02-01 · [GitHub](https://github.com/classifiedstudentkabir/Sign-Language-Interpreter) · [官网](https://classifiedstudentkabir.github.io/Sign-Language-Interpreter/) · 个人维护
 
 **在浏览器实时识别手语手势并转成文字的网页应用**
 
@@ -45,13 +45,13 @@ SignLens 是部署在 GitHub Pages 上的网页应用，通过 MediaPipe Hands �
 
 ```mermaid
 xychart-beta
-    title "classifiedstudentkabir/Sign-Language-Interpreter 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 62 --> 75
-    line [63, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74]
+    title "classifiedstudentkabir/Sign-Language-Interpreter 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 62 --> 76
+    line [63, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74, 75]
 ```
 
-2026-11-14 63 → 2026-12-13 74（+11）
+2026-11-15 63 → 2026-12-14 75（+12）
 
 
 ---

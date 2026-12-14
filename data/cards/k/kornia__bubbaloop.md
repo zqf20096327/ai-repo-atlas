@@ -1,6 +1,6 @@
 # kornia/bubbaloop
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/kornia/bubbaloop) · [官网](https://www.kornia.org/bubbaloop/) · 组织维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/kornia/bubbaloop) · [官网](https://www.kornia.org/bubbaloop/) · 组织维护
 
 **硬件 AI agent：单 Rust 二进制管理摄像头/传感器/机器人车队**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kornia/bubbaloop 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 33]
 ```
 
-2026-11-14 30 → 2026-12-13 31（+1）
+2026-11-15 30 → 2026-12-14 33（+3）
 
 
 ---

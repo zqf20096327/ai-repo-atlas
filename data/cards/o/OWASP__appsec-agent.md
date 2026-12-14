@@ -1,6 +1,6 @@
 # OWASP/appsec-agent
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/OWASP/appsec-agent) · [官网](https://owasp.org/appsec-agent/) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/OWASP/appsec-agent) · [官网](https://owasp.org/appsec-agent/) · 组织维护
 
 **OWASP 维护的应用安全 AI Agent 工具：代码审查与威胁建模**
 
@@ -47,12 +47,12 @@ TypeScript/npm 包，提供面向应用安全（AppSec）任务的 AI agent：�
 ```mermaid
 xychart-beta
     title "OWASP/appsec-agent 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-14 20 → 2026-12-13 22（+2）
+2026-11-15 20 → 2026-12-14 23（+3）
 
 
 ---

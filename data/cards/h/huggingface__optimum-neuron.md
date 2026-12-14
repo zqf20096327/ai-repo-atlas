@@ -45,12 +45,12 @@ Hugging Face 维护的 Transformers 与 AWS 加速器（Trainium/Inferentia）�
 ```mermaid
 xychart-beta
     title "huggingface/optimum-neuron 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 270 --> 272
     line [271, 271]
 ```
 
-2026-11-14 271 → 2026-12-13 271（+0）
+2026-11-15 271 → 2026-12-14 271（+0）
 
 
 ---

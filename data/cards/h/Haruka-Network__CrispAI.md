@@ -1,6 +1,6 @@
 # Haruka-Network/CrispAI
 
-⭐ 27 · TypeScript · AGPL-3.0 · 推送 2026-09-20 · [GitHub](https://github.com/Haruka-Network/CrispAI) · [官网](https://ai.haruka.cloud/) · 组织维护 · 中文 README
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-09-20 · [GitHub](https://github.com/Haruka-Network/CrispAI) · [官网](https://ai.haruka.cloud/) · 组织维护 · 中文 README
 
 **Crisp 客服助手的自部署版：自动回复+AI 知识库+Telegram 同步**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Haruka-Network/CrispAI 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 26, 27, 28]
 ```
 
-2026-11-14 24 → 2026-12-13 27（+3）
+2026-11-15 24 → 2026-12-14 28（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # rb81/prompt-hacking-classifier
 
-⭐ 21 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/prompt-hacking-classifier) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/prompt-hacking-classifier) · 个人维护
 
 **检测提示注入/越狱的小型自托管模型防护方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rb81/prompt-hacking-classifier 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-14 20 → 2026-12-13 21（+1）
+2026-11-15 20 → 2026-12-14 22（+2）
 
 
 ---

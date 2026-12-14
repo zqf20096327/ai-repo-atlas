@@ -1,6 +1,6 @@
 # unisong/agent-title-sync
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/unisong/agent-title-sync) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/unisong/agent-title-sync) · 个人维护 · 中文 README
 
 **给多 AI Coding Agent 统一母语会话标题与实时任务状态的工具**
 
@@ -40,6 +40,18 @@
 
 > L30: **Agent Title Sync 的解法：** 用**极轻量的生命周期 Hooks / 原生插件**在 `<100ms` 内实时接管状态前缀（`⏳ / ⏸️ / ✅ / ❌`），后台无窗口异步读取**整场对话全局脉络**调用任
 > L50: 只要客户端支持 **Lifecycle Command Hooks（命令行钩子）**、**原生插件事件（Plugin Events）** 或 **MCP stdio** 任意一种挂载方式，都可以接入本工具：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "unisong/agent-title-sync 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-13 6 → 2026-12-14 6（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # ultralytics/yolov5
 
-⭐ 58,380 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
+⭐ 58,376 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
 
-**给视觉开发者提供目标检测/实例分割/分类模型的训练与推理工具**
+**基于 PyTorch 的目标检测/分割/分类模型库**
 
-基于 PyTorch 的计算机视觉模型库，支持目标检测、实例分割、图像分类任务的训练、验证、推理与导出。提供 detect.py/train.py/export.py 脚本与 PyTorch Hub 加载方式，模型与数据集自动下载，覆盖 n/s/m/l/x 五档预训练权重及 v7.0 引入的分割模型。安装要求 Python>=3.8 与 PyTorch>=1.8，导出支持 ONNX、CoreML、TensorRT、TFLite 等部署格式。
+Ultralytics 提供的计算机视觉模型仓库，基于 PyTorch 实现，支持目标检测、实例分割与图像分类任务。提供 detect.py/train.py 脚本、PyTorch Hub 推理接口、COCO 预训练权重（n/s/m/l/x 多规格）与导出功能（ONNX、TensorRT、TFLite、CoreML）。安装需 Python>=3.8 与 PyTorch>=1.8，通过 git clone 获取。README 另提示新版 ultralytics 包含更多任务与统一接口。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 目标检测、实例分割、图像分类三任务，含训练/验证/推理脚本
-- 支持多 GPU 分布式训练与 AutoBatch
-- 导出为 ONNX、TensorRT、CoreML、TFLite 等部署格式
-- PyTorch Hub 加载，模型与数据集自动下载
+- 提供 10 种 COCO 预训练检测权重（n 到 x6）及 5 种分割权重
+- detect.py 支持摄像头等多种输入源，模型自动下载
+- export.py 导出 ONNX FP32 / TensorRT FP16 等部署格式
+- 支持多 GPU 训练、AutoBatch、TTA、模型剪枝与集成
 
 ## 适用场景
 
-- 在自定义数据集上训练目标检测模型
-- 用 detect.py 对图片/摄像头/视频做推理检测
-- 将训练好的模型导出为 TensorRT 部署到 Jetson 设备
-- 对分割数据集训练实例分割模型
+- 在自己的数据集上训练目标检测或实例分割模型
+- 用 detect.py 对图像或视频流做检测推理
+- 将训练好的模型导出为 ONNX/TensorRT 用于部署
+- 在 NVIDIA Jetson 设备上部署检测模型
 
 ## 场景标签
 
@@ -46,20 +46,19 @@
 
 > L14: Ultralytics YOLOv5 🚀 is a fast, accurate, and easy-to-use computer vision model developed by Ultralytics. Based on 
 > L85: The commands below demonstrate how to reproduce YOLOv5 COCO dataset results. Both models and datasets are downloade
-> L102: - **Model Export (TFLite, ONNX, CoreML, TensorRT)** 🚀: Convert your models to various deployment formats like ONNX
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ultralytics/yolov5 星数(近 24 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 58256 --> 58391
-    line [58267, 58272, 58280, 58285, 58289, 58288, 58290, 58299, 58305, 58311, 58317, 58319, 58320, 58328, 58338, 58342, 58351, 58353, 58359, 58356, 58360, 58374, 58377, 58380]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 58262 --> 58390
+    line [58272, 58280, 58285, 58289, 58288, 58290, 58299, 58305, 58311, 58317, 58319, 58320, 58328, 58338, 58342, 58351, 58353, 58359, 58356, 58360, 58374, 58377, 58380, 58376]
 ```
 
-2026-11-14 58,267 → 2026-12-13 58,380（+113）
+2026-11-15 58,272 → 2026-12-14 58,376（+104）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `6f177b501486` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `cc45405418ec` · [字段定义](../../DATASET.md)*

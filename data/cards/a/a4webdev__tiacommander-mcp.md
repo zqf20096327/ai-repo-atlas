@@ -1,6 +1,6 @@
 # a4webdev/tiacommander-mcp
 
-⭐ 78 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/a4webdev/tiacommander-mcp) · [官网](https://tiacommander.com/) · 组织维护
+⭐ 80 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/a4webdev/tiacommander-mcp) · [官网](https://tiacommander.com/) · 组织维护
 
 **通过 MCP 将 AI 助手接入西门子 TIA Portal 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "a4webdev/tiacommander-mcp 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 62 --> 79
-    line [63, 64, 67, 68, 69, 70, 71, 73, 74, 75, 78]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 63 --> 81
+    line [64, 67, 68, 69, 70, 71, 73, 74, 75, 78, 80]
 ```
 
-2026-11-14 63 → 2026-12-13 78（+15）
+2026-11-15 64 → 2026-12-14 80（+16）
 
 
 ---

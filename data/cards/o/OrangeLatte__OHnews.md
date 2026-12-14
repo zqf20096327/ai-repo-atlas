@@ -1,6 +1,6 @@
 # OrangeLatte/OHnews
 
-⭐ 22 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/OrangeLatte/OHnews) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/OrangeLatte/OHnews) · 个人维护 · 中文 README
 
 **自托管的证据优先新闻工作台：对比官方与市场叙事框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OrangeLatte/OHnews 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-14 22 → 2026-12-13 22（+0）
+2026-11-15 22 → 2026-12-14 23（+1）
 
 
 ---

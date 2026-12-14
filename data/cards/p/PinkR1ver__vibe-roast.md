@@ -1,6 +1,6 @@
 # PinkR1ver/vibe-roast
 
-⭐ 45 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/PinkR1ver/vibe-roast) · [官网](https://www.npmjs.com/package/vibe-roast) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/PinkR1ver/vibe-roast) · [官网](https://www.npmjs.com/package/vibe-roast) · 个人维护 · 中文 README
 
 **读取本地 AI 编码历史，生成 16 型编程人格画像与吐槽报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PinkR1ver/vibe-roast 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-11-14 45 → 2026-12-13 45（+0）
+2026-11-15 45 → 2026-12-14 44（-1）
 
 
 ---

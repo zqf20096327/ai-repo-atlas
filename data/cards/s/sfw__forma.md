@@ -1,6 +1,6 @@
 # sfw/forma
 
-⭐ 13 · Rust · MIT · 推送 2026-07-28 · [GitHub](https://github.com/sfw/forma) · [官网](https://www.forma-lang.dev) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-07-28 · [GitHub](https://github.com/sfw/forma) · [官网](https://www.forma-lang.dev) · 个人维护
 
 **面向 AI 编码时代的系统编程语言原型，为代理生成代码提供可验证性**
 
@@ -45,13 +45,13 @@ Forma 是一个仍在研究原型阶段的编程语言与编译器，围绕'代�
 
 ```mermaid
 xychart-beta
-    title "sfw/forma 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 11 --> 14
-    line [12, 13]
+    title "sfw/forma 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-12-12 12 → 2026-12-13 13（+1）
+2026-12-12 12 → 2026-12-14 14（+2）
 
 
 ---

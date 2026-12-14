@@ -1,6 +1,6 @@
 # ycf-76/PulseStudio
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ycf-76/PulseStudio) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ycf-76/PulseStudio) · 个人维护 · 中文 README
 
 **面向内容创作者的多智能体内容运营工作台**
 
@@ -39,6 +39,18 @@
 
 > L25: PulseStudio 是一个面向内容创作者的开源 AI 运营工作台。它把主对话智能体、12 个专职子智能体、热点选题池和真实的发布工具接在一起，让 Agent 不只回答「应该怎么做」，而是直接把内容做出来、审完、发出去，并把数据
 > L169: > - **模型 Key 自备（BYOK）**：一个 DeepSeek API Key 即可启动全部核心链路；其余厂商与服务按需配置，未配置的厂商会给出明确提示而不是静默失败。7 家厂商（DeepSeek / Qwen / Op
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ycf-76/PulseStudio 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

@@ -46,12 +46,12 @@ Python 库，将视频编辑表示为经校验的 Pydantic 模型或 JSON 计划
 ```mermaid
 xychart-beta
     title "BartWojtowicz/videopython 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-14 20 → 2026-12-13 20（+0）
+2026-11-15 20 → 2026-12-14 20（+0）
 
 
 ---

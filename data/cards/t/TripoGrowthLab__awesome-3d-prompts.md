@@ -1,6 +1,6 @@
 # TripoGrowthLab/awesome-3d-prompts
 
-⭐ 55 · JavaScript · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/TripoGrowthLab/awesome-3d-prompts) · [官网](https://www.tripo3d.ai/3d-prompts) · 组织维护 · 中文 README
+⭐ 56 · JavaScript · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/TripoGrowthLab/awesome-3d-prompts) · [官网](https://www.tripo3d.ai/3d-prompts) · 组织维护 · 中文 README
 
 **3D 创作 AI 提示词策展清单：496 例、6 模型、14 语言**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TripoGrowthLab/awesome-3d-prompts 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 37 --> 56
-    line [38, 40, 41, 43, 45, 46, 48, 50, 51, 53, 55]
+    title "TripoGrowthLab/awesome-3d-prompts 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 37 --> 57
+    line [38, 40, 41, 43, 45, 46, 48, 50, 51, 53, 55, 56]
 ```
 
-2026-11-14 38 → 2026-12-13 55（+17）
+2026-11-15 38 → 2026-12-14 56（+18）
 
 
 ---

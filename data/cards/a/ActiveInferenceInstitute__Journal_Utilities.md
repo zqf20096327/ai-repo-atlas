@@ -1,6 +1,6 @@
 # ActiveInferenceInstitute/Journal_Utilities
 
-⭐ 11 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/ActiveInferenceInstitute/Journal_Utilities) · 组织维护
+⭐ 11 · Python · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/ActiveInferenceInstitute/Journal_Utilities) · 组织维护
 
 **为 Active Inference 期刊内容创作提供的工具与文档集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ActiveInferenceInstitute/Journal_Utilities 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

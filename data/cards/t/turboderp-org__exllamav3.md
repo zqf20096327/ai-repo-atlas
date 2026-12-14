@@ -1,16 +1,16 @@
 # turboderp-org/exllamav3
 
-⭐ 1,981 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/turboderp-org/exllamav3) · 个人维护
+⭐ 1,991 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/turboderp-org/exllamav3) · 个人维护
 
-**消费级 GPU 本地运行 LLM 的量化推理库**
+**本地 GPU 运行 LLM 的量化与推理库**
 
-面向消费级 GPU（NVIDIA/CUDA、AMD/ROCm）的本地 LLM 量化与推理库，提供 EXL3（基于 QTIP）量化与 2–8 位缓存量化，支持张量并行/专家并行推理、CPU 卸载（AVX2/AVX512）以在有限显存下运行大型 MoE 模型，以及连续生成、动态批处理、投机解码与多模态。通过 Transformers 插件接入 HF 模型，并经 TabbyAPI 提供 OpenAI 兼容 API。提供预编译 wheel、PyPI 与源码安装方式。
+ExLlamaV3 是在消费级 GPU（NVIDIA CUDA、AMD ROCm）上本地运行大语言模型的推理库，核心是 EXL3 量化（基于 QTIP）与 2–8 位缓存量化，支持张量并行与专家并行、CPU offloading 运行大型 MoE 模型、连续/动态批处理、投机解码与多模态。提供 Transformers 插件及经 TabbyAPI 的 OpenAI 兼容 API。安装需 PyTorch（CUDA 12.4+ 或 ROCm 10.0+），PyPI 包需 CUDA/ROCm 工具链编译，推荐使用预编译 wheel。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- EXL3（基于 QTIP）量化与 2–8 位缓存量化
-- 张量并行/专家并行推理，支持 CPU 卸载运行大型 MoE 模型
-- 连续生成、动态批处理、投机解码、多模态支持
-- 支持数十种 HF 模型架构，附量化转换脚本与 CLI 聊天示例
+- EXL3 量化（基于 QTIP）与 2–8 位缓存量化
+- 张量并行与专家并行推理，支持 CPU offloading 运行大型 MoE 模型
+- 通过 TabbyAPI 提供 OpenAI 兼容 API，支持 HF 模型下载与 Jinja2 聊天模板
+- 广泛的 HF 模型架构支持（百余个模型家族）与 Transformers 插件
 
 ## 适用场景
 
-- 在本地消费级 GPU 上量化并运行 LLM
-- 显存有限时通过 CPU 卸载运行大型 MoE 模型
-- 通过 TabbyAPI 搭建 OpenAI 兼容的本地推理接口
+- 在消费级显卡上本地量化并运行大语言模型
+- GPU 资源有限时通过 CPU offloading 运行大型 MoE 模型
+- 为本地模型搭建 OpenAI 兼容的推理 API 服务
+- 对 HF 上的多种开源模型架构做本地推理实验
 
 ## 场景标签
 
@@ -38,21 +39,20 @@
 ## 证据(README 行号)
 
 > L5: ExLlamaV3 is an inference library for running local LLMs on modern consumer GPUs (NVIDIA with CUDA, AMD with ROCm), 
-> L7: - **Quantization** - EXL3, based on QTIP, plus 2–8 bit cache quantization.
-> L10: - **Generation** - Continuous, dynamic batching, speculative decoding, multimodal support.
+> L11: - **Integrations** - Broad HF model support, a Transformers plugin, and an OpenAI-compatible API via TabbyAPI.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "turboderp-org/exllamav3 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1942 --> 1984
-    line [1945, 1957, 1973, 1981]
+    title "turboderp-org/exllamav3 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1941 --> 1995
+    line [1945, 1957, 1973, 1981, 1991]
 ```
 
-2026-12-09 1,945 → 2026-12-13 1,981（+36）
+2026-12-09 1,945 → 2026-12-14 1,991（+46）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `5b75faf7b729` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c154b9afe0e4` · [字段定义](../../DATASET.md)*

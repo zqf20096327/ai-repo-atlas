@@ -1,6 +1,6 @@
 # puppyone-ai/DeepWideResearch
 
-⭐ 290 · TypeScript · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/puppyone-ai/DeepWideResearch) · [官网](https://www.deepwideresearch.com) · 组织维护
+⭐ 291 · TypeScript · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/puppyone-ai/DeepWideResearch) · [官网](https://www.deepwideresearch.com) · 组织维护
 
 **可调深度与广度的开源 Agentic RAG 研究代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "puppyone-ai/DeepWideResearch 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 289 --> 291
-    line [290, 290]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 289 --> 292
+    line [290, 291]
 ```
 
-2026-11-14 290 → 2026-12-13 290（+0）
+2026-11-15 290 → 2026-12-14 291（+1）
 
 
 ---

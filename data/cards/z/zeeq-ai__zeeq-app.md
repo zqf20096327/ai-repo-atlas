@@ -1,6 +1,6 @@
 # zeeq-ai/zeeq-app
 
-⭐ 16 · C# · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/zeeq-ai/zeeq-app) · [官网](https://zeeq.ai) · 组织维护
+⭐ 16 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/zeeq-ai/zeeq-app) · [官网](https://zeeq.ai) · 组织维护
 
 **面向团队的开源 MCP 遥测服务器：追踪 agent 上下文使用情况**
 
@@ -46,12 +46,12 @@ Zeeq 是一个自托管 MCP 服务器，提供 agent 上下文中哪些内容被
 ```mermaid
 xychart-beta
     title "zeeq-ai/zeeq-app 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-14 15 → 2026-12-13 16（+1）
+2026-11-15 15 → 2026-12-14 16（+1）
 
 
 ---

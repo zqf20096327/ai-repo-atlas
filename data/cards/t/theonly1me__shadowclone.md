@@ -1,6 +1,6 @@
 # theonly1me/shadowclone
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/theonly1me/shadowclone) · [官网](https://shadowclone.co) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/theonly1me/shadowclone) · [官网](https://shadowclone.co) · 个人维护
 
 **统一管理并分发个人编码规范技能到多种编码 agent 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "theonly1me/shadowclone 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-14"]
     y-axis "stars" 25 --> 32
     line [26, 27, 28, 29, 31, 30, 29, 29]
 ```
 
-2026-11-14 26 → 2026-12-13 29（+3）
+2026-11-15 26 → 2026-12-14 29（+3）
 
 
 ---

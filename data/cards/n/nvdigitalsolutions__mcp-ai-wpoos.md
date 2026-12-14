@@ -1,6 +1,6 @@
 # nvdigitalsolutions/mcp-ai-wpoos
 
-⭐ 10 · PHP · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/nvdigitalsolutions/mcp-ai-wpoos) · [官网](https://nvdigitalsolutions.com/nvoos) · 组织维护
+⭐ 10 · PHP · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nvdigitalsolutions/mcp-ai-wpoos) · [官网](https://nvdigitalsolutions.com/nvoos) · 组织维护
 
 **给 WordPress/Laravel 站点提供 AI 助手与 MCP 服务器框架**
 
@@ -40,6 +40,18 @@ NV oOS 是面向 WordPress 与 Laravel 的 AI 助手及 MCP 服务器框架，�
 > L18: **NV oOS** is an AI assistant and **MCP server** framework with two runtimes: a **WordPress** plugin (GPL-3.0-or-la
 > L29: **License:** GPL-3.0-or-later for the base plugin; MIT for `lib/core`; proprietary for the Laravel runtime (`lib/la
 > L145: Real-time AI Orchestration Toolkit / Harness for **WordPress and Laravel** — **NV oOS** is a modular AI framework 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nvdigitalsolutions/mcp-ai-wpoos 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

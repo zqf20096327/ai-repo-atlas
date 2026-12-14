@@ -1,6 +1,6 @@
 # GuyOnWifi/vllm-ladder
 
-⭐ 164 · Python · 推送 2026-11-23 · [GitHub](https://github.com/GuyOnWifi/vllm-ladder) · [官网](https://easonhuang.dev/blog/llm_inference_engine) · 个人维护
+⭐ 166 · Python · 推送 2026-11-23 · [GitHub](https://github.com/GuyOnWifi/vllm-ladder) · [官网](https://easonhuang.dev/blog/llm_inference_engine) · 个人维护
 
 **逐步构建的教学型 LLM 推理引擎（Qwen3-0.6B）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GuyOnWifi/vllm-ladder 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 122 --> 167
-    line [125, 130, 151, 159, 162, 164]
+    title "GuyOnWifi/vllm-ladder 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 121 --> 170
+    line [125, 130, 151, 159, 162, 164, 166]
 ```
 
-2026-12-06 125 → 2026-12-13 164（+39）
+2026-12-06 125 → 2026-12-14 166（+41）
 
 
 ---

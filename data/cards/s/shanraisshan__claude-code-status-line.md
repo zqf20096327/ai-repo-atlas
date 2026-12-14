@@ -1,6 +1,6 @@
 # shanraisshan/claude-code-status-line
 
-⭐ 66 · Shell · 推送 2026-05-22 · [GitHub](https://github.com/shanraisshan/claude-code-status-line) · 个人维护
+⭐ 65 · Shell · 推送 2026-05-22 · [GitHub](https://github.com/shanraisshan/claude-code-status-line) · 个人维护
 
 **给 Claude Code 显示上下文用量与限额的自定义状态栏脚本**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/claude-code-status-line 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 64 --> 67
-    line [65, 66, 66]
+    line [65, 66, 65]
 ```
 
-2026-11-14 65 → 2026-12-13 66（+1）
+2026-11-15 65 → 2026-12-14 65（+0）
 
 
 ---

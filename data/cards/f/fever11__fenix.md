@@ -1,6 +1,6 @@
 # fever11/fenix
 
-⭐ 9 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/fever11/fenix) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows 用户的土耳其语优先语音多语言桌面助手**
 
@@ -11,7 +11,7 @@ FENIX 是运行在 Windows 10/11 上的个人桌面助手，支持文本与按�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

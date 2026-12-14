@@ -1,6 +1,6 @@
 # lucidrains/contrastive-rl
 
-⭐ 74 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
 **面向研究者的对比强化学习 PyTorch 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/contrastive-rl 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 73 --> 76
     line [75, 74, 74]
 ```
 
-2026-11-14 75 → 2026-12-13 74（-1）
+2026-11-15 75 → 2026-12-14 74（-1）
 
 
 ---

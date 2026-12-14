@@ -1,6 +1,6 @@
 # ggui-ai/ggui
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ggui-ai/ggui) · [官网](https://ggui.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI agent 按需生成交互式 UI 的开放协议与参考运行时**
 
@@ -11,7 +11,7 @@ GGUI 定义了一个生成式 UI 的开放协议：agent 通过 MCP 工具（ggu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

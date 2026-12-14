@@ -1,6 +1,6 @@
 # abualnassr/hermes-committee
 
-⭐ 5 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/abualnassr/hermes-committee) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/abualnassr/hermes-committee) · 个人维护
 
 **给 Hermes Agent 用的多模型委员会决策插件：盲评辩论出裁决**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abualnassr/hermes-committee 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-13"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-14"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-21 3 → 2026-12-13 5（+2）
+2026-11-21 3 → 2026-12-14 6（+3）
 
 
 ---

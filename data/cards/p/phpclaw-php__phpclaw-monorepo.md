@@ -1,6 +1,6 @@
 # phpclaw-php/phpclaw-monorepo
 
-⭐ 32 · PHP · MIT · 推送 2026-10-16 · [GitHub](https://github.com/phpclaw-php/phpclaw-monorepo) · [官网](https://phpclaw.ai) · 组织维护
+⭐ 33 · PHP · MIT · 推送 2026-10-16 · [GitHub](https://github.com/phpclaw-php/phpclaw-monorepo) · [官网](https://phpclaw.ai) · 组织维护
 
 **PHP 通用 AI agent 引擎：内置工具/记忆/安全防护与 ReAct 循环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phpclaw-php/phpclaw-monorepo 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-14 32 → 2026-12-13 32（+0）
+2026-11-15 32 → 2026-12-14 33（+1）
 
 
 ---

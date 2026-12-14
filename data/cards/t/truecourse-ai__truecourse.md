@@ -1,6 +1,6 @@
 # truecourse-ai/truecourse
 
-⭐ 537 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/truecourse-ai/truecourse) · [官网](https://truecourse.dev) · 组织维护
+⭐ 536 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/truecourse-ai/truecourse) · [官网](https://truecourse.dev) · 组织维护
 
 **把团队已有文档转化为可运行的端到端测试（基于 Claude Code）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "truecourse-ai/truecourse 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-14"]
     y-axis "stars" 535 --> 539
-    line [538, 537, 536, 537, 537]
+    line [538, 537, 536, 537, 536]
 ```
 
-2026-11-14 538 → 2026-12-13 537（-1）
+2026-11-15 538 → 2026-12-14 536（-2）
 
 
 ---

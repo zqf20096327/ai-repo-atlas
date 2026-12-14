@@ -1,6 +1,6 @@
 # sefineh-ai/Amharic-Tokenizer
 
-⭐ 99 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sefineh-ai/Amharic-Tokenizer) · [官网](https://pypi.org/project/amharic-tokenizer) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sefineh-ai/Amharic-Tokenizer) · [官网](https://pypi.org/project/amharic-tokenizer) · 个人维护
 
 **阿姆哈拉语音节感知 BPE 分词器库，含训练与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sefineh-ai/Amharic-Tokenizer 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 98 --> 100
-    line [99, 99]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 97 --> 100
+    line [99, 98]
 ```
 
-2026-11-14 99 → 2026-12-13 99（+0）
+2026-11-15 99 → 2026-12-14 98（-1）
 
 
 ---

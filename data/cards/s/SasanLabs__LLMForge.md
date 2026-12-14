@@ -1,6 +1,6 @@
 # SasanLabs/LLMForge
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SasanLabs/LLMForge) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/SasanLabs/LLMForge) · 组织维护
 
 **面向 LLM 安全攻防训练的故意脆弱实验环境（真实本地 LLM 驱动）**
 
@@ -46,12 +46,12 @@ OWASP VulnerableApp 生态的 AI/LLM 漏洞模块：一个故意脆弱的 FastAP
 ```mermaid
 xychart-beta
     title "SasanLabs/LLMForge 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-09", "2026-12-14"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-14 15 → 2026-12-13 17（+2）
+2026-11-15 15 → 2026-12-14 17（+2）
 
 
 ---

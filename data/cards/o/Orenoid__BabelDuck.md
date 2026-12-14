@@ -1,6 +1,6 @@
 # Orenoid/BabelDuck
 
-⭐ 695 · TypeScript · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/Orenoid/BabelDuck) · [官网](https://duck.orenoid.com) · 个人维护 · 中文 README
+⭐ 696 · TypeScript · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/Orenoid/BabelDuck) · [官网](https://duck.orenoid.com) · 个人维护 · 中文 README
 
 **面向语言学习者的 AI 口语对话练习应用，支持语音交互**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Orenoid/BabelDuck 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-22", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 691 --> 696
-    line [692, 693, 694, 695, 695]
+    title "Orenoid/BabelDuck 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 692 --> 697
+    line [693, 694, 695, 696]
 ```
 
-2026-11-14 692 → 2026-12-13 695（+3）
+2026-11-15 693 → 2026-12-14 696（+3）
 
 
 ---

@@ -45,12 +45,12 @@ MICCAI 2023 论文《RCS-YOLO: A Fast and High-Accuracy Object Detector for Brai
 ```mermaid
 xychart-beta
     title "mkang315/RCS-YOLO 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
     y-axis "stars" 101 --> 104
     line [102, 103, 103]
 ```
 
-2026-11-14 102 → 2026-12-13 103（+1）
+2026-11-15 102 → 2026-12-14 103（+1）
 
 
 ---

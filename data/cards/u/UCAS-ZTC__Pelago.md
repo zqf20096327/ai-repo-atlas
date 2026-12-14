@@ -1,6 +1,6 @@
 # UCAS-ZTC/Pelago
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
 
 **本地优先桌面工作台：把多个 AI agent 按公司组织架构运转**
 
@@ -41,6 +41,18 @@ Pelago 是一套本地优先、跨平台的开源桌面工作台，将多个 AI 
 > L37: **Pelago** 是一套**本地优先、开源跨平台**的桌面工作台。它把真实公司的运转机制搬进你的电脑，同时内置了一间专注的工程编程室：你像创始人一样定目标、立规矩、在关键节点拍板；拆解、执行、质检、返工与汇报，交给公司自己运转
 > L63: - **金字塔汇报线与部门协作**：创始人不必直管每一位执行者。通过可视化组织画布设立总裁助理（幕僚长）与职能部门、跨部门专项小组，让指令逐层拆解、进度逐层汇总；称谓体系也可按你的习惯自由命名，并支持通过团队蓝图快速初始化或导出脱
 > L102: - **开放接入与密钥自主**：不绑死任何单一厂商或重型外部外壳。直接填入你自己的 API 或连接本地模型（如 Ollama）即可开箱工作，同时也兼容接入你已有的各类本地 Agent 引擎。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UCAS-ZTC/Pelago 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
+```
+
+2026-12-13 5 → 2026-12-14 13（+8）
 
 
 ---

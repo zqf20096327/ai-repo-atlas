@@ -1,6 +1,6 @@
 # facebookresearch/neuroai
 
-⭐ 429 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
+⭐ 437 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
 
 **神经科学研究者的跨模态 Python 工具套件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/neuroai 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 335 --> 437
-    line [343, 345, 346, 347, 348, 351, 352, 355, 358, 395, 419, 429]
+    title "facebookresearch/neuroai 星数(近 13 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 334 --> 446
+    line [343, 345, 346, 347, 348, 351, 352, 355, 358, 395, 419, 429, 437]
 ```
 
-2026-11-14 343 → 2026-12-13 429（+86）
+2026-11-15 343 → 2026-12-14 437（+94）
 
 
 ---

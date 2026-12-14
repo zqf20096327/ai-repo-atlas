@@ -1,6 +1,6 @@
 # mapooon/PetFace
 
-⭐ 118 · Python · 推送 2026-07-10 · [GitHub](https://github.com/mapooon/PetFace) · 组织维护
+⭐ 119 · Python · 推送 2026-07-10 · [GitHub](https://github.com/mapooon/PetFace) · 组织维护
 
 **动物身份识别大规模数据集与基准（25万+ID，13科）**
 
@@ -46,12 +46,12 @@ ECCV 2024 Oral 论文 PetFace 的官方 PyTorch 实现：提供覆盖 13 科动�
 ```mermaid
 xychart-beta
     title "mapooon/PetFace 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 116 --> 120
+    line [117, 118, 119]
 ```
 
-2026-11-14 117 → 2026-12-13 118（+1）
+2026-11-15 117 → 2026-12-14 119（+2）
 
 
 ---

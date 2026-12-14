@@ -1,6 +1,6 @@
 # SidK2003/Quick-Meaning-Finder
 
-⭐ 17 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SidK2003/Quick-Meaning-Finder) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/SidK2003/Quick-Meaning-Finder) · 个人维护
 
 **Windows 托盘应用：划词后本地 LLM 弹窗解释词句**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SidK2003/Quick-Meaning-Finder 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 18
-    line [3, 14, 17]
+    title "SidK2003/Quick-Meaning-Finder 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 19
+    line [3, 14, 17, 18]
 ```
 
-2026-12-06 3 → 2026-12-13 17（+14）
+2026-12-06 3 → 2026-12-14 18（+15）
 
 
 ---

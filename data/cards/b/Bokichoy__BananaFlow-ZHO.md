@@ -43,12 +43,12 @@ README 自述为跨平台桌面应用，运行于 Windows 10+、macOS 10.15+ 与
 ```mermaid
 xychart-beta
     title "Bokichoy/BananaFlow-ZHO 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PatrolNinjaVelocity/AI-SDK-App-Toolkit 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 115 --> 117
     line [116, 116]
 ```
 
-2026-12-10 116 → 2026-12-13 116（+0）
+2026-12-10 116 → 2026-12-14 116（+0）
 
 
 ---

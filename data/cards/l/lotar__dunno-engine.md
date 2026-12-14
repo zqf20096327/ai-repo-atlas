@@ -1,6 +1,6 @@
 # lotar/dunno-engine
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
 **在单卡 RTX 5090/RTX PRO 6000/M 系 Mac 上以 262K 上下文本地推理代码 LLM**
 
@@ -40,6 +40,18 @@
 > L7: **DUNNO Engine** (**Release `1.0.0`** — see `VERSIONING.md`) is an open-source inference engine and deployment stack
 > L44: ## Quick Start — Pick Your Platform
 > L125: Point **Claude Code**, **Pi**, **Codex**, **mini-swe-agent**, **OpenHands**, or `curl` at your Proxy Mode endpoint
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lotar/dunno-engine 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 76 --> 90
+    line [77, 89]
+```
+
+2026-12-13 77 → 2026-12-14 89（+12）
 
 
 ---

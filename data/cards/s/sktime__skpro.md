@@ -1,6 +1,6 @@
 # sktime/skpro
 
-⭐ 344 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
+⭐ 345 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
 
 **Python 表格概率回归与生存预测的统一框架**
 
@@ -46,13 +46,13 @@ skpro 是一个用于监督式概率预测的 Python 库，由 sktime 社区维�
 
 ```mermaid
 xychart-beta
-    title "sktime/skpro 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 338 --> 345
-    line [339, 340, 341, 342, 341, 343, 344]
+    title "sktime/skpro 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 338 --> 346
+    line [339, 340, 341, 342, 341, 343, 344, 345]
 ```
 
-2026-11-14 339 → 2026-12-13 344（+5）
+2026-11-15 339 → 2026-12-14 345（+6）
 
 
 ---

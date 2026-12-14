@@ -1,6 +1,6 @@
 # gilsmt/cache-app
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/gilsmt/cache-app) · [官网](https://www.cachd.app) · 个人维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gilsmt/cache-app) · [官网](https://www.cachd.app) · 个人维护
 
 **个人 AI 书签管理器：跨平台收藏、聚合与检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gilsmt/cache-app 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-11-14 30 → 2026-12-13 29（-1）
+2026-11-15 30 → 2026-12-14 29（-1）
 
 
 ---

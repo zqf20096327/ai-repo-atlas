@@ -1,6 +1,6 @@
 # ghostsecurity/skills
 
-⭐ 479 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/ghostsecurity/skills) · [官网](https://ghostsecurity.ai) · 组织维护
+⭐ 480 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/ghostsecurity/skills) · [官网](https://ghostsecurity.ai) · 组织维护
 
 **面向 Claude Code 的应用安全插件市场：安全扫描工具+AI 技能层**
 
@@ -45,12 +45,12 @@ Ghost Security 为 Claude Code 发布的插件市场，包含两个插件：AppS
 ```mermaid
 xychart-beta
     title "ghostsecurity/skills 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 441 --> 482
-    line [444, 446, 447, 464, 471, 473, 475, 476, 478, 479]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 443 --> 483
+    line [446, 447, 464, 471, 473, 475, 476, 478, 479, 480]
 ```
 
-2026-11-14 444 → 2026-12-13 479（+35）
+2026-11-15 446 → 2026-12-14 480（+34）
 
 
 ---

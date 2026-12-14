@@ -41,6 +41,18 @@
 > L95: The native C++ engine owns chess rules, search trees, game state, and batched neural inference.
 > L96: The Python runtime owns typed configuration, replay ingestion, distributed training, publication,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BertilBraun/alphazero-chess 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6b4afc68085c` · [字段定义](../../DATASET.md)*

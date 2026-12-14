@@ -1,10 +1,10 @@
 # AspirinCode/awesome-AI4MolConformation-MD
 
-⭐ 312 · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
+⭐ 312 · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
 
-**AI 生成分子构象与分子动力学研究的论文与数据集清单**
+**AI 生成分子构象与分子动力学的论文数据集清单**
 
-覆盖小分子、RNA、肽、蛋白质、酶、抗体及 PPI 的构象生成与分子动力学（力场）文献清单，按深度学习构象生成（AlphaFold/VAE/GAN/扩散/流匹配等）、神经网络势、AI4MD 引擎、数据集与软件包等类别组织条目，每条附论文出处与年份。收录综述、基准数据集（PED、OMol25 等）与 Python 包 MMolearn。面向计算生物学与化学研究者做文献检索与选型参考，无安装运行内容。
+面向计算生物学与计算化学研究者收录文献与资源：覆盖小分子、RNA、肽、蛋白质、酶、抗体及 PPI 的构象生成，以及分子动力学力场，按方法学分类组织（AlphaFold-based、Diffusion、Flow Matching、GAN、VAE、LSTM、GNN、LLM-MD、Agent-based-MD 等）。内容以 Reviews、Datasets and Package、Molecular dynamics 等章节的论文引用列表为主，并收录构象动力学数据集（PED、DynaRepo、OMol25 等）与 MMolearn 包。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 按生成方法分类的分子构象生成文献（AlphaFold/VAE/GAN/Flow/Diffusion 等 10+ 类）
-- 收录机器学习原子间势与神经分子力场文献条目
-- 整理分子动力学构象数据集（PED、DynaRepo、OMol25、QMe14S 等）
-- 按分子类型（小分子/RNA/肽/蛋白/酶/抗体/PPI）组织构象动力学条目
+- 按方法学（AlphaFold/Diffusion/Flow/GAN/VAE/GNN/LLM 等）分类组织文献
+- 收录多个构象动力学与量子化学数据集（PED、DynaRepo、OMol25、QCML 等）
+- 覆盖力场、MD 引擎、轨迹分析、可视化等分子动力学子方向
+- 附 MMolearn：用于设计生物分子动力学生成模型的 Python 包
 
 ## 适用场景
 
-- 查找用生成模型采样蛋白构象的论文与基准数据集
-- 调研机器学习势函数在分子动力学中的应用进展
-- 为分子模拟研究寻找可用的公开数据集
+- 为 AI 分子构象生成研究查找相关论文与综述
+- 寻找分子动力学机器学习基准数据集
+- 了解力场与神经网络势领域的研究进展
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: ## awesome-AI4MolConformation-MD
 > L4: List of **molecules ( small molecules, RNA, peptide, protein, enzymes, antibody, and PPIs) conformations** and **mol
 > L36: ## Reviews
-> L160: ### Datasets
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AspirinCode/awesome-AI4MolConformation-MD 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-14"]
     y-axis "stars" 306 --> 313
     line [307, 308, 310, 311, 312, 312]
 ```
 
-2026-11-14 307 → 2026-12-13 312（+5）
+2026-11-15 307 → 2026-12-14 312（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9bc0860d1208` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b23ddbd46961` · [字段定义](../../DATASET.md)*

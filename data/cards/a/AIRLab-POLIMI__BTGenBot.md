@@ -1,6 +1,6 @@
 # AIRLab-POLIMI/BTGenBot
 
-⭐ 141 · Jupyter Notebook · MIT · 推送 2026-05-26 · [GitHub](https://github.com/AIRLab-POLIMI/BTGenBot) · 组织维护
+⭐ 142 · Jupyter Notebook · MIT · 推送 2026-05-26 · [GitHub](https://github.com/AIRLab-POLIMI/BTGenBot) · 组织维护
 
 **用轻量 LLM 为机器人生成行为树的系统（含执行与校验）**
 
@@ -46,12 +46,12 @@ IROS 2024 论文的代码发布：用不超过 70 亿参数的 LLM（llama2、ll
 ```mermaid
 xychart-beta
     title "AIRLab-POLIMI/BTGenBot 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 138 --> 142
-    line [140, 139, 140, 141, 141]
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 138 --> 143
+    line [140, 139, 140, 141, 142]
 ```
 
-2026-11-14 140 → 2026-12-13 141（+1）
+2026-11-15 140 → 2026-12-14 142（+2）
 
 
 ---

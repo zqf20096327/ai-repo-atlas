@@ -45,13 +45,13 @@ Kotlin/Jetpack Compose 编写的 Android 聊天应用：用户自带 API 密钥�
 
 ```mermaid
 xychart-beta
-    title "OlgaKalinina101/YourOwnAI 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    title "OlgaKalinina101/YourOwnAI 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21, 21]
 ```
 
-2026-11-14 18 → 2026-12-13 21（+3）
+2026-11-15 19 → 2026-12-14 21（+2）
 
 
 ---

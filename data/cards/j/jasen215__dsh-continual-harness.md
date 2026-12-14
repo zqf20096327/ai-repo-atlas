@@ -1,6 +1,6 @@
 # jasen215/dsh-continual-harness
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jasen215/dsh-continual-harness) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jasen215/dsh-continual-harness) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：为 AI agent 提供持续学习与持久记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jasen215/dsh-continual-harness 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-13"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21, 21]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-14"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-14 17 → 2026-12-13 21（+4）
+2026-11-15 17 → 2026-12-14 22（+5）
 
 
 ---

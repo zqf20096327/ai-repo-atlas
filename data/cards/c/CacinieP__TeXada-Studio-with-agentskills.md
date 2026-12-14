@@ -1,6 +1,6 @@
 # CacinieP/TeXada-Studio-with-agentskills
 
-⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/CacinieP/TeXada-Studio-with-agentskills) · [官网](https://github.com/CacinieP/TeXada-Studio-with-agentskills/blob/main/docs/local-studio.md) · 个人维护 · 中文 README
+⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/CacinieP/TeXada-Studio-with-agentskills) · [官网](https://github.com/CacinieP/TeXada-Studio-with-agentskills/blob/main/docs/local-studio.md) · 个人维护 · 中文 README
 
 **本地 LaTeX 工作台：编辑、离线编译与图片识别修复审阅**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CacinieP/TeXada-Studio-with-agentskills 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 25 --> 64
-    line [28, 32, 36, 41, 45, 47, 49, 52, 54, 61, 61]
+    title "CacinieP/TeXada-Studio-with-agentskills 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 30 --> 63
+    line [32, 36, 41, 45, 47, 49, 52, 54, 61, 61]
 ```
 
-2026-11-14 28 → 2026-12-13 61（+33）
+2026-11-15 32 → 2026-12-14 61（+29）
 
 
 ---

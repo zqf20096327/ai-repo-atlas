@@ -1,6 +1,6 @@
 # tarutaru247/YMM4-with-AI
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/tarutaru247/YMM4-with-AI) · 个人维护 · 中文 README
+⭐ 4 · C# · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/tarutaru247/YMM4-with-AI) · 个人维护 · 中文 README
 
 **让 AI 代理与用户共同操作 YMM4 编辑界面的 Windows 非官方插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tarutaru247/YMM4-with-AI 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 4（+1）
 
 
 ---

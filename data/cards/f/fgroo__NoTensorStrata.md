@@ -1,6 +1,6 @@
 # fgroo/NoTensorStrata
 
-⭐ 5 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fgroo/NoTensorStrata) · 个人维护
+⭐ 7 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fgroo/NoTensorStrata) · 个人维护
 
 **面向消费级 AMD RDNA2 显卡的本地 LLM 推理服务运行时**
 
@@ -40,6 +40,18 @@
 
 > L3:  Strata tuned for consumer AMD RDNA2 — very fast and fun, but still not very simple.
 > L56: notstrata q40             # serve on http://127.0.0.1:23420/v1 (OpenAI-compatible) - video and images on
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fgroo/NoTensorStrata 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-13 5 → 2026-12-14 7（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # cameleonnbss/WormGPT-desktop
 
-⭐ 11 · Python · 推送 2026-09-15 · [GitHub](https://github.com/cameleonnbss/WormGPT-desktop) · 个人维护
+⭐ 12 · Python · 推送 2026-09-15 · [GitHub](https://github.com/cameleonnbss/WormGPT-desktop) · 个人维护
 
 **Windows 本地离线 AI 桌面应用：聊天、视觉、图像生成、agent 模式**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cameleonnbss/WormGPT-desktop 星数(近 8 点)"
-    x-axis ["2026-10-22", "2026-10-24", "2026-10-30", "2026-11-06", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-13"]
+    title "cameleonnbss/WormGPT-desktop 星数(近 9 点)"
+    x-axis ["2026-10-22", "2026-10-24", "2026-10-30", "2026-11-06", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 13
-    line [3, 4, 5, 4, 10, 11, 12, 11]
+    line [3, 4, 5, 4, 10, 11, 12, 11, 12]
 ```
 
-2026-10-22 3 → 2026-12-13 11（+8）
+2026-10-22 3 → 2026-12-14 12（+9）
 
 
 ---

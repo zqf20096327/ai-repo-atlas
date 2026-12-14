@@ -1,6 +1,6 @@
 # Yushell/Qwen3.8-Flash-Next-SC117-IQ3_S-Strata-Olares-One
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Yushell/Qwen3.8-Flash-Next-SC117-IQ3_S-Strata-Olares-One) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Olares One 单机 24GB 显卡上本地部署 125B Qwen 模型的服务配置方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

@@ -1,6 +1,6 @@
 # mantou132/AgentDeck
 
-⭐ 12 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
 
 **在手机上远程控制与审批电脑端编码 Agent 的应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mantou132/AgentDeck 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    title "mantou132/AgentDeck 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-27 10 → 2026-12-13 12（+2）
+2026-11-27 10 → 2026-12-14 13（+3）
 
 
 ---

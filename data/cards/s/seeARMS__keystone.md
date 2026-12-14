@@ -1,6 +1,6 @@
 # seeARMS/keystone
 
-⭐ 1,473 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
+⭐ 1,483 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
 
 **为 UniFi Protect 提供虚拟 AI Key/AI Port 的本地模型软件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "seeARMS/keystone 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 475 --> 1563
-    line [565, 1066, 1187, 1333, 1425, 1456, 1473]
+    title "seeARMS/keystone 星数(近 8 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 474 --> 1574
+    line [565, 1066, 1187, 1333, 1425, 1456, 1473, 1483]
 ```
 
-2026-12-05 565 → 2026-12-13 1,473（+908）
+2026-12-05 565 → 2026-12-14 1,483（+918）
 
 
 ---

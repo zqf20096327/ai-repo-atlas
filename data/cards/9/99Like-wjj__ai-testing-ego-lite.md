@@ -1,6 +1,6 @@
 # 99Like-wjj/ai-testing-ego-lite
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/99Like-wjj/ai-testing-ego-lite) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/99Like-wjj/ai-testing-ego-lite) · 个人维护 · 中文 README
 
 **面向 Web 应用的 AI 自动化测试 Skill：AI 自主设计用例、执行并留证**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "99Like-wjj/ai-testing-ego-lite 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-25", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 15 --> 21
-    line [16, 17, 19, 20, 20]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-25", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 15 --> 22
+    line [16, 17, 19, 20, 21]
 ```
 
-2026-11-14 16 → 2026-12-13 20（+4）
+2026-11-15 16 → 2026-12-14 21（+5）
 
 
 ---

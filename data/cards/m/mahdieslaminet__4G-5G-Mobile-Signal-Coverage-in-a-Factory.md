@@ -40,6 +40,18 @@
 > L11: An Industrial IoT (IIoT) spatial RF propagation and site qualification microservice for private 4G LTE / 5G NR fact
 > L44: - **3D Spatial Coverage Heatmaps:** Generates voxelized RSRP, RSRQ, and SINR coverage maps across multi-aisle produ
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mahdieslaminet/4G-5G-Mobile-Signal-Coverage-in-a-Factory 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-13 25 → 2026-12-14 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `dd5c760ad8df` · [字段定义](../../DATASET.md)*

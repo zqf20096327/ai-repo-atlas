@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nguyencaotai1969/telegram-bot-router 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 4 --> 9
-    line [5, 7, 8, 8]
+    title "nguyencaotai1969/telegram-bot-router 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
+    y-axis "stars" 6 --> 9
+    line [7, 8, 8]
 ```
 
-2026-11-14 5 → 2026-12-13 8（+3）
+2026-11-15 7 → 2026-12-14 8（+1）
 
 
 ---

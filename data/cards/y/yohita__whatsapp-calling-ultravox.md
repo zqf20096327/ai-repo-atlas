@@ -1,6 +1,6 @@
 # yohita/whatsapp-calling-ultravox
 
-⭐ 18 · HTML · 推送 2025-12-25 · [GitHub](https://github.com/yohita/whatsapp-calling-ultravox) · [官网](https://www.youtube.com/watch?v=4DWiJec8LFo) · 个人维护
+⭐ 19 · HTML · 推送 2025-12-25 · [GitHub](https://github.com/yohita/whatsapp-calling-ultravox) · [官网](https://www.youtube.com/watch?v=4DWiJec8LFo) · 个人维护
 
 **WhatsApp 语音通话接入 AI 语音代理的示例代码与教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yohita/whatsapp-calling-ultravox 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-15", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-14 17 → 2026-12-13 18（+1）
+2026-11-15 17 → 2026-12-14 19（+2）
 
 
 ---

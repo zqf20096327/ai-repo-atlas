@@ -1,6 +1,6 @@
 # willcooley/lilcaddie
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/willcooley/lilcaddie) · [官网](https://willcooley.github.io/lilcaddie/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/willcooley/lilcaddie) · [官网](https://willcooley.github.io/lilcaddie/) · 个人维护
 
 **为编程 agent 提供循环状态、门禁与记忆的控制平面**
 
@@ -46,12 +46,12 @@ LilCaddie 以 MCP 服务器、hooks 和命令行的形式，在 agent harness �
 ```mermaid
 xychart-beta
     title "willcooley/lilcaddie 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-13 3（+0）
+2026-12-09 3 → 2026-12-14 3（+0）
 
 
 ---

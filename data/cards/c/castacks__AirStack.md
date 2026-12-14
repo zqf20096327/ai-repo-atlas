@@ -1,6 +1,6 @@
 # castacks/AirStack
 
-⭐ 100 · C++ · BSD-3-Clause-Clear · 推送 2026-12-11 · [GitHub](https://github.com/castacks/AirStack) · [官网](http://docs.theairlab.org/) · 组织维护
+⭐ 100 · C++ · BSD-3-Clause-Clear · 推送 2026-12-13 · [GitHub](https://github.com/castacks/AirStack) · [官网](http://docs.theairlab.org/) · 组织维护
 
 **面向无人机自主飞行的 ROS 2 开源栈，sim-to-real 一体部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "castacks/AirStack 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-11-14 99 → 2026-12-13 100（+1）
+2026-11-15 99 → 2026-12-14 100（+1）
 
 
 ---

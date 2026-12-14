@@ -1,6 +1,6 @@
 # Palm1r/llmqore
 
-⭐ 56 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
+⭐ 56 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
 
 **Qt/C++ 库：统一接入云与本地 LLM、MCP 客户端/服务器与 ACP agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Palm1r/llmqore 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-03", "2026-12-14"]
     y-axis "stars" 52 --> 57
     line [53, 54, 56, 56]
 ```
 
-2026-11-14 53 → 2026-12-13 56（+3）
+2026-11-15 53 → 2026-12-14 56（+3）
 
 
 ---

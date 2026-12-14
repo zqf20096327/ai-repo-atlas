@@ -1,6 +1,6 @@
 # demo112/yunqu-ai-skills
 
-⭐ 59 · HTML · MIT · 推送 2026-05-13 · [GitHub](https://github.com/demo112/yunqu-ai-skills) · [官网](https://demo112.github.io/yunqu-ai-skills/) · 个人维护 · 中文 README
+⭐ 60 · HTML · MIT · 推送 2026-05-13 · [GitHub](https://github.com/demo112/yunqu-ai-skills) · [官网](https://demo112.github.io/yunqu-ai-skills/) · 个人维护 · 中文 README
 
 **付费的 15 个 Claude 技能包，覆盖开发与中文营销**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "demo112/yunqu-ai-skills 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 52 --> 60
-    line [53, 54, 55, 56, 57, 59]
+    title "demo112/yunqu-ai-skills 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 52 --> 61
+    line [53, 54, 55, 56, 57, 59, 60]
 ```
 
-2026-11-14 53 → 2026-12-13 59（+6）
+2026-11-15 53 → 2026-12-14 60（+7）
 
 
 ---

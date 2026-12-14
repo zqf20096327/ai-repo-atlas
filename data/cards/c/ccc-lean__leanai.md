@@ -42,6 +42,18 @@
 > L15: - **AI** = *Artificial Intelligence* — neural networks, machine learning, RL environments, and an LLM coding agent,
 > L44: Everything is implemented in Lean itself, end to end and reproducible (seeded RNG everywhere). Only a few small, cl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ccc-lean/leanai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-13 8 → 2026-12-14 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `aff0a2ec84aa` · [字段定义](../../DATASET.md)*

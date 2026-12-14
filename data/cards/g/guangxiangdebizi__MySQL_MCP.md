@@ -1,6 +1,6 @@
 # guangxiangdebizi/MySQL_MCP
 
-⭐ 83 · TypeScript · 推送 2025-12-17 · [GitHub](https://github.com/guangxiangdebizi/MySQL_MCP) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI 助手安全操作 MySQL 数据库的 MCP 服务器**
 

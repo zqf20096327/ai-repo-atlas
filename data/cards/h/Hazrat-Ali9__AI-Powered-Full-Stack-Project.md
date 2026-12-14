@@ -40,6 +40,18 @@
 > L363: The following snippets illustrate possible implementation patterns. They are starter examples, not claims that the
 > L470: *This is a suggested structure, not a description of the repository's current files.*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hazrat-Ali9/AI-Powered-Full-Stack-Project 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-13 55 → 2026-12-14 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `48d80639dfe6` · [字段定义](../../DATASET.md)*

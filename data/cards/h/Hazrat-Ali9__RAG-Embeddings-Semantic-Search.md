@@ -41,6 +41,18 @@
 > L193: The following examples are educational starting points. They are not claims about currently implemented repository
 > L353: - [ ] Understand information retrieval fundamentals.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hazrat-Ali9/RAG-Embeddings-Semantic-Search 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-13 55 → 2026-12-14 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `0fb09a941af3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # guishiw/filament-lab
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/guishiw/filament-lab) · [官网](https://guishiw.github.io/filament-lab/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/guishiw/filament-lab) · [官网](https://guishiw.github.io/filament-lab/) · 个人维护 · 中文 README
 
 **网页端 3D 织物物理实验室，带多模型 AI 造型师**
 
@@ -40,6 +40,18 @@
 
 > L3: 基于 Three.js + 自定义 GLSL 着色器 + Canvas 2D 程序化纹理 + Web Audio 合成的纯前端 3D 织物物理实验室，支持**自定义人物体型/肤质、自定义图片贴图/背景上传，以及多模型 AI 造型师（
 > L20:  - **多服务商与零 Key 离线模式**：兼容 **OpenAI / DeepSeek / OpenRouter / Google Gemini / 本地 Ollama**（API Key 仅保存在浏览器 `localStor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guishiw/filament-lab 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aaronchong888/DeepFake-Detect
 
-⭐ 164 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aaronchong888/DeepFake-Detect) · [官网](https://deepfake-detect.com/) · 个人维护
+⭐ 165 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aaronchong888/DeepFake-Detect) · [官网](https://deepfake-detect.com/) · 个人维护
 
 **检测照片人脸伪造痕迹的网页工具与研究训练管线**
 
@@ -46,12 +46,12 @@ DFDetect 提供面向静态照片的换脸痕迹检测：网页端支持图片�
 ```mermaid
 xychart-beta
     title "aaronchong888/DeepFake-Detect 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 163 --> 165
-    line [164, 164]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 163 --> 166
+    line [164, 165]
 ```
 
-2026-11-14 164 → 2026-12-13 164（+0）
+2026-11-15 164 → 2026-12-14 165（+1）
 
 
 ---

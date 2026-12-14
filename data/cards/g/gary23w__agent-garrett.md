@@ -1,6 +1,6 @@
 # gary23w/agent-garrett
 
-⭐ 119 · Zig · MIT · 推送 2026-12-11 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
+⭐ 119 · Zig · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://gary23w.github.io/agent-garrett/) · 个人维护
 
 **本地执行工具、云端托管的 Agent 桌面客户端**
 
@@ -40,6 +40,18 @@ Agent Garrett 的桌面端程序，用户登录账号后可在本机使用聊天
 
 > L3: The Agent Garrett desktop app. Sign in with your Agent Garrett account and work from your own computer:
 > L30: - **The model is hosted.** Every model request goes to Agent Garrett under your sign-in and counts
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gary23w/agent-garrett 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 118 --> 120
+    line [119, 119]
+```
+
+2026-12-13 119 → 2026-12-14 119（+0）
 
 
 ---

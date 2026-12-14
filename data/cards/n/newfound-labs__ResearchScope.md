@@ -1,6 +1,6 @@
 # newfound-labs/ResearchScope
 
-⭐ 114 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/newfound-labs/ResearchScope) · [官网](https://newfound-labs.github.io/ResearchScope/) · 个人维护
+⭐ 114 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/newfound-labs/ResearchScope) · [官网](https://newfound-labs.github.io/ResearchScope/) · 个人维护
 
 **面向 CS 研究者的论文情报平台：评分、排序与缺口发现**
 
@@ -41,6 +41,18 @@
 > L20: ResearchScope is an **open research intelligence platform** for computer science and AI. A daily GitHub Actions pip
 > L85: |💬 **Chat with Paper**|Authenticated split-screen PDF chat with page citations and cross-device history (provider-c
 > L86: |🕳 **Research gaps**|3-layer extraction: explicit, pattern-detected, and starter ideas|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newfound-labs/ResearchScope 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 113 --> 115
+    line [114, 114]
+```
+
+2026-12-13 114 → 2026-12-14 114（+0）
 
 
 ---

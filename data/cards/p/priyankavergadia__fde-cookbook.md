@@ -1,6 +1,6 @@
 # priyankavergadia/fde-cookbook
 
-⭐ 16 · Python · 推送 2026-12-11 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
+⭐ 80 · Python · 推送 2026-12-13 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
 
 **面向 FDE 学习者的 30 个 AI 系统设计教程（含可运行应用）**
 
@@ -38,6 +38,18 @@
 
 > L3: **How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus 
 > L47: Each recipe is an interview question, answered in seven steps, with an app that codes those same steps. Every recip
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "priyankavergadia/fde-cookbook 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 86
+    line [16, 80]
+```
+
+2026-12-13 16 → 2026-12-14 80（+64）
 
 
 ---

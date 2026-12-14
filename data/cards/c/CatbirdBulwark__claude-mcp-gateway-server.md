@@ -1,6 +1,6 @@
 # CatbirdBulwark/claude-mcp-gateway-server
 
-⭐ 10 · 推送 2026-12-09 · [GitHub](https://github.com/CatbirdBulwark/claude-mcp-gateway-server) · 个人维护
+⭐ 10 · 推送 2026-12-12 · [GitHub](https://github.com/CatbirdBulwark/claude-mcp-gateway-server) · 个人维护
 
 **把 Claude Pro 网页/桌面端接入本地文件与工具的 MCP 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CatbirdBulwark/claude-mcp-gateway-server 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-13 10（+0）
+2026-12-09 10 → 2026-12-14 10（+0）
 
 
 ---

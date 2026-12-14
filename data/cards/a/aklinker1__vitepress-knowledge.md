@@ -1,6 +1,6 @@
 # aklinker1/vitepress-knowledge
 
-⭐ 78 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/aklinker1/vitepress-knowledge) · 个人维护
+⭐ 79 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/aklinker1/vitepress-knowledge) · 个人维护
 
 **为 VitePress 文档站生成知识文件并自托管 AI 聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aklinker1/vitepress-knowledge 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 76 --> 79
-    line [78, 77, 78, 77, 78, 78]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 76 --> 80
+    line [78, 77, 78, 77, 78, 79]
 ```
 
-2026-11-14 78 → 2026-12-13 78（+0）
+2026-11-15 78 → 2026-12-14 79（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ronibandini/reggaetonBeGone
 
-⭐ 1,023 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/ronibandini/reggaetonBeGone) · [官网](https://bandini.medium.com/reggaeton-be-gone-6fa55f46a9d7) · 个人维护
+⭐ 1,024 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/ronibandini/reggaetonBeGone) · [官网](https://bandini.medium.com/reggaeton-be-gone-6fa55f46a9d7) · 个人维护
 
 **树莓派设备：识别雷鬼顿音乐并触发蓝牙干扰测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ronibandini/reggaetonBeGone 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 1020 --> 1024
-    line [1022, 1021, 1022, 1021, 1022, 1023, 1023]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-14"]
+    y-axis "stars" 1020 --> 1025
+    line [1022, 1021, 1022, 1021, 1022, 1023, 1024]
 ```
 
-2026-11-14 1,022 → 2026-12-13 1,023（+1）
+2026-11-15 1,022 → 2026-12-14 1,024（+2）
 
 
 ---

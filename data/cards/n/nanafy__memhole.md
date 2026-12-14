@@ -1,6 +1,6 @@
 # nanafy/memhole
 
-⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
 
 **为多个编码 agent 提供本地共享聊天记忆的检索层**
 
@@ -44,13 +44,13 @@ memhole 在本机自动保存 Claude Code、Codex、Antigravity、pi、opencode 
 
 ```mermaid
 xychart-beta
-    title "nanafy/memhole 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1 --> 38
-    line [4, 18, 35]
+    title "nanafy/memhole 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1 --> 43
+    line [4, 18, 35, 40]
 ```
 
-2026-12-10 4 → 2026-12-13 35（+31）
+2026-12-10 4 → 2026-12-14 40（+36）
 
 
 ---

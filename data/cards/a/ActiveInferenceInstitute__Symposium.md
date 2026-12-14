@@ -1,6 +1,6 @@
 # ActiveInferenceInstitute/Symposium
 
-⭐ 17 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ActiveInferenceInstitute/Symposium) · [官网](https://activeinferenceinstitute.github.io/Symposium/) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ActiveInferenceInstitute/Symposium) · [官网](https://activeinferenceinstitute.github.io/Symposium/) · 组织维护
 
 **Active Inference 研讨会组织与研究分析 Python 工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ActiveInferenceInstitute/Symposium 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 17（+0）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

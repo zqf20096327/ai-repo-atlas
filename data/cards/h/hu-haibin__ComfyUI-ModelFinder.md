@@ -43,12 +43,12 @@ Python/Tkinter 编写的独立工具：扫描 ComfyUI 工作流 JSON 提取引�
 ```mermaid
 xychart-beta
     title "hu-haibin/ComfyUI-ModelFinder 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-14 46 → 2026-12-13 46（+0）
+2026-11-15 46 → 2026-12-14 46（+0）
 
 
 ---

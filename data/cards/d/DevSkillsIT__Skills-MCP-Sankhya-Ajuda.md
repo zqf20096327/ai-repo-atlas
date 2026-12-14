@@ -41,6 +41,18 @@ Skills IT 开发的 MCP 服务器，索引 Sankhya ERP 的两个公开知识库�
 > L40: Este servidor permite que assistentes de IA (**Claude Desktop, Claude Code, Cursor, VS Code Copilot, ChatGPT/OpenAI
 > L103: |**Fase 2 — MCP Server**|Expõe tools/resources/prompts MCP via HTTP|Node 22 LTS, TypeScript 5, MCP SDK ≥ 1.18, Exp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DevSkillsIT/Skills-MCP-Sankhya-Ajuda 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f9debe7affca` · [字段定义](../../DATASET.md)*

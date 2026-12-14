@@ -1,6 +1,6 @@
 # MrOplus/hexqwen
 
-⭐ 9 · C · 推送 2026-12-10 · [GitHub](https://github.com/MrOplus/hexqwen) · 个人维护
+⭐ 10 · C · 推送 2026-12-12 · [GitHub](https://github.com/MrOplus/hexqwen) · 个人维护
 
 **在骁龙手机上运行 Qwen 35B MoE 的端侧推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MrOplus/hexqwen 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 5 --> 10
-    line [6, 9]
+    title "MrOplus/hexqwen 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 11
+    line [6, 9, 10]
 ```
 
-2026-12-12 6 → 2026-12-13 9（+3）
+2026-12-12 6 → 2026-12-14 10（+4）
 
 
 ---

@@ -45,12 +45,12 @@ RFA-Toolbox 是一个 Python 库，通过感受野分析（RFA）在无需训练
 ```mermaid
 xychart-beta
     title "MLRichter/receptive_field_analysis_toolbox 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 117 --> 119
     line [118, 118]
 ```
 
-2026-11-14 118 → 2026-12-13 118（+0）
+2026-11-15 118 → 2026-12-14 118（+0）
 
 
 ---

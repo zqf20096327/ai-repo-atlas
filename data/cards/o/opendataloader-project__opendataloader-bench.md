@@ -41,6 +41,18 @@
 > L20: |Engine|Overall|Reading Order|Table|Heading|Speed (s/page)|License|
 > L22: |**opendataloader [hybrid]**|**0.907**|**0.934**|**0.928**|0.821|0.463|Apache-2.0|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opendataloader-project/opendataloader-bench 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 108 --> 110
+    line [109, 109]
+```
+
+2026-12-13 109 → 2026-12-14 109（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e6053e00d8eb` · [字段定义](../../DATASET.md)*

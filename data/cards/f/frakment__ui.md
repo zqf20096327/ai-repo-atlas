@@ -1,6 +1,6 @@
 # frakment/ui
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/frakment/ui) · [官网](https://arrafi.dev/frakment) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/frakment/ui) · [官网](https://arrafi.dev/frakment) · 个人维护
 
 **面向 React 开发者的可组合可访问 UI 原语组件库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "frakment/ui 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-13"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "frakment/ui 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 10
+    line [3, 6, 9]
 ```
 
-2026-12-04 3 → 2026-12-13 6（+3）
+2026-12-04 3 → 2026-12-14 9（+6）
 
 
 ---

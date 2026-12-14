@@ -1,6 +1,6 @@
 # SinapsisHub/sinapsis-hub
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SinapsisHub/sinapsis-hub) · [官网](https://sinapsis.tech/) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/SinapsisHub/sinapsis-hub) · [官网](https://sinapsis.tech/) · 组织维护
 
 **用统一契约组合模型/框架/API 的 AI 系统构建框架**
 
@@ -46,13 +46,13 @@ Sinapsis 是一个 AI 系统组合框架：把模型、库、API 与自定义 Py
 
 ```mermaid
 xychart-beta
-    title "SinapsisHub/sinapsis-hub 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 40 --> 68
-    line [42, 53, 54, 55, 56, 57, 58, 62, 66]
+    title "SinapsisHub/sinapsis-hub 星数(近 10 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 40 --> 71
+    line [42, 53, 54, 55, 56, 57, 58, 62, 66, 69]
 ```
 
-2026-11-18 42 → 2026-12-13 66（+24）
+2026-11-18 42 → 2026-12-14 69（+27）
 
 
 ---

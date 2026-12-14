@@ -1,6 +1,6 @@
 # CharlesPikachu/FreeGPTHub
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/CharlesPikachu/FreeGPTHub) · [官网](https://freegpthub.readthedocs.io/en/latest/) · 个人维护 · 中文 README
+⭐ 75 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/CharlesPikachu/FreeGPTHub) · [官网](https://freegpthub.readthedocs.io/en/latest/) · 个人维护 · 中文 README
 
 **免费统一 GPT API 网关库，聚合九家大模型端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CharlesPikachu/FreeGPTHub 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 67 --> 75
-    line [68, 69, 71, 72, 74, 74]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 67 --> 76
+    line [68, 69, 71, 72, 74, 75]
 ```
 
-2026-11-14 68 → 2026-12-13 74（+6）
+2026-11-15 68 → 2026-12-14 75（+7）
 
 
 ---

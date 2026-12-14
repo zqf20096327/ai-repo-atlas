@@ -1,6 +1,6 @@
 # outgate-ai/og-local
 
-⭐ 15 · Go · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/outgate-ai/og-local) · [官网](https://outgate.ai) · 组织维护
+⭐ 16 · Go · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/outgate-ai/og-local) · [官网](https://outgate.ai) · 组织维护
 
 **本地隐私代理：在编程 agent 请求出站前检出并脱敏 PII/密钥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "outgate-ai/og-local 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-14 13 → 2026-12-13 15（+2）
+2026-11-15 13 → 2026-12-14 16（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # eli-labz/Agent-Execution-Partnership
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/eli-labz/Agent-Execution-Partnership) · [官网](https://aee.eli-labz.com/) · 个人维护
+⭐ 119 · Python · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/eli-labz/Agent-Execution-Partnership) · [官网](https://aee.eli-labz.com/) · 个人维护
 
 **AI agent 行动的控制平面：执行前授权、执行中可观测、执行后可验证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eli-labz/Agent-Execution-Partnership 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-12-10", "2026-12-14"]
     y-axis "stars" 118 --> 129
-    line [128, 122, 119, 120, 120]
+    line [128, 122, 119, 120, 119]
 ```
 
-2026-11-14 128 → 2026-12-13 120（-8）
+2026-11-15 128 → 2026-12-14 119（-9）
 
 
 ---

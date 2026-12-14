@@ -1,6 +1,6 @@
 # 12britz/awesome-ai-gateways
 
-⭐ 12 · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/12britz/awesome-ai-gateways) · 个人维护
+⭐ 13 · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/12britz/awesome-ai-gateways) · 个人维护
 
 **AI 网关与 LLM 路由基础设施的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "12britz/awesome-ai-gateways 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 13（+1）
 
 
 ---

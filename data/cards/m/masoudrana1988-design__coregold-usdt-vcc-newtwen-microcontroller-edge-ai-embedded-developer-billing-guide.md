@@ -1,6 +1,6 @@
 # masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide
 
-⭐ 7 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **嵌入式开发者用 CoreGold 虚拟卡管理海外 SaaS 与元件采购的指南**
 
@@ -39,6 +39,18 @@
 
 > L2: AI 基础设施初创公司 Newtwen 推出可直接在微控制器（MCU）内部运行的物理 AI 软件，让边缘传感器实现本地智能——深度拆解嵌入式与物联网开发者在订阅云端编译、AI 代码助手与采购开发套件时，怎么用 CoreGold 虚拟
 > L8: 随着 TinyML 与端侧微控制器 AI 走向普及，嵌入式工程师和物联网开发者的日常工具栈也在快速升级：**一方面需要订阅海外前沿 AI 编程助手（如 Cursor、Claude、GitHub Copilot）来加速底层驱动与算法剪
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 17
+    line [7, 16]
+```
+
+2026-12-13 7 → 2026-12-14 16（+9）
 
 
 ---

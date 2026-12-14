@@ -1,10 +1,10 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 1,441 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 1,469 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**给小企业主的多 AI 员工桌面办公应用：对话分派业务工作**
+**面向小微企业的本地多 Agent 办公室桌面应用**
 
-基于 Electron 的桌面应用，在本地运行一支由 Claude Code agent 组成的虚拟办公室：每名团队成员有明确角色、独立文件夹与记忆，管理者 Michael 负责接收指令、按角色路由任务、每小时开站会。支持按业务类型生成 starter 团队、为每个成员分配独立邮箱（Gmail/IMAP 等）并按 Can send/Send on approval/Draft only 控制发信权限、定时任务、持久记忆整理、审批看板与办公室可视化。运行依赖已有的 Claude 订阅或 Anthropic API key，平台为 macOS 与 Windows 11，状态为 early release。
+桌面应用，在本机运行一组按部门组织的 Claude Code Agent（财务、客服、销售、市场等角色），由办公室经理 Michael 接收用户指令并分配任务。每个 Agent 有独立文件夹与记忆，可绑定各自邮箱（IMAP：Gmail/Google Workspace/iCloud/Yahoo/Zoho），支持定时任务、审批后发送、草稿模式、一次性授权邮件类别及卡死自动重启。基于已有的 Claude 订阅运行或使用 Anthropic API key，提供 macOS/Windows 安装包，状态为早期版本，暂不支持 Outlook/Microsoft 365。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 每个成员是带角色描述、独立文件夹与持久记忆的 Claude Code agent
-- 按成员分配邮箱，支持免审批/审批后发送/仅草稿三级发信控制
-- 同一类邮件审批一次后可免问发送，附带快速合规检查
-- 本地运行，凭据加密存储，循环失败的任务被接管或停止
+- 每个团队成员为独立 Claude Code Agent，带专属文件夹与可整理的记忆
+- 多邮箱接入与逐封审批、草稿、免重复审批等分级发送控制
+- Michael 统一路由任务、每小时站会、只上呈需决策事项
+- 办公室可视化界面实时展示各 Agent 工作状态
 
 ## 适用场景
 
-- 让 AI 团队分部门处理客户支持、销售、财务等日常邮件
-- 由办公室管理者自动分派任务，只在需要决策时打扰老板
-- 定时检查支持邮箱并自动分类回复
+- 让 AI 团队按角色分拣并回复客服/销售邮箱
+- 为小店或咨询业务配置一套部门 Agent 办公室
+- 定时检查收件箱并将需决策事项汇总上呈
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: Every team member is an AI agent with a clear job, its own folder, and its own memory. Everything
+> L37: Don't Be Michael is a desktop app that runs a small office of AI team members for your business.
 > L39: Each team member is a Claude Code agent with a specific role
 > L44: Everything runs on your computer, on the Claude plan you already have. Each team member has a
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "agentvivekkumar/dontbemichael 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 506 --> 1526
-    line [591, 594, 595, 596, 595, 594, 593, 592, 594, 593, 592, 793, 1245, 1395, 1441]
+    title "agentvivekkumar/dontbemichael 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 504 --> 1556
+    line [591, 594, 595, 596, 595, 594, 593, 592, 594, 593, 592, 793, 1245, 1395, 1441, 1469]
 ```
 
-2026-11-14 591 → 2026-12-13 1,441（+850）
+2026-11-15 591 → 2026-12-14 1,469（+878）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `05c2415eb8c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `f7534aa31212` · [字段定义](../../DATASET.md)*

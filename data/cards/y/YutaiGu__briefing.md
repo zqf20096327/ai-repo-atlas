@@ -1,6 +1,6 @@
 # YutaiGu/briefing
 
-⭐ 10 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YutaiGu/briefing) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YutaiGu/briefing) · 个人维护 · 中文 README
 
 **自动追踪多平台创作者新视频并生成精炼简报的后端服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YutaiGu/briefing 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 11（+1）
 
 
 ---

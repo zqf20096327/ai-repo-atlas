@@ -1,6 +1,6 @@
 # PundarikakshNTripathi/silicon-forge
 
-⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/PundarikakshNTripathi/silicon-forge) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/PundarikakshNTripathi/silicon-forge) · 个人维护
 
 **面向芯片设计者的 RTL 生成与形式验证开源 EDA 工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PundarikakshNTripathi/silicon-forge 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 4 --> 10
-    line [5, 8, 9, 9]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 4 --> 11
+    line [5, 8, 9, 10]
 ```
 
-2026-11-26 5 → 2026-12-13 9（+4）
+2026-11-26 5 → 2026-12-14 10（+5）
 
 
 ---

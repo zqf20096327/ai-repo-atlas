@@ -1,6 +1,6 @@
 # ShadowSafin/Synapass
 
-⭐ 85 · Go · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/ShadowSafin/Synapass) · [官网](synapass.com) · 个人维护
+⭐ 84 · Go · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/ShadowSafin/Synapass) · [官网](synapass.com) · 个人维护
 
 **OpenAI 兼容的多供应商 AI 推理网关与控制平面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShadowSafin/Synapass 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 84 --> 100
-    line [98, 99, 93, 91, 90, 88, 85, 85]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 83 --> 100
+    line [98, 99, 93, 91, 90, 88, 85, 84]
 ```
 
-2026-11-14 98 → 2026-12-13 85（-13）
+2026-11-15 98 → 2026-12-14 84（-14）
 
 
 ---

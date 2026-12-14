@@ -48,13 +48,13 @@ pi-ollama 是 pi coding agent 的 TypeScript 扩展，直接对接 Ollama 原生
 
 ```mermaid
 xychart-beta
-    title "CaptCanadaMan/pi-ollama 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "CaptCanadaMan/pi-ollama 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-14 13 → 2026-12-13 14（+1）
+2026-11-15 14 → 2026-12-14 14（+0）
 
 
 ---

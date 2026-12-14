@@ -1,6 +1,6 @@
 # pirateface/pirateface_cli
 
-⭐ 37 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
 
 **通过 BitTorrent P2P 分享/下载 Hugging Face 模型的 CLI**
 
@@ -45,13 +45,13 @@ pirateface_cli 是一个 Python 命令行工具，通过 BitTorrent 网络下载
 
 ```mermaid
 xychart-beta
-    title "pirateface/pirateface_cli 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 25 --> 38
-    line [26, 29, 31, 32, 35, 37]
+    title "pirateface/pirateface_cli 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 25 --> 41
+    line [26, 29, 31, 32, 35, 37, 40]
 ```
 
-2026-11-19 26 → 2026-12-13 37（+11）
+2026-11-19 26 → 2026-12-14 40（+14）
 
 
 ---

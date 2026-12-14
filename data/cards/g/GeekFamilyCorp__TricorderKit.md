@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "GeekFamilyCorp/TricorderKit 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "GeekFamilyCorp/TricorderKit 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-14 32 → 2026-12-13 33（+1）
+2026-11-15 33 → 2026-12-14 33（+0）
 
 
 ---

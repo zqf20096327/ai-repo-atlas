@@ -1,6 +1,6 @@
 # google-deepmind/eval_hub
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/google-deepmind/eval_hub) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/google-deepmind/eval_hub) · 组织维护
 
 **DeepMind 发布 Gemini 评测的开源仓库**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/eval_hub 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-14 29 → 2026-12-13 29（+0）
+2026-11-15 29 → 2026-12-14 30（+1）
 
 
 ---

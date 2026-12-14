@@ -1,6 +1,6 @@
 # ruc-datalab/SkillAdam
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/ruc-datalab/SkillAdam) · 组织维护 · 中文 README
+⭐ 116 · Python · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/ruc-datalab/SkillAdam) · 组织维护 · 中文 README
 
 **自动测试并改进 AI agent 的 SKILL.md 技能文件的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruc-datalab/SkillAdam 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13"]
+    title "ruc-datalab/SkillAdam 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 108 --> 118
-    line [109, 110, 111, 112, 113, 114, 115, 116, 117]
+    line [109, 110, 111, 112, 113, 114, 115, 116, 117, 116]
 ```
 
-2026-11-14 109 → 2026-12-13 117（+8）
+2026-11-15 109 → 2026-12-14 116（+7）
 
 
 ---

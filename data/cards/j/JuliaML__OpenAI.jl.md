@@ -1,6 +1,6 @@
 # JuliaML/OpenAI.jl
 
-⭐ 119 · Julia · MIT · 推送 2026-06-06 · [GitHub](https://github.com/JuliaML/OpenAI.jl) · [官网](https://juliaml.github.io/OpenAI.jl/dev/) · 组织维护
+⭐ 118 · Julia · MIT · 推送 2026-06-06 · [GitHub](https://github.com/JuliaML/OpenAI.jl) · [官网](https://juliaml.github.io/OpenAI.jl/dev/) · 组织维护
 
 **社区维护的 Julia 语言 OpenAI API 封装库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "JuliaML/OpenAI.jl 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 118 --> 120
-    line [119, 119]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 117 --> 120
+    line [119, 118]
 ```
 
-2026-11-14 119 → 2026-12-13 119（+0）
+2026-11-15 119 → 2026-12-14 118（-1）
 
 
 ---

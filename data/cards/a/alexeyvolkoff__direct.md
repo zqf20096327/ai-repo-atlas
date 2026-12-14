@@ -1,6 +1,6 @@
 # alexeyvolkoff/direct
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/alexeyvolkoff/direct) · [官网](https://disk.direct) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/alexeyvolkoff/direct) · [官网](https://disk.direct) · 个人维护
 
 **自托管个人云与本地 AI 助手，P2P WebRTC 直连**
 
@@ -44,13 +44,13 @@ Monorepo 形式的自托管个人云平台，由 C++/Qt 存储节点（文件、
 
 ```mermaid
 xychart-beta
-    title "alexeyvolkoff/direct 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    title "alexeyvolkoff/direct 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-13 4（+1）
+2026-12-09 3 → 2026-12-14 4（+1）
 
 
 ---

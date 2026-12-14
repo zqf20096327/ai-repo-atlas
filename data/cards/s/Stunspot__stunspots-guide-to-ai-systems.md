@@ -45,13 +45,13 @@ Markdown 原生的 AI 系统工程操作典（canon），含 12 卷、37 篇报�
 
 ```mermaid
 xychart-beta
-    title "Stunspot/stunspots-guide-to-ai-systems 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-13"]
+    title "Stunspot/stunspots-guide-to-ai-systems 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-13", "2026-12-14"]
     y-axis "stars" 48 --> 52
-    line [49, 50, 51]
+    line [49, 50, 51, 51]
 ```
 
-2026-11-14 49 → 2026-12-13 51（+2）
+2026-11-15 49 → 2026-12-14 51（+2）
 
 
 ---

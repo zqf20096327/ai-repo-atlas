@@ -1,6 +1,6 @@
 # 441777523/gemini-local-master-hub
 
-⭐ 115 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
+⭐ 125 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
 
 **把 Gemini 网页/桌面端接入本机 48 个工具与多智能体派活的 MCP hub**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "441777523/gemini-local-master-hub 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 126
-    line [3, 6, 20, 61, 72, 95, 109, 115]
+    title "441777523/gemini-local-master-hub 星数(近 9 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 137
+    line [3, 6, 20, 61, 72, 95, 109, 115, 125]
 ```
 
-2026-12-04 3 → 2026-12-13 115（+112）
+2026-12-04 3 → 2026-12-14 125（+122）
 
 
 ---

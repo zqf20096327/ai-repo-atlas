@@ -1,6 +1,6 @@
 # itsPremkumar/Automated-Video-Generator
 
-⭐ 155 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/itsPremkumar/Automated-Video-Generator) · [官网](https://itspremkumar.github.io/Automated-Video-Generator/) · 个人维护
+⭐ 156 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/itsPremkumar/Automated-Video-Generator) · [官网](https://itspremkumar.github.io/Automated-Video-Generator/) · 个人维护
 
 **本地自托管的文本转视频全自动流水线：脚本进、配音成片出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itsPremkumar/Automated-Video-Generator 星数(近 16 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 128 --> 157
-    line [130, 131, 133, 134, 135, 137, 138, 140, 141, 148, 149, 150, 151, 153, 154, 155]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 129 --> 158
+    line [131, 133, 134, 135, 137, 138, 140, 141, 148, 149, 150, 151, 153, 154, 155, 156]
 ```
 
-2026-11-14 130 → 2026-12-13 155（+25）
+2026-11-15 131 → 2026-12-14 156（+25）
 
 
 ---

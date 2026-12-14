@@ -1,6 +1,6 @@
 # chohangul91-hash/kr-investigator-skills
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chohangul91-hash/kr-investigator-skills) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/chohangul91-hash/kr-investigator-skills) · 个人维护
 
 **面向韩国公共机构调查审计人员的离线 AI 技能包与验证 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chohangul91-hash/kr-investigator-skills 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "chohangul91-hash/kr-investigator-skills 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-12 10 → 2026-12-13 11（+1）
+2026-12-12 10 → 2026-12-14 11（+1）
 
 
 ---

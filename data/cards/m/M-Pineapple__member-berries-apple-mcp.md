@@ -1,6 +1,6 @@
 # M-Pineapple/member-berries-apple-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/M-Pineapple/member-berries-apple-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/member-berries-apple-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/M-Pineapple/member-berries-apple-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/member-berries-apple-mcp) · 个人维护
 
 **让 MCP 客户端读写 Apple 日历/备忘录/提醒事项的 macOS MCP 服务器**
 
@@ -46,12 +46,12 @@ apple-mcp 的个性化分支，以 TypeScript 编写的 MCP 服务器，通过 m
 ```mermaid
 xychart-beta
     title "M-Pineapple/member-berries-apple-mcp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

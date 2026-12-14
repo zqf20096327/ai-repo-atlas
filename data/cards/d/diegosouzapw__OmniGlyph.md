@@ -1,6 +1,6 @@
 # diegosouzapw/OmniGlyph
 
-⭐ 188 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/diegosouzapw/OmniGlyph) · [官网](https://github.com/diegosouzapw/OmniRoute) · 个人维护
+⭐ 191 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/diegosouzapw/OmniGlyph) · [官网](https://github.com/diegosouzapw/OmniRoute) · 个人维护
 
 **本地代理：把 LLM 上下文渲染为 PNG 图像以削减 token 费用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "diegosouzapw/OmniGlyph 星数(近 13 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 172 --> 189
-    line [173, 175, 177, 178, 180, 181, 182, 183, 184, 185, 186, 188, 188]
+    title "diegosouzapw/OmniGlyph 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 174 --> 192
+    line [175, 177, 178, 180, 181, 182, 183, 184, 185, 186, 188, 191]
 ```
 
-2026-11-14 173 → 2026-12-13 188（+15）
+2026-11-15 175 → 2026-12-14 191（+16）
 
 
 ---

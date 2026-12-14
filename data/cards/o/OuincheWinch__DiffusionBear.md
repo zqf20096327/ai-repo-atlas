@@ -1,6 +1,6 @@
 # OuincheWinch/DiffusionBear
 
-⭐ 48 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OuincheWinch/DiffusionBear) · [官网](https://www.diffusionbear.com/) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OuincheWinch/DiffusionBear) · [官网](https://www.diffusionbear.com/) · 个人维护
 
 **Apple Silicon Mac 本地 AI 图像生成工作室，离线运行多模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OuincheWinch/DiffusionBear 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "OuincheWinch/DiffusionBear 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 25 --> 50
-    line [27, 28, 29, 30, 31, 33, 34, 39, 46, 48]
+    line [27, 28, 29, 30, 31, 33, 34, 39, 46, 48, 47]
 ```
 
-2026-11-14 27 → 2026-12-13 48（+21）
+2026-11-15 27 → 2026-12-14 47（+20）
 
 
 ---

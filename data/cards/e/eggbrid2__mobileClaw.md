@@ -1,6 +1,6 @@
 # eggbrid2/mobileClaw
 
-⭐ 381 · Kotlin · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/eggbrid2/mobileClaw) · 个人维护 · 中文 README
+⭐ 382 · Kotlin · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/eggbrid2/mobileClaw) · 个人维护 · 中文 README
 
 **把安卓手机变成多 AI 角色竞技场的 agent 运行时应用**
 
@@ -45,12 +45,12 @@ Android 端 AI agent 运行时与实验应用：本版本核心是多 agent 群�
 ```mermaid
 xychart-beta
     title "eggbrid2/mobileClaw 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 379 --> 382
-    line [381, 380, 381, 381]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 379 --> 383
+    line [381, 380, 381, 382]
 ```
 
-2026-11-14 381 → 2026-12-13 381（+0）
+2026-11-15 381 → 2026-12-14 382（+1）
 
 
 ---

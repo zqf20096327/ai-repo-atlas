@@ -1,6 +1,6 @@
 # sibidharan/zealphp
 
-⭐ 74 · PHP · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sibidharan/zealphp) · [官网](https://php.zeal.ninja) · 个人维护
+⭐ 75 · PHP · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sibidharan/zealphp) · [官网](https://php.zeal.ninja) · 个人维护
 
 **让现有 PHP 代码以常驻服务器方式运行的 HTTP 框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sibidharan/zealphp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
-    y-axis "stars" 70 --> 75
-    line [71, 73, 74]
+    title "sibidharan/zealphp 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 70 --> 76
+    line [71, 73, 74, 75]
 ```
 
-2026-11-14 71 → 2026-12-13 74（+3）
+2026-11-15 71 → 2026-12-14 75（+4）
 
 
 ---

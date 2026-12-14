@@ -1,6 +1,6 @@
 # seeyaSisyphus/cyberslots
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
 
 **统一管理 8 种本地 AI 编码 CLI 的桌面/移动工作台**
 
@@ -40,6 +40,18 @@
 > L18: - **8 Engines, Direct Local CLI** — Supports **Claude Code, Codex, Kimi Code, opencode, Oh My Pi (omp), Pi, DeepSee
 > L19: - **Cross-Engine Subagents (XAgent) & Native Orchestration** — Any engine can spawn any other engine as a subagent 
 > L126: **Prerequisites**: Node.js `>= 22.19` (or `>= 24`) and at least one supported CLI installed locally (`claude` / `c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seeyaSisyphus/cyberslots 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-13 4 → 2026-12-14 5（+1）
 
 
 ---

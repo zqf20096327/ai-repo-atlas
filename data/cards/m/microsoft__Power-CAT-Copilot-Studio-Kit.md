@@ -1,6 +1,6 @@
 # microsoft/Power-CAT-Copilot-Studio-Kit
 
-⭐ 491 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit) · [官网](https://microsoft.github.io/Power-CAT-Copilot-Studio-Kit/) · 组织维护
+⭐ 490 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit) · [官网](https://microsoft.github.io/Power-CAT-Copilot-Studio-Kit/) · 组织维护
 
 **面向 Microsoft Copilot Studio 制作者的智能体开发、治理与测试工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Power-CAT-Copilot-Studio-Kit 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 482 --> 492
-    line [483, 484, 485, 486, 490, 489, 491, 490, 491]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 483 --> 492
+    line [484, 485, 486, 490, 489, 491, 490, 491, 490]
 ```
 
-2026-11-14 483 → 2026-12-13 491（+8）
+2026-11-15 484 → 2026-12-14 490（+6）
 
 
 ---

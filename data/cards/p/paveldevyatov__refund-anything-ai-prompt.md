@@ -1,6 +1,6 @@
 # paveldevyatov/refund-anything-ai-prompt
 
-⭐ 106 · MIT · 推送 2026-10-06 · [GitHub](https://github.com/paveldevyatov/refund-anything-ai-prompt) · 个人维护
+⭐ 107 · MIT · 推送 2026-10-06 · [GitHub](https://github.com/paveldevyatov/refund-anything-ai-prompt) · 个人维护
 
 **把 AI 变成个人退款助手的提示词/agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paveldevyatov/refund-anything-ai-prompt 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 102 --> 107
-    line [103, 104, 105, 106, 106]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 102 --> 108
+    line [103, 104, 105, 106, 107]
 ```
 
-2026-11-14 103 → 2026-12-13 106（+3）
+2026-11-15 103 → 2026-12-14 107（+4）
 
 
 ---

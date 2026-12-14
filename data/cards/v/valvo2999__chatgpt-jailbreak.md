@@ -41,6 +41,18 @@
 > L33: ChatGPT Jailbreak is an educational project focused on ChatGPT, GPT models,
 > L139: ChatGPT Jailbreak is an independent educational project. It is not affiliated
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "valvo2999/chatgpt-jailbreak 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-13 40 → 2026-12-14 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `aed415aa9d38` · [字段定义](../../DATASET.md)*

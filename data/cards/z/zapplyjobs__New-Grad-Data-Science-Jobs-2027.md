@@ -1,6 +1,6 @@
 # zapplyjobs/New-Grad-Data-Science-Jobs-2027
 
-⭐ 95 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) · [官网](https://zapplyjobs.github.io/New-Grad-Data-Science-Jobs-2027/) · 组织维护
+⭐ 95 · HTML · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) · [官网](https://zapplyjobs.github.io/New-Grad-Data-Science-Jobs-2027/) · 组织维护
 
 **面向应届生的美国数据科学/AI/ML 校招职位清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zapplyjobs/New-Grad-Data-Science-Jobs-2027 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-25", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 91 --> 96
-    line [92, 93, 94, 95, 95]
+    title "zapplyjobs/New-Grad-Data-Science-Jobs-2027 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 92 --> 96
+    line [93, 94, 95, 95]
 ```
 
-2026-11-14 92 → 2026-12-13 95（+3）
+2026-11-15 93 → 2026-12-14 95（+2）
 
 
 ---

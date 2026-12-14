@@ -1,6 +1,6 @@
 # StaysUp/agentbus-cockpit
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 个人维护
 
 **AgentBus 的自托管浏览器驾驶舱：查看会话、轮次与模型调用成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StaysUp/agentbus-cockpit 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13"]
+    title "StaysUp/agentbus-cockpit 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 18 --> 27
-    line [19, 20, 21, 22, 25, 26]
+    line [19, 20, 21, 22, 25, 26, 26]
 ```
 
-2026-11-14 19 → 2026-12-13 26（+7）
+2026-11-15 19 → 2026-12-14 26（+7）
 
 
 ---

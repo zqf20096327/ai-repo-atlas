@@ -1,6 +1,6 @@
 # 0770-Lakshya/ALPHA-ARENA-Agents-War-
 
-⭐ 5 · Python · 推送 2026-11-01 · [GitHub](https://github.com/0770-Lakshya/ALPHA-ARENA-Agents-War-) · 组织维护
+⭐ 4 · Python · 推送 2026-11-01 · [GitHub](https://github.com/0770-Lakshya/ALPHA-ARENA-Agents-War-) · 组织维护
 
 **交易 agent 竞赛入门套件：在 15 年印度股市数据上构建策略**
 
@@ -45,12 +45,12 @@ IIT Bhilai Meraz 7.0 黑客松的入门套件，提供 12 只匿名化印度股�
 ```mermaid
 xychart-beta
     title "0770-Lakshya/ALPHA-ARENA-Agents-War- 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [5, 4]
 ```
 
-2026-11-14 5 → 2026-12-13 5（+0）
+2026-11-15 5 → 2026-12-14 4（-1）
 
 
 ---

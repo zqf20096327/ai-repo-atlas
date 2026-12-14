@@ -1,10 +1,10 @@
 # Fangx-AI/fangxin-skills
 
-⭐ 1,145 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
+⭐ 1,145 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
 
-**一人公司变现方向的 Agent Skills 合集与 224 期实战记录**
+**给一人公司实践者的可安装 Agent Skills 合集与创业纪实**
 
-以 Agent Skills 分发为主的仓库：按自媒体增长、GEO 搜索获客、实用资源三个板块组织内置与第三方 Skills，每条附 npx 一键安装命令，兼容遵循 skills 规范的 Agent（Claude Code、Codex、Antigravity）。同时收录 224 期《一人公司纪实》文章目录作为配套记录。个人非商业使用免费，商业用途需联系作者书面授权；内置脚本声明仅本地只读分析。
+仓库由两部分组成：一是可一键安装的 Agent Skills 集合，按自媒体增长（抖音账号诊断、口播文案提取、封面生成）、GEO 与 AI 搜索获客（官网体检、GEO 文章写作）、实用资源三个板块组织，支持 Claude Code、Codex、Antigravity 等兼容 skills 规范的 Agent，通过 npx 命令安装；二是 224 期《一人公司纪实》连载文章索引。内置 Skills 个人非商业使用免费，商业用途需联系作者获取书面授权；另设付费答疑社群。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 三个板块的 Skills 目录，每条提供 npx skills add 一键安装命令
-- 兼容 Claude Code、Codex、Antigravity 等 skills 规范 Agent
-- 内置 Skills 免费供个人使用，商业用途需书面授权
-- 配套 224 期一人公司纪实文章目录
+- 一键 npx 安装，兼容 Claude Code、Codex、Antigravity 等 skills 规范 Agent
+- 自媒体板块：抖音账号诊断、数据与口播文案提取、封面制作等技能
+- GEO 板块：企业官网 GEO 体检与高引用文章写作技能
+- 附 224 期一人公司实战记录文章索引
 
 ## 适用场景
 
-- 为遵循 skills 规范的 Agent 安装抖音诊断、GEO 写作等现成技能
-- 查找 GEO 与 AI 搜索获客相关的工作流技能
-- 阅读一人公司实践过程的公开记录文章
+- 给 Claude Code 等编程 Agent 安装自媒体运营类 Skills
+- 诊断企业官网在 AI 搜索引擎中的可读性与引用情况
+- 参考一人公司运营与变现的连载记录
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`AI 写作` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: 把 AI 变成一人公司真能赚钱的工作流：可一键安装的实战 Agent Skills + 224 期《一人公司纪实》真实公开记录（已跑到月盈利 1–2 万元，持续更新中）。
 > L11: 支持 Claude Code、Codex、Antigravity 等兼容 `skills` 规范的 Agent：
-> L20: ## 一、自媒体增长与创作板块
+> L24: |名称|解决什么问题|安装 / 入口|
+> L97: ## 四、一人公司纪实板块（224 期完整公开记录）
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Fangx-AI/fangxin-skills 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 1142 --> 1146
     line [1143, 1145, 1145]
 ```
 
-2026-12-10 1,143 → 2026-12-13 1,145（+2）
+2026-12-10 1,143 → 2026-12-14 1,145（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `437986558023` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6548953b1276` · [字段定义](../../DATASET.md)*

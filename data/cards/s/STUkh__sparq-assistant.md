@@ -45,13 +45,13 @@ SparQ 安装在 AI 编码助手（Claude Code/Cursor/Codex）中的测试生成�
 
 ```mermaid
 xychart-beta
-    title "STUkh/sparq-assistant 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    title "STUkh/sparq-assistant 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-13", "2026-12-14"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 30]
+    line [30, 31, 30, 30]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 30（+0）
 
 
 ---

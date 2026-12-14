@@ -1,6 +1,6 @@
 # stong/gradscii-art
 
-⭐ 274 · Python · AGPL-3.0 · 推送 2026-01-24 · [GitHub](https://github.com/stong/gradscii-art) · [官网](https://bad.apple.zellic.io) · 个人维护
+⭐ 275 · Python · AGPL-3.0 · 推送 2026-01-24 · [GitHub](https://github.com/stong/gradscii-art) · [官网](https://bad.apple.zellic.io) · 个人维护
 
 **用梯度下降生成 ASCII 艺术图的工具，面向图像转字符画用户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stong/gradscii-art 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-13"]
-    y-axis "stars" 270 --> 275
-    line [271, 272, 273, 274, 274]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-14"]
+    y-axis "stars" 270 --> 276
+    line [271, 272, 273, 274, 275]
 ```
 
-2026-11-14 271 → 2026-12-13 274（+3）
+2026-11-15 271 → 2026-12-14 275（+4）
 
 
 ---

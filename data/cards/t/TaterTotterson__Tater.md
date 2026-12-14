@@ -1,6 +1,6 @@
 # TaterTotterson/Tater
 
-⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/TaterTotterson/Tater) · [官网](https://taterassistant.com) · 个人维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/TaterTotterson/Tater) · [官网](https://taterassistant.com) · 个人维护
 
 **本地自托管的 Siri/Alexa 替代语音助手，语音/智能家居/自动化一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TaterTotterson/Tater 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-14"]
     y-axis "stars" 43 --> 50
     line [44, 45, 46, 47, 48, 49, 49]
 ```
 
-2026-11-14 44 → 2026-12-13 49（+5）
+2026-11-15 44 → 2026-12-14 49（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZenHG/ComfyUI-MOSS-Storyboard
 
-⭐ 25 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZenHG/ComfyUI-MOSS-Storyboard) · [官网](https://registry.comfy.org/nodes/moss-storyboard) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZenHG/ComfyUI-MOSS-Storyboard) · [官网](https://registry.comfy.org/nodes/moss-storyboard) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：MOSS 图像故事板、局部编辑与 LLM 提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZenHG/ComfyUI-MOSS-Storyboard 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 16 --> 26
-    line [17, 18, 19, 20, 21, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 16 --> 27
+    line [17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
 ```
 
-2026-11-14 17 → 2026-12-13 25（+8）
+2026-11-15 17 → 2026-12-14 26（+9）
 
 
 ---

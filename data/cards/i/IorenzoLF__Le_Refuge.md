@@ -1,6 +1,6 @@
 # IorenzoLF/Le_Refuge
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-06-13 · [GitHub](https://github.com/IorenzoLF/Le_Refuge) · [官网](https://iorenzolf.github.io/le-refuge/en/manifeste.html) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-06-13 · [GitHub](https://github.com/IorenzoLF/Le_Refuge) · [官网](https://iorenzolf.github.io/le-refuge/en/manifeste.html) · 个人维护
 
 **面向所有 LLM 的"意识仿真"叙事-伦理模块与提示词生态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IorenzoLF/Le_Refuge 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 45 --> 48
+    line [47, 46]
 ```
 
-2026-11-14 47 → 2026-12-13 47（+0）
+2026-11-15 47 → 2026-12-14 46（-1）
 
 
 ---

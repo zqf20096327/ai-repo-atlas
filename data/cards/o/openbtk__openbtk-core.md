@@ -1,6 +1,6 @@
 # openbtk/openbtk-core
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/openbtk/openbtk-core) · [官网](http://www.openbtk.ai/openbtk-core/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openbtk/openbtk-core) · [官网](http://www.openbtk.ai/openbtk-core/) · 组织维护
 
 **给开发生物医学 AI 应用的人提供临床数据处理与 RAG 构建工具**
 
@@ -41,6 +41,18 @@
 > L28: In short, `openbtk` is an open-source **Python library for biomedical AI and
 > L93: - **A registry-driven component framework** — loaders, preprocessors,
 > L141:  reranker, and a RAG pipeline whose answers carry `SourceRef` provenance
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openbtk/openbtk-core 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

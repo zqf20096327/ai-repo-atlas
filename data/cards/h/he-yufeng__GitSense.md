@@ -43,13 +43,13 @@ GitSense 是一个 Python CLI（pip 安装）：根据用户声明的技能构�
 
 ```mermaid
 xychart-beta
-    title "he-yufeng/GitSense 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 88 --> 92
-    line [89, 90, 91, 91]
+    title "he-yufeng/GitSense 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 89 --> 92
+    line [90, 91, 91]
 ```
 
-2026-11-14 89 → 2026-12-13 91（+2）
+2026-11-15 90 → 2026-12-14 91（+1）
 
 
 ---

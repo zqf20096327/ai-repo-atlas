@@ -1,6 +1,6 @@
 # gracelungu/cosprite
 
-⭐ 127 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
+⭐ 129 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
 
 **AI 协作像素画编辑器：Agent 画图，你来审阅修改**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gracelungu/cosprite 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 15 --> 137
-    line [25, 68, 78, 88, 100, 103, 104, 118, 123, 126, 127]
+    title "gracelungu/cosprite 星数(近 12 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 15 --> 139
+    line [25, 68, 78, 88, 100, 103, 104, 118, 123, 126, 127, 129]
 ```
 
-2026-11-30 25 → 2026-12-13 127（+102）
+2026-11-30 25 → 2026-12-14 129（+104）
 
 
 ---

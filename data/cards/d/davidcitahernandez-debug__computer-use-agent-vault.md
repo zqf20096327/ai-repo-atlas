@@ -1,6 +1,6 @@
 # davidcitahernandez-debug/computer-use-agent-vault
 
-⭐ 129 · 推送 2026-11-02 · [GitHub](https://github.com/davidcitahernandez-debug/computer-use-agent-vault) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 127 · 推送 2026-11-02 · [GitHub](https://github.com/davidcitahernandez-debug/computer-use-agent-vault) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向自主 Agent 的虚拟卡支付沙箱方案宣传仓库（CoreGold）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidcitahernandez-debug/computer-use-agent-vault 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    title "davidcitahernandez-debug/computer-use-agent-vault 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 79 --> 135
-    line [86, 83, 85, 93, 117, 118, 119, 125, 131, 128, 129]
+    line [86, 83, 85, 93, 117, 118, 119, 125, 131, 128, 129, 127]
 ```
 
-2026-11-14 86 → 2026-12-13 129（+43）
+2026-11-15 86 → 2026-12-14 127（+41）
 
 
 ---

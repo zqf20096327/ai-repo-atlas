@@ -1,6 +1,6 @@
 # onekapisch/easy-write
 
-⭐ 36 · Swift · MIT · 推送 2026-11-13 · [GitHub](https://github.com/onekapisch/easy-write) · [官网](https://www.onekapisch.com/products/easy-write/) · 个人维护
+⭐ 38 · Swift · MIT · 推送 2026-11-13 · [GitHub](https://github.com/onekapisch/easy-write) · [官网](https://www.onekapisch.com/products/easy-write/) · 个人维护
 
 **Mac 上免切换应用的原位翻译改写工具，端侧运行无需账号**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onekapisch/easy-write 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 35 --> 39
+    line [36, 38]
 ```
 
-2026-11-14 36 → 2026-12-13 36（+0）
+2026-11-15 36 → 2026-12-14 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sleiman-Eid/ralor-dlss5-enhancer
 
-⭐ 174 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) · 个人维护
+⭐ 174 · HTML · 推送 2026-12-12 · [GitHub](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) · 个人维护
 
 **面向玩家的游戏 DLSS 升采样与帧生成调校工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sleiman-Eid/ralor-dlss5-enhancer 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-13"]
+    title "Sleiman-Eid/ralor-dlss5-enhancer 星数(近 7 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-14"]
     y-axis "stars" 0 --> 194
-    line [118, 3, 177, 176, 175, 174]
+    line [118, 3, 177, 176, 175, 174, 174]
 ```
 
-2026-11-28 118 → 2026-12-13 174（+56）
+2026-11-28 118 → 2026-12-14 174（+56）
 
 
 ---

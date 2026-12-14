@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation
 
-⭐ 523 · C++ · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
+⭐ 524 · C++ · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
 **为机器人开发者提供 GPU 加速的 3D 物体位姿估计 ROS 2 包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-14"]
     y-axis "stars" 517 --> 525
-    line [518, 519, 520, 521, 522, 524, 523, 523]
+    line [518, 519, 520, 521, 522, 524, 523, 524]
 ```
 
-2026-11-14 518 → 2026-12-13 523（+5）
+2026-11-15 518 → 2026-12-14 524（+6）
 
 
 ---

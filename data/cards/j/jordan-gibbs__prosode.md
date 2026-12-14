@@ -1,6 +1,6 @@
 # jordan-gibbs/prosode
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jordan-gibbs/prosode) · [官网](https://prosode.dev) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jordan-gibbs/prosode) · [官网](https://prosode.dev) · 个人维护
 
 **为编码代理训练私有写作风格 LoRA 并经 MCP 输出改写**
 
@@ -40,6 +40,18 @@
 > L14: Prosode trains private voice LoRA adapters on pure pre-RLHF `Qwen/Qwen3.5-9B-Base` weights from 20 to 200 real writ
 > L49: We train a LoRA adapter (`r=32`, `alpha=64`) on pure pre-RLHF `Qwen/Qwen3.5-9B-Base` weights. At inference time, `e
 > L77: Requires Python 3.10+ and a CUDA GPU (24GB+ VRAM recommended for `Qwen/Qwen3.5-9B-Base` bf16 training and serving).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jordan-gibbs/prosode 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 70 --> 76
+    line [71, 75]
+```
+
+2026-12-13 71 → 2026-12-14 75（+4）
 
 
 ---

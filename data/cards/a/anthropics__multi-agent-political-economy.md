@@ -1,6 +1,6 @@
 # anthropics/multi-agent-political-economy
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/multi-agent-political-economy) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/multi-agent-political-economy) · 组织维护
 
 **五个多智能体政治经济学模拟实验的提示词与实验框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthropics/multi-agent-political-economy 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 10 --> 55
-    line [13, 43, 52]
+    title "anthropics/multi-agent-political-economy 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 57
+    line [13, 43, 52, 53]
 ```
 
-2026-12-10 13 → 2026-12-13 52（+39）
+2026-12-10 13 → 2026-12-14 53（+40）
 
 
 ---

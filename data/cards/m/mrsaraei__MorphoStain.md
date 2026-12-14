@@ -1,6 +1,6 @@
 # mrsaraei/MorphoStain
 
-⭐ 6 · Python · 推送 2026-12-01 · [GitHub](https://github.com/mrsaraei/MorphoStain) · [官网](https://doi.org/10.64898/2026.11.15.26368147) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **阿尔茨海默病理切片双染解混的深度学习框架与桌面工具**
 

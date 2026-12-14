@@ -46,12 +46,12 @@ Neo4j 合作方维护的动手实验（Hands-On Lab）教程仓库，主题为�
 ```mermaid
 xychart-beta
     title "neo4j-partners/hands-on-lab-neo4j-and-amazon 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-14 60 → 2026-12-13 60（+0）
+2026-11-15 60 → 2026-12-14 60（+0）
 
 
 ---

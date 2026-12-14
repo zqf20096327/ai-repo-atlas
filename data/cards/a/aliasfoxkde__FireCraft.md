@@ -1,6 +1,6 @@
 # aliasfoxkde/FireCraft
 
-⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
+⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
 
 **面向设计师的开源 Rust 矢量/位图图形编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aliasfoxkde/FireCraft 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 24 --> 41
-    line [25, 26, 27, 28, 29, 31, 32, 33, 35, 38, 40]
+    title "aliasfoxkde/FireCraft 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 24 --> 42
+    line [25, 26, 27, 28, 29, 31, 32, 33, 35, 38, 40, 41]
 ```
 
-2026-11-14 25 → 2026-12-13 40（+15）
+2026-11-15 25 → 2026-12-14 41（+16）
 
 
 ---

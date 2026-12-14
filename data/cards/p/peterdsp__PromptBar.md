@@ -1,6 +1,6 @@
 # peterdsp/PromptBar
 
-⭐ 52 · Swift · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/peterdsp/PromptBar) · [官网](https://promptbar.peterdsp.dev) · 个人维护
+⭐ 52 · Swift · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/peterdsp/PromptBar) · [官网](https://promptbar.peterdsp.dev) · 个人维护
 
 **macOS 菜单栏 AI 聊天容器：封装任意网页聊天与 BYO Key API 端点**
 
@@ -46,12 +46,12 @@ SwiftUI 编写的 macOS 菜单栏应用，默认不内置任何服务商：用�
 ```mermaid
 xychart-beta
     title "peterdsp/PromptBar 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-12", "2026-12-14"]
     y-axis "stars" 51 --> 54
     line [52, 53, 52, 52]
 ```
 
-2026-11-14 52 → 2026-12-13 52（+0）
+2026-11-15 52 → 2026-12-14 52（+0）
 
 
 ---

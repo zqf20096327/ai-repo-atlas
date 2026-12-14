@@ -1,6 +1,6 @@
 # affromero/kin3o
 
-⭐ 29 · TypeScript · 推送 2026-04-15 · [GitHub](https://github.com/affromero/kin3o) · [官网](https://kin3o.com) · 个人维护
+⭐ 30 · TypeScript · 推送 2026-04-15 · [GitHub](https://github.com/affromero/kin3o) · [官网](https://kin3o.com) · 个人维护
 
 **终端文本生成 Lottie 动画的 AI CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "affromero/kin3o 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-14 29 → 2026-12-13 29（+0）
+2026-11-15 29 → 2026-12-14 30（+1）
 
 
 ---

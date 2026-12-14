@@ -1,6 +1,6 @@
 # francescopace/peoplemesh
 
-⭐ 12 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/francescopace/peoplemesh) · [官网](https://peoplemesh.org) · 个人维护
+⭐ 12 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/francescopace/peoplemesh) · [官网](https://peoplemesh.org) · 个人维护
 
 **面向企业内部的人员/机会语义匹配与发现平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "francescopace/peoplemesh 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

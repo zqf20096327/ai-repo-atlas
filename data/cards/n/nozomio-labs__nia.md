@@ -46,12 +46,12 @@ Nozomio Labs（Y Combinator 支持）开发的 API 层产品：将 GitHub 仓库
 ```mermaid
 xychart-beta
     title "nozomio-labs/nia 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-14 73 → 2026-12-13 73（+0）
+2026-11-15 73 → 2026-12-14 73（+0）
 
 
 ---

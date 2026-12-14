@@ -44,12 +44,12 @@ BESSER-PEARL 团队（卢森堡科学技术研究院 LIST）维护的 AI agent �
 ```mermaid
 xychart-beta
     title "BESSER-PEARL/research-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

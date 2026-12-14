@@ -1,10 +1,10 @@
 # Woolverine94/biniou
 
-⭐ 1,155 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
+⭐ 1,155 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
 
-**本地自托管的生成式 AI WebUI：在个人电脑上生成多媒体内容**
+**自托管的 30+ 种生成式 AI 多模态 WebUI**
 
-面向本地部署的多模态生成式 AI WebUI，基于 Hugging Face 与 gradio 构建。文本侧提供 llama-cpp 聊天机器人、Llava 多模态、Whisper 语音转文字、nllb 翻译等模块；图像侧覆盖 Stable Diffusion 系列、ControlNet、IP-Adapter、人脸修复与超分辨率；音频侧含 MusicGen、Bark 等；另有视频与 3D 生成模块。模块间可传递输出作为输入，支持通过 WebUI 控制面板管理更新、认证与网络访问，界面提供英/法/繁中。最低 8GB RAM 即可运行，可不配独立 GPU，部署并下载模型后可离线工作。
+biniou 是一个自托管 WebUI，在本地运行文本、图像、音频、视频与 3D 物体的生成模块，并内置聊天机器人；基于 Hugging Face 与 gradio 构建，模块之间可把输出作为另一模块的输入，通过 WebUI 控制面板完成更新、重启、鉴权与实例共享。最低 8GB 内存、无独立 GPU 即可运行，部署并下载模型后可离线使用；支持 GNU/Linux 多发行版、Windows、macOS（实验性）与 Docker，WebUI 提供英文、法文与繁体中文界面。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 文本/图像/音频/视频/3D 生成模块，30+ 种生成能力
-- llama-cpp 聊天模块支持 .gguf 模型，含 Llava 多模态与 Whisper 转写
-- 最低 8GB RAM、无独立 GPU 可运行，部署后可离线使用
-- 多发行版一键安装脚本与 Dockerfile，WebUI 支持英/法/繁中
+- 覆盖文本/图像/音频/视频/3D 的 30+ 生成模块，模块间可串联输入输出
+- WebUI 控制面板一键更新、重启、鉴权与在线共享
+- 8GB 内存无 GPU 可运行，部署后支持离线使用
+- WebUI 提供英文、法文、繁体中文
 
 ## 适用场景
 
-- 在没有独显的家用电脑上本地生成图像、音乐、语音和文本
-- 本地部署离线可用的多模态 AI 工作站
-- 用 ControlNet/IP-Adapter 等模块做图像生成与修改
-- 通过模块间传递把一张图的输出接到另一个模块继续处理
+- 在没有独立 GPU 的本地电脑上生成图像和音乐
+- 用本地 GGUF 模型搭建离线聊天机器人
+- 通过 WebUI 管理和切换 Stable Diffusion、Flux 等模型与 LoRA
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `视频生成` `语音识别` · 领域:对话与助手
+`聊天机器人` `图像生成` `多模态` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  biniou is a self-hosted webui for several kinds of GenAI (generative artificial intelligence). You can generate mul
-> L65: * **Text generation using :**
-> L120:  - Powered by 🤗 Huggingface and gradio
+> L64: * **Text generation using :**
+> L119:  - Powered by 🤗 Huggingface and gradio
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Woolverine94/biniou 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-13"]
+    title "Woolverine94/biniou 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-14"]
     y-axis "stars" 1152 --> 1157
-    line [1153, 1154, 1155, 1154, 1155, 1156, 1155]
+    line [1153, 1154, 1155, 1154, 1155, 1156, 1155, 1155]
 ```
 
-2026-11-14 1,153 → 2026-12-13 1,155（+2）
+2026-11-15 1,153 → 2026-12-14 1,155（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `fcfa94bf41ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `0d47d5f7f98e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Goekdeniz-Guelmez/JOSIE
 
-⭐ 77 · 推送 2026-12-11 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
+⭐ 77 · 推送 2026-12-12 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
 
 **macOS 本地实时全双工语音与聊天助手，可操作 Apple 应用**
 
@@ -45,13 +45,13 @@ JOSIE 是一款 SwiftUI 与 MLX Swift 构建的 Mac 原生语音/聊天助手，
 
 ```mermaid
 xychart-beta
-    title "Goekdeniz-Guelmez/JOSIE 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13"]
+    title "Goekdeniz-Guelmez/JOSIE 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 60 --> 78
-    line [61, 62, 63, 65, 66, 68, 69, 70, 73, 74, 77]
+    line [61, 62, 63, 65, 66, 68, 69, 70, 73, 74, 77, 77]
 ```
 
-2026-11-14 61 → 2026-12-13 77（+16）
+2026-11-15 61 → 2026-12-14 77（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # oh-my-omp/omp-config
 
-⭐ 17 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/oh-my-omp/omp-config) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/oh-my-omp/omp-config) · 组织维护 · 中文 README
 
 **Oh My Pi 编码 agent 的版本化配置与插件清单仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oh-my-omp/omp-config 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 11 --> 18
-    line [12, 14, 15, 16, 17, 17]
+    title "oh-my-omp/omp-config 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-14 12 → 2026-12-13 17（+5）
+2026-11-15 14 → 2026-12-14 18（+4）
 
 
 ---

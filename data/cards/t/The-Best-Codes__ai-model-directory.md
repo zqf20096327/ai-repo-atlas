@@ -1,6 +1,6 @@
 # The-Best-Codes/ai-model-directory
 
-⭐ 45 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/The-Best-Codes/ai-model-directory) · [官网](https://modeldirectory.dev) · 个人维护
+⭐ 45 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/The-Best-Codes/ai-model-directory) · [官网](https://modeldirectory.dev) · 个人维护
 
 **自动更新的 22,000+ AI 模型元数据目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The-Best-Codes/ai-model-directory 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-27", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-27", "2026-12-10", "2026-12-14"]
     y-axis "stars" 44 --> 47
     line [46, 45, 46, 45, 45]
 ```
 
-2026-11-14 46 → 2026-12-13 45（-1）
+2026-11-15 46 → 2026-12-14 45（-1）
 
 
 ---

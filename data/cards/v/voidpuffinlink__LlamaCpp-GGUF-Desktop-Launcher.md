@@ -1,6 +1,6 @@
 # voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher
 
-⭐ 65 · 推送 2026-12-11 · [GitHub](https://github.com/voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher) · 个人维护
+⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher) · 个人维护
 
 **在 NVIDIA/AMD/Intel GPU 上本地运行 GGUF 模型的桌面界面**
 
@@ -38,6 +38,18 @@
 
 > L1: # Llamacpp Gguf Desktop Launcher
 > L9: Simple desktop UI to run local GGUF AI models on NVIDIA, AMD, and Intel GPUs
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 63 --> 66
+    line [65, 64]
+```
+
+2026-12-13 65 → 2026-12-14 64（-1）
 
 
 ---

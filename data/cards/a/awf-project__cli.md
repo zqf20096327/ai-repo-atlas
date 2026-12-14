@@ -1,6 +1,6 @@
 # awf-project/cli
 
-⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-11 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
+⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-12 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
 
 **以 YAML 工作流编排 AI Agent 的 Go CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awf-project/cli 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-03", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-03", "2026-12-07", "2026-12-14"]
     y-axis "stars" 46 --> 51
     line [47, 48, 49, 50, 50]
 ```
 
-2026-11-14 47 → 2026-12-13 50（+3）
+2026-11-15 47 → 2026-12-14 50（+3）
 
 
 ---

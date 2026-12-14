@@ -45,13 +45,13 @@ Orion 从头戴式立体相机的左右视频中追踪佩戴者双手，输入�
 
 ```mermaid
 xychart-beta
-    title "abundance-company/orion 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "abundance-company/orion 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 17 --> 22
-    line [18, 21]
+    line [18, 21, 21]
 ```
 
-2026-12-12 18 → 2026-12-13 21（+3）
+2026-12-12 18 → 2026-12-14 21（+3）
 
 
 ---

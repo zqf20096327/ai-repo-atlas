@@ -45,12 +45,12 @@ MIT 与 Meta 合作的 RigidFormer（Learning Rigid Dynamics using Transformers�
 ```mermaid
 xychart-beta
     title "lucidrains/rigidformer 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
     y-axis "stars" 30 --> 33
     line [32, 31, 31]
 ```
 
-2026-11-14 32 → 2026-12-13 31（-1）
+2026-11-15 32 → 2026-12-14 31（-1）
 
 
 ---

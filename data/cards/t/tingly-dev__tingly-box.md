@@ -1,10 +1,10 @@
 # tingly-dev/tingly-box
 
-⭐ 389 · Go · MPL-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
+⭐ 390 · Go · MPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
 
-**为个人与团队统一接入任意 Agent 与任意模型的 AI 网关**
+**给个人与团队的 AI 网关：让任意 agent 接任意模型**
 
-用 Go 与 Node 开发的自托管 LLM 网关：将多个上游 provider（官方 API、OAuth 账号、自托管推理服务器）桥接为统一端点，并在 Anthropic/OpenAI 协议间双向转换；支持按成本、速度或自定义策略路由，提供团队共享端点、成员独立密钥与用量统计。附带 Guardrails、MCP Gateway、图像生成 API 与通过 Telegram/钉钉/飞书/微信等 IM 远程控制 Agent 的功能，提供 Web 管理界面，运行开销 <1ms。
+以 Go 编写的 AI 网关与工作台：将各模型提供商统一到单一端点，协议双向转换，支持 Claude Code、OpenCode、Codex、Xcode 等客户端一键配置；提供智能路由（按成本/速度/自定义策略）、团队共享端点与按成员密钥及用量统计、Image API、以及经 Telegram/钉钉/飞书等 IM 远程控制 agent。通过 npm、npx 或 Docker 分发，附带 Web 管理界面。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一端点桥接任意 Agent 与任意模型，协议双向转换
-- 支持 API key 与 OAuth 两种接入方式复用现有配额
-- 团队共享端点：按成员分发密钥并统计用量
-- 通过 Telegram/钉钉/飞书/微信等 IM 远程控制 Agent
+- 统一端点连接任意 agent 与任意模型，协议双向转换
+- 团队管理：共享端点、按成员密钥与用量追踪
+- 智能路由按成本、速度或自定义策略跨模型分发
+- 经 Telegram/微信/企业微信/飞语/钉钉等 IM 远程控制 agent
 
 ## 适用场景
 
-- 为 Claude Code/OpenCode/Codex 等客户端一键配置统一模型端点
-- 团队集中管理模型规则并按成员追踪 AI 用量
-- 把自托管的 vLLM/Ollama 推理服务器接入统一网关
-- 通过手机 IM 远程下达任务给运行中的 Agent
+- 为团队提供统一模型端点并按成员追踪用量
+- 让 Claude Code 等编码 agent 在多个模型间切换
+- 把自托管推理服务器接入统一网关
+- 通过手机 IM 远程查看和操控 agent 任务
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L15: Tingly Box **connects any agent to any model** — for you and your whole team, with built-in power-ups.
 > L20:  * Unified endpoint for AI — bridge any providers, with protocols translated both ways
+> L26:  * Shared team endpoint with centrally managed model rules
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tingly-dev/tingly-box 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 380 --> 390
-    line [381, 382, 383, 384, 385, 389]
+    title "tingly-dev/tingly-box 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 380 --> 391
+    line [381, 382, 383, 384, 385, 389, 390]
 ```
 
-2026-11-14 381 → 2026-12-13 389（+8）
+2026-11-15 381 → 2026-12-14 390（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `4dea001e8c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a5040906aff1` · [字段定义](../../DATASET.md)*

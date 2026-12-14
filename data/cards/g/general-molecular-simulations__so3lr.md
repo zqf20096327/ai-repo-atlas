@@ -1,10 +1,10 @@
 # general-molecular-simulations/so3lr
 
-⭐ 308 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/general-molecular-simulations/so3lr) · [官网](https://arxiv.org/abs/2611.06237) · 组织维护
+⭐ 308 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/general-molecular-simulations/so3lr) · [官网](https://arxiv.org/abs/2611.06237) · 组织维护
 
-**覆盖全元素的预训练机器学习力场，用于反应性分子动力学模拟**
+**覆盖全元素的预训练机器学习力场，用于分子动力学模拟**
 
-SO3LR Tauri 是一个预训练机器学习力场，结合 SO3krates 神经网络与通用成对力场，覆盖 H 到 At（Z=1–85），用于反应性（生物）分子模拟。提供命令行界面做几何优化、分子动力学与评估，也可作为 ASE calculator 在 Python 中使用；支持 CUDA/ROCm GPU 与 CPU-only 机器（内置 C++/OpenMP CPU 引擎）。安装用 uv/git clone，也提供 Colab notebook 与轻量网页版免本地安装。模型随包捆绑，训练/测试数据集发布于 Zenodo。
+SO3LR 是预训练的机器学习力场，将 SO3krates 神经网络与通用成对力场（短程排斥、长程静电与色散）结合，用于反应性（生物）分子模拟，元素覆盖 H 到 At（Z=1–85）。提供命令行接口做几何优化、分子动力学与评估，也可作为 ASE calculator 在 Python 中调用；模型随包内置、按名称选择，另有 Colab notebook 与网页版可免本地安装；训练与测试数据集发布于 Zenodo。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ SO3LR Tauri 是一个预训练机器学习力场，结合 SO3krates 神经网络
 
 ## 能力要点
 
-- 覆盖 H 到 At（Z=1–85）全元素范围的预训练机器学习力场
-- CLI 支持几何优化、分子动力学与评估，并提供 ASE calculator 接口
-- CPU-only 机器可用 C++/OpenMP 引擎（GCC 11+），首次使用时编译内核
-- 多个模型规格可选（tauri-m/l/s 及 legacy so3lr），可加载微调模型
+- 预训练模型随包内置，按名称选择（-s/-m/-l 三档及原版 so3lr）
+- CLI 支持几何优化、分子动力学与评估，支持 YAML 设置文件
+- CPU-only 机器可用 C++/OpenMP 引擎运行 MD 与几何优化
+- 可作为 ASE calculator（So3lrCalculator）在 Python 中使用
 
 ## 适用场景
 
-- 生物分子的反应性分子动力学模拟
-- 分子几何优化与能量/力评估
-- 通过 ASE calculator 嵌入 Python 模拟流程
-- 周期表全域元素的量子化学级模拟研究
+- 对生物分子体系运行机器学习力场驱动的分子动力学
+- 对包含周期表 1–85 号元素的体系做几何优化与能量评估
+- 在 Colab 或网页版中免安装试用力场模拟
+- 基于发布的数据集进行微调或从头训练
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:计算化学/分子模拟
 
 ## 证据(README 行号)
 
 > L13: SO3LR - pronounced *Solar* - is a pretrained machine-learned force field for
 > L49: SO3LR provides a command-line interface for geometry optimization, molecular
+> L63: To use SO3LR as an ASE calculator:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "general-molecular-simulations/so3lr 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 294 --> 309
-    line [295, 297, 298, 299, 300, 301, 302, 303, 304, 307, 308]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 296 --> 309
+    line [297, 298, 299, 300, 301, 302, 303, 304, 307, 308, 308]
 ```
 
-2026-11-14 295 → 2026-12-13 308（+13）
+2026-11-15 297 → 2026-12-14 308（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `40b946503924` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `01fa9ad3c1e5` · [字段定义](../../DATASET.md)*

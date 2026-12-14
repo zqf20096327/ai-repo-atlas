@@ -1,10 +1,10 @@
 # m3dev/gokart
 
-⭐ 343 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
+⭐ 343 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
 
-**面向 ML 工程的 pipeline 框架：解决可复现性与任务依赖**
+**为 ML 流水线开发提供可复现性与任务依赖管理的 Luigi 封装库**
 
-基于 luigi 的 Python 机器学习 pipeline 框架。每个 Task 的输出数据、模块版本、随机种子、参数等元数据随 hash 存入 pkl 文件，参数变更时自动重跑；中间结果以文件形式在任务间交换，支持 S3/GCS 作为中间数据存储，提供 pandas DataFrame 列校验、numpy/random 种子自动固定，并通过 redis 对并行任务加锁。声明非实验管理工具（结果管理由 Thunderbolt 承担），不支持任务可视化，建议以 Python 而非 toml/yaml 描述 pipeline。
+基于 luigi 的 Python 机器学习流水线框架，面向构建 ML 批处理任务。将每个 Task 的输出数据、模块版本、随机种子、参数等元数据连同哈希存入 pkl 文件，参数变更时自动重跑；任务间通过中间文件交换数据并支持 GCS/S3 存储；提供 pandas 列检查、种子自动固定、redis 并行任务锁。README 亦列明限制：不支持内存中并行/并发执行、不支持任务可视化、非实验管理工具（结果管理交由 Thunderbolt）。通过 pip 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Task 元数据（输出、模块版本、随机种子、参数）随 hash 存储，参数变更自动重跑
-- 支持 S3/GCS 作为中间结果存储，任务间以文件交换数据
-- pandas DataFrame I/O 列校验，numpy/random 种子自动固定
-- redis 锁支持并行任务的锁定
+- Task 元数据（输出、模块版本、随机种子、参数）哈希存入 pkl
+- 参数变更时自动重跑流水线
+- 支持 GCS/S3 存储中间结果，redis 任务锁支持并行
+- pandas.DataFrame I/O 列检查与类型注解流水线示例
 
 ## 适用场景
 
-- 构建可复现的机器学习批处理流水线
-- 团队协作开发中管理任务依赖与中间产物
-- 将任务中间结果保存到 S3 或 GCS
+- 构建需要可复现性的机器学习批处理流水线
+- 管理带依赖关系的多阶段数据/模型训练任务
+- 团队协作开发中约束流水线代码规范
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L7: Gokart solves reproducibility, task dependencies, constraints of good code, and ease of use for Machine Learning Pip
+> L23: - Support GCS and S3 as a data store for intermediate results of Tasks in the pipeline.
 > L107: gokart is a wrapper for luigi. Thanks to luigi and dependent projects!
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "m3dev/gokart 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-13"]
+    title "m3dev/gokart 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 342 --> 345
-    line [343, 344, 343, 343]
+    line [344, 343, 343]
 ```
 
-2026-11-14 343 → 2026-12-13 343（+0）
+2026-11-15 344 → 2026-12-14 343（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `55198ee9bbf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `feb3c3803dd1` · [字段定义](../../DATASET.md)*

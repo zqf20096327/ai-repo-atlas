@@ -1,6 +1,6 @@
 # PVRLabs/aibadger
 
-⭐ 96 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/PVRLabs/aibadger) · [官网](https://pvrlabs.xyz/aibadger/) · 组织维护
+⭐ 96 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/PVRLabs/aibadger) · [官网](https://pvrlabs.xyz/aibadger/) · 组织维护
 
 **为开发者把仓库聚焦上下文交给任意 AI 聊天的本地 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PVRLabs/aibadger 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-14"]
     y-axis "stars" 88 --> 97
     line [89, 90, 91, 92, 94, 95, 96, 96]
 ```
 
-2026-11-14 89 → 2026-12-13 96（+7）
+2026-11-15 89 → 2026-12-14 96（+7）
 
 
 ---

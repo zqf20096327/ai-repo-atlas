@@ -45,12 +45,12 @@ Python NLP 库，基于 Transformers 与 SuPar，提供分词、词性标注与�
 ```mermaid
 xychart-beta
     title "KoichiYasuoka/esupar 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-14 56 → 2026-12-13 56（+0）
+2026-11-15 56 → 2026-12-14 56（+0）
 
 
 ---

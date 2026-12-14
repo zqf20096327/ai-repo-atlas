@@ -1,6 +1,6 @@
 # Hsu1023/DuQuant
 
-⭐ 190 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Hsu1023/DuQuant) · [官网](https://arxiv.org/abs/2406.01721) · 组织维护
+⭐ 191 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Hsu1023/DuQuant) · [官网](https://arxiv.org/abs/2406.01721) · 组织维护
 
 **面向研究者的 LLM 4-bit 权重-激活量化代码库**
 
@@ -46,12 +46,12 @@ NeurIPS 2024 Oral 论文 DuQuant 的官方实现，通过旋转与置换双重�
 ```mermaid
 xychart-beta
     title "Hsu1023/DuQuant 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 189 --> 191
-    line [190, 190]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 189 --> 192
+    line [190, 191]
 ```
 
-2026-11-14 190 → 2026-12-13 190（+0）
+2026-11-15 190 → 2026-12-14 191（+1）
 
 
 ---

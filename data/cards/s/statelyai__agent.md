@@ -1,6 +1,6 @@
 # statelyai/agent
 
-⭐ 514 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/statelyai/agent) · [官网](https://stately.ai/docs/agents) · 组织维护
+⭐ 515 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/statelyai/agent) · [官网](https://stately.ai/docs/agents) · 组织维护
 
 **给开发者用 XState 状态机约束 LLM agent 行为的 TypeScript 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "statelyai/agent 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 503 --> 515
-    line [504, 505, 507, 508, 509, 511, 514, 514]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 503 --> 516
+    line [504, 505, 507, 508, 509, 511, 514, 515]
 ```
 
-2026-11-14 504 → 2026-12-13 514（+10）
+2026-11-15 504 → 2026-12-14 515（+11）
 
 
 ---

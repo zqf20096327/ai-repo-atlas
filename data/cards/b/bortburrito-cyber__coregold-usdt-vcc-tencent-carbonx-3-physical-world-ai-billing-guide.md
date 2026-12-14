@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide
 
-⭐ 79 · 推送 2026-12-03 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 86 · 推送 2026-12-03 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向研发团队讲解用 CoreGold 虚拟卡管理跨境软件与算力支出的指南**
 
@@ -44,13 +44,13 @@ README 为一篇使用教程，内容围绕 CoreGold 虚拟卡服务：以 USDT 
 
 ```mermaid
 xychart-beta
-    title "bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 86
-    line [4, 14, 25, 42, 58, 79]
+    title "bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 94
+    line [4, 14, 25, 42, 58, 79, 86]
 ```
 
-2026-12-04 4 → 2026-12-13 79（+75）
+2026-12-04 4 → 2026-12-14 86（+82）
 
 
 ---

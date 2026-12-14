@@ -46,12 +46,12 @@ Calgacus 协议（Norelli & Bronstein, 2025）的 MLX Python 实现：给定秘�
 ```mermaid
 xychart-beta
     title "hodgesmr/calgacus-mlx 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-14 47 → 2026-12-13 47（+0）
+2026-11-15 47 → 2026-12-14 47（+0）
 
 
 ---

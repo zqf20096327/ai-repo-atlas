@@ -1,6 +1,6 @@
 # ASEpochs/epochflow
 
-⭐ 16 · Python · 推送 2026-12-10 · [GitHub](https://github.com/ASEpochs/epochflow) · [官网](https://epochflow-web.onrender.com/) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-12 · [GitHub](https://github.com/ASEpochs/epochflow) · [官网](https://epochflow-web.onrender.com/) · 个人维护 · 中文 README
 
 **面向客服场景的多 Agent 编排与模型实验平台**
 
@@ -45,12 +45,12 @@ EpochFlow（纪流）是 Vue 工作台 + FastAPI 后端的多 Agent 工程项目
 ```mermaid
 xychart-beta
     title "ASEpochs/epochflow 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-14 16 → 2026-12-13 16（+0）
+2026-11-15 16 → 2026-12-14 16（+0）
 
 
 ---

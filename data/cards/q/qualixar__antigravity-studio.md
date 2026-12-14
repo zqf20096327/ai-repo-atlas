@@ -1,6 +1,6 @@
 # qualixar/antigravity-studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/qualixar/antigravity-studio) · [官网](https://qualixar.com) · 组织维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/qualixar/antigravity-studio) · [官网](https://qualixar.com) · 组织维护 · 中文 README
 
 **为 AI agent 提供影视/品牌片制作编排的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "qualixar/antigravity-studio 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-13 3（+0）
+2026-12-05 3 → 2026-12-14 3（+0）
 
 
 ---

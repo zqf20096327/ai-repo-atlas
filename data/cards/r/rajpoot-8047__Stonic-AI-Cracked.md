@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rajpoot-8047/Stonic-AI-Cracked 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-13"]
+    title "rajpoot-8047/Stonic-AI-Cracked 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-06 3 → 2026-12-13 5（+2）
+2026-12-06 3 → 2026-12-14 5（+2）
 
 
 ---

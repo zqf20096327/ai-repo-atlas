@@ -46,12 +46,12 @@ redline-tiny 是一个面向配备 AMD XDNA2 NPU 的 Windows 11 笔记本的本�
 ```mermaid
 xychart-beta
     title "Cukrus-directive/redline-tiny 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-11-14 8 → 2026-12-13 8（+0）
+2026-11-15 8 → 2026-12-14 8（+0）
 
 
 ---

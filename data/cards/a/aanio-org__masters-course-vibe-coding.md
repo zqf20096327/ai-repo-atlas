@@ -1,6 +1,6 @@
 # aanio-org/masters-course-vibe-coding
 
-⭐ 56 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/aanio-org/masters-course-vibe-coding) · [官网](https://aanio.org) · 组织维护
+⭐ 57 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/aanio-org/masters-course-vibe-coding) · [官网](https://aanio.org) · 组织维护
 
 **面向开发者与创业者的 AI 原生软件工程公开硕士课程**
 
@@ -46,12 +46,12 @@ aanio.org / AI Talent Hub 主办的 2025 年公开硕士课程，主题为通过
 ```mermaid
 xychart-beta
     title "aanio-org/masters-course-vibe-coding 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-12-10 56 → 2026-12-13 56（+0）
+2026-12-10 56 → 2026-12-14 57（+1）
 
 
 ---

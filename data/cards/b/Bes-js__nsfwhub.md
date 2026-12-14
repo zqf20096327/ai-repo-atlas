@@ -1,6 +1,6 @@
 # Bes-js/nsfwhub
 
-⭐ 85 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Bes-js/nsfwhub) · [官网](https://www.npmjs.com/package/nsfwhub) · 个人维护
+⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Bes-js/nsfwhub) · [官网](https://www.npmjs.com/package/nsfwhub) · 个人维护
 
 **Node.js/Deno/Bun 开发者调用 NSFW Hub 图片与 GIF API 的零依赖客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bes-js/nsfwhub 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86]
 ```
 
-2026-12-02 83 → 2026-12-13 85（+2）
+2026-12-02 83 → 2026-12-14 86（+3）
 
 
 ---

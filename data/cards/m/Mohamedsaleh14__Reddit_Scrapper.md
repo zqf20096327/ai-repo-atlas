@@ -1,6 +1,6 @@
 # Mohamedsaleh14/Reddit_Scrapper
 
-⭐ 219 · Python · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/Mohamedsaleh14/Reddit_Scrapper) · [官网](https://www.cronlytic.com) · 个人维护
+⭐ 220 · Python · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/Mohamedsaleh14/Reddit_Scrapper) · [官网](https://www.cronlytic.com) · 个人维护
 
 **抓取 Reddit 帖子并用 GPT 分析营销痛点与商机的工具**
 
@@ -45,12 +45,12 @@ Python 应用，通过 Reddit API 抓取配置的与探索性 subreddit 的帖�
 ```mermaid
 xychart-beta
     title "Mohamedsaleh14/Reddit_Scrapper 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-26", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 215 --> 220
-    line [216, 217, 218, 219, 219]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-26", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 215 --> 221
+    line [216, 217, 218, 219, 220]
 ```
 
-2026-11-14 216 → 2026-12-13 219（+3）
+2026-11-15 216 → 2026-12-14 220（+4）
 
 
 ---

@@ -45,13 +45,13 @@ DenkoCut 将口播素材文件夹转为带字幕的成品视频：先分析镜�
 
 ```mermaid
 xychart-beta
-    title "Denkocut/denkocut 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "Denkocut/denkocut 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 9
-    line [3, 8]
+    line [3, 8, 8]
 ```
 
-2026-12-12 3 → 2026-12-13 8（+5）
+2026-12-12 3 → 2026-12-14 8（+5）
 
 
 ---

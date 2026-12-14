@@ -1,6 +1,6 @@
 # xiazhi88/Desic-Terminal
 
-⭐ 43 · Rust · MIT · 推送 2026-10-07 · [GitHub](https://github.com/xiazhi88/Desic-Terminal) · [官网](https://desicterminal.com/) · 个人维护 · 中文 README
+⭐ 44 · Rust · MIT · 推送 2026-10-07 · [GitHub](https://github.com/xiazhi88/Desic-Terminal) · [官网](https://desicterminal.com/) · 个人维护 · 中文 README
 
 **对接 OKX 永续的开源 AI 量化交易桌面工作台**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "xiazhi88/Desic-Terminal 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 37 --> 44
-    line [38, 39, 41, 42, 41, 42, 43, 43]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 37 --> 45
+    line [38, 39, 41, 42, 41, 42, 43, 44]
 ```
 
-2026-11-14 38 → 2026-12-13 43（+5）
+2026-11-15 38 → 2026-12-14 44（+6）
 
 
 ---

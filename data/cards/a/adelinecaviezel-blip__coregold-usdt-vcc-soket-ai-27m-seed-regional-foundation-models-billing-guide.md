@@ -1,6 +1,6 @@
 # adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide
 
-⭐ 3 · 推送 2026-12-11 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 11 · 推送 2026-12-11 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向新兴市场开发者的 USDT 充值虚拟卡（CoreGold）付费指南**
 
@@ -39,6 +39,18 @@
 
 > L10: For founders, developers, and localization studios building AI applications in emerging markets, the core developme
 > L38: ### Step 1: Register on CoreGold
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-12-13 3 → 2026-12-14 11（+8）
 
 
 ---

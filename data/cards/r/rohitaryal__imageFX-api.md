@@ -1,6 +1,6 @@
 # rohitaryal/imageFX-api
 
-⭐ 134 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/rohitaryal/imageFX-api) · [官网](https://imagefx.rohitsharma.com.np/) · 个人维护
+⭐ 133 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/rohitaryal/imageFX-api) · [官网](https://imagefx.rohitsharma.com.np/) · 个人维护
 
 **非官方逆向的 Google ImageFX (Imagen) 图像生成 API 封装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rohitaryal/imageFX-api 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 133 --> 136
-    line [134, 135, 134, 134]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-02", "2026-12-14"]
+    y-axis "stars" 132 --> 136
+    line [134, 135, 134, 133]
 ```
 
-2026-11-14 134 → 2026-12-13 134（+0）
+2026-11-15 134 → 2026-12-14 133（-1）
 
 
 ---

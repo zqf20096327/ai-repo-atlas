@@ -1,6 +1,6 @@
 # SamurAIGPT/AI-Influencer-Generator
 
-⭐ 354 · Jupyter Notebook · MIT · 推送 2026-08-02 · [GitHub](https://github.com/SamurAIGPT/AI-Influencer-Generator) · [官网](https://vadoo.tv/ai-influencer-generator) · 个人维护
+⭐ 355 · Jupyter Notebook · MIT · 推送 2026-08-02 · [GitHub](https://github.com/SamurAIGPT/AI-Influencer-Generator) · [官网](https://vadoo.tv/ai-influencer-generator) · 个人维护
 
 **生成虚拟 AI 网红内容：人物图像、语音、口型视频**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamurAIGPT/AI-Influencer-Generator 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 346 --> 355
-    line [347, 348, 349, 351, 352, 350, 351, 352, 353, 354, 354]
+    title "SamurAIGPT/AI-Influencer-Generator 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 347 --> 356
+    line [348, 349, 351, 352, 350, 351, 352, 353, 354, 355]
 ```
 
-2026-11-14 347 → 2026-12-13 354（+7）
+2026-11-15 348 → 2026-12-14 355（+7）
 
 
 ---

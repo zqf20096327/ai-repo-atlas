@@ -1,6 +1,6 @@
 # hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide
 
-⭐ 75 · 推送 2026-12-04 · [GitHub](https://github.com/hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 83 · 推送 2026-12-04 · [GitHub](https://github.com/hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 CoreGold 美区虚拟卡开卡充值流程指南**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 82
-    line [5, 16, 38, 54, 75]
+    title "hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 90
+    line [5, 16, 38, 54, 75, 83]
 ```
 
-2026-12-05 5 → 2026-12-13 75（+70）
+2026-12-05 5 → 2026-12-14 83（+78）
 
 
 ---

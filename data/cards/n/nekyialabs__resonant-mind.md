@@ -1,6 +1,6 @@
 # nekyialabs/resonant-mind
 
-⭐ 34 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nekyialabs/resonant-mind) · 组织维护
+⭐ 34 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nekyialabs/resonant-mind) · 组织维护
 
 **为 AI 系统提供持久记忆与身份连续性的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nekyialabs/resonant-mind 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "nekyialabs/resonant-mind 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-14 33 → 2026-12-13 34（+1）
+2026-11-15 34 → 2026-12-14 34（+0）
 
 
 ---

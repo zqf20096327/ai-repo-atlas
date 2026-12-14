@@ -45,12 +45,12 @@ Sinan Ozdemir 的 O'Reilly Live Online Training《Deep Learning for Modern AI》
 ```mermaid
 xychart-beta
     title "sinanuozdemir/oreilly-pytorch-dl 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-14 52 → 2026-12-13 52（+0）
+2026-11-15 52 → 2026-12-14 52（+0）
 
 
 ---

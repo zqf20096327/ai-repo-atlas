@@ -1,6 +1,6 @@
 # ankurCES/WOPR_TUI_2026
 
-⭐ 18 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/ankurCES/WOPR_TUI_2026) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-07-07 · [GitHub](https://github.com/ankurCES/WOPR_TUI_2026) · 个人维护
 
 **复刻1983年 WarGames WOPR 的冷战模拟终端游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ankurCES/WOPR_TUI_2026 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-14 17 → 2026-12-13 18（+1）
+2026-11-15 17 → 2026-12-14 19（+2）
 
 
 ---

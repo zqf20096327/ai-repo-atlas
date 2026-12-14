@@ -1,6 +1,6 @@
 # thoughtbot/top_secret
 
-⭐ 424 · Ruby · MIT · 推送 2026-05-14 · [GitHub](https://github.com/thoughtbot/top_secret) · [官网](https://thoughtbot.com/blog/top-secret) · 组织维护
+⭐ 425 · Ruby · MIT · 推送 2026-05-14 · [GitHub](https://github.com/thoughtbot/top_secret) · [官网](https://thoughtbot.com/blog/top-secret) · 组织维护
 
 **Ruby 库：发送文本给 LLM 前过滤 PII 并可还原**
 
@@ -46,12 +46,12 @@ Ruby gem，在自由文本发送到外部服务（如聊天机器人、LLM）前
 ```mermaid
 xychart-beta
     title "thoughtbot/top_secret 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 419 --> 425
-    line [420, 421, 422, 421, 423, 424, 424]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 419 --> 426
+    line [420, 421, 422, 421, 423, 424, 425]
 ```
 
-2026-11-14 420 → 2026-12-13 424（+4）
+2026-11-15 420 → 2026-12-14 425（+5）
 
 
 ---

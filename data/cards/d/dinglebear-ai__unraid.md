@@ -1,6 +1,6 @@
 # dinglebear-ai/unraid
 
-⭐ 157 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dinglebear-ai/unraid) · 组织维护
+⭐ 157 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dinglebear-ai/unraid) · 组织维护
 
 **通过 MCP 工具查询与管理 Unraid 服务器的工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dinglebear-ai/unraid 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-14"]
     y-axis "stars" 152 --> 158
     line [153, 154, 155, 156, 157, 157]
 ```
 
-2026-11-14 153 → 2026-12-13 157（+4）
+2026-11-15 153 → 2026-12-14 157（+4）
 
 
 ---

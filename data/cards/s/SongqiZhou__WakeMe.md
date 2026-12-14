@@ -42,6 +42,18 @@ WakeMe 以两阶段漏斗监控网页变化：L1 结构化 diff 门在本地过�
 > L33: |**L2 Intelligence Judge**|OpenAI / Claude / DeepSeek / Ollama (BYOK) or Offline Heuristic evaluates diff vs. your 
 > L65: 1. **🧠 Brain** — auto-detects the **zero-API-key local AI CLIs** you're already logged in to (Claude Code, Codex, G
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SongqiZhou/WakeMe 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-13 7 → 2026-12-14 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5acba246f2ae` · [字段定义](../../DATASET.md)*

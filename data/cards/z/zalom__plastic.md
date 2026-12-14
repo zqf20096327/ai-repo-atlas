@@ -1,6 +1,6 @@
 # zalom/plastic
 
-⭐ 10 · Ruby · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zalom/plastic) · [官网](https://github.com/zalom/plastic) · 个人维护
+⭐ 10 · Ruby · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zalom/plastic) · [官网](https://github.com/zalom/plastic) · 个人维护
 
 **面向 AI agent 的意图驱动工作流记录与编排命令行系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zalom/plastic 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

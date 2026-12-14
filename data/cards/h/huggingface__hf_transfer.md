@@ -1,6 +1,6 @@
 # huggingface/hf_transfer
 
-⭐ 585 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/huggingface/hf_transfer) · 组织维护
+⭐ 586 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/huggingface/hf_transfer) · 组织维护
 
 **加速 Hugging Face Hub 文件传输的 Rust 库，突破 Python 带宽瓶颈**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/hf_transfer 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 583 --> 586
-    line [584, 585]
+    title "huggingface/hf_transfer 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 583 --> 587
+    line [584, 585, 586]
 ```
 
-2026-11-14 584 → 2026-12-13 585（+1）
+2026-11-15 584 → 2026-12-14 586（+2）
 
 
 ---

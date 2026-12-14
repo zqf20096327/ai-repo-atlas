@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/OpenAI-GPT-6.1-Terra-GPT-6-Astra-
 
-⭐ 129 · 推送 2026-11-05 · [GitHub](https://github.com/lidambrunel309-ship-it/OpenAI-GPT-6.1-Terra-GPT-6-Astra-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 127 · 推送 2026-11-05 · [GitHub](https://github.com/lidambrunel309-ship-it/OpenAI-GPT-6.1-Terra-GPT-6-Astra-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡的 ChatGPT 订阅支付攻略（营销内容）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "lidambrunel309-ship-it/OpenAI-GPT-6.1-Terra-GPT-6-Astra- 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    title "lidambrunel309-ship-it/OpenAI-GPT-6.1-Terra-GPT-6-Astra- 星数(近 13 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 50 --> 138
-    line [60, 57, 58, 68, 89, 115, 117, 119, 126, 131, 128, 129]
+    line [60, 57, 58, 68, 89, 115, 117, 119, 126, 131, 128, 129, 127]
 ```
 
-2026-11-14 60 → 2026-12-13 129（+69）
+2026-11-15 60 → 2026-12-14 127（+67）
 
 
 ---

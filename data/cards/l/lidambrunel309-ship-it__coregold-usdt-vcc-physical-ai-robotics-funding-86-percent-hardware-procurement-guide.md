@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide
 
-⭐ 10 · 推送 2026-12-11 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 17 · 推送 2026-12-11 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向机器人/硬件团队的 CoreGold 虚拟卡跨境支付营销指南**
 
@@ -39,6 +39,18 @@
 
 > L2: 标普全球报告显示 2026 物理 AI 与机器人融资占据制造业科技交易总额超 86%，Sunrise Robotics 同期斩获 4,000 万美元 A 轮——深度拆解机器人研发实验室与硬件创业团队怎么用 CoreGold 虚拟卡 
 > L8: 无论是几百人的机器人公司还是高校具身智能实验室，日常采购都横跨线上算力与线下硬件两大块：**线上要长期订阅海外云端物理仿真集群、多模态视觉/语音 API 与 CAD/EDA 工程软件；线下要频繁从北美或欧洲分销商、独立站海淘传感器模
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 18
+    line [10, 17]
+```
+
+2026-12-13 10 → 2026-12-14 17（+7）
 
 
 ---

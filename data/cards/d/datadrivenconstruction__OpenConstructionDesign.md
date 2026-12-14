@@ -1,6 +1,6 @@
 # datadrivenconstruction/OpenConstructionDesign
 
-⭐ 223 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
+⭐ 228 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
 **开源 CAD-BIM 编辑器：AI 与人共用 144 个工具同建模型**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "datadrivenconstruction/OpenConstructionDesign 星数(近 16 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 244
-    line [6, 62, 70, 72, 71, 73, 74, 85, 116, 125, 130, 138, 168, 201, 218, 223]
+    title "datadrivenconstruction/OpenConstructionDesign 星数(近 17 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 250
+    line [6, 62, 70, 72, 71, 73, 74, 85, 116, 125, 130, 138, 168, 201, 218, 223, 228]
 ```
 
-2026-11-25 6 → 2026-12-13 223（+217）
+2026-11-25 6 → 2026-12-14 228（+222）
 
 
 ---

@@ -1,6 +1,6 @@
 # vicfei/awesome-weight-editing
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/vicfei/awesome-weight-editing) · 个人维护 · 中文 README
+⭐ 3 · Python · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/vicfei/awesome-weight-editing) · 个人维护 · 中文 README
 
 **模型权重直接编辑技术的双语策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vicfei/awesome-weight-editing 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

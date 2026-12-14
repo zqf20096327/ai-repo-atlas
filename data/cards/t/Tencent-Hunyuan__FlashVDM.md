@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/FlashVDM
 
-⭐ 341 · Python · NOASSERTION · 推送 2026-03-13 · [GitHub](https://github.com/Tencent-Hunyuan/FlashVDM) · 组织维护 · 中文 README
+⭐ 342 · Python · NOASSERTION · 推送 2026-03-13 · [GitHub](https://github.com/Tencent-Hunyuan/FlashVDM) · 组织维护 · 中文 README
 
 **加速 Vecset 扩散模型 3D 形状生成的通用框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/FlashVDM 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 339 --> 342
-    line [340, 341, 341]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 339 --> 343
+    line [340, 341, 342]
 ```
 
-2026-11-14 340 → 2026-12-13 341（+1）
+2026-11-15 340 → 2026-12-14 342（+2）
 
 
 ---

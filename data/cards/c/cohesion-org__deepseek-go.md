@@ -1,6 +1,6 @@
 # cohesion-org/deepseek-go
 
-⭐ 358 · Go · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cohesion-org/deepseek-go) · 组织维护
+⭐ 359 · Go · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cohesion-org/deepseek-go) · 组织维护
 
 **Go 开发者调用 DeepSeek V4 API 及多家外部推理服务的 SDK**
 
@@ -44,13 +44,13 @@ Go 语言编写的 DeepSeek 平台 API 客户端库：提供类型安全的接�
 
 ```mermaid
 xychart-beta
-    title "cohesion-org/deepseek-go 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 352 --> 359
-    line [353, 354, 355, 356, 357, 356, 357, 358]
+    title "cohesion-org/deepseek-go 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 352 --> 360
+    line [353, 354, 355, 356, 357, 356, 357, 358, 359]
 ```
 
-2026-11-14 353 → 2026-12-13 358（+5）
+2026-11-15 353 → 2026-12-14 359（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # yashrathi-git/portfolioly
 
-⭐ 61 · TypeScript · AGPL-3.0 · 推送 2025-12-17 · [GitHub](https://github.com/yashrathi-git/portfolioly) · [官网](https://portfolioly.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把简历/GitHub/LinkedIn 变成作品集网站的 AI 生成工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

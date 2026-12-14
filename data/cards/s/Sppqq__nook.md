@@ -1,6 +1,6 @@
 # Sppqq/nook
 
-⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Sppqq/nook) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Sppqq/nook) · 个人维护
 
 **自托管 Telegram 服务器管理 AI 助手，可通过对话自我扩展**
 
@@ -46,12 +46,12 @@ Nook 是一个自托管的 Telegram 助手，运行于 Linux 服务器上，用�
 ```mermaid
 xychart-beta
     title "Sppqq/nook 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-14 4 → 2026-12-13 4（+0）
+2026-11-15 4 → 2026-12-14 4（+0）
 
 
 ---

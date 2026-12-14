@@ -1,6 +1,6 @@
 # whitesmell/anthropic-financial-reports
 
-⭐ 4 · 推送 2026-10-28 · [GitHub](https://github.com/whitesmell/anthropic-financial-reports) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI 从业者的 Anthropic 招股书与财报中英文阅读资料集**
 

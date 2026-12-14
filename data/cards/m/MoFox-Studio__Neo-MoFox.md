@@ -1,6 +1,6 @@
 # MoFox-Studio/Neo-MoFox
 
-⭐ 134 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/MoFox-Studio/Neo-MoFox) · 组织维护 · 中文 README
+⭐ 135 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/MoFox-Studio/Neo-MoFox) · 组织维护 · 中文 README
 
 **可插拔的 AI 聊天机器人框架：构建带情感与记忆的数字伙伴**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MoFox-Studio/Neo-MoFox 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-13"]
+    title "MoFox-Studio/Neo-MoFox 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-12-06", "2026-12-13", "2026-12-14"]
     y-axis "stars" 130 --> 136
-    line [131, 132, 133, 134, 135, 134]
+    line [131, 132, 133, 134, 135, 134, 135]
 ```
 
-2026-11-14 131 → 2026-12-13 134（+3）
+2026-11-15 131 → 2026-12-14 135（+4）
 
 
 ---

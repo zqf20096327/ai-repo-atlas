@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abhishek-Aditya-bs/CodeGraph 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    title "Abhishek-Aditya-bs/CodeGraph 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-13", "2026-12-14"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 22]
+    line [22, 23, 22, 22]
 ```
 
-2026-11-14 22 → 2026-12-13 22（+0）
+2026-11-15 22 → 2026-12-14 22（+0）
 
 
 ---

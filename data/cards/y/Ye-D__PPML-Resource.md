@@ -1,10 +1,10 @@
 # Ye-D/PPML-Resource
 
-⭐ 265 · 推送 2026-12-07 · [GitHub](https://github.com/Ye-D/PPML-Resource) · 个人维护
+⭐ 265 · 推送 2026-12-13 · [GitHub](https://github.com/Ye-D/PPML-Resource) · 个人维护
 
-**隐私保护机器学习论文清单（2025 起新维护的列表）**
+**面向隐私保护机器学习研究者的论文与工具策展清单**
 
-以论文列表形式整理隐私保护机器学习（Privacy-Preserving Machine Learning）相关资料，为便于维护，自 2025 年起另起新列表。维护者欢迎社区通过 PR 推荐新增条目，并提供邮箱联系方式。README 内容较简短，未列出具体的分类结构、条目数量或使用方法说明。
+一个聚焦隐私保护机器学习的资料集合：收录 2026 年度 158 篇论文，按 9 个主题（安全推理、联邦学习、差分隐私、隐私泄露等）与 20 个发表 venue（安全、密码学、ML、系统、体系结构会议）双维度组织，提供 CSV 导出与选文标准说明，另设阅读路径板块按研究问题推荐对比阅读，并汇总早期论文、MPC/同态加密软件实现与博客教程。可通过邮件或提交渠道贡献条目。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 隐私保护机器学习领域的论文清单
-- 2025 年起另起新列表便于持续维护
-- 接受社区 PR 推荐新条目
-- 提供联系邮箱供提问
+- 158 篇 2026 年论文按 9 主题与 20 venue 组织，提供 CSV
+- 按研究问题给出建议阅读路径（私有推理、加密训练、隐私审计）
+- 汇总 MPC、同态加密软件与教程等学习资源
 
 ## 适用场景
 
-- 查找隐私保护机器学习方向的论文资料
-- 跟进该领域 2025 年后的新文献
-- 通过 PR 补充推荐相关论文
+- 查找隐私保护机器学习方向的论文阅读切入点
+- 按会议或主题浏览安全推理/联邦学习研究进展
+- 查找 MPC 与同态加密的软件实现和基准
 
 ## 场景标签
 
@@ -37,20 +36,21 @@
 
 ## 证据(README 行号)
 
-> L1: This is the paper list in privacy-preserving machine learning. For ease of maintenance, we start a new list from 202
+> L3: A curated collection of papers and tools for protecting training data, queries and model weights.
+> L9: **158 papers** · **9 topics** · **20 venues** · CSV · Selection criteria
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ye-D/PPML-Resource 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-06", "2026-12-14"]
     y-axis "stars" 263 --> 266
     line [265, 264, 265, 265]
 ```
 
-2026-11-14 265 → 2026-12-13 265（+0）
+2026-11-15 265 → 2026-12-14 265（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6d02f3da0e67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `cce744907670` · [字段定义](../../DATASET.md)*

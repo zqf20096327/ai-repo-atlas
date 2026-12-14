@@ -1,6 +1,6 @@
 # ozanazhuang-eng/deepseek-r1-api-spend-governance
 
-⭐ 128 · 推送 2026-11-10 · [GitHub](https://github.com/ozanazhuang-eng/deepseek-r1-api-spend-governance) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 126 · 推送 2026-11-10 · [GitHub](https://github.com/ozanazhuang-eng/deepseek-r1-api-spend-governance) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟信用卡的 DeepSeek 托管 API 付款指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ozanazhuang-eng/deepseek-r1-api-spend-governance 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 21 --> 141
-    line [31, 36, 40, 43, 52, 67, 89, 114, 116, 118, 125, 131, 128, 128]
+    line [31, 36, 40, 43, 52, 67, 89, 114, 116, 118, 125, 131, 128, 126]
 ```
 
-2026-11-14 31 → 2026-12-13 128（+97）
+2026-11-15 31 → 2026-12-14 126（+95）
 
 
 ---

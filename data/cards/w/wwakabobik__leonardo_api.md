@@ -1,6 +1,6 @@
 # wwakabobik/leonardo_api
 
-⭐ 30 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wwakabobik/leonardo_api) · [官网](https://pypi.org/project/leonardo-api/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wwakabobik/leonardo_api) · [官网](https://pypi.org/project/leonardo-api/) · 个人维护
 
 **Leonardo.ai 图像生成 API 的 Python 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wwakabobik/leonardo_api 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 30（+0）
 
 
 ---

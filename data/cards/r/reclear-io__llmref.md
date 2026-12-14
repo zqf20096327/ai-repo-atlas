@@ -1,6 +1,6 @@
 # reclear-io/llmref
 
-⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/reclear-io/llmref) · [官网](https://llmref.org) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/reclear-io/llmref) · [官网](https://llmref.org) · 组织维护
 
 **给 AI 编码工具提供版本化文档与语义检索的服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reclear-io/llmref 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-10 14 → 2026-12-13 15（+1）
+2026-12-10 14 → 2026-12-14 15（+1）
 
 
 ---

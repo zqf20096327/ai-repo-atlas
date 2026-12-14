@@ -1,6 +1,6 @@
 # lmy0830-commits/Safety-ai-helper
 
-⭐ 54 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lmy0830-commits/Safety-ai-helper) · [官网](https://safety-ai-2026.streamlit.app) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lmy0830-commits/Safety-ai-helper) · [官网](https://safety-ai-2026.streamlit.app) · 组织维护
 
 **韩国职场安全：照片生成危险性评估判定、报告与 TBM 管理**
 
@@ -41,6 +41,18 @@
 > L5: **업종과 작업만 입력하면 관련 법령, 점검 체크리스트, 위험 판정, 엑셀 보고서까지 한 번에 만들어 주는 무료 웹서비스입니다.**
 > L55: |현장을 돌며 항목마다 적합·부적합·해당없음을 고르고, 부적합이면 무엇이 문제인지 메모를 남깁니다|작업 설명과 현장 사진으로 위험을 높음·중간·낮음(상·중·하)으로 판정하고 대책을 알려줍니다|결과를 위험성평
 > L111: |AI|Google Gemini (무료 구간)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lmy0830-commits/Safety-ai-helper 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-13 54 → 2026-12-14 54（+0）
 
 
 ---

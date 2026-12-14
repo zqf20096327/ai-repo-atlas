@@ -1,6 +1,6 @@
 # zejia-lin/BulletServe
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/zejia-lin/BulletServe) · 个人维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/zejia-lin/BulletServe) · 个人维护
 
 **LLM 推理服务系统：同卡时空共享并发 prefill 与 decode**
 
@@ -46,12 +46,12 @@ BulletServe（Bullet）是面向 LLM serving 的系统，通过单设备内 pref
 ```mermaid
 xychart-beta
     title "zejia-lin/BulletServe 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-14 57 → 2026-12-13 57（+0）
+2026-11-15 57 → 2026-12-14 58（+1）
 
 
 ---

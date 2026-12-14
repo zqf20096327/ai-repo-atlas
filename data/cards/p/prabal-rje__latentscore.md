@@ -45,13 +45,13 @@ LatentScore 提供从文本提示生成平静环境音乐的开源程序化音�
 
 ```mermaid
 xychart-beta
-    title "prabal-rje/latentscore 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "prabal-rje/latentscore 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 44 --> 47
-    line [45, 46]
+    line [45, 46, 46]
 ```
 
-2026-11-14 45 → 2026-12-13 46（+1）
+2026-11-15 45 → 2026-12-14 46（+1）
 
 
 ---

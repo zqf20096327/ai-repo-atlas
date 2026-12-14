@@ -1,10 +1,10 @@
 # askimo-ai/askimo
 
-⭐ 633 · Kotlin · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护 · 中文 README
+⭐ 639 · Kotlin · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护
 
-**本地优先的多模型 AI 桌面客户端：聊天、RAG、MCP 与 agent**
+**本地优先的多模型 AI 桌面聊天与工作流客户端**
 
-基于 Compose Multiplatform 的原生桌面应用（macOS/Windows/Linux 安装包），支持聊天、本地 RAG（BM25+向量混合检索）、YAML 定义的多步 Plans 工作流、脚本执行、MCP 工具接入，以及向 Claude Code/Codex/Antigravity 等 agent CLI 委派任务。文件、RAG 索引、会话历史与用量统计均存于本地 SQLite。语音功能支持本地 whisper.cpp 转写与 Piper 朗读。源码构建需 JDK 25+ 与 Git。
+基于 Compose Multiplatform 的桌面 AI 工具：统一接入 OpenAI、Claude、Gemini、Grok、Ollama 及任意 OpenAI 兼容端点；提供本地 RAG（BM25+向量检索）、MCP 工具连接、表单式多步 Plans 工作流、Python/Bash/JS 脚本执行、以及调用 Claude Code/Codex/Antigravity 等 agent CLI 与跨 agent 复用 Skills。数据本地存储于 SQLite，支持离线语音识别与合成。提供 macOS/Windows/Linux 安装包，源码构建需 JDK 25+。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 多模型接入：内置 OpenAI/Claude/Gemini/Grok/Ollama 模板及任意 OpenAI 兼容端点
+- 多模型接入：内置多家服务商模板并支持任意 OpenAI 兼容端点自定义 base URL
 - 本地 RAG：混合 BM25+向量检索，数据不出本机
-- MCP 工具集成与跨 agent 复用的 Skills 定义
-- 本地离线语音转写（whisper.cpp）与朗读（Piper）
+- MCP 工具集成（stdio/HTTP）与 YAML 定义的多步 Plans 工作流
+- 本地 Whisper（whisper.cpp）语音识别与 Piper 语音合成
 
 ## 适用场景
 
-- 在同一桌面客户端中切换多家模型聊天
-- 对本地文件与网页做索引并问答检索
-- 把目标委派给已安装的编码 agent CLI 并流式查看过程
-- 通过表单界面串联多步 AI 工作流并导出文档
+- 在一个桌面应用里切换使用多个云端或本地模型聊天
+- 对本地文件夹建索引后用自然语言检索和问答
+- 把目标委托给 Claude Code 等编码 agent 并流式查看执行过程
+- 用表单串联多步 AI 流水线并导出为 PDF/Word
 
 ## 场景标签
 
-`AI 助手` `RAG` `编码 Agent` `工作流自动化` · 领域:效率与自动化
+`RAG` `工作流自动化` `语音识别` `语音合成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: Askimo - AI toolkit for your workflows.
 > L5:  Chat · Search your files and the web · Run scripts · Build multi-step AI workflows · Execute AI agent skills - all 
-> L89: - **Multi-provider** - OpenAI, Claude, Gemini, Grok, and Ollama built in, plus one-click templates for OpenRouter, 
+> L41: - **One app, every model.** Stop juggling browser tabs. Chat with OpenAI, Claude, Gemini, Grok, a local Ollama mode
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "askimo-ai/askimo 星数(近 21 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 540 --> 641
-    line [548, 549, 551, 552, 559, 564, 576, 581, 586, 592, 593, 599, 604, 610, 615, 619, 620, 621, 622, 628, 633]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 540 --> 648
+    line [549, 551, 552, 559, 564, 576, 581, 586, 592, 593, 599, 604, 610, 615, 619, 620, 621, 622, 628, 633, 639]
 ```
 
-2026-11-14 548 → 2026-12-13 633（+85）
+2026-11-15 549 → 2026-12-14 639（+90）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `934fb4e59046` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `1e120b906e9d` · [字段定义](../../DATASET.md)*

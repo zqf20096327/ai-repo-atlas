@@ -45,13 +45,13 @@ Node.js 实现的命令行 AI agent，通过 12 家 LLM 提供商（OpenAI、Ant
 
 ```mermaid
 xychart-beta
-    title "manu14357/tota-agent 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "manu14357/tota-agent 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-14 12 → 2026-12-13 13（+1）
+2026-11-15 12 → 2026-12-14 13（+1）
 
 
 ---

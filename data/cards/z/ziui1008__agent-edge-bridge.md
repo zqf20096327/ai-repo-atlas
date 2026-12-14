@@ -41,6 +41,18 @@
 > L70: 3. Register the Stdio MCP Server in your agent config (see `mcp-config.example.json`):
 > L125: **零第三方依赖的本地浏览器控制桥**（纯 Node.js 18+ + Edge/Chromium MV3 扩展 + Stdio MCP Server + `edge-ctl` CLI），支持**多个并发 Agent 安全共用同
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ziui1008/agent-edge-bridge 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-13 7 → 2026-12-14 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `94f71fb5071b` · [字段定义](../../DATASET.md)*

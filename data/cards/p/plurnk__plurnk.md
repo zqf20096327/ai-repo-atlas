@@ -1,6 +1,6 @@
 # plurnk/plurnk
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/plurnk/plurnk) · [官网](https://www.npmjs.com/package/@plurnk/plurnk) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/plurnk/plurnk) · [官网](https://www.npmjs.com/package/@plurnk/plurnk) · 个人维护
 
 **给开发者的终端编码 Agent：模型自策上下文与可组合工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "plurnk/plurnk 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-13"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-14 11 → 2026-12-13 14（+3）
+2026-11-15 12 → 2026-12-14 15（+3）
 
 
 ---

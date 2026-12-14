@@ -1,6 +1,6 @@
 # Elfonie/TypePatchLLM
 
-⭐ 6 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
 
 **Ghidra 本地 LLM 类型恢复插件，agent 可经 MCP 查询结构体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -39,6 +39,18 @@
 
 > L5: TypePatch turns stripped binaries into C structs you can inspect in Ghidra or query from your coding agent over MCP.
 > L115: The Ghidra plugin extracts decompiled code, memory accesses and call relationships. The model proposes a JSON patc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Elfonie/TypePatchLLM 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 83
+    line [6, 76]
+```
+
+2026-12-13 6 → 2026-12-14 76（+70）
 
 
 ---

@@ -1,6 +1,6 @@
 # LouseAcclaim/LLM-Context-Token-Compressor
 
-⭐ 65 · 推送 2026-12-11 · [GitHub](https://github.com/LouseAcclaim/LLM-Context-Token-Compressor) · 个人维护
+⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/LouseAcclaim/LLM-Context-Token-Compressor) · 个人维护
 
 **本地 SQLite 上下文压缩插件：降低 AI 编码代理的 token 消耗**
 
@@ -39,6 +39,18 @@
 
 > L11: **LLM-Context-Token-Compressor** is a powerful local SQLite-based compression plugin designed to significantly redu
 > L17: - **Seamless Integration:** Designed to plug directly into your existing AI agent workflows with minimal configurat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LouseAcclaim/LLM-Context-Token-Compressor 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 63 --> 66
+    line [65, 64]
+```
+
+2026-12-13 65 → 2026-12-14 64（-1）
 
 
 ---

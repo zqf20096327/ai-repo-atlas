@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GioiaZheng/msmarco-genqa 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    title "GioiaZheng/msmarco-genqa 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 35 --> 38
+    line [36, 37, 37]
 ```
 
-2026-11-14 35 → 2026-12-13 37（+2）
+2026-11-15 36 → 2026-12-14 37（+1）
 
 
 ---

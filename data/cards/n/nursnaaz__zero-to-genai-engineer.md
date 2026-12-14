@@ -1,6 +1,6 @@
 # nursnaaz/zero-to-genai-engineer
 
-⭐ 26 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/nursnaaz/zero-to-genai-engineer) · [官网](https://nursnaaz.github.io) · 个人维护
+⭐ 27 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/nursnaaz/zero-to-genai-engineer) · [官网](https://nursnaaz.github.io) · 个人维护
 
 **从零到生产级 GenAI 工程师的免费开源课程仓库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nursnaaz/zero-to-genai-engineer 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 20 --> 27
-    line [21, 22, 23, 24, 25, 26, 26]
+    title "nursnaaz/zero-to-genai-engineer 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 21 --> 28
+    line [22, 23, 24, 25, 26, 27]
 ```
 
-2026-11-14 21 → 2026-12-13 26（+5）
+2026-11-15 22 → 2026-12-14 27（+5）
 
 
 ---

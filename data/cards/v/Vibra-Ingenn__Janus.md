@@ -43,6 +43,18 @@
 > L44: - **Finds the models you already have:** Janus's own `models\` folder, LM Studio, Ollama, the Hugging Face cache, a
 > L73: |Base URL|`http://127.0.0.1:8990/v1`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vibra-Ingenn/Janus 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 135 --> 137
+    line [136, 136]
+```
+
+2026-12-13 136 → 2026-12-14 136（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9d2c30443cbd` · [字段定义](../../DATASET.md)*

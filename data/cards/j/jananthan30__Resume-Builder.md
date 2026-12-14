@@ -1,6 +1,6 @@
 # jananthan30/Resume-Builder
 
-⭐ 97 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/jananthan30/Resume-Builder) · 个人维护 · 中文 README
+⭐ 97 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jananthan30/Resume-Builder) · 个人维护 · 中文 README
 
 **面向求职者的简历/求职信生成工具：拒绝编造经历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jananthan30/Resume-Builder 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 94 --> 98
-    line [95, 96, 97]
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 95 --> 98
+    line [96, 97, 97]
 ```
 
-2026-11-14 95 → 2026-12-13 97（+2）
+2026-11-15 96 → 2026-12-14 97（+1）
 
 
 ---

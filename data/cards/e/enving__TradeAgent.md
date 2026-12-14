@@ -1,6 +1,6 @@
 # enving/TradeAgent
 
-⭐ 11 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/enving/TradeAgent) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/enving/TradeAgent) · 个人维护
 
 **面向个人交易者的 AI 算法交易机器人：动量信号+新闻情感分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "enving/TradeAgent 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # symfony/mcp-bundle
 
-⭐ 58 · PHP · MIT · 推送 2026-12-10 · [GitHub](https://github.com/symfony/mcp-bundle) · [官网](https://symfony.com/packages/mcp-bundle) · 组织维护
+⭐ 58 · PHP · MIT · 推送 2026-12-12 · [GitHub](https://github.com/symfony/mcp-bundle) · [官网](https://symfony.com/packages/mcp-bundle) · 组织维护
 
 **Symfony 的 Model Context Protocol 集成 Bundle（服务端+客户端）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "symfony/mcp-bundle 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-05", "2026-12-14"]
     y-axis "stars" 55 --> 59
     line [56, 57, 58, 58]
 ```
 
-2026-11-14 56 → 2026-12-13 58（+2）
+2026-11-15 56 → 2026-12-14 58（+2）
 
 
 ---

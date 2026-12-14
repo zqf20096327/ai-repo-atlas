@@ -1,6 +1,6 @@
 # Frequencyzenrecover/Rust-3D-CAD-MCP-Server
 
-⭐ 66 · 推送 2026-12-11 · [GitHub](https://github.com/Frequencyzenrecover/Rust-3D-CAD-MCP-Server) · 个人维护
+⭐ 65 · 推送 2026-12-11 · [GitHub](https://github.com/Frequencyzenrecover/Rust-3D-CAD-MCP-Server) · 个人维护
 
 **让 AI 编码助手生成与处理 3D CAD 数据的 MCP 服务器**
 
@@ -38,6 +38,18 @@
 
 > L11: **Rust-3D-CAD-MCP-Server** is a lightweight, high-performance 3D modeling CLI server written in Rust. It is specifi
 > L16: - **AI Assistant Friendly:** Purpose-built Model Context Protocol (MCP) server architecture designed for seamless i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Frequencyzenrecover/Rust-3D-CAD-MCP-Server 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 64 --> 67
+    line [66, 65]
+```
+
+2026-12-13 66 → 2026-12-14 65（-1）
 
 
 ---

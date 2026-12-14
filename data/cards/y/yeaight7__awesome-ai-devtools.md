@@ -1,6 +1,6 @@
 # yeaight7/awesome-ai-devtools
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yeaight7/awesome-ai-devtools) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yeaight7/awesome-ai-devtools) · 个人维护
 
 **AI 开发者工具生态地图：收录 388 个工具的策展目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yeaight7/awesome-ai-devtools 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 14 --> 18
-    line [15, 17, 17]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 14 --> 19
+    line [15, 17, 18]
 ```
 
-2026-11-14 15 → 2026-12-13 17（+2）
+2026-11-15 15 → 2026-12-14 18（+3）
 
 
 ---

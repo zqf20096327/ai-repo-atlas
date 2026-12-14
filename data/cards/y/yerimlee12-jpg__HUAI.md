@@ -1,6 +1,6 @@
 # yerimlee12-jpg/HUAI
 
-⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yerimlee12-jpg/HUAI) · [官网](https://imzabot.streamlit.app) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yerimlee12-jpg/HUAI) · [官网](https://imzabot.streamlit.app) · 组织维护
 
 **AI 访谈离职员工并生成交接文档、代答新人提问的服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yerimlee12-jpg/HUAI 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 7 --> 14
-    line [8, 13, 13]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 7 --> 15
+    line [8, 13, 14]
 ```
 
-2026-12-10 8 → 2026-12-13 13（+5）
+2026-12-10 8 → 2026-12-14 14（+6）
 
 
 ---

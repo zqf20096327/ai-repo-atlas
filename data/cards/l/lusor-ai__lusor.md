@@ -1,6 +1,6 @@
 # lusor-ai/lusor
 
-⭐ 390 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
+⭐ 391 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
 
 **让 AI agent 在真实手机应用上执行任务的 API 与 SDK**
 
@@ -45,13 +45,13 @@ Lusor 提供让 AI agent 操作真实 iPhone/Android 应用（自有手机或云
 
 ```mermaid
 xychart-beta
-    title "lusor-ai/lusor 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "lusor-ai/lusor 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 140 --> 435
-    line [164, 297, 411, 390]
+    line [164, 297, 411, 390, 391]
 ```
 
-2026-12-09 164 → 2026-12-13 390（+226）
+2026-12-09 164 → 2026-12-14 391（+227）
 
 
 ---

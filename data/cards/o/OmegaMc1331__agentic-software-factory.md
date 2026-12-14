@@ -1,6 +1,6 @@
 # OmegaMc1331/agentic-software-factory
 
-⭐ 32 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OmegaMc1331/agentic-software-factory) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/OmegaMc1331/agentic-software-factory) · 个人维护
 
 **本地多智能体编码运行时：编排编码 agent 完成规划、审查与集成**
 
@@ -46,12 +46,12 @@ Rust 编写的本地优先多智能体软件工程运行时：用户安装自己
 ```mermaid
 xychart-beta
     title "OmegaMc1331/agentic-software-factory 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-07", "2026-12-14"]
     y-axis "stars" 25 --> 33
     line [26, 27, 28, 29, 30, 32, 32]
 ```
 
-2026-11-14 26 → 2026-12-13 32（+6）
+2026-11-15 26 → 2026-12-14 32（+6）
 
 
 ---

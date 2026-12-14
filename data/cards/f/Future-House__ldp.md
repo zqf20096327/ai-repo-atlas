@@ -1,6 +1,6 @@
 # Future-House/ldp
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Future-House/ldp) · [官网](https://edisonscientific.gitbook.io/edison-cookbook/ldp-language-decision-processes) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Future-House/ldp) · [官网](https://edisonscientific.gitbook.io/edison-cookbook/ldp-language-decision-processes) · 组织维护
 
 **语言智能体模块化框架：可互换组合智能体、环境与优化器**
 
@@ -45,12 +45,12 @@ Future-House 维护的 Python 框架，将语言智能体交互形式化为语�
 ```mermaid
 xychart-beta
     title "Future-House/ldp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-29", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-29", "2026-12-14"]
     y-axis "stars" 138 --> 141
     line [139, 140, 140]
 ```
 
-2026-11-14 139 → 2026-12-13 140（+1）
+2026-11-15 139 → 2026-12-14 140（+1）
 
 
 ---

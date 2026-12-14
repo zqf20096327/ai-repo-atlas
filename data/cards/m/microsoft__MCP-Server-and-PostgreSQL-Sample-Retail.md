@@ -1,6 +1,6 @@
 # microsoft/MCP-Server-and-PostgreSQL-Sample-Retail
 
-⭐ 22 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/MCP-Server-and-PostgreSQL-Sample-Retail) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/MCP-Server-and-PostgreSQL-Sample-Retail) · 组织维护
 
 **微软零售销售 MCP 服务器示例：教开发者构建数据库接入的 MCP 服务**
 
@@ -45,12 +45,12 @@ Microsoft 维护的示例项目，演示如何构建并部署一个 Model Contex
 ```mermaid
 xychart-beta
     title "microsoft/MCP-Server-and-PostgreSQL-Sample-Retail 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-14 22 → 2026-12-13 22（+0）
+2026-11-15 22 → 2026-12-14 22（+0）
 
 
 ---

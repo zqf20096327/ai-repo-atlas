@@ -46,12 +46,12 @@ Python 库形式的 agent 记忆层：逐字存入 SQLite（可换 Postgres/pgve
 ```mermaid
 xychart-beta
     title "saswattulo/NoMem 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-12 11 → 2026-12-13 11（+0）
+2026-12-12 11 → 2026-12-14 11（+0）
 
 
 ---

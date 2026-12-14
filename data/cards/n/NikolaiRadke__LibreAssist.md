@@ -45,12 +45,12 @@ LibreOffice 扩展（.oxt 安装包），将 AI 写作辅助嵌入 Writer 侧边
 ```mermaid
 xychart-beta
     title "NikolaiRadke/LibreAssist 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

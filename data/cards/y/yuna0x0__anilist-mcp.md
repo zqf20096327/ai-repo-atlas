@@ -1,6 +1,6 @@
 # yuna0x0/anilist-mcp
 
-⭐ 90 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/yuna0x0/anilist-mcp) · [官网](https://www.npmjs.com/package/anilist-mcp) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuna0x0/anilist-mcp) · [官网](https://www.npmjs.com/package/anilist-mcp) · 个人维护
 
 **给 LLM 客户端接入 AniList 动漫漫画数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuna0x0/anilist-mcp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
     y-axis "stars" 89 --> 92
     line [91, 90, 90]
 ```
 
-2026-11-14 91 → 2026-12-13 90（-1）
+2026-11-15 91 → 2026-12-14 90（-1）
 
 
 ---

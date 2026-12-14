@@ -1,6 +1,6 @@
 # GautamVhavle/CatGPT-Gateway
 
-⭐ 322 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/GautamVhavle/CatGPT-Gateway) · 个人维护
+⭐ 323 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/GautamVhavle/CatGPT-Gateway) · 个人维护
 
 **把 ChatGPT/Claude 网页账号变成 OpenAI 兼容 API 的网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GautamVhavle/CatGPT-Gateway 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 316 --> 323
-    line [318, 317, 318, 319, 320, 321, 322, 322]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 316 --> 324
+    line [318, 317, 318, 319, 320, 321, 322, 323]
 ```
 
-2026-11-14 318 → 2026-12-13 322（+4）
+2026-11-15 318 → 2026-12-14 323（+5）
 
 
 ---

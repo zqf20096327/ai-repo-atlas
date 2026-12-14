@@ -1,6 +1,6 @@
 # Covai-Labs/JobFoundry
 
-⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Covai-Labs/JobFoundry) · [官网](https://jobfoundry.covai.org/) · 个人维护
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Covai-Labs/JobFoundry) · [官网](https://jobfoundry.covai.org/) · 个人维护
 
 **求职者的本地 AI 求职副手：抓取职位、打分并生成真实定制简历**
 
@@ -41,6 +41,18 @@
 > L5: JobFoundry searches major job boards and captures listings across 42+ ATS platforms and boards as you browse, remove
 > L64: Every job gets a 0–100 fit score with strengths and gap analysis. Works with **free local models via Ollama**, Open
 > L80: Everything runs on your machine. SQLite storage. Zero telemetry. Zero tracking. When using local models via Ollama,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Covai-Labs/JobFoundry 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

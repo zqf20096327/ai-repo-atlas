@@ -1,6 +1,6 @@
 # stjude/MyGPT
 
-⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
+⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
 
 **隐私优先的自托管 RAG 平台：对文献库提问并给出带出处的答案**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "stjude/MyGPT 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 14]
+    title "stjude/MyGPT 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 14, 15]
 ```
 
-2026-12-09 11 → 2026-12-13 14（+3）
+2026-12-09 11 → 2026-12-14 15（+4）
 
 
 ---

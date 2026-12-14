@@ -42,6 +42,18 @@
 > L107: - The programs you want to use, logged in on their subscription plans: `claude` (Claude Code), `codex`, `agy`
 > L27: |One model is confidently wrong about a hard question|`/mad-council`|Claude, Codex and Gemini answer the same quest
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "madlopt/ai_skills_and_commands 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-13 4 → 2026-12-14 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `540af74e1dca` · [字段定义](../../DATASET.md)*

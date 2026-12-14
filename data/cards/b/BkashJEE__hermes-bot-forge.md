@@ -1,6 +1,6 @@
 # BkashJEE/hermes-bot-forge
 
-⭐ 171 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BkashJEE/hermes-bot-forge) · [官网](https://github.com/BkashJEE/hermes-bot-forge) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BkashJEE/hermes-bot-forge) · [官网](https://github.com/BkashJEE/hermes-bot-forge) · 个人维护
 
 **Hermes 插件：一句话让 agent 生成完整可用的 Bot**
 
@@ -45,13 +45,13 @@ Bot Forge 是 Hermes Agent 的插件，用户在聊天中描述任务（如 "mak
 
 ```mermaid
 xychart-beta
-    title "BkashJEE/hermes-bot-forge 星数(近 13 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 145 --> 173
-    line [147, 150, 151, 152, 153, 157, 158, 160, 165, 168, 170, 171, 171]
+    title "BkashJEE/hermes-bot-forge 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 148 --> 174
+    line [150, 151, 152, 153, 157, 158, 160, 165, 168, 170, 171, 172]
 ```
 
-2026-11-14 147 → 2026-12-13 171（+24）
+2026-11-15 150 → 2026-12-14 172（+22）
 
 
 ---

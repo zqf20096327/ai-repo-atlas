@@ -45,13 +45,13 @@ FastPlaid 是用 Rust 编写、通过 PyO3 提供 Python 接口的多向量（pe
 
 ```mermaid
 xychart-beta
-    title "lightonai/fast-plaid 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 284 --> 288
-    line [285, 286, 287, 287]
+    title "lightonai/fast-plaid 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 285 --> 288
+    line [286, 287, 287]
 ```
 
-2026-11-14 285 → 2026-12-13 287（+2）
+2026-11-15 286 → 2026-12-14 287（+1）
 
 
 ---

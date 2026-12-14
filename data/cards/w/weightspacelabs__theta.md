@@ -1,6 +1,6 @@
 # weightspacelabs/theta
 
-⭐ 684 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/weightspacelabs/theta) · [官网](weightspacelabs.ai/theta) · 组织维护
+⭐ 716 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/weightspacelabs/theta) · [官网](weightspacelabs.ai/theta) · 组织维护
 
 **为研究者编码神经网络权重到潜空间的基础模型库**
 
@@ -45,13 +45,13 @@ Theta 是权重空间学习基础模型：将 PyTorch 模型权重编码进可�
 
 ```mermaid
 xychart-beta
-    title "weightspacelabs/theta 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 479 --> 702
-    line [497, 625, 684]
+    title "weightspacelabs/theta 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 476 --> 737
+    line [497, 625, 684, 716]
 ```
 
-2026-12-10 497 → 2026-12-13 684（+187）
+2026-12-10 497 → 2026-12-14 716（+219）
 
 
 ---

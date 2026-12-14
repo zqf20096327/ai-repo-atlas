@@ -1,6 +1,6 @@
 # idanmoradarthas/DataScienceUtils
 
-⭐ 37 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/idanmoradarthas/DataScienceUtils) · [官网](https://datascienceutils.readthedocs.io/en/latest/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/idanmoradarthas/DataScienceUtils) · [官网](https://datascienceutils.readthedocs.io/en/latest/) · 个人维护
 
 **为数据科学项目提供 Scikit-Learn/Matplotlib 扩展方法的 Python 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "idanmoradarthas/DataScienceUtils 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-14 37 → 2026-12-13 37（+0）
+2026-11-15 37 → 2026-12-14 37（+0）
 
 
 ---

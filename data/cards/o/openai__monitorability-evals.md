@@ -1,6 +1,6 @@
 # openai/monitorability-evals
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/openai/monitorability-evals) · 组织维护
+⭐ 113 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/openai/monitorability-evals) · 组织维护
 
 **Monitoring Monitorability 论文的公开评测数据集**
 
@@ -45,12 +45,12 @@ OpenAI 发布的监测能力评测数据集，对应 Monitoring Monitorability �
 ```mermaid
 xychart-beta
     title "openai/monitorability-evals 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 109 --> 113
-    line [110, 111, 112, 112]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 109 --> 114
+    line [110, 111, 112, 113]
 ```
 
-2026-11-14 110 → 2026-12-13 112（+2）
+2026-11-15 110 → 2026-12-14 113（+3）
 
 
 ---

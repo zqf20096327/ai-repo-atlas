@@ -1,6 +1,6 @@
 # ly9098-prog/MemoGrad
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ly9098-prog/MemoGrad) · [官网](https://xzshub.top) · 个人维护 · 中文 README
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ly9098-prog/MemoGrad) · [官网](https://xzshub.top) · 个人维护 · 中文 README
 
 **408 考研刷题平台：题库、错题复盘与间隔复习**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ly9098-prog/MemoGrad 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-13"]
+    title "ly9098-prog/MemoGrad 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-13", "2026-12-14"]
     y-axis "stars" 67 --> 76
-    line [68, 70, 72, 73, 74, 75, 74]
+    line [68, 70, 72, 73, 74, 75, 74, 74]
 ```
 
-2026-11-21 68 → 2026-12-13 74（+6）
+2026-11-21 68 → 2026-12-14 74（+6）
 
 
 ---

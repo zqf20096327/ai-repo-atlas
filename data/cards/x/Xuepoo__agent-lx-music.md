@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xuepoo/agent-lx-music 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-13"]
+    title "Xuepoo/agent-lx-music 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-13", "2026-12-14"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-07 10 → 2026-12-13 11（+1）
+2026-12-07 10 → 2026-12-14 11（+1）
 
 
 ---

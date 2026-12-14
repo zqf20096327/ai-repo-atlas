@@ -1,6 +1,6 @@
 # baranskyi/interrogation-partner
 
-⭐ 20 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/baranskyi/interrogation-partner) · 个人维护
+⭐ 21 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/baranskyi/interrogation-partner) · 个人维护
 
 **对自我决策做苏格拉底式盘问的 Claude Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baranskyi/interrogation-partner 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-14 18 → 2026-12-13 20（+2）
+2026-11-15 18 → 2026-12-14 21（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mikiships/agentmd
 
-⭐ 13 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/mikiships/agentmd) · [官网](https://pypi.org/project/agentmd-gen/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/mikiships/agentmd) · [官网](https://pypi.org/project/agentmd-gen/) · 个人维护
 
 **从代码库生成 AI 编程助手的上下文文件并评分**
 
@@ -45,12 +45,12 @@ Python CLI 工具，扫描 Python/Swift/Rust/Go/TypeScript 等代码库，生成
 ```mermaid
 xychart-beta
     title "mikiships/agentmd 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-07", "2026-12-14"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    line [12, 13, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 13（+1）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

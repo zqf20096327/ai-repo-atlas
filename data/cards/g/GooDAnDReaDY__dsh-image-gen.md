@@ -1,6 +1,6 @@
 # GooDAnDReaDY/dsh-image-gen
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GooDAnDReaDY/dsh-image-gen) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/GooDAnDReaDY/dsh-image-gen) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的图像生成与视觉处理插件套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GooDAnDReaDY/dsh-image-gen 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-12-13"]
+    title "GooDAnDReaDY/dsh-image-gen 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-12-13", "2026-12-14"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-11-14 14 → 2026-12-13 17（+3）
+2026-11-15 14 → 2026-12-14 17（+3）
 
 
 ---

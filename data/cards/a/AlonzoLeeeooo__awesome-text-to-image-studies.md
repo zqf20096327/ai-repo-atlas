@@ -1,6 +1,6 @@
 # AlonzoLeeeooo/awesome-text-to-image-studies
 
-⭐ 764 · TeX · MIT · 推送 2026-11-20 · [GitHub](https://github.com/AlonzoLeeeooo/awesome-text-to-image-studies) · 个人维护
+⭐ 763 · TeX · MIT · 推送 2026-11-20 · [GitHub](https://github.com/AlonzoLeeeooo/awesome-text-to-image-studies) · 个人维护
 
 **为研究者汇总文生图论文与资源的清单仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlonzoLeeeooo/awesome-text-to-image-studies 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 763 --> 765
-    line [764, 764]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 762 --> 765
+    line [764, 763]
 ```
 
-2026-11-14 764 → 2026-12-13 764（+0）
+2026-11-15 764 → 2026-12-14 763（-1）
 
 
 ---

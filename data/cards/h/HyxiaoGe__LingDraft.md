@@ -1,6 +1,6 @@
 # HyxiaoGe/LingDraft
 
-⭐ 12 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HyxiaoGe/LingDraft) · [官网](https://lingdraft.seanfield.org) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HyxiaoGe/LingDraft) · [官网](https://lingdraft.seanfield.org) · 个人维护 · 中文 README
 
 **面向用户的 AI 对话 agent：搜索、读文件、标来源、写成文档出版本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HyxiaoGe/LingDraft 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-14"]
     y-axis "stars" 10 --> 23
-    line [21, 22, 21, 18, 11, 12, 12]
+    line [21, 22, 21, 18, 11, 12, 13]
 ```
 
-2026-11-14 21 → 2026-12-13 12（-9）
+2026-11-15 21 → 2026-12-14 13（-8）
 
 
 ---

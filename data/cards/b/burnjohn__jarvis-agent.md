@@ -1,6 +1,6 @@
 # burnjohn/jarvis-agent
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/burnjohn/jarvis-agent) · [官网](https://burnjohn.github.io/jarvis-agent/en/) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/burnjohn/jarvis-agent) · [官网](https://burnjohn.github.io/jarvis-agent/en/) · 个人维护
 
 **跑在 Claude Code 订阅上的自托管开发 agent：聊天任务到草稿 PR**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "burnjohn/jarvis-agent 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-14"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-07 17 → 2026-12-13 18（+1）
+2026-12-07 17 → 2026-12-14 18（+1）
 
 
 ---

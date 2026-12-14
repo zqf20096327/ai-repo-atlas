@@ -1,6 +1,6 @@
 # shan-eda/eda-flow-agent
 
-⭐ 3 · Python · 推送 2026-12-11 · [GitHub](https://github.com/shan-eda/eda-flow-agent) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-13 · [GitHub](https://github.com/shan-eda/eda-flow-agent) · 个人维护 · 中文 README
 
 **让 AI 客户端直连嘉立创EDA CLI 完成画板全流程的 Skill**
 
@@ -40,6 +40,18 @@
 > L5: > **一句话让你的 AI 配好全流程画板 Skill**：直连 **嘉立创 EDA 专业版桌面客户端（V4.1.60+）官方内置原生 CLI（`lceda-pro.exe`）**，**零第三方扩展、零 MCP、零 Node.js 
 > L6: > 适配 **Codex / Claude Code / Antigravity / Cursor** 等支持 `SKILL.md` 的 AI 客户端。
 > L28: 2. **三份工作目录活文档驱动**：开画前在项目根部沉淀并全程维护 `DESIGN.md`（顶层白话确认摘要 + 工程详细设计与 PCB 前置策略）、`BOM.csv`（真实查件与参考报价，严禁编造料号或假价格）、`CHECKL
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shan-eda/eda-flow-agent 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # praxis-proxy/policy
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
 
 **面向代理流量的 Rust 策略引擎：鉴权、数据管控与审计**
 
@@ -45,12 +45,12 @@ Praxis Policy Engine 是一个类型化、分阶段的插件运行时与策略�
 ```mermaid
 xychart-beta
     title "praxis-proxy/policy 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-14"]
     y-axis "stars" 22 --> 27
     line [23, 24, 25, 26, 26]
 ```
 
-2026-11-14 23 → 2026-12-13 26（+3）
+2026-11-15 23 → 2026-12-14 26（+3）
 
 
 ---

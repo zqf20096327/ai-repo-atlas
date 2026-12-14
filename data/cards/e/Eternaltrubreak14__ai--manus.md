@@ -44,13 +44,13 @@ README 以功能介绍为主描述一个名为 Manus 的自主 AI Agent：接受
 
 ```mermaid
 xychart-beta
-    title "Eternaltrubreak14/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 11 --> 221
-    line [204, 131, 28, 28]
+    title "Eternaltrubreak14/ai--manus 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 18 --> 141
+    line [131, 28, 28]
 ```
 
-2026-11-14 204 → 2026-12-13 28（-176）
+2026-11-15 131 → 2026-12-14 28（-103）
 
 
 ---

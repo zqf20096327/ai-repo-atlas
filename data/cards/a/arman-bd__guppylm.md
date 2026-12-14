@@ -1,6 +1,6 @@
 # arman-bd/guppylm
 
-⭐ 4,138 · Python · 推送 2026-12-09 · [GitHub](https://github.com/arman-bd/guppylm) · [官网](https://arman-bd.github.io/guppylm/) · 个人维护
+⭐ 4,140 · Python · 推送 2026-12-09 · [GitHub](https://github.com/arman-bd/guppylm) · [官网](https://arman-bd.github.io/guppylm/) · 个人维护
 
 **9M 参数小鱼角色玩具语言模型，教学从零训练全流程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arman-bd/guppylm 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 4115 --> 4140
-    line [4117, 4122, 4138]
+    title "arman-bd/guppylm 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4115 --> 4142
+    line [4117, 4122, 4138, 4140]
 ```
 
-2026-12-10 4,117 → 2026-12-13 4,138（+21）
+2026-12-10 4,117 → 2026-12-14 4,140（+23）
 
 
 ---

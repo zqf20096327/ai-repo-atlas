@@ -1,6 +1,6 @@
 # amiriguesss/new-ai-checker
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/amiriguesss/new-ai-checker) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/amiriguesss/new-ai-checker) · 个人维护
 
 **面向 AI 从业者：5 分钟轮询各大实验室博客，推送新模型发布到 Telegram**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amiriguesss/new-ai-checker 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-13"]
-    y-axis "stars" 12 --> 15
-    line [13, 14]
+    title "amiriguesss/new-ai-checker 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 16]
 ```
 
-2026-11-29 13 → 2026-12-13 14（+1）
+2026-11-29 13 → 2026-12-14 16（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # prompt-security/ps-fuzz
 
-⭐ 723 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/prompt-security/ps-fuzz) · [官网](https://www.prompt.security/fuzzer) · 组织维护
+⭐ 722 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/prompt-security/ps-fuzz) · [官网](https://www.prompt.security/fuzzer) · 组织维护
 
 **测试与加固 GenAI 应用系统提示词安全的开源模糊测试工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "prompt-security/ps-fuzz 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13"]
+    title "prompt-security/ps-fuzz 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-14"]
     y-axis "stars" 718 --> 724
-    line [719, 720, 719, 720, 721, 722, 723, 722, 723, 723]
+    line [720, 719, 720, 721, 722, 723, 722, 723, 722]
 ```
 
-2026-11-14 719 → 2026-12-13 723（+4）
+2026-11-15 720 → 2026-12-14 722（+2）
 
 
 ---

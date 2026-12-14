@@ -1,10 +1,10 @@
 # beautifulrem/forge-neo-remi
 
-⭐ 3,367 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
+⭐ 3,545 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
 
-**面向图像生成用户的 React 界面 AI 绘图工作台**
+**基于 Forge Neo 的 React 界面 AI 图像生成工作台**
 
-Forge Neo 的下游分支，保留其生成引擎、模型目录与 /sdapi/v1 接口，以 FastAPI 服务加 React 前端替换 Gradio 界面。任务经磁盘队列持久化，重启后保留历史与待处理作业。支持 Anima、Qwen-Image、FLUX 系列、SD3.5 等模型族，提供队列编排、Recipes、Linear Pipelines、画廊整理与 img2img 编辑器。扩展需迁移到 remi.ui v1 API，仅 Gradio 界面的第三方扩展在移植前不可加载。AGPL-3.0 许可，网络服务需公开源码。
+Forge Neo 的下游分支，保留其生成引擎、模型目录、设置与 /sdapi/v1 API，用 FastAPI 服务与 React 前端替换 Gradio 界面。任务经磁盘队列持久化，重启后历史与待处理任务保留。支持 Anima、Qwen-Image、FLUX、SD3.5 等模型家族，内置队列、管线、图库、img2img 编辑器、ControlNet 等扩展与 REST/WebSocket API。依赖 Git、Python 3.13、Node.js 构建，需 NVIDIA GPU 或 Apple Silicon，AMD 走 ROCm Docker 镜像；第三方 Gradio 扩展需移植后才能加载。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ Forge Neo 的下游分支，保留其生成引擎、模型目录与 /sdapi/v1 �
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 磁盘持久化任务队列，重启后历史与作业保留
-- 支持 Anima、Qwen-Image、FLUX、SD3.5 等多模型族及 GGUF/FP8 格式
-- REST /api/v2 与 WebSocket API，版本化扩展 API（remi.ui v1）
-- Apple Silicon MPS 支持，AMD GPU 经 ROCm Docker 镜像运行
+- React + FastAPI 替代 Gradio，任务队列落盘，重启不丢
+- 支持 Anima、Qwen-Image、FLUX、SD 系列等 DiT 模型家族
+- Linear Pipelines 串联提示上采样、生成、精修与收尾
+- REST /api/v2 与 WebSocket API，版本化扩展 API 与内置 ADetailer/ControlNet 扩展
 
 ## 适用场景
 
-- 本地运行 DiT 模型批量生成图像并管理作业队列
-- 用 ControlNet、ADetailer 等内置扩展做图生图编辑
-- 通过 /sdapi/v1 或 /api/v2 接口集成到自有流程
+- 在本地 GPU 上运行 Anima、FLUX、Qwen-Image 等模型生成图片
+- 用队列和管线批量管理与串联图像生成任务
+- 通过 /sdapi/v1 兼容 API 接入现有自动化流程
+- 在 Apple Silicon Mac 上以 MPS 运行图像生成
 
 ## 场景标签
 
@@ -44,14 +45,14 @@ Forge Neo 的下游分支，保留其生成引擎、模型目录与 /sdapi/v1 �
 
 ```mermaid
 xychart-beta
-    title "beautifulrem/forge-neo-remi 星数(近 13 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 448 --> 3632
-    line [713, 1050, 1242, 1538, 1876, 2064, 2096, 2418, 2599, 2806, 3090, 3100, 3367]
+    title "beautifulrem/forge-neo-remi 星数(近 14 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 430 --> 3828
+    line [713, 1050, 1242, 1538, 1876, 2064, 2096, 2418, 2599, 2806, 3090, 3100, 3367, 3545]
 ```
 
-2026-11-28 713 → 2026-12-13 3,367（+2,654）
+2026-11-28 713 → 2026-12-14 3,545（+2,832）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `aeafc039e34a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `518dff9397da` · [字段定义](../../DATASET.md)*

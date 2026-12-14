@@ -1,6 +1,6 @@
 # M507/AI-SOC-Agent
 
-⭐ 67 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/M507/AI-SOC-Agent) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/M507/AI-SOC-Agent) · 个人维护
 
 **面向 SOC 团队的安全调查 AI 平台，经 MCP 暴露工具**
 
@@ -46,13 +46,13 @@ SamiGPT 是一个安全调查与事件响应平台，作为 MCP 服务器将案�
 
 ```mermaid
 xychart-beta
-    title "M507/AI-SOC-Agent 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 54 --> 68
-    line [55, 56, 57, 67]
+    title "M507/AI-SOC-Agent 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 53 --> 77
+    line [55, 56, 57, 67, 75]
 ```
 
-2026-11-14 55 → 2026-12-13 67（+12）
+2026-11-15 55 → 2026-12-14 75（+20）
 
 
 ---

@@ -1,6 +1,6 @@
 # banbanzhige/zeqi
 
-⭐ 248 · Java · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
+⭐ 254 · Java · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
 
 **普通人的本地 AI 求职工作台：聚合招聘平台并背调选岗**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "banbanzhige/zeqi 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 13 --> 269
-    line [34, 231, 242, 248]
+    title "banbanzhige/zeqi 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 12 --> 276
+    line [34, 231, 242, 248, 254]
 ```
 
-2026-12-09 34 → 2026-12-13 248（+214）
+2026-12-09 34 → 2026-12-14 254（+220）
 
 
 ---

@@ -1,6 +1,6 @@
 # instructa/browser-echo
 
-⭐ 321 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/instructa/browser-echo) · 个人维护
+⭐ 321 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/instructa/browser-echo) · 个人维护
 
 **把浏览器控制台日志流式传到终端，供 AI 编码助手读取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "instructa/browser-echo 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-05", "2026-12-14"]
     y-axis "stars" 319 --> 322
     line [321, 320, 321, 321]
 ```
 
-2026-11-14 321 → 2026-12-13 321（+0）
+2026-11-15 321 → 2026-12-14 321（+0）
 
 
 ---

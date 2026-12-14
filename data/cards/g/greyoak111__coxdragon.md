@@ -1,6 +1,6 @@
 # greyoak111/coxdragon
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/greyoak111/coxdragon) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 Android 应用内运行官方 Codex app-server 的图形工作台**
 
@@ -11,7 +11,7 @@ coxdragon 将 OpenAI 官方发布的 codex-app-server 下载到 Android 应用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | Apache-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # groundgrounder/Hortus
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/groundgrounder/Hortus) · [官网](https://groundgrounder.github.io/Hortus/) · 个人维护 · 中文 README
+⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/groundgrounder/Hortus) · [官网](https://groundgrounder.github.io/Hortus/) · 个人维护 · 中文 README
 
 **面向 AI agent 的原生 macOS Markdown 知识库阅读器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "groundgrounder/Hortus 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 5 --> 18
-    line [6, 7, 8, 9, 12, 15, 16, 17, 17]
+    line [6, 7, 8, 9, 12, 15, 16, 17, 16]
 ```
 
-2026-11-22 6 → 2026-12-13 17（+11）
+2026-11-22 6 → 2026-12-14 16（+10）
 
 
 ---

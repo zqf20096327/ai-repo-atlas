@@ -1,10 +1,10 @@
 # gogoymh/ontology-anything
 
-⭐ 133 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
+⭐ 407 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
 
-**把任意数据转成带溯源本体/知识图谱的无状态 Rust 引擎**
+**把文本、文档、图像、音视频转成带出处的本体/知识图谱的 Rust 引擎**
 
-一个无状态 Rust 微服务/CLI：把文本、PDF、Office、HWP、EPUB、聊天导出、代码、日历、图片、音视频统一抽取为 schema 约束的实体与关系，每条事实带字符偏移、页码、时间戳等溯源。Rust 解析器零模型调用处理表格与声明句，模型产出的事实须经引用核验，未通过进入 held。支持 HTTP/gRPC 服务、同步与异步 Job API、17 条内置策略管线可替换、多种图格式输出（property_graph/json_ld/neo4j_csv 等）。
+一个无状态的 Rust CLI 与微服务：将文本、PDF、Office、HWP、图像、音频、视频等输入解析为 schema 约束的实体与关系，每条事实附出处（字符偏移、页码、时间戳等）。Rust 解析器与符号通道对表格和简单陈述句零模型调用即可抽取；模型产出的事实须经 Rust 证据校验，未通过者落入 held 并附原因。输出格式可切换（property_graph、json-ld、neo4j_csv、mermaid、MCP store 等），AI 后端可换，支持 HTTP/gRPC 服务模式，并安装为 Agent Skills 供各类编码 agent 调用。
 
 ## 筛选速览
 
@@ -20,27 +20,40 @@
 
 ## 能力要点
 
-- 多模态输入统一走一个 HTTP/gRPC 端点，magic-byte 路由预处理
-- 每条实体/关系保留来源溯源（页、slide、单元格、时间戳等）
-- Rust 符号校验核验模型事实，未证实条目进 held 并给原因
-- 算法与输出格式均可一个 flag 替换，支持 17 条内置管线
+- 每种模态的每条事实都带出处定位（页码、单元格、帧索引、时间戳）
+- 证据校验通过的事实才输出，未通过者落入 held 并附原因
+- 17 条内置抽取管线可一键切换，也支持自写算法文件接入
+- 输入文件经 magic-byte 检测路由到 Rust 原生预处理器
 
 ## 适用场景
 
-- 把散落的文档/录音/视频整合进可查询的知识图谱
-- 为 RAG 提供带出处的结构化上下文
-- 作为 agent 的长期记忆存储并经 MCP 供其读取
+- 把散落在文档、聊天记录、音视频里的信息汇入统一知识图谱
+- 为 RAG 与 agent 长期记忆提供带引用来源的结构化上下文
+- 批量抽取目录下的混合文件并保留逐条出处
+- 用自有 schema 约束抽取结果并做证据校验
 
 ## 场景标签
 
-`知识图谱` `文档解析` `Agent 记忆` · 领域:Agent 开发
+`知识图谱` `文档解析` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L33: An ontology gives a domain one shared model: what kinds of things exist, how they relate, and which rules they foll
-> L39: |**One endpoint for documents and media**|Upload text, PDF, Word, PowerPoint, Excel, Hancom HWP and HWPX, OpenDocum
-> L42: |**Proof before output**|Rust parsers and a schema-compiled symbolic pass handle tables and plain declarative sente
+> L7: Text, documents, images, audio, and video become schema-grounded entities and relations,
+> L55: |**Proof before output**|Rust parsers and a schema-compiled symbolic pass handle tables and plain declarative sente
+> L61: |**No model lock-in**|Swap AI backends with `ModelProvider` (OpenRouter included, with native `decide()` logprob sc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gogoymh/ontology-anything 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 106 --> 434
+    line [133, 407]
+```
+
+2026-12-13 133 → 2026-12-14 407（+274）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `66601e774806` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f923a348a5a5` · [字段定义](../../DATASET.md)*

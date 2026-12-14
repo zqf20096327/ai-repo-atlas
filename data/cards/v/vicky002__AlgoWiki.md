@@ -39,6 +39,18 @@
 > L3:  Building Knowledge Repositories
 > L21: * All about Competitive-Programming
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vicky002/AlgoWiki 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4226 --> 4228
+    line [4227, 4227]
+```
+
+2026-12-13 4,227 → 2026-12-14 4,227（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `774d92263cf6` · [字段定义](../../DATASET.md)*

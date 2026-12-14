@@ -1,6 +1,6 @@
 # CassiopeiaCode/CosyRedactGateway
 
-⭐ 110 · JavaScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/CassiopeiaCode/CosyRedactGateway) · 个人维护 · 中文 README
+⭐ 110 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/CassiopeiaCode/CosyRedactGateway) · 个人维护 · 中文 README
 
 **为程序员在 LLM 调用前脱敏凭据的网关**
 
@@ -45,12 +45,12 @@ Cosy 是一个面向程序员的 LLM 凭据脱敏网关：请求转发到 OpenAI
 ```mermaid
 xychart-beta
     title "CassiopeiaCode/CosyRedactGateway 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06", "2026-12-14"]
     y-axis "stars" 106 --> 111
     line [107, 108, 109, 110, 110]
 ```
 
-2026-11-14 107 → 2026-12-13 110（+3）
+2026-11-15 107 → 2026-12-14 110（+3）
 
 
 ---

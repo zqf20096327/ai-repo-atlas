@@ -1,6 +1,6 @@
 # lucidrains/simple-hierarchical-transformer
 
-⭐ 231 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/lucidrains/simple-hierarchical-transformer) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/lucidrains/simple-hierarchical-transformer) · 个人维护
 
 **在 GPT 中引入多层级预测编码的 Transformer 实验库**
 
@@ -46,12 +46,12 @@ lucidrains 的研究实验项目：在自回归 Transformer 中诱导多个分�
 ```mermaid
 xychart-beta
     title "lucidrains/simple-hierarchical-transformer 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
     y-axis "stars" 229 --> 232
-    line [230, 231, 231]
+    line [230, 231, 230]
 ```
 
-2026-11-14 230 → 2026-12-13 231（+1）
+2026-11-15 230 → 2026-12-14 230（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "luyilong2015/open-webui-pipeline-for-ragflow 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    title "luyilong2015/open-webui-pipeline-for-ragflow 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-13", "2026-12-14"]
     y-axis "stars" 175 --> 180
-    line [176, 178, 179]
+    line [176, 178, 179, 179]
 ```
 
-2026-11-14 176 → 2026-12-13 179（+3）
+2026-11-15 176 → 2026-12-14 179（+3）
 
 
 ---

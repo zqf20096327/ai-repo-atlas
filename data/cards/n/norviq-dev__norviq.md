@@ -1,6 +1,6 @@
 # norviq-dev/norviq
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/norviq-dev/norviq) · [官网](https://norviq.dev) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/norviq-dev/norviq) · [官网](https://norviq.dev) · 组织维护
 
 **Kubernetes 上 LLM agent 工具调用的运行时策略执行点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "norviq-dev/norviq 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-14 27 → 2026-12-13 28（+1）
+2026-11-15 27 → 2026-12-14 29（+2）
 
 
 ---

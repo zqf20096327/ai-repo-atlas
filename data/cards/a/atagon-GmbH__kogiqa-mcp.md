@@ -1,6 +1,6 @@
 # atagon-GmbH/kogiqa-mcp
 
-⭐ 86 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/atagon-GmbH/kogiqa-mcp) · [官网](https://www.npmjs.com/package/kogiqa-mcp) · 组织维护
+⭐ 87 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/atagon-GmbH/kogiqa-mcp) · [官网](https://www.npmjs.com/package/kogiqa-mcp) · 组织维护
 
 **给编程 agent 提供浏览器控制能力的 MCP 服务器**
 
@@ -47,12 +47,12 @@ kogiQA MCP 服务器通过 MCP 协议为编码 agent 提供浏览器操作能力
 ```mermaid
 xychart-beta
     title "atagon-GmbH/kogiqa-mcp 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-12-14"]
     y-axis "stars" 85 --> 89
-    line [88, 87, 86, 86]
+    line [88, 87, 86, 87]
 ```
 
-2026-11-14 88 → 2026-12-13 86（-2）
+2026-11-15 88 → 2026-12-14 87（-1）
 
 
 ---

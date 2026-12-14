@@ -1,6 +1,6 @@
 # RandalSchwartz/dart-sdk-skills
 
-⭐ 37 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RandalSchwartz/dart-sdk-skills) · 个人维护
+⭐ 39 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RandalSchwartz/dart-sdk-skills) · 个人维护
 
 **为 AI 编码代理提供 Dart/Flutter SDK 版本与迁移知识技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RandalSchwartz/dart-sdk-skills 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 34 --> 38
-    line [35, 37]
+    title "RandalSchwartz/dart-sdk-skills 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 34 --> 40
+    line [35, 37, 39]
 ```
 
-2026-11-14 35 → 2026-12-13 37（+2）
+2026-11-15 35 → 2026-12-14 39（+4）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ege-erdogan/awesome-weight-space-learning 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "ege-erdogan/awesome-weight-space-learning 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-14 43 → 2026-12-13 44（+1）
+2026-11-15 44 → 2026-12-14 44（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "georgeguimaraes/awesome-ml-gen-ai-elixir 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 296 --> 300
-    line [297, 298, 299, 298, 298]
+    title "georgeguimaraes/awesome-ml-gen-ai-elixir 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 297 --> 300
+    line [298, 299, 298, 298]
 ```
 
-2026-11-14 297 → 2026-12-13 298（+1）
+2026-11-15 298 → 2026-12-14 298（+0）
 
 
 ---

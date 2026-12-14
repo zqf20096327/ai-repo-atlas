@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YoKONCy/Touhou-Isekai-Izakaya 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-10", "2026-12-13"]
+    title "YoKONCy/Touhou-Isekai-Izakaya 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
     y-axis "stars" 51 --> 55
-    line [53, 54, 52, 52]
+    line [54, 52, 52]
 ```
 
-2026-11-14 53 → 2026-12-13 52（-1）
+2026-11-15 54 → 2026-12-14 52（-2）
 
 
 ---

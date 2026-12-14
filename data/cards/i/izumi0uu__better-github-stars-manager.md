@@ -1,6 +1,6 @@
 # izumi0uu/better-github-stars-manager
 
-⭐ 273 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
+⭐ 272 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
 
 **GitHub Stars 页面内的标签笔记筛选管理扩展**
 
@@ -46,13 +46,13 @@ Chrome MV3 浏览器扩展，挂载在 GitHub Stars 页面，提供搜索（仓�
 
 ```mermaid
 xychart-beta
-    title "izumi0uu/better-github-stars-manager 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
+    title "izumi0uu/better-github-stars-manager 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 253 --> 274
-    line [254, 255, 258, 259, 260, 261, 262, 264, 265, 267, 273]
+    line [254, 255, 258, 259, 260, 261, 262, 264, 265, 267, 273, 272]
 ```
 
-2026-11-14 254 → 2026-12-13 273（+19）
+2026-11-15 254 → 2026-12-14 272（+18）
 
 
 ---

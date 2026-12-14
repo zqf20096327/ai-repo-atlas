@@ -1,6 +1,6 @@
 # anthony-chaudhary/fak
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
+⭐ 51 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
 
 **零 Python 依赖的本地推理运行时：在自己硬件上运行模型并开放 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthony-chaudhary/fak 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 50, 51, 51]
+    title "anthony-chaudhary/fak 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51, 50, 51, 51]
 ```
 
-2026-11-14 48 → 2026-12-13 51（+3）
+2026-11-15 49 → 2026-12-14 51（+2）
 
 
 ---

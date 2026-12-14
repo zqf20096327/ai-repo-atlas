@@ -2,9 +2,9 @@
 
 ⭐ 261 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
 
-**让 AI 客户端通过 MCP 调用完整 Zabbix API 的服务端**
+**给运维团队用的 Zabbix API 全量 MCP 服务器**
 
-由 initMAX 维护的 MCP 服务器，将 Zabbix API 封装为 256 个工具（241 个 API 覆盖工具 + 15 个扩展工具），供 ChatGPT、Claude、VS Code、Codex、JetBrains 等 MCP 客户端通过网络调用，覆盖主机查询、问题确认、模板管理等操作。支持 Zabbix 5.0–8.0 多实例、OAuth 2.1 与 Bearer 多令牌认证、9090 端口管理门户、只读模式、工具过滤与限流；提供 systemd 安装脚本、用户态安装和 Docker 部署。
+以独立 HTTP 服务运行的开源 MCP 服务器，将整个 Zabbix API 暴露为 256 个工具，支持 Zabbix 5.0–8.0 与多实例连接，供 Claude、ChatGPT、VS Code 等 MCP 客户端调用，可查询主机、确认事件、管理模板等。机制上提供命名令牌与作用域的多令牌认证、OAuth 2.1/bearer、按客户端限流、只读模式、两步写确认、工具过滤以控制上下文规模，附 9090 端口管理门户、使用统计与 PDF 报告。安装依赖 Linux + Python 3.10+，经安装脚本部署 systemd 服务，另有 Docker 部署文档。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 将全部 68 个 Zabbix API 组（241 工具）暴露为 MCP 工具，另有 15 个扩展工具
-- 多令牌认证、IP 限制、只读模式与按客户端限流（300/min 默认）
-- 管理门户含 Client MCP Wizard，可为 20 个 AI 客户端生成配置片段
-- 扩展工具含异常检测、容量预测、PDF 报告与两步写审批
+- 覆盖全部 68 个 Zabbix API 组（241 工具）加 15 个扩展工具（异常检测、容量预测、PDF 报告等）
+- 多服务器与多令牌认证，含 IP 限制、过期与作用域管理
+- 只读模式、两步写审批（action_prepare/confirm）与限流防护
+- 管理门户含为 20 个 AI 客户端生成配置的 Client MCP Wizard
 
 ## 适用场景
 
-- 让 AI 助手查询主机状态与活跃问题并确认告警
-- 运维团队以受控方式向 AI 客户端开放 Zabbix 操作
-- 通过扩展工具生成基础设施概览与 PDF 运维报告
+- 让 AI 助手直接查询和操作 Zabbix 监控数据（主机、问题、触发器）
+- 通过只读令牌给团队安全的监控问答入口
+- 用扩展工具做容量预测、异常检测与 PDF 巡检报告
+- 统一管理多个 Zabbix 环境的 AI 接入与审计
 
 ## 场景标签
 
- · 领域:运维监控/AI 工具接入
+ · 领域:IT 运维/监控
 
 ## 证据(README 行号)
 
-> L23: **MCP** (Model Context Protocol) is an open standard that lets AI assistants (ChatGPT, Claude, VS Code Copilot, Jet
-> L25: The server runs as a standalone HTTP service. AI clients connect to it over the network.
+> L24: **MCP** (Model Context Protocol) is an open standard that lets AI assistants (ChatGPT, Claude, VS Code Copilot, Jet
+> L26: The server runs as a standalone HTTP service. AI clients connect to it over the network.
+> L32: - **Admin web portal** - Full web UI on port 9090 for managing tokens, users, servers, templates, settings, and aud
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "initMAX/zabbix-mcp-server 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 250 --> 262
-    line [251, 252, 253, 254, 255, 256, 257, 259, 260, 261, 261]
+    title "initMAX/zabbix-mcp-server 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 251 --> 262
+    line [252, 253, 254, 255, 256, 257, 259, 260, 261, 261]
 ```
 
-2026-11-14 251 → 2026-12-13 261（+10）
+2026-11-15 252 → 2026-12-14 261（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `c9583e2f59e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `e3e13c8926ad` · [字段定义](../../DATASET.md)*

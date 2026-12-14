@@ -1,6 +1,6 @@
 # badhope/moneyhelper
 
-⭐ 114 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/badhope/moneyhelper) · [官网](https://badhope.github.io/moneyhelper/) · 个人维护 · 中文 README
+⭐ 113 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/badhope/moneyhelper) · [官网](https://badhope.github.io/moneyhelper/) · 个人维护 · 中文 README
 
 **自托管记账软件：一句话生成凭证、对账并结账**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "badhope/moneyhelper 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-13"]
+    title "badhope/moneyhelper 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 103 --> 115
-    line [104, 105, 112, 113, 112, 113, 114]
+    line [104, 105, 112, 113, 112, 113, 114, 113]
 ```
 
-2026-11-20 104 → 2026-12-13 114（+10）
+2026-11-20 104 → 2026-12-14 113（+9）
 
 
 ---

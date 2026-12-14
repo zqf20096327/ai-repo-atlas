@@ -1,6 +1,6 @@
 # lemooljiang/Awesome-AI
 
-⭐ 11 · 推送 2026-08-08 · [GitHub](https://github.com/lemooljiang/Awesome-AI) · 个人维护 · 中文 README
+⭐ 11 · 推送 2026-12-12 · [GitHub](https://github.com/lemooljiang/Awesome-AI) · 个人维护 · 中文 README
 
 **中文 AI 工具与项目分类清单：覆盖助手、Agent、绘图、视频等**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lemooljiang/Awesome-AI 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

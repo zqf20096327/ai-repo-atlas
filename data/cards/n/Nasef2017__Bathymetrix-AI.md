@@ -1,6 +1,6 @@
 # Nasef2017/Bathymetrix-AI
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Nasef2017/Bathymetrix-AI) · 个人维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Nasef2017/Bathymetrix-AI) · 个人维护
 
 **QGIS 卫星反演水深研究工具包：多光谱影像+ICESat-2 激光测深自动建模**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nasef2017/Bathymetrix-AI 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-14 24 → 2026-12-13 24（+0）
+2026-11-15 24 → 2026-12-14 24（+0）
 
 
 ---

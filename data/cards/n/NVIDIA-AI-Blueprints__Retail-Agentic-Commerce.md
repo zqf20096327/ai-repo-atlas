@@ -1,6 +1,6 @@
 # NVIDIA-AI-Blueprints/Retail-Agentic-Commerce
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce) · 组织维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce) · 组织维护
 
 **面向商家的 ACP/UCP 零售代理式结账参考实现**
 
@@ -46,12 +46,12 @@ NVIDIA 提供的 Agentic Commerce Protocol（ACP）与 Universal Commerce Protoc
 ```mermaid
 xychart-beta
     title "NVIDIA-AI-Blueprints/Retail-Agentic-Commerce 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-13"]
-    y-axis "stars" 85 --> 92
-    line [86, 88, 89, 90, 91, 91]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-14"]
+    y-axis "stars" 85 --> 93
+    line [86, 88, 89, 90, 91, 92]
 ```
 
-2026-11-14 86 → 2026-12-13 91（+5）
+2026-11-15 86 → 2026-12-14 92（+6）
 
 
 ---

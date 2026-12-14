@@ -1,6 +1,6 @@
 # kirill-markin/chatgpt-telegram-bot-telegraf
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/kirill-markin/chatgpt-telegram-bot-telegraf) · [官网](https://t.me/chat_gpt_ai_open_source_bot) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kirill-markin/chatgpt-telegram-bot-telegraf) · [官网](https://t.me/chat_gpt_ai_open_source_bot) · 个人维护
 
 **开源 ChatGPT Telegram 机器人，支持文字/语音/图片问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kirill-markin/chatgpt-telegram-bot-telegraf 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-14 44 → 2026-12-13 44（+0）
+2026-11-15 44 → 2026-12-14 44（+0）
 
 
 ---

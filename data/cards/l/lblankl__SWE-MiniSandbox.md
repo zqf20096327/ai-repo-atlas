@@ -1,6 +1,6 @@
 # lblankl/SWE-MiniSandbox
 
-⭐ 88 · Python · 推送 2026-06-24 · [GitHub](https://github.com/lblankl/SWE-MiniSandbox) · [官网](https://lblankl.github.io/SWE-MiniSandbox/) · 组织维护
+⭐ 89 · Python · 推送 2026-06-24 · [GitHub](https://github.com/lblankl/SWE-MiniSandbox) · [官网](https://lblankl.github.io/SWE-MiniSandbox/) · 组织维护
 
 **免容器 RL 训练框架：隔离并训练软件工程 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lblankl/SWE-MiniSandbox 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 85 --> 89
-    line [86, 87, 88, 88]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 85 --> 90
+    line [86, 87, 88, 89]
 ```
 
-2026-11-14 86 → 2026-12-13 88（+2）
+2026-11-15 86 → 2026-12-14 89（+3）
 
 
 ---

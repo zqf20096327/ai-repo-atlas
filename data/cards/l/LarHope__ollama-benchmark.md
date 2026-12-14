@@ -44,13 +44,13 @@ Python 编写的 LLM 推理基准测试 CLI 工具：连接本地 Ollama 服务�
 
 ```mermaid
 xychart-beta
-    title "LarHope/ollama-benchmark 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 173 --> 176
-    line [174, 175, 175]
+    title "LarHope/ollama-benchmark 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 174 --> 176
+    line [175, 175]
 ```
 
-2026-11-14 174 → 2026-12-13 175（+1）
+2026-11-15 175 → 2026-12-14 175（+0）
 
 
 ---

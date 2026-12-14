@@ -1,6 +1,6 @@
 # ochreui/ochre
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ochreui/ochre) · [官网](https://ochreui.dev) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ochreui/ochre) · [官网](https://ochreui.dev) · 组织维护
 
 **面向 AI 产品的 Angular 组件库：单文件复制、零依赖**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ochreui/ochre 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    title "ochreui/ochre 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-10 3 → 2026-12-13 5（+2）
+2026-12-10 3 → 2026-12-14 5（+2）
 
 
 ---

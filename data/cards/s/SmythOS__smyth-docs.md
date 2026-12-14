@@ -44,12 +44,12 @@ SmythOS 的开源文档仓库，内容以 Markdown/MDX 编写并用 Docusaurus �
 ```mermaid
 xychart-beta
     title "SmythOS/smyth-docs 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L53: |AI analyst for charts and fundamentals, local (Ollama) or your own API key|Cloud AI or none|✅|
 > L83: - Ask AI about the chart: technical and fundamental analysis by a local model (Ollama) or a cloud model; finds leve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YavuzAkbay/TickerGlass 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
+```
+
+2026-12-13 60 → 2026-12-14 60（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `f817dd2aabdc` · [字段定义](../../DATASET.md)*

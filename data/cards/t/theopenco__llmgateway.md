@@ -1,10 +1,10 @@
 # theopenco/llmgateway
 
-⭐ 1,779 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/theopenco/llmgateway) · [官网](https://llmgateway.io) · 组织维护
+⭐ 1,779 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/theopenco/llmgateway) · [官网](https://llmgateway.io) · 组织维护
 
-**统一 API 接口的 LLM 网关：多供应商路由与用量分析**
+**面向开发者的 LLM API 网关：统一接口路由管理多供应商请求**
 
-开源的 LLM API 网关中间件，位于应用与各 LLM 供应商之间：将请求路由到 OpenAI、Anthropic、Google Vertex AI 等多个供应商，集中管理供应商 API key，追踪 token 用量与成本，并提供性能指标对比分析。对外提供兼容 OpenAI API 格式的统一接口；可用托管版（llmgateway.io）或 Docker 自托管。提供商接入通过 Airside 自服务门户注册而非 PR。企业版包含计费管理、完整请求载荷保留、团队管理等，需联系获取许可。
+开源 LLM API 网关，作为应用与各 LLM 供应商之间的中间件：将请求路由到 OpenAI、Anthropic、Google Vertex AI 等多个供应商，集中管理 API key，跟踪 token 用量与成本，分析性能指标。API 兼容 OpenAI 格式以便迁移。提供托管版（llmgateway.io）与自托管两种使用方式；自托管通过 Docker 运行统一镜像（含 PostgreSQL、Redis 卷），开发环境用 pnpm 构建 monorepo（Next.js 前端、Hono 后端、网关路由服务）。采用双许可，企业功能包括计费管理、全量请求留存、团队组织管理等。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多供应商统一路由与 API key 集中管理
-- 兼容 OpenAI API 格式的统一接口
-- token 用量、成本与性能指标追踪分析
-- Docker 自托管或托管版两种使用方式
+- 统一 API 接口，兼容 OpenAI API 格式以便迁移
+- 多供应商路由：OpenAI、Anthropic、Google Vertex AI 等
+- 用量分析：跟踪请求数、token、响应时间与成本
+- 提供托管版与 Docker 自托管两种部署方式
 
 ## 适用场景
 
-- 应用通过统一接口接入多个 LLM 供应商
-- 集中管理与审计各供应商的 token 用量和成本
-- 对比不同模型的性能与成本后做选型
-- 在企业内自托管 LLM 网关以掌控数据
+- 用一个网关统一接入多个 LLM 供应商并管理 API key
+- 跟踪和分析团队 LLM 调用的用量与成本
+- 在不改代码的情况下切换或对比不同模型
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: LLM Gateway is an open-source API gateway for Large Language Models (LLMs). It acts as a middleware between your app
-> L5: - Route requests to multiple LLM providers (OpenAI, Anthropic, Google Vertex AI, and others)
 > L82: - `apps/gateway`: API gateway for routing LLM requests
+> L94: LLMGateway is available under a dual license:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "theopenco/llmgateway 星数(近 22 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1734 --> 1783
-    line [1738, 1742, 1743, 1747, 1748, 1752, 1754, 1755, 1756, 1758, 1763, 1764, 1765, 1767, 1768, 1769, 1772, 1773, 1774, 1775, 1776, 1779]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1739 --> 1782
+    line [1742, 1743, 1747, 1748, 1752, 1754, 1755, 1756, 1758, 1763, 1764, 1765, 1767, 1768, 1769, 1772, 1773, 1774, 1775, 1776, 1779, 1779]
 ```
 
-2026-11-13 1,738 → 2026-12-13 1,779（+41）
+2026-11-14 1,742 → 2026-12-14 1,779（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `8cd6c6278237` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `19698f3e29b1` · [字段定义](../../DATASET.md)*

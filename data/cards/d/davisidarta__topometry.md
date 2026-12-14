@@ -1,6 +1,6 @@
 # davisidarta/topometry
 
-⭐ 109 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/davisidarta/topometry) · [官网](https://topometry.readthedocs.io/en/latest/) · 个人维护
+⭐ 110 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/davisidarta/topometry) · [官网](https://topometry.readthedocs.io/en/latest/) · 个人维护
 
 **学习高维数据潜在几何的 Python 工具库，聚焦单细胞分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "davisidarta/topometry 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 108 --> 110
-    line [109, 109]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 108 --> 111
+    line [109, 110]
 ```
 
-2026-11-14 109 → 2026-12-13 109（+0）
+2026-11-15 109 → 2026-12-14 110（+1）
 
 
 ---

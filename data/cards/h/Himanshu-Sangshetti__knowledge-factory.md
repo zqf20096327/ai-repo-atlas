@@ -1,6 +1,6 @@
 # Himanshu-Sangshetti/knowledge-factory
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Himanshu-Sangshetti/knowledge-factory) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Himanshu-Sangshetti/knowledge-factory) · 个人维护
 
 **让团队 agent 从每次纠正中沉淀知识的 LangChain 工厂**
 
@@ -39,6 +39,18 @@
 
 > L8:  Built on LangChain
 > L29:  The architecture. During the day, people work with their agents, which are traced to LangSmith. Every night the fa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Himanshu-Sangshetti/knowledge-factory 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

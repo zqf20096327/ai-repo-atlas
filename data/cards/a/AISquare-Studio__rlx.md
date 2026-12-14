@@ -1,6 +1,6 @@
 # AISquare-Studio/rlx
 
-⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://aisquare.studio/rlx) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://aisquare.studio/rlx) · 组织维护
 
 **给开发者的 AI 编码 Agent 管理器：指挥 Claude Code 与 Codex 协作达成目标**
 
@@ -41,6 +41,18 @@ rlx 以终端界面统一管理多个项目下的 Claude Code 与 Codex 编码�
 > L10: rlx is a manager for your AI coding agents: Claude Code and Codex.
 > L19: - **Talk to the manager; it does the rest.** Tell it the goal in plain words.
 > L21:  until the goal is met. It never writes code or pushes, and merges a PR only
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AISquare-Studio/rlx 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-13 19 → 2026-12-14 19（+0）
 
 
 ---

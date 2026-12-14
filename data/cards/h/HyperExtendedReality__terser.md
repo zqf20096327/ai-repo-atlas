@@ -1,6 +1,6 @@
 # HyperExtendedReality/terser
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/HyperExtendedReality/terser) · 组织维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/HyperExtendedReality/terser) · 组织维护
 
 **为 AI 编码代理提供无损上下文压缩与代码索引的工具**
 
@@ -46,12 +46,12 @@ Terser 以本地 hooks、MCP 服务器与共享代码索引的形式接入 Antig
 ```mermaid
 xychart-beta
     title "HyperExtendedReality/terser 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-14"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-13 4（+0）
+2026-12-05 4 → 2026-12-14 4（+0）
 
 
 ---

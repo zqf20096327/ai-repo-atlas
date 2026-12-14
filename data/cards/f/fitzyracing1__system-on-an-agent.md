@@ -1,6 +1,6 @@
 # fitzyracing1/system-on-an-agent
 
-⭐ 33 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/fitzyracing1/system-on-an-agent) · [官网](https://fitzyracing1.github.io/system-on-an-agent/) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fitzyracing1/system-on-an-agent) · [官网](https://fitzyracing1.github.io/system-on-an-agent/) · 个人维护
 
 **给开发者的极简 agent 框架：规划器、记忆、技能、连接器与总线合一**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fitzyracing1/system-on-an-agent 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-05", "2026-12-14"]
     y-axis "stars" 19 --> 34
     line [20, 31, 33, 32, 33, 33]
 ```
 
-2026-11-20 20 → 2026-12-13 33（+13）
+2026-11-20 20 → 2026-12-14 33（+13）
 
 
 ---

@@ -1,10 +1,10 @@
 # crestalnetwork/intentkit
 
-⭐ 6,509 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/crestalnetwork/intentkit) · [官网](https://intentcat.com/docs) · 组织维护
+⭐ 6,510 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/crestalnetwork/intentkit) · [官网](https://intentcat.com/docs) · 组织维护
 
-**自托管云原生 AI agent 集群：多 agent 协作管理框架**
+**自托管的 AI agent 集群服务：管理协作的多 agent 团队**
 
-开源、自托管的云端 agent 集群，管理一组可相互调用协作的 AI agent。定位与本地个人助手路线相对，强调云端运行、低本地资源占用；agent 设计上无法访问用户的秘密密钥；支持可选的 Web3/区块链集成、社交媒体平台接入，并提供可扩展的技能系统。部署方式包括自行部署、作为 Python 库导入扩展，以及通过内置 API 端点从外部应用调用 agent。MIT 许可，提供 Docker 徽标与文档、部署指南。
+开源自托管的多 agent 运行平台：agent 可对话、调用工具、协作并执行定时任务。Go 服务器负责 HTTP、agent 执行、维护及 Telegram/WeChat/Slack/Lark 通道接入；PostgreSQL 存应用状态，Redis 协调副本，S3 兼容存储保存文件。通过 Docker Compose 本地或单服务器部署，Caddy 提供 Basic Auth 与 HTTPS，支持团队模式与向 Logfire/OTLP 导出日志、追踪、token 用量与成本指标。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 agent 相互调用与协作的集群管理
-- agent 无法访问用户秘密密钥的安全设计
-- 可选 Web3/区块链集成与社交媒体接入
-- 可作为 Python 库使用或经 API 端点调用
+- 多 agent 协作、工具调用与定时任务调度
+- 内置 Telegram/WeChat/Slack/Lark 消息通道
+- PostgreSQL+Redis+S3 兼容存储的部署架构
+- OTLP/Logfire 可观测性，含 token 用量与成本追踪
 
 ## 适用场景
 
-- 在云端自托管一组协作的 AI agent
-- 把 agent 集群能力以 Python 库形式集成到现有项目
-- 从外部应用通过 API 与部署的 agent 交互
+- 自托管一个协作 AI agent 团队并通过聊天平台交互
+- 让 agent 执行定时任务与工具调用
+- 团队共享部署并接入日志追踪与成本监控
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L12: IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you
-> L45: - **As a Python Library:** Import and extend IntentKit, or use it to add agent cluster capabilities to your existin
+> L3: IntentKit runs AI agents that chat, call tools, collaborate and perform scheduled work. The Go server handles HTTP, 
+> L7: From the repository root, run `cp .env.example .env`. Set a model provider key in `.env`, for example `OPENROUTER_AP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "crestalnetwork/intentkit 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 6507 --> 6521
-    line [6519, 6520, 6519, 6518, 6514, 6515, 6514, 6513, 6512, 6511, 6510, 6509, 6508, 6509, 6509]
+    line [6519, 6520, 6519, 6518, 6514, 6515, 6514, 6513, 6512, 6511, 6510, 6509, 6508, 6509, 6510]
 ```
 
-2026-11-14 6,519 → 2026-12-13 6,509（-10）
+2026-11-15 6,519 → 2026-12-14 6,510（-9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `27988997c20b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `5ec9c220a2a1` · [字段定义](../../DATASET.md)*

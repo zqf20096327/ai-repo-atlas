@@ -1,6 +1,6 @@
 # tenwritehq/trimwise
 
-⭐ 10 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/tenwritehq/trimwise) · [官网](https://aatbit.com/opensource/trimwise/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/tenwritehq/trimwise) · [官网](https://aatbit.com/opensource/trimwise/) · 组织维护
 
 **给 LLM prompt 做查询感知压缩的 Python 库**
 
@@ -46,12 +46,12 @@ Trimwise 从长文本中按 token/词/字符预算抽取与查询相关的片段
 ```mermaid
 xychart-beta
     title "tenwritehq/trimwise 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-14"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-13 10（+0）
+2026-12-05 10 → 2026-12-14 11（+1）
 
 
 ---

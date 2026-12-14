@@ -1,6 +1,6 @@
 # justxor/deepseek-local-guide-ru
 
-⭐ 200 · Shell · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/justxor/deepseek-local-guide-ru) · 个人维护
+⭐ 201 · Shell · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/justxor/deepseek-local-guide-ru) · 个人维护
 
 **俄文本地部署 DeepSeek 的完整教程与选型指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "justxor/deepseek-local-guide-ru 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 191 --> 201
-    line [192, 195, 196, 197, 198, 199, 200, 200]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 191 --> 202
+    line [192, 195, 196, 197, 198, 199, 200, 201]
 ```
 
-2026-11-14 192 → 2026-12-13 200（+8）
+2026-11-15 192 → 2026-12-14 201（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # austinintelligence/android-use
 
-⭐ 39 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/austinintelligence/android-use) · [官网](https://www.npmjs.com/package/android-use) · 组织维护
+⭐ 39 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/austinintelligence/android-use) · [官网](https://www.npmjs.com/package/android-use) · 组织维护
 
 **给 AI agent 提供真实 Android 设备/模拟器受控操作的 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "austinintelligence/android-use 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 35 --> 40
     line [36, 37, 38, 39, 39]
 ```
 
-2026-11-14 36 → 2026-12-13 39（+3）
+2026-11-15 36 → 2026-12-14 39（+3）
 
 
 ---

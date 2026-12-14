@@ -40,6 +40,18 @@
 > L40: |**Relevance**|20%|Semantic similarity to the seed paper (title + abstract)|
 > L44: FinalScore = 0.45 × Impact + 0.25 × Network + 0.20 × Relevance + 0.10 × Context
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newfound-labs/CiteLens 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-13 23 → 2026-12-14 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `8df7b6741b2c` · [字段定义](../../DATASET.md)*

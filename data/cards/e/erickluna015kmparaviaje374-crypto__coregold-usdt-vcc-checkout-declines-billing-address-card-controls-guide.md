@@ -1,6 +1,6 @@
 # erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide
 
-⭐ 81 · 推送 2026-12-03 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 89 · 推送 2026-12-03 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 订阅与云服务付费用户的 USDT 充值虚拟卡使用教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 88
-    line [6, 15, 26, 42, 58, 81]
+    title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 97
+    line [6, 15, 26, 42, 58, 81, 89]
 ```
 
-2026-12-04 6 → 2026-12-13 81（+75）
+2026-12-04 6 → 2026-12-14 89（+83）
 
 
 ---

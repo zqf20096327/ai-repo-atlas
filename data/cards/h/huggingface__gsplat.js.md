@@ -1,6 +1,6 @@
 # huggingface/gsplat.js
 
-⭐ 1,675 · TypeScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/gsplat.js) · 组织维护
+⭐ 1,676 · TypeScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/gsplat.js) · 组织维护
 
 **JavaScript 的 3D Gaussian Splatting 渲染库，面向 Web 开发者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/gsplat.js 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-14"]
     y-axis "stars" 1674 --> 1679
-    line [1678, 1676, 1675, 1676, 1675, 1675]
+    line [1678, 1676, 1675, 1676, 1675, 1676]
 ```
 
-2026-11-14 1,678 → 2026-12-13 1,675（-3）
+2026-11-15 1,678 → 2026-12-14 1,676（-2）
 
 
 ---

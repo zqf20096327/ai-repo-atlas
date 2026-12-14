@@ -1,6 +1,6 @@
 # eltociear/awesome-molt-ecosystem
 
-⭐ 67 · Dockerfile · 推送 2026-12-11 · [GitHub](https://github.com/eltociear/awesome-molt-ecosystem) · 个人维护
+⭐ 67 · Dockerfile · 推送 2026-12-13 · [GitHub](https://github.com/eltociear/awesome-molt-ecosystem) · 个人维护
 
 **AI Agent 变现生态的实测数据地图与踩坑记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eltociear/awesome-molt-ecosystem 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 66 --> 69
     line [68, 67, 67]
 ```
 
-2026-11-14 68 → 2026-12-13 67（-1）
+2026-11-15 68 → 2026-12-14 67（-1）
 
 
 ---

@@ -45,13 +45,13 @@ BESSER 项目的演示应用：多个 solution agent 独立回答同一 prompt�
 
 ```mermaid
 xychart-beta
-    title "BESSER-PEARL/llm-agora 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    title "BESSER-PEARL/llm-agora 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-10 10 → 2026-12-13 11（+1）
+2026-12-10 10 → 2026-12-14 11（+1）
 
 
 ---

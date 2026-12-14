@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "techwithanirudh/fumadocs-starter 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 66 --> 69
-    line [68, 67, 67]
+    title "techwithanirudh/fumadocs-starter 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-14 68 → 2026-12-13 67（-1）
+2026-11-15 67 → 2026-12-14 67（+0）
 
 
 ---

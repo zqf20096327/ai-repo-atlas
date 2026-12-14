@@ -1,6 +1,6 @@
 # arnx-dev/arnx
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/arnx-dev/arnx) · [官网](https://arnx.dev) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/arnx-dev/arnx) · [官网](https://arnx.dev) · 组织维护
 
 **为编码 agent 的改动生成失败测试并给出可执行证据的工具**
 
@@ -46,12 +46,12 @@ arnx 面向使用编码 agent 的开发者：读取改动 diff，让模型列出
 ```mermaid
 xychart-beta
     title "arnx-dev/arnx 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 10, 10]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 10, 11]
 ```
 
-2026-11-14 7 → 2026-12-13 10（+3）
+2026-11-15 7 → 2026-12-14 11（+4）
 
 
 ---

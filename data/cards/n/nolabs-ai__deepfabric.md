@@ -1,6 +1,6 @@
 # nolabs-ai/deepfabric
 
-⭐ 901 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nolabs-ai/deepfabric) · [官网](http://docs.deepfabric.dev) · 组织维护
+⭐ 902 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nolabs-ai/deepfabric) · [官网](http://docs.deepfabric.dev) · 组织维护
 
 **面向模型微调的合成训练数据生成与评测管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nolabs-ai/deepfabric 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 895 --> 902
-    line [897, 896, 897, 898, 900, 901, 901]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 895 --> 903
+    line [897, 896, 897, 898, 900, 901, 902]
 ```
 
-2026-11-14 897 → 2026-12-13 901（+4）
+2026-11-15 897 → 2026-12-14 902（+5）
 
 
 ---

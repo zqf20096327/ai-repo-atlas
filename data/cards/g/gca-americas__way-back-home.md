@@ -1,6 +1,6 @@
 # gca-americas/way-back-home
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/gca-americas/way-back-home) · [官网](https://waybackhome.dev) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/gca-americas/way-back-home) · [官网](https://waybackhome.dev) · 组织维护
 
 **Google Cloud AI 教学工作坊平台：通过救援叙事学构建智能体**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gca-americas/way-back-home 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 100, 101]
+    title "gca-americas/way-back-home 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 100, 101, 102]
 ```
 
-2026-11-06 100 → 2026-12-13 101（+1）
+2026-11-07 100 → 2026-12-14 102（+2）
 
 
 ---

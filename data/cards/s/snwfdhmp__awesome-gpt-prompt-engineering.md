@@ -1,6 +1,6 @@
 # snwfdhmp/awesome-gpt-prompt-engineering
 
-⭐ 1,654 · Python · NOASSERTION · 推送 2026-02-23 · [GitHub](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) · 个人维护
+⭐ 1,655 · Python · NOASSERTION · 推送 2026-02-23 · [GitHub](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) · 个人维护
 
 **GPT 提示工程资源策展清单：指南/论文/工具/社区**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "snwfdhmp/awesome-gpt-prompt-engineering 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 1646 --> 1655
-    line [1647, 1648, 1647, 1648, 1649, 1650, 1651, 1652, 1653, 1654]
+    title "snwfdhmp/awesome-gpt-prompt-engineering 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1646 --> 1656
+    line [1647, 1648, 1647, 1648, 1649, 1650, 1651, 1652, 1653, 1654, 1655]
 ```
 
-2026-11-14 1,647 → 2026-12-13 1,654（+7）
+2026-11-15 1,647 → 2026-12-14 1,655（+8）
 
 
 ---

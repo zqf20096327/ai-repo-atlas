@@ -1,10 +1,10 @@
 # vercel/chat
 
-⭐ 2,522 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vercel/chat) · [官网](https://chat-sdk.dev/) · 组织维护
+⭐ 2,523 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vercel/chat) · [官网](https://chat-sdk.dev/) · 组织维护
 
-**给开发者一次编写、多平台部署聊天机器人的 TS SDK**
+**给开发者统一接入 Slack/Teams 等多平台聊天机器人与 Agent 的 TypeScript SDK**
 
-统一的 TypeScript SDK，用于在 Slack、Microsoft Teams、Google Chat、Discord、Telegram、WhatsApp、Linear 等平台构建聊天机器人与 agent，机器人逻辑写一次即可部署到多个平台。提供事件处理、LLM 流式响应输出、JSX 交互卡片、模态框、斜杠命令、文件上传等能力；配套 create-chat-sdk CLI 脚手架生成 Next.js 应用，@chat-adapter/catalog 提供适配器目录数据，官方与社区适配器在 chat-sdk.dev 上分发。MIT 许可。
+面向 TypeScript 开发者的统一聊天层：一套 bot 逻辑通过适配器部署到 Slack、Microsoft Teams、Google Chat、Discord、Telegram、WhatsApp 等平台。机制上按平台拆分 @chat-adapter 包，提供事件处理、JSX 交互卡片、模态、斜杠命令、文件上传与消息重叠策略；AI 流式输出支持 Slack 原生流式、Telegram 草稿预览及 post+edit 回退；可选 OpenTelemetry 做延迟/错误/丢消息追踪；附带 create-chat-sdk CLI 脚手架与适配器目录包。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 SDK 覆盖 Slack/Teams/Google Chat/Discord/Telegram 等 9+ 平台
-- AI 流式响应：Slack 原生流式、Telegram 草稿预览、post+edit 回退
-- create-chat-sdk CLI 脚手架生成配置、webhook 路由与依赖
-- 适配器目录包列出各适配器的 npm 包、维护者与环境变量
+- 一套 bot 逻辑经适配器部署到 Slack、Teams、Google Chat、Discord、Telegram、WhatsApp 等多平台
+- AI 流式输出：Slack 原生流式、Telegram 私聊草稿预览、post+edit 回退
+- JSX 卡片（Block Kit/Adaptive Cards/Google Chat Cards）、模态与斜杠命令等事件处理
+- 可选 OpenTelemetry 集成，追踪 webhook 到回复的链路与指标
 
 ## 适用场景
 
-- 为团队协作平台（Slack/Teams）接入统一的聊天机器人
-- 把同一个 bot 逻辑同时部署到多个聊天平台
-- 构建带流式 LLM 输出的 AI agent 并投放到聊天渠道
+- 用同一套代码把客服机器人发布到多个聊天平台
+- 在 Slack/Teams 等渠道内以流式方式接入 LLM 回复
+- 用 CLI 快速生成 Next.js 机器人项目骨架
+- 为机器人加按钮、表单模态和斜杠命令交互
 
 ## 场景标签
 
@@ -38,21 +39,20 @@
 ## 证据(README 行号)
 
 > L6: Unified TypeScript SDK for building chat bots across Slack, Microsoft Teams, Google Chat, Discord, Telegram, GitHub,
-> L65: - **AI streaming** — stream LLM responses with native Slack streaming, Telegram private chat draft previews, and po
-> L76: ## AI Coding Agents
+> L82: - **AI streaming** — stream LLM responses with native Slack streaming, Telegram private chat draft previews, and po
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vercel/chat 星数(近 20 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2475 --> 2526
-    line [2479, 2480, 2482, 2485, 2487, 2490, 2492, 2494, 2495, 2500, 2502, 2504, 2507, 2510, 2511, 2514, 2517, 2520, 2521, 2522]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2476 --> 2527
+    line [2480, 2482, 2485, 2487, 2490, 2492, 2494, 2495, 2500, 2502, 2504, 2507, 2510, 2511, 2514, 2517, 2520, 2521, 2522, 2523]
 ```
 
-2026-11-14 2,479 → 2026-12-13 2,522（+43）
+2026-11-15 2,480 → 2026-12-14 2,523（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ec722304e729` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a3145ffe3e3b` · [字段定义](../../DATASET.md)*

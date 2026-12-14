@@ -1,6 +1,6 @@
 # Owl-Listener/perceptual-protocols
 
-⭐ 48 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/Owl-Listener/perceptual-protocols) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/Owl-Listener/perceptual-protocols) · 组织维护
 
 **设计感知协议族：以 markdown 文件向 AI agent 传达设计感受**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Owl-Listener/perceptual-protocols 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 44 --> 49
-    line [45, 46, 47, 48, 48]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 47, 48, 49]
 ```
 
-2026-11-14 45 → 2026-12-13 48（+3）
+2026-11-15 45 → 2026-12-14 49（+4）
 
 
 ---

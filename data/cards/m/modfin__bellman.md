@@ -1,6 +1,6 @@
 # modfin/bellman
 
-⭐ 71 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/modfin/bellman) · 组织维护
+⭐ 71 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/modfin/bellman) · 组织维护
 
 **统一接口调用多家 LLM 的 Go 库与代理服务**
 
@@ -47,12 +47,12 @@ Bellman 由两部分组成：Go 库直接对接多家 LLM 厂商，bellmand 服�
 ```mermaid
 xychart-beta
     title "modfin/bellman 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-14 71 → 2026-12-13 71（+0）
+2026-11-15 71 → 2026-12-14 71（+0）
 
 
 ---

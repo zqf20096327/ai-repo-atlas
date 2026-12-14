@@ -1,6 +1,6 @@
 # foreverse-app/character-card-skills
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-07-26 · [GitHub](https://github.com/foreverse-app/character-card-skills) · [官网](https://foreverse.app) · 组织维护 · 中文 README
+⭐ 46 · Python · NOASSERTION · 推送 2026-07-26 · [GitHub](https://github.com/foreverse-app/character-card-skills) · [官网](https://foreverse.app) · 组织维护 · 中文 README
 
 **角色卡作者的 agent 技能包、原创角色卡与 AI 腔调检测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "foreverse-app/character-card-skills 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 35 --> 46
-    line [36, 38, 40, 41, 42, 41, 42, 43, 44, 45, 45]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 35 --> 47
+    line [36, 38, 40, 41, 42, 41, 42, 43, 44, 45, 46]
 ```
 
-2026-11-14 36 → 2026-12-13 45（+9）
+2026-11-15 36 → 2026-12-14 46（+10）
 
 
 ---

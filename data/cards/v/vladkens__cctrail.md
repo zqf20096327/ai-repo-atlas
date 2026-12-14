@@ -44,13 +44,13 @@ Rust 编写的 CLI 工具，带 ratatui 交互式 TUI：读取 Claude Code、Cod
 
 ```mermaid
 xychart-beta
-    title "vladkens/cctrail 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "vladkens/cctrail 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 12（+1）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

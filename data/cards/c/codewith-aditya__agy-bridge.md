@@ -1,6 +1,6 @@
 # codewith-aditya/agy-bridge
 
-⭐ 13 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/codewith-aditya/agy-bridge) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/codewith-aditya/agy-bridge) · 个人维护
 
 **协议转换代理：让 Google Antigravity 接任意 OpenAI 兼容模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "codewith-aditya/agy-bridge 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 5 --> 14
-    line [6, 9, 10, 11, 12, 13, 13]
+    title "codewith-aditya/agy-bridge 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 8 --> 15
+    line [9, 10, 11, 12, 13, 14]
 ```
 
-2026-11-14 6 → 2026-12-13 13（+7）
+2026-11-15 9 → 2026-12-14 14（+5）
 
 
 ---

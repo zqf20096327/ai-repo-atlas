@@ -41,6 +41,18 @@ VS Code 扩展，读取 Claude Code 写入本地的会话日志（~/.claude/proj
 > L68: Claude Code has no event API that other extensions can use, so the extension
 > L69: follows the session logs Claude Code writes to disk. The CLI, the VS Code
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adamopoulosa1980/claude_vscode_visualizer 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `23ac069d8960` · [字段定义](../../DATASET.md)*

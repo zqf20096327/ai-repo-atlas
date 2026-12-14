@@ -1,6 +1,6 @@
 # thepokenik/launch-qa
 
-⭐ 3 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/thepokenik/launch-qa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **指导 agent 用五种模拟用户画像审计 Web 应用 UX 的技能**
 
@@ -11,7 +11,7 @@ launch-qa 是一个面向可接受 skills 的 agent 的技能包：引导 agent 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

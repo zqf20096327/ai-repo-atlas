@@ -1,6 +1,6 @@
 # takeshy/obsidian-local-llm-hub
 
-⭐ 103 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
 **全本地 Obsidian AI 插件：本地 LLM 聊天、RAG、工作流自动化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "takeshy/obsidian-local-llm-hub 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 91 --> 104
-    line [92, 94, 95, 96, 97, 98, 100, 101, 102, 103, 103]
+    title "takeshy/obsidian-local-llm-hub 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 93 --> 105
+    line [94, 95, 96, 97, 98, 100, 101, 102, 103, 104]
 ```
 
-2026-11-14 92 → 2026-12-13 103（+11）
+2026-11-15 94 → 2026-12-14 104（+10）
 
 
 ---

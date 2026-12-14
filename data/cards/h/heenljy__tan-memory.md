@@ -1,6 +1,6 @@
 # heenljy/tan-memory
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/heenljy/tan-memory) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI Agent 的本地长期记忆引擎：零依赖、可审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

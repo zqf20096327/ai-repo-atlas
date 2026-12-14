@@ -45,12 +45,12 @@ SEPIA Framework 的核心服务端，作为助手的"大脑"通过 RESTful Assis
 ```mermaid
 xychart-beta
     title "SEPIA-Framework/sepia-assist-server 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-11-14 101 → 2026-12-13 101（+0）
+2026-11-15 101 → 2026-12-14 101（+0）
 
 
 ---

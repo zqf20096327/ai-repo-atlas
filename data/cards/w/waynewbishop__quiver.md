@@ -1,6 +1,6 @@
 # waynewbishop/quiver
 
-⭐ 25 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/waynewbishop/quiver) · 个人维护
+⭐ 26 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/waynewbishop/quiver) · 个人维护
 
 **纯 Swift 的统计、线性代数与机器学习框架，零依赖**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "waynewbishop/quiver 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-14 25 → 2026-12-13 25（+0）
+2026-11-15 25 → 2026-12-14 26（+1）
 
 
 ---

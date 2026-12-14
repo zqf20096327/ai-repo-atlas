@@ -1,6 +1,6 @@
 # tk85457/LocalMind
 
-⭐ 20 · C++ · MIT · 推送 2026-10-15 · [GitHub](https://github.com/tk85457/LocalMind) · [官网](https://github.com/tk85457/LocalMind/releases/latest) · 个人维护
+⭐ 21 · C++ · MIT · 推送 2026-10-15 · [GitHub](https://github.com/tk85457/LocalMind) · [官网](https://github.com/tk85457/LocalMind/releases/latest) · 个人维护
 
 **Android 本地 LLM 聊天应用：离线运行 GGUF 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tk85457/LocalMind 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-14 17 → 2026-12-13 20（+3）
+2026-11-15 17 → 2026-12-14 21（+4）
 
 
 ---

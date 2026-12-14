@@ -45,12 +45,12 @@ Devinterview.io 维护的面试题清单仓库，收录 50 道梯度下降相关
 ```mermaid
 xychart-beta
     title "Devinterview-io/gradient-descent-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-14 18 → 2026-12-13 18（+0）
+2026-11-15 18 → 2026-12-14 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # raznem/parsera
 
-⭐ 1,373 · Python · GPL-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/raznem/parsera) · [官网](https://docs.parsera.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 LLM 抓取并结构化提取网页数据的轻量 Python 库**
 
@@ -11,7 +11,7 @@ Parsera 是一个轻量级 Python 网页抓取库：通过 Playwright 加载页�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

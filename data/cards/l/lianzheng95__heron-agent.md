@@ -1,6 +1,6 @@
 # lianzheng95/heron-agent
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lianzheng95/heron-agent) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lianzheng95/heron-agent) · 个人维护 · 中文 README
 
 **本地常驻个人 AI Agent 框架：盯信息源、出日报、记住你**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lianzheng95/heron-agent 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-14"]
     y-axis "stars" 4 --> 11
     line [5, 6, 9, 10, 10]
 ```
 
-2026-12-05 5 → 2026-12-13 10（+5）
+2026-12-05 5 → 2026-12-14 10（+5）
 
 
 ---

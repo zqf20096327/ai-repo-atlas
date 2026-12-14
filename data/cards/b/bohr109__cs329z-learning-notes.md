@@ -1,6 +1,6 @@
 # bohr109/cs329z-learning-notes
 
-⭐ 568 · JavaScript · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/bohr109/cs329z-learning-notes) · 个人维护
+⭐ 597 · JavaScript · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/bohr109/cs329z-learning-notes) · 个人维护
 
 **斯坦福 CS 329Z 非官方学习维基：AI agent 课程笔记与学习路径**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bohr109/cs329z-learning-notes 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 221 --> 599
-    line [252, 499, 568]
+    title "bohr109/cs329z-learning-notes 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 218 --> 631
+    line [252, 499, 568, 597]
 ```
 
-2026-12-10 252 → 2026-12-13 568（+316）
+2026-12-10 252 → 2026-12-14 597（+345）
 
 
 ---

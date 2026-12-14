@@ -1,10 +1,10 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,414 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,414 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
-**Transfusion 多模态模型（文本+图像/视频）的 PyTorch 实现**
+**Transfusion 多模态模型（下一词预测+图像扩散）的 PyTorch 复现**
 
-PyTorch 实现的 Transfusion 论文（MetaAI，"Predict the Next Token and Diffuse Images with One Multi-Modal Model"），将扩散替换为 flow matching（参考 Flux 的做法），并扩展到任意数量模态。提供单模态与多模态训练/采样接口、图像编解码自动处理、sample_many 并行批量采样（文本共享 kv-cache 前向、模态共享 odeint 轨迹）、文本预训练、生成起始强制指定模态等功能。面向研究者与开发者，通过 pip 安装，支持 classifier free guidance。
+对 MetaAI 论文 Transfusion 的 PyTorch 实现：单一多模态模型同时做文本的下一 token 预测与图像生成，本仓库将扩散替换为 flow matching，并尝试扩展到任意数量模态。提供单模态/多模态、图像编解码、批量交错文本+模态采样（sample_many，共享 kv-cache 前向与 odeint 轨迹）、生成起始强制模态、多离散模态注册等用法。以 pip 包发布，示例训练脚本需安装 examples 依赖。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ PyTorch 实现的 Transfusion 论文（MetaAI，"Predict the Next Token and Diff
 
 ## 能力要点
 
-- 用 flow matching 替换原论文的扩散过程，支持任意数量模态
-- sample_many 并行批量采样：文本共享 kv-cache、模态共享 odeint 轨迹
-- 自动处理图像编码与解码
-- 可在生成起始强制指定模态类型与形状
+- 单一模型同时支持文本下一 token 预测与图像生成（flow matching 替代扩散）
+- sample_many 并行批量采样交错文本+模态样本，共享 kv-cache 与 odeint 轨迹
+- 支持注册任意混合的离散/连续模态，各模态可带 encoder/decoder
+- 可指定生成起始模态及形状
 
 ## 适用场景
 
-- 研究多模态（文本+图像/视频）统一建模
-- 训练单模型同时生成文本与连续模态内容
-- 先语言预训练再多模态训练的实验
+- 训练自己的文本+图像多模态生成模型
+- 研究/复现 Transfusion 与 flow matching 组合
+- 实验注册自定义离散或连续模态
 
 ## 场景标签
 
-`多模态` `模型训练` · 领域:感知与多模态
+`图像生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ PyTorch 实现的 Transfusion 论文（MetaAI，"Predict the Next Token and Diff
 ```mermaid
 xychart-beta
     title "lucidrains/transfusion-pytorch 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-12", "2026-12-14"]
     y-axis "stars" 1411 --> 1415
     line [1413, 1414, 1412, 1413, 1414, 1414]
 ```
 
-2026-11-14 1,413 → 2026-12-13 1,414（+1）
+2026-11-15 1,413 → 2026-12-14 1,414（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `1cd979009020` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `3a4a308a06ff` · [字段定义](../../DATASET.md)*

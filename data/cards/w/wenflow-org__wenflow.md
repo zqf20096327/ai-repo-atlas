@@ -1,6 +1,6 @@
 # wenflow-org/wenflow
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
 
 **可自托管的 AI 原生学习平台：目标澄清、路径规划与回合制教学**
 
@@ -46,12 +46,12 @@ Vue3 + Node.js + SQLite 的自托管学习平台：用户提出一个问题，�
 ```mermaid
 xychart-beta
     title "wenflow-org/wenflow 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-14"]
     y-axis "stars" 70 --> 75
     line [72, 71, 72, 73, 74, 74]
 ```
 
-2026-11-14 72 → 2026-12-13 74（+2）
+2026-11-15 72 → 2026-12-14 74（+2）
 
 
 ---

@@ -46,12 +46,12 @@ ARIA 将因果知识图谱（DAG 表示合成-性质关系）与 LLM 机制解�
 ```mermaid
 xychart-beta
     title "yicao-elina/LLM4Chem-Explainable-synthesis 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 17（+0）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # caozhiyi/ai-programming-book
 
-⭐ 50 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/caozhiyi/ai-programming-book) · 个人维护 · 中文 README
+⭐ 50 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/caozhiyi/ai-programming-book) · 个人维护 · 中文 README
 
 **面向工程师的 AI 编程原理开源书（22万字，中英双语）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "caozhiyi/ai-programming-book 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14"]
     y-axis "stars" 44 --> 51
     line [45, 46, 47, 49, 50, 50]
 ```
 
-2026-11-14 45 → 2026-12-13 50（+5）
+2026-11-15 45 → 2026-12-14 50（+5）
 
 
 ---

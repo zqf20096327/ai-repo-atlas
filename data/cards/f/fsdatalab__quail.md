@@ -1,10 +1,10 @@
 # fsdatalab/quail
 
-⭐ 279 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fsdatalab/quail) · [官网](https://fsdatalab.github.io/quail) · 组织维护
+⭐ 282 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/fsdatalab/quail) · [官网](https://fsdatalab.github.io/quail) · 组织维护
 
-**在 SQL 中运行 AI 函数的开源推理引擎**
+**SQL 中的 AI 函数推理引擎：用 SQL 调模型处理文本**
 
-Quail 是 Apache DataFusion 扩展，让 SQL 直接调用 AI 函数：AI.IF 在过滤/连接中按模型回答保留行，AI.SCORE 打分、AI.CLASSIFY 分类、AI.EXTRACT 抽取文本答案、AI.MAP 开放式生成。经 PyPI 安装（quail-engine），也提供 Rust crate 并可加入已有 DataFusion 会话；支持本地 CUDA GPU 与 Quail Server 远程 GPU（断连后查询继续运行）。来自 CMU Full Stack Data Lab，MIT 许可。
+Quail 是 Apache DataFusion 的扩展，让用户在 SQL 中调用 AI 函数：AI.IF、AI.CLASSIFY、AI.EXTRACT、AI.MAP 等函数把行内文本发给模型并返回模型答案，其余 SQL 由 DataFusion 解析、规划与执行。需 Python 3.12 与受支持的 CUDA GPU，通过 pip 安装，也提供 Rust crate 与 Quail Server（在远程 GPU 机器上运行查询，客户端断开后查询继续）。支持 Qwen3 系列、Gemma、决策模型等，文档列明各模型所需 GPU。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Quail 是 Apache DataFusion 扩展，让 SQL 直接调用 AI 函数：AI.IF 在�
 
 ## 能力要点
 
-- 7 个 SQL AI 函数：IF/SCORE/CLASSIFY/EXTRACT/EXTRACT_SPAN/MAP/SAE_FEATURES
-- 基于 Apache DataFusion 的解析、计划与执行
-- Quail Server 支持远程 GPU 运行，客户端断连后查询继续
-- 提供 Python 包与 Rust crate 两种接入方式
+- 在 SQL 中提供 AI.IF/AI.SCORE/AI.CLASSIFY/AI.EXTRACT 等 AI 函数
+- 基于 Apache DataFusion 解析、规划与执行 SQL
+- 提供 Rust crate（quail::Session）与 Quail Server 远程 GPU 运行方式
+- 单次读取同时服务多个 AI 函数，仅对 AI.IF 保留的行做分类
 
 ## 适用场景
 
-- 用 SQL 过滤并标注大量评论文本
-- 对非结构化文档批量抽取答案
-- 在已有 DataFusion 会话中加入 AI 函数
-- 把查询提交到远程 GPU 服务器执行
+- 用 SQL 过滤并标注大批量评论文本
+- 对非结构化文档做抽取与分类查询
+- 在远程 GPU 服务器上提交并运行 SQL AI 查询
 
 ## 场景标签
 
-`推理引擎` `数据分析` `文档解析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@ Quail 是 Apache DataFusion 扩展，让 SQL 直接调用 AI 函数：AI.IF 在�
 
 ```mermaid
 xychart-beta
-    title "fsdatalab/quail 星数(近 18 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 179 --> 288
-    line [188, 190, 192, 193, 196, 197, 200, 201, 203, 211, 210, 211, 216, 218, 235, 247, 248, 279]
+    title "fsdatalab/quail 星数(近 19 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 179 --> 291
+    line [188, 190, 192, 193, 196, 197, 200, 201, 203, 211, 210, 211, 216, 218, 235, 247, 248, 279, 282]
 ```
 
-2026-11-14 188 → 2026-12-13 279（+91）
+2026-11-15 188 → 2026-12-14 282（+94）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4adf51c5d1fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `8448fcc29bcc` · [字段定义](../../DATASET.md)*

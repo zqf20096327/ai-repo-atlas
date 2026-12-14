@@ -1,6 +1,6 @@
 # Nanbeige/venus
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nanbeige/venus) · 组织维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nanbeige/venus) · 组织维护 · 中文 README
 
 **基于 slime 的后训练与 agentic RL 扩展框架**
 
@@ -40,6 +40,18 @@
 
 > L5: **Venus** is a post-training and agentic RL framework built on THUDM/slime, providing multimodal agent capture and C
 > L13: - **Declarative YAML Configuration (`venus.config`)**: Splits each post-training run into independent task, harness
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nanbeige/venus 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-13 3 → 2026-12-14 5（+2）
 
 
 ---

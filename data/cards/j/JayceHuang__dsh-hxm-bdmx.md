@@ -1,6 +1,6 @@
 # JayceHuang/dsh-hxm-bdmx
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的本地模型插件：按配置推荐并一键运行模型**
 
@@ -40,6 +40,18 @@ DeepSeek Harness（DSH）的本地模型插件：检测电脑配置（苹果芯�
 > L15:  DeepSeek Harness 插件
 > L34: |**点一下就能用**|插件看一眼你的电脑配置，推荐一个跑得动的模型。点「下载并启动」，下载、安装推理引擎、启动、接入 DSH 一次做完。|
 > L90: 5. **启动**：第一次启动会自动安装推理引擎（llama.cpp 官方版本，优先从魔搭下载，几秒钟装好），之后把模型读进内存。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JayceHuang/dsh-hxm-bdmx 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 14 --> 19
+    line [15, 18]
+```
+
+2026-12-13 15 → 2026-12-14 18（+3）
 
 
 ---

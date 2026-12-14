@@ -45,12 +45,12 @@ Python 编写的命令行视频处理工具集，面向视频编辑与 YouTube �
 ```mermaid
 xychart-beta
     title "HectorPulido/Youtubers-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-14 61 → 2026-12-13 61（+0）
+2026-11-15 61 → 2026-12-14 61（+0）
 
 
 ---

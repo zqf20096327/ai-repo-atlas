@@ -1,6 +1,6 @@
 # 0xCodez/all-uncensored-ai
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/0xCodez/all-uncensored-ai) · [官网](https://beyond-media.ai/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/0xCodez/all-uncensored-ai) · [官网](https://beyond-media.ai/) · 个人维护
 
 **一条命令为本机硬件挑选、安装并调优本地无审查 LLM**
 
@@ -41,6 +41,18 @@ uai 是一个命令行工具：读取设备的 GPU、RAM、显存与磁盘空间
 > L12: Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local u
 > L14: - It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the on
 > L69: 3. It installs Ollama and the model, tunes it, tests the speed, and you chat in the terminal (`ollama run my-ai`) o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xCodez/all-uncensored-ai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 27
+    line [10, 26]
+```
+
+2026-12-13 10 → 2026-12-14 26（+16）
 
 
 ---

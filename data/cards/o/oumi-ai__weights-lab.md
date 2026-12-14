@@ -1,6 +1,6 @@
 # oumi-ai/weights-lab
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/oumi-ai/weights-lab) · [官网](https://oumi.ai) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/oumi-ai/weights-lab) · [官网](https://oumi.ai) · 组织维护
 
 **让编码 Agent 以可逆方式编辑开源 LLM 权重的实验技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oumi-ai/weights-lab 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-13"]
+    title "oumi-ai/weights-lab 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-13", "2026-12-14"]
     y-axis "stars" 6 --> 16
-    line [7, 9, 10, 12, 13, 15]
+    line [7, 9, 10, 12, 13, 15, 15]
 ```
 
-2026-11-14 7 → 2026-12-13 15（+8）
+2026-11-15 7 → 2026-12-14 15（+8）
 
 
 ---

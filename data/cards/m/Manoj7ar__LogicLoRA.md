@@ -1,6 +1,6 @@
 # Manoj7ar/LogicLoRA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manoj7ar/LogicLoRA) · [官网](https://huggingface.co/manoj07ar/LogicLoRA-Qwen3-4B) · 个人维护
 
 **用 QLoRA 微调 Qwen3-4B 解逻辑网格谜题的实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -39,6 +39,18 @@
 
 > L3: A recursive QLoRA fine-tune of **Qwen3-4B** on Einstein "zebra" logic puzzles, graded by an exact constraint solver.
 > L51: **2a. llama.cpp, with the GGUF** (`logiclora-qwen3-4b-round4-q8_0.gguf`, about 4.3 GB, runs on CPU), through the `l
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manoj7ar/LogicLoRA 星数(近 2 点)"
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

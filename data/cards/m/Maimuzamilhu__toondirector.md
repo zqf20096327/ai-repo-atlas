@@ -1,6 +1,6 @@
 # Maimuzamilhu/toondirector
 
-⭐ 5 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Maimuzamilhu/toondirector) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Maimuzamilhu/toondirector) · 个人维护
 
 **在普通 PC 上把一个主题生成完整 2D 动画视频的开源 Windows 应用**
 
@@ -45,12 +45,12 @@ ToonDirector 是 Windows 桌面应用（PySide6/Qt），流程覆盖选题检索
 ```mermaid
 xychart-beta
     title "Maimuzamilhu/toondirector 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-27 3 → 2026-12-13 5（+2）
+2026-11-27 3 → 2026-12-14 6（+3）
 
 
 ---

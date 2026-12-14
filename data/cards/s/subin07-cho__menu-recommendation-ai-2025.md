@@ -1,6 +1,6 @@
 # subin07-cho/menu-recommendation-ai-2025
 
-⭐ 77 · Python · 推送 2025-12-17 · [GitHub](https://github.com/subin07-cho/menu-recommendation-ai-2025) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向用户的 AI 个性化餐厅推荐系统（Gradio Web UI）**
 

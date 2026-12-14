@@ -1,6 +1,6 @@
 # aivrar/portable-hermes-agent
 
-⭐ 254 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/aivrar/portable-hermes-agent) · [官网](https://github.com/aivrar/portable-hermes-agent/releases/latest) · 个人维护 · 中文 README
+⭐ 255 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/aivrar/portable-hermes-agent) · [官网](https://github.com/aivrar/portable-hermes-agent/releases/latest) · 个人维护 · 中文 README
 
 **把 Hermes Agent 打包成 Windows 免安装桌面 AI agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aivrar/portable-hermes-agent 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 246 --> 256
-    line [247, 248, 249, 251, 252, 253, 254, 255, 254, 254]
+    line [247, 248, 249, 251, 252, 253, 254, 255, 254, 255]
 ```
 
-2026-11-14 247 → 2026-12-13 254（+7）
+2026-11-15 247 → 2026-12-14 255（+8）
 
 
 ---

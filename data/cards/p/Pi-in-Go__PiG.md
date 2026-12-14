@@ -1,10 +1,10 @@
 # Pi-in-Go/PiG
 
-⭐ 962 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 968 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
-**Pi 终端编码 agent 的 Go 原生单二进制移植版**
+**Go 实现的 Pi 终端编程代理：单二进制、免 Node.js**
 
-将 TypeScript 实现的 Pi 编码 agent 忠实移植为 Go 单一二进制，无需 Node.js 运行时，以钉定的上游 Pi 1.9.0 行为为兼容契约，配对奇偶性场景验证移植进度。终端中运行 agent loop，通过 /login 连接订阅或设置 API key；TypeScript 扩展经兼容运行时模块执行，另支持 Go/Rust/Python/Common Lisp 编写扩展，并可打包为可分享的 Piglet 可执行文件。提供 RPC 模式在 Unix socket 上服务多会话；0.x 预稳定阶段，Windows 支持为预览，且非 Pi 官方发布。
+将 Pi（TypeScript 编写的终端编程代理）按行为契约移植到 Go 的项目，目标是与上游 Pi 1.10.0 保持可观察行为一致，以配对一致性场景做验证。以单个原生二进制分发，无需 Node.js；Pi 的 TypeScript 扩展通过兼容运行时模块执行，另支持用 Go、Rust、Python、Common Lisp 编写扩展，并可将扩展、技能与提示词打包为 Piglet 可执行文件。提供脚本、npm、go install、Nix 等安装方式；当前为 pre-stable 0.x 版本，Windows 支持为预览状态，RPC 服务端套接字无鉴权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制 Go 实现，无 Node.js 依赖，TypeScript 扩展经兼容运行时继续可用
-- 多语言扩展 SDK（Go/Rust/Python/Common Lisp）与可打包的 Piglet 独立可执行组合
-- RPC 模式在 Unix socket 上每连接一个会话（0600 权限，无认证）
-- 钉定上游 Pi 1.9.0 为行为基准，配对奇偶性场景与移植台账
+- 与 Pi 1.10.0 的行为一致性由配对验证场景与端口映射记录保障
+- 单原生二进制，无需 Node.js；TypeScript 扩展经兼容运行时模块运行
+- 支持 Go/Rust/Python/Common Lisp 多语言扩展，可打包为 Piglet 可执行文件
+- RPC 模式在一个 Unix 套接字上按连接提供多个会话（PiG 0.8.0 新增）
 
 ## 适用场景
 
-- 在终端中运行与 Pi 行为一致的编码 agent
-- 为 agent 编写 Go/Rust/Python 扩展并打包成独立 Piglet 分发
-- 通过 Unix socket RPC 服务多个并行 agent 会话
+- 在终端用编程代理完成编码任务，且需要免 Node.js 的单二进制运行
+- 为 Pi 编写 Go/Rust/Python 扩展或打包独立的 Piglet 组合
+- 通过 RPC 套接字同时服务多个代理会话
 
 ## 场景标签
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "Pi-in-Go/PiG 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 938 --> 964
-    line [940, 943, 949, 959, 962]
+    title "Pi-in-Go/PiG 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 938 --> 970
+    line [940, 943, 949, 959, 962, 968]
 ```
 
-2026-12-07 940 → 2026-12-13 962（+22）
+2026-12-07 940 → 2026-12-14 968（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c14a178705ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `bc3ed0dd9145` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # fgsdg7590-sys/-CoreGold---Enterprise-Virtual-Visa-Mastercard-Infrastructure-for-Ad-Scaling-Cross-Border-Ops
 
-⭐ 130 · 推送 2026-10-28 · [GitHub](https://github.com/fgsdg7590-sys/-CoreGold---Enterprise-Virtual-Visa-Mastercard-Infrastructure-for-Ad-Scaling-Cross-Border-Ops) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 128 · 推送 2026-10-28 · [GitHub](https://github.com/fgsdg7590-sys/-CoreGold---Enterprise-Virtual-Visa-Mastercard-Infrastructure-for-Ad-Scaling-Cross-Border-Ops) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向出海团队的 Visa/Mastercard 虚拟卡发卡服务推广页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fgsdg7590-sys/-CoreGold---Enterprise-Virtual-Visa-Mastercard-Infrastructure-for-Ad-Scaling-Cross-Border-Ops 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 109 --> 135
-    line [114, 111, 112, 119, 120, 121, 128, 133, 130, 130]
+    line [114, 111, 112, 119, 120, 121, 128, 133, 130, 128]
 ```
 
-2026-11-14 114 → 2026-12-13 130（+16）
+2026-11-15 114 → 2026-12-14 128（+14）
 
 
 ---

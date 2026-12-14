@@ -1,6 +1,6 @@
 # Zer0Qing/Mulin
 
-⭐ 115 · Kotlin · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Zer0Qing/Mulin) · [官网](https://museai.ltd) · 个人维护 · 中文 README
+⭐ 117 · Kotlin · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Zer0Qing/Mulin) · [官网](https://museai.ltd) · 个人维护 · 中文 README
 
 **本地优先的 Android 个人 AI 助手：接入自选模型并自动化手机任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Zer0Qing/Mulin 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 114 --> 118
+    line [115, 117]
 ```
 
-2026-12-12 115 → 2026-12-13 115（+0）
+2026-12-12 115 → 2026-12-14 117（+2）
 
 
 ---

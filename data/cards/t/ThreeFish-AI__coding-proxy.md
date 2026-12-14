@@ -1,6 +1,6 @@
 # ThreeFish-AI/coding-proxy
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ThreeFish-AI/coding-proxy) · [官网](https://threefish-ai.github.io/) · 组织维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ThreeFish-AI/coding-proxy) · [官网](https://threefish-ai.github.io/) · 组织维护 · 中文 README
 
 **面向 Claude Code 的多厂商代理：自动故障切换与格式转换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThreeFish-AI/coding-proxy 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-06", "2026-12-14"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-14 19 → 2026-12-13 21（+2）
+2026-11-15 19 → 2026-12-14 21（+2）
 
 
 ---

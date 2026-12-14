@@ -1,6 +1,6 @@
 # tanaikech/adk-gas
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tanaikech/adk-gas) · [官网](https://medium.com/google-cloud/agent-development-kit-for-google-apps-script-2413e97e8d84) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tanaikech/adk-gas) · [官网](https://medium.com/google-cloud/agent-development-kit-for-google-apps-script-2413e97e8d84) · 个人维护
 
 **面向 Google Apps Script 的 Agent 开发工具包，用 Gemini 构建 AI agent**
 
@@ -46,12 +46,12 @@ GASADK 是运行在 Google Apps Script 环境中的 Agent Development Kit，受 
 ```mermaid
 xychart-beta
     title "tanaikech/adk-gas 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-14 11 → 2026-12-13 13（+2）
+2026-11-15 11 → 2026-12-14 14（+3）
 
 
 ---

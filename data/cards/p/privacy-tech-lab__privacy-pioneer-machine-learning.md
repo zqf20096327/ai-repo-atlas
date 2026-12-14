@@ -1,6 +1,6 @@
 # privacy-tech-lab/privacy-pioneer-machine-learning
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-10-10 · [GitHub](https://github.com/privacy-tech-lab/privacy-pioneer-machine-learning) · [官网](https://www.privacytechlab.org/) · 组织维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/privacy-tech-lab/privacy-pioneer-machine-learning) · [官网](https://www.privacytechlab.org/) · 组织维护
 
 **为 Privacy Pioneer 浏览器扩展提供机器学习数据集与模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "privacy-tech-lab/privacy-pioneer-machine-learning 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

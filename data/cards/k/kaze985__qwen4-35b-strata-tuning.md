@@ -41,6 +41,18 @@
 > L7: Everything below is measured on one machine, not extrapolated. Where a number came from a
 > L33: |Engine|Strata 0.1.75.1, prebuilt Windows HIP package (archs gfx1200/gfx1201)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaze985/qwen4-35b-strata-tuning 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9bbf3356a89e` · [字段定义](../../DATASET.md)*

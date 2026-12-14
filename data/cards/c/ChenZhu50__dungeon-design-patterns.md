@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChenZhu50/dungeon-design-patterns 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "ChenZhu50/dungeon-design-patterns 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 26 --> 30
-    line [27, 29]
+    line [27, 29, 29]
 ```
 
-2026-12-12 27 → 2026-12-13 29（+2）
+2026-12-12 27 → 2026-12-14 29（+2）
 
 
 ---

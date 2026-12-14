@@ -40,6 +40,18 @@
 > L16: 这个仓库是一套面向开发者的中文 Agent Harness 源码教材。它不比较模型排行榜，也不复述产品功能列表。你会先用一个失败测试建立共同语言，再沿 DeepSeek Harness、Codex、Gemini CLI、Claud
 > L60: 正文会明确区分三类内容：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "plwslpld-arch/agent-harness-internals 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9811e088dfd0` · [字段定义](../../DATASET.md)*

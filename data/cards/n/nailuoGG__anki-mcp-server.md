@@ -1,6 +1,6 @@
 # nailuoGG/anki-mcp-server
 
-⭐ 258 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/nailuoGG/anki-mcp-server) · 个人维护
+⭐ 259 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/nailuoGG/anki-mcp-server) · 个人维护
 
 **让 LLM 通过 MCP 操作 Anki 记忆卡片库的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nailuoGG/anki-mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 253 --> 259
-    line [254, 255, 256, 257, 258, 258]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 253 --> 260
+    line [254, 255, 256, 257, 258, 259]
 ```
 
-2026-11-14 254 → 2026-12-13 258（+4）
+2026-11-15 254 → 2026-12-14 259（+5）
 
 
 ---

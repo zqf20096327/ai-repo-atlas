@@ -1,6 +1,6 @@
 # MassLab-SII/WorldAAKit
 
-⭐ 141 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MassLab-SII/WorldAAKit) · [官网](https://worldaa.sii.sh.cn/) · 组织维护
+⭐ 180 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MassLab-SII/WorldAAKit) · [官网](https://worldaa.sii.sh.cn/) · 组织维护
 
 **面向研究者的世界模型统一评测工具包（四类任务/八维能力）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MassLab-SII/WorldAAKit 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 78 --> 146
-    line [83, 141]
+    title "MassLab-SII/WorldAAKit 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 74 --> 189
+    line [83, 141, 180]
 ```
 
-2026-12-12 83 → 2026-12-13 141（+58）
+2026-12-12 83 → 2026-12-14 180（+97）
 
 
 ---

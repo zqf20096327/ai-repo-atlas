@@ -1,10 +1,10 @@
 # microsoft/work-iq
 
-⭐ 1,077 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
+⭐ 1,077 · PowerShell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
 
-**让 AI 助手接入 Microsoft 365 数据的 MCP 服务与 CLI**
+**连接 AI 助手与 Microsoft 365 数据的 MCP Server 与 CLI**
 
-微软官方的 Work IQ 插件合集，包含 MCP server、skills 和工具，将 GitHub Copilot 等 AI 助手连接到 Microsoft 365 数据。hosted 版插件无需本地 Node.js 运行时；另有独立 CLI（npm 全局安装）可启动 stdio MCP server。查询覆盖邮件、会议、文档、Teams 消息与人员，需租户管理员授予同意，检索可用性依租户而定，处于 Public Preview 阶段。
+Microsoft Work IQ 的官方插件集合与工具集：提供托管 MCP 端点插件（workiq）、独立 Node.js CLI（@microsoft/workiq）及生产力洞察等插件，将 AI 助手接入 Microsoft 365 的邮件、会议、文档、Teams、人员数据。使用前需租户管理员同意权限并配置租户计费；独立 CLI 需 Node.js 18+，可选 Files CLI 需 Node.js 20+。支持 GitHub Copilot CLI 插件安装、npm 全局安装、npx 直接运行及作为 MCP server 接入 IDE。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- hosted MCP 插件无需本地 Node.js 运行时
-- CLI 提供 ask/mcp/version 命令，支持交互模式与指定 agent 提问
-- 支持 win/linux/osx 的 x64 与 arm64 平台
-- 包含 productivity 洞察插件（邮件分诊、会议成本、组织架构等只读功能）
+- 托管 MCP 端点插件，无需本地 Node.js 运行时
+- workiq CLI 提供 ask / mcp / version 命令，支持 stdio MCP server
+- 查询邮件、会议、文档、Teams、人员五类 Microsoft 365 数据
+- 支持 win/linux/osx 的 x64 与 arm64 六种平台
 
 ## 适用场景
 
-- 让 Copilot 助手回答本周会议安排、总结特定邮件
-- 查找最近处理过的文档或 Teams 频道消息
-- 以独立 MCP server 形式接入编码 agent 或 IDE
+- 在 GitHub Copilot CLI 中用自然语言查询本周会议与邮件
+- 把 WorkIQ 作为 MCP server 接入 VS Code 等编码代理
+- 汇总 Teams 频道消息与查找近期处理过的文档
+- 以只读插件获取邮件分诊、会议成本等生产力洞察
 
 ## 场景标签
 
- · 领域:AI 工具集成/办公数据访问
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: > The official Microsoft Work IQ plugin collection for GitHub Copilot ✨
-> L5: Extend the power of GitHub Copilot with Work IQ plugins — MCP servers, skills, and tools that connect AI assistants 
-> L134: |`workiq mcp`|Start MCP stdio server for agent communication|
+> L5: Extend the power of agents with Work IQ plugins — MCP server, skills, and tools that connect AI assistants to your M
+> L15: The `workiq` plugin connects to a hosted MCP endpoint; it does not need a local
+> L133: |`workiq mcp`|Start MCP stdio server for agent communication|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/work-iq 星数(近 16 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 1058 --> 1078
     line [1059, 1060, 1061, 1063, 1064, 1063, 1066, 1068, 1069, 1071, 1073, 1074, 1075, 1076, 1077, 1077]
 ```
 
-2026-11-14 1,059 → 2026-12-13 1,077（+18）
+2026-11-15 1,059 → 2026-12-14 1,077（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `0bf2087f3f3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6e8ffde4ddcf` · [字段定义](../../DATASET.md)*

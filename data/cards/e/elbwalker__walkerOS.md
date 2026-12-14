@@ -1,6 +1,6 @@
 # elbwalker/walkerOS
 
-⭐ 356 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/elbwalker/walkerOS) · [官网](https://www.walkeros.io/) · 组织维护
+⭐ 357 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/elbwalker/walkerOS) · [官网](https://www.walkeros.io/) · 组织维护
 
 **面向开发者的开源事件采集/标签管理器，经 MCP 供 AI agent 使用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elbwalker/walkerOS 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 349 --> 357
-    line [350, 351, 353, 354, 355, 356]
+    title "elbwalker/walkerOS 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 349 --> 358
+    line [350, 351, 353, 354, 355, 356, 357]
 ```
 
-2026-11-14 350 → 2026-12-13 356（+6）
+2026-11-15 350 → 2026-12-14 357（+7）
 
 
 ---

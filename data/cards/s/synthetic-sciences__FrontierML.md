@@ -1,6 +1,6 @@
 # synthetic-sciences/FrontierML
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/synthetic-sciences/FrontierML) · [官网](https://frontierml.ai) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/synthetic-sciences/FrontierML) · [官网](https://frontierml.ai/) · 组织维护
 
 **评估 AI agent 自主开展 ML 研究的 15 个开放式基准任务集**
 
@@ -46,12 +46,12 @@ Synthetic Sciences 发布的 25 个开放式 ML 研究问题中的 15 个，以 
 ```mermaid
 xychart-beta
     title "synthetic-sciences/FrontierML 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-13"]
+    x-axis ["2026-12-03", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-13 3（+0）
+2026-12-03 3 → 2026-12-14 3（+0）
 
 
 ---

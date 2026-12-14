@@ -1,6 +1,6 @@
 # vespa-engine/pyvespa
 
-⭐ 177 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vespa-engine/pyvespa) · [官网](https://vespa-engine.github.io/pyvespa/) · 组织维护
+⭐ 177 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vespa-engine/pyvespa) · [官网](https://vespa-engine.github.io/pyvespa/) · 组织维护
 
 **Vespa 搜索/服务引擎的 Python API 客户端库**
 
@@ -45,12 +45,12 @@ pyvespa 是开源大数据服务引擎 Vespa 的 Python API 封装，供开发�
 ```mermaid
 xychart-beta
     title "vespa-engine/pyvespa 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
     y-axis "stars" 175 --> 178
     line [176, 177, 177]
 ```
 
-2026-11-14 176 → 2026-12-13 177（+1）
+2026-11-15 176 → 2026-12-14 177（+1）
 
 
 ---

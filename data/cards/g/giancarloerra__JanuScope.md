@@ -46,12 +46,12 @@ JanuScope 是运行在 MCP 客户端与 MCP 服务器之间的本地策略代理
 ```mermaid
 xychart-beta
     title "giancarloerra/JanuScope 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-14 33 → 2026-12-13 33（+0）
+2026-11-15 33 → 2026-12-14 33（+0）
 
 
 ---

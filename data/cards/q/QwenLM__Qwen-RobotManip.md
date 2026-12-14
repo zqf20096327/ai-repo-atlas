@@ -1,6 +1,6 @@
 # QwenLM/Qwen-RobotManip
 
-⭐ 189 · 推送 2026-06-29 · [GitHub](https://github.com/QwenLM/Qwen-RobotManip) · 组织维护 · 中文 README
+⭐ 190 · 推送 2026-06-29 · [GitHub](https://github.com/QwenLM/Qwen-RobotManip) · 组织维护 · 中文 README
 
 **机器人操作基础模型：面向研究者的 VLA 模型技术报告仓库**
 
@@ -45,12 +45,12 @@ Qwen 团队的视觉-语言-动作（VLA）机器人操作基础模型官方仓�
 ```mermaid
 xychart-beta
     title "QwenLM/Qwen-RobotManip 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-28", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 187 --> 190
-    line [188, 189, 188, 189, 189]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-28", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 187 --> 191
+    line [188, 189, 188, 189, 190]
 ```
 
-2026-11-14 188 → 2026-12-13 189（+1）
+2026-11-15 188 → 2026-12-14 190（+2）
 
 
 ---

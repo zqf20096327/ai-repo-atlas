@@ -1,6 +1,6 @@
 # aiming-lab/AutoHarness
 
-⭐ 474 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/aiming-lab/AutoHarness) · 组织维护 · 中文 README
+⭐ 475 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/aiming-lab/AutoHarness) · 组织维护 · 中文 README
 
 **给 AI Agent 开发者的治理框架：包裹 LLM 客户端实现工具治理**
 
@@ -46,12 +46,12 @@ AutoHarness 是面向 AI agent 开发者的轻量级治理框架，核心机制�
 ```mermaid
 xychart-beta
     title "aiming-lab/AutoHarness 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 468 --> 475
-    line [469, 470, 471, 472, 473, 474, 474]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 468 --> 476
+    line [469, 470, 471, 472, 473, 474, 475]
 ```
 
-2026-11-14 469 → 2026-12-13 474（+5）
+2026-11-15 469 → 2026-12-14 475（+6）
 
 
 ---

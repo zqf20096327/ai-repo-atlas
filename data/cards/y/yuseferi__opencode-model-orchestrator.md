@@ -1,6 +1,6 @@
 # yuseferi/opencode-model-orchestrator
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuseferi/opencode-model-orchestrator) · [官网](https://www.npmjs.com/package/opencode-model-orchestrator) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yuseferi/opencode-model-orchestrator) · [官网](https://www.npmjs.com/package/opencode-model-orchestrator) · 个人维护
 
 **OpenCode 的成本感知子代理路由插件：主模型规划，便宜模型干活**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuseferi/opencode-model-orchestrator 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-10 5 → 2026-12-13 5（+0）
+2026-12-10 5 → 2026-12-14 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tzohar/PassLLM
 
-⭐ 149 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护 · 中文 README
+⭐ 155 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护 · 中文 README
 
 **基于 PII 与 LoRA 微调的定向密码猜测工具**
 
@@ -45,13 +45,13 @@ USENIX 2025 论文 PassLLM 的独立 PyTorch 实现，将 7B/4B 参数 LLM 经 L
 
 ```mermaid
 xychart-beta
-    title "Tzohar/PassLLM 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 131 --> 150
-    line [132, 133, 134, 136, 137, 149]
+    title "Tzohar/PassLLM 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 130 --> 157
+    line [132, 133, 134, 136, 137, 149, 155]
 ```
 
-2026-11-14 132 → 2026-12-13 149（+17）
+2026-11-15 132 → 2026-12-14 155（+23）
 
 
 ---

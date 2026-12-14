@@ -1,6 +1,6 @@
 # EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough
 
-⭐ 110 · 推送 2026-11-27 · [GitHub](https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 108 · 推送 2026-11-27 · [GitHub](https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向新手的 CoreGold 虚拟卡开户与 Apple Pay/Google Pay 绑定教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough 星数(近 11 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 119
-    line [11, 28, 44, 74, 87, 95, 105, 106, 109, 110]
+    line [11, 28, 44, 74, 87, 95, 105, 106, 109, 110, 108]
 ```
 
-2026-11-28 11 → 2026-12-13 110（+99）
+2026-11-28 11 → 2026-12-14 108（+97）
 
 
 ---

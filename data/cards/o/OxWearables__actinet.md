@@ -1,6 +1,6 @@
 # OxWearables/actinet
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OxWearables/actinet) · [官网](https://actinet.readthedocs.io/) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/OxWearables/actinet) · [官网](https://actinet.readthedocs.io/) · 组织维护
 
 **腕部加速度计数据的人类活动分类工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OxWearables/actinet 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-14 16 → 2026-12-13 16（+0）
+2026-11-15 16 → 2026-12-14 16（+0）
 
 
 ---

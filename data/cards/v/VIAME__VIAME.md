@@ -1,10 +1,10 @@
 # VIAME/VIAME
 
-⭐ 348 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
+⭐ 348 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
 
-**面向科研的计算机视觉工具包：目标检测、跟踪、标注与训练**
+**面向 DIY 人工智能的计算机视觉应用套件，覆盖检测/跟踪/标注**
 
-VIAME 是支持自助式 AI 的计算机视觉应用与工具包，功能包括目标检测、跟踪、数据标注、多相机处理、尺寸测量、图像增强、快速模型生成、基于查询的搜索、拼接与算法评测。最初面向海洋物种分析，现可作为通用 CV 工具包使用。底层提供可多线程连接 C++/Python 节点的 pipeline 框架，算法集成于桌面与 Web 界面（DIVE）。分发形式含 Windows/Linux 桌面二进制包、Docker 镜像与 PyPI 包；GPU 版需 NVIDIA 驱动 570.65+，CPU 版无需；macOS 仅支持 Web 与独立标注工具。
+计算机视觉应用与工具集，最初面向海洋物种分析，现作为通用 CV 工具包使用。功能包括目标检测、目标跟踪、数据标注、多相机处理、尺寸测量、图像增强、快速模型生成、基于查询的检索、拼接与算法评估。核心是可连接 C++/Python 节点的多线程流水线框架，算法通过桌面 GUI、Web 界面、命令行与 Python 包（pypi，Python 3.10–3.14）多种形态交付。提供预构建二进制、Docker 镜像与源码构建路径；GPU 版需 NVIDIA 驱动 570.65 以上及 8GB 显存以上 GPU，macOS 不支持完整桌面版。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ VIAME 是支持自助式 AI 的计算机视觉应用与工具包，功能包括�
 
 ## 能力要点
 
-- 目标检测、跟踪、标注、训练、评测于一体的 CV 工具链
-- C++/Python 节点可多线程连接的 pipeline 框架
-- 提供桌面二进制、Docker、PyPI（Python 3.10-3.14）多种分发形式
-- 配套 DIVE 桌面/Web 标注界面与公开标注档案库
+- 目标检测/跟踪/标注/搜索/尺寸测量等功能的流水线框架，连接 C++/Python 节点
+- 多形态分发：桌面二进制、Docker 镜像、pypi Python 包、源码构建
+- GPU 版本依赖 NVIDIA 驱动（≥570.65）与 8GB+ VRAM 的 CUDA GPU
+- 附带 Model Zoo/add-ons 机制下载更大模型与附加包
 
 ## 适用场景
 
-- 对海洋/生态视频做物种检测、跟踪与计数分析
-- 为图像视频数据集做标注并训练检测模型
-- 评测与对比计算机视觉算法流水线
+- 对水下/海洋物种影像做检测与跟踪分析
+- 对视频序列进行标注与训练检测器
+- 多相机影像处理与图像增强
+- 对检测/跟踪算法做评估比较
 
 ## 场景标签
 
-`目标检测` `科研工具` `图像视频处理` · 领域:学习与行业
+`目标检测` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: VIAME is a computer vision application designed for do-it-yourself artificial intelligence
-> L7: VIAME now contains many algorithms and libraries, and is useful as a generic computer vision
+> L8: toolkit. It contains a number of tools for accomplishing the above, a pipeline framework
+> L110: VIAME is available on pypi (for Python 3.10 through 3.14), with wrappers around both
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "VIAME/VIAME 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-13"]
+    title "VIAME/VIAME 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-14"]
     y-axis "stars" 344 --> 349
-    line [345, 346, 345, 346, 347, 348, 348]
+    line [346, 345, 346, 347, 348, 348]
 ```
 
-2026-11-14 345 → 2026-12-13 348（+3）
+2026-11-15 346 → 2026-12-14 348（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3da3b3ac37be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `3c028ad224b8` · [字段定义](../../DATASET.md)*

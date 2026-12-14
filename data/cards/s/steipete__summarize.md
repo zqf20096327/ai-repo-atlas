@@ -1,10 +1,10 @@
 # steipete/summarize
 
-⭐ 6,906 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
+⭐ 6,907 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
 
-**开发者用的内容摘要 CLI：输入 URL/视频/播客即得要点**
+**面向开发者的链接/音视频内容摘要 CLI 与浏览器扩展**
 
-一个从网页、PDF、图片、YouTube、播客及音视频文件提取干净文本并生成摘要的工具，提供 Node.js CLI 与 Chrome/Firefox 浏览器扩展两种形态。纯内容提取无需 API key；模型摘要通过配置的 provider 或已登录的编码 CLI 完成，支持 provider/model 命名与自动选择。提供 --json 自动化输出、幻灯片帧提取、ONNX 本地转写等路径；npm 包需 Node.js 24+，另有 Homebrew 独立构建。
+从网页、PDF/图片/文本文件、YouTube、播客及音视频中提取干净文本并生成摘要，提供 Node.js CLI、npm 核心库与 Chrome 侧边栏/Firefox 侧边栏扩展。无 API key 时可做纯内容提取（Readability，含 Markdown 与 Firecrawl 回退）；模型摘要需配置 provider 或认证编码 CLI。媒体处理优先使用已有字幕/转录，回退到本地或云端转录；原生 ffmpeg/yt-dlp/tesseract 为可选扩展，并内置 WebAssembly FFmpeg 路径。要求 Node.js 24+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多源输入：网页、PDF/图片、YouTube、播客、音视频
-- 无需 API key 的 --extract 纯提取模式
-- 多 provider 接入：API、OpenAI 兼容端点、Ollama、编码 CLI
-- Chrome Side Panel / Firefox Sidebar 扩展与 CLI daemon 配对
+- 多源输入：网页、PDF/图片/文本、YouTube、播客、音视频与视频幻灯片
+- 无 API key 即可 --extract 纯提取；模型摘要支持 provider/model 配置与 auto 选择
+- 扩展直连模式无需伴生服务；可选 daemon 接入 CLI 模型后端、OCR 与共享缓存
+- 14 种界面语言本地化，摘要语言独立设置
 
 ## 适用场景
 
-- 快速获取网页或长文的核心要点
-- 给 YouTube 视频和播客生成文字摘要
-- 用 --json 把摘要集成进自动化流水线
-- 在浏览器侧边栏中与当前标签页内容对话
+- 给网页/长文生成要点摘要供阅读或归档
+- 把 YouTube 视频和播客转成文字稿与摘要
+- 在浏览器侧边栏直接总结当前标签页并与内容对话
+- 通过 --json 输出把提取/摘要集成进自动化流程
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L8: Summarize extracts clean text and produces summaries from web pages, files, YouTube videos, podcasts, and other audi
+> L46: For a model-generated summary, configure a supported provider or use an authenticated coding CLI:
 > L104: Model IDs use `provider/model` names. Summarize works with configured API providers, OpenAI-compatible endpoints, 
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "steipete/summarize 星数(近 20 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 6798 --> 6915
-    line [6807, 6823, 6844, 6860, 6866, 6867, 6870, 6874, 6875, 6874, 6877, 6881, 6884, 6885, 6889, 6895, 6896, 6898, 6903, 6906]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 6815 --> 6915
+    line [6823, 6844, 6860, 6866, 6867, 6870, 6874, 6875, 6874, 6877, 6881, 6884, 6885, 6889, 6895, 6896, 6898, 6903, 6906, 6907]
 ```
 
-2026-11-14 6,807 → 2026-12-13 6,906（+99）
+2026-11-15 6,823 → 2026-12-14 6,907（+84）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5be65d9b879c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `1daa27f0a617` · [字段定义](../../DATASET.md)*

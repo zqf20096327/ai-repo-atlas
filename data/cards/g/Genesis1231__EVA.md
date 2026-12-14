@@ -1,6 +1,6 @@
 # Genesis1231/EVA
 
-⭐ 26 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Genesis1231/EVA) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Genesis1231/EVA) · 个人维护
 
 **给个人用户的多模态实验性语音助手：可本地或 API 运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Genesis1231/EVA 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-14 26 → 2026-12-13 26（+0）
+2026-11-15 26 → 2026-12-14 27（+1）
 
 
 ---

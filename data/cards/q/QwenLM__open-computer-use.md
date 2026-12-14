@@ -1,10 +1,10 @@
 # QwenLM/open-computer-use
 
-⭐ 363 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/QwenLM/open-computer-use) · 组织维护 · 中文 README
+⭐ 369 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QwenLM/open-computer-use) · 组织维护 · 中文 README
 
-**面向 AI agent 的桌面/浏览器控制 MCP 服务与 SDK**
+**为 AI agent 提供桌面/浏览器控制能力的 MCP 运行时与 SDK**
 
-从 Qwen Code 迁出的开发快照（0.28），提供原生桌面驱动、TypeScript 与 Python SDK、持久化 JavaScript MCP 服务器及 Chrome 扩展，供 Qwen Code 或任意 AI agent 通过系统无障碍 API 控制 macOS、Linux 与 Windows 桌面及浏览器。各组件可独立于 Qwen Code 运行，需从源码构建（Node.js 22+、Rust、Python 3、C/C++ 编译器），原生 Wayland 与 Windows 浏览器注册尚不支持，快照存在未解决的 macOS 原生崩溃调查。
+从 Qwen Code 中提取的 0.28 开发快照，包含原生桌面驱动（cua-driver）、TypeScript 与 Python SDK、常驻 JavaScript MCP 服务器及 Chrome 扩展，可脱离 Qwen Code 独立运行。通过操作系统辅助功能 API 控制 macOS、Linux（X11/XWayland）与 Windows 桌面；浏览器使用需安装扩展与原生消息主机。任何 stdio MCP 客户端可在构建后接入，MCP 服务器提供 js 与 js_reset 工具并预载 cua API 文档。不支持原生 Wayland，Windows 浏览器注册未实现，快照存在未解决的 macOS 原生崩溃调查。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 桌面驱动 + TS/Python SDK + 持久化 JS MCP 服务器 + Chrome 扩展多组件组合
-- 通过操作系统无障碍 API 控制 macOS、Windows 与 Linux X11/XWayland 桌面
-- MCP 服务器提供 js/js_reset，JavaScript 会话预加载 cua 及 API 文档
-- 可独立于 Qwen Code 运行，适配任意 stdio MCP 客户端
+- 桌面驱动 + TS/Python SDK + MCP 服务器 + Chrome 扩展多组件结构
+- 通过辅助功能 API 控制 macOS、Windows、Linux X11/XWayland
+- 任意 stdio MCP 客户端可配置接入，服务器预载 cua API 文档
+- 各组件独立版本号，包名与扩展标识对现有消费者保持不变
 
 ## 适用场景
 
-- 让支持 MCP 的 AI agent 操作桌面应用与浏览器
-- 为自动化 agent 集成 TypeScript 或 Python SDK
-- 自建计算机使用运行时并参与上游开发
+- 让 AI agent 通过 MCP 控制桌面应用与浏览器完成任务
+- 为自建 agent 接入计算机使用（computer use）能力
+- 基于 SDK 开发自己的桌面自动化工具
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: Computer Use and Browser Use runtimes for AI agents. This repository contains
-> L6: the native desktop driver, TypeScript and Python SDKs, a persistent JavaScript
-> L22: |Persistent JavaScript MCP server|@qwen-code/node-repl-mcp|0.31.0|
+> L61: The server provides `js` and `js_reset`. Its JavaScript session preloads `cua`
+> L63: normal permissions. Browser Use additionally needs the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "QwenLM/open-computer-use 星数(近 20 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 316 --> 367
-    line [320, 321, 320, 321, 322, 323, 326, 325, 327, 328, 332, 334, 336, 337, 338, 339, 342, 351, 358, 363]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 316 --> 373
+    line [321, 320, 321, 322, 323, 326, 325, 327, 328, 332, 334, 336, 337, 338, 339, 342, 351, 358, 363, 369]
 ```
 
-2026-11-14 320 → 2026-12-13 363（+43）
+2026-11-15 321 → 2026-12-14 369（+48）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6fb355c0fea2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a2e4c4f3e4ff` · [字段定义](../../DATASET.md)*

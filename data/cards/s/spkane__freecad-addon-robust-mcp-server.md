@@ -1,6 +1,6 @@
 # spkane/freecad-addon-robust-mcp-server
 
-⭐ 291 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/spkane/freecad-addon-robust-mcp-server) · [官网](https://spkane.github.io/freecad-addon-robust-mcp-server/) · 个人维护
+⭐ 292 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/spkane/freecad-addon-robust-mcp-server) · [官网](https://spkane.github.io/freecad-addon-robust-mcp-server/) · 个人维护
 
 **连接 AI 助手与 FreeCAD 的 MCP 服务器，AI 辅助 3D 建模调试**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "spkane/freecad-addon-robust-mcp-server 星数(近 16 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 268 --> 293
-    line [270, 271, 274, 275, 276, 280, 281, 280, 281, 282, 283, 284, 286, 289, 291, 291]
+    title "spkane/freecad-addon-robust-mcp-server 星数(近 15 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 269 --> 294
+    line [271, 274, 275, 276, 280, 281, 280, 281, 282, 283, 284, 286, 289, 291, 292]
 ```
 
-2026-11-14 270 → 2026-12-13 291（+21）
+2026-11-15 271 → 2026-12-14 292（+21）
 
 
 ---

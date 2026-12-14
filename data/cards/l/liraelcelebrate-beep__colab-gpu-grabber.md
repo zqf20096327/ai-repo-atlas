@@ -1,6 +1,6 @@
 # liraelcelebrate-beep/colab-gpu-grabber
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liraelcelebrate-beep/colab-gpu-grabber) · 个人维护 · 中文 README
+⭐ 34 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liraelcelebrate-beep/colab-gpu-grabber) · 个人维护 · 中文 README
 
 **给 Colab Pro 用户自动蹲守抢高配 GPU 的 Chrome 扩展**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "liraelcelebrate-beep/colab-gpu-grabber 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 8 --> 33
-    line [10, 11, 15, 21, 31]
+    title "liraelcelebrate-beep/colab-gpu-grabber 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 8 --> 36
+    line [10, 11, 15, 21, 31, 34]
 ```
 
-2026-12-07 10 → 2026-12-13 31（+21）
+2026-12-07 10 → 2026-12-14 34（+24）
 
 
 ---

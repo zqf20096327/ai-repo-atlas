@@ -1,6 +1,6 @@
 # unixwin/WinuxCmd
 
-⭐ 279 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
+⭐ 280 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
 
 **给 Windows 用户提供 176 个原生 Linux 命令的单文件工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "unixwin/WinuxCmd 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 272 --> 280
-    line [273, 274, 275, 277, 278, 279, 279]
+    title "unixwin/WinuxCmd 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 273 --> 281
+    line [274, 275, 277, 278, 279, 280]
 ```
 
-2026-11-14 273 → 2026-12-13 279（+6）
+2026-11-15 274 → 2026-12-14 280（+6）
 
 
 ---

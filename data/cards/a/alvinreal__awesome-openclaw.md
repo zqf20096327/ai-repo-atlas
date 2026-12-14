@@ -1,6 +1,6 @@
 # alvinreal/awesome-openclaw
 
-⭐ 752 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/alvinreal/awesome-openclaw) · [官网](https://clawisthelaw.com) · 个人维护
+⭐ 751 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/alvinreal/awesome-openclaw) · [官网](https://clawisthelaw.com) · 个人维护
 
 **OpenClaw 生态资源清单：官方项目、面板、部署工具聚合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alvinreal/awesome-openclaw 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-14"]
     y-axis "stars" 750 --> 754
-    line [751, 752, 753, 752, 753, 752, 752]
+    line [751, 752, 753, 752, 753, 752, 751]
 ```
 
-2026-11-14 751 → 2026-12-13 752（+1）
+2026-11-15 751 → 2026-12-14 751（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wizrads/MouseSeg
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/wizrads/MouseSeg) · [官网](https://mouseseg.joeyschulz.com) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/wizrads/MouseSeg) · [官网](https://mouseseg.joeyschulz.com) · 个人维护
 
 **小鼠 CT 器官与皮下肿瘤 3D 分割命令行工具，CPU 十秒内完成**
 
@@ -40,6 +40,18 @@
 
 > L3: Open-source 3D murine micro-CT and cone-beam CT (CBCT) segmentation of 10 organs at risk (OARs), subcutaneous xenogr
 > L15: - **Zero GPU and zero PyTorch required for inference** (`numpy`, `scipy`, `nibabel`, `onnxruntime` only).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wizrads/MouseSeg 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

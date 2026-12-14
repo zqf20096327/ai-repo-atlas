@@ -1,10 +1,10 @@
 # node9-ai/node9-proxy
 
-⭐ 228 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
+⭐ 228 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
-**为 AI agent 工具调用提供访问控制与审计的安全网关**
+**给 AI 编码代理设置访问控制的门卫：拦截、审批、留痕**
 
-node9 位于 agent 与其工具调用之间，对每次调用判定允许、拦截或挂起待审批，并记录审计日志。默认拦截读取 ~/.ssh、~/.aws、.env 及私钥，对破坏性 git、无 WHERE 的 SQL、curl|bash、未授权 sudo 挂起等待人工批准；命令以 shell AST 解析而非文本匹配。提供 CLI 本地防护（离线可用、无需账号）、GitHub Action 仓库扫描、团队仪表盘三种接入方式，也可作为 MCP server 运行。支持十二种 agent 客户端与任意 MCP 服务器。
+node9 是面向 AI 编码代理的开源访问控制工具，以三种形式交付：扫描 PR 中代理配置的 GitHub Action、拦截每次工具调用的本机 CLI，以及团队级 OWASP Agentic Top 10 报告。CLI 挂在代理的 hook 中，默认阻止读取 ~/.ssh、~/.aws、.env 等凭据，破坏性 git、无 WHERE 的 SQL、curl|bash 等操作需人工批准，其余写入审计记录。命令按 shell AST 解析防止绕过；需 Node.js 22+，本地防护离线可用，也可作为 MCP 服务器运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ node9 位于 agent 与其工具调用之间，对每次调用判定允许、拦�
 
 ## 能力要点
 
-- 拦截/挂起/放行三种策略：凭证文件默认拦截，破坏性操作挂起待审批
-- shell AST 解析判定，包装命令不绕过规则
-- 三种接入：本地 CLI、GitHub Action PR 扫描、团队仪表盘
-- 可作为 MCP server 暴露状态、审计记录与策略解释
+- 凭据监牢：从每个工具阻止读取 ~/.ssh、~/.aws、.env 与私钥
+- 破坏性 git、无 WHERE SQL、curl|bash、越权 sudo 需人工批准
+- shell AST 解析判定命令意图，防包装绕过
+- GitHub Action 扫描 PR 中可被利用的代理配置，无需账号与密钥
 
 ## 适用场景
 
-- 防止被入侵的 agent 读取 SSH 密钥与云凭证
-- 在 agent 会话中审批危险操作（删文件、force push）
-- CI 中扫描 PR 是否可劫持仓库内的 agent
-- 团队集中查看所有机器上 agent 的操作记录
+- 防止被入侵的 npm 包驱动本机 AI 代理窃取 SSH 密钥与云凭据
+- 团队集中查看各机器代理操作记录并审批高危动作
+- CI 中检查 PR 是否引入可被陌生人操控的代理工作流
 
 ## 场景标签
 
@@ -47,13 +46,13 @@ node9 位于 agent 与其工具调用之间，对每次调用判定允许、拦�
 ```mermaid
 xychart-beta
     title "node9-ai/node9-proxy 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 224 --> 229
     line [225, 226, 227, 228, 228]
 ```
 
-2026-11-14 225 → 2026-12-13 228（+3）
+2026-11-15 225 → 2026-12-14 228（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a314f0ba4c6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `fb08d21acc0a` · [字段定义](../../DATASET.md)*

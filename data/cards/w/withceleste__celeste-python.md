@@ -1,10 +1,10 @@
 # withceleste/celeste-python
 
-⭐ 229 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/withceleste/celeste-python) · [官网](https://withceleste.ai/) · 组织维护
+⭐ 229 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/withceleste/celeste-python) · [官网](https://withceleste.ai/) · 组织维护
 
-**多模态 AI 的类型安全 Python 基础原语库，统一接口接多家提供商**
+**为 Python 开发者提供多模态多供应商统一的 AI SDK**
 
-面向开发者的 Python SDK，用单一接口封装 OpenAI、Anthropic、Gemini、Mistral 等 15+ 提供商的多模态操作（文本/图像/音频/视频的生成、分析、转录、嵌入等）。不依赖各厂商 SDK，直接通过 HTTP 调用，参数经 Pydantic 校验并在调用前本地报错。切换提供商只需改配置字符串。定位为原语层而非框架，不含 agents/chains 抽象；部分能力（音频/视频生成、部分 upscale/embed）标注为 Planned。pip/uv 安装，MIT 许可。
+一个类型安全的 Python SDK，为文本、图像、音频、视频、嵌入等多模态操作提供统一接口，覆盖 OpenAI、Anthropic、Gemini、Mistral、Ollama 等 15+ 供应商，切换供应商只需改动一个配置字符串。基于 Pydantic 提供校验与 IDE 补全，约束在 API 调用前本地报错；不依赖供应商 SDK，直接使用 HTTP。定位为原语层而非框架，不含 agents 与 chains。MIT 许可，通过 pip/uv 安装。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单一接口覆盖 15+ 提供商的文本/图像/音频/视频多模态操作
-- 无厂商 SDK 依赖，纯 HTTP 调用
-- Pydantic 全量校验，约束参数在 API 调用前本地报错
-- 改一行配置即可切换提供商
+- 统一接口覆盖 15+ 供应商，单行配置切换
+- 文本/图像/音频/视频/嵌入/搜索均为一等公民
+- Pydantic 全量校验，调用前本地抛出约束错误
+- 无供应商 SDK 依赖，纯 HTTP 实现
 
 ## 适用场景
 
-- 在多个模型提供商之间统一调用方式，避免绑定单一厂商 SDK
-- 在同一个应用中处理文本、图像、音频等多模态任务
-- 构建需要类型校验与 IDE 补全的多模态 AI 应用
+- 在一个项目中调用多家模型供应商并随时切换
+- 为应用添加图像生成、音频转录等多模态能力
+- 用类型安全方式封装模型调用而不引入 agent 框架
 
 ## 场景标签
 
-`多模态` `模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
-> L31: - **Unified Interface:** One API for OpenAI, Anthropic, Gemini, Mistral, and 14+ others.
+> L29: Type-safe, modality/provider-agnostic primitives.
 > L35: - **Primitives, Not Frameworks:** No agents, no chains, no magic. Just clean I/O.
+> L46: ## 15+ providers. Zero lock-in.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "withceleste/celeste-python 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-28", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-28", "2026-12-14"]
     y-axis "stars" 227 --> 231
     line [228, 230, 229, 229]
 ```
 
-2026-11-14 228 → 2026-12-13 229（+1）
+2026-11-15 228 → 2026-12-14 229（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `e5577c26e62c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f6147ea9a986` · [字段定义](../../DATASET.md)*

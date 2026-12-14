@@ -1,6 +1,6 @@
 # snooky234/scribedog
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/snooky234/scribedog) · [官网](https://sourceforge.net/projects/scribedog/) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/snooky234/scribedog) · [官网](https://sourceforge.net/projects/scribedog/) · 个人维护
 
 **本地优先的私有 Markdown 笔记编辑器，AI 可选本地运行**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "snooky234/scribedog 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-13"]
+    title "snooky234/scribedog 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-14"]
     y-axis "stars" 20 --> 25
-    line [21, 22, 21, 22, 23, 24, 24]
+    line [22, 21, 22, 23, 24, 24]
 ```
 
-2026-11-14 21 → 2026-12-13 24（+3）
+2026-11-15 22 → 2026-12-14 24（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # langbot-app/LangBot
 
-⭐ 23,311 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
+⭐ 24,074 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
-**多平台聊天机器人平台：让 AI agents 在 IM 对话中干活**
+**把 AI 助手/Agent 接入各聊天平台的机器人框架**
 
-面向 LLM 时代的即时通讯机器人平台，可自托管或使用云服务。将 AI 助手接入 Slack、Discord、Telegram、微信/QQ、飞书、钉钉等聊天应用，提供工作流画布、Agent、知识库编排与插件系统；支持多轮上下文、工具调用、流式输出与代码沙箱，通过 Web 仪表盘管理机器人与模型。运行时含异常处理、限流、敏感词过滤与调用日志监控，提供 MCP Server 与 CLI（lbctl）供 agents 操作实例。
+自托管或云端使用的开源机器人框架，将 AI 助手接入 Discord、Telegram、Slack、QQ、微信/企业微信、飞书、钉钉等聊天应用，用于社群维护、团队内部问答与客服回复。核心机制包括可视化工作流编排、Agent 与知识库、插件/MCP/技能扩展市场、Web 控制台统一管理多平台机器人，以及异常处理、限流、敏感词过滤、调用日志监控等运营能力。聊天平台适配分官方维护与社区维护两类；官方维护列表外的平台（如 Matrix、WhatsApp）由社区适配器覆盖。
 
 ## 筛选速览
 
@@ -26,40 +26,40 @@
 
 ## 能力要点
 
-- 官方维护 Discord/Telegram/Slack/LINE/QQ/微信/企微/飞书/钉钉适配器，社区维护 KOOK/Matrix/Mattermost/Satori
-- 接入 OpenAI/Claude/Gemini/DeepSeek/通义千问/智谱/Moonshot/xAI 云端模型，Ollama 与 LM Studio 本地模型
-- 对接 Dify、Coze、n8n、Langflow 已有应用，支持 MCP 外部工具与扩展市场插件
-- 内置 MCP Server、lbctl CLI、skills/ 目录与 llms.txt 供 coding agents 部署管理
+- 支持 9 个官方维护聊天平台与多个社区适配器
+- 可视化工作流画布，可接入既有 n8n/Dify/Coze/Langflow 应用
+- 插件、MCP 服务器与技能的扩展市场
+- 内置 MCP Server 与 lbctl CLI，供 AI agent 部署和管理实例
 
 ## 适用场景
 
-- 在社区群里让 bot 依据社群文档回答新成员问题
-- 在 Slack/飞书/企微中让团队搜索内部文档、总结讨论
-- 把产品指南和 FAQ 做成知识库，用于企微客服或公众号答疑
-- 用工作流跑定时提醒、活动报名与告警转发
+- 在 Discord/QQ 群里用社区文档回答新成员问题
+- 在企微客服和公众号里用知识库回复常见问题
+- 把已建好的 Dify agent 直接接入多个聊天渠道
+- 用定时/事件触发的工作流自动处理群通知与报名
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `工作流自动化` `RAG` · 领域:效率与自动化
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: LangBot - Easy-to-use global IM bot platform designed for the LLM era | Product Hunt
-> L110: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
-> L120: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
+> L8:  Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your communit
+> L111: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
+> L121: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langbot-app/LangBot 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 18554 --> 23743
-    line [18986, 19018, 19045, 19060, 19083, 19098, 19118, 19137, 19150, 19171, 19211, 19233, 19248, 19262, 19281, 19300, 19326, 19353, 19369, 19382, 19414, 19892, 20805, 22327, 23311]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 18513 --> 24579
+    line [19018, 19045, 19060, 19083, 19098, 19118, 19137, 19150, 19171, 19211, 19233, 19248, 19262, 19281, 19300, 19326, 19353, 19369, 19382, 19414, 19892, 20805, 22327, 23311, 24074]
 ```
 
-2026-11-14 18,986 → 2026-12-13 23,311（+4,325）
+2026-11-15 19,018 → 2026-12-14 24,074（+5,056）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fbfeb5f78f9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c864615b4c1b` · [字段定义](../../DATASET.md)*

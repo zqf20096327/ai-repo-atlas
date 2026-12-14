@@ -1,6 +1,6 @@
 # Dicklesworthstone/fast_vector_similarity
 
-⭐ 430 · Rust · 推送 2026-12-11 · [GitHub](https://github.com/Dicklesworthstone/fast_vector_similarity) · [官网](https://pypi.org/project/fast-vector-similarity/) · 个人维护
+⭐ 431 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Dicklesworthstone/fast_vector_similarity) · [官网](https://pypi.org/project/fast-vector-similarity/) · 个人维护
 
 **Rust 向量相似度计算库，带 Python 绑定与 top-k 检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/fast_vector_similarity 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-14"]
     y-axis "stars" 428 --> 432
-    line [430, 429, 430, 431, 430, 430]
+    line [430, 429, 430, 431, 430, 431]
 ```
 
-2026-11-14 430 → 2026-12-13 430（+0）
+2026-11-15 430 → 2026-12-14 431（+1）
 
 
 ---

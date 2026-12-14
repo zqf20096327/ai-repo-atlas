@@ -1,6 +1,6 @@
 # EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio
 
-⭐ 63 · 推送 2026-12-11 · [GitHub](https://github.com/EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio) · 个人维护
+⭐ 62 · 推送 2026-12-11 · [GitHub](https://github.com/EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio) · 个人维护
 
 **本地离线运行 LLM、图像与视频 AI 模型的桌面应用**
 
@@ -38,6 +38,18 @@
 ## 证据(README 行号)
 
 > L9: All-in-one desktop app to run local LLMs, image, and video AI models offline
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 61 --> 64
+    line [63, 62]
+```
+
+2026-12-13 63 → 2026-12-14 62（-1）
 
 
 ---

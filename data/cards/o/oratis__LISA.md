@@ -1,10 +1,10 @@
 # oratis/LISA
 
-⭐ 244 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
+⭐ 244 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
 
-**开源个人 AI 助手：规划、写作与个人知识管理**
+**开源个人 AI 助手：规划、写作、知识库与编码代理协调**
 
-面向个人的开源 AI 助手，覆盖日程规划、消息起草与个人知识库（链接保存、文章/视频转录摄取、wiki 搜索），并可在 Mac 上协调 Claude Code、Codex 等编程 agent。提供 Mac 应用、CLI/自托管 Web、LISA Cloud 与 iOS 客户端四种入口；持久化身份、记忆与反思机制（SOUL/DESIRES/HEARTBEAT/Rêve）维持跨会话上下文。云与本地为独立实例，数据不自动同步；远程模型会将上下文发送给对应服务商。MIT 许可，安装需 Node 22.19+ 或直接下载 DMG。
+面向个人用户的 AI 助手，覆盖日程规划、写作草稿、个人知识库（链接保存、文章/视频字幕摄取、wiki 搜索）与编码代理协调。提供 Mac 应用（DMG）、CLI/自托管 Web（Node 22.19+）和 iOS 客户端三条入口，也可使用托管的 LISA Cloud。记忆与身份以本地文件（~/.lisa）持久化，内置 Warden 审批机制限制任务副作用；本地工具需 Mac 在线可达，云与 Mac 为独立实例、数据不自动同步。MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 四种运行入口：Mac 应用、CLI/自托管 Web、LISA Cloud、iOS Pocket
-- 文件持久化的身份/记忆/反思机制与可恢复的历史版本
-- 22 个只读本地连接器（Box、Obsidian、Feishu 等）与 MCP/skills/插件扩展
-- Fleet 跨 Mac 编程 agent 协调：任务时间线、逐轮文件 diff 与合并确认
+- 支持 Anthropic、OpenAI、Gemini、OpenAI 兼容服务与本地模型（Ollama/LM Studio）
+- 22 个只读本地连接器：文档、任务、日历、邮件与设计工具（含 Obsidian、Feishu）
+- Fleet 并行运行多个 Claude Code/Codex 任务，各自 worktree 与 OS 沙箱
+- SOUL/DESIRES/HEARTBEAT 文件机制实现持久身份、自主任务与反思
 
 ## 适用场景
 
-- 日常规划与消息写作，生成可编辑草稿
-- 搭建可搜索的个人知识库并从订阅源生成简报
-- 在 Mac 上查看和交接 Claude Code/Codex 编程任务
-- 用本地模型（Ollama/LM Studio）自托管运行助手
+- 在一台 Mac 上规划日程、起草消息并积累个人知识库
+- 并行管理多个编码代理任务并审批每一步编辑
+- 通过 iOS 端随时访问家中可达的 Mac 助手
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` `编码 Agent` `知识库管理` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L14: **An open-source AI Personal Assistant for planning, writing and personal knowledge.** Plan a day, draft a message,
-> L61: - **Coordinate coding agents across Macs.** Control observes supported Claude Code, Codex, OpenCode and Aider sessi
+> L61: - **Run coding agents in parallel, on this Mac or a paired one.** Control observes Claude Code, Codex, Cursor CLI, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "oratis/LISA 星数(近 13 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 171 --> 250
-    line [177, 178, 204, 216, 222, 223, 228, 229, 228, 242, 243, 244, 244]
+    title "oratis/LISA 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 172 --> 250
+    line [178, 204, 216, 222, 223, 228, 229, 228, 242, 243, 244, 244]
 ```
 
-2026-11-14 177 → 2026-12-13 244（+67）
+2026-11-15 178 → 2026-12-14 244（+66）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `f9226a3b0f17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2762a0ce6871` · [字段定义](../../DATASET.md)*

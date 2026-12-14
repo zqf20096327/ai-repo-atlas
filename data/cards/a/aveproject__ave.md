@@ -1,6 +1,6 @@
 # aveproject/ave
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
 
 **智能体 AI 组件行为漏洞的开放分类标准（87 条记录）**
 
@@ -50,12 +50,12 @@
 ```mermaid
 xychart-beta
     title "aveproject/ave 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-14 26 → 2026-12-13 26（+0）
+2026-11-15 26 → 2026-12-14 27（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GioiaZheng/rag-observatory 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "GioiaZheng/rag-observatory 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-11-14 18 → 2026-12-13 20（+2）
+2026-11-15 19 → 2026-12-14 20（+1）
 
 
 ---

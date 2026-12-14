@@ -46,12 +46,12 @@ NInfer 的 Windows 专用移植，目标平台锁定为一块 NVIDIA Tesla V100 
 ```mermaid
 xychart-beta
     title "ww485000/ninfer-windows-v100 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

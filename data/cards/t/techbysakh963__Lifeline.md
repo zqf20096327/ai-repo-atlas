@@ -1,6 +1,6 @@
 # techbysakh963/Lifeline
 
-⭐ 7 · Kotlin · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/techbysakh963/Lifeline) · [官网](https://techbysakh963.github.io/Lifeline/) · 个人维护
+⭐ 8 · Kotlin · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/techbysakh963/Lifeline) · [官网](https://techbysakh963.github.io/Lifeline/) · 个人维护
 
 **用 root 安卓手机通过 USB 修复无法启动的 PC 的 AI 急救工具**
 
@@ -46,12 +46,12 @@ Lifeline 是一款 Android 应用（APK 分发，Apache-2.0），把已 root 的
 ```mermaid
 xychart-beta
     title "techbysakh963/Lifeline 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-06", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-11-15", "2026-12-06", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-11-14 5 → 2026-12-13 7（+2）
+2026-11-15 5 → 2026-12-14 8（+3）
 
 
 ---

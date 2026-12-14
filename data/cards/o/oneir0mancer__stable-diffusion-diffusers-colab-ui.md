@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oneir0mancer/stable-diffusion-diffusers-colab-ui 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-03", "2026-12-13"]
+    title "oneir0mancer/stable-diffusion-diffusers-colab-ui 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-14"]
     y-axis "stars" 18 --> 22
-    line [21, 20, 21, 19]
+    line [21, 20, 21, 19, 19]
 ```
 
-2026-11-14 21 → 2026-12-13 19（-2）
+2026-11-15 21 → 2026-12-14 19（-2）
 
 
 ---

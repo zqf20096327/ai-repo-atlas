@@ -40,6 +40,18 @@
 > L5: This project is designed to help you make your own projects that interact with the Binance API. You can stream candl
 > L35: Actively maintained, typed, and safe SDK for the Binance REST APIs and Websockets. Supports ESM and CJS out of the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ccxt/node-binance-api 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 1670 --> 1672
+    line [1671, 1671]
+```
+
+2026-12-13 1,671 → 2026-12-14 1,671（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `a346066a88e2` · [字段定义](../../DATASET.md)*

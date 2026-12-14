@@ -1,6 +1,6 @@
 # ambujone/frugl
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
 
 **在低内存设备上微调与运行 LLM 的语言与编译器**
 
@@ -41,6 +41,18 @@ frugl 是一门用于在限定内存内训练和运行 LLM 的小型编程语言
 > L5: frugl is a small programming language for training and running LLMs in the
 > L40: training step and turns it into C, Metal or CUDA code. To save memory it can
 > L46: made for OpenAI's chat API use them on your computer.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ambujone/frugl 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
 
 
 ---

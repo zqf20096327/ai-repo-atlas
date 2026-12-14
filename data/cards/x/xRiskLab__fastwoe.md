@@ -1,6 +1,6 @@
 # xRiskLab/fastwoe
 
-⭐ 24 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xRiskLab/fastwoe) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xRiskLab/fastwoe) · 组织维护
 
 **分类任务中类别特征的 WOE 编码与统计推断 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xRiskLab/fastwoe 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-14 24 → 2026-12-13 24（+0）
+2026-11-15 24 → 2026-12-14 24（+0）
 
 
 ---

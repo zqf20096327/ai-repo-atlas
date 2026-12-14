@@ -1,10 +1,10 @@
 # rodrigo-arenas/Sklearn-genetic-opt
 
-⭐ 398 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) · [官网](https://sklearngeneticopt.rodrigo-arenas.com) · 个人维护
+⭐ 398 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) · [官网](https://sklearngeneticopt.rodrigo-arenas.com) · 个人维护
 
-**为 scikit-learn 用户提供遗传算法超参调优与特征选择库**
+**为 scikit-learn 提供遗传算法超参调优与特征选择的库**
 
-基于进化算法的 scikit-learn 模型调优库：GASearchCV 做超参数搜索，GAFeatureSelectionCV 做特征选择，均以交叉验证评估候选、拟合并暴露 predict 接口。内置 DEAP 优化器，另提供 scipy、nevergrad、cmaes、pymoo 四个可选后端（pip extras 安装），五个引擎均支持实时绘图、早停与从已完成代际恢复。要求 Python 3.12 及以上，通过 PyPI 发布，附基准对比与 checkpoint/绘图文档。
+提供 GASearchCV 与 GAFeatureSelectionCV 两个估计器：给定模型、评分器和预算后，以交叉验证评估候选配置或特征子集，重拟合最优解并支持对新数据调用 predict。默认集成 DEAP 优化器，另可通过 pip extras 启用 SciPy、Nevergrad、CMA-ES、pymoo 四个后端，五个引擎均支持实时绘图、早停与从已完成代数恢复。要求 Python 3.12+，以 PyPI 包发布，附 MIT 许可。
 
 ## 筛选速览
 
@@ -21,38 +21,39 @@
 ## 能力要点
 
 - GASearchCV 超参搜索与 GAFeatureSelectionCV 特征选择两类估计器
-- 五种优化后端（DEAP 默认，scipy/nevergrad/cmaes/pymoo 可选 extras）
-- 支持 checkpoint 恢复、早停与实时绘图
-- 提供 cv_results_ 与 history 等拟合后检查接口
+- 5 个可切换优化后端（DEAP/SciPy/Nevergrad/CMA-ES/pymoo），经 optimizer_backend 参数更换
+- 支持实时绘图、早停、checkpoint 恢复与 cv_results_/history 结果检查
+- 可调优 transformers 与 clusterers，支持嵌套搜索与 log-uniform 分布
 
 ## 适用场景
 
-- 参数组合过多导致穷举搜索代价过高时做超参调优
-- 在限定特征数上限下为模型挑选特征子集
-- 用统一接口在多个进化优化引擎间切换对比实验
-- 搜索 sklearn pipeline 中的 transformer 与聚类器参数
+- 参数组合过多导致网格搜索代价过高时做超参调优
+- 为模型筛选并限制使用的特征列数量
+- 在同一实验中对比不同优化引擎的搜索结果
+- 科研工作中引用特定版本的调优软件
 
 ## 场景标签
 
- · 领域:机器学习/模型调优
+ · 领域:机器学习/自动调优
 
 ## 证据(README 行号)
 
 > L10: **Hyperparameter tuning and feature selection for scikit-learn.**
-> L11: Give ``GASearchCV`` or ``GAFeatureSelectionCV`` a model, a scorer and a budget.
+> L79: DEAP is included by default. Four additional engines are available as extras.
+> L114: Each optional engine has a pip extra with the same name. All five support
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rodrigo-arenas/Sklearn-genetic-opt 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-13"]
-    y-axis "stars" 392 --> 399
-    line [393, 397, 398, 397, 398, 398]
+    title "rodrigo-arenas/Sklearn-genetic-opt 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-14"]
+    y-axis "stars" 396 --> 399
+    line [397, 398, 397, 398, 398]
 ```
 
-2026-11-14 393 → 2026-12-13 398（+5）
+2026-11-15 397 → 2026-12-14 398（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f08903cf1d79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `35aeae797063` · [字段定义](../../DATASET.md)*

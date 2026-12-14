@@ -1,6 +1,6 @@
 # qiaomiaojoe/ai-academic-workflow
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/qiaomiaojoe/ai-academic-workflow) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/qiaomiaojoe/ai-academic-workflow) · 个人维护 · 中文 README
 
 **面向学术研究者的 48 个 AI 学术工作流 skills 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qiaomiaojoe/ai-academic-workflow 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-14"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-14 10 → 2026-12-13 13（+3）
+2026-11-15 10 → 2026-12-14 13（+3）
 
 
 ---

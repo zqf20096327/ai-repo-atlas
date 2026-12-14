@@ -41,6 +41,18 @@
 > L19: - Bridges Meshtastic text messages into Hermes Agent.
 > L24: - Exposes mesh tools for listing nodes, checking node info, reading signal quality, sending mesh messages, and quer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amscotti/hermes-meshtastic-adapter 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `fb40a325841a` · [字段定义](../../DATASET.md)*

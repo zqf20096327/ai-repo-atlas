@@ -1,10 +1,10 @@
 # FootprintAI/Containarium
 
-⭐ 325 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
+⭐ 325 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
 
-**给 AI agent 提供持久 SSH 沙箱运行时的自托管平台**
+**给 AI agent 提供持久隔离沙箱运行环境的自托管 runtime**
 
-Containarium 是一个自托管的 agent 运行时平台：为每个 agent 提供非特权容器中的持久沙箱（box），可通过 SSH 访问，状态跨运行保留。平台运行在 LXC 或 Kubernetes 后端上，管理面通过 MCP 暴露，内置 per-tenant eBPF 出口策略与审计日志，模型网关将 provider API key 与沙箱隔离。用户自带 agent（Claude Code、Cursor 等兼容 MCP 的客户端），CLI 与安装脚本在 Ubuntu 24.04 VM 上部署。Agent 不持有 kube-apiserver token，仅持有 SSH key。
+自托管的 agent 运行时：为每个 agent 分配一个持久、可通过 SSH 访问的非特权容器，提供租户级 eBPF 出口策略、审计日志与模型网关（provider API key 不进入沙箱）。平台可部署在 LXC 或 Kubernetes 上，管理面通过 MCP server 暴露；容器内另有一个 agent-box MCP server，供 agent 执行 shell、读写文件。提供 CLI 与安装脚本，托管云与自建 VM 两种路径；README 注明租户间隔离默认未开启。
 
 ## 筛选速览
 
@@ -21,39 +21,38 @@ Containarium 是一个自托管的 agent 运行时平台：为每个 agent 提�
 ## 能力要点
 
 - 每个 agent 一个持久 SSH 可达的非特权容器沙箱
-- per-tenant eBPF 出口策略与审计记录的拒绝日志
-- 双 MCP server：平台管理面 MCP 与箱内 agent-box MCP（shell_exec/文件操作等工具）
-- Kubernetes 与 LXC 后端，GPU passthrough 支持
+- per-tenant eBPF 出口策略与审计日志，模型网关隔离 provider API key
+- Kubernetes + LXC 双后端，管理面与容器内 MCP server 各一套
+- code run/attach 提供可断线重连的字节精确日志回放
 
 ## 适用场景
 
-- 给 agent 一台隔离的持久开发机，避免在本机跑安装部署
-- 让 agent 在箱内长期运行任务，断线后 attach 恢复输出
-- 把 agent 产出的应用暴露到公网域名
-- CI 失败后保留 box 供 agent 调试
+- 给 coding agent 提供不污染本机的持久开发/构建环境
+- 在自建 VM 上为团队托管 agent 沙箱并控制出网策略
+- 让 agent 在服务器上长跑任务，本地断开后继续附着查看
 
 ## 场景标签
 
- · 领域:AI 基础设施/agent 运行时
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **The open-source, self-hostable agent runtime for AI agents.**
-> L58: That's the runtime Containarium gives you. It runs as a self-hosted
+> L43: AI agents are increasingly the primary user of dev infrastructure. They
 > L59: platform on LXC or Kubernetes, exposes its admin surface over MCP, and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "FootprintAI/Containarium 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-13"]
+    title "FootprintAI/Containarium 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 317 --> 326
-    line [318, 319, 320, 321, 323, 325]
+    line [318, 319, 320, 321, 323, 325, 325]
 ```
 
-2026-11-14 318 → 2026-12-13 325（+7）
+2026-11-15 318 → 2026-12-14 325（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4fd20617a331` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `de3da3e0854c` · [字段定义](../../DATASET.md)*

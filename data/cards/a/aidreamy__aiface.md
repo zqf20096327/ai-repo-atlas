@@ -1,6 +1,6 @@
 # aidreamy/aiface
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/aidreamy/aiface) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/aidreamy/aiface) · 个人维护
 
 **Rust 的多供应商 LLM 客户端库：一个 Connector 接入 28+ 提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aidreamy/aiface 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-13 3（+0）
+2026-12-09 3 → 2026-12-14 3（+0）
 
 
 ---

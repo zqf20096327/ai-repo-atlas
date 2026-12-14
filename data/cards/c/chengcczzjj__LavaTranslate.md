@@ -1,6 +1,6 @@
 # chengcczzjj/LavaTranslate
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chengcczzjj/LavaTranslate) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/chengcczzjj/LavaTranslate) · 个人维护 · 中文 README
 
 **截图原位翻译与母语回复外语聊天的桌面/安卓应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chengcczzjj/LavaTranslate 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 12 --> 22
-    line [13, 14, 16, 17, 18, 19, 20, 21, 21]
+    title "chengcczzjj/LavaTranslate 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 13 --> 23
+    line [14, 16, 17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-14 13 → 2026-12-13 21（+8）
+2026-11-15 14 → 2026-12-14 22（+8）
 
 
 ---

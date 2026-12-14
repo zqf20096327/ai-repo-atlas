@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 95,388 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 95,446 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**自托管 coding agent 控制中心：运行与管理多个编码 agent**
+**面向开发者的自托管编码 agent 控制中心**
 
-Agent Canvas 是一个自托管的开发者控制中心，用于启动对话和自动化日常任务，如生成发布到 Slack 的报告、将 GitHub issue 分解为任务。默认在本地运行，可连接多个 agent 后端（本地、Docker 容器、VM、公司基础设施），开箱即用 OpenHands agent，也可接入 Claude Code、Codex、Gemini CLI 等 ACP 兼容第三方 agent。提供 npm 包与 Docker 镜像安装方式，支持定时与 webhook 触发的自动化工作流。
+自托管的开发者控制中心：在统一前端启动对话与自动化，驱动 OpenHands、Claude Code、Codex、Gemini CLI、Pi、OpenCode 或任何 ACP 兼容 agent。后端可本地运行、Docker 容器、VM 或 OpenHands Cloud/Enterprise 基础设施，且可在不丢失焦点的情况下切换。核心机制包括 Agent Server（单机多 agent 的 REST API）与 Automation Server（按计划或 webhook 触发任务），并集成 Slack、GitHub、Linear、Notion 等服务。提供无沙箱、Docker 沙箱、多沙箱与源码四种安装路径。
 
 ## 筛选速览
 
@@ -26,39 +26,40 @@ Agent Canvas 是一个自托管的开发者控制中心，用于启动对话和�
 
 ## 能力要点
 
-- 支持运行 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 等 ACP 兼容 agent
-- 本地、Docker、VM、云端等多种后端环境间切换
-- 定时或 webhook 触发的自动化，集成 Slack/GitHub/Linear/Notion
-- 支持接入任意 LLM
+- 接入 OpenHands、Claude Code、Codex、Gemini CLI、Pi、OpenCode 及任何 ACP 兼容 agent
+- 支持本地、Docker、VM、云等多种 agent 后端并可切换
+- Automation Server 支持按计划或 webhook 事件运行自动化
+- Bring your own model：可配置任意 LLM
 
 ## 适用场景
 
-- 自托管管理团队和个人的编码 agent 会话
-- 配置定时或事件触发的 agent 自动化任务
-- 在多台机器/后端之间切换使用不同 agent
+- 把 GitHub issue 自动分解为任务
+- 生成报告并自动发布到 Slack
+- 团队共享一个 Agent Server 做代码评审与依赖更新
+- 多容器隔离并行运行多个编码 agent
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
-> L24: OpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer co
 > L197: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
+> L216: |`OpenHands/OpenHands`|Agent Canvas frontend, user-facing control center, backend selection, and local-stack orche
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OpenHands/OpenHands 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 93275 --> 95580
-    line [93467, 93523, 93606, 93665, 93759, 93846, 93922, 93962, 94075, 94165, 94336, 94414, 94461, 94498, 94557, 94647, 94745, 94820, 94891, 94949, 95020, 95105, 95256, 95327, 95388]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 93331 --> 95638
+    line [93523, 93606, 93665, 93759, 93846, 93922, 93962, 94075, 94165, 94336, 94414, 94461, 94498, 94557, 94647, 94745, 94820, 94891, 94949, 95020, 95105, 95256, 95327, 95388, 95446]
 ```
 
-2026-11-14 93,467 → 2026-12-13 95,388（+1,921）
+2026-11-15 93,523 → 2026-12-14 95,446（+1,923）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a482711f1380` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `8e4cd28a83a1` · [字段定义](../../DATASET.md)*

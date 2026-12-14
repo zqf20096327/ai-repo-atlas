@@ -1,6 +1,6 @@
 # autowarefoundation/vision_pilot
 
-⭐ 938 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/autowarefoundation/vision_pilot) · [官网](https://autoware.org/) · 组织维护
+⭐ 939 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/autowarefoundation/vision_pilot) · [官网](https://autoware.org/) · 组织维护
 
 **面向车企与开发者的开源 L2 级端到端 AI 辅助驾驶栈**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "autowarefoundation/vision_pilot 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 926 --> 939
-    line [927, 928, 929, 928, 929, 931, 932, 934, 936, 937, 938, 938]
+    title "autowarefoundation/vision_pilot 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 927 --> 940
+    line [928, 929, 928, 929, 931, 932, 934, 936, 937, 938, 939]
 ```
 
-2026-11-14 927 → 2026-12-13 938（+11）
+2026-11-15 928 → 2026-12-14 939（+11）
 
 
 ---

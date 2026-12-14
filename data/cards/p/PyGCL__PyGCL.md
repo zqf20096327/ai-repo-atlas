@@ -1,6 +1,6 @@
 # PyGCL/PyGCL
 
-⭐ 968 · Python · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/PyGCL/PyGCL) · [官网](https://PyGCL.readthedocs.io) · 组织维护
+⭐ 969 · Python · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/PyGCL/PyGCL) · [官网](https://PyGCL.readthedocs.io) · 组织维护
 
 **图对比学习 PyTorch 库：为研究者提供模块化 GCL 组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PyGCL/PyGCL 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 966 --> 969
-    line [967, 968, 968]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 966 --> 970
+    line [967, 968, 969]
 ```
 
-2026-11-14 967 → 2026-12-13 968（+1）
+2026-11-15 967 → 2026-12-14 969（+2）
 
 
 ---

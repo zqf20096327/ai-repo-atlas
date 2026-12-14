@@ -1,10 +1,10 @@
 # lhz56/bento
 
-⭐ 345 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
+⭐ 347 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
 
-**用现有 AI 套餐拆解 GitHub 仓库并生成可运行课程的 Mac 应用**
+**面向学习者的代码解析教学应用：粘贴 GitHub 仓库生成可运行课程**
 
-开源 Electron 应用：粘贴 GitHub 仓库链接生成代码蓝图图，提问后由本机已登录的 AI CLI（claude/codex/gemini/copilot）撰写课程并在 WebAssembly 沙箱中运行代码、逐行解释。内置 30 个已拆解的知名项目、32 个工程技巧、34 个可伸缩的面试谜题与 7 条学习路径。无需 API key 与账号，本地模型可选；支持 PR 走读与项目跟随，走读功能不依赖 AI。Mac 提供签名安装包，Windows/Linux 为早期构建。
+一个开源桌面/网页应用，用户粘贴任意 GitHub 仓库链接后获得该项目的结构图（blueprint）、工具链说明、热点分析、文件分类与搜索，并可通过提问让 AI 生成可运行、逐行带解释的课程代码，在本地 WebAssembly 沙箱中执行。它驱动用户本机已登录的 AI CLI（claude/codex/gemini/copilot），也支持连接本地模型；无需 API key 与账号。限制：Windows/Linux 为未签名的早期构建，跟随项目数上限为 6 个，PR 检查范围为最近 30 个已关闭 PR。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 提问生成可运行课程：沙箱执行代码并逐行解释
-- 粘贴 GitHub 链接生成代码蓝图，支持 PR Before/After 走读
-- 驱动本机已登录的 claude/codex/gemini/copilot CLI，无 API key 与账号
-- 支持 Ollama、LM Studio 等本地模型（OpenAI chat 协议）
+- 提问生成可运行课程，代码在本地沙箱执行
+- 驱动本机已登录的 Claude/ChatGPT/Gemini/Copilot CLI，无需 API key
+- 30 个预解析项目（React、SQLite、Redis、Ollama 等），文件路径经真实仓库校验
+- PR 走查与挑战题目可在无 AI 模式下使用
 
 ## 适用场景
 
-- 学习真实开源项目（React、SQLite、Redis 等）的内部实现
-- 拆解自己的仓库并向他人展示项目如何工作
-- 准备技术面试：算法随数据规模伸缩的现场演示
-- 离线/本地模型环境下学习编程
+- 粘贴仓库链接，学习真实开源项目的内部结构
+- 让 AI 把算法问题写成可运行、带讲解的课程
+- 走查开源项目的 pull request，查看前后代码差异
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L36:  A question typed into Bento becomes a lesson that writes itself, runs its code, and explains every line in plain E
-> L48:  How it works: you ask, the AI already signed in on your Mac writes a lesson, Bento runs it in a sandbox. All on yo
-> L86: Any one is enough. Bento drives the official tool already signed in on your computer, with its tools switched off, 
+> L3:  Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint.
+> L51:  How it works: you ask, the AI already signed in on your Mac writes a lesson, Bento runs it in a sandbox. All on yo
+> L95: Any one is enough. Bento drives the official tool already signed in on your computer, with its tools switched off, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lhz56/bento 星数(近 12 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 378
-    line [7, 11, 15, 17, 19, 23, 26, 28, 206, 328, 340, 345]
+    title "lhz56/bento 星数(近 13 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 381
+    line [7, 11, 15, 17, 19, 23, 26, 28, 206, 328, 340, 345, 347]
 ```
 
-2026-11-29 7 → 2026-12-13 345（+338）
+2026-11-29 7 → 2026-12-14 347（+340）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9ead1191631e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2771feb8b02b` · [字段定义](../../DATASET.md)*

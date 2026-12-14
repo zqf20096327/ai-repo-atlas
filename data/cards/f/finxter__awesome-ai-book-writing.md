@@ -1,6 +1,6 @@
 # finxter/awesome-ai-book-writing
 
-⭐ 43 · 推送 2026-10-14 · [GitHub](https://github.com/finxter/awesome-ai-book-writing) · [官网](https://www.imagineyourbook.com/) · 个人维护
+⭐ 44 · 推送 2026-10-14 · [GitHub](https://github.com/finxter/awesome-ai-book-writing) · [官网](https://www.imagineyourbook.com/) · 个人维护
 
 **面向长篇书籍创作的 AI 工具与工作流策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "finxter/awesome-ai-book-writing 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 35 --> 44
-    line [36, 37, 38, 39, 40, 41, 42, 43, 43]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 35 --> 45
+    line [36, 37, 38, 39, 40, 41, 42, 43, 44]
 ```
 
-2026-11-14 36 → 2026-12-13 43（+7）
+2026-11-15 36 → 2026-12-14 44（+8）
 
 
 ---

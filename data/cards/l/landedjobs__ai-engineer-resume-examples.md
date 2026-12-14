@@ -1,6 +1,6 @@
 # landedjobs/ai-engineer-resume-examples
 
-⭐ 3 · TeX · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-engineer-resume-examples) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-resume-examples&utm_content=repo-about) · 组织维护
+⭐ 4 · TeX · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-engineer-resume-examples) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-resume-examples&utm_content=repo-about) · 组织维护
 
 **AI 工程师简历示例集：按级别给出模板与要点写法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "landedjobs/ai-engineer-resume-examples 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 4（+1）
 
 
 ---

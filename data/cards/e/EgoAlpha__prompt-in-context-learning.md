@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,256 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,257 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向 LLM 学习者的上下文学习与提示工程资源清单**
+**面向学习者与开发者的提示工程与上下文学习论文资源清单**
 
-EgoAlpha Lab 维护的 awesome 类资源清单，持续更新上下文学习与提示工程相关材料。内容按类别组织：In-Context Learning、Prompt Engineering、Agent、基础模型方向的最新论文（含 Survey、Prompt Design、Chain of Thought、RAG、评估可靠性、多模态提示等子类，每类附完整论文列表链接）；并提供提示词实验 Playground、可应用于日常工作的 ChatGPT 提示示例，以及基于 LangChain 的大模型入门使用指南。
+EgoAlpha Lab 维护的 Awesome 类型资源仓库，围绕 In-Context Learning 与 Prompt Engineering 组织资料：收录 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation & Reliability、Agent、Multimodal Prompt、Prompt Application 等分类的论文列表（附 PDF 链接），并提供 Playground（可试验提示的 LLM）、ChatGPT 提示示例与基于 LangChain 的 LLM 使用入门指南。仓库声称每日更新，本身不含可安装的软件，定位为学习与研究资料汇编。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ EgoAlpha Lab 维护的 awesome 类资源清单，持续更新上下文学习与�
 
 ## 能力要点
 
-- 按 Survey/Prompt Design/CoT/ICL/RAG/评估等子类组织的论文列表
-- 每日更新的 AI Spotlight 热门论文板块
-- 提供提示词实验 Playground 与 ChatGPT 提示示例
-- 包含基于 LangChain 的 LLM 快速入门使用指南
+- 按 9 个主题分类的论文清单，附 arXiv/PDF 跳转链接
+- 提供 Prompt Playground 与 ChatGPT 提示示例
+- 含基于 LangChain 的 LLM 快速上手使用指南
+- 声明每日更新并维护 AI Spotlight 趋势论文栏目
 
 ## 适用场景
 
-- 查找上下文学习与提示工程方向的入门论文
-- 为工作与日常生活收集可用的 ChatGPT 提示示例
-- 跟踪 Agent 与多模态提示方向的最新研究进展
+- 系统查找上下文学习与思维链方向的论文
+- 为提示工程学习挑选入门资料与提示示例
+- 跟踪 RAG、Agent、多模态提示等方向的最新研究
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`精选清单` `提示工程` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
-> L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
+> L16: The resources include:
+> L76: # 📜 Papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EgoAlpha/prompt-in-context-learning 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2250 --> 2257
-    line [2253, 2251, 2252, 2253, 2254, 2255, 2256, 2256]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 2250 --> 2258
+    line [2253, 2251, 2252, 2253, 2254, 2255, 2256, 2257]
 ```
 
-2026-11-14 2,253 → 2026-12-13 2,256（+3）
+2026-11-15 2,253 → 2026-12-14 2,257（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6751d0f02d56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2dc915a7128d` · [字段定义](../../DATASET.md)*

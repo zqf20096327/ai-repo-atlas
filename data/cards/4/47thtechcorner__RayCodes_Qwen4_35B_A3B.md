@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwen4_35B_A3B
 
-⭐ 5 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen4_35B_A3B) · [官网](https://youtu.be/GvgpbdvsDDc) · 个人维护
+⭐ 6 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen4_35B_A3B) · [官网](https://youtu.be/GvgpbdvsDDc) · 个人维护
 
 **在 16GB RAM/4GB 显存笔记本上本地运行 Qwen4-35B-A3B 的压力测试套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_Qwen4_35B_A3B 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-07 3 → 2026-12-13 5（+2）
+2026-12-07 3 → 2026-12-14 6（+3）
 
 
 ---

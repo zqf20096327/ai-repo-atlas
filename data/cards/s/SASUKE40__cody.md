@@ -1,6 +1,6 @@
 # SASUKE40/cody
 
-⭐ 4 · Rust · 推送 2026-12-12 · [GitHub](https://github.com/SASUKE40/cody) · [官网](http://edward40.com/cody/) · 个人维护
+⭐ 5 · Rust · 推送 2026-12-12 · [GitHub](https://github.com/SASUKE40/cody) · [官网](http://edward40.com/cody/) · 个人维护
 
 **面向开发者的 Rust 编码 agent，围绕持久 Python 会话运行**
 
@@ -39,6 +39,18 @@
 
 > L8: A Rust coding agent built around one persistent Python session.
 > L22: **Use an isolated workspace.** Cody runs code with your permissions. `--ask` prompts before each tool call.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SASUKE40/cody 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-13 4 → 2026-12-14 5（+1）
 
 
 ---

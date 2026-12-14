@@ -44,12 +44,12 @@ TypeScript 编写的回归库，提供 PolynomialRegressor 类执行多变量线
 ```mermaid
 xychart-beta
     title "rainij/polynomial-regression-js 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

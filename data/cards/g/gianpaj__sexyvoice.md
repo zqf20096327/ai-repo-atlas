@@ -1,6 +1,6 @@
 # gianpaj/sexyvoice
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
 
 **AI 语音生成与克隆 Web 平台：TTS、克隆与语音通话**
 
@@ -47,12 +47,12 @@ SexyVoice.ai 是基于 Next.js 16 + Supabase 的 AI 语音平台源码：文本�
 ```mermaid
 xychart-beta
     title "gianpaj/sexyvoice 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 24 --> 33
     line [25, 26, 27, 28, 29, 31, 32, 32]
 ```
 
-2026-11-14 25 → 2026-12-13 32（+7）
+2026-11-15 25 → 2026-12-14 32（+7）
 
 
 ---

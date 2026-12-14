@@ -1,6 +1,6 @@
 # Ssbullock/kicad-pilot
 
-⭐ 55 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
 
 **99 工具的 KiCad 9/10 MCP 服务器与内置 AI 聊天插件，服务 PCB/原理图设计**
 
@@ -41,6 +41,18 @@
 
 > L3: **A 99-tool KiCad 9/10 MCP Engineering Harness + Native Docked `AI Chat` Plugin for PCB & Schematic Editors.**
 > L5: Plug KiCad directly into **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, or any MCP-compatible AI wo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ssbullock/kicad-pilot 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 54 --> 58
+    line [55, 57]
+```
+
+2026-12-13 55 → 2026-12-14 57（+2）
 
 
 ---

@@ -45,13 +45,13 @@ SIMSHIFT 是面向无监督域适配（UDA）方法的基准：提供热轧、�
 
 ```mermaid
 xychart-beta
-    title "psetinek/simshift 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    title "psetinek/simshift 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-14 16 → 2026-12-13 17（+1）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

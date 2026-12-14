@@ -1,6 +1,6 @@
 # STARMEXXX/noleash
 
-⭐ 29 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/STARMEXXX/noleash) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/STARMEXXX/noleash) · 个人维护
 
 **本地无审查 LLM 一键选型安装工具，接入 Telegram**
 
@@ -41,6 +41,18 @@
 > L15: Cloud assistants refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Running an 
 > L42: That's it. noleash checks your hardware, picks the best uncensored model that fits, installs Ollama and the model, 
 > L190: noleash is built on top of **all-uncensored-ai** by @0xCodila (MIT): the hardware detection, model list and instal
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "STARMEXXX/noleash 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 27 --> 59
+    line [29, 57]
+```
+
+2026-12-13 29 → 2026-12-14 57（+28）
 
 
 ---

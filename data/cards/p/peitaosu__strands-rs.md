@@ -45,12 +45,12 @@ AWS Strands Agents SDK 的 Rust 移植版，提供以模型驱动编排构建 AI
 ```mermaid
 xychart-beta
     title "peitaosu/strands-rs 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

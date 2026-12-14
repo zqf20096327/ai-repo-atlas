@@ -1,6 +1,6 @@
 # opendilab/awesome-diffusion-model-in-rl
 
-⭐ 1,663 · Apache-2.0 · 推送 2026-05-30 · [GitHub](https://github.com/opendilab/awesome-diffusion-model-in-rl) · 组织维护 · 中文 README
+⭐ 1,662 · Apache-2.0 · 推送 2026-05-30 · [GitHub](https://github.com/opendilab/awesome-diffusion-model-in-rl) · 组织维护 · 中文 README
 
 **扩散模型与强化学习交叉领域论文清单（持续更新）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "opendilab/awesome-diffusion-model-in-rl 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 1656 --> 1664
-    line [1657, 1658, 1660, 1662, 1663, 1663]
+    line [1657, 1658, 1660, 1662, 1663, 1662]
 ```
 
-2026-11-14 1,657 → 2026-12-13 1,663（+6）
+2026-11-15 1,657 → 2026-12-14 1,662（+5）
 
 
 ---

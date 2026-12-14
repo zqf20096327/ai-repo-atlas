@@ -44,12 +44,12 @@ KalmanFormer 论文的 PyTorch 实现：以 Transformer 从数据中直接学习
 ```mermaid
 xychart-beta
     title "lucidrains/kalmanformer 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-14 47 → 2026-12-13 47（+0）
+2026-11-15 47 → 2026-12-14 47（+0）
 
 
 ---

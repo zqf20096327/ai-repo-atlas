@@ -1,6 +1,6 @@
 # madaan/llm-reasoning-tutorial
 
-⭐ 15 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/madaan/llm-reasoning-tutorial) · 个人维护
+⭐ 16 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/madaan/llm-reasoning-tutorial) · 个人维护
 
 **面向研究者的 LLM 推理与提示技术教程（笔记本合集）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "madaan/llm-reasoning-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-14 15 → 2026-12-13 15（+0）
+2026-11-15 15 → 2026-12-14 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mr-Skeleton-Max/Ledger
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Mr-Skeleton-Max/Ledger) · 个人维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Mr-Skeleton-Max/Ledger) · 个人维护 · 中文 README
 
 **亚线性 KV 缓存稀疏注意力方法的官方实现库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mr-Skeleton-Max/Ledger 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 40 --> 72
-    line [42, 70]
+    title "Mr-Skeleton-Max/Ledger 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 39 --> 84
+    line [42, 70, 81]
 ```
 
-2026-12-12 42 → 2026-12-13 70（+28）
+2026-12-12 42 → 2026-12-14 81（+39）
 
 
 ---

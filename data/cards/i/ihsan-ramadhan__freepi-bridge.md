@@ -1,6 +1,6 @@
 # ihsan-ramadhan/freepi-bridge
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ihsan-ramadhan/freepi-bridge) · 个人维护
+⭐ 41 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ihsan-ramadhan/freepi-bridge) · 个人维护
 
 **把 FreePi 账户封装成 OpenAI 兼容 HTTP API 的自托管网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ihsan-ramadhan/freepi-bridge 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 3 --> 42
-    line [6, 21, 22, 24, 25, 26, 28, 29, 31, 33, 39, 39]
+    title "ihsan-ramadhan/freepi-bridge 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 19 --> 43
+    line [21, 22, 24, 25, 26, 28, 29, 31, 33, 39, 41]
 ```
 
-2026-11-14 6 → 2026-12-13 39（+33）
+2026-11-15 21 → 2026-12-14 41（+20）
 
 
 ---

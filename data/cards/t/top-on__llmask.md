@@ -1,6 +1,6 @@
 # top-on/llmask
 
-⭐ 12 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/top-on/llmask) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/top-on/llmask) · 个人维护
 
 **用 LLM 改写文风以隐匿文本作者身份的命令行工具**
 
@@ -44,12 +44,12 @@ Python 命令行工具 llmask：通过对文本施加一系列文风变换，用
 ```mermaid
 xychart-beta
     title "top-on/llmask 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 13（+1）
 
 
 ---

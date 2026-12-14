@@ -1,6 +1,6 @@
 # OICWS/Coscribe
 
-⭐ 108 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
 
 **本地办公 AI 助手：生成并自检 Word/Excel/PPT/PDF 文件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OICWS/Coscribe 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 31 --> 115
-    line [39, 38, 39, 40, 41, 59, 61, 82, 108, 108]
+    title "OICWS/Coscribe 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 31 --> 117
+    line [38, 39, 40, 41, 59, 61, 82, 108, 110]
 ```
 
-2026-11-14 39 → 2026-12-13 108（+69）
+2026-11-15 38 → 2026-12-14 110（+72）
 
 
 ---

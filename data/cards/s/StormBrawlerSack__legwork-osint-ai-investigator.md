@@ -1,6 +1,6 @@
 # StormBrawlerSack/legwork-osint-ai-investigator
 
-⭐ 224 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/StormBrawlerSack/legwork-osint-ai-investigator) · [官网](https://awesomeosint.tools/legwork/) · 个人维护
+⭐ 225 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/StormBrawlerSack/legwork-osint-ai-investigator) · [官网](https://awesomeosint.tools/legwork/) · 个人维护
 
 **Windows 版 AI 开源情报调查员：逐句带出处的问答**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "StormBrawlerSack/legwork-osint-ai-investigator 星数(近 17 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 181 --> 478
-    line [205, 334, 355, 452, 454, 233, 231, 237, 251, 252, 226, 227, 225, 224, 222, 224, 224]
+    title "StormBrawlerSack/legwork-osint-ai-investigator 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 199 --> 477
+    line [334, 355, 452, 454, 233, 231, 237, 251, 252, 226, 227, 225, 224, 222, 224, 225]
 ```
 
-2026-11-14 205 → 2026-12-13 224（+19）
+2026-11-15 334 → 2026-12-14 225（-109）
 
 
 ---

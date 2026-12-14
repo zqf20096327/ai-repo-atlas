@@ -44,13 +44,13 @@ Langfun 是基于 PyGlove 的 Python 库，通过 Object-Oriented Prompting 让�
 
 ```mermaid
 xychart-beta
-    title "google/langfun 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 919 --> 923
-    line [920, 921, 922, 922]
+    title "google/langfun 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 920 --> 923
+    line [921, 922, 922]
 ```
 
-2026-11-14 920 → 2026-12-13 922（+2）
+2026-11-15 921 → 2026-12-14 922（+1）
 
 
 ---

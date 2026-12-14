@@ -38,6 +38,18 @@
 > L11: This is the official implementation of the paper "Trading Positional Complexity vs Deepness in Coordinate Networks"
 > L18: If you want to try out our new complex encoding, we have written a Colab with the following experiments:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "osiriszjq/complex_encoding 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-13 31 → 2026-12-14 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6da377de4464` · [字段定义](../../DATASET.md)*

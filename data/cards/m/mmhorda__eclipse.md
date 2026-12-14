@@ -1,6 +1,6 @@
 # mmhorda/eclipse
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mmhorda/eclipse) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mmhorda/eclipse) · 个人维护
 
 **自托管的个人 AI agent：Rust 单二进制，TUI+面板+网关**
 
@@ -42,6 +42,18 @@
 > L6: full-screen terminal interface, a loopback dashboard, and a gateway that keeps both up. It talks to
 > L26: - **Three front ends over one command table.** A line-based REPL, a full-screen TUI, and the
 > L56:  The gateway serves `POST /v1/chat/completions` back out, so other tools can drive the same agent.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mmhorda/eclipse 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-13 3 → 2026-12-14 5（+2）
 
 
 ---

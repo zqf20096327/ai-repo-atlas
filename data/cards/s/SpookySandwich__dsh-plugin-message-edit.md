@@ -1,6 +1,6 @@
 # SpookySandwich/dsh-plugin-message-edit
 
-⭐ 36 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/SpookySandwich/dsh-plugin-message-edit) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/SpookySandwich/dsh-plugin-message-edit) · 个人维护 · 中文 README
 
 **DSH 聊天插件：编辑已发消息并从该处分叉对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SpookySandwich/dsh-plugin-message-edit 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-14"]
     y-axis "stars" 29 --> 37
     line [30, 31, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-14 30 → 2026-12-13 36（+6）
+2026-11-15 30 → 2026-12-14 36（+6）
 
 
 ---

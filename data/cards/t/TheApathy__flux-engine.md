@@ -1,6 +1,6 @@
 # TheApathy/flux-engine
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
 
 **面向 Blackwell GPU 的 Rust 本地 LLM 推理服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheApathy/flux-engine 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 3 --> 16
-    line [4, 6, 10, 13, 15]
+    title "TheApathy/flux-engine 星数(近 6 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 18
+    line [4, 6, 10, 13, 15, 17]
 ```
 
-2026-12-06 4 → 2026-12-13 15（+11）
+2026-12-06 4 → 2026-12-14 17（+13）
 
 
 ---

@@ -1,10 +1,10 @@
 # BlockRunAI/Franklin
 
-⭐ 573 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
+⭐ 573 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
 
-**带 USDC 钱包的终端 AI agent，按成果付费执行交易与研究任务**
+**持有 USDC 钱包的自主经济 agent：按结果付费执行交易与研究任务**
 
-TypeScript 编写的 CLI 形态自主经济 agent，以 npm 包分发，也提供桌面端、VS Code 扩展及 Telegram/Slack 远程接入。它持有用户可控的 USDC 钱包，通过 x402 微支付协议逐笔结算模型调用、行情数据、搜索与媒体生成费用；另可用 BlockRun 预付 API key 支付。核心机制：94 个模型中按任务选型、交易指令须经用户批准的交易计划、对抗性审查的自主目标执行、钱包绑定的交易日志与记忆，以及多 agent 并发的浏览器控制面板。默认可用免费模型起步，无需钱包与 key。
+以 npm 包分发的终端 AI agent，内置 USDC 钱包（Solana/Base/Arc 三链，经 x402 协议逐笔链上结算）或预充值 API key 两种付费路径。功能包括实时市场数据指标计算、经用户审批后才执行的交易计划、跨会话的长期目标执行与对抗式验证、钱包绑定的交易日志，以及图像/视频/音乐生成等付费工具调用。默认使用免费模型，无需钱包和 API key 即可启动；付费后可调用 94 个模型。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@ TypeScript 编写的 CLI 形态自主经济 agent，以 npm 包分发，也提�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- x402 微支付逐笔结算，钱包即身份，无订阅与速率限制
-- 真实资金交易硬门禁：交易计划须用户批准，预算 15 分钟过期
-- 自主目标执行带对抗性审查与支出上限（--max-spend）
-- 钱包绑定交易日志与多 agent 并发控制面板
+- 钱包即身份：x402 微支付逐笔 USDC 结算，无需注册账号
+- 真金白银交易硬门控于结构化交易计划，须用户审批且预算 15 分钟过期
+- 按结果付费（YOPO）：chat 按供应商成本无加价计费，无订阅与速率限制
+- 对抗式验证者小组审计自主目标的完成证据，受回合上限与 --max-spend 约束
 
 ## 适用场景
 
-- 给 agent 设预算和目标，让它自主完成交易信号分析与研报
-- 通过 Telegram/Slack 在手机上监控并批准 agent 的交易计划
-- 免订阅按次付费调用多模型与图片/视频/音乐生成
+- 设定预算让 agent 自主完成加密市场研究与交易信号分析
+- 通过钱包为每次模型调用与付费 API（搜索、生成、行情数据）按量付款
+- 用 Telegram/Slack 在手机上远程控制并审批 agent 的交易计划
 
 ## 场景标签
 
-`金融量化` `多智能体` `AI 助手` · 领域:Agent 开发
+ · 领域:加密金融/AI Agent 应用
 
 ## 证据(README 行号)
 
 > L32: Franklin Agent is an **autonomous economic agent** — an AI that holds a USDC wallet and spends it to get real work 
-> L191: Franklin is **chat-first**. You do not wire a DAG, configure six API keys, or commit to one model vendor. You stat
+> L46: > **Requires Node.js 20.19+ (Node 22 LTS recommended).** Check with `node -v`. Older Node crashes at startup with `
+> L71: Once you fund it, either way, Franklin gets more purchasing power: Opus, Sonnet, GPT, Gemini, Grok, and paid tools 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "BlockRunAI/Franklin 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 563 --> 574
-    line [564, 565, 566, 567, 568, 569, 570, 569, 570, 572, 573, 573]
+    title "BlockRunAI/Franklin 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 564 --> 574
+    line [565, 566, 567, 568, 569, 570, 569, 570, 572, 573, 573]
 ```
 
-2026-11-14 564 → 2026-12-13 573（+9）
+2026-11-15 565 → 2026-12-14 573（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ad74bcbf4232` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6b1f3e6af0ee` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L11:  让能读取本地文件并运行命令的 AI 助手，结合《原神》千星奇域（Miliastra Wonderland）的 官方预制件和可上色图元 ，搭出布局合理、轮廓鲜明、细节耐看的 3D 场景或 2D 图案。
 > L110: **通用方式**：在 GitHub 页面点击 **Code → Download ZIP** 并解压，或直接 `git clone`。在你使用的 AI 助手中打开该目录，先让它阅读 SKILL.md，再描述需求。适用于 Clau
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FurinaWai77/miliastra-crazyworld-3d-modeling 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `5c2946990e29` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # HelmchenLabSoftware/Cascade
 
-⭐ 171 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/HelmchenLabSoftware/Cascade) · 组织维护
+⭐ 172 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/HelmchenLabSoftware/Cascade) · 组织维护
 
 **用深度网络从钙成像ΔF/F轨迹推断放电的科研工具**
 
@@ -46,12 +46,12 @@ Cascade 将双光子钙成像的 ΔF/F 轨迹转换为放电概率或离散 spik
 ```mermaid
 xychart-beta
     title "HelmchenLabSoftware/Cascade 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 170 --> 172
-    line [171, 171]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 170 --> 173
+    line [171, 172]
 ```
 
-2026-11-14 171 → 2026-12-13 171（+0）
+2026-11-15 171 → 2026-12-14 172（+1）
 
 
 ---

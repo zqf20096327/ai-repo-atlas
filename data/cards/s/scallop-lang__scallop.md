@@ -1,6 +1,6 @@
 # scallop-lang/scallop
 
-⭐ 532 · Rust · MIT · 推送 2026-06-26 · [GitHub](https://github.com/scallop-lang/scallop) · [官网](https://www.scallop-lang.org) · 组织维护
+⭐ 533 · Rust · MIT · 推送 2026-06-26 · [GitHub](https://github.com/scallop-lang/scallop) · [官网](https://www.scallop-lang.org) · 组织维护
 
 **面向神经符号编程的 DataLog 语言与框架，支持可微推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scallop-lang/scallop 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 525 --> 533
-    line [526, 527, 528, 527, 528, 530, 532, 532]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 525 --> 534
+    line [526, 527, 528, 527, 528, 530, 532, 533]
 ```
 
-2026-11-14 526 → 2026-12-13 532（+6）
+2026-11-15 526 → 2026-12-14 533（+7）
 
 
 ---

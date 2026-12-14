@@ -1,6 +1,6 @@
 # burlakovmb/NOWA-Bio-Inspired-AI
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/burlakovmb/NOWA-Bio-Inspired-AI) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/burlakovmb/NOWA-Bio-Inspired-AI) · 个人维护 · 中文 README
 
 **无反向传播的认知架构 agent：睡眠、情感与基因组继承**
 
@@ -46,13 +46,13 @@ NOWA 是一个自治 agent 的软件模型与认知架构实现：清醒期写�
 
 ```mermaid
 xychart-beta
-    title "burlakovmb/NOWA-Bio-Inspired-AI 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-12-04", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    title "burlakovmb/NOWA-Bio-Inspired-AI 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-04", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-14 10 → 2026-12-13 14（+4）
+2026-11-15 11 → 2026-12-14 14（+3）
 
 
 ---

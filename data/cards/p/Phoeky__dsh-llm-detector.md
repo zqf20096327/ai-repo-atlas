@@ -41,6 +41,18 @@ DeepSeek Harness（DSH）的插件，通过让被测模型凭第一反应写约 
 > L16: 检测请求走 DSH 自己的 `llm` 服务，用的是你当前 profile 已配置的 provider、认证和适配层——
 > L156: 助手会调用 `llm_fingerprint` 工具，返回每轮的第一候选、置信度、前 5 名和样本诊断。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Phoeky/dsh-llm-detector 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `87315a18cc84` · [字段定义](../../DATASET.md)*

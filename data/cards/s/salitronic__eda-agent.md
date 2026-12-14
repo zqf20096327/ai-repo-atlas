@@ -1,16 +1,16 @@
 # salitronic/eda-agent
 
-⭐ 475 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
+⭐ 477 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
 
-**让 AI 驱动 Altium Designer 在线编辑设计的 MCP 服务器**
+**让 AI 驱动 Altium/KiCad/EasyEDA 实时会话的 MCP 服务器**
 
-以 MCP 服务器形式提供的 EDA 自动化桥接层：AI 客户端通过基于文件的 IPC 与 Altium Designer 的 DelphiScript 轮询循环通信，可读取并就地修改当前打开的设计。默认后端提供约 650 个工具，覆盖原理图、PCB、元件库、项目操作与设计审查，另支持 KiCad 和 EasyEDA Pro 作为可选后端。附带 Altium 内状态窗口与本地 Web 审查仪表盘；README 标注项目处于实验阶段，部分工具未充分测试。
+以 MCP 服务器形式提供的 EDA 自动化桥接工具：启动时选定后端（Altium Designer 为默认，KiCad 与 EasyEDA Pro 为可选后端），通过运行在 Altium 脚本引擎内的 DelphiScript 轮询循环与基于文件的 IPC，让 MCP 兼容客户端读取并就地修改当前打开的设计，用户可实时观看变更。提供约 650 个工具，覆盖原理图、PCB、元件库、项目操作、设计审查、lint 审计、SPICE 仿真流程与板级输出；自带 Altium 内状态窗口与本地 Web 审查仪表盘。README 标注为实验性，部分工具可能使 DelphiScript 引擎崩溃。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 约 650 个工具覆盖原理图、PCB、库、项目与设计代理操作
-- 通过 DelphiScript 轮询循环与文件 IPC 实现对打开设计的实时就地编辑
-- 31 项 design-lint 审计检查与 8-12 项读取打包的设计审查快照
-- 支持 KiCad 与 EasyEDA Pro 作为附加后端，启动时选择
+- 约 650 个工具覆盖原理图、PCB、库、项目与设计 agent 操作
+- DelphiScript 轮询循环 + 文件 IPC，AI 就地修改当前打开的设计并实时可见
+- 31 项检查的 design-lint 审计与 8-12 项读取合一的设计审查快照
+- Altium 内状态窗口与 Web 仪表盘含 AI 权限开关与可执行的 issue 队列
 
 ## 适用场景
 
-- 从文字规格生成原理图并输出 Gerber、BOM 等制造文件
-- 对当前打开的设计做对话式审查与guided 重构
-- 批量放置与修改 PCB 对象以缩短多对象编辑耗时
-- 运行 SPICE 仿真前检查元件模型就绪状态
+- 让 Claude Code 从一句规格描述完成原理图绘制与网表校验
+- 对话式设计审查、引导式重构与 BOM 查询
+- 批量放置/移动 PCB 对象并一键生成 Gerber、钻孔、BOM、贴装与 STEP 文件
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `代码生成` · 领域:编码与开发
+ · 领域:电子设计自动化/开发工具
 
 ## 证据(README 行号)
 
 > L3: MCP server that lets an AI (or any MCP-compatible client) **interact with a live Altium Designer session**, with KiC
-> L43: This is **not** a batch tool that opens a project, runs a script, and exits. It's a live connection for as long as 
+> L39: - `eda-agent` (Python, launched by your MCP client) sends commands via file-based IPC
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "salitronic/eda-agent 星数(近 24 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 353 --> 486
-    line [364, 365, 370, 373, 379, 382, 390, 392, 393, 401, 405, 406, 411, 418, 422, 429, 435, 441, 447, 454, 458, 468, 470, 475]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 354 --> 488
+    line [365, 370, 373, 379, 382, 390, 392, 393, 401, 405, 406, 411, 418, 422, 429, 435, 441, 447, 454, 458, 468, 470, 475, 477]
 ```
 
-2026-11-14 364 → 2026-12-13 475（+111）
+2026-11-15 365 → 2026-12-14 477（+112）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `94a038ba10ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `901ad03c811c` · [字段定义](../../DATASET.md)*

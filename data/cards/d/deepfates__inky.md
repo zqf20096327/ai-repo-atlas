@@ -1,6 +1,6 @@
 # deepfates/inky
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/deepfates/inky) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/deepfates/inky) · 个人维护
 
 **Apple Silicon 本地分支式写作应用：用基座模型续写并探索多分支草稿**
 
@@ -40,6 +40,18 @@
 > L3: **Write with a base model, not a chatbot.**
 > L7: Instead of chatting back and forth with an assistant, you write a few lines, generate several continuations at once,
 > L51: - **Apple Silicon Mac** (M1/M2/M3/M4)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepfates/inky 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 18 --> 50
+    line [20, 48]
+```
+
+2026-12-13 20 → 2026-12-14 48（+28）
 
 
 ---

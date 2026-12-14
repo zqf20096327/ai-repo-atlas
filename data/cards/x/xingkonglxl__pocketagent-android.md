@@ -45,12 +45,12 @@ Android 应用，通过 SSH 连接用户自己的 Mac/Linux 电脑与服务器�
 ```mermaid
 xychart-beta
     title "xingkonglxl/pocketagent-android 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-14 4 → 2026-12-13 4（+0）
+2026-11-15 4 → 2026-12-14 4（+0）
 
 
 ---

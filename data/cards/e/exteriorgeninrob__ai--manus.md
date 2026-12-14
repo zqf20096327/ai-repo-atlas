@@ -44,13 +44,13 @@ README 描述的自主 AI Agent 系统，声称可在沙箱环境运行工具与
 
 ```mermaid
 xychart-beta
-    title "exteriorgeninrob/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 10 --> 219
-    line [202, 129, 27, 27]
+    title "exteriorgeninrob/ai--manus 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 17 --> 139
+    line [129, 27, 27]
 ```
 
-2026-11-14 202 → 2026-12-13 27（-175）
+2026-11-15 129 → 2026-12-14 27（-102）
 
 
 ---

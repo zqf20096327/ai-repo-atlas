@@ -1,6 +1,6 @@
 # Data-Centric-AI-Community/fg-data-synthetic
 
-⭐ 1,661 · Jupyter Notebook · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Data-Centric-AI-Community/fg-data-synthetic) · [官网](https://docs.sdk.ydata.ai) · 组织维护
+⭐ 1,662 · Jupyter Notebook · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Data-Centric-AI-Community/fg-data-synthetic) · [官网](https://docs.sdk.ydata.ai) · 组织维护
 
 **生成合成表格与时序数据的 Python 库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Data-Centric-AI-Community/fg-data-synthetic 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-14"]
     y-axis "stars" 1659 --> 1665
-    line [1664, 1662, 1661, 1662, 1660, 1661, 1661]
+    line [1664, 1662, 1661, 1662, 1660, 1661, 1662]
 ```
 
-2026-11-14 1,664 → 2026-12-13 1,661（-3）
+2026-11-15 1,664 → 2026-12-14 1,662（-2）
 
 
 ---

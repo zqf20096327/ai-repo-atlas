@@ -1,6 +1,6 @@
 # ZanePoe/awesome_ai_video_creation
 
-⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
 
 **AI 视频创作开源项目目录：按流水线环节分类收录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZanePoe/awesome_ai_video_creation 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-07", "2026-12-13"]
+    title "ZanePoe/awesome_ai_video_creation 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7]
+    line [3, 4, 5, 7, 7]
 ```
 
-2026-11-29 3 → 2026-12-13 7（+4）
+2026-11-29 3 → 2026-12-14 7（+4）
 
 
 ---

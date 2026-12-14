@@ -1,6 +1,6 @@
 # nickhuuu/OfferBuddy
 
-⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nickhuuu/OfferBuddy) · [官网](https://nickhuuu.github.io/OfferBuddy/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nickhuuu/OfferBuddy) · [官网](https://nickhuuu.github.io/OfferBuddy/) · 个人维护 · 中文 README
 
 **面向技术求职者的 AI 模拟面试与实战复盘平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nickhuuu/OfferBuddy 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 3 --> 15
-    line [4, 13, 14, 14]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 3 --> 16
+    line [4, 13, 14, 15]
 ```
 
-2026-12-07 4 → 2026-12-13 14（+10）
+2026-12-07 4 → 2026-12-14 15（+11）
 
 
 ---

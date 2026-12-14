@@ -46,12 +46,12 @@ Python 实现的自主 AI agent 编排框架，提供 Agent 基类创建与管�
 ```mermaid
 xychart-beta
     title "theonlyamos/cognitrix 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

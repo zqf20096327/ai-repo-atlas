@@ -1,6 +1,6 @@
 # liulangjietou/customer_work
 
-⭐ 179 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
+⭐ 180 · Java · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
 
 **面向企业的 Java 智能客服与 Agent 运营平台**
 
@@ -41,6 +41,18 @@
 > L47: customer-work 把典型客服流程落成一套可运行的 Java Agent 系统：从接入与身份校验、会话恢复、知识与工具调用，
 > L237: |模型与路由|🟡|百炼、OpenAI、Anthropic、Gemini、Ollama；重试、兜底、模型资产、连续失败/恢复阈值、冷却、人工 override、动态健康路由 overlay、不可变路由、主体 / 租户配额|没有“成
 > L253: - JDK 17；Maven 3.9 推荐。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liulangjietou/customer_work 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 178 --> 181
+    line [179, 180]
+```
+
+2026-12-13 179 → 2026-12-14 180（+1）
 
 
 ---

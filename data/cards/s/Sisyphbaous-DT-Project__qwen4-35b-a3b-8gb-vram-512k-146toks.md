@@ -1,6 +1,6 @@
 # Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks
 
-⭐ 32 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks) · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks) · 个人维护 · 中文 README
 
 **在低显存设备跑 Qwen4-35B 512K 长上下文的调优配置与指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 31 --> 35
+    line [32, 34]
 ```
 
-2026-12-12 32 → 2026-12-13 32（+0）
+2026-12-12 32 → 2026-12-14 34（+2）
 
 
 ---

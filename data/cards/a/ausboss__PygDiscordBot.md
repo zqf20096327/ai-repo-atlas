@@ -1,6 +1,6 @@
 # ausboss/PygDiscordBot
 
-⭐ 68 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/ausboss/PygDiscordBot) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/ausboss/PygDiscordBot) · 个人维护
 
 **用本地 LLM 做角色扮演聊天的 Discord 机器人（2023 存档）**
 
@@ -46,12 +46,12 @@ Python 编写的 Discord 机器人，连接 KoboldAI 或 Oobabooga 的 text-gene
 ```mermaid
 xychart-beta
     title "ausboss/PygDiscordBot 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-11-14 68 → 2026-12-13 68（+0）
+2026-11-15 68 → 2026-12-14 69（+1）
 
 
 ---

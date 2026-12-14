@@ -1,10 +1,10 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 2,719 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
+⭐ 2,963 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
-**面向创作者的零 SDK WebGL2 Live2D 角色工作台，支持本地面捕**
+**浏览器中的开源 Live2D 工作台：一张设定图拆层做会动的角色**
 
-浏览器端 Live2D 工作台：自研 WebGL2 2.5D 引擎实现贝塞尔曲面变形、Physics3 物理与 MediaPipe 本地 52 项 ARKit 面部追踪，附带透明桌宠浮窗、5 语言 UI 与移动端适配。角色层可由 Nano Banana 3 从一张设定图拆出 47 个图层（也可手绘拆件）。内置可复用 Agent Skill 供 AI Coding Agent 按 6 阶段流程复现整套 Studio。代码 AGPL-3.0，立绘素材 CC BY-NC-ND 4.0，商业授权需联系维护者。
+自研零 SDK WebGL2 2.5D 引擎的 Live2D 工作台，运行于桌面与移动端浏览器：角色由一张设定图经 Nano Banana 3 拆成 47 个图层，WebGL2 负责网格变形与 Physics3 物理摆动，MediaPipe 在本地追踪 ARKit 52 项面部信号驱动转头眨眼口型。支持全息卡/闪卡导出、Windows 透明桌宠浮窗、5 种界面语言、GitHub 仓库即插即用的角色与插件包体系，并内置可复用的 Agent Skill。源代码 AGPL-3.0，角色素材 CC BY-NC-ND 4.0，另有计划中的闭源商业引擎。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 零 SDK 自研 WebGL2 引擎（FFD 变形、FK 前向运动学、二次元渲染约定）
-- 纯本地 MediaPipe Face Landmarker 面捕（ARKit 52）+ 隐私点云模式
-- Physics3 多段摆锤物理驱动发丝、猫耳、裙摆与飘带
-- 内置 Agent Skill（SKILL.md），可被 Claude Code/Cursor 等读取复现
+- Nano Banana 3 从设定图拆出 47 层部件并完成绑定
+- 零 SDK 自研 WebGL2 引擎（FFD 变形、前向运动学、Physics3 物理摆锤）
+- 纯本地 MediaPipe ARKit 52 面捕与隐私点云模式
+- Agent Skill 支持任意设定图端到端复现为 Web Live2D Studio
 
 ## 适用场景
 
-- 把一张角色设定图端到端做成网页 Live2D 角色
-- 本地面捕驱动的虚拟形象直播或桌宠
-- 通过 GitHub 扩展包分享自制角色与表情插件
+- 从一张角色设定图制作可在浏览器中面捕驱动的 Live2D 角色
+- 给虚拟主播或桌宠接入本地隐私面捕与口型同步
+- 通过 GitHub 仓库链接分享自制的角色包与插件
+- 用 AI Coding Agent 按内置 Skill 复刻整套制作流程
 
 ## 场景标签
 
- · 领域:虚拟形象/创意工具
+ · 领域:虚拟形象/图形工具
 
 ## 证据(README 行号)
 
-> L94: - **零 SDK 自研 WebGL2 2.5D 引擎**（`src/engine/`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Neck → Head`
-> L96: - **纯本地隐私面捕**（`src/engine/faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 +
-> L103: 本仓库内置了一套完整封装、经过实战验证的 **Agent Skill**：`.agents/skills/nb3-live2d-studio/SKILL.md`。任何支持 Skill 的 AI Coding Agent（如 An
+> L128: 语核酱的 47 个图层由 Nano Banana 3 从一张设定图拆出。WebGL2 负责网格变形，MediaPipe 在本地追踪 52 项面部信号。
+> L145: - **零 SDK 自研 WebGL2 2.5D 引擎**（`src/engine/`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Neck → Head
+> L147: - **纯本地隐私面捕**（`src/engine/faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Misakago/langcore-live2d-studio 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 461 --> 2924
-    line [666, 2092, 2719]
+    title "Misakago/langcore-live2d-studio 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 437 --> 3192
+    line [666, 2092, 2719, 2963]
 ```
 
-2026-12-10 666 → 2026-12-13 2,719（+2,053）
+2026-12-10 666 → 2026-12-14 2,963（+2,297）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `8cd02f0393ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `ce6f1a5cbdfe` · [字段定义](../../DATASET.md)*

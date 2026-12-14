@@ -1,6 +1,6 @@
 # HCF-STUDIOS/openhermit
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HCF-STUDIOS/openhermit) · [官网](https://openhermit.ai) · 组织维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HCF-STUDIOS/openhermit) · [官网](https://openhermit.ai) · 组织维护
 
 **将 AI agent 集群部署为生产服务的开源平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HCF-STUDIOS/openhermit 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 88 --> 91
     line [90, 89, 89]
 ```
 
-2026-11-14 90 → 2026-12-13 89（-1）
+2026-11-15 90 → 2026-12-14 89（-1）
 
 
 ---

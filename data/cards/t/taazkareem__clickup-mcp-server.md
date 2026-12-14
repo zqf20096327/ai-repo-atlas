@@ -1,6 +1,6 @@
 # taazkareem/clickup-mcp-server
 
-⭐ 56 · Dockerfile · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/taazkareem/clickup-mcp-server) · 个人维护
+⭐ 57 · Dockerfile · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/taazkareem/clickup-mcp-server) · 个人维护
 
 **让 AI Agent 通过 MCP 协议管理 ClickUp 任务的 Server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taazkareem/clickup-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56, 56]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 52 --> 58
+    line [53, 54, 55, 56, 57]
 ```
 
-2026-11-14 53 → 2026-12-13 56（+3）
+2026-11-15 53 → 2026-12-14 57（+4）
 
 
 ---

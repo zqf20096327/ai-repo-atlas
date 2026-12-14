@@ -1,6 +1,6 @@
 # BrightSec/shainet
 
-⭐ 198 · Crystal · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BrightSec/shainet) · 组织维护
+⭐ 198 · Crystal · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BrightSec/shainet) · 组织维护
 
 **纯 Crystal 神经网络库：训练网络并本地推理 LLM 与 TTS**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BrightSec/shainet 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 197 --> 199
     line [198, 198]
 ```
 
-2026-11-14 198 → 2026-12-13 198（+0）
+2026-11-15 198 → 2026-12-14 198（+0）
 
 
 ---

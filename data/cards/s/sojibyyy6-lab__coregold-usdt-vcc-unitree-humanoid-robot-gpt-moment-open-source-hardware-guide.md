@@ -1,6 +1,6 @@
 # sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide
 
-⭐ 17 · 推送 2026-12-11 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 25 · 推送 2026-12-11 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向机器人创客与开发者的海外订阅支付虚拟卡（CoreGold）使用指南**
 
@@ -40,6 +40,18 @@
 > L2: 宇树科技王兴兴预测人形机器人即将迎来“GPT 时刻”，同时美国国会拟推新规对高算力开源模型下载增加审核门槛——用大白话拆解机器人创客、AI 极客和独立开发者在海淘海外开发套件与订阅云工具时，怎么用 CoreGold 虚拟卡 一卡搞定
 > L8: 不管你是跟着具身智能浪潮折腾机器人开发板、传感器模组的硬核创客，还是第一时间在云端抢跑开源大模型的独立开发者，日常都离不开海外采购与订阅：**一方面要在海外官网或众筹平台海淘限量开发套件、进口元件；另一方面要长期订阅海外云端 GPU
 > L37: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 16 --> 26
+    line [17, 25]
+```
+
+2026-12-13 17 → 2026-12-14 25（+8）
 
 
 ---

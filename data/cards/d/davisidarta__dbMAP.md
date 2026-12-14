@@ -1,6 +1,6 @@
 # davisidarta/dbMAP
 
-⭐ 48 · Python · GPL-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/davisidarta/dbMAP) · [官网](https://topometry.readthedocs.io/) · 个人维护
+⭐ 49 · Python · GPL-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/davisidarta/dbMAP) · [官网](https://topometry.readthedocs.io/) · 个人维护
 
 **基于扩散流形逼近的高维数据降维与可视化框架，面向单细胞组学**
 
@@ -46,12 +46,12 @@ dbMAP 是一个机器学习框架，通过快速近似 Laplace-Beltrami 算子�
 ```mermaid
 xychart-beta
     title "davisidarta/dbMAP 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-14 48 → 2026-12-13 48（+0）
+2026-11-15 48 → 2026-12-14 49（+1）
 
 
 ---

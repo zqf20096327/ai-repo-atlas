@@ -1,6 +1,6 @@
 # epfml/disco
 
-⭐ 195 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/epfml/disco) · [官网](https://discolab.ai) · 组织维护
+⭐ 195 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/epfml/disco) · [官网](https://discolab.ai) · 组织维护
 
 **让非技术用户在浏览器里协作训练模型、不共享原始数据**
 
@@ -46,12 +46,12 @@ DISCO 是一个免代码、免安装的浏览器平台，基于联邦学习与�
 ```mermaid
 xychart-beta
     title "epfml/disco 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-02", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-02", "2026-12-07", "2026-12-14"]
     y-axis "stars" 191 --> 196
     line [192, 193, 194, 195, 195]
 ```
 
-2026-11-14 192 → 2026-12-13 195（+3）
+2026-11-15 192 → 2026-12-14 195（+3）
 
 
 ---

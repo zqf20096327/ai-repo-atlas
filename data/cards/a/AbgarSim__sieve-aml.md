@@ -1,6 +1,6 @@
 # AbgarSim/sieve-aml
 
-⭐ 16 · Java · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
+⭐ 16 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
 
 **开源制裁与反洗钱名单筛查平台：聚合45个官方名单供合规筛查**
 
@@ -39,6 +39,18 @@
 
 > L8: **Open-source sanctions and risk-data screening platform.** A free, open alternative to commercial watchlist screeni
 > L153: - Java 21+
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AbgarSim/sieve-aml 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-13 16 → 2026-12-14 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ipiton/agent-memory-mcp
 
-⭐ 46 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ipiton/agent-memory-mcp) · 个人维护
+⭐ 46 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ipiton/agent-memory-mcp) · 个人维护
 
 **为编码 agent 提供持久记忆与项目文档搜索的本地 MCP server**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ipiton/agent-memory-mcp 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-30", "2026-12-13"]
+    title "ipiton/agent-memory-mcp 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-30", "2026-12-14"]
     y-axis "stars" 44 --> 47
-    line [45, 46, 45, 46, 46]
+    line [46, 45, 46, 46]
 ```
 
-2026-11-14 45 → 2026-12-13 46（+1）
+2026-11-15 46 → 2026-12-14 46（+0）
 
 
 ---

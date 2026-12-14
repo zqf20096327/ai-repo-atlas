@@ -40,6 +40,18 @@
 > L9:  一个给 AI Agent 用的 Skill，帮你在 BOSS 直聘 & 猎聘上按条件打招呼投递。
 > L15: |这个仓库是一个 **Skill**，给 AI Agent 用的。装进 WorkBuddy、Claude Code、Code Blocks 这类支持 Skill 的 Agent 之后，你跟它说清楚想找什么工作、想投哪些平台（**B
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alberttao-feizao/boss-auto-greet 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9436b7e37598` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L24: - Groq, Gemini, OpenRouter, and other OpenAI-compatible provider support.
 > L52: |Python|3.11 or newer|Runs the FastAPI backend|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayameira/nihongo-dojo 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-13 18 → 2026-12-14 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `dceb06d1043c` · [字段定义](../../DATASET.md)*

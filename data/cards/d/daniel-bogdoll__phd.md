@@ -45,12 +45,12 @@ Daniel Bogdoll 在 KIT 完成的博士论文《Anomaly Detection for Autonomous 
 ```mermaid
 xychart-beta
     title "daniel-bogdoll/phd 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-14 45 → 2026-12-13 45（+0）
+2026-11-15 45 → 2026-12-14 45（+0）
 
 
 ---

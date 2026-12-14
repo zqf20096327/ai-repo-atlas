@@ -1,10 +1,10 @@
 # microsoft/TinyTroupe
 
-⭐ 7,765 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/TinyTroupe) · 组织维护
+⭐ 7,768 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/TinyTroupe) · 组织维护
 
-**LLM 驱动的人格化多智能体仿真库，用于商业洞察**
+**面向研究者与业务人员的 LLM 多智能体人格模拟库**
 
-实验性 Python 库，通过 GPT-4 等大模型模拟具有特定人格、兴趣与目标的虚拟人物（TinyPerson），在 TinyWorld 环境中交互以模拟用户访谈、广告评估、焦点小组、合成数据生成等场景。0.6.0 引入统计检验（t-test/KS-test）将仿真结果与真实调研数据对比验证，0.7.0 加入视觉模态。README 明确声明处于早期研究阶段，API 频繁变更，仅限研究与仿真用途并附法律免责声明。
+实验性 Python 库，用 LLM 驱动具有特定人格、兴趣与目标的模拟人物（TinyPerson），在模拟环境（TinyWorld）中相互倾听、回应并展开生活，用于理解人类行为而非直接支持行为。默认模型为 GPT-6 Luna，一轮行动包含提议与抽样实现两次模型调用；提供行为验证（persona_adherence、self_consistency 等 Proposition）、实证统计检验、成本跟踪、缓存与并行模拟。README 明确标注处于早期阶段、API 频繁变动，仅限研究与模拟用途并附法律免责声明。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 可定制人格的 TinyPerson 智能体，支持 JSON 文件定义与 fragments 复用
-- 仿真结果可用统计检验（t-test/KS-test）对照真实数据验证
-- 支持 Jupyter notebook 交互式对话组件与 API 成本追踪
-- 0.7.0 起支持视觉模态输入
+- 可定制人格的 TinyPerson 与 TinyWorld 模拟环境
+- persona_adherence、self_consistency 等 Proposition 行为监控机制
+- SimulationExperimentEmpiricalValidator 用 t-test/KS-test 与真实数据对照
+- 支持视觉模态、Jupyter 交互聊天组件与 Ollama 本地模型
 
 ## 适用场景
 
-- 投放前用模拟受众离线评估数字广告效果
-- 生成合成数据用于模型训练或机会分析
-- 以特定人格视角（医生、律师等）获取产品提案反馈
-- 模拟焦点小组做低成本头脑风暴
+- 投放前用模拟受众离线评估数字广告
+- 为搜索引擎或聊天机器人生成测试输入并评估结果
+- 模拟焦点小组获取产品反馈与头脑风暴
+- 生成可用于训练或机会分析的真合成数据
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 ## 证据(README 行号)
 
 > L13: *TinyTroupe* is an experimental Python library that allows the **simulation** of people with specific personalities
-> L48:  - Adds experimental/limited Ollama support for local models. See Ollama Support for details.
+> L15:  - **Advertisement:** TinyTroupe can **evaluate digital ads (e.g., Bing Ads)** offline with a simulated audience be
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/TinyTroupe 星数(近 24 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 7644 --> 7776
-    line [7655, 7657, 7659, 7674, 7695, 7697, 7700, 7701, 7704, 7710, 7713, 7715, 7718, 7720, 7726, 7729, 7734, 7740, 7742, 7744, 7749, 7759, 7762, 7765]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 7646 --> 7779
+    line [7657, 7659, 7674, 7695, 7697, 7700, 7701, 7704, 7710, 7713, 7715, 7718, 7720, 7726, 7729, 7734, 7740, 7742, 7744, 7749, 7759, 7762, 7765, 7768]
 ```
 
-2026-11-14 7,655 → 2026-12-13 7,765（+110）
+2026-11-15 7,657 → 2026-12-14 7,768（+111）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `ca3e21dce1e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `3af2e481339e` · [字段定义](../../DATASET.md)*

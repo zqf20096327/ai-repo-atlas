@@ -1,6 +1,6 @@
 # albumentations-team/albucore
 
-⭐ 121 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
+⭐ 121 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
 
 **面向计算机视觉开发者的高性能图像处理原子函数库**
 
@@ -46,12 +46,12 @@ Albucore 提供一组经基准选路的图像处理原子函数（算术、逐�
 ```mermaid
 xychart-beta
     title "albumentations-team/albucore 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-22", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-22", "2026-12-12", "2026-12-14"]
     y-axis "stars" 120 --> 125
     line [124, 123, 122, 121, 121]
 ```
 
-2026-11-14 124 → 2026-12-13 121（-3）
+2026-11-15 124 → 2026-12-14 121（-3）
 
 
 ---

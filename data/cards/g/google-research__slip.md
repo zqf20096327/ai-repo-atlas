@@ -39,6 +39,18 @@ SLIP（Synthetic Landscape Inference for Proteins）是一个用合成适应度�
 > L3: # SLIP - Synthetic Landscape Inference for Proteins
 > L5: SLIP is a sandbox environment for engineering protein sequences with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "google-research/slip 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-13 20 → 2026-12-14 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `c1c71e25869c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # saratbanik/Hand-Gesture-Recognition-Model
 
-⭐ 7 · Python · 推送 2026-10-28 · [GitHub](https://github.com/saratbanik/Hand-Gesture-Recognition-Model) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CNN 手势图像识别项目：训练、评估并预测 10 类手势**
 

@@ -1,6 +1,6 @@
 # Oaklight/toolregistry
 
-⭐ 68 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
 
 **为函数调用 LLM 应用统一注册与执行工具的 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Oaklight/toolregistry 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-09", "2026-12-13"]
+    title "Oaklight/toolregistry 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 65 --> 69
-    line [67, 66, 67, 68]
+    line [67, 66, 67, 68, 67]
 ```
 
-2026-11-21 67 → 2026-12-13 68（+1）
+2026-11-21 67 → 2026-12-14 67（+0）
 
 
 ---

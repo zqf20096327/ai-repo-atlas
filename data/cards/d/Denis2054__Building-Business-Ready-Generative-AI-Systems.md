@@ -45,13 +45,13 @@ Packt 出版书籍《Building Business-Ready Generative AI Systems》的官方�
 
 ```mermaid
 xychart-beta
-    title "Denis2054/Building-Business-Ready-Generative-AI-Systems 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-13"]
+    title "Denis2054/Building-Business-Ready-Generative-AI-Systems 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-14"]
     y-axis "stars" 171 --> 178
-    line [175, 172, 176, 177, 177]
+    line [172, 176, 177, 177]
 ```
 
-2026-11-02 175 → 2026-12-13 177（+2）
+2026-11-06 172 → 2026-12-14 177（+5）
 
 
 ---

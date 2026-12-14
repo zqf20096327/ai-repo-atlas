@@ -1,6 +1,6 @@
 # kuk-888/aws-quick2api
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kuk-888/aws-quick2api) · 个人维护 · 中文 README
+⭐ 133 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kuk-888/aws-quick2api) · 个人维护 · 中文 README
 
 **自托管网关：把自有 AWS Quick 账号适配为 OpenAI/Anthropic 标准 API**
 
@@ -46,12 +46,12 @@ Node.js + TypeScript 编写的自托管 API 网关，将个人自有 AWS Quick �
 ```mermaid
 xychart-beta
     title "kuk-888/aws-quick2api 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 125 --> 132
-    line [126, 131, 131]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 125 --> 134
+    line [126, 131, 133]
 ```
 
-2026-12-10 126 → 2026-12-13 131（+5）
+2026-12-10 126 → 2026-12-14 133（+7）
 
 
 ---

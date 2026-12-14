@@ -46,12 +46,12 @@ Poptin 官方 MCP 服务器，托管在 https://mcp.popt.in/mcp，通过 Streama
 ```mermaid
 xychart-beta
     title "Poptin-LTD/Poptin-MCP 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-16", "2026-12-12", "2026-12-14"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-16 36 → 2026-12-13 37（+1）
+2026-11-16 36 → 2026-12-14 37（+1）
 
 
 ---

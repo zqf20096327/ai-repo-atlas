@@ -1,6 +1,6 @@
 # Chunling1/OpenBIM-FloorPlan-AI
 
-⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · [官网](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · [官网](https://github.com/Chunling1/OpenBIM-FloorPlan-AI) · 个人维护 · 中文 README
 
 **将建筑平面图分割为墙/窗/门的深度学习工具，面向建筑与BIM从业者**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Chunling1/OpenBIM-FloorPlan-AI 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-14"]
     y-axis "stars" 9 --> 15
     line [10, 12, 13, 14, 14]
 ```
 
-2026-11-26 10 → 2026-12-13 14（+4）
+2026-11-26 10 → 2026-12-14 14（+4）
 
 
 ---

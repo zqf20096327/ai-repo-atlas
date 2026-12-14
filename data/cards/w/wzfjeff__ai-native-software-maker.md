@@ -1,6 +1,6 @@
 # wzfjeff/ai-native-software-maker
 
-⭐ 10 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wzfjeff/ai-native-software-maker) · 个人维护 · 中文 README
+⭐ 18 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wzfjeff/ai-native-software-maker) · 个人维护 · 中文 README
 
 **面向不会写代码者的端到端 AI 软件交付技能包**
 
@@ -40,6 +40,18 @@
 > L3: **Who it's for:** product managers and business people who can't code, but have a real process they want turned into
 > L16: > **You think, I do.** — an end-to-end AI-native software delivery skill.
 > L123: Follows the Agent Skills open standard, so any tool that reads `SKILL.md` + `references/` works the same way.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wzfjeff/ai-native-software-maker 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 19
+    line [10, 18]
+```
+
+2026-12-13 10 → 2026-12-14 18（+8）
 
 
 ---

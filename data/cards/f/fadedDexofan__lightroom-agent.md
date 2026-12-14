@@ -1,6 +1,6 @@
 # fadedDexofan/lightroom-agent
 
-⭐ 4 · Lua · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fadedDexofan/lightroom-agent) · [官网](https://www.npmjs.com/package/lightroom-agent) · 个人维护
+⭐ 5 · Lua · MIT · 推送 2026-12-13 · [GitHub](https://github.com/fadedDexofan/lightroom-agent) · [官网](https://www.npmjs.com/package/lightroom-agent) · 个人维护
 
 **让 AI agent 在 Lightroom Classic 中筛选、修图、蒙版并导出照片**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fadedDexofan/lightroom-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "fadedDexofan/lightroom-agent 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-10 3 → 2026-12-13 4（+1）
+2026-12-10 3 → 2026-12-14 5（+2）
 
 
 ---

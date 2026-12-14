@@ -1,10 +1,10 @@
 # study8677/repobrain
 
-⭐ 1,364 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://deepwiki.com/study8677/antigravity-workspace-template) · 个人维护 · 中文 README
+⭐ 1,364 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
 
-**跨 IDE 仓库知识引擎：为代码问答提供带出处上下文**
+**为 AI 编码 agent 提供本地代码库知识与溯源问答**
 
-面向开发者的仓库知识引擎：`rb-refresh` 部署多 Agent 集群，按模块自主学习代码并生成知识文档，存于项目内 `.repobrain/` 目录；`rb-ask` 将问题路由到对应模块 Agent，返回带文件路径与行号的回答。知识层可被 Claude Code、Codex CLI、Cursor、Windsurf 等多种 IDE/Agent 共享，通过斜杠命令、共享上下文文件、CLI 或 MCP 接入。后端支持已登录的无头 CLI（如 Trae）或 OpenAI 兼容 API；要求 Python 3.10+ 与至少一次提交的 Git 仓库，大型仓库首次构建可能耗时数分钟。
+跨 IDE 的仓库知识引擎：rb-refresh 部署多 agent 集群为每个模块生成知识文档，存于项目内 .repobrain/ 目录；rb-ask 将问题路由到对应模块 agent，回答附文件路径与行号。rb-context 支持一次查询跨多个 Git 仓库追踪 HTTP、RPC 与事件依赖，查询本身不调用模型。以 Claude Code、Codex CLI 原生插件及 MCP/CLI 方式接入 Cursor、Windsurf 等环境；要求 Python 3.10+ 与 Git，首次构建大仓库需较长时间并消耗所配置模型的调用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多 Agent 分模块生成仓库知识库，存于项目内 `.repobrain/` 目录
-- `rb-ask` 路由问题到对应模块 Agent，回答带文件路径与行号
-- 同一知识层跨 Claude Code、Codex、Cursor、Windsurf 等 IDE 共享
-- 支持无 API key 的无头 CLI 后端或 OpenAI 兼容 API，更新失败保留可用旧版
+- 多 agent 集群按模块生成知识文档，存于项目内 .repobrain/ 目录
+- rb-ask 路由问题并给出带文件路径与行号的源码依据
+- rb-context 一次查询跨仓库追踪 HTTP/RPC/事件依赖，无需调用模型
+- 同一知识层被 Claude Code、Codex CLI、Cursor、Windsurf 等共享读取
 
 ## 适用场景
 
-- 上手陌生代码库时直接提问并得到带出处的回答
-- 为 Claude Code / Codex 等编程 Agent 提供仓库级上下文
-- 多 IDE 间共享同一份项目知识库与编码约定
+- 快速理解不熟悉的仓库并追问实现细节
+- 让编码 agent 获得带出处的代码上下文而非全文 grep
+- 跨仓库追踪 API 调用链与事件消费者
+- 多人多 IDE 共享同一份项目知识库
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: Cross-IDE repository knowledge engine for grounded codebase Q&A.
 > L28: **Cross-IDE repository knowledge engine for grounded codebase Q&A.** Same `.repobrain/` knowledge layer reads in ev
-> L32: `rb-refresh` deploys a multi-agent cluster that autonomously reads your code — each module gets its own Agent that 
+> L126: |Native plugins|Claude Code, Codex CLI|Setup, refresh, and ask via slash commands.|
+> L130: Platform-specific commands, JSON output, and MCP registration are documented in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "study8677/repobrain 星数(近 13 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14"]
     y-axis "stars" 1359 --> 1365
     line [1362, 1363, 1362, 1360, 1361, 1362, 1363, 1361, 1362, 1361, 1363, 1364, 1364]
 ```
 
-2026-11-14 1,362 → 2026-12-13 1,364（+2）
+2026-11-15 1,362 → 2026-12-14 1,364（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `214c7f423c6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c5d78fcdaff1` · [字段定义](../../DATASET.md)*

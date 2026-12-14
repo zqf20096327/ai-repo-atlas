@@ -1,6 +1,6 @@
 # WenzhuoXu/lawgent
 
-⭐ 24 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/WenzhuoXu/lawgent) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/WenzhuoXu/lawgent) · 个人维护 · 中文 README
 
 **面向执业律师的多法域法律 AI agent，引文逐条核验**
 
@@ -46,13 +46,13 @@ Lawgent 是围绕模型构建的法律工作流 harness：从官方数据库（�
 
 ```mermaid
 xychart-beta
-    title "WenzhuoXu/lawgent 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 17 --> 25
-    line [18, 19, 20, 21, 24]
+    title "WenzhuoXu/lawgent 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 17 --> 26
+    line [18, 19, 20, 21, 24, 25]
 ```
 
-2026-11-14 18 → 2026-12-13 24（+6）
+2026-11-15 18 → 2026-12-14 25（+7）
 
 
 ---

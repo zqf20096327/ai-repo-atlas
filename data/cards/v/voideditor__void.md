@@ -1,6 +1,6 @@
 # voideditor/void
 
-⭐ 28,683 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
+⭐ 28,684 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
 **开源 AI 代码编辑器：在代码库上运行 AI agent**
 
@@ -40,6 +40,18 @@
 > L10: Use AI agents on your codebase, checkpoint and visualize changes, and bring any model or host locally. Void sends m
 > L12: This repo contains the full sourcecode for Void's Desktop app. If you're new, welcome!
 > L22: Void is a fork of the vscode repository. For a guide to our codebase, see VOID_CODEBASE_GUIDE.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voideditor/void 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 28682 --> 28685
+    line [28683, 28684]
+```
+
+2026-12-13 28,683 → 2026-12-14 28,684（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgenticsWorld/VideoAgents
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgenticsWorld/VideoAgents) · [官网](https://videoagents.cc) · 组织维护 · 中文 README
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgenticsWorld/VideoAgents) · [官网](https://videoagents.cc) · 组织维护 · 中文 README
 
 **多智能体 AI 制片工作室：把小说/剧本改编为分集视频**
 
@@ -40,6 +40,18 @@
 > L29: VideoAgents is an open-source AI filmmaking studio: a file-based multi-agent production system that adapts long-for
 > L49: |🤖 **Agent engines**|Agentics (built in: bundled Pi running on your VideoAgents account or a local OpenAI-compatibl
 > L51: |🎬 **Video**|Agentics · OpenRouter · Volcano Engine · BytePlus · Fal · RunningHub · ComfyUI|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AgenticsWorld/VideoAgents 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-13 10 → 2026-12-14 11（+1）
 
 
 ---

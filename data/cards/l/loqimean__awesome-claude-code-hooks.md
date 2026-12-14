@@ -1,6 +1,6 @@
 # loqimean/awesome-claude-code-hooks
 
-⭐ 10 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/loqimean/awesome-claude-code-hooks) · 个人维护
+⭐ 10 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/loqimean/awesome-claude-code-hooks) · 个人维护
 
 **Claude Code hooks 生态的策展清单：钩子、指南与工具聚合**
 
@@ -39,6 +39,18 @@
 
 > L3: > A curated list of hooks, guides, tools, and examples for Claude Code hooks — the shell-command lifecycle events th
 > L114: CC0 — public domain, per awesome list convention.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loqimean/awesome-claude-code-hooks 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

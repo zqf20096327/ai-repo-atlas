@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaoyuanLi2816/can-i-finetune-this 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 794 --> 797
-    line [795, 796, 796]
+    title "DaoyuanLi2816/can-i-finetune-this 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 795 --> 797
+    line [796, 796]
 ```
 
-2026-11-14 795 → 2026-12-13 796（+1）
+2026-11-15 796 → 2026-12-14 796（+0）
 
 
 ---

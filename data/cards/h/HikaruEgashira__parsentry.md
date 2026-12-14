@@ -1,6 +1,6 @@
 # HikaruEgashira/parsentry
 
-⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
+⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
 **面向开发者的形式化验证安全扫描工具**
 
@@ -45,12 +45,12 @@ Parsentry 是一个结合形式化验证与静态分析的安全扫描工具，�
 ```mermaid
 xychart-beta
     title "HikaruEgashira/parsentry 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-14 48 → 2026-12-13 49（+1）
+2026-11-15 48 → 2026-12-14 49（+1）
 
 
 ---

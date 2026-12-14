@@ -1,6 +1,6 @@
 # marlon-agents/voice-ai-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/marlon-agents/voice-ai-agent) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/marlon-agents/voice-ai-agent) · 个人维护
 
 **Windows 桌面语音 AI 助手：语音控制应用与多步自动化**
 
@@ -40,6 +40,18 @@
 > L3: **Autonomous Floating Voice AI Desktop Assistant for Windows**
 > L18:  Automatically scans and indexes **all installed Windows applications** (Start Menu shortcuts, Desktop shortcuts, M
 > L87: |**Gemini CLI** (`@google/gemini-cli`)|Official Google Account OAuth|Uses your Google / Gemini subscription|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marlon-agents/voice-ai-agent 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-13 4 → 2026-12-14 5（+1）
 
 
 ---

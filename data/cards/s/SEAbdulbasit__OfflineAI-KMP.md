@@ -1,6 +1,6 @@
 # SEAbdulbasit/OfflineAI-KMP
 
-⭐ 67 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/SEAbdulbasit/OfflineAI-KMP) · 个人维护
+⭐ 68 · Kotlin · 推送 2026-12-12 · [GitHub](https://github.com/SEAbdulbasit/OfflineAI-KMP) · 个人维护
 
 **开发者在 Android/iOS 离线运行 Gemma 模型的 KMP 聊天应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SEAbdulbasit/OfflineAI-KMP 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 65 --> 68
-    line [66, 67]
+    title "SEAbdulbasit/OfflineAI-KMP 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 65 --> 69
+    line [66, 67, 68]
 ```
 
-2026-11-14 66 → 2026-12-13 67（+1）
+2026-11-15 66 → 2026-12-14 68（+2）
 
 
 ---

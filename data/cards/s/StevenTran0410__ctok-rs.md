@@ -1,6 +1,6 @@
 # StevenTran0410/ctok-rs
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/StevenTran0410/ctok-rs) · [官网](https://pypi.org/project/ctok-rs/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/StevenTran0410/ctok-rs) · [官网](https://pypi.org/project/ctok-rs/) · 个人维护
 
 **离线 Claude token 计数器：Rust 实现的 Python/Rust 库，无需 API key**
 
@@ -45,12 +45,12 @@ sanderland/ctok 的非官方 Rust 移植，以 Python（Pyo3）与 Rust crate �
 ```mermaid
 xychart-beta
     title "StevenTran0410/ctok-rs 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-13"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-07", "2026-12-14"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-07 5 → 2026-12-13 5（+0）
+2026-12-07 5 → 2026-12-14 6（+1）
 
 
 ---

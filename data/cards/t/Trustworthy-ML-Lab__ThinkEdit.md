@@ -45,12 +45,12 @@ EMNLP 2025 论文 ThinkEdit 的官方代码库。提供两套流程：一是从 
 ```mermaid
 xychart-beta
     title "Trustworthy-ML-Lab/ThinkEdit 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

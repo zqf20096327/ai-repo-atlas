@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sightsaintconverter/GitHub-Copilot-app 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 28 --> 112
-    line [105, 87, 86, 35, 35]
+    title "Sightsaintconverter/GitHub-Copilot-app 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 30 --> 92
+    line [87, 86, 35, 35]
 ```
 
-2026-11-14 105 → 2026-12-13 35（-70）
+2026-11-15 87 → 2026-12-14 35（-52）
 
 
 ---

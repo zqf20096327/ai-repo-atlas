@@ -1,6 +1,6 @@
 # codeWithNitish01/OpenUltron
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
+⭐ 159 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
 
 **本地优先的 PC 语音 AI 助手，免费云端与本地模型兜底**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "codeWithNitish01/OpenUltron 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 90
-    line [4, 8, 10, 12, 13, 18, 47, 83]
+    title "codeWithNitish01/OpenUltron 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 174
+    line [4, 8, 10, 12, 13, 18, 47, 83, 159]
 ```
 
-2026-12-02 4 → 2026-12-13 83（+79）
+2026-12-02 4 → 2026-12-14 159（+155）
 
 
 ---

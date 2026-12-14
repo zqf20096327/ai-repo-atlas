@@ -44,13 +44,13 @@ CVPR 2016 论文 Context Encoders 的官方训练代码：通过重建损失与�
 
 ```mermaid
 xychart-beta
-    title "pathak22/context-encoder 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-13"]
+    title "pathak22/context-encoder 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-14"]
     y-axis "stars" 903 --> 906
-    line [905, 904]
+    line [905, 904, 904]
 ```
 
-2026-11-26 905 → 2026-12-13 904（-1）
+2026-11-26 905 → 2026-12-14 904（-1）
 
 
 ---

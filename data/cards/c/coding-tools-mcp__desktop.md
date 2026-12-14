@@ -1,6 +1,6 @@
 # coding-tools-mcp/desktop
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/coding-tools-mcp/desktop) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/coding-tools-mcp/desktop) · 组织维护
 
 **管理 Coding Tools MCP Python 进程的本地桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coding-tools-mcp/desktop 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 9 --> 24
-    line [10, 11, 12, 13, 21, 23, 23]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 8 --> 32
+    line [10, 11, 12, 13, 21, 23, 30]
 ```
 
-2026-11-25 10 → 2026-12-13 23（+13）
+2026-11-25 10 → 2026-12-14 30（+20）
 
 
 ---

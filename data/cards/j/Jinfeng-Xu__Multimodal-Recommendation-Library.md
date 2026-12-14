@@ -1,6 +1,6 @@
 # Jinfeng-Xu/Multimodal-Recommendation-Library
 
-⭐ 344 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Jinfeng-Xu/Multimodal-Recommendation-Library) · 个人维护 · 中文 README
+⭐ 354 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Jinfeng-Xu/Multimodal-Recommendation-Library) · 个人维护 · 中文 README
 
 **面向研究者的多模态推荐模型基准库（收录 26 个模型）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jinfeng-Xu/Multimodal-Recommendation-Library 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 327 --> 345
-    line [328, 329, 330, 332, 333, 340, 344]
+    title "Jinfeng-Xu/Multimodal-Recommendation-Library 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 326 --> 356
+    line [328, 329, 330, 332, 333, 340, 344, 354]
 ```
 
-2026-11-14 328 → 2026-12-13 344（+16）
+2026-11-15 328 → 2026-12-14 354（+26）
 
 
 ---

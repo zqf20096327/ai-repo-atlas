@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "justusperillieux/shapenet 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-13"]
+    title "justusperillieux/shapenet 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-13", "2026-12-14"]
     y-axis "stars" 346 --> 349
-    line [348, 347]
+    line [348, 347, 347]
 ```
 
-2026-11-28 348 → 2026-12-13 347（-1）
+2026-11-28 348 → 2026-12-14 347（-1）
 
 
 ---

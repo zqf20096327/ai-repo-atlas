@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "frangelbarrera/Artificial-Intelligence-Universe 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 39 --> 45
-    line [40, 41, 42, 43, 44, 44]
+    title "frangelbarrera/Artificial-Intelligence-Universe 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-30", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44, 44]
 ```
 
-2026-11-14 40 → 2026-12-13 44（+4）
+2026-11-15 41 → 2026-12-14 44（+3）
 
 
 ---

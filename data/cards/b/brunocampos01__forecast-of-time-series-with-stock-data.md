@@ -40,6 +40,18 @@ UFSC 2020/2 学期研究项目的公开仓库，目标是比较金融市场时�
 > L22: 3. Define the most appropriate algorithms to be implemented targeting the econometric, Machine Learning, and Deep L
 > L54: Run the notebooks from the `notebooks/` folder, in order:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brunocampos01/forecast-of-time-series-with-stock-data 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-13 37 → 2026-12-14 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `58e02b792928` · [字段定义](../../DATASET.md)*

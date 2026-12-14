@@ -1,6 +1,6 @@
 # timoncool/prompt-warrior
 
-⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
 
 **把 AI 编码会话日志变成游戏化角色卡片的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "timoncool/prompt-warrior 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-07", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-07", "2026-12-12", "2026-12-14"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-11-14 26 → 2026-12-13 28（+2）
+2026-11-15 26 → 2026-12-14 28（+2）
 
 
 ---

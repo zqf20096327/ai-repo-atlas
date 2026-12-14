@@ -1,6 +1,6 @@
 # xiyue188/RAG
 
-⭐ 59 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/xiyue188/RAG) · [官网](http://deepblue-brain.cn/) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xiyue188/RAG) · [官网](http://deepblue-brain.cn/) · 个人维护 · 中文 README
 
 **面向开发者与研究者的 RAG 全链路白盒化观察平台**
 
@@ -45,12 +45,12 @@ DeepBlue Brain 是一个可追溯的 RAG 知识库研究平台，用户为开发
 ```mermaid
 xychart-beta
     title "xiyue188/RAG 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-14 59 → 2026-12-13 59（+0）
+2026-11-15 59 → 2026-12-14 59（+0）
 
 
 ---

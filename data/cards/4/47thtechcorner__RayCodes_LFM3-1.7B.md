@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_LFM3-1.7B
 
-⭐ 3 · Python · 推送 2026-10-28 · [GitHub](https://github.com/47thtechcorner/RayCodes_LFM3-1.7B) · [官网](https://youtu.be/9W65wLAiwEQ) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向边缘设备的 1.7B 本地 AI agent 模型仓库**
 

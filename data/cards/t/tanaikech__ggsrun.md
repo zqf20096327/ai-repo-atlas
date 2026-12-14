@@ -1,6 +1,6 @@
 # tanaikech/ggsrun
 
-⭐ 173 · Go · MIT · 推送 2026-08-26 · [GitHub](https://github.com/tanaikech/ggsrun) · 个人维护
+⭐ 174 · Go · MIT · 推送 2026-08-26 · [GitHub](https://github.com/tanaikech/ggsrun) · 个人维护
 
 **Google Drive CLI 与 MCP 服务器：本地执行 Google Apps Script 并管理 Drive 文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tanaikech/ggsrun 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
-    y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
+    y-axis "stars" 171 --> 175
+    line [172, 173, 174]
 ```
 
-2026-11-14 172 → 2026-12-13 173（+1）
+2026-11-15 172 → 2026-12-14 174（+2）
 
 
 ---

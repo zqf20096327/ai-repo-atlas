@@ -1,6 +1,6 @@
 # smixs/osint-skill
 
-⭐ 179 · Shell · MIT · 推送 2026-03-10 · [GitHub](https://github.com/smixs/osint-skill) · [官网](https://github.com/smixs/osint-skill#readme) · 个人维护 · 中文 README
+⭐ 180 · Shell · MIT · 推送 2026-03-10 · [GitHub](https://github.com/smixs/osint-skill) · [官网](https://github.com/smixs/osint-skill#readme) · 个人维护 · 中文 README
 
 **AI 编码代理的 OSINT 技能包：从姓名生成人物情报档案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "smixs/osint-skill 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13"]
+    title "smixs/osint-skill 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 168 --> 181
-    line [169, 170, 172, 174, 175, 177, 178, 180, 179]
+    line [169, 170, 172, 174, 175, 177, 178, 180, 179, 180]
 ```
 
-2026-11-14 169 → 2026-12-13 179（+10）
+2026-11-15 169 → 2026-12-14 180（+11）
 
 
 ---

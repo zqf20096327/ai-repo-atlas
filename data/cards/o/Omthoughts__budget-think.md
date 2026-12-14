@@ -1,6 +1,6 @@
 # Omthoughts/budget-think
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Omthoughts/budget-think) · 个人维护
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Omthoughts/budget-think) · 个人维护
 
 **推理 LLM 熵值自适应早出的训练无关解码策略库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Omthoughts/budget-think 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-13"]
+    x-axis ["2026-12-06", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-13 3（+0）
+2026-12-06 3 → 2026-12-14 3（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vzhyvov/awesome-data-ml-engineering-blogs 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

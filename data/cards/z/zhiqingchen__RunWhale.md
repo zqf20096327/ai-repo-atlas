@@ -1,6 +1,6 @@
 # zhiqingchen/RunWhale
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/zhiqingchen/RunWhale) · [官网](https://runwhale.dev/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/zhiqingchen/RunWhale) · [官网](https://runwhale.dev/) · 个人维护 · 中文 README
 
 **在手机上创建、编辑、运行并迭代 Web 与 React Native 项目的编码 Agent**
 
@@ -46,12 +46,12 @@ RunWhale 是面向手机端的 AI 编码 Agent：用户可在移动设备上创�
 ```mermaid
 xychart-beta
     title "zhiqingchen/RunWhale 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-14 10 → 2026-12-13 11（+1）
+2026-11-15 10 → 2026-12-14 11（+1）
 
 
 ---

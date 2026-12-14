@@ -1,6 +1,6 @@
 # Nido007-cmyk/Nido
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Nido007-cmyk/Nido) · [官网](https://github.com/Nido007-cmyk/Nido/releases) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nido007-cmyk/Nido) · [官网](https://github.com/Nido007-cmyk/Nido/releases) · 个人维护
 
 **100% 离线运行的 Android 隐私优先个人 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nido007-cmyk/Nido 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-14"]
     y-axis "stars" 8 --> 16
     line [9, 10, 12, 13, 14, 15, 15]
 ```
 
-2026-11-14 9 → 2026-12-13 15（+6）
+2026-11-15 9 → 2026-12-14 15（+6）
 
 
 ---

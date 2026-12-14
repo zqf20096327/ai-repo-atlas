@@ -1,6 +1,6 @@
 # patil-shubham-dev/AgenticStudio
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/patil-shubham-dev/AgenticStudio) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/patil-shubham-dev/AgenticStudio) · 个人维护 · 中文 README
 
 **为开发者复刻 Claude Desktop 界面的开源桌面 AI 工作台，可接自有模型核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "patil-shubham-dev/AgenticStudio 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-13"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-03", "2026-12-14"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-12-03 27 → 2026-12-13 27（+0）
+2026-12-03 27 → 2026-12-14 26（-1）
 
 
 ---

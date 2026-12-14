@@ -46,12 +46,12 @@ Reina 是基于 Nous Research Hermes Agent 构建的 Crustocean 平台适配器�
 ```mermaid
 xychart-beta
     title "Crustocean/reina 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-14 45 → 2026-12-13 45（+0）
+2026-11-15 45 → 2026-12-14 45（+0）
 
 
 ---

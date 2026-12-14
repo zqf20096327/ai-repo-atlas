@@ -1,6 +1,6 @@
 # ptduy14/movie-web
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ptduy14/movie-web) · [官网](https://movie-web-seven-beta.vercel.app) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ptduy14/movie-web) · [官网](https://movie-web-seven-beta.vercel.app) · 个人维护
 
 **Next.js 影视流媒体站点：AI 批量翻译补全多语言简介**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ptduy14/movie-web 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-14"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-14 23 → 2026-12-13 24（+1）
+2026-11-15 23 → 2026-12-14 24（+1）
 
 
 ---

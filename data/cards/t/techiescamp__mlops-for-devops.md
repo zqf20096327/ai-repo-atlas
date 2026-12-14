@@ -1,6 +1,6 @@
 # techiescamp/mlops-for-devops
 
-⭐ 569 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/techiescamp/mlops-for-devops) · [官网](https://devopscube.com/devops-to-mlops/) · 组织维护
+⭐ 570 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/techiescamp/mlops-for-devops) · [官网](https://devopscube.com/devops-to-mlops/) · 组织维护
 
 **面向 DevOps/SRE 工程师的 MLOps 实战教程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "techiescamp/mlops-for-devops 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 558 --> 570
-    line [559, 560, 561, 560, 561, 564, 569]
+    title "techiescamp/mlops-for-devops 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 558 --> 571
+    line [559, 560, 561, 560, 561, 564, 569, 570]
 ```
 
-2026-11-14 559 → 2026-12-13 569（+10）
+2026-11-15 559 → 2026-12-14 570（+11）
 
 
 ---

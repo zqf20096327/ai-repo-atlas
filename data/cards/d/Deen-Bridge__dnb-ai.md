@@ -1,6 +1,6 @@
 # Deen-Bridge/dnb-ai
 
-⭐ 160 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deen-Bridge/dnb-ai) · 组织维护
+⭐ 161 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deen-Bridge/dnb-ai) · 组织维护
 
 **为 DeenBridge 平台提供带经文引用校验的伊斯兰知识 AI 问答服务**
 
@@ -46,12 +46,12 @@ Deen Bridge 平台的 AI 助手后端服务，基于 FastAPI 封装 Google Gemin
 ```mermaid
 xychart-beta
     title "Deen-Bridge/dnb-ai 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-14"]
     y-axis "stars" 159 --> 165
-    line [164, 163, 162, 161, 160, 160]
+    line [164, 163, 162, 161, 160, 161]
 ```
 
-2026-11-14 164 → 2026-12-13 160（-4）
+2026-11-15 164 → 2026-12-14 161（-3）
 
 
 ---

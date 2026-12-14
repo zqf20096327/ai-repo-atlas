@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrethofAI/awesome-linux-for-ai 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-13"]
+    title "BrethofAI/awesome-linux-for-ai 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-21 10 → 2026-12-13 12（+2）
+2026-11-21 10 → 2026-12-14 12（+2）
 
 
 ---

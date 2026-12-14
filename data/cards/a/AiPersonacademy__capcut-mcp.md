@@ -1,6 +1,6 @@
 # AiPersonacademy/capcut-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/AiPersonacademy/capcut-mcp) · [官网](https://github.com/AiPersonacademy/capcut-mcp#readme) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/AiPersonacademy/capcut-mcp) · [官网](https://github.com/AiPersonacademy/capcut-mcp#readme) · 个人维护 · 中文 README
 
 **用 MCP 让 AI 客户端程序化编辑 CapCut/剪映草稿的服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AiPersonacademy/capcut-mcp 星数(近 5 点)"
-    x-axis ["2026-10-22", "2026-11-02", "2026-11-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 3, 10, 10]
+    x-axis ["2026-10-22", "2026-11-02", "2026-11-06", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 3, 10, 11]
 ```
 
-2026-10-22 3 → 2026-12-13 10（+7）
+2026-10-22 3 → 2026-12-14 11（+8）
 
 
 ---

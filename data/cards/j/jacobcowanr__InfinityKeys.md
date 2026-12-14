@@ -1,6 +1,6 @@
 # jacobcowanr/InfinityKeys
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jacobcowanr/InfinityKeys) · [官网](https://infinitykeys.app) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jacobcowanr/InfinityKeys) · [官网](https://infinitykeys.app) · 个人维护
 
 **本地 AI 网关与加密密钥库：一个密钥供 coding agent 使用并自动故障转移**
 
@@ -41,6 +41,18 @@
 > L7: InfinityKeys is an **open-source AI gateway and encrypted API key vault** for macOS, Windows, and Linux. Point your 
 > L63: Agents talk to one local gateway (`127.0.0.1:8790`) using a single `ik-…` key. The gateway injects the real provide
 > L21: |**Stop swapping API keys mid-session**|Route OpenCode, Hermes Agent, Claude Code, Codex CLI, Gemini CLI or compati
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jacobcowanr/InfinityKeys 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-13 3 → 2026-12-14 6（+3）
 
 
 ---

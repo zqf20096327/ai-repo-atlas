@@ -1,6 +1,6 @@
 # ddsyasas/llm-wiki
 
-⭐ 77 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/ddsyasas/llm-wiki) · [官网](https://llmwiki.cc) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/ddsyasas/llm-wiki) · [官网](https://llmwiki.cc) · 个人维护
 
 **由 LLM agent 维护的个人维基知识库：投喂资料自动生成互链笔记**
 
@@ -45,13 +45,13 @@ Karpathy LLM Wiki 模式的从零实现：用户投喂文章、论文、PDF、UR
 
 ```mermaid
 xychart-beta
-    title "ddsyasas/llm-wiki 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 71 --> 78
-    line [72, 73, 75, 76, 77]
+    title "ddsyasas/llm-wiki 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 71 --> 79
+    line [72, 73, 75, 76, 77, 78]
 ```
 
-2026-11-14 72 → 2026-12-13 77（+5）
+2026-11-15 72 → 2026-12-14 78（+6）
 
 
 ---

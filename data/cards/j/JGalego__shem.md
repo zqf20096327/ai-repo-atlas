@@ -40,6 +40,18 @@ Rust 编写的实验性工具，把宿主机当作 hypervisor：模型镜像可�
 > L10: shem treats the host as a hypervisor and a model as the machine. The model supplies a CPU, compiled into its weight
 > L24: - **🐳 Docker, 📦 containerd and Kubernetes.** Run images through `io.containerd.shem.v1`, including live model sessi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JGalego/shem 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `66b85927d473` · [字段定义](../../DATASET.md)*

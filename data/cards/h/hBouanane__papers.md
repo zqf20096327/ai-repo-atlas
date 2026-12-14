@@ -1,6 +1,6 @@
 # hBouanane/papers
 
-⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hBouanane/papers) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hBouanane/papers) · 个人维护
 
 **研究论文的 AI 阅读伴学工具：选文、带读、复习**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hBouanane/papers 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 3 --> 12
-    line [4, 8, 9, 10, 11, 11]
+    title "hBouanane/papers 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11, 11]
 ```
 
-2026-11-14 4 → 2026-12-13 11（+7）
+2026-11-15 8 → 2026-12-14 11（+3）
 
 
 ---

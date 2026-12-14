@@ -1,6 +1,6 @@
 # kartik-modi/halo-tv
 
-⭐ 20 · Java · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/kartik-modi/halo-tv) · 个人维护
+⭐ 21 · Java · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/kartik-modi/halo-tv) · 个人维护
 
 **Android/Google/Fire TV 的替换桌面，含 AI 助手与跨平台影视聚合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kartik-modi/halo-tv 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 13 --> 21
-    line [14, 15, 16, 17, 18, 19, 20, 20]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 13 --> 22
+    line [14, 15, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-11-14 14 → 2026-12-13 20（+6）
+2026-11-15 14 → 2026-12-14 21（+7）
 
 
 ---

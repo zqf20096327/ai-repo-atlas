@@ -1,6 +1,6 @@
 # YanYunCY/relaycheck
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YanYunCY/relaycheck) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YanYunCY/relaycheck) · 个人维护 · 中文 README
 
 **检验 LLM 中转站是否真的在提供所声明模型的 CLI 工具**
 
@@ -47,12 +47,12 @@ relaycheck 是一个 Node.js CLI，通过行为指纹统计检验 LLM API 中转
 ```mermaid
 xychart-beta
     title "YanYunCY/relaycheck 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-14 3 → 2026-12-13 3（+0）
+2026-11-15 3 → 2026-12-14 5（+2）
 
 
 ---

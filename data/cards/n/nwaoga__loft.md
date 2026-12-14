@@ -1,6 +1,6 @@
 # nwaoga/loft
 
-⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nwaoga/loft) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nwaoga/loft) · 个人维护
 
 **本地文件离线问答的桌面条应用，答案带出处引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nwaoga/loft 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-16", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-16 3 → 2026-12-13 3（+0）
+2026-11-16 3 → 2026-12-14 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Strifee/arabic2english
 
-⭐ 29 · Jupyter Notebook · 推送 2026-04-01 · [GitHub](https://github.com/Strifee/arabic2english) · 个人维护
+⭐ 30 · Jupyter Notebook · 推送 2026-04-01 · [GitHub](https://github.com/Strifee/arabic2english) · 个人维护
 
 **从零训练的阿拉伯语→英语 Transformer 神经机器翻译实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Strifee/arabic2english 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-14 29 → 2026-12-13 29（+0）
+2026-11-15 29 → 2026-12-14 30（+1）
 
 
 ---

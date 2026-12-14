@@ -1,6 +1,6 @@
 # yuna0x0/hackmd-mcp
 
-⭐ 70 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/yuna0x0/hackmd-mcp) · [官网](https://www.npmjs.com/package/hackmd-mcp) · 个人维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuna0x0/hackmd-mcp) · [官网](https://www.npmjs.com/package/hackmd-mcp) · 个人维护
 
 **连接 HackMD 笔记平台的 MCP 服务器，供 LLM 客户端操作笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuna0x0/hackmd-mcp 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-05", "2026-12-14"]
     y-axis "stars" 67 --> 71
     line [68, 69, 70, 70]
 ```
 
-2026-11-14 68 → 2026-12-13 70（+2）
+2026-11-15 68 → 2026-12-14 70（+2）
 
 
 ---

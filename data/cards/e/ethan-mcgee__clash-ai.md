@@ -41,6 +41,18 @@
 > L53: - **Imitation learning.** An entity transformer with an LSTM core, distance and relation attention bias, and a whol
 > L54: - **A PPO league.** Opponent decks are drawn by how often Piggies EQ meets them, weighted toward its losing matchup
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ethan-mcgee/clash-ai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e4a2f145fd58` · [字段定义](../../DATASET.md)*

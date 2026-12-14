@@ -1,6 +1,6 @@
 # TonyWang-hub/mcp-cn-commerce
 
-⭐ 112 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TonyWang-hub/mcp-cn-commerce) · [官网](https://github.com/TonyWang-hub/mcp-cn-commerce/releases) · 个人维护 · 中文 README
+⭐ 113 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TonyWang-hub/mcp-cn-commerce) · [官网](https://github.com/TonyWang-hub/mcp-cn-commerce/releases) · 个人维护 · 中文 README
 
 **让 AI Agent 只读访问中国电商平台商家经营数据的 MCP Server 套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TonyWang-hub/mcp-cn-commerce 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 98 --> 113
-    line [99, 102, 103, 105, 106, 107, 108, 110, 112]
+    title "TonyWang-hub/mcp-cn-commerce 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 98 --> 114
+    line [99, 102, 103, 105, 106, 107, 108, 110, 112, 113]
 ```
 
-2026-11-14 99 → 2026-12-13 112（+13）
+2026-11-15 99 → 2026-12-14 113（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # francordel/myrtia
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
 
 **面向 LLM 与 AI agent 的多智能体红队测试框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "francordel/myrtia 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 36 --> 40
+    line [37, 39]
 ```
 
-2026-11-14 37 → 2026-12-13 37（+0）
+2026-11-15 37 → 2026-12-14 39（+2）
 
 
 ---

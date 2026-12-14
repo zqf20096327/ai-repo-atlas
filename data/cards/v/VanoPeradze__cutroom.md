@@ -1,6 +1,6 @@
 # VanoPeradze/cutroom
 
-⭐ 37 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/VanoPeradze/cutroom) · [官网](https://cutroom-studio.expo.app) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/VanoPeradze/cutroom) · [官网](https://cutroom-studio.expo.app) · 个人维护 · 中文 README
 
 **面向创作者的本地优先视频编辑器，AI 可选辅助剪辑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VanoPeradze/cutroom 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-11-29", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-28", "2026-11-29", "2026-12-12", "2026-12-14"]
     y-axis "stars" 33 --> 38
     line [34, 35, 36, 37, 37]
 ```
 
-2026-11-14 34 → 2026-12-13 37（+3）
+2026-11-15 34 → 2026-12-14 37（+3）
 
 
 ---

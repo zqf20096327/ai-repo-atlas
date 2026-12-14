@@ -1,6 +1,6 @@
 # winidi/brepper-dictate
 
-⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护
+⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护
 
 **Windows/Linux 离线语音输入工具：按键说话并选择文字去向**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "winidi/brepper-dictate 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 51 --> 61
-    line [52, 53, 54, 57, 60]
+    title "winidi/brepper-dictate 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 51 --> 62
+    line [52, 53, 54, 57, 60, 61]
 ```
 
-2026-12-03 52 → 2026-12-13 60（+8）
+2026-12-03 52 → 2026-12-14 61（+9）
 
 
 ---

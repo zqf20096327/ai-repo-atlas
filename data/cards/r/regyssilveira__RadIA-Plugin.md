@@ -1,6 +1,6 @@
 # regyssilveira/RadIA-Plugin
 
-⭐ 41 · Pascal · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/regyssilveira/RadIA-Plugin) · [官网](https://regys.com.br) · 个人维护
+⭐ 41 · Pascal · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/regyssilveira/RadIA-Plugin) · [官网](https://regys.com.br) · 个人维护
 
 **Delphi IDE 的 AI 助手插件：聊天、代码生成与 IDE 工具代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "regyssilveira/RadIA-Plugin 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-14 41 → 2026-12-13 41（+0）
+2026-11-15 41 → 2026-12-14 41（+0）
 
 
 ---

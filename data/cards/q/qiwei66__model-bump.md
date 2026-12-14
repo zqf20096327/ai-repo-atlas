@@ -1,6 +1,6 @@
 # qiwei66/model-bump
 
-⭐ 10 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/qiwei66/model-bump) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/qiwei66/model-bump) · 个人维护 · 中文 README
 
 **面向开发者的 Claude Opus 5.5 升级破坏性变更检测工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qiwei66/model-bump 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 10, 10]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 10, 11]
 ```
 
-2026-10-30 6 → 2026-12-13 10（+4）
+2026-10-30 6 → 2026-12-14 11（+5）
 
 
 ---

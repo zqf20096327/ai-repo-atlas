@@ -1,6 +1,6 @@
 # ranajahanzaib/llm-feedback-finetuning-pipeline
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ranajahanzaib/llm-feedback-finetuning-pipeline) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ranajahanzaib/llm-feedback-finetuning-pipeline) · 个人维护
 
 **把业务反馈修正转为 Apple Silicon 本地 LoRA 微调模型的工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/llm-feedback-finetuning-pipeline 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-14 3 → 2026-12-13 3（+0）
+2026-11-15 3 → 2026-12-14 4（+1）
 
 
 ---

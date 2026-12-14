@@ -1,6 +1,6 @@
 # Shadowell/Alpha
 
-⭐ 49 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Shadowell/Alpha) · 个人维护 · 中文 README
+⭐ 50 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Shadowell/Alpha) · 个人维护 · 中文 README
 
 **面向 A 股投资者的自进化量化选股与模拟交易系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shadowell/Alpha 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 44 --> 50
-    line [45, 46, 47, 48, 49]
+    title "Shadowell/Alpha 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 44 --> 51
+    line [45, 46, 47, 48, 49, 50]
 ```
 
-2026-11-14 45 → 2026-12-13 49（+4）
+2026-11-15 45 → 2026-12-14 50（+5）
 
 
 ---

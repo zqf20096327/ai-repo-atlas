@@ -41,6 +41,18 @@ BrainChip 官方仓库，提供在 Akida 神经形态处理器上开发 AI 模�
 > L26: > This repository complements the official BrainChip documentation. It focuses on practical, runnable examples and 
 > L121: - **Optional extras.** `pip install -e ".[cuda]"` adds the CUDA libraries TensorFlow needs to train on a GPU; eval
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Brainchip-Inc/brainchip_devhub 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-13 11 → 2026-12-14 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `07b0edb4a4e2` · [字段定义](../../DATASET.md)*

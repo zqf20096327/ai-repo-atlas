@@ -1,6 +1,6 @@
 # rayanht/msplat
 
-⭐ 113 · Metal · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/rayanht/msplat) · 个人维护
+⭐ 114 · Metal · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/rayanht/msplat) · 个人维护
 
 **Apple Silicon 上的 3D 高斯泼溅训练引擎，全 Metal 实现**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rayanht/msplat 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 106 --> 114
-    line [107, 108, 110, 111, 112, 113, 113]
+    title "rayanht/msplat 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 107 --> 115
+    line [108, 110, 111, 112, 113, 114]
 ```
 
-2026-11-14 107 → 2026-12-13 113（+6）
+2026-11-15 108 → 2026-12-14 114（+6）
 
 
 ---

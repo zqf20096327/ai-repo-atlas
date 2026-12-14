@@ -45,12 +45,12 @@ JustCall 官方的 MCP Server：以函数调用接口向 LLM 与 AI agent 开放
 ```mermaid
 xychart-beta
     title "saaslabsco/justcall-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-14 26 → 2026-12-13 26（+0）
+2026-11-15 26 → 2026-12-14 26（+0）
 
 
 ---

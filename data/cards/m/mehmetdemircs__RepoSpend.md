@@ -1,6 +1,6 @@
 # mehmetdemircs/RepoSpend
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/mehmetdemircs/RepoSpend) · [官网](https://repospend.com) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mehmetdemircs/RepoSpend) · [官网](https://repospend.com) · 个人维护
 
 **本地优先的 AI 编程 token 用量与成本仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mehmetdemircs/RepoSpend 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-14 16 → 2026-12-13 16（+0）
+2026-11-15 16 → 2026-12-14 16（+0）
 
 
 ---

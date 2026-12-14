@@ -1,6 +1,6 @@
 # vllm-project/vllm-xpu-kernels
 
-⭐ 91 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
+⭐ 91 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
 
 **为 vLLM 提供 Intel GPU (XPU) 上的推理加速内核库**
 
@@ -45,13 +45,13 @@ vLLM 项目组件：为 Intel GPU (XPU) 后端提供自定义 Torch op 与内核
 
 ```mermaid
 xychart-beta
-    title "vllm-project/vllm-xpu-kernels 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 81 --> 92
-    line [82, 83, 84, 86, 87, 88, 89, 90, 91, 91]
+    title "vllm-project/vllm-xpu-kernels 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 82 --> 92
+    line [83, 84, 86, 87, 88, 89, 90, 91, 91]
 ```
 
-2026-11-14 82 → 2026-12-13 91（+9）
+2026-11-15 83 → 2026-12-14 91（+8）
 
 
 ---

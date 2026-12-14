@@ -1,6 +1,6 @@
 # freelensapp/freelens-ai-extension
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/freelensapp/freelens-ai-extension) · [官网](https://freelens.app/) · 组织维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/freelensapp/freelens-ai-extension) · [官网](https://freelens.app/) · 组织维护
 
 **在 Freelens 中用自然语言管理 Kubernetes 集群的 AI 扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "freelensapp/freelens-ai-extension 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-14 37 → 2026-12-13 37（+0）
+2026-11-15 37 → 2026-12-14 38（+1）
 
 
 ---

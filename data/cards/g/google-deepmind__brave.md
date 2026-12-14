@@ -45,12 +45,12 @@ DeepMind 论文 Broaden Your Views for Self-Supervised Video Learning 的 JAX �
 ```mermaid
 xychart-beta
     title "google-deepmind/brave 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-14 52 → 2026-12-13 52（+0）
+2026-11-15 52 → 2026-12-14 52（+0）
 
 
 ---

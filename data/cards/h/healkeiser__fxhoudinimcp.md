@@ -1,10 +1,10 @@
 # healkeiser/fxhoudinimcp
 
-⭐ 476 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/healkeiser/fxhoudinimcp) · [官网](https://healkeiser.github.io/fxhoudinimcp/) · 个人维护
+⭐ 479 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/healkeiser/fxhoudinimcp) · [官网](https://healkeiser.github.io/fxhoudinimcp/) · 个人维护
 
-**让 AI 客户端通过 MCP 操作 SideFX Houdini 的服务器**
+**让 AI 助手通过 MCP 操作 SideFX Houdini 的服务器**
 
-面向 SideFX Houdini 的 MCP 服务器，分两部分：随 Houdini 启动的插件（基于 hwebserver，经 hdefereval 在主线程执行 hou.* 调用）与独立进程的 MCP 服务器，通过回环 HTTP 中继工具调用。提供 215 个工具、8 个资源与 9 个提示词，覆盖网络构建、Pyro/RBD/FLIP/Vellum 一键设置、USD 检查、渲染、PDG 烹饪等 31 类工作流，兼容 Claude、Codex、Copilot、Cursor、VS Code 等任意 MCP 客户端。要求 Houdini 20.5+ 与 Python 3.10+。限制：无认证与按工具权限，execute_python 运行任意代码，面向单艺术家工作站场景。
+面向 SideFX Houdini 的 MCP 服务器：插件运行在 Houdini 内置 hwebserver 上，通过 loopback HTTP 将工具调用中继到独立 MCP 服务器进程，让接入的 AI 客户端经 Houdini Python API 建网络、搭模拟、检查 USD 舞台并执行渲染。提供 215 个工具、8 个资源、9 个提示词和 31 篇工作流指南，覆盖节点、参数、DOPs、PDG、VEX、渲染等类别。安装需 Houdini 20.5+ 与外部 Python 3.10+；面向使用 Houdini 的艺术家与 TD。无认证机制，定位单机可信客户端场景。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 215 个工具覆盖 SOP/DOP/LOPs/PDG/渲染/HDA 等 Houdini 全模块
-- python -m fxhoudinimcp install 一键注册 Houdini 插件与所有检测到的 MCP 客户端
-- 每次工具调用对应一个撤销步骤，保留用户选择与视口状态
-- 31 篇随附工作流指南与 Pyro/RBD/FLIP/Vellum 一键设置工具
+- 215 个工具覆盖 22 类 Houdini 操作（节点/参数/DOPs/PDG/VEX/渲染等）
+- 插件经 hwebserver+loopback HTTP 与 MCP 服务器进程中继通信
+- 一条命令向检测到的 Houdini 与 9 种 MCP 客户端注册配置
+- 每次工具调用为一个 undo 步骤，不改变用户选区与视口
 
 ## 适用场景
 
-- 用对话指令在 Houdini 中搭建节点网络与模拟
-- 让 AI 助手检查、调试场景烹饪错误
-- 通过 AI 客户端启动渲染、写缓存与 USD 场景构建
+- 用对话让 AI 在 Houdini 里搭 Pyro/RBD/FLIP 模拟网络
+- 让 AI 检查 USD 舞台并配置渲染
+- 调试场景 cooking 报错并分析节点错误
 
 ## 场景标签
 
- · 领域:3D/视觉特效工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L23: An MCP server for SideFX Houdini: it lets an AI assistant build networks, set up simulations, inspect USD stages an
 > L61: The plugin runs on Houdini's built-in `hwebserver` and executes every `hou.*` call on the main thread through `hdef
+> L65: Requires Houdini 20.5+ (tested on 20.5, 21.0 and 22.0) and Python 3.10+ outside Houdini.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "healkeiser/fxhoudinimcp 星数(近 22 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 413 --> 481
-    line [418, 419, 423, 426, 427, 428, 430, 432, 437, 440, 442, 444, 451, 456, 460, 459, 461, 464, 468, 473, 475, 476]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 413 --> 485
+    line [419, 423, 426, 427, 428, 430, 432, 437, 440, 442, 444, 451, 456, 460, 459, 461, 464, 468, 473, 475, 476, 479]
 ```
 
-2026-11-14 418 → 2026-12-13 476（+58）
+2026-11-15 419 → 2026-12-14 479（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `4579fc29796a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `483974351c96` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # BobWithHuman/withhuman-core
 
-⭐ 14 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BobWithHuman/withhuman-core) · [官网](https://withhuman.org/) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BobWithHuman/withhuman-core) · [官网](https://withhuman.org/) · 组织维护
 
 **为 AI 编码 agent 提供运行时安全审计的引擎**
 
@@ -45,13 +45,13 @@ WithHuman 是面向自主编码 agent 的运行时安全层：在工具调用执
 
 ```mermaid
 xychart-beta
-    title "BobWithHuman/withhuman-core 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 12 --> 15
-    line [13, 14]
+    title "BobWithHuman/withhuman-core 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-12-10 13 → 2026-12-13 14（+1）
+2026-12-10 13 → 2026-12-14 15（+2）
 
 
 ---

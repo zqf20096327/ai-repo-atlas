@@ -1,6 +1,6 @@
 # sarthwa8/penny
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sarthwa8/penny) · [官网](https://penny-code.vercel.app) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sarthwa8/penny) · [官网](https://penny-code.vercel.app) · 个人维护
 
 **AI 编码 agent 的用量/归属/交接伴侣工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sarthwa8/penny 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-13"]
+    x-axis ["2026-12-02", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-13 3（+0）
+2026-12-02 3 → 2026-12-14 3（+0）
 
 
 ---

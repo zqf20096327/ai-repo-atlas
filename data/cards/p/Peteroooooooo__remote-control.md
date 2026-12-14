@@ -1,6 +1,6 @@
 # Peteroooooooo/remote-control
 
-⭐ 193 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Peteroooooooo/remote-control) · 个人维护 · 中文 README
+⭐ 200 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Peteroooooooo/remote-control) · 个人维护 · 中文 README
 
 **单 exe 的 Windows 远程桌面/终端/AI Agent 跨设备控制工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Peteroooooooo/remote-control 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 169 --> 195
-    line [171, 180, 193]
+    title "Peteroooooooo/remote-control 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 169 --> 202
+    line [171, 180, 193, 200]
 ```
 
-2026-12-10 171 → 2026-12-13 193（+22）
+2026-12-10 171 → 2026-12-14 200（+29）
 
 
 ---

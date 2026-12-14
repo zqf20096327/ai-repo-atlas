@@ -1,6 +1,6 @@
 # brainfish-ai/motion
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
 
 **供 AI agent 编写 3D 场景的 Rust + wgpu 渲染引擎**
 
@@ -45,13 +45,13 @@ Rust + wgpu 编写的 3D 引擎，agent 用类型化 TypeScript 场景文档（d
 
 ```mermaid
 xychart-beta
-    title "brainfish-ai/motion 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 5 --> 25
-    line [6, 24]
+    title "brainfish-ai/motion 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 31
+    line [6, 24, 29]
 ```
 
-2026-12-12 6 → 2026-12-13 24（+18）
+2026-12-12 6 → 2026-12-14 29（+23）
 
 
 ---

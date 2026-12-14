@@ -1,6 +1,6 @@
 # darkroomengineering/engine
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
 **为 Claude Code/Codex 等编码代理安装团队标准与工作流配置**
 
@@ -40,6 +40,18 @@ Engine 是 Darkroom Engineering 团队的编码代理配置包：通过安装器
 > L3: Engine gives Claude Code, Codex, and Google Antigravity the Darkroom engineering team's
 > L4: standards, task workflows, safety checks, and proof gates. One installer applies the team setup
 > L19: Install and authenticate the products you use. Engine configures
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darkroomengineering/engine 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-13 58 → 2026-12-14 58（+0）
 
 
 ---

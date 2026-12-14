@@ -45,12 +45,12 @@ crit-web 是本地优先 CLI 工具 Crit 的配套 Web 服务：用户在 crit C
 ```mermaid
 xychart-beta
     title "tomasz-tomczyk/crit-web 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-14 38 → 2026-12-13 38（+0）
+2026-11-15 38 → 2026-12-14 38（+0）
 
 
 ---

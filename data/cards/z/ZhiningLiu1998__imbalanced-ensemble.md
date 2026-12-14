@@ -1,10 +1,10 @@
 # ZhiningLiu1998/imbalanced-ensemble
 
-⭐ 428 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ZhiningLiu1998/imbalanced-ensemble) · [官网](https://imbalanced-ensemble.readthedocs.io) · 个人维护 · 中文 README
+⭐ 427 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ZhiningLiu1998/imbalanced-ensemble) · [官网](https://imbalanced-ensemble.readthedocs.io) · 个人维护 · 中文 README
 
-**类别不平衡/长尾分类的 Python 集成学习算法库**
+**类别不平衡/长尾分类的集成学习 Python 工具库**
 
-面向数据科学从业者的类别不平衡学习工具箱：内置 30+ 种算法，覆盖欠采样、过采样（SMOTE 及变体）、代价敏感学习及集成方法（SelfPacedEnsemble、RUSBoost、SMOTEBagging 等）。基于 scikit-learn 设计原则，API 与 sklearn 兼容，可将二分类技术扩展到多分类。提供可视化器用于多模型对比、可定制的交互式训练日志，并基于 joblib 并行化。最初基于 imbalanced-learn 开发，现已独立演进。配套 NeurIPS 2025 表格数据类别不平衡基准（CLIMB）。
+IMBENS（导入名 imbens）是面向类别不平衡学习的 Python 库，支持快速实现、评估与比较不平衡分类方案；内置 30+ 算法，覆盖欠采样（选择/生成式）、过采样（SMOTE 及变体）、代价敏感学习（如 AdaCost）及集成方法（SMOTEBagging、RUSBoost、SelfPacedEnsemble 等）。基于 scikit-learn 设计原则构建，提供统一 API、joblib 并行、交互式训练日志、可视化器与多类扩展，最初基于 imbalanced-learn 开发，现已独立演进且不再依赖它。安装方式为 pip 或源码克隆。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 30+ 种类别不平衡分类算法（欠采样/过采样/代价敏感/集成）
-- scikit-learn 风格统一 API，可与 sklearn 生态工具配合使用
-- 内置多模型对比可视化器与可定制训练日志
-- 将二分类技术扩展到多分类场景
+- 内置 30+ 类别不平衡分类算法（欠采样/过采样/代价敏感/集成）
+- scikit-learn 风格统一 API，兼容 sklearn 生态工具
+- joblib 并行化与可定制交互式训练日志
+- ImbalancedEnsembleVisualizer 支持多模型性能对比可视化
 
 ## 适用场景
 
-- 在欺诈检测、罕见药物反应预测等不平衡数据场景下训练分类模型
-- 运行并对比多种不平衡学习方法的性能
-- 通过训练日志与可视化监控集成训练过程
+- 处理 fraud detection 等类别不平衡的分类任务
+- 对比多种不平衡学习方法的基准测试
+- 将二分类不平衡技术扩展到多分类场景
 
 ## 场景标签
 
- · 领域:机器学习/数据挖掘
+ · 领域:机器学习/数据科学
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "ZhiningLiu1998/imbalanced-ensemble 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
-    y-axis "stars" 427 --> 431
-    line [430, 428, 428]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
+    y-axis "stars" 426 --> 431
+    line [430, 428, 427]
 ```
 
-2026-11-14 430 → 2026-12-13 428（-2）
+2026-11-15 430 → 2026-12-14 427（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `99caa22a0b45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b7b3e67f13e8` · [字段定义](../../DATASET.md)*

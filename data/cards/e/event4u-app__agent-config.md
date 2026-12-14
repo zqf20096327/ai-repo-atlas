@@ -1,6 +1,6 @@
 # event4u-app/agent-config
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/event4u-app/agent-config) · [官网](https://event4u.app) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/event4u-app/agent-config) · [官网](https://event4u.app) · 组织维护
 
 **面向 20 种宿主 AI 编码工具的技能/规则/命令治理配置层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "event4u-app/agent-config 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-14 19 → 2026-12-13 20（+1）
+2026-11-15 19 → 2026-12-14 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zerolovesea/Brevia
 
-⭐ 98 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 个人维护 · 中文 README
+⭐ 97 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 个人维护 · 中文 README
 
 **本地优先的 AI 会议助手：手机录音，电脑转写生成纪要**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zerolovesea/Brevia 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-13"]
+    title "zerolovesea/Brevia 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 88 --> 99
-    line [89, 90, 92, 93, 94, 95, 96, 97, 98]
+    line [89, 90, 92, 93, 94, 95, 96, 97, 98, 97]
 ```
 
-2026-11-14 89 → 2026-12-13 98（+9）
+2026-11-15 89 → 2026-12-14 97（+8）
 
 
 ---

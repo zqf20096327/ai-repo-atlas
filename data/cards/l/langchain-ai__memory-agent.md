@@ -1,6 +1,6 @@
 # langchain-ai/memory-agent
 
-⭐ 485 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/memory-agent) · 组织维护
+⭐ 484 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/memory-agent) · 组织维护
 
 **LangGraph ReAct 记忆代理示例：带记忆保存工具的对话 agent**
 
@@ -45,12 +45,12 @@ langchain-ai 官方提供的 ReAct 风格 agent 示例工程：agent 通过 stor
 ```mermaid
 xychart-beta
     title "langchain-ai/memory-agent 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-02", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-02", "2026-12-07", "2026-12-14"]
     y-axis "stars" 483 --> 486
-    line [484, 485, 484, 485, 485]
+    line [484, 485, 484, 485, 484]
 ```
 
-2026-11-14 484 → 2026-12-13 485（+1）
+2026-11-15 484 → 2026-12-14 484（+0）
 
 
 ---

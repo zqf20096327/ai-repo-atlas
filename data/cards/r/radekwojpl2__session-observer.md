@@ -1,6 +1,6 @@
 # radekwojpl2/session-observer
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护 · 中文 README
 
 **Claude Code 用户的会话实时可视化仪表盘插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "radekwojpl2/session-observer 星数(近 10 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 2 --> 19
-    line [3, 4, 5, 6, 7, 9, 11, 13, 14, 18]
+    title "radekwojpl2/session-observer 星数(近 11 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 20
+    line [3, 4, 5, 6, 7, 9, 11, 13, 14, 18, 19]
 ```
 
-2026-11-18 3 → 2026-12-13 18（+15）
+2026-11-18 3 → 2026-12-14 19（+16）
 
 
 ---

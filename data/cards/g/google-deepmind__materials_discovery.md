@@ -1,6 +1,6 @@
 # google-deepmind/materials_discovery
 
-⭐ 1,255 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/google-deepmind/materials_discovery) · 组织维护
+⭐ 1,256 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/google-deepmind/materials_discovery) · 组织维护
 
 **GNoME 稳定材料数据集与模型定义（52万+无机晶体）**
 
@@ -45,13 +45,13 @@ Google DeepMind 材料科学项目：发布通过图网络（GNoME）发现的 3
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/materials_discovery 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 1250 --> 1256
-    line [1251, 1252, 1253, 1254, 1255, 1253, 1254, 1255, 1255]
+    title "google-deepmind/materials_discovery 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 1251 --> 1257
+    line [1252, 1253, 1254, 1255, 1253, 1254, 1255, 1256]
 ```
 
-2026-11-14 1,251 → 2026-12-13 1,255（+4）
+2026-11-15 1,252 → 2026-12-14 1,256（+4）
 
 
 ---

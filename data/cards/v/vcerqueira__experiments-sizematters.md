@@ -44,12 +44,12 @@ V. Cerqueira 等人 2022 年发表于 Journal of Intelligent Information Systems
 ```mermaid
 xychart-beta
     title "vcerqueira/experiments-sizematters 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-14 41 → 2026-12-13 41（+0）
+2026-11-15 41 → 2026-12-14 41（+0）
 
 
 ---

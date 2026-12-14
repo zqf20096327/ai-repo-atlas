@@ -45,12 +45,12 @@ MultiTrain 是面向机器学习从业者的 Python 模块，提供 MultiClassif
 ```mermaid
 xychart-beta
     title "LOVE-DOCTOR/MultiTrain 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-14 45 → 2026-12-13 45（+0）
+2026-11-15 45 → 2026-12-14 45（+0）
 
 
 ---

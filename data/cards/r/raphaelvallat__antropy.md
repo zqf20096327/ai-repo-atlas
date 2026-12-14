@@ -1,6 +1,6 @@
 # raphaelvallat/antropy
 
-⭐ 387 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/raphaelvallat/antropy) · [官网](https://raphaelvallat.com/antropy/) · 个人维护
+⭐ 388 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/raphaelvallat/antropy) · [官网](https://raphaelvallat.com/antropy/) · 个人维护
 
 **计算时间序列熵与分形维度的 Python 特征提取库**
 
@@ -45,12 +45,12 @@ AntroPy 是面向时间序列的熵与复杂度度量 Python 库：提供排列�
 ```mermaid
 xychart-beta
     title "raphaelvallat/antropy 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 384 --> 388
-    line [385, 386, 385, 386, 387, 387]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 384 --> 389
+    line [385, 386, 385, 386, 387, 388]
 ```
 
-2026-11-14 385 → 2026-12-13 387（+2）
+2026-11-15 385 → 2026-12-14 388（+3）
 
 
 ---

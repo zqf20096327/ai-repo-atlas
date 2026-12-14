@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://www.npmjs.com/package/@maimaimai/opencode-armor-auth) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://www.npmjs.com/package/@maimaimai/opencode-armor-auth) · 个人维护 · 中文 README
 
 **面向授权红队评测的 Magpie provider 加固插件**
 
@@ -39,6 +39,18 @@ Magpie 的 provider 插件：包住一个 OpenAI 兼容上游，把上游模型�
 
 > L9: Armor 是一个 Magpie provider 插件，面向**有授权的红队测试与模型评测流程**。它包住一个 OpenAI 兼容的上游，在回复送达 agent 之前，施加传输层的提示词包、拒答/空答/截断回答的重试、可选工具执行
 > L17: |Provider|把上游的模型暴露为 `armor/<model>`，启动时与手动刷新时从 `GET /models` 发现。|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hg552/magpie-armor 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-13 3 → 2026-12-14 5（+2）
 
 
 ---

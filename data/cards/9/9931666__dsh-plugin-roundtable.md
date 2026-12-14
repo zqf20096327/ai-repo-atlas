@@ -1,6 +1,6 @@
 # 9931666/dsh-plugin-roundtable
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/9931666/dsh-plugin-roundtable) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/9931666/dsh-plugin-roundtable) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：把单次会话变成主持人+多专家圆桌会议**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（0.2.0-rc.2+）的插件，把一次会话升级为圆桌会�
 ```mermaid
 xychart-beta
     title "9931666/dsh-plugin-roundtable 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-14"]
     y-axis "stars" 14 --> 19
     line [16, 15, 16, 17, 18, 18]
 ```
 
-2026-11-14 16 → 2026-12-13 18（+2）
+2026-11-15 16 → 2026-12-14 18（+2）
 
 
 ---

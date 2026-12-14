@@ -1,6 +1,6 @@
 # adarshaacharya/humantryx
 
-⭐ 32 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/adarshaacharya/humantryx) · [官网](https://humantryx.vercel.app) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/adarshaacharya/humantryx) · [官网](https://humantryx.vercel.app) · 组织维护
 
 **AI 增强的开源人力资源管理系统：员工/考勤/假勤/薪酬一体化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adarshaacharya/humantryx 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "adarshaacharya/humantryx 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-14 31 → 2026-12-13 32（+1）
+2026-11-15 32 → 2026-12-14 33（+1）
 
 
 ---

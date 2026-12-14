@@ -1,6 +1,6 @@
 # vlang-science/llama.v
 
-⭐ 21 · V · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 个人维护
+⭐ 22 · V · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 个人维护
 
 **用 V 语言编写的 GGUF 本地文本/多模态推理命令行工具**
 
@@ -40,6 +40,18 @@ llama.v 是以 V 语言实现的命令行推理工具，读取小型 GGUF 模型
 > L26: llama.v is a command-line tool written in V that generates text with small GGUF models, including Llama, Qwen, Gemm
 > L28: ## Run on CPU
 > L155: Select a backend with `--backend vulkan`, `--backend cuda`, `--backend metal`, or `--backend opencl`. The `--gpu` 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vlang-science/llama.v 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
+```
+
+2026-12-13 21 → 2026-12-14 22（+1）
 
 
 ---

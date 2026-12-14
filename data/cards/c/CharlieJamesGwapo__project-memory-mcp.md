@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CharlieJamesGwapo/project-memory-mcp 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-13"]
+    x-axis ["2026-12-06", "2026-12-14"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-06 4 → 2026-12-13 4（+0）
+2026-12-06 4 → 2026-12-14 4（+0）
 
 
 ---

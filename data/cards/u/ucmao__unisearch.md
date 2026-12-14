@@ -1,6 +1,6 @@
 # ucmao/unisearch
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ucmao/unisearch) · [官网](https://unisearch.ucmao.cn/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ucmao/unisearch) · [官网](https://unisearch.ucmao.cn/) · 个人维护 · 中文 README
 
 **面向创作者与分析师的 AI 多平台采集与深度研报桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ucmao/unisearch 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-14"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 19, 19]
+    line [17, 18, 19, 20, 19, 18]
 ```
 
-2026-11-14 17 → 2026-12-13 19（+2）
+2026-11-15 17 → 2026-12-14 18（+1）
 
 
 ---

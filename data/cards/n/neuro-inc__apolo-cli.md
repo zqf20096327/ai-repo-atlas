@@ -42,12 +42,12 @@ neuro-inc 维护的仓库，包含 Apolo SDK 库（平台 API 的 Python 客户�
 ```mermaid
 xychart-beta
     title "neuro-inc/apolo-cli 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

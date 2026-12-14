@@ -1,6 +1,6 @@
 # tijs/local-model-bench
 
-⭐ 10 · Python · 推送 2026-12-06 · [GitHub](https://github.com/tijs/local-model-bench) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tijs/local-model-bench) · 个人维护
 
 **在 Apple Silicon Mac 上复现本地 LLM 基准测试的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tijs/local-model-bench 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-13"]
+    x-axis ["2026-12-07", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-13 10（+0）
+2026-12-07 10 → 2026-12-14 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HakAl/scrappy
 
-⭐ 14 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/HakAl/scrappy) · [官网](https://pypi.org/project/scrappy-ai/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/HakAl/scrappy) · [官网](https://pypi.org/project/scrappy-ai/) · 个人维护
 
 **免费 LLM 编排的代码库感知 AI 编程助手（CLI）**
 
@@ -46,12 +46,12 @@ Python CLI 编程助手，将 Cerebras、Groq、Gemini 三家免费额度 LLM �
 ```mermaid
 xychart-beta
     title "HakAl/scrappy 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-14"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    line [13, 14, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 14（+1）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

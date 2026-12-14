@@ -1,6 +1,6 @@
 # ScrapeGraphAI/scrapecraft
 
-⭐ 734 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/ScrapeGraphAI/scrapecraft) · 组织维护
+⭐ 735 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/ScrapeGraphAI/scrapecraft) · 组织维护
 
 **面向网页抓取的 AI 编辑器：自然语言构建抓取流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ScrapeGraphAI/scrapecraft 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 729 --> 735
-    line [730, 731, 732, 731, 732, 733, 734]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 730 --> 736
+    line [731, 732, 731, 732, 733, 734, 735]
 ```
 
-2026-11-14 730 → 2026-12-13 734（+4）
+2026-11-15 731 → 2026-12-14 735（+4）
 
 
 ---

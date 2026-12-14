@@ -45,13 +45,13 @@ OpenCode 插件，为其 `websearch` 工具新增 `native` 后端，调用用户
 
 ```mermaid
 xychart-beta
-    title "emilsvennesson/opencode-websearch 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 72 --> 78
-    line [73, 74, 75, 76, 77, 77]
+    title "emilsvennesson/opencode-websearch 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-02", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 73 --> 78
+    line [74, 75, 76, 77, 77]
 ```
 
-2026-11-14 73 → 2026-12-13 77（+4）
+2026-11-15 74 → 2026-12-14 77（+3）
 
 
 ---

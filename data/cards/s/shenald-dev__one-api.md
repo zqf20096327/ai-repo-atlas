@@ -1,6 +1,6 @@
 # shenald-dev/one-api
 
-⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/shenald-dev/one-api) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
+⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/shenald-dev/one-api) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
 
 **统一 20+ LLM 提供商的 OpenAI 兼容边缘 API 网关**
 
@@ -45,12 +45,12 @@ Node.js/TypeScript（Hono）实现的单一部署单元 LLM 网关：将 OpenAI�
 ```mermaid
 xychart-beta
     title "shenald-dev/one-api 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-14"]
     y-axis "stars" 29 --> 36
     line [30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-14 30 → 2026-12-13 35（+5）
+2026-11-15 30 → 2026-12-14 35（+5）
 
 
 ---

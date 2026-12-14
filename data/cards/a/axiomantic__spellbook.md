@@ -1,6 +1,6 @@
 # axiomantic/spellbook
 
-⭐ 13 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/axiomantic/spellbook) · [官网](https://axiomantic.github.io/spellbook/latest/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/axiomantic/spellbook) · [官网](https://axiomantic.github.io/spellbook/latest/) · 个人维护
 
 **为 AI 编码助手跨平台提供技能、命令与共享 MCP 服务器的增强层**
 
@@ -46,12 +46,12 @@ Spellbook 以安装脚本形式部署，向 Claude Code、OpenCode、Codex、Gem
 ```mermaid
 xychart-beta
     title "axiomantic/spellbook 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

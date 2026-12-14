@@ -1,6 +1,6 @@
 # AltoRank/altorank
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
 
 **自托管 AI SEO 内容引擎：关键词研究到事实核查文章**
 
@@ -40,6 +40,18 @@
 > L3: **An open-source alternative to Outrank and Jasper.** AltoRank researches a
 > L96: |Article generation|research → draft → score → fact-check|
 > L182: - `ANTHROPIC_API_KEY`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AltoRank/altorank 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 11 --> 18
+    line [12, 17]
+```
+
+2026-12-13 12 → 2026-12-14 17（+5）
 
 
 ---

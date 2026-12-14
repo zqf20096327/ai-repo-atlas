@@ -1,10 +1,10 @@
 # alibaba/spring-ai-alibaba
 
-⭐ 11,243 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/alibaba/spring-ai-alibaba) · [官网](https://java2ai.com) · 组织维护 · 中文 README
+⭐ 11,244 · Java · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/alibaba/spring-ai-alibaba) · [官网](https://java2ai.com) · 组织维护 · 中文 README
 
-**面向 Java 开发者的 Agentic/多智能体应用框架**
+**面向 Java 开发者的 Agentic/工作流/多智能体应用框架**
 
-基于 Spring AI 与 Spring Boot 构建的 Java 框架，用于开发 Agentic、Workflow 与 Multi-agent 应用。架构上分为 Agent Framework（ReactAgent 与内置编排模式）与 Graph Core（状态管理、检查点、流式执行）。支持多智能体编排（顺序/并行/路由/循环/监督者）、上下文工程与长期记忆、RAG、工具权限与人工审批、检查点恢复、类型化流式事件、多模态与语音 Agent，并通过 Nacos 支持 A2A 与 MCP 集成。检查点可外置到 PostgreSQL、MySQL、Oracle、MongoDB、Redis 及本地文件。通过 Maven Central 发布，配套示例工程与文档。
+一个生产就绪的 Java 框架，用于构建 Agentic、工作流与多智能体应用。架构分为 Agent Framework（提供 ReactAgent 与多智能体编排模式）与 Graph Core（状态管理、检查点、流式传输的图运行时），可跳过框架直接用 Graph Core 自定义控制流。核心功能覆盖顺序/并行/路由/循环/监督者编排、上下文工程与记忆、RAG、工具权限与人工审批、检查点恢复、流式输出、多模态与语音 Agent、经 Nacos 的 A2A 与 MCP 集成。发布于 Maven Central，基于 Spring AI 与 Spring Boot 版本体系。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- ReactAgent 与 Graph Core 双层架构：智能体编排与有状态图运行时
-- 检查点支持 PostgreSQL/MySQL/Oracle/MongoDB/Redis/本地文件并支持滚动升级迁移
-- 多智能体编排模式（顺序、并行、路由、循环、监督者）与 human-in-the-loop 工具审批
-- 经 Nacos 连接分布式 Agent（A2A）并集成 MCP 客户端
+- ReactAgent 与顺序/并行/路由/循环/监督者多智能体编排模式
+- Graph Core 提供状态管理、检查点与流式传输，可独立使用
+- 检查点支持 PostgreSQL、MySQL、Oracle、MongoDB、Redis、本地文件等存储
+- 工具权限策略与人工审批、MCP 工具调用支持
 
 ## 适用场景
 
-- 用 Java 构建多智能体协作与图工作流应用
-- 构建需要检查点恢复与人工审批的长时运行智能体工作流
-- 搭建实时语音或多模态智能体
-- 通过自然语言查询数据库（DataAgent 生态项目）
+- 用 Java/Spring 技术栈构建多智能体应用
+- 构建需要检查点恢复与人工审批的长时工作流
+- 通过 Nacos 连接分布式 Agent 并接入模型与 MCP 工具
+- 基于 Graph Core 自定义条件路由与并行分支的图工作流
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` `语音 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  A production-ready framework for building Agentic, Workflow, and Multi-agent applications.
 > L39: **Agent Framework** provides `ReactAgent` and built-in patterns for composing agents. It runs on **Graph Core**, wh
-> L45: - **Multi-agent orchestration** — Compose agents with sequential, parallel, routing, loop, and supervisor patterns.
+> L65: * spring-ai-alibaba-agent-framework: A multi-agent framework designed for building intelligent agents with built-in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "alibaba/spring-ai-alibaba 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 11136 --> 11252
-    line [11145, 11147, 11151, 11155, 11162, 11165, 11166, 11165, 11166, 11169, 11176, 11181, 11187, 11189, 11194, 11199, 11211, 11212, 11219, 11221, 11224, 11226, 11236, 11239, 11243]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 11138 --> 11253
+    line [11147, 11151, 11155, 11162, 11165, 11166, 11165, 11166, 11169, 11176, 11181, 11187, 11189, 11194, 11199, 11211, 11212, 11219, 11221, 11224, 11226, 11236, 11239, 11243, 11244]
 ```
 
-2026-11-14 11,145 → 2026-12-13 11,243（+98）
+2026-11-15 11,147 → 2026-12-14 11,244（+97）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `19de2ecd3b78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `0bfcf8837a1b` · [字段定义](../../DATASET.md)*

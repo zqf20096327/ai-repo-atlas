@@ -45,13 +45,13 @@ OneTag 提供一个 npm CLI 与共享中继服务：用户在群组添加官方 
 
 ```mermaid
 xychart-beta
-    title "fengyiqicoder/onetag 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "fengyiqicoder/onetag 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-12 5 → 2026-12-13 6（+1）
+2026-12-12 5 → 2026-12-14 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # chekiboy/ownpast
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/chekiboy/ownpast) · [官网](https://ownpast.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 AI agent 记忆与身份运行时**
 
@@ -11,7 +11,7 @@ Whaat 是一个本地优先的 AI Identity Runtime：为基于 CLI 的 AI agent 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

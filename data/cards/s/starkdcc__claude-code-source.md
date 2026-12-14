@@ -1,6 +1,6 @@
 # starkdcc/claude-code-source
 
-⭐ 32 · TypeScript · 推送 2026-03-31 · [GitHub](https://github.com/starkdcc/claude-code-source) · 个人维护
+⭐ 33 · TypeScript · 推送 2026-03-31 · [GitHub](https://github.com/starkdcc/claude-code-source) · 个人维护
 
 **Claude Code CLI 源码快照存档，供安全与架构研究**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "starkdcc/claude-code-source 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-14 32 → 2026-12-13 32（+0）
+2026-11-15 32 → 2026-12-14 33（+1）
 
 
 ---

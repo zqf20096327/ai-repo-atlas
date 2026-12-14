@@ -46,12 +46,12 @@ Python 算法交易框架，面向加密市场：通过继承 BaseBot 编写自�
 ```mermaid
 xychart-beta
     title "squidKid-deluxe/QTradeX-Algo-Trading-SDK 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-14 92 → 2026-12-13 92（+0）
+2026-11-15 92 → 2026-12-14 92（+0）
 
 
 ---

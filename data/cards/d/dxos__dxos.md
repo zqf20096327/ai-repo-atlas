@@ -1,6 +1,6 @@
 # dxos/dxos
 
-⭐ 532 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/dxos/dxos) · [官网](https://dxos.org) · 组织维护
+⭐ 531 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/dxos/dxos) · [官网](https://dxos.org) · 组织维护
 
 **去中心化应用开发平台 SDK 与协作工作区 Composer**
 
@@ -44,13 +44,13 @@ DXOS 提供去中心化协议的 TypeScript 实现，包括 SDK、工具链与 C
 
 ```mermaid
 xychart-beta
-    title "dxos/dxos 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-28", "2026-12-13"]
+    title "dxos/dxos 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-28", "2026-12-14"]
     y-axis "stars" 530 --> 533
-    line [532, 531, 532, 531, 532, 532]
+    line [531, 532, 531, 532, 531]
 ```
 
-2026-11-14 532 → 2026-12-13 532（+0）
+2026-11-15 531 → 2026-12-14 531（+0）
 
 
 ---

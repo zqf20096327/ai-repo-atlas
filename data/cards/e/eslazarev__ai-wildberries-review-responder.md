@@ -1,6 +1,6 @@
 # eslazarev/ai-wildberries-review-responder
 
-⭐ 19 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/eslazarev/ai-wildberries-review-responder) · [官网](https://eslazarev.github.io/ai-wildberries-review-responder/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/eslazarev/ai-wildberries-review-responder) · [官网](https://eslazarev.github.io/ai-wildberries-review-responder/) · 个人维护
 
 **用 LLM 自动回复 Wildberries 买家评价的服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eslazarev/ai-wildberries-review-responder 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

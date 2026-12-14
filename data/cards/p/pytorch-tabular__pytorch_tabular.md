@@ -1,6 +1,6 @@
 # pytorch-tabular/pytorch_tabular
 
-⭐ 1,698 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/pytorch-tabular/pytorch_tabular) · [官网](https://pytorch-tabular.readthedocs.io/) · 组织维护
+⭐ 1,699 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/pytorch-tabular/pytorch_tabular) · [官网](https://pytorch-tabular.readthedocs.io/) · 组织维护
 
 **表格数据深度学习的统一框架，基于 PyTorch Lightning**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pytorch-tabular/pytorch_tabular 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 1695 --> 1699
-    line [1698, 1697, 1696, 1697, 1698, 1698]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 1695 --> 1700
+    line [1698, 1697, 1696, 1697, 1698, 1699]
 ```
 
-2026-11-14 1,698 → 2026-12-13 1,698（+0）
+2026-11-15 1,698 → 2026-12-14 1,699（+1）
 
 
 ---

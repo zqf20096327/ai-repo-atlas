@@ -1,6 +1,6 @@
 # OshriFatkiev/ollama-cloud-free-tier
 
-⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/OshriFatkiev/ollama-cloud-free-tier) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/OshriFatkiev/ollama-cloud-free-tier) · 个人维护
 
 **追踪 Ollama Cloud 模型在免费层可用性的探测清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OshriFatkiev/ollama-cloud-free-tier 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 15（+1）
 
 
 ---

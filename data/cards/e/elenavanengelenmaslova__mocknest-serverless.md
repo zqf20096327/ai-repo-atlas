@@ -1,6 +1,6 @@
 # elenavanengelenmaslova/mocknest-serverless
 
-⭐ 20 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/elenavanengelenmaslova/mocknest-serverless) · 个人维护
+⭐ 19 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/elenavanengelenmaslova/mocknest-serverless) · 个人维护
 
 **部署在自己 AWS 账号的 WireMock 兼容 serverless mock 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elenavanengelenmaslova/mocknest-serverless 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    line [19, 20, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 20（+1）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

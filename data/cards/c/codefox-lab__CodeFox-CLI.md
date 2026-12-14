@@ -1,6 +1,6 @@
 # codefox-lab/CodeFox-CLI
 
-⭐ 41 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/codefox-lab/CodeFox-CLI) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/codefox-lab/CodeFox-CLI) · 组织维护
 
 **面向 git diff 与 CI 的命令行 AI 代码审查工具**
 
@@ -46,12 +46,12 @@ CLI 优先的 AI 代码审查工具：读取 git diff，检索相关项目上下
 ```mermaid
 xychart-beta
     title "codefox-lab/CodeFox-CLI 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-14"]
     y-axis "stars" 40 --> 43
-    line [42, 41, 42, 41, 41]
+    line [42, 41, 42, 41, 42]
 ```
 
-2026-11-14 42 → 2026-12-13 41（-1）
+2026-11-15 42 → 2026-12-14 42（+0）
 
 
 ---

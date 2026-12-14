@@ -1,6 +1,6 @@
 # pearjelly/deep-blend
 
-⭐ 104 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
 
 **给 DSH 用户的 Blender 产品场景创建与渲染插件**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "pearjelly/deep-blend 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 101 --> 105
-    line [102, 103, 104, 104]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 101 --> 106
+    line [102, 103, 104, 105]
 ```
 
-2026-11-14 102 → 2026-12-13 104（+2）
+2026-11-15 102 → 2026-12-14 105（+3）
 
 
 ---

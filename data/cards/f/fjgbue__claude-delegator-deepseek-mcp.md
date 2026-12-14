@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fjgbue/claude-delegator-deepseek-mcp 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-29", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 49 --> 54
-    line [50, 51, 52, 53, 53]
+    title "fjgbue/claude-delegator-deepseek-mcp 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-29", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 50 --> 54
+    line [51, 52, 53, 53]
 ```
 
-2026-11-14 50 → 2026-12-13 53（+3）
+2026-11-15 51 → 2026-12-14 53（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-TensorFold-FITQ
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · 组织维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · 组织维护
 
 **Qwen4-35B FITQ 量化权重与 TensorFold 服务化实测配方**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aktor-lab/Qwen4-TensorFold-FITQ 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 80
-    line [3, 4, 8, 49, 73]
+    title "aktor-lab/Qwen4-TensorFold-FITQ 星数(近 6 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 89
+    line [3, 4, 8, 49, 73, 82]
 ```
 
-2026-12-06 3 → 2026-12-13 73（+70）
+2026-12-06 3 → 2026-12-14 82（+79）
 
 
 ---

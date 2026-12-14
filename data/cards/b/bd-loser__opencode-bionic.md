@@ -1,6 +1,6 @@
 # bd-loser/opencode-bionic
 
-⭐ 57 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
+⭐ 59 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
 
 **在 Android/Termux 上原生运行 opencode AI 编码代理的打包仓库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bd-loser/opencode-bionic 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 37 --> 58
-    line [38, 40, 41, 42, 46, 49, 50, 51, 52, 53, 55, 57]
+    title "bd-loser/opencode-bionic 星数(近 13 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 36 --> 61
+    line [38, 40, 41, 42, 46, 49, 50, 51, 52, 53, 55, 57, 59]
 ```
 
-2026-11-14 38 → 2026-12-13 57（+19）
+2026-11-15 38 → 2026-12-14 59（+21）
 
 
 ---

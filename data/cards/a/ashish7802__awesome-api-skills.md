@@ -1,6 +1,6 @@
 # ashish7802/awesome-api-skills
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ashish7802/awesome-api-skills) · [官网](https://awesome-api-skills-6y6z.vercel.app) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ashish7802/awesome-api-skills) · [官网](https://awesome-api-skills-6y6z.vercel.app) · 个人维护
 
 **给 AI 编码 agent 用的 API 技能清单（125 个 SKILL.md）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashish7802/awesome-api-skills 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-14 13 → 2026-12-13 14（+1）
+2026-11-15 13 → 2026-12-14 14（+1）
 
 
 ---

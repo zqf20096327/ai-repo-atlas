@@ -46,12 +46,12 @@ Diego Pacheco 维护的个人 AI 实验仓库，覆盖 ML、NLP、LLM、视觉�
 ```mermaid
 xychart-beta
     title "diegopacheco/ai-playground 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

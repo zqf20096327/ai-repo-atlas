@@ -1,6 +1,6 @@
 # the-database/traiNNer-redux
 
-⭐ 142 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/the-database/traiNNer-redux) · [官网](https://trainner-redux.readthedocs.io) · 个人维护
+⭐ 142 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/the-database/traiNNer-redux) · [官网](https://trainner-redux.readthedocs.io) · 个人维护
 
 **图像超分与修复的 PyTorch 模型训练框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "the-database/traiNNer-redux 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-06", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-06", "2026-12-12", "2026-12-14"]
     y-axis "stars" 140 --> 144
     line [141, 142, 143, 142, 142]
 ```
 
-2026-11-14 141 → 2026-12-13 142（+1）
+2026-11-15 141 → 2026-12-14 142（+1）
 
 
 ---

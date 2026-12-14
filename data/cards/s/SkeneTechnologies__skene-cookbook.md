@@ -1,6 +1,6 @@
 # SkeneTechnologies/skene-cookbook
 
-⭐ 58 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/SkeneTechnologies/skene-cookbook) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/SkeneTechnologies/skene-cookbook) · 组织维护
 
 **面向 Cursor/Claude 的 764 个 AI 技能与 36 条技能链配方库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SkeneTechnologies/skene-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-29", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 54 --> 59
-    line [55, 56, 57, 58, 58]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 54 --> 60
+    line [55, 56, 57, 58, 59]
 ```
 
-2026-11-14 55 → 2026-12-13 58（+3）
+2026-11-15 55 → 2026-12-14 59（+4）
 
 
 ---

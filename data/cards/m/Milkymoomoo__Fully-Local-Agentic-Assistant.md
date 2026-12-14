@@ -1,6 +1,6 @@
 # Milkymoomoo/Fully-Local-Agentic-Assistant
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant) · [官网](https://milkymoomoo.github.io/Fully-Local-Agentic-Assistant/) · 个人维护
+⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant) · [官网](https://milkymoomoo.github.io/Fully-Local-Agentic-Assistant/) · 个人维护
 
 **无 Google 服务的全离线 Android 语音 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Milkymoomoo/Fully-Local-Agentic-Assistant 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-13 4（+1）
+2026-12-09 3 → 2026-12-14 4（+1）
 
 
 ---

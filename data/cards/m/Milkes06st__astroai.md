@@ -1,6 +1,6 @@
 # Milkes06st/astroai
 
-⭐ 3 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Milkes06st/astroai) · [官网](https://astro.zetro.sbs) · 个人维护
+⭐ 3 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Milkes06st/astroai) · [官网](https://astro.zetro.sbs) · 个人维护
 
 **Android 离线本地 LLM 客户端，基于 GGUF 无需联网**
 
@@ -39,6 +39,18 @@
 
 > L5:  Лёгкий локальный ИИ для Android. Работает полностью офлайн на вашем устройстве.
 > L12: - **Полностью локально и офлайн:** модели запускаются прямо на смартфоне через `llama.cpp` (`arm64-v8a`), без интер
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Milkes06st/astroai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

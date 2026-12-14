@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Scriptery69/P100-Laboratory 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "Scriptery69/P100-Laboratory 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-12 3 → 2026-12-13 6（+3）
+2026-12-12 3 → 2026-12-14 6（+3）
 
 
 ---

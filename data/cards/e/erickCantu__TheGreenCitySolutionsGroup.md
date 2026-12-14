@@ -45,12 +45,12 @@ Neuefische 数据科学训练营的结业项目：基于 CityLearn Challenge 的
 ```mermaid
 xychart-beta
     title "erickCantu/TheGreenCitySolutionsGroup 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

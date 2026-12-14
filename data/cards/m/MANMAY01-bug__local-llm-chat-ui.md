@@ -1,10 +1,10 @@
 # MANMAY01-bug/local-llm-chat-ui
 
-⭐ 223 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MANMAY01-bug/local-llm-chat-ui) · 个人维护
+⭐ 224 · CMake · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MANMAY01-bug/local-llm-chat-ui) · 个人维护
 
-**Windows 便携 exe：本地运行 GGUF 模型并在浏览器中聊天**
+**便携 Windows exe：运行本地 GGUF 模型的浏览器聊天/Agent 界面**
 
-单个 Windows 便携可执行文件，加载用户自备的 GGUF 模型文件，在本机 127.0.0.1 启动 HTTP 服务并将聊天界面渲染到浏览器，支持上下文长度/温度/系统提示词设置、本地持久化聊天历史、流式输出与代码高亮。无安装器、无默认模型、不联网。要求 Windows 10 22H2+/11 x64，依赖随附的 libcurl.dll 与 gup.xml 同目录存放；ARM64 不支持，CPU 推理可行但速度受限。
+单个便携 Windows 可执行文件，用户自带 .gguf 模型权重：启动 exe 后选择模型文件，程序将模型载入 RAM/VRAM，在 127.0.0.1 起本地 HTTP 服务并向浏览器提供 Agent 工作区界面。v1.1.0 从纯聊天窗口改为 Agent 架构，支持多步指令执行、工具调用、参数滑杆调节（Temperature/Top-P/Top-K/Context/Seed）与实时 tok/s 遥测。无安装步骤、无默认模型、无云推理；需 Windows 10 22H2+/11 x64，ARM64 不支持；运行需同目录放置 gup.xml 与 libcurl.dll。
 
 ## 筛选速览
 
@@ -13,34 +13,46 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单个 exe 双击即用，无安装步骤、无命令行、无账号
-- 仅绑定 127.0.0.1，无遥测、无 API key、无云端推理
-- 支持任意 GGUF 模型文件，GPU VRAM/内存选型对照表
-- 流式回复、本地持久化聊天历史与语法高亮
+- 单个便携 exe，无需安装，自带模型文件即可运行
+- 本地 HTTP 服务绑定 127.0.0.1，浏览器界面通过 fetch() 通信
+- Agent 模式：多步任务执行、系统提示词/人设、实时 tok/s 与延迟遥测
+- 按 VRAM/RAM 给出 GGUF Q4_K_M 模型尺寸对照表
 
 ## 适用场景
 
-- 在离线或隔离网络环境中与本地大模型对话
-- 不想安装任何软件，快速试用已下载的 GGUF 模型
-- 对会话隐私有要求，聊天数据不出本机
+- 离线环境下运行本地 GGUF 模型进行对话和 Agent 任务
+- 不想装运行时或配 API key，双击 exe 直接使用本地模型
+- 隐私敏感场景：数据不出本机的模型推理
 
 ## 场景标签
 
-`聊天机器人` `推理引擎` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L15: A **single portable Windows executable** for running GGUF language models locally. You launch it, pick a `.gguf` fi
-> L42: |`llm-win1.0.exe`|✅|Main program — loads the model, starts a local HTTP server, serves the chat UI, and opens the b
-> L60: - **Nothing leaves the machine.** The server binds to loopback only.
+> L15: A **single portable Windows executable** that launches an autonomous AI agent right in your web browser.
+> L76: - The `.exe` loads the model into RAM/VRAM, exposes a local HTTP API on `127.0.0.1`, and serves the agent interface
+> L82: You bring the model — the program doesn't download anything and ships with no default. Any **GGUF** file works, but
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MANMAY01-bug/local-llm-chat-ui 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 222 --> 225
+    line [223, 224]
+```
+
+2026-12-13 223 → 2026-12-14 224（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0878f38242d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `376cd4f50d68` · [字段定义](../../DATASET.md)*

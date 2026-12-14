@@ -1,6 +1,6 @@
 # NotSujanSharma/gputty
 
-⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NotSujanSharma/gputty) · [官网](https://pypi.org/project/gputty/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NotSujanSharma/gputty) · [官网](https://pypi.org/project/gputty/) · 个人维护
 
 **在自己终端里获得 Colab/Kaggle GPU 真实 shell 的 CLI 工具**
 
@@ -39,6 +39,18 @@
 
 > L6: **A real terminal on Google Colab and Kaggle GPUs, from your own terminal.** Plus Kaggle GPUs as a
 > L87: **Colab** uses the same public API as Google's official
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NotSujanSharma/gputty 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 20
+    line [10, 19]
+```
+
+2026-12-13 10 → 2026-12-14 19（+9）
 
 
 ---

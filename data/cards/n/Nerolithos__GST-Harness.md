@@ -1,6 +1,6 @@
 # Nerolithos/GST-Harness
 
-⭐ 9 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nerolithos/GST-Harness) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nerolithos/GST-Harness) · 个人维护 · 中文 README
 
 **给带评分任务的 agent 迭代提供评审、回归门与可审计记忆的 Python 框架**
 
@@ -46,12 +46,12 @@ GST（Genius·Student·Teacher）是一个 Python agent harness：用户提供�
 ```mermaid
 xychart-beta
     title "Nerolithos/GST-Harness 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-13"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-07", "2026-12-14"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-12-07 9 → 2026-12-13 9（+0）
+2026-12-07 9 → 2026-12-14 10（+1）
 
 
 ---

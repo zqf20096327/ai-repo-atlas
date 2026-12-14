@@ -1,6 +1,6 @@
 # DRAG0NM/Bridge-DSH
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DRAG0NM/Bridge-DSH) · [官网](https://www.npmjs.com/package/@drag0nm/bridge-dsh) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DRAG0NM/Bridge-DSH) · [官网](https://www.npmjs.com/package/@drag0nm/bridge-dsh) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供可视控制面板与 TLS 固定 MCP 桥接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DRAG0NM/Bridge-DSH 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # openvang/vanguarstew
 
-⭐ 21 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/openvang/vanguarstew) · [官网](https://openvang.github.io/vanguarstew/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/openvang/vanguarstew) · [官网](https://openvang.github.io/vanguarstew/) · 组织维护
 
 **仓库维护者智能体与基于 GitHub 历史的维护决策基准**
 
@@ -46,12 +46,12 @@ OpenVang 的维护者智能组件：给定冻结在某一时刻的仓库，agent
 ```mermaid
 xychart-beta
     title "openvang/vanguarstew 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 22（+1）
 
 
 ---

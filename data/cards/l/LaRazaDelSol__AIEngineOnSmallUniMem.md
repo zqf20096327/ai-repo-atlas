@@ -1,6 +1,6 @@
 # LaRazaDelSol/AIEngineOnSmallUniMem
 
-⭐ 36 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LaRazaDelSol/AIEngineOnSmallUniMem) · 个人维护
+⭐ 41 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LaRazaDelSol/AIEngineOnSmallUniMem) · 个人维护
 
 **在 PS5 Linux 上以流式方式运行 125B MoE 大模型的推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LaRazaDelSol/AIEngineOnSmallUniMem 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 9 --> 38
-    line [11, 13, 14, 15, 16, 17, 19, 36]
+    title "LaRazaDelSol/AIEngineOnSmallUniMem 星数(近 9 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 8 --> 44
+    line [11, 13, 14, 15, 16, 17, 19, 36, 41]
 ```
 
-2026-11-18 11 → 2026-12-13 36（+25）
+2026-11-18 11 → 2026-12-14 41（+30）
 
 
 ---

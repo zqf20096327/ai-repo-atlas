@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnkitNayak-dev/CrawlAI-RAG 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-13"]
+    title "AnkitNayak-dev/CrawlAI-RAG 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-13", "2026-12-14"]
     y-axis "stars" 154 --> 157
-    line [155, 156]
+    line [155, 156, 156]
 ```
 
-2026-11-02 155 → 2026-12-13 156（+1）
+2026-11-06 155 → 2026-12-14 156（+1）
 
 
 ---

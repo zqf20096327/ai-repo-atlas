@@ -1,6 +1,6 @@
 # Fallsnacode13/cursor-composer-loop-breaker
 
-⭐ 10 · 推送 2026-12-09 · [GitHub](https://github.com/Fallsnacode13/cursor-composer-loop-breaker) · 个人维护
+⭐ 10 · 推送 2026-12-12 · [GitHub](https://github.com/Fallsnacode13/cursor-composer-loop-breaker) · 个人维护
 
 **为 Cursor Agent Mode 防无限循环与省 token 的后台监控工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Fallsnacode13/cursor-composer-loop-breaker 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-13 10（+0）
+2026-12-09 10 → 2026-12-14 10（+0）
 
 
 ---

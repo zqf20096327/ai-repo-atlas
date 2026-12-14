@@ -1,6 +1,6 @@
 # Sewer2K/API-Key-scraper-for-popular-LLMs
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/Sewer2K/API-Key-scraper-for-popular-LLMs) · 个人维护
+⭐ 22 · Python · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/Sewer2K/API-Key-scraper-for-popular-LLMs) · 个人维护
 
 **扫描 GitHub 泄露 LLM API key 并验证余额的桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sewer2K/API-Key-scraper-for-popular-LLMs 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21, 21]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-14 17 → 2026-12-13 21（+4）
+2026-11-15 17 → 2026-12-14 22（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # haplollc/Mirage
 
-⭐ 23 · Swift · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/Mirage) · 组织维护
+⭐ 23 · Swift · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/haplollc/Mirage) · 组织维护
 
 **iOS/macOS/visionOS 端侧文生图引擎 Swift 封装库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haplollc/Mirage 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-14 22 → 2026-12-13 23（+1）
+2026-11-15 22 → 2026-12-14 23（+1）
 
 
 ---

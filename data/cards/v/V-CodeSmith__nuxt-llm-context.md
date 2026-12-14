@@ -1,6 +1,6 @@
 # V-CodeSmith/nuxt-llm-context
 
-⭐ 6 · Python · 推送 2026-11-27 · [GitHub](https://github.com/V-CodeSmith/nuxt-llm-context) · 个人维护
+⭐ 7 · Python · 推送 2026-11-27 · [GitHub](https://github.com/V-CodeSmith/nuxt-llm-context) · 个人维护
 
 **为 Nuxt 项目生成压缩 llms.txt 以减少 LLM 上下文浪费的模块与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "V-CodeSmith/nuxt-llm-context 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-29 5 → 2026-12-13 6（+1）
+2026-11-29 5 → 2026-12-14 7（+2）
 
 
 ---

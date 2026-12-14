@@ -1,6 +1,6 @@
 # gokuscraper/free-oracle-arm-skill
 
-⭐ 58 · Shell · MIT · 推送 2026-07-25 · [GitHub](https://github.com/gokuscraper/free-oracle-arm-skill) · 个人维护 · 中文 README
+⭐ 85 · Shell · MIT · 推送 2026-07-25 · [GitHub](https://github.com/gokuscraper/free-oracle-arm-skill) · 个人维护 · 中文 README
 
 **让 AI 助手自动抢 Oracle 免费 ARM 实例的 agent 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gokuscraper/free-oracle-arm-skill 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 16 --> 61
-    line [19, 20, 21, 22, 23, 58]
+    title "gokuscraper/free-oracle-arm-skill 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 13 --> 91
+    line [19, 20, 21, 22, 23, 58, 85]
 ```
 
-2026-11-14 19 → 2026-12-13 58（+39）
+2026-11-15 19 → 2026-12-14 85（+66）
 
 
 ---

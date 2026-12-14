@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/cloud-data-analysis-at-scale 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-13"]
+    x-axis ["2026-11-25", "2026-12-14"]
     y-axis "stars" 146 --> 148
     line [147, 147]
 ```
 
-2026-11-25 147 → 2026-12-13 147（+0）
+2026-11-25 147 → 2026-12-14 147（+0）
 
 
 ---

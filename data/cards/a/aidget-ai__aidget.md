@@ -1,6 +1,6 @@
 # aidget-ai/aidget
 
-⭐ 15 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/aidget-ai/aidget) · [官网](https://aidget-ai.github.io/widgets/) · 组织维护 · 中文 README
+⭐ 16 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/aidget-ai/aidget) · [官网](https://aidget-ai.github.io/widgets/) · 组织维护 · 中文 README
 
 **让 AI Agent 在桌面上创建和管理小组件的跨平台应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aidget-ai/aidget 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-14 15 → 2026-12-13 15（+0）
+2026-11-15 15 → 2026-12-14 16（+1）
 
 
 ---

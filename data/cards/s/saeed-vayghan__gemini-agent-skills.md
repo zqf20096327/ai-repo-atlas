@@ -1,6 +1,6 @@
 # saeed-vayghan/gemini-agent-skills
 
-⭐ 68 · TypeScript · MIT · 推送 2026-01-18 · [GitHub](https://github.com/saeed-vayghan/gemini-agent-skills) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-01-18 · [GitHub](https://github.com/saeed-vayghan/gemini-agent-skills) · 个人维护
 
 **面向 Gemini 的 agent 技能合集与 Claude 技能转换 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saeed-vayghan/gemini-agent-skills 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 54 --> 69
-    line [55, 59, 60, 62, 63, 64, 65, 66, 67, 68, 68]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 54 --> 70
+    line [55, 59, 60, 62, 63, 64, 65, 66, 67, 68, 69]
 ```
 
-2026-11-14 55 → 2026-12-13 68（+13）
+2026-11-15 55 → 2026-12-14 69（+14）
 
 
 ---

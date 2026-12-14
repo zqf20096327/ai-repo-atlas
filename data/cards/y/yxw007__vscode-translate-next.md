@@ -1,6 +1,6 @@
 # yxw007/vscode-translate-next
 
-⭐ 77 · CSS · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yxw007/vscode-translate-next) · 个人维护 · 中文 README
+⭐ 76 · CSS · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yxw007/vscode-translate-next) · 个人维护 · 中文 README
 
 **面向程序员的 VSCode 翻译插件：悬停/注释/终端翻译与变量命名**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yxw007/vscode-translate-next 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 76 --> 79
-    line [78, 77, 77]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 75 --> 79
+    line [78, 77, 76]
 ```
 
-2026-11-14 78 → 2026-12-13 77（-1）
+2026-11-15 78 → 2026-12-14 76（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver) · 个人维护
 
 **求解类氦原子薛定谔方程波函数的 PINN 代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ES-Yifan/PINN-Helium-Schroedinger-Eqn-Solver 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 4（+1）
 
 
 ---

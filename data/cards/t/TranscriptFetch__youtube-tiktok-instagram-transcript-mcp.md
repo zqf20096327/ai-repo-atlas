@@ -40,6 +40,18 @@
 > L5: A Model Context Protocol server that gives any MCP client (Claude Desktop, Cursor, and others) access to the Transcr
 > L21: |`get_transcript`|Transcript for a video: YouTube, TikTok, Instagram, or a direct media URL. When a video has no ca
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TranscriptFetch/youtube-tiktok-instagram-transcript-mcp 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-13 11 → 2026-12-14 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7a6355627c05` · [字段定义](../../DATASET.md)*

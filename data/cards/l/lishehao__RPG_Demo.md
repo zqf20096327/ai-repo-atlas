@@ -1,6 +1,6 @@
 # lishehao/RPG_Demo
 
-⭐ 59 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lishehao/RPG_Demo) · [官网](https://lishehao.github.io/RPG_Demo/) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lishehao/RPG_Demo) · [官网](https://lishehao.github.io/RPG_Demo/) · 个人维护 · 中文 README
 
 **LLM 交互式故事系统：一个前提生成 12 回合剧情**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lishehao/RPG_Demo 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-14 59 → 2026-12-13 59（+0）
+2026-11-15 59 → 2026-12-14 60（+1）
 
 
 ---

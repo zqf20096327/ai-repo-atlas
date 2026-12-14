@@ -1,6 +1,6 @@
 # zep-us/claude-system-prompt
 
-⭐ 19 · HTML · 推送 2026-02-15 · [GitHub](https://github.com/zep-us/claude-system-prompt) · 组织维护
+⭐ 20 · HTML · 推送 2026-02-15 · [GitHub](https://github.com/zep-us/claude-system-prompt) · 组织维护
 
 **逆向提取的 Claude 全量系统提示词资料库，供安全研究参考**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zep-us/claude-system-prompt 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 20（+1）
 
 
 ---

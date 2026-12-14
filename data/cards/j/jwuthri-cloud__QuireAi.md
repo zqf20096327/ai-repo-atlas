@@ -1,6 +1,6 @@
 # jwuthri-cloud/QuireAi
 
-⭐ 91 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jwuthri-cloud/QuireAi) · [官网](https://jwuthri-cloud.github.io/QuireAi/) · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jwuthri-cloud/QuireAi) · [官网](https://jwuthri-cloud.github.io/QuireAi/) · 个人维护
 
 **Jupyter 笔记本的 AI-native IDE：让 agent 读内核状态并编辑运行单元格**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jwuthri-cloud/QuireAi 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 90 --> 93
-    line [91, 92, 91, 91]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 89 --> 93
+    line [91, 92, 91, 90]
 ```
 
-2026-12-07 91 → 2026-12-13 91（+0）
+2026-12-07 91 → 2026-12-14 90（-1）
 
 
 ---

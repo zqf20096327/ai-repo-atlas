@@ -1,6 +1,6 @@
 # Angshuman09/kagaz
 
-⭐ 34 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/Angshuman09/kagaz) · [官网](https://kagaz-notes.vercel.app) · 个人维护
+⭐ 34 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/Angshuman09/kagaz) · [官网](https://kagaz-notes.vercel.app) · 个人维护
 
 **可对话的 PDF 笔记应用：上传文档并问答获取答案**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Angshuman09/kagaz 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-14 34 → 2026-12-13 34（+0）
+2026-11-15 34 → 2026-12-14 34（+0）
 
 
 ---

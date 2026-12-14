@@ -1,6 +1,6 @@
 # brant-ruan/lantai
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/brant-ruan/lantai) · [官网](https://lantai.wohin.me) · 个人维护 · 中文 README
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/brant-ruan/lantai) · [官网](https://lantai.wohin.me) · 个人维护 · 中文 README
 
 **面向 AI agent 用户的本地日志应用：汇总 agent 会话草拟日报/周报**
 
@@ -46,12 +46,12 @@ macOS 桌面应用（Rust + Tauri），读取本机 Claude Code、Codex CLI、An
 ```mermaid
 xychart-beta
     title "brant-ruan/lantai 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-09 8 → 2026-12-13 8（+0）
+2026-12-09 8 → 2026-12-14 8（+0）
 
 
 ---

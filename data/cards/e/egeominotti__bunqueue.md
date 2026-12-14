@@ -2,9 +2,9 @@
 
 ⭐ 602 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
-**面向开发者与 AI 应用的任务队列与工作流引擎**
+**面向后台任务与 AI 应用的任务队列，内置 MCP 工具**
 
-MIT 许可的任务队列与工作流引擎，默认以 SQLite WAL 存储，可扩展至 PostgreSQL 多代理高可用部署。提供队列、重试、定时任务、DLQ、S3 备份、Saga 式持久化工作流、SSE 流式转发、TPM 权重限流、按能力标签路由 worker 等机制，并内置 79 个 MCP 工具与 BullMQ 兼容 API。以 npm 包、Docker 镜像、单二进制或 Bun 嵌入模式分发；服务端需 Bun >= 1.4.0，生产者与 worker 支持 Node/Deno/Python/Go/Rust 等运行时。
+MIT 许可的任务队列与工作流引擎，用于后台作业、AI 应用与 GPU worker。提供队列、重试、cron、LLM TPM 速率限制、SSE 流式转发、标签路由、持久化工作流、DLQ、S3 备份与 79 个 MCP 工具；默认存储为 SQLite WAL，多 broker 高可用场景切换 PostgreSQL 17-19。服务端与嵌入式运行时要求 Bun >= 1.4.0；生产者与 worker 支持 Node.js、Deno、Bun、Cloudflare Workers、Python、Go、Rust，提供四种官方 SDK。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MIT 许可的任务队列与工作流引擎，默认以 SQLite WAL 存储，可�
 
 ## 能力要点
 
-- 默认 SQLite WAL 存储，PostgreSQL 17-19 多代理 HA 与自动故障转移
-- BullMQ 兼容 API 并提供迁移指南
-- 79 个 MCP 工具（stdio 或 Streamable HTTP），含 claude mcp 接入命令
-- 四语言官方 SDK（Node/Deno/Bun/CF Workers、Python、Go、Rust），二进制 MessagePack TCP v3 协议
+- SQLite WAL 默认存储，PostgreSQL 多 broker 高可用（SKIP LOCKED/fenced lease/自动故障转移）
+- 按 weight 的 TPM 速率限制与基于 tags 的 GPU/区域路由
+- job.stream() 将 LLM token 经 SSE 流式转发到 SDK 或浏览器
+- 79 个 MCP 工具与 BullMQ 兼容 API 及迁移指南
 
 ## 适用场景
 
-- 为 LLM 应用做后台任务编排与 token 预算限流
-- 按 GPU 型号/区域标签路由 AI 推理 worker，积压时唤起 spot 溢出池
-- 以 SSE 将 worker 产生的 LLM token 流式转发给浏览器或 SDK
-- 需要持久化工作流、人工审批节点与 DLQ 的任务系统
+- 为 LLM 应用排队与限流后台推理任务
+- 用 tags 将任务路由到指定 GPU 型号或区域的 worker
+- 把现有 BullMQ 任务队列迁移到本产品
+- 通过 MCP 让 agent 查询与操作队列
 
 ## 场景标签
 
@@ -39,21 +39,20 @@ MIT 许可的任务队列与工作流引擎，默认以 SQLite WAL 存储，可�
 ## 证据(README 行号)
 
 > L11:  MIT job queue and workflow engine for background jobs, AI apps, and GPU workers.
-> L113: - **Weighted TPM Rate Limiting (`weight`):** enforce 64-bit token budgets per queue, tenant group, and worker with
-> L116: - **Complete Queue & Saga Stack:** retries with jittered backoff, priorities, cron, FIFO groups & batches (`QueueP
+> L12:  Queues, retries, cron, LLM TPM rate limits, live SSE streaming, tag routing, workflows, and 79 MCP tools on SQLite
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "egeominotti/bunqueue 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-14"]
     y-axis "stars" 591 --> 604
     line [592, 593, 594, 595, 597, 599, 602, 603, 602, 602]
 ```
 
-2026-11-14 592 → 2026-12-13 602（+10）
+2026-11-15 592 → 2026-12-14 602（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `34398bf6fa8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `40a210eb72d3` · [字段定义](../../DATASET.md)*

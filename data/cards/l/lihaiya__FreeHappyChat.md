@@ -1,6 +1,6 @@
 # lihaiya/FreeHappyChat
 
-⭐ 21 · Java · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/lihaiya/FreeHappyChat) · [官网](https://www.freehappychat.com) · 组织维护 · 中文 README
+⭐ 22 · Java · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/lihaiya/FreeHappyChat) · [官网](https://www.freehappychat.com) · 组织维护 · 中文 README
 
 **企业级 AI 在线客服系统：AI 聊天、RAG 知识库与转人工**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lihaiya/FreeHappyChat 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 22（+1）
 
 
 ---

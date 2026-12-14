@@ -1,6 +1,6 @@
 # bilimited/sillyChat
 
-⭐ 157 · Dart · MIT · 推送 2026-07-17 · [GitHub](https://github.com/bilimited/sillyChat) · 个人维护 · 中文 README
+⭐ 157 · Dart · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bilimited/sillyChat) · 个人维护 · 中文 README
 
 **Flutter 开发的轻量级 AI 角色扮演聊天应用，支持桌面/移动端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bilimited/sillyChat 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-13"]
+    title "bilimited/sillyChat 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-14"]
     y-axis "stars" 154 --> 159
-    line [156, 155, 156, 157, 158, 157, 157]
+    line [155, 156, 157, 158, 157, 157]
 ```
 
-2026-11-14 156 → 2026-12-13 157（+1）
+2026-11-15 155 → 2026-12-14 157（+2）
 
 
 ---

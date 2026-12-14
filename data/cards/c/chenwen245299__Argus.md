@@ -1,6 +1,6 @@
 # chenwen245299/Argus
 
-⭐ 19 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/chenwen245299/Argus) · [官网](https://chenwen245299.github.io/Argus/) · 个人维护 · 中文 README
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/chenwen245299/Argus) · [官网](https://chenwen245299.github.io/Argus/) · 个人维护 · 中文 README
 
 **面向科研人员的本地优先 AI 原生文献阅读器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenwen245299/Argus 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MindGoblinStudios/grim-tome
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
 
 **给 AI agent 用户的提示词技能书：50+ /skills 提升日常与编码效率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MindGoblinStudios/grim-tome 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-07", "2026-12-14"]
     y-axis "stars" 34 --> 49
     line [35, 48, 48]
 ```
 
-2026-11-14 35 → 2026-12-13 48（+13）
+2026-11-15 35 → 2026-12-14 48（+13）
 
 
 ---

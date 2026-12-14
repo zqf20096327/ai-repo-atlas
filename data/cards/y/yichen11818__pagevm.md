@@ -1,6 +1,6 @@
 # yichen11818/pagevm
 
-⭐ 4 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/yichen11818/pagevm) · [官网](https://yichen11818.github.io/pagevm/) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yichen11818/pagevm) · [官网](https://yichen11818.github.io/pagevm/) · 个人维护 · 中文 README
 
 **为 LLM/Agent 提供零分块零向量无损知识索引的 Rust 工具与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yichen11818/pagevm 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-13 4（+0）
+2026-12-10 4 → 2026-12-14 5（+1）
 
 
 ---

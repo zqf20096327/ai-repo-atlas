@@ -43,12 +43,12 @@ FlowSync 以插件形式提供不同 AI 服务（Claude 与 ChatGPT）之间工�
 ```mermaid
 xychart-beta
     title "jovancherian/FlowSync 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-14 3 → 2026-12-13 3（+0）
+2026-11-15 3 → 2026-12-14 3（+0）
 
 
 ---

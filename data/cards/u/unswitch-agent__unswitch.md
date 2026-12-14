@@ -1,6 +1,6 @@
 # unswitch-agent/unswitch
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
 
 **本地优先的个人 AI 助手，带沙箱安全与人工审批**
 
@@ -40,6 +40,18 @@
 
 > L3: An open-source, minimalistic, local-first experimental personal assistant designed to run on your own computer, be e
 > L5: Unswitch connects to your choice of local offline models or cloud AI providers, integrates with everyday apps (Gmail
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "unswitch-agent/unswitch 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-13 4 → 2026-12-14 6（+2）
 
 
 ---

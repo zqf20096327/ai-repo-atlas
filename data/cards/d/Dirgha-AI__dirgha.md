@@ -1,6 +1,6 @@
 # Dirgha-AI/dirgha
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Dirgha-AI/dirgha) · [官网](https://dirgha.ai) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Dirgha-AI/dirgha) · [官网](https://dirgha.ai) · 组织维护
 
 **本地运行的终端 AI 编码 agent，带安全门与审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Dirgha-AI/dirgha 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-13"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-21", "2026-12-14"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-21 16 → 2026-12-13 16（+0）
+2026-11-21 16 → 2026-12-14 17（+1）
 
 
 ---

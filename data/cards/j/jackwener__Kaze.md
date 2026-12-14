@@ -1,6 +1,6 @@
 # jackwener/Kaze
 
-⭐ 326 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/jackwener/Kaze) · [官网](https://kaze.build) · 个人维护 · 中文 README
+⭐ 328 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/jackwener/Kaze) · [官网](https://kaze.build) · 个人维护 · 中文 README
 
 **macOS/Windows 浏览器，内置可在标签页中代用户操作的 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jackwener/Kaze 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 319 --> 328
-    line [320, 327, 326]
+    title "jackwener/Kaze 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 319 --> 329
+    line [320, 327, 326, 328]
 ```
 
-2026-12-10 320 → 2026-12-13 326（+6）
+2026-12-10 320 → 2026-12-14 328（+8）
 
 
 ---

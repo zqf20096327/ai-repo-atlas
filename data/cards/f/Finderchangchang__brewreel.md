@@ -1,6 +1,6 @@
 # Finderchangchang/brewreel
 
-⭐ 196 · JavaScript · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/Finderchangchang/brewreel) · [官网](https://brewreel.com) · 个人维护 · 中文 README
+⭐ 198 · JavaScript · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/Finderchangchang/brewreel) · [官网](https://brewreel.com) · 个人维护 · 中文 README
 
 **用便宜 LLM 也能一条命令出竖版宣传/口播/讲课视频的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Finderchangchang/brewreel 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 186 --> 197
-    line [187, 188, 189, 192, 193, 194, 195, 196, 196]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 186 --> 199
+    line [187, 188, 189, 192, 193, 194, 195, 196, 198]
 ```
 
-2026-11-14 187 → 2026-12-13 196（+9）
+2026-11-15 187 → 2026-12-14 198（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aetherion7/mosaic
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Aetherion7/mosaic) · [官网](https://aetherion7.github.io/mosaic/) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Aetherion7/mosaic) · [官网](https://aetherion7.github.io/mosaic/) · 个人维护
 
 **本地优先的桌面小组件仪表盘，可选 AI 助手帮你搭面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Aetherion7/mosaic 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 9 --> 21
+    line [10, 11, 20]
 ```
 
-2026-11-26 10 → 2026-12-13 11（+1）
+2026-11-26 10 → 2026-12-14 20（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # cogine-ai/awesome-openclaw-zh
 
-⭐ 238 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/cogine-ai/awesome-openclaw-zh) · [官网](https://opcboost.com) · 组织维护 · 中文 README
+⭐ 238 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cogine-ai/awesome-openclaw-zh) · [官网](https://opcboost.com) · 组织维护 · 中文 README
 
 **OpenClaw 中文实战案例库：部署、渠道接入与可复现工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cogine-ai/awesome-openclaw-zh 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-12", "2026-12-14"]
     y-axis "stars" 237 --> 241
     line [240, 239, 238, 238]
 ```
 
-2026-11-14 240 → 2026-12-13 238（-2）
+2026-11-15 240 → 2026-12-14 238（-2）
 
 
 ---

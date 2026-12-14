@@ -1,6 +1,6 @@
 # HPD-AI/HPD-AI-Framework
 
-⭐ 18 · C# · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/HPD-AI/HPD-AI-Framework) · [官网](https://hpd-ai.github.io/HPD-AI-Framework/) · 组织维护
+⭐ 18 · C# · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/HPD-AI/HPD-AI-Framework) · [官网](https://hpd-ai.github.io/HPD-AI-Framework/) · 组织维护
 
 **面向 .NET 的生产级 AI 应用构建框架族（agent/RAG/工作流等 12 个包）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HPD-AI/HPD-AI-Framework 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-12-13"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "HPD-AI/HPD-AI-Framework 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-14 16 → 2026-12-13 18（+2）
+2026-11-15 17 → 2026-12-14 18（+1）
 
 
 ---

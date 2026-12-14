@@ -1,6 +1,6 @@
 # pinkpixel-dev/mem0-mcp
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pinkpixel-dev/mem0-mcp) · [官网](https://pinkpixel.dev) · 组织维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pinkpixel-dev/mem0-mcp) · [官网](https://pinkpixel.dev) · 组织维护
 
 **为 AI agent 提供跨会话长期记忆的 Mem0 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pinkpixel-dev/mem0-mcp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-11-14 97 → 2026-12-13 97（+0）
+2026-11-15 97 → 2026-12-14 97（+0）
 
 
 ---

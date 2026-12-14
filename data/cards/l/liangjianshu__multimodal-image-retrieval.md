@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liangjianshu/multimodal-image-retrieval 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-29", "2026-12-13"]
+    title "liangjianshu/multimodal-image-retrieval 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-29", "2026-12-14"]
     y-axis "stars" 127 --> 130
-    line [129, 128, 129, 129]
+    line [128, 129, 129]
 ```
 
-2026-11-14 129 → 2026-12-13 129（+0）
+2026-11-15 128 → 2026-12-14 129（+1）
 
 
 ---

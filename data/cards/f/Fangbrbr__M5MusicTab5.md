@@ -1,6 +1,6 @@
 # Fangbrbr/M5MusicTab5
 
-⭐ 18 · C · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Fangbrbr/M5MusicTab5) · [官网](https://fangbrbr.github.io/M5MusicTab5/) · 个人维护 · 中文 README
+⭐ 17 · C · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Fangbrbr/M5MusicTab5) · [官网](https://fangbrbr.github.io/M5MusicTab5/) · 个人维护 · 中文 README
 
 **M5Stack Tab5 音乐探索终端固件，12 个音乐 App 加 AI 语音助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fangbrbr/M5MusicTab5 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    line [17, 18, 17]
 ```
 
-2026-11-14 17 → 2026-12-13 18（+1）
+2026-11-15 17 → 2026-12-14 17（+0）
 
 
 ---

@@ -46,12 +46,12 @@ GitHub Copilot CLI 扩展（joinSession 扩展，非插件），在会话中后�
 ```mermaid
 xychart-beta
     title "microsoft/copilot-brag-sheet 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

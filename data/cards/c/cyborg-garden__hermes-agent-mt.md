@@ -46,12 +46,12 @@ Nous Research hermes-agent 的多租户分支，增加按上下文隔离的记�
 ```mermaid
 xychart-beta
     title "cyborg-garden/hermes-agent-mt 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 14（+0）
 
 
 ---

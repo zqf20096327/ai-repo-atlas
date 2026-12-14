@@ -46,12 +46,12 @@ Nette 官方为 Claude Code 和 Codex 提供的插件包，两客户端共用同
 ```mermaid
 xychart-beta
     title "nette/agent-plugins 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-14 47 → 2026-12-13 47（+0）
+2026-11-15 47 → 2026-12-14 47（+0）
 
 
 ---

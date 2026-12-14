@@ -1,6 +1,6 @@
 # vitali84/pdf-to-csv-table-extactor
 
-⭐ 147 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
+⭐ 147 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
 
 **本地 PDF/图片表格提取工具：输出按表头匹配的 CSV/JSON/Markdown**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vitali84/pdf-to-csv-table-extactor 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-13"]
+    title "vitali84/pdf-to-csv-table-extactor 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-14"]
     y-axis "stars" 140 --> 148
-    line [141, 142, 143, 147]
+    line [141, 142, 143, 147, 147]
 ```
 
-2026-11-29 141 → 2026-12-13 147（+6）
+2026-11-29 141 → 2026-12-14 147（+6）
 
 
 ---

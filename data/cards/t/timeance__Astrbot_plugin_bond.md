@@ -45,12 +45,12 @@ Bond 是 AstrBot 的关系记忆插件，面向长期多人群聊。对每位成
 ```mermaid
 xychart-beta
     title "timeance/Astrbot_plugin_bond 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-14 5 → 2026-12-13 5（+0）
+2026-11-15 5 → 2026-12-14 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dmz1207/viscosity
 
-⭐ 3 · TeX · 推送 2026-10-30 · [GitHub](https://github.com/dmz1207/viscosity) · [官网](https://github.com/dmz1207/viscosity) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **探讨智能为何难以改变现实的书：资源/时间/拓扑框架**
 

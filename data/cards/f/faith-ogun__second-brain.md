@@ -1,6 +1,6 @@
 # faith-ogun/second-brain
 
-⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/faith-ogun/second-brain) · [官网](https://faith-ogun.github.io/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/faith-ogun/second-brain) · [官网](https://faith-ogun.github.io/) · 个人维护
 
 **供 AI agent 读写导航的纯 Markdown 第二大脑模板**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "faith-ogun/second-brain 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-13"]
+    title "faith-ogun/second-brain 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-13", "2026-12-14"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-13 12（+2）
+2026-11-26 10 → 2026-12-14 12（+2）
 
 
 ---

@@ -45,12 +45,12 @@ KeyAtten 是一个 Python 关键词抽取库，从 Transformer 注意力权重�
 ```mermaid
 xychart-beta
     title "Qingfeng-233/KeyAtten 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

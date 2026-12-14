@@ -45,13 +45,13 @@ Rust 编写的本地优先 RAG 工具：索引 Markdown/纯文本/PDF/Word 文�
 
 ```mermaid
 xychart-beta
-    title "lichuang/semquery 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "lichuang/semquery 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 70 --> 74
-    line [71, 73]
+    line [71, 73, 73]
 ```
 
-2026-11-14 71 → 2026-12-13 73（+2）
+2026-11-15 71 → 2026-12-14 73（+2）
 
 
 ---

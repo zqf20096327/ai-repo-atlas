@@ -1,10 +1,10 @@
 # oneshot-agent/oneshot-gtm
 
-⭐ 541 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oneshot-agent/oneshot-gtm) · [官网](https://oneshot-gtm.com) · 组织维护
+⭐ 540 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/oneshot-agent/oneshot-gtm) · [官网](https://oneshot-gtm.com) · 组织维护
 
-**面向技术创始人的外联 GTM agent：找人、起草、按次计费**
+**给技术创始人的 GTM 外联 agent，含 CLI 与本地仪表盘**
 
-运行在本机的销售外联工具：终端 CLI 加本地 web 仪表盘，共用一个 SQLite 账本。它通过多种 finder 监听公开信号（发布、融资、GitHub star 等）寻找潜在客户，按 ICP 过滤并由用户批准后，用 LLM 结合调研与产品简介起草个性化首触消息与后续节奏；发送走用户自己的邮箱池与 LinkedIn 账号。每次付费调用留下签名回执，按调用计费；内置发送配额、机器文风 lint、重复防护等代码级限制。MIT 许可，需自备 LLM key。
+面向尚无规模的外联场景：从公开信号（发布、融资、GitHub star、招聘等）发现潜在客户，按 ICP 门控筛选，用户批准后由 LLM 依据研究与产品简介生成个性化开场消息，用户逐条或批量发送，后续按 cadence 跟进直至收到回复。本地运行：CLI + 本地 dashboard，状态存于 SQLite ledger；动作（研究、enrichment、邮件、LinkedIn、SMS、语音、实体信）经 OneShot 按调用计费并出具签名回执，LLM key 由用户自带。内置发送限额（新邮箱每天 10 封渐增至 50）与机器文风 lint。MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- finder 监听公开信号生成候选，ICP gate 过滤后由用户批准
-- 每次付费调用生成签名回执，按结果计费可记录
-- 代码级限制：新邮箱每日 10 封起步、机器文风 lint 拦截
-- 本地 CLI + 本地仪表盘双入口，单一 SQLite 账本
+- 本地运行：CLI + 127.0.0.1 dashboard，单一 SQLite ledger 为状态源
+- 按调用计费并生成签名回执，记录每次回复的花费
+- ICP 门控 + 人工批准队列，批准不直接发送
+- 代码内置限制：新邮箱日发量从 10 渐增至 50，草稿过机器文风 lint
 
 ## 适用场景
 
-- 为尚未验证 PMF 的产品做小规模定向冷启动外联
-- 监听融资、Launch HN 等信号自动找潜在客户并起草首封消息
-- 多产品团队用 workspace 隔离线索、避免重复触达
+- 从公开信号里筛选符合 ICP 的潜在客户并人工批准
+- 为自己的产品生成个性化冷启动外联邮件与 LinkedIn 消息
+- 在产品市场契合前控制外联发送节奏与预算
 
 ## 场景标签
 
-`AI 写作` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Outbound for founders who have not earned scale yet. It finds people, you approve them, it writes, you send.
+> L20: - Each message opens with an offer specific to their firm, written from research and your product brief, in your vo
 > L25: It runs on your machine: a CLI and a local dashboard over one SQLite ledger. OneShot supplies the actions (research
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "oneshot-agent/oneshot-gtm 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13"]
+    title "oneshot-agent/oneshot-gtm 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14"]
     y-axis "stars" 535 --> 592
-    line [586, 587, 588, 552, 546, 544, 542, 541, 542, 539, 541, 541]
+    line [587, 588, 552, 546, 544, 542, 541, 542, 539, 541, 540]
 ```
 
-2026-11-14 586 → 2026-12-13 541（-45）
+2026-11-15 587 → 2026-12-14 540（-47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bb2d836a3e44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `d451ec086564` · [字段定义](../../DATASET.md)*

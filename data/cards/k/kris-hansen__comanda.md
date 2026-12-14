@@ -1,6 +1,6 @@
 # kris-hansen/comanda
 
-⭐ 335 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kris-hansen/comanda) · [官网](https://comanda.sh) · 个人维护
+⭐ 336 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kris-hansen/comanda) · [官网](https://comanda.sh) · 个人维护
 
 **终端内编排多个编码 Agent 的 YAML 工作流运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kris-hansen/comanda 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 332 --> 336
-    line [334, 333, 334, 335, 335]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 332 --> 337
+    line [334, 333, 334, 335, 336]
 ```
 
-2026-11-14 334 → 2026-12-13 335（+1）
+2026-11-15 334 → 2026-12-14 336（+2）
 
 
 ---

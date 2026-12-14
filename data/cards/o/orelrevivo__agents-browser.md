@@ -1,6 +1,6 @@
 # orelrevivo/agents-browser
 
-⭐ 5 · TypeScript · 推送 2026-10-30 · [GitHub](https://github.com/orelrevivo/agents-browser) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 原生浏览器：多个自定义代理在浏览会话中协作完成任务**
 

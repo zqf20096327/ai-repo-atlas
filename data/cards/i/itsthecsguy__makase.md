@@ -1,6 +1,6 @@
 # itsthecsguy/makase
 
-⭐ 31 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
+⭐ 40 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
 **为 Omarchy 桌面提供自然语言到白名单系统操作的本地模型工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsthecsguy/makase 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 15 --> 32
-    line [16, 31]
+    title "itsthecsguy/makase 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 14 --> 42
+    line [16, 31, 40]
 ```
 
-2026-12-12 16 → 2026-12-13 31（+15）
+2026-12-12 16 → 2026-12-14 40（+24）
 
 
 ---

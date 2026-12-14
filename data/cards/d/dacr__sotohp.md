@@ -1,6 +1,6 @@
 # dacr/sotohp
 
-⭐ 44 · Scala · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dacr/sotohp) · 个人维护
+⭐ 44 · Scala · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dacr/sotohp) · 个人维护
 
 **AI 驱动的海量照片管理：人脸识别、标注与搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dacr/sotohp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-14 44 → 2026-12-13 44（+0）
+2026-11-15 44 → 2026-12-14 44（+0）
 
 
 ---

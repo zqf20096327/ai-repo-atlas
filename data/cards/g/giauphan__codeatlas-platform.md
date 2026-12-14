@@ -1,6 +1,6 @@
 # giauphan/codeatlas-platform
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/giauphan/codeatlas-platform) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/giauphan/codeatlas-platform) · 个人维护
 
 **给开发者的代码库智能平台：MCP Server + 知识图谱 + 语义记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "giauphan/codeatlas-platform 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-14 12 → 2026-12-13 13（+1）
+2026-11-15 12 → 2026-12-14 13（+1）
 
 
 ---

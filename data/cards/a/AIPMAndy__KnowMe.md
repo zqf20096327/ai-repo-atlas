@@ -46,12 +46,12 @@ Python 命令行分析器，读取 ChatGPT/Claude/OpenClaw 导出的长期对话
 ```mermaid
 xychart-beta
     title "AIPMAndy/KnowMe 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

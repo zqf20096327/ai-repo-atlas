@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Security-Phoenix-demo/security-skills-claude-code 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-12-12 88 → 2026-12-13 88（+0）
+2026-12-12 88 → 2026-12-14 88（+0）
 
 
 ---

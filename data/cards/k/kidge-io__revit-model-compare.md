@@ -1,6 +1,6 @@
 # kidge-io/revit-model-compare
 
-⭐ 5 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/kidge-io/revit-model-compare) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **用几何匹配衡量 AI/插件生成的 Revit MEP 模型与参考模型的差异**
 
@@ -11,7 +11,7 @@ pyRevit 扩展，提供三个按钮：导出 MEP 元素到 CSV（ID、系统、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

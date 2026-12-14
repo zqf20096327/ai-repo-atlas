@@ -1,6 +1,6 @@
 # EvoScientist/EvoSkills
 
-⭐ 495 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/EvoScientist/EvoSkills) · [官网](https://evoscientist.ai/#evoskills) · 组织维护 · 中文 README
+⭐ 496 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/EvoScientist/EvoSkills) · [官网](https://evoscientist.ai/#evoskills) · 组织维护 · 中文 README
 
 **EvoScientist 科研 agent 的可安装技能与知识包集合（16+ 个）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EvoScientist/EvoSkills 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 485 --> 496
-    line [486, 487, 486, 487, 488, 490, 493, 494, 495, 495]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 485 --> 497
+    line [486, 487, 486, 487, 488, 490, 493, 494, 495, 496]
 ```
 
-2026-11-14 486 → 2026-12-13 495（+9）
+2026-11-15 486 → 2026-12-14 496（+10）
 
 
 ---

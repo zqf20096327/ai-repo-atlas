@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Code-MiniApps
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
+⭐ 99 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
 **MiniMax Code 桌面应用的社区 MiniApp 插件官方集合仓库**
 
@@ -45,13 +45,13 @@ MiniMax Code 桌面应用的官方社区仓库，收录以 MiniMax Plugin 形式
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-Code-MiniApps 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 72 --> 100
-    line [74, 75, 77, 78, 79, 81, 83, 84, 86, 87, 88, 89, 93, 97, 98]
+    title "MiniMax-AI/MiniMax-Code-MiniApps 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 72 --> 101
+    line [74, 75, 77, 78, 79, 81, 83, 84, 86, 87, 88, 89, 93, 97, 98, 99]
 ```
 
-2026-11-14 74 → 2026-12-13 98（+24）
+2026-11-15 74 → 2026-12-14 99（+25）
 
 
 ---

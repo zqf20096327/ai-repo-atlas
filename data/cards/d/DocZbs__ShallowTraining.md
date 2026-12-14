@@ -1,6 +1,6 @@
 # DocZbs/ShallowTraining
 
-⭐ 3 · Python · 推送 2026-12-01 · [GitHub](https://github.com/DocZbs/ShallowTraining) · [官网](https://doczbs.github.io/ShallowTraining/) · 组织维护
+⭐ 4 · Python · 推送 2026-12-13 · [GitHub](https://github.com/DocZbs/ShallowTraining) · [官网](https://doczbs.github.io/ShallowTraining/) · 组织维护
 
 **复现 Looped 模型浅层奖励微调研究的训练评测代码**
 
@@ -39,6 +39,18 @@
 
 > L13: **If a model uses four passes at inference, how many does it need during training?** In a looped model, every pass 
 > L23: ## Run an experiment
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DocZbs/ShallowTraining 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

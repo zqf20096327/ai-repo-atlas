@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ayoisio/genai-on-google-cloud 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "ayoisio/genai-on-google-cloud 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-11-14 43 → 2026-12-13 45（+2）
+2026-11-15 44 → 2026-12-14 45（+1）
 
 
 ---

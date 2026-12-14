@@ -1,6 +1,6 @@
 # avifenesh/glide-mq
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/avifenesh/glide-mq) · [官网](https://www.glidemq.dev) · 个人维护
+⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/avifenesh/glide-mq) · [官网](https://www.glidemq.dev) · 个人维护
 
 **给 Node.js 开发者提供带 AI 原语的 Valkey/Redis 消息队列**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avifenesh/glide-mq 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-12-02", "2026-12-14"]
     y-axis "stars" 94 --> 98
     line [95, 96, 97, 97]
 ```
 
-2026-11-14 95 → 2026-12-13 97（+2）
+2026-11-15 95 → 2026-12-14 97（+2）
 
 
 ---

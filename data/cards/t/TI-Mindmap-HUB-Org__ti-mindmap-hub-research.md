@@ -1,6 +1,6 @@
 # TI-Mindmap-HUB-Org/ti-mindmap-hub-research
 
-⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/TI-Mindmap-HUB-Org/ti-mindmap-hub-research) · [官网](https://ti-mindmap-hub.com/landingpage) · 个人维护
+⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/TI-Mindmap-HUB-Org/ti-mindmap-hub-research) · [官网](https://ti-mindmap-hub.com/landingpage) · 个人维护
 
 **威胁情报 AI 平台的公开研究文档：方法、STIX 示例与集成指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TI-Mindmap-HUB-Org/ti-mindmap-hub-research 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

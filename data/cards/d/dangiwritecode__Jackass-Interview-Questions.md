@@ -1,6 +1,6 @@
 # dangiwritecode/Jackass-Interview-Questions
 
-⭐ 8 · 推送 2026-10-28 · [GitHub](https://github.com/dangiwritecode/Jackass-Interview-Questions) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向求职者的公司面试题库清单（2,246 家公司）**
 

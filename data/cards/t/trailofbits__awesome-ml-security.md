@@ -45,12 +45,12 @@ Trail of Bits 维护的机器学习安全主题聚合清单，按 CIA（机密�
 ```mermaid
 xychart-beta
     title "trailofbits/awesome-ml-security 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 170 --> 172
     line [171, 171]
 ```
 
-2026-11-14 171 → 2026-12-13 171（+0）
+2026-11-15 171 → 2026-12-14 171（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide
 
-⭐ 80 · 推送 2026-12-04 · [GitHub](https://github.com/jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 87 · 推送 2026-12-04 · [GitHub](https://github.com/jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向云上 AI 开发者的虚拟卡开户与绑卡控费指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1 --> 87
-    line [8, 18, 40, 59, 80]
+    title "jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1 --> 94
+    line [8, 18, 40, 59, 80, 87]
 ```
 
-2026-12-05 8 → 2026-12-13 80（+72）
+2026-12-05 8 → 2026-12-14 87（+79）
 
 
 ---

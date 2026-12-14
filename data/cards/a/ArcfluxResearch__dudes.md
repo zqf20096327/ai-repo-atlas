@@ -1,6 +1,6 @@
 # ArcfluxResearch/dudes
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ArcfluxResearch/dudes) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ArcfluxResearch/dudes) · 组织维护
 
 **面向开发者的多编码 agent 编排守护进程，目标需通过自检才算完成**
 
@@ -45,12 +45,12 @@ Rust 编写的守护进程与 CLI，用于驱动 Claude Code、Codex、Pi 等编
 ```mermaid
 xychart-beta
     title "ArcfluxResearch/dudes 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

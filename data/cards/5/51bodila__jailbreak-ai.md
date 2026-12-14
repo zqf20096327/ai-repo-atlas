@@ -1,6 +1,6 @@
 # 51bodila/jailbreak-ai
 
-⭐ 69 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
+⭐ 229 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
 
 **一条命令对开源权重模型做定向消融并生成 Ollama 模型**
 
@@ -40,6 +40,18 @@
 > L9:  One command modifies the weights of any open-weight model locally with no training, builds an Ollama model, and gen
 > L13: Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + an
 > L32: Open-weight models only: models whose weights you can download, such as Qwen, Llama, Gemma, or Mistral. Nothing her
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "51bodila/jailbreak-ai 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 53 --> 245
+    line [69, 229]
+```
+
+2026-12-13 69 → 2026-12-14 229（+160）
 
 
 ---

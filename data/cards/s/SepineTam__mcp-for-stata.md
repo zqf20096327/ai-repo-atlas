@@ -1,6 +1,6 @@
 # SepineTam/mcp-for-stata
 
-⭐ 286 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/SepineTam/mcp-for-stata) · [官网](https://aidea-labs.com/open/projects/mcp-for-stata) · 个人维护 · 中文 README
+⭐ 287 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/SepineTam/mcp-for-stata) · [官网](https://aidea-labs.com/open/projects/mcp-for-stata) · 个人维护 · 中文 README
 
 **让 AI agent 调用本地 Stata 做回归与实证研究的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SepineTam/mcp-for-stata 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 275 --> 287
-    line [276, 277, 278, 279, 281, 283, 284, 285, 286, 286]
+    title "SepineTam/mcp-for-stata 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 276 --> 288
+    line [277, 278, 279, 281, 283, 284, 285, 286, 287]
 ```
 
-2026-11-14 276 → 2026-12-13 286（+10）
+2026-11-15 277 → 2026-12-14 287（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # WeightLang/benchmark
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/WeightLang/benchmark) · 组织维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/WeightLang/benchmark) · 组织维护 · 中文 README
 
 **评测 AI agent 编写权重初始化算法能力的 benchmark**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WeightLang/benchmark 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-13 3（+0）
+2026-12-05 3 → 2026-12-14 3（+0）
 
 
 ---

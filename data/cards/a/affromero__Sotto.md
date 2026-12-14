@@ -1,6 +1,6 @@
 # affromero/Sotto
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/affromero/Sotto) · 个人维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/affromero/Sotto) · 个人维护
 
 **自托管开源 AI 语言学习平台：围绕个人语境的 CEFR 课程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "affromero/Sotto 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-12-12", "2026-12-13"]
+    title "affromero/Sotto 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 34 --> 41
-    line [35, 36, 37, 38, 39, 40]
+    line [35, 36, 37, 38, 39, 40, 40]
 ```
 
-2026-11-14 35 → 2026-12-13 40（+5）
+2026-11-15 35 → 2026-12-14 40（+5）
 
 
 ---

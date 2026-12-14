@@ -1,6 +1,6 @@
 # cs-internship/cs-internship-spec
 
-⭐ 88 · 推送 2026-12-11 · [GitHub](https://github.com/cs-internship/cs-internship-spec) · 中文 README
+⭐ 88 · 推送 2026-12-12 · [GitHub](https://github.com/cs-internship/cs-internship-spec) · 中文 README
 
 **面向实习生的 CS 培训项目规范与课程文档库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cs-internship/cs-internship-spec 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-14"]
     y-axis "stars" 85 --> 89
     line [86, 88, 88]
 ```
 
-2026-11-14 86 → 2026-12-13 88（+2）
+2026-11-15 86 → 2026-12-14 88（+2）
 
 
 ---

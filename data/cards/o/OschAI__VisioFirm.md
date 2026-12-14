@@ -1,57 +1,58 @@
 # OschAI/VisioFirm
 
-⭐ 448 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 个人维护
+⭐ 448 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 组织维护
 
-**面向计算机视觉的 AI 辅助图像/视频标注工具**
+**计算机视觉数据集的 AI 辅助标注工具**
 
-开源的跨平台图像与视频标注工具，面向研究人员、数据科学家与 ML 工程师。用 YOLO（v5–v12）、SAM2、Grounding DINO、CLIP 等模型做半自动预标注，支持分类、边界框、旋转框、多边形分割与视频帧间传播标注；提供浏览器交互画布、SQLite 项目管理、YOLO/COCO 导出、Python API 与用户管理 CLI。pip 安装后单命令启动本地 Web 服务；模型自动下载，支持离线预取。
+开源的计算机视觉数据集标注工具：模型先跑一遍生成预标注建议，人工只需审核与修正，而非从零绘制。支持边界框、旋转框、多边形、分类，覆盖图像与视频，SAM 2.1 一键分割，MoGe-2 从单张照片估深度生成 3D 边界框。单机一条命令即可运行，也可作为多用户服务端部署（nginx、PostgreSQL、Redis 任务队列），提供 REST API、OpenAPI schema 与 Python SDK，导出 COCO/YOLO/VOC/KITTI/nuScenes 等格式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- YOLO/SAM2/Grounding DINO/CLIP 半自动预标注
-- 视频标注与帧间传播（SAM2 SmartPropagator、OpenCV 跟踪器、插值）
-- 浏览器内 SAM2 点击分割（WebGPU、worker 卸载）
-- YOLO/COCO 格式导出与 visiofirm Python API
+- AI 预标注：检测模型全项目跑一遍，置信度滑块过滤，Blind Trust 一键接受
+- SAM 2.1 一键分割与 SAM 2 视频传播、OpenCV 跟踪器补帧
+- MoGe-2 单照片深度估计，3D 边界框导出 KITTI/nuScenes
+- 团队工作区（owner/editor/viewer 角色）与 REST API、Python SDK
 
 ## 适用场景
 
-- 为检测/分割模型训练准备标注数据集
-- 用零样本模型预标注再人工精修，减少手工标注量
-- 对视频做帧间一致的目标标注
+- 给目标检测/分割项目快速生成预标注再人工修正
+- 标注视频帧并用跟踪器把框带到整段视频
+- 团队协作管理标注项目并按训练所需格式导出数据集
 
 ## 场景标签
 
- · 领域:计算机视觉/数据标注
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L31: **VisioFirm** is an open-source, AI-powered image annotation tool designed to accelerate labeling for computer visi
-> L39: - **AI-Driven Pre-Annotation**: Automatically detect and segment objects using YOLO, SAM2, and Grounding DINO—savin
+> L13: **VisioFirm** is an open-source annotation tool for computer vision datasets.
+> L40: - **AI pre-annotation**: run a detector over the whole project and get
+> L43: - **One-click segmentation**: click an object and SAM 2.1 returns its outline as
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OschAI/VisioFirm 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 442 --> 450
-    line [443, 444, 445, 447, 449, 448, 448]
+    title "OschAI/VisioFirm 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 443 --> 450
+    line [444, 445, 447, 449, 448, 448]
 ```
 
-2026-11-14 443 → 2026-12-13 448（+5）
+2026-11-15 444 → 2026-12-14 448（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a4c2a0b213be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `d7c5d4ad0315` · [字段定义](../../DATASET.md)*

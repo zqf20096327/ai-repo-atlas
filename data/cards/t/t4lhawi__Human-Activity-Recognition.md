@@ -1,6 +1,6 @@
 # t4lhawi/Human-Activity-Recognition
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/t4lhawi/Human-Activity-Recognition) · 个人维护
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/t4lhawi/Human-Activity-Recognition) · 个人维护
 
 **KNN 识别智能手机传感器六类人体活动的教学项目**
 
@@ -39,6 +39,18 @@
 
 > L20: This project builds a supervised classifier that recognizes six everyday activities from accelerometer and gyroscop
 > L79: |6|Hyperparameter optimization|`GridSearchCV` with 5-fold cross-validation **grouped by volunteer** (`GroupKFold`) 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "t4lhawi/Human-Activity-Recognition 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

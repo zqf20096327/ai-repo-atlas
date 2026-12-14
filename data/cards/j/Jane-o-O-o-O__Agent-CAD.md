@@ -1,6 +1,6 @@
 # Jane-o-O-o-O/Agent-CAD
 
-⭐ 15 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Jane-o-O-o-O/Agent-CAD) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jane-o-O-o-O/Agent-CAD) · 个人维护 · 中文 README
 
 **把机械设计需求转成参数化3D实体与可编辑2D工程图的 AI CAD agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jane-o-O-o-O/Agent-CAD 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-10", "2026-12-14"]
     y-axis "stars" 10 --> 16
     line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-14 11 → 2026-12-13 15（+4）
+2026-11-15 11 → 2026-12-14 15（+4）
 
 
 ---

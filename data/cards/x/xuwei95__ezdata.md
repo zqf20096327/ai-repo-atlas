@@ -1,6 +1,6 @@
 # xuwei95/ezdata
 
-⭐ 295 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/xuwei95/ezdata) · [官网](http://www.ezdata.cloud) · 个人维护 · 中文 README
+⭐ 296 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/xuwei95/ezdata) · [官网](http://www.ezdata.cloud) · 个人维护 · 中文 README
 
 **AI 原生数据平台：数据集成调度 + 每源 RAG 知识库 + Agent 查询分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xuwei95/ezdata 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 293 --> 296
-    line [294, 295, 295]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 293 --> 297
+    line [294, 295, 296]
 ```
 
-2026-11-14 294 → 2026-12-13 295（+1）
+2026-11-15 294 → 2026-12-14 296（+2）
 
 
 ---

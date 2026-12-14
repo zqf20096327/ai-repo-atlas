@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "GasYt/GasChronoDAG 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    title "GasYt/GasChronoDAG 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 22 --> 29
-    line [28, 23]
+    line [28, 23, 23]
 ```
 
-2026-12-10 28 → 2026-12-13 23（-5）
+2026-12-10 28 → 2026-12-14 23（-5）
 
 
 ---

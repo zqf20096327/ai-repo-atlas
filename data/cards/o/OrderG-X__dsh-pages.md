@@ -1,6 +1,6 @@
 # OrderG-X/dsh-pages
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrderG-X/dsh-pages) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：让模型把回答生成可交互网页嵌在对话里**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件：模型调用 `show_page` 工具把回答做
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

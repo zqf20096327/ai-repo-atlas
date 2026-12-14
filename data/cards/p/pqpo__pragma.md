@@ -1,6 +1,6 @@
 # pqpo/pragma
 
-⭐ 235 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pqpo/pragma) · [官网](https://www.pqpo.me/2026/08/16/agent-team-builder-multi-harness-runtime/) · 个人维护 · 中文 README
+⭐ 237 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pqpo/pragma) · [官网](https://www.pqpo.me/2026/08/16/agent-team-builder-multi-harness-runtime/) · 个人维护 · 中文 README
 
 **跨模型跨 harness 的可移植 Agent Team 构建运行平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pqpo/pragma 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 232 --> 236
-    line [233, 234, 235, 234, 235]
+    title "pqpo/pragma 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 232 --> 238
+    line [233, 234, 235, 234, 235, 237]
 ```
 
-2026-11-14 233 → 2026-12-13 235（+2）
+2026-11-15 233 → 2026-12-14 237（+4）
 
 
 ---

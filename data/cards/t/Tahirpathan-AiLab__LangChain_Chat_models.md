@@ -45,12 +45,12 @@ LangChain Crash Course 配套代码仓库，跟随 YouTube 教学视频使用：
 ```mermaid
 xychart-beta
     title "Tahirpathan-AiLab/LangChain_Chat_models 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

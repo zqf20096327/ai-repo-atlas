@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-integrations
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
 **已部署 AI agent 的治理与证据层：策略边界、审批与回执**
 
@@ -47,12 +47,12 @@ Triptych OS (Agent OS) 的开源集成与治理入口：为已有 agent/框架�
 ```mermaid
 xychart-beta
     title "Agoragentic/agoragentic-integrations 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-05", "2026-12-14"]
     y-axis "stars" 43 --> 49
     line [44, 45, 46, 48, 48]
 ```
 
-2026-11-14 44 → 2026-12-13 48（+4）
+2026-11-15 44 → 2026-12-14 48（+4）
 
 
 ---

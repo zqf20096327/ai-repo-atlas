@@ -1,6 +1,6 @@
 # CommitBrief/commitbrief
 
-⭐ 13 · Go · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/CommitBrief/commitbrief) · [官网](https://commitbrief.com) · 组织维护
+⭐ 13 · Go · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/CommitBrief/commitbrief) · [官网](https://commitbrief.com) · 组织维护
 
 **本地 LLM 对 git diff 做 code review 的终端 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CommitBrief/commitbrief 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

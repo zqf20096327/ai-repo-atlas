@@ -1,6 +1,6 @@
 # microsoft/HarnessMinusMinus
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/HarnessMinusMinus) · 组织维护 · 中文 README
+⭐ 121 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/HarnessMinusMinus) · 组织维护 · 中文 README
 
 **优化 agent 执行图以降低 token 消耗的研究框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/HarnessMinusMinus 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 123
-    line [10, 18, 25, 40, 47, 58, 72, 83, 101, 113]
+    title "microsoft/HarnessMinusMinus 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 132
+    line [10, 18, 25, 40, 47, 58, 72, 83, 101, 113, 121]
 ```
 
-2026-12-02 10 → 2026-12-13 113（+103）
+2026-12-02 10 → 2026-12-14 121（+111）
 
 
 ---

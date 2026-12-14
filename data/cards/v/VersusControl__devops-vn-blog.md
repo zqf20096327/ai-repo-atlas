@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VersusControl/devops-vn-blog 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 78 --> 82
-    line [79, 81, 80, 80]
+    title "VersusControl/devops-vn-blog 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 79 --> 82
+    line [81, 80, 80]
 ```
 
-2026-11-14 79 → 2026-12-13 80（+1）
+2026-11-15 81 → 2026-12-14 80（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # S4kur4/Portfolix
 
-⭐ 11 · Swift · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/S4kur4/Portfolix) · 个人维护 · 中文 README
+⭐ 11 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/S4kur4/Portfolix) · 个人维护 · 中文 README
 
 **本地优先的 macOS 持仓记账工具，AI 分析按需启用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "S4kur4/Portfolix 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

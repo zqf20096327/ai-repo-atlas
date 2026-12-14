@@ -1,6 +1,6 @@
 # jiawei686/jev-ultrafast-mcp
 
-⭐ 24 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/jiawei686/jev-ultrafast-mcp) · [官网](https://pypi.org/project/jev-ultrafast-mcp/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/jiawei686/jev-ultrafast-mcp) · [官网](https://pypi.org/project/jev-ultrafast-mcp/) · 个人维护 · 中文 README
 
 **把整个浏览器任务一次性交给服务端决策模型执行的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jiawei686/jev-ultrafast-mcp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 23 --> 26
-    line [25, 24, 24]
+    line [25, 24, 25]
 ```
 
-2026-11-14 25 → 2026-12-13 24（-1）
+2026-11-15 25 → 2026-12-14 25（+0）
 
 
 ---

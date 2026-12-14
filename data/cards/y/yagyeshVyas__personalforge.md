@@ -1,6 +1,6 @@
 # yagyeshVyas/personalforge
 
-⭐ 96 · Python · 推送 2026-03-21 · [GitHub](https://github.com/yagyeshVyas/personalforge) · 个人维护
+⭐ 97 · Python · 推送 2026-03-21 · [GitHub](https://github.com/yagyeshVyas/personalforge) · 个人维护
 
 **无代码离线微调工具：把个人文档训练进 LLM 并导出 GGUF**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yagyeshVyas/personalforge 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 95 --> 97
-    line [96, 96]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 95 --> 98
+    line [96, 97]
 ```
 
-2026-11-14 96 → 2026-12-13 96（+0）
+2026-11-15 96 → 2026-12-14 97（+1）
 
 
 ---

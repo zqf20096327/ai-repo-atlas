@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "estelledc/langchain-langgraph-langsmith-tutorial 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 37 --> 44
-    line [38, 39, 40, 41, 42, 43, 43]
+    title "estelledc/langchain-langgraph-langsmith-tutorial 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43, 43]
 ```
 
-2026-11-14 38 → 2026-12-13 43（+5）
+2026-11-15 39 → 2026-12-14 43（+4）
 
 
 ---

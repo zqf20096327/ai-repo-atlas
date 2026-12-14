@@ -1,6 +1,6 @@
 # surus-lat/benchy
 
-⭐ 12 · Python · 推送 2026-12-11 · [GitHub](https://github.com/surus-lat/benchy) · [官网](https://benchy.lat/) · 个人维护
+⭐ 12 · Python · 推送 2026-12-12 · [GitHub](https://github.com/surus-lat/benchy) · [官网](https://benchy.lat/) · 个人维护
 
 **为 AI 系统创建并运行任务基准的评测引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "surus-lat/benchy 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

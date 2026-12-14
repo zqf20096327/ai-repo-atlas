@@ -1,6 +1,6 @@
 # martin-lechene/laravel-euria
 
-⭐ 10 · PHP · MIT · 推送 2026-11-03 · [GitHub](https://github.com/martin-lechene/laravel-euria) · [官网](https://euria.infomaniak.com/) · 个人维护
+⭐ 10 · PHP · MIT · 推送 2026-12-13 · [GitHub](https://github.com/martin-lechene/laravel-euria) · [官网](https://euria.infomaniak.com/) · 个人维护
 
 **在 Laravel 中接入 Infomaniak Euria AI API 的封装包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "martin-lechene/laravel-euria 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

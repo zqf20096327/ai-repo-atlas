@@ -1,6 +1,6 @@
 # bkd3sign/kleinanzeigen-bot-ui
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/bkd3sign/kleinanzeigen-bot-ui) · 个人维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/bkd3sign/kleinanzeigen-bot-ui) · 个人维护
 
 ** kleinanzeigen-bot 的自托管 Web 管理面板，含 AI 广告生成与自动回复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bkd3sign/kleinanzeigen-bot-ui 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-14 20 → 2026-12-13 21（+1）
+2026-11-15 20 → 2026-12-14 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-mmlab/FoleyCrafter
 
-⭐ 669 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/open-mmlab/FoleyCrafter) · [官网](https://foleycrafter.github.io/) · 组织维护 · 中文 README
+⭐ 670 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/open-mmlab/FoleyCrafter) · [官网](https://foleycrafter.github.io/) · 组织维护 · 中文 README
 
 **为无声视频生成语义相关且同步音效的 video-to-audio 框架**
 
@@ -46,12 +46,12 @@ FoleyCrafter 是视频转音频生成框架，基于扩散模型的文本到音�
 ```mermaid
 xychart-beta
     title "open-mmlab/FoleyCrafter 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 664 --> 670
-    line [665, 666, 667, 668, 669, 669]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 664 --> 671
+    line [665, 666, 667, 668, 669, 670]
 ```
 
-2026-11-14 665 → 2026-12-13 669（+4）
+2026-11-15 665 → 2026-12-14 670（+5）
 
 
 ---

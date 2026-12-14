@@ -2,9 +2,9 @@
 
 ⭐ 951 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
 
-**让编码 agent 构建并运行可复用 AI 方法（.mthds）的运行时**
+**用编码 agent 构建多步 AI 方法，并以 MCP/webapp/API 运行**
 
-Pipelex 提供一种用 MTHDS（开放标准）描述的多步骤确定性 AI 过程：每步显式、输出带类型、可重复运行。用户在编码 agent（Claude Code/Codex/Mistral Vibe）中通过插件让 agent 生成方法，再以 CLI、托管 API、聊天机器人 MCP 连接器、生成的 webapp 或 TypeScript/Python SDK 运行。运行时可托管（无需自备 provider key）或本地自备各 provider key/本地模型。以 Python 包（uv 安装）分发，附 VS Code 扩展做语法高亮与流程图可视化。
+Pipelex 提供 MTHDS 开放标准的 .mthds 方法文件：用自然语言向编码 agent 描述流程，由 Pipelex Code 插件生成链式调用 LLM、OCR、图像生成的确定性多步方法。同一方法可从聊天机器人（Pipelex MCP）、生成的 webapp、TypeScript/Python SDK 或 HTTP API 运行。运行时可托管于 Pipelex API（无需自有 provider key），也可本地运行并接入自选模型供应商。Python 包经 uv 安装，附 CLI（init/doctor/run）与 VS Code 语法高亮扩展。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Pipelex 提供一种用 MTHDS（开放标准）描述的多步骤确定性 AI �
 
 ## 能力要点
 
-- .mthds 开放标准文件声明式定义 AI 方法，支持链式组合与嵌套
-- 跨 provider 模型路由、结构化输出解析与流水线编排
-- 同一方法可经 CLI/托管 API/MCP/webapp/SDK 多种目标运行
-- 提供 Claude Code/Codex/Vibe 插件与 .mthds 编辑器扩展
+- .mthds 声明式方法文件，支持跨模型路由、结构化输出解析与流水线编排
+- Pipelex Code 插件适配 Claude Code/Codex/Mistral Vibe，含方法校验 hook 与 design/run/catalog 技能
+- 托管 API 与 Bring Your Own Keys/本地模型（Ollama、vLLM、LM Studio、llama.cpp）三种运行方式
+- 同一方法多执行目标：MCP 连接器、脚手架 webapp、类型化 SDK 调用、POST /v1/start API
 
 ## 适用场景
 
-- 用自然语言让编码 agent 生成发票信息抽取等 AI 流程
-- 把团队的专业流程封装为方法供聊天机器人直接调用
-- 在自有软件中通过 API 或类型化 SDK 调用 AI 方法
-- 用本地模型（无 API key）运行 AI 流程
+- 让编码 agent 搭建发票提取等结构化 AI 流程并反复运行
+- 把团队的方法挂到聊天机器人里直接调用
+- 把 AI 方法以 API 形式接入自己的软件
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L17: Pipelex lets you build AI methods with your coding agent and run them anywhere: as an MCP for chatbots, as a webapp
 > L96: This repository is the Pipelex runtime: the Python package that reads a `.mthds` file and runs it. Install it and r
-> L186: From here, Pipelex handles model routing across providers, structured output parsing, and pipeline orchestration.
+> L177: A method is a reusable, typed AI procedure, written in MTHDS, an open standard, and saved as a `.mthds` file. Each
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Pipelex/pipelex 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13"]
+    title "Pipelex/pipelex 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-14"]
     y-axis "stars" 949 --> 953
-    line [950, 951, 952, 951, 950, 951, 950, 951, 951]
+    line [951, 952, 951, 950, 951, 950, 951, 951]
 ```
 
-2026-11-14 950 → 2026-12-13 951（+1）
+2026-11-15 951 → 2026-12-14 951（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `deec7feadca0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `93403da48b82` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Windows 桌面哈希破解工具：原生 Python/CPU 哈希路径（MD5、SHA �
 
 ```mermaid
 xychart-beta
-    title "serptail/p0-Password-Cracking-Tool 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "serptail/p0-Password-Cracking-Tool 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 17 --> 21
-    line [20, 18]
+    line [20, 18, 18]
 ```
 
-2026-11-14 20 → 2026-12-13 18（-2）
+2026-11-15 20 → 2026-12-14 18（-2）
 
 
 ---

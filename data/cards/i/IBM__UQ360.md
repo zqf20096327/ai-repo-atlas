@@ -1,6 +1,6 @@
 # IBM/UQ360
 
-⭐ 270 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/IBM/UQ360) · [官网](https://uq360.res.ibm.com/) · 组织维护
+⭐ 271 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/IBM/UQ360) · [官网](https://uq360.res.ibm.com/) · 组织维护
 
 **面向数据科学家的机器学习不确定性量化 Python 工具包**
 
@@ -46,12 +46,12 @@ IBM 开源的 Python 工具包，为数据科学从业者与开发者提供机�
 ```mermaid
 xychart-beta
     title "IBM/UQ360 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 269 --> 271
-    line [270, 270]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 269 --> 272
+    line [270, 271]
 ```
 
-2026-11-14 270 → 2026-12-13 270（+0）
+2026-11-15 270 → 2026-12-14 271（+1）
 
 
 ---

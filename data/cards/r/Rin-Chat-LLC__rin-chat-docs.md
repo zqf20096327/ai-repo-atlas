@@ -1,6 +1,6 @@
 # Rin-Chat-LLC/rin-chat-docs
 
-⭐ 3 · 推送 2026-12-10 · [GitHub](https://github.com/Rin-Chat-LLC/rin-chat-docs) · [官网](https://rin.chat) · 组织维护
+⭐ 3 · 推送 2026-12-13 · [GitHub](https://github.com/Rin-Chat-LLC/rin-chat-docs) · [官网](https://rin.chat) · 组织维护
 
 **AI 角色扮演桌面应用 Rin Chat 的文档仓库与 issue 提交入口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rin-Chat-LLC/rin-chat-docs 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 3（+0）
 
 
 ---

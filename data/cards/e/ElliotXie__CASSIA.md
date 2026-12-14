@@ -1,6 +1,6 @@
 # ElliotXie/CASSIA
 
-⭐ 112 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护 · 中文 README
+⭐ 112 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护 · 中文 README
 
 **多智能体 LLM 单细胞细胞类型注释框架，供生信研究者使用**
 
@@ -46,12 +46,12 @@ CASSIA 用多智能体大语言模型对单细胞 RNA 测序数据做细胞类�
 ```mermaid
 xychart-beta
     title "ElliotXie/CASSIA 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-12", "2026-12-14"]
     y-axis "stars" 109 --> 113
     line [110, 111, 112, 112]
 ```
 
-2026-11-14 110 → 2026-12-13 112（+2）
+2026-11-15 110 → 2026-12-14 112（+2）
 
 
 ---

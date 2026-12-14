@@ -1,6 +1,6 @@
 # SaschaHeyer/model-bunker
 
-⭐ 49 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SaschaHeyer/model-bunker) · [官网](https://saschaheyer.com/log/vault-offline-open-weight-models) · 个人维护
+⭐ 62 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SaschaHeyer/model-bunker) · [官网](https://saschaheyer.com/log/vault-offline-open-weight-models) · 个人维护
 
 **按硬件分档归档开源权重模型与离线工具链的备份脚本集**
 
@@ -40,6 +40,18 @@
 > L20: Model Bunker gives you everything needed to lock in a self-contained, cryptographically verified, air-gap-ready loc
 > L24: - **One sync script (`vault-backup.sh`)**: pulls weights, vision projectors (`mmproj`), Whisper v3-turbo ASR, `nomi
 > L26: - **Agent skill (`skills/model-bunker`)**: let Claude Code, Antigravity, Codex, or Cursor inspect your rig and buil
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SaschaHeyer/model-bunker 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 48 --> 63
+    line [49, 62]
+```
+
+2026-12-13 49 → 2026-12-14 62（+13）
 
 
 ---

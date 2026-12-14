@@ -1,6 +1,6 @@
 # sahinmola5-rgb/coregold-vcc-terminal
 
-⭐ 130 · 推送 2026-10-31 · [GitHub](https://github.com/sahinmola5-rgb/coregold-vcc-terminal) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 128 · 推送 2026-10-31 · [GitHub](https://github.com/sahinmola5-rgb/coregold-vcc-terminal) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **海外软件/AI 订阅用的虚拟信用卡开卡服务推广页**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sahinmola5-rgb/coregold-vcc-terminal 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 83 --> 137
-    line [90, 87, 88, 94, 119, 120, 122, 128, 133, 130, 130]
+    line [90, 87, 88, 94, 119, 120, 122, 128, 133, 130, 128]
 ```
 
-2026-11-14 90 → 2026-12-13 130（+40）
+2026-11-15 90 → 2026-12-14 128（+38）
 
 
 ---

@@ -1,6 +1,6 @@
 # QianJinGuo/wiki-book
 
-⭐ 18 · Mermaid · MIT · 推送 2026-12-02 · [GitHub](https://github.com/QianJinGuo/wiki-book) · [官网](https://jinguo.tech) · 个人维护 · 中文 README
+⭐ 18 · Mermaid · MIT · 推送 2026-12-12 · [GitHub](https://github.com/QianJinGuo/wiki-book) · [官网](https://jinguo.tech) · 个人维护 · 中文 README
 
 **开源 AI 工程书籍：从 LLM 基础到生产级 Agent 的学习路径**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QianJinGuo/wiki-book 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 18, 18]
+    title "QianJinGuo/wiki-book 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 15 --> 19
+    line [16, 18, 18]
 ```
 
-2026-11-14 15 → 2026-12-13 18（+3）
+2026-11-15 16 → 2026-12-14 18（+2）
 
 
 ---

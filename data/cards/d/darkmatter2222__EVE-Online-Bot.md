@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "darkmatter2222/EVE-Online-Bot 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 135 --> 138
-    line [136, 137, 137]
+    title "darkmatter2222/EVE-Online-Bot 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 136 --> 138
+    line [137, 137]
 ```
 
-2026-11-14 136 → 2026-12-13 137（+1）
+2026-11-15 137 → 2026-12-14 137（+0）
 
 
 ---

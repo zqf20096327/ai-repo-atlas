@@ -1,6 +1,6 @@
 # ThomasBirkmaier/ReqSeq
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ThomasBirkmaier/ReqSeq) · [官网](https://thomasbirkmaier.github.io/ReqSeq-web/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发团队与 AI 编码代理的 spec 驱动需求工程工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

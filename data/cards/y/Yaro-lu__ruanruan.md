@@ -1,6 +1,6 @@
 # Yaro-lu/ruanruan
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Yaro-lu/ruanruan) · [官网](https://github.com/Yaro-lu/ruanruan#readme) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Yaro-lu/ruanruan) · [官网](https://github.com/Yaro-lu/ruanruan#readme) · 个人维护 · 中文 README
 
 **微信上的长期拟人人物 Agent：连续人格、动态生活与独立审稿**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yaro-lu/ruanruan 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13"]
+    title "Yaro-lu/ruanruan 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-30 3 → 2026-12-13 5（+2）
+2026-11-30 3 → 2026-12-14 5（+2）
 
 
 ---

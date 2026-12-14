@@ -1,6 +1,6 @@
 # xRiskLab/xBooster
 
-⭐ 58 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/xRiskLab/xBooster) · 组织维护
+⭐ 58 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xRiskLab/xBooster) · 组织维护
 
 **信用评分场景的评分卡构建库，将梯度提升树转为可解释评分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xRiskLab/xBooster 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-14 58 → 2026-12-13 58（+0）
+2026-11-15 58 → 2026-12-14 58（+0）
 
 
 ---

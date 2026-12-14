@@ -45,12 +45,12 @@ EMNLP25 论文 VisualWebInstruct 的官方仓库：以 3 万张种子图像出�
 ```mermaid
 xychart-beta
     title "TIGER-AI-Lab/VisualWebInstruct 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-14 39 → 2026-12-13 39（+0）
+2026-11-15 39 → 2026-12-14 39（+0）
 
 
 ---

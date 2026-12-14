@@ -1,6 +1,6 @@
 # aws-samples/sample-amazon-bedrock-for-beginners
 
-⭐ 69 · Python · MIT-0 · 推送 2026-07-15 · [GitHub](https://github.com/aws-samples/sample-amazon-bedrock-for-beginners) · 组织维护
+⭐ 71 · Python · MIT-0 · 推送 2026-07-15 · [GitHub](https://github.com/aws-samples/sample-amazon-bedrock-for-beginners) · 组织维护
 
 **Amazon Bedrock 入门教程代码集：从首个 API 调用到构建 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aws-samples/sample-amazon-bedrock-for-beginners 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 61 --> 70
-    line [62, 63, 65, 66, 67, 68, 69, 69]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 61 --> 72
+    line [62, 63, 65, 66, 67, 68, 69, 71]
 ```
 
-2026-11-14 62 → 2026-12-13 69（+7）
+2026-11-15 62 → 2026-12-14 71（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # MaestroAI-Company/opera
 
-⭐ 61 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/MaestroAI-Company/opera) · [官网](https://maestroai.company/opera/) · 组织维护
+⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/MaestroAI-Company/opera) · [官网](https://maestroai.company/opera/) · 组织维护
 
 **隐私优先的多端本地 AI 助手，模型跑在自有设备上**
 
@@ -44,13 +44,13 @@ Maestro Opera 是一款覆盖 Android、iOS、Windows、macOS、Linux 和 Web �
 
 ```mermaid
 xychart-beta
-    title "MaestroAI-Company/opera 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 6 --> 66
-    line [11, 12, 13, 14, 24, 32, 34, 47, 48, 51, 53, 57, 58, 61]
+    title "MaestroAI-Company/opera 星数(近 15 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 68
+    line [11, 12, 13, 14, 24, 32, 34, 47, 48, 51, 53, 57, 58, 61, 63]
 ```
 
-2026-11-14 11 → 2026-12-13 61（+50）
+2026-11-15 11 → 2026-12-14 63（+52）
 
 
 ---

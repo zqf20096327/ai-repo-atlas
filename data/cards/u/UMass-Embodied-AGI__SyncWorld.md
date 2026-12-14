@@ -45,13 +45,13 @@ NeurIPS 2026 论文 SyncWorld 的训练与评测代码，源自 NVIDIA Cosmos-Fr
 
 ```mermaid
 xychart-beta
-    title "UMass-Embodied-AGI/SyncWorld 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    title "UMass-Embodied-AGI/SyncWorld 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 25 --> 31
-    line [26, 29, 30]
+    line [26, 29, 30, 30]
 ```
 
-2026-11-14 26 → 2026-12-13 30（+4）
+2026-11-15 26 → 2026-12-14 30（+4）
 
 
 ---

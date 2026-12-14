@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jhkchan/translategemma-cli 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "jhkchan/translategemma-cli 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 20 --> 23
-    line [22, 21]
+    line [22, 21, 21]
 ```
 
-2026-11-14 22 → 2026-12-13 21（-1）
+2026-11-15 22 → 2026-12-14 21（-1）
 
 
 ---

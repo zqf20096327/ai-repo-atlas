@@ -1,6 +1,6 @@
 # River-Zhang/cvi-base-harness
 
-⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/River-Zhang/cvi-base-harness) · [官网](https://river-zhang.github.io/code-native-visual-intelligence/) · 组织维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/River-Zhang/cvi-base-harness) · [官网](https://river-zhang.github.io/code-native-visual-intelligence/) · 组织维护 · 中文 README
 
 **评测多模态模型能否写程序正确绘制视觉预测的基准框架**
 
@@ -40,6 +40,18 @@
 > L12: Can a multimodal language model write a program that draws a correct visual prediction? In the base harness, the mo
 > L60: CVI-Bench covers four segmentation tasks, optical flow, depth, surface normals, image editing and text-to-image gen
 > L79: ## 3. Reproduce the paper’s base-model leaderboard
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "River-Zhang/cvi-base-harness 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-13 5 → 2026-12-14 6（+1）
 
 
 ---

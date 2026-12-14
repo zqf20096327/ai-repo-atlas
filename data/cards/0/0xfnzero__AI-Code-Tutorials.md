@@ -1,6 +1,6 @@
 # 0xfnzero/AI-Code-Tutorials
 
-⭐ 81 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/0xfnzero/AI-Code-Tutorials) · [官网](https://fnzero.dev) · 个人维护 · 中文 README
+⭐ 82 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/0xfnzero/AI-Code-Tutorials) · [官网](https://fnzero.dev) · 个人维护 · 中文 README
 
 **中英双语 AI 辅助编程教程集：覆盖 Claude Code 与 Codex**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xfnzero/AI-Code-Tutorials 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-11-14 81 → 2026-12-13 81（+0）
+2026-11-15 81 → 2026-12-14 82（+1）
 
 
 ---

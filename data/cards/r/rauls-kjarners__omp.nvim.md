@@ -1,6 +1,6 @@
 # rauls-kjarners/omp.nvim
 
-⭐ 28 · Lua · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rauls-kjarners/omp.nvim) · 个人维护
+⭐ 28 · Lua · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rauls-kjarners/omp.nvim) · 个人维护
 
 **Neovim 与 OMP 编码代理的上下文桥接插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rauls-kjarners/omp.nvim 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-30", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-30", "2026-12-14"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-11-14 26 → 2026-12-13 28（+2）
+2026-11-15 26 → 2026-12-14 28（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ymguo21/paperglean
 
-⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ymguo21/paperglean) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ymguo21/paperglean) · 个人维护
 
 **给编码 agent 的每日论文筛选与研究信息流工具**
 
@@ -45,12 +45,12 @@ PaperGlean 每日从用户选定的 arXiv 分类与会议/期刊来源收集新�
 ```mermaid
 xychart-beta
     title "ymguo21/paperglean 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-02 3 → 2026-12-13 5（+2）
+2026-12-02 3 → 2026-12-14 5（+2）
 
 
 ---

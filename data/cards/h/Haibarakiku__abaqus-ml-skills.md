@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Haibarakiku/abaqus-ml-skills 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    title "Haibarakiku/abaqus-ml-skills 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-13", "2026-12-14"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-14 11 → 2026-12-13 13（+2）
+2026-11-15 11 → 2026-12-14 13（+2）
 
 
 ---

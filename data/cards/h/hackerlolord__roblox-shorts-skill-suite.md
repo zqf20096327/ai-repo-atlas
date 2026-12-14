@@ -1,6 +1,6 @@
 # hackerlolord/roblox-shorts-skill-suite
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hackerlolord/roblox-shorts-skill-suite) · [官网](https://youtube.com/@mylisaai?si=u9jj41ZBSL_o_hi7) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hackerlolord/roblox-shorts-skill-suite) · [官网](https://youtube.com/@mylisaai?si=u9jj41ZBSL_o_hi7) · 个人维护
 
 **给 AI agent 的一句话生成 9:16 Roblox 风格短片的技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hackerlolord/roblox-shorts-skill-suite 星数(近 10 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 39
-    line [3, 5, 8, 9, 11, 13, 15, 27, 33, 36]
+    title "hackerlolord/roblox-shorts-skill-suite 星数(近 11 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 44
+    line [3, 5, 8, 9, 11, 13, 15, 27, 33, 36, 41]
 ```
 
-2026-11-29 3 → 2026-12-13 36（+33）
+2026-11-29 3 → 2026-12-14 41（+38）
 
 
 ---

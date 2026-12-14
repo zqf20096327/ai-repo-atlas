@@ -1,6 +1,6 @@
 # zeikar/charivo
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
 
 **给开发者构建可对话 Live2D AI 角色的模块化 TypeScript 框架**
 
@@ -46,12 +46,12 @@ Charivo 将 Live2D 角色拆分为 body（core 的 perform/react/interrupt 与�
 ```mermaid
 xychart-beta
     title "zeikar/charivo 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-06", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-06", "2026-12-09", "2026-12-14"]
     y-axis "stars" 27 --> 32
     line [28, 29, 30, 31, 31]
 ```
 
-2026-11-14 28 → 2026-12-13 31（+3）
+2026-11-15 28 → 2026-12-14 31（+3）
 
 
 ---

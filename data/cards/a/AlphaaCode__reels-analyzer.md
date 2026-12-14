@@ -1,6 +1,6 @@
 # AlphaaCode/reels-analyzer
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AlphaaCode/reels-analyzer) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AlphaaCode/reels-analyzer) · 个人维护
 
 **本地短视频传播度分析工具：ffmpeg 实测信号加自选 AI 模型评分**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AlphaaCode/reels-analyzer 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-15", "2026-12-05", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-14 4 → 2026-12-13 6（+2）
+2026-11-15 4 → 2026-12-14 7（+3）
 
 
 ---

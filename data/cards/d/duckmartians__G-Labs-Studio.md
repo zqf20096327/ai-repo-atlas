@@ -1,6 +1,6 @@
 # duckmartians/G-Labs-Studio
 
-⭐ 32 · 推送 2026-12-11 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 个人维护
+⭐ 35 · 推送 2026-12-13 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 个人维护
 
 **桌面应用：用自有账号批量生成多平台 AI 图像与视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "duckmartians/G-Labs-Studio 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-13"]
-    y-axis "stars" 25 --> 33
-    line [26, 32]
+    title "duckmartians/G-Labs-Studio 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 25 --> 36
+    line [26, 32, 35]
 ```
 
-2026-12-06 26 → 2026-12-13 32（+6）
+2026-12-06 26 → 2026-12-14 35（+9）
 
 
 ---

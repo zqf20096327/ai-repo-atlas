@@ -1,6 +1,6 @@
 # shafisma/StudyWise
 
-⭐ 50 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/shafisma/StudyWise) · [官网](https://study-wise-orcin.vercel.app) · 个人维护
+⭐ 51 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/shafisma/StudyWise) · [官网](https://study-wise-orcin.vercel.app) · 个人维护
 
 **面向学生的学习助手：把文本/PDF/视频转成笔记、闪卡与测验**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shafisma/StudyWise 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "shafisma/StudyWise 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 49 --> 53
-    line [52, 50]
+    line [52, 50, 51]
 ```
 
-2026-11-14 52 → 2026-12-13 50（-2）
+2026-11-15 52 → 2026-12-14 51（-1）
 
 
 ---

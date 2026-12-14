@@ -1,6 +1,6 @@
 # croutoncreations/redline
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 组织维护
 
 **为订阅用户排队调度 agent 任务，用完将过期的配额**
 
@@ -46,12 +46,12 @@ Redline 是一个 macOS 菜单栏应用与 CLI/headless 服务，监控 Codex �
 ```mermaid
 xychart-beta
     title "croutoncreations/redline 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 23 --> 34
-    line [24, 27, 28, 29, 30, 31, 32, 33]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-14 24 → 2026-12-13 33（+9）
+2026-11-15 27 → 2026-12-14 33（+6）
 
 
 ---

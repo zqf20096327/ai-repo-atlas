@@ -1,6 +1,6 @@
 # feritzcan2/AutoJob
 
-⭐ 17 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/feritzcan2/AutoJob) · [官网](https://feritzcan2.github.io/AutoJob/) · 个人维护
+⭐ 17 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/feritzcan2/AutoJob) · [官网](https://feritzcan2.github.io/AutoJob/) · 个人维护
 
 **求职者桌面应用：抓取职位、评分匹配并自动投递**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "feritzcan2/AutoJob 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14"]
     y-axis "stars" 12 --> 18
     line [13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-14 13 → 2026-12-13 17（+4）
+2026-11-15 13 → 2026-12-14 17（+4）
 
 
 ---

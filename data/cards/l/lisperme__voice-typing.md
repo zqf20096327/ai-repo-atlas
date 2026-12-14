@@ -1,6 +1,6 @@
 # lisperme/voice-typing
 
-⭐ 12 · 推送 2026-11-13 · [GitHub](https://github.com/lisperme/voice-typing) · [官网](https://lisper.me) · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-11-13 · [GitHub](https://github.com/lisperme/voice-typing) · [官网](https://lisper.me) · 组织维护 · 中文 README
 
 **Windows 语音输入应用：按热键说话转文字，BYOK 自带 API key**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lisperme/voice-typing 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 7 --> 13
-    line [8, 12]
+    title "lisperme/voice-typing 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 7 --> 16
+    line [8, 12, 15]
 ```
 
-2026-12-12 8 → 2026-12-13 12（+4）
+2026-12-12 8 → 2026-12-14 15（+7）
 
 
 ---

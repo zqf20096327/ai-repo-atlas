@@ -44,12 +44,12 @@ Home Assistant 自定义组件（custom component），将 HuggingChat 接入 Ho
 ```mermaid
 xychart-beta
     title "PhoenixR49/hass-huggingchat-conversation 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-14 16 → 2026-12-13 16（+0）
+2026-11-15 16 → 2026-12-14 16（+0）
 
 
 ---

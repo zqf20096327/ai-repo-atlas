@@ -1,6 +1,6 @@
 # matinaghaei/awesome-latent-refinement
 
-⭐ 12 · CC0-1.0 · 推送 2026-05-11 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
 **隐空间迭代精炼（latent refinement）研究论文策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matinaghaei/awesome-latent-refinement 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

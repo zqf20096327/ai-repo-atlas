@@ -1,6 +1,6 @@
 # JustVugg/anybridge
 
-⭐ 32 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/JustVugg/anybridge) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/JustVugg/anybridge) · 个人维护
 
 **把任意网站变成 MCP 工具供 AI agent 调用的桥接器**
 
@@ -45,13 +45,13 @@ Python 实现的 MCP 桥接工具：在真实浏览器中打开网站，捕获�
 
 ```mermaid
 xychart-beta
-    title "JustVugg/anybridge 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 26 --> 33
-    line [27, 28, 29, 30, 31, 32, 32]
+    title "JustVugg/anybridge 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 32, 33]
 ```
 
-2026-11-14 27 → 2026-12-13 32（+5）
+2026-11-15 28 → 2026-12-14 33（+5）
 
 
 ---

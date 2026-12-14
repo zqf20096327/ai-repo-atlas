@@ -1,6 +1,6 @@
 # thinakaranmanokaran/opencode_prompt_enhancer
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/thinakaranmanokaran/opencode_prompt_enhancer) · [官网](https://thinakaranmanokaran.github.io/opencode_prompt_enhancer/) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/thinakaranmanokaran/opencode_prompt_enhancer) · [官网](https://thinakaranmanokaran.github.io/opencode_prompt_enhancer/) · 个人维护
 
 **OpenCode 的 /enhance 插件：把草稿改写为更精确的提示词**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thinakaranmanokaran/opencode_prompt_enhancer 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "thinakaranmanokaran/opencode_prompt_enhancer 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-12 5 → 2026-12-13 6（+1）
+2026-12-12 5 → 2026-12-14 7（+2）
 
 
 ---

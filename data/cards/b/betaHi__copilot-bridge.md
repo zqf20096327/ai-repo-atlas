@@ -1,6 +1,6 @@
 # betaHi/copilot-bridge
 
-⭐ 46 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/betaHi/copilot-bridge) · [官网](https://betahi.github.io/copilot-bridge/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/betaHi/copilot-bridge) · [官网](https://betahi.github.io/copilot-bridge/) · 个人维护
 
 **把 GitHub Copilot 转为本地 OpenAI/Anthropic 兼容 API 的桥接服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "betaHi/copilot-bridge 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 44 --> 47
+    line [46, 45]
 ```
 
-2026-11-14 46 → 2026-12-13 46（+0）
+2026-11-15 46 → 2026-12-14 45（-1）
 
 
 ---

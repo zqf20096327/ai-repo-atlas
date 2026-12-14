@@ -41,6 +41,18 @@ Hostinger 官方的 Model Context Protocol 服务器，将 Hostinger API 的 503
 > L98: - `hostinger-api-mcp` — unified server over every operation (503 total)
 > L205: This server implements the Model Context Protocol (MCP) and can be used with any MCP-compatible consumer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hostinger/mcp 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
+```
+
+2026-12-13 182 → 2026-12-14 182（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ab6083f61d99` · [字段定义](../../DATASET.md)*

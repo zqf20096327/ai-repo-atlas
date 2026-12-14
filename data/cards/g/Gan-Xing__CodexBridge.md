@@ -1,6 +1,6 @@
 # Gan-Xing/CodexBridge
 
-⭐ 476 · TypeScript · 推送 2026-06-24 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
+⭐ 476 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
 
 **把微信聊天接入共享 Codex 引擎的桥接网关**
 
@@ -45,13 +45,13 @@ TypeScript 实现的网关，将微信等聊天平台作为适配器连接到宿
 
 ```mermaid
 xychart-beta
-    title "Gan-Xing/CodexBridge 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 466 --> 477
-    line [467, 468, 469, 470, 471, 472, 474, 475, 476, 476]
+    title "Gan-Xing/CodexBridge 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 467 --> 477
+    line [468, 469, 470, 471, 472, 474, 475, 476, 476]
 ```
 
-2026-11-14 467 → 2026-12-13 476（+9）
+2026-11-15 468 → 2026-12-14 476（+8）
 
 
 ---

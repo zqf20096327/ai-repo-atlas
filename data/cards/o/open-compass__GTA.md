@@ -1,6 +1,6 @@
 # open-compass/GTA
 
-⭐ 154 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/open-compass/GTA) · 组织维护
+⭐ 155 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/open-compass/GTA) · 组织维护
 
 **通用工具 Agent 的基准数据集与评测套件（GTA/GTA-2）**
 
@@ -44,13 +44,13 @@ GTA 项目提供通用工具 Agent 的评测数据集与评测代码：GTA-Atomi
 
 ```mermaid
 xychart-beta
-    title "open-compass/GTA 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13"]
+    title "open-compass/GTA 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 152 --> 156
-    line [153, 154, 153, 154, 155, 154]
+    line [153, 154, 153, 154, 155, 154, 155]
 ```
 
-2026-11-14 153 → 2026-12-13 154（+1）
+2026-11-15 153 → 2026-12-14 155（+2）
 
 
 ---

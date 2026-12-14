@@ -1,10 +1,10 @@
 # AashishH15/Lexicon
 
-⭐ 245 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AashishH15/Lexicon) · [官网](https://lexicon-writer.pages.dev/) · 个人维护
+⭐ 246 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AashishH15/Lexicon) · [官网](https://lexicon-writer.pages.dev/) · 个人维护
 
-**离线优先的本地写作助手：校对、改写与语气调整全在本机**
+**本地优先的离线写作编辑器：本地处理校对、改写与语气**
 
-面向写作者的本地优先富文本编辑器（React/TipTap + FastAPI + Tauri）：提供基于 LanguageTool 的本地语法拼写校对、语气检测与可读性评分；下载内置模型（约 0.8/1.4 GB，llama.cpp 后端）后可本地改写、精简、九种语气调整、摘要与表格转换，也可改用本机已运行的 Ollama 服务。支持 .txt/.md/.html 导入与 HTML/文本/Markdown/PDF 导出；不联网、无账户，模型下载仅首次连接 Hugging Face。提供 Windows/macOS/Linux 安装包；源码运行需 Python、Node.js 与 Java。构建未签名，Windows/macOS 可能触发系统拦截提示。
+一款无干扰富文本编辑器，提供行内校对（LanguageTool 引擎）、本地 AI 改写/语气/摘要工具、建议审查面板、LaTeX 数学、导入导出（DOCX/PDF/EPUB 等）。默认在本地处理文本，不需账号或云端服务。Windows/macOS/Linux 提供安装包；AI 功能需下载约 0.8–1.4 GB 的本地模型，或改用已配置的 Ollama/LM Studio 服务器；不下载模型时编辑与校对功能仍可用。从源码运行需 Python 3、Node.js 与 Java 17+。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LanguageTool 本地语法校对，无需 AI 模型即可使用
-- 内置 llama.cpp 后端运行本地模型，提供改写/语气/摘要等 AI 工具
-- 可改用本机已有 Ollama 服务作为 AI 后端
-- 跨平台安装包（Windows 三架构/macOS 双架构/Linux deb 与 AppImage），数据不出本机
+- 本地 LanguageTool 校对，带行内语法拼写标记与建议卡
+- 本地模型驱动的改写、10 种语气工具与摘要/表格等文档变换
+- 支持接入现有 Ollama 或 LM Studio 服务器（默认 localhost:1234）
+- 导入 docx/txt/md/html，导出 HTML/文本/Markdown/PDF/EPUB/DOCX
 
 ## 适用场景
 
-- 想在不联网、不上传文稿的前提下完成写作与校对
-- 对草稿做改写、语气调整和摘要等本地 AI 处理
-- 导出干净排版的 PDF/Markdown/HTML 稿件
+- 在完全离线环境下校对和润色文稿
+- 对草稿做语气改写、摘要与要点提取而不上传文本
+- 把 Markdown/HTML 稿件导出为 PDF 或 EPUB
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L27: Lexicon is a distraction-free rich-text editor with inline proofreading,
-> L97: The editor and proofreading tools work without downloading an AI model. The AI
+> L25: Lexicon is a distraction-free rich-text editor with inline proofreading,
+> L109: The editor and proofreading tools work without downloading an AI model. The AI
+> L160: On supported builds, local AI transforms run through the included llama.cpp
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AashishH15/Lexicon 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 223 --> 247
-    line [225, 226, 227, 228, 230, 231, 234, 240, 243, 244, 245]
+    title "AashishH15/Lexicon 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 223 --> 248
+    line [225, 226, 227, 228, 230, 231, 234, 240, 243, 244, 245, 246]
 ```
 
-2026-11-14 225 → 2026-12-13 245（+20）
+2026-11-15 225 → 2026-12-14 246（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `cb4d408f30ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `8cd1763147e6` · [字段定义](../../DATASET.md)*

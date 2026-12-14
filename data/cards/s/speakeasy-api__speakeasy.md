@@ -1,6 +1,6 @@
 # speakeasy-api/speakeasy
 
-⭐ 462 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/speakeasy-api/speakeasy) · [官网](https://speakeasy.com) · 组织维护
+⭐ 463 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/speakeasy-api/speakeasy) · [官网](https://speakeasy.com) · 组织维护
 
 **面向 API 团队的 OpenAPI 工具链：生成多语言 SDK 与 Terraform Provider**
 
@@ -45,12 +45,12 @@ Speakeasy 提供以 OpenAPI 3.X 为输入的开发工具链：生成 10 种语�
 ```mermaid
 xychart-beta
     title "speakeasy-api/speakeasy 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-14"]
     y-axis "stars" 459 --> 464
-    line [461, 460, 461, 462, 463, 462, 463, 462, 462]
+    line [461, 460, 461, 462, 463, 462, 463, 462, 463]
 ```
 
-2026-11-14 461 → 2026-12-13 462（+1）
+2026-11-15 461 → 2026-12-14 463（+2）
 
 
 ---

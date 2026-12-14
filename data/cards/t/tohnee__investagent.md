@@ -46,12 +46,12 @@ Python 编写的开源投研 Agent，将五个开源研究框架（Serenity 产�
 ```mermaid
 xychart-beta
     title "tohnee/investagent 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

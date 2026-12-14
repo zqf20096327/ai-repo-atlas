@@ -1,6 +1,6 @@
 # Devinterview-io/llms-interview-questions
 
-⭐ 1,087 · 推送 2026-02-17 · [GitHub](https://github.com/Devinterview-io/llms-interview-questions) · 组织维护
+⭐ 1,088 · 推送 2026-02-17 · [GitHub](https://github.com/Devinterview-io/llms-interview-questions) · 组织维护
 
 **面向求职者的 LLM 机器学习面试题与答案合集（63 题）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/llms-interview-questions 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 1083 --> 1088
-    line [1084, 1085, 1087, 1086, 1087, 1086, 1087]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1084 --> 1089
+    line [1085, 1087, 1086, 1087, 1086, 1087, 1088]
 ```
 
-2026-11-14 1,084 → 2026-12-13 1,087（+3）
+2026-11-15 1,085 → 2026-12-14 1,088（+3）
 
 
 ---

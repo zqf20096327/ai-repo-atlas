@@ -1,6 +1,6 @@
 # bingooyong/repo-wiki-agent
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bingooyong/repo-wiki-agent) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/bingooyong/repo-wiki-agent) · 个人维护 · 中文 README
 
 **为任意代码仓库生成结构化 Wiki 文档的本地优先 Python CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bingooyong/repo-wiki-agent 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-27", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-27", "2026-12-14"]
     y-axis "stars" 14 --> 18
     line [17, 16, 15, 15]
 ```
 
-2026-11-14 17 → 2026-12-13 15（-2）
+2026-11-15 17 → 2026-12-14 15（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sno-ai/llmix
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sno-ai/llmix) · [官网](https://github.com/sno-ai/llmix) · 组织维护
+⭐ 129 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/sno-ai/llmix) · [官网](https://github.com/sno-ai/llmix) · 组织维护
 
 **给 AI agent 开发者的 LLM 调用治理层：缓存/重试/密钥池/热切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sno-ai/llmix 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 127 --> 130
     line [128, 129, 129]
 ```
 
-2026-11-14 128 → 2026-12-13 129（+1）
+2026-11-15 128 → 2026-12-14 129（+1）
 
 
 ---

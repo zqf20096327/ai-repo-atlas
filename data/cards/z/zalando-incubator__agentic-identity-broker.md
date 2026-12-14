@@ -1,6 +1,6 @@
 # zalando-incubator/agentic-identity-broker
 
-⭐ 85 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zalando-incubator/agentic-identity-broker) · [官网](https://agenticidentitybroker.dev) · 组织维护
+⭐ 85 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zalando-incubator/agentic-identity-broker) · [官网](https://agenticidentitybroker.dev) · 组织维护
 
 **为 AI agent 提供委托授权与同意管理的身份代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zalando-incubator/agentic-identity-broker 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14"]
     y-axis "stars" 78 --> 87
     line [79, 80, 81, 82, 83, 85, 86, 85, 85]
 ```
 
-2026-11-14 79 → 2026-12-13 85（+6）
+2026-11-15 79 → 2026-12-14 85（+6）
 
 
 ---

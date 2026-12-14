@@ -1,6 +1,6 @@
 # tinyfish-io/agentql-mcp
 
-⭐ 185 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tinyfish-io/agentql-mcp) · [官网](https://docs.agentql.com/integrations/mcp) · 组织维护
+⭐ 186 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tinyfish-io/agentql-mcp) · [官网](https://docs.agentql.com/integrations/mcp) · 组织维护
 
 **让 MCP 客户端调用 AgentQL 提取网页结构化数据的服务器**
 
@@ -45,12 +45,12 @@ AgentQL 官方的 Model Context Protocol 服务器，向支持 MCP 的客户端�
 ```mermaid
 xychart-beta
     title "tinyfish-io/agentql-mcp 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 182 --> 186
-    line [183, 184, 183, 184, 185, 185]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 182 --> 187
+    line [183, 184, 183, 184, 185, 186]
 ```
 
-2026-11-14 183 → 2026-12-13 185（+2）
+2026-11-15 183 → 2026-12-14 186（+3）
 
 
 ---

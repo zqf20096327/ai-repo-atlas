@@ -1,6 +1,6 @@
 # freehul/sgme
 
-⭐ 21 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/freehul/sgme) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/freehul/sgme) · 个人维护 · 中文 README
 
 **给 AI 助手提供跨会话共享长期记忆的自托管记忆引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "freehul/sgme 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-13"]
+    title "freehul/sgme 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-14"]
     y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21]
+    line [17, 18, 19, 20, 21, 20]
 ```
 
-2026-11-14 17 → 2026-12-13 21（+4）
+2026-11-15 17 → 2026-12-14 20（+3）
 
 
 ---

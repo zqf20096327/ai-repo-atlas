@@ -1,6 +1,6 @@
 # blueokanna/ESP32-ChatGLM
 
-⭐ 33 · C++ · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/blueokanna/ESP32-ChatGLM) · 个人维护 · 中文 README
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/blueokanna/ESP32-ChatGLM) · 个人维护 · 中文 README
 
 **把 ESP32-S3 变成网页聊天设备，经智谱 API 与 GLM 对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blueokanna/ESP32-ChatGLM 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 30 --> 34
-    line [31, 33, 33]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 30 --> 35
+    line [31, 33, 34]
 ```
 
-2026-12-03 31 → 2026-12-13 33（+2）
+2026-12-03 31 → 2026-12-14 34（+3）
 
 
 ---

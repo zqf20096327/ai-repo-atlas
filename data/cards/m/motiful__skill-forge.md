@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "motiful/skill-forge 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 46 --> 49
-    line [48, 47, 47]
+    title "motiful/skill-forge 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-11-14 48 → 2026-12-13 47（-1）
+2026-11-15 47 → 2026-12-14 47（+0）
 
 
 ---

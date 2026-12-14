@@ -1,6 +1,6 @@
 # FurkanGozukara/Stable-Diffusion
 
-⭐ 2,795 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
+⭐ 2,797 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
 
 **生成式 AI 教学视频清单：覆盖 SD/FLUX 训练与部署教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FurkanGozukara/Stable-Diffusion 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 2783 --> 2796
-    line [2785, 2784, 2785, 2788, 2787, 2785, 2786, 2787, 2788, 2790, 2791, 2793, 2795, 2795]
+    title "FurkanGozukara/Stable-Diffusion 星数(近 13 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 2783 --> 2798
+    line [2784, 2785, 2788, 2787, 2785, 2786, 2787, 2788, 2790, 2791, 2793, 2795, 2797]
 ```
 
-2026-11-14 2,785 → 2026-12-13 2,795（+10）
+2026-11-15 2,784 → 2026-12-14 2,797（+13）
 
 
 ---

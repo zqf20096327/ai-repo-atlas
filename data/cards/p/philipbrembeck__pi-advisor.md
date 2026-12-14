@@ -1,6 +1,6 @@
 # philipbrembeck/pi-advisor
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
+⭐ 80 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
 
 **给 Pi 编码代理提供第二意见顾问工作流的插件**
 
@@ -45,13 +45,13 @@ pi-advisor-flow 是 Pi Coding Agent 的扩展插件：让一个模型专注执�
 
 ```mermaid
 xychart-beta
-    title "philipbrembeck/pi-advisor 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 65 --> 80
-    line [66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77, 78, 79, 78, 79]
+    title "philipbrembeck/pi-advisor 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 65 --> 81
+    line [66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77, 78, 79, 78, 79, 80]
 ```
 
-2026-11-14 66 → 2026-12-13 79（+13）
+2026-11-15 66 → 2026-12-14 80（+14）
 
 
 ---

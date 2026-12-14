@@ -1,6 +1,6 @@
 # egotv/open-cascade
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/egotv/open-cascade) · [官网](https://huggingface.co/ego-ai/Gemma-4-31b-Persona-Voice) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/egotv/open-cascade) · [官网](https://huggingface.co/ego-ai/Gemma-4-31b-Persona-Voice) · 组织维护
 
 **全本地开源语音对话管线，替代 GPT-Live**
 
@@ -40,6 +40,18 @@
 > L5: LiveKit for the room, NVIDIA Parakeet for speech to text, our Gemma 4 31B fine-tune for replies, and Breeze TTS 2 fo
 > L65: agent.py:  VAD -> turn detector -> speech to text -> the model (/v1/chat/completions) -> text to speech
 > L74: git clone https://github.com/egotv/open-cascade && cd open-cascade && ./up.sh
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "egotv/open-cascade 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 73 --> 97
+    line [75, 95]
+```
+
+2026-12-13 75 → 2026-12-14 95（+20）
 
 
 ---

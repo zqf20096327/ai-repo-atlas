@@ -45,12 +45,12 @@ Flutter 桌面应用（macOS + Windows），以节点画布组织 prompt→图�
 ```mermaid
 xychart-beta
     title "KerroKapple/InkFrame 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 30（+0）
 
 
 ---

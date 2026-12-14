@@ -46,12 +46,12 @@ Go 编写的 CLI 工具 pllama，像 sed/awk 一样用 stdin/stdout：提示词�
 ```mermaid
 xychart-beta
     title "FlorinAndrei/pipe-llama 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

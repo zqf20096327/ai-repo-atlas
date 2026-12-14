@@ -1,6 +1,6 @@
 # huawei-csl/KVarN
 
-⭐ 523 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/huawei-csl/KVarN) · [官网](https://arxiv.org/abs/2606.03458) · 组织维护
+⭐ 525 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/huawei-csl/KVarN) · [官网](https://arxiv.org/abs/2606.03458) · 组织维护
 
 **vLLM 原生 KV-cache 量化后端：免校准提升上下文容量**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huawei-csl/KVarN 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 519 --> 524
-    line [520, 521, 520, 521, 522, 523, 523]
+    title "huawei-csl/KVarN 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 519 --> 526
+    line [521, 520, 521, 522, 523, 525]
 ```
 
-2026-11-14 520 → 2026-12-13 523（+3）
+2026-11-15 521 → 2026-12-14 525（+4）
 
 
 ---

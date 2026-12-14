@@ -1,6 +1,6 @@
 # queelius/ctk
 
-⭐ 27 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/queelius/ctk) · [官网](https://queelius.github.io/ctk/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/queelius/ctk) · [官网](https://queelius.github.io/ctk/) · 个人维护
 
 **多平台 AI 对话记录统一管理 CLI/TUI：导入、搜索、分支、导出与对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "queelius/ctk 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-14 25 → 2026-12-13 27（+2）
+2026-11-15 25 → 2026-12-14 28（+3）
 
 
 ---

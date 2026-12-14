@@ -1,6 +1,6 @@
 # OuterSpacee/free-ai-apis
 
-⭐ 579 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/OuterSpacee/free-ai-apis) · 个人维护
+⭐ 580 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/OuterSpacee/free-ai-apis) · 个人维护
 
 **面向开发者的免费 AI API 策展清单（100+ 条，15 类）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "OuterSpacee/free-ai-apis 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 548 --> 581
-    line [550, 553, 560, 569, 576, 579]
+    title "OuterSpacee/free-ai-apis 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 547 --> 583
+    line [550, 553, 560, 569, 576, 579, 580]
 ```
 
-2026-12-06 550 → 2026-12-13 579（+29）
+2026-12-06 550 → 2026-12-14 580（+30）
 
 
 ---

@@ -1,6 +1,6 @@
 # 3WCOM17/comfyui-furry-prompt
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/3WCOM17/comfyui-furry-prompt) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/3WCOM17/comfyui-furry-prompt) · 个人维护 · 中文 README
 
 **ComfyUI 本地 Furry 提示词侧边面板插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "3WCOM17/comfyui-furry-prompt 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-13 3（+0）
+2026-11-22 3 → 2026-12-14 4（+1）
 
 
 ---

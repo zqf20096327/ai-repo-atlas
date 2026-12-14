@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwen4Strata
 
-⭐ 8 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen4Strata) · [官网](https://youtu.be/LkgbR30aXco) · 个人维护
+⭐ 9 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen4Strata) · [官网](https://youtu.be/LkgbR30aXco) · 个人维护
 
 **在 4GB 显存 Windows 本地运行 Qwen MoE 的推理管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_Qwen4Strata 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 3 --> 9
-    line [4, 7, 8, 8]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 3 --> 10
+    line [4, 7, 8, 9]
 ```
 
-2026-12-07 4 → 2026-12-13 8（+4）
+2026-12-07 4 → 2026-12-14 9（+5）
 
 
 ---

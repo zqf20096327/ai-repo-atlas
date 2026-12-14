@@ -46,12 +46,12 @@ ICML 2025 论文 The Hidden Dimensions of LLM Alignment 的源码、数据集与
 ```mermaid
 xychart-beta
     title "wbopan/safety-residual-space 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-14 23 → 2026-12-13 23（+0）
+2026-11-15 23 → 2026-12-14 23（+0）
 
 
 ---

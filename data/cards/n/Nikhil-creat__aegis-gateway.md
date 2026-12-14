@@ -40,6 +40,18 @@
 > L3: **Auto-routing, LLMOps and agent evals in one gateway.** A FastAPI service that sends each LLM request to the cheape
 > L29: |Routing|Heuristic difficulty score (length, code, math, multi-step cues, JSON constraint) → fast or reasoning tier
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/aegis-gateway 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-13 4 → 2026-12-14 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3b8778adc5bb` · [字段定义](../../DATASET.md)*

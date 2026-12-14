@@ -1,6 +1,6 @@
 # WoJiSama/skill-based-architecture
 
-⭐ 632 · Shell · MIT · 推送 2026-11-13 · [GitHub](https://github.com/WoJiSama/skill-based-architecture) · 个人维护 · 中文 README
+⭐ 633 · Shell · MIT · 推送 2026-11-13 · [GitHub](https://github.com/WoJiSama/skill-based-architecture) · 个人维护 · 中文 README
 
 **把项目规则蒸馏成可路由 Skill 的元技能，供各编码 Agent 遵循**
 
@@ -46,12 +46,12 @@ SBA 是一个供编码 Agent 使用的 Skill 而非运行时：对任意代码�
 ```mermaid
 xychart-beta
     title "WoJiSama/skill-based-architecture 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 624 --> 633
-    line [625, 626, 627, 629, 631, 632, 632]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 624 --> 634
+    line [625, 626, 627, 629, 631, 632, 633]
 ```
 
-2026-11-14 625 → 2026-12-13 632（+7）
+2026-11-15 625 → 2026-12-14 633（+8）
 
 
 ---

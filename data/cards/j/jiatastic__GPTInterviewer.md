@@ -40,6 +40,18 @@
 > L3: Welcome to AI Interviewer! 👏 AI Interviewer is a cutting-edge application powered by generative AI designed to condu
 > L9: AI Interviewer aims to revolutionize your interview preparation process. Whether you're seeking to improve your tech
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jiatastic/GPTInterviewer 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 266 --> 268
+    line [267, 267]
+```
+
+2026-12-13 267 → 2026-12-14 267（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `12d1d05466dc` · [字段定义](../../DATASET.md)*

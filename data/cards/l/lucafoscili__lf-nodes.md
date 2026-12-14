@@ -1,6 +1,6 @@
 # lucafoscili/lf-nodes
 
-⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucafoscili/lf-nodes) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lucafoscili/lf-nodes) · 个人维护
 
 **ComfyUI 交互体验增强自定义节点套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucafoscili/lf-nodes 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-14 36 → 2026-12-13 36（+0）
+2026-11-15 36 → 2026-12-14 36（+0）
 
 
 ---

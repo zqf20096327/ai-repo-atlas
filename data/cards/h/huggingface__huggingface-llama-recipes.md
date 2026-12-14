@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/huggingface-llama-recipes 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-12-13"]
+    title "huggingface/huggingface-llama-recipes 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
     y-axis "stars" 713 --> 716
-    line [714, 715, 714, 714]
+    line [715, 714, 714]
 ```
 
-2026-11-14 714 → 2026-12-13 714（+0）
+2026-11-15 715 → 2026-12-14 714（-1）
 
 
 ---

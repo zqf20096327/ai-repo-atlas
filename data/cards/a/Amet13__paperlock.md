@@ -41,6 +41,18 @@ Rust 编写的命令行工具，属于 paper pipeline（paperlock → overfull �
 > L13: CSV file. When it cannot read the result, it says "unverifiable" and why; it never says "fine".
 > L66: Sources must sit inside the project folder (no absolute paths, no `..`), are limited to 64 MB,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Amet13/paperlock 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-13 58 → 2026-12-14 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `72585884dae6` · [字段定义](../../DATASET.md)*

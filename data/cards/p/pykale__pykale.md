@@ -1,6 +1,6 @@
 # pykale/pykale
 
-⭐ 493 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
+⭐ 493 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
 
 **面向跨学科科研的多模态知识感知 PyTorch 机器学习库**
 
@@ -45,13 +45,13 @@ PyKale 是 PyTorch 生态中的 Python 库，定位为降低跨学科研究的�
 
 ```mermaid
 xychart-beta
-    title "pykale/pykale 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-13"]
+    title "pykale/pykale 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
     y-axis "stars" 492 --> 495
-    line [493, 494, 493, 493]
+    line [494, 493, 493]
 ```
 
-2026-11-14 493 → 2026-12-13 493（+0）
+2026-11-15 494 → 2026-12-14 493（-1）
 
 
 ---

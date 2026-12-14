@@ -1,6 +1,6 @@
 # microsoft/iq-series
 
-⭐ 426 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/iq-series) · [官网](https://aka.ms/iq-series) · 组织维护
+⭐ 425 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/iq-series) · [官网](https://aka.ms/iq-series) · 组织维护
 
 **面向开发者的 Microsoft IQ 企业智能层系列教程**
 
@@ -44,13 +44,13 @@ Microsoft IQ 的官方系列学习资源：围绕 Fabric IQ、Foundry IQ、Work 
 
 ```mermaid
 xychart-beta
-    title "microsoft/iq-series 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13"]
+    title "microsoft/iq-series 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 411 --> 427
-    line [412, 413, 414, 415, 419, 420, 422, 423, 424, 425, 426]
+    line [412, 413, 414, 415, 419, 420, 422, 423, 424, 425, 426, 425]
 ```
 
-2026-11-14 412 → 2026-12-13 426（+14）
+2026-11-15 412 → 2026-12-14 425（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # termaxa/termaxa
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
 
 **拦截 AI 编程 agent 危险 shell 命令的 Rust 守门工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "termaxa/termaxa 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    title "termaxa/termaxa 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-14 28 → 2026-12-13 29（+1）
+2026-11-15 29 → 2026-12-14 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # modelship-ai/modelship
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelship-ai/modelship) · [官网](https://docs.model-ship.ai/) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/modelship-ai/modelship) · [官网](https://docs.model-ship.ai/) · 组织维护
 
 **自托管 OpenAI 兼容推理网关：多模型共享 GPU，服务 agent 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "modelship-ai/modelship 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-12-14"]
     y-axis "stars" 53 --> 56
     line [55, 54, 55, 55]
 ```
 
-2026-11-14 55 → 2026-12-13 55（+0）
+2026-11-15 55 → 2026-12-14 55（+0）
 
 
 ---

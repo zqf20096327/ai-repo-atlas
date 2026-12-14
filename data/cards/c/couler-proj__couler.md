@@ -1,6 +1,6 @@
 # couler-proj/couler
 
-⭐ 942 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/couler-proj/couler) · [官网](https://couler-proj.github.io/couler/index.html) · 组织维护 · 中文 README
+⭐ 943 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/couler-proj/couler) · [官网](https://couler-proj.github.io/couler/index.html) · 组织维护 · 中文 README
 
 **为开发者提供跨工作流引擎的统一 ML 工作流构建接口**
 
@@ -47,12 +47,12 @@ Couler 是云上机器学习工作流的统一编程接口系统：用同一套 
 ```mermaid
 xychart-beta
     title "couler-proj/couler 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 941 --> 943
-    line [942, 942]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 941 --> 944
+    line [942, 943]
 ```
 
-2026-12-12 942 → 2026-12-13 942（+0）
+2026-12-12 942 → 2026-12-14 943（+1）
 
 
 ---

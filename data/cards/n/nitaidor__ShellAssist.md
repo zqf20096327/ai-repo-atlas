@@ -1,6 +1,6 @@
 # nitaidor/ShellAssist
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/nitaidor/ShellAssist) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nitaidor/ShellAssist) · 个人维护
 
 **跨平台桌面助手：用 AI 构建、调试、模拟执行 shell 命令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nitaidor/ShellAssist 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-14 3 → 2026-12-13 3（+0）
+2026-11-15 3 → 2026-12-14 3（+0）
 
 
 ---

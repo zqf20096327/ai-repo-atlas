@@ -1,6 +1,6 @@
 # gsVAM/SuperEGM
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/gsVAM/SuperEGM) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gsVAM/SuperEGM) · 组织维护
 
 **把 Claude Code 变成 AI 工程团队的插件：从创意到可合并 PR**
 
@@ -46,12 +46,12 @@ SuperEGM 是一个 Claude Code 插件，将仓库中的开发流程组织为多 
 ```mermaid
 xychart-beta
     title "gsVAM/SuperEGM 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 23
     line [3, 18, 19, 20, 21, 22, 22]
 ```
 
-2026-12-02 3 → 2026-12-13 22（+19）
+2026-12-02 3 → 2026-12-14 22（+19）
 
 
 ---

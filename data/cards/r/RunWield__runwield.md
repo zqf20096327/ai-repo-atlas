@@ -1,6 +1,6 @@
 # RunWield/runwield
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
 
 **给 AI 编码代理加计划审批与验证门的工作流工具**
 
@@ -45,13 +45,13 @@ RunWield 是一个面向工程团队的 AI 编码工作流工具（CLI/TUI/本�
 
 ```mermaid
 xychart-beta
-    title "RunWield/runwield 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-07", "2026-12-13"]
+    title "RunWield/runwield 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-07", "2026-12-13", "2026-12-14"]
     y-axis "stars" 56 --> 64
-    line [57, 59, 60, 61, 62, 63]
+    line [57, 59, 60, 61, 62, 63, 63]
 ```
 
-2026-11-14 57 → 2026-12-13 63（+6）
+2026-11-15 57 → 2026-12-14 63（+6）
 
 
 ---

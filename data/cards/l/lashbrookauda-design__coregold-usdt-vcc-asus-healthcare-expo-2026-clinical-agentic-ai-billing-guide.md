@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide
 
-⭐ 80 · 推送 2026-12-03 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 88 · 推送 2026-12-03 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **给 AI/SaaS 开发团队的 USDT 虚拟卡开卡与支出管理教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 6 --> 86
-    line [12, 23, 42, 59, 80]
+    title "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 95
+    line [12, 23, 42, 59, 80, 88]
 ```
 
-2026-12-05 12 → 2026-12-13 80（+68）
+2026-12-05 12 → 2026-12-14 88（+76）
 
 
 ---

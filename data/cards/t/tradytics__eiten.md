@@ -1,6 +1,6 @@
 # tradytics/eiten
 
-⭐ 3,342 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://tradytics.com/docs/options-positioning?utm_source=github&utm_medium=about&utm_campaign=eiten) · 组织维护
+⭐ 3,343 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://tradytics.com/docs/options-positioning?utm_source=github&utm_medium=about&utm_campaign=eiten) · 组织维护
 
 **面向交易者的开源统计与算法投资组合构建工具包**
 
@@ -46,12 +46,12 @@ Tradytics 开源的 Python 工具包，实现四类组合策略：特征组合�
 ```mermaid
 xychart-beta
     title "tradytics/eiten 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 3330 --> 3343
-    line [3331, 3332, 3334, 3336, 3337, 3339, 3340, 3342, 3342]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 3330 --> 3344
+    line [3331, 3332, 3334, 3336, 3337, 3339, 3340, 3342, 3343]
 ```
 
-2026-11-26 3,331 → 2026-12-13 3,342（+11）
+2026-11-26 3,331 → 2026-12-14 3,343（+12）
 
 
 ---

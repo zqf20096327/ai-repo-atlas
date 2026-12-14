@@ -1,6 +1,6 @@
 # modelstudioai/skills
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelstudioai/skills) · [官网](https://modelstudioai.github.io/skills/) · 组织维护 · 中文 README
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/modelstudioai/skills) · [官网](https://modelstudioai.github.io/skills/) · 组织维护 · 中文 README
 
 **阿里云百炼官方 Agent Skills 合集：经人工验证的技能库与索引**
 
@@ -47,12 +47,12 @@ ModelStudio 团队维护的 Agent Skills 仓库，含两类内容：一方技能
 ```mermaid
 xychart-beta
     title "modelstudioai/skills 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-02", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-02", "2026-12-12", "2026-12-14"]
     y-axis "stars" 58 --> 63
     line [59, 60, 61, 62, 62]
 ```
 
-2026-11-14 59 → 2026-12-13 62（+3）
+2026-11-15 59 → 2026-12-14 62（+3）
 
 
 ---

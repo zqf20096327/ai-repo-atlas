@@ -45,13 +45,13 @@ PromptBranch 是本地优先的提示词管理工具，覆盖创建、组织、�
 
 ```mermaid
 xychart-beta
-    title "PromptBranch/promptbranch 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "PromptBranch/promptbranch 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 12（+1）
+2026-11-15 11 → 2026-12-14 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # routecraftjs/routecraft
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/routecraftjs/routecraft) · [官网](https://routecraft.dev/) · 组织维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/routecraftjs/routecraft) · [官网](https://routecraft.dev/) · 组织维护
 
 **面向团队的 TypeScript AI 自动化平台：能力即路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "routecraftjs/routecraft 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-14 37 → 2026-12-13 38（+1）
+2026-11-15 37 → 2026-12-14 38（+1）
 
 
 ---

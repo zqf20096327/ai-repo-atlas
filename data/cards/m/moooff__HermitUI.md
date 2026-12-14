@@ -1,6 +1,6 @@
 # moooff/HermitUI
 
-⭐ 20 · HTML · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/moooff/HermitUI) · 个人维护
+⭐ 20 · HTML · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/moooff/HermitUI) · 个人维护
 
 **单 HTML 文件浏览器本地 LLM 聊天与 Agent 界面，零安装零痕迹**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "moooff/HermitUI 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-14"]
     y-axis "stars" 15 --> 21
     line [16, 18, 19, 20, 20]
 ```
 
-2026-11-14 16 → 2026-12-13 20（+4）
+2026-11-15 16 → 2026-12-14 20（+4）
 
 
 ---

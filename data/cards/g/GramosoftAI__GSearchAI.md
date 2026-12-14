@@ -45,13 +45,13 @@ MIT 许可的开源后端框架，把 PDF、Excel、网页等非结构化数据�
 
 ```mermaid
 xychart-beta
-    title "GramosoftAI/GSearchAI 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "GramosoftAI/GSearchAI 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-14 27 → 2026-12-13 28（+1）
+2026-11-15 27 → 2026-12-14 28（+1）
 
 
 ---

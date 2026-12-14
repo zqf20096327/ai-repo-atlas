@@ -1,6 +1,6 @@
 # dongheechoi/ai-portfolio-selection
 
-⭐ 32 · 推送 2026-09-30 · [GitHub](https://github.com/dongheechoi/ai-portfolio-selection) · 个人维护
+⭐ 31 · 推送 2026-09-30 · [GitHub](https://github.com/dongheechoi/ai-portfolio-selection) · 个人维护
 
 **AI 投资组合选择方向的论文清单（awesome list）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dongheechoi/ai-portfolio-selection 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 30 --> 33
+    line [32, 31]
 ```
 
-2026-11-14 32 → 2026-12-13 32（+0）
+2026-11-15 32 → 2026-12-14 31（-1）
 
 
 ---

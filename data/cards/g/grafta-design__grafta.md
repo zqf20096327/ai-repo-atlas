@@ -1,6 +1,6 @@
 # grafta-design/grafta
 
-⭐ 3 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/grafta-design/grafta) · [官网](https://grafta.design) · 组织维护
+⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/grafta-design/grafta) · [官网](https://grafta.design) · 组织维护
 
 **让 Claude/ChatGPT/Cursor 等 AI 直接读写 Figma 文件的 MCP 工具**
 
@@ -46,12 +46,12 @@ grafta 以 MCP 工具集形式接入用户已有的 AI 应用（Claude Desktop/C
 ```mermaid
 xychart-beta
     title "grafta-design/grafta 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-13"]
+    x-axis ["2026-12-06", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-13 3（+0）
+2026-12-06 3 → 2026-12-14 3（+0）
 
 
 ---

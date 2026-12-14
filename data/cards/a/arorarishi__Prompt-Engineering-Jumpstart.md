@@ -1,6 +1,6 @@
 # arorarishi/Prompt-Engineering-Jumpstart
 
-⭐ 223 · MIT · 推送 2025-12-23 · [GitHub](https://github.com/arorarishi/Prompt-Engineering-Jumpstart) · 个人维护
+⭐ 224 · MIT · 推送 2025-12-23 · [GitHub](https://github.com/arorarishi/Prompt-Engineering-Jumpstart) · 个人维护
 
 **面向初学者的提示工程开源电子书（14 章）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arorarishi/Prompt-Engineering-Jumpstart 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 221 --> 224
-    line [222, 223, 223]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 221 --> 225
+    line [222, 223, 224]
 ```
 
-2026-11-14 222 → 2026-12-13 223（+1）
+2026-11-15 222 → 2026-12-14 224（+2）
 
 
 ---

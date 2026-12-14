@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide
 
-⭐ 6 · 推送 2026-12-11 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-12-11 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **科研与企业团队用 CoreGold 虚拟卡管理海外 AI SaaS 试用的操作指南**
 
@@ -39,6 +39,18 @@
 
 > L2: 生物医药 AI 平台 Visium 推出受监管药物研发专有智能体，同期企业级 AI 整合平台 Aries Global 完成 5 亿美元成长轮融资——深度拆解垂直专业服务机构、咨询工作室与科研团队在试用与采购高客单价海外 AI 软件
 > L7: **深度拓展：垂直专业 SaaS 客单价高、多为年付制，试用期怎么防“自动扣大额账单”？**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 16
+    line [6, 15]
+```
+
+2026-12-13 6 → 2026-12-14 15（+9）
 
 
 ---

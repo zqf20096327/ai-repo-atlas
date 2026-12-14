@@ -1,6 +1,6 @@
 # JoaquinWaluk600227/virtual-card-usdt-security-auditing-red-team-ai-agents-vcc
 
-⭐ 126 · 推送 2026-11-13 · [GitHub](https://github.com/JoaquinWaluk600227/virtual-card-usdt-security-auditing-red-team-ai-agents-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 124 · 推送 2026-11-13 · [GitHub](https://github.com/JoaquinWaluk600227/virtual-card-usdt-security-auditing-red-team-ai-agents-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向自主安全审计 agent 的虚拟卡付费隔离指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JoaquinWaluk600227/virtual-card-usdt-security-auditing-red-team-ai-agents-vcc 星数(近 16 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 3 --> 140
-    line [14, 25, 30, 33, 43, 57, 79, 105, 112, 113, 115, 117, 124, 129, 126, 126]
+    line [14, 25, 30, 33, 43, 57, 79, 105, 112, 113, 115, 117, 124, 129, 126, 124]
 ```
 
-2026-11-14 14 → 2026-12-13 126（+112）
+2026-11-15 14 → 2026-12-14 124（+110）
 
 
 ---

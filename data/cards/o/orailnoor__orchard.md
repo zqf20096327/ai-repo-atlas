@@ -1,6 +1,6 @@
 # orailnoor/orchard
 
-⭐ 14 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/orailnoor/orchard) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/orailnoor/orchard) · 个人维护
 
 **把一个 LLM 跨 Mac/iPhone/iPad 组成单系统运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "orailnoor/orchard 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 7 --> 15
-    line [8, 11, 12, 13, 14, 14]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 7 --> 16
+    line [8, 11, 12, 13, 14, 15]
 ```
 
-2026-12-02 8 → 2026-12-13 14（+6）
+2026-12-02 8 → 2026-12-14 15（+7）
 
 
 ---

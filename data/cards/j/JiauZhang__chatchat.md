@@ -1,6 +1,6 @@
 # JiauZhang/chatchat
 
-⭐ 10 · Python · GPL-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/JiauZhang/chatchat) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Python 多智能体运行时：带工具/hooks/子代理的 Team 与 LLM 客户端**
 
@@ -11,7 +11,7 @@ Python 编写的 agent 运行时，提供由多个 agent 组成的 Team（含工
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

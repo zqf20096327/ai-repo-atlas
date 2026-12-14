@@ -1,6 +1,6 @@
 # nathanaelmontflore/DevExpert-Codex
 
-⭐ 3 · PowerShell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nathanaelmontflore/DevExpert-Codex) · 个人维护
+⭐ 3 · PowerShell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nathanaelmontflore/DevExpert-Codex) · 个人维护
 
 **为 OpenAI Codex 配置 12 个专业 agent 的安装与工作流方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nathanaelmontflore/DevExpert-Codex 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
+    x-axis ["2026-12-05", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-13 3（+0）
+2026-12-05 3 → 2026-12-14 3（+0）
 
 
 ---

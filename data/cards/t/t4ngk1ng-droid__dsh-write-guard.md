@@ -1,6 +1,6 @@
 # t4ngk1ng-droid/dsh-write-guard
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/t4ngk1ng-droid/dsh-write-guard) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/t4ngk1ng-droid/dsh-write-guard) · 个人维护 · 中文 README
 
 **给 DSH Agent 加文件写入防护：写前查内容、写后校验、留审计链**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "t4ngk1ng-droid/dsh-write-guard 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 3（+0）
 
 
 ---

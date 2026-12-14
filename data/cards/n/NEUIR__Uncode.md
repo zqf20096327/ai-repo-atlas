@@ -1,6 +1,6 @@
 # NEUIR/Uncode
 
-⭐ 46 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/NEUIR/Uncode) · [官网](https://passionate11.github.io/Uncode-project-page/) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NEUIR/Uncode) · [官网](https://passionate11.github.io/Uncode-project-page/) · 组织维护
 
 **为掩码扩散语言模型提供免训练解码校准的研究代码**
 
@@ -46,12 +46,12 @@ ACL 2026 论文的配套代码，实现 UNCODE（又称 PC-Sampler）解码校�
 ```mermaid
 xychart-beta
     title "NEUIR/Uncode 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-14 46 → 2026-12-13 46（+0）
+2026-11-15 46 → 2026-12-14 46（+0）
 
 
 ---

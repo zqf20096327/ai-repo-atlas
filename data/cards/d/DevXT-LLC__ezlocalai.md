@@ -1,6 +1,6 @@
 # DevXT-LLC/ezlocalai
 
-⭐ 100 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
+⭐ 100 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
 
 **本地 AI 推理服务器：为开发者提供 OpenAI 兼容端点**
 
@@ -46,12 +46,12 @@ ezlocalai 是一个本地 AI 推理服务器，通过 OpenAI 兼容的 HTTP API 
 ```mermaid
 xychart-beta
     title "DevXT-LLC/ezlocalai 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-14 100 → 2026-12-13 100（+0）
+2026-11-15 100 → 2026-12-14 100（+0）
 
 
 ---

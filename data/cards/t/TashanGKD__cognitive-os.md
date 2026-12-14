@@ -1,6 +1,6 @@
 # TashanGKD/cognitive-os
 
-⭐ 14 · Shell · MIT · 推送 2026-03-26 · [GitHub](https://github.com/TashanGKD/cognitive-os) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **把个人认知框架外化为 AI 可操作知识体系的 Cursor 技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

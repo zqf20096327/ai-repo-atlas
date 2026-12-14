@@ -1,6 +1,6 @@
 # aerth/orchard-tui
 
-⭐ 5 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aerth/orchard-tui) · [官网](https://github.com/aerth/orchard-tui) · 个人维护
+⭐ 5 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aerth/orchard-tui) · [官网](https://github.com/aerth/orchard-tui) · 个人维护
 
 **终端里的 AI Agent 聊天界面，接本地/远程 LLM 执行工具**
 
@@ -46,12 +46,12 @@ Orchard AI Agent 的终端界面（BETA），以单个 Go 可执行文件运行�
 ```mermaid
 xychart-beta
     title "aerth/orchard-tui 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-21 3 → 2026-12-13 5（+2）
+2026-11-21 3 → 2026-12-14 5（+2）
 
 
 ---

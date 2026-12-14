@@ -1,6 +1,6 @@
 # architects-toolkit/SmartHopper
 
-⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
+⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
 
 **为 Grasshopper3D 提供 AI 组件、画布助手与 MCP 服务的插件**
 
@@ -47,12 +47,12 @@ SmartHopper 是 Rhino/Grasshopper3D 的开源插件，把 AI 能力嵌入参数�
 ```mermaid
 xychart-beta
     title "architects-toolkit/SmartHopper 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-14"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-14 34 → 2026-12-13 36（+2）
+2026-11-15 34 → 2026-12-14 36（+2）
 
 
 ---

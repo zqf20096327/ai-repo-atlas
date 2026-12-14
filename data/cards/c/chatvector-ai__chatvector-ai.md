@@ -1,6 +1,6 @@
 # chatvector-ai/chatvector-ai
 
-⭐ 26 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/chatvector-ai/chatvector-ai) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chatvector-ai/chatvector-ai) · 组织维护
 
 **面向开发者的后端优先 RAG 引擎：文档摄取、索引与问答 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chatvector-ai/chatvector-ai 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-14 26 → 2026-12-13 26（+0）
+2026-11-15 26 → 2026-12-14 26（+0）
 
 
 ---

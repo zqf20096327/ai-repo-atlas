@@ -46,12 +46,12 @@ Baidu 与南洋理工作者团队的论文官方实现（ACL 2026 Oral）。SOE 
 ```mermaid
 xychart-beta
     title "dayuwang401/spectral-orthogonal-exploration 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 193 --> 195
     line [194, 194]
 ```
 
-2026-11-14 194 → 2026-12-13 194（+0）
+2026-11-15 194 → 2026-12-14 194（+0）
 
 
 ---

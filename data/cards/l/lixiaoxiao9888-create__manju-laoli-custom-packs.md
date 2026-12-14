@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/manju-laoli-custom-packs
 
-⭐ 15 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-custom-packs) · 个人维护 · 中文 README
+⭐ 17 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-custom-packs) · 个人维护 · 中文 README
 
 **漫剧短片创作的两套提示词规则技能包，供 AI 技能目录安装取用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lixiaoxiao9888-create/manju-laoli-custom-packs 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 4 --> 16
-    line [5, 12, 15, 15]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 4 --> 18
+    line [5, 12, 15, 17]
 ```
 
-2026-12-09 5 → 2026-12-13 15（+10）
+2026-12-09 5 → 2026-12-14 17（+12）
 
 
 ---

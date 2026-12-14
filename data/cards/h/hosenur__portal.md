@@ -1,6 +1,6 @@
 # hosenur/portal
 
-⭐ 817 · TypeScript · MIT · 推送 2026-05-12 · [GitHub](https://github.com/hosenur/portal) · [官网](https://openportal.space) · 个人维护
+⭐ 816 · TypeScript · MIT · 推送 2026-05-12 · [GitHub](https://github.com/hosenur/portal) · [官网](https://openportal.space) · 个人维护
 
 **面向移动端的 OpenCode AI 编码代理 Web UI，支持远程会话管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hosenur/portal 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-14"]
     y-axis "stars" 814 --> 818
-    line [817, 816, 815, 816, 817, 817]
+    line [817, 816, 815, 816, 817, 816]
 ```
 
-2026-11-14 817 → 2026-12-13 817（+0）
+2026-11-15 817 → 2026-12-14 816（-1）
 
 
 ---

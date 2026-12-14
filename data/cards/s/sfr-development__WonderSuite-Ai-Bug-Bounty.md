@@ -1,6 +1,6 @@
 # sfr-development/WonderSuite-Ai-Bug-Bounty
 
-⭐ 57 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sfr-development/WonderSuite-Ai-Bug-Bounty) · 组织维护
+⭐ 59 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sfr-development/WonderSuite-Ai-Bug-Bounty) · 组织维护
 
 **桌面端攻击性安全测试平台：91 工具+MITM 代理+MCP 供 AI agent 调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sfr-development/WonderSuite-Ai-Bug-Bounty 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 51 --> 58
-    line [52, 53, 54, 55, 56, 57, 57]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 51 --> 60
+    line [52, 53, 54, 55, 56, 57, 59]
 ```
 
-2026-11-14 52 → 2026-12-13 57（+5）
+2026-11-15 52 → 2026-12-14 59（+7）
 
 
 ---

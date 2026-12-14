@@ -41,6 +41,18 @@
 > L5: Você informa o appid (ou nome) do jogo na Steam; a ferramenta cruza **o seu hardware real** (detectado na máquina), 
 > L30: |`src/linux_game_perf/model.py`|RandomForest (sklearn) ou heurística linear interpretável. Prevê o rank de compatib
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Diogoprogramador/linux-game-perf 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f72f3c97c5e5` · [字段定义](../../DATASET.md)*

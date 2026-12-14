@@ -1,6 +1,6 @@
 # ppcvote/free-tier-agent-fleet
 
-⭐ 20 · Shell · MIT · 推送 2026-03-20 · [GitHub](https://github.com/ppcvote/free-tier-agent-fleet) · 个人维护 · 中文 README
+⭐ 21 · Shell · MIT · 推送 2026-03-20 · [GitHub](https://github.com/ppcvote/free-tier-agent-fleet) · 个人维护 · 中文 README
 
 **在 Gemini 免费额度上运行 4 个自主 agent 的脚本与方法手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ppcvote/free-tier-agent-fleet 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-14 20 → 2026-12-13 20（+0）
+2026-11-15 20 → 2026-12-14 21（+1）
 
 
 ---

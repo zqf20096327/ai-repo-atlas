@@ -1,6 +1,6 @@
 # farilyaz/Stardust
 
-⭐ 14 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](stardustchess.online) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
 **用 Rust 编写的自研国际象棋引擎（双神经网络）**
 
@@ -39,6 +39,18 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络�
 
 > L5:  A chess engine written from scratch in Rust.
 > L8: Stardust is two neural networks working together:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "farilyaz/Stardust 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-13 14 → 2026-12-14 15（+1）
 
 
 ---

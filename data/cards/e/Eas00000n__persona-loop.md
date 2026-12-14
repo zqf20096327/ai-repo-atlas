@@ -1,6 +1,6 @@
 # Eas00000n/persona-loop
 
-⭐ 175 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Eas00000n/persona-loop) · 个人维护 · 中文 README
+⭐ 178 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Eas00000n/persona-loop) · 个人维护 · 中文 README
 
 **给 AI 角色调人设的 agent skill：盲审循环改到像人说话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eas00000n/persona-loop 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 71 --> 184
-    line [80, 138, 165, 173, 175]
+    title "Eas00000n/persona-loop 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 71 --> 187
+    line [80, 138, 165, 173, 175, 178]
 ```
 
-2026-12-07 80 → 2026-12-13 175（+95）
+2026-12-07 80 → 2026-12-14 178（+98）
 
 
 ---

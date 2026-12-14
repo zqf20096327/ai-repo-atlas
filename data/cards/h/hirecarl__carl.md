@@ -1,6 +1,6 @@
 # hirecarl/carl
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hirecarl/carl) · [官网](https://hirecarl.com) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hirecarl/carl) · [官网](https://hirecarl.com) · 个人维护
 
 **驻留 Slack 的开源 AI 员工，接工具执行任务**
 
@@ -41,6 +41,18 @@ Carl 是部署在 Slack 中的 AI 员工应用：在会话中 @Carl 提问、总
 > L3:  An AI employee that lives in your Slack.
 > L17: Mention `@Carl` in a Slack thread to ask a question, catch up on a conversation, or hand off real work. Carl replie
 > L38: |Integrations|MCP connections, such as Linear and Tavily|9,800+ tools, per viktor.com|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hirecarl/carl 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

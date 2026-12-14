@@ -1,6 +1,6 @@
 # intelligolabs/CoIN
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-04-01 · [GitHub](https://github.com/intelligolabs/CoIN) · [官网](https://intelligolabs.github.io/CoIN/) · 组织维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/intelligolabs/CoIN) · [官网](https://intelligolabs.github.io/CoIN/) · 组织维护
 
 **ICCV 25 论文官方库：协作实例导航任务与不确定性感知方法 AIUTA**
 
@@ -45,12 +45,12 @@ ICCV 2025 论文 'Collaborative Instance Object Navigation' 的官方代码库�
 ```mermaid
 xychart-beta
     title "intelligolabs/CoIN 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-14 33 → 2026-12-13 33（+0）
+2026-11-15 33 → 2026-12-14 33（+0）
 
 
 ---

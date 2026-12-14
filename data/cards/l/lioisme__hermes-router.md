@@ -1,6 +1,6 @@
 # lioisme/hermes-router
 
-⭐ 18 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/lioisme/hermes-router) · [官网](https://hermesrouter.org) · 个人维护 · 中文 README
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/lioisme/hermes-router) · [官网](https://hermesrouter.org) · 个人维护 · 中文 README
 
 **自托管 OpenAI 兼容的多提供商 AI 网关，单一 Rust 二进制**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lioisme/hermes-router 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 10 --> 19
-    line [11, 18]
+    title "lioisme/hermes-router 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 21
+    line [11, 18, 20]
 ```
 
-2026-12-12 11 → 2026-12-13 18（+7）
+2026-12-12 11 → 2026-12-14 20（+9）
 
 
 ---

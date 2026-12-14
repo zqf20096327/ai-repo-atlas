@@ -1,6 +1,6 @@
 # MendCode/MendCode
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
 
 **终端编码 agent：守护进程托管会话，多引擎统一界面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MendCode/MendCode 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 9
     line [3, 7, 8, 8]
 ```
 
-2026-12-04 3 → 2026-12-13 8（+5）
+2026-12-04 3 → 2026-12-14 8（+5）
 
 
 ---

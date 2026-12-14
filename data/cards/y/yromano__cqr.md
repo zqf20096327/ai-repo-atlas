@@ -1,6 +1,6 @@
 # yromano/cqr
 
-⭐ 329 · Jupyter Notebook · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/yromano/cqr) · [官网](https://sites.google.com/view/cqr) · 个人维护
+⭐ 330 · Jupyter Notebook · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/yromano/cqr) · [官网](https://sites.google.com/view/cqr) · 个人维护
 
 **Python 实现的保形化分位数回归预测区间构建库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yromano/cqr 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 323 --> 330
-    line [324, 325, 326, 327, 328, 329, 329]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 323 --> 331
+    line [324, 325, 326, 327, 328, 329, 330]
 ```
 
-2026-11-14 324 → 2026-12-13 329（+5）
+2026-11-15 324 → 2026-12-14 330（+6）
 
 
 ---

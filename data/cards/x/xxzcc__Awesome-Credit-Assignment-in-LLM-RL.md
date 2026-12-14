@@ -1,10 +1,10 @@
 # xxzcc/Awesome-Credit-Assignment-in-LLM-RL
 
-⭐ 237 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL) · [官网](https://arxiv.org/abs/2604.09459) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL) · [官网](https://arxiv.org/abs/2604.09459) · 个人维护
 
-**LLM 强化学习信用分配论文策展清单（47 方法+57 新条目）**
+**LLM 强化学习信用分配论文策展清单（69 篇+分类法）**
 
-该仓库是 LLM 强化学习中信用分配（credit assignment）研究的策展清单，配套一篇 arXiv 综述论文。按粒度（Token/Segment/Step-Turn/Multi-Agent）与方法论两条轴组织 47 个综述方法（2024—2026 初），并维护动态目录新增 57 条条目与 16 个基准，附方法决策指南、机器可读目录与更新日志。面向研究 LLM 推理与 agentic RL 的科研人员，用于按需检索相关论文与基准；仓库本身不提供可运行的模型或代码实现。
+面向 LLM 强化学习研究者的论文聚合仓库：围绕稀疏终局奖励下"哪些动作导致了结果"的信用分配问题，按粒度（Token/Segment/Step-Turn/多智能体）与方法论两条轴组织分类法，收录 69 篇调研论文（56 核心+13 边界）、106 条目录条目、6 项诊断与 42 篇子集。提供方法选择决策指南、本地 docs/index.html 可搜索目录，支持导出 CSV/JSON，配套 arXiv 调研论文（v3），按更新日志持续回填新论文。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 47 个信用分配方法的分类体系（granularity × methodology 两轴）
-- 动态目录含 57 条新条目与 16 个基准，附更新日志
-- 提供方法决策指南与机器可读目录
-- 配套 arXiv 综述论文
+- 69 篇调研论文与 106 条活目录条目，按粒度×方法论双轴分类
+- 本地 docs/index.html 提供搜索与导出（CSV/JSON）
+- 附方法选择决策指南与机器可读目录
+- 配套 arXiv 调研论文，含 6 项诊断与 42 篇全文子集
 
 ## 适用场景
 
-- 做 LLM RL 研究时快速定位信用分配相关论文
-- 按 token/step/turn/agent 粒度选择合适方法
-- 跟踪 agentic RL 领域最新进展条目
+- 为 LLM RL 研究选择合适的信用分配方法
+- 调研 token 级/turn 级/多智能体奖励分配的最新进展
+- 查找 process reward model 与 agentic RL 相关基准与评估资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L13: A curated research map of **credit assignment in reinforcement learning for large language models**, organized by g
-> L23: The original survey snapshot covers **47 credit-assignment methods** (41 core, 6 adjacent enablers) published betwe
+> L1: # Awesome Credit Assignment in LLM RL Awesome
+> L14: |The **69 papers** in the survey|Published v3 inventory through July 31, 2026. 56 core methods and 13 adjacent or b
+> L32: Credit assignment (CA) in LLM RL addresses a fundamental question: when the only feedback is a sparse terminal rewa
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xxzcc/Awesome-Credit-Assignment-in-LLM-RL 星数(近 12 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "xxzcc/Awesome-Credit-Assignment-in-LLM-RL 星数(近 11 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 226 --> 238
-    line [228, 227, 229, 230, 232, 234, 235, 236, 237, 236, 237, 237]
+    line [227, 229, 230, 232, 234, 235, 236, 237, 236, 237, 237]
 ```
 
-2026-11-14 228 → 2026-12-13 237（+9）
+2026-11-15 227 → 2026-12-14 237（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fb65b5d94526` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `42744261107a` · [字段定义](../../DATASET.md)*

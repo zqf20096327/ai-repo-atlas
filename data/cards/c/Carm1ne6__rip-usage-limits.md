@@ -1,6 +1,6 @@
 # Carm1ne6/rip-usage-limits
 
-⭐ 93 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Carm1ne6/rip-usage-limits) · [官网](https://nolimitai.app) · 个人维护
+⭐ 97 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Carm1ne6/rip-usage-limits) · [官网](https://nolimitai.app) · 个人维护
 
 **用量打满时把编码 Agent 切到本地无审查模型继续干活**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Carm1ne6/rip-usage-limits 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 33 --> 98
-    line [38, 93]
+    title "Carm1ne6/rip-usage-limits 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 33 --> 102
+    line [38, 93, 97]
 ```
 
-2026-12-12 38 → 2026-12-13 93（+55）
+2026-12-12 38 → 2026-12-14 97（+59）
 
 
 ---

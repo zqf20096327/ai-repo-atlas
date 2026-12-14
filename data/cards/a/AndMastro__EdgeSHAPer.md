@@ -45,12 +45,12 @@ EdgeSHAPer 的官方 PyTorch 实现：通过 Monte Carlo 采样近似 Shapley �
 ```mermaid
 xychart-beta
     title "AndMastro/EdgeSHAPer 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-14 32 → 2026-12-13 32（+0）
+2026-11-15 32 → 2026-12-14 32（+0）
 
 
 ---

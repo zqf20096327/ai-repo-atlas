@@ -1,6 +1,6 @@
 # mo-cmyk/mazarbul
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mo-cmyk/mazarbul) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/mo-cmyk/mazarbul) · 个人维护
 
 **给 AI agent 提供本地化、可审计的记忆与结构化数据层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mo-cmyk/mazarbul 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # utensils/comfyui-nix
 
-⭐ 178 · Nix · MIT · 推送 2026-12-11 · [GitHub](https://github.com/utensils/comfyui-nix) · [官网](https://flakehub.com/flake/utensils/comfyui) · 个人维护
+⭐ 178 · Nix · MIT · 推送 2026-12-12 · [GitHub](https://github.com/utensils/comfyui-nix) · [官网](https://flakehub.com/flake/utensils/comfyui) · 个人维护
 
 **ComfyUI 的 Nix flake 打包：NixOS/macOS/Linux 可复现运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "utensils/comfyui-nix 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-13"]
+    title "utensils/comfyui-nix 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-14"]
     y-axis "stars" 173 --> 180
-    line [174, 175, 177, 178, 179, 178]
+    line [174, 175, 177, 178, 179, 178, 178]
 ```
 
-2026-11-14 174 → 2026-12-13 178（+4）
+2026-11-15 174 → 2026-12-14 178（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/eval-guide
 
-⭐ 144 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/eval-guide) · 组织维护
+⭐ 145 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/eval-guide) · 组织维护
 
 **面向 Copilot Studio agent 的评测插件：规划、生成用例、解读结果**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/eval-guide 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 141 --> 145
-    line [142, 143, 144, 144]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 141 --> 146
+    line [142, 143, 144, 145]
 ```
 
-2026-11-14 142 → 2026-12-13 144（+2）
+2026-11-15 142 → 2026-12-14 145（+3）
 
 
 ---

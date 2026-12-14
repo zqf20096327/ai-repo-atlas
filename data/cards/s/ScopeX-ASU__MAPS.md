@@ -1,6 +1,6 @@
 # ScopeX-ASU/MAPS
 
-⭐ 50 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ScopeX-ASU/MAPS) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ScopeX-ASU/MAPS) · 组织维护
 
 **面向光子器件研究者与设计者的 AI 逆向设计基础设施**
 
@@ -46,12 +46,12 @@ MAPS 是 DATE 2025 论文的官方实现，包含三个组件：MAPS-Data 生成
 ```mermaid
 xychart-beta
     title "ScopeX-ASU/MAPS 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-11-14 49 → 2026-12-13 50（+1）
+2026-11-15 49 → 2026-12-14 51（+2）
 
 
 ---

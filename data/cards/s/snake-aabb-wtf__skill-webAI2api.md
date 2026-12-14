@@ -1,6 +1,6 @@
 # snake-aabb-wtf/skill-webAI2api
 
-⭐ 37 · Python · Unlicense · 推送 2026-07-31 · [GitHub](https://github.com/snake-aabb-wtf/skill-webAI2api) · 个人维护 · 中文 README
+⭐ 38 · Python · Unlicense · 推送 2026-07-31 · [GitHub](https://github.com/snake-aabb-wtf/skill-webAI2api) · 个人维护 · 中文 README
 
 **把任意网页 AI 逆向成 OpenAI 兼容 API 的代理生成工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "snake-aabb-wtf/skill-webAI2api 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-11-14 35 → 2026-12-13 37（+2）
+2026-11-15 35 → 2026-12-14 38（+3）
 
 
 ---

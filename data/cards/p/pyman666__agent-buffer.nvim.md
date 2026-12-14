@@ -1,6 +1,6 @@
 # pyman666/agent-buffer.nvim
 
-⭐ 18 · Lua · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
+⭐ 20 · Lua · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
 
 **把编码 Agent 作为 Neovim 原生终端 buffer 运行的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pyman666/agent-buffer.nvim 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 3 --> 19
-    line [4, 6, 11, 17, 18]
+    title "pyman666/agent-buffer.nvim 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 21
+    line [4, 6, 11, 17, 18, 20]
 ```
 
-2026-12-05 4 → 2026-12-13 18（+14）
+2026-12-05 4 → 2026-12-14 20（+16）
 
 
 ---

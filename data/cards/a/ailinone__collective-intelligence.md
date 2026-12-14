@@ -1,10 +1,10 @@
 # ailinone/collective-intelligence
 
-⭐ 233 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护
+⭐ 236 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护 · 中文 README
 
-**多模型协作引擎：按策略调度大量模型协同产出并留审计**
+**让大量 AI 模型以 32 种策略协同生成结果的集体智能引擎**
 
-开源的集体智能引擎：索引 100,000+ 可发现模型标识，通过发现引擎自动吸收新模型，按 31 种注册策略（收敛共识、盲辩、专家面板、最佳 N 验证等）为每个请求实时组建模型团队，输出带完整决策溯源（ailin_metadata）。对外提供 OpenAI 兼容 API，支持每请求成本上限与租户隔离。许可证为 AGPL-3.0-or-later；文档自述部分层尚在成熟中，自有协调模型权重仍在开发。
+Ailin¹ 是一个开源集体智能引擎：通过持续发现引擎索引约 90 个 provider 集成的模型池，按 32 种注册策略（共识、盲辩、专家小组、best-of-N 等）对请求实时组队协调，并记录每次决策的审计溯源。对外提供 OpenAI 兼容 API（仅需替换 base_url），支持按请求成本上限、租户隔离与多模态输出及确定性文件生成。README 顶部声明其对比前沿模型的基准已被撤回待重测，自有模型权重尚未训练，多个层级仍在成熟中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 31 种注册协作策略与 ailin-auto 保守级联
-- 持续发现引擎自动吸收新模型，无硬编码模型清单
-- OpenAI 兼容 API，仅改 base_url 即可接入
-- 每请求决策溯源与 max_cost 成本控制
+- 32 种注册协调策略，含共识、盲辩、专家小组、cost-cascade、best-of-N
+- 发现引擎自动索引新模型，语义化按请求组队，无需硬编码模型列表
+- 每次请求输出 ailin_metadata 溯源：策略、参与模型、最终决策者、子调用成本与分歧
+- OpenAI SDK/curl 仅替换 base_url 即可接入
 
 ## 适用场景
 
-- 需要多模型交叉验证以提高可验证任务可靠性的应用
-- 需要决策溯源与成本治理的企业 LLM 接入层
-- 在单一服务商故障时保持请求可用的路由层
+- 在单模型之外以多模型协调方式运行推理请求
+- 需要每条请求可审计模型选择与成本记录的场景
+- 按任务需求自动选择不同能力模型的推理接入层
 
 ## 场景标签
 
@@ -37,22 +37,23 @@
 
 ## 证据(README 行号)
 
-> L62: **This is not multi-model routing. This is not an API gateway. This is
-> L206:     SDK[Any OpenAI SDK / curl<br/>base_url swap only] --> GW[OpenAI-compatible API]
-> L211: *In text: a request enters through the OpenAI-compatible API from any OpenAI SDK or curl client (only the base_url
+> L59: **This is not multi-model routing. This is not an API gateway. This is
+> L70: that principle as an engineering platform: a discovery engine that indexes
+> L71: 103,224 models, dozens of coordination strategies, an audit substrate that
+> L203:     SDK[Any OpenAI SDK / curl<br/>base_url swap only] --> GW[OpenAI-compatible API]
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ailinone/collective-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 225 --> 234
-    line [226, 227, 228, 229, 233]
+    title "ailinone/collective-intelligence 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 225 --> 237
+    line [226, 227, 228, 229, 233, 236]
 ```
 
-2026-11-14 226 → 2026-12-13 233（+7）
+2026-11-15 226 → 2026-12-14 236（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `d15ca5d4f434` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `32fa55b0f298` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jsmastery-pro/airbnb-clone
 
-⭐ 22 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/jsmastery-pro/airbnb-clone) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/jsmastery-pro/airbnb-clone) · 组织维护
 
 **AI 自然语言搜索的 Airbnb 风格移动应用（教程项目）**
 
@@ -44,13 +44,13 @@ JavaScript Mastery 出品的教程配套代码：用 React Native/Expo 构建的
 
 ```mermaid
 xychart-beta
-    title "jsmastery-pro/airbnb-clone 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 15 --> 23
-    line [16, 18, 19, 20, 21, 22]
+    title "jsmastery-pro/airbnb-clone 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 15 --> 24
+    line [16, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-14 16 → 2026-12-13 22（+6）
+2026-11-15 16 → 2026-12-14 23（+7）
 
 
 ---

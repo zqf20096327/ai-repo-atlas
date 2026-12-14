@@ -1,6 +1,6 @@
 # pacphi/organize-my-iphone
 
-⭐ 3 · Swift · 推送 2026-11-16 · [GitHub](https://github.com/pacphi/organize-my-iphone) · 个人维护
+⭐ 3 · Swift · 推送 2026-12-12 · [GitHub](https://github.com/pacphi/organize-my-iphone) · 个人维护
 
 **Mac 上扫描 USB 连接的 iPhone 应用并生成整理后的主屏幕方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pacphi/organize-my-iphone 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-13"]
+    x-axis ["2026-11-20", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-20 3 → 2026-12-13 3（+0）
+2026-11-20 3 → 2026-12-14 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # msoedov/vector_lake
 
-⭐ 59 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/msoedov/vector_lake) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/msoedov/vector_lake) · 个人维护
 
 **面向 LLM Agent 与 RAG 的 S3 向量数据库**
 
@@ -47,12 +47,12 @@ VectorLake 是一个以低维护、低成本为设计取向的向量数据库，
 ```mermaid
 xychart-beta
     title "msoedov/vector_lake 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-14 59 → 2026-12-13 59（+0）
+2026-11-15 59 → 2026-12-14 59（+0）
 
 
 ---

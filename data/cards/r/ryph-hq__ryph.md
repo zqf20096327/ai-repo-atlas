@@ -1,6 +1,6 @@
 # ryph-hq/ryph
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ryph-hq/ryph) · [官网](https://ryph.ai) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ryph-hq/ryph) · [官网](https://ryph.ai) · 组织维护
 
 **团队自托管的编码 agent 编排平台：告警响应、聊天协作、PR 交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ryph-hq/ryph 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-14 17 → 2026-12-13 19（+2）
+2026-11-15 17 → 2026-12-14 20（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DuarteSantos8/schnaeppli
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/DuarteSantos8/schnaeppli) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/DuarteSantos8/schnaeppli) · 个人维护
 
 **自托管 AI 购物代理：盯市场为你找划算货**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DuarteSantos8/schnaeppli 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-12-13 3（+0）
+2026-11-28 3 → 2026-12-14 4（+1）
 
 
 ---

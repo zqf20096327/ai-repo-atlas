@@ -1,6 +1,6 @@
 # langhost/langhost
 
-⭐ 79 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langhost/langhost) · [官网](https://github.com/langhost/langhost) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langhost/langhost) · [官网](https://github.com/langhost/langhost) · 个人维护
 
 **自托管开源 LangGraph Agent 服务器：复用官方 SDK 与 Studio**
 
@@ -46,12 +46,12 @@ langhost 是一个独立维护的开源项目，用 MIT 许可的 Postgres + Red
 ```mermaid
 xychart-beta
     title "langhost/langhost 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 73 --> 80
-    line [75, 74, 76, 77, 78, 77, 79, 79]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 73 --> 81
+    line [75, 74, 76, 77, 78, 77, 79, 80]
 ```
 
-2026-11-14 75 → 2026-12-13 79（+4）
+2026-11-15 75 → 2026-12-14 80（+5）
 
 
 ---

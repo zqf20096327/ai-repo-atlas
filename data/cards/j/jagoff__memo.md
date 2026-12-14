@@ -1,6 +1,6 @@
 # jagoff/memo
 
-⭐ 29 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jagoff/memo) · [官网](https://memo-web-sigma.vercel.app) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jagoff/memo) · [官网](https://memo-web-sigma.vercel.app) · 个人维护
 
 **给编码 agent 用的本地持久记忆：MCP 服务，Markdown 为真源**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jagoff/memo 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-29", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-29", "2026-12-07", "2026-12-14"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-14 27 → 2026-12-13 29（+2）
+2026-11-15 27 → 2026-12-14 29（+2）
 
 
 ---

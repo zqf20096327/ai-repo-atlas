@@ -1,6 +1,6 @@
 # aws-samples/whats-new-summary-notifier
 
-⭐ 50 · TypeScript · MIT-0 · 推送 2026-12-11 · [GitHub](https://github.com/aws-samples/whats-new-summary-notifier) · 组织维护
+⭐ 50 · TypeScript · MIT-0 · 推送 2026-12-13 · [GitHub](https://github.com/aws-samples/whats-new-summary-notifier) · 组织维护
 
 **AWS 官方示例：多语言摘要 AWS What's New 并推送 Slack/Teams**
 
@@ -45,12 +45,12 @@ aws-samples 提供的生成式 AI 示例应用：检测 AWS What's New 等网页
 ```mermaid
 xychart-beta
     title "aws-samples/whats-new-summary-notifier 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-14 50 → 2026-12-13 50（+0）
+2026-11-15 50 → 2026-12-14 50（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # yzsind/wodenbase
 
-⭐ 274 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
+⭐ 274 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
-**面向 HTAP 与 AI Agent 的 MySQL 兼容 Rust 数据库**
+**面向 AI agents 的 MySQL 兼容 HTAP 数据库**
 
-用 Rust 编写的通用数据库，当前版本 1.0.9，定位为 HTAP（混合事务/分析处理）与 AI Agent 场景，兼容 MySQL 客户端、JDBC 驱动与 ROW/FULL binlog。内置全文与向量检索、RRF 混合召回、SQL 模型调用，并通过 REST 与 MCP 接口让服务和 Agent 直接访问同一引擎。运维机制包括默认开启的自动 Zone Maps、在线 schema 变更、可直接查询的备份。提供 macOS/Linux/Windows 二进制包、Linux systemd 安装脚本、Docker 镜像与源码构建路径。
+用 Rust 编写的通用数据库，面向 HTAP 混合负载、AI agents 与 MySQL 兼容三个目标。在同一份数据上同时处理事务读写与分析查询，内置全文与向量检索、RRF 混合检索及 SQL 外部模型调用，并通过 REST 与 MCP 接口让 agents 直接访问引擎。应用可复用 MySQL 客户端与 JDBC 驱动，支持 ROW/FULL binlog。提供 macOS/Linux/Windows 安装包、systemd 安装脚本与 Docker 镜像；源码构建需 Rust 1.95.0、C/C++ 工具链、Perl 与 MySQL 8.0 客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 原生向量检索与 RRF 混合召回，SQL 内进行外部模型调用
-- REST 与 MCP 接口供 Agent 直接访问数据库引擎
-- 自动 Zone Maps 替代手动索引的查询加速机制
-- 复用 MySQL 客户端/驱动，支持 binlog 与半同步复制
+- MySQL 兼容协议与 binlog 集成，可复用 MySQL 客户端与 JDBC 驱动
+- 原生向量检索、RRF 混合检索与 SQL 模型调用，REST/MCP 接口供 agents 访问
+- 自动 Zone Maps 免手动建索引，支持在线 schema 变更与可直接查询的备份
+- 提供二进制包、systemd 安装脚本与 Docker 部署方式
 
 ## 适用场景
 
-- 同一份业务数据上同时跑事务读写与分析查询
-- 给 AI Agent 提供带向量检索和模型调用的数据存储
-- 用现有 MySQL 客户端与 JDBC 生态接入新数据库
-- 通过 MCP 让 Agent 直接读写业务数据
+- 为 AI agent 提供同时支持事务、分析查询与向量检索的数据库
+- 在单引擎上混合运行 OLTP 与 OLAP 工作负载
+- 用现有 MySQL 客户端和驱动接入新数据库
+- 通过 MCP 接口把业务数据直接暴露给 agent
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L17: wodenbase is a general-purpose database built in Rust for **HTAP (hybrid
-> L21: vector retrieval and external model calls extend these workflows through
 > L34: |**Built for AI agents**|Native vectors, RRF hybrid retrieval, SQL model calls, and REST/MCP access connect agents 
+> L20: with analytical queries over the same business data. Native full-text and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yzsind/wodenbase 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14"]
     y-axis "stars" 271 --> 275
     line [272, 274, 274]
 ```
 
-2026-12-10 272 → 2026-12-13 274（+2）
+2026-12-10 272 → 2026-12-14 274（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9cc9f9cccab0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `eb1d079faaf3` · [字段定义](../../DATASET.md)*

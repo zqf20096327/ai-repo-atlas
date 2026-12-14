@@ -1,6 +1,6 @@
 # alan890104/sumi
 
-⭐ 30 · Rust · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/alan890104/sumi) · [官网](https://sumivoice.com) · 个人维护 · 中文 README
+⭐ 31 · Rust · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/alan890104/sumi) · [官网](https://sumivoice.com) · 个人维护 · 中文 README
 
 **macOS 全局语音听写工具：本地 Whisper 转写 + LLM 润色**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alan890104/sumi 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 31（+1）
 
 
 ---

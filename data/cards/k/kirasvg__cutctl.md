@@ -1,6 +1,6 @@
 # kirasvg/cutctl
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kirasvg/cutctl) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kirasvg/cutctl) · 个人维护
 
 **本地视频剪辑引擎兼 MCP server，让 AI agent 生成与渲染视频**
 
@@ -41,6 +41,18 @@ cutctl 在本地运行，agent 写入 JSON 时间线，cutctl 确定性渲染视
 > L3: cutctl is a local video editing engine and MCP server for AI agents. The agent writes the
 > L23: claude mcp add cutctl -- uvx cutctl mcp --workspace ~/my-project
 > L47: - **A small default tool list.** `cutctl mcp` lists 14 core tools, about 7 KB of schema.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kirasvg/cutctl 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gtxpz2021/LilithBridge
 
-⭐ 8 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gtxpz2021/LilithBridge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **《不/存在的莉莉丝》桌宠游戏的 LLM 伴侣 MOD，带长期记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

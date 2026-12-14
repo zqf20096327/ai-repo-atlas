@@ -1,6 +1,6 @@
 # SmartTensors/NMFk.jl
 
-⭐ 21 · HTML · GPL-3.0 · 推送 2026-10-05 · [GitHub](https://github.com/SmartTensors/NMFk.jl) · [官网](https://smarttensors.github.io/NMFk.jl/stable/) · 组织维护
+⭐ 21 · HTML · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/SmartTensors/NMFk.jl) · [官网](https://smarttensors.github.io/NMFk.jl/stable/) · 组织维护
 
 **自动估计特征数的非负矩阵分解无监督机器学习库**
 
@@ -46,12 +46,12 @@ SmartTensors 框架的 Julia 模块，实现带 k-means 聚类与物理约束的
 ```mermaid
 xychart-beta
     title "SmartTensors/NMFk.jl 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-14 20 → 2026-12-13 21（+1）
+2026-11-15 20 → 2026-12-14 21（+1）
 
 
 ---

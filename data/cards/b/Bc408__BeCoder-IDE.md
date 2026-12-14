@@ -1,6 +1,6 @@
 # Bc408/BeCoder-IDE
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Bc408/BeCoder-IDE) · [官网](https://ide.becoder.tech/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Bc408/BeCoder-IDE) · [官网](https://ide.becoder.tech/) · 个人维护 · 中文 README
 
 **面向 OI/ICPC 的 Windows C/C++ 竞赛编程编辑器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bc408/BeCoder-IDE 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 12（+1）
 
 
 ---

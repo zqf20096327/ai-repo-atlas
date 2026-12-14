@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide
 
-⭐ 60 · 推送 2026-12-08 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 67 · 推送 2026-12-08 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **教 AI 短剧团队用 CoreGold 虚拟卡管理海外渲染账单的指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 20 --> 63
-    line [23, 38, 60]
+    title "bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 19 --> 71
+    line [23, 38, 60, 67]
 ```
 
-2026-12-10 23 → 2026-12-13 60（+37）
+2026-12-10 23 → 2026-12-14 67（+44）
 
 
 ---

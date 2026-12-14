@@ -1,6 +1,6 @@
 # getagentseal/agentseal
 
-⭐ 390 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/getagentseal/agentseal) · [官网](https://agentseal.org) · 组织维护
+⭐ 392 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/getagentseal/agentseal) · [官网](https://agentseal.org) · 组织维护
 
 **AI agent 安全工具箱：扫描技能文件与 MCP 配置、测试提示注入抵抗力**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "getagentseal/agentseal 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 383 --> 391
-    line [384, 385, 384, 385, 386, 387, 388, 389, 390, 390]
+    title "getagentseal/agentseal 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 383 --> 393
+    line [385, 384, 385, 386, 387, 388, 389, 390, 392]
 ```
 
-2026-11-14 384 → 2026-12-13 390（+6）
+2026-11-15 385 → 2026-12-14 392（+7）
 
 
 ---

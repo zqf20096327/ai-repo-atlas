@@ -1,6 +1,6 @@
 # crismakes/Seven
 
-⭐ 84 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/crismakes/Seven) · 个人维护 · 中文 README
+⭐ 89 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/crismakes/Seven) · [官网](https://appseven.top/) · 个人维护 · 中文 README
 
 **原生 macOS 菜单栏工具：AI 翻译、截图标注、长截图与本机 OCR**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "crismakes/Seven 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 75 --> 85
-    line [76, 84]
+    title "crismakes/Seven 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 75 --> 90
+    line [76, 84, 89]
 ```
 
-2026-12-10 76 → 2026-12-13 84（+8）
+2026-12-10 76 → 2026-12-14 89（+13）
 
 
 ---

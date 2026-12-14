@@ -1,6 +1,6 @@
 # bigdata-ustc/Agent4Edu
 
-⭐ 104 · Python · 推送 2026-09-29 · [GitHub](https://github.com/bigdata-ustc/Agent4Edu) · 组织维护 · 中文 README
+⭐ 105 · Python · 推送 2026-09-29 · [GitHub](https://github.com/bigdata-ustc/Agent4Edu) · 组织维护 · 中文 README
 
 **用 LLM 智能体生成学习者答题行为模拟数据的教育研究代码库**
 
@@ -45,12 +45,12 @@ AAAI 2025 论文 Agent4Edu 的官方实现：构建 LLM 驱动的学习者智能
 ```mermaid
 xychart-beta
     title "bigdata-ustc/Agent4Edu 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 102 --> 106
+    line [103, 104, 105]
 ```
 
-2026-11-14 103 → 2026-12-13 104（+1）
+2026-11-15 103 → 2026-12-14 105（+2）
 
 
 ---

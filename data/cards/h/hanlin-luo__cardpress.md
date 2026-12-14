@@ -41,6 +41,18 @@
 > L24: - **零依赖安装**：CLI 仅用 Python 3 标准库 + 本机已有的 Chrome / Edge / Chromium（无需 `pip install`、无需服务器、素材不上传）；在线版纯浏览器运行。
 > L29: - **开箱即用 AI Agent Skill**：附带完整 `SKILL.md`，兼容 **Claude Code / Codex / Cursor / WorkBuddy / 豆包工作 / 千问办公 / Antigravity
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hanlin-luo/cardpress 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `4e89f3bb6eda` · [字段定义](../../DATASET.md)*

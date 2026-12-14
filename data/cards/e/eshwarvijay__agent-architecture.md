@@ -41,6 +41,18 @@
 > L27: them at Claude's fingertips, as **concepts you can apply in any framework**
 > L122: *Distilled from Antonio Gulli, “Agentic Design Patterns” (2025) — concepts only, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eshwarvijay/agent-architecture 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `acccd4dff22d` · [字段定义](../../DATASET.md)*

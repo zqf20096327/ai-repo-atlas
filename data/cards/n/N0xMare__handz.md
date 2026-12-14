@@ -1,6 +1,6 @@
 # N0xMare/handz
 
-⭐ 3 · Zig · MIT · 推送 2026-12-11 · [GitHub](https://github.com/N0xMare/handz) · 个人维护
+⭐ 3 · Zig · MIT · 推送 2026-12-13 · [GitHub](https://github.com/N0xMare/handz) · 个人维护
 
 **Zig 编写的轻量 agent 运行框架，提供 CLI/守护进程/ACP/MCP 多形态**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "N0xMare/handz 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 3（+0）
 
 
 ---

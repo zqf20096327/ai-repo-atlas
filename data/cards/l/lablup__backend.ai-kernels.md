@@ -45,12 +45,12 @@ Lablup 维护的 Backend.AI agent 内核容器配方仓库，列出官方支持�
 ```mermaid
 xychart-beta
     title "lablup/backend.ai-kernels 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-14 34 → 2026-12-13 34（+0）
+2026-11-15 34 → 2026-12-14 34（+0）
 
 
 ---

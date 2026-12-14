@@ -1,6 +1,6 @@
 # QwenLM/Qwen-SVG
 
-⭐ 2,713 · 推送 2026-12-11 · [GitHub](https://github.com/QwenLM/Qwen-SVG) · 组织维护 · 中文 README
+⭐ 2,979 · 推送 2026-12-11 · [GitHub](https://github.com/QwenLM/Qwen-SVG) · 组织维护 · 中文 README
 
 **以纯代码统一生成视觉、语言与音频的多模态方法**
 
@@ -45,13 +45,13 @@ Qwen-SVG 提出用统一的代码表示（SVG）同时生成图像、视频、�
 
 ```mermaid
 xychart-beta
-    title "QwenLM/Qwen-SVG 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 1902 --> 2786
-    line [1975, 2713]
+    title "QwenLM/Qwen-SVG 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1875 --> 3079
+    line [1975, 2713, 2979]
 ```
 
-2026-12-12 1,975 → 2026-12-13 2,713（+738）
+2026-12-12 1,975 → 2026-12-14 2,979（+1,004）
 
 
 ---

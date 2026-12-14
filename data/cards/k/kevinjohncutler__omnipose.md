@@ -44,13 +44,13 @@ Omnipose（显微图像细胞实例分割）代码库的重构工程（README �
 
 ```mermaid
 xychart-beta
-    title "kevinjohncutler/omnipose 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 165 --> 168
-    line [167, 166, 166]
+    title "kevinjohncutler/omnipose 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 165 --> 167
+    line [166, 166]
 ```
 
-2026-11-14 167 → 2026-12-13 166（-1）
+2026-11-15 166 → 2026-12-14 166（+0）
 
 
 ---

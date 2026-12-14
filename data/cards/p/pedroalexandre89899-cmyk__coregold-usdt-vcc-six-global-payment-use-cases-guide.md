@@ -1,6 +1,6 @@
 # pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide
 
-⭐ 78 · 推送 2026-12-03 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 85 · 推送 2026-12-03 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 USDT 开通 Visa/Mastercard 虚拟卡的 CoreGold 使用指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1 --> 85
-    line [8, 16, 27, 42, 58, 78]
+    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-six-global-payment-use-cases-guide 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1 --> 92
+    line [8, 16, 27, 42, 58, 78, 85]
 ```
 
-2026-12-04 8 → 2026-12-13 78（+70）
+2026-12-04 8 → 2026-12-14 85（+77）
 
 
 ---

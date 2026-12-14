@@ -1,6 +1,6 @@
 # igrbible/Ruach_Studio
 
-⭐ 144 · C++ · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护 · 中文 README
+⭐ 146 · C++ · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护 · 中文 README
 
 **本地运行的开源 AI 音乐生成工作站，围绕 YuE2 模型提供创作到成片全流程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "igrbible/Ruach_Studio 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 109 --> 147
-    line [112, 122, 125, 128, 135, 141, 144]
+    title "igrbible/Ruach_Studio 星数(近 8 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 109 --> 149
+    line [112, 122, 125, 128, 135, 141, 144, 146]
 ```
 
-2026-12-05 112 → 2026-12-13 144（+32）
+2026-12-05 112 → 2026-12-14 146（+34）
 
 
 ---

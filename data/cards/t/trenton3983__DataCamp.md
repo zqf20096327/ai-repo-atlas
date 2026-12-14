@@ -1,6 +1,6 @@
 # trenton3983/DataCamp
 
-⭐ 100 · Jupyter Notebook · 推送 2025-12-17 · [GitHub](https://github.com/trenton3983/DataCamp) · [官网](https://github.com/trenton3983/DataCamp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DataCamp 数据科学课程的个人学习笔记与代码仓库**
 

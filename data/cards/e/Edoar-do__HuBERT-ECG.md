@@ -1,6 +1,6 @@
 # Edoar-do/HuBERT-ECG
 
-⭐ 84 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Edoar-do/HuBERT-ECG) · 组织维护
+⭐ 85 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Edoar-do/HuBERT-ECG) · 组织维护
 
 **为心血管研究提供自监督 ECG 基础模型及训练微调工具**
 
@@ -46,12 +46,12 @@ HuBERT-ECG 是自监督预训练的心电（ECG）基础模型：在四国 910 �
 ```mermaid
 xychart-beta
     title "Edoar-do/HuBERT-ECG 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-11-14 83 → 2026-12-13 84（+1）
+2026-11-15 83 → 2026-12-14 85（+2）
 
 
 ---

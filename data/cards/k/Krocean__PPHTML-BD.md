@@ -1,6 +1,6 @@
 # Krocean/PPHTML-BD
 
-⭐ 167 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
+⭐ 169 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
 
 **把网页 HTML 嵌入 PowerPoint 幻灯片放映的 AI agent 技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Krocean/PPHTML-BD 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 81 --> 174
-    line [88, 98, 104, 105, 118, 132, 145, 159, 163, 167]
+    title "Krocean/PPHTML-BD 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 80 --> 177
+    line [88, 98, 104, 105, 118, 132, 145, 159, 163, 167, 169]
 ```
 
-2026-12-02 88 → 2026-12-13 167（+79）
+2026-12-02 88 → 2026-12-14 169（+81）
 
 
 ---

@@ -1,6 +1,6 @@
 # bimal1023/AI-native-engineer
 
-⭐ 10 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bimal1023/AI-native-engineer) · 个人维护
+⭐ 10 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bimal1023/AI-native-engineer) · 个人维护
 
 **软件工程师转型 AI/ML 工程的结构化学习课程（7 模块）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bimal1023/AI-native-engineer 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-13 10（+0）
+2026-12-12 10 → 2026-12-14 10（+0）
 
 
 ---

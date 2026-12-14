@@ -1,6 +1,6 @@
 # vancoder1/AsukaAI
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vancoder1/AsukaAI) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/vancoder1/AsukaAI) · 个人维护
 
 **本地离线语音 AI 陪伴应用：免按键对话、长期记忆、可改人设**
 
@@ -41,6 +41,18 @@
 > L9: Asuka hears you through the microphone, writes her answer with a language model running in Ollama and says it in her
 > L22: - **Offline**: Speech recognition, the language model and the voice all run on your machine. Once the models are do
 > L42: 3. Your words go to the model in **Ollama**, together with her personality, what she knows about you, her diary of 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vancoder1/AsukaAI 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-13 19 → 2026-12-14 19（+0）
 
 
 ---

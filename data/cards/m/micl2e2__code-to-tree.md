@@ -1,6 +1,6 @@
 # micl2e2/code-to-tree
 
-⭐ 90 · C · MIT · 推送 2026-03-14 · [GitHub](https://github.com/micl2e2/code-to-tree) · 个人维护
+⭐ 91 · C · MIT · 推送 2026-03-14 · [GitHub](https://github.com/micl2e2/code-to-tree) · 个人维护
 
 **把源代码转成 AST 的 MCP 服务器，单二进制无运行时依赖**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "micl2e2/code-to-tree 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 88 --> 92
+    line [89, 90, 91]
 ```
 
-2026-11-14 89 → 2026-12-13 90（+1）
+2026-11-15 89 → 2026-12-14 91（+2）
 
 
 ---

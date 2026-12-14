@@ -1,6 +1,6 @@
 # stackitcloud/rag-template
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/stackitcloud/rag-template) · [官网](https://www.stackit.de/en/) · 组织维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/stackitcloud/rag-template) · [官网](https://www.stackit.de/en/) · 组织维护
 
 **STACKIT 维护的 RAG 应用模板：构建 AI 聊天与文档管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stackitcloud/rag-template 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-12", "2026-12-14"]
     y-axis "stars" 84 --> 89
     line [86, 85, 86, 87, 88, 88]
 ```
 
-2026-11-14 86 → 2026-12-13 88（+2）
+2026-11-15 86 → 2026-12-14 88（+2）
 
 
 ---

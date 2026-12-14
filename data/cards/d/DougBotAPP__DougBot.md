@@ -1,6 +1,6 @@
 # DougBotAPP/DougBot
 
-⭐ 69 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/DougBotAPP/DougBot) · [官网](https://dougbot.app) · 组织维护
+⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/DougBotAPP/DougBot) · [官网](https://dougbot.app) · 组织维护
 
 **团队与 AI agent 协同工作的开源自托管工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DougBotAPP/DougBot 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 7 --> 74
-    line [12, 49, 64, 66, 69]
+    title "DougBotAPP/DougBot 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 6 --> 79
+    line [12, 49, 64, 66, 69, 73]
 ```
 
-2026-12-07 12 → 2026-12-13 69（+57）
+2026-12-07 12 → 2026-12-14 73（+61）
 
 
 ---

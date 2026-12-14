@@ -1,6 +1,6 @@
 # Lightningsobad/hackernews-daily-bot
 
-⭐ 3 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Lightningsobad/hackernews-daily-bot) · [官网](https://news.ycombinator.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Telegram 机器人：每日推送 Hacker News AI 与编程要闻摘要**
 

@@ -1,6 +1,6 @@
 # yuuichieguchi/MomongaCode
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yuuichieguchi/MomongaCode) · [官网](https://momongacode.com/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yuuichieguchi/MomongaCode) · [官网](https://momongacode.com/) · 个人维护
 
 **面向终端的 AI 编码 agent：以可验证边界管理上下文与安全**
 
@@ -45,12 +45,12 @@ MomongaCode 是运行于终端的开源 AI 编码 agent，核心围绕可验证�
 ```mermaid
 xychart-beta
     title "yuuichieguchi/MomongaCode 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-13 3（+0）
+2026-12-05 3 → 2026-12-14 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # GetBelki/SEO-GEO-Playbook
 
-⭐ 8 · CC-BY-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/GetBelki/SEO-GEO-Playbook) · [官网](https://getbelki.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向电商的 SEO/GEO 知识库：AI 助手可引用的带出处参考**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

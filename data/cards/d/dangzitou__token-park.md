@@ -1,6 +1,6 @@
 # dangzitou/token-park
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dangzitou/token-park) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dangzitou/token-park) · 个人维护 · 中文 README
 
 **LLM 与人类同台的像素风棋牌对战竞技场**
 
@@ -47,12 +47,12 @@ TokenPark 是一个 16-bit 像素风格的实时对战平台，提供 6 种可�
 ```mermaid
 xychart-beta
     title "dangzitou/token-park 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-12 4 → 2026-12-13 4（+0）
+2026-12-12 4 → 2026-12-14 6（+2）
 
 
 ---

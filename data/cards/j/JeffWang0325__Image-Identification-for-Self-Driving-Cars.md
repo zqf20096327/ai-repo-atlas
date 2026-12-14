@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JeffWang0325/Image-Identification-for-Self-Driving-Cars 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
     y-axis "stars" 50 --> 53
     line [52, 51, 51]
 ```
 
-2026-11-14 52 → 2026-12-13 51（-1）
+2026-11-15 52 → 2026-12-14 51（-1）
 
 
 ---

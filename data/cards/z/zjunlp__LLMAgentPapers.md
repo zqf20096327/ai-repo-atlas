@@ -1,10 +1,10 @@
 # zjunlp/LLMAgentPapers
 
-⭐ 3,155 · 推送 2026-12-10 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护
+⭐ 3,155 · 推送 2026-12-12 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护 · 中文 README
 
-**研究者按主题浏览 LLM Agent 论文的必读清单**
+**为研究者整理的 LLM Agent 必读论文清单**
 
-以列表形式维护的论文集合，收录大语言模型 Agent 相关文献，按 Overview、Agent（含 Personality、Memory、Planning 等小节）等类别组织条目，每条给出标题、作者、arXiv 链接与时间。仓库由浙江大学 Zjunlp 团队创建于 2023-06 并持续更新，同时链接同系列的 Prompt4ReasoningPapers、KnowledgeEditingPapers 等清单。README 不含安装或运行内容，仅提供阅读索引。
+由 zjunlp 维护的论文聚合清单，按 Overview、Agent（含 Personality、Memory、Planning 等小节）等类别收录大语言模型智能体相关论文，条目含作者、arXiv 链接与发表时间，并持续更新（仓库自 2023-06 创建维护 Multi-agents 论文列表，2024-03 增补 KnowAgent 论文）。另链接同团队维护的 Prompt4ReasoningPapers、KnowledgeEditingPapers 等其他论文清单。仓库采用 MIT 许可，本身不含代码或可运行组件。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 按 Overview/Personality/Memory/Planning 等主题分节的论文索引
-- 每条文献附 arXiv 链接、作者与发表时间
-- 关联同系列其他论文清单（推理、知识编辑）
-- 自 2023-06 起持续更新并发布公告
+- 按 Overview、Personality、Memory、Planning 等类别组织论文条目
+- 每条论文含作者列表、arXiv 链接与时间
+- 持续更新并关联同系列论文清单
+- MIT 许可
 
 ## 适用场景
 
-- 查找 LLM Agent 方向的综述与代表性论文
-- 按记忆、规划等主题浏览相关文献
-- 跟进 Agent 领域新收录论文
+- 系统了解 LLM Agent 领域的代表性论文
+- 做智能体记忆、规划等方向研究前查找文献
+- 跟踪该团队维护的相关论文列表
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: Must-read Papers on Large Language Model Agents.
 > L25: ## 🌄 Papers
+> L19: - **[2023-06]** We create this repository to maintain a paper list on *Multi-agents*.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zjunlp/LLMAgentPapers 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 3144 --> 3156
-    line [3145, 3146, 3149, 3150, 3149, 3150, 3149, 3150, 3151, 3153, 3152, 3153, 3155, 3155]
+    title "zjunlp/LLMAgentPapers 星数(近 13 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 3145 --> 3156
+    line [3146, 3149, 3150, 3149, 3150, 3149, 3150, 3151, 3153, 3152, 3153, 3155, 3155]
 ```
 
-2026-11-14 3,145 → 2026-12-13 3,155（+10）
+2026-11-15 3,146 → 2026-12-14 3,155（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `417521a0a4de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b7f9b7f42fa7` · [字段定义](../../DATASET.md)*

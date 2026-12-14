@@ -1,6 +1,6 @@
 # JayDev-27/claude-desktop-ditto
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/JayDev-27/claude-desktop-ditto) · [官网](https://jaydev-27.github.io/claude-desktop-ditto/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/JayDev-27/claude-desktop-ditto) · [官网](https://jaydev-27.github.io/claude-desktop-ditto/) · 个人维护
 
 **macOS 桌面工作区：本地/自有模型聊天并在项目中运行五种编码 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JayDev-27/claude-desktop-ditto 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-14"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 10（+7）
 
 
 ---

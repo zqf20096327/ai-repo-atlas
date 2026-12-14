@@ -1,6 +1,6 @@
 # milvus-io/web-content
 
-⭐ 139 · MDX · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/milvus-io/web-content) · [官网](https://milvus.io/) · 组织维护
+⭐ 139 · MDX · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/milvus-io/web-content) · [官网](https://milvus.io/) · 组织维护
 
 **Milvus 官网的文档、博客与训练营内容仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/web-content 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-11-14 139 → 2026-12-13 139（+0）
+2026-11-15 139 → 2026-12-14 139（+0）
 
 
 ---

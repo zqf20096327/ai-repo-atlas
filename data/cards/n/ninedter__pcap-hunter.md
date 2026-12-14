@@ -1,6 +1,6 @@
 # ninedter/pcap-hunter
 
-⭐ 178 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ninedter/pcap-hunter) · 个人维护 · 中文 README
+⭐ 182 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ninedter/pcap-hunter) · 个人维护 · 中文 README
 
 **面向 SOC/DFIR 分析师的 PCAP 威胁狩猎工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ninedter/pcap-hunter 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-30", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 173 --> 179
-    line [174, 176, 177, 178, 178]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-30", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 173 --> 183
+    line [174, 176, 177, 178, 182]
 ```
 
-2026-11-14 174 → 2026-12-13 178（+4）
+2026-11-15 174 → 2026-12-14 182（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # JinghaoZhao/podlocal
 
-⭐ 5 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/JinghaoZhao/podlocal) · [官网](https://podlocal.madvincent.app) · 个人维护 · 中文 README
+⭐ 5 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JinghaoZhao/podlocal) · [官网](https://podlocal.madvincent.app) · 个人维护 · 中文 README
 
 **本地优先的 AI 播客客户端与知识库，转写+双语笔记+RAG 问答**
 
@@ -41,6 +41,18 @@
 > L5: **Open-source, AI-native local podcast client & knowledge base — a local-first Podwise & Snipd alternative with buil
 > L10: Local ASR: MLX + CoreML + faster-whisper
 > L19: **PodLocal** turns any podcast into a fast, private, searchable knowledge base — **100% local and self-hosted**, wi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JinghaoZhao/podlocal 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-13 5 → 2026-12-14 5（+0）
 
 
 ---

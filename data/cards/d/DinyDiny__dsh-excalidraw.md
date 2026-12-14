@@ -41,6 +41,18 @@ DSH 的插件，在右侧边栏挂载真正的 Excalidraw 编辑器（@excalidra
 > L41: - **Five agent tools**: import, refresh from Excalidraw+, open, export, and read the scene the tab is showing.
 > L91: - **DSH** `>= 0.2.1-rc.1 < 0.3.0`. The editor tab uses DSH's right sidebar; the SVG view works on a stock DSH.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DinyDiny/dsh-excalidraw 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3d87314713b1` · [字段定义](../../DATASET.md)*

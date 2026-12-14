@@ -1,6 +1,6 @@
 # mrmos/cosmos-mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
 
 **给 AI 客户端用的 cosmos.so 非官方 MCP 服务器：搜索与收藏视觉素材**
 
@@ -45,13 +45,13 @@ cosmos.so 视觉发现站的非官方 MCP 服务器，让 Claude、Cursor 等 MC
 
 ```mermaid
 xychart-beta
-    title "mrmos/cosmos-mcp 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 14 --> 25
-    line [15, 17, 18, 19, 21, 22, 23, 24, 24]
+    title "mrmos/cosmos-mcp 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 16 --> 26
+    line [17, 18, 19, 21, 22, 23, 24, 25]
 ```
 
-2026-11-14 15 → 2026-12-13 24（+9）
+2026-11-15 17 → 2026-12-14 25（+8）
 
 
 ---

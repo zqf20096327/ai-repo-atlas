@@ -1,6 +1,6 @@
 # spleck/claw-dashboard
 
-⭐ 121 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/spleck/claw-dashboard) · [官网](https://www.npmjs.com/package/claw-dashboard) · 个人维护
+⭐ 120 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/spleck/claw-dashboard) · [官网](https://www.npmjs.com/package/claw-dashboard) · 个人维护
 
 **为 OpenClaw 网关运维者提供终端实时监控面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spleck/claw-dashboard 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
-    y-axis "stars" 120 --> 123
-    line [122, 121, 121]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
+    y-axis "stars" 119 --> 123
+    line [122, 121, 120]
 ```
 
-2026-11-14 122 → 2026-12-13 121（-1）
+2026-11-15 122 → 2026-12-14 120（-2）
 
 
 ---

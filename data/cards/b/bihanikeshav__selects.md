@@ -1,6 +1,6 @@
 # bihanikeshav/selects
 
-⭐ 10 · Kotlin · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bihanikeshav/selects) · [官网](http://selects.best) · 个人维护
+⭐ 10 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bihanikeshav/selects) · [官网](http://selects.best) · 个人维护
 
 **为旅行摄影师提供本地离线的 AI 照片筛选与管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bihanikeshav/selects 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-13"]
+    x-axis ["2026-12-03", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-13 10（+0）
+2026-12-03 10 → 2026-12-14 10（+0）
 
 
 ---

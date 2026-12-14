@@ -1,6 +1,6 @@
 # intel/openvino-ai-plugins-gimp
 
-⭐ 811 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/intel/openvino-ai-plugins-gimp) · 组织维护
+⭐ 811 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/intel/openvino-ai-plugins-gimp) · 组织维护
 
 **给 GIMP 用户的 OpenVINO AI 插件集：图像生成/超分/语义分割**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "intel/openvino-ai-plugins-gimp 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-14"]
     y-axis "stars" 806 --> 813
     line [807, 809, 810, 811, 812, 811, 811]
 ```
 
-2026-11-14 807 → 2026-12-13 811（+4）
+2026-11-15 807 → 2026-12-14 811（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # jennyzzt/awesome-open-ended
 
-⭐ 483 · 推送 2026-12-03 · [GitHub](https://github.com/jennyzzt/awesome-open-ended) · 个人维护
+⭐ 484 · 推送 2026-12-03 · [GitHub](https://github.com/jennyzzt/awesome-open-ended) · 个人维护
 
 **面向 AI 研究者的开放式学习论文与资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jennyzzt/awesome-open-ended 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-22", "2026-12-04", "2026-12-13"]
-    y-axis "stars" 479 --> 484
-    line [480, 481, 482, 483, 483]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-22", "2026-12-04", "2026-12-14"]
+    y-axis "stars" 479 --> 485
+    line [480, 481, 482, 483, 484]
 ```
 
-2026-11-14 480 → 2026-12-13 483（+3）
+2026-11-15 480 → 2026-12-14 484（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # kexinoh/free-OKC
 
-⭐ 132 · Python · MIT · 推送 2026-01-03 · [GitHub](https://github.com/kexinoh/free-OKC) · 个人维护 · 中文 README
+⭐ 133 · Python · MIT · 推送 2026-01-03 · [GitHub](https://github.com/kexinoh/free-OKC) · 个人维护 · 中文 README
 
 **自托管复现 Moonshot OK Computer agent 的虚拟机编排层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kexinoh/free-OKC 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 131 --> 133
-    line [132, 132]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 131 --> 134
+    line [132, 133]
 ```
 
-2026-11-14 132 → 2026-12-13 132（+0）
+2026-11-15 132 → 2026-12-14 133（+1）
 
 
 ---

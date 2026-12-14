@@ -1,6 +1,6 @@
 # sjh9714/krea2-wildcards
 
-⭐ 35 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sjh9714/krea2-wildcards) · [官网](https://sjh9714.github.io/krea2-wildcards/) · 个人维护
+⭐ 36 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sjh9714/krea2-wildcards) · [官网](https://sjh9714.github.io/krea2-wildcards/) · 个人维护
 
 **给 AI 图像创作者的 514 条 Krea 2 Turbo 提示词合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sjh9714/krea2-wildcards 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-14 34 → 2026-12-13 35（+1）
+2026-11-15 34 → 2026-12-14 36（+2）
 
 
 ---

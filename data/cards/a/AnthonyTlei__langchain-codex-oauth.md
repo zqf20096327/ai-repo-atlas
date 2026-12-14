@@ -45,12 +45,12 @@ Python 适配器库，将 ChatGPT Plus/Pro 订阅包含的 Codex 模型包装为
 ```mermaid
 xychart-beta
     title "AnthonyTlei/langchain-codex-oauth 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 14（+0）
 
 
 ---

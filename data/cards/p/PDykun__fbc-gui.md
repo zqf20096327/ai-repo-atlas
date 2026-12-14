@@ -1,6 +1,6 @@
 # PDykun/fbc-gui
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/PDykun/fbc-gui) · [官网](https://pashka.eu/fbc_gui/) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PDykun/fbc-gui) · [官网](https://pashka.eu/fbc_gui/) · 个人维护
 
 **面向电子书用户的桌面 FB2/INPX 书库与格式转换工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PDykun/fbc-gui 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "PDykun/fbc-gui 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 3 --> 6
-    line [5, 4]
+    line [5, 4, 4]
 ```
 
-2026-12-12 5 → 2026-12-13 4（-1）
+2026-12-12 5 → 2026-12-14 4（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # birdayz/bruh
 
-⭐ 3 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/birdayz/bruh) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/birdayz/bruh) · 个人维护
 
 **Rust 编写的编码与个人自动化 agent harness，含终端/Web UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "birdayz/bruh 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 3（+0）
 
 
 ---

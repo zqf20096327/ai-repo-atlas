@@ -1,6 +1,6 @@
 # study8677/open-gpt-live
 
-⭐ 22 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/study8677/open-gpt-live) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/study8677/open-gpt-live) · 个人维护 · 中文 README
 
 **自托管实时语音 AI 会话层：浏览器语音对话可打断、可观测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "study8677/open-gpt-live 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-14 21 → 2026-12-13 22（+1）
+2026-11-15 21 → 2026-12-14 22（+1）
 
 
 ---

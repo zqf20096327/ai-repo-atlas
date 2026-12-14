@@ -1,6 +1,6 @@
 # gabrielerandazzo/iGemini
 
-⭐ 69 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/gabrielerandazzo/iGemini) · 个人维护
+⭐ 70 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/gabrielerandazzo/iGemini) · 个人维护
 
 **在 Apple 生态调用 Google Gemini 的快捷指令（Shortcuts）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gabrielerandazzo/iGemini 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 65 --> 70
-    line [66, 67, 68, 69]
+    title "gabrielerandazzo/iGemini 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 65 --> 71
+    line [66, 67, 68, 69, 70]
 ```
 
-2026-11-14 66 → 2026-12-13 69（+3）
+2026-11-15 66 → 2026-12-14 70（+4）
 
 
 ---

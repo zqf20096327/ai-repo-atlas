@@ -1,6 +1,6 @@
 # wquguru/skills
 
-⭐ 94 · HTML · 推送 2026-10-07 · [GitHub](https://github.com/wquguru/skills) · [官网](https://wquguru.github.io/skills) · 个人维护
+⭐ 94 · Python · 推送 2026-12-12 · [GitHub](https://github.com/wquguru/skills) · [官网](https://wquguru.github.io/skills) · 个人维护
 
 **面向 Claude Code/Codex/Grok 的实用 Agent 技能合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wquguru/skills 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-14 94 → 2026-12-13 94（+0）
+2026-11-15 94 → 2026-12-14 94（+0）
 
 
 ---

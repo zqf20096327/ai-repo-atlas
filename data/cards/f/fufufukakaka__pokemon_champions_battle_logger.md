@@ -1,6 +1,6 @@
 # fufufukakaka/pokemon_champions_battle_logger
 
-⭐ 62 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护
+⭐ 63 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护
 
 **自动录制并解析宝可梦 Champions 对战数据、生成复盘分析的桌面工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fufufukakaka/pokemon_champions_battle_logger 星数(近 11 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 53 --> 63
-    line [54, 55, 57, 58, 59, 60, 61, 60, 61, 62, 62]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 53 --> 64
+    line [54, 55, 57, 58, 59, 60, 61, 60, 61, 62, 63]
 ```
 
-2026-11-14 54 → 2026-12-13 62（+8）
+2026-11-15 54 → 2026-12-14 63（+9）
 
 
 ---

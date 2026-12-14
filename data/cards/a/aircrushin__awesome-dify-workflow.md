@@ -1,6 +1,6 @@
 # aircrushin/awesome-dify-workflow
 
-⭐ 43 · 推送 2026-11-04 · [GitHub](https://github.com/aircrushin/awesome-dify-workflow) · 个人维护 · 中文 README
+⭐ 44 · 推送 2026-11-04 · [GitHub](https://github.com/aircrushin/awesome-dify-workflow) · 个人维护 · 中文 README
 
 **给 Dify 用户提供可导入的工作流 DSL 合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aircrushin/awesome-dify-workflow 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-12-13"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-11-15", "2026-11-22", "2026-12-14"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-14 42 → 2026-12-13 43（+1）
+2026-11-15 42 → 2026-12-14 44（+2）
 
 
 ---

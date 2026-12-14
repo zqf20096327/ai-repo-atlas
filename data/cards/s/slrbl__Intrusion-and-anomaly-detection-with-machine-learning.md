@@ -47,12 +47,12 @@ Webhawk 是一个面向安全运营的日志攻击检测工具：将原始日志
 ```mermaid
 xychart-beta
     title "slrbl/Intrusion-and-anomaly-detection-with-machine-learning 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-07", "2026-12-14"]
     y-axis "stars" 174 --> 177
     line [175, 176, 176]
 ```
 
-2026-11-14 175 → 2026-12-13 176（+1）
+2026-11-15 175 → 2026-12-14 176（+1）
 
 
 ---

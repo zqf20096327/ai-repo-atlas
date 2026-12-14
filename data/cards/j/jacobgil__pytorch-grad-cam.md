@@ -1,10 +1,10 @@
 # jacobgil/pytorch-grad-cam
 
-⭐ 13,028 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jacobgil/pytorch-grad-cam) · [官网](https://jacobgil.github.io/pytorch-gradcam-book) · 个人维护
+⭐ 13,030 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jacobgil/pytorch-grad-cam) · [官网](https://jacobgil.github.io/pytorch-gradcam-book) · 个人维护
 
-**给视觉模型开发者的像素级归因解释库（20+ CAM 方法）**
+**计算机视觉模型预测解释库：生成像素归因热力图**
 
-基于 PyTorch 的计算机视觉可解释性库，提供 GradCAM、ScoreCAM、EigenCAM、ShapleyCAM 等 20 余种像素归因方法，支持分类、目标检测、语义分割、嵌入相似度与 CLIP 场景，兼容 CNN 与 Vision Transformer；通过 reshape_transform 与 model_target 两个机制适配新架构与非分类任务，并附解释质量评估指标、平滑选项与批量实现。以 pip 包分发，另带示例脚本与 notebook 教程，MIT 许可。
+面向 PyTorch 的可解释性库，提供 GradCAM、HiResCAM、ScoreCAM、EigenCAM 等 18 种像素归因方法，覆盖分类、目标检测、语义分割、嵌入相似度与 CLIP 文本提示解释。通过 reshape_transform 与 model_target 两个抽象适配 ViT/SwinT 等新架构与非分类任务，支持 1D 信号（ECG/EEG）。附带解释可信度评估指标与 aug/eigen 两种平滑方法，以及 SESS 多尺度滑动窗口包装器。以 PyPI 包发布，另附多个 Jupyter 教程。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 20+ 种像素归因方法（GradCAM/ScoreCAM/EigenCAM/SESS 等）
-- 支持分类、目标检测、语义分割、嵌入相似度与 1D 信号
-- 通过 reshape_transform/model_target 适配 ViT 等新架构
-- 内置解释可信度评估指标与 aug/eigen 平滑选项
+- 18 种像素归因方法（GradCAM/ScoreCAM/AblationCAM/EigenCAM 等）
+- 支持分类、目标检测、语义分割、嵌入相似度与 CLIP
+- 内置解释可信度评估指标与 aug/eigen 平滑
+- 支持 ViT/SwinT 架构与 1D 信号输入
 
 ## 适用场景
 
-- 诊断分类或检测模型预测依据的图像区域
-- 研究工作中对比与评估新解释算法
-- 为 HuggingFace 图像分类模型生成可视化解释
+- 诊断视觉模型预测依据的区域，排查误判原因
+- 为检测结果或分割输出生成类别激活热力图
+- 研究中对比与评估新解释方法的忠实度
 
 ## 场景标签
 
- · 领域:机器学习/可解释性工具
+ · 领域:机器学习/模型可解释性
 
 ## 证据(README 行号)
 
+> L6: # Advanced AI explainability for PyTorch
 > L12: This is a package with state of the art methods for Explainable AI for computer vision.
-> L21: ⭐ Advanced use cases: Works with Classification, Object Detection, Semantic Segmentation, Embedding-similarity and 
+> L17: ⭐ Comprehensive collection of Pixel Attribution methods for Computer Vision.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jacobgil/pytorch-grad-cam 星数(近 18 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 13011 --> 13029
-    line [13013, 13012, 13014, 13013, 13014, 13015, 13016, 13018, 13020, 13021, 13022, 13023, 13022, 13024, 13025, 13026, 13027, 13028]
+    title "jacobgil/pytorch-grad-cam 星数(近 19 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 13011 --> 13031
+    line [13013, 13012, 13014, 13013, 13014, 13015, 13016, 13018, 13020, 13021, 13022, 13023, 13022, 13024, 13025, 13026, 13027, 13028, 13030]
 ```
 
-2026-11-14 13,013 → 2026-12-13 13,028（+15）
+2026-11-15 13,013 → 2026-12-14 13,030（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `89d66dc2403c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f8f5d98cc0a7` · [字段定义](../../DATASET.md)*

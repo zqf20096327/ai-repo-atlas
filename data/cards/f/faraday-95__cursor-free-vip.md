@@ -1,6 +1,6 @@
 # faraday-95/cursor-free-vip
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/faraday-95/cursor-free-vip) · [官网](https://faraday-95.github.io) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/faraday-95/cursor-free-vip) · [官网](https://faraday-95.github.io) · 个人维护
 
 **自动化 Cursor 账号注册与试用管理的工具**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "faraday-95/cursor-free-vip 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-14 15 → 2026-12-13 15（+0）
+2026-11-15 15 → 2026-12-14 16（+1）
 
 
 ---

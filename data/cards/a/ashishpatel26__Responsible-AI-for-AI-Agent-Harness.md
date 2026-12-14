@@ -1,6 +1,6 @@
 # ashishpatel26/Responsible-AI-for-AI-Agent-Harness
 
-⭐ 3 · Python · 推送 2026-10-28 · [GitHub](https://github.com/ashishpatel26/Responsible-AI-for-AI-Agent-Harness) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Agno+Ollama 的负责任 Agent 控制演示集**
 

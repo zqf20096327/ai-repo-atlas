@@ -1,6 +1,6 @@
 # MaxonT/aisync
 
-⭐ 53 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MaxonT/aisync) · [官网](https://maxont.github.io/aisync/) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MaxonT/aisync) · [官网](https://maxont.github.io/aisync/) · 个人维护 · 中文 README
 
 **多 AI 编码代理的共享上下文、文件声明与日志审计中心**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MaxonT/aisync 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 44 --> 55
-    line [45, 47, 48, 49, 50, 53, 54, 53, 53]
+    title "MaxonT/aisync 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 46 --> 55
+    line [47, 48, 49, 50, 53, 54, 53, 53]
 ```
 
-2026-11-14 45 → 2026-12-13 53（+8）
+2026-11-15 47 → 2026-12-14 53（+6）
 
 
 ---

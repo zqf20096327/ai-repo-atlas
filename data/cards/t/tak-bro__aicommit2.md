@@ -2,9 +2,9 @@
 
 ⭐ 533 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://www.npmjs.com/package/aicommit2) · 个人维护
 
-**用多家 AI 为 Git/Jujutsu 生成 commit 消息的 CLI**
+**为 Git/Jujutsu 提交自动生成 AI 提交信息的 CLI**
 
-命令行工具：读取 git diff（暂存变更），发送给用户配置的 AI 服务，返回生成的 commit 消息供用户选择后提交。支持 Git、YADM、Jujutsu 三种版本控制系统并自动检测仓库类型；可同时向多个 AI 发请求并挑选结果，支持 prepare-commit-msg hook、已有提交消息重写、提交前 AI 代码审查、自定义 prompt 模板与 diff 压缩（声称减少 30-60% token）。需至少配置一个 provider；Homebrew 安装不含 Copilot SDK 支持；diff 过大时可能报错，需减小提交单元。
+一个命令行工具：读取 git diff（或 yadm/jj 仓库的变更），发送给用户配置的 AI 服务，返回并让用户挑选提交信息后完成提交。支持 Git、YADM、Jujutsu 三种版本控制系统并自动检测；可同时向多个 AI 发起请求择优，可配置任意 OpenAI 兼容 API，可自定义系统提示词，支持 prepare-commit-msg hook、提交前 AI 代码审查与已有提交的信息重写。安装需 Node.js v18+、Git 2.13+，且至少配置一个 provider。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 同时请求多个 AI 并从结果中挑选 commit 消息
-- 支持 Git/YADM/Jujutsu 仓库自动检测与 prepare-commit-msg hook
-- OpenAI API 兼容：可接入任何实现该规范的服务
-- 提交前 AI 代码审查（含严重级别）与 rewrite 子命令
+- 同时请求多个 AI 并生成多条候选提交信息供选择
+- 支持 Git/YADM/Jujutsu 三种仓库的自动检测与 hook 集成
+- 支持任意 OpenAI API 规范兼容服务作为后端
+- 智能 diff 压缩减少 30-60% token 用量
 
 ## 适用场景
 
-- 每次 git add 后自动生成规范的 commit 消息
-- 在 dotfiles 管理工具 YADM 中生成提交说明
-- 用 Jujutsu 工作流时自动生成提交描述
-- 提交前让 AI 先做一次结构化代码审查
+- 写完代码后快速生成规范格式的提交信息
+- 管理 dotfiles 的 YADM 仓库提交信息生成
+- 用 Jujutsu 仓库时自动生成 describe 信息
+- 提交前让 AI 做带严重级别的代码审查
 
 ## 场景标签
 
-`代码审查` `代码生成` · 领域:编码与开发
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "tak-bro/aicommit2 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 528 --> 534
-    line [532, 533, 532, 531, 529, 530, 531, 532, 533]
+    line [533, 532, 531, 529, 530, 531, 532, 533, 533]
 ```
 
-2026-11-14 532 → 2026-12-13 533（+1）
+2026-11-15 533 → 2026-12-14 533（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `82aeb0c1ae9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c92c89eea74e` · [字段定义](../../DATASET.md)*

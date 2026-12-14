@@ -42,6 +42,18 @@ Collabora 维护的媒体管线库：为检测、跟踪、姿态、深度、分�
 > L9: ModelPipe provides one Python element per task, plus base classes and inference
 > L17:  - object detection and zero-shot detection
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "collabora/modelpipe 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-13 47 → 2026-12-14 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `239f6d7b53f8` · [字段定义](../../DATASET.md)*

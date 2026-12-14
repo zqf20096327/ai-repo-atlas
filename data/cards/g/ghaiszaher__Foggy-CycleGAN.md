@@ -45,12 +45,12 @@ Debrecen 大学计算机硕士论文《Simulating Weather Conditions on Digital 
 ```mermaid
 xychart-beta
     title "ghaiszaher/Foggy-CycleGAN 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-12-12 82 → 2026-12-13 82（+0）
+2026-12-12 82 → 2026-12-14 82（+0）
 
 
 ---

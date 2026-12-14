@@ -1,6 +1,6 @@
 # yanstd888/9routerx-vscode
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yanstd888/9routerx-vscode) · [官网](https://github.com/yanstd888/9routerx) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yanstd888/9routerx-vscode) · [官网](https://github.com/yanstd888/9routerx) · 个人维护
 
 **面向开发者的 VS Code 扩展：将本地 9RouterX 网关模型接入编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanstd888/9routerx-vscode 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 29 --> 61
-    line [31, 41, 50, 54, 55, 59]
+    title "yanstd888/9routerx-vscode 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 28 --> 66
+    line [31, 41, 50, 54, 55, 59, 63]
 ```
 
-2026-12-06 31 → 2026-12-13 59（+28）
+2026-12-06 31 → 2026-12-14 63（+32）
 
 
 ---

@@ -1,6 +1,6 @@
 # AUB-HTP/AUB-HTP
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AUB-HTP/AUB-HTP) · [官网](https://aub-htp.github.io/AUB-HTP/) · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AUB-HTP/AUB-HTP) · [官网](https://aub-htp.github.io/AUB-HTP/) · 组织维护
 
 **分析 Alpha 稳定（重尾）分布的 Python 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AUB-HTP/AUB-HTP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-13"]
+    x-axis ["2026-11-30", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-13 10（+0）
+2026-11-30 10 → 2026-12-14 10（+0）
 
 
 ---

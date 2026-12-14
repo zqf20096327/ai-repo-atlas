@@ -41,6 +41,18 @@
 > L32: changes every run. Here, the LLM never produces a market figure. Competition,
 > L207: - No machine learning, training, or ranking prediction — scoring is rule-based.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ahad690/fiverr-gig-optimizer 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `5db61c97f0f0` · [字段定义](../../DATASET.md)*

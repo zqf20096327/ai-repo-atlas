@@ -1,10 +1,10 @@
 # rush86999/atom
 
-⭐ 914 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/rush86999/atom) · [官网](https://github.com/rush86999/atom/blob/main/docs/getting_started/quick-start.md) · 个人维护
+⭐ 914 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rush86999/atom) · [官网](https://github.com/rush86999/atom/blob/main/docs/getting_started/quick-start.md) · 个人维护
 
-**自托管业务流程 AI 员工平台：教学规则、审核来源、批准动作**
+**给运营团队的自托管 AI 员工与工作流自动化平台**
 
-面向运营团队与开发者的开源工作区，自动化需要业务上下文、人工审批与审计记录的工作。核心机制：将业务规则、字段映射、可接受修正保存为可复用课程供 agent 运行时使用；检查 agent 的来源、计算与交付物并接受修正作为训练；通过权限、策略与人工检查点控制动作审批。本地示例无需生成式 AI 模型与 API key 即可完成报价流程；接入外部模型时单租户部署，数据遵循所选服务条款。AGPL v3 许可。
+Atom 是一个自托管的开源工作区，用于将需要业务上下文、人工审批与审计记录的工作交给 agent 处理。核心机制包括：把业务规则、字段映射与修正保存为可复用的训练课程（lessons），运行时注入 agent；对产出进行来源与计算核查；通过权限、策略与人工检查点控制哪些操作需审批。内置本地样例（读取 CSV 按定价规则生成 Word 报价单）可在无模型、无 API key 下离线完成；需 Git、Python 3.11–3.13、Node.js 20.9+ 与 npm，通过 make 命令安装运行，单租户部署。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 教学-纠正机制：保存规则与修正为可复用课程
-- 权限、策略与人工检查点的审批控制
-- 本地示例流程无需生成式模型、API key 或联网账户
-- 连接器：Gmail、Google Drive、Google Calendar、Notion 等主题标签所列
+- 训练课程机制：规则、修正与文档指令可保存复用
+- 人工审批与权限检查点，含来源与计算的产出核查
+- 本地样例无需生成式模型或 API key 即可离线运行
+- 支持接入自选模型提供商或本地模型（Ollama）
 
 ## 适用场景
 
-- 自动准备需业务规则校验的销售报价并人工审核结果
-- 等待缺失信息后恢复原任务并留审计记录
-- 用本地模型处理需留在自有硬件上的数据
-- 审批制业务动作（如邮件发送）前的来源核对
+- 让 agent 按教学规则准备销售报价单并人工复核
+- 按主题路由客服请求或发票问题并审查运行回执
+- 缺少信息时挂起任务，信息到达后恢复继续执行
+- 用 Canvas 小应用搭建数据录入等重复性小工具
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # Atom — Self-hosted AI agents for business workflows
 > L5: Atom is an open-source workspace for operations teams and developers automating
-> L67: - **Teach your process.** Save business rules, field mappings, accepted
-> L74: - **Decide when an agent needs approval.** Use permissions, policies, and human
+> L17: **Get a completed quote without a generative AI model, API key, or connected
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rush86999/atom 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-10", "2026-12-13"]
+    title "rush86999/atom 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-10", "2026-12-14"]
     y-axis "stars" 911 --> 916
-    line [914, 915, 914, 913, 912, 913, 914, 914]
+    line [915, 914, 913, 912, 913, 914, 914]
 ```
 
-2026-11-14 914 → 2026-12-13 914（+0）
+2026-11-15 915 → 2026-12-14 914（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `4fef79ad39a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `880cfffb20fc` · [字段定义](../../DATASET.md)*

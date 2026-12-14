@@ -1,6 +1,6 @@
 # EthanSK/agent-bridge
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/EthanSK/agent-bridge) · [官网](https://ethansk.github.io/agent-bridge/) · 个人维护
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/EthanSK/agent-bridge) · [官网](https://ethansk.github.io/agent-bridge/) · 个人维护
 
 **让多台机器上的 AI agent 会话通过 SSH 互通消息**
 
@@ -46,12 +46,12 @@ agent-bridge 让运行中的 agent harness 会话（Claude Code、OpenClaw、Cod
 ```mermaid
 xychart-beta
     title "EthanSK/agent-bridge 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-14 12 → 2026-12-13 14（+2）
+2026-11-15 12 → 2026-12-14 15（+3）
 
 
 ---

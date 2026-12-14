@@ -1,6 +1,6 @@
 # Lianues/PureTavern
 
-⭐ 47 · JavaScript · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Lianues/PureTavern) · 个人维护 · 中文 README
+⭐ 48 · JavaScript · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Lianues/PureTavern) · 个人维护 · 中文 README
 
 **无需后端的 SillyTavern 第三方纯前端角色扮演客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lianues/PureTavern 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 44 --> 48
-    line [46, 45, 46, 47, 46, 47, 47]
+    title "Lianues/PureTavern 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 47, 46, 47, 48]
 ```
 
-2026-11-14 46 → 2026-12-13 47（+1）
+2026-11-15 45 → 2026-12-14 48（+3）
 
 
 ---

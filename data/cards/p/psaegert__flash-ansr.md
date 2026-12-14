@@ -1,6 +1,6 @@
 # psaegert/flash-ansr
 
-⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/psaegert/flash-ansr) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/psaegert/flash-ansr) · 个人维护
 
 **表格数据符号回归库：预训练模型直接拟合出符号表达式**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "psaegert/flash-ansr 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-26", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-26", "2026-12-10", "2026-12-14"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 12, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 12（+1）
+2026-11-15 11 → 2026-12-14 12（+1）
 
 
 ---

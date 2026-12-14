@@ -1,6 +1,6 @@
 # adolfintel/BlueHour
 
-⭐ 4 · Shell · 推送 2026-12-05 · [GitHub](https://github.com/adolfintel/BlueHour) · 个人维护
+⭐ 4 · Shell · 推送 2026-12-12 · [GitHub](https://github.com/adolfintel/BlueHour) · 个人维护
 
 **在现代硬件上运行老 Nvidia 经典 Techdemo 的修复项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adolfintel/BlueHour 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-13"]
+    x-axis ["2026-12-07", "2026-12-14"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-07 4 → 2026-12-13 4（+0）
+2026-12-07 4 → 2026-12-14 4（+0）
 
 
 ---

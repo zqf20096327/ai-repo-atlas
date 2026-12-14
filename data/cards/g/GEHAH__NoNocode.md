@@ -1,6 +1,6 @@
 # GEHAH/NoNocode
 
-⭐ 3 · Python · 推送 2026-10-29 · [GitHub](https://github.com/GEHAH/NoNocode) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **带持久记忆与可验证规则进化的终端个人 AI 助手**
 

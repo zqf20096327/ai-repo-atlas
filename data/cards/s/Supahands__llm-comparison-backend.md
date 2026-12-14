@@ -45,12 +45,12 @@ LLM 对比平台的后端部分，通过 Modal serverless GPU 部署两个组件
 ```mermaid
 xychart-beta
     title "Supahands/llm-comparison-backend 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-14 23 → 2026-12-13 23（+0）
+2026-11-15 23 → 2026-12-14 23（+0）
 
 
 ---

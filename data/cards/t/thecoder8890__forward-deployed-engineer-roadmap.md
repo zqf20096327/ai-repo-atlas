@@ -1,6 +1,6 @@
 # thecoder8890/forward-deployed-engineer-roadmap
 
-⭐ 97 · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/thecoder8890/forward-deployed-engineer-roadmap) · 个人维护
+⭐ 100 · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/thecoder8890/forward-deployed-engineer-roadmap) · 个人维护
 
 **为求职者提供成为 Forward Deployed Engineer 的学习路线图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thecoder8890/forward-deployed-engineer-roadmap 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 96 --> 98
-    line [97, 97]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 96 --> 101
+    line [97, 100]
 ```
 
-2026-12-10 97 → 2026-12-13 97（+0）
+2026-12-10 97 → 2026-12-14 100（+3）
 
 
 ---

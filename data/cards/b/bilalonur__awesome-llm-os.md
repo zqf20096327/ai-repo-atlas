@@ -1,6 +1,6 @@
 # bilalonur/awesome-llm-os
 
-⭐ 170 · CC0-1.0 · 推送 2026-02-08 · [GitHub](https://github.com/bilalonur/awesome-llm-os) · 个人维护
+⭐ 171 · CC0-1.0 · 推送 2026-02-08 · [GitHub](https://github.com/bilalonur/awesome-llm-os) · 个人维护
 
 **LLM 操作系统（LLM-OS）主题的资源策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bilalonur/awesome-llm-os 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 165 --> 171
-    line [166, 167, 169, 170, 170]
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 165 --> 172
+    line [166, 167, 169, 170, 171]
 ```
 
-2026-11-14 166 → 2026-12-13 170（+4）
+2026-11-15 166 → 2026-12-14 171（+5）
 
 
 ---

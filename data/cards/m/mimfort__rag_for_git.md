@@ -1,6 +1,6 @@
 # mimfort/rag_for_git
 
-⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mimfort/rag_for_git) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mimfort/rag_for_git) · 个人维护 · 中文 README
 
 **面向 Claude Code/Codex 的 RAG 代码评审 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mimfort/rag_for_git 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-14 20 → 2026-12-13 20（+0）
+2026-11-15 20 → 2026-12-14 21（+1）
 
 
 ---

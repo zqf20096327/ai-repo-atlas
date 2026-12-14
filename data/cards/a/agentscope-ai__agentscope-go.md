@@ -1,6 +1,6 @@
 # agentscope-ai/agentscope-go
 
-⭐ 90 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护 · 中文 README
+⭐ 91 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护 · 中文 README
 
 **给 Go 开发者提供的构建 LLM Agent 应用的库**
 
@@ -46,12 +46,12 @@ AgentScope Go 是一个 Go 语言库，用于以 Agent、工具与多 Agent 工�
 ```mermaid
 xychart-beta
     title "agentscope-ai/agentscope-go 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 79 --> 91
-    line [80, 82, 83, 85, 86, 87, 88, 89, 90, 90]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 79 --> 92
+    line [80, 82, 83, 85, 86, 87, 88, 89, 90, 91]
 ```
 
-2026-11-14 80 → 2026-12-13 90（+10）
+2026-11-15 80 → 2026-12-14 91（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlphaaCode/Popbook
 
-⭐ 23 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/AlphaaCode/Popbook) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/AlphaaCode/Popbook) · 个人维护
 
 **把课程 PDF 转成浏览器中交互式 3D 立体教科书的工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlphaaCode/Popbook 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 17 --> 24
-    line [18, 19, 20, 21, 22, 23]
+    title "AlphaaCode/Popbook 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-14 18 → 2026-12-13 23（+5）
+2026-11-15 18 → 2026-12-14 24（+6）
 
 
 ---

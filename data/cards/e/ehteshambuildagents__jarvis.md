@@ -1,6 +1,6 @@
 # ehteshambuildagents/jarvis
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/ehteshambuildagents/jarvis) · 个人维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/ehteshambuildagents/jarvis) · 个人维护
 
 **语音驱动的浏览器个人助理，以 Claude Code 为大脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ehteshambuildagents/jarvis 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-02", "2026-12-14"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    line [32, 33, 34, 33]
 ```
 
-2026-11-14 32 → 2026-12-13 34（+2）
+2026-11-15 32 → 2026-12-14 33（+1）
 
 
 ---

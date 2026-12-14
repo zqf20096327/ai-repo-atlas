@@ -1,6 +1,6 @@
 # naipi11/Free-LLM-API-Navigation
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/naipi11/Free-LLM-API-Navigation) · [官网](https://naipi11.github.io/Free-LLM-API-Navigation/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/naipi11/Free-LLM-API-Navigation) · [官网](https://naipi11.github.io/Free-LLM-API-Navigation/) · 个人维护
 
 **免费 LLM API 目录：免费额度、模型 ID 与限流速查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "naipi11/Free-LLM-API-Navigation 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

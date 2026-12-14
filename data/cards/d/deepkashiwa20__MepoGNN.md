@@ -1,6 +1,6 @@
 # deepkashiwa20/MepoGNN
 
-⭐ 34 · Python · MIT · 推送 2026-02-24 · [GitHub](https://github.com/deepkashiwa20/MepoGNN) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-02-24 · [GitHub](https://github.com/deepkashiwa20/MepoGNN) · 个人维护
 
 **图神经网络混合 SIR 模型预测日本 47 都道府县疫情**
 
@@ -44,12 +44,12 @@ ECMLPKDD22 论文 MepoGNN 的官方代码：将时空图神经网络与图学习
 ```mermaid
 xychart-beta
     title "deepkashiwa20/MepoGNN 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-14 34 → 2026-12-13 34（+0）
+2026-11-15 34 → 2026-12-14 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Doxahq/doxa
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Doxahq/doxa) · [官网](https://doxa.so) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Doxahq/doxa) · [官网](https://doxa.so) · 组织维护
 
 **面向 AI agent 的文档平台：从代码生成并持续同步文档**
 
@@ -46,12 +46,12 @@ Doxa 是一个文档托管与生成平台：Doxabot 从代码仓库生成文档�
 ```mermaid
 xychart-beta
     title "Doxahq/doxa 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 9, 10, 10]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 9, 10, 12]
 ```
 
-2026-11-29 5 → 2026-12-13 10（+5）
+2026-11-29 5 → 2026-12-14 12（+7）
 
 
 ---

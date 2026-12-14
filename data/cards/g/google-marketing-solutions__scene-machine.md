@@ -1,6 +1,6 @@
 # google-marketing-solutions/scene-machine
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-marketing-solutions/scene-machine) · 组织维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-marketing-solutions/scene-machine) · 组织维护
 
 **广告与创意团队：把产品图片变成生成式 AI 视频广告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-marketing-solutions/scene-machine 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 44 --> 51
-    line [45, 46, 47, 48, 49, 50]
+    title "google-marketing-solutions/scene-machine 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 44 --> 52
+    line [45, 46, 47, 48, 49, 50, 51]
 ```
 
-2026-11-14 45 → 2026-12-13 50（+5）
+2026-11-15 45 → 2026-12-14 51（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # braedonsaunders/bidwright
 
-⭐ 91 · TypeScript · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/braedonsaunders/bidwright) · [官网](https://demo.bidwright.app) · 个人维护
+⭐ 92 · TypeScript · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/braedonsaunders/bidwright) · [官网](https://demo.bidwright.app) · 个人维护
 
 **面向建筑投标的 AI 代理估价平台：从标书接收到报价交付**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "braedonsaunders/bidwright 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 83 --> 92
-    line [84, 86, 89, 91]
+    title "braedonsaunders/bidwright 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 83 --> 93
+    line [84, 86, 89, 91, 92]
 ```
 
-2026-11-14 84 → 2026-12-13 91（+7）
+2026-11-15 84 → 2026-12-14 92（+8）
 
 
 ---

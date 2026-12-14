@@ -1,6 +1,6 @@
 # BlandaLin/pinhao
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/BlandaLin/pinhao) · [官网](https://blandalin.github.io/pinhao/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给游戏汉化者的 Windows 工作台：提取、AI 翻译校对、做独立成品**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

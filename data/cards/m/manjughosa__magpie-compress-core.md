@@ -1,6 +1,6 @@
 # manjughosa/magpie-compress-core
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/manjughosa/magpie-compress-core) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/manjughosa/magpie-compress-core) · 个人维护 · 中文 README
 
 **magpie 网关的上下文压缩插件：请求发出前改写 messages 降字节**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manjughosa/magpie-compress-core 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-28", "2026-12-06", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-28", "2026-12-06", "2026-12-14"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-14 10 → 2026-12-13 13（+3）
+2026-11-15 10 → 2026-12-14 13（+3）
 
 
 ---

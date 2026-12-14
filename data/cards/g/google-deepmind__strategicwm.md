@@ -46,12 +46,12 @@ DeepMind 的 strategicwm（swm）面向研究者和开发者：用 LLM 从自然
 ```mermaid
 xychart-beta
     title "google-deepmind/strategicwm 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-14 17 → 2026-12-13 18（+1）
+2026-11-15 17 → 2026-12-14 18（+1）
 
 
 ---

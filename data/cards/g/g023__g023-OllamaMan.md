@@ -1,6 +1,6 @@
 # g023/g023-OllamaMan
 
-⭐ 10 · PHP · 推送 2025-12-17 · [GitHub](https://github.com/g023/g023-OllamaMan) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器中运行的 Ollama 服务器网页管理面板**
 

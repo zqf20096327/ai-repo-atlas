@@ -45,13 +45,13 @@ Aalto 大学 CS-E4740《Federated Learning》硕士课程的资料工作台，�
 
 ```mermaid
 xychart-beta
-    title "alexjungaalto/FederatedLearning 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-04", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 210 --> 215
-    line [211, 212, 213, 214, 214]
+    title "alexjungaalto/FederatedLearning 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 211 --> 215
+    line [212, 213, 214, 214]
 ```
 
-2026-11-14 211 → 2026-12-13 214（+3）
+2026-11-15 212 → 2026-12-14 214（+2）
 
 
 ---

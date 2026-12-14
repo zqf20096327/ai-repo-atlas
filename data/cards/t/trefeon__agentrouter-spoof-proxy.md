@@ -41,6 +41,18 @@ Go 编写的反向代理，通过伪造第一方 CLI 请求头（默认 opencode
 > L83: |**WAF bypass**|Spoofs first-party CLI headers (default **opencode**, configurable via `SPOOF_PROFILE`) and maintai
 > L88: |**Auto model health**|Removes failing models from `/v1/models` so 9Router can fall back right away|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "trefeon/agentrouter-spoof-proxy 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
+```
+
+2026-12-13 72 → 2026-12-14 72（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `968f51105431` · [字段定义](../../DATASET.md)*

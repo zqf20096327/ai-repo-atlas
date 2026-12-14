@@ -1,6 +1,6 @@
 # alondmnt/joplin-plugin-jarvis
 
-⭐ 361 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/alondmnt/joplin-plugin-jarvis) · 个人维护
+⭐ 362 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/alondmnt/joplin-plugin-jarvis) · 个人维护
 
 **Joplin 笔记的 AI 助手插件：对话、语义搜索与文献综述**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alondmnt/joplin-plugin-jarvis 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-09", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-09", "2026-12-12", "2026-12-14"]
     y-axis "stars" 360 --> 365
-    line [364, 363, 362, 361, 361]
+    line [364, 363, 362, 361, 362]
 ```
 
-2026-11-14 364 → 2026-12-13 361（-3）
+2026-11-15 364 → 2026-12-14 362（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # harshhh28/hia
 
-⭐ 240 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/harshhh28/hia) · [官网](https://hiahealth.streamlit.app) · 个人维护
+⭐ 241 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/harshhh28/hia) · [官网](https://hiahealth.streamlit.app) · 个人维护
 
 **分析血液检验报告并提供健康洞察的 AI Agent 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "harshhh28/hia 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-13"]
+    title "harshhh28/hia 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-14"]
     y-axis "stars" 238 --> 242
-    line [240, 239, 240, 241, 240, 240]
+    line [239, 240, 241, 240, 241]
 ```
 
-2026-11-14 240 → 2026-12-13 240（+0）
+2026-11-15 239 → 2026-12-14 241（+2）
 
 
 ---

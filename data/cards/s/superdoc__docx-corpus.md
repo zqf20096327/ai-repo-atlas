@@ -1,6 +1,6 @@
 # superdoc/docx-corpus
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/superdoc/docx-corpus) · [官网](https://docxcorp.us) · 组织维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/superdoc/docx-corpus) · [官网](https://docxcorp.us) · 组织维护
 
 **73.6万+ 真实 Word 文档的分类语料库及构建流水线**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "superdoc/docx-corpus 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-04", "2026-12-13"]
+    title "superdoc/docx-corpus 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-14"]
     y-axis "stars" 70 --> 74
-    line [71, 72, 73, 71]
+    line [71, 72, 73, 71, 71]
 ```
 
-2026-11-14 71 → 2026-12-13 71（+0）
+2026-11-15 71 → 2026-12-14 71（+0）
 
 
 ---

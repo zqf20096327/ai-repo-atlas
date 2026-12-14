@@ -1,6 +1,6 @@
 # Cerlancism/chatgpt-subtitle-translator
 
-⭐ 391 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Cerlancism/chatgpt-subtitle-translator) · [官网](https://cerlancism.github.io/chatgpt-subtitle-translator/) · 个人维护
+⭐ 390 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Cerlancism/chatgpt-subtitle-translator) · [官网](https://cerlancism.github.io/chatgpt-subtitle-translator/) · 个人维护
 
 **基于 ChatGPT/OpenAI 兼容 API 的 SRT 字幕逐行翻译工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cerlancism/chatgpt-subtitle-translator 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-12-13"]
-    y-axis "stars" 390 --> 393
-    line [391, 392, 391, 391]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-14"]
+    y-axis "stars" 389 --> 393
+    line [391, 392, 391, 390]
 ```
 
-2026-11-14 391 → 2026-12-13 391（+0）
+2026-11-15 391 → 2026-12-14 390（-1）
 
 
 ---

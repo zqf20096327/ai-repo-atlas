@@ -45,13 +45,13 @@ NengoDL 是 Nengo 神经网络模型的模拟器，底层使用 TensorFlow 执�
 
 ```mermaid
 xychart-beta
-    title "nengo/nengo-dl 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "nengo/nengo-dl 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 93 --> 97
-    line [96, 94]
+    line [96, 94, 94]
 ```
 
-2026-11-14 96 → 2026-12-13 94（-2）
+2026-11-15 96 → 2026-12-14 94（-2）
 
 
 ---

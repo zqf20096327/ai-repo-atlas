@@ -1,6 +1,6 @@
 # lifeidle/qwen4-flash-next-forecast
 
-⭐ 42 · Python · 推送 2026-12-10 · [GitHub](https://github.com/lifeidle/qwen4-flash-next-forecast) · [官网](https://lifeidle.github.io/qwen4-flash-next-forecast/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **追踪 Qwen4 Flash 发布线索与本地部署实测的信息账本**
 

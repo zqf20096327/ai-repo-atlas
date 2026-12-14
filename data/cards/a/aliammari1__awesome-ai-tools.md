@@ -1,6 +1,6 @@
 # aliammari1/awesome-ai-tools
 
-⭐ 122 · TypeScript · CC0-1.0 · 推送 2026-11-08 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev) · 个人维护
+⭐ 122 · Astro · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev/en/) · 个人维护
 
 **按19类整理的400+AI工具目录，供按任务查找选型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aliammari1/awesome-ai-tools 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 114 --> 123
     line [115, 116, 117, 118, 119, 120, 121, 122, 122]
 ```
 
-2026-11-14 115 → 2026-12-13 122（+7）
+2026-11-15 115 → 2026-12-14 122（+7）
 
 
 ---

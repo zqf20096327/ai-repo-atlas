@@ -1,10 +1,10 @@
 # droidrun/mobilerun
 
-⭐ 10,260 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
+⭐ 10,269 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
 
-**用自然语言或 Python/MCP 控制 Android/iOS 设备的自动化框架**
+**给 AI agent 一部手机：Android/iOS 自动化框架**
 
-面向 AI agent 构建的开源移动设备控制框架：通过统一设备 API 操作真实 Android/iPhone 或模拟器、云端手机，支持点击、输入、滚动、截图、读取屏幕等动作。可用自然语言目标驱动 agent 自动完成 app 内工作流，也可不经 LLM 直接脚本化每一步或将成功运行保存为宏重放。提供 pip 安装的 CLI 与 Python SDK、托管 MCP server（接入 Claude Code/Codex/Cursor 等）、凭证保管与脱敏、webhook 回调；云手机与托管任务按额度与预付计费，本地 agent 插件无需云账号。要求 Python 3.11–3.13。
+开源移动自动化框架，通过 Python SDK、CLI 或 MCP 服务器控制本地与云端的 Android 和 iOS 设备。支持自然语言目标驱动的 phone-use agent（本地 mobilerun-agents 插件与托管 agent 两种），也可不经 LLM 直接脚本化点击输入，或将录制操作保存为宏回放。云手机提供号码、邮箱、代理与凭据保管，可批量组建设备集群；云资源按额度计费。安装为 pip 包，需 Python 3.11–3.13。
 
 ## 筛选速览
 
@@ -20,28 +20,40 @@
 
 ## 能力要点
 
-- 同一设备 API 可在有/无 LLM 两种模式下使用（脚本、宏重放或自然语言 agent）
-- MCP server 让 Claude Code、Codex、Cursor、OpenCode、ChatGPT 控制手机
-- 录制运行并重放为宏、凭证保管（vault）与屏幕脱敏
-- 云手机带手机号、邮箱、代理 IP，支持批量设备队列
+- MCP 服务器接入 Claude Code/Codex/Cursor 等客户端控制手机
+- 本地与托管两种 agent 任务模式，支持自然语言目标
+- 宏回放与录制功能无需 LLM 与 token
+- 云手机带号码/邮箱/代理/凭据保管，可扩展为设备集群
 
 ## 适用场景
 
-- 无 API 的 app 内自动化测试与数据采集
-- 让 Claude 等编码代理通过自然语言操作手机完成设置任务
-- 批量云手机上规模化执行注册、验证码接收等工作流
-- 录制一次成功操作后离线宏重放回归测试
+- 让 AI agent 在真机或模拟器上完成应用内操作流程
+- 无 API 的应用数据采集与自动化测试
+- 批量运行基准测试并获取任务轨迹
+- 用 Python 脚本直接控制手机点击与输入
 
 ## 场景标签
 
-`Agent 框架` `GUI 自动化` · 领域:Agent 开发
+`GUI 自动化` `Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  An open source mobile agent framework for local and cloud phones.
-> L22: Mobilerun is an open source framework for controlling real Android phones and iPhones, locally or in the cloud, bui
-> L42: Give Claude access to a phone through the hosted MCP server. This command configures Claude Code and prints the sig
+> L31: Mobilerun is an open source framework for controlling real Android phones and iPhones, locally or in the cloud, bui
+> L49: ## MCP server for Android and iOS
+> L67: Add `--project` to install for one project only. The server runs phones in Mobilerun Cloud; phone and AI usage uses
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "droidrun/mobilerun 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 10259 --> 10270
+    line [10260, 10269]
+```
+
+2026-12-13 10,260 → 2026-12-14 10,269（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f7af56239716` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `9fc7c92a7001` · [字段定义](../../DATASET.md)*

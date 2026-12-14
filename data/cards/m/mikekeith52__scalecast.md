@@ -1,6 +1,6 @@
 # mikekeith52/scalecast
 
-⭐ 355 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/mikekeith52/scalecast) · 个人维护
+⭐ 355 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mikekeith52/scalecast) · 个人维护
 
 **Python 时间序列预测库：统一接口建模、调参与可视化**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikekeith52/scalecast 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-13"]
+    title "mikekeith52/scalecast 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-13", "2026-12-14"]
     y-axis "stars" 353 --> 356
-    line [355, 354, 355]
+    line [355, 354, 355, 355]
 ```
 
-2026-11-14 355 → 2026-12-13 355（+0）
+2026-11-15 355 → 2026-12-14 355（+0）
 
 
 ---

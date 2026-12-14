@@ -1,6 +1,6 @@
 # joepetrakovich/obsidian-lmstudio-connect
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/joepetrakovich/obsidian-lmstudio-connect) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/joepetrakovich/obsidian-lmstudio-connect) · 个人维护
 
 **连接 LM Studio 的 Obsidian AI 聊天与笔记问答插件**
 
@@ -45,12 +45,12 @@ Obsidian 插件，连接本地 LM Studio 服务端，提供 AI 聊天界面与�
 ```mermaid
 xychart-beta
     title "joepetrakovich/obsidian-lmstudio-connect 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-14 26 → 2026-12-13 27（+1）
+2026-11-15 26 → 2026-12-14 27（+1）
 
 
 ---

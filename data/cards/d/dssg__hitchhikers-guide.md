@@ -44,13 +44,13 @@ DSSG（Data Science for Social Good）项目的培训资料库：介绍该项目
 
 ```mermaid
 xychart-beta
-    title "dssg/hitchhikers-guide 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
+    title "dssg/hitchhikers-guide 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-13", "2026-12-14"]
     y-axis "stars" 1051 --> 1055
-    line [1054, 1053, 1052]
+    line [1054, 1053, 1052, 1052]
 ```
 
-2026-11-14 1,054 → 2026-12-13 1,052（-2）
+2026-11-15 1,054 → 2026-12-14 1,052（-2）
 
 
 ---

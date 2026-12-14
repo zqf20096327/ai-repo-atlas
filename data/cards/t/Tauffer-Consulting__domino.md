@@ -1,6 +1,6 @@
 # Tauffer-Consulting/domino
 
-⭐ 212 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/Tauffer-Consulting/domino) · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/Tauffer-Consulting/domino) · 组织维护
 
 **开源工作流管理平台：GUI 拖拽编排数据处理与机器学习流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tauffer-Consulting/domino 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 211 --> 213
-    line [212, 212]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 210 --> 213
+    line [212, 211]
 ```
 
-2026-11-14 212 → 2026-12-13 212（+0）
+2026-11-15 212 → 2026-12-14 211（-1）
 
 
 ---

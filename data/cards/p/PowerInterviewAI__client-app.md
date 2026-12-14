@@ -1,6 +1,6 @@
 # PowerInterviewAI/client-app
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/PowerInterviewAI/client-app) · [官网](https://www.powerinterviewai.com) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PowerInterviewAI/client-app) · [官网](https://www.powerinterviewai.com) · 组织维护
 
 **面向求职者的实时 AI 面试助手：实时转录与提示建议**
 
@@ -45,13 +45,13 @@ Electron 桌面客户端，配合自有后端（FastAPI/MongoDB/Redis，含 ASR 
 
 ```mermaid
 xychart-beta
-    title "PowerInterviewAI/client-app 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "PowerInterviewAI/client-app 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 14 --> 17
-    line [16, 15]
+    line [16, 15, 16]
 ```
 
-2026-11-14 16 → 2026-12-13 15（-1）
+2026-11-15 16 → 2026-12-14 16（+0）
 
 
 ---

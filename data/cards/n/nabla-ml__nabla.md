@@ -1,6 +1,6 @@
 # nabla-ml/nabla
 
-⭐ 350 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/nabla-ml/nabla) · [官网](https://www.nablaml.com) · 组织维护
+⭐ 351 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/nabla-ml/nabla) · [官网](https://www.nablaml.com) · 组织维护
 
 **高性能科学计算与机器学习框架，基于 Mojo & MAX**
 
@@ -45,12 +45,12 @@ Nabla 是结合命令式与函数式 API 的高性能科学计算和机器学习
 ```mermaid
 xychart-beta
     title "nabla-ml/nabla 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-13"]
-    y-axis "stars" 348 --> 351
-    line [349, 350, 350]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    y-axis "stars" 348 --> 352
+    line [349, 350, 351]
 ```
 
-2026-11-14 349 → 2026-12-13 350（+1）
+2026-11-15 349 → 2026-12-14 351（+2）
 
 
 ---

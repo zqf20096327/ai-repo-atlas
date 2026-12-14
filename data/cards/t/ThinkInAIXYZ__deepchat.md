@@ -1,10 +1,10 @@
 # ThinkInAIXYZ/deepchat
 
-⭐ 6,443 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
+⭐ 6,442 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
 
-**本地优先的开源 AI Agent 桌面客户端，聚合模型、MCP 与 Skills**
+**本地优先的 AI Agent 桌面客户端，连接云端与本地模型**
 
-基于 Electron 的跨平台桌面应用，将云 API 与本地模型、MCP 服务、可安装 Skills、ACP agent 及长时会话整合在同一客户端。会话遵循 Tape.systems 理念，保留可恢复、可追溯的结构化工作历史并展示 token 预算；支持从 Telegram、飞书、QQBot、Discord、微信 iLink 远程控制会话。提供 Windows 安装包、macOS dmg 与 Homebrew、Linux AppImage/deb。Linux 上内置 OCR 与 S3 备份依赖特定 glibc 版本。
+基于 Electron 的开源桌面客户端，将模型、工具、Skills、agent 运行时与会话整合在一个本地应用中。会话遵循 Tape.systems 理念保留可恢复、可追溯的历史；支持 MCP（多传输与一键安装）、兼容 Agent Skills 规范的技能导入导出、ACP 协议集成外部 agent，以及通过 Telegram/飞书/QQBot 等消息应用远程控制会话。提供 Windows/macOS/Linux 安装包，模型支持数十家云 API 与本地 Ollama。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Tape & Trace：结构化会话历史支持恢复、续跑与 token 预算检查
-- MCP 全支持：Resources/Prompts/Tools、多传输方式与一键安装
-- Skills 兼容 Agent Skills 规范，可与 Claude Code、Cursor 等工具互导
-- 远程控制：通过 5 类消息应用绑定并操控桌面会话
+- Tape 会话记录：请求序列、元数据与 token 预算可追溯
+- MCP 全支持：Resources/Prompts/Tools 与多种传输方式
+- ACP 协议集成，外部 agent 作为模型选择器中的一级条目
+- 消息应用远程控制：绑定会话、切换模型、恢复运行
 
 ## 适用场景
 
-- 在一个桌面应用中统一使用云端与本地 Ollama 模型对话
-- 为 agent 会话安装可复用的 Skills 处理代码审查、文档等任务
-- 离开电脑时通过 Telegram/飞书继续操控桌面上的会话
-- 将外部 ACP 编码 agent 接入模型选择器直接使用
+- 在一个桌面应用中统一使用云端 API 与本地 Ollama 模型
+- 通过 Telegram/飞书等远程控制桌面上的长时间 agent 会话
+- 安装可移植 Skills 执行代码审查、文档、Office/PDF 任务
+- 调试与恢复复杂的多步骤 agent 工作流
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3:  DeepChat - Open-Source Local-First AI Agent Desktop Client
-> L24: DeepChat is a powerful open-source, local-first AI agent desktop client that brings together models, tools, Skills,
-> L127: - 💻 **Multi-Platform Support**: Windows, macOS, Linux
+> L5:  DeepChat is an open-source, local-first AI agent desktop client with rich agent capabilities, designed around the T
+> L105: - 🌐 **Multiple Cloud LLM Provider Support**: DeepSeek, OpenAI, Moonshot/Kimi, Grok, Gemini, Anthropic, and more
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ThinkInAIXYZ/deepchat 星数(近 23 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 6386 --> 6448
-    line [6391, 6397, 6398, 6403, 6407, 6406, 6407, 6409, 6410, 6407, 6409, 6412, 6414, 6413, 6417, 6422, 6426, 6428, 6429, 6431, 6435, 6440, 6443]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 6393 --> 6447
+    line [6397, 6398, 6403, 6407, 6406, 6407, 6409, 6410, 6407, 6409, 6412, 6414, 6413, 6417, 6422, 6426, 6428, 6429, 6431, 6435, 6440, 6443, 6442]
 ```
 
-2026-11-14 6,391 → 2026-12-13 6,443（+52）
+2026-11-15 6,397 → 2026-12-14 6,442（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `6c4550ed9a86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `ce45423b5d6d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Vinay-Umrethe/heretic
 
-⭐ 1,024 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
+⭐ 1,056 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
 
 **免训练修改本地 LLM 行为的工具：去审查、降谄媚等**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vinay-Umrethe/heretic 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 601 --> 1062
-    line [639, 678, 821, 885, 953, 982, 1024]
+    title "Vinay-Umrethe/heretic 星数(近 8 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 598 --> 1097
+    line [639, 678, 821, 885, 953, 982, 1024, 1056]
 ```
 
-2026-12-05 639 → 2026-12-13 1,024（+385）
+2026-12-05 639 → 2026-12-14 1,056（+417）
 
 
 ---

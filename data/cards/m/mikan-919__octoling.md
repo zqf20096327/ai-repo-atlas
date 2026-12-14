@@ -1,6 +1,6 @@
 # mikan-919/octoling
 
-⭐ 5 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mikan-919/octoling) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mikan-919/octoling) · 个人维护
 
 **在单张 NVIDIA RTX 50 GPU 上运行 Inkling-2 Mini 的推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mikan-919/octoling 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-14"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-27 3 → 2026-12-13 5（+2）
+2026-11-27 3 → 2026-12-14 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # GDNDZZK/ref
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/GDNDZZK/ref) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开发者的多会话 Rust 编码代理：服务端与终端/桌面/网页三端界面解耦**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

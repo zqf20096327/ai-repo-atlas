@@ -1,6 +1,6 @@
 # ArnauMiro/pyLowOrder
 
-⭐ 37 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
 
 **面向 CFD/流体力学的并行降阶模型与深度学习代理建模库**
 
@@ -45,12 +45,12 @@ pyLOM 是一个 Python 编写的降阶建模（ROM）库，面向流体动力学
 ```mermaid
 xychart-beta
     title "ArnauMiro/pyLowOrder 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-14 36 → 2026-12-13 37（+1）
+2026-11-15 36 → 2026-12-14 37（+1）
 
 
 ---

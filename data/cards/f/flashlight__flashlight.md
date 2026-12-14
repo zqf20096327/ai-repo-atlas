@@ -1,6 +1,6 @@
 # flashlight/flashlight
 
-⭐ 5,478 · C++ · MIT · 推送 2026-10-27 · [GitHub](https://github.com/flashlight/flashlight) · [官网](https://fl.readthedocs.io/en/latest/) · 组织维护
+⭐ 5,479 · C++ · MIT · 推送 2026-10-27 · [GitHub](https://github.com/flashlight/flashlight) · [官网](https://fl.readthedocs.io/en/latest/) · 组织维护
 
 **纯 C++ 机器学习库，供研究者构建与训练神经网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flashlight/flashlight 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-14"]
     y-axis "stars" 5477 --> 5482
-    line [5481, 5480, 5479, 5478, 5479, 5478, 5478]
+    line [5481, 5480, 5479, 5478, 5479, 5478, 5479]
 ```
 
-2026-11-14 5,481 → 2026-12-13 5,478（-3）
+2026-11-15 5,481 → 2026-12-14 5,479（-2）
 
 
 ---

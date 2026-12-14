@@ -1,6 +1,6 @@
 # Mnilax/uncaged
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Mnilax/uncaged) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Mnilax/uncaged) · 个人维护
 
 **给本地用户按硬件挑选并安装无审查模型，带私有浏览器聊天**
 
@@ -41,6 +41,18 @@
 > L4:  uncaged reads your hardware, ranks about 2,000 uncensored open models by how freely they answer, how much they know
 > L84:  1. uncaged reads your GPU, the VRAM already in use, RAM and free disk. 2. It ranks about 2,000 uncensored models b
 > L180: A private chat at `http://127.0.0.1:8765`, served from your machine and talking only to your local Ollama.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mnilax/uncaged 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-13 3 → 2026-12-14 5（+2）
 
 
 ---

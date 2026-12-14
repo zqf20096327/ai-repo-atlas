@@ -1,6 +1,6 @@
 # yuxuzi/pytemplate-uv
 
-⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuxuzi/pytemplate-uv) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yuxuzi/pytemplate-uv) · 个人维护
 
 **面向 Python 开发者的 uv 项目脚手架生成器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yuxuzi/pytemplate-uv 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-19 28 → 2026-12-13 29（+1）
+2026-11-19 28 → 2026-12-14 30（+2）
 
 
 ---

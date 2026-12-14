@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZhiningLiu1998/self-paced-ensemble 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    title "ZhiningLiu1998/self-paced-ensemble 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 260 --> 263
-    line [261, 262]
+    line [261, 262, 262]
 ```
 
-2026-12-10 261 → 2026-12-13 262（+1）
+2026-12-10 261 → 2026-12-14 262（+1）
 
 
 ---

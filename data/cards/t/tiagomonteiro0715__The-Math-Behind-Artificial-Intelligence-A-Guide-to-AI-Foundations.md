@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13"]
+    title "tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 190 --> 198
-    line [191, 192, 195, 196, 197]
+    line [191, 192, 195, 196, 197, 197]
 ```
 
-2026-11-14 191 → 2026-12-13 197（+6）
+2026-11-15 191 → 2026-12-14 197（+6）
 
 
 ---

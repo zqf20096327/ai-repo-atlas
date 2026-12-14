@@ -1,6 +1,6 @@
 # gesta-run/subpool
 
-⭐ 118 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护
+⭐ 119 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护
 
 **团队自托管的 AI 订阅额度池化与治理控制面**
 
@@ -45,12 +45,12 @@ Subpool 是一个自托管控制平面：管理员将订阅账号与 API 账号�
 ```mermaid
 xychart-beta
     title "gesta-run/subpool 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 115 --> 119
-    line [116, 117, 118, 118]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 115 --> 120
+    line [116, 117, 118, 119]
 ```
 
-2026-11-14 116 → 2026-12-13 118（+2）
+2026-11-15 116 → 2026-12-14 119（+3）
 
 
 ---

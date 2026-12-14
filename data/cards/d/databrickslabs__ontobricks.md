@@ -1,10 +1,10 @@
 # databrickslabs/ontobricks
 
-⭐ 643 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
+⭐ 645 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
 
-**Databricks 企业用户：把 Unity Catalog 表变成知识图谱并通过 MCP 供 agent 使用**
+**把 Databricks Unity Catalog 表构建成知识图谱并经 MCP 暴露给 AI agent**
 
-以 Databricks App 形式部署的应用，将 Unity Catalog 表转化为可探索、可查询的知识图谱。四步流水线：导入元数据、LLM 生成本体（OWL/R2RML）、自动生成 SQL 映射、物化三元组，每一步也可走手动流程。基于 OWL 2 RL、SWRL、SHACL 做推理与校验，支持 Lakebase/Lakehouse/Neo4j 图引擎，并提供版本化治理流程（DRAFT/IN-REVIEW/PUBLISHED）。支持域级 No LLM 严格退出模式，此时确定性推理与校验仍可用。
+部署为 Databricks App 的知识图谱构建工具：从 Unity Catalog 读取表与列元数据，经导入元数据→LLM 生成本体→自动生成 SQL 映射→执行物化四步，将 Lakehouse 表转成可探索、可查询的知识图谱。引擎基于 OWL、R2RML、SPARQL 与 SWRL/SHACL 等标准，全部以 Spark SQL 执行，支持 No LLM 严格退出模式（仅保留确定性推理与校验）。提供图形化本体设计器、图谱浏览器、Graph Chat 与 MCP 工具，支持版本化治理与审计。限制：绑定 Databricks 生态（Unity Catalog、SQL Warehouse、Lakebase）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- LLM 驱动的本体生成与自动映射，输出 W3C R2RML
-- OWL 2 RL 推理、SWRL 规则与 SHACL 数据质量校验
-- 通过 MCP 将知识图谱发布给 Cursor、Claude Desktop 等 agent，可按域配置发布内容
-- 域版本生命周期治理：状态机、单编辑者锁定、追加式审计
+- 四步流水线：导入元数据→LLM 生成本体→自动映射→物化图谱
+- 支持 OWL/SWRL 推理、SHACL 数据质量检查与 SPARQL 查询
+- 通过 MCP 将领域图谱暴露给 LLM agent
+- 提供 No LLM 严格退出模式，确定性推理仍可用
 
 ## 适用场景
 
-- 把 Lakehouse 里的业务表整理成带语义的知识图谱
-- 让企业内 AI agent 通过 MCP 查询有治理的业务语义
-- 导入 FIBO、CDISC、HL7 FHIR 等行业标准本体并映射到自有数据
-- 在不上 RDF 专业团队的前提下做图谱查询与 cohort 发现
+- 给企业 Lakehouse 数据建立可导航的业务语义知识图谱
+- 让 AI agent 通过 MCP 查询受治理的业务语义
+- 以可视化画布或自然语言设计与管理本体
 
 ## 场景标签
 
@@ -38,22 +37,23 @@
 
 ## 证据(README 行号)
 
-> L87: **OntoBricks closes that gap.** It is a Databricks-native app that turns Unity
-> L104: - **Built for the AI era.** Publish any domain to LLM agents over the Model
-> L129: Selecting **No LLM** is a strict domain-level opt-out. LLM actions remain
+> L101: **OntoBricks closes that gap.** It is a Databricks-native app that turns Unity
+> L104: it to your favorite LLM. No separate graph platform, no RDF expertise, no
+> L141: ### Run a domain without an LLM
+> L148: SHACL data-quality checks, remain available while No LLM is selected.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "databrickslabs/ontobricks 星数(近 23 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 456 --> 660
-    line [473, 474, 475, 476, 478, 482, 485, 486, 536, 542, 546, 550, 566, 591, 604, 614, 617, 625, 631, 633, 638, 641, 643]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 457 --> 662
+    line [474, 475, 476, 478, 482, 485, 486, 536, 542, 546, 550, 566, 591, 604, 614, 617, 625, 631, 633, 638, 641, 643, 645]
 ```
 
-2026-11-14 473 → 2026-12-13 643（+170）
+2026-11-15 474 → 2026-12-14 645（+171）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `631af739336e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c96c5468fecb` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Wode44398/muse-bridge
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Wode44398/muse-bridge) · 个人维护 · 中文 README
+⭐ 34 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Wode44398/muse-bridge) · 个人维护 · 中文 README
 
 **在 Muse VM 上一键部署 Claude Code 与多模型 agent 工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wode44398/muse-bridge 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-05", "2026-12-14"]
     y-axis "stars" 32 --> 35
     line [34, 33, 34, 34]
 ```
 
-2026-11-14 34 → 2026-12-13 34（+0）
+2026-11-15 34 → 2026-12-14 34（+0）
 
 
 ---

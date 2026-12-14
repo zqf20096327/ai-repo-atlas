@@ -1,6 +1,6 @@
 # algoprog/hydor
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/algoprog/hydor) · [官网](https://hydor.app) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/algoprog/hydor) · [官网](https://hydor.app) · 个人维护
 
 **统一托管多种 AI 编码代理的桌面应用，提供共享记忆与调度**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "algoprog/hydor 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 16
-    line [3, 10, 14, 15]
+    title "algoprog/hydor 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 18
+    line [3, 10, 14, 15, 17]
 ```
 
-2026-12-09 3 → 2026-12-13 15（+12）
+2026-12-09 3 → 2026-12-14 17（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # weih97837-design/densillion
 
-⭐ 3 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/weih97837-design/densillion) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/weih97837-design/densillion) · 个人维护
 
 **在 Windows 单张 Blackwell GPU 上运行 Qwen4-35B-A3B 的推理引擎**
 
@@ -40,6 +40,18 @@
 > L6: > **Densillion is for Windows with Qwen4 only, on one GPU.** It supports Windows x64, the Qwen4-35B-A3B model and an
 > L12: Densillion runs Qwen4-35B-A3B on one NVIDIA Blackwell GPU (compute capability 12.0, such as the RTX 5090) under Win
 > L13: The experts that do not fit in VRAM stay in system RAM, and so do QuarkKV's compressed KV blocks. The server speaks
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weih97837-design/densillion 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

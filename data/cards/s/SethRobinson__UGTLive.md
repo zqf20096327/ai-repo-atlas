@@ -1,6 +1,6 @@
 # SethRobinson/UGTLive
 
-⭐ 120 · C# · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/SethRobinson/UGTLive) · 个人维护
+⭐ 121 · C# · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/SethRobinson/UGTLive) · 个人维护
 
 **Windows 实时屏幕翻译工具：OCR 加 LLM 翻译游戏漫画**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SethRobinson/UGTLive 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-04", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 116 --> 121
-    line [117, 118, 119, 120, 120]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-04", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 116 --> 122
+    line [117, 118, 119, 120, 121]
 ```
 
-2026-11-14 117 → 2026-12-13 120（+3）
+2026-11-15 117 → 2026-12-14 121（+4）
 
 
 ---

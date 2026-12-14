@@ -1,6 +1,6 @@
 # nickpending/prismis
 
-⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nickpending/prismis) · [官网](https://prismis.io) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nickpending/prismis) · [官网](https://prismis.io) · 个人维护
 
 **本地优先的内容智能守护进程：AI 给 RSS/Reddit/YouTube 信息流评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nickpending/prismis 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-14 14 → 2026-12-13 14（+0）
+2026-11-15 14 → 2026-12-14 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ai-gateways/awesome-ai-gateways
 
-⭐ 51 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/ai-gateways/awesome-ai-gateways) · 个人维护
+⭐ 52 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/ai-gateways/awesome-ai-gateways) · 个人维护
 
 **面向选型者的 AI 网关清单：LLM/MCP/A2A 网关与规范汇总**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ai-gateways/awesome-ai-gateways 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 43 --> 52
-    line [44, 46, 47, 48, 49, 51, 51]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 43 --> 53
+    line [44, 46, 47, 48, 49, 51, 52]
 ```
 
-2026-11-14 44 → 2026-12-13 51（+7）
+2026-11-15 44 → 2026-12-14 52（+8）
 
 
 ---

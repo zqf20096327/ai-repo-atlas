@@ -1,6 +1,6 @@
 # jvogan/a-fable-of-codexes
 
-⭐ 56 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jvogan/a-fable-of-codexes) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jvogan/a-fable-of-codexes) · 个人维护
 
 **让 Claude 调度 Codex 工作者集群的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jvogan/a-fable-of-codexes 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-14 56 → 2026-12-13 56（+0）
+2026-11-15 56 → 2026-12-14 57（+1）
 
 
 ---

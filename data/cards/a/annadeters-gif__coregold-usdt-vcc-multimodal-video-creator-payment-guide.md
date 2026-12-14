@@ -1,6 +1,6 @@
 # annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide
 
-⭐ 124 · 推送 2026-11-20 · [GitHub](https://github.com/annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 122 · 推送 2026-11-20 · [GitHub](https://github.com/annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **出海创作者用 USDT 开虚拟卡订阅工具的指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    title "annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide 星数(近 14 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 136
-    line [13, 36, 61, 75, 87, 104, 110, 111, 112, 119, 125, 123, 124]
+    line [13, 36, 61, 75, 87, 104, 110, 111, 112, 119, 125, 123, 124, 122]
 ```
 
-2026-11-21 13 → 2026-12-13 124（+111）
+2026-11-21 13 → 2026-12-14 122（+109）
 
 
 ---

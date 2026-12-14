@@ -1,6 +1,6 @@
 # AshiteshSingh/House-price-prediction
 
-⭐ 57 · Python · 推送 2026-03-27 · [GitHub](https://github.com/AshiteshSingh/House-price-prediction) · [官网](https://ashiteshsingh.github.io/House-price-prediction/) · 个人维护
+⭐ 58 · Python · 推送 2026-03-27 · [GitHub](https://github.com/AshiteshSingh/House-price-prediction) · [官网](https://ashiteshsingh.github.io/House-price-prediction/) · 个人维护
 
 **印度房价预测系统：5 模型堆叠给出估价**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "AshiteshSingh/House-price-prediction 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13"]
+    title "AshiteshSingh/House-price-prediction 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 56 --> 66
-    line [63, 65, 64, 63, 60, 59, 58, 57]
+    line [63, 65, 64, 63, 60, 59, 58, 57, 58]
 ```
 
-2026-11-14 63 → 2026-12-13 57（-6）
+2026-11-15 63 → 2026-12-14 58（-5）
 
 
 ---

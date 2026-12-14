@@ -1,6 +1,6 @@
 # jamesdffgy-source/DBQuill
 
-⭐ 30 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/jamesdffgy-source/DBQuill) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/jamesdffgy-source/DBQuill) · 个人维护 · 中文 README
 
 **本地优先的 Windows AI 数据库代理：自然语言查询与安全写入 SQLite/MySQL/PostgreSQL**
 
@@ -46,12 +46,12 @@ Windows 桌面 AI 数据库代理，将自然语言请求转换为经过审查�
 ```mermaid
 xychart-beta
     title "jamesdffgy-source/DBQuill 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 29（-1）
 
 
 ---

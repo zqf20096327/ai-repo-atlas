@@ -1,10 +1,10 @@
 # BigJk/snd
 
-⭐ 679 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BigJk/snd) · [官网](https://sales-and-dungeons.app/) · 个人维护
+⭐ 679 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BigJk/snd) · [官网](https://sales-and-dungeons.app/) · 个人维护
 
-**为 D&D/TTRPG 主持人生成热敏打印小抄与道具**
+**为 TTRPG 主持人把热敏打印机变成手持出牌工具**
 
-Sales & Dungeons 是一个跨平台桌面/无头应用，将热敏打印机用作跑团工具：用 HTML+CSS+Nunjucks 编写模板，经 Chrome 转为图片，再转 ESC/POS 指令发送到打印机，可打印魔法物品、法术、信件、角色卡等。支持多种打印连接方式（USB、CUPS、串口、TCP）、随机生成器、外部数据源（Open5e）导入，并提供可选的 LLM 功能：按提示词生成/翻译条目、在模板中执行 AI 提示，支持 OpenAI、OpenRouter 及兼容 OpenAI API 的本地端点。
+桌面/无头应用，用于为 D&D 等 PnP 桌游生成可打印的手册页、速查表、道具卡等内容：通过 Nunjucks 模板（HTML+CSS）渲染条目，经 Chrome Debug Protocol 转为图片，再转成 ESC/POS 指令发送至热敏打印机。支持多平台安装包、Docker 无头版与 Web 界面访问，可接入 Open5e 数据源、导入 CSV/FoundryVTT 等数据，并提供可选的 LLM 生成与翻译条目功能（OpenAI、OpenRouter 或本地端点）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Sales & Dungeons 是一个跨平台桌面/无头应用，将热敏打印机用�
 
 ## 能力要点
 
-- HTML+Nunjucks 模板渲染为图片并通过 ESC/POS 打印
-- 支持 Windows/Mac/Linux/树莓派/Android 多平台
-- 多种打印连接方式：USB 直印、CUPS、串口、TCP/Wi-Fi
-- 可选 LLM：提示词生成与翻译条目，支持本地 LLM（如 LM Studio）
+- Nunjucks 模板系统（HTML+CSS）自定义打印内容
+- 多种打印机连接方式：USB/CUPS/串口/TCP 网络打印
+- 仅支持 ESC/POS 控制码的热敏打印机
+- 可选 LLM 按提示生成或翻译条目，模板内可执行 AI 提示
 
 ## 适用场景
 
-- 在跑团桌上即时打印道具信件、法术卡和怪物卡片
-- 为玩家生成小型角色卡作为 DM 笔记
-- 用 AI 按提示词生成并翻译打印条目
+- 在跑团桌上即时打印魔法物品、法术或信件道具
+- 打印玩家角色卡作为 DM 笔记
+- 从 Open5e 等外部数据源快速取用 SRD 怪物与法术数据
 
 ## 场景标签
 
- · 领域:游戏工具/桌面应用
+ · 领域:桌面游戏/工具
 
 ## 证据(README 行号)
 
 > L8: **Sales & Dungeons** — Thermal Printer as D&amp;D Utility.
 > L50: - AI LLM Support (OpenAI, OpenRouter, Custom Local)
-> L107: At the moment Sales & Dungeons only supports the ESC/POS (Epson Standard Code) control codes, which is still one o
+> L110: At the moment Sales & Dungeons only supports the ESC/POS (Epson Standard Code) control codes, which is still one o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BigJk/snd 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 678 --> 680
     line [679, 679]
 ```
 
-2026-11-14 679 → 2026-12-13 679（+0）
+2026-11-15 679 → 2026-12-14 679（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ebee65adf0fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `656e662650b4` · [字段定义](../../DATASET.md)*

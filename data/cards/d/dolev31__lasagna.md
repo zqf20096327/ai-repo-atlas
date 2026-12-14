@@ -1,6 +1,6 @@
 # dolev31/lasagna
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dolev31/lasagna) · [官网](https://dolev31.github.io/lasagna/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dolev31/lasagna) · [官网](https://dolev31.github.io/lasagna/) · 组织维护
 
 **RAG 组件组合效应的测量框架：替换单级并检验增益**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dolev31/lasagna 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-12-13"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-12-14"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 37, 38, 39]
 ```
 
-2026-11-14 35 → 2026-12-13 38（+3）
+2026-11-15 35 → 2026-12-14 39（+4）
 
 
 ---

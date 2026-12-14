@@ -1,6 +1,6 @@
 # aliang-one/aliangboard
 
-⭐ 117 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/aliang-one/aliangboard) · 个人维护 · 中文 README
+⭐ 116 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/aliang-one/aliangboard) · 个人维护 · 中文 README
 
 **面向 Kubernetes 运维的 AI 原生多集群管理面板，含 Agent 工作台与 MCP 服务器**
 
@@ -45,13 +45,13 @@ Vue 3 前端 + Node Kubernetes API 网关构成的自托管面板，覆盖多集
 
 ```mermaid
 xychart-beta
-    title "aliang-one/aliangboard 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-28", "2026-12-13"]
+    title "aliang-one/aliangboard 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-28", "2026-12-13", "2026-12-14"]
     y-axis "stars" 115 --> 119
-    line [116, 117, 118, 117]
+    line [116, 117, 118, 117, 116]
 ```
 
-2026-11-14 116 → 2026-12-13 117（+1）
+2026-11-15 116 → 2026-12-14 116（+0）
 
 
 ---

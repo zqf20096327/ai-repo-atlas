@@ -45,12 +45,12 @@ GliderMCP 是一组通过 MCP 协议接入编码 agent 的本地代码工具：G
 ```mermaid
 xychart-beta
     title "glidermcp/glidermcp 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-14 18 → 2026-12-13 18（+0）
+2026-11-15 18 → 2026-12-14 18（+0）
 
 
 ---

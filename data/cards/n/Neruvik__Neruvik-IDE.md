@@ -1,6 +1,6 @@
 # Neruvik/Neruvik-IDE
 
-⭐ 3 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Neruvik/Neruvik-IDE) · [官网](https://neruvik.github.io/Neruvik-IDE/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Neruvik/Neruvik-IDE) · [官网](https://neruvik.github.io/Neruvik-IDE/) · 个人维护
 
 **开发者用的 Rust 原生桌面 IDE，集成编辑器、Git、数据库与 AI agent**
 
@@ -40,6 +40,18 @@
 > L4:  Editor, language servers, Git, databases and an AI agent in one window, written in Rust. No Electron, no Chromium.
 > L18: Neruvik is a native desktop IDE written in Rust and built with egui. It brings an editor, project navigation, Git, 
 > L26: - **An AI agent you stay in control of.** Neruvik drives the Claude Code or Codex CLI you already use. Proposed edi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Neruvik/Neruvik-IDE 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
 
 
 ---

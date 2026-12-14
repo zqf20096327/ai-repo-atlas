@@ -1,6 +1,6 @@
 # zjunlp/HarnessGrad
 
-⭐ 29 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zjunlp/HarnessGrad) · [官网](https://zjunlp.github.io/HarnessGrad/) · 组织维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zjunlp/HarnessGrad) · [官网](https://zjunlp.github.io/HarnessGrad/) · 组织维护 · 中文 README
 
 **运行与比较 agent harness 自我改进方法的实验平台**
 
@@ -46,12 +46,12 @@ HarnessGrad 将一次实验定义为 harness × 方法 × benchmark 的组合：
 ```mermaid
 xychart-beta
     title "zjunlp/HarnessGrad 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-14"]
     y-axis "stars" 24 --> 30
     line [25, 26, 27, 28, 29, 29]
 ```
 
-2026-11-14 25 → 2026-12-13 29（+4）
+2026-11-15 25 → 2026-12-14 29（+4）
 
 
 ---

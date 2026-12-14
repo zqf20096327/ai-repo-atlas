@@ -1,10 +1,10 @@
 # lattice-writer/lattice
 
-⭐ 603 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 个人维护 · 中文 README
+⭐ 604 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 组织维护 · 中文 README
 
-**给 macOS 学术写作者的本地优先 LaTeX/Typst 工作区，内置 AI agent**
+**macOS 本地优先 LaTeX/Typst 写作工作区，集成 AI agent 编辑**
 
-基于 GPUI 与 Zed 编辑器的 macOS 原生 LaTeX/Typst 写作应用：源码与 PDF 并排、SyncTeX 双向跳转、LuaLaTeX 实时预览、学术模板、arXiv 导出 ZIP、参考文献校验、双向 Overleaf 同步与版本历史。Agent 面板运行用户自己的 Claude Code/Codex 等 agent CLI，或在设置中配置 OpenAI/Anthropic 兼容 API 端点；每次编辑以 diff 呈现，可审阅或撤销。应用本身不附带模型与 AI 订阅。LaTeX 编译依赖用户自装的 TeX Live/MacTeX（可由应用代装 BasicTeX），Typst 无需 TeX。
+基于 GPUI 与 Zed 编辑器的 macOS 原生 LaTeX 与 Typst 写作应用：源码与实时 PDF 并排、SyncTeX 双向跳转、LuaLaTeX 即时预览、模板启动（NeurIPS/ICML/ACL 等）、arXiv 导出 ZIP、文献库管理（arXiv/DOI/Zotero 导入）、参考文献核对、双向 Overleaf 同步与版本历史。AI 部分：Agent 面板运行 Claude Code/Codex 等 CLI 或自配 OpenAI/Anthropic 兼容 API，按标注逐条提出修改并以 diff 呈现；本产品不带模型，需用户自带 agent 或端点。项目保持普通磁盘文件夹，可离线使用并纳入 Git。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Agent 面板接入 Claude Code/Codex/Cursor 等 agent CLI 或自配兼容 API 端点，不内置模型
-- LuaLaTeX 实时段落预览与 Typst 边写边编译
-- 双向 Overleaf 同步，含在线状态、聊天与 tracked changes
-- 参考文献对照已发表记录校验并按类别分组修复
+- Agent 面板运行 Claude Code/Codex 等 CLI 或自配兼容 API 端点，修改以 diff 呈现可撤销
+- 实时 PDF 预览、SyncTeX 双向跳转与 LuaLaTeX live preview
+- 文献库支持 arXiv/DOI/BibTeX/Zotero 导入并按已发表记录核对参考文献
+- 双向 Overleaf 同步，含实时 presence、聊天与 tracked changes
 
 ## 适用场景
 
-- 本地撰写论文并与 Overleaf 合作者实时同步
-- 让 agent 按批注逐条提议修改并逐项接受/拒绝
-- 通过 arXiv ID/DOI/BibTeX 导入文献并一步引用
-- 从 NeurIPS/ICML/ACL 等模板新建论文项目
+- 在本地 Mac 上撰写并编译 LaTeX/Typst 论文
+- 让 agent 按审稿标注逐条修订稿件并审阅 diff
+- 与使用 Overleaf 的合作者双向同步写作
+- 管理引文并核对参考文献与已发表记录的一致性
 
 ## 场景标签
 
@@ -40,20 +40,19 @@
 
 > L7: A local-first native LaTeX and Typst workspace for macOS, with your papers, your co-authors and an AI agent in the s
 > L47: The Agent panel runs Claude Code or Codex, or another agent CLI on your Mac such as Cursor, Antigravity (`agy`), Op
-> L49: Lattice comes with no model and no AI subscription of its own.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lattice-writer/lattice 星数(近 17 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+    title "lattice-writer/lattice 星数(近 18 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 543 --> 609
-    line [548, 550, 557, 563, 569, 570, 573, 572, 574, 578, 590, 591, 592, 593, 600, 604, 603]
+    line [548, 550, 557, 563, 569, 570, 573, 572, 574, 578, 590, 591, 592, 593, 600, 604, 603, 604]
 ```
 
-2026-11-22 548 → 2026-12-13 603（+55）
+2026-11-22 548 → 2026-12-14 604（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `5225c256aa75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `20752434f337` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # josefjadrny/js-chess-engine
 
-⭐ 169 · TypeScript · MIT · 推送 2026-02-22 · [GitHub](https://github.com/josefjadrny/js-chess-engine) · [官网](http://chess.josefjadrny.info/) · 个人维护
+⭐ 168 · TypeScript · MIT · 推送 2026-02-22 · [GitHub](https://github.com/josefjadrny/js-chess-engine) · [官网](http://chess.josefjadrny.info/) · 个人维护
 
 **零依赖的 TypeScript 国际象棋引擎，供 Node.js 与浏览器使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "josefjadrny/js-chess-engine 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 168 --> 170
-    line [169, 169]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 167 --> 170
+    line [169, 168]
 ```
 
-2026-11-14 169 → 2026-12-13 169（+0）
+2026-11-15 169 → 2026-12-14 168（-1）
 
 
 ---

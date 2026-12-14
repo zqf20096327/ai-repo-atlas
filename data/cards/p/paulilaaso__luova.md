@@ -1,6 +1,6 @@
 # paulilaaso/luova
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/paulilaaso/luova) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/paulilaaso/luova) · 个人维护
 
 **面向设计/前端开发者的本地 AI 无限画布，生成 React 代码**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "paulilaaso/luova 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 16
-    line [3, 4, 11, 14, 15]
+    title "paulilaaso/luova 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 11, 14, 15, 16]
 ```
 
-2026-12-07 3 → 2026-12-13 15（+12）
+2026-12-07 3 → 2026-12-14 16（+13）
 
 
 ---

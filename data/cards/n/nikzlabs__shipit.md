@@ -1,6 +1,6 @@
 # nikzlabs/shipit
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nikzlabs/shipit) · [官网](https://ship-it.ai/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/nikzlabs/shipit) · [官网](https://ship-it.ai/) · 组织维护
 
 **自托管聊天式 IDE：在沙箱容器中运行编码 agent**
 
@@ -40,6 +40,18 @@
 > L11: ShipIt is a browser-based, chat-driven IDE for running coding agents through your
 > L14: - **Parallel sessions in isolated containers** — run many agents at once, each with its own branch
 > L20:  - Supported harnesses: Claude Code, Codex, OpenCode, OpenCode 2, Grok Build, and Antigravity.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nikzlabs/shipit 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

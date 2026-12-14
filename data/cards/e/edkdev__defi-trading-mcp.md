@@ -1,6 +1,6 @@
 # edkdev/defi-trading-mcp
 
-⭐ 60 · JavaScript · 推送 2026-06-10 · [GitHub](https://github.com/edkdev/defi-trading-mcp) · 个人维护
+⭐ 61 · JavaScript · 推送 2026-06-10 · [GitHub](https://github.com/edkdev/defi-trading-mcp) · 个人维护
 
 **把 AI 助手接入 DeFi 交易的 MCP 服务器（17+ 链）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "edkdev/defi-trading-mcp 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-14 59 → 2026-12-13 60（+1）
+2026-11-15 59 → 2026-12-14 61（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # harentius/GrammifyAI
 
-⭐ 27 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/harentius/GrammifyAI) · 个人维护
+⭐ 27 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/harentius/GrammifyAI) · 个人维护
 
 **macOS 全局文本语法检查工具：选中文本按快捷键即获 LLM 修正**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "harentius/GrammifyAI 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27]
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-11-14 25 → 2026-12-13 27（+2）
+2026-11-15 26 → 2026-12-14 27（+1）
 
 
 ---

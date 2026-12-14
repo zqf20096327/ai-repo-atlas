@@ -1,6 +1,6 @@
 # anisayari/sparky
 
-⭐ 67 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/anisayari/sparky) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/anisayari/sparky) · 个人维护
 
 **Windows 用户的 100% 本地私有 AI 助手：聊天/RAG/图像视频生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anisayari/sparky 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-26", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-26", "2026-12-14"]
     y-axis "stars" 64 --> 68
     line [65, 66, 67, 67]
 ```
 
-2026-11-14 65 → 2026-12-13 67（+2）
+2026-11-15 65 → 2026-12-14 67（+2）
 
 
 ---

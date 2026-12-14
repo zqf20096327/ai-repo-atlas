@@ -1,6 +1,6 @@
 # NikolayS/pgaibench
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/NikolayS/pgaibench) · [官网](https://pgaibench.dev) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NikolayS/pgaibench) · [官网](https://pgaibench.dev) · 组织维护
 
 **评测 LLM 能否安全变更生产 Postgres 的基准测试**
 
@@ -46,12 +46,12 @@ PGAIBench 是一个基准测试项目：给定加列、改配置、修数据等�
 ```mermaid
 xychart-beta
     title "NikolayS/pgaibench 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-12-13"]
+    x-axis ["2026-11-19", "2026-11-25", "2026-12-14"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-19 3 → 2026-12-13 4（+1）
+2026-11-19 3 → 2026-12-14 4（+1）
 
 
 ---

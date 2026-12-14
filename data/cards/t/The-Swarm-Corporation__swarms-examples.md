@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/swarms-examples
 
-⭐ 84 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/The-Swarm-Corporation/swarms-examples) · [官网](https://swarms.ai) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/The-Swarm-Corporation/swarms-examples) · [官网](https://swarms.ai) · 组织维护
 
 **swarms 多智能体框架的示例集：单/多智能体各类用例索引**
 
@@ -45,12 +45,12 @@ The-Swarm-Corporation 维护的 swarms 框架示例仓库：以表格索引形�
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/swarms-examples 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-11-14 84 → 2026-12-13 84（+0）
+2026-11-15 84 → 2026-12-14 85（+1）
 
 
 ---

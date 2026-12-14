@@ -1,6 +1,6 @@
 # DomynAI/domyn-agents
 
-⭐ 82 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
 
 **Python/YAML 构建与运行 AI agent 的框架与终端客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DomynAI/domyn-agents 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 15 --> 88
-    line [21, 22, 23, 24, 61, 70, 82]
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 16 --> 94
+    line [22, 23, 24, 61, 70, 82, 88]
 ```
 
-2026-11-14 21 → 2026-12-13 82（+61）
+2026-11-15 22 → 2026-12-14 88（+66）
 
 
 ---

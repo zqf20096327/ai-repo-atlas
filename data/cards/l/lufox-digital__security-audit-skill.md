@@ -1,6 +1,6 @@
 # lufox-digital/security-audit-skill
 
-⭐ 60 · Shell · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/lufox-digital/security-audit-skill) · 组织维护
+⭐ 74 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/lufox-digital/security-audit-skill) · 组织维护
 
 **给 AI agent 用的安全审计技能包：PHP/通用项目漏洞检查**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lufox-digital/security-audit-skill 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60]
+    title "lufox-digital/security-audit-skill 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 57 --> 75
+    line [58, 59, 60, 74]
 ```
 
-2026-12-05 58 → 2026-12-13 60（+2）
+2026-12-05 58 → 2026-12-14 74（+16）
 
 
 ---

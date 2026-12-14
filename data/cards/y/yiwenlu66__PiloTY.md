@@ -46,12 +46,12 @@ PiloTY 是一个 MCP server，通过 stdio 由 MCP 客户端启动，为 agent �
 ```mermaid
 xychart-beta
     title "yiwenlu66/PiloTY 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-14 44 → 2026-12-13 44（+0）
+2026-11-15 44 → 2026-12-14 44（+0）
 
 
 ---

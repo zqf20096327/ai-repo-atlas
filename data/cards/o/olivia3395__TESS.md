@@ -1,6 +1,6 @@
 # olivia3395/TESS
 
-⭐ 22 · Python · 推送 2026-12-10 · [GitHub](https://github.com/olivia3395/TESS) · 个人维护
+⭐ 23 · Python · 推送 2026-12-10 · [GitHub](https://github.com/olivia3395/TESS) · 个人维护
 
 **面向研究者的文本辅助时间序列预测模型（ICML 2026 论文代码）**
 
@@ -45,13 +45,13 @@ TESS 是论文《From Text to Forecasts》的官方实现，将新闻、天气�
 
 ```mermaid
 xychart-beta
-    title "olivia3395/TESS 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 22]
+    title "olivia3395/TESS 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 14 --> 24
+    line [15, 16, 22, 23]
 ```
 
-2026-12-10 15 → 2026-12-13 22（+7）
+2026-12-10 15 → 2026-12-14 23（+8）
 
 
 ---

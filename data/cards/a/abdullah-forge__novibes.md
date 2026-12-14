@@ -1,6 +1,6 @@
 # abdullah-forge/novibes
 
-⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/abdullah-forge/novibes) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/abdullah-forge/novibes) · 个人维护 · 中文 README
 
 **给编码 Agent 用的 ML 流水线技能包：每阶段留凭据防数据泄漏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "abdullah-forge/novibes 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "abdullah-forge/novibes 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-12-12 4 → 2026-12-13 6（+2）
+2026-12-12 4 → 2026-12-14 7（+3）
 
 
 ---

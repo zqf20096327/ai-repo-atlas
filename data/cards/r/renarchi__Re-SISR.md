@@ -44,13 +44,13 @@ renarchi 训练并发布的一系列单图像超分辨率（SISR）模型权重�
 
 ```mermaid
 xychart-beta
-    title "renarchi/Re-SISR 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "renarchi/Re-SISR 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-14 31 → 2026-12-13 32（+1）
+2026-11-15 32 → 2026-12-14 32（+0）
 
 
 ---

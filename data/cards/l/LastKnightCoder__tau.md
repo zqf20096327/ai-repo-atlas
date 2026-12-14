@@ -1,6 +1,6 @@
 # LastKnightCoder/tau
 
-⭐ 204 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/LastKnightCoder/tau) · [官网](https://taunote.app) · 个人维护 · 中文 README
+⭐ 210 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/LastKnightCoder/tau) · [官网](https://taunote.app) · 个人维护 · 中文 README
 
 **本地优先的个人知识工作台：写作、白板、数据库与 AI**
 
@@ -40,6 +40,18 @@ Tau 是一个本地优先的个人知识管理软件，数据保存在用户自�
 > L7: 本地优先的个人知识工作台：写作、白板、数据库、知识地图与 AI，都在一个软件里。
 > L53: 连接你自己的模型服务后，AI 认识你写过的一切：
 > L93: |`apps/`|各个应用：桌面端 `desktop`（Electron + React）、手机端 `mobile`（Tauri）、浏览器插件、官网、协作服务等|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LastKnightCoder/tau 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 203 --> 211
+    line [204, 210]
+```
+
+2026-12-13 204 → 2026-12-14 210（+6）
 
 
 ---

@@ -42,6 +42,18 @@
 > L18: **Oh My Pi (`omp`)** is one of the most capable terminal AI coding harnesses available — with multi-provider OAuth,
 > L20: **Sangi-omp** gives `omp` a dedicated, distraction-free native desktop cockpit without Electron bloat:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zimkk/sangi-omp 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `363fec91adb8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Omnix-hq/Omnix-CLI
 
-⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Omnix-hq/Omnix-CLI) · [官网](https://www.omni-x.co.in/cli) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Omnix-hq/Omnix-CLI) · [官网](https://www.omni-x.co.in/cli) · 组织维护
 
 **终端里的 AI 编程 agent：把目标变成架构、计划与产物**
 
@@ -40,6 +40,18 @@
 > L5: Turn a software goal into an architecture, a task plan, generated artifacts,
 > L93: require provider credentials and a model for each role they use. For example,
 > L121: blueprints, task history, generated artifacts, and conversations. Master chat uses
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Omnix-hq/Omnix-CLI 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-13 6 → 2026-12-14 6（+0）
 
 
 ---

@@ -46,13 +46,13 @@ Python 包 shorttext 支持对短文本进行监督与非监督学习：因短�
 
 ```mermaid
 xychart-beta
-    title "stephenhky/PyShortTextCategorization 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-26", "2026-12-13"]
+    title "stephenhky/PyShortTextCategorization 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-13", "2026-12-14"]
     y-axis "stars" 472 --> 476
-    line [475, 474, 473, 474]
+    line [475, 474, 473, 474, 474]
 ```
 
-2026-11-14 475 → 2026-12-13 474（-1）
+2026-11-15 475 → 2026-12-14 474（-1）
 
 
 ---

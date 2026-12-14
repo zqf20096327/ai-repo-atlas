@@ -1,6 +1,6 @@
 # shubhamkatta/emberpost
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shubhamkatta/emberpost) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shubhamkatta/emberpost) · 个人维护
 
 **自托管邮箱预热工具：逐步提升发件量并把邮件从垃圾箱救回**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shubhamkatta/emberpost 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    x-axis ["2026-12-10", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 3（+0）
 
 
 ---

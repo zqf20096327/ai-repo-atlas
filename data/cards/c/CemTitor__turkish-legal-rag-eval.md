@@ -1,6 +1,6 @@
 # CemTitor/turkish-legal-rag-eval
 
-⭐ 3 · Python · 推送 2026-12-11 · [GitHub](https://github.com/CemTitor/turkish-legal-rag-eval) · 个人维护
+⭐ 3 · Python · 推送 2026-12-12 · [GitHub](https://github.com/CemTitor/turkish-legal-rag-eval) · 个人维护
 
 **土耳其法律条文 RAG 问答与检索评测基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CemTitor/turkish-legal-rag-eval 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    x-axis ["2026-12-12", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-13 3（+0）
+2026-12-12 3 → 2026-12-14 3（+0）
 
 
 ---

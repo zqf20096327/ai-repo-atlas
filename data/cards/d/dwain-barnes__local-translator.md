@@ -1,6 +1,6 @@
 # dwain-barnes/local-translator
 
-⭐ 46 · HTML · 推送 2026-07-21 · [GitHub](https://github.com/dwain-barnes/local-translator) · 个人维护
+⭐ 47 · HTML · 推送 2026-07-21 · [GitHub](https://github.com/dwain-barnes/local-translator) · 个人维护
 
 **本地离线翻译应用：Ollama+translateGemma 翻译 55 种语言**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dwain-barnes/local-translator 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-13"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 45, 46, 46]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-14"]
+    y-axis "stars" 41 --> 48
+    line [42, 43, 45, 46, 47]
 ```
 
-2026-11-14 42 → 2026-12-13 46（+4）
+2026-11-15 42 → 2026-12-14 47（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # shd101wyy/Yo
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
+⭐ 43 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
 
 **为 LLM 编写、人类可读而设计的编译型系统编程语言**
 
@@ -44,13 +44,13 @@ Yo（柚）是一门编译到 C11 的系统编程语言，定位为 LLM 负责�
 
 ```mermaid
 xychart-beta
-    title "shd101wyy/Yo 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-12-13"]
+    title "shd101wyy/Yo 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-12-13", "2026-12-14"]
     y-axis "stars" 40 --> 45
-    line [41, 42, 44, 43]
+    line [41, 42, 44, 43, 43]
 ```
 
-2026-11-14 41 → 2026-12-13 43（+2）
+2026-11-15 41 → 2026-12-14 43（+2）
 
 
 ---

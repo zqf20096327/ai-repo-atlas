@@ -1,6 +1,6 @@
 # TencentCloudBase/CloudBase-AI-Toolkit
 
-⭐ 1,178 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
+⭐ 1,178 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
 
 **让 AI 编码工具通过 MCP/Skills 操作 CloudBase 后端并部署**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TencentCloudBase/CloudBase-AI-Toolkit 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13"]
+    title "TencentCloudBase/CloudBase-AI-Toolkit 星数(近 16 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 1164 --> 1179
-    line [1165, 1167, 1168, 1169, 1167, 1170, 1169, 1170, 1171, 1174, 1176, 1177, 1176, 1177, 1178]
+    line [1165, 1167, 1168, 1169, 1167, 1170, 1169, 1170, 1171, 1174, 1176, 1177, 1176, 1177, 1178, 1178]
 ```
 
-2026-11-14 1,165 → 2026-12-13 1,178（+13）
+2026-11-15 1,165 → 2026-12-14 1,178（+13）
 
 
 ---

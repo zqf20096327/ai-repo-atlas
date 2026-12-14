@@ -1,6 +1,6 @@
 # nirholas/PAI
 
-⭐ 127 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
+⭐ 127 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
 
 **可启动 USB 上的离线隐私 AI 桌面系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nirholas/PAI 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-03", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-03", "2026-12-04", "2026-12-14"]
     y-axis "stars" 123 --> 128
     line [124, 125, 126, 127, 127]
 ```
 
-2026-11-14 124 → 2026-12-13 127（+3）
+2026-11-15 124 → 2026-12-14 127（+3）
 
 
 ---

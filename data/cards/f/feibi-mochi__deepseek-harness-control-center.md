@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "feibi-mochi/deepseek-harness-control-center 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 75 --> 79
-    line [78, 77, 76, 76]
+    title "feibi-mochi/deepseek-harness-control-center 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 75 --> 78
+    line [77, 76, 76]
 ```
 
-2026-11-14 78 → 2026-12-13 76（-2）
+2026-11-15 77 → 2026-12-14 76（-1）
 
 
 ---

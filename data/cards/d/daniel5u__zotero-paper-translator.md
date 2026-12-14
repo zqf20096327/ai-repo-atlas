@@ -1,6 +1,6 @@
 # daniel5u/zotero-paper-translator
 
-⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/daniel5u/zotero-paper-translator) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/daniel5u/zotero-paper-translator) · 个人维护 · 中文 README
 
 **Zotero 插件：用自有 OpenAI 兼容 API 整页翻译 PDF 论文并保留版式**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daniel5u/zotero-paper-translator 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-14 14 → 2026-12-13 16（+2）
+2026-11-15 14 → 2026-12-14 17（+3）
 
 
 ---

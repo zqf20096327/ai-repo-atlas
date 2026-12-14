@@ -1,6 +1,6 @@
 # masterofobzene/UserScriptRepo
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/masterofobzene/UserScriptRepo) · 个人维护
+⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/masterofobzene/UserScriptRepo) · 个人维护
 
 **个人油猴脚合集：为 GOG/Steam/DDG/DeepSeek 等站点加过滤与便利功能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "masterofobzene/UserScriptRepo 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 11（+0）
 
 
 ---

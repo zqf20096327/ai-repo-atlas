@@ -1,6 +1,6 @@
 # ibaiGorordo/Sapiens-Pytorch-Inference
 
-⭐ 153 · Jupyter Notebook · MIT · 推送 2026-02-17 · [GitHub](https://github.com/ibaiGorordo/Sapiens-Pytorch-Inference) · [官网](https://pypi.org/project/sapiens-inferece/) · 个人维护
+⭐ 152 · Jupyter Notebook · MIT · 推送 2026-02-17 · [GitHub](https://github.com/ibaiGorordo/Sapiens-Pytorch-Inference) · [官网](https://pypi.org/project/sapiens-inferece/) · 个人维护
 
 **Sapiens 人体基础模型 PyTorch 推理封装与示例代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ibaiGorordo/Sapiens-Pytorch-Inference 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 152 --> 154
-    line [153, 153]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 151 --> 154
+    line [153, 152]
 ```
 
-2026-11-14 153 → 2026-12-13 153（+0）
+2026-11-15 153 → 2026-12-14 152（-1）
 
 
 ---

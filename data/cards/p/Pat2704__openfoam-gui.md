@@ -1,6 +1,6 @@
 # Pat2704/openfoam-gui
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Pat2704/openfoam-gui) · [官网](https://github.com/Pat2704/openfoam-gui/releases/latest) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Pat2704/openfoam-gui) · [官网](https://github.com/Pat2704/openfoam-gui/releases/latest) · 个人维护
 
 **WSL2 下运行 OpenFOAM CFD 的 Windows 桌面 GUI，内置 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Pat2704/openfoam-gui 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 13（+1）
 
 
 ---

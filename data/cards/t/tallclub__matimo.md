@@ -1,6 +1,6 @@
 # tallclub/matimo
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tallclub/matimo) · [官网](http://matimo.dev/) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tallclub/matimo) · [官网](http://matimo.dev/) · 组织维护
 
 **为 AI agent 工具调用提供策略治理与审批的层**
 
@@ -47,12 +47,12 @@ Matimo 是位于 AI agent 与工具之间的治理层：用一份 YAML 定义工
 ```mermaid
 xychart-beta
     title "tallclub/matimo 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    x-axis ["2026-12-09", "2026-12-14"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-09 25 → 2026-12-13 25（+0）
+2026-12-09 25 → 2026-12-14 25（+0）
 
 
 ---

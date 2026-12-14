@@ -1,6 +1,6 @@
 # f1shyondrugs/metis
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/f1shyondrugs/metis) · [官网](https://metis.f1shy312.com) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/f1shyondrugs/metis) · [官网](https://metis.f1shy312.com) · 个人维护
 
 **自托管的 AI Agent 工作台：会话、工具、浏览器与记忆一体化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "f1shyondrugs/metis 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 10 --> 15
-    line [11, 14]
+    title "f1shyondrugs/metis 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 15]
 ```
 
-2026-12-10 11 → 2026-12-13 14（+3）
+2026-12-10 11 → 2026-12-14 15（+4）
 
 
 ---

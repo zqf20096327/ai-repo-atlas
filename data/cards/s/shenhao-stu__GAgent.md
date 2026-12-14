@@ -1,6 +1,6 @@
 # shenhao-stu/GAgent
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/shenhao-stu/GAgent) · [官网](https://gaagent.ai/) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/shenhao-stu/GAgent) · [官网](https://gaagent.ai/) · 个人维护 · 中文 README
 
 **手机上的自进化 Android 屏幕操作 Agent，BYOK 接模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shenhao-stu/GAgent 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-09", "2026-12-14"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-14 10 → 2026-12-13 13（+3）
+2026-11-15 10 → 2026-12-14 13（+3）
 
 
 ---

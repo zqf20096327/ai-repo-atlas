@@ -1,6 +1,6 @@
 # TowayWorld/tostore
 
-⭐ 76 · Dart · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护
+⭐ 76 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护
 
 **面向 RAG/Agent 的跨平台统一数据引擎：向量、KV、SQL、全文检索一体**
 
@@ -41,6 +41,18 @@
 > L33: ToStore is a next-generation data engine for the AGI era, covering local, edge, and cloud scenarios with a unified 
 > L53:  - Unified API across mobile, desktop, server, and Web (Wasm / IndexedDB)
 > L59:  - BM25 full-text search, vector search, and neural sparse retrieval on one chain
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TowayWorld/tostore 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 75 --> 77
+    line [76, 76]
+```
+
+2026-12-13 76 → 2026-12-14 76（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Yeyke/HBLLM
 
-⭐ 17 · Python · GPL-3.0 · 推送 2025-12-17 · [GitHub](https://github.com/Yeyke/HBLLM) · [官网](https://arxiv.org/abs/2512.00862) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 LLM 的小波增强 1-bit 后训练量化方法（NeurIPS 2025）**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 (spotlight) 论文 HBLLM 的官方代码：利用 Haar 小波变换
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # wladpaiva/aibitat
 
-⭐ 153 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/wladpaiva/aibitat) · 个人维护
+⭐ 154 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/wladpaiva/aibitat) · 个人维护
 
 **TypeScript 多智能体对话框架，支持人类参与**
 
@@ -45,12 +45,12 @@ AIbitat 是用 TypeScript 编写的多智能体对话框架，自称 AutoGen 的
 ```mermaid
 xychart-beta
     title "wladpaiva/aibitat 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-13"]
-    y-axis "stars" 151 --> 154
-    line [152, 153, 153]
+    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
+    y-axis "stars" 151 --> 155
+    line [152, 153, 154]
 ```
 
-2026-11-14 152 → 2026-12-13 153（+1）
+2026-11-15 152 → 2026-12-14 154（+2）
 
 
 ---

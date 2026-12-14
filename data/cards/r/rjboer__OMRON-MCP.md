@@ -1,6 +1,6 @@
 # rjboer/OMRON-MCP
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/rjboer/OMRON-MCP) · 个人维护
+⭐ 18 · Go · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/rjboer/OMRON-MCP) · 个人维护
 
 **让 AI 工具读写 OMRON PLC 项目的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Go 编写的 Model Context Protocol 服务器与 Windows workbench，面向 OMRO
 ```mermaid
 xychart-beta
     title "rjboer/OMRON-MCP 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 17, 17]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 17, 18]
 ```
 
-2026-11-14 13 → 2026-12-13 17（+4）
+2026-11-15 13 → 2026-12-14 18（+5）
 
 
 ---

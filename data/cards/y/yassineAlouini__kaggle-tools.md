@@ -1,6 +1,6 @@
 # yassineAlouini/kaggle-tools
 
-⭐ 32 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yassineAlouini/kaggle-tools) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yassineAlouini/kaggle-tools) · 个人维护
 
 **Kaggle 竞赛的 agent 技能集与 Python 工具库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yassineAlouini/kaggle-tools 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-14 32 → 2026-12-13 32（+0）
+2026-11-15 32 → 2026-12-14 32（+0）
 
 
 ---

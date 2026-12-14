@@ -43,13 +43,13 @@ OpenCVismo 巴西社区维护的 MkDocs 文档站点，收录计算机视觉与�
 
 ```mermaid
 xychart-beta
-    title "Grupo-OpenCV-BR/tutoriais-tecnologia 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "Grupo-OpenCV-BR/tutoriais-tecnologia 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 153 --> 156
-    line [154, 155]
+    line [154, 155, 155]
 ```
 
-2026-11-14 154 → 2026-12-13 155（+1）
+2026-11-15 154 → 2026-12-14 155（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # richer-richard/socratic-council
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/richer-richard/socratic-council) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/richer-richard/socratic-council) · 个人维护
 
 **本地优先桌面应用：8 家 LLM 的 16 个 agent 辩论议题并产出决策记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "richer-richard/socratic-council 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-14 12 → 2026-12-13 12（+0）
+2026-11-15 12 → 2026-12-14 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xiaoY233/GLM-Free-API
 
-⭐ 63 · TypeScript · GPL-3.0 · 推送 2026-02-26 · [GitHub](https://github.com/xiaoY233/GLM-Free-API) · [官网](https://open.bigmodel.cn/) · 个人维护 · 中文 README
+⭐ 64 · TypeScript · GPL-3.0 · 推送 2026-02-26 · [GitHub](https://github.com/xiaoY233/GLM-Free-API) · [官网](https://open.bigmodel.cn/) · 个人维护 · 中文 README
 
 **智谱清言逆向 API 服务：兼容 OpenAI/Gemini/Claude 接口格式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaoY233/GLM-Free-API 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-10", "2026-12-13"]
+    title "xiaoY233/GLM-Free-API 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-10", "2026-12-14"]
     y-axis "stars" 62 --> 66
-    line [64, 65, 64, 63, 63]
+    line [65, 64, 63, 64]
 ```
 
-2026-11-14 64 → 2026-12-13 63（-1）
+2026-11-15 65 → 2026-12-14 64（-1）
 
 
 ---

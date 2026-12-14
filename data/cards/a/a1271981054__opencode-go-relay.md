@@ -1,6 +1,6 @@
 # a1271981054/opencode-go-relay
 
-⭐ 3 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/a1271981054/opencode-go-relay) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/a1271981054/opencode-go-relay) · 个人维护 · 中文 README
 
 **给 OpenAI/Anthropic 兼容客户端接入 OpenCode Go 的本机补头中转**
 
@@ -39,6 +39,18 @@
 
 > L8: 让 **OpenCode Go** 的模型能在任意 OpenAI / Anthropic 兼容客户端里直接用 —— WorkBuddy、Cherry Studio、LobeChat、NextChat、Open WebUI、你自己的脚
 > L27: 而大多数客户端的「添加模型」只有两个格子：接口地址 + API Key，没有填请求头的地方。于是这个中转在本机起一个 OpenAI 兼容接口，补上这个头再转发：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "a1271981054/opencode-go-relay 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-13 3 → 2026-12-14 4（+1）
 
 
 ---

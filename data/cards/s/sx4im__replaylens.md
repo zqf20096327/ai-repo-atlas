@@ -42,6 +42,18 @@
 > L60: Coding agent transcripts are multi-megabyte JSONL files mixing tool calls, tool results, wire metadata, and duplica
 > L211: - `packages/core`: Streaming JSONL reader, `AgentAdapter` interface (Claude Code + OpenAI Codex CLI), pricing calc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sx4im/replaylens 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `4eaed603adaf` · [字段定义](../../DATASET.md)*

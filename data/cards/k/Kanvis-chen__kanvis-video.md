@@ -1,6 +1,6 @@
 # Kanvis-chen/kanvis-video
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Kanvis-chen/kanvis-video) · [官网](https://kanvis-chen.github.io/kanvis-homepage/open/?tab=workbench) · 个人维护 · 中文 README
+⭐ 62 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Kanvis-chen/kanvis-video) · [官网](https://kanvis-chen.github.io/kanvis-homepage/open/?tab=workbench) · 个人维护 · 中文 README
 
 **把中文长文转成可导演可质检视频项目的 Codex Skill 与本地工作台**
 
@@ -46,12 +46,12 @@ Kanvis Video 以 Codex Skill 形式提供文章到视频的生产流水线：对
 ```mermaid
 xychart-beta
     title "Kanvis-chen/kanvis-video 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 53 --> 62
-    line [54, 55, 56, 57, 60, 61, 61]
+    x-axis ["2026-11-15", "2026-11-18", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 53 --> 63
+    line [54, 55, 56, 57, 60, 61, 62]
 ```
 
-2026-11-14 54 → 2026-12-13 61（+7）
+2026-11-15 54 → 2026-12-14 62（+8）
 
 
 ---

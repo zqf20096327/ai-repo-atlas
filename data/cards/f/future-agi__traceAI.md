@@ -1,6 +1,6 @@
 # future-agi/traceAI
 
-⭐ 271 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 271 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
 
 **面向 AI 应用的 OpenTelemetry 链路追踪框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "future-agi/traceAI 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-14"]
     y-axis "stars" 265 --> 272
     line [266, 267, 268, 269, 270, 271, 271]
 ```
 
-2026-11-14 266 → 2026-12-13 271（+5）
+2026-11-15 266 → 2026-12-14 271（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # EvanClub-Agent/protoflow-ai
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/EvanClub-Agent/protoflow-ai) · [官网](https://alex.xclubai.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给产品经理与开发团队的 AI 可视化原型设计与 ER 建模桌面工作台**
 
@@ -11,7 +11,7 @@ Electron + React 桌面工作台：用自然语言描述业务后，AI 先澄清
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

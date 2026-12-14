@@ -1,10 +1,10 @@
 # microsoft/ML-For-Beginners
 
-⭐ 92,749 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/ML-For-Beginners) · 组织维护
+⭐ 92,767 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/ML-For-Beginners) · 组织维护
 
 **面向初学者的 12 周 26 课经典机器学习课程**
 
-微软 Cloud Advocates 出品的机器学习课程仓库，共 12 周、26 节课、52 个测验，聚焦使用 Scikit-learn 的经典机器学习，明确不含深度学习。每节课包含课前/课后测验、讲义、练习、挑战与作业，采用项目式教学；课程主题围绕世界各地的文化数据展开。提供 Python 与 R 两种语言的课程内容，测验应用可本地运行或部署到 Azure，部分课程配有视频讲解。
+Microsoft Cloud Advocates 提供的 12 周、26 课时经典机器学习课程，以 Scikit-learn 为主，不涉及深度学习。课程按回归、分类、聚类、NLP 组织，结合世界各地文化数据集；每课含课前/课后测验、讲义、项目指南、作业与挑战。课程以 Python 为主，部分课程提供 R 版本；52 个测验由 quiz-app 提供，可本地运行或部署到 Azure。学习者需 fork 仓库并通过 JupyterLab 完成练习。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 12 周 26 节课，聚焦 Scikit-learn 经典机器学习
+- 12 周 26 课，覆盖回归、分类、聚类与 NLP
+- 以 Scikit-learn 为主，避开深度学习
 - 每课含课前/课后测验、项目指南与作业
-- Python 为主，部分课程提供 R（R Markdown）版本
-- 52 个测验的 Quiz App 可本地运行或部署到 Azure
+- 课程提供 Python 与 R 双语种实现及 50+ 翻译
 
 ## 适用场景
 
-- 自学经典机器学习入门知识
-- 教师将课程用于课堂教学并参考其教学建议
-- 通过项目练习掌握回归、分类、聚类、NLP 等任务
+- 零基础系统学习经典机器学习算法
+- 教师寻找现成的项目式机器学习教学大纲
+- 通过 Jupyter notebook 动手复现课程项目
 
 ## 场景标签
 
@@ -43,21 +43,22 @@
 
 ## 证据(README 行号)
 
-> L49: Cloud Advocates at Microsoft are pleased to offer a 12-week, 26-lesson curriculum all about **Machine Learning**. I
-> L51: Travel with us around the world as we apply these classic techniques to data from many areas of the world. Each les
+> L41: # Machine Learning for Beginners - A Curriculum
+> L45: Cloud Advocates at Microsoft are pleased to offer a 12-week, 26-lesson curriculum all about **Machine Learning**. I
+> L122: We have chosen two pedagogical tenets while building this curriculum: ensuring that it is hands-on **project-based
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/ML-For-Beginners 星数(近 25 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 92125 --> 92805
-    line [92181, 92198, 92256, 92295, 92320, 92335, 92355, 92371, 92404, 92433, 92483, 92505, 92518, 92515, 92538, 92563, 92580, 92611, 92628, 92642, 92650, 92666, 92712, 92734, 92749]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 92142 --> 92823
+    line [92198, 92256, 92295, 92320, 92335, 92355, 92371, 92404, 92433, 92483, 92505, 92518, 92515, 92538, 92563, 92580, 92611, 92628, 92642, 92650, 92666, 92712, 92734, 92749, 92767]
 ```
 
-2026-11-14 92,181 → 2026-12-13 92,749（+568）
+2026-11-15 92,198 → 2026-12-14 92,767（+569）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3245056271da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `dd47c6e5d583` · [字段定义](../../DATASET.md)*

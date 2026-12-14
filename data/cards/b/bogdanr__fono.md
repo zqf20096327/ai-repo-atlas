@@ -1,6 +1,6 @@
 # bogdanr/fono
 
-⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/bogdanr/fono) · [官网](https://fono.page) · 个人维护
+⭐ 35 · Rust · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/bogdanr/fono) · [官网](https://fono.page) · 个人维护
 
 **Linux 本地优先的按键说话语音听写与语音助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bogdanr/fono 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-15", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-14 33 → 2026-12-13 34（+1）
+2026-11-15 33 → 2026-12-14 35（+2）
 
 
 ---

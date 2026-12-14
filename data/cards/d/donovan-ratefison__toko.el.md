@@ -41,6 +41,18 @@ toko.el 是桌面应用 Toko 的 Emacs 移植版：用户以卡片形式编写�
 > L120: - **Your agents, on a board.** toko.el runs `claude -p`, `pi -p` or another program, with your login. It needs no 
 > L130: toko.el is a client of rary,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "donovan-ratefison/toko.el 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-13 3 → 2026-12-14 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `109300fec8cb` · [字段定义](../../DATASET.md)*

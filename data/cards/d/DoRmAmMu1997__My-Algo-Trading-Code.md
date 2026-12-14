@@ -1,6 +1,6 @@
 # DoRmAmMu1997/My-Algo-Trading-Code
 
-⭐ 24 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DoRmAmMu1997/My-Algo-Trading-Code) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DoRmAmMu1997/My-Algo-Trading-Code) · 个人维护
 
 **印度指数期权个人算法交易套件：信号、回测、纸面/实盘与可选 AI 代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DoRmAmMu1997/My-Algo-Trading-Code 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 18 --> 25
-    line [19, 20, 22, 23, 24, 24]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 22, 23, 24, 25]
 ```
 
-2026-11-14 19 → 2026-12-13 24（+5）
+2026-11-15 19 → 2026-12-14 25（+6）
 
 
 ---

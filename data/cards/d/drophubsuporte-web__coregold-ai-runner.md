@@ -1,6 +1,6 @@
 # drophubsuporte-web/coregold-ai-runner
 
-⭐ 130 · 推送 2026-10-31 · [GitHub](https://github.com/drophubsuporte-web/coregold-ai-runner) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 128 · 推送 2026-10-31 · [GitHub](https://github.com/drophubsuporte-web/coregold-ai-runner) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **CoreGold 虚拟卡服务的推广页：用于 AI 订阅支付**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "drophubsuporte-web/coregold-ai-runner 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 77 --> 138
-    line [85, 82, 83, 85, 93, 116, 117, 118, 120, 122, 128, 133, 130, 130]
+    line [85, 82, 83, 85, 93, 116, 117, 118, 120, 122, 128, 133, 130, 128]
 ```
 
-2026-11-14 85 → 2026-12-13 130（+45）
+2026-11-15 85 → 2026-12-14 128（+43）
 
 
 ---

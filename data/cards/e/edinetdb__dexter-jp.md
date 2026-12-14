@@ -1,6 +1,6 @@
 # edinetdb/dexter-jp
 
-⭐ 318 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/edinetdb/dexter-jp) · [官网](https://edinetdb.jp) · 组织维护
+⭐ 319 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/edinetdb/dexter-jp) · [官网](https://edinetdb.jp) · 组织维护
 
 **日本上市公司的自律型金融研究 AI 代理，自动规划并生成报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edinetdb/dexter-jp 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 315 --> 319
-    line [316, 317, 318, 318]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 315 --> 320
+    line [316, 317, 318, 319]
 ```
 
-2026-11-14 316 → 2026-12-13 318（+2）
+2026-11-15 316 → 2026-12-14 319（+3）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shanmukh05/Machine-Learning-Roadmap 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-27", "2026-12-13"]
+    title "shanmukh05/Machine-Learning-Roadmap 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-14"]
     y-axis "stars" 532 --> 535
-    line [534, 533, 534, 534]
+    line [533, 534, 534]
 ```
 
-2026-11-14 534 → 2026-12-13 534（+0）
+2026-11-15 533 → 2026-12-14 534（+1）
 
 
 ---

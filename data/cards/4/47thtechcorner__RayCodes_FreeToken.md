@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_FreeToken
 
-⭐ 17 · Python · 推送 2026-08-23 · [GitHub](https://github.com/47thtechcorner/RayCodes_FreeToken) · [官网](https://youtu.be/kdoP47Xtpjw) · 个人维护
+⭐ 18 · Python · 推送 2026-08-23 · [GitHub](https://github.com/47thtechcorner/RayCodes_FreeToken) · [官网](https://youtu.be/kdoP47Xtpjw) · 个人维护
 
 **面向低显存消费级 GPU 的本地 MoE 推理服务引擎**
 
@@ -46,12 +46,12 @@ FreeToken 是一个边缘端 Mixture-of-Experts 推理服务引擎，用于在�
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_FreeToken 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-14 16 → 2026-12-13 17（+1）
+2026-11-15 16 → 2026-12-14 18（+2）
 
 
 ---

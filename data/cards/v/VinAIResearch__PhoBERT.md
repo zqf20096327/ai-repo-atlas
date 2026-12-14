@@ -1,6 +1,6 @@
 # VinAIResearch/PhoBERT
 
-⭐ 811 · MIT · 推送 2026-08-04 · [GitHub](https://github.com/VinAIResearch/PhoBERT) · 组织维护
+⭐ 812 · MIT · 推送 2026-08-04 · [GitHub](https://github.com/VinAIResearch/PhoBERT) · 组织维护
 
 **越南语预训练语言模型（RoBERTa 架构），供下游 NLP 任务使用**
 
@@ -46,12 +46,12 @@ VinAI Research 发布的首个公开大规模越南语单语预训练语言模�
 ```mermaid
 xychart-beta
     title "VinAIResearch/PhoBERT 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-12-05", "2026-12-09", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 808 --> 813
-    line [811, 812, 811, 809, 810, 811]
+    line [812, 811, 809, 810, 811, 812]
 ```
 
-2026-11-14 811 → 2026-12-13 811（+0）
+2026-11-15 812 → 2026-12-14 812（+0）
 
 
 ---

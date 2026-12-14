@@ -1,6 +1,6 @@
 # zhaoyufei122/Principal
 
-⭐ 56 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
+⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
 
 **Linux 桌面应用：把已登录的 AI CLI 组成多 agent 实验室分工协作**
 
@@ -46,13 +46,13 @@ Principal 是一个 Linux 桌面应用（Electron + Python 后台），把本机
 
 ```mermaid
 xychart-beta
-    title "zhaoyufei122/Principal 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 17 --> 59
-    line [20, 45, 50, 56]
+    title "zhaoyufei122/Principal 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 16 --> 66
+    line [20, 45, 50, 56, 62]
 ```
 
-2026-12-09 20 → 2026-12-13 56（+36）
+2026-12-09 20 → 2026-12-14 62（+42）
 
 
 ---

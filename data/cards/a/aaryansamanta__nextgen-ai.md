@@ -1,6 +1,6 @@
 # aaryansamanta/nextgen-ai
 
-⭐ 491 · HTML · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/aaryansamanta/nextgen-ai) · [官网](https://www.nextgenai.org) · 组织维护
+⭐ 492 · HTML · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/aaryansamanta/nextgen-ai) · [官网](https://www.nextgenai.org) · 组织维护
 
 **面向高中生的国际 AI 教育公益组织官网与资料库**
 
@@ -47,12 +47,12 @@ NextGenAI 是一个学生主导、导师支持的非营利国际组织，面向�
 ```mermaid
 xychart-beta
     title "aaryansamanta/nextgen-ai 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 490 --> 492
-    line [491, 491]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 490 --> 493
+    line [491, 492]
 ```
 
-2026-11-14 491 → 2026-12-13 491（+0）
+2026-11-15 491 → 2026-12-14 492（+1）
 
 
 ---

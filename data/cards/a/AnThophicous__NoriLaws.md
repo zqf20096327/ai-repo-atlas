@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnThophicous/NoriLaws 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-13"]
+    title "AnThophicous/NoriLaws 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-14"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-09 7 → 2026-12-13 8（+1）
+2026-12-09 7 → 2026-12-14 8（+1）
 
 
 ---

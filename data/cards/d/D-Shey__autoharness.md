@@ -1,6 +1,6 @@
 # D-Shey/autoharness
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/D-Shey/autoharness) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/D-Shey/autoharness) · 个人维护
 
 **给编码 agent 加工程纪律的 CLI：先备料、对照原始、独立评审**
 
@@ -45,12 +45,12 @@ AutoHarness 是一个与编码 agent 协同工作的 CLI 工具：agent 负责�
 ```mermaid
 xychart-beta
     title "D-Shey/autoharness 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-13 10（+0）
+2026-11-15 10 → 2026-12-14 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Absurdity233/PhysPCB-Agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Absurdity233/PhysPCB-Agent) · [官网](https://absurdity233.github.io/PhysPCB-Agent/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Absurdity233/PhysPCB-Agent) · [官网](https://absurdity233.github.io/PhysPCB-Agent/) · 个人维护 · 中文 README
 
 **面向嘉立创EDA工程的物理场感知PCB自动精修Agent**
 
@@ -40,6 +40,18 @@
 > L3:  AI 时代 PCB 物理场微创手术台：面向嘉立创 EDA 专业版（<code>.eprj3</code> + <code>lceda-pro</code> CLI）的多物理场原地自愈与官方 0-DRC 签核 Agent
 > L55:     B --> C["LLM 三阶段规划<br/>根因诊断 → 权衡方案 → 选定算子<br/>(海内外十大云端模型 50/50 全通)"]
 > L63: |0→1 画板类|聚焦自然语言生成初版小板，但电热/缩颈/阻抗/回流隐患多|**定位为所有画板 Agent 与开源初版板的下游“物理精修终审引擎”**（CLI + 13 工具 MCP + `SKILL.md` + `AGENTS.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Absurdity233/PhysPCB-Agent 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-13 3 → 2026-12-14 6（+3）
 
 
 ---

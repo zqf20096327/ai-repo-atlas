@@ -1,6 +1,6 @@
 # Mithoslol/Filmworkbench
 
-⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
 
 **让 Agent 在本地用 ComfyUI+MiniMax H3 生成多镜头对白短片**
 
@@ -44,13 +44,13 @@ Filmworkbench 是一套本地 AI 短片制作工作台：用户对聊天 Agent�
 
 ```mermaid
 xychart-beta
-    title "Mithoslol/Filmworkbench 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 16 --> 26
-    line [17, 25]
+    title "Mithoslol/Filmworkbench 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 16 --> 30
+    line [17, 25, 29]
 ```
 
-2026-12-12 17 → 2026-12-13 25（+8）
+2026-12-12 17 → 2026-12-14 29（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Jacksunwei/agy-companion
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Jacksunwei/agy-companion) · 个人维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Jacksunwei/agy-companion) · 个人维护
 
 **将已有 ChatGPT/Ollama Cloud/Gemini 订阅接入 Antigravity 模型选择器的本地代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jacksunwei/agy-companion 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 5 --> 23
-    line [6, 10, 11, 15, 17, 22]
+    title "Jacksunwei/agy-companion 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4 --> 32
+    line [6, 10, 11, 15, 17, 22, 30]
 ```
 
-2026-12-04 6 → 2026-12-13 22（+16）
+2026-12-04 6 → 2026-12-14 30（+24）
 
 
 ---

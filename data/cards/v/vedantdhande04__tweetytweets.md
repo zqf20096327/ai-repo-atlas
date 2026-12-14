@@ -1,6 +1,6 @@
 # vedantdhande04/tweetytweets
 
-⭐ 87 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/vedantdhande04/tweetytweets) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/vedantdhande04/tweetytweets) · 个人维护
 
 **供 AI agent 使用的自主 X/Twitter 发帖流水线（免 API key）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vedantdhande04/tweetytweets 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-14"]
     y-axis "stars" 83 --> 88
-    line [84, 85, 86, 87, 87]
+    line [84, 85, 86, 87, 86]
 ```
 
-2026-11-14 84 → 2026-12-13 87（+3）
+2026-11-15 84 → 2026-12-14 86（+2）
 
 
 ---

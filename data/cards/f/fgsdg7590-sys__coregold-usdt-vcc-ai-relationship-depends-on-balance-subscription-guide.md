@@ -1,6 +1,6 @@
 # fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide
 
-⭐ 84 · 推送 2026-12-03 · [GitHub](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 92 · 推送 2026-12-03 · [GitHub](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **AI 订阅付费场景下 CoreGold 虚拟卡开卡与充值操作指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 3 --> 91
-    line [10, 20, 31, 45, 61, 84]
+    title "fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 100
+    line [10, 20, 31, 45, 61, 84, 92]
 ```
 
-2026-12-04 10 → 2026-12-13 84（+74）
+2026-12-04 10 → 2026-12-14 92（+82）
 
 
 ---

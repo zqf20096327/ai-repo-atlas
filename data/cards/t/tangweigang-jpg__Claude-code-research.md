@@ -1,6 +1,6 @@
 # tangweigang-jpg/Claude-code-research
 
-⭐ 30 · 推送 2026-04-02 · [GitHub](https://github.com/tangweigang-jpg/Claude-code-research) · [官网](https://github.com/tangweigang-jpg/Claude-code-research) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-04-02 · [GitHub](https://github.com/tangweigang-jpg/Claude-code-research) · [官网](https://github.com/tangweigang-jpg/Claude-code-research) · 个人维护 · 中文 README
 
 **Claude Code 架构的 14 章深度分析报告，提供 7 种语言版本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tangweigang-jpg/Claude-code-research 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-14 30 → 2026-12-13 30（+0）
+2026-11-15 30 → 2026-12-14 31（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # Kc1t/alethe-agents
 
-⭐ 1,274 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护
+⭐ 1,275 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护 · 中文 README
 
-**多编码 agent 的本地桌面工作区：并行运行、组织与会话恢复**
+**多编码 Agent 的本地桌面工作区：并行运行与恢复会话**
 
-基于 Tauri/Rust/React/xterm.js 的 Windows 与 Linux 桌面应用（macOS 为独立仓库），把 Claude Code、Codex、Copilot 等多个编码 agent CLI 与 shell 放在同一工作区并行运行。每个 agent 运行在真实 PTY 中，具备独立会话与历史、持久化布局、崩溃后恢复会话、MCP 服务器统一管理与跨 agent 会话交接等机制；插件目录以 SHA-256 校验安装、默认关闭并经信任对话框启用。Orchestration 技能支持 lead agent 分派工作给多个 worker。
+基于 Tauri/Rust/React/xterm.js 的 Windows/Linux 桌面应用（macOS 为独立仓库的原生 SwiftUI 应用），在真实 PTY 中并行运行 Claude Code、Codex、Copilot 等多个编码 Agent 与 shell，支持会话恢复、分屏布局、MCP 服务器统一管理与插件系统。提供编排技能 alethe：由 lead Agent 向多个 worker 分派任务并回收结果。声明为早期公开版本，更新检查与用量轮询默认开启。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多个 agent CLI 与 shell 在真实 PTY 中并行运行，支持会话恢复
-- MCP 服务器跨 agent 统一管理、验证与复制，写入原子提交
-- Claude Code 对话可经本地脱敏 context packet 交接给 Codex
-- Orchestration 编排：playbook 画布、worker 卡片报告状态/成本/token
+- 每个 Agent 在真实 PTY 中运行，崩溃或重启后可恢复会话（Claude Code/Codex/Cursor/OpenCode）
+- MCP 统一管理：跨多 Agent 配置读取、增删、复制并验证可达性
+- 编排板与 alethe 技能：lead Agent 分派 brief 给 Claude/Codex 等 worker，按 playbook 条件切换模型
+- 插件目录带 SHA-256 校验与信任对话框，插件默认关闭运行
 
 ## 适用场景
 
-- 同时管理跨多个仓库的多个编码 agent 会话
-- 统一管理机器上各 agent 共享的 MCP 服务器与技能
-- 用 lead agent 编排多个 worker 并行完成重构任务
-- 通过 LAN 网页视图在手机上跟进并回应 agent
+- 同时在多个仓库并行运行多个编码 Agent 而不丢失会话
+- 统一管理各 Agent 共享的 MCP 服务器与 skills
+- 让 lead Agent 把重构任务分派给多个低成本 worker 执行
 
 ## 场景标签
 
@@ -40,20 +39,19 @@
 
 > L51: **Alethe is a desktop workspace built for that.** Every agent runs in a real PTY inside a persistent
 > L103: Agents can optionally be routed through 9router, a local proxy
-> L189: - **Orchestration board**: a lead agent delegates units of work to Claude and Codex workers that
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Kc1t/alethe-agents 星数(近 22 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 1194 --> 1281
-    line [1201, 1204, 1208, 1214, 1215, 1219, 1222, 1225, 1228, 1236, 1241, 1240, 1242, 1245, 1249, 1250, 1255, 1260, 1264, 1268, 1271, 1274]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 1197 --> 1282
+    line [1204, 1208, 1214, 1215, 1219, 1222, 1225, 1228, 1236, 1241, 1240, 1242, 1245, 1249, 1250, 1255, 1260, 1264, 1268, 1271, 1274, 1275]
 ```
 
-2026-11-14 1,201 → 2026-12-13 1,274（+73）
+2026-11-15 1,204 → 2026-12-14 1,275（+71）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `7e5d2076e390` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `b35518c757d9` · [字段定义](../../DATASET.md)*

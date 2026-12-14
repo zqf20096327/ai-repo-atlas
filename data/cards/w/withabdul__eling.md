@@ -1,6 +1,6 @@
 # withabdul/eling
 
-⭐ 69 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/withabdul/eling) · 个人维护
+⭐ 70 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/withabdul/eling) · 个人维护
 
 **为 AI 编码代理提供本地优先长期记忆的 Rust 引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "withabdul/eling 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70]
 ```
 
-2026-12-10 68 → 2026-12-13 69（+1）
+2026-12-10 68 → 2026-12-14 70（+2）
 
 
 ---

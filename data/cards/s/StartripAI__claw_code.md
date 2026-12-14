@@ -1,6 +1,6 @@
 # StartripAI/claw_code
 
-⭐ 11 · Rust · MIT · 推送 2026-04-03 · [GitHub](https://github.com/StartripAI/claw_code) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-04-03 · [GitHub](https://github.com/StartripAI/claw_code) · 个人维护
 
 **Claude Code 的 Rust 重写版命令行编码助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StartripAI/claw_code 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-14 11 → 2026-12-13 11（+0）
+2026-11-15 11 → 2026-12-14 12（+1）
 
 
 ---

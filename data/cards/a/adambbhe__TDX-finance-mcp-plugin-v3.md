@@ -1,6 +1,6 @@
 # adambbhe/TDX-finance-mcp-plugin-v3
 
-⭐ 49 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/adambbhe/TDX-finance-mcp-plugin-v3) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/adambbhe/TDX-finance-mcp-plugin-v3) · 个人维护 · 中文 README
 
 **为 OpenClaw 提供通达信 A 股金融数据的 MCP 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adambbhe/TDX-finance-mcp-plugin-v3 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 43 --> 50
-    line [44, 45, 46, 47, 48, 49, 49]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 43 --> 51
+    line [44, 45, 46, 47, 48, 49, 50]
 ```
 
-2026-11-14 44 → 2026-12-13 49（+5）
+2026-11-15 44 → 2026-12-14 50（+6）
 
 
 ---

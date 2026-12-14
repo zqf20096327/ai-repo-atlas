@@ -1,6 +1,6 @@
 # Hikari-Tsai/ai-interview
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Hikari-Tsai/ai-interview) · [官网](https://hikari-tsai.github.io/ai-interview) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Hikari-Tsai/ai-interview) · [官网](https://hikari-tsai.github.io/ai-interview) · 个人维护 · 中文 README
 
 **AI 工程面试题库：多语言卡片练习与溯源学习笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hikari-Tsai/ai-interview 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-10", "2026-12-14"]
     y-axis "stars" 10 --> 17
     line [11, 12, 16, 16]
 ```
 
-2026-11-14 11 → 2026-12-13 16（+5）
+2026-11-15 11 → 2026-12-14 16（+5）
 
 
 ---

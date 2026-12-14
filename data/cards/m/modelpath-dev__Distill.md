@@ -1,6 +1,6 @@
 # modelpath-dev/Distill
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/modelpath-dev/Distill) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/modelpath-dev/Distill) · 组织维护
 
 **在 Mac 上蒸馏小模型接管你重复交给 Claude/GPT 的任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "modelpath-dev/Distill 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-13 3（+0）
+2026-12-10 3 → 2026-12-14 4（+1）
 
 
 ---

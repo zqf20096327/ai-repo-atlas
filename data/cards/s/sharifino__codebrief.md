@@ -1,6 +1,6 @@
 # sharifino/codebrief
 
-⭐ 4 · Dart · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/sharifino/codebrief) · 个人维护
+⭐ 5 · Dart · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/sharifino/codebrief) · 个人维护
 
 **为开发者打包免密、预算可控的代码库上下文供 AI 聊天使用**
 
@@ -44,13 +44,13 @@ Windows 桌面工具，将仓库整理为无密钥、带精确 token 计数的�
 
 ```mermaid
 xychart-beta
-    title "sharifino/codebrief 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "sharifino/codebrief 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-12 3 → 2026-12-13 4（+1）
+2026-12-12 3 → 2026-12-14 5（+2）
 
 
 ---

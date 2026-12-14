@@ -1,6 +1,6 @@
 # Safiullah-Rahu/knowledge-intelligence
 
-⭐ 339 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Safiullah-Rahu/knowledge-intelligence) · [官网](https://csv-ai.streamlit.app/) · 个人维护
+⭐ 338 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Safiullah-Rahu/knowledge-intelligence) · [官网](https://csv-ai.streamlit.app/) · 个人维护
 
 **多租户权限感知的企业 RAG 平台，带引用的回答与 Text-to-SQL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Safiullah-Rahu/knowledge-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-12-06", "2026-12-13"]
-    y-axis "stars" 338 --> 343
-    line [342, 341, 340, 339, 339]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-12-06", "2026-12-14"]
+    y-axis "stars" 337 --> 343
+    line [342, 341, 340, 339, 338]
 ```
 
-2026-11-14 342 → 2026-12-13 339（-3）
+2026-11-15 342 → 2026-12-14 338（-4）
 
 
 ---

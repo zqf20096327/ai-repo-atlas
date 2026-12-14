@@ -1,6 +1,6 @@
 # meetopenbot/openbot
 
-⭐ 359 · TypeScript · MIT · 推送 2026-07-07 · [GitHub](https://github.com/meetopenbot/openbot) · [官网](https://www.getopenbot.com/) · 个人维护
+⭐ 360 · TypeScript · MIT · 推送 2026-07-07 · [GitHub](https://github.com/meetopenbot/openbot) · [官网](https://www.getopenbot.com/) · 个人维护
 
 **本地优先的 AI agent 运行环境，含事件 API 与本地存储**
 
@@ -44,13 +44,13 @@ OpenBot 是一个 local-first 的 AI agent 运行 harness：在本地启动 agen
 
 ```mermaid
 xychart-beta
-    title "meetopenbot/openbot 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 350 --> 360
-    line [351, 352, 353, 354, 355, 356, 357, 358, 359]
+    title "meetopenbot/openbot 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 350 --> 361
+    line [351, 352, 353, 354, 355, 356, 357, 358, 359, 360]
 ```
 
-2026-11-14 351 → 2026-12-13 359（+8）
+2026-11-15 351 → 2026-12-14 360（+9）
 
 
 ---

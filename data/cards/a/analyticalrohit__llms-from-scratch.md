@@ -1,6 +1,6 @@
 # analyticalrohit/llms-from-scratch
 
-⭐ 387 · Jupyter Notebook · MIT · 推送 2026-06-08 · [GitHub](https://github.com/analyticalrohit/llms-from-scratch) · [官网](https://awesomeneuron.substack.com) · 个人维护
+⭐ 388 · Jupyter Notebook · MIT · 推送 2026-06-08 · [GitHub](https://github.com/analyticalrohit/llms-from-scratch) · [官网](https://awesomeneuron.substack.com) · 个人维护
 
 **用 PyTorch 从零分步构建类 ChatGPT LLM 的教学仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "analyticalrohit/llms-from-scratch 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-04", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-04", "2026-12-14"]
     y-axis "stars" 385 --> 389
-    line [387, 388, 387, 386, 387, 387]
+    line [387, 388, 387, 386, 387, 388]
 ```
 
-2026-11-14 387 → 2026-12-13 387（+0）
+2026-11-15 387 → 2026-12-14 388（+1）
 
 
 ---

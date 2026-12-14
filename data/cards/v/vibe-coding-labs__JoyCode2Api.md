@@ -45,13 +45,13 @@ Go 编写的 API 协议翻译代理：读取京东 JoyCode（AI 编程助手）�
 
 ```mermaid
 xychart-beta
-    title "vibe-coding-labs/JoyCode2Api 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 217 --> 220
-    line [219, 218, 218]
+    title "vibe-coding-labs/JoyCode2Api 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 217 --> 219
+    line [218, 218]
 ```
 
-2026-11-14 219 → 2026-12-13 218（-1）
+2026-11-15 218 → 2026-12-14 218（+0）
 
 
 ---

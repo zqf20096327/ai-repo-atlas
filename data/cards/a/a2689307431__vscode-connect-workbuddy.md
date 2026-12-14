@@ -1,6 +1,6 @@
 # a2689307431/vscode-connect-workbuddy
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/a2689307431/vscode-connect-workbuddy) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/a2689307431/vscode-connect-workbuddy) · 个人维护 · 中文 README
 
 **把 WorkBuddy/CodeBuddy 模型接入 VS Code Copilot Chat 的扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "a2689307431/vscode-connect-workbuddy 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-12", "2026-12-14"]
     y-axis "stars" 4 --> 10
     line [5, 6, 7, 8, 9, 9]
 ```
 
-2026-11-14 5 → 2026-12-13 9（+4）
+2026-11-15 5 → 2026-12-14 9（+4）
 
 
 ---

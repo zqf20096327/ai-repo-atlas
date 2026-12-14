@@ -1,6 +1,6 @@
 # jiatonglingit/jarvis-footBall
 
-⭐ 13 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/jiatonglingit/jarvis-footBall) · [官网](https://www.jarvis-ai-club.com) · 组织维护 · 中文 README
+⭐ 13 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jiatonglingit/jarvis-footBall) · [官网](https://www.jarvis-ai-club.com) · 组织维护 · 中文 README
 
 **面向球迷的足球赛事 AI 分析与数据平台**
 
@@ -45,12 +45,12 @@ Jarvis-FootBall 定位为足球赛事数据与 AI 分析平台，功能入口包
 ```mermaid
 xychart-beta
     title "jiatonglingit/jarvis-footBall 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-14 13 → 2026-12-13 13（+0）
+2026-11-15 13 → 2026-12-14 13（+0）
 
 
 ---

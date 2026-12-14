@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "storied-inc/anti-ai-slop 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
+    title "storied-inc/anti-ai-slop 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-10 14 → 2026-12-13 15（+1）
+2026-12-10 14 → 2026-12-14 15（+1）
 
 
 ---

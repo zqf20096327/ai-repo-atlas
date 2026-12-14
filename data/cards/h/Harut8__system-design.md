@@ -42,6 +42,18 @@
 > L20: - **240+ chapters across 9 tracks**, from CPU caches to RAG evaluation, written from primary sources (papers, sourc
 > L34: |**Build RAG that holds up in production**|RAG mental models → Chunking → Hybrid retrieval → Evaluation|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harut8/system-design 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-13 17 → 2026-12-14 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1d2fc7eafc4d` · [字段定义](../../DATASET.md)*

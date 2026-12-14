@@ -1,6 +1,6 @@
 # rasbt/MachineLearning-QandAI-book
 
-⭐ 978 · Jupyter Notebook · BSD-3-Clause · 推送 2025-12-17 · [GitHub](https://github.com/rasbt/MachineLearning-QandAI-book) · [官网](https://www.amazon.com/Machine-Learning-AI-Essential-Questions/dp/1718503768) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习书籍《Machine Learning Q and AI》的配套材料仓库**
 
@@ -11,7 +11,7 @@ Sebastian Raschka 所著《Machine Learning Q and AI Beyond the Basics》一书�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

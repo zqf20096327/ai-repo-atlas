@@ -1,6 +1,6 @@
 # bmadone/senior-software-engineer
 
-⭐ 467 · 推送 2026-05-09 · [GitHub](https://github.com/bmadone/senior-software-engineer) · 个人维护
+⭐ 468 · 推送 2026-05-09 · [GitHub](https://github.com/bmadone/senior-software-engineer) · 个人维护
 
 **高级软件工程师面试与晋升准备的资源合集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bmadone/senior-software-engineer 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 463 --> 468
-    line [464, 465, 464, 465, 466, 467, 467]
+    title "bmadone/senior-software-engineer 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 463 --> 469
+    line [465, 464, 465, 466, 467, 468]
 ```
 
-2026-11-14 464 → 2026-12-13 467（+3）
+2026-11-15 465 → 2026-12-14 468（+3）
 
 
 ---

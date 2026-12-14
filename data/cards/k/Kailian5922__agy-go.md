@@ -1,6 +1,6 @@
 # Kailian5922/agy-go
 
-⭐ 5 · Dart · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kailian5922/agy-go) · 个人维护 · 中文 README
+⭐ 5 · Dart · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Kailian5922/agy-go) · 个人维护 · 中文 README
 
 **在 Android 手机本机运行 Google Antigravity CLI 的客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kailian5922/agy-go 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-13"]
+    title "Kailian5922/agy-go 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-12 3 → 2026-12-13 5（+2）
+2026-12-12 3 → 2026-12-14 5（+2）
 
 
 ---

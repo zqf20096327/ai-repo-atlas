@@ -1,6 +1,6 @@
 # qihao-6/local-ai-translator
 
-⭐ 3 · 推送 2026-12-02 · [GitHub](https://github.com/qihao-6/local-ai-translator) · [官网](https://chromewebstore.google.com/detail/pbekhadgdleijipeodikedbnkkinionb?utm_source=github&utm_medium=about&utm_campaign=launch_187) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-12 · [GitHub](https://github.com/qihao-6/local-ai-translator) · [官网](https://chromewebstore.google.com/detail/pbekhadgdleijipeodikedbnkkinionb?utm_source=github&utm_medium=about&utm_campaign=reader_191_about_a) · 个人维护 · 中文 README
 
 **面向消费者的 Chrome 离线双语翻译扩展，WebGPU 本地运行**
 
@@ -47,12 +47,12 @@ Chrome 桌面扩展，通过浏览器原生 WebGPU 与 MediaPipe LLM Inference �
 ```mermaid
 xychart-beta
     title "qihao-6/local-ai-translator 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-13"]
+    x-axis ["2026-12-04", "2026-12-14"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-13 3（+0）
+2026-12-04 3 → 2026-12-14 3（+0）
 
 
 ---

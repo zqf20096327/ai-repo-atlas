@@ -45,12 +45,12 @@ Python 命令行工具，调用 Cohere API 按指定主题生成文章，输出 
 ```mermaid
 xychart-beta
     title "OCEANOFANYTHINGOFFICIAL/AI-Blog-Article-Generator 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-14 19 → 2026-12-13 19（+0）
+2026-11-15 19 → 2026-12-14 19（+0）
 
 
 ---

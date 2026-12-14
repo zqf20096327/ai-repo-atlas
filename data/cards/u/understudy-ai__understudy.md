@@ -1,6 +1,6 @@
 # understudy-ai/understudy
 
-⭐ 469 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/understudy-ai/understudy) · [官网](https://understudy-ai.github.io/understudy/) · 组织维护 · 中文 README
+⭐ 470 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/understudy-ai/understudy) · [官网](https://understudy-ai.github.io/understudy/) · 组织维护 · 中文 README
 
 **本地开源 AI agent：一条指令操作整台电脑（GUI/浏览器/终端/消息）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "understudy-ai/understudy 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-14"]
     y-axis "stars" 465 --> 471
-    line [466, 467, 468, 469, 470, 469, 469]
+    line [466, 467, 468, 469, 470, 469, 470]
 ```
 
-2026-11-14 466 → 2026-12-13 469（+3）
+2026-11-15 466 → 2026-12-14 470（+4）
 
 
 ---

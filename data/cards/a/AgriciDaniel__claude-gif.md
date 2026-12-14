@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-gif
 
-⭐ 36 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-gif) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-gif) · [官网](https://agricidaniel.com) · 个人维护
 
 **Claude Code 的 GIF 生成技能：6 条管线制作与优化 GIF**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/claude-gif 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36]
+    title "AgriciDaniel/claude-gif 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-03", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 32 --> 38
+    line [33, 34, 35, 36, 37]
 ```
 
-2026-11-14 33 → 2026-12-13 36（+3）
+2026-11-15 33 → 2026-12-14 37（+4）
 
 
 ---

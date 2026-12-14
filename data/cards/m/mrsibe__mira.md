@@ -1,6 +1,6 @@
 # mrsibe/mira
 
-⭐ 9 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrsibe/mira) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrsibe/mira) · 个人维护 · 中文 README
 
 **本地优先的桌面端 LLM 对话客户端，自带 API Key 接入多家模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrsibe/mira 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-13"]
-    y-axis "stars" 6 --> 10
-    line [7, 9, 9]
+    x-axis ["2026-11-15", "2026-11-18", "2026-12-14"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-11-14 7 → 2026-12-13 9（+2）
+2026-11-15 7 → 2026-12-14 10（+3）
 
 
 ---

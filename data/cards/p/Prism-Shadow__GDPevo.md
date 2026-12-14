@@ -1,6 +1,6 @@
 # Prism-Shadow/GDPevo
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Prism-Shadow/GDPevo) · [官网](https://prism-shadow.github.io/GDPevo/) · 组织维护 · 中文 README
+⭐ 126 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Prism-Shadow/GDPevo) · [官网](https://prism-shadow.github.io/GDPevo/) · 组织维护 · 中文 README
 
 **评测 agent 自进化能力的真实业务任务基准（240 任务）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Prism-Shadow/GDPevo 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 120 --> 126
-    line [121, 122, 123, 124, 125, 125]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-14"]
+    y-axis "stars" 120 --> 127
+    line [121, 122, 123, 124, 125, 126]
 ```
 
-2026-11-14 121 → 2026-12-13 125（+4）
+2026-11-15 121 → 2026-12-14 126（+5）
 
 
 ---

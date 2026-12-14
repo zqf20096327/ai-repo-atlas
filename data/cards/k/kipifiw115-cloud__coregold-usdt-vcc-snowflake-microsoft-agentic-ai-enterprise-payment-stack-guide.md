@@ -1,6 +1,6 @@
 # kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide
 
-⭐ 76 · 推送 2026-12-04 · [GitHub](https://github.com/kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 83 · 推送 2026-12-04 · [GitHub](https://github.com/kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **出海团队用 CoreGold 虚拟卡支付 AI 订阅与云服务的指南**
 
@@ -44,13 +44,13 @@ README 以 Snowflake 与微软扩大战略合作为引子，介绍 CoreGold 虚�
 
 ```mermaid
 xychart-beta
-    title "kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 0 --> 83
-    line [3, 13, 37, 54, 76]
+    title "kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 0 --> 91
+    line [3, 13, 37, 54, 76, 83]
 ```
 
-2026-12-05 3 → 2026-12-13 76（+73）
+2026-12-05 3 → 2026-12-14 83（+80）
 
 
 ---

@@ -1,6 +1,6 @@
 # sturlabragason/fleet
 
-⭐ 9 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
+⭐ 9 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
 
 **在单个 tmux 窗口中并排运行和监督多个 AI 编码代理**
 
@@ -45,12 +45,12 @@ fleet 是一个 Go 编写的终端工具，在单个 tmux 窗口中并排运行�
 ```mermaid
 xychart-beta
     title "sturlabragason/fleet 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-14"]
     y-axis "stars" 7 --> 10
     line [8, 9, 9]
 ```
 
-2026-11-26 8 → 2026-12-13 9（+1）
+2026-11-26 8 → 2026-12-14 9（+1）
 
 
 ---

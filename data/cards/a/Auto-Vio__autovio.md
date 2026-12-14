@@ -1,6 +1,6 @@
 # Auto-Vio/autovio
 
-⭐ 42 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/Auto-Vio/autovio) · [官网](https://auto-vio.github.io/autovio-docs/) · 组织维护
+⭐ 44 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/Auto-Vio/autovio) · [官网](https://auto-vio.github.io/autovio-docs/) · 组织维护
 
 **开源端到端 AI 视频生成流水线：文本提示生成 MP4**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Auto-Vio/autovio 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 36 --> 43
-    line [37, 38, 39, 40, 41, 42, 42]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 36 --> 45
+    line [37, 38, 39, 40, 41, 42, 44]
 ```
 
-2026-11-14 37 → 2026-12-13 42（+5）
+2026-11-15 37 → 2026-12-14 44（+7）
 
 
 ---

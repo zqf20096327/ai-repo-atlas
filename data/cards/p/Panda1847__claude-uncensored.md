@@ -1,6 +1,6 @@
 # Panda1847/claude-uncensored
 
-⭐ 18 · MIT · 推送 2026-02-07 · [GitHub](https://github.com/Panda1847/claude-uncensored) · 个人维护
+⭐ 19 · MIT · 推送 2026-02-07 · [GitHub](https://github.com/Panda1847/claude-uncensored) · 个人维护
 
 **名为 claude-uncensored 的项目，README 为模板内容，实际功能未说明**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Panda1847/claude-uncensored 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-28", "2026-12-13"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-28", "2026-12-14"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-14 16 → 2026-12-13 18（+2）
+2026-11-15 16 → 2026-12-14 19（+3）
 
 
 ---

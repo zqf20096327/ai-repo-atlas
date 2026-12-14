@@ -1,6 +1,6 @@
 # qingshihuan/pingyi
 
-⭐ 16 · C# · MIT · 推送 2026-11-19 · [GitHub](https://github.com/qingshihuan/pingyi) · 个人维护 · 中文 README
+⭐ 16 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/qingshihuan/pingyi) · 个人维护 · 中文 README
 
 **隐私优先的离线截图 OCR 与翻译桌面工具（Windows/Ubuntu）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qingshihuan/pingyi 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-12-14"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-14 14 → 2026-12-13 16（+2）
+2026-11-15 14 → 2026-12-14 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # olivia0401/parent-check
 
-⭐ 10 · Python · 推送 2026-11-05 · [GitHub](https://github.com/olivia0401/parent-check) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-11-05 · [GitHub](https://github.com/olivia0401/parent-check) · 个人维护 · 中文 README
 
 **面向长者的双语防诈骗求证 Web 应用**
 
@@ -46,12 +46,12 @@ ScamShield for Parents（爸妈求证）是一个中英双语 Web 应用，帮�
 ```mermaid
 xychart-beta
     title "olivia0401/parent-check 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-13"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-14"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-13 10（+0）
+2026-12-10 10 → 2026-12-14 11（+1）
 
 
 ---

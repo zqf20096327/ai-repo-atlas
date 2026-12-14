@@ -46,12 +46,12 @@ jev for DuckDB 是用 C++ 编写的 DuckDB 扩展，把 pg-jev 移植到 DuckDB�
 ```mermaid
 xychart-beta
     title "judoaseeta/duckdb-jev 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-29", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-29", "2026-12-14"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-14 13 → 2026-12-13 14（+1）
+2026-11-15 13 → 2026-12-14 14（+1）
 
 
 ---

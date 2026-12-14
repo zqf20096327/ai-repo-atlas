@@ -1,6 +1,6 @@
 # pranrichh/gemini-canvas-proxy
 
-⭐ 40 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pranrichh/gemini-canvas-proxy) · [官网](https://github.com/pranrichh/gemini-canvas-proxy) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pranrichh/gemini-canvas-proxy) · [官网](https://github.com/pranrichh/gemini-canvas-proxy) · 个人维护
 
 **将免费 Gemini Canvas 会话转为本地 OpenAI 兼容端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pranrichh/gemini-canvas-proxy 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-12-07", "2026-12-13"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    x-axis ["2026-11-15", "2026-11-25", "2026-12-07", "2026-12-14"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41]
 ```
 
-2026-11-14 38 → 2026-12-13 40（+2）
+2026-11-15 38 → 2026-12-14 41（+3）
 
 
 ---

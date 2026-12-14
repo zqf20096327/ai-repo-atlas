@@ -1,6 +1,6 @@
 # vinta/pangu.js
 
-⭐ 4,877 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
+⭐ 4,877 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
 
 **为中英混排文本自动插入空格的 JS 库与 Chrome 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vinta/pangu.js 星数(近 14 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14"]
     y-axis "stars" 4859 --> 4878
     line [4861, 4860, 4861, 4863, 4864, 4866, 4867, 4865, 4866, 4868, 4871, 4873, 4877, 4877]
 ```
 
-2026-11-14 4,861 → 2026-12-13 4,877（+16）
+2026-11-15 4,861 → 2026-12-14 4,877（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # baitouwuya/vrm-avatar-factory-skill
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/baitouwuya/vrm-avatar-factory-skill) · [官网](https://baitouwuya.github.io/vrm-avatar-factory-skill/) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/baitouwuya/vrm-avatar-factory-skill) · [官网](https://baitouwuya.github.io/vrm-avatar-factory-skill/) · 个人维护 · 中文 README
 
 **给 AI 编程助手用的 VRM 1.0 角色端到端生产技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baitouwuya/vrm-avatar-factory-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-13"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-14"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-13 3（+0）
+2026-12-05 3 → 2026-12-14 4（+1）
 
 
 ---

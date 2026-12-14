@@ -1,6 +1,6 @@
 # ArtJack/bol-extractor
 
-⭐ 79 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/ArtJack/bol-extractor) · [官网](https://artjeck.com) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/ArtJack/bol-extractor) · [官网](https://artjeck.com) · 个人维护
 
 **从提单 PDF 提取结构化货运数据的 Python 工具**
 
@@ -37,6 +37,18 @@
 
 > L5: The project currently uses Anthropic Claude's document understanding API to read BOL PDFs and return a normalized sh
 > L25: - Reads a single BOL PDF and sends it to Claude for structured extraction
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArtJack/bol-extractor 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
+```
+
+2026-12-13 79 → 2026-12-14 80（+1）
 
 
 ---

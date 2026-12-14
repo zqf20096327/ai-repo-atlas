@@ -1,6 +1,6 @@
 # ourownstory/neural_prophet
 
-⭐ 4,319 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ourownstory/neural_prophet) · [官网](https://neuralprophet.com) · 组织维护
+⭐ 4,320 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ourownstory/neural_prophet) · [官网](https://neuralprophet.com) · 组织维护
 
 **基于 PyTorch 的可解释时间序列预测框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ourownstory/neural_prophet 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-13"]
-    y-axis "stars" 4311 --> 4320
-    line [4312, 4313, 4312, 4313, 4314, 4315, 4316, 4318, 4319]
+    title "ourownstory/neural_prophet 星数(近 10 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4311 --> 4321
+    line [4312, 4313, 4312, 4313, 4314, 4315, 4316, 4318, 4319, 4320]
 ```
 
-2026-11-14 4,312 → 2026-12-13 4,319（+7）
+2026-11-15 4,312 → 2026-12-14 4,320（+8）
 
 
 ---

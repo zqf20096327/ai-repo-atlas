@@ -1,6 +1,6 @@
 # lambdaloop/anipose
 
-⭐ 477 · JavaScript · BSD-2-Clause · 推送 2026-06-02 · [GitHub](https://github.com/lambdaloop/anipose) · [官网](http://anipose.org) · 个人维护
+⭐ 478 · JavaScript · BSD-2-Clause · 推送 2026-06-02 · [GitHub](https://github.com/lambdaloop/anipose) · [官网](http://anipose.org) · 个人维护
 
 **多相机动物行为的无标记 3D 姿态估计工具箱**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lambdaloop/anipose 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-13"]
-    y-axis "stars" 473 --> 478
-    line [474, 475, 476, 477, 477]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-14"]
+    y-axis "stars" 473 --> 479
+    line [474, 475, 476, 477, 478]
 ```
 
-2026-11-14 474 → 2026-12-13 477（+3）
+2026-11-15 474 → 2026-12-14 478（+4）
 
 
 ---

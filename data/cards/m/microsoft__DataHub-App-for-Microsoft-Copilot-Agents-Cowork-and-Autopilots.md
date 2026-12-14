@@ -1,6 +1,6 @@
 # microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots) · 组织维护
 
 **分析组织内 Microsoft 365 Copilot 与 agent 使用量及价值估算的报表应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-12", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-12", "2026-12-14"]
     y-axis "stars" 10 --> 19
     line [11, 12, 13, 14, 15, 16, 17, 18, 18]
 ```
 
-2026-11-14 11 → 2026-12-13 18（+7）
+2026-11-15 11 → 2026-12-14 18（+7）
 
 
 ---

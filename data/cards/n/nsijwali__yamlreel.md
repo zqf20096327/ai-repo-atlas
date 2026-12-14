@@ -1,6 +1,6 @@
 # nsijwali/yamlreel
 
-⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nsijwali/yamlreel) · [官网](https://nsijwali.github.io/yamlreel/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **写 YAML 文件即可本地渲染解说视频的命令行工具**
 
@@ -11,7 +11,7 @@ yamlreel 将一份 YAML 场景说明渲染为成品视频：动画图表、逐�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

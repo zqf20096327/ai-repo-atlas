@@ -1,6 +1,6 @@
 # cgaspart/opentruffle
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/cgaspart/opentruffle) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/cgaspart/opentruffle) · 个人维护
 
 **把家用主机变成完全本地运行、每晚自训练的私人 AI 助手**
 
@@ -40,6 +40,18 @@ opentruffle 将一台桌面机或 homelab 主机转为私人 AI 一体机：对�
 
 > L25: **opentruffle** turns a single machine on your desk or in your homelab into a private, always-on personal AI applia
 > L5:  Your private, always-on AI that learns while you sleep.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cgaspart/opentruffle 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-13 3 → 2026-12-14 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # MusaIslamFahad/python-for-ai-engineers
 
-⭐ 34 · Jupyter Notebook · MIT · 推送 2026-06-06 · [GitHub](https://github.com/MusaIslamFahad/python-for-ai-engineers) · 个人维护
+⭐ 35 · Jupyter Notebook · MIT · 推送 2026-06-06 · [GitHub](https://github.com/MusaIslamFahad/python-for-ai-engineers) · 个人维护
 
 **面向 AI 工程师的 Python 实践课程：80+ 交互式 Jupyter 笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MusaIslamFahad/python-for-ai-engineers 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-13"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34, 34]
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-14"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35]
 ```
 
-2026-11-14 31 → 2026-12-13 34（+3）
+2026-11-15 31 → 2026-12-14 35（+4）
 
 
 ---

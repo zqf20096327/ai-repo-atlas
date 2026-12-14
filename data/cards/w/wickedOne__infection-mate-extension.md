@@ -1,6 +1,6 @@
 # wickedOne/infection-mate-extension
 
-⭐ 3 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wickedOne/infection-mate-extension) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让编码 agent 运行 Infection 变异测试并分析结果的 Symfony Mate 扩展**
 
@@ -11,7 +11,7 @@ Symfony Mate 的扩展插件，将 Infection 变异测试暴露为 agent 可调�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

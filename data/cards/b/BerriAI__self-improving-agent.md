@@ -1,6 +1,6 @@
 # BerriAI/self-improving-agent
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/BerriAI/self-improving-agent) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BerriAI/self-improving-agent) · 组织维护
 
 **给 AI agent 加自改进循环的工具库：提案 diff、人批准、开草稿 PR**
 
@@ -45,12 +45,12 @@ npm 安装的 TypeScript 库，向任意 AI 编码 agent 追加两个工具：wr
 ```mermaid
 xychart-beta
     title "BerriAI/self-improving-agent 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-14"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-14 41 → 2026-12-13 42（+1）
+2026-11-15 41 → 2026-12-14 42（+1）
 
 
 ---

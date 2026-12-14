@@ -1,6 +1,6 @@
 # yby1025/dyys-basalt-launcher
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yby1025/dyys-basalt-launcher) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yby1025/dyys-basalt-launcher) · 个人维护 · 中文 README
 
 **Basalt 本地大模型的 Windows 便携启动控制面板**
 
@@ -41,6 +41,18 @@
 > L3: 给 Basalt 推理引擎配的 Windows 本地控制面板：启动器 + 引擎 + Python 运行时，一个文件夹拷走就能用，
 > L27: 5. 回模型页点「启动模型」。服务起来后 `http://127.0.0.1:<端口>/` 是聊天页，OpenAI 兼容接口在 `/v1/chat/completions`，
 > L53: |02 显卡|点选/排序显卡（第一张是主卡）；`--gpu-mode`：peer / split / tensor / pool，份额 `--gpu-share`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yby1025/dyys-basalt-launcher 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-13 4 → 2026-12-14 5（+1）
 
 
 ---

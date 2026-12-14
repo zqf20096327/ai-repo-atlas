@@ -46,12 +46,12 @@ JoinFlow 是面向企业用户的多智能体自动化平台，内置 Browser/LL
 ```mermaid
 xychart-beta
     title "Joinsyna-Co-Ltd/JoinFlow 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-14 21 → 2026-12-13 21（+0）
+2026-11-15 21 → 2026-12-14 21（+0）
 
 
 ---

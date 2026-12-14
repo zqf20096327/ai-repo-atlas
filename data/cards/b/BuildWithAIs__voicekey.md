@@ -1,6 +1,6 @@
 # BuildWithAIs/voicekey
 
-⭐ 186 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/BuildWithAIs/voicekey) · [官网](https://buildwithais.github.io/voicekey/) · 组织维护 · 中文 README
+⭐ 186 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BuildWithAIs/voicekey) · [官网](https://buildwithais.github.io/voicekey/) · 组织维护 · 中文 README
 
 **本地优先的按键说话语音转文字桌面输入工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BuildWithAIs/voicekey 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-14"]
     y-axis "stars" 184 --> 188
     line [185, 186, 187, 186, 186]
 ```
 
-2026-11-14 185 → 2026-12-13 186（+1）
+2026-11-15 185 → 2026-12-14 186（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pavlin-policar/openTSNE
 
-⭐ 1,627 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/pavlin-policar/openTSNE) · [官网](https://opentsne.rtfd.io) · 个人维护
+⭐ 1,627 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/pavlin-policar/openTSNE) · [官网](https://opentsne.rtfd.io) · 个人维护
 
 **给数据分析师提供并行加速的 t-SNE 降维嵌入 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pavlin-policar/openTSNE 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-14"]
     y-axis "stars" 1623 --> 1628
     line [1625, 1626, 1625, 1624, 1625, 1626, 1627, 1627]
 ```
 
-2026-11-14 1,625 → 2026-12-13 1,627（+2）
+2026-11-15 1,625 → 2026-12-14 1,627（+2）
 
 
 ---

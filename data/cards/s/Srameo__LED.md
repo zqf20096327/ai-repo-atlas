@@ -1,6 +1,6 @@
 # Srameo/LED
 
-⭐ 416 · Python · NOASSERTION · 推送 2025-12-17 · [GitHub](https://github.com/Srameo/LED) · [官网](https://srameo.github.io/projects/led-iccv23/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **免标定的 RAW 图像去噪管线，面向极低光照成像研究**
 
@@ -11,7 +11,7 @@ ICCV 2023 / NeurIPS 2025 论文的官方实现：LED 是 Calibration-Free（隐�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,10 +1,10 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 2,989 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
+⭐ 2,991 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
-**面向 Claude Code 等用户分发 agent 技能的模型无关市场**
+**模型无关的 agent 技能市场平台，附带 ccpi 包管理器**
 
-由 Intent Solutions 运营的 agent 技能市场，提供 429 个目录插件、2,721 个技能，按 19 个类别组织。核心机制为四层构件分类（canonical skill/generated adapter/first-party package/upstream mirror），canonical 层不带 harness，Claude Code 为已验证的本地 harness，外部插件默认镜像托管并在内容锁文件中记录上游来源与许可证。通过 ccpi CLI 或 Claude Code 内命令安装，npm 命名空间含 378 个包。
+一个模型无关的 agent-skills 平台，规范层不含 harness，Claude Code 是当前经验证的原生 harness。收录 430 个目录插件、2,731 个市场可见技能，按 19 个类别组织；通过 /plugin marketplace add 命令或 ccpi CLI 安装。定义四类工件（规范技能、生成适配器、第一方包、上游镜像），镜像默认托管并记录上游作者、许可与固定 commit；认证计划（T0–T4）尚未启动。仓库脚手架为 MIT 许可，各插件保留自身许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 2,721 个市场可见技能，19 个类别，429 个目录插件
-- 四类构件区分与上游来源镜像溯源（content lockfile 固定 commit）
-- ccpi CLI 与 Claude Code marketplace 命令两种安装方式
-- 认证分级（T0–T4）已定义但尚未发放任何认证
+- 430 个目录插件、2,731 个技能、19 个类别，数量附复现命令
+- ccpi CLI（npm 包 @intentsolutionsio/ccpi）安装插件包
+- 四类工件划分：canonical / generated adapter / first-party / upstream mirror
+- 外部插件镜像默认托管，content lockfile 记录上游来源与许可
 
 ## 适用场景
 
-- 为 Claude Code agent 查找并安装技能插件包
-- 按类别浏览 DevOps、安全、MCP server 等领域的现成技能
-- 将外部技能仓库以镜像方式纳入统一目录并保留上游署名
+- 为 Claude Code 批量查找和安装 agent 技能插件
+- 发布或贡献自己的技能插件到市场
+- 按类别或任务场景浏览可用的 agent 插件目录
 
 ## 场景标签
 
-`编码 Agent` `精选清单` · 领域:编码与开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **A model-agnostic agent-skills platform.** The canonical layer is harness-free by construction; Claude Code is curr
-> L27: /plugin marketplace add jeremylongshore/claude-code-plugins
+> L55: |2,731|marketplace-visible skills (distinct)|`node -e "import('./scripts/corpus-resolver.mjs').then(m=>console.log(
 > L33: pnpm add -g @intentsolutionsio/ccpi
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "jeremylongshore/tons-of-skills-marketplace 星数(近 22 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2916 --> 2996
-    line [2922, 2924, 2925, 2926, 2932, 2935, 2941, 2945, 2948, 2952, 2953, 2957, 2959, 2964, 2965, 2971, 2974, 2976, 2980, 2989, 2990, 2989]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 2918 --> 2997
+    line [2924, 2925, 2926, 2932, 2935, 2941, 2945, 2948, 2952, 2953, 2957, 2959, 2964, 2965, 2971, 2974, 2976, 2980, 2989, 2990, 2989, 2991]
 ```
 
-2026-11-14 2,922 → 2026-12-13 2,989（+67）
+2026-11-15 2,924 → 2026-12-14 2,991（+67）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `026cdaef1de6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `10e6a495543b` · [字段定义](../../DATASET.md)*

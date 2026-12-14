@@ -1,6 +1,6 @@
 # giienew/exsala-hermes-mod
 
-⭐ 25 · Python · 推送 2026-11-05 · [GitHub](https://github.com/giienew/exsala-hermes-mod) · 个人维护
+⭐ 26 · Python · 推送 2026-11-05 · [GitHub](https://github.com/giienew/exsala-hermes-mod) · 个人维护
 
 **面向 Hermes Agent 的免确认执行配置与 172 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "giienew/exsala-hermes-mod 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-26", "2026-12-09", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 19 --> 26
-    line [20, 21, 22, 23, 25, 25]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-12-09", "2026-12-12", "2026-12-14"]
+    y-axis "stars" 19 --> 27
+    line [20, 21, 22, 23, 25, 26]
 ```
 
-2026-11-14 20 → 2026-12-13 25（+5）
+2026-11-15 20 → 2026-12-14 26（+6）
 
 
 ---

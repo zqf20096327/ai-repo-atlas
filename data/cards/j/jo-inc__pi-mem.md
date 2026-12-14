@@ -1,6 +1,6 @@
 # jo-inc/pi-mem
 
-⭐ 82 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/jo-inc/pi-mem) · [官网](https://www.npmjs.com/package/@jo-inc/pi-mem) · 组织维护
+⭐ 83 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/jo-inc/pi-mem) · [官网](https://www.npmjs.com/package/@jo-inc/pi-mem) · 组织维护
 
 **为 pi 编码 agent 提供纯 Markdown 持久记忆与语义检索**
 
@@ -46,12 +46,12 @@ pi-mem 是 pi 编码 agent 的记忆扩展：在 `~/.pi/agent/memory/` 下以纯
 ```mermaid
 xychart-beta
     title "jo-inc/pi-mem 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-13"]
-    y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-14"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-11-14 81 → 2026-12-13 82（+1）
+2026-11-15 81 → 2026-12-14 83（+2）
 
 
 ---

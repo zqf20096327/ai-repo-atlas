@@ -1,6 +1,6 @@
 # FasterThanAi/ai-lead-generation-mvp
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/FasterThanAi/ai-lead-generation-mvp) · [官网](https://ai-lead-generation-mvp.vercel.app) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/FasterThanAi/ai-lead-generation-mvp) · [官网](https://ai-lead-generation-mvp.vercel.app) · 组织维护
 
 **面向销售/营销团队的 AI 线索开发与冷邮件外联 MVP**
 
@@ -41,6 +41,18 @@
 > L22: This is an AI-powered lead generation and cold email outreach MVP. It supports campaign creation, lead upload, publ
 > L44: - Hybrid semantic and keyword RAG for company-specific AI context
 > L102: 6. Gemini can research leads, score them, and explain priority, fit, outreach angle, pain point, and CTA.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FasterThanAi/ai-lead-generation-mvp 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2026-12-14 10（+0）
 
 
 ---

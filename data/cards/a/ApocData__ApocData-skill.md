@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ApocData/ApocData-skill 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-13"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    title "ApocData/ApocData-skill 星数(近 2 点)"
+    x-axis ["2026-11-15", "2026-12-14"]
+    y-axis "stars" 104 --> 106
+    line [105, 105]
 ```
 
-2026-11-14 104 → 2026-12-13 105（+1）
+2026-11-15 105 → 2026-12-14 105（+0）
 
 
 ---

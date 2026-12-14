@@ -1,6 +1,6 @@
 # madara88645/Compiler
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/madara88645/Compiler) · [官网](https://prcompiler.com/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/madara88645/Compiler) · [官网](https://prcompiler.com/) · 个人维护
 
 **离线提示词编译器：模糊请求→结构化提示词/执行计划/策略与 PR 合并检查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madara88645/Compiler 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-14 29 → 2026-12-13 29（+0）
+2026-11-15 29 → 2026-12-14 29（+0）
 
 
 ---

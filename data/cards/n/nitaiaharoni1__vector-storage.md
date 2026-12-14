@@ -44,13 +44,13 @@ TypeScript/npm 包，在浏览器 IndexedDB 中存储文档向量，支持基于
 
 ```mermaid
 xychart-beta
-    title "nitaiaharoni1/vector-storage 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    title "nitaiaharoni1/vector-storage 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
     y-axis "stars" 248 --> 251
-    line [249, 250]
+    line [249, 250, 250]
 ```
 
-2026-11-14 249 → 2026-12-13 250（+1）
+2026-11-15 249 → 2026-12-14 250（+1）
 
 
 ---

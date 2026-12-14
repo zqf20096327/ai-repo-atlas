@@ -46,12 +46,12 @@ NVIDIA 官方维护的 Triton Inference Server 后端，使用户能把 DALI Pyt
 ```mermaid
 xychart-beta
     title "triton-inference-server/dali_backend 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
+    x-axis ["2026-11-15", "2026-12-14"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-14 148 → 2026-12-13 148（+0）
+2026-11-15 148 → 2026-12-14 148（+0）
 
 
 ---

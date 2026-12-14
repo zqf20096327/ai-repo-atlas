@@ -1,6 +1,6 @@
 # aspasskiy/GoGogot
 
-⭐ 231 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/aspasskiy/GoGogot) · [官网](https://go-go-got.com/) · 个人维护
+⭐ 230 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/aspasskiy/GoGogot) · [官网](https://go-go-got.com/) · 个人维护
 
 **自托管轻量级 AI agent，服务器上执行任务自动化**
 
@@ -45,13 +45,13 @@ GoGogot 是用约 11,500 行 Go 编写的自托管 AI agent，运行于用户自
 
 ```mermaid
 xychart-beta
-    title "aspasskiy/GoGogot 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-13"]
-    y-axis "stars" 227 --> 282
-    line [278, 277, 239, 234, 233, 232, 231, 231]
+    title "aspasskiy/GoGogot 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-14"]
+    y-axis "stars" 226 --> 281
+    line [277, 239, 234, 233, 232, 231, 230]
 ```
 
-2026-11-14 278 → 2026-12-13 231（-47）
+2026-11-15 277 → 2026-12-14 230（-47）
 
 
 ---

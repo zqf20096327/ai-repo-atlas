@@ -1,6 +1,6 @@
 # BowyerHearth76/WSL2-RAM-Disk-Cleaner
 
-⭐ 66 · 推送 2026-12-11 · [GitHub](https://github.com/BowyerHearth76/WSL2-RAM-Disk-Cleaner) · 个人维护
+⭐ 65 · 推送 2026-12-11 · [GitHub](https://github.com/BowyerHearth76/WSL2-RAM-Disk-Cleaner) · 个人维护
 
 **给 Windows 开发者压缩 WSL2 虚拟磁盘并释放占用内存**
 
@@ -40,6 +40,18 @@
 > L11: **WSL2-RAM-Disk-Cleaner** is a lightweight and efficient utility designed to optimize your system's performance by 
 > L17: - **Disk Compaction:** Shrinks WSL2 virtual disks (`.vhdx`) to their actual size, reclaiming valuable storage space
 > L18: - **RAM Optimization:** Frees up unused memory locked by the WSL2 VM (`Vmmem`), improving overall host system respo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BowyerHearth76/WSL2-RAM-Disk-Cleaner 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 64 --> 67
+    line [66, 65]
+```
+
+2026-12-13 66 → 2026-12-14 65（-1）
 
 
 ---

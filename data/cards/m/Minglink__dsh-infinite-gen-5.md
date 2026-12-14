@@ -1,6 +1,6 @@
 # Minglink/dsh-infinite-gen-5
 
-⭐ 4,972 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
+⭐ 4,980 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
 
 **给 AI 编程宿主接入全自动二进制逆向能力的 MCP 工作台**
 
@@ -46,13 +46,13 @@ IG5 是面向 DeepSeek Harness、Claude Code、Google Antigravity、OpenAI Codex
 
 ```mermaid
 xychart-beta
-    title "Minglink/dsh-infinite-gen-5 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 4829 --> 4985
-    line [4842, 4866, 4890, 4940, 4958, 4972]
+    title "Minglink/dsh-infinite-gen-5 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    y-axis "stars" 4829 --> 4993
+    line [4842, 4866, 4890, 4940, 4958, 4972, 4980]
 ```
 
-2026-12-06 4,842 → 2026-12-13 4,972（+130）
+2026-12-06 4,842 → 2026-12-14 4,980（+138）
 
 
 ---

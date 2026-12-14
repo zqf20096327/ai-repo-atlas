@@ -1,6 +1,6 @@
 # protocorn/clippy-vision
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
+⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
 
 **本地屏幕活动记录助手：截图历史可被 MCP 客户端查询**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，持续捕获前台窗口、剪贴板与截图，在本�
 
 ```mermaid
 xychart-beta
-    title "protocorn/clippy-vision 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 38 --> 64
-    line [40, 42, 43, 48, 50, 58, 60, 62, 62]
+    title "protocorn/clippy-vision 星数(近 8 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14"]
+    y-axis "stars" 40 --> 64
+    line [42, 43, 48, 50, 58, 60, 62, 62]
 ```
 
-2026-11-14 40 → 2026-12-13 62（+22）
+2026-11-15 42 → 2026-12-14 62（+20）
 
 
 ---

@@ -1,6 +1,6 @@
 # davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide
 
-⭐ 14 · 推送 2026-12-11 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 21 · 推送 2026-12-11 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向开发者的模型迁移期 API 支出控制指南（推广 CoreGold 虚拟卡）**
 
@@ -39,6 +39,18 @@
 > L2: OpenAI officially retired GPT-5, GPT-5 mini, GPT-5 nano, and o3 on December 11, 2026—learn how developers enforce ha
 > L10: Switching production apps onto newer models involves prompt re-tuning, reasoning-token benchmarks, and load testing
 > L39: Visit the **CoreGold Official Platform**: https://app.coregold.io/signup?invite_code=ADvlj9b, register using your r
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-13", "2026-12-14"]
+    y-axis "stars" 13 --> 22
+    line [14, 21]
+```
+
+2026-12-13 14 → 2026-12-14 21（+7）
 
 
 ---
