@@ -41,6 +41,18 @@ aws-samples 出品的自学式工作坊，含六个实验共约 4 小时：pgvec
 > L41: |Lab|Name|What you build|Time|
 > L48: |6|Capstone: Multi-Agent Assistant|An orchestrator that asks three specialist agents, keeps the conversation in Val
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aws-samples/aurora-postgresql-pgvector 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
+```
+
+2026-12-14 73 → 2026-12-15 73（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `c485474f43a7` · [字段定义](../../DATASET.md)*

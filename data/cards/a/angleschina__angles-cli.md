@@ -45,13 +45,13 @@ Angles Code CLI 是编译为单一静态 Rust 二进制（约 1.6 MB）的终端
 
 ```mermaid
 xychart-beta
-    title "angleschina/angles-cli 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "angleschina/angles-cli 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 57 --> 60
-    line [59, 58]
+    line [59, 58, 58]
 ```
 
-2026-11-15 59 → 2026-12-14 58（-1）
+2026-11-16 59 → 2026-12-15 58（-1）
 
 
 ---

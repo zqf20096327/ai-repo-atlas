@@ -42,6 +42,18 @@
 > L31: Shown above: Whisper large-v3-turbo plus pyannote diarization. Click any line to seek, rename
 > L47: Answers cite the recordings they came from; each citation jumps to the moment in the audio.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skyhong2002/localplaud 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0bcaa1a97959` · [字段定义](../../DATASET.md)*

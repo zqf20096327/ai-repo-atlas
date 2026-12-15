@@ -46,12 +46,12 @@ MCP 服务器，向 Claude Code、VS Code、Cursor 等 MCP 客户端提供约 20
 ```mermaid
 xychart-beta
     title "ifmelate/n8n-workflow-builder-mcp 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-15 52 → 2026-12-14 52（+0）
+2026-11-16 52 → 2026-12-15 52（+0）
 
 
 ---

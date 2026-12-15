@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stared/interactive-machine-learning-list 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    title "stared/interactive-machine-learning-list 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-14", "2026-12-15"]
     y-axis "stars" 456 --> 459
-    line [458, 457, 458]
+    line [458, 457, 458, 458]
 ```
 
-2026-11-15 458 → 2026-12-14 458（+0）
+2026-11-16 458 → 2026-12-15 458（+0）
 
 
 ---

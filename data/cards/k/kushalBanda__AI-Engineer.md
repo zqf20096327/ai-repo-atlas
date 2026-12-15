@@ -42,6 +42,18 @@
 > L9: Reading about AI engineering only goes so far. These modules run. You'll find:
 > L11: - **18 modules** across 8 areas, each tagged with a level so you can pick your entry point
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kushalBanda/AI-Engineer 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6147215c219a` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Atos AI4SIM 团队与 CERFACS、ECMWF 等伙伴合作维护的深度学习模型
 ```mermaid
 xychart-beta
     title "AI4SIM/model-collection 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-15 17 → 2026-12-14 17（+0）
+2026-11-16 17 → 2026-12-15 17（+0）
 
 
 ---

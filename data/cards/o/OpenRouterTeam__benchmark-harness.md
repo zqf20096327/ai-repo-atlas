@@ -45,13 +45,13 @@ OpenRouter 将其内部基准测试框架开源以保持透明：把各类基准
 
 ```mermaid
 xychart-beta
-    title "OpenRouterTeam/benchmark-harness 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-30", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    title "OpenRouterTeam/benchmark-harness 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-30", "2026-12-13", "2026-12-15"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29, 29]
 ```
 
-2026-11-15 26 → 2026-12-14 29（+3）
+2026-11-16 27 → 2026-12-15 29（+2）
 
 
 ---

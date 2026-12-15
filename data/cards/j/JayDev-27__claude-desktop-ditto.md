@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JayDev-27/claude-desktop-ditto 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    title "JayDev-27/claude-desktop-ditto 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-12-12 3 → 2026-12-14 10（+7）
+2026-12-12 3 → 2026-12-15 10（+7）
 
 
 ---

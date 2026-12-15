@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 5 --> 98
-    line [12, 40, 54, 63, 73, 75, 78, 84, 91]
+    line [12, 40, 54, 63, 73, 75, 78, 84, 91, 91]
 ```
 
-2026-12-02 12 → 2026-12-14 91（+79）
+2026-12-02 12 → 2026-12-15 91（+79）
 
 
 ---

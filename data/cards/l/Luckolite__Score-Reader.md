@@ -41,6 +41,18 @@ Score Reader 提供离线光学乐谱识别：输入乐谱图片与扫描 PDF，
 > L31: Requires **Python 3.10 or 3.11** and **Java 17+** on your PATH (or via `JAVA_HOME`).
 > L89: The Python reader runs bundled-model OCR automatically on images and scanned PDFs.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Luckolite/Score-Reader 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-14 15 → 2026-12-15 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `59b3ab8e6b4e` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@ Andrew White 编写的 Deep Learning for Molecules and Materials 在线书籍（
 
 ```mermaid
 xychart-beta
-    title "whitead/dmol-book 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-04", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 756 --> 762
-    line [757, 759, 760, 761, 761]
+    title "whitead/dmol-book 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-09", "2026-12-15"]
+    y-axis "stars" 758 --> 762
+    line [759, 760, 761, 761]
 ```
 
-2026-11-15 757 → 2026-12-14 761（+4）
+2026-11-16 759 → 2026-12-15 761（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L27: - AI 对话走 OpenAI 兼容的 tool-calling：LLM 决定调用哪个工具 → agent 执行 → 结果回灌 → 直到完成
 > L31: 给定账号画像（赛道 / 人设 / 频率 / 禁忌 / 素材），AI 自主规划并执行运营，分级自主度（互动全自动、发布人工确认）：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iyuenan3/xiaohongshu-tool 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c350bd8cd495` · [字段定义](../../DATASET.md)*

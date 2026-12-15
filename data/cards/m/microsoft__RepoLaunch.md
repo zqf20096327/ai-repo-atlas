@@ -41,6 +41,18 @@ RepoLaunch 给定仓库与 commit，在容器中构建项目并产出可复用�
 > L83: So far the major contribution of RepoLaunch is to build execution environment for SWE-bench-Live, where the creatio
 > L65: RepoLaunch now uses LiteLLM to:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/RepoLaunch 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 215 --> 218
+    line [216, 217]
+```
+
+2026-12-14 216 → 2026-12-15 217（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `d65b010315cf` · [字段定义](../../DATASET.md)*

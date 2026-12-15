@@ -41,6 +41,18 @@
 > L45:  Prompts stay on your devices and LAN in managed mode. No telemetry, account, or required cloud backend. External c
 > L71: 3. **Load the selected placement.** localhost.ai starts its pinned llama.cpp runtime and connects to the phone's bu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Minhaj401/localhostai 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 7 --> 12
+    line [8, 11]
+```
+
+2026-12-14 8 → 2026-12-15 11（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `95b870bf66c8` · [字段定义](../../DATASET.md)*

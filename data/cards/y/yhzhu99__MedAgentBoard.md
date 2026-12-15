@@ -45,12 +45,12 @@ NeurIPS 2025 Datasets & Benchmarks Track 论文的配套基准套件，覆盖四
 ```mermaid
 xychart-beta
     title "yhzhu99/MedAgentBoard 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-30", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
     y-axis "stars" 65 --> 68
     line [67, 66, 66]
 ```
 
-2026-11-15 67 → 2026-12-14 66（-1）
+2026-11-16 67 → 2026-12-15 66（-1）
 
 
 ---

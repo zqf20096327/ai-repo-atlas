@@ -2,9 +2,9 @@
 
 ⭐ 531 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NPC-Worldwide/incognide) · [官网](https://incognide.com) · 组织维护
 
-**面向个人与团队的 AI 工作区桌面应用：聊天/代码/文档一体**
+**面向开发者的可平铺工作区应用：统一聊天/代码/文档/浏览并接入本地与云端模型**
 
-基于 Electron 的跨平台桌面工作区，将聊天、代码编辑、终端、PDF、浏览器、3D 查看、DOCX/XLSX/PPTX 编辑等整合为可平铺的多标签界面，支持路径化组织与自动保存工作区。AI 部分包括 agent 管理、定时任务、MCP 服务器集成、记忆提取与知识图谱演化，并可通过向导选择无 AI、云 API 或本地模型三种使用路径；本地支持 Ollama/LM Studio/llama.cpp/oMLX 端点探测与启停，云侧以 API key 接入多家 OpenAI 兼容路由。
+Incognide 是一款覆盖 Linux/macOS/Windows 的桌面工作区应用，将聊天、代码编辑、终端、PDF 阅读与标注、网页浏览、3D 模型查看、LaTeX 编译和 Office 文档编辑整合进可平铺的标签化界面，支持路径式组织与自动保存的工作区恢复。AI 为可选路径：可在设置向导中选择无 AI（纯工作区）、通过 API key 接入云端模型，或探测本机的 Ollama/LM Studio/llama.cpp/oMLX 本地推理端点；另提供 agent 调度、记忆提取、知识图谱演化与基于对话数据的文本模型微调功能。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 多类型面板（聊天/编辑器/PDF/浏览器/终端/3D）可平铺且各标签独立保持状态
-- Model Manager 自动探测本地推理服务（Ollama/LM Studio/llama.cpp/oMLX）并提供启停按钮
-- 提供无 AI 模式（仅工作区，无模型调用）
-- 支持基于对话与记忆数据微调文本模型
+- 设置向导提供无 AI / 云端 API / 本地推理三种模式（L42-44）
+- Model Manager 自动探测 Ollama、LM Studio、llama.cpp、oMLX 端点并可启停服务（L53-79）
+- 支持 jinja 执行模板串联自然语言与代码的可复用工作流（L19）
+- 可直接加载 GGUF/GGML 模型文件（依赖 llama.cpp/koboldcpp 已安装，L81）
 
 ## 适用场景
 
-- 把聊天、编码、文档阅读和网页浏览集中到一个工作区
-- 用本地 Ollama/llama.cpp 模型离线驱动 agent 与聊天
-- 通过定时任务自动执行记忆提取与知识图谱更新
+- 在同一窗口中完成写代码、跑终端、读 PDF、查资料而不切换应用
+- 用本地模型做聊天与代码辅助，数据留在本机
+- 管理多个 agent 的定时任务、团队上下文与 MCP 集成
+- 把日常对话整理成数据用于微调自己的文本模型
 
 ## 场景标签
 
-`知识图谱` `微调` `AI 助手` `Agent 框架` · 领域:Agent 开发
+`AI 助手` `知识图谱` `微调` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: Incognide unifies chat, code, documents, web browsing, and media into a tileable workspace with intelligent context
 > L42:  - **No AI** — workspace only (files, code, browsers, terminals, docs, maps). No model calls.
-> L44:  - **Local AI** — Ollama / LM Studio / llama.cpp / oMLX running on your machine.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NPC-Worldwide/incognide 星数(近 13 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 493 --> 534
-    line [496, 497, 498, 499, 500, 522, 523, 525, 526, 528, 530, 531, 531]
+    title "NPC-Worldwide/incognide 星数(近 12 点)"
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-15"]
+    y-axis "stars" 494 --> 534
+    line [497, 498, 499, 500, 522, 523, 525, 526, 528, 530, 531, 531]
 ```
 
-2026-11-15 496 → 2026-12-14 531（+35）
+2026-11-16 497 → 2026-12-15 531（+34）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `44deb37c017f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `0923561063e3` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Google DeepMind 发布的 transformer 空间音频编码器：输入原始多通
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/phasecoder 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    title "google-deepmind/phasecoder 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31, 31]
 ```
 
-2026-11-15 28 → 2026-12-14 31（+3）
+2026-11-16 29 → 2026-12-15 31（+2）
 
 
 ---

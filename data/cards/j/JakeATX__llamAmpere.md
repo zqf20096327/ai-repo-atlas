@@ -2,9 +2,9 @@
 
 ⭐ 571 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
 
-**针对 RTX 30 系 Ampere 显卡调优的 llama.cpp 推理分支**
+**面向 RTX 30 系显卡调优的 llama.cpp 分支推理运行时**
 
-llama.cpp 的一个分支，跟踪主线 v1.0，针对 NVIDIA RTX 30 系（8 GB RTX 3070 到 24 GB RTX 3090）加入 GPU 内核优化、按显存大小定制的模型文件和每张卡一个的 `--preset` 预设。机制上使用 Drafter 草稿模型、MTP 多 token 预测与 KV 缓存量化加速解码，支持文本与图像输入，内置 OpenAI 兼容 API 服务器与 Web UI。提供 Linux tar 与 Windows zip 的 Releases 构建，含 CUDA 12.4 运行时；仅支持 RTX 30 系卡与 R550 及以上驱动。
+llama.cpp 的分支，跟踪主线 v1.0，针对 NVIDIA RTX 30 系列（8 GB 3070 至 24 GB 3090）做 GPU 代码调优：按显卡提供预设与对应 GGUF 模型文件，使用 drafter/MTP 投机解码与 KV 缓存量化，README 给出各卡在 100K 提示词下的解码速度与内存占用表。以 Linux tar 与 Windows zip 预编译包发布，需 RTX 30 系卡与 R550+ 驱动；自带 OpenAI 兼容服务器与网页界面，支持图像输入与多用户并发（24 GB 卡）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ llama.cpp 的一个分支，跟踪主线 v1.0，针对 NVIDIA RTX 30 系（8 GB 
 
 ## 能力要点
 
-- 按显卡显存档位（8/10/12/16/24 GB）提供对应量化模型文件与预设
-- 支持 Drafter 草稿模型与内置 MTP 多 token 预测加速
-- OpenAI 兼容 API 服务器，支持 image_url 图像输入
-- 多用户并发预设（-np 2..4）与跨双卡张量并行
+- 每个 RTX 30 系显存档位一个 --preset 预设与配套 GGUF 模型文件
+- Drafter/MTP 投机解码与 4-bit KV 缓存量化
+- OpenAI 兼容 API 服务器与网页界面，支持 image_url 图像输入
+- 支持小显存（8-12 GB）长上下文与多用户并发（-np）
 
 ## 适用场景
 
 - 在 RTX 30 系消费级显卡上本地运行大语言模型
-- 12 GB 以下小显存卡加载 20 万+ token 长上下文
-- 通过 OpenAI 兼容 API 接入本地推理服务
-- 单卡为多个用户或 agent 提供并发推理
+- 单卡跑 20 万 token 级长上下文对话
+- 为 coding agent 提供本地 OpenAI 兼容推理端点
 
 ## 场景标签
 
@@ -39,21 +38,21 @@ llama.cpp 的一个分支，跟踪主线 v1.0，针对 NVIDIA RTX 30 系（8 GB 
 ## 证据(README 行号)
 
 > L3: llamAmpere is llama.cpp (the open-source program that runs AI language models on your own PC) tuned for NVIDIA RTX
-> L70: 1. Download the build from Releases: the Linux tar (Ubuntu 22.04 or newer) or the Windows zip. Both need an RTX 30-
 > L81: The server listens on http://127.0.0.1:8080 with an OpenAI-compatible API and a web UI. The preset sets context,
+> L70: 1. Download the build from Releases: the Linux tar (Ubuntu 22.04 or newer) or the Windows zip. Both need an RTX 30-
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "JakeATX/llamAmpere 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 364 --> 586
-    line [382, 385, 393, 399, 402, 405, 406, 412, 414, 435, 452, 462, 465, 468, 473, 481, 484, 491, 495, 504, 516, 533, 549, 560, 568]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 367 --> 589
+    line [385, 393, 399, 402, 405, 406, 412, 414, 435, 452, 462, 465, 468, 473, 481, 484, 491, 495, 504, 516, 533, 549, 560, 568, 571]
 ```
 
-2026-11-15 382 → 2026-12-14 568（+186）
+2026-11-16 385 → 2026-12-15 571（+186）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7368bd74281f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `90f3cf7b9495` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ FlagMega 是面向 FlagTree 的分段模型编译器与运行时：将 safetenso
 
 ```mermaid
 xychart-beta
-    title "flagos-ai/FlagMega 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-14"]
+    title "flagos-ai/FlagMega 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-14", "2026-12-15"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-14 4（+1）
+2026-12-04 3 → 2026-12-15 4（+1）
 
 
 ---

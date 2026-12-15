@@ -40,6 +40,18 @@
 > L8: **The open-source roadmap to mastering AI and Machine Learning** — from mathematical foundations to AI agents, large
 > L26: Each track contains a detailed guide with concepts to learn, curated resources, project ideas, and recommended tool
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JuanLara18/awesome-ai-roadmap 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `67d2eea9380f` · [字段定义](../../DATASET.md)*

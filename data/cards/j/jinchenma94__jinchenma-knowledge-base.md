@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jinchenma94/jinchenma-knowledge-base 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 58 --> 63
-    line [59, 60, 61, 62]
+    title "jinchenma94/jinchenma-knowledge-base 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 58 --> 64
+    line [59, 60, 61, 62, 63]
 ```
 
-2026-12-06 59 → 2026-12-14 62（+3）
+2026-12-06 59 → 2026-12-15 63（+4）
 
 
 ---

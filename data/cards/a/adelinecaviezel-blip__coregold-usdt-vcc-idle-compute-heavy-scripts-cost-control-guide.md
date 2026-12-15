@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 8 --> 99
-    line [15, 44, 58, 67, 78, 81, 85, 92]
+    line [15, 44, 58, 67, 78, 81, 85, 92, 92]
 ```
 
-2026-12-02 15 → 2026-12-14 92（+77）
+2026-12-02 15 → 2026-12-15 92（+77）
 
 
 ---

@@ -42,6 +42,18 @@
 > L104: - 🔐 **Native Permission Inheritance**: Secure by default. The AI dynamically assumes Odoo user permissions, preven
 > L105: - 🧠 **Intelligent ORM Bridge**: High-precision tool execution. The `odoo-mcp` bridge provides modular tools with s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nicolasramos/odooclaw 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 79 --> 83
+    line [80, 82]
+```
+
+2026-12-14 80 → 2026-12-15 82（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `44a6468968a7` · [字段定义](../../DATASET.md)*

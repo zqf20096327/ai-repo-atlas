@@ -2,9 +2,9 @@
 
 ⭐ 41,165 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护 · 中文 README
 
-**图结构 RAG 框架：为文档问答提供检索增强生成服务**
+**面向开发者的图谱增强 RAG 框架与服务器**
 
-HKUDS 出品的检索增强生成框架，将文档解析为知识图谱并支持实体关系抽取，提供本地/API/多模态文档解析、多种文本分块策略、四种角色专属 LLM 配置与重排序查询模式。存储后端涵盖 PostgreSQL、Neo4j、MongoDB、OpenSearch 等，集成 RAGAS 评估与 Langfuse 追踪，附带 WebUI 与 Ollama 兼容 API。可通过 uv/pip、源码或 Docker 部署；默认绑定 0.0.0.0 且鉴权关闭，需按文档配置密钥。
+HKUDS 出品的检索增强生成框架：将文档解析、切块（Fix/Recursive/Vector/Paragraph 等策略）、知识图谱抽取与检索查询整合为可部署服务，提供 REST API、内置 WebUI 与 Ollama 兼容路由，支持 PostgreSQL、Neo4j、MongoDB、OpenSearch 等存储后端及 reranker、引用溯源、RAGAS 评测与 Langfuse 追踪。经 PyPI/源码/Docker 安装，默认配置需提供 OpenAI 兼容 API key；lightrag-server 默认绑定 0.0.0.0 且认证关闭，需自行加固。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ HKUDS 出品的检索增强生成框架，将文档解析为知识图谱并支�
 
 ## 能力要点
 
-- 基于知识图谱的索引与检索流程，支持重排序查询模式
-- RAG-Anything 集成实现 PDF/图像/Office/表格/公式多模态解析
-- 多存储后端统一支持（PostgreSQL/Neo4j/MongoDB/OpenSearch）
-- WebUI 可视化插入、查询与展示知识
+- 知识图谱抽取与检索查询，支持四种角色化 LLM 配置（EXTRACT/QUERY/KEYWORDS/VLM）
+- 多存储后端：PostgreSQL/Neo4j/MongoDB/OpenSearch 等统一接入
+- 通过 MinerU/Docling 服务做多模态内容解析（RAG-Anything 合并）
+- 内置 WebUI 与 REST API，兼容 Ollama 客户端路由
 
 ## 适用场景
 
-- 为自有文档库搭建知识图谱问答服务
-- 对企业文档做带引用溯源的检索增强问答
-- 使用 Docker 快速部署含嵌入/重排/存储的本地 RAG 服务
-- 评估与追踪 RAG 检索质量（RAGAS/Langfuse）
+- 为自有文档库搭建可查询的知识图谱 RAG 服务
+- 对 PDF/Office/表格等文档做多模态解析后检索问答
+- 用 RAGAS 对 RAG 管线的上下文精度做评测
 
 ## 场景标签
 
-`RAG` `知识图谱` `文档解析` · 领域:知识与检索
+`RAG` `知识图谱` `文档解析` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: # 🚀 LightRAG: Simple and Fast Retrieval-Augmented Generation
-> L31: - [2024.11]🎯[New Feature] Introducing the LightRAG WebUI — an interface that allows you to insert, query, and visua
+> L121: Open `http://localhost:9621/webui` for the WebUI. The interactive REST API docs are at `http://localhost:9621/docs
 > L161: Using another provider? Also set `LLM_BINDING_HOST` and `LLM_MODEL` (keep `LLM_BINDING=openai` for any OpenAI-comp
 
 ## 星数曲线
@@ -54,13 +53,13 @@ HKUDS 出品的检索增强生成框架，将文档解析为知识图谱并支�
 ```mermaid
 xychart-beta
     title "HKUDS/LightRAG 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 40665 --> 41189
-    line [40708, 40722, 40746, 40761, 40777, 40792, 40805, 40815, 40836, 40867, 40891, 40909, 40923, 40941, 40967, 40993, 41012, 41029, 41039, 41053, 41062, 41094, 41109, 41124, 41146]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 40678 --> 41209
+    line [40722, 40746, 40761, 40777, 40792, 40805, 40815, 40836, 40867, 40891, 40909, 40923, 40941, 40967, 40993, 41012, 41029, 41039, 41053, 41062, 41094, 41109, 41124, 41146, 41165]
 ```
 
-2026-11-15 40,708 → 2026-12-14 41,146（+438）
+2026-11-16 40,722 → 2026-12-15 41,165（+443）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `53b7d40a79bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `0c9a39a262be` · [字段定义](../../DATASET.md)*

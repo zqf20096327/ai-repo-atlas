@@ -45,13 +45,13 @@ Hugging Face 维护的 Rust 命令行基准测试工具，面向暴露 OpenAI �
 
 ```mermaid
 xychart-beta
-    title "huggingface/inference-benchmarker 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-14"]
-    y-axis "stars" 175 --> 179
-    line [176, 177, 178, 178]
+    title "huggingface/inference-benchmarker 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    y-axis "stars" 176 --> 179
+    line [177, 178, 178]
 ```
 
-2026-11-15 176 → 2026-12-14 178（+2）
+2026-11-16 177 → 2026-12-15 178（+1）
 
 
 ---

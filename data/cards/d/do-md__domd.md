@@ -2,9 +2,9 @@
 
 ⭐ 595 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 个人维护 · 中文 README
 
-**面向 AI 流式输出与人工编辑的 React Markdown 所见即所得编辑器**
+**面向 AI 流式输出与超大文件的 React Markdown 所见即所得编辑器**
 
-DOMD 包含两层：一是自研的 Markdown-native 编辑内核 @do-md/core-react（Brotli 压缩后约 30+ KB，仅依赖 React 与 Immer），支持流式 AI 输出的逐块渲染、段内无冲突离线合并（可选 Yjs CRDT 适配器）、多编辑器实时同步与远程光标、可绑定 React 组件的可扩展行内语法；二是打包内核而成的本地优先编辑器产品，提供 macOS 原生应用（Quick Look 预览）、Web 版与面向 agent 的 domd-cli。Windows 原生构建当前不支持；内核为 GPL-3.0 附加例外，商业许可需联系作者。
+DOMD 提供 30+ KB 的 Markdown 原生编辑内核 @do-md/core-react，直接在 Markdown 上进行所见即所得编辑，支持 AI 逐 token 流式注入、2 万行大文档、段内 CRDT 无冲突离线合并、多编辑器实时同步与远程光标。内核可独立嵌入；DOMD 产品形态包含原生 macOS 应用（带 Quick Look 预览）、本地优先 Web 编辑器和供 agent 调用的 domd-cli。内核采用 GPL-3.0 加豁免条款，应用层为 MIT，商业许可另行提供。
 
 ## 筛选速览
 
@@ -20,40 +20,41 @@ DOMD 包含两层：一是自研的 Markdown-native 编辑内核 @do-md/core-rea
 
 ## 能力要点
 
-- 流式渲染：逐块摄取 AI 输出的 Markdown，半开放表格/列表中途正确渲染
-- 段内无冲突离线合并与实时多编辑器同步（可选 Yjs 插件）
-- 行内语法为一等扩展点，可绑定 React 组件成为活 UI
-- 提供 macOS 原生应用、Web 编辑器与 agent 可调用的 domd-cli
+- AI 流式输出逐 chunk 注入，开放围栏/半成品表格渲染中途正确
+- 段内 CRDT 无冲突合并与基于 Yjs 的实时多端同步
+- 可扩展行内语法，variant 可绑定 React 组件成为活动 UI
+- domd-cli 支持打开窗口、向文档流式写入与改写选区
 
 ## 适用场景
 
-- 为 AI 聊天/写作界面嵌入流式渲染的 Markdown 输入与展示
-- 在离线多设备场景下编辑并合并同一篇大型 Markdown 文档
-- 让本地 agent 通过 CLI 将内容流式写入并改写文档选区
-- 在产品中定义高亮、提及、评论等自定义行内语法
+- 为 AI 聊天/生成界面提供流式 Markdown 渲染编辑区
+- 本地打开和编辑超大 Markdown 文件
+- 构建需要离线合并与实时协作的编辑产品
+- 让 agent 把 Markdown 渲染成本地界面
 
 ## 场景标签
 
-`聊天机器人` `知识库管理` · 领域:对话与助手
+ · 领域:开发工具/编辑器
 
 ## 证据(README 行号)
 
-> L87: AI models emit Markdown token by token, often splitting in the middle of syntax. The kernel ingests those streams c
-> L108: * **Agent-friendly CLI:** `domd-cli` can open windows, stream content into a document, and rewrite selections, mak
+> L6: **A WYSIWYG Markdown editor powered by a 30+ KB, from-scratch, Markdown-native engine.**
+> L8: Built for fast human editing, huge Markdown files, live synchronization, and streaming AI output.
 > L103: DOMD packages the kernel into a deliberately lean, local-first Markdown editor:
+> L108: * **Agent-friendly CLI:** `domd-cli` can open windows, stream content into a document, and rewrite selections, mak
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "do-md/domd 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-15"]
     y-axis "stars" 590 --> 596
     line [591, 592, 593, 594, 595, 595]
 ```
 
-2026-11-15 591 → 2026-12-14 595（+4）
+2026-11-16 591 → 2026-12-15 595（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `b299300d103d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `096f8a6bf9ad` · [字段定义](../../DATASET.md)*

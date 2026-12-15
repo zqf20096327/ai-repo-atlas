@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "modelpath-dev/Distill 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-14"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "modelpath-dev/Distill 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-10 3 → 2026-12-14 4（+1）
+2026-12-10 3 → 2026-12-15 5（+2）
 
 
 ---

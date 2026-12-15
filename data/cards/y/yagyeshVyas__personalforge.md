@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yagyeshVyas/personalforge 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "yagyeshVyas/personalforge 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 95 --> 98
-    line [96, 97]
+    line [96, 97, 97]
 ```
 
-2026-11-15 96 → 2026-12-14 97（+1）
+2026-11-16 96 → 2026-12-15 97（+1）
 
 
 ---

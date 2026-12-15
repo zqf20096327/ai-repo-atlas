@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanshengjia/artificial-intelligence 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
+    title "yanshengjia/artificial-intelligence 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-23", "2026-12-14", "2026-12-15"]
     y-axis "stars" 527 --> 531
-    line [528, 529, 530]
+    line [528, 529, 530, 530]
 ```
 
-2026-11-15 528 → 2026-12-14 530（+2）
+2026-11-16 528 → 2026-12-15 530（+2）
 
 
 ---

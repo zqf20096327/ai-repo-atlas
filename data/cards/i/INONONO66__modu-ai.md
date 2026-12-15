@@ -41,6 +41,18 @@
 > L87: 요청 ─▶ LlmRouter ─▶ AiproProvider ─▶ ModelCatalog (모델 → 후보 기관)
 > L103: |`src/openai.ts`|OpenAI 호환 HTTP 변환|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "INONONO66/modu-ai 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
+```
+
+2026-12-14 22 → 2026-12-15 23（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `7cb954d2c661` · [字段定义](../../DATASET.md)*

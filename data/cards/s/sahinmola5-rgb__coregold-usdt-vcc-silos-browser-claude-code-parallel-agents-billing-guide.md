@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    title "sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 10 --> 42
-    line [12, 32, 40]
+    line [12, 32, 40, 40]
 ```
 
-2026-12-12 12 → 2026-12-14 40（+28）
+2026-12-12 12 → 2026-12-15 40（+28）
 
 
 ---

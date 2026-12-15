@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rshodoskar-star/openclaw-desktop 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
+    title "rshodoskar-star/openclaw-desktop 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-14", "2026-12-15"]
     y-axis "stars" 119 --> 122
-    line [120, 121, 120]
+    line [120, 121, 120, 120]
 ```
 
-2026-11-15 120 → 2026-12-14 120（+0）
+2026-11-16 120 → 2026-12-15 120（+0）
 
 
 ---

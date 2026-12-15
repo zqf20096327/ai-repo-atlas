@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 16 --> 26
-    line [17, 25]
+    line [17, 25, 25]
 ```
 
-2026-12-13 17 → 2026-12-14 25（+8）
+2026-12-13 17 → 2026-12-15 25（+8）
 
 
 ---

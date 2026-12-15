@@ -40,13 +40,13 @@ Microsoft 维护的实验室教程仓库，主题为创建 MCP Server 并在 Mic
 
 ```mermaid
 xychart-beta
-    title "microsoft/mcsmcp 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 339 --> 343
-    line [340, 342, 342]
+    title "microsoft/mcsmcp 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 341 --> 343
+    line [342, 342]
 ```
 
-2026-11-15 340 → 2026-12-14 342（+2）
+2026-11-16 342 → 2026-12-15 342（+0）
 
 
 ---

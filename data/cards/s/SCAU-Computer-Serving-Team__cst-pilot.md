@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SCAU-Computer-Serving-Team/cst-pilot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    x-axis ["2026-12-12", "2026-12-15"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-12 18 → 2026-12-14 18（+0）
+2026-12-12 18 → 2026-12-15 18（+0）
 
 
 ---

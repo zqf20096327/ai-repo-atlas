@@ -41,6 +41,18 @@
 > L54: 上代 Qwen3.8-Flash-Next 已在 **RTX 5090 Laptop 24GB + 63.4GB RAM** 上实测跑通：IQ1_S 双路每路 104.8 tok/s，专家常驻显存 15.9 GiB、锁页内存 15
 > L87: > **免责声明**：聚合公开信息，不对未发布型号做确定性承诺。所有「预期」均标注证据等级；官方发布前请勿据此采购硬件。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/qwen4-flash-air-forecast 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-14 42 → 2026-12-15 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `515f0924c14d` · [字段定义](../../DATASET.md)*

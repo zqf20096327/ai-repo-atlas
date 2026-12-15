@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "47thtechcorner/RayCodes_Qwen4Strata 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14"]
+    title "47thtechcorner/RayCodes_Qwen4Strata 星数(近 5 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 3 --> 10
-    line [4, 7, 8, 9]
+    line [4, 7, 8, 9, 9]
 ```
 
-2026-12-07 4 → 2026-12-14 9（+5）
+2026-12-07 4 → 2026-12-15 9（+5）
 
 
 ---

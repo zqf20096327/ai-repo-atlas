@@ -41,6 +41,18 @@
 > L33: - **Events** are YAML files in this repository, one per event, checked by CI.
 > L35: - **AI agents** connect through an MCP server to search the timeline and to propose new events.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Baukaalm/ai-era 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-14 5 → 2026-12-15 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `4aa6149b552c` · [字段定义](../../DATASET.md)*

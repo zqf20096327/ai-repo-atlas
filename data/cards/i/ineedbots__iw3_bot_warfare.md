@@ -45,12 +45,12 @@ Bot Warfare 是面向 CoD4x 项目的 GSC 模组，目标是为 CoD4 多人游�
 ```mermaid
 xychart-beta
     title "ineedbots/iw3_bot_warfare 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    x-axis ["2026-12-12", "2026-12-15"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-12-12 81 → 2026-12-14 81（+0）
+2026-12-12 81 → 2026-12-15 81（+0）
 
 
 ---

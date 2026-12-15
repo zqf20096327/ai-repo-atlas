@@ -45,13 +45,13 @@ MarcoStudio 提供一个网页界面与一组 ComfyUI 工作流，覆盖重打�
 
 ```mermaid
 xychart-beta
-    title "NeoMarcoPolo/marcostudio 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "NeoMarcoPolo/marcostudio 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-15 9 → 2026-12-14 10（+1）
+2026-11-16 10 → 2026-12-15 10（+0）
 
 
 ---

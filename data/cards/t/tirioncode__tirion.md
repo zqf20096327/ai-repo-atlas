@@ -45,13 +45,13 @@ Tirion 提供 Desktop 与 CLI 两种形态的编码 agent：在会话中回答�
 
 ```mermaid
 xychart-beta
-    title "tirioncode/tirion 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
-    y-axis "stars" 13 --> 17
-    line [14, 16]
+    title "tirioncode/tirion 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 13 --> 23
+    line [14, 16, 22]
 ```
 
-2026-12-12 14 → 2026-12-14 16（+2）
+2026-12-12 14 → 2026-12-15 22（+8）
 
 
 ---

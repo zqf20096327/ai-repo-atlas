@@ -44,12 +44,12 @@ Boostcamp AI Tech 'Product Serving' 课程的配套实践代码仓库，含四�
 ```mermaid
 xychart-beta
     title "zzsza/Boostcamp-AI-Tech-Product-Serving 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 473 --> 475
     line [474, 474]
 ```
 
-2026-11-15 474 → 2026-12-14 474（+0）
+2026-11-16 474 → 2026-12-15 474（+0）
 
 
 ---

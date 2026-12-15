@@ -41,6 +41,18 @@
 > L26: ## 装
 > L74: |New API 服务端|**v1.0.0 及以上**（控制面用 Bearer JWT + 刷新 cookie）。更早的 cookie + `New-Api-User` 版本不支持|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pscly/a-api 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 12
+    line [7, 11]
+```
+
+2026-12-14 7 → 2026-12-15 11（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `4e5cf5ada76c` · [字段定义](../../DATASET.md)*

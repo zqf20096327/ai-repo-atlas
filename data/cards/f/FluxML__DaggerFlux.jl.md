@@ -44,12 +44,12 @@ Dagger.jl 与 Flux.jl 的早期集成包，通过 Dagger 的任务图调度将 F
 ```mermaid
 xychart-beta
     title "FluxML/DaggerFlux.jl 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-15 69 → 2026-12-14 69（+0）
+2026-11-16 69 → 2026-12-15 69（+0）
 
 
 ---

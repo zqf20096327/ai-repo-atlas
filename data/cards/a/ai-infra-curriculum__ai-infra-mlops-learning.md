@@ -45,12 +45,12 @@ AI Career Curriculum 生态中的 Level 2.5B MLOps Engineer 学习路径仓库�
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-mlops-learning 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-22", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-15 15 → 2026-12-14 16（+1）
+2026-11-16 15 → 2026-12-15 16（+1）
 
 
 ---

@@ -46,12 +46,12 @@ AI 编码 agent 的本地控制平面（alpha）：为 Codex、Claude Code、Cur
 ```mermaid
 xychart-beta
     title "dimileeh/agent-workspace-fabric 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-15 13 → 2026-12-14 13（+0）
+2026-11-16 13 → 2026-12-15 13（+0）
 
 
 ---

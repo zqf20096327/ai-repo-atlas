@@ -45,12 +45,12 @@ AMD ROCm 官方仓库，提供 HIP 及 ROCm 库（hipblas/hipfft/rccl/amdsmi 等
 ```mermaid
 xychart-beta
     title "ROCm/hip-python 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-15 42 → 2026-12-14 42（+0）
+2026-11-16 42 → 2026-12-15 42（+0）
 
 
 ---

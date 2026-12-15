@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "priyankavergadia/fde-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 10 --> 86
-    line [16, 80]
+    title "priyankavergadia/fde-cookbook 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 163
+    line [16, 80, 150]
 ```
 
-2026-12-13 16 → 2026-12-14 80（+64）
+2026-12-13 16 → 2026-12-15 150（+134）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 3,053 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Pinvou/pinvou-agent) · [官网](https://pinvou.com/) · 组织维护 · 中文 README
 
-**开源桌面 AI agent 工作台，产出文件等实际交付物**
+**给个人用户的桌面 AI agent 工作区，产出文件而非聊天**
 
-基于 Tauri 2 + React + Rust 的桌面 AI agent 应用，含三种工作方式：任务执行（结合附件、本地知识库、MCP 工具生成可复用文件）、设计（自然语言生成可编辑海报/可视化）、编码（经 ACP 接入 Codex/Claude Code/Kimi 操作真实项目）。提供本地知识库与向量检索、记忆中心、人格卡、技能与工作流、统一工具商店、OAuth 连接器。模型侧支持本地 vLLM 与任意 OpenAI 兼容 API。从源码运行需 Node.js、npm、Rust 工具链及 Tauri 2 系统依赖。
+基于 Tauri 2 + React 的开源桌面应用，将日常工作、视觉设计与编码整合进一个工作区：多会话管理、附件解析、本地知识库（全文+向量检索）、记忆中心、角色卡、MCP/CLI 工具商店与工作流；设计模式下由提示词生成海报/可视化并可直接编辑元素；通过 ACP 接入 Codex、Claude Code、Kimi 等编码 agent。可搭配本地 vLLM 或任意 OpenAI 兼容端点。需从源码构建运行，数据本地化程度取决于所启用的模型与工具。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种模式：任务交付、可视化设计、经 ACP 接入编码 agent
-- 本地知识库（全文+向量检索）与带确认机制的记忆中心
-- 统一工具商店：本地/远程 MCP、CLI 工具、API 连接器
-- 支持本地 vLLM 与任意 OpenAI 兼容端点，多配置按会话切换
+- 三类模式：Work 任务交付、Design 可编辑视觉产出、Code 通过 ACP 接入真实项目
+- 本地知识库（全文+向量检索）、记忆中心与 Persona 角色卡池
+- 统一工具商店：本地/远程 MCP 服务器、CLI 工具与 API 连接器（飞书、钉钉、企业微信等）
+- 支持本地 vLLM 与任意 OpenAI 兼容 API，可完全本地化运行
 
 ## 适用场景
 
-- 让 agent 结合个人知识库完成调研、分析、写作并交付文件
-- 自然语言生成海报与数据可视化并继续编辑
-- 在桌面工作区中用 Codex/Claude Code 操作真实代码项目
-- 本地模型+本地工具实现完全本地的隐私执行循环
+- 让 agent 完成研究、分析、写作并交付可复用文件
+- 用自然语言生成海报和数据可视化并继续调整设计
+- 在桌面工作区中让编码 agent 读写真实项目
+- 搭建带知识库检索的个人私有 AI 工作环境
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L23: Pinvou Agent is more than a chat window. It brings everyday work, visual design, and software development into one 
-> L39: Use **Codex, Claude Code, or Kimi** through ACP in the same desktop workspace. The coding agent can read and edit a
+> L31: Combine attachments, personal knowledge, specialist personas, Skills, MCP tools, and workflows to research, analyze
 > L95: Pinvou Agent works with **local vLLM** and any **OpenAI-compatible API**. Save multiple model configurations in the
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "Pinvou/pinvou-agent 星数(近 19 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 3030 --> 3054
-    line [3032, 3041, 3042, 3044, 3043, 3044, 3045, 3046, 3045, 3047, 3048, 3049, 3048, 3047, 3046, 3049, 3050, 3051, 3052]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 3040 --> 3054
+    line [3041, 3042, 3044, 3043, 3044, 3045, 3046, 3045, 3047, 3048, 3049, 3048, 3047, 3046, 3049, 3050, 3051, 3052, 3053]
 ```
 
-2026-11-15 3,032 → 2026-12-14 3,052（+20）
+2026-11-16 3,041 → 2026-12-15 3,053（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `022edc2ae73b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `ffea5d36e906` · [字段定义](../../DATASET.md)*

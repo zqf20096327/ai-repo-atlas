@@ -47,12 +47,12 @@ Electron 桌面应用，将 Claude Code 式的 agent 范式用于个人知识管
 ```mermaid
 xychart-beta
     title "gcorman/CortX 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-15 11 → 2026-12-14 11（+0）
+2026-11-16 11 → 2026-12-15 11（+0）
 
 
 ---

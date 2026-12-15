@@ -45,12 +45,12 @@ Node.js/TypeScript 实现的 Model Context Protocol 服务器，通过 stdio 将
 ```mermaid
 xychart-beta
     title "stabgan/openrouter-mcp-multimodal 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-26", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-15"]
     y-axis "stars" 102 --> 106
     line [103, 104, 105, 105]
 ```
 
-2026-11-15 103 → 2026-12-14 105（+2）
+2026-11-16 103 → 2026-12-15 105（+2）
 
 
 ---

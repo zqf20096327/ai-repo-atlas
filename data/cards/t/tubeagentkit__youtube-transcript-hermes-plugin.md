@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tubeagentkit/youtube-transcript-hermes-plugin 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
     y-axis "stars" 8 --> 11
     line [10, 9, 9]
 ```
 
-2026-11-15 10 → 2026-12-14 9（-1）
+2026-11-16 10 → 2026-12-15 9（-1）
 
 
 ---

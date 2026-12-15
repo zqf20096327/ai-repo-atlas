@@ -40,6 +40,18 @@
 > L7: OpenCode plugin that automatically syncs the FreeLLMApi model catalog into opencode's model picker at every startup.
 > L9: Works with both opencode lines:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "racstan/opencode-freellmapi 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `5525f8e25321` · [字段定义](../../DATASET.md)*

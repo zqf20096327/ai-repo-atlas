@@ -40,6 +40,18 @@
 > L13:  claude-freehand starts the real claude binary with a short prompt and one tool, bash, which reaches the shell and 
 > L16: a shell, a meter, and the rest left to the model. `claude-freehand` brings that to Claude Code without patching it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vladsh18/claude-freehand 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-14 6 → 2026-12-15 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `87841ecda8b6` · [字段定义](../../DATASET.md)*

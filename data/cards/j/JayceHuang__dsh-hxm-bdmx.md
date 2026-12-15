@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的本地模型插件：检测电脑配置（苹果芯�
 
 ```mermaid
 xychart-beta
-    title "JayceHuang/dsh-hxm-bdmx 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 14 --> 19
-    line [15, 18]
+    title "JayceHuang/dsh-hxm-bdmx 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 14 --> 22
+    line [15, 18, 21]
 ```
 
-2026-12-13 15 → 2026-12-14 18（+3）
+2026-12-13 15 → 2026-12-15 21（+6）
 
 
 ---

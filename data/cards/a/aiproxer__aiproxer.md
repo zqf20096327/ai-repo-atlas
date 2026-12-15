@@ -46,12 +46,12 @@ LLM Interactive Proxy 是一个通用翻译、路由与控制层：将 OpenAI、
 ```mermaid
 xychart-beta
     title "aiproxer/aiproxer 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-15 24 → 2026-12-14 24（+0）
+2026-11-16 24 → 2026-12-15 24（+0）
 
 
 ---

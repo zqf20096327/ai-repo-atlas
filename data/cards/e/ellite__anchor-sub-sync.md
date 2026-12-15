@@ -46,12 +46,12 @@ Anchor 是一个 Python 命令行工具，通过 WhisperX（或可选的 NVIDIA 
 ```mermaid
 xychart-beta
     title "ellite/anchor-sub-sync 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-15 27 → 2026-12-14 27（+0）
+2026-11-16 27 → 2026-12-15 27（+0）
 
 
 ---

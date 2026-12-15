@@ -46,12 +46,12 @@ MemPalace 的 .NET 移植版，提供本地优先的 AI 记忆层：以 wings/ro
 ```mermaid
 xychart-beta
     title "elbruno/ElBruno.MempalaceNet 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-15 11 → 2026-12-14 11（+0）
+2026-11-16 11 → 2026-12-15 11（+0）
 
 
 ---

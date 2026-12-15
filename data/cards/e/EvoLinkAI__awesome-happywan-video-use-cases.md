@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EvoLinkAI/awesome-happywan-video-use-cases 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-14"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-10", "2026-12-15"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-10 11 → 2026-12-14 11（+0）
+2026-12-10 11 → 2026-12-15 12（+1）
 
 
 ---

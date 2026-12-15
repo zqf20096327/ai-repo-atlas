@@ -46,12 +46,12 @@ Risso Agent（前名 Orca）是运行于终端的 DeepSeek 原生编码 agent：
 ```mermaid
 xychart-beta
     title "echoVic/risso 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-14"]
+    x-axis ["2026-12-06", "2026-12-15"]
     y-axis "stars" 520 --> 522
     line [521, 521]
 ```
 
-2026-12-06 521 → 2026-12-14 521（+0）
+2026-12-06 521 → 2026-12-15 521（+0）
 
 
 ---

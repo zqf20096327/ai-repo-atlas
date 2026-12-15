@@ -45,12 +45,12 @@ RetroInfer 将 KV cache 视为向量存储，在 GPU-CPU 协同执行下利用�
 ```mermaid
 xychart-beta
     title "microsoft/RetrievalAttention 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
-    y-axis "stars" 157 --> 160
-    line [158, 159, 159]
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    y-axis "stars" 157 --> 161
+    line [158, 159, 160]
 ```
 
-2026-11-15 158 → 2026-12-14 159（+1）
+2026-11-16 158 → 2026-12-15 160（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeho-lee/Awesome-On-Device-AI-Systems 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-03", "2026-12-14"]
-    y-axis "stars" 193 --> 197
-    line [194, 195, 196, 196]
+    title "jeho-lee/Awesome-On-Device-AI-Systems 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
+    y-axis "stars" 194 --> 197
+    line [195, 196, 196]
 ```
 
-2026-11-15 194 → 2026-12-14 196（+2）
+2026-11-16 195 → 2026-12-15 196（+1）
 
 
 ---

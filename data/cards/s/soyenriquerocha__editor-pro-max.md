@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "soyenriquerocha/editor-pro-max 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    title "soyenriquerocha/editor-pro-max 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 323 --> 326
-    line [324, 325]
+    line [324, 325, 325]
 ```
 
-2026-12-12 324 → 2026-12-14 325（+1）
+2026-12-12 324 → 2026-12-15 325（+1）
 
 
 ---

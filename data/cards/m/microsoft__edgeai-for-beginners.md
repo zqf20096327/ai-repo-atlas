@@ -1,10 +1,10 @@
 # microsoft/edgeai-for-beginners
 
-⭐ 1,959 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/edgeai-for-beginners) · 组织维护
+⭐ 1,959 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/edgeai-for-beginners) · 组织维护 · 中文 README
 
-**面向初学者的边缘 AI 课程：从概念到端侧部署实操**
+**面向初学者的 Edge AI 课程：本地部署与模型优化教程**
 
-微软维护的边缘 AI（Edge AI）教学课程，按 00-08 九个模块组织，覆盖边缘 AI 基础概念、SLM 模型家族（Phi/Qwen/Gemma/BitNET）、本地与云端部署、模型优化工具（Llama.cpp/Olive/OpenVINO/MLX）、SLMOps、AI Agent 与 MCP，以及 Foundry Local 示例应用。含 36-45 小时学习路径、workshop 实操（6 次课程 Python 示例、8 个 Jupyter 笔记本）和一个全本地运行的 AI 播客制作多 Agent 项目。
+微软维护的 Edge AI 入门课程，覆盖基础概念、SLM 模型家族、本地与云端部署、模型量化优化（Llama.cpp、Olive、OpenVINO、MLX）、SLMOps 生产运维以及 AI Agent 开发。含 8 个模块、10 个 Foundry Local 示例应用、Jupyter 工作坊及一个多 Agent 播客制作实战项目（本地 Ollama 运行）。提供 50+ 语言翻译，可稀疏检出以减少克隆体积。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 9 个模块覆盖边缘 AI 概念、SLM、优化、部署到 Agent
-- workshop 提供 Python 示例、Jupyter 笔记本与验证脚本
-- AI 播客 studio 项目：Ollama + Qwen-3-8B 全本地多 Agent 流水线
-- 50+ 语言翻译版本，支持 sparse checkout 减小克隆体积
+- 9 个模块覆盖从 Edge AI 基础到 SLMOps 生产部署
+- 模型优化工具链：Llama.cpp、Microsoft Olive、OpenVINO、Apple MLX
+- 10 个 Foundry Local 示例应用与 8 个交互式 Jupyter Notebook
+- 多 Agent 播客工作坊：基于 Ollama 与 Qwen-3-8B 的本地部署
 
 ## 适用场景
 
-- 系统学习边缘 AI 与小型语言模型的基础知识
-- 照着示例在本地设备上部署和量化 SLM
-- 学习构建本地多 Agent 编排与 RAG 应用
+- 系统学习在边缘设备上部署小语言模型
+- 按教程实践模型量化与跨平台优化
+- 动手构建本地多 Agent 系统与 RAG 应用
+- 了解 Edge AI 在制造、医疗、车载等行业的应用
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `模型量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L49: ## Introduction
-> L96: |Module|Topic|Focus Area|Key Content|Level|Duration|
+> L49: Welcome to **EdgeAI for Beginners** – your comprehensive journey into the transformative world of Edge Artificial I
+> L94: |Module|Topic|Focus Area|Key Content|Level|Duration|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/edgeai-for-beginners 星数(近 22 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 1763 --> 1973
-    line [1780, 1783, 1786, 1784, 1783, 1785, 1880, 1910, 1915, 1919, 1921, 1922, 1927, 1931, 1932, 1933, 1936, 1945, 1951, 1954, 1955, 1956]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 1766 --> 1976
+    line [1783, 1786, 1784, 1783, 1785, 1880, 1910, 1915, 1919, 1921, 1922, 1927, 1931, 1932, 1933, 1936, 1945, 1951, 1954, 1955, 1956, 1959]
 ```
 
-2026-11-15 1,780 → 2026-12-14 1,956（+176）
+2026-11-16 1,783 → 2026-12-15 1,959（+176）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `e312e0b52c42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `4403666edf09` · [字段定义](../../DATASET.md)*

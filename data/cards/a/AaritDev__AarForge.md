@@ -40,6 +40,18 @@ AarForge 是一条本地 LLM 微调与部署流水线，输入 OpenAI 风格的�
 > L23: AarForge is an opinionated local LLM fine-tuning and deployment pipeline that transforms conversational JSONL datas
 > L25: Built around Unsloth, LoRA, 4-bit quantization, and Hugging Face tools, AarForge makes local LLM fine-tuning more a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AaritDev/AarForge 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `929ebe674676` · [字段定义](../../DATASET.md)*

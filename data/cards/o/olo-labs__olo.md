@@ -42,6 +42,18 @@ OLO 由编排与工具治理两部分组成：Orchestration 运行配置了 agen
 > L9: **OLO Orchestration** runs bots with configured agents, models and triggers.
 > L10: **OLO ToolGate** controls which identities may use which tools, on which devices
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "olo-labs/olo 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-14 11 → 2026-12-15 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `f00ebc6558f1` · [字段定义](../../DATASET.md)*

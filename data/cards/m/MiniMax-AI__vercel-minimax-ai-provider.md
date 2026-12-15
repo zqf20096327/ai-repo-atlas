@@ -45,12 +45,12 @@ MiniMax AI Provider 是 Vercel AI SDK 的社区 provider 包，以 npm 库形式
 ```mermaid
 xychart-beta
     title "MiniMax-AI/vercel-minimax-ai-provider 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-15 14 → 2026-12-14 14（+0）
+2026-11-16 14 → 2026-12-15 14（+0）
 
 
 ---

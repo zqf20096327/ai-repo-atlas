@@ -2,9 +2,9 @@
 
 ⭐ 357 · Markdown · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaomoBoy/pi-bluebook) · [官网](https://pi.xiaomovps.com) · 个人维护 · 中文 README
 
-**Pi Coding Agent 中文学习手册：从安装到长期工作流**
+**中文初学者的 Pi Coding Agent 学习手册**
 
-面向中文初学者的非官方 Pi Coding Agent 学习手册网站（VitePress 构建），以“场景→概念→实操→验收”结构组织导论、序章、5 个模块、14 课、1 篇 Agent Loop 原理和 8 个配套案例，覆盖安装、登录、Session、Context、Skill、Extension、Subagent 与安全验收；主线基于 macOS，另提供 Windows Git Bash 独立路径。易变化信息标注核验日期，以 Pi 官方文档与源码为准。本地预览网站不需安装 Pi 或模型账号。
+面向中文初学者的非官方 Pi Coding Agent 学习手册，以 VitePress 建站。内容含导论、五个模块、14 课、1 篇原理串联和 8 个配套案例，从安装登录与第一个可验收任务开始，覆盖会话、上下文压缩、Skill/Extension/Subagent 与长任务工作流；每课按场景、概念、实操、验收展开，易变信息标注核验日期。主线以 macOS 为基础，另提供 Windows Git Bash 安装路径与繁体版同步脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 课 + 原理串联 + 8 个配套案例的完整学习路径
-- macOS 与 Windows Git Bash 双路径说明
-- 动态信息标注核验日期，以 Pi 官方文档/源码为准
-- 含 Earendil 授权的十四篇官方文章中文译文
+- 从安装到长任务工作流的完整学习路径：5 模块 14 课 + 8 个实操案例
+- 强调独立验收：每课按场景→概念→实操→验收展开
+- 提供 macOS 主线与 Windows Git Bash 中文安装路径
+- 含经 Earendil 授权的十四篇 Pi 相关文章中文译文
 
 ## 适用场景
 
-- 中文环境下从零安装并上手 Pi Coding Agent
-- 系统学习会话、上下文、Skill、Extension 与子 Agent 分工
-- 按问题索引查找 Pi 机制与能力边界
+- 从零开始学习安装和使用 Pi Coding Agent
+- 理解 Session、Context、Skill、Extension 等机制
+- 为团队编写 Agent 验收与安全使用流程找参考
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L1: # Pi 学习蓝皮书｜Pi Coding Agent 中文学习路线
 > L3: 一本面向中文初学者的非官方 Pi Coding Agent（极简终端 Coding Harness）学习手册。从安装、登录和第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subage
-> L13: - **真实学习路线**：不从功能清单开始，而是先完成一件可以亲自检查结果的小任务，再逐步进入会话、上下文、扩展和长期工作流。
+> L55: 本仓库使用 VitePress。预览和修改网站不需要安装 Pi，也不需要模型账号或 API Key。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xiaomoBoy/pi-bluebook 星数(近 10 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 348 --> 358
-    line [349, 350, 351, 352, 353, 354, 355, 356, 357, 357]
+    title "xiaomoBoy/pi-bluebook 星数(近 9 点)"
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15"]
+    y-axis "stars" 349 --> 358
+    line [350, 351, 352, 353, 354, 355, 356, 357, 357]
 ```
 
-2026-11-15 349 → 2026-12-14 357（+8）
+2026-11-16 350 → 2026-12-15 357（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `7d2a8e6cd342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `2276138cdaa6` · [字段定义](../../DATASET.md)*

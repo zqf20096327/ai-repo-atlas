@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BowyerHearth76/WSL2-RAM-Disk-Cleaner 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "BowyerHearth76/WSL2-RAM-Disk-Cleaner 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 64 --> 67
-    line [66, 65]
+    line [66, 65, 65]
 ```
 
-2026-12-13 66 → 2026-12-14 65（-1）
+2026-12-13 66 → 2026-12-15 65（-1）
 
 
 ---

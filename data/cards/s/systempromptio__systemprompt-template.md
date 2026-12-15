@@ -45,12 +45,12 @@ SystemPrompt 的本地评估模板，由 Core（Rust 编译运行时）加配置
 ```mermaid
 xychart-beta
     title "systempromptio/systemprompt-template 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-11-15 30 → 2026-12-14 29（-1）
+2026-11-16 30 → 2026-12-15 29（-1）
 
 
 ---

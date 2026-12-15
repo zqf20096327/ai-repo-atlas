@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeveloperPuneet/NinjaDuel 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-14"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-10", "2026-12-15"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-10 7 → 2026-12-14 7（+0）
+2026-12-10 7 → 2026-12-15 8（+1）
 
 
 ---

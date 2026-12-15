@@ -40,6 +40,18 @@ README 介绍 CoreGold 平台：用户存入 USDT（TRON/TRC20 网络）后可�
 > L10: Engineering teams building industrial automation systems rely on a mix of international cloud compute for digital-t
 > L41: ### Step 2: Deposit USDT via TRON (TRC20)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tamim2vv-creator/coregold-usdt-vcc-physical-ai-industrial-automation-86-percent-cloud-cad-guide 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-14 11 → 2026-12-15 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8a3ebcd6c8ac` · [字段定义](../../DATASET.md)*

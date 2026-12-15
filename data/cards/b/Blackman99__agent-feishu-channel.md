@@ -46,12 +46,12 @@ Node.js/TypeScript 编写的桥接程序：通过 WebSocket 连接飞书机器�
 ```mermaid
 xychart-beta
     title "Blackman99/agent-feishu-channel 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-15 48 → 2026-12-14 48（+0）
+2026-11-16 48 → 2026-12-15 48（+0）
 
 
 ---

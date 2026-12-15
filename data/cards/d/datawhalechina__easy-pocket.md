@@ -45,12 +45,12 @@ Datawhale 出品的 PocketFlow 交互式中文教程。PocketFlow 本身是 100 
 ```mermaid
 xychart-beta
     title "datawhalechina/easy-pocket 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-15 35 → 2026-12-14 35（+0）
+2026-11-16 35 → 2026-12-15 35（+0）
 
 
 ---

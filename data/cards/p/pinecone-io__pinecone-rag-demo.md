@@ -45,12 +45,12 @@ Pinecone 官方维护的 Next.js 全栈示例：以教程形式构建基于 RAG 
 ```mermaid
 xychart-beta
     title "pinecone-io/pinecone-rag-demo 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-15 82 → 2026-12-14 82（+0）
+2026-11-16 82 → 2026-12-15 82（+0）
 
 
 ---

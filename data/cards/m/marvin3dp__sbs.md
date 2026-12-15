@@ -40,6 +40,18 @@ SBS 是一个可移植的 Agent Skill，为社交内容创作提供品牌化创�
 > L5: **A portable Agent Skill for social content with a point of view.**
 > L40: Installation adds instructions and bundled resources—not vision, image generation, filesystem access, API credit, o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marvin3dp/sbs 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `ae062f1af10d` · [字段定义](../../DATASET.md)*

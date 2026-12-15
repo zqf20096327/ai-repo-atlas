@@ -2,9 +2,9 @@
 
 ⭐ 3,425 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
-**让 AI agent 经人在回路操控 iPhone/Android 手机的 MCP 工具**
+**让 AI agent 经 MCP 操作你的 iPhone/Android 手机，人可审批**
 
-Pinky 是一个让 MCP agent（Claude Code、Claude Desktop、Codex、Cursor 等）操作真实 iPhone 或 Android 手机的桌面应用，覆盖 macOS、Windows 与 Linux。审批规则运行在其网关层而非 agent 指令中，支持逐步人工批准、随时接管、隐藏第二屏幕（Android 13+）与全操作记录导出。手机端 App 可脱离电脑自主执行任务。状态为 pre-alpha，Apache-2.0 许可，通过发布页下载安装包。
+跨平台桌面应用（macOS/Windows/Linux），通过 MCP 让 Claude Code、Codex、Cursor 等 agent 在真实手机上执行操作；风险步骤（支付、发送、删除等）由本地网关强制人工审批，agent 无法自行放行。支持屏幕镜像、随时接管、逐步记录并导出 HTML 报告；Android 13+ 可在隐藏副屏运行。手机端 app 可脱离电脑独立执行任务，模型可自选（DeepSeek/Qwen/Kimi/GLM/Claude/GPT/Gemini/Ollama/LM Studio）。当前为 pre-alpha 阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Pinky 是一个让 MCP agent（Claude Code、Claude Desktop、Codex、Cursor 等
 
 ## 能力要点
 
-- 经 MCP 接入任意 agent，控制真实 iOS 16+/Android 10-17 手机
-- 审批规则由网关强制执行，agent 无法自行批准，敏感操作默认等待确认
-- Android 13+ 提供隐藏第二屏幕，操作记录含截图与录屏并导出 HTML 报告
-- 手机端 App 可选 DeepSeek/Qwen/Kimi/GLM/Claude/GPT/Gemini 或本地 Ollama/LM Studio 模型
+- 网关强制审批：支付/发送/删除等步骤需人工确认，规则不依赖对 agent 的指令
+- 支持任意能使用 MCP server 的 agent，stdio 或 HTTP 接入
+- Android 隐藏副屏运行，操作记录含截图与带标记的屏幕录像
+- 手机端 app 可自选模型独立执行任务
 
 ## 适用场景
 
-- 让 Claude Code 等agent 代为操作手机完成消息、应用等任务
-- 支付、转账等敏感步骤需人工点击批准的场景
-- 在无电脑的手机端直接下达并运行任务
-- 定时执行手机任务并在条件满足时通知
+- 让电脑上的 agent 在真实手机上完成操作，人工审批风险步骤
+- 手机端直接下达语音或文字任务，无需电脑
+- 回看每次任务的操作记录并导出报告
 
 ## 场景标签
 
@@ -39,6 +38,7 @@ Pinky 是一个让 MCP agent（Claude Code、Claude Desktop、Codex、Cursor 等
 ## 证据(README 行号)
 
 > L7: Pinky lets any agent (Claude Code, Claude Desktop, Codex, Cursor or a script) operate a real iPhone or Android phone
+> L9: - **Every platform.** One app for macOS (Apple silicon and Intel), Windows and Linux. It drives Android phones (Andr
 > L11: - **Any agent, one click.** Settings › Agents connects Claude Code, Claude Desktop, Codex, Cursor and more, and any
 
 ## 星数曲线
@@ -46,13 +46,13 @@ Pinky 是一个让 MCP agent（Claude Code、Claude Desktop、Codex、Cursor 等
 ```mermaid
 xychart-beta
     title "DIYgod/pinky 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 2090 --> 3510
-    line [2208, 2287, 2373, 2458, 2535, 2585, 2637, 2675, 2717, 2782, 2809, 2837, 2867, 2887, 2921, 2961, 3003, 3028, 3071, 3202, 3253, 3326, 3356, 3380, 3392]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 2174 --> 3538
+    line [2287, 2373, 2458, 2535, 2585, 2637, 2675, 2717, 2782, 2809, 2837, 2867, 2887, 2921, 2961, 3003, 3028, 3071, 3202, 3253, 3326, 3356, 3380, 3392, 3425]
 ```
 
-2026-11-15 2,208 → 2026-12-14 3,392（+1,184）
+2026-11-16 2,287 → 2026-12-15 3,425（+1,138）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `e353069227f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `897a54c21111` · [字段定义](../../DATASET.md)*

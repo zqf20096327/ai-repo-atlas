@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vibeeval/deslop 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 6 --> 14
-    line [7, 13]
+    title "vibeeval/deslop 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 15
+    line [7, 13, 14]
 ```
 
-2026-12-13 7 → 2026-12-14 13（+6）
+2026-12-13 7 → 2026-12-15 14（+7）
 
 
 ---

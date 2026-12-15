@@ -1,10 +1,10 @@
 # HKU-BAL/Clair3
 
-⭐ 402 · Python · 推送 2026-12-13 · [GitHub](https://github.com/HKU-BAL/Clair3) · 组织维护 · 中文 README
+⭐ 402 · Python · 推送 2026-12-13 · [GitHub](https://github.com/HKU-BAL/Clair3) · 组织维护
 
-**面向长读长测序的种系小变异深度学习检测工具**
+**面向长读长测序的深度学习胚系小变异检测工具**
 
-Clair3 是针对长读长测序数据的种系小变异检测器，组合两种互补模型：pileup 调用快速处理多数候选变异，全比对调用从单倍型解析的全比对中解决不确定候选。支持 ONT 与 PacBio 数据，输出 VCF/gVCF，含内置预训练模型并可训练新模型。v2.0 后端迁移至 PyTorch，支持 NVIDIA CUDA 与 AMD ROCm GPU 加速，v1 的 TensorFlow 模型与 v2 不兼容。安装途径包括 bioconda 与 Docker，另提供面向 agentic AI 编码助手的 Clair-skills 插件。
+Clair3 是用于长读长测序数据的胚系小变异检测器，结合 pileup 快速调用与全比对调用两个互补模型，前者处理大部分候选变异，后者解决不确定候选。支持 ONT 与 PacBio 数据，v2.0 起后端迁移至 PyTorch，新增 ONT 信号感知模型，输出 VCF/gVCF。通过 bioconda、Docker（含 GPU 镜像）安装，GPU 版本需 NVIDIA CUDA 或 AMD ROCm 环境，提供预训练模型打包与转换脚本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Clair3 是针对长读长测序数据的种系小变异检测器，组合两种�
 
 ## 能力要点
 
-- pileup 与全比对双模型组合的变异调用流程
-- 支持 ONT（含 Dorado move-table 信号感知模型）与 PacBio HiFi 等多种预训练模型
-- GPU 支持 NVIDIA CUDA 与 AMD Instinct ROCm，并兼容 Apple Silicon
-- 支持 BAM/CRAM 输入与训练新模型
+- pileup 与全比对双模型结合的变异检测流程
+- 支持 ONT 信号感知模型与 PacBio Revio 模型
+- 提供 Linux NVIDIA CUDA/AMD ROCm 与 Apple Silicon GPU 支持
+- bioconda 与 Docker（含 GPU/ROCm 镜像）分发
 
 ## 适用场景
 
-- 对 ONT 纳米孔测序数据做种系 SNP/indel 变异检测
-- 对 PacBio HiFi 数据调用小变异
-- 用自己的测序数据训练定制化变异调用模型
-- 利用 GPU 加速大规模样本的变异检测流程
+- ONT 纳米孔测序数据的胚系 SNP/indel 检测
+- PacBio HiFi 数据的变异检测与 gVCF 输出
+- 需要基因分型相位信息的群体基因组学分析
 
 ## 场景标签
 
@@ -40,20 +39,20 @@ Clair3 是针对长读长测序数据的种系小变异检测器，组合两种�
 
 > L19: **Clair3** is a germline small-variant caller for long-read sequencing. It combines two complementary models to bal
 > L87: - **PyTorch migration.** The deep-learning backend moved from TensorFlow to PyTorch. **v1 TensorFlow models are _no
-> L7:  Symphonizing pileup and full-alignment for deep-learning-based long-read variant calling
+> L94: Native GPU support on Linux (NVIDIA CUDA and AMD Instinct ROCm) and Apple Silicon. Clair3 on GPU runs **~5× faster 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKU-BAL/Clair3 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-26", "2026-11-27", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-15"]
     y-axis "stars" 398 --> 403
     line [399, 401, 402, 402]
 ```
 
-2026-11-15 399 → 2026-12-14 402（+3）
+2026-11-16 399 → 2026-12-15 402（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `91da7d952492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `c49cce5ba5cf` · [字段定义](../../DATASET.md)*

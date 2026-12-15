@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "guilhermeborgesbastos/live-resume 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
+    title "guilhermeborgesbastos/live-resume 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-14", "2026-12-15"]
     y-axis "stars" 491 --> 494
-    line [493, 492, 493]
+    line [493, 492, 493, 493]
 ```
 
-2026-11-15 493 → 2026-12-14 493（+0）
+2026-11-16 493 → 2026-12-15 493（+0）
 
 
 ---

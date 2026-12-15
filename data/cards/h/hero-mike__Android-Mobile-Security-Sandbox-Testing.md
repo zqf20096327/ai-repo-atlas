@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hero-mike/Android-Mobile-Security-Sandbox-Testing 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 131 --> 135
-    line [132, 133, 134, 134]
+    title "hero-mike/Android-Mobile-Security-Sandbox-Testing 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    y-axis "stars" 132 --> 135
+    line [133, 134, 134]
 ```
 
-2026-11-15 132 → 2026-12-14 134（+2）
+2026-11-16 133 → 2026-12-15 134（+1）
 
 
 ---

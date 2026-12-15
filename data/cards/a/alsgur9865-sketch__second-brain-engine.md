@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alsgur9865-sketch/second-brain-engine 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-15 12 → 2026-12-14 12（+0）
+2026-11-16 12 → 2026-12-15 11（-1）
 
 
 ---

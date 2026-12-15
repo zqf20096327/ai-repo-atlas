@@ -45,13 +45,13 @@ ComfyUI 前端扩展（纯 JavaScript 实现，无其他扩展依赖），提供
 
 ```mermaid
 xychart-beta
-    title "alFrame/ComfyUI-AF-Find-Nodes 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    title "alFrame/ComfyUI-AF-Find-Nodes 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-15 26 → 2026-12-14 27（+1）
+2026-11-16 27 → 2026-12-15 27（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Carpenter 是部署在 Vercel 上的 GitHub 机器人，通过 webhook 监听 Nu
 
 ```mermaid
 xychart-beta
-    title "danielroe/carpenter 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "danielroe/carpenter 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 75 --> 78
-    line [76, 77]
+    line [76, 77, 77]
 ```
 
-2026-11-15 76 → 2026-12-14 77（+1）
+2026-11-16 76 → 2026-12-15 77（+1）
 
 
 ---

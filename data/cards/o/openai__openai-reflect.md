@@ -46,12 +46,12 @@ OpenAI 黑客松产出的实体 AI 助手项目：运行于 espressif（ESP32S3�
 ```mermaid
 xychart-beta
     title "openai/openai-reflect 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 199 --> 201
-    line [200, 200]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 198 --> 201
+    line [200, 199]
 ```
 
-2026-11-15 200 → 2026-12-14 200（+0）
+2026-11-16 200 → 2026-12-15 199（-1）
 
 
 ---

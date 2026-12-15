@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iusztinpaul/designing-real-world-ai-agents-workshop 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 521 --> 528
-    line [522, 523, 525, 526, 527, 527]
+    title "iusztinpaul/designing-real-world-ai-agents-workshop 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-15"]
+    y-axis "stars" 522 --> 528
+    line [523, 525, 526, 527, 526]
 ```
 
-2026-11-15 522 → 2026-12-14 527（+5）
+2026-11-16 523 → 2026-12-15 526（+3）
 
 
 ---

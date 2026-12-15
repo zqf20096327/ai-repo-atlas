@@ -45,13 +45,13 @@ ElevenLabs 官方 Flutter SDK，封装与 ElevenAgents 的实时双向语音会�
 
 ```mermaid
 xychart-beta
-    title "elevenlabs/elevenlabs-flutter 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "elevenlabs/elevenlabs-flutter 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-15 41 → 2026-12-14 42（+1）
+2026-11-16 42 → 2026-12-15 42（+0）
 
 
 ---

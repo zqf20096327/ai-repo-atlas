@@ -39,6 +39,18 @@
 > L3: Setups we run and measure on one AMD Radeon RX 7900 XTX (24 GB, gfx1100, stock clocks). Every section has the exact 
 > L5: |section|model|decode|context|engine|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jarojarojaro-jaro/7900-xtx 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-14 11 → 2026-12-15 13（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `41fc609e35a6` · [字段定义](../../DATASET.md)*

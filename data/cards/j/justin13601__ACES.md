@@ -46,12 +46,12 @@ ACES（Automatic Cohort Extraction System）是一个 Python 库，用于从事�
 ```mermaid
 xychart-beta
     title "justin13601/ACES 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-15 51 → 2026-12-14 51（+0）
+2026-11-16 51 → 2026-12-15 51（+0）
 
 
 ---

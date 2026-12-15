@@ -44,13 +44,13 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络�
 
 ```mermaid
 xychart-beta
-    title "farilyaz/Stardust 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "farilyaz/Stardust 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-13 14 → 2026-12-14 15（+1）
+2026-12-13 14 → 2026-12-15 15（+1）
 
 
 ---

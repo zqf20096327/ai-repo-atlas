@@ -42,6 +42,18 @@
 > L13: - **Resume Tailoring** -- AI generates tailored summaries, priority skills, talking points, and application strateg
 > L24: - **Multiple AI Providers** -- Anthropic Claude, Google Gemini, OpenAI GPT, Ollama (local)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "depalmar/Spotlight 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `0f0e41646e05` · [字段定义](../../DATASET.md)*

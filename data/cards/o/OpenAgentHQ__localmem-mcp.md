@@ -42,6 +42,18 @@
 > L92: recall never calls an LLM. `search_memory` is local cosine similarity plus an
 > L117: MCP client (Claude Code, Cursor, Claude Desktop, OpenClaw…)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenAgentHQ/localmem-mcp 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `d069c33c8b95` · [字段定义](../../DATASET.md)*

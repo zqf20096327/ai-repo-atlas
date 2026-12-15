@@ -46,12 +46,12 @@ ClearML 提供的预打包 Docker 容器系列，内置 CUDA 11.x/12.x/13.x 与 
 ```mermaid
 xychart-beta
     title "clearml/clearml-fractional-gpu 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-11-15 97 → 2026-12-14 97（+0）
+2026-11-16 97 → 2026-12-15 97（+0）
 
 
 ---

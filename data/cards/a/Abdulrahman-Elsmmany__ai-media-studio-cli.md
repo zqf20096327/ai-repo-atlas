@@ -46,12 +46,12 @@ Python 编写的 CLI 工具，通过 Google Veo 2.0/3.0 模型按文本提示词
 ```mermaid
 xychart-beta
     title "Abdulrahman-Elsmmany/ai-media-studio-cli 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-15 20 → 2026-12-14 20（+0）
+2026-11-16 20 → 2026-12-15 20（+0）
 
 
 ---

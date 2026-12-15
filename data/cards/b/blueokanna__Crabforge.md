@@ -40,6 +40,18 @@ Crabforge 在本地暴露单一带鉴权的 HTTP 端点，客户端通过 provid
 > L11: Crabforge exposes a single authenticated HTTP endpoint on the local machine. Clients select an upstream model by it
 > L13: The gateway accepts OpenAI Chat Completions and Responses, Anthropic Messages, and Gemini Developer API requests. I
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blueokanna/Crabforge 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `26a6e7b333fd` · [字段定义](../../DATASET.md)*

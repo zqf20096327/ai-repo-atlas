@@ -44,12 +44,12 @@ Polar Signals 开发的 GPU 可观测性代理：通过 NVML 采集 GPU 计算�
 ```mermaid
 xychart-beta
     title "polarsignals/gpu-metrics-agent 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-15 28 → 2026-12-14 28（+0）
+2026-11-16 28 → 2026-12-15 28（+0）
 
 
 ---

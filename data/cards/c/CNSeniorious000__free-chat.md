@@ -43,13 +43,13 @@ Fork 自 anse-app/chatgpt-demo 的 LLM 聊天界面，提供线上站点 free-ch
 
 ```mermaid
 xychart-beta
-    title "CNSeniorious000/free-chat 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-28", "2026-12-14"]
+    title "CNSeniorious000/free-chat 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-14", "2026-12-15"]
     y-axis "stars" 190 --> 193
-    line [192, 191, 192]
+    line [192, 191, 192, 192]
 ```
 
-2026-11-15 192 → 2026-12-14 192（+0）
+2026-11-16 192 → 2026-12-15 192（+0）
 
 
 ---

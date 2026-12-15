@@ -41,6 +41,18 @@ Carpool 以 Claude Code 插件、CLI 与 Python/MCP 工具形式提供：将可�
 > L74: The Claude Code skill and MCP tools help you send less repeated work to the model. The same building blocks can als
 > L91: - **Model backends.** Signed-in Claude Code, Codex, and Gemini CLIs · Anthropic API · Anthropic Batches · OpenAI-co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nmayp/carpool 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-14 8 → 2026-12-15 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `10cfa29c538d` · [字段定义](../../DATASET.md)*

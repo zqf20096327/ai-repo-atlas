@@ -42,6 +42,18 @@
 > L29: - **Four ways to use it.** Interactive terminal, `-p` for scripts, `--json` for an event stream, and `acp` to plug
 > L32: - **A small core.** The agent loop, sessions, compaction and permissions fit in under 3,000 lines you can read.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "makushingu/maxxing-code 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `90e75f00f23c` · [字段定义](../../DATASET.md)*

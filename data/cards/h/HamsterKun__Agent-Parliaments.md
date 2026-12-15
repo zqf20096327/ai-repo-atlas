@@ -41,6 +41,18 @@
 > L122: |**Google Antigravity**|使用本机的 `agy` 命令行|
 > L130: |**自定义 API**|任何兼容 OpenAI 接口的模型服务，填上地址和密钥即可|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HamsterKun/Agent-Parliaments 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-14 5 → 2026-12-15 9（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c2e8513315d2` · [字段定义](../../DATASET.md)*

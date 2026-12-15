@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "coders-farm-official/domovoi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-14"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-30", "2026-12-15"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-14 11（+0）
+2026-11-30 11 → 2026-12-15 12（+1）
 
 
 ---

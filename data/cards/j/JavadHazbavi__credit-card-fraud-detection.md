@@ -40,6 +40,18 @@
 > L17: This project implements a complete machine learning workflow for detecting fraudulent credit card transactions, wit
 > L190: ## Explainable AI with SHAP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JavadHazbavi/credit-card-fraud-detection 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-14 3 → 2026-12-15 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `df8cd35c4af3` · [字段定义](../../DATASET.md)*

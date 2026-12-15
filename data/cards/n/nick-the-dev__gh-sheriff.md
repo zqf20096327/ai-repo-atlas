@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nick-the-dev/gh-sheriff 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-14"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-25", "2026-12-15"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
 ```
 
-2026-11-25 5 → 2026-12-14 5（+0）
+2026-11-25 5 → 2026-12-15 7（+2）
 
 
 ---

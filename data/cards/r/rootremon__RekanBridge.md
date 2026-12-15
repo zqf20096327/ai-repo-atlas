@@ -41,6 +41,18 @@
 > L37: - **Guarded programs** — a JSON list of steps runs on the phone in one round
 > L41: - **Skills: compile & replay** — a successful guarded program can be compiled
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rootremon/RekanBridge 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-14 6 → 2026-12-15 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 low · 依据 README sha `1ba7fb28f3a0` · [字段定义](../../DATASET.md)*

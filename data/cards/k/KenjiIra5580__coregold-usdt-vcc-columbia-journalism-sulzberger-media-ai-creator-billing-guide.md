@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 0 --> 79
-    line [5, 29, 45, 67, 73]
+    line [5, 29, 45, 67, 73, 73]
 ```
 
-2026-12-09 5 → 2026-12-14 73（+68）
+2026-12-09 5 → 2026-12-15 73（+68）
 
 
 ---

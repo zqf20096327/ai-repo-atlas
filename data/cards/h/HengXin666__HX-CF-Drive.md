@@ -43,6 +43,18 @@
 > L133: |MCP|`/api/v1/mcp`, 远程 HTTP MCP 服务器, 工具 list / stat / search / upload / link / share, 鉴权同 REST (配置示例)|
 > L136: |Agent Skill|`skills/hx-cf-drive/SKILL.md`, 部署后也发布在 `/skill.md`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HengXin666/HX-CF-Drive 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6c8edcb68a9f` · [字段定义](../../DATASET.md)*

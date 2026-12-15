@@ -42,6 +42,18 @@
 > L4:  The model runs on your own computer — chat with it, or let it read, edit and test a project folder,
 > L50: - **Projects are folders.** BHAI sees a compact file tree plus your `AGENTS.md` / `CLAUDE.md`, and can list,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wpexpertinbd/BHAI 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-14 6 → 2026-12-15 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8eaec0034aed` · [字段定义](../../DATASET.md)*

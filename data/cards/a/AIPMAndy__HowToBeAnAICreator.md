@@ -45,13 +45,13 @@ AI 酋长 Andy 编写的免费开源中文手册，面向零基础自媒体新�
 
 ```mermaid
 xychart-beta
-    title "AIPMAndy/HowToBeAnAICreator 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-29", "2026-12-14"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "AIPMAndy/HowToBeAnAICreator 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-15 33 → 2026-12-14 35（+2）
+2026-11-16 34 → 2026-12-15 35（+1）
 
 
 ---

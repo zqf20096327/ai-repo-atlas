@@ -40,6 +40,18 @@
 > L3: Kumpulan skill AI siap pakai untuk urusan sehari-hari, pekerja, guru, UMKM, mahasiswa, keluarga, organisasi, kreator
 > L16: Skill berlabel `"status": "pilihan"` dibuat oleh Hisvill dan tampil sebagai **Dibuat Hisvill**. Skill berlabel `"st
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hisvill/skill-indonesia 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `46aa8bc4f3e6` · [字段定义](../../DATASET.md)*

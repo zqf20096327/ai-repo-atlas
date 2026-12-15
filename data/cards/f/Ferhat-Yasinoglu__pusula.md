@@ -42,6 +42,18 @@ Pusula 是一个本地运行的 AI 网关（TypeScript/Node.js），将 375 个�
 > L14: Keep Claude Code, Codex, Cursor and your other tools exactly as they are. Point their base URL at Pusula and every 
 > L22: |375 providers|157 free tier or no key|20 routing strategies|16 factors|37 CLIs and agents|MCP server with 110 tool
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ferhat-Yasinoglu/pusula 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 17 --> 22
+    line [18, 21]
+```
+
+2026-12-14 18 → 2026-12-15 21（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `205c955b2064` · [字段定义](../../DATASET.md)*

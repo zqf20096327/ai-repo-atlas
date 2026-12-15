@@ -41,6 +41,18 @@
 > L8: 把任意 OpenAI 兼容中转站变成 **DeepSeek Harness 的原生模型入口**。
 > L78: 同样形状的网关（one-api 的新版本、自建 fork）只要控制面是这一套就能用；差得远的话，换掉 `lib/gateways/` 这一层即可，上层不用动。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pscly/cn-api 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 7 --> 12
+    line [8, 11]
+```
+
+2026-12-14 8 → 2026-12-15 11（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b52c87216365` · [字段定义](../../DATASET.md)*

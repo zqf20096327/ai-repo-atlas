@@ -43,12 +43,12 @@ Polyaxon 旗下的 hypertune 是一个执行超参数优化的 Python 库，服�
 ```mermaid
 xychart-beta
     title "polyaxon/hypertune 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-15 63 → 2026-12-14 63（+0）
+2026-11-16 63 → 2026-12-15 63（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "davisidarta/topometry 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "davisidarta/topometry 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 108 --> 111
-    line [109, 110]
+    line [109, 110, 110]
 ```
 
-2026-11-15 109 → 2026-12-14 110（+1）
+2026-11-16 109 → 2026-12-15 110（+1）
 
 
 ---

@@ -44,12 +44,12 @@ Machine Learning My Way (MLMW) 是 trics.me 网站的源码仓库，内容为概
 ```mermaid
 xychart-beta
     title "epogrebnyak/mlmw 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-15 12 → 2026-12-14 12（+0）
+2026-11-16 12 → 2026-12-15 12（+0）
 
 
 ---

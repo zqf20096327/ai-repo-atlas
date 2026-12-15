@@ -44,12 +44,12 @@ OpenAI 官方发布的 Cursor 插件：捆绑公开的 OpenAI Docs MCP server �
 ```mermaid
 xychart-beta
     title "openai/openai-developers-for-cursor 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-15 13 → 2026-12-14 13（+0）
+2026-11-16 13 → 2026-12-15 14（+1）
 
 
 ---

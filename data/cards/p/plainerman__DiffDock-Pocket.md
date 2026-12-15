@@ -44,13 +44,13 @@ DiffDock-Pocket 是在口袋（pocket）级别运行的全原子分子对接模�
 
 ```mermaid
 xychart-beta
-    title "plainerman/DiffDock-Pocket 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-07", "2026-12-14"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47, 47]
+    title "plainerman/DiffDock-Pocket 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
+    y-axis "stars" 45 --> 48
+    line [46, 47, 47]
 ```
 
-2026-11-15 45 → 2026-12-14 47（+2）
+2026-11-16 46 → 2026-12-15 47（+1）
 
 
 ---

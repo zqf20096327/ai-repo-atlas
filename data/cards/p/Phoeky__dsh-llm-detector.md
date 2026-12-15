@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，通过让被测模型凭第一反应写约 
 ```mermaid
 xychart-beta
     title "Phoeky/dsh-llm-detector 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-13", "2026-12-15"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-14 3（+0）
+2026-12-13 3 → 2026-12-15 3（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "moment-timeseries-foundation-model/TimeSeriesGym 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-28", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-15"]
     y-axis "stars" 53 --> 56
     line [54, 55, 55]
 ```
 
-2026-11-15 54 → 2026-12-14 55（+1）
+2026-11-16 54 → 2026-12-15 55（+1）
 
 
 ---

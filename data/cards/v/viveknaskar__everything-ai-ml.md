@@ -2,9 +2,9 @@
 
 ⭐ 527 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**AI/ML 学习资源策展清单：33 专题 314 条链接**
+**AI/ML 学习资源策展清单（314 条，33 类），附交互式网站**
 
-面向 AI/ML 学习者的资源聚合仓库：按 33 个专题（含 25 个子专题）组织 314 条学习资源，覆盖生成式 AI、Agentic AI、RAG、微调、MLOps、AI 安全、课程、书籍、研究论文、面试准备等。资源本体托管在 Next.js 静态站点（GitHub Pages 与 Cloudflare Workers 部署），README 由 resources.ts 自动生成；仓库为 MIT 许可，声明仅用于教育目的，链接内容版权归原所有者。
+面向 AI/ML 学习者的资源聚合仓库：按 33 个主题、25 个子类组织 314 条学习资源，覆盖生成式 AI、RAG、微调、Agentic AI、MLOps、安全、课程、书籍、论文、认证与社区等；其中标注 NEW 的资源 86 条、GitHub 仓库 54 个。资源本体托管在网站，README 生成与静态部署由 resources.ts、Next.js 与 GitHub Actions 自动化，并提供交互式 cheatsheet。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 33 个专题共 314 条资源，其中 86 条标记为 NEW
-- 覆盖 Agentic AI（43 条）、Prompt Engineering、MLOps 等主题
-- resources.ts 自动生成 README 并驱动 Next.js 静态站点
-- 提供在线交互式 cheatsheet
+- 33 个主题 / 25 个子类共 314 条资源，86 条标注 NEW
+- 主题覆盖生成式 AI、Agentic AI、RAG、微调、MLOps 与安全
+- resources.ts 自动生成 README，Next.js 静态构建部署至 GitHub Pages 与 Cloudflare Workers
+- 提供 Live Site 与交互式 cheatsheet 浏览
 
 ## 适用场景
 
-- 系统学习生成式 AI、RAG、微调时查找资料入口
-- 准备 AI/ML 岗位面试时浏览练习题与准备材料
-- 跟踪 Agentic AI 与 MLOps 方向的新资源
+- 系统学习生成式 AI、RAG、微调等方向的入门与进阶资料
+- 准备 AI/ML 岗位面试时查找练习题与准备资料
+- 按主题浏览 AI/ML 课程、书籍、论文与认证清单
+- 查找 n8n 工作流自动化与 MLOps 相关学习内容
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L13:  A curated collection of learning resources for Generative AI, Machine Learning, Agentic AI, and related topics.
-> L34: |Resources|314|
-> L80: Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploy
+> L1: Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps
+> L30: |Resources|314|
+> L36: Every resource lives on the website. Pick a topic to jump to it.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "viveknaskar/everything-ai-ml 星数(近 9 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12", "2026-12-14"]
-    y-axis "stars" 497 --> 528
-    line [499, 500, 501, 500, 510, 521, 524, 525, 526]
+    title "viveknaskar/everything-ai-ml 星数(近 10 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 497 --> 529
+    line [499, 500, 501, 500, 510, 521, 524, 525, 526, 527]
 ```
 
-2026-11-15 499 → 2026-12-14 526（+27）
+2026-11-16 499 → 2026-12-15 527（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `37f4c0681d95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `c0daa97c7072` · [字段定义](../../DATASET.md)*

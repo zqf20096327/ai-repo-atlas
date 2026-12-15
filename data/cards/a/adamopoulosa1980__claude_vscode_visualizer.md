@@ -46,12 +46,12 @@ VS Code 扩展，读取 Claude Code 写入本地的会话日志（~/.claude/proj
 ```mermaid
 xychart-beta
     title "adamopoulosa1980/claude_vscode_visualizer 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-13", "2026-12-15"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-14 3（+0）
+2026-12-13 3 → 2026-12-15 3（+0）
 
 
 ---

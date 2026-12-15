@@ -41,6 +41,18 @@
 > L9: When running Bedrock agents, you're flying blind. AWS Cost Explorer has a 24–48 hour lag. CloudWatch has live data, 
 > L62: Bedrock writes a JSON record to `/aws/bedrock/model-invocations` in CloudWatch for every model call. Each record co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OmarCodes022/bedrock-lens 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-14 50 → 2026-12-15 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1ea2a5450771` · [字段定义](../../DATASET.md)*

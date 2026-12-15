@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nathandev0/Tinder_Automation_Bot 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 83 --> 86
-    line [85, 84, 84]
+    title "nathandev0/Tinder_Automation_Bot 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 83 --> 85
+    line [84, 84]
 ```
 
-2026-11-15 85 → 2026-12-14 84（-1）
+2026-11-16 84 → 2026-12-15 84（+0）
 
 
 ---

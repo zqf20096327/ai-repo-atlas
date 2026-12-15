@@ -41,6 +41,18 @@
 > L11:  MCP Streamable HTTP + OAuth 2.0
 > L40: DroidPod runs the MCP server on the phone itself. You can leave the phone on Wi-Fi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HyunSeob/droidpod 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 0 --> 213
+    line [17, 196]
+```
+
+2026-12-14 17 → 2026-12-15 196（+179）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0c36b05dbfc0` · [字段定义](../../DATASET.md)*

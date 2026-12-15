@@ -45,12 +45,12 @@ The-Swarm-Corporation 发布的 8 周（24 学时）课程，教授使用 Swarms
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/Enterprise-Grade-Agents-Course 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-15 23 → 2026-12-14 23（+0）
+2026-11-16 23 → 2026-12-15 23（+0）
 
 
 ---

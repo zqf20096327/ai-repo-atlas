@@ -1,10 +1,10 @@
 # b-editor/beutl
 
-⭐ 1,256 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 组织维护
+⭐ 1,256 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护 · 中文 README
 
-**人机共用时间轴的开源动态图形与视频合成软件**
+**人机共编辑同一时间线的开源视频合成软件**
 
-Beutl 是面向 Windows/macOS/Linux 的开源视频编辑与合成软件，以时间轴分层编辑为核心，配合节点图、关键帧与缓动曲线、SKSL/GLSL 着色器与 C# 脚本、音频效果与可视化器、Vulkan GPU 渲染与 MP4/MOV/MKV/WebM 导出。AI 方面：内置 Agent 标签页可让 AI agent 在当前项目中构建剪辑，产物以普通图层、关键帧和效果落在时间轴上，与人工编辑共享撤销历史；也可通过 MCP server 将 beutl-agent 注册到外部客户端，并通过 Skills 提供捆绑技能。支持扩展商店与基于 Git 的项目版本控制。
+面向 Windows/macOS/Linux 的免费开源视频编辑与合成软件，提供时间线分层、节点图、关键帧缓动、内置效果与 SKSL/GLSL 着色器、C# 脚本、音频混音与可视化器、Vulkan GPU 渲染导出等。AI 部分为可接管时间线的 Agent：其产出以普通图层/关键帧/效果落盘，与人工编辑共享撤销历史，并支持在设置中启用 MCP server 注册 beutl-agent 供外部客户端调用；另提供扩展商店与基于 Git 的项目版本管理。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Beutl 是面向 Windows/macOS/Linux 的开源视频编辑与合成软件，以�
 
 ## 能力要点
 
-- AI agent 与人工编辑共用同一时间轴与撤销历史
-- 通过 MCP server 与外部 AI 客户端集成，提供捆绑 Skills
-- 节点图、关键帧/缓动、SKSL/GLSL 着色器与 C# 脚本
-- Vulkan GPU 渲染（macOS 经 MoltenVK，无 GPU 时软件回退）
+- AI Agent 编辑以普通图层落盘，与人工编辑共享撤销历史
+- 支持 MCP server 与 beutl-agent 注册，外部客户端可发现内置技能
+- 节点图、关键帧缓动、着色器（SKSL/GLSL）与 C# 脚本扩展效果
+- Vulkan GPU 渲染（macOS 用 MoltenVK，无 GPU 时软件回退）
 
 ## 适用场景
 
-- 制作动态图形和文字动画视频
-- 让 AI agent 搭好剪辑骨架后人工继续精修
-- 通过扩展商店添加效果、编解码器和 UI
-- 用 Git 跟踪剪辑历史并创建实验分支
+- 制作动态图形与文字动画并多格式导出
+- 让 AI Agent 搭建剪辑初稿后人工继续打磨
+- 通过扩展商店添加效果、编解码器与界面组件
+- 用 Git 追踪剪辑历史并回滚实验性分支
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ Beutl 是面向 Windows/macOS/Linux 的开源视频编辑与合成软件，以�
 ```mermaid
 xychart-beta
     title "b-editor/beutl 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
     y-axis "stars" 1253 --> 1257
     line [1254, 1255, 1256, 1256]
 ```
 
-2026-12-10 1,254 → 2026-12-14 1,256（+2）
+2026-12-10 1,254 → 2026-12-15 1,256（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `696b5f5b4ac4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `cb1fa2ec3373` · [字段定义](../../DATASET.md)*

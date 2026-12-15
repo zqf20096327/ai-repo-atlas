@@ -46,13 +46,13 @@ Triptych OS (Agent OS) 的开源集成与治理入口：为已有 agent/框架�
 
 ```mermaid
 xychart-beta
-    title "Agoragentic/agoragentic-integrations 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-05", "2026-12-14"]
-    y-axis "stars" 43 --> 49
-    line [44, 45, 46, 48, 48]
+    title "Agoragentic/agoragentic-integrations 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-15"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 48, 48]
 ```
 
-2026-11-15 44 → 2026-12-14 48（+4）
+2026-11-16 45 → 2026-12-15 48（+3）
 
 
 ---

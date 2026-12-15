@@ -41,6 +41,18 @@
 > L13: any PR fast, shows only the few findings that matter, each with `file:line` evidence, and posts nothing
 > L54: - **Few, verified findings** — each check runs in parallel; a second agent re-checks every finding
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1Zain/sukkal 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-14 3 → 2026-12-15 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `035c4e0c5bbe` · [字段定义](../../DATASET.md)*

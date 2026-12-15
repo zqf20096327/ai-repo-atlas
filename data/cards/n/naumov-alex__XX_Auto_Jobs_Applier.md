@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "naumov-alex/XX_Auto_Jobs_Applier 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "naumov-alex/XX_Auto_Jobs_Applier 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-15 10 → 2026-12-14 11（+1）
+2026-11-16 11 → 2026-12-15 11（+0）
 
 
 ---

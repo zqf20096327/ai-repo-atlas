@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sayomiyori/qwen4-35b-a3b-lab 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-15"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-13 3 → 2026-12-14 3（+0）
+2026-12-13 3 → 2026-12-15 5（+2）
 
 
 ---

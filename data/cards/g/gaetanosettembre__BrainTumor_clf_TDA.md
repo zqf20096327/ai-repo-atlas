@@ -40,6 +40,18 @@
 > L3: This repository is the official code for the paper "Enhanced MRI Brain Tumor Detection and Classification via Topolo
 > L45:  python src/workflow_ML.py # topological ROI extraction + Tucker decomposition + classification
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gaetanosettembre/BrainTumor_clf_TDA 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-14 13 → 2026-12-15 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `2f6f878244a6` · [字段定义](../../DATASET.md)*

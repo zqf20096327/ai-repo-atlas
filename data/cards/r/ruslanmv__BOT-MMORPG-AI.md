@@ -2,9 +2,9 @@
 
 ⭐ 328 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
 
-**录制玩家操作并模仿学习的 MMORPG/RPG 自动挂机机器人**
+**观看并学习你的操作、自动代玩 MMORPG/RPG 的 AI 助手**
 
-用 PyTorch 实现的游戏自动化机器人：先录制玩家 10-15 分钟的屏幕与键鼠/手柄输入，训练 CNN+LSTM 等视觉模型，之后模型读取屏幕画面自主输出操作，代替玩家完成跑图、刷怪、拾取等重复任务。主推 Genshin Impact，另列 New World、WoW、FFXIV 等 6 个游戏配置。提供 Windows 安装包与源码安装两种途径，含 Eel 图形化启动器（可配 Gemini API key）；支持 4 种动作空间（9-73 动作）与多档输入分辨率，NVIDIA GPU 可加速训练，CPU 亦可运行（2-4 小时）。
+以模仿学习为核心的游戏自动化工具：先录制玩家 10–15 分钟的真实操作，用 PyTorch 在录制数据上训练视觉模型（EfficientNet-LSTM、MobileNetV3、ResNet18-LSTM 等多种架构），运行时由模型实时读取屏幕画面并输出键盘/手柄动作，完成挂机刷资源、自动导航与战斗。面向玩家提供 Windows .exe 与图形化 Launcher（采集/训练/运行一键操作），开发者可从源码安装；仅支持 Windows 10/11，GPU 可缩短训练时间（30-60 分钟 vs 2-4 小时）。Launcher 需配置 Google Gemini API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 录制-训练-托管三步流程，从玩家实际操作学习
-- 基于计算机视觉的路径识别与导航（EfficientNet-LSTM 等多种架构）
-- 键盘+手柄支持，最大 73 动作的 MMORPG 动作空间
-- 提供无需命令行的图形化启动器（Eel）
+- 录制玩家操作→训练→AI 自主代玩的完整流水线
+- 多种神经网络架构与 9/29/48/73 动作空间配置，含手柄动作
+- 图形化 Launcher 一键采集、训练、运行，卡住自动脱离
+- 支持多档输入分辨率（480x270 至 1280x720）
 
 ## 适用场景
 
-- 挂机自动刷资源、跑图和战斗，离开时持续运行
-- 按自己的玩法路线录制几遍后让 AI 模仿操作
-- 在不同 MMORPG 间切换动作空间与分辨率配置
+- 挂机时自动刷资源与升级
+- 录制自己的路线让 AI 复现自动导航
+- 在原神等支持游戏中自动战斗与下副本
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L20: **BOT-MMORPG-AI** is your personal gaming assistant that uses artificial intelligence to play your favorite MMORPG 
-> L50: - 🎯 **Learns From You**: Records YOUR gameplay and mimics YOUR style
+> L34: Unlike simple macro bots that just repeat actions, this AI **actually learns** how to play by watching you! It uses
 > L232: This trains the neural network on your gameplay. Time depends on your hardware:
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ruslanmv/BOT-MMORPG-AI 星数(近 10 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15"]
     y-axis "stars" 322 --> 331
-    line [323, 324, 323, 324, 325, 326, 327, 328, 330, 329]
+    line [324, 323, 324, 325, 326, 327, 328, 330, 329, 328]
 ```
 
-2026-11-15 323 → 2026-12-14 329（+6）
+2026-11-16 324 → 2026-12-15 328（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `a51c20030a75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e03651ec5b4f` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "shlomsh/hermes-travel-skills 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    title "shlomsh/hermes-travel-skills 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-15 11 → 2026-12-14 13（+2）
+2026-11-16 13 → 2026-12-15 13（+0）
 
 
 ---

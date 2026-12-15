@@ -41,6 +41,18 @@
 > L11: Agent harness is repo-level infrastructure that makes AI coding agents reliable. Instead of relying on individual s
 > L13: The skill follows the "verify-first" principle: it primarily checks consistency, secondarily creates missing artefa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/agent-harness-skill 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `75b34a5a5d76` · [字段定义](../../DATASET.md)*

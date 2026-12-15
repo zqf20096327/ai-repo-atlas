@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tugcantopaloglu/openclaw-dashboard 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-12", "2026-12-14"]
+    title "tugcantopaloglu/openclaw-dashboard 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
     y-axis "stars" 702 --> 705
-    line [704, 703, 704, 704]
+    line [703, 704, 704]
 ```
 
-2026-11-15 704 → 2026-12-14 704（+0）
+2026-11-16 703 → 2026-12-15 704（+1）
 
 
 ---

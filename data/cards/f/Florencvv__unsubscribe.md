@@ -40,6 +40,18 @@
 > L13: ## The bill, line by line
 > L117: ## Install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Florencvv/unsubscribe 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-14 8 → 2026-12-15 10（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `4418de69d1ff` · [字段定义](../../DATASET.md)*

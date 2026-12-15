@@ -2,9 +2,9 @@
 
 ⭐ 14,773 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/genspark-ai/genoffice) · [官网](https://genoffice.ai/) · 组织维护 · 中文 README
 
-**开源 AI 办公套件：本地编辑 Office 文件并内置 AI agent**
+**开源 AI 办公套件：本地编辑真实 Office 文档并内置 AI 代理**
 
-GenOffice 是面向 macOS/Windows/Linux 的开源办公套件，包含文档、表格、幻灯片、PDF、Markdown、HTML 六个编辑器，可直接打开并保存原生 .docx/.xlsx/.pptx，支持 ODF 与旧版格式的导入（保存统一为 OOXML）。AI 部分以旁挂面板形式存在：读取文件、以修订/diff 形式落笔、可一键回滚，支持对选区或单元格范围对模型隐藏；提供 genoffice CLI 与 agent skill，供编码 agent 在本地创建与编辑 Office 文件；模型调用通过自带 API key 或 Genspark 登录完成。
+GenOffice 是跨 macOS/Windows/Linux 的开源办公套件，包含文档、表格、幻灯片、PDF、HTML、Markdown 等七个应用，以原生 .docx/.xlsx/.pptx 格式打开与保存，仅重写被编辑的字节。内置 AI 代理以修订与 diff 形式提交改动，支持一键回滚和隐藏敏感选区；PDF 转换、Markdown 导出等在本地完成，仅 AI 调用离开本机。随附 genoffice CLI 与 agent skill，供编码代理在本机直接创建和编辑 Office 文件，API 密钥由用户自备。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ GenOffice 是面向 macOS/Windows/Linux 的开源办公套件，包含文档、�
 
 ## 能力要点
 
-- 打开并按字节保留保存原生 .docx/.xlsx/.pptx，兼容 ODF/旧版 Office/Hancom 格式导入
-- AI 编辑以修订与 diff 呈现，支持快照回滚与选区对模型隐藏
-- PDF→Word/Excel/PowerPoint 转换在本机完成
-- genoffice CLI 与 agent skill 供 Claude Code、Codex、Cursor 等调用
+- 打开并保存原生 .docx/.xlsx/.pptx，未编辑部分逐字节保留
+- AI 编辑以修订/diff 呈现，支持快照回滚与选区对模型隐藏
+- genoffice CLI 与 skill 供 Claude Code、Codex、Cursor 等代理调用
+- 本地 SQLite 全文索引支持跨文件搜索与带出处提问
 
 ## 适用场景
 
-- 在本地用 AI 批量生成或改写 Word/Excel/PPT 文件
-- 对 PDF 做原位文字编辑并转换为可编辑文档
-- 用编码 agent 直接读写本机 Office 文件
+- 在本地编辑和生成 Word/Excel/PowerPoint 文件
+- 通过命令行或编码代理批量创建、转换 Office 文档
+- 从一句话提示生成完整幻灯片并继续手工编辑
+- 对本地文档库做全文搜索并带出处提问
 
 ## 场景标签
 
-`AI 写作` `文档解析` · 领域:内容生成
+`AI 助手` `文档解析` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L29: GenOffice is a free, open-source alternative to Microsoft Office for macOS,
 > L31: files, edits PDF, Markdown and HTML, and puts an AI agent next to every
-> L60: - **Your keys or none.** Sign in with Genspark and skip keys, or bring your own
+> L64: - **Scriptable and agent-ready.** The app ships a `genoffice` command line and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "genspark-ai/genoffice 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 12171 --> 14885
-    line [12397, 12456, 12507, 12597, 12650, 12696, 12741, 12773, 12833, 12952, 12996, 13039, 13082, 13138, 13200, 13261, 13303, 13349, 13376, 13411, 13459, 13808, 14272, 14502, 14659]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 12225 --> 15004
+    line [12456, 12507, 12597, 12650, 12696, 12741, 12773, 12833, 12952, 12996, 13039, 13082, 13138, 13200, 13261, 13303, 13349, 13376, 13411, 13459, 13808, 14272, 14502, 14659, 14773]
 ```
 
-2026-11-15 12,397 → 2026-12-14 14,659（+2,262）
+2026-11-16 12,456 → 2026-12-15 14,773（+2,317）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `8fa502d76cd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `b765b8220dc7` · [字段定义](../../DATASET.md)*

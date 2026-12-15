@@ -42,6 +42,18 @@
 > L21: - **With the model you choose.** Connect a free Bytgon API account in one click, use your own API key, or run local
 > L116: 1. **A free Bytgon API account, in one click.** Bytgon API (https://api.bytgon.com) is a separate service run by t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Bytgon/bytgon 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-14 4 → 2026-12-15 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `3b5d10e42968` · [字段定义](../../DATASET.md)*

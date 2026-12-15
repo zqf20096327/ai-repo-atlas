@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huermi/dsh-deepseek-web-adapter 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    title "huermi/dsh-deepseek-web-adapter 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-14", "2026-12-15"]
     y-axis "stars" 20 --> 25
-    line [21, 23, 24]
+    line [21, 23, 24, 24]
 ```
 
-2026-11-15 21 → 2026-12-14 24（+3）
+2026-11-16 21 → 2026-12-15 24（+3）
 
 
 ---

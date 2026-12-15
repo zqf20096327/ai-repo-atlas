@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 19 --> 28
-    line [20, 25, 27]
+    title "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 19 --> 29
+    line [20, 25, 27, 28]
 ```
 
-2026-12-12 20 → 2026-12-14 27（+7）
+2026-12-12 20 → 2026-12-15 28（+8）
 
 
 ---

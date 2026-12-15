@@ -48,13 +48,13 @@ QuietWriter 是一个运行于本地、无需账号的图书与长文写作桌�
 
 ```mermaid
 xychart-beta
-    title "gen-x-coder/QuietWriter 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "gen-x-coder/QuietWriter 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-15 14 → 2026-12-14 15（+1）
+2026-11-16 15 → 2026-12-15 15（+0）
 
 
 ---

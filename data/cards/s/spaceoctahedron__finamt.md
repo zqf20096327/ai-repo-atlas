@@ -41,6 +41,18 @@
 > L26: finamt turns a pile of receipts and invoices into organized, tax-ready books, **fully offline**. You upload documen
 > L31: - **4-agent pipeline**: specialised agents for metadata, counterparty, amounts and line items. Short, focused promp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spaceoctahedron/finamt 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 13 --> 40
+    line [15, 38]
+```
+
+2026-12-14 15 → 2026-12-15 38（+23）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `7ce9eec3818d` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Atomic Games 使用的实时策略游戏《Space Battles 2: Resource Collectors�
 ```mermaid
 xychart-beta
     title "atomicobject/space-battle-2 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-15 24 → 2026-12-14 24（+0）
+2026-11-16 24 → 2026-12-15 24（+0）
 
 
 ---

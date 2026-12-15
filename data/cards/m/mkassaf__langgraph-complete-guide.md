@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mkassaf/langgraph-complete-guide 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 39 --> 46
-    line [40, 43, 44, 45, 45]
+    title "mkassaf/langgraph-complete-guide 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-26", "2026-12-10", "2026-12-15"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45, 45]
 ```
 
-2026-11-15 40 → 2026-12-14 45（+5）
+2026-11-16 43 → 2026-12-15 45（+2）
 
 
 ---

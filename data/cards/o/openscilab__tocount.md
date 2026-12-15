@@ -46,12 +46,12 @@ Python 库 ToCount，用规则与机器学习两类方法估算文本的 token �
 ```mermaid
 xychart-beta
     title "openscilab/tocount 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-15 23 → 2026-12-14 23（+0）
+2026-11-16 23 → 2026-12-15 24（+1）
 
 
 ---

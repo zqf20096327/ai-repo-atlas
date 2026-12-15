@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jtgsystems/The-Ultimate-Bat-File 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    title "jtgsystems/The-Ultimate-Bat-File 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-14", "2026-12-15"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-11-15 14 → 2026-12-14 16（+2）
+2026-11-16 14 → 2026-12-15 16（+2）
 
 
 ---

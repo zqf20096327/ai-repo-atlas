@@ -4,7 +4,7 @@
 
 **给研究者复现 π₀ 机器人基础模型架构的 PyTorch 实现**
 
-Physical Intelligence 提出的机器人基础模型 π₀ 的 PyTorch 架构实现：以 Transfusion 为基础，采用 flow matching 生成策略、参数分离的 Joint Attention（源自 mmDIT），并构建在预训练视觉语言模型 PaliGemma 2B 之上。提供 π0 模型类与 EFPO 在线学习封装，需使用者自行提供训练环境。通过 pip 安装，README 主要内容为安装、用法示例与大量相关论文引用。
+对 Physical Intelligence 提出的 π₀ 机器人基础模型架构的 PyTorch 实现。按作者说明，该架构可概括为简化版 Transfusion，采用 flow matching 生成策略、参数分离（mmDIT 的 Joint Attention），并构建在预训练视觉语言模型 PaliGemma 2B 之上。安装方式为 pip，使用示例展示模型实例化流程；提供 EFPO 包装类以接入自定义环境做在线学习。仓库以引用文献列表收尾，注明官方仓库已开源。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Physical Intelligence 提出的机器人基础模型 π₀ 的 PyTorch 架构实
 
 ## 能力要点
 
-- π₀ 架构的 PyTorch 实现：flow matching 策略生成 + 参数分离 Joint Attention
-- 构建在预训练视觉语言模型 PaliGemma 2B 之上
-- 提供 EFPO 类封装以支持在线学习
-- pip install pi-zero-pytorch 一行安装
+- π₀ 架构的 PyTorch 实现，基于 PaliGemma 2B 预训练视觉语言模型
+- 采用 flow matching 进行策略生成，参数分离与 Joint Attention
+- 提供 EFPO 类接入自定义环境做在线学习
+- pip install pi-zero-pytorch 即可安装
 
 ## 适用场景
 
-- 复现或研究 π₀ 机器人基础模型架构
-- 在自己的机器人环境中做策略模型训练
-- 基于 flow matching / VLA 思路做研究实验
+- 复现并研究 π₀ 机器人基础模型的架构
+- 在自己的机器人环境中用 EFPO 做在线策略学习
+- 在此基础上开展 flow matching / flow policy 相关实验
 
 ## 场景标签
 
-`多模态` `模型训练` · 领域:感知与多模态
+ · 领域:机器人学习/深度学习研究
 
 ## 证据(README 行号)
 
 > L5: Implementation of π₀ the robotic foundation model architecture proposed by Physical Intelligence
 > L7: Summary of this work would be that it is a simplified Transfusion (Zhou et al.) with influence from Stable Diffusion
-> L28: $ pip install pi-zero-pytorch
+> L40: To do online learning, just wrap the model with the `EFPO` class
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lucidrains/pi-zero-pytorch 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-12-10", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-10", "2026-12-15"]
     y-axis "stars" 587 --> 591
     line [590, 588, 589, 589]
 ```
 
-2026-11-15 590 → 2026-12-14 589（-1）
+2026-11-16 590 → 2026-12-15 589（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ca15b60c0c30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `620acb5bd7ff` · [字段定义](../../DATASET.md)*

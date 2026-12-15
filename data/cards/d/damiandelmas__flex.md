@@ -46,12 +46,12 @@ flex 将 Claude Code/Codex 会话历史、文件夹、GitHub/Reddit/HN/arXiv 等
 ```mermaid
 xychart-beta
     title "damiandelmas/flex 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-15 19 → 2026-12-14 20（+1）
+2026-11-16 19 → 2026-12-15 20（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Terax（原作者 Crynta）的简体中文汉化版本，基于 Tauri 2 + Rust +
 
 ```mermaid
 xychart-beta
-    title "JackalEthen/terax-ai-cn 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "JackalEthen/terax-ai-cn 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-15 16 → 2026-12-14 18（+2）
+2026-11-16 17 → 2026-12-15 18（+1）
 
 
 ---

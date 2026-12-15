@@ -41,6 +41,18 @@ TypeScript 编写的 WebGPU 工具箱，用于风格化 3D 网页游戏，设计
 > L5: A WebGPU toolbox for stylized 3D web games, designed so that an AI coding agent can build a game with it and check i
 > L9: ## Why "AI-native"
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LSP-Game-Studio/dream-engine 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 low · 依据 README sha `4c1211f1d87b` · [字段定义](../../DATASET.md)*

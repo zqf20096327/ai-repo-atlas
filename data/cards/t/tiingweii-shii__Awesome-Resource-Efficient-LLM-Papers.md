@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
     y-axis "stars" 166 --> 169
     line [167, 168, 168]
 ```
 
-2026-11-15 167 → 2026-12-14 168（+1）
+2026-11-16 167 → 2026-12-15 168（+1）
 
 
 ---

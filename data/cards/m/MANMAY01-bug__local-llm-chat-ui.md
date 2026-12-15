@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MANMAY01-bug/local-llm-chat-ui 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "MANMAY01-bug/local-llm-chat-ui 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 222 --> 225
-    line [223, 224]
+    line [223, 224, 224]
 ```
 
-2026-12-13 223 → 2026-12-14 224（+1）
+2026-12-13 223 → 2026-12-15 224（+1）
 
 
 ---

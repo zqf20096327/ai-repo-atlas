@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Seddik-Turki/minions 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    title "Seddik-Turki/minions 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-12 5 → 2026-12-14 7（+2）
+2026-12-12 5 → 2026-12-15 7（+2）
 
 
 ---

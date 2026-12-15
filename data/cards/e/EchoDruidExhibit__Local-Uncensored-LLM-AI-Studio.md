@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 61 --> 64
-    line [63, 62]
+    line [63, 62, 62]
 ```
 
-2026-12-13 63 → 2026-12-14 62（-1）
+2026-12-13 63 → 2026-12-15 62（-1）
 
 
 ---

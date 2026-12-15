@@ -45,12 +45,12 @@ Kotlin 多平台库，从标记 @Serializable 的 Kotlin 类（基于 kotlinx.se
 ```mermaid
 xychart-beta
     title "xemantic/xemantic-ai-tool-schema 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-09", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-15 52 → 2026-12-14 53（+1）
+2026-11-16 52 → 2026-12-15 53（+1）
 
 
 ---

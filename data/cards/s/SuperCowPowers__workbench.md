@@ -45,12 +45,12 @@ SuperCowPowers 团队维护的 Python 框架，在 AWS Glue、Athena、Feature S
 ```mermaid
 xychart-beta
     title "SuperCowPowers/workbench 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 54 --> 58
+    line [57, 55]
 ```
 
-2026-11-15 57 → 2026-12-14 57（+0）
+2026-11-16 57 → 2026-12-15 55（-2）
 
 
 ---

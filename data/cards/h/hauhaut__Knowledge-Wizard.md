@@ -42,6 +42,18 @@ Chrome/Firefox 侧栏扩展，用户可跨打开的标签页、PDF、表格和�
 > L82: **Workspace → Local only** keeps model requests on your computer or network and blocks hosted fallbacks.
 > L95: Knowledge Wizard is free to use, modify and share for personal and other noncommercial purposes. For commercial use
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hauhaut/Knowledge-Wizard 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-14 7 → 2026-12-15 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `62cdebb0e7a9` · [字段定义](../../DATASET.md)*

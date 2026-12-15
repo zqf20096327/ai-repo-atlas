@@ -45,12 +45,12 @@ Python 包，集中管理多家 LLM 提供商（OpenAI、Anthropic、Google、Co
 ```mermaid
 xychart-beta
     title "yamanahlawat/llm-registry 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-15 18 → 2026-12-14 18（+0）
+2026-11-16 18 → 2026-12-15 18（+0）
 
 
 ---

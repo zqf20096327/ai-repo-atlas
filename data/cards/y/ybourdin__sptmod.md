@@ -45,12 +45,12 @@ DAFx 2025 论文《Empirical Results for Adjusting Truncated Backpropagation Thr
 ```mermaid
 xychart-beta
     title "ybourdin/sptmod 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-15 14 → 2026-12-14 14（+0）
+2026-11-16 14 → 2026-12-15 14（+0）
 
 
 ---

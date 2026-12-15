@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Beliavsky/Fortran-code-on-GitHub 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-03", "2026-12-14"]
+    title "Beliavsky/Fortran-code-on-GitHub 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
     y-axis "stars" 389 --> 392
-    line [390, 391, 390, 390]
+    line [391, 390, 390]
 ```
 
-2026-11-15 390 → 2026-12-14 390（+0）
+2026-11-16 391 → 2026-12-15 390（-1）
 
 
 ---

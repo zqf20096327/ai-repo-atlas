@@ -41,6 +41,18 @@ Python 编写的终端防御安全监控台，读取 Cowrie 蜜罐的本地 JSON
 > L11: - Offline rule-based analyst and optional local Ollama-assisted summaries.
 > L71: Only aggregate statistics are passed to the local model. The model is advisory, does not execute commands, and does
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sreehariworks8471-star/ShadowTrace 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `f83cd1c04fd9` · [字段定义](../../DATASET.md)*

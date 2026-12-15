@@ -42,6 +42,18 @@
 > L25: - **Score per person.** Each event gets a 0–10 score for _you_, built from four rubric parts: your topic fit, the e
 > L84: |AI|Claude Haiku 5.5 with structured outputs for extraction and scoring. Sonnet 5.5 is an escalation for weak criti
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fanispapaspyrou/lineup 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `bbcb30204da9` · [字段定义](../../DATASET.md)*

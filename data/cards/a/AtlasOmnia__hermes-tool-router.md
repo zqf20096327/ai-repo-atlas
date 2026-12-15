@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AtlasOmnia/hermes-tool-router 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 144 --> 147
-    line [145, 146, 146]
+    title "AtlasOmnia/hermes-tool-router 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 145 --> 151
+    line [146, 150]
 ```
 
-2026-11-15 145 → 2026-12-14 146（+1）
+2026-11-16 146 → 2026-12-15 150（+4）
 
 
 ---

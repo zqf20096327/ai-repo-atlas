@@ -46,12 +46,12 @@ Model Context Protocol 服务器，把 Cyberbro 威胁分析平台的观测对�
 ```mermaid
 xychart-beta
     title "stanfrbd/mcp-cyberbro 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-15 19 → 2026-12-14 19（+0）
+2026-11-16 19 → 2026-12-15 19（+0）
 
 
 ---

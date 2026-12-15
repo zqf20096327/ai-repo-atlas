@@ -41,6 +41,18 @@
 > L19:  - Keras like Sequential API for building models.
 > L57: Gradients come from each layer's hand-written ``backward`` (``manual``, the default) or from a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jefkine/zeta-learn 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-14 40 → 2026-12-15 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `fec26bdaf674` · [字段定义](../../DATASET.md)*

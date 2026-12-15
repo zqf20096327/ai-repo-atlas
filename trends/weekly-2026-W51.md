@@ -1,7 +1,7 @@
 # 周趋势 2026-W51
 
 > 数据窗口:最近 2 天快照(星数序列累积中,窗口将逐日放大至 90 天)。
-> A 层卡片 53700 张,其中 593 张带涨星数据。
+> A 层卡片 53909 张,其中 593 张带涨星数据。
 
 ## 涨星 Top 20
 
@@ -9,7 +9,7 @@
 |---|---|---|---|
 | [morluto/rea](https://github.com/morluto/rea) | 498,597 | +25,460 | 让编码 agent 逆向分析应用与二进制并重建功能的工具集 |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 127,187 | +3,065 | 全本地语音工作室：克隆、配音、转写与有声书制作 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 98,029 | +2,787 | dsh 的免费模型 provider 插件：免 Key 使用多渠道模型 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 98,029 | +2,787 | 为 dsh 提供免登录免费模型车道的 provider 插件 |
 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | — | +2,054 | 基于 Claude Code 的本地求职申请框架：评估岗位、定制简历、写求职信 |
 | [storytold/artcraft](https://github.com/storytold/artcraft) | 43,647 | +1,822 | 面向艺术家与电影人的 AI 图像视频创作 IDE |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,829 | +1,794 | Anthropic 官方维护的 Claude Code 插件市场目录 |
@@ -23,25 +23,25 @@
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,505 | +650 | AI Agent 独立审计 CLI：模拟业务场景检验 agent 是否越权 |
 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83,195 | +634 | 从零实现 AI 工程的免费开源课程（542 课、20 阶段） |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 121,649 | +610 | 管理工作中 AI agent 团队的开源编排服务器 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 109,766 | +571 | 把想法、计划或代码库变成可交互图表的 Agent Skill |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 160,671 | +566 | 把代码库转成可查询知识图谱的开发者工具，供 AI 编码助手复用上下文 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 109,766 | +571 | 把想法、计划或代码库转成交互式图表与单页解答的 Agent Skill |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 160,671 | +566 | 给 AI 编码助手把代码库映射成可查询知识图谱的技能 |
 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 84,457 | +511 | 在任意 AI Agent 工具中运行，把文档或主题生成原生可编辑 PPTX |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,081 | +487 | 给创作者和开发者：按主题关键词一键生成高清短视频 |
 
 ## 场景标签分布(Top 12)
 
-- `编码 Agent` ×4114
-- `教程课程` ×3707
-- `AI 助手` ×3129
-- `多智能体` ×3081
-- `Agent 框架` ×2796
-- `模型评测` ×2777
-- `RAG` ×2515
-- `科研工具` ×2431
-- `聊天机器人` ×2367
-- `精选清单` ×2144
-- `Agent 记忆` ×2068
-- `图像生成` ×2021
+- `编码 Agent` ×4138
+- `教程课程` ×3721
+- `AI 助手` ×3150
+- `多智能体` ×3090
+- `Agent 框架` ×2803
+- `模型评测` ×2788
+- `RAG` ×2536
+- `科研工具` ×2435
+- `聊天机器人` ×2372
+- `精选清单` ×2149
+- `Agent 记忆` ×2073
+- `图像生成` ×2030
 
 ## 维护健康分布
 
@@ -50,4 +50,4 @@
 - `maintenance` ×35
 
 ---
-*由流水线自动生成于 2026-12-14。*
+*由流水线自动生成于 2026-12-15。*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 3 --> 58
-    line [7, 24, 46, 54]
+    line [7, 24, 46, 54, 54]
 ```
 
-2026-12-10 7 → 2026-12-14 54（+47）
+2026-12-10 7 → 2026-12-15 54（+47）
 
 
 ---

@@ -41,6 +41,18 @@
 > L10: ### 🔍 开卡与用卡干货：数据工程与自动化开发者的 6 个实战控费门道
 > L34: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-14 7 → 2026-12-15 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `50d2f370ee72` · [字段定义](../../DATASET.md)*

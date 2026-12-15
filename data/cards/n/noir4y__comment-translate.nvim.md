@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noir4y/comment-translate.nvim 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
+    title "noir4y/comment-translate.nvim 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    line [21, 20]
 ```
 
-2026-11-15 20 → 2026-12-14 21（+1）
+2026-11-16 21 → 2026-12-15 20（-1）
 
 
 ---

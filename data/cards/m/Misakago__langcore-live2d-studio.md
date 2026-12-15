@@ -2,9 +2,9 @@
 
 ⭐ 3,133 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
-**浏览器中的开源 Live2D 工作台：一张设定图拆层做会动的角色**
+**浏览器里的 Live2D 工作室：设定图拆层、面捕驱动虚拟形象**
 
-自研零 SDK WebGL2 2.5D 引擎的 Live2D 工作台，运行于桌面与移动端浏览器：角色由一张设定图经 Nano Banana 3 拆成 47 个图层，WebGL2 负责网格变形与 Physics3 物理摆动，MediaPipe 在本地追踪 ARKit 52 项面部信号驱动转头眨眼口型。支持全息卡/闪卡导出、Windows 透明桌宠浮窗、5 种界面语言、GitHub 仓库即插即用的角色与插件包体系，并内置可复用的 Agent Skill。源代码 AGPL-3.0，角色素材 CC BY-NC-ND 4.0，另有计划中的闭源商业引擎。
+零 SDK 的 WebGL2 Live2D 工作室：从一张设定图拆出 47 个图层，自研引擎实现贝塞尔曲面变形、Physics3 多段摆锤物理与二次元渲染约定；MediaPipe 本地追踪 ARKit 52 面部信号，隐私模式默认隐藏摄像头画面。桌面端与移动端 UI 支持 5 种语言切换，附带桌宠透明浮窗、全息卡/SAR 闪卡导出、去中心化 GitHub 扩展包体系，以及供 AI Coding Agent 读取的 nb3-live2d-studio Skill。源代码采用 AGPL-3.0，角色素材为 CC BY-NC-ND 4.0。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- Nano Banana 3 从设定图拆出 47 层部件并完成绑定
-- 零 SDK 自研 WebGL2 引擎（FFD 变形、前向运动学、Physics3 物理摆锤）
-- 纯本地 MediaPipe ARKit 52 面捕与隐私点云模式
-- Agent Skill 支持任意设定图端到端复现为 Web Live2D Studio
+- 零 SDK 自研 WebGL2 2.5D 引擎，不依赖闭源 Cubism SDK
+- Nano Banana 3 从设定图拆出 47 层角色部件
+- 纯本地 MediaPipe Face Landmarker 面捕（ARKit 52）+ 隐私点云模式
+- 内置 Agent Skill，AI Coding Agent 可按 6 阶段复现角色工作台
 
 ## 适用场景
 
-- 从一张角色设定图制作可在浏览器中面捕驱动的 Live2D 角色
-- 给虚拟主播或桌宠接入本地隐私面捕与口型同步
-- 通过 GitHub 仓库链接分享自制的角色包与插件
-- 用 AI Coding Agent 按内置 Skill 复刻整套制作流程
+- 把一张角色设定图端到端做成可交互的 Web Live2D 形象
+- 浏览器内做面部捕捉驱动的虚拟形象直播/演示
+- 通过 GitHub 扩展包链接分享自定义 Live2D 角色与插件
 
 ## 场景标签
 
- · 领域:虚拟形象/图形工具
+`人脸识别` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L128: 语核酱的 47 个图层由 Nano Banana 3 从一张设定图拆出。WebGL2 负责网格变形，MediaPipe 在本地追踪 52 项面部信号。
-> L145: - **零 SDK 自研 WebGL2 2.5D 引擎**（`src/engine/`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Neck → Head
-> L147: - **纯本地隐私面捕**（`src/engine/faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 
+> L138: 语核酱的 47 个图层由 Nano Banana 3 从一张设定图拆出。WebGL2 负责网格变形，MediaPipe 在本地追踪 52 项面部信号。
+> L155: - **零 SDK 自研 WebGL2 2.5D 引擎**（`src/engine/`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Neck → Head
+> L164: 本仓库内置了一套完整封装、经过实战验证的 **Agent Skill**：`.agents/skills/nb3-live2d-studio/SKILL.md`。任何支持 Skill 的 AI Coding Agent（如 An
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Misakago/langcore-live2d-studio 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 437 --> 3192
-    line [666, 2092, 2719, 2963]
+    title "Misakago/langcore-live2d-studio 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 420 --> 3379
+    line [666, 2092, 2719, 2963, 3133]
 ```
 
-2026-12-10 666 → 2026-12-14 2,963（+2,297）
+2026-12-10 666 → 2026-12-15 3,133（+2,467）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `ce6f1a5cbdfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e9f202db35f0` · [字段定义](../../DATASET.md)*

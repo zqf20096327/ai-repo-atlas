@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "emlearn/emlearn-micropython 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 168 --> 171
-    line [169, 170, 170]
+    title "emlearn/emlearn-micropython 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 169 --> 171
+    line [170, 170]
 ```
 
-2026-11-15 169 → 2026-12-14 170（+1）
+2026-11-16 170 → 2026-12-15 170（+0）
 
 
 ---

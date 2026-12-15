@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openclaw-easy/openclaw-easy-desktop 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-12-02", "2026-12-14"]
-    y-axis "stars" 21 --> 30
-    line [22, 27, 28, 29, 29]
+    title "openclaw-easy/openclaw-easy-desktop 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-27", "2026-12-02", "2026-12-15"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29, 29]
 ```
 
-2026-11-15 22 → 2026-12-14 29（+7）
+2026-11-16 27 → 2026-12-15 29（+2）
 
 
 ---

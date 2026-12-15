@@ -41,6 +41,18 @@
 > L6: It runs Qwen4-35B-A3B on an 8 GB Mac by streaming experts from the SSD. The model files take up 36.81 GB on disk.
 > L71: Standard chat can send searches to Bing and open public HTTPS pages automatically. Local file actions require appro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ferdinandobons/pockettitan 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 19
+    line [4, 18]
+```
+
+2026-12-14 4 → 2026-12-15 18（+14）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3cb745863226` · [字段定义](../../DATASET.md)*

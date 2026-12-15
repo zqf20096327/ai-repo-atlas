@@ -46,12 +46,12 @@ ClawCode 是 Claude Code 的插件（非独立运行时），在会话生命周�
 ```mermaid
 xychart-beta
     title "crisandrews/ClawCode 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-15 64 → 2026-12-14 64（+0）
+2026-11-16 64 → 2026-12-15 64（+0）
 
 
 ---

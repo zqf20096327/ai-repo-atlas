@@ -2,9 +2,9 @@
 
 ⭐ 65,060 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
 
-**统一调用 100+ LLM API 的开源 AI 网关与 Python SDK**
+**为团队提供统一接口调用 100+ LLM 的开源 AI 网关**
 
-以 OpenAI 格式提供对 100+ LLM 供应商的统一调用接口，可用作 Python SDK 直接集成，也可部署为代理服务器形式的集中式网关。功能覆盖虚拟密钥、费用追踪、负载均衡、护栏、管理面板、自动路由、A2A Agent 调用与 MCP 工具桥接。支持 Docker 等部署方式，另有企业版分层。基于 Rust core 与 Python SDK 实现，自称 P95 延迟 8ms（1k RPS 基准）。
+LiteLLM 是一个开源 AI 网关，以统一接口调用 100+ LLM 提供商，支持 OpenAI 格式或原生格式请求。提供两种使用方式：Python SDK 直接集成，或部署 AI Gateway（Proxy Server）作为团队集中服务。内置虚拟密钥、费用追踪、guardrails、负载均衡与管理后台；支持 /chat/completions、/responses、/embeddings、/images、/audio、/batches、/rerank、/a2a、/messages 等端点，并可作为 MCP 网关连接 MCP 服务器。核心为 Rust 实现，附 Python SDK。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 以 OpenAI 格式统一调用 100+ LLM 供应商
-- 提供 Python SDK 与可自托管的代理服务器（AI Gateway）两种使用形态
-- 内置虚拟密钥、费用追踪、护栏、负载均衡与管理面板
-- 支持 MCP 网关与 A2A Agent 协议调用
+- 统一 API 调用 100+ LLM 提供商，OpenAI 格式兼容可切换提供商无需重写代码
+- AI Gateway 提供 virtual keys、费用追踪、guardrails、负载均衡与管理后台
+- 支持 MCP 网关、A2A Agent 调用与 Auto Routing 自动选模型
+- 另提供独立 litellm-core 分发包（无可选 extras/CLI/仪表盘）
 
 ## 适用场景
 
-- 为团队部署集中式 LLM 网关并统一管理密钥与费用
-- 在不改代码的情况下切换不同 LLM 供应商
-- 通过网关将 MCP 服务器工具接入任意模型
-- 为多个模型请求配置自动路由与负载均衡
+- 团队统一管理多 LLM 提供商的接入与费用
+- 用 OpenAI SDK 代码在不改写的情况下切换模型提供商
+- 通过网关给 Cursor IDE 等工具接入 MCP 工具
+- 在任意模型上运行 Claude Code、Codex 等 agent CLI
 
 ## 场景标签
 
@@ -45,22 +45,22 @@
 
 ## 证据(README 行号)
 
-> L40: LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI
-> L42: Use it as a **Python SDK** for direct library integration, or deploy the **AI Gateway (Proxy Server)** as a central
-> L103: ### AI Gateway (Proxy Server)
+> L43: LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI
+> L45: Use it as a **Python SDK** for direct library integration, or deploy the **AI Gateway (Proxy Server)** as a central
+> L56: - **Production-ready gateway** — virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BerriAI/litellm 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 63134 --> 65182
-    line [63304, 63361, 63438, 63500, 63556, 63622, 63671, 63712, 63779, 63910, 63972, 64039, 64081, 64126, 64213, 64324, 64425, 64504, 64545, 64617, 64695, 64876, 64946, 64983, 65012]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 63192 --> 65229
+    line [63361, 63438, 63500, 63556, 63622, 63671, 63712, 63779, 63910, 63972, 64039, 64081, 64126, 64213, 64324, 64425, 64504, 64545, 64617, 64695, 64876, 64946, 64983, 65012, 65060]
 ```
 
-2026-11-15 63,304 → 2026-12-14 65,012（+1,708）
+2026-11-16 63,361 → 2026-12-15 65,060（+1,699）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `a79f1301ab34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `aa3a5e83445a` · [字段定义](../../DATASET.md)*

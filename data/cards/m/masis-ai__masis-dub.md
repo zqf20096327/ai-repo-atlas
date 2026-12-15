@@ -41,6 +41,18 @@
 > L23: 4. **Translates** every line with Claude, OpenAI or a local model (Ollama, LM Studio), sized to fit the time the or
 > L28: 6. **Mixes** the new voices over the clean background and writes a video. The dub is the first audio track and the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "masis-ai/masis-dub 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 8 --> 21
+    line [9, 20]
+```
+
+2026-12-14 9 → 2026-12-15 20（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c8acddfd71d2` · [字段定义](../../DATASET.md)*

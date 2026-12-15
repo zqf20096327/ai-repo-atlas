@@ -42,6 +42,18 @@
 > L25: ### 内置 AI 助手
 > L15: 扫描你选定的项目根目录，读取 `package.json`、`requirements.txt`、`pyproject.toml`、`Cargo.toml`、`go.mod`、`pom.xml`、`docker-compose.y
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MaxDisplayName/dsh-my-projects 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f6ad8b330c0a` · [字段定义](../../DATASET.md)*

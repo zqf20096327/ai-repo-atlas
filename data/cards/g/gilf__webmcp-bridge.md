@@ -40,6 +40,18 @@
 
 > L5: A zero-dependency TypeScript ESM library for safely registering and executing browser **WebMCP** (`document.modelCon
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gilf/webmcp-bridge 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `352d6af756d2` · [字段定义](../../DATASET.md)*

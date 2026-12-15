@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RayYoh/Awesome-Robot-Learning 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-05", "2026-12-14"]
-    y-axis "stars" 207 --> 211
-    line [208, 209, 210, 210]
+    title "RayYoh/Awesome-Robot-Learning 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-15"]
+    y-axis "stars" 208 --> 211
+    line [209, 210, 210]
 ```
 
-2026-11-15 208 → 2026-12-14 210（+2）
+2026-11-16 209 → 2026-12-15 210（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Explorium 提供的远程 MCP 服务器，通过单一 URL 与浏览器 OAuth �
 
 ```mermaid
 xychart-beta
-    title "explorium-ai/vibeprospecting-mcp 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-14"]
-    y-axis "stars" 293 --> 298
-    line [294, 295, 296, 297, 297]
+    title "explorium-ai/vibeprospecting-mcp 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-02", "2026-12-15"]
+    y-axis "stars" 294 --> 298
+    line [295, 296, 297, 297]
 ```
 
-2026-11-15 294 → 2026-12-14 297（+3）
+2026-11-16 295 → 2026-12-15 297（+2）
 
 
 ---

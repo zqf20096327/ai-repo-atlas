@@ -2,9 +2,9 @@
 
 ⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**Kubernetes/云原生/Agentic AI 参考资料策展档案，面向工程师**
+**面向工程师的 Kubernetes 与云原生/AI 资源精选档案**
 
-始于 2018 年的云原生参考资料清单，收录 21,862+ 链接、193 个专题页面，覆盖 Kubernetes、GitOps、DevSecOps、公有云等类别。采用双版本结构：V1 全量档案与 V2 AI 策展门户（AI 评分、去重、成熟度徽章）。策展流水线基于 Python 3.11 与 Google Gemini，通过 GitHub Actions 定时运行，执行链接健康检查、许可证监控与来源发现。
+自 2018 年起维护的 Kubernetes、云原生与 Agentic AI 生态资源清单，含 V1 全量档案（18,600+ 链接、162 个分类）与 V2 AI 精选门户（Impact≥3.5 评分、去重、成熟度徽章）双版本，以及视频学习中心。自述采用基于 Google Gemini 与 MCP 的自主编排引擎，通过 GitHub Actions 定时执行链接健康检查、评分分类、许可证监控与死链抢救。仓库以文档与 Python 脚本形式提供，无需安装部署即可查阅。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 21,862+ 链接、193 个专题页的双版本知识档案
-- Python + Google Gemini 的自主策展引擎（评分/分类/健康检查）
-- 许可证变更监控与 vaporware 社区验证过滤
-- 配套 YouTube 技术短视频系列与多语言字幕
+- V1 档案收录 18,600+ 链接、162 个专项分类
+- V2 门户提供 AI 评分（Impact≥3.5）、去重与成熟度徽章
+- 自述使用 Google Gemini 与 MCP 构建自主编目引擎，经 GitHub Actions 定时运行
+- 含许可证转换监控与链接抢救机制
 
 ## 适用场景
 
-- 查找 Kubernetes 及云原生工具的参考资料
-- 了解 Agentic AI 生态与 MCP 相关资源
-- 按类别浏览 AWS/Azure/GCP 云原生实践内容
+- 查找 Kubernetes、GitOps、DevSecOps 等云原生主题的参考资料
+- 按成熟度与影响分快速筛选云原生工具
+- 跟进 Agentic AI 与 MCP 相关的云原生趋势
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
+> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|18,600+ links across 162 specialized ca
 > L83: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "nubenetes/awesome-kubernetes 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-15"]
     y-axis "stars" 674 --> 678
     line [676, 675, 676, 677, 677]
 ```
 
-2026-11-15 676 → 2026-12-14 677（+1）
+2026-11-16 676 → 2026-12-15 677（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `285e7f792868` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `333e11cb29b6` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@ QwenLM 组织托管的 Qwen 博客静态站点仓库，内容为团队研究动�
 
 ```mermaid
 xychart-beta
-    title "QwenLM/qwenlm.github.io 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 106 --> 110
-    line [107, 109, 109]
+    title "QwenLM/qwenlm.github.io 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 108 --> 110
+    line [109, 109]
 ```
 
-2026-11-15 107 → 2026-12-14 109（+2）
+2026-11-16 109 → 2026-12-15 109（+0）
 
 
 ---

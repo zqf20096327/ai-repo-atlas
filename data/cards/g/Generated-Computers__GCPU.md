@@ -45,13 +45,13 @@ GCPU 将推理控制平面与 agent 执行环境放入单个常驻 CUDA graph：
 
 ```mermaid
 xychart-beta
-    title "Generated-Computers/GCPU 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 11 --> 92
-    line [17, 25, 86]
+    title "Generated-Computers/GCPU 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 0 --> 205
+    line [17, 25, 86, 188]
 ```
 
-2026-12-12 17 → 2026-12-14 86（+69）
+2026-12-12 17 → 2026-12-15 188（+171）
 
 
 ---

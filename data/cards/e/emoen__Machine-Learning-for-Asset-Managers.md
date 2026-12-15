@@ -43,13 +43,13 @@ Python 库，逐章实现 Marcos López de Prado《Machine Learning for Asset Ma
 
 ```mermaid
 xychart-beta
-    title "emoen/Machine-Learning-for-Asset-Managers 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-14"]
+    title "emoen/Machine-Learning-for-Asset-Managers 星数(近 7 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-15"]
     y-axis "stars" 678 --> 684
-    line [679, 680, 679, 680, 681, 682, 683, 683]
+    line [680, 679, 680, 681, 682, 683, 683]
 ```
 
-2026-11-15 679 → 2026-12-14 683（+4）
+2026-11-16 680 → 2026-12-15 683（+3）
 
 
 ---

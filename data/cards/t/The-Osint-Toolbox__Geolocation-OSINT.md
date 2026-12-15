@@ -2,9 +2,9 @@
 
 ⭐ 376 · 推送 2026-12-13 · [GitHub](https://github.com/The-Osint-Toolbox/Geolocation-OSINT) · 个人维护
 
-**地理定位 OSINT 资源清单：地图、街景、卫星等工具聚合**
+**面向 OSINT 从业者的地理定位资源链接清单**
 
-面向地理定位（Geolocation）技能练习者（如 @quiztime 挑战参与者）的资源索引，按类别组织：地图与影像资源、英国专门资源、卫星资源、无人机资源。收录的条目涵盖通用地图平台（Google Maps、OpenStreetMap、Yandex Maps 等）、街景与社区影像（Mapillary、KartaView）、照片定位估算工具（GeoSpy、Picarta、Geo-Estimation）、阴影/太阳分析（ShadowFinder、SunCalc）以及卫星影像获取渠道（Copernicus、Google Earth Engine）。条目附一句功能描述与链接，本身不含安装或运行说明。
+按类别组织的地理定位（Geolocation）资源列表，收录地图与影像资源、英国本地化资源、卫星影像资源和无人机影像资源等条目，每条附一句功能描述。清单本身不含安装或运行步骤，定位为参考目录；使用者需自行访问各资源站点。条目覆盖街道级影像、图像地理定位推测工具、阴影计算、电网参照转换、历史航拍对比等用途，面向参与地理定位挑战或开源情报调查的用户。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 地图与影像、英国专门、卫星、无人机四类资源分区组织
-- 收录基于 AI 的照片定位工具条目（GeoSpy、Picarta、GeoInfer、Geo-Estimation）
-- 包含 Bellingcat 开源调查工具（OSM 搜索、ShadowFinder、网格生成器）
-- 覆盖街景、卫星影像、太阳阴影、邮政编码等多类定位线索来源
+- 收录地图与影像、卫星、无人机等多类地理定位资源链接
+- 包含多种基于 AI 的照片地理定位推测工具条目（GeoInfer、Geospy、Picarta 等）
+- 设英国专项资源区（邮编、测绘、行政区划数据）
 
 ## 适用场景
 
-- 参加 @quiztime 等地理定位挑战时查找可用工具
-- 为照片定位线索检索街景与社区影像平台
-- 查找特定区域（如英国邮编、伊朗地图）的专门资源
-- 获取免费开放的卫星影像数据源
+- 参与 @quiztime 地理定位挑战时查找影像与地图工具
+- 开源情报调查中定位照片拍摄地点
+- 查找卫星影像与历史航拍数据源
 
 ## 场景标签
 
@@ -38,24 +36,22 @@
 
 ## 证据(README 行号)
 
+> L1: # Geolocation-OSINT
 > L3:  If you like your Geolocation challenges, @quiztime, try some of the below resources. You may also need Image search
 > L7:  Maps & Image Resources
-> L156:  UK Specific Resources
-> L173:  Satellite Resources
-> L200:  Drone Resources
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "The-Osint-Toolbox/Geolocation-OSINT 星数(近 13 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    title "The-Osint-Toolbox/Geolocation-OSINT 星数(近 12 点)"
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
     y-axis "stars" 364 --> 377
-    line [368, 367, 366, 365, 367, 368, 369, 371, 372, 373, 375, 376, 376]
+    line [367, 366, 365, 367, 368, 369, 371, 372, 373, 375, 376, 376]
 ```
 
-2026-11-15 368 → 2026-12-14 376（+8）
+2026-11-16 367 → 2026-12-15 376（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `93b188a5e760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `dcc06ef57887` · [字段定义](../../DATASET.md)*

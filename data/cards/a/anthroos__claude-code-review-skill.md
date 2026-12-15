@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anthroos/claude-code-review-skill 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-15 46 → 2026-12-14 46（+0）
+2026-11-16 46 → 2026-12-15 47（+1）
 
 
 ---

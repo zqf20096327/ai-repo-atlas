@@ -40,6 +40,18 @@
 > L3: Custom nodes for taking generated meshes to a 3D print slicer.
 > L13: `workflows/pixal3d-direct3d-ultratex.json` takes one image to a textured, watertight mesh: background removal -> Cr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bentay85/ComfyUI-3DPrintNodes 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-14 3 → 2026-12-15 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `befff4c04131` · [字段定义](../../DATASET.md)*

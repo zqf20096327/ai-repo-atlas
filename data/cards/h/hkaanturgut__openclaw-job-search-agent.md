@@ -41,6 +41,18 @@
 > L16: 2. 📊 **Scores** each job against your resume — only 80+/100 qualify
 > L42: |AI Agent|OpenClaw|Self-hosted agent framework|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hkaanturgut/openclaw-job-search-agent 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-14 18 → 2026-12-15 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `92e3fd8259d7` · [字段定义](../../DATASET.md)*

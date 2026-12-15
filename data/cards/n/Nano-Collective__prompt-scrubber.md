@@ -45,12 +45,12 @@ prompt-scrub 在提示词离开本机前检测并替换邮箱、密钥、路径�
 ```mermaid
 xychart-beta
     title "Nano-Collective/prompt-scrubber 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-15 26 → 2026-12-14 26（+0）
+2026-11-16 26 → 2026-12-15 26（+0）
 
 
 ---

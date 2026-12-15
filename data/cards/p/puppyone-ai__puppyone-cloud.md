@@ -2,9 +2,9 @@
 
 ⭐ 1,301 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/puppyone-ai/puppyone-cloud) · [官网](https://www.puppyone.ai) · 组织维护
 
-**托管 agent 项目为 Git 仓库的团队云基础设施**
+**给团队和 AI agent 的云端项目托管：以 Git 仓库形式保持在线**
 
-puppyone 的云端基础设施，把项目作为真实 Git 仓库托管，使团队与 agent 可通过 Web 应用、Git、MCP、CLI 或 REST API 访问，所有写入经同一版本引擎发布到 PostgreSQL 与 S3，可回滚。提供组织、角色、邀请与审计日志，并支持在云中运行 agent 的托管工作区（Early Access）。本仓库包含 API、Web 应用、版本引擎与数据库迁移，可用 Docker 自托管；本地 Docker 栈默认含账户与文件读写，上传管线、导入源、MCP 与 agent 运行需额外的后端进程。
+puppyone 的云端基础设施仓库，包含 API（Python 3.12/FastAPI）、Next.js Web 应用、版本引擎与数据库迁移。将项目以真实 Git 仓库托管，人和 agent 通过 Web、Git、MCP、CLI 或 REST API 访问；所有入口经同一 Access 与版本引擎发布，写入 PostgreSQL 与 S3，支持审计、回滚与按连接粒度的凭证管理。Docker Compose 自托管栈目前不含 MCP、文件上传与 agent 运行等需额外 worker 的功能，托管 agent 工作区为 Early Access。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ puppyone 的云端基础设施，把项目作为真实 Git 仓库托管，使团
 
 ## 能力要点
 
-- 每个云项目是标准 Git 仓库，原生 git 客户端即可克隆/推送
-- Web、Git、MCP、CLI、REST 多入口经同一版本引擎发布，历史一致可回滚
-- 每条 MCP/Git/CLI 连接有独立凭据，可暂停或吊销
-- 托管工作区支持合盖后 agent 继续运行（Early Access）
+- 每个云项目是真实 Git 仓库，标准 git 客户端即可克隆/推送
+- Web 编辑、Git 推送与 API 写入经同一版本引擎，保持单一历史
+- MCP、Git、CLI 连接各有独立凭证，可暂停或吊销
+- 支持组织、项目角色、邀请与审计日志
 
 ## 适用场景
 
-- 让团队和 agent 在云端协作同一份项目代码与文件
-- 为每个接入 agent 发放可独立吊销的凭据
-- 自托管一套带审计与回滚的项目托管服务
-- 把 GitHub、Gmail、Google Drive 等来源接入项目
+- 让 agent 与团队成员协作维护持续在线的项目
+- 以 Git 历史追溯并回滚人或 agent 的每次改动
+- 自托管团队项目托管并统一审计各入口访问
 
 ## 场景标签
 
- · 领域:AI 基础设施/项目托管
+ · 领域:开发工具/agent 基础设施
 
 ## 证据(README 行号)
 
-> L6:  Hosts your projects as Git repositories, keeps them online, and controls which people and agents can reach them.
 > L13: puppyone is the folder your agents live in. It runs on your computer and needs no account. Cloud is the optional pa
+> L15: Every cloud project is a real Git repository, so each change is recorded and can be rolled back. People and agents 
 > L17: This repository contains that infrastructure: the API, the Cloud web app, the version engine and the database migra
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "puppyone-ai/puppyone-cloud 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-19", "2026-11-25", "2026-12-14"]
+    title "puppyone-ai/puppyone-cloud 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-14", "2026-12-15"]
     y-axis "stars" 1299 --> 1303
-    line [1300, 1301, 1302, 1301]
+    line [1300, 1301, 1302, 1301, 1301]
 ```
 
-2026-11-15 1,300 → 2026-12-14 1,301（+1）
+2026-11-16 1,300 → 2026-12-15 1,301（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c8a5c94caf98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `2921abd7aa04` · [字段定义](../../DATASET.md)*

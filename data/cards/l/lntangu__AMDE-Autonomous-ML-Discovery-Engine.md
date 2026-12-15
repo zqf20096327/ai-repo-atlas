@@ -41,6 +41,18 @@ AMDE 是一个 Python AutoML 工具包，提供兼容 scikit-learn 接口的表�
 > L11: - Developers evaluating an AutoML API for structured data.
 > L69: The classifier and regressor follow the scikit-learn estimator interface. They provide `fit`, `predict`, and `score
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lntangu/AMDE-Autonomous-ML-Discovery-Engine 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a5c7fd95e443` · [字段定义](../../DATASET.md)*

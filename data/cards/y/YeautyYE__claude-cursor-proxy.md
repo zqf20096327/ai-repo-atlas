@@ -45,13 +45,13 @@ Rust 编写的本地单向代理（默认 127.0.0.1:18765），把 Claude Code �
 
 ```mermaid
 xychart-beta
-    title "YeautyYE/claude-cursor-proxy 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    title "YeautyYE/claude-cursor-proxy 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-15 12 → 2026-12-14 11（-1）
+2026-11-16 11 → 2026-12-15 11（+0）
 
 
 ---

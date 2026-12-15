@@ -40,6 +40,18 @@
 > L123: **3. Lend a model.** Use any server with the OpenAI chat API, such as llama.cpp or
 > L160:  Your files are split into small jobs, shared between devices, checked, and joined into a result. A bad answer or 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zamansheikh/smolflock 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 16
+    line [7, 15]
+```
+
+2026-12-14 7 → 2026-12-15 15（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8a017d76d8fc` · [字段定义](../../DATASET.md)*

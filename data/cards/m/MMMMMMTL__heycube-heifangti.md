@@ -45,12 +45,12 @@ HeyCube（黑方体）是 OpenClaw 的记忆层插件：通过 Pre/Post Hook 在
 ```mermaid
 xychart-beta
     title "MMMMMMTL/heycube-heifangti 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-15 12 → 2026-12-14 12（+0）
+2026-11-16 12 → 2026-12-15 12（+0）
 
 
 ---

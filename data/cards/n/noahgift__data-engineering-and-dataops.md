@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/data-engineering-and-dataops 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-14"]
+    x-axis ["2026-11-25", "2026-12-15"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-25 72 → 2026-12-14 72（+0）
+2026-11-25 72 → 2026-12-15 72（+0）
 
 
 ---

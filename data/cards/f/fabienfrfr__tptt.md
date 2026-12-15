@@ -45,12 +45,12 @@ TPTT 是一个模块化 Python 库，把 Titans 论文中的 Memory as Gate 等�
 ```mermaid
 xychart-beta
     title "fabienfrfr/tptt 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-15 66 → 2026-12-14 66（+0）
+2026-11-16 66 → 2026-12-15 66（+0）
 
 
 ---

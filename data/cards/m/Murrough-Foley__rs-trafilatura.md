@@ -44,13 +44,13 @@ trafilatura 的 Rust 移植，从网页 HTML 中去除样板、导航与广告�
 
 ```mermaid
 xychart-beta
-    title "Murrough-Foley/rs-trafilatura 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 69 --> 74
-    line [70, 71, 72, 73, 73]
+    title "Murrough-Foley/rs-trafilatura 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-27", "2026-12-10", "2026-12-15"]
+    y-axis "stars" 70 --> 74
+    line [71, 72, 73, 73]
 ```
 
-2026-11-15 70 → 2026-12-14 73（+3）
+2026-11-16 71 → 2026-12-15 73（+2）
 
 
 ---

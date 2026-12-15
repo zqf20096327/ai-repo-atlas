@@ -47,12 +47,12 @@ wmshare 是开放平台 winmale.com 的官方 Python SDK，提供 36 个数据�
 ```mermaid
 xychart-beta
     title "open-winmale/wmshare 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    x-axis ["2026-12-12", "2026-12-15"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-12 46 → 2026-12-14 46（+0）
+2026-12-12 46 → 2026-12-15 46（+0）
 
 
 ---

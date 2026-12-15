@@ -42,12 +42,12 @@ Harrison Kinsley 与 Daniel Kukiela 所著《Neural Networks From Scratch》一�
 ```mermaid
 xychart-beta
     title "JohnMachado11/Neural-Networks-from-Scratch-in-Python 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-26", "2026-11-28", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-15"]
     y-axis "stars" 52 --> 56
     line [53, 54, 55, 55]
 ```
 
-2026-11-15 53 → 2026-12-14 55（+2）
+2026-11-16 53 → 2026-12-15 55（+2）
 
 
 ---

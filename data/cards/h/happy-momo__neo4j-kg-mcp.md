@@ -41,6 +41,18 @@
 > L5:  No internal LLM. No API keys. Your agent is the extraction engine.
 > L22: performs entity-relationship extraction in a conversational chunk loop, while the server handles the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "happy-momo/neo4j-kg-mcp 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-14 3 → 2026-12-15 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `99425e1ee4da` · [字段定义](../../DATASET.md)*

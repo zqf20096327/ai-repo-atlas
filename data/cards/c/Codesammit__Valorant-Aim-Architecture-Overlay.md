@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Codesammit/Valorant-Aim-Architecture-Overlay 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-15 54 → 2026-12-14 55（+1）
+2026-11-16 54 → 2026-12-15 56（+2）
 
 
 ---

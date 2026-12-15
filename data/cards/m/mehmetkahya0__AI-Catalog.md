@@ -2,9 +2,9 @@
 
 ⭐ 507 · HTML · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**面向普通用户的 500+ AI 工具在线目录清单**
+**面向工具发现者的 500+ AI 工具分类目录清单**
 
-一个 awesome 类型的策展清单仓库：收录 500+ AI 工具、平台与资源，按 40+ 类别组织（创意生成、助手与聊天、LLM、内容写作、开发工具、教育等），每条带 Free/Paid/Freemium 等标签，并提供可搜索、可筛选的 GitHub Pages 在线浏览页。条目由维护者自行浏览网络收集，声明更新周期较长；接受社区 PR，支持渠道包括 Discussions、Issues 与邮件。仓库本身不提供代码或安装流程，用途限于目录检索。
+以 awesome-list 形式组织的 AI 工具目录，收录 500+ 条目，按文生图、AI 助手、LLM、内容写作等 40+ 类别分组，每条目带免费/付费/免费增值等标签。提供可搜索、可筛选的在线浏览站点，条目由维护者自行浏览互联网收录，并接受社区 PR 补充。更新频率取决于维护者手动浏览，README 未提供安装与运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 500+ AI 工具，按 40+ 类别组织
-- 条目带 Free/Paid/Freemium/New/Popular 标签图例
-- 提供可搜索、可筛选的在线浏览页面
-- 面向消费者的工具发现清单，非代码项目
+- 500+ 工具按 40+ 类别组织的分类清单
+- 条目带 Free/Paid/Freemium 等图例标签
+- 提供可搜索、可筛选的在线浏览站点
+- 接受社区 PR 与 GitHub Discussions 反馈
 
 ## 适用场景
 
-- 按类别查找某领域的 AI 工具
-- 对比付费/免费/Freemium 的 AI 产品选项
-- 跟踪新收录的 AI 工具条目
+- 按类别查找文生图、写作、LLM 等领域的 AI 工具
+- 用免费/付费标签筛选预算内的工具
+- 浏览在线站点搜索特定用途的 AI 平台
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
-> L220: - **Ollama** 🆓 - Run LLMs locally with ease
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mehmetkahya0/AI-Catalog 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-14"]
-    y-axis "stars" 503 --> 506
-    line [505, 504, 505, 504, 505, 505]
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-15"]
+    y-axis "stars" 503 --> 508
+    line [505, 504, 505, 504, 505, 507]
 ```
 
-2026-11-15 505 → 2026-12-14 505（+0）
+2026-11-16 505 → 2026-12-15 507（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `052dfc435fec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `23e8c88597f6` · [字段定义](../../DATASET.md)*

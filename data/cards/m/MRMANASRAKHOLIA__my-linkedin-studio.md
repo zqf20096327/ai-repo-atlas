@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MRMANASRAKHOLIA/my-linkedin-studio 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 10 --> 22
-    line [11, 14, 19, 21]
+    title "MRMANASRAKHOLIA/my-linkedin-studio 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 23
+    line [11, 14, 19, 21, 22]
 ```
 
-2026-12-10 11 → 2026-12-14 21（+10）
+2026-12-10 11 → 2026-12-15 22（+11）
 
 
 ---

@@ -42,6 +42,18 @@
 > L19: - **A capable phone agent**: describe a goal and it breaks it into steps, calls tools, and reads the screen to conf
 > L23: - **Local models**: download a model to your phone and run it offline; when you need a stronger model, configure Op
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Joker-x-dev/DeftHand 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-14 3 → 2026-12-15 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `98c0eaaf24af` · [字段定义](../../DATASET.md)*

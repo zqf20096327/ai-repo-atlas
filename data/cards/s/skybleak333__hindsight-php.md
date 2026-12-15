@@ -40,6 +40,18 @@
 > L7: A PHP client for Hindsight, the open-source memory server for AI agents, and long-term memory for Laravel AI SDK age
 > L22: - **Memory that waits out an outage.** With `->queue()`, the middleware and the Laravel retain tools hand writes to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skybleak333/hindsight-php 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-14 3 → 2026-12-15 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `12c83ef91195` · [字段定义](../../DATASET.md)*

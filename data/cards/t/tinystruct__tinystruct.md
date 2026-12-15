@@ -2,9 +2,9 @@
 
 ⭐ 369 · Java · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
 
-**面向 Web 与 CLI 的轻量 Java 应用框架，支持 AI 集成**
+**Java 开发者的 AI 集成与插件化应用框架**
 
-tinystruct 是一个 Java 应用开发框架，统一 CLI 与 Web 两种运行方式：通过 bin/dispatcher 命令启动应用，无需编写 main() 方法；内置轻量 HTTP 服务器（集成 Netty/Tomcat 生命周期），提供基于 @Action 注解的路由机制。面向使用 Java 的开发者，可通过 archetype 或一键脚本创建基础、web、mcp、workflow、agent 等类型的项目。运行要求 JDK 17+ 与 Maven；框架以 Maven 依赖形式引入，也可打包为独立命令行 jar。
+面向 Java 17+ 的模块化应用框架，支持 Web 与 CLI 双模式开发，内置 HTTP 服务器、注解路由（@Action）、无需 main() 方法的启动方式。通过 archetype 脚手架或一条 curl 脚本可快速创建 basic/web/mcp/workflow/agent 等类型的项目，定位为 AI 集成与插件化架构的开发底座。安装方式包括 Maven 依赖引入或打包为独立 jar 运行。框架本体是通用应用框架，AI 相关内容体现为面向 AI 集成的设计目标与 agent/mcp 项目模板。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ tinystruct 是一个 Java 应用开发框架，统一 CLI 与 Web 两种运行�
 
 ## 能力要点
 
-- CLI 与 Web 统一设计，通过 dispatcher 命令直接启动应用
-- 内置轻量 HTTP 服务器，无需单独容器
-- 基于 @Action 注解的路由机制
-- 一键脚本可创建 basic/web/mcp/workflow/agent 类型项目
+- CLI 与 Web 统一设计，同一代码库支持两种运行形态
+- 内置轻量 HTTP 服务器，无需外部容器
+- @Action 注解路由，无 XML/YAML 配置
+- archetype 一条命令创建 basic/web/mcp/workflow/agent 项目
 
 ## 适用场景
 
-- 用 Java 构建 CLI 与 Web 一体化的应用
-- 创建基于 agent/mcp 模板的项目
-- 以独立 jar 形式运行命令行工具
+- 用 Java 构建同时支持命令行和 Web 的应用
+- 搭建 AI agent 或 MCP 相关的 Java 项目
+- 需要轻量级、少配置的 Java Web 服务框架
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ tinystruct 是一个 Java 应用开发框架，统一 CLI 与 Web 两种运行�
 ```mermaid
 xychart-beta
     title "tinystruct/tinystruct 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15"]
     y-axis "stars" 364 --> 370
     line [365, 366, 365, 366, 367, 368, 369, 369]
 ```
 
-2026-11-15 365 → 2026-12-14 369（+4）
+2026-11-16 365 → 2026-12-15 369（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `556b654a215b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `a8b5f783da80` · [字段定义](../../DATASET.md)*

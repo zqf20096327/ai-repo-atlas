@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChengTang1205/signal-brief 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-13", "2026-12-15"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
 ```
 
-2026-12-13 4 → 2026-12-14 4（+0）
+2026-12-13 4 → 2026-12-15 7（+3）
 
 
 ---

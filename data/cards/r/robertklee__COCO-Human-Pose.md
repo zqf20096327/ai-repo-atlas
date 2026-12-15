@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "robertklee/COCO-Human-Pose 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 49]
+    title "robertklee/COCO-Human-Pose 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-11-15 50 → 2026-12-14 49（-1）
+2026-11-16 49 → 2026-12-15 49（+0）
 
 
 ---

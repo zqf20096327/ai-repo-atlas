@@ -42,6 +42,18 @@
 > L19: Connect over stdio MCP, hardened Streamable HTTP + OpenAPI 3.1.0 REST, OpenAI/Anthropic function adapters, cross-ag
 > L7:  MCP 31 Tools 8 Resources 6 Prompts
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "grayslawson/exile-mcp 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `217178b6e5d7` · [字段定义](../../DATASET.md)*

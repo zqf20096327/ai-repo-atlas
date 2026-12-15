@@ -44,13 +44,13 @@ Flipper Zero 桌面应用 qFlipper 的非官方分支：在上游固件管理与
 
 ```mermaid
 xychart-beta
-    title "DUNKINKKD/lotei-qflipper 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-12", "2026-12-14"]
+    title "DUNKINKKD/lotei-qflipper 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 67 --> 70
-    line [68, 69, 68]
+    line [68, 69, 68, 68]
 ```
 
-2026-11-15 68 → 2026-12-14 68（+0）
+2026-11-16 68 → 2026-12-15 68（+0）
 
 
 ---

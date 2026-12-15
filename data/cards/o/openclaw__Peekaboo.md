@@ -2,15 +2,15 @@
 
 ⭐ 5,610 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](http://www.peekaboo.boo) · 个人维护
 
-**给 AI agent 提供屏幕截图与 macOS UI 自动化工具的 CLI/MCP 服务器**
+**macOS 屏幕捕获与 UI 自动化 CLI/MCP 服务器，供 AI 代理调用**
 
-macOS 上的 CLI 与菜单栏应用，提供屏幕截图、辅助功能（accessibility）检查与原生 UI 自动化能力，核心流程为观察屏幕、从结构化 UI 映射中选择元素、执行点击/输入等操作。内置 agent 可将观察与操作工具组合为自然语言多步任务（需配置模型 provider），并可通过内置 MCP 服务器把同一套工具暴露给 Codex、Claude Code、Cursor 等 MCP 客户端。要求 macOS 15+，屏幕截图需屏幕录制权限，UI 控制需辅助功能权限。
+Peekaboo 提供 macOS 屏幕截图、辅助功能检查与原生 UI 自动化的 CLI 与菜单栏应用，支持观察屏幕、选取界面元素并执行点击/输入等操作，可将同一工具集通过 MCP 暴露给客户端，或用内置 agent 以自然语言执行多步骤任务；agent 运行需配置模型提供商。CLI 与应用要求 macOS 15 及以上，可经 Homebrew、npm 或 GitHub Release DMG 安装，源码构建需 Swift 6.2 与 Node.js 22。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ macOS 上的 CLI 与菜单栏应用，提供屏幕截图、辅助功能（access
 
 ## 能力要点
 
-- CLI 与菜单栏应用双形态，提供截图、UI 检查与自动化命令
-- 通过 MCP 服务器将工具集暴露给 Codex、Claude Code、Cursor 等客户端
-- 内置 agent 以自然语言执行多步自动化，需配置模型 provider
-- 支持 hosted、compatible、local 三类模型后端的 provider 配置
+- CLI 支持屏幕捕获、结构化 UI 元素检查与点击/输入/滚动等自动化操作
+- 内置 agent 以自然语言执行多步骤自动化任务，需配置模型提供商
+- 可作为 MCP 服务器接入 Codex、Claude Code、Cursor 等客户端
+- 支持后台语义输入与精确窗口定位（window-id）
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端获得截图与 UI 操作能力
-- 用自然语言指挥 agent 完成『打开 Safari 并搜索』类多步操作
-- 脚本化获取运行中应用的窗口列表与结构化 UI 元素 ID
+- 让 AI 代理截屏并读取应用界面后执行自动化操作
+- 通过命令行批量检查与操控 macOS 应用的窗口、菜单和对话框
+- 把屏幕观察与 UI 操作工具集成到自己的 MCP 客户端工作流中
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ macOS 上的 CLI 与菜单栏应用，提供屏幕截图、辅助功能（access
 ## 证据(README 行号)
 
 > L5: Peekaboo is a macOS CLI and menu-bar app for screen capture, accessibility inspection, and native UI automation. Use
-> L27: See MCP setup to connect it to Codex, Claude Code, Cursor, or another MCP client.
+> L85: Agent runs need a configured model provider. See agent setup for providers and sessions, or MCP setup to expose Pee
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openclaw/Peekaboo 星数(近 22 点)"
-    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 5478 --> 5618
-    line [5489, 5496, 5497, 5503, 5508, 5511, 5521, 5536, 5541, 5555, 5556, 5559, 5561, 5569, 5575, 5576, 5578, 5584, 5594, 5599, 5604, 5607]
+    title "openclaw/Peekaboo 星数(近 23 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 5477 --> 5622
+    line [5489, 5496, 5497, 5503, 5508, 5511, 5521, 5536, 5541, 5555, 5556, 5559, 5561, 5569, 5575, 5576, 5578, 5584, 5594, 5599, 5604, 5607, 5610]
 ```
 
-2026-11-15 5,489 → 2026-12-14 5,607（+118）
+2026-11-16 5,489 → 2026-12-15 5,610（+121）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a70502500ec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `fcc926b6ee79` · [字段定义](../../DATASET.md)*

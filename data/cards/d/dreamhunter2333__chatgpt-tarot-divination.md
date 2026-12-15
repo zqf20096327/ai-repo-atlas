@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dreamhunter2333/chatgpt-tarot-divination 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 1026 --> 1032
-    line [1027, 1028, 1031]
+    title "dreamhunter2333/chatgpt-tarot-divination 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 1026 --> 1035
+    line [1027, 1028, 1031, 1034]
 ```
 
-2026-12-12 1,027 → 2026-12-14 1,031（+4）
+2026-12-12 1,027 → 2026-12-15 1,034（+7）
 
 
 ---

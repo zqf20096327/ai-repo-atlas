@@ -45,12 +45,12 @@ Footnote 读取 SEC EDGAR 上的 10-K 及其 XBRL 数据，从 MD&A、现金流�
 ```mermaid
 xychart-beta
     title "Nadia0502/Footnote-website 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-15 3 → 2026-12-14 3（+0）
+2026-11-16 3 → 2026-12-15 3（+0）
 
 
 ---

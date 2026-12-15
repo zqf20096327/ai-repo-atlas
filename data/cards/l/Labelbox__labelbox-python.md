@@ -46,12 +46,12 @@ Labelbox 官方 Python SDK，通过 API key 连接 Labelbox 平台，支持数�
 ```mermaid
 xychart-beta
     title "Labelbox/labelbox-python 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-29", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
     y-axis "stars" 156 --> 159
     line [157, 158, 158]
 ```
 
-2026-11-15 157 → 2026-12-14 158（+1）
+2026-11-16 157 → 2026-12-15 158（+1）
 
 
 ---

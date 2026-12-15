@@ -1,10 +1,10 @@
 # codewhale-hq/Codewhale
 
-⭐ 41,253 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/codewhale-hq/Codewhale) · [官网](https://codewhale.net/) · 组织维护
+⭐ 41,253 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/codewhale-hq/Codewhale) · [官网](https://codewhale.net/) · 个人维护 · 中文 README
 
-**面向开发者的开源 Rust 终端编码 agent，支持任意模型与多 agent**
+**给开发者的开源 Rust 终端/桌面编码 agent，任意模型可接**
 
-以 Rust 编写的编码 agent，提供终端交互、本地 web 客户端、HTTP Runtime API、ACP 编辑器接入与 headless CI 运行等入口，共享同一引擎。核心机制包括：50+ 内置 provider 与本地运行时接入（默认 DeepSeek，可切 Ollama/vLLM/SGLang）、会话回执与一键回滚/快照恢复、子 agent 与角色化 Fleets、MCP/技能/插件扩展，以及 macOS Seatbelt 与 Linux bubblewrap 的 OS 沙箱命令隔离和五级权限模式。预编译二进制覆盖三大平台，MIT 许可。
+用 Rust 编写的开源编码 agent，提供桌面应用与终端两种形态，共享同一引擎。它支持接入任意模型（50+ 内置 provider 与 OpenAI 兼容端点），可将任务拆给子 agent 与 Fleets，并记录 receipts 供回滚与还原。权限分级（Ask→Full Access）配合 macOS Seatbelt / Linux bubblewrap 的 OS 沙箱限制命令可读路径。提供 exec 无头运行、本地 web 客户端、GitHub PR review、HTTP Runtime API 与 ACP 等多种入口。API key 留在本地，聚合遥测默认开启、可通过配置关闭。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@
 
 ## 能力要点
 
-- 50+ 内置 provider 与本地运行时：Ollama、vLLM、SGLang 及任意 OpenAI 兼容端点
-- 回执与回滚：/receipts 记录变更与调用，/undo、/restore 回退
-- 子 agent、Fleets 与仓库级 workflows 编排
-- OS 沙箱（Seatbelt/bubblewrap）与五级权限模式
+- 50+ 内置 provider 与本地运行时（Ollama/vLLM/SGLang），支持 /model 会话内切换
+- Receipts 记录变更文件、命令、MCP 调用等，/undo 与 /restore 支持回滚
+- OS 沙箱（Seatbelt/bubblewrap）隔离命令执行，屏蔽凭证路径
+- 读 AGENTS.md，可导入 CLAUDE.md/.cursorrules 与 Claude Code 设置
 
 ## 适用场景
 
-- 在终端用本地 Ollama 模型跑代码修改与测试任务
-- 脚本与 CI 中以 headless 模式运行单次编码任务
-- 通过 MCP/插件接入自有工具链并保留审批控制
-- 对 GitHub PR 做咨询性审查
+- 在终端用自选模型（含本地模型）完成修测试、改代码等编码任务
+- 用 codewhale exec 在脚本和 CI 中无头运行单个任务
+- 通过 MCP 服务器、插件与 hooks 扩展 agent 能力
+- 用沙箱权限模式约束 agent 的命令执行与文件编辑
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L64: - **50+ built-in providers and local models:** Anthropic, OpenAI, DeepSeek
-> L105: All entry points share one Rust engine (architecture).
+> L3: **Codewhale is an open-source coding agent, written in Rust, that you can use in a desktop app or in your terminal. 
+> L85: - **50+ built-in providers and local models:** Anthropic, OpenAI, DeepSeek
+> L89:  Ollama, vLLM, or SGLang. Switch models mid-session with `/model`, route
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "codewhale-hq/Codewhale 星数(近 24 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 41170 --> 41258
-    line [41177, 41184, 41188, 41183, 41189, 41195, 41197, 41199, 41209, 41218, 41217, 41219, 41220, 41224, 41217, 41209, 41211, 41216, 41218, 41222, 41232, 41240, 41244, 41251]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 41176 --> 41260
+    line [41184, 41188, 41183, 41189, 41195, 41197, 41199, 41209, 41218, 41217, 41219, 41220, 41224, 41217, 41209, 41211, 41216, 41218, 41222, 41232, 41240, 41244, 41251, 41253]
 ```
 
-2026-11-15 41,177 → 2026-12-14 41,251（+74）
+2026-11-16 41,184 → 2026-12-15 41,253（+69）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `165862d0fe49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `01f4e8694869` · [字段定义](../../DATASET.md)*

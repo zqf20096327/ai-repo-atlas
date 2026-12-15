@@ -44,13 +44,13 @@ AutoGPT 是一个用 Rust 编写的 AI agent 创建与管理框架，面向希�
 
 ```mermaid
 xychart-beta
-    title "wiseaidotdev/autogpt 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "wiseaidotdev/autogpt 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 116 --> 119
-    line [117, 118]
+    line [117, 118, 118]
 ```
 
-2026-11-15 117 → 2026-12-14 118（+1）
+2026-11-16 117 → 2026-12-15 118（+1）
 
 
 ---

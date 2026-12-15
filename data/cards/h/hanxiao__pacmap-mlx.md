@@ -45,12 +45,12 @@ PaCMAP（Pairwise Controlled Manifold Approximation）的纯 MLX 实现，面向
 ```mermaid
 xychart-beta
     title "hanxiao/pacmap-mlx 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-22", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
     y-axis "stars" 19 --> 22
     line [21, 20, 20]
 ```
 
-2026-11-15 21 → 2026-12-14 20（-1）
+2026-11-16 21 → 2026-12-15 20（-1）
 
 
 ---

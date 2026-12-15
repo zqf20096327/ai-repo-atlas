@@ -2,9 +2,9 @@
 
 ⭐ 931 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
 
-**2006 年以来官方 Web Hacking 十大技术研究存档**
+**为安全研究者保存 2006 年以来 web hacking Top 10 研究的存档**
 
-独立的 Web 黑客研究存档，完整保存 2006 年至今 PortSwigger 主办的 Top 10 Web Hacking Techniques 官方提名与获奖记录（1,136 条官方记录），另收录圈外发现的 647 条补充研究与 429 条 AI 收集的候选线索。每年一个 Markdown 文件，提供原文 PDF 快照、失效文章的 Wayback 恢复与英文翻译；工具脚本用 headless Chrome 生成并校验 PDF 存档，网站与离线 clone 均可浏览。AI 收集内容单独存放、不参与官方排名。
+独立维护的 web hacking 研究存档库：收录 2006 年以来 PortSwigger 官方 Top 10 Web Hacking Techniques 的全部提名与获奖条目，外加官方轮次之外补充发现的研究，共 1,783 条记录覆盖 19 个年份集合。以每年一个 Markdown 文件组织，保留 PDF 快照、原文链接、作者署名、英文翻译，并通过 Wayback Machine 恢复失效页面；AI 辅助搜集的条目单独存放、明确标注且不参与排名。可克隆仓库离线检索，另有在线站点。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 保存 2006–2025 共 19 届官方 Top 10 提名与获奖记录，共 1,783 条记录
-- 失效公告页通过 Wayback Machine 恢复并记录来源出处
-- AI 辅助收集的研究单独标注、不列入官方名单
-- capture_pdf.py 提供可复现的 PDF 快照生成与校验工具
+- 1,783 条记录覆盖 19 个年份集合，含官方提名、获奖与利益冲突排除条目
+- 每年一个 Markdown 文件，含排名标注的 Top 10 区块与未排名其他提名
+- PDF 快照由 tools/capture_pdf.py 生成并记录来源元数据
+- AI 辅助搜集的初步条目独立存放于 <year>-ai.md，不与官方名单混合
 
 ## 适用场景
 
-- 按年份检索历年 Web 攻防技术研究与年度十大
-- 在本地 clone 后离线搜索并阅读存档文章
-- 查找某项经典攻击技术的原文、翻译与相关资料
+- 按年份浏览或检索历年 web hacking 技术研究与获奖条目
+- 克隆仓库后在本地离线查阅保存的研究文章与 PDF
+- 为失效的研究文章与公告页找回存档副本与原始链接
 
 ## 场景标签
 
-`网络安全` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: **WebHackList — Web hacking research lists and archive. An independent archive of web hacking research — all offici
+> L40: WebHackList's role is **preservation, accessibility and discovery**, alongside
 > L55: - **One Markdown file per annual collection**, including the combined **2016/17**
-> L95: ├── <year>-ai.md              ← preliminary AI-collected research — unranked, not community-vetted, kept separate f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "irsdl/webhacklist 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-15"]
     y-axis "stars" 921 --> 932
     line [922, 923, 925, 927, 929, 930, 931, 931]
 ```
 
-2026-11-21 922 → 2026-12-14 931（+9）
+2026-11-21 922 → 2026-12-15 931（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `70e235a7be0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `37c978569381` · [字段定义](../../DATASET.md)*

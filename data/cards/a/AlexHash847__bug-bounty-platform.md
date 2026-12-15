@@ -41,6 +41,18 @@
 > L13: - **Nine roles plus a supervisor.** Coordinator, recon, asset intelligence, web analysis, code analysis, vulnerabil
 > L17: - **Model routing.** Any OpenAI-compatible API. Save a key, fetch the provider's model list, pick one default model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlexHash847/bug-bounty-platform 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 40 --> 47
+    line [41, 46]
+```
+
+2026-12-14 41 → 2026-12-15 46（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `7c4d8b54c1fb` · [字段定义](../../DATASET.md)*

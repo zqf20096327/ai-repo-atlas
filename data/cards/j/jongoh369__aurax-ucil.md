@@ -45,12 +45,12 @@ AuraX-UCIL Community Edition 是开源的护栏引擎，实现差分保持契约
 ```mermaid
 xychart-beta
     title "jongoh369/aurax-ucil 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-15 4 → 2026-12-14 4（+0）
+2026-11-16 4 → 2026-12-15 4（+0）
 
 
 ---

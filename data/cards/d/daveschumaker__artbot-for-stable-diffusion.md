@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daveschumaker/artbot-for-stable-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 186 --> 188
     line [187, 187]
 ```
 
-2026-11-15 187 → 2026-12-14 187（+0）
+2026-11-16 187 → 2026-12-15 187（+0）
 
 
 ---

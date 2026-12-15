@@ -46,12 +46,12 @@ ARPA Micro Series F1 Mask 是面向企业云端合规的 PII 清洗中间件：�
 ```mermaid
 xychart-beta
     title "ARPAHLS/micro-f1-mask 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-15 15 → 2026-12-14 15（+0）
+2026-11-16 15 → 2026-12-15 15（+0）
 
 
 ---

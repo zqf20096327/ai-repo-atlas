@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matusstas/openai-whisper-microservice 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-14"]
+    x-axis ["2026-12-04", "2026-12-15"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-04 25 → 2026-12-14 25（+0）
+2026-12-04 25 → 2026-12-15 25（+0）
 
 
 ---

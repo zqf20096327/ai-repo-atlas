@@ -46,12 +46,12 @@ Python 实现的 provider 无关 API 服务器：通过单一 /v1/chat/completio
 ```mermaid
 xychart-beta
     title "teabranch/open-bedrock-server 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-15 13 → 2026-12-14 13（+0）
+2026-11-16 13 → 2026-12-15 13（+0）
 
 
 ---

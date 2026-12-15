@@ -45,12 +45,12 @@ Georgia Tech 与 Tricentis 合作的毕业设计仓库：基于 1000+ 营销销�
 ```mermaid
 xychart-beta
     title "olivierzach/tricentis-lead-scoring 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-15 49 → 2026-12-14 49（+0）
+2026-11-16 49 → 2026-12-15 49（+0）
 
 
 ---

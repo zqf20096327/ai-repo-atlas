@@ -45,13 +45,13 @@ README 以 Jack Henry 推出 AI 叙事草稿功能为引子，实际内容是 Co
 
 ```mermaid
 xychart-beta
-    title "visitantexbox64-byte/coregold-usdt-vcc-jack-henry-ai-narrative-drafting-enterprise-saas-procurement-guide 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "visitantexbox64-byte/coregold-usdt-vcc-jack-henry-ai-narrative-drafting-enterprise-saas-procurement-guide 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 21 --> 31
-    line [22, 30]
+    line [22, 30, 30]
 ```
 
-2026-12-13 22 → 2026-12-14 30（+8）
+2026-12-13 22 → 2026-12-15 30（+8）
 
 
 ---

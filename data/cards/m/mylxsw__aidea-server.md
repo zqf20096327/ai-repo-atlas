@@ -2,9 +2,9 @@
 
 ⭐ 1,772 · Go · 推送 2026-12-14 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
-**AIdea 应用的后端服务：接入多款大模型与文生图**
+**开源个人 AI Agent 应用的后端服务（Go 实现）**
 
-AIdea 的服务端，以 Go 实现，为客户端提供 AI 能力后端：包含 OpenAI 兼容 API 与计费 API、客户端 API、模型适配层、支付/任务队列/计费逻辑、配置与数据库迁移。当前仓库正演进为开源 Personal AI Agent 的后端运行时（V3，开发中未发布），日常使用与自托管建议使用 v2.x 分支。使用 Glacier 做依赖注入、Eloquent 访问数据库，提供 go build 编译命令，另有 Docker 部署文档入口。
+aidea-server 是 AIdea 的服务端，Go 编写。README 说明该项目正演进为开源 Personal AI Agent 的后端运行时：V3 在 main 分支开发中且无正式发布，日常使用或自托管建议用 v2.x 分支。代码按 V2 架构组织，使用 Glacier 做依赖注入、Eloquent 做数据库访问，包含 OpenAI 兼容 API 与计费 API、客户端 API、模型适配器、支付与任务队列、配置与数据库迁移等模块，可通过 go build 从源码构建，另有 Docker 部署文档。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ AIdea 的服务端，以 Go 实现，为客户端提供 AI 能力后端：包含
 
 ## 能力要点
 
-- OpenAI 兼容 API 与计费 API 服务端
-- pkg/ 内模型适配层，支持多模型接入
-- 内含支付、任务队列与计费逻辑
-- V2 冻结快照（2.0.1）可用于日常使用与自托管
+- Go 实现的服务端，含 OpenAI 兼容 API 与计费 API
+- 使用 Glacier 依赖注入与 Eloquent 数据库访问
+- 提供 payments、任务队列与计费逻辑模块
+- 提供 Docker 部署文档与自托管路径
 
 ## 适用场景
 
-- 自托管 AIdea V2 后端为客户端提供模型与文生图服务
-- 基于 V3 分支跟踪 Personal AI Agent 运行时的开发
-- 参考 Go 服务架构（依赖注入、数据库迁移、计费）做代码研读
+- 为 AIdea 客户端自托管后端服务
+- 作为个人 AI Agent 的后端运行时参考实现
+- 通过 OpenAI 兼容接口接入多个大模型
 
 ## 场景标签
 
-`图像生成` `聊天机器人` `模型网关` · 领域:Agent 开发
+`AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L27: V3 aims to support Claude, GPT, Gemini, Grok, DeepSeek, Qwen, Kimi, GLM, Doubao, and MiniMax, with access through O
+> L7: AIdea Server is evolving into the backend runtime for an open-source Personal AI Agent. V3 is in development on `mai
 > L40: - `api/` · OpenAI-compatible and billing APIs
 > L42: - `pkg/` · Model adapters and data access
 
@@ -46,13 +46,13 @@ AIdea 的服务端，以 Go 实现，为客户端提供 AI 能力后端：包含
 ```mermaid
 xychart-beta
     title "mylxsw/aidea-server 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15"]
     y-axis "stars" 1768 --> 1773
     line [1770, 1769, 1770, 1771, 1772, 1772]
 ```
 
-2026-11-15 1,770 → 2026-12-14 1,772（+2）
+2026-11-16 1,770 → 2026-12-15 1,772（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `88f795e5fb8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `927ce69dffa9` · [字段定义](../../DATASET.md)*

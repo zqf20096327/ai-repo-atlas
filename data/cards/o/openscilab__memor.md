@@ -46,12 +46,12 @@ Python 库，将用户提示与模型回答抽象为 Prompt/Response/Session 三
 ```mermaid
 xychart-beta
     title "openscilab/memor 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-15 69 → 2026-12-14 69（+0）
+2026-11-16 69 → 2026-12-15 70（+1）
 
 
 ---

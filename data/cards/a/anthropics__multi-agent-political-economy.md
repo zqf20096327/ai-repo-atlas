@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthropics/multi-agent-political-economy 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 9 --> 57
-    line [13, 43, 52, 53]
+    title "anthropics/multi-agent-political-economy 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 58
+    line [13, 43, 52, 53, 54]
 ```
 
-2026-12-10 13 → 2026-12-14 53（+40）
+2026-12-10 13 → 2026-12-15 54（+41）
 
 
 ---

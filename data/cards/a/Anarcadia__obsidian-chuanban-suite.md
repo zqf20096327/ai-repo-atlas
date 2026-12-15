@@ -41,6 +41,18 @@
 > L12:  - 目标是在新设备上**一键完整复刻工作流环境**。默认整合除个人隐私项（私人书稿、私有提示词、API 密钥与个人站点专用发布插件）之外的全套皮肤、自研插件、代码片段、推荐环境配置与外置 Agent 协作骨架。
 > L25: ├── install_auto.py                     # 跨平台 (macOS/Win/Linux) 字体拉取 + Vault 自动发现与无损合并安装器
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anarcadia/obsidian-chuanban-suite 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-14 5 → 2026-12-15 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `188be2ef94dc` · [字段定义](../../DATASET.md)*

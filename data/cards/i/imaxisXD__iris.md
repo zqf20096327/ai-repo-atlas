@@ -42,6 +42,18 @@
 > L11: - **Private by design.** The model runs on your Mac with Apple's MLX. Your text is never sent anywhere: no account,
 > L14: - **Trained for the job.** Iris's own models learned Fix and the tones from thousands of worked examples, so Fix le
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imaxisXD/iris 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `db453636d0cb` · [字段定义](../../DATASET.md)*

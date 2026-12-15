@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "STMicroelectronics/STM32AI_Overall_Offer 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-12-14"]
-    y-axis "stars" 62 --> 66
-    line [63, 64, 65, 65]
+    title "STMicroelectronics/STM32AI_Overall_Offer 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
+    y-axis "stars" 63 --> 66
+    line [64, 65, 65]
 ```
 
-2026-11-15 63 → 2026-12-14 65（+2）
+2026-11-16 64 → 2026-12-15 65（+1）
 
 
 ---

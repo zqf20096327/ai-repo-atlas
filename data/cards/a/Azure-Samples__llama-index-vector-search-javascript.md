@@ -45,12 +45,12 @@ Azure-Samples 出品的 RAG 模板应用：用 LlamaIndex.ts 构建 ChatGPT 风�
 ```mermaid
 xychart-beta
     title "Azure-Samples/llama-index-vector-search-javascript 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-15 15 → 2026-12-14 15（+0）
+2026-11-16 15 → 2026-12-15 15（+0）
 
 
 ---

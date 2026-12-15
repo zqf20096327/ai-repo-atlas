@@ -46,12 +46,12 @@ Alan Turing Institute t0 研究计划的示例仓库：以 NHS A to Z 病症网�
 ```mermaid
 xychart-beta
     title "alan-turing-institute/t0-1 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-15 35 → 2026-12-14 35（+0）
+2026-11-16 35 → 2026-12-15 35（+0）
 
 
 ---

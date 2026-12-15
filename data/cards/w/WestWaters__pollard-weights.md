@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "WestWaters/pollard-weights 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "WestWaters/pollard-weights 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-15 33 → 2026-12-14 34（+1）
+2026-11-16 34 → 2026-12-15 34（+0）
 
 
 ---

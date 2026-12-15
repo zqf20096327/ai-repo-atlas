@@ -45,12 +45,12 @@ openwebui-chat-client 是对接 Open WebUI API 的 Python 客户端库，面向�
 ```mermaid
 xychart-beta
     title "Fu-Jie/openwebui-chat-client 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-12-05", "2026-12-06", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-06", "2026-12-15"]
     y-axis "stars" 34 --> 37
     line [35, 36, 35, 35]
 ```
 
-2026-11-15 35 → 2026-12-14 35（+0）
+2026-11-16 35 → 2026-12-15 35（+0）
 
 
 ---

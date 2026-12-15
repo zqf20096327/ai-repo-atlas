@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Elfonie/TypePatchLLM 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 0 --> 83
-    line [6, 76]
+    title "Elfonie/TypePatchLLM 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 0 --> 133
+    line [6, 76, 122]
 ```
 
-2026-12-13 6 → 2026-12-14 76（+70）
+2026-12-13 6 → 2026-12-15 122（+116）
 
 
 ---

@@ -45,12 +45,12 @@ B-AROL-O 团队基于 Mangdang MiniPupper 与 ROS2 Humble 的四足机器狗项�
 ```mermaid
 xychart-beta
     title "B-AROL-O/FREISA 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-15 19 → 2026-12-14 19（+0）
+2026-11-16 19 → 2026-12-15 19（+0）
 
 
 ---

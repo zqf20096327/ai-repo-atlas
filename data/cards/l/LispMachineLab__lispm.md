@@ -41,6 +41,18 @@ LispM 是构建在 GNU Emacs 之上的 AI agent harness 与桌面环境：agent 
 > L9: AI agents run inside Emacs rather than beside it. You chat with an agent as in Claude Code; underneath, the conversa
 > L23: |*Agent*|=agent/=|=lispm-agent=: Emacs-native coding agents, Org transcripts, tools, MCP, skills, and roster|[[file
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LispMachineLab/lispm 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6b830b62ea4a` · [字段定义](../../DATASET.md)*

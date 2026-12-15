@@ -40,6 +40,18 @@
 > L3: Native Apple Silicon (**MLX + custom fused Metal kernels**) inference runtime and OpenAI-compatible server for **ExL
 > L19: - **OpenAI-compatible server (Spark Bench v7.1 verified):** Ready for **Hermes Agent**, OpenAI SDKs, and agentic ha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Weschera/mlx-exl3 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-14 6 → 2026-12-15 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6bbd126be85c` · [字段定义](../../DATASET.md)*

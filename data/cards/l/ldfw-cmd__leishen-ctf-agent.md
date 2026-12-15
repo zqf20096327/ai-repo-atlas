@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ldfw-cmd/leishen-ctf-agent 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-14"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-10", "2026-12-15"]
+    y-axis "stars" 8 --> 13
+    line [9, 12]
 ```
 
-2026-12-10 9 → 2026-12-14 9（+0）
+2026-12-10 9 → 2026-12-15 12（+3）
 
 
 ---

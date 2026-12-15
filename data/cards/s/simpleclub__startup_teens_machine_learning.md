@@ -43,12 +43,12 @@ StartUp Teens 与 simpleclub 合作的德语视频系列《Wie du deine eigne KI
 ```mermaid
 xychart-beta
     title "simpleclub/startup_teens_machine_learning 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-15 24 → 2026-12-14 24（+0）
+2026-11-16 24 → 2026-12-15 24（+0）
 
 
 ---

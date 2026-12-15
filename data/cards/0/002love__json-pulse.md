@@ -40,6 +40,18 @@ json-pulse 是一个 React 19 的 JSON 检视组件库：通过增量流式解�
 > L8: A modern, drop-in **React 19 alternative to `react-json-view`** built for AI tool-calls, MCP inspectors, SSE streams
 > L12: - **Incremental Streaming JSON Parser:** pass raw partial/unclosed JSON (`partial={streamingString}`) — keys, strin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "002love/json-pulse 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-14 3 → 2026-12-15 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `712156f6e332` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ PyTorch 实现的层级卷积循环神经网络（CRNN），在 332 首人工标
 ```mermaid
 xychart-beta
     title "dennisvdang/chorus-detection 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-11-15 51 → 2026-12-14 51（+0）
+2026-11-16 51 → 2026-12-15 52（+1）
 
 
 ---

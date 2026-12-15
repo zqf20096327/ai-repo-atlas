@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cameleonnbss/Portable-USB-AI-Studio 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "cameleonnbss/Portable-USB-AI-Studio 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-12 10 → 2026-12-14 11（+1）
+2026-12-12 10 → 2026-12-15 12（+2）
 
 
 ---

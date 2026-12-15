@@ -44,13 +44,13 @@ NX-AI 维护的 Vision-LSTM (ViL) 官方代码库：将 xLSTM 适配为通用计
 
 ```mermaid
 xychart-beta
-    title "NX-AI/vision-lstm 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "NX-AI/vision-lstm 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 488 --> 491
-    line [490, 489]
+    line [490, 489, 489]
 ```
 
-2026-11-15 490 → 2026-12-14 489（-1）
+2026-11-16 490 → 2026-12-15 489（-1）
 
 
 ---

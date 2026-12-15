@@ -45,13 +45,13 @@ Python 后端（FastAPI REST 服务）+ React/Vue/Angular 前端 + MCP 服务器
 
 ```mermaid
 xychart-beta
-    title "stevereiner/flexible-graphrag 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-11-30", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 200 --> 208
-    line [201, 203, 204, 205, 207, 207]
+    title "stevereiner/flexible-graphrag 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-22", "2026-11-30", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 202 --> 208
+    line [203, 204, 205, 207, 207]
 ```
 
-2026-11-15 201 → 2026-12-14 207（+6）
+2026-11-16 203 → 2026-12-15 207（+4）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 523 · 推送 2026-12-13 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
 
-**RAG 研究进展的论文清单：按月整理 LLM 检索增强生成文献**
+**面向研究者的 RAG 论文与资源聚合清单**
 
-以清单形式收录面向大语言模型的检索增强生成（RAG）研究资源：按年份与月份整理 2024-2026 年论文条目，汇总 NIPS/EMNLP/ACL/ICML/ICLR 等会议收录论文，附评估数据集列表（HotpotQA、SQuAD、MuSiQue 等）、综述合集与相关开源项目（LightRAG、RAGFlow、ApeRAG 等）。README 声明该仓库近期未活跃维护，欢迎贡献者接手。
+以论文清单形式组织的 RAG（检索增强生成）资源库：按年度与月份收录 2024-2026 年的 RAG 相关论文条目，另提供 Survey 论文列表、评测数据集表（HotpotQA、SQuAD 等）以及相关开源项目链接（LightRAG、RAGFlow 等）。维护者在首页声明该仓库近期未持续维护，并征集接手贡献者；同时列出其团队自身的 RAG 研究工作（CoCoA、GainRAG、QAgent 等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按月份组织 2024-2026 年 RAG 论文条目
-- 汇总五大会议（NIPS/EMNLP/ACL/ICML/ICLR）收录论文
-- 收录 RAG 评估数据集与综述论文链接
-- 附带相关开源 RAG 项目列表
+- 按年/月组织 2024-2026 年 RAG 论文条目
+- 汇总 8 篇 RAG Survey 论文链接
+- 列出 12 个 RAG 评测数据集
+- 附带相关开源项目（LightRAG/RAGFlow/ApeRAG 等）链接
 
 ## 适用场景
 
-- 查找特定月份发表的 RAG 研究论文
-- 调研 RAG 领域综述与评估数据集
-- 了解 Agentic RAG、GraphRAG 等方向的研究进展
+- 追踪 RAG 领域最新论文进展
+- 为 RAG 实验挑选合适的评测数据集
+- 查找 RAG 方向的 Survey 综述入门文献
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L6: 💡 List of recent developments in Retrieval-Augmented Generation (RAG) for large language models (LLM).
-> L7: 🤗 We welcome and encourage researchers to submit pull requests to update information in their papers!
-> L86: ## 🔥Latest Papers
+> L87: ## 🔥Latest Papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "liunian-Jay/Awesome-RAG 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-14"]
+    title "liunian-Jay/Awesome-RAG 星数(近 6 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-14", "2026-12-15"]
     y-axis "stars" 519 --> 524
-    line [521, 520, 521, 522, 523]
+    line [521, 520, 521, 522, 523, 523]
 ```
 
-2026-11-15 521 → 2026-12-14 523（+2）
+2026-11-16 521 → 2026-12-15 523（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `08f70d045e54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `0d5adfbff88e` · [字段定义](../../DATASET.md)*

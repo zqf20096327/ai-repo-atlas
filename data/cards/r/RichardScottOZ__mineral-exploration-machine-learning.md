@@ -2,9 +2,9 @@
 
 ⭐ 362 · 推送 2026-12-13 · [GitHub](https://github.com/RichardScottOZ/mineral-exploration-machine-learning) · 个人维护
 
-**矿产勘探机器学习资源的整理清单（含代码与示例）**
+**矿产勘探与机器学习资源链接清单（含代码与示例）**
 
-以链接列表形式整理作者在实践中发现有用或有趣的矿产勘探与机器学习资源，条目一般附带可用代码与示例。内容按框架、成矿预测（按全球/大洋洲/北美等地区组织）、地质、训练数据、岩性、矿物学、钻探、地层与构造等主题分类，同时收录数据分析、转换与可视化的资源；部分链接指向作者修改过的仓库 fork。通过 discussion、issue 或 pull request 接受补充建议。
+一份由个人维护的资源列表，汇总矿产勘探领域的机器学习相关仓库、论文、竞赛与数据集，涵盖成矿预测、地质制图、岩性识别、钻探与地层学等方向，多数条目附代码与示例，并收录数据分析、转换与可视化资源。仅以链接与一句话说明组织内容，不含安装步骤与运行机制，接受 issue 和 pull request 补充条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按成矿预测、地质、岩性、钻探等主题分类的资源链接清单
-- 收录多个矿产行星预测框架（如 UNCOVER-ML、EIS Toolkit、PySpatialML）
-- 条目一般附论文、数据集（Zenodo）或示例代码
-- 按地区组织成矿预测研究条目（澳大利亚、加拿大、巴西、中国等）
+- 按框架、成矿预测、地质、岩性、矿物学、钻探、地层学等主题分类组织条目
+- 收录 DEEP-SEAM、litho2strat、MPM 等模型仓库及配套论文与 Zenodo 数据
+- 含 Explorer Challenge、Explore SA 等竞赛条目及获胜方案
+- 条目多为含代码与示例的仓库，附 fork 说明
 
 ## 适用场景
 
-- 查找矿产勘探某主题下带代码的机器学习研究示例
-- 为成矿预测建模寻找公开数据集与论文
-- 了解区域内已有的矿产预测建模项目
+- 查找矿产成矿预测的机器学习模型与论文参考
+- 为地质制图或岩性分类项目寻找代码示例与数据集
+- 了解勘探机器学习竞赛与相关训练数据资源
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L2: This page lists resources for mineral exploration and machine learning, generally with useful code and examples.
 > L3: ML and Data Science is a huge field, these are resources I have found useful and/or interesting to me in practice.
-> L15: # Frameworks
+> L65: # Prospectivity
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-14"]
-    y-axis "stars" 359 --> 363
-    line [360, 361, 362, 361, 362, 361, 362, 362]
+    title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 7 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-15"]
+    y-axis "stars" 360 --> 363
+    line [361, 362, 361, 362, 361, 362, 362]
 ```
 
-2026-11-15 360 → 2026-12-14 362（+2）
+2026-11-16 361 → 2026-12-15 362（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2bb10f24b79c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `3cc7ae573066` · [字段定义](../../DATASET.md)*

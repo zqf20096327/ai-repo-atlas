@@ -46,12 +46,12 @@ godshell 由两部分组成：godshell-daemon 是由 systemd 管理的 Go 服务
 ```mermaid
 xychart-beta
     title "Raulgooo/godshell 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-15 22 → 2026-12-14 22（+0）
+2026-11-16 22 → 2026-12-15 22（+0）
 
 
 ---

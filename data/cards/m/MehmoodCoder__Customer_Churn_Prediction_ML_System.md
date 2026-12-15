@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MehmoodCoder/Customer_Churn_Prediction_ML_System 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-04", "2026-12-14"]
+    title "MehmoodCoder/Customer_Churn_Prediction_ML_System 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-12-04", "2026-12-14", "2026-12-15"]
     y-axis "stars" 7 --> 12
-    line [8, 10, 11]
+    line [8, 10, 11, 11]
 ```
 
-2026-10-18 8 → 2026-12-14 11（+3）
+2026-10-18 8 → 2026-12-15 11（+3）
 
 
 ---

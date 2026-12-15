@@ -45,13 +45,13 @@ LayerMap 以各语言的编译器/类型检查器解析调用关系（非 tree-s
 
 ```mermaid
 xychart-beta
-    title "coffeecoproject/layermap 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-14"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    title "coffeecoproject/layermap 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-15 9 → 2026-12-14 11（+2）
+2026-11-16 10 → 2026-12-15 11（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 12 --> 93
-    line [18, 31, 40, 48, 49, 57, 79, 87]
+    line [18, 31, 40, 48, 49, 57, 79, 87, 87]
 ```
 
-2026-12-03 18 → 2026-12-14 87（+69）
+2026-12-03 18 → 2026-12-15 87（+69）
 
 
 ---

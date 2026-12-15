@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ttio2tech/ComfyUI_workflows_collection 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 174 --> 178
-    line [175, 176, 177, 177]
+    title "ttio2tech/ComfyUI_workflows_collection 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 175 --> 179
+    line [176, 177, 178]
 ```
 
-2026-11-15 175 → 2026-12-14 177（+2）
+2026-11-16 176 → 2026-12-15 178（+2）
 
 
 ---

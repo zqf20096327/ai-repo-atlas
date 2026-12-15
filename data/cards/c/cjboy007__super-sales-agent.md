@@ -42,6 +42,18 @@
 > L5: SSA 覆盖外贸业务员的核心日常工作：收件箱处理、客户档案维护、回复起草、报价准备、客户开发和订单跟踪。AI 负责起草、分析和建议；**所有对客户可见的真实动作（发邮件、发报价、改价格）都必须经过人工审批才会执行**。
 > L235: If `SSA_LLM_PROVIDER` is not set, SSA auto-detects `DEEPSEEK_API_KEY` first, then `OPENAI_API_KEY`, then `OPENROUT
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cjboy007/super-sales-agent 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-14 23 → 2026-12-15 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0365fe09b8dc` · [字段定义](../../DATASET.md)*

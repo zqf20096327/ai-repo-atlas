@@ -45,13 +45,13 @@ macOS 菜单栏应用，聚合 Claude Code、Cursor、Codex、Copilot、OpenAI �
 
 ```mermaid
 xychart-beta
-    title "onekapisch/Tokens-4-Breakfast 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-14"]
-    y-axis "stars" 22 --> 31
-    line [23, 26, 27, 29, 30, 30]
+    title "onekapisch/Tokens-4-Breakfast 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-15"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 29, 30, 30]
 ```
 
-2026-11-15 23 → 2026-12-14 30（+7）
+2026-11-16 26 → 2026-12-15 30（+4）
 
 
 ---

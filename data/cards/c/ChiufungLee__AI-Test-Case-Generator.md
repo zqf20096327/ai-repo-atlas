@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChiufungLee/AI-Test-Case-Generator 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-22", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    title "ChiufungLee/AI-Test-Case-Generator 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-22", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31, 31]
 ```
 
-2026-11-15 28 → 2026-12-14 31（+3）
+2026-11-16 29 → 2026-12-15 31（+2）
 
 
 ---

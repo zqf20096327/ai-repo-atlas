@@ -42,6 +42,18 @@
 > L38: - **SKILL.md**：把业务规程写成 Agent 可执行的确定性规则——阶段输入/输出/成功条件、哪些自动、哪些必须人工授权；
 > L211: Agent 用法：把本目录作为 Skill 挂载（WorkBuddy 或兼容 SKILL.md 的运行时），按 `SKILL.md` 的 Step 0–7 规程执行。典型一条命令铺货（默认止步闸门，发布需显式 `--publis
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jonji886/tiktok-light-listing 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `171ae0180bb2` · [字段定义](../../DATASET.md)*

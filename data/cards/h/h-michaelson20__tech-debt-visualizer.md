@@ -46,12 +46,12 @@ npm 发布的 CLI 工具：遍历仓库源文件，用 tree-sitter 解析 JavaSc
 ```mermaid
 xychart-beta
     title "h-michaelson20/tech-debt-visualizer 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-15 10 → 2026-12-14 10（+0）
+2026-11-16 10 → 2026-12-15 10（+0）
 
 
 ---

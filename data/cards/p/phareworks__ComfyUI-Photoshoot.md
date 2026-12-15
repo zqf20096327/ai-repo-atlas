@@ -45,13 +45,13 @@ ComfyUI 自定义节点集，将人物定义（Person/Wardrobe，38 个字段）
 
 ```mermaid
 xychart-beta
-    title "phareworks/ComfyUI-Photoshoot 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "phareworks/ComfyUI-Photoshoot 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 304 --> 307
-    line [305, 306]
+    line [305, 306, 306]
 ```
 
-2026-12-13 305 → 2026-12-14 306（+1）
+2026-12-13 305 → 2026-12-15 306（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "4682B4LEE/number-bomb-public 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "4682B4LEE/number-bomb-public 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 63 --> 66
-    line [64, 65]
+    line [64, 65, 65]
 ```
 
-2026-11-15 64 → 2026-12-14 65（+1）
+2026-11-16 64 → 2026-12-15 65（+1）
 
 
 ---

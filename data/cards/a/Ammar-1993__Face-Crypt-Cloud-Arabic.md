@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ammar-1993/Face-Crypt-Cloud-Arabic 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "Ammar-1993/Face-Crypt-Cloud-Arabic 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-15 13 → 2026-12-14 14（+1）
+2026-11-16 14 → 2026-12-15 14（+0）
 
 
 ---

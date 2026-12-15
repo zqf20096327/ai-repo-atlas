@@ -45,13 +45,13 @@ CoreGold 平台的使用教程：用户以 USDT（TRON/TRC20）充值，申请�
 
 ```mermaid
 xychart-beta
-    title "ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 22 --> 75
-    line [26, 43, 64, 71]
+    line [26, 43, 64, 71, 71]
 ```
 
-2026-12-10 26 → 2026-12-14 71（+45）
+2026-12-10 26 → 2026-12-15 71（+45）
 
 
 ---

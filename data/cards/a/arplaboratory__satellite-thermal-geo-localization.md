@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arplaboratory/satellite-thermal-geo-localization 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    title "arplaboratory/satellite-thermal-geo-localization 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
 ```
 
-2026-11-15 103 → 2026-12-14 104（+1）
+2026-11-16 104 → 2026-12-15 104（+0）
 
 
 ---

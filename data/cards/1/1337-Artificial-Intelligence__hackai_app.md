@@ -45,12 +45,12 @@ ThinkAI 是一个 AI 学习与挑战平台，用于帮助学生和团队围绕 A
 ```mermaid
 xychart-beta
     title "1337-Artificial-Intelligence/hackai_app 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-15 20 → 2026-12-14 20（+0）
+2026-11-16 20 → 2026-12-15 20（+0）
 
 
 ---

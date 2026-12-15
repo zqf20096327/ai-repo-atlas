@@ -44,13 +44,13 @@ TypeScript 编写的 AI agent 运行框架（harness），面向需要治理边�
 
 ```mermaid
 xychart-beta
-    title "musterhq/muster 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "musterhq/muster 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-15 13 → 2026-12-14 15（+2）
+2026-11-16 14 → 2026-12-15 15（+1）
 
 
 ---

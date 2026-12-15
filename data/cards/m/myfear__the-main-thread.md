@@ -45,12 +45,12 @@ The Main Thread（Substack 出版物）的源码仓库：每个文件夹对应�
 ```mermaid
 xychart-beta
     title "myfear/the-main-thread 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-15 16 → 2026-12-14 16（+0）
+2026-11-16 16 → 2026-12-15 16（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nguyenminhhieu19nht/Echapic-Art 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-14"]
+    x-axis ["2026-12-09", "2026-12-15"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-14 3（+0）
+2026-12-09 3 → 2026-12-15 3（+0）
 
 
 ---

@@ -46,13 +46,13 @@ NextGenAI 是一个学生主导、导师支持的非营利国际组织，面向�
 
 ```mermaid
 xychart-beta
-    title "aaryansamanta/nextgen-ai 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "aaryansamanta/nextgen-ai 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 490 --> 493
-    line [491, 492]
+    line [491, 492, 492]
 ```
 
-2026-11-15 491 → 2026-12-14 492（+1）
+2026-11-16 491 → 2026-12-15 492（+1）
 
 
 ---

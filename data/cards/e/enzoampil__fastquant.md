@@ -41,6 +41,18 @@ Python 库，提供股票（Yahoo Finance、菲律宾证交所）与加密货币
 > L16: 2. Backtest and optimize trading strategies with only 3 lines of code
 > L99: |Custom Prediction Strategy|custom|`upper_limit`, `lower_limit`, `custom_column`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "enzoampil/fastquant 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 1765 --> 1767
+    line [1766, 1766]
+```
+
+2026-12-14 1,766 → 2026-12-15 1,766（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `cc3fe5cf555b` · [字段定义](../../DATASET.md)*

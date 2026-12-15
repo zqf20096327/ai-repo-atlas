@@ -46,12 +46,12 @@ FastAPI 后端 + Streamlit 前端的检索增强问答服务：上传 PDF/DOCX/T
 ```mermaid
 xychart-beta
     title "gor802018-code/gigachat-rag-service 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-15 3 → 2026-12-14 3（+0）
+2026-11-16 3 → 2026-12-15 3（+0）
 
 
 ---

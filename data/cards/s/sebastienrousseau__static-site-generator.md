@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sebastienrousseau/static-site-generator 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    title "sebastienrousseau/static-site-generator 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 60 --> 62
+    line [61, 61]
 ```
 
-2026-11-15 60 → 2026-12-14 61（+1）
+2026-11-16 61 → 2026-12-15 61（+0）
 
 
 ---

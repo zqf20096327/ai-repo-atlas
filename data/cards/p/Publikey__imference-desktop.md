@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Publikey/imference-desktop 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-05", "2026-12-14"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "Publikey/imference-desktop 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-15"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-11-15 14 → 2026-12-14 16（+2）
+2026-11-16 15 → 2026-12-15 16（+1）
 
 
 ---

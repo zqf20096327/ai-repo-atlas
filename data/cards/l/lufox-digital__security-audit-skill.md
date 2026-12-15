@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lufox-digital/security-audit-skill 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 57 --> 75
-    line [58, 59, 60, 74]
+    title "lufox-digital/security-audit-skill 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 56 --> 80
+    line [58, 59, 60, 74, 78]
 ```
 
-2026-12-05 58 → 2026-12-14 74（+16）
+2026-12-05 58 → 2026-12-15 78（+20）
 
 
 ---

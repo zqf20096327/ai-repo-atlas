@@ -4,7 +4,7 @@
 
 **面向 Python 开发者的中英文内容精选周刊**
 
-由 Python Cat 制作的 Python 周刊，从 400+ 中英文信息源筛选内容，每期收录 12 篇技术文章与 12 个开源项目，辅以音视频、热门话题与书籍。内容聚合环节使用 AI 技术，编辑人工把关；每条内容附摘要与编辑点评。第 47 期起转为付费订阅，早期期次随发布进度逐步免费开放，已发布 178 期。内容存于仓库 docs 目录并设有官方网站。
+由 Python Cat（chinesehuazhou）制作的 Python 周刊，从 400+ 中英文信息源筛选内容，每期收录 12 篇技术文章、12 个开源项目及音视频、热门话题、书籍等。流程采用 AI 聚合信息流加人工编辑筛选，每条内容附编者摘要与补充材料。截至编目时已发布 179 期，累计收录 2167 篇文章与 2094 个项目。第 47 期起转为付费订阅（Patreon），早期内容按 n+50 规则逐步免费开放，另有官方网站提供往期浏览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每期 12 篇精选文章 + 12 个开源项目，累计收录 2155 篇文章与 2082 个项目
-- AI 聚合信息流 + 人工编辑筛选的双重机制
-- 每条内容附编辑摘要、点评与补充资料
-- 已发布 178 期，官网与 Telegram/微信/Twitter 多渠道分发
+- 从 400+ 中英文信息源筛选，每期 12 篇文章 + 12 个开源项目
+- AI 聚合 + 人工编辑筛选的流水线，附摘要与编者解读
+- 已发布 179 期，累计 2167 篇文章、2094 个项目
+- 第 47 期起付费订阅，早期内容逐步免费开放
 
 ## 适用场景
 
-- 每周跟进 Python 生态的文章、教程与热门话题
-- 发现值得关注的 Python 开源项目
-- 了解 CPython、PEP、AI Agent 等方向的动态
+- 每周跟踪 Python 生态的技术文章与开源项目动态
+- 筛选有学习价值的中英文 Python 资料以降低信息过滤成本
+- 查找 CPython/JIT/PEP 等专题的往期讨论与解读
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L18: Python Trending Weekly is produced by **Python Cat**, carefully curating over 400+ Chinese and English information 
 > L36: Each issue features 12 carefully selected technical articles plus 12 open-source projects, enhanced with multimedia
-> L38: ### 🤖 AI-Powered + Human-Curated
+> L40: AI technology efficiently aggregates massive information streams, while human editors apply rigorous standards to e
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "chinesehuazhou/python-weekly 星数(近 12 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    title "chinesehuazhou/python-weekly 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
     y-axis "stars" 1907 --> 1913
-    line [1910, 1911, 1912, 1911, 1912, 1910, 1908, 1909, 1908, 1910, 1911, 1911]
+    line [1911, 1912, 1911, 1912, 1910, 1908, 1909, 1908, 1910, 1911, 1911]
 ```
 
-2026-11-15 1,910 → 2026-12-14 1,911（+1）
+2026-11-16 1,911 → 2026-12-15 1,911（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `6ec805600ac9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `73edb6a953bc` · [字段定义](../../DATASET.md)*

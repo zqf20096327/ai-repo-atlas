@@ -45,12 +45,12 @@ BrainFlow 商业服务的 MCP 服务器设置文档：通过在邮件中抄送 B
 ```mermaid
 xychart-beta
     title "yacine-cherif/mcp-server-brainflow-docs 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-15 16 → 2026-12-14 16（+0）
+2026-11-16 16 → 2026-12-15 16（+0）
 
 
 ---

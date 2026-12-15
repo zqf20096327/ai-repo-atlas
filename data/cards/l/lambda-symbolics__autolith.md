@@ -2,9 +2,9 @@
 
 ⭐ 800 · Common Lisp · ISC · 推送 2026-12-14 · [GitHub](https://github.com/lambda-symbolics/autolith) · [官网](https://autolith.org) · 组织维护
 
-**可自我修改的 Common Lisp 通用 AI agent 终端程序**
+**运行于 Common Lisp 镜像的可自修改通用 AI 终端代理**
 
-Autolith 是运行在实时 Common Lisp 镜像中的 agent，支持检查、修改和扩展自身代码与运行状态，并带检查点与恢复机制；通过持久记忆、符号推理与压缩减少不必要的 LLM 调用，使用递归语言模型（RLM）处理大规模数据，经由 World of Channels 协调多 agent 层级。输入提示即带语法糖的 REPL，支持 MCP 服务器与工具/技能扩展。提供 Linux/macOS/BSD/Windows 安装包与 Nix 包，多平台可用；上手不要求会 Lisp。
+Autolith 是一个嵌入活跃 Common Lisp 镜像中的代理：提示输入即带语法糖的 REPL，Lisp 求值、工具调用与命令无区别。它支持对自身代码与运行状态的实时自修改（带检查点与恢复机制）、持久记忆与符号推理、基于 RLM 的大规模数据处理、经 World of Channels 的多代理协作，以及带验证标准与计划的长时程自主任务。可通过工具、技能、MCP 服务器扩展，提供多平台二进制、Nix 包与源码构建，公司另提供付费部署与支持服务。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Autolith 是运行在实时 Common Lisp 镜像中的 agent，支持检查、修�
 
 ## 能力要点
 
-- 实时自我修改：可检查并修改自身代码与运行状态，带检查点恢复机制
-- 符号推理与持久记忆，减少不必要的 LLM 调用
-- World of Channels 多 agent 协调，支持不同模型与推理档位
-- 支持 MCP 服务器与 RLM 大规模数据处理
+- 实时自修改自身代码与运行状态，带检查点恢复
+- 持久记忆、符号推理与 RLM 大规模数据处理
+- World of Channels 多代理协作与长时程自主任务
+- 通过工具、技能、MCP 服务器扩展能力
 
 ## 适用场景
 
-- 长期自主任务：设定目标并按验证标准持续推进
-- 搭建多 agent 协作的组织结构（councils/hierarchies）
-- 通过 MCP 与工具扩展构建个人化的 Lisp 运行环境
+- 在终端 REPL 中与代理交互执行长时程任务
+- 让多个持久代理经频道协作处理任务
+- 通过 MCP 服务器与自定义工具扩展代理能力
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Autolith (or AL), is an agent plopped into a live [[https://en.wikipedia.org/wiki/Common_Lisp][Common Lisp]] image:
-> L16: - *Live self-modification:* Inspect, modify, and extend its own code and running state,
-> L26: - *Extensibility:* Extend its capabilities through tools, skills, [[https://modelcontextprotocol.io/][MCP]] servers
+> L22: - *Multi-agent coordination:* Coordinate self-organizing councils and hierarchies
+> L24: - *Long-horizon autonomy:* Pursue goals autonomously, with explicit verification
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lambda-symbolics/autolith 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 536 --> 824
-    line [560, 562, 564, 566, 578, 589, 597, 599, 604, 619, 641, 657, 671, 717, 726, 734, 738, 743, 759, 766, 773, 785, 789, 797, 800]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 539 --> 823
+    line [562, 564, 566, 578, 589, 597, 599, 604, 619, 641, 657, 671, 717, 726, 734, 738, 743, 759, 766, 773, 785, 789, 797, 800, 800]
 ```
 
-2026-11-15 560 → 2026-12-14 800（+240）
+2026-11-16 562 → 2026-12-15 800（+238）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `3466258419d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `1dab81887048` · [字段定义](../../DATASET.md)*

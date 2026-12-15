@@ -41,6 +41,18 @@
 > L20: **Kept R3** is a **100% pure Node.js (`>= 18`), zero-npm-dependency** local memory & retrieval stack designed to ru
 > L53: `KeptR3` is a **synchronous embedded local storage engine** (similar to SQLite) optimized for single-user desktop/C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YanXue54/Kept-R3 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `7bdbe7622af8` · [字段定义](../../DATASET.md)*

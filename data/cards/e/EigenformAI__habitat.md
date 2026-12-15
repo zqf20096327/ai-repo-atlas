@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EigenformAI/habitat 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 6 --> 10
-    line [7, 9]
+    title "EigenformAI/habitat 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-13 7 → 2026-12-14 9（+2）
+2026-12-13 7 → 2026-12-15 10（+3）
 
 
 ---

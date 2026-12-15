@@ -45,13 +45,13 @@ AnyLang 是用于构建自有翻译系统的 npm 包（anylang），提供翻译
 
 ```mermaid
 xychart-beta
-    title "translate-tools/core 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "translate-tools/core 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 88 --> 91
-    line [89, 90]
+    line [89, 90, 90]
 ```
 
-2026-11-15 89 → 2026-12-14 90（+1）
+2026-11-16 89 → 2026-12-15 90（+1）
 
 
 ---

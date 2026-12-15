@@ -2,9 +2,9 @@
 
 ⭐ 590 · Python · LGPL-2.1 · 推送 2026-12-13 · [GitHub](https://github.com/pylint-dev/astroid) · [官网](https://pylint.readthedocs.io/projects/astroid/en/latest/) · 组织维护
 
-**Python 源码通用 AST 表示库，pylint 的底层引擎**
+**为 pylint 等项目提供 Python 源码统一 AST 表示的库**
 
-提供 Python 源代码的统一基础表示：基于内置 _ast 模块重建扩展 AST，节点类附带额外方法与属性，支持静态推断（static inference）与局部名称作用域，还能通过检查存活对象构建部分树。当前是驱动 pylint 能力的库，供静态分析工具开发者在解析与推断层面复用。仅支持 Python 3（astroid 2.0 起），从源码目录 pip install 安装，文档托管于 readthedocs。
+astroid 是一个 Python 源码表示库，目标是为 Python 源码提供通用基础表示，当前作为 pylint 静态分析能力的支撑库。它基于内置 _ast 模块生成的树，通过递归遍历重建为扩展 AST，新节点类带有面向不同用途的附加方法与属性，包含静态推断与局部命名作用域的支持，还可通过检视运行中对象构建部分树。安装使用 pip，支持 editable 模式；astroid 2.0 仅支持 Python 3。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 重建内置 _ast 生成的树并扩展节点类的方法与属性
-- 包含静态推断与局部名称作用域支持
-- 可通过检查存活对象构建部分树
-- 作为 pylint 的底层解析与推断引擎
+- 基于 _ast 重建扩展 AST，节点类含附加方法与属性
+- 提供静态推断与局部命名作用域支持
+- 可通过检视活动对象构建部分语法树
+- 作为 pylint 的支撑库运行
 
 ## 适用场景
 
-- 为静态分析工具提供 Python AST 的扩展表示
-- 在 lint 工具中做静态类型/值推断
-- 需要部分 AST 而无法获取完整源码时检查运行中对象
+- 为 pylint 这类静态分析工具提供源码表示
+- 需要带推断能力的 Python AST 的工具开发
+- 从运行中对象检视生成部分语法树
 
 ## 场景标签
 
- · 领域:软件开发/静态分析
+ · 领域:开发工具/代码静态分析
 
 ## 证据(README 行号)
 
-> L36: The aim of this module is to provide a common base representation of
-> L43: usages. They include some support for static inference and local name
-> L44: scopes. Furthermore, astroid can also build partial trees by inspecting living
+> L20: The aim of this module is to provide a common base representation of
+> L21: python source code. It is currently the library powering pylint's capabilities.
+> L27: usages. They include some support for static inference and local name
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pylint-dev/astroid 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-12-15"]
     y-axis "stars" 588 --> 591
     line [590, 589, 590, 590]
 ```
 
-2026-11-15 590 → 2026-12-14 590（+0）
+2026-11-16 590 → 2026-12-15 590（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 low · 依据 README sha `a3b8ed9f44f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `994a39808b36` · [字段定义](../../DATASET.md)*

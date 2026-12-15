@@ -41,6 +41,18 @@ OpenTrain 是面向开发者的开源后训练工具：读取本机多种编码�
 > L16: You talk to one agent. It runs the whole post-training loop:
 > L25: 4. **Picks the cheapest recipe that could work.** It tries a better prompt first, then SFT,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bandr-ai/opentrain 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-14 11 → 2026-12-15 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c4038d06226c` · [字段定义](../../DATASET.md)*

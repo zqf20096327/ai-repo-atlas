@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 21 --> 95
-    line [27, 41, 50, 59, 60, 62, 82, 89]
+    line [27, 41, 50, 59, 60, 62, 82, 89, 89]
 ```
 
-2026-12-03 27 → 2026-12-14 89（+62）
+2026-12-03 27 → 2026-12-15 89（+62）
 
 
 ---

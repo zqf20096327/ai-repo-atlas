@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "makio-san/harfiyen 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    title "makio-san/harfiyen 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-12 6 → 2026-12-14 7（+1）
+2026-12-12 6 → 2026-12-15 7（+1）
 
 
 ---

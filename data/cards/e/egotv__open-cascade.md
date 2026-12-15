@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "egotv/open-cascade 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 73 --> 97
-    line [75, 95]
+    title "egotv/open-cascade 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 71 --> 127
+    line [75, 95, 123]
 ```
 
-2026-12-13 75 → 2026-12-14 95（+20）
+2026-12-13 75 → 2026-12-15 123（+48）
 
 
 ---

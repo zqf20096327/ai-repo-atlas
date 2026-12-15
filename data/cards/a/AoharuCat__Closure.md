@@ -46,12 +46,12 @@ Closure 是 OrisonSpace（Apache-2.0）的 fork，以 AGPL-3.0-or-later 发布�
 ```mermaid
 xychart-beta
     title "AoharuCat/Closure 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-02", "2026-12-14"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-15 19 → 2026-12-14 20（+1）
+2026-11-16 19 → 2026-12-15 21（+2）
 
 
 ---

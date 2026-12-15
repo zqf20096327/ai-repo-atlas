@@ -41,6 +41,18 @@
 > L8: 无论是做脑科学成像解码、医疗影像分析，还是日常跑高清文生图/视频生成模型，多模态算法研究都极其吃显存和算力。很多高校课题组和独立研究员在跑实验时都会遇到两个现实难题：**① 海外云 GPU 平台按小时计费，如果用无限额卡片绑定，万一
 > L13: 在 **CoreGold「卡片管理」** 中，把按小时计费的海外云 GPU 集群与固定月费的文献检索、论文排版和代码助手拆开绑卡。实验跑通后一键 **冻结** 算力卡，绝不会因为忘记关停实例而意外扣光经费。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-14 5 → 2026-12-15 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `5aa1b7058e87` · [字段定义](../../DATASET.md)*

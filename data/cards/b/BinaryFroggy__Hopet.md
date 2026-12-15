@@ -46,12 +46,12 @@ SwiftUI + AppKit 编写的 macOS 桌面应用，面向使用 Claude Code 与 Cod
 ```mermaid
 xychart-beta
     title "BinaryFroggy/Hopet 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-15 63 → 2026-12-14 63（+0）
+2026-11-16 63 → 2026-12-15 63（+0）
 
 
 ---

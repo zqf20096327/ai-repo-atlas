@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "River-Zhang/cvi-base-harness 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "River-Zhang/cvi-base-harness 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-13 5 → 2026-12-14 6（+1）
+2026-12-13 5 → 2026-12-15 7（+2）
 
 
 ---

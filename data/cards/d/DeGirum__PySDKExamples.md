@@ -45,12 +45,12 @@ DeGirum 公司维护的 PySDK 官方示例仓库，以 Jupyter 笔记本演示�
 ```mermaid
 xychart-beta
     title "DeGirum/PySDKExamples 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-15 47 → 2026-12-14 47（+0）
+2026-11-16 47 → 2026-12-15 47（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Trimwise 从长文本中按 token/词/字符预算抽取与查询相关的片段
 
 ```mermaid
 xychart-beta
-    title "tenwritehq/trimwise 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-14"]
+    title "tenwritehq/trimwise 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-14", "2026-12-15"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-05 10 → 2026-12-14 11（+1）
+2026-12-05 10 → 2026-12-15 11（+1）
 
 
 ---

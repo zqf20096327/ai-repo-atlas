@@ -41,6 +41,18 @@ MOLDA 是一个桌面工作台，将 Claude Code 作为命令行程序运行在�
 > L31: MOLDA is a desktop workbench where an AI coding agent, Claude Code, builds things with toolkits. You open a
 > L143: MOLDA runs Claude Code as a command-line program behind a chat of its own, and gives it tools through an MCP serve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luisg0nc/molda 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 low · 依据 README sha `dc6358a374ac` · [字段定义](../../DATASET.md)*

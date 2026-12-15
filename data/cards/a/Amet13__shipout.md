@@ -45,12 +45,12 @@ Rust 编写的 LaTeX 论文投稿工具，属 paperlock→overfull→proofback�
 ```mermaid
 xychart-beta
     title "Amet13/shipout 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-13", "2026-12-15"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-13 27 → 2026-12-14 27（+0）
+2026-12-13 27 → 2026-12-15 27（+0）
 
 
 ---

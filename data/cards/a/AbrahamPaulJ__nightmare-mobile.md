@@ -2,9 +2,9 @@
 
 ⭐ 448 · Kotlin · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
-**安卓端 NPU 上运行 ComfyUI 式图/视频/音乐生成应用**
+**安卓端 ComfyUI 式节点图应用：本地生成图像/视频/音乐**
 
-面向 Android 手机的本地生成应用：以适配触控的节点图（ComfyUI 风格）组织图像、视频与音乐生成流程，在 Snapdragon Hexagon NPU 上运行 21 个以上模型（SD 1.5/SDXL、FLUX 系、Qwen Image、Wan 2.2 视频、ACE-Step 音乐等），无需服务器或账号。支持 inpaint/outpaint、ControlNet、LoRA、IP-Adapter、 civitai/HF 内置下载。要求 Android 12+ 与骁龙 Hexagon NPU，非骁龙芯片仅支持部分 GPU/CPU 模型；APK 不含模型，按需下载。许可为 CC BY-NC 4.0。
+面向安卓手机用户的生成式应用：以 ComfyUI 风格的节点图（支持触控与一键 Default 视图）在骁龙 Hexagon NPU 上运行文本生图、图生图、内绘/外绘、视频与音乐生成。基于 Local Dream 的 C++ 推理服务器分叉，包含对 stable-diffusion.cpp 与 ggml Hexagon 后端的 85 个补丁，支持 CivitAI/Hugging Face 内置下载 LoRA 与 .safetensors/GGUF 模型导入。需 Android 12+ 与骁龙 NPU 芯片，模型不随 APK 打包而按需下载；无骁龙芯片时可用 MNN/CPU 模型有限运行。许可为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
 - 触控节点图 + 一键 Default 视图，结果可还原为生成流程
-- Wan 2.2 14B 双专家从存储流式读取，可在 12GB 手机运行
-- 可直接导入 CivitAI 的 .safetensors/GGUF 微调模型，含 LoRA/ControlNet/IP-Adapter
-- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
+- Wan 2.2 14B 双专家从存储流式加载，12 GB 手机可运行
+- 本地 AUTOMATIC1111 /sdapi/v1/txt2img API，可被其他应用调用
+- NPU 故障定位：逐部件移回 CPU 渲染以识别出错部件
 
 ## 适用场景
 
-- 在手机上离线生成图片、视频和歌曲
-- 用节点图编排多模型图像工作流
+- 在手机上离线生成图像、视频与歌曲
+- 在手机上跑 ComfyUI 式的节点工作流
 - 把手机当作其他应用的本地图像生成后端
+- 在手机上导入并试用 CivitAI 微调模型与 LoRA
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
-> L30: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
-> L66: - **LoRA, ControlNet and IP-Adapter chosen per render** on SD 1.5 and SDXL, on an NPU whose models are compiled
+> L31: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
+> L76: Android 12 or newer and a Snapdragon with a Hexagon NPU. Models are not in the APK: each one downloads when you
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AbrahamPaulJ/nightmare-mobile 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 217 --> 464
-    line [237, 241, 248, 263, 277, 282, 293, 302, 311, 319, 323, 328, 336, 339, 343, 355, 360, 365, 369, 378, 395, 410, 422, 434, 444]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 221 --> 468
+    line [241, 248, 263, 277, 282, 293, 302, 311, 319, 323, 328, 336, 339, 343, 355, 360, 365, 369, 378, 395, 410, 422, 434, 444, 448]
 ```
 
-2026-11-15 237 → 2026-12-14 444（+207）
+2026-11-16 241 → 2026-12-15 448（+207）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `aa7ae3819314` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `f19dae17d3fa` · [字段定义](../../DATASET.md)*

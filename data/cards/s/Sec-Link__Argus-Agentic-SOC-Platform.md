@@ -2,15 +2,15 @@
 
 ⭐ 1,547 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Sec-Link/Argus-Agentic-SOC-Platform) · [官网](https://siem.seclink.info) · 组织维护 · 中文 README
 
-**开源 AI 原生 Agentic SOC 安全运营平台**
+**给安全运营团队的开源 AI 原生 SOC 平台**
 
-面向安全运营中心场景的开源平台，可整体部署为完整 SOC 平台，也可通过松耦合 API-first 架构接入既有安全生态。功能覆盖告警接入与管理、工单生命周期、CMDB 资产上下文、关联检测规则（Sigma）、工作流自动化编排，以及内置 AI 助手（对话式分析、MCP 工具注册与 JSON-RPC 连接、工单上下文查询与相似案例检索）。前端 Next.js，后端 Django + DRF，PostgreSQL 为主存储，支持 Docker Compose 与 Kubernetes 部署。
+Argus 定位为开源的 AI 原生 Agentic SOC 平台，可整体部署为安全运营平台或接入既有安全生态。产品把告警接入与检索、工单管理、CMDB 资产上下文、仪表盘、关联检测规则（Sigma）、工作流编排整合为一，并提供安全方向的 AI Assistant：对话界面、MCP 风格工具注册与 JSON-RPC 连接器、工单上下文查询、相似案例检索、CMDB 查询与可观测信息抽取。技术栈为 Next.js 前端 + Django/DRF 后端 + PostgreSQL（可选 Elasticsearch），通过 Docker Compose 或 Kubernetes 部署，工作流需另行部署 Prefect 服务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 AI 助手：MCP 风格工具注册与 JSON-RPC 连接、工单上下文查询与相似案例检索
-- 松耦合 API-first 架构，可扩展并接入既有 SOC 生态
-- Sigma 规则检测即代码、规则版本化与关联分析
-- 工作流编排、定时执行与审计日志
+- AI Assistant：对话界面 + MCP 风格工具注册与 JSON-RPC 连接器
+- 告警、工单、CMDB、仪表盘、关联检测、工作流编排一体化的 SOC 功能集
+- Sigma 规则的 detection-as-code 与规则版本管理
+- 提供 /api/v1/ REST API 与 Docker Compose / Kubernetes 部署方式
 
 ## 适用场景
 
-- 集中管理告警、工单与资产上下文的安全运营
-- 将告警处置流程编排为自动化工作流
-- 通过 AI 助手在工单上下文中做调查分析
-- 编写 Sigma 检测规则并统一运行
+- 把告警接告警、工单、资产上下文统一到一个安全运营平台里管理
+- 用 AI 助手在工单上下文里做安全分析与相似案例检索
+- 用工作流编排对告警和工单做自动化处置
+- 部署 Sigma 检测规则并做版本化维护
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L17: **Argus** is an open-source **AI-native Agentic SOC platform** designed for modern security operations.
-> L45: - **AI Assistant**: security-focused intelligent analysis and MCP tool integration
-> L28: At the same time, Argus is built with a **loosely coupled and API-first architecture**, allowing organizations to:
+> L67: ### AI Features
+> L82: 5. Intelligence Layer: AI Assistant offers conversation and tool-call capabilities, exposing MCP-style interfaces.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sec-Link/Argus-Agentic-SOC-Platform 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 1174 --> 1572
-    line [1207, 1218, 1231, 1246, 1250, 1256, 1265, 1282, 1301, 1319, 1332, 1349, 1356, 1366, 1386, 1410, 1426, 1443, 1459, 1469, 1489, 1522, 1527, 1532, 1539]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 1186 --> 1579
+    line [1218, 1231, 1246, 1250, 1256, 1265, 1282, 1301, 1319, 1332, 1349, 1356, 1366, 1386, 1410, 1426, 1443, 1459, 1469, 1489, 1522, 1527, 1532, 1539, 1547]
 ```
 
-2026-11-15 1,207 → 2026-12-14 1,539（+332）
+2026-11-16 1,218 → 2026-12-15 1,547（+329）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `b2468c41e382` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a567522226d0` · [字段定义](../../DATASET.md)*

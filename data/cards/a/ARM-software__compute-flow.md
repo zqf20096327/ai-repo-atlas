@@ -46,12 +46,12 @@ Arm 官方的端侧 AI/GenAI 应用 SDK：将 LiteRT、ExecuTorch、ONNX Runtime
 ```mermaid
 xychart-beta
     title "ARM-software/compute-flow 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-28", "2026-12-05", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-05", "2026-12-15"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-15 16 → 2026-12-14 18（+2）
+2026-11-16 16 → 2026-12-15 18（+2）
 
 
 ---

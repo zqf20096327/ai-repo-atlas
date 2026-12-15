@@ -2,9 +2,9 @@
 
 ⭐ 1,318 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/arkflow-rs/arkflow) · [官网](https://arkflow-rs.com/) · 组织维护
 
-**给开发者用的 Rust 流处理引擎，集成 LLM/嵌入/向量检索**
+**Rust 流处理引擎：接入 LLM/向量服务做实时数据管道**
 
-基于 Rust 与 Tokio 异步运行时的流处理引擎，支持 Kafka、MQTT、HTTP、文件、SQL 数据库、NATS、Pulsar、Redis 等多种输入输出源，内置 SQL 查询、Python UDF、JSON/Protobuf 编解码、VRL、窗口聚合等处理器。AI 集成方面提供 Embedding、LLM（OpenAI 兼容 API）、Qdrant/Milvus/pgvector 向量检索处理器与向量写入输出。提供 WAL 持久化投递、错误输出死信封装、可选 Hub 控制面，Docker 镜像与源码构建两种安装方式。
+基于 Rust 与 Tokio 异步运行时的流处理引擎，支持 Kafka、MQTT、HTTP、文件、SQL 数据库等多种输入输出源，内置 SQL 查询、Python UDF、JSON/Protobuf 编解码、VRL 等处理器，并提供可选的 WAL 持久化与错误输出/熔断机制。AI 相关部分以处理器组件形式存在：通过 OpenAI 兼容 API 批量生成 embedding 与 chat completions，支持 Qdrant/Milvus/pgvector 的向量检索与写入。以 Docker 镜像（GHCR）与源码构建方式提供，经 YAML 配置运行；已列入 CNCF Cloud Native Landscape。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 输入输出覆盖 Kafka/MQTT/HTTP/SQL/NATS/Pulsar/Redis 等 20+ 组件
-- LLM 与 Embedding 处理器对接 OpenAI 兼容 API
-- 向量检索处理器支持 Qdrant、Milvus、pgvector 三种后端
-- WAL 持久化实现 at-least-once 投递，事务性 sink 可选 exactly-once
+- 多种输入输出源（Kafka/MQTT/HTTP/文件/SQL/NATS 等）与模块化组件设计
+- LLM/embedding 处理器经 OpenAI 兼容 API 调用，带并发上限控制
+- 支持 Qdrant、Milvus、pgvector 的向量检索与向量写入输出
+- 会话/滚动窗口缓冲、错误死信信封与熔断机制
 
 ## 适用场景
 
-- 从 Kafka 读取数据流，调用 LLM 做逐行分析后写回
-- 为文本列批量生成嵌入并写入向量数据库
-- 物联网场景通过 MQTT/Modbus 采集数据做实时处理
-- 用 SQL/Python UDF 做流式数据转换与复杂事件处理
+- 从 Kafka 读取流数据经 SQL/UDF 处理后写回多个目标
+- 流式数据经 LLM/embedding 处理后写入向量数据库
+- 物联网设备数据经 MQTT/Modbus 接入做实时处理
+- 带窗口聚合与错误兜底的流管道运维场景
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12: High performance Rust stream processing engine seamlessly integrates AI capabilities,
-> L14: It not only supports multiple input/output sources and processors, but also integrates LLM, embedding, and vector-s
-> L28: - **Powerful Processing**: Built-in SQL queries, Python UDFs, JSON processing, Protobuf encoding/decoding, batch pr
+> L129: - **Embedding** (`embedding`): Batch-embed a text column via an OpenAI-compatible API and append vector columns
+> L130: - **LLM** (`llm`): Send each row to an OpenAI-compatible chat completions API with bounded concurrency and append 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arkflow-rs/arkflow 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-09", "2026-12-13", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-09", "2026-12-13", "2026-12-15"]
     y-axis "stars" 1315 --> 1320
     line [1316, 1317, 1319, 1318, 1319, 1318, 1318]
 ```
 
-2026-11-15 1,316 → 2026-12-14 1,318（+2）
+2026-11-16 1,316 → 2026-12-15 1,318（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e15d66192f44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `cb961565940b` · [字段定义](../../DATASET.md)*

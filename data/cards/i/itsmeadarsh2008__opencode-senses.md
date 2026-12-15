@@ -45,12 +45,12 @@ OpenCode 编辑器的视觉插件（TypeScript）加自动配置的 Python 运�
 ```mermaid
 xychart-beta
     title "itsmeadarsh2008/opencode-senses 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 93 --> 96
+    line [94, 95]
 ```
 
-2026-11-15 94 → 2026-12-14 94（+0）
+2026-11-16 94 → 2026-12-15 95（+1）
 
 
 ---

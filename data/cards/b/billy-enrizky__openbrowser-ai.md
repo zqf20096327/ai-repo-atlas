@@ -2,15 +2,15 @@
 
 ⭐ 448 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
 
-**用 LLM 写代码驱动 CDP 的浏览器自动化框架**
+**LLM 写 Python 代码驱动的浏览器自动化框架**
 
-Python 编写的浏览器自动化框架，结合 Chrome DevTools Protocol 直连与 CodeAgent 架构：LLM 在持久命名空间中生成并执行 Python 代码，自主完成页面导航、交互与信息抽取。提供 CLI 常驻守护进程、批量抓取、工作流录制回放、视频录制、CAPTCHA 检测与人机交接、MCP Server 及插件/技能包。支持 15 家 LLM 供应商与本地模型，通过 pip/brew/uv/源码安装，要求 Python 3.12+。托管版提供云端面板但需加入等待名单。
+基于 CDP 直连与 CodeAgent 架构的浏览器自动化框架：LLM 在持久命名空间中编写并执行 Python 代码，完成网页导航、交互与信息抽取。提供 MCP Server 供 Claude Desktop/Claude Code 等助手调用、CLI 守护进程、批量抓取、会话录制与回放、CAPTCHA 检测与可选人工/服务商交接。支持 15 家 LLM 提供商，自动检测本地 Chromium 系浏览器，无需单独安装浏览器；提供托管云版 waiting list。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,40 @@ Python 编写的浏览器自动化框架，结合 Chrome DevTools Protocol 直�
 
 ## 能力要点
 
-- CodeAgent 架构：LLM 在持久命名空间中写 Python 代码操作浏览器
-- 原生 CDP 直连通信，支持 Chromium 系浏览器自动检测
-- CAPTCHA 本地分类检测与 opt-in 的 2Captcha/CapSolver/音频转写处理
-- MCP Server 供 Claude Desktop/Claude Code/Codex 等接入，含 8 个引导技能包
+- CodeAgent 架构：LLM 写 Python 代码在持久命名空间中执行
+- 原生 CDP 通信与批量抓取（scrape_pages，有界并发）
+- MCP Server 支持 Claude Desktop、Claude Code、Codex 等客户端
+- 工作流录制可回放并导出为 Jupyter notebook 或爬虫代码
 
 ## 适用场景
 
-- 自动化抓取电商商品页面数据
-- 自动填写网页表单或预订流程
-- 批量抓取多 URL 并输出 JSON/JSONL
-- 通过 MCP 把浏览器操作接入 AI 助手
+- 自动抓取电商商品页面数据
+- 自动填写网页表单或预订机票
+- 为 AI 助手接入浏览器操作 MCP 能力
+- 录制并回放浏览器工作流生成爬虫代码
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` `工作流自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L30: **AI-powered browser automation using CodeAgent and CDP (Chrome DevTools Protocol)**
-> L32: OpenBrowser is a framework for intelligent browser automation. The framework combines direct CDP communication with
-> L46: - **15 LLM Providers** - OpenAI, Anthropic, Google, Groq, AWS Bedrock, Azure, Ollama, DeepSeek, Cerebras, OpenRoute
+> L38: OpenBrowser is a framework for intelligent browser automation. The framework combines direct CDP communication with
+> L48: - **CodeAgent Architecture** - LLM writes Python code in a persistent Jupyter-like namespace for browser automation
+> L53: - **MCP Server** - Model Context Protocol for Claude Desktop, Claude Code, Codex, OpenCode, and other AI assistants
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "billy-enrizky/openbrowser-ai 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 264 --> 452
-    line [279, 280, 290, 334, 379, 405, 421, 437]
+    title "billy-enrizky/openbrowser-ai 星数(近 9 点)"
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 263 --> 464
+    line [279, 280, 290, 334, 379, 405, 421, 437, 448]
 ```
 
-2026-11-15 279 → 2026-12-14 437（+158）
+2026-11-16 279 → 2026-12-15 448（+169）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `69e9afe95649` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `d9d61500b49d` · [字段定义](../../DATASET.md)*

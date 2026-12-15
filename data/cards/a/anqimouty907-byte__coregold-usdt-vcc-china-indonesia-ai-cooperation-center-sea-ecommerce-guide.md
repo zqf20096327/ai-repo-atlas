@@ -39,6 +39,18 @@
 > L8: 随着东南亚 AI 应用与跨境电商蓬勃发展，越来越多出海卖家、软件服务商和商务团队频繁往返雅加达、新加坡、吉隆坡等地。日常运营中，支付需求横跨三大板块：**① 线上 SaaS 与 AI 订阅**（ChatGPT、Claude、多语种 
 > L13: **CoreGold 提供的均为美国发行的卡 BIN**，按用途精准覆盖 **AI 工具**、**海外电商、广告投放及云服务**、**Apple Pay / Google Pay** 及应用商店等场景，真正实现“一个钱包、全业务线
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `5b0cd43f8c9f` · [字段定义](../../DATASET.md)*

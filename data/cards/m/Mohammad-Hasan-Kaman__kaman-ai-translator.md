@@ -45,13 +45,13 @@ Persian-first 的 PyQt6 桌面应用，将 PDF/EPUB 整书翻译为学术风格�
 
 ```mermaid
 xychart-beta
-    title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-14"]
+    title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 6 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15"]
     y-axis "stars" 69 --> 76
-    line [70, 72, 73, 74, 75]
+    line [70, 72, 73, 74, 75, 75]
 ```
 
-2026-11-15 70 → 2026-12-14 75（+5）
+2026-11-16 70 → 2026-12-15 75（+5）
 
 
 ---

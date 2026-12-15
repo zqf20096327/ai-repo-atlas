@@ -45,12 +45,12 @@ LAAGAM 公开其内部公司知识与业务系统的构建方法：包括 agent 
 ```mermaid
 xychart-beta
     title "usecompai/compound-operations-model 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-15 32 → 2026-12-14 32（+0）
+2026-11-16 32 → 2026-12-15 32（+0）
 
 
 ---

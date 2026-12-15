@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lotar/dunno-engine 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 76 --> 90
-    line [77, 89]
+    title "lotar/dunno-engine 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 76 --> 92
+    line [77, 89, 91]
 ```
 
-2026-12-13 77 → 2026-12-14 89（+12）
+2026-12-13 77 → 2026-12-15 91（+14）
 
 
 ---

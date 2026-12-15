@@ -2,9 +2,9 @@
 
 ⭐ 546 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
 
-**Python 库：在 Pokémon Showdown 上构建对战 bot 与 RL 实验**
+**面向宝可梦 Showdown 对战 bot 的 Python 接口库**
 
-poke-env 是一个连接 Pokémon Showdown 对战服务器的 Python 接口库，用于构建脚本化 agent、自博弈实验和强化学习工作流。用户可通过继承 Player 类并覆写 choose_move 实现自定义 bot，库内置 RandomPlayer 等可直接对战的玩家实现。要求 Python >= 3.10 与可访问的 Showdown 服务器，训练与本地开发推荐自建服务器（--no-security 关闭限流）。数据文件改编自 Showdown 的 js 数据文件，文档托管于 Read the Docs。
+poke-env 是一个 Python 库，用于在 Pokemon Showdown 上构建脚本化 agent、自博弈实验与强化学习工作流。用户通过 pip 安装后，连接一个 Pokemon Showdown 服务器（本地开发服务器需 git clone 源码并用 npm 安装），子类化 Player 并覆写 choose_move 即可实现自定义 bot；内置 RandomPlayer 可直接运行本地对战验证环境。要求 Python >= 3.10。文档与示例发布在 Read the Docs，并附 BibTeX 引用信息。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ poke-env 是一个连接 Pokémon Showdown 对战服务器的 Python 接口库�
 
 ## 能力要点
 
-- 通过继承 Player 并覆写 choose_move 构建自定义对战 bot
-- 内置 RandomPlayer，可开箱运行两个 bot 的本地对战
-- 支持脚本化 agent、自博弈实验与强化学习工作流
-- 数据文件改编自 Pokémon Showdown 的 js 数据文件
+- 提供 Player 抽象，子类化并覆写 choose_move 即可构建对战 bot
+- 内置 RandomPlayer，两条内置玩家对战即可验证本地环境
+- 支持自博弈实验与强化学习工作流
+- 数据文件改编自 Pokemon Showdown 的 js 数据文件
 
 ## 适用场景
 
-- 训练强化学习 agent 在 Pokémon 对战梯子上对战
-- 搭建本地 Showdown 服务器进行自博弈实验
-- 基于 Smogon 使用统计生成对战队伍
+- 为 Pokemon Showdown 编写对战 bot
+- 搭建宝可梦对战的强化学习训练环境
+- 在本地服务器上做自博弈实验
+- 在 pkmn.bot / vgc.bot 上与其他 bot 测试
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: `poke-env` is a Python library for building scripted agents, self-play
-> L10: experiments, and reinforcement learning workflows on
-> L11: Pokemon Showdown.
+> L10: `poke-env` is a Python library for building scripted agents, self-play
+> L11: experiments, and reinforcement learning workflows on
+> L52: To build your own bot, subclass `Player` and override `choose_move`. The
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hsahovic/poke-env 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-15"]
     y-axis "stars" 540 --> 547
     line [542, 541, 542, 544, 545, 546, 546]
 ```
 
-2026-11-15 542 → 2026-12-14 546（+4）
+2026-11-16 542 → 2026-12-15 546（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `55a665a2befc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `17d8503356a5` · [字段定义](../../DATASET.md)*

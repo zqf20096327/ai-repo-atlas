@@ -2,9 +2,9 @@
 
 ⭐ 2,257 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向学习者与开发者的提示工程与上下文学习论文资源清单**
+**面向 LLM 学习者的提示工程与上下文学习论文资源清单**
 
-EgoAlpha Lab 维护的 Awesome 类型资源仓库，围绕 In-Context Learning 与 Prompt Engineering 组织资料：收录 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation & Reliability、Agent、Multimodal Prompt、Prompt Application 等分类的论文列表（附 PDF 链接），并提供 Playground（可试验提示的 LLM）、ChatGPT 提示示例与基于 LangChain 的 LLM 使用入门指南。仓库声称每日更新，本身不含可安装的软件，定位为学习与研究资料汇编。
+EgoAlpha Lab 维护的 awesome 类资源聚合仓库，按 Survey、Prompt Engineering（设计/CoT/上下文学习/RAG/评测）、Agent、多模态提示、应用等类别组织论文条目，并链接 arXiv PDF；另含每日更新的 Trending 论文板块、供提示实验的 LLM Playground、提示技巧与 ChatGPT 提示示例，以及基于 LangChain 的大模型上手指南。仓库以清单和教程为主，本身不提供可安装的软件。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ EgoAlpha Lab 维护的 Awesome 类型资源仓库，围绕 In-Context Learning �
 
 ## 能力要点
 
-- 按 9 个主题分类的论文清单，附 arXiv/PDF 跳转链接
-- 提供 Prompt Playground 与 ChatGPT 提示示例
-- 含基于 LangChain 的 LLM 快速上手使用指南
-- 声明每日更新并维护 AI Spotlight 趋势论文栏目
+- 按 Prompt Engineering / Chain of Thought / In-context Learning / RAG / Agent / 多模态等类别组织论文清单
+- 每日更新的 AI Spotlight 论文板块，附 arXiv 链接
+- 提供 ChatGPT 提示示例与基于 LangChain 的 LLM 使用指南
+- 提供可进行提示实验的 LLM Playground 入口
 
 ## 适用场景
 
-- 系统查找上下文学习与思维链方向的论文
-- 为提示工程学习挑选入门资料与提示示例
-- 跟踪 RAG、Agent、多模态提示等方向的最新研究
+- 查找上下文学习与提示工程方向的最新论文
+- 学习 Chain-of-Thought 等提示技术
+- 参考现成 ChatGPT 提示示例用于日常工作
+- 通过 LangChain 指南快速上手大语言模型
 
 ## 场景标签
 
-`精选清单` `提示工程` `教程课程` · 领域:Agent 开发
+`精选清单` `教程课程` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
-> L16: The resources include:
+> L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
 > L76: # 📜 Papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EgoAlpha/prompt-in-context-learning 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14"]
+    title "EgoAlpha/prompt-in-context-learning 星数(近 9 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 2250 --> 2258
-    line [2253, 2251, 2252, 2253, 2254, 2255, 2256, 2257]
+    line [2253, 2251, 2252, 2253, 2254, 2255, 2256, 2257, 2257]
 ```
 
-2026-11-15 2,253 → 2026-12-14 2,257（+4）
+2026-11-16 2,253 → 2026-12-15 2,257（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2dc915a7128d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a1d6ed0c63d3` · [字段定义](../../DATASET.md)*

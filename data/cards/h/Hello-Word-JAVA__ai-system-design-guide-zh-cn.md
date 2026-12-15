@@ -42,6 +42,18 @@
 > L31: 这是一份实用且持续更新的指南，涵盖 AI 系统设计、RAG 架构、LLM 工程、智能体 AI（Agentic AI）、MCP 与 A2A 协议以及 AI 工程面试准备。内容覆盖生产级模式、模型选型、评测（Evaluation）以及
 > L104: - 面向 Staff 级工程师的生产级 AI 系统设计参考手册（涵盖 RAG、智能体、MCP、Eval 流水线以及多租户隔离（Multi-Tenant Isolation））。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hello-Word-JAVA/ai-system-design-guide-zh-cn 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `ed99441cca5f` · [字段定义](../../DATASET.md)*

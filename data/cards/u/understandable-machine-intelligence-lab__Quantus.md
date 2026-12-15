@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "understandable-machine-intelligence-lab/Quantus 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-12-02", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 679 --> 683
-    line [680, 681, 682, 681, 682, 682]
+    title "understandable-machine-intelligence-lab/Quantus 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-02", "2026-12-09", "2026-12-15"]
+    y-axis "stars" 680 --> 683
+    line [681, 682, 681, 682, 682]
 ```
 
-2026-11-15 680 → 2026-12-14 682（+2）
+2026-11-16 681 → 2026-12-15 682（+1）
 
 
 ---

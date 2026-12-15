@@ -46,13 +46,13 @@ NeoLabs Systems 开发的自托管个人 AI agent，运行在用户自有硬件�
 
 ```mermaid
 xychart-beta
-    title "NeoLabs-Systems/NeoAgent 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-12-14"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    title "NeoLabs-Systems/NeoAgent 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
+    y-axis "stars" 26 --> 29
+    line [27, 28, 28]
 ```
 
-2026-11-15 26 → 2026-12-14 28（+2）
+2026-11-16 27 → 2026-12-15 28（+1）
 
 
 ---

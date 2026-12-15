@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
+    title "ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 3 --> 39
-    line [6, 29, 36]
+    line [6, 29, 36, 36]
 ```
 
-2026-12-12 6 → 2026-12-14 36（+30）
+2026-12-12 6 → 2026-12-15 36（+30）
 
 
 ---

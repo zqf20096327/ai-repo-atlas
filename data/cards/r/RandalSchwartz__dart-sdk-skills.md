@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RandalSchwartz/dart-sdk-skills 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-13", "2026-12-14"]
+    title "RandalSchwartz/dart-sdk-skills 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 34 --> 40
-    line [35, 37, 39]
+    line [35, 37, 39, 39]
 ```
 
-2026-11-15 35 → 2026-12-14 39（+4）
+2026-11-16 35 → 2026-12-15 39（+4）
 
 
 ---

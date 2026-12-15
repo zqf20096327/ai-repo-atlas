@@ -41,6 +41,18 @@
 > L19: What I wanted to know was whether the experts themselves could share information. Take two off-the-shelf MoEs that 
 > L105: The tests, the leak audits and a mock version of the chat all run on CPU. The real 30B runs need two 65 GB GPUs, o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dev-boz/BLaMMoE 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-14 10 → 2026-12-15 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6bb62f2a1a33` · [字段定义](../../DATASET.md)*

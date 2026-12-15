@@ -45,12 +45,12 @@ datawork 是面向 Windows 10 及以上系统的本地优先个人 AI Agent 桌�
 ```mermaid
 xychart-beta
     title "jkjoker/datawork 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-15 19 → 2026-12-14 19（+0）
+2026-11-16 19 → 2026-12-15 19（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhengzhentao86/doubao-video-comparison 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 3 --> 11
-    line [4, 7, 10]
+    title "zhengzhentao86/doubao-video-comparison 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 15
+    line [4, 7, 10, 14]
 ```
 
-2026-12-12 4 → 2026-12-14 10（+6）
+2026-12-12 4 → 2026-12-15 14（+10）
 
 
 ---

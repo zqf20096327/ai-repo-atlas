@@ -42,6 +42,18 @@
 > L8: Inkset works with any coding agent that reads Markdown skills: **Claude Code**, **Codex**, **Devin**, **Cursor**, **
 > L12: - **17 skills**, from a full identity project (`new`) down to single tasks such as drawing a wordmark, spacing a lo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SeanLuis/inkset 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `cd4c89deeae8` · [字段定义](../../DATASET.md)*

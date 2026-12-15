@@ -41,6 +41,18 @@
 > L5: Type what you want in plain English. urPal researches it, plans it and does it on your PC,
 > L34: ### 💻 Real computer use
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sh1fuIs/urPal 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-14 6 → 2026-12-15 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a98b68d76149` · [字段定义](../../DATASET.md)*

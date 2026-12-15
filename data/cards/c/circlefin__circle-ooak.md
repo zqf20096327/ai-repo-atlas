@@ -46,12 +46,12 @@ Circle OOAK 是 OpenAI Agents SDK 的扩展包：提供 @agent_tool（支持对�
 ```mermaid
 xychart-beta
     title "circlefin/circle-ooak 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-15 20 → 2026-12-14 20（+0）
+2026-11-16 20 → 2026-12-15 20（+0）
 
 
 ---

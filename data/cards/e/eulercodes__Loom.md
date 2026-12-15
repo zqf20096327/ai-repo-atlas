@@ -42,6 +42,18 @@ Loom 是一个 Qt 6 桌面应用：为指定包创建 Python 虚拟环境，扫�
 > L29: - **Leakage, numerics and training checks.** Fast offline rules on every pipeline; an LLM adds a deeper review with
 > L23: - **Environments handled for you.** Create a venv, `pip install`, list installed packages, all from the app.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eulercodes/Loom 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `a09a3779c289` · [字段定义](../../DATASET.md)*

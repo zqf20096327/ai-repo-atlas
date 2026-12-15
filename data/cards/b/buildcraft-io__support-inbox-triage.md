@@ -40,6 +40,18 @@
 > L3: For every message that reaches the bank's support inbox, this system picks one of seven queues (FRAUD, CARDS, CHARGE
 > L62: A message goes through the saved TF-IDF and logistic regression model, which gives a probability for each of the 77
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "buildcraft-io/support-inbox-triage 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2a9f0d84d27f` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Golang 编写的 Model Context Protocol (MCP) 客户端库：开发者以统一 
 ```mermaid
 xychart-beta
     title "yincongcyincong/mcp-client-go 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
     y-axis "stars" 148 --> 151
     line [150, 149, 149]
 ```
 
-2026-11-15 150 → 2026-12-14 149（-1）
+2026-11-16 150 → 2026-12-15 149（-1）
 
 
 ---

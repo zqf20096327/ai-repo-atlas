@@ -2,15 +2,15 @@
 
 ⭐ 19,075 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lightgbm-org/LightGBM) · [官网](https://lightgbm.readthedocs.io/en/latest/) · 组织维护
 
-**机器学习用户：基于决策树的分布式梯度提升框架**
+**梯度提升框架：为排序、分类等机器学习任务提供训练与预测**
 
-LightGBM 是基于决策树算法的梯度提升框架（GBT/GBDT/GBRT/GBM/MART），用于排序、分类等机器学习任务。支持并行、分布式与 GPU 训练，可处理大规模数据。官方提供 Python、R 包，以及 CUDA 版本和 SWIG 封装，并通过 PyPI、conda、CRAN、NuGet、Winget 等渠道分发。文档托管于 readthedocs，另收录数十个非官方生态项目（PMML 转换、Spark/Kubernetes 集成、各语言绑定、可解释性与可视化工具等）。
+基于决策树算法的梯度提升（GBT/GBDT/GBRT/GBM/MART）框架，支持并行、分布式与 GPU 训练，可处理大规模数据，用于排序、分类等机器学习任务。提供 Python、R、C++ 等多语言包，经 PyPI、conda、CRAN、NuGet、Winget 等渠道分发。文档站点由本仓库生成；提供 FLAML 与 Optuna 自动调参的集成示例；维护者列出大量非官方外部仓库覆盖模型转换、推理加速、Spark/Kubernetes 集成等场景。项目 2026 年 3 月从 Microsoft/LightGBM 迁移至 lightgbm-org/LightGBM。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -25,39 +25,39 @@ LightGBM 是基于决策树算法的梯度提升框架（GBT/GBDT/GBRT/GBM/MART�
 
 ## 能力要点
 
-- 基于决策树的梯度提升框架，用于排序、分类等任务
-- 支持并行、分布式与 GPU 学习，可处理大规模数据
-- 官方提供 Python/R 包及 CUDA、SWIG 构建，多渠道分发
-- 收录大量第三方生态：Spark/K8s 集成、多语言绑定、模型转换与可解释工具
+- 支持并行、分布式与 GPU 学习（L28）
+- 提供 Python/R/C# 等多语言发行包（PyPI/conda/CRAN/NuGet/Winget）
+- 文档站点由仓库生成并含示例与参数清单
+- 列出 PMML/ONNX 转换、GPU 推理等外部生态项目
 
 ## 适用场景
 
-- 大规模数据的分类、排序等表格机器学习任务
-- 多机分布式训练加速模型迭代
-- 参加 Kaggle 等机器学习竞赛
-- 在 Spark/Ray/Kubernetes 等平台上运行梯度提升训练
+- 对表格数据训练分类或排序模型
+- 多机分布式训练大规模数据集
+- 通过 FLAML/Optuna 做超参数自动调优
+- 将模型转换为 PMML/ONNX 或编译部署到其他语言
 
 ## 场景标签
 
- · 领域:机器学习框架
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L27: LightGBM is a gradient boosting framework that uses tree based learning algorithms. It is designed to be distribute
-> L32: - Support of parallel, distributed, and GPU learning.
+> L23: LightGBM is a gradient boosting framework that uses tree based learning algorithms. It is designed to be distribute
+> L28: - Support of parallel, distributed, and GPU learning.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lightgbm-org/LightGBM 星数(近 23 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 18974 --> 19083
-    line [18983, 18984, 18990, 18992, 18994, 18996, 18995, 19000, 19007, 19012, 19019, 19025, 19034, 19044, 19048, 19049, 19048, 19052, 19060, 19065, 19067, 19072, 19074]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 18975 --> 19084
+    line [18984, 18990, 18992, 18994, 18996, 18995, 19000, 19007, 19012, 19019, 19025, 19034, 19044, 19048, 19049, 19048, 19052, 19060, 19065, 19067, 19072, 19074, 19075]
 ```
 
-2026-11-15 18,983 → 2026-12-14 19,074（+91）
+2026-11-16 18,984 → 2026-12-15 19,075（+91）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `16b9e3aa1f36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `dc3b89b16111` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SaschaHeyer/model-bunker 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 48 --> 63
-    line [49, 62]
+    title "SaschaHeyer/model-bunker 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 48 --> 65
+    line [49, 62, 64]
 ```
 
-2026-12-13 49 → 2026-12-14 62（+13）
+2026-12-13 49 → 2026-12-15 64（+15）
 
 
 ---

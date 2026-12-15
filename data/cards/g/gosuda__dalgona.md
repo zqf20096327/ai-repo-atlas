@@ -41,6 +41,18 @@ Go 编写的编码 agent 运行框架，提供两个二进制：`dal` 进程内�
 > L10: `dal` and `dalgona` give you a coding harness that keeps thread history append-only, terminal scrollback stable, an
 > L15: - **Pre-delta fallback:** Supports 19 built-in model providers (`anthropic`, `antigravity`, `chatgpt`, `commandcode
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gosuda/dalgona 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
+```
+
+2026-12-14 59 → 2026-12-15 59（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `45be73b4f922` · [字段定义](../../DATASET.md)*

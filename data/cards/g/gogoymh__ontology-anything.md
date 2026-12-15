@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gogoymh/ontology-anything 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 106 --> 434
-    line [133, 407]
+    title "gogoymh/ontology-anything 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 91 --> 596
+    line [133, 407, 554]
 ```
 
-2026-12-13 133 → 2026-12-14 407（+274）
+2026-12-13 133 → 2026-12-15 554（+421）
 
 
 ---

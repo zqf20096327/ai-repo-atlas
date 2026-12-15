@@ -2,9 +2,9 @@
 
 ⭐ 1,479 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
 
-**给企业提供统一 AI 模型接入与用量治理的私有网关**
+**企业 AI 模型访问治理网关：路由、权限、成本归因与账单对账**
 
-Go 编写、以 Docker Compose 或 systemd 原生方式部署的企业 Token 治理网关，在每次模型调用前施加路由、权限、配额与预算控制：按场景/成本/健康度/fallback 策略选模型，按项目与团队分发 API key 而非复制上游密钥，用量日志归属到用户/项目/模型，并与上游账单做对账。提供用户/团队负责人/管理员三类工作台，默认 SQLite 单机部署，PostgreSQL 支持多实例，控制台支持英中日俄四种语言。
+TokenHub 为企业提供 AI 模型生命周期治理层，覆盖上游接入、项目密钥、路由策略、用量归因、预算控制与账单对账。核心机制包括按用户/项目/团队的密钥与配额管理、带优先级/权重/故障转移的路由策略、按团队角色的三个工作区（用户/组长/管理员）、OAuth/OIDC 企业登录与 RBAC 审计。API 层提供 OpenAI 兼容端点及 Anthropic Messages 协议。默认 SQLite 私有部署，支持 PostgreSQL 多实例水平扩展，提供 systemd 原生安装与 Docker Compose 部署，控制台支持四种界面语言。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Go 编写、以 Docker Compose 或 systemd 原生方式部署的企业 Token 治
 
 ## 能力要点
 
-- OpenAI 兼容 API（chat/completions、embeddings、images）与 Anthropic Messages API
-- 原生 Provider 适配器覆盖 OpenAI/Azure/Anthropic/Gemini/DeepSeek/Qwen 等，含 150+ 模板
-- 用量分析与请求日志按用户/项目/团队/模型/成本中心归属
-- SQLite-first 私有部署，支持 systemd 与 Docker Compose，PostgreSQL 多实例
+- OpenAI 兼容 API 与 Anthropic Messages 协议端点（chat/embeddings/rerank/images）
+- 原生 Provider 适配器覆盖 OpenAI、Azure OpenAI、Anthropic、Gemini、DeepSeek、Qwen 等，另有 150+ 模板
+- 用户/组长/管理员三角色工作区与 OAuth/OIDC、RBAC、审计
+- SQLite 单机部署与 PostgreSQL 多实例扩展，systemd/Docker Compose 双安装方式
 
 ## 适用场景
 
-- 企业内部为各团队统一分发受控的模型访问 key 与配额
-- 财务与平台团队核对内部用量与上游账单，解释 AI 成本
-- 管理员通过路由策略切换模型而无需改写客户端代码
+- 企业统一管理多团队多项目的模型密钥与配额
+- 按场景/成本/健康度配置模型路由与故障转移策略
+- 将内部用量与上游账单对账并做成本归因
+- 私有化部署一套企业级模型访问网关
 
 ## 场景标签
 
@@ -38,20 +39,21 @@ Go 编写、以 Docker Compose 或 systemd 原生方式部署的企业 Token 治
 ## 证据(README 行号)
 
 > L5:  TokenHub is enterprise Token Governance infrastructure for AI: model routing, access control, token cost optimizati
-> L26: TokenHub gives enterprises a governance layer for the AI model lifecycle, from provider access and project keys to 
+> L37: Many open source AI gateways focus on provider fan-out: one endpoint that can call many upstreams. That helps devel
+> L65: - OpenAI-compatible model APIs: `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`; Anthropic Messages APIs:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "astaxie/TokenHub 星数(近 21 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
-    y-axis "stars" 1441 --> 1479
-    line [1444, 1447, 1448, 1450, 1449, 1450, 1449, 1451, 1453, 1454, 1459, 1462, 1464, 1466, 1469, 1470, 1469, 1471, 1473, 1476, 1476]
+    title "astaxie/TokenHub 星数(近 20 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    y-axis "stars" 1444 --> 1482
+    line [1447, 1448, 1450, 1449, 1450, 1449, 1451, 1453, 1454, 1459, 1462, 1464, 1466, 1469, 1470, 1469, 1471, 1473, 1476, 1479]
 ```
 
-2026-11-15 1,444 → 2026-12-14 1,476（+32）
+2026-11-16 1,447 → 2026-12-15 1,479（+32）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `7ef3216951af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `cead1054963d` · [字段定义](../../DATASET.md)*

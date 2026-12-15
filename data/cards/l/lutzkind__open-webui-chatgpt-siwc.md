@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lutzkind/open-webui-chatgpt-siwc 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-29", "2026-12-14"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 10, 10]
+    title "lutzkind/open-webui-chatgpt-siwc 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-29", "2026-12-15"]
+    y-axis "stars" 7 --> 11
+    line [8, 10, 10]
 ```
 
-2026-11-11 7 → 2026-12-14 10（+3）
+2026-11-12 8 → 2026-12-15 10（+2）
 
 
 ---

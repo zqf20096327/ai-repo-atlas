@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jiayuqi7813/crack-open-models-dgx-spark 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-25", "2026-12-14"]
+    title "jiayuqi7813/crack-open-models-dgx-spark 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-14", "2026-12-15"]
     y-axis "stars" 72 --> 77
-    line [73, 75, 76]
+    line [73, 75, 76, 76]
 ```
 
-2026-11-15 73 → 2026-12-14 76（+3）
+2026-11-16 73 → 2026-12-15 76（+3）
 
 
 ---

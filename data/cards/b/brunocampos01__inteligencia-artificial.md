@@ -46,12 +46,12 @@ ufsc INE5633「智能系统」课程的课堂笔记与习题仓库（葡萄牙�
 ```mermaid
 xychart-beta
     title "brunocampos01/inteligencia-artificial 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-13", "2026-12-15"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-13 15 → 2026-12-14 15（+0）
+2026-12-13 15 → 2026-12-15 15（+0）
 
 
 ---

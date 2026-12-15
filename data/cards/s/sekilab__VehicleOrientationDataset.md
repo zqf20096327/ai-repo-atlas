@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sekilab/VehicleOrientationDataset 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-15 91 → 2026-12-14 91（+0）
+2026-11-16 91 → 2026-12-15 91（+0）
 
 
 ---

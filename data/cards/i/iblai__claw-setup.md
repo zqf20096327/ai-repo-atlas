@@ -45,12 +45,12 @@ ibl.ai 维护的仓库，提供在 Debian/Ubuntu VPS 上部署 OpenClaw 或 NVID
 ```mermaid
 xychart-beta
     title "iblai/claw-setup 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-15 12 → 2026-12-14 12（+0）
+2026-11-16 12 → 2026-12-15 12（+0）
 
 
 ---

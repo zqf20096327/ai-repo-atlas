@@ -41,6 +41,18 @@
 > L127: 1. `wat` sends the model what failed: the command, its exit code, the last lines of output and a few
 > L131: 3. `Query(...)` reads the machine; `Mutation(...)` names a typed tool, and only a button's action can
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChloeVPin/Wat 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-14 4 → 2026-12-15 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `368d3297b4f8` · [字段定义](../../DATASET.md)*

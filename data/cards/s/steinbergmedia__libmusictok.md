@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "steinbergmedia/libmusictok 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 55, 55]
+    title "steinbergmedia/libmusictok 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 53 --> 56
+    line [54, 55, 55]
 ```
 
-2026-11-15 53 → 2026-12-14 55（+2）
+2026-11-16 54 → 2026-12-15 55（+1）
 
 
 ---

@@ -46,12 +46,12 @@ OpenMetadata 官方多语言 SDK（Python/TypeScript/Java/CLI/n8n 节点），�
 ```mermaid
 xychart-beta
     title "open-metadata/ai-sdk 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-15 16 → 2026-12-14 17（+1）
+2026-11-16 16 → 2026-12-15 17（+1）
 
 
 ---

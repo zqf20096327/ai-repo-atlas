@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/JavaScript-AI-Buildathon 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-14"]
+    x-axis ["2026-11-07", "2026-12-15"]
     y-axis "stars" 123 --> 125
     line [124, 124]
 ```
 
-2026-11-06 124 → 2026-12-14 124（+0）
+2026-11-07 124 → 2026-12-15 124（+0）
 
 
 ---

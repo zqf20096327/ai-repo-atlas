@@ -43,13 +43,13 @@ Spring AI Alibaba 项目的官方文档站点源码，基于 Docusaurus 构建�
 
 ```mermaid
 xychart-beta
-    title "spring-ai-alibaba/website 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "spring-ai-alibaba/website 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-15 69 → 2026-12-14 70（+1）
+2026-11-16 70 → 2026-12-15 70（+0）
 
 
 ---

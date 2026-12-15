@@ -41,6 +41,18 @@
 > L10: One GGUF file in, chat out over OpenAI-, Anthropic- and Ollama-compatible HTTP
 > L44: - **One server, three APIs.** OpenAI (`/v1/*`), Anthropic (`/v1/messages`, so
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amarbarosys/mojo-baro 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-14 11 → 2026-12-15 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `9203d3f620a0` · [字段定义](../../DATASET.md)*

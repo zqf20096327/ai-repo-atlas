@@ -44,13 +44,13 @@ Stability AI 的 Stable Codec 系列模型官方仓库，提供 stable-codec-spe
 
 ```mermaid
 xychart-beta
-    title "Stability-AI/stable-codec 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-14"]
-    y-axis "stars" 444 --> 449
-    line [445, 446, 447, 448, 448]
+    title "Stability-AI/stable-codec 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-15"]
+    y-axis "stars" 445 --> 449
+    line [446, 447, 448, 448]
 ```
 
-2026-11-15 445 → 2026-12-14 448（+3）
+2026-11-16 446 → 2026-12-15 448（+2）
 
 
 ---

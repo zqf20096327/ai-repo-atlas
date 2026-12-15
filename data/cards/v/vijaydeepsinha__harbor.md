@@ -46,12 +46,12 @@ TypeScript 实现的 Model Context Protocol 网关，在 AI 客户端（Cursor�
 ```mermaid
 xychart-beta
     title "vijaydeepsinha/harbor 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-15 10 → 2026-12-14 10（+0）
+2026-11-16 10 → 2026-12-15 10（+0）
 
 
 ---

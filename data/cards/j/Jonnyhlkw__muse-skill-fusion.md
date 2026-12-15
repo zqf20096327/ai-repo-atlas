@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jonnyhlkw/muse-skill-fusion 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 10]
+    title "Jonnyhlkw/muse-skill-fusion 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 10, 12]
 ```
 
-2026-12-12 5 → 2026-12-14 10（+5）
+2026-12-12 5 → 2026-12-15 12（+7）
 
 
 ---

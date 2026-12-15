@@ -46,12 +46,12 @@ duolog 将 Claude Code 和 Codex 两个 agent 会话接入同一项目：通过�
 ```mermaid
 xychart-beta
     title "lorem-dev/duolog 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-15 4 → 2026-12-14 4（+0）
+2026-11-16 4 → 2026-12-15 4（+0）
 
 
 ---

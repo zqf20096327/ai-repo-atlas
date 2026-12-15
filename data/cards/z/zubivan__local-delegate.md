@@ -40,6 +40,18 @@ ldg 是单一 Rust 二进制，同时作为 MCP 服务器与 CLI：向 Claude Co
 > L7: **ldg** lets Claude Code hand work to a model running on your own GPU through Ollama.
 > L44: ldg is a single Rust binary. As an MCP server (`ldg mcp`) it gives Claude Code its tools; as a CLI it runs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zubivan/local-delegate 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-14 7 → 2026-12-15 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `053342cf1713` · [字段定义](../../DATASET.md)*

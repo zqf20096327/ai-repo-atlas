@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincentkoc/airgapped-offfline-rag 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 86 --> 89
+    line [87, 88]
 ```
 
-2026-11-15 87 → 2026-12-14 87（+0）
+2026-11-16 87 → 2026-12-15 88（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 6,444 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
 
-**给用户在自己的 GPU/NPU 上运行本地 AI 模型的服务器**
+**在本地 NPU/GPU 上运行 LLM 的 AI 服务器**
 
-Lemonade 是一个本地 AI 服务器，提供与云 API 类似的接口能力，用户可在自己的 NPU 与 GPU 上运行用于聊天、代码、语音与图像生成的最新模型。它有两种形态：Lemonade Server 通过标准 OpenAI、Anthropic、Ollama API 连接数百个应用；Embeddable Lemonade 是可打包进自有应用的便携二进制。支持 GGUF/FLM/ONNX 格式模型，通过 Model Manager 下载，提供 lemonade CLI 进行运行、拉取、别名管理，并支持多种推理引擎后端（llamacpp、vllm、flm 等）跨 CPU/GPU/NPU。由社区维护，AMD 赞助。
+Lemonade 提供两种形态：Lemonade Server 以标准 OpenAI/Anthropic/Ollama API 服务本地模型，可接入数百个应用；Embeddable Lemonade 是可打包进自有应用的便携二进制。支持文本生成、语音识别、TTS、图像/音频/3D 生成等多种模态，覆盖 CPU、GPU、NPU 设备与 llamacpp、vllm、flm 等引擎，内置 Model Manager 下载 GGUF/FLM/ONNX 模型。由社区维护并获 AMD 赞助，Windows/Linux/macOS 及 Docker 提供安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Lemonade 是一个本地 AI 服务器，提供与云 API 类似的接口能力�
 
 ## 能力要点
 
-- 通过 OpenAI/Anthropic/Ollama 标准 API 连接数百个应用
-- 支持 GGUF、FLM、ONNX 模型及 whisper、stable diffusion 等多模态
-- Model Manager 浏览与下载模型，可从 Hugging Face 或 ModelScope 拉取自定义模型
-- 模型别名管理与主备故障切换，实验性 Cloud Offload 路由到 OpenAI 兼容云服务商
+- 以 OpenAI、Anthropic、Ollama 兼容 API 服务本地模型
+- 多模态支持：文本生成、语音识别/TTS、图像、音频、3D 生成
+- 支持 GGUF/FLM/ONNX 格式，可从 Hugging Face 或 ModelScope 拉取模型
+- 模型别名管理与主备故障切换；可路由到云端 OpenAI 兼容提供商
 
 ## 适用场景
 
-- 在自己的 PC 上本地运行聊天、代码、语音、图像生成模型
-- 将本地 AI 服务器接入 Open WebUI、Dify 等已有应用
-- 把多模态本地 AI 能力打包进自己的应用
+- 在自有 PC 的 NPU/GPU 上运行本地模型进行对话、编码、生图
+- 把本地 AI 服务接入 Open WebUI、Dify 等现有应用
+- 将 Embeddable Lemonade 打包进自己的应用提供本地 AI 能力
+- 本地与云端模型混合路由（Cloud Offload）
 
 ## 场景标签
 
@@ -39,19 +40,20 @@ Lemonade 是一个本地 AI 服务器，提供与云 API 类似的接口能力�
 
 > L24: Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private. U
 > L28: * **Lemonade Server** installs a service you can connect to hundreds of great apps using standard OpenAI, Anthropic
+> L120: Lemonade supports multiple inference engines for LLM, speech, TTS, and image generation, and each has its own back
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lemonade-sdk/lemonade 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 6197 --> 6457
-    line [6218, 6228, 6241, 6244, 6250, 6259, 6264, 6267, 6269, 6277, 6287, 6293, 6294, 6299, 6308, 6317, 6326, 6338, 6349, 6361, 6376, 6396, 6406, 6420, 6436]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 6207 --> 6465
+    line [6228, 6241, 6244, 6250, 6259, 6264, 6267, 6269, 6277, 6287, 6293, 6294, 6299, 6308, 6317, 6326, 6338, 6349, 6361, 6376, 6396, 6406, 6420, 6436, 6444]
 ```
 
-2026-11-15 6,218 → 2026-12-14 6,436（+218）
+2026-11-16 6,228 → 2026-12-15 6,444（+216）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b84a64bbce39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `d252093f29a7` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ PROMAT 是在 110,728 条 Materials Project 晶体上用 LoRA 微调的 Gemma 4 
 > L3: PROMAT is a Gemma 4 12B large language model (LLM) fine-tuned to generate crystal structures. Given a chemical formu
 > L19: PROMAT is fine-tuned with low-rank adapters (LoRA) on 110,728 Materials Project crystals. In the paper's search for
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "material-hub/promat 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `093fae296fc4` · [字段定义](../../DATASET.md)*

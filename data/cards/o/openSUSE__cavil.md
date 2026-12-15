@@ -46,13 +46,13 @@ Cavil 是被 openSUSE Tumbleweed/Leap 与 SUSE Linux Enterprise 开发使用的�
 
 ```mermaid
 xychart-beta
-    title "openSUSE/cavil 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-14"]
-    y-axis "stars" 64 --> 68
-    line [65, 67, 66, 67, 67]
+    title "openSUSE/cavil 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-15"]
+    y-axis "stars" 65 --> 68
+    line [67, 66, 67, 67]
 ```
 
-2026-11-15 65 → 2026-12-14 67（+2）
+2026-11-16 67 → 2026-12-15 67（+0）
 
 
 ---

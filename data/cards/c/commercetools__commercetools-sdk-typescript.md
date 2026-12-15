@@ -44,12 +44,12 @@ commercetools 维护的 monorepo，包含从 commercetools API 参考自动生�
 ```mermaid
 xychart-beta
     title "commercetools/commercetools-sdk-typescript 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 62 --> 65
+    line [64, 63]
 ```
 
-2026-11-15 64 → 2026-12-14 64（+0）
+2026-11-16 64 → 2026-12-15 63（-1）
 
 
 ---

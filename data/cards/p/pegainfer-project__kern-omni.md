@@ -46,12 +46,12 @@ pegainfer 项目下的 pega-omni，以 Rust 实现 OpenAI 兼容的语音与图�
 ```mermaid
 xychart-beta
     title "pegainfer-project/kern-omni 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-14"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-11-21", "2026-12-15"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-21 54 → 2026-12-14 54（+0）
+2026-11-21 54 → 2026-12-15 55（+1）
 
 
 ---

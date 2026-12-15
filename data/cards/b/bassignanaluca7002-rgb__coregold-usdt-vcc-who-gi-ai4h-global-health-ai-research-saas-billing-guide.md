@@ -44,13 +44,13 @@ README 以 GI-AI4H 会议资讯为引子，主体是 CoreGold 虚拟卡平台的
 
 ```mermaid
 xychart-beta
-    title "bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 15 --> 70
-    line [19, 36, 58, 66]
+    line [19, 36, 58, 66, 66]
 ```
 
-2026-12-10 19 → 2026-12-14 66（+47）
+2026-12-10 19 → 2026-12-15 66（+47）
 
 
 ---

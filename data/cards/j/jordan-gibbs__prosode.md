@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jordan-gibbs/prosode 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    title "jordan-gibbs/prosode 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 70 --> 76
-    line [71, 75]
+    line [71, 75, 74]
 ```
 
-2026-12-13 71 → 2026-12-14 75（+4）
+2026-12-13 71 → 2026-12-15 74（+3）
 
 
 ---

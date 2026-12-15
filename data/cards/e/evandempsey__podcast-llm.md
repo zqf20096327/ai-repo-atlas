@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "evandempsey/podcast-llm 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-14"]
+    title "evandempsey/podcast-llm 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-15"]
     y-axis "stars" 152 --> 155
-    line [153, 154]
+    line [153, 154, 154]
 ```
 
-2026-11-23 153 → 2026-12-14 154（+1）
+2026-11-23 153 → 2026-12-15 154（+1）
 
 
 ---

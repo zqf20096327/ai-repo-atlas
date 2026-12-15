@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "puppyone-ai/DeepWideResearch 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "puppyone-ai/DeepWideResearch 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 289 --> 292
-    line [290, 291]
+    line [290, 291, 291]
 ```
 
-2026-11-15 290 → 2026-12-14 291（+1）
+2026-11-16 290 → 2026-12-15 291（+1）
 
 
 ---

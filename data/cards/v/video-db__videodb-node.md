@@ -44,12 +44,12 @@ VideoDB 官方 Node.js SDK，用于连接其 serverless 视频数据库服务：
 ```mermaid
 xychart-beta
     title "video-db/videodb-node 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-15 16 → 2026-12-14 16（+0）
+2026-11-16 16 → 2026-12-15 16（+0）
 
 
 ---

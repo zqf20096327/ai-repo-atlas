@@ -45,12 +45,12 @@ Guia de Ciência de Dados 是面向巴西葡语读者的数据科学学习资源
 ```mermaid
 xychart-beta
     title "arthurspk/guiadecienciadedados 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-15 39 → 2026-12-14 39（+0）
+2026-11-16 39 → 2026-12-15 39（+0）
 
 
 ---

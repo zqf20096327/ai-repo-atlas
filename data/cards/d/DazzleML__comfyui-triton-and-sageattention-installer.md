@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DazzleML/comfyui-triton-and-sageattention-installer 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-12-14"]
-    y-axis "stars" 247 --> 252
-    line [248, 249, 250, 251, 251]
+    title "DazzleML/comfyui-triton-and-sageattention-installer 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-12-15"]
+    y-axis "stars" 248 --> 252
+    line [249, 250, 251, 251]
 ```
 
-2026-11-15 248 → 2026-12-14 251（+3）
+2026-11-16 249 → 2026-12-15 251（+2）
 
 
 ---

@@ -44,12 +44,12 @@ Joanium Skills 是围绕 Joanium 桌面 AI 助手构建的大规模技能仓库�
 ```mermaid
 xychart-beta
     title "Joanium/Skills 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-15 13 → 2026-12-14 13（+0）
+2026-11-16 13 → 2026-12-15 13（+0）
 
 
 ---

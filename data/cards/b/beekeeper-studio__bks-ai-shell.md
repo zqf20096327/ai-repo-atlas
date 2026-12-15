@@ -43,12 +43,12 @@ Beekeeper Studio 5.3+ 的插件，提供对话式界面，让用户向 AI 提问
 ```mermaid
 xychart-beta
     title "beekeeper-studio/bks-ai-shell 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-15 13 → 2026-12-14 13（+0）
+2026-11-16 13 → 2026-12-15 13（+0）
 
 
 ---

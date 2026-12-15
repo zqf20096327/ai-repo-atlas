@@ -42,6 +42,18 @@
 > L50: ollama is the engine and it's great. the hard part is knowing which of hundreds of models actually fits your gpu, w
 > L93: 1. **detect.** it reads your gpu, ram and free disk, and keeps some memory back for the screen and your open apps.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "STARMEXXX/rip-gpt-6.3-astra 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 14 --> 24
+    line [15, 23]
+```
+
+2026-12-14 15 → 2026-12-15 23（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `5457c8612cab` · [字段定义](../../DATASET.md)*

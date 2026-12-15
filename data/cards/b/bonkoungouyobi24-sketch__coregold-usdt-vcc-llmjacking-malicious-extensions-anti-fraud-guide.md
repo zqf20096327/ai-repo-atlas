@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide 星数(近 10 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide 星数(近 11 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 8 --> 106
-    line [16, 31, 61, 76, 84, 91, 93, 96, 98, 96]
+    line [16, 31, 61, 76, 84, 91, 93, 96, 98, 96, 96]
 ```
 
-2026-11-29 16 → 2026-12-14 96（+80）
+2026-11-29 16 → 2026-12-15 96（+80）
 
 
 ---

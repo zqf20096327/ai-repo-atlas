@@ -45,13 +45,13 @@ TRISHUL 是一个授权范围内的 AI 安全测试平台，按 Recon→Scan→F
 
 ```mermaid
 xychart-beta
-    title "gravion-ux/TRISHUL 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-14"]
+    title "gravion-ux/TRISHUL 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-14", "2026-12-15"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-22 3 → 2026-12-14 5（+2）
+2026-11-22 3 → 2026-12-15 5（+2）
 
 
 ---

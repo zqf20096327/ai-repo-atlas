@@ -2,17 +2,17 @@
 
 ⭐ 518 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
 
-**记忆可见可控的桌面 AI 工作台：保存前先审阅**
+**按项目分房间的桌面 AI 工作台：记忆透明可撤销**
 
-Exxeta 开发的 Electron 桌面应用，围绕"房间"组织 AI 对话：每个房间绑定一个项目或主题，拥有独立的指令、记忆文件、文件夹与模型选择。核心机制是 human-in-the-loop 记忆——按下 Remember 后房间起草要保留的笔记，用户编辑或丢弃后才写入本地 Markdown 文件；支持按主题整理笔记、历史回溯、撤销、手动编辑与 AI 整理。数据全部存于本机 ~/.exxperts，无自有账号与服务器。提供 Mac/Windows/Linux 安装包。
+一款免费开源的 Electron 桌面应用，为每个项目提供独立"房间"，各含自己的笔记文件、指令、文件夹与 AI 模型。核心机制是透明学习：回答数分钟后把要点存为笔记，每次保存都在聊天中显示、可在 History 中撤销，记忆以 Markdown 文件存于 ~/.exxperts 供任意编辑器打开。支持文件阅读（Word/PDF/Excel/PowerPoint）、定时任务、Skills、MCP 与连接器，权限分 Always allow/Ask first/Blocked 三级。使用需自备 ChatGPT Plus/Pro、Claude Pro/Max、GitHub Copilot 订阅或 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,40 @@ Exxeta 开发的 Electron 桌面应用，围绕"房间"组织 AI 对话：每个
 
 ## 能力要点
 
-- 保存前展示记忆草稿，用户编辑确认后才写入
-- 记忆为本地 Markdown 文件（~/.exxperts），任意编辑器可打开
-- 支持 ChatGPT/Claude/GitHub Copilot 登录、API key 或 OpenAI 兼容网关接入
-- 连接 GitHub/Notion/Linear 等 connector 与任意 MCP 服务器，可导入 skills
+- 记忆保存前可见、可在 History 中撤销，记忆为本地 Markdown 文件
+- 每房间独立笔记、指令、文件夹与模型，可中途切换模型保留记忆
+- 支持订阅登录（ChatGPT Plus/Pro、Claude Pro/Max、GitHub Copilot）与多家 API key
+- 支持 MCP 服务器、连接器权限分级（Always allow/Ask first/Blocked）与定时任务
 
 ## 适用场景
 
-- 按项目/论文/客户访谈分房间管理长期 AI 协作
-- 涉密工作中控制记忆内容与数据流向
-- 定时任务与跨房间提问汇总记忆
+- 为每个项目建独立 AI 助手房间，保留各自的长期记忆
+- 希望审查并撤销 AI 自动记住的内容
+- 用现有 ChatGPT/Claude/Copilot 订阅做日常工作
+- 定时自动起草周报等周期性任务
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  A free, open-source desktop app for getting work done with AI
-> L29: In exxperts you see it before it is kept. When you press **Remember**, the draft says "Adopting the new reporting t
-> L113: **Stored on your computer:** your rooms, their memory and conversations, the files they make, and your sign-ins, i
+> L8:  Mac (Apple silicon) · Windows (64-bit) · Linux and Intel Mac Free and open source · No account with us · ChatGPT Pl
+> L41: A room's memory lives in one file, `~/.exxperts/app/personalized-agents/<room>/L1b/current.md`, and any editor can 
+> L57: **Sign in** with ChatGPT Plus or Pro, Claude Pro or Max, or GitHub Copilot. A free ChatGPT account, a Gemini subscr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EXXETA/exxperts 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 460 --> 522
-    line [465, 466, 467, 468, 511, 516, 517]
+    title "EXXETA/exxperts 星数(近 8 点)"
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 460 --> 523
+    line [465, 466, 467, 468, 511, 516, 517, 518]
 ```
 
-2026-11-15 465 → 2026-12-14 517（+52）
+2026-11-16 465 → 2026-12-15 518（+53）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `fb9d9f020bcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `ad2a88b0e867` · [字段定义](../../DATASET.md)*

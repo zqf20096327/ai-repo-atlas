@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bozsi-debug/AiFrameGenerator 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 16 --> 64
-    line [20, 48, 60]
+    title "bozsi-debug/AiFrameGenerator 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 16 --> 67
+    line [20, 48, 60, 63]
 ```
 
-2026-12-12 20 → 2026-12-14 60（+40）
+2026-12-12 20 → 2026-12-15 63（+43）
 
 
 ---

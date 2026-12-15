@@ -46,13 +46,13 @@ Google 官方提供的 MCP 服务器：通过 Google Analytics Admin API 与 Dat
 
 ```mermaid
 xychart-beta
-    title "googleanalytics/google-analytics-mcp 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 3948 --> 3974
-    line [3950, 3958, 3968, 3972]
+    title "googleanalytics/google-analytics-mcp 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 3948 --> 3979
+    line [3950, 3958, 3968, 3972, 3977]
 ```
 
-2026-12-10 3,950 → 2026-12-14 3,972（+22）
+2026-12-10 3,950 → 2026-12-15 3,977（+27）
 
 
 ---

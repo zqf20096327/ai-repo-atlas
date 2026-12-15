@@ -41,6 +41,18 @@ Panelsmith 是一个在本机运行的开源漫画制作工具：输入主题后
 > L21: 1. A script, written by a text model. A one-page comic is written in one call. A longer comic starts with an outlin
 > L51: Panelsmith needs a text model (script, and a vision check of each panel) and an image model. Each can be a paid API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RamyAkin/panelsmith 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 11 --> 20
+    line [12, 19]
+```
+
+2026-12-14 12 → 2026-12-15 19（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a7bb2f75d6e1` · [字段定义](../../DATASET.md)*

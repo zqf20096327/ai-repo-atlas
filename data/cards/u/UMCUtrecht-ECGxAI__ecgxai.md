@@ -46,12 +46,12 @@ UMC Utrecht ECGxAI 研究组发布的可安装 Python 包，基于 PyTorch Light
 ```mermaid
 xychart-beta
     title "UMCUtrecht-ECGxAI/ecgxai 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-15 102 → 2026-12-14 102（+0）
+2026-11-16 102 → 2026-12-15 102（+0）
 
 
 ---

@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/eval_hub 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "google-deepmind/eval_hub 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-11-15 29 → 2026-12-14 30（+1）
+2026-11-16 29 → 2026-12-15 30（+1）
 
 
 ---

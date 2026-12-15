@@ -45,13 +45,13 @@ skillshare 的官方默认技能目录仓库，收录 232 个 agent 技能，按
 
 ```mermaid
 xychart-beta
-    title "runkids/skillshare-hub 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-12-14"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    title "runkids/skillshare-hub 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-11-15 20 → 2026-12-14 22（+2）
+2026-11-16 21 → 2026-12-15 22（+1）
 
 
 ---

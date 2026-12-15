@@ -40,6 +40,18 @@ Dittoly 是自托管的多应用流程编排平台：Super-Modules 连接应用�
 > L5: Dittoly is self-hosted orchestration. **Super-Modules** connect your apps, **Flows** automate a process, and **Super
 > L23: npx dittoly run --ai claude-cli   # choose the AI without being asked (claude-cli, codex-cli, anthropic, openai, ol
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SudoDevStudio/dittoly 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `560587cd1f6b` · [字段定义](../../DATASET.md)*

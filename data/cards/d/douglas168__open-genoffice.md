@@ -46,12 +46,12 @@ genspark-ai/genoffice 的 fork，移除云账号要求，默认指向任意 Open
 ```mermaid
 xychart-beta
     title "douglas168/open-genoffice 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-13", "2026-12-15"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-14 10（+0）
+2026-12-13 10 → 2026-12-15 10（+0）
 
 
 ---

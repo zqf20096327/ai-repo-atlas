@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TranscriptFetch/youtube-tiktok-instagram-transcript-mcp 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
+    x-axis ["2026-12-13", "2026-12-15"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-13 11 → 2026-12-14 11（+0）
+2026-12-13 11 → 2026-12-15 11（+0）
 
 
 ---

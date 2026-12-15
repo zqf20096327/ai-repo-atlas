@@ -1,10 +1,10 @@
 # quarkiverse/quarkus-langchain4j
 
-⭐ 325 · Java · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/quarkiverse/quarkus-langchain4j) · [官网](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html)
+⭐ 325 · Java · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/quarkiverse/quarkus-langchain4j) · [官网](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html) · 组织维护
 
-**面向 Quarkus 开发者的 LangChain4j 集成扩展，接入 LLM**
+**给 Quarkus 开发者接入 LangChain4j 与 LLM 的扩展**
 
-一组 Quarkus 扩展，用于在 Quarkus 应用中集成 LangChain4j 并接入大语言模型。提供声明式 AI 服务、工具调用、嵌入、文档存储集成（Redis/Chroma/Infinispan）、可插拔认证、与 Quarkus 可观测性栈集成以及原生编译支持。通过添加 Maven 依赖即可使用，针对不同 LLM 后端提供对应的扩展 artifact（如 openai、ollama）。
+Quarkiverse 官方组织下的 Quarkus 扩展集合，用于在 Quarkus 应用中集成 LangChain4j，从而将 LLM 引入 Java 应用。功能包括声明式 AI services、多模型接入、工具调用、嵌入与文档存储集成、原生编译支持、可观测性栈集成及可插拔认证提供者。安装方式为在 Maven 项目中添加对应依赖，针对不同模型后端使用不同 artifact（如 OpenAI、Ollama 版本）。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 声明式 AI 服务与工具调用支持
-- 集成多种 LLM（OpenAI GPT、Hugging Face、Ollama 等）
-- 文档存储集成与嵌入支持
-- 支持 GraalVM 原生编译与 Quarkus 可观测性栈
+- 声明式 AI services 与工具、嵌入支持
+- 集成多种 LLM（OpenAI GPTs、Hugging Face、Ollama）
+- 文档存储集成（Redis、Chroma、Infinispan）
+- 原生编译与 Quarkus 可观测性栈集成
 
 ## 适用场景
 
-- 在 Quarkus Java 应用中接入 LLM 服务
-- 构建带工具调用与 RAG 文档存储的 AI 服务
-- 将 AI 功能纳入 Quarkus 的指标与链路追踪体系
+- 在 Quarkus 应用中引入 LLM 能力
+- 通过 Maven 依赖对接 OpenAI 或本地 Ollama 模型
+- 结合文档存储构建检索相关应用
 
 ## 场景标签
 
-`RAG` `Agent 框架` `模型网关` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: This repository contains Quarkus extensions that facilitate seamless integration between Quarkus and LangChain4j, en
-> L13: - Integration with diverse LLMs (OpenAI GPTs, Hugging Faces, Ollama...)
+> L12: - Declarative AI services
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "quarkiverse/quarkus-langchain4j 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-12-02", "2026-12-10", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-10", "2026-12-15"]
     y-axis "stars" 323 --> 326
     line [325, 324, 325, 325]
 ```
 
-2026-11-15 325 → 2026-12-14 325（+0）
+2026-11-16 325 → 2026-12-15 325（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `37a231cc8fd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `273e8e25587b` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Hugging Face 出品的免费课程，讲解语言模型后训练技术（SFT、�
 
 ```mermaid
 xychart-beta
-    title "huggingface/training-agents-course 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 31 --> 50
-    line [32, 47, 48, 49]
+    title "huggingface/training-agents-course 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 30 --> 56
+    line [32, 47, 48, 49, 54]
 ```
 
-2026-12-10 32 → 2026-12-14 49（+17）
+2026-12-10 32 → 2026-12-15 54（+22）
 
 
 ---

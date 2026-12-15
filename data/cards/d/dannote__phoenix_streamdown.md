@@ -43,12 +43,12 @@ Elixir/Phoenix LiveView 组件库：在服务端渲染 markdown，token 流式�
 ```mermaid
 xychart-beta
     title "dannote/phoenix_streamdown 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-12", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-15 26 → 2026-12-14 27（+1）
+2026-11-16 26 → 2026-12-15 27（+1）
 
 
 ---

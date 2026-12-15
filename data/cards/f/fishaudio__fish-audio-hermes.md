@@ -1,10 +1,10 @@
 # fishaudio/fish-audio-hermes
 
-⭐ 362 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
+⭐ 362 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护 · 中文 README
 
-**让 Hermes agent 说与听的 Fish Audio 语音插件：TTS/STT/语音克隆**
+**让 Hermes agent 说与听的 Fish Audio 官方语音插件**
 
-Fish Audio 官方维护的 Hermes Agent 语音插件：为 agent 提供富有表现力的语音合成（S3/S2/Drama-3 模型，支持情绪与逐词标签，80+ 语言）、实时逐词听写与转写、从样本克隆声音或文字描述设计声音。提供 /fish 聊天命令、hermes fish 脚本化 CLI（--json、退出码稳定）与 fish_audio 工具集。合成/转写/克隆按 Fish API 计费，需 Fish Audio API key，部分操作经 Hermes 审批门控。
+Fish Audio 官方维护的 Hermes Agent 插件，将 Fish Audio 接入为语音与转写提供方。提供情感标记驱动的表达性语音合成（80+ 语言）、流式语音回复、语音库搜索与别名、短样本克隆与文字描述生成声音、语音笔记与实时听写转写、发音词典，以及 /fish 系列命令和 fish_audio 工具集。需 Fish Audio API key，合成、转写、克隆按量计费；支持 CLI、消息渠道与 Desktop。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Fish Audio 官方维护的 Hermes Agent 语音插件：为 agent 提供富有表
 
 ## 能力要点
 
-- 语音合成支持情绪/风格标签与多说话人对话及自定义发音
-- 流式语音回复，CLI 语音模式与 Desktop 逐句播放
-- 声音克隆、文字描述设计声音与社区声音库检索
-- 转写含说话人分轮、时间戳与 SRT 字幕输出
+- 将 Fish Audio 设为 Hermes 的语音与转写提供方（/fish setup 引导配置）
+- 支持情感/语气标记合成、多说话人对话、自定义发音与发音词典
+- 语音库搜索、别名管理与短样本声音克隆（经 Hermes 审批门）
+- 提供 CLI 脚本命令（speak/transcribe/voices 等，--json 输出）
 
 ## 适用场景
 
-- 让 agent 以语音回复消息并朗读内容
-- 把会议录音转成带说话人与字幕的文本
-- 为支持 agent 设计专属声音
-- 定时生成语音晨报推送
+- 让 Hermes agent 用选定声音朗读回复和语音便签
+- 为客服 agent 设计或克隆专属声音
+- 转写会议音频并生成带说话人分段的 SRT 字幕
+- 定时发送语音版晨报简报
 
 ## 场景标签
 
@@ -40,19 +40,20 @@ Fish Audio 官方维护的 Hermes Agent 语音插件：为 agent 提供富有表
 
 > L7: The official Fish Audio plugin for Hermes Agent,
 > L8: maintained by Fish Audio. It works in the Hermes CLI, every messaging app Hermes supports and the Desktop app.
+> L55: Audio the speech and transcription provider where none is set, and replaces another provider only if you confirm
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fishaudio/fish-audio-hermes 星数(近 13 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    title "fishaudio/fish-audio-hermes 星数(近 14 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 32 --> 394
-    line [63, 62, 64, 65, 64, 65, 364, 362, 360, 359, 360, 361, 360]
+    line [63, 62, 64, 65, 64, 65, 364, 362, 360, 359, 360, 361, 360, 362]
 ```
 
-2026-11-20 63 → 2026-12-14 360（+297）
+2026-11-20 63 → 2026-12-15 362（+299）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `65570ec0297a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `371fc1b4bf6e` · [字段定义](../../DATASET.md)*

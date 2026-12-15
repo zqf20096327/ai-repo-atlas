@@ -45,13 +45,13 @@ GST（Genius·Student·Teacher）是一个 Python agent harness：用户提供�
 
 ```mermaid
 xychart-beta
-    title "Nerolithos/GST-Harness 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-14"]
+    title "Nerolithos/GST-Harness 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-14", "2026-12-15"]
     y-axis "stars" 8 --> 11
-    line [9, 10]
+    line [9, 10, 10]
 ```
 
-2026-12-07 9 → 2026-12-14 10（+1）
+2026-12-07 9 → 2026-12-15 10（+1）
 
 
 ---

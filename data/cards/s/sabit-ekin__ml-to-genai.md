@@ -41,6 +41,18 @@ Texas A&M 大学 ENTC 689 / ESET 489 课程的开源教材网站：覆盖线性�
 > L18: Open course notes, developed for **ENTC 689 and ESET 489 at Texas A&M University**: from linear regression and grad
 > L38: |90+ sections|2,200+ slides|150+ simulations|14 playgrounds|210+ Python cells|900+ practice questions|300+ concepts
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sabit-ekin/ml-to-genai 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c7ce59697dfa` · [字段定义](../../DATASET.md)*

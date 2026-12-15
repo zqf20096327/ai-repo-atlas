@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "willcoliveira/qualiow-exploratory-testing-skills 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-14"]
+    title "willcoliveira/qualiow-exploratory-testing-skills 星数(近 6 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-14", "2026-12-15"]
     y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19]
+    line [15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-15 15 → 2026-12-14 19（+4）
+2026-11-16 15 → 2026-12-15 19（+4）
 
 
 ---

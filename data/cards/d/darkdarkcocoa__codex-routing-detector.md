@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "darkdarkcocoa/codex-routing-detector 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-12-14"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    title "darkdarkcocoa/codex-routing-detector 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-12-15"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-15 21 → 2026-12-14 24（+3）
+2026-11-16 22 → 2026-12-15 24（+2）
 
 
 ---

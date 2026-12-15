@@ -2,9 +2,9 @@
 
 ⭐ 1,730 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/sambecker/exif-photo-blog) · [官网](https://photos.sambecker.com) · 个人维护
 
-**摄影博客模板：每张图片展示 EXIF 参数并支持 AI 生成描述**
+**摄影师自托管照片博客：展示照片并报告每张的 EXIF 参数**
 
-基于 Next.js 的摄影博客模板，通过 Vercel 一键部署，需要 Vercel Postgres 与 Vercel Blob 存储。上传照片时自动提取 EXIF 数据（光圈、快门、ISO），支持标签整理、无限滚动、明暗模式、OG 图自动生成、CMD-K 搜索与 RSS/JSON 订阅。可选启用 AI 功能：调用视觉模型为照片生成标题、标签与文字描述，支持 Vercel AI Gateway 或直接 OpenAI/OpenAI 兼容端点；另支持 Fujifilm、OM SYSTEM 等胶片模拟配方分类。本地开发需 Node.js 与 Vercel CLI。
+基于 Next.js 的照片博客模板，部署到 Vercel（需 Vercel Postgres + Blob 存储，亦兼容 S3/R2/MinIO）。核心功能包括照片上传时的 EXIF 提取（光圈/快门/ISO）、标签组织、无限滚动、CMD-K 搜索、OG 图自动生成、RSS/JSON 订阅，以及 Fujifilm/OM SYSTEM 胶片模拟配方画廊。可选启用 AI 功能：调用视觉模型生成照片标题、标签、语义字段与色彩分析，支持 Vercel AI Gateway 或直接 OpenAI/OpenAI 兼容端点。管理端凭据登录上传。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 照片上传时提取并展示 EXIF 相机参数
-- AI 视觉模型自动生成标题、标签、文字描述（Vercel AI Gateway 或 OpenAI 兼容端点）
-- 支持 S3、Cloudflare R2、MinIO 等多种对象存储的程序化上传
-- Fujifilm 配方与胶片模拟分类展示
+- 照片上传时自动提取并展示 EXIF 拍摄参数
+- 可选 AI 生成标题/标签/语义描述与色彩分析（需视觉模型）
+- 支持 Vercel AI Gateway 或 OpenAI 兼容端点两种接入路径
+- 支持 Fujifilm/OM SYSTEM 配方与胶片模拟分类画廊
 
 ## 适用场景
 
-- 搭建展示相机拍摄参数的个人摄影博客
-- 上传照片后自动生成标题与标签减少手动整理
-- 按镜头、机身、胶片模拟等维度组织照片库
+- 搭建记录拍摄参数的个人摄影博客
+- 用 AI 自动为上传照片补齐标题和标签
+- 按镜头/相机/胶片配方组织照片集
+- 对作品集隐藏 EXIF 数据仅作展示
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L1: # 📷 `EXIF` Photo Blog
 > L27: - Photo upload with EXIF extraction
-> L33: - AI-generated text descriptions
 > L109: ### AI content generation
-> L111: To enable AI-powered color analysis and text descriptions of photos, configure a provider. Vercel AI Gateway is th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sambecker/exif-photo-blog 星数(近 12 点)"
-    x-axis ["2026-11-15", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-14"]
+    title "sambecker/exif-photo-blog 星数(近 13 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-15"]
     y-axis "stars" 1727 --> 1731
-    line [1728, 1729, 1730, 1729, 1730, 1729, 1728, 1730, 1729, 1730, 1728, 1729]
+    line [1728, 1729, 1730, 1729, 1730, 1729, 1728, 1730, 1729, 1730, 1728, 1729, 1730]
 ```
 
-2026-11-15 1,728 → 2026-12-14 1,729（+1）
+2026-11-16 1,728 → 2026-12-15 1,730（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `d2d2ceb320f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `ab16365f09cc` · [字段定义](../../DATASET.md)*

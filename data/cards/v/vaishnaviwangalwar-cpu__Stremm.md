@@ -41,6 +41,18 @@
 > L12: 2. **Watch for drift** using a multi-signal gate (feature drift via ADWIN, sustained champion excess-loss CUSUM, pr
 > L100: |`adapter.py` & `wrappers/`|`ModelAdapter` contract (`predict`, `clone`, `loss`, `update`/`fit`, optional `uncerta
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vaishnaviwangalwar-cpu/Stremm 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a8f6b8aca3bb` · [字段定义](../../DATASET.md)*

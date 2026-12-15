@@ -46,12 +46,12 @@ AAAI 2021 论文 'From Label Smoothing to Label Relaxation' 的 PyTorch 实现�
 ```mermaid
 xychart-beta
     title "julilien/LabelRelaxation 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-15 15 → 2026-12-14 15（+0）
+2026-11-16 15 → 2026-12-15 15（+0）
 
 
 ---

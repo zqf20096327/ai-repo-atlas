@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Licoy/xiaobai-switch 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "Licoy/xiaobai-switch 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 18]
 ```
 
-2026-11-15 19 → 2026-12-14 18（-1）
+2026-11-16 19 → 2026-12-15 18（-1）
 
 
 ---

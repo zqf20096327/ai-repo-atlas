@@ -41,6 +41,18 @@
 > L72: - **Composable Expert Squads:** Choose from `122` signed squads or let Dynamic compose task-local specialists from 
 > L82: 2. Connect any of the `87` supported model providers (local keys or self-hosted endpoints).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yangheng95/opencorvus 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 307 --> 309
+    line [308, 308]
+```
+
+2026-12-14 308 → 2026-12-15 308（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `41d9b39e4419` · [字段定义](../../DATASET.md)*

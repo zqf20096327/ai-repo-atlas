@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zou-handy/threads-cli 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-12", "2026-12-15"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-12 6 → 2026-12-14 6（+0）
+2026-12-12 6 → 2026-12-15 7（+1）
 
 
 ---

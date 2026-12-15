@@ -46,12 +46,12 @@ Steel CLI 是一个单二进制命令行工具，为 AI Agent（Claude、Cursor�
 ```mermaid
 xychart-beta
     title "steel-dev/cli 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-15 33 → 2026-12-14 33（+0）
+2026-11-16 33 → 2026-12-15 33（+0）
 
 
 ---

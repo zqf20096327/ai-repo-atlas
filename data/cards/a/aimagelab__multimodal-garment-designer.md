@@ -46,12 +46,12 @@ ICCV 2023 论文 Multimodal Garment Designer 的官方仓库：基于 latent dif
 ```mermaid
 xychart-beta
     title "aimagelab/multimodal-garment-designer 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 445 --> 447
     line [446, 446]
 ```
 
-2026-11-15 446 → 2026-12-14 446（+0）
+2026-11-16 446 → 2026-12-15 446（+0）
 
 
 ---

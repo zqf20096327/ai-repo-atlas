@@ -43,13 +43,13 @@ ECMLPKDD22 论文 MepoGNN 的官方代码：将时空图神经网络与图学习
 
 ```mermaid
 xychart-beta
-    title "deepkashiwa20/MepoGNN 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "deepkashiwa20/MepoGNN 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 33 --> 36
-    line [34, 35]
+    line [34, 35, 35]
 ```
 
-2026-11-15 34 → 2026-12-14 35（+1）
+2026-11-16 34 → 2026-12-15 35（+1）
 
 
 ---

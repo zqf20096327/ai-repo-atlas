@@ -45,13 +45,13 @@ DSH Go 手机 App 的本地插件，运行在 DSH 的 proot Ubuntu 环境中，�
 
 ```mermaid
 xychart-beta
-    title "xqe-bkflda/dshgo-vmbridge 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "xqe-bkflda/dshgo-vmbridge 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-14 5（+2）
+2026-12-03 3 → 2026-12-15 6（+3）
 
 
 ---

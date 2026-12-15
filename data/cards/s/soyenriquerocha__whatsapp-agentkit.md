@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "soyenriquerocha/whatsapp-agentkit 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    title "soyenriquerocha/whatsapp-agentkit 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 590 --> 593
-    line [591, 592]
+    line [591, 592, 592]
 ```
 
-2026-12-12 591 → 2026-12-14 592（+1）
+2026-12-12 591 → 2026-12-15 592（+1）
 
 
 ---

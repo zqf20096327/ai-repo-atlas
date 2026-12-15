@@ -46,12 +46,12 @@ BYOK、local-first 的自主编码 agent 调度器：以自然语言描述任务
 ```mermaid
 xychart-beta
     title "lerugray/generalstaff 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-15 20 → 2026-12-14 20（+0）
+2026-11-16 20 → 2026-12-15 20（+0）
 
 
 ---

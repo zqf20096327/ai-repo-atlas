@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "functionaljs/functional-js 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "functionaljs/functional-js 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 224 --> 227
-    line [225, 226]
+    line [225, 226, 226]
 ```
 
-2026-11-15 225 → 2026-12-14 226（+1）
+2026-11-16 225 → 2026-12-15 226（+1）
 
 
 ---

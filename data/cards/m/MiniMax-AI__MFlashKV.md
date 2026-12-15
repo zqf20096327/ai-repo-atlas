@@ -2,9 +2,9 @@
 
 ⭐ 3,165 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护
 
-**GPU/NPU 直读直写 NVMe SSD 4KiB 块的加速 I/O 库**
+**让 GPU/NPU 加速器内核直接读写 NVMe SSD 4KiB 块的 I/O 库**
 
-MFlashKV 提供加速器内核直接读写 NVMe SSD 上 4 KiB 块的能力：每个 IoLink 独占一对 NVMe I/O 队列，应用按链路分组请求并在原生 stream 上入队两阶段操作。支持 NVIDIA CUDA（本地队列或经 DOCA GPUNetIO 的 RoCEv2）与 Ascend 950 AIV（UDMA 队列）两种后端，共享同一描述符数组布局。SSD 侧由内核模块 mflashkv_target.ko 独占接管控制器；写操作会覆写块内容，需使用专用离线 SSD。以源码 make 构建，附 read/write 示例。
+提供加速器内核与 NVMe SSD 之间的块级读写路径：每个 IoLink 占用一个 NVMe I/O 队列对，应用按 link 分组请求，在原生 stream 上提交与完成两阶段批处理。双后端共享同一描述符布局：CUDA 后端经本地队列或 DOCA GPUNetIO 的 RoCEv2 队列对访问；Ascend 后端经 UDMA 队列访问 CPU URMA 端点导出的段。SSD 侧由内核模块独占接管控制器并导出队列与数据槽。附带独立的 GPU LRU 缓存管理器 PureLRU，构建依赖各硬件 SDK，仅支持 Linux。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ MFlashKV 提供加速器内核直接读写 NVMe SSD 上 4 KiB 块的能力：每
 
 ## 能力要点
 
-- CUDA 与 Ascend 双后端共享同一描述符数组与状态布局
-- 支持本地 NVMe 与 RoCEv2 远程（DOCA GPUNetIO verbs）两种数据路径
-- 内核模块接管 NVMe 控制器，接管保留盘上数据
-- 队列深度可选 256/512/1024/2048，默认构建 sm_90
+- CUDA 与 Ascend 双后端接受相同的描述符数组与状态布局
+- GPU 可不经 RDMA 网卡直接管理本地 NVMe 队列并写门铃
+- 内核模块独占接管 NVMe 控制器，导出队列、数据槽与 doorbell 接口
+- PureLRU：独立于推理框架的 GPU LRU 缓存管理器，支持 CUDA Graph 重放
 
 ## 适用场景
 
-- 让 GPU/NPU 直接访问 NVMe 上的数据块而不经文件系统
-- 跨机通过 RoCEv2 远程读写 SSD 上的块
-- 在专用离线 SSD 上做块级读写实验
+- 推理场景下让 GPU 直接批量读写 SSD 上的 KV 缓存页
+- GPU 主机上绕过文件系统对离线 SSD 做块级读写
+- 跨主机经 RoCEv2 从 GPU 发起远端 NVMe 读写
+- GPU 工作负载中管理整数键到物理槽位的 LRU 缓存
 
 ## 场景标签
 
- · 领域:系统基础设施/加速器存储 I/O
+ · 领域:系统基础设施/GPU 存储加速
 
 ## 证据(README 行号)
 
-> L1: # MFlashKV
-> L6: CUDA: SM90+
 > L12: MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue p
+> L50: PureLRU is a standalone, high-performance LRU cache manager for GPU workloads. It tracks integer keys and physical 
+> L16: |NVIDIA CUDA|A GPU warp drives a local NVMe queue or a RoCEv2 RC queue pair through DOCA GPUNetIO.|Batch descriptor
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MFlashKV 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 0 --> 3363
-    line [215, 1775, 2697, 2923, 3029, 3077]
+    title "MiniMax-AI/MFlashKV 星数(近 7 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 0 --> 3460
+    line [215, 1775, 2697, 2923, 3029, 3077, 3165]
 ```
 
-2026-12-07 215 → 2026-12-14 3,077（+2,862）
+2026-12-07 215 → 2026-12-15 3,165（+2,950）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `c4d73256c6af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `2de26a480e92` · [字段定义](../../DATASET.md)*

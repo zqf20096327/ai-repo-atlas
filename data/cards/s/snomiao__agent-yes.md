@@ -46,12 +46,12 @@ agent-yes 是一个元级包装器：在 Claude Code、Codex、Copilot、Cursor�
 ```mermaid
 xychart-beta
     title "snomiao/agent-yes 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-27", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-15 32 → 2026-12-14 33（+1）
+2026-11-16 32 → 2026-12-15 33（+1）
 
 
 ---

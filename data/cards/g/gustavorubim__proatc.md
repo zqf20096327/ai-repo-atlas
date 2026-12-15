@@ -41,6 +41,18 @@
 > L3: Talk to air traffic control in X-Plane 12 with your own voice. Pro ATC is a free, open-source app that plays every c
 > L30: - **Free.** Voices and speech recognition run on your computer. Understanding what you said uses your own OpenRoute
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gustavorubim/proatc 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `639527f8ddd8` · [字段定义](../../DATASET.md)*

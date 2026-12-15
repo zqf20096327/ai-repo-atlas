@@ -45,12 +45,12 @@ deepset 维护的 Haystack 框架配套教程仓库，收录全部官方教程�
 ```mermaid
 xychart-beta
     title "deepset-ai/haystack-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 377 --> 379
     line [378, 378]
 ```
 
-2026-11-15 378 → 2026-12-14 378（+0）
+2026-11-16 378 → 2026-12-15 378（+0）
 
 
 ---

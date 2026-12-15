@@ -45,13 +45,13 @@ Windows 桌面 AI 数据库代理，将自然语言请求转换为经过审查�
 
 ```mermaid
 xychart-beta
-    title "jamesdffgy-source/DBQuill 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "jamesdffgy-source/DBQuill 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 28 --> 31
-    line [30, 29]
+    line [30, 29, 29]
 ```
 
-2026-11-15 30 → 2026-12-14 29（-1）
+2026-11-16 30 → 2026-12-15 29（-1）
 
 
 ---

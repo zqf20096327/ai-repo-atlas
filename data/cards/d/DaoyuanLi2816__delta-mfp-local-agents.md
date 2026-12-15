@@ -46,12 +46,12 @@ ICML 2026 FAGEN workshop 论文配套仓库：给定失败轨迹，恢复已保�
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/delta-mfp-local-agents 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-15 51 → 2026-12-14 51（+0）
+2026-11-16 51 → 2026-12-15 51（+0）
 
 
 ---

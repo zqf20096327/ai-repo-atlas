@@ -42,6 +42,18 @@ RAX 是一个面向机器人 agent 的开源 harness：以冻结的通用编程 
 > L56: Code, with a frozen model) drives a robot through perception and control tools, learns the
 > L129: The harness (workspace generator, skills, launcher, sandbox, MCP frontend) never imports a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robot-agent-exploration/rax 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 442 --> 445
+    line [443, 444]
+```
+
+2026-12-14 443 → 2026-12-15 444（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `d6cb9b583c71` · [字段定义](../../DATASET.md)*

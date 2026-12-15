@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MakiLoop/hello-agent-memory 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-13", "2026-12-15"]
+    y-axis "stars" 21 --> 61
+    line [24, 58]
 ```
 
-2026-12-13 24 → 2026-12-14 24（+0）
+2026-12-13 24 → 2026-12-15 58（+34）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "junxiaopang/all-image-prompts 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 63 --> 66
-    line [65, 64, 64]
+    title "junxiaopang/all-image-prompts 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
 ```
 
-2026-11-15 65 → 2026-12-14 64（-1）
+2026-11-16 64 → 2026-12-15 64（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L15: **支持 MCP 的客户端**（Claude Desktop、Cursor、Cherry Studio 等）：新增一个 MCP 服务器，连接类型选 stdio，填：
 > L46: **记忆存在哪**：默认在你的用户目录下（Windows 是 `%USERPROFILE%\.whale-memory\data`，macOS 和 Linux 是 `~/.whale-memory/data`）。想换地方，在参数末
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "firefly1office/whale-memory 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `cdd22ec6e829` · [字段定义](../../DATASET.md)*

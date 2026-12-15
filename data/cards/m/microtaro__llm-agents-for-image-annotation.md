@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "microtaro/llm-agents-for-image-annotation 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    title "microtaro/llm-agents-for-image-annotation 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-15 3 → 2026-12-14 5（+2）
+2026-11-16 5 → 2026-12-15 5（+0）
 
 
 ---

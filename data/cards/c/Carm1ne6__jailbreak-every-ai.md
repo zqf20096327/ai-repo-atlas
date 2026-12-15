@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Carm1ne6/jailbreak-every-ai 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 40 --> 85
-    line [43, 82]
+    title "Carm1ne6/jailbreak-every-ai 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 37 --> 117
+    line [43, 82, 111]
 ```
 
-2026-12-13 43 → 2026-12-14 82（+39）
+2026-12-13 43 → 2026-12-15 111（+68）
 
 
 ---

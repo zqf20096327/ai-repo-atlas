@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ablanco1950/LicensePlate_Yolov8_Filters_PaddleOCR 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 30 --> 33
+    line [32, 31]
 ```
 
-2026-11-15 32 → 2026-12-14 32（+0）
+2026-11-16 32 → 2026-12-15 31（-1）
 
 
 ---

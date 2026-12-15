@@ -40,6 +40,18 @@
 > L7: **Project Galois (`galois-rs`)** is a zero-external-crate Rust + custom CUDA C++ architectural R&D engine for strict
 > L11: |**III. ICENet**|Tokenizer-free UTF-8 DFA + MDL `ICENet-Toll` + $O(1)$ `[SWA, QAKS DTPR-H, MES-KV]` Trunk + 4-Slot 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mikan-919/galois 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
+```
+
+2026-12-14 10 → 2026-12-15 13（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d10a9d9c8121` · [字段定义](../../DATASET.md)*

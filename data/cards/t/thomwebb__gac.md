@@ -46,13 +46,13 @@ Python 编写的命令行工具，以 `uvx gac` 替代 `git commit -m`：读取�
 
 ```mermaid
 xychart-beta
-    title "thomwebb/gac 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 317 --> 320
-    line [318, 319, 319]
+    title "thomwebb/gac 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 318 --> 320
+    line [319, 319]
 ```
 
-2026-11-15 318 → 2026-12-14 319（+1）
+2026-11-16 319 → 2026-12-15 319（+0）
 
 
 ---

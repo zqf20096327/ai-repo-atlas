@@ -46,13 +46,13 @@ FlashML-org/FreeToken 的非官方分支（Apache-2.0，与上游无关联），
 
 ```mermaid
 xychart-beta
-    title "yuuki-net/FreeToken-Kai 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-05", "2026-12-14"]
+    title "yuuki-net/FreeToken-Kai 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-14", "2026-12-15"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-15 11 → 2026-12-14 13（+2）
+2026-11-16 11 → 2026-12-15 13（+2）
 
 
 ---

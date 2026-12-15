@@ -44,13 +44,13 @@ PhenoMe 是模块化、数据集与模型无关的表型分析框架：用 DINOv
 
 ```mermaid
 xychart-beta
-    title "PhenoMe-Ecosystem/PhenoMe 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "PhenoMe-Ecosystem/PhenoMe 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-15 12 → 2026-12-14 13（+1）
+2026-11-16 13 → 2026-12-15 13（+0）
 
 
 ---

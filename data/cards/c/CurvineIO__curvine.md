@@ -2,9 +2,9 @@
 
 ⭐ 1,124 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/CurvineIO/curvine) · [官网](https://curvineio.github.io) · 组织维护 · 中文 README
 
-**面向 AI 训练、推理与 Agent 的云原生分布式文件系统**
+**面向 AI 训练/推理/Agent 的对象存储 POSIX 文件系统与分布式缓存**
 
-用 Rust 编写的分布式文件系统，在对象存储（S3 等）之上提供 POSIX 语义，内置内存→SSD→HDD 多层缓存。面向 AI 训练、推理与 Agent 平台场景，定位为 GPU 工作负载与对象存储之间的缓存层。接入方式包括 FUSE 挂载、S3 网关、Hadoop FileSystem API、Java/Python/Rust SDK 与 Kubernetes CSI 驱动；元数据用 Raft 复制，文件与对象路径 1:1 映射。为 CNCF Sandbox 项目，Apache 2.0 许可。
+用 Rust 编写的分布式文件系统，在 S3 等对象存储之上提供完整 POSIX 语义，内置内存→SSD→HDD 多级缓存。通过 FUSE、S3 网关、Hadoop API、Java/Python/Rust SDK 与 Kubernetes CSI 驱动接入；元数据经 Raft 复制，文件与对象路径 1:1 映射。面向 AI 训练、LLM 推理（KV cache 分层）、Agent 平台存储与 OLAP 加速场景。CNCF Sandbox 项目，Apache 2.0 许可，提供 Docker 单节点演示与 Helm 部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对象存储之上提供 POSIX 文件系统语义，通过 FUSE 挂载
-- 内存→SSD→HDD 多层分布式缓存与自动冷热数据调度
-- Kubernetes CSI 驱动动态供给，支持 Helm 部署
-- Java/Python/Rust SDK 与 S3 兼容网关多种接入方式
+- 对象存储上的完整 POSIX 语义（FUSE 挂载通过 1,129 项 LTP 测试）
+- 内存→SSD→HDD 多级分布式缓存，自动热数据提升与淘汰
+- Kubernetes CSI 驱动动态供给，毫秒级创建有状态 Agent Pod 卷
+- 支持 AWS S3、Azure Blob、GCS、阿里云 OSS、MinIO、HDFS 等后端
 
 ## 适用场景
 
-- 为上万有状态 Agent Pod 提供毫秒级 POSIX 工作区
-- 在 GPU 节点旁缓存数据集与 checkpoint 以减少训练 I/O 等待
+- 给上万个有状态 Agent Pod 提供毫秒级 POSIX 工作区
+- 在 GPU 节点旁缓存数据集与 checkpoint 加速 LLM 训练
 - 通过缓存跨区域分发模型权重
-- 为存算分离的 OLAP 引擎缓存热数据
+- 以 POSIX 方式直接读取多模态数据湖与 Lance 数据集
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L24:  The AI-native, cloud-native file system.
-> L26:  Built in Rust for AI training, inference, and AI agent platforms.
-> L133: - **Storage layer.** Object storage keeps the durable copy: AWS S3, Azure Blob Storage, Google Cloud Storage, Alib
+> L25:  The AI-native, cloud-native file system.
+> L27:  Built in Rust for AI training, inference, and AI agent platforms.
+> L36: Object storage is cheap and durable, but AI workloads expect a fast local file system. Curvine sits between the two
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CurvineIO/curvine 星数(近 20 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
-    y-axis "stars" 1066 --> 1131
-    line [1071, 1076, 1079, 1084, 1090, 1091, 1093, 1094, 1096, 1097, 1096, 1098, 1097, 1098, 1112, 1114, 1123, 1125, 1126, 1125]
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 1071 --> 1131
+    line [1076, 1079, 1084, 1090, 1091, 1093, 1094, 1096, 1097, 1096, 1098, 1097, 1098, 1112, 1114, 1123, 1125, 1126, 1125, 1124]
 ```
 
-2026-11-15 1,071 → 2026-12-14 1,125（+54）
+2026-11-16 1,076 → 2026-12-15 1,124（+48）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c6cde273a1b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `3c25a9ca1a42` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3: Run **Inkling** or **Qwen4** on your own NVIDIA RTX GPU. The guided installer selects a Windows or Linux build, veri
 > L21: Use an **RTX 30, 40 or 50 series GPU with at least 12 GB VRAM** and a CUDA 13.3-compatible NVIDIA driver. Run `nvid
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seanyourhighness/L0xRE-Runtime 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 47 --> 52
+    line [48, 51]
+```
+
+2026-12-14 48 → 2026-12-15 51（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a77914f93792` · [字段定义](../../DATASET.md)*

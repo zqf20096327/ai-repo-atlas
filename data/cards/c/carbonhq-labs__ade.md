@@ -41,6 +41,18 @@
 > L3: Carbon is a macOS workspace for Claude Code, Codex, Grok Build, pi, and fx.
 > L29: 2. Install and sign in to at least one [supported agent CLI][agents]. Carbon uses
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "carbonhq-labs/ade 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `da3276067f05` · [字段定义](../../DATASET.md)*

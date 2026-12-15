@@ -45,12 +45,12 @@ HippoGraph Pro 是单用户、自托管的图结构联想记忆系统，为个�
 ```mermaid
 xychart-beta
     title "artemMprokhorov/hippograph-pro 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-15 25 → 2026-12-14 25（+0）
+2026-11-16 25 → 2026-12-15 25（+0）
 
 
 ---

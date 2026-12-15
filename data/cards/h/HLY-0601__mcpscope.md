@@ -41,6 +41,18 @@
 > L25: It launches every server, handshakes over the real MCP protocol, and tells you
 > L41: `mcpscope` is the missing `top`, `curl` and `git diff` for that layer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HLY-0601/mcpscope 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `8bcc0ff9232f` · [字段定义](../../DATASET.md)*

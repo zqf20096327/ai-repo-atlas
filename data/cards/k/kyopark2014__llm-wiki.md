@@ -41,6 +41,18 @@
 > L7: Web UI는 **FastAPI + React**이며, Agent는 **같은 프로세스**의 LangGraph로 실행합니다. 별도 AgentCore Runtime 없이 로컬에서 동작합니다.
 > L12: |Agent|`application/chat.py` → `langgraph_agent.py`|LangGraph ReAct + MCP + Skills|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kyopark2014/llm-wiki 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-14 15 → 2026-12-15 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a01d0fb3f4a3` · [字段定义](../../DATASET.md)*

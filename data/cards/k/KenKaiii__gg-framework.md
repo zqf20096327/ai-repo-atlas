@@ -2,9 +2,9 @@
 
 ⭐ 332 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/KenKaiii/gg-framework) · [官网](https://www.kenkais.com) · 个人维护 · 中文 README
 
-**桌面端编码 Agent：复用已有 AI 订阅降低用量消耗**
+**降低 token 消耗的 AI 编码 agent 框架（桌面+CLI）**
 
-GG Coder 是一个桌面编码 Agent（附 CLI 与可复用 npm 包），定位为利用用户已付费的 AI 订阅完成编码任务。README 声称其向模型发送更少的内置指令、以更少请求完成任务，并给出 20 个 Agent 在同一模型上的 700 次运行对比表。功能包括 Ken Autopilot 验证、安全/合规/测试等一键检查、多项目 Play 通道、GG Goals、Chat、GG Motion 视频生成与 iPhone 端。提供 macOS/Windows/Linux 安装包，引擎包以 npm 包形式开放，采用 AGPL-3.0 许可。
+GG Coder 提供桌面应用与 CLI 两种形态的 AI 编码框架，自带 agent loop 与编码引擎。机制上按需加载专用工具、保持 prompt 开头稳定以复用缓存 token，README 称在 20 个 agent 的基准测试中耗时与成本最低。支持在 Claude、ChatGPT、Kimi Code、MiniMax 等订阅或 API key 间切换模型而保留工作流配置，通过 MCP 接入 issue tracker。另以 npm 包形式发布引擎组件供构建自有 agent。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ GG Coder 是一个桌面编码 Agent（附 CLI 与可复用 npm 包），定位�
 
 ## 能力要点
 
-- 20 Agent 同模型对比测试（700 次运行），附完整数据表
-- 支持 Claude/ChatGPT/Kimi Code/MiniMax/MiMo 订阅、任意 API key 及本地模型
-- Play 通道：将任务分发给各项目 coder 并监控 CI 与 PR
-- 引擎拆分为 gg-ai/gg-agent/gg-core/gg-engine 等 npm 包供自建 Agent
+- 自带 agent loop 与编码引擎，按需加载工具并复用缓存 token
+- 同一项目内可切换 Claude/GPT/本地模型，配置随项目保留
+- Play 频道统一管理多项目、CI 与 PR，风险操作前请求确认
+- npm 发布 gg-ai/gg-agent/gg-engine 等包供构建自有 agent
 
 ## 适用场景
 
-- 用已有订阅跑编码 Agent 并控制 token 用量
-- 让 Agent 分发任务到多个项目并监控 CI 与 PR
-- 基于其 npm 包自建编码 Agent
+- 在订阅额度内完成更多编码任务以减少 token 开销
+- 更换模型提供商时不重建既有工作流配置
+- 在手机端审批与控制远端 agent 任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: GG Coder is a desktop coding agent that gets more out of the AI subscription you already pay for.
-> L110: - **@kenkaiiii/gg-engine**: The coding agent, sessions, and tools behind the app and CLI.
+> L4:  GG Coder is an optimized AI framework with a desktop app and a CLI.
+> L20: A new interface around the same agent still sends the same prompts. GG Coder has its own agent loop and coding engi
+> L108: - **@kenkaiiii/gg-ai**: Connect to AI providers and stream responses.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "KenKaiii/gg-framework 星数(近 18 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
-    y-axis "stars" 301 --> 333
-    line [303, 308, 309, 308, 310, 311, 312, 313, 314, 317, 321, 322, 325, 327, 329, 330, 331, 331]
+    title "KenKaiii/gg-framework 星数(近 17 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    y-axis "stars" 306 --> 334
+    line [308, 309, 308, 310, 311, 312, 313, 314, 317, 321, 322, 325, 327, 329, 330, 331, 332]
 ```
 
-2026-11-15 303 → 2026-12-14 331（+28）
+2026-11-16 308 → 2026-12-15 332（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `30073ddfa784` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `65c98eb52d89` · [字段定义](../../DATASET.md)*

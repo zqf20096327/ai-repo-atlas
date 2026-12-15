@@ -2,9 +2,9 @@
 
 ⭐ 1,056 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kennss/SiliconScope) · [官网](https://siliconscope.calidalab.ai/) · 个人维护
 
-**Apple Silicon 无 sudo 系统监视器，含 ANE/内存带宽追踪**
+**Apple Silicon 无 sudo 系统监视器，可追踪 ANE/媒体引擎**
 
-原生 SwiftUI 的 macOS 系统监视工具，提供仪表盘与菜单栏套件，无需 sudo 读取 Apple Silicon 特有指标：ANE (Neural Engine) 活动与内存带宽、Media Engine 编解码流量、E/P 核拆分、每进程功耗与 Neural-Engine 内存占用、按芯片代际策划的 SMC 传感器键（M1–M5）。支持录制回放指标（.ssrec）、Fleet 多机监控（远程 Mac/Linux GPU 盒/云服务器经 TLS 配对接入）。要求 macOS 14+ 与 Apple Silicon，预发布版 macOS 不支持。
+基于 SwiftUI 的 Apple Silicon 系统监视器，提供原生 GUI 仪表盘与菜单栏套件，追踪 CPU/GPU/ANE/媒体引擎/内存带宽等指标，全程无需 sudo。3.0 加入逐进程指标检查器与指标录制回放（.ssrec）；4.0 加入 Fleet 远程监控，通过在远程机器运行 agent（mDNS 发现、TLS 与令牌认证）将 Mac/Linux/云主机汇入同一仪表盘。另含 AI 负载瓶颈分类器与本地模型 tok/s 基准。要求 macOS 14+ 且为 Apple Silicon，不支持的预发布 macOS。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 无 sudo 追踪 ANE、Media Engine 与内存带宽（按引擎拆分 GB/s）
-- AI Workload 视图：带宽受限/算力受限/热节流/内存压力分类器
-- 每进程 Neural-Engine 内存与功耗（IPC、瓦数）的 Inspector
-- Fleet 多机监控：mDNS 自动发现、TLS 加密令牌认证与证书固定
+- ANE（神经引擎）、Media Engine 与内存带宽的实时追踪
+- 逐进程检查器：IPC、每进程功耗与 Neural-Engine 内存占用
+- 指标录制回放（.ssrec）与 AI 负载瓶颈分类器
+- Fleet 远程监控：Linux GPU 机器显示 Ollama 模型与 ComfyUI 队列
 
 ## 适用场景
 
-- 本地跑 LLM 时查看瓶颈在带宽、算力还是热节流
-- 监控哪款应用在占用 Neural Engine 及其内存
-- 用菜单栏实时盯 CPU/GPU/传感器/电池等任意指标
-- 从一台 Mac 同时查看远程 Mac、Linux GPU 盒与云服务器的状态
+- 查看本地 LLM 推理时是带宽受限还是计算受限
+- 为 macOS 菜单栏配置任意指标的实时显示
+- 在多台 Mac/Linux/云主机上集中查看系统状态
+- 回放并定位已经过去的性能尖峰
 
 ## 场景标签
 
- · 领域:系统工具/硬件监控
+ · 领域:系统监控/开发运维工具
 
 ## 证据(README 行号)
 
-> L13: A **sudoless Apple Silicon system monitor** — a native SwiftUI dashboard **and** a full
-> L204: - **AI Workload view** — a bottleneck classifier (*bandwidth-bound* / *compute-bound* /
-> L206:  ceiling — answers "what's limiting my local LLM right now?"
+> L15: A **sudoless Apple Silicon system monitor** — a native SwiftUI dashboard **and** a full
+> L206: - **AI Workload view** — a bottleneck classifier (*bandwidth-bound* / *compute-bound* /
+> L213: - **Memory bandwidth** — CPU / GPU / Media / ANE / total GB/s (the local-LLM bottleneck signal)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kennss/SiliconScope 星数(近 15 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
-    y-axis "stars" 1021 --> 1058
-    line [1024, 1026, 1031, 1035, 1042, 1043, 1044, 1043, 1046, 1051, 1053, 1052, 1054, 1055, 1055]
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    y-axis "stars" 1021 --> 1059
+    line [1024, 1026, 1031, 1035, 1042, 1043, 1044, 1043, 1046, 1051, 1053, 1052, 1054, 1055, 1056]
 ```
 
-2026-11-15 1,024 → 2026-12-14 1,055（+31）
+2026-11-16 1,024 → 2026-12-15 1,056（+32）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cea5d0318bc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a99881622f84` · [字段定义](../../DATASET.md)*

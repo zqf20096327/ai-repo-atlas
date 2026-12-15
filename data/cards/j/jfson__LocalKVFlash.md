@@ -41,6 +41,18 @@
 > L63: > **Important:** LocalKVFlash is an acceleration & unified-memory engine — it does **not** bundle multi-GB model we
 > L100: Desktop App / CLI / Agent ─▶ OpenAI (:8100/v1) & Ollama (:8100) ─▶ 6-Tier Lossless Accelerators
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jfson/LocalKVFlash 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-14 3 → 2026-12-15 9（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b73ca59c5067` · [字段定义](../../DATASET.md)*

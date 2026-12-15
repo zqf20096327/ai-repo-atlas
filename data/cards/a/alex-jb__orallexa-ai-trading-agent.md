@@ -44,13 +44,13 @@ Orallexa 是一个基于 Python + Next.js 的多智能体股票分析系统：9-
 
 ```mermaid
 xychart-beta
-    title "alex-jb/orallexa-ai-trading-agent 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-26", "2026-12-13", "2026-12-14"]
+    title "alex-jb/orallexa-ai-trading-agent 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-26", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75]
+    line [72, 73, 74, 75, 75]
 ```
 
-2026-11-15 72 → 2026-12-14 75（+3）
+2026-11-16 72 → 2026-12-15 75（+3）
 
 
 ---

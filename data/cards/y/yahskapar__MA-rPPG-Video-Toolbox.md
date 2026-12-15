@@ -45,12 +45,12 @@ WACV 2024 论文 Motion Matters 的源码与预训练模型仓库：将运动迁
 ```mermaid
 xychart-beta
     title "yahskapar/MA-rPPG-Video-Toolbox 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-15 86 → 2026-12-14 86（+0）
+2026-11-16 86 → 2026-12-15 86（+0）
 
 
 ---

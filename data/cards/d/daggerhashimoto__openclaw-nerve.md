@@ -2,9 +2,9 @@
 
 ⭐ 873 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**OpenClaw 的实时 Web 驾驶舱：语音、看板、会话与用量管理**
+**为 OpenClaw 用户提供语音对话与 agent 看板的 Web 控制台**
 
-面向 OpenClaw 用户的浏览器端控制面，部署于 gateway 之前，通过 WS/SSE/REST 代理连接网关。提供多 agent 车队管理（每个 agent 有独立 workspace、子 agent、memory 与 skills）、待办 Desk、kanban 任务板、cron 调度、子 agent 会话树、实时富输出（图表、diff、地图、数学公式）、token 用量与成本面板、语音交互（本地 Whisper 转录、多 TTS provider）。前端 React 19/Vite，后端 Hono/Node.js。需 Node.js 22+ 与 openclaw CLI，支持本地/混合/云/Tailscale 部署，默认绑定 127.0.0.1 并提供密码认证。
+Nerve 是部署在 OpenClaw gateway 前端的浏览器控制面板，提供多 agent 管理、语音对话（本地 Whisper 转写与多 TTS 提供商）、kanban 任务板、子 agent 会话、工作区文件编辑、内联图表与用量/成本观测。架构上通过 WebSocket/SSE/REST 代理 OpenClaw gateway 的能力，OpenClaw 本体仍是引擎。安装器自动处理依赖与构建，要求 Node.js 22+、git 与 openclaw CLI，默认绑定 127.0.0.1，暴露网络前需开启密码认证。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多 agent 车队控制面：workspace、memory、identity、skills 逐 agent 管理
-- 语音交互：push-to-talk、wake word、本地 Whisper 转录、多 TTS provider
-- kanban 任务板与 review 流、proposal inbox、cron 调度作为 agent 运行操作面
-- 用量可见性：token 用量、成本、上下文压力与 Claude Code/Codex plan limits
+- 多 agent 控制面：每 agent 独立工作区、记忆与技能
+- 语音输入支持本地 Whisper 转写、唤醒词与四种 TTS 提供商
+- kanban 任务板、cron 调度、审查流程与提案收件箱
+- token 用量、成本与上下文压力观测，支持 Claude Code/Codex 计划限额
 
 ## 适用场景
 
-- 从一处运行和监控多个 OpenClaw agent
-- 把任务委托到看板上并审批 agent 返回结果
-- 长任务执行中跟踪 token 用量与上下文压力
-- 通过语音与 agent 对话并实时编辑其 workspace
+- 在浏览器里集中操控和审查多个 OpenClaw agent
+- 通过看板下发任务并审批 agent 提交的结果
+- 用语音与 agent 对话并跟踪长任务的 token 开销
 
 ## 场景标签
 
@@ -38,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L42: Run multiple agents from one place. Each agent can have its own workspace, subagents, memory, identity, soul, and s
-> L169: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L171: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L181: OpenClaw remains the engine. Nerve gives it a cockpit.
+> L53: Crons, session trees, kanban workflows, review loops, proposal inboxes, and model overrides. Nerve gives agent work
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "daggerhashimoto/openclaw-nerve 星数(近 10 点)"
-    x-axis ["2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    title "daggerhashimoto/openclaw-nerve 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 870 --> 875
-    line [873, 872, 871, 872, 871, 872, 871, 873, 874, 873]
+    line [873, 872, 871, 872, 871, 872, 871, 873, 874, 873, 873]
 ```
 
-2026-11-15 873 → 2026-12-14 873（+0）
+2026-11-16 873 → 2026-12-15 873（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5117414cbc3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `8b8e8ded2584` · [字段定义](../../DATASET.md)*

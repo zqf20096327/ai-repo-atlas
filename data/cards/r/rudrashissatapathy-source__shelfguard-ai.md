@@ -42,6 +42,18 @@
 > L13:  - Uses a physics-calibrated **$Q_{10}$ Arrhenius + XGBoost regressor** (`models/spoilage_model.joblib`) enriched w
 > L18:  - Lightweight **MobileNetV3 ONNX** classifier (`models/produce_vision.onnx`, 12 classes across fresh/stale apple, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rudrashissatapathy-source/shelfguard-ai 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `e5bb477877bc` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Game-Changing Translator (GCT) 是面向游戏/影视内容的桌面应用：通
 
 ```mermaid
 xychart-beta
-    title "tomkam1702/OCR-Translator 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-12-14"]
+    title "tomkam1702/OCR-Translator 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-14", "2026-12-15"]
     y-axis "stars" 80 --> 84
-    line [81, 82, 83]
+    line [81, 82, 83, 83]
 ```
 
-2026-11-15 81 → 2026-12-14 83（+2）
+2026-11-16 81 → 2026-12-15 83（+2）
 
 
 ---

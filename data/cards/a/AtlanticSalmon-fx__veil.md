@@ -41,6 +41,18 @@
 > L64: **@AI in group chats**
 > L66: - Works out of the box with **Cloudflare Workers AI** on your own account (no API key needed, the deployer pays). M
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AtlanticSalmon-fx/veil 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `7ea5d9879dc4` · [字段定义](../../DATASET.md)*

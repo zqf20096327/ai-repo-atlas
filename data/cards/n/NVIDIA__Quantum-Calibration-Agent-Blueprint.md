@@ -44,13 +44,13 @@ NVIDIA Ising 项目下的量子器件校准 agent 蓝图：通过自然语言或
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/Quantum-Calibration-Agent-Blueprint 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-03", "2026-12-04", "2026-12-14"]
-    y-axis "stars" 73 --> 78
-    line [74, 75, 76, 77, 77]
+    title "NVIDIA/Quantum-Calibration-Agent-Blueprint 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-03", "2026-12-04", "2026-12-15"]
+    y-axis "stars" 74 --> 78
+    line [75, 76, 77, 77]
 ```
 
-2026-11-15 74 → 2026-12-14 77（+3）
+2026-11-16 75 → 2026-12-15 77（+2）
 
 
 ---

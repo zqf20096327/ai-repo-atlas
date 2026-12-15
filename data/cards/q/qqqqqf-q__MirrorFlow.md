@@ -46,13 +46,13 @@ MirrorFlow（旧名 Qing-Digital-Self）提供从对话数据到模型训练的�
 
 ```mermaid
 xychart-beta
-    title "qqqqqf-q/MirrorFlow 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 71 --> 74
-    line [73, 72, 72]
+    title "qqqqqf-q/MirrorFlow 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
 ```
 
-2026-11-15 73 → 2026-12-14 72（-1）
+2026-11-16 72 → 2026-12-15 72（+0）
 
 
 ---

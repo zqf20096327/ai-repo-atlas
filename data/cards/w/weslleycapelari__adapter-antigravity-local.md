@@ -45,12 +45,12 @@ TypeScript 编写的 Paperclip AI 适配器，用于接入本地运行的 Google
 ```mermaid
 xychart-beta
     title "weslleycapelari/adapter-antigravity-local 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-22", "2026-11-26", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-12-15"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    line [22, 23, 24, 23]
 ```
 
-2026-11-15 22 → 2026-12-14 24（+2）
+2026-11-16 22 → 2026-12-15 23（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "unswitch-agent/unswitch 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "unswitch-agent/unswitch 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 9
+    line [4, 6, 8]
 ```
 
-2026-12-13 4 → 2026-12-14 6（+2）
+2026-12-13 4 → 2026-12-15 8（+4）
 
 
 ---

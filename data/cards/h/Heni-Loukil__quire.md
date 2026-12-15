@@ -42,6 +42,18 @@
 > L30: - **Local first**: runs on a laptop GPU with Ollama, so
 > L36: pattern: instead of retrieving raw documents at question time, an LLM builds
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Heni-Loukil/quire 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-14 7 → 2026-12-15 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `14565b703033` · [字段定义](../../DATASET.md)*

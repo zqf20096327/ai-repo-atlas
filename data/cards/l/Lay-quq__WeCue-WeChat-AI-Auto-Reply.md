@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lay-quq/WeCue-WeChat-AI-Auto-Reply 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "Lay-quq/WeCue-WeChat-AI-Auto-Reply 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-13 3 → 2026-12-14 4（+1）
+2026-12-13 3 → 2026-12-15 6（+3）
 
 
 ---

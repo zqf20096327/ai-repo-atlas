@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NotSujanSharma/gputty 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 9 --> 20
-    line [10, 19]
+    title "NotSujanSharma/gputty 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 23
+    line [10, 19, 22]
 ```
 
-2026-12-13 10 → 2026-12-14 19（+9）
+2026-12-13 10 → 2026-12-15 22（+12）
 
 
 ---

@@ -45,13 +45,13 @@ Windows 系统托盘应用，经 WASAPI 低延迟采集麦克风音频，用降�
 
 ```mermaid
 xychart-beta
-    title "Yashsomalkar/noisegate 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "Yashsomalkar/noisegate 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-15 17 → 2026-12-14 18（+1）
+2026-11-16 18 → 2026-12-15 18（+0）
 
 
 ---

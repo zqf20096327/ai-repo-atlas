@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "michen00/unified_multilingual_dataset_of_emotional_human_utterances 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-15 32 → 2026-12-14 32（+0）
+2026-11-16 32 → 2026-12-15 32（+0）
 
 
 ---

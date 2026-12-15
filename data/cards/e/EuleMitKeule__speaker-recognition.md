@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EuleMitKeule/speaker-recognition 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-11-15 58 → 2026-12-14 58（+0）
+2026-11-16 58 → 2026-12-15 59（+1）
 
 
 ---

@@ -45,13 +45,13 @@ Clipify 将长视频转换为适配各平台的短视频：从本地文件或 Yo
 
 ```mermaid
 xychart-beta
-    title "princekjha-dev/Clipify 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "princekjha-dev/Clipify 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 25 --> 28
-    line [26, 27]
+    line [26, 27, 27]
 ```
 
-2026-11-15 26 → 2026-12-14 27（+1）
+2026-11-16 26 → 2026-12-15 27（+1）
 
 
 ---

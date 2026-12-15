@@ -41,6 +41,18 @@
 > L108: `vale-tui` (built by `make tui`) is a thin client for `vale-daemon`: it
 > L167: The daemon gates `write` and `bash` tool calls behind per-call approval
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "naet001/vale 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-14 5 → 2026-12-15 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d7382d8da1ea` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Rust 编写的 Linux 工具，将 Codex 与 Claude 的用量限额显示在 GNOM
 > L42: - **Usage, both providers.** `tokensonar usage` prints every signed-in Codex
 > L131: A profile is one sign-in: a config directory of the provider's own CLI, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cantona/tokensonar 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `9cb515f7dd24` · [字段定义](../../DATASET.md)*

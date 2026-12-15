@@ -45,13 +45,13 @@ SparseLab 是一个 PyTorch 库，用于在消费级 CPU 上从头训练真稀�
 
 ```mermaid
 xychart-beta
-    title "DarshanFofadiya/sparselab 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-26", "2026-12-14"]
+    title "DarshanFofadiya/sparselab 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 15, 15]
+    line [16, 15, 15]
 ```
 
-2026-11-15 15 → 2026-12-14 15（+0）
+2026-11-16 16 → 2026-12-15 15（-1）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 1,152 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
-**量化编译器与 Apple Silicon/CUDA/iOS 运行时，为本地量化 LLM 服务**
+**量化编译器与 MLX/CUDA/Swift 运行时：把大模型压进预算**
 
-LookAtMyQuant 提供一个量化编译器和覆盖 Apple Silicon (MLX)、NVIDIA GPU (CUDA) 与 iOS/macOS (Swift) 的多平台运行时。编译器以与全精度模型的 KL 散度衡量压缩损伤，按体积预算为模型各部分选择编码。发布内容包括 Qwen4-35B-A3B 与 Inkling-2-Mini 的多档量化版本、磁盘流式 mobile splits、原生 MTP 投机解码头、4 档视觉编码器、Sentinel 本地监控器等；模型权重发布在 Hugging Face，代码为 MIT 许可。性能数据在 AIME/GPQA/LiveCodeBench 等基准上给出。
+提供按 KL 散度逐块分配低位码的量化编译器，并附带 Apple Silicon（MLX）、NVIDIA CUDA 与 iOS/macOS（Swift）运行时；README 列出 Qwen4-35B-A3B 与 Inkling-2-Mini 两个已发布模型的多个量化档位、磁盘流式移动端分片、投机解码 MTP 头与四档视觉编码器，附基准表格。代码为 MIT 许可，检查点发布在 Hugging Face，论文与方法说明在外部站点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ LookAtMyQuant 提供一个量化编译器和覆盖 Apple Silicon (MLX)、NVIDIA 
 
 ## 能力要点
 
-- 量化编译器按 KL 散度最小化选择编码，支持从 3.5 GB 到 18.6 GB 多档位
-- 磁盘流式 mobile split：内存常驻热专家，冷专家与 n-gram 事实表从 SSD 按需读取
-- 原生 MTP 投机解码头（3-bit rtr3，373.6 MB）与 4 档压缩视觉编码器
-- 发布版运行在 Apple M5 Max (MLX) 与 NVIDIA H100 (CUDA)，并支持 Swift/iOS
+- 基于 KL 散度的逐块量化码分配编译器（含三阶段字节分配器）
+- 支持 MLX、CUDA、Swift 三平台运行时与磁盘流式移动端分片
+- 原生 MTP 投机解码头与四档压缩视觉编码器（2.5bpw–bf16）
+- 检查点发布于 Hugging Face，代码 MIT 许可
 
 ## 适用场景
 
-- 在 iPhone/苹果设备内存预算内运行 26.4B MoE 大模型
-- 为 H100 等 NVIDIA GPU 部署量化模型并获得投机解码加速
-- 对量化模型的数学、代码、多语言与视觉任务做基准评估
+- 把大模型量化到指定内存预算后在 Apple Silicon 上本地推理
+- 在 H100 等数据中心 GPU 上运行低位量化检查点
+- 为移动端准备磁盘流式分片模型与投机解码加速
 
 ## 场景标签
 
@@ -44,14 +44,14 @@ LookAtMyQuant 提供一个量化编译器和覆盖 Apple Silicon (MLX)、NVIDIA 
 
 ```mermaid
 xychart-beta
-    title "ShinMegamiBoson/lookatmyquant 星数(近 7 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 749 --> 1130
-    line [780, 803, 813, 837, 970, 1060, 1099]
+    title "ShinMegamiBoson/lookatmyquant 星数(近 8 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 743 --> 1189
+    line [780, 803, 813, 837, 970, 1060, 1099, 1152]
 ```
 
-2026-12-06 780 → 2026-12-14 1,099（+319）
+2026-12-06 780 → 2026-12-15 1,152（+372）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `ea3c9cb7b935` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `9821afebaebb` · [字段定义](../../DATASET.md)*

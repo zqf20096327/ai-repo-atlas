@@ -45,13 +45,13 @@ Rust + wgpu 编写的 3D 引擎，agent 用类型化 TypeScript 场景文档（d
 
 ```mermaid
 xychart-beta
-    title "brainfish-ai/motion 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 4 --> 31
-    line [6, 24, 29]
+    title "brainfish-ai/motion 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 32
+    line [6, 24, 29, 30]
 ```
 
-2026-12-12 6 → 2026-12-14 29（+23）
+2026-12-12 6 → 2026-12-15 30（+24）
 
 
 ---

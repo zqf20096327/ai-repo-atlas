@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ankurhalder/codebase-snapshot 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-14"]
+    x-axis ["2026-12-04", "2026-12-15"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-04 8 → 2026-12-14 8（+0）
+2026-12-04 8 → 2026-12-15 8（+0）
 
 
 ---

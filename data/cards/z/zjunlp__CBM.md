@@ -46,12 +46,12 @@ EMNLP 2026 论文《When Should Models Change Their Minds? Contextual Belief Man
 ```mermaid
 xychart-beta
     title "zjunlp/CBM 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-15 12 → 2026-12-14 12（+0）
+2026-11-16 12 → 2026-12-15 12（+0）
 
 
 ---

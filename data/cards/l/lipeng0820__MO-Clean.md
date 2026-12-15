@@ -41,6 +41,18 @@
 > L19: **MO-Clean（摩可灵）** 是一款专为 **macOS 15+（Apple Silicon M1 / M2 / M3 / M4）** 打造的开源原生 Swift 6 / SwiftUI 系统运维、清理与 iPhone 深度
 > L39: - **多模型平台、官方 Antigravity ACP 与离线本地 AI 全兼容**：采用左右互斥双模式极简切换——本机已安装并登录 **Google Antigravity** 时，可通过 **官方 ACP 协议（`agy a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lipeng0820/MO-Clean 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 14 --> 21
+    line [15, 20]
+```
+
+2026-12-14 15 → 2026-12-15 20（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c9e1d9888303` · [字段定义](../../DATASET.md)*

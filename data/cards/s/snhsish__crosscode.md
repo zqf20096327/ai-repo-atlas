@@ -46,12 +46,12 @@ CrossCode 将 PC 上运行的 OpenCode（终端 AI 编码 agent）会话通过�
 ```mermaid
 xychart-beta
     title "snhsish/crosscode 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-15 12 → 2026-12-14 12（+0）
+2026-11-16 12 → 2026-12-15 12（+0）
 
 
 ---

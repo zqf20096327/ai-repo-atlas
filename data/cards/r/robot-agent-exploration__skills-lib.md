@@ -41,6 +41,18 @@
 > L14: Each skill is an executable procedure the agent wrote while it explored a task, stored
 > L28: `main` holds the protocol. **Each robot embodiment has its own branch**, with one folder
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robot-agent-exploration/skills-lib 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-14 26 → 2026-12-15 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8293d3b5044e` · [字段定义](../../DATASET.md)*

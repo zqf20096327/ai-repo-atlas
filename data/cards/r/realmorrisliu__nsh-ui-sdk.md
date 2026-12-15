@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "realmorrisliu/nsh-ui-sdk 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-14"]
-    y-axis "stars" 7 --> 22
-    line [8, 21]
+    title "realmorrisliu/nsh-ui-sdk 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 7 --> 24
+    line [8, 21, 23]
 ```
 
-2026-12-10 8 → 2026-12-14 21（+13）
+2026-12-10 8 → 2026-12-15 23（+15）
 
 
 ---

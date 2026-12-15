@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mannefedov/compling_nlp_hse_course 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 189 --> 192
-    line [190, 191, 191]
+    title "mannefedov/compling_nlp_hse_course 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 190 --> 192
+    line [191, 191]
 ```
 
-2026-11-15 190 → 2026-12-14 191（+1）
+2026-11-16 191 → 2026-12-15 191（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jacobcowanr/InfinityKeys 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "jacobcowanr/InfinityKeys 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 9
+    line [3, 6, 8]
 ```
 
-2026-12-13 3 → 2026-12-14 6（+3）
+2026-12-13 3 → 2026-12-15 8（+5）
 
 
 ---

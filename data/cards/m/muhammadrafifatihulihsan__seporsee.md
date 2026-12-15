@@ -41,6 +41,18 @@ seporsee 是一款印尼语（id-ID）Android/Web 应用，通过相机识别食
 > L93: Kamera dan Galeri memakai alur pindai yang sama. Google ML Kit memeriksa objek dan kata kunci label di perangkat. S
 > L134: |Model AI|DeepSeek API (`deepseek-flash` di backend)|Identifikasi kandidat makanan dari foto layak serta penyusuna
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muhammadrafifatihulihsan/seporsee 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3321f2e3cb4c` · [字段定义](../../DATASET.md)*

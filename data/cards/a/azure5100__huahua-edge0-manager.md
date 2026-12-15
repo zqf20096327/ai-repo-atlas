@@ -41,6 +41,18 @@ Android 原生应用，把 edge0-infer 作为子进程拉起，对外提供 Open
 > L19: 它把 `edge0-infer` 作为子进程拉起（`serve`），对外提供 **OpenAI 兼容接口**，
 > L22: > 当前适配模型：**Edge0 35B MoE**（约 20 GB，Edge0 专用格式）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azure5100/huahua-edge0-manager 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f3d8074feee5` · [字段定义](../../DATASET.md)*

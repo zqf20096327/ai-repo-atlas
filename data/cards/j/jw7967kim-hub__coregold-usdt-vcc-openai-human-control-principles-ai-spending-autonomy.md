@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy 星数(近 7 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "jw7967kim-hub/coregold-usdt-vcc-openai-human-control-principles-ai-spending-autonomy 星数(近 8 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 13 --> 92
-    line [19, 26, 33, 40, 60, 80, 86]
+    line [19, 26, 33, 40, 60, 80, 86, 86]
 ```
 
-2026-12-04 19 → 2026-12-14 86（+67）
+2026-12-04 19 → 2026-12-15 86（+67）
 
 
 ---

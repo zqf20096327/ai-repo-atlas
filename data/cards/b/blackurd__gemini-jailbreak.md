@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blackurd/gemini-jailbreak 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-14"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-12-10", "2026-12-15"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-12-10 41 → 2026-12-14 41（+0）
+2026-12-10 41 → 2026-12-15 42（+1）
 
 
 ---

@@ -42,6 +42,18 @@ BUIA 是本地运行的个人 AI 助手：以 llama.cpp（router 模式、CUDA�
 > L42: - Developed and measured on one machine: RTX 5050 Laptop GPU (8 GB VRAM), 32 GB RAM. The image and video presets as
 > L145: The buia folder is the repository and the folder the agent reads and writes (`BUIA_PATH`). `setup.cmd` runs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "carlocontaldi/buia 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-12-14 3 → 2026-12-15 11（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `491a6339474e` · [字段定义](../../DATASET.md)*

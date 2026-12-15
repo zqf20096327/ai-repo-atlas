@@ -45,12 +45,12 @@ Paddle 官方维护的代码转换工具：基于 PyTorch 与 Paddle 的 API 映
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaConvert 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-15 123 → 2026-12-14 123（+0）
+2026-11-16 123 → 2026-12-15 123（+0）
 
 
 ---

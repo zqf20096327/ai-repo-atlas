@@ -46,12 +46,12 @@ Python 包 skboost，提供 scikit-learn 范围之外的若干 boosting 算法�
 ```mermaid
 xychart-beta
     title "hbldh/skboost 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-15 14 → 2026-12-14 14（+0）
+2026-11-16 14 → 2026-12-15 14（+0）
 
 
 ---

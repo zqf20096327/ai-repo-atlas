@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aleibovici/ollama-gpu-calculator 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-06", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 72 --> 76
-    line [73, 74, 75, 74, 74]
+    title "aleibovici/ollama-gpu-calculator 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-06", "2026-12-10", "2026-12-15"]
+    y-axis "stars" 73 --> 76
+    line [74, 75, 74, 74]
 ```
 
-2026-11-15 73 → 2026-12-14 74（+1）
+2026-11-16 74 → 2026-12-15 74（+0）
 
 
 ---

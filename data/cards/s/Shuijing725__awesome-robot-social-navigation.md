@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shuijing725/awesome-robot-social-navigation 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 473 --> 478
-    line [474, 475, 476, 477, 477]
+    title "Shuijing725/awesome-robot-social-navigation 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-20", "2026-12-13", "2026-12-15"]
+    y-axis "stars" 474 --> 478
+    line [475, 476, 477, 477]
 ```
 
-2026-11-15 474 → 2026-12-14 477（+3）
+2026-11-16 475 → 2026-12-15 477（+2）
 
 
 ---

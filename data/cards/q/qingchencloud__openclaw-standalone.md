@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qingchencloud/openclaw-standalone 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-15 37 → 2026-12-14 37（+0）
+2026-11-16 37 → 2026-12-15 37（+0）
 
 
 ---

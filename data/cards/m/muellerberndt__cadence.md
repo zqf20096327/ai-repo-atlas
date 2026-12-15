@@ -1,10 +1,10 @@
 # muellerberndt/cadence
 
-⭐ 666 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 组织维护
+⭐ 666 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
-**从实时经验中在线学习的类脑神经网络 Python 库**
+**面向研究者的类脑实时平衡网络 Python 库**
 
-Cadence 是一个基于平衡网络的 Python 库，实现不需反向传播的在线学习：神经元相互驱动直至活动稳定，动作从稳定状态读出，突触依据两次稳定之差局部更新，训练与使用无切换。默认 System 1 提供感知、工作记忆、回忆记忆与联想存储，可选 System 2 递归观察者区域做慢速修正。提供 Brain.compose 构建接口、live/step 两种交互循环、imagine 私有想象、grow/graft 结构扩展。需 Python 3.11+ 与 NumPy，作者标注为 alpha 研究软件。
+Cadence 是一个 Python 神经网络库，实现持续运行的平衡网络：神经元相互驱动至状态稳定后再读取动作，突触通过两次稳定间的局部差异进行学习，不使用反向传播、冻结权重或上下文窗口；记忆写入多头召回窗口并逐步固化到突触权重。提供 live 持续流接口与 step 教学接口、奖励学习、可生长/嫁接的脑结构及想象功能。README 自述为 alpha 阶段研究软件，语言与世界理解目标仍在进行中。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Cadence 是一个基于平衡网络的 Python 库，实现不需反向传播的�
 
 ## 能力要点
 
-- 局部可塑性在线学习：无反向传播、无训练/使用切换
-- 持续状态与四类记忆（工作轨迹、历史、回忆、联想）
-- 可选 System 2 递归观察者区域，与基础区域共享稳定过程
-- 可选 Numba/SciPy、Apple MLX、NVIDIA PyTorch 后端
+- 无反向传播的局部平衡对比学习机制
+- live/step 两种交互接口，支持奖励与教师标签
+- 记忆可生长（grow）与区域嫁接（graft）
+- 支持 NumPy/CPU、Numba、MLX、PyTorch 多后端
 
 ## 适用场景
 
-- 研究 equilibrium propagation 与局部学习机制
-- 构建在持续交互流中边运行边学习的智能体
-- 在浏览器中演示会看、会动、持续学习的模型
+- 在线持续学习中测试获得、保持与恢复
+- 研究平衡传播类局部学习算法
+- 构建带工作记忆与召回的循环网络实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L12: Cadence is a Python library for brains that learn while they live. Animal and human brains learn
 > L34: The brain settles: its neurons drive each other until their activity comes to rest, the action
-> L161: ## For machine-learning readers
+> L159: This section maps Cadence onto models you know: which brain corresponds to which
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "muellerberndt/cadence 星数(近 12 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 629 --> 649
-    line [630, 636, 637, 642, 643, 644, 643, 645, 646, 647, 648, 648]
+    title "muellerberndt/cadence 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-15"]
+    y-axis "stars" 633 --> 669
+    line [636, 637, 642, 643, 644, 643, 645, 646, 647, 648, 666]
 ```
 
-2026-11-15 630 → 2026-12-14 648（+18）
+2026-11-16 636 → 2026-12-15 666（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `cf0fab72ba9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `b6e8c8749f83` · [字段定义](../../DATASET.md)*

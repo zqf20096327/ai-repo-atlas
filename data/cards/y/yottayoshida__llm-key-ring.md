@@ -45,12 +45,12 @@ Rust 编写的 macOS 命令行工具 lkr，将 LLM API 密钥以 provider:label 
 ```mermaid
 xychart-beta
     title "yottayoshida/llm-key-ring 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-15 20 → 2026-12-14 20（+0）
+2026-11-16 20 → 2026-12-15 20（+0）
 
 
 ---

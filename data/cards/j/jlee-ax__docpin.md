@@ -42,6 +42,18 @@
 > L32: 2. With a **lightweight language model**, DocPin can work through calculations a paper omits and identify the condi
 > L159: **Pi** manages model calls and sessions. **DocPin** sets the inputs and tool permissions for each role. Drafting a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jlee-ax/docpin 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-14 5 → 2026-12-15 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `990468e6e245` · [字段定义](../../DATASET.md)*

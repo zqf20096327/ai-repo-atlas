@@ -44,13 +44,13 @@ Sanofi 开源的 Python 因果推断库，用于估计干预对时间序列的�
 
 ```mermaid
 xychart-beta
-    title "Sanofi-Public/CImpact 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "Sanofi-Public/CImpact 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-15 43 → 2026-12-14 44（+1）
+2026-11-16 44 → 2026-12-15 44（+0）
 
 
 ---

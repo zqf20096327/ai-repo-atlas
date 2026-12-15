@@ -40,6 +40,18 @@
 > L34: |**B**|**Trade now with trading agents**|The desk: GPT-6.3 Astra as the brain on top of three proven open-source tr
 > L52: GPT-6.3 Astra writes the trade idea, Vibe-Trading backtests it, a committee argues bull against bear, and an Astra 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "51bodila/awesome-chatgpt-trading 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 885 --> 1012
+    line [895, 1002]
+```
+
+2026-12-14 895 → 2026-12-15 1,002（+107）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `b1bd86fd01e4` · [字段定义](../../DATASET.md)*

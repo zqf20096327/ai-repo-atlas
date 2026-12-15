@@ -40,6 +40,18 @@
 > L7:  An AI agent skill for Claude Code, OpenCode, Codex, and Cursor. It adds evidence checks, domain craft minimums, and
 > L60: The repository follows the Agent Skills layout: a folder with `SKILL.md` and `references/`. Copy or link it into th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rezkymaulanaidh/rezky-agent-skill 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-14 3 → 2026-12-15 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `46612d43a440` · [字段定义](../../DATASET.md)*

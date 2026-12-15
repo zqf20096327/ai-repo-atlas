@@ -46,12 +46,12 @@ AI Engineer World's Fair 2026 工作坊材料：以真实 Rust 代码库 qdrant 
 ```mermaid
 xychart-beta
     title "bcallender/agent-context-workshop 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-15 17 → 2026-12-14 17（+0）
+2026-11-16 17 → 2026-12-15 17（+0）
 
 
 ---

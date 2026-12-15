@@ -45,13 +45,13 @@ C++ 实现的本地元搜索服务：聚合 DuckDuckGo HTML、Brave Search HTML�
 
 ```mermaid
 xychart-beta
-    title "drmikecrypto/WebSearchFree 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-04", "2026-12-14"]
+    title "drmikecrypto/WebSearchFree 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-14", "2026-12-15"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-15 10 → 2026-12-14 12（+2）
+2026-11-16 10 → 2026-12-15 12（+2）
 
 
 ---

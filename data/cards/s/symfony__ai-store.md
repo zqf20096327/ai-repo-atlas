@@ -43,13 +43,13 @@ Symfony AI 生态的 Store 组件：为在向量存储中存取文档提供低�
 
 ```mermaid
 xychart-beta
-    title "symfony/ai-store 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "symfony/ai-store 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-15 24 → 2026-12-14 25（+1）
+2026-11-16 25 → 2026-12-15 25（+0）
 
 
 ---

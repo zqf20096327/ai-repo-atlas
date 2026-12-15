@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lafmdp/Awesome-Papers-Autonomous-Agent 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 757 --> 759
     line [758, 758]
 ```
 
-2026-11-15 758 → 2026-12-14 758（+0）
+2026-11-16 758 → 2026-12-15 758（+0）
 
 
 ---

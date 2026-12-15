@@ -43,12 +43,12 @@ DeepMind 发布的 AutoNumerics-Zero 代码：一种从零开始、不依赖数�
 ```mermaid
 xychart-beta
     title "google-deepmind/autonumerics_zero 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-10", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-15 17 → 2026-12-14 18（+1）
+2026-11-16 17 → 2026-12-15 18（+1）
 
 
 ---

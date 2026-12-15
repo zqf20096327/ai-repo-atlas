@@ -41,6 +41,18 @@
 > L8: 不管是数学推演、文献综述还是写英文论文，如今硕博生和青年学者几乎天天都要用到海外专业工具：**用高阶推理大模型辅助文献精读与公式推导、用 Overleaf 专业版协作排版 LaTeX 论文、用 Consensus / Elicit 
 > L34: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-14 4 → 2026-12-15 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d3aaceae989f` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ MachinePal 是一个部署在 API、网站或 AI 代理前方的代理网关：�
 ```mermaid
 xychart-beta
     title "skalenetwork/machinepal 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-15 32 → 2026-12-14 32（+0）
+2026-11-16 32 → 2026-12-15 32（+0）
 
 
 ---

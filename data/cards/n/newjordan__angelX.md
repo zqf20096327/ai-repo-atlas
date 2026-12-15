@@ -40,6 +40,18 @@
 > L6:  The open-source Rust terminal cockpit for coding and research agents — built to unlock local models and outperform 
 > L36: - **Local models first:** `/setup` auto-detects **`vLLM`**, **`llama.cpp`**, **`Ollama`**, **`LM Studio`**, and **`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newjordan/angelX 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
+```
+
+2026-12-14 45 → 2026-12-15 46（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `09bc35fdd3d4` · [字段定义](../../DATASET.md)*

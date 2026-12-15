@@ -46,12 +46,12 @@ Ctx 是一个编程 agent harness：给定目标和工作目录后读取文件�
 ```mermaid
 xychart-beta
     title "OEvortex/ctx-coding-agent 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-14"]
+    x-axis ["2026-12-12", "2026-12-15"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-12 11 → 2026-12-14 11（+0）
+2026-12-12 11 → 2026-12-15 11（+0）
 
 
 ---

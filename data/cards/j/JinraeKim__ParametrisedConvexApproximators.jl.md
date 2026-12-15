@@ -46,12 +46,12 @@ Julia 语言包，提供预定义的参数化凸逼近器及相关功能，包�
 ```mermaid
 xychart-beta
     title "JinraeKim/ParametrisedConvexApproximators.jl 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-15 10 → 2026-12-14 10（+0）
+2026-11-16 10 → 2026-12-15 10（+0）
 
 
 ---

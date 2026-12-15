@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tadshino/free-model-rotation-skill-for-ai-agents 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "tadshino/free-model-rotation-skill-for-ai-agents 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 51 --> 58
-    line [52, 55, 56, 57]
+    line [52, 55, 56, 57, 56]
 ```
 
-2026-12-10 52 → 2026-12-14 57（+5）
+2026-12-10 52 → 2026-12-15 56（+4）
 
 
 ---

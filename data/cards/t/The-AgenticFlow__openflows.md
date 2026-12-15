@@ -46,12 +46,12 @@ OpenFlows 在 Coder 工作区内协调五个 AI agent（NEXUS 协调、FORGE 实
 ```mermaid
 xychart-beta
     title "The-AgenticFlow/openflows 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-15 51 → 2026-12-14 51（+0）
+2026-11-16 51 → 2026-12-15 51（+0）
 
 
 ---

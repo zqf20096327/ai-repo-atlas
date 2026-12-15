@@ -2,9 +2,9 @@
 
 ⭐ 2,141 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ozgrozer/ai-renamer) · [官网](https://airenamer.app) · 个人维护
 
-**读取文件内容并让 AI 模型生成新文件名的 Node.js CLI**
+**基于本地或云端 AI 模型按内容批量重命名文件的 Node.js CLI**
 
-命令行工具：读取图片、相机原始格式、视频、音频、PDF、Office 文档、邮件、代码和文本文件，将内容交给 AI 模型生成文件名。支持 Ollama、LM Studio 本地模型及 OpenAI、OpenRouter、Google AI Studio 等 OpenAI 兼容 API。提供 dry-run 预览、逐文件确认、CSV 日志与 --undo 回滚、名称模板（{date}/{company}/{amount} 等字段）、--watch 持续监听文件夹、glob/正则模式过滤。音频转写依赖外部 speech-to-text 服务；视频和音频处理需 ffmpeg。需要 Node.js 22.13+。
+Node.js 命令行工具，读取图片、相机原始格式、视频、音频、PDF、办公文档、邮件、代码与文本的内容，交由 AI 模型生成文件名。支持 Ollama 与 LM Studio 本地模型，以及 OpenAI、OpenRouter、Google AI Studio 或任何 OpenAI 兼容服务器。提供 --dry-run 预览、--apply 按计划执行、--undo 回滚、名称模板字段、目录监听（--watch）与按规则归类子文件夹。重命名视频和音频需 ffmpeg；本地运行推荐 16 GB 内存与 8 GB VRAM。另有桌面应用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 读取 9 类文件格式（含相机 raw、eml 邮件、电子书）生成名称
-- 支持 Ollama/LM Studio 本地模型与多种 OpenAI 兼容 API
-- dry-run→apply 两步改名、CSV 日志、--undo 回滚
-- 名称模板支持自定义字段与保存复用
+- 读取多类文件内容（图片/视频/音频/PDF/邮件等）交由 AI 命名
+- 支持 Ollama、LM Studio 本地模型及 OpenAI 兼容 API
+- dry-run 预览、计划应用（--apply）与日志回滚（--undo）
+- 名称模板可自定义字段并可保存复用
 
 ## 适用场景
 
-- 批量整理发票、收据等按统一模板命名
-- 重命名照片和视频使名称反映内容
-- 用 --watch 自动命名新下载的文件
-- 改名前用 dry-run 预览并可一键撤销
+- 批量整理下载目录里的截图和文件
+- 按日期、公司、金额等字段统一重命名发票和收据
+- 监听文件夹自动重命名新增文件
+- 离线环境下用本地模型整理照片和视频
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L3: A Node.js CLI that renames your files by what is in them. It reads images, videos, audio, PDFs, office documents, eb
 > L47: - Ollama or LM Studio with a model. Pick a vision model (like `gemma3`, `qwen2.5vl` or `llava`) to rename images an
-> L126: ## Providers
+> L51: To rename videos and audio files you also need ffmpeg.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ozgrozer/ai-renamer 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14"]
-    y-axis "stars" 2133 --> 2141
-    line [2134, 2135, 2137, 2139, 2140, 2140]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
+    y-axis "stars" 2133 --> 2142
+    line [2134, 2135, 2137, 2139, 2140, 2141]
 ```
 
-2026-11-30 2,134 → 2026-12-14 2,140（+6）
+2026-11-30 2,134 → 2026-12-15 2,141（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `669137a59110` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `8f8044d6647c` · [字段定义](../../DATASET.md)*

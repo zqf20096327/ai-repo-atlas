@@ -44,12 +44,12 @@ Hugging Face 维护的数据集分析工具：通过命令行脚本 run_data_mea
 ```mermaid
 xychart-beta
     title "huggingface/data-measurements-tool 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-15 75 → 2026-12-14 75（+0）
+2026-11-16 75 → 2026-12-15 75（+0）
 
 
 ---

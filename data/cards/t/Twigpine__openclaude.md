@@ -2,9 +2,9 @@
 
 ⭐ 34,778 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
 
-**终端编码 Agent CLI：一套工作流接入云端与本地模型后端**
+**面向开发者的多后端编码代理 CLI，统一终端工作流**
 
-开源的 coding-agent 命令行工具，在单一终端工作流中提供 prompts、文件/bash 工具、grep/glob、agents、tasks、MCP、slash 命令与流式输出；通过 /provider 进行引导式后端配置并保存 profile，支持会话恢复/fork、后台会话（--bg/ps/logs/wait/attach/agents）与 VS Code 扩展。需要 Node.js >=24.22.1，npm 全局安装，也提供 AUR 包；ripgrep 缺失时需系统级安装。面向在终端使用多种模型后端进行编码工作的开发者。
+OpenClaude 是一个开源编码代理命令行工具，可接入云 API 与本地模型后端（OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama 等），提供提示、工具调用、agents、MCP、slash 命令与流式输出。功能包括 `/provider` 引导式后端配置与 profile 保存、会话恢复/分叉/深度搜索、后台会话（`--bg`、`ps`、`wait`、`logs`、`attach`、`agents`）、print 模式后台 shell 超时控制，并附带 VS Code 扩展。运行需 Node.js >=24.22.1；配置独立存储于 `~/.openclaude`，不读取 `.claude` 目录，无需安装 Claude Code。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 一套 CLI 覆盖云端 API 与本地模型后端，/provider 保存配置 profile
-- 编码 Agent 工具集：bash、文件工具、grep/glob、agents、MCP、web 搜索
-- 后台会话管理：--bg 分离运行、ps/logs/wait/attach、agents 派发与权限/模型旗标
-- 会话恢复、fork 分支与基于后台模型的深度会话搜索
+- 一个 CLI 覆盖云 API 与本地模型后端（Ollama、OpenAI 兼容、Gemini 等）
+- 后台会话管理：ps/wait/logs/attach/agents 子命令与 JSON 结果输出
+- 会话恢复、分叉与基于后台模型的会话内容深度搜索
+- 自带 VS Code 扩展，MCP、slash 命令与工具集成
 
 ## 适用场景
 
-- 在终端用同一套工具流切换不同云端或本地模型后端写代码
-- 用后台会话跑长时非交互编码任务并在 CI 中等待结果
-- 通过 MCP 与自定义 agents 扩展编码工作流
+- 在终端用统一的编码代理工作流切换不同模型后端
+- 在后台运行长任务代理会话并在 CI 中等待其结束
+- 接入本地模型（如 Ollama）进行离线编码代理工作
 
 ## 场景标签
 
@@ -46,20 +46,20 @@
 
 > L7: OpenClaude is an open-source coding-agent CLI for cloud and local model providers.
 > L9: Use OpenAI-compatible APIs, Gemini, GitHub Models, Codex OAuth, Codex, Ollama, Atomic Chat, and other supported back
-> L101: - One CLI across cloud APIs and local model backends — no per-provider tooling
+> L103: - Coding-agent workflows in one place: bash, file tools, grep, glob, agents, tasks, MCP, and web tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Twigpine/openclaude 星数(近 25 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 34344 --> 34805
-    line [34382, 34398, 34405, 34420, 34425, 34452, 34475, 34485, 34500, 34538, 34550, 34561, 34568, 34590, 34607, 34627, 34652, 34658, 34666, 34672, 34683, 34702, 34722, 34743, 34767]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 34360 --> 34816
+    line [34398, 34405, 34420, 34425, 34452, 34475, 34485, 34500, 34538, 34550, 34561, 34568, 34590, 34607, 34627, 34652, 34658, 34666, 34672, 34683, 34702, 34722, 34743, 34767, 34778]
 ```
 
-2026-11-15 34,382 → 2026-12-14 34,767（+385）
+2026-11-16 34,398 → 2026-12-15 34,778（+380）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e91c5207fd5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `f0cd9aaad758` · [字段定义](../../DATASET.md)*

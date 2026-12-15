@@ -41,6 +41,18 @@
 > L77: |Planner / orchestrator|Claude (Claude Code)|Opens the task, writes a short English brief (checklist items `C1`, `C
 > L97: - **Claude Code**, for the planning and the checking.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kmkarakaya/qwen-subagent-for-claude 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 16
+    line [10, 15]
+```
+
+2026-12-14 10 → 2026-12-15 15（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `4b5aa0777743` · [字段定义](../../DATASET.md)*

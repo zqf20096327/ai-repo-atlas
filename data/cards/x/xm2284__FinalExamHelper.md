@@ -41,6 +41,18 @@
 > L14: 系统支持解析已有试题，也可以通过 OpenAI-compatible API 根据课程资料生成题目。所有生成内容都会先进入审核区，不会未经确认直接发布。
 > L109: |AI 集成|OpenAI-compatible Chat Completions（异步流式）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xm2284/FinalExamHelper 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-14 11 → 2026-12-15 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0dbe9aa634cc` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L24: This repository is a structured exploration of computational mathematics: 33 projects in C, C++, Python,
 > L53: |**Chaos Equations** `Math_Chaos/Chaos-Equations`|Iterates random two-dimensional quadratic maps whose coefficients
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ibra-kdbra/Math-Problems 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-14 54 → 2026-12-15 54（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `bf04b6d96ada` · [字段定义](../../DATASET.md)*

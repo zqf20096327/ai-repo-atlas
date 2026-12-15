@@ -44,13 +44,13 @@ IMBENS（导入名 imbens）是面向类别不平衡学习的 Python 库，支�
 
 ```mermaid
 xychart-beta
-    title "ZhiningLiu1998/imbalanced-ensemble 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-12-14"]
+    title "ZhiningLiu1998/imbalanced-ensemble 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-14", "2026-12-15"]
     y-axis "stars" 426 --> 431
-    line [430, 428, 427]
+    line [430, 428, 427, 427]
 ```
 
-2026-11-15 430 → 2026-12-14 427（-3）
+2026-11-16 430 → 2026-12-15 427（-3）
 
 
 ---

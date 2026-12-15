@@ -2,9 +2,9 @@
 
 ⭐ 327 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/plur-ai/plur) · [官网](https://plur.ai) · 组织维护
 
-**为 AI agent 提供本地共享记忆的 MCP 记忆层**
+**给 AI 编码 agent 提供本地共享持久记忆的 MCP 工具**
 
-PLUR 是面向 MCP 工具（Claude Code、Codex、Cursor、OpenCode 等）的本地优先共享记忆层：以纯文本 YAML 'engram' 形式把 agent 的纠正、偏好与约定持久化到磁盘，跨会话、跨工具复用。检索采用 BM25 + 本地嵌入的混合方案，可选用 BGE 重排序器，无云端调用、本地免费；通过 MCP server 与 hooks 自动注入记忆，支持 domain/scope 分域与团队远程存储。安装依赖 Node.js 22.13+，通过 npm 全局安装后由 plur init/doctor 配置各编辑器。
+以 MCP 服务器形式为 Claude Code、Codex、Cursor、OpenCode 等编码 agent 提供跨工具、跨会话的共享记忆：记忆以明文 YAML engram 存于本地磁盘，可读取、修正、删除。检索采用 BM25 + 本地嵌入混合搜索，嵌入模型缺失时回退关键词搜索；支持按 domain/scope 分域隔离项目与个人知识，并提供团队远程存储。需 Node.js 22.13+，npm 全局安装后 plur init/doctor 完成各编辑器注册。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ PLUR 是面向 MCP 工具（Claude Code、Codex、Cursor、OpenCode 等）的本
 
 ## 能力要点
 
-- 本地优先、纯文本 YAML 存储，可读取/更正/删除，无云端与 API 调用
-- 混合检索（BM25+嵌入）并可选用本地 BGE 重排序，附可复现基准 harness
-- 为 Claude Code/Codex/Cursor/OpenCode 提供 init 自动配置 hooks 与 MCP 注册
-- 支持 domain/scope 多项目分域与团队远程共享存储
+- 记忆以明文 YAML 存储，本地优先，无云依赖
+- BM25 + 本地嵌入混合检索，模型缺失时自动回退关键词搜索
+- 通过 MCP 客户端与 hooks 适配器接入 Claude Code、Codex、Cursor、OpenCode 等
+- 按 domain/scope 分域存储，支持团队远程共享范围
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一份项目约定与纠正记忆
-- 本地/离线环境下为 agent 提供零成本持久记忆
-- 团队按 scope 共享知识，避免全局记忆污染各项目
+- 让多个编码 agent 工具共享对代码风格的纠正与偏好
+- 跨项目用 scope 隔离项目知识与全局个人偏好
+- 团队通过远程 scope 共享 agent 学到的知识
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Persistent, **open** memory for AI agents — local-first, zero-cost, shared across MCP tools (Claude Code, Codex, Cu
-> L56: ## Install
-> L66: Restart your editor after setup. `plur init` sets up the editors it finds and installs the embedding library into `
+> L61: npm install -g @plur-ai/plur
+> L181: Every MCP client can call PLUR's tools. Only some have an *adapter* — the hooks
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "plur-ai/plur 星数(近 12 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 316 --> 330
-    line [317, 318, 319, 320, 321, 323, 325, 326, 328, 329, 327, 327]
+    title "plur-ai/plur 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
+    y-axis "stars" 317 --> 330
+    line [318, 319, 320, 321, 323, 325, 326, 328, 329, 327, 327]
 ```
 
-2026-11-15 317 → 2026-12-14 327（+10）
+2026-11-16 318 → 2026-12-15 327（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `e368736fb70c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `6d77e25f7954` · [字段定义](../../DATASET.md)*

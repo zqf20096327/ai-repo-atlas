@@ -47,12 +47,12 @@ Universal Tool Calling Protocol 的官方 Rust 实现，为开发者提供单一
 ```mermaid
 xychart-beta
     title "universal-tool-calling-protocol/rs-utcp 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-15 61 → 2026-12-14 61（+0）
+2026-11-16 61 → 2026-12-15 61（+0）
 
 
 ---

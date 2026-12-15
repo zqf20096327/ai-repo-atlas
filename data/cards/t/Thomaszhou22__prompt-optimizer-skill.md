@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Thomaszhou22/prompt-optimizer-skill 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-23", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 22 --> 28
-    line [23, 25, 26, 27, 27]
+    title "Thomaszhou22/prompt-optimizer-skill 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-23", "2026-12-09", "2026-12-15"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27, 27]
 ```
 
-2026-11-15 23 → 2026-12-14 27（+4）
+2026-11-16 25 → 2026-12-15 27（+2）
 
 
 ---

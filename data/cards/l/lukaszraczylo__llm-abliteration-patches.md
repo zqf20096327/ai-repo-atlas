@@ -40,6 +40,18 @@
 > L3: Patches that add runtime abliteration to LLM inference engines. The engine
 > L31: Three vLLM directories (Qwen3.8-27B, Qwen4-35B-A3B and GLM-5.3-Flash) hold
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lukaszraczylo/llm-abliteration-patches 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-14 3 → 2026-12-15 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `31be205257d1` · [字段定义](../../DATASET.md)*

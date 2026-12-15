@@ -44,12 +44,12 @@ Devinterview.io 维护的监督学习面试问答集合，收录 70 道基础题
 ```mermaid
 xychart-beta
     title "Devinterview-io/supervised-learning-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-15 26 → 2026-12-14 26（+0）
+2026-11-16 26 → 2026-12-15 26（+0）
 
 
 ---

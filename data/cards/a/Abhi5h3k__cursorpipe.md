@@ -41,6 +41,18 @@
 > L29: Turn your Cursor subscription into a self-hosted LLM API with one command. Works with **any language**, **any frame
 > L64: Works out of the box with OpenAI SDK, LangChain, LiteLLM, Open WebUI, LobeChat, Vercel AI SDK, and anything that sp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abhi5h3k/cursorpipe 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-14 10 → 2026-12-15 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `2a6494b9637b` · [字段定义](../../DATASET.md)*

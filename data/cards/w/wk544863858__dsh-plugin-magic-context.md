@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）桌面端的插件：将项目知识沉淀到插件自�
 
 ```mermaid
 xychart-beta
-    title "wk544863858/dsh-plugin-magic-context 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "wk544863858/dsh-plugin-magic-context 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-09", "2026-12-15"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-12 8 → 2026-12-14 10（+2）
+2026-11-13 9 → 2026-12-15 10（+1）
 
 
 ---

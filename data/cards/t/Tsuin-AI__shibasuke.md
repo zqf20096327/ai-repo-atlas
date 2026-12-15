@@ -41,6 +41,18 @@
 > L18: Shibasuke is two pieces: a FastAPI + PyTorch backend (`tsuin_server2/`) that serves your self-hosted model with a p
 > L65: We created a training algorithm called **RLPF: Reinforcement Learning from Personal Feedback**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tsuin-AI/shibasuke 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-14 6 → 2026-12-15 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `af08582c5b25` · [字段定义](../../DATASET.md)*

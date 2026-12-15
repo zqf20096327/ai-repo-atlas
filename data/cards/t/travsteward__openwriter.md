@@ -45,12 +45,12 @@ Markdown 原生的富文本编辑器，定位为人类与编码类 agent（Claud
 ```mermaid
 xychart-beta
     title "travsteward/openwriter 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-15 36 → 2026-12-14 36（+0）
+2026-11-16 36 → 2026-12-15 36（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Spotlight 风格的 macOS 浮窗应用，面向终端用户：全局热键唤起
 
 ```mermaid
 xychart-beta
-    title "Arthur-Ficial/apfel-quick 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    title "Arthur-Ficial/apfel-quick 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
 ```
 
-2026-11-15 30 → 2026-12-14 31（+1）
+2026-11-16 31 → 2026-12-15 31（+0）
 
 
 ---

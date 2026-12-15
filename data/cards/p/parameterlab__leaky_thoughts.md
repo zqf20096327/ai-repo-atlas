@@ -45,12 +45,12 @@ EMNLP 2025 论文 Leaky Thoughts 的官方代码库，研究大型推理模型�
 ```mermaid
 xychart-beta
     title "parameterlab/leaky_thoughts 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-15 19 → 2026-12-14 19（+0）
+2026-11-16 19 → 2026-12-15 19（+0）
 
 
 ---

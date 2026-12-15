@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lixiaoxiao9888-create/manju-laoli-custom-packs 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
+    title "lixiaoxiao9888-create/manju-laoli-custom-packs 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
     y-axis "stars" 4 --> 18
-    line [5, 12, 15, 17]
+    line [5, 12, 15, 17, 17]
 ```
 
-2026-12-09 5 → 2026-12-14 17（+12）
+2026-12-09 5 → 2026-12-15 17（+12）
 
 
 ---

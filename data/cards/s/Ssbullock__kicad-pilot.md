@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ssbullock/kicad-pilot 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 54 --> 58
-    line [55, 57]
+    title "Ssbullock/kicad-pilot 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 54 --> 67
+    line [55, 57, 66]
 ```
 
-2026-12-13 55 → 2026-12-14 57（+2）
+2026-12-13 55 → 2026-12-15 66（+11）
 
 
 ---

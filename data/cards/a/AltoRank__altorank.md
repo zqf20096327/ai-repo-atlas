@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AltoRank/altorank 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 11 --> 18
-    line [12, 17]
+    title "AltoRank/altorank 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 11 --> 19
+    line [12, 17, 18]
 ```
 
-2026-12-13 12 → 2026-12-14 17（+5）
+2026-12-13 12 → 2026-12-15 18（+6）
 
 
 ---

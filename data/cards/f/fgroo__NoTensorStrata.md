@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fgroo/NoTensorStrata 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-14"]
-    y-axis "stars" 4 --> 8
-    line [5, 7]
+    title "fgroo/NoTensorStrata 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 4 --> 12
+    line [5, 7, 11]
 ```
 
-2026-12-13 5 → 2026-12-14 7（+2）
+2026-12-13 5 → 2026-12-15 11（+6）
 
 
 ---

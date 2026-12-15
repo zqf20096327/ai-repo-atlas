@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "memtomem/memtomem 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 23 --> 27
-    line [24, 26, 26]
+    title "memtomem/memtomem 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-15 24 → 2026-12-14 26（+2）
+2026-11-16 26 → 2026-12-15 26（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lihaiya/FreeHappyChat 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    title "lihaiya/FreeHappyChat 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-11-15 21 → 2026-12-14 22（+1）
+2026-11-16 21 → 2026-12-15 22（+1）
 
 
 ---

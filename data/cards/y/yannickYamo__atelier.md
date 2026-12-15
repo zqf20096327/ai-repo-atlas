@@ -42,6 +42,18 @@ Atelier 是一个命令行工具：从用户选定的成稿中学习写作习惯
 > L83: You need Node 22 or later and an `ANTHROPIC_API_KEY`, or any OpenAI-compatible backend. `atelier check` tests the k
 > L85: **In Claude Code.** The build installs the agent as a skill. Ask for a piece the way you'd ask a colleague:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yannickYamo/atelier 星数(近 2 点)"
+    x-axis ["2026-12-14", "2026-12-15"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-14 3 → 2026-12-15 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `25e09da3a5da` · [字段定义](../../DATASET.md)*

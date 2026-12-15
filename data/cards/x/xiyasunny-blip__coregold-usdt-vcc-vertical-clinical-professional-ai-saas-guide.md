@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiyasunny-blip/coregold-usdt-vcc-vertical-clinical-professional-ai-saas-guide 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14"]
+    title "xiyasunny-blip/coregold-usdt-vcc-vertical-clinical-professional-ai-saas-guide 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
     y-axis "stars" 10 --> 98
-    line [17, 44, 58, 67, 78, 82, 84, 91]
+    line [17, 44, 58, 67, 78, 82, 84, 91, 91]
 ```
 
-2026-12-02 17 → 2026-12-14 91（+74）
+2026-12-02 17 → 2026-12-15 91（+74）
 
 
 ---

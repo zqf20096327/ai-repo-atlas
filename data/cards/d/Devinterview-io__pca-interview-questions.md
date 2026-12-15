@@ -46,12 +46,12 @@ Devinterview.io 维护的 PCA（主成分分析）面试题库：收录 48 道�
 ```mermaid
 xychart-beta
     title "Devinterview-io/pca-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-15"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-15 21 → 2026-12-14 21（+0）
+2026-11-16 21 → 2026-12-15 21（+0）
 
 
 ---

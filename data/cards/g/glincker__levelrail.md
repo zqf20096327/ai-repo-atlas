@@ -1,10 +1,10 @@
 # glincker/levelrail
 
-⭐ 434 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/glincker/levelrail) · [官网](https://levelrail.com) · 组织维护 · 中文 README
+⭐ 434 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/glincker/levelrail) · [官网](https://levelrail.com) · 组织维护
 
-**自托管 PaaS：git push 部署应用、数据库、AI 工具与 DNS 到自己服务器**
+**自托管 PaaS：一台服务器上部署应用、数据库、AI 工具与 DNS**
 
-由 GLINR Studios 开发的开源（Apache 2.0）自托管 PaaS，单个 Go 二进制加 SQLite 构成控制平面，README 标称空闲内存 223 MB。核心流程为 git push 触发构建（Dockerfile/Compose/Railpack）并上线 HTTPS，支持回滚、金丝雀、每 PR 预览环境。内置 13 种数据库引擎（含备份与恢复演练）、660+ 一键应用目录、通配符证书与防火墙等边缘功能。AI 相关：一键部署 Ollama 与 n8n，提供 259 个 MCP 工具供编码代理在权限控制下部署和调试，安装可通过 Linux 脚本、CLI（Homebrew/npm/Scoop）、Docker 镜像、Terraform/OpenTofu 或 macOS 桌面应用。
+由 GLINR Studios 开发的开源自托管 PaaS（Apache 2.0，单一 Go 二进制）：git push 部署应用、13 种数据库引擎、660+ 一键应用、自动 HTTPS 与 DNS、备份回滚、预览环境、空闲休眠（闲置 223 MB 内存）。通过 dashboard、CLI、API、Terraform 或 MCP 操作，内置 271 个 MCP 工具供编码代理按权限部署调试。需要 amd64/arm64 Linux 服务器与 systemd，容器运行依赖 Docker 或 Podman（都没有时安装 Docker）。提供在线只读演示。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- git push 部署，支持健康检查、回滚与每 PR 预览环境
-- 660+ 一键应用目录（22 类，346 条有实测通过记录）
-- 259 个 MCP 工具，供 Claude Code、Cursor 等 MCP 客户端代理操作
-- 一键 Ollama/n8n，13 种数据库引擎与备份恢复演练
+- git push 部署，支持 Dockerfile/Compose/Railpack 构建、金丝雀发布与一键回滚
+- 660+ 一键应用模板（22 类）与 13 种数据库引擎，含 PR 级数据库分支与数据脱敏
+- 271 个 MCP 工具供 Claude Code、Cursor 等编码代理在权限范围内部署与调试
+- 单一 Go 二进制 + SQLite，空闲 223 MB 内存，休眠应用按请求唤醒
 
 ## 适用场景
 
-- 在自己的服务器上一站式托管应用、数据库和域名
-- 用编码代理（MCP 客户端）代为部署和调试代码仓库
-- 为每个 PR 自动生成带独立数据库分支的预览环境
-- 自托管 Ollama、n8n 等 AI 工具
+- 在自家服务器或 VPS 上一站式托管应用与数据库
+- 为每个 Pull Request 自动生成预览环境与数据库分支
+- 让编码代理通过 MCP 代替人工执行部署和排障
+- 从 Coolify、Heroku、Vercel 等平台迁移自托管工作负载
 
 ## 场景标签
 
- · 领域:开发者工具/PaaS 部署平台
+ · 领域:开发运维/自托管平台
 
 ## 证据(README 行号)
 
 > L39:  Levelrail is your own self-hosting platform for apps, databases, AI tools and domains.
-> L239: |**AI ready**|259 MCP tools, so coding agents deploy and debug under your permission rules|Terraform OpenTofu MCP|
+> L53:  One-click Ollama and n8n. Claude Code, Cursor and others deploy over MCP.
+> L239: |**AI ready**|271 MCP tools, so coding agents deploy and debug under your permission rules|Terraform OpenTofu MCP|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "glincker/levelrail 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14"]
-    y-axis "stars" 100 --> 456
-    line [129, 132, 134, 189, 199, 202, 204, 208, 210, 211, 398, 410, 420, 427]
+    title "glincker/levelrail 星数(近 15 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    y-axis "stars" 99 --> 464
+    line [129, 132, 134, 189, 199, 202, 204, 208, 210, 211, 398, 410, 420, 427, 434]
 ```
 
-2026-10-31 129 → 2026-12-14 427（+298）
+2026-10-31 129 → 2026-12-15 434（+305）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `279b3b3b1f34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a22d24355a8e` · [字段定义](../../DATASET.md)*

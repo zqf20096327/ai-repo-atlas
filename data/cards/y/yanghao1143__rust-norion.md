@@ -45,13 +45,13 @@ Rust 实现的推理控制层原型，处理路由、层级调度、KV/gist 记�
 
 ```mermaid
 xychart-beta
-    title "yanghao1143/rust-norion 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-14"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    title "yanghao1143/rust-norion 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-15"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-11-15 19 → 2026-12-14 20（+1）
+2026-11-16 20 → 2026-12-15 20（+0）
 
 
 ---
