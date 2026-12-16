@@ -1,10 +1,10 @@
 # tirth8205/code-review-graph
 
-⭐ 33,182 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tirth8205/code-review-graph) · [官网](https://code-review-graph.com) · 个人维护 · 中文 README
+⭐ 33,179 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tirth8205/code-review-graph) · [官网](https://code-review-graph.com) · 个人维护
 
-**为 AI 编码工具提供本地代码知识图谱的 MCP 服务与 CLI**
+**为 AI 编码工具提供代码库知识图谱与精确审查上下文的本地工具**
 
-用 Tree-sitter 将代码库解析为函数、类、导入、调用与测试构成的持久图（SQLite 存储），通过 MCP 向 AI 编码工具返回与问题相关的最小文件集与影响范围分析。提供 install 命令自动检测本机的 AI 编码工具并写入 MCP 条目、钩子与技能配置，git/编辑器钩子与 watch 模式按 SHA-256 哈希增量更新图。数据保留在本机，云端嵌入为可选项。需 Python 3.10+，通过 PyPI 安装。
+本地优先的代码知识图谱工具：用 Tree-sitter 将函数、类、导入、调用与测试解析为持久化 SQLite 图，随 Git hooks 与 watch 模式增量更新（仅重新解析 SHA-256 变化的文件）。通过 MCP server（stdio，30 个工具、5 个提示）向 AI 编码助手返回变更的 blast radius、风险评分与最小文件集合，以减少 token 消耗。一条 install 命令自动为检测到的 AI 工具配置 MCP 入口与钩子，支持 18 个平台；另提供 GitHub Action 在 CI 中生成 PR 审查评论并可作为合并门禁。需 Python 3.11+，MIT 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- Tree-sitter 解析多语言代码为节点/边图谱，SQLite 本地存储
-- 影响范围分析：追踪变更可达的调用者、依赖者与测试并给出风险分
-- git/编辑器钩子与 watch 模式增量更新（两文件编辑约 2.5 秒）
-- 一条 install 命令自动配置 18 种 AI 编码工具平台
+- Tree-sitter 解析生成持久 SQLite 代码图谱，增量更新只重解析变更文件
+- MCP server 提供 30 个工具，输出 blast radius 与风险评分供助手读取
+- 一条 install 命令为 18 个 AI 编码平台配置 MCP 入口与钩子
+- 提供 GitHub Action 集成，支持 fail-on-risk 合并门禁
 
 ## 适用场景
 
-- 让 AI 代码审查只读取变更涉及的文件，减少上下文消耗
-- 在提交前查看一次改动可能波及的调用者与测试
-- 大型仓库中为编码助手提供精简的代码结构上下文
+- 代码审查时让助手只读改动涉及的文件而非整个仓库
+- 在 CI 中对每个 PR 输出风险评分与受影响的测试缺口
+- 大型仓库中追踪一次修改会波及的调用方与依赖方
+- 本地可视化浏览代码库的交互式图谱
 
 ## 场景标签
 
@@ -44,9 +45,9 @@
 
 ## 证据(README 行号)
 
-> L12:  A local code knowledge graph that gives AI coding tools precise review context over MCP.
-> L41: AI coding tools often re-read large parts of a codebase to review a change. `code-review-graph` builds a structural
-> L92:  One install, every platform: detects Codex, Claude Code, CodeBuddy Code, Cursor, Windsurf, Zed, Continue, OpenCode
+> L34: AI coding tools often read large parts of a codebase again to review one change. `code-review-graph` builds a map o
+> L63: `install` sets up only the AI tools it finds: an MCP entry for each, and hooks, skills and a note in the rules file
+> L160: code-review-graph serve                           # MCP server (stdio)
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `73911985eb6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c9090a9b1573` · [字段定义](../../DATASET.md)*

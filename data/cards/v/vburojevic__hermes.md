@@ -1,6 +1,6 @@
 # vburojevic/hermes
 
-⭐ 52 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vburojevic/hermes) · [官网](https://hermesapp.dev) · 个人维护
+⭐ 52 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vburojevic/hermes) · [官网](https://hermesapp.dev) · 个人维护
 
 **连接自托管 Hermes Agent 的 iPhone/iPad/Mac 原生客户端**
 

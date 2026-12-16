@@ -1,6 +1,6 @@
 # agentshield-dev/agentshield
 
-⭐ 70 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/agentshield-dev/agentshield) · [官网](https://agent-shield.dev) · 组织维护
+⭐ 70 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentshield-dev/agentshield) · [官网](https://agent-shield.dev) · 组织维护
 
 **为 Kubernetes/AWS 安全工程师检测横向移动路径并给出待审批修复**
 

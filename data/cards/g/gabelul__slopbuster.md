@@ -1,6 +1,6 @@
 # gabelul/slopbuster
 
-⭐ 49 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/gabelul/slopbuster) · 个人维护
+⭐ 48 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/gabelul/slopbuster) · 个人维护
 
 **移除文本/代码/学术写作中 AI 特征的 markdown agent 技能**
 

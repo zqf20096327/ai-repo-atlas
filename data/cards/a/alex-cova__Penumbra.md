@@ -1,6 +1,6 @@
 # alex-cova/Penumbra
 
-⭐ 16 · C · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/alex-cova/Penumbra) · [官网](https://umbraeditor.com) · 个人维护
+⭐ 16 · C · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alex-cova/Penumbra) · [官网](https://umbraeditor.com) · 个人维护
 
 **Mac 原生代码编辑器 Umbra 与底层文本引擎库 Penumbra**
 

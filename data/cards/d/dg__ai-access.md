@@ -1,6 +1,6 @@
 # dg/ai-access
 
-⭐ 70 · PHP · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
+⭐ 70 · PHP · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
 
 **PHP 库：统一接口接入 OpenAI/Claude/Gemini 等多家 AI 模型**
 

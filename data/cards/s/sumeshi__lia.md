@@ -1,6 +1,6 @@
 # sumeshi/lia
 
-⭐ 13 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sumeshi/lia) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sumeshi/lia) · 个人维护
 
 **给 DFIR 调查者的日志调查 AI Agent，可离线运行**
 

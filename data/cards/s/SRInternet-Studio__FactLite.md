@@ -1,6 +1,6 @@
 # SRInternet-Studio/FactLite
 
-⭐ 15 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/SRInternet-Studio/FactLite) · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/SRInternet-Studio/FactLite) · 组织维护 · 中文 README
 
 **给 LLM 调用加事实核查装饰器的 Python 微框架**
 

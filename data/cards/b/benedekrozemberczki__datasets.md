@@ -1,6 +1,6 @@
 # benedekrozemberczki/datasets
 
-⭐ 658 · MIT · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/datasets) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向图挖掘与机器学习研究的图数据集合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

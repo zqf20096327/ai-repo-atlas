@@ -1,6 +1,6 @@
 # microsoft/quicksand
 
-⭐ 453 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
+⭐ 454 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
 
 **让 Python 应用/AI agent 无需 Docker 即可启动沙箱 VM 的库**
 

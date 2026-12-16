@@ -1,6 +1,6 @@
 # anthropics/knowledge-work-plugins
 
-⭐ 38,080 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anthropics/knowledge-work-plugins) · 组织维护
+⭐ 38,235 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anthropics/knowledge-work-plugins) · 组织维护
 
 **面向知识工作者的 11 个 Claude 插件集合**
 

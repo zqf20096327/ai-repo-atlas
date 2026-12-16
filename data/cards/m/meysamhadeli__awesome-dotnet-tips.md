@@ -1,10 +1,10 @@
 # meysamhadeli/awesome-dotnet-tips
 
-⭐ 1,311 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/meysamhadeli/awesome-dotnet-tips) · 个人维护
+⭐ 1,311 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/meysamhadeli/awesome-dotnet-tips) · [官网](https://meysamhadeli.github.io/awesome-dotnet-tips) · 个人维护
 
-**.NET/架构/云原生/数据与 AI 资源的策展清单**
+**.NET/架构/云原生/数据与 AI 资源策展清单**
 
-面向 .NET 开发者的资源聚合清单，收录 .NET、软件架构、云原生、数据与 AI 主题的技巧、资源、视频与文章条目。提供 GitHub Pages 部署的网页主页，从 main 分支通过 GitHub Actions 自动构建部署。接受社区贡献，贡献前需遵循贡献指南。采用 MIT 许可证。
+面向 .NET 开发者的资源策展清单（curated list），收录 .NET、软件架构、云原生、数据与 AI 主题的技巧、资源、视频与文章，内容按分类目录组织并托管主页供浏览；接受社区贡献（需先阅读贡献指南），采用 MIT 许可。README 未列出具体条目内容与维护机制细节。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 覆盖 .NET、软件架构、云原生、数据与 AI 的资源收录
-- GitHub Pages 网页主页，GitHub Actions 自动部署
-- 接受社区贡献并维护贡献指南
+- 收录 .NET、软件架构、云原生、数据与 AI 主题资源
+- 提供可浏览的主页与分类目录
+- 接受社区贡献，采用 MIT 许可
 
 ## 适用场景
 
-- 查找 .NET 开发、架构与云原生主题的资料
-- 按主题浏览社区推荐的技巧与文章
+- 查找 .NET 相关技巧、文章与视频资源
+- 按软件架构/云原生等主题浏览学习材料
 
 ## 场景标签
 
@@ -36,7 +36,7 @@
 ## 证据(README 行号)
 
 > L3: > A curated list of awesome tips and tricks, resources, videos and articles in .NET, Software Architecture, Cloud-Na
-> L7: Awesome .NET Tips full homepage
+> L9: ## Contents
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `370446cdeefb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `367bdcd6cf51` · [字段定义](../../DATASET.md)*

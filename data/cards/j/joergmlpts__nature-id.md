@@ -1,6 +1,6 @@
 # joergmlpts/nature-id
 
-⭐ 54 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/joergmlpts/nature-id) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joergmlpts/nature-id) · 个人维护
 
 **对照片中的植物、鸟类和昆虫做物种识别的命令行工具**
 

@@ -1,6 +1,6 @@
 # AOSSIE-Org/Perspective
 
-⭐ 61 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/AOSSIE-Org/Perspective) · [官网](https://perspective-aossie.vercel.app/) · 组织维护
+⭐ 62 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/AOSSIE-Org/Perspective) · [官网](https://perspective-aossie.vercel.app/) · 组织维护
 
 **为新闻与社媒内容生成可信来源反叙事的 AI 工具**
 

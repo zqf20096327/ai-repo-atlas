@@ -1,6 +1,6 @@
 # ptsochantaris/emeltal
 
-⭐ 191 · C++ · MIT · 推送 2026-06-04 · [GitHub](https://github.com/ptsochantaris/emeltal) · 个人维护
+⭐ 190 · C++ · MIT · 推送 2026-06-04 · [GitHub](https://github.com/ptsochantaris/emeltal) · 个人维护
 
 **macOS/iOS 本地 ML 语音聊天应用，用高端开源模型**
 

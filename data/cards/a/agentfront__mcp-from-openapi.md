@@ -1,6 +1,6 @@
 # agentfront/mcp-from-openapi
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/agentfront/mcp-from-openapi) · [官网](https://www.npmjs.com/package/mcp-from-openapi) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentfront/mcp-from-openapi) · [官网](https://www.npmjs.com/package/mcp-from-openapi) · 组织维护
 
 **把 OpenAPI/Swagger 规范转换为 MCP 工具定义的 TypeScript 库**
 

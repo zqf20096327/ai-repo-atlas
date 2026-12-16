@@ -1,6 +1,6 @@
 # emreocell/Open-Translate-Meet
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/emreocell/Open-Translate-Meet) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/emreocell/Open-Translate-Meet) · 个人维护
 
 **自托管视频会议应用，可选实时语音翻译与字幕**
 

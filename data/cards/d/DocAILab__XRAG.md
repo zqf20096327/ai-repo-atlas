@@ -1,6 +1,6 @@
 # DocAILab/XRAG
 
-⭐ 611 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DocAILab/XRAG) · [官网](https://docailab.github.io/XRAG/) · 组织维护 · 中文 README
+⭐ 611 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DocAILab/XRAG) · [官网](https://docailab.github.io/XRAG/) · 组织维护 · 中文 README
 
 **面向研究者的 RAG 核心组件基准评测框架**
 

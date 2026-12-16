@@ -2,9 +2,9 @@
 
 ⭐ 3,309 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mljar/mljar-supervised) · [官网](https://mljar.com) · 组织维护
 
-**表格数据 AutoML 库：训练、调参、解释并生成文档**
+**表格数据 AutoML Python 包：自动训练、调参与解释模型**
 
-面向表格数据的 Python AutoML 包：训练多族模型（经典 ML、RealMLP/TabM 神经架构、Kumo/TabICLv2 表格基础模型）并比较验证结果，自动处理缺失值与类别特征、生成 golden features 与特征发现、超参数搜索、SHAP 解释与每轮运行的 leaderboard/HTML 报告。支持公平性指标评估与重加权训练，可将模型导出为 Mercury 预测 web 应用。提供 Explain/Perform/Compete/Optuna 四种模式；神经与基础模型需可选 extras 安装，权重首次使用时下载。
+面向表格数据的 Python AutoML 包，自动完成模型训练、特征工程、超参调优与模型解释。内置线性模型、Random Forest、XGBoost、LightGBM、CatBoost，可经可选 extras 加入 RealMLP、TabM 及表格基础模型（Kumo、TabICLv2）。四种模式（Explain/Perform/Compete/Optuna）控制训练流程；每次运行自动生成 leaderboard 与含 SHAP、学习曲线、混淆矩阵的 HTML/Markdown/JSON 报告；支持公平性训练与将模型导出为 Mercury Web 应用。Python 3.11–3.14，CPU 即可运行基础功能。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 三类模型族经同一 Python 接口比较，结果汇总于 leaderboard
-- 自动特征工程：golden features、特征发现与特征选择
-- 每次运行生成 HTML 报告，含特征重要性、学习曲线、混淆矩阵与 SHAP 解释
-- 公平性训练：敏感特征分组指标与重加权候选
+- 自动训练与比较多族模型（经典 ML、神经架构、表格基础模型）并输出统一 leaderboard
+- 自动生成模型报告：特征重要性、学习曲线、混淆矩阵、SHAP 解释
+- Golden Features 构造与 features-goldmine 特征发现，自动处理缺失值与类别特征
+- 公平性训练：按敏感特征报告组指标并尝试再加权缓解
 
 ## 适用场景
 
-- 在表格数据上自动训练和比较多个模型并得到报告
-- 为业务数据生成可部署的预测 web 界面
-- 评估并缓解模型在敏感群体上的偏差
+- 对表格数据快速训练并比较多个模型、自动生成模型文档
+- 在 Compete 模式下做带嵌套验证的更广模型搜索
+- 对分类模型做按群体分组的偏差评估与缓解实验
+- 把训练好的模型导出为本地/可发布的预测 Web 应用
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5:  A Python AutoML package to train models, discover features, and explain predictions.
-> L18: algorithms in MLJAR AutoML. Compare three model families through the same Python
-> L180: Use familiar algorithms or add neural and pretrained models. AutoML compares
+> L43: python -m pip install "mljar-supervised==1.4.1"
+> L280: |`Compete`|A broader model search with sampled nested validation on smaller data and greedy ensembles|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0daa7c848cb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `573e2a8c9318` · [字段定义](../../DATASET.md)*

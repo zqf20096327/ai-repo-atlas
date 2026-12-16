@@ -1,6 +1,6 @@
 # igiamronit/justbetter-mcp
 
-⭐ 66 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/igiamronit/justbetter-mcp) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/igiamronit/justbetter-mcp) · 个人维护
 
 **给 LLM 开发者：MCP 网关按需注入工具，削减上下文 token**
 

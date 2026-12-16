@@ -1,10 +1,10 @@
 # ranxi2001/zero2Agent
 
-⭐ 1,301 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ranxi2001/zero2Agent) · [官网](https://onefly.top/zero2Agent/) · 个人维护 · 中文 README
+⭐ 1,302 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ranxi2001/zero2Agent) · [官网](https://onefly.top/zero2Agent/) · 个人维护 · 中文 README
 
-**面向程序员的 Agent 工程教程与大厂面试题库网站**
+**面向程序员的 Agent 工程教程站：从零搭建到大厂面试备战**
 
-zero2Agent 是一个以 GitHub Pages 在线阅读的 Agent 工程教程仓库，面向会写代码但缺 Agent 工程经验的开发者与求职者，含 133 篇文章、12 个完整模块，覆盖 Agent 基础概念、LangGraph、三大原厂 SDK、13 个框架调研、Claude Code/Pi/Codex CLI 等 Coding Agent 拆解、训练实战与面试通关。附《Agent 面试 800 问》绿皮书 PDF 与 868 题在线题库（CC BY-NC-SA 4.0，正文仓库为 MIT）。本地通过 git clone 后以 Jekyll 运行。
+zero2Agent 是一个 Agent 工程教程仓库与在线站点，面向会写代码但未系统做过 Agent 工程的开发者及求职者。内容为 133 篇文章、13 个模块，覆盖 Agent 核心概念、LangGraph、三大 SDK、13 个框架横向调研、OpenClaw/Claude Code/DeepSeek Harness/Pi/Codex CLI 源码级拆解、训练与应用实战、面试题解析与 Final Project。配套《Agent 面试 800 问》PDF 绿皮书与在线题库（891 题），内容授权采用 MIT 与 CC BY-NC-SA 并存（题库 PDF 部分）。基于 Jekyll 构建，可 git clone 后本地运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ zero2Agent 是一个以 GitHub Pages 在线阅读的 Agent 工程教程仓库，
 
 ## 能力要点
 
-- 133 篇文章、12 个完整模块的 Agent 工程教程体系
-- 覆盖 17 大考察维度、868 道在线题库的 Agent 面试题拆解
-- Final Project OfferPilot：手写 10 层 Harness 的面试诊断 Agent 实战
-- 支持 Jekyll 本地运行与在线阅读
+- 133 篇文章、13 个模块，含框架调研与面试题拆解
+- 在线题库 891 道 Agent/AI 题，按公司统计高频考点
+- 多个 Coding Agent（Claude Code/Pi/Codex CLI 等）源码级拆解模块
+- Final Project OfferPilot：手写 Harness 10 层架构的面试诊断 Agent
 
 ## 适用场景
 
+- 系统学习 Agent 工程并从零搭建自己的 Agent 系统
 - 准备大厂 AI Agent 方向技术面试或实习
-- 系统补齐从概念到生产的 Agent 工程能力
-- 了解 13 个主流 Agent 框架的横向对比
-- 参考 OfferPilot 项目把 Agent 系统部署上线
+- 想理解 Claude Code/Cursor 等工具背后的实现原理
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ zero2Agent 是一个以 GitHub Pages 在线阅读的 Agent 工程教程仓库，
 ## 证据(README 行号)
 
 > L28: **zero2Agent** 是一个面向程序员的 Agent 工程教程仓库，目标是帮助已经会写代码、会用 AI 工具，但还没系统做过 Agent 工程的开发者，真正从零搭出自己的 Agent 系统。同时也适合应届生或转行开发者，作
-> L32: **在线阅读（GitHub Pages）**：https://onefly.top/zero2Agent
+> L52: |面试通关|17 篇|✅ 完成|大厂 AI Agent 岗位高频面试题拆解，17 大考察维度，新手答 vs 高手答对比|
+> L55: > **当前进度：133 篇文章，12 个完整模块，1 个模块持续更新**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `85926101b29f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5590c8f211ad` · [字段定义](../../DATASET.md)*

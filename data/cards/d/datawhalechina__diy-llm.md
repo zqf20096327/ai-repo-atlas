@@ -1,10 +1,10 @@
 # datawhalechina/diy-llm
 
-⭐ 3,255 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/datawhalechina/diy-llm) · [官网](https://datawhalechina.github.io/diy-llm/) · 组织维护 · 中文 README
+⭐ 3,258 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/datawhalechina/diy-llm) · [官网](https://datawhalechina.github.io/diy-llm/) · 组织维护 · 中文 README
 
-**中文学习者从零掌握 LLM 全栈构建的教程与作业项目**
+**中文学习者从零构建 LLM 的开源课程：16 章讲义加 6 项作业**
 
-基于 Stanford CS336 课程重新组织的中文 LLM 构建教程，由 Datawhale 社区维护。包含 16 章正文与 6 个渐进式代码作业，覆盖分词器、Transformer 架构、MoE、GPU 编程与分布式训练、Scaling Laws、推理优化、数据工程、SFT/DPO/RLHF/GRPO 对齐、评估与多模态。针对中文学习者补齐数学、PyTorch 前置知识，加入 Qwen、DeepSeek 等国产模型案例与 C-EVAL 中文基准，提供 PDF 讲义、在线阅读与配套视频。完整训练作业需要 GPU，CPU 可调试部分内容。
+Datawhale 社区基于 Stanford CS336 重新组织的中文 LLM 学习课程，含 16 章正文与 6 个渐进式代码作业，覆盖分词器、模型架构、MoE、GPU 编程与分布式训练、Scaling Laws、推理、数据工程、评估、SFT/DPO/RLHF/GRPO 对齐与多模态。与原版相比按工程流程重排章节，补齐数学/PyTorch/GPU 前置知识，加入 Qwen、DeepSeek 等国产模型案例与 C-EVAL 评测，提供 CPU/Mac 调试方案与可离线阅读的 PDF 讲义。完整训练需 GPU，理论部分可在 CPU 学习。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 16 章正文 + 6 个可运行渐进式代码作业
-- 覆盖从分词器到对齐、评估、多模态的完整链路
-- 按中文学习者习惯重排知识体系，补齐前置知识
-- 提供 PDF 离线讲义、在线阅读与 B 站配套视频
+- 16 章正文 + 6 个渐进式代码作业，覆盖 LLM 构建全链路
+- 作业提供可运行实现，含 CPU 调试与 MacBook MPS 适配
+- 补充 Qwen、DeepSeek、DeepSeekMoE、R1/GRPO 等国产模型案例
+- 提供中文 PDF 讲义、在线阅读与配套视频
 
 ## 适用场景
 
-- 想跟着代码作业从零实现 tokenizer、模型与训练循环
-- 系统学习 GPU 编程、分布式训练与推理优化
-- 了解 GRPO/RLVR、数据工程等对齐与训练流程
-- 需要中文讲解与国产模型案例的 LLM 入门学习
+- 跟着作业从零实现 tokenizer、模型架构与训练循环
+- 学习 CUDA/Triton 与分布式训练的系统优化
+- 搭建数据清洗、SFT 与 GRPO 对齐的完整流水线
+- 用 lm-evaluation-harness 与 C-EVAL 做模型评测
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L18:  从分词器、数据与训练，到系统优化、推理、对齐、评估与多模态，把构建 LLM 的整条链路连成一套知识体系。
 > L28: 目前课程包含 **16 章正文 + 6 个配套作业**，由 3 位项目负责人统筹、多位社区贡献者参与，并持续接受勘误与修订（名单见下方「贡献者」）。
-> L95: |作业1：手搓大模型|实现 tokenizer、model architecture、optimizer，训练一个极简语言模型|✅|
+> L114: 2️⃣ 实践练习 → 完成 `coursework/` 目录下的 6 个作业
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0f5fae336a6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e6273bd1d24` · [字段定义](../../DATASET.md)*

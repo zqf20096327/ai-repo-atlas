@@ -1,6 +1,6 @@
 # AG064/argentum
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/AG064/argentum) · [官网](https://ag064.eu/argentum) · 个人维护
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/AG064/argentum) · [官网](https://ag064.eu/argentum) · 个人维护
 
 **本地优先的 Rust 原生 AI 编码 agent，覆盖桌面与手机**
 

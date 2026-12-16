@@ -1,6 +1,6 @@
 # Consensus-NLP/consensus-api
 
-⭐ 18 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Consensus-NLP/consensus-api) · [官网](https://docs.consensus.app/api-get-started) · 组织维护
+⭐ 18 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Consensus-NLP/consensus-api) · [官网](https://docs.consensus.app/api-get-started) · 组织维护
 
 **Consensus 学术搜索的 REST API：检索 2.2 亿+ 篇同行评审论文**
 

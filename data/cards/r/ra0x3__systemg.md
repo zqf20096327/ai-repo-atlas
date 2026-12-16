@@ -1,6 +1,6 @@
 # ra0x3/systemg
 
-⭐ 20 · Rust · MIT · 推送 2026-11-07 · [GitHub](https://github.com/ra0x3/systemg) · [官网](https://sysg.dev) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ra0x3/systemg) · [官网](https://sysg.dev) · 个人维护
 
 **面向 agent 与个人用户的通用进程编排器（Rust 单二进制）**
 

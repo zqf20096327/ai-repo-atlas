@@ -1,6 +1,6 @@
 # greenlogs/aseprite-mcp-live
 
-⭐ 21 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/greenlogs/aseprite-mcp-live) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/greenlogs/aseprite-mcp-live) · 个人维护 · 中文 README
 
 **连接 AI 与 Aseprite 的 MCP 服务，实现像素画实时协作**
 

@@ -1,6 +1,6 @@
 # zjunlp/LightMem-Ego
 
-⭐ 138 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zjunlp/LightMem-Ego) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
+⭐ 139 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zjunlp/LightMem-Ego) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
 
 **为智能眼镜与手机用户提供可自托管的日常多模态记忆系统**
 

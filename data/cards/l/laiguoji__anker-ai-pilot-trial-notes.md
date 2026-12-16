@@ -1,6 +1,6 @@
 # laiguoji/anker-ai-pilot-trial-notes
 
-⭐ 24 · 推送 2026-06-27 · [GitHub](https://github.com/laiguoji/anker-ai-pilot-trial-notes) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-06-27 · [GitHub](https://github.com/laiguoji/anker-ai-pilot-trial-notes) · 个人维护 · 中文 README
 
 **安克创新 AI 飞行员试炼面经：AI 协作测评复盘与对话模板**
 

@@ -1,6 +1,6 @@
 # carpentries-incubator/machine-learning-novice-sklearn
 
-⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/carpentries-incubator/machine-learning-novice-sklearn) · [官网](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/) · 组织维护
+⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/carpentries-incubator/machine-learning-novice-sklearn) · [官网](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/) · 组织维护
 
 **面向新手的 scikit-learn 机器学习课程（Carpentries 教学风格）**
 

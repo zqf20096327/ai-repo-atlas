@@ -1,6 +1,6 @@
 # VuDZ/RoslynMcpServer
 
-⭐ 11 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/VuDZ/RoslynMcpServer) · 个人维护
+⭐ 11 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/VuDZ/RoslynMcpServer) · 个人维护
 
 **给 AI 编码代理提供 C# 语义分析能力的本地 MCP 服务器**
 

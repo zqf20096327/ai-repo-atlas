@@ -1,6 +1,6 @@
 # cobanov/awesome-diffusion
 
-⭐ 220 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/cobanov/awesome-diffusion) · 个人维护
+⭐ 220 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cobanov/awesome-diffusion) · 个人维护
 
 **扩散模型学习资源清单：为图像生成者汇编教程与工具**
 

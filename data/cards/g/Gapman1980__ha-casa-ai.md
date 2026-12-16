@@ -1,6 +1,6 @@
 # Gapman1980/ha-casa-ai
 
-⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Gapman1980/ha-casa-ai) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Gapman1980/ha-casa-ai) · 个人维护
 
 **Home Assistant 的免费 AI 语音与聊天助手，一键集成**
 

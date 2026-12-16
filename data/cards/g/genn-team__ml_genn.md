@@ -1,6 +1,6 @@
 # genn-team/ml_genn
 
-⭐ 46 · Python · LGPL-2.1 · 推送 2026-11-18 · [GitHub](https://github.com/genn-team/ml_genn) · [官网](https://ml-genn.readthedocs.io) · 组织维护
+⭐ 46 · Python · LGPL-2.1 · 推送 2026-12-15 · [GitHub](https://github.com/genn-team/ml_genn) · [官网](https://ml-genn.readthedocs.io) · 组织维护
 
 **基于 GeNN 的脉冲神经网络深度学习库，支持 ANN 转换与训练**
 

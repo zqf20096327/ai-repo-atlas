@@ -1,6 +1,6 @@
 # open-vide/openvide
 
-⭐ 33 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/open-vide/openvide) · [官网](https://openvide.com) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/open-vide/openvide) · [官网](https://openvide.com) · 组织维护
 
 **移动端远程管理 Claude Code/Codex 会话的 SSH 守护进程与客户端套件**
 

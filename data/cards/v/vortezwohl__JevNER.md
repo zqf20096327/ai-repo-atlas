@@ -1,6 +1,6 @@
 # vortezwohl/JevNER
 
-⭐ 3 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/vortezwohl/JevNER) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/vortezwohl/JevNER) · 个人维护
 
 **零样本多语言命名实体识别 Python SDK，输出嵌套实体树**
 

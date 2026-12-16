@@ -1,6 +1,6 @@
 # jian935/wb-token-attributor
 
-⭐ 32 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jian935/wb-token-attributor) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jian935/wb-token-attributor) · 个人维护 · 中文 README
 
 **面向 agent 会话的 token 成本三层归因脚本集**
 

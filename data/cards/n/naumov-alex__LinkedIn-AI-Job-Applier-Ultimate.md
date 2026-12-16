@@ -1,6 +1,6 @@
 # naumov-alex/LinkedIn-AI-Job-Applier-Ultimate
 
-⭐ 190 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/naumov-alex/LinkedIn-AI-Job-Applier-Ultimate) · 个人维护
+⭐ 191 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/naumov-alex/LinkedIn-AI-Job-Applier-Ultimate) · 个人维护
 
 **求职者的 LinkedIn/Indeed 自动投递机器人**
 

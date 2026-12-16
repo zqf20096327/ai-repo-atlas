@@ -1,6 +1,6 @@
 # 2233admin/obsidian-llm-wiki
 
-⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/2233admin/obsidian-llm-wiki) · [官网](https://github.com/2233admin/obsidian-llm-wiki/wiki) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/2233admin/obsidian-llm-wiki) · [官网](https://github.com/2233admin/obsidian-llm-wiki/wiki) · 个人维护 · 中文 README
 
 **把 Markdown 知识库编译为 MCP 服务，供 agent 主机检索引用**
 

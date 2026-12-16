@@ -1,6 +1,6 @@
 # syv-ai/HyperQwen
 
-⭐ 2,889 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/syv-ai/HyperQwen) · 组织维护
+⭐ 2,891 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/syv-ai/HyperQwen) · 组织维护
 
 **让消费级 24GB GPU 本地高速服务大 Qwen 模型的 vLLM 补丁集**
 

@@ -1,6 +1,6 @@
 # crisandrews/claude-whatsapp
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/crisandrews/claude-whatsapp) · [官网](https://github.com/crisandrews/claude-whatsapp#quick-setup) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/crisandrews/claude-whatsapp) · [官网](https://github.com/crisandrews/claude-whatsapp#quick-setup) · 个人维护
 
 **把 WhatsApp 号码接入 Claude Code 的通道插件**
 

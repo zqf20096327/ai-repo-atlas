@@ -1,6 +1,6 @@
 # hyhmrright/market-sages
 
-⭐ 17 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/hyhmrright/market-sages) · [官网](https://github.com/hyhmrright/market-sages/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/hyhmrright/market-sages) · [官网](https://github.com/hyhmrright/market-sages/blob/main/README.md) · 个人维护 · 中文 README
 
 **13 位传奇投资人格式的股票分析提示词技能，供 CLI 工具调用**
 

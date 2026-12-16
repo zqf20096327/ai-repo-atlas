@@ -1,6 +1,6 @@
 # ailinone/collective-intelligence
 
-⭐ 236 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护 · 中文 README
+⭐ 237 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护 · 中文 README
 
 **让大量 AI 模型以 32 种策略协同生成结果的集体智能引擎**
 

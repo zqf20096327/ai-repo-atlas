@@ -1,6 +1,6 @@
 # lattes3690/human-speak-prompt
 
-⭐ 3 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lattes3690/human-speak-prompt) · 个人维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lattes3690/human-speak-prompt) · 个人维护 · 中文 README
 
 **让中文大模型输出去除 AI 腔、更像人写的提示词**
 

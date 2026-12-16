@@ -1,10 +1,10 @@
 # langgenius/dify
 
-⭐ 163,096 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
+⭐ 163,140 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
 
-**团队构建 AI 工作流与 RAG 应用的开源 LLM 开发平台**
+**团队构建 Agent 工作流与 RAG 应用的低代码协作平台**
 
-开源 LLM 应用开发平台，在可视化画布上构建 AI 工作流与 RAG 管道，涵盖模型管理、Prompt IDE、自主 Agent（带沙箱，可执行命令/安装软件/处理文件）、LLMOps 日志观测与 Backend-as-a-Service API。支持接入数十家推理服务商的数百个专有与开源模型及任何 OpenAI API 兼容模型。通过 Docker Compose 自托管，也可使用官方 Cloud 或面向企业的 Enterprise 版（SSO/RBAC/支持 SLA）。最低系统要求为 2 核 CPU 与 4 GiB 内存。
+Dify 提供可视化编辑器连接模型、工具与数据，构建 Agent、工作流、RAG 知识库问答与 Chatflow，并发布为 Web 应用或 API。支持接入托管模型与自运行模型、MCP 服务器与自定义 API，Agent 在沙箱中执行命令与文件操作，另提供运行日志、token 用量监控及 Opik/Langfuse/Arize Phoenix 追踪。可云端使用、VPC 部署或以 Docker Compose 自托管（社区版），企业版提供 SSO、角色权限与支持服务。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@
 
 ## 能力要点
 
-- 可视化画布构建与测试 AI 工作流
-- 接入数百个专有/开源 LLM 与 OpenAI API 兼容模型
-- RAG 管道覆盖文档摄取到检索，支持 PDF/PPT 文本抽取
-- Agent 沙箱可运行命令、安装软件并接入 Marketplace 工具与 MCP 服务器
+- 可视化编辑器构建工作流、Agent、RAG 管线与 Chatflow
+- Agent 可连接 MCP 服务器与自定义 API，在沙箱中运行命令和处理文件
+- 文档导入、分块索引配置与检索段落测试的知识库管线
+- Docker Compose 自托管；提供运行日志、token 用量与第三方追踪
 
 ## 适用场景
 
-- 搭建企业内部知识库问答与 RAG 应用
-- 低代码编排多步骤 AI 工作流并接入自有业务 API
-- 通过生产日志与标注持续迭代提示词和数据集
+- 把文档转成支持工单自动回复或客服知识库助手
+- 搭建可跨轮次记忆上下文的聊天应用
+- 以定时任务或 webhook 触发自动化工作流
+- 对比不同模型与 prompt 的输出效果
 
 ## 场景标签
 
-`RAG` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` `RAG` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L58: Dify is an open-source LLM app development platform. Its intuitive interface combines AI workflow, RAG pipeline, ag
-> L102: Seamless integration with hundreds of proprietary / open-source LLMs from dozens of inference providers and self-h
-> L125: - **Self-hosting Dify Community Edition **
+> L3:  Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API.
+> L36: Workflows · Agents · Knowledge & RAG · Chatflows · Models · Publishing
+> L46: Ask an agent to compare travel options and save a report. Give it skills and connect MCP servers or your own APIs. 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `2eb6048c32ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2334c9be6cae` · [字段定义](../../DATASET.md)*

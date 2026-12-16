@@ -1,6 +1,6 @@
 # HITsz-TMG/JevEmbed
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/HITsz-TMG/JevEmbed) · [官网](https://github.com/HITsz-TMG/JevEmbed) · 组织维护 · 中文 README
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HITsz-TMG/JevEmbed) · [官网](https://github.com/HITsz-TMG/JevEmbed) · 组织维护 · 中文 README
 
 **面向开发者的嵌入模型决策工具包：合成、微调、推理与评测**
 

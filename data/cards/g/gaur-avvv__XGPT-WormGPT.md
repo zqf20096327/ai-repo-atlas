@@ -1,6 +1,6 @@
 # gaur-avvv/XGPT-WormGPT
 
-⭐ 319 · Shell · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/gaur-avvv/XGPT-WormGPT) · 个人维护
+⭐ 320 · Shell · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/gaur-avvv/XGPT-WormGPT) · 个人维护
 
 **越狱提示词集合仓库，附联系方式**
 

@@ -1,6 +1,6 @@
 # openai/codex-action
 
-⭐ 1,328 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/openai/codex-action) · 组织维护
+⭐ 1,329 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openai/codex-action) · 组织维护
 
 **在 GitHub Actions 中安全运行 Codex CLI 的官方 Action**
 

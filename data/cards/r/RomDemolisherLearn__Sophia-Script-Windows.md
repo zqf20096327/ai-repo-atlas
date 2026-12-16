@@ -1,6 +1,6 @@
 # RomDemolisherLearn/Sophia-Script-Windows
 
-⭐ 75 · 推送 2026-12-14 · [GitHub](https://github.com/RomDemolisherLearn/Sophia-Script-Windows) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 11 隐私与系统服务细粒度调优的 PowerShell 模块**
 

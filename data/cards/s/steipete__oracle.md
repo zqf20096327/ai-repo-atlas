@@ -1,6 +1,6 @@
 # steipete/oracle
 
-⭐ 4,083 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
+⭐ 4,084 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
 
 **把项目文件打包发给 GPT/Claude/Gemini 做二次评审的 CLI**
 

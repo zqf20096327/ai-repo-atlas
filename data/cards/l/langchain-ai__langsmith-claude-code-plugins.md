@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-claude-code-plugins
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/langchain-ai/langsmith-claude-code-plugins) · [官网](https://langchain.com) · 组织维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langchain-ai/langsmith-claude-code-plugins) · [官网](https://langchain.com) · 组织维护
 
 **把 Claude Code 会话追踪上传到 LangSmith 的插件**
 

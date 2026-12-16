@@ -1,6 +1,6 @@
 # nirholas/vid2context
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nirholas/vid2context) · [官网](https://vid2context.com) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nirholas/vid2context) · [官网](https://vid2context.com) · 个人维护
 
 **把视频转成带时间戳上下文的 MCP 服务器与 CLI，供 AI agent 引用**
 

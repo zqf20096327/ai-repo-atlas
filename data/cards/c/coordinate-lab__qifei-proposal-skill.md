@@ -1,6 +1,6 @@
 # coordinate-lab/qifei-proposal-skill
 
-⭐ 139 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/coordinate-lab/qifei-proposal-skill) · 组织维护 · 中文 README
+⭐ 140 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/coordinate-lab/qifei-proposal-skill) · 组织维护 · 中文 README
 
 **给 AI Agent 用的提案生产与演播 Skill：从想法到可上台演示**
 

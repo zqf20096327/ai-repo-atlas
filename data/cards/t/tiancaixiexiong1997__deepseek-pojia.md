@@ -1,6 +1,6 @@
 # tiancaixiexiong1997/deepseek-pojia
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/tiancaixiexiong1997/deepseek-pojia) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/tiancaixiexiong1997/deepseek-pojia) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 安装破甲/红队评测插件的一键安装器**
 

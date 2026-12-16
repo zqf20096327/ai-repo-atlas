@@ -1,6 +1,6 @@
 # thebuckleylab/jpc
 
-⭐ 96 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/thebuckleylab/jpc) · [官网](https://thebuckleylab.github.io/jpc/) · 组织维护
+⭐ 95 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/thebuckleylab/jpc) · [官网](https://thebuckleylab.github.io/jpc/) · 组织维护
 
 **JAX 预测编码（PC）神经网络训练库，供研究者使用**
 

@@ -1,10 +1,10 @@
 # dyoshikawa/rulesync
 
-⭐ 1,726 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
+⭐ 1,732 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
-**为多种 AI 编码工具统一生成配置文件的 CLI**
+**为多种 AI 编码工具统一生成配置文件的 Node.js CLI**
 
-Node.js CLI 工具，从统一的 AI 规则文件自动生成各类 AI 开发工具的配置文件，覆盖 rules、commands、MCP、ignore、subagents、skills、hooks、permissions 等特性。提供 rulesync init 初始化示例配置、import 从既有工具配置导入、convert 在工具间直接转换三种路径。支持 npm、Homebrew tap 与单二进制脚本安装，以支持矩阵表列出 80 余个目标工具及其各特性支持情况，并标注已弃用目标与迁移说明。
+从统一的 .rulesync/ 规则文件为多种 AI 开发工具自动生成配置文件，覆盖 rules、commands、MCP、ignore、subagents、skills、hooks、permissions 等特性，支持 Claude Code、Cursor、GitHub Copilot、Codex CLI 等数十个工具。提供 init 初始化、import 导入已有配置、convert 在工具间直接转换三种工作流。通过 npm、Homebrew tap 或 curl 安装脚本分发，另提供单二进制安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Node.js CLI 工具，从统一的 AI 规则文件自动生成各类 AI 开发工
 
 ## 能力要点
 
-- 从统一 .rulesync/ 规则文件生成多个 AI 工具配置
-- rulesync import 导入既有配置、convert 工具间直接转换
-- 覆盖 rules/commands/MCP/subagents/skills/hooks/permissions 等特性
-- 支持 npm、Homebrew tap、curl 安装脚本三种安装途径
+- 单一 .rulesync/ 源文件生成多种 AI 工具配置
+- import 可从 CLAUDE.md、.cursorrules 等已有配置导入
+- convert 支持工具间直接转换，无需中间文件
+- 支持 rules/commands/MCP/subagents/skills/hooks 等多类配置
 
 ## 适用场景
 
-- 团队用一份规则文件同步多个 AI 编码工具的配置
-- 从现有 CLAUDE.md/.cursorrules 等导入统一管理
-- 在 Cursor 与 Copilot 等工具间直接转换规则配置
+- 团队在多种 AI 编码工具间保持统一的项目规则
+- 把 Cursor 的规则迁移到 Claude Code 和 Copilot
+- 为新项目快速初始化 AI 工具配置骨架
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码工具配置管理
+ · 领域:开发者工具/AI 编码基础设施
 
 ## 证据(README 行号)
 
 > L14: A Node.js CLI tool that automatically generates configuration files for various AI development tools from unified A
-> L74: ## Supported Tools and Features
+> L80: |Tool|rules|ignore|mcp|models|commands|subagents|skills|hooks|permissions|checks|workflows|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `5cc90e784c58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `845f52d0fced` · [字段定义](../../DATASET.md)*

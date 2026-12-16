@@ -1,6 +1,6 @@
 # netdata/netdata
 
-⭐ 81,917 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/netdata/netdata) · [官网](https://www.netdata.cloud) · 组织维护
+⭐ 81,926 · Go · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/netdata/netdata) · [官网](https://www.netdata.cloud) · 组织维护
 
 **为基础设施团队提供全栈可观测性与 AI 根因分析**
 

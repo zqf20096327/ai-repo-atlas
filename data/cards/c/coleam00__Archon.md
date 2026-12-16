@@ -1,6 +1,6 @@
 # coleam00/Archon
 
-⭐ 24,120 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/coleam00/Archon) · [官网](https://archon.diy) · 个人维护
+⭐ 24,126 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/coleam00/Archon) · [官网](https://archon.diy) · 个人维护
 
 **AI 编码工作流编排器：用 YAML 定义流程并驱动编码 Agent 执行**
 

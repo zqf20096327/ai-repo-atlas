@@ -1,6 +1,6 @@
 # NiobiumInc/niobium-skills
 
-⭐ 14 · C++ · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/NiobiumInc/niobium-skills) · 组织维护
+⭐ 14 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/NiobiumInc/niobium-skills) · 组织维护
 
 **指导 AI 编程代理构建 FHE 加密计算应用的技能包**
 

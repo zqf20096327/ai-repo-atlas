@@ -1,6 +1,6 @@
 # huggingface/hf-mount
 
-⭐ 838 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/hf-mount) · 组织维护
+⭐ 840 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/hf-mount) · 组织维护
 
 **把 Hugging Face 仓库/桶挂载为本地文件系统，按需读取免下载**
 

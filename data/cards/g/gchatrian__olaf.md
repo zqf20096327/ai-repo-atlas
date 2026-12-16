@@ -1,6 +1,6 @@
 # gchatrian/olaf
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gchatrian/olaf) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gchatrian/olaf) · 个人维护
 
 **把 Claude Code 变成常驻电脑、经 Telegram 指挥的私人助理与系统管理员**
 

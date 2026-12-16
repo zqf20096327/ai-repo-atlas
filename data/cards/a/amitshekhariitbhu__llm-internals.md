@@ -1,10 +1,10 @@
 # amitshekhariitbhu/llm-internals
 
-⭐ 1,790 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,789 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向学习者的 LLM 内部原理系列教程（分词到推理优化）**
+**LLM 原理系列教程：从分词到注意力到推理优化**
 
-由 Outcome School 创始人 Amit Shekhar 撰写并维护的 LLM 内部原理学习目录，以博客和视频形式逐步讲解：LLM 工作方式、分词与 BPE、Stop Token、Attention 的 Q/K/V 数学与 √dₖ 缩放、因果掩码、反向传播与交叉熵损失、logprobs、受限解码、Transformer 架构、FFN 与 SwiGLU、归一化、KV Cache 等。内容为概念讲解与逐步数值示例，系列仍在持续扩充，不含可安装运行的软件本体。
+由 Outcome School 创始人维护的 LLM 内部原理学习目录，以博客与视频形式逐步讲解分词与 BPE、Stop Token、注意力的 Q/K/V 数学与因果掩码、反向传播与交叉熵损失、Transformer 架构、FFN 与 SwiGLU、归一化、logprobs、约束解码、KV Cache 等主题；每个条目附主题清单与外部链接，系列持续更新。无安装或运行内容，仅指向博客/视频资源。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 按主题组织的博客/视频学习系列，覆盖分词、注意力、训练数学、推理优化
-- Attention Q/K/V、√dₖ 缩放、因果掩码等配逐步数值示例讲解
-- 涵盖受限解码、logprobs、KV Cache 等推理侧机制
-- 声明系列会随新博客与视频持续增长
+- 覆盖 tokenization、attention 数学、Transformer 架构、推理优化等主题的系列文章/视频
+- 注意力、反向传播、交叉熵等主题提供逐步数值示例
+- 含约束解码、KV Cache、logprobs 等推理侧主题
 
 ## 适用场景
 
-- 系统学习 Transformer 与注意力机制的数学细节
-- 理解 BPE 分词和 Stop Token 的原理
-- 入门反向传播、交叉熵损失等训练基础知识
-- 了解 KV Cache、受限解码等推理优化概念
+- 系统学习 LLM 从分词到推理优化的内部原理
+- 理解注意力机制与 Transformer 各组件的数学细节
+- 为面试或工程实践补充 LLM 基础概念
 
 ## 场景标签
 
@@ -39,8 +37,8 @@
 ## 证据(README 行号)
 
 > L5: **Learn LLM internals step by step - from tokenization to attention to inference optimization.**
+> L9: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning.
 > L28: In this blog, we will learn about how an LLM works. We will also see how text is turned into tokens and embeddings,
-> L45: Let's get started: How does an LLM work?
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `97148a1e6201` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4203add538fe` · [字段定义](../../DATASET.md)*

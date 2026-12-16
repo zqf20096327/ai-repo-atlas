@@ -1,6 +1,6 @@
 # KeyArgo/hermes-music-studio
 
-⭐ 9 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/KeyArgo/hermes-music-studio) · [官网](https://keyargo.github.io/hermes-suite/music-studio.html) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hermes-music-studio) · [官网](https://keyargo.github.io/hermes-suite/music-studio.html) · 个人维护
 
 **Hermes 插件：描述歌曲，草拟歌词与风格，经批准后本地渲染成曲**
 

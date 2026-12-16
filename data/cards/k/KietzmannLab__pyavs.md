@@ -1,6 +1,6 @@
 # KietzmannLab/pyavs
 
-⭐ 14 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/KietzmannLab/pyavs) · [官网](https://www.kietzmannlab.uni-osnabrueck.de/avs/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KietzmannLab/pyavs) · [官网](https://www.kietzmannlab.uni-osnabrueck.de/avs/) · 组织维护
 
 **Active Visual Semantics 脑科学数据集的配套 Python 工具包**
 

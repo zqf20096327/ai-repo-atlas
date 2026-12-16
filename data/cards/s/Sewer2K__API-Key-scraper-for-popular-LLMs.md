@@ -1,6 +1,6 @@
 # Sewer2K/API-Key-scraper-for-popular-LLMs
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/Sewer2K/API-Key-scraper-for-popular-LLMs) · 个人维护
+⭐ 23 · Python · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/Sewer2K/API-Key-scraper-for-popular-LLMs) · 个人维护
 
 **扫描 GitHub 泄露 LLM API key 并验证余额的桌面工具**
 

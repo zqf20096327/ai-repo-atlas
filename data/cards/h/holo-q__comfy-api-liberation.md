@@ -1,6 +1,6 @@
 # holo-q/comfy-api-liberation
 
-⭐ 58 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/holo-q/comfy-api-liberation) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/holo-q/comfy-api-liberation) · 个人维护
 
 **ComfyUI 扩展：绕过 comfy.org 代理，用自己的 API key 直连厂商**
 

@@ -1,10 +1,10 @@
 # ovg-project/kvcached
 
-⭐ 2,026 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
+⭐ 2,026 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
 
-**面向 LLM 推理引擎的弹性 KV cache 共享库，提升 GPU 利用率**
+**让多个 LLM 在共享 GPU 上弹性分配 KV cache 的库**
 
-kvcached 是一个在共享 GPU 上为 LLM 推理/训练提供 KV cache 管理的库：通过 OS 式虚拟内存抽象，将 KV cache 的 GPU 虚拟地址与物理内存分配解耦，实现按需分配与弹性回收，并支持内存限额控制、前端路由与空闲休眠、自动前缀缓存。它以插件形式接入 SGLang 与 vLLM，不改引擎代码，支持流水线并行与 AMD ROCm。安装方式包括 PyPI、源码与官方 Docker 镜像；依赖 Python 3.10–3.14、PyTorch 与 SGLang 或 vLLM 环境。
+面向 LLM 推理/训练场景的 KV cache 库，把操作系统式虚拟内存抽象引入 GPU 显存管理：KV cache 先保留虚拟地址，使用时再映射物理显存，实现按需分配与动态回收。作为插件接入现有 SGLang/vLLM 环境，提供 CLI 与生产控制 API 做内存限额、前端路由与空闲休眠，支持前缀缓存与流水线并行，覆盖 NVIDIA 与 AMD ROCm。安装方式含 PyPI、源码与引擎镜像 Docker。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ kvcached 是一个在共享 GPU 上为 LLM 推理/训练提供 KV cache 管理�
 
 ## 能力要点
 
-- 通过虚拟内存抽象实现 KV cache 弹性分配与回收
-- 以插件方式集成 SGLang 与 vLLM（无需修改引擎）
-- 提供 kvcached CLI 与版本化生产控制 API 进行内存限额
-- 支持自动前缀缓存（vLLM APC / SGLang RadixCache）与 AMD ROCm
+- KV cache 虚拟化：逻辑地址与物理显存解耦，按需分配回收
+- 以插件形式接入 SGLang 与 vLLM，无需改引擎
+- 内存限额 CLI 与 revisioned 生产控制 API、路由与休眠模式
+- 支持 AMD ROCm 与 NVIDIA，自动前缀缓存（APC/RadixCache）
 
 ## 适用场景
 
-- 多个 LLM 在同一块 GPU 上弹性共享显存、并发部署
-- 按需拉起与释放模型的 serverless LLM 部署
-- 推理与训练/微调等 GPU 工作负载共存
-- 有限硬件上组合式 AI 流水线的多模型内存调度
+- 在同一块 GPU 上并发部署多个 LLM 而不做静态显存划分
+- 间歇性负载下降低 TTFT 并减少 GPU 采购量
+- 检索/推理/摘要等多模型流水线在小显存机器上部署
+- 推理服务与训练/微调任务共存于同一 GPU
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ kvcached 是一个在共享 GPU 上为 LLM 推理/训练提供 KV cache 管理�
 
 > L18: kvcached (KV cache daemon) is a KV cache library for LLM serving/training on **shared GPUs**. By bringing OS-style 
 > L29: - **Support mainstream serving engines**: integrate with SGLang and vLLM.
-> L98: kvcached can be installed as a plugin with existing SGLang or vLLM environment.
+> L99: kvcached can be installed as a plugin with existing SGLang or vLLM environment.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5b691cef12fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f47b2be883c1` · [字段定义](../../DATASET.md)*

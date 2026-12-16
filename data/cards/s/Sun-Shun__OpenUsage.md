@@ -1,6 +1,6 @@
 # Sun-Shun/OpenUsage
 
-⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sun-Shun/OpenUsage) · [官网](https://github.com/Sun-Shun/OpenUsage/releases) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sun-Shun/OpenUsage) · [官网](https://github.com/Sun-Shun/OpenUsage/releases) · 个人维护 · 中文 README
 
 **macOS/Linux 桌面悬浮窗：汇总本地 AI 编码工具的用量**
 

@@ -1,6 +1,6 @@
 # ChukarAI/Vibe_Assembly
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ChukarAI/Vibe_Assembly) · [官网](https://github.com/ChukarAI/Vibe_Assembly/releases/tag/v2.5.2) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ChukarAI/Vibe_Assembly) · [官网](https://github.com/ChukarAI/Vibe_Assembly/releases/tag/v2.5.2) · 组织维护
 
 **多智能体编码工作台：小 agent 分工维护大项目不超上下文**
 

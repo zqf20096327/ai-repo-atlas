@@ -1,6 +1,6 @@
 # taahamahdi/i18n-ai-translate
 
-⭐ 104 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/taahamahdi/i18n-ai-translate) · 个人维护
+⭐ 103 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/taahamahdi/i18n-ai-translate) · 个人维护
 
 **给开发者：用 AI 自动翻译 i18n 多语言文件的 CLI/库/GitHub Action**
 

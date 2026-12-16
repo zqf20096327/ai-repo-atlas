@@ -1,6 +1,6 @@
 # LAiSER-Software/extract-module
 
-⭐ 11 · Python · BSD-3-Clause · 推送 2026-11-08 · [GitHub](https://github.com/LAiSER-Software/extract-module) · [官网](laiser-software.github.io/extract-module/) · 组织维护
+⭐ 12 · Python · BSD-3-Clause · 推送 2026-11-08 · [GitHub](https://github.com/LAiSER-Software/extract-module) · [官网](laiser-software.github.io/extract-module/) · 组织维护
 
 **从职位与课程文本抽取结构化技能并对齐标准分类库**
 

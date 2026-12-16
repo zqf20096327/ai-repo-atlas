@@ -1,6 +1,6 @@
 # Inomy-shop/allen
 
-⭐ 47 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/Inomy-shop/allen) · [官网](https://askallen.build/) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/Inomy-shop/allen) · [官网](https://askallen.build/) · 组织维护
 
 **在真实仓库上运行的多 Agent 软件开发编排系统**
 

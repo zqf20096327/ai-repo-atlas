@@ -1,6 +1,6 @@
 # RepomanWu/WeChatInsight
 
-⭐ 5 · Python · 推送 2026-12-10 · [GitHub](https://github.com/RepomanWu/WeChatInsight) · 个人维护 · 中文 README
+⭐ 6 · Python · 推送 2026-12-10 · [GitHub](https://github.com/RepomanWu/WeChatInsight) · 个人维护 · 中文 README
 
 **本地解密并分析微信聊天记录的 Windows Web 工具**
 

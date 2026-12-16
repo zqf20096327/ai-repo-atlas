@@ -1,6 +1,6 @@
 # Desert-Ant-Labs/desert-ant-core
 
-⭐ 478 · Swift · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-core) · [官网](https://desertant.com)
+⭐ — · [GitHub]()
 
 **给移动/桌面/Web 应用提供全离线端侧 AI 能力的多模型 SDK**
 
@@ -11,7 +11,7 @@ Desert Ant Core 是一组端侧 AI SDK 与模型集合，通过 Swift、Kotlin�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # hiyouga/Designing-Self-Evolving-Agents
 
-⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/hiyouga/Designing-Self-Evolving-Agents) · [官网](https://hiyouga.github.io/Designing-Self-Evolving-Agents/) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/hiyouga/Designing-Self-Evolving-Agents) · [官网](https://hiyouga.github.io/Designing-Self-Evolving-Agents/) · 个人维护 · 中文 README
 
 **关于设计自进化 LLM Agent 的演讲幻灯片（React+Vite）**
 

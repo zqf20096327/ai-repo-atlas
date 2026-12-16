@@ -1,10 +1,10 @@
 # goodroot/hyprwhspr
 
-⭐ 1,298 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/goodroot/hyprwhspr) · [官网](https://hyprwhspr.com) · 个人维护
+⭐ 1,303 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/goodroot/hyprwhspr) · [官网](https://hyprwhspr.com) · 个人维护
 
-**Linux 系统级语音转文字听写工具，本地模型离线可用**
+**Linux 全系统语音听写工具：本地语音转文字并粘贴到任意应用**
 
-面向 Linux 桌面的系统级听写工具：按快捷键录音后将语音转写并自动粘贴到当前聚焦应用，支持 Wayland 与 X11（Hyprland、GNOME、KDE 等）。默认使用本地模型（Cohere Transcribe、Parakeet、Whisper、Qwen3-ASR 等），转写在本机完成，云端 API 可选；可在 CPU 或 NVIDIA/Vulkan GPU 上运行，支持按需卸载模型释放显存。提供五种录音模式、按应用规则的自动粘贴、词汇覆盖/提示词调整、文件转写 CLI，并配备 AUR 包、install.sh 脚本与 Nix flake 安装途径。
+面向 Linux 桌面的系统级语音转文字工具，覆盖 Wayland 与 X11。用户按快捷键录音，转录文本自动粘贴到焦点应用。支持 Cohere Transcribe、Parakeet、Whisper、Qwen3-ASR 等本地模型（可离线运行），也可配置 REST/WebSocket 云端后端；提供五种录音模式、翻译为英语、文件转录、词表定制、按应用自动提交等功能。通过 AUR、安装脚本、git clone 或 Nix 安装，需 Python 3.11-3.15 与剪贴板/按键注入工具。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地离线转写，数据留在本机，云端 API 可选
-- 多本地模型后端：Cohere Transcribe、Parakeet、Whisper、Qwen3-ASR（支持中/日/韩）
-- CPU（Nano 模型）与 CUDA/Vulkan GPU 加速，模型可按需卸载释放显存
-- 五种录音模式、按应用自动粘贴规则与 WAV/MP3 文件转写 CLI
+- 支持 5 种本地 ASR 模型与云端 REST/WebSocket 后端，本地转录不联网
+- 模型常驻内存、可手动或空闲时卸载以释放 GPU 显存
+- 系统级听写：转录文本粘贴到焦点应用，支持按应用规则
+- CLI 覆盖安装修复、模型下载/卸载、文件转录与服务管理
 
 ## 适用场景
 
-- 在任何 Linux 应用中按快捷键口述输入文字
-- 中文、日文、韩文等语音输入转写
-- 批量转写本地 WAV/MP3 音频文件
-- 通过自建服务器或 REST/WebSockets 接入转写服务
+- 在任意 Linux 应用中用快捷键语音输入文字
+- 离线环境下进行本地语音转录
+- 批量转录 WAV/MP3 音频文件
+- 将语音通过自定义脚本管道处理
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L3:  Native speech-to-text for Linux - System-wide dictation on Wayland and X11
+> L16: - **Offline and private** — Local transcription stays on your machine. Cloud is optional.
 > L17: - **Local models** — Cohere Transcribe, Parakeet TDT V3, Orukeet, Whisper and Qwen3-ASR.
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7db2c8d0349b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f082ce62428b` · [字段定义](../../DATASET.md)*

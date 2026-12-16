@@ -1,6 +1,6 @@
 # ninocss/UntisPlus
 
-⭐ 47 · Dart · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ninocss/UntisPlus) · [官网](https://nino161er.tech) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **WebUntis 学生端 Flutter 客户端：课表、考试与 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

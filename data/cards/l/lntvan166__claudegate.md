@@ -1,6 +1,6 @@
 # lntvan166/claudegate
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lntvan166/claudegate) · [官网](https://open-vsx.org/extension/lntvan166/claudegate) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lntvan166/claudegate) · [官网](https://open-vsx.org/extension/lntvan166/claudegate) · 个人维护
 
 **给 Claude Code 改动做一键接受/回滚的 VS Code 审查扩展**
 

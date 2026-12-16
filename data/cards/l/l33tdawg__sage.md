@@ -1,6 +1,6 @@
 # l33tdawg/sage
 
-⭐ 270 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
+⭐ 270 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
 
 **为 AI Agent 提供带签名、准入与审计的治理型记忆层**
 

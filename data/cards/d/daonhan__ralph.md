@@ -1,6 +1,6 @@
 # daonhan/ralph
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/daonhan/ralph) · [官网](https://www.npmjs.com/package/@daonhan/ralph) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/daonhan/ralph) · [官网](https://www.npmjs.com/package/@daonhan/ralph) · 个人维护
 
 **自主编码代理循环：在 Docker 沙箱中迭代驱动 Claude Code/Codex 完成计划或 GitHub issue**
 

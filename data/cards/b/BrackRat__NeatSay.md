@@ -1,6 +1,6 @@
 # BrackRat/NeatSay
 
-⭐ 16 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
+⭐ 17 · Rust · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
 
 **Windows AI 语音输入工具：说话打字、改写、派活给 Agent**
 

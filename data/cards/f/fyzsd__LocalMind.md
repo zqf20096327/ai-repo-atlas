@@ -1,6 +1,6 @@
 # fyzsd/LocalMind
 
-⭐ 8 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fyzsd/LocalMind) · 个人维护 · 中文 README
+⭐ 9 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fyzsd/LocalMind) · 个人维护 · 中文 README
 
 **Android 本地大模型客户端：离线 GGUF 推理，也可转在线接口**
 

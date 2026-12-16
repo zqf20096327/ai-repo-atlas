@@ -1,6 +1,6 @@
 # NatLabRockies/phygnn
 
-⭐ 102 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/NatLabRockies/phygnn) · [官网](https://natlabrockies.github.io/phygnn/) · 组织维护
+⭐ 103 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/NatLabRockies/phygnn) · [官网](https://natlabrockies.github.io/phygnn/) · 组织维护
 
 **物理引导神经网络框架：让 NN 训练遵循物理约束**
 

@@ -1,10 +1,10 @@
 # kirodotdev/KiroCrew
 
-⭐ 5,361 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
+⭐ 5,381 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
-**给开发者提供跨会话持续运行的本地 AI 开发工作区**
+**开发者本地/远程运行的持久化 agent 开发工作区**
 
-一个开源开发工作区，运行在用户自有硬件上，包含 Gateway（管理会话、记忆、调度、审批）与多种前端（桌面应用、Web 仪表盘、CLI、Slack/Discord）。核心机制：会话与检查点跨重启持久化，纠错与任务失败转化为持久 lessons，重复模式合成为可复用 skills，支持无人值守定时任务与并行子代理。默认 agent 运行在 Kiro 的 KAS 引擎或 kiro-cli 中继上。提供桌面安装包、一行安装脚本、Docker 镜像与源码构建四种安装方式，每日发送一条匿名遥测心跳，可在设置中关闭。
+运行在本机或自有远程硬件上的开源开发工作区：会话、记忆、计划任务与检查点跨 Gateway 重启持久保存；纠错与失败固化为可编辑的 lessons，重复模式沉淀为可复用 skills。任务以检查点方式无人值守执行，支持定时任务、消息事件触发与并行子代理委派。提供桌面应用、Web 控制台、CLI 与 Slack/Discord 接入面，默认 agent 经 KAS 引擎或 kiro-cli 中继运行，含审批、OS 沙箱与凭据脱敏等安全控制。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 会话、记忆、调度与任务检查点跨 Gateway 重启持久化
-- 纠错与失败教训持久化并影响后续行为，可按仓库作用域限定
-- 无人值守定时任务与基于 webhook/消息事件触发的响应
-- 工具审批、OS 沙箱、敏感路径检查、凭证脱敏等分层安全机制
+- 会话/记忆/调度跨重启持久，任务从检查点恢复
+- 纠错与失败转为 durable lessons，重复模式合成为 skills
+- 桌面应用、Web 控制台、CLI 与 Slack/Discord 共享同一 Gateway 状态
+- MCP 服务器、markdown skills 与 hooks 扩展工具
 
 ## 适用场景
 
-- 让多步骤开发任务（如迁移计划）带检查点无人值守执行
-- 将日常定时汇总类工作交给调度任务自动完成
-- 并行派发子代理研究多个方案后汇总取舍
-- 在本地或远程自有服务器上长期运行可积累经验的开发助手
+- 把多步迁移/重构任务交给 agent 无人值守执行并逐步校验
+- 定时聚合待审工作并推送到 Slack/Discord
+- 让纠正与经验在多次开发会话之间累积复用
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  Kiro Crew is an open source development workspace that runs locally or remotely on
-> L130: Most agent sessions end when the chat closes. Kiro Crew runs continuously on
+> L158: |**Long-running tasks**|Give Kiro Crew a task spec and walk away. It plans steps, executes them, validates results
 > L180:     A["Agent sessions<br/>ACP runtime · selected harness · MCP tools · models"]
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `936f31c83a85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e4878e1c2de2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # milvus-io/milvus-model
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/milvus-io/milvus-model) · [官网](https://milvus.io/docs/embeddings.md) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/milvus-io/milvus-model) · [官网](https://milvus.io/docs/embeddings.md) · 组织维护
 
 **为 Milvus 向量库集成 embedding 与 reranker 模型的 Python 库**
 

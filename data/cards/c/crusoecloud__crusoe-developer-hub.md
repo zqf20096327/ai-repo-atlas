@@ -1,6 +1,6 @@
 # crusoecloud/crusoe-developer-hub
 
-⭐ 37 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/crusoecloud/crusoe-developer-hub) · [官网](https://discord.gg/tRKs5bMyry) · 组织维护
+⭐ 37 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/crusoecloud/crusoe-developer-hub) · [官网](https://discord.gg/tRKs5bMyry) · 组织维护
 
 **在 Crusoe Cloud 上构建 AI 应用的开发者内容中心**
 

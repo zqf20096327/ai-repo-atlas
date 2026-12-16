@@ -1,6 +1,6 @@
 # HabermannR/Nexidion
 
-⭐ 21 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/HabermannR/Nexidion) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HabermannR/Nexidion) · 个人维护
 
 **可自托管的多用户私有知识库，带可选 AI 代理**
 

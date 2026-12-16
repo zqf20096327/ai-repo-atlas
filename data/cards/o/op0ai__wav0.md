@@ -1,6 +1,6 @@
 # op0ai/wav0
 
-⭐ 129 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/op0ai/wav0) · [官网](https://wav0.app) · 组织维护
+⭐ 130 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/op0ai/wav0) · [官网](https://wav0.app) · 组织维护
 
 **面向音乐人与创作者的 AI 原生网页端音频工作站**
 

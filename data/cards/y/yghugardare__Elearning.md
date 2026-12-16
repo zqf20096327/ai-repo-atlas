@@ -1,6 +1,6 @@
 # yghugardare/Elearning
 
-⭐ 27 · TypeScript · 推送 2026-09-24 · [GitHub](https://github.com/yghugardare/Elearning) · [官网](https://elearning-front-end.vercel.app/) · 个人维护
+⭐ 27 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/yghugardare/Elearning) · [官网](https://elearning-front-end.vercel.app/) · 个人维护
 
 **全栈在线课程平台：教师售课，AI 助手基于课程转录答疑**
 

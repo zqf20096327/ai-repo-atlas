@@ -1,10 +1,10 @@
 # clidey/whodb
 
-⭐ 5,083 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
+⭐ 5,083 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
 
-**自托管数据库工作台：浏览、编辑、查询与 AI 问答**
+**自托管数据库管理工作区，AI 可选提供自然语言问答**
 
-基于 Go 后端与 React/TypeScript 前端的自托管数据库工作台，以浏览器为主要形态，另提供桌面应用与终端 CLI。功能包括表格网格式数据浏览编辑、交互式模式关系图、多单元格查询草稿板（带自动补全与历史）、导入导出与模拟数据生成。支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse 等多种数据源。AI 为可选功能：可接入 Ollama、OpenAI、Anthropic、LM Studio 等，以自然语言提问。CLI 内置 MCP server 供 AI 工具调用。
+WhoDB Community 是一个自托管的数据库工作区，在浏览器中运行，也提供桌面应用和终端 CLI。核心功能包括表格样式浏览编辑数据、交互式 schema 图、多单元格查询暂存板（含自动补全与历史）、数据导入导出与 mock 数据生成，支持 PostgreSQL、MySQL、SQLite、MongoDB、Redis、ClickHouse 等多种数据库。AI 功能为可选项：接入 Ollama、OpenAI、Anthropic、Gemini、LM Studio 或 OpenAI 兼容提供商后可用自然语言提问，本地默认地址为 localhost:11434（Ollama）与 localhost:1234（LM Studio）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 16+ 种数据库（关系型、文档、KV、搜索引擎、列存）
-- 表格网格编辑、交互式 schema 关系图与多单元格查询草稿板
-- 可选接入 Ollama/LM Studio 本地模型或托管 AI 提供商
-- CLI 内置 MCP server，Docker/桌面/Snap/npm 多种安装途径
+- 支持 20 种左右数据库源的连接与管理
+- 交互式 schema 图与表格样式数据编辑
+- CLI 内置终端 UI 与 MCP 服务器（whodb mcp serve）
+- AI 提供商可在界面内直接添加，本地支持 Ollama 与 LM Studio
 
 ## 适用场景
 
-- 本地数据库的日常浏览、查询与数据编辑
-- 帮助同事探索不熟悉的数据库 schema
-- 通过自然语言向数据库提问
-- 用 MCP server 让 AI 工具连接数据库
+- 在网页或终端中统一管理本地和远程数据库连接
+- 通过 schema 图理解表结构与表间关系
+- 接入本地 Ollama 用自然语言查询数据库
+- 开发测试时导入导出数据或生成 mock 数据
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
+> L36: WhoDB gives you one place to explore your databases, edit data, run queries, and understand how a schema fits toget
 > L38: Use it when you want to inspect a local database, help a teammate explore unfamiliar data, or work without installi
-> L54: - **Browse and edit data** in a spreadsheet-style grid with sorting, filtering, pagination, and inline editing.
-> L130: You can add a hosted AI provider directly from WhoDB—no backend configuration or restart is required. Open Chat, c
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4269097462d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fc9bde0ada70` · [字段定义](../../DATASET.md)*

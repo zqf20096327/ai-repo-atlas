@@ -1,6 +1,6 @@
 # Jacksunwei/agy-companion
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护
 
 **将已有 ChatGPT/Ollama Cloud/Gemini 订阅接入 Antigravity 模型选择器的本地代理**
 

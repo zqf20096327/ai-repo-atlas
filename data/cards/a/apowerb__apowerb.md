@@ -1,6 +1,6 @@
 # apowerb/apowerb
 
-⭐ 156 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/apowerb/apowerb) · [官网](https://docs.apowerb.com/) · 组织维护
+⭐ 160 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/apowerb/apowerb) · [官网](https://docs.apowerb.com/) · 组织维护
 
 **给开发/运营团队构建、编排与运行生产级 AI agent 的开源框架**
 

@@ -1,6 +1,6 @@
 # georgeoshardo/SyMBac
 
-⭐ 23 · Python · GPL-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/georgeoshardo/SyMBac) · [官网](https://doi.org/10.1186/s12915-022-01453-6) · 个人维护
+⭐ 23 · Python · GPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/georgeoshardo/SyMBac) · [官网](https://doi.org/10.1186/s12915-022-01453-6) · 个人维护
 
 **为显微图像分割生成合成细菌训练图像的工具**
 

@@ -1,6 +1,6 @@
 # helloianneo/obsidian-ai-second-brain
 
-⭐ 332 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/obsidian-ai-second-brain) · 个人维护 · 中文 README
+⭐ 333 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/obsidian-ai-second-brain) · 个人维护 · 中文 README
 
 **Obsidian+Claude 个人 AI 知识库零代码搭建教程**
 

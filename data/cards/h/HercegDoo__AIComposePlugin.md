@@ -1,6 +1,6 @@
 # HercegDoo/AIComposePlugin
 
-⭐ 10 · PHP · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HercegDoo/AIComposePlugin) · 个人维护
+⭐ 11 · PHP · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HercegDoo/AIComposePlugin) · 个人维护
 
 **为 Roundcube 邮件系统提供 AI 撰写、摘要与翻译的插件**
 

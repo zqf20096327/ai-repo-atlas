@@ -1,10 +1,10 @@
 # QwenAudio/Fun-ASR
 
-⭐ 1,634 · C · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
+⭐ 1,635 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
 
-**通义实验室端到端语音识别模型库，含多语言与方言转写**
+**给开发者与集成方提供的端到端多语言语音识别模型库**
 
-Tongyi Lab 的端到端语音识别模型家族，含两个 800M 检查点：Fun-ASR-Nano 支持中英日及 7 种汉语方言、26 种地域口音；Fun-ASR-MLT-Nano 支持 31 种语言。提供四条推理路径：原生 Hugging Face Transformers 快速启动、FunASR 工具包、vLLM 高吞吐批处理与实时 WebSocket 流式服务、llama.cpp/GGUF 单二进制 CPU 运行。支持说话人分离（经 FSMN-VAD + CAM++ 组合管线）、歌词识别、微调；检查点本身不输出说话人标签，部分功能依赖组合模型。
+Fun-ASR 是通义实验室的端到端语音识别模型家族：Fun-ASR-Nano（800M，中英日及 7 大方言、26 地区口音）与 Fun-ASR-MLT-Nano（800M，31 种语言）。推理路径包括 Hugging Face Transformers 原生加载、FunASR 工具包、vLLM 批量/流式/WebSocket 服务，以及 llama.cpp/GGUF 的无 Python CPU 部署（Linux/macOS/Windows）。能力标注含远场高噪识别、歌词识别、原生 token 时间戳；说话人分离需组合 fsmn-vad 与 cam++ 模型实现，checkpoint 本身不输出说话人标签。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Tongyi Lab 的端到端语音识别模型家族，含两个 800M 检查点：Fun
 
 ## 能力要点
 
-- Fun-ASR-MLT-Nano 支持 31 种语言，Nano 支持中文 7 方言 26 地域口音
-- 四条部署路径：Transformers / FunASR / vLLM / llama.cpp GGUF
-- vLLM 路径提供离线批处理、流式 SDK 与实时 WebSocket 三种模式
-- llama.cpp/GGUF 单二进制运行，内置 FSMN-VAD，无需 Python
+- Fun-ASR-Nano 支持中英日与 7 大方言、26 地区口音；MLT 检查点支持 31 种语言
+- Transformers 原生支持，无需 toolkit 或远程代码即可转录
+- 三条部署路径：Transformers/FunASR、vLLM（批量/流式/WebSocket）、llama.cpp GGUF CPU 推理
+- 原生 token 时间戳输出
 
 ## 适用场景
 
-- 会议录音、车载与工业场景的远场高噪声语音转写
-- 中文方言与地域口音语音的识别
-- 长音频批量转写与实时字幕流式服务
-- 边缘设备/CPU 上以单二进制运行语音识别
+- 会议录音、车载或工业场景的远场高噪语音转写
+- 为含方言口音的中文音频生成字幕与时间戳
+- 通过 vLLM WebSocket 服务部署实时字幕 API
+- 无 GPU、无 Python 环境下用 GGUF 离线转录
 
 ## 场景标签
 
-`语音识别` `微调` · 领域:感知与多模态
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Fun-ASR is a family of end-to-end speech recognition models from Tongyi Lab. Checkpoint capabilities are distinct: F
-> L24: |Fun-ASR-Nano (⭐ HF / Transformers · HF / FunASR)|Speech recognition supports Chinese, English, and Japanese. Chine
-> L34: Transcribe with the released Transformers 5.17.0 package. No toolkit installation or remote Python code is needed. 
+> L40: # Native Transformers quickstart
+> L104: ### Run on CPU / edge — llama.cpp / GGUF (no GPU, no Python)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `28bb919bccea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0037d50b0e33` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # uveshm003/ai-dev-toolkit
 
-⭐ 28 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/uveshm003/ai-dev-toolkit) · 个人维护
+⭐ 30 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/uveshm003/ai-dev-toolkit) · 个人维护
 
 **AI 编程智能体的技能/插件/MCP/工作流策展清单**
 

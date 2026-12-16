@@ -1,6 +1,6 @@
 # josefjadrny/js-chess-engine
 
-⭐ 168 · TypeScript · MIT · 推送 2026-02-22 · [GitHub](https://github.com/josefjadrny/js-chess-engine) · [官网](http://chess.josefjadrny.info/) · 个人维护
+⭐ 169 · TypeScript · MIT · 推送 2026-02-22 · [GitHub](https://github.com/josefjadrny/js-chess-engine) · [官网](http://chess.josefjadrny.info/) · 个人维护
 
 **零依赖的 TypeScript 国际象棋引擎，供 Node.js 与浏览器使用**
 

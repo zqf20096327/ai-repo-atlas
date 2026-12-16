@@ -1,6 +1,6 @@
 # michael-chow-arch/StreamLingo
 
-⭐ 35 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/michael-chow-arch/StreamLingo) · [官网](https://github.com/michael-chow-arch/StreamLingo/releases/tag/v0.2.0) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/michael-chow-arch/StreamLingo) · [官网](https://github.com/michael-chow-arch/StreamLingo/releases/tag/v0.2.0) · 个人维护 · 中文 README
 
 **YouTube 直播实时 AI 翻译字幕工具：本地 Ollama，英中双向**
 

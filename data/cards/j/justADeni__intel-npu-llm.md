@@ -1,6 +1,6 @@
 # justADeni/intel-npu-llm
 
-⭐ 52 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/justADeni/intel-npu-llm) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/justADeni/intel-npu-llm) · 个人维护
 
 **在 Intel NPU 上运行、量化并服务 LLM 的 Python CLI 工具**
 

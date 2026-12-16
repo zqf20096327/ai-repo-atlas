@@ -1,6 +1,6 @@
 # lidge-ai/cli-jaw
 
-⭐ 222 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lidge-ai/cli-jaw) · [官网](https://lidge-ai.github.io/cli-jaw/) · 组织维护 · 中文 README
+⭐ 221 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lidge-ai/cli-jaw) · [官网](https://lidge-ai.github.io/cli-jaw/) · 组织维护 · 中文 README
 
 **把多个 AI 编码 CLI 统一到一个助手与仪表盘的管理工具**
 

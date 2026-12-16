@@ -1,10 +1,10 @@
 # satellite-image-deep-learning/techniques
 
-⭐ 10,329 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/satellite-image-deep-learning/techniques) · 个人维护
+⭐ 10,328 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/satellite-image-deep-learning/techniques) · 组织维护
 
-**面向遥感从业者的卫星图像深度学习技术论文与仓库目录**
+**遥感影像深度学习技术论文与代码资源清单**
 
-该仓库汇总面向卫星与航空影像的深度学习技术资料，按分类、分割、目标检测、变化检测、云检测、时间序列、SAR、自监督学习、基础模型等约 20 个任务类别组织条目。每条目指向具体项目、论文或数据集（如 EuroSAT、UC Merced、LoveDA），多数附 PyTorch 实现链接。定位为检索式参考目录，README 建议用浏览器搜索关键词（如 'SAM'）查找内容。仓库本身不含可运行的模型或安装包，仅提供配套站点 satellite-image-deep-learning.com。
+面向卫星与航空影像处理的开源资料聚合仓库，按分类、分割、目标检测、变化检测、SAR、自监督、基础模型等约 18 个技术类别组织条目，每条链接到论文、代码仓库或数据集。使用 LLM 对各条目的代码、数据与指令的可复现性做评级（🟢/🟡/🔴），但未实际重跑实验。使用者通过页面内搜索定位技术。仓库本身不提供可运行软件，属于论文与代码的编目清单。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 20 个遥感任务类别组织技术条目
-- 条目覆盖论文、代码仓库与基准数据集
-- 提供配套站点 satellite-image-deep-learning.com
+- 按约 18 个遥感深度学习任务类别组织的论文/代码条目清单
+- LLM 辅助的可复现性三级评级（🟢/🟡/🔴）
+- 条目标注具体缺口（依赖版本、数据划分、检查点不明等）
 
 ## 适用场景
 
-- 为遥感影像分类/分割任务查找相关模型与论文
-- 查找土地覆盖、农作物、变化检测等任务的数据集
-- 调研遥感领域的自监督学习与基础模型进展
+- 为遥感影像分类/分割任务查找相关论文与开源实现
+- 评估某篇遥感深度学习工作的代码与数据是否可复现
+- 了解遥感基础模型、SAR、云检测等方向的资源分布
 
 ## 场景标签
 
-`精选清单` `科研工具` `目标检测` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: Deep learning has revolutionized the analysis and interpretation of satellite and aerial imagery, addressing unique 
-> L11: **How to use this repository:** use `Command + F` (Mac) or `CTRL + F` (Windows) to search this page for e.g. 'SAM'
-> L13: ## Techniques
+> L19: ## Techniques
+> L21: - Classification
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `d11bd98e99bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `cff92735bbef` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide
 
-⭐ 14 · 推送 2026-12-14 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 17 · 推送 2026-12-14 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向国际旅行者的 USDT 充值虚拟卡服务使用教程**
 

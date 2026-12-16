@@ -1,6 +1,6 @@
 # opensetlabs/openset-llm
 
-⭐ 2,987 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/opensetlabs/openset-llm) · 组织维护
+⭐ 3,056 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/opensetlabs/openset-llm) · 组织维护
 
 **在普通 CPU 上本地运行 LLM 的推理引擎，提供 OpenAI 兼容服务**
 

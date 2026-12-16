@@ -1,10 +1,10 @@
 # Sumanth077/Hands-On-AI-Engineering
 
-⭐ 4,232 · Python · 推送 2026-11-28 · [GitHub](https://github.com/Sumanth077/Hands-On-AI-Engineering) · [官网](https://aiengineering.beehiiv.com) · 个人维护
+⭐ 4,236 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Sumanth077/Hands-On-AI-Engineering) · [官网](https://aiengineering.beehiiv.com) · 个人维护
 
-**AI 工程实践项目合集：覆盖 Agent、RAG、OCR 等场景**
+**AI 工程实践项目合集：OCR/RAG/Agent 多模态示例集**
 
-MIT 许可的策展型仓库，收录多模态实践项目，按 AI Agents、OCR、Audio 等类别组织，每个项目附完整代码、安装说明与文档。项目使用 OpenAI、Anthropic、Google 与开源模型等多种提供方，部分项目支持 Ollama 本地运行。仓库接受 PR 贡献并定期更新，定位为学习、实验与构建真实 AI 应用的参考资料集合。
+按 MIT 许可收录的生产就绪 AI 项目合集，覆盖语言模型、多模态、OCR、RAG 与 AI Agent 等类别。每个项目附完整代码、安装说明与文档，模型供应商包括 OpenAI、Anthropic、Google 与开源模型。项目形态多样：多 Agent 协作（带记忆层、人工审批）、自然语言转 SQL、语音指令驱动 GitHub 操作、本地离线 RAG、收据与处方 OCR 等。维护方式为社区贡献，接受 PR。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ MIT 许可的策展型仓库，收录多模态实践项目，按 AI Agents、OCR
 
 ## 能力要点
 
-- 按类别组织的多个实践项目，附完整代码与安装说明
-- 项目覆盖语言模型、多模态、OCR、RAG 与 AI Agent
-- 使用多家模型提供方，部分项目可完全本地运行（Ollama + BGE 嵌入）
+- 收录 AI Agents、OCR、Audio 等多个类别的完整项目
+- 项目附完整代码、安装说明与文档，支持本地运行（Ollama）
+- 覆盖多家模型供应商：OpenAI、Anthropic、Google、DeepSeek、Mistral 等
+- 含 MCP 服务器集成与 browser-use 等自动化方案
 
 ## 适用场景
 
-- 我想找可动手实践的 Agent 或 RAG 项目来学习
-- 我想参考现成实现搭建 OCR 或文档问答应用
-- 我想找完全离线可运行的 AI 项目作为起点
+- 学习 RAG、多 Agent 工作流等 AI 工程实践并复用到业务
+- 查找可离线部署的文档问答与 OCR 项目参考
+- 用自然语言 Agent 实现自动化任务（订票、客服、代码审查）
 
 ## 场景标签
 
-`教程课程` `RAG` `OCR` · 领域:知识与检索
+`RAG` `多智能体` `OCR` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: A curated collection of practical, production-ready AI projects across multiple modalities, including language mode
 > L18: - **Learn by Doing**: Each project includes complete code, setup instructions, and documentation
-> L24: ## 🗂️ Project Categories
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `3a55acd60ff3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2602943e1b34` · [字段定义](../../DATASET.md)*

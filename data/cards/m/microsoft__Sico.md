@@ -1,6 +1,6 @@
 # microsoft/Sico
 
-⭐ 329 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/Sico) · 组织维护
+⭐ 330 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/Sico) · 组织维护
 
 **企业数字员工平台：构建、管理并与人协同演进 AI 劳动单元**
 

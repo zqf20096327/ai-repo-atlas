@@ -1,6 +1,6 @@
 # smclab/openk9
 
-⭐ 51 · Java · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/smclab/openk9) · [官网](https://www.openk9.io) · 组织维护
+⭐ 51 · Java · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/smclab/openk9) · [官网](https://www.openk9.io) · 组织维护
 
 **企业级认知搜索引擎：用机器学习富化非结构化数据供检索**
 

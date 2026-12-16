@@ -2,9 +2,9 @@
 
 ⭐ 1,497 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Ramakm/AI-Engineering) · [官网](https://growtechie.substack.com/) · 个人维护
 
-**AI 工程动手学习仓库：从数学到 RAG/OCR 的成套教程**
+**从零学习 AI 工程的 Jupyter notebook 教学仓库**
 
-以 Jupyter notebook 为主的 AI 工程学习资源库，按学习路径组织：数学基础、PyTorch 张量操作、从零构建神经网络（含 RMSNorm、Adam/Muon 优化器）、Transformer 注意力机制、FAISS RAG 流水线、OCR 服务，另含 LLM 微调（LoRA/QLoRA/Unsloth）、经典 ML、深度学习项目与 YouTube 转录 MCP 服务器等模块。RAG 项目支持接入 Atlas Cloud（默认 DeepSeek-V3）、MiniMax、OpenAI 或任意 OpenAI 兼容 API。通过 pip 安装依赖后用 Jupyter 逐目录学习。
+一组面向 AI 工程学习路径的 Jupyter notebook 集合，按数学基础、PyTorch、神经网络、Transformer、RAG、OCR 等章节组织，并附 LoRA/QLoRA 微调、经典 ML 实现、FastAPI/Streamlit 部署示例、YouTube 转录 MCP server 及书籍与面经资源。学习者按 Start_here 的顺序逐个运行 notebook；RAG 与 OCR 为独立子项目，各有自己的 requirements.txt。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从零实现神经网络与 decoder-only Transformer 的成套 notebook
-- FAISS RAG 流水线项目，LLM 提供方可插拔
-- OCR 服务项目含图像预处理与 Render 部署
-- 微调、经典 ML、EDA、MCP 服务器等附加模块
+- 从数学/PyTorch 到 Transformer/RAG 的分章节学习路径（Start_here/learning_path.md）
+- FAISS 向量库的端到端 RAG 管线 notebook，支持多种 OpenAI 兼容 LLM 后端
+- LoRA/QLoRA/Unsloth 微调与经典监督/无监督 ML 实现 notebook
+- OCR 子项目含预处理工具与 Render 部署
 
 ## 适用场景
 
-- 系统自学 AI 工程，从数学一路学到 LLM 系统
-- 动手复现 Transformer、RAG、OCR 等典型项目
-- 查阅 AI/ML 推荐书籍与 GenAI 参考资料
+- 我想从第一性原理系统学习神经网络与 LLM
+- 我需要可直接运行的 RAG/OCR 示例项目练手
+- 我在准备 AI 工程岗位面试（Interview Prep 清单）
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `RAG` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: A complete, hands-on guide to becoming an AI Engineer.
 > L12: This repository is designed to help you learn AI from first principles, build real neural networks, and understand 
-> L45: ### 5. Retrieval-Augmented Generation (RAG)
+> L13: You'll progress through math, PyTorch, deep learning, transformers, RAG, OCR, fine-tuning, and MCP — with clean, in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `aaa810e4d718` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b2044ce022de` · [字段定义](../../DATASET.md)*

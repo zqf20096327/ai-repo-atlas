@@ -1,6 +1,6 @@
 # timeance/Astrbot_plugin_bond
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/timeance/Astrbot_plugin_bond) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 AstrBot 群聊提供三维关系好感度与记忆管理**
 
@@ -11,7 +11,7 @@ Bond 是 AstrBot 的关系记忆插件，面向长期多人群聊。对每位成
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

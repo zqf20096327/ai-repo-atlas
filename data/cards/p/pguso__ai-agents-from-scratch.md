@@ -1,6 +1,6 @@
 # pguso/ai-agents-from-scratch
 
-⭐ 4,939 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pguso/ai-agents-from-scratch) · 个人维护
+⭐ 4,942 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pguso/ai-agents-from-scratch) · 个人维护
 
 **从零用本地 LLM 构建 AI agent 的分步教程（TypeScript）**
 

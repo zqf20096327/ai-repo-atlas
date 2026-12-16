@@ -1,6 +1,6 @@
 # sx4im/skillcheck
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sx4im/skillcheck) · [官网](https://skillcheck.page) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sx4im/skillcheck) · [官网](https://skillcheck.page) · 个人维护
 
 **给 agent 技能与提示词文件做盲测 A/B 评估的 CLI**
 

@@ -1,6 +1,6 @@
 # pxl-pshr/GlitchNodes
 
-⭐ 77 · Python · GPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/pxl-pshr/GlitchNodes) · 个人维护
+⭐ 78 · Python · GPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/pxl-pshr/GlitchNodes) · 个人维护
 
 **ComfyUI 图像故障艺术与复古效果节点集（16 个节点）**
 

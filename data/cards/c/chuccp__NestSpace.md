@@ -1,6 +1,6 @@
 # chuccp/NestSpace
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chuccp/NestSpace) · [官网](https://chuccp.github.io/NestSpace/) · 个人维护 · 中文 README
+⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chuccp/NestSpace) · [官网](https://chuccp.github.io/NestSpace/) · 个人维护 · 中文 README
 
 **Android 应用级虚拟空间：多开隔离+AI 助手+MCP 控制**
 

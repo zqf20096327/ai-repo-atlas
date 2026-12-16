@@ -1,6 +1,6 @@
 # elizaOS/eliza
 
-⭐ 19,984 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/elizaOS/eliza) · [官网](https://elizaresearch.ai/) · 组织维护
+⭐ 19,989 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/elizaOS/eliza) · [官网](https://elizaresearch.ai/) · 组织维护
 
 **给开发者的开源智能体操作系统与插件框架**
 

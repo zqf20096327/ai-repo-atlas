@@ -1,6 +1,6 @@
 # bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide
 
-⭐ 26 · 推送 2026-12-12 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 29 · 推送 2026-12-12 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向科研团队的 USDT 虚拟卡开卡充值操作指南**
 

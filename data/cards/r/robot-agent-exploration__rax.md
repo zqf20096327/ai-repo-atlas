@@ -1,6 +1,6 @@
 # robot-agent-exploration/rax
 
-⭐ 452 · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/robot-agent-exploration/rax) · [官网](https://robot-agent-exploration.com/) · 组织维护
+⭐ 454 · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/robot-agent-exploration/rax) · [官网](https://robot-agent-exploration.com/) · 组织维护
 
 **让编程 agent 驱动机器人并通过在线探索自我改进的开源框架**
 

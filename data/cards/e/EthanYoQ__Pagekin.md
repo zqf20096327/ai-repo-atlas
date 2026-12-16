@@ -1,10 +1,10 @@
 # EthanYoQ/Pagekin
 
-⭐ 3,326 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护 · 中文 README
+⭐ 3,348 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护 · 中文 README
 
-**长篇小说作者的本地优先 AI 写作桌面软件**
+**给小说作者用的本地优先 AI 长篇小说写作桌面软件**
 
-Electron 桌面应用（Windows/macOS/Linux 预览安装包），面向长篇小说与网文作者。核心机制为章节蓝图、按章取值的人物状态时间线、带到期章节的伏笔追踪，每章按需组装上下文而非整本书送入模型。流程为设定→架构→蓝图→正文，支持续写、审稿修稿、拆书仿写（导入 .txt/.md/.epub）与知识库检索。作品存本机 SQLite，模型由用户自行配置，GPL-3.0，安装包未签名。
+书童 Pagekin（原名 AI Novel Writer）是 GPL-3.0 开源的桌面写作软件，面向写长篇小说与网文的作者。核心机制是长篇状态管理：章节蓝图、按章取值的人物状态时间线、带到期章节的伏笔追踪，每章按需组装上下文而非依赖越来越长的对话。AI 起草、审稿、修稿均由作者逐段拍板，不直接覆盖原稿。作品存本机文件夹与 SQLite，支持导入旧稿续写，模型由用户自行配置（云端 API Key 或本机 Ollama）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron 桌面应用（Windows/macOS/Linux 预览安装包），面向长篇小
 
 ## 能力要点
 
-- 章节蓝图、人物时间线、伏笔到期提醒的长篇状态管理
-- 改稿逐段与原稿对比，由作者决定保留版本
-- 作品存本机文件夹与 SQLite，支持 WebDAV 备份
-- 支持 OpenAI 兼容、Responses、Gemini、Anthropic 协议及 Ollama 本地运行
+- 章节蓝图、人物状态时间线、带到期提醒的伏笔追踪
+- 支持 OpenAI 兼容/Responses、Gemini、Anthropic 协议及 Ollama 全本地运行
+- 作品存本机 SQLite，本地优先，可离线写（配本地检索时无需网络）
+- 导入 .txt/.md/.epub 旧稿从下一章接着写
 
 ## 适用场景
 
-- 连载长篇时追踪人物状态与跨章伏笔
-- 用本机 Ollama 模型离线写作
-- 导入写好的小说从下一章接着写
+- 连载长篇网文，管理人物状态与跨章伏笔
+- 导入已有小说原稿，让 AI 辅助接着写
+- 用本机 Ollama 离线写作，不把稿件交给云端
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Electron 桌面应用（Windows/macOS/Linux 预览安装包），面向长篇小
 ## 证据(README 行号)
 
 > L7: **作者主导的开源 AI 长篇写作软件：你主笔，书童打下手。**
-> L25: - **每一步由你拍板。** AI 起草，改稿逐段和原稿对比，你决定留哪一版，AI 不会直接覆盖你的文字。
 > L32: - **开源的长篇状态管理：** 章节蓝图、按章回溯的人物状态和关系、带到期章节的伏笔线索，每章按需组装上下文，不靠一段越来越长的对话。
+> L33: - **本地优先，模型自选：** 作品存在本机的作品文件夹和 SQLite 数据库，支持 OpenAI 兼容、OpenAI Responses、Gemini、Anthropic 协议，可以用 Ollama 全本地运行。GPL-3.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `3dfba66175c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4dd2ca56a427` · [字段定义](../../DATASET.md)*

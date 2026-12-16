@@ -1,6 +1,6 @@
 # Nhqvu2005/AntibridgeTelegram
 
-⭐ 19 · JavaScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Nhqvu2005/AntibridgeTelegram) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Nhqvu2005/AntibridgeTelegram) · 个人维护 · 中文 README
 
 **通过 Telegram 远程控制 Antigravity IDE 内 AI Agent 的工具**
 

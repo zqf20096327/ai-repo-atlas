@@ -1,6 +1,6 @@
 # ridloabelian/waflare
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ridloabelian/waflare) · [官网](https://ridlo.id/waflare) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ridloabelian/waflare) · [官网](https://ridlo.id/waflare) · 个人维护
 
 **WhatsApp 业务运营的 Cloudflare Workers 一体化平台**
 

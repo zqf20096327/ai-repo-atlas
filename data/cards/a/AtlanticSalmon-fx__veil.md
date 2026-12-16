@@ -1,6 +1,6 @@
 # AtlanticSalmon-fx/veil
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/AtlanticSalmon-fx/veil) · [官网](https://veil-demo.akndink.workers.dev) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/AtlanticSalmon-fx/veil) · [官网](https://veil-demo.akndink.workers.dev) · 个人维护 · 中文 README
 
 **自托管端到端加密团队聊天，群里可 @AI 并确认外发内容**
 

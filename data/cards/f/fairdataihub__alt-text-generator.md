@@ -1,6 +1,6 @@
 # fairdataihub/alt-text-generator
 
-⭐ 38 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fairdataihub/alt-text-generator) · [官网](https://alt.fairdataihub.org) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fairdataihub/alt-text-generator) · [官网](https://alt.fairdataihub.org) · 组织维护
 
 **Flask REST 服务：为图片 URL 生成无障碍替代文本**
 

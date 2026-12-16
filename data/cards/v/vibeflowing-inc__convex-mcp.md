@@ -1,6 +1,6 @@
 # vibeflowing-inc/convex-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/vibeflowing-inc/convex-mcp) · [官网](https://vibeflow.ai/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/vibeflowing-inc/convex-mcp) · [官网](https://vibeflow.ai/) · 组织维护
 
 **把 Convex 后端函数封装为无状态 MCP 服务器的适配器**
 

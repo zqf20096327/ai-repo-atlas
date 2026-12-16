@@ -1,6 +1,6 @@
 # sanic732/P2P
 
-⭐ 32 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/sanic732/P2P) · [官网](https://sanic732.github.io/P2P/) · 个人维护
+⭐ 33 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/sanic732/P2P) · [官网](https://sanic732.github.io/P2P/) · 个人维护
 
 **为用户把自然语言任务改写成目标模型专用提示词的 Claude 插件**
 

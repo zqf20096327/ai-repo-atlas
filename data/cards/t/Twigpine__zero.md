@@ -1,16 +1,16 @@
 # Twigpine/zero
 
-⭐ 1,793 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
+⭐ 1,793 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
 
-**本地终端 AI 编码代理：自选模型与权限策略**
+**本地终端里的可自托管 AI 编码代理 CLI**
 
-面向本地终端的编码代理 CLI，可检查仓库、编辑文件、运行命令、使用浏览器/终端助手，并保存可搜索、可恢复的本地会话。用户自选模型与提供商（OpenAI、Anthropic、Gemini、Ollama、LM Studio 等及任意 OpenAI/Anthropic 兼容端点），文件写入、shell 命令、网络访问均经权限与沙箱策略管控；支持 TUI 交互模式与可脚本化的 `zero exec` 无头模式（文本/JSON/stream-JSON I/O、隔离 worktree、CI 退出码），并可扩展 MCP 服务器、技能、插件、hooks 与子代理。以 npm 包、安装脚本或 Go 源码构建分发。
+Zero 是运行在本地终端的 AI 编码代理，提供交互式 TUI 与可脚本化的 `zero exec` 两种形态，可检查仓库、编辑文件、执行命令、调用浏览器/终端辅助工具。用户自选模型供应商并按权限级别控制代理行为：文件写入、shell 命令、网络访问均经过权限门控与沙箱策略，会话保存在本地磁盘可搜索、可恢复。通过 npm 包装包、安装脚本或 Go 源码构建分发，支持 MCP、技能、插件、钩子与子代理扩展，Linux 原生沙箱依赖 Bubblewrap。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多提供商接入：25+ 提供商及任意 OpenAI/Anthropic 兼容端点，含 Ollama/LM Studio 本地模型
-- 权限与沙箱策略：写入范围、shell、网络访问受控，Linux 沙箱基于 Bubblewrap
-- TUI 与无头 exec 双模式，支持 stream-JSON 协议与 CI 集成
-- 本地会话存储于磁盘，可搜索、恢复、fork，不上传遥测
+- 支持 OpenAI/Anthropic/OpenAI-兼容端点等 25+ 供应商接入，含 Ollama、LM Studio 本地模型检测
+- 权限与沙箱策略：写入限工作区、命令与网络访问需授权、密钥脱敏
+- headless `zero exec` 支持 text/JSON/stream-JSON I/O、隔离 worktree 与退出码，可用于 CI
+- 本地持久会话：可搜索、可恢复、可 fork，不作为遥测上传
 
 ## 适用场景
 
-- 在终端里让 AI 代理修复失败的测试或重构代码
-- 在 CI 中以 stream-JSON 方式脚本化运行编码任务
-- 用本地模型（Ollama/LM Studio）在离线环境运行编码代理
-- 通过 MCP 服务器、skills 和 hooks 扩展代理工具集
+- 在终端中让 AI 代理修复失败的测试或重构代码
+- 在 CI 中以 stream-JSON 协议脚本化调用编码代理
+- 用本地 Ollama/LM Studio 模型运行编码代理
+- 对代理的文件写入与命令执行做细粒度权限管控
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L17: Zero is an AI coding agent for your local terminal. It can inspect a repository,
 > L80: - **Use the model you want.** Bring OpenAI, Anthropic, Gemini, Groq, OpenRouter,
+> L83: - **Stay in control.** File writes, shell commands, network access, and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `e87c23c6d300` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9a74972786da` · [字段定义](../../DATASET.md)*

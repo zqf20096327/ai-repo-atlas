@@ -1,6 +1,6 @@
 # soba-labs/langchain-agent-skills
 
-⭐ 107 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/soba-labs/langchain-agent-skills) · [官网](https://sobalabs.ai/blog/langchain-agent-skills/) · 组织维护
+⭐ 108 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/soba-labs/langchain-agent-skills) · [官网](https://sobalabs.ai/blog/langchain-agent-skills/) · 组织维护
 
 **面向 AI 编程助手的 LangChain/LangGraph 技能包集合（9+1 个）**
 

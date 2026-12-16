@@ -1,6 +1,6 @@
 # hec-ovi/text-to-3D-skill
 
-⭐ 51 · C++ · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/hec-ovi/text-to-3D-skill) · 个人维护
+⭐ 52 · C++ · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/hec-ovi/text-to-3D-skill) · 个人维护
 
 **AMD 核显上本地文生带贴图 GLB 并自动绑骨的 agent 技能**
 

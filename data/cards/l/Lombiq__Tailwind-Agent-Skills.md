@@ -1,6 +1,6 @@
 # Lombiq/Tailwind-Agent-Skills
 
-⭐ 77 · Python · BSD-3-Clause · 推送 2026-04-09 · [GitHub](https://github.com/Lombiq/Tailwind-Agent-Skills) · 组织维护
+⭐ 78 · Python · BSD-3-Clause · 推送 2026-04-09 · [GitHub](https://github.com/Lombiq/Tailwind-Agent-Skills) · 组织维护
 
 **Tailwind CSS v4 的 agent 技能包：本地文档快照与索引**
 

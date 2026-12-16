@@ -1,6 +1,6 @@
 # divagr18/memlayer
 
-⭐ 309 · Python · MIT · 推送 2026-02-02 · [GitHub](https://github.com/divagr18/memlayer) · [官网](https://divagr18.github.io/memlayer/) · 个人维护
+⭐ 308 · Python · MIT · 推送 2026-02-02 · [GitHub](https://github.com/divagr18/memlayer) · [官网](https://divagr18.github.io/memlayer/) · 个人维护
 
 **为 LLM 添加持久记忆层的 Python 库，3 行代码接入**
 

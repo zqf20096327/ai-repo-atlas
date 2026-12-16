@@ -1,6 +1,6 @@
 # harrytted/ai-agent-interview-playbook
 
-⭐ 34 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/harrytted/ai-agent-interview-playbook) · [官网](https://harrytted.github.io/ai-agent-interview-playbook/) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/harrytted/ai-agent-interview-playbook) · [官网](https://harrytted.github.io/ai-agent-interview-playbook/) · 个人维护 · 中文 README
 
 **中文 AI Agent 工程学习与面试手册（10+19 章，110 题详解）**
 

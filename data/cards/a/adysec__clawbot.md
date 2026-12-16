@@ -1,6 +1,6 @@
 # adysec/clawbot
 
-⭐ 27 · Rust · 推送 2026-06-11 · [GitHub](https://github.com/adysec/clawbot) · [官网](https://wechat.adysec.com) · 个人维护 · 中文 README
+⭐ 28 · Rust · 推送 2026-06-11 · [GitHub](https://github.com/adysec/clawbot) · [官网](https://wechat.adysec.com) · 个人维护 · 中文 README
 
 **iLink bot 管理工具，提供 CLI 与 Web 面板**
 

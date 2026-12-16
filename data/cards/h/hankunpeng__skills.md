@@ -1,6 +1,6 @@
 # hankunpeng/skills
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hankunpeng/skills) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hankunpeng/skills) · 个人维护 · 中文 README
 
 **个人维护的 AI agent 技能合集：11 个效率技能，npx 按需安装**
 

@@ -1,6 +1,6 @@
 # xiaobao130/BHKJ
 
-⭐ 6 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/xiaobao130/BHKJ) · [官网](https://bhwlkj.bond) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：聚合免费 AI 模型额度池的 OpenAI 兼容网关**
 

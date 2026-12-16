@@ -1,6 +1,6 @@
 # openhusky-ai/openhusky
 
-⭐ 4 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/openhusky-ai/openhusky) · [官网](https://openhusky.dev) · 组织维护 · 中文 README
+⭐ 4 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/openhusky-ai/openhusky) · [官网](https://openhusky.dev) · 组织维护 · 中文 README
 
 **Java 高并发应用的嵌入式 Agent 运行时框架**
 

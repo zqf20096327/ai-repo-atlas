@@ -1,6 +1,6 @@
 # beelzebub-labs/beelzebub
 
-⭐ 2,299 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/beelzebub-labs/beelzebub) · [官网](https://docs.beelzebub.ai) · 组织维护 · 中文 README
+⭐ 2,302 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/beelzebub-labs/beelzebub) · [官网](https://docs.beelzebub.ai) · 组织维护 · 中文 README
 
 **给安全团队提供可配置欺骗诱饵框架，可用 LLM 生成诱饵响应**
 

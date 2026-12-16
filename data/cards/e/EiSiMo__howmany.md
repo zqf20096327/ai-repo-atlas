@@ -1,6 +1,6 @@
 # EiSiMo/howmany
 
-⭐ 27 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/EiSiMo/howmany) · [官网](https://play.google.com/store/apps/details?id=run.moritz.howmany) · 个人维护
+⭐ 28 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/EiSiMo/howmany) · [官网](https://play.google.com/store/apps/details?id=run.moritz.howmany) · 个人维护
 
 **离线照片物体计数的 Android 应用：框选一个即可数同类**
 

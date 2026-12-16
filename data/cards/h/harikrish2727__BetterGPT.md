@@ -1,6 +1,6 @@
 # harikrish2727/BetterGPT
 
-⭐ 13 · Python · 推送 2026-07-29 · [GitHub](https://github.com/harikrish2727/BetterGPT) · 个人维护
+⭐ 13 · Python · 推送 2026-12-15 · [GitHub](https://github.com/harikrish2727/BetterGPT) · 个人维护
 
 **从零用 PyTorch 训练 decoder-only 语言模型的个人工程（152M）**
 

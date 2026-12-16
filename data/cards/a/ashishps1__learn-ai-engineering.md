@@ -1,6 +1,6 @@
 # ashishps1/learn-ai-engineering
 
-⭐ 6,285 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ashishps1/learn-ai-engineering) · 个人维护
+⭐ 6,287 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ashishps1/learn-ai-engineering) · 个人维护
 
 **AI 工程学习资源免费清单：从数学基础到 Agent/MCP**
 

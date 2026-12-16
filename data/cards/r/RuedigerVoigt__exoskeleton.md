@@ -1,6 +1,6 @@
 # RuedigerVoigt/exoskeleton
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/RuedigerVoigt/exoskeleton) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/RuedigerVoigt/exoskeleton) · 个人维护
 
 **面向科研批量下载的 Python 爬虫框架，MariaDB 管队列**
 

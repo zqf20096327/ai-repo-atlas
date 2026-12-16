@@ -1,6 +1,6 @@
 # Kohaku-Lab/KohakuTerrarium
 
-⭐ 562 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
+⭐ 562 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
 **Python 多智能体框架：构建、运行、组合独立 agent 与团队**
 

@@ -1,6 +1,6 @@
 # diodiogod/TTS-Audio-Suite
 
-⭐ 1,304 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
+⭐ 1,303 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
 
 **ComfyUI 多引擎本地 TTS/语音转换节点套件**
 

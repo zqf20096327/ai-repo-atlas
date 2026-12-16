@@ -1,6 +1,6 @@
 # SAP-samples/codejam-code-based-agents
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SAP-samples/codejam-code-based-agents) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/SAP-samples/codejam-code-based-agents) · 组织维护
 
 **SAP BTP 上的代码式 AI Agent 开发 CodeJam 教程材料**
 

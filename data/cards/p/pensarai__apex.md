@@ -1,6 +1,6 @@
 # pensarai/apex
 
-⭐ 345 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/pensarai/apex) · [官网](https://pensar.dev) · 组织维护
+⭐ 346 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pensarai/apex) · [官网](https://pensar.dev) · 组织维护
 
 **在终端运行自主 agent 进行渗透测试的开发者工具**
 

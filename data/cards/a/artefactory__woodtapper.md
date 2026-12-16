@@ -1,6 +1,6 @@
 # artefactory/woodtapper
 
-⭐ 48 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/artefactory/woodtapper) · [官网](https://artefactory.github.io/woodtapper/) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/artefactory/woodtapper) · [官网](https://artefactory.github.io/woodtapper/) · 组织维护
 
 **面向科研用户的可解释树集成 Python 工具箱**
 

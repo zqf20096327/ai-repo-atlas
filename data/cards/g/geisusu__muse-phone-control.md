@@ -1,6 +1,6 @@
 # geisusu/muse-phone-control
 
-⭐ 11 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/geisusu/muse-phone-control) · 个人维护 · 中文 README
+⭐ 15 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/geisusu/muse-phone-control) · 个人维护 · 中文 README
 
 **让 Muse agent 经隧道操控用户自有手机/电脑的 Skill+安装器**
 

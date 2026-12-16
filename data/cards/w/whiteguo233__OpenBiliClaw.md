@@ -1,10 +1,10 @@
 # whiteguo233/OpenBiliClaw
 
-⭐ 3,931 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
+⭐ 3,935 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
 
-**本地运行的跨平台内容推荐 Personal Agent：替用户全网找内容**
+**跑在本机的跨 14 平台个性化内容推荐 Personal Agent**
 
-开源的 Personal Agent，本机常驻后端配合浏览器插件运行，从浏览、反馈与对话中构建五层兴趣画像，再到 B 站、小红书、抖音、YouTube 等 14 个内置平台及自定义网站/RSS 检索内容，每条推荐附理由。画像、历史与候选池默认存于本地 SQLite，无自有云端账号体系。安装路径包括桌面安装包（macOS dmg/Windows exe）、Shell/PowerShell 脚本、Docker Compose 及 AI 编程助手代部署；插件支持 Chrome/Edge/Firefox/Safari 构建，另有独立仓库的 Flutter 移动客户端与 DeepSeek Harness 插件。
+开源的本地优先内容推荐 Agent：后端（Python 3.11+）在本机运行，配合浏览器插件采集 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台及自定义网站/RSS 的浏览信号，生成五层用户画像（含 MBTI 推断），跨平台混排推荐并附推荐理由；支持兴趣探针主动探索。数据存于本地 SQLite，无自有服务器。入口含桌面/移动 Web、浏览器插件、Flutter App 与 DeepSeek Harness 插件；预置硅基流动免费模型，也可接入自有 API Key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 14 个内置平台与自定义网站/RSS 跨平台混排推荐
-- 五层灵魂画像（事件→偏好→觉察→洞察→灵魂）与兴趣探针
-- 本地 SQLite 存储画像/历史/候选池，数据默认不出本机
-- 内置硅基流动免费模型（Qwen3-8B 等），也可接自有 API Key 或本地 Ollama
+- 14 个内置平台 + 聊天一句话订阅任意网站/RSS
+- 五层画像（事件→偏好→觉察→洞察→灵魂）+ MBTI/认知风格推断
+- 画像、历史与候选池默认存本机 SQLite，无云端账号体系
+- 桌面安装包（macOS/Windows）、Docker Compose（含 Ollama sidecar）与脚本部署多途径
 
 ## 适用场景
 
-- 替代单平台推荐流，跨 14 个平台混合获取内容
-- 在本地积累个人兴趣画像并随时查看和纠正
-- 通过聊天一句话订阅任意网站或 RSS 定时抓取
-- 把推荐接入 OpenClaw / DeepSeek Harness 等 Agent 宿主联动
+- 跨平台聚合内容推荐，不用逐个刷 App
+- 想要画像可见、可纠正的本地优先推荐
+- 通过 OpenClaw/DSH 等 Agent 宿主读取推荐和画像
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **你的全网内容推荐 Personal Agent——跑在你自己的电脑上，持续理解你，替你找值得看的内容**
 > L28: 平台的推荐替平台工作，OpenBiliClaw 替你工作。它是一个开源、专做全网内容推荐的 **Personal Agent**，跑在你自己的电脑上，只为你一个人工作：从你的浏览、反馈和对话里持续理解你，把这份理解写成你看得懂、也
-> L175: 不需要。项目内置硅基流动提供的免费模型和向量服务，装好就能用；也可以换成你自己的 OpenAI、Claude、Gemini、DeepSeek 或本地 Ollama。项目本身 MIT 开源、免费。
+> L148: - 🔒 **100% 本地，100% 你的**：行为、画像、候选池与对话历史留在本地 SQLite；可直接使用预置免费模型、切换自有 API Key，或实验性复用本机 Codex CLI OAuth。没有云端账号体系，你怎么调教
+> L212: - 🆓 **预置免费模型 & 本地向量** — 开箱内置硅基流动免费 LLM（Qwen3-8B / Qwen3.5-4B）与云端 BGE-M3，也支持 Ollama 本地 `bge-m3` 或任意 OpenAI / Anthro
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `12d5847604e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5bbc0591e8dd` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ArgusLabs-ai/ARGUS
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
+⭐ 39 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
 
 **捕获 AI agent 流水线静默失败的调试与监控 CLI**
 

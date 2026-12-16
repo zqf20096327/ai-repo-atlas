@@ -1,10 +1,10 @@
 # microsoft/apm
 
-⭐ 4,575 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
+⭐ 4,582 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
-**为 AI agent 供应链做依赖管理的包管理器**
+**为编码 Agent 的技能/插件/MCP 依赖提供清单、锁文件与策略管理**
 
-APM 将 coding agent 加载的 skills、prompts、plugins、hooks 与 MCP 服务器当作依赖管理：一份 apm.yml 声明，apm install 按各 harness 的原生格式写入并生成含 commit 与 SHA-256 哈希的 lockfile，实现可移植、可复现与可审计（漂移检测、内容扫描、审批机制），并支持组织级策略管控与 CI 集成。面向在企业多仓库、多 harness 环境中规模化运行 coding agent 的团队。无账号与注册中心，包直接来自 git。
+面向 agent 供应链的依赖管理 CLI：用户在 apm.yml 中声明 skills、prompts、agents、hooks、plugins 与 MCP servers，apm install 按 Claude Code、GitHub Copilot、Cursor、Codex 等各 harness 自身的格式写入文件，并在 apm.lock.yaml 记录 commit 与 SHA-256 哈希以实现可复现安装与漂移检测；apm-policy.yml 支持组织级来源与可执行文件的审批策略。包直接来自 git，无中心 registry。提供 Homebrew、安装脚本、pip、WinGet、Scoop 等多种安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ APM 将 coding agent 加载的 skills、prompts、plugins、hooks 与 MCP 服务
 
 ## 能力要点
 
-- 一个 manifest 写入 Copilot、Claude Code、Cursor、Codex 等多种 harness 的原生格式
-- lockfile 固定 commit 并记录每文件 SHA-256，不匹配即拒绝
-- apm audit 支持漂移检测与 CI PR 检查，含隐藏 Unicode 指令扫描
-- 组织级 apm-policy.yml 管控允许的来源、MCP 服务器与可执行文件
+- 一份 manifest 写入所有目标 harness 的自有格式（含各自 MCP 配置文件）
+- 锁文件记录 commit 与逐文件 SHA-256，哈希不匹配即拒绝
+- apm audit 可作 CI PR 检查，apm approve 审批 hooks 与 MCP servers
+- 组织策略文件 apm-policy.yml 支持 warn/block 两种模式分阶段推行
 
 ## 适用场景
 
-- 团队统一管理各仓库中 agent 加载的 skills 与 MCP 服务器
-- 在 CI 中校验 agent 依赖未被漂移或篡改
-- 企业发布内部 marketplace 供各仓库按名安装合规插件
+- 团队在多仓库间统一分发经审批的技能、插件与 MCP servers
+- 保证新成员克隆仓库或 CI 环境中得到与本地一致的 agent 配置
+- 在 PR 中检查 agent 依赖的漂移与来源合规
 
 ## 场景标签
 
- · 领域:开发工具/Agent 基础设施
+ · 领域:开发者工具/依赖管理
 
 ## 证据(README 行号)
 
 > L3: **An open-source, community-driven dependency manager for the agent supply chain.**
 > L18: **APM treats them as dependencies.** Declare them once in `apm.yml`. `apm install` writes each one in every harness
+> L86: Teams that run coding agents at scale end up building the same thing: a central team publishes approved skills, plu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5da9fb737a75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `d56371e44ea1` · [字段定义](../../DATASET.md)*

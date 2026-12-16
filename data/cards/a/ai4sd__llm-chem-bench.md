@@ -1,6 +1,6 @@
 # ai4sd/llm-chem-bench
 
-⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ai4sd/llm-chem-bench) · [官网](https://arxiv.org/abs/2612.15588) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ai4sd/llm-chem-bench) · [官网](https://arxiv.org/abs/2612.15588) · 组织维护
 
 **化学发现循环的语言模型：训练、评估与数据集复现代码**
 

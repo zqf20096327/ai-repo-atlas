@@ -1,6 +1,6 @@
 # jainerchocue/modelo_ml_calidad_agua
 
-⭐ 3 · Python · 推送 2026-11-01 · [GitHub](https://github.com/jainerchocue/modelo_ml_calidad_agua) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向水质参数估计的机器学习预测项目（开发中）**
 

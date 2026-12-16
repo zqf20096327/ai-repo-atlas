@@ -1,6 +1,6 @@
 # NVIDIA/xr-ai
 
-⭐ 111 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/xr-ai) · [官网](https://nvidia.github.io/xr-ai/) · 组织维护
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/xr-ai) · [官网](https://nvidia.github.io/xr-ai/) · 组织维护
 
 **NVIDIA 开源 XR 实时多模态对话 AI 基础框架**
 

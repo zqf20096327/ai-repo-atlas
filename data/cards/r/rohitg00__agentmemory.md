@@ -1,6 +1,6 @@
 # rohitg00/agentmemory
 
-⭐ 30,933 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
+⭐ 30,952 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
 
 **为 AI 编码 agent 提供跨工具本地持久化记忆的 MCP 服务器**
 

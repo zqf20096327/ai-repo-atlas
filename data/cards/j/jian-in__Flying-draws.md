@@ -1,6 +1,6 @@
 # jian-in/Flying-draws
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jian-in/Flying-draws) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jian-in/Flying-draws) · 个人维护 · 中文 README
 
 **给开发者用画布圈选批注驱动 Agent 改代码的本地桌面工作台**
 

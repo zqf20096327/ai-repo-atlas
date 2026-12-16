@@ -1,6 +1,6 @@
 # hardisgroupcom/sfdx-hardis
 
-⭐ 448 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
+⭐ 448 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
 
 **Salesforce DevOps 工具箱：CI/CD、备份监控与 AI 文档生成**
 

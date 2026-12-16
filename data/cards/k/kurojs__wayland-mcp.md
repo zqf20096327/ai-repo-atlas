@@ -1,6 +1,6 @@
 # kurojs/wayland-mcp
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/kurojs/wayland-mcp) · [官网](https://pypi.org/project/wayland-mcp-kurojs/) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/kurojs/wayland-mcp) · [官网](https://pypi.org/project/wayland-mcp-kurojs/) · 个人维护
 
 **Wayland 桌面自动化 MCP 服务器：截屏 VLM 分析与键鼠控制**
 

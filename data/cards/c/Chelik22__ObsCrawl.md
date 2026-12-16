@@ -1,6 +1,6 @@
 # Chelik22/ObsCrawl
 
-⭐ 7 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Chelik22/ObsCrawl) · [官网](https://crates.io/crates/obscrawl) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Chelik22/ObsCrawl) · [官网](https://crates.io/crates/obscrawl) · 个人维护
 
 **无 Chromium 的本地爬虫：把网站转为干净的 Markdown 供 LLM 使用**
 

@@ -1,6 +1,6 @@
 # taoq-ai/ziran
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/taoq-ai/ziran) · [官网](https://taoq-ai.github.io/ziran/) · 组织维护
 
 **AI agent 安全测试工具：图式工具链漏洞发现与多阶段攻击验证**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

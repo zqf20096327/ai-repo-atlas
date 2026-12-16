@@ -1,10 +1,10 @@
 # huggingface/huggingface.js
 
-⭐ 2,644 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
+⭐ 2,644 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
 
-**面向 JS 开发者接入 Hugging Face API 的库集合**
+**JS/TS 开发者接入 Hugging Face API 的官方库集合**
 
-一组与 Hugging Face API 交互的 JavaScript/TypeScript 库集合，含 TS 类型：@huggingface/hub 管理仓库与文件上传下载，@huggingface/inference 调用 Inference Providers 或专用 Inference Endpoints 访问 100,000+ 模型，另含 MCP 客户端、GGUF/DDUF 解析器、LeRobot 数据集解析、OpenUSD Web 查看器、Jinja 模板引擎与 tiny-agents 工具调用 Agent 库。通过 NPM 或 CDN 安装，运行于现代浏览器、Node.js >= 18、Bun 或 Deno。
+一套与 Hugging Face API 交互的 JavaScript 库集合，含 TypeScript 类型。覆盖 Hub 仓库管理（创建/删除/上传/下载文件）、推理调用（Inference Providers 或专属 Inference Endpoints，可调用 100,000+ 模型）、MCP 客户端与小型 Agent 库、GGUF/DDUF/LeRobot 数据集解析器、Web 版 OpenUSD 查看器等 12 个包。运行于现代浏览器或 Node.js >= 18 / Bun / Deno，无 polyfill 依赖。通过 NPM 或 CDN 引入，需在账户设置中获取 HF access token。
 
 ## 筛选速览
 
@@ -16,24 +16,25 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- @huggingface/inference 调用 serverless Inference Providers 或 Inference Endpoints 访问 100,000+ 模型
-- @huggingface/hub 创建/删除仓库、提交与下载文件
-- @huggingface/mcp-client 提供 MCP 客户端与小型 Agent 库
-- 无需 polyfill，支持现代浏览器/Node.js>=18/Bun/Deno
+- @huggingface/inference 调用 Inference Providers 或专属端点上的 100,000+ 模型
+- @huggingface/hub 创建/删除仓库并提交、下载文件
+- @huggingface/mcp-client 提供 MCP 客户端与基于 InferenceClient 的小型 Agent 库
+- 支持现代浏览器、Node.js >= 18、Bun、Deno，无 polyfill 依赖
 
 ## 适用场景
 
-- 在 JS/TS 项目中调用 Hugging Face 托管的模型推理服务
-- 通过代码管理 Hugging Face Hub 上的模型仓库与文件
-- 在浏览器或 Deno/Bun 环境中接入 Hugging Face API
+- 在 JS/TS 应用中调用 Hugging Face 上的模型推理服务
+- 用代码管理 Hugging Face Hub 上的模型与数据集仓库
+- 在 Node/Bun/Deno 项目中构建使用工具的 AI Agent
+- 解析远程托管的 GGUF 模型文件与 LeRobot 机器人数据集
 
 ## 场景标签
 
- · 领域:机器学习基础设施/SDK
+ · 领域:AI 生态/开发工具库
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d64015b8b60c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `98ed07f79194` · [字段定义](../../DATASET.md)*

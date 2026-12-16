@@ -1,6 +1,6 @@
 # talirezun/the-curator
 
-⭐ 108 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
+⭐ 108 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
 **把文档沉淀为可拥有的 markdown 知识库并供 agent 跨会话读取**
 

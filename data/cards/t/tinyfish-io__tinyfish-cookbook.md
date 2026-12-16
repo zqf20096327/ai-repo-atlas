@@ -1,16 +1,16 @@
 # tinyfish-io/tinyfish-cookbook
 
-⭐ 2,364 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tinyfish-io/tinyfish-cookbook) · [官网](https://tinyfish.ai) · 组织维护
+⭐ 2,365 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tinyfish-io/tinyfish-cookbook) · [官网](https://tinyfish.ai) · 组织维护
 
-**基于 TinyFish web agent 的示例应用与配方集**
+**为开发者提供基于 TinyFish web agent 的示例应用与配方集**
 
-TinyFish（面向 AI agent 的网页访问层）官方示例仓库，收录围绕其四个端点（Search、Fetch、Agent、Browser）构建的配方、演示与自动化项目，按购物、旅行、市场研究、教育、开发工具等类别组织，另含 n8n 工作流、MCP Server 配置、CLI、SDK（Python/TypeScript）与可安装的 agent skill。使用前需在 agent.tinyfish.ai 注册获取 API key，Search 与 Fetch 端点免费。仓库代码以社区贡献形式按 'AS IS' 提供。
+TinyFish（面向 AI agent 的 web 接入层）官方示例仓库：收录 REST API、MCP Server、CLI、SDK（Python/TypeScript）、Agent Skill 等接入方式说明，以及按购物、旅行、市场研究、教育、开发工具等领域分类的数十个独立示例项目，另含 n8n 工作流 JSON 与 hackathon/bounty 获奖作品集。使用需在 agent.tinyfish.ai 注册获取 API key；Search 与 Fetch 端点免费，Agent 与 Browser 端点按量计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ TinyFish（面向 AI agent 的网页访问层）官方示例仓库，收录围�
 
 ## 能力要点
 
-- 提供四个端点的分层能力：Search/Fetch 免费，Agent/Browser 按量计费
-- REST API、MCP Server、CLI、Python/TypeScript SDK、agent skill 多种接入方式
-- 数十个按领域分类的独立示例项目，多数附在线演示
-- 含 n8n 预构建工作流与 bounty/hackathon 获奖作品集
+- 四个分层端点：Search（结构化搜索）、Fetch（URL 转干净 markdown）、Agent（自然语言多步浏览器流程）、Browser（托管云浏览器）
+- REST API、MCP Server、CLI、Python/TypeScript SDK、Agent Skill 多种接入方式
+- 按领域分类的数十个独立示例项目与 n8n 工作流
+- Search 与 Fetch 端点免费，含代理轮换与隐身配置
 
 ## 适用场景
 
-- 给没有 API 的网站构建结构化数据采集流程
-- 学习如何把网页搜索/抓取/浏览器自动化接入自己的 agent
-- 参考社区配方搭建比价、行情追踪类应用
+- 为无法提供 API 的网站构建 agent 数据采集流程
+- 参考示例项目学习 web agent 应用的搭建方式
+- 通过 MCP Server 在 Claude Code、Cursor 等客户端中使用 web 搜索与抓取
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` `网页抓取` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L22: Welcome to the **TinyFish Cookbook!** A growing collection of recipes, demos, and automations built on TinyFish — t
-> L30: |Endpoint|What it does|Best for|Speed|Pricing|
-> L122: Each folder is a standalone project. Categorized below by what they do, not what's under the hood.
+> L34: |**Agent**|Provide a URL and a natural-language goal. The agent navigates, acts, and returns clean JSON.|Multi-step
+> L110: pip install tinyfish              # Python
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `f74a2aad2abe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `15eddf3e70cc` · [字段定义](../../DATASET.md)*

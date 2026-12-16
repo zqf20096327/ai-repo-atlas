@@ -1,6 +1,6 @@
 # leaderiop/SpecForge
 
-⭐ 50 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/leaderiop/SpecForge) · 个人维护
+⭐ 51 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/leaderiop/SpecForge) · 个人维护
 
 **面向 AI agent 的规则编译器：把团队规则变成可强制执行的检查**
 

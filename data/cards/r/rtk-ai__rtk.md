@@ -1,10 +1,10 @@
 # rtk-ai/rtk
 
-⭐ 89,932 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rtk-ai/rtk) · [官网](https://www.rtk-ai.app) · 组织维护 · 中文 README
+⭐ 90,033 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rtk-ai/rtk) · [官网](https://www.rtk-ai.app) · 组织维护
 
-**给 AI 编码代理压缩命令输出的 CLI，降低 token 消耗**
+**为 AI 编码代理压缩命令输出以降低 token 消耗的 CLI 代理**
 
-以 Rust 单二进制提供的 CLI 代理，注册为 agent 的 hook 后拦截并压缩 shell 命令输出（测试、diff、日志、构建等 100+ 命令），使 agent 读取的输出减少最多 90%；`rtk gain` 在本地统计节省量。可选 pipeline 文件可进一步压缩全部工具输出、把大文件读取路由到更便宜的模型、经可选 proxy 清理 provider API 流量。面向使用 AI 编码工具的开发者，官方支持 18 种 agent 工具；另有面向企业的 RTK Pro 商业版（网关、成本控制、审计等）。
+用 Rust 编写的命令行代理，通过 hook 接入 AI 编码工具，拦截并压缩命令输出（测试、diff、日志、构建），使代理读取的输出减少 60-90%，覆盖 Git、Cargo、npm、pytest、Docker 等 100+ 命令，每条命令耗时低于 25ms。提供 rtk gain 统计节省量、rtk bypass 获取未过滤输出、可选 pipeline 文件扩展到大文件读取与 API 流量清理、可选 rtk-proxy 守护进程处理 provider API 流量。单二进制、无依赖，支持 18 个编码工具的 hook/plugin/rules 安装；另有面向企业的 RTK Pro 商业控制层与 BUSL-1.1 许可的独立代理组件。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 压缩 100+ 常用开发命令输出，每命令开销低于 25ms，无需配置
-- rtk gain 本地统计节省量与历史图表
-- pipeline 文件机制：共享安装、大文件路由到指定更便宜模型
-- 支持 18 种 AI 编码工具，通过 hook/plugin/rules 文件接入
+- 通过 hook 拦截命令输出并压缩，100+ 命令覆盖，每条低于 25ms
+- rtk gain 在本机统计 token 节省量，rtk bypass 运行未过滤命令
+- 可选 pipeline 文件：压缩工具输出、将大文件交给更便宜模型、清理 API 流量
+- rtk init -g 为 18 个 AI 编码工具一键安装 hook/plugin/rules
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 运行测试时少读冗长输出
-- 团队为多名使用 AI agent 的开发者控制 token 开销
-- 把大文件读取交给更便宜的模型处理
+- 让 Claude Code 等编码代理读取更少的命令输出以降低 token 成本
+- 在测试、diff、构建输出过大时保留失败信息并压缩通过项
+- 公司层面集中管理多个 AI agent 的调用、预算与审计
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码辅助
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: RTK — Rust Token Killer. Fewer tokens, more possibilities.
 > L3:  The cost reduction engine for AI coding agents.
-> L35: Test runs, diffs, logs and builds are compressed before your agent reads them. 100+ commands, under 25 ms per comma
-> L187: RTK supports 18 AI coding tools. With a **hook** or **plugin**, `rtk init` installs it and compression is automati
+> L188: RTK supports 18 AI coding tools. With a **hook** or **plugin**, `rtk init` installs it and compression is automati
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `616488ec04a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `4a549d643f23` · [字段定义](../../DATASET.md)*

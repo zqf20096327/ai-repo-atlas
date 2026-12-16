@@ -1,6 +1,6 @@
 # Anatomik5/codetovideo
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Anatomik5/codetovideo) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Anatomik5/codetovideo) · 个人维护
 
 **给开发者一句话生成 Web 应用演示/宣传视频的本地工具**
 

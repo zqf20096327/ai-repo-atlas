@@ -1,6 +1,6 @@
 # grainulation/grainulator
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/grainulation/grainulator) · [官网](https://grainulator.dev) · 组织维护
+⭐ 88 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/grainulation/grainulator) · [官网](https://grainulator.dev) · 组织维护
 
 **为 AI 代理的模型辅助工作提供证据记录与核验的 CLI/插件**
 

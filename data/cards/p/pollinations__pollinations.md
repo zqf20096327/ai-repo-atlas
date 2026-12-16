@@ -1,16 +1,16 @@
 # pollinations/pollinations
 
-⭐ 5,374 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
+⭐ 5,376 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
 
-**面向开发者的开源生成式 AI 平台：统一 API 调用多模态模型**
+**开源生成式 AI 平台：一个 API 调用图像/文本/视频/音频模型**
 
-提供 OpenAI 兼容的单一 API，接入图像、文本、视频、音频、3D、实时与嵌入模型，配套 Playground、SDK、CLI（polli）与 MCP 服务器；仓库内含网站、API 路由、认证计费（enter）、模型注册、沙箱、静态站点托管等子项目。支持发布社区模型（发布者获 75% 收入分成）与托管 Agent，安全检查按用量计费，采用 MIT 许可，按量付费。
+Pollinations.ai 是开源生成式 AI 平台，通过单个 OpenAI 兼容 API 提供图像、文本、视频、音频、3D、实时与嵌入模型，配套 playground、SDK、CLI 与 MCP server，按量计费。平台支持社区发布自有模型（按定价获 75% 收益）与托管 agent，提供 Linux 沙箱、静态站点托管、媒体存储与提示词安全检查（部分收费）。仓库含官网、API 路由、认证计费、CLI、SDK 等子项目，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 覆盖图像/文本/视频/音频/3D/嵌入/实时模型
-- 提供 SDK、CLI（polli）与 MCP 服务器三类客户端接入方式
-- 社区模型与 Agent 发布机制，含定价分成与余额结算
-- API Key 体系区分服务端 sk_ 与应用标识 pk_
+- 一个 OpenAI 兼容 API 覆盖图像/文本/视频/音频/3D/实时/嵌入模型
+- 社区模型发布：自带端点接入目录并自定价格，获 75% 消费分成
+- 托管 agent 与 MCP server，可按 owner/agent-name 调用
+- 提供 polli CLI、SDK（含 React hooks）与 Linux 沙箱环境
 
 ## 适用场景
 
-- 用一个 API Key 在应用中调用多种生成式模型
-- 把自己托管的模型发布到目录并设定价格获利
-- 通过 MCP 服务器让编码助手或 Agent 使用 Pollinations 模型
-- 在 Playground 中切换模型对比生成结果
+- 在应用中用单一 API key 调用多种生成模型
+- 把自己的模型端点发布到目录并设置定价
+- 发布可被其他应用按名称调用的托管 agent
+- 在 playground 里对比不同模型对同一提示词的输出
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L4:  Pollinations.ai is an open-source AI platform: one OpenAI-compatible API for image, text, video, audio, 3D, realtim
-> L52: Try a model in the playground, build it into an app, or publish your own model or agent. This repository holds the 
+> L56: |Models|Create text, images, video, audio, and 3D assets. Use embeddings for search or realtime models for live con
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ed2f630713a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c890c8e2cbac` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # comet-ml/opik
 
-⭐ 23,628 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
+⭐ 23,639 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
 
-**LLM 应用与 Agent 的可观测、评测与监控平台**
+**为 LLM 应用与 Agent 团队提供追踪、评测与生产监控的开源平台**
 
-Comet 出品的开源 LLM 可观测与评测平台，覆盖开发到生产的完整链路：Agent 追踪（多步调用与工具调用的 trace 树）、数据集与实验管理、LLM-as-a-judge 指标（幻觉检测、审核、RAG 评估）、提示词管理与 Playground、生产仪表盘与在线评估规则、CI/CD 集成（PyTest）。提供 Python/TypeScript SDK 及 REST API，任何有 OpenTelemetry SDK 的语言均可接入。Apache-2.0 许可，支持云端与自托管（Docker Compose/Kubernetes+Helm），后端完整包含在仓库内。
+由 Comet 开发的开源 LLM 可观测性与评测平台，覆盖从开发期第一条 trace 到生产监控的生命周期：LLM 调用与多步 Agent 的追踪树、数据集与实验管理、LLM-as-a-judge 指标（幻觉检测、审核、RAG 评估）、提示词与 Agent 优化 SDK、在线评估规则仪表盘及 PyTest CI/CD 集成。Apache-2.0 许可，平台后端与 Web 应用可完整自托管，也可使用 Comet 云服务；宣称设计规模为每日 4000 万条以上 trace。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Comet 出品的开源 LLM 可观测与评测平台，覆盖开发到生产的完
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,21 +27,21 @@ Comet 出品的开源 LLM 可观测与评测平台，覆盖开发到生产的完
 
 ## 能力要点
 
-- 多步 Agent 追踪：LLM 调用、工具执行、检索步骤的完整 trace 树
-- LLM-as-a-judge 评测：幻觉检测、审核、RAG 相关性/上下文精度指标
-- 丰富框架集成（LangChain、Autogen、CrewAI、Dify 等）与 OpenTelemetry 一等支持
-- 自托管完整平台（含服务端与 Web 应用），Apache-2.0 无商业许可限制
+- LLM 调用与多步 Agent 的 trace 树记录，含工具调用与检索步骤
+- 数据集/实验 + LLM-as-a-judge 指标（幻觉检测、Answer Relevance、Context Precision）
+- PyTest 集成实现每次提交时的 LLM 流水线评测
+- Python/TypeScript SDK 与 REST API，任意 OpenTelemetry SDK 语言可发送 trace
 
 ## 适用场景
 
-- 追踪与调试多步 LLM Agent 与 RAG 流水线的调用链
-- 用数据集和 LLM-as-a-judge 自动评测 LLM 应用质量
-- 在生产环境监控 trace 量、token 用量与用户反馈
-- 将 LLM 管道评估纳入每次提交的 CI/CD 流程
+- 在自有基础设施中自托管 LLM 应用的观测与评测平台
+- 为 RAG 系统建立幻觉检测与回答相关性评估
+- 在 CI/CD 流水线中对 LLM 流水线做回归测试
+- 对生产环境的 trace 量、token 用量与反馈分数做持续监控
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` `提示工程` · 领域:Agent 开发
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `6a40ae6ba8cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1af909d3efda` · [字段定义](../../DATASET.md)*

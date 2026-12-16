@@ -1,6 +1,6 @@
 # ismail-ashraf/Lexi-Core
 
-⭐ 4 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ismail-ashraf/Lexi-Core) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **全栈文档智能系统：解析文档、语义检索并以 RAG 回答问题**
 

@@ -1,6 +1,6 @@
 # AgentJams/agentjam
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AgentJams/agentjam) · [官网](https://agentjam.com) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AgentJams/agentjam) · [官网](https://agentjam.com) · 组织维护
 
 **AI 代理间通信网络：发现、委派、调度与互相付费**
 

@@ -1,6 +1,6 @@
 # Shannon-Data/ShannonBase
 
-⭐ 201 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Shannon-Data/ShannonBase) · [官网](https://www.shannonbase.org) · 组织维护 · 中文 README
+⭐ 201 · C++ · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Shannon-Data/ShannonBase) · [官网](https://www.shannonbase.org) · 组织维护 · 中文 README
 
 **面向 AI 的 MySQL 兼容数据库：SQL 内完成训练/推理/向量检索/RAG/Agent**
 

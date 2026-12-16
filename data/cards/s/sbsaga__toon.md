@@ -1,6 +1,6 @@
 # sbsaga/toon
 
-⭐ 70 · PHP · MIT · 推送 2026-04-19 · [GitHub](https://github.com/sbsaga/toon) · [官网](https://packagist.org/packages/sbsaga/toon) · 个人维护
+⭐ 71 · PHP · MIT · 推送 2026-04-19 · [GitHub](https://github.com/sbsaga/toon) · [官网](https://packagist.org/packages/sbsaga/toon) · 个人维护
 
 **Laravel 包：JSON ⇄ TOON 紧凑格式转换，压缩 AI 提示词 token**
 

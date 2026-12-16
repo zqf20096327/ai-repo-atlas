@@ -1,6 +1,6 @@
 # mgifford/accessibility-skills
 
-⭐ 65 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mgifford/accessibility-skills) · [官网](https://mgifford.github.io/accessibility-skills/) · 个人维护
+⭐ 65 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/mgifford/accessibility-skills) · [官网](https://mgifford.github.io/accessibility-skills/) · 个人维护
 
 **面向 AI agent 的无障碍开发技能合集（40+ 主题）**
 

@@ -1,6 +1,6 @@
 # mashanglinyu/luanyujia-workbench
 
-⭐ 751 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mashanglinyu/luanyujia-workbench) · [官网](https://linyujia.me) · 个人维护 · 中文 README
+⭐ 753 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mashanglinyu/luanyujia-workbench) · [官网](https://linyujia.me) · 个人维护 · 中文 README
 
 **个人分享的分场景 AI 桌面工作台搭建方法与模板**
 

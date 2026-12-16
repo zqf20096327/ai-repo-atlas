@@ -1,6 +1,6 @@
 # ToucanDB/ToucanDB
 
-⭐ 16 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/ToucanDB/ToucanDB) · [官网](https://PierreHenry.Dev) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ToucanDB/ToucanDB) · [官网](https://PierreHenry.Dev) · 个人维护
 
 **嵌入式本地向量数据库引擎，面向 RAG 与语义搜索**
 

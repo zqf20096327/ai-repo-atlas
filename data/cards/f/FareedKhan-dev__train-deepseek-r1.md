@@ -1,6 +1,6 @@
 # FareedKhan-dev/train-deepseek-r1
 
-⭐ 813 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/train-deepseek-r1) · [官网](https://medium.com/@fareedkhandev/building-deepseek-r1-from-scratch-using-python-a967fbfdaac4) · 个人维护
+⭐ 814 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/train-deepseek-r1) · [官网](https://medium.com/@fareedkhandev/building-deepseek-r1-from-scratch-using-python-a967fbfdaac4) · 个人维护
 
 **从零复现 DeepSeek R1 训练流程的教程与代码仓库**
 

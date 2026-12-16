@@ -1,6 +1,6 @@
 # m1ndl0ss/DuckyFence
 
-⭐ 46 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/m1ndl0ss/DuckyFence) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/m1ndl0ss/DuckyFence) · 个人维护
 
 **Windows 上检测 USB 击键注入攻击的行为检测工具**
 

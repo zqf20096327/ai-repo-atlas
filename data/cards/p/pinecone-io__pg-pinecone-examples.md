@@ -1,6 +1,6 @@
 # pinecone-io/pg-pinecone-examples
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pinecone-io/pg-pinecone-examples) · [官网](https://pinecone.io) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pinecone-io/pg-pinecone-examples) · [官网](https://pinecone.io) · 组织维护
 
 **pg_pinecone Postgres 扩展的示例应用合集**
 

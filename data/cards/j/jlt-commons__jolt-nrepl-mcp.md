@@ -1,6 +1,6 @@
 # jlt-commons/jolt-nrepl-mcp
 
-⭐ 3 · Clojure · EPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jlt-commons/jolt-nrepl-mcp) · 个人维护
+⭐ 3 · Clojure · EPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jlt-commons/jolt-nrepl-mcp) · 个人维护
 
 **让编码代理在持久 nREPL 会话中评估与编辑 Clojure 代码的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # fangqian616/consensus-pipeline
 
-⭐ 120 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/fangqian616/consensus-pipeline) · [官网](https://consensus-pipeline.streamlit.app/) · 个人维护 · 中文 README
+⭐ 120 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fangqian616/consensus-pipeline) · [官网](https://consensus-pipeline.streamlit.app/) · 个人维护 · 中文 README
 
 **学术文献综述的多智能体辩论管线，逐条核验引用**
 

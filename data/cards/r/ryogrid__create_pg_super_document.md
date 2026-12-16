@@ -1,6 +1,6 @@
 # ryogrid/create_pg_super_document
 
-⭐ 33 · C · NOASSERTION · 推送 2026-05-09 · [GitHub](https://github.com/ryogrid/create_pg_super_document) · [官网](https://ryogrid.github.io/create_pg_super_document/) · 个人维护
+⭐ 34 · C · NOASSERTION · 推送 2026-05-09 · [GitHub](https://github.com/ryogrid/create_pg_super_document) · [官网](https://ryogrid.github.io/create_pg_super_document/) · 个人维护
 
 **用 AI agent 为 PostgreSQL 全部符号生成文档的工具与数据集**
 

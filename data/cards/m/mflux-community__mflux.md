@@ -1,10 +1,10 @@
 # mflux-community/mflux
 
-⭐ 2,725 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
+⭐ 2,730 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
 
-**在 Mac 上以 MLX 本地运行前沿文生图/视频模型**
+**在 Mac 上用 MLX 本地运行新一代图像生成模型**
 
-将多个前沿生成图像模型从 Hugging Face Diffusers/Transformers 逐行移植为 Apple MLX 原生实现，全部从零在 MLX 上实现，仅复用 Transformers 的 tokenizer。提供 CLI 与 Python API，覆盖文本生图、图生图、编辑、LoRA 微调、ControlNet、放大与深度估计等能力，支持量化和本地模型加载。通过 uv 安装，模型首次运行时自动从 Hugging Face 下载。
+MFLUX 将 Hugging Face Diffusers/Transformers 中的多个图像生成模型逐行移植为 Apple MLX 原生实现，仅使用 Transformers 的 tokenizer。以 CLI 工具和 Python API 两种方式提供，通过 uv 安装，首次运行自动下载模型。支持 Z-Image、FLUX.1/.2/.3、Qwen Image、SeedVR2、Depth Pro 等多个模型家族，覆盖文生图、图生图、编辑、LoRA、ControlNet、放大与深度估计。也提供 DGX/NVIDIA 安装路径与 mflux.web 命名空间下的 UI/插件扩展机制。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 支持 Z-Image、FLUX.1/2、Qwen Image、SeedVR2、Depth Pro 等十余个模型家族
-- LoRA 支持（多 LoRA、LyCORIS LoKr）与 LoRA 微调训练
-- ControlNet、inpainting、放大、深度图提取等图像处理能力
-- 量化与本地模型加载，支持 Apple M1 系列 GPU 的 Float16 计算
+- 多个图像生成模型家族的 MLX 从零实现（Z-Image、FLUX、Qwen Image、SeedVR2 等）
+- 支持量化、本地模型加载、多 LoRA 与 LoRA 微调
+- 覆盖文生图、编辑、ControlNet、inpainting、放大与深度图提取
+- 提供 CLI 与 Python API，支持 mflux.web UI 包与 mflux.extras 插件扩展
 
 ## 适用场景
 
-- 在 Mac 上本地生成图像而无需云端服务
-- 对支持的模型做 LoRA 微调训练
-- 对图像做编辑、重绘、放大和深度条件生成
+- 在 Apple Silicon Mac 上本地生成图像
+- 为图像模型训练/加载 LoRA 微调权重
+- 对图像做 ControlNet、inpainting 或 SeedVR2 放大处理
+- 基于 mflux.web 命名空间构建自己的 Web UI
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` `微调` · 领域:内容生成
+`图像生成` `微调` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: Run the latest state-of-the-art generative image models locally on your Mac in native MLX!
 > L16: MFLUX is a line-by-line MLX port of several state-of-the-art generative image models from the Huggingface Diffusers
+> L121: - Text-to-image and image-to-image generation.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `321481bb414b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ef6a2eb8e832` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Text-to-Speech
 
-⭐ 237 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/ishandutta2007/Awesome-Text-to-Speech) · 个人维护
+⭐ 238 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/ishandutta2007/Awesome-Text-to-Speech) · 个人维护
 
 **面向 TTS 使用者的模型与工具策展清单（云服务+开源项目）**
 

@@ -1,6 +1,6 @@
 # askads/mcp-yandex-metrica
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/askads/mcp-yandex-metrica) · [官网](https://www.npmjs.com/package/mcp-yandex-metrica) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/askads/mcp-yandex-metrica) · [官网](https://www.npmjs.com/package/mcp-yandex-metrica) · 组织维护
 
 **将 AI 应用接入 Yandex Metrica 网站分析的 MCP server**
 

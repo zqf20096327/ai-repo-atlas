@@ -1,6 +1,6 @@
 # ashp15205/vibe-coding-essentials
 
-⭐ 11 · MIT · 推送 2026-07-05 · [GitHub](https://github.com/ashp15205/vibe-coding-essentials) · 个人维护
+⭐ 12 · MIT · 推送 2026-07-05 · [GitHub](https://github.com/ashp15205/vibe-coding-essentials) · 个人维护
 
 **AI 辅助开发的流程规则集：四种模式与防幻觉守则**
 

@@ -1,10 +1,10 @@
 # 0xsline/OpenChatCut
 
-⭐ 3,633 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
+⭐ 3,646 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
 
-**开源本地优先的对话式 AI 视频剪辑器，带多轨时间线**
+**本地优先的对话式 AI 视频编辑器，Agent 写入真实多轨时间线**
 
-基于 Electron/React/Remotion 的桌面视频编辑器，定位为 ChatCut 的开源替代品（AGPL）。将对话式 agent 与专业多轨时间线放在同一工作区：内置 agent 与经 MCP 接入的 Codex/Claude Code 共享同一套编辑工具，编辑以提案形式写入真实轨道、片段、转场与字幕，可继续手动修改、撤销与保存版本。提供词级转写的文本剪辑、WebGL 特效与 LUT、Motion Graphics 模板、图像/视频/语音/音乐生成任务，导出 MP4、音频、字幕与 FCPXML。项目和媒体默认留在本机，API key 可在设置中配置，未配置的功能显式报告缺失而不影响本地编辑。
+开源（AGPL）的桌面/网页视频编辑器，将对话式 Agent 与专业多轨时间线放进同一工作区：Agent 与外部 MCP 客户端（如 Claude Code、Codex）共享同一套编辑工具，每次编辑写入真实轨道、片段、转场、字幕与特效，可手动继续修改、撤销或交接给其他 Agent。支持词级转录驱动的文本剪辑、WebGL 特效、LUT、Motion Graphics、AI 生成任务（图像/视频/语音/音乐/音效）与 MP4/FCPXML 导出。项目与媒体默认留在本地，API key 存于服务端；未配置凭据时本地剪辑等功能仍可用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 agent 与外部 MCP agent 共享同一套编辑工具
-- 多轨时间线：转场、特效、LUT、关键帧，所有 AI 编辑写入真实项目可撤销
-- 词级转写驱动的文本剪辑、自动字幕与说话人处理
-- 提供 macOS/Windows/Linux 桌面安装包及源码、Docker 运行方式
+- 内置 Agent 与外部 MCP Agent 共享同一套编辑工具，编辑可撤销、可交接
+- 词级转录驱动的文本剪辑、停顿处理、说话人与联动字幕
+- 导出 MP4、音频、字幕、FCPXML 与完整项目数据，支持硬件加速 H.264
+- Agent 可经 Upload-Post 发布成片至 TikTok、YouTube 等平台，发布前需确认
 
 ## 适用场景
 
-- 通过文字描述让 agent 完成粗剪、转场、配乐并保留手动微调空间
-- 口播/访谈视频按转写文本删除错误、停顿并自动生成字幕
-- 用 Claude Code 或 Codex 通过 MCP 检查和修改真实剪辑工程
-- 制作短视频与社媒内容后经 agent 发布到各平台
+- 口播/访谈视频转录后用文本删错词、停顿并自动生成字幕
+- 导入素材后让 Agent 完成粗剪、转场与配乐
+- 通过 MCP 让 Claude Code 或 Codex 检查并修改真实视频工程
+- 用模板或 Agent 生成可编辑的 Motion Graphics 片段
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L45: OpenChatCut is an **open-source ChatCut alternative**: a video editor that brings **conversational agents** and **p
-> L57: - 🤖 **Agent-native**: the built-in agent and external MCP agents share the same editing tools.
-> L63: - 📦 **Production-ready exports**: MP4, audio, captions, FCPXML, and complete project data.
+> L52: OpenChatCut is an **open-source ChatCut alternative**: a video editor that brings **conversational agents** and **p
+> L64: - 🤖 **Agent-native**: the built-in agent and external MCP agents share the same editing tools.
+> L203: Only add the model or media-service credentials you actually use to `.env.local`. Features without configured thir
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c4f045246028` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e7cd8edae07a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # intel/neural-compressor
 
-⭐ 2,737 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/intel/neural-compressor) · [官网](https://intel.github.io/neural-compressor/) · 组织维护
+⭐ 2,738 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intel/neural-compressor) · [官网](https://intel.github.io/neural-compressor/) · 组织维护
 
-**面向深度学习开发者的模型量化与压缩 Python 库**
+**面向开发者的深度学习模型低比特量化与压缩库**
 
-Intel 开源的 Python 库，在 PyTorch 与 JAX 框架上提供静态/动态量化、SmoothQuant、Weight-Only 量化、量化感知训练、混合精度等压缩技术，并通过 AutoRound 集成支持 LLM 与 VLM 的低比特量化（INT8/FP8/MXFP8/INT4/MXFP4/NVFP4）。硬件覆盖 Intel Gaudi、Core Ultra、Xeon、GPU Flex/Max 系列（充分测试），AMD/ARM CPU 与 NVIDIA GPU 为有限测试。通过 pypi 安装，Gaudi 场景提供配套 Docker 镜像。
+Intel 开源的 Python 模型压缩库，为 PyTorch 与 JAX 提供权重仅量化、FP8 量化、MX/NVFP4 量化、量化感知训练与量化感知蒸馏等技术，并为 JAX 提供静态/动态量化（含 SmoothQuant）。通过集成 AutoRound 支持 LLaMA、Qwen、DeepSeek 等大语言与视觉语言模型的量化。对 Intel 各类硬件提供广泛测试支持，AMD/ARM CPU 与 NVIDIA GPU 为有限测试。安装方式以 pip 为主，另有 Docker 镜像用于 HPU 环境。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Intel 开源的 Python 库，在 PyTorch 与 JAX 框架上提供静态/动态量
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Intel 开源的 Python 库，在 PyTorch 与 JAX 框架上提供静态/动态量
 
 ## 能力要点
 
-- 支持 Static/Dynamic/SmoothQuant/Weight-Only/QAT/Mixed Precision 等量化技术
-- 通过 AutoRound 集成对 LLM/VLM（LLaMA、Qwen、DeepSeek、Flux 等）做低比特量化
-- 覆盖 Intel Gaudi/Core Ultra/Xeon/GPU 系列硬件，AMD/ARM/NVIDIA 有限测试
-- 提供 PyTorch 与 JAX 两套 Extension API 及 Auto Tune 模块
+- 支持 Weight-Only、FP8、MX/NVFP4、QAT、量化感知蒸馏等多种压缩技术
+- 通过 AutoRound 集成对 LLM 与 VLM（LLaMA/Qwen/DeepSeek/Flux 等）做低精度量化
+- 支持无模型加载的 checkpoint 直接量化（RTN，model-free 模式）
+- 提供 PyTorch 与 JAX 两套扩展 API 及文档体系
 
 ## 适用场景
 
-- 把 LLM 量化到 INT4/FP8 以降低部署开销
-- 在 Intel Gaudi/Xeon 环境做模型低精度推理
-- 对视觉/语言模型做训练后量化或量化感知训练
+- 把本地部署的 LLM 量化到 INT4/MXFP4 以降低显存占用
+- 在 Intel Gaudi/CPU/GPU 上做 FP8 量化推理
+- 训练流程中引入量化感知训练与蒸馏
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Intel 开源的 Python 库，在 PyTorch 与 JAX 框架上提供静态/动态量
 ## 证据(README 行号)
 
 > L2:  An open-source Python library supporting popular model compression techniques on mainstream deep learning framework
-> L14: Intel® Neural Compressor aims to provide popular model compression techniques such as Static Quantization, Dynamic 
-> L16: * Support advanced quantization of Large Language Models (LLMs) and Vision-Language Models (VLMs) such as LLaMA, Qw
+> L14: Intel® Neural Compressor aims to provide popular model compression techniques such as Weight-Only Quantization, FP8
+> L19: * Support a wide range of Intel hardware such as Intel Gaudi AI Accelerators, Intel Core Ultra Processors, Intel Xe
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `435f6c48adb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a4fc3acb5525` · [字段定义](../../DATASET.md)*

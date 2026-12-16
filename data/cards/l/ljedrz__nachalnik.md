@@ -1,6 +1,6 @@
 # ljedrz/nachalnik
 
-⭐ 13 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ljedrz/nachalnik) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ljedrz/nachalnik) · 个人维护
 
 **面向开发者的显式状态 agent 运行时与终端 agent**
 

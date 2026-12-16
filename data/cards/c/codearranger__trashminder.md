@@ -1,6 +1,6 @@
 # codearranger/trashminder
 
-⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/codearranger/trashminder) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/codearranger/trashminder) · 个人维护
 
 **Home Assistant 集成：AI 识别路缘摄像头画面并提醒倒垃圾**
 

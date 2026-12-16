@@ -1,6 +1,6 @@
 # theBGuy/GitDesktop
 
-⭐ 266 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
+⭐ 267 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
 
 **键盘优先的跨平台 Git 桌面客户端，可选用 AI 辅助提交与评审**
 

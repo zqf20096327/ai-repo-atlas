@@ -1,6 +1,6 @@
 # aallan/agentlanguages
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/aallan/agentlanguages) · [官网](https://agentlanguages.dev/) · 个人维护
+⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/aallan/agentlanguages) · [官网](https://agentlanguages.dev/) · 个人维护
 
 **面向 AI agent 编程语言的社区编目站点**
 

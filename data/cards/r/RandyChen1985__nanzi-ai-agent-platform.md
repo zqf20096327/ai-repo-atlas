@@ -1,6 +1,6 @@
 # RandyChen1985/nanzi-ai-agent-platform
 
-⭐ 281 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/RandyChen1985/nanzi-ai-agent-platform) · 个人维护 · 中文 README
+⭐ 283 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RandyChen1985/nanzi-ai-agent-platform) · 个人维护 · 中文 README
 
 **面向企业的多智能体编排与 ChatBI 数据洞察平台**
 

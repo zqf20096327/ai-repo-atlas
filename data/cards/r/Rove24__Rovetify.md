@@ -1,6 +1,6 @@
 # Rove24/Rovetify
 
-⭐ 20 · JavaScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Rove24/Rovetify) · [官网](https://greasyfork.org/scripts/570598-rovetify-youtube-summary-with-gemini) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Rove24/Rovetify) · [官网](https://greasyfork.org/scripts/570598-rovetify-youtube-summary-with-gemini) · 个人维护 · 中文 README
 
 **用 Gemini 总结 YouTube 视频并支持双语字幕的浏览器脚本**
 

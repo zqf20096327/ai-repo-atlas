@@ -1,6 +1,6 @@
 # sdaberdaku/AntibodyInterfacePrediction
 
-⭐ 13 · C++ · BSD-3-Clause · 推送 2026-10-21 · [GitHub](https://github.com/sdaberdaku/AntibodyInterfacePrediction) · 个人维护
+⭐ 12 · C++ · BSD-3-Clause · 推送 2026-10-21 · [GitHub](https://github.com/sdaberdaku/AntibodyInterfacePrediction) · 个人维护
 
 **预测抗体-抗原界面的 3D Zernike 描述符 + SVM 软件**
 

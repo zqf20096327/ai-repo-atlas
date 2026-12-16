@@ -1,6 +1,6 @@
 # remdek/mcp-router
 
-⭐ 35 · Python · 推送 2026-12-04 · [GitHub](https://github.com/remdek/mcp-router) · 个人维护
+⭐ 35 · Python · 推送 2026-12-16 · [GitHub](https://github.com/remdek/mcp-router) · 个人维护
 
 **MCP 服务器路由代理：工具混合搜索与懒加载调用**
 

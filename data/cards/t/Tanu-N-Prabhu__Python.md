@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,347 · Jupyter Notebook · 推送 2026-12-14 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,348 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**面向初学者的 Python/数据科学/机器学习教程合集**
+**面向零基础学习者的 Python 与机器学习教程仓库**
 
-以 Jupyter Notebook 为主的教学内容仓库：Python 基础语法、内置函数、NumPy/Pandas 等库、API 调用、练习题与面试题共 9 章，另有数据科学（EDA、网络抓取、Pandas 项目）与机器学习（回归、聚类、神经网络、MLOps、10 余个端到端项目）三个板块。内容为教程文档而非可安装软件，使用方式为在 VS Code、Jupyter Notebook 或 Google Colab 中打开运行。
+以 Jupyter Notebook 为主的教学内容库，按 Python 基础、内置函数、库、API、练习、测验、面试准备、设计原则等章节组织，另设机器学习（回归、聚类、神经网络、部署）与数据科学（EDA、爬虫、项目实战）两个板块，包含房价预测、欺诈检测等多个端到端项目。面向初学者、数据爱好者与开发者，通过在线打开 Notebook 或在 Google Colab/VS Code 中运行使用，不提供软件安装包。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Python 语法、内置函数、库与 API 教程共 9 章的 Jupyter Notebook
-- 数据科学板块含 EDA 技巧、网页抓取与真实数据分析题
-- 机器学习板块覆盖回归/聚类/深度学习/MLOps 及多个端到端项目
-- 提供练习题、测验与 Python/ML 面试准备材料
+- 按章节组织的 Python 基础到进阶教程（基础概念/内置函数/库/API）
+- 机器学习板块覆盖回归、分类、聚类、神经网络与部署监控
+- 10+ 个端到端机器学习项目（房价预测、欺诈检测、MNIST 等）
+- 提供面试准备、练习题与测验材料
 
 ## 适用场景
 
-- 从零开始学 Python 基础语法和常用库
-- 找数据分析和可视化的入门教程
-- 准备 Python 或机器学习岗位面试
-- 在 Google Colab 上跟练数据科学项目
+- 从零开始系统学习 Python 语法与常用库
+- 按教程动手练习机器学习模型构建与部署
+- 准备 Python/ML 面试刷题
+- 在 Google Colab 中免费运行示例 Notebook
 
 ## 场景标签
 
-`教程课程` `数据分析` `网页抓取` · 领域:效率与自动化
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
 > L130: #### 4. Machine Learning Materials
-> L168: * **Python Proficiency** - Elevate your Python skills from beginner to advanced levels with my curated tutorials, 
+> L166: ## What the repository offers
+> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e6a53430114f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8d0fec9bf445` · [字段定义](../../DATASET.md)*

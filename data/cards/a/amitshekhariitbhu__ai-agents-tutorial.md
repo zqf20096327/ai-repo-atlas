@@ -1,6 +1,6 @@
 # amitshekhariitbhu/ai-agents-tutorial
 
-⭐ 235 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 235 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **从零循序渐进学习 AI Agent 的博客/视频教程合集**
 

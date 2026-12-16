@@ -1,10 +1,10 @@
 # inkeep/openknowledge
 
-⭐ 5,005 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/inkeep/openknowledge) · [官网](https://openknowledge.ai) · 组织维护
+⭐ 5,012 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/inkeep/openknowledge) · [官网](https://openknowledge.ai) · 组织维护
 
-**面向知识库/wiki/笔记的 AI-native Markdown 编辑器**
+**面向知识库/wiki 的 Markdown 编辑器，集成 AI agent 编辑**
 
-OpenKnowledge 是面向知识库、wiki、规格文档与笔记的 Markdown 编辑器，提供所见即所得编辑、文件导航、搜索、标签页与图谱式 wiki 链接视图，支持桌面应用（macOS/Windows/Linux）与网页端两种形态。AI 侧能力包括与 Claude、Codex、OpenCode 等并排的 AI 编辑集成、内置 MCP、skills 与 agentic search，可通过 MCP/CLI 接入任意 harness/agent。V1 提供 CLI（需 Node.js 24.2+）将现有 Markdown 文件夹转为本地 brain 并启动本地网页编辑器；仓库正处于向 V1 迁移中，桌面应用、文档与网站尚未同步更新。
+OpenKnowledge 是一个用于知识库、wiki、规格文档和笔记的 Markdown 编辑器，提供桌面应用（macOS/Windows/Linux）与 Web UI，具备所见即所得编辑、文件导航、搜索、图谱式 wiki 链接查看等功能。AI 侧集成 Claude、Codex、OpenCode 等进行并排 AI 编辑，可通过 MCP/CLI 接入任意 agent，并内置 MCP、skills 与 agentic search，面向 LLM wiki、第二大脑与知识图谱场景。v1 需 Node.js 24.2+ 运行本地 CLI；v0 提供安装包下载。采用 GPLv3+ 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenKnowledge 是面向知识库、wiki、规格文档与笔记的 Markdown 编�
 
 ## 能力要点
 
-- 所见即所得 Markdown 编辑，含文件导航、搜索、标签页与图谱 wiki 链接视图
-- 并排 AI 编辑，集成 Claude、Codex、OpenCode、Pi 等，可经 MCP/CLI 接入任意 agent
-- 内置 MCP、skills 与 agentic search，用于 LLM wiki、第二大脑与知识图谱
-- 桌面安装包覆盖 macOS/Windows/Linux，V1 另提供本地网页编辑器 CLI
+- 所见即所得 Markdown 编辑，桌面（macOS/Windows/Linux）与 Web UI 双形态
+- 并排 AI 编辑集成 Claude、Codex、OpenCode、Pi 等，可经 MCP/CLI 接入任意 harness/agent
+- 内置 MCP、skills 与 agentic search，服务 LLM wiki/第二大脑/知识图谱
+- 支持打开 Obsidian vault 等已有 Markdown/MDX 文件夹
 
 ## 适用场景
 
-- 把代码库、wiki 或 Obsidian vault 作为知识库打开并编辑
-- 用 LLM wiki / 第二大脑组织团队知识库与工程规格
-- 让 AI agent 通过 MCP 直接操作本地知识库文件
+- 把已有 Markdown 文件夹或 Obsidian vault 变成本地知识库
+- 用 AI agent 辅助编写工程规格与报告文档
+- 搭建团队/公司知识 wiki 并让 LLM 检索使用
 
 ## 场景标签
 
@@ -43,4 +43,4 @@ OpenKnowledge 是面向知识库、wiki、规格文档与笔记的 Markdown 编�
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `92a4308c4ab9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cb828faf77ec` · [字段定义](../../DATASET.md)*

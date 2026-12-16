@@ -1,6 +1,6 @@
 # byte-od/mixture-of-scars
 
-⭐ 11 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/byte-od/mixture-of-scars) · [官网](https://github.com/byte-od/mixture-of-scars) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/byte-od/mixture-of-scars) · [官网](https://github.com/byte-od/mixture-of-scars) · 个人维护
 
 **面向边缘与科研场景的 LLM 静态压缩与 O(1) KV 缓存库**
 

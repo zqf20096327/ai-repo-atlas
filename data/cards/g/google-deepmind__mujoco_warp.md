@@ -1,16 +1,16 @@
 # google-deepmind/mujoco_warp
 
-⭐ 1,704 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
+⭐ 1,707 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
 
 **面向 NVIDIA GPU 的 MuJoCo 物理仿真加速版本**
 
-由 Google DeepMind 与 NVIDIA 维护的 Newton 项目组成部分，将 MuJoCo 物理仿真器移植到 NVIDIA GPU 上运行，面向机器人学研究提供高吞吐仿真。支持刚体接触、软体、布料、符号距离场等系统；包含 GPU 批量渲染器，支持网格、高度场、鱼眼相机、高斯泼溅等渲染能力，可选 OptiX 硬件光线追踪。CPU 仅用于开发调试；相对 MuJoCo 存在积分器、求解器、部分传感器等特性差异，可微性尚未提供。
+由 Google DeepMind 与 NVIDIA 在 Newton 项目下维护的 GPU 加速版 MuJoCo 物理仿真器，面向机器人学研究提供高吞吐仿真。支持刚体接触、软体、布料、符号距离场等系统模拟，并内置 GPU 批量渲染器（光线追踪、鱼眼相机、高斯泼溅渲染等）。快速仿真需要 NVIDIA GPU，CPU 仅用于开发调试。对 MuJoCo 的部分积分器、求解器、传感器类型尚未支持，可微性暂不可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可作 MuJoCo 的 drop-in 替代（存在少量特性差异）
-- GPU 批量渲染器支持每秒数百万帧的多世界相机渲染
-- 可选 OptiX 硬件光线追踪后端
-- 与 PyTorch（Playground/reaf-sim/Isaac Lab）及 JAX（MJX）生态集成
+- GPU 加速的 MuJoCo 物理仿真，面向 NVIDIA 硬件
+- 支持刚体、软体、布料、SDF 等多种物理系统
+- 内置 GPU 批量渲染器，支持多相机、鱼眼与高斯泼溅渲染
+- 可作为 MuJoCo 的替代品直接安装使用（部分功能除外）
 
 ## 适用场景
 
-- 机器人研究中的 GPU 并行物理仿真
-- 强化学习训练环境的加速仿真
-- 多世界并行相机渲染数据生成
+- 机器人学研究中的高吞吐 GPU 并行仿真
+- 强化学习训练环境的大规模并行物理模拟
+- 多并行仿真世界的批量相机渲染
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L8: MJWarp is a GPU-accelerated version of the MuJoCo physics simulator, designed for NVIDIA hardware. MJWarp delivers h
 > L14: MuJoCo Warp requires an NVIDIA GPU for fast simulation but supports CPU for development and debugging.
-> L95: There are many ways to use MuJoCo Warp in your projects. In many cases, you can directly install and use MJWarp as 
+> L99: * MuJoCo Playground and reaf-sim are the official first-party PyTorch simulation frameworks built by the MuJoCo tea
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `ce51053bd574` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3a4e40d2053e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # TTDiang2/TT_Persona
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
 
 **给本地 Qwen 等大模型做人格注入的本地调音台**
 

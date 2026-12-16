@@ -1,6 +1,6 @@
 # zhaoyang97/Paper-Notes
 
-⭐ 2,530 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/zhaoyang97/Paper-Notes) · [官网](https://papernotes.org) · 组织维护 · 中文 README
+⭐ 2,533 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/zhaoyang97/Paper-Notes) · [官网](https://papernotes.org) · 组织维护 · 中文 README
 
 **面向 AI 研究者的顶会论文中文解读集合站**
 

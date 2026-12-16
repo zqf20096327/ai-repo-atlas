@@ -1,6 +1,6 @@
 # SyntaxDiffusion/ComfySwarm
 
-⭐ 78 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SyntaxDiffusion/ComfySwarm) · 个人维护
+⭐ 80 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SyntaxDiffusion/ComfySwarm) · 个人维护
 
 **给 ComfyUI 用户的画布内 Claude agent 群，实时搭建工作流**
 

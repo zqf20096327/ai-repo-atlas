@@ -1,10 +1,10 @@
 # superlinked/sie
 
-⭐ 3,599 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
+⭐ 3,600 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
 
-**为 agent 自托管统一推理集群：一个 API 服务其所需全部开源模型**
+**自托管推理引擎：一个集群伺服 agent 所需的 100+ 开源模型**
 
-SIE 是一个自托管开源推理引擎，将 agent 任务背后的模型通过一个 API 运行：检索重排、文档转 markdown、结构化输出、分类、内容安全判定、agent 循环及翻译、转录、视觉等。提供 OpenAI 兼容端点（/v1/embeddings 等），预置 100+ 模型目录并按需加载、LRU 驱逐；附带 Kubernetes/Helm 部署配置、KEDA 自动伸缩与 Grafana 面板，集成 LangChain、LlamaIndex 等框架与向量库。文本生成需 GPU 或 Apple Silicon MLX；0.13.0 起遥测默认关闭。
+SIE（Superlinked Inference Engine）是开源推理引擎/服务器，通过一个 OpenAI 兼容 API 伺服 agent 任务背后的模型：搜索与检索、文档转 markdown、结构化输出、内容安全判定、agent 循环、翻译、转录与视觉调用。模型按需加载并 LRU 逐出，内置预配置模型目录，提供 Kubernetes/Helm 部署配置（KEDA 自动伸缩、Grafana 面板），并集成 LangChain、LlamaIndex 等框架。提供 Python 与 TypeScript SDK；0.13.0 起遥测默认关闭。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ SIE 是一个自托管开源推理引擎，将 agent 任务背后的模型通过
 ## 能力要点
 
 - OpenAI 兼容 API：/v1/embeddings、/v1/chat/completions、/v1/completions、/v1/responses
-- 多模型同时服务，按需加载与 LRU 驱逐
-- 覆盖 10 类任务：检索、OCR、结构化输出、分类、内容安全、agent 循环、翻译、视觉、转录、TTS
-- Kubernetes/Helm/KEDA/Grafana 部署面与 Terraform 模块（ACK/EKS/AKS/GKE）
+- 一个集群同时伺服多模型，按需加载与 LRU 逐出
+- 预配置 100+ 模型目录：bge-m3、SPLADE、Qwen3、GLiNER、SigLIP、whisper 等
+- Kubernetes/Helm 部署、KEDA 自动伸缩（可缩至零）与 Grafana 面板
 
 ## 适用场景
 
-- 为 agent 系统自托管全部开源模型推理，统一到一个 API
-- 为 RAG 流水线提供嵌入、重排与文档转 markdown
-- 在自有云上搭建负载均衡的多模型推理集群并自动伸缩
+- 为 agent 应用统一托管嵌入、重排、OCR、转录、生成等多种模型的推理
+- 在自有云中替代每任务一个模型服务器的分散部署
+- 用 Kubernetes 集群跑生产级负载均衡与自动伸缩推理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ SIE 是一个自托管开源推理引擎，将 agent 任务背后的模型通过
 
 ## 证据(README 行号)
 
-> L9:  Self-hosted inference for agents. Every open model your agents call, served from one cluster in your cloud.
-> L26: SIE is an open-source inference engine that runs the models behind every agent task through one API: search and ret
-> L31: - Ships Kubernetes and Helm deployment configs for the load-balancing gateway, KEDA autoscaling, and Grafana dashbo
+> L34: SIE is an open-source inference engine that runs the models behind every agent task through one API: search and ret
+> L36: - OpenAI-compatible API for drop-in migration: `/v1/embeddings`, `/v1/chat/completions`, `/v1/completions`, `/v1/re
+> L39: - Ships Kubernetes and Helm deployment configs for the load-balancing gateway, KEDA autoscaling, and Grafana dashbo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `253a3bda2614` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ee5c93b83899` · [字段定义](../../DATASET.md)*

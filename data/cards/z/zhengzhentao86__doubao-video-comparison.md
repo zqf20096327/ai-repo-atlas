@@ -1,6 +1,6 @@
 # zhengzhentao86/doubao-video-comparison
 
-⭐ 21 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhengzhentao86/doubao-video-comparison) · [官网](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhengzhentao86/doubao-video-comparison) · [官网](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc) · 个人维护 · 中文 README
 
 **短视频好差对比复盘 Skill：找规律并输出拍摄模板**
 

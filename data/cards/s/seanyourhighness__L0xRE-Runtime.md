@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-Runtime
 
-⭐ 51 · Cuda · 推送 2026-12-13 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
+⭐ 51 · Cuda · 推送 2026-12-15 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
 
 **在 NVIDIA RTX 30/40/50 GPU 上本地运行 Inkling 与 Qwen4 的推理运行时**
 

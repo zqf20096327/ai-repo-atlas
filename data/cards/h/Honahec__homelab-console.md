@@ -1,6 +1,6 @@
 # Honahec/homelab-console
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Honahec/homelab-console) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Honahec/homelab-console) · 个人维护 · 中文 README
 
 **自托管者的 Docker Compose 无 Agent GitOps 管理控制台**
 

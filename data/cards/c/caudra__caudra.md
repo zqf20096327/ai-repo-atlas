@@ -1,6 +1,6 @@
 # caudra/caudra
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/caudra/caudra) · [官网](https://caudra.ai) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/caudra/caudra) · [官网](https://caudra.ai) · 个人维护
 
 **面向开发者的终端 TUI 编码 Agent，含 Autopilot 与后台子代理**
 

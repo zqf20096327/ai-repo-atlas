@@ -1,6 +1,6 @@
 # nokryong/mobile-codex
 
-⭐ 107 · Java · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/nokryong/mobile-codex) · 个人维护
+⭐ 108 · Java · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nokryong/mobile-codex) · 个人维护
 
 **Codex 的独立 Android 客户端，可在同一会话邀请 Claude/Gemini**
 

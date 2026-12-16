@@ -1,10 +1,10 @@
 # googleworkspace/cli
 
-⭐ 32,783 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/googleworkspace/cli) · [官网](https://developers.google.com/workspace/guides/workspace-cli) · 组织维护
+⭐ 32,791 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/googleworkspace/cli) · [官网](https://developers.google.com/workspace/guides/workspace-cli)
 
-**面向人类与 AI agent 的 Google Workspace API 统一 CLI**
+**给人类与 AI 代理统一访问 Google Workspace API 的 CLI**
 
-Rust 编写的社区 CLI `gws`，运行时读取 Google Discovery Service 动态生成全部 Workspace API 命令面，输出结构化 JSON，支持自动分页与 dry-run 预览。提供多种认证流程（gcloud 引导、手动 OAuth、headless/CI 导出、Service Account、预取 token），凭证以 AES-256-GCM 加密存储。附带 100+ 个 agent skills（SKILL.md）与 50 个工作流 recipe，可作为 Gemini CLI 扩展安装，并支持通过 Model Armor 扫描 prompt injection。声明为社区项目，非 Google 官方支持产品，v1.0 前可能有破坏性变更。
+社区维护的 Google Workspace 命令行工具，覆盖 Drive、Gmail、Calendar 等全部 Workspace API。命令面在运行时读取 Google Discovery Service 动态生成，新端点自动纳入；输出结构化 JSON，支持自动分页与 dry-run。附带 100+ Agent Skills 与 50 个工作流配方，可作为 Gemini CLI 扩展安装；提供交互式 OAuth、无头 CI 导出、Service Account 与访问令牌多种认证流程。官方指出 Google 现已提供官方版 gwscli，本工具为社区项目、处于活跃开发期、v1.0 前可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ Rust 编写的社区 CLI `gws`，运行时读取 Google Discovery Service 动态
 
 ## 能力要点
 
-- 运行时读取 Discovery Service，动态覆盖全部 Workspace API 端点
-- 内置 100+ agent skills 与 50 个 Gmail/Drive/Docs/Calendar/Sheets recipes
-- 多认证流程：gcloud、手动 OAuth、CI 导出、Service Account、预取 token
-- 支持 Model Armor 对 API 响应做 prompt injection 扫描
+- 运行时读取 Discovery Service 动态构建全部命令面
+- 附带 100+ Agent Skills 与 50 个 Gmail/Drive/Docs/Calendar/Sheets 配方
+- 支持 Gemini CLI 扩展与 OpenClaw skills 接入
+- 多认证流程：交互式 OAuth、CI 导出、Service Account、访问令牌
 
 ## 适用场景
 
-- 让 LLM agent 通过 CLI 与 skills 管理 Drive/Gmail/Calendar
-- 在 CI/headless 环境用导出凭证或 Service Account 调用 Workspace API
-- 用 +agenda、+standup-report 等助手命令生成会议与邮件摘要
+- 让 AI 代理直接管理我的 Drive、Gmail、Calendar
+- 在 CI/无头环境用凭据导出运行 Workspace 操作
+- 用 +agenda、+standup-report 等辅助命令处理日常工作流
 
 ## 场景标签
 
- · 领域:开发工具/API 客户端
+ · 领域:开发者工具/API 客户端
 
 ## 证据(README 行号)
 
 > L3: **One CLI for all of Google Workspace — built for humans and AI agents.**
-> L75: **For AI agents** — every response is structured JSON. Pair it with the included agent skills and your LLM can mana
-> L196: The repo ships 100+ Agent Skills (`SKILL.md` files) — one for every supported API, plus higher-level helpers for c
+> L74: **For AI agents** — every response is structured JSON. Pair it with the included agent skills and your LLM can mana
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `852ced62d470` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a3ef827857e2` · [字段定义](../../DATASET.md)*

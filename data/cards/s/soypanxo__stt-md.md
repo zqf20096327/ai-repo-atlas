@@ -1,6 +1,6 @@
 # soypanxo/stt-md
 
-⭐ 13 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/soypanxo/stt-md) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/soypanxo/stt-md) · 个人维护
 
 **给会议与口述用户的本地转写加摘要笔记应用**
 

@@ -1,6 +1,6 @@
 # conceptcountry/concept-rv32im
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/conceptcountry/concept-rv32im) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/conceptcountry/concept-rv32im) · 个人维护
 
 **将 RV32IM 机器编译进 27B 模型权重的研究工件库**
 

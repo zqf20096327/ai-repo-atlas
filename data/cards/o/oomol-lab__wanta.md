@@ -1,6 +1,6 @@
 # oomol-lab/wanta
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/oomol-lab/wanta) · [官网](https://wanta.ai) · 组织维护 · 中文 README
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/oomol-lab/wanta) · [官网](https://wanta.ai) · 组织维护 · 中文 README
 
 **开源桌面 AI Agent 宿主：统一承载自有与外部 Agent、工具与工作应用连接**
 

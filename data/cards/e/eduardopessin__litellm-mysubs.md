@@ -1,6 +1,6 @@
 # eduardopessin/litellm-mysubs
 
-⭐ 10 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/eduardopessin/litellm-mysubs) · [官网](https://pypi.org/project/litellm-mysubs/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/eduardopessin/litellm-mysubs) · [官网](https://pypi.org/project/litellm-mysubs/) · 个人维护
 
 **把 Claude Max/Codex/Antigravity 订阅接入 LiteLLM 的插件**
 

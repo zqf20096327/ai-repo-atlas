@@ -1,6 +1,6 @@
 # cetra-ai/cetra
 
-⭐ 7 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/cetra-ai/cetra) · [官网](https://cetra.sh/) · 组织维护
+⭐ 7 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/cetra-ai/cetra) · [官网](https://cetra.sh/) · 组织维护
 
 **自托管 LLM 与 AI agent 可观测性平台（单 Rust 二进制）**
 

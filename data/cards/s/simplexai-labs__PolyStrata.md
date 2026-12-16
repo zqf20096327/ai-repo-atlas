@@ -1,10 +1,10 @@
 # simplexai-labs/PolyStrata
 
-⭐ 2,706 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
+⭐ 2,743 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
 
-**在自己 PC 上本地运行大型 AI 模型的推理服务器**
+**在个人电脑上一键运行大型开源模型并提供本地 API**
 
-PolyStrata 在普通 PC 上运行通常需要服务器的 AI 模型，覆盖聊天、写代码和应用/编码 Agent 对接，数据不出本机。支持十四个模型，运行在两个引擎上：Qwen3.8-Flash-Next 与 Hy4-Flash 用 Strata 项目的引擎（NVIDIA/AMD 12 GB 以上显卡），其余十三个用专为 PolyStrata 编写的引擎（ Experimental，Linux 为主，多数也支持 Windows）。Windows 与 Linux 提供一键安装，在 localhost 提供 OpenAI/Anthropic API，服务器运行中可切换已安装模型。
+PolyStrata 在普通 PC 上运行十四个开源大模型，分布在两个引擎上：Qwen3.8-Flash-Next 与 Hy4-Flash 运行在 Strata 项目引擎，其余十三个运行在为 PolyStrata 编写的引擎上，后者支持将 MoE 专家权重保留在 RAM/SSD 并按预算换页，提供 --ram-experts-mib 与 --lock-experts 等内存控制参数。安装器覆盖 Windows 与 Linux，服务端在 localhost 暴露 OpenAI/Anthropic API，可在运行中切换已安装模型，附带基准测试命令与各模型的显卡/RAM 要求表。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ PolyStrata 在普通 PC 上运行通常需要服务器的 AI 模型，覆盖聊�
 
 ## 能力要点
 
-- 两个引擎运行十四个模型，服务器运行中可切换模型
-- localhost 提供 OpenAI/Anthropic 兼容 API
-- 一键安装（Windows/Linux）
-- 内置基准测试命令与专家显存/内存占用调节参数
+- 两个引擎运行十四个开源模型，可在运行中切换
+- localhost 提供 OpenAI/Anthropic API 供应用与 coding agent 接入
+- MoE 专家缓存的 RAM 预算与锁定机制（--ram-experts-mib/--lock-experts）
+- 自带 benchmark 命令（polystrata.py benchmark）与逐模型测速表
 
 ## 适用场景
 
-- 在无服务器的个人电脑上运行大模型聊天与代码生成
-- 为本地的编码 Agent（如 Claude Code）提供 API 后端
-- 在 8 GB 显存的笔记本上按量化规格运行较小模型
+- 在没有服务器的家用 PC 上运行 35B 级别开源模型
+- 给 Claude Code 等终端 coding agent 提供本地 API 后端
+- 在 8 GB 显存笔记本上跑量化 MoE 模型
+- 在本地复现与对比逐模型的 tokens/s 基准数据
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ PolyStrata 在普通 PC 上运行通常需要服务器的 AI 模型，覆盖聊�
 
 > L18: PolyStrata runs large AI models on a normal PC, models that usually need a server. They chat, write code and work
 > L21: It runs fourteen models, on two engines:
-> L24:  12 GB or more, on Windows or Linux. It also reads pictures. Its engine is the Strata project's, unchanged.
+> L26: The other thirteen run on an engine written for PolyStrata, with one NVIDIA card or two: on Linux, and all but GLM 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `951ff1d35fe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `94b01d73c908` · [字段定义](../../DATASET.md)*

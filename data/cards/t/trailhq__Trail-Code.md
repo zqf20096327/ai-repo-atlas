@@ -1,10 +1,10 @@
 # trailhq/Trail-Code
 
-⭐ 11,799 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
+⭐ 11,804 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
 
-**为团队编码 agent 提供共享代码图谱与会话记忆的 CLI**
+**给团队所有编码 Agent 提供共享代码图谱与决策记忆的 CLI**
 
-Trail-code（前身为 graft）是一个 CLI 工具，为 Claude Code、Cursor、Codex 等编码 agent 提供两部分能力：一是用 tree-sitter 在本机解析仓库生成的代码图谱（graft map），覆盖文件、函数与调用关系，支持 24 种语言、无模型无 API key；二是 learnings——从用户与 agent 的会话中保存的团队决策与经验，按个人、仓库、团队三级存储。通过 hooks 与 MCP 把图谱内容注入各 agent 的提示。README 自报基准：162 次运行中工具调用减少 46%、时间减少 60%，SWE-bench Verified 50 题解决数从 27 升至 33。需 Node 22.3+，团队工作区功能标注为 soon。
+npm 分发的 CLI 工具，为编码 Agent 提供两层共享上下文：一是用 tree-sitter 解析仓库生成的 graft map（文件/函数/调用关系图谱，无模型、无 API key、确定性构建并随代码变更刷新）；二是从会话中自动保存的 learnings（团队决策与经验），按个人/仓库/团队三处存放，仓库级随代码提交。通过 hooks 注入 prompt、经 MCP 提供工具，并在 PR 前用 trail check 比对变更与已有决策。README 自述基准数据：SWE-bench Verified 33/50 对 27/50、162 次运行节省 32% 成本与 60% 时间（自报数字）。需 Node 22.3+（20.16 亦可）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Trail-code（前身为 graft）是一个 CLI 工具，为 Claude Code、Cursor�
 
 ## 能力要点
 
-- tree-sitter 解析的代码图谱：文件/函数/调用关系，24 种语言，确定性、无模型、无网络
-- 从会话中自动保存 learnings，分个人（~/.trail）、仓库（.trail/ 提交）、团队三级
-- 通过 Claude Code hooks、MCP 工具与指令文件接入多种编码 agent
-- trail check 在 PR 前比对仓库 learnings，提示与既有决策冲突的改动
+- tree-sitter 解析的 graft map：24 种语言的符号与调用关系图谱，无需模型与网络
+- learnings 机制：从会话自动保存决策，随代码提交，新人克隆即得
+- hooks/MCP 双通道接入 Claude Code、Codex、Cursor 等 Agent
+- trail check 在 PR 前标记与团队既有决策冲突的变更
 
 ## 适用场景
 
-- 让 agent 跨会话记住团队在代码上的决策，避免重复探索
-- 新成员的 agent 直接从队友已有的 learnings 起步
-- 在 PR 前检查改动是否推翻了团队此前的决定
+- 让编码 Agent 跳过重复探索，直接定位相关文件与函数
+- 把团队的实现决策沉淀下来，避免队友的 Agent 走回头路
+- 多 Agent（Claude Code/Cursor/Codex）共用一份代码上下文
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: ### The self-learning context layer for coding agents.
+> L5: Trail-code gives Claude Code, Cursor, Codex and other coding agents a map of your code, and what your team has learn
 > L56: 1. **The graft map: your code.** `trail init` parses your repo with tree-sitter into a map of every file, function 
+> L110: - **The right code with every prompt.** In Claude Code, hooks add the matching files and functions to each prompt,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `f61ee66e7dff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `44345744aafb` · [字段定义](../../DATASET.md)*

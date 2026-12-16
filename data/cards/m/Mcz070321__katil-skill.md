@@ -1,6 +1,6 @@
 # Mcz070321/katil-skill
 
-⭐ 6 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Mcz070321/katil-skill) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Mcz070321/katil-skill) · 个人维护 · 中文 README
 
 **给 AI 创作者的影视导演技能包：把需求变成双语视频提示词**
 

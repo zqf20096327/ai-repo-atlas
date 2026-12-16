@@ -1,6 +1,6 @@
 # ruanchaves/hashformers
 
-⭐ 79 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ruanchaves/hashformers) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ruanchaves/hashformers) · 个人维护
 
 **给 NLP 开发者：Transformer+beam search 的本地标签/标识符分词库**
 

@@ -1,6 +1,6 @@
 # infiniflow/ragflow
 
-⭐ 95,552 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/infiniflow/ragflow) · [官网](https://ragflow.io) · 组织维护
+⭐ 95,584 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/infiniflow/ragflow) · [官网](https://ragflow.io) · 组织维护
 
 **为开发者与企业提供 RAG 引擎与上下文基础设施**
 

@@ -1,10 +1,10 @@
 # zexadev/gemini-web2api-go
 
-⭐ 1,274 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/gemini-web2api-go) · 个人维护 · 中文 README
+⭐ 1,278 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zexadev/gemini-web2api-go) · 个人维护 · 中文 README
 
-**把 Gemini 网页端反代成 OpenAI 兼容 API 的自托管网关**
+**自托管反代：把 Gemini 网页端变成 OpenAI 兼容 API，无需 Google API key**
 
-单 Go 二进制的自托管代理：直接反代 gemini.google.com 浏览器协议，不依赖 Google API Key。对外提供 OpenAI 兼容 `/v1/chat/completions`、Gemini 原生 `/v1beta` 接口、`/v1/videos` 异步视频生成与 `/mcp` MCP server（联网搜索/生图/音乐/视频工具）。运维机制包括 Chrome 146 TLS 指纹模拟、多账号 Cookie 池自动续期、代理池熔断轮转、strict_model 防静默降级（降级回 429）、中文管理面板与 SQLite/MySQL/PostgreSQL 持久化。匿名账号可跑，付费号 cookie 解锁更多模型；prompt 与回复内容不入库，仅存元数据。
+用 Go 编写的自托管代理服务，逆向 gemini.google.com 网页协议，在同一端口提供 OpenAI 兼容接口（/v1/chat/completions、/v1/responses）、Gemini 原生格式接口（/v1beta）和 MCP 工具（联网搜索/生图/音乐/视频）。支持多 Google 账号 cookie 池自动续期、代理池熔断轮转、strict_model 模型降级防护、中文管理面板、SQLite/MySQL/PostgreSQL 持久化。单二进制分发，需自有 Google 账号（部分模型需付费账号 cookie）；非官方 API，依赖网页协议稳定性。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 同一端口提供 OpenAI 兼容、Gemini 原生格式与 MCP 工具三类接口
-- Cookie 池多账号轮转 + 代理池熔断，每个出口 IP 独立限流
-- strict_model 防静默降级：降级回答换号重试，全池降级回 429
-- 单二进制交叉编译 6 平台，内置中文管理面板与 30 天请求明细
+- OpenAI 兼容 + Gemini 原生 + /v1/videos 异步视频生成三类接口同端口提供
+- Cookie 池自动续期保活 + 代理池熔断轮转，每出口 IP 独立限流
+- strict_model：静默降级不算成功，换号重试，全池降级回 429
+- MCP server 暴露联网搜索/生图/音乐/视频工具，复用账号池
 
 ## 适用场景
 
-- 给 Cherry Studio / ChatBox 等本地客户端接入 Gemini 网页端模型
-- 在 newapi / one-api 中建渠道统一管理模型接入
-- 让 Claude Desktop / Claude Code 通过 MCP 调用联网搜索与生图工具
-- 自托管视频生成任务队列并按账号额度自动换号
+- 给 OpenAI 兼容客户端（Cherry Studio/dify/newapi）接入 Gemini 网页端模型
+- 给 Claude Desktop/Cursor 等 MCP 客户端提供搜索与生图/视频工具
+- 多账号管理网页端额度，避免单号限流
 
 ## 场景标签
 
-`模型网关` `视频生成` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Gemini web → OpenAI-compatible API.** A self-hosted proxy that turns the free gemini.google.com web app into `/v1/
 > L18: 把 Google Gemini 网页端反代成 OpenAI 兼容 API，同一端口还提供 Gemini 原生接口和 MCP 工具。**单二进制**，**零账号**（匿名可跑），**Chrome 146 真指纹**，**SQLite
+> L33: 不是 Google 官方 API（generativelanguage.googleapis.com）的二次封装——**直接反代浏览器协议**，所以**不需要 Google API Key、不需要付费配额**。
 > L53: - OpenAI 兼容：`/v1/chat/completions`、`/v1/models`、`/v1/responses`
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0f02ffb73917` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `215328caf785` · [字段定义](../../DATASET.md)*

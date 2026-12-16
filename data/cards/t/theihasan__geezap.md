@@ -1,6 +1,6 @@
 # theihasan/geezap
 
-⭐ 130 · PHP · 推送 2026-03-17 · [GitHub](https://github.com/theihasan/geezap) · [官网](http://geezap.com) · 个人维护
+⭐ 130 · PHP · 推送 2026-12-15 · [GitHub](https://github.com/theihasan/geezap) · [官网](http://geezap.com) · 个人维护
 
 **Laravel 职位聚合平台：统一搜索多平台职位并带 AI 求职信生成**
 

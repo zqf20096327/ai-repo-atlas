@@ -1,6 +1,6 @@
 # speardragon/herdr-bot
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/speardragon/herdr-bot) · [官网](https://github.com/speardragon/herdr-bot/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/speardragon/herdr-bot) · [官网](https://github.com/speardragon/herdr-bot/releases/latest) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex/Grok 等 agent 以 bot 身份互相聊天的 macOS 应用**
 

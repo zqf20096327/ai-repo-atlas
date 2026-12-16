@@ -1,6 +1,6 @@
 # ChamiTea1/bilibili_profiler
 
-⭐ 10 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ChamiTea1/bilibili_profiler) · [官网](chami.asia) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ChamiTea1/bilibili_profiler) · [官网](chami.asia) · 个人维护 · 中文 README
 
 **分析B站弹幕发送者画像的本地工具，含LLM判定**
 

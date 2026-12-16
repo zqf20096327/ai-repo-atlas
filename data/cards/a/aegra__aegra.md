@@ -1,10 +1,10 @@
 # aegra/aegra
 
-⭐ 1,366 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aegra/aegra) · [官网](https://aegra.dev) · 组织维护
+⭐ 1,367 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aegra/aegra) · [官网](https://aegra.dev) · 组织维护
 
-**自托管 AI Agent 后端，替代 LangSmith Deployments**
+**LangGraph agent 的自托管后端：兼容 LangSmith Deployments API**
 
-基于 FastAPI 与 PostgreSQL 的自托管 Agent 部署后端，兼容 LangGraph SDK 与 Agent Protocol，无需修改现有 LangGraph 代码即可运行。提供 Redis 任务队列的 Worker 架构、定时任务、Webhook、SSE 流式输出、人机协作审批门、pgvector 语义存储与 OpenTelemetry 追踪扇出。支持 JWT/OAuth/Firebase 认证，提供 CLI 初始化项目，可经 Docker、PaaS 或 Kubernetes 部署。
+基于 FastAPI 与 PostgreSQL 的自托管 agent 部署后端，声称是 LangSmith Deployments 的 drop-in 替代：沿用 LangGraph SDK 与 API，代码无需修改即可接入。提供 Redis 任务队列的 worker 架构（每实例 30 并发、租约崩溃恢复、多实例横向扩展）、定时任务、Webhooks、SSE 流式输出、JWT/OAuth/Firebase 认证、pgvector 语义存储与 OpenTelemetry 追踪。要求 Python 3.12+ 与 Docker/Podman，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 使用相同 LangGraph SDK 与 API 的自托管部署后端
-- Redis 任务队列、租约式崩溃恢复与多实例水平扩展
-- 定时任务、Webhook、审批门与 SSE 流式重连
-- pgvector 语义存储与 OTLP 追踪扇出
+- 兼容 LangGraph SDK 与 Agent Protocol，现有代码无需改动接入
+- Redis worker 架构：租约崩溃恢复与多实例横向扩展
+- MCP 支持：可将部署的 agent 作为工具供 MCP 客户端调用
+- pgvector 语义存储与 OpenTelemetry 多后端追踪
 
 ## 适用场景
 
-- 在自己的服务器上运行 LangGraph Agent 而不依赖托管云
-- 给 Agent 应用配置自定义 JWT/OAuth 认证
-- 为 Agent 运行设置定时触发与完成回调
-- 将追踪数据发送到 Langfuse、Phoenix 等 OTLP 后端
+- 在自己的服务器上部署 LangGraph agent 并管理运行
+- 替代托管平台以掌控 agent 数据驻留与数据库
+- 为 agent 应用添加定时任务、Webhook 与人工审批环节
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 基础设施/agent 运行平台
 
 ## 证据(README 行号)
 
-> L5:  Self-hosted LangSmith Deployments alternative. Your infrastructure, your rules.
 > L18: Aegra is a drop-in replacement for LangSmith Deployments. Use the same LangGraph SDK, same APIs, but run it on your
-> L84: - **Persistent state** - PostgreSQL checkpoints via LangGraph
+> L80: - **Worker architecture** - Redis job queue with 30 concurrent runs per instance, lease-based crash recovery, and h
+> L127: - LangGraph - State management & graph execution
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `31714b65c448` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `37126bd04cf0` · [字段定义](../../DATASET.md)*

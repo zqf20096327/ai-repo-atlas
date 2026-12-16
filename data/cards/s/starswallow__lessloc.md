@@ -1,6 +1,6 @@
 # starswallow/lessloc
 
-⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/starswallow/lessloc) · [官网](https://lessloc.org) · 个人维护
+⭐ 55 · JavaScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/starswallow/lessloc) · [官网](https://lessloc.org) · 个人维护
 
 **约束 AI 编程代理少写代码的钩子/插件工具**
 

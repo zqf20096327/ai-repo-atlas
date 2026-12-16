@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
 
 **面向 AI Agent 的推理网关与可验证控制面，降低尾延迟与故障**
 

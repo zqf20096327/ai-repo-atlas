@@ -1,6 +1,6 @@
 # denoland/skills
 
-⭐ 102 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/denoland/skills) · 组织维护
+⭐ 103 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/denoland/skills) · 组织维护
 
 **Deno 官方维护的 AI 编程助手技能包：教助手用 Deno**
 

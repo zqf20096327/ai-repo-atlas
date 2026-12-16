@@ -1,6 +1,6 @@
 # nyldn/claude-octopus
 
-⭐ 4,578 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,580 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
 **为 Claude Code 等宿主引入多模型共识审查的插件**
 

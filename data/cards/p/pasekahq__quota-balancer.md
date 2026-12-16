@@ -1,6 +1,6 @@
 # pasekahq/quota-balancer
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/pasekahq/quota-balancer) · 组织维护
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/pasekahq/quota-balancer) · 组织维护
 
 **为编码 agent 订阅做配额预调度与可选模型网关的工具**
 

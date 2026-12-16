@@ -1,6 +1,6 @@
 # hollobit/ai-native
 
-⭐ 83 · HTML · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/hollobit/ai-native) · 个人维护
+⭐ 84 · HTML · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/hollobit/ai-native) · 个人维护
 
 **面向企业与个人读者的韩文 AI 原生时代开放电子书（445 页）**
 

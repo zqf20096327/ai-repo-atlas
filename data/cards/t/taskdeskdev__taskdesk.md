@@ -1,6 +1,6 @@
 # taskdeskdev/taskdesk
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
+⭐ 168 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
 
 **自托管的后台 AI agent 编排平台：任务跑完才来找你**
 

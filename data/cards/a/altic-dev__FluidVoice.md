@@ -1,6 +1,6 @@
 # altic-dev/FluidVoice
 
-⭐ 13,577 · Swift · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
+⭐ 13,591 · Swift · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
 
 **macOS 本地语音听写应用：设备端转写与本地 AI 文本清理**
 

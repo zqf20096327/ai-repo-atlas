@@ -1,6 +1,6 @@
 # anojndr/grok.com-to-openai
 
-⭐ 18 · Python · 推送 2026-10-01 · [GitHub](https://github.com/anojndr/grok.com-to-openai) · 个人维护
+⭐ 18 · Python · 推送 2026-12-16 · [GitHub](https://github.com/anojndr/grok.com-to-openai) · 个人维护
 
 **把 grok.com 免费网页账号转成 OpenAI 兼容 API 的代理**
 

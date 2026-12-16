@@ -1,6 +1,6 @@
 # Speech-Synthesis/AAA_Baselines
 
-⭐ 19 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Speech-Synthesis/AAA_Baselines) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Speech-Synthesis/AAA_Baselines) · 组织维护
 
 **多层声纹认证系统：深伪检测+说话人验证+短语核验**
 

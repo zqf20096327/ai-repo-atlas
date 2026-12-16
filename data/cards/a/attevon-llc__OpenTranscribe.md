@@ -1,6 +1,6 @@
 # attevon-llc/OpenTranscribe
 
-⭐ 122 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/attevon-llc/OpenTranscribe) · [官网](http://docs.opentranscribe.app) · 组织维护
+⭐ 123 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/attevon-llc/OpenTranscribe) · [官网](http://docs.opentranscribe.app) · 组织维护
 
 **自托管音视频转写平台，提供说话人分离、检索与协作**
 

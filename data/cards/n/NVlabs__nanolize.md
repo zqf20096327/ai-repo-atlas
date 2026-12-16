@@ -1,10 +1,10 @@
 # NVlabs/nanolize
 
-⭐ 1,320 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 1,366 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
-**用编码 Agent 将任意仓库重写为省 token 的 nano 版本**
+**把任意代码库改写为行为保留的 nano 精简版**
 
-nanolize 以插件/MCP 服务器形式接入用户已有的编码 Agent（Claude Code、Codex、Gemini CLI 等），由 Agent 对指定仓库执行重写，目标是减少 token 消耗并保留选定行为。运行过程在独立分支的 nanolize-runs 目录中进行，不触碰原 checkout；本地页面可选保留能力，支持 unattended 模式与 Slack 集群文档。附带 23 个已发布的 nano 仓库示例与 1,318 条冻结行为检查结果，需 Python 3.11+、Git 与已登录的编码 Agent。
+nanolize 是一个由编码 agent 驱动的代码库精简工具：安装后指定一个仓库，由用户已在使用的编码 agent（Claude Code、Codex、Gemini 等）执行改写，目标是在保留既有行为检查通过的前提下降低读取/编辑/运行代码的 token 开销。改写通过 agent 插件或 MCP 服务器（nanolize serve）接入，本地页面可选择保留的能力，支持 scope/unattended 等运行参数。所有改动落在 nanolize-runs/ 下的独立分支，不触碰原 checkout；Python 3.11+ 与 Git 为必要条件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ nanolize 以插件/MCP 服务器形式接入用户已有的编码 Agent（Claude
 
 ## 能力要点
 
-- 以 Claude Code 插件或 MCP 服务器（nanolize serve）接入已有编码 Agent
-- 重写工作全部在独立分支进行，不改动原 checkout 或分支
-- 23 个示例仓库全部通过 1,318/1,318 冻结行为检查
-- 提供 CLI 运行参数（scope/parallel/pair/carry 等）与中文手册
+- 以 agent 插件或 MCP 服务器（nanolize serve）形式接入已有编码 agent
+- 改写仅发生在 nanolize-runs/ 独立分支，不触碰原 checkout
+- 23 个示例重写仓库附 1,318/1,318 冻结行为检查结果
+- 支持 scope/parallel/pair/carry/untested/performance 等运行选项及 Slurm 集群
 
 ## 适用场景
 
-- 降低编码 Agent 读取和编辑大型代码库的 token 开销
-- 为目标仓库生成保留选定行为的精简版本
-- 在 Slurm 集群等环境批量执行仓库重写
+- 为 agent 高频读写的仓库降低 token 消耗
+- 在保留行为检查的约束下精简开源依赖库
+- 在 Slurm 集群上批量执行仓库重写任务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ nanolize 以插件/MCP 服务器形式接入用户已有的编码 Agent（Claude
 
 ## 证据(README 行号)
 
-> L20: Agents write more of our code every day, and codebases bloat. Bloat is cognitive load. Agents pay for it in tokens,
-> L46: 2. Add the plugin to your agent (or start the MCP server directly with `nanolize serve` in any other MCP client):
+> L18: ## 💡 Rewrite any repo into a nano one, and keep every behavior you want.
+> L48: 2. Add the plugin to your agent (or start the MCP server directly with `nanolize serve` in any other MCP client):
+> L30: *nanolize* needs Python 3.11+, Git, and a logged-in coding agent. Claude Code and Gemini runners also need `bwrap` 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `9c5f2b6506c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `36cb4c71bc67` · [字段定义](../../DATASET.md)*

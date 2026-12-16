@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/MovieRoll
 
-⭐ 786 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://tencent-hunyuan.github.io/MovieRoll/) · 组织维护 · 中文 README
+⭐ 804 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://tencent-hunyuan.github.io/MovieRoll/) · 组织维护 · 中文 README
 
 **长视频生成框架：支持单/多事件控制的 T2V 与 I2V**
 

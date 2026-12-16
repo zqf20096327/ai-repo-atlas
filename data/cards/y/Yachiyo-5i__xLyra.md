@@ -1,6 +1,6 @@
 # Yachiyo-5i/xLyra
 
-⭐ 36 · Go · AGPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/Yachiyo-5i/xLyra) · [官网](https://xlyra.yachiyo.im) · 组织维护 · 中文 README
+⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Yachiyo-5i/xLyra) · [官网](https://xlyra.yachiyo.im) · 组织维护 · 中文 README
 
 **自托管多站点 AI 网关与控制平面：统一路由多家上游**
 

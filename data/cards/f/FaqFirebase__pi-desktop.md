@@ -1,6 +1,6 @@
 # FaqFirebase/pi-desktop
 
-⭐ 486 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/FaqFirebase/pi-desktop) · [官网](https://pi-desktop.com) · 组织维护 · 中文 README
+⭐ 487 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/FaqFirebase/pi-desktop) · [官网](https://pi-desktop.com) · 组织维护 · 中文 README
 
 **为 Pi / oh-my-pi 编码 agent 提供的免费开源桌面 GUI**
 

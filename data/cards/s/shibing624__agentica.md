@@ -1,6 +1,6 @@
 # shibing624/agentica
 
-⭐ 373 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/shibing624/agentica) · [官网](https://shibing624.github.io/agentica/) · 个人维护 · 中文 README
+⭐ 373 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/shibing624/agentica) · [官网](https://shibing624.github.io/agentica/) · 个人维护 · 中文 README
 
 **给个人开发者的多端 AI Agent 工作台与框架**
 

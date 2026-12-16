@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-ai-game-generation
 
-⭐ 59 · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/Anil-matcha/awesome-ai-game-generation) · 个人维护
+⭐ 60 · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/Anil-matcha/awesome-ai-game-generation) · 个人维护
 
 **AI 游戏生成工具与研究策展清单（世界模型到资产生成）**
 

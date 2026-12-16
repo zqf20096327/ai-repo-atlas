@@ -1,6 +1,6 @@
 # XRSPACE-Inc/perxona-connect-kit
 
-⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护
+⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护
 
 **给 Web 应用添加会说话 3D AI 头像的 SDK 工具包**
 

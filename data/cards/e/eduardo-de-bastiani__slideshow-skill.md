@@ -1,6 +1,6 @@
 # eduardo-de-bastiani/slideshow-skill
 
-⭐ 74 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
+⭐ 74 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
 
 **让 agent 生成可离线播放的单文件 HTML 幻灯片的技能**
 

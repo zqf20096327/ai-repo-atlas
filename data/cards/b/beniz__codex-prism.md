@@ -1,6 +1,6 @@
 # beniz/codex-prism
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/beniz/codex-prism) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/beniz/codex-prism) · 个人维护
 
 **科研写作桌面应用：并行 Codex 会话协作写 LaTeX 论文/幻灯片**
 

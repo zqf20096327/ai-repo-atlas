@@ -1,6 +1,6 @@
 # brycewang-stanford/StatsPAI
 
-⭐ 396 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护
+⭐ 397 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护
 
 **为实证研究者提供 Python 原生的 Stata/R 因果推断替代路径**
 

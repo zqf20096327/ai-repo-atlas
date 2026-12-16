@@ -1,6 +1,6 @@
 # egeominotti/bunqueue
 
-⭐ 602 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 602 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
 **给后台任务与 AI/GPU 应用提供的作业队列，默认 SQLite 存储**
 

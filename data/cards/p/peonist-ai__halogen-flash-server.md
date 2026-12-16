@@ -1,10 +1,10 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,637 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,642 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
-**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen 系列**
+**在 AMD Strix Halo 上以 OpenAI/Anthropic API 运行 Qwen3.8 系列的本地推理服务器**
 
-针对单一 GPU（AMD Ryzen AI Max+ 395/Strix Halo）与特定模型家族逐 kernel 编写的本地推理服务器：通过一个端口同时提供 OpenAI 与 Anthropic 兼容 API，附带 NPU 小模型支持。内置投机解码（draft head 与 prompt lookup）并声明输出与贪心解码字节一致；支持多会话并发（KV slots）、/metrics 与 /slots 监控、自有微调量化（halogen quant）、直接读取 llama.cpp GGUF。以容器镜像分发，README 强调仅在唯一硬件上运行。
+针对单一 GPU（AMD Ryzen AI Max+ 395/Strix Halo）与特定模型家族手写内核的推理服务器，提供 OpenAI 兼容 API 与 Anthropic Messages API；主打 agent 长会话场景的首 token 延迟与 prefill 速度，附带投机解码输出一致性保证、4.16 bpw 量化检查点、GGUF 直接读取、NPU 小模型服务，以及 Qwen4-35B-A3B 多会话并发。通过 Docker/podman 镜像分发，权重从 Hugging Face 下载；仅支持这一类硬件，无通用移植层。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单端口同时提供 OpenAI 与 Anthropic 兼容 API
-- 投机解码带输出一致性保证（temperature 0 下字节等同贪心解码）
-- 直接运行 llama.cpp GGUF 文件，无需转换
-- 支持自有微调量化为 halogen checkpoint，NPU 小模型服务
+- 针对单一 GPU 与模型家族编写内核，无通用运行时与回退路径
+- 同一端口提供 OpenAI 兼容 API 与 Anthropic Messages API，面向 coding agent 客户端（Codex、Claude Code）
+- 温度 0 下输出与串行贪心解码逐字节一致的投机解码保证
+- 可直接读取 llama.cpp GGUF 文件，并提供 `halogen quant` 量化自有微调
 
 ## 适用场景
 
-- 在 Strix Halo 机器上为 coding agent 提供本地长上下文推理
-- 用 OpenAI/Anthropic 兼容接口接入 Codex、Claude Code 等客户端
-- 同时服务多个会话的本地 LLM 部署（KV slots 配置）
+- 在 Strix Halo 机器上本地为 coding agent 提供长上下文模型后端
+- 用 OpenAI 兼容客户端接入本地 Qwen3.8 系列模型
+- 在同一台机器上以 64 路并发会话服务 Qwen4-35B-A3B
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **halogen™ is the fastest way to run Qwen3.8-Flash-Next on AMD Strix Halo,
-> L39: OpenAI-compatible API you use. Prefill barely decays with depth: 131,072
+> L9: Every kernel is written for this one GPU and this one model family. No
 > L102: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
+> L115: podman run --rm -p 8731:8731 \
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `673ad09e4f32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `df04afaf4367` · [字段定义](../../DATASET.md)*

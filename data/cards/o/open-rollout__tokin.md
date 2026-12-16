@@ -1,6 +1,6 @@
 # open-rollout/tokin
 
-⭐ 164 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/open-rollout/tokin) · 组织维护
+⭐ 164 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/open-rollout/tokin) · 组织维护
 
 **让任意 agent harness 以 token 级会话接入推理引擎**
 

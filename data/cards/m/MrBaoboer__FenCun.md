@@ -1,6 +1,6 @@
 # MrBaoboer/FenCun
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/MrBaoboer/FenCun) · [官网](https://fencun.vercel.app) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/MrBaoboer/FenCun) · [官网](https://fencun.vercel.app) · 个人维护 · 中文 README
 
 **香水使用决策 Agent：按实时天气与场合从你的香柜推荐今天用哪瓶怎么用**
 

@@ -1,6 +1,6 @@
 # thecompez/ai-for-modern-cpp
 
-⭐ 31 · CMake · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/thecompez/ai-for-modern-cpp) · 个人维护
+⭐ 31 · CMake · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/thecompez/ai-for-modern-cpp) · 个人维护
 
 **教 AI 编码代理写安全现代 C++20/23/26 的可执行知识库**
 

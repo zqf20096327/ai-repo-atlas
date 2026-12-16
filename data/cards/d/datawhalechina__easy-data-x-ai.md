@@ -1,6 +1,6 @@
 # datawhalechina/easy-data-x-ai
 
-⭐ 232 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/datawhalechina/easy-data-x-ai) · [官网](https://datawhalechina.github.io/easy-data-x-ai/) · 组织维护 · 中文 README
+⭐ 233 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/datawhalechina/easy-data-x-ai) · [官网](https://datawhalechina.github.io/easy-data-x-ai/) · 组织维护 · 中文 README
 
 **面向 AI 爱好者的数据与 AI 基础入门教程**
 

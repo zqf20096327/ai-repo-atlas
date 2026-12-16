@@ -1,6 +1,6 @@
 # 28naem-del/mnemosyne
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/28naem-del/mnemosyne) · [官网](https://mnemosy.ai) · 个人维护
+⭐ 166 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/28naem-del/mnemosyne) · [官网](https://mnemosy.ai) · 个人维护
 
 **AI agent 的本地可审计长期记忆库，单 SQLite 文件**
 

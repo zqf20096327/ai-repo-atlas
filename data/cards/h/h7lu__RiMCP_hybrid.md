@@ -1,6 +1,6 @@
 # h7lu/RiMCP_hybrid
 
-⭐ 46 · C# · MIT · 推送 2026-02-19 · [GitHub](https://github.com/h7lu/RiMCP_hybrid) · 个人维护 · 中文 README
+⭐ 45 · C# · MIT · 推送 2026-02-19 · [GitHub](https://github.com/h7lu/RiMCP_hybrid) · 个人维护 · 中文 README
 
 **RimWorld 源码与 XML 定义的混合检索 MCP 服务器，供 AI 助手调用**
 

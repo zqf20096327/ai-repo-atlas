@@ -1,6 +1,6 @@
 # microsoft/Build-CLI
 
-⭐ 296 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/Build-CLI) · [官网](https://build.microsoft.com) · 组织维护
+⭐ 297 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/Build-CLI) · [官网](https://build.microsoft.com) · 组织维护
 
 **把 Microsoft 大会议程接入终端的 GitHub Copilot CLI 技能**
 

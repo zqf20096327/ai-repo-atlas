@@ -1,6 +1,6 @@
 # vllm-project/vllm-metal
 
-⭐ 2,089 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/vllm-project/vllm-metal) · [官网](https://docs.vllm.ai/projects/vllm-metal) · 组织维护
+⭐ 2,091 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vllm-project/vllm-metal) · [官网](https://docs.vllm.ai/projects/vllm-metal) · 组织维护
 
 **让 vLLM 在 Apple Silicon Mac GPU 上运行的社区硬件插件**
 

@@ -1,6 +1,6 @@
 # stanfordmlgroup/ngboost
 
-⭐ 1,915 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/stanfordmlgroup/ngboost) · 组织维护
+⭐ 1,915 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/stanfordmlgroup/ngboost) · 组织维护
 
 **不确定性预测的梯度提升 Python 库：输出概率分布**
 

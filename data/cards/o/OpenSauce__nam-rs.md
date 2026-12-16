@@ -1,6 +1,6 @@
 # OpenSauce/nam-rs
 
-⭐ 20 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OpenSauce/nam-rs) · [官网](https://docs.rs/nam-rs) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OpenSauce/nam-rs) · [官网](https://docs.rs/nam-rs) · 组织维护
 
 **给音频开发者的纯 Rust 实时 NAM 模型推理库**
 

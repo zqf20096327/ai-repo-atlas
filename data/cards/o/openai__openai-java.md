@@ -1,10 +1,10 @@
 # openai/openai-java
 
-⭐ 1,581 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openai/openai-java) · 组织维护
+⭐ 1,581 · Kotlin · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**Java 应用接入 OpenAI REST API 的官方 SDK**
+**OpenAI 官方 Java SDK：在 Java 应用中调用 OpenAI REST API**
 
-OpenAI 官方 Java SDK，通过 Maven Central 分发，让 Java 应用调用 OpenAI REST API。主要接口为 Responses API，支持同步与异步客户端、SSE/JSONL 流式响应、结构化输出（可从 Java 类派生 JSON schema）、响应历史归一化与流式累加助手。客户端可经系统属性或环境变量配置，并提供 Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证；另有可选 openai-java-bedrock 构件调用 Amazon Bedrock 上的 OpenAI 兼容 API。SDK 构件要求 Java 8 或更高版本。
+OpenAI 官方发布的 Java 库，提供对 OpenAI REST API 的便捷访问。以 Gradle/Maven 依赖形式发布到 Maven Central，要求 Java 8 及以上。支持 Responses API 生成文本、SSE/JSONL 流式响应、结构化输出（JSON Schema 映射到 Java 类）、同步/异步客户端、Responses 历史归一化，以及通过系统属性或环境变量配置 API key、baseUrl 等选项。另提供可选的 openai-java-bedrock 模块，可用 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容 API；支持工作负载身份认证（Kubernetes、Azure、GCP）。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ OpenAI 官方 Java SDK，通过 Maven Central 分发，让 Java 应用调用 Ope
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 官方 SDK，经 Maven Central 分发，Gradle/Maven 均可引入
-- 支持 Responses API、流式响应与结构化输出（JSON schema）
-- 支持 Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证
-- 可选 openai-java-bedrock 构件以 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
+- 提供 Responses API 文本生成与 SSE/JSONL 流式响应（含 ResponseAccumulator 累积助手）
+- 结构化输出：从 Java 类派生 JSON Schema 并反序列化为类型实例
+- 支持同步与异步客户端、系统属性/环境变量双通道配置
+- 可选 Bedrock 模块以 AWS 凭证签名调用，支持 K8s/Azure/GCP 工作负载身份认证
 
 ## 适用场景
 
-- 在 Java 后端应用中生成文本或结构化输出
-- 以流式方式消费模型响应并逐块处理
-- 云环境（K8s/Azure/GCP）下用短期凭证替代长期 API key 认证
-- 在 AWS Bedrock 上调用 OpenAI 兼容接口
+- 在 Java 后端应用中接入 OpenAI 模型生成文本
+- 用 Java 类定义 JSON Schema 获取结构化模型输出
+- 在 Kubernetes/Azure/GCP 云环境中用短期令牌认证调用 API
+- 通过 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `100f2c531468` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b95982842071` · [字段定义](../../DATASET.md)*

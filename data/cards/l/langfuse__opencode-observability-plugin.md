@@ -1,6 +1,6 @@
 # langfuse/opencode-observability-plugin
 
-⭐ 38 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/langfuse/opencode-observability-plugin) · [官网](https://langfuse.com/) · 组织维护
+⭐ 39 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/langfuse/opencode-observability-plugin) · [官网](https://langfuse.com/) · 组织维护
 
 **将 OpenCode 会话遥测追踪发送到 Langfuse 的插件**
 

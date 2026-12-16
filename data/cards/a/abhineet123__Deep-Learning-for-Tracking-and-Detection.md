@@ -1,6 +1,6 @@
 # abhineet123/Deep-Learning-for-Tracking-and-Detection
 
-⭐ 2,516 · HTML · 推送 2026-03-09 · [GitHub](https://github.com/abhineet123/Deep-Learning-for-Tracking-and-Detection) · 个人维护
+⭐ 2,515 · HTML · 推送 2026-03-09 · [GitHub](https://github.com/abhineet123/Deep-Learning-for-Tracking-and-Detection) · 个人维护
 
 **深度学习目标检测与跟踪的论文/代码资源合集**
 

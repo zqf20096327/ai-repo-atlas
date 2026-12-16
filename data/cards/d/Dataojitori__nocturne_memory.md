@@ -2,9 +2,9 @@
 
 ⭐ 1,453 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dataojitori/nocturne_memory) · [官网](https://misaligned.top/memory) · 个人维护 · 中文 README
 
-**给 MCP Agent 提供可回滚、可视化的长期记忆服务器**
+**面向 MCP Agent 的长期记忆服务器：跨会话/跨模型的持久化图状记忆**
 
-基于 Model Context Protocol 的独立记忆服务器，用 SQLite/PostgreSQL 存储以 URI 路径组织的图状记忆，AI 通过 7 个 MCP 工具读写记忆；每条写入自动生成快照，人类可通过 Dashboard 做 diff 审计、回滚与清理。支持条件触发、关键词自动超链接、system://boot 启动身份加载、Namespace 多人格隔离，兼容 stdio/SSE/Streamable HTTP 传输。项目声明已转入维护模式，功能更新由升级版 Horon 接棒。
+以独立 MCP Server 形式运行，为 AI 客户端提供可回滚、可视化的长期记忆：记忆按 URI 层级组织为图状结构，支持 AI 自主增删改记忆（全 CRUD）、基于 disclosure 的条件触发召回、Aho-Corasick 关键词自动超链接，以及 system://boot 启动身份协议。提供浏览器 Dashboard 做记忆树浏览、diff 审计与一键回滚，每次 AI 写入自动生成版本快照，清理需人工确认。与任何支持 stdio/SSE 的 MCP 客户端配合使用，支持多人格命名空间隔离。自 v 起仅维护更新，新功能由 Horon 与 AISoulKeeper 承接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 个 MCP 工具：读取/创建/更新/删除/别名/触发词/全文搜索
-- 每次 AI 操作自动快照，Dashboard 可视化 diff 一键回滚
-- system://boot 启动协议加载核心身份记忆
-- Namespace 隔离支持多个 Agent 独立记忆空间
+- URI 图路由记忆结构，别名支持多维关联网络
+- AI 全 CRUD 自主写记忆，每次写入自动快照可回滚
+- Disclosure 条件触发召回与 Aho-Corasick 自动超链接
+- system://boot 启动身份协议与可视化 Dashboard 审计
 
 ## 适用场景
 
-- 让 AI 助手在跨会话、跨客户端场景下保留长期记忆
-- 同时维护多个 AI 人格的独立记忆库
-- 需要人工审计并回滚 AI 记忆变更的团队
+- 让 Claude Code / Cursor 等 MCP 客户端的 AI 跨会话保留记忆与人格
+- 同时运行多个 AI 人格并隔离各自记忆空间
+- 通过 Dashboard 审查、回滚 AI 对自身记忆的修改
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: **一句话**：让你的 AI 跨会话、跨模型地记住自己是谁。基于 MCP 协议的长期记忆服务器。
-> L255: Nocturne Memory 采用极简但高可用（High-Availability）的 **SQLite/PostgreSQL + URI Routing** 架构，完全开源，可本地单机运行，亦可上云实现多设备状态同步。支持通
-> L263: |**AI Interface**|MCP Server (stdio / SSE / Streamable HTTP)|AI Agent 读写记忆的接口|
+> L13: **In one line**: Let your AI remember who it is — across sessions, across models. An MCP-based long-term memory ser
+> L39: Compatible with any MCP client (OpenClaw / Cursor / Windsurf / GitHub Copilot / Cline / OpenCode / Gemini CLI / Ope
+> L99: Nocturne Memory stores memories in a standalone MCP Server, **bound to no LLM**.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `dedb654c1ff9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1cbe53b4490f` · [字段定义](../../DATASET.md)*

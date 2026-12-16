@@ -1,36 +1,35 @@
 # lixiaoxiao9888-create/manju-laoli-skill
 
-⭐ 3,876 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 个人维护 · 中文 README
+⭐ 3,896 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 个人维护 · 中文 README
 
-**给 AI 助手用的 AIGC 短剧/漫剧全流程创作规则库**
+**给 AI 助手执行的 AIGC 短剧/漫剧全流程创作规则库**
 
-以 OpenClaw Skill 形式提供的 Agent 技能包：1 个总控（short-drama-director）加 10 个子技能，覆盖立项锁、剧本、资产锁定、分镜、七段式投喂提示词与 C1~C41 机检质检共 53 份规则库。用户回答 5 个前置问题，锁系统、子技能路由与机检由总控内部完成；本包不持有图片，交付提示词与《素材接线单》，图由用户在即梦/Seedance 等平台自行生成。部署为 11 个目录同级安装，附 validate_prompt.py 与 gate_check.py 检查脚本。
+一个 OpenClaw Skill 形式的 Agent 技能包，由 1 个总控（short-drama-director）加 10 个子技能组成，覆盖从素材采风、剧本创作、角色/场景资产锁定、文武分镜，到七段式投喂提示词输出与 C1~C41 机检质检的流程。通过五道前置锁与画风锁强制在生成前确认素材来源、模型版本、画幅等选项；交付物为提示词与《素材接线单》，包内不持有图片，图像由用户在外部平台生成。测试版，基于开源内容二次修改整合。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 1 总控 + 10 子技能四层纵深架构，53 份规则库
-- 五道前置锁 + I 画风锁：未指定必须停下询问
-- 七段式结构化投喂提示词 + 素材接线单 + 机检 C1~C41
-- 通用/玄幻仙侠/真人写实三大打戏分镜引擎
+- 1 总控 + 10 子技能的四层架构，含 53 份规则库与 12 个斜杠指令路由
+- 五道前置锁 + I 画风锁：未指定即停下询问，禁止默认跳过
+- 机检脚本 validate_prompt.py（C1~C26，子码 104 条）与投喂闸门 gate_check.py（G1~G8）
+- 输出七段式结构化提示词与素材接线单，可导出 SRT / 时间线 CSV / API JSON
 
 ## 适用场景
 
-- 用 AI 助手从一句话需求生成可直接投喂视频模型的短剧提示词
-- AI 短剧/广告片制作中锁定角色与场景的跨镜一致性
-- 武打/动作场面的分镜设计与预演
-- 成片前的连续性质检与投喂闸门检查
+- 制作 AI 短剧/漫剧，保证角色跨镜头一致性
+- 通过 AI 助手生成可直接投喂视频模型的分镜提示词
+- 设计武打/动作场面的分镜与站位方案
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L28: 一套**给 AI 助手执行的 AIGC 全流程创作规则库**（OpenClaw Skill / Agent 技能包）。不是一份长提示词，而是一套**可路由、可挂载、可机检**的导演系统：**1 个总控**（`short-drama
-> L187: **An industrial, full-pipeline creation skill package for AIGC audiovisual works — from one-line brief to feed-rea
+> L41: > 🔑 **本包不持有图**：交付的是「**提示词 + 接线说明书**」。图由你在即梦 / Seedance / 豆包等平台自行生成并持有。素材按**存在形态**分三档：**M0 纯提示词 / M1 编号占位（默认）/ M2 已入
+> L145: |**视频模型**|**Seedance 2.5 / 2.0**（强制二选一，语法契约彻底分流；**包内唯一模型线**）|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `26528c824670` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `184a5d84dcad` · [字段定义](../../DATASET.md)*

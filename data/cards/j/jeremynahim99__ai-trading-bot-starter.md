@@ -1,6 +1,6 @@
 # jeremynahim99/ai-trading-bot-starter
 
-⭐ 3 · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jeremynahim99/ai-trading-bot-starter) · [官网](https://bot-builder.whop.site/?utm_source=github&utm_medium=repo&utm_campaign=starter) · 个人维护
+⭐ 4 · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jeremynahim99/ai-trading-bot-starter) · [官网](https://bot-builder.whop.site/?utm_source=github&utm_medium=repo&utm_campaign=starter) · 个人维护
 
 **给无编码经验交易者用 AI 生成交易机器人的入门套件**
 

@@ -1,10 +1,10 @@
 # mnfst/awesome-free-llm-apis
 
-⭐ 15,303 · JavaScript · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护 · 中文 README
+⭐ 15,344 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
 
-**为开发者汇总提供永久免费档 LLM API 的清单**
+**为开发者汇总提供永久免费额度的 LLM API 清单**
 
-Awesome 格式的免费 LLM API 清单，收录带永久免费层的文本推理接口，按官方 Provider APIs 与第三方 Inference providers 两类组织。每个条目给出 API key 获取链接、Base URL（原生与 OpenAI 兼容地址）、模型名称、上下文长度、最大输出、模态与速率限制表格，并标注是否需要信用卡、配额及地区。由 manifest.build 赞助维护，声明列表保持免费并持续更新。
+以 Awesome 清单形式收录提供永久免费层级的文本推理 LLM API，按 Provider APIs（模型训练方自营）与 Inference providers（第三方托管平台）两类组织，每个条目给出 API key 申请入口、Base URL，以及模型名、上下文长度、最大输出、模态与速率限制的表格。多数条目标注 OpenAI 兼容端点；部分条目要求绑卡验证、实名认证或声明免费层可能随政策变动终止。清单由 manifest.build 赞助支持维护，面向需要获取免费 API key 的开发者。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Awesome 格式的免费 LLM API 清单，收录带永久免费层的文本推理
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个 Provider 给出原生与 OpenAI 兼容 Base URL 及 API key 页面链接
-- 模型表列出上下文长度、最大输出、模态与速率限制
-- 标注是否需要信用卡、配额周期与使用限制（如免费档提示词可能被用于改进产品）
-- 区分官方 Provider APIs 与第三方 Inference providers 两类
+- 按自营 Provider 与第三方推理平台两类组织条目
+- 每条目含 Base URL、模型上下文/输出长度、模态与速率限制表
+- 标注多数提供方支持 OpenAI 兼容端点
+- 标注各免费层的限制条件（绑卡、实名、非商业用途等）
 
 ## 适用场景
 
-- 为个人项目挑选有永久免费层的 LLM API
-- 对比各免费 API 的速率限制与模型上下文长度
-- 查找 OpenAI 兼容端点以接入现有工具链
+- 找一个有永久免费层级的 LLM API 来接入项目
+- 对比各家免费 API 的速率限制与模型上下文
+- 寻找支持 OpenAI 兼容端点的免费推理服务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Awesome 格式的免费 LLM API 清单，收录带永久免费层的文本推理
 
 > L9:  LLM APIs with permanent free tiers for text inference.
 > L83: ## Provider APIs
+> L154: Third-party platforms that host open-weight models from various sources.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5de7e2b0bc89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `039e681f2456` · [字段定义](../../DATASET.md)*

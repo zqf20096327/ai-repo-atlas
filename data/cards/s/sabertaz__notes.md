@@ -1,6 +1,6 @@
 # sabertaz/notes
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/sabertaz/notes) · [官网](https://notes.tazimi.dev) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sabertaz/notes) · [官网](https://notes.tazimi.dev) · 个人维护
 
 **个人学习笔记仓库：记录每日所学（TIL）**
 

@@ -1,10 +1,10 @@
 # danielmiessler/Fabric
 
-⭐ 44,941 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 44,945 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**用众包 AI 提示词库在任意工具中处理任务的框架**
+**命令行 AI 提示词框架：组织众包 Patterns 供多工具使用**
 
-开源命令行框架，将按任务组织的提示词（Patterns）集中收集、管理并接入多种 LLM 后端，供用户在常用工具或 CLI 中直接调用；提供 REST API 与 Swagger 文档、按 Pattern 配置模型映射、多语言 setup 提示、语音转写（--transcribe-file）等功能。提供 Unix/Windows 一键安装脚本、Homebrew/AUR/Winget/Scoop 包管理器、二进制下载、Go 源码安装与 Docker 镜像。更新日志中列有新增供应商接入与 i18n 支持记录。
+开源 AI 增强框架，核心是把提示词组织为按真实任务分类的 Patterns，供用户在命令行及自建接口（如 REST API、GUI）中调用，覆盖摘要视频/播客、撰写文章、解释代码、生成社交媒体帖子等任务。以 Go 实现，提供 curl 脚本、brew/winget/scoop、二进制、源码与 Docker 多种安装方式。支持数十家 AI 服务商接入（原生集成与 OpenAI 兼容后端），并提供按 Pattern 配置模型映射、多语言安装提示等机制。
 
 ## 筛选速览
 
@@ -27,25 +27,26 @@
 
 ## 能力要点
 
-- 按真实任务组织众库提示词（Patterns），可作命令行接口使用
-- 原生接入 OpenAI、Anthropic、Gemini、Ollama、Azure OpenAI、Bedrock 等供应商
-- 支持数十家 OpenAI 兼容供应商与按 Pattern 的模型映射
-- 提供 REST API、Swagger 文档与 Docker 镜像部署
+- 按任务组织的众包 Patterns 集合，可自建 Pattern
+- 支持原生集成与 OpenAI 兼容两类共数十家服务商后端
+- 提供 CLI、REST API 与 Docker 镜像（kayvan/fabric）多种运行方式
+- 支持环境变量实现按 Pattern 的模型映射（FABRIC_MODEL_PATTERN_NAME）
 
 ## 适用场景
 
-- 在命令行中对任意内容应用可复用的提示词模板
-- 集中管理自己收藏的提示词并跨工具调用
-- 提取 YouTube/播客要点、总结论文等日常任务处理
+- 在命令行用固定 Prompt 批量摘要 YouTube 视频和播客
+- 把常用的 AI 提示词集中管理并在不同工具间复用
+- 接入自有 API key 的多家模型服务商完成任务
+- 通过 REST API 把 Patterns 集成到自己的应用里
 
 ## 场景标签
 
-`提示工程` `AI 助手` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
-> L52: Fabric organizes prompts by real-world task, allowing people to create, collect, and organize their most important 
+> L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
 > L253: Fabric supports a wide range of AI providers:
 
 ## 星数曲线
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a53a9612638b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `565fe06ca854` · [字段定义](../../DATASET.md)*

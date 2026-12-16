@@ -1,6 +1,6 @@
 # harkirat-data/AegisHarness-Hacktoberfest
 
-⭐ 3 · HTML · 推送 2026-10-31 · [GitHub](https://github.com/harkirat-data/AegisHarness-Hacktoberfest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI agent 的三区隔离红队安全评估沙箱**
 

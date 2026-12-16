@@ -1,10 +1,10 @@
 # felladrin/awesome-ai-web-search
 
-⭐ 1,548 · HTML · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
+⭐ 1,549 · HTML · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
 
-**AI 网页搜索软件策展清单：开源/闭源/搜索 API 三类按时间线收录**
+**AI 联网搜索软件策展清单：开源/闭源/Agent 搜索 API 三张时间线表**
 
-聚焦 LLM 与网页搜索结合的软件清单，按时间线组织为三个板块：开源软件（带 Demo/截图/视频预览链接）、闭源产品、以及可接入自建 AI Agent 的网页搜索 API（含 SERP API、元搜索、抓取+搜索等类型）。清单列出各类软件的初始提交日期与链接，并声明聚焦通用网页搜索、不含学术论文/代码仓库等领域专用搜索 API。本身不提供安装或运行步骤。
+聚焦 LLM 与网页搜索结合的软件清单，按时间线组织为三部分：开源软件表（含 Demo/截图/视频预览链接）、闭源产品表、以及可供自建 Agent 接入的网页搜索 API/MCP 工具表。覆盖三类用例：LLM 摘要式搜索与追问、带 function calling 联网搜索的 LLM 聊天、Agent 驱动的研究报告生成。域名特定搜索（论文、代码库、招聘）声明为范围之外。以 GitHub 仓库加 Hugging Face Space 页形式发布。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 开源软件板块按时间线收录 80+ 项目并附预览链接
-- 闭源产品板块收录 Perplexity、Gemini 等商业产品
-- Agent 搜索 API 板块按 API 类型（SERP/Metasearch/Scrape+Search 等）标注
+- 收录约 80 个开源项目，按首次提交时间排列并附预览链接
+- 另收约 45 个闭源搜索产品及数十个搜索 API
+- Agent 工具区收录可经 API 文档或 MCP 接入的搜索服务
+- 提供 Hugging Face Space 在线页面
 
 ## 适用场景
 
-- 调研 AI 网页搜索类软件的生态与时间线
-- 为自建 AI Agent 挑选网页搜索 API
-- 寻找可自托管的开源 AI 搜索引擎项目
+- 想找可自部署的开源 AI 搜索引擎时按时间线浏览选型
+- 为自建 Agent 挑选网页搜索 API 或 MCP 工具
+- 了解 AI 联网搜索产品的发布脉络
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 
 > L3: A curated list of AI-powered web search software, focusing on the intersection of Large Language Models (LLMs) and w
 > L5: The list is organized as a timeline, containing software that support the following use cases:
-> L150: Web-search APIs you can wire into your own AI agents by pointing the agent at the API docs, or via an MCP server w
+> L148: ## Tools for AI Agents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f651b41dfc14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `37d1262d4d9e` · [字段定义](../../DATASET.md)*

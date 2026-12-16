@@ -1,6 +1,6 @@
 # tomchang25/whisper-auto-transcribe
 
-⭐ 229 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/tomchang25/whisper-auto-transcribe) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/tomchang25/whisper-auto-transcribe) · 个人维护
 
 **为视频/音频自动生成与翻译字幕的 Whisper 工具**
 

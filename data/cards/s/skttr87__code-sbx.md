@@ -1,6 +1,6 @@
 # skttr87/code-sbx
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/skttr87/code-sbx) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/skttr87/code-sbx) · 个人维护
 
 **在 Windows 沙箱中运行 AI 编码代理的代码编辑器**
 

@@ -1,6 +1,6 @@
 # ghcardhq/skills
 
-⭐ 3 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ghcardhq/skills) · [官网](https://githubcard.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Claude Code 用户提供 GitHub 个人页/仓库卡片生成技能**
 
@@ -11,7 +11,7 @@ GitHubCard 发布的 Claude Code 插件市场包，内含 Skill（SKILL.md 指�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

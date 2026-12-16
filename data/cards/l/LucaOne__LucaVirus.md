@@ -1,6 +1,6 @@
 # LucaOne/LucaVirus
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/LucaOne/LucaVirus) · [官网](https://zenodo.org/records/15703216) · 组织维护
+⭐ 85 · Python · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/LucaOne/LucaVirus) · [官网](https://zenodo.org/records/15703216) · 组织维护
 
 **统一基因-蛋白语言模型：刻画病毒演化与功能图谱**
 

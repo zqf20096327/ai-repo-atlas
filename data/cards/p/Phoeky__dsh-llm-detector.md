@@ -1,6 +1,6 @@
 # Phoeky/dsh-llm-detector
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Phoeky/dsh-llm-detector) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Phoeky/dsh-llm-detector) · 个人维护 · 中文 README
 
 **DSH 插件：检测渠道背后实际是哪个模型**
 

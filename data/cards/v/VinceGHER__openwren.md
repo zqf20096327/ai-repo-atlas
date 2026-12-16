@@ -1,6 +1,6 @@
 # VinceGHER/openwren
 
-⭐ 237 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/VinceGHER/openwren) · [官网](https://openwren.app) · 个人维护
+⭐ 239 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/VinceGHER/openwren) · [官网](https://openwren.app) · 个人维护
 
 **开源隐私邮件客户端，AI 辅助写回信、改写与摘要**
 

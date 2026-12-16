@@ -1,10 +1,10 @@
 # he-yufeng/CoreCoder
 
-⭐ 1,996 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
+⭐ 1,997 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**千行级可读的 AI 编程 agent 参考实现，供学习与 fork**
+**千行级 Python 编码 agent 参考实现：读懂原理后 fork 自用**
 
-用约 2,000 行引擎、4,272 行纯 Python 实现的最小编程 agent：while 循环加八个工具（bash、文件读写编辑、glob、grep、todo、子 agent），支持读写文件、执行 shell、三级上下文压缩、token/费用统计与本地花费上限，所有会改动磁盘的操作先征求用户同意。通过 OpenAI 兼容 API 接入模型，两个环境变量即可切换 provider，另有 LiteLLM 可选后端。定位是可通读、可打断点改动的活教材，README 附 8 篇双语源码解读文章。
+受 Claude Code 启发的极简编码 agent，引擎约 1,968 行、全包 27 文件 4,379 行纯 Python，定位为可通读、可断点调试的活参考而非日用工具。核心是包着大模型的 while 循环加八个工具（bash、文件读写、glob、grep、todo、子 agent），支持 plan 模式、hooks、检查点、三级上下文压缩、令牌成本统计与本地花费上限。默认走 OpenAI 兼容 API，可选 LiteLLM 后端接入更多提供方。安装方式为 pip 或 git clone 后可编辑安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 约 1,968 行引擎纯 Python 实现，全部代码可一个下午读完
-- 八个工具实现读文件、改代码、跑测试、汇报的完整 agent 循环
-- 三级上下文压缩（50%/70%/90% 阈值）与可配置 fallback 模型链
-- 本地花费上限 CORECODER_MAX_COST_USD 与 reasoning 流式展示
+- 约 1,968 行引擎 + 4,379 行全包纯 Python，可一个下午通读
+- 八个工具构成完整 agent 循环，写盘与执行命令前需用户确认
+- OpenAI 兼容 API 默认接入，环境变量切换提供方，可选 LiteLLM 后端
+- 三级上下文压缩、模型回退链、本地花费预算控制
 
 ## 适用场景
 
-- 想理解 coding agent 内部原理的开发者通读源码
-- 在其基础上 fork 出自己的编程 agent
-- 用自有 API key 在终端跑一个最小编码助手
+- 通读源码理解编码 agent 的工作机制
+- fork 一份改造出自己的编码 agent
+- 用 DeepSeek/OpenAI/Ollama 等模型在终端完成修 bug、加功能的小任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L33: I've always felt coding agents get talked about as if they were arcane. Strip a tool like Claude Code or Cursor all
+> L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
 > L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
-> L95: Eight tools: `bash`, `read_file`, `write_file`, `edit_file`, `glob`, `grep`, `todo_write` (a task checklist the age
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e52a75347ce0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8b0b8d754afa` · [字段定义](../../DATASET.md)*

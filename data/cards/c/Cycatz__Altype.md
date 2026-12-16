@@ -1,6 +1,6 @@
 # Cycatz/Altype
 
-⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Cycatz/Altype) · [官网](https://altype.org) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Cycatz/Altype) · [官网](https://altype.org) · 个人维护
 
 **Linux 输入法内嵌的行内文本助手，按键调用 LLM 改写翻译**
 

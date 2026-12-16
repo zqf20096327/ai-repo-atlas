@@ -1,6 +1,6 @@
 # lacymorrow/lacy
 
-⭐ 31 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lacymorrow/lacy) · [官网](https://lacy.sh) · 个人维护
+⭐ 32 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lacymorrow/lacy) · [官网](https://lacy.sh) · 个人维护
 
 **把自然语言问题路由给已有 AI CLI 的 shell 提示层**
 

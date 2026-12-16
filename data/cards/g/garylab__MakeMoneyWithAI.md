@@ -1,10 +1,10 @@
 # garylab/MakeMoneyWithAI
 
-⭐ 1,316 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
+⭐ 1,316 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
 
-**可变现开源 AI 项目清单：按变现途径整理**
+**开源 AI 项目变现清单：收录 53+ 项目并给赚钱思路**
 
-以表格形式收录 53 个开源 AI 仓库，每条给出名称、Star 数与一条变现路径说明（如部署私有 LLM 服务、卖自动化工作流、做内容生成等）。条目按编号排列，附带 Star/Fork/Issues/最近提交徽章位。README 本身不含安装、运行或代码内容，仅作目录索引，深度信息需跳转各被收录仓库查看。
+一份以表格形式维护的开源 AI 项目清单，每条列出项目名、star 数与一句话变现思路（如提供 API 服务、SaaS、自动化咨询等），覆盖 coding agent、工作流编排、图像生成、语音、爬虫等类别；README 中未见各项目的安装步骤或运行说明，仅作索引列举，条目附带 GitHub stars/forks/issues 等徽章声明。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@
 
 ## 能力要点
 
-- 53 个开源 AI 项目的表格化清单
-- 每条附 Star 数与变现方式说明
-- 覆盖 agent、工作流、图像/视频生成、爬虫、RAG 等类别
+- 表格化收录 53 个开源 AI 项目及其变现方向
+- 每条附 star 数与一句话使用场景说明
+- 类别覆盖 agent 框架、RAG、图像生成、语音、爬虫等
 
 ## 适用场景
 
-- 浏览有哪些开源 AI 项目可以结合变现思路
-- 按类别查找 agent、工作流、视频生成类工具的入口
+- 浏览有哪些开源 AI 项目可以作为变现起点
+- 按 star 数了解各项目的热度
+- 寻找 agent、RAG、图像生成等方向的参考项目
 
 ## 场景标签
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `5e9e49058d36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `27731ecfe171` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Yuchen-zh/Multimodal-Fake-News-Datasets
 
-⭐ 76 · Python · 推送 2026-09-03 · [GitHub](https://github.com/Yuchen-zh/Multimodal-Fake-News-Datasets) · 个人维护
+⭐ 77 · Python · 推送 2026-09-03 · [GitHub](https://github.com/Yuchen-zh/Multimodal-Fake-News-Datasets) · 个人维护
 
 **多模态假新闻数据集编目：33个数据集的结构化元数据与选型指南**
 

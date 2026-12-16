@@ -1,10 +1,10 @@
 # codelibs/fess
 
-⭐ 1,162 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护
+⭐ 1,163 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护 · 中文 README
 
-**自托管企业搜索服务器：爬取多种数据源并提供全文/语义搜索**
+**自托管企业搜索服务器：爬取多源数据提供全文与站内搜索**
 
-基于 OpenSearch 构建的企业级搜索服务器，可运行在任何有 Java 运行时的平台，通过浏览器管理界面配置而无需 OpenSearch 知识。内置爬虫采集网站、文件系统、数据库、CSV 及云/SaaS 数据源（Confluence、SharePoint、S3、Salesforce 等 15+ 种），支持 Office/PDF/ZIP 等文档格式。提供全文搜索的分面、排序、建议，基于角色权限的结果过滤，LDAP/OIDC/SAML 单点登录，20+ 语言界面与文本分析，REST API 与插件扩展。提供 ZIP/DEB/RPM 包与 Docker 镜像。
+基于 OpenSearch 构建的企业/站点搜索服务器，任何有 Java 运行时的平台均可安装，通过浏览器管理界面配置而无需 OpenSearch 知识。内置爬虫从网站、文件系统、数据库、CSV 及云存储（S3、SharePoint、Salesforce 等 15+ 数据源）收集文档，支持 Office、PDF、ZIP 等格式，提供分面/排序/建议的全文检索、基于角色权限的结果过滤、LDAP/OIDC/SAML 单点登录、REST API 与 20+ 语言界面。仓库描述提及 AI/RAG 与语义搜索能力。提供 ZIP/RPM/DEB 包与 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置爬虫覆盖 web、文件系统、数据库与 15+ 种云/SaaS 数据源
-- 基于角色的搜索结果权限过滤与 LDAP/OIDC/SAML/SPNEGO/Entra ID 单点登录
-- 20+ 语言的多语言界面与文本分析
-- 浏览器管理 UI、REST API 及 data store/ingest/script/theme 四类插件扩展
+- 内置爬虫覆盖 Web、文件系统、数据库及 15+ 云/SaaS 数据源
+- 基于角色的权限过滤与 LDAP/OIDC/SAML 等单点登录
+- 浏览器管理界面配置，无需 OpenSearch 先验知识
+- REST API 与 20+ 语言的界面和文本分析
 
 ## 适用场景
 
-- 为企业内部文档和数据库搭建统一搜索入口
-- 在官网嵌入站点搜索（Fess Site Search）
-- 从 Google Site Search 等迁移自建搜索服务
-- 爬取 Confluence/SharePoint/S3 等企业数据源建立索引
+- 为企业内网文档、数据库、云存储搭建统一搜索入口
+- 在自己的网站上嵌入站内搜索（Fess Site Search）
+- 按用户角色和权限过滤企业搜索结果
+- 从 Confluence、SharePoint、S3 等来源采集文档建索引
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`网页抓取` `语义搜索` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: # Fess: Enterprise Search Server
 > L8: Fess is an enterprise search server that you can install and run on any platform with a Java runtime. It is built on
-> L17: - Crawlers for web sites, file systems, and data stores (databases, cloud storage, and SaaS)
-> L20: - Role- and permission-based filtering of search results
+> L19: - Browser-based administration UI and a REST API
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `effea9ef09f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `dc0a51ac8d42` · [字段定义](../../DATASET.md)*

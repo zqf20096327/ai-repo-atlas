@@ -1,6 +1,6 @@
 # atliliw/langchainrust
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
 **Rust 编写的 LLM 应用构建框架：Agent、RAG、工作流**
 

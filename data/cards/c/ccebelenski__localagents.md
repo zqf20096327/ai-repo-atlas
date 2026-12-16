@@ -1,6 +1,6 @@
 # ccebelenski/localagents
 
-⭐ 25 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ccebelenski/localagents) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ccebelenski/localagents) · 个人维护
 
 **把 Claude Code 的代理任务转给本地模型执行的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # deepqmc/deepqmc
 
-⭐ 425 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/deepqmc/deepqmc) · 组织维护
+⭐ 426 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/deepqmc/deepqmc) · 组织维护
 
 **深度学习变分量子蒙特卡罗软件套件：求解分子电子基态与激发态**
 

@@ -1,6 +1,6 @@
 # YutaiGu/briefing
 
-⭐ 11 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YutaiGu/briefing) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/YutaiGu/briefing) · 个人维护 · 中文 README
 
 **自动追踪多平台创作者新视频并生成精炼简报的后端服务**
 

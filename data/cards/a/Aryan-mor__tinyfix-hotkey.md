@@ -1,6 +1,6 @@
 # Aryan-mor/tinyfix-hotkey
 
-⭐ 6 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Aryan-mor/tinyfix-hotkey) · [官网](https://aryanmoradi.com/work/tinyfix) · 个人维护
+⭐ 7 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Aryan-mor/tinyfix-hotkey) · [官网](https://aryanmoradi.com/work/tinyfix) · 个人维护
 
 **给终端用户一键修正/翻译/改写所选文本的系统托盘工具**
 

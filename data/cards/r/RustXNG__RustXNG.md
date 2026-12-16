@@ -1,6 +1,6 @@
 # RustXNG/RustXNG
 
-⭐ 995 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/RustXNG/RustXNG) · 个人维护 · 中文 README
+⭐ 999 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/RustXNG/RustXNG) · 个人维护 · 中文 README
 
 **面向 AI agent 的自托管元搜索与 grounding 引擎（基于 SearXNG）**
 

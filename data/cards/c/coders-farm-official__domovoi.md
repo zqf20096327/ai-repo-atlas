@@ -1,6 +1,6 @@
 # coders-farm-official/domovoi
 
-⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
 
 **自托管家庭服务器：本地语音助手、媒体与文件，可完全离线**
 

@@ -1,6 +1,6 @@
 # frekkoz3/Introduction-to-Artificial-Intelligence-2026-2027
 
-⭐ 13 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/frekkoz3/Introduction-to-Artificial-Intelligence-2026-2027) · 组织维护
+⭐ 13 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/frekkoz3/Introduction-to-Artificial-Intelligence-2026-2027) · 组织维护
 
 **的里雅斯特大学 AI 导论课程的辅导教学材料仓库**
 

@@ -1,6 +1,6 @@
 # vuongtex/naota
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/vuongtex/naota) · [官网](https://vuong.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地/VPS 运行的个人 AI 助理，可切换模型大脑做业务自动化**
 
@@ -11,7 +11,7 @@ NAOTA 是由个人开发者 Hoàng Ngọc Vương 开发的 AI 助理，运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

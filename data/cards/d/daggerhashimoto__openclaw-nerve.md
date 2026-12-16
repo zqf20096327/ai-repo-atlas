@@ -1,6 +1,6 @@
 # daggerhashimoto/openclaw-nerve
 
-⭐ 873 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
+⭐ 873 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
 **为 OpenClaw 用户提供语音对话与 agent 看板的 Web 控制台**
 

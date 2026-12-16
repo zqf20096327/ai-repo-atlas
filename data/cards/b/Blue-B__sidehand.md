@@ -1,6 +1,6 @@
 # Blue-B/sidehand
 
-⭐ 12 · C# · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Blue-B/sidehand) · 个人维护
+⭐ 13 · C# · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Blue-B/sidehand) · 个人维护
 
 **让 AI agent 通过 MCP 操作 Windows 应用而不占用键鼠的 MCP server 与 CLI**
 

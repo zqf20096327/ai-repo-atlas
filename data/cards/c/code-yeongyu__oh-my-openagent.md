@@ -1,6 +1,6 @@
 # code-yeongyu/oh-my-openagent
 
-⭐ 71,528 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/code-yeongyu/oh-my-openagent) · [官网](https://omo.dev) · 个人维护 · 中文 README
+⭐ 71,531 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/code-yeongyu/oh-my-openagent) · [官网](https://omo.dev) · 个人维护 · 中文 README
 
 **单命令编码 Agent 工具：用关键词调度多智能体完成开发任务**
 

@@ -1,10 +1,10 @@
 # dimensionalOS/dimos
 
-⭐ 4,854 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dimensionalOS/dimos) · [官网](https://dimensional.org) · 组织维护
+⭐ 4,858 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dimensionalOS/dimos) · [官网](https://dimensional.org) · 组织维护
 
-**机器人 agentic 操作系统：用自然语言控制各类硬件平台**
+**机器人操作系统运行时，用自然语言与 agent 控制实体机器人**
 
-开源的通用机器人运行时、SDK 与操作系统，原生支持导航、操作、感知、空间记忆等机器人原语，覆盖人形、四足、机械臂、无人机等硬件。agent 可通过工具调用原语处理经典任务，同时结合 VLA/LLM 等模型执行学习策略；模块通过标准化消息通信，Blueprint 以 autoconnect 组合并接线。提供 dimos CLI、MCP 接口、MuJoCo 仿真、录制回放，以及托管式远程遥操作 dimTELE。支持 Ubuntu/NixOS/macOS，Python 为主并经 LCM 支持多语言。
+Dimensional（dimOS）自称面向通用机器人的开源操作系统，提供运行时、SDK 与 CLI：原生支持导航、操作、感知、空间记忆与 agentic 控制等机器人原语，agent 通过工具调用这些原语并结合模型（VLA/LLM）驱动硬件。支持四足、人形、机械臂、无人机等平台及 RealSense、Livox 等传感器，提供 MuJoCo 仿真、录制回放（无需硬件）、Blueprints 模块编排、MCP 接入、dimTELE 浏览器遥操作与数据管理工具，Python 为主并经 LCM 支持多语言。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 原生支持导航、操作、感知、空间记忆与 agentic 控制等机器人原语
-- 支持人形/四足/机械臂/无人机等多类硬件平台（Unitree、DJI、xArm 等）
-- 提供 dimos CLI 管理 blueprint 运行、状态检查、日志与 MCP 技能调用
-- 支持 MuJoCo 仿真运行与无需硬件的录制会话回放
+- 提供 dimos CLI 管理蓝图运行、状态检查、日志与 MCP 技能调用
+- 支持 Unitree Go2/G1、xArm、DJI 无人机等多种硬件与 MuJoCo 仿真、录制回放
+- Blueprints 通过 autoconnect 组合模块并以 Zenoh/LCM/DDS/ROS 2 等传输流连接
+- dimTELE 基于 WebRTC 的浏览器/Quest 遥操作，机器人外呼 broker 无需开放入站端口
 
 ## 适用场景
 
-- 在 MuJoCo 仿真中无硬件跑四足导航与人形控制
-- 通过浏览器或 Quest 头显远程遥操作机器人
-- 把摄像头图像流接入 MCP 后端的 LLM agent 做推理与动作执行
-- 用本地 Ollama 模型跑 agentic 四足 blueprint
+- 在没有实体机器人的笔记本上回放或仿真四足导航与建图
+- 用自然语言 agent 控制四足、机械臂或无人机执行任务
+- 通过浏览器远程遥操作家中的机器人采集数据
+- 作为 Python 库构建多模块机器人系统
 
 ## 场景标签
 
- · 领域:机器人/agentic 基础设施
+ · 领域:机器人/具身智能
 
 ## 证据(README 行号)
 
 > L33: Dimensional is the open-source operating system for general robotics. We are a runtime, SDK, and operating system t
-> L176: # Agent CLI and MCP
+> L180: The `dimos` CLI manages the full lifecycle — run blueprints, inspect state, interact with agents, and call skills 
+> L236: A blueprint example that connects the image stream from a robot to an MCP-backed LLM agent for reasoning and actio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `03c1f78149a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9dce0dea3099` · [字段定义](../../DATASET.md)*

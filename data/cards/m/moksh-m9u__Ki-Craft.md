@@ -1,6 +1,6 @@
 # moksh-m9u/Ki-Craft
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/moksh-m9u/Ki-Craft) · [官网](https://kicraft.vercel.app/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/moksh-m9u/Ki-Craft) · [官网](https://kicraft.vercel.app/) · 个人维护
 
 **面向 KiCad 用户的 AI 辅助 PCB 设计工具包，从数据手册问答起步**
 

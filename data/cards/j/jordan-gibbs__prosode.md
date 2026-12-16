@@ -1,6 +1,6 @@
 # jordan-gibbs/prosode
 
-⭐ 88 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jordan-gibbs/prosode) · [官网](https://prosode.dev) · 个人维护
+⭐ 93 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jordan-gibbs/prosode) · [官网](https://prosode.dev) · 个人维护
 
 **为编码代理训练私有写作风格 LoRA 并经 MCP 输出改写**
 

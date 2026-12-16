@@ -1,10 +1,10 @@
 # QingYunA/answer-me-with-html
 
-⭐ 6,972 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QingYunA/answer-me-with-html) · [官网](https://answer-me-with-html.com/) · 个人维护 · 中文 README
+⭐ 6,985 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QingYunA/answer-me-with-html) · [官网](https://answer-me-with-html.com/) · 个人维护 · 中文 README
 
-**让 AI Agent 用一页 HTML 回答复杂问题的技能**
+**让 AI Agent 用一页可读 HTML 回答复杂问题的技能**
 
-一个 agent skill：用户提出问题后，agent 只写一份简短的 Markdown 草稿，随技能附带的 CLI 负责排版、主题与图表绘制，生成单文件 HTML 回答页，含时序图、状态图、对比表等。README 声称模型输出 token 约为直接手写 HTML 的 1/8。安装途径包括让 agent 自行安装、Claude Code 插件市场、DeepSeek Harness 插件、npx 或手动复制文件夹；需 Node.js 20+，无 npm install 步骤。支持常开模式、讲解视频生成（MP4 导出需 ffmpeg）。
+一个 agent skill 与随附 CLI：用户照常提问，agent 只写一份简短 Markdown 草稿，CLI 负责模板选择、面板排版、主题、SVG 图形绘制，生成单文件离线可开的 HTML 页面（含序列图、流程图、对比表等）。作者给出 token 对比数据：模型只需写手写 HTML 约 1/8 的量。支持 Claude Code、Codex、Cursor、OpenCode 等多种 agent 宿主，提供插件、npx 与手动复制三种安装方式，并含讲解视频生成、always-on 模式与斜杠命令设置。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型只写 Markdown 草稿，CLI 负责布局、配色与图表绘制（dagre 布局）
-- 草稿出错时 CLI 返回行号与正确示例，agent 可一次修正
-- 单文件 HTML 输出，无 CDN 链接，可离线打开与分享
-- 支持 3b1b 风格讲解视频，浏览器内编码导出 WebM 无需 ffmpeg
+- 模型只写 Markdown 草稿，CLI 负责布局、配色与图形绘制
+- 生成单文件 HTML 页面，无 CDN 依赖，可离线打开
+- 草稿出错时 CLI 返回行号与正确示例供 agent 修正
+- 支持讲解视频生成（浏览器内编码，可选 ffmpeg 导出 MP4）
 
 ## 适用场景
 
-- 让 agent 用图表和表格解释技术概念（如 TCP 握手）
-- 生成仓库模块结构、调用图的说明页
-- 做多方案对比并给出带结论的决策页
+- 让 agent 解释 TCP 握手这类多步骤概念时得到带图示的页面
+- 让 agent 分析代码仓库的模块结构并生成调用图
+- 做多方案对比时得到带 ✓/✗ 表格的结论页
+- 生成 3Blue1Brown 风格的讲解小视频
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `6da2173d8ea7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b439eb2110e8` · [字段定义](../../DATASET.md)*

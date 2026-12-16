@@ -1,10 +1,10 @@
 # promptslab/Awesome-Prompt-Engineering
 
-⭐ 6,490 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/promptslab/Awesome-Prompt-Engineering) · [官网](https://discord.gg/m88xfYMbK6) · 组织维护
+⭐ 6,491 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/promptslab/Awesome-Prompt-Engineering) · [官网](https://discord.gg/m88xfYMbK6) · 组织维护
 
-**提示工程学习资源策展清单：为 LLM 使用者聚合论文与指南**
+**提示工程资源策展清单：面向 LLM 使用者与研究者**
 
-人工整理的 Prompt Engineering 与 Context Engineering 资源清单，收录论文、工具、基准、课程与社区链接，按综述、提示优化、压缩、推理、上下文学习、Agent 提示、多模态提示、提示注入安全、文本生成应用等类别组织。面向学习提示工程的研究者与开发者，提供从入门课程到前沿论文的阅读路径，README 主体为论文条目列表并附一句话摘要。
+手工整理的 Prompt Engineering 与 Context Engineering 资源集合，覆盖论文、工具、模型、API、基准、课程与社区，重点面向 GPT、ChatGPT、PaLM 等大语言模型。内容按主题分类组织：综述、提示优化与自动提示、提示压缩、推理进展、上下文学习、智能体提示、多模态提示、结构化输出、提示注入安全及应用领域（文本到图像/音乐）。适合初学者按入门路径学习，也适合研究者查阅各方向文献；本身不提供软件，仅收录外部资源链接。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 12+ 主题分类整理提示工程论文，含 2024-2025 多篇系统性综述
-- 提供新手学习路径：课程→指南→厂商文档→研究报告
-- 覆盖提示注入与安全、多模态提示、文本到图像/音频生成等专题
+- 按 10+ 主题分类的提示工程论文清单，含 2024-2025 综述
+- 提供初学者入门学习路径（课程、指南、厂商文档）
+- 覆盖提示注入攻击与防御的安全专题
+- 配套课程网站 promptslab.github.io
 
 ## 适用场景
 
-- 系统学习提示工程技术并按主题查找原始论文
-- 为 LLM 应用开发查找提示优化与压缩方法的参考文献
-- 了解提示注入攻防与 Agent 提示的研究进展
+- 系统学习提示工程基础与 CoT 等推理技巧
+- 为论文调研查找提示优化/压缩方向的综述
+- 了解提示注入安全与智能体评测基准
 
 ## 场景标签
 
-`精选清单` `教程课程` `提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A hand-curated collection of resources for Prompt Engineering and Context Engineering — covering papers, tools, mod
 > L28: ## Papers
-> L33: - The Prompt Report: A Systematic Survey of Prompting Techniques [2024] — Most comprehensive survey: taxonomy of 58
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a8b9b5264dc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `409625110be2` · [字段定义](../../DATASET.md)*

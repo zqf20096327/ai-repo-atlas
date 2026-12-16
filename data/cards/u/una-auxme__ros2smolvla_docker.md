@@ -1,6 +1,6 @@
 # una-auxme/ros2smolvla_docker
 
-⭐ 26 · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/una-auxme/ros2smolvla_docker) · [官网](https://una-auxme.github.io/en/projects/ros2smolvla/) · 组织维护
+⭐ 26 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/una-auxme/ros2smolvla_docker) · [官网](https://una-auxme.github.io/en/projects/ros2smolvla/) · 组织维护
 
 **在 UR 协作机器人上运行 LeRobot/SmoLVLA 的 Docker 容器套件**
 

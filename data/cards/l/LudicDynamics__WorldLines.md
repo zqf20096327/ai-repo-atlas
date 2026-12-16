@@ -1,6 +1,6 @@
 # LudicDynamics/WorldLines
 
-⭐ 123 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/LudicDynamics/WorldLines) · [官网](https://worldlines.gg) · 组织维护 · 中文 README
+⭐ 124 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/LudicDynamics/WorldLines) · [官网](https://worldlines.gg) · 组织维护 · 中文 README
 
 **面向 AIRP 玩家的多智能体世界模拟/角色扮演引擎**
 

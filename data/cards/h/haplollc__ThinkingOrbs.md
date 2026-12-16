@@ -1,6 +1,6 @@
 # haplollc/ThinkingOrbs
 
-⭐ 444 · Swift · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/ThinkingOrbs) · 个人维护
+⭐ 443 · Swift · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/ThinkingOrbs) · 个人维护
 
 **面向 AI/Agent 界面的 SwiftUI 3D 点阵加载指示器库**
 

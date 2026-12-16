@@ -1,6 +1,6 @@
 # affifuddin-hazam/ghost-infer
 
-⭐ 276 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/affifuddin-hazam/ghost-infer) · 个人维护
+⭐ 278 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/affifuddin-hazam/ghost-infer) · 个人维护
 
 **消费级 NVIDIA GPU 上的本地 GGUF 模型推理服务器与桌面应用**
 

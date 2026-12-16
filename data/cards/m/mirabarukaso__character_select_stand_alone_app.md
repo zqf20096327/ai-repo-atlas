@@ -1,6 +1,6 @@
 # mirabarukaso/character_select_stand_alone_app
 
-⭐ 676 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mirabarukaso/character_select_stand_alone_app) · 个人维护
+⭐ 677 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mirabarukaso/character_select_stand_alone_app) · 个人维护
 
 **动漫图像生成的角色选择与提示词辅助桌面应用**
 

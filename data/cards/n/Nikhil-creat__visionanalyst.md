@@ -1,6 +1,6 @@
 # Nikhil-creat/visionanalyst
 
-⭐ 3 · Python · 推送 2026-10-31 · [GitHub](https://github.com/Nikhil-creat/visionanalyst) · [官网](https://nikhil-creat.github.io/visionanalyst/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业的浏览器端 AI 分析工作台：聊天、RAG 与数据工作流**
 

@@ -1,6 +1,6 @@
 # yuuichieguchi/MomongaCode
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yuuichieguchi/MomongaCode) · [官网](https://momongacode.com/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yuuichieguchi/MomongaCode) · [官网](https://momongacode.com/) · 个人维护
 
 **面向终端的 AI 编码 agent：以可验证边界管理上下文与安全**
 

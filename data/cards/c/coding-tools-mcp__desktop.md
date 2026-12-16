@@ -1,6 +1,6 @@
 # coding-tools-mcp/desktop
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/coding-tools-mcp/desktop) · 组织维护
+⭐ 37 · Rust · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/coding-tools-mcp/desktop) · 组织维护
 
 **管理 Coding Tools MCP Python 进程的本地桌面应用**
 

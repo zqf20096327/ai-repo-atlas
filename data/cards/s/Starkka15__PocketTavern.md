@@ -1,6 +1,6 @@
 # Starkka15/PocketTavern
 
-⭐ 41 · Kotlin · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/Starkka15/PocketTavern) · 个人维护 · 中文 README
+⭐ 42 · Kotlin · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/Starkka15/PocketTavern) · 个人维护 · 中文 README
 
 **Android 上的 SillyTavern 兼容 AI 聊天客户端**
 

@@ -1,6 +1,6 @@
 # J-Tech-sa/J-Decision
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
 
 **企业级离线决策控制面：本地模型输出经校准、OOD 检测与合规拦截**
 

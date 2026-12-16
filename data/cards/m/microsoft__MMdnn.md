@@ -1,6 +1,6 @@
 # microsoft/MMdnn
 
-⭐ 5,800 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/MMdnn) · 组织维护 · 中文 README
+⭐ 5,799 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/MMdnn) · 组织维护 · 中文 README
 
 **深度学习模型跨框架转换与可视化工具集**
 

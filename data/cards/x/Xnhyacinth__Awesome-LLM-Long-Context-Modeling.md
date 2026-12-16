@@ -1,10 +1,10 @@
 # Xnhyacinth/Awesome-LLM-Long-Context-Modeling
 
-⭐ 2,197 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) · [官网](https://arxiv.org/abs/2503.17407) · 个人维护
+⭐ 2,196 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) · [官网](https://arxiv.org/abs/2503.17407) · 个人维护
 
-**长上下文 LLM 建模论文与博客的策展清单**
+**面向研究者的大模型长上下文建模论文与博客必读清单**
 
-以清单形式收录长上下文语言建模方向的论文与博客，按分类体系组织：高效注意力与 KV 缓存、循环 transformer 与状态空间模型、位置编码与长度外推、长上下文训练、长期记忆、RAG、上下文压缩、长推理（long CoT）、长视频与图像、长程 agent、基准评测等。仓库配套一篇 arXiv 综述（arXiv:2503.17407）与 mermaid 分类图，并以周/月为单位滚动更新新增论文条目。无代码与安装环节。
+策展型论文聚合仓库：按注意力与 KV Cache、循环 Transformer 与状态空间模型、位置编码与长度外推、长期记忆、RAG、上下文压缩、长推理、长视频、基准评测等类别组织长上下文建模的论文与博客链接，每日更新新增论文条目，并关联作者参与的 arXiv 长上下文综述（arXiv:2503.17407）及配套分类图。仓库本身不含代码或模型，仅供检索与阅读。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 覆盖高效注意力、KV 缓存、长度外推、长期记忆、长视频等多个子主题的论文分类
-- 配套 arXiv 综述论文（arXiv:2503.17407）
-- mermaid 流程图展示整体分类体系
-- 以周为单位滚动更新论文条目
+- 按 17 类主题（注意力、KV Cache、长度外推、长期记忆、长视频等）组织论文条目
+- 每日 Week Papers 更新新增论文
+- 关联 arXiv 综述论文 arXiv:2503.17407 及配套仓库
+- 同时收录论文与技术博客
 
 ## 适用场景
 
-- 查找长上下文建模方向必读论文的研究者
-- 跟踪 KV 缓存压缩、稀疏注意力等子方向最新进展
-- 调研长上下文基准与评测相关工作
+- 检索长上下文建模方向的相关论文做文献调研
+- 跟踪 KV Cache 压缩、稀疏注意力等子方向的最新进展
+- 为综述写作或课题选题收集素材
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`Agent 记忆` `模型评测` `RAG` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # Large Language Model Based Long Context Modeling Papers and Blogs
 > L19: This repository curates papers and blogs on long-context language modeling, covering surveys; efficient attention; 
-> L3: 📝 Survey Paper |
+> L36: If you find our repository and survey useful for your research, please consider citing the following paper:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c1aeb68bca76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e278a4da38b3` · [字段定义](../../DATASET.md)*

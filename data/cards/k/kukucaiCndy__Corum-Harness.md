@@ -1,6 +1,6 @@
 # kukucaiCndy/Corum-Harness
 
-⭐ 113 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kukucaiCndy/Corum-Harness) · 个人维护 · 中文 README
+⭐ 113 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kukucaiCndy/Corum-Harness) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的桌面 Agent 产品发行版**
 

@@ -1,6 +1,6 @@
 # vsingh-group/TOR-OT
 
-⭐ 4 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vsingh-group/TOR-OT) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vsingh-group/TOR-OT) · 组织维护
 
 **用 transformer 自回归生成稀疏最优传输方案的科研代码库**
 

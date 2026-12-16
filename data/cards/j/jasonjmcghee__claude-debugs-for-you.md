@@ -1,6 +1,6 @@
 # jasonjmcghee/claude-debugs-for-you
 
-⭐ 517 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/jasonjmcghee/claude-debugs-for-you) · [官网](https://marketplace.visualstudio.com/items?itemName=JasonMcGhee.claude-debugs-for-you) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude 等 LLM 通过 MCP 在 VS Code 中交互式调试代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

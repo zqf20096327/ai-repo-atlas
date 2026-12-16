@@ -1,6 +1,6 @@
 # Nuclear-Marmalade/dataforge
 
-⭐ 62 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Nuclear-Marmalade/dataforge) · [官网](https://nuclearmarmalade.com) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Nuclear-Marmalade/dataforge) · [官网](https://nuclearmarmalade.com) · 个人维护
 
 **给开发者免费补充企业业务数据的开源数据富化引擎**
 

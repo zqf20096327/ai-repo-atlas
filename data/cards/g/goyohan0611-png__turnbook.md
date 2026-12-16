@@ -1,6 +1,6 @@
 # goyohan0611-png/turnbook
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/goyohan0611-png/turnbook) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/goyohan0611-png/turnbook) · 个人维护 · 中文 README
 
 **本地长期记忆层：让多个 AI 编码代理共享逐字对话记忆**
 

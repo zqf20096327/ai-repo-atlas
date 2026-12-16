@@ -1,6 +1,6 @@
 # Aetherion7/mosaic
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Aetherion7/mosaic) · [官网](https://aetherion7.github.io/mosaic/) · 个人维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Aetherion7/mosaic) · [官网](https://aetherion7.github.io/mosaic/) · 个人维护
 
 **本地优先的桌面小组件仪表盘，可选 AI 助手帮你搭面板**
 

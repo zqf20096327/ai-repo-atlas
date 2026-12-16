@@ -1,6 +1,6 @@
 # AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored
 
-⭐ 90 · Shell · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored) · [官网](https://huggingface.co/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16) · 个人维护
+⭐ 91 · Shell · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored) · [官网](https://huggingface.co/AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored-BF16) · 个人维护
 
 **Ornith-1.0-35B 的去审查量化版本，供 vLLM 部署者使用**
 

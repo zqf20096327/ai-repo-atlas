@@ -1,6 +1,6 @@
 # openxlings/xlings
 
-⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
+⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
 
 **给开发者的通用包管理器：多版本并存、无 root、SubOS 隔离**
 

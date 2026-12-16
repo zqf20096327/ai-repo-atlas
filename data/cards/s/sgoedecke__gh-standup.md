@@ -1,6 +1,6 @@
 # sgoedecke/gh-standup
 
-⭐ 120 · Go · MIT · 推送 2026-04-23 · [GitHub](https://github.com/sgoedecke/gh-standup) · 个人维护
+⭐ 119 · Go · MIT · 推送 2026-04-23 · [GitHub](https://github.com/sgoedecke/gh-standup) · 个人维护
 
 **给开发者的 GitHub CLI 扩展：从 GitHub 活动生成 AI 站会报告**
 

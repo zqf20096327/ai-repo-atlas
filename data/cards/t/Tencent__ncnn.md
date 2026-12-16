@@ -1,6 +1,6 @@
 # Tencent/ncnn
 
-⭐ 24,197 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Tencent/ncnn) · 组织维护 · 中文 README
+⭐ 24,199 · C++ · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Tencent/ncnn) · 组织维护 · 中文 README
 
 **面向移动/嵌入式/桌面部署的神经网络推理框架**
 

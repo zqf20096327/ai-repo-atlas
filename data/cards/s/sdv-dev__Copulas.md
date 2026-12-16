@@ -1,6 +1,6 @@
 # sdv-dev/Copulas
 
-⭐ 660 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sdv-dev/Copulas) · [官网](https://sdv.dev/Copulas/) · 组织维护
+⭐ 661 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sdv-dev/Copulas) · [官网](https://sdv.dev/Copulas/) · 组织维护
 
 **用 copula 函数建模多变量分布并采样合成表格数据**
 

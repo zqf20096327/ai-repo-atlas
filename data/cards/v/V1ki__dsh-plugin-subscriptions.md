@@ -1,6 +1,6 @@
 # V1ki/dsh-plugin-subscriptions
 
-⭐ 676 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
+⭐ 678 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
 
 **将订阅账号接入 DeepSeek Harness 的登录型 LLM 插件**
 

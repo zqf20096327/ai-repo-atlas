@@ -1,6 +1,6 @@
 # CodebuffAI/freebuff
 
-⭐ 14,718 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/CodebuffAI/freebuff) · [官网](https://freebuff.com) · 组织维护
+⭐ 14,743 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/CodebuffAI/freebuff) · [官网](https://freebuff.com) · 组织维护
 
 **广告支持的免费 AI 编码 Agent：桌面/CLI/浏览器多端使用**
 

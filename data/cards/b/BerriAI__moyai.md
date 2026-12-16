@@ -1,6 +1,6 @@
 # BerriAI/moyai
 
-⭐ 369 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
+⭐ 370 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
 
 **自托管共享 AI 工作区：托管编码与连接服务类 agent 任务**
 

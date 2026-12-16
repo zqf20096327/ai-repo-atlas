@@ -1,10 +1,10 @@
 # fivetran/great_expectations
 
-⭐ 11,989 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/fivetran/great_expectations) · [官网](https://docs.greatexpectations.io/) · 组织维护
+⭐ 11,992 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/fivetran/great_expectations) · [官网](https://docs.greatexpectations.io/) · 组织维护
 
-**数据团队的 Python 数据质量验证与剖析库**
+**数据团队的数据质量验证库：用 Expectations 单元测试管理数据**
 
-GX Core 是用 Python 编写的开源数据质量框架：核心概念为 Expectations——对数据表达的可扩展单元测试，供数据团队以统一语言定义验证规则；每次验证结果可自动生成文档，用于团队协作与沉淀组织内数据知识。支持 Python 3.10–3.14，3.15 及以上可通过设置 GX_PYTHON_EXPERIMENTAL 环境变量启用实验性支持；官方建议部署在虚拟环境中，经 pip 安装后通过创建 Data Context 使用。README 未描述 AI/模型相关功能，本体为数据工程测试工具。
+GX Core 是面向数据团队的 Python 数据质量库，核心机制是 Expectations——以单元测试形式表达的数据质量检查，可自动为每组验证结果生成文档，供团队共享数据质量语言并沉淀数据知识。支持 Python 3.10-3.14，通过环境变量可启用 3.15+ 的实验性支持；推荐在虚拟环境中部署，安装后创建 Data Context 使用。支持渠道按优先级为 GitHub Issues、Discourse 论坛、Slack 社区。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GX Core 是用 Python 编写的开源数据质量框架：核心概念为 Expect
 
 ## 能力要点
 
-- Expectations 形式的数据单元测试，可表达、可扩展
-- 验证结果自动生成文档
-- 支持 Python 3.10–3.14（3.15+ 实验性开关）
-- 提供数据源与集成兼容性参考文档
+- Expectations：以可扩展单元测试形式表达数据质量检查
+- 自动生成验证结果文档
+- 支持 Python 3.10-3.14，3.15+ 经环境变量启用实验性支持
+- 通过 pip 从 PyPI 安装，导入后创建 Data Context
 
 ## 适用场景
 
-- 为数据管道定义并运行数据质量验证
-- 数据团队以共同语言协作维护数据测试
-- 为每次验证生成文档以留存数据知识
+- 为数据管道编写数据质量单元测试
+- 为验证结果自动生成文档并沉淀团队数据知识
+- 在数据团队内统一数据质量检查的表达语言
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ GX Core 是用 Python 编写的开源数据质量框架：核心概念为 Expect
 
 ## 证据(README 行号)
 
-> L16: Its powerful technical tools start with Expectations: expressive and extensible unit tests for your data. Expectati
-> L22: GX Core supports Python `3.10` through `3.14`.
+> L10: ## About GX Core
+> L14: Its powerful technical tools start with Expectations: expressive and extensible unit tests for your data. Expectati
+> L32: 	pip install great_expectations
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 low · 依据 README sha `35498754af37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `8a2ad581657c` · [字段定义](../../DATASET.md)*

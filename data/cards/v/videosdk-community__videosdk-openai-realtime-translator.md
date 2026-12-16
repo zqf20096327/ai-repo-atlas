@@ -1,6 +1,6 @@
 # videosdk-community/videosdk-openai-realtime-translator
 
-⭐ 14 · Python · 推送 2025-12-20 · [GitHub](https://github.com/videosdk-community/videosdk-openai-realtime-translator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **一对一视频会议的实时语音翻译代理（STT+翻译+TTS）**
 

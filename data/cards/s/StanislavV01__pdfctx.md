@@ -1,6 +1,6 @@
 # StanislavV01/pdfctx
 
-⭐ 211 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
+⭐ 530 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
 
 **为 AI agent 提供本地文档检索的 MCP 服务器**
 

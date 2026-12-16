@@ -1,6 +1,6 @@
 # ggml-org/llama.vscode
 
-⭐ 1,570 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ggml-org/llama.vscode) · 组织维护
+⭐ 1,570 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ggml-org/llama.vscode) · 组织维护
 
 **本地 LLM 代码补全与 Agent 编码的 VS Code 扩展**
 

@@ -1,6 +1,6 @@
 # tinyhumansai/tinycortex
 
-⭐ 273 · Rust · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/tinyhumansai/tinycortex) · [官网](https://tinyhumans.gitbook.io/neocortex/) · 组织维护
+⭐ 274 · Rust · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/tinyhumansai/tinycortex) · [官网](https://tinyhumans.gitbook.io/neocortex/) · 组织维护
 
 **给 agent 开发者的本地优先 AI 记忆引擎 Rust 库**
 

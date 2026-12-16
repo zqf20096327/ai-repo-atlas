@@ -1,6 +1,6 @@
 # thevseprod/humanizer-ru
 
-⭐ 56 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/thevseprod/humanizer-ru) · [官网](https://t.me/klimchenko_ai) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/thevseprod/humanizer-ru) · [官网](https://t.me/klimchenko_ai) · 个人维护
 
 **去除 AI 文本痕迹的规则包：面向俄语，附 Claude Code 技能**
 

@@ -1,6 +1,6 @@
 # vastsa/PI-Desktop
 
-⭐ 8,583 · TypeScript · LGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/vastsa/PI-Desktop) · [官网](https://www.aiuo.net) · 组织维护 · 中文 README
+⭐ 8,593 · TypeScript · LGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/vastsa/PI-Desktop) · [官网](https://www.aiuo.net) · 组织维护 · 中文 README
 
 **给 AI 编码 agent 的本地优先插件化桌面工作区**
 

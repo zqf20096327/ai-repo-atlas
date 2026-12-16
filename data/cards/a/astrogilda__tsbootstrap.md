@@ -1,6 +1,6 @@
 # astrogilda/tsbootstrap
 
-⭐ 98 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 个人维护
 
 **给时序分析者的自助法重采样与不确定性量化库**
 

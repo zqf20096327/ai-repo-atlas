@@ -1,6 +1,6 @@
 # open-free-llm-api/free-llm-models
 
-⭐ 12 · JavaScript · 推送 2026-10-18 · [GitHub](https://github.com/open-free-llm-api/free-llm-models) · [官网](https://freellm.net) · 组织维护
+⭐ 13 · JavaScript · 推送 2026-10-18 · [GitHub](https://github.com/open-free-llm-api/free-llm-models) · [官网](https://freellm.net) · 组织维护
 
 **查询免费 LLM API 目录的 CLI 与 Node.js 数据包**
 

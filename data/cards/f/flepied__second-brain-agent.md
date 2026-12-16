@@ -1,6 +1,6 @@
 # flepied/second-brain-agent
 
-⭐ 315 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/flepied/second-brain-agent) · 个人维护
+⭐ 314 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/flepied/second-brain-agent) · 个人维护
 
 **个人 Markdown 笔记的自动索引与问答 AI agent**
 

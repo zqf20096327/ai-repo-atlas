@@ -1,6 +1,6 @@
 # Stable-yogi/sd-forge-krea2
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/Stable-yogi/sd-forge-krea2) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/Stable-yogi/sd-forge-krea2) · 个人维护
 
 **在 Forge Neo 中本地运行 Krea 2 文生图模型的扩展**
 

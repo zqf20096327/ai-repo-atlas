@@ -1,10 +1,10 @@
 # InternLM/xtuner
 
-⭐ 5,223 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/InternLM/xtuner) · [官网](https://xtuner.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
+⭐ 5,223 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/InternLM/xtuner) · [官网](https://xtuner.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
 **面向超大规模 MoE 模型的 LLM 训练引擎**
 
-XTuner V1 是一个面向超大规模 MoE 模型的 LLM 训练引擎，针对预训练、指令微调与强化学习场景，采用区别于传统 3D 并行的 Dropless 训练策略。支持长序列训练、DeepSpeed Ulysses 序列并行，覆盖 Intern S1、InternVL、Qwen3、GPT OSS、DeepSeek V3、Kimi K2 等模型，支持 GPU 与 Ascend NPU。算法组件已实现多模态预训练、SFT 与 GRPO，推理侧集成 LMDeploy。以 PyPI 包发布，Apache 2.0 许可。README 未给出具体安装命令步骤。
+XTuner V1 是专为超大规模 MoE 模型设计的下一代 LLM 训练引擎，不依赖传统 3D 并行架构，面向学术研究中的主流 MoE 训练场景。核心机制包括 Dropless 训练（无需专家并行即可训练 200B 级模型）、基于内存优化的长序列支持（64k 序列长度）、以及与推理框架的集成。Roadmap 覆盖预训练、指令微调与强化学习，并重点关注 Ascend NPU 优化。以 PyPI 包发布，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ XTuner V1 是一个面向超大规模 MoE 模型的 LLM 训练引擎，针对预
 
 ## 能力要点
 
-- Dropless 训练：200B 级 MoE 无需专家并行，600B 仅需节点内专家并行
-- 64k 序列长度训练 200B MoE 模型，支持 DeepSpeed Ulysses 序列并行
-- 支持多模态预训练、SFT 与 GRPO 强化学习算法
-- 训练后端与 LMDeploy 等推理框架集成
+- Dropless 训练：无需专家并行训练 200B 级 MoE 模型
+- 支持 64k 序列长度训练与 DeepSpeed Ulysses 序列并行
+- 已实现多模态预训练、SFT 与 GRPO 强化学习
+- 与 LMDeploy 推理框架集成，vLLM/SGLang 在路线图中
 
 ## 适用场景
 
-- 训练或微调大规模 MoE 语言模型
-- 多模态视觉语言模型的预训练与指令微调
-- 用 GRPO 等算法对大模型做强化学习对齐
+- 训练或微调 200B 以上规模的 MoE 大模型
+- 多模态视觉-语言模型的预训练与监督微调
+- 对 LLM 执行 GRPO 等强化学习训练
+- 在 Ascend NPU 上开展大模型训练
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `多模态` · 领域:感知与多模态
+`多模态` `微调` `模型训练` `强化学习` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L30: XTuner V1 is a next-generation LLM training engine specifically designed for ultra-large-scale MoE models. Unlike t
-> L56: Our vision is to establish XTuner V1 as a versatile training backend that seamlessly integrates with the broader op
-> L74: - ✅ **Multimodal Pre-training** - Full support for vision-language model training
+> L52: XTuner V1 is committed to continuously improving training efficiency for pre-training, instruction fine-tuning, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `76015613230b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `72fef6abe286` · [字段定义](../../DATASET.md)*

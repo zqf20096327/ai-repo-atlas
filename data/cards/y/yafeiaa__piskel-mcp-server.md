@@ -1,6 +1,6 @@
 # yafeiaa/piskel-mcp-server
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 创建和操作像素画的工具服务器**
 

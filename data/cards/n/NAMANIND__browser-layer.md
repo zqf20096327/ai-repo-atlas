@@ -1,6 +1,6 @@
 # NAMANIND/browser-layer
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NAMANIND/browser-layer) · [官网](https://browserlayer.cloud) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 用的终端浏览器：页面转短文本地图，省 token**
 
@@ -11,7 +11,7 @@ browser-layer 是面向 AI agent 的命令行浏览器工具：把页面渲染�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

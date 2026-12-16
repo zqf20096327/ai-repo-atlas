@@ -1,6 +1,6 @@
 # nikolamilosevic86/verifAI
 
-⭐ 80 · Jupyter Notebook · AGPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/nikolamilosevic86/verifAI) · [官网](https://verifai-project.com) · 组织维护
+⭐ 80 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nikolamilosevic86/verifAI) · [官网](https://verifai-project.com) · 组织维护
 
 **可验证答案的生成式文档问答引擎：检索、生成并核验引用**
 

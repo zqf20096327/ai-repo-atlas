@@ -1,6 +1,6 @@
 # ertis-research/grafana-panel-what-if
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ertis-research/grafana-panel-what-if) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ertis-research/grafana-panel-what-if) · 组织维护
 
 **Grafana 面板插件：对 ML 模型做 What-If 预测分析**
 

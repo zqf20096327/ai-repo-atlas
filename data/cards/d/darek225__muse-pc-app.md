@@ -1,6 +1,6 @@
 # darek225/muse-pc-app
 
-⭐ 5 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/darek225/muse-pc-app) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/darek225/muse-pc-app) · 个人维护
 
 **让 Muse 云端 Agent 安全操控 Windows PC 的桌面应用**
 

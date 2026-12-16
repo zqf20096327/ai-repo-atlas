@@ -1,6 +1,6 @@
 # Moonbot-Tech/MoonDoc
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Moonbot-Tech/MoonDoc) · [官网](https://moonbot.pro) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向加密货币剥头皮交易者的 Moonbot 终端文档知识库**
 
@@ -11,7 +11,7 @@ Moonbot 加密剥头皮交易终端的官方文档仓库，内容分三部分：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # crewAIInc/skills
 
-⭐ 55 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/crewAIInc/skills) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/crewAIInc/skills) · 组织维护
 
 **面向 AI 编程代理的 CrewAI 开发技能集（10 项，Agent Skills 格式）**
 

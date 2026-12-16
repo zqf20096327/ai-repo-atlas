@@ -1,6 +1,6 @@
 # cohere-ai/rcp
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cohere-ai/rcp) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cohere-ai/rcp) · 组织维护
 
 **面向科研的 LLM 评判评测指标与流水线：RCP-nDCG**
 

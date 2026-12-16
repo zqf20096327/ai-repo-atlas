@@ -1,6 +1,6 @@
 # crispens/fanqiecli
 
-⭐ 271 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
+⭐ 135 · Shell · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
 
 **给网文读者与 AI Agent 用户的番茄小说阅读下载 CLI 与网页**
 

@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw-agent
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/idan-rubin/browserclaw-agent) · [官网](https://browserclaw.org) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/idan-rubin/browserclaw-agent) · [官网](https://browserclaw.org) · 个人维护
 
 **面向开发者的 AI 浏览器自动化 Agent，提示词驱动并生成可复用技能**
 

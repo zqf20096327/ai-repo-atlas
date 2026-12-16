@@ -1,6 +1,6 @@
 # jinglonglong/springgraph
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/jinglonglong/springgraph) · [官网](https://jinglonglong.github.io/springgraph/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/jinglonglong/springgraph) · [官网](https://jinglonglong.github.io/springgraph/) · 个人维护 · 中文 README
 
 **为 Spring Cloud 项目建代码知识图谱并经 MCP 供 AI 编码代理查询**
 

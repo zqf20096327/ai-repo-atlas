@@ -1,6 +1,6 @@
 # BadryansahBangsawan/pairdraw
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BadryansahBangsawan/pairdraw) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BadryansahBangsawan/pairdraw) · 个人维护
 
 **开源设计编辑器：读写 .fig 文件并内置 AI 与编程代理集成**
 

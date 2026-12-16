@@ -1,6 +1,6 @@
 # hellowalt/aeo-radar
 
-⭐ 26 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/hellowalt/aeo-radar) · [官网](https://github.com/hellowalt/aeo-radar) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/hellowalt/aeo-radar) · [官网](https://github.com/hellowalt/aeo-radar) · 个人维护 · 中文 README
 
 **监测品牌在 AI 回答引擎中出现频率与排名的自托管工具**
 

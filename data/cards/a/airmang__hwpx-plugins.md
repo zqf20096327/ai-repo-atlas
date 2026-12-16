@@ -1,6 +1,6 @@
 # airmang/hwpx-plugins
 
-⭐ 38 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/airmang/hwpx-plugins) · [官网](https://airmang.github.io/python-hwpx/) · 个人维护
+⭐ 39 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/airmang/hwpx-plugins) · [官网](https://airmang.github.io/python-hwpx/) · 个人维护
 
 **让 AI 代理用自然语言处理 HWPX 文档的技能插件包**
 

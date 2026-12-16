@@ -1,6 +1,6 @@
 # intuit/multilift
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/intuit/multilift) · [官网](https://intuit.github.io/multilift/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intuit/multilift) · [官网](https://intuit.github.io/multilift/) · 组织维护
 
 **Python 多处理 uplift 建模库：估计并选择每单元最佳处理**
 

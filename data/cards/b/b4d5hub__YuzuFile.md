@@ -1,6 +1,6 @@
 # b4d5hub/YuzuFile
 
-⭐ 6 · Python · 推送 2026-11-01 · [GitHub](https://github.com/b4d5hub/YuzuFile) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 本地 PDF/文档处理工具箱，端侧 AI 识别**
 

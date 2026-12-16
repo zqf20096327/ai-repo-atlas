@@ -1,6 +1,6 @@
 # nahid-sparktales/locus
 
-⭐ 23 · Swift · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/nahid-sparktales/locus) · [官网](https://locushost.co) · 组织维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/nahid-sparktales/locus) · [官网](https://locushost.co) · 组织维护
 
 **macOS 原生 AI 工作区：本地/托管模型、代理、浏览器与终端合一**
 

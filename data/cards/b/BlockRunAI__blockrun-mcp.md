@@ -1,6 +1,6 @@
 # BlockRunAI/blockrun-mcp
 
-⭐ 392 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BlockRunAI/blockrun-mcp) · [官网](https://www.npmjs.com/package/@blockrun/mcp) · 组织维护
+⭐ 392 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BlockRunAI/blockrun-mcp) · [官网](https://www.npmjs.com/package/@blockrun/mcp) · 组织维护
 
 **为 AI agent 提供实时数据与交易工具的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Touka404x/KernBox
 
-⭐ 6 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Touka404x/KernBox) · 个人维护 · 中文 README
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Touka404x/KernBox) · 个人维护 · 中文 README
 
 **给已 Root 安卓机提供内核级 Work Profile 零漏流隔离沙盒**
 

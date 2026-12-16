@@ -1,6 +1,6 @@
 # depalmar/Spotlight
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/depalmar/Spotlight) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/depalmar/Spotlight) · 个人维护
 
 **面向求职者的 AI 求职平台：匹配打分并定制简历与求职信**
 

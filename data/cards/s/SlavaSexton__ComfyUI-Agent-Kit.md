@@ -1,6 +1,6 @@
 # SlavaSexton/ComfyUI-Agent-Kit
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) · [官网](https://chronicleofbrothers.com/) · 个人维护
+⭐ 132 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) · [官网](https://chronicleofbrothers.com/) · 个人维护
 
 **让 AI 编码代理驱动本地 ComfyUI 生成图像/视频/音频的技能包**
 

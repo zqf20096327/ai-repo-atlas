@@ -1,6 +1,6 @@
 # ai4s-research/awesome-vision-language-action
 
-⭐ 29 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 组织维护
+⭐ 30 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 组织维护
 
 **机器人 VLA 模型论文与模型策展清单（2025–2026）**
 

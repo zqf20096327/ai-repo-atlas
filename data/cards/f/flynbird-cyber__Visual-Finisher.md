@@ -1,6 +1,6 @@
 # flynbird-cyber/Visual-Finisher
 
-⭐ 6 · JavaScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/flynbird-cyber/Visual-Finisher) · [官网](https://www.reddit.com/user/FOR_000/) · 个人维护
+⭐ 7 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/flynbird-cyber/Visual-Finisher) · [官网](https://www.reddit.com/user/FOR_000/) · 个人维护
 
 **ComfyUI 扩展：恢复图库并对历史图像批量后处理与生成**
 

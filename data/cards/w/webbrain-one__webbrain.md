@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,893 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,898 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
 
-**浏览器侧栏 AI 代理扩展：对话页面并自动执行网页任务**
+**浏览器扩展 AI agent：对话页面、代操作浏览器、多步任务**
 
-面向 Chrome/Firefox/Edge 的浏览器扩展，在侧栏提供 AI 代理：读取页面（经无障碍树）、点击/输入/导航、填写表单、下载文件，支持多步自主工具循环（默认 130 步）。模型由用户选择：本地 llama.cpp/Ollama 等 OpenAI 兼容服务器、托管默认模型或云 API，内置 157 个提供商卡片。三种模式（Ask/Act/Dev）控制权限，含计划审批、保存工作流、定时任务与提示注入防御文档。从商店安装或从源码加载。
+WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏放置一个 AI agent：可读取当前页面（经无障碍树解析文本、表单、PDF）、代用户点击/输入/导航/填表，并按 Ask/Act/Dev 三种模式控制权限。模型可自选：本地 OpenAI 兼容服务器（llama.cpp、Ollama、vLLM 等）、云 API，或无需配置的托管默认模型。提供多步工具循环（可配至 195 步）、保存工作流、定时与轮询任务、技能加载、上下文自动压缩与逐站点权限确认。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式权限控制，敏感操作前有站点级权限提示
-- 支持本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM 等）与 157 个内置提供商卡片
-- Vision 模式以截图坐标执行点击，Plan-before-Act 结构化计划审批
-- 保存工作流、/watch 页面轮询、/teach 演示学习
+- Ask/Act/Dev 三模式控制 agent 权限边界
+- 支持本地 OpenAI 兼容服务器与内置 159 张云服务商卡片
+- 多步 agent 循环（默认 130 步）与 Act 前计划审批
+- 保存工作流、/schedule、/watch 定时轮询与 /teach 演示学习
 
 ## 适用场景
 
-- 让 AI 总结当前页面或提取页面中的链接
-- 自动化多步网页操作，如填表、搜索、导航
-- 轮询页面并在满足条件时自动执行动作
+- 让 AI 总结当前页面或抽取页面中的链接
+- 用自然语言让 agent 填表、搜索、跨站点导航
+- 设置 /watch 轮询页面并在条件满足时执行动作
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
-> L123: **Cloud APIs** — OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, AWS
+> L26: type, and navigate its way through. It runs on the model you choose — a local
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `d6e9dd710837` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `19eea7ad0111` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jonigl/ollama-mcp-bridge
 
-⭐ 108 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/jonigl/ollama-mcp-bridge) · [官网](https://jonigl.github.io/ollama-mcp-bridge/) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/jonigl/ollama-mcp-bridge) · [官网](https://jonigl.github.io/ollama-mcp-bridge/) · 个人维护
 
 **在 Ollama API 前接入多 MCP 服务器工具的桥接层**
 

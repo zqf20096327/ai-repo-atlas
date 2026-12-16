@@ -1,6 +1,6 @@
 # AIRLab-POLIMI/BTGenBot
 
-⭐ 142 · Jupyter Notebook · MIT · 推送 2026-05-26 · [GitHub](https://github.com/AIRLab-POLIMI/BTGenBot) · 组织维护
+⭐ 143 · Jupyter Notebook · MIT · 推送 2026-05-26 · [GitHub](https://github.com/AIRLab-POLIMI/BTGenBot) · 组织维护
 
 **用轻量 LLM 为机器人生成行为树的系统（含执行与校验）**
 

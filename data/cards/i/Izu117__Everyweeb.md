@@ -1,6 +1,6 @@
 # Izu117/Everyweeb
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Izu117/Everyweeb) · 个人维护 · 中文 README
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Izu117/Everyweeb) · 个人维护 · 中文 README
 
 **全本地漫画实时翻译工具：NVIDIA GPU 上读日中漫画**
 

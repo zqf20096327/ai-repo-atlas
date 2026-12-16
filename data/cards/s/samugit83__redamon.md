@@ -1,6 +1,6 @@
 # samugit83/redamon
 
-⭐ 3,733 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 个人维护
+⭐ 3,739 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 个人维护
 
 **自托管 AI 渗透测试平台：映射攻击面并自动利用、开修复 PR**
 

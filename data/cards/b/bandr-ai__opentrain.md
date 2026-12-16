@@ -1,6 +1,6 @@
 # bandr-ai/opentrain
 
-⭐ 11 · Python · 推送 2026-12-15 · [GitHub](https://github.com/bandr-ai/opentrain) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bandr-ai/opentrain) · 组织维护
 
 **在私有仓库上微调专属编码智能体的训练工具**
 
@@ -11,7 +11,7 @@ OpenTrain 是面向开发者的开源后训练工具：读取本机多种编码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # MohammedNeana/ApplyCrew
 
-⭐ 5 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/MohammedNeana/ApplyCrew) · 个人维护
+⭐ 6 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/MohammedNeana/ApplyCrew) · 个人维护
 
 **求职者输入 Start，AI agent 群自动找职位并填表投递**
 

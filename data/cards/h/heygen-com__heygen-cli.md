@@ -1,6 +1,6 @@
 # heygen-com/heygen-cli
 
-⭐ 196 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/heygen-com/heygen-cli) · [官网](https://developers.heygen.com) · 组织维护
+⭐ 196 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/heygen-com/heygen-cli) · [官网](https://developers.heygen.com) · 组织维护
 
 **开发者用 HeyGen API 在终端生成/翻译 AI 视频的官方 CLI**
 

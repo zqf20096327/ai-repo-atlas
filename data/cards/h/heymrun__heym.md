@@ -1,10 +1,10 @@
 # heymrun/heym
 
-⭐ 1,889 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 个人维护
+⭐ 1,924 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
 
-**自托管的 agentic 系统运行时与编排平台，含人工审核检查点**
+**自托管 agentic 系统运行时：编排、运行、观测并保持人工控制**
 
-Heym 是一个自托管运行时与平台，用于在其基础设施上构建、编排、运行、观测、评估和控制 agentic 系统。工作流图由运行时执行，协调依赖与并行任务，记录执行历史，支持人工审核检查点、重试与模型成本追踪。可视化画布编排 agent 与确定性步骤，也可通过 AI 助手从自然语言生成工作流；同一工作流可经 REST、SSE、MCP、定时与事件触发调用。本地运行需 Bun、Python 3.11+、UV 与 Docker。
+Heym 是部署在用户自有基础设施（k8s/Docker）上的自托管 agentic 运行时与平台，覆盖 Build→Orchestrate→Run→Observe→Evaluate→Control→Expose 全周期。用户可可视化组合或由 AI 生成工作流，连接模型、工具、MCP、知识库与内部系统；执行器协调子代理、并行分支与重试，记录执行历史、traces、token 与模型成本，支持人工审核检查点与 OpenTelemetry 导出。依赖 Bun、Python 3.11+、UV 与 Docker，通过 run.sh 启动 PostgreSQL、后端与前端。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Heym 是一个自托管运行时与平台，用于在其基础设施上构建、
 
 ## 能力要点
 
-- 多 agent 编排：编排器调用命名子 agent 与子工作流，可并发执行
-- 人工审核检查点：暂停执行并在人工决策后从快照恢复
-- 观测能力：执行历史、traces、token/延迟/成本统计、OpenTelemetry 导出
-- 工作流可发布为 REST/SSE/MCP 工具与 Portal 聊天界面
+- 可视化画布与 AI 助手创建/修订工作流，支持模板与 SKILL.md 技能
+- 多代理编排：子代理与子工作流可并发执行，含重试、回退与错误路径
+- 执行历史、traces、token/USD 成本观测，可导出 OpenTelemetry
+- Agent 检查点暂停执行，人工决策后从保存快照恢复
 
 ## 适用场景
 
-- 在自有基础设施上运行多 agent 工作流并保留人工审核环节
-- 跨模型进行可复现的 prompt 评估与成本对比
-- 将工作流发布为 MCP 工具供 Claude/ChatGPT/Cursor 调用
-- 用 Playwright 与编码 agent 自动化浏览器与代码仓库任务
+- 在自有基础设施上编排多代理系统并自动化业务流程
+- 对生产执行加人工审核检查点与 guardrails
+- 跨模型运行可重复的 prompt 评测并对比结果
+- 把工作流发布为 REST/SSE/MCP 工具或聊天界面
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` `编码 Agent` `模型评测` · 领域:Agent 开发
+`工作流自动化` `多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Heym is a self-hosted runtime and platform for building, orchestrating, running, observing, evaluating, and control
 > L45: **Build → Orchestrate → Run → Observe → Evaluate → Control → Expose**
-> L57: |**Expose**|Serve workflows through REST, SSE streaming, MCP tools, and Portal chat interfaces, or connect their re
+> L195: **Prerequisites:** Bun, Python 3.11+, UV, and Docker. For containers, use the deployment options below. See ENVIRO
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `675f9874e332` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `96f3b5fd62a1` · [字段定义](../../DATASET.md)*

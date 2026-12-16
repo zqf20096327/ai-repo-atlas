@@ -1,6 +1,6 @@
 # KhaiTrang1995/llm-internal
 
-⭐ 19 · HTML · NOASSERTION · 推送 2026-08-16 · [GitHub](https://github.com/KhaiTrang1995/llm-internal) · [官网](https://khaitrang1995.github.io/llm-internal/) · 个人维护
+⭐ 20 · HTML · NOASSERTION · 推送 2026-08-16 · [GitHub](https://github.com/KhaiTrang1995/llm-internal) · [官网](https://khaitrang1995.github.io/llm-internal/) · 个人维护
 
 **自托管 LLM 推理集群 MLOps 双语案例研究文档**
 

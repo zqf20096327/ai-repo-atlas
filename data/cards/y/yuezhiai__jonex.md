@@ -1,6 +1,6 @@
 # yuezhiai/jonex
 
-⭐ 2,065 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yuezhiai/jonex) · [官网](https://jonex.ai) · 组织维护 · 中文 README
+⭐ 2,086 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yuezhiai/jonex) · [官网](https://jonex.ai) · 组织维护 · 中文 README
 
 **面向企业的多模态解析与本体驱动知识引擎平台**
 

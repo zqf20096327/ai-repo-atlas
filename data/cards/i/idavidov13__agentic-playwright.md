@@ -1,6 +1,6 @@
 # idavidov13/agentic-playwright
 
-⭐ 322 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/idavidov13/agentic-playwright) · 个人维护
+⭐ 324 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/idavidov13/agentic-playwright) · 个人维护
 
 **为 AI 编码代理提供规则约束的 Playwright 测试脚手架**
 

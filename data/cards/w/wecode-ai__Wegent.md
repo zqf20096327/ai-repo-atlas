@@ -1,6 +1,6 @@
 # wecode-ai/Wegent
 
-⭐ 904 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
+⭐ 905 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
 
 **开源可自托管的个人与团队 AI 工作台：编码、协作与自动化**
 

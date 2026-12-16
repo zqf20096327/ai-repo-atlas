@@ -2,9 +2,9 @@
 
 ⭐ 1,753 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PKU-DAIR/AutoSci) · [官网](https://autosci.pkudair.site) · 组织维护 · 中文 README
 
-**面向科研人员的持久化个人 AI 研究代理**
+**科研人员的持久化研究 Agent：文献、实验到论文一站管理**
 
-AutoSci 将文献阅读、想法探索、实验执行与论文写作整合到一个持久化研究空间中，记录已读论文、尝试过的想法、运行记录与草稿；提供 Research Tree 可视化项目分支路径，支持连接实验室服务器与 Slurm 集群运行任务。项目分 Web 平台（云服务）与 MIT 开源部分（本地 Markdown Wiki 与 SciMem/SciFlow/SciDAG/SciEvolve 技能套件），随 arXiv 论文发布，覆盖 macOS/Windows/Linux。
+面向科研工作者的 AI 研究 Agent，将文献阅读、想法探索、GPU 实验执行与论文写作整合进一个持久化研究空间，覆盖文献检索、精读、构思、实验设计、结果分析、作图、写作到 rebuttal 的流程；以 Research Tree 可视化项目从初始问题到各分支实验的演化。提供云端 Web 平台（autosci.pkudair.site）与 MIT 开源项目（`paper` 分支的本地 Markdown Wiki 与 SciMem/SciFlow/SciDAG/SciEvolve 技能套件），可接入自有实验室服务器与 Slurm 集群，配套 arXiv:2605.31468 论文。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ AutoSci 将文献阅读、想法探索、实验执行与论文写作整合到一
 
 ## 能力要点
 
-- 持久化研究空间：论文、想法、运行与草稿留存于同一处
-- Research Tree 展示研究问题到实验分支的演进过程
-- 可接入自建实验室服务器与 Slurm 集群执行任务
-- 开源部分含 SciMem/SciFlow/SciDAG/SciEvolve 四个技能套件
+- 覆盖文献→构思→实验→写作→rebuttal 的全生命周期流程
+- Research Tree 可视化研究分支与各分支尝试内容
+- 支持接入自有实验室服务器与 Slurm 集群执行实验
+- 开源部分含 SciMem/SciFlow/SciDAG/SciEvolve 技能套件（MIT）
 
 ## 适用场景
 
-- 从文献调研到论文投稿的全流程科研推进
-- 在研究空间中持续跟踪假设、基线与失败尝试
-- 把自己的实验室算力接入研究代理执行实验
+- 让 AI Agent 跟踪我的假设、基线与失败尝试
+- 从理解一个领域推进到写出论文
+- 把实验室 GPU 集群接入自动化科研流程
+- 回顾数周前项目进度并继续推进
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Your Personal Research Agent — an AI partner that remembers all of your research.**
 > L11: Chat tools forget your context the moment you close a tab; coding agents run scripts but leave you to track hypothe
+> L16: - **From understanding a field to publishing a paper** — Literature search, close reading, ideation, experiment des
 > L24: |**AutoSci Web Platform** *(New)*|**Active**|Cloud Personal Research Agent with persistent research space, Research
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `dda520f5dba5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `abb6ff3de9a1` · [字段定义](../../DATASET.md)*

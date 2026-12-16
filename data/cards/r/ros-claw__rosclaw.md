@@ -1,6 +1,6 @@
 # ros-claw/rosclaw
 
-⭐ 249 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ros-claw/rosclaw) · [官网](https://rosclaw.io) · 组织维护 · 中文 README
+⭐ 249 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ros-claw/rosclaw) · [官网](https://rosclaw.io) · 组织维护 · 中文 README
 
 **具身智能体的物理 AI 运行时：受控执行动作并沉淀经验**
 

@@ -1,6 +1,6 @@
 # agnosticeng/agx
 
-⭐ 264 · Svelte · MIT · 推送 2026-03-10 · [GitHub](https://github.com/agnosticeng/agx) · [官网](https://agx.app) · 组织维护
+⭐ 265 · Svelte · MIT · 推送 2026-03-10 · [GitHub](https://github.com/agnosticeng/agx) · [官网](https://agx.app) · 组织维护
 
 **桌面/网页数据查询分析工具，支持本地 Ollama 模型**
 

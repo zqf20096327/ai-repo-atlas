@@ -1,6 +1,6 @@
 # gethuman-sh/human
 
-⭐ 68 · Go · MIT · 推送 2026-10-15 · [GitHub](https://github.com/gethuman-sh/human) · [官网](https://gethuman.sh) · 组织维护
+⭐ 68 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gethuman-sh/human) · [官网](https://gethuman.sh) · 组织维护
 
 **面向团队的 AI 开发一体化工作台：接入追踪器与文档并安全运行编码代理**
 

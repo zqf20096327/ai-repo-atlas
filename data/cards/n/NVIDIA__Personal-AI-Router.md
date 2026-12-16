@@ -1,10 +1,10 @@
 # NVIDIA/Personal-AI-Router
 
-⭐ 1,840 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/Personal-AI-Router) · 组织维护
+⭐ 1,840 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA/Personal-AI-Router) · 组织维护
 
-**把本地推理请求分配到家中多台设备的路由器**
+**把局域网内多台电脑的本地推理虚拟汇聚并按负载路由**
 
-NVIDIA PAIR 是同一网络内多台兼容计算机的本地推理路由器：发现参与节点，管理支持的推理引擎（Ollama、LM Studio、llama.cpp、vLLM），并呈现 Ollama 兼容、OpenAI 兼容与 Anthropic Messages API 的本地代理端点；独立请求按引擎可用性、模型可用性与当前负载路由到节点。面向并发本地工作负载（如多 agent 应用），提示与响应保留在本地网络。路由以请求为单位，不做 GPU 显存池化、跨机合并、模型分片或请求内拆分。提供 Windows/Linux/macOS 安装包、源码构建与终端界面。
+PAIR 是面向同一网络内多台兼容计算机的本地推理路由器：发现参与节点、管理所支持的推理引擎，并暴露 Ollama 兼容、OpenAI 兼容与 Anthropic Messages API 的本地代理端点；独立请求按引擎可用性、模型可用性与当前负载路由到合适节点。每请求路由到单节点，不做 GPU 显存池化、跨机分片或请求切分。提供 Windows/Linux/macOS 安装包，可从源码构建，另有终端界面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA PAIR 是同一网络内多台兼容计算机的本地推理路由器：�
 
 ## 能力要点
 
-- 提供 Ollama/OpenAI/Anthropic Messages 兼容的本地代理端点
-- 按引擎、模型可用性与负载将独立请求路由到节点
-- 支持 Windows、Linux、macOS 节点互相配对组成集群
-- 内置引擎安装器，可在节点上下载安装 Ollama/LM Studio/llama.cpp/vLLM
+- 发现网络内节点并按引擎/模型可用性与负载路由请求
+- 提供 Ollama 兼容、OpenAI 兼容与 Anthropic Messages API 本地代理端点
+- 桌面应用可一键安装 Ollama、LM Studio、llama.cpp、vLLM 引擎与下载模型
+- 六位 PIN 配对组网，跨 Windows/Linux/macOS 混合节点
 
 ## 适用场景
 
-- 家里多台电脑分担本地 LLM 推理请求
-- 多 agent 应用并发调用本地模型
-- 通过 PIN 配对组建跨操作系统的推理集群
+- 家庭局域网内多台电脑共享跑本地模型
+- 多 agent 应用并发请求分发到不同节点
+- 无桌面环境的机器用终端界面参与路由集群
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ NVIDIA PAIR 是同一网络内多台兼容计算机的本地推理路由器：�
 ## 证据(README 行号)
 
 > L7: local inference router for a group of compatible computers on the same network. It discovers participating nodes,
-> L9: Ollama-compatible, OpenAI-compatible, and Anthropic Messages API requests.
+> L8: manages supported inference engines, and presents local proxy endpoints for
 > L10: Independent requests can be routed to eligible nodes according to engine
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3ecd4c1e679b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `437cc505f4c2` · [字段定义](../../DATASET.md)*

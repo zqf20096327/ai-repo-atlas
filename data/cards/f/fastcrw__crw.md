@@ -1,44 +1,45 @@
 # fastcrw/crw
 
-⭐ 1,383 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 个人维护
+⭐ 1,387 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 组织维护
 
-**面向开发者与 AI agent 的 Rust 网页抓取/爬取/搜索 API**
+**面向 AI agent 的 Rust 网页抓取/爬取/搜索 API，兼容 Firecrawl**
 
-fastCRW 是 Rust 编写的单二进制网页工具，提供 scrape、crawl、map、search、extract 五种操作，把 URL 转为 markdown、HTML、链接、截图或结构化 JSON，API 与 Firecrawl 的 /scrape、/crawl、/search 端点兼容。可通过 CLI、Python SDK、Node SDK、MCP server 四种方式使用，支持本地自托管与托管 API（含 key 配置）两种部署。README 未给出 Docker 安装方式。基准数据为项目自述。
+用 Rust 实现的网页抓取与搜索工具：单一引擎支持 scrape、crawl、map、search、extract 五种操作，可将 URL 转为 markdown、HTML、链接、截图或结构化 JSON。提供 CLI、Python SDK、Node SDK、REST API 与 MCP server，可本地自托管或使用托管云服务。安装脚本可自动把 MCP server 注册到已配置的 AI 编码工具，密钥集中存于单一配置文件。macOS 与 Linux 均支持 Intel 和 ARM。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Firecrawl 兼容 API（/scrape、/crawl、/search）
-- scrape/crawl/map/search/extract 五种操作，输出 markdown/JSON/截图
-- 提供 CLI、Python SDK、Node SDK 与 MCP server 四种接入方式
-- 本地二进制自托管与托管 API 两种模式
+- scrape/crawl/map/search/extract 单引擎覆盖五种操作
+- 提供 MCP server，可自动注册到已配置的 AI 编码工具
+- 支持 CLI、Python SDK、Node SDK 与 REST API 多种接入方式
+- 单二进制本地运行，可自托管或使用托管云
 
 ## 适用场景
 
-- 把网页转为 markdown/JSON 供 LLM 处理
-- 为 AI agent 提供 MCP 抓取与搜索服务
-- 自托管替代方案用于站点爬取与结构化提取
+- 给 AI agent 提供网页抓取与搜索的 MCP 工具
+- 把网站内容批量转成 markdown 供 LLM 使用
+- 自托管场景下私有化部署抓取服务
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L6:  JSON with one engine for search, scrape, map, crawl, and extract.
-> L44: Claude Code, Cursor, Codex, Gemini CLI, OpenCode and Windsurf are picked up
+> L134: ### MCP for AI agents
+> L146: ||Managed API|Local / self-hosted|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ed5f3c0d86d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b87d1e46d2ff` · [字段定义](../../DATASET.md)*

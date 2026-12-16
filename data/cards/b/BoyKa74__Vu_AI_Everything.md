@@ -1,6 +1,6 @@
 # BoyKa74/Vu_AI_Everything
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/BoyKa74/Vu_AI_Everything) · [官网](https://vuaieverything.com/) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BoyKa74/Vu_AI_Everything) · [官网](https://vuaieverything.com/) · 个人维护
 
 **面向多领域用户的 AI 资源双语目录（257 条，23 领域）**
 

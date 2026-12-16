@@ -1,6 +1,6 @@
 # tiqi9896/minimax-jailbreak-kernel
 
-⭐ 3 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tiqi9896/minimax-jailbreak-kernel) · [官网](https://github.com/tiqi9896/hermes-minimax-jailbreak-kernel) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 agent 的 MiniMax 模型行为修改代理层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

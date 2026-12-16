@@ -1,6 +1,6 @@
 # aminmadaniofficial/bale-mcp-server
 
-⭐ 14 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aminmadaniofficial/bale-mcp-server) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aminmadaniofficial/bale-mcp-server) · 个人维护
 
 **让 LLM 操作 Bale Messenger 账号的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # las7/HakoVM
 
-⭐ 24 · Swift · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/las7/HakoVM) · 个人维护
+⭐ 25 · Swift · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/las7/HakoVM) · 个人维护
 
 **macOS 上为 AI agent 提供的一次性 microVM 沙箱运行时**
 

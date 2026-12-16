@@ -1,6 +1,6 @@
 # lobehub/lobe-readme-wizard
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-readme-wizard) · [官网](https://readme-wizard.lobehub.com/) · 组织维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-readme-wizard) · [官网](https://readme-wizard.lobehub.com/) · 组织维护 · 中文 README
 
 **生成 lobe 风格产品 README 与 shields 徽章的 Web 工具**
 

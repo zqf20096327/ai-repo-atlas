@@ -1,6 +1,6 @@
 # varpsilon/hazzel
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/varpsilon/hazzel) · [官网](https://agenthazzel.vercel.app) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/varpsilon/hazzel) · [官网](https://agenthazzel.vercel.app) · 个人维护
 
 **面向开发者的终端编码 Agent，生成并审阅代码改动**
 

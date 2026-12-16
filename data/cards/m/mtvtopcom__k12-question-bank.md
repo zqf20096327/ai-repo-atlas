@@ -1,6 +1,6 @@
 # mtvtopcom/k12-question-bank
 
-⭐ 8 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mtvtopcom/k12-question-bank) · [官网](https://github.com/mtvtopcom/k12-question-bank/releases/latest) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mtvtopcom/k12-question-bank) · [官网](https://github.com/mtvtopcom/k12-question-bank/releases/latest) · 个人维护 · 中文 README
 
 **给老师/家长的 K12 课标知识点库与大模型批量出题工具**
 

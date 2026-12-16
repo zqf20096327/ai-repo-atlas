@@ -1,6 +1,6 @@
 # HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems
 
-⭐ 245 · 推送 2026-07-23 · [GitHub](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems) · [官网](https://arxiv.org/abs/2505.00753) · 组织维护 · 中文 README
+⭐ 246 · 推送 2026-07-23 · [GitHub](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems) · [官网](https://arxiv.org/abs/2505.00753) · 组织维护 · 中文 README
 
 **LLM 人机协作与交互系统研究综述配套的论文资源清单**
 

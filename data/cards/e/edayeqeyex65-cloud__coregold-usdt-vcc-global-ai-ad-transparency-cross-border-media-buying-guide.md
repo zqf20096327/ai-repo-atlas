@@ -1,6 +1,6 @@
 # edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide
 
-⭐ 81 · 推送 2026-12-07 · [GitHub](https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 80 · 推送 2026-12-07 · [GitHub](https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向跨境广告投放者的 USDT 充值虚拟卡使用指南**
 

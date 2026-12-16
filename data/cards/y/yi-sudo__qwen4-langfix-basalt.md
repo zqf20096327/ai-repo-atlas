@@ -1,6 +1,6 @@
 # yi-sudo/qwen4-langfix-basalt
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix-basalt) · 个人维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix-basalt) · 个人维护 · 中文 README
 
 **修复 Qwen4-35B-A3B 语言混杂问题的 Basalt 推理引擎补丁**
 

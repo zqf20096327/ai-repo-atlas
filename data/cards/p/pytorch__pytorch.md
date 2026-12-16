@@ -1,10 +1,10 @@
 # pytorch/pytorch
 
-⭐ 106,001 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
+⭐ 106,026 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
 
-**为研究者与开发者提供 GPU 加速张量计算与动态神经网络**
+**Python 张量计算与动态神经网络库，支持 GPU 加速**
 
-PyTorch 是一个 Python 深度学习库，提供两大高层特性：带 GPU 加速的张量计算（类似 NumPy）与基于 tape 的自动微分动态神经网络。组件包括 torch 张量库、torch.autograd 反向自动微分、torch.nn 神经网络库、torch.multiprocessing 与 DataLoader 等。安装可通过官网提供的 conda/pip 二进制包，或从源码构建（需 Python 3.11+、C++20 编译器、约 10GB 磁盘空间，可选 CUDA/ROCm/Intel GPU 支持）。面向深度学习研究平台与需要 GPU 加速张量运算的场景。
+PyTorch 是一个 Python 包，提供带 GPU 加速的张量计算（类似 NumPy）和基于 tape 的自动求导神经网络系统。组件包括 torch 张量库、torch.autograd 自动微分、torch.nn 神经网络库、torch.multiprocessing 和 DataLoader 等工具。官方定位为 GPU 版 NumPy 替代品与深度学习研究平台。安装可用 pip/conda 二进制包，或从源码编译（需 Python 3.11+、C++20 编译器），支持 NVIDIA CUDA、AMD ROCm 与 Intel GPU 后端。
 
 ## 筛选速览
 
@@ -26,21 +26,20 @@ PyTorch 是一个 Python 深度学习库，提供两大高层特性：带 GPU �
 
 ## 能力要点
 
-- 带 GPU 加速的张量计算库，可作 NumPy 的 GPU 替代使用
+- 带 GPU 加速的张量计算库，CPU/GPU 张量运算与切片、线性代数等例程
 - 基于反向模式自动微分的动态神经网络构建方式
-- 支持 CUDA、AMD ROCm、Intel GPU 多种后端编译
-- 与 NumPy/SciPy/Cython 等 Python 生态包深度集成
+- Python 优先设计，支持 Python/C++ 扩展 API
+- 编译时可选择 CUDA、ROCm、Intel GPU 后端
 
 ## 适用场景
 
-- 训练和部署深度学习模型
-- 需要 GPU 加速的张量与科学计算
-- 编写自定义神经网络层与扩展模块
-- 在 NVIDIA Jetson 平台上运行深度学习任务
+- 作为 GPU 加速的 NumPy 替代做科学计算
+- 构建和训练深度神经网络模型
+- 用 Python/C++ 编写自定义神经网络层
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6b4db2c7ef90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b44ecd6963b0` · [字段定义](../../DATASET.md)*

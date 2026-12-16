@@ -1,6 +1,6 @@
 # Hesper-Labs/white-ops
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/Hesper-Labs/white-ops) · [官网](https://github.com/hsperus/white-ops) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/Hesper-Labs/white-ops) · [官网](https://github.com/hsperus/white-ops) · 组织维护
 
 **开源企业 AI 员工平台：多机部署代理执行办公与研发任务**
 

@@ -1,6 +1,6 @@
 # answerLoops/answerLoops
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
 **把社区知识库变成 AI 自动回答的支持系统**
 

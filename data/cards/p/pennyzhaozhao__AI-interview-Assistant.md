@@ -1,6 +1,6 @@
 # pennyzhaozhao/AI-interview-Assistant
 
-⭐ 33 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
+⭐ 34 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
 
 **给求职者的桌面端 AI 面试准备与实时辅助工具**
 

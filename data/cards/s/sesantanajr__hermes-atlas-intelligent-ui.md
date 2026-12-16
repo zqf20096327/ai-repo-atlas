@@ -1,6 +1,6 @@
 # sesantanajr/hermes-atlas-intelligent-ui
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sesantanajr/hermes-atlas-intelligent-ui) · [官网](https://github.com/sesantanajr/hermes-atlas-intelligent-ui/wiki) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sesantanajr/hermes-atlas-intelligent-ui) · [官网](https://github.com/sesantanajr/hermes-atlas-intelligent-ui/wiki) · 个人维护 · 中文 README
 
 **为 Hermes Agent 提供交互式双向画布层的插件（77 种区块）**
 

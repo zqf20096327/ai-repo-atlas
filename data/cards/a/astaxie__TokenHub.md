@@ -1,10 +1,10 @@
 # astaxie/TokenHub
 
-⭐ 1,480 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
+⭐ 1,483 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
 
-**企业 AI 模型访问治理网关：路由、权限、成本归因与账单对账**
+**企业 AI 网关：统一模型访问与令牌治理**
 
-TokenHub 为企业提供 AI 模型生命周期治理层，覆盖上游接入、项目密钥、路由策略、用量归因、预算控制与账单对账。核心机制包括按用户/项目/团队的密钥与配额管理、带优先级/权重/故障转移的路由策略、按团队角色的三个工作区（用户/组长/管理员）、OAuth/OIDC 企业登录与 RBAC 审计。API 层提供 OpenAI 兼容端点及 Anthropic Messages 协议。默认 SQLite 私有部署，支持 PostgreSQL 多实例水平扩展，提供 systemd 原生安装与 Docker Compose 部署，控制台支持四种界面语言。
+面向企业的 AI 模型治理网关，覆盖模型接入到用量归因的完整生命周期：按场景/成本/健康度做模型路由与故障回退，按人/团队/项目分配令牌权限与配额，通过缓存与模型选择降低支出，并将内部用量与上游账单对账。提供用户/团队长/管理员三角色工作区，支持 OAuth/OIDC 登录、RBAC 与审计。提供 OpenAI 兼容 API 与原生 systemd、Docker Compose 部署，默认 SQLite，多实例可换 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ TokenHub 为企业提供 AI 模型生命周期治理层，覆盖上游接入、�
 
 ## 能力要点
 
-- OpenAI 兼容 API 与 Anthropic Messages 协议端点（chat/embeddings/rerank/images）
-- 原生 Provider 适配器覆盖 OpenAI、Azure OpenAI、Anthropic、Gemini、DeepSeek、Qwen 等，另有 150+ 模板
-- 用户/组长/管理员三角色工作区与 OAuth/OIDC、RBAC、审计
-- SQLite 单机部署与 PostgreSQL 多实例扩展，systemd/Docker Compose 双安装方式
+- 模型路由：按场景、成本、性能、健康与回退策略选模型
+- 按项目/团队的项目级密钥、配额与并发控制
+- 内部用量与上游账单对账，成本按用户/项目/模型归因
+- OpenAI 兼容 API 与 Anthropic Messages API，150+ 供应商模板
 
 ## 适用场景
 
-- 企业统一管理多团队多项目的模型密钥与配额
-- 按场景/成本/健康度配置模型路由与故障转移策略
-- 将内部用量与上游账单对账并做成本归因
-- 私有化部署一套企业级模型访问网关
+- 统一管理企业内多个上游模型通道与访问权限
+- 按团队和项目分配令牌预算并追踪成本
+- 对账内部用量与供应商账单
+- 无需改客户端代码即可调整路由与回退策略
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ TokenHub 为企业提供 AI 模型生命周期治理层，覆盖上游接入、�
 ## 证据(README 行号)
 
 > L5:  TokenHub is enterprise Token Governance infrastructure for AI: model routing, access control, token cost optimizati
-> L37: Many open source AI gateways focus on provider fan-out: one endpoint that can call many upstreams. That helps devel
+> L26: TokenHub gives enterprises a governance layer for the AI model lifecycle, from provider access and project keys to 
 > L65: - OpenAI-compatible model APIs: `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`; Anthropic Messages APIs:
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `cead1054963d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4cfc5994672b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # researchim-ai/models-at-home
 
-⭐ 43 · Python · 推送 2026-12-13 · [GitHub](https://github.com/researchim-ai/models-at-home) · 组织维护
+⭐ 43 · Python · 推送 2026-12-15 · [GitHub](https://github.com/researchim-ai/models-at-home) · 组织维护
 
 **在本地电脑上训练和微调语言/视觉/动作模型的工作室**
 

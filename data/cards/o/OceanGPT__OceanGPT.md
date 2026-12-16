@@ -1,6 +1,6 @@
 # OceanGPT/OceanGPT
 
-⭐ 119 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/OceanGPT/OceanGPT) · [官网](http://OceanGPT.org/) · 组织维护 · 中文 README
+⭐ 120 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/OceanGPT/OceanGPT) · [官网](http://OceanGPT.org/) · 组织维护 · 中文 README
 
 **面向海洋科学的领域大模型系列（沧渊），支持问答、图像解读与代码生成**
 

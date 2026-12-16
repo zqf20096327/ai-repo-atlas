@@ -1,6 +1,6 @@
 # henjicc/say-it
 
-⭐ 156 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/henjicc/say-it) · [官网](https://sayit.henjihenji.com/) · 个人维护 · 中文 README
+⭐ 169 · Rust · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/henjicc/say-it) · [官网](https://sayit.henjihenji.com/) · 个人维护 · 中文 README
 
 **面向桌面用户的免费开源 AI 语音工具：听写润色、字幕生成与实时双语字幕**
 

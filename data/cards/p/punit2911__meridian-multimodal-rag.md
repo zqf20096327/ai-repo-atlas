@@ -1,6 +1,6 @@
 # punit2911/meridian-multimodal-rag
 
-⭐ 73 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/punit2911/meridian-multimodal-rag) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/punit2911/meridian-multimodal-rag) · 个人维护
 
 **工业维护文档多模态 RAG 系统：带引用、逐声明验证与拒答**
 

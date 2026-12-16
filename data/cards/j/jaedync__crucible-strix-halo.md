@@ -1,6 +1,6 @@
 # jaedync/crucible-strix-halo
 
-⭐ 83 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
+⭐ 86 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
 **在 AMD Strix Halo 上运行 EXL3/FP8 模型的推理引擎**
 

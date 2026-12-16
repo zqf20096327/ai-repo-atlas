@@ -1,6 +1,6 @@
 # shinbunbun/llama-cpp-p100-patches
 
-⭐ 73 · Nix · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护 · 中文 README
+⭐ 74 · Nix · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护 · 中文 README
 
 **针对 Tesla P100 调优的 39 个 llama.cpp 性能补丁集**
 

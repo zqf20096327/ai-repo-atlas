@@ -1,10 +1,10 @@
 # HG-ha/MTools
 
-⭐ 1,403 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
+⭐ 1,404 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
 
-**离线优先桌面工具箱：160+ 本地工具、本地全模态 AI 与 MCP 服务**
+**给个人用户的离线桌面工具箱：160+ 工具与本地 GPU AI**
 
-基于 Python 与 Flet 的跨平台桌面工具箱，集成 160+ 项图片处理、音视频剪辑与超分/插帧、OCR、文档转换、开发调试与远程连接工具，所有文件默认本机处理。AI 部分：通过 llama.cpp 与 stable-diffusion.cpp 本地运行对话、视觉 OCR、文生图、文生视频、语音合成与克隆、AI 音乐；提供 OpenAI/Ollama 双协议本地 API 网关与 Streamable HTTP MCP 服务，供外部 Agent 调用全部桌面工具。提供 Windows/macOS/Linux 预编译安装包，CUDA 精简版需本机已装 CUDA 12.x + cuDNN 9.x，完整版内置运行库；也可用 Python 3.12 + uv 从源码运行。
+基于 Python 与 Flet 构建的跨平台桌面工具箱，将 160+ 项功能集成在单一软件内：图片处理、音视频剪辑与超分插帧、OCR、PDF/Office 文档、开发调试与远程连接工具，文件默认全部本机处理。内置本地模型工作台，原生驱动 llama.cpp 与 stable-diffusion.cpp，免配 Python/PyTorch 环境即可运行文本对话、文生图、文生视频、语音合成与克隆，并按平台自动调用 CUDA/DirectML/Metal 加速。可将本地模型暴露为 OpenAI/Ollama 双协议 HTTP 服务，并通过内置 MCP 服务供外部 Agent 调用全部桌面工具。提供 Windows/macOS/Linux 预编译安装包，也可从源码运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 160+ 项工具默认本机离线处理，无需在线网站
-- 本地运行七大离线模态：对话、视觉 OCR、文生图/视频、语音合成克隆、AI 音乐
-- OpenAI & Ollama 双协议本地 API 网关（默认端口 11435）
-- 内置 MCP 服务，外部 Agent 可调用 160+ 桌面工具与本地模型推理
+- 160+ 项工具集成于单一桌面软件，文件默认本机离线处理
+- 免配 Python 环境直接本地运行 LLM/文生图/文生视频/语音克隆
+- OpenAI & Ollama 双协议本地 API 网关（默认 127.0.0.1:11435）
+- 内置 Streamable HTTP MCP 服务，供外部 Agent 调用全部桌面工具
 
 ## 适用场景
 
-- 在本机离线完成图片超分、字幕压制、语音转文字等日常处理
-- 无需配置 Python/PyTorch 环境本地运行大模型对话与绘画
-- 把本地模型暴露为 OpenAI 兼容 API 给 Cursor、Claude Code 等客户端调用
-- SSH/RDP/IPMI/串口等多协议远程连接与开发调试
+- 本地离线处理图片、音视频与文档，不上传云端
+- 在没有 Python 环境的电脑上直接运行本地大模型与 AI 绘画
+- 把本地模型暴露成 API 给 Cursor、Claude Code 等工具调用
+- SSH/VNC/RDP/IPMI 多协议远程运维与开发调试一站式完成
 
 ## 场景标签
 
-`OCR` `聊天机器人` `图像生成` `推理引擎` · 领域:对话与助手
+`图像生成` `语音合成` `视频生成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L8: 一款**全能、离线优先、Agent 友好、支持本地 GPU 加速**的跨平台开源桌面工具箱
+> L22: - **告别广告网站与隐私上传**：内置 **160+ 项**图片处理、音视频剪辑与超分/插帧、OCR 识别、PDF/Office 文档、开发调试与系统效率工具，**所有文件与数据默认完全在本机处理**，开箱即用、免费开源。
 > L23: - **开箱即用的全模态本地 AI**：无需折腾 Python / PyTorch 环境，直接在桌面本地运行大模型对话、多模态看图识字、AI 绘画、AI 视频、离线语音转文字/配音克隆与 AI 音乐，自动调用 NVIDIA CUD
-> L72: - **七大离线模态**：原生驱动 `llama.cpp` 与 `stable-diffusion.cpp`，本地运行对话/思考、视觉多模态（看图/视频/文档 OCR）、文生图、文生视频、语音合成与零样本声音克隆、AI 音乐及 S
+> L25: - **为 AI Agent 与开发者而生**：一键把本机已安装的模型暴露为 **OpenAI & Ollama 双协议本地 API**，并通过内置 **MCP 服务**让 Claude Code、Cursor、OpenClaw 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `e2137f54735e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `bd15e9d84920` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aeonfun/diel-cloud
 
-⭐ 807 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aeonfun/diel-cloud) · [官网](https://www.aeon.fun) · 个人维护
+⭐ 807 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aeonfun/diel-cloud) · [官网](https://www.aeon.fun/products#diel-cloud) · 个人维护
 
 **在 GitHub Actions 上全天候无人值守运行的 AI agent 框架**
 

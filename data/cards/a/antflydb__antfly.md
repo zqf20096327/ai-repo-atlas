@@ -1,6 +1,6 @@
 # antflydb/antfly
 
-⭐ 541 · Zig · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/antflydb/antfly) · [官网](https://antfly.io) · 组织维护
+⭐ 541 · Zig · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/antflydb/antfly) · [官网](https://antfly.io) · 组织维护
 
 **面向搜索/RAG 开发者的内建推理搜索数据库**
 

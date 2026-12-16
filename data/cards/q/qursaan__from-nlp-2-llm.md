@@ -1,6 +1,6 @@
 # qursaan/from-nlp-2-llm
 
-⭐ 12 · 推送 2026-11-09 · [GitHub](https://github.com/qursaan/from-nlp-2-llm) · [官网](https://web.qursaan.com/#/course/nlp) · 个人维护
+⭐ 12 · 推送 2026-12-15 · [GitHub](https://github.com/qursaan/from-nlp-2-llm) · [官网](https://web.qursaan.com/#/course/nlp) · 个人维护
 
 **《From NLP to LLM》教材的学生配套资料仓库**
 

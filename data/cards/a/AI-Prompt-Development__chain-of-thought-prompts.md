@@ -1,6 +1,6 @@
 # AI-Prompt-Development/chain-of-thought-prompts
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/chain-of-thought-prompts) · [官网](https://AI-Prompt-Development.github.io/chain-of-thought-prompts) · 个人维护
+⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/chain-of-thought-prompts) · [官网](https://AI-Prompt-Development.github.io/chain-of-thought-prompts) · 个人维护
 
 **面向 LLM 用户的思维链类提示词集合**
 

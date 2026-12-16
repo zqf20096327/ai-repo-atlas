@@ -1,6 +1,6 @@
 # Tswoen/Museum-AI
 
-⭐ 26 · Vue · 推送 2026-05-23 · [GitHub](https://github.com/Tswoen/Museum-AI) · 个人维护 · 中文 README
+⭐ 27 · Vue · 推送 2026-05-23 · [GitHub](https://github.com/Tswoen/Museum-AI) · 个人维护 · 中文 README
 
 **面向博物馆文物领域的多模态知识库与智能问答系统**
 

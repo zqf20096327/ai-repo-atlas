@@ -1,6 +1,6 @@
 # anthropics/sandbox-runtime
 
-⭐ 7,537 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anthropics/sandbox-runtime) · 组织维护
+⭐ 7,548 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anthropics/sandbox-runtime) · 组织维护
 
 **为 AI agent 进程提供 OS 级文件系统与网络沙箱的工具**
 

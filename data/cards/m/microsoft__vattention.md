@@ -1,6 +1,6 @@
 # microsoft/vattention
 
-⭐ 530 · C · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/vattention) · 组织维护
+⭐ 531 · C · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/vattention) · 组织维护
 
 **LLM 推理服务的 KV-cache 动态内存管理器，替代 PagedAttention**
 

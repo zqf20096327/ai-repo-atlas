@@ -1,6 +1,6 @@
 # xavidop/hikyaku
 
-⭐ 3 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xavidop/hikyaku) · [官网](https://xavidop.github.io/hikyaku/) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xavidop/hikyaku) · [官网](https://xavidop.github.io/hikyaku/) · 个人维护
 
 **面向消息中继场景的 CLI：多端点读写、AI 路由、消息不丢失**
 

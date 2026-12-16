@@ -1,6 +1,6 @@
 # hexwander/colabhive
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hexwander/colabhive) · [官网](https://hexwander.github.io/colabhive/) · 个人维护 · 中文 README
+⭐ 9 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hexwander/colabhive) · [官网](https://hexwander.github.io/colabhive/) · 个人维护 · 中文 README
 
 **把多个 Google Colab 账户池化成自托管 GPU 集群与 MCP 路由器**
 

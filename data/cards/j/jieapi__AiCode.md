@@ -1,6 +1,6 @@
 # jieapi/AiCode
 
-⭐ 520 · Kotlin · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/jieapi/AiCode) · [官网](https://aicode.murk.top) · 个人维护 · 中文 README
+⭐ 522 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/jieapi/AiCode) · [官网](https://aicode.murk.top) · 个人维护 · 中文 README
 
 **Android 上的 AI 编程 Agent，内置 Linux 终端与编辑器**
 

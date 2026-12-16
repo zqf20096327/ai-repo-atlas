@@ -1,6 +1,6 @@
 # koji/awesome-llm-agents
 
-⭐ 41 · Python · 推送 2026-12-13 · [GitHub](https://github.com/koji/awesome-llm-agents) · [官网](https://koji.github.io/awesome-llm-agents/) · 个人维护
+⭐ 41 · Python · 推送 2026-12-15 · [GitHub](https://github.com/koji/awesome-llm-agents) · [官网](https://koji.github.io/awesome-llm-agents/) · 个人维护
 
 **面向 LLM/Agent 开发者的分类资源链接清单与浏览站**
 

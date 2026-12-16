@@ -1,6 +1,6 @@
 # danielmiessler/LifeOS
 
-⭐ 20,946 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/danielmiessler/LifeOS) · [官网](https://ourlifeos.ai) · 个人维护
+⭐ 20,959 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/danielmiessler/LifeOS) · [官网](https://ourlifeos.ai) · 个人维护
 
 **给个人用户的 AI 意图工程系统：向 AI 传达意图并核验输出**
 

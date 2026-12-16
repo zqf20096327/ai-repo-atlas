@@ -1,6 +1,6 @@
 # Thecnfor/cbr-maw
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Thecnfor/cbr-maw) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Thecnfor/cbr-maw) · 个人维护 · 中文 README
 
 **跨境金融风险多智能体研判与学术实验桌面工作台**
 

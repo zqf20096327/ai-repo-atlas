@@ -1,6 +1,6 @@
 # BarendPotijk/compache
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BarendPotijk/compache) · [官网](https://barendpotijk.github.io/compache/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BarendPotijk/compache) · [官网](https://barendpotijk.github.io/compache/) · 个人维护
 
 **为 LLM 应用降低长对话成本：按流量拟合上下文压缩与提示缓存**
 

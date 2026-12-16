@@ -1,10 +1,10 @@
 # taylorwilsdon/google_workspace_mcp
 
-⭐ 3,665 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
+⭐ 3,668 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
 
-**连接 AI 助手与 Google Workspace 十二项服务的 MCP 服务器**
+**让 AI 客户端经 MCP 操作 Google Workspace 十二项服务的服务器**
 
-一个 MCP 服务器，通过 120+ 工具将 AI 客户端接入 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script 十二项 Google Workspace 服务。支持 OAuth 2.1 多用户认证、PKCE 模式、三级工具分层（core/extended/complete）、只读模式与每请求工具集；本地以 stdio 运行，远程走 streamable HTTP，提供无状态容器部署、服务账号域级委托与可选 OTel 追踪。附带 CLI 工具，需 Python 3.11+ 与自建 Google OAuth 客户端。
+MCP 服务器与 CLI：通过 OAuth 2.1 多用户认证，将 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script 十二项 Google 服务封装为 120+ 工具，供 Claude Desktop、ChatGPT、Claude Code、Gemini CLI 等 MCP 客户端调用。支持三级渐进工具分层、只读模式、每请求工具集、无状态容器部署、外部 OAuth 网关透传；本地 stdio 与远程 HTTP 均可运行。需自备 Google Cloud OAuth 客户端凭据；Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 120+ 工具覆盖十二项 Google Workspace 服务
-- OAuth 2.1 多用户认证与 PKCE 无密钥客户端连接
-- 三级工具分层（core/extended/complete）与只读模式
-- 支持 stdio 本地运行与 streamable HTTP 远程部署
+- 12 项 Google Workspace 服务、120+ 工具，单一 MCP 服务器交付
+- OAuth 2.1 多用户认证，支持无状态部署与外部网关身份验证
+- core/extended/complete 三级工具分层与只读、禁用工具等细粒度控制
+- 附带 workspace-cli 命令行工具与 Code Mode
 
 ## 适用场景
 
-- 让 Claude Desktop、ChatGPT 等 MCP 客户端操作 Gmail 与日历
-- 企业自托管多用户 Workspace 访问，凭据留在自己环境内
-- 通过 CLI 脚本化调用 Workspace 工具（如列出未读邮件）
-- 锁定环境下以无状态容器模式部署
+- 让 Claude Desktop 或 ChatGPT 直接读写邮件、日历与文档
+- 企业自托管无遥测的 Workspace AI 接入，多用户共享一个服务器
+- 用 CLI 脚本化批量调用 Workspace 工具
 
 ## 场景标签
 
- · 领域:AI 生态/工具集成
+ · 领域:AI 生态/MCP 工具服务器
 
 ## 证据(README 行号)
 
-> L10: *Full natural language control over Google Calendar, Drive, Gmail, Docs, Sheets, Slides, Forms, Tasks, Contacts, an
 > L35: Workspace MCP connects AI assistants to all twelve major Google Workspace services - 120+ tools behind a single MCP
+> L15: By leveraging native OAuth 2.1, stateless deployment capability and external auth server & gateway passthrough auth
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0ce939c33482` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9c9d42510b07` · [字段定义](../../DATASET.md)*

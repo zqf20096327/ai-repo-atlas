@@ -1,6 +1,6 @@
 # autonomous-ai/lampOS
 
-⭐ 612 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/autonomous-ai/lampOS) · [官网](autonomous.ai/lamp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Autonomous 台灯机器人开发的操作系统与开发者指南**
 
@@ -11,7 +11,7 @@ lampOS 是 Autonomous 台灯随产品发布的操作系统，仓库内含开发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

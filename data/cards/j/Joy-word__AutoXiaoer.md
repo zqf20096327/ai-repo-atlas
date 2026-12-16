@@ -1,6 +1,6 @@
 # Joy-word/AutoXiaoer
 
-⭐ 37 · Kotlin · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Joy-word/AutoXiaoer) · 个人维护 · 中文 README
+⭐ 38 · Kotlin · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Joy-word/AutoXiaoer) · 个人维护 · 中文 README
 
 **安卓手机上的端侧视觉 Agent 应用：像人一样操作手机完成自然语言任务**
 

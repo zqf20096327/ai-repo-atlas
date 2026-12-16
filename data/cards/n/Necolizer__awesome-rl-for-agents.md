@@ -1,6 +1,6 @@
 # Necolizer/awesome-rl-for-agents
 
-⭐ 118 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
+⭐ 117 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
 
 **面向研究者与开发者的 Agent 强化学习论文资源清单**
 

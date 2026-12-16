@@ -1,6 +1,6 @@
 # ChiR24/opencode-tps-meter
 
-⭐ 42 · TypeScript · 推送 2026-11-05 · [GitHub](https://github.com/ChiR24/opencode-tps-meter) · 个人维护
+⭐ 42 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/ChiR24/opencode-tps-meter) · 个人维护
 
 **OpenCode 插件：实时显示 AI token 吞吐率（TPS）仪表**
 

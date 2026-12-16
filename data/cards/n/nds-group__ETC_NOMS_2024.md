@@ -1,6 +1,6 @@
 # nds-group/ETC_NOMS_2024
 
-⭐ 22 · Python · 推送 2026-02-02 · [GitHub](https://github.com/nds-group/ETC_NOMS_2024) · [官网](https://ieeexplore.ieee.org/document/10575394/) · 组织维护
+⭐ 23 · Python · 推送 2026-02-02 · [GitHub](https://github.com/nds-group/ETC_NOMS_2024) · [官网](https://ieeexplore.ieee.org/document/10575394/) · 组织维护
 
 **在可编程交换机内以 P4+随机森林实现线速加密流量分类**
 

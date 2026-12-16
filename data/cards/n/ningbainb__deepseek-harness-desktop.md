@@ -1,6 +1,6 @@
 # ningbainb/deepseek-harness-desktop
 
-⭐ 995 · JavaScript · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/ningbainb/deepseek-harness-desktop) · [官网](https://1521003.xyz/) · 个人维护 · 中文 README
+⭐ 998 · JavaScript · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/ningbainb/deepseek-harness-desktop) · [官网](https://1521003.xyz/) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的社区开源 AI 编程桌面工作台**
 

@@ -1,6 +1,6 @@
 # StanfordSpezi/SpeziLLM
 
-⭐ 290 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/StanfordSpezi/SpeziLLM) · [官网](https://swiftpackageindex.com/StanfordSpezi/SpeziLLM/documentation) · 组织维护
+⭐ 290 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/StanfordSpezi/SpeziLLM) · [官网](https://swiftpackageindex.com/StanfordSpezi/SpeziLLM/documentation) · 组织维护
 
 **Swift 包：为 Spezi 应用集成 LLM（本地/OpenAI/局域网 Fog 节点）**
 

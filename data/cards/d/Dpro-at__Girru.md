@@ -1,18 +1,18 @@
 # Dpro-at/Girru
 
-⭐ 2,379 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
+⭐ 2,475 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
-**面向个人与团队的多 Agent 桌面工作区，统一接入云端与本地模型**
+**本地优先的开源 AI Agent 工作区：多代理协作、记忆与工具接入**
 
-开源桌面应用（macOS/Windows/Linux），将多个 AI agent、项目、工具与联网计算机组织进一个工作区。每个 agent 有独立角色、性格、工具与记忆，可按部门分工协作；共享项目记忆跨会话保留上下文，本地用 qwen3-embedding:0.6b 做记忆检索。通过已有订阅账号接入 Claude/ChatGPT/Grok/Gemini 或本地模型，另提供 Girru Store 扩展生态与带后量子加密的 Vault 密钥管理。Android/iPhone 版尚未发布，部分功能标注随下次发布提供。
+Girru 是一个开源桌面工作区（前称 Agent Player），把多个 AI agent、项目、工具和已连接的计算机组织到一处；每个 agent 具备独立角色、个性、语音与记忆，可组成团队协作。通过 Setup 预装团队（诊所、营销、客服）并配合 Store 分发应用、MCP 服务器与技能；支持订阅登录、本地模型（Ollama/LM Studio）与自有 API key 三类连接方式，数据与备份保留在本机。提供身份权限、任务板、会议、Agent Connect 等系统模块。README 未给出安装命令；移动端在路线图中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多 agent 团队协作：角色、部门、权限与共享对话
-- 本地记忆检索：qwen3-embedding:0.6b，README 称 100 万条记忆 36ms 检索
-- 支持通过已有订阅接入 Claude Code、Codex、Google Antigravity
-- Girru Vault：AES-256-GCM 加密与 ML-KEM-768 后量子共享
+- 多 agent 团队协作，每个 agent 有独立角色、记忆与工具权限
+- 记忆系统支持本地检索基准（100 万条 36–90 ms，前五命中率 94–96%）
+- 支持订阅登录、Ollama/LM Studio 本地模型与自有 API key 三类接入
+- Store 生态：Setups、应用、MCP 服务器与技能可安装与共享
 
 ## 适用场景
 
-- 把多个云端订阅账号和本地模型统一到一个桌面工作区管理
-- 让不同专长的 agent 按部门分工完成同一项目的任务
-- 为团队构建共享项目记忆，减少重复交代上下文
-- 集中加密管理密码、AI key 与 SSH key 并让 agent 受控调用
+- 为诊所/营销机构/客服台一键安装预配置的 agent 团队
+- 让多个 agent 围绕共享记忆与任务板分工协作
+- 用本地模型在本机运行注重隐私的 agent 工作区
+- 作为 FDE 为客户部署并定制 agent 业务流程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L19: Girru is an open-source workspace that brings your AI agents, projects, tools, and connected computers into one pla
-> L23: - **Not one assistant — a team.** Each agent has its own role, personality, voice and memory, like employees in a c
-> L182: Girru brings conversations, knowledge, tasks, tools, and agent roles into a connected workspace. Organise agents i
+> L21: Girru is an open-source workspace that brings your AI agents, projects, tools, and connected computers into one pla
+> L23: **An open-source, local-first Agent Operating System** — Girru works with the AI you already use (Claude, ChatGPT, 
+> L161: |Connection|How it works|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `18b103ce2765` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0b86cee0855c` · [字段定义](../../DATASET.md)*

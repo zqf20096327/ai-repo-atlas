@@ -1,6 +1,6 @@
 # digitalocean/langchain-gradient
 
-⭐ 16 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/digitalocean/langchain-gradient) · [官网](https://pypi.org/project/langchain-gradient/) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/digitalocean/langchain-gradient) · [官网](https://pypi.org/project/langchain-gradient/) · 组织维护
 
 **LangChain 接入 DigitalOcean Gradient 推理的集成包**
 

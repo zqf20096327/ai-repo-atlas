@@ -1,6 +1,6 @@
 # agent0ai/a0lite
 
-⭐ 177 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/agent0ai/a0lite) · [官网](https://agent-zero.ai) · 组织维护
+⭐ 242 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/agent0ai/a0lite) · [官网](https://agent-zero.ai) · 组织维护
 
 **极简终端 AI 编码 agent：单工具、零依赖运行**
 

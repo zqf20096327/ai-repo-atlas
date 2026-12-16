@@ -1,6 +1,6 @@
 # msllrs/jattends
 
-⭐ 11 · Swift · MIT · 推送 2026-11-02 · [GitHub](https://github.com/msllrs/jattends) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-11-02 · [GitHub](https://github.com/msllrs/jattends) · 个人维护
 
 **macOS 菜单栏应用：监控 Claude Code 会话状态并快捷审批与跳转**
 

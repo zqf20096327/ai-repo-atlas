@@ -1,6 +1,6 @@
 # imfeh2/fora
 
-⭐ 320 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/imfeh2/fora) · 个人维护
+⭐ 319 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/imfeh2/fora) · 个人维护
 
 **运行自有 agent 组织的开源平台**
 

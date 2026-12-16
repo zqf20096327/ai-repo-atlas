@@ -1,6 +1,6 @@
 # Vasco0x4/AIDA
 
-⭐ 527 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Vasco0x4/AIDA) · 个人维护
+⭐ 527 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Vasco0x4/AIDA) · 个人维护
 
 **把任意 LLM 变成自主渗透测试 agent 的安全评估平台**
 

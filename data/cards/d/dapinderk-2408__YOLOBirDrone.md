@@ -1,6 +1,6 @@
 # dapinderk-2408/YOLOBirDrone
 
-⭐ 24 · 推送 2026-10-26 · [GitHub](https://github.com/dapinderk-2408/YOLOBirDrone) · 组织维护
+⭐ 25 · 推送 2026-10-26 · [GitHub](https://github.com/dapinderk-2408/YOLOBirDrone) · 组织维护
 
 **鸟类 vs 无人机检测数据集与 YOLO 框架论文配套仓库**
 

@@ -1,6 +1,6 @@
 # eliautobot/host-caster
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/eliautobot/host-caster) · [官网](https://host-caster.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管个人电台：AI 主持人在歌曲间播报音乐、天气与日程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

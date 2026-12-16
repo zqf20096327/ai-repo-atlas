@@ -1,6 +1,6 @@
 # guzhou079-arch/deepseek-harness-android
 
-⭐ 145 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/guzhou079-arch/deepseek-harness-android) · [官网](https://github.com/guzhou079-arch/deepseek-harness-android/releases) · 个人维护 · 中文 README
+⭐ 146 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/guzhou079-arch/deepseek-harness-android) · [官网](https://github.com/guzhou079-arch/deepseek-harness-android/releases) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 打包成免 root 直装的安卓 APK**
 

@@ -1,6 +1,6 @@
 # tabularis-ai/be_great
 
-⭐ 377 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/tabularis-ai/be_great) · 组织维护
+⭐ 377 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tabularis-ai/be_great) · 组织维护
 
 **用预训练语言模型生成合成表格数据的 Python 库**
 

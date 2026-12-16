@@ -1,6 +1,6 @@
 # hopeit-git/hopeit.engine
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/hopeit-git/hopeit.engine) · [官网](https://hopeitengine.readthedocs.io/en/latest/) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hopeit-git/hopeit.engine) · [官网](https://hopeitengine.readthedocs.io/en/latest/) · 组织维护
 
 **面向 AI/ML 微服务的 Python 后端框架与运行时**
 

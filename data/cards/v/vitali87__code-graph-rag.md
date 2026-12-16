@@ -1,10 +1,10 @@
 # vitali87/code-graph-rag
 
-⭐ 5,484 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
+⭐ 5,484 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
 
-**面向开发者的多语言代码库知识图谱 RAG 查询与编辑 CLI**
+**面向开发者：将代码库构建为知识图谱并用自然语言查询与编辑**
 
-将仓库解析为知识图谱的代码理解工具：用 Tree-sitter 与编译器级前端提取函数、类、模块及其关系，存入默认内嵌 SQLite 的图数据库（可选 Memgraph/Neo4j 后端）。交互式 CLI 将自然语言转为 Cypher 查询，支持按名称或意图取回源码、AST 级补丁编辑、死代码检测、ast-grep 结构化搜索，以及 cgr trace 将运行时调用合并进图。以 PyPI 包发布，含 MCP server 模式供 Claude Code 等 MCP 客户端接入；另提供付费的云托管与本地部署服务。
+Code-Graph-RAG 用 Tree-sitter 解析多语言代码库，将函数、类、模块及其关系存入内嵌 SQLite 图数据库（默认无需数据库服务器），并经交互式 CLI 将自然语言转为 Cypher 查询、检索代码并驱动 AI 编辑与优化。支持编译级前端增强（libclang、go/types 等）与运行时追踪（cgr trace）。以 PyPI 包分发，需 Python 3.12+ 与 ripgrep，原生扩展仅支持特定平台。另提供 MCP 服务器模式及托管/本地化部署的企业服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Tree-sitter 解析 15+ 种语言，统一图 schema 支持混语言 monorepo
-- 自然语言转 Cypher 查询内嵌 SQLite 图数据库，无需数据库服务器
-- cgr trace 合并测试运行或 eBPF 生产剖析的动态调用边
-- 以 MCP server 运行，供 Claude Code 等 MCP 客户端查询与编辑代码库
+- Tree-sitter 解析多语言代码库并构建内嵌 SQLite 知识图谱，无需图数据库服务器
+- 自然语言转 Cypher 查询，检索函数/类/方法的真实源码
+- AST 级补丁编辑代码并预览 diff，支持死代码检测与运行时追踪合并
+- 可作为 MCP 服务器供 Claude Code 等 MCP 客户端查询与编辑代码库
 
 ## 适用场景
 
-- 在大型 monorepo 中用自然语言检索函数与类的真实结构
-- 让 agent 以 AST 补丁加 diff 预览的方式修改代码
-- 从入口点沿调用边查找死代码
-- 将代码图接入 MCP 客户端进行问答与编辑
+- 用自然语言提问理解大型 monorepo 的代码结构
+- 通过 Agent 做 AST 级精准代码编辑并预览差异
+- 从调用边定位死代码
+- 在 MCP 客户端中直接查询和编辑自己的代码库
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`编码 Agent` `知识图谱` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L35: Code-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime
-> L71: 2. **RAG system** (`codebase_rag/`). An interactive CLI that turns natural language into Cypher queries, retrieves 
-> L157: Code-Graph-RAG runs as an MCP server so Claude Code and other MCP clients can query and edit your codebase directl
+> L70: 2. **RAG system** (`codebase_rag/`). An interactive CLI that turns natural language into Cypher queries, retrieves 
+> L156: Code-Graph-RAG runs as an MCP server so Claude Code and other MCP clients can query and edit your codebase directl
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3d08c64caec6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ebb60e74ca11` · [字段定义](../../DATASET.md)*

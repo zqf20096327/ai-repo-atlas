@@ -1,6 +1,6 @@
 # cohere-ai/cohere-java
 
-⭐ 30 · Java · MIT · 推送 2026-11-04 · [GitHub](https://github.com/cohere-ai/cohere-java) · 组织维护
+⭐ 30 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cohere-ai/cohere-java) · 组织维护
 
 **Cohere 官方 Java SDK：在 Java 应用中调用 Cohere API**
 

@@ -1,6 +1,6 @@
 # baigong-ai/Tingji
 
-⭐ 61 · Python · 推送 2026-09-16 · [GitHub](https://github.com/baigong-ai/Tingji) · 组织维护 · 中文 README
+⭐ 62 · Python · 推送 2026-09-16 · [GitHub](https://github.com/baigong-ai/Tingji) · 组织维护 · 中文 README
 
 **本地离线会议录音转写与纪要工具：录音进、原文+纪要出**
 

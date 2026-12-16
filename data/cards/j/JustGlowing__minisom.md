@@ -1,6 +1,6 @@
 # JustGlowing/minisom
 
-⭐ 1,608 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JustGlowing/minisom) · 个人维护
+⭐ 1,607 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JustGlowing/minisom) · 个人维护
 
 **给研究者和学生的 NumPy 版自组织映射（SOM）最小实现库**
 

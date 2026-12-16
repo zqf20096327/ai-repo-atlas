@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 40,088 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 40,105 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
 **个人量化交易 Agent：研究、回测与模拟交易**
 
-基于 Python/FastAPI/React 的个人交易 Agent，通过 pip 安装后可进行策略研究、回测、纸面交易与影子账户对比。采用 duplex 双工架构将对话与工具执行解耦，后台任务经持久 SQLite 队列跨进程运行；内置 87 个技能、按需加载工具定义以降低上下文占用，支持 MCP 与外部服务接入；记忆系统以文件形式保存用户规则、投资论点与会话日志，代理对用户笔记只读。不向券商发送订单。
+以 Python 包形式安装的个人交易 Agent，围绕交易研究流程组织：策略假设、回测、因子比较（含滑点与市场冲击的 replay）、纸上交易与影子账户、投资论文与定时回顾。采用 duplex agent 架构将对话与工具执行解耦，后台任务通过 SQLite 队列跨进程运行；支持多 Agent 研究（Desk）、按需加载的工具目录与 87 个技能、基于文件的记忆系统与 MCP 接入。每日自动结算可用零模型 token 完成，不向券商发送订单。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- pip 一条命令安装，提供 Web UI、CLI 与桌面形态
-- duplex 架构支持后台执行任务与持久会话队列
-- 87 个内置技能，工具定义按需加载以减少上下文占用
-- 纸面账户/影子账户每日结算，常规更新不消耗模型 token
+- 策略回测与因子比较（alpha bench --costs，含滑点/借券费用）
+- 纸上交易与影子账户，自动结算无需模型 token，不发真实订单
+- 多 Agent 研究模式 Desk 与事件驱动研究（去重/冷却/调用预算）
+- 基于文件的记忆系统：用户规则只读、投资论文定期回顾、敏感信息拒收
 
 ## 适用场景
 
-- 把交易日志转化为策略并跨市场回测
-- 开纸面账户跟踪策略未来表现
-- 用多 Agent 桌面协作完成研究报告
-- 维护投资论点并定时获得复盘
+- 把交易日志转成策略并回测对比
+- 启动模拟账户观察策略后续表现
+- 用多 Agent 团队做个股研究并生成带引用的报告
+- 跟踪投资论文并按 1/3/6 个月自动回顾
 
 ## 场景标签
 
-`金融量化` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
-> L47:  pip install vibe-trading-ai
-> L62: - **2026-12-13** 📊 **Paper trading and shadow accounts** — Ask the agent to turn your trade journal into a strategy
+> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
+> L43:  API / MCP &nbsp;&middot;&nbsp;
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `aa2d182a927d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3ff2172a0d41` · [字段定义](../../DATASET.md)*

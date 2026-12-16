@@ -1,6 +1,6 @@
 # musterhq/muster-code
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/musterhq/muster-code) · [官网](https://themuster.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/musterhq/muster-code) · [官网](https://themuster.dev) · 组织维护
 
 **带长期记忆的 AI 编码 Agent 桌面客户端，聚合多家代理与模型**
 

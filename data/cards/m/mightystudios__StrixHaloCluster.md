@@ -1,6 +1,6 @@
 # mightystudios/StrixHaloCluster
 
-⭐ 13 · Shell · 推送 2026-12-01 · [GitHub](https://github.com/mightystudios/StrixHaloCluster) · 个人维护
+⭐ 14 · Shell · 推送 2026-12-01 · [GitHub](https://github.com/mightystudios/StrixHaloCluster) · 个人维护
 
 **两台 AMD Strix Halo 迷你主机组建本地 AI 推理集群的配置脚本集**
 

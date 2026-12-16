@@ -1,6 +1,6 @@
 # tryAGI/Tiktoken
 
-⭐ 93 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tryAGI/Tiktoken) · [官网](https://www.nuget.org/packages/Tiktoken/) · 组织维护
+⭐ 93 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tryAGI/Tiktoken) · [官网](https://www.nuget.org/packages/Tiktoken/) · 组织维护
 
 **.NET 高性能 BPE 分词器库，供开发者集成模型 tokenization**
 

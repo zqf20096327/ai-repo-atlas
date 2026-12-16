@@ -1,6 +1,6 @@
 # Abolfazlrwm/persianeval
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Abolfazlrwm/persianeval) · [官网](https://abolfazlrwm.github.io/persianeval/) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Abolfazlrwm/persianeval) · [官网](https://abolfazlrwm.github.io/persianeval/) · 个人维护
 
 **波斯语 LLM 开放基准：13 任务评测与每周排行榜**
 

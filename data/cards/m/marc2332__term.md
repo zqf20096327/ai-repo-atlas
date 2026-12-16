@@ -1,6 +1,6 @@
 # marc2332/term
 
-⭐ 21 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/marc2332/term) · [官网](https://term.mespin.me/) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/marc2332/term) · [官网](https://term.mespin.me/) · 个人维护
 
 **用 Rust 与 Freya 构建的个人向终端模拟器**
 

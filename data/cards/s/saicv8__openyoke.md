@@ -1,6 +1,6 @@
 # saicv8/openyoke
 
-⭐ 10 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/saicv8/openyoke) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/saicv8/openyoke) · 个人维护
 
 **基于 Ollama 的本地桌面聊天应用，对话以树状图分支管理**
 

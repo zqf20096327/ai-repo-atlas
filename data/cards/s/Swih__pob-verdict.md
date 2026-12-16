@@ -1,6 +1,6 @@
 # Swih/pob-verdict
 
-⭐ 3 · Lua · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Swih/pob-verdict) · [官网](https://github.com/Swih/pob-verdict/releases/latest) · 个人维护
+⭐ 4 · Lua · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Swih/pob-verdict) · [官网](https://github.com/Swih/pob-verdict/releases/latest) · 个人维护
 
 **把 Claude/Codex 等 MCP 客户端接入本地 PoB，回答 PoE2 配装问题**
 

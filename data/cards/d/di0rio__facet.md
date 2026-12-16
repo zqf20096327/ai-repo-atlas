@@ -1,6 +1,6 @@
 # di0rio/facet
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/di0rio/facet) · [官网](https://facet.di0rio.dev) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/di0rio/facet) · [官网](https://facet.di0rio.dev) · 个人维护
 
 **在一个桌面窗口统一运行 Claude/Codex 等多个 AI CLI 的客户端**
 

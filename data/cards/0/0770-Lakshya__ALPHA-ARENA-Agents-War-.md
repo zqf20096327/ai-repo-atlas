@@ -1,6 +1,6 @@
 # 0770-Lakshya/ALPHA-ARENA-Agents-War-
 
-⭐ 4 · Python · 推送 2026-11-01 · [GitHub](https://github.com/0770-Lakshya/ALPHA-ARENA-Agents-War-) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **交易 agent 竞赛入门套件：在 15 年印度股市数据上构建策略**
 

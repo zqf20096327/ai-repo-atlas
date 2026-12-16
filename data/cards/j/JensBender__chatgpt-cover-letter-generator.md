@@ -1,6 +1,6 @@
 # JensBender/chatgpt-cover-letter-generator
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JensBender/chatgpt-cover-letter-generator) · 个人维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JensBender/chatgpt-cover-letter-generator) · 个人维护
 
 **求职者用 LLM 从职位链接生成定制求职信**
 

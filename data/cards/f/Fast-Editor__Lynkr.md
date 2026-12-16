@@ -1,6 +1,6 @@
 # Fast-Editor/Lynkr
 
-⭐ 647 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Fast-Editor/Lynkr) · [官网](http://lynkrhq.com/) · 组织维护
+⭐ 647 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Fast-Editor/Lynkr) · [官网](http://lynkrhq.com/) · 组织维护
 
 **为 Claude Code 等 AI 编码工具做分层路由与 token 优化的 LLM 网关**
 

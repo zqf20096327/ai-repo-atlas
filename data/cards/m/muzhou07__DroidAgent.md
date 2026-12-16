@@ -1,6 +1,6 @@
 # muzhou07/DroidAgent
 
-⭐ 7 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/muzhou07/DroidAgent) · 个人维护 · 中文 README
+⭐ 8 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/muzhou07/DroidAgent) · 个人维护 · 中文 README
 
 **运行在 Android 手机上的开源 AI Agent 应用**
 

@@ -1,6 +1,6 @@
 # aws-samples/aurora-postgresql-pgvector
 
-⭐ 73 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aws-samples/aurora-postgresql-pgvector) · [官网](https://catalog.workshops.aws/pgvector) · 组织维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aws-samples/aurora-postgresql-pgvector) · [官网](https://catalog.workshops.aws/pgvector) · 组织维护
 
 **AWS 官方教程：用 pgvector 与 Bedrock 构建 Agentic RAG 应用**
 

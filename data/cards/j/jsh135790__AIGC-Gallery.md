@@ -1,6 +1,6 @@
 # jsh135790/AIGC-Gallery
 
-⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/jsh135790/AIGC-Gallery) · [官网](https://aigc-gallery-three.vercel.app) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/jsh135790/AIGC-Gallery) · [官网](https://aigc-gallery-three.vercel.app) · 个人维护 · 中文 README
 
 **浏览器本地运行的 AI 图片管理与 PNG 元数据工具**
 

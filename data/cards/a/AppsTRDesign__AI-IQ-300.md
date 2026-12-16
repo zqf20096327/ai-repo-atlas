@@ -1,6 +1,6 @@
 # AppsTRDesign/AI-IQ-300
 
-⭐ 6 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AppsTRDesign/AI-IQ-300) · [官网](https://wplugins.shop) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AppsTRDesign/AI-IQ-300) · [官网](https://wplugins.shop) · 个人维护
 
 **本地与云端 LLM 的自主开发与自动化命令中心**
 

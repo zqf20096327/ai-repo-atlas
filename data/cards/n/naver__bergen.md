@@ -1,6 +1,6 @@
 # naver/bergen
 
-⭐ 285 · Jupyter Notebook · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/naver/bergen) · 组织维护
+⭐ 286 · Jupyter Notebook · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/naver/bergen) · 组织维护
 
 **RAG 系统评测基准库：统一评测检索与生成各组件**
 

@@ -1,6 +1,6 @@
 # log-z/copaw-docker
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/log-z/copaw-docker) · 个人维护 · 中文 README
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/log-z/copaw-docker) · 个人维护 · 中文 README
 
 **为个人 AI 助手 QwenPaw 提供的一键 Docker 部署方案**
 

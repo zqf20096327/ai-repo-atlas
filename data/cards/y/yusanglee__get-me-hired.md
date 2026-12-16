@@ -1,6 +1,6 @@
 # yusanglee/get-me-hired
 
-⭐ 3 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/yusanglee/get-me-hired) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yusanglee/get-me-hired) · 个人维护
 
 **求职者的 AI 求职助手：找职位、定制简历、填表到提交前**
 

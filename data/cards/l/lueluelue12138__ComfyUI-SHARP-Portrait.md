@@ -1,6 +1,6 @@
 # lueluelue12138/ComfyUI-SHARP-Portrait
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lueluelue12138/ComfyUI-SHARP-Portrait) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lueluelue12138/ComfyUI-SHARP-Portrait) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：单张人物照片换视角生成与细节精修**
 

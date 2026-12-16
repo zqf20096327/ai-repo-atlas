@@ -1,6 +1,6 @@
 # qiwei66/model-bump
 
-⭐ 11 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/qiwei66/model-bump) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/qiwei66/model-bump) · [官网](https://github.com/qiwei66/model-bump#30-second-quickstart) · 个人维护 · 中文 README
 
 **面向开发者的 Claude Opus 5.5 升级破坏性变更检测工具**
 

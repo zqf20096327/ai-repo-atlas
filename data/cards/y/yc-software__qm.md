@@ -1,6 +1,6 @@
 # yc-software/qm
 
-⭐ 16,634 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yc-software/qm) · [官网](https://labs.ycombinator.com/qm) · 组织维护
+⭐ 16,644 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yc-software/qm) · [官网](https://labs.ycombinator.com/qm) · 组织维护
 
 **团队在 Slack/Web 中运行自托管多用户 agent 的 harness**
 

@@ -1,6 +1,6 @@
 # sshah03/perspica
 
-⭐ 44 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
 
 **面向 PR 作者与评审者的代码变更意图审查与学习 CLI 工具**
 

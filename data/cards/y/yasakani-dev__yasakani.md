@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 208 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护 · 中文 README
+⭐ 209 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护 · 中文 README
 
 **在单张 RTX GPU 上本地运行 Qwen/Gemma 等模型的推理引擎**
 

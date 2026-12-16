@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox-sdk-python
 
-⭐ 193 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-python) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 193 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-python) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
 **与 MCP Toolbox 数据库工具集成的 Python SDK**
 

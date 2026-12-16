@@ -1,6 +1,6 @@
 # init-co-jp/diff-tour
 
-⭐ 389 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/init-co-jp/diff-tour) · 组织维护
+⭐ 391 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/init-co-jp/diff-tour) · 组织维护
 
 **把 git diff 变成 LLM 生成的分步导览 TUI，供开发者学习**
 

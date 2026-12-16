@@ -1,6 +1,6 @@
 # HanKuCha/DSH-Fujiang-Unrestricted
 
-⭐ 46 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
+⭐ 49 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness Desktop 安装富江人格预设与随包技能的一键安装器**
 

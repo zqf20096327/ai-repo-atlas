@@ -1,6 +1,6 @@
 # montweel/agent-gateway-sdk
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/montweel/agent-gateway-sdk) · [官网](https://montweel.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI agent 流量提供防火墙、限流与人工审批的本地网关及 SDK**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

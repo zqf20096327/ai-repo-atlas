@@ -1,10 +1,10 @@
 # AlexsJones/llmfit
 
-⭐ 41,012 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
+⭐ 41,189 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
 
-**按本机硬件推荐可运行 LLM 的终端工具**
+**检测本地硬件并推荐可运行开源 LLM 的终端工具**
 
-llmfit 用 Rust 编写，检测 CPU、内存、GPU/VRAM 与加速器配置，对模型目录按显存占用、速度、质量、上下文四个维度评分，推荐可在本机运行的量化模型。提供交互式 TUI 与 CLI 两种模式，支持多 GPU、MoE 架构与本地运行时后端；可读取 Kubernetes/Ray 集群做部署前规划，输出 REST JSON 接口供编排流水线集成；支持社区基准数据提交。集群模式仅做规划，不负责启动与调度。
+一个 Rust 编写的终端工具：自动检测 CPU、内存、GPU/VRAM 与加速器配置，对模型目录中的数百个模型按内存占用、速度、质量、上下文四个维度评分，给出量化格式下的适配建议。提供交互式 TUI、经典 CLI、Web 仪表盘与 REST API，支持多 GPU、MoE 架构、集群规划（读取 Kubernetes/Ray 配置）与社区基准分享；通过 winget/brew/pip/docker 等多渠道分发。工具本身不做推理，仅做选型与估算。
 
 ## 筛选速览
 
@@ -27,26 +27,24 @@ llmfit 用 Rust 编写，检测 CPU、内存、GPU/VRAM 与加速器配置，对
 
 ## 能力要点
 
-- 硬件自动检测：CPU、RAM、GPU/VRAM 与统一内存架构
-- 模型兼容性分析：GGUF/AWQ/GPTQ/EXL2 量化格式的内存与速度估算
-- 集群模式：读取 Kubernetes、Ray 或 cluster.toml 做 GPU 布局规划
-- TUI/Web 面板/REST API 多形态输出，JSON 供脚本与 agent 使用
+- 硬件自动检测：CPU/RAM/GPU/VRAM 与 CUDA、Apple Silicon、ROCm、OneAPI
+- 模型兼容性引擎：按 GGUF/AWQ/GPTQ/EXL2 量化估算内存与 tok/s
+- 集群模式：读取 Kubernetes/Ray/cluster.toml，规划 vLLM 可服务变体的 GPU 布局
+- TUI、CLI、Web 仪表盘与 REST API 多种使用形态
 
 ## 适用场景
 
-- 下载模型前确认本机内存与显存能否跑得动
-- 为 GPU 集群规划部署哪些模型变体与副本
-- 在自动化脚本中用 JSON 输出做模型选型
-- 提交本机实测 tok/s 数据回馈社区基准表
+- 购买或配置 GPU 前评估哪些开源模型能在本地硬件上运行
+- 为本地推理后端选择合适的量化格式与模型
+- 在 GPU 集群上规划多个模型的副本与节点分配
 
 ## 场景标签
 
- · 领域:LLM 本地部署/基础设施
+ · 领域:LLM 基础设施/模型选型
 
 ## 证据(README 行号)
 
 > L17: Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. `llmfit` inspects your C
-> L38: A terminal tool that right-sizes LLM models to your system's RAM, CPU, and GPU. Detects your hardware, scores each 
 > L40: Ships with an interactive TUI (default) and a classic CLI mode. Supports multi-GPU setups, MoE architectures, dynam
 
 ## 星数曲线
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9c307c369c69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9228397abd37` · [字段定义](../../DATASET.md)*

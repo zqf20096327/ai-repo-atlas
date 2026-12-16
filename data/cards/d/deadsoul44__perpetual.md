@@ -1,6 +1,6 @@
 # deadsoul44/perpetual
 
-⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
+⭐ 720 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
 
 **无需调参的梯度提升库：以 budget 参数单次训练获得预测模型**
 

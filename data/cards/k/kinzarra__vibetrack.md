@@ -1,6 +1,6 @@
 # kinzarra/vibetrack
 
-⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kinzarra/vibetrack) · [官网](https://youtube.com/shorts/adng8U3lMTw) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kinzarra/vibetrack) · [官网](https://youtube.com/shorts/adng8U3lMTw) · 个人维护
 
 **Mac 本地看板：调度 Claude Code 代理执行仓库任务**
 

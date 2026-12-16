@@ -1,6 +1,6 @@
 # boadij/pi-bots
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/boadij/pi-bots) · [官网](https://pi.dev/packages/pi-bots) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/boadij/pi-bots) · [官网](https://pi.dev/packages/pi-bots) · 个人维护
 
 **把 Pi 编码 agent 接入 GitHub/Telegram 的通信扩展**
 

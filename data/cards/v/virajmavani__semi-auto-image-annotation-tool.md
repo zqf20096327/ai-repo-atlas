@@ -1,6 +1,6 @@
 # virajmavani/semi-auto-image-annotation-tool
 
-⭐ 596 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/virajmavani/semi-auto-image-annotation-tool) · [官网](https://virajmavani.com/annomage) · 个人维护
+⭐ 596 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/virajmavani/semi-auto-image-annotation-tool) · [官网](https://virajmavani.com/annomage) · 个人维护
 
 **半自动图像标注工具：用目标检测模型给出标注建议**
 

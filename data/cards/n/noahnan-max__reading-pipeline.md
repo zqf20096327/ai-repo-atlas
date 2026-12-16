@@ -1,6 +1,6 @@
 # noahnan-max/reading-pipeline
 
-⭐ 10 · MIT · 推送 2026-05-14 · [GitHub](https://github.com/noahnan-max/reading-pipeline) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-05-14 · [GitHub](https://github.com/noahnan-max/reading-pipeline) · 个人维护 · 中文 README
 
 **供 AI agent 使用的五层书籍蒸馏技能：把书沉淀为可复用知识库**
 

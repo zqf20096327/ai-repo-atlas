@@ -1,6 +1,6 @@
 # landpai/cwick
 
-⭐ 267 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护
+⭐ 268 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护
 
 **单台 Apple Silicon Mac 上完整运行 12 个原版大模型检查点的纯 C 推理引擎**
 

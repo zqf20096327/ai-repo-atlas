@@ -1,6 +1,6 @@
 # SpaceMolt/admiral
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/SpaceMolt/admiral) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SpaceMolt/admiral) · 个人维护
 
 **SpaceMolt AI 玩家的网页端多 Agent 管理器**
 

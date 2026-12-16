@@ -1,6 +1,6 @@
 # redis/redis-vl-python
 
-⭐ 436 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/redis/redis-vl-python) · [官网](https://docs.redisvl.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建 RAG 与 AI 应用的 Redis 向量检索 Python 客户端**
 
@@ -11,7 +11,7 @@ RedisVL 是基于 Redis 的 Python 客户端（MIT，需 Python>=3.11），提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

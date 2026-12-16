@@ -1,6 +1,6 @@
 # tsukuba-medinfo/KAWASEMI
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/tsukuba-medinfo/KAWASEMI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **辅助医院数据转录为病例登记表单的研究软件**
 
@@ -11,7 +11,7 @@ KAWASEMI 支持将医院系统数据填入病例登记表单（FHIR Questionnair
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

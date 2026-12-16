@@ -1,6 +1,6 @@
 # HuckleR2003/HuckleR2003
 
-⭐ 14 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/HuckleR2003/HuckleR2003) · [官网](https://huckler2003.github.io/HuckleR2003/) · 个人维护
+⭐ 14 · CSS · 推送 2026-12-15 · [GitHub](https://github.com/HuckleR2003/HuckleR2003) · [官网](https://huckler2003.github.io/HuckleR2003/) · 个人维护
 
 **个人开发者主页：展示 PC Workman 等作品并承接 Python 业务**
 

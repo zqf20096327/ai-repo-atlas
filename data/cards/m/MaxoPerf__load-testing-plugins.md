@@ -1,6 +1,6 @@
 # MaxoPerf/load-testing-plugins
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/MaxoPerf/load-testing-plugins) · [官网](https://www.maxoperf.com) · 组织维护
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MaxoPerf/load-testing-plugins) · [官网](https://www.maxoperf.com) · 组织维护
 
 **面向 JMeter/k6/Gatling/Locust 的开源压测插件集**
 

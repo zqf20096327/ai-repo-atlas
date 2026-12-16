@@ -1,6 +1,6 @@
 # salmiyounes/Sisyphus
 
-⭐ 23 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/salmiyounes/Sisyphus) · [官网](https://lichess.org/@/Sisyphus-engine) · 个人维护
+⭐ 23 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/salmiyounes/Sisyphus) · [官网](https://lichess.org/@/Sisyphus-engine) · 个人维护
 
 **C 后端的 Python 国际象棋引擎与棋局库**
 

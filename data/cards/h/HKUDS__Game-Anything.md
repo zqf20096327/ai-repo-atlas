@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 7,600 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 7,891 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**把想学的知识用 AI 生成可玩的浏览器教育游戏**
+**把想学的知识交给 AI 变成可玩的浏览器小游戏**
 
-Game-Anything 提供一个 npm 安装器与 ga 命令行工具：用户向编码助手描述学习目标，由 agent 生成规则中嵌入知识点的浏览器游戏，覆盖数学、物理、生命科学、经济等 21 个学科的 21 款游戏，托管在 GameHub 平台。工具含原生/引导两种生成模式、美术素材库（84 个离线素材）、ga verify 游戏自动化检查、单文件导出供教师分发。同一批游戏也是 RL 环境（AGX），供 agent 训练与对战。要求 Node.js 20.10+ 与 Python 3.10+。
+一个 agent 原生的教育游戏平台：用户用一句话向 AI 编码助手描述学习目标，ga 工具链将其转化为规则中嵌入知识点的浏览器游戏，覆盖数学、物理、语言、经济等 10 个学科、21 款游戏，并有 GameHub 门户、双语搜索、离线导出与 mod 下载。同时提供 ga verify 自动试玩检查、ga arena 对战评分，以及 PettingZoo/VecEnv 等接口让 AI agent 在同一规则下训练。通过 npx 一条命令安装，由 AI 编码助手驱动构建。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Game-Anything 提供一个 npm 安装器与 ga 命令行工具：用户向编码
 
 ## 能力要点
 
-- npx 一条命令初始化，自动配置 Chromium、Python 环境、音频检查与 FFmpeg
-- 原生（Native）与引导（Guided）两种游戏生成模式
-- ga verify 按真实游玩检查键盘/触控、音效与关卡决策
-- 游戏兼作 RL 训练环境，含 held-out 任务与 Verifiers 适配器
+- 一条 npx 命令初始化项目，AI 编码助手把学习目标生成为浏览器游戏
+- 21 款学科游戏集中在 GameHub，支持中英双语搜索与教师可分发的单文件离线导出
+- ga verify 自动以键盘/触控试玩游戏并检查声音、控件与关卡决策变化
+- 游戏可作为 RL 环境：PettingZoo/VecEnv 适配与 ga arena 对战评分
 
 ## 适用场景
 
-- 把算法、乐理等抽象概念做成游戏来学习
-- 教师生成单文件离线游戏发给学生
-- 让自己的 agent 在游戏竞技场里训练对战
+- 想通过做决策而非刷题来学算法、乐理或法庭证据规则
+- 老师让 AI 生成一个面向自己课程的小游戏并离线发给学生
+- 给自己的 AI 编码助手（Claude Code/Cursor 等）提供游戏构建技能
+- 把同一批游戏当作强化学习训练与评测环境
 
 ## 场景标签
 
-`代码生成` `强化学习` · 领域:编码与开发
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L105:  Describe your learning goal to your AI coding assistant. With Game-Anything, it turns the goal into a browser gam
-> L118: Every game is also an environment where AI agents train under the same rules. See AI Practice.
+> L111:  Describe your learning goal to your AI coding assistant. With Game-Anything, it turns the goal into a browser gam
+> L124: Every game is also an environment where AI agents train under the same rules. See AI Practice.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `ff85ffad9b69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3e26f3d8e038` · [字段定义](../../DATASET.md)*

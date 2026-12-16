@@ -1,6 +1,6 @@
 # amirhossein-razlighi/mlx3D
 
-⭐ 48 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/amirhossein-razlighi/mlx3D) · [官网](https://amirhossein-razlighi.github.io/mlx3D/) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/amirhossein-razlighi/mlx3D) · [官网](https://amirhossein-razlighi.github.io/mlx3D/) · 个人维护
 
 **Apple Silicon 上的可微 3D 视觉库：NeRF 与 3DGS**
 

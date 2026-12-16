@@ -1,6 +1,6 @@
 # quickpose/quickpose-ios-sdk
 
-⭐ 329 · Swift · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/quickpose/quickpose-ios-sdk) · [官网](https://docs.quickpose.ai/docs/MobileSDK) · 组织维护
+⭐ 328 · Swift · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/quickpose/quickpose-ios-sdk) · [官网](https://docs.quickpose.ai/docs/MobileSDK) · 组织维护
 
 **iOS 姿态估计 SDK：为 App 加入 MediaPipe 人体/手部检测**
 

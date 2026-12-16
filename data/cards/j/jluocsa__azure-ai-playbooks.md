@@ -1,6 +1,6 @@
 # jluocsa/azure-ai-playbooks
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jluocsa/azure-ai-playbooks) · [官网](https://jluocsa.github.io/azure-ai-playbooks/) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jluocsa/azure-ai-playbooks) · [官网](https://jluocsa.github.io/azure-ai-playbooks/) · 个人维护
 
 **面向企业的 Azure OpenAI 架构手册与 PTU/缓存调优工具集**
 

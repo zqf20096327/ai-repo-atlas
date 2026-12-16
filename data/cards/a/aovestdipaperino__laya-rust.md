@@ -1,6 +1,6 @@
 # aovestdipaperino/laya-rust
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/aovestdipaperino/laya-rust) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aovestdipaperino/laya-rust) · 个人维护
 
 **Laya 类型化决策模型的纯 Rust 推理实现（candle）**
 

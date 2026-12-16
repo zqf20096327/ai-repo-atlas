@@ -1,6 +1,6 @@
 # PIQuIL/QuCumber
 
-⭐ 176 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/PIQuIL/QuCumber) · [官网](https://qucumber.readthedocs.io/) · 组织维护
+⭐ 176 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/PIQuIL/QuCumber) · [官网](https://qucumber.readthedocs.io/) · 组织维护
 
 **用受限玻尔兹曼机从测量数据重构多体量子波函数**
 

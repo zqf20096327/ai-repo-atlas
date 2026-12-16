@@ -1,6 +1,6 @@
 # wuwangzhang1216/abliterix
 
-⭐ 335 · Python · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/wuwangzhang1216/abliterix) · 个人维护
+⭐ 335 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/wuwangzhang1216/abliterix) · 个人维护
 
 **为 LLM 自动搜索最优 abliteration 参数的模型编辑工具**
 

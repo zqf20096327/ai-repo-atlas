@@ -1,6 +1,6 @@
 # JaJum/agentic-rag-ecommerce
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/JaJum/agentic-rag-ecommerce) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JaJum/agentic-rag-ecommerce) · 个人维护 · 中文 README
 
 **电商智能客服 Agent 原型：工具编排 RAG 问答与轨迹回放**
 

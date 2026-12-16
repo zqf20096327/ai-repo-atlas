@@ -1,6 +1,6 @@
 # Soumya-Chakraborty/VL-JEPA
 
-⭐ 25 · Python · 推送 2026-02-20 · [GitHub](https://github.com/Soumya-Chakraborty/VL-JEPA) · 个人维护
+⭐ 26 · Python · 推送 2026-02-20 · [GitHub](https://github.com/Soumya-Chakraborty/VL-JEPA) · 个人维护
 
 **VL-JEPA 视觉-语言联合嵌入预测架构的论文复现实现**
 

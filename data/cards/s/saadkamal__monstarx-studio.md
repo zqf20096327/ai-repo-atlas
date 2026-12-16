@@ -1,6 +1,6 @@
 # saadkamal/monstarx-studio
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/saadkamal/monstarx-studio) · [官网](https://monstarx.com) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/saadkamal/monstarx-studio) · [官网](https://monstarx.com) · 个人维护
 
 **在 Mac/Windows 上从文件夹加载本地模型并附带适配器的聊天客户端与本地 OpenAI API**
 

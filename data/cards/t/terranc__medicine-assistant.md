@@ -1,6 +1,6 @@
 # terranc/medicine-assistant
 
-⭐ 50 · TypeScript · 推送 2025-12-20 · [GitHub](https://github.com/terranc/medicine-assistant) · [官网](https://yao.asdasd.vip) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **原研药查询 Web 应用，帮助用户查询原研药信息**
 

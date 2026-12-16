@@ -1,6 +1,6 @@
 # armgabrielyan/primer
 
-⭐ 14 · Rust · MIT · 推送 2026-03-29 · [GitHub](https://github.com/armgabrielyan/primer) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-03-29 · [GitHub](https://github.com/armgabrielyan/primer) · 个人维护
 
 **给学习者的 AI 编程代理引导式构建工作流 CLI：按里程碑构建真实软件**
 

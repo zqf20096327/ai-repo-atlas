@@ -1,18 +1,18 @@
 # video-db/call.md
 
-⭐ 2,718 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
+⭐ 2,718 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
 
-**会议录制与实时转写桌面应用，供 agent 循环调用**
+**给开会者一键录制并转录会议，并接入 Claude/ChatGPT 分析**
 
-Call.md 是一款 Electron 桌面应用，本地录制屏幕与双通道音频（麦克风+系统音频），经 VideoDB 实时转写区分发言者，并在通话中提供 Live Assist 建议、对话指标、coaching 提醒和 MCP 工具自动触发；会后生成三段式摘要（概述/要点/行动项）、Markdown 导出并推送 n8n/Zapier 等 webhook。录制上限 2 小时，数据存于本地 SQLite；转写与 AI 功能需联网并注册 VideoDB API key。官方安装包仅支持 macOS，Windows/Linux 需源码构建且录制受限。
+Call.md 是一款桌面应用：一键录制会议麦克风与系统声音（无需机器人加入），提供实时转录、发言行为提示与可用自然语言引导的 AI 教练；停止录制后生成公开的 VideoDB 页面，包含录音、转录与笔记。录像保存在用户的 VideoDB 账户，可通过 VideoDB 连接器在 Claude、ChatGPT、Cursor 等 MCP 应用中查询会议内容。提供 macOS（Apple silicon/Intel）、Windows、Linux 安装包，从 2.0.5 起支持自动更新；Stop 后默认发布公开页面，且默认向 Amplitude 共享使用数据（可关闭）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@ Call.md 是一款 Electron 桌面应用，本地录制屏幕与双通道音频�
 
 ## 能力要点
 
-- 双通道实时转写（你 vs 对方），由 VideoDB 提供
-- 会中 AI Live Assist 建议与对话指标（语速/话轮占比/独白检测）
-- MCP agent 从对话中检测信息需求并自动调用已连接工具
-- 会后三段式 AI 摘要与 markdown 结构化导出、webhook 推送
+- 一键录制系统音频与麦克风，兼容 Zoom/Google Meet/Teams 等任意通话应用
+- 实时转录与可引导的 AI 教练提示
+- 录像存入 VideoDB 账户，经 MCP 服务器 mcp.videodb.io 供 Claude/ChatGPT/Cursor 查询
+- 支持 Mac/Windows 录屏（可选显示器或窗口），Linux 仅录音
 
 ## 适用场景
 
-- 销售/客户通话中获取实时话术建议并追踪对话指标
-- 会后自动生成含行动项的会议纪要并同步到日历/CRM
-- 在 Claude/ChatGPT 中检索历史会议内容与决策片段
-- 通过 n8n/Zapier 把会议数据接入自动化工作流
+- 会议中获取实时转录与发言节奏提示
+- 会后让 Claude 或 ChatGPT 查询通话中的决策与要点
+- 通过公开页面与团队分享会议录音与笔记
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L14:  Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence — bef
-> L82: Call.md turns meetings into live agent loops. It records locally, transcribes in real-time (you vs them), and provi
-> L114: - **VideoDB Integration** - Transcription and AI features require internet connectivity
+> L12:  Record your meetings with one click. A live transcript and coaching during the call, a page for every call after i
+> L39: - **Records with one click.** Floating controls at the bottom of your screen, or a keyboard shortcut. It records yo
+> L43: - **Live coaching.** Short tips when you talk too much, run a long monologue or ask few questions, plus an AI coach
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `275e24562163` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ab34b2d9d928` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jentic/jentic-public-apis
 
-⭐ 277 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/jentic/jentic-public-apis) · [官网](https://jentic.com/apis) · 组织维护
+⭐ 277 · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/jentic/jentic-public-apis) · [官网](https://jentic.com/apis) · 组织维护
 
 **面向 AI agent 的公开 API 知识目录：数千个 OpenAPI 规格与 AI 就绪评分**
 

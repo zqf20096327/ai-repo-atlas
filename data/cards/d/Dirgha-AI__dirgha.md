@@ -1,6 +1,6 @@
 # Dirgha-AI/dirgha
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Dirgha-AI/dirgha) · [官网](https://dirgha.ai) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Dirgha-AI/dirgha) · [官网](https://dirgha.ai) · 组织维护
 
 **本地运行的终端 AI 编码 agent，带安全门与审计**
 

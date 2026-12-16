@@ -1,6 +1,6 @@
 # cap-js/ai
 
-⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cap-js/ai) · 组织维护
+⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cap-js/ai) · 组织维护
 
 **为 CAP 应用提供开箱即用 AI 能力的 CDS 插件**
 

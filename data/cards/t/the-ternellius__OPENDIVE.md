@@ -1,6 +1,6 @@
 # the-ternellius/OPENDIVE
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/the-ternellius/OPENDIVE) · [官网](https://the-ternellius.github.io/OPENDIVE/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/the-ternellius/OPENDIVE) · [官网](https://the-ternellius.github.io/OPENDIVE/) · 个人维护
 
 **macOS 语音操控电脑的开源工具：说话即让 AI 代操作**
 

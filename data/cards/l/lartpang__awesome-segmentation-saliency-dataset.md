@@ -1,6 +1,6 @@
 # lartpang/awesome-segmentation-saliency-dataset
 
-⭐ 645 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lartpang/awesome-segmentation-saliency-dataset) · [官网](https://lartpang.github.io/awesome-segmentation-saliency-dataset/README.html) · 个人维护 · 中文 README
+⭐ 646 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lartpang/awesome-segmentation-saliency-dataset) · [官网](https://lartpang.github.io/awesome-segmentation-saliency-dataset/README.html) · 个人维护 · 中文 README
 
 **面向分割/显著性检测研究者的数据集资源清单**
 

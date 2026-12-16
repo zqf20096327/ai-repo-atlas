@@ -1,6 +1,6 @@
 # Ebimsv/Facial_Age_estimation_PyTorch
 
-⭐ 89 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Ebimsv/Facial_Age_estimation_PyTorch) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Ebimsv/Facial_Age_estimation_PyTorch) · 个人维护 · 中文 README
 
 **基于 PyTorch 的人脸图像年龄估计训练与部署流水线**
 

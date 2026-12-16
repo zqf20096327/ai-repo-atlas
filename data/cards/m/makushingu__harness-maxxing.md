@@ -1,6 +1,6 @@
 # makushingu/harness-maxxing
 
-⭐ 405 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 组织维护
+⭐ 422 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 组织维护
 
 **自托管的 Claude Code Web 控制台：持久会话、记忆与定时任务**
 

@@ -1,6 +1,6 @@
 # vllm-project/ci-infra
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/vllm-project/ci-infra) · 组织维护
+⭐ 70 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vllm-project/ci-infra) · 组织维护
 
 **为 vLLM 项目 CI 与性能基准提供基础设施代码**
 

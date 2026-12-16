@@ -1,6 +1,6 @@
 # oren-cohen/whatsmybitrate
 
-⭐ 35 · Python · 推送 2026-07-08 · [GitHub](https://github.com/oren-cohen/whatsmybitrate) · [官网](https://whatsmybitrate.com) · 个人维护
+⭐ 36 · Python · 推送 2026-07-08 · [GitHub](https://github.com/oren-cohen/whatsmybitrate) · [官网](https://whatsmybitrate.com) · 个人维护
 
 **批量分析音频文件质量指标并生成频谱图的命令行工具**
 

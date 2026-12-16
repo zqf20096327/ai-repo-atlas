@@ -1,6 +1,6 @@
 # jasen215/dsh-continual-harness
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jasen215/dsh-continual-harness) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jasen215/dsh-continual-harness) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：为 AI agent 提供持续学习与持久记忆**
 

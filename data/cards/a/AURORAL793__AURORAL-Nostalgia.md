@@ -1,6 +1,6 @@
 # AURORAL793/AURORAL-Nostalgia
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
 
 **Krea 2 电影感光影 LoRA：不改构图只改光照**
 

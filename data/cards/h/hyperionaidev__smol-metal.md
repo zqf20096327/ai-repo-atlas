@@ -1,6 +1,6 @@
 # hyperionaidev/smol-metal
 
-⭐ 38 · Objective-C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperionaidev/smol-metal) · 个人维护
+⭐ 39 · Objective-C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperionaidev/smol-metal) · 个人维护
 
 **在小内存 Apple Silicon Mac 上运行大 MoE 模型的推理引擎**
 

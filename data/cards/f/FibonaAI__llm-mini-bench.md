@@ -1,6 +1,6 @@
 # FibonaAI/llm-mini-bench
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/FibonaAI/llm-mini-bench) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/FibonaAI/llm-mini-bench) · 个人维护
 
 **低成本快速筛查 LLM 能力的 12 任务基准工作区**
 

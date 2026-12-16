@@ -1,6 +1,6 @@
 # suhaibbinyounis/github-copilot-api-vscode
 
-⭐ 137 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/suhaibbinyounis/github-copilot-api-vscode) · [官网](https://copilot-api.suhaib.in) · 个人维护
+⭐ 137 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/suhaibbinyounis/github-copilot-api-vscode) · [官网](https://copilot-api.suhaib.in) · 个人维护
 
 **开发者工具：将 GitHub Copilot 等模型封装为本地 OpenAI 兼容 API**
 

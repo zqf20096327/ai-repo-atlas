@@ -1,6 +1,6 @@
 # AmpereComputingAI/llama.cpp
 
-⭐ 44 · Python · 推送 2026-06-24 · [GitHub](https://github.com/AmpereComputingAI/llama.cpp) · [官网](https://hub.docker.com/r/amperecomputingai/llama.cpp) · 组织维护
+⭐ 45 · Python · 推送 2026-06-24 · [GitHub](https://github.com/AmpereComputingAI/llama.cpp) · [官网](https://hub.docker.com/r/amperecomputingai/llama.cpp) · 组织维护
 
 **面向 Ampere CPU 优化的 llama.cpp 构建与 Docker 镜像**
 

@@ -1,6 +1,6 @@
 # StevenTran0410/ctok-rs
 
-⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/StevenTran0410/ctok-rs) · [官网](https://pypi.org/project/ctok-rs/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/StevenTran0410/ctok-rs) · [官网](https://pypi.org/project/ctok-rs/) · 个人维护
 
 **离线 Claude token 计数器：Rust 实现的 Python/Rust 库，无需 API key**
 

@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-youtube
 
-⭐ 1,007 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AgriciDaniel/claude-youtube) · [官网](https://agricidaniel.com/blog/best-claude-code-skills-2026) · 个人维护
+⭐ 1,022 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AgriciDaniel/claude-youtube) · [官网](https://agricidaniel.com/blog/best-claude-code-skills-2026) · 个人维护
 
 **Claude Code 技能包：把 Claude Code 变成 YouTube 频道增长顾问**
 

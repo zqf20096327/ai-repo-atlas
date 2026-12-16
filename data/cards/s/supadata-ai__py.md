@@ -1,6 +1,6 @@
 # supadata-ai/py
 
-⭐ 22 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/supadata-ai/py) · [官网](https://supadata.ai) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/supadata-ai/py) · [官网](https://supadata.ai) · 组织维护
 
 **Supadata 数据抓取 API 的官方 Python SDK**
 

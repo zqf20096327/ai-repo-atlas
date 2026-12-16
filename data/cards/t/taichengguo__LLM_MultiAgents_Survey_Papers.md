@@ -1,10 +1,10 @@
 # taichengguo/LLM_MultiAgents_Survey_Papers
 
-⭐ 1,343 · 推送 2026-12-06 · [GitHub](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) · [官网](https://arxiv.org/abs/2402.01680) · 个人维护
+⭐ 1,342 · 推送 2026-12-15 · [GitHub](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) · [官网](https://arxiv.org/abs/2402.01680) · 组织维护
 
 **面向研究者的 LLM 多智能体论文分类清单（IJCAI 2024 综述配套）**
 
-IJCAI 2024 综述论文《LLM-based Multi-Agents: A Survey》的配套论文清单仓库，链接 arXiv 论文并维护相关文献列表。按五条主线组织条目：Multi-Agents Framework、Orchestration and Efficiency、Problem Solving（含软件开发、具身智能体、科学实验等子类）、World Simulation、Datasets and Benchmarks。每条附 arXiv 链接，部分附代码仓库链接；声明每两周更新并将新论文纳入综述下一版本。
+该仓库是 IJCAI 2024 综述论文《LLM based Multi-Agents: A Survey of Progress and Challenges》的配套清单，持续维护 LLM 多智能体相关论文并按五个方向分类：多智能体框架、编排与效率、问题求解、世界模拟、数据集与基准。条目按时间倒序排列，附 arXiv 链接及部分代码仓库链接，维护者声明每两周更新，并邀请读者补充遗漏论文。README 另含综述提出的架构概览图与总览表。
 
 ## 筛选速览
 
@@ -21,19 +21,19 @@ IJCAI 2024 综述论文《LLM-based Multi-Agents: A Survey》的配套论文清�
 ## 能力要点
 
 - 配套 IJCAI 2024 综述论文（arXiv:2402.01680）
-- 按五条主线分类组织 LLM 多智能体论文
-- 部分条目附论文与代码仓库链接
-- 声明每两周更新一次清单
+- 论文按五个主流方向分类组织
+- 部分条目附代码仓库链接
+- 维护者声明每两周更新清单
 
 ## 适用场景
 
-- 调研 LLM 多智能体框架相关工作时按类别查找论文
-- 写综述或开题时快速定位某一子方向的文献与代码
-- 跟踪多智能体领域新论文的持续更新
+- 调研 LLM 多智能体领域的研究进展
+- 查找多智能体框架或问题求解方向的开源实现
+- 跟踪新发表的相关论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `83194ea6a26b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9bce7b8ce50c` · [字段定义](../../DATASET.md)*

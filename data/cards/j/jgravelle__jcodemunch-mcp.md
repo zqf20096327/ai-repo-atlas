@@ -1,10 +1,10 @@
 # jgravelle/jcodemunch-mcp
 
-⭐ 2,902 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
+⭐ 2,904 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
 
-**给 AI 编码 agent 提供符号级代码检索的本地 MCP 服务器**
+**面向 AI agent 的符号级代码检索 MCP 服务器**
 
-基于 tree-sitter AST 解析的 MCP 服务器，将代码库索引一次后按符号（函数/类/方法）而非整个文件检索，提供 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius 等工具，以减少 agent 上下文窗口中的 token 消耗。README 给出基于 tiktoken 的可复现基准与 A/B 测试报告。个人使用免费，商业使用需购买许可；支持 uv tool/uvx/pipx/Claude Desktop bundle 等多种安装方式，本地运行。
+基于 tree-sitter AST 解析的 MCP 服务器：一次性索引代码库，存储符号元数据（签名、种类、限定名、摘要、字节偏移）与原始文件内容，agent 按符号检索函数、类、方法与作用域化的上下文包，而非读取整个文件。提供 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius 等工具，附 token 消耗基准测试与复现脚本。通过 uv/uvx/pipx/pip 及 Claude Desktop bundle 安装，支持任意 MCP 客户端。个人使用免费，商业用途需购买许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 按符号检索源码并附带字节级精确偏移，本地索引与本地运行
-- 提供 get_call_hierarchy、get_blast_radius 等结构化查询工具
-- README 附可复现基准与 50 次 A/B 测试的方法学文档
-- 支持 Claude Code、Cursor、VS Code 等 MCP 兼容客户端，init 自动写入配置
+- tree-sitter AST 解析的符号级索引与字节级精确取回
+- 提供 get_blast_radius、find_importers 等结构化查询工具
+- 附可复现的 token 效率基准（benchmarks/REPRODUCING.md）
+- init 命令自动写入各客户端配置，默认六工具前门+分层工具集
 
 ## 适用场景
 
-- 让编码 agent 按符号取代码而非整读文件
-- 查询函数调用层级与变更影响范围
-- 在本地索引多个仓库后供 agent 精确取源码
+- 让 AI agent 按符号取代码，减少上下文窗口消耗
+- 改动前查询影响面（blast radius）与调用层级
+- 跨多个已索引仓库探索代码结构
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `edf262db4b7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `63432cd3a0d5` · [字段定义](../../DATASET.md)*

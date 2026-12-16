@@ -1,6 +1,6 @@
 # avrabyt/YouTube-Tutorials
 
-⭐ 120 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/avrabyt/YouTube-Tutorials) · [官网](https://www.youtube.com/c/Avra_b) · 个人维护
+⭐ 120 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/avrabyt/YouTube-Tutorials) · [官网](https://www.youtube.com/c/Avra_b) · 个人维护
 
 **面向学习者的 YouTube 教程视频目录集合（Python/ML/AI 等）**
 

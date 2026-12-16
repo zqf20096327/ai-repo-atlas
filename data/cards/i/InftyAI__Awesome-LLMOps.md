@@ -1,6 +1,6 @@
 # InftyAI/Awesome-LLMOps
 
-⭐ 276 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
+⭐ 276 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
 
 **LLMOps 工具策展清单：按推理、网关、路由等类目收录项目**
 

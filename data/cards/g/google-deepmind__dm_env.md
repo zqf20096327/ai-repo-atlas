@@ -1,6 +1,6 @@
 # google-deepmind/dm_env
 
-⭐ 412 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/dm_env) · 组织维护
+⭐ 413 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/dm_env) · 组织维护
 
 **给 RL 环境实现者的 Python 环境接口规范**
 

@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 1,307 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,324 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**单二进制 Rust 文档转换器，可替代 Pandoc 并内置 PDF 引擎**
+**给写作者与开发者的 Pandoc 替代文档转换器，含 RAG 分块**
 
-用 Rust 编写的单二进制文档转换与发布工具，读取 56 种、写入 83 种格式，作为 Pandoc 3.14 的替代运行（--compat=pandoc 或以 pandoc 名称启动）。原生模式额外提供无需 TeX 的内置 PDF 引擎、HTML 书籍、RAG 分块、语义 diff、Word 红线、遮盖、邮件合并、MCP/HTTP 服务器、Lua 5.4 与沙箱 WebAssembly 过滤器。提供安装脚本、brew/scoop/cargo/.deb/.rpm 及容器镜像等多种获取方式。
+用 Rust 编写的单文件文档转换与发布工具，以 drop-in 方式替代 Pandoc 3.14：原生模式读取 56 种、写入 83 种格式；兼容模式下通过 67,041 项 Pandoc 基线测试。原生功能包括无需 TeX 的内置 PDF 引擎、HTML 书籍、面向 RAG 的分块、语义 diff 与 Word 修订、MCP 与 HTTP 服务、Lua 5.4 与沙箱 WebAssembly 过滤器。提供 macOS/Linux/Windows 安装脚本、Homebrew/Scoop/mise、deb/rpm、crates.io 与容器镜像。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 8.98 MB 单二进制，覆盖 56 输入 / 83 输出格式
-- 内置 PDF 引擎，无需 TeX 安装
-- 以 pandoc 名称运行时镜像 Pandoc 3.14 行为（67,041 项基线测试通过）
-- 提供 RAG 分块、语义 diff、MCP/HTTP 服务器等原生功能
+- 单二进制替代 Pandoc 3.14，兼容模式通过 67,041 项基线测试
+- 内置 PDF 引擎，无需安装 TeX
+- 支持 56 种输入/83 种输出格式，Lua 5.4 与 WebAssembly 过滤器
+- 提供 RAG 分块、语义 diff、MCP/HTTP 服务等原生功能
 
 ## 适用场景
 
-- 在文档流水线中替换 Pandoc 命令而不改动现有脚本
-- 不装 TeX 即可从 Markdown 生成 PDF
-- 把 Word/HTML/LaTeX/PDF 等格式互转并批量发布书籍
-- 为 RAG 流水线做文档分块预处理
+- 在现有 Pandoc/Quarto 工作流中直接替换为单二进制转换器
+- Markdown 转 HTML/Word/PDF 而不依赖 TeX 环境
+- 为 LLM 检索流程对文档做 RAG 分块
+- CI 中通过 GitHub Actions 或容器镜像批量转换文档
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:文档处理/发布工具链
 
 ## 证据(README 行号)
 
 > L20: Weavon is a fast, single-binary document converter and publishing tool written
-> L22: into each other, and it works as a drop-in replacement for Pandoc 3.14 . In
+> L29: as `weavon` to unlock native features like a built-in PDF engine with no TeX,
 > L30: HTML books, RAG chunking, semantic diff and Word redlines, redaction, mail
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `d3de699c4d4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e000e6afb1bb` · [字段定义](../../DATASET.md)*

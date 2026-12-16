@@ -1,6 +1,6 @@
 # momomuchu/make-no-mistakes
 
-⭐ 10 · Shell · MIT · 推送 2026-07-05 · [GitHub](https://github.com/momomuchu/make-no-mistakes) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-07-05 · [GitHub](https://github.com/momomuchu/make-no-mistakes) · 个人维护
 
 **让 AI 编码 agent 用可验证门禁证明工作完成的技能包**
 

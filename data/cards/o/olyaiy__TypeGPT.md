@@ -1,6 +1,6 @@
 # olyaiy/TypeGPT
 
-⭐ 148 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/olyaiy/TypeGPT) · [官网](https://discord.gg/Vfxeb2U2Ay) · 个人维护
+⭐ 147 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/olyaiy/TypeGPT) · [官网](https://discord.gg/Vfxeb2U2Ay) · 个人维护
 
 **系统级文本框快捷调用 LLM 的桌面工具**
 

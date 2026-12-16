@@ -1,10 +1,10 @@
 # PennyLaneAI/pennylane
 
-⭐ 3,558 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PennyLaneAI/pennylane) · [官网](https://pennylane.ai) · 组织维护
+⭐ 3,560 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PennyLaneAI/pennylane) · [官网](https://pennylane.ai) · 组织维护
 
-**量子计算/量子机器学习/量子化学的开源软件平台**
+**面向量子计算、量子机器学习与量子化学的开源软件平台**
 
-PennyLane 是用于量子计算、量子机器学习与量子化学的开源 Python 软件平台，提供从算法设想到实现落地的工具链。支持资源估算、Catalyst 编译器、面向 GPU/超算/云的 Lightning 模拟器，并可对接超导、离子阱、中性原子、光子等多种量子硬件设备。配套研究演示库、教程、Codebook 与讨论论坛。当前开发分支构建 pennylane2 包，要求 Python 3.12+，与 Lightning/Catalyst 的 beta 版本需匹配使用。
+PennyLane 是开源量子软件平台，覆盖量子计算、量子机器学习与量子化学，用于从灵感到实现地构建量子算法。核心机制包括自动微分（ Hybrid quantum-classical 计算的可微编程）、Catalyst 编译器、工业级资源估计以及可在 GPU、超算和云上运行的高性能 Lightning 模拟器。附带研究演示库、Codebook 教程与讨论论坛；需 Python 3.12 以上，通过 pip 安装，也提供 Docker 镜像，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -16,30 +16,32 @@ PennyLane 是用于量子计算、量子机器学习与量子化学的开源 Pyt
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可微分编程支持（autograd，与 JAX/PyTorch 等集成）
-- 对接多种量子硬件与 Lightning GPU 模拟器
-- Catalyst 编译器与工业级资源估算
-- 提供研究演示库与交互式教程
+- Hybrid quantum-classical 计算的自动微分框架（arXiv:1811.04968）
+- Catalyst 编译器与工业级资源估计
+- Lightning 模拟器支持 GPU、超算与云端运行
+- 研究演示库与 Codebook 等学习资源
 
 ## 适用场景
 
-- 构建量子机器学习算法并进行混合量子-经典计算
-- 量子化学模拟与算法研究
-- 针对不同量子硬件编译与估算电路资源
-- 通过教程与演示学习量子编程
+- 构建和实验量子机器学习算法
+- 量子化学计算的模拟与可微编程
+- 量子算法的资源估计与编译优化
+- 学习量子编程（Codebook、演示库）
 
 ## 场景标签
 
- · 领域:量子计算/科研工具
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L25:  PennyLane is an open-source quantum software platform for
-> L37:  Quantum computing can be complex — PennyLane makes it natural. Leverage the world’s largest library of research de
+> L25:  PennyLane2 is an open-source quantum software platform for
+> L27:  quantum machine learning,
+> L41:  Whether executing, compiling, or analyzing, PennyLane2 is fast. Unlock production-grade performance with industria
+> L121: PennyLane2 is **free** and **open source**, released under the Apache License, Version 2.0.
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `819348f7bd74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d1f769e4e735` · [字段定义](../../DATASET.md)*

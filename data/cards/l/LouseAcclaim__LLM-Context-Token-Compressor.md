@@ -1,6 +1,6 @@
 # LouseAcclaim/LLM-Context-Token-Compressor
 
-⭐ 60 · 推送 2026-12-11 · [GitHub](https://github.com/LouseAcclaim/LLM-Context-Token-Compressor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 SQLite 上下文压缩插件：降低 AI 编码代理的 token 消耗**
 

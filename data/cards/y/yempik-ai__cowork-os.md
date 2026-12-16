@@ -1,6 +1,6 @@
 # yempik-ai/cowork-os
 
-⭐ 55 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yempik-ai/cowork-os) · [官网](https://www.yempik.com/cowork-os) · 组织维护
+⭐ 54 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yempik-ai/cowork-os) · [官网](https://www.yempik.com/cowork-os) · 组织维护
 
 **为 Claude Cowork 搭建可治理的 Markdown 公司大脑工作区**
 

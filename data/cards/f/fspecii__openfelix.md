@@ -1,6 +1,6 @@
 # fspecii/openfelix
 
-⭐ 33 · Swift · 推送 2026-03-06 · [GitHub](https://github.com/fspecii/openfelix) · [官网](https://openfelix.com) · 个人维护
+⭐ 34 · Swift · 推送 2026-03-06 · [GitHub](https://github.com/fspecii/openfelix) · [官网](https://openfelix.com) · 个人维护
 
 **macOS 菜单栏语音优先 AI 助手，本地 MLX 或云端模型**
 

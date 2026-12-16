@@ -1,6 +1,6 @@
 # yungSNAT/reformed-agent
 
-⭐ 572 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
+⭐ 848 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
 
 **无需 Python/Node 的 Hermes Agent Rust 版自主 agent 运行时**
 

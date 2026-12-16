@@ -1,6 +1,6 @@
 # Mats2208/qwen-image-local
 
-⭐ 22 · Rust · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/Mats2208/qwen-image-local) · [官网](https://mats2208.github.io/qwen-image-local/) · 个人维护
+⭐ 23 · Rust · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/Mats2208/qwen-image-local) · [官网](https://mats2208.github.io/qwen-image-local/) · 个人维护
 
 **在小显存 GPU 上本地运行 Qwen-Image-2.1 的文生图与修图应用**
 

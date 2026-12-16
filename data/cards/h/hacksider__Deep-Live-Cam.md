@@ -1,10 +1,10 @@
 # hacksider/Deep-Live-Cam
 
-⭐ 99,555 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/hacksider/Deep-Live-Cam) · [官网](https://deeplivecam.net/) · 组织维护
+⭐ 99,573 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/hacksider/Deep-Live-Cam) · [官网](https://deeplivecam.net/) · 组织维护
 
 **单张图片实现实时换脸与视频 deepfake 的桌面工具**
 
-开源的实时换脸工具：选定一张源人脸图后，可对图片/视频执行换脸，或通过摄像头进行实时换脸（配合 OBS 推流）。支持多目标人脸映射、嘴部遮罩保留原始口型、额头/发际线遮罩调节，输出前后均执行不当内容检查。手动安装需 Python 3.11-3.14、ffmpeg 与下载约 300MB 模型（gfpgan、inswapper，模型仅限非商业研究用途）；另提供付费预构建 Ultimate 版（30+ 独占功能）。命令行模式标注为不再维护。
+输入一张源人脸图片，可对图片/视频执行换脸，或在摄像头模式下实时替换人脸并配合 OBS 推流。功能包括前额遮罩调整、嘴部保留遮罩、多主体人脸映射。支持 NVIDIA CUDA、Apple Silicon CoreML、Windows DirectML、Intel OpenVINO 多种执行后端，无 GPU 时走 CPU。内置内容检查拦截不当媒体，模型下载约 300MB；官方另有预配置安装包，手动安装需 Python/ffmpeg 等技术步骤。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 单图驱动：选脸、选摄像头、一键 Live 即可实时换脸
-- 支持 CUDA/CoreML/DirectML/OpenVINO 多种执行后端
-- 多人脸映射与嘴部/额头遮罩精细化控制
-- 内置不当内容（裸露、血腥、敏感素材）处理检查
+- 单张图片实现实时摄像头换脸与图片/视频换脸
+- 支持 CUDA/CoreML/DirectML/OpenVINO/CPU 多执行后端
+- 多主体人脸映射与嘴部保留遮罩、前额调整
+- 内置不当媒体内容检查
 
 ## 适用场景
 
-- 直播或视频通话中实时切换人脸（配 OBS 推流）
-- 给图片和视频批量换脸生成内容
-- 为动画角色/服装设计做实时人脸表演
-- 观看电影时把角色脸替换为自己的脸
+- 为直播或视频通话实时替换人脸画面
+- 对视频素材做换脸内容创作
+- 为动画角色制作定制表情内容
 
 ## 场景标签
 
@@ -46,8 +45,8 @@
 ## 证据(README 行号)
 
 > L3:  Real-time face swap and video deepfake with a single click and only a single image.
-> L305: - Execute `python run.py`.
-> L315: - Wait for the preview to appear (10-30 seconds).
+> L59: 1. Select a face
+> L181: **CUDA Execution Provider (Nvidia)**
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `59a15bf09fca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f2fe2eaa66c1` · [字段定义](../../DATASET.md)*

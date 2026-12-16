@@ -1,6 +1,6 @@
 # cadugrillo/s7-mcp-bridge
 
-⭐ 27 · TypeScript · MIT · 推送 2026-03-20 · [GitHub](https://github.com/cadugrillo/s7-mcp-bridge) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-03-20 · [GitHub](https://github.com/cadugrillo/s7-mcp-bridge) · 个人维护
 
 **连接 AI 代理与西门子 S7 PLC 的 MCP 服务器**
 

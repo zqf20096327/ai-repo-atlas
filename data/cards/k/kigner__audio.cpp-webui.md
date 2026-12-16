@@ -1,6 +1,6 @@
 # kigner/audio.cpp-webui
 
-⭐ 453 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kigner/audio.cpp-webui) · 个人维护 · 中文 README
+⭐ 454 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kigner/audio.cpp-webui) · 个人维护 · 中文 README
 
 **本地音频工作台：语音合成、识别、翻译配音、实时语音与音乐生成**
 

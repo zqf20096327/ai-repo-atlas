@@ -1,6 +1,6 @@
 # framerslab/agentos
 
-⭐ 696 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
+⭐ 696 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
 **TypeScript AI agent 运行时：持久记忆、多智能体编排与运行时工具锻造**
 

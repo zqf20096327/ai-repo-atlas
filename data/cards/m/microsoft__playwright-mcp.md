@@ -1,10 +1,10 @@
 # microsoft/playwright-mcp
 
-⭐ 41,062 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
+⭐ 41,109 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
 
-**给 LLM 提供 Playwright 浏览器自动化能力的 MCP 服务器**
+**给 LLM 提供浏览器自动化能力的 MCP 服务器**
 
-一个 MCP 服务器，通过 Playwright 让 LLM 与网页交互：基于结构化的无障碍快照而非截图或视觉模型，提供确定性工具调用。README 给出在约 20 种 MCP 客户端（VS Code、Cursor、Claude Code/Claude Desktop、Codex、Gemini CLI、Goose、Warp 等）中的接入配置，并列出 --browser、--caps、--cdp-endpoint、--headless、--codegen 等服务器参数。要求 Node.js 20+ 与任一 MCP 客户端。README 同时说明对编码 agent 场景，官方另提供 CLI+SKILLS 路线。
+基于 Playwright 的 Model Context Protocol 服务器，让 LLM 通过结构化无障碍快照与网页交互，无需截图或视觉模型。README 列出与 Amp、Antigravity、Claude Code/Desktop、Cline、Codex、Copilot、Cursor、Factory、Gemini CLI、Goose、Grok、Junie、Kiro、LM Studio、opencode、Qodo Gen、VS Code、Warp、Windsurf 等 MCP 客户端的接入配置。依赖 Node.js 20+，通过 npx 运行，并提供 --browser、--headless、--codegen、CDP 连接等配置参数。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 基于 Playwright 无障碍树，无需视觉模型，纯结构化数据驱动
-- 提供多种 MCP 客户端（VS Code/Cursor/Claude Code/Codex 等）的安装配置
-- 支持 chrome/firefox/webkit/msedge 浏览器选择、CDP 连接与 headless 模式
-- 支持 TypeScript/Python/Java/C# 代码生成与移动设备模拟
+- 通过无障碍树（accessibility tree）驱动浏览器，不依赖视觉模型
+- 支持 chrome/firefox/webkit/msedge 浏览器与 CDP 端点连接
+- 提供 codegen 代码生成（typescript/python/java/csharp）与移动设备模拟
+- 列出十余种 MCP 客户端的标准接入配置
 
 ## 适用场景
 
-- 让 MCP 客户端中的 LLM agent 操作网页完成自动化任务
-- 探索性自动化或长期自主工作流中维持浏览器上下文
-- 生成网页操作的自动化代码
+- 让 MCP 客户端中的 agent 操作网页完成自动化流程
+- 探索性自动化与自愈测试等需要持续浏览器上下文的 agentic 流程
+- 在受限上下文预算下用结构化快照代替截图交互
 
 ## 场景标签
 
@@ -45,7 +45,7 @@
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server en
-> L15: - **Fast and lightweight**. Uses Playwright's accessibility tree, not pixel-based input.
+> L20: - Node.js 20 or newer
 > L21: - VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie or any other MCP client
 
 ## 星数曲线
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7664ca6caa13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5ea95fed94d0` · [字段定义](../../DATASET.md)*

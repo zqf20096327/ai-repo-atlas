@@ -1,6 +1,6 @@
 # PCDCK/ozon-mcp
 
-⭐ 27 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/PCDCK/ozon-mcp) · [官网](https://github.com/PCDCK/ozon-mcp) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/PCDCK/ozon-mcp) · [官网](https://github.com/PCDCK/ozon-mcp) · 个人维护
 
 **连接 AI 代理与 Ozon 卖家后台的 MCP 服务器（15 个工具）**
 

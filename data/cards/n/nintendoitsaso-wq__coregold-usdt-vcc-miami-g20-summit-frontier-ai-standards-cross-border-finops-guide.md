@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide
 
-⭐ 13 · 推送 2026-12-14 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 16 · 推送 2026-12-14 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向跨境团队的 CoreGold 虚拟卡充值使用指南**
 

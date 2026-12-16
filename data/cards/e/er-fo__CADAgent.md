@@ -1,6 +1,6 @@
 # er-fo/CADAgent
 
-⭐ 99 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/er-fo/CADAgent) · [官网](https://cadagent.co) · 个人维护
+⭐ 100 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/er-fo/CADAgent) · [官网](https://cadagent.co) · 个人维护
 
 **面向 Fusion 360 的 AI 建模助手：自然语言生成与修改 CAD 模型**
 

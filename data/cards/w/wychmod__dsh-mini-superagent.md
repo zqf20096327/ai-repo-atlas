@@ -1,6 +1,6 @@
 # wychmod/dsh-mini-superagent
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/wychmod/dsh-mini-superagent) · [官网](https://wychmod.github.io/dsh-mini-superagent/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/wychmod/dsh-mini-superagent) · [官网](https://wychmod.github.io/dsh-mini-superagent/) · 个人维护 · 中文 README
 
 **DSH 插件：主会话向后台子会话派发任务并回收报告**
 

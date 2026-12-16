@@ -1,6 +1,6 @@
 # breezedeus/CnSTD
 
-⭐ 796 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/breezedeus/CnSTD) · [官网](https://www.breezedeus.com/article/cnocr) · 个人维护 · 中文 README
+⭐ 795 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/breezedeus/CnSTD) · [官网](https://www.breezedeus.com/article/cnocr) · 个人维护 · 中文 README
 
 **中文/英文场景文字检测、数学公式检测与版面分析的 Python 包**
 

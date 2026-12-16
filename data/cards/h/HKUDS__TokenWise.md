@@ -1,10 +1,10 @@
 # HKUDS/TokenWise
 
-⭐ 2,299 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
+⭐ 2,303 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**给 AI Agent 削减上下文 token 的自进化插件**
+**为 9 种编程 Agent 压缩上下文、统计并节省 token 的插件**
 
-作为插件嵌入 Claude Code、Codex、GitHub Copilot CLI 等 9 个编码 Agent 及任意 shell，在模型读取前裁剪命令输出与日志中的冗余信息，保留任务关键上下文，并从真实工作流中学习裁剪规则、跨 Agent 共享。每次回答末尾展示节省的 token 数，支持 recall 取回被裁剪原文、dashboard 可视化统计。本地运行，原文 14 天后删除；学习环节会将记录的输出发给该 Agent 自己的模型提供方。要求 Node.js 22 与 pnpm，支持 macOS 和 Linux。
+以插件形式接入 Claude Code、Codex、GitHub Copilot CLI 等九种编程 Agent 及任意 shell，在工具输出进入模型前裁剪冗余内容，支持从被裁剪输出中回读原文的召回机制，并通过学习真实工作流生成自定义过滤规则。每次回答末尾展示节省的 token 数与百分比，提供 dashboard、report、teach、learn 等命令。所有数据留在本地，原始记录 14 天后删除。需 Node.js 22 与 pnpm，可用 npm 全局安装后逐 Agent 接入。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在上下文进入模型前裁剪冗余输出，保留任务关键信息
-- 从真实工作流自学习裁剪规则，可跨 Agent 共享
-- 每条回答实时展示节省 token 数，支持统计面板与报告
-- 被裁剪的原文可按 id 取回（recall），14 天后本地删除
+- 裁剪工具输出并保留原文召回（tokenwise recall）
+- 从真实工作流中学习过滤规则（tokenwise teach/learn）
+- 每次回答展示节省的 token 数与百分比
+- 覆盖 pi、OpenCode 等在内的九种 Agent 与任意 shell
 
 ## 适用场景
 
-- 长周期多模块代码库的 Agent 编程中压缩 token 消耗
-- 长文档问答场景下减少重复历史带来的上下文成本
-- 为已有编码 Agent 批量安装并验证 token 优化集成
+- 长周期软件工程中降低 Agent 的 token 开销
+- 长文档问答场景压缩上下文
+- 统计各 Agent、各会话的 token 节省明细
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L51: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L137: |Agent|Context on demand|Learning from inside the agent|
-> L148: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L44: - ✂️ **Read less. Keep what matters.**
+> L56: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L153: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2bc320897dc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `2c3a586259ad` · [字段定义](../../DATASET.md)*

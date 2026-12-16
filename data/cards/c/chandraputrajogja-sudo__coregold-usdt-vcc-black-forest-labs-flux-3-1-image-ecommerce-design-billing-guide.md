@@ -1,6 +1,6 @@
 # chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide
 
-⭐ 3 · 推送 2026-12-15 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 6 · 推送 2026-12-15 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **跨境电商卖家用 USDT 虚拟卡分账付费的操作指南（借 FLUX 3.1 话题引流 CoreGold）**
 

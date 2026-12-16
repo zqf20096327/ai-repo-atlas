@@ -1,6 +1,6 @@
 # c-vision/GMBasic
 
-⭐ 9 · C · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/c-vision/GMBasic) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 AI 增强 BASIC：四后端编译器+本地 LLM 栈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

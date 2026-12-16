@@ -1,6 +1,6 @@
 # ai919/Awesome-ChatGPT
 
-⭐ 406 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ai919/Awesome-ChatGPT) · 个人维护 · 中文 README
+⭐ 406 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ai919/Awesome-ChatGPT) · 个人维护 · 中文 README
 
 **面向中文用户的 ChatGPT/OpenAI 生态资源持续更新清单**
 

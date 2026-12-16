@@ -1,10 +1,10 @@
 # DasterProkio/awesome-ai-companion
 
-⭐ 1,387 · HTML · CC-BY-4.0 · 推送 2026-12-14 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 个人维护 · 中文 README
+⭐ 1,393 · HTML · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 组织维护 · 中文 README
 
-**面向长期 AI 伴侣关系的开源项目策展清单**
+**长期 AI 伴侣/桌面宠物开源项目策展清单**
 
-收录 AI 伴侣/桌面宠物/长期记忆/主动对话方向的独立开源项目，逐条阅读代码后给出条目描述，并附三套标注维度：可用状态（ready/adapt/infra/verify）、运行平台（Android/iOS/Web/Self-host/CLI/宿主应用）与许可证。条目按伴侣客户端与工作区、虚拟手机与伴侣空间等板块组织，新条目经恶意代码模式与已知漏洞依赖扫描，未完成或不明条目标记 verify/adapt。
+面向长期 AI 伴侣关系的开源项目聚合清单，收录伴侣客户端、虚拟手机/伴侣空间等类别，每个条目附语言、平台与状态标签（ready/adapt/infra/verify）。README 声明逐项目阅读代码并撰写实际功能描述，新条目自动扫描恶意代码模式与已知漏洞依赖，未完成或不确定的条目标记 verify。双语呈现，含中文名称项目（伴语、橘瓣、柚月小手机、守护猴等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 逐条阅读源码后撰写条目描述
-- 每条目标注状态、平台、许可证三套维度
-- 新条目自动扫描恶意代码模式与漏洞依赖
-- 未完成条目统一标记 verify/adapt
+- 条目统一标注状态（ready/adapt/infra/verify）、平台与语言
+- 声明逐项目读代码并自动扫描恶意代码与漏洞依赖
+- 覆盖 Android/iOS/Windows/Web/Self-host/CLI 多平台项目
+- 英中双语，收录多个中文名称项目
 
 ## 适用场景
 
-- 寻找可自托管的 AI 伴侣应用或桌面宠物项目
-- 按状态与平台标签筛选可用的伴侣类项目
-- 了解该领域基础设施与社区入口
+- 寻找可自托管的 AI 伴侣或桌面宠物项目
+- 按状态标签筛选可直接使用或需改造的伴侣应用
+- 了解 AI 伴侣生态的客户端、记忆与主动性方案分布
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L8:  Software, infrastructure, and communities for long-term AI companion relationships.
 > L13: We read the code of every project here, and each description says what it actually does.
 > L17: **Status:** `ready` = usable as an app or service · `adapt` = needs setup or customization · `infra` = building blo
-> L21: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `20bfe278659c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4a147722f840` · [字段定义](../../DATASET.md)*

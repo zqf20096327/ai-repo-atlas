@@ -1,6 +1,6 @@
 # andyzengmath/claude-code-on-copilot
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/andyzengmath/claude-code-on-copilot) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/andyzengmath/claude-code-on-copilot) · 个人维护
 
 **让 Claude Code 经本地代理运行在已有 GitHub Copilot 订阅上**
 

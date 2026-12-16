@@ -1,6 +1,6 @@
 # PeterkoCZ91/esphome-wifi-csi
 
-⭐ 18 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/PeterkoCZ91/esphome-wifi-csi) · 个人维护
+⭐ 18 · C++ · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/PeterkoCZ91/esphome-wifi-csi) · 个人维护
 
 **基于 WiFi CSI 的 ESP32 人体存在/呼吸检测 ESPHome 组件**
 

@@ -1,6 +1,6 @@
 # cmpadden/pi-diff-review
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/cmpadden/pi-diff-review) · [官网](https://pi.dev/packages/pi-diff-review) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cmpadden/pi-diff-review) · [官网](https://pi.dev/packages/pi-diff-review) · 个人维护
 
 **pi 编码 agent 的 diff 审查扩展：内嵌查看与评注代码变更**
 

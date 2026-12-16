@@ -1,6 +1,6 @@
 # mvdctop/Movie_Data_Capture
 
-⭐ 7,459 · 推送 2026-12-13 · [GitHub](https://github.com/mvdctop/Movie_Data_Capture) · [官网](https://www.mvdc.top) · 个人维护 · 中文 README
+⭐ 7,460 · 推送 2026-12-13 · [GitHub](https://github.com/mvdctop/Movie_Data_Capture) · [官网](https://www.mvdc.top) · 个人维护 · 中文 README
 
 **给家庭媒体库用户的 AI 影视元数据刮削与 NFO 整理工具**
 

@@ -1,6 +1,6 @@
 # vins13pattar/gh-stars-organizer
 
-⭐ 15 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/vins13pattar/gh-stars-organizer) · [官网](https://vinodspattar.in/gh-stars-organizer/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/vins13pattar/gh-stars-organizer) · [官网](https://vinodspattar.in/gh-stars-organizer/) · 个人维护
 
 **用 LLM 与嵌入把 GitHub stars 整理成可检索知识库的 CLI 工具**
 

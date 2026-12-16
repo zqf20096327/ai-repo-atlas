@@ -1,6 +1,6 @@
 # LastKnightCoder/tau
 
-⭐ 222 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/LastKnightCoder/tau) · [官网](https://taunote.app) · 个人维护 · 中文 README
+⭐ 226 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/LastKnightCoder/tau) · [官网](https://taunote.app) · 个人维护 · 中文 README
 
 **本地优先的个人知识工作台：写作、白板、数据库与 AI**
 

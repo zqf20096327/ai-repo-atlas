@@ -1,6 +1,6 @@
 # open-agent-ai-security/observra
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/open-agent-ai-security/observra) · [官网](https://open-agent-ai-security.github.io/observra/) · 组织维护
+⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/open-agent-ai-security/observra) · [官网](https://open-agent-ai-security.github.io/observra/) · 组织维护
 
 **框架无关的 AI agent 遥测与可观测性库**
 

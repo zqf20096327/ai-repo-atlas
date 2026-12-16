@@ -1,6 +1,6 @@
 # Nerolithos/GST-Harness
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nerolithos/GST-Harness) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Nerolithos/GST-Harness) · 个人维护 · 中文 README
 
 **给带评分任务的 agent 迭代提供评审、回归门与可审计记忆的 Python 框架**
 

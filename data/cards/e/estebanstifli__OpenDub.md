@@ -1,6 +1,6 @@
 # estebanstifli/OpenDub
 
-⭐ 29 · C# · MIT · 推送 2026-10-10 · [GitHub](https://github.com/estebanstifli/OpenDub) · [官网](https://www.youtube.com/watch?v=iYkr_BjH9cE) · 个人维护
+⭐ 30 · C# · MIT · 推送 2026-10-10 · [GitHub](https://github.com/estebanstifli/OpenDub) · [官网](https://www.youtube.com/watch?v=iYkr_BjH9cE) · 个人维护
 
 **本地 AI 视频配音工作室：分离、转写、翻译与克隆配音**
 

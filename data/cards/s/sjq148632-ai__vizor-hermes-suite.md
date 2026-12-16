@@ -1,6 +1,6 @@
 # sjq148632-ai/vizor-hermes-suite
 
-⭐ 6 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sjq148632-ai/vizor-hermes-suite) · 个人维护 · 中文 README
+⭐ 10 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sjq148632-ai/vizor-hermes-suite) · 个人维护 · 中文 README
 
 **Hermes Desktop 的高定主题、开机动画与全双工语音套件**
 

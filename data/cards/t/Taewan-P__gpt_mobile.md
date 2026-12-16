@@ -2,9 +2,9 @@
 
 ⭐ 1,292 · Kotlin · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Taewan-P/gpt_mobile) · 个人维护
 
-**Android 多模型 AI 聊天客户端，BYOK 接入多家 LLM**
+**同时对比多个 LLM 回答的 Android 聊天客户端**
 
-用 Kotlin/Jetpack Compose 编写的 Android 聊天应用：用户自带 API key，可同时向多个模型提问并排对比回答，支持 OpenAI、Anthropic Claude、Google Gemini、Groq 与 Ollama，可自定义温度、top p、系统提示词、API URL 与模型。每个 provider 配置可选配 agent 工具：原生 tool calling、Firecrawl/Perplexity/Exa 网页搜索、MCP Streamable HTTP 服务器（bearer/OAuth 认证），支持并行运行与持久 trace。聊天记录仅本地保存，凭据用 Android Keystore 加密。通过 F-Droid、Google Play 与 GitHub Releases 分发。
+面向 Android 的 BYOK（自带 API key）AI 聊天应用：一次提问可同时获取多个模型的回答，支持 OpenAI、Anthropic、Google、Groq、Ollama 等平台，可自定义 temperature、top p、system prompt、自定义 API URL 与模型。0.8.0 起提供可选的 per-profile agent 工具：原生 tool calling、网页搜索（Firecrawl/Perplexity/Exa）与 MCP Streamable HTTP 服务器。聊天记录仅存本地，凭据经 Android Keystore 加密。通过 F-Droid、Google Play 与 GitHub Releases 分发，100% Kotlin + Jetpack Compose 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同时向多个模型提问并对比回答
-- 支持 OpenAI/Anthropic/Gemini/Groq/Ollama，自定义 API URL 与模型
-- 每 profile 可选配 agent 工具：tool calling、网页搜索、MCP 服务器
-- 聊天记录仅本地保存，凭据经 Android Keystore 加密且排除于备份导出
+- 一次对话同时调用多个模型并排获取回答
+- 可选 agent 工具：tool calling、网页搜索、MCP 服务器接入
+- 凭据用 Android Keystore 加密，聊天记录仅存本地
+- Material You UI，支持深色模式与动态主题
 
 ## 适用场景
 
-- 在手机上用同一个应用访问多家 LLM 服务
-- 并排对比多个模型对同一问题的回答
-- 带自己的 API key 使用，不让聊天数据离开本地存储（除发往所选 provider）
+- 同时向 GPT/Claude/Gemini 提问并对比回答质量
+- 用自有 API key 在手机上接入自建 Ollama 服务
+- 为对话配置搜索或 MCP 工具增强回答
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L21: - **Chat with multiple models at once**
-> L38:  - Chat history is **only saved locally**
+> L3: ## Multi-provider AI chat and optional on-device agents for Android.
+> L16: - **Chat with multiple models at once**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a032ed172a3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6d8be2825c4e` · [字段定义](../../DATASET.md)*

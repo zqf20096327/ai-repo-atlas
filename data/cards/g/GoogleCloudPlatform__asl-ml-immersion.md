@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/asl-ml-immersion
 
-⭐ 2,625 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/GoogleCloudPlatform/asl-ml-immersion) · 组织维护
+⭐ 2,625 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/GoogleCloudPlatform/asl-ml-immersion) · 组织维护
 
 **Google Cloud 上的机器学习与生成式 AI 训练课程资源库**
 

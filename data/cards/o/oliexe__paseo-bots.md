@@ -1,6 +1,6 @@
 # oliexe/paseo-bots
 
-⭐ 85 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
 
 **Paseo 的个人 AI 机器人插件：配置指令、模型、记忆与定时任务**
 

@@ -1,6 +1,6 @@
 # butterlatte-zhang/unity-ai-bridge
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/butterlatte-zhang/unity-ai-bridge) · 个人维护 · 中文 README
+⭐ 24 · C# · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/butterlatte-zhang/unity-ai-bridge) · 个人维护 · 中文 README
 
 **让 AI IDE 远程操控 Unity 编辑器的 MCP/CLI 桥接工具**
 

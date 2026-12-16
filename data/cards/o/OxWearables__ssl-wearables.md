@@ -1,6 +1,6 @@
 # OxWearables/ssl-wearables
 
-⭐ 176 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OxWearables/ssl-wearables) · [官网](https://oxwearables.github.io/ssl-wearables/) · 组织维护
+⭐ 177 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OxWearables/ssl-wearables) · [官网](https://oxwearables.github.io/ssl-wearables/) · 组织维护
 
 **为科研人员提供可穿戴加速度计数据的自监督预训练模型与训练流程**
 

@@ -1,6 +1,6 @@
 # Omthoughts/budget-think
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Omthoughts/budget-think) · 个人维护
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Omthoughts/budget-think) · 个人维护
 
 **推理 LLM 熵值自适应早出的训练无关解码策略库**
 

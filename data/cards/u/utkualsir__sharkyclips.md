@@ -1,6 +1,6 @@
 # utkualsir/sharkyclips
 
-⭐ 46 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
 
 **给主播的本地 AI 切片工具：从 VOD 自动剪出短视频并发布**
 

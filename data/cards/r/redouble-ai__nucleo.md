@@ -1,6 +1,6 @@
 # redouble-ai/nucleo
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/redouble-ai/nucleo) · [官网](https://docs.redouble.ai) · 组织维护
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/redouble-ai/nucleo) · [官网](https://docs.redouble.ai) · 组织维护
 
 **嵌入 Java 应用进程内运行 AI agent 的运行时**
 

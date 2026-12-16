@@ -1,6 +1,6 @@
 # brandlll-lee/PhoneBot-Android
 
-⭐ 3 · Kotlin · 推送 2026-11-03 · [GitHub](https://github.com/brandlll-lee/PhoneBot-Android) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **替用户操作 Android 手机的 AI 代理应用**
 

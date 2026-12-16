@@ -1,6 +1,6 @@
 # HojoAI/Hojo-ASR
 
-⭐ 450 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护
+⭐ 449 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护
 
 **给开发者提供基于 LLM 解码器的语音识别模型**
 

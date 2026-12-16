@@ -1,10 +1,10 @@
 # langgraph4j/langgraph4j
 
-⭐ 2,145 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
+⭐ 2,145 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
 
-**Java 生态构建有状态多 Agent 图应用的框架库**
+**Java 版有状态多智能体图编排库，兼容 Langchain4j 与 Spring AI**
 
-受 Python LangGraph 启发的 Java 库，用于构建有状态的 LLM 多 Agent 应用。核心机制：StateGraph 定义节点与边（支持条件边与循环）、AgentState 共享状态与 reducer 更新策略、编译为可运行的 CompiledGraph，支持 stream/invoke 执行、检查点持久化（提供 MySQL/PostgreSQL/Redis/MongoDB/文件系统等 saver 模块）、PlantUML/Mermaid 图可视化及可嵌入的 Studio Web UI。要求 Java 17+，通过 Maven 依赖引入，与 Langchain4j 和 Spring AI 集成。
+受 Python LangGraph 启发的 Java 库，用 StateGraph 定义节点、边与共享 AgentState 来构建有状态、支持循环的智能体工作流。核心机制包括状态 reducer 通道、条件边控制流、compile 后的不可变可运行图、Checkpoints 持久化（内存/MySQL/Postgres/Redis/MongoDB/文件等 saver 模块）、PlantUML/Mermaid 图可视化及可嵌入的 Studio Web UI 调试界面。提供异步与流式执行（stream/invoke），需 Java 17+，通过 Maven Central 发布，另提供 1.8.x LTS 分支。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 支持循环图与条件边的 StateGraph 执行模型
-- Checkpoint 持久化，提供 MySQL/Postgres/Redis/MongoDB 等 saver 模块
-- 与 Langchain4j 和 Spring AI 内置集成
-- Studio Web UI 可视化检查、运行与调试图
+- 支持循环图与条件边的有状态智能体编排
+- Checkpoints 持久化：内存、MySQL、Postgres、Redis、MongoDB、文件 saver
+- PlantUML/Mermaid 图可视化与可嵌入 Studio Web UI
+- 内置 Langchain4j 与 Spring AI 集成
 
 ## 适用场景
 
-- 在 Java 项目中构建需要记忆与上下文的多 Agent 工作流
-- 构建需要长时运行、可暂停恢复的 Agent 流程（配合 checkpoint）
-- 用可视化 Studio 调试和迭代 Agent 图结构
-- 在 Spring AI 或 Langchain4j 项目中接入图编排能力
+- 在 Java/Spring 项目中构建多智能体协作工作流
+- 长时运行的智能体流程需要断点恢复与持久化
+- 用 Studio 可视化调试复杂图执行流程
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: LangGraph for Java is a library for Graph Engineering, designed to build sophisticated AI agentic architectures with
 > L33: LangGraph4j is a Java library for building stateful, multi-agent applications with Large Language Models (LLMs). It
-> L45: * **Flexibility:** Integrate with various LLM providers and custom Java logic.
+> L35: At its core, LangGraph4j allows you to define cyclical graphs where different components (agents, tools, or custom 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6570950ca4ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `491743d1f40d` · [字段定义](../../DATASET.md)*

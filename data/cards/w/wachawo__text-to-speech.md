@@ -1,6 +1,6 @@
 # wachawo/text-to-speech
 
-⭐ 37 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/wachawo/text-to-speech) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wachawo/text-to-speech) · 个人维护
 
 **多 TTS 引擎统一接口：CLI/Python API/HTTP 服务与 Web UI**
 

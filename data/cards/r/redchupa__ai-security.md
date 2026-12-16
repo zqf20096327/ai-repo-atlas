@@ -1,6 +1,6 @@
 # redchupa/ai-security
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/redchupa/ai-security) · 组织维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/redchupa/ai-security) · 组织维护
 
 **给本地跑得动的 LLM 做无训练行为修改的工具**
 

@@ -1,10 +1,10 @@
 # datalab-to/chandra
 
-⭐ 12,845 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/datalab-to/chandra) · [官网](https://www.datalab.to) · 组织维护
+⭐ 12,852 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/datalab-to/chandra) · [官网](https://www.datalab.to) · 组织维护
 
-**OCR 模型：将图像与 PDF 转为保留版面的 HTML/Markdown/JSON**
+**OCR 模型：将图像/PDF 转为保留版面的 HTML/Markdown/JSON**
 
-由 Datalab 开发的开源 OCR 模型，将图像和 PDF 转换为结构化的 HTML、Markdown 或 JSON 输出，同时保留版面信息，覆盖表格、表单（含复选框）、手写、数学公式与图表的识别，支持 90+ 语言。提供 CLI 与 Python SDK 两种使用方式，推理支持本地 HuggingFace 与远程 vLLM 服务器两种模式，输出包含边界框与标签的版块 chunks 及提取的图片。代码为 Apache 2.0，模型权重采用修改版 OpenRAIL-M 许可（研究/个人/小型创业公司免费，商业自托管需另行授权）。
+由 Datalab 开发的 OCR 模型，将图像和 PDF 转换为结构化 HTML/Markdown/JSON 并保留版面信息，支持 90+ 种语言，覆盖表格、表单（含复选框）、手写、数学公式与复杂版面，并可抽取图像和图表及生成标题。推理支持两种方式：本地 HuggingFace transformers 或远程 vLLM 服务器；提供 CLI、Python API 与自包含 Web 查看器。模型权重采用修改版 OpenRAIL-M 许可，竞争性商业使用需另行授权。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 图像/PDF 转 Markdown/HTML/JSON，保留版面与边界框信息
-- 支持 90+ 语言、手写、数学公式、表单与复杂表格
-- 两种推理模式：本地 HuggingFace 与远程 vLLM 服务器
-- 自带交互式 Web 查看器与 AI agent skill
+- 将图像/PDF 转为 Markdown/HTML/JSON，输出含边界框的版块元数据
+- 支持 90+ 种语言及手写、表格、数学、表单复选框
+- 两种推理模式：本地 HuggingFace 或 vLLM 服务器
+- 内置零额外依赖的交互式 Web 查看器 chandra_app
 
 ## 适用场景
 
-- 把扫描版 PDF 批量转成结构化 Markdown
-- 识别含表格、公式的学术论文并保留版面
-- 处理多语言手写文档的数字化
-- 为文档解析流程提供本地或 vLLM 部署的 OCR 后端
+- 把扫描件和 PDF 批量转成 Markdown/HTML 存档
+- 识别含表格、公式、手写内容的复杂文档
+- 多语言文档（阿拉伯语/日语/印地语等）的版面还原提取
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: Chandra OCR 2 is a state of the art OCR model that converts images and PDFs into structured HTML/Markdown/JSON whil
-> L47: - Two inference modes: local (HuggingFace) and remote (vLLM server)
+> L20: Chandra OCR 2 is a state of the art OCR model that converts images and PDFs into structured HTML/Markdown/JSON whil
+> L29: - Two inference modes: local (HuggingFace) and remote (vLLM server)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b619ed998396` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0ab1fe8a6cd2` · [字段定义](../../DATASET.md)*

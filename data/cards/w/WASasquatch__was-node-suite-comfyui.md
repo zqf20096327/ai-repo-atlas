@@ -1,10 +1,10 @@
 # WASasquatch/was-node-suite-comfyui
 
-⭐ 1,921 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
+⭐ 1,922 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
 
-**为 ComfyUI 用户提供 824 个图像/视频/3D/语言模型节点的工作流工具包**
+**ComfyUI 的 837 节点扩展包：图像/视频/3D/语言模型流水线**
 
-ComfyUI 自定义节点套件，提供 824 个节点，覆盖图像生成与采样、图像编辑、色彩与 HDR、蒙版与区域、滤镜图层、视频生成与修复、Three.js 3D 场景、提示词文本、语言模型与文档处理等类别，附带 169 个示例工作流。通过 git clone 或 Open Manager 安装到 ComfyUI 的 custom_nodes 目录，要求 ComfyUI 0.14.0+ 与 Python 3.10+；五个可选功能组需额外安装依赖后在 config.yaml 中开启。托管 API 通过环境变量读取密钥，工作流文件不携带密钥。
+为 ComfyUI 提供的节点套件，包含 837 个节点与 175 个示例工作流，覆盖图像生成与采样、图像编辑、调色与 HDR、遮罩与区域、滤镜与图层、视频生成与剪辑、Three.js 3D 场景、提示词与文本、语言模型与 LlamaIndex、文件与文档、逻辑循环等类别。通过 git clone 或 Open Manager 安装到 ComfyUI custom_nodes 目录运行，要求 ComfyUI 0.14.0+ 与 Python 3.10+。五个可选功能组（llm、vector_stores 等）需另装依赖并在 config.yaml 中开启。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ComfyUI 自定义节点套件，提供 824 个节点，覆盖图像生成与采�
 
 ## 能力要点
 
-- 824 个节点覆盖图像、视频、3D、语言模型及节点间衔接
-- 169 个可直接打开的示例工作流，标注所加载的模型与下载地址
-- 默认零安装：仅 clone 即可用，可选组默认关闭
-- 文件访问走 allowlist 校验，API 密钥经环境变量注入
+- 837 个节点、175 个示例工作流，覆盖图像/视频/3D/语言模型流水线
+- 原生运行于 ComfyUI，不经过 Diffusers 包装
+- 语言模型、嵌入与工具节点可接十余家托管 API 与本地服务器（Ollama/LM Studio/vLLM/llama.cpp）
+- 默认零安装零联网，可选组需手动开启
 
 ## 适用场景
 
-- 在 ComfyUI 里一站式完成生成、编辑、调色、剪辑到出片
-- 接本地或托管语言模型做文档检索、聊天与 agent 工作流
-- 用 Three.js 节点搭建 3D 场景并接入生成的模型资产
-- 制作带蒙版、图层与 ControlNet 预处理的图像流水线
+- 在 ComfyUI 内完成从提示词到视频成片的完整流水线
+- 用本地语言模型在工作流中做文档问答与聊天
+- 图像后期：调色、LUT、遮罩、图层与 ControlNet 预处理
+- Three.js 节点中渲染生成的 3D 模型与场景
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` `文档问答` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **824 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
-> L76: ## **Runs natively through ComfyUI**. No wrappers. _No Diffusers._
+> L3: **837 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
+> L126: The pack's language model, embedding and tool nodes reach hosted APIs with a key read from an
 > L141: ## Install
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f8a155cd3ff2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cd1eab3c42b2` · [字段定义](../../DATASET.md)*

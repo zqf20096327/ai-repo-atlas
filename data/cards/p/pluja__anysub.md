@@ -1,10 +1,10 @@
 # pluja/anysub
 
-⭐ 3,117 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/pluja/anysub) · 个人维护
+⭐ 3,118 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/pluja/anysub) · 个人维护
 
-**自托管网页工具：音视频转字幕并在线编辑导出**
+**本地自托管的音视频转字幕 Web 应用**
 
-Anysub（前身为 Whishper）是一个自托管的字幕生成工具：上传音视频文件，用 Whisper 在本机转录，再在带波形时间线的编辑器中修正文字与时间轴，导出 SRT、WebVTT、LRC、纯文本或 JSON。支持词级时间、字幕过快/过长/重叠警告、断点续传上传、可搜索素材库，以及管理页配置模型、上传限制、磁盘空间与 worker。需 Linux x86-64 与 Docker 运行；GPU 加速需 NVIDIA 卡与 Container Toolkit，AMD/Intel GPU 暂不支持。
+Anysub（原 Whishper）是一个自托管 Web 应用：上传音视频后由 Whisper 或 Parakeet 模型在本地转写为字幕，可在带波形时间线的编辑器中修改文本与时间点，导出 SRT、WebVTT、LRC、纯文本或 JSON。支持词级时间戳、自动保存、可搜索库与管理页面。通过 Docker Compose 部署，需 Linux x86-64/ARM64；GPU 可选，也支持 OpenAI/Groq 等外部转写服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Anysub（前身为 Whishper）是一个自托管的字幕生成工具：上传�
 
 ## 能力要点
 
-- Whisper 转录，模型范围从 tiny 到 large-v3-turbo
-- 字幕编辑器含波形时间线、撤销与自动保存
-- 导出 SRT/WebVTT/LRC/纯文本/JSON
-- 支持本机或外部服务商（如 OpenAI、Groq）转录
+- Whisper tiny 到 large-v3-turbo 或 Parakeet 模型本地转写
+- 带波形时间线的字幕编辑器，含过快/过长/重叠警告
+- 支持 NVIDIA GPU、Vulkan（AMD/Intel GPU）或纯 CPU 转写
+- 可配置 OpenAI、Groq 等外部转写服务，无需 GPU
 
 ## 适用场景
 
-- 把录音或视频批量转成带时间轴的字幕
-- 在网页编辑器中校正字幕文字与时间
-- 在自家服务器上自托管处理音视频转录
+- 把自己的录音和视频在本地转成字幕
+- 编辑修正字幕文本与时间点后导出多种格式
+- 长时间音频上传转写（支持断点续传）
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Anysub（前身为 Whishper）是一个自托管的字幕生成工具：上传�
 ## 证据(README 行号)
 
 > L3: Anysub (formerly Whishper) makes subtitles from audio and video. Upload a recording, let Whisper transcribe it, then
-> L9: - Transcription with Whisper, from the `tiny` model to `large-v3-turbo`.
+> L9: - Transcription with Whisper, from the `tiny` model to `large-v3-turbo`, or with Parakeet, several times faster on a
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `a276cb219d5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `78cd1bb468a0` · [字段定义](../../DATASET.md)*

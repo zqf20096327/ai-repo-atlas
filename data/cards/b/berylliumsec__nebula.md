@@ -1,10 +1,10 @@
 # berylliumsec/nebula
 
-⭐ 1,189 · Python · BSD-2-Clause · 推送 2026-12-14 · [GitHub](https://github.com/berylliumsec/nebula) · [官网](https://www.berylliumsec.com) · 个人维护
+⭐ 1,189 · Python · BSD-2-Clause · 推送 2026-12-16 · [GitHub](https://github.com/berylliumsec/nebula) · [官网](https://www.berylliumsec.com) · 个人维护
 
-**给授权渗透测试者的 AI agent 管理平台：监督代理完成安全测试**
+**让 AI agent 在授权范围内做安全研究与渗透测试的 harness**
 
-面向授权渗透测试与安全评估场景的 agent 编排工具：用户为 Project 设定目标，多个 agent（含子代理）在选择模型或 harness（Codex/Claude/Grok）下工作，受范围、审批与预算约束。Butler 监督进程处理停滞目标并恢复，完成需带引用证据并经独立评审；完成的目标转为链接式记忆卡片供后续会话使用。附带安全浏览器、拦截重放、Kali 容器终端与 PDF 报告导出。仅支持 Linux x86_64 预览版。
+Nebula 以 Project 为单位组织安全评估：用户定义范围、审批策略与预算，agent 使用 Kali 容器、浏览器、代理、SSH、notebook 等真实工具完成任务，所有命令产出带 SHA-256 凭据与不可变工件。Butler 组件监督各项目目标，处理卡滞恢复与升级请求；完成需引用证据且禁止自审批。范围判定为确定性策略而非模型决策；报告支持离线确定性 PDF 渲染与签名。安装方式在 README 可见范围之外，仅见源码安装标记。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Butler 跨项目监督目标，自动调查并修复停滞目标
-- 完成目标需引用证据，禁自审批，可选独立评审模型
-- 支持 Claude/OpenAI/Gemini/Bedrock/OpenRouter/Ollama/vLLM 等提供商与用量限额切换
-- 集成 Kali 容器、安全浏览器拦截重放与 PDF 报告
+- 确定性范围策略：域名/CIDR/端口允许列表、时间窗口、禁止动作不由模型决定
+- 每条命令记录 SHA-256 哈希、镜像摘要、策略版本与退出状态
+- Butler 监督目标进度、自动恢复卡滞并在用量限额时在 Codex/Claude 间切换
+- 证据链工件与带签发记录的确定性离线 PDF 报告
 
 ## 适用场景
 
-- 在授权范围内用多个 agent 并行推进渗透测试目标
-- 自动汇总多项目测试进度并在需要人工操作时提醒
-- 为测试产出带证据链与签名的报告
+- 对自有系统做 Web 应用与 API 授权评估
+- 管理多个漏洞赏金项目的范围与证据
+- 长期运行的漏洞研究并沉淀经验记忆
 
 ## 场景标签
 
-`网络安全` `多智能体` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3:  Cybersecurity harness that supervises its own agents and learns from every engagement
-> L45: - **Harnesses and providers.** Use Codex, Claude, or Grok as harnesses, with several accounts per vendor, or connec
-> L87: Use Codex, Grok, or Claude as harnesses, or connect Claude, OpenRouter, Ollama, or vLLM as providers. Docker or Pod
+> L3:  The security research harness that supervises its own agents, proves what they find, and learns from every engageme
+> L26: Each engagement is a **Project**: its scope and rules of engagement, assets, browser sessions, terminals, code, not
+> L71: - **Failover at usage limits.** When Codex or Claude stops at a usage, rate, or credit limit, the chat moves to the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `412ce87c671d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `38ddc90c3388` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # RandomNest/aivideo-production-skills
 
-⭐ 16 · MIT · 推送 2026-02-20 · [GitHub](https://github.com/RandomNest/aivideo-production-skills) · 个人维护
+⭐ 16 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/RandomNest/aivideo-production-skills) · 个人维护
 
 **AI 影视叙事生产的门控式技能框架：连续性控制与成本治理**
 

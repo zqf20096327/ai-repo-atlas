@@ -1,6 +1,6 @@
 # NVIDIA/ais-k8s
 
-⭐ 139 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/ais-k8s) · 组织维护
+⭐ 139 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA/ais-k8s) · 组织维护
 
 **AIStore 在 Kubernetes 上大规模部署的运维工具集**
 

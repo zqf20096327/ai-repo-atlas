@@ -1,6 +1,6 @@
 # fufufukakaka/pokemon_champions_battle_logger
 
-⭐ 64 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护
+⭐ 65 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护
 
 **自动录制并解析宝可梦 Champions 对战数据、生成复盘分析的桌面工具**
 

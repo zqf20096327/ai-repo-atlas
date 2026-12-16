@@ -1,6 +1,6 @@
 # icodehq/opensky
 
-⭐ 180 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/icodehq/opensky) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地优先跨平台的开源 computer-use 运行时（早期阶段）**
 
@@ -11,7 +11,7 @@ OpenSky 定位为开源的计算机操作运行时，将语音或文字输入的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # povesma/embo
 
-⭐ 13 · Shell · 推送 2026-11-26 · [GitHub](https://github.com/povesma/embo) · 个人维护
+⭐ 13 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/povesma/embo) · 个人维护
 
 **面向 Claude Code 的规范驱动开发工作流插件（RLM 索引 + claude-mem 记忆）**
 

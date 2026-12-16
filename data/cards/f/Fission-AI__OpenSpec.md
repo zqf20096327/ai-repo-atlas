@@ -1,6 +1,6 @@
 # Fission-AI/OpenSpec
 
-⭐ 77,115 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Fission-AI/OpenSpec) · [官网](https://openspec.dev/) · 组织维护
+⭐ 77,171 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Fission-AI/OpenSpec) · [官网](https://openspec.dev/) · 组织维护
 
 **为 AI 编码助手提供规格驱动开发工作流的 CLI 工具**
 

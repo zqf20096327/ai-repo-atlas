@@ -1,10 +1,10 @@
 # charmbracelet/crush
 
-⭐ 29,708 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/charmbracelet/crush) · [官网](https://crush.charm.land) · 组织维护
+⭐ 29,725 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/charmbracelet/crush) · [官网](https://crush.charm.land) · 组织维护
 
-**终端里的 agentic 编程工具，接入用户自选 LLM**
+**终端里的 agentic 编程工具，接入用户自选的 LLM**
 
-Crush 是运行在终端中的 agentic 编码工具，将用户的工具、代码与工作流接入所选 LLM。关键机制：通过 OpenAI 或 Anthropic 兼容 API 接入多模型并可在会话中切换且保留上下文；按项目维护多会话与上下文；利用 LSP 获取代码上下文；通过 MCP（http/stdio/sse）扩展能力，支持 Claude Channels 推送实时事件；提供内置配置自身技能；支持 client/server 模式与 HTTP API；覆盖 macOS、Linux、Windows、Android、FreeBSD 等平台。许可证为 FSL-1.1-MIT。
+Crush 是运行在终端中的 agentic 编程工具，将用户的工具、代码与工作流接入所选 LLM。支持通过 OpenAI 或 Anthropic 兼容 API 添加自定义模型，可在会话中途切换 LLM 并保留上下文；按项目维护多个会话；利用 LSP 提供额外上下文；通过 MCP（http/stdio/sse）扩展能力。支持 macOS、Linux、Windows、Android 及多个 BSD 的各类终端。以 Homebrew、Nix、发行版包、二进制等多种方式安装，采用 FSL-1.1-MIT 许可。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Crush 是运行在终端中的 agentic 编码工具，将用户的工具、代�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,16 @@ Crush 是运行在终端中的 agentic 编码工具，将用户的工具、代�
 
 ## 能力要点
 
-- 多模型接入（OpenAI/Anthropic 兼容 API），会话中切换并保留上下文
-- 利用 LSP 提供代码上下文，多会话按项目维护
-- 通过 MCP（http/stdio/sse）扩展，支持事件实时推入会话
-- client/server 模式与 HTTP API，覆盖多平台终端
+- 多模型支持：OpenAI 或 Anthropic 兼容 API，可中途切换 LLM 并保留上下文
+- 基于会话的工作方式，每个项目可维护多个会话与上下文
+- 使用 LSP 提供额外上下文，通过 MCP（http/stdio/sse）扩展能力
+- 覆盖 macOS/Linux/Windows/Android/BSD 等平台的终端支持
 
 ## 适用场景
 
-- 在终端里用自选 LLM 进行 agentic 编码
-- 在多个项目/会话间切换并保留各自上下文
-- 通过 MCP 接入自有工具并对 CI 失败、webhook 等事件自动响应
+- 在终端中让 LLM agent 辅助编码并调用自有工具链
+- 同一项目下并行维护多个不同上下文的会话
+- 接入本地模型或 Bedrock、Vertex AI 等多种模型来源
 
 ## 场景标签
 
@@ -46,7 +46,6 @@ Crush 是运行在终端中的 agentic 编码工具，将用户的工具、代�
 
 > L7:  Your new coding bestie, now available in your favourite terminal. Your tools, your code, and your workflows, wired 
 > L19: - **Extensible:** add capabilities via MCPs (`http`, `stdio`, and `sse`)
-> L59: You can also use Crush with Anthropic, OpenAI, Gemini, OpenRouter, Bedrock,
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e43077e02511` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2daa2c908af4` · [字段定义](../../DATASET.md)*

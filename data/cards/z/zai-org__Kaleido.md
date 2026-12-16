@@ -1,6 +1,6 @@
 # zai-org/Kaleido
 
-⭐ 151 · Python · 推送 2026-03-02 · [GitHub](https://github.com/zai-org/Kaleido) · 组织维护 · 中文 README
+⭐ 150 · Python · 推送 2026-03-02 · [GitHub](https://github.com/zai-org/Kaleido) · 组织维护 · 中文 README
 
 **多主体参考图像驱动的视频生成模型（14B）**
 

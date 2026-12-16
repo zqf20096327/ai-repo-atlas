@@ -1,6 +1,6 @@
 # browserbase/stagehand
 
-⭐ 26,333 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/browserbase/stagehand) · [官网](https://stagehand.dev) · 组织维护
+⭐ 26,340 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/browserbase/stagehand) · [官网](https://stagehand.dev) · 组织维护
 
 **给开发者的浏览器 agent SDK：自动化网页操作与数据抽取**
 

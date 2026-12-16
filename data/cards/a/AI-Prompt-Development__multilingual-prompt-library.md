@@ -1,6 +1,6 @@
 # AI-Prompt-Development/multilingual-prompt-library
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/multilingual-prompt-library) · [官网](https://AI-Prompt-Development.github.io/multilingual-prompt-library) · 个人维护
+⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/multilingual-prompt-library) · [官网](https://AI-Prompt-Development.github.io/multilingual-prompt-library) · 个人维护
 
 **面向使用 LLM 的开发者：15 种语言语义等价的提示词库**
 

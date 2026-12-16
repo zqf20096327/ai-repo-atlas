@@ -1,6 +1,6 @@
 # WSTxda/Google-Shortcuts-Launcher
 
-⭐ 744 · Kotlin · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/WSTxda/Google-Shortcuts-Launcher) · 个人维护
+⭐ 743 · Kotlin · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/WSTxda/Google-Shortcuts-Launcher) · 个人维护
 
 **在启动器抽屉中直达 Google 应用功能的快捷方式合集**
 

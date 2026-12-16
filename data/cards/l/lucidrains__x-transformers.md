@@ -1,10 +1,10 @@
 # lucidrains/x-transformers
 
-⭐ 5,971 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lucidrains/x-transformers) · 个人维护
+⭐ 5,970 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/x-transformers) · 个人维护
 
-**为研究者提供的全功能 PyTorch transformer 实验库**
+**面向深度学习研究者的一站式 Transformer 架构实验库**
 
-lucidrains 维护的 PyTorch transformer 组件库：提供 encoder-only（BERT 式）、decoder-only（GPT 式）、encoder/decoder（PaLI 式）与视觉（ViT 式）等完整搭建方式，并从数十篇论文移植可选实验特性，如 Flash Attention、persistent memory、RMSNorm、GLU 变体、sparse attention、talking-heads、weight-tied layers 等。面向想快速复现或试验最新 transformer 架构改进的深度学习研究者与开发者，通过 pip 安装，每个特性以开关参数形式启用，README 附论文 arXiv 链接与用法示例。
+提供 PyTorch 实现的全注意力 Transformer 库，覆盖 encoder-only（BERT 类）、decoder-only（GPT 类）、encoder-decoder 与 ViT 图像分类、图像描述等结构。核心机制是把多篇论文提出的实验性特性做成开关参数：Flash Attention、持久记忆注意力、RMS/L2 归一化、GLU 变体、无偏置前馈、ReLU²、稀疏注意力、talking-heads、MQA/GQA、注意力门控、层重排（sandwich coefficient）与层间权重共享等。通过 pip 安装，无 CLI 界面，以 Python API 方式使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ lucidrains 维护的 PyTorch transformer 组件库：提供 encoder-only（BERT 
 
 ## 能力要点
 
-- 支持 encoder/decoder、decoder-only、encoder-only 及视觉与图文多模态搭建
-- 集成数十篇论文的实验特性（Flash Attention、RMSNorm、GLU、sparse attention 等）
-- 每个特性提供开关参数与 arXiv 论文出处
-- pip install x-transformers 即装即用
+- 以参数开关形式集成多篇论文的实验性注意力/归一化/前馈特性
+- 覆盖 encoder/decoder/ViT 多种 Transformer 结构与图文模型示例
+- 支持 attn_flash 调用 PyTorch 2.0 的 Flash Attention CUDA 内核
+- 附大量 arXiv 论文链接说明每项特性的来源与设置方法
 
 ## 适用场景
 
-- 快速搭建 GPT/BERT/ViT 式模型进行实验
-- 复现或对比最新 transformer 架构改进论文
-- 为自研模型试验 attention 变体与归一化方案
+- 按论文复现或实验不同 Transformer 架构变体
+- 搭建文本、图像分类或图像描述任务的模型基线
+- 通过开关对比 Flash Attention、记忆 token 等特性对训练的影响
 
 ## 场景标签
 
- · 领域:深度学习/模型架构
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: A concise but fully-featured transformer, complete with a set of promising e**x**perimental features from various pa
-> L15: Full encoder / decoder
+> L87: ## Features
+> L103: You can use it in this repository by setting `attn_flash` to `True` and enjoy the immediate memory savings and inc
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `b4bec57ecb8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `088568f547b6` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tangredtea/Spring-Blog
 
-⭐ 250 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tangredtea/Spring-Blog) · 个人维护 · 中文 README
+⭐ 251 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tangredtea/Spring-Blog) · 个人维护 · 中文 README
 
 **Spring Boot 个人博客系统，可选集成 AI 内容辅助功能**
 

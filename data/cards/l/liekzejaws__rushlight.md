@@ -1,6 +1,6 @@
 # liekzejaws/rushlight
 
-⭐ 85 · Java · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/liekzejaws/rushlight) · 个人维护
+⭐ 86 · Java · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/liekzejaws/rushlight) · 个人维护
 
 **离线生存手机应用：本地 LLM+地图+P2P 共享，断网可用**
 

@@ -1,6 +1,6 @@
 # XiAzir/AzAgent
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/XiAzir/AzAgent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的自主编码助手，覆盖 GitHub/Web/飞书/QQ**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

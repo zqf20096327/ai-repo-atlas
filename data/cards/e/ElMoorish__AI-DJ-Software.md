@@ -1,6 +1,6 @@
 # ElMoorish/AI-DJ-Software
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ElMoorish/AI-DJ-Software) · [官网](https://www.moorish.dev) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ElMoorish/AI-DJ-Software) · [官网](https://www.moorish.dev) · 个人维护
 
 **本地离线运行的 AI 桌面 DJ 应用：自动混音与子流派分类**
 

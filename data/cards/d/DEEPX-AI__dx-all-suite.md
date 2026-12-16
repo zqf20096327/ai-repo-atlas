@@ -1,6 +1,6 @@
 # DEEPX-AI/dx-all-suite
 
-⭐ 81 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/DEEPX-AI/dx-all-suite) · [官网](https://developer.deepx.ai/) · 组织维护
+⭐ 82 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/DEEPX-AI/dx-all-suite) · [官网](https://developer.deepx.ai/) · 组织维护
 
 **DEEPX NPU 边缘 AI 工具链套件：编译量化 ONNX 并部署到 NPU**
 

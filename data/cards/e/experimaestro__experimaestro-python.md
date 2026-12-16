@@ -1,6 +1,6 @@
 # experimaestro/experimaestro-python
 
-⭐ 35 · Python · LGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/experimaestro/experimaestro-python) · [官网](https://experimaestro-python.readthedocs.io/) · 组织维护
+⭐ 35 · Python · LGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/experimaestro/experimaestro-python) · [官网](https://experimaestro-python.readthedocs.io/) · 组织维护
 
 **ML 实验管理器：类型化配置、依赖调度与缓存去重**
 

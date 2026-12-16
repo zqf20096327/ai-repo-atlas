@@ -1,10 +1,10 @@
 # nejib1/Free-LLM
 
-⭐ 1,341 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
+⭐ 1,347 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
 
-**面向开发者：免费 LLM API 目录与免费额度路由器**
+**为开发者聚合免费 LLM API 清单并提供本地路由端点**
 
-每日重建的免费 LLM API 清单：收录 82 家免费 API 提供方、470+ 免费模型，标注各家是否需要信用卡/手机号/邮箱及速率限制，每晚从 free-llm.com 数据库同步并每日测试可用性。附带 Free-LLM Router：在本机暴露一个 OpenAI/Anthropic 兼容端点，聚合多个免费 key 并做故障切换；另提供 JSON 数据源、Claude 等 agent 的 Agent Skill、15 个框架的接入示例与 10 个单文件示例应用。限制：免费条目随提供方政策频繁变动。
+该仓库每晚从 free-llm.com 数据库重建表格，收录 83 个提供免费额度的 LLM API 提供方与 480+ 免费模型，标注是否需要信用卡/手机号/邮箱及速率限制，并跟踪免费政策的每日变动。附带 Free-LLM Router：在本机暴露一个 OpenAI/Anthropic 兼容地址，将多个免费 key 堆叠，配额耗尽时自动切换下一提供方。提供 npm/脚本安装、15 个框架的接入模板、JSON 数据源与 Agent Skill。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 82 家提供方、470+ 免费模型的目录，标注注册要求与速率限制
-- 每日重建数据并每日测试提供方可用性（STATUS.md / status 页）
-- Free-LLM Router 聚合多 key 于一个 OpenAI/Anthropic 兼容端点并自动故障切换
-- 提供 JSON feed、Agent Skill 及 Claude Code/Codex/Cursor/OpenCode 配置指南
+- 83 个免费 API 提供方、480+ 免费模型的目录，含注册门槛与速率限制
+- 提供方每日测试验证，政策变动记入 changelog 与 STATUS
+- Free-LLM Router 在本地合并多 key，暴露 OpenAI/Anthropic/Ollama/MCP 兼容端点
+- 提供 15 个框架接入模板、10 个免费应用示例与 JSON 数据源
 
 ## 适用场景
 
-- 找不需要信用卡的免费模型 API 来开发应用
-- 给 Claude Code 等 agent 配置免费模型后端
-- 把多个免费 key 聚合成一个端点，额度用完自动切换
-- 跟踪免费额度的变动和下架情况
+- 为个人项目寻找无需信用卡的免费 LLM API
+- 把 Claude Code、Codex、Cursor 等编码代理接到免费模型上
+- 用路由器聚合多个免费 key 避免速率限制中断
+- 查询某开源模型当前在哪些提供方免费可用
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L20: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
-> L25: - 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
+> L22: - 🔎 **Find**: which providers give free access, to which models, with what limits
 > L94: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `1a2b4f27a3ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a0ff319b7088` · [字段定义](../../DATASET.md)*

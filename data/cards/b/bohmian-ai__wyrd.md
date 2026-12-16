@@ -1,6 +1,6 @@
 # bohmian-ai/wyrd
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/bohmian-ai/wyrd) · [官网](https://docs.bohmian.ai/) · 组织维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bohmian-ai/wyrd) · [官网](https://docs.bohmian.ai/) · 组织维护
 
 **给应用构建实时验证层：声明要求并核对 AI/系统行为**
 

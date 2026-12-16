@@ -1,6 +1,6 @@
 # banbanzhige/zeqi
 
-⭐ 265 · Java · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
+⭐ 267 · Java · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/banbanzhige/zeqi) · 个人维护 · 中文 README
 
 **普通人的本地 AI 求职工作台：聚合招聘平台并背调选岗**
 

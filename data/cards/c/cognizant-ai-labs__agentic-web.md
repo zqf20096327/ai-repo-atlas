@@ -1,6 +1,6 @@
 # cognizant-ai-labs/agentic-web
 
-⭐ 79 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cognizant-ai-labs/agentic-web) · [官网](https://worldwideagenticweb.org/) · 组织维护
+⭐ 80 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cognizant-ai-labs/agentic-web) · [官网](https://worldwideagenticweb.org/) · 组织维护
 
 **为开发者提供把网站改造为可互联 agent 网站的规范与工具**
 

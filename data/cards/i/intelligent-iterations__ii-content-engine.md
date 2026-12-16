@@ -1,6 +1,6 @@
 # intelligent-iterations/ii-content-engine
 
-⭐ 19 · HTML · MIT · 推送 2026-08-08 · [GitHub](https://github.com/intelligent-iterations/ii-content-engine) · 组织维护
+⭐ 20 · HTML · MIT · 推送 2026-08-08 · [GitHub](https://github.com/intelligent-iterations/ii-content-engine) · 组织维护
 
 **面向内容创作者的 AI 视频与轮播图生成及自动发布引擎**
 

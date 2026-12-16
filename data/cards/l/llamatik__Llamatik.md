@@ -1,6 +1,6 @@
 # llamatik/Llamatik
 
-⭐ 252 · Kotlin · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/llamatik/Llamatik) · [官网](https://www.llamatik.com) · 组织维护
+⭐ 252 · Kotlin · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/llamatik/Llamatik) · [官网](https://www.llamatik.com) · 组织维护
 
 **Kotlin 跨平台端侧 AI SDK：本地推理/语音/生图/Agent**
 

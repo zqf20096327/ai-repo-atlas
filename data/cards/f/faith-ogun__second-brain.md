@@ -1,6 +1,6 @@
 # faith-ogun/second-brain
 
-⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/faith-ogun/second-brain) · [官网](https://faith-ogun.github.io/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/faith-ogun/second-brain) · [官网](https://faith-ogun.github.io/) · 个人维护
 
 **供 AI agent 读写导航的纯 Markdown 第二大脑模板**
 

@@ -1,6 +1,6 @@
 # heurica-labs/anvil
 
-⭐ 56 · Swift · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
+⭐ 57 · Swift · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
 
 **给 macOS 开发者的本地编码 Agent：探索仓库、改码、跑测试直至完成**
 

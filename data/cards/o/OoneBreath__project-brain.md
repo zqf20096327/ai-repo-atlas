@@ -1,6 +1,6 @@
 # OoneBreath/project-brain
 
-⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OoneBreath/project-brain) · [官网](https://fixflex.co.uk/project-brain.html) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/OoneBreath/project-brain) · [官网](https://fixflex.co.uk/project-brain.html) · 个人维护
 
 **给 AI 编程 agent 的持久化项目记忆：Markdown 地图+索引**
 

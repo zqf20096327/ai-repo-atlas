@@ -1,6 +1,6 @@
 # KeyID-AI/sdk-js
 
-⭐ 353 · TypeScript · 推送 2026-06-19 · [GitHub](https://github.com/KeyID-AI/sdk-js) · [官网](https://keyid.ai) · 组织维护
+⭐ 351 · TypeScript · 推送 2026-06-19 · [GitHub](https://github.com/KeyID-AI/sdk-js) · [官网](https://keyid.ai) · 组织维护
 
 **为 AI agent 提供免注册真实邮箱地址的 TypeScript SDK**
 

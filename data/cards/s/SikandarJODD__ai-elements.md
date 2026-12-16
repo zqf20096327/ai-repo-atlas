@@ -1,6 +1,6 @@
 # SikandarJODD/ai-elements
 
-⭐ 325 · Svelte · MIT · 推送 2026-10-15 · [GitHub](https://github.com/SikandarJODD/ai-elements) · [官网](https://svelte-ai-elements.vercel.app) · 个人维护
+⭐ 327 · Svelte · MIT · 推送 2026-10-15 · [GitHub](https://github.com/SikandarJODD/ai-elements) · [官网](https://svelte-ai-elements.vercel.app) · 个人维护
 
 **给 Svelte 开发者的 AI 聊天/流式 UI 组件库（Vercel AI Elements 移植）**
 

@@ -1,6 +1,6 @@
 # openlake-project/openlake
 
-⭐ 3,074 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openlake-project/openlake) · 组织维护
+⭐ 3,073 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/openlake-project/openlake) · 组织维护
 
 **面向 LLM 推理与 GPU 训练的分布式存储引擎**
 

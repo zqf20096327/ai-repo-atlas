@@ -1,10 +1,10 @@
 # datalab-to/surya
 
-⭐ 21,683 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/datalab-to/surya) · [官网](https://www.datalab.to) · 组织维护
+⭐ 21,684 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/datalab-to/surya) · [官网](https://www.datalab.to) · 组织维护
 
-**面向开发者的多语言文档 OCR、版面与表格识别模型库**
+**面向开发者的 90+ 语言 OCR、版面分析与表格识别工具**
 
-Surya 是一个 689M 参数的文档 OCR 与版面 VLM，提供版面分析、阅读顺序、OCR 文本识别和表格识别（HTML 输出，支持 colspan/rowspan 合并单元格），覆盖 91 种语言。surya-ocr 包本身是轻量客户端/编排器，首次使用时自动拉起 vllm（NVIDIA GPU，经 Docker/Podman）、llama-server（CPU/Apple Silicon）或 MLX 推理服务，也可指向现有 OpenAI 兼容服务。提供 CLI 命令、Python API、交互式网页查看器，并内置 AI agent skill 文件。代码 Apache 2.0，模型权重采用修改版 Open Rail-M 许可（研究/个人/小型初创免费，更大规模商用需购买许可）。
+Surya 是一个 689M 参数的文档 OCR 与版面视觉语言模型，随附轻量 Python 客户端。功能覆盖 OCR 文本识别、版面检测与阅读顺序、表格识别（输出含 colspan/rowspan 的 HTML）以及公式识别（KaTeX 兼容 LaTeX）。客户端本身不含重型 ML 依赖，首次运行时自动拉起 vLLM（Docker/Podman）、llama-server（llama.cpp）或 MLX 推理后端；权重约 1.4 GB，从 Hugging Face 下载。提供 CLI、Python API 与浏览器交互查看器，输出统一 results.json。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@ Surya 是一个 689M 参数的文档 OCR 与版面 VLM，提供版面分析、�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 VLM 同时完成版面分析、OCR 与表格识别
-- 自动拉起 vllm 或 llama-server 推理后端，也可接外部 OpenAI 兼容服务
-- 91 种语言的 OCR 与阅读顺序估计
-- surya_gui 浏览器查看器与 --skill 内置 agent skill
+- 689M 参数 VLM 单模型完成 OCR、版面、表格识别
+- 轻客户端架构：vLLM / llama.cpp / MLX 三种推理后端
+- CLI 与 Python API，输出结构化 results.json（含置信度与多边形坐标）
+- --keep_server 复用常驻推理服务器；--skill 提供 AI agent 技能文件
 
 ## 适用场景
 
-- 批量识别扫描 PDF 与图片中的文本
-- 检测文档版面块并输出阅读顺序
-- 将文档中的表格识别为 HTML
-- 为文档解析流水线提供 OCR 命令行工具
+- 把扫描 PDF 或图片批量转成带版面标签的文本
+- 识别文档中的表格并导出 HTML
+- 处理 90+ 语言（含日文表单、手写信件）的文档 OCR
+- 为 AI agent 管道提供 --stdout JSON 文档解析输出
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: Surya is a 689M param document OCR and layout VLM with these features:
-> L26: - Zero heavy local ML dependencies - `surya-ocr` is a lightweight client/orchestrator that talks to `vllm` (Docker 
-> L69: pip install surya-ocr
+> L20: Surya is a 689M-parameter vision-language model for document OCR and layout, with a lightweight
+> L28: - **No heavy local ML dependencies** - `surya-ocr` is a lightweight client that talks to `vllm` (Docker / Podman), 
+> L55: pip install surya-ocr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `55c4091b6ea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `dcc088ef66b8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # agentogami/agentogami
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentogami/agentogami) · [官网](https://agentogami.com) · 组织维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentogami/agentogami) · [官网](https://agentogami.com) · 组织维护 · 中文 README
 
 **帮助开发者以对话方式设计、测试并部署受治理的 AI agent**
 

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/DiagSafe
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Tencent-Hunyuan/DiagSafe) · [官网](https://tencent-hunyuan.github.io/DiagSafe/) · 组织维护 · 中文 README
+⭐ 41 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Tencent-Hunyuan/DiagSafe) · [官网](https://tencent-hunyuan.github.io/DiagSafe/) · 组织维护 · 中文 README
 
 **面向 LLM 安全的细粒度诊断评测基准与评分工具**
 

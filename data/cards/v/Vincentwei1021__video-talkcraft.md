@@ -1,10 +1,10 @@
 # Vincentwei1021/video-talkcraft
 
-⭐ 2,842 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Vincentwei1021/video-talkcraft) · [官网](https://vincentwei1021.github.io/video-talkcraft/) · 个人维护
+⭐ 2,857 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Vincentwei1021/video-talkcraft) · [官网](https://vincentwei1021.github.io/video-talkcraft/) · 个人维护 · 中文 README
 
 **把 Claude Code/Codex 变成口播视频动效工作室的 agent skill**
 
-以 agent skill 形式交付的视频制作工具包：输入口播稿与成品配音后，agent 在本机做字级时间戳对齐、生成 SHOTBOOK 分镜，再用 Remotion 渲染解说成片。内置 108 张动效配方卡（tsx 源码 + HTML 预览）、七层反 PPT 镜头系统、动效工作台多轨后期界面，以及机器闸 + 独立审片的三重验收流程。依赖 Node 18+、Python 3.10+ 与 ffmpeg；默认用本机 CPU 的 FireRedASR2-CTC 对齐，配音可接 Fish Audio。许可为 PolyForm Noncommercial，商业使用需授权。
+面向用 Claude Code / Codex 做视频的创作者：输入口播稿与成品配音，agent 在本机用 ASR 模型对齐字级时间戳，按语义拍写 SHOTBOOK 分镜，从 108 张动效配方卡中选卡并写 Remotion 代码渲染成片，配七层反 PPT 镜头系统与三重验收（机器闸+独立审片）。附带剪映式多轨后期工作台、分段并行渲染与 QA 拼图评审。依赖 Node 18+、Python 3.10+ 与 ffmpeg；许可为 PolyForm Noncommercial，商业用途需授权。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 字级配音同步：CPU 时间戳对齐，字级偏差中位 20–40ms
-- 108 张动效配方卡，每张含自包含 Remotion tsx 源码与可跑 HTML 预览
-- 三重验收：画面健康双判定、音效逐 cue 能量验证、独立评审
-- 动效工作台：多轨时间线后期台，108 卡 100% 参数化
+- 字级配音同步：FireRedASR2-CTC / faster-whisper 双后端 CPU 时间戳对齐
+- 108 张动效配方卡，每张含自包含 Remotion tsx 源码与 HTML 预览
+- 三重验收：静止段检测、音效逐 cue 验证、独立评审循环
+- 动效工作台：多轨时间线后期微调与透明通道导出
 
 ## 适用场景
 
-- 把口播稿和配音自动做成知识科普解说视频
-- 为产品评测、新闻解读类口播生成动效成片
-- 复用动效配方卡做动态字卡与数据镜头
+- 把口播稿和配音自动做成知识科普/产品评测解说视频
+- 中英混排口播的字级动效同步制作
+- 成片后在多轨工作台逐项微调字幕、转场与音效
+- 导出带透明通道的动效片段给剪映/PR/AE 叠加
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: 系列的口播视频篇：一个把 Claude Code / Codex 变成口播视频动效工作室的 AI agent skill。
 > L204: 一个开源的 AI agent skill（Claude Code / Codex 技能包），用于 AI 视频制作：
-> L207: 跑三重验收，产出可直接发布的解说成片。
+> L210: 知识科普、产品评测、新闻解读、观点锐评等口播/解说类横屏视频。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `9c5ca4e68c2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3b55c6c29fec` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # speedyk-005/burnout-predict
 
-⭐ 3 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-16 · [GitHub](https://github.com/speedyk-005/burnout-predict) · [官网](https://burnout-predict-1944.onrender.com/docs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从学业与生活调查数据预测学生倦怠风险的分类微服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # masis-ai/masis-dub
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/masis-ai/masis-dub) · [官网](https://masis.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/masis-ai/masis-dub) · [官网](https://masis.ai) · 组织维护
 
 **本地运行的 AI 视频配音工具：翻译为 600+ 种语言并保留原声**
 

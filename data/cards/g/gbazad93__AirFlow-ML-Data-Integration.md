@@ -1,6 +1,6 @@
 # gbazad93/AirFlow-ML-Data-Integration
 
-⭐ 15 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gbazad93/AirFlow-ML-Data-Integration) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gbazad93/AirFlow-ML-Data-Integration) · 个人维护
 
 **Apache Airflow 天气数据每日 ETL 示例管线，产出供 ML 使用的数据**
 

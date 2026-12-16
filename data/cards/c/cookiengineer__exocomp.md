@@ -1,6 +1,6 @@
 # cookiengineer/exocomp
 
-⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/cookiengineer/exocomp) · [官网](https://cookie.engineer/projects/agentic-research/exocomp.html) · 个人维护
+⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/cookiengineer/exocomp) · [官网](https://cookie.engineer/projects/agentic-research/exocomp.html) · 个人维护
 
 **面向 Golang 的自托管多 Agent 开发与渗透测试环境**
 

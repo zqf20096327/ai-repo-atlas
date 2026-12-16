@@ -1,6 +1,6 @@
 # titisseptian-SS/omniroute-explorer
 
-⭐ 165 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/titisseptian-SS/omniroute-explorer) · 个人维护
+⭐ 165 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/titisseptian-SS/omniroute-explorer) · 个人维护
 
 **连接多提供商统一端点的 LLM 路由探索工具**
 

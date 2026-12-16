@@ -1,6 +1,6 @@
 # MIMIFY/skill_everyone
 
-⭐ 71 · HTML · MIT · 推送 2026-04-13 · [GitHub](https://github.com/MIMIFY/skill_everyone) · 个人维护 · 中文 README
+⭐ 72 · HTML · MIT · 推送 2026-04-13 · [GitHub](https://github.com/MIMIFY/skill_everyone) · 个人维护 · 中文 README
 
 **为 Claude Code 生成可对话角色 Skill 的角色扮演工具**
 

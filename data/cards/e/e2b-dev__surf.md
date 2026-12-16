@@ -1,6 +1,6 @@
 # e2b-dev/surf
 
-⭐ 887 · TypeScript · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/e2b-dev/surf) · [官网](https://surf.e2b.dev) · 组织维护
+⭐ 888 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/e2b-dev/surf) · [官网](https://surf.e2b.dev) · 组织维护
 
 **让 AI agent 在虚拟桌面中执行自然语言指令的 Next.js 应用**
 

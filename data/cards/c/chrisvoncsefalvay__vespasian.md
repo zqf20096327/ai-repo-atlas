@@ -1,6 +1,6 @@
 # chrisvoncsefalvay/vespasian
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chrisvoncsefalvay/vespasian) · [官网](https://chrisvoncsefalvay.com/vespasian/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/chrisvoncsefalvay/vespasian) · [官网](https://chrisvoncsefalvay.com/vespasian/) · 个人维护
 
 **小型语言模型权重空间编辑工具：用前沿模型提议并评估张量修改**
 

@@ -1,6 +1,6 @@
 # OrihuelaConde/LiteRtLmSharp
 
-⭐ 15 · C# · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OrihuelaConde/LiteRtLmSharp) · [官网](https://orihuelaconde.github.io/LiteRtLmSharp/) · 个人维护
+⭐ 15 · C# · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/OrihuelaConde/LiteRtLmSharp) · [官网](https://orihuelaconde.github.io/LiteRtLmSharp/) · 个人维护
 
 **LiteRT-LM 的 .NET 绑定：让 .NET 应用端上运行 Gemma 等 LLM**
 

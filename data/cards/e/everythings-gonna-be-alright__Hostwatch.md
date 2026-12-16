@@ -1,6 +1,6 @@
 # everythings-gonna-be-alright/Hostwatch
 
-⭐ 30 · Swift · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/everythings-gonna-be-alright/Hostwatch) · [官网](https://hostwatch.tech) · 个人维护
+⭐ 30 · Swift · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/everythings-gonna-be-alright/Hostwatch) · [官网](https://hostwatch.tech) · 个人维护
 
 **macOS 行为式入侵检测：学习正常行为并拦截可疑连接与命令**
 

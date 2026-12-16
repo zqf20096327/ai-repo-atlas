@@ -1,6 +1,6 @@
 # toroleapinc/claude-brain
 
-⭐ 96 · Shell · MIT · 推送 2026-06-09 · [GitHub](https://github.com/toroleapinc/claude-brain) · [官网](https://toroleapinc.github.io/claude-brain/) · 组织维护 · 中文 README
+⭐ 97 · Shell · MIT · 推送 2026-06-09 · [GitHub](https://github.com/toroleapinc/claude-brain) · [官网](https://toroleapinc.github.io/claude-brain/) · 组织维护 · 中文 README
 
 **跨机器同步 Claude Code 记忆/技能/规则等配置的插件，带语义合并**
 

@@ -1,6 +1,6 @@
 # pyk-boo/ai-interview-helper
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
+⭐ 30 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
 
 **开源 AI 面试助手：语音与截图实时生成答题**
 

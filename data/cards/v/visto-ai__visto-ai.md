@@ -1,6 +1,6 @@
 # visto-ai/visto-ai
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/visto-ai/visto-ai) · [官网](https://visto-ai.com) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/visto-ai/visto-ai) · [官网](https://visto-ai.com) · 组织维护
 
 **自托管 AI PR 审查服务：找出缺陷并标注哪些改动需人工复核**
 

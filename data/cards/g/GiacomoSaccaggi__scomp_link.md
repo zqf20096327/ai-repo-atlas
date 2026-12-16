@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/scomp_link
 
-⭐ 16 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GiacomoSaccaggi/scomp_link) · [官网](https://giacomosaccaggi.github.io/scomp_link/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GiacomoSaccaggi/scomp_link) · [官网](https://giacomosaccaggi.github.io/scomp_link/) · 个人维护
 
 **端到端 ML 工具包：零代码完成训练、评估、解释与监控**
 

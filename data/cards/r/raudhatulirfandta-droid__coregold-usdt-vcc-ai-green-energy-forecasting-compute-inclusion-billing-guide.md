@@ -1,6 +1,6 @@
 # raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide
 
-⭐ 51 · 推送 2026-12-11 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 53 · 推送 2026-12-11 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向数据与算力团队的 CoreGold USDT 虚拟卡控费使用指南**
 

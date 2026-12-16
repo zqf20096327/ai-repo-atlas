@@ -1,6 +1,6 @@
 # IncarnaMind/IncarnaMind
 
-⭐ 862 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
+⭐ 861 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
 
 **桌面文档核验应用：AI 写的每句话对照你的文件逐句核查**
 

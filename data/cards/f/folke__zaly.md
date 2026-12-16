@@ -1,6 +1,6 @@
 # folke/zaly
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
+⭐ 144 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
 
 **面向开发者的终端编码 Agent，支持插件扩展与会话恢复**
 

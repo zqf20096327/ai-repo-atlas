@@ -1,6 +1,6 @@
 # neo4j-partners/hands-on-lab-neo4j-and-amazon
 
-⭐ 60 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/neo4j-partners/hands-on-lab-neo4j-and-amazon) · 组织维护
+⭐ 61 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/neo4j-partners/hands-on-lab-neo4j-and-amazon) · 组织维护
 
 **面向数据科学家的 Neo4j 与 Amazon Bedrock GraphRAG 实操教程**
 

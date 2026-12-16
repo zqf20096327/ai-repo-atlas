@@ -1,6 +1,6 @@
 # asgard-ai-platform/mcp-shopline
 
-⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/asgard-ai-platform/mcp-shopline) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/asgard-ai-platform/mcp-shopline) · 组织维护 · 中文 README
 
 **将 Shopline 开放 API 封装为 143 个 AI 可调用工具的 MCP 服务器**
 

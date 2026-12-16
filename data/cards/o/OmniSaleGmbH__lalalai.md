@@ -1,6 +1,6 @@
 # OmniSaleGmbH/lalalai
 
-⭐ 203 · Python · 推送 2026-12-03 · [GitHub](https://github.com/OmniSaleGmbH/lalalai) · [官网](https://www.lalal.ai/) · 组织维护
+⭐ 204 · Python · 推送 2026-12-03 · [GitHub](https://github.com/OmniSaleGmbH/lalalai) · [官网](https://www.lalal.ai/) · 组织维护
 
 **LALAL.AI 官方 API 示例：人声分离/克隆/降噪接入**
 

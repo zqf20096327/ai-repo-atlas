@@ -1,6 +1,6 @@
 # milo-reno/ARTEX-Reno
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/milo-reno/ARTEX-Reno) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/milo-reno/ARTEX-Reno) · 个人维护 · 中文 README
 
 **给安全研究者用的 AI 自主渗透测试系统，自动复核漏洞真伪**
 

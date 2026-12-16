@@ -1,6 +1,6 @@
 # concilium-mcp/web-server
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/concilium-mcp/web-server) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/concilium-mcp/web-server) · 组织维护
 
 **自托管 AI 代理知识库：笔记、看板与代理记忆经 MCP 读写**
 

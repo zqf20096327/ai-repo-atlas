@@ -1,6 +1,6 @@
 # wpfleger96/ai-agent-rules
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wpfleger96/ai-agent-rules) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wpfleger96/ai-agent-rules) · 个人维护
 
 **为多 AI 编码代理统一管理配置文件的 CLI 工具**
 

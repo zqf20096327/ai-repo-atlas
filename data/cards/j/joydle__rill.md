@@ -1,6 +1,6 @@
 # joydle/rill
 
-⭐ 10 · Swift · MIT · 推送 2026-09-09 · [GitHub](https://github.com/joydle/rill) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joydle/rill) · 个人维护
 
 **SwiftUI 流式 Markdown 增量解析与渲染库**
 

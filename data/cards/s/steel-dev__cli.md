@@ -1,6 +1,6 @@
 # steel-dev/cli
 
-⭐ 34 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/steel-dev/cli) · 组织维护
+⭐ 34 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/steel-dev/cli) · 组织维护
 
 **为终端 AI Agent 提供云/自托管浏览器基础设施的 CLI**
 

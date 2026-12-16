@@ -1,6 +1,6 @@
 # remimikalsen/ollama_vision
 
-⭐ 22 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/remimikalsen/ollama_vision) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/remimikalsen/ollama_vision) · 个人维护
 
 **Home Assistant 集成：用本地 Ollama 视觉模型分析图片**
 

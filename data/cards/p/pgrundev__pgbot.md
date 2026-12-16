@@ -1,6 +1,6 @@
 # pgrundev/pgbot
 
-⭐ 1,561 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/pgrundev/pgbot) · [官网](https://pgbot.dev) · 个人维护
+⭐ 1,563 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/pgrundev/pgbot) · [官网](https://pgbot.dev) · 个人维护
 
 **给开发者和 DBA 的 PostgreSQL 只读健康诊断工具，可为 AI agent 输出结构化结果**
 

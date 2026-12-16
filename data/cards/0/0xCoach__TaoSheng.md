@@ -1,6 +1,6 @@
 # 0xCoach/TaoSheng
 
-⭐ 575 · Kotlin · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
+⭐ 578 · Kotlin · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
 
 **把安卓手机变成全天收音的个人记忆记录器**
 

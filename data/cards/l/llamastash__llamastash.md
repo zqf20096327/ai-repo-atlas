@@ -1,6 +1,6 @@
 # llamastash/llamastash
 
-⭐ 313 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/llamastash/llamastash) · [官网](https://llamastash.dev) · 个人维护
+⭐ 313 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/llamastash/llamastash) · [官网](https://llamastash.dev) · 个人维护
 
 **终端原生的本地 LLM 编排器：统一代理运行任意引擎与模型**
 

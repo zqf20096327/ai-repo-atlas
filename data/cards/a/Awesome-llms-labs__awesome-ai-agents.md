@@ -1,6 +1,6 @@
 # Awesome-llms-labs/awesome-ai-agents
 
-⭐ 11 · MIT · 推送 2026-09-30 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
 
 **AI agent 生态目录：框架、平台、协议、评测等分类收录**
 

@@ -1,6 +1,6 @@
 # recp/gpu
 
-⭐ 50 · C · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/recp/gpu) · [官网](http://recp.me/gpu/) · 个人维护
+⭐ 50 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/recp/gpu) · [官网](http://recp.me/gpu/) · 个人维护
 
 **跨平台 C 语言 GPU 图形与计算库（Metal/Vulkan/DX12/WebGPU）**
 

@@ -1,6 +1,6 @@
 # Tako-Research/TakoVM
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Tako-Research/TakoVM) · [官网](https://tako-research.github.io/TakoVM/) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Tako-Research/TakoVM) · [官网](https://tako-research.github.io/TakoVM/) · 组织维护
 
 **为 AI agent 提供安全代码执行与文件系统的自托管平台**
 

@@ -1,6 +1,6 @@
 # aiadiguru2025/sf-mcp
 
-⭐ 18 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/aiadiguru2025/sf-mcp) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/aiadiguru2025/sf-mcp) · 个人维护
 
 **连接 Claude 与 SAP SuccessFactors 的 MCP 服务器：62 个 HR 工具**
 

@@ -1,6 +1,6 @@
 # Artaeon/forge-ai
 
-⭐ 13 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/Artaeon/forge-ai) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/Artaeon/forge-ai) · 个人维护
 
 **多 AI 编码助手的命令行编排器：统一调度与协作**
 

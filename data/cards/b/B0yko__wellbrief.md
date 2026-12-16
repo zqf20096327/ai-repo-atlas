@@ -1,6 +1,6 @@
 # B0yko/wellbrief
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/B0yko/wellbrief) · [官网](https://boiko.ai/work/wellbrief/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/B0yko/wellbrief) · [官网](https://boiko.ai/work/wellbrief/) · 个人维护
 
 **给钻井工程师的离线问答工具：引用逐字核验**
 

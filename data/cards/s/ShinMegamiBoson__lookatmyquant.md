@@ -1,10 +1,10 @@
 # ShinMegamiBoson/lookatmyquant
 
-⭐ 1,248 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
+⭐ 1,271 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
-**量化编译器与 MLX/CUDA/Swift 运行时：把大模型压进预算**
+**量化编译器与 Apple Silicon/CUDA/iOS 本地 LLM 运行时**
 
-提供按 KL 散度逐块分配低位码的量化编译器，并附带 Apple Silicon（MLX）、NVIDIA CUDA 与 iOS/macOS（Swift）运行时；README 列出 Qwen4-35B-A3B 与 Inkling-2-Mini 两个已发布模型的多个量化档位、磁盘流式移动端分片、投机解码 MTP 头与四档视觉编码器，附基准表格。代码为 MIT 许可，检查点发布在 Hugging Face，论文与方法说明在外部站点。
+LookAtMyQuant 提供一个面向低比特量化的编译器，以 KL 散度衡量压缩每块权重的输出损伤并按字节预算分配码本，同时提供 MLX（Apple Silicon）、CUDA（NVIDIA）与 Swift（iOS/macOS）三套运行时。README 给出 DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Inkling-2-Mini 三组已发布模型的量化档位表、内存/磁盘占用与速度/评测数据，支持磁盘流式读取专家与 n-gram 表、投机解码与 4 档视觉编码器。以 Python 包形式安装（pip install -e），模型检查点发布在 Hugging Face，MIT 许可。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 KL 散度的逐块量化码分配编译器（含三阶段字节分配器）
-- 支持 MLX、CUDA、Swift 三平台运行时与磁盘流式移动端分片
-- 原生 MTP 投机解码头与四档压缩视觉编码器（2.5bpw–bf16）
-- 检查点发布于 Hugging Face，代码 MIT 许可
+- 按 KL 散度最小化的量化编译器与三阶段字节分配器
+- MLX/CUDA/Swift 三平台运行时与本地推理服务（/v1/chat/completions）
+- 磁盘流式移动端切分（3.5 GB 峰值内存档）与共享 n-gram 表 FullTable 版
+- 原生 MTP 3-bit 投机解码草稿头与 4 档量化视觉编码器
 
 ## 适用场景
 
-- 把大模型量化到指定内存预算后在 Apple Silicon 上本地推理
-- 在 H100 等数据中心 GPU 上运行低位量化检查点
-- 为移动端准备磁盘流式分片模型与投机解码加速
+- 在 Mac 或 NVIDIA GPU 上本地运行压缩后的量化模型
+- 为移动设备生成低内存占用的磁盘流式模型切分
+- 本地启动 OpenAI 兼容 API 服务进行推理与评测
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: LookAtMyQuant is a quantization compiler and multi-platform runtime for Apple Silicon (MLX), NVIDIA GPUs (CUDA), and
-> L5: The papers, methods, and full results live at lookatmyquant.com: LookAtMyQuant compiler, LookAtMyQuant 2, Encycloped
+> L5: LookAtMyQuant is a quantization compiler and multi-platform runtime for Apple Silicon (MLX), NVIDIA GPUs (CUDA), and
+> L26: Install with `python -m pip install -e .` on Apple Silicon or `python -m pip install -e '.[cuda]'` on NVIDIA. The s
+> L42: The server lists models at `/v1/models`. Both streaming and non-streaming responses from `/v1/chat/completions` put
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `9821afebaebb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e1b60a3a76f1` · [字段定义](../../DATASET.md)*

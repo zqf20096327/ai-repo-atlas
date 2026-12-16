@@ -1,10 +1,10 @@
 # ombharatiya/FAANG-Coding-Interview-Questions
 
-⭐ 6,213 · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) · [官网](https://www.aidaddy.tech) · 个人维护
+⭐ 6,215 · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) · [官网](https://www.aidaddy.tech) · 个人维护
 
-**面向求职者的 FAANG/AI 实验室面试题策展清单（44 家公司）**
+**面向求职者的 FAANG/AI 公司面试题策展清单**
 
-持续更新的编程、系统设计与机器学习面试题清单，覆盖 FAANG、前沿 AI 实验室与 AI 初创公司共 44 家，收录高频算法题表格（含难度与复杂度）、公司专属题目、NeetCode 150/Blind 75 等资源索引，以及按初级/中级/高级/AI 实验室路线组织的学习路径。2026 版补充各公司 AI 辅助面试环节的政策差异（允许/禁止/试点情况）。以纯文档清单形式提供，附带维护者的付费模拟面试与一对一辅导入口。
+策展型资源清单，收录来自 54 家公司（FAANG、AI 实验室、AI 创业公司）的编码、系统设计与 ML 面试题，含 2025-2026 题目更新。内容按公司分节列出题目、难度与考察类别，并附入门/进阶/高级/AI 实验室四条学习路线、AI 辅助面试环节的备考指南、LLM 论文速查表与 ML 面试准备资料，另提供付费模拟面试与导师服务的预约链接。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 44 家公司的 2025-2026 面试题与公司专属题目分类
-- 30 道 FAANG 必做题表格（含难度、时间/空间复杂度）
-- AI 实验室面试专项指南：从零实现 attention/tokenizer/采样、调试轮次准备
-- 记录 Meta/Google/OpenAI/Anthropic 等公司 AI 辅助面试环节政策
+- 54 家公司的面试题分类清单，按难度与类别组织
+- 四条分级学习路线（入门/进阶/高级/AI 实验室）
+- AI 辅助面试环节的格式说明与备考计划
+- 附 NeetCode 150、Blind 75 等外部题目集索引
 
 ## 适用场景
 
-- 准备 FAANG/MAANG 的算法与系统设计面试
-- 备考 OpenAI、Anthropic、DeepMind 等 AI 实验室的工程岗位
-- 按阶段路线规划 0-6 个月的刷题计划
-- 了解目标公司是否允许 AI 辅助及面试流程变化
+- 准备 FAANG 或 AI 公司的编码面试
+- 了解各家公司在 AI 辅助面试环节中的政策差异
+- 按分级路线系统练习数据结构与算法题
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  A curated collection of coding, system design, and ML interview questions from top tech companies. Continuously upd
-> L33: **AI & Machine Learning**
-> L93: ## FAANG Must Do Problems
+> L23: **Problem Collections**
+> L31: - AI Labs & AI Companies Interview Questions: DeepMind, xAI, Mistral, Perplexity, Scale AI, Cohere, Cursor, Waymo a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `53fd6aac9fdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d711bed4ea8` · [字段定义](../../DATASET.md)*

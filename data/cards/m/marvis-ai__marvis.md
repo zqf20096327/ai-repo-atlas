@@ -1,6 +1,6 @@
 # marvis-ai/marvis
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/marvis-ai/marvis) · [官网](https://getmarvis.com) · 组织维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/marvis-ai/marvis) · [官网](https://getmarvis.com) · 组织维护
 
 **桌面隐私优先 AI 助手：看屏幕、听会议、本地留存数据**
 

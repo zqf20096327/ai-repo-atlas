@@ -1,10 +1,10 @@
 # NVIDIA/cosmos
 
-⭐ 12,616 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
+⭐ 12,619 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
 
-**物理 AI 开发者的世界模型平台：生成、推理、仿真与策略**
+**面向 Physical AI 开发者的世界模型与数据平台**
 
-NVIDIA Cosmos 是一个面向物理 AI 的开放平台，包含 Cosmos 3 全模态世界模型家族（Reasoner 与 Generator 两个塔）、配套数据集与工具，面向机器人、自动驾驶、智能基础设施等行业的开发者。模型基于统一 Mixture-of-Transformers 架构，提供 64B/16B/4B 三档部署规格，支持视频生成、世界仿真、合成数据与策略学习。配套 Cosmos Framework（SFT/LoRA/RL/蒸馏训练）、Cosmos Curator（数据治理）与 Cosmos Evaluator（输出评估），通过 diffusers pipeline 与多种 serving 后端运行。需向 Hugging Face gated 仓库申请访问权限。
+NVIDIA Cosmos 是构建物理 AI 应用的开放平台，覆盖机器人、自动驾驶、智能基础设施、制造、医疗、农业等行业。当前模型族 Cosmos 3 为基于统一 Mixture-of-Transformers 架构的 omnimodal 世界模型，分 Reasoner（文本/视觉输入→文本）与 Generator（多模态输入→视觉/音频/动作）两类，提供 Super/Nano/Edge 三档规模。仓库提供 cookbook 形式的 agent 可运行配方、快速上手示例，以及配套的训练、数据整理与评估工具（Cosmos Framework/Curator/Evaluator）。需先申请 Guardrail 门控仓库访问权，首跑下载 16B checkpoint，扩散步骤计算量大。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ NVIDIA Cosmos 是一个面向物理 AI 的开放平台，包含 Cosmos 3 全模�
 
 ## 能力要点
 
-- Cosmos 3 全模态世界模型家族，Reasoner（理解/规划）与 Generator（生成/仿真）双塔
-- 三档基础模型：Super 64B、Nano 16B、Edge 4B，覆盖数据中心到 Jetson 边缘部署
-- 平台组件：Cosmos Framework 训练、Curator 数据治理、Evaluator 自动评估
-- 发布 FP8 静态检查点及驾驶仿真、机器人策略等后训练示例检查点
+- Cosmos 3 三个基础模型：Super 64B、Nano 16B、Edge 4B，按部署层级划分
+- Reasoner 与 Generator 双塔：世界理解/规划与模拟/预测/合成数据生成
+- 配套 Cosmos Framework（SFT/LoRA/RL/蒸馏）、Curator、Evaluator 平台组件
+- 默认开启 guardrail；发布 FP8 静态 checkpoint 与后训练示例 checkpoint
 
 ## 适用场景
 
-- 为机器人生成合成训练数据与闭环策略仿真
-- 自动驾驶多视角视频与 LiDAR 场景生成
-- 在后训练中让模型适配特定行业任务
-- 在边缘设备上运行实时机器人策略与视觉推理
+- 生成合成驾驶数据并构建自动驾驶仿真
+- 运行机器人策略的实时视觉推理与闭环仿真
+- 在自有数据上做 SFT/LoRA/蒸馏后训练
+- 通过 OpenAI 兼容 API 部署世界模型推理服务
 
 ## 场景标签
 
-`视频生成` `微调` `多模态` · 领域:内容生成
+`多模态` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L37: NVIDIA Cosmos is an open platform for building physical AI applications, supporting industry verticals such as robo
 > L39: **Cosmos 3**, the current model family, is a suite of omnimodal world models built on a unified Mixture-of-Transfor
-> L92: |Cosmos3-Super|64B|H200 / B200 / GB200|Highest quality; synthetic data generation; teacher for distillation|
+> L50: The recipes are supported by the Cosmos platform, including Cosmos Framework for training infra (SFT, LoRA, RL, dis
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `654149411c9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e3b54664438c` · [字段定义](../../DATASET.md)*

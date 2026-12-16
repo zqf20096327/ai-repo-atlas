@@ -1,10 +1,10 @@
 # xtekky/gpt4free
 
-⭐ 67,213 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
+⭐ 67,211 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 个人维护
 
-**为开发者聚合多个可用 LLM 提供方的客户端与 API 网关**
+**聚合多 provider 免费接入 LLM 的客户端与 API 服务**
 
-社区驱动的多提供方聚合项目：将多个可访问的 LLM 与媒体生成提供方适配为统一接口，提供 OpenAI 兼容的 REST API（FastAPI）、Python 同步/异步客户端、浏览器 JS 客户端、可选本地 Web GUI、CLI 以及 MCP server（提供网页搜索、抓取与图像生成工具）。支持 Docker 全量/精简镜像与 PyPI 安装，另含 Rust 重写的服务端/CLI 版本；部分提供方适配需要 Chrome/Chromium 浏览器自动化。GPL v3 许可。
+社区驱动的项目，聚合多个可访问的 provider，为 LLM 与媒体生成模型提供统一入口。包含 Python 同步/异步客户端库、可选本地 Web GUI、FastAPI 实现的 OpenAI 兼容 REST API、浏览器 JS 客户端，以及图像/音频/视频生成工具。另提供 MCP 服务器供 Claude Desktop 等 AI 助手调用 web 搜索、网页抓取与图像生成能力；服务器、CLI 与 GUI 后端有 Rust 重写版本。运行依赖 Python 3.10+，部分 provider 需 Chrome/Chromium 浏览器自动化。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 聚合多提供方适配器（LLM、媒体生成、本地推理后端）
-- 提供 OpenAI 兼容 REST API 与 Python/JS 客户端
-- 内置 MCP server，可接入 Claude Desktop 使用搜索/抓取/图像生成工具
-- 支持 Docker 全量与 slim 镜像（x86_64 与 arm64）
+- OpenAI 兼容 REST API（FastAPI）与 Python/JavaScript 客户端
+- MCP 服务器提供 web_search/web_scrape/image_generation 工具
+- Docker 完整版与 slim 镜像（x86_64/arm64），含沙箱桌面镜像
+- Rust 版本提供服务器、CLI 与 Tauri 桌面/Android 应用
 
 ## 适用场景
 
-- 用一个统一客户端调用多个 LLM 提供方
-- 本地启动 Web GUI 进行对话与图像生成
-- 通过 OpenAI 兼容 API 接入自有应用
-- 把网页搜索、抓取能力以 MCP 工具形式接入 AI 助手
+- 用统一客户端库调用多个 LLM provider
+- 本地部署 OpenAI 兼容 API 供应用接入
+- 为 Claude Desktop 挂载 web 搜索与图像生成 MCP 工具
+- 浏览器端 JS 客户端无需后端直接调用
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `模型网关` · 领域:Agent 开发
+`网页抓取` `图像生成` `视频生成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L23: GPT4Free (g4f) is a community-driven project that aggregates multiple accessible providers and interfaces to make w
 > L33: - FastAPI-based OpenAI-compatible API (Inference API).
+> L233: ### MCP Server
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `90743ad26d4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `543d872e9163` · [字段定义](../../DATASET.md)*

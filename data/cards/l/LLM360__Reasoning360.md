@@ -1,6 +1,6 @@
 # LLM360/Reasoning360
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/LLM360/Reasoning360) · [官网](https://guru-reasoning.github.io/) · 组织维护
+⭐ 154 · Python · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/LLM360/Reasoning360) · [官网](https://guru-reasoning.github.io/) · 组织维护
 
 **面向大推理模型开放研究的 RL 训练与评测工具库**
 

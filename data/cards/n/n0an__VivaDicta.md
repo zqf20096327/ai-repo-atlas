@@ -1,6 +1,6 @@
 # n0an/VivaDicta
 
-⭐ 145 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/n0an/VivaDicta) · [官网](https://vivadicta.com/ios) · 个人维护
+⭐ 146 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/n0an/VivaDicta) · [官网](https://vivadicta.com/ios) · 个人维护
 
 **iOS/watchOS 语音转写应用：全系统 AI 语音键盘与笔记 RAG 问答**
 

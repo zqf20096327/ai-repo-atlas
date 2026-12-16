@@ -1,6 +1,6 @@
 # neopen/story-shot-agent
 
-⭐ 259 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/neopen/story-shot-agent) · [官网](https://shot.helpenx.com/) · 个人维护 · 中文 README
+⭐ 259 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/neopen/story-shot-agent) · [官网](https://shot.helpenx.com/) · 个人维护 · 中文 README
 
 **剧本转分镜的 LLM 智能体：生成文生视频提示词**
 

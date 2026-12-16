@@ -1,6 +1,6 @@
 # Tanzania-AI-Community/twiga
 
-⭐ 55 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Tanzania-AI-Community/twiga) · [官网](https://ai.or.tz/) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Tanzania-AI-Community/twiga) · [官网](https://ai.or.tz/) · 组织维护
 
 **面向坦桑尼亚教师的 WhatsApp 生成式 AI 聊天机器人**
 

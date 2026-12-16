@@ -1,6 +1,6 @@
 # awesome-algorand/awesome-algorand
 
-⭐ 217 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
+⭐ 217 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
 
 **Algorand 区块链资源的策展清单（awesome list）**
 

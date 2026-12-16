@@ -1,6 +1,6 @@
 # sumup/sumup-ai
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/sumup/sumup-ai) · [官网](https://developer.sumup.com/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/sumup/sumup-ai) · [官网](https://developer.sumup.com/) · 组织维护
 
 **给 AI agent 接入 SumUp 支付 API 的插件与 MCP**
 

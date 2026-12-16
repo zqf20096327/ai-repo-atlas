@@ -1,6 +1,6 @@
 # BuFuuu/shiftgrid
 
-⭐ 48 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
 **面向渗透测试的 agent 编排引擎，带人工监督与留痕**
 

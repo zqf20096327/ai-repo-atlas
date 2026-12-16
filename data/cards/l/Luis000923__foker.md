@@ -1,6 +1,6 @@
 # Luis000923/foker
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
 
 **为 AI 编码代理提供项目地图、最小上下文与校验门的 MCP 基础设施**
 

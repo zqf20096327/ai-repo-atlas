@@ -1,6 +1,6 @@
 # huggingface/funes
 
-⭐ 834 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/funes) · 组织维护
+⭐ 836 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/funes) · 组织维护
 
 **AI 编码代理的持久化会话记忆库：索引并召回历史会话**
 

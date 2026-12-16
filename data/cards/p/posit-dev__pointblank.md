@@ -1,6 +1,6 @@
 # posit-dev/pointblank
 
-⭐ 566 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
+⭐ 586 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
 
 **Python 数据质量校验库：定义校验计划并生成可分享报告**
 

@@ -1,6 +1,6 @@
 # alvintnw/news-intelligence-digest
 
-⭐ 12 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/alvintnw/news-intelligence-digest) · 个人维护
+⭐ 13 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/alvintnw/news-intelligence-digest) · 个人维护
 
 **n8n 新闻聚合工作流：去重聚类+主题评分+每日 Telegram 摘要**
 

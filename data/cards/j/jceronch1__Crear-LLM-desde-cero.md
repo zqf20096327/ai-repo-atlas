@@ -1,6 +1,6 @@
 # jceronch1/Crear-LLM-desde-cero
 
-⭐ 8 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jceronch1/Crear-LLM-desde-cero) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jceronch1/Crear-LLM-desde-cero) · 个人维护
 
 **西语教学项目：从零构建并训练自己的 LLM（含 13 课课程）**
 

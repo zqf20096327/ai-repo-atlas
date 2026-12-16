@@ -1,6 +1,6 @@
 # johnlaff/incident-sense
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/johnlaff/incident-sense) · [官网](https://incident-sense.joaoaraxaiba.workers.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/johnlaff/incident-sense) · [官网](https://incident-sense.joaoaraxaiba.workers.dev) · 个人维护
 
 **IT 运维 AI 副驾演示：变更打分、带引用的 RAG 工单建议与重复故障聚类**
 

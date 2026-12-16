@@ -1,6 +1,6 @@
 # ilyautov/llm-manual-lab
 
-⭐ 15 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ilyautov/llm-manual-lab) · 个人维护
+⭐ 16 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ilyautov/llm-manual-lab) · 个人维护
 
 **俄语免费 LLM 理论教材，附 TypeScript 可复现实验室**
 

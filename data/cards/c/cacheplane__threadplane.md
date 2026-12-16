@@ -1,6 +1,6 @@
 # cacheplane/threadplane
 
-⭐ 165 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
+⭐ 165 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
 
 **给 Angular 开发者构建 agent 聊天界面的开源线程层**
 

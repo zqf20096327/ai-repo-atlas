@@ -1,6 +1,6 @@
 # wang5766171/jishu-hub
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wang5766171/jishu-hub) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wang5766171/jishu-hub) · 个人维护 · 中文 README
 
 **桌面端多 Agent 协作平台：统一管理 CLI 型 AI 编码代理**
 

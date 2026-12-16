@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,332 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,364 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**开源 AI 笔记与知识库应用，支持全端同步与 MCP 代理接入**
+**开源 AI 笔记与知识库应用，支持全平台同步与 MCP**
 
-EdgeEver 是一个开源笔记与知识库工作区，保留三栏工作流（目录树·笔记列表·编辑器），支持富文本/Markdown 双模式编辑、无限层级目录、表格/白板/思维导图/Mermaid 图/海报等多模态笔记，以及网页剪藏（20+ 平台解析）、Notion 与飞书双向同步、IMAP 邮件收集、多格式一键迁移、静态站点发布与插件市场。可在 Cloudflare 免费额度内 Serverless 部署或以 Docker 自托管；提供 macOS/Windows/Linux/Android/iOS 客户端。AI 部分包括侧边栏助手（BYOK）、AI 生成表格/思维导图/信息图、音视频转录，以及内置 Remote MCP 与桌面 ACP 供外部代理读写笔记。
+EdgeEver 是一个开源笔记与知识库工作区，保留三栏工作流（目录树·笔记列表·编辑器），提供富文本/Markdown 双模式编辑、白板、思维导图、Mermaid 图表、海报等笔记类型，以及网页剪藏、20+ 平台结构化解析、Notion/飞书连接器、Evernote/Obsidian 等一键迁移。AI 方面提供侧边栏助手（BYOK）、对话生成表格/思维导图/信息图、音视频转录，并内置 Remote MCP 与桌面 ACP 协议供外部 Agent 读写笔记。可部署在 Cloudflare 免费额度或以 Docker 自托管，提供 macOS/Windows/Linux/Android/iOS 客户端与浏览器剪藏扩展。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ EdgeEver 是一个开源笔记与知识库工作区，保留三栏工作流（�
 
 ## 能力要点
 
-- 内置 Remote MCP 与桌面 ACP，外部 AI 代理可按白名单权限读写笔记
-- 侧边栏 AI 助手兼容 OpenAI/Anthropic/Gemini 及自定义端点（BYOK）
-- Cloudflare 免费额度 Serverless 部署或 Docker 自托管，多端即时同步
-- 网页剪藏支持 20+ 平台结构化解析，支持 Evernote/Obsidian/Notion 等一键迁移
+- 内置 Remote MCP 与桌面 ACP，供外部 AI Agent 读写笔记（白名单权限控制）
+- BYOK 侧边栏助手，兼容 OpenAI、Anthropic、Gemini 与自定义端点
+- 20+ 平台的结构化网页剪藏解析（小红书/X/知乎/Reddit/飞书/B站等）
+- Cloudflare 免费额度可运行，或 Docker 自托管；全平台客户端
 
 ## 适用场景
 
-- 搭建自托管的个人知识库并多设备同步笔记
-- 把网页文章、社交平台内容剪藏进自己的笔记库
-- 让跨设备 AI 代理通过 MCP 直接读写我的笔记
-- 从 Evernote/Obsidian/Notion 迁移现有笔记与附件
+- 从 Evernote/Obsidian/Notion/Joplin 一键迁移笔记与附件
+- 把网页文章、社交平台内容剪藏进自托管知识库
+- 让跨设备 AI Agent 通过 MCP 直接读写笔记
+- 发布笔记本为独立静态知识库站点
 
 ## 场景标签
 
-`知识库管理` `AI 助手` `网页抓取` · 领域:效率与自动化
+`知识库管理` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3:  AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, whiteboar
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
 > L83: |**AI & Agent Collaboration**|• **Companion AI Assistant & BYOK**: Sidebar AI for summaries, proofreading, translat
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c6e035c0d9d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7cafacf3bd47` · [字段定义](../../DATASET.md)*

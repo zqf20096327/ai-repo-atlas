@@ -1,6 +1,6 @@
 # stanGSA/ZhiMing
 
-⭐ 111 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
+⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
 
 **给对命理与 AI 感兴趣的用户：事实可核验的多智能体命理咨询应用与 MCP Server**
 

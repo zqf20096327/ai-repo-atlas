@@ -1,6 +1,6 @@
 # delvendahl/miniML
 
-⭐ 31 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/delvendahl/miniML) · [官网](https://delvendahl.github.io/miniML/) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/delvendahl/miniML) · [官网](https://delvendahl.github.io/miniML/) · 组织维护
 
 **神经科学家：深度学习检测突触事件的一维时序工具**
 

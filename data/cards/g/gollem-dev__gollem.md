@@ -1,6 +1,6 @@
 # gollem-dev/gollem
 
-⭐ 203 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/gollem-dev/gollem) · 组织维护
+⭐ 203 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gollem-dev/gollem) · 组织维护
 
 **Go 开发者的 LLM Agent 应用框架，内置工具与 MCP**
 

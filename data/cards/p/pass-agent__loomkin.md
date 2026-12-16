@@ -1,6 +1,6 @@
 # pass-agent/loomkin
 
-⭐ 183 · Elixir · MIT · 推送 2026-05-17 · [GitHub](https://github.com/pass-agent/loomkin) · 个人维护
+⭐ 182 · Elixir · MIT · 推送 2026-05-17 · [GitHub](https://github.com/pass-agent/loomkin) · 个人维护
 
 **Elixir/OTP 多智能体团队平台，含实时任务控制台 UI**
 

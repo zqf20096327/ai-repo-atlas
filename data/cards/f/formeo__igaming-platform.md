@@ -1,6 +1,6 @@
 # formeo/igaming-platform
 
-⭐ 14 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/formeo/igaming-platform) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/formeo/igaming-platform) · 个人维护
 
 **面向在线博彩/投注的微服务平台：钱包、奖金与反欺诈**
 

@@ -1,10 +1,10 @@
 # Blizaine/Maestro
 
-⭐ 1,130 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Blizaine/Maestro) · [官网](https://pinokio.computer) · 个人维护
+⭐ 1,136 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Blizaine/Maestro) · [官网](https://pinokio.computer) · 个人维护
 
-**面向创作者的本地 AI 视频/图像/音乐生成工作室**
+**本地运行的 AI 视频/图像/音乐创作工作室，面向创作者**
 
-在本地 PC 上运行的 AI 创意工作室，包含三个部分：Studio 用于文生视频、图像与音频（音乐、语音、克隆声音、音效），Director 从歌曲或故事生成镜头计划并完成短片/音乐视频制作（Auto/Manual 两种模式），Editor 提供非破坏性多轨时间线剪辑并可回送 AI 生成。内置 LLM 辅助提示词与制作规划，本地模型首次使用时下载；外部服务与远程访问可选。基于 WanGP 管线，通过 Pinokio 安装，更新由启动器完成。
+基于 WanGP 流水线的本地 AI 创作套件，包含三个模块：Studio 支持文本/参考驱动的视频、图像、音乐、语音与音效生成；Director 从一首歌或故事生成镜头计划、角色参考与关键帧，自动或逐阶段完成音乐短片制作；Editor 提供非破坏性多轨时间线剪辑与导出。内置 MCP 服务供外部 agent 提交任务，支持可选接入 ComfyUI、CivitAI LoRA 管理、GPU/VRAM 自动调优。安装依赖 Pinokio 启动器，需 Windows 或 Linux 加 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Director 模式从单个提示词生成镜头计划、角色参考与关键帧并合成成片
-- Studio 支持 MiniMax H3、LTX、Flux、Qwen、MOSS、Fish Audio 等本地模型
-- Auto-Tune 根据 GPU/VRAM/RAM 自动选择起始设置，支持量化与内存卸载
-- 内置 MCP 服务，供外部 AI agent 提交任务与管理项目；可选接入 ComfyUI 服务器
+- Studio/Editor/Director 三模块覆盖生成、规划、剪辑全流程
+- 内置 MCP 服务，允许外部 agent 发现能力并提交 Studio/Director 任务
+- Auto-Tune 按 GPU、VRAM、RAM 自动匹配生成设置
+- 可选接入已有 ComfyUI 服务器与模型目录
 
 ## 适用场景
 
-- 在本地 PC 上从文本生成视频、图像和音乐
-- 把一首歌或故事自动规划成音乐视频或短片
-- 在时间线编辑器中剪辑 AI 生成的素材并导出
-- 让外部 AI agent 通过 MCP 调用生成与项目管理功能
+- 本地生成音乐短片并逐镜头修改重渲
+- 用参考图/参考音频保持角色形象一致地批量出片
+- 在时间线上完成剪辑、调色导出并将片段回送 AI 重生成
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: A one-click local AI **creative studio, director, and video editor** for creators. Maestro combines a modern interfa
-> L11: Create with **Studio**, plan a production with **Director**, and finish it in the **Editor**. Local models run on y
-> L16: - **Studio — video, images and audio.** Generate from text or references; animate, extend, blend and edit video; cr
+> L13: Create with **Studio**, plan a production with **Director**, and finish it in the **Editor**. Local models run on y
+> L24: - **Built-in AI writing.** Local language and vision models help develop prompts and plan productions, with models 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6834005682f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8601b80e5805` · [字段定义](../../DATASET.md)*

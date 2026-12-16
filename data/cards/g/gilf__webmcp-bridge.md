@@ -1,6 +1,6 @@
 # gilf/webmcp-bridge
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gilf/webmcp-bridge) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gilf/webmcp-bridge) · 个人维护
 
 **让 Web 应用安全向 AI agent 暴露 WebMCP 工具的库**
 

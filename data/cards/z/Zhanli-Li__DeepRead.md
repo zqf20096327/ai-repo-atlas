@@ -1,6 +1,6 @@
 # Zhanli-Li/DeepRead
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/Zhanli-Li/DeepRead) · [官网](https://arxiv.org/abs/2602.05014) · 个人维护 · 中文 README
+⭐ 66 · Python · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/Zhanli-Li/DeepRead) · [官网](https://arxiv.org/abs/2602.05014) · 个人维护 · 中文 README
 
 **文档结构感知的 RAG 代理：解析 PDF/Markdown 并回答问题**
 

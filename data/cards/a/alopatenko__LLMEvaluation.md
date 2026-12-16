@@ -1,6 +1,6 @@
 # alopatenko/LLMEvaluation
 
-⭐ 211 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/alopatenko/LLMEvaluation) · [官网](https://alopatenko.github.io/LLMEvaluation/) · 个人维护
+⭐ 211 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/alopatenko/LLMEvaluation) · [官网](https://alopatenko.github.io/LLMEvaluation/) · 个人维护
 
 **面向学术与工业界的 LLM 评估方法汇编清单**
 

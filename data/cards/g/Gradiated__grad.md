@@ -1,10 +1,10 @@
 # Gradiated/grad
 
-⭐ 829 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,128 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**给开发者的开源后训练栈：训练、评估并部署任务专用小模型**
+**开发者的后训练工具链：把生产数据训练成专用小模型**
 
-grad 将生产环境的 trace 数据转化为小型任务专用模型（100M-27B 参数）：提供 CLI 管理训练任务，预置 Router/Decision/SFT/DPO/GRPO 等 8 种 recipe，覆盖 LoRA 微调、蒸馏、嵌入调优与 RL（GRPO/DAPO/GKD 等），并有 Trainer API 支持自定义训练循环。数据可从 Hugging Face、Langfuse、Braintrust、PostHog 等导入。本地可用 grad local up 运行，亦可自托管于 Kubernetes（依赖 Postgres/S3/Redis），或使用其云服务。提供 Python/TypeScript/Go/Rust 四种 SDK，CLI 支持 --json 输出，README 称其设计面向 agent 友好。
+grad 是一个开源后训练（post-training）工具链，围绕小参数量（100M-27B）任务专用模型的训练、评估与部署展开：提供 CLI 管理训练任务，内置 Router、DecisionModel、SFT、DPO、GRPO 等配方（recipes），可从 jsonl/parquet、Hugging Face 或 Langfuse/LangSmith/Braintrust/PostHog 等轨迹源导入数据。支持本地训练（CPU/MPS/CUDA/ROCm 设备选择）、Kubernetes 自托管或使用托管云；导出 LoRA 适配器、合并权重或 Ollama 格式。当前处于 beta，API 与配方可能变动。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@ grad 将生产环境的 trace 数据转化为小型任务专用模型（100M-27B
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 8 种预置 recipe：路由、决策模型、SFT、DPO、GRPO、蒸馏、嵌入等
-- Trainer API 实现训练循环与云端 GPU 权重更新分离
-- 四种语言 SDK（Python/TypeScript/Go/Rust）与 agent 友好的 CLI
-- 本地栈内置 CPU 测试模型，可无 GPU 跑通全流程
+- CLI 管理训练任务，8 种预定义配方（Router/SFT/DPO/GRPO 等）
+- Trainer API 支持自定义训练循环，GRPO/DAPO/GKD 等方法已实现
+- 本地运行可选 cpu/mps/cuda/rocm 设备，支持 --qlora 4-bit 训练与断点恢复
+- 多语言 SDK（Python/TypeScript/Go/Rust）与自托管（Postgres+S3）
 
 ## 适用场景
 
-- 把生产 trace 数据微调成小模型用于模型路由或安全分类
-- 在 CI 中用 SDK 自动化训练与回归评估
-- 自托管训练栈，数据与模型权重保留在自己基础设施内
-- 下载 LoRA 权重用自己的 GPU 通过 vLLM/SGLang 部署
+- 把生产环境的 LLM 调用轨迹训练成路由或决策小模型
+- 对自有数据做 LoRA 微调并在自己的 GPU 上用 vLLM 部署
+- 在 CI 中用 SDK 自动化训练流水线
+- 在本地队列与仪表盘中管理训练、评估和产物下载
 
 ## 场景标签
 
-`微调` `强化学习` `模型评测` · 领域:评测与运维
+`微调` `强化学习` `MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L25: `grad` is an open-source post-training stack for building task-specific models.
-> L29: `grad` makes training and deploying these models easy. It does that by providing a CLI to manage training jobs, and
-> L31: You can run it locally (`grad local up`), self-host on Kubernetes, or use Gradiated. You keep your data and own you
+> L23: `grad` is an open-source post-training stack for building task-specific models.
+> L27: `grad` makes training and deploying these models easy. It does that by providing a CLI to manage training jobs, and
+> L29: You can run it locally (`grad local`), self-host on Kubernetes, or use Gradiated. You keep your data and own your m
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `3c073cbbea44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0ffb62b60b1e` · [字段定义](../../DATASET.md)*

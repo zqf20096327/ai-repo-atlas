@@ -1,6 +1,6 @@
 # EduNovaTeam/AceLearn
 
-⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/EduNovaTeam/AceLearn) · 组织维护 · 中文 README
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/EduNovaTeam/AceLearn) · 组织维护 · 中文 README
 
 **本机课件速读桌面应用：逐页 AI 讲解与页面问答**
 

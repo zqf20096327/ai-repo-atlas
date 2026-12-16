@@ -1,6 +1,6 @@
 # wjg0328/ai-knowledge-assistant
 
-⭐ 3 · Python · 推送 2026-10-31 · [GitHub](https://github.com/wjg0328/ai-knowledge-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Python+Streamlit 的个人知识库 RAG 问答教学项目**
 

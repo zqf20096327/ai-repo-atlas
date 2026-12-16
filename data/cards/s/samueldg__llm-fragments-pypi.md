@@ -1,6 +1,6 @@
 # samueldg/llm-fragments-pypi
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/samueldg/llm-fragments-pypi) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/samueldg/llm-fragments-pypi) · 个人维护
 
 **LLM 插件：将 PyPI 包元数据加载为提示片段**
 

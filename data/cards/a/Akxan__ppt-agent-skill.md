@@ -1,6 +1,6 @@
 # Akxan/ppt-agent-skill
 
-⭐ 262 · HTML · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Akxan/ppt-agent-skill) · [官网](https://akxan.github.io/ppt-agent-skill/) · 个人维护 · 中文 README
+⭐ 263 · HTML · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Akxan/ppt-agent-skill) · [官网](https://akxan.github.io/ppt-agent-skill/) · 个人维护 · 中文 README
 
 **把一句话变成设计级 PPT 的 Claude Code Skill**
 

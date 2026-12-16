@@ -1,6 +1,6 @@
 # digital-lake-ai/modelcanon
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/digital-lake-ai/modelcanon) · [官网](https://github.com/digital-lake-ai/modelcanon#readme) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/digital-lake-ai/modelcanon) · [官网](https://github.com/digital-lake-ai/modelcanon#readme) · 组织维护
 
 **给编码 agent 提供模型生命周期/弃用追踪的 MCP 服务器**
 

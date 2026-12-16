@@ -1,6 +1,6 @@
 # iflytek/astron-agent
 
-⭐ 8,953 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/iflytek/astron-agent) · [官网](http://astron.ai/) · 组织维护 · 中文 README
+⭐ 8,956 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/iflytek/astron-agent) · [官网](http://astron.ai/) · 组织维护 · 中文 README
 
 **企业级 Agentic 工作流开发平台：编排智能体应用与模型接入**
 

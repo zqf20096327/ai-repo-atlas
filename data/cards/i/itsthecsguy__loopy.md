@@ -1,6 +1,6 @@
 # itsthecsguy/loopy
 
-⭐ 24 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
+⭐ 38 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
 **自托管 LLM 推理引擎：本地运行 GGUF 并提供 OpenAI/Anthropic 兼容 API**
 

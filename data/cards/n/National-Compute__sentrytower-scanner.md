@@ -1,6 +1,6 @@
 # National-Compute/sentrytower-scanner
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/National-Compute/sentrytower-scanner) · [官网](https://sentrytower.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI agent 集群扫描代码仓库并报告漏洞的 CLI**
 
@@ -11,7 +11,7 @@ SentryTower 是漏洞管理平台 SentryTower 的开源命令行扫描器部分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

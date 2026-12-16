@@ -1,6 +1,6 @@
 # tudor-22/PrismMLX
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tudor-22/PrismMLX) · 个人维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tudor-22/PrismMLX) · 个人维护 · 中文 README
 
 **面向 Apple silicon 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
 

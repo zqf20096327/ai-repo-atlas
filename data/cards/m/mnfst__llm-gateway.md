@@ -1,10 +1,10 @@
 # mnfst/llm-gateway
 
-⭐ 7,705 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
+⭐ 7,706 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
 
-**为 AI 应用与 agent 提供统一 OpenAI 兼容端点的开源 LLM 网关**
+**自托管 LLM 网关：统一 OpenAI 兼容端点接入多提供商与本地模型**
 
-自托管的 LLM 网关：把 API key、订阅账户与本地模型接入同一个 OpenAI 兼容端点，按请求路由到对应模型。提供自定义路由（API key/订阅/本地模型/自定义 provider）、成功与错误的完整请求日志、费用追踪与限额通知、查询失败时的模型 fallback。通过 Docker 镜像分发，支持 Railway/Render/AWS/GCP 等多种一键部署路径；另有 $19/月的云版本。旧 npm 自托管路径已不再支持。
+面向 AI agent 与应用的开源 LLM 网关：将 API key、订阅与本地模型接入单一 OpenAI 兼容端点，按请求路由到对应模型。功能包括自定义路由（API key/订阅/本地模型/自定义 provider）、成功与错误的完整请求日志、成本追踪与限额通知、失败时的模型回退。通过 Docker 镜像自托管（免费）或使用 Manifest Cloud（$19/月），提供 Railway/Render/AWS/GCP 等一键部署模板，部署路径均需持久化请求录制存储；旧的 npm 自托管路径已不再支持。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 700+ 模型、35 个内置 provider 连接，统一 OpenAI 兼容端点
-- 18 种订阅复用流程与 BYOK API key 接入
-- 请求级费用追踪、限额通知与失败 fallback 路由
-- 完整请求体日志（含错误消息）与可持久化录制存储
+- 35 个内置 provider 连接接入 700+ 模型，外加自定义 OpenAI/Anthropic 兼容端点
+- "model": "auto" 自动路由，支持 API key、18 种订阅流程与本地模型
+- 逐请求成本追踪、通知与限额设置
+- 查询失败时跨模型回退（fallback）
 
 ## 适用场景
 
-- 为多个 AI 应用统一管理各家模型 API key 并路由请求
-- 追踪和限制团队的 LLM 调用开销
-- 在模型请求失败时自动切换备用模型
-- 把 ChatGPT/Claude 等订阅与本地模型接入同一端点
+- 为 AI agent/应用提供统一网关，避免绑定单一模型提供商
+- 统计并控制团队在不同模型上的 API 花费
+- 在请求失败时自动回退到其他模型保证可用性
+- 把 Ollama/LM Studio 等本地模型与云端模型统一到一个端点
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L30: Manifest LLM Gateway is an open-source LLM gateway for AI agents and apps. Connect your API keys, subscriptions, an
-> L32: - 🔀 Custom Routing: API keys, Subscriptions, Local models, Custom providers
 > L71: Manifest connects to **700+ models through 35 built-in provider connections** plus any custom OpenAI/Anthropic-comp
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bcac2ed5153a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0e2caafb384c` · [字段定义](../../DATASET.md)*

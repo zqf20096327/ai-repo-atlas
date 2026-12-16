@@ -1,6 +1,6 @@
 # DevSkillsIT/Skills-MCP-Sankhya-Ajuda
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-05-28 · [GitHub](https://github.com/DevSkillsIT/Skills-MCP-Sankhya-Ajuda) · [官网](https://www.skillsit.com.br) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-05-28 · [GitHub](https://github.com/DevSkillsIT/Skills-MCP-Sankhya-Ajuda) · [官网](https://www.skillsit.com.br) · 组织维护 · 中文 README
 
 **将 Sankhya ERP 帮助中心与社区问答库变为 MCP 可检索资源的检索服务**
 

@@ -1,6 +1,6 @@
 # RizwanMunawar/yolov7-object-tracking
 
-⭐ 653 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/RizwanMunawar/yolov7-object-tracking) · [官网](https://rizwanai.com) · 个人维护
+⭐ 654 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/RizwanMunawar/yolov7-object-tracking) · [官网](https://rizwanai.com) · 个人维护
 
 **基于 YOLOv7 与 SORT 的目标检测与跟踪脚本工具**
 

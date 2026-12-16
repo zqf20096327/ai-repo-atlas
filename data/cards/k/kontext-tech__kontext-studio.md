@@ -1,6 +1,6 @@
 # kontext-tech/kontext-studio
 
-⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kontext-tech/kontext-studio) · [官网](https://kontext.tech) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kontext-tech/kontext-studio) · [官网](https://kontext.tech) · 组织维护
 
 **本地优先的对话式数据分析工作台：多 agent 查询数据并给出可复现答案**
 

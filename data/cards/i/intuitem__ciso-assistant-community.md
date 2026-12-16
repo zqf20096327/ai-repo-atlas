@@ -1,6 +1,6 @@
 # intuitem/ciso-assistant-community
 
-⭐ 4,763 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护 · 中文 README
+⭐ 4,765 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护 · 中文 README
 
 **面向安全与合规团队的 GRC 一站式管理平台**
 

@@ -1,6 +1,6 @@
 # ahmdd4vd/MotionCraft
 
-⭐ 33 · JavaScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ahmdd4vd/MotionCraft) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ahmdd4vd/MotionCraft) · 个人维护
 
 **让 AI agent 用 Remotion 生成动效解说视频的 Agent Skill**
 

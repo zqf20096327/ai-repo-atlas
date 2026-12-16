@@ -1,10 +1,10 @@
 # stefan-jansen/machine-learning-for-trading
 
-⭐ 22,389 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
+⭐ 22,404 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
 
-**《Machine Learning for Trading》第3版配套代码：27章教程与9个案例研究**
+**交易机器学习书籍配套代码库（27章9案例研究）**
 
-Stefan Jansen 所著《Machine Learning for Trading》第3版的配套代码仓库，按章节组织为 27 章，围绕一条从数据基础设施、策略研究到部署监控的端到端工作流展开，包含九个贯穿全书的案例研究（ETF、加密永续、日内股票、期权、外汇、期货等）。模型工具箱覆盖梯度提升、深度时序架构、生成式 AI（SEC 文件 RAG、Graph RAG、多智能体研究系统）、因果机器学习与强化学习；数据层使用 Polars，每章提供可复现 Docker 环境。面向读者学习将研究想法转化为可运行策略的过程。
+Stefan Jansen《Machine Learning for Trading》第三版的配套代码仓库，含 27 章与九个案例研究，围绕端到端 ML4T 工作流组织：数据基础设施、特征工程、模型开发、回测到实盘部署与监控。数据层使用 Polars，各章以可复现 Docker 环境交付；覆盖梯度提升、深度时序模型、生成式 AI（Graph RAG、多智能体研究系统）、因果机器学习与强化学习执行等内容。读者需要购买书籍或参加配套课程以获取完整讲解。
 
 ## 筛选速览
 
@@ -25,26 +25,27 @@ Stefan Jansen 所著《Machine Learning for Trading》第3版的配套代码仓�
 
 ## 能力要点
 
-- 27 章代码与九个贯穿全书端到端管线的案例研究
-- 每章提供可复现 Docker 环境，数据层使用 Polars
-- 覆盖 RAG、知识图谱、多智能体等生成式 AI 内容
-- 方法学主题含 walk-forward 交叉验证与 Deflated Sharpe Ratio
+- 27 章、9 个跨资产类别的案例研究（ETF/加密/期权/FX/期货等）
+- 每章提供可复现 Docker 环境，数据层迁移到 Polars
+- 覆盖生成式 AI（SEC 文件 RAG、Graph RAG、多智能体系统）与因果 ML
+- walk-forward 交叉验证与多重检验控制的方法论设计
 
 ## 适用场景
 
-- 跟随书籍章节学习机器学习交易策略的研发流程
-- 参考九个案例研究在不同资产类别上复现策略管线
-- 了解回测过拟合控制与部署监控的工程实践
+- 按照书籍章节复现交易策略研究到部署的完整流程
+- 在统一管线上学习不同资产类别的 ML 策略构建
+- 参考其 Docker 环境搭建可复现的金融 ML 研究工作区
 
 ## 场景标签
 
-`教程课程` `金融量化` `强化学习` · 领域:学习与行业
+`金融量化` `教程课程` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L7: The code for *Machine Learning for Trading, 3rd Edition* by
 > L8: Stefan Jansen: 27 chapters and nine case studies, rebuilt
 > L36: ## Contents
-> L78: The structural centerpiece of the third edition is **nine case studies** that run the length of the
+> L132: One directory per chapter, each opening with a guide that maps the chapter's sections onto the
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `97e1c1d3400c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bbeca7c575e3` · [字段定义](../../DATASET.md)*

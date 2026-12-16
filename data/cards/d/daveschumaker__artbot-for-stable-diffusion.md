@@ -1,6 +1,6 @@
 # daveschumaker/artbot-for-stable-diffusion
 
-⭐ 187 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/daveschumaker/artbot-for-stable-diffusion) · [官网](https://tinybots.net/artbot) · 个人维护
+⭐ 187 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/daveschumaker/artbot-for-stable-diffusion) · [官网](https://tinybots.net/artbot) · 个人维护
 
 **与 AI Horde 分布式集群交互的 Stable Diffusion 网页前端**
 

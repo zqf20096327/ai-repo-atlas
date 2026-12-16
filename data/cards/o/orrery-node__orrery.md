@@ -1,6 +1,6 @@
 # orrery-node/orrery
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/orrery-node/orrery) · [官网](https://orrerynode.com) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/orrery-node/orrery) · [官网](https://orrerynode.com) · 组织维护
 
 **P2P AI 推理路由器：直连节点用 Solana 按答案付款，零抽成**
 

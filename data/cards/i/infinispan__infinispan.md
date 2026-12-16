@@ -1,6 +1,6 @@
 # infinispan/infinispan
 
-⭐ 1,367 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/infinispan/infinispan) · [官网](https://infinispan.org) · 组织维护
+⭐ 1,368 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/infinispan/infinispan) · [官网](https://infinispan.org) · 组织维护
 
 **面向开发者的内存分布式数据网格与键值存储**
 

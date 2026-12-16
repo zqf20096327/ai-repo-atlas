@@ -1,6 +1,6 @@
 # segments-ai/segments-ai
 
-⭐ 29 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/segments-ai/segments-ai) · [官网](http://segments.ai) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/segments-ai/segments-ai) · [官网](http://segments.ai) · 组织维护
 
 **计算机视觉训练数据平台 Segments.ai 的 Python SDK**
 

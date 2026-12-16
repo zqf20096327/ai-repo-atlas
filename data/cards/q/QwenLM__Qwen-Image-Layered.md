@@ -1,10 +1,10 @@
 # QwenLM/Qwen-Image-Layered
 
-⭐ 2,239 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-Layered) · 组织维护 · 中文 README
+⭐ 2,241 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-Layered) · 组织维护 · 中文 README
 
-**将图像分解为多个 RGBA 图层的生成模型，实现图层级编辑**
+**将图像分解为多个可独立编辑 RGBA 图层的生成模型**
 
-Qwen 团队发布的图像图层分解模型：输入一张图像，输出多个可独立操作的 RGBA 图层，将语义或结构组件物理隔离到不同图层，支持缩放、移动、重新着色、删除对象等操作且不影响其他内容；支持可变层数分解与递归分解。基于 transformers（>=4.51.3）与 diffusers 的 QwenImageLayeredPipeline 运行，提供 Gradio 网页界面（app.py）分解图像并导出 pptx/zip/psd 图层；图层编辑依赖 Qwen-Image-Edit。已发布权重（HuggingFace/ModelScope），Apache 2.0 许可。限制：提示词描述整图而非单层语义；文生多层 RGBA 能力有限。
+Qwen-Image-Layered 是一个图像分解模型：输入单张图像，输出多个 RGBA 图层，每个图层可独立调整大小、移动、重着色而不影响其他内容，且支持可变层数与递归分解。提供 diffusers pipeline 推理、Gradio 网页界面（导出 pptx/zip/psd）、以及配合 Qwen-Image-Edit 编辑图层后重新合并的工具脚本。权重针对图生多 RGBA 分解任务微调，文本提示仅用于描述整图内容，文生多 RGBA 能力有限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Qwen 团队发布的图像图层分解模型：输入一张图像，输出多个
 
 ## 能力要点
 
-- 图像分解为多个 RGBA 图层，各层可独立编辑且互不影响
-- 支持可变层数（如 3 或 8 层）与递归分解
-- Gradio 界面可导出 pptx、zip、psd 图层文件
-- vLLM-Omni 已支持该模型
+- 图像分解为多个 RGBA 图层，各层可独立编辑
+- 支持可变层数分解与递归分解
+- Gradio 界面导出 pptx/zip/psd 分层文件
+- diffusers 提供 QwenImageLayeredPipeline
 
 ## 适用场景
 
-- 把照片拆成图层后在 Photoshop/PPT 中独立编辑
-- 删除、缩放、移动图中对象而不破坏其余内容
-- 替换指定图层内容（配合 Qwen-Image-Edit）
+- 把图片拆成图层后移动、缩放、删除物体
+- 重着色或替换图中某一元素而不影响其余内容
+- 导出 PSD/PPTX 分层文件在编辑软件中继续加工
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Qwen 团队发布的图像图层分解模型：输入一张图像，输出多个
 ## 证据(README 行号)
 
 > L4: We are excited to introduce **Qwen-Image-Layered**, a model capable of decomposing an image into multiple RGBA layer
-> L30: from diffusers import QwenImageLayeredPipeline
+> L32: from diffusers import QwenImageLayeredPipeline
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `b5102e8ddb24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `be0a078527d3` · [字段定义](../../DATASET.md)*

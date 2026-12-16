@@ -1,6 +1,6 @@
 # parratt-labs/foldback
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/parratt-labs/foldback) · [官网](https://www.npmjs.com/package/foldback) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/parratt-labs/foldback) · [官网](https://www.npmjs.com/package/foldback) · 个人维护
 
 **无模型调用的 AI 聊天压缩库，供 agent 管理上下文窗口**
 

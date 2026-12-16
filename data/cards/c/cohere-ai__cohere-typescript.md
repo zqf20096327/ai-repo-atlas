@@ -1,6 +1,6 @@
 # cohere-ai/cohere-typescript
 
-⭐ 171 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/cohere-ai/cohere-typescript) · [官网](https://docs.cohere.ai) · 组织维护
+⭐ 171 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cohere-ai/cohere-typescript) · [官网](https://docs.cohere.ai) · 组织维护
 
 **Cohere 官方 TypeScript SDK：在 Node.js 中调用 Cohere 模型**
 

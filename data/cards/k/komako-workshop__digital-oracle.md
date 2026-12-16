@@ -1,6 +1,6 @@
 # komako-workshop/digital-oracle
 
-⭐ 1,020 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护
+⭐ 1,033 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 个人维护
 
 **给 AI agent 用的预测市场与宏观金融数据技能包**
 

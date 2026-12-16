@@ -1,6 +1,6 @@
 # jschm42/taleweaver
 
-⭐ 31 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
 
 **自托管的生成式 AI 角色扮演文字冒险引擎工作室**
 

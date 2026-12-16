@@ -1,6 +1,6 @@
 # born-ml/born
 
-⭐ 144 · Go · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/born-ml/born) · [官网](https://pkg.go.dev/github.com/born-ml/born) · 组织维护
+⭐ 144 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/born-ml/born) · [官网](https://pkg.go.dev/github.com/born-ml/born) · 组织维护
 
 **纯 Go 深度学习框架：单二进制训练与部署模型**
 

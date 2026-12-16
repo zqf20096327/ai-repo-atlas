@@ -1,6 +1,6 @@
 # KITEG21/jobpilot
 
-⭐ 13 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/KITEG21/jobpilot) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/KITEG21/jobpilot) · 个人维护 · 中文 README
 
 **自托管求职驾驶舱：抓取职位、AI 评分并生成定制简历求职信**
 

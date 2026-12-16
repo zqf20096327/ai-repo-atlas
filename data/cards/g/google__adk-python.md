@@ -1,10 +1,10 @@
 # google/adk-python
 
-⭐ 22,665 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/adk-python) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 22,681 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/adk-python) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
-**面向开发者的构建、评估与部署 AI Agent 的 Python 框架**
+**面向开发者的 Python 代码优先 AI Agent 构建与部署框架**
 
-Agent Development Kit（ADK）是 Google 维护的开源、代码优先 Python 框架，覆盖 Agent 的构建、评估与部署全流程。核心机制包括：图执行引擎支持路由、扇出/扇入、循环、重试、状态管理与人在环；Task API 提供结构化 Agent 间委托；可组合多 Agent 层次结构，工具生态支持预构建工具、自定义函数、OpenAPI 规范与 MCP 工具。对 Gemini 做了优化，同时模型无关、部署无关。要求 Python 3.11+，附带内置开发 UI 与 adk CLI（运行、Web UI、评估、部署）。
+Google 开源的 Agent Development Kit（ADK），以代码优先方式在 Python 中定义、评估与部署 AI Agent。核心机制包括：图执行的 Workflow 运行时（路由、fan-out/fan-in、循环、重试、状态管理、human-in-the-loop）、Agent 间任务委托的 Task API、多 Agent 层级组合、预构建/自定义/OpenAPI/MCP 工具接入。附 adk CLI（run/web/eval/deploy）、内置开发调试 Web UI 与评估集运行方式，可容器化部署到 Cloud Run。要求 Python 3.11+，以 Apache 2.0 许可发布，另有 Java/Kotlin/Go/TypeScript 版本。
 
 ## 筛选速览
 
@@ -27,20 +27,20 @@ Agent Development Kit（ADK）是 Google 维护的开源、代码优先 Python �
 
 ## 能力要点
 
-- 图执行引擎：路由、扇出/扇入、循环、重试、状态管理与人在环
-- Task API 结构化 Agent 间委托，支持多轮任务与单轮受控输出
-- 工具生态：预构建工具、自定义函数、OpenAPI 规范与 MCP 工具
-- 内置开发 UI 用于测试、评估、调试 Agent，adk eval 提供评估样例
+- 图执行的 Workflow 运行时，支持路由、循环、重试与 human-in-the-loop
+- Task API 提供结构化的 Agent 间委托模式
+- 工具生态覆盖预构建工具、自定义函数、OpenAPI 与 MCP
+- adk CLI 支持本地运行、评估及 Docker/Cloud Run 部署
 
 ## 适用场景
 
-- 用 Python 代码优先的方式构建多 Agent 工作流
-- 容器化部署 Agent 到 Cloud Run 或本地 Docker
-- 用评估集对 Agent 行为做自动化评测
+- 用 Python 代码构建多 Agent 协作的应用
+- 对 Agent 进行评估与调试后部署到云端
+- 接入 MCP/OpenAPI 工具扩展 Agent 能力
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `af322adde6ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0915dc779b7b` · [字段定义](../../DATASET.md)*

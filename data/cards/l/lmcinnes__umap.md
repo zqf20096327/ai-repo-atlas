@@ -1,6 +1,6 @@
 # lmcinnes/umap
 
-⭐ 8,355 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
+⭐ 8,355 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
 
 **给科研与开发者的非线性降维与可视化库（UMAP）**
 

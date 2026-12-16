@@ -1,6 +1,6 @@
 # microsoft/DirectML
 
-⭐ 2,592 · C++ · MIT · 推送 2026-04-27 · [GitHub](https://github.com/microsoft/DirectML) · 组织维护
+⭐ 2,593 · C++ · MIT · 推送 2026-04-27 · [GitHub](https://github.com/microsoft/DirectML) · 组织维护
 
 **微软 DirectX 12 GPU 加速机器学习运算库（维护模式）**
 

@@ -1,6 +1,6 @@
 # IvanCampos/Foundation-Models-Playgrounds
 
-⭐ 371 · Swift · 推送 2025-12-20 · [GitHub](https://github.com/IvanCampos/Foundation-Models-Playgrounds) · [官网](https://ivancampos.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple Foundation Models 框架的 Swift Playground 示例集（145 个）**
 

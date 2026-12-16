@@ -1,6 +1,6 @@
 # sturlese/hippocampus
 
-⭐ 29 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/sturlese/hippocampus) · [官网](https://github.com/sturlese/hippocampus) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/sturlese/hippocampus) · [官网](https://github.com/sturlese/hippocampus) · 个人维护
 
 **用编码代理把零散笔记整理成 Obsidian 知识库的轻量个人大脑模板**
 

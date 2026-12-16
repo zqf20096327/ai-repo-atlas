@@ -1,6 +1,6 @@
 # cbries/localdms
 
-⭐ 4 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cbries/localdms) · [官网](https://localdms.dev) · 个人维护
+⭐ 5 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cbries/localdms) · [官网](https://localdms.dev) · 个人维护
 
 **自托管家庭文档管理系统：本地 LLM 辅助分类、OCR 与语义检索**
 

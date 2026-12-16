@@ -1,6 +1,6 @@
 # BloumeSAS/bloume-studio-app
 
-⭐ 7 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/BloumeSAS/bloume-studio-app) · [官网](https://studio.bloume.fr) · 组织维护
+⭐ 7 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/BloumeSAS/bloume-studio-app) · [官网](https://studio.bloume.fr) · 组织维护
 
 **面向创作者的 AI 视频制作桌面应用：从想法到发布**
 

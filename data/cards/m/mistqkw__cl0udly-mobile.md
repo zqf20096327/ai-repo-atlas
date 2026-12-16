@@ -1,6 +1,6 @@
 # mistqkw/cl0udly-mobile
 
-⭐ 143 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
+⭐ 146 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
 
 **在 Android 手机上运行完整 OpenCode 服务器的客户端应用**
 

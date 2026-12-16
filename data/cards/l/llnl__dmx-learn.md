@@ -1,6 +1,6 @@
 # llnl/dmx-learn
 
-⭐ 10 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/llnl/dmx-learn) · 组织维护
+⭐ 10 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/llnl/dmx-learn) · 组织维护
 
 **科研人员对异构数据拟合分布式混合密度模型的 Python 库**
 

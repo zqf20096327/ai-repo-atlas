@@ -1,6 +1,6 @@
 # verygoodplugins/mcp-automem
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
 
 **给 MCP AI 工具接入 AutoMem 图+向量持久记忆的客户端**
 

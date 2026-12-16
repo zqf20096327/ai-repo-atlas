@@ -1,6 +1,6 @@
 # JGalego/shem
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/JGalego/shem) · [官网](https://jgalego.github.io/shem) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/JGalego/shem) · [官网](https://jgalego.github.io/shem) · 个人维护
 
 **把模型、容器和 VM 打包为 OCI 镜像并运行的实验性运行时**
 

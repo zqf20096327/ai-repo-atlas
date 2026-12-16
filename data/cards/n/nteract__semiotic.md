@@ -1,10 +1,10 @@
 # nteract/semiotic
 
-⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
+⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
 
-**面向 AI 辅助开发与流数据的 React 数据可视化组件库**
+**面向 AI 辅助开发的 React 数据可视化库**
 
-面向 React 的数据可视化库，提供 XY、分类、网络、地理、实时、物理等约 80 个图表组件，统一 accessor 驱动的 prop API，支持 Canvas 60fps 流式渲染、LinkedCharts 协同视图与 JSON 序列化互操作。针对 AI 辅助开发提供机器可读 schema、`semiotic/ai` 能力目录、MCP 服务器、CLI 校验（typo 建议、反模式检测）、数据预检与 AGENTS.md/llms.txt 等编码代理配套文件，并内置错误边界与无障碍基础设施。需 React 18.1+ 或 19，经 npm 安装。
+面向 React 18.1+/19 的数据可视化库，提供 XY、分类、网络、地理、实时、物理等图表组件家族，访问器驱动 API。针对 AI 辅助开发场景提供 schema 化的组件目录（semiotic/ai）、机器可读 prop schema、MCP 服务器、CLI 校验工具（semiotic-ai --doctor）、diagnoseConfig/auditData 诊断函数，以及 AGENTS.md/llms.txt 等 agent 上下文文件；每个图表内置错误边界与开发模式校验。Vega-Lite spec 可转换为 Semiotic 图表，图表可序列化为 JSON。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 约 80 个图表组件覆盖 XY/分类/网络/地理/实时/物理等家族，统一 accessor API
-- 面向 AI 辅助开发：schema.json、能力目录、MCP 服务器、diagnoseConfig 反模式检测
-- 实时图表 Canvas 60fps 渲染，ref 推送、衰减/脉冲/过期编码
-- Vega-Lite spec 翻译为 Semiotic 图表，图表可序列化为 JSON/toURL
+- schema 支撑的图表能力目录与机器可读 prop schema（ai/schema.json）
+- MCP 服务器支持在任意 MCP 客户端中以工具方式渲染图表
+- diagnoseConfig 与 auditData 提供反模式检测与数值预检
+- 实时图表 canvas 渲染 60fps，ref 推送式流数据 API
 
 ## 适用场景
 
-- 在 React 应用中搭建监控仪表盘与实时指标图
-- 绘制网络图、桑基图、地理流向等非常规图表
-- 让编码代理生成并校验图表配置
-- 构建多图联动（hover 高亮、brush 交叉过滤）的分析视图
+- 让编码助手生成并校验 React 图表配置
+- 构建实时监控仪表盘与联动视图
+- 将 Vega-Lite 配置迁移为 Semiotic 图表
+- 需要网络图、地理图等非常规图表的 React 项目
 
 ## 场景标签
 
- · 领域:前端/数据可视化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: A React data visualization library designed for AI-assisted development and streaming data.
-> L194: Semiotic is a data visualization library for React that combines broad chart
 > L207: - **`semiotic/ai`** — a single import with the schema-backed chart capability catalog (XY, ordinal, network, realt
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c2c71b1ce2a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1a517e615f49` · [字段定义](../../DATASET.md)*

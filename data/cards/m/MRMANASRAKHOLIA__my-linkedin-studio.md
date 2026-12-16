@@ -1,6 +1,6 @@
 # MRMANASRAKHOLIA/my-linkedin-studio
 
-⭐ 22 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/MRMANASRAKHOLIA/my-linkedin-studio) · 个人维护
+⭐ 22 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/MRMANASRAKHOLIA/my-linkedin-studio) · 个人维护
 
 **面向个人 LinkedIn 运营的 AI 内容工作台：调研、撰写、排期、发布与分析**
 

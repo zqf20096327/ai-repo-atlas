@@ -1,6 +1,6 @@
 # Duply-AI/design-md
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/Duply-AI/design-md) · [官网](https://duply.ai) · 组织维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/Duply-AI/design-md) · [官网](https://duply.ai) · 组织维护
 
 **给 AI 编码代理用的 311 份真实产品设计系统 DESIGN.md 文件集**
 

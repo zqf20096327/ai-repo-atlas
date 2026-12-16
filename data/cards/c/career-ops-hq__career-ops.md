@@ -1,10 +1,10 @@
 # career-ops-hq/career-ops
 
-⭐ 88,657 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 组织维护
+⭐ 88,826 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
 
-**求职者的 AI 求职 agent：本地扫描职位、匹配评分并生成求职材料**
+**给求职者的 AI 求职代理：扫描职位、匹配评分并起草申请材料**
 
-运行在本地、依托现有 AI 编码 CLI（Claude Code/Codex/Qwen/Opencode 等）的求职 agent：粘贴职位后检查招聘信息是否仍有效、按真实 CV 做 1-5 匹配评分、生成 ATS 友好的定制 CV 与求职信 PDF（HTML+Playwright 管线）、起草申请邮件与 LinkedIn 私信（仅草稿，从不代发）、记录申请管线并提供拒绝模式分析与面试准备。数据全部留在本机，无遥测；通过 npx/npm 安装，也可作为 Claude Code 插件运行。
+运行在本地 AI CLI（如 Claude Code）中的求职代理工具：粘贴职位后，在本地检查职位是否仍开放、按用户 CV 对岗位做 A-H 评分（低于 4/5 会建议跳过）、生成 ATS 友好的定制简历 PDF 与求职信草稿、提供 STAR+R 面试准备与申请跟踪、拒信模式分析。核心机制是 Human-in-the-Loop：脚本从不提交申请或发送邮件，所有发送动作由用户点击完成。CV 仅发送给用户选择的 AI 提供商；可选加入共享职位地图（career-ops Map），只发送搜索过滤器。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- A-H 评估：逐条需求权重的 CV 匹配评分与职位真实性检查
-- ATS PDF 生成、求职信、邮件与联系人草稿（从不自动提交/发送）
-- 180+ 公司门户扫描，覆盖 Ashby/Greenhouse/Lever/Wellfound
-- 申请管线 TUI 仪表盘、拒绝模式与漏斗统计
+- 按用户真实 CV 对岗位 1-5 评分，弱匹配直接建议跳过
+- 生成 ATS 可读的定制简历 PDF 与带关键词镜像的求职信
+- 代码级检查阻止简历中的数字/事实编造，脚本从不 POST 提交
+- 共享职位地图：数万公司职位板的开源注册表，只发送搜索过滤器不发送 CV
 
 ## 适用场景
 
-- 申请前判断一个职位值不值得投
-- 为每个 JD 定制 ATS 友好的简历和求职信
-- 追踪申请进度并分析被拒模式
-- 准备面试并起草薪资谈判话术
+- 投递前评估岗位匹配度，决定是否值得申请
+- 针对每个 JD 定制 ATS 友好的简历和求职信
+- 面试前准备行为面试故事库和薪资谈判话术
+- 跟踪申请漏斗并分析拒信中的能力缺口
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:职业/求职工具
 
 ## 证据(README 行号)
 
-> L78:  Open source. Local. In the AI CLI you already use. Free and local models included.
-> L109: - **Not you?** It scores the role against your real CV and tells you to skip a weak fit. You can override it.
-> L178: claude   # or codex / qwen / opencode / agy / grok — open your AI CLI here
+> L3:  The open-source AI job search agent.
+> L131: - **Auto-submit an application.** It drafts the answer to every field; you review and click Submit. The script nev
+> L164: |**A-H Evaluation**|Role summary, CV match (with how much each requirement matters for this posting, and whether t
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `ee8f06d4d030` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3d4bcb386c60` · [字段定义](../../DATASET.md)*

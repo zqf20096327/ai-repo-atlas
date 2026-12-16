@@ -1,6 +1,6 @@
 # SaschaHeyer/model-bunker
 
-⭐ 68 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SaschaHeyer/model-bunker) · [官网](https://saschaheyer.com/log/vault-offline-open-weight-models) · 个人维护
+⭐ 70 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SaschaHeyer/model-bunker) · [官网](https://saschaheyer.com/log/vault-offline-open-weight-models) · 个人维护
 
 **按硬件分档归档开源权重模型与离线工具链的备份脚本集**
 

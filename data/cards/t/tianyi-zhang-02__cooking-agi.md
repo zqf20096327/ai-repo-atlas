@@ -1,6 +1,6 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
 
 **面向 ML/LLM 学习者的中英双语图解笔记站**
 

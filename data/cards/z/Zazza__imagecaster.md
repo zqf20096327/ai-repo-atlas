@@ -1,6 +1,6 @@
 # Zazza/imagecaster
 
-⭐ 29 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zazza/imagecaster) · 个人维护 · 中文 README
+⭐ 29 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Zazza/imagecaster) · 个人维护 · 中文 README
 
 **本地 Stable Diffusion + LLM 桌面图像生成与编辑应用**
 

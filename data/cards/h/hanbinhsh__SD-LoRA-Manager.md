@@ -1,6 +1,6 @@
 # hanbinhsh/SD-LoRA-Manager
 
-⭐ 39 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hanbinhsh/SD-LoRA-Manager) · 个人维护 · 中文 README
+⭐ 39 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hanbinhsh/SD-LoRA-Manager) · 个人维护 · 中文 README
 
 **给本地 SD 用户整理 LoRA 模型与找回生成图的 Windows 桌面工具**
 

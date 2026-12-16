@@ -1,6 +1,6 @@
 # Razee4315/NetLogo-MCP
 
-⭐ 29 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Razee4315/NetLogo-MCP) · [官网](https://razee4315.github.io/NetLogo-MCP/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Razee4315/NetLogo-MCP) · [官网](https://razee4315.github.io/NetLogo-MCP/) · 个人维护
 
 **让 AI 助手通过对话创建、运行、分析 NetLogo 仿真的 MCP 服务器**
 

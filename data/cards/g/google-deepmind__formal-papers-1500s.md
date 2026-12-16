@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-1500s
 
-⭐ 10 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers-1500s) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ 12 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers-1500s) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
 **1500年代数学与计算机科学著作的 Lean 4 形式化库**
 

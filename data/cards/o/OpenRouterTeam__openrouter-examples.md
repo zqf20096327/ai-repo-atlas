@@ -1,6 +1,6 @@
 # OpenRouterTeam/openrouter-examples
 
-⭐ 395 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/OpenRouterTeam/openrouter-examples) · [官网](https://openrouter.ai/docs) · 组织维护
+⭐ 395 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/OpenRouterTeam/openrouter-examples) · [官网](https://openrouter.ai/docs) · 组织维护
 
 **OpenRouter API 集成的可执行示例代码集，覆盖多技术栈**
 

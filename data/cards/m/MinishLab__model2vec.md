@@ -1,10 +1,10 @@
 # MinishLab/model2vec
 
-⭐ 2,318 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/model2vec) · [官网](https://minish.ai/packages/model2vec/introduction) · 组织维护
+⭐ 2,319 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/model2vec) · [官网](https://minish.ai/packages/model2vec/introduction) · 组织维护
 
-**为开发者提供快速静态嵌入库，生成向量用于检索与分类**
+**静态嵌入库：为CPU上的检索、分类提供向量生成**
 
-Model2Vec 是一个静态嵌入库：按 token 查表取向量而非运行 transformer，提供稠密嵌入、稀疏检索与分类器三种能力。稠密模型最小 7.7M 参数约 30MB，稀疏模型 shimller 可存入倒排索引替代 BM25；推理由 Rust 后端完成，基础包不依赖 torch 或 transformers，仅依赖 numpy、tokenizers 与 Rust 后端。支持从 Sentence Transformer 蒸馏、微调分类/相似度/回归任务，可在 Sentence Transformers 与 LangChain 中直接加载，模型发布于 HuggingFace hub。
+静态模型库：稠密嵌入、稀疏检索与分类器，通过按 token 查表向量替代 transformer 前向计算。Rust 后端（model2vec-rs）实现编码，基础包仅依赖 numpy 与 tokenizers，无需 torch。支持从 HuggingFace hub 加载预训练模型、构建稀疏模型、微调分类/相似度/回归任务，并可从 Sentence Transformer 蒸馏自有静态模型。提供 Sentence Transformers 与 LangChain 集成，模型可在 HuggingFace hub 分享。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Model2Vec 是一个静态嵌入库：按 token 查表取向量而非运行 trans
 
 ## 能力要点
 
-- 稠密嵌入、稀疏检索、分类器三类模型，CPU 上编码为查表加求和
-- 基础包无需 torch/transformers，仅依赖 numpy、tokenizers 与 Rust 后端
-- 支持从任意 Sentence Transformer 蒸馏，微调后可脱离 torch 运行
-- 提供 pypi 安装与 HuggingFace hub 的 from_pretrained/push_to_hub
+- 稠密与稀疏两类静态模型，稀疏模型可作为 BM25 的替代存入倒排索引
+- CPU 编码由 Rust 后端实现，为 token 查表与求和运算
+- 基础包无需 torch/transformers，最稠密模型 7.7M 参数约 30 MB
+- 支持微调（分类/相似度/回归）且微调后模型可脱离 torch 运行，支持 Sentence Transformer 蒸馏
 
 ## 适用场景
 
-- 为检索、分类、聚类或 RAG 生成嵌入向量
-- 在倒排索引中替代 BM25 做稀疏检索
-- 资源受限环境下部署小体积嵌入模型
-- 从已有 Sentence Transformer 蒸馏出静态模型
+- CPU 环境下的语义搜索、分类与聚类嵌入生成
+- 需要倒排索引的稀疏检索场景替代 BM25
+- 为 RAG 系统生成文档与查询向量
+- 代码/多语言检索任务的静态嵌入方案
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `微调` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: Model2Vec is a library for static models: dense embeddings, sparse retrieval and classifiers that look up a vector 
-> L83: - **Lightweight dependencies**: the base package needs no `torch` or `transformers`, just `numpy`, `tokenizers` and
+> L20: Model2Vec is a library for static models: dense embeddings, sparse retrieval and classifiers that look up a vector 
+> L83: - **Fast on CPU**: encoding is a token lookup and a sum, done in Rust by model2vec-rs.
+> L84: - **Lightweight dependencies**: the base package needs no `torch` or `transformers`, just `numpy`, `tokenizers` and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `ebf70870dac2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0d61d5b84c88` · [字段定义](../../DATASET.md)*

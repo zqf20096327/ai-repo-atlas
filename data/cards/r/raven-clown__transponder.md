@@ -1,6 +1,6 @@
 # raven-clown/transponder
 
-⭐ 9 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/raven-clown/transponder) · 个人维护
+⭐ 9 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/raven-clown/transponder) · 个人维护
 
 **团队的 LLM 网关：统一 API 接入多家模型并管用量预算**
 

@@ -1,6 +1,6 @@
 # ebsoft-kr/gunex
 
-⭐ 12 · 推送 2026-12-14 · [GitHub](https://github.com/ebsoft-kr/gunex) · 组织维护
+⭐ 15 · 推送 2026-12-14 · [GitHub](https://github.com/ebsoft-kr/gunex) · 组织维护
 
 **Windows 上的本地 LLM 办公自动化 AI 工作代理**
 

@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-engineering-interview-questions
 
-⭐ 3,931 · Markdown · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 3,932 · Markdown · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 工程师面试题库：LLM/RAG/Agent 等问答清单**
+**AI 工程面试题库：面向 AI 类工程师岗位的问答清单**
 
-由 Outcome School 创始人维护的 AI 工程面试问答清单，覆盖 LLM 基础、Transformer 架构、注意力机制、KV Cache、量化、微调、RLHF/DPO/GRPO、提示工程等主题，面向 AI/LLM/Agent 工程师、MLOps 等岗位的求职准备。内容以问题列表加外链视频讲解的形式组织，README 声明会持续更新新题目；本身不含代码，答案以站外视频与文章链接提供。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，覆盖 LLM 基础、Prompt Engineering 等主题，题目包括 Transformer 架构、tokenization、注意力机制、KV cache、量化、RLHF/DPO/GRPO 等，多数题目以视频或文章链接作答。README 列出适用岗位（AI Engineer、LLM Engineer、MLOps 等），声明会持续更新题目，纯内容型仓库，无安装与运行步骤。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 覆盖 LLM 基础、注意力机制、推理优化（KV Cache/Flash Attention）等主题
-- 包含 RLHF、DPO、GRPO 等对齐与训练方法问题
-- 含场景式问题（幻觉、上下文超限、奖励破解等工程实践题）
-- 以视频讲解链接作为答案来源，声明持续更新
+- 覆盖 LLM 基础：Transformer、注意力、tokenization、采样、KV cache 等
+- 涵盖 RLHF、PPO、DPO、GRPO 等对齐与训练主题
+- 含情景类问题（幻觉、上下文超限、记忆泄漏等工程场景）
+- 答案以作者的视频/文章链接形式提供
 
 ## 适用场景
 
-- 准备 AI 工程师/LLM 工程师岗位的面试
-- 复习 Transformer 架构与推理优化知识点
-- 了解 AI 工程面试中常见的场景式问题类型
+- 准备 AI Engineer / LLM Engineer 等岗位的面试
+- 按清单自查 AI 工程知识点掌握情况
+- 查找特定概念（如 RoPE、Flash Attention）的讲解资源
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: > AI Engineering Interview Questions and Answers - Your Cheat Sheet For AI Engineering Interviews
+> L3: # AI Engineering Interview Questions and Answers
 > L55: ### LLM Fundamentals
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `760441f33e12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d8697807bd6` · [字段定义](../../DATASET.md)*

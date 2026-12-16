@@ -1,6 +1,6 @@
 # ZoruaSama/Ducktor
 
-⭐ 3 · JavaScript · 推送 2026-11-03 · [GitHub](https://github.com/ZoruaSama/Ducktor) · [官网](https://zoruasama.github.io/Ducktor/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用 AI 生成代码解释并辅以 VS Code 阅读的扩展与技能**
 

@@ -1,6 +1,6 @@
 # grovegs/BehaviourTree
 
-⭐ 35 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
+⭐ 36 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
 
 **给 .NET/Unity/Godot 开发者的 C# 行为树框架**
 

@@ -1,10 +1,10 @@
 # brycewang-stanford/Auto-Empirical-Research-Skills
 
-⭐ 5,610 · Stata · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
+⭐ 5,616 · Stata · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
 
-**面向实证社会科学研究者的 AI 智能体技能库（78 合集/1,151 个 skill）**
+**实证社会科学 AI 智能体技能库：78 合集 1,151 个 skill**
 
-由 Stanford REAP × StatsPAI 团队维护的实证社会科学 agent skills 合集，覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与同行评审、降 AIGC 与投稿九个阶段。收录自研旗舰合集与经安全审计的社区快照合集；旗舰流程由 19 项数值基准与 42 个行为评测场景约束，基准答案每次运行时从原始数据重算。因果推断计算以同团队的 StatsPAI Python 库为后端，提供 Claude Code 插件市场、手动复制文件夹等多种安装途径。
+AERS 是面向实证社会科学研究的 AI 智能体技能库，收录 78 个合集、1,151 个 skill，覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与投稿九个环节；另附 119 个仓库、23,000+ skill 的生态地图。由 Stanford REAP × StatsPAI 团队维护，含少量自研旗舰 skill 与经安全审计的社区合集快照（保留来源与许可证）。旗舰流程由 19 项数值基准与 42 个行为评测场景检验；以 StatsPAI Python 库为计算后端，支持 Claude Code 插件市场、手动复制 skill 文件夹等安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 收录 78 个合集、1,151 个 skill，覆盖九个研究阶段
-- 19 项数值基准 + 42 个行为评测场景约束旗舰流程行为
-- Paper-WorkFlow 元编排器串联端到端可续跑研究流程
-- 以 StatsPAI 为 Python 计算后端，无需 Stata/R 运行环境
+- 78 个合集、1,151 个 skill，按九个研究阶段组织，附 119 仓库 23,000+ skill 生态地图
+- 19 项数值基准任务每次运行从原始数据重算标准答案，防止硬编码通过检验
+- Paper-WorkFlow 元编排器串联九阶段流程，产物写入磁盘、可中途人工介入修改
+- 收录的 52 个初版合集已完成安全审计（52/52 无风险）
 
 ## 适用场景
 
-- 用 Claude Code 或 Codex 在智能体辅助下完成实证论文全流程
-- 为 DID/RD/IV 等因果识别方法查找经过基准检验的技能
-- 投稿前对论文做 AI 写作痕迹清理与来源标记清理
-- 对社区技能做安全审计与来源追溯管理
+- 为经济学/政治学/心理学等实证研究项目配置 AI 智能体技能
+- 让智能体按 DID/RD/IV 等识别策略执行完整计量分析流程
+- 论文写作后做降 AIGC 处理与投稿前稳健性审计
 
 ## 场景标签
 
-`模型评测` `精选清单` `科研工具` · 领域:评测与运维
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L28: AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 `catalog/skills.json` 为准），覆盖选题、文献综述、数据获取、
 > L13: **面向实证社会科学研究的 AI 智能体技能库**
-> L30: 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游
+> L28: AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 `catalog/skills.json` 为准），覆盖选题、文献综述、数据获取、
+> L22:  由斯坦福大学 REAP 实证研究方法团队开发与维护
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3a5c82f8fa4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e29fefa61dd2` · [字段定义](../../DATASET.md)*

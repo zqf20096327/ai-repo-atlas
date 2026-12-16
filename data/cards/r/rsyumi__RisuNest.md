@@ -1,6 +1,6 @@
 # rsyumi/RisuNest
 
-⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rsyumi/RisuNest) · 组织维护
+⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rsyumi/RisuNest) · 组织维护
 
 **面向桌面与移动端的本地 AI 角色扮演聊天应用**
 

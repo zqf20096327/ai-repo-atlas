@@ -1,6 +1,6 @@
 # nexu-io/openmotion
 
-⭐ 19,943 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nexu-io/openmotion) · [官网](https://open-design.ai/motion/) · 组织维护 · 中文 README
+⭐ 20,010 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nexu-io/openmotion) · [官网](https://open-design.ai/motion/) · 组织维护 · 中文 README
 
 **开源视频动效工作室：用 agent 把参考视频重做成品牌视频并导出 MP4**
 

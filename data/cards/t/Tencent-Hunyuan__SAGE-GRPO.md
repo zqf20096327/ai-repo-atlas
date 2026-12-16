@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/SAGE-GRPO
 
-⭐ 131 · Python · NOASSERTION · 推送 2026-04-02 · [GitHub](https://github.com/Tencent-Hunyuan/SAGE-GRPO) · [官网](https://dungeonmassster.github.io/SAGE-GRPO-Page/) · 组织维护 · 中文 README
+⭐ 130 · Python · NOASSERTION · 推送 2026-04-02 · [GitHub](https://github.com/Tencent-Hunyuan/SAGE-GRPO) · [官网](https://dungeonmassster.github.io/SAGE-GRPO-Page/) · 组织维护 · 中文 README
 
 **视频生成模型的 GRPO 后训练对齐框架（基于 HunyuanVideo-1.5）**
 

@@ -1,6 +1,6 @@
 # psychbruce/FMAT
 
-⭐ 16 · R · GPL-3.0 · 推送 2026-03-07 · [GitHub](https://github.com/psychbruce/FMAT) · [官网](https://psychbruce.github.io/FMAT/) · 个人维护 · 中文 README
+⭐ 16 · R · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/psychbruce/FMAT) · [官网](https://psychbruce.github.io/FMAT/) · 个人维护 · 中文 README
 
 **基于 BERT 掩码填空测量自然语言中概念联系的社会计算方法**
 

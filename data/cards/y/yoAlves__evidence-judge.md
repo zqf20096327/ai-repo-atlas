@@ -1,6 +1,6 @@
 # yoAlves/evidence-judge
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/yoAlves/evidence-judge) · [官网](https://github.com/yoAlves/evidence-judge) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/yoAlves/evidence-judge) · [官网](https://github.com/yoAlves/evidence-judge) · 个人维护
 
 **OpenCode V2 证据优先研究插件：二元评审门控生成可溯源档案**
 

@@ -1,6 +1,6 @@
 # microsoft/mcp-interviewer
 
-⭐ 159 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/mcp-interviewer) · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/mcp-interviewer) · 组织维护
 
 **MCP server 问题检测 CLI：在 agent 接入前完成审查**
 

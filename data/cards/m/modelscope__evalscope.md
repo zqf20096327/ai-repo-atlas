@@ -1,10 +1,10 @@
 # modelscope/evalscope
 
-⭐ 3,821 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护 · 中文 README
+⭐ 3,821 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护
 
-**给开发者的大模型评测与性能压测一站式框架**
+**面向开发者的 LLM/VLM/Agent 评测与压测框架**
 
-ModelScope 社区构建的 LLM 评测框架，一条命令即可启动模型能力评测、推理性能压测与结果可视化。内置 MMLU、C-Eval、GSM8K 等基准，支持 LLM、VLM、Embedding、Reranker、AIGC 等模型类型，可接入 OpenCompass、VLMEvalKit、RAGEval 等评测后端；提供 Agent 评测模式（多轮 AgentLoop、Docker/E2B 沙箱、完整 Trace 记录）、Arena 多模型对战排名与 Web Dashboard 报告。通过 pip 安装，经 OpenAI 兼容 API 或 Anthropic API 调用被测模型，开发者可自定义数据集、模型与指标。
+ModelScope 出品的开源模型评测框架，覆盖语言模型、多模态模型、Agent、嵌入/重排模型与图像生成器。支持在公开基准（MMLU、GPQA、HumanEval、MMMU 等）或自定义数据上对比模型；Agent 评测可在 Docker/E2B 沙箱运行代码并回放工具调用；附带负载压测（延迟/吞吐）、Arena 对比（胜率与 Elo）、React+Vite Web 看板查看逐条回答与得分，并可扩展接入 OpenCompass、VLMEvalKit、RAGEval 后端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ModelScope 社区构建的 LLM 评测框架，一条命令即可启动模型能�
 
 ## 能力要点
 
-- 内置 MMLU、C-Eval、GSM8K 等评测基准，一条命令启动评测
-- 支持 LLM/VLM/Embedding/Reranker/AIGC 多类模型评测
-- Agent 评测模式：多轮 AgentLoop、Docker/E2B 沙箱、逐样本 Trace 记录
-- 推理性能压测（TTFT/TPOT 等）与 Web Dashboard 可视化报告
+- 覆盖知识/推理/代码/多模态等大量基准，含 SWE-bench 系列与 τ-bench 系列
+- Agent 评测模式：多轮 AgentLoop、工具调用、Docker/E2B 沙箱、轨迹记录与回放
+- 负载压测模块测多轮对话延迟与吞吐，支持并发阈值寻找
+- Arena 模式基于基线对比候选回答并输出胜率与 Elo 排名
 
 ## 适用场景
 
-- 发布前对不同 LLM 跑基准测试并生成对比报告
-- 对模型服务做推理性能压测（TTFT/TPOT/吞吐量）
-- 在沙箱中运行 SWE-bench 等代码/Agent 任务基准
-- 多模型 Pairwise 对战排名（Arena Mode）
+- 训练后在自有数据上对比模型回答变化
+- 评估代码 Agent 在 SWE-bench 等基准上的表现
+- 压测模型服务的多轮对话延迟与吞吐
+- 用 Arena 在同一问题上做模型间胜负对比
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ ModelScope 社区构建的 LLM 评测框架，一条命令即可启动模型能�
 
 ## 证据(README 行号)
 
-> L16: EvalScope is a one-stop LLM evaluation framework built by the ModelScope Community. Just one command to start — it 
-> L28: - **🚀 Multi-backend Integration**: Seamlessly integrates multiple evaluation backends including OpenCompass, VLMEva
-> L29: - **🤖 Agent Evaluation Mode**: Drives benchmarks (e.g. GSM8K, AIME, SWE-bench Agentic) inside a controlled multi-tu
+> L18: **EvalScope** is an open-source framework from ModelScope for evaluating language and multimodal models, agents, em
+> L27: - **🧩 Model access** supports local checkpoints and OpenAI-compatible services, as well as embedding, reranker and 
+> L30: - **⚡ Load testing** measures latency and throughput for multi-turn conversations or replayed traffic and finds con
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `eaf8edaf0af8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `26d0c4ed52de` · [字段定义](../../DATASET.md)*

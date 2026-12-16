@@ -1,6 +1,6 @@
 # DHURJATI-JS/employee-management-system
 
-⭐ 3 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/DHURJATI-JS/employee-management-system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 员工管理系统：招聘考勤薪酬聊天一体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

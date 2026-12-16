@@ -1,6 +1,6 @@
 # anthropics/claude-plugins-official
 
-⭐ 49,914 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anthropics/claude-plugins-official) · [官网](https://code.claude.com/docs/en/plugins) · 组织维护
+⭐ 49,973 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/claude-plugins-official) · [官网](https://code.claude.com/docs/en/plugins) · 组织维护
 
 **Anthropic 官方维护的 Claude Code 插件市场目录**
 

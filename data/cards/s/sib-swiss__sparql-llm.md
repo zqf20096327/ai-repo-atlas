@@ -1,6 +1,6 @@
 # sib-swiss/sparql-llm
 
-⭐ 138 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sib-swiss/sparql-llm) · [官网](https://chat.expasy.org) · 组织维护
+⭐ 139 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sib-swiss/sparql-llm) · [官网](https://chat.expasy.org) · 组织维护
 
 **为开发者提升 LLM 生成 SPARQL 查询能力的工具包与 MCP 服务器**
 

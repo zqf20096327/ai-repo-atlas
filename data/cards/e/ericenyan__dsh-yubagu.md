@@ -1,6 +1,6 @@
 # ericenyan/dsh-yubagu
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ericenyan/dsh-yubagu) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ericenyan/dsh-yubagu) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用的插件：AI 开口前撞词表拦截八股句**
 

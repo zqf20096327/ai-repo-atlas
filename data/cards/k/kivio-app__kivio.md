@@ -1,6 +1,6 @@
 # kivio-app/kivio
 
-⭐ 679 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
+⭐ 688 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
 
 **开发者的本地桌面工作台：统一编排 Claude Code 等编码 CLI**
 

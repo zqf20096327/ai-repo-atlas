@@ -1,6 +1,6 @@
 # argilla-io/distilabel
 
-⭐ 3,489 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/argilla-io/distilabel) · [官网](https://distilabel.argilla.io) · 组织维护
+⭐ 3,490 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/argilla-io/distilabel) · [官网](https://distilabel.argilla.io) · 组织维护
 
 **面向工程师的合成数据与 AI 反馈流水线框架**
 

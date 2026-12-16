@@ -1,6 +1,6 @@
 # mauripsale/doc-adk-training
 
-⭐ 88 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mauripsale/doc-adk-training) · 个人维护
+⭐ 89 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mauripsale/doc-adk-training) · 个人维护
 
 **开发者学 Google ADK 构建 AI Agent 的实战训练课程**
 

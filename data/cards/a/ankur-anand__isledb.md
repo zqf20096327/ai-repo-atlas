@@ -1,6 +1,6 @@
 # ankur-anand/isledb
 
-⭐ 66 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ankur-anand/isledb) · [官网](https://isledb.com) · 个人维护
+⭐ 67 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ankur-anand/isledb) · [官网](https://isledb.com) · 个人维护
 
 **给 Go/多语言开发者提供基于对象存储的嵌入式键值数据库**
 

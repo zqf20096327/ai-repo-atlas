@@ -1,6 +1,6 @@
 # Frequencyzenrecover/Rust-3D-CAD-MCP-Server
 
-⭐ 61 · 推送 2026-12-11 · [GitHub](https://github.com/Frequencyzenrecover/Rust-3D-CAD-MCP-Server) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 编码助手生成与处理 3D CAD 数据的 MCP 服务器**
 

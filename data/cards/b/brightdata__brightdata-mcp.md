@@ -1,10 +1,10 @@
 # brightdata/brightdata-mcp
 
-⭐ 2,805 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brightdata/brightdata-mcp) · [官网](https://brightdata.com/) · 组织维护
+⭐ 2,806 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brightdata/brightdata-mcp) · [官网](https://brightdata.com/) · 组织维护
 
-**给 AI agent 提供实时网页搜索、抓取与浏览器自动化的 MCP 服务器**
+**给 AI agent 提供网页搜索/抓取/浏览器自动化的 MCP 服务器**
 
-Bright Data 提供的 MCP 服务器，向 AI agent 与 MCP 兼容客户端开放 33 个工具，覆盖网页搜索（Bing/Google 结果结构化）、任意 URL 转 Markdown/JSON、1,200+ 预建抓取器的结构化数据、远程浏览器自动化（15 个工具）及 ChatGPT 应答采集。部署方式为托管远程服务器（一个 URL）或本地 npx 运行。依赖 Bright Data 账号的 API token，含每月 5,000 次免费请求额度，超出按量计费；抓取工具不渲染 JavaScript，需交互的页面走浏览器工具。
+Bright Data 出品的 MCP 服务器，向 AI agent 与任意 MCP 兼容客户端暴露 33 个工具：网页搜索、页面抓取（Markdown/HTML/JSON-LD）、1,200+ 预建爬虫的结构化数据、企业/人员检索、远程浏览器自动化及 ChatGPT 应答采集。支持托管远程服务器（一个 URL）与本地 npx 实例两种部署方式。账号含每月 5,000 次免费请求，超出后按量付费，可设置消费上限。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Bright Data 提供的 MCP 服务器，向 AI agent 与 MCP 兼容客户端开放
 
 ## 能力要点
 
-- 33 个工具：搜索、抓取、预建抓取器、浏览器自动化、数据集查询
-- 1,200+ 预建抓取器覆盖 Amazon、LinkedIn、TikTok、npm、PyPI 等平台
-- 托管远程服务器与本地 npx 两种部署方式
-- 按 groups/tools 参数裁剪加载的工具以减少上下文占用
+- 33 个工具覆盖搜索、抓取、结构化数据与远程浏览器自动化
+- 1,200+ 预建爬虫返回 JSON，无需解析 HTML
+- 支持托管 URL 或本地 npx 两种部署方式
+- 通过 GROUPS/TOOLS 参数按需加载工具分组
 
 ## 适用场景
 
-- 让 agent 用实时网络数据回答问题而非依赖训练数据
-- 电商比价与产品数据结构化采集
-- 为编码 agent 按需获取 npm/PyPI/GitHub 包信息
-- 社交媒体平台的资料与帖子监控
+- 让 agent 用实时网页数据回答问题而非依赖训练数据
+- 读取 Amazon/Walmart 等电商产品数据做价格比较
+- 从 LinkedIn/TikTok 等平台采集结构化社媒数据
+- 为爬虫智能体替换内置搜索与 fetch 工具
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `43ae03be721e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5ad4231bc522` · [字段定义](../../DATASET.md)*

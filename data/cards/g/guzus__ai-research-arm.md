@@ -1,6 +1,6 @@
 # guzus/ai-research-arm
 
-⭐ 16 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/guzus/ai-research-arm) · [官网](https://ara.guzus.xyz) · 个人维护
+⭐ 16 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/guzus/ai-research-arm) · [官网](https://ara.guzus.xyz) · 个人维护
 
 **自动运行的 AI 新闻情报管线：多源 agent 采集并自动出版日报与维基**
 

@@ -1,10 +1,10 @@
 # microsoft/skills
 
-⭐ 3,342 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/skills) · [官网](https://microsoft.github.io/skills/) · 组织维护
+⭐ 3,345 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/skills) · [官网](https://microsoft.github.io/skills/) · 组织维护
 
-**面向 AI 编码代理的 Azure/Foundry 技能与模板库**
+**为编码 Agent 提供 Azure/Foundry 开发技能、模板与 MCP 配置的仓库**
 
-微软维护的 agent 技能仓库：收录 174/175 个领域技能（SKILL.md 形式），覆盖 Azure SDK（Python 39、.NET 28、TypeScript 25、Java 25、Rust 7）与 Microsoft AI Foundry 平台，另含可安装插件、定制角色代理、AGENTS.md 模板与预配置 MCP server。技能通过 npx skills add 向导安装到所选编码代理目录（如 .github/skills/），也可 git clone 手动复制。仓库标注 Work in Progress，持续新增技能与测试。
+微软维护的 Agent 资源仓库，面向使用 Azure SDK 与 Microsoft AI Foundry 的编码 Agent，提供 175 个按语言（Python/.NET/TypeScript/Java/Rust）与领域组织的技能、可安装插件包、四类自定义 Agent、AGENTS.md 模板与预配置 MCP 服务器。通过 npx skills add 或 git clone 手动复制安装，按需加载技能以避免上下文稀释。仓库声明处于开发中，技能仍在增补与更新。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 175 个技能按语言/平台分类组织，覆盖 6 种语言后缀
-- npx skills add 向导式安装，支持多代理符号链接
-- 含定制角色代理、AGENTS.md 模板与预配置 MCP server
-- Foundry 11 个语言无关技能（部署、编排、记忆、治理）
+- 175 个技能按 6 种语言插件与领域分类组织
+- 提供 npx skills add 向导式安装并向多 Agent 目录符号链接
+- 包含插件包、自定义 Agent、AGENTS.md 模板与 MCP 服务器配置
+- 支持 Foundry 模型部署、托管 Agent、知识库、记忆与可观测性等主题技能
 
 ## 适用场景
 
-- 为 GitHub Copilot 等编码代理补充 Azure SDK 领域知识
-- 查找 Foundry 代理开发相关的技能与 MCP 配置
-- 按项目需要选择安装特定技能而非全量加载
+- 让 Copilot 等 coding agent 获得 Azure SDK 的领域知识
+- 为团队项目配置统一的 AGENTS.md 与 MCP 服务器
+- 按项目需要选择性安装特定语言的 SDK 技能
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: Skills, custom agents, AGENTS.md templates, and MCP configurations for AI coding agents working with Azure SDKs and
-> L15: > **🔍 Skill Explorer:** Browse all 175 skills with 1-click install
-> L20: npx skills add microsoft/skills
+> L47: |**174 Skills**|Domain-specific knowledge for Azure SDK and Foundry development|
+> L56: > 175 skills across language plugins — see skill catalog below for the full breakdown
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `4aea9c08d9f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2f7feebf6b32` · [字段定义](../../DATASET.md)*

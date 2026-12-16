@@ -1,6 +1,6 @@
 # axisvela/praxo-core-d
 
-⭐ 4 · D · MIT · 推送 2026-12-14 · [GitHub](https://github.com/axisvela/praxo-core-d) · [官网](https://axisvela.github.io/praxo-core/languages/d/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 D 语言开发者提供可嵌入的 AI agent 执行框架**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的原生 D 实现是一个 MIT 许可的可嵌入 agent 框架：提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # CohesiumAI/assemble
 
-⭐ 11 · JavaScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/CohesiumAI/assemble) · [官网](https://assemble.cohesium.ai) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CohesiumAI/assemble) · [官网](https://assemble.cohesium.ai) · 组织维护
 
 **为 AI 编码助手生成多平台角色配置的命令行工具**
 

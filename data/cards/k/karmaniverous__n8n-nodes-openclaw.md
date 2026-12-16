@@ -1,6 +1,6 @@
 # karmaniverous/n8n-nodes-openclaw
 
-⭐ 19 · TypeScript · BSD-3-Clause · 推送 2026-06-10 · [GitHub](https://github.com/karmaniverous/n8n-nodes-openclaw) · [官网](https://docs.karmanivero.us/n8n-nodes-openclaw/) · 个人维护
+⭐ 19 · TypeScript · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/karmaniverous/n8n-nodes-openclaw) · [官网](https://docs.karmanivero.us/n8n-nodes-openclaw/) · 个人维护
 
 **n8n 社区节点包：在 n8n 工作流中调用 OpenClaw Gateway API**
 

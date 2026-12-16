@@ -1,6 +1,6 @@
 # PsycherosAI/Psycheros
 
-⭐ 63 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
+⭐ 63 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
 
 **开源 AI 陪伴实体 harness：持久身份与记忆、多界面接入**
 

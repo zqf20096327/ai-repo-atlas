@@ -1,6 +1,6 @@
 # Townrain/FloatyAnswer
 
-⭐ 18 · Kotlin · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Townrain/FloatyAnswer) · 个人维护 · 中文 README
+⭐ 18 · Kotlin · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Townrain/FloatyAnswer) · 个人维护 · 中文 README
 
 **安卓悬浮窗截图答题工具：OCR/视觉模型识别题目，LLM 给出答案**
 

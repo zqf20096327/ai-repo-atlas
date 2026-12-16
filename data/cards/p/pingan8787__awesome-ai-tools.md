@@ -1,6 +1,6 @@
 # pingan8787/awesome-ai-tools
 
-⭐ 373 · 推送 2026-12-09 · [GitHub](https://github.com/pingan8787/awesome-ai-tools) · 个人维护
+⭐ 373 · 推送 2026-12-16 · [GitHub](https://github.com/pingan8787/awesome-ai-tools) · 个人维护
 
 **按使用场景分类的 AI 工具链接目录**
 

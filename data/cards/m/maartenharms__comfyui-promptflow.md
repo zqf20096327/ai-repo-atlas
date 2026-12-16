@@ -1,6 +1,6 @@
 # maartenharms/comfyui-promptflow
 
-⭐ 20 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/maartenharms/comfyui-promptflow) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/maartenharms/comfyui-promptflow) · 个人维护
 
 **ComfyUI 提示词工程自定义节点：通配符、预设与自动分类**
 

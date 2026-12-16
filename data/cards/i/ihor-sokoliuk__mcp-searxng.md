@@ -1,10 +1,10 @@
 # ihor-sokoliuk/mcp-searxng
 
-⭐ 1,419 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · [官网](https://www.npmjs.com/package/mcp-searxng) · 个人维护
+⭐ 1,420 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · [官网](https://www.npmjs.com/package/mcp-searxng) · 个人维护
 
-**让 Claude/Cursor 等 MCP 客户端通过自托管 SearXNG 做隐私网页搜索**
+**给 AI 助手提供 SearXNG 隐私网页搜索的 MCP 服务器**
 
-一个 MCP 服务器，将 SearXNG API 接入 AI 客户端，使其获得网页搜索与网页阅读能力。提供工具包括网页搜索（分页、过滤、结构化输出）、图片搜索、URL 读取（HTML/文本/PDF）、查询建议、实例能力发现与反向图搜索。需要用户自行运行或信任一个启用 JSON 输出的 SearXNG 实例；支持 STDIO 与 HTTP 传输，通过 npm、npx、Docker 或 Docker Compose 分发，无需商业搜索 API key。隐私程度取决于所用 SearXNG 实例的部署方式。
+一个 MCP 服务器，将 SearXNG API 接入 AI 助手，为其提供网页搜索能力。支持 STDIO 与 Streamable HTTP 两种传输方式，提供网页搜索（分页/过滤）、图片查找、URL 阅读（Markdown/JSON）、反向图搜索、查询建议等工具；支持副本容错、缓存、代理、OAuth/bearer 认证。要求用户自备开启 JSON 输出的 SearXNG 实例；通过 npm 或 Docker 分发，需 Node.js 22+（Docker 镜像自带运行时）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 提供 searxng_web_search、web_url_read、reverse_image_search 等 5 个 MCP 工具
-- 支持 STDIO 与 Streamable HTTP 传输，含 bearer 与可选 OAuth 保护
-- 支持副本实例故障转移/扇出、HTML 回退、缓存、代理与浏览器求解器
-- 通过 npm/npx 与 Docker（含 Compose）分发，无需付费搜索 API key
+- 提供 searxng_web_search、web_url_read、reverse_image_search 等 MCP 工具
+- 支持 STDIO 与 Streamable HTTP 传输，含 bearer 与可选 OAuth 认证
+- 支持多副本容错/扇出、HTML fallback、缓存与代理
+- 经 npm 与 Docker（含 Compose）分发，镜像可用 Cosign 验签
 
 ## 适用场景
 
-- 让 Claude Desktop、Cursor 等 MCP 客户端获得网页搜索能力
-- 自托管搜索后端以避免查询流向第三方搜索运营商
-- 读取指定 URL 的 HTML/文本/PDF 内容供 AI 引用
-- 按图片 URL 执行反向图搜索
+- 让 Claude Desktop、Cursor 等 MCP 客户端具备网页搜索能力
+- 自托管 SearXNG 实例时为 AI 助手提供可控的搜索通道
+- 读取指定 URL 内容并转为 Markdown 供模型使用
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L15: An MCP server that integrates the SearXNG API, giving AI assistants web search capabilities.
 > L21: You need an existing **SearXNG instance with JSON search enabled**. This project
+> L97: `MCP client → mcp-searxng → SearXNG → search engines`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3060c8260bf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `136dcf6123fc` · [字段定义](../../DATASET.md)*

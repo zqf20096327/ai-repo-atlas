@@ -1,6 +1,6 @@
 # nolabs-ai/deepfabric
 
-⭐ 902 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nolabs-ai/deepfabric) · [官网](http://docs.deepfabric.dev) · 组织维护
+⭐ 903 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nolabs-ai/deepfabric) · [官网](http://docs.deepfabric.dev) · 组织维护
 
 **面向模型微调的合成训练数据生成与评测管线**
 

@@ -1,6 +1,6 @@
 # imgx-studio/gpt-image-2-webui
 
-⭐ 61 · TypeScript · 推送 2026-04-27 · [GitHub](https://github.com/imgx-studio/gpt-image-2-webui) · [官网](https://imgx.studio/) · 组织维护 · 中文 README
+⭐ 62 · TypeScript · 推送 2026-04-27 · [GitHub](https://github.com/imgx-studio/gpt-image-2-webui) · [官网](https://imgx.studio/) · 组织维护 · 中文 README
 
 **自托管的 GPT Image / OpenAI 兼容文生图 WebUI**
 

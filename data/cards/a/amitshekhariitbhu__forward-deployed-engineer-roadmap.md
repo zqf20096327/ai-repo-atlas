@@ -1,10 +1,10 @@
 # amitshekhariitbhu/forward-deployed-engineer-roadmap
 
-⭐ 1,586 · Markdown · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,614 · Markdown · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向 AI 工程师的前向部署工程师（FDE）学习路线图与博客集合**
+**面向工程师成为 AI Forward Deployed Engineer 的分步学习路线图**
 
-由 Outcome School 创始人 Amit Shekhar 维护的学习路线图，按 FDE 交付生命周期组织为 Step 0-13：AI/ML 基础、LLM 原理、模型选型、提示与上下文工程、RAG、Agent 与工具集成、评测与可观测性、安全、延迟与成本等，每个主题配有免费博客（及对应视频）。面向无 AI 背景的读者按序学习。README 覆盖至 L263，推理与后续步骤内容在窗口外。
+由 Outcome School 创始人 Amit Shekhar 维护的 FDE（前置部署工程师）职业路线图，以博客/视频索引形式组织。按客户交付生命周期排为 Step 0-13，覆盖 ML 基础、LLM 原理、模型选型、提示工程、RAG、Agent、评估可观测、安全、延迟与成本等专题，每个主题附讲解博客及配套视频。声明面向零 AI 基础读者、内容免费，并会持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 FDE 交付生命周期组织的 Step 0-13 学习路径
-- 每个主题附免费博客与对应视频
-- 覆盖 RAG、Agent、评测、安全、推理优化等主题
-- 声明将持续更新新主题与博客
+- 按 FDE 参与生命周期组织的 Step 0-13 学习路径
+- 每个主题配博客与视频，面向零基础读者
+- 覆盖 LLM、RAG、Agent、评估、安全、成本等专题
+- 声明路线图将持续更新
 
 ## 适用场景
 
-- 想成为 AI 前向部署工程师的系统学习
-- 准备 FDE 面试
-- 为客户搭建 RAG/Agent 系统前补齐概念
+- 想成为 Forward Deployed Engineer 的工程师按步骤学习
+- 准备 FDE 面试时逐主题查阅讲解博客
+- 为对接客户 AI 项目补齐 RAG/Agent/评估知识
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: > Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with
 > L46: Almost every FDE engagement follows the same path. This roadmap is ordered to match it.
-> L63: - Inside each step, read the blogs in the given order. Every blog explains one concept in simple words with example
+> L60: This roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9ce66c7b2551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `68f7f1beed54` · [字段定义](../../DATASET.md)*

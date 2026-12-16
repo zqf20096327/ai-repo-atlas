@@ -1,6 +1,6 @@
 # Arpit-0805/AI-Maze-Wars
 
-⭐ 3 · Python · 推送 2026-12-02 · [GitHub](https://github.com/Arpit-0805/AI-Maze-Wars) · 个人维护
+⭐ 3 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Arpit-0805/AI-Maze-Wars) · 个人维护
 
 **人机实时寻路竞技游戏：与 BFS/A* 对手抢夺能量核心**
 

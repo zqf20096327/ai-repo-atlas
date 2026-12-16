@@ -1,6 +1,6 @@
 # quangliz/antidian-obsidian-plugin
 
-⭐ 6 · TypeScript · 0BSD · 推送 2026-12-13 · [GitHub](https://github.com/quangliz/antidian-obsidian-plugin) · [官网](https://quangliz.github.io/antidian-obsidian-plugin/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · 0BSD · 推送 2026-12-16 · [GitHub](https://github.com/quangliz/antidian-obsidian-plugin) · [官网](https://quangliz.github.io/antidian-obsidian-plugin/) · 个人维护 · 中文 README
 
 **让 Antigravity agent 读写编辑 Obsidian 笔记的插件**
 

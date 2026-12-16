@@ -1,6 +1,6 @@
 # for-real-labs/brickbuilder-ai
 
-⭐ 45 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
 **LEGO 积木搭建 Agent：描述或给图即生成模型与搭建说明**
 

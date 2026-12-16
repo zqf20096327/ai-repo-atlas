@@ -1,6 +1,6 @@
 # woodti/noda
 
-⭐ 126 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
+⭐ 133 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
 
 **macOS 原生无限白板，AI 生成架构图与思维导图**
 

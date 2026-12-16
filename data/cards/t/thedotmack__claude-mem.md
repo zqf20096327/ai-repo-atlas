@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 122,973 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
+⭐ 123,054 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为编码 Agent 提供跨会话持久记忆的插件**
+**给 AI 编码代理跨会话持久记忆的工具**
 
-Claude-Mem 在编码 Agent 工作时运行一个记录型 Agent，将观察内容以 AI 压缩存入本地 ~/.claude-mem，下一会话注入分层索引并按需拉取细节。通过 npx 安装器或 Claude Code 插件市场接入 14+ 个 Agent（Claude Code、Codex、Cursor、OpenCode 等）；部分 Agent 仅支持记忆搜索。提供本地 My Work 页面管理请求/规则/回顾，Cloud Sync 为可选付费项（30 天试用，$12/月），npm -g 安装仅装 SDK 不注册 hooks。
+Claude-Mem 在编码代理旁边运行一个记录型代理，捕获会话中的操作并压缩为观察记录，下个会话开始时注入相关上下文索引，按需展开细节。支持 Claude Code、Codex、OpenCode 等 13+ 个代理，部分代理仅支持记忆搜索。本地记忆存于 ~/.claude-mem，可选付费 Cloud Sync 跨设备同步；通过 npx 安装器或 Claude Code 插件市场安装。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ Claude-Mem 在编码 Agent 工作时运行一个记录型 Agent，将观察内�
 
 ## 能力要点
 
-- 旁路记录 Agent 自动捕获会话观察并压缩注入后续会话
-- 支持 Claude Code、Codex、Cursor、OpenCode 等 14+ Agent，部分仅搜索
-- 本地记忆存储 ~/.claude-mem，Cloud Sync 为可选购（$12/月）
-- My Work 本地页面：请求跟踪、规则沉淀、mem-search 三步检索
+- 旁路代理自动记录会话并压缩为观察，下次会话注入索引式上下文
+- mem-search 三步检索（索引/时间线/细节）按需消耗 token
+- <private> 块在存储与同步前被移除
+- My Work 本地页面汇总请求、焦点区域与待审卡片
 
 ## 适用场景
 
-- 让 Claude Code 新会话延续上次的工作上下文
-- 跨多个编码 Agent 查找历史会话记录
-- 团队共享部分工作上下文（TeamBrain）
+- 让编码代理在新会话延续上一次的工作进度
+- 在多个代理工具间共享同一份项目记忆
+- 团队共享部分工作记录并保留个人隐私边界
 
 ## 场景标签
 
@@ -46,7 +46,6 @@ Claude-Mem 在编码 Agent 工作时运行一个记录型 Agent，将观察内�
 
 > L104:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
 > L111: npx claude-mem install
-> L211: - 🧠 **The next session starts where the last one left off.** Each session opens with a compact index of past obser
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `67c72d88cb6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9ea68630f5bb` · [字段定义](../../DATASET.md)*

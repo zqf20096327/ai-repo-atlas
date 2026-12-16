@@ -1,6 +1,6 @@
 # harnessprotocol/harness-kit
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/harnessprotocol/harness-kit) · [官网](https://harnesskit.ai) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/harnessprotocol/harness-kit) · [官网](https://harnesskit.ai) · 组织维护
 
 **AI 编码工具配置的打包与同步工具：一份配置应用到多端**
 

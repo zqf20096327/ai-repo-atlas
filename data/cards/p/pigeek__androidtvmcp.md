@@ -1,6 +1,6 @@
 # pigeek/androidtvmcp
 
-⭐ 10 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/pigeek/androidtvmcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/pigeek/androidtvmcp) · 个人维护
 
 **让 AI 助手通过 MCP 协议控制 Android TV 的服务器**
 

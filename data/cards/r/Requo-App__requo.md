@@ -1,6 +1,6 @@
 # Requo-App/requo
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Requo-App/requo) · [官网](https://requo.app) · 个人维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Requo-App/requo) · [官网](https://requo.app) · 个人维护
 
 **服务型企业的一站式询价-报价-开票 SaaS，含 AI 助手**
 

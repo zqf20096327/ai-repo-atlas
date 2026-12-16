@@ -1,6 +1,6 @@
 # weaviate/docs
 
-⭐ 21 · Python · 推送 2026-12-14 · [GitHub](https://github.com/weaviate/docs) · [官网](https://docs.weaviate.io) · 组织维护
+⭐ 21 · Python · 推送 2026-12-15 · [GitHub](https://github.com/weaviate/docs) · [官网](https://docs.weaviate.io) · 组织维护
 
 **Weaviate 数据库、云服务与 Query Agent 的官方文档仓库**
 

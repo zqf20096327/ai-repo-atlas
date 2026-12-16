@@ -1,6 +1,6 @@
 # relaticle/relaticle
 
-⭐ 1,972 · PHP · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/relaticle/relaticle) · [官网](https://relaticle.com) · 组织维护
+⭐ 1,973 · PHP · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/relaticle/relaticle) · [官网](https://relaticle.com) · 组织维护
 
 **给无销售团队的自雇者：AI 代理可直接读写的开源自托管 CRM**
 

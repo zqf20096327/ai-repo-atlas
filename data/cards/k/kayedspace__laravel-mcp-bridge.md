@@ -1,6 +1,6 @@
 # kayedspace/laravel-mcp-bridge
 
-⭐ 10 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kayedspace/laravel-mcp-bridge) · [官网](https://laravel-mcp-bridge.kayed.dev) · 个人维护
+⭐ 10 · PHP · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kayedspace/laravel-mcp-bridge) · [官网](https://laravel-mcp-bridge.kayed.dev) · 个人维护
 
 **把 Laravel 应用暴露为 MCP 服务器供 AI agent 调用的桥接包**
 

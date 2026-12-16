@@ -1,10 +1,10 @@
 # zhayujie/CowAgent
 
-⭐ 48,347 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zhayujie/CowAgent) · [官网](https://cowagent.ai) · 个人维护 · 中文 README
+⭐ 48,355 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zhayujie/CowAgent) · [官网](https://cowagent.ai) · 个人维护 · 中文 README
 
-**开源个人 AI 助手：任务规划、工具技能执行与长期记忆**
+**可接入多模型多渠道的个人 AI 助手与 Agent 框架**
 
-开源个人 AI 助手与 Agent Harness：对复杂任务做规划分解并循环调用工具直至完成，内置文件读写、终端、浏览器、调度、网页搜索等 10+ 工具，支持 MCP 协议接入外部服务器。三层记忆架构（上下文→日常→核心）配合夜间 Deep Dream 蒸馏，自动整理知识为 Markdown wiki 与知识图谱，并通过 Self-Evolution 复盘对话改进技能。支持 Web、微信、飞书、钉钉、Telegram 等 13 种渠道并行接入，多模型按能力分路由。提供一键安装脚本、桌面客户端、移动应用（公测）与云服务。
+开源个人 AI 助手，规划任务、调用工具与技能，通过三层长期记忆、本地知识库与自我进化随使用积累对用户的了解。架构分为 Channels、Agent Core、Models 三层，解耦可扩展；支持多模型路由、多渠道并行接入与多 Agent 协作。提供源码一键安装、桌面客户端、移动应用与云端实例四种使用方式，附 Web 控制台与 cow CLI 管理服务。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- 三层长期记忆架构与夜间 Deep Dream 自动蒸馏
-- MCP 协议集成（stdio/SSE 传输、热重载、零代码接入）
-- 多 Agent 团队：每个 Agent 有独立角色、模型、技能与知识
-- 13 种 IM/Web 渠道并行服务，Web 控制台统一配置模型与渠道
+- 三层记忆架构与每晚 Deep Dream 记忆蒸馏
+- 内置文件、终端、浏览器等 10+ 工具，原生集成 MCP
+- 接入 Web、微信、飞书、钉钉、Telegram 等 12 种渠道
+- 支持 macOS/Windows 桌面客户端与 iOS/Android/HarmonyOS 移动应用
 
 ## 适用场景
 
-- 在电脑或服务器上 7×24 运行个人助手并从微信/飞书等渠道访问
-- 让助手自动拆解执行多步骤任务并跟进未完成事项
-- 把日常对话沉淀为个人知识库与记忆体系
-- 从 Skill Hub 或对话式创建自定义技能
+- 在自己的电脑或服务器上 24/7 运行个人 AI 助手
+- 在微信/飞书/钉钉等 IM 中接入同一个 Agent
+- 用多 Agent 团队分工协作处理复杂任务
+- 通过 Skill Hub 或对话方式创建自定义技能
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `多智能体` `知识图谱` · 领域:Agent 开发
+`AI 助手` `Agent 框架` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: **CowAgent** is your own open-source personal AI agent. It plans tasks proactively, uses tools, skills and MCP, and
 > L53: CowAgent is a complete **Agent Harness**: messages flow in through **Channels**; the **Agent Core** plans and reaso
-> L125: |Provider|Featured Models|Chat|Vision|Image Gen|ASR|TTS|Embedding|
+> L123: CowAgent supports all mainstream LLM providers. **Chat, vision, image generation, ASR/TTS, and embeddings** can ea
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `590451983abe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `82713fd85ea3` · [字段定义](../../DATASET.md)*

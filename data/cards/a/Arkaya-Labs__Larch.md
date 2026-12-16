@@ -1,6 +1,6 @@
 # Arkaya-Labs/Larch
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Arkaya-Labs/Larch) · [官网](www.larch-engine.com/) · 组织维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Arkaya-Labs/Larch) · [官网](www.larch-engine.com/) · 组织维护
 
 **本地 GPU 上的多并发 LLM 推理引擎，带桌面应用与 OpenAI 兼容 API**
 

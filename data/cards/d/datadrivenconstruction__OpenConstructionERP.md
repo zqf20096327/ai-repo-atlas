@@ -1,10 +1,10 @@
 # datadrivenconstruction/OpenConstructionERP
 
-⭐ 1,660 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
+⭐ 1,674 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
 
-**面向造价与施工团队的开源建筑 ERP：BOQ、算量与 5D 成本建模**
+**面向建筑估算与项目管理人员的开源自托管 ERP 平台**
 
-自托管的开源建筑 ERP，围绕一个开放核心提供 240+ 可插拔模块，覆盖工程量清单（BOQ）编辑、IFC/Revit/DWG/PDF 算量、4D 进度计划、5D 成本与招投标。内置 120,000+ 条来自 9 个成本数据库的定价条目，覆盖 40+ 市场；UI 支持 45 种语言和 DIN 276、NRM、MasterFormat 等 30+ 区域标准。AI 部分通过接入外部 LLM 提供商实现智能估价与 PDF 算量。AGPL-3.0 许可，无按席位收费，数据保留在自有服务器上。
+自托管的开源建筑 ERP，覆盖 BOQ 编制、IFC/Revit/DWG/PDF 工程量提取、4D 进度、5D 成本与招投标，内置 120,000+ 条 40+ 市场的价格数据，支持 45 种语言和 DIN 276、NRM、MasterFormat 等 30+ 区域标准。平台按插件模块组装，提供内置模块构建器，可启用、修改或替换模块。安装方式包括 Windows/macOS/Linux 桌面安装包、pip 与 Docker；接入 LLM 提供商实现文本、照片、PDF 到 BOQ 的估算。采用 AGPL-3.0 许可，无按席位收费。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 从 IFC/Revit 模型与 DWG/PDF 图纸提取工程量，数量与来源构件关联
-- 120,000+ 定价条目、9 个成本数据库，覆盖 40+ 市场含中国、土耳其、巴西等
-- 模块化插件架构：可自建、修改或移除任意模块而不影响核心
-- 接入多家 LLM 提供商实现文本/照片/PDF 到 BOQ 的 AI 估价
+- 从 IFC/Revit 模型与 DWG/PDF 图纸提取工程量并关联到构件
+- 接入 LLM 提供商的 AI 估算：文本/照片/PDF/表格生成带置信度评分的 BOQ
+- 120,000+ 价格条目覆盖 40+ 市场，9 个成本数据库
+- 240+ 模块化插件架构与内置模块构建器
 
 ## 适用场景
 
-- 从 PDF 或 BIM 模型算量并直接生成带总价的工程量清单
-- 按 DIN 276 / NRM / MasterFormat 规则校验估价质量
-- 自托管管理多币种项目组合的预算、财务与招投标
+- 从模型和图纸生成带出量的工程量清单并报价
+- 用 AI 从文本或照片快速生成估算 BOQ
+- 按 DIN 276 / NRM / MasterFormat 规则校验估算质量
+- 自托管管理项目财务、进度与招投标数据
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: **The open-source construction ERP.** BOQ, BIM and CAD takeoff, 4D scheduling, 5D cost and tendering in one self-hos
+> L5: OpenConstructionERP: open-source construction ERP for BOQ, BIM takeoff, DWG/PDF quantification and 5D cost modeling,
 > L130: |**AI-powered**|Connect any LLM provider (Anthropic, OpenAI, Gemini, Mistral, Groq, DeepSeek) for smart estimation
+> L207:  Drop a drawing, let AI extract the quantities, then push them straight into the BOQ.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f6616a14e581` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d5501f93bc96` · [字段定义](../../DATASET.md)*

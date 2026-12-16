@@ -1,6 +1,6 @@
 # shimat/opencvsharp
 
-⭐ 6,144 · C# · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/shimat/opencvsharp) · [官网](http://shimat.github.io/opencvsharp/) · 个人维护
+⭐ 6,144 · C# · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/shimat/opencvsharp) · [官网](http://shimat.github.io/opencvsharp/) · 个人维护
 
 **面向 .NET 开发者的 OpenCV 图像处理与计算机视觉绑定库**
 

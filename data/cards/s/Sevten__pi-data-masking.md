@@ -1,6 +1,6 @@
 # Sevten/pi-data-masking
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Sevten/pi-data-masking) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Sevten/pi-data-masking) · 个人维护 · 中文 README
 
 **Pi agent 的数据掩码扩展：敏感数据送 LLM 前替换为占位符**
 

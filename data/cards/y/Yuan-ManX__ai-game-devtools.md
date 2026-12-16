@@ -1,6 +1,6 @@
 # Yuan-ManX/ai-game-devtools
 
-⭐ 1,420 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Yuan-ManX/ai-game-devtools) · [官网](https://yuan-manx.github.io/ai-game-devtools/) · 个人维护 · 中文 README
+⭐ 1,432 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Yuan-ManX/ai-game-devtools) · [官网](https://yuan-manx.github.io/ai-game-devtools/) · 个人维护 · 中文 README
 
 **面向游戏开发的 AI 工具资源清单：按 LLM、3D、音频等分类收录**
 

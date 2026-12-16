@@ -1,6 +1,6 @@
 # openai/openai-developers-for-cursor
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openai/openai-developers-for-cursor) · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openai/openai-developers-for-cursor) · 组织维护
 
 **面向 Cursor 的 OpenAI 开发者工作流插件包（MCP+技能）**
 

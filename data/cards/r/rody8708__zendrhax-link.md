@@ -1,6 +1,6 @@
 # rody8708/zendrhax-link
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/rody8708/zendrhax-link) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rody8708/zendrhax-link) · 个人维护
 
 **社区应用：把 Windows PC 变成 Muse 代理可用的设备**
 

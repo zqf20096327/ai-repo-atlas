@@ -1,6 +1,6 @@
 # LittlePyx/Pi_zaya
 
-⭐ 102 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LittlePyx/Pi_zaya) · [官网](https://github.com/LittlePyx/Pi_zaya/releases) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LittlePyx/Pi_zaya) · [官网](https://github.com/LittlePyx/Pi_zaya/releases) · 个人维护 · 中文 README
 
 **本地学术 PDF 库的证据型问答与引用溯源助手**
 

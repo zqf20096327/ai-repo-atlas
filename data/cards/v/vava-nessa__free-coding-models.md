@@ -1,10 +1,10 @@
 # vava-nessa/free-coding-models
 
-⭐ 3,000 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/vava-nessa/free-coding-models) · [官网](https://freecodingmodels.vercel.app) · 个人维护 · 中文 README
+⭐ 3,000 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/vava-nessa/free-coding-models) · [官网](https://freecodingmodels.vercel.app) · 个人维护 · 中文 README
 
-**面向开发者：实时测速 188 个免费编码模型并一键写入编码工具**
+**帮开发者在 CLI 中实时测速并安装 188 个免费编程模型**
 
-一个 Node.js CLI 工具（含 TUI、Web Dashboard、本地路由守护进程三种形态），对来自 21 个 provider 的 188 个免费/免费额度编码模型并行 ping，计算结合 p95 延迟、抖动、尖峰率与在线率的 Stability Score（0-100），并基于 SWE-bench Verified 给出 tier 分级。选定模型后直接写入目标编码工具（OpenCode、Goose、Aider、Cline 等 20+ 种）的配置并启动。支持自定义 OpenAI 兼容端点（Ollama、LM Studio、vLLM），Smart Router 提供自动故障转移的本地 OpenAI 兼容端点。需各 provider 的免费 API key；健康探测会消耗 provider 配额。
+一个 npm 分发的终端工具：并行探测 21 个供应商、189 个免费编程模型，实时展示延迟与稳定性评分（结合 p95 延迟、抖动、尖峰率与在线率），并按 SWE-bench Verified 分层。选定模型后直接写入编码工具配置并启动，支持 TUI、Web Dashboard、本地 OpenAI 兼容路由守护进程（含故障转移与熔断）及 OpenCode/Pi 插件。需 Node.js 18+，运行需在供应商注册获取 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 对 21 provider / 188 模型并行延迟探测与 Stability Score 评分
-- 一键将所选模型写入 20+ 种编码工具配置并启动
-- 本地 OpenAI 兼容 Smart Router，带熔断与自动故障转移
-- 支持 customProviders 添加任意 OpenAI 兼容端点（Ollama/LM Studio/vLLM）
+- 并行 ping 189 个模型并计算实时 Stability Score (0-100)
+- 选定模型一键写入 OpenCode/Aider/Cline 等工具配置并启动
+- 本地 OpenAI 兼容 Smart Model Router 守护进程，含熔断与自动故障转移
+- 支持通过 customProviders 接入任意 OpenAI 兼容端点（Ollama/vLLM/LM Studio）
 
 ## 适用场景
 
-- 实时找出当前延迟最低/最稳定的免费编码模型
-- 无需付费即可为本地编码 Agent 配置可用模型
-- 通过本地路由端点实现多模型自动切换兜底
+- 在众多免费编程模型中实时找出当前最快且稳定的一个
+- 把选中的模型直接配置进 Aider/Cline/Goose 等编码工具
+- 用本地路由端点为编码工具提供自动故障转移
+- 将自有私有网关或本地模型纳入统一测速与路由
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L6:  Live latency, stability and verdicts for 188 models from 21 providers, then install the one you pick straight into 
-> L26: There is a large catalog of free and free-limited coding models (**21 providers / 188 live models**, generated from
-> L157: A local OpenAI-compatible daemon: point any coding tool at `http://localhost:19280/v1` with model `fcm` (key `fcm-
+> L30: Once you pick a model, FCM writes it directly into your coding tool's config and opens the tool, so you go from *"w
+> L107: ### 🧩 Your own providers (Ollama, LM Studio, vLLM, private gateways)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `48565813a608` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e95d731e8b49` · [字段定义](../../DATASET.md)*

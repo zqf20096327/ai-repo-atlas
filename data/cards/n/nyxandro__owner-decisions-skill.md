@@ -1,6 +1,6 @@
 # nyxandro/owner-decisions-skill
 
-⭐ 3 · Shell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/nyxandro/owner-decisions-skill) · 个人维护 · 中文 README
+⭐ 4 · Shell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/nyxandro/owner-decisions-skill) · 个人维护 · 中文 README
 
 **给 AI 编码代理记录个人决策日志的 Agent Skill，跨项目复用你的决定**
 

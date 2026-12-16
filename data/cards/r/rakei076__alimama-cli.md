@@ -1,6 +1,6 @@
 # rakei076/alimama-cli
 
-⭐ 62 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rakei076/alimama-cli) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rakei076/alimama-cli) · 个人维护 · 中文 README
 
 **给淘宝店主：在 AI 助手里只读查询万相台广告数据**
 

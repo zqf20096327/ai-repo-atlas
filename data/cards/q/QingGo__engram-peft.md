@@ -1,6 +1,6 @@
 # QingGo/engram-peft
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/QingGo/engram-peft) · 个人维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/QingGo/engram-peft) · 个人维护 · 中文 README
 
 **DeepSeek Engram 论文的非官方 PEFT 实现，为 LLM 注入条件记忆**
 

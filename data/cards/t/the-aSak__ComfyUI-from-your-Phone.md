@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-from-your-Phone
 
-⭐ 7 · JavaScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/the-aSak/ComfyUI-from-your-Phone) · 个人维护
+⭐ 8 · JavaScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/the-aSak/ComfyUI-from-your-Phone) · 个人维护
 
 **通过 Tailscale 在手机上远程运行 ComfyUI 工作流**
 

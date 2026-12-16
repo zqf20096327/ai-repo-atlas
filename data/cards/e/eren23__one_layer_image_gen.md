@@ -1,6 +1,6 @@
 # eren23/one_layer_image_gen
 
-⭐ 20 · Jupyter Notebook · 推送 2025-12-20 · [GitHub](https://github.com/eren23/one_layer_image_gen) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **FAE 论文的 PyTorch 复现：把预训练视觉编码器适配用于图像生成**
 

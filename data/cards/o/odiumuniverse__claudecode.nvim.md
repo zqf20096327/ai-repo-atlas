@@ -1,6 +1,6 @@
 # odiumuniverse/claudecode.nvim
 
-⭐ 10 · Lua · MIT · 推送 2026-12-08 · [GitHub](https://github.com/odiumuniverse/claudecode.nvim) · [官网](https://home.odiumuniverse.com/p/claudecode-nvim) · 个人维护
+⭐ 10 · Lua · MIT · 推送 2026-12-15 · [GitHub](https://github.com/odiumuniverse/claudecode.nvim) · [官网](https://home.odiumuniverse.com/p/claudecode-nvim) · 个人维护
 
 **为 Neovim 用户提供带逐块审查的 Claude Code 集成插件**
 

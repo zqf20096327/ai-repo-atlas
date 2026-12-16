@@ -1,6 +1,6 @@
 # MiniMax-AI/Finance-Last-Exam
 
-⭐ 26 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MiniMax-AI/Finance-Last-Exam) · 组织维护 · 中文 README
+⭐ 27 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MiniMax-AI/Finance-Last-Exam) · 组织维护 · 中文 README
 
 **评测金融 AI agent 能否通过资深从业者评审的基准**
 

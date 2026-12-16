@@ -1,10 +1,10 @@
 # DataTalksClub/ai-dev-tools-zoomcamp
 
-⭐ 1,800 · Python · 推送 2026-12-14 · [GitHub](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) · [官网](https://datatalks.club/courses/ai-dev-tools-zoomcamp) · 组织维护
+⭐ 1,803 · Python · 推送 2026-12-14 · [GitHub](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) · [官网](https://datatalks.club/courses/ai-dev-tools-zoomcamp) · 组织维护
 
-**面向开发者的免费 AI 辅助软件开发实践课程**
+**面向开发者的免费 AI 辅助开发工具实战课程**
 
-DataTalks.Club 出品的免费课程，教学如何在保持工程规范的前提下使用 AI 开发工具构建、测试、部署、扩展和审计软件。共 5 个模块，覆盖 AI 原生开发工作流、全栈应用构建、容器化部署与 CI/CD、可观测性与 DevOps、编码 Agent 的可复用技能与子 Agent 编排。提供录播视频、作业与证书路径，支持自学与线下 cohort 两种方式，要求学员已有基础编程能力。
+DataTalks.Club 出品的免费实操课程，教授在保持工程规范的前提下使用 AI 开发工具构建、测试、部署、扩展与审计软件。5 个模块覆盖 AI 原生开发工作流（AGENTS.md、角色分工）、全栈应用构建、容器化部署与 CI/CD、可观测性与 agent 参与的事件响应、可复用技能与子 agent。提供预录视频、作业、同行评审与证书路径，支持自学模式，2026 期已结束但材料全部开放。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ DataTalks.Club 出品的免费课程，教学如何在保持工程规范的前�
 
 ## 能力要点
 
-- 5 个模块：从 AI 原生工作流到 Agent 技能与子 Agent 编排
-- 教授 AGENTS.md 持久上下文、SKILL.md 技能与 Git worktree 并行编排
-- 自学模式随时可用全部免费材料，cohort 模式提供作业评分与证书
-- 课程不涉及模型训练、微调或 RAG 构建
+- 5 个模块覆盖从 AI 原生工作流到 DevOps 与可观测性的完整链路
+- 教授 SKILL.md 可复用技能与 PM/engineer/QA 子 agent 编排
+- 直播期与自学双模式，材料免费开放
+- 证书路径需完成最终项目与同行评审
 
 ## 适用场景
 
-- 系统学习如何在日常开发中使用 AI 编码助手与 Agent
-- 按模块练习全栈应用的测试、容器化与 CI/CD 部署
-- 获得一份展示 AI 辅助开发能力的作品集项目
+- 系统学习在有工程规范约束下使用 AI 编码工具开发
+- 带 deadline 和社区支持地完成一个 AI 辅助开发作品集项目
+- 自学模式免费跟随课程材料与视频学习
 
 ## 场景标签
 
-`编码 Agent` `教程课程` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  A free, hands-on course on using AI developer tools to build, test, deploy, extend, and audit software without losi
-> L36: AI Dev Tools Zoomcamp is a free, practical course for developers and technical data professionals who want to learn
-> L106: ## Syllabus
+> L37: AI Dev Tools Zoomcamp is a free, practical course for developers and technical data professionals who want to learn
+> L45: This is not a prompt-engineering-only course, and it is not a course about training models or building RAG systems.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `93e26d6f8c9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `674acf1808da` · [字段定义](../../DATASET.md)*

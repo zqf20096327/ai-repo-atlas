@@ -1,6 +1,6 @@
 # Consensus-NLP/consensus-mcp
 
-⭐ 31 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
+⭐ 31 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
 
 **Consensus 学术搜索的官方 MCP 服务器，供 AI 客户端检索 2.2 亿+论文**
 

@@ -1,6 +1,6 @@
 # ameshkov/mcp-compress-router
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ameshkov/mcp-compress-router) · [官网](https://github.com/ameshkov/mcp-compress-router) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ameshkov/mcp-compress-router) · [官网](https://github.com/ameshkov/mcp-compress-router) · 个人维护
 
 **将多个 MCP 服务器压缩为单一路由 MCP 以降低 token 开销**
 

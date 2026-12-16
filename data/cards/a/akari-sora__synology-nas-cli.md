@@ -1,6 +1,6 @@
 # akari-sora/synology-nas-cli
 
-⭐ 156 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/akari-sora/synology-nas-cli) · [官网](https://gitlab.com/aa22396584/synology-nas-cli) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/akari-sora/synology-nas-cli) · [官网](https://gitlab.com/aa22396584/synology-nas-cli) · 个人维护 · 中文 README
 
 **给 Synology NAS 管理者的勒索软件审计与修复 CLI + MCP 服务器**
 

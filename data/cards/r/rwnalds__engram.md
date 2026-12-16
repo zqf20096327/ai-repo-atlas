@@ -1,6 +1,6 @@
 # rwnalds/engram
 
-⭐ 23 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/rwnalds/engram) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/rwnalds/engram) · 个人维护
 
 **自托管 MCP 记忆服务器：让多个 AI agent 共享读写 git 化 markdown 库**
 

@@ -1,6 +1,6 @@
 # cohere-ai/cohere-go
 
-⭐ 70 · Go · MIT · 推送 2026-11-04 · [GitHub](https://github.com/cohere-ai/cohere-go) · 组织维护
+⭐ 70 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cohere-ai/cohere-go) · 组织维护
 
 **官方 Go SDK：在 Go 程序中调用 Cohere API**
 

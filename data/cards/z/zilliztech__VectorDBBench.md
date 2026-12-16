@@ -1,6 +1,6 @@
 # zilliztech/VectorDBBench
 
-⭐ 1,209 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zilliztech/VectorDBBench) · [官网](https://zilliz.com/vector-database-benchmark-tool) · 组织维护
+⭐ 1,208 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zilliztech/VectorDBBench) · [官网](https://zilliz.com/vector-database-benchmark-tool) · 组织维护
 
 **面向开发者的向量数据库性能与性价比基准测试工具**
 

@@ -1,6 +1,6 @@
 # denysdovhan/home-assistant-developer
 
-⭐ 46 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/denysdovhan/home-assistant-developer) · [官网](https://contributors.home-assistant.io/) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/denysdovhan/home-assistant-developer) · [官网](https://contributors.home-assistant.io/) · 个人维护
 
 **开发 Home Assistant 集成与卡片的 agent 技能包**
 

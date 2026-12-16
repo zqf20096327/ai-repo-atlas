@@ -1,6 +1,6 @@
 # p2plabsxyz/peersky-browser
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/p2plabsxyz/peersky-browser) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
+⭐ 97 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/p2plabsxyz/peersky-browser) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
 
 **本地优先的 P2P 网页浏览器：把电脑变成网络节点**
 

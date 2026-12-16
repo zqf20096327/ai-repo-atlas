@@ -1,6 +1,6 @@
 # agent360dev/browser-mcp
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 组织维护
+⭐ 71 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 组织维护
 
 **让 AI agent 控制用户已登录 Chrome 的 MCP 浏览器工具**
 

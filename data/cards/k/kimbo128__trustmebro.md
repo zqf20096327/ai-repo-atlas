@@ -1,6 +1,6 @@
 # kimbo128/trustmebro
 
-⭐ 6 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kimbo128/trustmebro) · [官网](https://kimbo128.github.io/trustmebro/) · 个人维护
+⭐ 7 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kimbo128/trustmebro) · [官网](https://kimbo128.github.io/trustmebro/) · 个人维护
 
 **为 AI 回答生成可离线验证的签名回执的 Agent 技能**
 

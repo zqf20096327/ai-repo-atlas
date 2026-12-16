@@ -1,6 +1,6 @@
 # wavever/CCLimitPing
 
-⭐ 60 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wavever/CCLimitPing) · 个人维护 · 中文 README
+⭐ 61 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wavever/CCLimitPing) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 用户在限额窗口重置瞬间自动触发新窗口的 CLI 工具**
 

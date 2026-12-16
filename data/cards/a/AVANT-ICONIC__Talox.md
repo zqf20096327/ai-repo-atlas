@@ -1,6 +1,6 @@
 # AVANT-ICONIC/Talox
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AVANT-ICONIC/Talox) · [官网](https://github.com/AVANT-ICONIC/Talox#readme) · 组织维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/AVANT-ICONIC/Talox) · [官网](https://github.com/AVANT-ICONIC/Talox#readme) · 组织维护
 
 **给 AI agent 的本地浏览器运行时：结构化状态+隐身交互**
 

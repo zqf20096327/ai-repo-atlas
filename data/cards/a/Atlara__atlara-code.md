@@ -1,6 +1,6 @@
 # Atlara/atlara-code
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Atlara/atlara-code) · [官网](https://atlara.ai/tools/atlara-code) · 组织维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Atlara/atlara-code) · [官网](https://atlara.ai/tools/atlara-code) · 组织维护
 
 **本地优先的 AI 编码代理：读项目、出计划、批准后执行**
 

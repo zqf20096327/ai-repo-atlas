@@ -1,6 +1,6 @@
 # EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio
 
-⭐ 58 · 推送 2026-12-11 · [GitHub](https://github.com/EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线运行 LLM、图像与视频 AI 模型的桌面应用**
 

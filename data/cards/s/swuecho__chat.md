@@ -1,6 +1,6 @@
 # swuecho/chat
 
-⭐ 573 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/swuecho/chat) · 个人维护 · 中文 README
+⭐ 573 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/swuecho/chat) · 个人维护 · 中文 README
 
 **面向团队的 ChatGPT 式聊天 Web 应用，含用户管理与限流**
 

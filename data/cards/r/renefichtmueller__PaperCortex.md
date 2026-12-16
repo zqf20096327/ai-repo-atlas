@@ -1,6 +1,6 @@
 # renefichtmueller/PaperCortex
 
-⭐ 38 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/renefichtmueller/PaperCortex) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/renefichtmueller/PaperCortex) · 个人维护
 
 **为 Paperless-ngx 文档库提供本地 AI 语义搜索与票据提取**
 

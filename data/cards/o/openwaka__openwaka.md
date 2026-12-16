@@ -1,6 +1,6 @@
 # openwaka/openwaka
 
-⭐ 77 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
+⭐ 144 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
 
 **自托管的团队 AI 员工：在 Slack/WhatsApp/Telegram 里接活干活**
 

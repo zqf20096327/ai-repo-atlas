@@ -1,6 +1,6 @@
 # nohave1688-k/comfyui-minmaxh3-lk
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nohave1688-k/comfyui-minmaxh3-lk) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nohave1688-k/comfyui-minmaxh3-lk) · 个人维护 · 中文 README
 
 **ComfyUI 的 MiniMax H3 视频+音频长视频一体化节点包**
 

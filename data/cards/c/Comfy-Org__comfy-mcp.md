@@ -1,6 +1,6 @@
 # Comfy-Org/comfy-mcp
 
-⭐ 406 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Comfy-Org/comfy-mcp) · 组织维护
+⭐ 407 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Comfy-Org/comfy-mcp) · 组织维护
 
 **本地 MCP 服务器：让 AI agent 驱动你自托管的 ComfyUI**
 

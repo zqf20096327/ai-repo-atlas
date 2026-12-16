@@ -1,6 +1,6 @@
 # KRLabsOrg/squeez
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/KRLabsOrg/squeez) · [官网](https://krlabsorg.github.io/squeez) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/KRLabsOrg/squeez) · [官网](https://krlabsorg.github.io/squeez) · 组织维护
 
 **给 LLM 编码代理的工具输出剪枝器：只留相关行**
 

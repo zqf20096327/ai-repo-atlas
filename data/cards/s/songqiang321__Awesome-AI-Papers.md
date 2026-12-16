@@ -1,6 +1,6 @@
 # songqiang321/Awesome-AI-Papers
 
-⭐ 100 · MIT · 推送 2026-10-26 · [GitHub](https://github.com/songqiang321/Awesome-AI-Papers) · 个人维护
+⭐ 100 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/songqiang321/Awesome-AI-Papers) · 个人维护
 
 **AI 领域论文与代码的资源收集清单**
 

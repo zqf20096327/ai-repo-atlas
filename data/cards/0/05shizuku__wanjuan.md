@@ -1,6 +1,6 @@
 # 05shizuku/wanjuan
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/05shizuku/wanjuan) · [官网](https://github.com/05shizuku/wanjuan/releases/tag/v0.10.0) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/05shizuku/wanjuan) · [官网](https://github.com/05shizuku/wanjuan/releases/tag/v0.10.0) · 个人维护 · 中文 README
 
 **为 DSH 宿主设计的上下文压缩内核：折叠长对话控制窗口**
 

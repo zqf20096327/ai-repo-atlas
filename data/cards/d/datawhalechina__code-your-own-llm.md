@@ -1,6 +1,6 @@
 # datawhalechina/code-your-own-llm
 
-⭐ 232 · NOASSERTION · 推送 2026-01-15 · [GitHub](https://github.com/datawhalechina/code-your-own-llm) · 组织维护 · 中文 README
+⭐ 233 · NOASSERTION · 推送 2026-01-15 · [GitHub](https://github.com/datawhalechina/code-your-own-llm) · 组织维护 · 中文 README
 
 **从零训练大语言模型的全栈式教学参考指南**
 

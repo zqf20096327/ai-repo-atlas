@@ -1,6 +1,6 @@
 # yunluo91/WorkBuddy2API-Android
 
-⭐ 7 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/yunluo91/WorkBuddy2API-Android) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/yunluo91/WorkBuddy2API-Android) · 个人维护 · 中文 README
 
 **把 WorkBuddy2API Python 网关打包成 Android APK 的外壳应用**
 

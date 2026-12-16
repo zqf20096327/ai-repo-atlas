@@ -1,6 +1,6 @@
 # dakjdakd/PPT-Design-DNA
 
-⭐ 31 · JavaScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/dakjdakd/PPT-Design-DNA) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/dakjdakd/PPT-Design-DNA) · 个人维护 · 中文 README
 
 **把参考图/设计简报转为可复用视觉系统并生成 HTML 演示的 AI 技能**
 

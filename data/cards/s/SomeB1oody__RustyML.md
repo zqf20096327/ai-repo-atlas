@@ -1,6 +1,6 @@
 # SomeB1oody/RustyML
 
-⭐ 349 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SomeB1oody/RustyML) · 个人维护 · 中文 README
+⭐ 349 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SomeB1oody/RustyML) · 个人维护 · 中文 README
 
 **纯 Rust 机器学习与深度学习库，面向 ML 开发者**
 

@@ -1,6 +1,6 @@
 # KafClaw/KafClaw
 
-⭐ 21 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/KafClaw/KafClaw) · [官网](https://kafclaw.scalytics.io) · 组织维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/KafClaw/KafClaw) · [官网](https://kafclaw.scalytics.io) · 组织维护
 
 **Go 编写的基于 Kafka 的多智能体协调框架**
 

@@ -1,6 +1,6 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 959 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 971 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
 **手机远程操控 DeepSeek Harness 的移动端插件**
 

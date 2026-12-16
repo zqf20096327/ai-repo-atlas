@@ -1,6 +1,6 @@
 # Companion-Inc/feynman
 
-⭐ 10,231 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Companion-Inc/feynman) · [官网](https://feynman.is) · 组织维护
+⭐ 10,236 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Companion-Inc/feynman) · [官网](https://feynman.is) · 组织维护
 
 **面向研究者的开源 AI 科研 agent CLI**
 

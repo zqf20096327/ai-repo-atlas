@@ -1,6 +1,6 @@
 # ash-iiiiish/Enterprise-Knowledge-Copilot
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ash-iiiiish/Enterprise-Knowledge-Copilot) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ash-iiiiish/Enterprise-Knowledge-Copilot) · 个人维护
 
 **企业知识助手：RAG + MCP 工具 + Self-RAG/CRAG 校验**
 

@@ -1,10 +1,10 @@
 # t8y2/dbx
 
-⭐ 33,333 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 组织维护 · 中文 README
+⭐ 33,455 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
 
-**轻量跨平台数据库客户端，内置 AI 助手与 MCP**
+**面向开发者的轻量级跨平台数据库管理客户端，内置 AI 与 MCP**
 
-约 25 MB 单二进制的数据库管理工具，支持 100+ 数据库及 Kafka、Redis 等中间件控制台，提供桌面端（macOS/Windows/Linux）、Docker/Web 自托管与 CLI。AI 部分：自然语言生成/解释/优化 SQL，生成的 SQL 经内置安全检查后执行，可接入 Claude、OpenAI 或 Ollama 本地模型；另提供独立分发的 MCP server，让 Claude Code、Cursor 等 agent 复用 DBX 中配置的连接查询数据库，并支持只读/读写/完全访问三级权限模式。
+DBX 是一个约 25 MB 的单二进制跨平台数据库客户端，支持 100+ 数据库（MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等）及 Kafka、RocketMQ 等消息队列与中间件控制台。提供桌面端（macOS/Windows/Linux）、Docker/Web 与 CLI 三种形态。AI 部分包括：自然语言生成 SQL、查询解释与优化、SQL 安全检查，以及独立的 Rust MCP Server 供 Claude Code、Cursor 等 AI 编码代理通过已配置连接查询数据库，并支持连接白名单与只读/读写权限模式。插件商店可扩展 S3、Kubernetes、LDAP 等能力。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 支持 100+ 数据库（含达梦、人大金仓等国产库）与消息队列控制台
-- 自然语言生成 SQL，执行前经内置安全检查
-- 独立 MCP server 支持只读/读写/完全访问三级权限
-- 签名沙箱插件系统，提供 Go/TypeScript SDK
+- 单二进制约 25 MB，无 JRE/Python/Chromium 依赖
+- 内置 AI SQL 助手：自然语言生成 SQL、解释、优化与运行前安全检查
+- 独立分发的 Rust MCP Server，供 AI 编码代理查询数据库，带权限模式控制
+- 覆盖 100+ 数据库与消息队列/中间件控制台，支持插件扩展
 
 ## 适用场景
 
-- 用一个工具管理 MySQL、Redis、MongoDB 等多种数据库连接
-- 在编辑器里用自然语言生成并执行 SQL
-- 让 Claude Code/Cursor 等 AI agent 通过 MCP 查询已有数据库连接
-- 团队通过 Docker 自托管共享数据库访问入口
+- 用一个工具连接和管理多种数据库与消息队列
+- 用自然语言生成并执行 SQL，由内置安全检查把关
+- 让 Claude Code/Cursor 等 AI 代理通过 MCP 访问已配置的数据库连接
+- Docker 自托管为团队提供 Web 数据库访问
 
 ## 场景标签
 
@@ -45,9 +45,9 @@
 
 ## 证据(README 行号)
 
-> L112:  No Java JRE. No Python venv. No bundled Chromium. DBX ships as a single small binary — download, install, connect
-> L115:  Highlight a table, describe what you want, get SQL back — no copy-paste between tools. Works with Claude, OpenAI,
-> L118:  DBX speaks the Model Context Protocol. Claude Code, Cursor, Windsurf, and other AI coding agents can query your d
+> L111:  🪶 25 MB, zero runtime bloat
+> L117:  🔌 MCP: your databases, AI-ready
+> L195: DBX provides a separate Rust-powered MCP server that lets AI coding agents query databases using connections confi
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fab925012f79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d3ce6b50566b` · [字段定义](../../DATASET.md)*

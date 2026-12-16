@@ -1,10 +1,10 @@
 # zenstory-ai/oh-story-claudecode
 
-⭐ 9,447 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zenstory-ai/oh-story-claudecode) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
+⭐ 9,465 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zenstory-ai/oh-story-claudecode) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
 
-**装进编程 Agent 的网文写作 skill 包，覆盖写作全流程**
+**装进编程 Agent 的网文写作 skill 包，覆盖扫榜到成稿**
 
-以 14 个 skill 形式安装到 Claude Code、Codex CLI 等 7 款编程 Agent 中的网文写作技能包，复用所装 Agent 的模型。流程覆盖扫榜选材、拆解对标作品、大纲细纲、长/短篇正文写作、伏笔与角色状态追踪、去 AI 味改稿与封面提示词生成。核心机制是用文件系统做跨会话记忆：设定、大纲、正文与追踪数据分目录保存，写前有细纲与状态拦截检查，写后自动回写状态；本地检查脚本基于零依赖 Node.js 18+，另提供仅监听 127.0.0.1 的本地网页工作台。Python 3 仅长篇拆文人物关系图为可选依赖。
+Oh Story 是一个以 14 个 skill 形式部署到编程 Agent（Claude Code、Codex CLI、Antigravity 等 7 款）的网文写作技能包，复用所装 Agent 自带的模型。流程覆盖扫榜选材、拆解爆款、大纲细纲、长短篇正文写作、伏笔与角色状态追踪、去 AI 味改稿及封面提示词/出图；用文件系统存设定与追踪状态，配套本地 Node.js 检查脚本与仅监听 127.0.0.1 的网页工作台。MIT 许可，通过 npx skills 安装。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 14 个 skill 覆盖扫榜、拆文、大纲、长短篇写作、去 AI 味与封面全流程
-- 文件系统当记忆：追踪状态存 _tracking-state.json，跨会话续写
-- 内置 36 份题材包（22 长篇 + 14 短篇）与本地 AI 句式扫描脚本
-- 适配 Claude Code、Codex CLI、Antigravity 等 7 款编程 Agent
+- 14 个 skill 覆盖扫榜→拆文→写作→去AI味→封面全流程
+- 文件系统作记忆：追踪状态、伏笔清单与双时间线自动回写
+- 内置 62 份五段题材包（38 长篇 + 24 短篇）与 7 个专职角色
+- 本地句式扫描区分硬阻断、需复核与建议三档
 
 ## 适用场景
 
-- 连载长篇时保持伏笔、角色状态与时间线一致
-- 拆解爆款网文抽取结构、伏笔链与可复用技法
-- 改写 AI 味重的正文段落
-- 导入旧稿整理成可续写的标准目录
+- 从零开一本长/短篇网文并持续连载不断线
+- 导入已有书稿整理成可续写的标准目录
+- 拆解爆款/旧作抽取情节节点与可复用技法
+- 扫描并改写正文中的 AI 腔句式
 
 ## 场景标签
 
-`AI 写作` `知识库管理` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3:  网文写作 skill 包：扫榜、拆文、写作、去AI味、封面图一套流程，装进你正在用的编程 Agent。
 > L25: Oh Story 覆盖长篇与短篇网文全流程：**扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图**。它以 14 个 skill 的形式装进你正在用的编程 Agent，直接复用该工具的模型。
 > L29: - **零依赖 Node.js 18+ 运行时，适配 7 款编程 Agent** — Claude Code · Codex CLI · Google Antigravity · OpenCode · ZCode · OpenCl
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b23405dd17a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6bc2b195c656` · [字段定义](../../DATASET.md)*

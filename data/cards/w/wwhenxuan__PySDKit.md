@@ -1,6 +1,6 @@
 # wwhenxuan/PySDKit
 
-⭐ 227 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/wwhenxuan/PySDKit) · [官网](https://pysdkit.readthedocs.io/en/stable/index.html) · 个人维护
+⭐ 228 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/wwhenxuan/PySDKit) · [官网](https://pysdkit.readthedocs.io/en/stable/index.html) · 个人维护
 
 **面向信号分解算法的 Python 库：一维/多维信号与图像分解**
 

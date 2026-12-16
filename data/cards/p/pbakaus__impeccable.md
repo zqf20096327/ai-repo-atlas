@@ -1,10 +1,10 @@
 # pbakaus/impeccable
 
-⭐ 126,728 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
+⭐ 127,035 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
 
-**为编码 agent 提供设计词汇与审查命令，拦截 AI 风格化缺陷**
+**为编码 agent 提供设计词汇与检查技能，减少 AI 生成界面的套路化输出**
 
-以 agent 技能形式安装到 Claude Code、Codex CLI、Gemini CLI 等 20 余种编码工具中的设计工具集：提供 24 个命令，分 Steer（bolder/quieter/typeset 等方向控制）、Review（critique 评分、audit 检查可访问性与性能）、Finish（polish/harden）等类。内置 63 条确定性规则的设计检测器，无需 LLM 与 API key，可在 agent hook、CI CLI（含 GitHub code scanning/SARIF 上传）与 Chrome 扩展三种方式中运行。需 Node 仅为支持 npx，检测引擎为独立二进制。
+以 agent 技能形式安装到编码工具中的设计工作流集合：24 个斜杠命令分为 Steer（bolder/quieter/typeset 等方向调整）、Review（critique 评分 UX、audit 技术审计）与 Finish（polish/harden/adapt 等收尾）三类；内置 63 条确定性规则的 slop 检测器，无 LLM、无 API key，可在 agent hook、CI/CLI、浏览器扩展三种方式运行。通过 npx 安装，支持 Claude Code、Codex CLI、GitHub Copilot 等 20 余种编码工具，也可用 git submodule 或手动复制分发；无 Node 时引擎以自包含二进制运行。主要面向已有界面组件的迭代打磨。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 24 个斜杠命令覆盖设计方向控制、UX 评审与交付前打磨
-- 63 条确定性设计规则检测器，无需 LLM 与 API key
-- CLI 支持 --json/--sarif 输出与 GitHub code scanning 集成
-- Live 模式在浏览器中选中元素并热替换变体回写源码
+- 24 个斜杠命令覆盖设计方向调整、UX 评审与上线收尾
+- 63 条确定性规则的 slop 检测器，无需 LLM 与 API key
+- 支持 agent hook、CI/CLI（含 GitHub code scanning SARIF 上传）、浏览器扩展三种运行方式
+- 支持 20 余种编码工具，提供 npm、submodule、手动复制多种安装路径
 
 ## 适用场景
 
-- 让编码 agent 生成的前端页面避开模板化的默认设计
-- 在 CI 中对 UI 目录或渲染页面跑设计检查并在 PR 上标注
-- 团队通过 git submodule 固定版本共享同一套设计规则
+- 让编码 agent 生成页面时避免千篇一律的默认样式
+- 在 CI 中对 UI 文件做可访问性与质量检查并在 PR 上标注
+- 在浏览器中选中元素实时切换设计变体并写回源码
+- 对已有组件做上线前的 polish 与 edge case 加固
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's
+> L11: It installs the skills for your coding tools. No account needed.
 > L15: Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google An
-> L78: **In your agent.** The design hook scans every UI file your agent edits and hands the findings back before the agen
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `52d5061144e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d75a286b4b3b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Manishkatel/Freedom_LoRA
 
-⭐ 5 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Manishkatel/Freedom_LoRA) · 个人维护
+⭐ 6 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Manishkatel/Freedom_LoRA) · 个人维护
 
 **让 SDXL 正确画出施工 PPE 装备的 92.7M 参数 LoRA**
 

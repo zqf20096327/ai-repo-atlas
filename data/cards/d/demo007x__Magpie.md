@@ -1,6 +1,6 @@
 # demo007x/Magpie
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/demo007x/Magpie) · [官网](https://demo007x.github.io/Magpie/) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/demo007x/Magpie) · [官网](https://demo007x.github.io/Magpie/) · 个人维护 · 中文 README
 
 **macOS/Windows 划词即取 AI 翻译/解释/总结的悬浮条工具**
 

@@ -1,6 +1,6 @@
 # voxel51/voxelgpt
 
-⭐ 255 · Python · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/voxel51/voxelgpt) · [官网](https://gpt.fiftyone.ai) · 组织维护
+⭐ 255 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/voxel51/voxelgpt) · [官网](https://gpt.fiftyone.ai) · 组织维护
 
 **用自然语言查询视觉数据集与 FiftyOne 文档的 AI 助手插件**
 

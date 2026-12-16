@@ -1,6 +1,6 @@
 # AskTheWay/dsh-auto-memory
 
-⭐ 140 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AskTheWay/dsh-auto-memory) · 个人维护 · 中文 README
+⭐ 142 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AskTheWay/dsh-auto-memory) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供 Claude Code 式持久记忆的插件**
 

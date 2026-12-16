@@ -1,6 +1,6 @@
 # charlie12345/vLLM-AMD
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/charlie12345/vLLM-AMD) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/charlie12345/vLLM-AMD) · 个人维护
 
 **面向 AMD Strix/Gorgon Halo 的 vLLM 插件推理引擎**
 

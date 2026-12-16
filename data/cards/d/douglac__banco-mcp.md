@@ -1,6 +1,6 @@
 # douglac/banco-mcp
 
-⭐ 36 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/douglac/banco-mcp) · [官网](https://github.com/douglac/banco-mcp) · 个人维护
+⭐ 37 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/douglac/banco-mcp) · [官网](https://github.com/douglac/banco-mcp) · 个人维护
 
 **连接巴西 30+ 银行 Open Finance 数据到 AI agent 的 MCP 服务**
 

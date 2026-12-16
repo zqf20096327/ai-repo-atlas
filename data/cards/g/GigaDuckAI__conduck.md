@@ -1,6 +1,6 @@
 # GigaDuckAI/conduck
 
-⭐ 40 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/GigaDuckAI/conduck) · [官网](https://conduck.com) · 组织维护
+⭐ 41 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/GigaDuckAI/conduck) · [官网](https://conduck.com) · 组织维护
 
 **跨 Apple 设备的原生 AI 聊天客户端：自带密钥直连你选的模型**
 

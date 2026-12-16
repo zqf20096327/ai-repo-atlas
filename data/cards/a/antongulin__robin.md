@@ -1,6 +1,6 @@
 # antongulin/robin
 
-⭐ 73 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/antongulin/robin) · [官网](https://www.robinreview.dev) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/antongulin/robin) · [官网](https://www.robinreview.dev) · 个人维护
 
 **以 GitHub Action 形式为 PR 提供免费 AI 代码评审的机器人**
 

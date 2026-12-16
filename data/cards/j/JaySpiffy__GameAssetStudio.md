@@ -1,6 +1,6 @@
 # JaySpiffy/GameAssetStudio
 
-⭐ 414 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
+⭐ 424 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
 
 **本地生成 2D 游戏美术资产的开源套件：精灵、动画、音频直出引擎**
 

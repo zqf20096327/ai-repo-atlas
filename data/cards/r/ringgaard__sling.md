@@ -1,6 +1,6 @@
 # ringgaard/sling
 
-⭐ 179 · C++ · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/ringgaard/sling) · 个人维护
+⭐ 180 · C++ · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/ringgaard/sling) · 个人维护
 
 **框架语义解析器：为文本生成框架语义标注以扩充知识库**
 

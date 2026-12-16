@@ -1,6 +1,6 @@
 # Sociaro-Research/open-media-gateway
 
-⭐ 38 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Sociaro-Research/open-media-gateway) · [官网](https://sociaro.com) · 组织维护
+⭐ 38 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Sociaro-Research/open-media-gateway) · [官网](https://sociaro.com) · 组织维护
 
 **统一 API 网关：一次接入即可跨多家供应商生成图像/视频/语音/音乐**
 

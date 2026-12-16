@@ -1,6 +1,6 @@
 # yldm-tech/kando
 
-⭐ 131 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
+⭐ 131 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
 
 **从目标语言视频学语言的桌面应用：转录、翻译、双语字幕**
 

@@ -1,6 +1,6 @@
 # kstevica/captain-claw
 
-⭐ 204 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
+⭐ 204 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
 
 **自托管多 agent 编排平台：团队与个人用一套面板指挥 AI agent 舰队**
 

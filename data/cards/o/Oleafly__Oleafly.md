@@ -1,10 +1,10 @@
 # Oleafly/Oleafly
 
-⭐ 1,420 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
+⭐ 1,427 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
 
-**面向科研写作的开源 LaTeX/Typst/Markdown 协作编辑器**
+**开源科研写作 IDE：LaTeX/Typst/Markdown 编辑、协作与 AI agent**
 
-开源科研写作工作区，含桌面应用（macOS/Windows/Linux）、实验室自托管的实时协作服务器、CLI 工具与浏览器视图。支持 LaTeX/Typst/Markdown 编译（内置 Tectonic、Typst、Pandoc），每个项目为 Git 仓库并自动存档检查点；提供 1,700+ 模板、Zotero 引用、五个学术检索源、Preflight 提交前检查。AI 部分：可选接入 Claude Code、Codex 等 15 个 CLI agent 或任意本地/托管模型，每次改动以可审阅的 diff 呈现；文献综述等 Research Tasks 为实验特性且默认关闭。服务器为单个 Rust 二进制，使用 SQLite。
+面向科研写作的开源工作区，包含桌面端应用（macOS/Windows/Linux）、实验室自托管的实时协作服务器、命令行工具和浏览器端视图。内置 LaTeX/Typst/Markdown 编译（Tectonic/Typst/Pandoc 集成，可选 TeX Live 等完整发行版）、Git 仓库与自动检查点、1700+ 模板、Zotero 引用、arXiv/Semantic Scholar 等文献检索、Preflight 投稿检查。AI 部分为可选：可接入 Claude Code 等 CLI agent 或自连接模型/本地模型，每次改动以可审查的 diff 呈现。许可证为 AGPL v3。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时协作：共享光标、评论、聊天、修订追踪与离线合并，服务器一条命令安装
-- Claude Code、Codex 等 15 个 agent 在项目内工作，每次改动均为可审阅 diff
-- 编译零配置（Tectonic/Typst/Pandoc 内置），兼容完整 TeX 发行版
-- Preflight 检查断引用、缺图、盲审泄露与 PDF/UA
+- 桌面端、自托管协作服务器、CLI 与浏览器视图四形态
+- 内置 Tectonic/Typst/Pandoc 编译，可选接 TeX Live/MiKTeX 等完整发行版
+- 支持 Claude Code、Codex、Gemini CLI 等 15 个兼容 agent，改动以 diff 审查
+- 服务器单条命令安装，支持 GitHub/OIDC 登录与离线合并
 
 ## 适用场景
 
-- 实验室自建服务器供多人实时协作写论文
-- 从 Overleaf 导入项目并保持双向 Git 同步
-- 让 AI agent 在项目内执行文献综述或修改稿任务
-- 提交前检查盲审泄露与无障碍问题
+- 实验室自建实时协作写作服务器替代托管服务
+- 长期 LaTeX 论文项目用 Git 检查点与 Preflight 管理投稿
+- 让 CLI agent 在项目内辅助修改并逐条审查 diff
+- 从 Overleaf/Word/arXiv 源导入既有项目继续写作
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 ## 证据(README 行号)
 
-> L15: **A live collaborative LaTeX, Typst & Markdown editor for research.**
 > L17: Oleafly is a free, open-source workspace for scientific research writing. It includes a desktop agentic development
 > L46: - Claude Code, Codex and 13 more agents work inside your project, or connect any model, local ones included. AI is 
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `16411c30ac83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c1c8ec05d46b` · [字段定义](../../DATASET.md)*

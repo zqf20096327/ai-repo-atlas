@@ -1,6 +1,6 @@
 # mengjian-github/xiaomo-starter-kit
 
-⭐ 365 · 推送 2026-02-01 · [GitHub](https://github.com/mengjian-github/xiaomo-starter-kit) · [官网](https://xiaomo.dev) · 个人维护 · 中文 README
+⭐ 364 · 推送 2026-02-01 · [GitHub](https://github.com/mengjian-github/xiaomo-starter-kit) · [官网](https://xiaomo.dev) · 个人维护 · 中文 README
 
 **中文用户友好的 OpenClaw AI 私人助手预配置模板**
 

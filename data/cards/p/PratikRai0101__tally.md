@@ -1,6 +1,6 @@
 # PratikRai0101/tally
 
-⭐ 6 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PratikRai0101/tally) · [官网](https://tally-site.vercel.app) · 个人维护
+⭐ 7 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PratikRai0101/tally) · [官网](https://tally-site.vercel.app) · 个人维护
 
 **macOS 菜单栏应用：汇总 AI 编码订阅的额度、重置与花费**
 

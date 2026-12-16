@@ -1,6 +1,6 @@
 # l8cv/BusterX
 
-⭐ 55 · Python · BSD-3-Clause · 推送 2026-11-13 · [GitHub](https://github.com/l8cv/BusterX) · 个人维护
+⭐ 56 · Python · BSD-3-Clause · 推送 2026-11-13 · [GitHub](https://github.com/l8cv/BusterX) · 个人维护
 
 **面向研究者的 MLLM 生成内容检测与解释方法及数据集**
 

@@ -1,6 +1,6 @@
 # JackWilson-AI/PDFReview
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JackWilson-AI/PDFReview) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JackWilson-AI/PDFReview) · 个人维护 · 中文 README
 
 **VS Code 内 Word 式 PDF 批注，同步 AI 清单与流式翻译**
 

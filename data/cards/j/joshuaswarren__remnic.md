@@ -1,6 +1,6 @@
 # joshuaswarren/remnic
 
-⭐ 251 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joshuaswarren/remnic) · [官网](https://remnic.ai) · 个人维护
+⭐ 252 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joshuaswarren/remnic) · [官网](https://remnic.ai) · 个人维护
 
 **给 AI agent 提供本地化共享记忆与上下文存储**
 

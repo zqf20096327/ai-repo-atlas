@@ -1,6 +1,6 @@
 # arn-c0de/Crawllama
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/arn-c0de/Crawllama) · 个人维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/arn-c0de/Crawllama) · 个人维护
 
 **本地优先的 AI 研究代理：结合网络搜索与 RAG 回答问题**
 

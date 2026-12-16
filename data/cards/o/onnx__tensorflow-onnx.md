@@ -2,9 +2,9 @@
 
 ⭐ 2,564 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/onnx/tensorflow-onnx) · 组织维护
 
-**开发者用的 TensorFlow 系模型转 ONNX 格式转换工具**
+**将 TensorFlow/Keras/tfjs/tflite 模型转换为 ONNX 的工具**
 
-tf2onnx 将 TensorFlow 2.x、Keras、TensorFlow.js（实验性）与 TFLite 模型转换为 ONNX 格式，提供命令行与 Python API 两种方式。转换过程包括 protobuf 格式转换、类型映射、子图重写（如 transpose/lstm）、逐算子处理与图优化（去除冗余算子、融合算子等）。支持 saved model、checkpoint、graphdef 等输入格式，可用 --opset 指定 ONNX opset，支持 --large_model 大模型与自定义算子映射。tfjs 支持为实验性，非所有模型都能成功转换。
+tf2onnx 通过命令行或 Python API 将 TensorFlow 2.x、Keras、TensorFlow.js 与 tflite 模型转换为 ONNX 格式。支持 saved_model、checkpoint、graphdef 等输入格式，可指定目标 opset（默认 15）、转置 NCHW/NHWC、处理自定义算子域与大模型导出。通过 pypi、github 或源码安装；tensorflow.js 支持为实验性，且 TensorFlow 算子多于 ONNX，并非所有模型都能成功转换。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ tf2onnx 将 TensorFlow 2.x、Keras、TensorFlow.js（实验性）与 TFLite 模�
 
 ## 能力要点
 
-- 支持 saved model/checkpoint/graphdef/tflite/tfjs 多种输入格式
-- 提供 CLI（tf2onnx 命令）与 Python API（from_keras/from_function/from_graph_def/from_tflite）
-- 图优化步骤：移除冗余算子、消除 transpose、去重常量、算子融合
-- 支持自定义算子映射与 --large_model 外部张量存储
+- 支持 saved_model、checkpoint、graphdef、tfjs、tflite 五种输入格式转换
+- 支持 --opset 指定目标 opset，默认 opset-15
+- 支持 --inputs-as-nchw/--outputs-as-nchw 布局转置与自定义算子域标记
+- 提供 --dequantize（tflite 量化模型转 float32，实验性）与 --large_model
 
 ## 适用场景
 
-- 把 TensorFlow/Keras 训练好的模型转成 ONNX 供其他运行时推理
-- 将移动端 TFLite 模型转回 ONNX 格式
-- 验证转换后模型与原 TensorFlow 模型输出一致性（run_pretrained_models.py）
+- 把 TensorFlow 训练的模型导出为 ONNX 供其他运行时使用
+- 转换移动端 tflite 模型为 ONNX 格式
+- 将 tfjs 浏览器模型迁移到 ONNX 生态（实验性）
 
 ## 场景标签
 
- · 领域:深度学习/模型互操作工具
+ · 领域:深度学习工具/模型互操作
 
 ## 证据(README 行号)
 
-> L1: # tf2onnx - Convert TensorFlow, Keras, Tensorflow.js and Tflite models to ONNX.
 > L5: tf2onnx converts TensorFlow (tf-2.x), keras, tensorflow.js and tflite models to ONNX via command
 > L6: line or python api.
+> L66: ## Installation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `55b70ce471ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `13a6c727661e` · [字段定义](../../DATASET.md)*

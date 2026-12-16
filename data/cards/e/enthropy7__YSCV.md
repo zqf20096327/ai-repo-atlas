@@ -1,6 +1,6 @@
 # enthropy7/YSCV
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
+⭐ 64 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
 
 **边缘设备 CPU 推理的纯 Rust 计算机视觉/深度学习框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

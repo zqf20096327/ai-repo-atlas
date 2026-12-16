@@ -1,6 +1,6 @@
 # 0xCodez/all-uncensored-ai
 
-⭐ 27 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/0xCodez/all-uncensored-ai) · [官网](https://beyond-media.ai/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/0xCodez/all-uncensored-ai) · [官网](https://beyond-media.ai/) · 个人维护
 
 **一条命令为本机硬件挑选、安装并调优本地无审查 LLM**
 

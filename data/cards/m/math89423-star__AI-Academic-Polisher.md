@@ -1,6 +1,6 @@
 # math89423-star/AI-Academic-Polisher
 
-⭐ 14 · Python · MIT · 推送 2026-04-28 · [GitHub](https://github.com/math89423-star/AI-Academic-Polisher) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-04-28 · [GitHub](https://github.com/math89423-star/AI-Academic-Polisher) · 个人维护 · 中文 README
 
 **学术论文 AI 润色系统：文本流式与 Word/PDF 并发润色**
 

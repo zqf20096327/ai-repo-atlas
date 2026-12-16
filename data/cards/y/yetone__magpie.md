@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 48,997 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 49,261 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**本地网关池化多订阅，供任意 agent 共用**
+**把已购各订阅计划池化成统一本地网关，供任意 agent 使用**
 
-magpie 是一个本地网关应用：把用户为各 agent 购买的订阅与 API key 汇聚到 127.0.0.1:3425，该网关实现 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 四种协议并在其间互译，含流式、工具调用与推理。代理端配置由 magpie 原子化改写；配额用尽时按路由组（smart/order/rotate/usage/pace 五种模式）切换到下一账号或模型。另提供本地运行的隐私脱敏（默认关闭）、订阅发现与卸载还原机制。支持 macOS/Windows/Linux/Docker/Termux。
+magpie 是一个本地网关应用：将用户已付费的订阅（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）、API key 与本地模型汇成一处，在 127.0.0.1:3425 提供 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 四种协议并相互转换。每个 agent 指向该网关即可任选模型；配额耗尽时按路由组在账户与模型间故障转移；另有本地隐私掩码、订阅账号读取开关、5 种路由模式与每 key 独立代理。支持菜单栏/窗口/TUI/Web UI/CLI 形态，可卸载并还原 agent 配置。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@ magpie 是一个本地网关应用：把用户为各 agent 购买的订阅与 AP
 
 ## 能力要点
 
-- 本地网关翻译 OpenAI/Anthropic/Gemini 四种协议，含流式与工具调用
-- 路由组五种模式（smart/order/rotate/usage/pace）做配额用尽的账号切换
-- 本地脱敏：密钥/密码/邮箱在请求离开前替换为占位符并回填
-- 从 agent 本地登录文件与系统钥匙串读取订阅，可关闭
+- 本地网关翻译 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议，含流式、工具调用与推理
+- 路由组 5 种模式（smart/order/rotate/usage/pace）实现配额耗尽后的账户与模型切换
+- 本地隐私掩码：键值在请求离开本机前替换为占位符，回复中还原，内存保存不上盘
+- 从 agent 的登录文件/Keychain 发现订阅并作为 provider 提供给其他 agent
 
 ## 适用场景
 
-- 多个 agent 共用多个已付费订阅与 key
-- 某订阅配额用完时自动切换到下一账号或模型
-- 不让 API key 等敏感值发送给模型厂商
+- 我买了多个订阅计划，想让每个 agent 都能用上全部额度
+- 一个 provider 配额用完时自动切到下一个账户，不让 agent 报错
+- 让 prompt 里的密钥和隐私信息在本机先被掩码再发出
+- 为不同 agent 统一管理模型列表并一键切换 Profile
 
 ## 场景标签
 
@@ -45,7 +46,7 @@ magpie 是一个本地网关应用：把用户为各 agent 购买的订阅与 AP
 
 > L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L35: It's for you if you use more than one agent, more than one provider, or more than one account. If you use one agent
+> L113: > **Presets include** Anthropic · OpenAI · Google Gemini · Google Vertex AI · Amazon Bedrock (runtime and Mantle) 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fc6348ce154a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b09ab664e054` · [字段定义](../../DATASET.md)*

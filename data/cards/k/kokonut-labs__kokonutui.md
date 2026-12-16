@@ -1,10 +1,10 @@
 # kokonut-labs/kokonutui
 
-⭐ 2,482 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
+⭐ 2,491 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
 
-**为开发者提供 100+ 开源 AI 聊天与 agent React 组件**
+**为开发者提供 100+ 个 AI 聊天与 agent 界面的 React 组件**
 
-以 shadcn/ui registry 形式分发的 React 组件库：把组件源码写入用户项目的 components/kokonutui/ 目录并安装依赖，代码归用户所有。组件基于 Tailwind CSS、Motion 与 shadcn/ui 构建，覆盖 AI（工具调用、工具审批、模型选择器、内联引用、语音）、按钮、卡片、输入、导航等类别，每个组件附在线演示与文档。支持通过 shadcn MCP 服务器或自有 MCP 服务器供 Claude Code、Cursor 等编辑器内 agent 搜索安装。另含付费的 Pro 版组件与 Next.js 模板。
+一个基于 shadcn/ui registry 的开源 React 组件库，组件用 Tailwind CSS、Motion 与 shadcn/ui 构建，覆盖工具调用、审批、模型选择、内联引用、语音等 AI 界面场景，另含按钮、卡片、输入、导航、媒体、反馈等类别。通过在 components.json 中添加命名空间后由 shadcn CLI 安装，源码写入使用者的代码库；也可从本仓库直接安装。支持通过 shadcn MCP 服务器或自身的 MCP 服务器供 Claude Code、Cursor、VS Code、Codex 搜索和安装组件。另有 Pro 付费产品线提供完整 Next.js 模板。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 100+ 组件以 shadcn/ui registry 分发，源码写入用户代码库
-- AI 类组件：工具调用、工具审批、Diff Review、模型选择器、内联引用、语音
-- 提供自有 MCP 服务器，供 agent 搜索并安装组件
-- 每个组件附在线演示、源码与依赖说明
+- 100+ 组件基于 Tailwind CSS、Motion 与 shadcn/ui 构建
+- 通过 shadcn CLI 安装，源码直接写入使用者代码库
+- 提供 MCP 服务器供 AI 编辑器搜索与安装组件
+- 每个组件有在线 demo、源码与依赖说明
 
 ## 适用场景
 
 - 为 AI 聊天或 agent 应用搭建前端界面
-- 在 Claude Code/Cursor 中让 agent 直接检索并安装组件
-- 快速获得工具审批、模型选择等 AI 交互模式的前端实现
+- 用 shadcn 工作流把组件源码纳入自己的项目维护
+- 让 Claude Code/Cursor 等编辑器通过 MCP 自动安装 UI 组件
 
 ## 场景标签
 
- · 领域:前端开发/AI 应用 UI
+ · 领域:前端开发/UI 组件库
 
 ## 证据(README 行号)
 
 > L7:  Open-source React components for AI chat and agents, and the inputs, cards and buttons around them.
-> L67: Claude Code, Cursor, VS Code and Codex can search and install Kokonut UI components through the shadcn MCP server, 
+> L8:  100+ components built with Tailwind CSS, Motion and shadcn/ui. Your agent or the shadcn CLI installs them, and they
+> L17: Kokonut UI is a shadcn/ui registry. Add the namespace to your `components.json`:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `caeb8482347b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d5e1f4941fa3` · [字段定义](../../DATASET.md)*

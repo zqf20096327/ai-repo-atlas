@@ -1,6 +1,6 @@
 # vinyzu-archive/Botright
 
-⭐ 1,052 · Python · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/vinyzu-archive/Botright) · 个人维护
+⭐ 1,051 · Python · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/vinyzu-archive/Botright) · 个人维护
 
 **基于 Playwright 的反检测浏览器自动化与免费验证码求解框架**
 

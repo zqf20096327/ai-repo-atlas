@@ -1,6 +1,6 @@
 # Sasha-xdd/llm-jailbreak-hub
 
-⭐ 113 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Sasha-xdd/llm-jailbreak-hub) · 个人维护
+⭐ 116 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/Sasha-xdd/llm-jailbreak-hub) · 个人维护
 
 **面向 AI 安全审查者的越狱提示词集合与对比测试工具**
 

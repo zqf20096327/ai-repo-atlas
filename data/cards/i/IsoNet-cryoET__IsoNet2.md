@@ -1,6 +1,6 @@
 # IsoNet-cryoET/IsoNet2
 
-⭐ 40 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/IsoNet-cryoET/IsoNet2) · [官网](https://doi.org/10.64898/2025.12.09.693325) · 组织维护
+⭐ 41 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/IsoNet-cryoET/IsoNet2) · [官网](https://doi.org/10.64898/2025.12.09.693325) · 组织维护
 
 **冷冻电子断层成像的深度学习校正工具，供结构生物学研究者使用**
 

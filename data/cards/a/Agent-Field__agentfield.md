@@ -1,6 +1,6 @@
 # Agent-Field/agentfield
 
-⭐ 2,709 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Agent-Field/agentfield) · [官网](http://www.agentfield.ai) · 组织维护
+⭐ 2,713 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Agent-Field/agentfield) · [官网](http://www.agentfield.ai) · 组织维护
 
 **把 AI agent 作为 API 服务运行、治理与观测的控制平面框架**
 

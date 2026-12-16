@@ -1,6 +1,6 @@
 # junforge-dev/voxplane
 
-⭐ 292 · Python · 推送 2026-12-13 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
+⭐ 292 · Python · 推送 2026-12-16 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
 
 **面向影像科与研究的跨平台 DICOM 阅片工作台，含本地 AI 分割**
 

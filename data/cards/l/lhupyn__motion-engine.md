@@ -1,6 +1,6 @@
 # lhupyn/motion-engine
 
-⭐ 40 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lhupyn/motion-engine) · [官网](https://lhupyn.github.io/motion-engine/) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lhupyn/motion-engine) · [官网](https://lhupyn.github.io/motion-engine/) · 个人维护
 
 **为 TalkingHead 虚拟形象生成表情与肢体动作的决策引擎库**
 

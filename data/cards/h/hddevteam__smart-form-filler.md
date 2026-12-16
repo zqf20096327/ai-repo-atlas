@@ -1,6 +1,6 @@
 # hddevteam/smart-form-filler
 
-⭐ 47 · JavaScript · ISC · 推送 2026-12-05 · [GitHub](https://github.com/hddevteam/smart-form-filler) · [官网](https://hddevteam.github.io/smart-form-filler/) · 组织维护 · 中文 README
+⭐ 47 · JavaScript · ISC · 推送 2026-12-16 · [GitHub](https://github.com/hddevteam/smart-form-filler) · [官网](https://hddevteam.github.io/smart-form-filler/) · 组织维护 · 中文 README
 
 **浏览器扩展：用 AI 抽取网页数据并自动填写表单**
 

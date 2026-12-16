@@ -1,6 +1,6 @@
 # BoundaryML/baml
 
-⭐ 9,688 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BoundaryML/baml) · [官网](https://boundaryml.com/explore) · 组织维护
+⭐ 9,693 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BoundaryML/baml) · [官网](https://boundaryml.com/explore) · 组织维护
 
 **面向 agent 开发的领域编程语言，减少模型输出错误**
 

@@ -1,10 +1,10 @@
 # 0xMassi/webclaw
 
-⭐ 2,487 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
+⭐ 2,493 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
 
-**本地网页内容提取工具：为 LLM 生成干净的 markdown/JSON**
+**为 LLM 与 AI agent 提供本地网页抓取与内容提取的 Rust 工具**
 
-用 Rust 编写的网页抓取与内容提取工具，将 URL 转为 markdown、JSON 及面向 LLM 的文本。提供 CLI、REST API、MCP server、Python 绑定与可自托管服务器。功能包括单页抓取、爬取、CSS/XPath 选择、表格转 JSON、按文本查找元素、按问题筛选内容、生成 RAG 分块与编号引用。提供 Homebrew、预编译二进制、Docker、Cargo、npm 安装器与 Python wheel。
+webclaw 是一个本地优先的网页内容提取工具，把 URL 转为干净的 markdown、JSON 与面向 LLM 的上下文。提供 CLI、REST API、MCP server 与 Python 绑定，可通过 npx 安装器接入 Claude Code、Claude Desktop、Cursor 等 MCP 兼容客户端，也可自托管 OSS server。功能覆盖单页抓取、爬取、CSS/XPath 选择器取值、表格转 JSON、按文本/正则找元素并扩展相似元素、按问题保留相关段落、生成带重叠的 RAG 分块与编号引用。托管 API webclaw.io 与本仓库开源版并存。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- CLI、MCP server、REST API、SDK 多形态交付，可通过 MCP 接入 Claude Code、Cursor 等工具
-- 支持 CSS/XPath 选择器、表格 JSON、文本查找与相似元素泛化
-- --query 按问题评分段落，--chunk 生成带 heading_path 的 RAG 分块
-- 无需 API key 的本地提取，支持自托管服务器
+- CLI/MCP server/REST API/Python 绑定多种接入形式
+- CSS 与 XPath 选择器、表格 JSON、find-text/--similar 批量元素选取
+- --query 按问题打分保留段落，--chunk 生成 RAG 分块
+- 预编译二进制（macOS/Linux/Windows）、Homebrew、Cargo、Docker 多渠道分发
 
 ## 适用场景
 
-- 为 AI agent 或 RAG 管道抓取网页并生成 LLM 可用的上下文
-- 提取页面数据表格或结构化字段为 JSON
-- 将文档站爬取并分块后导入检索索引
+- 为 AI agent 与 RAG 管道准备干净的网页上下文与检索分块
+- 通过 MCP 在 Claude/Cursor 等客户端里抓取网页
+- 提取页面表格、字段与相似元素为结构化 JSON
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  Turn websites into clean markdown, JSON, and LLM-ready context.
 > L10:  CLI, MCP server, REST API, and SDKs for AI agents and RAG pipelines.
 > L31: webclaw.io is the hosted web extraction API for webclaw. This repo contains the open-source CLI, MCP server, extrac
+> L47: Use it from the terminal, wire it into Claude/Cursor through MCP, call the hosted API from your app, or self-host t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `07a07dfc9488` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a5ff97bfc516` · [字段定义](../../DATASET.md)*

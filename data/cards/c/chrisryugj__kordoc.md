@@ -1,10 +1,10 @@
 # chrisryugj/kordoc
 
-⭐ 3,338 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
+⭐ 3,341 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**让 AI 读写韩国公文：HWP/HWPX/PDF 等转 Markdown 与回写**
+**供 AI 与开发者读取、生成韩国公文（HWP/HWPX/PDF 等）的转换工具**
 
-面向韩国公文场景的文档解析与生成工具包：将 HWP 3.x/5.x、HWPX、HWPML、PDF、Office、扫描图片转为 Markdown、IR、RAG 分块等结构化输出，并从 Markdown 生成 HWPX/HWP 公文，支持样式保留编辑、字段填写、新旧对照、机构样式包与公文校验。以库、CLI、HTTP API、MCP 服务器（23 个工具）形式提供，可注册到 Claude Desktop、Cursor 等客户端；离线模式下 OCR 在本地 CPU 运行、无需 API key。
+将 HWP·HWPX·HWPML·PDF·Office 文档与扫描图片解析为 Markdown、结构化数据与 RAG 分块，并将 Markdown 写回 HWPX/HWP 公文，支持表格结构读取、本地 OCR（含手写识别）、格式保留补丁、表单填写、新旧对照与文档检视。以 Node.js 库、CLI、HTTP API、MCP 服务器四种形式提供，可通过 setup 命令向 Claude Desktop、Claude Code、Cursor、Codex 等 MCP 客户端注册，提供 23 个 MCP 工具。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 读取 HWP/HWPX/PDF/Office/扫描图，输出 Markdown·IR·RAG 分块，内置本地 OCR（含手写识别）
-- Markdown 生成 HWPX/HWP，支持样式保留补丁、字段/按钮框填写、公文预设与报告版式
-- MCP 服务器提供 23 个工具，npx setup 自动注册到已安装的 AI 客户端
-- KORDOC_OFFLINE=1 封闭网络运行，OCR 本地 CPU 无需 API key
+- 读取 HWP/HWPX/PDF/Office/扫描图片为 Markdown、IR 与 RAG 分块
+- Markdown 生成 HWPX/HWP 公文，支持格式保留补丁与表单填写
+- MCP 服务器形式接入 AI 客户端，提供 23 个工具
+- KORDOC_OFFLINE=1 支持无外网封闭网络运行，本地 OCR 无需 API key
 
 ## 适用场景
 
-- 把机构里的 HWP/PDF/Excel 公文批量转成 Markdown 供 AI 或 RAG 索引使用
-- 在 AI 客户端里让模型读取文件路径直接解析、比对、填写公文表单
-- 按既有公文样式生成新文档并做新旧条文对照
-- 封闭网络环境下离线解析扫描件
+- 把机构里的 HWP/HWPX 公文批量转成 Markdown 供 AI 读取
+- 为 RAG 索引生成带标题路径的结构化分块
+- 让 AI 客户端通过 MCP 读取、比较、填写公文
+- 离线封闭网络环境下的公文解析
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`RAG` `OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPT·PPTX, ODT, 이미지(PNG·JPG·WebP·TIFF·GIF·
-> L45: |Claude Desktop·Claude Code·Cursor·Codex 등|`npx -y kordoc@latest setup`: 설치된 클라이언트를 찾아 MCP를 등록합니다|
+> L41: ### AI 에이전트에 연결
+> L53: 클라이언트를 다시 시작하면 파싱·비교·생성·검수·렌더 등 **23개 도구**를 씁니다. 등록이 안 되면 수동 MCP 등록과 설치 문제 해결을 보세요.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `3c38d3a70c45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7bca0870e162` · [字段定义](../../DATASET.md)*

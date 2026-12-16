@@ -1,6 +1,6 @@
 # pardnchiu/Agenvoy
 
-⭐ 738 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
+⭐ 743 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
 **本地常驻 AI agent harness：一句话生成工具并共享给其他 agent**
 

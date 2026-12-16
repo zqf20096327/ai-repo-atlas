@@ -1,6 +1,6 @@
 # molly554/whiteboard-ai-tutor
 
-⭐ 616 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
+⭐ 621 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
 
 **白板 AI 家教与 LLM 教学能力基准（6 模型 288 次生成）**
 

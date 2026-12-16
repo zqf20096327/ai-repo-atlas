@@ -1,6 +1,6 @@
 # voocel/openclaw-mini
 
-⭐ 702 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/voocel/openclaw-mini) · 个人维护 · 中文 README
+⭐ 701 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/voocel/openclaw-mini) · 个人维护 · 中文 README
 
 **给学习者的 OpenClaw 核心架构极简复现，含 Agent Loop、记忆与网关**
 

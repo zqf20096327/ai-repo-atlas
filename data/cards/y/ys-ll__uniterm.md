@@ -1,10 +1,10 @@
 # ys-ll/uniterm
 
-⭐ 1,424 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
+⭐ 1,426 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
 
-**内置 AI Agent 的一体化终端：SSH/SFTP/RDP/数据库/K8s 等 30+ 协议**
+**内置 AI Agent 的跨平台多协议终端，覆盖 SSH/远程桌面/数据库/容器**
 
-基于 Wails v3（Go + Vue 3）的跨平台远程管理终端，覆盖终端、文件传输、远程桌面、数据库客户端、容器/Kubernetes 管理与服务器监控。AI 部分：内置于终端的自主 Agent 可多轮规划并执行 shell 命令，侧边栏对话接入 Anthropic/OpenAI 兼容 API；执行权限分四级可调；内置 MCP Server 供外部 AI 工具（Claude Code 等）在已保存连接上执行命令与传文件且凭据不出应用；支持技能工作流与实时智能补全。提供 Windows/macOS/Linux/Android 预编译包、多包管理器安装及 Docker Web 多租户部署。
+跨平台终端工具，覆盖远程终端（SSH/Telnet/Mosh/串口）、文件传输（SFTP/SCP/SMB/S3/WebDAV 等）、远程桌面（RDP/VNC/SPICE）、30+ 种数据库客户端与 Kubernetes/Docker/Podman 容器管理。AI Agent 可多轮规划并执行 shell 命令，提供四种执行监督模式、内置 MCP Server（供 Claude Code 等外部 Agent 在已保存连接上操作）、技能工作流与输入补全。提供 Windows/macOS/Linux/Android 预编译包、多包管理器安装与 Docker 多租户部署，可从源码构建。作者自述为业余维护的个人项目。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自主 AI Agent 多轮规划执行 shell 命令，权限分级（Bypass 到全部确认）
-- 内置 MCP Server，外部 AI agent 可操作已保存连接且凭据不出应用
-- 30+ 数据库接入，支持 AI 自然语言查询与数据编辑
-- 跨平台预编译包 + Docker Web 多租户部署，加密云同步五种方式
+- 30+ 协议：SSH/SFTP/RDP/VNC/串口/数据库/Kubernetes 等
+- 自主 AI Agent 多轮执行 shell 命令，四种监督模式可选
+- 内置 MCP Server，外部 Agent 凭据不出应用
+- 五模式加密云同步与 11 语言界面
 
 ## 适用场景
 
-- 用一个客户端统一管理服务器 SSH、SFTP、远程桌面和数据库连接
-- 在终端里让 AI Agent 代为排查问题、执行多步命令
-- 通过 Web 端给团队成员每人一个隔离的工作区
-- 管理 Kubernetes 集群资源、Pod 日志与容器镜像
+- 一站式管理服务器 SSH 连接与 SFTP 文件传输
+- 用自然语言让 AI Agent 在终端执行运维任务
+- 集中管理 Kubernetes 集群与多种容器运行时
+- 通过 AI 自然语言查询和编辑数据库数据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  The All-in-One Terminal with a Built-in AI Agent SSH, SFTP, RDP, VNC, serial, databases, Kubernetes — 30+ protocols
-> L40: Autonomous AI Agent that independently plans and executes multi-turn shell commands directly in your terminal.
 > L42: - **Autonomous AI Agent** — The AI Agent can plan, execute, observe results, and iterate across multiple rounds of 
+> L45: - **MCP Server** — Built-in MCP server that lets external AI agents (Claude Code, Codex, Gemini CLI, ...) run comma
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `806ecdb987cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `ce53b12e4fe0` · [字段定义](../../DATASET.md)*

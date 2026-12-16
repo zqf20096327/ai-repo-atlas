@@ -1,6 +1,6 @@
 # klaus-2/dsh-redline
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/klaus-2/dsh-redline) · [官网](https://www.npmjs.com/package/dsh-redline) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/klaus-2/dsh-redline) · [官网](https://www.npmjs.com/package/dsh-redline) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的浏览器可视化反馈与设计评审插件**
 

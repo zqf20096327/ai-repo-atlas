@@ -1,6 +1,6 @@
 # bioimage-io/core-bioimage-io-python
 
-⭐ 40 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bioimage-io/core-bioimage-io-python) · [官网](https://bioimage-io.github.io/core-bioimage-io-python) · 组织维护
+⭐ 40 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bioimage-io/core-bioimage-io-python) · [官网](https://bioimage-io.github.io/core-bioimage-io-python) · 组织维护
 
 **生物图像模型的加载、预测与打包 Python 库**
 

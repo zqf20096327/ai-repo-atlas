@@ -1,6 +1,6 @@
 # punkpeye/awesome-mcp-servers
 
-⭐ 99,193 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/punkpeye/awesome-mcp-servers) · [官网](https://glama.ai/mcp/servers) · 个人维护 · 中文 README
+⭐ 99,227 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/punkpeye/awesome-mcp-servers) · [官网](https://glama.ai/mcp/servers) · 个人维护 · 中文 README
 
 **MCP 服务器精选清单：为接入 AI 模型的开发者提供目录**
 

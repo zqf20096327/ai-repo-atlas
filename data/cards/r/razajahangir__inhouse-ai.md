@@ -1,6 +1,6 @@
 # razajahangir/inhouse-ai
 
-⭐ 44 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
 
 **私有硬件上的文档问答自托管问答栈**
 

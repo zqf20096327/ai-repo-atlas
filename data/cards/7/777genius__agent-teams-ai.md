@@ -1,10 +1,10 @@
 # 777genius/agent-teams-ai
 
-⭐ 2,661 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
+⭐ 2,664 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
 
-**把 AI 编码代理组队分工协作的开源桌面工作台**
+**把 AI agent 组队分工的桌面编排工作区**
 
-面向 macOS/Windows/Linux 的开源桌面应用，用于组建与运行 AI 代理团队：以提示词或模板创建最多 30 个代理的团队，指定 lead 与角色，按团队或项目配置运行时与模型，代理间可跨团队协调与任务交接。内置 Kanban 看板、实时代理关系图、任务日志、令牌用量与预算分析、定时调度、终端工作台。通过已安装的 Claude Code/Codex/OpenCode 运行时或订阅/API 接入 300+ 模型、200+ 提供商，亦支持本地 OpenAI 兼容端点；数据本地管理。
+开源桌面应用（macOS/Windows/Linux），用于创建并运行多个 AI agent 团队：从提示或模板生成最多 30 个成员的团队，指派 lead 与角色、设定沟通与交接规则，通过看板、实时图谱、群聊与任务日志追踪执行。支持为每个成员选择运行时与模型，可自动检测已安装的 Claude Code/Codex/OpenCode，也能连接 Cursor、GitHub Copilot 等服务或 Ollama 等本地端点。附带 token 用量与预算分析、定时调度、集成终端。本地优先，无云后端存储代码。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单团队最多 30 个代理，支持 lead 角色、跨团队消息与任务交接
-- 令牌用量与成本分析、按全局/团队/项目设预算与告警阈值
-- 多运行时编排：自动检测 Claude Code/Codex/OpenCode，兼容 Ollama 等本地端点
-- 本地优先工作区，支持 cron 定时调度与团队模板导入导出
+- 单团队最多 30 个 agent，支持角色指派与跨团队交接协调
+- 多运行时编排：自动检测 Claude Code/Codex/OpenCode，可混合连接 200+ 提供商
+- token 用量分析与按团队/项目的预算与告警阈值
+- 本地优先：团队与任务数据由桌面应用本地管理
 
 ## 适用场景
 
-- 用自然语言下达目标，让多个代理团队分工完成开发任务
-- 集中查看各团队任务进度、阻塞项与需要人决策的事项
-- 按团队/项目统计令牌消耗并设置预算上限
-- 定时自动运行代理团队执行周期性工作
+- 给团队 lead 一句话目标，由多个 agent 分工完成开发与 QA
+- 同时使用 Claude Code、Codex、Cursor 等订阅在一个工作区编排任务
+- 为 agent 团队设置月度 token 预算与用量分析
+- 用 cron 定时让 agent 或团队自动执行任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L16:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200
 > L121: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
 > L139: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
-> L140: - **Local and self-hosted models** — use Ollama, LM Studio, llama.cpp, OpenDesign Go, or other supported OpenAI-co
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1a7c36a67bac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1d0964b9149b` · [字段定义](../../DATASET.md)*

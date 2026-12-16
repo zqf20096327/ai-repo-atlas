@@ -1,6 +1,6 @@
 # DeGirum/PySDKExamples
 
-⭐ 47 · Python · MIT · 推送 2026-02-17 · [GitHub](https://github.com/DeGirum/PySDKExamples) · [官网](https://hub.degirum.com) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-02-17 · [GitHub](https://github.com/DeGirum/PySDKExamples) · [官网](https://hub.degirum.com) · 组织维护
 
 **DeGirum PySDK 示例集：边缘 AI 推理的用法笔记本合集**
 

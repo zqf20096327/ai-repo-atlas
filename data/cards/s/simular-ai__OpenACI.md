@@ -1,6 +1,6 @@
 # simular-ai/OpenACI
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/simular-ai/OpenACI) · 组织维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/simular-ai/OpenACI) · 组织维护
 
 **让 agent 依自然语言指令自主操控计算机的开源接口**
 

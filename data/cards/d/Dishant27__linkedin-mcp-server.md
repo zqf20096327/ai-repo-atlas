@@ -1,6 +1,6 @@
 # Dishant27/linkedin-mcp-server
 
-⭐ 53 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Dishant27/linkedin-mcp-server) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Dishant27/linkedin-mcp-server) · 个人维护
 
 **连接 LinkedIn API 与 LLM 的 MCP 服务器**
 

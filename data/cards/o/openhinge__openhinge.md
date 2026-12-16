@@ -1,6 +1,6 @@
 # openhinge/openhinge
 
-⭐ 11 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/openhinge/openhinge) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/openhinge/openhinge) · 组织维护
 
 **自托管 AI 网关：统一多家 LLM 为单一 OpenAI 兼容 API**
 

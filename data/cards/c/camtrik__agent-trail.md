@@ -1,6 +1,6 @@
 # camtrik/agent-trail
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/camtrik/agent-trail) · [官网](https://camtrik.github.io/agent-trail/) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/camtrik/agent-trail) · [官网](https://camtrik.github.io/agent-trail/) · 个人维护
 
 **本地仪表盘：查看 AI 编码代理的会话历史与 token 成本**
 

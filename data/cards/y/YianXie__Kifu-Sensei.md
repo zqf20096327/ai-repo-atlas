@@ -1,6 +1,6 @@
 # YianXie/Kifu-Sensei
 
-⭐ 10 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/YianXie/Kifu-Sensei) · [官网](https://kifu-sensei.ai) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/YianXie/Kifu-Sensei) · [官网](https://kifu-sensei.ai) · 个人维护
 
 **围棋棋谱逐手自然语言解说生成器（KataGo+Claude）**
 

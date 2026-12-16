@@ -1,6 +1,6 @@
 # onescience-ai/OneScience
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/onescience-ai/OneScience) · 组织维护 · 中文 README
+⭐ 54 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/onescience-ai/OneScience) · 组织维护 · 中文 README
 
 **面向科学计算的深度学习模型工具包，覆盖气象、CFD、生信、材料等领域**
 

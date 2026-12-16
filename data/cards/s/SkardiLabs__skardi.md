@@ -1,6 +1,6 @@
 # SkardiLabs/skardi
 
-⭐ 112 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
 
 **给 AI agent 提供自改进数据上下文的 Rust 框架**
 

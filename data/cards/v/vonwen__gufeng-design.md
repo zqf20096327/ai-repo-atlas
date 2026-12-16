@@ -1,6 +1,6 @@
 # vonwen/gufeng-design
 
-⭐ 3 · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vonwen/gufeng-design) · 个人维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vonwen/gufeng-design) · 个人维护 · 中文 README
 
 **古风游戏美术与章节设计 Skill：让 AI 助手生成统一风格的游戏资产**
 

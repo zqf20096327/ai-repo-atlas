@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-rl
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
 
 **面向 LLM 与工具使用 agent 的强化学习训练框架**
 

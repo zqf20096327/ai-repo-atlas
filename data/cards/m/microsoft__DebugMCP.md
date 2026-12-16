@@ -1,6 +1,6 @@
 # microsoft/DebugMCP
 
-⭐ 596 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/DebugMCP) · 组织维护
+⭐ 597 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/DebugMCP) · 组织维护
 
 **给 VS Code 内 AI 编码代理接入真实调试能力的 MCP 服务器**
 

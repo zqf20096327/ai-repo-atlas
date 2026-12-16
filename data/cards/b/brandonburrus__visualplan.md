@@ -1,6 +1,6 @@
 # brandonburrus/visualplan
 
-⭐ 18 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/brandonburrus/visualplan) · [官网](https://visualplan.dev) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/brandonburrus/visualplan) · [官网](https://visualplan.dev) · 个人维护
 
 **把 AI agent 的计划渲染为可视化网页的 CLI 与 agent 技能**
 

@@ -1,6 +1,6 @@
 # donatienmigue/TeamBrain
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/donatienmigue/TeamBrain) · [官网](https://donatienmigue.github.io/TeamBrain/) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/donatienmigue/TeamBrain) · [官网](https://donatienmigue.github.io/TeamBrain/) · 个人维护
 
 **面向团队 AI 编程 agent 的 Git 原生共享记忆系统**
 

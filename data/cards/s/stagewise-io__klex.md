@@ -1,6 +1,6 @@
 # stagewise-io/klex
 
-⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/stagewise-io/klex) · [官网](https://klex.bot) · 组织维护
+⭐ 69 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/stagewise-io/klex) · [官网](https://klex.bot) · 组织维护
 
 **可自托管的自主机器人团队，擅长记忆与自我改进**
 

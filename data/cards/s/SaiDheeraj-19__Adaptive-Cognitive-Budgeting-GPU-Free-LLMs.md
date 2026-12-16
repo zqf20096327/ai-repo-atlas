@@ -1,6 +1,6 @@
 # SaiDheeraj-19/Adaptive-Cognitive-Budgeting-GPU-Free-LLMs
 
-⭐ 10 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/SaiDheeraj-19/Adaptive-Cognitive-Budgeting-GPU-Free-LLMs) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/SaiDheeraj-19/Adaptive-Cognitive-Budgeting-GPU-Free-LLMs) · 个人维护
 
 **为无 GPU 内存受限电脑的本地 LLM 推理动态分配上下文与 CPU 资源**
 

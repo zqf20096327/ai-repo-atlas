@@ -1,6 +1,6 @@
 # rishadbaniya/justless
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/rishadbaniya/justless) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rishadbaniya/justless) · 个人维护
 
 **为编码 agent 压缩工具输出与代码上下文的本地 CLI**
 

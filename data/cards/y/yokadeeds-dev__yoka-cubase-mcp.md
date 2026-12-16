@@ -1,6 +1,6 @@
 # yokadeeds-dev/yoka-cubase-mcp
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/yokadeeds-dev/yoka-cubase-mcp) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/yokadeeds-dev/yoka-cubase-mcp) · 个人维护
 
 **让 AI 经 MCU 协议闭环控制 Cubase 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Azure/realtimevideogen
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Azure/realtimevideogen) · 组织维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Azure/realtimevideogen) · 组织维护
 
 **面向研究者的多模态生成实时推理服务栈**
 

@@ -1,6 +1,6 @@
 # AI-Prompt-Development/prompt-engineering-guide
 
-⭐ 15 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/prompt-engineering-guide) · [官网](https://AI-Prompt-Development.github.io/prompt-engineering-guide) · 组织维护
+⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/prompt-engineering-guide) · [官网](https://AI-Prompt-Development.github.io/prompt-engineering-guide) · 组织维护
 
 **面向 LLM 使用者的提示工程技术指南**
 

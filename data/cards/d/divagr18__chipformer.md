@@ -1,6 +1,6 @@
 # divagr18/chipformer
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/divagr18/chipformer) · [官网](https://divagr.com/chipformer) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/divagr18/chipformer) · [官网](https://divagr.com/chipformer) · 个人维护
 
 **把 CHIP-8 计算机编译进 transformer 权重并实时玩游戏**
 

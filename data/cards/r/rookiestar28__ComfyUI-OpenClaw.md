@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-OpenClaw
 
-⭐ 562 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rookiestar28/ComfyUI-OpenClaw) · 个人维护
+⭐ 562 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rookiestar28/ComfyUI-OpenClaw) · 个人维护
 
 **为 ComfyUI 提供安全自动化编排层的自定义节点包**
 

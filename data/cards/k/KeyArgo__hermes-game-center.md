@@ -1,6 +1,6 @@
 # KeyArgo/hermes-game-center
 
-⭐ 10 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/KeyArgo/hermes-game-center) · [官网](https://keyargo.github.io/hermes-suite/game-center.html) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hermes-game-center) · [官网](https://keyargo.github.io/hermes-suite/game-center.html) · 个人维护
 
 **Hermes Agent 桌游/棋牌插件：18 种游戏与拒绝非法着法的裁判**
 

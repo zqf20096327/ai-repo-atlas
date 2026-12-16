@@ -1,6 +1,6 @@
 # zouyee/dmlx
 
-⭐ 63 · Zig · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
+⭐ 63 · Zig · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
 
 **Apple Silicon 本地推理运行时：以内存受限方式运行大模型**
 

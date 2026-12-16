@@ -1,6 +1,6 @@
 # TowayWorld/tostore
 
-⭐ 76 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护
+⭐ 77 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护
 
 **面向 RAG/Agent 的跨平台统一数据引擎：向量、KV、SQL、全文检索一体**
 

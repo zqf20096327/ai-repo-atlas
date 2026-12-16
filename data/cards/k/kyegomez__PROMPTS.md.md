@@ -1,6 +1,6 @@
 # kyegomez/PROMPTS.md
 
-⭐ 35 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/kyegomez/PROMPTS.md) · [官网](https://swarms.ai) · 个人维护
+⭐ 36 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/kyegomez/PROMPTS.md) · [官网](https://swarms.ai) · 个人维护
 
 **面向开发者的 AI 上下文文件机制讲解指南**
 

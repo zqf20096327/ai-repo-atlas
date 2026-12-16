@@ -1,6 +1,6 @@
 # AI-Prompt-Development/zero-shot-few-shot-examples
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples) · [官网](https://AI-Prompt-Development.github.io/zero-shot-few-shot-examples) · 个人维护 · 中文 README
+⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples) · [官网](https://AI-Prompt-Development.github.io/zero-shot-few-shot-examples) · 个人维护 · 中文 README
 
 **面向提示工程使用者的零样本/少样本示例集合（20+ 任务类型）**
 

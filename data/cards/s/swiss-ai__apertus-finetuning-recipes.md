@@ -1,6 +1,6 @@
 # swiss-ai/apertus-finetuning-recipes
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/swiss-ai/apertus-finetuning-recipes) · [官网](https://apertus-ai.org/docs/tech/fine-tuning/) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/swiss-ai/apertus-finetuning-recipes) · [官网](https://apertus-ai.org/docs/tech/fine-tuning/) · 组织维护
 
 **Apertus 系列模型的全参数与 LoRA 微调配方仓库**
 

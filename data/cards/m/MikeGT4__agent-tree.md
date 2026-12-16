@@ -1,6 +1,6 @@
 # MikeGT4/agent-tree
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
 **Claude Code 终端侧栏：以实时树视图管理各终端中的 agents**
 

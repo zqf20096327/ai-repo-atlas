@@ -1,6 +1,6 @@
 # wangzhengpengjay/AI-Health-Steward
 
-⭐ 79 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/wangzhengpengjay/AI-Health-Steward) · [官网](https://wangzhengpengjay.github.io/AI-Health-Steward/) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/wangzhengpengjay/AI-Health-Steward) · [官网](https://wangzhengpengjay.github.io/AI-Health-Steward/) · 个人维护 · 中文 README
 
 **自托管的家庭 AI 健康管家：解读报告并生成健康画像**
 

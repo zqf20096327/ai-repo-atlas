@@ -1,6 +1,6 @@
 # sentdm-examples/ai-voice-receptionist
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
 
 **小商户的 AI 电话前台：接听来电、预约并短信确认**
 

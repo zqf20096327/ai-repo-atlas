@@ -1,6 +1,6 @@
 # CliMA/Oceananigans.jl
 
-⭐ 1,464 · Julia · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
+⭐ 1,464 · Julia · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
 
 **面向海洋流体模拟研究者的 Julia 有限体积求解器**
 

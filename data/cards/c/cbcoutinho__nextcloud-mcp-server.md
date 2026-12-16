@@ -1,6 +1,6 @@
 # cbcoutinho/nextcloud-mcp-server
 
-⭐ 439 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/cbcoutinho/nextcloud-mcp-server) · 个人维护
+⭐ 440 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/cbcoutinho/nextcloud-mcp-server) · 个人维护
 
 **把 AI 助手接入 Nextcloud 数据的独立 MCP 服务器**
 

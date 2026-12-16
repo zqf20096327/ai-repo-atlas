@@ -1,6 +1,6 @@
 # seoes/proval
 
-⭐ 143 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/seoes/proval) · [官网](https://proval.app) · 个人维护
+⭐ 144 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/seoes/proval) · [官网](https://proval.app) · 个人维护
 
 **自托管 LLM 代码评审 Agent：接入自有 Git 平台审 PR 和 issue**
 

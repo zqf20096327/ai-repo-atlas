@@ -1,6 +1,6 @@
 # hilo-mpc/hilo-mpc
 
-⭐ 202 · Python · LGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/hilo-mpc/hilo-mpc) · [官网](https://www.ccps.tu-darmstadt.de/research_ccps/hilo_mpc/) · 组织维护
+⭐ 203 · Python · LGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/hilo-mpc/hilo-mpc) · [官网](https://www.ccps.tu-darmstadt.de/research_ccps/hilo_mpc/) · 组织维护
 
 **机器学习支持的最优控制与估计 Python 工具箱**
 

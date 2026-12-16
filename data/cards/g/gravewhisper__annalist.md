@@ -1,6 +1,6 @@
 # gravewhisper/annalist
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gravewhisper/annalist) · [官网](https://gravewhisper.github.io/annalist/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gravewhisper/annalist) · [官网](https://gravewhisper.github.io/annalist/) · 个人维护 · 中文 README
 
 **把 epub 小说读成防剧透 wiki，逐章解锁内容**
 

@@ -2,9 +2,9 @@
 
 ⭐ 1,722 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/glidea/zenfeed) · [官网](https://zenfeed.xyz) · 个人维护 · 中文 README
 
-**AI 信息中枢：智能 RSS 阅读器、新闻知识库与事件监控简报**
+**面向 RSS 用户的 AI 信息中枢：筛选、总结、监控订阅内容**
 
-zenfeed 是一个自托管的 AI 信息中枢服务，以 Docker Compose 一键部署。它聚合用户订阅的 RSS 源，通过 LLM 管道对每篇内容做评分、分类、摘要与过滤（类 Prometheus Relabeling 的标签化机制），支持每日定时 AI 简报、指定事件监控与通知、语义查询，并可作为 RSSHub 的 MCP Server 供 Cherry Studio 等客户端连接。默认使用硅基流动的 Qwen3 系列模型，需配置 API Key。限制：1.0 前不保证向后兼容、无认证机制不宜暴露公网、数据默认仅存 8 天，AGPLv3 协议。
+zenfeed 将 RSS 订阅与 LLM 处理结合：提供智能 RSS 阅读器（配合 zenfeed-web）、每日定时 AI 简报、指定事件的监控与通知，以及基于订阅源的语义搜索/问答。内容管道借鉴 Prometheus Relabeling 思路，将每篇文章抽象为标签集，可通过自定义 Prompt 在管道节点做评分、分类、摘要、过滤，再进行查询、路由与通知。提供 Query API、RSS 导出 API、Notify Webhook 与声明式 YAML 配置；可作为 RSSHub 的 MCP Server。数据默认只存储 8 天，采用 AGPLv3，无认证机制。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ zenfeed 是一个自托管的 AI 信息中枢服务，以 Docker Compose 一键�
 
 ## 能力要点
 
-- LLM 管道化标签处理：自定义 Prompt 实现评分/分类/摘要/过滤
-- 每日定时 AI 简报与指定事件监控通知
-- 可作为 RSSHub 的 MCP Server，提供 Query API 与 Notify Webhook
-- Docker Compose 一键部署，大量声明式 YAML 配置
+- AI RSS 阅读器、每日简报、事件监控与通知
+- 类 Prometheus Relabeling 的标签化内容处理管道，自定义 Prompt 评分/分类/过滤
+- 开放 Query API、RSS 导出 API、Notify Webhook 与声明式 YAML 配置
+- 可作为 RSSHub 的 MCP Server（默认地址 localhost:1301/sse）
 
 ## 适用场景
 
-- 订阅 RSS 后让 AI 自动筛选总结，减少信息噪音
-- 每日定时收取指定时段的 AI 简报，总览式阅读
-- 持续监控指定事件并接收通知与分析报告
-- 在 Cherry Studio 等 MCP 客户端中把订阅源接入 AI 工作流
+- 聚合多个 RSS 订阅源并由 AI 总结、生成每日简报
+- 持续追踪指定事件并接收通知
+- 基于自定义可信订阅源做个人搜索/问答
+- 通过管道配置对文章自动评分、分类并路由通知
 
 ## 场景标签
 
-`知识库管理` `精选清单` · 领域:知识与检索
+`语义搜索` `文档问答` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: zenfeed 是你的 AI 信息中枢 。它既是 智能 RSS 阅读器 ，也是实时 "新闻"知识库 ，更能成为帮你时刻关注"指定事件"，并呈递 分析报告 的私人秘书。
-> L81: * **管道化处理机制**: 类似 Prometheus 的 Relabeling，zenfeed 将每篇内容抽象为标签集，你可以在管道的每个节点，通过自定义 Prompt 对标签进行处理（评分、分类、摘要、过滤等）。
-> L100: > zenfeed 默认使用 硅基流动 提供的模型服务。
+> L26: zenfeed 是你的 AI 信息中枢 。它既是 智能 RSS 阅读器 ，也是实时 "新闻"知识库 ，更能成为帮你时刻关注"指定事件"，并呈递 分析报告 的私人秘书。
+> L92: * **管道化处理机制**: 类似 Prometheus 的 Relabeling，zenfeed 将每篇内容抽象为标签集，你可以在管道的每个节点，通过自定义 Prompt 对标签进行处理（评分、分类、摘要、过滤等）。
+> L111: > zenfeed 默认使用 硅基流动 提供的模型服务。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `28fbb1a1dd8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `06d0c30c3b8a` · [字段定义](../../DATASET.md)*

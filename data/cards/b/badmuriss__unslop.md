@@ -1,6 +1,6 @@
 # badmuriss/unslop
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badmuriss/unslop) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badmuriss/unslop) · 个人维护
 
 **模型无关的 LLM 写作技能：清除 AI 文风痕迹并检测评分**
 

@@ -1,6 +1,6 @@
 # CopilotKit/aimock
 
-⭐ 1,053 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
+⭐ 1,054 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
 
 **AI 应用测试的本地 mock 服务器：模拟 LLM API、MCP、A2A 等协议**
 

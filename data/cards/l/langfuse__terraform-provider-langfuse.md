@@ -1,6 +1,6 @@
 # langfuse/terraform-provider-langfuse
 
-⭐ 18 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/langfuse/terraform-provider-langfuse) · [官网](https://langfuse.com/) · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langfuse/terraform-provider-langfuse) · [官网](https://langfuse.com/) · 组织维护
 
 **用 Terraform 管理 Langfuse 组织/项目/API密钥/LLM连接的 Provider**
 

@@ -1,6 +1,6 @@
 # fgroo/NoTensorStrata
 
-⭐ 13 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fgroo/NoTensorStrata) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fgroo/NoTensorStrata) · 个人维护
 
 **面向消费级 AMD RDNA2 显卡的本地 LLM 推理服务运行时**
 

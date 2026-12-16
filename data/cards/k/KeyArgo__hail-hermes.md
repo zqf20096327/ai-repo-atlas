@@ -1,6 +1,6 @@
 # KeyArgo/hail-hermes
 
-⭐ 8 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/KeyArgo/hail-hermes) · [官网](https://keyargo.github.io/hermes-suite/hail-hermes.html) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hail-hermes) · [官网](https://keyargo.github.io/hermes-suite/hail-hermes.html) · 个人维护
 
 **给自托管 Hermes agent 加语音界面的插件，支持手表配对**
 

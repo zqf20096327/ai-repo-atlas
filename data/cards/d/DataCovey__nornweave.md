@@ -1,6 +1,6 @@
 # DataCovey/nornweave
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DataCovey/nornweave) · [官网](https://nornweave.datacovey.com/) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DataCovey/nornweave) · [官网](https://nornweave.datacovey.com/) · 个人维护
 
 **为 AI Agent 提供的自托管收件箱即服务（Inbox-as-a-Service）API**
 

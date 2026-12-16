@@ -1,6 +1,6 @@
 # joseairosa/recall
 
-⭐ 179 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/joseairosa/recall) · 个人维护
+⭐ 180 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/joseairosa/recall) · 个人维护
 
 **给 Claude/AI agent 的跨会话持久记忆 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # heikeyangle-code/pi-android
 
-⭐ 40 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
+⭐ 43 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
 **基于 Pi SDK 的安卓 AI Agent：离线聊天、本地 Linux 编码与硬件视频渲染**
 

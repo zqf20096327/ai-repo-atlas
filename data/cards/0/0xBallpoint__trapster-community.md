@@ -1,6 +1,6 @@
 # 0xBallpoint/trapster-community
 
-⭐ 171 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/0xBallpoint/trapster-community) · [官网](https://docs.trapster.cloud/community/) · 个人维护
+⭐ 172 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/0xBallpoint/trapster-community) · [官网](https://docs.trapster.cloud/community/) · 个人维护
 
 **内网低交互蜜罐：伪造15种协议服务捕获入侵行为**
 

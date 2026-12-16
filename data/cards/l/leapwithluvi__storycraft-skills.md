@@ -1,6 +1,6 @@
 # leapwithluvi/storycraft-skills
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/leapwithluvi/storycraft-skills) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/leapwithluvi/storycraft-skills) · 个人维护
 
 **为 AI 写作 agent 提供 23 个小说创作技能包**
 

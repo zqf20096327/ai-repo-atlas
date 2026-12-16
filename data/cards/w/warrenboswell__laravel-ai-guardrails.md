@@ -1,6 +1,6 @@
 # warrenboswell/laravel-ai-guardrails
 
-⭐ 13 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/warrenboswell/laravel-ai-guardrails) · [官网](https://boswell.dev/laravel-ai-guardrails) · 个人维护
+⭐ 14 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/warrenboswell/laravel-ai-guardrails) · [官网](https://boswell.dev/laravel-ai-guardrails) · 个人维护
 
 **面向 Laravel 开发者的确定性 AI 输入输出防护 PHP 包**
 

@@ -1,6 +1,6 @@
 # Max-Mogilski/Scrapstyle
 
-⭐ 32 · TypeScript · 推送 2025-12-20 · [GitHub](https://github.com/Max-Mogilski/Scrapstyle) · [官网](https://www.scrapestyle.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **输入网页 URL，生成供 Cursor/Lovable 使用的 AI 风格指南**
 

@@ -1,6 +1,6 @@
 # DawnJson/omp-studio
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DawnJson/omp-studio) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/DawnJson/omp-studio) · 个人维护 · 中文 README
 
 **为 oh-my-pi 编码代理提供 Windows/macOS/Linux 桌面界面**
 

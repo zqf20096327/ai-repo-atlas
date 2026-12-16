@@ -1,6 +1,6 @@
 # AISoltani/humanizer-omni
 
-⭐ 4 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AISoltani/humanizer-omni) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AISoltani/humanizer-omni) · 个人维护
 
 **为写作者把 AI 文本改写为人类风格且保留事实的工具**
 

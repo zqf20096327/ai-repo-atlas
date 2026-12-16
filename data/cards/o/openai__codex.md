@@ -1,6 +1,6 @@
 # openai/codex
 
-⭐ 138,584 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openai/codex) · 组织维护
+⭐ 138,727 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/codex) · 组织维护
 
 **OpenAI 出品的终端内本地运行的编程 Agent**
 

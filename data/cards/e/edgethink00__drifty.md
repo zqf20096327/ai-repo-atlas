@@ -1,6 +1,6 @@
 # edgethink00/drifty
 
-⭐ 57 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/edgethink00/drifty) · [官网](https://drifty.so) · 组织维护
+⭐ 59 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/edgethink00/drifty) · [官网](https://drifty.so) · 组织维护
 
 **Mac/Windows 用户的自动时间追踪桌面应用，AI 命名工作块**
 

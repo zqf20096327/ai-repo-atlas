@@ -1,6 +1,6 @@
 # denizsafak/abogen
 
-⭐ 6,342 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/denizsafak/abogen) · [官网](https://pypi.org/project/abogen/) · 个人维护
+⭐ 6,341 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/denizsafak/abogen) · [官网](https://pypi.org/project/abogen/) · 个人维护
 
 **把 EPUB/PDF/文本转成带同步字幕的有声书工具**
 

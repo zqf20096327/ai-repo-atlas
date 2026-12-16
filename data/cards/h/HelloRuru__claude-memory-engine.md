@@ -1,6 +1,6 @@
 # HelloRuru/claude-memory-engine
 
-⭐ 133 · JavaScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/HelloRuru/claude-memory-engine) · 个人维护 · 中文 README
+⭐ 134 · JavaScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/HelloRuru/claude-memory-engine) · 个人维护 · 中文 README
 
 **Claude Code 的长期记忆与学习系统（hooks + markdown，零依赖）**
 

@@ -1,6 +1,6 @@
 # taxueseek/argo
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/taxueseek/argo) · 个人维护 · 中文 README
+⭐ 295 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/taxueseek/argo) · 个人维护 · 中文 README
 
 **为 AI agent 提供跨 300+ 源、18 种语言的本地/网络搜索与证据核验**
 

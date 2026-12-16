@@ -1,6 +1,6 @@
 # chenfjm/social-agent
 
-⭐ 15 · 推送 2026-05-13 · [GitHub](https://github.com/chenfjm/social-agent) · [官网](https://www.xant.top/) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-05-13 · [GitHub](https://github.com/chenfjm/social-agent) · [官网](https://www.xant.top/) · 个人维护 · 中文 README
 
 **面向博主与企业的 AI 社媒运营 SaaS：小红书/抖音内容创作与自动获客**
 

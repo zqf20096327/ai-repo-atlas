@@ -1,6 +1,6 @@
 # abcubed3/okf
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/abcubed3/okf) · 个人维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/abcubed3/okf) · 个人维护
 
 **为 AI agent 提供经验证的 Markdown 知识图的 Go CLI 工具**
 

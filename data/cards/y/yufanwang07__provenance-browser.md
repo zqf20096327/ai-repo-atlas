@@ -1,6 +1,6 @@
 # yufanwang07/provenance-browser
 
-⭐ 9 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yufanwang07/provenance-browser) · [官网](https://pypi.org/project/provenance-browser/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yufanwang07/provenance-browser) · [官网](https://pypi.org/project/provenance-browser/) · 个人维护
 
 **为 AI agent 提供省 token 的浏览器操作工具**
 

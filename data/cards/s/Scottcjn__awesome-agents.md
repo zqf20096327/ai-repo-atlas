@@ -1,6 +1,6 @@
 # Scottcjn/awesome-agents
 
-⭐ 106 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Scottcjn/awesome-agents) · [官网](https://rustchain.org) · 个人维护
+⭐ 106 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Scottcjn/awesome-agents) · [官网](https://rustchain.org) · 个人维护
 
 **面向开发者的 AI agent 平台与框架策展清单**
 

@@ -1,6 +1,6 @@
 # ProjectIdris/talkthrough
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ProjectIdris/talkthrough) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ProjectIdris/talkthrough) · 个人维护
 
 **屏幕内容讲解助手：语音加图示与3D模型覆盖页面**
 

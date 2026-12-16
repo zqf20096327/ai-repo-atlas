@@ -1,6 +1,6 @@
 # tdavidson/portfolio
 
-⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/tdavidson/portfolio) · [官网](https://hemrock.com/portfolio) · 个人维护
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tdavidson/portfolio) · [官网](https://hemrock.com/portfolio) · 个人维护
 
 **风投机构自托管的投资组合管理与 LP 报告系统**
 

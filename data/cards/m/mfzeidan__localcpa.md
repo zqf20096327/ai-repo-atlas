@@ -1,6 +1,6 @@
 # mfzeidan/localcpa
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/mfzeidan/localcpa) · [官网](https://pypi.org/project/localcpa/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mfzeidan/localcpa) · [官网](https://pypi.org/project/localcpa/) · 个人维护
 
 **全本地零依赖的记账与 CPA 会计 MCP 服务器**
 

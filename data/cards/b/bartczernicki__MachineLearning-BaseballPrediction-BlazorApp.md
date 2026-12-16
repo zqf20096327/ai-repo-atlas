@@ -1,6 +1,6 @@
 # bartczernicki/MachineLearning-BaseballPrediction-BlazorApp
 
-⭐ 56 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bartczernicki/MachineLearning-BaseballPrediction-BlazorApp) · [官网](https://baseballaiworkbench-dybyfmbvg8hdctds.b02.azurefd.net/) · 个人维护
+⭐ 56 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bartczernicki/MachineLearning-BaseballPrediction-BlazorApp) · [官网](https://baseballaiworkbench-dybyfmbvg8hdctds.b02.azurefd.net/) · 个人维护
 
 **面向棒球名人堂预测分析探索的分布式 Web 应用**
 

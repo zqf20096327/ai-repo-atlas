@@ -1,6 +1,6 @@
 # piyushagni5/langgraph-ai
 
-⭐ 117 · Jupyter Notebook · MIT · 推送 2026-01-11 · [GitHub](https://github.com/piyushagni5/langgraph-ai) · [官网](https://medium.com/@piyushagni5) · 个人维护
+⭐ 118 · Jupyter Notebook · MIT · 推送 2026-01-11 · [GitHub](https://github.com/piyushagni5/langgraph-ai) · [官网](https://medium.com/@piyushagni5) · 个人维护
 
 **LangGraph 实现与教程合集：Agentic RAG、MCP、工作流模式**
 

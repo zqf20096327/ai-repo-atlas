@@ -1,6 +1,6 @@
 # lerugray/generalstaff
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/lerugray/generalstaff) · 个人维护
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/lerugray/generalstaff) · 个人维护
 
 **面向自主编码 agent 的本地验证门调度器：测试不过即回滚**
 

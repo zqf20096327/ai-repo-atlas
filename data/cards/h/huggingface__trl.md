@@ -1,6 +1,6 @@
 # huggingface/trl
 
-⭐ 20,017 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/trl) · [官网](http://hf.co/docs/trl) · 组织维护
+⭐ 20,027 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/trl) · [官网](http://hf.co/docs/trl) · 组织维护
 
 **面向开发者的基础模型后训练库：支持 SFT/DPO/GRPO 等方法**
 

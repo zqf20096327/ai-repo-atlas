@@ -1,6 +1,6 @@
 # tuan-hg/daecore
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tuan-hg/daecore) · [官网](https://pypi.org/project/daecore/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tuan-hg/daecore) · [官网](https://pypi.org/project/daecore/) · 个人维护
 
 **给 AI agent 提供跨会话/工具/模型的本地共享记忆**
 

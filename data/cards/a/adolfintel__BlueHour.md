@@ -1,6 +1,6 @@
 # adolfintel/BlueHour
 
-⭐ 4 · Shell · 推送 2026-12-12 · [GitHub](https://github.com/adolfintel/BlueHour) · 个人维护
+⭐ 4 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/adolfintel/BlueHour) · 个人维护
 
 **在现代硬件上运行老 Nvidia 经典 Techdemo 的修复项目**
 

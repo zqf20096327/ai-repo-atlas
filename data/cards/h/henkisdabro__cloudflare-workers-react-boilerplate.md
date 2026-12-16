@@ -1,6 +1,6 @@
 # henkisdabro/cloudflare-workers-react-boilerplate
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/henkisdabro/cloudflare-workers-react-boilerplate) · [官网](https://henkisdabro.github.io/cloudflare-workers-react-boilerplate/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/henkisdabro/cloudflare-workers-react-boilerplate) · [官网](https://henkisdabro.github.io/cloudflare-workers-react-boilerplate/) · 个人维护
 
 **单人/小团队的全栈站点模板：React+API 部署在单个 Cloudflare Worker**
 

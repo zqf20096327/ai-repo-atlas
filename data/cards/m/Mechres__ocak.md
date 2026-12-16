@@ -1,6 +1,6 @@
 # Mechres/ocak
 
-⭐ 4 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
 
 **本地 LLM 推理引擎与 OpenAI/Anthropic 兼容 API 服务器（Rust）**
 

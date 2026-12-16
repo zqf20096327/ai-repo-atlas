@@ -1,6 +1,6 @@
 # Leonlee114514/dsh-local-trim
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Leonlee114514/dsh-local-trim) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Leonlee114514/dsh-local-trim) · 个人维护 · 中文 README
 
 **给本地小模型提供轻量裁剪的 DSH 插件**
 

@@ -1,6 +1,6 @@
 # Giuffre/opencode-apple-fm
 
-⭐ 27 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Giuffre/opencode-apple-fm) · 个人维护
+⭐ 28 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Giuffre/opencode-apple-fm) · 个人维护
 
 **让 OpenCode 使用 macOS 内置 AFM 本地模型的适配插件**
 

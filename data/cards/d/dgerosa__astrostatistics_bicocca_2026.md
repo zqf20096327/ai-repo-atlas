@@ -1,6 +1,6 @@
 # dgerosa/astrostatistics_bicocca_2026
 
-⭐ 13 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/dgerosa/astrostatistics_bicocca_2026) · 组织维护
+⭐ 14 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/dgerosa/astrostatistics_bicocca_2026) · 组织维护
 
 **米兰比可卡大学天体物理硕士的天体统计与机器学习课程仓库**
 

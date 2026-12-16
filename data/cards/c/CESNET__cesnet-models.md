@@ -1,6 +1,6 @@
 # CESNET/cesnet-models
 
-⭐ 29 · Python · BSD-3-Clause · 推送 2026-03-23 · [GitHub](https://github.com/CESNET/cesnet-models) · [官网](https://cesnet.github.io/cesnet-models/) · 组织维护
+⭐ 30 · Python · BSD-3-Clause · 推送 2026-03-23 · [GitHub](https://github.com/CESNET/cesnet-models) · [官网](https://cesnet.github.io/cesnet-models/) · 组织维护
 
 **网络流量分类的神经网络架构与预训练权重包**
 

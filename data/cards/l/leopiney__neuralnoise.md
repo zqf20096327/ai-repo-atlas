@@ -1,6 +1,6 @@
 # leopiney/neuralnoise
 
-⭐ 230 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
 
 **AI 播客工作室：多 agent 从网页/PDF 生成脚本与配音音频**
 

@@ -1,10 +1,10 @@
 # google/tunix
 
-⭐ 2,543 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/tunix) · 组织维护
+⭐ 2,543 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/tunix) · 组织维护
 
-**面向加速器的轻量 LLM 后训练库（SFT/RL/Agentic RL）**
+**基于 JAX/TPU 的轻量 LLM 后训练库：SFT/RL/Agentic RL**
 
-Tunix 是 Google 发布的 JAX 生态后训练库，定位为 Flax/Optax/Orbax 等基础工具与 MaxText 等优化模型之间的中间层，基于 XLA/JAX 基础设施运行。功能覆盖全量权重与 PEFT 微调、DPO/ORPO 对齐、PPO/GRPO/GSPO/DAPO/Dr.GRPO 等强化学习算法，以及多轮工具调用的 Agentic RL（含异步 rollout 与轨迹分组）。通过原生 vLLM/TPU 集成做高性能 rollout，支持 Pathways 多主机分布式训练、断点容错与 XProf 性能剖析。README 自述处于早期开发阶段，贡献流程仍在完善。
+Tunix 是运行在加速器（TPU）上的 LLM 后训练库，属于 JAX 训练栈中的中间层，向下依托 Flax、Optax、Orbax 等基础组件，向上对接 MaxText、MaxDiffusion 等优化模型。功能覆盖监督微调（全量权重、PEFT、DPO、ORPO）、强化学习（PPO、GRPO、GSPO-Token、DAPO、Dr.GRPO、OPD）与 Agentic RL（多轮工具调用、异步 rollout、轨迹分组）。通过与 vLLM 的 TPU 原生集成完成 rollout，支持 Pathways 多主机分布式训练、检查点容错与 RL 监控分析。项目处于活跃开发早期。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Tunix 是 Google 发布的 JAX 生态后训练库，定位为 Flax/Optax/Orbax �
 
 ## 能力要点
 
-- SFT（全量/PEFT）、DPO/ORPO 与多种 RL 算法（PPO/GRPO/GSPO/DAPO/Dr.GRPO/OPD）
-- Agentic RL：多轮工具调用、异步 rollout、轨迹批处理与分组
-- 原生 vLLM on TPU 集成 rollout，Pathways 多主机分布式扩展至数千设备
-- 基于 JAX，与 Flax NNX、MaxText 集成，支持 Gemma/Llama/Qwen 系列
+- 覆盖 SFT、RL（PPO/GRPO/DAPO 等）与 Agentic RL 三类后训练方法
+- 原生 vLLM on TPU 集成用于 rollout，MaxText 集成用于模型执行
+- Pathways 多主机分布式训练可扩展至数千设备，含检查点与容错
+- 支持 Gemma、Llama、Qwen 模型家族
 
 ## 适用场景
 
-- 在 TPU/GPU 加速器上对 Gemma、Llama、Qwen 模型做监督微调
-- 运行 GRPO/PPO 等强化学习后训练流程
-- 做多轮工具调用的 Agentic RL 训练与异步轨迹采集
-- 借助 Pathways 在数千设备规模上做分布式训练
+- 在 TPU 上对开源 LLM 做监督微调或偏好优化（DPO/ORPO）
+- 用 GRPO/PPO 等算法做大规模 RL 后训练
+- 训练多轮工具调用的 Agentic RL 智能体
+- 用在线蒸馏（OPD）让学生模型从教师 rollout 学习
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Tunix 是 Google 发布的 JAX 生态后训练库，定位为 Flax/Optax/Orbax �
 
 ## 证据(README 行号)
 
-> L12: Tunix leverages the power of JAX for accelerated computation and seamless
+> L3: **Tunix (Tune-in-Accelerators)** is a unified library designed to streamline the
 > L25: Tunix serves as a state-of-the-art post-training library within the JAX training
 > L40: - **Reinforcement Learning (RL)**:
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `019ad7db4cea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3f758738cbee` · [字段定义](../../DATASET.md)*

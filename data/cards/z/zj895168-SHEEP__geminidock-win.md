@@ -1,6 +1,6 @@
 # zj895168-SHEEP/geminidock-win
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zj895168-SHEEP/geminidock-win) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zj895168-SHEEP/geminidock-win) · 个人维护 · 中文 README
 
 **把 Gemini 网页版变成 Windows 后台 MCP 子代理服务器**
 

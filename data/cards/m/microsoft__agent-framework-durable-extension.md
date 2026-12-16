@@ -1,6 +1,6 @@
 # microsoft/agent-framework-durable-extension
 
-⭐ 27 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/agent-framework-durable-extension) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/agent-framework-durable-extension) · 组织维护
 
 **为 Microsoft Agent Framework 提供 Durable Task 扩展的仓库**
 

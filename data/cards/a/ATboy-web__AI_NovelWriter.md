@@ -1,6 +1,6 @@
 # ATboy-web/AI_NovelWriter
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ATboy-web/AI_NovelWriter) · [官网](https://github.com/ATboy-web/AI_NovelWriter/releases/latest) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/ATboy-web/AI_NovelWriter) · [官网](https://github.com/ATboy-web/AI_NovelWriter/releases/latest) · 个人维护 · 中文 README
 
 **AI 长篇小说创作工坊：5 Agent 协作自动生成与管理小说**
 

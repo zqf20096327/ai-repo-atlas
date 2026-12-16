@@ -1,10 +1,10 @@
 # alesha-pro/llm.asm
 
-⭐ 8,418 · Assembly · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 8,618 · Assembly · MIT · 推送 2026-12-16 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
-**裸机 UEFI Ring-0 AI 操作系统：在 RTX 3090 上本地运行 Qwen 模型**
+**零 Linux/CUDA 的裸金属 UEFI AI 操作系统与 GPU 推理引擎**
 
-用纯 x86-64 NASM 与手写 Ampere SM86 SASS 实现的 UEFI Ring-0 操作系统与 GPU 推理引擎，绕过 Linux、CUDA 与 NVIDIA 驱动，直接从 UEFI 启动并在单张 RTX 3090 上运行 Qwen4-35B-A3B（64K 上下文占用约 22 GB VRAM）。内置 Tiny C 编译器与 RAM-FS，模型可编写、编译并热重载 Ring-0 应用；提供分栏 UI、OpenAI 风格 HTTP/SSE API（:8080）。仓库另含七个模块：Linux CPU 引擎、SMP 裸机 OS、Mini-GPT 训练器、hypervisor、eBPF 守护等。构建需 nasm、binutils 等工具链；硬件限定 RTX 30xx/Ampere，RAM 需达镜像大小的 1.5 倍。
+以纯 x86-64 NASM 和手写 Ampere SM86 SASS 实现的 Ring-0 操作系统与推理引擎：UEFI 直接启动到 RTX 3090，不经 Linux、CUDA 或 NVIDIA 驱动，本地运行 Qwen 35B MoE 模型（64K 上下文、22 GB 显存）。内置 Tiny C 编译器与 RAM-FS，模型可在分屏 UI 中生成、编译并热重载 Ring-0 C 应用；纯 NASM TCP 栈在 :8080 提供 OpenAI 兼容 HTTP/SSE API 与 Web UI。另含 Linux 静态 ELF 引擎、CPU 裸金属 OS、Mini-GPT 训练器等模块。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- UEFI 直接启动，无 Linux/CUDA/驱动/libc，单卡 RTX 3090 运行 35B MoE 模型
-- 手写 26,641 条 SM86 SASS 指令槽，覆盖 DP4A GEMV、Tensor Core prefill 与 MoE 内核
-- 内置 Tiny C 编译器与 RAM-FS，模型在 Ring-0 内编写并热重载应用
-- 纯 NASM TCP/IP 栈在 :8080 提供 OpenAI 风格 HTTP/SSE API 与 Web UI
+- 单张 RTX 3090 裸金属运行 Qwen 35B MoE，64K FP16 KV 上下文占 22 GB 显存
+- 26,641 个手写 SM86 SASS 指令槽，覆盖 DP4A GEMV、Tensor Core prefill 与 MoE 内核
+- 内置 Tiny C 编译器与 RAM-FS：模型调用 app_write/app_run 生成并热重载 Ring-0 应用
+- 纯 NASM TCP/IPv4 栈提供 OpenAI 兼容 HTTP/SSE API 与可编辑 Web UI（:8080）
 
 ## 适用场景
 
-- 在单张 Ampere GPU 上脱离操作系统直接运行本地大模型
-- 让模型在 Ring-0 沙箱中生成并热重载 C/Web 应用
-- 研究从冷启动到 GPU 初始化到 token 生成的完整裸机推理路径
+- 在无操作系统的裸机上直接运行大模型推理
+- 通过 :8080 的 OpenAI 兼容 API 从局域网访问本地模型
+- 让模型在运行时自我修改并构建原生 Ring-0 C/Web 应用
+- 学习 GPU 从冷启动到 SASS 内核的底层实现细节
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5: **A self-evolving Ring-0 AI operating system and GPU inference engine written in pure x86-64 NASM and hand-assembled
 > L22: Modern AI stacks pull in gigabytes of Linux, Python, PyTorch, CUDA runtime, and kernel drivers before generating a 
-> L119: ./bin/llm-asm serve /path/to/model.gguf -- --port 8080
+> L33: - **Live Themes, Reasoning & Ring-0 `:8080` API:** `set_theme` repaints `1280x800` in `<2 ms`; `/effort off|low|hig
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d7abd5616839` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9995ea45b5fb` · [字段定义](../../DATASET.md)*

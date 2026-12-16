@@ -1,10 +1,10 @@
 # awesome-mlss/awesome-mlss
 
-⭐ 3,038 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/awesome-mlss/awesome-mlss) · [官网](https://awesome-mlss.com) · 组织维护
+⭐ 3,039 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/awesome-mlss/awesome-mlss) · [官网](https://awesome-mlss.com)
 
-**机器学习暑期学校报名截止日期追踪清单**
+**面向研究者的全球机器学习暑期学校截止日期追踪清单**
 
-社区维护的机器学习及相关领域暑期学校信息聚合项目，跟踪全球各学校的注册申请截止日期，并提供网站 awesome-mlss.com 作为集中查询入口。README 展示近期开课与临近截止的学校列表，接受社区通过 PR 或 issue 添加/更新学校条目，组织者可通过邮件提交；项目基于 aideadlin.es 与 pythondeadlin.es 的工作构建，采用 MIT 许可。
+社区项目 awesome-mlss.com 的配套仓库，集中收录全球机器学习及密切相关领域暑期学校的报名截止日期，列出两周内即将截止与即将开学的学校条目（含主题、地点、日期），往期学校存于网页存档。社区通过 issue 或 PR 提交、更新学校条目，组织者可邮件联系收录；网站基于 aideadlin.es 与 pythondeadlin.es 的工作构建，MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跟踪全球机器学习暑期学校的申请截止日期
-- 提供 awesome-mlss.com 集中查询网站
-- 社区可通过 PR、issue 或邮件贡献条目
-- 过往学校数据保存在 web archive
+- 集中追踪全球机器学习暑期学校的报名截止日期
+- 列表页展示两周内截止与开学的学校（主题/地点/日期）
+- 支持通过 issue 或 PR 提交与更新学校条目
+- 往期学校数据保留在网页存档中
 
 ## 适用场景
 
-- 查找近期即将举办的机器学习暑期学校
-- 查询暑期学校申请截止日期并添加到日历
-- 作为组织者提交自己的学校信息
+- 查找近期可申请的机器学习暑期学校
+- 作为学校组织者提交本校条目收录
+- 查阅往期暑期学校的历史记录
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `21581f83c6af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cbc4ac8e2629` · [字段定义](../../DATASET.md)*

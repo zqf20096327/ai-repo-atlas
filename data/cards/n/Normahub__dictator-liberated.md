@@ -1,6 +1,6 @@
 # Normahub/dictator-liberated
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Normahub/dictator-liberated) · [官网](https://normahub.cc/dictator) · 组织维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Normahub/dictator-liberated) · [官网](https://normahub.cc/dictator) · 组织维护
 
 **Linux/Windows 开源 AI 桌面 Agent，VM 沙箱隔离执行**
 

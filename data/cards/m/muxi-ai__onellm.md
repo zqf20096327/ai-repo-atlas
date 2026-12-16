@@ -1,6 +1,6 @@
 # muxi-ai/onellm
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/muxi-ai/onellm) · [官网](https://muxi.org) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/muxi-ai/onellm) · [官网](https://muxi.org) · 组织维护
 
 **多提供商 LLM 统一接入的 Python 库，OpenAI 客户端即插替换**
 

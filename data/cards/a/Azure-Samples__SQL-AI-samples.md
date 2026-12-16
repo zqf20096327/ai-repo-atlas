@@ -1,6 +1,6 @@
 # Azure-Samples/SQL-AI-samples
 
-⭐ 336 · HTML · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Azure-Samples/SQL-AI-samples) · [官网](https://aka.ms/sql-ai) · 组织维护
+⭐ 337 · HTML · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Azure-Samples/SQL-AI-samples) · [官网](https://aka.ms/sql-ai) · 组织维护
 
 **Azure SQL 数据库与 AI 结合的官方示例集合**
 

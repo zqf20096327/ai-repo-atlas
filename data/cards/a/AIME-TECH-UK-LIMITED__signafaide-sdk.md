@@ -1,6 +1,6 @@
 # AIME-TECH-UK-LIMITED/signafaide-sdk
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk) · [官网](https://signafaide.co.uk) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk) · [官网](https://signafaide.co.uk) · 组织维护
 
 **为 AI agent 高风险工具调用提供独立裁决与可离线验证签名的 SDK**
 

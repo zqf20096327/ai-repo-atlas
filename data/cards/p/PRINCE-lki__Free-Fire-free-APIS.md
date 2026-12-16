@@ -1,6 +1,6 @@
 # PRINCE-lki/Free-Fire-free-APIS
 
-⭐ 20 · HTML · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/PRINCE-lki/Free-Fire-free-APIS) · 组织维护
+⭐ 21 · HTML · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/PRINCE-lki/Free-Fire-free-APIS) · 组织维护
 
 **非官方 Free Fire 玩家信息与战绩查询 API**
 

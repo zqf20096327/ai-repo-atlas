@@ -1,6 +1,6 @@
 # tinyhumansai/medulla
 
-⭐ 74 · Rust · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/tinyhumansai/medulla) · [官网](https://tinyhumans.ai/medulla) · 组织维护
+⭐ 75 · Rust · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/tinyhumansai/medulla) · [官网](https://tinyhumans.ai/medulla) · 组织维护
 
 **单终端并行管理多机器上多个编码 agent 的终端**
 

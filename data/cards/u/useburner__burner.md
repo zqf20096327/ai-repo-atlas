@@ -1,6 +1,6 @@
 # useburner/burner
 
-⭐ 17 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/useburner/burner) · [官网](https://useburner.si) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/useburner/burner) · [官网](https://useburner.si) · 个人维护
 
 **让 AI 助手通过闲置安卓手机操作真实应用的命令行工具**
 

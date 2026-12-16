@@ -1,6 +1,6 @@
 # healthonrails/annolid
 
-⭐ 63 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
 **面向科研者的视频标注与多动物追踪行为分析桌面工具**
 

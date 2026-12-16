@@ -1,6 +1,6 @@
 # fathah/hermes-desktop
 
-⭐ 14,687 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fathah/hermes-desktop) · [官网](https://hermesone.org) · 组织维护 · 中文 README
+⭐ 14,690 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fathah/hermes-desktop) · [官网](https://hermesone.org) · 组织维护 · 中文 README
 
 **Hermes Agent 的原生桌面客户端：安装、配置与对话一站式管理**
 

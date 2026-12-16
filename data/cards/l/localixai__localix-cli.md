@@ -1,6 +1,6 @@
 # localixai/localix-cli
 
-⭐ 372 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://cli.localix.ai) · 组织维护
+⭐ 372 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://cli.localix.ai) · 组织维护
 
 **终端/编辑器/CI 通用的轻量编码 agent CLI**
 

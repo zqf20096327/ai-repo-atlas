@@ -1,6 +1,6 @@
 # daniel-furman/sft-demos
 
-⭐ 79 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/daniel-furman/sft-demos) · [官网](https://huggingface.co/dfurman) · 个人维护
+⭐ 79 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/daniel-furman/sft-demos) · [官网](https://huggingface.co/dfurman) · 个人维护
 
 **LLM 微调示例集：展示对话与指令跟随模型的 SFT/ORPO 训练与评测**
 

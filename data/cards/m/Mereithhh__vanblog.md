@@ -1,10 +1,10 @@
 # Mereithhh/vanblog
 
-⭐ 3,582 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
+⭐ 3,583 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
-**给自托管博客站长的 AI 原生博客与 headless CMS**
+**自托管 AI 原生博客与无头 CMS，供博主用 AI 辅助写作与管理**
 
-自托管的博客与无头 CMS 系统，以 Docker 容器加 SQLite 或既有 MongoDB 运行，提供 12 套主题、12 个插件、Markdown 与富文本编辑、评论管理、图片存储（本地或 S3 兼容）。AI 部分：编辑器内按段生成改写并逐行对比、内置 VanBlog Agent 可检索文章/整理标签/管理评论（默认编辑前询问）、通过 MCP 接入外部 AI 客户端（提供 50 个工具）、公开文章输出 Markdown 版本与 /llms.txt 索引。不接模型也可纯手写并导出。
+开源、自托管的博客与无头 CMS 系统：编辑器内支持选中段落由 AI 缩写/翻译并逐行对比修改，内置 VanBlog Agent 可通过对话查找旧文、整理标签、管理评论（编辑/发布/审核前默认询问）。通过 MCP 可接入外部 AI 客户端操作博客（当前提供 50 个工具）；公开文章提供 Markdown 版本与 /llms.txt、feed.json 等索引。支持 DeepSeek、OpenAI、Anthropic 或本地 Ollama 模型，也可完全不用模型。新站可单容器 + SQLite 运行，已有 MongoDB 站点可保留数据库；提供 12 主题与 12 内置插件。
 
 ## 筛选速览
 
@@ -20,27 +20,29 @@
 
 ## 能力要点
 
-- 编辑器内按段落缩短/翻译并逐行对比 AI 改动
-- 内置 VanBlog Agent，默认编辑/发布/审评前询问
-- MCP 服务器提供 50 个工具，可接 Claude Code/Cursor/Codex
-- 公开文章提供 /post/:id.md、/llms.txt 与 WebMCP 检索
+- 编辑器内 AI 修改逐行对比，草稿保存后 ⌘J/Ctrl+J 唤起 Agent 讨论
+- VanBlog Agent 对话式管理标签、评论，默认编辑前询问
+- MCP 服务器提供 50 个工具，可接入 Claude Code/Cursor/Codex 等客户端
+- 公开文章输出 Markdown 版本并支持 /llms.txt 供 AI 工具读取
 
 ## 适用场景
 
-- 自托管个人博客并让 AI 辅助写作与标签整理
-- 已有前端时把 VanBlog 当无头 CMS 拉取文章 API
-- 用外部 MCP 客户端把提交记录转成草稿
+- 搭建个人博客并让 AI 辅助写作、翻译和整理标签
+- 把已有前端接为无头 CMS，通过 API 导出文章
+- 用外部 MCP 客户端以对话方式管理站点设置与评论审核
+- 让搜索引擎和 AI 工具通过 llms.txt 与 Markdown 订阅读取文章
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  An open-source, self-hosted AI-native blog and headless CMS.
+> L25: ## What makes VanBlog AI-native?
 > L32: Use DeepSeek, OpenAI, Anthropic or a local Ollama model. You can also write in Markdown or rich text without a mode
-> L100: Use `GET /api/mcp` to check the available tools for your version. The current server provides 50, including draft 
+> L37: 2. Start your blog. A new site can run in one Docker container with a local SQLite database. Existing MongoDB sites
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ad832a5bb14d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `489c48e8902f` · [字段定义](../../DATASET.md)*

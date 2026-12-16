@@ -1,6 +1,6 @@
 # athulsreekumar/opendot
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/athulsreekumar/opendot) · [官网](https://opendot.live) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/athulsreekumar/opendot) · [官网](https://opendot.live) · 个人维护
 
 **本地优先的桌面多 AI 助手团队应用（Mac/Windows）**
 

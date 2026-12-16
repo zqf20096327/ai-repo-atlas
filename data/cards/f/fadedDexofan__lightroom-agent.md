@@ -1,6 +1,6 @@
 # fadedDexofan/lightroom-agent
 
-⭐ 10 · Lua · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fadedDexofan/lightroom-agent) · [官网](https://www.npmjs.com/package/lightroom-agent) · 个人维护
+⭐ 10 · Lua · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fadedDexofan/lightroom-agent) · [官网](https://www.npmjs.com/package/lightroom-agent) · 个人维护
 
 **让 AI agent 在 Lightroom Classic 中筛选、修图、蒙版并导出照片**
 

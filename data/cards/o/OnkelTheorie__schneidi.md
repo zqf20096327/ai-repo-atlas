@@ -1,6 +1,6 @@
 # OnkelTheorie/schneidi
 
-⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/OnkelTheorie/schneidi) · [官网](https://github.com/OnkelTheorie/schneidi/releases/latest) · 个人维护
+⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/OnkelTheorie/schneidi) · [官网](https://github.com/OnkelTheorie/schneidi/releases/latest) · 个人维护
 
 **可与 AI 助手对话协作剪辑的开源 Linux 视频编辑器**
 

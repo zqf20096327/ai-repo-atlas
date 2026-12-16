@@ -1,10 +1,10 @@
 # simplexai-labs/linger
 
-⭐ 6,933 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护
+⭐ 7,067 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护
 
-**完全本地运行的个人 AI 代理，面向日常 PC/Mac 用户**
+**全本地运行的个人 AI Agent：让普通 PC/Mac 跑本地大模型助手**
 
-Linger 是一个开源个人代理，其核心是本地推理引擎 PolyStrata：将 MoE 模型的活跃专家保留在 GPU、其余放在 RAM/SSD，使 125B 模型可在 12 GB 显存的消费级显卡上运行，无需云端调用与 token 费用。功能包括按硬件检测自动推荐并安装模型的 Model Autopilot、多代理团队协作、把邮件/聊天/会议夜间整理为个人 wiki 的共享记忆（LoCoMo 95%）、以及主动跟进任务并通过夜间 Dreaming 重写决策规则自改进的 Another Me。提供 Windows/Linux/Apple Silicon 支持，桌面应用内可从模型库安装模型。
+开源个人 Agent，本地推理引擎 PolyStrata 将 MoE 模型的活跃专家留在 GPU、其余放入内存或 SSD，使 125B 模型可在 12 GB GPU + 64 GB 内存上运行，无云端费用。提供 Model Autopilot 一条命令检测硬件、推荐并安装模型；内置 Wiki/记忆系统，夜间将邮件、聊天、会议整理为可被各 Agent 检索的 wiki 图谱；Another Me 主动跟进事务并通过 Dreaming 夜间改写决策规则。支持 Windows/Linux CUDA 与 Apple Silicon Metal。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Linger 是一个开源个人代理，其核心是本地推理引擎 PolyStrata�
 
 ## 能力要点
 
-- PolyStrata MoE 推理引擎：125B 模型运行在 12 GB GPU + 64 GB RAM
-- Model Autopilot 检测 GPU/VRAM/RAM 自动推荐并安装模型，支持 Hugging Face 与 ModelScope 下载源
-- 夜间将 Gmail/Outlook/Slack/日历等来源整理为可搜索的个人 wiki 图
-- Another Me 主动跟进事件并通过 Dreaming 夜间重写决策规则
+- PolyStrata 引擎将 MoE 专家分层置于 GPU/RAM/SSD，125B 模型可跑在 12 GB GPU
+- Model Autopilot 检测 GPU/内存/带宽后自动推荐并安装模型
+- Wiki/记忆系统夜间将邮件、Slack、会议整理为各 Agent 共享的 wiki 图谱
+- Another Me 主动跟进收件箱/日历，夜间依反馈改写决策规则
 
 ## 适用场景
 
-- 在消费级笔记本上本地运行个人 AI 助手，数据不离开本机
-- 让代理团队处理邮件、日历与聊天中的跟进事项
-- 跨代理共享业务记忆，检索客户与项目信息
-- 用低显存显卡运行 128K–256K 长上下文对话
+- 在日常电脑上零 token 费用运行个人 AI 助手
+- 让 Agent 记住邮件、聊天和会议中的业务信息
+- 让 Agent 主动跟进任务并在需要时提醒我
+- 长对话（128K–256K）在消费级显卡上运行
 
 ## 场景标签
 
-`AI 助手` `推理引擎` · 领域:对话与助手
+`AI 助手` `推理引擎` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Linger is an open-source personal agent with a Claude-class brain running locally on your PC.
-> L18: - **A Claude-class brain, running locally.** A 125B model on a 12 GB GPU, on everyday Macs and PCs.
-> L33: Efficient AI model–harness co-design brings a full local agent to consumer Macs and PCs. Our MoE inference engine, 
+> L34: Efficient AI model–harness co-design brings a full local agent to consumer Macs and PCs. Our MoE inference engine, 
+> L19: - **A Claude-class brain, running locally.** A 125B model on a 12 GB GPU, on everyday Macs and PCs.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b59432321383` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e42cbeb1ed53` · [字段定义](../../DATASET.md)*

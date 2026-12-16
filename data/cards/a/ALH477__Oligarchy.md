@@ -1,6 +1,6 @@
 # ALH477/Oligarchy
 
-⭐ 51 · Nix · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/ALH477/Oligarchy) · 个人维护
+⭐ 52 · Nix · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/ALH477/Oligarchy) · 个人维护
 
 **个人维护的一体化 NixOS 桌面平台：实时音频/开发/游戏/本地 AI**
 

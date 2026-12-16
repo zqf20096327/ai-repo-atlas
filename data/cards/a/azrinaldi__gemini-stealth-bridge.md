@@ -1,6 +1,6 @@
 # azrinaldi/gemini-stealth-bridge
 
-⭐ 184 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/azrinaldi/gemini-stealth-bridge) · 个人维护
+⭐ 186 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/azrinaldi/gemini-stealth-bridge) · 个人维护
 
 **把 Gemini Web 账号以 OpenAI 兼容 API 暴露的多账号代理**
 

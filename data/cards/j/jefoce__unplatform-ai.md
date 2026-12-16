@@ -1,6 +1,6 @@
 # jefoce/unplatform-ai
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/jefoce/unplatform-ai) · [官网](https://unplatform.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **桌面应用：用自有 OpenRouter key 或 ComfyUI 生成 AI 图像与视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

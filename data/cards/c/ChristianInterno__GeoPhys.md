@@ -1,6 +1,6 @@
 # ChristianInterno/GeoPhys
 
-⭐ 39 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ChristianInterno/GeoPhys) · [官网](https://christianinterno.github.io/GeoPhys/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ChristianInterno/GeoPhys) · [官网](https://christianinterno.github.io/GeoPhys/) · 个人维护
 
 **免训练的视频物理合理性评分与检测库（NeurIPS 论文）**
 

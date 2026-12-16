@@ -1,19 +1,19 @@
 # simstudioai/sim
 
-⭐ 30,318 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/simstudioai/sim) · [官网](https://www.sim.ai) · 组织维护
+⭐ 30,319 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/simstudioai/sim) · [官网](https://www.sim.ai) · 组织维护
 
-**把公司工作流转成后台 AI agent 的自动化平台**
+**将企业工作流转化为后台 AI agent 的平台**
 
-Sim 将企业业务流程转换为后台运行的 agent，提供 280+ 集成（5,800+ 动作、530+ 触发器）并接入主流 LLM。核心机制包括可视化/对话/代码三种 agent 构建方式、持久化执行、运行日志与调度监控；同一工作区内置表格数据库、文件存储与可搜索的知识库。支持云端托管、自托管（npx sim-setup，需 Node.js 20+ 与 Docker）及 macOS 桌面端。SSO、SCIM、审计日志等治理控制属于 Sim Cloud 企业版功能。
+Sim 把公司流程转成可自主运行的后台 agent：每个团队有独立的 workspace 管理 agent、表格与文件，全部流程沉淀为知识图谱供 agent 使用；提供 280+ 集成（5,900+ 动作、550+ 触发器）、可视化构建器与代码编辑两种方式。运行层面支持持久化执行（人工审批块、最长 30 天的等待块、基于工具历史的重试续跑），并记录每次运行的模型与工具调用链路，异常时告警。可通过 Cloud、npx 自托管或 macOS 桌面应用使用；企业级治理功能需 Enterprise 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,26 +27,26 @@ Sim 将企业业务流程转换为后台运行的 agent，提供 280+ 集成（5
 
 ## 能力要点
 
-- 280+ 集成、5,800+ 动作、530+ 触发器，并接入各主流 LLM
-- 可视化、对话式、代码三种 agent 构建方式
-- MCP server 供 Claude/Codex 等 MCP 客户端管理工作流与数据
-- 内置表格数据库、文件存储与知识库的统一工作区
+- 280+ 集成，覆盖 Slack、Salesforce、Notion、Gmail 等，另支持 MCP 与 HTTP
+- 持久化执行：人工审批无超时暂停、Wait 块最长 30 天、工具历史驱动的重试续跑
+- 全程可观测：追踪每次运行的模型调用、工具调用、输入输出并告警
+- Sim Desktop 赋予 agent 浏览器、终端与授权文件夹以操作无 API 的系统
 
 ## 适用场景
 
-- 把重复性业务流程自动化为后台运行的 agent
-- 为公司 agent 统一接入 Slack、Notion、HubSpot、Salesforce 等系统
-- 自托管部署并让 agent 使用本地数据库与知识库
+- 自然语言描述让线索自动富化并通知销售群
+- 每周一自动汇总 Zendesk 工单按主题发布
+- Salesforce 成交后自动在 Linear 创建入职项目
 
 ## 场景标签
 
-`工作流自动化` `RAG` · 领域:效率与自动化
+`工作流自动化` `LLM 可观测性` `知识图谱` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10:  Sim — translates company workflows into background agents
-> L13:  Sim translates company workflows into background agents. It automates the business processes best suited for AI ag
-> L37: - Connect 280+ integrations (5,800+ actions, 530+ triggers) and every major LLM
+> L2:  Sim: Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
+> L55: Sim builds each one as a workflow that you can change in the visual builder or in code.
+> L86: Connect Claude Code, Codex, Claude or any MCP client to Sim Cloud at `https://mcp.sim.ai/mcp`. Your agent can run a
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `926b5bd1ca26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ef8fa1d813da` · [字段定义](../../DATASET.md)*

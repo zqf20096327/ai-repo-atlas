@@ -1,6 +1,6 @@
 # xenodium/agent-shell
 
-⭐ 2,161 · Emacs Lisp · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
+⭐ 2,164 · Emacs Lisp · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
 
 **在 Emacs 中以原生 buffer 运行 26 种 AI 编码 agent 的客户端**
 

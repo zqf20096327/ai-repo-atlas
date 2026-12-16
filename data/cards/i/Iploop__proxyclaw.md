@@ -1,6 +1,6 @@
 # Iploop/proxyclaw
 
-⭐ 13 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Iploop/proxyclaw) · [官网](https://proxyclaw.ai) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Iploop/proxyclaw) · [官网](https://proxyclaw.ai) · 组织维护
 
 **面向 AI 代理与爬虫的住宅代理 SDK（200 万 IP、195 国）**
 

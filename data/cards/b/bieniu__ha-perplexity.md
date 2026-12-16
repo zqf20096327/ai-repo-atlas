@@ -1,6 +1,6 @@
 # bieniu/ha-perplexity
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/bieniu/ha-perplexity) · 个人维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bieniu/ha-perplexity) · 个人维护
 
 **Home Assistant 的 Perplexity 对话代理与 AI 任务集成**
 

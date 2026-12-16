@@ -1,6 +1,6 @@
 # Cvar1984/sussyfinder
 
-⭐ 78 · PHP · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
+⭐ 78 · PHP · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
 
 **给站长用的单文件 PHP webshell 扫描器**
 

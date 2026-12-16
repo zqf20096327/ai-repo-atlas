@@ -1,6 +1,6 @@
 # ZhiningLiu1998/imbalanced-ensemble
 
-⭐ 427 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ZhiningLiu1998/imbalanced-ensemble) · [官网](https://imbalanced-ensemble.readthedocs.io) · 个人维护 · 中文 README
+⭐ 428 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ZhiningLiu1998/imbalanced-ensemble) · [官网](https://imbalanced-ensemble.readthedocs.io) · 个人维护 · 中文 README
 
 **类别不平衡/长尾分类的集成学习 Python 工具库**
 

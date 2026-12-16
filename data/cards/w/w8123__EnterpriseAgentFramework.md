@@ -1,17 +1,17 @@
 # w8123/EnterpriseAgentFramework
 
-⭐ 1,119 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 个人维护 · 中文 README
+⭐ 1,119 · Java · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 组织维护 · 中文 README
 
-**给企业把已有 OA/ERP/CRM 系统智能化改造的企业级 Agent 平台**
+**面向企业的智能体平台：让 AI 在现有 OA/ERP/CRM 中以员工身份办业务**
 
-ReachAI 是面向企业的智能体开发平台，用于在不推翻原有业务系统的前提下，让 AI 以员工本人身份在 OA、ERP、CRM 等系统中查数据、填表单、办业务。机制上通过六语言 SDK 或 OpenAPI/Postman/HAR 零代码导入接入业务能力，沿用原系统权限，写操作需审批后单次执行；提供 Agent 与 Workflow 双引擎编排、本地与外部知识库、四类 AI 入口共享同一套身份与审计。限制包括：源码启动需 JDK 17 + Maven 与 Node.js 20+，MySQL 8 为必需存储，部分能力（如 A2A 异步扩展、多租户集群）标注为受控冻结项。
+ReachAI 是面向已有业务系统智能化改造的企业级智能体开发平台，提供六语言 SDK（Java/C#/Python/Node.js/Go/PHP）与 OpenAPI/HAR 零代码导入双轨接入，AI 按登录员工本人身份与权限调用原系统接口。核心机制包括 DENY 优先 ACL、写操作冻结审批、双引擎编排（Agent + GraphSpec v2 Workflow）、本地 Milvus + 外部 RAGFlow/ima/Dify 知识库融合、写操作审计与每日自动评测。部署依赖 Docker、JDK 17、MySQL 8 等。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,28 +20,27 @@ ReachAI 是面向企业的智能体开发平台，用于在不推翻原有业务
 
 ## 能力要点
 
-- 双轨接入：六语言 SDK（Java/C#/Python/Node/Go/PHP）与 OpenAPI/Postman/HAR/curl 零代码导入
-- 以员工本人身份执行，沿用原系统权限，写操作冻结参数提交审批
-- 双引擎编排：Agent 组合办事与版本固定的 GraphSpec v2 工作流，支持导入 Dify/n8n 并导出三端源码
-- 上线后自进化：直达流程自动沉淀、每日真实数据自动评测与 LLM 裁判
+- 六语言 SDK 与 OpenAPI/HAR/curl 零代码批量导入接入
+- 按员工本人身份穿透调用，写操作冻结参数审批后单次执行
+- Agent + GraphSpec v2 Workflow 双引擎，支持导入 Dify/n8n 并导出三语言源码
+- 平台 AI 自举：Codex/Claude Code 经 MCP 受控管理平台
 
 ## 适用场景
 
-- 在 ERP/OA/CRM 页面嵌入助手，按员工权限查数据、填表单
-- 员工用自己的 Claude Code/Codex 连上业务系统办理业务
-- 定时任务与 Webhook 自动化，如推送库存日报、工单自动分派
-- 对已有 Java/PHP 老系统做零改动智能化改造
+- 为 ERP/OA/CRM 嵌入 AI 页面助手，让 AI 查数据、填表单
+- 员工用自己的 Claude Code/Codex 免开号直接办理业务
+- 企业需要写操作审批、审计与原系统权限保留的 AI 接入
+- 定时任务与 Webhook 驱动业务自动化（日报推送、工单分派）
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `RAG` `模型评测` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` `模型评测` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  快速、安全完成业务系统智能化改造： 让 AI 以员工本人身份查数据、填表单、办业务
-> L5:  适用于 ERP、CRM、OA、eHR、采购、工单、合同、商城等各类已有与在研业务系统。
 > L108: - **生产级执行内核**：支持逐字流式与中断、JSON Schema 严格输出、多模态图片、有界只读 ReAct 循环、Python 沙箱、Docling 文档抽取、外部 MCP 调用与并发 DAG。
-> L200: |`reachai-model-service`|18601|Model Gateway：模型目录、提供商账号、Chat / Vision / Embedding / Rerank 与单价元数据（`/model`）|
+> L125: - **真实身份与写操作审批**：九大凭证域隔离、DENY 优先调用权限；写操作冻结参数提交审批，通过后仅以员工身份单次执行，原系统保留最终鉴权。
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `29d9b7e32045` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b8212a713c86` · [字段定义](../../DATASET.md)*

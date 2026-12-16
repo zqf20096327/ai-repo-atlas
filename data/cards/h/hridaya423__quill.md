@@ -1,6 +1,6 @@
 # hridaya423/quill
 
-⭐ 5 · Swift · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hridaya423/quill) · [官网](https://quill.hridya.tech) · 个人维护
+⭐ 5 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hridaya423/quill) · [官网](https://quill.hridya.tech) · 个人维护
 
 **让已付费的编码代理在 Mac Markdown 中就地改稿的编辑器**
 

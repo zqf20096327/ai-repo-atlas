@@ -1,6 +1,6 @@
 # NotSujanSharma/gputty
 
-⭐ 22 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NotSujanSharma/gputty) · [官网](https://pypi.org/project/gputty/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NotSujanSharma/gputty) · [官网](https://pypi.org/project/gputty/) · 个人维护
 
 **在自己终端里获得 Colab/Kaggle GPU 真实 shell 的 CLI 工具**
 

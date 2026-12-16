@@ -1,6 +1,6 @@
 # origin-corps/origin-router
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/origin-corps/origin-router) · [官网](https://origin-labs-ai.vercel.app/projects/side-projects/origin-router) · 组织维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/origin-corps/origin-router) · [官网](https://origin-labs-ai.vercel.app/projects/side-projects/origin-router) · 组织维护
 
 **本地 AI 网关：一个端点接入 192+ 提供商并自动路由回退**
 

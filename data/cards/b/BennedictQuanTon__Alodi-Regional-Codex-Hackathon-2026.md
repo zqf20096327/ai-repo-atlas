@@ -1,6 +1,6 @@
 # BennedictQuanTon/Alodi-Regional-Codex-Hackathon-2026
 
-⭐ 3 · Python · 推送 2026-11-02 · [GitHub](https://github.com/BennedictQuanTon/Alodi-Regional-Codex-Hackathon-2026) · [官网](https://alodi-ai-system.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **越南电商最后一公里失败配送的 agent 式挽回系统**
 

@@ -1,6 +1,6 @@
 # axium-lab/llm-mock
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/axium-lab/llm-mock) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/axium-lab/llm-mock) · 组织维护
 
 **自托管的多厂商 LLM API mock 服务器：无需真实 key 做集成测试**
 

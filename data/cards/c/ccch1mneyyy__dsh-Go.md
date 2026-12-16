@@ -1,10 +1,10 @@
 # ccch1mneyyy/dsh-Go
 
-⭐ 55,638 · Dart · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
+⭐ 57,598 · Dart · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的社区非官方移动客户端，手机本机跑也能遥控电脑**
+**DeepSeek Harness 的三端移动客户端，本机或遥控电脑运行 AI agent**
 
-基于 DeepSeek Harness 的三端（Android/iOS/鸿蒙）Flutter 移动客户端：内置本机引擎（Android 含 Ubuntu 环境），也可经 SSH 或 DSH Remote 连接电脑/服务器上的 DSH。功能覆盖多模型与第三方渠道、语音输入与通话、流式交互卡片、插件市场与自定义 MCP 服务器、飞书/钉钉/Notion 等连接器、手机操控（读屏点按，敏感操作默认交还用户）、分享卡与端到端加密回放链接，以及桌宠、Live2D 伙伴小屋与角色卡酒馆（可一键精简收起）。Android 提供应用内更新，iOS/鸿蒙为未签名包自签安装；不通过 Google Play 分发。
+基于 DeepSeek Harness 构建的社区非官方移动客户端，支持 Android、iOS 与鸿蒙。内置本机引擎（Android 含 Ubuntu 环境），也可经 SSH 或 DSH Remote 切换到电脑/服务器上的 DSH 实例。功能覆盖多模型与第三方渠道、语音输入与通话、流式交互卡片、插件市场与 MCP 服务器管理、飞书/钉钉/Notion 等连接器、手机操控（读屏点按）、酒馆角色卡与桌宠（可精简收起）。安装包从 GitHub Releases 及官网分发，iOS/鸿蒙需自签安装；模型请求由用户配置的提供方计费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三端内置本机引擎，免 Root 运行，也可经 SSH / DSH Remote 远程接管电脑上的 DSH
-- 支持任意 OpenAI 兼容第三方渠道，内置插件市场与自定义 MCP 服务器管理
-- 手机操控：Android 无障碍 + Shizuku/ADB、iOS CoreDevice/XCTest，敏感操作默认拦截交还用户
-- 支持桌宠、Live2D 伙伴小屋、角色卡酒馆与主题工坊，可进入精简模式收起
+- 三端内置本机引擎，免 Root；SSH/DSH Remote 遥控电脑上的 DSH
+- 支持 DeepSeek 及任意 OpenAI 兼容第三方渠道，多模型切换
+- 内置插件市场与 MCP 服务器管理，支持飞书/企业微信/钉钉/Notion 连接器
+- 手机操控：读屏点按辅助操作，敏感操作默认拦截交还用户
 
 ## 适用场景
 
-- 在手机上随时随地继续电脑上未完成的 DeepSeek Harness 对话
-- 让 AI 读屏点按辅助操作手机，敏感操作保留人工确认
-- 接入飞书/钉钉/Notion 连接器与自定义 MCP 服务器扩展工作流
-- 自托管 Linux 环境在移动设备上运行编码任务
+- 在手机上运行 DeepSeek coding agent 处理编码任务
+- 远程接管并遥控电脑/服务器上的 DSH 会话
+- 通过第三方 OpenAI 兼容渠道使用自己的模型账户
+- 用手机操控功能让 agent 辅助操作手机
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` `AI 助手` `GUI 自动化` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L88: DSH Go 是基于 DeepSeek Harness 构建的社区非官方移动客户端，完整支持 **Android、iOS 与鸿蒙**（内置 DSH `0.3.0-rc.1` 引擎；模型请求由你配置的提供方处理）。
+> L88: DSH Go 是基于 DeepSeek Harness 构建的社区非官方移动客户端，完整支持 **Android、iOS 与鸿蒙**（内置 DSH `0.3.0-rc.2` 引擎；模型请求由你配置的提供方处理）。
 > L90: - **本机运行与远程遥控**：三端均内置本机引擎（Android 含 Ubuntu 环境，iOS / 鸿蒙支持可选 Linux），也可通过 SSH 或李国宝老师开发的 DSHarness Remote 随时切到电脑、服务器上的 
-> L93: - **手机操控与系统操作**：开启权限后由本机引擎辅助读屏、点按或执行系统操作（Android 无障碍 + Shizuku/ADB、iOS CoreDevice/XCTest、鸿蒙系统操作），随时可停。
+> L111: 没有关系。DSH Go 是免费开源的社区非官方客户端，基于 DeepSeek Harness 构建。App 本身不收费；模型请求发给你配置的模型提供方（DeepSeek 官方或第三方兼容渠道），需要联网并按你在提供方的账户计费。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `739ae3b98d5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `343402358a38` · [字段定义](../../DATASET.md)*

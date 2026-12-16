@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/nemo-helix
 
-⭐ 170 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA-NeMo/nemo-helix) · [官网](https://docs.nvidia.com/nemo-helix) · 组织维护
+⭐ 170 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA-NeMo/nemo-helix) · [官网](https://docs.nvidia.com/nemo-helix) · 组织维护
 
 **生产 Agent 的评估加固控制平面：评估、优化与安全护栏**
 

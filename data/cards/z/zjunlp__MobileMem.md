@@ -1,6 +1,6 @@
 # zjunlp/MobileMem
 
-⭐ 35 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zjunlp/MobileMem) · [官网](https://zjunlp.github.io/MobileMem/) · 组织维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zjunlp/MobileMem) · [官网](https://zjunlp.github.io/MobileMem/) · 组织维护 · 中文 README
 
 **移动端记忆系统评测基准与数据集（文本/多模态/结构三轨）**
 

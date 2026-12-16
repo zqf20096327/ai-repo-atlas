@@ -1,6 +1,6 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,414 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,414 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
 **Transfusion 多模态模型（下一词预测+图像扩散）的 PyTorch 复现**
 

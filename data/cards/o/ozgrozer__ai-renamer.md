@@ -1,6 +1,6 @@
 # ozgrozer/ai-renamer
 
-⭐ 2,141 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ozgrozer/ai-renamer) · [官网](https://airenamer.app) · 个人维护
+⭐ 2,142 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ozgrozer/ai-renamer) · [官网](https://airenamer.app) · 个人维护
 
 **基于本地或云端 AI 模型按内容批量重命名文件的 Node.js CLI**
 

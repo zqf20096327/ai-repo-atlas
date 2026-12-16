@@ -1,6 +1,6 @@
 # RicterZ/Momoi
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RicterZ/Momoi) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RicterZ/Momoi) · 个人维护
 
 **在微信/QQ 私聊中长期陪伴、可语音通话的个人 Agent**
 

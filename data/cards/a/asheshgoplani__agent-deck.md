@@ -1,6 +1,6 @@
 # asheshgoplani/agent-deck
 
-⭐ 1,400 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/asheshgoplani/agent-deck) · [官网](https://discord.gg/e4xSs6NBN8) · 个人维护
+⭐ 1,406 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/asheshgoplani/agent-deck) · [官网](https://discord.gg/e4xSs6NBN8) · 个人维护
 
 **AI 编码 agent 的终端会话管理器：一个 TUI 管理多个 harness**
 

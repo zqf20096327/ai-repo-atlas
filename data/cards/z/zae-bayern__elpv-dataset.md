@@ -1,6 +1,6 @@
 # zae-bayern/elpv-dataset
 
-⭐ 320 · Python · 推送 2026-12-11 · [GitHub](https://github.com/zae-bayern/elpv-dataset) · 组织维护
+⭐ 321 · Python · 推送 2026-12-11 · [GitHub](https://github.com/zae-bayern/elpv-dataset) · 组织维护
 
 **光伏电池 EL 图像缺陷检测基准数据集（2,624 张已标注）**
 

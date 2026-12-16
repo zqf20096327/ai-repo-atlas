@@ -1,6 +1,6 @@
 # Synthefy/synthefy-nori
 
-⭐ 82 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Synthefy/synthefy-nori) · [官网](https://docs.synthefy.com/nori/) · 组织维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Synthefy/synthefy-nori) · [官网](https://docs.synthefy.com/nori/) · 组织维护
 
 **面向表格回归的基础模型：免训练上下文学习预测并给出分布**
 

@@ -1,6 +1,6 @@
 # abcabc354/zhongzhuancha-relay-audit
 
-⭐ 13 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/abcabc354/zhongzhuancha-relay-audit) · [官网](https://zhongzhuancha.com/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/abcabc354/zhongzhuancha-relay-audit) · [官网](https://zhongzhuancha.com/) · 个人维护 · 中文 README
 
 **给 AI 中转站做可用性与协议面审计的 Python CLI 工具**
 

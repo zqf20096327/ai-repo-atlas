@@ -1,6 +1,6 @@
 # 3b1rd/pwnagotchi32-sb
 
-⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/3b1rd/pwnagotchi32-sb) · 个人维护
+⭐ 25 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/3b1rd/pwnagotchi32-sb) · 个人维护
 
 **32 位树莓派上的 pwnagotchi 分支：强化学习 WiFi 握手采集**
 

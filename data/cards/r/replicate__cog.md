@@ -1,6 +1,6 @@
 # replicate/cog
 
-⭐ 9,497 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/replicate/cog) · [官网](https://cog.run) · 组织维护
+⭐ 9,499 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/replicate/cog) · [官网](https://cog.run) · 组织维护
 
 **帮开发者把机器学习模型打包为生产级容器并部署的工具**
 

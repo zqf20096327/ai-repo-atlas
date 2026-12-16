@@ -1,6 +1,6 @@
 # TheCacophonyProject/classifier-pipeline
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/TheCacophonyProject/classifier-pipeline) · 组织维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TheCacophonyProject/classifier-pipeline) · 组织维护
 
 **热成像视频动物追踪与分类的 CNN 训练/推理管线**
 

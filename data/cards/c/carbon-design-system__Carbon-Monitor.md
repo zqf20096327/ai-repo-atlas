@@ -1,6 +1,6 @@
 # carbon-design-system/Carbon-Monitor
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/carbon-design-system/Carbon-Monitor) · 组织维护
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/carbon-design-system/Carbon-Monitor) · 组织维护
 
 **IBM Carbon 仓库的 agentic AI PR 审查与 agent 调度框架**
 

@@ -1,6 +1,6 @@
 # bydeng01/deepgp-torch
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/bydeng01/deepgp-torch) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bydeng01/deepgp-torch) · 个人维护
 
 **面向科研的 GPyTorch 高斯过程回归库：ExactGP/SVGP/DeepGP**
 

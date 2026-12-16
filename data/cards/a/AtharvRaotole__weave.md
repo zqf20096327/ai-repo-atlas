@@ -1,6 +1,6 @@
 # AtharvRaotole/weave
 
-⭐ 5 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AtharvRaotole/weave) · [官网](https://pypi.org/project/weave-lang/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AtharvRaotole/weave) · [官网](https://pypi.org/project/weave-lang/) · 个人维护
 
 **让 LLM agent 写脚本批量执行工具调用的 Rust 运行时**
 

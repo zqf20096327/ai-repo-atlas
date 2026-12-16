@@ -1,6 +1,6 @@
 # BuffaloTechRider/Autodidact
 
-⭐ 20 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/BuffaloTechRider/Autodidact) · [官网](https://pypi.org/project/autodidact/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/BuffaloTechRider/Autodidact) · [官网](https://pypi.org/project/autodidact/) · 个人维护
 
 **本地优先的自学习 AI agent：本地回答、不确定时升级云端并沉淀知识**
 

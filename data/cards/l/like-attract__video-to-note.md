@@ -1,6 +1,6 @@
 # like-attract/video-to-note
 
-⭐ 232 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/like-attract/video-to-note) · 个人维护 · 中文 README
+⭐ 233 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/like-attract/video-to-note) · 个人维护 · 中文 README
 
 **本地优先服务：把 B站/抖音/本地视频转成带时间轴的 Markdown 笔记**
 

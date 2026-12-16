@@ -1,6 +1,6 @@
 # AbdoslamB/InkDoc
 
-⭐ 63 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AbdoslamB/InkDoc) · [官网](https://abdoslamb.github.io/InkDoc) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AbdoslamB/InkDoc) · [官网](https://abdoslamb.github.io/InkDoc) · 个人维护
 
 **本地把各类文档转成 AI 可用 Markdown 的桌面应用**
 

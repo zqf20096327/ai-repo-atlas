@@ -1,6 +1,6 @@
 # anthropics/terraform-provider-anthropic
 
-⭐ 71 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
+⭐ 71 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
 
 **Anthropic 官方 Terraform Provider：以代码管理 Claude 资源**
 

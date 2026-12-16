@@ -1,6 +1,6 @@
 # lektohq/lekto
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/lektohq/lekto) · [官网](https://lekto.dev) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/lektohq/lekto) · [官网](https://lekto.dev) · 个人维护
 
 **自托管文档管理系统：OCR 归档文档并提供可解释检索与 AI 客户端接入**
 

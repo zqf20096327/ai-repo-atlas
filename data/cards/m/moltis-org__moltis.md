@@ -1,6 +1,6 @@
 # moltis-org/moltis
 
-⭐ 3,010 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/moltis-org/moltis) · [官网](https://moltis.org) · 个人维护
+⭐ 3,012 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/moltis-org/moltis) · [官网](https://moltis.org) · 个人维护
 
 **自托管的持久化个人 agent 服务器，单二进制运行**
 

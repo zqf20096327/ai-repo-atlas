@@ -1,6 +1,6 @@
 # AlleyBo55/gocode
 
-⭐ 49 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AlleyBo55/gocode) · 个人维护
+⭐ 49 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlleyBo55/gocode) · 个人维护
 
 **Go 编写的开源终端 AI 编码 agent：单二进制、任意模型**
 

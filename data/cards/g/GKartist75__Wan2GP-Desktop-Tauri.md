@@ -1,6 +1,6 @@
 # GKartist75/Wan2GP-Desktop-Tauri
 
-⭐ 79 · Rust · MIT · 推送 2026-11-06 · [GitHub](https://github.com/GKartist75/Wan2GP-Desktop-Tauri) · 个人维护
+⭐ 80 · Rust · MIT · 推送 2026-11-06 · [GitHub](https://github.com/GKartist75/Wan2GP-Desktop-Tauri) · 个人维护
 
 **Wan2GP 桌面启动器（已停止维护，转向官方 WanGP Manager）**
 

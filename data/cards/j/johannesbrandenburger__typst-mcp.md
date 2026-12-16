@@ -1,6 +1,6 @@
 # johannesbrandenburger/typst-mcp
 
-⭐ 189 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/johannesbrandenburger/typst-mcp) · 个人维护
+⭐ 188 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/johannesbrandenburger/typst-mcp) · 个人维护
 
 **让 AI 模型操作 Typst 排版的 MCP 服务器**
 

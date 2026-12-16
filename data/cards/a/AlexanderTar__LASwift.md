@@ -1,6 +1,6 @@
 # AlexanderTar/LASwift
 
-⭐ 148 · Swift · BSD-3-Clause · 推送 2026-11-19 · [GitHub](https://github.com/AlexanderTar/LASwift) · [官网](https://alexandertar.github.io/LASwift/documentation/laswift/) · 个人维护
+⭐ 149 · Swift · BSD-3-Clause · 推送 2026-11-19 · [GitHub](https://github.com/AlexanderTar/LASwift) · [官网](https://alexandertar.github.io/LASwift/documentation/laswift/) · 个人维护
 
 **Swift 数值计算线性代数库，服务于 Apple 平台开发者**
 

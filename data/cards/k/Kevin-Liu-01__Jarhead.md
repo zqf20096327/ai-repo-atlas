@@ -1,6 +1,6 @@
 # Kevin-Liu-01/Jarhead
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
 
 **语音优先的 Mac 助手：用语音让 AI 替你操作电脑**
 

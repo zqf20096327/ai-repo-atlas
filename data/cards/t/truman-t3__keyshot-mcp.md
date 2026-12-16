@@ -1,6 +1,6 @@
 # truman-t3/keyshot-mcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/truman-t3/keyshot-mcp) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/truman-t3/keyshot-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 无头脚本控制 KeyShot 渲染**
 

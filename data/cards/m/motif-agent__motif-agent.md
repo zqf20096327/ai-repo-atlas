@@ -1,6 +1,6 @@
 # motif-agent/motif-agent
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/motif-agent/motif-agent) · [官网](https://github.com/motif-agent/motif-doc) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/motif-agent/motif-agent) · [官网](https://github.com/motif-agent/motif-doc) · 组织维护
 
 **Python agent 运行时：调用前授权、发送前验证模型与工具调用**
 

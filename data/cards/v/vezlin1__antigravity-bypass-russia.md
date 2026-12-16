@@ -1,6 +1,6 @@
 # vezlin1/antigravity-bypass-russia
 
-⭐ 623 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vezlin1/antigravity-bypass-russia) · 个人维护
+⭐ 628 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vezlin1/antigravity-bypass-russia) · 个人维护
 
 **为俄罗斯用户解除 Google Antigravity/Gemini 区域封锁的桌面工具**
 

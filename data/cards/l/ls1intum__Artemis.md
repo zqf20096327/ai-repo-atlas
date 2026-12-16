@@ -1,6 +1,6 @@
 # ls1intum/Artemis
 
-⭐ 845 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ls1intum/Artemis) · [官网](https://docs.artemis.tum.de) · 组织维护
+⭐ 846 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ls1intum/Artemis) · [官网](https://docs.artemis.tum.de) · 组织维护
 
 **高校可自托管的交互式学习平台，提供自动反馈与评估**
 

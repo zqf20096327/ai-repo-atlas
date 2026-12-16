@@ -1,6 +1,6 @@
 # agentodyssey/agentodyssey
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/agentodyssey/agentodyssey) · [官网](https://agentodyssey.github.io/) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/agentodyssey/agentodyssey) · [官网](https://agentodyssey.github.io/) · 组织维护
 
 **长时程文字游戏生成引擎：评测测试时持续学习 Agent**
 

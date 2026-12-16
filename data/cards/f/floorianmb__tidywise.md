@@ -1,6 +1,6 @@
 # floorianmb/tidywise
 
-⭐ 13 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/floorianmb/tidywise) · 个人维护 · 中文 README
+⭐ 13 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/floorianmb/tidywise) · 个人维护 · 中文 README
 
 **macOS 用户：用本地模型把散落文件自动归类到主题文件夹**
 

@@ -1,6 +1,6 @@
 # CombineProsecutor/free-ai-api-proxy
 
-⭐ 12 · Go · 推送 2026-11-30 · [GitHub](https://github.com/CombineProsecutor/free-ai-api-proxy) · 组织维护
+⭐ 13 · Go · 推送 2026-11-30 · [GitHub](https://github.com/CombineProsecutor/free-ai-api-proxy) · 组织维护
 
 **给开发者统一代理与路由多家 AI 模型请求的网关**
 

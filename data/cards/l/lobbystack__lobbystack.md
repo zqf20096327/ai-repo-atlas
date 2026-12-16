@@ -1,6 +1,6 @@
 # lobbystack/lobbystack
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lobbystack/lobbystack) · [官网](https://lobbystack.com) · 组织维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lobbystack/lobbystack) · [官网](https://lobbystack.com) · 组织维护
 
 **自托管的 AI 电话/聊天前台：接听、预约、留言、转接**
 

@@ -1,6 +1,6 @@
 # Guchigagu/axonota-studio
 
-⭐ 4 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Guchigagu/axonota-studio) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的 AI 学习笔记本：从主题生成结构化书籍**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

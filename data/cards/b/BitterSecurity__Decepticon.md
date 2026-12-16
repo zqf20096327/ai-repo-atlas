@@ -1,6 +1,6 @@
 # BitterSecurity/Decepticon
 
-⭐ 14,622 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
+⭐ 16,745 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
 **自主红队渗透测试 Agent：执行侦察到 C2 的完整攻击链**
 

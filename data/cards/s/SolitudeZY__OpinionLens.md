@@ -1,6 +1,6 @@
 # SolitudeZY/OpinionLens
 
-⭐ 58 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
+⭐ 65 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
 
 **面向个人与中小团队的社媒舆情采集 + AI 报告 Windows 桌面工具**
 

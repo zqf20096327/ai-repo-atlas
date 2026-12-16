@@ -1,6 +1,6 @@
 # sb-ai-lab/LightAutoML
 
-⭐ 1,487 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sb-ai-lab/LightAutoML) · 组织维护
+⭐ 1,486 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sb-ai-lab/LightAutoML) · 组织维护
 
 **面向数据科学家的 AutoML 框架：少量代码自动生成 ML 模型**
 

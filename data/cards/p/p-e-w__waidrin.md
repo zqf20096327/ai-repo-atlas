@@ -1,6 +1,6 @@
 # p-e-w/waidrin
 
-⭐ 414 · TypeScript · AGPL-3.0 · 推送 2026-02-19 · [GitHub](https://github.com/p-e-w/waidrin) · [官网](https://waidrin.com) · 个人维护
+⭐ 413 · TypeScript · AGPL-3.0 · 推送 2026-02-19 · [GitHub](https://github.com/p-e-w/waidrin) · [官网](https://waidrin.com) · 个人维护
 
 **LLM 驱动的角色扮演游戏引擎，含 React 前端**
 

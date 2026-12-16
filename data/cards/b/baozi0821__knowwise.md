@@ -1,6 +1,6 @@
 # baozi0821/knowwise
 
-⭐ 3 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/baozi0821/knowwise) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的 AI 文档阅读器：PDF/Markdown/DOCX 引用问答与离线 OCR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

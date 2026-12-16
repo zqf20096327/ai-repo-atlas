@@ -1,6 +1,6 @@
 # antoinejaussoin/retro-board
 
-⭐ 813 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/antoinejaussoin/retro-board) · [官网](https://www.retrospected.com) · 个人维护
+⭐ 813 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/antoinejaussoin/retro-board) · [官网](https://www.retrospected.com) · 个人维护
 
 **为工程团队提供带 AI 教练的敏捷回顾看板**
 

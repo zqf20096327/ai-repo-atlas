@@ -1,6 +1,6 @@
 # unchase/antigravity-storage-manager
 
-⭐ 133 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/unchase/antigravity-storage-manager) · 个人维护
+⭐ 134 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/unchase/antigravity-storage-manager) · 个人维护
 
 **给 Antigravity 用户的 VS Code 配额监控与会话同步扩展**
 

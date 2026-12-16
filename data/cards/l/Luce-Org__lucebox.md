@@ -1,10 +1,10 @@
 # Luce-Org/lucebox
 
-⭐ 3,064 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Luce-Org/lucebox) · [官网](https://www.lucebox.com) · 组织维护
+⭐ 3,066 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Luce-Org/lucebox) · [官网](https://www.lucebox.com) · 组织维护
 
-**面向 AMD 消费级 GPU 的本地 LLM 推理引擎**
+**面向消费级 GPU（AMD 双芯/NVIDIA）的本地 LLM 推理引擎**
 
-开源推理引擎，面向 AMD Radeon AI PRO R9700 与 Ryzen AI MAX+ 两类芯片，可单卡运行或将两芯片合并为一台推理机：attention/KV cache/ busiest experts 置于 R9700，其余 experts 置于 iGPU。支持投机解码（DFlash2/MTP/DSpark）、分页 attention、连续批处理、PFlash 长提示压缩与 KVFlash。提供 OpenAI Chat Completions/Responses 与 Anthropic Messages API，兼容 Claude Code 等编码 agent。需 Linux + ROCm 7.2，从源码 cmake 编译，另提供 ROCm/CUDA 预构建 Docker 镜像；附 CUDA 构建支持 NVIDIA Volta 起的 GPU。
+Lucebox 是开源推理引擎，为 AMD Radeon AI PRO R9700 与 Ryzen AI MAX+（单独或同机协同）以及 CUDA 构建（Volta 起的 NVIDIA 卡）提供本地推理。机制包括投机解码（DFlash2/MTP/DSpark）、双芯片分工（R9700 承担注意力与 KV cache，iGPU 承载专家层）、paged attention 与 continuous batching、PFlash 长提示压缩、KVFlash 内存分页。服务器提供 OpenAI 与 Anthropic 兼容 API。需 Linux 且 ROCm 7.2+，从源码 cmake 编译或使用预构建 Docker 镜像。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双芯片合并调度：R9700 与 Ryzen AI MAX+ 作为一台机器运行
-- 投机解码（DFlash2/MTP/DSpark）+ PFlash 长提示压缩 + KVFlash 分页 KV cache
-- 提供 OpenAI 与 Anthropic 兼容 API，编码 agent 开箱即连
-- HIP 内核针对 RDNA4/RDNA3.5 调优，另有 CUDA 构建支持 NVIDIA
+- 双芯片协同：R9700 跑注意力/KV cache，iGPU 装路由专家
+- 每个模型支持投机解码与按检测到 GPU 自动选择的启动 profile
+- OpenAI Chat Completions/Responses 与 Anthropic Messages API，编码 agent 可直连
+- 提供 ROCm/CUDA 预构建 Docker 镜像
 
 ## 适用场景
 
-- 在 AMD 消费级硬件上本地运行 Qwen/DeepSeek 等大模型推理
-- 为编码 agent 提供本地 OpenAI/Anthropic 兼容 API 端点
-- 多用户并发本地推理服务（分页 attention + 连续批处理）
-- 单机组合两款 AMD 芯片运行超出单卡显存的 MoE 模型
+- 在 R9700 与 Ryzen AI MAX+ 双芯机器上本地运行 27B–35B 级模型
+- 为 Claude Code、Codex 等编码 agent 提供本地推理后端
+- 同一服务器服务多名用户的本地部署
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L14: Lucebox is an open-source inference engine for AMD's R9700 and Ryzen AI MAX+, on their own or together in one machi
-> L33: - OpenAI Chat Completions and Responses, and the Anthropic Messages API
-> L200: The server speaks the OpenAI (`/v1/chat/completions`, `/v1/responses`) and Anthropic (`/v1/messages`) APIs, so cod
+> L79: ## Quick start
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `311c12ae1f9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e0188482f96f` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # can1357/oh-my-pi
 
-⭐ 41,179 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护 · 中文 README
+⭐ 41,228 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护
 
-**给开发者的 CLI 编码 agent：把 IDE 能力接入 agent**
+**开发者CLI编码agent：接入60+模型商与IDE能力辅助写代码**
 
-由 Stencil Labs 维护、基于 Pi 分叉的终端编码 agent（omp），以 npm/bun 包与预编译二进制分发，支持 macOS/Linux/Windows。内置 31 个工具、14 个 LSP 操作与 28 个 DAP 调试操作，宣称支持 60+ 模型 provider。核心机制包括：Python/Bun 持久内核与工具回环调用、重命名走 workspace/willRenameFiles 的 LSP 写入、lldb/dlv/debugpy 调试器驱动、流中规则注入、subagent 分工、advisor 第二模型审阅、基于内容 hash 的编辑格式、会话共享与跨会话记忆。贡献目前采取试用性开放 PR 政策。
+由 Stencil Labs 维护的命令行编码 agent（Pi 的 fork），通过 TUI 让开发者以对话方式让模型读写代码、执行命令。内置 31 个工具、14 个 LSP 操作与 28 个调试器操作，支持将 LSP 重命名与 lldb/dlv/debugpy 调试接入 agent 流程，提供子代理并行、advisor 评审模型、会话协作链接、内容哈希编辑（hashline）与跨会话记忆机制。同一二进制运行于 macOS/Linux/Windows，需 bun ≥ 1.4.4 或使用预构建二进制安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,27 +27,25 @@
 
 ## 能力要点
 
-- LSP 与 DAP 接入：重命名、诊断与 lldb/dlv/debugpy 调试由 agent 直接驱动
-- 多模型支持（宣称 60+ provider）与 advisor 第二模型逐轮审阅
-- subagent 分工与 schema 校验结果回传，Agent Hub 实时查看
-- 基于内容 hash 的编辑锚点与流中规则注入机制
+- 支持 60+ 模型提供商与 31 个内置工具
+- LSP 与 DAP（lldb/dlv/debugpy）接入 agent 工作流
+- 子代理任务分发与 schema 校验结果回收
+- 基于内容哈希的编辑锚定机制与流中规则注入
 
 ## 适用场景
 
-- 在终端里让 agent 执行带 LSP 诊断的重构与重命名
-- 让 agent 附加 lldb/dlv 调试原生或 Go 程序
-- 用 subagent 并行处理多个代码修改任务
-- 通过链接让队友实时加入或旁观 agent 会话
+- 在终端里让 agent 完成重构、搜索与调试任务
+- 给 PR/分支跑带优先级分级的代码评审
+- 多开发者通过链接协作旁观或共同驾驶 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  A coding agent with the IDE wired in.
 > L21: **60+** providers · **31** built-in tools · **14** lsp ops · **28** dap ops · **~80k** lines of Rust core.
-> L17:  Built by Stencil Labs · Fork of Pi by @mariozechner
 
 ## 星数曲线
 
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1176c1630d14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0bc59eb046df` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # yijiejiang/kaogong-school
 
-⭐ 211 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yijiejiang/kaogong-school) · [官网](https://yijiejiang.github.io/kaogong-school/) · 个人维护 · 中文 README
+⭐ 213 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yijiejiang/kaogong-school) · [官网](https://yijiejiang.github.io/kaogong-school/) · 个人维护 · 中文 README
 
 **给考公人群的自托管多智能体学习系统：资料入库、出题、批改、学情闭环**
 

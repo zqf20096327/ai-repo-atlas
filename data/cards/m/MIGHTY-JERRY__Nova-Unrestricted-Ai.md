@@ -1,6 +1,6 @@
 # MIGHTY-JERRY/Nova-Unrestricted-Ai
 
-⭐ 10 · HTML · 推送 2026-10-15 · [GitHub](https://github.com/MIGHTY-JERRY/Nova-Unrestricted-Ai) · [官网](https://mighty-jerry.github.io/Nova-Unrestricted-Ai/) · 个人维护
+⭐ 11 · HTML · 推送 2026-10-15 · [GitHub](https://github.com/MIGHTY-JERRY/Nova-Unrestricted-Ai) · [官网](https://mighty-jerry.github.io/Nova-Unrestricted-Ai/) · 个人维护
 
 **面向高级用户的浏览器端无过滤 LLM 聊天界面**
 

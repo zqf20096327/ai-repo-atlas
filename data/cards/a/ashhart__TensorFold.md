@@ -1,10 +1,10 @@
 # ashhart/TensorFold
 
-⭐ 2,756 · Zig · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,764 · Zig · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
-**开发者在 Metal/CUDA/HIP GPU 上本地运行 LLM 的推理引擎**
+**本地 LLM 推理服务器：Apple Silicon/NVIDIA/AMD GPU 上提供 OpenAI 风格 API**
 
-以单个 Zig 二进制提供 LLM 推理服务：读取模型 checkpoint、对请求分词，直接运行 Metal、CUDA 或 HIP 内核，无需 Python 或 MLX 安装。覆盖 Apple Silicon、NVIDIA、AMD GPU 平台，提供 chat/completions、Responses、Anthropic Messages API，内置 chat 命令与 MCP 工具接入 AI 编码助手。AMD 与 Windows NVIDIA 路径需从源码用 Zig 构建；模型权重许可证独立。
+以 Zig 编写的单一二进制提供语言模型推理服务，读取检查点、对请求分词并直接运行 Metal、CUDA 或 HIP 内核，无需 Python 或 MLX 环境。按机器自动选择目录模型并下载固定检查点，提供 /v1/chat/completions、completions、Responses 及 Anthropic Messages 接口，支持流式输出、终端聊天命令、MCP 工具接入编码助手，并含实验性的权重内新知识注入与控制向量引导。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 Zig 二进制推理，Metal/CUDA/HIP 内核直连，无需 Python
-- 提供 chat/completions、Responses、Anthropic Messages 兼容 API
-- MCP 工具供 Claude Code/Codex/Cursor 管理本地模型与服务
-- 实验性 Living Weights：在运行中的模型权重内注入新知识
+- Zig 单二进制服务，无需 Python 或 MLX 安装
+- 同时支持 Metal、CUDA 与 HIP 三类 GPU 内核
+- 兼容 OpenAI 风格与 Anthropic Messages API
+- 提供 MCP 工具供 Claude Code/Codex/Cursor 管理本地模型与服务
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地部署并服务开源模型
-- 为本地开发工作流提供 OpenAI/Anthropic 兼容推理端点
-- 通过 MCP 让 AI 编码助手管理本机模型与服务器
+- 在 Apple Silicon 或 NVIDIA/AMD GPU 上本地运行语言模型并通过 HTTP API 调用
+- 让 AI 编码助手通过 MCP 发现模型、启停本地推理服务
+- 在终端用一条命令与本地模型流式对话
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L8: TensorFold serves language models from a Zig binary on Apple Silicon, NVIDIA and AMD GPUs.
 > L9: The engine reads checkpoints, tokenizes requests and runs Metal, CUDA or HIP kernels directly.
-> L72: The API also serves completions, Responses and Anthropic Messages. `/v1/models` lists the served name.
+> L85: `tensorfold mcp` lets an AI coding assistant such as Claude Code, Codex or Cursor describe this machine, list and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5b1eb6e2b9ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `30596014f9f6` · [字段定义](../../DATASET.md)*

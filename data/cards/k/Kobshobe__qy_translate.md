@@ -1,6 +1,6 @@
 # Kobshobe/qy_translate
 
-⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Kobshobe/qy_translate) · [官网](https://rolemate.vip/qy_translate/) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kobshobe/qy_translate) · [官网](https://rolemate.vip/qy_translate/) · 个人维护 · 中文 README
 
 **浏览器翻译扩展：多引擎与 AI 大模型网页翻译**
 

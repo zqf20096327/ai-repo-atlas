@@ -1,10 +1,10 @@
 # neuron-core/neuron-ai
 
-⭐ 2,205 · PHP · MIT · 推送 2026-12-13 · [GitHub](https://github.com/neuron-core/neuron-ai) · [官网](https://neuron-ai.dev) · 组织维护
+⭐ 2,205 · PHP · MIT · 推送 2026-12-15 · [GitHub](https://github.com/neuron-core/neuron-ai) · [官网](https://neuron-ai.dev) · 组织维护
 
-**PHP 生态构建生产级 AI Agent 的框架**
+**PHP 生态的 AI Agent 框架：用组件构建生产级智能体应用**
 
-Neuron AI 是面向 PHP 开发者的 Agent 框架，覆盖从 LLM 接口、数据加载、多 Agent 编排到监控调试的完整开发生命周期。核心机制包括可扩展的 Agent 类（内置记忆、工具、RAG）、带检查点与人在环的 Workflow、MCP 连接器、结构化输出、流式与 UI 协议集成（AG-UI、Vercel AI SDK）。要求 PHP ^8.1，通过 composer 安装，另提供 Skills 与 MCP server 供 AI 编码助手获取上下文。配套教程、电子书与 Inspector 监控服务。
+面向 PHP 开发者的 Agent 编排框架，覆盖从 LLM 接口、数据加载、多 Agent 编排到监控调试的开发全周期。核心机制包括扩展 Agent 类自动获得 memory、tools 与 RAG 能力，Workflow 支持事件驱动、checkpointing、human-in-the-loop、流式输出、AG-UI/Vercel AI SDK 等 UI 协议、MCP 连接器与异步执行；一行代码切换 LLM 供应商。依赖 PHP ^8.1，通过 Composer 安装，测试环境用 Docker Compose 启动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Neuron AI 是面向 PHP 开发者的 Agent 框架，覆盖从 LLM 接口、数�
 
 ## 能力要点
 
-- 一行代码切换 17 种 LLM provider（含 Ollama、Bedrock、DashScope）
-- Workflow 支持检查点、人在环、中断与多 Agent 编排
-- MCP 连接器直接接入外部 MCP server 工具
-- 提供 AI 辅助开发资源（Skills、MCP server）
+- 一行代码切换 17 个 LLM 供应商（含 Ollama、Bedrock、DashScope 等）
+- Workflow 支持事件驱动、checkpointing、human-in-the-loop 与异步执行
+- MCP 连接器直接接入 MCP 服务器暴露的工具
+- 提供 make:agent / make:rag 脚手架命令与 AI 辅助开发（Skills/MCP server）
 
 ## 适用场景
 
-- 在 PHP 应用中集成带记忆与工具调用的 Agent
-- 构建需要人工审批环节的多 Agent 工作流
-- 用向量库与嵌入搭建 RAG 聊天机器人
-- 让 Agent 自然语言查询数据库并输出结构化结果
+- 在 PHP 应用中集成带记忆与工具调用的对话 Agent
+- 构建检索增强问答系统（RAG + 向量库）
+- 用 Workflow 编排需要人工审批的多 Agent 生产流程
+- 让 Agent 只读/受控地查询与更新业务数据库
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Neuron AI 是面向 PHP 开发者的 Agent 框架，覆盖从 LLM 接口、数�
 ## 证据(README 行号)
 
 > L14: Neuron is a PHP framework for creating and orchestrating AI Agents. It allows you to integrate AI entities into you
-> L16: from LLM interfaces, data loading, multi-agent orchestration, to monitoring and debugging.
+> L128: With Neuron, you can switch between LLM providers with just one line of code, without any impact on your agent imp
+> L236: to use all the Neuron components like AI providers, embeddings, data loaders, chat history, vector store, etc.,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `34d9a791f298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fb05b1d4995d` · [字段定义](../../DATASET.md)*

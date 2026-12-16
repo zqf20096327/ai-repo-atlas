@@ -1,6 +1,6 @@
 # qfzhao670/xhs-ads-agent
 
-⭐ 22 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/qfzhao670/xhs-ads-agent) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/qfzhao670/xhs-ads-agent) · 个人维护 · 中文 README
 
 **本地优先的小红书图文内容生成桌面工作台**
 

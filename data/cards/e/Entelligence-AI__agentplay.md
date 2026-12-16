@@ -1,6 +1,6 @@
 # Entelligence-AI/agentplay
 
-⭐ 379 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Entelligence-AI/agentplay) · [官网](https://entelligence.ai/agentplay) · 组织维护
+⭐ 380 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Entelligence-AI/agentplay) · [官网](https://entelligence.ai/agentplay) · 组织维护
 
 **回放编码 agent 会话的本地查看器：地图+时间线审计工具**
 

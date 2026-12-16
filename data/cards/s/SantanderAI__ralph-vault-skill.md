@@ -1,6 +1,6 @@
 # SantanderAI/ralph-vault-skill
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/ralph-vault-skill) · [官网](https://github.com/SantanderAI) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SantanderAI/ralph-vault-skill) · [官网](https://github.com/SantanderAI) · 组织维护
 
 **为代码仓库生成分层知识库（deepwiki）的 agent 技能与 CLI**
 

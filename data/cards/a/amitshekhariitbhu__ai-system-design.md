@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-system-design
 
-⭐ 1,201 · Markdown · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,206 · Markdown · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向工程师的 AI 系统设计分步学习指南**
 
-由 Outcome School 创始人维护的 AI System Design 教程仓库：以图文与外链博客讲解 LLM 推理（prefill/decode、KV Cache）、GPU 硬件、扩展与负载均衡、缓存与路由、RAG、AI Agent、多智能体、语音 AI、护栏、评估、可观测性、成本优化等主题，并给出面试答题框架。面向希望转入 AI 工程方向或备考面试的软件工程师。内容为知识性教程，不含可运行代码安装路径，声明将持续更新。
+由 Outcome School 创始人编写的 AI System Design 学习指南，以文字与链接博客形式组织，覆盖 LLM 推理（prefill/decode、KV Cache）、GPU 硬件、扩展与负载均衡、缓存、路由、RAG、AI Agent、多智能体、语音 AI、guardrails、评测、可观测性与成本优化等主题，并给出解题框架用于面试准备。内容面向希望转入 AI 工程的软件/后端开发者与面试备考者。指南声明会持续增长，不涉及可安装运行的产品。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从 LLM 推理到多智能体、评估与成本优化的系统设计主题
-- 每个主题链接到配套深度博客文章
-- 提供 AI System Design 面试答题框架与案例
-- 含 mermaid 学习路径图
+- 按学习路径组织的 AI 系统设计主题清单（推理、扩展、缓存、RAG、Agent、评测等）
+- 每个主题链接到详细博客，从零讲解概念
+- 提供 AI System Design 面试的分步解题框架与案例
+- 标注 prefill/decode、TTFT/TPOT、chunked prefill 等具体概念条目
 
 ## 适用场景
 
-- 备考 AI System Design / AI Engineer 面试
-- 了解生产级 LLM 系统的架构组件与权衡
-- 从传统后端转向 AI 工程方向学习
+- 准备 AI System Design 或 AI 工程师岗位的面试
+- 从传统后端开发转入 AI 产品开发时系统学习架构概念
+- 查阅推理优化、RAG、Agent 等主题的博客深入资料
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step
 > L5: **AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, a
-> L48: In this guide, we will learn about AI System Design, the discipline of putting GPUs, inference servers, caches, vec
-> L105: - **Interviews:** a step-by-step framework to solve any AI System Design problem, real-world case studies, and com
+> L56: - **Written for beginners.** No jargon. No assumptions. Every term is explained before it is used.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d67fad3c9ecd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `528cf5c6bb23` · [字段定义](../../DATASET.md)*

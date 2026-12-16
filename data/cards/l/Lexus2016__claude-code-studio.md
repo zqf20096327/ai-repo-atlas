@@ -1,6 +1,6 @@
 # Lexus2016/claude-code-studio
 
-⭐ 147 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/Lexus2016/claude-code-studio) · [官网](https://lexus2016.github.io/claude-code-studio/) · 个人维护
+⭐ 147 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/Lexus2016/claude-code-studio) · [官网](https://lexus2016.github.io/claude-code-studio/) · 个人维护
 
 **为 Claude Code CLI 提供网页/桌面工作台的 WebUI**
 

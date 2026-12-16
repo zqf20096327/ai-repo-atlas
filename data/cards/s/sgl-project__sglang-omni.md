@@ -1,10 +1,10 @@
 # sgl-project/sglang-omni
 
-⭐ 2,200 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
+⭐ 2,204 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护 · 中文 README
 
-**面向开发者的多模态与语音模型多阶段推理服务运行时**
+**全模态/语音/TTS 模型的多阶段高性能服务运行时**
 
-SGLang-Omni 是一个多阶段 serving 运行时，面向 omni、语音和 TTS 模型，将生成过程建模为预处理、编码器、自回归引擎、talker、解码器、vocoder 等协调阶段，负责管线拓扑、阶段生命周期、阶段间传输（shared-memory/NCCL/NIXL/Mooncake）与 OpenAI 兼容 API 层，并与 SGLang 组合完成自回归调度与模型执行。服务范围覆盖多模态对话、全双工实时通话、级联语音助手、语音/音乐生成、音频转录、说话人分离与语音翻译。默认后端为 NVIDIA CUDA，另支持 Intel XPU，Apple Silicon 为实验性。
+SGLang-Omni 是面向 omni、语音与 TTS 模型的多阶段服务运行时：将生成过程建模为预处理、编码器、自回归引擎、talker、解码器、声码器等协调阶段，管理管线拓扑、阶段生命周期、阶段间传输（共享内存/NCCL/NIXL/Mooncake）与模型族集成层，并通过 OpenAI 兼容端点暴露多模态聊天、语音生成、转录等服务；自回归调度与模型执行在适用处与 SGLang 组合。硬件上支持 NVIDIA CUDA（默认）、Apple Silicon（实验性）与 Intel XPU。面向需要部署语音与多模态推理服务的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ SGLang-Omni 是一个多阶段 serving 运行时，面向 omni、语音和 TTS �
 
 ## 能力要点
 
-- 多阶段运行时：模型生成拆分为不同计算模式的协调阶段
-- OpenAI 兼容端点：多模态 chat、语音生成、流式语音、转录等
-- 支持全双工实时对话（/v1/realtime）与级联 ASR→LLM→TTS 语音助手
-- NVIDIA CUDA 默认后端，Intel XPU 支持大量模型端到端运行
+- 多阶段运行时：预处理、编码器、自回归引擎、vocoder 等阶段协同调度
+- OpenAI 兼容端点：多模态聊天、语音生成、流式语音、上传音色与转录
+- 原生全双工对话与级联语音助手（ASR→LLM→TTS）组合能力
+- 支持 NVIDIA CUDA、Apple Silicon（实验）与 Intel XPU 后端
 
 ## 适用场景
 
-- 为语音/TTS/omni 模型搭建生产级推理服务
-- 构建流式全双工语音对话或级联语音助手
-- 部署音频转录与说话人分离服务
-- 通过 OpenAI 兼容 API 提供语音与多模态生成能力
+- 部署 TTS/ASR/全模态模型的推理服务
+- 搭建流式、可打断的级联语音助手
+- 构建歌词+风格生成音乐的生成服务
+- 在 Intel Arc GPU 上端到端服务多模态模型
 
 ## 场景标签
 
-`语音 Agent` `语音合成` `语音识别` `多模态` · 领域:对话与助手
+`推理引擎` `语音合成` `语音识别` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L38: SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage dec
-> L43: - **API surface**: OpenAI-compatible endpoints expose multimodal chat, speech generation, batch speech, streaming s
-> L60: |Backend|Status|Notes|
+> L41: SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage dec
+> L43: - **Multi-stage runtime**: SGLang-Omni models generation as coordinated stages: preprocessing, encoders, autoregres
+> L46: - **API surface**: OpenAI-compatible endpoints expose multimodal chat, speech generation, batch speech, streaming s
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2219252663be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `138199156a7a` · [字段定义](../../DATASET.md)*

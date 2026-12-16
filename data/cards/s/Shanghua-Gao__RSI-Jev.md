@@ -1,6 +1,6 @@
 # Shanghua-Gao/RSI-Jev
 
-⭐ 153 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Shanghua-Gao/RSI-Jev) · [官网](https://shgao.site) · 个人维护
+⭐ 154 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Shanghua-Gao/RSI-Jev) · [官网](https://shgao.site) · 个人维护
 
 **AI agent 自改进循环训练的类型化决策模型库（决策打分/判断）**
 

@@ -1,6 +1,6 @@
 # JMS1717/ming-voice
 
-⭐ 462 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/JMS1717/ming-voice) · 个人维护
+⭐ 464 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/JMS1717/ming-voice) · 个人维护
 
 **本地低延迟语音助手：说话即答，全程音频不出机器**
 

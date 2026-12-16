@@ -1,10 +1,10 @@
 # QwenLM/Qwen-Image-2.1
 
-⭐ 2,356 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-2.1) · 组织维护 · 中文 README
+⭐ 2,360 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-2.1) · 组织维护
 
-**7B 文生图与图像编辑统一模型，支持透明图生成与多参考编辑**
+**通义开源的文生图与图像编辑统一模型（7B 视觉生成组件）**
 
-Qwen 团队开源的文生图与图像编辑统一模型：视觉生成组件 7B 参数、32 层单流 DiT 架构，文本编码器为 Qwen3-VL 8B，VAE 为 64 通道 RGBA 自编码器。支持原生透明（RGBA）图像生成、最多 10 张参考图像的多主体编辑、圆圈/涂鸦/蒙版局部编辑、人物与商品身份保持，原生 2K 分辨率。提供 Turbo 版（8 步去噪）、提示词改写子模型及 Diffusers/vLLM-Omni/SGLang/LightX2V/ComfyUI 多种运行方式，另有官方托管 API。
+Qwen 系列的统一文生图与图像编辑模型，视觉生成组件 7B 参数、32 层单流 DiT。支持从文本生成常规或透明（RGBA）图像、最多 10 张参考图的多主体合成编辑、圆形/涂鸦/掩码指定局部编辑，原生支持 2K 分辨率与多种宽高比。通过 Diffusers 的 QwenImage21Pipeline 运行，另有 8 步去噪的 Turbo 版本；vLLM-Omni、SGLang、LightX2V、ComfyUI、Intel OpenVINO 提供推理支持；附基于 Qwen3.5-VL 9B 的提示词改写模型与代码，并可在阿里云 Model Studio 调用 Pro/Turbo 托管 API。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Qwen 团队开源的文生图与图像编辑统一模型：视觉生成组件 7B
 
 ## 能力要点
 
-- 文生图与图像编辑统一在单一模型，支持最多 10 张参考图
-- 原生 RGBA 透明图像生成与主体提取
-- Turbo 版 8 步去噪完成生成与编辑
-- 配套提示词改写模型（T2I/Edit 两个 Qwen3.5-VL 9B 检查点）
+- 文生图与图像编辑统一模型，原生生成透明 RGBA 图像
+- 最多 10 张参考图的多主体合成与局部编辑
+- Turbo 版本 8 步去噪生成与编辑
+- Diffusers/ComfyUI/vLLM-Omni/SGLang 多种运行路径
 
 ## 适用场景
 
-- 用 Diffusers 或 ComfyUI 本地生成 2K 图像
-- 基于多张参考图做人物合影、商品换装等编辑
-- 生成带透明通道的设计素材
-- 通过 vLLM/SGLang 部署图像生成服务
+- 从文本描述生成插画、肖像、全景图与文字排版图像
+- 用多张参考图合成群像或穿搭效果图
+- 对照片做去物、换发色、换装等局部编辑
+- 提取照片主体并生成透明背景素材
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ Qwen 团队开源的文生图与图像编辑统一模型：视觉生成组件 7B
 
 > L10: We are excited to open-source **Qwen-Image-2.1**, a unified text-to-image generation and image editing model in the
 > L15: - **Native Transparency, Unified Creation and Editing** — Generate regular or transparent (RGBA) images from text, 
+> L16: - **Versatile Editing** — Support up to **10 reference images**, specify local edits via circles, painted annotatio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2a7da48b6f8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `73db73caffd3` · [字段定义](../../DATASET.md)*

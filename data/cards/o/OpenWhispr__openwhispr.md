@@ -1,6 +1,6 @@
 # OpenWhispr/openwhispr
 
-⭐ 13,438 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OpenWhispr/openwhispr) · [官网](https://openwhispr.com) · 组织维护
+⭐ 13,504 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OpenWhispr/openwhispr) · [官网](https://openwhispr.com) · 组织维护
 
 **跨平台隐私优先语音转文字听写桌面应用，支持本地与云端模型**
 

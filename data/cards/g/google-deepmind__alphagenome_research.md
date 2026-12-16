@@ -1,6 +1,6 @@
 # google-deepmind/alphagenome_research
 
-⭐ 943 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/alphagenome_research) · 组织维护
+⭐ 944 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/alphagenome_research) · 组织维护
 
 **AlphaGenome 基因组模型的研究代码，供科研人员预测变异效应**
 

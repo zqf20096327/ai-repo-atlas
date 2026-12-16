@@ -1,6 +1,6 @@
 # rajfirke/provena
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/rajfirke/provena) · [官网](https://rajfirke.github.io/provena) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rajfirke/provena) · [官网](https://rajfirke.github.io/provena) · 个人维护
 
 **面向 AI agent 的上下文治理库：防篡改审计与合规**
 

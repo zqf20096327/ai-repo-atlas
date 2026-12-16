@@ -1,6 +1,6 @@
 # affaan-m/ECC
 
-⭐ 323,115 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/affaan-m/ECC) · [官网](https://ecc.tools) · 个人维护
+⭐ 323,631 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/affaan-m/ECC) · [官网](https://ecc.tools) · 个人维护
 
 **为 Claude Code 等 AI 编码代理提供计划/测试/记忆/安全的工程化工具集**
 

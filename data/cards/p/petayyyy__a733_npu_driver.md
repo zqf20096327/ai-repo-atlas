@@ -1,6 +1,6 @@
 # petayyyy/a733_npu_driver
 
-⭐ 13 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/petayyyy/a733_npu_driver) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Allwinner A733 NPU 上运行小型 LLM/VLM 推理的工具链与指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

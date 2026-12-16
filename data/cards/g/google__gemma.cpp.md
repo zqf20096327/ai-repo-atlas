@@ -1,6 +1,6 @@
 # google/gemma.cpp
 
-⭐ 7,108 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google/gemma.cpp) · 组织维护
+⭐ 7,109 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/gemma.cpp) · 组织维护
 
 **Gemma 模型的轻量独立 C++ 推理引擎，面向研究实验**
 

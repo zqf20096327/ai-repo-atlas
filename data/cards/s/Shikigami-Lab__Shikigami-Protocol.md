@@ -1,6 +1,6 @@
 # Shikigami-Lab/Shikigami-Protocol
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Shikigami-Lab/Shikigami-Protocol) · 组织维护 · 中文 README
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Shikigami-Lab/Shikigami-Protocol) · 组织维护 · 中文 README
 
 **本地优先的有状态 AI 角色陪伴框架，带长期记忆与主动发言**
 

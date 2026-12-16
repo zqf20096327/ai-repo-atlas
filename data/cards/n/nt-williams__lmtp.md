@@ -1,6 +1,6 @@
 # nt-williams/lmtp
 
-⭐ 88 · R · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/nt-williams/lmtp) · [官网](http://www.beyondtheate.com) · 个人维护
+⭐ 88 · R · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nt-williams/lmtp) · [官网](http://www.beyondtheate.com) · 个人维护
 
 **R 包：估计修正治疗策略下的非参数因果效应**
 

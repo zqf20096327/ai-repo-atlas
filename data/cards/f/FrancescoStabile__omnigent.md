@@ -1,6 +1,6 @@
 # FrancescoStabile/omnigent
 
-⭐ 35 · Python · MIT · 推送 2026-02-14 · [GitHub](https://github.com/FrancescoStabile/omnigent) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-02-14 · [GitHub](https://github.com/FrancescoStabile/omnigent) · 个人维护
 
 **领域无关的自主 AI agent 构建框架，含 ReAct 循环与多 LLM 路由**
 

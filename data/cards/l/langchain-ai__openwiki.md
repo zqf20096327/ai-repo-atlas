@@ -1,6 +1,6 @@
 # langchain-ai/openwiki
 
-⭐ 18,376 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/openwiki) · 组织维护
+⭐ 18,391 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langchain-ai/openwiki) · 组织维护
 
 **为代码库生成并持续维护 Agent 可读文档的 CLI**
 
@@ -40,7 +40,7 @@ OpenWiki 将代码库与知识源转换为相互链接的 Markdown wiki，供编
 
 ## 场景标签
 
- · 领域:开发者工具/文档生成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 

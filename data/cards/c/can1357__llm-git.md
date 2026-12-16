@@ -1,6 +1,6 @@
 # can1357/llm-git
 
-⭐ 67 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/can1357/llm-git) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/can1357/llm-git) · 个人维护
 
 **给开发者用 LLM 生成规范化 git commit 消息的 CLI 工具**
 

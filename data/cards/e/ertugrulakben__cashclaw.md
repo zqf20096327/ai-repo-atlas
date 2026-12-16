@@ -1,6 +1,6 @@
 # ertugrulakben/cashclaw
 
-⭐ 310 · JavaScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/ertugrulakben/cashclaw) · [官网](https://cashclawai.com) · 个人维护
+⭐ 310 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ertugrulakben/cashclaw) · [官网](https://cashclawai.com) · 个人维护
 
 **OpenClaw 技能包：让 AI agent 在 HYRVE 市场上接单赚钱并收款**
 

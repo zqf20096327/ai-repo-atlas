@@ -1,6 +1,6 @@
 # Ashutosh0428/pi-agent
 
-⭐ 10 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Ashutosh0428/pi-agent) · [官网](https://mj3ivlmagpfgsjpxirxbpv.streamlit.app/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Ashutosh0428/pi-agent) · [官网](https://mj3ivlmagpfgsjpxirxbpv.streamlit.app/) · 个人维护
 
 **面向开发者的终端 AI 编码代理：LLM 工具循环读写运行代码**
 

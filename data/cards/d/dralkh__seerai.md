@@ -1,6 +1,6 @@
 # dralkh/seerai
 
-⭐ 97 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/dralkh/seerai) · 个人维护
+⭐ 98 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/dralkh/seerai) · 个人维护
 
 **Zotero 9/10 的 AI 研究助手插件：文献对话、检索、RAG 与系统综述**
 

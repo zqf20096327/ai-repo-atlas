@@ -1,6 +1,6 @@
 # baidu-baige/LoongForge
 
-⭐ 1,093 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/baidu-baige/LoongForge) · [官网](https://baidu-baige.github.io/LoongForge/) · 组织维护 · 中文 README
+⭐ 1,101 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/baidu-baige/LoongForge) · [官网](https://baidu-baige.github.io/LoongForge/) · 组织维护 · 中文 README
 
 **面向开发者的 LLM/VLM/扩散/具身模型训练框架**
 

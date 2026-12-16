@@ -1,10 +1,10 @@
 # grinev/opencode-telegram-bot
 
-⭐ 1,405 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
+⭐ 1,407 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
 
-**在手机上通过 Telegram 远程运行与监控本地 OpenCode 编码任务的客户端**
+**Telegram 远程客户端：手机上运行和监控本地 OpenCode 编码任务**
 
-运行于本机的 Telegram 机器人，作为 OpenCode CLI 的远程客户端：从手机发送编码任务提示、实时查看会话状态、切换模型、管理会话与项目、浏览文件并通过内联按钮回答 agent 提问与授权。仅与本机 OpenCode 服务器和 Telegram Bot API 通信，不开放端口，通过用户 ID 白名单限制访问。支持 V1/V2 两版 OpenCode、语音消息转写、定时任务、消息队列与 git worktree 切换，通过 npm 或 Docker 部署，需 Node.js 22.14+。
+面向 OpenCode CLI 的 Telegram 客户端，运行在用户本地机器上，仅与本地 OpenCode 服务器和 Telegram Bot API 通信，不开放端口。提供会话管理、模型切换、Plan/Build 模式切换、实时状态与子代理进度展示、语音消息转写（Whisper 兼容 API）、文件收发、定时任务、消息队列、git worktree 切换和用户 ID 白名单安全机制。支持 OpenCode V1/V2，通过 npx 或 npm 全局安装运行，另有 Docker 部署与 systemd 配置文档。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 远程发送编码任务并实时监控会话、上下文用量与变更文件
-- 聊天内按 provider 浏览并切换模型，支持 Plan/Build 模式切换
+- 远程发送提示并接收完整结果，代码以文件形式回传
+- 会话/项目/工作树管理与按标题或 ID 搜索
 - 语音消息经 Whisper 兼容 API 转写为提示词
-- 严格用户 ID 白名单，不开放端口或暴露 API
+- 严格用户 ID 白名单，无开放端口与暴露 API
 
 ## 适用场景
 
-- 离开电脑时用手机继续跟进本地 AI 编码任务
-- 在手机上审批 agent 的提问与权限请求
-- 为长期运行的任务设置定时与循环提示
+- 离开电脑时用手机向本地编码代理下发任务
+- 远程跟踪 OpenCode 会话进度并审批代理提问
+- 定时或周期性运行编码提示任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `语音识别` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: OpenCode Telegram Bot is a secure Telegram client for OpenCode CLI that runs on your local machine.
 > L13: Run AI coding tasks, monitor progress, switch models, and manage sessions from your phone.
-> L87: > The bot connects to the local OpenCode API at `http://localhost:4096` by default. For OpenCode V2, see Old and Ne
+> L30: - **OpenCode V2 support** — works with the new OpenCode V2 as well as the classic V1; for setup details, see Old an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `84f4864856a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `45702c503098` · [字段定义](../../DATASET.md)*

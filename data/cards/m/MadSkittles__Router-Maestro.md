@@ -1,6 +1,6 @@
 # MadSkittles/Router-Maestro
 
-⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MadSkittles/Router-Maestro) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MadSkittles/Router-Maestro) · 个人维护
 
 **本地/自托管 LLM 网关：让各类客户端用 Copilot 等多家模型**
 

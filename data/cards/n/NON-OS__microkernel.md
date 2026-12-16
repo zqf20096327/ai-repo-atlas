@@ -1,6 +1,6 @@
 # NON-OS/microkernel
 
-⭐ 221 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
+⭐ 221 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
 
 **面向 AI 场景的 Rust 能力微内核操作系统**
 

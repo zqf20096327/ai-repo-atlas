@@ -1,6 +1,6 @@
 # tingly-dev/tingly-box
 
-⭐ 390 · Go · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
+⭐ 391 · Go · MPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
 
 **给个人与团队的 AI 网关：让任意 agent 接任意模型**
 

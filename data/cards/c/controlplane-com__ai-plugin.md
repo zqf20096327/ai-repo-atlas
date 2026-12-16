@@ -1,6 +1,6 @@
 # controlplane-com/ai-plugin
 
-⭐ 12 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/controlplane-com/ai-plugin) · [官网](https://controlplane.com) · 组织维护
+⭐ 12 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/controlplane-com/ai-plugin) · [官网](https://controlplane.com) · 组织维护
 
 **给 Claude Code/Codex 等 AI 助手的 Control Plane 云工作负载管理插件**
 

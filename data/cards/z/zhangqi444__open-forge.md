@@ -1,6 +1,6 @@
 # zhangqi444/open-forge
 
-⭐ 100 · Shell · MIT · 推送 2026-06-03 · [GitHub](https://github.com/zhangqi444/open-forge) · 个人维护
+⭐ 101 · Shell · MIT · 推送 2026-06-03 · [GitHub](https://github.com/zhangqi444/open-forge) · 个人维护
 
 **让 AI 编程助手自托管开源应用的技能与配方库**
 

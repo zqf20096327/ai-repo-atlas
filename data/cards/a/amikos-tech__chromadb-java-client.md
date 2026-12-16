@@ -1,6 +1,6 @@
 # amikos-tech/chromadb-java-client
 
-⭐ 80 · Java · MIT · 推送 2026-09-03 · [GitHub](https://github.com/amikos-tech/chromadb-java-client) · 组织维护
+⭐ 79 · Java · MIT · 推送 2026-09-03 · [GitHub](https://github.com/amikos-tech/chromadb-java-client) · 组织维护
 
 **ChromaDB 的 Java 客户端库，供 Java 应用访问向量数据库**
 

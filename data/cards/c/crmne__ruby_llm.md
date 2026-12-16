@@ -1,10 +1,10 @@
 # crmne/ruby_llm
 
-⭐ 4,540 · Ruby · MIT · 推送 2026-12-14 · [GitHub](https://github.com/crmne/ruby_llm) · [官网](https://rubyllm.com/) · 个人维护
+⭐ 4,540 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/crmne/ruby_llm) · [官网](https://rubyllm.com/) · 个人维护
 
 **Ruby 开发者的统一 AI 框架：一套 API 接入多家模型**
 
-面向 Ruby/Rails 开发者的 AI 框架，将模型调用、工具、Agent、评测与 Rails 约定整合在同一 API 下。提供对话与流式响应、图片/视频/语音/OCR 生成与转录、嵌入、重排序、内容审核、结构化输出等操作；通过 Active Record 持久化会话并用 Hotwire 流式输出，生成器可生成聊天界面；支持数据集驱动的 Agent 评测与成本追踪。声明接入 23 个提供商及任意 OpenAI 兼容端点，通过 bundle 安装，MIT 许可发布。
+面向 Ruby/Rails 开发者的 AI 框架，将 chat、图像/视频/语音生成、转录、OCR、embeddings、rerank、moderation、工具调用与 Agent 等能力收拢在统一 API 下。同一套 chat.ask 可在 GPT、Claude、Gemini 及本地模型间切换，提供 23 个 provider 接入与 OpenAI 兼容端点连接。Rails 集成提供 Active Record 持久化、Hotwire 流式输出与生成器；另含评估（Evaluation）、Judge 判分、成本追踪与 OpenTelemetry 可观测性。通过 RubyGems 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- chat.ask / paint / animate / transcribe / embed / rerank / moderate / ocr 等统一 API
-- 23 个提供商与任意 OpenAI 兼容 API，同一套调用方式
-- RubyLLM::Tool / Agent / Evaluation / Judge 支持工具调用、Agent 与评测
-- Rails 集成：Active Record 持久化、Hotwire 流式、生成器与成本/OTel 观测
+- 统一 API 覆盖对话、多模态附件、结构化输出与流式响应
+- 23 个 provider 与任意 OpenAI 兼容端点接入
+- Tool/Agent/MCP/工作流与评估数据集支持
+- Rails 集成：Active Record 持久化、Hotwire 流式、生成器
 
 ## 适用场景
 
-- 在 Rails 应用中为业务加聊天、文件问答与图片生成功能
-- 用 Ruby 方法定义工具让模型调用，构建可复用 Agent
-- 用数据集与断言对 Agent 做回归评测并追踪成本
+- 在 Rails 应用中为现有业务接入对话与文档理解能力
+- 用统一代码在多家模型供应商之间切换
+- 构建带工具调用与人工审批的 Agent
+- 用数据集对 Agent 回答做回归评估
 
 ## 场景标签
 
-`Agent 框架` `模型评测` `模型网关` · 领域:Agent 开发
+`Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Build AI features the Ruby way: models, tools, agents, evaluations, and Rails conventions, designed together, with 
 > L36: RubyLLM gives you one framework for all of them. The same `chat.ask` works with GPT, Claude, Gemini, or a model on 
 > L217: More than a client for model APIs. RubyLLM gives your application the conventions, the runtime, and every piece in
+> L264: * **Providers:** OpenAI, Azure, xAI, Anthropic, Gemini, VertexAI, Bedrock, Cohere, DeepSeek, Hetzner, Meta, MiniMa
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6aebe67845d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `72ce0d675ea2` · [字段定义](../../DATASET.md)*

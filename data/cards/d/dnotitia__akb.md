@@ -1,6 +1,6 @@
 # dnotitia/akb
 
-⭐ 170 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dnotitia/akb)
+⭐ 170 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/dnotitia/akb)
 
 **面向 AI agent 的 MCP 知识库：文档/表格/文件统一存取与检索**
 

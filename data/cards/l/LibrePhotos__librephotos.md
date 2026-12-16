@@ -1,16 +1,16 @@
 # LibrePhotos/librephotos
 
-⭐ 8,214 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
+⭐ 8,215 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
 
 **自托管照片管理服务：人脸识别、物体检测与语义搜索**
 
-自托管的开源照片管理服务，使用机器学习提供人脸检测聚类、图像描述生成、标签与语义搜索。支持 RAW/HEIC/JPEG XL 等格式、视频、多用户共享相册、地图与反向地理编码、OpenID Connect 单点登录。采用 monorepo 结构：Django 后端、React 前端、Expo 移动端、Tauri 桌面查看器；所有模型经 ONNX Runtime 运行，不依赖 PyTorch，Docker 环境下可通过 WebGPU 插件使用 Intel/AMD/NVIDIA GPU。
+面向自托管用户的开源照片管理服务，核心机制是本地机器学习流水线：InsightFace 人脸检测与聚类、OpenCLIP 打标/语义搜索/相似照片检索、PP-OCRv6 文字识别、LFM2.5-VL 图像描述，全部经 ONNX Runtime 运行且不依赖 PyTorch。功能覆盖时间线、地图、多用户共享相册、RAW/HEIC/JPEG XL 支持、OIDC 单点登录。提供 Windows 安装包、Mac 应用、单容器、Docker Compose、Kubernetes、Unraid 等多种部署方式，另有 Expo 移动端与 Tauri 桌面查看器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 人脸检测聚类与命名建议（InsightFace + hdbscan）
-- OpenCLIP ViT-B/32 驱动标签、语义搜索与相似照片
-- 全部模型经 ONNX Runtime 运行，Docker 中支持 Intel/AMD/NVIDIA GPU
-- Windows 安装包与 Mac Apple silicon 版本无需 Docker 或 Python
+- 人脸检测与聚类：命名一次即自动建议其余照片
+- OpenCLIP 语义搜索（如“海滩上的狗”）与相似照片检索
+- 全部模型经 ONNX Runtime 运行，Docker 中可通过 WebGPU 插件用 Intel/AMD/NVIDIA GPU
+- 支持 RAW、HEIC、JPEG XL、视频与实况照片
 
 ## 适用场景
 
-- 自建相册服务，替代托管在云端的照片库
-- 用语义搜索按内容查找照片（如"dog on a beach"）
-- 多用户共享照片与相册、生成公开链接
-- 扫描本地已有文件夹并自动整理时间线与事件相册
+- 在自家服务器上集中管理照片库并支持网页/移动端上传
+- 按人脸自动整理并标记家庭成员照片
+- 用自然语言语义搜索照片内容
+- 多用户共享相册与公共链接分享
 
 ## 场景标签
 
-`语义搜索` `人脸识别` `目标检测` · 领域:知识与检索
+`语义搜索` `人脸识别` `OCR` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: A self-hosted, open-source photo management service with automatic face recognition, object detection, and semantic
-> L98: - **ML runtime:** ONNX Runtime for every model, no PyTorch; in Docker also on an Intel, AMD or NVIDIA GPU through i
+> L60:  - Face detection and clustering: name a person once and the rest is suggested
+> L63:  - Semantic search ("dog on a beach") and search by metadata
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `59a0b0be6f0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5f12921749a3` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # microsoft/hve-core
 
-⭐ 1,682 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
+⭐ 1,686 · PowerShell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
 
-**为 GitHub Copilot 用户提供可复用的 Agent SDLC 工作流组件集**
+**给 GitHub Copilot 项目用的 agentic SDLC 框架组件集**
 
-微软发布的代理式软件开发生命周期（SDLC）框架，以 GitHub Copilot 的 agents、instructions、skills 插件形式分发，核心机制是上下文管理、治理与可复用的组织知识：将约 80 项标准、安全要求、合规流程与架构评审编码进工作流。提供 RPI（Research, Plan, Implement, Review）工作流、斜命令入口与 HVE Builder 技能用于自定义。README 声明其处于快速演进阶段、不保证向后兼容，建议作为模式与学习来源而非生产依赖。MIT 许可，部分技能内容遵循 CC BY-SA 4.0。
+Microsoft 维护的 agentic 软件开发生命周期（SDLC）框架，以插件形式分发领域技能、斜杠命令、专家子代理和工作流指令，将约 80 项标准、安全/合规流程、架构评审等组织实践编码进工作流。核心理念是 "AI carries the rules, humans keep the judgment"。通过 VS Code Customizations、Copilot CLI 插件市场或 VS Code 扩展安装，提供 /rpi、/code-review、/hve-setup 等命令。README 明确标注其处于快速演化阶段，不向后兼容，建议作为模式来源而非生产依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 以 agents/instructions/skills 插件形式接入 GitHub Copilot 与 Copilot CLI
-- RPI 工作流（研究-计划-实施-评审）与斜命令技能入口
-- 将约 80 项标准与合规流程编码进工程工作流
-- 支持 VS Code 扩展与 plugin marketplace 多渠道分发
+- 提供 /rpi、/code-review、/hve-setup 等斜杠命令与 RPI 工作流画布
+- Guard 隔离的只读子代理覆盖安全、隐私、负责任 AI、供应链等工作流
+- 8 个自动应用于匹配文件的工作流/文档/治理指令
+- 按 hve-base/delivery/planning/trust-and-safety 拆分核心插件可单独安装
 
 ## 适用场景
 
-- 团队统一采用带安全与合规标准的 AI 辅助开发流程
-- 为现有项目添加研究、规划、实施、评审等专用 Copilot agent
-- 把组织内部工程规范固化为可复用的 instructions 与 skills
+- 为团队落地统一的安全、合规与架构评审流程
+- 用 /rpi 命令跑完整的 Research-Plan-Implement-Review 会话
+- 对本地改动或 PR 运行 /code-review 自动审查
+- Fork 后改造为团队自有的 agentic SDLC
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L26: HVE Core is a highly opinionated agentic software development lifecycle (SDLC) framework. Its core value lies in co
-> L34: * Agents for specialized tasks such as research, planning, implementation, and review
-> L49:    copilot plugin marketplace add microsoft/hve-core
+> L34: * Consolidated domain skills that add reusable workflows, slash commands, and tool capabilities (`/rpi`, `/code-rev
+> L47: 1. Choose All (`hve-core`) or core focused plugins. All (`hve-core`) includes the four core plugins (`hve-base`, `h
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3ebabb9c39c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `96c625e4cccb` · [字段定义](../../DATASET.md)*

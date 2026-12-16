@@ -1,6 +1,6 @@
 # InternLM/lagent
 
-⭐ 2,279 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/InternLM/lagent) · 组织维护 · 中文 README
+⭐ 2,278 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/InternLM/lagent) · 组织维护 · 中文 README
 
 **轻量级 LLM Agent 构建框架，供开发者搭建多智能体应用**
 

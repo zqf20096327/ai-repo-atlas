@@ -1,10 +1,10 @@
 # entireio/cli
 
-⭐ 5,414 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/entireio/cli) · [官网](https://entire.io) · 组织维护
+⭐ 5,418 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/entireio/cli) · [官网](https://entire.io) · 组织维护
 
-**捕获 AI agent 会话并关联提交的 Git 工作流 CLI**
+**面向 agent 协作开发的 Git 托管平台 CLI：捕获并索引 AI agent 会话**
 
-Entire CLI 是 Entire Git 平台的命令行工具：提供分布式 Git 托管与 GitHub 镜像、按区域/集群复制仓库；通过 git hooks 捕获 agent 会话为 checkpoint（提示词、转录、改动文件），以 Git refs 形式随代码推送；Trail 功能在每次推送时由项目评审 agent 打分并汇总发现；支持对 checkpoint、提交与会话做语义+关键词混合检索。会话转录默认推送到 Git 远端，公开仓库他人可读，内置尽力而为的密钥脱敏。MIT 许可，要求系统装有 Git。
+Entire CLI 是 Entire 平台（entire.com）的终端入口：提供分布式 Git 托管与 GitHub 仓库镜像，通过 git hooks 捕获 agent 会话生成 checkpoint，以 `Entire-Checkpoint` trailer 关联到提交，存储为独立 Git refs；Trail 功能以评估 agent 在每次 push 时打分并给出 findings，替代纯 diff 审查。支持混合（语义+关键词）检索会话与提交，兼容 Claude Code、Codex、Cursor 等多种 agent。会话记录默认推送到你的 Git remote，公开仓库任何人可读；提供 secret 事后掩除（best effort）。MIT 许可，需系统已装 Git。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Entire CLI 是 Entire Git 平台的命令行工具：提供分布式 Git 托管�
 
 ## 能力要点
 
-- 将 agent 会话捕获为 checkpoint 并以 Entire-Checkpoint trailer 关联提交
-- Trail 评审机制：risk/security/drift 等评审 agent 在每次推送时打分
-- checkpoint、提交与会话的语义+关键词混合检索
-- 支持 Claude Code、Codex、Cursor、Copilot CLI 等多种 agent 的 hook 接入
+- 通过 git hooks 将 agent 会话捕获为 checkpoint 并按提交索引
+- 混合语义+关键词检索 checkpoints、commits 与 sessions
+- Trail 评估 agent（风险/安全/漂移等预设）逐次 push 打分
+- 多区域集群 Git 托管，支持 GitHub 镜像与数据驻留设置
 
 ## 适用场景
 
-- 记录代码仓库中每段代码是如何被 agent 写出来的
-- 以评审 agent 的评估结果代替单纯 diff 审查
-- 在多区域托管仓库以贴近 agent 运行位置
+- 为团队保留代码由哪个 agent 如何写成的可检索记录
+- 在推送时让评估 agent 自动审查变更并产出 findings
+- 在多集群托管 Git 仓库并镜像 GitHub 保持权限与分支保护
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Entire is a Git forge built for agent–human collaboration. This CLI is how you and your agents use Entire from the t
-> L9: - **Continuous memory** — capture every agent session as a checkpoint linked to your commits; entire-brain combines 
-> L11: Works with Claude Code, Codex, Cursor, Copilot CLI, OpenCode, Antigravity, Factory AI Droid, Pi, and more, and exte
+> L106: `entire enable` connects your agents and installs Entire's git hooks, keeping any hooks you already have. Use your
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `20fd9ecd78d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `82fce0741185` · [字段定义](../../DATASET.md)*

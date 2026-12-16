@@ -1,10 +1,10 @@
 # thuquant/awesome-quant
 
-⭐ 5,776 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/thuquant/awesome-quant) · 组织维护 · 中文 README
+⭐ 5,776 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/thuquant/awesome-quant) · 组织维护 · 中文 README
 
-**中文量化金融资源索引：数据、平台、回测、交易API与教程清单**
+**中文量化投资资源索引：数据源、平台、回测与交易库清单**
 
-以 Markdown 清单形式组织的中文量化资源索引，条目分为数据源、数据库、量化交易平台、策略、因子研究、回测、交易API与编程（Python/R/C++）等类别，每条附一句中文简介与链接。覆盖 TuShare/AkShare 等数据接口、聚宽/米筐/掘金等平台、Zipline/rqalpha 等回测框架、vnpy/easytrader 等交易组件，以及语言教程与库集合。近年的条目纳入了 MCP 服务器、AI Agent 等相关资源描述。
+一份中文量化金融资源的策展清单，按目录组织为数据源、数据库、量化交易平台、策略、回测、交易API、编程语言等板块。收录对象包括财经数据接口、在线量化平台、Python/C++/R 回测与交易框架、券商交易 API 及编程教程与库。条目附一句话说明并标注收费情况；部分条目提及 MCP 服务器、AI Agent 接入或自然语言生成策略等能力。本仓库本体为链接索引，不含可安装运行的代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按数据源、平台、策略、回测、交易API、编程等类别组织条目
-- 覆盖中文财经数据接口（TuShare、AkShare、通达信等）
-- 收录 Python/R/C++ 三种语言的教程与库资源
-- 部分条目描述中包含 MCP 服务器与 AI Agent 相关说明
+- 按数据源、平台、策略、回测、交易API、编程等板块组织的中文量化资源索引
+- 收录 TuShare、AkShare、RQData 等国内金融数据接口及收费数据源
+- 覆盖 Zipline、RQalpha、QUANTAXIS、backtrader 等回测与交易框架条目
+- 部分条目标注 MCP 服务器、AI Agent 运行时或自然语言策略生成能力
 
 ## 适用场景
 
-- 入门量化时按类别查找数据源与回测框架
-- 寻找 A 股相关的开源交易或复盘工具
-- 查阅 Python/R/C++ 金融编程的学习资料
+- 查找国内 A 股/期货的财经数据接口与量化平台
+- 为策略研究挑选回测框架和交易 API
+- 了解中文量化生态中带 AI/MCP 能力的工具条目
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Quant Awesome
 > L3: 一份精心挑选的中文Quant相关资源索引。
 > L5: ## 目录
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `ce4fb7624553` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a7903de3e535` · [字段定义](../../DATASET.md)*

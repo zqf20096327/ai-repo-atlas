@@ -1,6 +1,6 @@
 # KRLabsOrg/rulechef
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/KRLabsOrg/rulechef) · [官网](https://krlabsorg.github.io/rulechef/) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/KRLabsOrg/rulechef) · [官网](https://krlabsorg.github.io/rulechef/) · 组织维护
 
 **用 LLM 从示例合成规则的 Python 库，推理期免 LLM**
 

@@ -1,6 +1,6 @@
 # halt95/merlin-engine
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
 
 **面向消费级 RTX 3090 的长上下文开源模型推理引擎**
 

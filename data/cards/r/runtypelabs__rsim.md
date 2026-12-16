@@ -1,6 +1,6 @@
 # runtypelabs/rsim
 
-⭐ 7 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runtypelabs/rsim) · [官网](https://runtype.com) · 组织维护
+⭐ 8 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/runtypelabs/rsim) · [官网](https://runtype.com) · 组织维护
 
 **AI agent 变更测试的 CLI：录制回放上下文并做统计发布门禁**
 

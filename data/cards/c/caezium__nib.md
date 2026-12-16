@@ -1,6 +1,6 @@
 # caezium/nib
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-08 · [GitHub](https://github.com/caezium/nib) · [官网](https://nib.henryzh.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-08-08 · [GitHub](https://github.com/caezium/nib) · [官网](https://nib.henryzh.dev) · 个人维护
 
 **把想法或文章转成角色一致手绘插图的 agent 技能与 macOS 应用**
 

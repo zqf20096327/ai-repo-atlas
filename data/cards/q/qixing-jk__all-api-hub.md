@@ -1,10 +1,10 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,129 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
+⭐ 5,132 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
-**浏览器扩展：集中管理多个 AI 中转站账号的余额、密钥与签到**
+**AI 中转站账号的浏览器扩展管理器：余额签到密钥一站管理**
 
-面向 New API 等中转站用户的浏览器扩展（Chrome/Edge/Firefox 商店可装）：将多个中转站账号与零散 API Key 聚合到一个看板，提供余额/用量统计、跨站模型价格对比、多站自动签到、网页上一键抓取凭证、连接与模型可用性测试，以及向 CC Switch、Cherry Studio 等客户端一键导出。还可在扩展内管理自建 AI 网关（New API、CLIProxyAPI 等）的渠道与模型同步。数据默认本地存储，支持加密 WebDAV 同步；Safari 需 Xcode 编译。
+一款浏览器扩展（Chrome/Edge/Firefox 商店上架），用于统一管理多个 New API 兼容的中转站账号与 API 凭据：聚合余额、用量与趋势图表，支持定时自动签到、跨站点模型价格对比、页面上快速捕获 Base URL 与 Key 并即时测试可用性。可将凭据一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端工具，并直接管理 OmniRoute、New API、Sub2API 等自托管网关的渠道与模型同步/重定向。数据默认本地存储，支持加密 WebDAV 同步。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多中转站账号统一看板：余额、用量、状态集中查看与趋势图表
-- 多站自动签到与跨站同模型价格对比
-- 网页快速抓取 Base URL/API Key 并即时测试连接
-- 管理 New API、CLIProxyAPI 等自建网关的渠道与模型同步/重定向
+- 多站点余额/用量看板与按站点、账号、模型的趋势图表
+- 多站点自动签到与跨站点模型价格对比
+- 页面上快速捕获 Base URL/API Key 并一键测试连接
+- 凭据一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端
 
 ## 适用场景
 
-- 我有多个中转站账号，想在一个面板看余额和用量
-- 不想每天手动签到，希望定时自动领取奖励
-- 使用中转站前先一键测试 Key 和模型是否可用
-- 把抓到的凭证快速导出到 Cherry Studio、Claude Code Router 等客户端
+- 我用了多个中转站，想在扩展里统一查看余额和用量
+- 每天签到太容易忘，希望定时自动签到领奖励
+- 拿到别人分享的 Key，想先测通再保存到凭据库
+- 自建了 New API 网关，想在扩展里直接管理渠道和模型重定向
 
 ## 场景标签
 
- · 领域:开发者工具/API 管理
+ · 领域:AI 基础设施/账号与凭据管理工具
 
 ## 证据(README 行号)
 
-> L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
+> L3: # All API Hub – Your All-in-One AI Asset Manager
+> L52: - **Unified Relay Account Dashboard**: Manage multiple AI relay accounts in one place and review balances, usage, a
 > L78: - **Manage Popular AI Gateways in One Place**: Manage OmniRoute, CLIProxyAPI, New API, Sub2API, Magpie, gpt-load, A
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `369930476ca7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `72605236d850` · [字段定义](../../DATASET.md)*

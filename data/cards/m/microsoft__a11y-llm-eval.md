@@ -1,6 +1,6 @@
 # microsoft/a11y-llm-eval
 
-⭐ 65 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/a11y-llm-eval) · [官网](https://microsoft.github.io/a11y-llm-eval-report/) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/a11y-llm-eval) · [官网](https://microsoft.github.io/a11y-llm-eval-report/) · 组织维护
 
 **评测 LLM 生成无障碍 HTML 能力的基准测试套件**
 

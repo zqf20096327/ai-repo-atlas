@@ -1,6 +1,6 @@
 # zai-org/Vision2Web
 
-⭐ 89 · Python · 推送 2026-10-01 · [GitHub](https://github.com/zai-org/Vision2Web) · 组织维护 · 中文 README
+⭐ 88 · Python · 推送 2026-10-01 · [GitHub](https://github.com/zai-org/Vision2Web) · 组织维护 · 中文 README
 
 **评测多模态编码 agent 视觉网站开发的分层基准（193 任务）**
 

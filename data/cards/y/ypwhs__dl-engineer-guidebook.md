@@ -1,6 +1,6 @@
 # ypwhs/dl-engineer-guidebook
 
-⭐ 920 · Python · 推送 2025-12-24 · [GitHub](https://github.com/ypwhs/dl-engineer-guidebook) · [官网](https://dl.ypw.io) · 个人维护 · 中文 README
+⭐ 919 · Python · 推送 2025-12-24 · [GitHub](https://github.com/ypwhs/dl-engineer-guidebook) · [官网](https://dl.ypw.io) · 个人维护 · 中文 README
 
 **面向深度学习工程师的环境配置与工具知识手册**
 

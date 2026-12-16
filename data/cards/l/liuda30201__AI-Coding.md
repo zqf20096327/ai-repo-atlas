@@ -1,6 +1,6 @@
 # liuda30201/AI-Coding
 
-⭐ 627 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/liuda30201/AI-Coding) · [官网](https://liuda30201.github.io/AI-Coding/) · 个人维护 · 中文 README
+⭐ 627 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/liuda30201/AI-Coding) · [官网](https://liuda30201.github.io/AI-Coding/) · 个人维护 · 中文 README
 
 **AI 编程中转站/公益站福利导航清单，附自动探测看板**
 

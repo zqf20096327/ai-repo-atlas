@@ -1,6 +1,6 @@
 # kucherenko/gangsta
 
-⭐ 89 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kucherenko/gangsta) · [官网](https://gangsta.page) · 个人维护
+⭐ 90 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kucherenko/gangsta) · [官网](https://gangsta.page) · 个人维护
 
 **面向开发者的规范驱动 AI Agent 技能框架**
 

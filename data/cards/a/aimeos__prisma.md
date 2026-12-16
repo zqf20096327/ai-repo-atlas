@@ -1,6 +1,6 @@
 # aimeos/prisma
 
-⭐ 253 · PHP · MIT · 推送 2026-11-21 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
+⭐ 253 · PHP · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
 
 **PHP 统一接口库：接入多媒体与文本 LLM 服务**
 

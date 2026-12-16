@@ -1,6 +1,6 @@
 # GMS64260/mcp-glpi
 
-⭐ 43 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GMS64260/mcp-glpi) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GMS64260/mcp-glpi) · 个人维护
 
 **让 AI 助手通过 MCP 操作 GLPI ITSM 的服务器**
 

@@ -1,10 +1,10 @@
 # MiniMax-AI/MFlashKV
 
-⭐ 3,233 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护
+⭐ 3,265 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
 
-**让 GPU/NPU 加速器内核直接读写 NVMe SSD 4KiB 块的 I/O 库**
+**GPU 发起 NVMe SSD 4KiB 块读写的多加速器 C++/CUDA 库**
 
-提供加速器内核与 NVMe SSD 之间的块级读写路径：每个 IoLink 占用一个 NVMe I/O 队列对，应用按 link 分组请求，在原生 stream 上提交与完成两阶段批处理。双后端共享同一描述符布局：CUDA 后端经本地队列或 DOCA GPUNetIO 的 RoCEv2 队列对访问；Ascend 后端经 UDMA 队列访问 CPU URMA 端点导出的段。SSD 侧由内核模块独占接管控制器并导出队列与数据槽。附带独立的 GPU LRU 缓存管理器 PureLRU，构建依赖各硬件 SDK，仅支持 Linux。
+MFlashKV 让加速器内核直接读写 NVMe SSD 上的 4 KiB 块：每个 IoLink 占用一个 NVMe I/O 队列对，请求按链路分组并在原生流上入队两个阶段。提供 NVIDIA CUDA（本地或经 DOCA GPUNetIO 走 RoCEv2）、AMD HIP（ROCm XIO）、摩尔线程 MUSA、昇腾 950 AIV（UDMA）四条数据路径，统一描述符接口。SSD 宿主机需运行接管控制器的内核模块 mflashkv_target.ko，接管前须卸载文件系统并停 I/O；写操作会覆盖块数据。另含独立的 GPU LRU 缓存管理器 PureLRU。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- CUDA 与 Ascend 双后端接受相同的描述符数组与状态布局
-- GPU 可不经 RDMA 网卡直接管理本地 NVMe 队列并写门铃
-- 内核模块独占接管 NVMe 控制器，导出队列、数据槽与 doorbell 接口
-- PureLRU：独立于推理框架的 GPU LRU 缓存管理器，支持 CUDA Graph 重放
+- 四条发起端数据路径：CUDA、HIP、MUSA、昇腾 AIV，共用同一描述符接口
+- GPU 发起本地 NVMe 访问（无 RDMA 网卡）或经 RoCEv2 远程访问
+- 内核模块 mflashkv_target.ko 独占接管 NVMe 控制器
+- 附带独立于推理框架的 GPU LRU 缓存管理器 PureLRU
 
 ## 适用场景
 
-- 推理场景下让 GPU 直接批量读写 SSD 上的 KV 缓存页
-- GPU 主机上绕过文件系统对离线 SSD 做块级读写
-- 跨主机经 RoCEv2 从 GPU 发起远端 NVMe 读写
-- GPU 工作负载中管理整数键到物理槽位的 LRU 缓存
+- 让 GPU 直接读取本地或远程 NVMe 上的数据块
+- 为推理工作负载管理 GPU 上的键/槽位 LRU 缓存
+- 在 CUDA/HIP/MUSA/昇腾多种加速器上复用同一块 I/O 接口
 
 ## 场景标签
 
- · 领域:系统基础设施/GPU 存储加速
+ · 领域:系统基础设施/异构存储 I/O
 
 ## 证据(README 行号)
 
-> L12: MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue p
-> L50: PureLRU is a standalone, high-performance LRU cache manager for GPU workloads. It tracks integer keys and physical 
-> L16: |NVIDIA CUDA|A GPU warp drives a local NVMe queue or a RoCEv2 RC queue pair through DOCA GPUNetIO.|Batch descriptor
+> L14: MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue p
+> L23: The application owns payload memory and chooses the link for each request. Every backend accepts the same descripto
+> L58: PureLRU is a standalone, high-performance LRU cache manager for GPU workloads. It tracks integer keys and physical 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `2de26a480e92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `27ccdf8eb6aa` · [字段定义](../../DATASET.md)*

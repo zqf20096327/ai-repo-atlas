@@ -1,6 +1,6 @@
 # datawhalechina/easy-pocket
 
-⭐ 36 · 推送 2026-12-14 · [GitHub](https://github.com/datawhalechina/easy-pocket) · [官网](https://datawhalechina.github.io/easy-pocket) · 组织维护 · 中文 README
+⭐ 37 · 推送 2026-12-14 · [GitHub](https://github.com/datawhalechina/easy-pocket) · [官网](https://datawhalechina.github.io/easy-pocket) · 组织维护 · 中文 README
 
 **PocketFlow 框架的交互式中文教程：从零学会构建 LLM 应用**
 

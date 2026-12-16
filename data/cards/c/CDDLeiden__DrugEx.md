@@ -1,6 +1,6 @@
 # CDDLeiden/DrugEx
 
-⭐ 194 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/CDDLeiden/DrugEx) · [官网](https://cddleiden.github.io/DrugEx/docs/) · 组织维护
+⭐ 194 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CDDLeiden/DrugEx) · [官网](https://cddleiden.github.io/DrugEx/docs/) · 组织维护
 
 **深度学习多目标强化学习的小分子从头设计库，面向药物发现研究者**
 

@@ -1,6 +1,6 @@
 # pattern-ai-labs/agentcall
 
-⭐ 245 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pattern-ai-labs/agentcall) · [官网](https://agentcall.dev) · 组织维护
+⭐ 246 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pattern-ai-labs/agentcall) · [官网](https://agentcall.dev) · 组织维护
 
 **让 AI 编码代理以语音/视频加入 Google Meet/Zoom/Teams 会议的技能**
 

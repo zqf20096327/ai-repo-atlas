@@ -1,6 +1,6 @@
 # kyopark2014/llm-wiki
 
-⭐ 15 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kyopark2014/llm-wiki) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kyopark2014/llm-wiki) · 个人维护
 
 **以 Web Agent 与知识图谱替代 RAG/向量库查询本地语料的应用**
 

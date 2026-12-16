@@ -1,6 +1,6 @@
 # StarTrail-org/LEANN
 
-⭐ 13,873 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/StarTrail-org/LEANN) · [官网](https://arxiv.org/abs/2506.08276) · 组织维护
+⭐ 13,875 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/StarTrail-org/LEANN) · [官网](https://arxiv.org/abs/2506.08276) · 组织维护
 
 **个人设备上的省存储向量索引库，为本地 RAG 提供检索与问答**
 

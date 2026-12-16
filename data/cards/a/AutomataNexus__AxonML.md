@@ -1,6 +1,6 @@
 # AutomataNexus/AxonML
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AutomataNexus/AxonML) · [官网](https://automatanexus.com) · 组织维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AutomataNexus/AxonML) · [官网](https://automatanexus.com) · 组织维护
 
 **纯 Rust 编写的 PyTorch 等价深度学习框架（22+ crates）**
 

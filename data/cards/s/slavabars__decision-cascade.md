@@ -1,6 +1,6 @@
 # slavabars/decision-cascade
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护
+⭐ 123 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护
 
 **本地决策引擎：输出类型化、可校准的概率决策而非文本生成**
 

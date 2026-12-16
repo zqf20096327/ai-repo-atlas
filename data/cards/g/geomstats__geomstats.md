@@ -1,6 +1,6 @@
 # geomstats/geomstats
 
-⭐ 1,540 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/geomstats/geomstats) · [官网](http://geomstats.ai) · 组织维护
+⭐ 1,541 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/geomstats/geomstats) · [官网](http://geomstats.ai) · 组织维护
 
 **流形上的几何计算与统计机器学习 Python 库**
 

@@ -1,6 +1,6 @@
 # vectimus/vectimus
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/vectimus/vectimus) · [官网](https://vectimus.com/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/vectimus/vectimus) · [官网](https://vectimus.com/) · 组织维护
 
 **AI 编程代理的安全治理层：用 Cedar 策略拦截代理动作**
 

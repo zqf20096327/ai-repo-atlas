@@ -1,6 +1,6 @@
 # rakuyoMo/autocheck-anyrouter
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/rakuyoMo/autocheck-anyrouter) · [官网](https://anyrouter.top/register?aff=sL91) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/rakuyoMo/autocheck-anyrouter) · [官网](https://anyrouter.top/register?aff=sL91) · 个人维护 · 中文 README
 
 **GitHub Actions 定时自动签到工具：面向 Claude Code API 中转站（多账号）**
 

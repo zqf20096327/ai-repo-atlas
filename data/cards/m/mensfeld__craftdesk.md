@@ -1,6 +1,6 @@
 # mensfeld/craftdesk
 
-⭐ 67 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/mensfeld/craftdesk) · [官网](http://craftdesk.ai/) · 个人维护
+⭐ 68 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/mensfeld/craftdesk) · [官网](http://craftdesk.ai/) · 个人维护
 
 **面向开发者的 Claude Code skills/agents 包管理器 CLI**
 

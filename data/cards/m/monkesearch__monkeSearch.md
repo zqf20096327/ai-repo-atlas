@@ -1,6 +1,6 @@
 # monkesearch/monkeSearch
 
-⭐ 205 · Python · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/monkesearch/monkeSearch) · 个人维护
+⭐ 206 · Python · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/monkesearch/monkeSearch) · 个人维护
 
 **本地离线的自然语言文件搜索：为 AI 代理桥接 macOS Spotlight**
 

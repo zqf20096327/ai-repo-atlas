@@ -1,6 +1,6 @@
 # Zer0Qing/Mulin
 
-⭐ 119 · Kotlin · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zer0Qing/Mulin) · [官网](https://museai.ltd) · 个人维护 · 中文 README
+⭐ 118 · Kotlin · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zer0Qing/Mulin) · [官网](https://museai.ltd) · 个人维护 · 中文 README
 
 **本地优先的 Android 个人 AI 助手：接入自选模型并自动化手机任务**
 

@@ -1,6 +1,6 @@
 # genmilab/LSTA
 
-⭐ 3 · Python · 推送 2026-12-06 · [GitHub](https://github.com/genmilab/LSTA) · [官网](https://adinathdukre.github.io/LSTA/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学时序测试时自适应方法 LSTA 的官方研究代码**
 

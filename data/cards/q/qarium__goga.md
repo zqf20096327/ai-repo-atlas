@@ -1,6 +1,6 @@
 # qarium/goga
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/qarium/goga) · 个人维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/qarium/goga) · 个人维护
 
 **面向开发者的 AI-SDLC 框架：用流水线编排 CLI agent 开发流程**
 

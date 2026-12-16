@@ -1,6 +1,6 @@
 # jgouviergmail/LIA-Assistant
 
-⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/jgouviergmail/LIA-Assistant) · [官网](https://lia.jeyswork.com/) · 个人维护
+⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/jgouviergmail/LIA-Assistant) · [官网](https://lia.jeyswork.com) · 个人维护
 
 **自托管个人 AI 助手平台：聚合邮件/会议/待办并准备下一步行动**
 

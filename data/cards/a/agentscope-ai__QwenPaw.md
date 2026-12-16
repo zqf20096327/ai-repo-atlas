@@ -1,6 +1,6 @@
 # agentscope-ai/QwenPaw
 
-⭐ 38,381 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentscope-ai/QwenPaw) · [官网](http://qwenpaw.agentscope.io/) · 组织维护 · 中文 README
+⭐ 38,416 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/agentscope-ai/QwenPaw) · [官网](http://qwenpaw.agentscope.io/) · 组织维护 · 中文 README
 
 **可自托管的个人 AI 助手：本地/云部署，多渠道接入**
 

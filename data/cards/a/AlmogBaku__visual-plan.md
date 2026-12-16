@@ -1,6 +1,6 @@
 # AlmogBaku/visual-plan
 
-⭐ 47 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/AlmogBaku/visual-plan) · 个人维护
+⭐ 47 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AlmogBaku/visual-plan) · 个人维护
 
 **为 coding agent 生成单页交互式可视化设计方案的 skill**
 

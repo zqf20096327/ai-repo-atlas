@@ -1,6 +1,6 @@
 # brian901106/FoodKcalNotes
 
-⭐ 21 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/brian901106/FoodKcalNotes) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/brian901106/FoodKcalNotes) · 个人维护 · 中文 README
 
 **本机自架的饮食热量日志 App：AI 识别食物与份量，热量来自可核对来源**
 

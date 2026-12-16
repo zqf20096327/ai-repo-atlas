@@ -1,6 +1,6 @@
 # agi-templar/Awesome-Small-Language-Model
 
-⭐ 19 · TeX · 推送 2026-04-20 · [GitHub](https://github.com/agi-templar/Awesome-Small-Language-Model) · 个人维护
+⭐ 20 · TeX · 推送 2026-04-20 · [GitHub](https://github.com/agi-templar/Awesome-Small-Language-Model) · 个人维护
 
 **开源小语言模型（≤13B）策展清单：权重、论文、技术与部署工具**
 

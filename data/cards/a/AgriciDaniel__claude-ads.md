@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-ads
 
-⭐ 11,792 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AgriciDaniel/claude-ads) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 11,809 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AgriciDaniel/claude-ads) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
 **面向广告投放团队的 Claude Code 付费媒体审计技能插件**
 

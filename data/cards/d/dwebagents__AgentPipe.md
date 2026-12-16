@@ -1,6 +1,6 @@
 # dwebagents/AgentPipe
 
-⭐ 205 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dwebagents/AgentPipe) · [官网](https://dwebagents.github.io/AgentPipe/) · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dwebagents/AgentPipe) · [官网](https://dwebagents.github.io/AgentPipe/) · 组织维护
 
 **面向 agent 与 dweb 应用的多线程任务执行与优化引擎**
 

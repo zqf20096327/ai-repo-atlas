@@ -1,10 +1,10 @@
 # datalab-to/marker
 
-⭐ 41,266 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/datalab-to/marker) · [官网](https://www.datalab.to) · 组织维护
+⭐ 41,272 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/datalab-to/marker) · [官网](https://www.datalab.to) · 组织维护
 
-**将 PDF/文档转换为 markdown、JSON、HTML 的解析工具**
+**将 PDF 等文档转换为 Markdown/JSON 的工具，供需要文档解析的用户**
 
-Marker 由 Datalab 开发，将 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 等文档转换为 markdown、JSON、chunks 与 HTML，处理表格、公式、行内数学、链接、代码块，提取图片并去除页眉页脚。提供四种运行模式：no_ocr、fast（CPU/MPS 默认）、balanced（GPU 默认，混合路由）、vllm（全页 VLM OCR），后两者通过本地 Surya 推理服务器运行，可选用 vLLM 或 llama.cpp 后端。可通过 --use_llm 标志配合外部 LLM 提升表格合并、公式与表单处理效果。代码为 Apache 2.0，模型权重采用修改版 AI Pubs Open Rail-M 许可，超出研究/个人/小规模创业范围的商用需另行付费。
+Marker 将 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 转换为 markdown、JSON、chunks 与 HTML，支持表格、公式、行内数学、链接、代码块等格式，并提取图片、去除页眉页脚。提供四种模式：no_ocr、fast（CPU/MPS 默认）、balanced（GPU 默认，按页面类型路由到 Surya 2.5 VLM）、vllm（全页 VLM OCR）。可选 --use_llm 标志接入 LLM 提升输出质量。代码 Apache 2.0，模型权重采用修改版 Open Rail-M 许可（研究/个人/小型初创免费，商业使用需另行购买）。pip 安装，内置 web 查看器。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Marker 由 Datalab 开发，将 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 
 
 ## 能力要点
 
-- 支持 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 输入，输出 markdown/JSON/HTML/chunks
-- 四种模式按设备自适应：no_ocr、fast（CPU/MPS）、balanced（GPU）、vllm
-- --use_llm 可配合 Gemini、Claude、OpenAI 兼容、Ollama 等后端提升精度
-- 内置交互式 web 查看器，可逐页检查布局块与转换结果
+- 支持 PDF/图片/PPTX/DOCX/XLSX/HTML/EPUB 多格式输入，输出 markdown/JSON/chunks/HTML
+- 四种转换模式按硬件与文档类型选择，支持 GPU、CPU、MPS
+- --use_llm 可选标志配合 Gemini/Claude/OpenAI 兼容/Azure/Vertex/OpenRouter/Ollama 等后端
+- 内置交互式 web 查看器，逐页检查布局块、阅读顺序与渲染结果
 
 ## 适用场景
 
-- 将论文、教材等 PDF 批量转为 markdown 供后续处理
-- 将扫描件与含公式的文档转成结构化 JSON
-- 通过本地 web 查看器检查文档解析的布局与阅读顺序
-- 为 AI agent 提供文档解析 API（--stdout 输出接入管道）
+- 把论文、教材等 PDF 批量转成 Markdown 供下游处理
+- 提取含表格、公式、扫描页文档的结构化 JSON
+- 在无 GPU 的笔记本或 CI 环境运行本地文档转换
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Marker 由 Datalab 开发，将 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 
 ## 证据(README 行号)
 
 > L19: Marker converts documents to markdown, JSON, chunks, and HTML quickly and accurately.
-> L21: - Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages
-> L68: For the highest accuracy, pass the `--use_llm` flag to use an LLM alongside marker. This will do things like merge 
+> L27: - Works on GPU, CPU, or MPS
+> L118:  - `balanced` (default on **GPU**) uses smart routing: `pdftext` + Indra ONNX layout on clean Latin prose pages, a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ec155bd34490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bccd2fc5d5a8` · [字段定义](../../DATASET.md)*

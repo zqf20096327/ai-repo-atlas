@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,258 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,258 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向 LLM 学习者的提示工程与上下文学习论文资源清单**
+**面向 LLM 学习者与开发者的提示工程与上下文学习资源清单**
 
-EgoAlpha Lab 维护的 awesome 类资源聚合仓库，按 Survey、Prompt Engineering（设计/CoT/上下文学习/RAG/评测）、Agent、多模态提示、应用等类别组织论文条目，并链接 arXiv PDF；另含每日更新的 Trending 论文板块、供提示实验的 LLM Playground、提示技巧与 ChatGPT 提示示例，以及基于 LangChain 的大模型上手指南。仓库以清单和教程为主，本身不提供可安装的软件。
+EgoAlpha Lab 维护的 Awesome 类资源汇总，按主题组织最新论文与教程，覆盖上下文学习、提示工程、思维链、检索增强生成、Agent 与多模态提示等类别，并跟踪 trending 论文动态。除论文列表外，还提供可试验提示词的 Playground 入口、可直接套用的 ChatGPT 提示示例，以及基于 LangChain 快速上手大语言模型的使用指南。以 README/文档形式发布，无独立可安装软件。
 
 ## 筛选速览
 
@@ -20,21 +20,19 @@ EgoAlpha Lab 维护的 awesome 类资源聚合仓库，按 Survey、Prompt Engin
 
 ## 能力要点
 
-- 按 Prompt Engineering / Chain of Thought / In-context Learning / RAG / Agent / 多模态等类别组织论文清单
-- 每日更新的 AI Spotlight 论文板块，附 arXiv 链接
-- 提供 ChatGPT 提示示例与基于 LangChain 的 LLM 使用指南
-- 提供可进行提示实验的 LLM Playground 入口
+- 按 Survey、Prompt Engineering、Chain of Thought、RAG、Agent、Multimodal 等类别组织的论文清单
+- 每日更新的 AI Spotlight trending 论文栏目
+- 提供 Playground、ChatGPT 提示示例与 LangChain 使用指南等资源入口
 
 ## 适用场景
 
 - 查找上下文学习与提示工程方向的最新论文
-- 学习 Chain-of-Thought 等提示技术
-- 参考现成 ChatGPT 提示示例用于日常工作
-- 通过 LangChain 指南快速上手大语言模型
+- 按思维链、RAG 等主题系统学习提示技术
+- 获取可直接套用的 ChatGPT 提示示例
 
 ## 场景标签
 
-`精选清单` `教程课程` `提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a1d6ed0c63d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e2dbf5d1c7ea` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # simonlin1212/a-stock-data
 
-⭐ 12,511 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/a-stock-data) · 个人维护 · 中文 README
+⭐ 12,523 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/a-stock-data) · 个人维护 · 中文 README
 
 **给 AI 编程助手用的 A 股全市场数据技能包**
 

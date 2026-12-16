@@ -1,6 +1,6 @@
 # maria-rcks/t1code
 
-⭐ 567 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/maria-rcks/t1code) · 个人维护
+⭐ 568 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/maria-rcks/t1code) · 个人维护
 
 **在终端中运行的 T3Code（基于 codex 的编码工具 TUI 版）**
 

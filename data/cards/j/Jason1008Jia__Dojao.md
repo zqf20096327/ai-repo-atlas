@@ -1,6 +1,6 @@
 # Jason1008Jia/Dojao
 
-⭐ 93 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Jason1008Jia/Dojao) · 个人维护 · 中文 README
+⭐ 93 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Jason1008Jia/Dojao) · 个人维护 · 中文 README
 
 **给数据分析师的分布式联邦查询引擎，控制台内置 AI 问数**
 

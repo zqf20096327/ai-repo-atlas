@@ -1,6 +1,6 @@
 # mjason/long
 
-⭐ 29 · Elixir · MIT · 推送 2026-07-03 · [GitHub](https://github.com/mjason/long) · [官网](https://github.com/mjason/long) · 个人维护 · 中文 README
+⭐ 30 · Elixir · MIT · 推送 2026-07-03 · [GitHub](https://github.com/mjason/long) · [官网](https://github.com/mjason/long) · 个人维护 · 中文 README
 
 **面向家庭/小团队的多用户 LLM agent 运行时，单二进制部署**
 

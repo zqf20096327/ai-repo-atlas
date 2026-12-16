@@ -1,6 +1,6 @@
 # PaSympa/discord-mcp
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PaSympa/discord-mcp) · [官网](https://pasympa.github.io/discord-mcp/) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PaSympa/discord-mcp) · [官网](https://pasympa.github.io/discord-mcp/) · 个人维护
 
 **让 AI 助手经 MCP 管理你的 Discord 服务器的 108 工具服务**
 

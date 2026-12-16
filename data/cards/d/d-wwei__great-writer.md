@@ -1,6 +1,6 @@
 # d-wwei/great-writer
 
-⭐ 28 · Shell · MIT · 推送 2026-04-14 · [GitHub](https://github.com/d-wwei/great-writer) · 个人维护 · 中文 README
+⭐ 26 · Shell · MIT · 推送 2026-04-14 · [GitHub](https://github.com/d-wwei/great-writer) · 个人维护 · 中文 README
 
 **装在 AI agent 上的写作技能：9 模式 6 阶段管线产出去 AI 腔文稿**
 

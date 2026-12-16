@@ -1,6 +1,6 @@
 # JohnnyTheTank/openscad-mcp-v2
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JohnnyTheTank/openscad-mcp-v2) · [官网](https://www.npmjs.com/package/openscad-mcp-v2) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JohnnyTheTank/openscad-mcp-v2) · [官网](https://www.npmjs.com/package/openscad-mcp-v2) · 个人维护
 
 **面向 3D 打印用户的 MCP 服务器：AI 写参数化 OpenSCAD 并导出 3MF**
 

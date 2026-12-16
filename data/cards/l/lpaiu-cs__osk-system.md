@@ -1,6 +1,6 @@
 # lpaiu-cs/osk-system
 
-⭐ 165 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
+⭐ 165 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
 **面向 LLM agent 的本地 Markdown 记忆运行时与 Obsidian 仓库模板**
 

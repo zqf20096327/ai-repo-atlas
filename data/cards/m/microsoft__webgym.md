@@ -1,6 +1,6 @@
 # microsoft/webgym
 
-⭐ 51 · Python · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/microsoft/webgym) · 组织维护
+⭐ 50 · Python · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/microsoft/webgym) · 组织维护
 
 **异步多步强化学习训练视觉 Web Agent 的框架**
 

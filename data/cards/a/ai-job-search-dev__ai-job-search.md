@@ -1,10 +1,10 @@
 # ai-job-search-dev/ai-job-search
 
-⭐ 76,024 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ai-job-search-dev/ai-job-search) · 个人维护
+⭐ 76,226 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ai-job-search-dev/ai-job-search) · 个人维护
 
-**基于 Claude Code 的本地求职申请框架：生成定制简历与求职信**
+**基于 Claude Code 的本地求职申请框架：评估职位、定制简历与求职信**
 
-运行在用户本机的求职申请工作流框架，构建于 Claude Code CLI 之上。13 个斜杠命令覆盖建档、职位抓取、批量评分、定制简历与求职信生成（含起草-审稿双 agent 流程）、面试准备、结果追踪、Gmail/Notion 同步与离线看板。职位描述先经确定性完整性门检查（隐藏文本、注入指令），agent 只读抓取。依赖 Claude 订阅或 API 额度、Python 3.10+、Bun 与 LaTeX。
+把 Claude Code 改造为求职申请助手的工作流框架：六个核心命令覆盖建档、抓取职位、排序、投递、面试准备与结果跟踪，另扩展 /gmail-sync、/notion-sync、/html-report 等十个命令。简历用 lualatex、求职信用 xelatex 编译，投递前通过确定性完整性检查过滤职位文本中的隐藏指令。语言与国别无关，职位板搜索技能由 community-portals 社区按市场提供。需自备 Claude Code 订阅或 API 额度。作者以自身求职经历（69 份投递、20 场初面）作为使用记录。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- /setup /scrape /rank /apply /interview /outcome 等 13 个命令的完整求职工作流
-- 起草-审稿双 agent 管线生成定制 CV 与求职信，LaTeX 编译（lualatex/xelatex）
-- 职位描述确定性完整性门（检测隐藏文本与注入指令）
-- 工作流语言与国家无关，社区门户目录可按市场扩展
+- 六个核心命令构成建档→搜索→排序→投递→面试→跟踪的完整流程
+- 职位描述先经确定性完整性检查（隐藏文本/隐藏指令检测）再进入评估
+-  drafter-reviewer 双 agent 管线：起草、复审、修订后输出
+- 职位板搜索技能按国家/市场存放于 community-portals，可用 /add-portal 自建
 
 ## 适用场景
 
-- 从职位描述自动生成贴合岗位的简历和求职信
-- 批量抓取职位并按匹配度生成候选清单
-- 面试前生成阶段性准备材料并进行模拟面试
-- 追踪各申请结果并自动起草跟进消息
+- 批量抓取匹配个人档案的职位并生成排序候选清单
+- 针对单个职位生成定制简历与求职信并编译 PDF
+- 面试前生成按阶段定制的准备包并做模拟面试
+- 把申请流水线只读发布到 Notion 或生成离线仪表盘
 
 ## 场景标签
 
-`工作流自动化` `AI 写作` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `2b4bb1eae5b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `d53d521b908f` · [字段定义](../../DATASET.md)*

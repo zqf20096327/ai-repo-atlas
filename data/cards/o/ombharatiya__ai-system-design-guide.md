@@ -1,10 +1,10 @@
 # ombharatiya/ai-system-design-guide
 
-⭐ 5,014 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ombharatiya/ai-system-design-guide) · [官网](https://www.aidaddy.tech) · 个人维护
+⭐ 5,021 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ombharatiya/ai-system-design-guide) · [官网](https://www.aidaddy.tech) · 个人维护
 
-**面向工程师的生产级 AI 系统设计与面试参考指南**
+**面向工程师的生产级 AI 系统设计与面试指南**
 
-一份持续更新的 AI 系统设计指南，覆盖 RAG 架构、LLM 工程、agentic AI、MCP/A2A 协议与评测，按 AI 系统生命周期组织章节，并附 193 题面试题库、答案框架、白板练习与 15 个带完整解法的案例研究。目标读者是构建生产 AI 系统和准备 staff 级别面试的工程师。提供在线阅读站点，另有两份各 3,000+ 行的 AI 评测配套指南（Phoenix/Langfuse、LangWatch/Langfuse）。MIT 许可、接受 PR，不含可运行代码安装流程，定位为文档参考。
+一份持续更新的 AI 系统设计参考文档，MIT 许可、接受 PR。内容覆盖 RAG 架构、LLM 工程、agentic AI、MCP/A2A 协议、评测（Phoenix/Langfuse/LangWatch）、模型选型与定价、本地部署、成本与合规等章节，组织为目录树和按生命周期阶段的导航。附 203 道面试题库、10 道白板练习、15 个带解法的案例研究及两篇各 3000+ 行的评测指南。不提供代码运行产物，读者通过在线站点 aidaddy.tech 阅读。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 193 题面试题库、答案框架与 10 个白板练习
-- 15 个真实面试案例研究，含问题与解法图表
-- 按 AI 系统生命周期阶段组织的章节结构
-- 两份 3,000+ 行的 AI 评测深度指南（LLM-as-a-Judge、RAG 评测等）
+- 203 题面试题库与答案框架，含 Voice AI 题组
+- 15 个案例研究，含问题与解法模式
+- 章节覆盖 RAG、agents、MCP/A2A、评测、FinOps、合规
+- 含模型定价对照与模型选择决策内容
 
 ## 适用场景
 
-- 准备 AI/LLM 系统设计的 staff 级别面试
-- 设计生产级 RAG 与 agent 架构时查找模式与权衡
-- 为生产环境选择与评测 LLM
-- 从现有岗位转型到 AI 工程方向
+- 准备 AI 工程岗位的面试
+- 设计生产级 RAG 或 agent 系统前查阅模式
+- 了解模型定价与选型参考
+- 搭建 AI 评测流程时查阅平台对比
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L1: # 🧠 AI System Design Guide
 > L25: A practical, continuously updated guide to AI system design, RAG architectures, LLM engineering, agentic AI, MCP an
-> L98: - A staff-level reference for designing production AI systems (RAG, agents, MCP, eval pipelines, multi-tenant isola
-> L99: - An interview-prep companion with 193 real questions (including a Voice AI set and a set built from recent candida
+> L106: - Free, MIT-licensed, and open to PRs from practitioners.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `5208dba45db0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0da729aec1c8` · [字段定义](../../DATASET.md)*

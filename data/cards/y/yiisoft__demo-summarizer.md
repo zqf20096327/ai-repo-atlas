@@ -1,6 +1,6 @@
 # yiisoft/demo-summarizer
 
-⭐ 11 · PHP · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/yiisoft/demo-summarizer) · 组织维护
+⭐ 11 · PHP · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/yiisoft/demo-summarizer) · 组织维护
 
 **Yii3 文档摘要演示应用：上传文档并生成 LLM 摘要**
 

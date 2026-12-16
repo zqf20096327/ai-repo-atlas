@@ -1,6 +1,6 @@
 # sahidhossen/hafen
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sahidhossen/hafen) · [官网](https://sahidhossen.github.io/hafen/) · 个人维护
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sahidhossen/hafen) · [官网](https://sahidhossen.github.io/hafen/) · 个人维护
 
 **Kubernetes operator：在自有集群上部署与扩缩开源 LLM 服务**
 

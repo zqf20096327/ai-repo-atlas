@@ -1,6 +1,6 @@
 # kychee-com/run402-core
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kychee-com/run402-core) · [官网](https://run402.com) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kychee-com/run402-core) · [官网](https://run402.com) · 组织维护
 
 **AI agent 的自托管后端运行时核心：数据库/存储/函数/路由**
 

@@ -1,6 +1,6 @@
 # ukrserhiy/litios
 
-⭐ 46 · HTML · MIT · 推送 2026-08-10 · [GitHub](https://github.com/ukrserhiy/litios) · [官网](https://liti.fractal.partners/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **招聘用心理语言学面试转录分析工具（自托管）**
 
@@ -11,7 +11,7 @@ FRACTAL 开发的自托管 Web 应用：读取面试转录文本，通过 OpenRo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

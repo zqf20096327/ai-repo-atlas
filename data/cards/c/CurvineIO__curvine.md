@@ -1,36 +1,36 @@
 # CurvineIO/curvine
 
-⭐ 1,127 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/CurvineIO/curvine) · [官网](https://curvineio.github.io) · 组织维护 · 中文 README
+⭐ 1,128 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/CurvineIO/curvine) · [官网](https://curvineio.github.io) · 组织维护 · 中文 README
 
-**面向 AI 训练/推理/Agent 的对象存储 POSIX 文件系统与分布式缓存**
+**面向 AI 训练与推理的云原生分布式文件系统**
 
-用 Rust 编写的分布式文件系统，在 S3 等对象存储之上提供完整 POSIX 语义，内置内存→SSD→HDD 多级缓存。通过 FUSE、S3 网关、Hadoop API、Java/Python/Rust SDK 与 Kubernetes CSI 驱动接入；元数据经 Raft 复制，文件与对象路径 1:1 映射。面向 AI 训练、LLM 推理（KV cache 分层）、Agent 平台存储与 OLAP 加速场景。CNCF Sandbox 项目，Apache 2.0 许可，提供 Docker 单节点演示与 Helm 部署。
+用 Rust 编写的分布式文件系统，在对象存储之上提供完整 POSIX 语义，内置内存→SSD→HDD 多级分布式缓存。通过 FUSE、S3 网关、Hadoop FileSystem API、Java/Python/Rust SDK 与 Kubernetes CSI driver 提供访问；元数据经 Raft 复制，文件与对象路径 1:1 映射，缓存失效时数据仍可从对象存储直接读取。支持单集群 50 亿文件规模，提供 Docker 单节点脚本、Helm charts 与源码构建三种部署方式，为 CNCF Sandbox 项目。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 对象存储上的完整 POSIX 语义（FUSE 挂载通过 1,129 项 LTP 测试）
-- 内存→SSD→HDD 多级分布式缓存，自动热数据提升与淘汰
-- Kubernetes CSI 驱动动态供给，毫秒级创建有状态 Agent Pod 卷
-- 支持 AWS S3、Azure Blob、GCS、阿里云 OSS、MinIO、HDFS 等后端
+- 对象存储之上的 POSIX 文件系统（FUSE 通过 1,129 项 LTP 测试）
+- 内存→SSD→HDD 多级缓存，自动热点提升与逐出
+- Kubernetes CSI driver 动态供给，卷创建仅是 mkdir
+- 文件与 S3 对象路径 1:1 映射，可脱离系统直接读取
 
 ## 适用场景
 
-- 给上万个有状态 Agent Pod 提供毫秒级 POSIX 工作区
-- 在 GPU 节点旁缓存数据集与 checkpoint 加速 LLM 训练
+- 为上万个有状态 agent pod 提供毫秒级 POSIX 工作区
+- 在 GPU 节点旁缓存训练数据集与 checkpoint
 - 通过缓存跨区域分发模型权重
-- 以 POSIX 方式直接读取多模态数据湖与 Lance 数据集
+- 为 StarRocks 等存算分离引擎缓存热数据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L25:  The AI-native, cloud-native file system.
-> L27:  Built in Rust for AI training, inference, and AI agent platforms.
-> L36: Object storage is cheap and durable, but AI workloads expect a fast local file system. Curvine sits between the two
+> L27:  The AI-native, cloud-native file system.
+> L28:  Full POSIX semantics on top of object storage, with a built-in multi-tier distributed cache.
+> L38: Object storage is cheap and durable, but AI workloads expect a fast local file system. Curvine sits between the two
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `3c25a9ca1a42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d50086fc05a4` · [字段定义](../../DATASET.md)*

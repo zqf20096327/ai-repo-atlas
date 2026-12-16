@@ -1,10 +1,10 @@
 # langchain-ai/chat-langchain
 
-⭐ 6,482 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/chat-langchain) · [官网](https://chat.langchain.com) · 组织维护
+⭐ 6,482 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langchain-ai/chat-langchain) · [官网](https://chat.langchain.com) · 组织维护
 
-**回答 LangChain 文档问题的文档助手 Agent 参考实现**
+**面向 LangChain 文档的问答助手 agent 示例项目**
 
-langchain-ai 官方的文档问答助手 Agent，回答关于 LangChain、LangGraph、LangSmith 的问题，以 Managed Deep Agent 形式部署。工作流为：守卫校验问题相关性→经 managed MCP 连接器检索官方文档→检索 Pylon 知识库中的已知问题→生成回答→自动校验回答中的 URL。后端为 Python（uv/pip），前端为 Next.js 聊天界面，经 Supabase 做登录与匿名用户身份认证。仓库同时作为构建生产级 Agent 的示例。
+一个文档问答助手，回答关于 LangChain、LangGraph、LangSmith 的问题，同时演示如何用 LangChain Agents、Managed Deep Agents 与 Guardrails 构建生产可部署的 agent。工作流依次执行：话题守卫校验、经托管 MCP 连接器检索官方文档、查询 Pylon 知识库获取已知问题、生成回答、自动校验回答中的 URL。仓库含 Next.js 前端，用户经 Supabase 认证，部署到 Managed Deep Agents 运行时。运行需配置 ANTHROPIC_API_KEY 与 Pylon 相关密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ langchain-ai 官方的文档问答助手 Agent，回答关于 LangChain、LangGr
 
 ## 能力要点
 
-- docs-first 研究策略：文档检索→KB 检索→生成→链接校验五步流水线
-- Guardrails 过滤偏离主题的查询
-- 经 managed MCP 连接器检索官方 LangChain 文档
-- Supabase 身份认证，MDA 校验令牌并按用户隔离线程
+- 文档检索经托管 MCP 连接器读取 LangChain 官方文档
+- Pylon 知识库检索已知问题与解决方案
+- 回答中的 URL 在输出前自动校验
+- Guardrails 过滤与主题无关的查询
 
 ## 适用场景
 
-- 查阅 LangChain/LangGraph/LangSmith 文档并核对链接有效性
-- 作为参考实现搭建自己的文档问答 Agent
-- 了解 Managed Deep Agents 的部署与身份管理方式
+- 查询 LangChain/LangGraph/LangSmith 官方文档相关问题
+- 参考该项目构建自己的文档问答 agent
+- 部署带身份认证与线程管理的托管 agent 服务
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ langchain-ai 官方的文档问答助手 Agent，回答关于 LangChain、LangGr
 ## 证据(README 行号)
 
 > L11: This is a documentation assistant agent that helps answer questions about LangChain, LangGraph, and LangSmith. It d
-> L98: 1. **Guardrails Check** - Validates the query is LangChain-related
 > L101: 4. **Response Generation** - Synthesizes a helpful answer
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `6cdcc7b049af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `71a3881e5c06` · [字段定义](../../DATASET.md)*

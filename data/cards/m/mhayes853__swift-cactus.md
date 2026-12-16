@@ -1,6 +1,6 @@
 # mhayes853/swift-cactus
 
-⭐ 26 · Swift · MIT · 推送 2026-04-18 · [GitHub](https://github.com/mhayes853/swift-cactus) · 个人维护
+⭐ 27 · Swift · MIT · 推送 2026-04-18 · [GitHub](https://github.com/mhayes853/swift-cactus) · 个人维护
 
 **跨平台 Swift SDK：在移动与穿戴应用内本地运行 LLM 推理**
 

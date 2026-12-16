@@ -1,0 +1,57 @@
+# AI4ROS/llama_ros
+
+⭐ 267 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AI4ROS/llama_ros) · [官网](https://ai4ros.github.io/llama_ros/) · 个人维护
+
+**在 ROS 2 中运行 llama.cpp GGUF 模型的软件包集**
+
+一组 ROS 2 软件包，将 llama.cpp 集成到 ROS 2 项目中，支持运行 GGUF 格式的 LLM、VLM、音频语言、嵌入与重排序模型。提供 OpenAI 兼容的 chat completions 接口（含工具调用、推理与流式输出），支持投机解码、GBNF 语法与实时 LoRA 切换。覆盖 Humble 至 Lyrical 五个 ROS 2 发行版，提供原生安装与 Docker 镜像，构建时可选择 CUDA/Metal/CPU 后端。附带 llama_cli 命令行工具与 LangChain 集成示例。
+
+## 筛选速览
+
+| 维度 | 判定 | 备注 |
+|---|---|---|
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
+
+## 能力要点
+
+- 运行 GGUF 的 LLM/VLM/音频/嵌入/重排序模型
+- OpenAI 兼容接口：工具调用、reasoning、流式
+- 支持 CUDA/Metal/CPU 构建与 Docker 镜像
+- GBNF 语法与运行时 LoRA 修改
+
+## 适用场景
+
+- 在 ROS 2 机器人项目中本地运行 GGUF 大模型
+- 为机器人对话系统提供 LLM 推理服务
+- 在机器人端做嵌入与重排序检索
+
+## 场景标签
+
+`推理引擎` · 领域:训练与推理
+
+## 证据(README 行号)
+
+> L3: This repository provides a set of ROS 2 packages to integrate llama.cpp into ROS 2. Using the llama_ros packages, yo
+> L7: |ROS 2 Distro|Branch|Build status|Docker Image|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AI4ROS/llama_ros 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 266 --> 269
+    line [268, 267, 267]
+```
+
+2026-12-12 268 → 2026-12-16 267（-1）
+
+
+---
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `303fac94f334` · [字段定义](../../DATASET.md)*

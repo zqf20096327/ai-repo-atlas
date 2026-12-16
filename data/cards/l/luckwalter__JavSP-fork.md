@@ -1,6 +1,6 @@
 # luckwalter/JavSP-fork
 
-⭐ 45 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/luckwalter/JavSP-fork) · 个人维护 · 中文 README
+⭐ 46 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/luckwalter/JavSP-fork) · 个人维护 · 中文 README
 
 **自用 AV 元数据刮削器 fork：Web 界面、多站汇总、本地 LLM 翻译**
 

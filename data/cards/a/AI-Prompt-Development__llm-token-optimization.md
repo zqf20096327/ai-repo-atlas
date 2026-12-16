@@ -1,6 +1,6 @@
 # AI-Prompt-Development/llm-token-optimization
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/llm-token-optimization) · [官网](https://AI-Prompt-Development.github.io/llm-token-optimization) · 个人维护 · 中文 README
+⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/llm-token-optimization) · [官网](https://AI-Prompt-Development.github.io/llm-token-optimization) · 个人维护 · 中文 README
 
 **面向 LLM 用户的提示词 token 削减策略与成本计算指南**
 

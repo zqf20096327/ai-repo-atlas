@@ -1,6 +1,6 @@
 # 657kbps/quota-widget
 
-⭐ 19 · Kotlin · 推送 2026-12-03 · [GitHub](https://github.com/657kbps/quota-widget) · [官网](https://657kbps.github.io/quota-widget/) · 个人维护 · 中文 README
+⭐ 20 · Kotlin · 推送 2026-12-03 · [GitHub](https://github.com/657kbps/quota-widget) · [官网](https://657kbps.github.io/quota-widget/) · 个人维护 · 中文 README
 
 **Android 桌面小组件：一眼查看 AI API 余额与用量**
 

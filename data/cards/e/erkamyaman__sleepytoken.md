@@ -1,10 +1,10 @@
 # erkamyaman/sleepytoken
 
-⭐ 1,665 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
+⭐ 1,882 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
-**夜间编排已有编码代理消耗闲置订阅额度，自动完成你的点子**
+**夜间调度编码代理，用掉未用完的订阅额度，把笔记里的想法做成项目**
 
-一个 CLI 工具，读取你的代理会话、笔记（Obsidian/Logseq/Org/Bear 等）、TODO 注释、GitHub issues 等来源，对想法排序并生成 SPEC.md，然后并行调度你已安装在 PATH 上的多个编码代理（Claude Code、Codex、Gemini CLI、Grok CLI、Cursor 等）通宵执行任务；额度用尽自动等待窗口重置并交接任务。不使用 API key，只依赖已有订阅登录。每个任务文件夹为本地 git 仓库并做检查点提交，产物不推送。限制：需机器整夜保持唤醒，可执行任务须在数小时内可独立完成。
+一个 CLI 编排器：读取 Claude Code、Codex、Gemini CLI 等代理的会话日志以估算剩余用量窗口，从笔记、TODO 注释、issue 等 9 类来源挖掘并排序想法，由代理逐项生成 SPEC.md 后并行构建项目。某代理达到用量上限时任务交回队列，窗口重置后继续；每个任务文件夹是独立 git 仓库，按运行写检查点提交。默认阻止 push/发布/花钱等外部动作，笔记中密钥在发送前替换为 [redacted]。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从代理会话、多种笔记与 issue 来源挖掘并排序想法
-- 多代理并行调度，额度耗尽自动等待重置并从 NOTES.md 接续
-- 敏感信息在送出前替换为 [redacted]，仅发送短摘录
-- 任务文件夹独立 git 仓库，每 15 分钟检查点提交
+- 读取各代理会话日志中的限额与重置时间，按剩余预算调度任务
+- 从代理会话、Markdown/Org 笔记、Apple Reminders、GitHub issues 等 9 类来源挖掘想法并排序
+- 任务文件夹为本地 git 仓库，每次运行写检查点提交，中断后可继续
+- 安全机制：禁外部动作、笔记注入防护、发送前脱敏
 
 ## 适用场景
 
-- 睡前把订阅剩余额度转成仓库修复或研究任务
-- 把笔记里积压的点子自动变成 SPEC 并实现
-- 生成帖子、文档或演示视频等非代码产物
+- 订阅额度在窗口重置前还有剩余时，让它夜里跑想法
+- 把 Obsidian/Logseq 里积攒的 TODO 变成原型项目
+- 给自己仓库里的 FIXME 在独立分支上过夜修复
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L6: Your AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, pi
 > L89: Every agent installed on your `PATH` takes part. Each one runs headless, in the task's folder:
-> L180: - **Subscriptions only.** sleepytoken never uses an API key of its own; it runs the agents with the
+> L91: |Agent|Runs as|Knows its budget from|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `074a020d16c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f10260694a0a` · [字段定义](../../DATASET.md)*

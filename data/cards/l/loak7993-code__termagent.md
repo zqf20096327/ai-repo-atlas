@@ -1,6 +1,6 @@
 # loak7993-code/termagent
 
-⭐ 13 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/loak7993-code/termagent) · [官网](https://opencode.ai/zen) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/loak7993-code/termagent) · [官网](https://opencode.ai/zen) · 个人维护
 
 **Termux 安卓终端里的 AI 编码 agent，本地 TUI/Web 运行**
 

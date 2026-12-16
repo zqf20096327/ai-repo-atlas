@@ -2,9 +2,9 @@
 
 ⭐ 5,097 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/EvoScientist/EvoScientist) · [官网](https://EvoScientist.ai/) · 组织维护 · 中文 README
 
-**自进化多智能体 AI 科研助手：规划实验、检索文献、写码分析**
+**自我演进的 AI 科研 Agent：自动做实验、查文献、写代码出报告**
 
-基于 LangChain/DeepAgents 构建的开源科研智能体：输入研究问题后由规划、检索、编码、调试、数据分析、写作等多个专职 agent 协作完成实验设计、文献检索、代码编写调试、数据分析与报告撰写；通过持久记忆与会话间沉淀的技能实现跨会话改进，支持 /goal 与 /rubric 设定验收标准并由独立评分环节驱动修订。提供桌面应用、WebUI、TUI、CLI、消息渠道与定时任务等多种入口，shell 命令默认需人工确认。
+开源的自演进科研助理系统：输入研究问题后自动规划实验、检索文献、编写并调试代码、分析数据、起草报告，并通过持久记忆与可复用技能跨会话改进。内置规划、研究、编码、调试、数据分析、写作多 Agent 分工，支持 /goal 与 rubric 验收标准由独立评分器核验。基于 LangChain DeepAgents 框架构建，提供桌面应用、WebUI、TUI、CLI 及消息渠道等多种交互面，人工在环审批敏感操作。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多智能体研究团队（规划/检索/编码/调试/数据分析/写作）与可安装专家技能
-- 会话经验自动沉淀为知识图谱与可复用技能（/autoskills）
-- 目标与评分机制：/goal + --rubric 由独立 grader 校验并驱动修订
-- 桌面/WebUI/TUI/CLI/Telegram/Slack/飞书等多入口共用一套后端
+- 多 Agent 科研分工：规划/研究/编码/调试/数据分析/写作
+- 自演进记忆与 AutoSkills：会话经验沉淀为知识图谱并提议可复用技能
+- 目标与评分机制：/goal 与 --rubric 驱动独立评分器自动修订
+- 多交互面：桌面应用、WebUI、TUI、CLI、Telegram/Slack/飞书等渠道与 cron 定时
 
 ## 适用场景
 
-- 让 AI 代为完成文献综述与 arXiv 论文跟踪
-- 自动化科研数据处理与代码调试流程
-- 按评分标准自动修订实验报告
-- 通过 Telegram/飞书等渠道远程使用研究智能体
+- 把一个研究问题交给 Agent 自动完成文献调研与实验代码
+- 定时任务自动总结新 arXiv 论文并保存到记忆库
+- 通过 Telegram/飞书等消息渠道与科研 Agent 会话
+- 用 rubric 让 Agent 按验收标准自动迭代产出报告
 
 ## 场景标签
 
-`多智能体` `数据分析` `科研工具` · 领域:Agent 开发
+`科研工具` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: **EvoScientist is an open-source, self-evolving AI research buddy.** Give it a research problem and it plans experi
 > L70: - **Multi-Agent Research Team:** Built-in planning, research, coding, debugging, data-analysis, and writing special
-> L73: - **Every Surface, One Backend:** Desktop app, browser WebUI (`--ui webui`), Textual TUI, classic CLI, messaging ch
+> L74: - **Any Provider or Subscription:** Anthropic, OpenAI, Google, OpenRouter, DeepSeek, MiniMax, NVIDIA, Ollama, custo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `e7b7c4fb212a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6a37606b16ef` · [字段定义](../../DATASET.md)*

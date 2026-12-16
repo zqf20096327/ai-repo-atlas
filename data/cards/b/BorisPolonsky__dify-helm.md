@@ -1,6 +1,6 @@
 # BorisPolonsky/dify-helm
 
-⭐ 680 · Go Template · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BorisPolonsky/dify-helm) · 个人维护
+⭐ 680 · Go Template · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BorisPolonsky/dify-helm) · 个人维护
 
 **在 Kubernetes 上以 Helm 部署 Dify LLM 应用**
 

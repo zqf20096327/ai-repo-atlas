@@ -1,10 +1,10 @@
 # dathere/qsv
 
-⭐ 3,928 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dathere/qsv) · [官网](https://qsv.dathere.com) · 组织维护
+⭐ 3,929 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dathere/qsv) · [官网](https://qsv.dathere.com) · 组织维护
 
-**给数据工作者做 CSV 等表格数据的清洗转换命令行工具集**
+**面向数据工程者的神经符号 CSV 数据处理工具箱**
 
-以 Rust 编写的命令行数据整理工具集，支持对 CSV/TSV/JSONL/parquet/表格文件进行查询、切片、排序、统计、过滤、清洗、地理编码、格式转换、可视化、校验与文档化，命令可组合使用。部分命令（describegpt、apply 的 summarize 子命令）可调用任意 OpenAI API 兼容的云端或本地 LLM 生成数据字典、描述与标签或进行 SQL RAG 问答；另有 Luau/Python 表达式扩展、索引加速与磁盘缓存机制。提供 CLI、MCP Server 与 Cowalk Plugin 等安装形态。
+用 Rust 编写的表格数据处理命令行工具箱，覆盖查询、切片、排序、统计分析、过滤、富化、转换、校验、地理编码、格式转换、可视化与 FAIR 化等操作，支持 CSV/TSV/JSONL/Parquet/Excel 等格式。AI 相关机制：apply 的 summarize 子命令与 describegpt 命令可调用任意 OpenAI API 兼容的本地或云端 LLM 生成数据字典、描述与标签，或通过 SQL RAG 回答数据问题；profile 命令按 DCAT/Croissant 等元数据规范推断元数据。另提供 CLI、MCP Server 与 Cowork Plugin 三种安装形态。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- describegpt 可用 OpenAI API 兼容 LLM 推断数据字典/描述/标签并做 SQL RAG 问答
-- luau/Python 表达式支持按行计算列、过滤与构建数据管道
-- 索引机制使 count/sample/slice 等操作实现常数时间随机访问
-- 支持 Geonames/GeoLite2 离线地理编码及 OpenCage/US Census 在线地理编码
+- describegpt 支持任意 OpenAI API 兼容的本地/云端 LLM，生成数据字典与 SQL RAG 问答
+- profile 命令按 DCAT-US v3/DCAT-AP v3/Croissant 1.1 规范推断元数据，实现 FAIR 化
+- 内置离线地理编码（Geonames/GeoLite2）及 OpenCage、NYC Geoclient 等在线服务
+- luau 脚本作为 DSL 构建生产级数据管道，另有 Polars 引擎加速的大文件连接/透视
 
 ## 适用场景
 
-- 清洗和转换大批量 CSV 数据文件
-- 为数据集生成元数据描述与标签以便 FAIR 化
-- 对表格数据提问并得到带 SQL 依据的回答
-- 对地址列进行批量地理编码
+- 对大规模 CSV 数据做清洗、校验、统计与去重
+- 用 LLM 为数据集生成数据字典、描述和标签
+- 批量地理编码地址并富化人口普查数据
+- 为开放数据平台生成 DCAT/Croissant 元数据
 
 ## 场景标签
 
- · 领域:数据工程/数据整理
+`RAG` `数据分析` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: qsv logo _Hi-ho "Quicksilver" away!_ original logo details * Base AI-reimagined logo * Event logo archive |qsv is a
 > L34: |describegpt 📇🗃️🤖🌐🪄📚⛩️ CKAN|Infer a "neuro-symbolic" Data Dictionary, Description & Tags or ask questions about a C
-> L64: |luau✨ 📇🌐🔣📚 CKAN Luau|Create multiple new computed columns, filter rows, compute aggregations and build complex dat
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 low · 依据 README sha `795261b4e40b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `18ed9e03233c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # GameTechDev/IntelAIGamingAssistantLibrary
 
-⭐ 13 · 推送 2026-09-17 · [GitHub](https://github.com/GameTechDev/IntelAIGamingAssistantLibrary) · 组织维护 · 中文 README
+⭐ 14 · 推送 2026-09-17 · [GitHub](https://github.com/GameTechDev/IntelAIGamingAssistantLibrary) · 组织维护 · 中文 README
 
 **游戏内 AI 助手的本地推理后端服务，含视觉/RAG/ASR/OCR**
 

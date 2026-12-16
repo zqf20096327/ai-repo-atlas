@@ -1,6 +1,6 @@
 # rlabs-cl/agentguard-lib
 
-⭐ 11 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/rlabs-cl/agentguard-lib) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/rlabs-cl/agentguard-lib) · 个人维护
 
 **给 AI 编程 agent 的代码生成质量框架 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # genli-ai/MicType
 
-⭐ 10 · Swift · MIT · 推送 2026-11-22 · [GitHub](https://github.com/genli-ai/MicType) · 组织维护 · 中文 README
+⭐ 10 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/genli-ai/MicType) · 组织维护 · 中文 README
 
 **macOS 语音输入法：点按听写、按住下达 AI 指令**
 

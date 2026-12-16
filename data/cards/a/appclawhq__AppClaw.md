@@ -1,6 +1,6 @@
 # appclawhq/AppClaw
 
-⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/appclawhq/AppClaw) · [官网](https://appclaw.in/) · 组织维护
+⭐ 124 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/appclawhq/AppClaw) · [官网](https://appclaw.in/) · 组织维护
 
 **面向 Android/iOS 的自然语言移动自动化 Agent，LLM 驱动设备操作**
 

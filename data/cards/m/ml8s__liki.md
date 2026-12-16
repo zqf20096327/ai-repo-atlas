@@ -1,6 +1,6 @@
 # ml8s/liki
 
-⭐ 109 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ml8s/liki) · [官网](https://liki.hk) · 个人维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ml8s/liki) · [官网](https://liki.hk) · 个人维护 · 中文 README
 
 **面向 AI 助手的中文命理技能：八字紫微六爻等可溯源排盘**
 

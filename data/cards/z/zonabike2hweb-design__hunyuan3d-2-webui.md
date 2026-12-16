@@ -1,6 +1,6 @@
 # zonabike2hweb-design/hunyuan3d-2-webui
 
-⭐ 80 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/zonabike2hweb-design/hunyuan3d-2-webui) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/zonabike2hweb-design/hunyuan3d-2-webui) · 个人维护
 
 **浏览器界面的 Hunyuan3D 2 图生 3D 资产工具**
 

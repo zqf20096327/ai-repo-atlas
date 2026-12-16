@@ -1,6 +1,6 @@
 # DanBradbury/copilot-chat.vim
 
-⭐ 136 · Vim Script · MIT · 推送 2026-12-15 · [GitHub](https://github.com/DanBradbury/copilot-chat.vim) · 个人维护
+⭐ 136 · Vim9 Script · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DanBradbury/copilot-chat.vim) · 个人维护
 
 **在 Vim 内使用 GitHub Copilot Chat 的对话插件**
 

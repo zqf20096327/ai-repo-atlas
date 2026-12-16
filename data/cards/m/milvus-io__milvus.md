@@ -1,10 +1,10 @@
 # milvus-io/milvus
 
-⭐ 46,876 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/milvus-io/milvus) · [官网](https://milvus.io) · 组织维护
+⭐ 46,887 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/milvus-io/milvus) · [官网](https://milvus.io) · 组织维护
 
-**面向 AI 应用的分布式向量数据库：存储并检索大规模向量**
+**面向 AI 应用的分布式向量数据库，支持十亿级向量检索**
 
-以 Go 和 C++ 编写的云原生向量数据库，存储向量与标量数据并支持向量 ANN 检索、元数据过滤与混合搜索。支持分布式（K8s 部署、计算存储分离）、单机 Standalone 与 Python pip 安装的 Milvus Lite 三种形态。索引类型覆盖 HNSW、IVF、FLAT、SCANN、DiskANN 及 GPU 索引（如 NVIDIA CAGRA），并原生支持 BM25 全文检索与 SPLADE/BGE-M3 稀疏向量。提供用户认证、TLS、RBAC 等企业特性，Apache 2.0 许可，隶属 LF AI & Data 基金会。
+以 Go/C++ 编写的开源向量数据库，为文本、图像、多模态等非结构化数据的向量近邻检索提供存储与查询。提供 Standalone 单机、分布式与 Milvus Lite（pip 内嵌）三种部署形态；支持 HNSW、IVF、DiskANN 等多种索引、稀疏向量与 BM25 全文检索、混合搜索、元数据过滤、多租户隔离、RBAC/TLS 认证。通过 pymilvus SDK 接入，与 LangChain、LlamaIndex 等工具集成；由 LF AI & Data 基金会托管，Apache 2.0 许可，Zilliz 提供托管云服务。
 
 ## 筛选速览
 
@@ -26,24 +26,26 @@
 
 ## 能力要点
 
-- 支持 HNSW、IVF、DiskANN 等多种索引类型及 GPU 索引（CAGRA）
-- 分布式架构支持水平扩展，并提供 Standalone 与 Milvus Lite 部署形态
+- 支持分布式、K8s 原生部署与 Standalone/Milvus Lite 单机形态
+- 支持 HNSW/IVF/DiskANN/CAGRA GPU 索引与 CPU/GPU 硬件加速
 - 原生支持 BM25 全文检索与 SPLADE/BGE-M3 稀疏向量的混合搜索
 - 提供用户认证、TLS 加密与 RBAC 访问控制
 
 ## 适用场景
 
-- 为 RAG 应用搭建向量检索后端
-- 构建文本、图像语义搜索与推荐系统
-- 企业场景下多租户向量数据管理与权限控制
+- 为 RAG 应用搭建向量存储与语义检索后端
+- 构建文本/图像搜索与推荐系统
+- 十亿级向量规模下做高并发向量检索服务
+- 多租户场景下统一管理向量数据与访问权限
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: 🐦 Milvus is a high-performance vector database built for scale. It powers AI applications by efficiently organizing
+> L75: Milvus is designed to handle vector search at scale. It stores vectors, which are learned representations of unstru
 > L134:  Milvus integrates with a comprehensive suite of AI development tools, such as LangChain, LlamaIndex, OpenAI and H
 
 ## 星数曲线
@@ -60,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `b58d32ac9246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `49792b553423` · [字段定义](../../DATASET.md)*

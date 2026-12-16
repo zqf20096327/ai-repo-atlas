@@ -1,6 +1,6 @@
 # genkit-ai/skills
 
-⭐ 42 · Python · 推送 2026-12-10 · [GitHub](https://github.com/genkit-ai/skills) · 组织维护
+⭐ 42 · Python · 推送 2026-12-16 · [GitHub](https://github.com/genkit-ai/skills) · 组织维护
 
 **教 AI 编码 agent 用 Genkit 框架开发应用的技能包**
 

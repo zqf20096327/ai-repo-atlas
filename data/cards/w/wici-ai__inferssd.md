@@ -1,10 +1,10 @@
 # wici-ai/inferssd
 
-⭐ 1,179 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
+⭐ 1,181 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
 
-**从 SSD 流式加载超大 MoE 模型的本地推理引擎**
+**从 SSD 流式加载 MoE 专家，跑超内存/显存的大模型**
 
-基于 llama.cpp 构建的本地推理引擎，通过从 SSD 流式读取 MoE 专家权重，使超出内存或显存容量的 GGUF 模型得以运行；提供浏览器聊天界面与 OpenAI 兼容 API，端口 8080 无鉴权。macOS/Windows 提供预编译安装包，Linux 安装脚本从源码构建，需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 与 CUDA/ROCm SDK；NVIDIA GPU 下可用 Docker 镜像免构建。另提供基于该引擎的 WiCi Infer 桌面应用。
+基于 llama.cpp 构建的推理引擎，通过从 SSD 流式读取 MoE 专家权重，运行超出 RAM/VRAM 容量的大模型；读取标准 GGUF 文件，附带浏览器聊天界面与 OpenAI 兼容 API（默认 127.0.0.1:8080，无鉴权）。支持 macOS(Metal)、Windows(CUDA/Vulkan)、Linux(CUDA/ROCm/Vulkan)。安装方式：桌面应用 WiCi Infer（macOS/Windows 预编译包）；macOS/Linux 一键脚本；Windows 预编译包；Linux 从源码编译（约 2-12 分钟，需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2、CUDA toolkit 或 ROCm HIP SDK），或用 Docker 镜像。README 列出已测试的 GGUF 模型清单及 2026 年 10 月的基准快照。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 SSD 流式读取 MoE 专家权重，运行超出内存/显存的模型
-- 基于 llama.cpp 与标准 GGUF 文件
-- 提供浏览器聊天界面与 OpenAI 兼容 API（/v1）
-- 支持多种量化格式（Unsloth/ISTA-DASLab/mrfakename 等发布版）
+- 从 SSD 流式加载 MoE 专家，运行大于 RAM/VRAM 的模型
+- 读取标准 GGUF 文件，提供浏览器聊天与 OpenAI 兼容 API
+- 支持 Metal/CUDA/ROCm/Vulkan 多平台后端
+- 提供无终端的桌面应用 WiCi Infer
 
 ## 适用场景
 
-- 在没有大内存的工作站上本地运行 763B/816B 级 MoE 模型
-- 通过 OpenAI 兼容 API 给本地客户端接模型
-- 在 DGX Spark、MacBook 等统一内存设备上加载大 GGUF 文件
+- 在显存/内存有限的机器上本地运行数百 GB 的 MoE 模型
+- 通过 OpenAI 兼容 API 接入本地模型
+- 在 Mac 统一内存或 DGX Spark 上部署大 MoE 推理
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L17: **Run models larger than your RAM or VRAM.** InferSSD builds on llama.cpp to run large mixture-of-experts (MoE) mod
-> L126: **Desktop app.** WiCi Infer is a free app for macOS (Apple silicon) and Windows (x64), built on InferSSD. It sets 
-> L140: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt 
+> L142: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ef37ddc6c7f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f7dfe96865be` · [字段定义](../../DATASET.md)*

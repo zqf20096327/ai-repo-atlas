@@ -1,6 +1,6 @@
 # nuclia/nucliadb
 
-⭐ 724 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/nuclia/nucliadb) · [官网](https://docs.nuclia.dev/docs/management/nucliadb/intro) · 组织维护
+⭐ 724 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/nuclia/nucliadb) · [官网](https://docs.nuclia.dev/docs/management/nucliadb/intro) · 组织维护
 
 **面向 RAG 的 AI 搜索数据库：存储并检索非结构化数据**
 

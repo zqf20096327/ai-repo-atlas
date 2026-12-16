@@ -1,6 +1,6 @@
 # emreyilmaz46/clicky_windows
 
-⭐ 24 · C# · MIT · 推送 2026-04-10 · [GitHub](https://github.com/emreyilmaz46/clicky_windows) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-04-10 · [GitHub](https://github.com/emreyilmaz46/clicky_windows) · 个人维护
 
 **Windows 11 语音 AI 屏幕助手：说话提问，蓝点指向屏幕元素**
 

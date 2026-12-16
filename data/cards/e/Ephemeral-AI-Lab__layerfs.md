@@ -1,6 +1,6 @@
 # Ephemeral-AI-Lab/layerfs
 
-⭐ 3,270 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
+⭐ 3,282 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
 
 **为 agent 提供可写临时工作区与共享提交历史的文件系统**
 

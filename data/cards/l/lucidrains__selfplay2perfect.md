@@ -1,6 +1,6 @@
 # lucidrains/selfplay2perfect
 
-⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/lucidrains/selfplay2perfect) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucidrains/selfplay2perfect) · 个人维护
 
 **面向开发者的 Play2Perfect 强化学习预训练复现库（含自博弈）**
 

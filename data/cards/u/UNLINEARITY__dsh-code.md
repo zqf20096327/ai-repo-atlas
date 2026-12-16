@@ -1,6 +1,6 @@
 # UNLINEARITY/dsh-code
 
-⭐ 50 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/UNLINEARITY/dsh-code) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/UNLINEARITY/dsh-code) · 个人维护 · 中文 README
 
 **面向终端的 DeepSeek Harness 编码交互界面**
 

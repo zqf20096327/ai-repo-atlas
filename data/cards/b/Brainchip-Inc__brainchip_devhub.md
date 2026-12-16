@@ -1,6 +1,6 @@
 # Brainchip-Inc/brainchip_devhub
 
-⭐ 11 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Brainchip-Inc/brainchip_devhub) · [官网](https://brainchip.com) · 组织维护
+⭐ 11 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Brainchip-Inc/brainchip_devhub) · [官网](https://brainchip.com) · 组织维护
 
 **在 Akida 神经形态芯片上训练与部署模型的示例与教程库**
 

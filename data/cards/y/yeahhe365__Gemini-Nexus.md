@@ -2,9 +2,9 @@
 
 ⭐ 1,137 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yeahhe365/Gemini-Nexus) · 个人维护 · 中文 README
 
-**给浏览器接入多模型 AI 助手的 Chrome 扩展**
+**Chrome 侧栏 AI 助手扩展：网页问答、截图处理与浏览器控制**
 
-一款 Chrome 扩展，将 Gemini Web（逆向接口）、Gemini API、OpenAI 兼容 API 及 DeepSeek、OpenRouter、Anthropic、通义/DashScope、智谱等第三方 API 聚合为统一的浏览器 AI 层。提供侧边栏对话、划词工具栏、图像与截图输入（含 OCR 翻译）、基于 Chrome DevTools Protocol 的浏览器控制工具循环，以及通过 SSE/HTTP/WebSocket 接入外部 MCP 服务器。安装方式为下载 Release ZIP 加载解包目录，或从源码 npm 构建打包。README 明确披露 Gemini Web 逆向访问可能违反 Google 服务条款，需用户自担风险。
+以 Chrome 扩展形式在侧面板或独立标签页提供对话界面，用户可选择模型后对当前页面提问、引用选中文本、分析截图或附带文件。支持多条接入通道：Gemini Web（免 API key，经后台标签页读写网页）、Gemini API 及 OpenAI 兼容/官方、DeepSeek、OpenRouter、Qwen/DashScope、Anthropic、Zhipu 等接口。内置基于 Chrome DevTools Protocol 的浏览器控制工具循环（导航、点击、填表、脚本执行），并可经 SSE/HTTP/WebSocket 连接外部 MCP 服务器。README 提示经未公开接口调用 Gemini Web 可能违反 Google 服务条款，由用户自担风险。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 聚合 9 类提供商驱动，按提供商配置 Base URL、API Key 与模型 ID
-- 基于 Chrome DevTools Protocol 的浏览器控制工具（导航/交互/观察/脚本执行）
-- 支持外部 MCP 服务器接入（SSE、streamable HTTP、WebSocket）
-- 图像与截图输入，含 Canvas 裁剪 OCR 翻译与窗口捕获
+- 支持 Gemini Web 免 key 通道与 8 类 API 通道切换，含各自驱动适配
+- 基于 Chrome DevTools Protocol 的 agentic 浏览器控制（导航/交互/观察/脚本）
+- 通过 SSE、streamable HTTP、WebSocket 连接外部 MCP 工具服务器
+- 上下文摘要压缩与近期轮次裁剪以控制上下文长度
 
 ## 适用场景
 
-- 在浏览器侧边栏与多个模型对话并搜索网页资料
-- 让 AI 通过工具循环代为执行网页点击、填表等操作
-- 选中网页文本进行翻译、总结、语法修正
-- 截图或页面图片区域进行 OCR 识别与翻译
+- 在 Chrome 侧栏针对当前网页提问或引用选中文本
+- 截图翻译与图像分析
+- 让 AI 通过工具循环执行浏览器自动化任务
+- 接入自有 API key 在多家模型服务间切换
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` `OCR` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L23: **Gemini Nexus** gives your browser a native AI layer by combining Gemini Web, the Google Gemini API, OpenAI-compat
-> L39: - Switch among **Gemini Web**, **Gemini API**, **OpenAI Compatible API**, **OpenAI Official API**, **DeepSeek API**
-> L68: Built on `background/control/` and Chrome DevTools Protocol, Gemini Nexus lets AI perform agentic browser tasks thr
+> L15: Open Gemini Nexus in Chrome’s side panel or in a separate tab. Choose a model, then select text on a page, capture 
+> L37: - Switch among **Gemini Web**, **Gemini API**, **OpenAI Compatible API**, **OpenAI Official API**, **DeepSeek API**
+> L91: Built on `background/control/` and Chrome DevTools Protocol, Gemini Nexus lets AI perform agentic browser tasks thr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d35d22267fe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `61a6c604aa00` · [字段定义](../../DATASET.md)*

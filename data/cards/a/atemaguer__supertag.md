@@ -1,6 +1,6 @@
 # atemaguer/supertag
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/atemaguer/supertag) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/atemaguer/supertag) · 个人维护 · 中文 README
 
 **自托管基础设施：让 AI 代理持有持续职责并主动工作**
 

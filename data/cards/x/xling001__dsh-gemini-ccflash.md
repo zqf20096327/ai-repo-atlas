@@ -1,6 +1,6 @@
 # xling001/dsh-gemini-ccflash
 
-⭐ 3 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/xling001/dsh-gemini-ccflash) · 个人维护 · 中文 README
+⭐ 3 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xling001/dsh-gemini-ccflash) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供三套零代码智能体底板预设**
 

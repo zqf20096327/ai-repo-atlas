@@ -1,6 +1,6 @@
 # SamurAIGPT/open-ai-video-agent
 
-⭐ 12 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/SamurAIGPT/open-ai-video-agent) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/SamurAIGPT/open-ai-video-agent) · 组织维护
 
 **给 AI 助手加载的开源视频制作技能工作流集**
 

@@ -1,6 +1,6 @@
 # vladkondratyev/gebrpa
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vladkondratyev/gebrpa) · [官网](https://gebrpa.ru) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vladkondratyev/gebrpa) · [官网](https://gebrpa.ru) · 组织维护
 
 **开源 RPA 平台：按文字描述生成流程，含银行模板**
 

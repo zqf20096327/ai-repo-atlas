@@ -1,6 +1,6 @@
 # taoeffect/dez
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/taoeffect/dez) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/taoeffect/dez) · 个人维护
 
 **面向创作者的纯文本 AI 多媒体工作室：在可编辑文档中对话生成图文音视频**
 

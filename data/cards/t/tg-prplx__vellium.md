@@ -1,6 +1,6 @@
 # tg-prplx/vellium
 
-⭐ 155 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tg-prplx/vellium) · 个人维护 · 中文 README
+⭐ 155 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tg-prplx/vellium) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI 角色扮演、对话与长文写作工作台**
 

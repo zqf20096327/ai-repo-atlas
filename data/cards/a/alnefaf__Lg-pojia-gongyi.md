@@ -1,6 +1,6 @@
 # alnefaf/Lg-pojia-gongyi
 
-⭐ 7 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alnefaf/Lg-pojia-gongyi) · [官网](https://github.com/alnefaf/Lg-pojia) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI 客户端用户一键替换内置系统提示词的 Windows 工具**
 
@@ -11,7 +11,7 @@ Windows 单文件 GUI 工具，面向 DSH / Codex CLI / WorkBuddy 三个 AI 编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

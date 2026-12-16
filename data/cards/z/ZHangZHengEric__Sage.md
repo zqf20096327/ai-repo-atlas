@@ -1,10 +1,10 @@
 # ZHangZHengEric/Sage
 
-⭐ 1,217 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ZHangZHengEric/Sage) · [官网](https://zhangzhengeric.github.io/Sage/) · 个人维护 · 中文 README
+⭐ 1,217 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ZHangZHengEric/Sage) · [官网](https://zhangzhengeric.github.io/Sage/) · 组织维护 · 中文 README
 
-**RSI Agent Harness：运行、评估并迭代进化 agent**
+**供开发者运行、评估并迭代优化 agent 的 RSI harness**
 
-Sage 是一个 RSI（递归自我改进）Agent Harness，围绕目标或整理的使用历史运行 Runner 执行、独立 Evaluator 评分与 Tuner 优化，保留每个版本及其证据，由用户决定是否采纳。以 Desktop（Flutter 安装包）、Server（多用户 Web 与 Agent Studio）和 SAgents Python SDK 三种形态提供，支持 Skills、MCP 工具、有状态会话、多 agent 编排、沙箱与审批。Server 目前仅支持单 worker，本地执行不做容器隔离，RSI 只产出候选版本而不自动激活。
+Sage 是一个面向 agent 的 RSI（递归自我改进）工具框架：以目标或整理后的使用历史为输入，经 Runner 执行、独立 Evaluator 评分、Tuner 优化与版本选择，保留每个候选版本及其证据，是否采用由用户决定。提供 Desktop（Flutter，含安装包）、Server（多用户 Web 与 Agent Studio）和 Python SDK 三种宿主形态，支持 Skills、MCP、有状态会话、沙箱与审批、多 agent 工作流。README 标注若干边界：Server 仅支持单 worker，本地执行非容器隔离，RSI 只产出候选而不自动激活。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Sage 是一个 RSI（递归自我改进）Agent Harness，围绕目标或整理�
 
 ## 能力要点
 
-- RSI 循环：Runner 执行、独立 Evaluator 评分、Tuner 优化与版本选择
-- Desktop/Server/Python SDK 三种宿主形态
-- 支持 Skills、MCP 服务与 host 管理的授权
-- 原生交互 UI：流式 Glass 界面、图表与可编辑 PPTX 导出
+- RSI 循环：执行、独立评估、优化与版本选择，保留候选与证据
+- 三种宿主：Desktop 桌面端、Server/Agent Studio、Python SDK 嵌入
+- 支持 Skills、MCP 服务、工具策略与沙箱、会话持久化与暂停恢复
+- 附带 τ²-bench retail 实验快照（基线 75.000% → 83.125% 通过率）
 
 ## 适用场景
 
-- 用任务反馈迭代优化 agent 包并保留版本证据
-- 通过 Python SDK 在自有应用中嵌入有状态 agent 运行时
-- 搭建多用户 Web 端访问与 Agent Studio 管理 agent 包
+- 用任务反馈迭代优化自己的 agent 配置与技能
+- 通过 Desktop 或 Server 托管多 agent 会话与工具授权
+- 在 Python 应用中嵌入 agent 运行时并编排多 agent 工作流
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: **Sage is an RSI Agent Harness** for improving agents through task feedback. RSI (Recursive Self-Improvement) start
 > L15:  Run · Evaluate · Evolve; Models and Context, Skills and MCP, Stateful Execution, Multi-agent, Sandbox and Approval
-> L43: |🧠 **SAgents** — Build and optimize agents through Python|Runtime quick start|
+> L122: |🖥️ **Multiple hosts**|Use Desktop, Server/Studio, or embed SAgents in your Python application.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4d670bfb09f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d4ca151a067` · [字段定义](../../DATASET.md)*

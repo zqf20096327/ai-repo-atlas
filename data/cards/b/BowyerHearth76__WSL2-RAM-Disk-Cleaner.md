@@ -1,6 +1,6 @@
 # BowyerHearth76/WSL2-RAM-Disk-Cleaner
 
-⭐ 60 · 推送 2026-12-11 · [GitHub](https://github.com/BowyerHearth76/WSL2-RAM-Disk-Cleaner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Windows 开发者压缩 WSL2 虚拟磁盘并释放占用内存**
 

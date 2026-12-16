@@ -1,6 +1,6 @@
 # ollama/ollama
 
-⭐ 190,223 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ollama/ollama) · [官网](https://ollama.com) · 组织维护
+⭐ 190,336 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ollama/ollama) · [官网](https://ollama.com) · 组织维护
 
 **本地/云端运行开源大模型的推理工具，提供 CLI 与 REST API**
 

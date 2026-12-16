@@ -1,6 +1,6 @@
 # swarm-ai-research/swarm
 
-⭐ 54 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/swarm-ai-research/swarm) · [官网](https://www.swarm-ai.org/) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/swarm-ai-research/swarm) · [官网](https://www.swarm-ai.org/) · 组织维护
 
 **多智能体系统涌现风险评测框架：测量交互层面的安全性**
 

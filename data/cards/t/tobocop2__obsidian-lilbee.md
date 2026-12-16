@@ -1,6 +1,6 @@
 # tobocop2/obsidian-lilbee
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
 
 **把 Obsidian 仓库变成可对话的本地 RAG 搜索引擎的插件**
 

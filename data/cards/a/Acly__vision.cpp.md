@@ -1,6 +1,6 @@
 # Acly/vision.cpp
 
-⭐ 64 · C++ · MIT · 推送 2026-04-02 · [GitHub](https://github.com/Acly/vision.cpp) · 个人维护
+⭐ 65 · C++ · MIT · 推送 2026-04-02 · [GitHub](https://github.com/Acly/vision.cpp) · 个人维护
 
 **C++ 计算机视觉推理库：消费级 CPU/GPU 上运行分割、深度估计等模型**
 

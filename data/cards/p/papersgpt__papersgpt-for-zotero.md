@@ -2,9 +2,9 @@
 
 ⭐ 2,735 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com) · 组织维护
 
-**面向科研人员的 Zotero AI 插件：PDF 对话与深度文献调研**
+**Zotero 的 AI 研究插件：PDF 对话、全文库检索与深度研究**
 
-Zotero 的 AI 插件，提供单篇/多篇 PDF 对话、全库检索问答、Deep Research 文献调研报告（带可点击跳转的引文）、Literature Radar 新论文追踪与 AutoPilot 批量阅读写入笔记。解析、索引与检索在本地运行；模型可选 30+ 云端 LLM、内置可离线运行的本地模型、自定义 OpenAI 兼容端点或 Ollama。以 .xpi 安装包形式分发，兼容 Zotero 7-10 与 macOS/Windows/Linux，AGPL-3.0 许可。
+以 .xpi 形式安装进 Zotero 的插件，在阅读界面右侧栏提供单篇 PDF 对话、页级 OCR 与选中文本解读；可对整个文献库提问、多 PDF 对比、跨文献执行 Deep Research 生成带引用的报告，AutoPilot 批量阅读集合并写入 Zotero Notes。解析、索引与库内检索在本地运行；模型可选 30+ 云端 LLM、内置本地模型、Ollama 或自定义 OpenAI 兼容端点。需要 Zotero 7+，手机远程需桌面保持运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Zotero 的 AI 插件，提供单篇/多篇 PDF 对话、全库检索问答、Dee
 
 ## 能力要点
 
-- Deep Research 生成带可点击引文的调研报告
-- 支持 30+ 云端模型、内置离线本地模型与 Ollama 接入
+- 右侧栏 PDF 对话与页级 OCR 阅读
+- Deep Research 生成带可点击跳转引用的报告
+- 本地解析/索引/检索，支持内置本地模型完全离线运行
 - 内置 Zotero MCP Server，可对接 Claude Desktop/Cursor 等 MCP 客户端
-- 手机远程向桌面 Zotero 中的 PapersGPT 下发任务
 
 ## 适用场景
 
-- 与单篇或多篇 PDF 对话并对比多篇论文的方法与结论
-- 对自己整个 Zotero 文献库提问检索证据
-- 自动追踪 arXiv/PubMed 等来源的新论文
-- 夜间批量读取整个文献集并生成结构化笔记
+- 在 Zotero 阅读时对单篇论文或选中段落提问
+- 跨整个文献库做综述性问题并核对引用出处
+- 夜间批处理文献集合并自动生成结构化笔记
+- 订阅主题跟踪 arXiv/PubMed 等来源的新论文
 
 ## 场景标签
 
-`知识库管理` `科研工具` · 领域:知识与检索
+`科研工具` `文档问答` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: **PapersGPT** is a Zotero AI plugin for researchers. In one AI agent, chat with a PDF or your entire Zotero library,
-> L23: |**What it is**|Zotero AI plugin for Deep Research, PDF chat, whole-library questions and new-paper tracking|
-> L45: ### 2. Whole-Library Search — ask across every paper in your Zotero library
+> L41: |**What it is**|Zotero AI plugin for AI-assisted PDF reading, Deep Research, whole-library questions and new-paper 
+> L46: |**LLM support**|30+ cloud models (GPT-6.1, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepS
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2b3348e62fa0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `aada51431943` · [字段定义](../../DATASET.md)*

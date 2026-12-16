@@ -1,6 +1,6 @@
 # vegidio/open-photo-ai
 
-⭐ 319 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/vegidio/open-photo-ai) · 个人维护
+⭐ 320 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/vegidio/open-photo-ai) · 个人维护
 
 **面向摄影爱好者的开源 AI 照片增强编辑器（GUI+CLI）**
 

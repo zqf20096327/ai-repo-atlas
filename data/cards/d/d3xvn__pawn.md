@@ -1,6 +1,6 @@
 # d3xvn/pawn
 
-⭐ 380 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/d3xvn/pawn) · [官网](https://d3xvn.com/pawn) · 个人维护
+⭐ 383 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/d3xvn/pawn) · [官网](https://d3xvn.com/pawn) · 个人维护
 
 **0.94M 参数无搜索国际象棋 transformer，直接前向推理走子**
 

@@ -1,6 +1,6 @@
 # mihaellenic/opencode-modeltier
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mihaellenic/opencode-modeltier) · [官网](https://www.npmjs.com/package/opencode-modeltier) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mihaellenic/opencode-modeltier) · [官网](https://www.npmjs.com/package/opencode-modeltier) · 个人维护
 
 **OpenCode V2 插件：按层组管理模型池并统一路由**
 

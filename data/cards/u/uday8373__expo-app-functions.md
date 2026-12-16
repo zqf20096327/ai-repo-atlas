@@ -1,6 +1,6 @@
 # uday8373/expo-app-functions
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/uday8373/expo-app-functions) · [官网](https://www.npmjs.com/package/expo-app-functions) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/uday8373/expo-app-functions) · [官网](https://www.npmjs.com/package/expo-app-functions) · 个人维护
 
 **让 Expo/React Native 应用向 Gemini 等 Android AI agent 暴露类型化操作**
 

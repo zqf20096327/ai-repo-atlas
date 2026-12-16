@@ -1,10 +1,10 @@
 # study8677/repobrain
 
-⭐ 1,365 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
+⭐ 1,365 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
 
-**为 AI 编码 agent 提供本地代码库知识与溯源问答**
+**为 AI 编码 agent 提供跨 IDE 的本地代码知识库与溯源问答**
 
-跨 IDE 的仓库知识引擎：rb-refresh 部署多 agent 集群为每个模块生成知识文档，存于项目内 .repobrain/ 目录；rb-ask 将问题路由到对应模块 agent，回答附文件路径与行号。rb-context 支持一次查询跨多个 Git 仓库追踪 HTTP、RPC 与事件依赖，查询本身不调用模型。以 Claude Code、Codex CLI 原生插件及 MCP/CLI 方式接入 Cursor、Windsurf 等环境；要求 Python 3.10+ 与 Git，首次构建大仓库需较长时间并消耗所配置模型的调用。
+在 Git 仓库本地构建 `.repobrain/` 知识层：`rb-refresh` 按模块部署多 agent 集群生成知识文档，`rb-ask` 将问题路由到对应模块 agent，回答附带源文件路径与行号。`rb-context` 可在多仓库间检索 HTTP、RPC 与事件依赖，且查询不调用模型。通过斜命令接入 Claude Code 与 Codex CLI，其他 IDE 经共享上下文文件、CLI 或 MCP 使用；支持无 API key 的 headless CLI 后端或 OpenAI 兼容 API。需 Python 3.10+ 与含提交的 Git 仓库。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 集群按模块生成知识文档，存于项目内 .repobrain/ 目录
-- rb-ask 路由问题并给出带文件路径与行号的源码依据
-- rb-context 一次查询跨仓库追踪 HTTP/RPC/事件依赖，无需调用模型
-- 同一知识层被 Claude Code、Codex CLI、Cursor、Windsurf 等共享读取
+- `.repobrain/` 单一知识层被多个 IDE 与 agent 共享读取
+- rb-ask 回答附源文件路径与行号，rb-context 依赖检索无需调用模型
+- 经斜命令原生支持 Claude Code 与 Codex CLI，并提供可选 rb-mcp
+- 更新分阶段生效，失败时保留上一可用知识版本
 
 ## 适用场景
 
-- 快速理解不熟悉的仓库并追问实现细节
-- 让编码 agent 获得带出处的代码上下文而非全文 grep
-- 跨仓库追踪 API 调用链与事件消费者
-- 多人多 IDE 共享同一份项目知识库
+- 让编码 agent 回答代码库问题时给出可溯源的文件与行号
+- 在多个 IDE 间共享同一份代码知识上下文
+- 一次查询追踪 HTTP、RPC 与事件在多个仓库中的依赖链
+- 新人接手陌生代码库时快速了解架构与调用关系
 
 ## 场景标签
 
-`多智能体` `RAG` · 领域:Agent 开发
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L28: **Cross-IDE repository knowledge engine for grounded codebase Q&A.** Same `.repobrain/` knowledge layer reads in ev
-> L126: |Native plugins|Claude Code, Codex CLI|Setup, refresh, and ask via slash commands.|
-> L130: Platform-specific commands, JSON output, and MCP registration are documented in
+> L26: **Cross-IDE repository knowledge engine for grounded codebase Q&A.** Same `.repobrain/` knowledge layer reads in ev
+> L30: `rb-refresh` deploys a multi-agent cluster that autonomously reads your code — each module gets its own Agent that 
+> L50: Architecture is **files + a live Q&A engine**, not plugins. Portable across any IDE, any LLM, zero vendor lock-in.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c5d78fcdaff1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `73cbba01fb9f` · [字段定义](../../DATASET.md)*

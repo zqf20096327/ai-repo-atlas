@@ -1,6 +1,6 @@
 # laolaoshiren/ai-hot
 
-⭐ 93 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/laolaoshiren/ai-hot) · [官网](https://aihot.bt199.com) · 组织维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/laolaoshiren/ai-hot) · [官网](https://aihot.bt199.com) · 组织维护 · 中文 README
 
 **中文 AI 工具/模型/Agent/新闻导航与热榜聚合站**
 

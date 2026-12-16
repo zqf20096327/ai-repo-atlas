@@ -1,6 +1,6 @@
 # arabold/docs-mcp-server
 
-⭐ 1,968 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/arabold/docs-mcp-server) · [官网](https://grounded.tools) · 个人维护
+⭐ 1,970 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/arabold/docs-mcp-server) · [官网](https://grounded.tools) · 个人维护
 
 **为 AI 编码助手提供版本匹配的文档检索 MCP 服务器**
 

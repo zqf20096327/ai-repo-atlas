@@ -1,6 +1,6 @@
 # npapatheodorou/personal-trainer-skill
 
-⭐ 31 · 推送 2026-06-22 · [GitHub](https://github.com/npapatheodorou/personal-trainer-skill) · 个人维护
+⭐ 32 · 推送 2026-06-22 · [GitHub](https://github.com/npapatheodorou/personal-trainer-skill) · 个人维护
 
 **把任意文件型 AI agent 变成健身教练兼营养师的技能包**
 

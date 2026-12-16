@@ -1,6 +1,6 @@
 # asimhafeezz/notebooklm-connector
 
-⭐ 11 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/asimhafeezz/notebooklm-connector) · [官网](https://notebooklmconnector.vercel.app) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/asimhafeezz/notebooklm-connector) · [官网](https://notebooklmconnector.vercel.app) · 个人维护
 
 **让任意 MCP 客户端接入 Google NotebookLM 笔记本问答的服务器**
 

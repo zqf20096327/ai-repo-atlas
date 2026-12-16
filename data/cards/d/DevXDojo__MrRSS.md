@@ -1,6 +1,6 @@
 # DevXDojo/MrRSS
 
-⭐ 2,700 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/DevXDojo/MrRSS) · [官网](https://mrrss.ch3nyang.top/) · 组织维护 · 中文 README
+⭐ 2,702 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/DevXDojo/MrRSS) · [官网](https://mrrss.ch3nyang.top/) · 组织维护 · 中文 README
 
 **跨平台桌面 AI RSS 阅读器：自动翻译、摘要与推荐**
 

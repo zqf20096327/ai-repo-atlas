@@ -1,6 +1,6 @@
 # NatLibFi/omikuji
 
-⭐ 93 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/NatLibFi/omikuji) · [官网](https://crates.io/crates/omikuji) · 组织维护
+⭐ 94 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/NatLibFi/omikuji) · [官网](https://crates.io/crates/omikuji) · 组织维护
 
 **极端多标签分类算法库：Rust 实现分区标签树及变体**
 

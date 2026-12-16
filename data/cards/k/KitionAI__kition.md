@@ -1,6 +1,6 @@
 # KitionAI/kition
 
-⭐ 828 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/KitionAI/kition) · [官网](https://kition.ai) · 组织维护
+⭐ 883 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/KitionAI/kition) · [官网](https://kition.ai) · 组织维护
 
 **内含 AI agent 的开源桌面套件，16 种专业编辑器共编辑同一批文件**
 

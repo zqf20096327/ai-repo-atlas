@@ -1,10 +1,10 @@
 # zereight/gitlab-mcp
 
-⭐ 2,157 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
+⭐ 2,160 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
 
-**为 AI agent 提供 GitLab 操作工具的 MCP 服务器（291 个工具）**
+**给 AI 客户端提供 GitLab 操作工具的 MCP 服务器**
 
-基于 Node.js 的 GitLab MCP 服务器，通过 GitLab REST/GraphQL API 提供项目、合并请求、issue、流水线、wiki、发布等 291 个工具，供 Claude Code、Cursor、Copilot 等 MCP 客户端调用。默认仅启用约 40 个 core 工具以控制发送给模型的 schema token 开销，可通过 discover_tools 按需激活类别。支持 PAT、本地 OAuth2、MCP OAuth 代理与远程授权四种认证，提供 stdio、SSE、Streamable HTTP 三种传输，也可不用 MCP 直接以 CLI 方式运行。
+将 GitLab 的项目、合并请求、issue、流水线、wiki、发布等能力封装为 MCP 工具（默认 40 个，共 293 个），供 Claude Code、Cursor、VS Code 等 MCP 客户端调用；支持 stdio/SSE/Streamable HTTP 三种传输、PAT/OAuth 等四种认证、JMESPath 结果压缩与按需 discover_tools 激活工具集以控制 token 预算。另提供无需 MCP 注册的 Skill + CLI 使用路径。需要 Node.js >=20。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 291 个工具（默认 40 个 core 工具，按需激活），覆盖项目/MR/issue/流水线/wiki 等
-- 四种认证方式：PAT、本地 OAuth2、MCP OAuth 代理、远程授权
-- stdio/SSE/Streamable HTTP 三种传输与自托管 GitLab 支持
-- JMESPath 结果过滤与 CLI 全量输出的双路径设计
+- 293 个工具覆盖 projects、MR、issues、pipelines、wiki 等 GitLab 资源
+- 默认仅加载 40 个核心工具，通过 discover_tools 按会话按需激活
+- 支持 stdio、SSE、Streamable HTTP 传输与 PAT/本地 OAuth/MCP OAuth/远程授权
+- 提供独立于 MCP 的 Skill + CLI 使用路径
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 中用自然语言审查合并请求的变更文件与 diff
-- 通过 agent 查询和分页读取流水线作业日志
-- 团队托管部署时让每个用户使用自己的 GitLab token 访问共享 MCP 服务
+- 让 Claude Code / Cursor 直接查询和管理 GitLab 上的 MR 与流水线日志
+- 团队通过远程 HTTP 部署共享的 MCP 服务并按用户授权
+- 在终端用 CLI 获取完整 diff 与 job 日志而不走 MCP
 
 ## 场景标签
 
-`代码审查` `工作流自动化` · 领域:效率与自动化
+ · 领域:开发者工具/DevOps 集成
 
 ## 证据(README 行号)
 
 > L139: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
 > L141: Supports PAT, OAuth, read-only mode, dynamic API URLs, and remote authorization for VS Code, Claude, Cursor, Copil
-> L20: **Default: 40 tools** (38 `core` + `discover_tools` + `help`). 291 tools exist in total (288 in toolsets + `execute
+> L22: > **Token budget:** MCP clients send the whole `tools/list` to the model at session start. Keep the default (~40 to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `9130f5a3554c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `cec3874a7ed0` · [字段定义](../../DATASET.md)*

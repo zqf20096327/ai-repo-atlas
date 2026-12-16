@@ -1,6 +1,6 @@
 # aa0101181514/tw-legal-rag
 
-⭐ 392 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
+⭐ 393 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
 
 **台湾法律检索 MCP 服务器与 CLI：为 AI 工具提供裁判书与法条检索**
 

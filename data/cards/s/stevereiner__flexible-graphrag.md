@@ -1,6 +1,6 @@
 # stevereiner/flexible-graphrag
 
-⭐ 207 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/stevereiner/flexible-graphrag) · [官网](https://stevereiner.github.io/flexible-graphrag/) · 个人维护
+⭐ 207 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/stevereiner/flexible-graphrag) · [官网](https://stevereiner.github.io/flexible-graphrag/) · 个人维护
 
 **开源 GraphRAG/RAG 平台：文档接入知识图谱并支持混合检索与 AI 问答**
 

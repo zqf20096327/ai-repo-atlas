@@ -1,6 +1,6 @@
 # AI-Prompt-Development/ai-code-review-prompts
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/ai-code-review-prompts) · [官网](https://AI-Prompt-Development.github.io/ai-code-review-prompts) · 组织维护 · 中文 README
+⭐ 22 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/ai-code-review-prompts) · [官网](https://AI-Prompt-Development.github.io/ai-code-review-prompts) · 组织维护 · 中文 README
 
 **面向开发者的代码审查/调试/重构/安全分析提示词模板集**
 

@@ -1,6 +1,6 @@
 # ui-insight/vandalizer
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ui-insight/vandalizer) · 组织维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ui-insight/vandalizer) · 组织维护
 
 **高校科研管理文档的 AI 审查与结构化数据提取平台**
 

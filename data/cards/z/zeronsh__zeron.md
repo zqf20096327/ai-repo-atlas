@@ -1,10 +1,10 @@
 # zeronsh/zeron
 
-⭐ 3,952 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zeronsh/zeron) · [官网](https://zeron.sh) · 个人维护 · 中文 README
+⭐ 3,958 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zeronsh/zeron) · [官网](https://zeron.sh) · 个人维护 · 中文 README
 
-**本地控制面板：统一管理多个编码代理的会话**
+**本地控制面板：统一管理多个编程 agent 会话**
 
-面向开发者的编码代理控制面板，默认在本地运行，可从单一桌面应用控制 Claude Code、Codex、Cursor、Devin 等 11 种编码代理。桌面版基于原生 Rust 与支持热重载 Luau UI 的 zgx 构建，支持插件、模板与主题，可自更新；提供面向无显示服务器（如 VPS）的 Linux CLI，以后台服务形式常驻引擎，支持开机存活；可选多设备同步，登录后可在另一设备接续或驱动代理，本地会话默认不上传。
+为 Claude Code、Codex、Cursor、Devin 等编程 agent 提供本地控制平面：桌面端（Rust 原生、Luau UI 插件机制）与 CLI（Linux 无头模式，后台服务存活重启）两种形态，支持在本地启动、跟随与驱动 agent 会话；默认无账户、无网络连接，会话保留在设备上；可选登录后实现多设备同步，同步设备间可互读写工作区文件。提供 macOS/Windows 安装包与 Linux 安装脚本。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 桌面应用统一控制 11 种编码代理，默认本地运行、无需账号
-- Linux 无头 CLI 安装为后台服务，支持开机后继续运行代理
-- 可选多设备同步，跨设备读取/写入工作区文件
-- 基于 zgx 的插件、模板与主题机制，支持自更新
+- 桌面应用与 Linux 无头 CLI 两种运行形态
+- 本地优先：无需账户与网络，会话留在设备上
+- 可选多设备同步，跨设备接续 agent 会话
+- 支持 zgx 原生 Rust + Luau UI 的插件、模板与主题
 
 ## 适用场景
 
-- 在同一界面里切换和驱动多个编码代理会话
-- 在 VPS 上挂机运行代理，合上笔记本后任务继续
-- 在多台设备间接续查看或操控同一个代理任务
+- 在一处界面管理多个编程 agent 的会话
+- 在 VPS 上让 agent 关机后持续运行
+- 多台设备间接续同一 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 编程基础设施
 
 ## 证据(README 行号)
 
-> L3: Control your coding agents (Claude Code, Codex, Cursor, OpenCode, Devin, Grok, Hermes, Pi, Antigravity, Muse Code, f
+> L3: Control your coding agents (Claude Code, Codex, Cursor, OpenCode, Devin, Grok, Hermes, Pi, Oh My Pi, Antigravity, Mu
 > L17: No account or network connection is needed; sessions stay on your device. The desktop app is built on zgx (native R
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `8d3b719ee22d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `81fffbf43e3c` · [字段定义](../../DATASET.md)*

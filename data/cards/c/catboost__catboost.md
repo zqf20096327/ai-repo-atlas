@@ -1,6 +1,6 @@
 # catboost/catboost
 
-⭐ 9,247 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/catboost/catboost) · [官网](https://catboost.ai) · 组织维护
+⭐ 9,249 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/catboost/catboost) · [官网](https://catboost.ai) · 组织维护
 
 **梯度提升决策树机器学习库，用于分类/回归/排序**
 

@@ -1,6 +1,6 @@
 # besoeasy/yantr
 
-⭐ 224 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/besoeasy/yantr) · [官网](https://yantr.org) · 个人维护
+⭐ 224 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/besoeasy/yantr) · [官网](https://yantr.org) · 个人维护
 
 **给 homelab 用户的 Linux 自托管应用目录与一键部署工具**
 

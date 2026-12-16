@@ -1,6 +1,6 @@
 # boquila/boquilahub
 
-⭐ 233 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/boquila/boquilahub) · [官网](https://boquila.org/hub) · 个人维护
+⭐ 232 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/boquila/boquilahub) · [官网](https://boquila.org/hub) · 个人维护
 
 **跨平台运行自然保护监测 AI 模型的 GUI/TUI/CLI 应用**
 

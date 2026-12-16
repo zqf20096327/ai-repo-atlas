@@ -1,6 +1,6 @@
 # agentclientprotocol/registry
 
-⭐ 500 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentclientprotocol/registry) · [官网](https://agentclientprotocol.com/registry) · 组织维护
+⭐ 500 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/agentclientprotocol/registry) · [官网](https://agentclientprotocol.com/registry) · 组织维护
 
 **实现 ACP 协议的 agent 注册表，供客户端发现可用 agent**
 

@@ -1,6 +1,6 @@
 # openbin-ai/binny
 
-⭐ 265 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/openbin-ai/binny) · [官网](https://openbin.ai/#binny) · 组织维护
+⭐ 266 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/openbin-ai/binny) · [官网](https://openbin.ai/#binny) · 组织维护
 
 **逆向工程开源 agent harness：接任意模型分析二进制并出报告**
 

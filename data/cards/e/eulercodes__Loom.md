@@ -1,6 +1,6 @@
 # eulercodes/Loom
 
-⭐ 4 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/eulercodes/Loom) · [官网](https://eulercodes.github.io/Loom/) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/eulercodes/Loom) · [官网](https://eulercodes.github.io/Loom/) · 个人维护
 
 **可视化搭建并运行 ML 管线的桌面应用，附带 LLM 检查**
 

@@ -1,6 +1,6 @@
 # Sagargupta16/awesome-mcp-servers
 
-⭐ 549 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
+⭐ 578 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
 **经核验收录的 MCP 服务器、工具与资源清单**
 

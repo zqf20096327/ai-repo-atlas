@@ -1,10 +1,10 @@
 # anywhere-labs/Agents-Anywhere
 
-⭐ 4,082 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anywhere-labs/Agents-Anywhere) · [官网](https://agents-anywhere.com) · 组织维护 · 中文 README
+⭐ 4,101 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anywhere-labs/Agents-Anywhere) · [官网](https://agents-anywhere.com) · 组织维护 · 中文 README
 
-**在手机/桌面/Web 远程管理运行于工作设备的 AI Agent**
+**跨设备统一管理编码 Agent 的工作台客户端**
 
-跨设备的开源 Agent 工作台：在工作设备上通过 Connector 与 Runtime 运行 Codex、Claude Code、DeepSeek Harness 等编码 Agent，用户从桌面客户端、iOS/Android/Web 查看会话时间线、审批工具调用、回复输入请求、管理文件与远程终端。支持 Cloud 或自托管（Docker Compose 含 PostgreSQL/Redis/Server）。限制：Agent 在工作设备执行，远程使用需设备保持开机联网，各 Runtime 能力有差异。
+提供桌面、移动端、Web 与 CLI 多形态客户端，接入 Claude Code、Codex 等 19 款编码 Agent，基于自研 AAP 协议并内置 ACP v1/v2 桥接，外部遵循协议的 Agent 可直接接入。功能覆盖会话时间线、高风险命令审批、计划审阅、文件与终端跨设备浏览、Orches 多 Agent 编排。Agent 任务在用户自己的工作设备上本地执行；支持官方云、自托管 Docker 与局域网直连三种通道，提供标准加密、端到端加密与本地直连等隐私级别。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多端客户端（macOS/Windows/iOS/Android/Web/Connector CLI）访问同一服务与账号
-- 会话时间线、工具审批、远程 shell 与交互式终端管理
-- 支持 Cloud 与 Docker 自托管部署，Server 架构含 PostgreSQL 与 Redis
-- Agent 在工作设备本地执行，手机只做控制端
+- 内置接入 19 款编码 Agent，兼容 ACP v1/v2 与自研 AAP 协议
+- iOS/Android/Web/桌面多端管理，支持高风险审批推送与灵动岛进度
+- Orches CLI 支持 @ 跨设备跨对话引用与多 Agent 接力
+- 本地执行 + 可选端到端加密与局域网离线直连
 
 ## 适用场景
 
-- 在手机上查看并回复工作电脑上编码 Agent 的审批请求
-- 团队自托管服务统一管理多台设备的 Agent 会话
-- 在无图形界面的服务器上通过 Connector CLI 接入 Agent
+- 离开工位后在手机上审批编码 Agent 的高风险命令
+- 在多台设备间接力管理同一批编码 Agent 会话
+- 让两台机器上的 Agent 通过 @ 引用互相协作跑构建测试
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/Agent 基础设施
 
 ## 证据(README 行号)
 
-> L16: **Agents Anywhere** 是跨设备的开源 Agent 工作台。连接运行 **Codex、Claude Code 或 DeepSeek Harness** 的工作设备，在桌面、手机和 Web 查看会话、回复请求、管理文
-> L68: Runtime 是工作设备上运行和连接 Agent 的组件。模型账号和调用费用遵循所使用 Agent 的规则。各 Runtime 的能力存在差异，具体操作以客户端显示为准。DSH 接入说明 →
-> L89: Agent 使用 Connector 所在机器的工作区与权限。可以连接 Cloud，也可以在自己的服务器上部署 Agents Anywhere 服务。
+> L3:  连接工作设备，在桌面、手机、平板和 Web 管理你的所有 AI Agent。
+> L23:  Agents Anywhere 内置兼容的 19 款主流编码 Agent 图标阵列（Claude Code、Codex、Antigravity、DeepSeek Harness、Pi、WorkBuddy、Oh My Pi、Ope
+> L25: Agents Anywhere 基于我们开源的 **AAP（Anywhere Agent Protocol）**——面向跨设备、多客户端工作台设计的统一协议，覆盖会话历史、实时流式时间线、高风险审批、计划审阅、子代理与能力协商，并
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `11ddaad1a52a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6fa0e6944913` · [字段定义](../../DATASET.md)*

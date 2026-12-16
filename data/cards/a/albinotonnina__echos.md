@@ -1,6 +1,6 @@
 # albinotonnina/echos
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/albinotonnina/echos) · [官网](https://www.echos.sh) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/albinotonnina/echos) · [官网](https://www.echos.sh) · 个人维护
 
 **自托管的个人 AI 知识系统：对话式捕获、搜索与写作**
 

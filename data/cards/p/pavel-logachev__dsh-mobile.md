@@ -1,6 +1,6 @@
 # pavel-logachev/dsh-mobile
 
-⭐ 24 · Kotlin · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
+⭐ 25 · Kotlin · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
 
 **安卓手机远程操控电脑上 DeepSeek Harness agent 的客户端**
 

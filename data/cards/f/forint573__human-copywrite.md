@@ -1,6 +1,6 @@
 # forint573/human-copywrite
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/forint573/human-copywrite) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/forint573/human-copywrite) · 个人维护
 
 **Claude 技能：去除 AI 痕迹的营销与长文案改写器**
 

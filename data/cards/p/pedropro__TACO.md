@@ -1,6 +1,6 @@
 # pedropro/TACO
 
-⭐ 784 · Jupyter Notebook · MIT · 推送 2026-10-20 · [GitHub](https://github.com/pedropro/TACO) · [官网](http://tacodataset.org) · 组织维护
+⭐ 785 · Jupyter Notebook · MIT · 推送 2026-10-20 · [GitHub](https://github.com/pedropro/TACO) · [官网](http://tacodataset.org) · 组织维护
 
 **野外垃圾图像数据集与工具包：训练评估垃圾检测算法**
 

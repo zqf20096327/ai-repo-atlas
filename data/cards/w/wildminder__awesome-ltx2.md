@@ -1,6 +1,6 @@
 # wildminder/awesome-ltx2
 
-⭐ 606 · 推送 2026-12-14 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
+⭐ 608 · 推送 2026-12-14 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
 
 **LTX-2 视频生成模型、编码器、工作流与 LoRA 的策展清单**
 

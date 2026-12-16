@@ -1,6 +1,6 @@
 # leonryuu29/cloud-server
 
-⭐ 3 · Python · 推送 2026-11-22 · [GitHub](https://github.com/leonryuu29/cloud-server) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-15 · [GitHub](https://github.com/leonryuu29/cloud-server) · 个人维护 · 中文 README
 
 **在 2核2G 云服务器上自建省 token、能自愈的 QQ AI 助手**
 

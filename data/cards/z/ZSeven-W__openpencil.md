@@ -1,6 +1,6 @@
 # ZSeven-W/openpencil
 
-⭐ 7,612 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ZSeven-W/openpencil) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
+⭐ 7,619 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ZSeven-W/openpencil) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
 
 **给设计师/开发者的 AI 生成式矢量设计工具：提示词直接生成画布 UI**
 

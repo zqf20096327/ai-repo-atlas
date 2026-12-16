@@ -1,6 +1,6 @@
 # amurgola/LumaBrowser
 
-⭐ 158 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/amurgola/LumaBrowser) · [官网](https://lumabyte.com) · 组织维护
+⭐ 158 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/amurgola/LumaBrowser) · [官网](https://lumabyte.com) · 组织维护
 
 **本地 AI 桌面应用：内置模型运行时的 Chromium 浏览器**
 

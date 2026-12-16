@@ -1,6 +1,6 @@
 # scope-recall/scope-recall-hermes
 
-⭐ 543 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 组织维护
+⭐ 542 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 组织维护
 
 **为 AI 编码助手提供本地长期记忆的 SQLite 存储与召回工具**
 

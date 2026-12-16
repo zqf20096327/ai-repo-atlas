@@ -1,6 +1,6 @@
 # Ericcc-Ma/learn-hermes-agent
 
-⭐ 10 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/Ericcc-Ma/learn-hermes-agent) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/Ericcc-Ma/learn-hermes-agent) · 个人维护 · 中文 README
 
 **从零复刻自进化 Agent Harness 的 24 课中文教程**
 

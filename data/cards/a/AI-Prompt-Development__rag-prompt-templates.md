@@ -1,6 +1,6 @@
 # AI-Prompt-Development/rag-prompt-templates
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/rag-prompt-templates) · [官网](https://AI-Prompt-Development.github.io/rag-prompt-templates) · 个人维护
+⭐ 22 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/rag-prompt-templates) · [官网](https://AI-Prompt-Development.github.io/rag-prompt-templates) · 个人维护
 
 **面向 RAG 系统开发者的提示词模板集合**
 

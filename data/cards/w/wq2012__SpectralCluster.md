@@ -1,6 +1,6 @@
 # wq2012/SpectralCluster
 
-⭐ 557 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/wq2012/SpectralCluster) · [官网](https://google.github.io/speaker-id/publications/LstmDiarization/) · 个人维护
+⭐ 558 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/wq2012/SpectralCluster) · [官网](https://google.github.io/speaker-id/publications/LstmDiarization/) · 个人维护
 
 **说话人日志论文中谱聚类算法的 Python 复现库**
 

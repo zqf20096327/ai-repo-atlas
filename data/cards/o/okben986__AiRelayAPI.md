@@ -1,6 +1,6 @@
 # okben986/AiRelayAPI
 
-⭐ 12 · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/okben986/AiRelayAPI) · [官网](https://okben986.github.io/AiRelayAPI/) · 个人维护 · 中文 README
+⭐ 11 · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/okben986/AiRelayAPI) · [官网](https://okben986.github.io/AiRelayAPI/) · 个人维护 · 中文 README
 
 **面向国内用户的 AI API 中转站推荐清单**
 

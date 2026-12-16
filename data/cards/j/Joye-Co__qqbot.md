@@ -1,6 +1,6 @@
 # Joye-Co/qqbot
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Joye-Co/qqbot) · [官网](https://jiajia.fun) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Joye-Co/qqbot) · [官网](https://jiajia.fun) · 个人维护 · 中文 README
 
 **把 QQ 群讨论沉淀为可搜索知识库与 MCP 服务**
 

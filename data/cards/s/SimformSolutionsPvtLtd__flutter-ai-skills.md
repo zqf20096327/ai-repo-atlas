@@ -1,6 +1,6 @@
 # SimformSolutionsPvtLtd/flutter-ai-skills
 
-⭐ 3 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SimformSolutionsPvtLtd/flutter-ai-skills) · 组织维护
+⭐ 8 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SimformSolutionsPvtLtd/flutter-ai-skills) · 组织维护
 
 **给 Flutter 开发者的 AI agent 技能集：升级与清理任务**
 

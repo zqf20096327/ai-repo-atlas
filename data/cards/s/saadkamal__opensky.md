@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 345 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 1,321 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护 · 中文 README
 
-**用语音或文本控制 macOS/Windows/Linux 桌面的开源助手**
+**用语音或文本控制桌面操作的 AI 桌面 Agent 应用**
 
-Opensky 是一个跨平台桌面控制应用：用户通过语音或文本下达指令，应用读取屏幕、定位并点击控件，可打开应用、跨窗口操作。运行时可选多种连接方式：Gemini Live 流式音频与屏幕、通过 Codex 复用 ChatGPT 登录、OpenRouter、OpenAI Realtime API、Vercel AI Gateway，或本地运行 Ollama/MonstarX Studio/MiniCPM。提供带签名的安装包与源码构建，本地语音依赖 Whisper。语音和屏幕共享在 Live 模式下持续进行，README 提示隐私注意。
+面向 macOS/Windows/Linux 的免费桌面 Agent：用户通过语音或文本下达指令，应用可打开应用、指向按钮、点击、滚动和跨窗口输入。模型连接可选 ChatGPT（经 Codex 登录）、Gemini Live 屏幕串流、OpenRouter、OpenAI 兼容 API，或用 Ollama 加 Whisper 完全离线运行。提供各平台安装包与源码构建；本地优先在活动窗口匹配控件，可避免重复发送截图。限制：Windows 无法控制提权窗口，部分 Linux 桌面环境需源码构建或功能受限。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Opensky 是一个跨平台桌面控制应用：用户通过语音或文本下达
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 语音或文本控制桌面：打开应用、点击、输入、跨窗口操作
-- 多种连接方式：Gemini Live、ChatGPT/Codex 登录、OpenRouter、OpenAI Realtime、本地模型
-- 本地离线路径：Ollama 视觉模型加 Whisper 语音，MiniCPM Live 本地屏幕问答
-- 提供延迟测试数据与 74 语言 README
+- 语音/文本驱动的桌面控制：打开应用、指向按钮、点击、滚动、输入
+- 多模型连接：ChatGPT(Codex)、Gemini Live、OpenRouter、OpenAI 兼容 API
+- Ollama + Whisper 离线运行，本地语音与视觉处理
+- 本地控件匹配可零截图零模型调用执行命令
 
 ## 适用场景
 
-- 视频会议时用语音让助手指向或点击工具栏按钮
-- 购物场景中让助手打开评论页并加入购物车
-- 无 API key 环境下用本地模型执行离线命令和屏幕问答
+- 用语音让 AI 帮我操作桌面完成任务
+- 离线环境下用本地模型控制电脑
+- 通过语音浏览商品并完成购物流程
 
 ## 场景标签
 
@@ -37,10 +37,10 @@ Opensky 是一个跨平台桌面控制应用：用户通过语音或文本下达
 
 ## 证据(README 行号)
 
-> L33: # An open-source alternative to OpenAI Skydive
-> L35: **Opensky lets you control your desktop by voice or text on macOS, Windows and Linux.**
-> L91: 1. **Pick a model.** Opensky starts with **Gemini 4 Live** if you have a Google AI Studio key. It can also pick up 
+> L5: **Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can ope
+> L52: |Control your desktop offline|Run a vision model in Ollama or MonstarX Studio and add Whisper for voice.|
+> L112: |Access|Free under the MIT license. Built-in commands need no account. Hosted models can cost extra.|Eligible Chat
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `18aecce6bbd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5de4c393fa72` · [字段定义](../../DATASET.md)*

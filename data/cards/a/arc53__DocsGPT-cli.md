@@ -1,6 +1,6 @@
 # arc53/DocsGPT-cli
 
-⭐ 11 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/arc53/DocsGPT-cli) · [官网](https://www.docsgpt.cloud/) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/arc53/DocsGPT-cli) · [官网](https://www.docsgpt.cloud/) · 组织维护
 
 **终端用户：在终端与 DocsGPT 代理对话与管理的 CLI 工具**
 

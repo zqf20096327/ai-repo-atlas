@@ -1,6 +1,6 @@
 # yusong652/itasca-mcp
 
-⭐ 251 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yusong652/itasca-mcp) · [官网](https://pypi.org/project/itasca-mcp/) · 个人维护 · 中文 README
+⭐ 252 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yusong652/itasca-mcp) · [官网](https://pypi.org/project/itasca-mcp/) · 个人维护 · 中文 README
 
 **让 AI agent 通过对话运行 ITASCA 岩土仿真软件的 MCP 服务器**
 

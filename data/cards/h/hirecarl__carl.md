@@ -1,6 +1,6 @@
 # hirecarl/carl
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/hirecarl/carl) · [官网](https://hirecarl.com) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/hirecarl/carl) · [官网](https://hirecarl.com) · 个人维护
 
 **驻留 Slack 的开源 AI 员工，接工具执行任务**
 

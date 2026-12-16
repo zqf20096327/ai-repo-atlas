@@ -1,10 +1,10 @@
 # dograh-hq/dograh
 
-⭐ 6,410 · Python · BSD-2-Clause · 推送 2026-12-15 · [GitHub](https://github.com/dograh-hq/dograh) · [官网](https://app.dograh.com) · 组织维护
+⭐ 6,420 · Python · BSD-2-Clause · 推送 2026-12-16 · [GitHub](https://github.com/dograh-hq/dograh) · [官网](https://app.dograh.com) · 组织维护
 
-**自托管开源语音 AI 平台：可视化构建生产级语音代理**
+**自托管语音 AI 代理平台：可视化工作流构建与电话集成**
 
-Dograh 是可自托管的开源语音 AI 平台，面向需要构建呼入/呼出语音代理的团队。提供可视化工作流编辑器（起始节点、代理节点、工具、转移与结束结果）、浏览器内语音/文本测试面板、知识库、Webhook 与工具调用；内置 Twilio/Vonage/Telnyx/Plivo/Asterisk ARI 等电话集成，支持 BYOK 自选 LLM/STT/TTS，也可用自带栈免 API key 启动。附带 MCP server 供编码代理直接在工作区内创建与修改工作流，提供 Python/Node SDK。部署为单条 Docker 命令，默认启动 trycloudflare 快速隧道；匿名遥测可通过环境变量关闭；另有企业版与托管云版。
+开源可自托管的语音 AI 平台，用于构建生产级语音代理：提供可视化工作流编辑器（节点、指令、工具、转接与结束结果）、浏览器内 Test Audio/Test Chat 测试面板，以及内置 Twilio/Vonage/Telnyx/Plivo/Asterisk ARI 等电话集成。自带默认 LLM/TTS/STT 栈与自动生成密钥，无需 API key 即可启动，也可接入自选提供商（BYOK）。内置 MCP 服务器供 Claude Code/Codex/Cursor 等编码代理创建和编辑工作流。通过一条 Docker 命令自托管，提供 Python 与 Node SDK，另有云版本与企业版选项。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Dograh 是可自托管的开源语音 AI 平台，面向需要构建呼入/呼�
 
 ## 能力要点
 
-- 可视化工作流构建器 + Test Audio/Test Chat 测试面板
-- 内置 Twilio/Vonage/Telnyx/Plivo/Asterisk ARI 电话集成与人工转接
-- BYOK：任意 LLM/STT/TTS 提供商，或使用自带栈免 API key
-- MCP server：Claude Code/Codex/Cursor 等编码代理可直接创建与编辑工作流
+- 可视化工作流构建器与浏览器内语音/文本测试
+- 内置电话集成（Twilio/Vonage/Telnyx/Plivo/Vobiz/Cloudonix/Asterisk ARI）
+- 自带 LLM/TTS/STT 栈，默认无需 API key，支持 BYOK
+- MCP 服务器：编码代理可在工作区内创建/编辑代理
 
 ## 适用场景
 
-- 搭建呼入/呼出语音代理处理客户来电与外呼
-- 自托管部署以满足数据驻留要求
-- 用编码代理通过 MCP 批量创建和修改语音工作流
-- 通过 Python/Node SDK 程序化创建代理和发起外呼
+- 搭建呼入/呼出的生产级语音代理（如线索筛选）
+- 自托管语音 AI 平台并保留数据在自己基础设施上
+- 让编码代理通过 MCP 用自然语言设计语音代理工作流
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Dograh 是可自托管的开源语音 AI 平台，面向需要构建呼入/呼�
 ## 证据(README 行号)
 
 > L7: **The open-source, self-hostable alternative to Vapi & Retell** — build production voice agents with a visual workfl
-> L113: ## Build Agents with MCP
 > L130: - Visual workflow builder with start nodes, agent nodes, global instructions, tools, transitions, and end-call out
+> L136: - Built-in telephony integrations including Twilio, Vonage, Telnyx, Plivo, Vobiz, Cloudonix, and Asterisk ARI
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `eeb36ad862c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `984f6bdf410d` · [字段定义](../../DATASET.md)*

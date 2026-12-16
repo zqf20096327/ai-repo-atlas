@@ -1,6 +1,6 @@
 # frodosik/vram-mux
 
-⭐ 3 · Go · MIT · 推送 2026-11-19 · [GitHub](https://github.com/frodosik/vram-mux) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/frodosik/vram-mux) · 个人维护
 
 **单 GPU 上多路复用多 LLM 引擎并加速 KV 缓存切换的反向代理**
 

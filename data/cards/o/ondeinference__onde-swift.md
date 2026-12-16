@@ -1,6 +1,6 @@
 # ondeinference/onde-swift
 
-⭐ 11 · Swift · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ondeinference/onde-swift) · [官网](https://swiftpackageindex.com/ondeinference/onde-swift) · 组织维护
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ondeinference/onde-swift) · [官网](https://swiftpackageindex.com/ondeinference/onde-swift) · 组织维护
 
 **在 Apple 设备上本地运行 LLM 的 Swift SDK**
 

@@ -1,6 +1,6 @@
 # zexadev/dsh-tether
 
-⭐ 117 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 个人维护 · 中文 README
+⭐ 118 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 个人维护 · 中文 README
 
 **手机远程使用电脑上 DeepSeek Harness 的点对点客户端**
 

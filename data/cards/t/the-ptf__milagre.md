@@ -1,6 +1,6 @@
 # the-ptf/milagre
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/the-ptf/milagre) · [官网](https://milagre.dev) · 组织维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/the-ptf/milagre) · [官网](https://milagre.dev) · 组织维护
 
 **桌面应用：在本机并行运行 Claude Code/Codex/Kiro 等 agent，手机远程审批**
 

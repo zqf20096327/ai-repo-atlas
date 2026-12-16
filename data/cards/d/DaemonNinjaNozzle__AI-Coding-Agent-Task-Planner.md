@@ -1,6 +1,6 @@
 # DaemonNinjaNozzle/AI-Coding-Agent-Task-Planner
 
-⭐ 60 · 推送 2026-12-11 · [GitHub](https://github.com/DaemonNinjaNozzle/AI-Coding-Agent-Task-Planner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为自主 AI 编码代理提供任务拆解与规划框架**
 

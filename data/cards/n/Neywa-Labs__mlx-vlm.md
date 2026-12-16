@@ -1,10 +1,10 @@
 # Neywa-Labs/mlx-vlm
 
-⭐ 6,016 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
+⭐ 6,019 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
 
-**在 Mac 上运行与微调视觉语言模型的推理工具包**
+**在 Mac（Apple Silicon）上本地运行与微调视觉语言模型的包**
 
-基于 Apple Silicon 的 MLX 框架构建的包，用于视觉语言模型（VLM）的本地推理与微调：支持文本、图像、视频、音频输入，提供 CLI 生成命令、本地服务器端点（chat/responses/messages/audio/metrics 等）、模型转换与量化（RTN/AWQ）、训练运行管理，以及思考预算控制和推测解码（DFlash/EAGLE3/MTP 三类 drafter）。Python 3.10+ 通过 pip 安装，另提供 Gradio 聊天 UI 的可选依赖和面向编码 agent 的 skills 包；MIT 许可，macOS/Apple Silicon 为主，另支持 Linux/WSL2 上的 CUDA 12 后端。
+基于 Apple MLX 的视觉语言模型推理与微调工具，支持文本、图像、视频、音频输入的模型（如 Qwen-VL、MiniCPM-V、Granite Vision、DeepSeek-OCR 等）在 Mac 本地运行。提供 CLI（mlx_vlm.generate/chat）、本地 server（含 chat/responses/messages/audio/image/cache/metrics 端点）、Hugging Face 模型转换与量化（RTN/AWQ）、训练任务管理，以及推测解码（DFlash/EAGLE3/MTP 等 drafter）。MIT 许可，pip 安装，另附带供 Claude Code 等编程 agent 加载的 skills 包。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 VLM 的本地推理、微调、转换与量化（RTN/AWQ）
-- CLI 与本地服务器端点（chat/responses/messages/audio/metrics）
-- 推测解码支持 dflash/eagle3/mtp 三类 drafter 及 4-bit drafter 转换
-- 提供可装载到 Claude Code/Codex/Gemini 的 agent skills 包
+- CLI 与本地 server 两种推理入口，支持文本/图像/音频输入与图像生成
+- Hugging Face 模型转 MLX 及量化（bits/group size、RTN/AWQ、混合配方）
+- 推测解码支持 dflash/eagle3/mtp 三类 drafter 家族
+- 附带 agent skills 包，供 Claude Code/Codex/Gemini 加载项目约定
 
 ## 适用场景
 
-- 在 Mac 本地运行多模态模型做文本/图像/音频生成
-- 将 Hugging Face 模型转换为 MLX 格式并量化
-- 在本地微调视觉语言模型
-- 为编码 agent 安装 mlx-vlm 工作流技能
+- 在 Mac 上本地运行多模态模型做图像理解与文本生成
+- 将 Hugging Face 上的 VLM 转换并量化后本地部署
+- 微调视觉语言模型并跟踪训练任务
+- 为编程 agent 配置 mlx-vlm 工作流技能
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: Any input. Any output. All local. Runs locally on your Mac. Install with pip install -U mlx-vlm or try it in Nativ.
 > L5:  Run and fine-tune multimodal models on Apple Silicon. Text, images, video, and audio in — any out. Built on MLX.
-> L126: This repo ships an agent-skills bundle under `skills/` for common MLX-VLM workflows — usage, conversion, developme
+> L131: |`server-inference`|Run and debug the local server across the models, chat, responses, messages, audio, image, cac
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b4589c6bf062` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1ce0a379f8f9` · [字段定义](../../DATASET.md)*

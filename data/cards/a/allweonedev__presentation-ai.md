@@ -1,6 +1,6 @@
 # allweonedev/presentation-ai
 
-⭐ 3,092 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/allweonedev/presentation-ai) · [官网](https://presentation.allweone.com) · 组织维护
+⭐ 3,093 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/allweonedev/presentation-ai) · [官网](https://presentation.allweone.com) · 组织维护
 
 **开源 AI 演示文稿生成器：输入主题生成可编辑幻灯片**
 

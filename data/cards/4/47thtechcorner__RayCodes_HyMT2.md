@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_HyMT2
 
-⭐ 20 · Python · 推送 2026-09-17 · [GitHub](https://github.com/47thtechcorner/RayCodes_HyMT2) · [官网](https://youtu.be/z1E6h2Rc-j0) · 个人维护
+⭐ 21 · Python · 推送 2026-09-17 · [GitHub](https://github.com/47thtechcorner/RayCodes_HyMT2) · [官网](https://youtu.be/z1E6h2Rc-j0) · 个人维护
 
 **离线 SRT 视频字幕翻译工具：本地 Hy-MT2 模型翻译 33 种语言**
 

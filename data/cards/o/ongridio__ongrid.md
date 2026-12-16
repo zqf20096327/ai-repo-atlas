@@ -1,10 +1,10 @@
 # ongridio/ongrid
 
-⭐ 1,340 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ongridio/ongrid) · [官网](https://ongrid.cloud) · 组织维护 · 中文 README
+⭐ 1,342 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ongridio/ongrid) · [官网](https://ongrid.cloud) · 组织维护 · 中文 README
 
-**运维 AI Agent：理解基础设施、定位根因并修复，接入 IM**
+**面向运维团队的 AI 值班代理：从 IM 诊断并修复基础设施故障**
 
-面向 SRE/运维团队的 AI Agent 平台，部署在服务器侧并通过 Slack、Telegram、Lark、DingTalk、WeCom 等双向 IM 通道交互。提供协调者+专长子代理架构、告警驱动的自动 RCA 调查、拓扑关联与代码行级归因、浏览器 SSH 反向隧道、只读 bash 沙箱与 26+ 检查工具、审批写门槛。内置 Prometheus+Loki+Tempo+Grafana 可观测栈，支持 Kubernetes 生命周期管理与网络设备管理。以 release tar 包提供，install.sh 一键自托管，要求 Ubuntu 22.04+/Debian 12+/RHEL/Rocky 9，支持 linux-amd64 与 linux-arm64，提供国内 CDN 镜像下载。模型可自选热路由。
+Ongrid 是一个部署在自有服务器上的运维 AI Agent：接入 Slack/Telegram/Lark/DingTalk/WeCom 等 IM 通道，从告警自动启动 RCA 调查，沿服务拓扑关联指标/日志/链路并定位根因，支持浏览器 SSH 只读巡检、Kubernetes 集群纳管与升级、工作流自动化与知识库（runbook/代码）检索。模型可自选（Anthropic/OpenAI/GLM/DeepSeek/Gemini/Kimi 等热切换），危险写操作须经审批门。通过 release 压缩包配合 install.sh 一键安装，内置 Prometheus+Loki+Tempo+Grafana 可观测栈。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 协调者派发 SRE/网络/DB 专长子代理的 Agent 架构
-- 告警触发自动调查，RCA 归因可定位到源码行
-- 零入站端口设计：Edge 反向拨出，浏览器 SSH 免密免跳板
-- 接入 MCP 服务器并内置知识库（runbook/事故历史/代码索引）
+- 告警驱动的自动调查：生成根因分析并回写到聊天通道
+- 协调者+专家子代理架构（SRE/网络/DB），26+ 只读巡检工具且全程审计
+- 零入站端口设计：Edge 外拨连接，支持浏览器 SSH 反向隧道
+- 自选模型热路由，支持 MCP 服务器接入外部工具
 
 ## 适用场景
 
-- 在 Slack/钉钉里让 AI 调查告警并给出根因报告
-- 构建触发器+代理+审批的可重复运维自动化流程
-- 索引 runbook 与事故历史供人和 Agent 共同检索
-- 纳管 Kubernetes 集群与网络设备并可视化拓扑爆炸半径
+- 值班告警触发后自动做根因分析并反馈到 IM 群
+- 通过聊天机器人远程巡检主机与 Kubernetes 工作负载
+- 把 runbook 与事故历史建库供人和 agent 共同检索
+- 为生产变更设置审批与写操作策略边界
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`工作流自动化` `聊天机器人` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `88f0fc538060` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `faa849a42948` · [字段定义](../../DATASET.md)*

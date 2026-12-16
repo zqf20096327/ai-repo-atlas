@@ -1,6 +1,6 @@
 # Xmax-AI/FaceNow
 
-⭐ 22 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Xmax-AI/FaceNow) · [官网](https://xmaxai.com/facenow/guide) · 组织维护
+⭐ 22 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Xmax-AI/FaceNow) · [官网](https://xmaxai.com/facenow/guide) · 组织维护
 
 **把 Xmax AI 虚拟形象实时推流到视频会议与直播的桌面虚拟摄像头**
 

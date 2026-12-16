@@ -1,6 +1,6 @@
 # MinusZoneAI/ComfyUI-Kolors-MZ
 
-⭐ 574 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/MinusZoneAI/ComfyUI-Kolors-MZ) · 个人维护 · 中文 README
+⭐ 573 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/MinusZoneAI/ComfyUI-Kolors-MZ) · 个人维护 · 中文 README
 
 **ComfyUI 的 Kolors 文生图原生采样器节点集**
 

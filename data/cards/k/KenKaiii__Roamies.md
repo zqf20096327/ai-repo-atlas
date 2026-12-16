@@ -1,6 +1,6 @@
 # KenKaiii/Roamies
 
-⭐ 634 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/KenKaiii/Roamies) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 639 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/KenKaiii/Roamies) · [官网](https://www.kenkais.com) · 个人维护
 
 **桌宠形态的 AI 助手：对话、记忆待办、屏幕指路与代操作**
 

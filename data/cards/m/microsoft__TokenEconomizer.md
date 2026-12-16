@@ -1,10 +1,10 @@
 # microsoft/TokenEconomizer
 
-⭐ 9,241 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
+⭐ 9,305 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
 
-**为编码 Agent 会话做黑盒成本控制的插件**
+**给编码 agent 降本的开源插件：按仓库经验削减会话浪费**
 
-TokenEconomizer 是一个以插件形式运行在 Claude Code、Codex、GitHub Copilot CLI 与 Pi 上的成本控制工具，面向在固定仓库中反复使用编码 Agent 的开发者。它不修改 Agent 本身，而是跨会话学习仓库经验：micro-skills 沉淀经三次会话确认的仓库事实并在会话开始注入上下文；tool pruning 通过 Agent 自身设置剔除持续未用的工具；loop guard 用 judge 模型检测卡死的轮次并注入重定向提示，最多每轮一次，从不自行终止会话。模型调用走用户既有登录，学习数据保存在本机 ~/.tokeneconomizer。
+面向 Claude Code、Codex、GitHub Copilot CLI 与 Pi 的插件（另支持多个实验性宿主），通过三种机制降低编码 agent 在常用仓库中的运行成本：micro-skills 记录仓库构建/命令事实并注入会话开头；tool pruning 在工具连续未被使用后经 agent 自身设置移除；failure-loop intervention 由 judge 模型检测卡住的回合并注入改向提示，不主动终止回合。无需自身 API key，模型调用经宿主 agent 计费，学习内容存于本机 ~/.tokeneconomizer。各机制可独立开关，插件失败时会话照常进行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TokenEconomizer 是一个以插件形式运行在 Claude Code、Codex、GitHub C
 
 ## 能力要点
 
-- 三种机制：micro-skills、tool pruning、failure-loop intervention，均可单独开关
-- 作为 Claude Code / Codex / Copilot CLI / Pi 的插件运行，不改 Agent 本身
-- 成本按缓存计价统计且计入插件自身模型调用，学习数据留在本机
-- 每个动作一行播报，插件任一部分失败时会话照常继续
+- micro-skills：跨会话累积仓库事实，经三次会话确认后注入、被反驳时撤下
+- tool pruning：按使用统计移除长期未用工具，一条命令可恢复
+- failure-loop intervention：judge 模型检测失败循环并注入改向提示
+- 支持 Claude Code/Codex/Copilot CLI/Pi 及六个实验性宿主，无需独立 API key
 
 ## 适用场景
 
-- 在同一个仓库反复使用编码 Agent 时降低重复成本
-- 防止 Agent 在同一报错上陷入失败循环
-- 减少每次请求都发送从未使用工具的 token 开销
+- 在同一仓库反复使用编码 agent 时降低重复成本
+- 裁剪团队工作流中从不被使用的工具定义
+- 拦截 agent 反复撞同一报错的卡住回合
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ TokenEconomizer 是一个以插件形式运行在 Claude Code、Codex、GitHub C
 
 > L33: TokenEconomizer makes coding agents cheaper to run in the repositories you work in often,
 > L57: TokenEconomizer is a plugin for **Claude Code**, **Codex**, the **GitHub Copilot CLI** and **Pi**,
-> L79:  TokenEconomizer: the plugin keeps what it knows about a repository and applies micro-skills, tool pruning and fail
+> L102: You need one of these agents, signed in any way it supports, and Python 3.10 or newer on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `e5632d0b431e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f36e51b3f9aa` · [字段定义](../../DATASET.md)*

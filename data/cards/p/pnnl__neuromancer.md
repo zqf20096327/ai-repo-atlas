@@ -1,10 +1,10 @@
 # pnnl/neuromancer
 
-⭐ 1,402 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/pnnl/neuromancer) · [官网](https://pnnl.github.io/neuromancer/) · 组织维护
+⭐ 1,402 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pnnl/neuromancer) · [官网](https://pnnl.github.io/neuromancer/) · 组织维护
 
-**面向科研的参数化约束优化与物理信息控制 PyTorch 库**
+**科研可微编程库：解参数化约束优化、系统辨识与预测控制**
 
-NeuroMANCER 是基于 PyTorch 的可微分编程库，用于求解参数化约束优化问题、物理信息系统辨识和参数化模型预测控制。它提供符号编程接口，将物理方程、领域知识和约束嵌入学习范式，覆盖学习优化（L2O）、学习建模（L2M）与学习控制（L2C）三类任务。通过 pip 安装，附带大量 Google Colab 交互式教程，涵盖 NODE、Koopman、SINDy、DeepONet、神经算子及可微分预测控制等方法，并包含 RAG 助手脚本。
+基于 PyTorch 的可微编程库，面向参数化约束优化、物理信息系统辨识与参数化模型预测控制三类任务。通过符号编程接口将物理方程、领域知识与约束嵌入学习流程，覆盖 L2O/L2M/L2C 方法（NODE、Koopman、SINDy、DPC、神经算子等），提供 Colab 教程与领域示例（建筑能源、电网）。安装通过 pip，文档与教程以 notebooks 形式分发，另附将库内容转换为 RAG LLM 助手语料的脚本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ NeuroMANCER 是基于 PyTorch 的可微分编程库，用于求解参数化约�
 
 ## 能力要点
 
-- 符号编程接口定义物理方程与约束
-- 支持 NODE、KAN、Koopman、SINDy、DeepONet、FNO 等方法
-- 可微分预测控制（DPC）学习非线性系统控制策略
-- 提供将库内容转换为 RAG 助手输入的脚本
+- 符号编程接口嵌入物理方程、领域知识与约束
+- 覆盖 NODE、Koopman、SINDy、DPC 及 FNO/DeepONet 等神经算子
+- 大量 Google Colab 交互式教程与领域示例
+- 提供将库内容转成 RAG LLM 助手的脚本
 
 ## 适用场景
 
-- 学习建筑热动力学并进行 HVAC 温度控制
-- 对非线性动力系统做数据驱动建模与参数估计
 - 学习求解参数化约束优化问题
-- 用物理信息神经网络建模流体动力学
+- 为未知动力系统构建数据驱动或物理信息模型
+- 学习非线性系统的可微预测控制策略
+- 建筑 HVAC 能耗预测与温度控制建模
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `11fa96e34ee0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f865edd6c414` · [字段定义](../../DATASET.md)*

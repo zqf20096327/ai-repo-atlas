@@ -1,6 +1,6 @@
 # AgenticDataBench/AgenticDataBench
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
 
 **面向数据 agent 的评测基准：15 个领域任务与细粒度技能级评估**
 

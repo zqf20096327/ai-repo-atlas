@@ -1,6 +1,6 @@
 # zosmaai/zosma-cowork
 
-⭐ 121 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zosmaai/zosma-cowork) · [官网](https://www.zosma.ai/zosma-cowork) · 组织维护
+⭐ 122 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zosmaai/zosma-cowork) · [官网](https://www.zosma.ai/zosma-cowork) · 组织维护
 
 **面向团队的开源 AI 工作平台：跨机器运行与监督 AI agent**
 

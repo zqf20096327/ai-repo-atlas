@@ -1,6 +1,6 @@
 # writer/writer-framework
 
-⭐ 1,451 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/writer/writer-framework) · [官网](https://dev.writer.com/framework/introduction) · 组织维护
+⭐ 1,452 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/writer/writer-framework) · [官网](https://dev.writer.com/framework/introduction) · 组织维护
 
 **可视化拖拽 UI + Python 后端的数据/AI 应用开发框架**
 

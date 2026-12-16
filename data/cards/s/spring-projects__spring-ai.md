@@ -1,6 +1,6 @@
 # spring-projects/spring-ai
 
-⭐ 9,753 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/spring-projects/spring-ai) · [官网](https://spring.io/projects/spring-ai ) · 组织维护
+⭐ 9,755 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/spring-projects/spring-ai) · [官网](https://spring.io/projects/spring-ai ) · 组织维护
 
 **Java/Spring 开发者构建 AI 应用的框架**
 

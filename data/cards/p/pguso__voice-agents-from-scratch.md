@@ -1,6 +1,6 @@
 # pguso/voice-agents-from-scratch
 
-⭐ 52 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/pguso/voice-agents-from-scratch) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/pguso/voice-agents-from-scratch) · 个人维护
 
 **Python 实时语音 agent 从零构建教程：麦克风→STT→LLM→TTS 全链路**
 

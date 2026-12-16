@@ -2,9 +2,9 @@
 
 ⭐ 1,784 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/birdnet-team/BirdNET-Analyzer) · [官网](https://birdnet-team.github.io/BirdNET-Analyzer/) · 组织维护
 
-**为科研人员处理音频数据的鸟类声学深度学习分析器**
+**为科研音频数据处理的鸟类与动物声音识别分析器**
 
-BirdNET 的深度学习分析脚本集，用于处理大量音频数据或单个音频文件，识别鸟类声音以支持声学分析与研究。目标是让没有计算机背景的科学家能运行分析，仓库持续更新新模型与改进接口。提供 Windows/macOS 安装包、Linux AppImage 与 .deb、PyPI 包（含 CLI 工具与 GUI、嵌入检索、自定义分类器训练等可选扩展）以及 Docker 镜像。源码 MIT 许可。
+在本地计算机上运行 BirdNET 模型的声学数据分析工具，识别录音中的鸟类及其他动物。提供 Windows/macOS/Linux 桌面应用与命令行，也以 Python 包和 Docker 镜像发布。功能覆盖录音或整文件夹分析（wav/flac/mp3/ogg/aiff）、按地点与周数限定物种、检出片段复核、基于自有标注训练自定义分类器、模型评估与相似声音搜索。分析全程在本地运行，录音与结果不上传。默认包含 BirdNET 3.0 模型（11,725 类）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ BirdNET 的深度学习分析脚本集，用于处理大量音频数据或单个
 
 ## 能力要点
 
-- 识别鸟类声音的深度学习模型（BirdNET 3.0/2.4，模型托管于 Zenodo）
-- 提供 CLI 工具：analyze、segments、species、train、evaluate
-- 可选扩展：嵌入提取与相似度搜索、超参自动调优训练、GUI
-- 多种分发形式：PyPI、安装包/AppImage/.deb、Docker
+- 识别范围覆盖 9,788 种鸟与约 1,900 种其他动物
+- 支持自定义分类器训练、模型评估与相似声音搜索
+- 输出 Raven/Audacity/Kaleidoscope/CSV/Parquet 格式
+- 提供 GUI、CLI、Python API 与 Docker 多种使用方式
 
 ## 适用场景
 
-- 批量处理野外观测录音并识别鸟类物种
-- 训练自定义鸟类声学分类器
-- 提取音频嵌入并做相似度检索
+- 批量分析野外录音采集站的大规模音频数据
+- 按地点与季节限定预期物种提高检出针对性
+- 用自建标注数据训练专属物种或声音的分类器
+- 评审检出片段并标注置信阈值
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `数据分析` `微调` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: This repo contains BirdNET scripts for processing large amounts of audio data or single audio files.
-> L22: This is the most advanced version of BirdNET for acoustic analyses and we will keep this repository up-to-date with
-> L75: Developed by the K. Lisa Yang Center for Conservation Bioacoustics at the Cornell Lab of Ornithology in collaborati
+> L20: BirdNET-Analyzer finds birds and other animals in sound recordings.
+> L21: It runs the BirdNET models on your own computer, as an application for Windows, macOS and Linux or from the command
+> L43: |BirdNET 3.0|11,725|The default. 9,788 bird species, about 1,900 other animals (insects, amphibians, mammals, fish 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a4db60158202` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ac96a8725b5c` · [字段定义](../../DATASET.md)*

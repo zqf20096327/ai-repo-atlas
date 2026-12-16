@@ -1,6 +1,6 @@
 # sandraschi/qcad-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sandraschi/qcad-mcp) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sandraschi/qcad-mcp) · 个人维护
 
 **让 AI 助手操作 QCAD Pro 的 MCP 服务器与 Web 应用**
 

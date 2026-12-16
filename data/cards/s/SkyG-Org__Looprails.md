@@ -1,6 +1,6 @@
 # SkyG-Org/Looprails
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/SkyG-Org/Looprails) · [官网](https://skyg-org.github.io/Looprails/) · 组织维护
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SkyG-Org/Looprails) · [官网](https://skyg-org.github.io/Looprails/) · 组织维护
 
 **把 agent 工作流固化为可执行流程文件的工具：强制检查、断点续跑**
 

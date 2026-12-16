@@ -1,6 +1,6 @@
 # docling-project/docling
 
-⭐ 71,989 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/docling-project/docling) · [官网](https://docling-project.github.io/docling) · 组织维护
+⭐ 72,031 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/docling-project/docling) · [官网](https://docling-project.github.io/docling) · 组织维护
 
 **为生成式 AI 准备文档的解析转换库**
 

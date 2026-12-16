@@ -1,6 +1,6 @@
 # tensorly/tensorly
 
-⭐ 1,694 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tensorly/tensorly) · [官网](http://tensorly.org) · 组织维护
+⭐ 1,695 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/tensorly/tensorly) · [官网](http://tensorly.org) · 组织维护
 
 **Python 张量学习库：张量分解、张量代数与多后端计算**
 

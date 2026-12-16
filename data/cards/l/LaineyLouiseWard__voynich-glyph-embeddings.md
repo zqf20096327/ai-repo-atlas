@@ -1,6 +1,6 @@
 # LaineyLouiseWard/voynich-glyph-embeddings
 
-⭐ 3 · HTML · MIT · 推送 2026-11-04 · [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LaineyLouiseWard/voynich-glyph-embeddings) · 个人维护
 
 **用预训练图像嵌入检验伏尼契手稿五种书吏假说的研究代码库**
 

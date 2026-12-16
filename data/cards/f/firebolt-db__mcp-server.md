@@ -1,6 +1,6 @@
 # firebolt-db/mcp-server
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/firebolt-db/mcp-server) · [官网](https://www.firebolt.io/) · 组织维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/firebolt-db/mcp-server) · [官网](https://www.firebolt.io/) · 组织维护
 
 **把 LLM 连接到 Firebolt 数据仓库的 MCP 服务器**
 

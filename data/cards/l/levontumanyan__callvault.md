@@ -1,6 +1,6 @@
 # levontumanyan/callvault
 
-⭐ 6 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/levontumanyan/callvault) · 个人维护
+⭐ 6 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/levontumanyan/callvault) · 个人维护
 
 **把 iPhone 通话录音转为可搜索、分说话人、可备份的本地档案**
 

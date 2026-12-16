@@ -1,6 +1,6 @@
 # splashdeluxe/ai-job-search-template
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/splashdeluxe/ai-job-search-template) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/splashdeluxe/ai-job-search-template) · 个人维护
 
 **求职者的 Muse agent 求职系统：筛岗、评分、定制CV、一次投递与拒信反馈**
 

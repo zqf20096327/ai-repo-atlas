@@ -1,6 +1,6 @@
 # shanjeevrajendran/cloakroom
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shanjeevrajendran/cloakroom) · [官网](https://cloakroom.sh/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/shanjeevrajendran/cloakroom) · [官网](https://cloakroom.sh/) · 个人维护
 
 **AI 编码代理读取文件前在本地掩码密钥与个人隐私数据**
 

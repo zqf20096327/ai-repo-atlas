@@ -1,6 +1,6 @@
 # ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks
 
-⭐ 36 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks) · [官网](https://youtube.com/@conraygambit) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks) · [官网](https://youtube.com/@conraygambit) · 个人维护
 
 **把战略咨询五框架打包成 Claude Skills 与通用 LLM 提示词**
 

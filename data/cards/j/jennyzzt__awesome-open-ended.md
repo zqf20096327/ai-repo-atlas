@@ -1,6 +1,6 @@
 # jennyzzt/awesome-open-ended
 
-⭐ 484 · 推送 2026-12-03 · [GitHub](https://github.com/jennyzzt/awesome-open-ended) · 个人维护
+⭐ 483 · 推送 2026-12-03 · [GitHub](https://github.com/jennyzzt/awesome-open-ended) · 个人维护
 
 **面向 AI 研究者的开放式学习论文与资源清单**
 

@@ -1,6 +1,6 @@
 # giuliocsr/better-prompt
 
-⭐ 14 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/giuliocsr/better-prompt) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/giuliocsr/better-prompt) · 个人维护
 
 **给 Claude Code 用户的提示词改写 skill：把草率指令转成可执行规格**
 

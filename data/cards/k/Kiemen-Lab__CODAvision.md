@@ -1,6 +1,6 @@
 # Kiemen-Lab/CODAvision
 
-⭐ 22 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Kiemen-Lab/CODAvision) · [官网](https://www.nature.com/articles/s41596-026-01404-3) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Kiemen-Lab/CODAvision) · [官网](https://www.nature.com/articles/s41596-026-01404-3) · 组织维护
 
 **面向生物医学图像的语义分割标注与训练工具**
 

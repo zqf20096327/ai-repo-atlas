@@ -1,6 +1,6 @@
 # josiehong/awesome-smallmol-massspec-ml
 
-⭐ 43 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/josiehong/awesome-smallmol-massspec-ml) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/josiehong/awesome-smallmol-massspec-ml) · 个人维护
 
 **小分子质谱机器学习论文与代码策展清单**
 

@@ -1,6 +1,6 @@
 # Intelligent-CAT-Lab/AlphaTrans
 
-⭐ 40 · Java · NCSA · 推送 2025-12-20 · [GitHub](https://github.com/Intelligent-CAT-Lab/AlphaTrans) · [官网](https://doi.org/10.5281/zenodo.13826582) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **仓库级 Java→Python 代码翻译与验证的论文 artifact（FSE 2025）**
 
@@ -11,7 +11,7 @@ FSE 2025 论文 AlphaTrans 的 artifact 仓库：神经符号组合式方法将 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | NCSA |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

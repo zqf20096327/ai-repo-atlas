@@ -1,6 +1,6 @@
 # chatshellapp/chatshell-desktop
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/chatshellapp/chatshell-desktop) · [官网](https://chatshell.app) · 组织维护 · 中文 README
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/chatshellapp/chatshell-desktop) · [官网](https://chatshell.app) · 组织维护 · 中文 README
 
 **桌面 AI agent：内置 9 种工具，开箱即用的自主任务执行客户端**
 

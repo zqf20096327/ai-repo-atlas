@@ -1,6 +1,6 @@
 # mlr-org/mlr3
 
-⭐ 1,080 · R · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mlr-org/mlr3) · [官网](https://mlr3.mlr-org.com) · 组织维护
+⭐ 1,079 · R · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mlr-org/mlr3) · [官网](https://mlr3.mlr-org.com) · 组织维护
 
 **R 语言机器学习框架：提供训练、预测、重采样等基础构件**
 

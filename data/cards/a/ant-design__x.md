@@ -1,6 +1,6 @@
 # ant-design/x
 
-⭐ 4,879 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ant-design/x) · [官网](https://x.ant.design) · 组织维护 · 中文 README
+⭐ 4,880 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ant-design/x) · [官网](https://x.ant.design) · 组织维护 · 中文 README
 
 **蚂蚁开源的 React AI 聊天界面组件库**
 

@@ -1,6 +1,6 @@
 # klarkxy/no-stop-gpt
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/klarkxy/no-stop-gpt) · 个人维护 · 中文 README
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/klarkxy/no-stop-gpt) · 个人维护 · 中文 README
 
 **约束编码 Agent 防止过度设计的技能包**
 

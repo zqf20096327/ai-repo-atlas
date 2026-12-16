@@ -1,6 +1,6 @@
 # shellhaki/hstack
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shellhaki/hstack) · [官网](https://hstack.shellhaki.dev) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shellhaki/hstack) · [官网](https://hstack.shellhaki.dev) · 个人维护
 
 **让小模型写代码、前沿模型指挥的 agent 技能集**
 

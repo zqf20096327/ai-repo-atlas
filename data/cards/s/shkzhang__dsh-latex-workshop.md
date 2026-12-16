@@ -1,6 +1,6 @@
 # shkzhang/dsh-latex-workshop
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shkzhang/dsh-latex-workshop) · [官网](https://shkzhang.github.io/dsh-latex-workshop/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shkzhang/dsh-latex-workshop) · [官网](https://shkzhang.github.io/dsh-latex-workshop/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：多文件 LaTeX 论文写作工作台**
 

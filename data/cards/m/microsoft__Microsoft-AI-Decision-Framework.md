@@ -1,6 +1,6 @@
 # microsoft/Microsoft-AI-Decision-Framework
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/Microsoft-AI-Decision-Framework) · 组织维护
+⭐ 111 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/Microsoft-AI-Decision-Framework) · 组织维护
 
 **帮企业选对微软 AI 技术的决策指南框架**
 

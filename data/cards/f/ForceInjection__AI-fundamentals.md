@@ -1,10 +1,10 @@
 # ForceInjection/AI-fundamentals
 
-⭐ 3,772 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
+⭐ 3,780 · HTML · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
-**面向 AI 工程师的 GPU/CUDA/大模型/Agent 系统性学习资源集合**
+**面向 AI 工程师的 GPU/CUDA/大模型基础设施学习资源集**
 
-本仓库是 AI 基础设施学习资源集合，按八个章节组织：GPU 架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生平台、CUDA 与 DPU/NPU 编程、LLM 应用开发与编排、机器学习基础、LLM 理论、模型训练。内容以文章链接、教程与 11 处可运行 Demo 索引的形式提供，不含可安装的软件本体。适用人群为 AI 工程师、系统架构师与 GPU 编程开发者。
+按章节组织的 AI 基础设施学习资料集合，覆盖 GPU 架构与互连、集群运维与 NCCL 通信、云原生 K8s/GPU 虚拟化、CUDA 与 TileLang 编程、DPU/昇腾 NPU 编程、LLM 理论与 Agent 开发、机器学习基础等七个领域。内容以文章、教程与 11 处可运行 Demo 索引形式提供，含实测数据（如 H100 上 FlashAttention 基准）与书单/课程导航。适用对象为 AI 工程师、系统架构师、GPU 编程开发者与研究人员。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖硬件架构到模型训练的八章学习路径
-- 全仓库 11 处可运行 Demo 总索引，含依赖与验证状态
-- 含华为昇腾 NPU/CANN 编程与 LoRA 微调实战专题
-- 收录 TileLang、FlashAttention、GPU 虚拟化等源码级拆解文章
+- 覆盖硬件架构到 Agent 应用的七章节体系，含 Demos 总索引
+- CUDA/GEMM/FlashAttention 手搓实现与 H100/A100 实测数据
+- K8s GPU 虚拟化（HAMi）与分布式存储（JuiceFS/3FS）专题
+- 昇腾 NPU 端到端实战（RAG、LLM 推理、LoRA 微调）
 
 ## 适用场景
 
-- 系统学习 GPU 架构、CUDA 编程与集群运维知识
-- 了解 Kubernetes 上大模型推理调度与 GPU 资源切分方案
-- 查找 LLM 理论、Agent 编排与模型训练的学习资料
+- 系统学习 GPU 架构与 CUDA 编程
+- 搭建云原生 AI 集群时查阅调度与存储方案
+- 入门大模型理论与 Agent 开发
+- 准备 AI Infra 方向的技术面试与选型调研
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: 本仓库是一个全面的人工智能基础设施（AI Infrastructure）学习资源集合，涵盖从硬件基础到高级应用的完整技术栈。内容包括 GPU 架构与编程、CUDA 开发、大语言模型、AI 系统设计、性能优化、企业级部署等核心领域，旨
-> L7: > - **适用人群**：AI 工程师、系统架构师、GPU 编程开发者、大模型应用开发者、技术研究人员。
 > L9: > - **想直接跑代码？** 全仓库 11 处可运行 Demo 的总索引见 **Demos 总索引**——含依赖要求、对应文章与验证状态。
+> L15: ## 1. 硬件架构与互连技术
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6f4c7255a94a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `965e417a84c1` · [字段定义](../../DATASET.md)*

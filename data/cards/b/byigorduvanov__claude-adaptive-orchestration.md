@@ -1,6 +1,6 @@
 # byigorduvanov/claude-adaptive-orchestration
 
-⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/byigorduvanov/claude-adaptive-orchestration) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/byigorduvanov/claude-adaptive-orchestration) · 个人维护 · 中文 README
 
 **为 Claude Code 提供实测打磨的规则、hooks 与 agent 编排配置**
 

@@ -1,6 +1,6 @@
 # regyssilveira/RadIA-Plugin
 
-⭐ 41 · Pascal · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/regyssilveira/RadIA-Plugin) · [官网](https://regys.com.br) · 个人维护
+⭐ 41 · Pascal · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/regyssilveira/RadIA-Plugin) · [官网](https://regys.com.br) · 个人维护
 
 **Delphi IDE 的 AI 助手插件：聊天、代码生成与 IDE 工具代理**
 

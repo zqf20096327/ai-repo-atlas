@@ -1,10 +1,10 @@
 # shanliuling/dsh-image-gen
 
-⭐ 2,108 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
+⭐ 2,126 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的对话内图像生成插件**
+**DeepSeek Harness 用户：在对话内直接生成与编辑图像的插件**
 
-以插件形式接入 DeepSeek Harness，让对话中的 Agent 具备图像生成能力：一句话批量生成（单次最多 10 张）、画布草图与圈选局部修改、角色一致性图生图、GIF 动图与 SVG 矢量输出。内置 500+ 提示词灵感库（本地缓存）、Studio 工作台参数调节、多模型并发对比与图库管理。支持 Gemini、OpenAI、Seedream、DashScope、Grok、GLM-Image 及本地 ComfyUI；ChatGPT/Grok/Google 订阅账号可登录免 API Key 使用。需 Node.js ^22.19.0 或 >=24.0.0，HTTPS 部署时无限画布需 tldraw License Key。
+dsh-image-gen 是 DeepSeek Harness 的图像生成插件，通过 pnpm 安装后在 DSH 对话中使用。Agent 可在对话中规划并批量生图（单次最多 10 张）、读取画布选区做草图转成图与局部修改、在 500+ Prompt 灵感库中检索模板，并提供 Studio 工作台、多模型并发对比、图库管理与 GIF 生成。图像产出依赖配置的外部 Provider（Gemini、OpenAI、Seedream、DashScope、Grok、GLM-Image 等）或本地 ComfyUI，订阅账号可免 API Key 登录生图；要求 Node.js ^22.19.0 或 >=24.0.0 及 DSH 稳定版本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对话批量生图单次最多 10 张，单张失败自动重跑不影响其余
-- AI 画布支持草图成图与圈选局部修改（圈外像素逐字节一致）
-- 内置 500+ 提示词灵感库，Agent 自动检索并套用模板
-- 支持本地 ComfyUI 多命名工作流与订阅账号免 Key 生图
+- 对话批量生图：Agent 拆解需求为多 Prompt，单次最多 10 张，单张失败不影响其余
+- AI 画布：识别草图与圈选区域，支持草图转成图、擦除与局部重绘（圈外像素逐字节一致）
+- 内置 500+ Prompt 灵感库与 awesome-gpt-image-2 案例集，本地缓存浏览不消耗额度
+- 支持本地 ComfyUI 多命名工作流，占位符注入 prompt/seed/尺寸
 
 ## 适用场景
 
-- 在 DSH 对话里为文章或笔记批量配一组风格统一的插图
-- 上传参考图后让 Agent 做局部修改或保持角色换场景
-- 用本地 ComfyUI 私有化工作流在对话中绘图
-- 同一 Prompt 并发调用多个模型横向比较出图效果
+- 在对话中一句话为一组文章或笔记批量配图
+- 上传草图或参考图，让 Agent 按圈选位置做局部修改
+- 同一 Prompt 并发调用多个模型对比出图效果
+- 接入本地 ComfyUI 工作流在私有环境生图
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `ba5c8fe0c70e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `343f049d1714` · [字段定义](../../DATASET.md)*

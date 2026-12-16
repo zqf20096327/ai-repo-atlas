@@ -1,6 +1,6 @@
 # RealAlexandreAI/json-repair
 
-⭐ 385 · Go · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/RealAlexandreAI/json-repair) · [官网](https://pkg.go.dev/github.com/RealAlexandreAI/json-repair) · 个人维护 · 中文 README
+⭐ 385 · Go · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/RealAlexandreAI/json-repair) · [官网](https://pkg.go.dev/github.com/RealAlexandreAI/json-repair) · 个人维护 · 中文 README
 
 **给开发者的 Go 库：修复 LLM 输出的畸形 JSON**
 

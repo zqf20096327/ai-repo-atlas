@@ -1,6 +1,6 @@
 # argoproj-labs/mcp-for-argocd
 
-⭐ 620 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/argoproj-labs/mcp-for-argocd) · [官网](https://www.npmjs.com/package/argocd-mcp) · 组织维护
+⭐ 620 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/argoproj-labs/mcp-for-argocd) · [官网](https://www.npmjs.com/package/argocd-mcp) · 组织维护
 
 **让 AI 助手用自然语言管理 Argo CD 应用的 MCP 服务器**
 

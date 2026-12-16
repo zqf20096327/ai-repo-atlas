@@ -1,6 +1,6 @@
 # microsoft/amplifier
 
-⭐ 3,128 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/amplifier) · [官网](https://microsoft.github.io/amplifier/) · 组织维护
+⭐ 3,128 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/amplifier) · [官网](https://microsoft.github.io/amplifier/) · 组织维护
 
 **面向个人创意、项目与日常工作的 AI 工作区**
 

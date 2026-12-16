@@ -1,6 +1,6 @@
 # zestones/Aria
 
-⭐ 63 · TypeScript · 推送 2026-05-18 · [GitHub](https://github.com/zestones/Aria) · [官网](https://aria.vgtray.fr) · 组织维护
+⭐ 64 · TypeScript · 推送 2026-05-18 · [GitHub](https://github.com/zestones/Aria) · [官网](https://aria.vgtray.fr) · 组织维护
 
 **工厂预测性维护 AI 应用：知识库+五 Agent 检测诊断设备故障**
 

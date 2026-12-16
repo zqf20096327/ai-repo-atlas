@@ -1,6 +1,6 @@
 # henriquesakata/cerne
 
-⭐ 7 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/henriquesakata/cerne) · [官网](https://www.youtube.com/@usecerne) · 个人维护
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/henriquesakata/cerne) · [官网](https://www.youtube.com/@usecerne) · 个人维护
 
 **为 AI agent 开发提供带生命周期的活文档工作流**
 

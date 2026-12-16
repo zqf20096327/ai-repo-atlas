@@ -1,6 +1,6 @@
 # Wenaixi/dsh-ponytail
 
-⭐ 69 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
 
 **DSH 插件：将 ponytail 懒人 senior 模式移植到 DeepSeek Harness**
 

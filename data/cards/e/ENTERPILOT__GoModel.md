@@ -1,10 +1,10 @@
 # ENTERPILOT/GoModel
 
-⭐ 1,471 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
+⭐ 1,472 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
-**给开发者的 Go 编写 AI 网关：统一多厂商 API 接入**
+**Go 编写的 AI 网关：统一多家 LLM 接入并跟踪成本**
 
-用 Go 编写的 AI 网关/控制平面，以单个端点接受 OpenAI、Anthropic、Gemini 三种兼容格式的请求，官方 SDK 无需改动即可切换后端。内置响应缓存、按请求成本追踪、预算与速率限制、虚拟模型负载均衡、会话粘连、故障转移与熔断、MCP 网关聚合、护栏与插件（内置/编译/`.so` 加载），以及 Prometheus/OpenTelemetry 可观测性。提供 Docker 镜像与 macOS/Linux/Windows 安装脚本，含 Web 仪表盘与 Playground；另有商业版 GoModel Pro 提供提示压缩、智能路由和 OIDC 单点登录。
+用 Go 实现的 AI 网关/控制平面，以 OpenAI、Anthropic、Gemini 兼容端点统一接入多家模型提供商，官方 SDK 改 base URL 即可使用。提供缓存、成本跟踪、预算与速率限制、虚拟模型负载均衡、会话固定、failover、guardrails、插件、MCP 网关与 Prometheus/OpenTelemetry 可观测性。通过 Docker 或安装脚本部署，带管理 dashboard 与 Playground。商业版 GoModel Pro 另提供提示压缩、智能路由与 OIDC 单点登录。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单端点兼容 OpenAI/Anthropic/Gemini 三种 API 格式，官方 SDK 可直接使用
-- 缓存、成本追踪、预算、速率限制、故障转移等网关功能列表齐全
-- 支持 30+ 提供商及所有 OpenAI 兼容后端
-- Prometheus 指标、OpenTelemetry 追踪与仪表盘实时请求流
+- OpenAI/Anthropic/Gemini 三种兼容 API 格式，官方 SDK 改 base URL 即用
+- 缓存、预算、速率限制、成本跟踪与用量分析
+- failover、密钥轮换、会话固定与虚拟模型负载均衡
+- Prometheus 指标、OpenTelemetry 追踪与 dashboard 内 Playground
 
 ## 适用场景
 
-- 为团队统一管理多个 LLM 提供商的 API 密钥与访问
-- 按用户/团队/密钥设置预算与速率限制并追踪花费
-- 为上游提供商故障配置自动重路由与熔断
-- 聚合自托管 Ollama/vLLM 后端到统一入口
+- 为多个 LLM 提供商提供统一 API 入口并跟踪成本
+- 按用户/团队设置预算与速率限制
+- 在提供商故障时自动切换到备用通道
+- 在网关层执行请求/响应策略与缓存
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17:  GoModel is the fastest and the most resource-efficient AI Gateway (the self-reproducible benchmarks). It's an alte
 > L84: - OpenAI-compatible at `/v1`
-> L169: - Caching - exact and semantic response caching, so repeated prompts cost nothing
+> L185: - MCP gateway - aggregate your MCP servers behind one authenticated endpoint
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `2f08ef535af8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `b10fe58833d2` · [字段定义](../../DATASET.md)*

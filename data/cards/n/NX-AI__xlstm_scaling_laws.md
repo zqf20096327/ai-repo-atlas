@@ -1,6 +1,6 @@
 # NX-AI/xlstm_scaling_laws
 
-⭐ 25 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/xlstm_scaling_laws) · 组织维护
+⭐ 25 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NX-AI/xlstm_scaling_laws) · 组织维护
 
 **xLSTM 与 Transformer 缩放律研究的代码与数据仓库**
 

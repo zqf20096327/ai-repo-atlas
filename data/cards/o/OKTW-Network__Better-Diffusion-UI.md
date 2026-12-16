@@ -1,6 +1,6 @@
 # OKTW-Network/Better-Diffusion-UI
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OKTW-Network/Better-Diffusion-UI) · 组织维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/OKTW-Network/Better-Diffusion-UI) · 组织维护 · 中文 README
 
 **本機執行擴散生圖模型的網頁介面，電腦與手機皆可操作**
 

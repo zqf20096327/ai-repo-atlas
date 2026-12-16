@@ -1,6 +1,6 @@
 # zoompilot/jetlink
 
-⭐ 73 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zoompilot/jetlink) · [官网](https://zoompilot.ai/jetlink) · 个人维护
+⭐ 73 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zoompilot/jetlink) · [官网](https://zoompilot.ai/jetlink) · 个人维护
 
 **在电脑上运行 openpilot 大型驾驶模型的工具**
 

@@ -1,6 +1,6 @@
 # lokicorvus/crosspet
 
-⭐ 781 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lokicorvus/crosspet) · [官网](https://github.com/lokicorvus/crosspet/releases/latest) · 个人维护 · 中文 README
+⭐ 787 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/lokicorvus/crosspet) · [官网](https://github.com/lokicorvus/crosspet/releases/latest) · 个人维护 · 中文 README
 
 **跨 AI 桌宠：跟随你用的 AI 换形象、跟其工作状态做动作**
 

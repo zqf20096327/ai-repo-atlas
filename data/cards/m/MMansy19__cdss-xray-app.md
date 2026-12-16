@@ -1,6 +1,6 @@
 # MMansy19/cdss-xray-app
 
-⭐ 25 · TypeScript · 推送 2026-12-08 · [GitHub](https://github.com/MMansy19/cdss-xray-app) · [官网](https://cdss-xray-app.vercel.app) · 个人维护
+⭐ 25 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/MMansy19/cdss-xray-app) · [官网](https://cdss-xray-app.vercel.app) · 个人维护
 
 **胸部 X 光肺炎检测的临床决策支持全栈应用**
 

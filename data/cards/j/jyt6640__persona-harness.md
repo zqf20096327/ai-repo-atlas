@@ -1,6 +1,6 @@
 # jyt6640/persona-harness
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/jyt6640/persona-harness) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/jyt6640/persona-harness) · 个人维护 · 中文 README
 
 **约束 AI 编程代理完成度的证据门控 CLI 工作流**
 

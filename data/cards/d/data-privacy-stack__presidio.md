@@ -1,6 +1,6 @@
 # data-privacy-stack/presidio
 
-⭐ 12,320 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/data-privacy-stack/presidio) · [官网](https://presidio.dataprivacystack.org) · 组织维护
+⭐ 12,340 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/data-privacy-stack/presidio) · [官网](https://presidio.dataprivacystack.org) · 组织维护
 
 **文本与图像中敏感数据（PII）的检测、脱敏与匿名化 SDK**
 

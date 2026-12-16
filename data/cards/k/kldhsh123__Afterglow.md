@@ -1,6 +1,6 @@
 # kldhsh123/Afterglow
 
-⭐ 331 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/kldhsh123/Afterglow) · [官网](https://afterglow.kldhsh.top) · 个人维护 · 中文 README
+⭐ 332 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kldhsh123/Afterglow) · [官网](https://afterglow.kldhsh.top) · 个人维护 · 中文 README
 
 **用真实聊天记录经 RAG 构建本地 AI 陪伴应用**
 

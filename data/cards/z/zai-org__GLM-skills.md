@@ -1,6 +1,6 @@
 # zai-org/GLM-skills
 
-⭐ 483 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/zai-org/GLM-skills) · 组织维护 · 中文 README
+⭐ 482 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/zai-org/GLM-skills) · 组织维护 · 中文 README
 
 **GLM 系列模型官方技能合集：面向 AI 编码 agent 的技能包**
 

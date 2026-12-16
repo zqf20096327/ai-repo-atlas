@@ -1,6 +1,6 @@
 # tdspora/syngen
 
-⭐ 18 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/tdspora/syngen) · [官网](https://tdspora.ai/) · 组织维护
+⭐ 18 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/tdspora/syngen) · [官网](https://tdspora.ai/) · 组织维护
 
 **基于 VAE 的表格合成数据生成工具，供开发者造测试数据**
 

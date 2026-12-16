@@ -1,6 +1,6 @@
 # jrr996shujin-png/openclaw-seo-aeo-skills
 
-⭐ 12 · Shell · MIT · 推送 2026-02-26 · [GitHub](https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-02-26 · [GitHub](https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills) · 个人维护
 
 **给 OpenClaw 代理的 SEO/AEO 分析技能包：诊断、挖题、追踪、报告**
 

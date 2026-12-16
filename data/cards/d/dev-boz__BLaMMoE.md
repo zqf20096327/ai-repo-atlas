@@ -1,6 +1,6 @@
 # dev-boz/BLaMMoE
 
-⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dev-boz/BLaMMoE) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dev-boz/BLaMMoE) · 个人维护
 
 **让两个冻结 MoE 模型的专家通过潜空间翻译器互通的实验代码库**
 

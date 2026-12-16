@@ -1,6 +1,6 @@
 # TwelveTake-Studios/reaper-mcp
 
-⭐ 139 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
+⭐ 139 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
 
 **让 AI 助手通过 MCP 控制音乐软件 REAPER 的服务器**
 

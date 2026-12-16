@@ -1,6 +1,6 @@
 # arjun988/Kev
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/arjun988/Kev) · [官网](https://kev-notjev.vercel.app/) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/arjun988/Kev) · [官网](https://kev-notjev.vercel.app/) · 个人维护
 
 **自托管的 System One 决策引擎：把 LLM 变成带校准概率的类型化判定 API**
 

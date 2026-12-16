@@ -1,6 +1,6 @@
 # Convergeoeindicate/Flawless-Widescreen-Fixer
 
-⭐ 75 · 推送 2026-12-14 · [GitHub](https://github.com/Convergeoeindicate/Flawless-Widescreen-Fixer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 PC 游戏移植版修复超宽屏黑边与 FOV 的补丁工具**
 

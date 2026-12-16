@@ -1,6 +1,6 @@
 # sambuild04/screen-voice-agent
 
-⭐ 43 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sambuild04/screen-voice-agent) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sambuild04/screen-voice-agent) · 个人维护
 
 **macOS 语音优先 AI 桌面助手：看屏幕听音频并实时对话操控**
 

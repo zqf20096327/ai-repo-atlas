@@ -1,6 +1,6 @@
 # ZhouXiaolin/opencat
 
-⭐ 72 · Rust · 推送 2026-12-14 · [GitHub](https://github.com/ZhouXiaolin/opencat) · [官网](http://www.catcut.cc) · 个人维护 · 中文 README
+⭐ 71 · Rust · 推送 2026-12-14 · [GitHub](https://github.com/ZhouXiaolin/opencat) · [官网](http://www.catcut.cc) · 个人维护 · 中文 README
 
 **给 agent 的 JSX 视频渲染 CLI：描述画面即出 MP4**
 

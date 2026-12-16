@@ -1,6 +1,6 @@
 # radekwojpl2/session-observer
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护 · 中文 README
 
 **Claude Code 用户的会话实时可视化仪表盘插件**
 

@@ -1,6 +1,6 @@
 # INK-Q/agy-fast
 
-⭐ 5,704 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护 · 中文 README
+⭐ 5,768 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护 · 中文 README
 
 **给 Google Antigravity 提速的本地 MCP 插件：降低延迟与 token 消耗**
 

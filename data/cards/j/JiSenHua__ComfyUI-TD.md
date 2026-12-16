@@ -1,6 +1,6 @@
 # JiSenHua/ComfyUI-TD
 
-⭐ 168 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/JiSenHua/ComfyUI-TD) · 个人维护 · 中文 README
+⭐ 169 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/JiSenHua/ComfyUI-TD) · 个人维护 · 中文 README
 
 **将 ComfyUI 生成内容实时串流到 TouchDesigner 的自定义节点**
 

@@ -1,6 +1,6 @@
 # BrokkAi/bifrost
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/BrokkAi/bifrost) · [官网](http://bifrost.slopcop.com/) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BrokkAi/bifrost) · [官网](http://bifrost.slopcop.com/) · 组织维护
 
 **面向 AI 编码代理与编辑器的多语言静态分析工具箱**
 

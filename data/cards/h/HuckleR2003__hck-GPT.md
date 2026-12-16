@@ -1,6 +1,6 @@
 # HuckleR2003/hck-GPT
 
-⭐ 12 · Python · 推送 2026-06-04 · [GitHub](https://github.com/HuckleR2003/hck-GPT) · [官网](https://github.com/HuckleR2003/PC_Workman_HCK) · 个人维护
+⭐ 12 · Python · 推送 2026-06-04 · [GitHub](https://github.com/HuckleR2003/hck-GPT) · [官网](https://pcworkman.dev) · 个人维护
 
 **Windows 本地 AI 诊断助手：自然语言问答 PC 硬件状态**
 

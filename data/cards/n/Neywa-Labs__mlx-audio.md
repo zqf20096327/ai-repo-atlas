@@ -1,10 +1,10 @@
 # Neywa-Labs/mlx-audio
 
-⭐ 8,440 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
+⭐ 8,447 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
 
-**在 Apple Silicon 本地运行语音模型的开源库（TTS/STT/STS）**
+**给 Apple Silicon 用户提供本地语音生成识别的 MLX 库**
 
-基于 Apple MLX 框架的语音处理库，在 Mac（Apple Silicon）本地运行文本转语音、语音转文本、语音转语音、音乐生成与视频转音频任务。支持 30+ TTS 模型、20+ STT 模型、VAD/说话人分离与声源分离模型，提供命令行、Python API、带 3D 可视化的 Web 界面、OpenAI 兼容 REST API，以及用于 iOS/macOS 集成的 Swift 包；支持 3–8 比特量化。需要 Python 3.11+，pip/uv 安装或源码开发安装。
+基于 Apple MLX 框架的语音库，在 Apple Silicon 上本地运行 TTS、STT、STS，并支持音乐生成与视频转音频。提供 CLI、Python API、带 3D 可视化的 Web 界面、OpenAI 兼容 REST API 及 iOS/macOS 的 Swift 包，支持 3-8 位量化、语速调节与声音克隆。要求 macOS 与 Apple Silicon（M 系列芯片）、Python 3.11+，MIT 许可，由 Neywa Labs 维护。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TTS、STT、STS、音乐生成、视频转音频统一在一个引擎中
-- 针对 Apple Silicon M 系列芯片优化推理
-- 提供 OpenAI 兼容 REST API 与 Swift 包集成途径
-- 支持 3/4/6/8 比特量化与语音克隆
+- 支持 TTS、STT、STS、音乐生成与视频转音频五类任务
+- 收录数十种模型架构，含 VAD 与说话人分离
+- 提供 OpenAI 兼容 REST API 与 Swift 包
+- 支持 3/4/6/8 位量化与流式输出
 
 ## 适用场景
 
-- 在 Mac 本地生成多语言语音与克隆音色
-- 本地转录音频为带时间戳的文本
-- 搭建本地语音对话/实时语音交互应用
+- 在 Mac 上本地生成多语言语音与克隆音色
+- 本地转录音频并生成带时间戳/说话人标签的文本
+- 把语音能力集成到 iOS/macOS 应用
 
 ## 场景标签
 
-`语音合成` `语音识别` `语音 Agent` `多模态` · 领域:对话与助手
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5e4fe2572705` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c2a88c5ec2d4` · [字段定义](../../DATASET.md)*

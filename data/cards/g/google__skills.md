@@ -1,10 +1,10 @@
 # google/skills
 
-⭐ 26,093 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/skills) · 组织维护
+⭐ 26,147 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/skills) · 组织维护
 
-**为 AI Agent 提供的 Google 产品与云技术技能集合**
+**Google 官方 Agent Skills 集合：为 AI Agent 提供云产品操作技能**
 
-由 Google 维护的 Agent Skills 仓库，收录面向 Google 产品与技术的技能，含 Google Cloud 认证与入门、多产品解决方案、AI/ML（Agent Platform、Gemini、Genkit）、基础设施（GKE/Compute Engine/TPU）、数据库分析（BigQuery/Spanner）、开发者工具、安全与管理等十余类条目。通过 skills.sh 的 npx 命令安装，安装时选择具体技能、目标 agent 及项目或全局作用域，并支持更新与清理过时技能。
+Google 官方维护的 Agent Skills 仓库，收录面向 Google 产品与 Google Cloud 的技能包，按 Google Cloud 入门、多产品解决方案、AI/ML、基础设施、数据库与分析、开发者工具、应用开发、管理工具、Well-Architected Framework、安全与身份、托管、广告等类别组织，每项为可安装的技能条目。通过 npx skills add 一键安装，可选择具体技能、目标 Agent 与安装范围（项目或全局），并提供 npx skills update 更新与清理过期技能。
 
 ## 筛选速览
 
@@ -27,26 +27,24 @@
 
 ## 能力要点
 
-- 覆盖 Google Cloud、GKE、BigQuery、Gemini、广告 SDK 等十余类技能条目
-- npx skills add / update 安装与更新，可选项目或全局作用域
-- 安装时选择技能与目标 agent 进行配置
-- 含 Google Cloud Well-Architected Framework 六大支柱技能
+- 通过 npx skills add 安装，支持选择技能、目标 Agent 与项目/全局范围
+- npx skills update 支持批量更新并移除过期技能
+- 技能按 10+ 类别组织，覆盖 GKE、BigQuery、IAM、SecOps、Ads SDK 等 Google Cloud 产品
 
 ## 适用场景
 
-- 让 AI Agent 具备操作 Google Cloud 各产品的领域知识
-- 为团队按项目或全局批量配置 Google Cloud 技能
-- 排障场景：GKE/Compute Engine/TPU 故障诊断类技能
+- 为支持 Agent Skills 的 Agent 配置 Google Cloud 操作技能
+- 按 Well-Architected 各支柱为团队安装云架构最佳实践技能
+- 为 Agent 安装 BigQuery/GKE/Spanner 等产品的使用与排障技能
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: This repository contains Agent Skills for Google
 > L33: - **Getting started with Google Cloud**
-> L52: - **AI/ML**
 
 ## 星数曲线
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `651b9bf126a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9760c0f6de0f` · [字段定义](../../DATASET.md)*

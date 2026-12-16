@@ -1,6 +1,6 @@
 # vincentkoc/dotskills
 
-⭐ 111 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vincentkoc/dotskills) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vincentkoc/dotskills) · 个人维护
 
 **面向 Codex/OpenClaw 等 agent 的个人可复用技能集合仓库**
 

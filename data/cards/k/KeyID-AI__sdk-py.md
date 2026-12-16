@@ -1,6 +1,6 @@
 # KeyID-AI/sdk-py
 
-⭐ 297 · Python · 推送 2026-03-13 · [GitHub](https://github.com/KeyID-AI/sdk-py) · [官网](https://keyid.ai) · 组织维护
+⭐ 294 · Python · 推送 2026-03-13 · [GitHub](https://github.com/KeyID-AI/sdk-py) · [官网](https://keyid.ai) · 组织维护
 
 **为 AI agent 提供免注册免费邮箱的 Python SDK**
 

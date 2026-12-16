@@ -1,6 +1,6 @@
 # davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide
 
-⭐ 44 · 推送 2026-12-11 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 47 · 推送 2026-12-11 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向开发者的模型迁移期 API 支出控制指南（推广 CoreGold 虚拟卡）**
 

@@ -1,6 +1,6 @@
 # panguard-ai/panguard-ai
 
-⭐ 69 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/panguard-ai/panguard-ai) · [官网](https://panguard.ai) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/panguard-ai/panguard-ai) · [官网](https://panguard.ai) · 个人维护 · 中文 README
 
 **给 AI agent 的本地防火墙：安装前扫描 skill 与 MCP，运行时拦截工具调用**
 

@@ -1,6 +1,6 @@
 # vladsh18/claude-freehand
 
-⭐ 7 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vladsh18/claude-freehand) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vladsh18/claude-freehand) · 个人维护
 
 **以单个 bash 工具运行 Claude Code 的极简 shell 封装**
 

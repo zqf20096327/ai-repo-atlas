@@ -1,10 +1,10 @@
 # openai/openai-python
 
-⭐ 32,373 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
+⭐ 32,385 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
 
-**OpenAI API 官方 Python SDK：接入 OpenAI 模型的客户端库**
+**OpenAI API 的官方 Python SDK：让开发者调用 OpenAI 服务**
 
-官方 Python 库，从 Python 3.10+ 应用访问 OpenAI REST API，由 OpenAPI 规范自动生成。提供全部请求参数与响应字段的类型定义、同步与异步客户端（基于 HTTPX2）、SSE 流式响应、Realtime WebSocket 接口、自动分页、文件上传、webhook 签名验证与结构化错误处理。另支持工作负载身份认证（Kubernetes/Azure/GCP 短期令牌与 X.509 mTLS）。通过 pip 从 PyPI 安装，使用需 OpenAI API key。
+OpenAI 官方发布的 Python 库，提供对 OpenAI REST API 的访问，要求 Python 3.10+，由 OpenAPI 规范生成。包含全部请求参数与响应字段的类型定义、同步与异步客户端（基于 HTTPX2）、流式 SSE 响应、自动分页、文件上传、webhook 签名校验，以及 Kubernetes/Azure/GCP 工作负载身份与 X.509 mTLS 等认证方式，并覆盖 Realtime WebSocket API 与错误处理。通过 PyPI 安装。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@
 
 ## 能力要点
 
-- 同步与异步双客户端，含类型定义与编辑器自动补全
-- SSE 流式响应与 Realtime WebSocket（文本/音频、function calling）
-- 自动分页、文件上传与 webhook 签名验证
-- 工作负载身份认证：K8s/Azure/GCP 短期令牌与 X.509 mTLS
+- 提供同步与异步客户端（HTTPX2，可选 aiohttp 传输）
+- 支持流式 SSE 响应与自动分页迭代器
+- 工作负载身份认证：K8s 服务账号、Azure 托管标识、GCP、X.509 mTLS
+- 提供 webhook 签名校验与 TypedDict/Pydantic 类型定义
 
 ## 适用场景
 
-- 在 Python 应用中调用 OpenAI 模型生成文本、分析图像
-- 构建低延迟多模态实时语音对话应用
-- 在云环境（K8s/Azure/GCP）中以短期令牌安全接入 API
-- 处理 webhook 事件并验证其来源
+- 在 Python 应用中调用 OpenAI 模型生成文本
+- 构建低延迟多模态实时对话应用（Realtime API）
+- 在云环境（K8s/Azure/GCP）中以短期令牌认证接入 API
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/客户端 SDK
 
 ## 证据(README 行号)
 
+> L1: # OpenAI Python API library
 > L5: The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+
-> L7: and offers both synchronous and asynchronous clients powered by HTTPX2.
-> L9: It is generated from our OpenAPI specification.
+> L19: pip install openai
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c60c8e7fefdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fcda708c5cce` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dceoy/mt5api
 
-⭐ 10 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dceoy/mt5api) · [官网](https://dceoy.github.io/mt5api/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dceoy/mt5api) · [官网](https://dceoy.github.io/mt5api/) · 个人维护
 
 **给 AI agent 提供的 MetaTrader 5 REST API 服务**
 

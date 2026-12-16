@@ -1,6 +1,6 @@
 # IBM/aihwkit
 
-⭐ 537 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/IBM/aihwkit) · [官网](https://aihwkit.readthedocs.io) · 组织维护
+⭐ 538 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/IBM/aihwkit) · [官网](https://aihwkit.readthedocs.io) · 组织维护
 
 **面向 AI 研究者的模拟存内计算器件模拟与训练工具包**
 

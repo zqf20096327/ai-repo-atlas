@@ -1,6 +1,6 @@
 # dasmehdix/drone-dataset
 
-⭐ 137 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dasmehdix/drone-dataset) · 个人维护
+⭐ 136 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dasmehdix/drone-dataset) · 个人维护
 
 **面向无人机检测任务的无人机图像标注数据集及配套工具**
 

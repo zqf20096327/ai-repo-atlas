@@ -1,6 +1,6 @@
 # QuantiusBenignus/blurt
 
-⭐ 111 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/QuantiusBenignus/blurt) · [官网](https://extensions.gnome.org/extension/6742/blurt/) · 个人维护
+⭐ 110 · JavaScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/QuantiusBenignus/blurt) · [官网](https://extensions.gnome.org/extension/6742/blurt/) · 个人维护
 
 **GNOME Shell 离线语音转文字输入扩展**
 

@@ -1,6 +1,6 @@
 # cbratkovics/fantasy-football-ai
 
-⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cbratkovics/fantasy-football-ai) · [官网](https://fantasy-football-ai.vercel.app) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cbratkovics/fantasy-football-ai) · [官网](https://fantasy-football-ai.vercel.app) · 个人维护
 
 **面向NFL梦幻橄榄球玩家的每周得分预测与决策工具**
 

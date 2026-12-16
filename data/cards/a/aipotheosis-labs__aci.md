@@ -1,6 +1,6 @@
 # aipotheosis-labs/aci
 
-⭐ 4,947 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/aipotheosis-labs/aci) · [官网](https://www.aci.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI Agent 接入 600+ 工具的开源工具调用平台**
 
@@ -11,7 +11,7 @@ ACI.dev 是一个开源工具调用平台，为 agentic IDE 或自定义 AI Agen
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

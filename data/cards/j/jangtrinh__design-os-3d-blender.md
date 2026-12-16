@@ -1,6 +1,6 @@
 # jangtrinh/design-os-3d-blender
 
-⭐ 146 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jangtrinh/design-os-3d-blender) · [官网](https://jangtrinh.github.io/design-os-3d-blender/) · 个人维护
+⭐ 147 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jangtrinh/design-os-3d-blender) · [官网](https://jangtrinh.github.io/design-os-3d-blender/) · 个人维护
 
 **让编码 agent 通过 MCP 在 Blender 中建模并交付可打印零件**
 

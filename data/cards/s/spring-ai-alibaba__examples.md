@@ -1,6 +1,6 @@
 # spring-ai-alibaba/examples
 
-⭐ 2,946 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/spring-ai-alibaba/examples) · [官网](https://java2ai.com) · 组织维护 · 中文 README
+⭐ 2,949 · Java · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/spring-ai-alibaba/examples) · [官网](https://java2ai.com) · 组织维护 · 中文 README
 
 **Java 开发者的 Spring AI Alibaba 框架用法示例集**
 

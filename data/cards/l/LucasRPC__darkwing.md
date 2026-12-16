@@ -1,6 +1,6 @@
 # LucasRPC/darkwing
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LucasRPC/darkwing) · [官网](https://lucasrpc.github.io/darkwing/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LucasRPC/darkwing) · [官网](https://lucasrpc.github.io/darkwing/) · 个人维护
 
 **本地优先的 AI 编码 agent 运行壳，统一接入本地与云端 LLM**
 

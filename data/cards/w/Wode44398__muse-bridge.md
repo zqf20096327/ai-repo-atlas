@@ -1,6 +1,6 @@
 # Wode44398/muse-bridge
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Wode44398/muse-bridge) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Wode44398/muse-bridge) · 个人维护 · 中文 README
 
 **在 Muse VM 上一键部署 Claude Code 与多模型 agent 工作台**
 

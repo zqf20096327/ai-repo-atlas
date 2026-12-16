@@ -1,6 +1,6 @@
 # huggingface/gym-hil
 
-⭐ 242 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/gym-hil) · 组织维护
+⭐ 243 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/gym-hil) · 组织维护
 
 **人在回路强化学习的 gymnasium 环境套件，兼容 LeRobot**
 

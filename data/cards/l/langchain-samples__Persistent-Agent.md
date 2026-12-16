@@ -1,6 +1,6 @@
 # langchain-samples/Persistent-Agent
 
-⭐ 242 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langchain-samples/Persistent-Agent) · 组织维护
+⭐ 244 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langchain-samples/Persistent-Agent) · 组织维护
 
 **面向企业团队的 Slack 常驻目标型 AI 助手**
 

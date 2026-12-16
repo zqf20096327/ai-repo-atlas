@@ -1,6 +1,6 @@
 # emarco177/langchain-course
 
-⭐ 1,847 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 1,849 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
 **面向开发者的 LangChain/LangGraph 实战课程项目仓库**
 

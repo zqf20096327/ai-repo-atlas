@@ -1,6 +1,6 @@
 # zou-group/collaborative-intelligence
 
-⭐ 33 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zou-group/collaborative-intelligence) · [官网](https://zou-group.github.io/collaborative-intelligence/) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zou-group/collaborative-intelligence) · [官网](https://zou-group.github.io/collaborative-intelligence/) · 组织维护
 
 **评测 AI agent 作为团队成员协作表现的 benchmark**
 

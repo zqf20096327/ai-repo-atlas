@@ -1,10 +1,10 @@
 # valqore/valqore
 
-⭐ 1,555 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/valqore/valqore) · [官网](https://www.valqore.io) · 组织维护
+⭐ 1,554 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/valqore/valqore) · [官网](https://www.valqore.io) · 组织维护
 
-**扫描 K8s/Terraform/云资源的基础设施治理引擎，输出评分与放行/拦截裁决**
+**扫描 K8s/Terraform/云资源的治理引擎，输出评分与放行裁决**
 
-基础设施治理引擎：扫描 Kubernetes 清单、Terraform 配置与云资源，按 1,431 条内置规则与 19 个合规包返回 0-100 评分和 PASS/BLOCK 裁决，覆盖安全、成本（FinOps）、碳排（GreenOps）、合规与 AI 治理。核心确定性引擎免密钥免费运行，仅需 Docker；AI 扫描、自然语言对话等功能需授权的独立镜像，内嵌离线模型。提供五种运行面：CLI/Docker、Helm 安装的 K8s 准入控制、VS Code 与 Freelens 扩展、以及 137 个治理工具的 MCP 接口。
+以规则引擎形式对 Kubernetes 清单、Terraform 配置和云资源做治理扫描，内置 1,432 条规则与 19 个合规包（安全、成本、碳排、AI 治理等），返回 0-100 评分与 PASS/BLOCK 类裁决。以 Docker 镜像分发，无需配置；核心引擎免费且令牌无关，AI 扫描与对话功能需授权镜像并提供离线模型。还提供 Helm 准入控制、VS Code/Freelens 扩展及 MCP 接口。面向 DevOps、平台与合规团队。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 1,431 条规则、19 个合规包（含 EU AI Act、OWASP Agentic、HIPAA、SOC2 等）
-- K8s 原生 8 个 ValidatingAdmissionPolicy 准入控制，引擎不在数据路径上
-- agent-audit/agent-gate 对 AI agent 治理姿态打分并拦截变更，可导出 OSCAL
-- GreenOps：77 个云区域电网碳强度数据、CO2e 估算与碳预算
+- 1,432 条内置规则、19 个合规包（含 EU AI Act、OWASP Agentic 等）
+- agent-audit/agent-gate 对 AI agent 变更做治理评分与拦截
+- GreenOps：77 个云区域的电网碳强度数据与碳预算
+- 镜像经 cosign 签名并附 SPDX SBOM
 
 ## 适用场景
 
-- CI 流水线中对部署清单做安全/成本/合规门禁
-- K8s 集群准入时拦截不合规的 AI agent 工作负载
-- PR 阶段阻止超出预算基线的基础设施变更
-- 为审计准备 HIPAA/ISO 等合规证据包
+- 在 CI 流水线里对部署清单做安全与成本门禁
+- 审计集群中已运行的 AI agent 的治理状态
+- 给 Terraform 变更设成本与爆炸半径上限
+- 导出 HIPAA/SOC2 等合规证据包
 
 ## 场景标签
 
- · 领域:DevOps/云基础设施治理
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: Valqore is an infrastructure governance engine that scans Kubernetes manifests, Terraform configurations, and cloud
-> L84: - **AI Scan** — one command runs evaluate + drift detection + AI-powered explanation. The AI image includes a fine-
-> L98: |`ghcr.io/valqore/engine:latest`|**Free, public, tokenless**|All 1,431 rules, scoring, drift, billing, compliance, 
+> L86: - **AI Scan** — one command runs evaluate + drift detection + AI-powered explanation. The AI image includes a fine-
+> L93: The only requirement is Docker (Linux, macOS, or Windows). **No key, no signup** for the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `cacda50ade1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `70f04218ba71` · [字段定义](../../DATASET.md)*

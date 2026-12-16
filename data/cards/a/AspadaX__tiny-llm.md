@@ -1,6 +1,6 @@
 # AspadaX/tiny-llm
 
-⭐ 45 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/AspadaX/tiny-llm) · 个人维护
+⭐ 46 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/AspadaX/tiny-llm) · 个人维护
 
 **Rust 手写 MiniCPM5-1B 极简推理引擎，附 TUI 可视化**
 

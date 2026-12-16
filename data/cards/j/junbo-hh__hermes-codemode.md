@@ -1,6 +1,6 @@
 # junbo-hh/hermes-codemode
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/junbo-hh/hermes-codemode) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/junbo-hh/hermes-codemode) · 个人维护 · 中文 README
 
 **Hermes Agent 插件：让模型写 JS 在沙箱里编排工具调用**
 

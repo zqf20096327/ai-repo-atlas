@@ -1,6 +1,6 @@
 # js-lee-AI/awesome-agent-loop-papers
 
-⭐ 13 · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/js-lee-AI/awesome-agent-loop-papers) · [官网](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护
+⭐ 13 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/js-lee-AI/awesome-agent-loop-papers) · [官网](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护
 
 **面向 agent 研究者与工程师的 agent loop 论文与开源资源阅读清单**
 

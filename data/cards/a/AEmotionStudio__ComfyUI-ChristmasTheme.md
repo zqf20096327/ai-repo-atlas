@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-ChristmasTheme
 
-⭐ 45 · TypeScript · GPL-3.0 · 推送 2026-04-09 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-ChristmasTheme) · [官网](https://aemotionstudio.org/) · 组织维护
+⭐ 46 · TypeScript · GPL-3.0 · 推送 2026-04-09 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-ChristmasTheme) · [官网](https://aemotionstudio.org/) · 组织维护
 
 **为 ComfyUI 添加圣诞节视觉主题的自定义节点扩展**
 

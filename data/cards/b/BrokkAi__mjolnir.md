@@ -1,6 +1,6 @@
 # BrokkAi/mjolnir
 
-⭐ 143 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
+⭐ 143 · Go · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
 
 **给多编码 Agent 用户统一管理会话、环境与配额的控制台**
 

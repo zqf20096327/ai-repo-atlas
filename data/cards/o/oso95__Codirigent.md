@@ -1,6 +1,6 @@
 # oso95/Codirigent
 
-⭐ 109 · Rust · GPL-3.0 · 推送 2026-07-09 · [GitHub](https://github.com/oso95/Codirigent) · [官网](https://codirigent.dev/) · 个人维护 · 中文 README
+⭐ 110 · Rust · GPL-3.0 · 推送 2026-07-09 · [GitHub](https://github.com/oso95/Codirigent) · [官网](https://codirigent.dev/) · 个人维护 · 中文 README
 
 **并排运行多个 AI 编码 CLI 的终端工作区（Rust/TUI）**
 

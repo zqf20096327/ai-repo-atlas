@@ -1,6 +1,6 @@
 # KeyID-AI/agent-kit
 
-⭐ 651 · JavaScript · 推送 2026-03-13 · [GitHub](https://github.com/KeyID-AI/agent-kit) · [官网](https://keyid.ai) · 组织维护
+⭐ 649 · JavaScript · 推送 2026-03-13 · [GitHub](https://github.com/KeyID-AI/agent-kit) · [官网](https://keyid.ai) · 组织维护
 
 **给 Claude/Cursor 等 MCP 客户端接入真实邮箱的 27 个工具服务**
 

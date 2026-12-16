@@ -1,6 +1,6 @@
 # basicmachines-co/basic-memory
 
-⭐ 4,950 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/basicmachines-co/basic-memory) · [官网](https://basicmemory.com) · 组织维护
+⭐ 4,963 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/basicmachines-co/basic-memory) · [官网](https://basicmemory.com) · 组织维护
 
 **给 AI 客户端提供 Markdown 本地持久记忆的 MCP 服务器**
 

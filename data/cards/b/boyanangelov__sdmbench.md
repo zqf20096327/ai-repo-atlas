@@ -1,6 +1,6 @@
 # boyanangelov/sdmbench
 
-⭐ 20 · R · MIT · 推送 2026-03-16 · [GitHub](https://github.com/boyanangelov/sdmbench) · 个人维护
+⭐ 19 · R · MIT · 推送 2026-03-16 · [GitHub](https://github.com/boyanangelov/sdmbench) · 个人维护
 
 **物种分布模型（SDM）基准评测的 R 工作流与 GUI**
 

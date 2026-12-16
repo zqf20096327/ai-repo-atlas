@@ -1,6 +1,6 @@
 # ARahim3/mlx-dspark
 
-⭐ 819 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ARahim3/mlx-dspark) · [官网](https://arahim.dev/mlx-dspark/) · 个人维护
+⭐ 820 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ARahim3/mlx-dspark) · [官网](https://arahim.dev/mlx-dspark/) · 个人维护
 
 **给 Mac/Apple Silicon 用户提供无损加速本地 LLM 解码的推理工具**
 

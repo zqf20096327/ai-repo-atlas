@@ -1,6 +1,6 @@
 # mensfeld/llm-docs-builder
 
-⭐ 96 · Ruby · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mensfeld/llm-docs-builder) · 个人维护
+⭐ 96 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mensfeld/llm-docs-builder) · 个人维护
 
 **为 LLM/RAG 优化 markdown 文档并生成 llms.txt 的工具**
 

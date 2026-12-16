@@ -1,6 +1,6 @@
 # bahdotsh/hopchat
 
-⭐ 15 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bahdotsh/hopchat) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bahdotsh/hopchat) · 个人维护
 
 **局域网端到端加密终端聊天应用，附带本地 AI 与智能家居控制**
 

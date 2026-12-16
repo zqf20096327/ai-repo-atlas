@@ -1,6 +1,6 @@
 # dataforseo/mcp-server-typescript
 
-⭐ 268 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dataforseo/mcp-server-typescript) · [官网](http://dataforseo.com/) · 组织维护
+⭐ 269 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dataforseo/mcp-server-typescript) · [官网](http://dataforseo.com/) · 组织维护
 
 **让 LLM agent 浏览 DataForSEO API 文档并调用的 MCP 服务器**
 

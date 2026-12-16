@@ -1,6 +1,6 @@
 # DevEmperor/DictateKeyboard
 
-⭐ 367 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DevEmperor/DictateKeyboard) · [官网](https://dictatekeyboard.com) · 个人维护
+⭐ 368 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DevEmperor/DictateKeyboard) · [官网](https://dictatekeyboard.com) · 个人维护
 
 **Android AI 键盘：任意应用内语音转写与 AI 改写**
 

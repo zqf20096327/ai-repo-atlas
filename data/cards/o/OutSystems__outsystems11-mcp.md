@@ -1,6 +1,6 @@
 # OutSystems/outsystems11-mcp
 
-⭐ 42 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
+⭐ 42 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
 
 **让编码 Agent 读写 OutSystems 11 应用的 MCP 技能包**
 

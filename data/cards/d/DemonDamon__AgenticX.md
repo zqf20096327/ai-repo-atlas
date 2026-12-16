@@ -1,10 +1,10 @@
 # DemonDamon/AgenticX
 
-⭐ 1,374 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DemonDamon/AgenticX) · [官网](https://www.agxbuilder.com/) · 组织维护 · 中文 README
+⭐ 1,380 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DemonDamon/AgenticX) · [官网](https://www.agxbuilder.com/) · 组织维护 · 中文 README
 
-**面向开发者的多智能体技术栈：SDK、CLI 与桌面工作台**
+**面向开发者的统一多 Agent 平台：SDK、CLI、桌面工作区与企业网关**
 
-提供覆盖 Python Agent Runtime、Near Desktop 桌面应用与 Enterprise 版的统一智能体技术栈。核心包含基于 12-Factor Agents 的执行引擎、Meta-Agent 编排、图式工作流、工具系统与 MCP Hub、分层记忆、知识库（GraphRAG）、技能自演化、沙箱与安全层、监控评测框架。开发者可经 pip 安装核心包或使用 agx CLI 与 FastAPI Studio Server；桌面端默认连接本地 agx serve，Enterprise 部分组件（Cluster Runtime 等）仍在规划或 MVP 阶段。
+提供覆盖三层产品形态的 Agent 技术栈：Python SDK 与 agx CLI 构成核心运行时（编排、工具、MCP、记忆、知识库、Skills、沙箱、可观测性与评估）；Near Desktop 为 Electron 本地优先多 Agent 工作区，默认连接本地 agx serve；Enterprise 版提供门户、管理台与 Go AI Gateway（认证、策略、配额、审计）。支持 Meta-Agent 调度、15+ 模型提供方、A2A 协议、技能自演化与长期自主编码编排。核心包声明 32 个直接依赖，重依赖（torch、pandas 等）为可选 extras。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Python SDK + agx CLI + Studio Server 三种开发入口，核心包 32 个直接依赖
-- 15+ LLM 提供商适配，含响应缓存与故障转移路由
+- Python SDK + agx CLI + Near Desktop + Enterprise 三形态共享能力核心
+- 15+ LLM 提供方接入，含响应缓存与 failover 路由
 - MCP Hub 多服务器聚合与沙箱内 MCP 网关
-- 分层记忆、GraphRAG 知识库与技能自演化生命周期
+- 分层记忆系统与 GraphRAG 知识库、多脑检索架构
 
 ## 适用场景
 
-- 构建多智能体协作与编排应用
-- 搭建带记忆与知识库检索的智能体服务
-- 在企业内网部署带治理与审计的智能体网关
-- 长时间自主编码任务的编排与状态管理
+- 用 Python SDK 构建多 Agent 协作与工具调用应用
+- 在本地桌面工作区管理多 Agent 会话与知识库
+- 企业内部署带认证、配额与审计的模型网关
+- 运行长期自主编码任务的编排与状态管理
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` `模型网关` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: **AgenticX** provides a unified, scalable, production-ready agent technology stack. Developers can build directly w
 > L26: - **AgenticX Core / Runtime**: Python SDK, Studio Server, and Agent Runtime for orchestration, tools, MCP, memory, 
+> L43: - **LLM Providers**: 15+ providers — OpenAI, Anthropic, Ollama, Gemini, Kimi/Moonshot, MiniMax, Ark/VolcEngine, Zhi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ceca9a107c80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b18c2219bb2e` · [字段定义](../../DATASET.md)*

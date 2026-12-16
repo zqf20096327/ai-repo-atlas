@@ -1,6 +1,6 @@
 # The-AI-Alliance/open-trusted-data-initiative
 
-⭐ 21 · Jupyter Notebook · 推送 2026-12-14 · [GitHub](https://github.com/The-AI-Alliance/open-trusted-data-initiative) · [官网](https://the-ai-alliance.github.io/open-trusted-data-initiative/) · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/The-AI-Alliance/open-trusted-data-initiative) · [官网](https://the-ai-alliance.github.io/open-trusted-data-initiative/) · 组织维护
 
 **AI 联盟的开放可信数据集目录计划：为 LLM 训练提供可信数据**
 

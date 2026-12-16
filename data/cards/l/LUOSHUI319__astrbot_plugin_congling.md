@@ -1,6 +1,6 @@
 # LUOSHUI319/astrbot_plugin_congling
 
-⭐ 14 · Python · 推送 2026-12-02 · [GitHub](https://github.com/LUOSHUI319/astrbot_plugin_congling) · [官网](https://github.com/LUOSHUI319/astrbot_plugin_congling) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-12-15 · [GitHub](https://github.com/LUOSHUI319/astrbot_plugin_congling) · [官网](https://github.com/LUOSHUI319/astrbot_plugin_congling) · 个人维护 · 中文 README
 
 **AstrBot 插件：让 QQ 陪伴机器人聊得像人、会记会睡会做梦**
 

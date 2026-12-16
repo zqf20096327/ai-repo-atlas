@@ -1,6 +1,6 @@
 # HKUDS/nanobot
 
-⭐ 50,771 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
+⭐ 50,782 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
 
 **自托管的轻量个人 AI agent 工作台（WebUI/TUI/聊天渠道）**
 

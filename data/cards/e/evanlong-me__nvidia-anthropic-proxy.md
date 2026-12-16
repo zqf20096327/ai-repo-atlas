@@ -1,6 +1,6 @@
 # evanlong-me/nvidia-anthropic-proxy
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/evanlong-me/nvidia-anthropic-proxy) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/evanlong-me/nvidia-anthropic-proxy) · 个人维护 · 中文 README
 
 **让 Claude Code 使用 NVIDIA NIM 及 OpenAI 兼容 API 的代理**
 

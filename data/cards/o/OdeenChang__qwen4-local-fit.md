@@ -1,6 +1,6 @@
 # OdeenChang/qwen4-local-fit
 
-⭐ 20 · Python · 推送 2026-12-06 · [GitHub](https://github.com/OdeenChang/qwen4-local-fit) · [官网](https://odeenchang.github.io/qwen4-local-fit/) · 个人维护
+⭐ 21 · Python · 推送 2026-12-06 · [GitHub](https://github.com/OdeenChang/qwen4-local-fit) · [官网](https://odeenchang.github.io/qwen4-local-fit/) · 个人维护
 
 **为本地部署者计算 Qwen4-35B-A3B 内存适配并生成 llama.cpp 命令**
 

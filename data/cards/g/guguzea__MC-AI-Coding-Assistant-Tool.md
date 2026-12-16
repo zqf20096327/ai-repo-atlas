@@ -1,6 +1,6 @@
 # guguzea/MC-AI-Coding-Assistant-Tool
 
-⭐ 153 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/guguzea/MC-AI-Coding-Assistant-Tool) · 个人维护 · 中文 README
+⭐ 153 · HTML · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/guguzea/MC-AI-Coding-Assistant-Tool) · 个人维护 · 中文 README
 
 **本地 MCP 工具库，让 AI 编程助手正确编写 Minecraft 模组**
 

@@ -1,6 +1,6 @@
 # neeru24/Agri-Vision
 
-⭐ 25 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/neeru24/Agri-Vision) · [官网](https://agri-vision-3.onrender.com/) · 个人维护
+⭐ 26 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/neeru24/Agri-Vision) · [官网](https://agri-vision-3.onrender.com/) · 个人维护
 
 **面向棉农与科研者的棉花图像生长阶段与病害检测系统**
 

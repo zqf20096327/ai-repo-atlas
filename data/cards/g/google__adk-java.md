@@ -1,10 +1,10 @@
 # google/adk-java
 
-⭐ 1,805 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google/adk-java) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 1,806 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/adk-java) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
-**Java 开发者构建与部署 AI Agent 的代码优先工具包**
+**面向开发者的 Java 版 AI Agent 构建工具包**
 
-Google 开源的 Java 版 Agent Development Kit：开发者以代码优先方式定义 Agent 行为、编排与工具调用，支持预置工具、自定义函数、OpenAPI 规格接入，可组合多 Agent 层级系统，并内置开发 UI 用于测试、调试与展示。与 Google Cloud 服务及 Google 生态工具集成，支持 A2A 协议实现远程 Agent 间通信。通过 Maven 依赖引入；部分特性（如 Agent 评估）标注为即将推出。
+Google 开源的代码优先 Java 工具包，用于构建、评估和部署 AI Agent。通过在 Java 代码中直接定义 Agent 行为、编排与工具使用，支持调试、版本化和从本地到云端的部署；提供预构建工具、自定义函数、OpenAPI 规范接入，支持多 Agent 层级组合，内置开发 UI 用于测试与调试，并与 Google Cloud 服务及 A2A 协议集成。与 Python ADK 共享相同功能与接口，Agent 评估功能标注为即将推出。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ Google 开源的 Java 版 Agent Development Kit：开发者以代码优先方式
 ## 能力要点
 
 - 代码优先：在 Java 中直接定义 Agent 逻辑、工具与编排
-- 模块化多 Agent 系统，可组合专用 Agent 层级
-- 内置开发 UI 用于测试、评估与调试 Agent
+- 多 Agent 系统：可组合多个专项 Agent 为层级结构
+- 内置开发 UI 支持 Agent 测试、调试与展示
 - 集成 A2A 协议实现远程 Agent 间通信
 
 ## 适用场景
 
-- 在 Java 技术栈中构建与 Google Cloud 紧密集成的 AI Agent
-- 组合多个专用 Agent 构建多 Agent 应用
-- 使用内置开发 UI 调试和展示 Agent
+- 用 Java 构建 Agent 应用
+- 组合多个专项 Agent 构建多 Agent 系统
+- 通过 A2A 协议实现远程 Agent 通信
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Google 开源的 Java 版 Agent Development Kit：开发者以代码优先方式
 
 ## 证据(README 行号)
 
-> L10:  An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexi
 > L19: Agent Development Kit (ADK) is designed for developers seeking fine-grained
-> L81: For remote agent-to-agent communication, ADK integrates with the
+> L21: integrated with services in Google Cloud. It allows you to define agent
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `906b4f7fb3ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `994f09fbac87` · [字段定义](../../DATASET.md)*

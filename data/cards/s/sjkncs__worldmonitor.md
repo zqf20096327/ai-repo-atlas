@@ -1,6 +1,6 @@
 # sjkncs/worldmonitor
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/sjkncs/worldmonitor) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/sjkncs/worldmonitor) · 个人维护 · 中文 README
 
 **实时全球情报仪表盘：新闻聚合、地缘监控与 AI 简报**
 

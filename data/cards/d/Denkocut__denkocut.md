@@ -1,6 +1,6 @@
 # Denkocut/denkocut
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 个人维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 个人维护
 
 **口播视频创作者的 AI 剪辑工具：agent 经 CLI/MCP 自动剪出成片**
 

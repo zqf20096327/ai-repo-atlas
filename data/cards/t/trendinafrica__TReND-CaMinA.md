@@ -1,6 +1,6 @@
 # trendinafrica/TReND-CaMinA
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-07-06 · [GitHub](https://github.com/trendinafrica/TReND-CaMinA) · [官网](https://trendinafrica.org/trend-camina/) · 组织维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-07-06 · [GitHub](https://github.com/trendinafrica/TReND-CaMinA) · [官网](https://trendinafrica.org/trend-camina/) · 组织维护
 
 **面向非洲学生的计算神经科学与机器学习课程代码练习库**
 

@@ -1,6 +1,6 @@
 # ZorQelis-AI/soreqen-code
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/ZorQelis-AI/soreqen-code) · [官网](https://code.soreqen.com) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ZorQelis-AI/soreqen-code) · [官网](https://code.soreqen.com) · 组织维护
 
 **终端里的自主编码 agent：规划、改码、跑测试并自检汇报**
 
