@@ -1,6 +1,6 @@
 # xirui-li/DrAttack
 
-⭐ 76 · JavaScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/xirui-li/DrAttack) · [官网](https://xirui-li.github.io/DrAttack/) · 组织维护
+⭐ 77 · JavaScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/xirui-li/DrAttack) · [官网](https://xirui-li.github.io/DrAttack/) · 组织维护
 
 **论文官方实现：通过提示分解重构对 LLM 实施越狱攻击**
 
@@ -45,12 +45,12 @@ DrAttack 论文的官方代码与数据仓库，实现一种提示分解式越�
 ```mermaid
 xychart-beta
     title "xirui-li/DrAttack 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 73 --> 77
-    line [74, 75, 76, 76]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 73 --> 78
+    line [74, 75, 76, 77]
 ```
 
-2026-11-16 74 → 2026-12-15 76（+2）
+2026-11-17 74 → 2026-12-16 77（+3）
 
 
 ---

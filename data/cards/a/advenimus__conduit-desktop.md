@@ -45,13 +45,13 @@ Electron 桌面应用，管理 SSH、RDP、VNC 与 Web 会话，凭据存于本�
 
 ```mermaid
 xychart-beta
-    title "advenimus/conduit-desktop 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
+    title "advenimus/conduit-desktop 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-15", "2026-12-16"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-16 21 → 2026-12-15 23（+2）
+2026-11-17 21 → 2026-12-16 23（+2）
 
 
 ---

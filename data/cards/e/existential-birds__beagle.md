@@ -1,6 +1,6 @@
 # existential-birds/beagle
 
-⭐ 92 · Shell · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/existential-birds/beagle) · [官网](https://existentialbirds.com) · 个人维护
+⭐ 93 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/existential-birds/beagle) · [官网](https://existentialbirds.com) · 个人维护
 
 **面向编码 agent 的 85 个框架感知开发技能仓库**
 
@@ -46,12 +46,12 @@ Beagle 是一个 Agent Skills 技能集合仓库，收录 85 个按 10 个领域
 ```mermaid
 xychart-beta
     title "existential-birds/beagle 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 87 --> 93
-    line [88, 89, 90, 91, 92, 92]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 87 --> 94
+    line [88, 89, 90, 91, 92, 93]
 ```
 
-2026-11-16 88 → 2026-12-15 92（+4）
+2026-11-17 88 → 2026-12-16 93（+5）
 
 
 ---

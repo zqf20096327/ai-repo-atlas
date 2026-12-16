@@ -1,6 +1,6 @@
 # Kordi-AI/Multi-User-LLM-Agent
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Kordi-AI/Multi-User-LLM-Agent) · [官网](https://arxiv.org/abs/2604.08567) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Kordi-AI/Multi-User-LLM-Agent) · [官网](https://arxiv.org/abs/2604.08567) · 组织维护
 
 **多用户 LLM Agent 评测基准与训练框架（论文官方代码）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kordi-AI/Multi-User-LLM-Agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lovelybbq/comfyui-custom-node-color
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lovelybbq/comfyui-custom-node-color) · 个人维护
+⭐ 32 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lovelybbq/comfyui-custom-node-color) · 个人维护
 
 **ComfyUI 节点颜色自定义扩展：可视化取色器与 HEX/RGB 工具节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lovelybbq/comfyui-custom-node-color 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-16 32 → 2026-12-15 32（+0）
+2026-11-17 32 → 2026-12-16 32（+0）
 
 
 ---

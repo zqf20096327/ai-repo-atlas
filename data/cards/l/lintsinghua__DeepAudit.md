@@ -1,10 +1,10 @@
 # lintsinghua/DeepAudit
 
-⭐ 7,428 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
+⭐ 7,435 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
 
-**让非专业者也能运行的 AI 多智能体代码安全审计平台**
+**面向开发者的多智能体代码安全审计工具，自动挖掘漏洞并沙箱验证**
 
-DeepAudit 是一个多智能体代码安全审计系统：导入 Git 仓库或 ZIP 后，先以 Tree-sitter AST、SQLite FTS5 与调用图构建确定性代码索引，再按 6 阶段对抗式流程（Baseline→Architect→Parallel Hunt→Critic→Verifier→Report）执行审计，HardGate 校验引用、Verifier 在 Docker 沙箱中做 PoC 验证，最终导出 Markdown/JSON/HTML/PDF 报告。提供 Web 界面（React+FastAPI）、双语 UI、项目管理与粘贴片段的即时分析，面向需要代码安全审计的开发者与团队。
+DeepAudit v4.0.0 是一个 AI 驱动的代码安全审计平台：导入 Git 仓库或 ZIP 归档后，用 Tree-sitter AST、SQLite FTS5、调用图等确定性代码索引替代 RAG，通过 Baseline→Architect→Parallel Hunt→Critic→Verifier→Report 六阶段对抗式多智能体流程产出漏洞发现，每条引用经 HardGate 对源码校验，Verifier 在 Docker 沙箱中做 PoC 回归验证。支持 Markdown/JSON/HTML/PDF 报告导出、增量断点续跑、GitHub/GitLab/Gitea 项目导入与双语界面。技术栈为 FastAPI + React/TypeScript，许可 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ DeepAudit 是一个多智能体代码安全审计系统：导入 Git 仓库或 Z
 
 ## 能力要点
 
-- 6 阶段对抗式多智能体审计引擎，含 Critic/Verifier 独立复核
-- Docker 沙箱运行离线 SAST 工具（Semgrep、Bandit 等）并支持沙箱 PoC 验证
-- 支持 20+ LLM 提供商、自定义 OpenAI 兼容中转与本地 Ollama
-- 报告导出 Markdown/JSON/HTML/PDF 四种格式，支持断点续跑
+- 六阶段对抗式多智能体审计引擎（Hunt/Critic/Verifier 独立复核）
+- 确定性代码智能：Tree-sitter AST + SQLite FTS5 + 调用图，可选 Joern CPG/CodeQL
+- Docker 沙箱离线 SAST（Semgrep/Bandit/Gitleaks 等）与 PoC 回归验证
+- 浏览器内配置 20+ LLM 提供商与本地 Ollama，无需重启
 
 ## 适用场景
 
-- 一键部署后对自有项目做代码安全审计
-- 对静态扫描器的告警做复核与误报消除
-- 在私有环境通过 Ollama 运行本地模型做代码审计
-- 生成含证据链与修复建议的安全审计报告
+- 对自有代码仓库做安全审计并导出报告
+- 对静态扫描器的告警做误报甄别与溯源验证
+- 私有化部署本地模型做代码漏洞挖掘
+- 跟踪多项目的整体安全态势
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ DeepAudit 是一个多智能体代码安全审计系统：导入 Git 仓库或 Z
 
 > L32: - **Ground-Up Architecture Rebuild (Replacing RAG with Deterministic Code Intelligence):** Fully retires the legacy
 > L167: **DeepAudit v4.0.0** connects static scanner signals to the exact files, symbols, and cross-file call paths that p
-> L179: |**Runtime Configuration & Bilingual UI**|Configure 20+ LLM providers, custom relays, and local Ollama in the brow
+> L191: |1. **Baseline**|CodeIndex builds a Tree-sitter AST index, SQLite FTS5 search index, and call graph. The Docker sa
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lintsinghua/DeepAudit 星数(近 24 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 7296 --> 7441
-    line [7308, 7317, 7323, 7331, 7337, 7340, 7341, 7346, 7357, 7360, 7363, 7371, 7375, 7381, 7394, 7398, 7400, 7403, 7408, 7421, 7422, 7425, 7429, 7428]
+    title "lintsinghua/DeepAudit 星数(近 25 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7296 --> 7447
+    line [7308, 7317, 7323, 7331, 7337, 7340, 7341, 7346, 7357, 7360, 7363, 7371, 7375, 7381, 7394, 7398, 7400, 7403, 7408, 7421, 7422, 7425, 7429, 7428, 7435]
 ```
 
-2026-11-16 7,308 → 2026-12-15 7,428（+120）
+2026-11-17 7,308 → 2026-12-16 7,435（+127）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0d1477a75d58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a7fe752676ac` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # VectorInstitute/atomgen
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/VectorInstitute/atomgen) · [官网](https://vectorinstitute.github.io/AtomGen/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/VectorInstitute/atomgen) · [官网](https://vectorinstitute.github.io/AtomGen/) · 组织维护
 
 **面向材料/分子研究的原子图数据与 Transformer 训练库**
 
@@ -45,12 +45,12 @@ AtomGen 提供处理原子图数据集的框架，聚焦 Transformer 类实现�
 ```mermaid
 xychart-beta
     title "VectorInstitute/atomgen 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

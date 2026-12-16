@@ -1,6 +1,6 @@
 # 666346/wecom-ai-exporter
 
-⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/666346/wecom-ai-exporter) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把企业微信本地聊天记录导出为 ZIP 喂给 AI 的工具**
 
@@ -11,7 +11,7 @@ Windows 本地运行的企微聊天导出工具：从 WXWork.exe 内存提取 wx
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

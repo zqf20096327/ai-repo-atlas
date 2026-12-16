@@ -1,6 +1,6 @@
 # chenlaoer288/dsh-intent-tree
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/chenlaoer288/dsh-intent-tree) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/chenlaoer288/dsh-intent-tree) · 个人维护 · 中文 README
 
 **DSH 长会话意图树与压缩保真度审计插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenlaoer288/dsh-intent-tree 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-15"]
+    x-axis ["2026-12-05", "2026-12-16"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-05 5 → 2026-12-15 5（+0）
+2026-12-05 5 → 2026-12-16 5（+0）
 
 
 ---

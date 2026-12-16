@@ -1,6 +1,6 @@
 # honeybee-studio/honeybeepf-llm
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/honeybee-studio/honeybeepf-llm) · 组织维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/honeybee-studio/honeybeepf-llm) · 组织维护
 
 **K8s 集群的 eBPF LLM 观测代理：无侵入统计用量与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "honeybee-studio/honeybeepf-llm 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

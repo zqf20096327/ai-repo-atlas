@@ -1,6 +1,6 @@
 # andreagemelli/doc2graph
 
-⭐ 143 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/andreagemelli/doc2graph) · [官网](https://deepwiki.com/andreagemelli/doc2graph/1-overview) · 个人维护
+⭐ 144 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/andreagemelli/doc2graph) · [官网](https://deepwiki.com/andreagemelli/doc2graph/1-overview) · 个人维护
 
 **将文档转成图并用 GNN 做任务无关理解的 PyTorch 库**
 
@@ -45,12 +45,12 @@ ECCV 2022 TiE 论文的官方实现：把文档（表单、业务文档等）表
 ```mermaid
 xychart-beta
     title "andreagemelli/doc2graph 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 141 --> 144
-    line [142, 143, 143]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 141 --> 145
+    line [142, 143, 144]
 ```
 
-2026-11-16 142 → 2026-12-15 143（+1）
+2026-11-17 142 → 2026-12-16 144（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Providex-AI/rootsign
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Providex-AI/rootsign) · [官网](https://getprovidex.com) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Providex-AI/rootsign) · [官网](https://getprovidex.com) · 组织维护
 
 **给生产环境 AI agent 的防篡改行为审计日志库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Providex-AI/rootsign 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-13", "2026-12-16"]
     y-axis "stars" 11 --> 19
     line [12, 13, 18, 18]
 ```
 
-2026-11-16 12 → 2026-12-15 18（+6）
+2026-11-17 12 → 2026-12-16 18（+6）
 
 
 ---

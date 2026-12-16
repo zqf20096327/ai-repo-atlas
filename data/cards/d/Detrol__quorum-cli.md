@@ -1,6 +1,6 @@
 # Detrol/quorum-cli
 
-⭐ 134 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/Detrol/quorum-cli) · 个人维护
+⭐ 135 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/Detrol/quorum-cli) · 个人维护
 
 **让多个 LLM 在终端进行结构化辩论的多智能体 CLI**
 
@@ -45,12 +45,12 @@ Quorum 是终端多智能体 AI 讨论系统：向多个模型（Claude、GPT、
 ```mermaid
 xychart-beta
     title "Detrol/quorum-cli 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 129 --> 135
-    line [130, 131, 132, 134, 134]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 129 --> 136
+    line [130, 131, 132, 134, 135]
 ```
 
-2026-11-16 130 → 2026-12-15 134（+4）
+2026-11-17 130 → 2026-12-16 135（+5）
 
 
 ---

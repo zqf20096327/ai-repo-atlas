@@ -1,6 +1,6 @@
 # Minhaj401/localhostai
 
-⭐ 11 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Minhaj401/localhostai) · [官网](https://local-host-ai.vercel.app) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Minhaj401/localhostai) · [官网](https://local-host-ai.vercel.app) · 个人维护
 
 **笔记本+安卓手机协同的本地 LLM 推理系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Minhaj401/localhostai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 12
-    line [8, 11]
+    title "Minhaj401/localhostai 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7 --> 14
+    line [8, 11, 13]
 ```
 
-2026-12-14 8 → 2026-12-15 11（+3）
+2026-12-14 8 → 2026-12-16 13（+5）
 
 
 ---

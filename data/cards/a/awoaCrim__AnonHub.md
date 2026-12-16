@@ -1,6 +1,6 @@
 # awoaCrim/AnonHub
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：角色扮演+群聊 Bot 一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awoaCrim/AnonHub 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 4 --> 13
     line [5, 10, 11, 12, 12]
 ```
 
-2026-12-09 5 → 2026-12-15 12（+7）
+2026-12-09 5 → 2026-12-16 12（+7）
 
 
 ---

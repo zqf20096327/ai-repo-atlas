@@ -1,6 +1,6 @@
 # ziqipang/MR-Video
 
-⭐ 34 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/ziqipang/MR-Video) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/ziqipang/MR-Video) · 个人维护
 
 **MapReduce 式长视频理解 agent 框架（NeurIPS 2025 论文代码）**
 
@@ -45,12 +45,12 @@ MR. Video 是围绕 MapReduce 模式构建的长视频理解 agent 框架：对�
 ```mermaid
 xychart-beta
     title "ziqipang/MR-Video 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-02", "2026-12-16"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    line [32, 33, 34, 33]
 ```
 
-2026-11-16 32 → 2026-12-15 34（+2）
+2026-11-17 32 → 2026-12-16 33（+1）
 
 
 ---

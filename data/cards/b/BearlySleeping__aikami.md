@@ -1,6 +1,6 @@
 # BearlySleeping/aikami
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BearlySleeping/aikami) · [官网](https://bearlysleeping.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BearlySleeping/aikami) · [官网](https://bearlysleeping.com) · 个人维护
 
 **开源 AI 驱动 2D RPG 平台：生成叙事草稿并探索像素世界**
 
@@ -46,12 +46,12 @@ MIT 许可的 AI 2D RPG 冒险平台，处于早期开发阶段。当前版本�
 ```mermaid
 xychart-beta
     title "BearlySleeping/aikami 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 16（+1）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

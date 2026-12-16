@@ -1,6 +1,6 @@
 # guohuan78/AI_writing_helper
 
-⭐ 32 · Python · 推送 2026-08-29 · [GitHub](https://github.com/guohuan78/AI_writing_helper) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/guohuan78/AI_writing_helper) · 个人维护 · 中文 README
 
 **公众号作者的 AI 推文创作台：选题到成稿一条生产线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guohuan78/AI_writing_helper 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-16 32 → 2026-12-15 32（+0）
+2026-11-17 32 → 2026-12-16 32（+0）
 
 
 ---

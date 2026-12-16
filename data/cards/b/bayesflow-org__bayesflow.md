@@ -1,6 +1,6 @@
 # bayesflow-org/bayesflow
 
-⭐ 794 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bayesflow-org/bayesflow) · [官网](https://bayesflow.org/) · 组织维护
+⭐ 794 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bayesflow-org/bayesflow) · [官网](https://bayesflow.org/) · 组织维护
 
 **给科研人员做仿真推断的深度学习贝叶斯库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bayesflow-org/bayesflow 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-15"]
+    title "bayesflow-org/bayesflow 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 786 --> 795
-    line [787, 788, 790, 791, 792, 793, 794]
+    line [787, 788, 790, 791, 792, 793, 794, 794]
 ```
 
-2026-11-16 787 → 2026-12-15 794（+7）
+2026-11-17 787 → 2026-12-16 794（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # furkanyesildag/headagent
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/furkanyesildag/headagent) · [官网](https://furkanyesildag.github.io/headagent/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/furkanyesildag/headagent) · [官网](https://furkanyesildag.github.io/headagent/) · 个人维护
 
 **多厂商编码 agent 编排 CLI：一个 lead 调度 Claude/Codex/OpenCode 协作**
 
@@ -45,12 +45,12 @@ headagent 是一个零依赖的 npm CLI，把用户已登录的多个编码 agen
 ```mermaid
 xychart-beta
     title "furkanyesildag/headagent 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-12 4 → 2026-12-15 5（+1）
+2026-12-12 4 → 2026-12-16 6（+2）
 
 
 ---

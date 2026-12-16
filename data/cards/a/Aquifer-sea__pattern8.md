@@ -1,6 +1,6 @@
 # Aquifer-sea/pattern8
 
-⭐ 44 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/Aquifer-sea/pattern8) · [官网](https://pypi.org/project/pattern8/) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/Aquifer-sea/pattern8) · [官网](https://pypi.org/project/pattern8/) · 个人维护 · 中文 README
 
 **约束 AI Agent 行为的零信任治理框架（规则+MCP 执行引擎）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Aquifer-sea/pattern8 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 31 --> 45
+    line [44, 32]
 ```
 
-2026-11-16 44 → 2026-12-15 44（+0）
+2026-11-17 44 → 2026-12-16 32（-12）
 
 
 ---

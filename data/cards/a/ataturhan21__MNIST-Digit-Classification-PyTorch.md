@@ -1,6 +1,6 @@
 # ataturhan21/MNIST-Digit-Classification-PyTorch
 
-⭐ 23 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/ataturhan21/MNIST-Digit-Classification-PyTorch) · 个人维护
+⭐ 23 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/MNIST-Digit-Classification-PyTorch) · 个人维护
 
 **PyTorch 全连接网络完成 MNIST 手写数字分类的 notebook**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ataturhan21/MNIST-Digit-Classification-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 23（+0）
 
 
 ---

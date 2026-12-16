@@ -1,6 +1,6 @@
 # ruhaankumar2013-debug/Practical-AI-engineering
 
-⭐ 16 · MIT · 推送 2026-06-12 · [GitHub](https://github.com/ruhaankumar2013-debug/Practical-AI-engineering) · 组织维护
+⭐ 17 · MIT · 推送 2026-06-12 · [GitHub](https://github.com/ruhaankumar2013-debug/Practical-AI-engineering) · 组织维护
 
 **开源 LLM 开发课程：从提示工程到生产部署的分级学习路线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruhaankumar2013-debug/Practical-AI-engineering 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

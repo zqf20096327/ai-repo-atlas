@@ -1,6 +1,6 @@
 # SkyportalAi/skyportalai
 
-⭐ 13 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SkyportalAi/skyportalai) · [官网](https://skyportal.ai) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SkyportalAi/skyportalai) · [官网](https://skyportal.ai) · 组织维护
 
 **AI 基础设施诊断 Agent：解释生产故障前发生了什么变化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SkyportalAi/skyportalai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 10 --> 14
     line [11, 13, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 13（+2）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

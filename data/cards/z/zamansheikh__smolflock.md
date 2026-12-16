@@ -1,6 +1,6 @@
 # zamansheikh/smolflock
 
-⭐ 15 · Dart · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/zamansheikh/smolflock) · [官网](https://smolflock.zamansheikh.com) · 个人维护
+⭐ 20 · Dart · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/zamansheikh/smolflock) · [官网](https://smolflock.zamansheikh.com) · 个人维护
 
 **在自有手机与电脑上组网运行本地小模型，私密聊天与批量任务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zamansheikh/smolflock 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 16
-    line [7, 15]
+    title "zamansheikh/smolflock 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 21
+    line [7, 15, 20]
 ```
 
-2026-12-14 7 → 2026-12-15 15（+8）
+2026-12-14 7 → 2026-12-16 20（+13）
 
 
 ---

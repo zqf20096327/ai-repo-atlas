@@ -1,6 +1,6 @@
 # Coretech001/Aurum-AI
 
-⭐ 6 · Python · 推送 2026-10-30 · [GitHub](https://github.com/Coretech001/Aurum-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向交易者的黄金市场分析与算法交易平台**
 

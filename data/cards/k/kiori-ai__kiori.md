@@ -1,6 +1,6 @@
 # kiori-ai/kiori
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/kiori-ai/kiori) · [官网](https://kiori.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为角色 AI 应用提供角色记忆、秘密与关系的存储服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

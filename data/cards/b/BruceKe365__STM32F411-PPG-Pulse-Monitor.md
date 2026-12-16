@@ -1,6 +1,6 @@
 # BruceKe365/STM32F411-PPG-Pulse-Monitor
 
-⭐ 13 · C · MIT · 推送 2026-10-08 · [GitHub](https://github.com/BruceKe365/STM32F411-PPG-Pulse-Monitor) · 个人维护 · 中文 README
+⭐ 14 · C · MIT · 推送 2026-10-08 · [GitHub](https://github.com/BruceKe365/STM32F411-PPG-Pulse-Monitor) · 个人维护 · 中文 README
 
 **基于 STM32F411 与 MAX30102 的便携式心率血氧与房颤风险提示装置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BruceKe365/STM32F411-PPG-Pulse-Monitor 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-16 11 → 2026-12-15 13（+2）
+2026-11-17 11 → 2026-12-16 14（+3）
 
 
 ---

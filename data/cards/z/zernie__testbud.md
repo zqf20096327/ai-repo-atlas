@@ -1,6 +1,6 @@
 # zernie/testbud
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
 **给 Claude Code 配置做体检与测试的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zernie/testbud 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 17 --> 21
+    line [18, 20]
 ```
 
-2026-12-13 18 → 2026-12-15 18（+0）
+2026-12-13 18 → 2026-12-16 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Saktawdi/dsh-ha-orchestrator
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/Saktawdi/dsh-ha-orchestrator) · [官网](https://github.com/Saktawdi/dsh-ha-orchestrator) · 个人维护 · 中文 README
 
 **给 DSH 用户提供的模型故障回退与多子智能体编排插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（dsh）的 Cordis 动态插件，包含两部分能力：一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ DeepSeek Harness（dsh）的 Cordis 动态插件，包含两部分能力：一�
 ```mermaid
 xychart-beta
     title "Saktawdi/dsh-ha-orchestrator 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-12 10（+0）
+2026-12-10 10 → 2026-12-16 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alvarofrancomartins/CRIMENET
 
-⭐ 13 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/alvarofrancomartins/CRIMENET) · [官网](https://alvarofrancomartins.com/crimenet/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/alvarofrancomartins/CRIMENET) · [官网](https://alvarofrancomartins.com/crimenet/) · 个人维护
 
 **用 LLM 从维基百科抽取的全球犯罪组织知识图谱数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvarofrancomartins/CRIMENET 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 14（+2）
 
 
 ---

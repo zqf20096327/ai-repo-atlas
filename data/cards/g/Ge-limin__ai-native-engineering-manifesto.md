@@ -1,6 +1,6 @@
 # Ge-limin/ai-native-engineering-manifesto
 
-⭐ 328 · CC-BY-4.0 · 推送 2026-11-02 · [GitHub](https://github.com/Ge-limin/ai-native-engineering-manifesto) · [官网](https://liminge.space/manifesto) · 个人维护 · 中文 README
+⭐ 329 · CC-BY-4.0 · 推送 2026-11-02 · [GitHub](https://github.com/Ge-limin/ai-native-engineering-manifesto) · [官网](https://liminge.space/manifesto) · 个人维护 · 中文 README
 
 **面向开发者的 LLM 时代 AI-Native 软件工程宣言与实践手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ge-limin/ai-native-engineering-manifesto 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-04", "2026-12-16"]
     y-axis "stars" 327 --> 330
-    line [328, 329, 328, 328]
+    line [328, 329, 328, 329]
 ```
 
-2026-11-16 328 → 2026-12-15 328（+0）
+2026-11-17 328 → 2026-12-16 329（+1）
 
 
 ---

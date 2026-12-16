@@ -1,6 +1,6 @@
 # karloti/typeahead-kmp
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/karloti/typeahead-kmp) · [官网](https://smartcoding.youtrack.cloud/projects/typeahead_kmp) · 个人维护
+⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/karloti/typeahead-kmp) · [官网](https://smartcoding.youtrack.cloud/projects/typeahead_kmp) · 个人维护
 
 **给 Kotlin 开发者的跨平台内存模糊搜索引擎库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "karloti/typeahead-kmp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

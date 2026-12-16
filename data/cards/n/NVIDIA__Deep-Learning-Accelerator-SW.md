@@ -1,6 +1,6 @@
 # NVIDIA/Deep-Learning-Accelerator-SW
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/NVIDIA/Deep-Learning-Accelerator-SW) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/NVIDIA/Deep-Learning-Accelerator-SW) · 组织维护
 
 **面向嵌入式开发者的 NVIDIA DLA 推理软件工具与基准参考库**
 
@@ -46,12 +46,12 @@ NVIDIA 官方仓库，提供在 Orin/Xavier SoC 的 DLA 硬件加速核心上运
 ```mermaid
 xychart-beta
     title "NVIDIA/Deep-Learning-Accelerator-SW 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 239 --> 243
-    line [241, 242, 241, 240, 240]
+    line [241, 242, 241, 240, 241]
 ```
 
-2026-11-16 241 → 2026-12-15 240（-1）
+2026-11-17 241 → 2026-12-16 241（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ax128/AegisGate
 
-⭐ 76 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ax128/AegisGate) · [官网](https://github.com/ax128/AegisGate) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ax128/AegisGate) · [官网](https://github.com/ax128/AegisGate) · 个人维护 · 中文 README
 
 **自托管 LLM API 安全网关：过滤请求与响应、脱敏与审计**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ax128/AegisGate 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 72 --> 77
-    line [73, 74, 75, 76]
+    title "ax128/AegisGate 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 72 --> 78
+    line [73, 74, 75, 76, 77]
 ```
 
-2026-11-16 73 → 2026-12-15 76（+3）
+2026-11-17 73 → 2026-12-16 77（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # QuantFunc/ComfyUI-QuantFunc
 
-⭐ 175 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
+⭐ 167 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
 
 **为 ComfyUI 提供量化加速的扩散模型推理引擎插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QuantFunc/ComfyUI-QuantFunc 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 171 --> 176
-    line [172, 174, 175, 175]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 166 --> 176
+    line [172, 174, 175, 167]
 ```
 
-2026-12-07 172 → 2026-12-15 175（+3）
+2026-12-07 172 → 2026-12-16 167（-5）
 
 
 ---

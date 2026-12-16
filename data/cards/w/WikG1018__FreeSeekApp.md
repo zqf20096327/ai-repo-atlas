@@ -1,6 +1,6 @@
 # WikG1018/FreeSeekApp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/WikG1018/FreeSeekApp) · [官网](https://wikg1018.github.io/FreeSeekApp/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/WikG1018/FreeSeekApp) · [官网](https://wikg1018.github.io/FreeSeekApp/) · 个人维护 · 中文 README
 
 **自带 API Key 的开源 AI 聊天客户端，跨 Android/Windows/网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WikG1018/FreeSeekApp 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-07 10 → 2026-12-15 11（+1）
+2026-12-07 10 → 2026-12-16 12（+2）
 
 
 ---

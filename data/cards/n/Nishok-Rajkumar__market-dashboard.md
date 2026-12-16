@@ -1,6 +1,6 @@
 # Nishok-Rajkumar/market-dashboard
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Nishok-Rajkumar/market-dashboard) · [官网](https://nishok-rajkumar.github.io/market-dashboard/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Nishok-Rajkumar/market-dashboard) · [官网](https://nishok-rajkumar.github.io/market-dashboard/) · 个人维护
 
 **免费自动更新的印度股市仪表盘，含 AI 每日简报**
 
@@ -46,12 +46,12 @@ StockVerse 是一个面向印度股市的自更新仪表盘：每个交易日通
 ```mermaid
 xychart-beta
     title "Nishok-Rajkumar/market-dashboard 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

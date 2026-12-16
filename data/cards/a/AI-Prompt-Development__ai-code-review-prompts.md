@@ -1,6 +1,6 @@
 # AI-Prompt-Development/ai-code-review-prompts
 
-⭐ 12 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/ai-code-review-prompts) · [官网](https://AI-Prompt-Development.github.io/ai-code-review-prompts) · 组织维护 · 中文 README
+⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/ai-code-review-prompts) · [官网](https://AI-Prompt-Development.github.io/ai-code-review-prompts) · 组织维护 · 中文 README
 
 **面向开发者的代码审查/调试/重构/安全分析提示词模板集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/ai-code-review-prompts 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-12-04 11 → 2026-12-15 12（+1）
+2026-12-04 11 → 2026-12-16 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # listill/Tunesync
 
-⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/listill/Tunesync) · 个人维护 · 中文 README
+⭐ 67 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/listill/Tunesync) · 个人维护 · 中文 README
 
 **自托管的跨平台歌单同步中枢，覆盖13个音乐/视频平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "listill/Tunesync 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 44 --> 64
-    line [45, 55, 58, 63]
+    title "listill/Tunesync 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 43 --> 69
+    line [45, 55, 58, 63, 67]
 ```
 
-2026-12-12 45 → 2026-12-15 63（+18）
+2026-12-12 45 → 2026-12-16 67（+22）
 
 
 ---

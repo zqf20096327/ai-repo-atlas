@@ -1,6 +1,6 @@
 # stxnext/docspeaker
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/stxnext/docspeaker) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/stxnext/docspeaker) · 组织维护
 
 **模块化 RAG 平台：解析/分块/检索/生成策略可热插拔，本地与云端 LLM 皆可接入**
 
@@ -46,12 +46,12 @@ DocSpeaker 是一个模块化 RAG 平台，将 Parsing、Chunking、Retrieval、
 ```mermaid
 xychart-beta
     title "stxnext/docspeaker 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 8 --> 13
-    line [9, 12, 12]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 8 --> 14
+    line [9, 12, 13]
 ```
 
-2026-12-12 9 → 2026-12-15 12（+3）
+2026-12-12 9 → 2026-12-16 13（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # datawhalechina/hugging-infra
 
-⭐ 866 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/datawhalechina/hugging-infra) · [官网](https://hugging-infra.datawhale.cc/) · 组织维护 · 中文 README
+⭐ 868 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/datawhalechina/hugging-infra) · [官网](https://hugging-infra.datawhale.cc/) · 组织维护 · 中文 README
 
 **LLM 训练推理与算子优化教程：用 Notebook 实验学原理**
 
@@ -45,13 +45,13 @@ Datawhale 出品的中文/英文双语教程「模型之下」，讲解大模型
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/hugging-infra 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 852 --> 867
-    line [853, 854, 855, 861, 866]
+    title "datawhalechina/hugging-infra 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 852 --> 869
+    line [853, 854, 855, 861, 866, 868]
 ```
 
-2026-12-10 853 → 2026-12-15 866（+13）
+2026-12-10 853 → 2026-12-16 868（+15）
 
 
 ---

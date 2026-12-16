@@ -1,6 +1,6 @@
 # ribbiteer/irisecho
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/ribbiteer/irisecho) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ribbiteer/irisecho) · 个人维护
 
 **消费级 GPU 上的本地多媒体生成桌面应用：图/视频/语音/音乐/音效**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ribbiteer/irisecho 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-11-11", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-10-18", "2026-11-11", "2026-12-12", "2026-12-16"]
     y-axis "stars" 7 --> 11
     line [8, 9, 10, 10]
 ```
 
-2026-10-18 8 → 2026-12-15 10（+2）
+2026-10-18 8 → 2026-12-16 10（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # BerriAI/liteLLM-proxy
 
-⭐ 290 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/liteLLM-proxy) · 组织维护
+⭐ 291 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/liteLLM-proxy) · 组织维护
 
 **统一代理服务：用 OpenAI 格式调用 50+ 个 LLM 模型接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/liteLLM-proxy 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 287 --> 291
-    line [288, 289, 290, 290]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 287 --> 292
+    line [288, 289, 290, 291]
 ```
 
-2026-11-27 288 → 2026-12-15 290（+2）
+2026-11-27 288 → 2026-12-16 291（+3）
 
 
 ---

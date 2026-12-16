@@ -1,6 +1,6 @@
 # do-md/domd
 
-⭐ 595 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 个人维护 · 中文 README
+⭐ 596 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/do-md/domd) · [官网](https://www.domd.app) · 个人维护 · 中文 README
 
 **面向 AI 流式输出与超大文件的 React Markdown 所见即所得编辑器**
 
@@ -48,12 +48,12 @@ DOMD 提供 30+ KB 的 Markdown 原生编辑内核 @do-md/core-react，直接在
 ```mermaid
 xychart-beta
     title "do-md/domd 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 590 --> 596
-    line [591, 592, 593, 594, 595, 595]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 590 --> 597
+    line [591, 592, 593, 594, 595, 596]
 ```
 
-2026-11-16 591 → 2026-12-15 595（+4）
+2026-11-17 591 → 2026-12-16 596（+5）
 
 
 ---

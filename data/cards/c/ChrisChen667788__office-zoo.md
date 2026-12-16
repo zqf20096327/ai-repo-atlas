@@ -1,6 +1,6 @@
 # ChrisChen667788/office-zoo
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChrisChen667788/office-zoo) · [官网](https://github.com/ChrisChen667788/office-zoo) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ChrisChen667788/office-zoo) · [官网](https://github.com/ChrisChen667788/office-zoo) · 个人维护 · 中文 README
 
 **面向打工人的 AI 自演职场狼人杀模拟剧场，可玩可学劳动法**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChrisChen667788/office-zoo 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 90 --> 92
-    line [91, 91]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 84 --> 92
+    line [91, 85]
 ```
 
-2026-11-16 91 → 2026-12-15 91（+0）
+2026-11-17 91 → 2026-12-16 85（-6）
 
 
 ---

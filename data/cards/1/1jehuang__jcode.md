@@ -1,10 +1,10 @@
 # 1jehuang/jcode
 
-⭐ 22,583 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
+⭐ 22,616 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
 
-**面向重负载多智能体开发流程的 Rust 编码代理工具**
+**Rust 编写的编码 agent 运行器：低内存并行运行大量 agent**
 
-用 Rust 编写的编码代理运行框架，核心机制是在同一仓库内并行运行数十个 agent，由服务端统一管理：当 agent B 已读取的文件被 agent A 修改时，服务端通知 B，支持 diff 核查与消息互通（单发、广播、仓库内广播），冲突由系统自动处理。agent 可通过 swarm 工具自主生成协作团队，将自己转为协调者、生成者为 worker。支持 Claude OAuth 与 OpenAI Codex OAuth，提供 self-dev 模式让 agent 修改自身源码并重载二进制。提供 macOS/Linux shell 脚本与 Windows PowerShell 安装方式，自动选择 x64/ARM64。
+用 Rust 编写的终端编码 agent 工具（TUI/CLI），主打在同一机器上并行运行数十个 agent 会话，README 给出每新增会话约 3.3 MB RAM、首输入 19.1 ms 的自测数据。提供 Swarm 机制：同仓库多 agent 由服务器统一管理，冲突自动通知、支持 agent 间私信与广播，agent 也可自主生成子团队并行分工。支持 Claude OAuth 与 OpenAI Codex OAuth 等多种 provider，支持视频输入附件与 self-dev 模式（agent 修改自身源码后重载二进制）。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 同一仓库并行数十个 agent，附加会话内存开销低（README 基准数据约 3.3 MB/会话）
-- 服务端管理的 swarm 协作：文件变更通知、agent 间消息与冲突处理
-- 支持 Claude OAuth 与 OpenAI Codex OAuth 接入
+- Swarm 多 agent 协作：文件冲突通知、DM/广播消息、自主组队并行分工
+- 低内存开销的并行会话（自测每新增会话约 3.3 MB RAM）
+- 支持 Claude OAuth、OpenAI Codex OAuth 等多种 provider
 - self-dev 模式：agent 可编辑、构建、测试自身源码并热重载
 
 ## 适用场景
 
-- 在同一代码仓库中并行运行多个编码 agent 处理任务
-- 让多个 agent 自动协调避免彼此的编辑冲突
-- 在低内存机器上运行大量 agent 会话
+- 在同一代码仓库并行运行多个编码 agent 协作开发
+- 在本地终端低成本管理大量并发 agent 会话
+- 让 agent 自主拆分任务并行完成工作
 
 ## 场景标签
 
@@ -45,21 +45,21 @@
 ## 证据(README 行号)
 
 > L7:  High-performance coding agents.
-> L92: Spawn two or more agents in the same repo, and they will automatically be managed by the server to allow native col
-> L98: Supports a wide range of providers, including Claude OAuth and OpenAI Codex OAuth.
+> L8:  Run dozens of agents in parallel without melting your machine. More agents, less RAM, no lag.
+> L94: Spawn two or more agents in the same repo, and they will automatically be managed by the server to allow native col
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "1jehuang/jcode 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 21745 --> 22659
-    line [21821, 21855, 21890, 21914, 21945, 21972, 21987, 22010, 22045, 22076, 22105, 22129, 22156, 22182, 22227, 22283, 22306, 22327, 22354, 22384, 22434, 22468, 22519, 22544, 22583]
+    title "1jehuang/jcode 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 21742 --> 22695
+    line [21821, 21855, 21890, 21914, 21945, 21972, 21987, 22010, 22045, 22076, 22105, 22129, 22156, 22182, 22227, 22283, 22306, 22327, 22354, 22384, 22434, 22468, 22519, 22544, 22583, 22616]
 ```
 
-2026-11-16 21,821 → 2026-12-15 22,583（+762）
+2026-11-17 21,821 → 2026-12-16 22,616（+795）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0fbeddeeec18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `060e54ebf291` · [字段定义](../../DATASET.md)*

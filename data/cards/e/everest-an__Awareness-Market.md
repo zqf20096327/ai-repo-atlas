@@ -1,6 +1,6 @@
 # everest-an/Awareness-Market
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/everest-an/Awareness-Market) · [官网](https://awareness.market) · 组织维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/everest-an/Awareness-Market) · [官网](https://awareness.market) · 组织维护 · 中文 README
 
 **给 AI 编程代理的本地跨会话记忆插件（MCP 服务器）**
 
@@ -45,12 +45,12 @@ Awareness Local 是面向 AI 编程代理的持久记忆插件，以本地 MCP �
 ```mermaid
 xychart-beta
     title "everest-an/Awareness-Market 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

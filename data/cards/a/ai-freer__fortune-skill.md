@@ -1,6 +1,6 @@
 # ai-freer/fortune-skill
 
-⭐ 48 · JavaScript · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/ai-freer/fortune-skill) · 个人维护 · 中文 README
+⭐ 49 · JavaScript · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/ai-freer/fortune-skill) · 个人维护 · 中文 README
 
 **面向 agent 平台的中国传统命理分析技能（八字+紫微斗数）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-freer/fortune-skill 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 43 --> 49
-    line [44, 45, 46, 47, 48, 48]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 43 --> 50
+    line [44, 45, 46, 47, 48, 49]
 ```
 
-2026-11-16 44 → 2026-12-15 48（+4）
+2026-11-17 44 → 2026-12-16 49（+5）
 
 
 ---

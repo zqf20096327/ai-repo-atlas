@@ -1,6 +1,6 @@
 # agentscope-ai/Trinity-RFT
 
-⭐ 714 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/agentscope-ai/Trinity-RFT) · [官网](https://agentscope-ai.github.io/Trinity-RFT/) · 组织维护 · 中文 README
+⭐ 716 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/agentscope-ai/Trinity-RFT) · [官网](https://agentscope-ai.github.io/Trinity-RFT/) · 组织维护 · 中文 README
 
 **面向开发与研究的 LLM 强化微调通用框架**
 
@@ -46,12 +46,12 @@ Trinity-RFT 是一个 LLM 强化微调（RFT）框架，将 RFT 解耦为 Explor
 ```mermaid
 xychart-beta
     title "agentscope-ai/Trinity-RFT 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-16"]
     y-axis "stars" 711 --> 717
-    line [715, 716, 714, 713, 714, 712, 713, 714, 714]
+    line [715, 716, 714, 713, 714, 712, 713, 714, 716]
 ```
 
-2026-11-16 715 → 2026-12-15 714（-1）
+2026-11-17 715 → 2026-12-16 716（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TheSyart/emperor-agent
 
-⭐ 229 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TheSyart/emperor-agent) · [官网](https://github.com/TheSyart/emperor-agent) · 个人维护 · 中文 README
+⭐ 229 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/TheSyart/emperor-agent) · [官网](https://github.com/TheSyart/emperor-agent) · 个人维护 · 中文 README
 
 **面向个人用户的本地桌面 AI Agent 工作台**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，提供 Chat（普通对话）与 Build（绑定本地项
 
 ```mermaid
 xychart-beta
-    title "TheSyart/emperor-agent 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15"]
+    title "TheSyart/emperor-agent 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 217 --> 230
-    line [219, 218, 219, 220, 222, 223, 225, 226, 227, 228, 229]
+    line [219, 218, 219, 220, 222, 223, 225, 226, 227, 228, 229, 229]
 ```
 
-2026-11-16 219 → 2026-12-15 229（+10）
+2026-11-17 219 → 2026-12-16 229（+10）
 
 
 ---

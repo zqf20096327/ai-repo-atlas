@@ -1,6 +1,6 @@
 # reconifyhq/reconify
 
-⭐ 10 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/reconifyhq/reconify) · [官网](https://docs.reconifyhq.com/cli) · 组织维护
+⭐ 11 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/reconifyhq/reconify) · [官网](https://docs.reconifyhq.com/cli) · 组织维护
 
 **给财务/开发者的对账 CLI：规则匹配交易并输出证据**
 
@@ -47,12 +47,12 @@ Go 编写的对账 CLI 与库：读取银行、支付服务商、账本与电子
 ```mermaid
 xychart-beta
     title "reconifyhq/reconify 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

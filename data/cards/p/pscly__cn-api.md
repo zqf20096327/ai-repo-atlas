@@ -1,6 +1,6 @@
 # pscly/cn-api
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/cn-api) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/cn-api) · 个人维护 · 中文 README
 
 **DSH 插件：把 OpenAI 兼容中转站变成 DeepSeek Harness 原生模型入口**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pscly/cn-api 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 12
-    line [8, 11]
+    title "pscly/cn-api 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7 --> 14
+    line [8, 11, 13]
 ```
 
-2026-12-14 8 → 2026-12-15 11（+3）
+2026-12-14 8 → 2026-12-16 13（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hongjian01/ClimWorkflow
 
-⭐ 91 · Python · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/Hongjian01/ClimWorkflow) · 个人维护 · 中文 README
+⭐ 79 · Python · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/Hongjian01/ClimWorkflow) · 个人维护 · 中文 README
 
 **可恢复气候数据智能体：自然语言驱动获取/检查/绘图/报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hongjian01/ClimWorkflow 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 90 --> 93
-    line [92, 91, 91]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 78 --> 93
+    line [92, 91, 79]
 ```
 
-2026-11-16 92 → 2026-12-15 91（-1）
+2026-11-17 92 → 2026-12-16 79（-13）
 
 
 ---

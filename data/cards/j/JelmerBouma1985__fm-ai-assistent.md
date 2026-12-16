@@ -1,6 +1,6 @@
 # JelmerBouma1985/fm-ai-assistent
 
-⭐ 16 · Java · 推送 2026-12-10 · [GitHub](https://github.com/JelmerBouma1985/fm-ai-assistent) · [官网](https://fmaiassistant.com) · 个人维护
+⭐ 17 · Java · 推送 2026-12-10 · [GitHub](https://github.com/JelmerBouma1985/fm-ai-assistent) · [官网](https://fmaiassistant.com) · 个人维护
 
 **读取 FM27 存档并提供 AI 球探/战术建议的本地桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JelmerBouma1985/fm-ai-assistent 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 13, 14, 15, 16, 16]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 13, 14, 15, 16, 17]
 ```
 
-2026-11-16 13 → 2026-12-15 16（+3）
+2026-11-17 13 → 2026-12-16 17（+4）
 
 
 ---

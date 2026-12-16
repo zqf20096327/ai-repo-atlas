@@ -1,6 +1,6 @@
 # sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark
 
-⭐ 21 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark) · 组织维护
 
 **在 2× DGX Spark 上以 vLLM 部署 GLM-5.3-Flash NVFP4 的配置方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 22（+1）
 
 
 ---

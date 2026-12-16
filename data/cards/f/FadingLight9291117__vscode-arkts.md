@@ -1,6 +1,6 @@
 # FadingLight9291117/vscode-arkts
 
-⭐ 26 · TypeScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/FadingLight9291117/vscode-arkts) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/FadingLight9291117/vscode-arkts) · 个人维护 · 中文 README
 
 **给鸿蒙开发者的 VS Code ArkTS 语言支持扩展，含 20 个 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FadingLight9291117/vscode-arkts 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 25（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dsAI-Q/comfyui-h3-Tela
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dsAI-Q/comfyui-h3-Tela) · 个人维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dsAI-Q/comfyui-h3-Tela) · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 MiniMax-H3 视频生成的封装插件**
 
@@ -45,13 +45,13 @@ ComfyUI 自定义节点插件，封装 sfumato-ai/tela 引擎以运行 MiniMax-H
 
 ```mermaid
 xychart-beta
-    title "dsAI-Q/comfyui-h3-Tela 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 25
-    line [7, 19, 20, 22, 24]
+    title "dsAI-Q/comfyui-h3-Tela 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 26
+    line [7, 19, 20, 22, 24, 25]
 ```
 
-2026-12-10 7 → 2026-12-15 24（+17）
+2026-12-10 7 → 2026-12-16 25（+18）
 
 
 ---

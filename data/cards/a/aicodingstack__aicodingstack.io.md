@@ -1,6 +1,6 @@
 # aicodingstack/aicodingstack.io
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aicodingstack/aicodingstack.io) · [官网](https://aicodingstack.io) · 组织维护 · 中文 README
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/aicodingstack/aicodingstack.io) · [官网](https://aicodingstack.io) · 组织维护 · 中文 README
 
 **AI 编码工具目录站：社区维护的元数据仓库与对比平台**
 
@@ -45,12 +45,12 @@ AI Coding Stack 是一个收录 AI 编程工具、模型与平台的目录网站
 ```mermaid
 xychart-beta
     title "aicodingstack/aicodingstack.io 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-16 31 → 2026-12-15 31（+0）
+2026-11-17 31 → 2026-12-16 31（+0）
 
 
 ---

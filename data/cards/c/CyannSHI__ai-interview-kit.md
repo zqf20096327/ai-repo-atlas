@@ -1,6 +1,6 @@
 # CyannSHI/ai-interview-kit
 
-⭐ 11 · HTML · MIT · 推送 2026-07-10 · [GitHub](https://github.com/CyannSHI/ai-interview-kit) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-07-10 · [GitHub](https://github.com/CyannSHI/ai-interview-kit) · 个人维护 · 中文 README
 
 **为 UX 研究者/PM 提供可大规模执行的用户访谈提示工程套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CyannSHI/ai-interview-kit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

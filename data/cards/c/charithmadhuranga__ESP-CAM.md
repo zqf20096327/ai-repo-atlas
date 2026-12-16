@@ -1,6 +1,6 @@
 # charithmadhuranga/ESP-CAM
 
-⭐ 3 · C++ · MIT · 推送 2026-11-24 · [GitHub](https://github.com/charithmadhuranga/ESP-CAM) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-11-24 · [GitHub](https://github.com/charithmadhuranga/ESP-CAM) · 个人维护
 
 **面向 AI-Thinker ESP32-CAM 的本地隐私安防摄像头固件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charithmadhuranga/ESP-CAM 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sizzlecar/ferrum-infer-rs
 
-⭐ 23 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sizzlecar/ferrum-infer-rs) · [官网](https://ferrum.pandaailabs.com/) · 组织维护 · 中文 README
+⭐ 23 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sizzlecar/ferrum-infer-rs) · [官网](https://ferrum.pandaailabs.com/) · 组织维护 · 中文 README
 
 **单二进制 Rust LLM/图像推理服务引擎，OpenAI 兼容 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sizzlecar/ferrum-infer-rs 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "sizzlecar/ferrum-infer-rs 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 21 --> 24
-    line [22, 23]
+    line [22, 23, 23]
 ```
 
-2026-11-16 22 → 2026-12-15 23（+1）
+2026-11-17 22 → 2026-12-16 23（+1）
 
 
 ---

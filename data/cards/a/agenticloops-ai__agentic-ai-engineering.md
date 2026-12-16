@@ -1,6 +1,6 @@
 # agenticloops-ai/agentic-ai-engineering
 
-⭐ 408 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/agenticloops-ai/agentic-ai-engineering) · [官网](http://agenticloops.ai) · 组织维护
+⭐ 409 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/agenticloops-ai/agentic-ai-engineering) · [官网](http://agenticloops.ai) · 组织维护
 
 **工程师从零构建 AI Agent 的实战教程集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "agenticloops-ai/agentic-ai-engineering 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 392 --> 409
-    line [393, 394, 395, 398, 400, 401, 402, 403, 402, 403, 404, 405, 407, 408]
+    title "agenticloops-ai/agentic-ai-engineering 星数(近 15 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 392 --> 410
+    line [393, 394, 395, 398, 400, 401, 402, 403, 402, 403, 404, 405, 407, 408, 409]
 ```
 
-2026-11-16 393 → 2026-12-15 408（+15）
+2026-11-17 393 → 2026-12-16 409（+16）
 
 
 ---

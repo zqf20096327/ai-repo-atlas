@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shimizu233/DSH-LivingMemory-Next 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

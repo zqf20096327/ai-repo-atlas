@@ -1,6 +1,6 @@
 # mochow13/keen-code
 
-⭐ 95 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
+⭐ 94 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
 
 **终端里的多模型 CLI 编码 Agent：读写文件与执行命令完成开发任务**
 
@@ -47,12 +47,12 @@ Go 编写的终端 AI 编码 agent，开发者在其仓库目录中以对话方�
 ```mermaid
 xychart-beta
     title "mochow13/keen-code 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 91 --> 96
-    line [92, 93, 94, 95, 94, 95, 95]
+    line [92, 93, 94, 95, 94, 95, 94]
 ```
 
-2026-11-16 92 → 2026-12-15 95（+3）
+2026-11-17 92 → 2026-12-16 94（+2）
 
 
 ---

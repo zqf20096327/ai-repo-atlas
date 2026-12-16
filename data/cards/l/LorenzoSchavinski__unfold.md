@@ -1,6 +1,6 @@
 # LorenzoSchavinski/unfold
 
-⭐ 6 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/LorenzoSchavinski/unfold) · 个人维护
+⭐ 6 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LorenzoSchavinski/unfold) · 个人维护
 
 **Windows 全局悬停解释浮窗工具，内置离线本地模型或复用 Claude/Codex CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LorenzoSchavinski/unfold 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-15 6（+0）
+2026-12-10 6 → 2026-12-16 6（+0）
 
 
 ---

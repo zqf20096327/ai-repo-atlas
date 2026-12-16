@@ -1,6 +1,6 @@
 # erogol/kechup
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/erogol/kechup) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/erogol/kechup) · 个人维护
 
 **面向 AI agent 的项目任务 CLI：用 git 记录跨会话任务状态**
 
@@ -46,12 +46,12 @@ kechup 是一个针对单项目文件夹的命令行任务跟踪器，为 AI age
 ```mermaid
 xychart-beta
     title "erogol/kechup 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

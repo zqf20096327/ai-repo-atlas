@@ -1,6 +1,6 @@
 # emiliioaguirre/youtube-live-tts
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emiliioaguirre/youtube-live-tts) · 个人维护
+⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/emiliioaguirre/youtube-live-tts) · 个人维护
 
 **把 YouTube 直播聊天实时朗读出来的 TTS 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emiliioaguirre/youtube-live-tts 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-02", "2026-12-16"]
     y-axis "stars" 55 --> 59
     line [56, 58, 57, 57]
 ```
 
-2026-11-16 56 → 2026-12-15 57（+1）
+2026-11-17 56 → 2026-12-16 57（+1）
 
 
 ---

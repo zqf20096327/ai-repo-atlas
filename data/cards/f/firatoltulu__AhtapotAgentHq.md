@@ -1,6 +1,6 @@
 # firatoltulu/AhtapotAgentHq
 
-⭐ 3 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/firatoltulu/AhtapotAgentHq) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多 Agent 开发编排器：从规划到 QA、PR、CI 全流程**
 

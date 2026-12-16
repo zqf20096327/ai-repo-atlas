@@ -1,6 +1,6 @@
 # joshrotenberg/claude-wrapper
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/joshrotenberg/claude-wrapper) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/joshrotenberg/claude-wrapper) · 个人维护
 
 **面向 Rust 开发者的 Claude Code CLI 类型安全封装库**
 
@@ -46,12 +46,12 @@ Rust 库，以 builder 模式封装 Claude Code CLI：每个子命令对应一�
 ```mermaid
 xychart-beta
     title "joshrotenberg/claude-wrapper 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

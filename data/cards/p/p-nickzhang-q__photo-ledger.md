@@ -1,6 +1,6 @@
 # p-nickzhang-q/photo-ledger
 
-⭐ 15 · Kotlin · MIT · 推送 2026-12-04 · [GitHub](https://github.com/p-nickzhang-q/photo-ledger) · 个人维护 · 中文 README
+⭐ 15 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/p-nickzhang-q/photo-ledger) · 个人维护 · 中文 README
 
 **离线端侧识别支付截图生成账目的 Android 记账应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "p-nickzhang-q/photo-ledger 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

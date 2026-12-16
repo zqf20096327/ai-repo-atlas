@@ -1,6 +1,6 @@
 # Laurent928/dsh-thinking-guard
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Laurent928/dsh-thinking-guard) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Laurent928/dsh-thinking-guard) · 个人维护 · 中文 README
 
 **DSH 插件：检测并清理思考通道里的占位循环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Laurent928/dsh-thinking-guard 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-30 4 → 2026-12-15 7（+3）
+2026-11-30 4 → 2026-12-16 8（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Echo-Smith/LuminWrite-OSS
 
-⭐ 118 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Echo-Smith/LuminWrite-OSS) · [官网](https://app.luminwrite.com) · 个人维护 · 中文 README
+⭐ 103 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Echo-Smith/LuminWrite-OSS) · [官网](https://app.luminwrite.com) · 个人维护 · 中文 README
 
 **面向中文内容创作者的自托管 AI 写作工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Echo-Smith/LuminWrite-OSS 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-07", "2026-12-16"]
     y-axis "stars" 71 --> 122
-    line [75, 85, 97, 98, 103, 111, 117, 118, 118]
+    line [75, 85, 97, 98, 103, 111, 117, 118, 103]
 ```
 
-2026-11-16 75 → 2026-12-15 118（+43）
+2026-11-17 75 → 2026-12-16 103（+28）
 
 
 ---

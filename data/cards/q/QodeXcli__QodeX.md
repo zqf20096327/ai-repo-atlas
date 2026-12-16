@@ -1,6 +1,6 @@
 # QodeXcli/QodeX
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/QodeXcli/QodeX) · [官网](https://qodexcli.github.io/QodeX/) · 组织维护
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/QodeXcli/QodeX) · [官网](https://qodexcli.github.io/QodeX/) · 组织维护
 
 **本地优先的终端 AI 编码代理 CLI，驱动本地模型改代码**
 
@@ -46,12 +46,12 @@ QodeX 是一个运行在终端的本地优先编码代理 CLI，默认通过 Oll
 ```mermaid
 xychart-beta
     title "QodeXcli/QodeX 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 30 --> 34
+    line [33, 31]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 31（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # wuwei-io/wuwei
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wuwei-io/wuwei) · [官网](https://wuweiai.io) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wuwei-io/wuwei) · [官网](https://wuweiai.io) · 组织维护 · 中文 README
 
 **本地优先的开源 AI 编码 agent 桌面客户端，替代 Claude Code/Cursor**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wuwei-io/wuwei 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-14 11 → 2026-12-15 11（+0）
+2026-12-14 11 → 2026-12-16 12（+1）
 
 
 ---

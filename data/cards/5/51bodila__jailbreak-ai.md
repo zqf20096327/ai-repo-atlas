@@ -1,6 +1,6 @@
 # 51bodila/jailbreak-ai
 
-⭐ 261 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
+⭐ 277 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
 
 **一条命令对开源权重模型做定向消融并生成 Ollama 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "51bodila/jailbreak-ai 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 50 --> 280
-    line [69, 229, 261]
+    title "51bodila/jailbreak-ai 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 49 --> 297
+    line [69, 229, 261, 277]
 ```
 
-2026-12-13 69 → 2026-12-15 261（+192）
+2026-12-13 69 → 2026-12-16 277（+208）
 
 
 ---

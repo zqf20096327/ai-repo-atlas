@@ -1,6 +1,6 @@
 # ssinder/ampml
 
-⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ssinder/ampml) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ssinder/ampml) · 个人维护
 
 **抗菌肽活性分类的可复现审计基准：6 模型+30 项核查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssinder/ampml 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 22 --> 54
-    line [52, 47, 24, 24]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 12 --> 55
+    line [52, 47, 24, 15]
 ```
 
-2026-11-16 52 → 2026-12-15 24（-28）
+2026-11-17 52 → 2026-12-16 15（-37）
 
 
 ---

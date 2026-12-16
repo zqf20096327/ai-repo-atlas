@@ -1,6 +1,6 @@
 # EarthyScience/EasyHybrid.jl
 
-⭐ 29 · Julia · MIT · 推送 2026-12-03 · [GitHub](https://github.com/EarthyScience/EasyHybrid.jl) · [官网](https://earthyscience.github.io/EasyHybrid.jl/stable/) · 组织维护
+⭐ 29 · Julia · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EarthyScience/EasyHybrid.jl) · [官网](https://earthyscience.github.io/EasyHybrid.jl/stable/) · 组织维护
 
 **Julia 混合建模框架：把神经网络嵌入过程机理模型并联合训练**
 
@@ -45,12 +45,12 @@ Julia 语言的科学计算包，提供将神经网络与过程机理模型集�
 ```mermaid
 xychart-beta
     title "EarthyScience/EasyHybrid.jl 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sangrokjung/claude-forge
 
-⭐ 903 · Shell · MIT · 推送 2026-09-03 · [GitHub](https://github.com/sangrokjung/claude-forge) · [官网](https://sangrokjung.github.io/claude-forge) · 个人维护 · 中文 README
+⭐ 905 · Shell · MIT · 推送 2026-09-03 · [GitHub](https://github.com/sangrokjung/claude-forge) · [官网](https://sangrokjung.github.io/claude-forge) · 个人维护 · 中文 README
 
 **Claude Code 的配置增强套件：一次安装获得 16 agents、35 命令、33 技能与 22 hooks**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sangrokjung/claude-forge 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 878 --> 905
-    line [882, 881, 880, 881, 884, 886, 888, 890, 891, 893, 896, 898, 903]
+    title "sangrokjung/claude-forge 星数(近 14 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 878 --> 907
+    line [882, 881, 880, 881, 884, 886, 888, 890, 891, 893, 896, 898, 903, 905]
 ```
 
-2026-11-16 882 → 2026-12-15 903（+21）
+2026-11-17 882 → 2026-12-16 905（+23）
 
 
 ---

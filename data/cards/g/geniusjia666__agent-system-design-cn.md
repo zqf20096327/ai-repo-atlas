@@ -1,6 +1,6 @@
 # geniusjia666/agent-system-design-cn
 
-⭐ 54 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/geniusjia666/agent-system-design-cn) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/geniusjia666/agent-system-design-cn) · 个人维护 · 中文 README
 
 **Agent 系统设计方法论 Skill：产出可评审的架构方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geniusjia666/agent-system-design-cn 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 52 --> 55
+    line [54, 53]
 ```
 
-2026-11-16 54 → 2026-12-15 54（+0）
+2026-11-17 54 → 2026-12-16 53（-1）
 
 
 ---

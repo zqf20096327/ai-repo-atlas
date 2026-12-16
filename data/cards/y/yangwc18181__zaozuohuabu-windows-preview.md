@@ -1,6 +1,6 @@
 # yangwc18181/zaozuohuabu-windows-preview
 
-⭐ 26 · 推送 2026-09-16 · [GitHub](https://github.com/yangwc18181/zaozuohuabu-windows-preview) · [官网](https://acaiy.cn/infinite-canvas) · 组织维护 · 中文 README
+⭐ 27 · 推送 2026-09-16 · [GitHub](https://github.com/yangwc18181/zaozuohuabu-windows-preview) · [官网](https://acaiy.cn/infinite-canvas) · 组织维护 · 中文 README
 
 **面向设计师的 Windows 本地 AI 无限画布，整合图片/视频/音频工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yangwc18181/zaozuohuabu-windows-preview 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 25, 26, 27]
 ```
 
-2026-11-16 23 → 2026-12-15 26（+3）
+2026-11-17 23 → 2026-12-16 27（+4）
 
 
 ---

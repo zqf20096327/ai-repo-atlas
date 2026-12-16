@@ -1,6 +1,6 @@
 # rpatrik96/research-agora
 
-⭐ 21 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rpatrik96/research-agora) · [官网](https://rpatrik96.github.io/research-agora/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rpatrik96/research-agora) · [官网](https://rpatrik96.github.io/research-agora/) · 个人维护
 
 **面向 ML 研究者的 Claude Code 技能集市：论文写作/引用核验/实验追踪技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rpatrik96/research-agora 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-30", "2026-12-16"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-16 19 → 2026-12-15 21（+2）
+2026-11-17 19 → 2026-12-16 21（+2）
 
 
 ---

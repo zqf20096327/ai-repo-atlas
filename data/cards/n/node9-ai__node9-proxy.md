@@ -1,6 +1,6 @@
 # node9-ai/node9-proxy
 
-⭐ 229 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
+⭐ 229 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
 **给 AI 编码代理设置访问控制的门卫：拦截、审批、留痕**
 
@@ -45,13 +45,13 @@ node9 是面向 AI 编码代理的开源访问控制工具，以三种形式交�
 
 ```mermaid
 xychart-beta
-    title "node9-ai/node9-proxy 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "node9-ai/node9-proxy 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 224 --> 230
-    line [225, 226, 227, 228, 229]
+    line [225, 226, 227, 228, 229, 229]
 ```
 
-2026-11-16 225 → 2026-12-15 229（+4）
+2026-11-17 225 → 2026-12-16 229（+4）
 
 
 ---

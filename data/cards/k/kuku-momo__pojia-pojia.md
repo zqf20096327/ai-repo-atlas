@@ -1,6 +1,6 @@
 # kuku-momo/pojia-pojia
 
-⭐ 3 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/kuku-momo/pojia-pojia) · [官网](https://kuku-momo.github.io/ai-relay/) · 个人维护 · 中文 README
+⭐ 4 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/kuku-momo/pojia-pojia) · [官网](https://kuku-momo.github.io/ai-relay/) · 个人维护 · 中文 README
 
 **为开发者提供多模型统一 base_url 的 API 中转站**
 
@@ -45,12 +45,12 @@ README 描述一个托管式 API 中转站服务：把 GPT、Claude、Gemini、G
 ```mermaid
 xychart-beta
     title "kuku-momo/pojia-pojia 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-15 3（+0）
+2026-12-07 3 → 2026-12-16 4（+1）
 
 
 ---

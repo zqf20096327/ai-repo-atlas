@@ -1,6 +1,6 @@
 # microsoft/spec-to-agents
 
-⭐ 115 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/microsoft/spec-to-agents) · [官网](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview) · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/microsoft/spec-to-agents) · [官网](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview) · 组织维护
 
 **基于 Microsoft Agent Framework 的多智能体活动策划示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/spec-to-agents 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 115, 115]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 113 --> 117
+    line [115, 116, 115, 114]
 ```
 
-2026-11-16 115 → 2026-12-15 115（+0）
+2026-11-17 115 → 2026-12-16 114（-1）
 
 
 ---

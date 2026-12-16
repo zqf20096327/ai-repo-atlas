@@ -1,6 +1,6 @@
 # tonylee2016/guardians_of_the_token
 
-⭐ 83 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tonylee2016/guardians_of_the_token) · [官网](https://guardians-of-the-token.pages.dev) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tonylee2016/guardians_of_the_token) · [官网](https://guardians-of-the-token.pages.dev) · 个人维护
 
 **为 Claude Code 与 Codex 提供上下文节省与密钥脱敏的本地守卫**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tonylee2016/guardians_of_the_token 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 73 --> 84
+    line [83, 74]
 ```
 
-2026-12-10 83 → 2026-12-15 83（+0）
+2026-12-10 83 → 2026-12-16 74（-9）
 
 
 ---

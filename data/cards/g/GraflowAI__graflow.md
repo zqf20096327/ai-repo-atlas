@@ -45,12 +45,12 @@ Graflow 是一个 Python 编写的 agent 工作流编排框架，采用 define-b
 ```mermaid
 xychart-beta
     title "GraflowAI/graflow 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-16 41 → 2026-12-15 41（+0）
+2026-11-17 41 → 2026-12-16 41（+0）
 
 
 ---

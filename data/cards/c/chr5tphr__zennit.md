@@ -1,6 +1,6 @@
 # chr5tphr/zennit
 
-⭐ 249 · Python · LGPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/chr5tphr/zennit) · 组织维护
+⭐ 250 · Python · LGPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/chr5tphr/zennit) · 组织维护
 
 **基于 PyTorch 的神经网络归因解释框架，聚焦 LRP**
 
@@ -46,12 +46,12 @@ Python 高层框架，通过在 PyTorch Module 层注册 hook 修改反向传播
 ```mermaid
 xychart-beta
     title "chr5tphr/zennit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 248 --> 250
-    line [249, 249]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 248 --> 251
+    line [249, 250]
 ```
 
-2026-11-16 249 → 2026-12-15 249（+0）
+2026-11-17 249 → 2026-12-16 250（+1）
 
 
 ---

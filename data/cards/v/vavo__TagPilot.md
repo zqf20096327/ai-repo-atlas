@@ -1,6 +1,6 @@
 # vavo/TagPilot
 
-⭐ 42 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vavo/TagPilot) · 个人维护
+⭐ 43 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vavo/TagPilot) · 个人维护
 
 **浏览器端 LoRA 训练数据集打标与裁剪管理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vavo/TagPilot 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-11-16 41 → 2026-12-15 42（+1）
+2026-11-17 41 → 2026-12-16 43（+2）
 
 
 ---

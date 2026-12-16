@@ -1,6 +1,6 @@
 # rohitrppatil9188/FlowPilot
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/rohitrppatil9188/FlowPilot) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rohitrppatil9188/FlowPilot) · 个人维护
 
 **Windows 自然语言桌面控制助手：语音/输入驱动本机操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rohitrppatil9188/FlowPilot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 6 --> 12
+    line [7, 11]
 ```
 
-2026-12-12 7 → 2026-12-15 7（+0）
+2026-12-12 7 → 2026-12-16 11（+4）
 
 
 ---

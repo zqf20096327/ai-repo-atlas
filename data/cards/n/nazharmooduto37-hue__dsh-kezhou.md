@@ -1,6 +1,6 @@
 # nazharmooduto37-hue/dsh-kezhou
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nazharmooduto37-hue/dsh-kezhou) · [官网](https://github.com/nazharmooduto37-hue/dsh-kezhou) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nazharmooduto37-hue/dsh-kezhou) · [官网](https://github.com/nazharmooduto37-hue/dsh-kezhou) · 个人维护 · 中文 README
 
 **DSH 划词答疑插件：浮层即时解析，不占上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nazharmooduto37-hue/dsh-kezhou 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

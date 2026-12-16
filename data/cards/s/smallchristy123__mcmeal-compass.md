@@ -1,6 +1,6 @@
 # smallchristy123/mcmeal-compass
 
-⭐ 121 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/smallchristy123/mcmeal-compass) · 个人维护 · 中文 README
+⭐ 118 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/smallchristy123/mcmeal-compass) · 个人维护 · 中文 README
 
 **基于麦当劳中国官方 MCP 的营养搭配与官方计价 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smallchristy123/mcmeal-compass 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 117 --> 122
+    line [121, 118]
 ```
 
-2026-11-16 121 → 2026-12-15 121（+0）
+2026-11-17 121 → 2026-12-16 118（-3）
 
 
 ---

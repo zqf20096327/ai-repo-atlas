@@ -1,6 +1,6 @@
 # vibe-coding-labs/JoyCode2Api
 
-⭐ 218 · Go · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/vibe-coding-labs/JoyCode2Api) · 组织维护 · 中文 README
+⭐ 217 · Go · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/vibe-coding-labs/JoyCode2Api) · 组织维护 · 中文 README
 
 **给开发者的代理：把 JoyCode 私有协议译成 Anthropic/OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@ Go 编写的 API 协议翻译代理：读取京东 JoyCode（AI 编程助手）�
 ```mermaid
 xychart-beta
     title "vibe-coding-labs/JoyCode2Api 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 217 --> 219
-    line [218, 218]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 216 --> 219
+    line [218, 217]
 ```
 
-2026-11-16 218 → 2026-12-15 218（+0）
+2026-11-17 218 → 2026-12-16 217（-1）
 
 
 ---

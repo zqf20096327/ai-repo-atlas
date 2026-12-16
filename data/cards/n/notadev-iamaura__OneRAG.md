@@ -1,6 +1,6 @@
 # notadev-iamaura/OneRAG
 
-⭐ 126 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/notadev-iamaura/OneRAG) · [官网](https://github.com/notadev-iamaura/OneRAG) · 个人维护 · 中文 README
+⭐ 127 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/notadev-iamaura/OneRAG) · [官网](https://github.com/notadev-iamaura/OneRAG) · 个人维护 · 中文 README
 
 **组件可插拔的 RAG 后端框架：一行配置切换向量库与 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "notadev-iamaura/OneRAG 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 124 --> 128
+    line [125, 126, 127]
 ```
 
-2026-11-16 125 → 2026-12-15 126（+1）
+2026-11-17 125 → 2026-12-16 127（+2）
 
 
 ---

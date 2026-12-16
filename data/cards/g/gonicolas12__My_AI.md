@@ -1,6 +1,6 @@
 # gonicolas12/My_AI
 
-⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gonicolas12/My_AI) · [官网](https://github.com/gonicolas12/My_AI/releases/latest) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gonicolas12/My_AI) · [官网](https://github.com/gonicolas12/My_AI/releases/latest) · 个人维护
 
 **本地离线桌面 AI 助手：聊天、9 个 agent 与文档/图像/语音生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gonicolas12/My_AI 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-11-16 13 → 2026-12-15 16（+3）
+2026-11-17 13 → 2026-12-16 17（+4）
 
 
 ---

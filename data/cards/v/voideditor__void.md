@@ -1,6 +1,6 @@
 # voideditor/void
 
-⭐ 28,684 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
+⭐ 28,686 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
 **开源 AI 代码编辑器：在代码库上运行 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voideditor/void 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 28682 --> 28685
-    line [28683, 28684, 28684]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 28682 --> 28687
+    line [28683, 28684, 28686]
 ```
 
-2026-12-13 28,683 → 2026-12-15 28,684（+1）
+2026-12-13 28,683 → 2026-12-16 28,686（+3）
 
 
 ---

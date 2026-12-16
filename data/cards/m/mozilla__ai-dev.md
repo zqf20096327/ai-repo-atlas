@@ -1,6 +1,6 @@
 # mozilla/ai-dev
 
-⭐ 584 · Python · MPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mozilla/ai-dev) · 组织维护
+⭐ 585 · Python · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mozilla/ai-dev) · 组织维护
 
 **Mozilla 软件工程 AI/ML 工具合集 monorepo**
 
@@ -44,12 +44,12 @@ Mozilla 维护的 monorepo，收录其在软件工程领域的 AI 与机器学�
 ```mermaid
 xychart-beta
     title "mozilla/ai-dev 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 581 --> 585
-    line [582, 583, 584, 584]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 581 --> 586
+    line [582, 583, 584, 585]
 ```
 
-2026-11-29 582 → 2026-12-15 584（+2）
+2026-11-29 582 → 2026-12-16 585（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Squid-Proxy-Lovers/ccp
 
-⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Squid-Proxy-Lovers/ccp) · [官网](https://spl.team/ccp) · 组织维护
+⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Squid-Proxy-Lovers/ccp) · [官网](https://spl.team/ccp) · 组织维护
 
 **为协作 AI agent 提供共享持久上下文的 Rust 客户端-服务器协议**
 
@@ -46,12 +46,12 @@ Rust 实现的客户端-服务器协调协议：服务器以 session→shelf→b
 ```mermaid
 xychart-beta
     title "Squid-Proxy-Lovers/ccp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-09", "2026-12-16"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-16 25 → 2026-12-15 27（+2）
+2026-11-17 25 → 2026-12-16 27（+2）
 
 
 ---

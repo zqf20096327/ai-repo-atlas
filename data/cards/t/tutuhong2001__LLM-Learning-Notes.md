@@ -1,6 +1,6 @@
 # tutuhong2001/LLM-Learning-Notes
 
-⭐ 19 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/tutuhong2001/LLM-Learning-Notes) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/tutuhong2001/LLM-Learning-Notes) · 个人维护 · 中文 README
 
 **中文 AI 学习笔记的最小 RAG Demo：检索评估加演示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tutuhong2001/LLM-Learning-Notes 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 17 --> 21
+    line [20, 19, 18]
 ```
 
-2026-11-16 20 → 2026-12-15 19（-1）
+2026-11-17 20 → 2026-12-16 18（-2）
 
 
 ---

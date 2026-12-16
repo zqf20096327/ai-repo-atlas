@@ -1,6 +1,6 @@
 # RubyWang0/WindRise
 
-⭐ 107 · TypeScript · 推送 2026-07-31 · [GitHub](https://github.com/RubyWang0/WindRise) · 组织维护 · 中文 README
+⭐ 95 · TypeScript · 推送 2026-07-31 · [GitHub](https://github.com/RubyWang0/WindRise) · 组织维护 · 中文 README
 
 **自托管的 AI 智能体运行系统框架，支持沙箱文件操作**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "RubyWang0/WindRise 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 94 --> 108
+    line [107, 95]
 ```
 
-2026-11-16 107 → 2026-12-15 107（+0）
+2026-11-17 107 → 2026-12-16 95（-12）
 
 
 ---

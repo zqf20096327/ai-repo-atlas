@@ -1,6 +1,6 @@
 # Temikus/butter
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Temikus/butter) · [官网](https://butterproxy.org/) · 个人维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Temikus/butter) · [官网](https://butterproxy.org/) · 个人维护
 
 **Go 编写的 AI 代理网关：统一 OpenAI 兼容 API 接入多家供应商**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Temikus/butter 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

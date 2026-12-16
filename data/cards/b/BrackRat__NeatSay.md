@@ -1,6 +1,6 @@
 # BrackRat/NeatSay
 
-⭐ 8 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
+⭐ 16 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
 
 **Windows AI 语音输入工具：说话打字、改写、派活给 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrackRat/NeatSay 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 7 --> 17
+    line [8, 16]
 ```
 
-2026-12-14 8 → 2026-12-15 8（+0）
+2026-12-14 8 → 2026-12-16 16（+8）
 
 
 ---

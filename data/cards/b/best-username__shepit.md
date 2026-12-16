@@ -1,6 +1,6 @@
 # best-username/shepit
 
-⭐ 3 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/best-username/shepit) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/best-username/shepit) · 个人维护
 
 **macOS 本地会议录音转写工具：录音不上云、无会议机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "best-username/shepit 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

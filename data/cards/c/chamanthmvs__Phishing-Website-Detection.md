@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "chamanthmvs/Phishing-Website-Detection 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-09", "2026-12-15"]
+    title "chamanthmvs/Phishing-Website-Detection 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 211 --> 214
-    line [212, 213, 212, 213]
+    line [212, 213, 212, 213, 213]
 ```
 
-2026-11-16 212 → 2026-12-15 213（+1）
+2026-11-17 212 → 2026-12-16 213（+1）
 
 
 ---

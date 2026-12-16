@@ -1,6 +1,6 @@
 # koelony/munia
 
-⭐ 33 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 个人维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 个人维护 · 中文 README
 
 **macOS/Windows 语音键盘：按键说话，润色后文本直接落位**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "koelony/munia 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16"]
     y-axis "stars" 26 --> 34
     line [27, 28, 29, 31, 32, 33, 33]
 ```
 
-2026-11-28 27 → 2026-12-15 33（+6）
+2026-11-28 27 → 2026-12-16 33（+6）
 
 
 ---

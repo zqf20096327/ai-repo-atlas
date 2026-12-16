@@ -1,6 +1,6 @@
 # opengeos/geoai-skills
 
-⭐ 44 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/geoai-skills) · 个人维护
+⭐ 45 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/geoai-skills) · 个人维护
 
 **给 Claude Code 加地理空间 AI 技能的插件：探查、下载、检测影像**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "opengeos/geoai-skills 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 37 --> 45
-    line [38, 39, 40, 41, 42, 43, 44]
+    title "opengeos/geoai-skills 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 37 --> 46
+    line [38, 39, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-11-16 38 → 2026-12-15 44（+6）
+2026-11-17 38 → 2026-12-16 45（+7）
 
 
 ---

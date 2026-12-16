@@ -1,6 +1,6 @@
 # ThzxxArt/InkCube
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ThzxxArt/InkCube) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ThzxxArt/InkCube) · 个人维护 · 中文 README
 
 **多智能体流水线驱动的长篇小说创作桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThzxxArt/InkCube 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

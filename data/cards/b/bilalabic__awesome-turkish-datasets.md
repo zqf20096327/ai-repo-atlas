@@ -1,6 +1,6 @@
 # bilalabic/awesome-turkish-datasets
 
-⭐ 11 · JavaScript · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/bilalabic/awesome-turkish-datasets) · [官网](https://bilalabic.github.io/awesome-turkish-datasets/) · 个人维护
+⭐ 11 · JavaScript · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/bilalabic/awesome-turkish-datasets) · [官网](https://bilalabic.github.io/awesome-turkish-datasets/) · 个人维护
 
 **土耳其语数据集核验目录：覆盖 NLP、语音、视觉与 OCR**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bilalabic/awesome-turkish-datasets 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-29", "2026-12-12", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-29 10 → 2026-12-15 11（+1）
+2026-11-29 10 → 2026-12-16 11（+1）
 
 
 ---

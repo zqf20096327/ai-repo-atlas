@@ -1,6 +1,6 @@
 # GrapeCity-AI/gc-qa-rag
 
-⭐ 84 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/GrapeCity-AI/gc-qa-rag) · [官网](https://grapecity-ai.github.io/gc-qa-rag/) · 组织维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/GrapeCity-AI/gc-qa-rag) · [官网](https://grapecity-ai.github.io/gc-qa-rag/) · 组织维护 · 中文 README
 
 **基于 QA 预生成的企业级 RAG 问答系统，面向文档知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GrapeCity-AI/gc-qa-rag 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
     y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    line [83, 84, 83]
 ```
 
-2026-11-16 83 → 2026-12-15 84（+1）
+2026-11-17 83 → 2026-12-16 83（+0）
 
 
 ---

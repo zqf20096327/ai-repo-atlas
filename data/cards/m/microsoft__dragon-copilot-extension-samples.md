@@ -1,6 +1,6 @@
 # microsoft/dragon-copilot-extension-samples
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/dragon-copilot-extension-samples) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/dragon-copilot-extension-samples) · 组织维护
 
 **为 Dragon Copilot 开发扩展与临床连接器的示例和 CLI 工具集**
 
@@ -46,12 +46,12 @@ Microsoft 维护的 Dragon Copilot 产品家族扩展开发资源库：包含 Ph
 ```mermaid
 xychart-beta
     title "microsoft/dragon-copilot-extension-samples 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OpenCSGs/csghub-server
 
-⭐ 1,042 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/OpenCSGs/csghub-server) · [官网](https://opencsg.com/models) · 组织维护 · 中文 README
+⭐ 1,043 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/OpenCSGs/csghub-server) · [官网](https://opencsg.com/models) · 组织维护 · 中文 README
 
 **面向开发者的开源大模型资产平台 CSGHub 的后端服务**
 
@@ -45,12 +45,12 @@ CSGHub Server 是开源大模型资产管理平台 CSGHub 的后端组件，通�
 ```mermaid
 xychart-beta
     title "OpenCSGs/csghub-server 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1040 --> 1043
-    line [1041, 1042, 1041, 1042, 1042]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1040 --> 1044
+    line [1041, 1042, 1041, 1042, 1043]
 ```
 
-2026-11-16 1,041 → 2026-12-15 1,042（+1）
+2026-11-17 1,041 → 2026-12-16 1,043（+2）
 
 
 ---

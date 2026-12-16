@@ -1,6 +1,6 @@
 # mistralai/client-ts
 
-⭐ 163 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/mistralai/client-ts) · 组织维护
+⭐ 163 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mistralai/client-ts) · 组织维护
 
 **Mistral AI 平台的官方 TypeScript SDK 客户端库**
 
@@ -46,12 +46,12 @@ Mistral AI 官方发布的 TypeScript SDK，封装其 Chat Completion 与 Embedd
 ```mermaid
 xychart-beta
     title "mistralai/client-ts 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-29", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-29", "2026-12-04", "2026-12-16"]
     y-axis "stars" 160 --> 165
     line [161, 162, 164, 163, 163]
 ```
 
-2026-11-16 161 → 2026-12-15 163（+2）
+2026-11-17 161 → 2026-12-16 163（+2）
 
 
 ---

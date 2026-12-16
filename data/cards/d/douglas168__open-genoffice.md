@@ -1,6 +1,6 @@
 # douglas168/open-genoffice
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/douglas168/open-genoffice) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/douglas168/open-genoffice) · 个人维护
 
 **开箱接任意 OpenAI 兼容端点的开源 AI 办公套件**
 
@@ -46,12 +46,12 @@ genspark-ai/genoffice 的 fork，移除云账号要求，默认指向任意 Open
 ```mermaid
 xychart-beta
     title "douglas168/open-genoffice 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-13 10 → 2026-12-15 10（+0）
+2026-12-13 10 → 2026-12-16 11（+1）
 
 
 ---

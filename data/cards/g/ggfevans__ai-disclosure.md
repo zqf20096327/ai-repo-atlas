@@ -1,6 +1,6 @@
 # ggfevans/ai-disclosure
 
-⭐ 24 · CC0-1.0 · 推送 2026-05-17 · [GitHub](https://github.com/ggfevans/ai-disclosure) · 个人维护
+⭐ 25 · CC0-1.0 · 推送 2026-05-17 · [GitHub](https://github.com/ggfevans/ai-disclosure) · 个人维护
 
 **声明源码中 AI 参与程度的机器可读规范（SPDX 行标签）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ggfevans/ai-disclosure 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-16 21 → 2026-12-15 24（+3）
+2026-11-17 21 → 2026-12-16 25（+4）
 
 
 ---

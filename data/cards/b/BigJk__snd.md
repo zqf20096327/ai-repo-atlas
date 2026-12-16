@@ -1,6 +1,6 @@
 # BigJk/snd
 
-⭐ 679 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BigJk/snd) · [官网](https://sales-and-dungeons.app/) · 个人维护
+⭐ 680 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BigJk/snd) · [官网](https://sales-and-dungeons.app/) · 个人维护
 
 **为 TTRPG 主持人把热敏打印机变成手持出牌工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BigJk/snd 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 678 --> 680
-    line [679, 679]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 678 --> 681
+    line [679, 680]
 ```
 
-2026-11-16 679 → 2026-12-15 679（+0）
+2026-11-17 679 → 2026-12-16 680（+1）
 
 
 ---

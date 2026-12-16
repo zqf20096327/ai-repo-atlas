@@ -1,6 +1,6 @@
 # openreachtech/hora-core
 
-⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
+⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
 
 **向仓库分发 Claude Code 技能与 agent 定义的工具包**
 
@@ -46,12 +46,12 @@ Hora Kit 的核心模块包，承载 skills 与 agents 两种定义文件，通�
 ```mermaid
 xychart-beta
     title "openreachtech/hora-core 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-16 56 → 2026-12-15 56（+0）
+2026-11-17 56 → 2026-12-16 56（+0）
 
 
 ---

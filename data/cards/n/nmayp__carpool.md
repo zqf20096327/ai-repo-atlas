@@ -46,12 +46,12 @@ Carpool 以 Claude Code 插件、CLI 与 Python/MCP 工具形式提供：将可�
 ```mermaid
 xychart-beta
     title "nmayp/carpool 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-14 8 → 2026-12-15 8（+0）
+2026-12-14 8 → 2026-12-16 8（+0）
 
 
 ---

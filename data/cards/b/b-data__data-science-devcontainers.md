@@ -1,6 +1,6 @@
 # b-data/data-science-devcontainers
 
-⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/b-data/data-science-devcontainers) · 组织维护
+⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/b-data/data-science-devcontainers) · 组织维护
 
 **为数据科学团队提供多架构 GPU 加速的 Dev Containers 开发环境**
 
@@ -47,12 +47,12 @@ b-data GmbH 维护的一组 Data Science 开发容器，覆盖 Julia、Python、
 ```mermaid
 xychart-beta
     title "b-data/data-science-devcontainers 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-16 41 → 2026-12-15 41（+0）
+2026-11-17 41 → 2026-12-16 41（+0）
 
 
 ---

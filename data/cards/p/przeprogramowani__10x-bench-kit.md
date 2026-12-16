@@ -1,6 +1,6 @@
 # przeprogramowani/10x-bench-kit
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/przeprogramowani/10x-bench-kit) · [官网](https://10xbench.ai) · 组织维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/przeprogramowani/10x-bench-kit) · [官网](https://10xbench.ai) · 组织维护
 
 **给企业团队自建 coding AI Agent 基准测试的模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "przeprogramowani/10x-bench-kit 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-16"]
     y-axis "stars" 52 --> 65
     line [53, 54, 55, 58, 59, 60, 61, 62, 63, 64, 64]
 ```
 
-2026-11-16 53 → 2026-12-15 64（+11）
+2026-11-17 53 → 2026-12-16 64（+11）
 
 
 ---

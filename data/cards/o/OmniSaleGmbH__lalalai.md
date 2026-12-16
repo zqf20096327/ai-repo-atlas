@@ -1,6 +1,6 @@
 # OmniSaleGmbH/lalalai
 
-⭐ 202 · Python · 推送 2026-12-03 · [GitHub](https://github.com/OmniSaleGmbH/lalalai) · [官网](https://www.lalal.ai/) · 组织维护
+⭐ 203 · Python · 推送 2026-12-03 · [GitHub](https://github.com/OmniSaleGmbH/lalalai) · [官网](https://www.lalal.ai/) · 组织维护
 
 **LALAL.AI 官方 API 示例：人声分离/克隆/降噪接入**
 
@@ -46,12 +46,12 @@ LALAL.AI 的官方 API 示例仓库，覆盖 stem 分离、人声清理、声音
 ```mermaid
 xychart-beta
     title "OmniSaleGmbH/lalalai 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 199 --> 203
-    line [200, 201, 200, 201, 202, 202]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 199 --> 204
+    line [200, 201, 200, 201, 202, 203]
 ```
 
-2026-11-16 200 → 2026-12-15 202（+2）
+2026-11-17 200 → 2026-12-16 203（+3）
 
 
 ---

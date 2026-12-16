@@ -1,6 +1,6 @@
 # rmorison/engineering-standards
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rmorison/engineering-standards) · [官网](https://rm.rmdashrf.net/) · 个人维护
 
 **面向 AI 辅助软件开发的轻量工程标准与实践集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmorison/engineering-standards 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-14"]
+    x-axis ["2026-11-16", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-15 14 → 2026-12-14 14（+0）
+2026-11-16 14 → 2026-12-16 14（+0）
 
 
 ---

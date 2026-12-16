@@ -1,6 +1,6 @@
 # blueshadow62/fairhand
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/blueshadow62/fairhand) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/blueshadow62/fairhand) · 个人维护
 
 **教师用 AI 转录评分手写主观题答卷的桌面程序**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blueshadow62/fairhand 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-16 7 → 2026-12-15 7（+0）
+2026-11-17 7 → 2026-12-16 7（+0）
 
 
 ---

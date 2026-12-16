@@ -1,6 +1,6 @@
 # hanXen/vllm-qwen2.5-coder-tool-parser
 
-⭐ 18 · Python · 推送 2026-04-29 · [GitHub](https://github.com/hanXen/vllm-qwen2.5-coder-tool-parser) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/hanXen/vllm-qwen2.5-coder-tool-parser) · 个人维护
 
 **让 Qwen2.5-Coder 在 vLLM 上正确实现工具调用的解析器插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hanXen/vllm-qwen2.5-coder-tool-parser 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 18（+0）
 
 
 ---

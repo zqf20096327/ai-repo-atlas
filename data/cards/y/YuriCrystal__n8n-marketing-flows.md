@@ -1,6 +1,6 @@
 # YuriCrystal/n8n-marketing-flows
 
-⭐ 187 · MIT · 推送 2026-06-27 · [GitHub](https://github.com/YuriCrystal/n8n-marketing-flows) · 个人维护 · 中文 README
+⭐ 188 · MIT · 推送 2026-06-27 · [GitHub](https://github.com/YuriCrystal/n8n-marketing-flows) · 个人维护 · 中文 README
 
 **n8n 行销自动化工作流模板库（81 支 JSON，含免 key 本机版）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuriCrystal/n8n-marketing-flows 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-02", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 183 --> 188
-    line [184, 185, 186, 187, 187]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-02", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 183 --> 189
+    line [184, 185, 186, 187, 188]
 ```
 
-2026-11-16 184 → 2026-12-15 187（+3）
+2026-11-17 184 → 2026-12-16 188（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # GetSteno/Steno
 
-⭐ 11 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/GetSteno/Steno) · [官网](https://getsteno.app) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GetSteno/Steno) · [官网](https://getsteno.app) · 组织维护
 
 **在 Mac/Linux 本地转录会议并用你的 AI 代理写纪要的助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GetSteno/Steno 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-14 11 → 2026-12-15 11（+0）
+2026-12-14 11 → 2026-12-16 11（+0）
 
 
 ---

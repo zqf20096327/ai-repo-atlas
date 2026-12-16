@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Unlimited_OCR_2
 
-⭐ 5 · Python · 推送 2026-10-30 · [GitHub](https://github.com/47thtechcorner/RayCodes_Unlimited_OCR_2) · [官网](https://youtu.be/azd2H0Riid4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **300页长文档单次OCR解析的本地流水线（3.34B MoE模型）**
 

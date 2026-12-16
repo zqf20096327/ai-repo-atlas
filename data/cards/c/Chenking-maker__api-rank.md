@@ -1,6 +1,6 @@
 # Chenking-maker/api-rank
 
-⭐ 38 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/Chenking-maker/api-rank) · [官网](https://api-rank-lake.vercel.app) · 个人维护 · 中文 README
+⭐ 39 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/Chenking-maker/api-rank) · [官网](https://api-rank-lake.vercel.app) · 个人维护 · 中文 README
 
 **面向开发者的 AI API 中转站排行榜与选站工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Chenking-maker/api-rank 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 30 --> 39
-    line [31, 32, 33, 34, 35, 34, 35, 37, 38, 38]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 30 --> 40
+    line [31, 32, 33, 34, 35, 34, 35, 37, 38, 39]
 ```
 
-2026-11-16 31 → 2026-12-15 38（+7）
+2026-11-17 31 → 2026-12-16 39（+8）
 
 
 ---

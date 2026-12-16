@@ -1,6 +1,6 @@
 # xcanwin/manyoyo
 
-⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xcanwin/manyoyo) · [官网](https://xcanwin.github.io/manyoyo/) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xcanwin/manyoyo) · [官网](https://xcanwin.github.io/manyoyo/) · 个人维护 · 中文 README
 
 **AI 编程智能体的 Docker/Podman 容器安全沙箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xcanwin/manyoyo 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

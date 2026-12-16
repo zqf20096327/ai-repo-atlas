@@ -1,10 +1,10 @@
 # Arindam200/awesome-ai-apps
 
-⭐ 17,320 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Arindam200/awesome-ai-apps) · [官网](https://studio1hq.com) · 个人维护
+⭐ 17,318 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Arindam200/awesome-ai-apps) · [官网](https://studio1hq.com) · 个人维护
 
-**面向开发者的 LLM 应用与 agent 示例项目合集（155 个可运行项目）**
+**155 个可运行的 LLM 应用与 agent 示例合集，面向学习者与开发者**
 
-按类别组织的 LLM 应用示例仓库：155 个项目分属入门 agent、单用途 agent、语音 agent、MCP agent、记忆 agent、RAG 应用、多 agent 流水线与微调等类别，每个项目有独立文件夹、README、依赖与 .env.example，可直接克隆运行。条目覆盖多个框架（Agno、LangGraph、CrewAI、OpenAI Agents SDK、Google ADK、Mastra 等）与语音基础设施（LiveKit、Pipecat、Deepgram 等），并附教程、视频与快速上手章节，接受 PR 贡献。
+一个收录 LLM 应用示例、教程与配方的清单仓库，按 8 个类别组织 155 个项目：入门 agent（覆盖 Agno、LangGraph、CrewAI、OpenAI Agents SDK、Google ADK、Mastra 等框架）、简单 agent、语音 agent、MCP 工具集成、记忆型 agent、RAG 应用、多 agent 流水线与微调。每个项目独立成文件夹，含 README、依赖声明与 .env.example，可克隆仓库后单独运行某一项目。MIT 许可，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -27,39 +27,38 @@
 
 ## 能力要点
 
-- 155 个可独立运行的项目，每项含 README、依赖清单与 .env.example
-- 按 8 个类别组织：入门/简单/语音/MCP/记忆 agent、RAG、高级多 agent、微调
-- 覆盖多框架入门模板与语音、MCP 工具集成、记忆等主题
-- 含教程、视频与快速上手资源，MIT 许可
+- 155 个可运行项目按 8 类组织（Starter/Simple/Voice/MCP/Memory/RAG/Advanced/Fine-Tuning）
+- 每个项目独立文件夹，含 README、依赖与 .env.example
+- 覆盖多种框架的最小 agent 入门示例（每框架一个）
+- 含 LoRA 微调、蒸馏与开源模型部署类项目
 
 ## 适用场景
 
-- 想找一个具体框架的 agent 最小示例来上手学习
-- 为语音助手、RAG 或 MCP 工具集成寻找可运行的参考实现
-- 浏览多 agent 流水线与生产级工作流的项目案例
+- 为学习某个 agent 框架找一个可运行的最小示例
+- 参考 RAG、语音助手、MCP 集成的实际项目结构搭建自己的应用
+- 按类别浏览多 agent 流水线与生产级工作流的实现方式
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L18: Awesome AI Apps is a hands-on collection of projects, tutorials and recipes for building LLM-powered applications: 
-> L89: |Category|What you'll find|Projects|
 > L91: |🧩 Starter Agents|One minimal agent per framework: Agno, LangGraph, CrewAI, OpenAI Agents SDK, Google ADK, Mastra a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Arindam200/awesome-ai-apps 星数(近 24 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    title "Arindam200/awesome-ai-apps 星数(近 25 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 16694 --> 17381
-    line [16751, 16754, 16758, 16763, 16774, 16775, 16872, 17120, 17150, 17179, 17194, 17206, 17216, 17251, 17258, 17260, 17277, 17279, 17294, 17295, 17305, 17314, 17324, 17320]
+    line [16751, 16754, 16758, 16763, 16774, 16775, 16872, 17120, 17150, 17179, 17194, 17206, 17216, 17251, 17258, 17260, 17277, 17279, 17294, 17295, 17305, 17314, 17324, 17320, 17318]
 ```
 
-2026-11-16 16,751 → 2026-12-15 17,320（+569）
+2026-11-17 16,751 → 2026-12-16 17,318（+567）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `fc25c500b1b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d4c44348c22e` · [字段定义](../../DATASET.md)*

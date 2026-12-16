@@ -1,6 +1,6 @@
 # CallMeDiegoJr/xrad-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CallMeDiegoJr/xrad-agent) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CallMeDiegoJr/xrad-agent) · 个人维护
 
 **为多模型编码 agent 分配五个固定角色以降低审查成本的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CallMeDiegoJr/xrad-agent 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 27 --> 31
-    line [28, 30, 30]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 27 --> 32
+    line [28, 30, 31]
 ```
 
-2026-12-10 28 → 2026-12-15 30（+2）
+2026-12-10 28 → 2026-12-16 31（+3）
 
 
 ---

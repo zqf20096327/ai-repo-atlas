@@ -1,6 +1,6 @@
 # agentsmith-tools/maintainer-agent
 
-⭐ 83 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
+⭐ 85 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
 
 **给开源仓库的无人值守 AI 维护者：审 PR、发 issue、按证据合并**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentsmith-tools/maintainer-agent 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 90
-    line [13, 19, 20, 54, 59, 66, 70, 77, 78, 80, 82, 83]
+    title "agentsmith-tools/maintainer-agent 星数(近 13 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 92
+    line [13, 19, 20, 54, 59, 66, 70, 77, 78, 80, 82, 83, 85]
 ```
 
-2026-11-21 13 → 2026-12-15 83（+70）
+2026-11-21 13 → 2026-12-16 85（+72）
 
 
 ---

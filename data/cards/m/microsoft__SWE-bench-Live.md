@@ -1,6 +1,6 @@
 # microsoft/SWE-bench-Live
 
-⭐ 269 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/SWE-bench-Live) · [官网](https://swe-bench-live.github.io/) · 组织维护
+⭐ 270 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/SWE-bench-Live) · [官网](https://swe-bench-live.github.io/) · 组织维护
 
 **为 agent 开发者提供持续更新的多语言 SWE 基准与评测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/SWE-bench-Live 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-14", "2026-12-16"]
     y-axis "stars" 262 --> 271
-    line [263, 264, 265, 266, 270, 269, 269]
+    line [263, 264, 265, 266, 270, 269, 270]
 ```
 
-2026-11-16 263 → 2026-12-15 269（+6）
+2026-11-17 263 → 2026-12-16 270（+7）
 
 
 ---

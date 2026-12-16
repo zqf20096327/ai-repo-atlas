@@ -1,6 +1,6 @@
 # docboxai/docbox-app
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/docboxai/docbox-app) · [官网](https://docbox-iota.vercel.app/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/docboxai/docbox-app) · [官网](https://docbox-iota.vercel.app/) · 组织维护
 
 **本地离线 OCR 桌面应用：读取图片和 PDF 中的文字**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "docboxai/docbox-app 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-07", "2026-12-16"]
     y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    line [13, 14, 15, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

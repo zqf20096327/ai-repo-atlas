@@ -1,6 +1,6 @@
 # google/ml-compiler-opt
 
-⭐ 810 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/google/ml-compiler-opt) · 组织维护
+⭐ 809 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/google/ml-compiler-opt) · 组织维护
 
 **LLVM 的 MLGO 机器学习编译优化训练基础设施**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google/ml-compiler-opt 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-16"]
     y-axis "stars" 806 --> 811
-    line [807, 808, 809, 810, 810]
+    line [807, 808, 809, 810, 809]
 ```
 
-2026-11-16 807 → 2026-12-15 810（+3）
+2026-11-17 807 → 2026-12-16 809（+2）
 
 
 ---

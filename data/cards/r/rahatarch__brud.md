@@ -1,6 +1,6 @@
 # rahatarch/brud
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
 **把现有应用功能安全接入 AI 客户端的 MCP 控制层**
 
@@ -46,12 +46,12 @@ BrudOS 提供一个控制层，将应用已有函数包装为 AI 可调用的能
 ```mermaid
 xychart-beta
     title "rahatarch/brud 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-16"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 45, 45]
 ```
 
-2026-11-16 44 → 2026-12-15 45（+1）
+2026-11-17 44 → 2026-12-16 45（+1）
 
 
 ---

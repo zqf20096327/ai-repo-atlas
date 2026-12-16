@@ -1,6 +1,6 @@
 # TU-Wien-dataLAB/aqueduct
 
-⭐ 35 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/TU-Wien-dataLAB/aqueduct) · [官网](https://tu-wien-datalab.github.io/aqueduct/) · 组织维护
+⭐ 35 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/TU-Wien-dataLAB/aqueduct) · [官网](https://tu-wien-datalab.github.io/aqueduct/) · 组织维护
 
 **基于 LiteLLM Router SDK 与 Django 的自托管 AI 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TU-Wien-dataLAB/aqueduct 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 31 --> 36
     line [32, 33, 34, 35, 35]
 ```
 
-2026-11-16 32 → 2026-12-15 35（+3）
+2026-11-17 32 → 2026-12-16 35（+3）
 
 
 ---

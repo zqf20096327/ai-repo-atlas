@@ -1,6 +1,6 @@
 # prepod2003/mcp-rsv-data
 
-⭐ 77 · Go · MIT · 推送 2026-09-07 · [GitHub](https://github.com/prepod2003/mcp-rsv-data) · [官网](https://prepod2003.github.io/rsv-data-pro/) · 个人维护
+⭐ 78 · Go · MIT · 推送 2026-09-07 · [GitHub](https://github.com/prepod2003/mcp-rsv-data) · [官网](https://prepod2003.github.io/rsv-data-pro/) · 个人维护
 
 **免费 MCP 服务器：让 AI 代理用自然语言只读访问 1C 数据库与元数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prepod2003/mcp-rsv-data 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 71 --> 78
-    line [72, 73, 74, 75, 76, 77, 77]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 71 --> 79
+    line [72, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-11-16 72 → 2026-12-15 77（+5）
+2026-11-17 72 → 2026-12-16 78（+6）
 
 
 ---

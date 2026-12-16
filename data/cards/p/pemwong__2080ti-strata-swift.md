@@ -1,6 +1,6 @@
 # pemwong/2080ti-strata-swift
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pemwong/2080ti-strata-swift) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pemwong/2080ti-strata-swift) · 个人维护 · 中文 README
 
 **RTX 2080 Ti 22G 上 Strata×Swift 本地推理实测调优账本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pemwong/2080ti-strata-swift 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 4（+1）
 
 
 ---

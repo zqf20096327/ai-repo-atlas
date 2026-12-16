@@ -1,6 +1,6 @@
 # GodModeAI2025/skill-forge
 
-⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/GodModeAI2025/skill-forge) · [官网](https://godmodeai2025.github.io/skill-forge/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GodModeAI2025/skill-forge) · [官网](https://godmodeai2025.github.io/skill-forge/) · 个人维护
 
 **通过实验循环迭代改进 agent 技能与代码的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GodModeAI2025/skill-forge 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 20（+0）
 
 
 ---

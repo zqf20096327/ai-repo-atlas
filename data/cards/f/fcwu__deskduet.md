@@ -1,6 +1,6 @@
 # fcwu/deskduet
 
-⭐ 4,217 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
+⭐ 4,219 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
 
 **浏览器中运行的 Ubuntu/Debian 桌面容器，供人与 AI agent 共用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fcwu/deskduet 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4216 --> 4219
-    line [4217, 4218, 4217]
+    title "fcwu/deskduet 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4216 --> 4220
+    line [4217, 4218, 4217, 4219]
 ```
 
-2026-12-12 4,217 → 2026-12-15 4,217（+0）
+2026-12-12 4,217 → 2026-12-16 4,219（+2）
 
 
 ---

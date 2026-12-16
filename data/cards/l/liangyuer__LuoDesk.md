@@ -1,6 +1,6 @@
 # liangyuer/LuoDesk
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/liangyuer/LuoDesk) · 个人维护 · 中文 README
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/liangyuer/LuoDesk) · 个人维护 · 中文 README
 
 **把 Android 平板变成 Windows 电脑的 AI Agent 中枢与逐字歌词台**
 
@@ -46,12 +46,12 @@ Rust + Tauri 2 桌面端与 Android 原生/Web PWA 平板端组成的中枢软�
 ```mermaid
 xychart-beta
     title "liangyuer/LuoDesk 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

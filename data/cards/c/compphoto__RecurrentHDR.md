@@ -1,6 +1,6 @@
 # compphoto/RecurrentHDR
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/compphoto/RecurrentHDR) · [官网](https://yaksoy.github.io/RecurrentHDR/) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/compphoto/RecurrentHDR) · [官网](https://yaksoy.github.io/RecurrentHDR/) · 组织维护
 
 **研究者：将单张图像递归扩展至 HDR 的模型实现**
 
@@ -46,12 +46,12 @@ SIGGRAPH Asia 2026 论文 "Recurrent Dynamic Range Extension" 的官方代码仓
 ```mermaid
 xychart-beta
     title "compphoto/RecurrentHDR 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-22", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 10, 10]
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-22", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 10, 11]
 ```
 
-2026-10-18 3 → 2026-12-15 10（+7）
+2026-10-18 3 → 2026-12-16 11（+8）
 
 
 ---

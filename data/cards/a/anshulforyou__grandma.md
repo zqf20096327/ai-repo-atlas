@@ -1,6 +1,6 @@
 # anshulforyou/grandma
 
-⭐ 118 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/anshulforyou/grandma) · 个人维护
+⭐ 118 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/anshulforyou/grandma) · 个人维护
 
 **为 Claude Code 提供按上下文隔离的持久记忆层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anshulforyou/grandma 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 117 --> 119
     line [118, 118]
 ```
 
-2026-11-16 118 → 2026-12-15 118（+0）
+2026-11-17 118 → 2026-12-16 118（+0）
 
 
 ---

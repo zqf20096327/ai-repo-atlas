@@ -1,6 +1,6 @@
 # nobodywho-ooo/react-native-starter-example
 
-⭐ 13 · TypeScript · EUPL-1.2 · 推送 2026-11-05 · [GitHub](https://github.com/nobodywho-ooo/react-native-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
+⭐ 13 · TypeScript · EUPL-1.2 · 推送 2026-12-14 · [GitHub](https://github.com/nobodywho-ooo/react-native-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
 
 **演示 NobodyWho 本地 LLM 库的 React Native 入门示例应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nobodywho-ooo/react-native-starter-example 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # f/poke-tui
 
-⭐ 15 · JavaScript · 推送 2026-05-29 · [GitHub](https://github.com/f/poke-tui) · 个人维护
+⭐ 14 · JavaScript · 推送 2026-05-29 · [GitHub](https://github.com/f/poke-tui) · 个人维护
 
 **在终端里与 Poke AI 助手对话的 TUI 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "f/poke-tui 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [16, 15, 14]
 ```
 
-2026-11-16 16 → 2026-12-15 15（-1）
+2026-11-17 16 → 2026-12-16 14（-2）
 
 
 ---

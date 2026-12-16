@@ -1,6 +1,6 @@
 # luojiahai/code-by-wire
 
-⭐ 74 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/luojiahai/code-by-wire) · [官网](https://cbw.liyu.dev) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/luojiahai/code-by-wire) · [官网](https://cbw.liyu.dev) · 个人维护 · 中文 README
 
 **驾驶舱式面板：统一管理 Claude Code/Codex 会话并监控遥测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luojiahai/code-by-wire 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 72 --> 75
+    line [74, 73]
 ```
 
-2026-11-16 74 → 2026-12-15 74（+0）
+2026-11-17 74 → 2026-12-16 73（-1）
 
 
 ---

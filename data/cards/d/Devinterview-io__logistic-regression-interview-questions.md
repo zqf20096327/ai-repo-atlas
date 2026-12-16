@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习/数据科学面试准备资料仓库：以
 ```mermaid
 xychart-beta
     title "Devinterview-io/logistic-regression-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # KXHXK/fieldpilot
 
-⭐ 21 · Python · 推送 2026-08-11 · [GitHub](https://github.com/KXHXK/fieldpilot) · [官网](https://fieldpilot-kxh.netlify.app/) · 个人维护 · 中文 README
+⭐ 20 · Python · 推送 2026-08-11 · [GitHub](https://github.com/KXHXK/fieldpilot) · [官网](https://fieldpilot-kxh.netlify.app/) · 个人维护 · 中文 README
 
 **面向跨城外勤人员的任务编排 Agent：把口语需求转为可验证方案**
 
@@ -47,12 +47,12 @@ FieldPilot（v0.6.0）服务经常跨省市出差的外勤人员：通过类型�
 ```mermaid
 xychart-beta
     title "KXHXK/fieldpilot 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 20（-1）
 
 
 ---

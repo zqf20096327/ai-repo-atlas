@@ -1,6 +1,6 @@
 # sjmoran/curl-image-enhancement
 
-⭐ 225 · Python · 推送 2026-09-18 · [GitHub](https://github.com/sjmoran/curl-image-enhancement) · 个人维护 · 中文 README
+⭐ 226 · Python · 推送 2026-09-18 · [GitHub](https://github.com/sjmoran/curl-image-enhancement) · 个人维护 · 中文 README
 
 **ICPR 2020 论文代码：预测色调曲线实现全局图像增强**
 
@@ -45,12 +45,12 @@ Huawei Noah's Ark Lab 发表的 ICPR 2020 论文 CURL 的官方代码。方法�
 ```mermaid
 xychart-beta
     title "sjmoran/curl-image-enhancement 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-28", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 221 --> 226
-    line [222, 223, 224, 225, 225]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-28", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 221 --> 227
+    line [222, 223, 224, 225, 226]
 ```
 
-2026-11-16 222 → 2026-12-15 225（+3）
+2026-11-17 222 → 2026-12-16 226（+4）
 
 
 ---

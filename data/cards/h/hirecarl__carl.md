@@ -1,6 +1,6 @@
 # hirecarl/carl
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hirecarl/carl) · [官网](https://hirecarl.com) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/hirecarl/carl) · [官网](https://hirecarl.com) · 个人维护
 
 **驻留 Slack 的开源 AI 员工，接工具执行任务**
 
@@ -47,12 +47,12 @@ Carl 是部署在 Slack 中的 AI 员工应用：在会话中 @Carl 提问、总
 ```mermaid
 xychart-beta
     title "hirecarl/carl 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 4（+1）
 
 
 ---

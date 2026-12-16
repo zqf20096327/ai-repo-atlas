@@ -1,6 +1,6 @@
 # garge33limer/imbalanced-dataset-sampler
 
-⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/garge33limer/imbalanced-dataset-sampler) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/garge33limer/imbalanced-dataset-sampler) · 个人维护
 
 **PyTorch 训练采样器：重采样缓解类别不平衡**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "garge33limer/imbalanced-dataset-sampler 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 27 --> 53
-    line [51, 36, 29, 29]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 21 --> 53
+    line [51, 36, 29, 23]
 ```
 
-2026-11-16 51 → 2026-12-15 29（-22）
+2026-11-17 51 → 2026-12-16 23（-28）
 
 
 ---

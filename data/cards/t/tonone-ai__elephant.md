@@ -1,6 +1,6 @@
 # tonone-ai/elephant
 
-⭐ 10 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/tonone-ai/elephant) · [官网](http://elephant.tonone.ai/) · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tonone-ai/elephant) · [官网](http://elephant.tonone.ai/) · 组织维护
 
 **给 Claude Code 提供跨会话持久记忆的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonone-ai/elephant 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

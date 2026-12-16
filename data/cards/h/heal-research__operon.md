@@ -1,6 +1,6 @@
 # heal-research/operon
 
-⭐ 230 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heal-research/operon) · [官网](https://operongp.readthedocs.io) · 组织维护
+⭐ 231 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/heal-research/operon) · [官网](https://operongp.readthedocs.io) · 组织维护
 
 **C++ 符号回归框架：用遗传编程搜索数学表达式模型**
 
@@ -45,12 +45,12 @@ Operon 是一个 C++ 符号回归框架，以遗传编程演化表达式树种�
 ```mermaid
 xychart-beta
     title "heal-research/operon 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 225 --> 231
-    line [226, 227, 228, 229, 230, 230]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 225 --> 232
+    line [226, 227, 228, 229, 230, 231]
 ```
 
-2026-11-16 226 → 2026-12-15 230（+4）
+2026-11-17 226 → 2026-12-16 231（+5）
 
 
 ---

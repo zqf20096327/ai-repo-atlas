@@ -1,6 +1,6 @@
 # skydiscover-ai/jitengine
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/skydiscover-ai/jitengine) · [官网](https://jitengine.ai) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/skydiscover-ai/jitengine) · [官网](https://jitengine.ai) · 组织维护
 
 **为 Apple silicon Mac 定制的本地 LLM 推理服务引擎合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skydiscover-ai/jitengine 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 46, 47, 47]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-02", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 46, 47, 48]
 ```
 
-2026-11-16 44 → 2026-12-15 47（+3）
+2026-11-17 44 → 2026-12-16 48（+4）
 
 
 ---

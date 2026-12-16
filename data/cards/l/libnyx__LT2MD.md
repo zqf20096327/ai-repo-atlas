@@ -1,6 +1,6 @@
 # libnyx/LT2MD
 
-⭐ 100 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/libnyx/LT2MD) · 个人维护 · 中文 README
+⭐ 95 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/libnyx/LT2MD) · 个人维护 · 中文 README
 
 **给 AI agent 用的技能：把 PDF 转成可溯源 Markdown 并修复旧转换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "libnyx/LT2MD 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 94 --> 101
+    line [99, 100, 95]
 ```
 
-2026-11-16 99 → 2026-12-15 100（+1）
+2026-11-17 99 → 2026-12-16 95（-4）
 
 
 ---

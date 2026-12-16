@@ -1,6 +1,6 @@
 # G12789/mcp-quickstart
 
-⭐ 80 · JavaScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/G12789/mcp-quickstart) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/G12789/mcp-quickstart) · 个人维护
 
 **MCP 服务器脚手架 CLI：30 秒生成可运行、可测试、可发布的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "G12789/mcp-quickstart 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 74 --> 81
+    line [80, 75]
 ```
 
-2026-11-16 80 → 2026-12-15 80（+0）
+2026-11-17 80 → 2026-12-16 75（-5）
 
 
 ---

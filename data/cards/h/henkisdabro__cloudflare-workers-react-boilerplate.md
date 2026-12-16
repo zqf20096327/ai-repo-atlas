@@ -1,6 +1,6 @@
 # henkisdabro/cloudflare-workers-react-boilerplate
 
-⭐ 13 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/henkisdabro/cloudflare-workers-react-boilerplate) · [官网](https://henkisdabro.github.io/cloudflare-workers-react-boilerplate/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/henkisdabro/cloudflare-workers-react-boilerplate) · [官网](https://henkisdabro.github.io/cloudflare-workers-react-boilerplate/) · 个人维护
 
 **单人/小团队的全栈站点模板：React+API 部署在单个 Cloudflare Worker**
 
@@ -45,12 +45,12 @@ GitHub 模板仓库：将 Vite + React 19 + TypeScript 前端与 `/api/*` Worker
 ```mermaid
 xychart-beta
     title "henkisdabro/cloudflare-workers-react-boilerplate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

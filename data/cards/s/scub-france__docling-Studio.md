@@ -1,6 +1,6 @@
 # scub-france/docling-Studio
 
-⭐ 284 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护
+⭐ 285 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护
 
 **给 AI agent 提供 PDF 精确检索与引用的 MCP 文档服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "scub-france/docling-Studio 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 277 --> 285
-    line [278, 280, 281, 283, 284, 283, 284]
+    title "scub-france/docling-Studio 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 277 --> 286
+    line [278, 280, 281, 283, 284, 283, 284, 285]
 ```
 
-2026-11-16 278 → 2026-12-15 284（+6）
+2026-11-17 278 → 2026-12-16 285（+7）
 
 
 ---

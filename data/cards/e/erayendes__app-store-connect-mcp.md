@@ -1,6 +1,6 @@
 # erayendes/app-store-connect-mcp
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
 
 **让 AI 通过 MCP 直接操作 App Store Connect/TestFlight 的本地服务器**
 
@@ -46,12 +46,12 @@ Heimdall 是一个基于 Apple 官方 OpenAPI 规范生成的 MCP 服务器，�
 ```mermaid
 xychart-beta
     title "erayendes/app-store-connect-mcp 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-12", "2026-12-16"]
     y-axis "stars" 65 --> 77
     line [66, 72, 73, 74, 75, 76, 76]
 ```
 
-2026-11-16 66 → 2026-12-15 76（+10）
+2026-11-17 66 → 2026-12-16 76（+10）
 
 
 ---

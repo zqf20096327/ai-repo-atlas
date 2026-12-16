@@ -1,6 +1,6 @@
 # SimplyLiz/ckb
 
-⭐ 116 · Go · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/SimplyLiz/ckb) · [官网](https://github.com/SimplyLiz/CodeMCP/wiki) · 组织维护
+⭐ 116 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/SimplyLiz/ckb) · [官网](https://github.com/SimplyLiz/CodeMCP/wiki) · 组织维护
 
 **面向 AI 编程助手与开发者的代码知识查询后端**
 
@@ -47,12 +47,12 @@ CKB 将代码库转换为可查询的知识库，通过 MCP、CLI 和 HTTP API �
 ```mermaid
 xychart-beta
     title "SimplyLiz/ckb 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-06", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-06", "2026-12-09", "2026-12-16"]
     y-axis "stars" 112 --> 117
     line [113, 114, 115, 116, 116]
 ```
 
-2026-11-16 113 → 2026-12-15 116（+3）
+2026-11-17 113 → 2026-12-16 116（+3）
 
 
 ---

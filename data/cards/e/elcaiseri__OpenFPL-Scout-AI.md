@@ -1,6 +1,6 @@
 # elcaiseri/OpenFPL-Scout-AI
 
-⭐ 30 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/elcaiseri/OpenFPL-Scout-AI) · [官网](https://openfpl.kassem.dev) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/elcaiseri/OpenFPL-Scout-AI) · [官网](https://openfpl.kassem.dev) · 个人维护
 
 **FPL（英超梦幻联赛）球员积分预测与阵容选择应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elcaiseri/OpenFPL-Scout-AI 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-26", "2026-12-16"]
     y-axis "stars" 29 --> 32
     line [30, 31, 30, 30]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 30（+0）
 
 
 ---

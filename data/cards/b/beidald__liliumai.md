@@ -1,6 +1,6 @@
 # beidald/liliumai
 
-⭐ 93 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/beidald/liliumai) · [官网](https://liliumai.cn) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/beidald/liliumai) · [官网](https://liliumai.cn) · 个人维护 · 中文 README
 
 **个人 AI 智能体框架：让 LLM 自主操控浏览器、Shell 与多渠道通讯**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beidald/liliumai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 91 --> 94
+    line [93, 92]
 ```
 
-2026-11-16 93 → 2026-12-15 93（+0）
+2026-11-17 93 → 2026-12-16 92（-1）
 
 
 ---

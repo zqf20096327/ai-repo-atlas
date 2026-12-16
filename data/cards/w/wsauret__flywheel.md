@@ -1,6 +1,6 @@
 # wsauret/flywheel
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/wsauret/flywheel) · [官网](https://flywl.sh) · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wsauret/flywheel) · [官网](https://flywl.sh) · 个人维护
 
 **终端 UI 编码 agent：写码、验证、全程可检索回放**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wsauret/flywheel 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 20（+1）
 
 
 ---

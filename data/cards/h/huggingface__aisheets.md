@@ -1,6 +1,6 @@
 # huggingface/aisheets
 
-⭐ 1,657 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/aisheets) · [官网](https://huggingface.co/spaces/aisheets/sheets) · 组织维护
+⭐ 1,658 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/aisheets) · [官网](https://huggingface.co/spaces/aisheets/sheets) · 组织维护
 
 **无代码构建与增广数据集的 AI 电子表格工具**
 
@@ -45,12 +45,12 @@ Hugging Face 开源的电子表格式工具，用 AI 模型构建、增广和变
 ```mermaid
 xychart-beta
     title "huggingface/aisheets 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1654 --> 1658
-    line [1655, 1656, 1657, 1656, 1657, 1656, 1655, 1656, 1657, 1657]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1654 --> 1659
+    line [1655, 1656, 1657, 1656, 1657, 1656, 1655, 1656, 1657, 1658]
 ```
 
-2026-11-16 1,655 → 2026-12-15 1,657（+2）
+2026-11-17 1,655 → 2026-12-16 1,658（+3）
 
 
 ---

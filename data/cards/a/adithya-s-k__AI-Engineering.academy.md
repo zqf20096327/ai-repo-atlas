@@ -1,6 +1,6 @@
 # adithya-s-k/AI-Engineering.academy
 
-⭐ 2,411 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/adithya-s-k/AI-Engineering.academy) · [官网](https://aiengineering.academy) · 组织维护
+⭐ 2,412 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/adithya-s-k/AI-Engineering.academy) · [官网](https://aiengineering.academy) · 组织维护
 
 **面向 AI 工程的学习路径课程库：从提示工程到 AI Agent**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "adithya-s-k/AI-Engineering.academy 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2386 --> 2413
-    line [2389, 2388, 2389, 2390, 2391, 2401, 2407, 2409, 2408, 2409, 2411]
+    title "adithya-s-k/AI-Engineering.academy 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2386 --> 2414
+    line [2389, 2388, 2389, 2390, 2391, 2401, 2407, 2409, 2408, 2409, 2411, 2412]
 ```
 
-2026-11-16 2,389 → 2026-12-15 2,411（+22）
+2026-11-17 2,389 → 2026-12-16 2,412（+23）
 
 
 ---

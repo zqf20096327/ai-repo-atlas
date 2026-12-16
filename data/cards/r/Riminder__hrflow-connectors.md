@@ -46,12 +46,12 @@ HrFlow.ai 公司维护的开源 Python 连接器仓库：提供低代码方式�
 ```mermaid
 xychart-beta
     title "Riminder/hrflow-connectors 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-16 42 → 2026-12-15 42（+0）
+2026-11-17 42 → 2026-12-16 42（+0）
 
 
 ---

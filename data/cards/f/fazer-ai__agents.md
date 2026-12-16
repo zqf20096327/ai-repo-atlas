@@ -1,6 +1,6 @@
 # fazer-ai/agents
 
-⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
+⭐ 150 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
 
 **面向客服团队的 self-hosted AI 客服代理平台，支持任意模型**
 
@@ -47,12 +47,12 @@ Self-hosted 的 AI 客服代理平台，运行于 LangGraph TS，接入 WhatsApp
 ```mermaid
 xychart-beta
     title "fazer-ai/agents 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 148 --> 150
-    line [149, 149]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 148 --> 151
+    line [149, 150]
 ```
 
-2026-12-12 149 → 2026-12-15 149（+0）
+2026-12-12 149 → 2026-12-16 150（+1）
 
 
 ---

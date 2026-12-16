@@ -1,6 +1,6 @@
 # aDragon0707/sacp
 
-⭐ 105 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/aDragon0707/sacp) · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/aDragon0707/sacp) · 个人维护 · 中文 README
 
 **核验 AI agent“已完成”声明的协议与 Python 引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aDragon0707/sacp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 104 --> 107
-    line [106, 105, 105]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 95 --> 107
+    line [106, 105, 96]
 ```
 
-2026-11-16 106 → 2026-12-15 105（-1）
+2026-11-17 106 → 2026-12-16 96（-10）
 
 
 ---

@@ -1,6 +1,6 @@
 # complydoc/complydoc
 
-⭐ 14 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
 
 **RAG 文档摄取的审计工具：比较 loader、追踪步骤与识别泄漏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "complydoc/complydoc 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16"]
     y-axis "stars" 9 --> 15
     line [10, 11, 10, 11, 12, 14, 14]
 ```
 
-2026-11-16 10 → 2026-12-15 14（+4）
+2026-11-17 10 → 2026-12-16 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # cod3licious/autofeat
 
-⭐ 547 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/cod3licious/autofeat) · 个人维护
+⭐ 546 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/cod3licious/autofeat) · 个人维护
 
 **Python 库：为线性模型自动生成与筛选非线性特征**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cod3licious/autofeat 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-30", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-30", "2026-12-10", "2026-12-16"]
     y-axis "stars" 544 --> 548
-    line [546, 545, 546, 547, 547]
+    line [546, 545, 546, 547, 546]
 ```
 
-2026-11-16 546 → 2026-12-15 547（+1）
+2026-11-17 546 → 2026-12-16 546（+0）
 
 
 ---

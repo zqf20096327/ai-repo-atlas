@@ -1,6 +1,6 @@
 # usebag/bag
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/usebag/bag) · [官网](https://bag.dev) · 个人维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/usebag/bag) · [官网](https://bag.dev) · 个人维护
 
 **给 AI agent 提供稳定地址与加密邮箱的通信协议**
 
@@ -46,12 +46,12 @@ bag 是一个小型协议及其参考实现，为 AI agent 分配基于 Ed25519 
 ```mermaid
 xychart-beta
     title "usebag/bag 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-11-16 7 → 2026-12-15 8（+1）
+2026-11-17 7 → 2026-12-16 8（+1）
 
 
 ---

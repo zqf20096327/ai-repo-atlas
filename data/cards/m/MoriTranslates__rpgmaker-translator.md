@@ -1,6 +1,6 @@
 # MoriTranslates/rpgmaker-translator
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/MoriTranslates/rpgmaker-translator) · [官网](https://github.com/MoriTranslates/rpgmaker-translator/releases/latest) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/MoriTranslates/rpgmaker-translator) · [官网](https://github.com/MoriTranslates/rpgmaker-translator/releases/latest) · 个人维护
 
 **用本地或云端 LLM 翻译 RPG Maker 等引擎日文游戏的桌面工具**
 
@@ -46,12 +46,12 @@ GUI 桌面应用，支持 11 种游戏引擎（RPG Maker MV/MZ/VX Ace/2000/2003�
 ```mermaid
 xychart-beta
     title "MoriTranslates/rpgmaker-translator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

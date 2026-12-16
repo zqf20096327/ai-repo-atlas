@@ -1,6 +1,6 @@
 # ai-dvps/comate
 
-⭐ 69 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/ai-dvps/comate) · [官网](https://ai-dvps.github.io/comate/) · 组织维护 · 中文 README
+⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/ai-dvps/comate) · [官网](https://ai-dvps.github.io/comate/) · 组织维护 · 中文 README
 
 **把 Claude Code 等 Agent 装进桌面工作区的任务管理应用**
 
@@ -46,12 +46,12 @@ Comate 是一个通用 Agent 任务桌面工作区（Electron 构建），面向
 ```mermaid
 xychart-beta
     title "ai-dvps/comate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 58 --> 70
+    line [69, 59]
 ```
 
-2026-11-16 69 → 2026-12-15 69（+0）
+2026-11-17 69 → 2026-12-16 59（-10）
 
 
 ---

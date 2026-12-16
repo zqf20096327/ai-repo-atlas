@@ -1,6 +1,6 @@
 # cromford-ai/cromford
 
-⭐ 29 · Shell · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cromford-ai/cromford) · [官网](https://cromford.dev) · 组织维护
+⭐ 29 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cromford-ai/cromford) · [官网](https://cromford.dev) · 组织维护
 
 **无人值守的开源软件工厂：从工单到合并部署全自动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cromford-ai/cromford 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 29（+0）
 
 
 ---

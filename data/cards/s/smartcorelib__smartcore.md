@@ -1,6 +1,6 @@
 # smartcorelib/smartcore
 
-⭐ 987 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/smartcorelib/smartcore) · [官网](https://smartcorelib.github.io) · 组织维护
+⭐ 987 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/smartcorelib/smartcore) · [官网](https://smartcorelib.github.io) · 组织维护
 
 **Rust 机器学习与数值计算库，覆盖经典监督/无监督算法**
 
@@ -45,13 +45,13 @@ smartcore 是 Rust 语言下的机器学习库，提供线性模型、树模型�
 
 ```mermaid
 xychart-beta
-    title "smartcorelib/smartcore 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "smartcorelib/smartcore 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 978 --> 989
-    line [980, 979, 981, 982, 983, 984, 985, 986, 988, 987]
+    line [980, 979, 981, 982, 983, 984, 985, 986, 988, 987, 987]
 ```
 
-2026-11-16 980 → 2026-12-15 987（+7）
+2026-11-17 980 → 2026-12-16 987（+7）
 
 
 ---

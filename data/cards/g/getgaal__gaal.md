@@ -1,6 +1,6 @@
 # getgaal/gaal
 
-⭐ 71 · Go · AGPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/getgaal/gaal) · [官网](https://getgaal.com) · 组织维护
+⭐ 70 · Go · AGPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/getgaal/gaal) · [官网](https://getgaal.com) · 组织维护
 
 **用单个 YAML 同步多机多个 AI 编程代理的技能与 MCP 配置的 CLI**
 
@@ -45,12 +45,12 @@ Go 编写的命令行工具，面向同时使用多个 AI 编程代理（Claude 
 ```mermaid
 xychart-beta
     title "getgaal/gaal 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-30", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-30", "2026-12-04", "2026-12-16"]
     y-axis "stars" 67 --> 72
-    line [68, 69, 70, 71, 71]
+    line [68, 69, 70, 71, 70]
 ```
 
-2026-11-16 68 → 2026-12-15 71（+3）
+2026-11-17 68 → 2026-12-16 70（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mcity/mcity_data_engine
 
-⭐ 24 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mcity/mcity_data_engine) · [官网](https://mcity.umich.edu/what-we-do/data-for-ai/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mcity/mcity_data_engine) · [官网](https://mcity.umich.edu/what-we-do/data-for-ai/) · 组织维护
 
 **面向交通领域视觉 AI 的数据整理与模型迭代训练框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mcity/mcity_data_engine 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 23（-1）
 
 
 ---

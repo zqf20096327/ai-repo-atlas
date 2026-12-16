@@ -1,6 +1,6 @@
 # tanaikech/gdocumentor
 
-⭐ 3 · Go · 推送 2026-12-06 · [GitHub](https://github.com/tanaikech/gdocumentor) · [官网](https://medium.com/google-cloud/stop-passive-ai-rewrites-agentic-coaching-in-google-docs-with-gdocumentor-adcd606ec52f) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **苏格拉底式写作与代码评审教练，同时零 Token 编辑 Google Docs 的 Go CLI/MCP 服务器**
 

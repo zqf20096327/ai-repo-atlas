@@ -1,6 +1,6 @@
 # cbries/localdms
 
-⭐ 3 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cbries/localdms) · [官网](https://localdms.dev) · 个人维护
+⭐ 4 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cbries/localdms) · [官网](https://localdms.dev) · 个人维护
 
 **自托管家庭文档管理系统：本地 LLM 辅助分类、OCR 与语义检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cbries/localdms 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

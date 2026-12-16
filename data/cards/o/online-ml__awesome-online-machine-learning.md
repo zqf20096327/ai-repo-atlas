@@ -1,6 +1,6 @@
 # online-ml/awesome-online-machine-learning
 
-⭐ 635 · CC0-1.0 · 推送 2026-09-26 · [GitHub](https://github.com/online-ml/awesome-online-machine-learning) · 组织维护
+⭐ 636 · CC0-1.0 · 推送 2026-09-26 · [GitHub](https://github.com/online-ml/awesome-online-machine-learning) · 组织维护
 
 **在线机器学习资源策展清单：课程/软件/论文聚合**
 
@@ -46,12 +46,12 @@ Awesome 系列的在线机器学习（online machine learning）资源清单：�
 ```mermaid
 xychart-beta
     title "online-ml/awesome-online-machine-learning 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-03", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-03", "2026-12-12", "2026-12-16"]
     y-axis "stars" 634 --> 638
-    line [636, 637, 636, 635, 635]
+    line [636, 637, 636, 635, 636]
 ```
 
-2026-11-16 636 → 2026-12-15 635（-1）
+2026-11-17 636 → 2026-12-16 636（+0）
 
 
 ---

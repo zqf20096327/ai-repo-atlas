@@ -1,6 +1,6 @@
 # syiibfs-hash/cc-agent-brain
 
-⭐ 83 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/syiibfs-hash/cc-agent-brain) · 个人维护 · 中文 README
+⭐ 73 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/syiibfs-hash/cc-agent-brain) · 个人维护 · 中文 README
 
 **给 Claude Code 等 coding agent 加本地记忆库：捕获会话并供检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "syiibfs-hash/cc-agent-brain 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 72 --> 84
+    line [83, 73]
 ```
 
-2026-11-16 83 → 2026-12-15 83（+0）
+2026-11-17 83 → 2026-12-16 73（-10）
 
 
 ---

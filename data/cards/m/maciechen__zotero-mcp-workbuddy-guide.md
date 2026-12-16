@@ -1,6 +1,6 @@
 # maciechen/zotero-mcp-workbuddy-guide
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-05-29 · [GitHub](https://github.com/maciechen/zotero-mcp-workbuddy-guide) · 个人维护 · 中文 README
+⭐ 39 · Python · NOASSERTION · 推送 2026-05-29 · [GitHub](https://github.com/maciechen/zotero-mcp-workbuddy-guide) · 个人维护 · 中文 README
 
 **将 Zotero 文献库接入 WorkBuddy 的中文配置指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maciechen/zotero-mcp-workbuddy-guide 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-16 37 → 2026-12-15 38（+1）
+2026-11-17 37 → 2026-12-16 39（+2）
 
 
 ---

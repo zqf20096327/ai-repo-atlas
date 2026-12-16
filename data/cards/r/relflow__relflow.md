@@ -1,6 +1,6 @@
 # relflow/relflow
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/relflow/relflow) · [官网](http://relflow.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/relflow/relflow) · [官网](http://relflow.ai) · 组织维护
 
 **在嵌套结构化数据上训练 PyTorch 模型的机器学习库**
 
@@ -45,12 +45,12 @@ relflow 从经 Apache Arrow 流式输入的嵌套记录构建 PyTorch/Lightning 
 ```mermaid
 xychart-beta
     title "relflow/relflow 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 23 --> 31
-    line [24, 26, 28, 29, 30, 30]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 23 --> 32
+    line [24, 26, 28, 29, 30, 31]
 ```
 
-2026-11-16 24 → 2026-12-15 30（+6）
+2026-11-17 24 → 2026-12-16 31（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # TomLeeLive/openclaw-unity-plugin
 
-⭐ 107 · C# · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/TomLeeLive/openclaw-unity-plugin) · 个人维护
+⭐ 106 · C# · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/TomLeeLive/openclaw-unity-plugin) · 个人维护
 
 **让 MCP 兼容 AI agent 远程操控 Unity 编辑器的工具插件**
 
@@ -46,12 +46,12 @@ Unity 编辑器插件，通过 OpenClaw 网关或 MCP 直连两种模式，向 A
 ```mermaid
 xychart-beta
     title "TomLeeLive/openclaw-unity-plugin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 105 --> 108
+    line [107, 106]
 ```
 
-2026-11-16 107 → 2026-12-15 107（+0）
+2026-11-17 107 → 2026-12-16 106（-1）
 
 
 ---

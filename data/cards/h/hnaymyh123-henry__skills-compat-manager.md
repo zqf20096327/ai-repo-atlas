@@ -1,6 +1,6 @@
 # hnaymyh123-henry/skills-compat-manager
 
-⭐ 84 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/hnaymyh123-henry/skills-compat-manager) · [官网](https://github.com/hnaymyh123-henry/skills-compat-manager) · 个人维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/hnaymyh123-henry/skills-compat-manager) · [官网](https://github.com/hnaymyh123-henry/skills-compat-manager) · 个人维护 · 中文 README
 
 **AI agent 技能的跨平台兼容层：执行前依赖预检与 MCP 分发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hnaymyh123-henry/skills-compat-manager 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 77 --> 85
+    line [84, 78]
 ```
 
-2026-11-16 84 → 2026-12-15 84（+0）
+2026-11-17 84 → 2026-12-16 78（-6）
 
 
 ---

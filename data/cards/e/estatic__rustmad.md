@@ -1,6 +1,6 @@
 # estatic/rustmad
 
-⭐ 9 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/estatic/rustmad) · 个人维护 · 中文 README
+⭐ 10 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/estatic/rustmad) · 个人维护 · 中文 README
 
 **自托管离线知识库+本地 AI 助手：RAG 问答带出处**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "estatic/rustmad 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 10
-    line [5, 7, 8, 9]
+    title "estatic/rustmad 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 11
+    line [5, 7, 8, 9, 10]
 ```
 
-2026-12-12 5 → 2026-12-15 9（+4）
+2026-12-12 5 → 2026-12-16 10（+5）
 
 
 ---

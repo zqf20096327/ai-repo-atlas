@@ -1,6 +1,6 @@
 # AllLiveSupport/offline-survival-kit
 
-⭐ 3 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AllLiveSupport/offline-survival-kit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **断网/断电场景下的离线生存与知识归档指南清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

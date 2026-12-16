@@ -1,6 +1,6 @@
 # JGalego/awesome-vericoding
 
-⭐ 13 · Python · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/JGalego/awesome-vericoding) · [官网](https://jgalego.github.io/awesome-vericoding) · 个人维护
+⭐ 14 · Python · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/JGalego/awesome-vericoding) · [官网](https://jgalego.github.io/awesome-vericoding) · 个人维护
 
 **形式化验证代码资源清单：人工与 AI 生成代码+证明**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JGalego/awesome-vericoding 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13, 13]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 13, 14]
 ```
 
-2026-11-16 10 → 2026-12-15 13（+3）
+2026-11-17 10 → 2026-12-16 14（+4）
 
 
 ---

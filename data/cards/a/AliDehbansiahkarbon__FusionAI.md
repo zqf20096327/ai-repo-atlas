@@ -1,6 +1,6 @@
 # AliDehbansiahkarbon/FusionAI
 
-⭐ 279 · Pascal · MIT · 推送 2026-11-22 · [GitHub](https://github.com/AliDehbansiahkarbon/FusionAI) · [官网](https://alidehbansiahkarbon.github.io/FusionAI/) · 个人维护
+⭐ 281 · Pascal · MIT · 推送 2026-11-22 · [GitHub](https://github.com/AliDehbansiahkarbon/FusionAI) · [官网](https://alidehbansiahkarbon.github.io/FusionAI/) · 个人维护
 
 **RAD Studio IDE 的多模型 AI 助手插件（ChatGPT/Gemini/Claude/Ollama）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AliDehbansiahkarbon/FusionAI 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 277 --> 280
-    line [279, 278, 279, 279]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 277 --> 282
+    line [279, 278, 279, 281]
 ```
 
-2026-11-16 279 → 2026-12-15 279（+0）
+2026-11-17 279 → 2026-12-16 281（+2）
 
 
 ---

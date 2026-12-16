@@ -1,6 +1,6 @@
 # saswattulo/NoMem
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/saswattulo/NoMem) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/saswattulo/NoMem) · 个人维护
 
 **为 agent/RAG 应用提供本地优先、预算内透明的记忆层库**
 
@@ -45,13 +45,13 @@ Python 库形式的 agent 记忆层：逐字存入 SQLite（可换 Postgres/pgve
 
 ```mermaid
 xychart-beta
-    title "saswattulo/NoMem 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    title "saswattulo/NoMem 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-12 11 → 2026-12-15 12（+1）
+2026-12-12 11 → 2026-12-16 12（+1）
 
 
 ---

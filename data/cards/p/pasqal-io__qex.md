@@ -1,6 +1,6 @@
 # pasqal-io/qex
 
-⭐ 23 · Jupyter Notebook · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/pasqal-io/qex) · [官网](https://arxiv.org/abs/2404.14258) · 组织维护
+⭐ 24 · Jupyter Notebook · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/pasqal-io/qex) · [官网](https://arxiv.org/abs/2404.14258) · 组织维护
 
 **JAX 可微 Kohn-Sham DFT 实现：训练量子(增强)神经网络交换关联泛函**
 
@@ -46,12 +46,12 @@ Pasqal 维护的量子增强 Kohn-Sham 密度泛函理论（KS-DFT）JAX 实现�
 ```mermaid
 xychart-beta
     title "pasqal-io/qex 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

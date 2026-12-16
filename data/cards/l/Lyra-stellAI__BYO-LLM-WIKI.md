@@ -1,6 +1,6 @@
 # Lyra-stellAI/BYO-LLM-WIKI
 
-⭐ 277 · Python · 推送 2026-07-29 · [GitHub](https://github.com/Lyra-stellAI/BYO-LLM-WIKI) · 个人维护
+⭐ 265 · Python · 推送 2026-07-29 · [GitHub](https://github.com/Lyra-stellAI/BYO-LLM-WIKI) · 个人维护
 
 **自建个人知识库应用：网页/文件转为带引用问答的本地 wiki**
 
@@ -46,12 +46,12 @@ Flask 应用，把网页、文件与笔记整理为本地个人 wiki：deepagent
 ```mermaid
 xychart-beta
     title "Lyra-stellAI/BYO-LLM-WIKI 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 275 --> 278
-    line [276, 277, 276, 277, 277]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 264 --> 278
+    line [276, 277, 276, 277, 265]
 ```
 
-2026-11-16 276 → 2026-12-15 277（+1）
+2026-11-17 276 → 2026-12-16 265（-11）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lshiii/LiveCut-AI
 
-⭐ 53 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
+⭐ 48 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
 
 **给创作者用 Agent 从长视频找片段并核对后导出剪辑成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lshiii/LiveCut-AI 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 0 --> 58
-    line [3, 11, 21, 28, 35, 46, 53, 53]
+    line [3, 11, 21, 28, 35, 46, 53, 48]
 ```
 
-2026-12-03 3 → 2026-12-15 53（+50）
+2026-12-03 3 → 2026-12-16 48（+45）
 
 
 ---

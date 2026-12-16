@@ -1,6 +1,6 @@
 # bigduu/Nova
 
-⭐ 26 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **让 MCP agent 控制真实 macOS/Windows 桌面的 Rust MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bigduu/Nova 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 22 --> 29
+    line [23, 24, 25, 26, 28]
 ```
 
-2026-11-16 23 → 2026-12-15 26（+3）
+2026-11-17 23 → 2026-12-16 28（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # brandonburrus/visualplan
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/brandonburrus/visualplan) · [官网](https://visualplan.dev) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/brandonburrus/visualplan) · [官网](https://visualplan.dev) · 个人维护
 
 **把 AI agent 的计划渲染为可视化网页的 CLI 与 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brandonburrus/visualplan 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-16 16 → 2026-12-15 17（+1）
+2026-11-17 16 → 2026-12-16 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ccc-lean/leanai
 
-⭐ 8 · Lean · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ccc-lean/leanai) · 组织维护 · 中文 README
+⭐ 8 · Lean · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ccc-lean/leanai) · 组织维护 · 中文 README
 
 **为 Lean 4 提供涵盖 ML/神经网络/LLM 推理等的一体化通用工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ccc-lean/leanai 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-13 8 → 2026-12-15 8（+0）
+2026-12-13 8 → 2026-12-16 8（+0）
 
 
 ---

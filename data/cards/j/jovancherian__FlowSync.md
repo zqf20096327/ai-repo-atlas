@@ -1,6 +1,6 @@
 # jovancherian/FlowSync
 
-⭐ 3 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jovancherian/FlowSync) · 个人维护
+⭐ 3 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jovancherian/FlowSync) · 个人维护
 
 **在 Claude 与 ChatGPT 之间实时同步工具状态的开发者插件**
 
@@ -43,12 +43,12 @@ FlowSync 以插件形式提供不同 AI 服务（Claude 与 ChatGPT）之间工�
 ```mermaid
 xychart-beta
     title "jovancherian/FlowSync 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-15 3（+0）
+2026-11-17 3 → 2026-12-16 3（+0）
 
 
 ---

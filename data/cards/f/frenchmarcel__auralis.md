@@ -1,6 +1,6 @@
 # frenchmarcel/auralis
 
-⭐ 107 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/frenchmarcel/auralis) · [官网](https://auralis.readthedocs.io) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/frenchmarcel/auralis) · [官网](https://auralis.readthedocs.io) · 个人维护
 
 **房间声学混合可听化引擎：模拟并双耳聆听房间声音**
 
@@ -44,13 +44,13 @@ Auralis 加载房间模型、指定材质并放置声源与听者，输出双耳
 
 ```mermaid
 xychart-beta
-    title "frenchmarcel/auralis 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-10", "2026-12-13", "2026-12-15"]
+    title "frenchmarcel/auralis 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 0 --> 117
-    line [3, 5, 106, 107]
+    line [3, 5, 106, 107, 106]
 ```
 
-2026-11-27 3 → 2026-12-15 107（+104）
+2026-11-27 3 → 2026-12-16 106（+103）
 
 
 ---

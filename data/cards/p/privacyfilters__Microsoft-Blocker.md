@@ -1,6 +1,6 @@
 # privacyfilters/Microsoft-Blocker
 
-⭐ 14 · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/privacyfilters/Microsoft-Blocker) · 个人维护
+⭐ 15 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/privacyfilters/Microsoft-Blocker) · 个人维护
 
 **屏蔽 Microsoft 遥测与服务的域名过滤清单（三档强度）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "privacyfilters/Microsoft-Blocker 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-02", "2026-12-16"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 14, 14]
+    line [14, 15, 14, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

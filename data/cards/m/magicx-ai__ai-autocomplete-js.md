@@ -46,12 +46,12 @@ Intent-1 的 JavaScript SDK 集：核心包无运行时依赖，另有 React 与
 ```mermaid
 xychart-beta
     title "magicx-ai/ai-autocomplete-js 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

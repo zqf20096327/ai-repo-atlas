@@ -1,6 +1,6 @@
 # Qingfeng-233/KeyAtten
 
-⭐ 12 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Qingfeng-233/KeyAtten) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Qingfeng-233/KeyAtten) · 个人维护 · 中文 README
 
 **开发者用 Transformer 注意力做中英文关键词/关键短语抽取的库**
 
@@ -45,12 +45,12 @@ KeyAtten 是一个 Python 关键词抽取库，从 Transformer 注意力权重�
 ```mermaid
 xychart-beta
     title "Qingfeng-233/KeyAtten 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 12（+0）
 
 
 ---

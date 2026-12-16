@@ -1,6 +1,6 @@
 # nxtg-ai/forge-orchestrator
 
-⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
+⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
 **面向多 AI 编码工具共享仓库的 MCP 编排服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nxtg-ai/forge-orchestrator 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-12-16"]
     y-axis "stars" 165 --> 169
     line [166, 167, 168, 168]
 ```
 
-2026-11-16 166 → 2026-12-15 168（+2）
+2026-11-17 166 → 2026-12-16 168（+2）
 
 
 ---

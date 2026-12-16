@@ -1,6 +1,6 @@
 # henry1786580051-lang/SubForge
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/henry1786580051-lang/SubForge) · [官网](https://henry1786580051-lang.github.io/SubForge/) · 个人维护 · 中文 README
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/henry1786580051-lang/SubForge) · [官网](https://henry1786580051-lang.github.io/SubForge/) · 个人维护 · 中文 README
 
 **本地优先的 AI 双语字幕工作台，面向视频创作者**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "henry1786580051-lang/SubForge 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "henry1786580051-lang/SubForge 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 10 --> 13
-    line [12, 11]
+    line [12, 11, 11]
 ```
 
-2026-11-16 12 → 2026-12-15 11（-1）
+2026-11-17 12 → 2026-12-16 11（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternScience/SeedBench
 
-⭐ 26 · Python · GPL-3.0 · 推送 2025-12-19 · [GitHub](https://github.com/InternScience/SeedBench) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **种子科学（水稻育种）多任务 LLM 评测基准数据集与评测代码**
 
@@ -11,7 +11,7 @@ ACL 2025 论文配套的多任务基准，用于评测大语言模型在种子�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

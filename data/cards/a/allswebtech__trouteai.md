@@ -1,6 +1,6 @@
 # allswebtech/trouteai
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/allswebtech/trouteai) · [官网](https://www.allsweb.com/trouteai) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/allswebtech/trouteai) · [官网](https://www.allsweb.com/trouteai) · 个人维护
 
 **自托管 AI 网关：多 LLM 提供商统一接入、路由与回退**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "allswebtech/trouteai 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-12", "2026-12-16"]
     y-axis "stars" 27 --> 37
     line [36, 29, 28, 28]
 ```
 
-2026-11-26 36 → 2026-12-15 28（-8）
+2026-11-26 36 → 2026-12-16 28（-8）
 
 
 ---

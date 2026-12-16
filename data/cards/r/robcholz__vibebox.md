@@ -1,6 +1,6 @@
 # robcholz/vibebox
 
-⭐ 198 · Rust · MIT · 推送 2026-02-18 · [GitHub](https://github.com/robcholz/vibebox) · [官网](https://vibebox.robcholz.com/) · 个人维护 · 中文 README
+⭐ 196 · Rust · MIT · 推送 2026-02-18 · [GitHub](https://github.com/robcholz/vibebox) · [官网](https://vibebox.robcholz.com/) · 个人维护 · 中文 README
 
 **Apple Silicon 上的微型 VM 沙箱：安全运行编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robcholz/vibebox 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-09", "2026-12-16"]
     y-axis "stars" 195 --> 199
-    line [196, 197, 198, 198]
+    line [196, 197, 198, 196]
 ```
 
-2026-11-16 196 → 2026-12-15 198（+2）
+2026-11-17 196 → 2026-12-16 196（+0）
 
 
 ---

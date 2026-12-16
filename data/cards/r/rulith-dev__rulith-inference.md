@@ -1,6 +1,6 @@
 # rulith-dev/rulith-inference
 
-⭐ 63 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rulith-dev/rulith-inference) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rulith-dev/rulith-inference) · 个人维护 · 中文 README
 
 **在单台 AMD Strix Halo Windows 机器上本地运行 125B MoE 模型的桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rulith-dev/rulith-inference 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 53 --> 64
-    line [54, 55, 56, 57, 59, 60, 61, 62, 63, 63]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 53 --> 65
+    line [54, 55, 56, 57, 59, 60, 61, 62, 63, 64]
 ```
 
-2026-11-16 54 → 2026-12-15 63（+9）
+2026-11-17 54 → 2026-12-16 64（+10）
 
 
 ---

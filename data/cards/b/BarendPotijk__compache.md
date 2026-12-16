@@ -1,6 +1,6 @@
 # BarendPotijk/compache
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/BarendPotijk/compache) · [官网](https://barendpotijk.github.io/compache/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BarendPotijk/compache) · [官网](https://barendpotijk.github.io/compache/) · 个人维护
 
 **为 LLM 应用降低长对话成本：按流量拟合上下文压缩与提示缓存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BarendPotijk/compache 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

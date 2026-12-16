@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ronniross/symbiotic-core-library 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

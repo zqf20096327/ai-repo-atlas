@@ -1,6 +1,6 @@
 # aimerdoux/wavex-os
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/aimerdoux/wavex-os) · [官网](https://github.com/aimerdoux/wavex-os) · 组织维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/aimerdoux/wavex-os) · [官网](https://github.com/aimerdoux/wavex-os) · 组织维护
 
 **在本机运行 AI agent 公司的向导式操作系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aimerdoux/wavex-os 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 12（+1）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

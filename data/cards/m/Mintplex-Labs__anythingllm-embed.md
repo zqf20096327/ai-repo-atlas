@@ -1,6 +1,6 @@
 # Mintplex-Labs/anythingllm-embed
 
-⭐ 196 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-embed) · [官网](https://anythingllm.com) · 组织维护
+⭐ 197 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-embed) · [官网](https://anythingllm.com) · 组织维护
 
 **把 AnythingLLM 工作区嵌入网站的开源聊天气泡组件**
 
@@ -46,12 +46,12 @@ AnythingLLM 主应用的子模块，提供嵌入式聊天组件的源码：通�
 ```mermaid
 xychart-beta
     title "Mintplex-Labs/anythingllm-embed 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 189 --> 197
-    line [190, 191, 192, 193, 195, 194, 195, 196, 196]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 189 --> 198
+    line [190, 191, 192, 193, 195, 194, 195, 196, 197]
 ```
 
-2026-11-16 190 → 2026-12-15 196（+6）
+2026-11-17 190 → 2026-12-16 197（+7）
 
 
 ---

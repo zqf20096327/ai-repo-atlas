@@ -1,35 +1,36 @@
 # OpenMontageInc/OpenMontage
 
-⭐ 87,452 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/OpenMontageInc/OpenMontage) · [官网](https://www.openmontage.video/) · 组织维护 · 中文 README
+⭐ 88,265 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/OpenMontageInc/OpenMontage) · [官网](https://openmontage.video/) · 组织维护
 
-**把 AI 编程助手变成完整视频制作工作室的开源系统**
+**把自然语言提示交给 AI 编码助手，生成完整视频的开源制作系统**
 
-面向 Claude Code、Cursor、Copilot、Windsurf、Codex 等 AI 编程助手的 agentic 视频制作系统：提供 12 条制作流水线、100+ 工具与 700+ agent 技能/制作知识文件，用自然语言驱动调研、脚本、素材生成、剪辑与合成。支持从参考视频（YouTube/TikTok/本地）反推制作方案，内置 Backlot 实时故事板与逐场景审批门，可从免费素材库检索真实 footage 剪辑成片，也可接入多种图像/视频生成模型（含 GPU 本地生成 wan2.2 等）。运行需 Python 3.10+、FFmpeg、Node.js 与一个 AI 编程助手，make setup 安装。
+OpenMontage 是一个以流水线驱动的视频制作系统：用户在 Claude Code、Cursor、Copilot 等 AI 编码助手中用自然语言描述需求，系统依次执行调研、脚本撰写、图像生成、配音、字幕烧录、编辑与最终渲染。机制上通过 pipeline_defs 定义流程、工具注册表发现能力、按 7 个维度为每次 provider 选择打分并留下可审计决策日志；Backlot 本地看板实时展示制作进度，并设置分镜与脚本的创意审批门。可选配 API key 扩展工具，零 key 也可出片；带 GPU 可解锁本地视频生成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 条制作流水线、100+ 工具、700+ agent 技能与制作知识文件
-- Backlot 实时故事板：阶段可视化、逐场景审批门、运行回放
-- 支持从参考视频生成差异化概念、成本估算与工具路径
-- GPU 可选解锁本地视频生成（wan2.2/hunyuan/ltx2 等模型）
+- 从 YouTube/Shorts/Reel/TikTok 或本地片段作为参考视频生成制作方案
+- Backlot 本地看板实时展示流水线阶段、资产与每项花费
+- 渲染前多点自检：ffprobe 校验、帧采样、音频电平、字幕检查
+- 零 API key 开箱可用，GPU 环境可启用 wan2.2/hunyuan/ltx2 等本地视频生成模型
 
 ## 适用场景
 
-- 用自然语言让编程助手产出完整视频（脚本、素材、配音、字幕、渲染）
-- 从喜欢的 YouTube/TikTok 视频反推并制作同类内容
-- 在逐场景审批门控制下用真实素材库剪辑纪录片式成片
+- 用一句描述生成动画讲解片、广告、产品演示等完整视频
+- 从一条参考视频出发，让系统分析节奏与风格后产出变体方案
+- 在渲染前通过分镜审批门逐场景确认视觉资产
+- 本地看板追踪每次制作的过程、provider 决策与成本
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L43: Turn your AI coding assistant into a full video production studio. Describe what you want in plain language — your 
-> L102: Works with **Claude Code, Cursor, Copilot, Windsurf, Codex** — any AI coding assistant that can read files and run
-> L178:  OpenMontage is pipeline-driven. Real work goes through `pipeline_defs/`, stage director skills in `skills/pipelin
+> L36: Turn your AI coding assistant into a full video production studio. Describe what you want in plain language — your 
+> L168: That's it. The agent researches your topic with live web search, generates AI images, writes and narrates the scri
+> L185:  OpenMontage is pipeline-driven. Real work goes through `pipeline_defs/`, stage director skills in `skills/pipelin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OpenMontageInc/OpenMontage 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 80356 --> 88097
-    line [81001, 81338, 81552, 81753, 81931, 82095, 82392, 82731, 83324, 83640, 83853, 84041, 84277, 84667, 85027, 85322, 85556, 85722, 85915, 86217, 86701, 86939, 87086, 87251, 87452]
+    title "OpenMontageInc/OpenMontage 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 80275 --> 88991
+    line [81001, 81338, 81552, 81753, 81931, 82095, 82392, 82731, 83324, 83640, 83853, 84041, 84277, 84667, 85027, 85322, 85556, 85722, 85915, 86217, 86701, 86939, 87086, 87251, 87452, 88265]
 ```
 
-2026-11-16 81,001 → 2026-12-15 87,452（+6,451）
+2026-11-17 81,001 → 2026-12-16 88,265（+7,264）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `f6c7c12b20f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `75320abdcce4` · [字段定义](../../DATASET.md)*

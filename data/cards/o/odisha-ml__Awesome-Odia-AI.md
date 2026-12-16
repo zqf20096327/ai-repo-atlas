@@ -1,6 +1,6 @@
 # odisha-ml/Awesome-Odia-AI
 
-⭐ 11 · Python · CC-BY-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/odisha-ml/Awesome-Odia-AI) · [官网](https://www.openodia.com/tools) · 组织维护
+⭐ 11 · Python · CC-BY-4.0 · 推送 2026-12-14 · [GitHub](https://github.com/odisha-ml/Awesome-Odia-AI) · [官网](https://www.openodia.com/tools) · 组织维护
 
 **奥里亚语 AI 资源策展清单：收录 NLP、数据集与 LLM 资源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "odisha-ml/Awesome-Odia-AI 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
+    x-axis ["2026-12-07", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-07 11 → 2026-12-15 11（+0）
+2026-12-07 11 → 2026-12-16 11（+0）
 
 
 ---

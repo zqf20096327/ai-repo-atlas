@@ -1,6 +1,6 @@
 # QuantiusBenignus/blurt
 
-⭐ 111 · JavaScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/QuantiusBenignus/blurt) · [官网](https://extensions.gnome.org/extension/6742/blurt/) · 个人维护
+⭐ 111 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/QuantiusBenignus/blurt) · [官网](https://extensions.gnome.org/extension/6742/blurt/) · 个人维护
 
 **GNOME Shell 离线语音转文字输入扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QuantiusBenignus/blurt 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-16 111 → 2026-12-15 111（+0）
+2026-11-17 111 → 2026-12-16 111（+0）
 
 
 ---

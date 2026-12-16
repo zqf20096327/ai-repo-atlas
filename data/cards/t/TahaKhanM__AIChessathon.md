@@ -1,6 +1,6 @@
 # TahaKhanM/AIChessathon
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/TahaKhanM/AIChessathon) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/TahaKhanM/AIChessathon) · 个人维护
 
 **面向单核 2GB CPU 约束的国际象棋引擎与训练管线**
 
@@ -45,12 +45,12 @@ AIChessathon 比赛作品（约 500 队中第二名）的公开整理版。引�
 ```mermaid
 xychart-beta
     title "TahaKhanM/AIChessathon 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-10-18", "2026-12-02", "2026-12-16"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-15 10（+1）
+2026-10-18 9 → 2026-12-16 10（+1）
 
 
 ---

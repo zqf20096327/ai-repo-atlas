@@ -1,6 +1,6 @@
 # lulkebit/t3-cloneathon
 
-⭐ 39 · TypeScript · MIT · 推送 2025-12-19 · [GitHub](https://github.com/lulkebit/t3-cloneathon) · [官网](https://t3-cloneathon.lukeschroeter.de) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **T3 Chat 克隆赛参赛作品：多模型共识聊天的 AI 对话应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

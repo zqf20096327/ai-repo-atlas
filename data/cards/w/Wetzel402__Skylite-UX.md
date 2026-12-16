@@ -1,6 +1,6 @@
 # Wetzel402/Skylite-UX
 
-⭐ 108 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Wetzel402/Skylite-UX) · [官网](https://wetzel402.github.io/Skylite-UX/) · 个人维护
+⭐ 107 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Wetzel402/Skylite-UX) · [官网](https://wetzel402.github.io/Skylite-UX/) · 个人维护
 
 **自托管的家庭事务管理套件：日历、待办、购物与膳食规划**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wetzel402/Skylite-UX 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 106 --> 109
-    line [107, 108, 108]
+    line [107, 108, 107]
 ```
 
-2026-11-16 107 → 2026-12-15 108（+1）
+2026-11-17 107 → 2026-12-16 107（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # data-privacy-stack/presidio-research
 
-⭐ 323 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/data-privacy-stack/presidio-research) · [官网](https://data-privacy-stack.github.io/presidio-research/) · 组织维护
+⭐ 323 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/data-privacy-stack/presidio-research) · [官网](https://data-privacy-stack.github.io/presidio-research/) · 组织维护
 
 **PII 检测模型的评测与合成数据生成工具包**
 
@@ -45,12 +45,12 @@ Presidio 生态的数据科学配套包（PyPI 包名 presidio-evaluator）：�
 ```mermaid
 xychart-beta
     title "data-privacy-stack/presidio-research 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-10", "2026-12-16"]
     y-axis "stars" 320 --> 324
     line [321, 322, 323, 323]
 ```
 
-2026-11-16 321 → 2026-12-15 323（+2）
+2026-11-17 321 → 2026-12-16 323（+2）
 
 
 ---

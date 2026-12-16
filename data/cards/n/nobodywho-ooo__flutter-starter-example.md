@@ -1,6 +1,6 @@
 # nobodywho-ooo/flutter-starter-example
 
-⭐ 21 · Dart · EUPL-1.2 · 推送 2026-11-02 · [GitHub](https://github.com/nobodywho-ooo/flutter-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
+⭐ 21 · Dart · EUPL-1.2 · 推送 2026-12-14 · [GitHub](https://github.com/nobodywho-ooo/flutter-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
 
 **NobodyWho 本地 LLM 库的 Flutter 示例启动应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nobodywho-ooo/flutter-starter-example 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-16 20 → 2026-12-15 21（+1）
+2026-11-17 20 → 2026-12-16 21（+1）
 
 
 ---

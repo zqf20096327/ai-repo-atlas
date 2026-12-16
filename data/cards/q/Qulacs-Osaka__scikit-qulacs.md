@@ -45,12 +45,12 @@ scikit-qulacs 是用于量子神经网络的 Python 库，基于量子电路模�
 ```mermaid
 xychart-beta
     title "Qulacs-Osaka/scikit-qulacs 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

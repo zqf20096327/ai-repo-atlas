@@ -1,6 +1,6 @@
 # wzn1118/AsteriaAnalyst
 
-⭐ 286 · Python · 推送 2026-07-28 · [GitHub](https://github.com/wzn1118/AsteriaAnalyst) · 个人维护 · 中文 README
+⭐ 145 · Python · 推送 2026-07-28 · [GitHub](https://github.com/wzn1118/AsteriaAnalyst) · 个人维护 · 中文 README
 
 **面向企业的本地数据分析与统计实验、管理报告工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wzn1118/AsteriaAnalyst 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 285 --> 287
-    line [286, 286]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 131 --> 300
+    line [286, 145]
 ```
 
-2026-11-16 286 → 2026-12-15 286（+0）
+2026-11-17 286 → 2026-12-16 145（-141）
 
 
 ---

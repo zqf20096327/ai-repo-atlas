@@ -1,6 +1,6 @@
 # invariantlabs-ai/explorer
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/invariantlabs-ai/explorer) · [官网](https://invariantlabs.ai/blog/explorer) · 组织维护
+⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/invariantlabs-ai/explorer) · [官网](https://invariantlabs.ai/blog/explorer) · 组织维护
 
 **可视化浏览与测试 AI Agent 执行轨迹的自托管工具**
 
@@ -44,12 +44,12 @@ Invariant Labs 开源的 Agent trace 检查工具，用于对 AI agent 的执行
 ```mermaid
 xychart-beta
     title "invariantlabs-ai/explorer 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-16 64 → 2026-12-15 65（+1）
+2026-11-17 64 → 2026-12-16 66（+2）
 
 
 ---

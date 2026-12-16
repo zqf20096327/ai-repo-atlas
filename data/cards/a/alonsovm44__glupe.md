@@ -1,6 +1,6 @@
 # alonsovm44/glupe
 
-⭐ 38 · C++ · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/alonsovm44/glupe) · 个人维护
+⭐ 39 · C++ · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/alonsovm44/glupe) · 个人维护
 
 **约束 AI 生成代码范围的 CLI 层：LLM 只能填写标记块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alonsovm44/glupe 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 39（+1）
 
 
 ---

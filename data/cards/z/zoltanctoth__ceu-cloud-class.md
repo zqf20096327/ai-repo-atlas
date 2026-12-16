@@ -43,12 +43,12 @@ Central European University《Data Engineering 1: Cloud Computing and Managed AI
 ```mermaid
 xychart-beta
     title "zoltanctoth/ceu-cloud-class 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # howznguyen/pi-delegate-mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/howznguyen/pi-delegate-mcp) · [官网](https://www.npmjs.com/package/pi-delegate-mcp) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/howznguyen/pi-delegate-mcp) · [官网](https://www.npmjs.com/package/pi-delegate-mcp) · 个人维护
 
 **把 pi coding agent 变成可中途转向的 MCP 后台委派工人的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "howznguyen/pi-delegate-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 21 --> 25
-    line [23, 22, 23, 24, 24]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 21 --> 26
+    line [23, 22, 23, 24, 25]
 ```
 
-2026-11-16 23 → 2026-12-15 24（+1）
+2026-11-17 23 → 2026-12-16 25（+2）
 
 
 ---

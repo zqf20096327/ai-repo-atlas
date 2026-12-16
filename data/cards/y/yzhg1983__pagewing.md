@@ -1,6 +1,6 @@
 # yzhg1983/pagewing
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yzhg1983/pagewing) · [官网](https://chromewebstore.google.com/detail/pagewing/eamkpenaglckggljpkdljhillecgpjlp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Chrome 侧边栏 AI 代理：读取并操作当前页面，直接用你的密钥**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

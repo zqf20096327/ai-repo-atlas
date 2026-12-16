@@ -1,6 +1,6 @@
 # PerryLink/dsh-local-ai
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Ollama 本地模型集成插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-local-ai 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-16 25 → 2026-12-15 28（+3）
+2026-11-17 25 → 2026-12-16 29（+4）
 
 
 ---

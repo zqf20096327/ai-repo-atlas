@@ -1,6 +1,6 @@
 # achetronic/adk-utils-go
 
-⭐ 136 · Go · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/achetronic/adk-utils-go) · 个人维护
+⭐ 137 · Go · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/achetronic/adk-utils-go) · 个人维护
 
 **Google ADK 的 Go 工具库：LLM 客户端、会话/记忆/工件存储与可观测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "achetronic/adk-utils-go 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 132 --> 137
-    line [133, 134, 135, 136, 136]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 132 --> 138
+    line [133, 134, 135, 136, 137]
 ```
 
-2026-11-16 133 → 2026-12-15 136（+3）
+2026-11-17 133 → 2026-12-16 137（+4）
 
 
 ---

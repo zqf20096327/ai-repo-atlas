@@ -1,6 +1,6 @@
 # AtlasFO/Atlas-Community
 
-⭐ 98 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AtlasFO/Atlas-Community) · [官网](https://www.dfir-systems.de) · 个人维护
+⭐ 97 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AtlasFO/Atlas-Community) · [官网](https://www.dfir-systems.de) · 个人维护
 
 **面向 DFIR 取证人员的自主调查 agent，输入证据输出报告**
 
@@ -46,13 +46,13 @@ Atlas 是一个数字取证与事件响应（DFIR）agent：接受磁盘镜像�
 
 ```mermaid
 xychart-beta
-    title "AtlasFO/Atlas-Community 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15"]
+    title "AtlasFO/Atlas-Community 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 86 --> 125
-    line [122, 120, 121, 122, 89, 91, 93, 94, 98]
+    line [122, 120, 121, 122, 89, 91, 93, 94, 98, 97]
 ```
 
-2026-11-16 122 → 2026-12-15 98（-24）
+2026-11-17 122 → 2026-12-16 97（-25）
 
 
 ---

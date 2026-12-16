@@ -47,12 +47,12 @@ Harness Engineering 项目管理工具（治理层），按 Instructions / State
 ```mermaid
 xychart-beta
     title "DavidTeam2008/harness-engineering-kit 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-16"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-16 3 → 2026-12-15 5（+2）
+2026-11-17 3 → 2026-12-16 5（+2）
 
 
 ---

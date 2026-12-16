@@ -1,6 +1,6 @@
 # openamer/openamer
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/openamer/openamer) · [官网](https://openamer.com/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/openamer/openamer) · [官网](https://openamer.com/) · 组织维护
 
 **自托管 AI agent：持久记忆、可扩展工具与后台桌面控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openamer/openamer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-15 10（+0）
+2026-11-26 10 → 2026-12-16 11（+1）
 
 
 ---

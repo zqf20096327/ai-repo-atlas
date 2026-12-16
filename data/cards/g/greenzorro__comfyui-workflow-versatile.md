@@ -1,6 +1,6 @@
 # greenzorro/comfyui-workflow-versatile
 
-⭐ 65 · MIT · 推送 2026-03-20 · [GitHub](https://github.com/greenzorro/comfyui-workflow-versatile) · 个人维护 · 中文 README
+⭐ 63 · MIT · 推送 2026-03-20 · [GitHub](https://github.com/greenzorro/comfyui-workflow-versatile) · 个人维护 · 中文 README
 
 **面向常见用途的 ComfyUI 通用文生图工作流集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "greenzorro/comfyui-workflow-versatile 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 62 --> 66
+    line [65, 63]
 ```
 
-2026-11-16 65 → 2026-12-15 65（+0）
+2026-11-17 65 → 2026-12-16 63（-2）
 
 
 ---

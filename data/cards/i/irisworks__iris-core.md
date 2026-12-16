@@ -1,6 +1,6 @@
 # irisworks/iris-core
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/irisworks/iris-core) · [官网](https://irisflow.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/irisworks/iris-core) · [官网](https://irisflow.dev) · 组织维护
 
 **自托管 Slack/Telegram AI agent：运行时自我扩展技能与子agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "irisworks/iris-core 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rikkurea-boop/DataForge
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/rikkurea-boop/DataForge) · [官网](https://rikkurea-boop.github.io/DataForge/) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/rikkurea-boop/DataForge) · [官网](https://rikkurea-boop.github.io/DataForge/) · 个人维护
 
 **给开发者用的本地训练数据准备与微调桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rikkurea-boop/DataForge 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 11
-    line [3, 4, 5, 9, 10, 10]
+    line [3, 4, 5, 9, 10, 9]
 ```
 
-2026-12-03 3 → 2026-12-15 10（+7）
+2026-12-03 3 → 2026-12-16 9（+6）
 
 
 ---

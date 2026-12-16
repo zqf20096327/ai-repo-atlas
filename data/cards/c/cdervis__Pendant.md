@@ -1,6 +1,6 @@
 # cdervis/Pendant
 
-⭐ 229 · 推送 2026-11-18 · [GitHub](https://github.com/cdervis/Pendant) · [官网](https://pendant.sh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Pi 编码 agent 的桌面工作台：聊天/会话/文件/编辑一体化**
 

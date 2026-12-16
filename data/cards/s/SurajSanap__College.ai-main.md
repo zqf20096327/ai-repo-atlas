@@ -1,6 +1,6 @@
 # SurajSanap/College.ai-main
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SurajSanap/College.ai-main) · [官网](https://surajsanap.github.io/College.ai-main/) · 个人维护
+⭐ 44 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SurajSanap/College.ai-main) · [官网](https://surajsanap.github.io/College.ai-main/) · 个人维护
 
 **面向学生与求职者的 AI 学习求职工具集（PDF 问答/简历/面试）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SurajSanap/College.ai-main 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-15"]
+    x-axis ["2026-12-06", "2026-12-16"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-12-06 44 → 2026-12-15 44（+0）
+2026-12-06 44 → 2026-12-16 44（+0）
 
 
 ---

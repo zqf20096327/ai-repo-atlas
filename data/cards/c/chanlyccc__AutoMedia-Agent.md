@@ -1,6 +1,6 @@
 # chanlyccc/AutoMedia-Agent
 
-⭐ 120 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chanlyccc/AutoMedia-Agent) · 个人维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chanlyccc/AutoMedia-Agent) · 个人维护 · 中文 README
 
 **小红书调研与内容创作的本地 AI 工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chanlyccc/AutoMedia-Agent 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 42 --> 127
-    line [49, 101, 120, 116, 120, 120]
+    line [49, 101, 120, 116, 120, 119]
 ```
 
-2026-12-09 49 → 2026-12-15 120（+71）
+2026-12-09 49 → 2026-12-16 119（+70）
 
 
 ---

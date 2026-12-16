@@ -1,6 +1,6 @@
 # thymianofficial/thymian
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/thymianofficial/thymian) · [官网](https://thymian.dev) · 组织维护
+⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/thymianofficial/thymian) · [官网](https://thymian.dev) · 组织维护
 
 **语言无关的 HTTP 一致性与 API 治理校验工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thymianofficial/thymian 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 35（+0）
 
 
 ---

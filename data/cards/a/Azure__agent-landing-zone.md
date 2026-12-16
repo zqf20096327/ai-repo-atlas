@@ -1,6 +1,6 @@
 # Azure/agent-landing-zone
 
-⭐ 1,203 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Azure/agent-landing-zone) · [官网](https://aka.ms/agentlz) · 组织维护
+⭐ 1,203 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Azure/agent-landing-zone) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **面向企业的 AI Agent 应用 Azure 落地基础架构模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure/agent-landing-zone 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-14", "2026-12-16"]
     y-axis "stars" 1201 --> 1206
     line [1204, 1205, 1203, 1202, 1203, 1204, 1203, 1203]
 ```
 
-2026-11-16 1,204 → 2026-12-15 1,203（-1）
+2026-11-17 1,204 → 2026-12-16 1,203（-1）
 
 
 ---

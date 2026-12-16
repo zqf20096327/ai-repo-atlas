@@ -1,6 +1,6 @@
 # roboflow/roboflow-python
 
-⭐ 645 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/roboflow/roboflow-python) · [官网](https://docs.roboflow.com/python) · 组织维护
+⭐ 645 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/roboflow/roboflow-python) · [官网](https://docs.roboflow.com/python) · 组织维护
 
 **Roboflow 官方 Python SDK：管理视觉数据集、模型与部署**
 
@@ -46,13 +46,13 @@ Roboflow 平台的官方 Python 客户端包，用于管理托管在 Roboflow �
 
 ```mermaid
 xychart-beta
-    title "roboflow/roboflow-python 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15"]
+    title "roboflow/roboflow-python 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 640 --> 646
-    line [641, 642, 641, 642, 643, 644, 645]
+    line [641, 642, 641, 642, 643, 644, 645, 645]
 ```
 
-2026-11-16 641 → 2026-12-15 645（+4）
+2026-11-17 641 → 2026-12-16 645（+4）
 
 
 ---

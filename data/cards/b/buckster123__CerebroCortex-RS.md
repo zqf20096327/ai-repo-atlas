@@ -1,6 +1,6 @@
 # buckster123/CerebroCortex-RS
 
-⭐ 16 · Rust · 推送 2026-08-09 · [GitHub](https://github.com/buckster123/CerebroCortex-RS) · [官网](http://www.apexaurum.no) · 个人维护
+⭐ 17 · Rust · 推送 2026-08-09 · [GitHub](https://github.com/buckster123/CerebroCortex-RS) · [官网](http://www.apexaurum.no) · 个人维护
 
 **给 AI agent 的脑类比记忆系统（纯 Rust 单二进制+SQLite）**
 
@@ -47,12 +47,12 @@ CerebroCortex 的纯 Rust 移植版，为 AI agent 提供记忆存取：通过 M
 ```mermaid
 xychart-beta
     title "buckster123/CerebroCortex-RS 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

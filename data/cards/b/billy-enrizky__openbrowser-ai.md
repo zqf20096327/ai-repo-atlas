@@ -1,6 +1,6 @@
 # billy-enrizky/openbrowser-ai
 
-⭐ 448 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
+⭐ 450 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
 
 **LLM 写 Python 代码驱动的浏览器自动化框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "billy-enrizky/openbrowser-ai 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 263 --> 464
-    line [279, 280, 290, 334, 379, 405, 421, 437, 448]
+    title "billy-enrizky/openbrowser-ai 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 262 --> 467
+    line [279, 280, 290, 334, 379, 405, 421, 437, 448, 450]
 ```
 
-2026-11-16 279 → 2026-12-15 448（+169）
+2026-11-17 279 → 2026-12-16 450（+171）
 
 
 ---

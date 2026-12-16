@@ -1,6 +1,6 @@
 # LastKnightCoder/tau
 
-⭐ 214 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/LastKnightCoder/tau) · [官网](https://taunote.app) · 个人维护 · 中文 README
+⭐ 222 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/LastKnightCoder/tau) · [官网](https://taunote.app) · 个人维护 · 中文 README
 
 **本地优先的个人知识工作台：写作、白板、数据库与 AI**
 
@@ -45,13 +45,13 @@ Tau 是一个本地优先的个人知识管理软件，数据保存在用户自�
 
 ```mermaid
 xychart-beta
-    title "LastKnightCoder/tau 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 203 --> 215
-    line [204, 210, 214]
+    title "LastKnightCoder/tau 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 203 --> 223
+    line [204, 210, 214, 222]
 ```
 
-2026-12-13 204 → 2026-12-15 214（+10）
+2026-12-13 204 → 2026-12-16 222（+18）
 
 
 ---

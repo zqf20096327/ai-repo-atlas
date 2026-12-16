@@ -1,6 +1,6 @@
 # EuroEval/EuroEval
 
-⭐ 206 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EuroEval/EuroEval) · [官网](https://euroeval.com) · 个人维护
+⭐ 206 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EuroEval/EuroEval) · [官网](https://euroeval.com) · 个人维护
 
 **欧洲语言模型评测基准框架与排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EuroEval/EuroEval 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-12-16"]
     y-axis "stars" 203 --> 207
     line [204, 205, 206, 206]
 ```
 
-2026-11-16 204 → 2026-12-15 206（+2）
+2026-11-17 204 → 2026-12-16 206（+2）
 
 
 ---

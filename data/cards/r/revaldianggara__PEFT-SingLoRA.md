@@ -1,6 +1,6 @@
 # revaldianggara/PEFT-SingLoRA
 
-⭐ 15 · Python · BSD-2-Clause · 推送 2026-09-27 · [GitHub](https://github.com/revaldianggara/PEFT-SingLoRA) · 个人维护
+⭐ 11 · Python · BSD-2-Clause · 推送 2026-09-27 · [GitHub](https://github.com/revaldianggara/PEFT-SingLoRA) · 个人维护
 
 **面向 PEFT 生态的单矩阵 LoRA 变体，适配器参数减半**
 
@@ -46,12 +46,12 @@ SingLoRA 的 PEFT 兼容 Python 实现：用单个低秩矩阵（W = W_0 + α/r 
 ```mermaid
 xychart-beta
     title "revaldianggara/PEFT-SingLoRA 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 12 --> 51
-    line [48, 47, 46, 45, 43, 40, 15, 15]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 8 --> 51
+    line [48, 47, 46, 45, 43, 40, 15, 11]
 ```
 
-2026-11-16 48 → 2026-12-15 15（-33）
+2026-11-17 48 → 2026-12-16 11（-37）
 
 
 ---

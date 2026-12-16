@@ -1,6 +1,6 @@
 # benedekrozemberczki/awesome-community-detection
 
-⭐ 2,455 · Python · CC0-1.0 · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/awesome-community-detection) · 个人维护
+⭐ 2,456 · Python · CC0-1.0 · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/awesome-community-detection) · 个人维护
 
 **社区发现研究论文及实现的策展清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/awesome-community-detection 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 2451 --> 2456
-    line [2453, 2454, 2452, 2453, 2454, 2455, 2454, 2455, 2455]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 2451 --> 2457
+    line [2453, 2454, 2452, 2453, 2454, 2455, 2454, 2455, 2456]
 ```
 
-2026-11-16 2,453 → 2026-12-15 2,455（+2）
+2026-11-17 2,453 → 2026-12-16 2,456（+3）
 
 
 ---

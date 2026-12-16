@@ -1,6 +1,6 @@
 # nicremo/gguf-check
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
 
 **扫描本地 LLM 模型文件中隐藏恶意内容的只读离线工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nicremo/gguf-check 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 3 --> 14
-    line [4, 6, 8, 9, 11, 13]
+    title "nicremo/gguf-check 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 17
+    line [4, 6, 8, 9, 11, 13, 16]
 ```
 
-2026-12-03 4 → 2026-12-15 13（+9）
+2026-12-03 4 → 2026-12-16 16（+12）
 
 
 ---

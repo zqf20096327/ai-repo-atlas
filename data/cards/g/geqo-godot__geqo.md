@@ -1,6 +1,6 @@
 # geqo-godot/geqo
 
-⭐ 49 · GDScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/geqo-godot/geqo) · 个人维护
+⭐ 50 · GDScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/geqo-godot/geqo) · 个人维护
 
 **Godot 4 的节点式环境查询系统，供 AI 角色选取最佳位置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geqo-godot/geqo 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-11-16 48 → 2026-12-15 49（+1）
+2026-11-17 48 → 2026-12-16 50（+2）
 
 
 ---

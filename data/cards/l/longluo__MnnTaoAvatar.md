@@ -1,6 +1,6 @@
 # longluo/MnnTaoAvatar
 
-⭐ 10 · C++ · MIT · 推送 2026-07-13 · [GitHub](https://github.com/longluo/MnnTaoAvatar) · 组织维护 · 中文 README
+⭐ 11 · C++ · MIT · 推送 2026-07-13 · [GitHub](https://github.com/longluo/MnnTaoAvatar) · 组织维护 · 中文 README
 
 **Android 端全本地运行的 3D 数字人多模态对话应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "longluo/MnnTaoAvatar 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

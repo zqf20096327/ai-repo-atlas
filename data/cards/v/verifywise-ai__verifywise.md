@@ -1,6 +1,6 @@
 # verifywise-ai/verifywise
 
-⭐ 383 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/verifywise-ai/verifywise) · [官网](https://verifywise.ai) · 组织维护
+⭐ 382 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/verifywise-ai/verifywise) · [官网](https://verifywise.ai) · 组织维护
 
 **面向企业的 AI 治理与 LLM 评测合规平台**
 
@@ -47,12 +47,12 @@ VerifyWise 是一个 source-available 的 AI 治理平台，支持本地或私�
 ```mermaid
 xychart-beta
     title "verifywise-ai/verifywise 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-16"]
     y-axis "stars" 375 --> 384
-    line [377, 376, 377, 379, 380, 379, 381, 382, 383, 383]
+    line [377, 376, 377, 379, 380, 379, 381, 382, 383, 382]
 ```
 
-2026-11-16 377 → 2026-12-15 383（+6）
+2026-11-17 377 → 2026-12-16 382（+5）
 
 
 ---

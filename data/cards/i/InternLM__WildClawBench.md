@@ -1,6 +1,6 @@
 # InternLM/WildClawBench
 
-⭐ 538 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/InternLM/WildClawBench) · [官网](https://internlm.github.io/WildClawBench/) · 组织维护
+⭐ 539 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/InternLM/WildClawBench) · [官网](https://internlm.github.io/WildClawBench/) · 组织维护
 
 **评测 AI agent 真实环境端到端任务完成能力的基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/WildClawBench 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 534 --> 539
-    line [535, 536, 537, 538, 538]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 534 --> 540
+    line [535, 536, 537, 538, 539]
 ```
 
-2026-11-16 535 → 2026-12-15 538（+3）
+2026-11-17 535 → 2026-12-16 539（+4）
 
 
 ---

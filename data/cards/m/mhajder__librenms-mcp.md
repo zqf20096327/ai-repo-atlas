@@ -1,6 +1,6 @@
 # mhajder/librenms-mcp
 
-⭐ 47 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mhajder/librenms-mcp) · [官网](https://pypi.org/project/librenms-mcp/) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mhajder/librenms-mcp) · [官网](https://pypi.org/project/librenms-mcp/) · 个人维护
 
 **让 AI agent 通过 MCP 查询和管理 LibreNMS 网络监控的 Python 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mhajder/librenms-mcp 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-16"]
     y-axis "stars" 42 --> 48
     line [43, 44, 45, 46, 47, 47]
 ```
 
-2026-11-16 43 → 2026-12-15 47（+4）
+2026-11-17 43 → 2026-12-16 47（+4）
 
 
 ---

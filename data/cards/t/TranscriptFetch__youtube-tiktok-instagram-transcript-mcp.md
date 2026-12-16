@@ -1,6 +1,6 @@
 # TranscriptFetch/youtube-tiktok-instagram-transcript-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · [官网](https://transcriptfetch.com/?utm_source=github&utm_medium=mcp&utm_campaign=youtube-tiktok-instagram-transcript-mcp) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · [官网](https://transcriptfetch.com/?utm_source=github&utm_medium=mcp&utm_campaign=youtube-tiktok-instagram-transcript-mcp) · 组织维护
 
 **给 MCP 客户端提供 YouTube/TikTok/Instagram 转录与检索的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TranscriptFetch/youtube-tiktok-instagram-transcript-mcp 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-13 11 → 2026-12-15 11（+0）
+2026-12-13 11 → 2026-12-16 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # prime-radiant-inc/scenarios
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-06-06 · [GitHub](https://github.com/prime-radiant-inc/scenarios) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-06-06 · [GitHub](https://github.com/prime-radiant-inc/scenarios) · 组织维护
 
 **AI 助手提示注入与数据外泄安全的声明式评测套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prime-radiant-inc/scenarios 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # umbapalur-cloud/dsh-mind
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/umbapalur-cloud/dsh-mind) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/umbapalur-cloud/dsh-mind) · 个人维护 · 中文 README
 
 **为 DeepSeek Shell/Cordis 提供记忆、自我觉知与上下文压缩插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "umbapalur-cloud/dsh-mind 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-11-25 3 → 2026-12-15 6（+3）
+2026-11-25 3 → 2026-12-16 6（+3）
 
 
 ---

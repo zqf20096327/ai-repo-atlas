@@ -1,6 +1,6 @@
 # asyncdargen/claude-proxy
 
-⭐ 14 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
+⭐ 14 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
 
 **自托管多账号轮换代理：管理自己的 Anthropic 账号池**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "asyncdargen/claude-proxy 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-15"]
+    title "asyncdargen/claude-proxy 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-12-15", "2026-12-16"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-16 11 → 2026-12-15 14（+3）
+2026-11-17 11 → 2026-12-16 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # erick-hj010/muse-self-guide
 
-⭐ 32 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/erick-hj010/muse-self-guide) · 个人维护 · 中文 README
+⭐ 97 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/erick-hj010/muse-self-guide) · 个人维护 · 中文 README
 
 **把 Muse 个人智能体组织成有分工有记忆的班子指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erick-hj010/muse-self-guide 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 26 --> 103
+    line [32, 97]
 ```
 
-2026-12-14 32 → 2026-12-15 32（+0）
+2026-12-14 32 → 2026-12-16 97（+65）
 
 
 ---

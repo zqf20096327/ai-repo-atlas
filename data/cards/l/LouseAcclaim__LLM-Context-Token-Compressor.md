@@ -1,6 +1,6 @@
 # LouseAcclaim/LLM-Context-Token-Compressor
 
-⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/LouseAcclaim/LLM-Context-Token-Compressor) · 个人维护
+⭐ 60 · 推送 2026-12-11 · [GitHub](https://github.com/LouseAcclaim/LLM-Context-Token-Compressor) · 个人维护
 
 **本地 SQLite 上下文压缩插件：降低 AI 编码代理的 token 消耗**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LouseAcclaim/LLM-Context-Token-Compressor 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 63 --> 66
-    line [65, 64, 64]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 59 --> 66
+    line [65, 64, 60]
 ```
 
-2026-12-13 65 → 2026-12-15 64（-1）
+2026-12-13 65 → 2026-12-16 60（-5）
 
 
 ---

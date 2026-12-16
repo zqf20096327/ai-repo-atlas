@@ -1,6 +1,6 @@
 # autohandai/code-cli
 
-⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护
+⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护
 
 **终端原生 AI 编码 agent：读代码库、规划并执行修改**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "autohandai/code-cli 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 217 --> 223
     line [218, 219, 220, 219, 220, 222, 222]
 ```
 
-2026-11-16 218 → 2026-12-15 222（+4）
+2026-11-17 218 → 2026-12-16 222（+4）
 
 
 ---

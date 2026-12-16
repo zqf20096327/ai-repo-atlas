@@ -1,6 +1,6 @@
 # nuwa-skills/montessori-skill
 
-⭐ 83 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/montessori-skill) · 组织维护 · 中文 README
+⭐ 84 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/montessori-skill) · 组织维护 · 中文 README
 
 **让 AI 以蒙特梭利教育视角回应育儿问题的 agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nuwa-skills/montessori-skill 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 80 --> 84
-    line [81, 82, 83, 83]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 80 --> 85
+    line [81, 82, 83, 84]
 ```
 
-2026-11-16 81 → 2026-12-15 83（+2）
+2026-11-17 81 → 2026-12-16 84（+3）
 
 
 ---

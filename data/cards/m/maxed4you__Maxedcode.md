@@ -1,6 +1,6 @@
 # maxed4you/Maxedcode
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/maxed4you/Maxedcode) · [官网](https://www.npmjs.com/package/maxedcode) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/maxed4you/Maxedcode) · [官网](https://www.npmjs.com/package/maxedcode) · 个人维护
 
 **Windows 优先的本地模型编码 Agent：CLI、应用窗口与浏览器扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "maxed4you/Maxedcode 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-15 4（+1）
+2026-12-09 3 → 2026-12-16 4（+1）
 
 
 ---

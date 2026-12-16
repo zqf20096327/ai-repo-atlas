@@ -1,6 +1,6 @@
 # forint573/human-copywrite
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/forint573/human-copywrite) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/forint573/human-copywrite) · 个人维护
 
 **Claude 技能：去除 AI 痕迹的营销与长文案改写器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "forint573/human-copywrite 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

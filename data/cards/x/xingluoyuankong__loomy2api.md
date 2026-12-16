@@ -1,6 +1,6 @@
 # xingluoyuankong/loomy2api
 
-⭐ 28 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xingluoyuankong/loomy2api) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xingluoyuankong/loomy2api) · 个人维护 · 中文 README
 
 **讯飞星火 Loomy 平台的 OpenAI/Anthropic 兼容 API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xingluoyuankong/loomy2api 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 13 --> 29
-    line [14, 17, 18, 21, 22, 23, 25, 27, 28, 28]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 13 --> 30
+    line [14, 17, 18, 21, 22, 23, 25, 27, 28, 29]
 ```
 
-2026-11-16 14 → 2026-12-15 28（+14）
+2026-11-17 14 → 2026-12-16 29（+15）
 
 
 ---

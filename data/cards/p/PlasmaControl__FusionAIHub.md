@@ -1,6 +1,6 @@
 # PlasmaControl/FusionAIHub
 
-⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/PlasmaControl/FusionAIHub) · [官网](https://control.princeton.edu/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PlasmaControl/FusionAIHub) · [官网](https://control.princeton.edu/) · 组织维护
 
 **聚变实验机器学习工作流的训练平台与工具集**
 
@@ -46,12 +46,12 @@ FAITH 是面向聚变（DIII-D 数据）机器学习工作流的集中式平台�
 ```mermaid
 xychart-beta
     title "PlasmaControl/FusionAIHub 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

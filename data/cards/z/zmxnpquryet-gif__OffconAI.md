@@ -1,6 +1,6 @@
 # zmxnpquryet-gif/OffconAI
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/zmxnpquryet-gif/OffconAI) · [官网](https://zmxnpquryet-gif.github.io/OffconAI/) · 个人维护 · 中文 README
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/zmxnpquryet-gif/OffconAI) · [官网](https://zmxnpquryet-gif.github.io/OffconAI/) · 个人维护 · 中文 README
 
 **安卓与桌面端本地离线 AI 工作区：在本机运行 LLM/视觉/语音**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zmxnpquryet-gif/OffconAI 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-15 10（+0）
+2026-12-10 10 → 2026-12-16 10（+0）
 
 
 ---

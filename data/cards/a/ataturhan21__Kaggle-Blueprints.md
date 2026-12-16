@@ -1,6 +1,6 @@
 # ataturhan21/Kaggle-Blueprints
 
-⭐ 25 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · 个人维护
+⭐ 25 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · 个人维护
 
 **表格分类/回归任务的实验性 Jupyter 笔记本模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ataturhan21/Kaggle-Blueprints 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

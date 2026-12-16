@@ -46,12 +46,12 @@ Deflect 生态的分析引擎组件，针对 Layer 7 DDoS 攻击：将进入的 
 ```mermaid
 xychart-beta
     title "deflect-ca/baskerville 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-16 31 → 2026-12-15 31（+0）
+2026-11-17 31 → 2026-12-16 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mrliuzhiyu/Wechat-Claude-bot
 
-⭐ 26 · Python · GPL-3.0 · 推送 2026-03-29 · [GitHub](https://github.com/mrliuzhiyu/Wechat-Claude-bot) · 个人维护 · 中文 README
+⭐ 19 · Python · GPL-3.0 · 推送 2026-03-29 · [GitHub](https://github.com/mrliuzhiyu/Wechat-Claude-bot) · 个人维护 · 中文 README
 
 **通过微信远程操控本机 Claude Code 的桌面客户端**
 
@@ -47,12 +47,12 @@ PyQt6 桌面客户端，通过微信官方 iLink Bot（ClawBot）协议扫码连
 ```mermaid
 xychart-beta
     title "mrliuzhiyu/Wechat-Claude-bot 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 27
+    line [26, 19]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 19（-7）
 
 
 ---

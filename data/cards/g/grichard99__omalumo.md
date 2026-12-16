@@ -44,13 +44,13 @@ OmaLumo 是一个 Omarchy 原生插件，将 Proton 官方 Lumo 桌面应用集�
 
 ```mermaid
 xychart-beta
-    title "grichard99/omalumo 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
+    title "grichard99/omalumo 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 8
-    line [3, 6, 7]
+    line [3, 6, 7, 7]
 ```
 
-2026-12-10 3 → 2026-12-15 7（+4）
+2026-12-10 3 → 2026-12-16 7（+4）
 
 
 ---

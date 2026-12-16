@@ -1,6 +1,6 @@
 # scottonanski/persistent-mind-model-v1.0
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/scottonanski/persistent-mind-model-v1.0) · 个人维护
+⭐ 49 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/scottonanski/persistent-mind-model-v1.0) · 个人维护
 
 **为 LLM agent 提供可重建身份与记忆的事件溯源运行时**
 
@@ -44,13 +44,13 @@ PMM 将心智建模为可重建的连续性：以 SQLite 记录规范事件，�
 
 ```mermaid
 xychart-beta
-    title "scottonanski/persistent-mind-model-v1.0 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 45 --> 49
-    line [46, 47, 48]
+    title "scottonanski/persistent-mind-model-v1.0 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 45 --> 50
+    line [46, 47, 48, 49]
 ```
 
-2026-11-16 46 → 2026-12-15 48（+2）
+2026-11-17 46 → 2026-12-16 49（+3）
 
 
 ---

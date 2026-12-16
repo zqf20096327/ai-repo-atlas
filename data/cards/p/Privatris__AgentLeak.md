@@ -1,6 +1,6 @@
 # Privatris/AgentLeak
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Privatris/AgentLeak) · [官网](https://www.agentleak.org) · 组织维护
+⭐ 47 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Privatris/AgentLeak) · [官网](https://www.agentleak.org) · 组织维护
 
 **多智能体 LLM 系统内部信道隐私泄漏基准**
 
@@ -46,12 +46,12 @@ IEEE Access 论文的配套研究基准仓库：在 1,000 个场景（医疗/金
 ```mermaid
 xychart-beta
     title "Privatris/AgentLeak 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47]
 ```
 
-2026-11-16 45 → 2026-12-15 46（+1）
+2026-11-17 45 → 2026-12-16 47（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kjappelbaum/awesome-chemistry-datasets
 
-⭐ 432 · CC0-1.0 · 推送 2026-09-01 · [GitHub](https://github.com/kjappelbaum/awesome-chemistry-datasets) · 个人维护
+⭐ 434 · CC0-1.0 · 推送 2026-09-01 · [GitHub](https://github.com/kjappelbaum/awesome-chemistry-datasets) · 个人维护
 
 **面向化学机器学习的数据集策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kjappelbaum/awesome-chemistry-datasets 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 428 --> 434
-    line [429, 430, 431, 433, 432, 432]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 428 --> 435
+    line [429, 430, 431, 433, 432, 434]
 ```
 
-2026-11-16 429 → 2026-12-15 432（+3）
+2026-11-17 429 → 2026-12-16 434（+5）
 
 
 ---

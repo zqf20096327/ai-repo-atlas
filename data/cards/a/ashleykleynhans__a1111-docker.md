@@ -1,6 +1,6 @@
 # ashleykleynhans/a1111-docker
 
-⭐ 11 · Shell · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ashleykleynhans/a1111-docker) · 个人维护
+⭐ 11 · Shell · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ashleykleynhans/a1111-docker) · 个人维护
 
 **打包 Stable Diffusion WebUI 及常用扩展的 Docker 镜像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/a1111-docker 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

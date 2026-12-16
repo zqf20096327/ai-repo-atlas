@@ -44,13 +44,13 @@ Azure-Samples 出品的模块化企业参考应用：用 LangChain.js、LlamaInd
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/azure-ai-travel-agents 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-15"]
+    title "Azure-Samples/azure-ai-travel-agents 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 482 --> 487
-    line [483, 484, 485, 486, 485]
+    line [483, 484, 485, 486, 485, 485]
 ```
 
-2026-11-16 483 → 2026-12-15 485（+2）
+2026-11-17 483 → 2026-12-16 485（+2）
 
 
 ---

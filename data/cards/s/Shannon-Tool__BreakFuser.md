@@ -1,6 +1,6 @@
 # Shannon-Tool/BreakFuser
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Shannon-Tool/BreakFuser) · [官网](https://shannon-ai.com/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Shannon-Tool/BreakFuser) · [官网](https://shannon-ai.com/) · 组织维护
 
 **运行时模型融合网关：将任意模型与无审查模型融合为单一 OpenAI 兼容端点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shannon-Tool/BreakFuser 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 15
-    line [3, 5, 6, 7, 9, 14]
+    title "Shannon-Tool/BreakFuser 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 16
+    line [3, 5, 6, 7, 9, 14, 15]
 ```
 
-2026-12-09 3 → 2026-12-15 14（+11）
+2026-12-09 3 → 2026-12-16 15（+12）
 
 
 ---

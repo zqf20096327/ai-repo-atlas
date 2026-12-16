@@ -1,6 +1,6 @@
 # marmikshah/atelier
 
-⭐ 109 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
+⭐ 110 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
 **为 AI Agent 提供的无界面像素画编辑与动画工作室**
 
@@ -45,13 +45,13 @@ Atelier 是一个离线、无图形界面的像素画编辑器，支持分层 sp
 
 ```mermaid
 xychart-beta
-    title "marmikshah/atelier 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 45 --> 114
-    line [50, 51, 52, 53, 88, 106, 107, 109]
+    title "marmikshah/atelier 星数(近 9 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 44 --> 116
+    line [50, 51, 52, 53, 88, 106, 107, 109, 110]
 ```
 
-2026-12-04 50 → 2026-12-15 109（+59）
+2026-12-04 50 → 2026-12-16 110（+60）
 
 
 ---

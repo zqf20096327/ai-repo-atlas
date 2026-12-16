@@ -1,6 +1,6 @@
 # egaoharu-kensei/flash-attention-triton
 
-⭐ 33 · Python · MIT · 推送 2026-01-12 · [GitHub](https://github.com/egaoharu-kensei/flash-attention-triton) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-01-12 · [GitHub](https://github.com/egaoharu-kensei/flash-attention-triton) · 个人维护
 
 **FlashAttention-2 的 Triton 跨平台实现，面向 Turing+ GPU**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "egaoharu-kensei/flash-attention-triton 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 34（+1）
 
 
 ---

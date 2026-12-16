@@ -1,6 +1,6 @@
 # 51bodila/all-uncensored-ai
 
-⭐ 6,354 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
+⭐ 6,839 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
 
 **为个人电脑/手机一键挑选并安装本地无审查模型的开源 CLI 工具**
 
@@ -45,13 +45,13 @@ uai 是一个安装调优工具：读取本机 GPU、内存与磁盘，从按无
 
 ```mermaid
 xychart-beta
-    title "51bodila/all-uncensored-ai 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2085 --> 6742
-    line [2473, 5288, 5912, 6354]
+    title "51bodila/all-uncensored-ai 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2037 --> 7275
+    line [2473, 5288, 5912, 6354, 6839]
 ```
 
-2026-12-12 2,473 → 2026-12-15 6,354（+3,881）
+2026-12-12 2,473 → 2026-12-16 6,839（+4,366）
 
 
 ---

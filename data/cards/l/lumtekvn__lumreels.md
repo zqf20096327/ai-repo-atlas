@@ -1,6 +1,6 @@
 # lumtekvn/lumreels
 
-⭐ 791 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 个人维护 · 中文 README
+⭐ 821 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 个人维护 · 中文 README
 
 **给创作者与 AI agent 的文生竖版视频工具，AI 编码场景并渲染 9:16 MP4**
 
@@ -47,12 +47,12 @@ LumReels 将一段文本转为 1080×1920 竖版视频，160+ 种视觉风格，
 ```mermaid
 xychart-beta
     title "lumtekvn/lumreels 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 790 --> 792
-    line [791, 791]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 788 --> 824
+    line [791, 821]
 ```
 
-2026-12-14 791 → 2026-12-15 791（+0）
+2026-12-14 791 → 2026-12-16 821（+30）
 
 
 ---

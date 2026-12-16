@@ -1,6 +1,6 @@
 # ymolic/dsh-lazy-tools
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ymolic/dsh-lazy-tools) · [官网](https://github.com/ymolic/dsh-lazy-tools#readme) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ymolic/dsh-lazy-tools) · [官网](https://github.com/ymolic/dsh-lazy-tools#readme) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：按会话按需暴露工具以节省上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ymolic/dsh-lazy-tools 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-15 3（+0）
+2026-12-06 3 → 2026-12-16 4（+1）
 
 
 ---

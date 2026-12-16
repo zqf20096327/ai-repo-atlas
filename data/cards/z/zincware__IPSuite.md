@@ -1,6 +1,6 @@
 # zincware/IPSuite
 
-⭐ 25 · Python · EPL-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/zincware/IPSuite) · [官网](https://ipsuite.readthedocs.io) · 组织维护
+⭐ 25 · Python · EPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/zincware/IPSuite) · [官网](https://ipsuite.readthedocs.io) · 组织维护
 
 **生成机器学习原子间势的工具套件，面向分子模拟**
 
@@ -45,12 +45,12 @@ IPSuite 提供生成 Machine Learned Interatomic Potentials（机器学习原子
 ```mermaid
 xychart-beta
     title "zincware/IPSuite 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

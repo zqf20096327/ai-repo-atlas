@@ -1,6 +1,6 @@
 # HuckleR2003/PC_Workman_HCK
 
-⭐ 76 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
 
 **面向 PC 用户的本地离线 AI 系统监控与诊断工具**
 
@@ -46,12 +46,12 @@ Windows 桌面系统监控应用：实时跟踪 CPU/GPU/RAM、温度、网络与
 ```mermaid
 xychart-beta
     title "HuckleR2003/PC_Workman_HCK 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 74 --> 78
+    line [75, 76, 77]
 ```
 
-2026-11-16 75 → 2026-12-15 76（+1）
+2026-11-17 75 → 2026-12-16 77（+2）
 
 
 ---

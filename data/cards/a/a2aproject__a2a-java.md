@@ -1,6 +1,6 @@
 # a2aproject/a2a-java
 
-⭐ 522 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/a2aproject/a2a-java) · [官网](https://a2aproject.github.io/a2a-java/) · 组织维护
+⭐ 522 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/a2aproject/a2a-java) · [官网](https://a2aproject.github.io/a2a-java/) · 组织维护
 
 **Java 开发者将 agentic 应用接入 A2A 协议的官方 SDK**
 
@@ -45,12 +45,12 @@ A2A 协议的官方多模块 Maven 库，提供 client 与 server 支持，使 J
 ```mermaid
 xychart-beta
     title "a2aproject/a2a-java 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16"]
     y-axis "stars" 514 --> 524
     line [517, 515, 516, 519, 520, 521, 522, 523, 522, 522]
 ```
 
-2026-11-16 517 → 2026-12-15 522（+5）
+2026-11-17 517 → 2026-12-16 522（+5）
 
 
 ---

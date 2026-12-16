@@ -1,6 +1,6 @@
 # vepiset/vepiset_dataset
 
-⭐ 21 · Python · 推送 2025-12-19 · [GitHub](https://github.com/vepiset/vepiset_dataset) · [官网](https://www.vepiset.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **癫痫棘波 EEG 开放数据集及 IED 检测训练代码**
 

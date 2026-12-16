@@ -1,6 +1,6 @@
 # avatsaev/av-swe-skill
 
-⭐ 21 · HTML · MIT · 推送 2026-11-15 · [GitHub](https://github.com/avatsaev/av-swe-skill) · 个人维护
+⭐ 22 · HTML · MIT · 推送 2026-11-15 · [GitHub](https://github.com/avatsaev/av-swe-skill) · 个人维护
 
 **让编码 Agent 按版本化任务计划执行大规模软件工程的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "avatsaev/av-swe-skill 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-16 19 → 2026-12-15 21（+2）
+2026-11-17 19 → 2026-12-16 22（+3）
 
 
 ---

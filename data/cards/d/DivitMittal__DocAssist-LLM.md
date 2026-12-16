@@ -1,6 +1,6 @@
 # DivitMittal/DocAssist-LLM
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DivitMittal/DocAssist-LLM) · [官网](https://deepwiki.com/DivitMittal/DocAssist-LLM) · 个人维护
+⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DivitMittal/DocAssist-LLM) · [官网](https://deepwiki.com/DivitMittal/DocAssist-LLM) · 个人维护
 
 **RAG 增强的 LLaMa 类 Transformer LLM，用于编程文档问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DivitMittal/DocAssist-LLM 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-16"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 20（+1）
 
 
 ---

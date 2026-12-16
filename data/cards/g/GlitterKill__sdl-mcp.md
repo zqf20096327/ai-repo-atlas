@@ -1,6 +1,6 @@
 # GlitterKill/sdl-mcp
 
-⭐ 505 · TypeScript · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/GlitterKill/sdl-mcp) · 个人维护
+⭐ 507 · TypeScript · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/GlitterKill/sdl-mcp) · 个人维护
 
 **面向编码 Agent 的代码上下文预算层（MCP 服务器）**
 
@@ -46,12 +46,12 @@ SDL-MCP 将仓库索引为符号图，通过 MCP（stdio/HTTP）向编码 Agent 
 ```mermaid
 xychart-beta
     title "GlitterKill/sdl-mcp 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 500 --> 506
-    line [501, 502, 503, 504, 505, 505]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 500 --> 508
+    line [501, 502, 503, 504, 505, 507]
 ```
 
-2026-11-16 501 → 2026-12-15 505（+4）
+2026-11-17 501 → 2026-12-16 507（+6）
 
 
 ---

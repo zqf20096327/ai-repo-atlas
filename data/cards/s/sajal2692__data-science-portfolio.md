@@ -1,6 +1,6 @@
 # sajal2692/data-science-portfolio
 
-⭐ 1,508 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/sajal2692/data-science-portfolio) · [官网](https://sajalsharma.com) · 个人维护
+⭐ 1,513 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/sajal2692/data-science-portfolio) · [官网](https://sajalsharma.com) · 个人维护
 
 **个人数据科学项目作品集：Jupyter 笔记本与 R 分析集合**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sajal2692/data-science-portfolio 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 1495 --> 1509
-    line [1498, 1497, 1498, 1496, 1498, 1499, 1500, 1501, 1500, 1508]
+    title "sajal2692/data-science-portfolio 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1495 --> 1514
+    line [1498, 1497, 1498, 1496, 1498, 1499, 1500, 1501, 1500, 1508, 1513]
 ```
 
-2026-11-16 1,498 → 2026-12-15 1,508（+10）
+2026-11-17 1,498 → 2026-12-16 1,513（+15）
 
 
 ---

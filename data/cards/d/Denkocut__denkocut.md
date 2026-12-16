@@ -1,6 +1,6 @@
 # Denkocut/denkocut
 
-⭐ 9 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 个人维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 个人维护
 
 **口播视频创作者的 AI 剪辑工具：agent 经 CLI/MCP 自动剪出成片**
 
@@ -45,13 +45,13 @@ DenkoCut 将口播素材文件夹转为带字幕的成品视频：先分析镜�
 
 ```mermaid
 xychart-beta
-    title "Denkocut/denkocut 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 10
-    line [3, 8, 9]
+    title "Denkocut/denkocut 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 14
+    line [3, 8, 9, 13]
 ```
 
-2026-12-12 3 → 2026-12-15 9（+6）
+2026-12-12 3 → 2026-12-16 13（+10）
 
 
 ---

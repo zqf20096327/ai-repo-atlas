@@ -1,6 +1,6 @@
 # MisterBooo/llm-interview-questions
 
-⭐ 83 · CC-BY-SA-4.0 · 推送 2026-07-19 · [GitHub](https://github.com/MisterBooo/llm-interview-questions) · [官网](https://www.wushixiongai.com/questions) · 个人维护 · 中文 README
+⭐ 84 · CC-BY-SA-4.0 · 推送 2026-07-19 · [GitHub](https://github.com/MisterBooo/llm-interview-questions) · [官网](https://www.wushixiongai.com/questions) · 个人维护 · 中文 README
 
 **大模型面试题图解知识库：100 道题配 SVG 概念图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MisterBooo/llm-interview-questions 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-27", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 79 --> 84
-    line [80, 81, 82, 83, 83]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-27", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 79 --> 85
+    line [80, 81, 82, 83, 84]
 ```
 
-2026-11-16 80 → 2026-12-15 83（+3）
+2026-11-17 80 → 2026-12-16 84（+4）
 
 
 ---

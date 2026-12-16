@@ -1,6 +1,6 @@
 # guoqingbao/xinfer
 
-⭐ 363 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
+⭐ 364 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
 
 **纯 Rust 的本地 LLM 推理运行时：无需 Python/PyTorch**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guoqingbao/xinfer 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 353 --> 364
-    line [354, 356, 357, 359, 360, 362, 363, 363]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 353 --> 365
+    line [354, 356, 357, 359, 360, 362, 363, 364]
 ```
 
-2026-11-16 354 → 2026-12-15 363（+9）
+2026-11-17 354 → 2026-12-16 364（+10）
 
 
 ---

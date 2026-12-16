@@ -1,6 +1,6 @@
 # cafe3310/decision-cli
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/cafe3310/decision-cli) · 个人维护 · 中文 README
+⭐ 15 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/cafe3310/decision-cli) · 个人维护 · 中文 README
 
 **macOS 上本地部署 LLM 做分类判定任务的 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cafe3310/decision-cli 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 6 --> 15
-    line [7, 8, 9, 10, 13, 14]
+    title "cafe3310/decision-cli 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 16
+    line [7, 8, 9, 10, 13, 14, 15]
 ```
 
-2026-11-16 7 → 2026-12-15 14（+7）
+2026-11-17 7 → 2026-12-16 15（+8）
 
 
 ---

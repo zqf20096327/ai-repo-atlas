@@ -1,10 +1,10 @@
 # mlflow/mlflow
 
-⭐ 29,218 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlflow/mlflow) · [官网](https://mlflow.org) · 组织维护
+⭐ 29,236 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mlflow/mlflow) · [官网](https://mlflow.org) · 组织维护
 
-**面向 AI 工程团队的开源平台：追踪、评测、监控 Agent 与 LLM 应用**
+**面向 AI 工程团队的开源实验追踪与 LLM 可观测平台**
 
-MLflow 定位为面向 agents、LLMs 与 ML 模型的开源 AI 工程平台，提供四大核心模块：基于 OpenTelemetry 的可观测性追踪、含 50+ 内置指标与 LLM judge 的系统评测、带版本与血缘追踪的 Prompt 管理与自动优化、以及 OpenAI 兼容接口的 AI Gateway（路由、限流、降级、成本控制）。同时覆盖传统 ML 生命周期的实验追踪、模型注册与部署。支持自托管，可运行于 Docker/Kubernetes/云平台，支持 Python、TypeScript、Java 等语言。
+MLflow 提供覆盖 ML 全生命周期的平台能力：实验追踪、模型评估、模型注册与部署管理，面向 agents/LLM 应用提供基于 OpenTelemetry 的 tracing、50+ 内置指标与 LLM judge 的系统化评估、prompt 版本管理与优化，以及 OpenAI 兼容接口的 AI Gateway（路由、限流、回退、凭据管理）。支持 Python/TypeScript/Java 等语言，对 60+ 框架提供一行代码自动 tracing。可自托管于本地、Docker/Kubernetes 或云平台，也以托管服务形式存在于 Databricks 等环境。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ MLflow 定位为面向 agents、LLMs 与 ML 模型的开源 AI 工程平台，�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,40 +26,40 @@ MLflow 定位为面向 agents、LLMs 与 ML 模型的开源 AI 工程平台，�
 
 ## 能力要点
 
-- 基于 OpenTelemetry 的 LLM/Agent 全链路追踪，原生集成 MCP
-- 50+ 内置评测指标与 LLM judge，支持自定义
-- Prompt 版本管理与自动优化
-- OpenAI 兼容的 AI Gateway：路由、限流、fallback、A/B 流量切分
+- 基于 OpenTelemetry 的 LLM/agent tracing，支持任意 provider 与 agent 框架
+- 50+ 内置评估指标与 LLM judge，支持自定义指标
+- AI Gateway：OpenAI 兼容统一网关，含限流、回退、guardrails 与 A/B 流量切分
+- 60+ 框架一行代码自动 tracing，实验追踪/模型注册/部署全生命周期管理
 
 ## 适用场景
 
-- 为生产环境的 LLM 应用接入追踪与质量监控
-- 对 Agent 应用做系统化评测并追踪指标回归
-- 统一 API 网关管理多家模型提供商的调用与成本
-- 管理机器学习实验与模型注册发布流程
+- 为 LLM 应用和 agent 记录生产环境 trace，监控质量、成本与安全
+- 对 prompt 和模型做系统化评估并跟踪指标回归
+- 团队协作管理实验、模型版本与部署
+- 通过统一网关管理多个 LLM provider 的访问与成本
 
 ## 场景标签
 
-`提示工程` `LLM 可观测性` `模型评测` `MLOps` · 领域:Agent 开发
+`LLM 可观测性` `模型评测` `MLOps` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams 
-> L14: MLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, evaluat
-> L104:  AI Gateway
+> L74: MLflow provides everything you need to build, debug, evaluate, and deploy production-quality LLM applications and A
+> L107:  Unified API gateway for all LLM providers. Route requests, manage rate limits, handle fallbacks, and control cost
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mlflow/mlflow 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 28802 --> 29255
-    line [28839, 28861, 28873, 28901, 28914, 28925, 28931, 28946, 28968, 28984, 28999, 29006, 29020, 29039, 29054, 29067, 29091, 29097, 29108, 29135, 29163, 29185, 29197, 29208, 29218]
+    title "mlflow/mlflow 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 28800 --> 29275
+    line [28839, 28861, 28873, 28901, 28914, 28925, 28931, 28946, 28968, 28984, 28999, 29006, 29020, 29039, 29054, 29067, 29091, 29097, 29108, 29135, 29163, 29185, 29197, 29208, 29218, 29236]
 ```
 
-2026-11-16 28,839 → 2026-12-15 29,218（+379）
+2026-11-17 28,839 → 2026-12-16 29,236（+397）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `173bcf792b25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3010ef089884` · [字段定义](../../DATASET.md)*

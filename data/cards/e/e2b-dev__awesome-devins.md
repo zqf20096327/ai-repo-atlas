@@ -1,6 +1,6 @@
 # e2b-dev/awesome-devins
 
-⭐ 260 · 推送 2026-08-21 · [GitHub](https://github.com/e2b-dev/awesome-devins) · 组织维护
+⭐ 261 · 推送 2026-08-21 · [GitHub](https://github.com/e2b-dev/awesome-devins) · 组织维护
 
 **受 Devin 启发的 AI 编程 Agent 策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "e2b-dev/awesome-devins 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 259 --> 261
-    line [260, 260]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 259 --> 262
+    line [260, 261]
 ```
 
-2026-11-16 260 → 2026-12-15 260（+0）
+2026-11-17 260 → 2026-12-16 261（+1）
 
 
 ---

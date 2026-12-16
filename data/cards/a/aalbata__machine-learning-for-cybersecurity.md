@@ -1,6 +1,6 @@
 # aalbata/machine-learning-for-cybersecurity
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-10-16 · [GitHub](https://github.com/aalbata/machine-learning-for-cybersecurity) · [官网](https://aalbata.github.io/machine-learning-for-cybersecurity/) · 组织维护
+⭐ 27 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/aalbata/machine-learning-for-cybersecurity) · [官网](https://aalbata.github.io/machine-learning-for-cybersecurity/) · 组织维护
 
 **免费机器学习与网络安全课程：11 单元含实验、习题与测验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aalbata/machine-learning-for-cybersecurity 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 22 --> 28
     line [23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-16 23 → 2026-12-15 27（+4）
+2026-11-17 23 → 2026-12-16 27（+4）
 
 
 ---

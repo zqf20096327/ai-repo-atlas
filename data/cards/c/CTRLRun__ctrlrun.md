@@ -1,6 +1,6 @@
 # CTRLRun/ctrlrun
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/CTRLRun/ctrlrun) · [官网](https://ctrlrun.dev/docs) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/CTRLRun/ctrlrun) · [官网](https://ctrlrun.dev/docs) · 组织维护
 
 **AI 代理动作的执行安全层：行动前按规则校验、审批、留痕**
 
@@ -47,12 +47,12 @@ Python 库，嵌入在代理决定与实际调用之间：读取即将发出的�
 ```mermaid
 xychart-beta
     title "CTRLRun/ctrlrun 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    line [28, 27, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 27（-1）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

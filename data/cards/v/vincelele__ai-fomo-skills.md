@@ -1,6 +1,6 @@
 # vincelele/ai-fomo-skills
 
-⭐ 245 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/vincelele/ai-fomo-skills) · 个人维护 · 中文 README
+⭐ 223 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/vincelele/ai-fomo-skills) · 个人维护 · 中文 README
 
 **给 AI 从业者的个人信息筛选 Agent Skill 套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincelele/ai-fomo-skills 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 244 --> 247
-    line [246, 245, 245]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 221 --> 248
+    line [246, 245, 223]
 ```
 
-2026-11-16 246 → 2026-12-15 245（-1）
+2026-11-17 246 → 2026-12-16 223（-23）
 
 
 ---

@@ -1,6 +1,6 @@
 # victoralcazardev/rx7900xtx-local-llm
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护
 
 **单卡 RX 7900 XTX 跑本地 LLM 的配置、启动器与基准文档集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "victoralcazardev/rx7900xtx-local-llm 星数(近 9 点)"
-    x-axis ["2026-10-22", "2026-10-25", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-15"]
+    title "victoralcazardev/rx7900xtx-local-llm 星数(近 10 点)"
+    x-axis ["2026-10-22", "2026-10-25", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 16
-    line [3, 4, 5, 4, 6, 11, 12, 14, 15]
+    line [3, 4, 5, 4, 6, 11, 12, 14, 15, 14]
 ```
 
-2026-10-22 3 → 2026-12-15 15（+12）
+2026-10-22 3 → 2026-12-16 14（+11）
 
 
 ---

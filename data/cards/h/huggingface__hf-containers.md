@@ -1,6 +1,6 @@
 # huggingface/hf-containers
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
+⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
 
 **HF 容器镜像仓库 CLI 扩展：构建、推送、拉取、运行镜像**
 
@@ -44,13 +44,13 @@ Hugging Face 官方 `hf` CLI 的扩展，面向 cr.hf.co 镜像仓库提供 buil
 
 ```mermaid
 xychart-beta
-    title "huggingface/hf-containers 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    title "huggingface/hf-containers 星数(近 8 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 12 --> 24
-    line [13, 15, 18, 20, 21, 22, 23]
+    line [13, 15, 18, 20, 21, 22, 23, 23]
 ```
 
-2026-12-05 13 → 2026-12-15 23（+10）
+2026-12-05 13 → 2026-12-16 23（+10）
 
 
 ---

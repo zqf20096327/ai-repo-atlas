@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "onfire7777/universal-ai-skills-library 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "onfire7777/universal-ai-skills-library 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 15 --> 18
-    line [17, 16]
+    line [17, 16, 16]
 ```
 
-2026-11-16 17 → 2026-12-15 16（-1）
+2026-11-17 17 → 2026-12-16 16（-1）
 
 
 ---

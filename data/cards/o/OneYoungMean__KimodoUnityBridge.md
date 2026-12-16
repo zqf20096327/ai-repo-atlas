@@ -1,6 +1,6 @@
 # OneYoungMean/KimodoUnityBridge
 
-⭐ 118 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge) · 个人维护 · 中文 README
+⭐ 118 · C# · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge) · 个人维护 · 中文 README
 
 **为 Unity 项目添加本地 AI 生成角色动画的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OneYoungMean/KimodoUnityBridge 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-16"]
     y-axis "stars" 114 --> 119
     line [115, 116, 118, 118]
 ```
 
-2026-11-16 115 → 2026-12-15 118（+3）
+2026-11-17 115 → 2026-12-16 118（+3）
 
 
 ---

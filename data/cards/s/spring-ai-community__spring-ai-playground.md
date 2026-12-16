@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "spring-ai-community/spring-ai-playground 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 144 --> 150
-    line [145, 146, 147, 149, 149]
+    title "spring-ai-community/spring-ai-playground 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 145 --> 150
+    line [146, 147, 149, 149]
 ```
 
-2026-11-07 145 → 2026-12-15 149（+4）
+2026-11-08 146 → 2026-12-16 149（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # anthony-maio/mnemos
 
-⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
 
 **给编程 agent 的本地分层记忆层（MCP）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthony-maio/mnemos 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-04", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 30, 31, 32]
+    title "anthony-maio/mnemos 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 32, 33]
 ```
 
-2026-11-16 28 → 2026-12-15 32（+4）
+2026-11-17 28 → 2026-12-16 33（+5）
 
 
 ---

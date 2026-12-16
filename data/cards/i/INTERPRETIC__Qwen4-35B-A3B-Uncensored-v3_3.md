@@ -1,6 +1,6 @@
 # INTERPRETIC/Qwen4-35B-A3B-Uncensored-v3_3
 
-⭐ 3 · 推送 2026-12-06 · [GitHub](https://github.com/INTERPRETIC/Qwen4-35B-A3B-Uncensored-v3_3) · [官网](https://huggingface.co/collections/InterpreticAI/qwen4-35b-a3b-uncensored-v3-3) · 组织维护
+⭐ 4 · 推送 2026-12-15 · [GitHub](https://github.com/INTERPRETIC/Qwen4-35B-A3B-Uncensored-v3_3) · [官网](https://huggingface.co/collections/InterpreticAI/qwen4-35b-a3b-uncensored-v3-3) · 组织维护
 
 **移除政治审查的 Qwen4-35B-A3B 开放权重模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "INTERPRETIC/Qwen4-35B-A3B-Uncensored-v3_3 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 4（+1）
 
 
 ---

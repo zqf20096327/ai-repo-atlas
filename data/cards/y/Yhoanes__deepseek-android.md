@@ -1,6 +1,6 @@
 # Yhoanes/deepseek-android
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Yhoanes/deepseek-android) · [官网](https://yhoanes.github.io/deepseek-android/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Yhoanes/deepseek-android) · [官网](https://yhoanes.github.io/deepseek-android/) · 个人维护
 
 **在 Android 手机本地运行 DeepSeek 自主编程 IDE 的原生 ARM64 APK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yhoanes/deepseek-android 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 6, 5, 7, 8, 10, 10]
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 6, 5, 7, 8, 10, 11]
 ```
 
-2026-11-26 4 → 2026-12-15 10（+6）
+2026-11-26 4 → 2026-12-16 11（+7）
 
 
 ---

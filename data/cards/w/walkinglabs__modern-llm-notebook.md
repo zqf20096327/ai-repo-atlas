@@ -1,6 +1,6 @@
 # walkinglabs/modern-llm-notebook
 
-⭐ 313 · Jupyter Notebook · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/walkinglabs/modern-llm-notebook) · [官网](https://walkinglabs.github.io/modern-llm-notebook/) · 组织维护 · 中文 README
+⭐ 314 · Jupyter Notebook · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/walkinglabs/modern-llm-notebook) · [官网](https://walkinglabs.github.io/modern-llm-notebook/) · 组织维护 · 中文 README
 
 **从零实现现代 LLM 的实践教程：PyTorch 可运行笔记本与训练实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "walkinglabs/modern-llm-notebook 星数(近 16 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 285 --> 315
-    line [288, 287, 288, 289, 290, 291, 292, 298, 304, 307, 309, 310, 311, 312, 313, 313]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 285 --> 316
+    line [288, 287, 288, 289, 290, 291, 292, 298, 304, 307, 309, 310, 311, 312, 313, 314]
 ```
 
-2026-11-16 288 → 2026-12-15 313（+25）
+2026-11-17 288 → 2026-12-16 314（+26）
 
 
 ---

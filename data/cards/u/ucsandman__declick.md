@@ -1,6 +1,6 @@
 # ucsandman/declick
 
-⭐ 26 · JavaScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/ucsandman/declick) · [官网](https://declick.dev) · 个人维护
+⭐ 27 · JavaScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/ucsandman/declick) · [官网](https://declick.dev) · 个人维护
 
 **将 API/MCP/数据库/网页编译成 agent 可运行 CLI 的编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ucsandman/declick 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-16"]
     y-axis "stars" 24 --> 28
-    line [25, 26, 27, 26, 26]
+    line [25, 26, 27, 26, 27]
 ```
 
-2026-11-16 25 → 2026-12-15 26（+1）
+2026-11-17 25 → 2026-12-16 27（+2）
 
 
 ---

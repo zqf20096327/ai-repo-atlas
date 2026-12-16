@@ -1,6 +1,6 @@
 # cyberspacesec/har-skills
 
-⭐ 43 · Go · MIT · 推送 2026-07-20 · [GitHub](https://github.com/cyberspacesec/har-skills) · 组织维护 · 中文 README
+⭐ 44 · Go · MIT · 推送 2026-07-20 · [GitHub](https://github.com/cyberspacesec/har-skills) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 HAR 文件分析工具集，含 CLI 与 Go SDK**
 
@@ -47,12 +47,12 @@ AI 优先设计的 HAR（HTTP Archive）分析工具：以 CLAUDE.md 技能文�
 ```mermaid
 xychart-beta
     title "cyberspacesec/har-skills 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-16 41 → 2026-12-15 43（+2）
+2026-11-17 41 → 2026-12-16 44（+3）
 
 
 ---

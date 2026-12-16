@@ -1,6 +1,6 @@
 # artyom-beilis/dlprimitives
 
-⭐ 214 · C++ · MIT · 推送 2026-11-03 · [GitHub](https://github.com/artyom-beilis/dlprimitives) · [官网](http://blog.dlprimitives.org/) · 个人维护
+⭐ 215 · C++ · MIT · 推送 2026-11-03 · [GitHub](https://github.com/artyom-beilis/dlprimitives) · [官网](http://blog.dlprimitives.org/) · 个人维护
 
 **面向 OpenCL 的跨平台深度学习算子库与迷你框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "artyom-beilis/dlprimitives 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 212 --> 215
-    line [213, 214, 214]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 212 --> 216
+    line [213, 214, 215]
 ```
 
-2026-11-16 213 → 2026-12-15 214（+1）
+2026-11-17 213 → 2026-12-16 215（+2）
 
 
 ---

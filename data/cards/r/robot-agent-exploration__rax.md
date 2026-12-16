@@ -1,6 +1,6 @@
 # robot-agent-exploration/rax
 
-⭐ 444 · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/robot-agent-exploration/rax) · [官网](https://robot-agent-exploration.com/) · 组织维护
+⭐ 452 · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/robot-agent-exploration/rax) · [官网](https://robot-agent-exploration.com/) · 组织维护
 
 **让编程 agent 驱动机器人并通过在线探索自我改进的开源框架**
 
@@ -46,13 +46,13 @@ RAX 是一个面向机器人 agent 的开源 harness：以冻结的通用编程 
 
 ```mermaid
 xychart-beta
-    title "robot-agent-exploration/rax 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 442 --> 445
-    line [443, 444]
+    title "robot-agent-exploration/rax 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 442 --> 453
+    line [443, 444, 452]
 ```
 
-2026-12-14 443 → 2026-12-15 444（+1）
+2026-12-14 443 → 2026-12-16 452（+9）
 
 
 ---

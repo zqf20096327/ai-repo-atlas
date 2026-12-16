@@ -1,6 +1,6 @@
 # volga-project/volga
 
-⭐ 164 · Rust · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/volga-project/volga) · [官网](https://volgaai.substack.com) · 组织维护
+⭐ 165 · Rust · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/volga-project/volga) · [官网](https://volgaai.substack.com) · 组织维护
 
 **统一实时数据引擎：一份 SQL 支持流式、批处理与请求服务三种模式**
 
@@ -46,12 +46,12 @@ Rust 编写的 split-path 数据流引擎，基于 Apache Arrow 与 DataFusion�
 ```mermaid
 xychart-beta
     title "volga-project/volga 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 162 --> 165
-    line [163, 164, 164]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-16"]
+    y-axis "stars" 162 --> 166
+    line [163, 164, 165]
 ```
 
-2026-11-16 163 → 2026-12-15 164（+1）
+2026-11-17 163 → 2026-12-16 165（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lukachi/openGPUI
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/lukachi/openGPUI) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/lukachi/openGPUI) · 个人维护
 
 **给终端编码 Agent 渲染原生 UI 面板的 Herdr mod**
 
@@ -46,12 +46,12 @@ openGPUI 是 Herdr 终端里的一个原生 UI 渲染 mod：Agent 写一段 Open
 ```mermaid
 xychart-beta
     title "lukachi/openGPUI 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-21", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-21 3 → 2026-12-15 3（+0）
+2026-11-21 3 → 2026-12-16 4（+1）
 
 
 ---

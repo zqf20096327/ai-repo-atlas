@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-07", "2026-12-14", "2026-12-15"]
+    title "MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 348 --> 358
-    line [357, 349, 350, 352, 353]
+    line [357, 349, 350, 352, 353, 353]
 ```
 
-2026-11-16 357 → 2026-12-15 353（-4）
+2026-11-17 357 → 2026-12-16 353（-4）
 
 
 ---

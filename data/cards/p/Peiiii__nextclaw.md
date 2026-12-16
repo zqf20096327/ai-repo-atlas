@@ -1,6 +1,6 @@
 # Peiiii/nextclaw
 
-⭐ 267 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Peiiii/nextclaw) · [官网](https://nextclaw.io) · 个人维护 · 中文 README
+⭐ 268 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Peiiii/nextclaw) · [官网](https://nextclaw.io) · 个人维护 · 中文 README
 
 **面向个人的长期 AI 伙伴：本地优先的桌面 Agent 工作台**
 
@@ -46,12 +46,12 @@ NextClaw 是开源、本地优先的个人 AI 助手应用：用户以目标发�
 ```mermaid
 xychart-beta
     title "Peiiii/nextclaw 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 262 --> 268
-    line [263, 264, 266, 267, 267]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 262 --> 269
+    line [263, 264, 266, 267, 268]
 ```
 
-2026-11-16 263 → 2026-12-15 267（+4）
+2026-11-17 263 → 2026-12-16 268（+5）
 
 
 ---

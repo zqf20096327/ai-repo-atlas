@@ -1,6 +1,6 @@
 # masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide
 
-⭐ 16 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 41 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **嵌入式开发者用 CoreGold 虚拟卡管理海外 SaaS 与元件采购的指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 17
-    line [7, 16, 16]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 4 --> 44
+    line [7, 16, 41]
 ```
 
-2026-12-13 7 → 2026-12-15 16（+9）
+2026-12-13 7 → 2026-12-16 41（+34）
 
 
 ---

@@ -1,6 +1,6 @@
 # noahnan-max/chanlun-trading-system
 
-⭐ 88 · Python · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/noahnan-max/chanlun-trading-system) · 个人维护 · 中文 README
+⭐ 90 · Python · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/noahnan-max/chanlun-trading-system) · 个人维护 · 中文 README
 
 **缠论技术分析的 AI Agent Skill：规则化分析流程与自检门**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noahnan-max/chanlun-trading-system 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 80 --> 89
-    line [81, 82, 84, 86, 87, 86, 87, 88]
+    title "noahnan-max/chanlun-trading-system 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 80 --> 91
+    line [81, 82, 84, 86, 87, 86, 87, 88, 90]
 ```
 
-2026-11-16 81 → 2026-12-15 88（+7）
+2026-11-17 81 → 2026-12-16 90（+9）
 
 
 ---

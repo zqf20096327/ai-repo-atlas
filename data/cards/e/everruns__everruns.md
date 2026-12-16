@@ -1,6 +1,6 @@
 # everruns/everruns
 
-⭐ 75 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/everruns/everruns) · [官网](https://everruns.com/) · 个人维护
+⭐ 76 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/everruns/everruns) · [官网](https://everruns.com/) · 个人维护
 
 **Rust AI agent 框架与持久化运行时，可自托管运行**
 
@@ -47,12 +47,12 @@ Everruns 提供 Rust 的 agent 框架与持久化运行时：定义 agent、挂�
 ```mermaid
 xychart-beta
     title "everruns/everruns 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 67 --> 76
-    line [68, 70, 71, 72, 73, 74, 75, 75]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 67 --> 77
+    line [68, 70, 71, 72, 73, 74, 75, 76]
 ```
 
-2026-11-16 68 → 2026-12-15 75（+7）
+2026-11-17 68 → 2026-12-16 76（+8）
 
 
 ---

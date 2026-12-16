@@ -46,12 +46,12 @@ Rayu CLI 是一个以 TypeScript + Bun + Ink 构建的终端 AI 编码 Agent，�
 ```mermaid
 xychart-beta
     title "Choeng-Rayu/rayu-cli 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-16 46 → 2026-12-15 47（+1）
+2026-11-17 46 → 2026-12-16 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sia-Archer/read-together
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Sia-Archer/read-together) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Sia-Archer/read-together) · 个人维护 · 中文 README
 
 **人和 AI 共读电子书的共享书房：同书库多入口与页边批注**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sia-Archer/read-together 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

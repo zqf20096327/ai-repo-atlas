@@ -1,6 +1,6 @@
 # lufox-digital/german-technical-writing-skill
 
-⭐ 10 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/lufox-digital/german-technical-writing-skill) · 组织维护
+⭐ 10 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/lufox-digital/german-technical-writing-skill) · 组织维护
 
 **面向德语技术写作者的 Agent Skill：规范德语技术语域**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/german-technical-writing-skill 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-15 10（+0）
+2026-12-14 10 → 2026-12-16 10（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # kubernetes-sigs/agent-sandbox
 
-⭐ 4,911 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kubernetes-sigs/agent-sandbox) · [官网](https://agent-sandbox.sigs.k8s.io) · 组织维护
+⭐ 4,919 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kubernetes-sigs/agent-sandbox) · [官网](https://agent-sandbox.sigs.k8s.io) · 组织维护
 
-**Kubernetes 上的沙箱编排器：为 AI agent 运行时提供隔离有状态工作负载**
+**给开发者提供管理 AI agent 隔离运行环境的 Kubernetes 沙箱编排器**
 
-由 Kubernetes SIG Apps 下的社区开发的 Sandbox CRD 与控制器，为需要长期运行、有状态、单实例且身份稳定的容器工作负载提供声明式标准化 API，覆盖创建、定时删除、暂停与恢复的生命周期管理。扩展模块提供 SandboxTemplate、SandboxClaim 与 SandboxWarmPool（预热池以缩短启动时间）。容器隔离委托给 gVisor/Kata 等 Sandbox Runtimes（经 RuntimeClass 配置）。要求 Kubernetes 1.25+（推荐 1.29+），通过 kubectl apply 清单或 Helm 安装，并附 Go 与 Python SDK 及可选的 HTTP 反向代理 Sandbox Router。
+Kubernetes SIG Apps 旗下的控制器项目，提供 Sandbox CRD 与控制器，声明式管理有稳定身份、持久存储、单实例的长运行 Pod，弥补 Deployment/StatefulSet 对此类负载的不足。扩展模块提供 SandboxTemplate、SandboxClaim、SandboxWarmPool（预热池以降低分配延迟）。低层容器隔离委托给 gVisor/Kata Containers 等运行时，自身为沙箱编排层。提供 kubectl manifest、Go/Python SDK 与可选 Sandbox Router 反向代理。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Sandbox CRD 提供稳定身份、持久存储与生命周期管理（创建/暂停/恢复/定时删除）
-- SandboxWarmPool 预热池快速分配沙箱，降低启动等待
-- 容器隔离委托给 gVisor、Kata Containers 等 RuntimeClass 运行时
-- 提供 Go SDK、Python SDK（pip install k8s-agent-sandbox）与可选 Sandbox Router 反向代理
+- Sandbox CRD：稳定身份、持久存储、生命周期管理（创建/定时删除/暂停/恢复）
+- 扩展模块：模板、按需申领与预热池快速分配
+- 低层隔离委托 gVisor/Kata Containers 等运行时（经 RuntimeClass）
+- 提供 Go SDK、Python SDK（pip 包）与可选 HTTP 反向代理 Sandbox Router
 
 ## 适用场景
 
-- 为 LLM 生成的不可信代码执行提供隔离运行环境
-- 为强化学习训练与评测循环（如 SWE-bench、Ray/RLlib）提供高吞吐隔离沙箱
-- 为开发者提供隔离、持久、可网络访问的云开发环境
-- 托管需要稳定身份的单实例有状态服务（如构建代理、小型数据库）
+- 为执行不可信 LLM 生成代码提供隔离运行环境
+- 强化学习训练与评测循环的高吞吐隔离沙箱（如 SWE-bench、Ray/RLlib）
+- 开发者隔离、持久、可网络访问的云开发环境
+- 托管需要稳定身份的单实例服务（build agent、小型数据库）
 
 ## 场景标签
 
- · 领域:云原生基础设施/AI Agent 运行时编排
+ · 领域:云原生基础设施/AI agent 运行时
 
 ## 证据(README 行号)
 
+> L10: **agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI age
 > L12: This project is developing a `Sandbox` Custom Resource Definition (CRD) and controller for Kubernetes, under the um
-> L178: * **AI Agent Runtimes:** Isolated environments for executing untrusted, LLM-generated code.
-> L15: > **Scope:** Agent Sandbox is a *sandbox orchestrator*. It delegates low-level container isolation to secure "Sandb
+> L180: * **AI Agent Runtimes:** Isolated environments for executing untrusted, LLM-generated code.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kubernetes-sigs/agent-sandbox 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4599 --> 4939
-    line [4627, 4637, 4646, 4659, 4670, 4675, 4683, 4696, 4730, 4741, 4748, 4755, 4764, 4779, 4797, 4813, 4823, 4833, 4842, 4856, 4872, 4890, 4896, 4907, 4911]
+    title "kubernetes-sigs/agent-sandbox 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4598 --> 4948
+    line [4627, 4637, 4646, 4659, 4670, 4675, 4683, 4696, 4730, 4741, 4748, 4755, 4764, 4779, 4797, 4813, 4823, 4833, 4842, 4856, 4872, 4890, 4896, 4907, 4911, 4919]
 ```
 
-2026-11-16 4,627 → 2026-12-15 4,911（+284）
+2026-11-17 4,627 → 2026-12-16 4,919（+292）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `a90650945e0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `83660d2f9498` · [字段定义](../../DATASET.md)*

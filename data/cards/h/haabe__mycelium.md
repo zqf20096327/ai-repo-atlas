@@ -1,6 +1,6 @@
 # haabe/mycelium
 
-⭐ 56 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/haabe/mycelium) · [官网](https://github.com/haabe/mycelium/blob/main/docs/get-started.md) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/haabe/mycelium) · [官网](https://github.com/haabe/mycelium/blob/main/docs/get-started.md) · 个人维护
 
 **给 AI 编码代理加发现流程门禁的 Claude Code 插件**
 
@@ -45,12 +45,12 @@ Claude Code 插件，在编码代理写第一行源码前强制回答四个发�
 ```mermaid
 xychart-beta
     title "haabe/mycelium 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 53 --> 58
+    line [54, 55, 56, 57]
 ```
 
-2026-11-16 54 → 2026-12-15 56（+2）
+2026-11-17 54 → 2026-12-16 57（+3）
 
 
 ---

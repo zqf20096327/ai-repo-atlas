@@ -1,6 +1,6 @@
 # jschm42/taleweaver
 
-⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
 
 **自托管的生成式 AI 角色扮演文字冒险引擎工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jschm42/taleweaver 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-12", "2026-12-16"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-16 29 → 2026-12-15 31（+2）
+2026-11-17 29 → 2026-12-16 31（+2）
 
 
 ---

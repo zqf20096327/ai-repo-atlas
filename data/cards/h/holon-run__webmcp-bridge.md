@@ -1,6 +1,6 @@
 # holon-run/webmcp-bridge
 
-⭐ 28 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/holon-run/webmcp-bridge) · [官网](https://webmcp-bridge.holon.run) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/holon-run/webmcp-bridge) · [官网](https://webmcp-bridge.holon.run) · 组织维护
 
 **把本地 MCP 客户端经 Playwright 接入浏览器 WebMCP 工具的桥接器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "holon-run/webmcp-bridge 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 29（+1）
 
 
 ---

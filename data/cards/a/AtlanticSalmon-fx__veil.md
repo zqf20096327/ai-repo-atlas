@@ -1,6 +1,6 @@
 # AtlanticSalmon-fx/veil
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/AtlanticSalmon-fx/veil) · [官网](https://veil-demo.akndink.workers.dev) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/AtlanticSalmon-fx/veil) · [官网](https://veil-demo.akndink.workers.dev) · 个人维护 · 中文 README
 
 **自托管端到端加密团队聊天，群里可 @AI 并确认外发内容**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AtlanticSalmon-fx/veil 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-14 4 → 2026-12-15 4（+0）
+2026-12-14 4 → 2026-12-16 5（+1）
 
 
 ---

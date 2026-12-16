@@ -1,16 +1,16 @@
 # pytorch/pytorch
 
-⭐ 105,979 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
+⭐ 106,001 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
 
-**给深度学习研究者/开发者的 GPU 张量计算与神经网络训练库**
+**为研究者与开发者提供 GPU 加速张量计算与动态神经网络**
 
-PyTorch 是一个 Python 包，提供两类核心能力：带 GPU 加速的张量计算（类 NumPy）和基于 tape 的自动微分动态神经网络系统。组件包括 torch 张量库、torch.autograd 自动微分、torch.nn 神经网络库、torch.multiprocessing 与 DataLoader 等。支持 NVIDIA CUDA、AMD ROCm、Intel GPU 等后端；通过 pip/conda 安装二进制包，也可按源码方式构建，源码构建需 C++20 编译器、Python 3.11+ 并可选装 CUDA/cuDNN 等依赖。面向深度学习研究者与开发者。
+PyTorch 是一个 Python 深度学习库，提供两大高层特性：带 GPU 加速的张量计算（类似 NumPy）与基于 tape 的自动微分动态神经网络。组件包括 torch 张量库、torch.autograd 反向自动微分、torch.nn 神经网络库、torch.multiprocessing 与 DataLoader 等。安装可通过官网提供的 conda/pip 二进制包，或从源码构建（需 Python 3.11+、C++20 编译器、约 10GB 磁盘空间，可选 CUDA/ROCm/Intel GPU 支持）。面向深度学习研究平台与需要 GPU 加速张量运算的场景。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,39 +26,40 @@ PyTorch 是一个 Python 包，提供两类核心能力：带 GPU 加速的张�
 
 ## 能力要点
 
-- 带 GPU 加速的张量计算库，组件含 torch/autograd/nn/utils
-- 基于 tape 的反向模式自动微分，支持动态计算图
-- 支持 CUDA、ROCm、Intel GPU 多后端与 CPU-only 构建
-- 提供 Python 与 C/C++ 扩展 API
+- 带 GPU 加速的张量计算库，可作 NumPy 的 GPU 替代使用
+- 基于反向模式自动微分的动态神经网络构建方式
+- 支持 CUDA、AMD ROCm、Intel GPU 多种后端编译
+- 与 NumPy/SciPy/Cython 等 Python 生态包深度集成
 
 ## 适用场景
 
-- 作为 GPU 版 NumPy 做科学计算
-- 搭建与训练深度神经网络模型
-- 用 Python/C++ 编写自定义神经网络层
+- 训练和部署深度学习模型
+- 需要 GPU 加速的张量与科学计算
+- 编写自定义神经网络层与扩展模块
+- 在 NVIDIA Jetson 平台上运行深度学习任务
 
 ## 场景标签
 
-`模型训练` `推理引擎` `微调` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: PyTorch is a Python package that provides two high-level features:
-> L23: |**torch.nn**|A neural networks library deeply integrated with autograd designed for maximum flexibility|
-> L109: ## Installation
+> L4: - Tensor computation (like NumPy) with strong GPU acceleration
+> L5: - Deep neural networks built on a tape-based autograd system
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pytorch/pytorch 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    title "pytorch/pytorch 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 105538 --> 106069
-    line [105582, 105803, 105667, 105711, 105757, 105774, 105828, 105699, 105754, 105785, 105768, 105706, 105747, 105814, 105899, 105933, 105980, 105990, 106024, 106025, 105985, 105988, 105929, 105950, 105979]
+    line [105582, 105803, 105667, 105711, 105757, 105774, 105828, 105699, 105754, 105785, 105768, 105706, 105747, 105814, 105899, 105933, 105980, 105990, 106024, 106025, 105985, 105988, 105929, 105950, 105979, 106001]
 ```
 
-2026-11-16 105,582 → 2026-12-15 105,979（+397）
+2026-11-17 105,582 → 2026-12-16 106,001（+419）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `ea2672c40112` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6b4db2c7ef90` · [字段定义](../../DATASET.md)*

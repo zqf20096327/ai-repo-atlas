@@ -46,12 +46,12 @@ Home Assistant 应用，通过 HA 的 MCP 服务器动态发现 VTherm 温控器
 ```mermaid
 xychart-beta
     title "jmcollin78/vtherm_assistant 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-16 6 → 2026-12-15 6（+0）
+2026-11-17 6 → 2026-12-16 6（+0）
 
 
 ---

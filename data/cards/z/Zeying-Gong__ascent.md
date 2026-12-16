@@ -1,6 +1,6 @@
 # Zeying-Gong/ascent
 
-⭐ 160 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/Zeying-Gong/ascent) · [官网](https://zeying-gong.github.io/projects/ascent/) · 组织维护
+⭐ 161 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/Zeying-Gong/ascent) · [官网](https://zeying-gong.github.io/projects/ascent/) · 组织维护
 
 **零样本多层目标导航框架：LLM 驱动的楼层感知粗到细探索**
 
@@ -45,12 +45,12 @@ ASCENT 是 RAL'26 论文的官方代码实现，做零样本物体目标导航�
 ```mermaid
 xychart-beta
     title "Zeying-Gong/ascent 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-16"]
     y-axis "stars" 157 --> 162
-    line [158, 160, 161, 160, 160]
+    line [158, 160, 161, 160, 161]
 ```
 
-2026-11-16 158 → 2026-12-15 160（+2）
+2026-11-17 158 → 2026-12-16 161（+3）
 
 
 ---

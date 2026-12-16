@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "odorizzioficial/tecladoia 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-14", "2026-12-15"]
+    title "odorizzioficial/tecladoia 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 7 --> 14
-    line [8, 11, 13]
+    line [8, 11, 13, 13]
 ```
 
-2026-10-18 8 → 2026-12-15 13（+5）
+2026-10-18 8 → 2026-12-16 13（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # TangSY/dailydawn
 
-⭐ 67 · Python · 推送 2026-12-13 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
+⭐ 67 · Python · 推送 2026-12-14 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
 
 **为独立开发者生成每日中英双语 AI 趋势日报的自动化流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TangSY/dailydawn 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 66 --> 69
     line [68, 67, 67]
 ```
 
-2026-11-16 68 → 2026-12-15 67（-1）
+2026-11-17 68 → 2026-12-16 67（-1）
 
 
 ---

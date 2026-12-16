@@ -1,6 +1,6 @@
 # GantisStorm/essentials-claude-code
 
-⭐ 89 · Unlicense · 推送 2026-02-15 · [GitHub](https://github.com/GantisStorm/essentials-claude-code) · 个人维护
+⭐ 88 · Unlicense · 推送 2026-02-15 · [GitHub](https://github.com/GantisStorm/essentials-claude-code) · 个人维护
 
 **Claude Code 插件：以循环/蜂群/团队三模式执行带退出准则的任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GantisStorm/essentials-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 88 --> 90
-    line [89, 89]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 87 --> 90
+    line [89, 88]
 ```
 
-2026-11-16 89 → 2026-12-15 89（+0）
+2026-11-17 89 → 2026-12-16 88（-1）
 
 
 ---

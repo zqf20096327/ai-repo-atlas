@@ -1,6 +1,6 @@
 # JJLibra/CC-Pan
 
-⭐ 158 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/JJLibra/CC-Pan) · [官网](https://salad-pan.github.io) · 组织维护
+⭐ 146 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/JJLibra/CC-Pan) · [官网](https://salad-pan.github.io) · 组织维护
 
 **基于通道压缩扩散的全色锐化模型，生成高分辨率多光谱影像**
 
@@ -46,12 +46,12 @@ TMM 2026 论文的官方实现：以 PAN 与低分辨率多光谱影像对为输
 ```mermaid
 xychart-beta
     title "JJLibra/CC-Pan 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 155 --> 159
-    line [156, 157, 158, 158]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 145 --> 159
+    line [156, 157, 158, 146]
 ```
 
-2026-11-16 156 → 2026-12-15 158（+2）
+2026-11-17 156 → 2026-12-16 146（-10）
 
 
 ---

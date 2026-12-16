@@ -1,6 +1,6 @@
 # NON-OS/nonos-local-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NON-OS/nonos-local-ai) · [官网](https://nonos.software) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NON-OS/nonos-local-ai) · [官网](https://nonos.software) · 组织维护
 
 **让 Mac 本地跑超大 MoE 模型的 llama.cpp 引擎补丁与私有 AI 工作台**
 
@@ -46,12 +46,12 @@ NØNOS LOCAL 是 macOS 上的本地 AI 套件：核心是对 llama.cpp 的引擎
 ```mermaid
 xychart-beta
     title "NON-OS/nonos-local-ai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

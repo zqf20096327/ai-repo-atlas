@@ -1,6 +1,6 @@
 # Abolfazlrwm/persianeval
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Abolfazlrwm/persianeval) · [官网](https://abolfazlrwm.github.io/persianeval/) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Abolfazlrwm/persianeval) · [官网](https://abolfazlrwm.github.io/persianeval/) · 个人维护
 
 **波斯语 LLM 开放基准：13 任务评测与每周排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Abolfazlrwm/persianeval 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-10 7 → 2026-12-15 7（+0）
+2026-12-10 7 → 2026-12-16 7（+0）
 
 
 ---

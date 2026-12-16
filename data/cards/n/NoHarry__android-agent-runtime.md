@@ -1,6 +1,6 @@
 # NoHarry/android-agent-runtime
 
-⭐ 17 · Kotlin · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NoHarry/android-agent-runtime) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NoHarry/android-agent-runtime) · 个人维护 · 中文 README
 
 **可嵌入 Android/JVM 的 agent 运行时：自带模型即用的完整代理循环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NoHarry/android-agent-runtime 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-16"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-16 14 → 2026-12-15 17（+3）
+2026-11-17 14 → 2026-12-16 17（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # HenBOMB/Polyfish
 
-⭐ 22 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
+⭐ 22 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
 
 **Polytopia 游戏的 Rust AI 引擎：AlphaZero 式自博弈训练与实时状态提取**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HenBOMB/Polyfish 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-16"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-16 18 → 2026-12-15 22（+4）
+2026-11-17 18 → 2026-12-16 22（+4）
 
 
 ---

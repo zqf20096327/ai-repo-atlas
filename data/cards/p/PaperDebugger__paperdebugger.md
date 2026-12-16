@@ -1,6 +1,6 @@
 # PaperDebugger/paperdebugger
 
-⭐ 1,560 · TypeScript · AGPL-3.0 · 推送 2026-07-03 · [GitHub](https://github.com/PaperDebugger/paperdebugger) · [官网](https://www.paperdebugger.com/) · 组织维护
+⭐ 1,561 · TypeScript · AGPL-3.0 · 推送 2026-07-03 · [GitHub](https://github.com/PaperDebugger/paperdebugger) · [官网](https://www.paperdebugger.com/) · 组织维护
 
 **给科研人员的 Overleaf 论文写作 AI 助手（Chrome 扩展）**
 
@@ -44,13 +44,13 @@ Chrome 浏览器扩展形态的学术论文写作助手：在 Overleaf 编辑器
 
 ```mermaid
 xychart-beta
-    title "PaperDebugger/paperdebugger 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 1553 --> 1561
-    line [1554, 1555, 1556, 1558, 1557, 1558, 1557, 1556, 1557, 1558, 1559, 1560]
+    title "PaperDebugger/paperdebugger 星数(近 13 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1553 --> 1562
+    line [1554, 1555, 1556, 1558, 1557, 1558, 1557, 1556, 1557, 1558, 1559, 1560, 1561]
 ```
 
-2026-11-16 1,554 → 2026-12-15 1,560（+6）
+2026-11-17 1,554 → 2026-12-16 1,561（+7）
 
 
 ---

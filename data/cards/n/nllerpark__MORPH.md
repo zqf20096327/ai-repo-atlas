@@ -1,6 +1,6 @@
 # nllerpark/MORPH
 
-⭐ 9 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/nllerpark/MORPH) · 个人维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/nllerpark/MORPH) · 个人维护
 
 **形式化数学双向编译器：Python/TeX/话语与 Lean 4 互译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nllerpark/MORPH 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 5 --> 10
-    line [6, 9, 9]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 5 --> 11
+    line [6, 9, 10]
 ```
 
-2026-12-10 6 → 2026-12-15 9（+3）
+2026-12-10 6 → 2026-12-16 10（+4）
 
 
 ---

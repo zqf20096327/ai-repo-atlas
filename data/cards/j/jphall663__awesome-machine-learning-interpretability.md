@@ -1,6 +1,6 @@
 # jphall663/awesome-machine-learning-interpretability
 
-⭐ 4,095 · CC0-1.0 · 推送 2026-06-03 · [GitHub](https://github.com/jphall663/awesome-machine-learning-interpretability) · 个人维护
+⭐ 4,097 · CC0-1.0 · 推送 2026-06-03 · [GitHub](https://github.com/jphall663/awesome-machine-learning-interpretability) · 个人维护
 
 **机器学习可解释性与负责任 AI 资源策展清单（已迁移）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "jphall663/awesome-machine-learning-interpretability 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 4085 --> 4096
-    line [4086, 4088, 4087, 4088, 4090, 4089, 4091, 4092, 4094, 4095]
+    title "jphall663/awesome-machine-learning-interpretability 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4085 --> 4098
+    line [4086, 4088, 4087, 4088, 4090, 4089, 4091, 4092, 4094, 4095, 4097]
 ```
 
-2026-11-16 4,086 → 2026-12-15 4,095（+9）
+2026-11-17 4,086 → 2026-12-16 4,097（+11）
 
 
 ---

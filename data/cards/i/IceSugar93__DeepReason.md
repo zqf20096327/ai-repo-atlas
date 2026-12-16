@@ -1,6 +1,6 @@
 # IceSugar93/DeepReason
 
-⭐ 99 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/IceSugar93/DeepReason) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/IceSugar93/DeepReason) · 个人维护 · 中文 README
 
 **给开发者的 3-Agent 自纠错 Agentic RAG 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IceSugar93/DeepReason 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 98 --> 100
-    line [99, 99]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 50 --> 103
+    line [99, 54]
 ```
 
-2026-11-16 99 → 2026-12-15 99（+0）
+2026-11-17 99 → 2026-12-16 54（-45）
 
 
 ---

@@ -1,6 +1,6 @@
 # xiayiyang831xyy/AITC-Studio
 
-⭐ 23 · Python · 推送 2026-08-27 · [GitHub](https://github.com/xiayiyang831xyy/AITC-Studio) · 个人维护 · 中文 README
+⭐ 24 · Python · 推送 2026-08-27 · [GitHub](https://github.com/xiayiyang831xyy/AITC-Studio) · 个人维护 · 中文 README
 
 **面向测试工程师的 AI 测试用例生成与管理平台**
 
@@ -47,12 +47,12 @@ AITC 将需求文档到测试用例的流程组织为一条工程链路：需求
 ```mermaid
 xychart-beta
     title "xiayiyang831xyy/AITC-Studio 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    line [24, 23, 24]
 ```
 
-2026-11-16 24 → 2026-12-15 23（-1）
+2026-11-17 24 → 2026-12-16 24（+0）
 
 
 ---

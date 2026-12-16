@@ -1,6 +1,6 @@
 # cdavid817/agent-interview
 
-⭐ 34 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/cdavid817/agent-interview) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/cdavid817/agent-interview) · 个人维护 · 中文 README
 
 **AI Agent/LLM 应用工程师中文面试题库：2,038 题带参考答案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cdavid817/agent-interview 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 29 --> 35
-    line [30, 32, 33, 34, 34]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 29 --> 36
+    line [30, 32, 33, 34, 35]
 ```
 
-2026-11-16 30 → 2026-12-15 34（+4）
+2026-11-17 30 → 2026-12-16 35（+5）
 
 
 ---

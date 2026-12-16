@@ -1,6 +1,6 @@
 # elementsinteractive/lgtm-ai
 
-⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/elementsinteractive/lgtm-ai) · [官网](https://www.elements.nl) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/elementsinteractive/lgtm-ai) · [官网](https://www.elements.nl) · 组织维护
 
 **用 LLM 生成代码审查与审查指南的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elementsinteractive/lgtm-ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 26（+0）
 
 
 ---

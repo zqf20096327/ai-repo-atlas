@@ -1,6 +1,6 @@
 # Moonbot-Tech/MoonDoc
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Moonbot-Tech/MoonDoc) · [官网](https://moonbot.pro) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Moonbot-Tech/MoonDoc) · [官网](https://moonbot.pro) · 组织维护
 
 **面向加密货币剥头皮交易者的 Moonbot 终端文档知识库**
 
@@ -46,12 +46,12 @@ Moonbot 加密剥头皮交易终端的官方文档仓库，内容分三部分：
 ```mermaid
 xychart-beta
     title "Moonbot-Tech/MoonDoc 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 3 --> 6
     line [5, 4, 4]
 ```
 
-2026-11-16 5 → 2026-12-15 4（-1）
+2026-11-17 5 → 2026-12-16 4（-1）
 
 
 ---

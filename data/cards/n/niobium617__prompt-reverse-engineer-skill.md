@@ -1,6 +1,6 @@
 # niobium617/prompt-reverse-engineer-skill
 
-⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/niobium617/prompt-reverse-engineer-skill) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/niobium617/prompt-reverse-engineer-skill) · 个人维护 · 中文 README
 
 **把作品逆向拆解为可复用 Prompt 的多模态 Agent 技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "niobium617/prompt-reverse-engineer-skill 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-15"]
+    title "niobium617/prompt-reverse-engineer-skill 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 11 --> 18
-    line [12, 13, 14, 15, 16, 17]
+    line [12, 13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-16 12 → 2026-12-15 17（+5）
+2026-11-17 12 → 2026-12-16 17（+5）
 
 
 ---

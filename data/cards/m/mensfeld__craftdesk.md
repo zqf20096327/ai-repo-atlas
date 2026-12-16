@@ -1,6 +1,6 @@
 # mensfeld/craftdesk
 
-⭐ 67 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/mensfeld/craftdesk) · [官网](http://craftdesk.ai/) · 个人维护
+⭐ 67 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/mensfeld/craftdesk) · [官网](http://craftdesk.ai/) · 个人维护
 
 **面向开发者的 Claude Code skills/agents 包管理器 CLI**
 
@@ -47,12 +47,12 @@ CraftDesk CLI 是一个针对 AI 能力资源的包管理工具，用 npm 安装
 ```mermaid
 xychart-beta
     title "mensfeld/craftdesk 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-16 66 → 2026-12-15 67（+1）
+2026-11-17 66 → 2026-12-16 67（+1）
 
 
 ---

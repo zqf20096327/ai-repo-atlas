@@ -1,6 +1,6 @@
 # woodti/noda
 
-⭐ 107 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
+⭐ 126 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
 
 **macOS 原生无限白板，AI 生成架构图与思维导图**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "woodti/noda 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 117
-    line [4, 16, 57, 87, 93, 107]
+    title "woodti/noda 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 138
+    line [4, 16, 57, 87, 93, 107, 126]
 ```
 
-2026-12-09 4 → 2026-12-15 107（+103）
+2026-12-09 4 → 2026-12-16 126（+122）
 
 
 ---

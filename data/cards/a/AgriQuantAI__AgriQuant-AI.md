@@ -1,6 +1,6 @@
 # AgriQuantAI/AgriQuant-AI
 
-⭐ 581 · Python · 推送 2026-05-26 · [GitHub](https://github.com/AgriQuantAI/AgriQuant-AI) · [官网](https://agriquant.ai) · 组织维护
+⭐ 580 · Python · 推送 2026-05-26 · [GitHub](https://github.com/AgriQuantAI/AgriQuant-AI) · [官网](https://agriquant.ai) · 组织维护
 
 **预测六大农产品期货价格波动的 AI 天气情报系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriQuantAI/AgriQuant-AI 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "AgriQuantAI/AgriQuant-AI 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 574 --> 615
-    line [612, 588, 580, 578, 577, 579, 580, 581]
+    line [612, 588, 580, 578, 577, 579, 580, 581, 580]
 ```
 
-2026-11-16 612 → 2026-12-15 581（-31）
+2026-11-17 612 → 2026-12-16 580（-32）
 
 
 ---

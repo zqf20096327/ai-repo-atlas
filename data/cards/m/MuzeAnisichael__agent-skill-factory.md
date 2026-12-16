@@ -1,6 +1,6 @@
 # MuzeAnisichael/agent-skill-factory
 
-⭐ 26 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MuzeAnisichael/agent-skill-factory) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MuzeAnisichael/agent-skill-factory) · 个人维护 · 中文 README
 
 **本地工具链：把任务材料生成、校验并发布为可复用 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MuzeAnisichael/agent-skill-factory 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-02", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-02", "2026-12-13", "2026-12-16"]
     y-axis "stars" 24 --> 38
-    line [37, 26, 25, 26, 26]
+    line [37, 26, 25, 26, 25]
 ```
 
-2026-11-16 37 → 2026-12-15 26（-11）
+2026-11-17 37 → 2026-12-16 25（-12）
 
 
 ---

@@ -1,6 +1,6 @@
 # jimmytherat33/linkedin-hunter
 
-⭐ 9 · JavaScript · 推送 2026-11-30 · [GitHub](https://github.com/jimmytherat33/linkedin-hunter) · 个人维护
+⭐ 9 · JavaScript · 推送 2026-12-14 · [GitHub](https://github.com/jimmytherat33/linkedin-hunter) · 个人维护
 
 **求职者的 LinkedIn 一键批量投递与骗局识别扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jimmytherat33/linkedin-hunter 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-10 9 → 2026-12-15 9（+0）
+2026-12-10 9 → 2026-12-16 9（+0）
 
 
 ---

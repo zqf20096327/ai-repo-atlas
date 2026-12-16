@@ -1,10 +1,10 @@
 # TabularisDB/tabularis
 
-⭐ 5,731 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
+⭐ 5,764 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
 
-**面向开发者的开源桌面 SQL 工作台，内置 MCP 服务器供 AI agent 查询数据库**
+**开源跨平台 SQL 工作台，内置 MCP 服务器供 AI agent 查询数据库**
 
-Tauri 风格的桌面 SQL 工作台：内置 PostgreSQL、MySQL/MariaDB、SQLite 三种驱动，另提供 30 个可安装的驱动插件（DuckDB、ClickHouse、Redis、SQL Server、Oracle 等）。核心功能包括 Monaco 编辑器、SQL 笔记本（SQL+Markdown 单元格、跨单元格变量、图表）、可视化查询构建器、可视化 EXPLAIN、ER 图、数据网格导出。AI 相关：内置 MCP 服务器供 Claude、Cursor、Devin 读取 schema 并执行查询，支持基于本地模型（Ollama）的 text-to-SQL 与 AI 辅助分析。提供 WinGet/brew/snap/Flatpak/AppImage/AUR 等多平台安装。
+面向数据库开发者的桌面 SQL 工作台，支持 MySQL/MariaDB、SQLite、PostgreSQL，另通过插件提供 30+ 数据库驱动（BigQuery、ClickHouse、Oracle、MongoDB 等）。核心功能包括连接管理（SSH 隧道、Keychain 密码存储）、ER 图、Monaco SQL 编辑器、SQL Notebook（SQL+Markdown 单元格、跨单元格变量、图表）、可视化查询构建器、Visual EXPLAIN 与数据网格导出。AI 相关能力：内置 MCP 服务器让 AI agent 浏览 schema 并执行查询，写操作默认需人工批准；编辑器内 AI text-to-SQL 可用本地模型（Ollama）。通过 winget/brew/snap/flatpak/AUR 等多渠道分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Tauri 风格的桌面 SQL 工作台：内置 PostgreSQL、MySQL/MariaDB、SQLite
 
 ## 能力要点
 
-- 内置 MCP 服务器，Claude/Cursor/Devin 可读取 schema 并执行查询
-- 3 个内置驱动 + 30 个驱动插件，插件以 JSON-RPC over stdio 用任意语言编写
-- 基于本地模型（Ollama）的 text-to-SQL 与 AI 辅助 EXPLAIN 分析
-- SQL 笔记本支持跨单元格变量、类型化参数与图表导出
+- 内置 MCP 服务器，AI agent 可探索 schema 并运行查询，写操作默认需批准
+- 支持本地模型的 AI text-to-SQL（Ollama）
+- JSON-RPC over stdio 插件系统，可用任意语言编写驱动插件
+- SQL Notebook：跨单元格变量、类型化参数、HTML/CSV/JSON 导出
 
 ## 适用场景
 
-- 在桌面端统一连接和管理多种数据库连接
-- 通过 MCP 让本地 AI agent 查询我的数据库 schema 与数据
-- 用 SQL 笔记本做带参数和图表的数据分析
-- 可视化查看和优化 SQL 执行计划
+- 在图形界面管理 MySQL/PostgreSQL/SQLite 连接、浏览与编辑数据
+- 让 AI agent 通过 MCP 只读探索数据库 schema 并执行查询
+- 用 Notebook 混排 SQL 与 Markdown 并生成图表
+- 通过 SSH 隧道安全连接远程数据库并导出 SQL Dump
 
 ## 场景标签
 
@@ -38,21 +38,22 @@ Tauri 风格的桌面 SQL 工作台：内置 PostgreSQL、MySQL/MariaDB、SQLite
 
 ## 证据(README 行号)
 
-> L6: Tabularis is an open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins
+> L6: Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers avai
 > L78: |AI text-to-SQL with **local models** (Ollama)|✅|Cloud-based AI assistant|❌|❌|
+> L220: - Support for **MySQL/MariaDB**, **PostgreSQL** (with multi-schema support) and **SQLite**, with multi-database se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TabularisDB/tabularis 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 5458 --> 5755
-    line [5482, 5491, 5497, 5507, 5513, 5518, 5521, 5531, 5543, 5547, 5555, 5557, 5568, 5582, 5596, 5603, 5615, 5618, 5622, 5629, 5643, 5649, 5657, 5682, 5731]
+    title "TabularisDB/tabularis 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 5454 --> 5792
+    line [5482, 5491, 5497, 5507, 5513, 5518, 5521, 5531, 5543, 5547, 5555, 5557, 5568, 5582, 5596, 5603, 5615, 5618, 5622, 5629, 5643, 5649, 5657, 5682, 5731, 5764]
 ```
 
-2026-11-16 5,482 → 2026-12-15 5,731（+249）
+2026-11-17 5,482 → 2026-12-16 5,764（+282）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `1e3f328554ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `b7f75f67b367` · [字段定义](../../DATASET.md)*

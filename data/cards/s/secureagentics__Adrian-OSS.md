@@ -1,6 +1,6 @@
 # secureagentics/Adrian-OSS
 
-⭐ 609 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/secureagentics/Adrian-OSS) · [官网](https://secureagentics.ai) · 组织维护
+⭐ 610 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/secureagentics/Adrian-OSS) · [官网](https://secureagentics.ai) · 组织维护
 
 **AI agent 运行时安全引擎：拦截恶意工具调用与提示注入**
 
@@ -46,12 +46,12 @@ Secure Agentics 开发的开源运行时安全监控与控制引擎，对齐 AAR
 ```mermaid
 xychart-beta
     title "secureagentics/Adrian-OSS 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 601 --> 610
-    line [602, 603, 605, 609, 609]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 601 --> 611
+    line [602, 603, 605, 609, 610]
 ```
 
-2026-12-02 602 → 2026-12-15 609（+7）
+2026-12-02 602 → 2026-12-16 610（+8）
 
 
 ---

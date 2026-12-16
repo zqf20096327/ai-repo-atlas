@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "murtiunlimited/face-emotion-recognition 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-16 55 → 2026-12-15 55（+0）
+2026-11-17 55 → 2026-12-16 55（+0）
 
 
 ---

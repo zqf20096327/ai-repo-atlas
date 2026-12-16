@@ -1,6 +1,6 @@
 # ashleykleynhans/stable-diffusion-docker
 
-⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
+⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
 **打包 Stable Diffusion 多款 WebUI 与训练工具的 Docker 镜像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/stable-diffusion-docker 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-16 76 → 2026-12-15 76（+0）
+2026-11-17 76 → 2026-12-16 76（+0）
 
 
 ---

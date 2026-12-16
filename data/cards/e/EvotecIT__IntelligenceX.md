@@ -1,6 +1,6 @@
 # EvotecIT/IntelligenceX
 
-⭐ 16 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EvotecIT/IntelligenceX) · [官网](http://intelligencex.dev/) · 组织维护
+⭐ 16 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EvotecIT/IntelligenceX) · [官网](http://intelligencex.dev/) · 组织维护
 
 **.NET 零信任 AI 平台：PR 审查、桌面聊天与工具包**
 
@@ -45,13 +45,13 @@ IntelligenceX 是面向 .NET 的工具集与平台，包含 GitHub Actions AI PR
 
 ```mermaid
 xychart-beta
-    title "EvotecIT/IntelligenceX 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15"]
+    title "EvotecIT/IntelligenceX 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 10 --> 17
-    line [11, 12, 13, 14, 15, 16]
+    line [11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-16 11 → 2026-12-15 16（+5）
+2026-11-17 11 → 2026-12-16 16（+5）
 
 
 ---

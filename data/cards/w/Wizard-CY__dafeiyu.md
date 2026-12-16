@@ -1,6 +1,6 @@
 # Wizard-CY/dafeiyu
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Wizard-CY/dafeiyu) · [官网](https://github.com/Wizard-CY/dafeiyu/releases/latest) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Wizard-CY/dafeiyu) · [官网](https://github.com/Wizard-CY/dafeiyu/releases/latest) · 个人维护 · 中文 README
 
 **跑在 QQ 上的自托管 AI 聊天角色整合包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wizard-CY/dafeiyu 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-21 3 → 2026-12-15 4（+1）
+2026-11-21 3 → 2026-12-16 4（+1）
 
 
 ---

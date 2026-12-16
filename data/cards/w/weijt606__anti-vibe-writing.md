@@ -1,6 +1,6 @@
 # weijt606/anti-vibe-writing
 
-⭐ 139 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/weijt606/anti-vibe-writing) · 个人维护 · 中文 README
+⭐ 140 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/weijt606/anti-vibe-writing) · 个人维护 · 中文 README
 
 **给 agent 用的去 AI 味写作技能：去除模板腔保留原意**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weijt606/anti-vibe-writing 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 134 --> 140
-    line [135, 136, 137, 138, 139, 139]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 134 --> 141
+    line [135, 136, 137, 138, 139, 140]
 ```
 
-2026-11-16 135 → 2026-12-15 139（+4）
+2026-11-17 135 → 2026-12-16 140（+5）
 
 
 ---

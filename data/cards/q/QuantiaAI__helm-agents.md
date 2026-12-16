@@ -1,6 +1,6 @@
 # QuantiaAI/helm-agents
 
-⭐ 88 · TypeScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/QuantiaAI/helm-agents) · 个人维护 · 中文 README
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/QuantiaAI/helm-agents) · 个人维护 · 中文 README
 
 **多智能体 LLM 股票/加密交易决策台：13 位分析师辩论收敛出交易决策**
 
@@ -45,12 +45,12 @@ TypeScript 原生（NestJS API + React/Vite SPA）的多智能体交易分析应
 ```mermaid
 xychart-beta
     title "QuantiaAI/helm-agents 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 80 --> 89
+    line [88, 81]
 ```
 
-2026-11-16 88 → 2026-12-15 88（+0）
+2026-11-17 88 → 2026-12-16 81（-7）
 
 
 ---

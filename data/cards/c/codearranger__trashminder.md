@@ -1,6 +1,6 @@
 # codearranger/trashminder
 
-⭐ 36 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/codearranger/trashminder) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/codearranger/trashminder) · 个人维护
 
 **Home Assistant 集成：AI 识别路缘摄像头画面并提醒倒垃圾**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codearranger/trashminder 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-15"]
+    x-axis ["2026-12-04", "2026-12-16"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-04 36 → 2026-12-15 36（+0）
+2026-12-04 36 → 2026-12-16 36（+0）
 
 
 ---

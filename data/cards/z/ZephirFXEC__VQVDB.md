@@ -1,6 +1,6 @@
 # ZephirFXEC/VQVDB
 
-⭐ 117 · C++ · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/ZephirFXEC/VQVDB) · 个人维护
+⭐ 118 · C++ · GPL-3.0 · 推送 2026-06-24 · [GitHub](https://github.com/ZephirFXEC/VQVDB) · 个人维护
 
 **用 VQ-VAE 压缩 OpenVDB 体素的深度学习工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZephirFXEC/VQVDB 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 116 --> 119
+    line [117, 118]
 ```
 
-2026-11-16 117 → 2026-12-15 117（+0）
+2026-11-17 117 → 2026-12-16 118（+1）
 
 
 ---

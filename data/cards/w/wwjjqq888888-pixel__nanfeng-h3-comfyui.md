@@ -1,6 +1,6 @@
 # wwjjqq888888-pixel/nanfeng-h3-comfyui
 
-⭐ 35 · Python · 推送 2026-09-01 · [GitHub](https://github.com/wwjjqq888888-pixel/nanfeng-h3-comfyui) · 个人维护 · 中文 README
+⭐ 36 · Python · 推送 2026-09-01 · [GitHub](https://github.com/wwjjqq888888-pixel/nanfeng-h3-comfyui) · 个人维护 · 中文 README
 
 **MiniMax H3 的 ComfyUI 一体化节点：多参考、分镜与音频驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wwjjqq888888-pixel/nanfeng-h3-comfyui 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 35, 36]
 ```
 
-2026-11-16 32 → 2026-12-15 35（+3）
+2026-11-17 32 → 2026-12-16 36（+4）
 
 
 ---

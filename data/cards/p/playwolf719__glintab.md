@@ -1,6 +1,6 @@
 # playwolf719/glintab
 
-⭐ 62 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/playwolf719/glintab) · 个人维护 · 中文 README
+⭐ 59 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/playwolf719/glintab) · 个人维护 · 中文 README
 
 **浏览器阅读助手插件：网页旁用自选 AI 模型摘要与追问**
 
@@ -47,12 +47,12 @@ Chrome 浏览器扩展（MV3，需 Chrome 116+），在网页旁对正文生成�
 ```mermaid
 xychart-beta
     title "playwolf719/glintab 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 61 --> 65
-    line [64, 63, 62, 62]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 58 --> 65
+    line [64, 63, 62, 59]
 ```
 
-2026-11-16 64 → 2026-12-15 62（-2）
+2026-11-17 64 → 2026-12-16 59（-5）
 
 
 ---

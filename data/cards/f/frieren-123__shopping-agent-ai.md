@@ -1,6 +1,6 @@
 # frieren-123/shopping-agent-ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · Python · 推送 2026-12-14 · [GitHub](https://github.com/frieren-123/shopping-agent-ai) · [官网](https://github.com/frieren-123/shopping-agent-ai/blob/main/README.md) · 个人维护 · 中文 README
 
 **跨电商比价购物助手：LLM 分析商品并生成购买报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frieren-123/shopping-agent-ai 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-12-16 25（+0）
 
 
 ---

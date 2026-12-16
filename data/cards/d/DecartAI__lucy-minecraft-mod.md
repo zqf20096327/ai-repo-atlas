@@ -1,6 +1,6 @@
 # DecartAI/lucy-minecraft-mod
 
-⭐ 16 · Kotlin · MIT · 推送 2026-07-10 · [GitHub](https://github.com/DecartAI/lucy-minecraft-mod) · [官网](https://cookbook.decart.ai/lucy-restyle-minecraft-mod) · 组织维护
+⭐ 17 · Kotlin · MIT · 推送 2026-07-10 · [GitHub](https://github.com/DecartAI/lucy-minecraft-mod) · [官网](https://cookbook.decart.ai/lucy-restyle-minecraft-mod) · 组织维护
 
 **Minecraft Fabric mod：实时将游戏画面重绘为任意风格**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "DecartAI/lucy-minecraft-mod 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

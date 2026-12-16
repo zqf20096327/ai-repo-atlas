@@ -1,6 +1,6 @@
 # Jonnyhlkw/muse-xkit
 
-⭐ 346 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
+⭐ 377 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
 
 **给 AI Agent 免登录免费读取 X 的 Python 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jonnyhlkw/muse-xkit 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 73 --> 370
-    line [97, 290, 329, 346]
+    title "Jonnyhlkw/muse-xkit 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 69 --> 405
+    line [97, 290, 329, 346, 377]
 ```
 
-2026-12-12 97 → 2026-12-15 346（+249）
+2026-12-12 97 → 2026-12-16 377（+280）
 
 
 ---

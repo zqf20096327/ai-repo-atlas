@@ -1,6 +1,6 @@
 # tinygeeker/aiManagerPrompter
 
-⭐ 317 · Vue · 推送 2026-01-10 · [GitHub](https://github.com/tinygeeker/aiManagerPrompter) · [官网](https://tinygeeker.github.io/projects/aiManagerPrompter/?from=github) · 个人维护 · 中文 README
+⭐ 316 · Vue · 推送 2026-01-10 · [GitHub](https://github.com/tinygeeker/aiManagerPrompter) · [官网](https://tinygeeker.github.io/projects/aiManagerPrompter/?from=github) · 个人维护 · 中文 README
 
 **AI 绘画提示词标签工具：分类整理标签生成可用提示词**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tinygeeker/aiManagerPrompter 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 316 --> 319
-    line [318, 317, 317]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 315 --> 319
+    line [318, 317, 316]
 ```
 
-2026-11-16 318 → 2026-12-15 317（-1）
+2026-11-17 318 → 2026-12-16 316（-2）
 
 
 ---

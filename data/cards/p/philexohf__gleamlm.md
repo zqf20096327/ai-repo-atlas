@@ -1,6 +1,6 @@
 # philexohf/gleamlm
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
 
 **从零实现的大语言模型全栈训练平台，双轨设计，12GB 显卡可训**
 
@@ -46,12 +46,12 @@ GleamLM 是覆盖数据管道、自研 BBPE 分词器、模型架构、预训练
 ```mermaid
 xychart-beta
     title "philexohf/gleamlm 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
     y-axis "stars" 65 --> 68
-    line [67, 66, 66]
+    line [67, 66, 67]
 ```
 
-2026-11-16 67 → 2026-12-15 66（-1）
+2026-11-17 67 → 2026-12-16 67（+0）
 
 
 ---

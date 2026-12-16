@@ -1,6 +1,6 @@
 # WindustH/wish-app
 
-⭐ 18 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/WindustH/wish-app) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WindustH/wish-app) · 个人维护 · 中文 README
 
 **单二进制 AI agent harness，附手机/桌面通用 Web 界面**
 
@@ -45,12 +45,12 @@ Wish 是一个以单个 Rust 二进制运行的 AI agent harness，内嵌存储�
 ```mermaid
 xychart-beta
     title "WindustH/wish-app 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-14 18 → 2026-12-15 18（+0）
+2026-12-14 18 → 2026-12-16 18（+0）
 
 
 ---

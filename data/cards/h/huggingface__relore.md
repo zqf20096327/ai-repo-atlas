@@ -1,6 +1,6 @@
 # huggingface/relore
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/relore) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/relore) · 组织维护
 
 **为 coding agent 索引仓库 issue/PR 历史并核对当前代码**
 
@@ -47,12 +47,12 @@ relore 将一个仓库完整的 issue 与 pull-request 历史建索引，并在�
 ```mermaid
 xychart-beta
     title "huggingface/relore 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 8 --> 74
-    line [13, 39, 61, 69, 69]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 8 --> 76
+    line [13, 39, 61, 69, 71]
 ```
 
-2026-11-16 13 → 2026-12-15 69（+56）
+2026-11-17 13 → 2026-12-16 71（+58）
 
 
 ---

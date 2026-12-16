@@ -1,6 +1,6 @@
 # noahgift/mlops-duke-aipi
 
-⭐ 33 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/mlops-duke-aipi) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlops-duke-aipi) · 组织维护
+⭐ 34 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/mlops-duke-aipi) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlops-duke-aipi) · 组织维护
 
 **杜克大学 MLOps 硕士课程大纲与周计划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/mlops-duke-aipi 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-15"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-25", "2026-12-16"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-25 33 → 2026-12-15 33（+0）
+2026-11-25 33 → 2026-12-16 34（+1）
 
 
 ---

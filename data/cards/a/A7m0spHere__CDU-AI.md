@@ -1,6 +1,6 @@
 # A7m0spHere/CDU-AI
 
-⭐ 12 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/A7m0spHere/CDU-AI) · [官网](wiki.cduai.top) · 组织维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/A7m0spHere/CDU-AI) · [官网](wiki.cduai.top) · 组织维护 · 中文 README
 
 **面向成都大学同学的开放 AI 学习站与共建指南**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "A7m0spHere/CDU-AI 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    title "A7m0spHere/CDU-AI 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-15", "2026-12-16"]
     y-axis "stars" 10 --> 14
-    line [11, 13, 12]
+    line [11, 13, 12, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 12（+1）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

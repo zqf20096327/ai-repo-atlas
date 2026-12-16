@@ -1,6 +1,6 @@
 # atemaguer/supertag
 
-⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/atemaguer/supertag) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/atemaguer/supertag) · 个人维护 · 中文 README
 
 **自托管基础设施：让 AI 代理持有持续职责并主动工作**
 
@@ -46,12 +46,12 @@ SuperTag 是开源的自托管基础设施，将 AI 代理称为 Tag：每个 Ta
 ```mermaid
 xychart-beta
     title "atemaguer/supertag 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 8, 9, 10]
 ```
 
-2026-11-26 6 → 2026-12-15 9（+3）
+2026-11-26 6 → 2026-12-16 10（+4）
 
 
 ---

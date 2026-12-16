@@ -1,6 +1,6 @@
 # razajahangir/inhouse-ai
 
-⭐ 12 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
 
 **私有硬件上的文档问答自托管问答栈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "razajahangir/inhouse-ai 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 13
-    line [3, 12]
+    title "razajahangir/inhouse-ai 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 48
+    line [3, 12, 44]
 ```
 
-2026-12-13 3 → 2026-12-15 12（+9）
+2026-12-13 3 → 2026-12-16 44（+41）
 
 
 ---

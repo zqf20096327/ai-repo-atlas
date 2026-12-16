@@ -1,6 +1,6 @@
 # yiisoft/demo-summarizer
 
-⭐ 11 · PHP · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/yiisoft/demo-summarizer) · 组织维护
+⭐ 11 · PHP · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/yiisoft/demo-summarizer) · 组织维护
 
 **Yii3 文档摘要演示应用：上传文档并生成 LLM 摘要**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yiisoft/demo-summarizer 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

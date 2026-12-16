@@ -1,6 +1,6 @@
 # lujih/webnovel-writer-opencode
 
-⭐ 231 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/lujih/webnovel-writer-opencode) · [官网](https://wnw.cszxorx.dpdns.org) · 个人维护 · 中文 README
+⭐ 232 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/lujih/webnovel-writer-opencode) · [官网](https://wnw.cszxorx.dpdns.org) · 个人维护 · 中文 README
 
 **在 OpenCode 中进行 200 万字长篇网文 AI 连载创作的系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lujih/webnovel-writer-opencode 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 221 --> 232
-    line [226, 222, 226, 227, 228, 229, 230, 231]
+    title "lujih/webnovel-writer-opencode 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 221 --> 233
+    line [226, 222, 226, 227, 228, 229, 230, 231, 232]
 ```
 
-2026-11-01 226 → 2026-12-15 231（+5）
+2026-11-02 226 → 2026-12-16 232（+6）
 
 
 ---

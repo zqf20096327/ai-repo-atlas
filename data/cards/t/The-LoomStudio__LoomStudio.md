@@ -1,6 +1,6 @@
 # The-LoomStudio/LoomStudio
 
-⭐ 47 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/The-LoomStudio/LoomStudio) · [官网](https://loomstudio.pages.dev/) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/The-LoomStudio/LoomStudio) · [官网](https://loomstudio.pages.dev/) · 组织维护 · 中文 README
 
 **本地运行的 AI 角色扮演与互动叙事工作台**
 
@@ -47,12 +47,12 @@ Loom Studio 是本地 Node.js 服务承载的 AI 角色扮演工作台，将角�
 ```mermaid
 xychart-beta
     title "The-LoomStudio/LoomStudio 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-16"]
     y-axis "stars" 37 --> 48
     line [38, 39, 41, 42, 43, 44, 45, 47, 47]
 ```
 
-2026-11-16 38 → 2026-12-15 47（+9）
+2026-11-17 38 → 2026-12-16 47（+9）
 
 
 ---

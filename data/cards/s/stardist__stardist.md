@@ -1,6 +1,6 @@
 # stardist/stardist
 
-⭐ 1,299 · Python · BSD-3-Clause · 推送 2026-02-14 · [GitHub](https://github.com/stardist/stardist) · 组织维护
+⭐ 1,300 · Python · BSD-3-Clause · 推送 2026-02-14 · [GitHub](https://github.com/stardist/stardist) · 组织维护
 
 **显微镜图像中细胞核的星凸形状实例分割库（2D/3D）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stardist/stardist 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 1296 --> 1300
-    line [1297, 1298, 1299, 1299]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 1296 --> 1301
+    line [1297, 1298, 1299, 1300]
 ```
 
-2026-11-16 1,297 → 2026-12-15 1,299（+2）
+2026-11-17 1,297 → 2026-12-16 1,300（+3）
 
 
 ---

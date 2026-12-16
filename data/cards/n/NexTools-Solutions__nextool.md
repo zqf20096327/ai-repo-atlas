@@ -1,6 +1,6 @@
 # NexTools-Solutions/nextool
 
-⭐ 26 · PHP · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/NexTools-Solutions/nextool) · [官网](https://linkedin.com/in/richard-ti/) · 组织维护
+⭐ 26 · PHP · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/NexTools-Solutions/nextool) · [官网](https://linkedin.com/in/richard-ti/) · 组织维护
 
 **GLPI 10-12 模块化插件中心：按需启用运维与 AI 功能**
 
@@ -46,12 +46,12 @@ NexTool 是 GLPI（IT 资产与服务台系统）的插件枢纽，同一安装�
 ```mermaid
 xychart-beta
     title "NexTools-Solutions/nextool 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-16 25 → 2026-12-15 26（+1）
+2026-11-17 25 → 2026-12-16 26（+1）
 
 
 ---

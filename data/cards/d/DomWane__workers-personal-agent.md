@@ -1,6 +1,6 @@
 # DomWane/workers-personal-agent
 
-⭐ 16 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/DomWane/workers-personal-agent) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/DomWane/workers-personal-agent) · 个人维护
 
 **运行在 Cloudflare Workers 免费层的个人 AI 对话代理，带记忆与深度研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DomWane/workers-personal-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

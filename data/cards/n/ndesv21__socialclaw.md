@@ -1,6 +1,6 @@
 # ndesv21/socialclaw
 
-⭐ 115 · JavaScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ndesv21/socialclaw) · [官网](https://getsocialclaw.com) · 个人维护
+⭐ 116 · JavaScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ndesv21/socialclaw) · [官网](https://getsocialclaw.com) · 个人维护
 
 **供 AI agent 调度的社媒发布 CLI 与技能包**
 
@@ -46,12 +46,12 @@ SocialClaw 是一个 npm CLI 与 OpenClaw 技能包，连接到其托管服务 g
 ```mermaid
 xychart-beta
     title "ndesv21/socialclaw 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 110 --> 116
-    line [111, 112, 113, 114, 115, 115]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 110 --> 117
+    line [111, 112, 113, 114, 115, 116]
 ```
 
-2026-11-16 111 → 2026-12-15 115（+4）
+2026-11-17 111 → 2026-12-16 116（+5）
 
 
 ---

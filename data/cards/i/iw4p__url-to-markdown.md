@@ -1,6 +1,6 @@
 # iw4p/url-to-markdown
 
-⭐ 54 · Python · 推送 2026-12-10 · [GitHub](https://github.com/iw4p/url-to-markdown) · 个人维护
+⭐ 53 · Python · 推送 2026-12-10 · [GitHub](https://github.com/iw4p/url-to-markdown) · 个人维护
 
 **开发者用 HTTP API 将网页与文档转为 Markdown**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iw4p/url-to-markdown 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-10-18", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 51 --> 55
-    line [52, 53, 54, 54]
+    line [52, 53, 54, 53]
 ```
 
-2026-10-18 52 → 2026-12-15 54（+2）
+2026-10-18 52 → 2026-12-16 53（+1）
 
 
 ---

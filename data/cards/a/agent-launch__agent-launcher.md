@@ -1,6 +1,6 @@
 # agent-launch/agent-launcher
 
-⭐ 259 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agent-launch/agent-launcher) · 组织维护 · 中文 README
+⭐ 252 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agent-launch/agent-launcher) · 组织维护 · 中文 README
 
 **桌面端工作台：统一配置并运行多种编码 agent CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agent-launch/agent-launcher 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 258 --> 260
-    line [259, 259]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 251 --> 260
+    line [259, 252]
 ```
 
-2026-11-16 259 → 2026-12-15 259（+0）
+2026-11-17 259 → 2026-12-16 252（-7）
 
 
 ---

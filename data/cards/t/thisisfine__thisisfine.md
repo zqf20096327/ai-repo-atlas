@@ -40,12 +40,12 @@ README 仅两行：仓库名标题与“This readme is fine.”，未说明项�
 ```mermaid
 xychart-beta
     title "thisisfine/thisisfine 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 22（+0）
 
 
 ---

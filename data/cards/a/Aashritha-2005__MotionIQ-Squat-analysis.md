@@ -1,6 +1,6 @@
 # Aashritha-2005/MotionIQ-Squat-analysis
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Aashritha-2005/MotionIQ-Squat-analysis) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Aashritha-2005/MotionIQ-Squat-analysis) · 个人维护
 
 **给健身者实时计深蹲次数并提示动作问题的姿态分析工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aashritha-2005/MotionIQ-Squat-analysis 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-28", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-28 16 → 2026-12-15 16（+0）
+2026-11-28 16 → 2026-12-16 15（-1）
 
 
 ---

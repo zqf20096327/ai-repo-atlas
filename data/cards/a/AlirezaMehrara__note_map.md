@@ -1,6 +1,6 @@
 # AlirezaMehrara/note_map
 
-⭐ 36 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AlirezaMehrara/note_map) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AlirezaMehrara/note_map) · 个人维护
 
 **本地笔记分析工具：聚类整理文本文件并支持与笔记对话**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AlirezaMehrara/note_map 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-16 36 → 2026-12-15 36（+0）
+2026-11-17 36 → 2026-12-16 36（+0）
 
 
 ---

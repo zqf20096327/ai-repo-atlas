@@ -1,6 +1,6 @@
 # OrygnsCode/discord-mcp
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OrygnsCode/discord-mcp) · [官网](https://orygn.tech/products/discord-mcp) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OrygnsCode/discord-mcp) · [官网](https://orygn.tech/products/discord-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 管理 Discord 服务器的工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OrygnsCode/discord-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-16 12 → 2026-12-15 15（+3）
+2026-11-17 12 → 2026-12-16 15（+3）
 
 
 ---

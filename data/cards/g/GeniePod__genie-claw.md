@@ -46,12 +46,12 @@ Rust 编写的私有家庭 agent 层，面向 NVIDIA Jetson Orin Nano 8GB，以 
 ```mermaid
 xychart-beta
     title "GeniePod/genie-claw 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 47（+0）
 
 
 ---

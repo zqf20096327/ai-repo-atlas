@@ -1,6 +1,6 @@
 # WillDreamer/T2PO
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/WillDreamer/T2PO) · 个人维护 · 中文 README
+⭐ 61 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/WillDreamer/T2PO) · 个人维护 · 中文 README
 
 **多轮 LLM Agent 强化学习训练框架，用不确定性信号控制探索**
 
@@ -47,12 +47,12 @@ ICML 2026 Spotlight 论文 T2PO 的开源实现：在 token 级跟踪边际不�
 ```mermaid
 xychart-beta
     title "WillDreamer/T2PO 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-16 59 → 2026-12-15 60（+1）
+2026-11-17 59 → 2026-12-16 61（+2）
 
 
 ---

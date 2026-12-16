@@ -1,6 +1,6 @@
 # eunomia-bpf/MCPtrace
 
-⭐ 79 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eunomia-bpf/MCPtrace) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/eunomia-bpf/MCPtrace) · 个人维护
 
 **MCP 服务器：让 AI 助手通过 bpftrace 追踪 Linux 内核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eunomia-bpf/MCPtrace 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-16"]
     y-axis "stars" 75 --> 80
     line [76, 77, 78, 79, 79]
 ```
 
-2026-11-16 76 → 2026-12-15 79（+3）
+2026-11-17 76 → 2026-12-16 79（+3）
 
 
 ---

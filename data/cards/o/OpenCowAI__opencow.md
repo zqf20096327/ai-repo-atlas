@@ -1,6 +1,6 @@
 # OpenCowAI/opencow
 
-⭐ 395 · TypeScript · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/OpenCowAI/opencow) · [官网](https://opencow.ai) · 组织维护 · 中文 README
+⭐ 396 · TypeScript · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/OpenCowAI/opencow) · [官网](https://opencow.ai) · 组织维护 · 中文 README
 
 **任务驱动自主 AI 智能体平台：一任务一智能体并行交付**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenCowAI/opencow 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-30", "2026-12-16"]
     y-axis "stars" 394 --> 397
-    line [395, 396, 395, 395]
+    line [395, 396, 395, 396]
 ```
 
-2026-11-16 395 → 2026-12-15 395（+0）
+2026-11-17 395 → 2026-12-16 396（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sowiedu/Edict
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Sowiedu/Edict) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sowiedu/Edict) · 个人维护
 
 **面向 AI agent 的编程语言：agent 直接生成 JSON AST 并经 MCP 编译执行**
 
@@ -45,12 +45,12 @@ Edict 是一种静态类型、带效果追踪的编程语言，其程序格式�
 ```mermaid
 xychart-beta
     title "Sowiedu/Edict 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 14（+1）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

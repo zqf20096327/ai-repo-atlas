@@ -1,6 +1,6 @@
 # tigicion/dao-code
 
-⭐ 790 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
+⭐ 654 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
 
 **面向 DeepSeek 的开源终端编码 agent，主打低 token 成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tigicion/dao-code 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 786 --> 791
-    line [787, 788, 789, 790]
+    title "tigicion/dao-code 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-07", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 641 --> 803
+    line [787, 788, 789, 790, 654]
 ```
 
-2026-11-16 787 → 2026-12-15 790（+3）
+2026-11-17 787 → 2026-12-16 654（-133）
 
 
 ---

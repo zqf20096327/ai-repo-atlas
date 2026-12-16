@@ -1,6 +1,6 @@
 # CaoMeiYouRen/momei
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/CaoMeiYouRen/momei) · [官网](https://demo.momei.app/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CaoMeiYouRen/momei) · [官网](https://demo.momei.app/) · 个人维护 · 中文 README
 
 **AI 驱动、原生国际化的开发者博客平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CaoMeiYouRen/momei 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

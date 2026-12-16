@@ -1,6 +1,6 @@
 # Reza-esfandiarpoor/the-mcp-company
 
-⭐ 16 · Python · 推送 2025-12-19 · [GitHub](https://github.com/Reza-esfandiarpoor/the-mcp-company) · [官网](https://arxiv.org/abs/2510.19286) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测工具调用 agent 的基准：18,000+ MCP 工具任务**
 

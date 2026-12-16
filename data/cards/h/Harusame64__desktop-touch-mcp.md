@@ -1,6 +1,6 @@
 # Harusame64/desktop-touch-mcp
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Harusame64/desktop-touch-mcp) · [官网](https://harusame64.github.io/desktop-touch-mcp/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Harusame64/desktop-touch-mcp) · [官网](https://harusame64.github.io/desktop-touch-mcp/) · 个人维护
 
 **Windows 桌面 computer-use MCP server，供 Claude 等 MCP 客户端操作本机应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Harusame64/desktop-touch-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-04", "2026-12-16"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-11-16 26 → 2026-12-15 28（+2）
+2026-11-17 26 → 2026-12-16 28（+2）
 
 
 ---

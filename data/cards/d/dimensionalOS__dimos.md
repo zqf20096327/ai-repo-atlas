@@ -1,6 +1,6 @@
 # dimensionalOS/dimos
 
-⭐ 4,845 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dimensionalOS/dimos) · [官网](https://dimensional.org) · 组织维护
+⭐ 4,854 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dimensionalOS/dimos) · [官网](https://dimensional.org) · 组织维护
 
 **机器人 agentic 操作系统：用自然语言控制各类硬件平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dimensionalOS/dimos 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4812 --> 4848
-    line [4815, 4826, 4838, 4845]
+    title "dimensionalOS/dimos 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4812 --> 4857
+    line [4815, 4826, 4838, 4845, 4854]
 ```
 
-2026-12-12 4,815 → 2026-12-15 4,845（+30）
+2026-12-12 4,815 → 2026-12-16 4,854（+39）
 
 
 ---

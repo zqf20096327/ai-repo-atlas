@@ -1,6 +1,6 @@
 # templatesgrokbot/templatesgrokbot.com
 
-⭐ 33 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/templatesgrokbot/templatesgrokbot.com) · [官网](https://templatesgrokbot.com/) · 个人维护
+⭐ 33 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/templatesgrokbot/templatesgrokbot.com) · [官网](https://templatesgrokbot.com/) · 个人维护
 
 **面向职场用户的 10,000+ Grok Bot 模板库，可经 MCP 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "templatesgrokbot/templatesgrokbot.com 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-09", "2026-12-16"]
     y-axis "stars" 29 --> 34
     line [30, 32, 33, 33]
 ```
 
-2026-11-16 30 → 2026-12-15 33（+3）
+2026-11-17 30 → 2026-12-16 33（+3）
 
 
 ---

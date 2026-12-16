@@ -1,6 +1,6 @@
 # ranjithrajv/awesome-volunteer-computing
 
-⭐ 40 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/ranjithrajv/awesome-volunteer-computing) · [官网](https://github.com/ranjithrajv/awesome-volunteer-computing) · 个人维护
+⭐ 40 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/ranjithrajv/awesome-volunteer-computing) · [官网](https://github.com/ranjithrajv/awesome-volunteer-computing) · 个人维护
 
 **志愿计算项目与平台策展清单：闲置算力捐给科研**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ranjithrajv/awesome-volunteer-computing 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-09", "2026-12-16"]
     y-axis "stars" 36 --> 41
     line [37, 39, 40, 40]
 ```
 
-2026-11-16 37 → 2026-12-15 40（+3）
+2026-11-17 37 → 2026-12-16 40（+3）
 
 
 ---

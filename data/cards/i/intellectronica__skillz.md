@@ -1,6 +1,6 @@
 # intellectronica/skillz
 
-⭐ 408 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/intellectronica/skillz) · [官网](https://okigu.com/skillz) · 个人维护
+⭐ 409 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/intellectronica/skillz) · [官网](https://okigu.com/skillz) · 个人维护
 
 **MCP 服务器：让任意 MCP 客户端加载 Claude 风格技能为可调用工具**
 
@@ -45,12 +45,12 @@ Skillz 是一个 MCP 服务器（shim），把 Claude 风格的技能（SKILL.md
 ```mermaid
 xychart-beta
     title "intellectronica/skillz 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 407 --> 411
-    line [410, 409, 408, 408]
+    line [410, 409, 408, 409]
 ```
 
-2026-11-16 410 → 2026-12-15 408（-2）
+2026-11-17 410 → 2026-12-16 409（-1）
 
 
 ---

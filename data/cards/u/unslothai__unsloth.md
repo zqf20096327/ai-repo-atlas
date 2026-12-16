@@ -1,10 +1,10 @@
 # unslothai/unsloth
 
-⭐ 83,892 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
+⭐ 84,118 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
 
-**本地运行与训练 LLM/扩散模型的桌面应用**
+**在本地桌面运行与微调 LLM、扩散模型的应用**
 
-提供桌面应用（Unsloth Desktop）、Web UI（Unsloth Studio）与代码库（Unsloth Core）三种形态，用于在本地运行和训练 LLM、GGUF、MLX、扩散、决策、嵌入、音频等模型；支持 LoRA/QLoRA/GRPO/DPO 等训练方式，导出 GGUF/NVFP4/FP8 格式。可对接 Claude Code、Codex、MCP 等 agent 工具，提供 OpenAI 兼容 API、RAG、Web 搜索与 LAN/远程访问，提供 Docker 镜像与免费训练 notebook。
+提供 Desktop、Studio（Web UI）与 Core（代码库）三种形态，覆盖模型运行、推理、微调与导出部署。支持 GGUF、MLX、NVFP4 等格式，微调方式包括 LoRA、QLoRA、GRPO、DPO、预训练与强化学习；推理侧提供自定义内核与 MoE offloading，并可通过 OpenAI 兼容 API 对外提供服务。提供 `unsloth start` 命令将本地模型接入 Claude Code、Codex 等 agent，含沙箱文件访问限制、RAG、局域网/远程 HTTPS 访问与密码管理。安装覆盖 Windows/macOS/Linux 的安装包、脚本、Homebrew、Winget 与 Docker 镜像。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,41 +27,40 @@
 
 ## 能力要点
 
-- 运行与训练 LLM、MLX、GGUF、扩散、决策、嵌入、音频模型
-- 支持 LoRA/QLoRA/GRPO/DPO/RL/pretraining 等训练方式
-- 通过 OpenAI 兼容 API 提供服务，并可接入 Claude Code/Codex/MCP
-- Docker 镜像与多平台安装包（Windows/macOS/Linux）
+- 三种形态：Desktop 桌面应用、Studio Web UI、Core 代码库
+- 微调支持 LoRA/QLoRA/GRPO/DPO/预训练/强化学习，可导出 GGUF 等格式
+- unsloth start 一条命令接入 Claude Code、Codex、VSCode 等 agent
+- Docker 镜像含 NVIDIA 专用与 AMD ROCm 版本，支持 Cloudflare HTTPS 远程访问
 
 ## 适用场景
 
-- 在本地桌面运行并微调开源模型
-- 把本地模型接入 Claude Code/Codex 等 agent 工作流
-- 通过 Web UI 在 LAN 或远程访问本地模型服务
-- 在 Colab/Kaggle notebook 中免费训练模型并导出部署
+- 在本地桌面运行和对话开源大模型
+- 用自己的数据微调 LLM/扩散/TTS/嵌入模型并导出部署
+- 把本地模型作为 Claude Code、Codex 等 agent 的后端
+- 通过局域网或 HTTPS 远程访问自托管模型服务
 
 ## 场景标签
 
-`微调` `强化学习` `图像生成` `推理引擎` · 领域:内容生成
+`微调` `模型训练` `强化学习` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L4: Unsloth is the first desktop app to run and train models.
-> L73: ### Run & Build with AI
-> L84: * **Fine-tuning:** Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with no 
-> L114: Unsloth can be used in three ways: **Unsloth Desktop**, the desktop app; **Unsloth Studio**, the web UI; or **Unsl
+> L74: * Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-
+> L115: Unsloth can be used in three ways: **Unsloth Desktop**, the desktop app; **Unsloth Studio**, the web UI; or **Unsl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "unslothai/unsloth 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 79193 --> 84319
-    line [79620, 79699, 79746, 79792, 79843, 79904, 79987, 80099, 80250, 80310, 80380, 80431, 80501, 80571, 80637, 80695, 80866, 81165, 81630, 82180, 82954, 83231, 83500, 83715, 83892]
+    title "unslothai/unsloth 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 79171 --> 84567
+    line [79620, 79699, 79746, 79792, 79843, 79904, 79987, 80099, 80250, 80310, 80380, 80431, 80501, 80571, 80637, 80695, 80866, 81165, 81630, 82180, 82954, 83231, 83500, 83715, 83892, 84118]
 ```
 
-2026-11-16 79,620 → 2026-12-15 83,892（+4,272）
+2026-11-17 79,620 → 2026-12-16 84,118（+4,498）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f400d8758a0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `88259885c5ac` · [字段定义](../../DATASET.md)*

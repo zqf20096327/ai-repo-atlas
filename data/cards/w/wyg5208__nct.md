@@ -1,6 +1,6 @@
 # wyg5208/nct
 
-⭐ 540 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/wyg5208/nct) · [官网](https://neuroconscious.link/) · 组织维护 · 中文 README
+⭐ 496 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/wyg5208/nct) · [官网](https://neuroconscious.link/) · 组织维护 · 中文 README
 
 **融合神经科学理论的意识建模研究框架，面向科研**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wyg5208/nct 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 539 --> 543
-    line [541, 542, 540, 540]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 492 --> 546
+    line [541, 542, 540, 496]
 ```
 
-2026-11-16 541 → 2026-12-15 540（-1）
+2026-11-17 541 → 2026-12-16 496（-45）
 
 
 ---

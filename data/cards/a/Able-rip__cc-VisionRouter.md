@@ -1,6 +1,6 @@
 # Able-rip/cc-VisionRouter
 
-⭐ 76 · JavaScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Able-rip/cc-VisionRouter) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Able-rip/cc-VisionRouter) · 个人维护 · 中文 README
 
 **Claude Code 透明代理：含图请求自动分流到多模态模型，防长任务崩断**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Able-rip/cc-VisionRouter 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 66 --> 77
+    line [76, 67]
 ```
 
-2026-11-16 76 → 2026-12-15 76（+0）
+2026-11-17 76 → 2026-12-16 67（-9）
 
 
 ---

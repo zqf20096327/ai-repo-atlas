@@ -1,6 +1,6 @@
 # openvinotoolkit/openvino_notebooks
 
-⭐ 3,265 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/openvinotoolkit/openvino_notebooks) · [官网](https://openvinotoolkit.github.io/openvino_notebooks/) · 组织维护 · 中文 README
+⭐ 3,266 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/openvinotoolkit/openvino_notebooks) · [官网](https://openvinotoolkit.github.io/openvino_notebooks/) · 组织维护 · 中文 README
 
 **OpenVINO 推理工具包的 Jupyter notebook 教程集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openvinotoolkit/openvino_notebooks 星数(近 18 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
+    title "openvinotoolkit/openvino_notebooks 星数(近 19 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 3241 --> 3268
-    line [3243, 3245, 3246, 3247, 3251, 3252, 3253, 3254, 3255, 3257, 3258, 3259, 3260, 3262, 3263, 3264, 3266, 3265]
+    line [3243, 3245, 3246, 3247, 3251, 3252, 3253, 3254, 3255, 3257, 3258, 3259, 3260, 3262, 3263, 3264, 3266, 3265, 3266]
 ```
 
-2026-11-16 3,243 → 2026-12-15 3,265（+22）
+2026-11-17 3,243 → 2026-12-16 3,266（+23）
 
 
 ---

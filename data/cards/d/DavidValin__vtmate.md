@@ -1,6 +1,6 @@
 # DavidValin/vtmate
 
-⭐ 12 · Rust · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/DavidValin/vtmate) · [官网](https://github.com/DavidValin/vtmate) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/DavidValin/vtmate) · [官网](https://github.com/DavidValin/vtmate) · 个人维护
 
 **终端本地语音 AI 对话工具：41 语言低延迟语音交互**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DavidValin/vtmate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 12（+0）
 
 
 ---

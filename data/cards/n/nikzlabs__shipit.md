@@ -1,6 +1,6 @@
 # nikzlabs/shipit
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nikzlabs/shipit) · [官网](https://ship-it.ai/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nikzlabs/shipit) · [官网](https://ship-it.ai/) · 组织维护
 
 **自托管聊天式 IDE：在沙箱容器中运行编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nikzlabs/shipit 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-15 10（+0）
+2026-12-13 10 → 2026-12-16 10（+0）
 
 
 ---

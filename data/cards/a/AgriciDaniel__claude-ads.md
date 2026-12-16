@@ -1,10 +1,10 @@
 # AgriciDaniel/claude-ads
 
-⭐ 11,759 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AgriciDaniel/claude-ads) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 11,792 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AgriciDaniel/claude-ads) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**广告投放团队的付费媒体审计 Claude 技能：诊断浪费与预算问题**
+**面向广告投放团队的 Claude Code 付费媒体审计技能插件**
 
-面向代理机构、顾问与企业营销团队的付费媒体运营插件/技能，覆盖 Google、Meta 等 12 个广告平台。读取广告账户 CSV 导出或 API 数据，运行确定性的浪费、预算与 MER 诊断，按来源核查的对照清单对 Google/Meta 账户评分，输出带证据覆盖率的版本化 JSON/Markdown/HTML/PDF 报告。默认只读，变更需显式批准并带 diff 预览与回滚检查；Google/Meta 为完整诊断层，其余平台为结构化审计或建议层。
+以 Claude Code 插件/Agent Skill 形式分发的付费媒体运营工具，覆盖 12 个广告平台（Google、Meta 为 Tier-1，含 17 项打分控制项），其余平台提供结构化审计或通用 CSV 诊断。核心机制：先运行确定性 Python 诊断再由 LLM 综合陈述，每项检查输出 pass/fail/unknown/not_applicable 四种结果并附证据；默认只读，改动需显式批准。提供 CLI 完整安装与 claude.ai 纯 Markdown ZIP 两种运行层级，报告可渲染为 Markdown/HTML/PDF。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 12 个广告平台的审计技能，各平台有独立控制参考与能力清单
-- 确定性 Python 诊断先于文本生成，每项检查输出 pass/fail/unknown/not_applicable
-- Google/Meta 17 个来源核查控制项，>=60% 证据覆盖率门槛
-- 默认只读，变更草稿不改动账户，支持 SHA256 校验的发布包
+- 确定性 Python 诊断先于 LLM 陈述，输出带证据的 pass/fail/unknown 结果
+- Google/Meta 17 项 source-grounded 控制项打分，≥60% 证据覆盖门槛
+- 默认只读，改动以草稿形式给出，不直接变更广告账户
+- 支持 Claude Code、Codex、Cursor、Windsurf、Gemini 等多宿主安装
 
 ## 适用场景
 
-- 审计 Google/Meta 广告账户的浪费花费与预算节奏问题
+- 对 Google/Meta 广告账户 CSV 导出做浪费与预算诊断审计
 - 计算 MER、nCAC、盈亏平衡 ROAS 等投放数学指标
-- 用 CSV 导出生成带证据的审计报告（Markdown/HTML/PDF）
-- 为 Claude Code、Codex、claude.ai 等宿主安装统一技能
+- 生成活动概念、文案与创意简报
+- 为代理机构/客户批量产出带证据的审计报告
 
 ## 场景标签
 
- · 领域:营销/广告投放自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Paid Ads (formerly Claude Ads) is a free, open source paid-media operations plugin for Claude Code, Codex, `claude.a
 > L38: 3. Run `/paid-ads:ads audit google` (or `/paid-ads:ads audit meta` / `/paid-ads:ads audit all`). Deterministic Pyth
+> L60: |**Tier 1 (Active Scoring & Full Diagnostics)**|Google Ads, Meta Ads|Forgiving UI-CSV and GAQL ingestion (`AccountS
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/claude-ads 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 11027 --> 11825
-    line [11093, 11114, 11137, 11160, 11190, 11210, 11236, 11278, 11333, 11367, 11393, 11404, 11425, 11455, 11489, 11508, 11540, 11561, 11588, 11620, 11672, 11696, 11723, 11738, 11759]
+    title "AgriciDaniel/claude-ads 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 11024 --> 11861
+    line [11093, 11114, 11137, 11160, 11190, 11210, 11236, 11278, 11333, 11367, 11393, 11404, 11425, 11455, 11489, 11508, 11540, 11561, 11588, 11620, 11672, 11696, 11723, 11738, 11759, 11792]
 ```
 
-2026-11-16 11,093 → 2026-12-15 11,759（+666）
+2026-11-17 11,093 → 2026-12-16 11,792（+699）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `7fd0d58669d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f3dabe8a3404` · [字段定义](../../DATASET.md)*

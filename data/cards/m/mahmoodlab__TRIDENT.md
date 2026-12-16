@@ -1,6 +1,6 @@
 # mahmoodlab/TRIDENT
 
-⭐ 671 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/mahmoodlab/TRIDENT) · [官网](https://trident-docs.readthedocs.io) · 组织维护
+⭐ 672 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/mahmoodlab/TRIDENT) · [官网](https://trident-docs.readthedocs.io) · 组织维护
 
 **病理全切片图像的大规模处理工具包，产出组织分割与特征嵌入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahmoodlab/TRIDENT 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 659 --> 672
-    line [660, 663, 664, 666, 667, 668, 669, 671, 670, 671]
+    title "mahmoodlab/TRIDENT 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 659 --> 673
+    line [660, 663, 664, 666, 667, 668, 669, 671, 670, 671, 672]
 ```
 
-2026-11-16 660 → 2026-12-15 671（+11）
+2026-11-17 660 → 2026-12-16 672（+12）
 
 
 ---

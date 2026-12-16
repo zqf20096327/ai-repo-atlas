@@ -1,6 +1,6 @@
 # geovanneb/meetlaud
 
-⭐ 7 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/geovanneb/meetlaud) · 个人维护
+⭐ 7 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/geovanneb/meetlaud) · 个人维护
 
 **iOS/Android 离线会议记录应用：录音、转写、区分说话人、摘要与提问全在本机**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "geovanneb/meetlaud 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15"]
+    title "geovanneb/meetlaud 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7]
+    line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-11-21 3 → 2026-12-15 7（+4）
+2026-11-21 3 → 2026-12-16 7（+4）
 
 
 ---

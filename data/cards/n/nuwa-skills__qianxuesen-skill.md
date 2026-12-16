@@ -1,6 +1,6 @@
 # nuwa-skills/qianxuesen-skill
 
-⭐ 13 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/qianxuesen-skill) · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/qianxuesen-skill) · 个人维护 · 中文 README
 
 **让 AI agent 以钱学森视角思考的 persona 技能包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nuwa-skills/qianxuesen-skill 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

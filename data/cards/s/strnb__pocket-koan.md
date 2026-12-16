@@ -1,6 +1,6 @@
 # strnb/pocket-koan
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/strnb/pocket-koan) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/strnb/pocket-koan) · 个人维护
 
 **在 Android 手机本地运行的 OpenCode 订阅 AI 代理客户端**
 
@@ -46,12 +46,12 @@ Pocket Koan 是一个 Android 应用，把代理循环完整运行在手机上�
 ```mermaid
 xychart-beta
     title "strnb/pocket-koan 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # uscensusbureau/us-census-bureau-data-api-mcp
 
-⭐ 109 · TypeScript · CC0-1.0 · 推送 2026-03-13 · [GitHub](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) · [官网](https://www.census.gov) · 组织维护
+⭐ 108 · TypeScript · CC0-1.0 · 推送 2026-03-13 · [GitHub](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) · [官网](https://www.census.gov) · 组织维护
 
 **连接 AI 助手与美国人口普查局官方统计数据的 MCP 服务器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "uscensusbureau/us-census-bureau-data-api-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-10", "2026-12-16"]
     y-axis "stars" 106 --> 110
-    line [107, 108, 109, 109]
+    line [107, 108, 109, 108]
 ```
 
-2026-11-16 107 → 2026-12-15 109（+2）
+2026-11-17 107 → 2026-12-16 108（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # rankseg/rankseg
 
-⭐ 75 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/rankseg/rankseg) · [官网](https://rankseg.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 76 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/rankseg/rankseg) · [官网](https://rankseg.readthedocs.io/) · 组织维护 · 中文 README
 
 **分割模型的后处理库：免重训优化 Dice/IoU 输出**
 
@@ -46,12 +46,12 @@ RankSEG 是一个 Python 后处理库，用度量感知的解码替换分割模�
 ```mermaid
 xychart-beta
     title "rankseg/rankseg 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76]
 ```
 
-2026-11-16 74 → 2026-12-15 75（+1）
+2026-11-17 74 → 2026-12-16 76（+2）
 
 
 ---

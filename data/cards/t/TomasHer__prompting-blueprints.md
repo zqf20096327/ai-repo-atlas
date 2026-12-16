@@ -1,6 +1,6 @@
 # TomasHer/prompting-blueprints
 
-⭐ 26 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/TomasHer/prompting-blueprints) · [官网](https://tomasher.github.io/prompting-blueprints/) · 个人维护
+⭐ 25 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/TomasHer/prompting-blueprints) · [官网](https://tomasher.github.io/prompting-blueprints/) · 个人维护
 
 **Agentic AI 提示词模式与工作流战术的策展知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TomasHer/prompting-blueprints 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 23 --> 27
-    line [24, 26, 26]
+    line [24, 26, 25]
 ```
 
-2026-11-16 24 → 2026-12-15 26（+2）
+2026-11-17 24 → 2026-12-16 25（+1）
 
 
 ---

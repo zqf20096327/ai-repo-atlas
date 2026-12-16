@@ -1,6 +1,6 @@
 # olivertazuecobaraza-olipite/vera
 
-⭐ 3 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/olivertazuecobaraza-olipite/vera) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/olivertazuecobaraza-olipite/vera) · 个人维护
 
 **用自然语言描述任务，本地 LLM 生成终端命令的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "olivertazuecobaraza-olipite/vera 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 3（+0）
 
 
 ---

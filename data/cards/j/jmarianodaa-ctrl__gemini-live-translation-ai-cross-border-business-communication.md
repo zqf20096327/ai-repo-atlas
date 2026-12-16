@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication
 
-⭐ 87 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 82 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **关于 AI 实时语音翻译在跨境业务中应用的文章**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 9 --> 94
-    line [16, 25, 36, 43, 59, 80, 87, 87]
+    line [16, 25, 36, 43, 59, 80, 87, 82]
 ```
 
-2026-12-04 16 → 2026-12-15 87（+71）
+2026-12-04 16 → 2026-12-16 82（+66）
 
 
 ---

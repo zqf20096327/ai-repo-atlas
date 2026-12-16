@@ -1,6 +1,6 @@
 # vobase/vobase
 
-⭐ 62 · TypeScript · MIT · 推送 2026-08-05 · [GitHub](https://github.com/vobase/vobase) · 组织维护
+⭐ 63 · TypeScript · MIT · 推送 2026-08-05 · [GitHub](https://github.com/vobase/vobase) · 组织维护
 
 **面向 AI 编程代理的全栈 TypeScript 应用框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vobase/vobase 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63]
 ```
 
-2026-11-16 61 → 2026-12-15 62（+1）
+2026-11-17 61 → 2026-12-16 63（+2）
 
 
 ---

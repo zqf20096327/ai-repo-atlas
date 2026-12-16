@@ -1,6 +1,6 @@
 # ItsDaxi/webchat-harness
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ItsDaxi/webchat-harness) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ItsDaxi/webchat-harness) · 个人维护
 
 **让 DeepSeek/Qwen 网页聊天直接操作本机文件的浏览器扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ItsDaxi/webchat-harness 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 14 --> 21
-    line [15, 17, 18, 19, 20, 20]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 14 --> 22
+    line [15, 17, 18, 19, 20, 21]
 ```
 
-2026-11-16 15 → 2026-12-15 20（+5）
+2026-11-17 15 → 2026-12-16 21（+6）
 
 
 ---

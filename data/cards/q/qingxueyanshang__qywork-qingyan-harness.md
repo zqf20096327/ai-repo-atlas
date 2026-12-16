@@ -1,6 +1,6 @@
 # qingxueyanshang/qywork-qingyan-harness
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 个人维护 · 中文 README
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 个人维护 · 中文 README
 
 **多模型多Agent协作的轻量化开源Agent Harness工作台**
 
@@ -47,12 +47,12 @@ QyWork 是一个桌面工作台形态的 Agent Harness：模型负责推理，�
 ```mermaid
 xychart-beta
     title "qingxueyanshang/qywork-qingyan-harness 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 20 --> 35
-    line [21, 23, 27, 28, 29, 30, 31, 34, 34]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 20 --> 38
+    line [21, 23, 27, 28, 29, 30, 31, 34, 37]
 ```
 
-2026-11-26 21 → 2026-12-15 34（+13）
+2026-11-26 21 → 2026-12-16 37（+16）
 
 
 ---

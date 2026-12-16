@@ -1,6 +1,6 @@
 # lastreload/mnemonic-proxy
 
-⭐ 86 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
 
 **为编码 agent 管理上下文窗口的本地代理：逐字存档、按需召回**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lastreload/mnemonic-proxy 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 74 --> 87
-    line [75, 77, 80, 81, 82, 83, 84, 85, 86, 86]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 74 --> 88
+    line [75, 77, 80, 81, 82, 83, 84, 85, 86, 87]
 ```
 
-2026-11-16 75 → 2026-12-15 86（+11）
+2026-11-17 75 → 2026-12-16 87（+12）
 
 
 ---

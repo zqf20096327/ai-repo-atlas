@@ -1,6 +1,6 @@
 # nanoAgentTeam/research-claw
 
-⭐ 139 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/nanoAgentTeam/research-claw) · 组织维护 · 中文 README
+⭐ 134 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/nanoAgentTeam/research-claw) · 组织维护 · 中文 README
 
 **自托管的科研 AI 助手：管论文、搜文献、追截止期**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nanoAgentTeam/research-claw 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 137 --> 140
-    line [138, 139, 139]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 133 --> 140
+    line [138, 139, 134]
 ```
 
-2026-11-16 138 → 2026-12-15 139（+1）
+2026-11-17 138 → 2026-12-16 134（-4）
 
 
 ---

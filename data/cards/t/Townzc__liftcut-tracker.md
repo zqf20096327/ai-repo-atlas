@@ -1,6 +1,6 @@
 # Townzc/liftcut-tracker
 
-⭐ 90 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Townzc/liftcut-tracker) · [官网](https://www.liftcuttracker.com/) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Townzc/liftcut-tracker) · [官网](https://www.liftcuttracker.com/) · 个人维护 · 中文 README
 
 **开源健身/饮食/身体数据追踪应用，带确认制的 AI 计划生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Townzc/liftcut-tracker 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 65 --> 92
+    line [89, 90, 67]
 ```
 
-2026-11-16 89 → 2026-12-15 90（+1）
+2026-11-17 89 → 2026-12-16 67（-22）
 
 
 ---

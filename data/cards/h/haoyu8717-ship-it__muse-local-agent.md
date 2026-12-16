@@ -1,6 +1,6 @@
 # haoyu8717-ship-it/muse-local-agent
 
-⭐ 10 · Shell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/haoyu8717-ship-it/muse-local-agent) · 个人维护
+⭐ 14 · Shell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/haoyu8717-ship-it/muse-local-agent) · 个人维护
 
 **让 Muse AI 代理把 Windows PC、Linux 云 VM 和 Android 手机当一套系统操作的技能配方**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haoyu8717-ship-it/muse-local-agent 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 7, 8, 9, 10]
+    title "haoyu8717-ship-it/muse-local-agent 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 15
+    line [3, 4, 5, 6, 7, 8, 9, 10, 14]
 ```
 
-2026-11-20 3 → 2026-12-15 10（+7）
+2026-11-20 3 → 2026-12-16 14（+11）
 
 
 ---

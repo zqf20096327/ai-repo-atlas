@@ -1,6 +1,6 @@
 # dynamiq-ai/pragmatiq
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/dynamiq-ai/pragmatiq) · [官网](https://pragmatiq.getdynamiq.ai) · 组织维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/dynamiq-ai/pragmatiq) · [官网](https://pragmatiq.getdynamiq.ai) · 组织维护
 
 **银行业行为基础模型开源实现：把用户事件史转为嵌入并支持下游任务**
 
@@ -47,12 +47,12 @@ PRAGMA 论文（arXiv:2604.08649）的独立开源实现，面向研究人员、
 ```mermaid
 xychart-beta
     title "dynamiq-ai/pragmatiq 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 62 --> 66
-    line [63, 64, 65, 65]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 62 --> 67
+    line [63, 64, 65, 66]
 ```
 
-2026-11-16 63 → 2026-12-15 65（+2）
+2026-11-17 63 → 2026-12-16 66（+3）
 
 
 ---

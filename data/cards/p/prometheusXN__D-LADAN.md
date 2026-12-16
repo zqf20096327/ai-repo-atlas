@@ -1,6 +1,6 @@
 # prometheusXN/D-LADAN
 
-⭐ 19 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/prometheusXN/D-LADAN) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/prometheusXN/D-LADAN) · 个人维护
 
 **法律判决预测模型代码：区分易混淆法条与罪名**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "prometheusXN/D-LADAN 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 20（+1）
 
 
 ---

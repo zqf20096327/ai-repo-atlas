@@ -1,6 +1,6 @@
 # Igualguana/AUTOCAD-ELECTRICAL-MCP
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-04-15 · [GitHub](https://github.com/Igualguana/AUTOCAD-ELECTRICAL-MCP) · 个人维护
+⭐ 27 · Python · AGPL-3.0 · 推送 2026-04-15 · [GitHub](https://github.com/Igualguana/AUTOCAD-ELECTRICAL-MCP) · 个人维护
 
 **用自然语言控制 AutoCAD Electrical 的 MCP 服务器与本地 Web 控制台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Igualguana/AUTOCAD-ELECTRICAL-MCP 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-03", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-03", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 25, 26, 27]
 ```
 
-2026-11-16 23 → 2026-12-15 26（+3）
+2026-11-17 23 → 2026-12-16 27（+4）
 
 
 ---

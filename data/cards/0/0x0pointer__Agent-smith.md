@@ -1,6 +1,6 @@
 # 0x0pointer/Agent-smith
 
-⭐ 167 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 组织维护
+⭐ 168 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 组织维护
 
 **给授权渗透测试者的 AI hacking agent：自动执行侦察到报告的渗透流程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "0x0pointer/Agent-smith 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 158 --> 168
-    line [159, 160, 161, 162, 166, 167]
+    title "0x0pointer/Agent-smith 星数(近 7 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 158 --> 169
+    line [159, 160, 161, 162, 166, 167, 168]
 ```
 
-2026-11-29 159 → 2026-12-15 167（+8）
+2026-11-29 159 → 2026-12-16 168（+9）
 
 
 ---

@@ -1,10 +1,10 @@
 # sgl-project/sglang
 
-⭐ 39,805 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sgl-project/sglang) · [官网](https://sglang.io) · 组织维护
+⭐ 39,866 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sgl-project/sglang) · [官网](https://sglang.io) · 组织维护
 
-**面向 LLM/多模态模型的推理服务框架**
+**面向开发者的 LLM/多模态推理服务框架**
 
-开源推理框架，覆盖大语言模型、视觉语言模型与扩散模型，面向 agentic 工作负载、大规模服务与 RL rollout 场景优化。内置 SGLang Diffusion 引擎支持图像、视频、音频与动作生成；SGLang Omni 提供语音模型服务（TTS/ASR）。通过 Docker 镜像或 Python 包安装，支持 NVIDIA、AMD、TPU、Apple Silicon、华为昇腾等多类硬件平台，由 LMSYS 托管维护。
+开源推理框架，覆盖大语言、视觉语言与扩散模型，面向 agentic 负载、大规模服务与 RL rollout 场景；内置 SGLang Diffusion 引擎提供图像、视频、音频与动作生成。通过 Docker 镜像或 pip/uv 安装，提供文档、Cookbook 与按硬件平台给出的启动命令，并维护包含扩散、语音、投机解码、RL 训练集成与部署编排的周边生态。由 LMSYS 托管，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -26,38 +26,39 @@
 
 ## 能力要点
 
-- 支持 LLM、视觉语言与扩散模型的服务
-- 内置 SGLang Diffusion：图像/视频/音频/动作生成引擎
-- 覆盖 NVIDIA/AMD/TPU/Intel/Apple Silicon/昇腾等多平台硬件
-- 配套生态：SpecForge 投机解码训练、多个 RL 框架集成 rollout
+- 支持 LLM、视觉语言与扩散模型的推理服务
+- 覆盖 NVIDIA/AMD/TPU/Intel/Apple Silicon/华为昇腾等多平台硬件
+- 内置 SGLang Diffusion 引擎与 SGLang Omni 语音服务（TTS/ASR）
+- 配套生态：SpecForge、SGLang-TorchTPU、SGL-JAX 等
 
 ## 适用场景
 
-- 部署大语言模型推理服务并进行路由与负载均衡扩展
-- 为 RL 训练框架提供 rollout 生成
-- 在多种加速硬件上运行多模态模型推理
+- 为 agent 应用部署大规模模型推理服务
+- 在 TPU/昇腾等异构硬件上运行模型服务
+- 为 RL 训练框架提供 rollout 生成后端
+- 部署图像/视频/音频生成模型
 
 ## 场景标签
 
-`推理引擎` `图像生成` `强化学习` · 领域:内容生成
+`推理引擎` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L15: SGLang is an open-source inference framework for large language, vision-language, and diffusion models, optimized f
-> L71: |Deployment and Orchestration|RBG, llm-d, Ray Serve, NVIDIA Dynamo|Deploy and scale SGLang inference services with 
+> L73: |Deployment and Orchestration|RBG, llm-d, Ray Serve, NVIDIA Dynamo|Deploy and scale SGLang inference services with 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sgl-project/sglang 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 38768 --> 39899
-    line [38953, 38987, 39040, 38862, 38885, 38905, 38937, 38990, 39065, 39102, 39135, 39164, 39184, 39227, 39295, 39351, 39410, 39442, 39469, 39545, 39638, 39680, 39721, 39776, 39805]
+    title "sgl-project/sglang 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 38762 --> 39966
+    line [38953, 38987, 39040, 38862, 38885, 38905, 38937, 38990, 39065, 39102, 39135, 39164, 39184, 39227, 39295, 39351, 39410, 39442, 39469, 39545, 39638, 39680, 39721, 39776, 39805, 39866]
 ```
 
-2026-11-16 38,953 → 2026-12-15 39,805（+852）
+2026-11-17 38,953 → 2026-12-16 39,866（+913）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `7b709aa6b900` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f0db74450b02` · [字段定义](../../DATASET.md)*

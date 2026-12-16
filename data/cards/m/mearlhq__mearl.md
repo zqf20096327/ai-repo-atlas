@@ -1,6 +1,6 @@
 # mearlhq/mearl
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
+⭐ 60 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
 
 **让 AI Agent 统一操作浏览器、桌面 App 与手机的接入层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mearlhq/mearl 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 53
-    line [16, 27, 37, 50]
+    title "mearlhq/mearl 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 12 --> 64
+    line [16, 27, 37, 50, 60]
 ```
 
-2026-12-12 16 → 2026-12-15 50（+34）
+2026-12-12 16 → 2026-12-16 60（+44）
 
 
 ---

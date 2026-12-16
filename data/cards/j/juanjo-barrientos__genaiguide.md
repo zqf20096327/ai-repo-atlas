@@ -1,6 +1,6 @@
 # juanjo-barrientos/genaiguide
 
-⭐ 15 · CC0-1.0 · 推送 2026-10-02 · [GitHub](https://github.com/juanjo-barrientos/genaiguide) · 个人维护
+⭐ 16 · CC0-1.0 · 推送 2026-10-02 · [GitHub](https://github.com/juanjo-barrientos/genaiguide) · 个人维护
 
 **西班牙语生成式 AI 进阶免费学习指南（311 页 PDF）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "juanjo-barrientos/genaiguide 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 16（+2）
 
 
 ---

@@ -43,13 +43,13 @@ NVIDIA AI City Challenge 第 7 届 Track1（多摄像头行人跟踪）的官方
 
 ```mermaid
 xychart-beta
-    title "yuntaeJ/SCIT-MCMT-Tracking 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "yuntaeJ/SCIT-MCMT-Tracking 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 56 --> 59
-    line [57, 58]
+    line [57, 58, 58]
 ```
 
-2026-11-16 57 → 2026-12-15 58（+1）
+2026-11-17 57 → 2026-12-16 58（+1）
 
 
 ---

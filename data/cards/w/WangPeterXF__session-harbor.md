@@ -1,6 +1,6 @@
 # WangPeterXF/session-harbor
 
-⭐ 85 · JavaScript · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/WangPeterXF/session-harbor) · [官网](https://wangpeterxf.github.io/session-harbor/) · 个人维护 · 中文 README
+⭐ 79 · JavaScript · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/WangPeterXF/session-harbor) · [官网](https://wangpeterxf.github.io/session-harbor/) · 个人维护 · 中文 README
 
 **本地优先的 Codex 会话备份/清理/恢复/跨设备上下文管理插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WangPeterXF/session-harbor 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 84 --> 87
-    line [86, 85, 85]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 78 --> 87
+    line [86, 85, 79]
 ```
 
-2026-11-16 86 → 2026-12-15 85（-1）
+2026-11-17 86 → 2026-12-16 79（-7）
 
 
 ---

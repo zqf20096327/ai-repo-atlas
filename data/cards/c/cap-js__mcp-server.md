@@ -1,6 +1,6 @@
 # cap-js/mcp-server
 
-⭐ 121 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/cap-js/mcp-server) · [官网](https://cap.cloud.sap/docs) · 组织维护
+⭐ 121 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cap-js/mcp-server) · [官网](https://cap.cloud.sap/docs) · 组织维护
 
 **供 AI 编码助手接入的 CAP 应用开发 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cap-js/mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 117 --> 122
     line [118, 119, 120, 121, 121]
 ```
 
-2026-11-16 118 → 2026-12-15 121（+3）
+2026-11-17 118 → 2026-12-16 121（+3）
 
 
 ---

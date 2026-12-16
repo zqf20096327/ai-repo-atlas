@@ -1,6 +1,6 @@
 # WebCoderT/olua
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/WebCoderT/olua) · [官网](http://yimw.cn) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WebCoderT/olua) · [官网](http://yimw.cn) · 个人维护 · 中文 README
 
 **AI 全程编写代码的 2D 网页 RPG 三端开源实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WebCoderT/olua 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 25 --> 32
-    line [26, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 25 --> 33
+    line [26, 28, 29, 30, 31, 32]
 ```
 
-2026-11-16 26 → 2026-12-15 31（+5）
+2026-11-17 26 → 2026-12-16 32（+6）
 
 
 ---

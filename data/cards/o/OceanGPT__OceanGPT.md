@@ -1,6 +1,6 @@
 # OceanGPT/OceanGPT
 
-⭐ 118 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/OceanGPT/OceanGPT) · [官网](http://OceanGPT.org/) · 组织维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/OceanGPT/OceanGPT) · [官网](http://OceanGPT.org/) · 组织维护 · 中文 README
 
 **面向海洋科学的领域大模型系列（沧渊），支持问答、图像解读与代码生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OceanGPT/OceanGPT 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 116 --> 120
+    line [117, 118, 119]
 ```
 
-2026-11-16 117 → 2026-12-15 118（+1）
+2026-11-17 117 → 2026-12-16 119（+2）
 
 
 ---

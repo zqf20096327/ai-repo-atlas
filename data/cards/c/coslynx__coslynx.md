@@ -46,12 +46,12 @@ Coslynx 的组织主页：核心产品 Content Factory 在用户本机与其自�
 ```mermaid
 xychart-beta
     title "coslynx/coslynx 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 17（+0）
 
 
 ---

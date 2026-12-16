@@ -1,6 +1,6 @@
 # abubakarsiddik31/zdr
 
-⭐ 32 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/abubakarsiddik31/zdr) · [官网](https://abubakar-siddik.com/guides/zero-data-retention-llm-providers) · 个人维护
+⭐ 33 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/abubakarsiddik31/zdr) · [官网](https://abubakar-siddik.com/guides/zero-data-retention-llm-providers) · 个人维护
 
 **LLM API 零数据保留（ZDR）知识参考：查各供应商政策**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "abubakarsiddik31/zdr 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-15"]
-    y-axis "stars" 30 --> 33
-    line [31, 32]
+    title "abubakarsiddik31/zdr 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-26 31 → 2026-12-15 32（+1）
+2026-11-26 31 → 2026-12-16 33（+2）
 
 
 ---

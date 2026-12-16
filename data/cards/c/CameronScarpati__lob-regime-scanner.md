@@ -1,6 +1,6 @@
 # CameronScarpati/lob-regime-scanner
 
-⭐ 19 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/CameronScarpati/lob-regime-scanner) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/CameronScarpati/lob-regime-scanner) · 个人维护
 
 **加密货币订单簿 HMM 状态识别管线与可视化仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CameronScarpati/lob-regime-scanner 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wmuj/PickBar
 
-⭐ 9 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wmuj/PickBar) · 个人维护 · 中文 README
+⭐ 16 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wmuj/PickBar) · 个人维护 · 中文 README
 
 **桌面用户的轻量 AI 划词翻译与截图识图工具栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wmuj/PickBar 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 7 --> 17
+    line [8, 9, 16]
 ```
 
-2026-12-05 8 → 2026-12-15 9（+1）
+2026-12-05 8 → 2026-12-16 16（+8）
 
 
 ---

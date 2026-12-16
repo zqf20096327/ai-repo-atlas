@@ -1,6 +1,6 @@
 # jutsuhq/swapjutsu-seedance-character-swap
 
-⭐ 13 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) · [官网](https://jutsustudio.com/swapjutsu/) · 组织维护
+⭐ 14 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) · [官网](https://jutsustudio.com/swapjutsu/) · 组织维护
 
 **Mac 上的视频角色替换应用：本地预处理，云端或自有 GPU 渲染**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jutsuhq/swapjutsu-seedance-character-swap 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-05", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-05", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-16 10 → 2026-12-15 13（+3）
+2026-11-17 10 → 2026-12-16 14（+4）
 
 
 ---

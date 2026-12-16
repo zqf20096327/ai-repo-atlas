@@ -1,6 +1,6 @@
 # ROCm/rocm-aic
 
-⭐ 20 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ROCm/rocm-aic) · [官网](https://rocm.github.io/rocm-aic/) · 组织维护
+⭐ 20 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ROCm/rocm-aic) · [官网](https://rocm.github.io/rocm-aic/) · 组织维护
 
 **AMD Instinct GPU 上的分离式 KV Cache LLM 推理栈**
 
@@ -45,12 +45,12 @@ ROCm 官方维护的分布式 KV-cache 推理栈：将 LLM 服务框架（源码
 ```mermaid
 xychart-beta
     title "ROCm/rocm-aic 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 20（+1）
 
 
 ---

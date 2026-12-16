@@ -1,6 +1,6 @@
 # yzsind/wodenbase
 
-⭐ 276 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
+⭐ 405 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
 **面向 AI agents 的 MySQL 兼容 HTAP 数据库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzsind/wodenbase 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 271 --> 277
-    line [272, 274, 276]
+    title "yzsind/wodenbase 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 259 --> 418
+    line [272, 274, 276, 405]
 ```
 
-2026-12-10 272 → 2026-12-15 276（+4）
+2026-12-10 272 → 2026-12-16 405（+133）
 
 
 ---

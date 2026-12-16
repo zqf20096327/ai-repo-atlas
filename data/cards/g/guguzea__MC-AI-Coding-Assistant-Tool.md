@@ -1,6 +1,6 @@
 # guguzea/MC-AI-Coding-Assistant-Tool
 
-⭐ 152 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/guguzea/MC-AI-Coding-Assistant-Tool) · 个人维护 · 中文 README
+⭐ 153 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/guguzea/MC-AI-Coding-Assistant-Tool) · 个人维护 · 中文 README
 
 **本地 MCP 工具库，让 AI 编程助手正确编写 Minecraft 模组**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guguzea/MC-AI-Coding-Assistant-Tool 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 139 --> 153
-    line [140, 141, 142, 143, 144, 147, 148, 149, 151, 152, 152]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 139 --> 154
+    line [140, 141, 142, 143, 144, 147, 148, 149, 151, 152, 153]
 ```
 
-2026-11-16 140 → 2026-12-15 152（+12）
+2026-11-17 140 → 2026-12-16 153（+13）
 
 
 ---

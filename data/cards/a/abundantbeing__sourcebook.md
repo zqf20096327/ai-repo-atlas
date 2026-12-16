@@ -1,6 +1,6 @@
 # abundantbeing/sourcebook
 
-⭐ 99 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/abundantbeing/sourcebook) · 个人维护
+⭐ 103 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/abundantbeing/sourcebook) · 个人维护
 
 **为 Hermes Desktop 提供带出处的本地研究笔记本插件**
 
@@ -45,13 +45,13 @@ Hermes Desktop 插件，由 Python agent 与 JavaScript 桌面两部分组成：
 
 ```mermaid
 xychart-beta
-    title "abundantbeing/sourcebook 星数(近 11 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 49 --> 103
-    line [53, 66, 74, 88, 89, 93, 95, 96, 97, 98, 99]
+    title "abundantbeing/sourcebook 星数(近 12 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 48 --> 108
+    line [53, 66, 74, 88, 89, 93, 95, 96, 97, 98, 99, 103]
 ```
 
-2026-11-29 53 → 2026-12-15 99（+46）
+2026-11-29 53 → 2026-12-16 103（+50）
 
 
 ---

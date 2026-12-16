@@ -1,6 +1,6 @@
 # Stable-yogi/sd-forge-krea2
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/Stable-yogi/sd-forge-krea2) · 个人维护
+⭐ 12 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/Stable-yogi/sd-forge-krea2) · 个人维护
 
 **在 Forge Neo 中本地运行 Krea 2 文生图模型的扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Stable-yogi/sd-forge-krea2 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

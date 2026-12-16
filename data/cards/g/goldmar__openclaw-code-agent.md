@@ -1,6 +1,6 @@
 # goldmar/openclaw-code-agent
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/goldmar/openclaw-code-agent) · [官网](https://www.npmjs.com/package/openclaw-code-agent) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/goldmar/openclaw-code-agent) · [官网](https://www.npmjs.com/package/openclaw-code-agent) · 个人维护
 
 **把 OpenClaw 聊天变成编码 agent 会话的控制插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "goldmar/openclaw-code-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-16 49 → 2026-12-15 50（+1）
+2026-11-17 49 → 2026-12-16 50（+1）
 
 
 ---

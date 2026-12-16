@@ -1,6 +1,6 @@
 # MakeSomeFakeNews/lemon-ecom
 
-⭐ 27 · Java · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/MakeSomeFakeNews/lemon-ecom) · [官网](https://makesomefakenews.github.io/lemon-ecom-website/) · 组织维护 · 中文 README
+⭐ 33 · Java · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/MakeSomeFakeNews/lemon-ecom) · [官网](https://makesomefakenews.github.io/lemon-ecom-website/) · 组织维护 · 中文 README
 
 **跨境卖家的开源可私有化部署 ERP，统一管理 11 平台店铺**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MakeSomeFakeNews/lemon-ecom 星数(近 15 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 1 --> 29
-    line [3, 4, 5, 7, 8, 9, 10, 13, 14, 16, 18, 22, 25, 26, 27]
+    title "MakeSomeFakeNews/lemon-ecom 星数(近 16 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 36
+    line [3, 4, 5, 7, 8, 9, 10, 13, 14, 16, 18, 22, 25, 26, 27, 33]
 ```
 
-2026-11-16 3 → 2026-12-15 27（+24）
+2026-11-17 3 → 2026-12-16 33（+30）
 
 
 ---

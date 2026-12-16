@@ -1,6 +1,6 @@
 # revolover00/scenelingo
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/revolover00/scenelingo) · [官网](https://t.me/SceneLingoo_bot) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/revolover00/scenelingo) · [官网](https://t.me/SceneLingoo_bot) · 个人维护
 
 **面向语言学习者的 Telegram 机器人：按 CEFR 等级推送电影片段学语言**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "revolover00/scenelingo 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-21 4 → 2026-12-15 5（+1）
+2026-11-21 4 → 2026-12-16 6（+2）
 
 
 ---

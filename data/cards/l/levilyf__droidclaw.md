@@ -1,6 +1,6 @@
 # levilyf/droidclaw
 
-⭐ 64 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/levilyf/droidclaw) · 个人维护
+⭐ 65 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/levilyf/droidclaw) · 个人维护
 
 **运行在 Android Termux 中的个人 AI agent，自然语言操控手机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "levilyf/droidclaw 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 59 --> 65
-    line [60, 61, 62, 63, 64, 64]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 59 --> 66
+    line [60, 61, 62, 63, 64, 65]
 ```
 
-2026-11-16 60 → 2026-12-15 64（+4）
+2026-11-17 60 → 2026-12-16 65（+5）
 
 
 ---

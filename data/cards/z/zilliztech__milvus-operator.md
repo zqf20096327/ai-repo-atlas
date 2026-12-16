@@ -1,6 +1,6 @@
 # zilliztech/milvus-operator
 
-⭐ 139 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/zilliztech/milvus-operator) · [官网](https://milvus.io) · 组织维护
+⭐ 141 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/zilliztech/milvus-operator) · [官网](https://milvus.io) · 组织维护
 
 **面向 Kubernetes 运维者的 Milvus 向量数据库部署管理器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zilliztech/milvus-operator 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 134 --> 140
-    line [135, 136, 137, 138, 139, 138, 139, 139]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 134 --> 142
+    line [135, 136, 137, 138, 139, 138, 139, 141]
 ```
 
-2026-11-16 135 → 2026-12-15 139（+4）
+2026-11-17 135 → 2026-12-16 141（+6）
 
 
 ---

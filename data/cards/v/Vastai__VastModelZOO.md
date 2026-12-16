@@ -1,6 +1,6 @@
 # Vastai/VastModelZOO
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Vastai/VastModelZOO) · [官网](https://vastai.github.io/VastModelZOO/) · 组织维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Vastai/VastModelZOO) · [官网](https://vastai.github.io/VastModelZOO/) · 组织维护 · 中文 README
 
 **瀚博训推芯片上的开源模型部署与训练示例库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vastai/VastModelZOO 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-10", "2026-12-16"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-16 29 → 2026-12-15 31（+2）
+2026-11-17 29 → 2026-12-16 31（+2）
 
 
 ---

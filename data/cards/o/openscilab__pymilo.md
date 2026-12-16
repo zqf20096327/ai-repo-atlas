@@ -44,13 +44,13 @@ PyMilo 是用于机器学习模型输入/输出的开源 Python 包：将 scikit
 
 ```mermaid
 xychart-beta
-    title "openscilab/pymilo 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "openscilab/pymilo 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 169 --> 172
-    line [170, 171]
+    line [170, 171, 171]
 ```
 
-2026-11-16 170 → 2026-12-15 171（+1）
+2026-11-17 170 → 2026-12-16 171（+1）
 
 
 ---

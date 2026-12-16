@@ -45,13 +45,13 @@ GoogleCloudPlatform 维护的 RAG 实验/评测框架：通过统一界面配置
 
 ```mermaid
 xychart-beta
-    title "google/rag-playground 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "google/rag-playground 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 52 --> 55
-    line [53, 54]
+    line [53, 54, 54]
 ```
 
-2026-11-16 53 → 2026-12-15 54（+1）
+2026-11-17 53 → 2026-12-16 54（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kiteretsu77/CodecOPSD
 
-⭐ 194 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
+⭐ 210 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
 
 **视频生成模型的条件 token 剪枝与自蒸馏加速库**
 
@@ -45,13 +45,13 @@ CodecOPSD 针对序列式生成器（MiniMax-H3 Ref2VA、MiniMax-H3-Image 等）
 
 ```mermaid
 xychart-beta
-    title "Kiteretsu77/CodecOPSD 星数(近 9 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 42 --> 207
-    line [55, 64, 85, 110, 144, 152, 176, 181, 194]
+    title "Kiteretsu77/CodecOPSD 星数(近 10 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 40 --> 225
+    line [55, 64, 85, 110, 144, 152, 176, 181, 194, 210]
 ```
 
-2026-12-05 55 → 2026-12-15 194（+139）
+2026-12-05 55 → 2026-12-16 210（+155）
 
 
 ---

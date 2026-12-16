@@ -1,6 +1,6 @@
 # lobehub/lobe-live2d-editor
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lobehub/lobe-live2d-editor) · [官网](https://live2d.lobehub.com/) · 组织维护 · 中文 README
+⭐ 80 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lobehub/lobe-live2d-editor) · [官网](https://live2d.lobehub.com/) · 组织维护 · 中文 README
 
 **把一张角色立绘在浏览器里变成可动的 Live2D 风格模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lobehub/lobe-live2d-editor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 76 --> 81
+    line [77, 80]
 ```
 
-2026-12-14 77 → 2026-12-15 77（+0）
+2026-12-14 77 → 2026-12-16 80（+3）
 
 
 ---

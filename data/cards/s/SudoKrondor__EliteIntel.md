@@ -1,6 +1,6 @@
 # SudoKrondor/EliteIntel
 
-⭐ 157 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SudoKrondor/EliteIntel) · 组织维护
+⭐ 157 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SudoKrondor/EliteIntel) · 组织维护
 
 **给 Elite Dangerous 玩家的 AI 语音副驾驶与数据分析助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SudoKrondor/EliteIntel 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    title "SudoKrondor/EliteIntel 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 150 --> 158
-    line [151, 152, 154, 155, 156, 157]
+    line [151, 152, 154, 155, 156, 157, 157]
 ```
 
-2026-11-16 151 → 2026-12-15 157（+6）
+2026-11-17 151 → 2026-12-16 157（+6）
 
 
 ---

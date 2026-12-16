@@ -1,6 +1,6 @@
 # GLips/enforced-architecture
 
-⭐ 12 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/GLips/enforced-architecture) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/GLips/enforced-architecture) · 个人维护
 
 **用 lint 规则约束 AI 编码代理的 TypeScript 架构规范目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GLips/enforced-architecture 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 12（+1）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 42 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供零公网 IP 加密组网与手机 PWA 远程操控**
 
@@ -45,12 +45,12 @@ DeepSeek Harness 的插件，将多台电脑通过 UDP 打洞与端到端加密�
 ```mermaid
 xychart-beta
     title "KyoMio/dsh-zen-remote 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 27 --> 43
-    line [28, 29, 30, 31, 32, 38, 40, 41, 42, 42]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 27 --> 44
+    line [28, 29, 30, 31, 32, 38, 40, 41, 42, 43]
 ```
 
-2026-11-16 28 → 2026-12-15 42（+14）
+2026-11-17 28 → 2026-12-16 43（+15）
 
 
 ---

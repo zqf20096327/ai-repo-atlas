@@ -1,6 +1,6 @@
 # 6missedcalls/personal-finance-skill
 
-⭐ 34 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/6missedcalls/personal-finance-skill) · [官网](https://agentskills.io) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/6missedcalls/personal-finance-skill) · [官网](https://agentskills.io) · 个人维护
 
 **面向 AI agent 的个人金融技能包：75 个工具覆盖银行/交易/税务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "6missedcalls/personal-finance-skill 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-13", "2026-12-16"]
     y-axis "stars" 29 --> 36
-    line [30, 31, 32, 33, 34, 35, 34, 34]
+    line [30, 31, 32, 33, 34, 35, 34, 35]
 ```
 
-2026-11-16 30 → 2026-12-15 34（+4）
+2026-11-17 30 → 2026-12-16 35（+5）
 
 
 ---

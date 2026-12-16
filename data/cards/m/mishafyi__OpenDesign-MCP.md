@@ -1,6 +1,6 @@
 # mishafyi/OpenDesign-MCP
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mishafyi/OpenDesign-MCP) · [官网](https://www.npmjs.com/package/@mishafyi/opendesign-mcp) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mishafyi/OpenDesign-MCP) · [官网](https://www.npmjs.com/package/@mishafyi/opendesign-mcp) · 个人维护
 
 **为 AI agent 提供跨三个 UI 组件源搜索的 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mishafyi/OpenDesign-MCP 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-15 3（+0）
+2026-12-02 3 → 2026-12-16 4（+1）
 
 
 ---

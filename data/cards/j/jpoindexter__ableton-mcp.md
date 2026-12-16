@@ -1,6 +1,6 @@
 # jpoindexter/ableton-mcp
 
-⭐ 62 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
 
 **让 LLM 通过 MCP/REST 控制 Ableton Live 的工具集成（200+ 工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jpoindexter/ableton-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 59 --> 63
-    line [60, 61, 62, 62]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 59 --> 64
+    line [60, 61, 62, 63]
 ```
 
-2026-11-16 60 → 2026-12-15 62（+2）
+2026-11-17 60 → 2026-12-16 63（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DavidDingXu/hello-llm
 
-⭐ 42 · HTML · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/DavidDingXu/hello-llm) · [官网](https://daviddingxu.github.io/hello-llm/) · 组织维护 · 中文 README
+⭐ 41 · HTML · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/DavidDingXu/hello-llm) · [官网](https://daviddingxu.github.io/hello-llm/) · 组织维护 · 中文 README
 
 **LLM 入门图解课程：20 讲手写 92,352 参数小模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DavidDingXu/hello-llm 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-13", "2026-12-16"]
     y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    line [40, 41, 42, 41]
 ```
 
-2026-11-16 40 → 2026-12-15 42（+2）
+2026-11-17 40 → 2026-12-16 41（+1）
 
 
 ---

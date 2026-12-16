@@ -1,6 +1,6 @@
 # manassiradao368-tech/gemini-2-flash-thinking-api-guard
 
-⭐ 125 · 推送 2026-11-05 · [GitHub](https://github.com/manassiradao368-tech/gemini-2-flash-thinking-api-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 120 · 推送 2026-11-05 · [GitHub](https://github.com/manassiradao368-tech/gemini-2-flash-thinking-api-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向开发者的 GCP 扣费避坑指南，推介 CoreGold 商用卡方案**
 
@@ -44,12 +44,12 @@ README 以 Gemini 2.0 Flash Thinking 并发调用场景为背景，描述 GCP �
 ```mermaid
 xychart-beta
     title "manassiradao368-tech/gemini-2-flash-thinking-api-guard 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 55 --> 136
-    line [61, 71, 93, 117, 118, 119, 126, 130, 127, 125, 125]
+    line [61, 71, 93, 117, 118, 119, 126, 130, 127, 125, 120]
 ```
 
-2026-11-16 61 → 2026-12-15 125（+64）
+2026-11-17 61 → 2026-12-16 120（+59）
 
 
 ---

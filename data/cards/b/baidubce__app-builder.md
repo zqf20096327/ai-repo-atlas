@@ -1,6 +1,6 @@
 # baidubce/app-builder
 
-⭐ 588 · Python · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/baidubce/app-builder) · [官网](https://appbuilder.cloud.baidu.com/) · 组织维护 · 中文 README
+⭐ 587 · Python · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/baidubce/app-builder) · [官网](https://appbuilder.cloud.baidu.com/) · 组织维护 · 中文 README
 
 **百度千帆AppBuilder客户端SDK，助开发者搭建AI原生应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baidubce/app-builder 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 587 --> 589
-    line [588, 588]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 586 --> 589
+    line [588, 587]
 ```
 
-2026-11-16 588 → 2026-12-15 588（+0）
+2026-11-17 588 → 2026-12-16 587（-1）
 
 
 ---

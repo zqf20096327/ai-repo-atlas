@@ -1,6 +1,6 @@
 # THA-Embedded-Systems-Lab/soar_ros
 
-⭐ 22 · C++ · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/THA-Embedded-Systems-Lab/soar_ros) · [官网](https://tha-embedded-systems-lab.github.io/soar_ros/) · 组织维护
+⭐ 22 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/THA-Embedded-Systems-Lab/soar_ros) · [官网](https://tha-embedded-systems-lab.github.io/soar_ros/) · 组织维护
 
 **将 Soar 认知架构接入 ROS 2 的接口包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "THA-Embedded-Systems-Lab/soar_ros 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-16 21 → 2026-12-15 22（+1）
+2026-11-17 21 → 2026-12-16 22（+1）
 
 
 ---

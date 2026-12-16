@@ -1,6 +1,6 @@
 # 0xBallpoint/trapster-community
 
-⭐ 171 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/0xBallpoint/trapster-community) · [官网](https://docs.trapster.cloud/community/) · 个人维护
+⭐ 171 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/0xBallpoint/trapster-community) · [官网](https://docs.trapster.cloud/community/) · 个人维护
 
 **内网低交互蜜罐：伪造15种协议服务捕获入侵行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xBallpoint/trapster-community 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16"]
     y-axis "stars" 166 --> 173
     line [167, 168, 170, 171, 172, 171, 171]
 ```
 
-2026-11-16 167 → 2026-12-15 171（+4）
+2026-11-17 167 → 2026-12-16 171（+4）
 
 
 ---

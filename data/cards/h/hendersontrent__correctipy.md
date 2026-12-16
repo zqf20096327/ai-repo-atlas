@@ -1,6 +1,6 @@
 # hendersontrent/correctipy
 
-⭐ 13 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/hendersontrent/correctipy) · [官网](http://correctipy.readthedocs.io/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hendersontrent/correctipy) · [官网](http://correctipy.readthedocs.io/) · 个人维护
 
 **对相关样本上两个ML模型比较的校正统计检验Python库**
 
@@ -45,12 +45,12 @@ Python 库，实现 Nadeau and Bengio (2003) 提出的校正检验统计量，�
 ```mermaid
 xychart-beta
     title "hendersontrent/correctipy 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-09", "2026-12-16"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 13（+2）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

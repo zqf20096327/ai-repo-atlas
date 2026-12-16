@@ -1,6 +1,6 @@
 # lisamsung/agent-meme-forge
 
-⭐ 105 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/lisamsung/agent-meme-forge) · [官网](https://lisamsung.github.io/agent-meme-forge/) · 个人维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/lisamsung/agent-meme-forge) · [官网](https://lisamsung.github.io/agent-meme-forge/) · 个人维护 · 中文 README
 
 **把一张图或文字概念做成可发送的微信表情包的 Codex 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lisamsung/agent-meme-forge 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 101 --> 107
-    line [102, 103, 105, 106, 105, 105]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 98 --> 107
+    line [102, 103, 105, 106, 105, 99]
 ```
 
-2026-11-16 102 → 2026-12-15 105（+3）
+2026-11-17 102 → 2026-12-16 99（-3）
 
 
 ---

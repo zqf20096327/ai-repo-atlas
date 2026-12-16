@@ -1,6 +1,6 @@
 # tensorflow/model-optimization
 
-⭐ 1,585 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/tensorflow/model-optimization) · [官网](https://www.tensorflow.org/model_optimization) · 组织维护
+⭐ 1,585 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/tensorflow/model-optimization) · [官网](https://www.tensorflow.org/model_optimization) · 组织维护
 
 **面向 Keras/TensorFlow 的模型部署优化工具包（量化与剪枝）**
 
@@ -44,13 +44,13 @@ TensorFlow 官方维护的模型优化工具套件，提供面向新手与高级
 
 ```mermaid
 xychart-beta
-    title "tensorflow/model-optimization 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15"]
+    title "tensorflow/model-optimization 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 1582 --> 1588
-    line [1584, 1583, 1584, 1585, 1586, 1587, 1586, 1585]
+    line [1584, 1583, 1584, 1585, 1586, 1587, 1586, 1585, 1585]
 ```
 
-2026-11-16 1,584 → 2026-12-15 1,585（+1）
+2026-11-17 1,584 → 2026-12-16 1,585（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LarAIgent/larai-kit
 
-⭐ 18 · PHP · MIT · 推送 2026-05-24 · [GitHub](https://github.com/LarAIgent/larai-kit) · 组织维护
+⭐ 19 · PHP · MIT · 推送 2026-05-24 · [GitHub](https://github.com/LarAIgent/larai-kit) · 组织维护
 
 **给 Laravel 开发者的 RAG 与 AI Agent 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LarAIgent/larai-kit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

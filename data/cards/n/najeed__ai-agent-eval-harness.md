@@ -1,6 +1,6 @@
 # najeed/ai-agent-eval-harness
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/najeed/ai-agent-eval-harness) · [官网](https://najeed.github.io/ai-agent-eval-harness/) · 个人维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/najeed/ai-agent-eval-harness) · [官网](https://najeed.github.io/ai-agent-eval-harness/) · 个人维护
 
 **企业 AI agent 的评测与验证框架：核验行为、状态与合规**
 
@@ -46,12 +46,12 @@ AgentV 是面向企业业务工作流的多 agent 评测与验证 harness（Mult
 ```mermaid
 xychart-beta
     title "najeed/ai-agent-eval-harness 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-10", "2026-12-16"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-11-16 47 → 2026-12-15 49（+2）
+2026-11-17 47 → 2026-12-16 49（+2）
 
 
 ---

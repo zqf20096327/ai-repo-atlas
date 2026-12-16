@@ -1,6 +1,6 @@
 # d-studio-labs/d-studio
 
-⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/d-studio-labs/d-studio) · 组织维护
+⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/d-studio-labs/d-studio) · 组织维护
 
 **以代码写音乐的音乐框架：JS 定义曲目，SuperDirt 发声**
 
@@ -46,12 +46,12 @@ D-Studio 是一个“以代码写音乐”的框架：曲目是定义 BPM 与 pa
 ```mermaid
 xychart-beta
     title "d-studio-labs/d-studio 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-16 4 → 2026-12-15 5（+1）
+2026-11-17 4 → 2026-12-16 5（+1）
 
 
 ---

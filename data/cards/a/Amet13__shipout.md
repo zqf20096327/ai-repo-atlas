@@ -1,6 +1,6 @@
 # Amet13/shipout
 
-⭐ 27 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Amet13/shipout) · [官网](https://amet13.github.io/shipout/) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Amet13/shipout) · [官网](https://amet13.github.io/shipout/) · 个人维护
 
 **为研究者打包/检查 LaTeX 投稿源的 CLI 工具**
 
@@ -45,12 +45,12 @@ Rust 编写的 LaTeX 论文投稿工具，属 paperlock→overfull→proofback�
 ```mermaid
 xychart-beta
     title "Amet13/shipout 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-13 27 → 2026-12-15 27（+0）
+2026-12-13 27 → 2026-12-16 27（+0）
 
 
 ---

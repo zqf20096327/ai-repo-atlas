@@ -1,6 +1,6 @@
 # lmdk321321/GPT-Rankings
 
-⭐ 534 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/lmdk321321/GPT-Rankings) · [官网](https://share-codex.top) · 个人维护 · 中文 README
+⭐ 1,121 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/lmdk321321/GPT-Rankings) · [官网](https://share-codex.top) · 个人维护 · 中文 README
 
 **面向国内用户的 AI API 中转站排行榜（收录150站）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lmdk321321/GPT-Rankings 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 499 --> 537
-    line [502, 507, 510, 512, 516, 534]
+    title "lmdk321321/GPT-Rankings 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 441 --> 1182
+    line [502, 507, 510, 512, 516, 534, 1121]
 ```
 
-2026-12-09 502 → 2026-12-15 534（+32）
+2026-12-09 502 → 2026-12-16 1,121（+619）
 
 
 ---

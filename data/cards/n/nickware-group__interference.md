@@ -1,6 +1,6 @@
 # nickware-group/interference
 
-⭐ 14 · C++ · MIT · 推送 2026-04-19 · [GitHub](https://github.com/nickware-group/interference) · [官网](https://nickware.group/dev/indk/) · 组织维护
+⭐ 16 · C++ · MIT · 推送 2026-04-19 · [GitHub](https://github.com/nickware-group/interference) · [官网](https://nickware.group/dev/indk/) · 组织维护
 
 **基于神经生物学的 C++ 机器学习框架，含模型调试工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nickware-group/interference 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 16（+2）
 
 
 ---

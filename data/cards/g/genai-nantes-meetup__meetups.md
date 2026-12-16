@@ -1,6 +1,6 @@
 # genai-nantes-meetup/meetups
 
-⭐ 50 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/genai-nantes-meetup/meetups) · [官网](https://www.meetup.com/generative-ai-nantes/) · 组织维护
+⭐ 50 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/genai-nantes-meetup/meetups) · [官网](https://www.meetup.com/generative-ai-nantes/) · 组织维护
 
 **法国南特 GenAI 聚会的活动资料与日程索引**
 
@@ -45,12 +45,12 @@ GenAI Nantes 聚会（法国南特）的资源仓库：按日期列出 2023 年�
 ```mermaid
 xychart-beta
     title "genai-nantes-meetup/meetups 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-16 50 → 2026-12-15 50（+0）
+2026-11-17 50 → 2026-12-16 50（+0）
 
 
 ---

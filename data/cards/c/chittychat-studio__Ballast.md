@@ -1,6 +1,6 @@
 # chittychat-studio/Ballast
 
-⭐ 6 · HTML · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/chittychat-studio/Ballast) · [官网](https://github.com/chittychat-studio/Ballast#readme) · 个人维护
+⭐ 6 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/chittychat-studio/Ballast) · [官网](https://github.com/chittychat-studio/Ballast#readme) · 个人维护
 
 **让 AI 编码代理按指令清理 AI 工具遗留的磁盘与显存占用**
 
@@ -46,12 +46,12 @@ Ballast 本体是一组 Markdown 指令文件，由用户自己的 AI 编码代�
 ```mermaid
 xychart-beta
     title "chittychat-studio/Ballast 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-16 5 → 2026-12-15 6（+1）
+2026-11-17 5 → 2026-12-16 6（+1）
 
 
 ---

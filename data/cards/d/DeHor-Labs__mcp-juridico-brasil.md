@@ -1,6 +1,6 @@
 # DeHor-Labs/mcp-juridico-brasil
 
-⭐ 149 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DeHor-Labs/mcp-juridico-brasil) · [官网](https://juridico.dehor.dev) · 组织维护
+⭐ 150 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DeHor-Labs/mcp-juridico-brasil) · [官网](https://juridico.dehor.dev) · 组织维护
 
 **MCP 服务器：让 AI 助手接入巴西 DataJud 司法数据查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeHor-Labs/mcp-juridico-brasil 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 140 --> 150
-    line [141, 143, 144, 143, 144, 146, 147, 149, 149]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 140 --> 151
+    line [141, 143, 144, 143, 144, 146, 147, 149, 150]
 ```
 
-2026-11-16 141 → 2026-12-15 149（+8）
+2026-11-17 141 → 2026-12-16 150（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # helicalAI/helical
 
-⭐ 237 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/helicalAI/helical) · [官网](https://www.helical-ai.com/) · 组织维护
+⭐ 237 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/helicalAI/helical) · [官网](https://www.helical-ai.com/) · 组织维护
 
 **给计算生物学家：统一 Python 接口调用生物基础模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "helicalAI/helical 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 236 --> 239
     line [237, 238, 237, 238, 237, 237]
 ```
 
-2026-11-16 237 → 2026-12-15 237（+0）
+2026-11-17 237 → 2026-12-16 237（+0）
 
 
 ---

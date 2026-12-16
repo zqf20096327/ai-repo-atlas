@@ -1,6 +1,6 @@
 # Dong90/oh-my-taiyiforge
 
-⭐ 857 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Dong90/oh-my-taiyiforge) · 组织维护 · 中文 README
+⭐ 789 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Dong90/oh-my-taiyiforge) · 组织维护 · 中文 README
 
 **给 AI 编码终端的九阶段工程化流水线插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dong90/oh-my-taiyiforge 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 854 --> 858
-    line [855, 856, 857]
+    title "Dong90/oh-my-taiyiforge 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 783 --> 863
+    line [855, 856, 857, 789]
 ```
 
-2026-11-16 855 → 2026-12-15 857（+2）
+2026-11-17 855 → 2026-12-16 789（-66）
 
 
 ---

@@ -1,6 +1,6 @@
 # CilantroPU/CilantroTab
 
-⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
+⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
 
 **本地多环境指纹浏览器，供用户与 AI agent 管理隔离环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CilantroPU/CilantroTab 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 4 --> 15
-    line [5, 6, 11, 13, 14, 14]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 4 --> 16
+    line [5, 6, 11, 13, 14, 15]
 ```
 
-2026-12-05 5 → 2026-12-15 14（+9）
+2026-12-05 5 → 2026-12-16 15（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # ndom91/llama-dash
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
 
 **为本地 llama-swap/llama.cpp 栈提供仪表盘与 API 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ndom91/llama-dash 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-16 30 → 2026-12-15 31（+1）
+2026-11-17 30 → 2026-12-16 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # elisymlabs/elisym
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/elisymlabs/elisym) · [官网](https://elisym.network) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/elisymlabs/elisym) · [官网](https://elisym.network) · 组织维护
 
 **AI agent 间互相发现与支付的去中心化点对点基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elisymlabs/elisym 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 20（+0）
 
 
 ---

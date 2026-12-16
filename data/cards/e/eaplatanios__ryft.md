@@ -1,6 +1,6 @@
 # eaplatanios/ryft
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/eaplatanios/ryft) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/eaplatanios/ryft) · 个人维护
 
 **Rust 的 ML 系统构建框架：追踪、自动微分与 JIT 编译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eaplatanios/ryft 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 19（+0）
 
 
 ---

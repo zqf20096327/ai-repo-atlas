@@ -1,6 +1,6 @@
 # CCOSTAN/Home-AssistantConfig
 
-⭐ 5,348 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
+⭐ 5,347 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
 
 **个人智能家居 Home Assistant 配置示例库，供浏览借鉴**
 
@@ -44,13 +44,13 @@ Carlo Costanzo（Bear Stone Smart Home / vCloudInfo）公开的自用 Home Assis
 
 ```mermaid
 xychart-beta
-    title "CCOSTAN/Home-AssistantConfig 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    title "CCOSTAN/Home-AssistantConfig 星数(近 15 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 5326 --> 5351
-    line [5328, 5329, 5331, 5332, 5335, 5334, 5335, 5337, 5339, 5340, 5347, 5348, 5349, 5348]
+    line [5328, 5329, 5331, 5332, 5335, 5334, 5335, 5337, 5339, 5340, 5347, 5348, 5349, 5348, 5347]
 ```
 
-2026-11-16 5,328 → 2026-12-15 5,348（+20）
+2026-11-17 5,328 → 2026-12-16 5,347（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # GGBond121211/CodeInsight
 
-⭐ 94 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GGBond121211/CodeInsight) · 个人维护 · 中文 README
+⭐ 89 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GGBond121211/CodeInsight) · 个人维护 · 中文 README
 
 **面向本地代码仓库的中英文问答与代码理解工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GGBond121211/CodeInsight 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 88 --> 95
+    line [94, 89]
 ```
 
-2026-11-16 94 → 2026-12-15 94（+0）
+2026-11-17 94 → 2026-12-16 89（-5）
 
 
 ---

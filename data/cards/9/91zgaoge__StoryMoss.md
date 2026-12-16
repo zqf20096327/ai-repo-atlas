@@ -1,6 +1,6 @@
 # 91zgaoge/StoryMoss
 
-⭐ 81 · Rust · 推送 2026-12-09 · [GitHub](https://github.com/91zgaoge/StoryMoss) · [官网](https://storymoss.top) · 个人维护 · 中文 README
+⭐ 82 · Rust · 推送 2026-12-09 · [GitHub](https://github.com/91zgaoge/StoryMoss) · [官网](https://storymoss.top) · 个人维护 · 中文 README
 
 **给小说作者的 AI 导演式桌面创作系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "91zgaoge/StoryMoss 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-03", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-03", "2026-12-10", "2026-12-16"]
     y-axis "stars" 80 --> 84
-    line [82, 83, 82, 81, 81]
+    line [82, 83, 82, 81, 82]
 ```
 
-2026-11-16 82 → 2026-12-15 81（-1）
+2026-11-17 82 → 2026-12-16 82（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BA4RNJ/3pi-desk-for-claude-code
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BA4RNJ/3pi-desk-for-claude-code) · [官网](https://github.com/BA4RNJ/3pi-desk-for-claude-code#readme) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BA4RNJ/3pi-desk-for-claude-code) · [官网](https://github.com/BA4RNJ/3pi-desk-for-claude-code#readme) · 个人维护 · 中文 README
 
 **面向中文用户的 Claude Code 图形化桌面客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BA4RNJ/3pi-desk-for-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-16 5 → 2026-12-15 5（+0）
+2026-11-17 5 → 2026-12-16 5（+0）
 
 
 ---

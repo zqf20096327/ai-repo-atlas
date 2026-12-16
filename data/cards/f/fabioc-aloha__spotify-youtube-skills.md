@@ -1,6 +1,6 @@
 # fabioc-aloha/spotify-youtube-skills
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/fabioc-aloha/spotify-youtube-skills) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/fabioc-aloha/spotify-youtube-skills) · 个人维护
 
 **给 Claude 用户的 Spotify/YouTube 音乐技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fabioc-aloha/spotify-youtube-skills 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-07", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-07 18 → 2026-12-15 18（+0）
+2026-12-07 18 → 2026-12-16 19（+1）
 
 
 ---

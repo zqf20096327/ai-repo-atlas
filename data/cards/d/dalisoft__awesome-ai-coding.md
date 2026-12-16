@@ -1,6 +1,6 @@
 # dalisoft/awesome-ai-coding
 
-⭐ 50 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护 · 中文 README
+⭐ 50 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护 · 中文 README
 
 **按最低套餐价格分类的 AI 编码工具清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dalisoft/awesome-ai-coding 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 46 --> 51
     line [47, 48, 49, 50, 50]
 ```
 
-2026-11-16 47 → 2026-12-15 50（+3）
+2026-11-17 47 → 2026-12-16 50（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # GongZhiren/SubspacePathPruner
 
-⭐ 39 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/GongZhiren/SubspacePathPruner) · [官网](https://gongzhiren.github.io/SubspacePathPruner-website/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/GongZhiren/SubspacePathPruner) · [官网](https://gongzhiren.github.io/SubspacePathPruner-website/) · 个人维护
 
 **ICML 2026 推理时免训练 LLM 结构化剪枝工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GongZhiren/SubspacePathPruner 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 39]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 33 --> 41
+    line [40, 39, 34]
 ```
 
-2026-11-16 40 → 2026-12-15 39（-1）
+2026-11-17 40 → 2026-12-16 34（-6）
 
 
 ---

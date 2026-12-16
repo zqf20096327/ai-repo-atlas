@@ -1,6 +1,6 @@
 # 3DiVi/nuitrack-sdk
 
-⭐ 565 · C++ · 推送 2026-08-09 · [GitHub](https://github.com/3DiVi/nuitrack-sdk) · [官网](https://nuitrack.com) · 组织维护
+⭐ 564 · C++ · 推送 2026-08-09 · [GitHub](https://github.com/3DiVi/nuitrack-sdk) · [官网](https://nuitrack.com) · 组织维护
 
 **面向深度相机的 3D 骨骼/人体追踪 SDK，供开发者做动作应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "3DiVi/nuitrack-sdk 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-28", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-28", "2026-12-16"]
     y-axis "stars" 562 --> 566
-    line [563, 564, 565, 565]
+    line [563, 564, 565, 564]
 ```
 
-2026-11-16 563 → 2026-12-15 565（+2）
+2026-11-17 563 → 2026-12-16 564（+1）
 
 
 ---

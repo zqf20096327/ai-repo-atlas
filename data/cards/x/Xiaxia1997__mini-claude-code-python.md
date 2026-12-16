@@ -1,6 +1,6 @@
 # Xiaxia1997/mini-claude-code-python
 
-⭐ 25 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Xiaxia1997/mini-claude-code-python) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Xiaxia1997/mini-claude-code-python) · 个人维护 · 中文 README
 
 **给开发者：逐模块拆解并独立实现 Coding Agent 的 11 个核心机制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xiaxia1997/mini-claude-code-python 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 21 --> 26
+    line [25, 22]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 22（-3）
 
 
 ---

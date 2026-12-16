@@ -1,6 +1,6 @@
 # Aedelon/mlx-mast3r
 
-⭐ 12 · Python · 推送 2026-01-22 · [GitHub](https://github.com/Aedelon/mlx-mast3r) · 个人维护
+⭐ 13 · Python · 推送 2026-01-22 · [GitHub](https://github.com/Aedelon/mlx-mast3r) · 个人维护
 
 **在 Apple Silicon 上以 MLX 运行 MASt3R/DuneMASt3R 的 3D 重建库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aedelon/mlx-mast3r 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

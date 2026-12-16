@@ -46,12 +46,12 @@ Python SDK，提供由调用方驱动的 turn 循环：调用 FridayAgent.step()
 ```mermaid
 xychart-beta
     title "iml1111/friday 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

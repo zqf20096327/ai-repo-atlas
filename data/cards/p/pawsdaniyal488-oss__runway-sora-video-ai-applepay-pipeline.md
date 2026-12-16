@@ -1,6 +1,6 @@
 # pawsdaniyal488-oss/runway-sora-video-ai-applepay-pipeline
 
-⭐ 126 · 推送 2026-11-10 · [GitHub](https://github.com/pawsdaniyal488-oss/runway-sora-video-ai-applepay-pipeline) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 121 · 推送 2026-11-10 · [GitHub](https://github.com/pawsdaniyal488-oss/runway-sora-video-ai-applepay-pipeline) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教程：用 CoreGold 虚拟卡经 Apple Pay 订阅 Runway/Sora**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "pawsdaniyal488-oss/runway-sora-video-ai-applepay-pipeline 星数(近 18 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 24 --> 137
-    line [33, 37, 40, 50, 63, 84, 104, 107, 109, 111, 113, 115, 122, 128, 127, 128, 126, 126]
+    line [33, 37, 40, 50, 63, 84, 104, 107, 109, 111, 113, 115, 122, 128, 127, 128, 126, 121]
 ```
 
-2026-11-16 33 → 2026-12-15 126（+93）
+2026-11-17 33 → 2026-12-16 121（+88）
 
 
 ---

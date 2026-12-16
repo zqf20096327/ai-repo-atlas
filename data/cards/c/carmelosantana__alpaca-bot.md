@@ -46,12 +46,12 @@ WordPress 插件，在 wp-admin 内提供聊天屏幕、抽屉与区块编辑器
 ```mermaid
 xychart-beta
     title "carmelosantana/alpaca-bot 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

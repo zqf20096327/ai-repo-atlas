@@ -1,6 +1,6 @@
 # vllm-project/afd-plugin
 
-⭐ 258 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
+⭐ 259 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
 
 **面向 vLLM 的注意力-FFN 分离（AFD）外置插件**
 
@@ -44,13 +44,13 @@ afd-plugin 通过 vLLM 的通用插件入口点扩展 vLLM，提供插件自有�
 
 ```mermaid
 xychart-beta
-    title "vllm-project/afd-plugin 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 248 --> 259
-    line [249, 251, 252, 254, 256, 257, 258]
+    title "vllm-project/afd-plugin 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 248 --> 260
+    line [249, 251, 252, 254, 256, 257, 258, 259]
 ```
 
-2026-11-16 249 → 2026-12-15 258（+9）
+2026-11-17 249 → 2026-12-16 259（+10）
 
 
 ---

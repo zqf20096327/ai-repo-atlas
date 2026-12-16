@@ -1,6 +1,6 @@
 # pscly/a-api
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/a-api) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/a-api) · 个人维护 · 中文 README
 
 **把 New API 中转站接入 DSH 的网关插件：登录即建令牌同步模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pscly/a-api 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 12
-    line [7, 11]
+    title "pscly/a-api 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 14
+    line [7, 11, 13]
 ```
 
-2026-12-14 7 → 2026-12-15 11（+4）
+2026-12-14 7 → 2026-12-16 13（+6）
 
 
 ---

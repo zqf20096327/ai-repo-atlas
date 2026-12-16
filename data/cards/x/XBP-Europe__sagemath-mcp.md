@@ -1,6 +1,6 @@
 # XBP-Europe/sagemath-mcp
 
-⭐ 23 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/XBP-Europe/sagemath-mcp) · [官网](https://pypi.org/project/sagemath-mcp/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/XBP-Europe/sagemath-mcp) · [官网](https://pypi.org/project/sagemath-mcp/) · 组织维护
 
 **给 LLM 提供沙箱化 SageMath 数学能力的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XBP-Europe/sagemath-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-16"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-11-16 20 → 2026-12-15 23（+3）
+2026-11-17 20 → 2026-12-16 23（+3）
 
 
 ---

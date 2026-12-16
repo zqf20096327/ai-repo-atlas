@@ -1,6 +1,6 @@
 # FunplayAI/funplay-godot-mcp
 
-⭐ 61 · GDScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/FunplayAI/funplay-godot-mcp) · 组织维护 · 中文 README
+⭐ 62 · GDScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/FunplayAI/funplay-godot-mcp) · 组织维护 · 中文 README
 
 **Godot 编辑器 MCP 服务器：让 AI 客户端直接操作运行中的项目**
 
@@ -45,12 +45,12 @@ MIT 许可的 Godot 编辑器插件，内置 HTTP MCP 服务器（默认 127.0.0
 ```mermaid
 xychart-beta
     title "FunplayAI/funplay-godot-mcp 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 54 --> 62
-    line [55, 56, 57, 58, 59, 58, 59, 60, 61, 61]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 54 --> 63
+    line [55, 56, 57, 58, 59, 58, 59, 60, 61, 62]
 ```
 
-2026-11-16 55 → 2026-12-15 61（+6）
+2026-11-17 55 → 2026-12-16 62（+7）
 
 
 ---

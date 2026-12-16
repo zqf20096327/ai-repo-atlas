@@ -1,6 +1,6 @@
 # XingXingYuoos/sanqixian-llm-atlas
 
-⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/XingXingYuoos/sanqixian-llm-atlas) · [官网](https://sanqixian.com) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XingXingYuoos/sanqixian-llm-atlas) · [官网](https://sanqixian.com) · 个人维护 · 中文 README
 
 **LLM 架构核验知识库与显存/带宽测算 CLI 工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XingXingYuoos/sanqixian-llm-atlas 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-15"]
+    x-axis ["2026-12-04", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-15 4（+0）
+2026-12-04 4 → 2026-12-16 4（+0）
 
 
 ---

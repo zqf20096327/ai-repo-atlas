@@ -1,6 +1,6 @@
 # UniFlowMatch/UFM
 
-⭐ 363 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/UniFlowMatch/UFM) · [官网](https://uniflowmatch.github.io/) · 组织维护
+⭐ 364 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/UniFlowMatch/UFM) · [官网](https://uniflowmatch.github.io/) · 组织维护
 
 **统一光流与宽基线匹配的稠密图像对应估计模型（NeurIPS 2025）**
 
@@ -45,12 +45,12 @@ CMU 团队提出的端到端 transformer 模型 UFM，直接回归像素位移�
 ```mermaid
 xychart-beta
     title "UniFlowMatch/UFM 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 362 --> 364
-    line [363, 363]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 362 --> 365
+    line [363, 364]
 ```
 
-2026-11-16 363 → 2026-12-15 363（+0）
+2026-11-17 363 → 2026-12-16 364（+1）
 
 
 ---

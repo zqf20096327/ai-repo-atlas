@@ -1,6 +1,6 @@
 # samuhs/mad-science
 
-⭐ 4 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/samuhs/mad-science) · [官网](https://skills.sh/samuhs/mad-science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教编码 agent 以假设驱动方式做数据科学/ML 实验的 14 个技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # HMDSimDev/heartmorrow
 
-⭐ 186 · TypeScript · Unlicense · 推送 2026-08-18 · [GitHub](https://github.com/HMDSimDev/heartmorrow) · [官网](https://heartmorrow.com/) · 组织维护
+⭐ 187 · TypeScript · Unlicense · 推送 2026-08-18 · [GitHub](https://github.com/HMDSimDev/heartmorrow) · [官网](https://heartmorrow.com/) · 组织维护
 
 **本地优先的 AI 约会模拟游戏：用自有语言模型扮演角色谈恋爱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HMDSimDev/heartmorrow 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-12", "2026-12-16"]
     y-axis "stars" 185 --> 188
-    line [186, 187, 186, 186]
+    line [186, 187, 186, 187]
 ```
 
-2026-11-16 186 → 2026-12-15 186（+0）
+2026-11-17 186 → 2026-12-16 187（+1）
 
 
 ---

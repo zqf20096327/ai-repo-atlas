@@ -1,6 +1,6 @@
 # jueyi6/empstack
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jueyi6/empstack) · [官网](https://github.com/jueyi6/empstack#readme) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jueyi6/empstack) · [官网](https://github.com/jueyi6/empstack#readme) · 个人维护
 
 **为 Claude Code 用户提供工程工作流插件，节省 token**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jueyi6/empstack 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7]
+    title "jueyi6/empstack 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 7, 9]
 ```
 
-2026-12-03 3 → 2026-12-15 7（+4）
+2026-12-03 3 → 2026-12-16 9（+6）
 
 
 ---

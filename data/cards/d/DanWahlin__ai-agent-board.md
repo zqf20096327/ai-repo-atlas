@@ -1,6 +1,6 @@
 # DanWahlin/ai-agent-board
 
-⭐ 74 · TypeScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/DanWahlin/ai-agent-board) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/DanWahlin/ai-agent-board) · 个人维护
 
 **拖拽式看板，将编码任务分派给多种 AI coding agent 执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DanWahlin/ai-agent-board 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 74, 74]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 71 --> 76
+    line [72, 73, 74, 75]
 ```
 
-2026-11-16 72 → 2026-12-15 74（+2）
+2026-11-17 72 → 2026-12-16 75（+3）
 
 
 ---

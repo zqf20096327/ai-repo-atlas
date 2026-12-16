@@ -1,6 +1,6 @@
 # daniel-code/TubeViT
 
-⭐ 95 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/daniel-code/TubeViT) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/daniel-code/TubeViT) · 个人维护
 
 **TubeViT 视频分类模型的论文非官方 PyTorch 实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "daniel-code/TubeViT 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 94 --> 96
     line [95, 95]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 95（+0）
 
 
 ---

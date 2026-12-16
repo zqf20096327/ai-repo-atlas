@@ -1,6 +1,6 @@
 # italo-goncalves/geoML
 
-⭐ 118 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/italo-goncalves/geoML) · 个人维护
+⭐ 118 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/italo-goncalves/geoML) · 个人维护
 
 **地质空间建模 Python 库：机器学习实现空间插值与隐式建模**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "italo-goncalves/geoML 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
     y-axis "stars" 116 --> 119
     line [117, 118, 118]
 ```
 
-2026-11-16 117 → 2026-12-15 118（+1）
+2026-11-17 117 → 2026-12-16 118（+1）
 
 
 ---

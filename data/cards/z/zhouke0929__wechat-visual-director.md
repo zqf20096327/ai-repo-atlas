@@ -1,6 +1,6 @@
 # zhouke0929/wechat-visual-director
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/zhouke0929/wechat-visual-director) · [官网](https://zhouke0929.github.io/wechat-visual-director/) · 个人维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/zhouke0929/wechat-visual-director) · [官网](https://zhouke0929.github.io/wechat-visual-director/) · 个人维护 · 中文 README
 
 **微信公众号 AI 排版 Skill：Agent 把选题或 Markdown 做成可发布的推文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhouke0929/wechat-visual-director 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 20 --> 28
-    line [21, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 20 --> 29
+    line [21, 24, 25, 26, 27, 28]
 ```
 
-2026-11-16 21 → 2026-12-15 27（+6）
+2026-11-17 21 → 2026-12-16 28（+7）
 
 
 ---

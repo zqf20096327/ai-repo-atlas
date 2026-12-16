@@ -1,6 +1,6 @@
 # VIAME/VIAME
 
-⭐ 349 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
+⭐ 349 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
 
 **面向 DIY 人工智能的计算机视觉应用套件，覆盖检测/跟踪/标注**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VIAME/VIAME 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-15"]
+    title "VIAME/VIAME 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16"]
     y-axis "stars" 344 --> 350
-    line [346, 345, 346, 347, 348, 349]
+    line [346, 345, 346, 347, 348, 349, 349]
 ```
 
-2026-11-16 346 → 2026-12-15 349（+3）
+2026-11-17 346 → 2026-12-16 349（+3）
 
 
 ---

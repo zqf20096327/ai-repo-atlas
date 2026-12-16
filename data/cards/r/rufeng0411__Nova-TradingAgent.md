@@ -1,6 +1,6 @@
 # rufeng0411/Nova-TradingAgent
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/rufeng0411/Nova-TradingAgent) · [官网](https://rufeng0411.github.io/Nova-TradingAgent/) · 个人维护 · 中文 README
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/rufeng0411/Nova-TradingAgent) · [官网](https://rufeng0411.github.io/Nova-TradingAgent/) · 个人维护 · 中文 README
 
 **自托管 A 股多智能体研究工作台：15 个 agent 辩论产出结构化研报**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rufeng0411/Nova-TradingAgent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 21 --> 25
+    line [24, 22]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 22（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mii-llm/palingenesis
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mii-llm/palingenesis) · [官网](https://mii-llm.github.io/palingenesis/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mii-llm/palingenesis) · [官网](https://mii-llm.github.io/palingenesis/) · 组织维护
 
 **单配置训练 LLM 与 agent 的后训练框架（SFT/RL/蒸馏/DPO）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mii-llm/palingenesis 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 12 --> 15
-    line [13, 14]
+    title "mii-llm/palingenesis 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-12-14 13 → 2026-12-15 14（+1）
+2026-12-14 13 → 2026-12-16 15（+2）
 
 
 ---

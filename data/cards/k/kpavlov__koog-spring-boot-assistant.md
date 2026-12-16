@@ -1,6 +1,6 @@
 # kpavlov/koog-spring-boot-assistant
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kpavlov/koog-spring-boot-assistant) · [官网](https://kpavlov.github.io/koog-spring-boot-assistant/) · 个人维护
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kpavlov/koog-spring-boot-assistant) · [官网](https://kpavlov.github.io/koog-spring-boot-assistant/) · 个人维护
 
 **Kotlin+Spring Boot 构建的 Koog 框架 AI 聊天助手示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kpavlov/koog-spring-boot-assistant 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

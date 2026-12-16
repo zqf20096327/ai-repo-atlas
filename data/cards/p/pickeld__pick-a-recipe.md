@@ -1,6 +1,6 @@
 # pickeld/pick-a-recipe
 
-⭐ 64 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
 **自托管服务：把烹饪视频转成结构化食谱**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pickeld/pick-a-recipe 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-15"]
+    title "pickeld/pick-a-recipe 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 56 --> 65
-    line [57, 58, 59, 60, 61, 64]
+    line [57, 58, 59, 60, 61, 64, 64]
 ```
 
-2026-11-16 57 → 2026-12-15 64（+7）
+2026-11-17 57 → 2026-12-16 64（+7）
 
 
 ---

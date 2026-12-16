@@ -1,6 +1,6 @@
 # UncleK/dsh-think-translate
 
-⭐ 94 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
+⭐ 97 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
 
 **将 DeepSeek Harness 思维链与答案翻译为 8 种语言的插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）Web UI 的显示层翻译插件：把推理思维链、
 ```mermaid
 xychart-beta
     title "UncleK/dsh-think-translate 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 84 --> 95
-    line [85, 86, 87, 88, 89, 90, 91, 93, 94, 94]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 84 --> 98
+    line [85, 86, 87, 88, 89, 90, 91, 93, 94, 97]
 ```
 
-2026-11-16 85 → 2026-12-15 94（+9）
+2026-11-17 85 → 2026-12-16 97（+12）
 
 
 ---

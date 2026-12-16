@@ -1,6 +1,6 @@
 # chenshi723/hachineo
 
-⭐ 3 · Standard ML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
+⭐ 10 · Standard ML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
 
 **把安卓手机变成本地 AI 编程工作站的 App**
 
@@ -47,12 +47,12 @@ HachiNeo 是安卓原生 App，在手机/平板上运行官方未修改的 Antig
 ```mermaid
 xychart-beta
     title "chenshi723/hachineo 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 10（+7）
 
 
 ---

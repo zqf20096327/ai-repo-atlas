@@ -46,12 +46,12 @@ ICLR 2024 论文 EquiformerV2 的官方 PyTorch 实现：一种等变 Transforme
 ```mermaid
 xychart-beta
     title "atomicarchitects/equiformer_v2 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 353 --> 355
     line [354, 354]
 ```
 
-2026-11-16 354 → 2026-12-15 354（+0）
+2026-11-17 354 → 2026-12-16 354（+0）
 
 
 ---

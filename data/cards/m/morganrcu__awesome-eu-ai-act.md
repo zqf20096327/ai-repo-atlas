@@ -1,6 +1,6 @@
 # morganrcu/awesome-eu-ai-act
 
-⭐ 33 · 推送 2026-09-26 · [GitHub](https://github.com/morganrcu/awesome-eu-ai-act) · 个人维护
+⭐ 34 · 推送 2026-09-26 · [GitHub](https://github.com/morganrcu/awesome-eu-ai-act) · 个人维护
 
 **欧盟 AI 法案合规与 AI 治理工具策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "morganrcu/awesome-eu-ai-act 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    title "morganrcu/awesome-eu-ai-act 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-11-16 31 → 2026-12-15 33（+2）
+2026-11-17 31 → 2026-12-16 34（+3）
 
 
 ---

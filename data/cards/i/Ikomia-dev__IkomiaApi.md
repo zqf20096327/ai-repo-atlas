@@ -1,6 +1,6 @@
 # Ikomia-dev/IkomiaApi
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Ikomia-dev/IkomiaApi) · [官网](https://ikomia-dev.github.io/python-api-documentation/) · 组织维护
+⭐ 246 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Ikomia-dev/IkomiaApi) · [官网](https://ikomia-dev.github.io/python-api-documentation/) · 组织维护
 
 **数行代码部署计算机视觉算法的 Python 工作流库**
 
@@ -46,12 +46,12 @@ Ikomia API 是一个 Python 库，将研究算法封装为可部署任务：通�
 ```mermaid
 xychart-beta
     title "Ikomia-dev/IkomiaApi 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 245 --> 247
     line [246, 246]
 ```
 
-2026-11-16 246 → 2026-12-15 246（+0）
+2026-11-17 246 → 2026-12-16 246（+0）
 
 
 ---

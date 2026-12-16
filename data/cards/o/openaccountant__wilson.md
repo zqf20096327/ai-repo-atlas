@@ -1,6 +1,6 @@
 # openaccountant/wilson
 
-⭐ 57 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/openaccountant/wilson) · [官网](https://openaccountant.ai) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/openaccountant/wilson) · [官网](https://openaccountant.ai) · 组织维护
 
 **本地优先的 AI 记账 CLI：导入账单、AI 分类、预算与报表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openaccountant/wilson 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 51 --> 58
-    line [52, 54, 55, 56, 57, 57]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 51 --> 59
+    line [52, 54, 55, 56, 57, 58]
 ```
 
-2026-11-16 52 → 2026-12-15 57（+5）
+2026-11-17 52 → 2026-12-16 58（+6）
 
 
 ---

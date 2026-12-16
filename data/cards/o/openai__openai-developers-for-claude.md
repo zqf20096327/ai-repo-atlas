@@ -1,6 +1,6 @@
 # openai/openai-developers-for-claude
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openai/openai-developers-for-claude) · 组织维护
+⭐ 50 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openai/openai-developers-for-claude) · 组织维护
 
 **面向 Claude Code 的 OpenAI 开发者工作流插件包**
 
@@ -47,12 +47,12 @@ OpenAI 官方发布的 Claude Code 插件：捆绑公开的 OpenAI Docs MCP 服�
 ```mermaid
 xychart-beta
     title "openai/openai-developers-for-claude 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 42 --> 50
-    line [44, 43, 44, 45, 46, 47, 49, 49]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 42 --> 51
+    line [44, 43, 44, 45, 46, 47, 49, 50]
 ```
 
-2026-11-16 44 → 2026-12-15 49（+5）
+2026-11-17 44 → 2026-12-16 50（+6）
 
 
 ---

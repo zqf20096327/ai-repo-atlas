@@ -1,6 +1,6 @@
 # aadium/wheat-disease-detection
 
-⭐ 14 · 推送 2026-08-30 · [GitHub](https://github.com/aadium/wheat-disease-detection) · 个人维护
+⭐ 14 · 推送 2026-12-14 · [GitHub](https://github.com/aadium/wheat-disease-detection) · 个人维护
 
 **用 CNN 从小麦图像识别 4 类健康/病害状态的 Python 脚本**
 
@@ -45,12 +45,12 @@ Python 脚本实现基于 Keras Sequential 模型的卷积神经网络，对小�
 ```mermaid
 xychart-beta
     title "aadium/wheat-disease-detection 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon
 
-⭐ 11 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon) · 个人维护
+⭐ 12 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon) · 个人维护
 
 **Apple Silicon 上机器学习加速开源资源的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 10, 11, 12]
 ```
 
-2026-11-29 8 → 2026-12-15 11（+3）
+2026-11-29 8 → 2026-12-16 12（+4）
 
 
 ---

@@ -45,12 +45,12 @@ Operad Studio 是运行在本地的桌面式应用，通过浏览器连接本地
 ```mermaid
 xychart-beta
     title "fstt-collabs/operad-studio 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-12 4 → 2026-12-15 4（+0）
+2026-12-12 4 → 2026-12-16 4（+0）
 
 
 ---

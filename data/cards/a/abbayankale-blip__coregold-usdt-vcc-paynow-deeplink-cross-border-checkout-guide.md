@@ -1,6 +1,6 @@
 # abbayankale-blip/coregold-usdt-vcc-paynow-deeplink-cross-border-checkout-guide
 
-⭐ 121 · 推送 2026-11-19 · [GitHub](https://github.com/abbayankale-blip/coregold-usdt-vcc-paynow-deeplink-cross-border-checkout-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 116 · 推送 2026-11-19 · [GitHub](https://github.com/abbayankale-blip/coregold-usdt-vcc-paynow-deeplink-cross-border-checkout-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境付款用户的 CoreGold USDT 虚拟卡开卡与绑卡教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "abbayankale-blip/coregold-usdt-vcc-paynow-deeplink-cross-border-checkout-guide 星数(近 14 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 135
-    line [13, 36, 63, 78, 89, 105, 111, 114, 120, 124, 121, 122, 121, 121]
+    line [13, 36, 63, 78, 89, 105, 111, 114, 120, 124, 121, 122, 121, 116]
 ```
 
-2026-11-21 13 → 2026-12-15 121（+108）
+2026-11-21 13 → 2026-12-16 116（+103）
 
 
 ---

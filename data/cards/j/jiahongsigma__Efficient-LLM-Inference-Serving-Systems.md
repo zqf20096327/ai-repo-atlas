@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiahongsigma/Efficient-LLM-Inference-Serving-Systems 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-16 25 → 2026-12-15 26（+1）
+2026-11-17 25 → 2026-12-16 26（+1）
 
 
 ---

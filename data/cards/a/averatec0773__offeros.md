@@ -1,6 +1,6 @@
 # averatec0773/offeros
 
-⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/averatec0773/offeros) · [官网](https://github.com/averatec0773/offeros#readme) · 个人维护
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/averatec0773/offeros) · [官网](https://github.com/averatec0773/offeros#readme) · 个人维护
 
 **本地优先的求职申请 AI 代理：跟踪投递状态并代填 ATS 表单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "averatec0773/offeros 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 40 --> 47
+    line [46, 41]
 ```
 
-2026-11-16 46 → 2026-12-15 46（+0）
+2026-11-17 46 → 2026-12-16 41（-5）
 
 
 ---

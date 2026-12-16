@@ -1,6 +1,6 @@
 # he-yufeng/CodeABC
 
-⭐ 21 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/he-yufeng/CodeABC) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/he-yufeng/CodeABC) · 个人维护 · 中文 README
 
 **面向非程序员的 AI 代码阅读器：像读文章一样读懂代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "he-yufeng/CodeABC 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-16 20 → 2026-12-15 21（+1）
+2026-11-17 20 → 2026-12-16 22（+2）
 
 
 ---

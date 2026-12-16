@@ -1,6 +1,6 @@
 # awesome-mlss/awesome-mlss
 
-⭐ 3,037 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/awesome-mlss/awesome-mlss) · [官网](https://awesome-mlss.com) · 组织维护
+⭐ 3,038 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/awesome-mlss/awesome-mlss) · [官网](https://awesome-mlss.com) · 组织维护
 
 **机器学习暑期学校报名截止日期追踪清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awesome-mlss/awesome-mlss 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 3033 --> 3038
-    line [3036, 3035, 3034, 3035, 3036, 3037, 3037]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 3033 --> 3039
+    line [3036, 3035, 3034, 3035, 3036, 3037, 3038]
 ```
 
-2026-11-16 3,036 → 2026-12-15 3,037（+1）
+2026-11-17 3,036 → 2026-12-16 3,038（+2）
 
 
 ---

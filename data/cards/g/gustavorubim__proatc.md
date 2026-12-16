@@ -1,6 +1,6 @@
 # gustavorubim/proatc
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gustavorubim/proatc) · [官网](https://github.com/gustavorubim/proatc/releases/latest) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gustavorubim/proatc) · [官网](https://github.com/gustavorubim/proatc/releases/latest) · 个人维护
 
 **面向 X-Plane 12 飞行员的语音 AI 空管模拟应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gustavorubim/proatc 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

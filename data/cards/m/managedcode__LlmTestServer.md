@@ -1,6 +1,6 @@
 # managedcode/LlmTestServer
 
-⭐ 13 · C# · MIT · 推送 2026-10-28 · [GitHub](https://github.com/managedcode/LlmTestServer) · [官网](https://llmtest.managed-code.com) · 组织维护
+⭐ 13 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/managedcode/LlmTestServer) · [官网](https://llmtest.managed-code.com) · 组织维护
 
 **给 .NET 及多语言应用的确定性 LLM API 模拟测试服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "managedcode/LlmTestServer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

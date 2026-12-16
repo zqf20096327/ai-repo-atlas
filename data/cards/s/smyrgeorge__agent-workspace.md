@@ -1,6 +1,6 @@
 # smyrgeorge/agent-workspace
 
-⭐ 4 · Emacs Lisp · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/smyrgeorge/agent-workspace) · 个人维护
+⭐ 5 · Emacs Lisp · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/smyrgeorge/agent-workspace) · 个人维护
 
 **让多个编码 agent 以团队形式协作一个项目的 Emacs 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smyrgeorge/agent-workspace 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-07 3 → 2026-12-15 4（+1）
+2026-12-07 3 → 2026-12-16 5（+2）
 
 
 ---

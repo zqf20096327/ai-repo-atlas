@@ -1,6 +1,6 @@
 # Merserk/Caption-Creator
 
-⭐ 34 · JavaScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Merserk/Caption-Creator) · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Merserk/Caption-Creator) · 个人维护
 
 **Windows 桌面应用：本地生成图像打标与描述，用于数据集制作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Merserk/Caption-Creator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 35（+1）
 
 
 ---

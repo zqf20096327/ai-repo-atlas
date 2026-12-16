@@ -1,6 +1,6 @@
 # donghao95/TryCue
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/donghao95/TryCue) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/donghao95/TryCue) · 个人维护 · 中文 README
 
 **发布前把内容交给一组 AI 观众模拟试映并生成报告**
 
@@ -46,12 +46,12 @@ AI 内容试映工作台：用户输入标题、正文和图片，系统生成�
 ```mermaid
 xychart-beta
     title "donghao95/TryCue 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 18（-1）
 
 
 ---

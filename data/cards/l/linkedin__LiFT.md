@@ -1,6 +1,6 @@
 # linkedin/LiFT
 
-⭐ 174 · Scala · BSD-2-Clause · 推送 2025-12-19 · [GitHub](https://github.com/linkedin/LiFT) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向大规模 ML 工作流的公平性测量与偏差缓解库**
 
@@ -11,7 +11,7 @@ LinkedIn 开源的 Scala/Spark 库，用于在大规模机器学习工作流中�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

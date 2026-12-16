@@ -1,6 +1,6 @@
 # ai-gateways/awesome-free-ai-providers
 
-⭐ 14 · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/ai-gateways/awesome-free-ai-providers) · 个人维护
+⭐ 15 · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/ai-gateways/awesome-free-ai-providers) · 个人维护
 
 **托管 AI 模型 API 免费额度清单：额度、限制与数据条款**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-gateways/awesome-free-ai-providers 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 8 --> 15
-    line [9, 10, 11, 12, 13, 14]
+    title "ai-gateways/awesome-free-ai-providers 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 8 --> 16
+    line [9, 10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-16 9 → 2026-12-15 14（+5）
+2026-11-17 9 → 2026-12-16 15（+6）
 
 
 ---

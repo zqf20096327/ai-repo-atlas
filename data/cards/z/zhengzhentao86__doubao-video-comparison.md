@@ -1,6 +1,6 @@
 # zhengzhentao86/doubao-video-comparison
 
-⭐ 14 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhengzhentao86/doubao-video-comparison) · [官网](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhengzhentao86/doubao-video-comparison) · [官网](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc) · 个人维护 · 中文 README
 
 **短视频好差对比复盘 Skill：找规律并输出拍摄模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhengzhentao86/doubao-video-comparison 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 15
-    line [4, 7, 10, 14]
+    title "zhengzhentao86/doubao-video-comparison 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 22
+    line [4, 7, 10, 14, 21]
 ```
 
-2026-12-12 4 → 2026-12-15 14（+10）
+2026-12-12 4 → 2026-12-16 21（+17）
 
 
 ---

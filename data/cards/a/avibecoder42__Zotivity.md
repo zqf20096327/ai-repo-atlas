@@ -1,6 +1,6 @@
 # avibecoder42/Zotivity
 
-⭐ 27 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/avibecoder42/Zotivity) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/avibecoder42/Zotivity) · 个人维护
 
 **配合 Zotero 做文献检索、引用问答与文献综述的桌面应用**
 
@@ -46,12 +46,12 @@ Windows 桌面应用，与 Zotero 协同工作：通过 Zotero 本地 API 读取
 ```mermaid
 xychart-beta
     title "avibecoder42/Zotivity 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-16 27 → 2026-12-15 27（+0）
+2026-11-17 27 → 2026-12-16 27（+0）
 
 
 ---

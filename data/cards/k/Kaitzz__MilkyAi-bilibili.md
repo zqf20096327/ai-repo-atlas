@@ -1,6 +1,6 @@
 # Kaitzz/MilkyAi-bilibili
 
-⭐ 130 · Python · 推送 2026-10-04 · [GitHub](https://github.com/Kaitzz/MilkyAi-bilibili) · [官网](http://corneliazhang.me/milky/) · 个人维护 · 中文 README
+⭐ 129 · Python · 推送 2026-10-04 · [GitHub](https://github.com/Kaitzz/MilkyAi-bilibili) · [官网](http://corneliazhang.me/milky/) · 个人维护 · 中文 README
 
 **Bilibili 视频转笔记邮件服务的工程展示仓库（架构骨架）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kaitzz/MilkyAi-bilibili 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 124 --> 131
-    line [125, 127, 128, 129, 130, 130]
+    line [125, 127, 128, 129, 130, 129]
 ```
 
-2026-11-16 125 → 2026-12-15 130（+5）
+2026-11-17 125 → 2026-12-16 129（+4）
 
 
 ---

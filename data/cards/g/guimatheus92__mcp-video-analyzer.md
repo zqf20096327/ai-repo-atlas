@@ -1,6 +1,6 @@
 # guimatheus92/mcp-video-analyzer
 
-⭐ 144 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/guimatheus92/mcp-video-analyzer) · [官网](https://glama.ai/mcp/servers/guimatheus92/mcp-video-analyzer) · 个人维护
+⭐ 145 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/guimatheus92/mcp-video-analyzer) · [官网](https://glama.ai/mcp/servers/guimatheus92/mcp-video-analyzer) · 个人维护
 
 **MCP 视频分析服务器：为 AI agent 提供转录、关键帧、OCR 与元数据**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "guimatheus92/mcp-video-analyzer 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 125 --> 145
-    line [126, 128, 130, 131, 132, 133, 134, 136, 137, 138, 139, 140, 143, 144]
+    title "guimatheus92/mcp-video-analyzer 星数(近 15 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 125 --> 146
+    line [126, 128, 130, 131, 132, 133, 134, 136, 137, 138, 139, 140, 143, 144, 145]
 ```
 
-2026-11-16 126 → 2026-12-15 144（+18）
+2026-11-17 126 → 2026-12-16 145（+19）
 
 
 ---

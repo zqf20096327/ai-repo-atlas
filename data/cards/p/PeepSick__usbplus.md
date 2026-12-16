@@ -1,6 +1,6 @@
 # PeepSick/usbplus
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PeepSick/usbplus) · [官网](https://usbplus.peepsicklabs.com) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PeepSick/usbplus) · [官网](https://usbplus.peepsicklabs.com) · 组织维护
 
 **面向 agent 生态的技能安装与信任校验 CLI**
 
@@ -45,12 +45,12 @@ USB 是一个面向 AI agent 能力的目录与信任层工具：通过 CLI 在�
 ```mermaid
 xychart-beta
     title "PeepSick/usbplus 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-12-16"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 13（+2）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

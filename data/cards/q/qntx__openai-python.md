@@ -1,6 +1,6 @@
 # qntx/openai-python
 
-⭐ 262 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/qntx/openai-python) · [官网](https://pypi.org/project/x402-openai/) · 个人维护
+⭐ 262 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/qntx/openai-python) · [官网](https://pypi.org/project/x402-openai/) · 个人维护
 
 **带 x402 透明支付支持的 OpenAI Python 客户端替换库**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "qntx/openai-python 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 261 --> 263
     line [262, 262]
 ```
 
-2026-11-16 262 → 2026-12-15 262（+0）
+2026-11-17 262 → 2026-12-16 262（+0）
 
 
 ---

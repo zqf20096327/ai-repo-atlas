@@ -1,6 +1,6 @@
 # gahingwoo/charsiu
 
-⭐ 13 · C · GPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护 · 中文 README
+⭐ 12 · C · GPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护 · 中文 README
 
 **RK3576 NPU 上的主线上游 LLM 运行时，绕过厂商库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gahingwoo/charsiu 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    line [10, 11, 12, 13, 12]
 ```
 
-2026-11-26 10 → 2026-12-15 13（+3）
+2026-11-26 10 → 2026-12-16 12（+2）
 
 
 ---

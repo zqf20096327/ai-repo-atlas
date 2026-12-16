@@ -1,6 +1,6 @@
 # nl8590687/lemonclaw
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/nl8590687/lemonclaw) · [官网](https://lemonclaw.net/) · 个人维护 · 中文 README
+⭐ 58 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/nl8590687/lemonclaw) · [官网](https://lemonclaw.net/) · 个人维护 · 中文 README
 
 **自托管的 AI 数字员工 agent，接入模型与工具执行任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nl8590687/lemonclaw 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 57 --> 61
+    line [60, 58]
 ```
 
-2026-11-16 60 → 2026-12-15 60（+0）
+2026-11-17 60 → 2026-12-16 58（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ycl-2004/Wisp
 
-⭐ 168 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ycl-2004/Wisp) · 个人维护 · 中文 README
+⭐ 150 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ycl-2004/Wisp) · 个人维护 · 中文 README
 
 **读取屏幕与浏览器上下文的 macOS 菜单栏 AI 问答助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ycl-2004/Wisp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 167 --> 170
-    line [169, 168, 168]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 149 --> 170
+    line [169, 168, 150]
 ```
 
-2026-11-16 169 → 2026-12-15 168（-1）
+2026-11-17 169 → 2026-12-16 150（-19）
 
 
 ---

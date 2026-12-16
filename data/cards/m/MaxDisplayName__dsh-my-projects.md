@@ -1,6 +1,6 @@
 # MaxDisplayName/dsh-my-projects
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MaxDisplayName/dsh-my-projects) · [官网](https://www.npmjs.com/package/dsh-my-projects) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MaxDisplayName/dsh-my-projects) · [官网](https://www.npmjs.com/package/dsh-my-projects) · 个人维护 · 中文 README
 
 **DSH 插件：集中管理本地项目并联动 Obsidian 笔记与任务看板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MaxDisplayName/dsh-my-projects 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

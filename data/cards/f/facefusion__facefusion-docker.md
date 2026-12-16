@@ -1,6 +1,6 @@
 # facefusion/facefusion-docker
 
-⭐ 559 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
+⭐ 560 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
 
 **面部替换与唇形同步平台的 Docker 部署镜像**
 
@@ -44,13 +44,13 @@ FaceFusion 的 Docker 封装，提供 CPU、CUDA、TensorRT、ROCm 四种 compos
 
 ```mermaid
 xychart-beta
-    title "facefusion/facefusion-docker 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-15"]
+    title "facefusion/facefusion-docker 星数(近 7 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-16"]
     y-axis "stars" 557 --> 561
-    line [558, 560, 559, 558, 559, 560, 559, 559]
+    line [560, 559, 558, 559, 560, 559, 560]
 ```
 
-2026-11-15 558 → 2026-12-15 559（+1）
+2026-11-16 560 → 2026-12-16 560（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # boquila/boquilahub
 
-⭐ 233 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/boquila/boquilahub) · [官网](https://boquila.org/hub) · 个人维护
+⭐ 233 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/boquila/boquilahub) · [官网](https://boquila.org/hub) · 个人维护
 
 **跨平台运行自然保护监测 AI 模型的 GUI/TUI/CLI 应用**
 
@@ -47,12 +47,12 @@ BoquilaHUB 是一个跨平台应用，用于运行 AI 模型监测和保护自�
 ```mermaid
 xychart-beta
     title "boquila/boquilahub 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-15"]
+    x-axis ["2026-12-03", "2026-12-16"]
     y-axis "stars" 232 --> 234
     line [233, 233]
 ```
 
-2026-12-03 233 → 2026-12-15 233（+0）
+2026-12-03 233 → 2026-12-16 233（+0）
 
 
 ---

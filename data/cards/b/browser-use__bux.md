@@ -1,6 +1,6 @@
 # browser-use/bux
 
-⭐ 466 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/bux) · [官网](https://www.tiktok.com/@browser_use/video/7639824093721758989) · 组织维护
+⭐ 465 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/bux) · [官网](https://www.tiktok.com/@browser_use/video/7639824093721758989) · 组织维护
 
 **在自有 VPS 上 7x24 运行 Claude Code 浏览器代理的安装与托管方案**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "browser-use/bux 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-15"]
+    title "browser-use/bux 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 463 --> 468
-    line [464, 465, 464, 465, 466, 467, 466]
+    line [464, 465, 464, 465, 466, 467, 466, 465]
 ```
 
-2026-11-16 464 → 2026-12-15 466（+2）
+2026-11-17 464 → 2026-12-16 465（+1）
 
 
 ---

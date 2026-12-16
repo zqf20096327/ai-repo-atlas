@@ -1,6 +1,6 @@
 # nithin42/privacylens
 
-⭐ 36 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/nithin42/privacylens) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/nithin42/privacylens) · 个人维护
 
 **面向开发者的 ML 模型隐私漏洞审计库：检测训练数据泄露风险**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nithin42/privacylens 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 35 --> 39
-    line [38, 37, 36, 36]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 33 --> 70
+    line [38, 37, 36, 67]
 ```
 
-2026-11-16 38 → 2026-12-15 36（-2）
+2026-11-17 38 → 2026-12-16 67（+29）
 
 
 ---

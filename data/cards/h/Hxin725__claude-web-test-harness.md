@@ -1,6 +1,6 @@
 # Hxin725/claude-web-test-harness
 
-⭐ 46 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hxin725/claude-web-test-harness) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hxin725/claude-web-test-harness) · 个人维护 · 中文 README
 
 **Claude Code 驱动的多 agent UI 测试编排骨架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hxin725/claude-web-test-harness 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46]
+    title "Hxin725/claude-web-test-harness 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-02", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-16 43 → 2026-12-15 46（+3）
+2026-11-17 43 → 2026-12-16 47（+4）
 
 
 ---

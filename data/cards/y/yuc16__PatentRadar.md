@@ -1,6 +1,6 @@
 # yuc16/PatentRadar
 
-⭐ 75 · Python · 推送 2026-08-29 · [GitHub](https://github.com/yuc16/PatentRadar) · 个人维护 · 中文 README
+⭐ 70 · Python · 推送 2026-08-29 · [GitHub](https://github.com/yuc16/PatentRadar) · 个人维护 · 中文 README
 
 **输入专利公开号，自动产出竞品侵权分析报告的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuc16/PatentRadar 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 70 --> 76
-    line [71, 72, 73, 74, 75]
+    title "yuc16/PatentRadar 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-02", "2026-12-04", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 69 --> 76
+    line [71, 72, 73, 74, 75, 70]
 ```
 
-2026-11-16 71 → 2026-12-15 75（+4）
+2026-11-17 71 → 2026-12-16 70（-1）
 
 
 ---

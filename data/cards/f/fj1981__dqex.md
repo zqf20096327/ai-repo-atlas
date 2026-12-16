@@ -1,6 +1,6 @@
 # fj1981/dqex
 
-⭐ 87 · Go · MIT · 推送 2026-10-10 · [GitHub](https://github.com/fj1981/dqex) · 个人维护 · 中文 README
+⭐ 83 · Go · MIT · 推送 2026-10-10 · [GitHub](https://github.com/fj1981/dqex) · 个人维护 · 中文 README
 
 **离线优先的单文件数据库工作台，含 AI 辅助 SQL 生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fj1981/dqex 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 82 --> 88
+    line [87, 83]
 ```
 
-2026-11-16 87 → 2026-12-15 87（+0）
+2026-11-17 87 → 2026-12-16 83（-4）
 
 
 ---

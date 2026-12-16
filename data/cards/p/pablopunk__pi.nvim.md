@@ -1,6 +1,6 @@
 # pablopunk/pi.nvim
 
-⭐ 290 · Lua · MIT · 推送 2026-10-12 · [GitHub](https://github.com/pablopunk/pi.nvim) · 个人维护
+⭐ 291 · Lua · MIT · 推送 2026-10-12 · [GitHub](https://github.com/pablopunk/pi.nvim) · 个人维护
 
 **Neovim 插件：在编辑器内调用 pi CLI 编程 agent**
 
@@ -45,12 +45,12 @@ pi.nvim 是连接 Neovim 与命令行 AI agent pi 的插件，通过 :PiAsk / :P
 ```mermaid
 xychart-beta
     title "pablopunk/pi.nvim 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-16"]
     y-axis "stars" 287 --> 292
-    line [288, 289, 290, 291, 290, 290]
+    line [288, 289, 290, 291, 290, 291]
 ```
 
-2026-11-16 288 → 2026-12-15 290（+2）
+2026-11-17 288 → 2026-12-16 291（+3）
 
 
 ---

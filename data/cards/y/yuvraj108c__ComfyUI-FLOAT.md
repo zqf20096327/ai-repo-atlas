@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-FLOAT
 
-⭐ 274 · Python · 推送 2026-06-05 · [GitHub](https://github.com/yuvraj108c/ComfyUI-FLOAT) · 个人维护
+⭐ 272 · Python · 推送 2026-06-05 · [GitHub](https://github.com/yuvraj108c/ComfyUI-FLOAT) · 个人维护
 
 **ComfyUI 节点：音频驱动人像说话视频生成（FLOAT）**
 
@@ -43,12 +43,12 @@ FLOAT 论文（Generative Motion Latent Flow Matching for Audio-driven Talking P
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-FLOAT 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 272 --> 275
-    line [273, 274, 274]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 271 --> 275
+    line [273, 274, 272]
 ```
 
-2026-11-16 273 → 2026-12-15 274（+1）
+2026-11-17 273 → 2026-12-16 272（-1）
 
 
 ---

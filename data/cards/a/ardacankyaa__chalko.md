@@ -1,6 +1,6 @@
 # ardacankyaa/chalko
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ardacankyaa/chalko) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ardacankyaa/chalko) · [官网](https://ardacankyaa.github.io/chalko/) · 个人维护
 
 **为编码 agent 提供完成门禁：agent 停止前运行项目检查并回传失败**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ardacankyaa/chalko 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-15 3（+0）
+2026-12-09 3 → 2026-12-16 3（+0）
 
 
 ---

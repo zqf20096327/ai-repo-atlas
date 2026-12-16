@@ -1,6 +1,6 @@
 # Sev7eEn7/dsh-sieve
 
-⭐ 115 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Sev7eEn7/dsh-sieve) · [官网](https://www.npmjs.com/package/dsh-sieve) · 个人维护
+⭐ 107 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Sev7eEn7/dsh-sieve) · [官网](https://www.npmjs.com/package/dsh-sieve) · 个人维护
 
 **DSH 编码 agent 的上下文与 token 优化插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sev7eEn7/dsh-sieve 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 112 --> 116
-    line [113, 114, 115]
+    title "Sev7eEn7/dsh-sieve 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 106 --> 116
+    line [113, 114, 115, 107]
 ```
 
-2026-11-16 113 → 2026-12-15 115（+2）
+2026-11-17 113 → 2026-12-16 107（-6）
 
 
 ---

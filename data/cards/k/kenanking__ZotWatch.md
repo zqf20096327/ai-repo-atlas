@@ -1,6 +1,6 @@
 # kenanking/ZotWatch
 
-⭐ 13 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/kenanking/ZotWatch) · [官网](https://ehehe.cn/zotwatch/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/kenanking/ZotWatch) · [官网](https://ehehe.cn/zotwatch/) · 个人维护 · 中文 README
 
 **基于 Zotero 文库的个人文献推荐与监测系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kenanking/ZotWatch 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 12（-1）
 
 
 ---

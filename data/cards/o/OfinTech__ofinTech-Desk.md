@@ -1,6 +1,6 @@
 # OfinTech/ofinTech-Desk
 
-⭐ 110 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OfinTech/ofinTech-Desk) · [官网](https://ofintech.ai/) · 组织维护
+⭐ 111 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OfinTech/ofinTech-Desk) · [官网](https://ofintech.ai/) · 组织维护
 
 **面向财务会计团队的 AI 工作台：数字可溯源到凭证**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OfinTech/ofinTech-Desk 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 84 --> 112
-    line [86, 87, 89, 104, 108, 109, 110]
+    title "OfinTech/ofinTech-Desk 星数(近 8 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 84 --> 113
+    line [86, 87, 89, 104, 108, 109, 110, 111]
 ```
 
-2026-12-05 86 → 2026-12-15 110（+24）
+2026-12-05 86 → 2026-12-16 111（+25）
 
 
 ---

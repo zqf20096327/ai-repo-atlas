@@ -1,6 +1,6 @@
 # eunomia-bpf/KEN
 
-⭐ 44 · C · MIT · 推送 2026-11-14 · [GitHub](https://github.com/eunomia-bpf/KEN) · [官网](https://eunomia.dev/blogs/kgent/) · 组织维护
+⭐ 44 · C · MIT · 推送 2026-12-14 · [GitHub](https://github.com/eunomia-bpf/KEN) · [官网](https://eunomia.dev/blogs/kgent/) · 组织维护
 
 **用 LLM 将自然语言转成 eBPF 程序的研究 agent**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "eunomia-bpf/KEN 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-16 43 → 2026-12-15 44（+1）
+2026-11-17 43 → 2026-12-16 44（+1）
 
 
 ---

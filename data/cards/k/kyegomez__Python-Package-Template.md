@@ -1,6 +1,6 @@
 # kyegomez/Python-Package-Template
 
-⭐ 203 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kyegomez/Python-Package-Template) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 203 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kyegomez/Python-Package-Template) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **Python 包开发模板：预置文档、测试、CI 与代码质量工具链**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/Python-Package-Template 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
     y-axis "stars" 201 --> 204
     line [202, 203, 203]
 ```
 
-2026-11-16 202 → 2026-12-15 203（+1）
+2026-11-17 202 → 2026-12-16 203（+1）
 
 
 ---

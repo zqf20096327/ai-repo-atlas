@@ -1,6 +1,6 @@
 # idfkit/idfkit-mcp
 
-⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/idfkit/idfkit-mcp) · [官网](https://mcp.idfkit.com/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/idfkit/idfkit-mcp) · [官网](https://mcp.idfkit.com/) · 组织维护
 
 **让 AI 助手直接操作 EnergyPlus 建筑能耗模型的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "idfkit/idfkit-mcp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

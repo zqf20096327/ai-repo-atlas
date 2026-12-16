@@ -1,6 +1,6 @@
 # myunwang/ppt-report-skills
 
-⭐ 79 · HTML · MIT · 推送 2026-06-03 · [GitHub](https://github.com/myunwang/ppt-report-skills) · 个人维护 · 中文 README
+⭐ 76 · HTML · MIT · 推送 2026-06-03 · [GitHub](https://github.com/myunwang/ppt-report-skills) · 个人维护 · 中文 README
 
 **把数据汇报生成 16:9 网页 PPT 的 Claude Code skill/工程模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "myunwang/ppt-report-skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 75 --> 80
+    line [79, 76]
 ```
 
-2026-11-16 79 → 2026-12-15 79（+0）
+2026-11-17 79 → 2026-12-16 76（-3）
 
 
 ---

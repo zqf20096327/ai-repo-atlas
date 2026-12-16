@@ -1,6 +1,6 @@
 # freelancer/phabricator-mcp
 
-⭐ 21 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/freelancer/phabricator-mcp) · [官网](https://freelancer.github.io/phabricator-mcp/) · 组织维护
+⭐ 22 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/freelancer/phabricator-mcp) · [官网](https://freelancer.github.io/phabricator-mcp/) · 组织维护
 
 **封装 Phabricator Conduit API 的 MCP server，供 AI 客户端操作任务与代码审查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "freelancer/phabricator-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-16 19 → 2026-12-15 21（+2）
+2026-11-17 19 → 2026-12-16 22（+3）
 
 
 ---

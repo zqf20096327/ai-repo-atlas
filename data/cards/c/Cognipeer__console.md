@@ -1,6 +1,6 @@
 # Cognipeer/console
 
-⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Cognipeer/console) · [官网](https://docs.cognipeer.com/console/) · 组织维护
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Cognipeer/console) · [官网](https://docs.cognipeer.com/console/) · 组织维护
 
 **面向多租户组织的自托管 AI 网关与一体化控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cognipeer/console 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-03", "2026-12-16"]
     y-axis "stars" 27 --> 30
     line [28, 29, 28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

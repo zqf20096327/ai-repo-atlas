@@ -1,6 +1,6 @@
 # zc-xzc/embodied-ai-learning-handbook
 
-⭐ 81 · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/zc-xzc/embodied-ai-learning-handbook) · 个人维护 · 中文 README
+⭐ 82 · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/zc-xzc/embodied-ai-learning-handbook) · 个人维护 · 中文 README
 
 **具身智能系统性学习手册：17 目录 69 篇文档与 1800+ 资源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zc-xzc/embodied-ai-learning-handbook 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 70 --> 82
-    line [71, 72, 73, 74, 75, 76, 77, 79, 81]
+    title "zc-xzc/embodied-ai-learning-handbook 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 70 --> 83
+    line [71, 72, 73, 74, 75, 76, 77, 79, 81, 82]
 ```
 
-2026-11-16 71 → 2026-12-15 81（+10）
+2026-11-17 71 → 2026-12-16 82（+11）
 
 
 ---

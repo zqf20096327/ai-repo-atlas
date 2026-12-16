@@ -1,6 +1,6 @@
 # The-40-Thieves/reliquary-tc
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/The-40-Thieves/reliquary-tc) · [官网](https://docs.the40thieves.dev/reliquary-tc) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/The-40-Thieves/reliquary-tc) · [官网](https://docs.the40thieves.dev/reliquary-tc) · 组织维护
 
 **为 Obsidian 仓库提供带治理的 MCP 服务器：186 个工具经鉴权与审计访问**
 
@@ -47,12 +47,12 @@ reliquary-tc 是一个面向 Obsidian vault 的 Model Context Protocol 服务器
 ```mermaid
 xychart-beta
     title "The-40-Thieves/reliquary-tc 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-16"]
     y-axis "stars" 14 --> 20
     line [15, 17, 18, 19, 19]
 ```
 
-2026-11-30 15 → 2026-12-15 19（+4）
+2026-11-30 15 → 2026-12-16 19（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # mtkresearch/MR-Models
 
-⭐ 302 · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/mtkresearch/MR-Models) · 组织维护 · 中文 README
+⭐ 303 · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/mtkresearch/MR-Models) · 组织维护 · 中文 README
 
 **联发创新基地的繁体中文基础模型家族（Breeze 系列）**
 
@@ -45,12 +45,12 @@ MediaTek Research 发布的面向繁体中文使用者的开源模型集合：�
 ```mermaid
 xychart-beta
     title "mtkresearch/MR-Models 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-16"]
     y-axis "stars" 301 --> 304
-    line [303, 302, 303, 302, 302]
+    line [303, 302, 303, 302, 303]
 ```
 
-2026-11-16 303 → 2026-12-15 302（-1）
+2026-11-17 303 → 2026-12-16 303（+0）
 
 
 ---

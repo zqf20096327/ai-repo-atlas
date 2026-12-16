@@ -1,6 +1,6 @@
 # tzachbon/claude-model-router-hook
 
-⭐ 118 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/tzachbon/claude-model-router-hook) · [官网](https://tzachbon.github.io/claude-model-router-hook/) · 个人维护
+⭐ 120 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/tzachbon/claude-model-router-hook) · [官网](https://tzachbon.github.io/claude-model-router-hook/) · 个人维护
 
 **按任务复杂度为 Claude Code 自动切换模型档位的 hooks**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tzachbon/claude-model-router-hook 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 111 --> 119
-    line [112, 113, 114, 116, 117, 118, 118]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 111 --> 121
+    line [112, 113, 114, 116, 117, 118, 120]
 ```
 
-2026-11-16 112 → 2026-12-15 118（+6）
+2026-11-17 112 → 2026-12-16 120（+8）
 
 
 ---

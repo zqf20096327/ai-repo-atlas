@@ -45,12 +45,12 @@ THUNDER 是发表于 NeurIPS 2025 Datasets & Benchmarks Track 的瓦片级病理
 ```mermaid
 xychart-beta
     title "MICS-Lab/thunder 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 49 --> 52
     line [51, 50, 50]
 ```
 
-2026-11-16 51 → 2026-12-15 50（-1）
+2026-11-17 51 → 2026-12-16 50（-1）
 
 
 ---

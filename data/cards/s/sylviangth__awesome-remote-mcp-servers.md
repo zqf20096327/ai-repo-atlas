@@ -1,6 +1,6 @@
 # sylviangth/awesome-remote-mcp-servers
 
-⭐ 88 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sylviangth/awesome-remote-mcp-servers) · 组织维护
+⭐ 90 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sylviangth/awesome-remote-mcp-servers) · 组织维护
 
 **面向 AI 应用开发者的远程 MCP 服务器目录（259 个，按 13 类组织）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sylviangth/awesome-remote-mcp-servers 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 73 --> 90
-    line [74, 75, 77, 80, 81, 82, 84, 87, 88, 89, 88]
+    title "sylviangth/awesome-remote-mcp-servers 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 73 --> 91
+    line [74, 75, 77, 80, 81, 82, 84, 87, 88, 89, 88, 90]
 ```
 
-2026-11-16 74 → 2026-12-15 88（+14）
+2026-11-17 74 → 2026-12-16 90（+16）
 
 
 ---

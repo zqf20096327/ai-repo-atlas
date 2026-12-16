@@ -1,6 +1,6 @@
 # vuepont/elevenlabs-ui-vue
 
-⭐ 203 · Vue · MIT · 推送 2026-10-11 · [GitHub](https://github.com/vuepont/elevenlabs-ui-vue) · [官网](http://elevenlabs-ui-vue.com) · 个人维护
+⭐ 204 · Vue · MIT · 推送 2026-10-11 · [GitHub](https://github.com/vuepont/elevenlabs-ui-vue) · [官网](http://elevenlabs-ui-vue.com) · 个人维护
 
 **构建多模态语音 agent 的 Vue UI 组件库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vuepont/elevenlabs-ui-vue 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-09", "2026-12-15"]
+    title "vuepont/elevenlabs-ui-vue 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 201 --> 205
-    line [202, 203, 204, 203]
+    line [202, 203, 204, 203, 204]
 ```
 
-2026-11-16 202 → 2026-12-15 203（+1）
+2026-11-17 202 → 2026-12-16 204（+2）
 
 
 ---

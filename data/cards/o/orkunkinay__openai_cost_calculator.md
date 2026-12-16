@@ -1,6 +1,6 @@
 # orkunkinay/openai_cost_calculator
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/orkunkinay/openai_cost_calculator) · [官网](https://orkunkinay.github.io/openai_cost_calculator/) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/orkunkinay/openai_cost_calculator) · [官网](https://orkunkinay.github.io/openai_cost_calculator/) · 个人维护
 
 **计算 13 家 LLM API 调用精确美元成本的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "orkunkinay/openai_cost_calculator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # e3nn/e3nn-jax
 
-⭐ 237 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/e3nn/e3nn-jax) · 组织维护
+⭐ 237 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/e3nn/e3nn-jax) · 组织维护
 
 **基于 JAX 的 E3 等变神经网络库**
 
@@ -46,12 +46,12 @@ e3nn 的 JAX 实现，提供构建 E(3) 等变神经网络的组件库；核心�
 ```mermaid
 xychart-beta
     title "e3nn/e3nn-jax 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 236 --> 238
     line [237, 237]
 ```
 
-2026-11-16 237 → 2026-12-15 237（+0）
+2026-11-17 237 → 2026-12-16 237（+0）
 
 
 ---

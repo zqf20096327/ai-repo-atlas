@@ -1,6 +1,6 @@
 # gradient-divergence/agentic-retail-foundations
 
-⭐ 26 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/gradient-divergence/agentic-retail-foundations) · [官网](https://www.amazon.com/dp/1069422649) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/gradient-divergence/agentic-retail-foundations) · [官网](https://www.amazon.com/dp/1069422649) · 个人维护
 
 **《Foundations of Agentic AI for Retail》第三版配套可运行代码**
 
@@ -46,12 +46,12 @@ Fatih Nayebi 所著《Foundations of Agentic AI for Retail》（第三版，2026
 ```mermaid
 xychart-beta
     title "gradient-divergence/agentic-retail-foundations 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 27（+1）
 
 
 ---

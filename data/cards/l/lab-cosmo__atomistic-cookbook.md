@@ -1,6 +1,6 @@
 # lab-cosmo/atomistic-cookbook
 
-⭐ 61 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/lab-cosmo/atomistic-cookbook) · [官网](https://atomistic-cookbook.org) · 组织维护
+⭐ 61 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/lab-cosmo/atomistic-cookbook) · [官网](https://atomistic-cookbook.org) · 组织维护
 
 **原子尺度材料/分子模拟的配方合集源码库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lab-cosmo/atomistic-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-16"]
     y-axis "stars" 57 --> 62
     line [58, 59, 60, 61, 61]
 ```
 
-2026-11-16 58 → 2026-12-15 61（+3）
+2026-11-17 58 → 2026-12-16 61（+3）
 
 
 ---

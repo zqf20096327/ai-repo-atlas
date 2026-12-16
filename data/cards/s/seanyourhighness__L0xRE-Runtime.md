@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "seanyourhighness/L0xRE-Runtime 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    title "seanyourhighness/L0xRE-Runtime 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 47 --> 52
-    line [48, 51]
+    line [48, 51, 51]
 ```
 
-2026-12-14 48 → 2026-12-15 51（+3）
+2026-12-14 48 → 2026-12-16 51（+3）
 
 
 ---

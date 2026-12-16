@@ -1,6 +1,6 @@
 # amber132/Master-Orchestrator
 
-⭐ 25 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/amber132/Master-Orchestrator) · [官网](https://amber132.github.io/Master-Orchestrator/) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/amber132/Master-Orchestrator) · [官网](https://amber132.github.io/Master-Orchestrator/) · 个人维护 · 中文 README
 
 **把自然语言目标拆成 DAG、并发调度 Claude/Codex 的任务编排 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amber132/Master-Orchestrator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 24（-1）
 
 
 ---

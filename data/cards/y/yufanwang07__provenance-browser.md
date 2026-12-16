@@ -1,6 +1,6 @@
 # yufanwang07/provenance-browser
 
-⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yufanwang07/provenance-browser) · [官网](https://pypi.org/project/provenance-browser/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yufanwang07/provenance-browser) · [官网](https://pypi.org/project/provenance-browser/) · 个人维护
 
 **为 AI agent 提供省 token 的浏览器操作工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yufanwang07/provenance-browser 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
 ```
 
-2026-12-14 5 → 2026-12-15 5（+0）
+2026-12-14 5 → 2026-12-16 9（+4）
 
 
 ---

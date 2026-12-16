@@ -43,12 +43,12 @@ AI Flow 是 Unreal Engine Flow 插件的扩展插件，在 Flow 图编辑器基�
 ```mermaid
 xychart-beta
     title "LindyHopperGT/AIFlowGraph 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

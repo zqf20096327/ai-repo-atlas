@@ -1,6 +1,6 @@
 # River-Zhang/cvi-base-harness
 
-⭐ 7 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/River-Zhang/cvi-base-harness) · [官网](https://river-zhang.github.io/code-native-visual-intelligence/) · 组织维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/River-Zhang/cvi-base-harness) · [官网](https://river-zhang.github.io/code-native-visual-intelligence/) · 组织维护 · 中文 README
 
 **评测多模态模型能否写程序正确绘制视觉预测的基准框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "River-Zhang/cvi-base-harness 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    title "River-Zhang/cvi-base-harness 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-13 5 → 2026-12-15 7（+2）
+2026-12-13 5 → 2026-12-16 8（+3）
 
 
 ---

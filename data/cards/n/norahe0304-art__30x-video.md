@@ -1,6 +1,6 @@
 # norahe0304-art/30x-video
 
-⭐ 66 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/norahe0304-art/30x-video) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/norahe0304-art/30x-video) · 个人维护
 
 **输入品牌网址，自动生成 40 秒产品发布视频的 Claude Code 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "norahe0304-art/30x-video 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 60 --> 67
+    line [64, 65, 66, 61]
 ```
 
-2026-11-16 64 → 2026-12-15 66（+2）
+2026-11-17 64 → 2026-12-16 61（-3）
 
 
 ---

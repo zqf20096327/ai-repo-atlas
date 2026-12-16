@@ -1,6 +1,6 @@
 # Littlesheepxy/zhigeng
 
-⭐ 1,068 · TypeScript · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/Littlesheepxy/zhigeng) · [官网](https://zhigeng.app) · 个人维护 · 中文 README
+⭐ 985 · TypeScript · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/Littlesheepxy/zhigeng) · [官网](https://zhigeng.app) · 个人维护 · 中文 README
 
 **Mac 本地优先的语音输入与个人记忆 Agent，BYOK 调度本机 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Littlesheepxy/zhigeng 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 1001 --> 1077
-    line [1007, 1021, 1040, 1043, 1050, 1058, 1071, 1069, 1068, 1068]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 977 --> 1079
+    line [1007, 1021, 1040, 1043, 1050, 1058, 1071, 1069, 1068, 985]
 ```
 
-2026-11-16 1,007 → 2026-12-15 1,068（+61）
+2026-11-17 1,007 → 2026-12-16 985（-22）
 
 
 ---

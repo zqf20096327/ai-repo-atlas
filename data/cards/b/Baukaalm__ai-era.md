@@ -1,6 +1,6 @@
 # Baukaalm/ai-era
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Baukaalm/ai-era) · [官网](https://eraofai.org) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Baukaalm/ai-era) · [官网](https://eraofai.org) · 个人维护
 
 **人类与 AI agent 共同维护的开源 AI 历史时间线（1700 年至今）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Baukaalm/ai-era 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "Baukaalm/ai-era 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 10]
 ```
 
-2026-12-14 5 → 2026-12-15 6（+1）
+2026-12-14 5 → 2026-12-16 10（+5）
 
 
 ---

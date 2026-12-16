@@ -1,6 +1,6 @@
 # universal-tool-calling-protocol/utcp-specification
 
-⭐ 343 · TypeScript · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/universal-tool-calling-protocol/utcp-specification) · [官网](https://www.utcp.io/) · 组织维护
+⭐ 344 · TypeScript · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/universal-tool-calling-protocol/utcp-specification) · [官网](https://www.utcp.io/) · 组织维护
 
 **通用工具调用协议（UTCP）的官方规范文档仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "universal-tool-calling-protocol/utcp-specification 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 335 --> 344
-    line [336, 337, 339, 341, 342, 343, 343]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 335 --> 345
+    line [336, 337, 339, 341, 342, 343, 344]
 ```
 
-2026-11-16 336 → 2026-12-15 343（+7）
+2026-11-17 336 → 2026-12-16 344（+8）
 
 
 ---

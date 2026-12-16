@@ -1,6 +1,6 @@
 # cavaldos/pitago
 
-⭐ 40 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cavaldos/pitago) · 个人维护
+⭐ 39 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cavaldos/pitago) · 个人维护
 
 **pi AI 编码代理的终端 TUI 前端：聊天、会话与多提供商管理**
 
@@ -45,12 +45,12 @@ pitago 是 pi agent 的终端用户界面（tview/tcell 构建）：pi 以 `--mo
 ```mermaid
 xychart-beta
     title "cavaldos/pitago 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-16"]
     y-axis "stars" 33 --> 41
-    line [34, 35, 38, 39, 40, 40]
+    line [34, 35, 38, 39, 40, 39]
 ```
 
-2026-11-16 34 → 2026-12-15 40（+6）
+2026-11-17 34 → 2026-12-16 39（+5）
 
 
 ---

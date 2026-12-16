@@ -1,6 +1,6 @@
 # DaemonNinjaNozzle/AI-Coding-Agent-Task-Planner
 
-⭐ 65 · 推送 2026-12-11 · [GitHub](https://github.com/DaemonNinjaNozzle/AI-Coding-Agent-Task-Planner) · 个人维护
+⭐ 60 · 推送 2026-12-11 · [GitHub](https://github.com/DaemonNinjaNozzle/AI-Coding-Agent-Task-Planner) · 个人维护
 
 **为自主 AI 编码代理提供任务拆解与规划框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DaemonNinjaNozzle/AI-Coding-Agent-Task-Planner 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 64 --> 67
-    line [66, 65, 65]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 59 --> 67
+    line [66, 65, 60]
 ```
 
-2026-12-13 66 → 2026-12-15 65（-1）
+2026-12-13 66 → 2026-12-16 60（-6）
 
 
 ---

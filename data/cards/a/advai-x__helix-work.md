@@ -1,6 +1,6 @@
 # advai-x/helix-work
 
-⭐ 180 · 推送 2026-09-30 · [GitHub](https://github.com/advai-x/helix-work) · [官网](https://helixwork.net) · 组织维护 · 中文 README
+⭐ 178 · 推送 2026-09-30 · [GitHub](https://github.com/advai-x/helix-work) · [官网](https://helixwork.net) · 组织维护 · 中文 README
 
 **macOS 通用 AI 工作台：多模型驱动任务执行与产物审阅**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "advai-x/helix-work 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 179 --> 181
-    line [180, 180]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 177 --> 181
+    line [180, 178]
 ```
 
-2026-11-16 180 → 2026-12-15 180（+0）
+2026-11-17 180 → 2026-12-16 178（-2）
 
 
 ---

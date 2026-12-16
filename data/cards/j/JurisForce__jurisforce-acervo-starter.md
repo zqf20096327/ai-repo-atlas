@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-acervo-starter
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-acervo-starter) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-acervo-starter) · [官网](https://jurisforce.com.br) · 组织维护
 
 **巴西法律数据开放数据的快速入门套件：模式、样本与 RAG 示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JurisForce/jurisforce-acervo-starter 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

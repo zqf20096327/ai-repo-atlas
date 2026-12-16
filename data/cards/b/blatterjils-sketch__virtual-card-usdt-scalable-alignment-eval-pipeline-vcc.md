@@ -1,6 +1,6 @@
 # blatterjils-sketch/virtual-card-usdt-scalable-alignment-eval-pipeline-vcc
 
-⭐ 122 · 推送 2026-11-16 · [GitHub](https://github.com/blatterjils-sketch/virtual-card-usdt-scalable-alignment-eval-pipeline-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 117 · 推送 2026-11-16 · [GitHub](https://github.com/blatterjils-sketch/virtual-card-usdt-scalable-alignment-eval-pipeline-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡为 AI 评估批跑提供预算限额与资金管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blatterjils-sketch/virtual-card-usdt-scalable-alignment-eval-pipeline-vcc 星数(近 17 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 0 --> 139
-    line [6, 11, 15, 25, 37, 59, 86, 100, 109, 113, 114, 115, 122, 127, 124, 122, 122]
+    line [6, 11, 15, 25, 37, 59, 86, 100, 109, 113, 114, 115, 122, 127, 124, 122, 117]
 ```
 
-2026-11-16 6 → 2026-12-15 122（+116）
+2026-11-17 6 → 2026-12-16 117（+111）
 
 
 ---

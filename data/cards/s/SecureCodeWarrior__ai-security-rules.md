@@ -1,6 +1,6 @@
 # SecureCodeWarrior/ai-security-rules
 
-⭐ 70 · 推送 2026-02-06 · [GitHub](https://github.com/SecureCodeWarrior/ai-security-rules) · [官网](https://securecodewarrior.com) · 组织维护
+⭐ 71 · 推送 2026-02-06 · [GitHub](https://github.com/SecureCodeWarrior/ai-security-rules) · [官网](https://securecodewarrior.com) · 组织维护
 
 **面向 AI 编码助手的安全规则文件集，引导安全编码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SecureCodeWarrior/ai-security-rules 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 67 --> 71
-    line [68, 69, 70, 70]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 67 --> 72
+    line [68, 69, 70, 71]
 ```
 
-2026-11-16 68 → 2026-12-15 70（+2）
+2026-11-17 68 → 2026-12-16 71（+3）
 
 
 ---

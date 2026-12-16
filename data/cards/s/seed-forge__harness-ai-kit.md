@@ -1,6 +1,6 @@
 # seed-forge/harness-ai-kit
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/seed-forge/harness-ai-kit) · [官网](https://pypi.org/project/harness-ai-kit/) · 组织维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/seed-forge/harness-ai-kit) · [官网](https://pypi.org/project/harness-ai-kit/) · 组织维护 · 中文 README
 
 **AI agent 资产的包管理器：跨运行时可复现安装技能与工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seed-forge/harness-ai-kit 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-16 26 → 2026-12-15 27（+1）
+2026-11-17 26 → 2026-12-16 28（+2）
 
 
 ---

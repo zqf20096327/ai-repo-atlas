@@ -1,6 +1,6 @@
 # OolongMint/agent-beyond-hype
 
-⭐ 30 · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/OolongMint/agent-beyond-hype) · 个人维护 · 中文 README
+⭐ 28 · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/OolongMint/agent-beyond-hype) · 个人维护 · 中文 README
 
 **AI Agent 使用者的思考文集与可复用任务模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OolongMint/agent-beyond-hype 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 27 --> 32
+    line [31, 30, 28]
 ```
 
-2026-11-16 31 → 2026-12-15 30（-1）
+2026-11-17 31 → 2026-12-16 28（-3）
 
 
 ---

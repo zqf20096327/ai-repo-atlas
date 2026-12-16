@@ -1,6 +1,6 @@
 # lattice1992/Activity2Context-for-openclaw
 
-⭐ 30 · PowerShell · 推送 2026-03-25 · [GitHub](https://github.com/lattice1992/Activity2Context-for-openclaw) · 个人维护 · 中文 README
+⭐ 18 · PowerShell · 推送 2026-03-25 · [GitHub](https://github.com/lattice1992/Activity2Context-for-openclaw) · 个人维护 · 中文 README
 
 **把本地活动转为上下文注入 OpenClaw 的运行时钩子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lattice1992/Activity2Context-for-openclaw 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 31
+    line [30, 18]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 18（-12）
 
 
 ---

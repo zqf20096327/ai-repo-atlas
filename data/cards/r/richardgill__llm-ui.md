@@ -1,6 +1,6 @@
 # richardgill/llm-ui
 
-⭐ 1,749 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/richardgill/llm-ui) · [官网](https://llm-ui.com) · 个人维护
+⭐ 1,750 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/richardgill/llm-ui) · [官网](https://llm-ui.com) · 个人维护
 
 **渲染 LLM 流式输出的 React 组件库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "richardgill/llm-ui 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 1747 --> 1750
-    line [1749, 1748, 1749, 1749]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 1747 --> 1751
+    line [1749, 1748, 1749, 1750]
 ```
 
-2026-11-16 1,749 → 2026-12-15 1,749（+0）
+2026-11-17 1,749 → 2026-12-16 1,750（+1）
 
 
 ---

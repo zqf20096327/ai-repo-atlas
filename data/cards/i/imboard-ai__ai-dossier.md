@@ -1,6 +1,6 @@
 # imboard-ai/ai-dossier
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/imboard-ai/ai-dossier) · [官网](https://ai-dossier.dev) · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/imboard-ai/ai-dossier) · [官网](https://ai-dossier.dev) · 组织维护
 
 **给 agent 技能加签名与版本的开源标准及 CLI 工具**
 
@@ -46,12 +46,12 @@ Dossier 定义了一种带 Ed25519 签名与语义版本的 agent 技能格式�
 ```mermaid
 xychart-beta
     title "imboard-ai/ai-dossier 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

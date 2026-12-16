@@ -1,6 +1,6 @@
 # mcpland/webpage-mcp
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mcpland/webpage-mcp) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mcpland/webpage-mcp) · 组织维护
 
 **把现有网页/浏览器暴露为 MCP 服务器，供 AI 客户端控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mcpland/webpage-mcp 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-06", "2026-12-16"]
     y-axis "stars" 27 --> 31
-    line [29, 28, 29, 30, 29, 29]
+    line [29, 28, 29, 30, 29, 30]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 30（+1）
 
 
 ---

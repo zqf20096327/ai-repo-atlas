@@ -1,6 +1,6 @@
 # allenjoseph05/pithio
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/allenjoseph05/pithio) · [官网](https://pithio.dev) · 个人维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/allenjoseph05/pithio) · [官网](https://pithio.dev) · 个人维护
 
 **为 AI 编码代理压缩上下文以减少 token 消耗的本地 CLI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "allenjoseph05/pithio 星数(近 7 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 23
-    line [5, 13, 16, 19, 20, 21, 22]
+    title "allenjoseph05/pithio 星数(近 8 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 25
+    line [5, 13, 16, 19, 20, 21, 22, 24]
 ```
 
-2026-12-06 5 → 2026-12-15 22（+17）
+2026-12-06 5 → 2026-12-16 24（+19）
 
 
 ---

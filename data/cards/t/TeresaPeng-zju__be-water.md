@@ -1,6 +1,6 @@
 # TeresaPeng-zju/be-water
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/TeresaPeng-zju/be-water) · [官网](https://be-water.vercel.app/workspace) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/TeresaPeng-zju/be-water) · [官网](https://be-water.vercel.app/workspace) · 个人维护 · 中文 README
 
 **面向个人销售与自由职业者的 AI 经营记忆与增长行动系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TeresaPeng-zju/be-water 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 25
+    line [24, 20]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 20（-4）
 
 
 ---

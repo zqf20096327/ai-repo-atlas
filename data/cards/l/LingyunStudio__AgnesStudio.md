@@ -1,6 +1,6 @@
 # LingyunStudio/AgnesStudio
 
-⭐ 58 · Rust · MIT · 推送 2026-10-16 · [GitHub](https://github.com/LingyunStudio/AgnesStudio) · 组织维护 · 中文 README
+⭐ 57 · Rust · MIT · 推送 2026-10-16 · [GitHub](https://github.com/LingyunStudio/AgnesStudio) · 组织维护 · 中文 README
 
 **Agnes 图像/视频生成模型的 Windows 桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LingyunStudio/AgnesStudio 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 55 --> 59
-    line [56, 58, 58]
+    line [56, 58, 57]
 ```
 
-2026-11-16 56 → 2026-12-15 58（+2）
+2026-11-17 56 → 2026-12-16 57（+1）
 
 
 ---

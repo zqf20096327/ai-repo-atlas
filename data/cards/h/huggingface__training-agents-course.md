@@ -1,6 +1,6 @@
 # huggingface/training-agents-course
 
-⭐ 54 · MDX · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
+⭐ 58 · MDX · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
 
 **免费课程：教开发者如何后训练语言模型作为 agent**
 
@@ -44,13 +44,13 @@ Hugging Face 出品的免费课程，讲解语言模型后训练技术（SFT、�
 
 ```mermaid
 xychart-beta
-    title "huggingface/training-agents-course 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 30 --> 56
-    line [32, 47, 48, 49, 54]
+    title "huggingface/training-agents-course 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 30 --> 60
+    line [32, 47, 48, 49, 54, 58]
 ```
 
-2026-12-10 32 → 2026-12-15 54（+22）
+2026-12-10 32 → 2026-12-16 58（+26）
 
 
 ---

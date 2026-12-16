@@ -1,6 +1,6 @@
 # 3DOM-FBK/deep-image-matching
 
-⭐ 561 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/3DOM-FBK/deep-image-matching) · [官网](https://3dom-fbk.github.io/deep-image-matching/) · 组织维护
+⭐ 561 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/3DOM-FBK/deep-image-matching) · [官网](https://3dom-fbk.github.io/deep-image-matching/) · 组织维护
 
 **面向 SfM 软件的多视图图像匹配工具箱（深度学习+手工特征）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3DOM-FBK/deep-image-matching 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-05", "2026-12-14", "2026-12-16"]
     y-axis "stars" 557 --> 562
     line [558, 559, 560, 561, 561]
 ```
 
-2026-11-16 558 → 2026-12-15 561（+3）
+2026-11-17 558 → 2026-12-16 561（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # yzfly/awesome-skills-zh
 
-⭐ 76 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/awesome-skills-zh) · 个人维护 · 中文 README
+⭐ 77 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/awesome-skills-zh) · 个人维护 · 中文 README
 
 **面向中文开发者的 Claude/Agent Skills 资源精选清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzfly/awesome-skills-zh 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 66 --> 77
-    line [67, 68, 69, 70, 71, 73, 74, 75, 76]
+    title "yzfly/awesome-skills-zh 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 66 --> 78
+    line [67, 68, 69, 70, 71, 73, 74, 75, 76, 77]
 ```
 
-2026-11-16 67 → 2026-12-15 76（+9）
+2026-11-17 67 → 2026-12-16 77（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # t4ai-workshops/3d-ai-studio-api-skill
 
-⭐ 16 · Python · 推送 2026-07-27 · [GitHub](https://github.com/t4ai-workshops/3d-ai-studio-api-skill) · [官网](https://www.3daistudio.com/Platform) · 组织维护
+⭐ 17 · Python · 推送 2026-07-27 · [GitHub](https://github.com/t4ai-workshops/3d-ai-studio-api-skill) · [官网](https://www.3daistudio.com/Platform) · 组织维护
 
 **让 Claude/Hermes 等 agent 调用 3D AI Studio API 生成 3D 模型与图像的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "t4ai-workshops/3d-ai-studio-api-skill 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

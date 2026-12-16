@@ -1,6 +1,6 @@
 # xueyongfu11/awesome-deep-learning-resource
 
-⭐ 71 · 推送 2026-12-05 · [GitHub](https://github.com/xueyongfu11/awesome-deep-learning-resource) · 个人维护 · 中文 README
+⭐ 71 · 推送 2026-12-15 · [GitHub](https://github.com/xueyongfu11/awesome-deep-learning-resource) · 个人维护 · 中文 README
 
 **深度学习/大模型/NLP/CV 方向论文笔记与资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xueyongfu11/awesome-deep-learning-resource 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-16 71 → 2026-12-15 71（+0）
+2026-11-17 71 → 2026-12-16 71（+0）
 
 
 ---

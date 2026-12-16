@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/lerobot-dataset-visualizer 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    title "huggingface/lerobot-dataset-visualizer 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-15", "2026-12-16"]
     y-axis "stars" 137 --> 141
-    line [138, 139, 140]
+    line [138, 139, 140, 140]
 ```
 
-2026-11-16 138 → 2026-12-15 140（+2）
+2026-11-17 138 → 2026-12-16 140（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tinjakr/mometal
 
-⭐ 39 · Objective-C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
+⭐ 40 · Objective-C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
 
 **面向 Apple Silicon 的本地 LLM 推理引擎，ANE+GPU 协同**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tinjakr/mometal 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 28 --> 40
-    line [29, 30, 34, 36, 37, 39, 39]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 28 --> 41
+    line [29, 30, 34, 36, 37, 39, 40]
 ```
 
-2026-12-03 29 → 2026-12-15 39（+10）
+2026-12-03 29 → 2026-12-16 40（+11）
 
 
 ---

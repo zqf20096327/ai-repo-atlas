@@ -1,6 +1,6 @@
 # maxgfr/awesome-stars
 
-⭐ 23 · 推送 2026-12-13 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
+⭐ 23 · 推送 2026-12-14 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
 
 **个人 GitHub Star 清单：按 AI 排序、可搜索、每日重建**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maxgfr/awesome-stars 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-16"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-09 23 → 2026-12-15 23（+0）
+2026-12-09 23 → 2026-12-16 23（+0）
 
 
 ---

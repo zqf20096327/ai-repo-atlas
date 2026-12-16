@@ -1,6 +1,6 @@
 # mlr-org/mlr3verse
 
-⭐ 64 · R · LGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/mlr-org/mlr3verse) · [官网](https://mlr3verse.mlr-org.com) · 组织维护
+⭐ 64 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3verse) · [官网](https://mlr3verse.mlr-org.com) · 组织维护
 
 **mlr3 生态系统核心包的安装与加载元包**
 
@@ -45,12 +45,12 @@ R 语言的 meta-package，用于一次性安装和加载 mlr3 机器学习生�
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3verse 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-16 64 → 2026-12-15 64（+0）
+2026-11-17 64 → 2026-12-16 64（+0）
 
 
 ---

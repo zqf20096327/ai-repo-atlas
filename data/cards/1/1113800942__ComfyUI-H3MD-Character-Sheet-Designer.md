@@ -1,6 +1,6 @@
 # 1113800942/ComfyUI-H3MD-Character-Sheet-Designer
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
 
 **ComfyUI 角色设定图画板：从一张参考图生成多视角角色表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1113800942/ComfyUI-H3MD-Character-Sheet-Designer 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 10 --> 17
-    line [11, 13, 15, 16, 16]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 10 --> 18
+    line [11, 13, 15, 16, 17]
 ```
 
-2026-12-09 11 → 2026-12-15 16（+5）
+2026-12-09 11 → 2026-12-16 17（+6）
 
 
 ---

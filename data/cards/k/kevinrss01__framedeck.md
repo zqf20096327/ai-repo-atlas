@@ -1,6 +1,6 @@
 # kevinrss01/framedeck
 
-⭐ 63 · TypeScript · 推送 2026-05-25 · [GitHub](https://github.com/kevinrss01/framedeck) · [官网](https://framedeck.ai) · 个人维护
+⭐ 64 · TypeScript · 推送 2026-05-25 · [GitHub](https://github.com/kevinrss01/framedeck) · [官网](https://framedeck.ai) · 个人维护
 
 **自然语言驱动的 AI 视频编辑器：对话生成时间线编辑与字幕**
 
@@ -45,12 +45,12 @@ Turborepo 单体仓库构成的视频编辑软件：Next.js 前端承载编辑�
 ```mermaid
 xychart-beta
     title "kevinrss01/framedeck 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 62 --> 65
-    line [64, 63, 63]
+    line [64, 63, 64]
 ```
 
-2026-11-16 64 → 2026-12-15 63（-1）
+2026-11-17 64 → 2026-12-16 64（+0）
 
 
 ---

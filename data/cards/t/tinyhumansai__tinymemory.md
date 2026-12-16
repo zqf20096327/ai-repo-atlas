@@ -1,6 +1,6 @@
 # tinyhumansai/tinymemory
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/tinyhumansai/tinymemory) · 组织维护
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/tinyhumansai/tinymemory) · 组织维护
 
 **面向 Agent 的标准化记忆层：可插拔引擎上的存取与召回**
 
@@ -46,12 +46,12 @@ Rust 工作区形式的记忆系统，由 tinymemory-api（契约）、tinymemor
 ```mermaid
 xychart-beta
     title "tinyhumansai/tinymemory 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-16"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

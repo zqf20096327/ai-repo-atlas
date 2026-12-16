@@ -1,6 +1,6 @@
 # nagi-studio/nagi-bench
 
-⭐ 88 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
+⭐ 92 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
 **面向社区的一次性生成 LLM 测评案例集：同提示词并排对比不同 Agent 产出**
 
@@ -45,13 +45,13 @@ NAGI STUDIO 维护的 LLM 测评案例数据仓库：以「模型 × Harness × 
 
 ```mermaid
 xychart-beta
-    title "nagi-studio/nagi-bench 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 77 --> 89
-    line [78, 79, 80, 81, 83, 84, 85, 86, 88]
+    title "nagi-studio/nagi-bench 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 77 --> 93
+    line [78, 79, 80, 81, 83, 84, 85, 86, 88, 92]
 ```
 
-2026-11-16 78 → 2026-12-15 88（+10）
+2026-11-17 78 → 2026-12-16 92（+14）
 
 
 ---

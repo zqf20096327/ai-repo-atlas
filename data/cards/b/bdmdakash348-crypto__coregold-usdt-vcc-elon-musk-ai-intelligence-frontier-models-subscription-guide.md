@@ -1,6 +1,6 @@
 # bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide
 
-⭐ 54 · 推送 2026-12-09 · [GitHub](https://github.com/bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 77 · 推送 2026-12-09 · [GitHub](https://github.com/bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 极客的 CoreGold 虚拟卡订阅支付指南**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "bdmdakash348-crypto/coregold-usdt-vcc-elon-musk-ai-intelligence-frontier-models-subscription-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 58
-    line [6, 23, 46, 54, 54]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 0 --> 84
+    line [6, 23, 46, 54, 77]
 ```
 
-2026-12-10 6 → 2026-12-15 54（+48）
+2026-12-10 6 → 2026-12-16 77（+71）
 
 
 ---

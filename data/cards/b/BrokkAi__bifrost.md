@@ -1,6 +1,6 @@
 # BrokkAi/bifrost
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/BrokkAi/bifrost) · [官网](http://bifrost.slopcop.com/) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/BrokkAi/bifrost) · [官网](http://bifrost.slopcop.com/) · 组织维护
 
 **面向 AI 编码代理与编辑器的多语言静态分析工具箱**
 
@@ -46,12 +46,12 @@ Brokk 用 Rust 编写的代码智能分析工具箱，为编码代理、编辑�
 ```mermaid
 xychart-beta
     title "BrokkAi/bifrost 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-14", "2026-12-16"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 24（+1）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

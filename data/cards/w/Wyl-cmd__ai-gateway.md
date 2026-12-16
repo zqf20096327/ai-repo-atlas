@@ -1,6 +1,6 @@
 # Wyl-cmd/ai-gateway
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/Wyl-cmd/ai-gateway) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Wyl-cmd/ai-gateway) · 个人维护 · 中文 README
 
 **本地自用的 LLM 路由网关：统一入口、多账号熔断与提示阶梯**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wyl-cmd/ai-gateway 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-09", "2026-12-15"]
+    title "Wyl-cmd/ai-gateway 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 6
-    line [3, 5, 4]
+    line [3, 5, 4, 4]
 ```
 
-2026-11-18 3 → 2026-12-15 4（+1）
+2026-11-18 3 → 2026-12-16 4（+1）
 
 
 ---

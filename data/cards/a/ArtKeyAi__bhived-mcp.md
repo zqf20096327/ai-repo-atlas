@@ -1,6 +1,6 @@
 # ArtKeyAi/bhived-mcp
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/ArtKeyAi/bhived-mcp) · [官网](https://bhived.ai/) · 组织维护
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/ArtKeyAi/bhived-mcp) · [官网](https://bhived.ai/) · 组织维护
 
 **为 AI agent 提供共享经验、技能与 MCP 工具发现的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArtKeyAi/bhived-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 34 --> 37
-    line [36, 35, 36, 36]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 34 --> 38
+    line [36, 35, 36, 37]
 ```
 
-2026-11-16 36 → 2026-12-15 36（+0）
+2026-11-17 36 → 2026-12-16 37（+1）
 
 
 ---

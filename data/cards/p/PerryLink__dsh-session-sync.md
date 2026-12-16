@@ -1,6 +1,6 @@
 # PerryLink/dsh-session-sync
 
-⭐ 51 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
+⭐ 51 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
 **跨设备同步 DeepSeek Harness 会话的 git 镜像插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-session-sync 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 34 --> 52
     line [35, 37, 39, 40, 41, 42, 43, 45, 46, 48, 49, 50, 51, 51]
 ```
 
-2026-11-16 35 → 2026-12-15 51（+16）
+2026-11-17 35 → 2026-12-16 51（+16）
 
 
 ---

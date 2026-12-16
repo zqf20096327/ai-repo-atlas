@@ -1,6 +1,6 @@
 # Chz1Y/Steerable-music-transformer
 
-⭐ 14 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/Chz1Y/Steerable-music-transformer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **论文官方代码：小节级条件 Transformer 精准控制音乐节奏复杂度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

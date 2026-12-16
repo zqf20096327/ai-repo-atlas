@@ -1,6 +1,6 @@
 # alonbaron/claude-skills
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alonbaron/claude-skills) · [官网](https://github.com/alonbaron/claude-skills/releases/latest) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alonbaron/claude-skills) · [官网](https://github.com/alonbaron/claude-skills/releases/latest) · 个人维护
 
 **六个 Claude Code 技能与无人值守构建循环的插件包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alonbaron/claude-skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

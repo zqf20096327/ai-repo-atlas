@@ -1,6 +1,6 @@
 # rasinmuhammed/rag-tui
 
-⭐ 21 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/rasinmuhammed/rag-tui) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/rasinmuhammed/rag-tui) · 个人维护
 
 **终端里的 RAG 管道调试工具：切块可视化、诊断与评测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rasinmuhammed/rag-tui 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 22（+1）
 
 
 ---

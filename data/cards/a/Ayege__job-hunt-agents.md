@@ -1,6 +1,6 @@
 # Ayege/job-hunt-agents
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Ayege/job-hunt-agents) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Ayege/job-hunt-agents) · 个人维护
 
 **为需签证赴外求职者提供多智能体职位搜索与简历生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ayege/job-hunt-agents 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 5（+2）
 
 
 ---

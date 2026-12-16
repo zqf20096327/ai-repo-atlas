@@ -1,6 +1,6 @@
 # mimo-x/Code-Review-GPT-Gitlab
 
-⭐ 817 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mimo-x/Code-Review-GPT-Gitlab) · [官网](https://mimo-x.github.io/Code-Review-GPT-Gitlab/) · 组织维护 · 中文 README
+⭐ 816 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mimo-x/Code-Review-GPT-Gitlab) · [官网](https://mimo-x.github.io/Code-Review-GPT-Gitlab/) · 组织维护 · 中文 README
 
 **面向研发团队的 GitLab LLM 辅助 Code Review 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mimo-x/Code-Review-GPT-Gitlab 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-16"]
     y-axis "stars" 815 --> 819
-    line [817, 818, 817, 816, 817, 817]
+    line [817, 818, 817, 816, 817, 816]
 ```
 
-2026-11-16 817 → 2026-12-15 817（+0）
+2026-11-17 817 → 2026-12-16 816（-1）
 
 
 ---

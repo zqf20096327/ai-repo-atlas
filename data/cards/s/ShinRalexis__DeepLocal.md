@@ -1,6 +1,6 @@
 # ShinRalexis/DeepLocal
 
-⭐ 18 · C# · 推送 2026-10-15 · [GitHub](https://github.com/ShinRalexis/DeepLocal) · [官网](https://www.elecktrastudio.com) · 个人维护
+⭐ 19 · C# · 推送 2026-10-15 · [GitHub](https://github.com/ShinRalexis/DeepLocal) · [官网](https://www.elecktrastudio.com) · 个人维护
 
 **Windows 离线桌面翻译器：通过本地 Ollama 模型做 DeepL 式翻译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShinRalexis/DeepLocal 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 12 --> 19
-    line [13, 15, 16, 18, 18]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 12 --> 20
+    line [13, 15, 16, 18, 19]
 ```
 
-2026-11-16 13 → 2026-12-15 18（+5）
+2026-11-17 13 → 2026-12-16 19（+6）
 
 
 ---

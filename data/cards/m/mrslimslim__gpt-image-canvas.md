@@ -1,6 +1,6 @@
 # mrslimslim/gpt-image-canvas
 
-⭐ 744 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mrslimslim/gpt-image-canvas) · [官网](https://github.com/mrslimslim/gpt-image-canvas) · 个人维护 · 中文 README
+⭐ 743 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mrslimslim/gpt-image-canvas) · [官网](https://github.com/mrslimslim/gpt-image-canvas) · 个人维护 · 中文 README
 
 **本地优先的 AI 图像画布：tldraw 画布上提示词生图与 Agent 规划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrslimslim/gpt-image-canvas 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-16"]
     y-axis "stars" 740 --> 746
-    line [741, 742, 743, 744, 745, 744, 745, 744, 744]
+    line [741, 742, 743, 744, 745, 744, 745, 744, 743]
 ```
 
-2026-11-16 741 → 2026-12-15 744（+3）
+2026-11-17 741 → 2026-12-16 743（+2）
 
 
 ---

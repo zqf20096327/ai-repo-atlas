@@ -1,6 +1,6 @@
 # KarthikJ-2008/SmartPlant-AI
 
-⭐ 8 · Jupyter Notebook · 推送 2026-10-30 · [GitHub](https://github.com/KarthikJ-2008/SmartPlant-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Web 应用：从叶片图像识别 20 类作物病害，供农民与农艺师使用**
 

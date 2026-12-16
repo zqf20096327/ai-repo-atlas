@@ -1,6 +1,6 @@
 # fictiontribe/galley
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/fictiontribe/galley) · [官网](https://galleycms.com) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/fictiontribe/galley) · [官网](https://galleycms.com) · 组织维护
 
 **面向静态站点的开源 AI CMS，Astro 优先，提示—校对—发布**
 
@@ -46,13 +46,13 @@ Galley 是一个面向静态站点（Astro 优先）的开源 CMS：内容存于
 
 ```mermaid
 xychart-beta
-    title "fictiontribe/galley 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-07", "2026-12-15"]
+    title "fictiontribe/galley 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-11-26 4 → 2026-12-15 7（+3）
+2026-11-26 4 → 2026-12-16 7（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # hellokaton/game-copycat
 
-⭐ 23 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/hellokaton/game-copycat) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/hellokaton/game-copycat) · 个人维护 · 中文 README
 
 **复刻休闲小游戏的 Agent Skill：一句 prompt 产出原创 web 游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hellokaton/game-copycat 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-16 21 → 2026-12-15 23（+2）
+2026-11-17 21 → 2026-12-16 24（+3）
 
 
 ---

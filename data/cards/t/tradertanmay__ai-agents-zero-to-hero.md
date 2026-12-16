@@ -1,6 +1,6 @@
 # tradertanmay/ai-agents-zero-to-hero
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/tradertanmay/ai-agents-zero-to-hero) · 个人维护
+⭐ 96 · Python · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/tradertanmay/ai-agents-zero-to-hero) · 个人维护
 
 **零依赖的 AI agent 从原理到生产教学课程库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tradertanmay/ai-agents-zero-to-hero 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 90 --> 96
-    line [91, 92, 93, 94, 95, 95]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 90 --> 97
+    line [91, 92, 93, 94, 95, 96]
 ```
 
-2026-11-16 91 → 2026-12-15 95（+4）
+2026-11-17 91 → 2026-12-16 96（+5）
 
 
 ---

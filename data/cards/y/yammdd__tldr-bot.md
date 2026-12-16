@@ -1,6 +1,6 @@
 # yammdd/tldr-bot
 
-⭐ 3 · Python · 推送 2026-11-24 · [GitHub](https://github.com/yammdd/tldr-bot) · [官网](https://yammdd.github.io/tldr-bot/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Discord 服务器用户：把未读消息蒸馏成带出处的摘要**
 

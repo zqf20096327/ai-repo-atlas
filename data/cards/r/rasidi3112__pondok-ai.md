@@ -1,6 +1,6 @@
 # rasidi3112/pondok-ai
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/rasidi3112/pondok-ai) · [官网](https://www.npmjs.com/package/pondok-ai) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rasidi3112/pondok-ai) · [官网](https://www.npmjs.com/package/pondok-ai) · 个人维护
 
 **一条命令在本地搭建私有 AI 全栈（Ollama+Open WebUI+RAG+API）**
 
@@ -45,12 +45,12 @@ npm 分发的 CLI 工具：检测硬件（OS/架构/RAM/磁盘/GPU），生成�
 ```mermaid
 xychart-beta
     title "rasidi3112/pondok-ai 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 58 --> 72
     line [59, 60, 61, 70, 71, 71]
 ```
 
-2026-11-16 59 → 2026-12-15 71（+12）
+2026-11-17 59 → 2026-12-16 71（+12）
 
 
 ---

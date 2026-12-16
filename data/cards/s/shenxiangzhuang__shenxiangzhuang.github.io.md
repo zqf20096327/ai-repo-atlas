@@ -1,6 +1,6 @@
 # shenxiangzhuang/shenxiangzhuang.github.io
 
-⭐ 16 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shenxiangzhuang/shenxiangzhuang.github.io) · [官网](https://mathewshen.me) · 个人维护
+⭐ 15 · MDX · MIT · 推送 2026-12-14 · [GitHub](https://github.com/shenxiangzhuang/shenxiangzhuang.github.io) · [官网](https://mathewshen.me) · 个人维护
 
 **MathewShen 的个人技术博客站点（数学/统计/机器学习）**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "shenxiangzhuang/shenxiangzhuang.github.io 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    line [15, 16, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 16（+1）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

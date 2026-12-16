@@ -1,6 +1,6 @@
 # CHALAI/ML-Interview-Atlas
 
-⭐ 81 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/CHALAI/ML-Interview-Atlas) · 个人维护 · 中文 README
+⭐ 90 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/CHALAI/ML-Interview-Atlas) · 个人维护 · 中文 README
 
 **面向 ML 工程师与科研岗面试者的双语题解与练习指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CHALAI/ML-Interview-Atlas 星数(近 8 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 87
-    line [13, 22, 29, 48, 52, 59, 65, 81]
+    title "CHALAI/ML-Interview-Atlas 星数(近 9 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 97
+    line [13, 22, 29, 48, 52, 59, 65, 81, 90]
 ```
 
-2026-12-06 13 → 2026-12-15 81（+68）
+2026-12-06 13 → 2026-12-16 90（+77）
 
 
 ---

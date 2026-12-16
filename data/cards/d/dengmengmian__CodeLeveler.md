@@ -1,6 +1,6 @@
 # dengmengmian/CodeLeveler
 
-⭐ 162 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dengmengmian/CodeLeveler) · 个人维护 · 中文 README
+⭐ 150 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dengmengmian/CodeLeveler) · 个人维护 · 中文 README
 
 **在本地仓库工作的编码 agent CLI，改动可审查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dengmengmian/CodeLeveler 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 161 --> 164
-    line [163, 162, 162]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 149 --> 164
+    line [163, 162, 150]
 ```
 
-2026-11-16 163 → 2026-12-15 162（-1）
+2026-11-17 163 → 2026-12-16 150（-13）
 
 
 ---

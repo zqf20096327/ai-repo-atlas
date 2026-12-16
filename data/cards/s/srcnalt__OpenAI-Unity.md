@@ -1,6 +1,6 @@
 # srcnalt/OpenAI-Unity
 
-⭐ 844 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/srcnalt/OpenAI-Unity) · [官网](https://neocortex.link) · 个人维护
+⭐ 845 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/srcnalt/OpenAI-Unity) · [官网](https://neocortex.link) · 个人维护
 
 **在 Unity 游戏引擎中直接调用 OpenAI API 的非官方包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "srcnalt/OpenAI-Unity 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 841 --> 845
-    line [842, 843, 844, 844]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 841 --> 846
+    line [842, 843, 844, 845]
 ```
 
-2026-12-02 842 → 2026-12-15 844（+2）
+2026-12-02 842 → 2026-12-16 845（+3）
 
 
 ---

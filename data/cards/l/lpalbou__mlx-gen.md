@@ -1,6 +1,6 @@
 # lpalbou/mlx-gen
 
-⭐ 53 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lpalbou/mlx-gen) · [官网](http://www.lpalbou.info/mlx-gen/) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lpalbou/mlx-gen) · [官网](http://www.lpalbou.info/mlx-gen/) · 个人维护
 
 **Apple Silicon 本地图像/视频生成运行时**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lpalbou/mlx-gen 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 45 --> 54
-    line [46, 47, 48, 49, 50, 51, 52, 53]
+    title "lpalbou/mlx-gen 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 45 --> 55
+    line [46, 47, 48, 49, 50, 51, 52, 53, 54]
 ```
 
-2026-11-16 46 → 2026-12-15 53（+7）
+2026-11-17 46 → 2026-12-16 54（+8）
 
 
 ---

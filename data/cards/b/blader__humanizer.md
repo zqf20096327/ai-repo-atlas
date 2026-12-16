@@ -1,10 +1,10 @@
 # blader/humanizer
 
-⭐ 80,405 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
+⭐ 80,930 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
 
-**为 agent 用户改写去除 AI 写作痕迹的技能**
+**给 agent 用的英文文本去 AI 味改写技能**
 
-以 Wikipedia《Signs of AI writing》为依据的 agent skill：按 26 类 AI 写作模式（如 Not X but Y、强行三段式、装饰性加粗）检测并改写文本，保留原文全部事实主张，支持通过写作样本匹配个人文风。安装后以 /humanizer 命令调用，可处理粘贴文本或指定文件（只改散文、不动代码与数据）。明确说明目标读者是人，不试图绕过 AI 检测器。支持 Claude Code 插件、Codex、pi 等多种 agent 安装方式。
+一个面向 AI 编码代理的技能（SKILL.md）：让 Claude Code、Codex、Cursor 等代理按 26 种写作模式检查并改写英文文本，去除程式化措辞、修饰性加粗、被动句等 AI 写作痕迹，支持按用户提供的写作样本匹配个人文风。可编辑文件时保留代码、数据与链接目标。限制：可能补充草稿中不存在的事实，发布前需人工核对；要求 Claude Code 2.1.142 以上版本（插件方式）。
 
 ## 筛选速览
 
@@ -26,38 +26,39 @@
 
 ## 能力要点
 
-- 基于 Wikipedia 编辑者使用的 26 类 AI 写作特征模式检测并改写
-- 支持写作样本做个人文风匹配（节奏、用词、标点）
-- 支持 Claude Code / Codex / Gemini CLI 等多 agent 安装
-- 可处理文件，仅编辑散文、保留代码与数据
+- 基于 Wikipedia "Signs of AI writing" 整理的 26 种写作模式检查
+- 提供写作样本以匹配个人文风、节奏与用词
+- 支持纯重写、带修改说明、仅反馈、文件批量编辑四种用法
+- 编辑文件时保留代码、数据、元数据与链接目标
 
 ## 适用场景
 
-- 把 AI 起草的公告或博客改写得更像人写的
-- 统一自己文章的语气，去除 AI 腔
-- 批量清理项目文档中的 AI 写作模式
+- 把 AI 生成的邮件、公告改写成自己的语气再发出
+- 检查文档中残留的 AI 写作模式而不重写
+- 批量清理项目文档里的营销腔与套话
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`提示工程` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Humanizer makes AI-written text sound like a person wrote it, without changing what it says. It is built on Wikipedi
-> L114: Humanizer marks every tell it finds, strongest first. It drafts a rewrite, merging, splitting, or reordering sente
+> L3: **Make AI writing sound like you.** An editing skill for English prose.
+> L47: Humanizer checks 26 writing patterns drawn from Wikipedia’s Signs of AI writing and real edits. Star Humanizer to k
+> L83: You can also use `/humanizer` in clients that support skill shortcuts. When editing files, Humanizer reads each one
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "blader/humanizer 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 68841 --> 81456
-    line [69892, 70337, 70791, 71232, 71629, 71943, 72281, 72749, 73568, 73967, 74319, 74621, 74981, 75510, 76116, 76604, 77056, 77338, 77683, 78088, 78898, 79309, 79671, 80007, 80405]
+    title "blader/humanizer 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 68789 --> 82033
+    line [69892, 70337, 70791, 71232, 71629, 71943, 72281, 72749, 73568, 73967, 74319, 74621, 74981, 75510, 76116, 76604, 77056, 77338, 77683, 78088, 78898, 79309, 79671, 80007, 80405, 80930]
 ```
 
-2026-11-16 69,892 → 2026-12-15 80,405（+10,513）
+2026-11-17 69,892 → 2026-12-16 80,930（+11,038）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `5ca5e01a9efb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2c6d16ad159c` · [字段定义](../../DATASET.md)*

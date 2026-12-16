@@ -1,6 +1,6 @@
 # abdullah1854/MCPGateway
 
-⭐ 19 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/abdullah1854/MCPGateway) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/abdullah1854/MCPGateway) · 个人维护
 
 **MCP 聚合网关：把多个 MCP 服务器的工具经单端点路由并压缩 token**
 
@@ -45,12 +45,12 @@ TypeScript 实现的通用 MCP 聚合服务器：将多个 MCP 后端（STDIO/HT
 ```mermaid
 xychart-beta
     title "abdullah1854/MCPGateway 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

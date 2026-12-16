@@ -1,6 +1,6 @@
 # patrasc237/EEG-DL
 
-⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/patrasc237/EEG-DL) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/patrasc237/EEG-DL) · 个人维护
 
 **给科研者的 EEG 信号分类深度学习库（TensorFlow，26 种网络）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patrasc237/EEG-DL 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-27", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 27 --> 52
-    line [50, 49, 30, 29, 29]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-27", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 16 --> 53
+    line [50, 49, 30, 29, 19]
 ```
 
-2026-11-16 50 → 2026-12-15 29（-21）
+2026-11-17 50 → 2026-12-16 19（-31）
 
 
 ---

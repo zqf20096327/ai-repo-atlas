@@ -1,6 +1,6 @@
 # Lianhahaha/Flick
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lianhahaha/Flick) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Lianhahaha/Flick) · 个人维护
 
 **AI 2D 动画 agent 原型：从参考视频生成语音、口型与 MP4 动画**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lianhahaha/Flick 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

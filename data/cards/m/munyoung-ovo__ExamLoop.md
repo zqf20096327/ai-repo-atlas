@@ -1,6 +1,6 @@
 # munyoung-ovo/ExamLoop
 
-⭐ 20 · HTML · MIT · 推送 2026-06-09 · [GitHub](https://github.com/munyoung-ovo/ExamLoop) · 个人维护 · 中文 README
+⭐ 21 · HTML · MIT · 推送 2026-06-09 · [GitHub](https://github.com/munyoung-ovo/ExamLoop) · 个人维护 · 中文 README
 
 **跑在 Claude Code 上的期末冲刺技能：速通/出题/解题/出卷**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "munyoung-ovo/ExamLoop 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 21（+1）
 
 
 ---

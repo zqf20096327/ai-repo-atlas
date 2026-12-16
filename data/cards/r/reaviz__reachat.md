@@ -1,6 +1,6 @@
 # reaviz/reachat
 
-⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/reaviz/reachat) · [官网](https://reachat.dev) · 组织维护
+⭐ 221 · TypeScript · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/reaviz/reachat) · [官网](https://reachat.dev) · 组织维护
 
 **构建 LLM/聊天界面的 React UI 组件库**
 
@@ -45,12 +45,12 @@ reachat 是面向开发者的 React UI 组件库，提供搭建 LLM 聊天界面
 ```mermaid
 xychart-beta
     title "reaviz/reachat 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 219 --> 221
-    line [220, 220]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 219 --> 222
+    line [220, 221]
 ```
 
-2026-11-16 220 → 2026-12-15 220（+0）
+2026-11-17 220 → 2026-12-16 221（+1）
 
 
 ---

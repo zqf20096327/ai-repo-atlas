@@ -44,12 +44,12 @@ Miscellaneous R Code 仓库的更新版，以教程形式提供多种统计模�
 ```mermaid
 xychart-beta
     title "m-clark/models-by-example 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-16 76 → 2026-12-15 76（+0）
+2026-11-17 76 → 2026-12-16 76（+0）
 
 
 ---

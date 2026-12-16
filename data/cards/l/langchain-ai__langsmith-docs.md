@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-docs
 
-⭐ 173 · JavaScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/langchain-ai/langsmith-docs) · [官网](https://docs.langchain.com/langsmith) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **已废弃的 LangSmith 文档仓库，迁移至 langchain-ai/docs**
 
@@ -11,7 +11,7 @@ LangSmith 文档的旧仓库，现处于弃用状态：README 仅含一条警告
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

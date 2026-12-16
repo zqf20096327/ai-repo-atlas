@@ -1,6 +1,6 @@
 # guzus/ai-research-arm
 
-⭐ 16 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/guzus/ai-research-arm) · [官网](https://ara.guzus.xyz) · 个人维护
+⭐ 16 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/guzus/ai-research-arm) · [官网](https://ara.guzus.xyz) · 个人维护
 
 **自动运行的 AI 新闻情报管线：多源 agent 采集并自动出版日报与维基**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "guzus/ai-research-arm 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    title "guzus/ai-research-arm 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-15", "2026-12-16"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-11-16 14 → 2026-12-15 16（+2）
+2026-11-17 14 → 2026-12-16 16（+2）
 
 
 ---

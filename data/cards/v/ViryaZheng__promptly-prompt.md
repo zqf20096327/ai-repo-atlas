@@ -1,6 +1,6 @@
 # ViryaZheng/promptly-prompt
 
-⭐ 38 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/ViryaZheng/promptly-prompt) · [官网](https://www.promptly-prompt.com/) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/ViryaZheng/promptly-prompt) · [官网](https://www.promptly-prompt.com/) · 个人维护 · 中文 README
 
 **Claude Code 钩子：拦截模糊 prompt 并注入对齐纪律**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ViryaZheng/promptly-prompt 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 37（-1）
 
 
 ---

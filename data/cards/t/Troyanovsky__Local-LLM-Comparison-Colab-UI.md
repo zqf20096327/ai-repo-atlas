@@ -1,6 +1,6 @@
 # Troyanovsky/Local-LLM-Comparison-Colab-UI
 
-⭐ 1,105 · Jupyter Notebook · 推送 2026-01-13 · [GitHub](https://github.com/Troyanovsky/Local-LLM-Comparison-Colab-UI) · 个人维护
+⭐ 1,106 · Jupyter Notebook · 推送 2026-01-13 · [GitHub](https://github.com/Troyanovsky/Local-LLM-Comparison-Colab-UI) · 个人维护
 
 **本地可跑的开源 LLM 清单：附 Colab 试运行链接与备注**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Troyanovsky/Local-LLM-Comparison-Colab-UI 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-04", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-04", "2026-12-09", "2026-12-16"]
     y-axis "stars" 1104 --> 1107
-    line [1106, 1105, 1106, 1105, 1105]
+    line [1106, 1105, 1106, 1105, 1106]
 ```
 
-2026-11-16 1,106 → 2026-12-15 1,105（-1）
+2026-11-17 1,106 → 2026-12-16 1,106（+0）
 
 
 ---

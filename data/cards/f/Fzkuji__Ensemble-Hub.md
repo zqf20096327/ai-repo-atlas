@@ -1,6 +1,6 @@
 # Fzkuji/Ensemble-Hub
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/Fzkuji/Ensemble-Hub) · 组织维护 · 中文 README
+⭐ 12 · Python · GPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/Fzkuji/Ensemble-Hub) · 组织维护 · 中文 README
 
 **大小模型协同推理框架与 LLM 集成推理工具包**
 
@@ -46,12 +46,12 @@ ACL 2025 Findings 论文 Tandem 的官方实现：LLM 生成少量关键推理�
 ```mermaid
 xychart-beta
     title "Fzkuji/Ensemble-Hub 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

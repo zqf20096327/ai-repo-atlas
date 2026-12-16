@@ -1,6 +1,6 @@
 # datawhalechina/easy-pocket
 
-⭐ 35 · 推送 2026-10-12 · [GitHub](https://github.com/datawhalechina/easy-pocket) · [官网](https://datawhalechina.github.io/easy-pocket) · 组织维护 · 中文 README
+⭐ 36 · 推送 2026-12-14 · [GitHub](https://github.com/datawhalechina/easy-pocket) · [官网](https://datawhalechina.github.io/easy-pocket) · 组织维护 · 中文 README
 
 **PocketFlow 框架的交互式中文教程：从零学会构建 LLM 应用**
 
@@ -45,12 +45,12 @@ Datawhale 出品的 PocketFlow 交互式中文教程。PocketFlow 本身是 100 
 ```mermaid
 xychart-beta
     title "datawhalechina/easy-pocket 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 36（+1）
 
 
 ---

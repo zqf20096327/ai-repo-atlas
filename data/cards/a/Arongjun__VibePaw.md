@@ -1,6 +1,6 @@
 # Arongjun/VibePaw
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Arongjun/VibePaw) · [官网](https://vibepaw.app) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Arongjun/VibePaw) · [官网](https://vibepaw.app) · 个人维护 · 中文 README
 
 **陪伴程序员工作写码的 3D 桌宠与动态光标应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Arongjun/VibePaw 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

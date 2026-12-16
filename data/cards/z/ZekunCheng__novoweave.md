@@ -1,6 +1,6 @@
 # ZekunCheng/novoweave
 
-⭐ 65 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/ZekunCheng/novoweave) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/ZekunCheng/novoweave) · 个人维护
 
 **生成式蛋白质设计框架的概念性设计蓝图（非功能伪代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZekunCheng/novoweave 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 57 --> 66
+    line [65, 58]
 ```
 
-2026-11-16 65 → 2026-12-15 65（+0）
+2026-11-17 65 → 2026-12-16 58（-7）
 
 
 ---

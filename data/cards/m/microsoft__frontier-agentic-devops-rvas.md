@@ -1,6 +1,6 @@
 # microsoft/frontier-agentic-devops-rvas
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/frontier-agentic-devops-rvas) · [官网](https://microsoft.github.io/frontier-agentic-devops-rvas) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/frontier-agentic-devops-rvas) · [官网](https://microsoft.github.io/frontier-agentic-devops-rvas) · 组织维护
 
 **Agentic DevSecOps 动手实践课程目录与 GitHub 企业配置技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/frontier-agentic-devops-rvas 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

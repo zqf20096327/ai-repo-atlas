@@ -1,6 +1,6 @@
 # micytao/vllm-playground
 
-⭐ 550 · JavaScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/micytao/vllm-playground) · [官网](https://micytao.github.io/vllm-workshop/) · 个人维护
+⭐ 551 · JavaScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/micytao/vllm-playground) · [官网](https://micytao.github.io/vllm-workshop/) · 个人维护
 
 **vLLM 服务器的 Web 管理与交互界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "micytao/vllm-playground 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 546 --> 551
-    line [547, 548, 547, 548, 549, 550, 550]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 546 --> 552
+    line [547, 548, 547, 548, 549, 550, 551]
 ```
 
-2026-11-16 547 → 2026-12-15 550（+3）
+2026-11-17 547 → 2026-12-16 551（+4）
 
 
 ---

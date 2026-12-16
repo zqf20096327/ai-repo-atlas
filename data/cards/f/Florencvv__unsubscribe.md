@@ -1,6 +1,6 @@
 # Florencvv/unsubscribe
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Florencvv/unsubscribe) · [官网](https://florencvv.github.io/unsubscribe/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Florencvv/unsubscribe) · [官网](https://florencvv.github.io/unsubscribe/) · 个人维护
 
 **为付费 AI 订阅用户整理 18 款可自托管的开源替代工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Florencvv/unsubscribe 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 11
-    line [8, 10]
+    title "Florencvv/unsubscribe 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 11]
 ```
 
-2026-12-14 8 → 2026-12-15 10（+2）
+2026-12-14 8 → 2026-12-16 11（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/agent-shell-tools
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/google/agent-shell-tools) · 组织维护
+⭐ 19 · Go · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/google/agent-shell-tools) · 组织维护
 
 **让编码 agent 安全访问 shell 的工具集（沙箱/过滤/执行/代理）**
 
@@ -45,12 +45,12 @@ Google 仓库下的四个组件：nsjail 沙箱（以容器边界为安全模型
 ```mermaid
 xychart-beta
     title "google/agent-shell-tools 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ai-shifu/markdown-flow
 
-⭐ 87 · JavaScript · CC0-1.0 · 推送 2026-10-30 · [GitHub](https://github.com/ai-shifu/markdown-flow) · [官网](https://markdownflow.ai/) · 组织维护
+⭐ 86 · JavaScript · CC0-1.0 · 推送 2026-10-30 · [GitHub](https://github.com/ai-shifu/markdown-flow) · [官网](https://markdownflow.ai/) · 组织维护
 
 **AI 个性化交互文档格式：为 AI 写提示而非为读者写内容**
 
@@ -46,12 +46,12 @@ MarkdownFlow 是对标准 Markdown 的扩展，作者撰写提示词而非静态
 ```mermaid
 xychart-beta
     title "ai-shifu/markdown-flow 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 85 --> 88
-    line [86, 87, 87]
+    line [86, 87, 86]
 ```
 
-2026-11-16 86 → 2026-12-15 87（+1）
+2026-11-17 86 → 2026-12-16 86（+0）
 
 
 ---

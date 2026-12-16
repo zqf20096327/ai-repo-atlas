@@ -1,6 +1,6 @@
 # amarbarosys/mojo-baro
 
-⭐ 11 · Mojo · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/amarbarosys/mojo-baro) · 个人维护
+⭐ 14 · Mojo · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/amarbarosys/mojo-baro) · 个人维护
 
 **纯 Mojo 编写的本地 LLM 推理引擎，面向 AMD RDNA3 显卡**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amarbarosys/mojo-baro 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
 ```
 
-2026-12-14 11 → 2026-12-15 11（+0）
+2026-12-14 11 → 2026-12-16 14（+3）
 
 
 ---

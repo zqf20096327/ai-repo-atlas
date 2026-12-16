@@ -1,6 +1,6 @@
 # minrag/minRAG
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/minrag/minRAG) · [官网](https://gitee.com/minrag/minrag) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/minrag/minRAG) · [官网](https://gitee.com/minrag/minrag) · 组织维护 · 中文 README
 
 **零安装、双击即用的轻量 RAG 知识库系统（≤1万行）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "minrag/minRAG 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

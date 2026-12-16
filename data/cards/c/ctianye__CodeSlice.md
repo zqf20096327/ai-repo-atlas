@@ -1,6 +1,6 @@
 # ctianye/CodeSlice
 
-⭐ 26 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ctianye/CodeSlice) · [官网](https://github.com/ctianye/CodeSlice/releases/latest) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ctianye/CodeSlice) · [官网](https://github.com/ctianye/CodeSlice/releases/latest) · 个人维护 · 中文 README
 
 **本地优先的 AI 代码阅读桌面应用，回答带可点击源码引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ctianye/CodeSlice 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 26, 26]
+    line [24, 25, 26, 27, 26, 25]
 ```
 
-2026-11-16 24 → 2026-12-15 26（+2）
+2026-11-17 24 → 2026-12-16 25（+1）
 
 
 ---

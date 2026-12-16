@@ -1,6 +1,6 @@
 # hieudvu/beomap-lab
 
-⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
 
 **为 Claude 用户提供 AI 动画短视频制作技能与实验笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hieudvu/beomap-lab 星数(近 9 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 14
-    line [3, 4, 6, 7, 8, 9, 11, 13, 13]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 6, 7, 8, 9, 11, 13, 16]
 ```
 
-2026-12-05 3 → 2026-12-15 13（+10）
+2026-12-05 3 → 2026-12-16 16（+13）
 
 
 ---

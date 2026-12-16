@@ -1,6 +1,6 @@
 # LostBeard/SpawnDev.ILGPU.ML
 
-⭐ 28 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LostBeard/SpawnDev.ILGPU.ML) · [官网](https://lostbeard.github.io/SpawnDev.ILGPU.ML/) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LostBeard/SpawnDev.ILGPU.ML) · [官网](https://lostbeard.github.io/SpawnDev.ILGPU.ML/) · 个人维护
 
 **.NET 神经网络推理与训练引擎，一套 C# 内核跑六种后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LostBeard/SpawnDev.ILGPU.ML 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-03", "2026-12-14", "2026-12-16"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-16 25 → 2026-12-15 28（+3）
+2026-11-17 25 → 2026-12-16 28（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # nielstron/quantulum3
 
-⭐ 153 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nielstron/quantulum3) · [官网](https://nielstron.github.io/quantulum3/) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nielstron/quantulum3) · [官网](https://nielstron.github.io/quantulum3/) · 个人维护
 
 **从非结构化文本中抽取数量与单位的 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nielstron/quantulum3 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-10", "2026-12-16"]
     y-axis "stars" 149 --> 154
-    line [150, 151, 153, 153]
+    line [150, 151, 153, 152]
 ```
 
-2026-11-16 150 → 2026-12-15 153（+3）
+2026-11-17 150 → 2026-12-16 152（+2）
 
 
 ---

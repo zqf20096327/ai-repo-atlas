@@ -1,6 +1,6 @@
 # CCharlie-xiu/wuch-ai
 
-⭐ 101 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
+⭐ 90 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
 
 **对话生成界面的画布应用：一句话在画布上流式长出 UI**
 
@@ -46,12 +46,12 @@ wuch-ai 是一个生成式 UI 应用：用户在右侧聊天面板输入自然�
 ```mermaid
 xychart-beta
     title "CCharlie-xiu/wuch-ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 100 --> 102
-    line [101, 101]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 89 --> 102
+    line [101, 90]
 ```
 
-2026-11-16 101 → 2026-12-15 101（+0）
+2026-11-17 101 → 2026-12-16 90（-11）
 
 
 ---

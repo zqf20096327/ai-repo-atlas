@@ -1,6 +1,6 @@
 # NightFrost42/agent-compaction-bench
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NightFrost42/agent-compaction-bench) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NightFrost42/agent-compaction-bench) · 个人维护 · 中文 README
 
 **评测 AI agent 上下文压缩插件与算法的基准测试框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NightFrost42/agent-compaction-bench 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 4（+1）
 
 
 ---

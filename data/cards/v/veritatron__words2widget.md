@@ -1,6 +1,6 @@
 # veritatron/words2widget
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/veritatron/words2widget) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/veritatron/words2widget) · 个人维护
 
 **用一句话让 AI 生成 iPhone 主屏 Scriptable 小组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "veritatron/words2widget 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    line [4, 5, 4]
 ```
 
-2026-11-16 4 → 2026-12-15 5（+1）
+2026-11-17 4 → 2026-12-16 4（+0）
 
 
 ---

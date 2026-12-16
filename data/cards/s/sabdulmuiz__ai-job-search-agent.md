@@ -1,6 +1,6 @@
 # sabdulmuiz/ai-job-search-agent
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sabdulmuiz/ai-job-search-agent) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sabdulmuiz/ai-job-search-agent) · 个人维护
 
 **基于 Claude Code 与 n8n 的求职申请自动化框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sabdulmuiz/ai-job-search-agent 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-12 3 → 2026-12-15 5（+2）
+2026-12-12 3 → 2026-12-16 5（+2）
 
 
 ---

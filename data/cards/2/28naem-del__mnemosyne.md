@@ -1,6 +1,6 @@
 # 28naem-del/mnemosyne
 
-⭐ 164 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/28naem-del/mnemosyne) · [官网](https://mnemosy.ai) · 个人维护
+⭐ 166 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/28naem-del/mnemosyne) · [官网](https://mnemosy.ai) · 个人维护
 
 **AI agent 的本地可审计长期记忆库，单 SQLite 文件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "28naem-del/mnemosyne 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 159 --> 165
-    line [161, 160, 162, 164, 164]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 159 --> 167
+    line [161, 160, 162, 164, 166]
 ```
 
-2026-11-16 161 → 2026-12-15 164（+3）
+2026-11-17 161 → 2026-12-16 166（+5）
 
 
 ---

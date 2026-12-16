@@ -1,6 +1,6 @@
 # hyxnj666-creator/ai-memory
 
-⭐ 44 · TypeScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/hyxnj666-creator/ai-memory) · [官网](https://www.npmjs.com/package/ai-memory-cli) · 个人维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/hyxnj666-creator/ai-memory) · [官网](https://www.npmjs.com/package/ai-memory-cli) · 个人维护 · 中文 README
 
 **把 AI 编辑器对话记录提取为 git 可追踪 Markdown 记忆的开发者 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyxnj666-creator/ai-memory 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 42 --> 45
+    line [44, 43]
 ```
 
-2026-11-16 44 → 2026-12-15 44（+0）
+2026-11-17 44 → 2026-12-16 43（-1）
 
 
 ---

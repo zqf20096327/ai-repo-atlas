@@ -1,6 +1,6 @@
 # Dominic6018/ai-cost-management-and-billing
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Dominic6018/ai-cost-management-and-billing) · [官网](https://ai-cost-management-and-billing.vercel.app) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Dominic6018/ai-cost-management-and-billing) · [官网](https://ai-cost-management-and-billing.vercel.app) · 个人维护
 
 **给 AI 应用企业追踪每笔 API 成本并按用量向客户计费**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dominic6018/ai-cost-management-and-billing 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-16"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 13]
 ```
 
-2026-11-27 13 → 2026-12-15 13（+0）
+2026-11-27 13 → 2026-12-16 13（+0）
 
 
 ---

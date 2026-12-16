@@ -1,6 +1,6 @@
 # NX-AI/vision-lstm
 
-⭐ 489 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/vision-lstm) · 组织维护
+⭐ 489 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NX-AI/vision-lstm) · 组织维护
 
 **xLSTM 视觉骨干网络 ViL 的 PyTorch 实现与预训练模型**
 
@@ -45,12 +45,12 @@ NX-AI 维护的 Vision-LSTM (ViL) 官方代码库：将 xLSTM 适配为通用计
 ```mermaid
 xychart-beta
     title "NX-AI/vision-lstm 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-14", "2026-12-16"]
     y-axis "stars" 488 --> 491
     line [490, 489, 489]
 ```
 
-2026-11-16 490 → 2026-12-15 489（-1）
+2026-11-17 490 → 2026-12-16 489（-1）
 
 
 ---

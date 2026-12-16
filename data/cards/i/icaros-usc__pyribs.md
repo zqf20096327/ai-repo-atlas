@@ -1,6 +1,6 @@
 # icaros-usc/pyribs
 
-⭐ 274 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/icaros-usc/pyribs) · [官网](https://pyribs.org) · 组织维护
+⭐ 275 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/icaros-usc/pyribs) · [官网](https://pyribs.org) · 组织维护
 
 **质量多样性（QD）优化的 Python 库，面向科研与算法开发者**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "icaros-usc/pyribs 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 269 --> 275
-    line [270, 271, 272, 273, 274]
+    title "icaros-usc/pyribs 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 269 --> 276
+    line [270, 271, 272, 273, 274, 275]
 ```
 
-2026-11-16 270 → 2026-12-15 274（+4）
+2026-11-17 270 → 2026-12-16 275（+5）
 
 
 ---

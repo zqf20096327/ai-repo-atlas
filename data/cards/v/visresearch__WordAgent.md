@@ -1,6 +1,6 @@
 # visresearch/WordAgent
 
-⭐ 167 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/visresearch/WordAgent) · [官网](https://visresearch.github.io/WordAgent/) · 组织维护 · 中文 README
+⭐ 168 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/visresearch/WordAgent) · [官网](https://visresearch.github.io/WordAgent/) · 组织维护 · 中文 README
 
 **通过 WPS/Word 加载项实现 AI 智能体辅助写作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "visresearch/WordAgent 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 157 --> 168
-    line [158, 160, 161, 162, 164, 165, 166, 167, 167]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 157 --> 169
+    line [158, 160, 161, 162, 164, 165, 166, 167, 168]
 ```
 
-2026-11-16 158 → 2026-12-15 167（+9）
+2026-11-17 158 → 2026-12-16 168（+10）
 
 
 ---

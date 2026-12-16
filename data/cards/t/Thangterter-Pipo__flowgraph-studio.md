@@ -1,6 +1,6 @@
 # Thangterter-Pipo/flowgraph-studio
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Thangterter-Pipo/flowgraph-studio) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Thangterter-Pipo/flowgraph-studio) · 个人维护
 
 **把 Google Flow 变成节点式 AI 视频工作流工作室的 Chrome 扩展**
 
@@ -47,12 +47,12 @@ Chrome MV3 扩展，100% 客户端运行、无后端。用户在类型化节点�
 ```mermaid
 xychart-beta
     title "Thangterter-Pipo/flowgraph-studio 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
 ```
 
-2026-12-14 6 → 2026-12-15 6（+0）
+2026-12-14 6 → 2026-12-16 8（+2）
 
 
 ---

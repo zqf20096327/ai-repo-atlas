@@ -1,6 +1,6 @@
 # tianma-if/leeef-reader
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/tianma-if/leeef-reader) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/tianma-if/leeef-reader) · [官网](https://leeefreader.org) · 个人维护 · 中文 README
 
 **跨平台电子书阅读器：私有云加密同步与内置 MCP 供 AI 访问书库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tianma-if/leeef-reader 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 35 --> 48
+    line [36, 47]
 ```
 
-2026-12-14 36 → 2026-12-15 36（+0）
+2026-12-14 36 → 2026-12-16 47（+11）
 
 
 ---

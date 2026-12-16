@@ -1,6 +1,6 @@
 # dmux/vscode-speckit-assistant
 
-⭐ 12 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/dmux/vscode-speckit-assistant) · [官网](https://marketplace.visualstudio.com/items?itemName=rfsales.speckit-assistant) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/dmux/vscode-speckit-assistant) · [官网](https://marketplace.visualstudio.com/items?itemName=rfsales.speckit-assistant) · 组织维护
 
 **VS Code 内可视化编排 Spec Kit 规范驱动开发流程的扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dmux/vscode-speckit-assistant 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

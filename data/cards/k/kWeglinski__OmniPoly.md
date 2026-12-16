@@ -1,6 +1,6 @@
 # kWeglinski/OmniPoly
 
-⭐ 119 · HTML · GPL-3.0 · 推送 2026-04-24 · [GitHub](https://github.com/kWeglinski/OmniPoly) · 个人维护
+⭐ 120 · HTML · GPL-3.0 · 推送 2026-04-24 · [GitHub](https://github.com/kWeglinski/OmniPoly) · 个人维护
 
 **自托管翻译与语法检查前端：整合 LibreTranslate/LanguageTool/Ollama**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kWeglinski/OmniPoly 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 118 --> 120
-    line [119, 119]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 118 --> 121
+    line [119, 120]
 ```
 
-2026-11-16 119 → 2026-12-15 119（+0）
+2026-11-17 119 → 2026-12-16 120（+1）
 
 
 ---

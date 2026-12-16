@@ -1,6 +1,6 @@
 # gogf/skills
 
-⭐ 83 · Go · 推送 2026-06-05 · [GitHub](https://github.com/gogf/skills) · 组织维护
+⭐ 82 · Go · 推送 2026-06-05 · [GitHub](https://github.com/gogf/skills) · 组织维护
 
 **面向 AI 的 GoFrame 框架技能集：让 AI 生成准确的 GoFrame 代码**
 
@@ -45,12 +45,12 @@ GoFrame 官方团队维护的 AI 技能集，内容覆盖 CLI 管理、配置、
 ```mermaid
 xychart-beta
     title "gogf/skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 81 --> 84
+    line [83, 82]
 ```
 
-2026-11-16 83 → 2026-12-15 83（+0）
+2026-11-17 83 → 2026-12-16 82（-1）
 
 
 ---

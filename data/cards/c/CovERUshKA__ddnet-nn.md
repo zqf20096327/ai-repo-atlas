@@ -1,6 +1,6 @@
 # CovERUshKA/ddnet-nn
 
-⭐ 16 · C++ · MIT · 推送 2026-02-18 · [GitHub](https://github.com/CovERUshKA/ddnet-nn) · 个人维护
+⭐ 16 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CovERUshKA/ddnet-nn) · 个人维护
 
 **为 DDNet 游戏服务器接入训练神经网络的示例项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "CovERUshKA/ddnet-nn 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

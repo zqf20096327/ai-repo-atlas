@@ -1,6 +1,6 @@
 # t0mtaylor/peepshow
 
-⭐ 72 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
+⭐ 72 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
 
 **把视频/GIF 抽帧加转录喂给 LLM CLI 的工具**
 
@@ -46,12 +46,12 @@ peepshow 是一个 Node CLI，将视频及动图（MP4/MOV/GIF/APNG/WebP）转�
 ```mermaid
 xychart-beta
     title "t0mtaylor/peepshow 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-10", "2026-12-16"]
     y-axis "stars" 68 --> 73
     line [69, 70, 72, 72]
 ```
 
-2026-11-16 69 → 2026-12-15 72（+3）
+2026-11-17 69 → 2026-12-16 72（+3）
 
 
 ---

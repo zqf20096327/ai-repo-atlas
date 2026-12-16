@@ -1,6 +1,6 @@
 # hgjmkj/Futures-Ledger-Forge
 
-⭐ 61 · HTML · 推送 2026-12-13 · [GitHub](https://github.com/hgjmkj/Futures-Ledger-Forge) · 个人维护
+⭐ 61 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/hgjmkj/Futures-Ledger-Forge) · 个人维护
 
 **自托管的加密货币合约交易日志与 AI 交易分析平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hgjmkj/Futures-Ledger-Forge 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-16 61 → 2026-12-15 61（+0）
+2026-11-17 61 → 2026-12-16 61（+0）
 
 
 ---

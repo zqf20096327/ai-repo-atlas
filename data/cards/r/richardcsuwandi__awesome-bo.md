@@ -1,6 +1,6 @@
 # richardcsuwandi/awesome-bo
 
-⭐ 34 · Python · CC0-1.0 · 推送 2026-12-08 · [GitHub](https://github.com/richardcsuwandi/awesome-bo) · [官网](https://richardcsuwandi.github.io/awesome-bo/) · 个人维护
+⭐ 34 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/richardcsuwandi/awesome-bo) · [官网](https://richardcsuwandi.github.io/awesome-bo/) · 个人维护
 
 **贝叶斯优化学习资源清单：论文、书籍、教程与库导览**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "richardcsuwandi/awesome-bo 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-07", "2026-12-16"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-16 32 → 2026-12-15 34（+2）
+2026-11-17 32 → 2026-12-16 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # MemTensor/HaluMem
 
-⭐ 180 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/MemTensor/HaluMem) · 组织维护
+⭐ 181 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/MemTensor/HaluMem) · 组织维护
 
 **面向 agent 记忆系统的操作级幻觉评测基准与评测套件**
 
@@ -46,12 +46,12 @@ HaluMem 将记忆系统的工作流拆解为记忆抽取、记忆更新、记忆
 ```mermaid
 xychart-beta
     title "MemTensor/HaluMem 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-16"]
     y-axis "stars" 179 --> 183
-    line [182, 181, 180, 181, 180, 180]
+    line [182, 181, 180, 181, 180, 181]
 ```
 
-2026-11-16 182 → 2026-12-15 180（-2）
+2026-11-17 182 → 2026-12-16 181（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ArgoHA/D-FINE-seg
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ArgoHA/D-FINE-seg) · [官网](https://dfine-seg.argoai.space) · 个人维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ArgoHA/D-FINE-seg) · [官网](https://dfine-seg.argoai.space) · 个人维护
 
 **实时目标检测/关键点/实例与语义分割训练部署框架**
 
@@ -47,12 +47,12 @@ D-FINE-seg 是一个统一代码库的计算机视觉框架：通过一个 confi
 ```mermaid
 xychart-beta
     title "ArgoHA/D-FINE-seg 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-13", "2026-12-16"]
     y-axis "stars" 224 --> 250
     line [226, 227, 242, 245, 247, 248, 248]
 ```
 
-2026-11-16 226 → 2026-12-15 248（+22）
+2026-11-17 226 → 2026-12-16 248（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # fishonbike/vault-engine
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/fishonbike/vault-engine) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/fishonbike/vault-engine) · 个人维护 · 中文 README
 
 **本地 LLM 隐私层：云端大模型前的中英文身份脱敏与还原**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fishonbike/vault-engine 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 23 --> 27
+    line [26, 24]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 24（-2）
 
 
 ---

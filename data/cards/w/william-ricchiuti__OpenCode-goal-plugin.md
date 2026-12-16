@@ -1,6 +1,6 @@
 # william-ricchiuti/OpenCode-goal-plugin
 
-⭐ 291 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/william-ricchiuti/OpenCode-goal-plugin) · [官网](https://www.npmjs.com/package/opencode-goal-plugin) · 个人维护
+⭐ 292 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/william-ricchiuti/OpenCode-goal-plugin) · [官网](https://www.npmjs.com/package/opencode-goal-plugin) · 个人维护
 
 **OpenCode 的 /goal 插件：让 agent 持续运行直到证实目标完成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "william-ricchiuti/OpenCode-goal-plugin 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 288 --> 292
-    line [289, 290, 291, 290, 291, 291]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 288 --> 293
+    line [289, 290, 291, 290, 291, 292]
 ```
 
-2026-11-16 289 → 2026-12-15 291（+2）
+2026-11-17 289 → 2026-12-16 292（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # FeedHive/ai-slop-detector
 
-⭐ 123 · JavaScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/FeedHive/ai-slop-detector) · [官网](https://www.feedhive.com/tools/ai-slop-detector) · 组织维护
+⭐ 133 · JavaScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/FeedHive/ai-slop-detector) · [官网](https://www.feedhive.com/tools/ai-slop-detector) · 组织维护
 
 **120 种 AI 味写作模式清单，含 Claude Code/Codex agent 技能**
 
@@ -45,12 +45,12 @@ FeedHive 维护的 AI 写作模式清单：收录 120 个让文本读起来像 A
 ```mermaid
 xychart-beta
     title "FeedHive/ai-slop-detector 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 110 --> 124
-    line [111, 112, 113, 114, 115, 118, 119, 121, 122, 123, 123]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 109 --> 135
+    line [111, 112, 113, 114, 115, 118, 119, 121, 122, 123, 133]
 ```
 
-2026-11-16 111 → 2026-12-15 123（+12）
+2026-11-17 111 → 2026-12-16 133（+22）
 
 
 ---

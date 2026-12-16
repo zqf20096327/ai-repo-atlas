@@ -1,6 +1,6 @@
 # AutomatosAI/automatos-ai
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AutomatosAI/automatos-ai) · [官网](https://automatos.app) · 组织维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AutomatosAI/automatos-ai) · [官网](https://automatos.app) · 组织维护
 
 **自托管的多 Agent 编排平台：一个助手调度一队 AI 员工**
 
@@ -46,12 +46,12 @@ Automatos 定位为本地运行的 AI Agent 编排系统：用户与统一入口
 ```mermaid
 xychart-beta
     title "AutomatosAI/automatos-ai 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 78 --> 86
-    line [79, 80, 82, 83, 84, 85, 85]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 78 --> 87
+    line [79, 80, 82, 83, 84, 85, 86]
 ```
 
-2026-11-16 79 → 2026-12-15 85（+6）
+2026-11-17 79 → 2026-12-16 86（+7）
 
 
 ---

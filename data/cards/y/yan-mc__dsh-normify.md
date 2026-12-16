@@ -1,6 +1,6 @@
 # yan-mc/dsh-normify
 
-⭐ 138 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/yan-mc/dsh-normify) · 个人维护 · 中文 README
+⭐ 139 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yan-mc/dsh-normify) · 个人维护 · 中文 README
 
 **给 DSH 环境里的 AI 提供架构树建模与漂移校验的插件**
 
@@ -46,12 +46,12 @@ Normify 是 DeepSeek Harness（DSH）的插件，提供 normify-gen 技能与 7 
 ```mermaid
 xychart-beta
     title "yan-mc/dsh-normify 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 131 --> 139
-    line [132, 134, 135, 136, 137, 138, 138]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 131 --> 140
+    line [132, 134, 135, 136, 137, 138, 139]
 ```
 
-2026-11-16 132 → 2026-12-15 138（+6）
+2026-11-17 132 → 2026-12-16 139（+7）
 
 
 ---

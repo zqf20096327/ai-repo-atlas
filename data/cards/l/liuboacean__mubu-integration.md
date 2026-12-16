@@ -1,6 +1,6 @@
 # liuboacean/mubu-integration
 
-⭐ 21 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/liuboacean/mubu-integration) · [官网](https://clawhub.ai/liuboacean/skills/mubu-integration) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/liuboacean/mubu-integration) · [官网](https://clawhub.ai/liuboacean/skills/mubu-integration) · 个人维护 · 中文 README
 
 **幕布大纲的命令行与 AI Agent Skill：Markdown 无损导入导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liuboacean/mubu-integration 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-16"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-16 18 → 2026-12-15 21（+3）
+2026-11-17 18 → 2026-12-16 22（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # mandarwagh9/MachineAuth
 
-⭐ 61 · Go · MIT · 推送 2026-03-25 · [GitHub](https://github.com/mandarwagh9/MachineAuth) · [官网](https://machineauth.vercel.app/) · 个人维护
+⭐ 61 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mandarwagh9/MachineAuth) · [官网](https://machineauth.vercel.app/) · 个人维护
 
 **面向 AI agent 的 OAuth 认证与权限基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mandarwagh9/MachineAuth 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-16 61 → 2026-12-15 61（+0）
+2026-11-17 61 → 2026-12-16 61（+0）
 
 
 ---

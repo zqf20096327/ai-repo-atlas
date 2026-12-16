@@ -1,6 +1,6 @@
 # pytorch/ci-infra
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pytorch/ci-infra) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pytorch/ci-infra) · 组织维护
 
 **PyTorch 项目 CI 基础设施：EC2 自动扩缩容的 Terraform 配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pytorch/ci-infra 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 20（+0）
 
 
 ---

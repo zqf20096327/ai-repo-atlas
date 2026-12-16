@@ -1,6 +1,6 @@
 # United-Codes/uc_ai
 
-⭐ 49 · PLSQL · LGPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/United-Codes/uc_ai) · [官网](https://www.united-codes.com/products/uc-ai/docs) · 组织维护
+⭐ 49 · PLSQL · LGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/United-Codes/uc_ai) · [官网](https://www.united-codes.com/products/uc-ai/docs) · 组织维护
 
 **Oracle PL/SQL 的 AI 集成框架：数据库内调用 LLM 与函数**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "United-Codes/uc_ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-16 49 → 2026-12-15 49（+0）
+2026-11-17 49 → 2026-12-16 49（+0）
 
 
 ---

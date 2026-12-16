@@ -1,6 +1,6 @@
 # nearform/lastlight
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nearform/lastlight) · [官网](https://lastlight.dev) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nearform/lastlight) · [官网](https://lastlight.dev) · 组织维护
 
 **自托管的 AI 软件工厂：AI agent 维护 GitHub 仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nearform/lastlight 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 46 --> 54
-    line [47, 48, 49, 51, 52, 53]
+    title "nearform/lastlight 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 46 --> 55
+    line [47, 48, 49, 51, 52, 53, 54]
 ```
 
-2026-11-16 47 → 2026-12-15 53（+6）
+2026-11-17 47 → 2026-12-16 54（+7）
 
 
 ---

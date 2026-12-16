@@ -1,6 +1,6 @@
 # bdmdakash348-crypto/CoreGold---Anti-Fraud-VCC-Protocol-Bypass-Stripe-Radars-Payment-Decline-on-OpenAI-Claude
 
-⭐ 129 · 推送 2026-10-30 · [GitHub](https://github.com/bdmdakash348-crypto/CoreGold---Anti-Fraud-VCC-Protocol-Bypass-Stripe-Radars-Payment-Decline-on-OpenAI-Claude) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 124 · 推送 2026-10-30 · [GitHub](https://github.com/bdmdakash348-crypto/CoreGold---Anti-Fraud-VCC-Protocol-Bypass-Stripe-Radars-Payment-Decline-on-OpenAI-Claude) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡的营销文：讲解绕过 Stripe 风控支付 OpenAI/Claude**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bdmdakash348-crypto/CoreGold---Anti-Fraud-VCC-Protocol-Bypass-Stripe-Radars-Payment-Decline-on-OpenAI-Claude 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 89 --> 138
-    line [93, 94, 96, 97, 119, 120, 121, 128, 134, 131, 129, 129]
+    line [93, 94, 96, 97, 119, 120, 121, 128, 134, 131, 129, 124]
 ```
 
-2026-11-16 93 → 2026-12-15 129（+36）
+2026-11-17 93 → 2026-12-16 124（+31）
 
 
 ---

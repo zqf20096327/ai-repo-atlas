@@ -1,6 +1,6 @@
 # kellyvv/WeiClaw
 
-⭐ 79 · JavaScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/kellyvv/WeiClaw) · 个人维护 · 中文 README
+⭐ 80 · JavaScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/kellyvv/WeiClaw) · 个人维护 · 中文 README
 
 **一条命令把微信变成任意 AI Agent 入口的全模态网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kellyvv/WeiClaw 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-16 79 → 2026-12-15 79（+0）
+2026-11-17 79 → 2026-12-16 80（+1）
 
 
 ---

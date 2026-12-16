@@ -1,6 +1,6 @@
 # n1kozor/OpenReq
 
-⭐ 13 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/n1kozor/OpenReq) · [官网](https://openreq.app) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/n1kozor/OpenReq) · [官网](https://openreq.app) · 个人维护
 
 **开源 HTTP API 测试调试客户端，带 AI 辅助集合导入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "n1kozor/OpenReq 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

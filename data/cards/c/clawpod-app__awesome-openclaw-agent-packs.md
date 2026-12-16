@@ -1,6 +1,6 @@
 # clawpod-app/awesome-openclaw-agent-packs
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/clawpod-app/awesome-openclaw-agent-packs) · [官网](https://clawpod.app) · 组织维护 · 中文 README
+⭐ 48 · Python · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/clawpod-app/awesome-openclaw-agent-packs) · [官网](https://clawpod.app) · 组织维护 · 中文 README
 
 **30 个即部署 OpenClaw 智能体包清单：销售/工程/法务等角色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clawpod-app/awesome-openclaw-agent-packs 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-16"]
     y-axis "stars" 46 --> 49
-    line [48, 47, 47]
+    line [48, 47, 48]
 ```
 
-2026-11-16 48 → 2026-12-15 47（-1）
+2026-11-17 48 → 2026-12-16 48（+0）
 
 
 ---

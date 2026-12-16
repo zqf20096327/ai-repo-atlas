@@ -1,6 +1,6 @@
 # luochang212/dive-into-langgraph
 
-⭐ 483 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/luochang212/dive-into-langgraph) · [官网](http://www.luochang.ink/dive-into-langgraph/) · 个人维护 · 中文 README
+⭐ 483 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/luochang212/dive-into-langgraph) · [官网](http://www.luochang.ink/dive-into-langgraph/) · 个人维护 · 中文 README
 
 **面向 Agent 开发者的 LangGraph 1.0 中文电子书教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "luochang212/dive-into-langgraph 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 473 --> 484
     line [474, 475, 476, 478, 477, 478, 479, 480, 481, 482, 483, 483]
 ```
 
-2026-11-16 474 → 2026-12-15 483（+9）
+2026-11-17 474 → 2026-12-16 483（+9）
 
 
 ---

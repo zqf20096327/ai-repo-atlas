@@ -1,6 +1,6 @@
 # nobrainer-tech/langflow-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nobrainer-tech/langflow-mcp) · [官网](https://nobrainer.tech/langflow-mcp/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nobrainer-tech/langflow-mcp) · [官网](https://nobrainer.tech/langflow-mcp/) · 个人维护
 
 **让 AI 助手通过 MCP 管理 Langflow 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nobrainer-tech/langflow-mcp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

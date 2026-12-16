@@ -1,6 +1,6 @@
 # Schneewittchelchen/elysium-cms
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Schneewittchelchen/elysium-cms) · [官网](https://schneewittchelchen.github.io/elysium-cms/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Schneewittchelchen/elysium-cms) · [官网](https://www.elysium-cms.com) · 个人维护 · 中文 README
 
 **面向非开发编辑的 Headless CMS，内置 AI 辅助**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Schneewittchelchen/elysium-cms 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-15 3（+0）
+2026-12-07 3 → 2026-12-16 4（+1）
 
 
 ---

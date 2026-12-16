@@ -1,6 +1,6 @@
 # Mintahandrews/Low-Code-No-Code-Platforms
 
-⭐ 40 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Mintahandrews/Low-Code-No-Code-Platforms) · [官网](https://codemintah.dev) · 个人维护
+⭐ 41 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Mintahandrews/Low-Code-No-Code-Platforms) · [官网](https://codemintah.dev) · 个人维护
 
 **面向低代码/无代码快速开发者的开源与商业平台策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mintahandrews/Low-Code-No-Code-Platforms 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41]
 ```
 
-2026-11-16 38 → 2026-12-15 40（+2）
+2026-11-17 38 → 2026-12-16 41（+3）
 
 
 ---

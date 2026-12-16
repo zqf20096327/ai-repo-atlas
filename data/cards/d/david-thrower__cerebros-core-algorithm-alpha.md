@@ -45,12 +45,12 @@ Cerebros 是一个开源的神经架构搜索/AutoML 包，以多维 Dense 层�
 ```mermaid
 xychart-beta
     title "david-thrower/cerebros-core-algorithm-alpha 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

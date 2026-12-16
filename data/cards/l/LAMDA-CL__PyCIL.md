@@ -1,6 +1,6 @@
 # LAMDA-CL/PyCIL
 
-⭐ 1,124 · Python · NOASSERTION · 推送 2026-01-29 · [GitHub](https://github.com/LAMDA-CL/PyCIL) · 组织维护 · 中文 README
+⭐ 1,123 · Python · NOASSERTION · 推送 2026-01-29 · [GitHub](https://github.com/LAMDA-CL/PyCIL) · 组织维护 · 中文 README
 
 **类增量学习（CIL）算法复现与实验的 PyTorch 工具箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LAMDA-CL/PyCIL 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-16"]
     y-axis "stars" 1121 --> 1125
-    line [1122, 1124, 1123, 1124, 1124]
+    line [1122, 1124, 1123, 1124, 1123]
 ```
 
-2026-11-16 1,122 → 2026-12-15 1,124（+2）
+2026-11-17 1,122 → 2026-12-16 1,123（+1）
 
 
 ---

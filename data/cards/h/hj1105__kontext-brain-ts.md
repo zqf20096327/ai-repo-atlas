@@ -1,6 +1,6 @@
 # hj1105/kontext-brain-ts
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/hj1105/kontext-brain-ts) · [官网](https://hj1105.github.io/kontext-brain-ts/) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/hj1105/kontext-brain-ts) · [官网](https://hj1105.github.io/kontext-brain-ts/) · 个人维护 · 中文 README
 
 **TypeScript 知识图谱 RAG 框架：为 AI agent 提供可溯源检索**
 
@@ -47,12 +47,12 @@ Apache-2.0 的 TypeScript/Node.js RAG 框架，面向 AI agent 与 MCP 客户端
 ```mermaid
 xychart-beta
     title "hj1105/kontext-brain-ts 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-16 31 → 2026-12-15 31（+0）
+2026-11-17 31 → 2026-12-16 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # otnc/discord-mcp-cli
 
-⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/otnc/discord-mcp-cli) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/otnc/discord-mcp-cli) · 个人维护 · 中文 README
 
 **面向 CLI 与 MCP 的 Discord 操作工具：bot/webhook/OAuth2 认证**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "otnc/discord-mcp-cli 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 31 --> 82
-    line [35, 73, 76, 78]
+    title "otnc/discord-mcp-cli 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 31 --> 86
+    line [35, 73, 76, 78, 82]
 ```
 
-2026-12-12 35 → 2026-12-15 78（+43）
+2026-12-12 35 → 2026-12-16 82（+47）
 
 
 ---

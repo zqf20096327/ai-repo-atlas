@@ -1,6 +1,6 @@
 # Claw-Company/clawcompany
 
-⭐ 489 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Claw-Company/clawcompany) · 组织维护
+⭐ 490 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Claw-Company/clawcompany) · 组织维护
 
 **开源 AI 公司 OS：38 个角色、6 套模板、4 层记忆的自主多智能体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Claw-Company/clawcompany 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 487 --> 490
-    line [488, 489, 488, 489, 489]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 487 --> 491
+    line [488, 489, 488, 489, 490]
 ```
 
-2026-11-16 488 → 2026-12-15 489（+1）
+2026-11-17 488 → 2026-12-16 490（+2）
 
 
 ---

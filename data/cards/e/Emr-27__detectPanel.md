@@ -1,6 +1,6 @@
 # Emr-27/detectPanel
 
-⭐ 13 · R · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/Emr-27/detectPanel) · 个人维护
+⭐ 10 · R · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/Emr-27/detectPanel) · 个人维护
 
 **R 包：从表达矩阵发现并验证小型生物标志物 panel**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Emr-27/detectPanel 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 14
+    line [13, 10]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 10（-3）
 
 
 ---

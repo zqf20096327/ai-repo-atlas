@@ -46,12 +46,12 @@ Nori Skillsets Client 是一个 npm 安装的全局 CLI，连接 noriskillsets.d
 ```mermaid
 xychart-beta
     title "tilework-tech/nori-skillsets 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
     y-axis "stars" 169 --> 172
     line [170, 171, 171]
 ```
 
-2026-11-16 170 → 2026-12-15 171（+1）
+2026-11-17 170 → 2026-12-16 171（+1）
 
 
 ---

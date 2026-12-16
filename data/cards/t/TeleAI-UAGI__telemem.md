@@ -1,6 +1,6 @@
 # TeleAI-UAGI/telemem
 
-⭐ 498 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
+⭐ 498 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
 
 **给对话型 AI Agent 提供长期角色记忆与视频多模态记忆层**
 
@@ -47,12 +47,12 @@ TeleMem 是一个 Agent 记忆管理层，可作为 Mem0 的 API 兼容替换（
 ```mermaid
 xychart-beta
     title "TeleAI-UAGI/telemem 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-16"]
     y-axis "stars" 493 --> 499
     line [494, 495, 496, 495, 496, 497, 498, 498]
 ```
 
-2026-11-16 494 → 2026-12-15 498（+4）
+2026-11-17 494 → 2026-12-16 498（+4）
 
 
 ---

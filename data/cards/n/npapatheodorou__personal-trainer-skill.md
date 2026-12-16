@@ -1,6 +1,6 @@
 # npapatheodorou/personal-trainer-skill
 
-⭐ 30 · 推送 2026-06-22 · [GitHub](https://github.com/npapatheodorou/personal-trainer-skill) · 个人维护
+⭐ 31 · 推送 2026-06-22 · [GitHub](https://github.com/npapatheodorou/personal-trainer-skill) · 个人维护
 
 **把任意文件型 AI agent 变成健身教练兼营养师的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "npapatheodorou/personal-trainer-skill 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 18 --> 31
-    line [19, 20, 22, 24, 25, 26, 28, 29, 30, 30]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 18 --> 32
+    line [19, 20, 22, 24, 25, 26, 28, 29, 30, 31]
 ```
 
-2026-11-16 19 → 2026-12-15 30（+11）
+2026-11-17 19 → 2026-12-16 31（+12）
 
 
 ---

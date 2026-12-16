@@ -1,6 +1,6 @@
 # wenjimods/timeboxed-execution
 
-⭐ 83 · MIT · 推送 2026-08-27 · [GitHub](https://github.com/wenjimods/timeboxed-execution) · 组织维护
+⭐ 76 · MIT · 推送 2026-08-27 · [GitHub](https://github.com/wenjimods/timeboxed-execution) · 组织维护
 
 **给 AI agent 的时间盒执行工作流技能，防止超期与虚假完成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wenjimods/timeboxed-execution 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 75 --> 84
+    line [83, 76]
 ```
 
-2026-11-16 83 → 2026-12-15 83（+0）
+2026-11-17 83 → 2026-12-16 76（-7）
 
 
 ---

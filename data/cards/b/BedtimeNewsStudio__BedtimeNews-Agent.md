@@ -1,6 +1,6 @@
 # BedtimeNewsStudio/BedtimeNews-Agent
 
-⭐ 131 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/BedtimeNewsStudio/BedtimeNews-Agent) · [官网](https://bedtime.blog) · 组织维护 · 中文 README
+⭐ 121 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BedtimeNewsStudio/BedtimeNews-Agent) · [官网](https://bedtime.blog) · 组织维护 · 中文 README
 
 **睡前消息节目文稿知识库问答网站与 RAG 服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BedtimeNewsStudio/BedtimeNews-Agent 星数(近 9 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-15"]
+    title "BedtimeNewsStudio/BedtimeNews-Agent 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-16"]
     y-axis "stars" 120 --> 132
-    line [121, 124, 125, 126, 127, 128, 129, 131, 131]
+    line [124, 125, 126, 127, 128, 129, 131, 121]
 ```
 
-2026-11-07 121 → 2026-12-15 131（+10）
+2026-11-08 124 → 2026-12-16 121（-3）
 
 
 ---

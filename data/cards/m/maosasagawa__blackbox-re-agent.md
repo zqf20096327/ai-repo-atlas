@@ -1,6 +1,6 @@
 # maosasagawa/blackbox-re-agent
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/maosasagawa/blackbox-re-agent) · 个人维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/maosasagawa/blackbox-re-agent) · 个人维护 · 中文 README
 
 **对话式黑盒逆向分析 agent：自然语言驱动整套逆向工具链**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "maosasagawa/blackbox-re-agent 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 34, 34]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 31 --> 36
+    line [34, 35, 34, 32]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 32（-2）
 
 
 ---

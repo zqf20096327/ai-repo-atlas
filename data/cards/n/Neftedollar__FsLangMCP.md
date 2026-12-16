@@ -1,6 +1,6 @@
 # Neftedollar/FsLangMCP
 
-⭐ 39 · F# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Neftedollar/FsLangMCP) · 个人维护
+⭐ 39 · F# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Neftedollar/FsLangMCP) · 个人维护
 
 **为 AI 编码代理提供 F# 语义级编译器智能的 MCP 服务器**
 
@@ -47,12 +47,12 @@ FsLangMCP 是一个 MCP 服务器，通过进程内 FCS（F# Compiler Service）
 ```mermaid
 xychart-beta
     title "Neftedollar/FsLangMCP 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-16"]
     y-axis "stars" 35 --> 40
     line [36, 37, 38, 39, 39]
 ```
 
-2026-11-16 36 → 2026-12-15 39（+3）
+2026-11-17 36 → 2026-12-16 39（+3）
 
 
 ---

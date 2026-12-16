@@ -1,6 +1,6 @@
 # Dami-wq-k03/nano-lmcache
 
-⭐ 47 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Dami-wq-k03/nano-lmcache) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dami-wq-k03/nano-lmcache) · 个人维护 · 中文 README
 
 **教学级 KV 缓存复用实现：分步讲解前缀缓存原理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dami-wq-k03/nano-lmcache 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-15"]
+    title "Dami-wq-k03/nano-lmcache 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-15", "2026-12-16"]
     y-axis "stars" 41 --> 48
-    line [42, 43, 44, 45, 46, 47]
+    line [42, 43, 44, 45, 46, 47, 47]
 ```
 
-2026-11-16 42 → 2026-12-15 47（+5）
+2026-11-17 42 → 2026-12-16 47（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # neo4j-labs/meta-knowledge-graph
 
-⭐ 39 · Python · 推送 2026-11-07 · [GitHub](https://github.com/neo4j-labs/meta-knowledge-graph) · 组织维护
+⭐ 40 · Python · 推送 2026-11-07 · [GitHub](https://github.com/neo4j-labs/meta-knowledge-graph) · 组织维护
 
 **AI agent 的图结构记忆层：用 Neo4j 持久化会话经验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neo4j-labs/meta-knowledge-graph 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-11-16 37 → 2026-12-15 39（+2）
+2026-11-17 37 → 2026-12-16 40（+3）
 
 
 ---

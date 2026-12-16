@@ -1,6 +1,6 @@
 # zliu3250-arch/CET4-Prep1
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zliu3250-arch/CET4-Prep1) · [官网](https://zliu3250-arch.github.io/CET4-Prep1/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zliu3250-arch/CET4-Prep1) · [官网](https://zliu3250-arch.github.io/CET4-Prep1/) · 个人维护 · 中文 README
 
 **给四级考生的零广告离线刷题助手，可选 AI 作文翻译批改**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zliu3250-arch/CET4-Prep1 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-30", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-15 3（+0）
+2026-11-30 3 → 2026-12-16 3（+0）
 
 
 ---

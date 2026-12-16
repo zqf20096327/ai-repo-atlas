@@ -1,6 +1,6 @@
 # microsoft/hve-squad
 
-⭐ 30 · PowerShell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
+⭐ 31 · PowerShell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
 
 **面向 Copilot 环境的多 Agent 协作插件：分发请求并行执行**
 
@@ -46,12 +46,12 @@ GitHub Copilot 插件，将固定版本的 HVE Core Agent 阵容连同 skills、
 ```mermaid
 xychart-beta
     title "microsoft/hve-squad 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 22 --> 31
-    line [23, 24, 25, 26, 27, 30, 30]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 22 --> 32
+    line [23, 24, 25, 26, 27, 30, 31]
 ```
 
-2026-11-26 23 → 2026-12-15 30（+7）
+2026-11-26 23 → 2026-12-16 31（+8）
 
 
 ---

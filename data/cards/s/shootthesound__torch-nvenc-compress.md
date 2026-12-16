@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shootthesound/torch-nvenc-compress 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
+    title "shootthesound/torch-nvenc-compress 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 31 --> 37
-    line [32, 35, 36]
+    line [32, 35, 36, 36]
 ```
 
-2026-11-16 32 → 2026-12-15 36（+4）
+2026-11-17 32 → 2026-12-16 36（+4）
 
 
 ---

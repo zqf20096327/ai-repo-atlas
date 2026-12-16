@@ -1,6 +1,6 @@
 # NipunaRanasinghe/awesome-ai-agents
 
-⭐ 69 · HTML · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 个人维护
+⭐ 70 · HTML · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 个人维护
 
 **构建与部署 AI Agent 的框架、工具策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NipunaRanasinghe/awesome-ai-agents 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 60 --> 70
-    line [61, 62, 64, 63, 65, 66, 69]
+    title "NipunaRanasinghe/awesome-ai-agents 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 60 --> 71
+    line [61, 62, 64, 63, 65, 66, 69, 70]
 ```
 
-2026-11-16 61 → 2026-12-15 69（+8）
+2026-11-17 61 → 2026-12-16 70（+9）
 
 
 ---

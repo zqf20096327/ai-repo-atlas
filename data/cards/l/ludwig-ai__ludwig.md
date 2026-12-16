@@ -1,10 +1,10 @@
 # ludwig-ai/ludwig
 
-⭐ 11,794 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
+⭐ 11,793 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
 
-**声明式深度学习框架：用 YAML 配置训练微调 LLM 与多模态模型**
+**声明式低代码深度学习框架：YAML 配置训练与微调模型**
 
-Ludwig 是声明式深度学习框架，用户通过 YAML 配置文件和 CLI 命令完成模型训练、微调与部署，覆盖 LLM 指令微调（SFT、DPO/KTO/ORPO/GRPO 对齐、LoRA 系列 PEFT 适配器、量化 QLoRA）、多模态分类（文本/图像/音频/时序等多种输入特征类型）、时序预测、图像分割等任务。训练基础设施支持 HuggingFace Accelerate 分布式、Ray 集群、混合精度；部署提供 REST API、vLLM serving、Ray Serve、KServe 及模型导出。由 Linux Foundation AI & Data 托管，经 PyPI 安装，要求 Python 3.12+。
+Ludwig 是一个声明式深度学习框架，用户通过 YAML 配置文件完成模型训练、微调与部署，覆盖 LLM 微调（SFT、DPO/KTO/ORPO/GRPO 对齐、LoRA/QLoRA 等多种 PEFT 适配器、量化）、多模态与表格模型（文本/图像/音频/时序等 12 类输入）、超参搜索（Ray Tune/Optuna）与生产部署（REST API、vLLM、Ray Serve、KServe、Docker）。面向数据科学家与开发者，降低样板代码量；需 Python 3.12+，托管于 Linux Foundation AI & Data。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Ludwig 是声明式深度学习框架，用户通过 YAML 配置文件和 CLI �
 
 ## 能力要点
 
-- YAML 配置驱动，零样板代码训练/微调/部署模型
-- LLM 微调全流程：SFT、DPO/GRPO 对齐、LoRA/QLoRA、多适配器 PEFT、VLM 微调
-- 支持 Ray 分布式训练、vLLM serving、KServe/Kubernetes 部署
-- 超参优化（Ray Tune/Optuna）、AutoML、数据集质量检查与 70+ 内置基准数据集
+- YAML 配置驱动，零样板代码完成训练/微调/部署
+- 完整 LLM 微调谱系：SFT、DPO/KTO/ORPO/GRPO、多种 PEFT 适配器与量化
+- 支持文本/图像/音频/时序等 12 类输入模态与多任务学习
+- 分布式训练（DDP/FSDP/DeepSpeed/Ray）与 vLLM、KServe 部署
 
 ## 适用场景
 
-- 用配置文件微调 Llama 等开源 LLM，无需编写训练循环
-- 训练文本/图像/表格混合输入的多模态分类模型
-- 在 Ray 集群上分布式训练大规模数据集
-- 导出 ONNX/SafeTensors 并部署为 REST API 服务
+- 用自己的指令数据微调 Llama 等 LLM 并部署服务
+- 用一份 YAML 完成表格分类、多模态或多任务建模
+- 从单机扩展到多 GPU 或 Ray 集群训练
+- 对数据集做质量检查与超参数搜索实验
 
 ## 场景标签
 
-`微调` `模型训练` `强化学习` `多模态` · 领域:感知与多模态
+`微调` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ Ludwig 是声明式深度学习框架，用户通过 YAML 配置文件和 CLI �
 ```mermaid
 xychart-beta
     title "ludwig-ai/ludwig 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 11790 --> 11798
-    line [11793, 11791, 11793, 11792, 11793, 11792, 11793, 11796, 11797, 11796, 11793, 11794, 11794]
+    line [11793, 11791, 11793, 11792, 11793, 11792, 11793, 11796, 11797, 11796, 11793, 11794, 11793]
 ```
 
-2026-11-16 11,793 → 2026-12-15 11,794（+1）
+2026-11-17 11,793 → 2026-12-16 11,793（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9db5ffa97459` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9be61e6eeb7a` · [字段定义](../../DATASET.md)*

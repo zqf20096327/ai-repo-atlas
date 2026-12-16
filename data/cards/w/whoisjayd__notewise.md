@@ -1,6 +1,6 @@
 # whoisjayd/notewise
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/whoisjayd/notewise) · [官网](https://www.notewise.click/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给学习者的终端工具：把 YouTube 视频转成本地学习笔记**
 
@@ -11,7 +11,7 @@ NoteWise 是命令行工具，输入 YouTube 视频或播放列表 URL，生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

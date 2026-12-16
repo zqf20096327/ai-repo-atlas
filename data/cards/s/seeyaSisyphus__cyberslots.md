@@ -1,6 +1,6 @@
 # seeyaSisyphus/cyberslots
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
 
 **统一管理 8 种本地 AI 编码 CLI 的桌面/移动工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seeyaSisyphus/cyberslots 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-13 4 → 2026-12-15 5（+1）
+2026-12-13 4 → 2026-12-16 5（+1）
 
 
 ---

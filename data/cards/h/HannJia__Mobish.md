@@ -1,6 +1,6 @@
 # HannJia/Mobish
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HannJia/Mobish) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HannJia/Mobish) · 个人维护 · 中文 README
 
 **本地优先的 AI 长篇小说写作软件：AI 批注、作者采纳**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HannJia/Mobish 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "HannJia/Mobish 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 9 --> 19
-    line [10, 11, 13, 15, 17, 18]
+    line [10, 11, 13, 15, 17, 18, 18]
 ```
 
-2026-12-06 10 → 2026-12-15 18（+8）
+2026-12-06 10 → 2026-12-16 18（+8）
 
 
 ---

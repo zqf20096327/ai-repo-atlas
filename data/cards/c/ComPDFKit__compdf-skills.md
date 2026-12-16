@@ -1,6 +1,6 @@
 # ComPDFKit/compdf-skills
 
-⭐ 111 · 推送 2026-08-12 · [GitHub](https://github.com/ComPDFKit/compdf-skills) · [官网](https://www.compdf.com/?utm_source=github&utm_medium=skills_about&utm_campaign=compdf_github_skills_about_repo&ref_platform_id=github_compdfkit) · 组织维护 · 中文 README
+⭐ 112 · 推送 2026-08-12 · [GitHub](https://github.com/ComPDFKit/compdf-skills) · [官网](https://www.compdf.com/?utm_source=github&utm_medium=skills_about&utm_campaign=compdf_github_skills_about_repo&ref_platform_id=github_compdfkit) · 组织维护 · 中文 README
 
 **面向 39+ 编码代理的 PDF/图像处理技能包，含转换编辑解析**
 
@@ -46,12 +46,12 @@ ComPDFKit 公司发布的 AI 代理技能（Skills）集合：以 SKILL.md 目�
 ```mermaid
 xychart-beta
     title "ComPDFKit/compdf-skills 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 109 --> 112
-    line [110, 111, 111]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 109 --> 113
+    line [110, 111, 112]
 ```
 
-2026-11-16 110 → 2026-12-15 111（+1）
+2026-11-17 110 → 2026-12-16 112（+2）
 
 
 ---

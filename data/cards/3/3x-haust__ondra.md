@@ -1,6 +1,6 @@
 # 3x-haust/ondra
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/3x-haust/ondra) · [官网](https://axolotl.zip/ondra) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/3x-haust/ondra) · [官网](https://axolotl.zip/ondra) · 个人维护
 
 **面向 macOS 用户的 AI 任务委派工作区，拆分执行并核验结果**
 
@@ -47,12 +47,12 @@ Ondra 是一款 macOS 桌面应用（Tauri + SolidJS 构建），用户在单一
 ```mermaid
 xychart-beta
     title "3x-haust/ondra 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 4 --> 25
     line [5, 6, 11, 24, 24]
 ```
 
-2026-11-16 5 → 2026-12-15 24（+19）
+2026-11-17 5 → 2026-12-16 24（+19）
 
 
 ---

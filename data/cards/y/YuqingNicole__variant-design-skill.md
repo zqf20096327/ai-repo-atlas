@@ -1,6 +1,6 @@
 # YuqingNicole/variant-design-skill
 
-⭐ 50 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护
+⭐ 50 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护
 
 **给 Codex/Claude Code 用的设计技能：一份需求生成 A/B/C 三方向**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuqingNicole/variant-design-skill 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-16"]
     y-axis "stars" 46 --> 51
     line [47, 48, 49, 50, 50]
 ```
 
-2026-11-16 47 → 2026-12-15 50（+3）
+2026-11-17 47 → 2026-12-16 50（+3）
 
 
 ---

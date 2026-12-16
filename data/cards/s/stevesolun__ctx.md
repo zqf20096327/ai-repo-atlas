@@ -1,6 +1,6 @@
 # stevesolun/ctx
 
-⭐ 594 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/stevesolun/ctx) · [官网](https://stevesolun.github.io/ctx/) · 个人维护
+⭐ 595 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/stevesolun/ctx) · [官网](https://stevesolun.github.io/ctx/) · 个人维护
 
 **为仓库筛选最便宜且可靠的 AI 编码配置的 CLI 工具**
 
@@ -45,12 +45,12 @@ CTX Fit 分析仓库，从 git 历史导出代表性任务，在真实评测中�
 ```mermaid
 xychart-beta
     title "stevesolun/ctx 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 592 --> 595
-    line [593, 594, 594]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 592 --> 596
+    line [593, 594, 595]
 ```
 
-2026-11-16 593 → 2026-12-15 594（+1）
+2026-11-17 593 → 2026-12-16 595（+2）
 
 
 ---

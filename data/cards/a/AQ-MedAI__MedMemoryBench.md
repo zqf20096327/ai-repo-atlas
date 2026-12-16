@@ -1,6 +1,6 @@
 # AQ-MedAI/MedMemoryBench
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/AQ-MedAI/MedMemoryBench) · [官网](https://x.com/AQ_MedAI) · 组织维护 · 中文 README
+⭐ 93 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/AQ-MedAI/MedMemoryBench) · [官网](https://x.com/AQ_MedAI) · 组织维护 · 中文 README
 
 **医疗对话场景下评测 Agent 记忆方法的基准框架**
 
@@ -46,12 +46,12 @@ NeurIPS 2026 接收的评测框架，面向医疗个性化对话场景评估 Age
 ```mermaid
 xychart-beta
     title "AQ-MedAI/MedMemoryBench 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-16"]
     y-axis "stars" 88 --> 95
-    line [89, 90, 91, 92, 91, 92, 93, 94, 94]
+    line [89, 90, 91, 92, 91, 92, 93, 94, 93]
 ```
 
-2026-11-16 89 → 2026-12-15 94（+5）
+2026-11-17 89 → 2026-12-16 93（+4）
 
 
 ---

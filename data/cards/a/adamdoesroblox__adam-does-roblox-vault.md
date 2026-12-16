@@ -1,6 +1,6 @@
 # adamdoesroblox/adam-does-roblox-vault
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/adamdoesroblox/adam-does-roblox-vault) · [官网](https://adamroblox.com) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/adamdoesroblox/adam-does-roblox-vault) · [官网](https://adamroblox.com) · 个人维护
 
 **教 AI 编码工具开发 Roblox 游戏的 Obsidian 知识库（1,480+ 笔记）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adamdoesroblox/adam-does-roblox-vault 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-10 5 → 2026-12-15 5（+0）
+2026-12-10 5 → 2026-12-16 5（+0）
 
 
 ---

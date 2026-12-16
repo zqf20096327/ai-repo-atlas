@@ -1,6 +1,6 @@
 # mrwogu/promptscript
 
-⭐ 327 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
+⭐ 327 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
 
 **AI 编码助手规则的统一源码编译器：一次编写，多工具部署**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mrwogu/promptscript 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16"]
     y-axis "stars" 322 --> 346
     line [344, 329, 324, 325, 326, 327, 326, 327, 327]
 ```
 
-2026-11-16 344 → 2026-12-15 327（-17）
+2026-11-17 344 → 2026-12-16 327（-17）
 
 
 ---

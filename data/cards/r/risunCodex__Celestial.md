@@ -1,6 +1,6 @@
 # risunCodex/Celestial
 
-⭐ 4 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/risunCodex/Celestial) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/risunCodex/Celestial) · 个人维护
 
 **为 Antigravity IDE 做 MITM 代理的桌面路由器，转换请求方言并显示配额**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "risunCodex/Celestial 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-06", "2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-06 3 → 2026-12-15 4（+1）
+2026-12-06 3 → 2026-12-16 3（+0）
 
 
 ---

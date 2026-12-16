@@ -1,6 +1,6 @@
 # nai-he/fund-analysis-agent
 
-⭐ 36 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/nai-he/fund-analysis-agent) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/nai-he/fund-analysis-agent) · 个人维护 · 中文 README
 
 **国内公募基金数据采集与 AI 辅助分析工具（FastAPI+React）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nai-he/fund-analysis-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 34 --> 37
+    line [36, 35]
 ```
 
-2026-11-16 36 → 2026-12-15 36（+0）
+2026-11-17 36 → 2026-12-16 35（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # soulblademask/local-ai-model-cache-storage-cleaner
 
-⭐ 20 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/soulblademask/local-ai-model-cache-storage-cleaner) · 个人维护
+⭐ 19 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/soulblademask/local-ai-model-cache-storage-cleaner) · 个人维护
 
 **Windows 本地 AI 模型缓存与存储清理工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "soulblademask/local-ai-model-cache-storage-cleaner 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 19（-1）
 
 
 ---

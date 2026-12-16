@@ -1,6 +1,6 @@
 # dante-compass/thingsbrain
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/dante-compass/thingsbrain) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dante-compass/thingsbrain) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
 
 **基于 Dante Cloud 构建的企业级物联网平台，兼容阿里云物联网平台标准**
 
@@ -46,12 +46,12 @@ ThingsBrain 是基于 Dante Cloud 微服务基座构建的物联网平台，面�
 ```mermaid
 xychart-beta
     title "dante-compass/thingsbrain 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 18（+0）
 
 
 ---

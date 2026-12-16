@@ -1,6 +1,6 @@
 # 1WhiteFox/qmx
 
-⭐ 3 · C · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/1WhiteFox/qmx) · 个人维护
+⭐ 3 · C · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/1WhiteFox/qmx) · 个人维护
 
 **零依赖 C99 本地 LLM 推理运行时与 .qmx 模型格式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "1WhiteFox/qmx 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

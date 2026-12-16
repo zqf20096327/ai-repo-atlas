@@ -1,6 +1,6 @@
 # bimwright/nwd-mcp
 
-⭐ 14 · C# · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/bimwright/nwd-mcp) · [官网](https://bimwright.dev/nwd-mcp) · 组织维护 · 中文 README
+⭐ 15 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bimwright/nwd-mcp) · [官网](https://bimwright.dev/nwd-mcp) · 组织维护 · 中文 README
 
 **让 AI agent 通过 MCP 查询与脚本化操作 Navisworks 的网关**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bimwright/nwd-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-05", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14]
+    title "bimwright/nwd-mcp 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-16 10 → 2026-12-15 14（+4）
+2026-11-17 10 → 2026-12-16 15（+5）
 
 
 ---

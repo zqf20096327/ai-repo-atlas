@@ -1,6 +1,6 @@
 # ls-open/md-to-word
 
-⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ls-open/md-to-word) · [官网](https://ls-open.github.io/md-to-word/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ls-open/md-to-word) · [官网](https://ls-open.github.io/md-to-word/) · 个人维护 · 中文 README
 
 **Markdown 确定性转出版级 Word 的编译器与 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ls-open/md-to-word 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-03", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-03", "2026-12-14", "2026-12-16"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-16 17 → 2026-12-15 20（+3）
+2026-11-17 17 → 2026-12-16 20（+3）
 
 
 ---

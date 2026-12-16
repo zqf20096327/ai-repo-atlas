@@ -1,6 +1,6 @@
 # leehanchung/SMILE-factory
 
-⭐ 106 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
+⭐ 106 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
 **合成数据与 RL 训练工厂：生成任务、跑 agent、评测并回喂训练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leehanchung/SMILE-factory 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-16 106 → 2026-12-15 106（+0）
+2026-11-17 106 → 2026-12-16 106（+0）
 
 
 ---

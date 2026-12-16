@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-agent-lifecycle-workshop
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/langsmith-agent-lifecycle-workshop) · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/langsmith-agent-lifecycle-workshop) · 组织维护
 
 **面向工程师的 LangSmith 平台 AI 生命周期教学工作坊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-agent-lifecycle-workshop 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-16"]
     y-axis "stars" 52 --> 59
     line [53, 54, 55, 56, 57, 58, 58]
 ```
 
-2026-11-16 53 → 2026-12-15 58（+5）
+2026-11-17 53 → 2026-12-16 58（+5）
 
 
 ---

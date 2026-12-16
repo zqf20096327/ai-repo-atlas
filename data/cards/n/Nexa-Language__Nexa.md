@@ -1,6 +1,6 @@
 # Nexa-Language/Nexa
 
-⭐ 34 · Python · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Nexa-Language/Nexa) · [官网](https://www.nexa-lang.com/) · 组织维护 · 中文 README
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Nexa-Language/Nexa) · [官网](https://www.nexa-lang.com/) · 组织维护 · 中文 README
 
 **Agent 原生编程语言与运行时：人和模型共同编写 .nx 程序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nexa-Language/Nexa 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 31 --> 35
+    line [34, 32]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 32（-2）
 
 
 ---

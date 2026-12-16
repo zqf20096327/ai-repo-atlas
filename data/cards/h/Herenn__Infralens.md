@@ -1,6 +1,6 @@
 # Herenn/Infralens
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Herenn/Infralens) · 个人维护
+⭐ 78 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Herenn/Infralens) · 个人维护
 
 **用 eBPF 自动发现并可视化 Kubernetes 服务通信的观测工具**
 
@@ -47,12 +47,12 @@ InfraLens 是基于 eBPF 的可观测性工具：每节点部署一个 agent，�
 ```mermaid
 xychart-beta
     title "Herenn/Infralens 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 75 --> 79
+    line [76, 77, 78]
 ```
 
-2026-11-16 76 → 2026-12-15 77（+1）
+2026-11-17 76 → 2026-12-16 78（+2）
 
 
 ---

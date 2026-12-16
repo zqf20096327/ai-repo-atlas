@@ -1,6 +1,6 @@
 # tankvn/awesome-ai-tools
 
-⭐ 357 · 推送 2026-09-12 · [GitHub](https://github.com/tankvn/awesome-ai-tools) · 个人维护
+⭐ 358 · 推送 2026-09-12 · [GitHub](https://github.com/tankvn/awesome-ai-tools) · 个人维护
 
 **收录 7766 个 AI 工具的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tankvn/awesome-ai-tools 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 352 --> 358
-    line [353, 355, 356, 357, 357]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 352 --> 359
+    line [353, 355, 356, 357, 358]
 ```
 
-2026-11-16 353 → 2026-12-15 357（+4）
+2026-11-17 353 → 2026-12-16 358（+5）
 
 
 ---

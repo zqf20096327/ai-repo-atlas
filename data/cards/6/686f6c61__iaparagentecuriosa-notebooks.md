@@ -1,6 +1,6 @@
 # 686f6c61/iaparagentecuriosa-notebooks
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/686f6c61/iaparagentecuriosa-notebooks) · [官网](https://www.iaparagentecuriosa.com) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/686f6c61/iaparagentecuriosa-notebooks) · [官网](https://www.iaparagentecuriosa.com) · 个人维护
 
 **西语 AI 教材《给好奇者的人工智能》配套 Jupyter/Colab 可执行笔记本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "686f6c61/iaparagentecuriosa-notebooks 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-14 11 → 2026-12-15 11（+0）
+2026-12-14 11 → 2026-12-16 12（+1）
 
 
 ---

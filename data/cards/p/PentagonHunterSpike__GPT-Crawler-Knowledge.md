@@ -1,6 +1,6 @@
 # PentagonHunterSpike/GPT-Crawler-Knowledge
 
-⭐ 116 · 推送 2026-12-09 · [GitHub](https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为构建自定义 GPT 抓取网站生成知识文件的爬虫**
 

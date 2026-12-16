@@ -1,6 +1,6 @@
 # dongsheng123132/task-passport
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/dongsheng123132/task-passport) · [官网](https://taskpack.org) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dongsheng123132/task-passport) · [官网](https://www.hequbing.com/projects/task-passport) · 个人维护 · 中文 README
 
 **让任务在多个 AI Harness 之间携带已验证状态接力交接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dongsheng123132/task-passport 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

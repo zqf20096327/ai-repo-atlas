@@ -1,6 +1,6 @@
 # whshang/herdr-mcp
 
-⭐ 11 · Rust · 推送 2026-12-14 · [GitHub](https://github.com/whshang/herdr-mcp) · [官网](https://whshang.github.io/herdr-mcp/) · 个人维护 · 中文 README
+⭐ 13 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/whshang/herdr-mcp) · [官网](https://whshang.github.io/herdr-mcp/) · 个人维护 · 中文 README
 
 **让网页 AI 通过 Connector 读写本地文件并调度 Coding Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whshang/herdr-mcp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

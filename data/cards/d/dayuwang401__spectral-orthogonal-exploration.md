@@ -1,6 +1,6 @@
 # dayuwang401/spectral-orthogonal-exploration
 
-⭐ 194 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/dayuwang401/spectral-orthogonal-exploration) · [官网](https://aclanthology.org/2026.acl-long.761.pdf) · 组织维护
+⭐ 180 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/dayuwang401/spectral-orthogonal-exploration) · [官网](https://aclanthology.org/2026.acl-long.761.pdf) · 组织维护
 
 **ACL 2026 论文官方代码：训练无关的推理时扩展方法 SOE**
 
@@ -46,12 +46,12 @@ Baidu 与南洋理工作者团队的论文官方实现（ACL 2026 Oral）。SOE 
 ```mermaid
 xychart-beta
     title "dayuwang401/spectral-orthogonal-exploration 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 193 --> 195
-    line [194, 194]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 179 --> 195
+    line [194, 180]
 ```
 
-2026-11-16 194 → 2026-12-15 194（+0）
+2026-11-17 194 → 2026-12-16 180（-14）
 
 
 ---

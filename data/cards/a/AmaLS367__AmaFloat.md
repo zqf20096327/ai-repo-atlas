@@ -1,6 +1,6 @@
 # AmaLS367/AmaFloat
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
 **LLM BF16 权重无损压缩编解码器与 CUDA 推理运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmaLS367/AmaFloat 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 16 --> 29
-    line [17, 20, 22, 28, 28]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 16 --> 35
+    line [17, 20, 22, 28, 34]
 ```
 
-2026-12-10 17 → 2026-12-15 28（+11）
+2026-12-10 17 → 2026-12-16 34（+17）
 
 
 ---

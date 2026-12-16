@@ -1,6 +1,6 @@
 # mamei16/LLM_Web_search
 
-⭐ 286 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/mamei16/LLM_Web_search) · 个人维护
+⭐ 286 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mamei16/LLM_Web_search) · 个人维护
 
 **为 text-generation-webui 本地 LLM 增加联网搜索能力的扩展**
 
@@ -45,12 +45,12 @@ oobabooga/text-generation-webui 的扩展：让本地 LLM 通过原生工具调�
 ```mermaid
 xychart-beta
     title "mamei16/LLM_Web_search 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-12-16"]
     y-axis "stars" 284 --> 287
     line [286, 285, 286, 286]
 ```
 
-2026-11-16 286 → 2026-12-15 286（+0）
+2026-11-17 286 → 2026-12-16 286（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HyperGAN/HyperGAN
 
-⭐ 1,181 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
+⭐ 1,181 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
 
 **面向开发者的 GAN 生成模型训练框架，带 CLI 与 Web 观测台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HyperGAN/HyperGAN 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-09", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-09", "2026-12-13", "2026-12-16"]
     y-axis "stars" 1180 --> 1184
     line [1183, 1181, 1182, 1181, 1181]
 ```
 
-2026-11-16 1,183 → 2026-12-15 1,181（-2）
+2026-11-17 1,183 → 2026-12-16 1,181（-2）
 
 
 ---

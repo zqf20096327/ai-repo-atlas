@@ -1,6 +1,6 @@
 # ThomasVitale/llm-apps-java-spring-ai
 
-⭐ 792 · Java · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ThomasVitale/llm-apps-java-spring-ai) · 个人维护
+⭐ 792 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ThomasVitale/llm-apps-java-spring-ai) · 个人维护
 
 **Java 开发者用 Spring AI 构建 LLM 应用的示例集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThomasVitale/llm-apps-java-spring-ai 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-15"]
+    title "ThomasVitale/llm-apps-java-spring-ai 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 787 --> 793
-    line [789, 788, 790, 791, 792]
+    line [789, 788, 790, 791, 792, 792]
 ```
 
-2026-11-16 789 → 2026-12-15 792（+3）
+2026-11-17 789 → 2026-12-16 792（+3）
 
 
 ---

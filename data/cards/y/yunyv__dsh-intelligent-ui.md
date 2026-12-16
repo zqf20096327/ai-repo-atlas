@@ -1,6 +1,6 @@
 # yunyv/dsh-intelligent-ui
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/yunyv/dsh-intelligent-ui) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yunyv/dsh-intelligent-ui) · 个人维护
 
 **让模型直接生成可交互界面的 DeepSeek Harness 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yunyv/dsh-intelligent-ui 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-16"]
     y-axis "stars" 7 --> 11
     line [8, 9, 10, 10]
 ```
 
-2026-11-16 8 → 2026-12-15 10（+2）
+2026-11-17 8 → 2026-12-16 10（+2）
 
 
 ---

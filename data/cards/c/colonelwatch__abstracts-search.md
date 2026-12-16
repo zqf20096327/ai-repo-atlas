@@ -1,6 +1,6 @@
 # colonelwatch/abstracts-search
 
-⭐ 103 · C · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/colonelwatch/abstracts-search) · [官网](https://huggingface.co/spaces/colonelwatch/abstracts-index) · 个人维护
+⭐ 103 · C · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/colonelwatch/abstracts-search) · [官网](https://huggingface.co/spaces/colonelwatch/abstracts-index) · 个人维护
 
 **索引 2 亿+学术文献摘要的语义搜索引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "colonelwatch/abstracts-search 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 102 --> 106
     line [105, 103, 103]
 ```
 
-2026-11-16 105 → 2026-12-15 103（-2）
+2026-11-17 105 → 2026-12-16 103（-2）
 
 
 ---

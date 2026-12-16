@@ -1,6 +1,6 @@
 # Raessan/depth_anything_v3_deepstream
 
-⭐ 23 · C++ · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/Raessan/depth_anything_v3_deepstream) · 个人维护
+⭐ 24 · C++ · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/Raessan/depth_anything_v3_deepstream) · 个人维护
 
 **Depth Anything V3 单目深度估计的 DeepStream/TensorRT 实时推理管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Raessan/depth_anything_v3_deepstream 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-16"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23, 23]
+    line [23, 24, 23, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

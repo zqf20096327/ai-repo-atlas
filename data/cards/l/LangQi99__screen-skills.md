@@ -1,6 +1,6 @@
 # LangQi99/screen-skills
 
-⭐ 18 · Python · 推送 2026-01-26 · [GitHub](https://github.com/LangQi99/screen-skills) · 个人维护 · 中文 README
+⭐ 19 · Python · 推送 2026-01-26 · [GitHub](https://github.com/LangQi99/screen-skills) · 个人维护 · 中文 README
 
 **供 LLM 调用的跨平台截图技能库，AI 助手可自动截图嵌入文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LangQi99/screen-skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

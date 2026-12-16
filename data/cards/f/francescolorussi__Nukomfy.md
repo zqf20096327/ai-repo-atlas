@@ -1,6 +1,6 @@
 # francescolorussi/Nukomfy
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/francescolorussi/Nukomfy) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/francescolorussi/Nukomfy) · 个人维护
 
 **把 ComfyUI 工作流封装为 Nuke gizmo 的 Foundry Nuke 插件**
 
@@ -46,12 +46,12 @@ Foundry Nuke 的 Python 插件：将 ComfyUI 工作流转换为可复用的 Nuke
 ```mermaid
 xychart-beta
     title "francescolorussi/Nukomfy 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-16 36 → 2026-12-15 36（+0）
+2026-11-17 36 → 2026-12-16 37（+1）
 
 
 ---

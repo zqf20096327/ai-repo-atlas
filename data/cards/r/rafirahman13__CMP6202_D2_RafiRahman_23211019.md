@@ -1,6 +1,6 @@
 # rafirahman13/CMP6202_D2_RafiRahman_23211019
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/rafirahman13/CMP6202_D2_RafiRahman_23211019) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **课程作业级可复现 ML 流水线：预测公司破产风险**
 

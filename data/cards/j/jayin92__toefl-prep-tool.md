@@ -1,6 +1,6 @@
 # jayin92/toefl-prep-tool
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/jayin92/toefl-prep-tool) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/jayin92/toefl-prep-tool) · 个人维护 · 中文 README
 
 **TOEFL iBT 自学者本地练习应用，四科练习与 AI 评分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jayin92/toefl-prep-tool 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 6 --> 15
-    line [7, 8, 9, 10, 11, 13, 14, 14]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 6 --> 16
+    line [7, 8, 9, 10, 11, 13, 14, 15]
 ```
 
-2026-11-16 7 → 2026-12-15 14（+7）
+2026-11-17 7 → 2026-12-16 15（+8）
 
 
 ---

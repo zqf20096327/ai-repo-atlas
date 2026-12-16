@@ -1,6 +1,6 @@
 # d1koot/openall
 
-⭐ 7 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/d1koot/openall) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Claude 辅助逆向 Windows x64 程序并汇编成册的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

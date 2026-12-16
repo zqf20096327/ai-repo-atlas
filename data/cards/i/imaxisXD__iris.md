@@ -1,6 +1,6 @@
 # imaxisXD/iris
 
-⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
 
 **给 Mac 用户的系统级离线语法纠错与语气改写工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imaxisXD/iris 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 0 --> 37
+    line [3, 34]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 34（+31）
 
 
 ---

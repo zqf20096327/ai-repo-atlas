@@ -1,6 +1,6 @@
 # saintbrodie/Orange
 
-⭐ 22 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/saintbrodie/Orange) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/saintbrodie/Orange) · 个人维护
 
 **ComfyUI 工作流的简化 Web 前端：把节点图变成简单工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saintbrodie/Orange 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 22（+0）
 
 
 ---

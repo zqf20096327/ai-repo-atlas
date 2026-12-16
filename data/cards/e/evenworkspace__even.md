@@ -1,6 +1,6 @@
 # evenworkspace/even
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/evenworkspace/even) · [官网](https://even.dev) · 组织维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/evenworkspace/even) · [官网](https://even.dev) · 组织维护
 
 **给用户与 AI agent 共用的桌面工作区应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "evenworkspace/even 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-15"]
+    x-axis ["2026-12-05", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-05 4 → 2026-12-15 4（+0）
+2026-12-05 4 → 2026-12-16 4（+0）
 
 
 ---

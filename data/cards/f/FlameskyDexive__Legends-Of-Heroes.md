@@ -1,6 +1,6 @@
 # FlameskyDexive/Legends-Of-Heroes
 
-⭐ 940 · C# · MIT · 推送 2026-09-22 · [GitHub](https://github.com/FlameskyDexive/Legends-Of-Heroes) · 个人维护 · 中文 README
+⭐ 942 · C# · MIT · 推送 2026-09-22 · [GitHub](https://github.com/FlameskyDexive/Legends-Of-Heroes) · 个人维护 · 中文 README
 
 **ET 框架双端 C# 游戏框架，含战斗系统与 AI 辅助开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlameskyDexive/Legends-Of-Heroes 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 937 --> 941
-    line [938, 939, 940, 939, 940, 939, 940, 940]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 937 --> 943
+    line [938, 939, 940, 939, 940, 939, 940, 942]
 ```
 
-2026-11-16 938 → 2026-12-15 940（+2）
+2026-11-17 938 → 2026-12-16 942（+4）
 
 
 ---

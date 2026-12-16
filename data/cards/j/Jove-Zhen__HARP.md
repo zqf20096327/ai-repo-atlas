@@ -1,6 +1,6 @@
 # Jove-Zhen/HARP
 
-⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Jove-Zhen/HARP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的免训练 LLM 多 Agent 推荐框架实现**
 

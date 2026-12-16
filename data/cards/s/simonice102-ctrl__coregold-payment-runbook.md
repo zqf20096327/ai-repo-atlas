@@ -1,6 +1,6 @@
 # simonice102-ctrl/coregold-payment-runbook
 
-⭐ 128 · 推送 2026-10-30 · [GitHub](https://github.com/simonice102-ctrl/coregold-payment-runbook) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 123 · 推送 2026-10-30 · [GitHub](https://github.com/simonice102-ctrl/coregold-payment-runbook) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **海外绑卡与支付报错排查手册，配套 CoreGold 虚拟卡操作流程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "simonice102-ctrl/coregold-payment-runbook 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 85 --> 137
-    line [89, 90, 94, 119, 120, 122, 128, 133, 130, 128, 128]
+    line [89, 90, 94, 119, 120, 122, 128, 133, 130, 128, 123]
 ```
 
-2026-11-16 89 → 2026-12-15 128（+39）
+2026-11-17 89 → 2026-12-16 123（+34）
 
 
 ---

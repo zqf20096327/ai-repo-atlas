@@ -1,6 +1,6 @@
 # mikrotik-mcp/mikrotik-mcp
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
 **把 MikroTik 路由器接入 MCP 客户端的管理服务器**
 
@@ -46,12 +46,12 @@ MikroTik MCP 是一个 MCP 服务器，将 Claude、Codex 等 MCP 客户端连�
 ```mermaid
 xychart-beta
     title "mikrotik-mcp/mikrotik-mcp 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 28 --> 40
     line [29, 30, 34, 36, 37, 39, 39]
 ```
 
-2026-11-16 29 → 2026-12-15 39（+10）
+2026-11-17 29 → 2026-12-16 39（+10）
 
 
 ---

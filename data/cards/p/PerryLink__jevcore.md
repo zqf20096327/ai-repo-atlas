@@ -1,6 +1,6 @@
 # PerryLink/jevcore
 
-⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
+⭐ 98 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
 
 **给 DSH/MCP agent 提供类型化判断工具的决策层插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/jevcore 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 104 --> 113
-    line [105, 107, 108, 109, 110, 111, 112, 111, 110, 110]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 97 --> 113
+    line [105, 107, 108, 109, 110, 111, 112, 111, 110, 98]
 ```
 
-2026-11-16 105 → 2026-12-15 110（+5）
+2026-11-17 105 → 2026-12-16 98（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # slideflow/slideflow
 
-⭐ 377 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/slideflow/slideflow) · [官网](https://slideflow.dev) · 组织维护
+⭐ 378 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/slideflow/slideflow) · [官网](https://slideflow.dev) · 组织维护
 
 **面向数字病理的深度学习库：全幻灯片图像训练与部署**
 
@@ -46,12 +46,12 @@ Python 深度学习库，面向医学研究者和开发者，用于病理全幻�
 ```mermaid
 xychart-beta
     title "slideflow/slideflow 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-16"]
     y-axis "stars" 375 --> 379
-    line [378, 377, 376, 377, 377]
+    line [378, 377, 376, 377, 378]
 ```
 
-2026-11-16 378 → 2026-12-15 377（-1）
+2026-11-17 378 → 2026-12-16 378（+0）
 
 
 ---

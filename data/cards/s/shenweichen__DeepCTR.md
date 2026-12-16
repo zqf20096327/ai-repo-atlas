@@ -1,6 +1,6 @@
 # shenweichen/DeepCTR
 
-⭐ 8,051 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/shenweichen/DeepCTR) · [官网](https://deepctr-doc.readthedocs.io/en/latest/index.html) · 个人维护 · 中文 README
+⭐ 8,050 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/shenweichen/DeepCTR) · [官网](https://deepctr-doc.readthedocs.io/en/latest/index.html) · 个人维护 · 中文 README
 
 **基于深度学习的 CTR 预估模型库，含 29 种论文模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shenweichen/DeepCTR 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-16"]
     y-axis "stars" 8048 --> 8053
-    line [8051, 8050, 8051, 8050, 8049, 8050, 8052, 8051, 8051]
+    line [8051, 8050, 8051, 8050, 8049, 8050, 8052, 8051, 8050]
 ```
 
-2026-11-16 8,051 → 2026-12-15 8,051（+0）
+2026-11-17 8,051 → 2026-12-16 8,050（-1）
 
 
 ---

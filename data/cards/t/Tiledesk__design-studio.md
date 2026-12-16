@@ -1,6 +1,6 @@
 # Tiledesk/design-studio
 
-⭐ 475 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Tiledesk/design-studio) · [官网](https://www.tiledesk.com/) · 组织维护
+⭐ 475 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Tiledesk/design-studio) · [官网](https://www.tiledesk.com/) · 组织维护
 
 **无代码可视化对话流设计器，用图方式构建聊天机器人**
 
@@ -46,12 +46,12 @@ Tiledesk 开源无代码平台的对话设计器：提供拖拽式界面、图�
 ```mermaid
 xychart-beta
     title "Tiledesk/design-studio 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 472 --> 477
     line [473, 474, 473, 474, 475, 476, 475, 475]
 ```
 
-2026-11-16 473 → 2026-12-15 475（+2）
+2026-11-17 473 → 2026-12-16 475（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # liuwhao/kb-builder
 
-⭐ 4 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/liuwhao/kb-builder) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/liuwhao/kb-builder) · 个人维护 · 中文 README
 
 **给知识库运营者批量导入文档并核对检索出处的工具**
 
@@ -46,12 +46,12 @@ KB Builder 提供桌面工作台和 Python 命令行，把本地文件夹中的 
 ```mermaid
 xychart-beta
     title "liuwhao/kb-builder 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-15 4（+0）
+2026-12-14 4 → 2026-12-16 4（+0）
 
 
 ---

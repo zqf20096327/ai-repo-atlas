@@ -1,6 +1,6 @@
 # lipeng0820/MO-Clean
 
-⭐ 20 · Swift · 推送 2026-12-12 · [GitHub](https://github.com/lipeng0820/MO-Clean) · [官网](https://ezmodel.cloud) · 个人维护 · 中文 README
+⭐ 22 · Swift · 推送 2026-12-14 · [GitHub](https://github.com/lipeng0820/MO-Clean) · [官网](https://ezmodel.cloud) · 个人维护 · 中文 README
 
 **为 macOS Apple Silicon 用户提供系统故障 AI 定位诊断与本地磁盘可视化清理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lipeng0820/MO-Clean 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 14 --> 21
-    line [15, 20]
+    title "lipeng0820/MO-Clean 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 14 --> 23
+    line [15, 20, 22]
 ```
 
-2026-12-14 15 → 2026-12-15 20（+5）
+2026-12-14 15 → 2026-12-16 22（+7）
 
 
 ---

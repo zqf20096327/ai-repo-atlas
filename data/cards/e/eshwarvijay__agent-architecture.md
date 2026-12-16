@@ -1,6 +1,6 @@
 # eshwarvijay/agent-architecture
 
-⭐ 10 · 推送 2026-12-07 · [GitHub](https://github.com/eshwarvijay/agent-architecture) · 个人维护
+⭐ 10 · 推送 2026-12-14 · [GitHub](https://github.com/eshwarvijay/agent-architecture) · 个人维护
 
 **让 Claude 按模式目录设计 AI agent 的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eshwarvijay/agent-architecture 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-15 10（+0）
+2026-12-13 10 → 2026-12-16 10（+0）
 
 
 ---

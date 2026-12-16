@@ -1,6 +1,6 @@
 # Behnoudmst/vekt
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Behnoudmst/vekt) · [官网](https://vekt.eu) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Behnoudmst/vekt) · [官网](https://vekt.eu) · 个人维护
 
 **自托管招聘平台：AI 简历筛选与候选人排名**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Behnoudmst/vekt 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-23 10 → 2026-12-15 11（+1）
+2026-11-23 10 → 2026-12-16 12（+2）
 
 
 ---

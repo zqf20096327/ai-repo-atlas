@@ -1,6 +1,6 @@
 # lawmurray/Birch
 
-⭐ 126 · C++ · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/lawmurray/Birch) · [官网](https://birch-lang.org) · 个人维护
+⭐ 127 · C++ · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/lawmurray/Birch) · [官网](https://birch-lang.org) · 个人维护
 
 **面向贝叶斯推断的概率编程语言，转译为 C++**
 
@@ -45,12 +45,12 @@ Birch 是一门概率编程语言，提供自动边缘化、自动条件化与�
 ```mermaid
 xychart-beta
     title "lawmurray/Birch 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 125 --> 127
-    line [126, 126]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 125 --> 128
+    line [126, 127]
 ```
 
-2026-11-16 126 → 2026-12-15 126（+0）
+2026-11-17 126 → 2026-12-16 127（+1）
 
 
 ---

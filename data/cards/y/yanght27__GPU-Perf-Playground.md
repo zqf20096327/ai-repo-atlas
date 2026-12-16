@@ -1,6 +1,6 @@
 # yanght27/GPU-Perf-Playground
 
-⭐ 127 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/yanght27/GPU-Perf-Playground) · 个人维护 · 中文 README
+⭐ 118 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/yanght27/GPU-Perf-Playground) · 个人维护 · 中文 README
 
 **面向初学者的 GPU 性能与 AI Infra 学习项目（29 个增量 Ticket）**
 
@@ -46,12 +46,12 @@ GPU 性能与 AI Infra 的结构化学习实践仓库：以 29 个最小增量 T
 ```mermaid
 xychart-beta
     title "yanght27/GPU-Perf-Playground 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 125 --> 128
-    line [126, 127, 127]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 117 --> 128
+    line [126, 127, 118]
 ```
 
-2026-11-16 126 → 2026-12-15 127（+1）
+2026-11-17 126 → 2026-12-16 118（-8）
 
 
 ---

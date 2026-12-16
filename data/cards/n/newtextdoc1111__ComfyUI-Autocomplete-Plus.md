@@ -1,6 +1,6 @@
 # newtextdoc1111/ComfyUI-Autocomplete-Plus
 
-⭐ 200 · JavaScript · MIT · 推送 2026-02-21 · [GitHub](https://github.com/newtextdoc1111/ComfyUI-Autocomplete-Plus) · 个人维护
+⭐ 201 · JavaScript · MIT · 推送 2026-02-21 · [GitHub](https://github.com/newtextdoc1111/ComfyUI-Autocomplete-Plus) · 个人维护
 
 **ComfyUI 提示词输入辅助节点：标签自动补全与相关标签显示**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "newtextdoc1111/ComfyUI-Autocomplete-Plus 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 195 --> 201
-    line [196, 197, 198, 199, 200, 200]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 195 --> 202
+    line [196, 197, 198, 199, 200, 201]
 ```
 
-2026-11-16 196 → 2026-12-15 200（+4）
+2026-11-17 196 → 2026-12-16 201（+5）
 
 
 ---

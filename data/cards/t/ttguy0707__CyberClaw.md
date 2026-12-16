@@ -1,6 +1,6 @@
 # ttguy0707/CyberClaw
 
-⭐ 346 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/ttguy0707/CyberClaw) · 个人维护 · 中文 README
+⭐ 343 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/ttguy0707/CyberClaw) · 个人维护 · 中文 README
 
 **给开发者的 LangGraph 通用智能体 CLI：可审计决策与两段式技能调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ttguy0707/CyberClaw 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 345 --> 348
-    line [346, 347, 346, 346]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 342 --> 348
+    line [346, 347, 346, 343]
 ```
 
-2026-11-16 346 → 2026-12-15 346（+0）
+2026-11-17 346 → 2026-12-16 343（-3）
 
 
 ---

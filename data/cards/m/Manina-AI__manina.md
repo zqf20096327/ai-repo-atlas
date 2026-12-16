@@ -1,6 +1,6 @@
 # Manina-AI/manina
 
-⭐ 69 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护
+⭐ 79 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护
 
 **终端操控真实手机执行任务的 agent CLI**
 
@@ -45,13 +45,13 @@ Manina 是一个命令行工具：用户在终端输入自然语言任务（如�
 
 ```mermaid
 xychart-beta
-    title "Manina-AI/manina 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 75
-    line [3, 37, 62, 66, 69]
+    title "Manina-AI/manina 星数(近 6 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 86
+    line [3, 37, 62, 66, 69, 79]
 ```
 
-2026-12-09 3 → 2026-12-15 69（+66）
+2026-12-09 3 → 2026-12-16 79（+76）
 
 
 ---

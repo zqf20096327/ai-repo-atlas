@@ -1,6 +1,6 @@
 # StatMixedML/XGBoostLSS
 
-⭐ 742 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/StatMixedML/XGBoostLSS) · [官网](https://statmixedml.github.io/XGBoostLSS/) · 个人维护
+⭐ 740 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/StatMixedML/XGBoostLSS) · [官网](https://statmixedml.github.io/XGBoostLSS/) · 个人维护
 
 **XGBoost 的概率建模扩展：预测完整条件分布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StatMixedML/XGBoostLSS 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-16"]
     y-axis "stars" 736 --> 743
-    line [737, 738, 739, 740, 741, 742, 742]
+    line [737, 738, 739, 740, 741, 742, 740]
 ```
 
-2026-11-16 737 → 2026-12-15 742（+5）
+2026-11-17 737 → 2026-12-16 740（+3）
 
 
 ---

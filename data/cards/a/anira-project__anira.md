@@ -1,6 +1,6 @@
 # anira-project/anira
 
-⭐ 251 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/anira-project/anira) · [官网](https://anira-project.github.io/anira/) · 个人维护
+⭐ 251 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anira-project/anira) · [官网](https://anira-project.github.io/anira/) · 个人维护
 
 **为实时音频应用提供实时安全的神经网络推理库**
 
@@ -46,12 +46,12 @@ C++ 库，用于在音频应用中集成神经网络推理并保证实时安全�
 ```mermaid
 xychart-beta
     title "anira-project/anira 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-11-28", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-11-28", "2026-12-16"]
     y-axis "stars" 245 --> 252
     line [246, 247, 249, 251, 251]
 ```
 
-2026-11-16 246 → 2026-12-15 251（+5）
+2026-11-17 246 → 2026-12-16 251（+5）
 
 
 ---

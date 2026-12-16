@@ -1,6 +1,6 @@
 # BenGJ10/Complete-Machine-Learning-Notes
 
-⭐ 61 · 推送 2026-04-19 · [GitHub](https://github.com/BenGJ10/Complete-Machine-Learning-Notes) · 个人维护
+⭐ 62 · 推送 2026-04-19 · [GitHub](https://github.com/BenGJ10/Complete-Machine-Learning-Notes) · 个人维护
 
 **机器学习/深度学习/LLM 学习笔记合集（手写笔记+资源）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BenGJ10/Complete-Machine-Learning-Notes 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 55 --> 62
-    line [56, 57, 58, 59, 60, 61, 61]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 55 --> 63
+    line [56, 57, 58, 59, 60, 61, 62]
 ```
 
-2026-11-16 56 → 2026-12-15 61（+5）
+2026-11-17 56 → 2026-12-16 62（+6）
 
 
 ---

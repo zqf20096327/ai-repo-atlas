@@ -1,6 +1,6 @@
 # Leonlee114514/dsh-local-trim
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Leonlee114514/dsh-local-trim) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Leonlee114514/dsh-local-trim) · 个人维护 · 中文 README
 
 **给本地小模型提供轻量裁剪的 DSH 插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，面向本地模型场景：通过工具白�
 ```mermaid
 xychart-beta
     title "Leonlee114514/dsh-local-trim 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-20", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-20 3 → 2026-12-15 4（+1）
+2026-11-20 3 → 2026-12-16 5（+2）
 
 
 ---

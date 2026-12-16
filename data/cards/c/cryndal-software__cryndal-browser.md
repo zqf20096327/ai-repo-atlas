@@ -1,6 +1,6 @@
 # cryndal-software/cryndal-browser
 
-⭐ 4 · Kotlin · MPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cryndal-software/cryndal-browser) · [官网](https://cryndal.xyz/browser) · 组织维护 · 中文 README
+⭐ 4 · Kotlin · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cryndal-software/cryndal-browser) · [官网](https://cryndal.xyz/browser) · 组织维护 · 中文 README
 
 **Android 开源浏览器：内置 BYOK AI 助手与媒体下载**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cryndal-software/cryndal-browser 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-12 4 → 2026-12-15 4（+0）
+2026-12-12 4 → 2026-12-16 4（+0）
 
 
 ---

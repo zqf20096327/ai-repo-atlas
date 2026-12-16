@@ -1,6 +1,6 @@
 # jtlicardo/bpmn-assistant
 
-⭐ 182 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jtlicardo/bpmn-assistant) · [官网](https://bpmn-frontend.onrender.com) · 个人维护
+⭐ 183 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jtlicardo/bpmn-assistant) · [官网](https://bpmn-frontend.onrender.com) · 个人维护
 
 **用自然语言对话生成与编辑 BPMN 流程图的开源助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jtlicardo/bpmn-assistant 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 177 --> 183
-    line [178, 179, 180, 181, 182, 182]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 177 --> 184
+    line [178, 179, 180, 181, 182, 183]
 ```
 
-2026-11-16 178 → 2026-12-15 182（+4）
+2026-11-17 178 → 2026-12-16 183（+5）
 
 
 ---

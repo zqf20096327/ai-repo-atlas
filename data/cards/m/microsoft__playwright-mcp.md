@@ -1,10 +1,10 @@
 # microsoft/playwright-mcp
 
-⭐ 40,996 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
+⭐ 41,062 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
 
-**为 MCP 客户端提供浏览器自动化能力的 Playwright server**
+**给 LLM 提供 Playwright 浏览器自动化能力的 MCP 服务器**
 
-一个基于 Playwright 的 Model Context Protocol（MCP）服务器，通过结构化可访问性快照让 LLM 与网页交互，不依赖截图或视觉模型。支持 chrome/firefox/webkit/msedge 等浏览器、headless 模式、CDP 端点连接、移动设备模拟、代码生成（TypeScript/Python/Java/C#）及能力扩展（vision/pdf/devtools）。README 给出针对 VS Code、Cursor、Claude Code、Codex、Gemini CLI 等约 20 种 MCP 客户端的接入配置方式，要求 Node.js 20 以上。
+一个 MCP 服务器，通过 Playwright 让 LLM 与网页交互：基于结构化的无障碍快照而非截图或视觉模型，提供确定性工具调用。README 给出在约 20 种 MCP 客户端（VS Code、Cursor、Claude Code/Claude Desktop、Codex、Gemini CLI、Goose、Warp 等）中的接入配置，并列出 --browser、--caps、--cdp-endpoint、--headless、--codegen 等服务器参数。要求 Node.js 20+ 与任一 MCP 客户端。README 同时说明对编码 agent 场景，官方另提供 CLI+SKILLS 路线。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 基于 Playwright 可访问性树的结构化交互，无需视觉模型
-- 提供约 20 种 MCP 客户端（VS Code/Cursor/Claude Code/Codex 等）的接入配置
-- 支持浏览器选择、CDP 连接、设备模拟与 headless/headed 模式
-- 可生成 TypeScript/Python/Java/C# 代码，支持 vision/pdf/devtools 能力扩展
+- 基于 Playwright 无障碍树，无需视觉模型，纯结构化数据驱动
+- 提供多种 MCP 客户端（VS Code/Cursor/Claude Code/Codex 等）的安装配置
+- 支持 chrome/firefox/webkit/msedge 浏览器选择、CDP 连接与 headless 模式
+- 支持 TypeScript/Python/Java/C# 代码生成与移动设备模拟
 
 ## 适用场景
 
-- 让 MCP 客户端中的 LLM 自动操作和读取网页
-- 为自动化流程编写浏览器操作的代码脚本
-- 在长时运行的工作流中维持持续的浏览器上下文
+- 让 MCP 客户端中的 LLM agent 操作网页完成自动化任务
+- 探索性自动化或长期自主工作流中维持浏览器上下文
+- 生成网页操作的自动化代码
 
 ## 场景标签
 
@@ -45,21 +45,21 @@
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server en
-> L11: - **MCP**: MCP remains relevant for specialized agentic loops that benefit from persistent state, rich introspectio
+> L15: - **Fast and lightweight**. Uses Playwright's accessibility tree, not pixel-based input.
 > L21: - VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie or any other MCP client
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/playwright-mcp 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 39626 --> 41120
-    line [39750, 39803, 39861, 39904, 39940, 39978, 40009, 40068, 40148, 40183, 40219, 40251, 40305, 40366, 40424, 40471, 40523, 40566, 40612, 40708, 40848, 40892, 40928, 40966, 40996]
+    title "microsoft/playwright-mcp 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 39619 --> 41193
+    line [39750, 39803, 39861, 39904, 39940, 39978, 40009, 40068, 40148, 40183, 40219, 40251, 40305, 40366, 40424, 40471, 40523, 40566, 40612, 40708, 40848, 40892, 40928, 40966, 40996, 41062]
 ```
 
-2026-11-16 39,750 → 2026-12-15 40,996（+1,246）
+2026-11-17 39,750 → 2026-12-16 41,062（+1,312）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `43dfc05a9533` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7664ca6caa13` · [字段定义](../../DATASET.md)*

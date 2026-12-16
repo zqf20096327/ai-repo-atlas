@@ -1,6 +1,6 @@
 # huluobo2237-pixel/JobCopilot
 
-⭐ 151 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/huluobo2237-pixel/JobCopilot) · 个人维护 · 中文 README
+⭐ 150 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/huluobo2237-pixel/JobCopilot) · 个人维护 · 中文 README
 
 **BOSS 直聘自动投递浏览器扩展：AI 筛岗位并生成招呼语**
 
@@ -45,12 +45,12 @@ Edge/Chrome 浏览器扩展（Manifest V3，原生 JavaScript），面向 BOSS �
 ```mermaid
 xychart-beta
     title "huluobo2237-pixel/JobCopilot 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-16"]
     y-axis "stars" 144 --> 152
-    line [145, 146, 147, 148, 150, 151, 151]
+    line [145, 146, 147, 148, 150, 151, 150]
 ```
 
-2026-11-16 145 → 2026-12-15 151（+6）
+2026-11-17 145 → 2026-12-16 150（+5）
 
 
 ---

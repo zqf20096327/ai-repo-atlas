@@ -1,6 +1,6 @@
 # nndeploy/nndeploy
 
-⭐ 1,914 · C++ · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/nndeploy/nndeploy) · [官网](https://nndeploy-zh.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
+⭐ 1,915 · C++ · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/nndeploy/nndeploy) · [官网](https://nndeploy-zh.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
 **跨端 AI 部署框架：可视化工作流+多推理后端落地算法**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nndeploy/nndeploy 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 1903 --> 1915
-    line [1904, 1905, 1907, 1906, 1909, 1912, 1913, 1914]
+    title "nndeploy/nndeploy 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1903 --> 1916
+    line [1904, 1905, 1907, 1906, 1909, 1912, 1913, 1914, 1915]
 ```
 
-2026-11-16 1,904 → 2026-12-15 1,914（+10）
+2026-11-17 1,904 → 2026-12-16 1,915（+11）
 
 
 ---

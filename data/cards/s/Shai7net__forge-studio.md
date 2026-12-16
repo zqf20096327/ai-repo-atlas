@@ -1,6 +1,6 @@
 # Shai7net/forge-studio
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Shai7net/forge-studio) · 个人维护
+⭐ 6 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Shai7net/forge-studio) · 个人维护
 
 **为 8 GB 显卡 Windows PC 打造的一体化 AI 图像视频工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shai7net/forge-studio 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-05 3 → 2026-12-15 5（+2）
+2026-12-05 3 → 2026-12-16 6（+3）
 
 
 ---

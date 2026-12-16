@@ -1,6 +1,6 @@
 # Menghuan1918/drawio2go
 
-⭐ 239 · TypeScript · MIT · 推送 2026-01-04 · [GitHub](https://github.com/Menghuan1918/drawio2go) · [官网](https://drawio2go.vercel.app) · 个人维护 · 中文 README
+⭐ 240 · TypeScript · MIT · 推送 2026-01-04 · [GitHub](https://github.com/Menghuan1918/drawio2go) · [官网](https://drawio2go.vercel.app) · 个人维护 · 中文 README
 
 **带 AI 协作绘图的 DrawIO 编辑器（Electron/Web）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Menghuan1918/drawio2go 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 238 --> 240
-    line [239, 239]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 238 --> 241
+    line [239, 240]
 ```
 
-2026-11-16 239 → 2026-12-15 239（+0）
+2026-11-17 239 → 2026-12-16 240（+1）
 
 
 ---

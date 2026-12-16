@@ -45,12 +45,12 @@ Monorepo 形式的 Flutter 插件，封装 Argmax 开发的 WhisperKit 设备端
 ```mermaid
 xychart-beta
     title "r0227n/flutter_whisper_kit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-java
 
-⭐ 500 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
+⭐ 501 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
 
 **Java 开发者接入 Milvus 向量数据库的官方 SDK**
 
@@ -46,12 +46,12 @@ Milvus 向量数据库的 Java SDK，通过 Maven Central 发布。README 给出
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-java 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 499 --> 502
-    line [501, 500, 500]
+    line [501, 500, 501]
 ```
 
-2026-11-16 501 → 2026-12-15 500（-1）
+2026-11-17 501 → 2026-12-16 501（+0）
 
 
 ---

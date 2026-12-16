@@ -1,6 +1,6 @@
 # jolibrain/deepdetect
 
-⭐ 2,548 · C++ · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/jolibrain/deepdetect) · [官网](https://www.deepdetect.com/) · 组织维护
+⭐ 2,548 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/jolibrain/deepdetect) · [官网](https://www.deepdetect.com/) · 组织维护
 
 **深度学习训练与推理服务器及 CLI 运行时**
 
@@ -46,12 +46,12 @@ DeepDetect 提供深度学习运行时、命令行工具与 REST 服务器，覆
 ```mermaid
 xychart-beta
     title "jolibrain/deepdetect 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-06", "2026-12-16"]
     y-axis "stars" 2547 --> 2551
     line [2550, 2549, 2548, 2548]
 ```
 
-2026-11-16 2,550 → 2026-12-15 2,548（-2）
+2026-11-17 2,550 → 2026-12-16 2,548（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mifsopo1/MifBlender
 
-⭐ 358 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
+⭐ 365 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
 
 **让 AI 助手在运行中的 Blender 内进行 3D 建模的 MCP 服务器与插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mifsopo1/MifBlender 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 393
-    line [3, 135, 288, 321, 332, 345, 358]
+    title "mifsopo1/MifBlender 星数(近 8 点)"
+    x-axis ["2026-11-18", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 401
+    line [3, 135, 288, 321, 332, 345, 358, 365]
 ```
 
-2026-11-18 3 → 2026-12-15 358（+355）
+2026-11-18 3 → 2026-12-16 365（+362）
 
 
 ---

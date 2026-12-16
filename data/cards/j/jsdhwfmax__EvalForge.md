@@ -1,6 +1,6 @@
 # jsdhwfmax/EvalForge
 
-⭐ 193 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/jsdhwfmax/EvalForge) · 个人维护
+⭐ 181 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/jsdhwfmax/EvalForge) · 个人维护
 
 **面向 CI 的 RAG/AI 评测证据与质量门禁工具，输出多格式报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jsdhwfmax/EvalForge 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 192 --> 195
-    line [194, 193, 193]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 180 --> 195
+    line [194, 193, 181]
 ```
 
-2026-11-16 194 → 2026-12-15 193（-1）
+2026-11-17 194 → 2026-12-16 181（-13）
 
 
 ---

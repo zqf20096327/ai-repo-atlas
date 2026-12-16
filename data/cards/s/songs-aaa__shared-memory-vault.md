@@ -1,6 +1,6 @@
 # songs-aaa/shared-memory-vault
 
-⭐ 100 · MIT · 推送 2026-09-05 · [GitHub](https://github.com/songs-aaa/shared-memory-vault) · 个人维护
+⭐ 97 · MIT · 推送 2026-09-05 · [GitHub](https://github.com/songs-aaa/shared-memory-vault) · 个人维护
 
 **多智能体共享记忆治理引擎：云同步 Markdown 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "songs-aaa/shared-memory-vault 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 96 --> 101
+    line [100, 97]
 ```
 
-2026-11-16 100 → 2026-12-15 100（+0）
+2026-11-17 100 → 2026-12-16 97（-3）
 
 
 ---

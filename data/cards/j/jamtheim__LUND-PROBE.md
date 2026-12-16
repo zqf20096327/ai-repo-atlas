@@ -43,13 +43,13 @@ LUND-PROBE 是面向 MRI 基放疗计划研究的数据集：432 例前列腺癌
 
 ```mermaid
 xychart-beta
-    title "jamtheim/LUND-PROBE 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "jamtheim/LUND-PROBE 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

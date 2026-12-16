@@ -1,6 +1,6 @@
 # varium-ai/bosapi
 
-⭐ 96 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/varium-ai/bosapi) · [官网](https://bosapi.net/) · 组织维护
+⭐ 55 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/varium-ai/bosapi) · [官网](https://bosapi.net/) · 组织维护
 
 **自托管 AI 网关：团队模型访问控制、内容检查与用量核算**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "varium-ai/bosapi 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15"]
+    title "varium-ai/bosapi 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-27", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 0 --> 105
-    line [3, 4, 5, 32, 87, 96]
+    line [3, 4, 5, 32, 87, 96, 55]
 ```
 
-2026-11-14 3 → 2026-12-15 96（+93）
+2026-11-15 3 → 2026-12-16 55（+52）
 
 
 ---

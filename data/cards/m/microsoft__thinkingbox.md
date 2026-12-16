@@ -1,6 +1,6 @@
 # microsoft/thinkingbox
 
-⭐ 125 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/microsoft/thinkingbox) · 组织维护
+⭐ 126 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/microsoft/thinkingbox) · 组织维护
 
 **微软的 MCP 工具 agent 评测框架，用于离线训练数据生成与 RL 训练**
 
@@ -46,12 +46,12 @@ ThinkingBox 是微软开源的框架，将工具定义为 MCP 服务器（含 mo
 ```mermaid
 xychart-beta
     title "microsoft/thinkingbox 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 117 --> 126
-    line [118, 119, 121, 122, 123, 125, 125]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 117 --> 127
+    line [118, 119, 121, 122, 123, 125, 126]
 ```
 
-2026-11-16 118 → 2026-12-15 125（+7）
+2026-11-17 118 → 2026-12-16 126（+8）
 
 
 ---

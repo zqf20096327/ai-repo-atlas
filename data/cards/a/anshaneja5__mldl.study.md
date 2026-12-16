@@ -1,6 +1,6 @@
 # anshaneja5/mldl.study
 
-⭐ 380 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/anshaneja5/mldl.study) · [官网](https://www.mldl.study/) · 个人维护
+⭐ 381 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/anshaneja5/mldl.study) · [官网](https://www.mldl.study/) · 个人维护
 
 **面向学生的 ML/DL 学习路线图与资源策展平台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anshaneja5/mldl.study 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-12", "2026-12-16"]
     y-axis "stars" 378 --> 383
-    line [382, 379, 380, 380]
+    line [382, 379, 380, 381]
 ```
 
-2026-11-16 382 → 2026-12-15 380（-2）
+2026-11-17 382 → 2026-12-16 381（-1）
 
 
 ---

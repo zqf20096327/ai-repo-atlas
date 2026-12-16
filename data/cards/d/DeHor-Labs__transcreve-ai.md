@@ -1,6 +1,6 @@
 # DeHor-Labs/transcreve-ai
 
-⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DeHor-Labs/transcreve-ai) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DeHor-Labs/transcreve-ai) · 个人维护 · 中文 README
 
 **把视频链接转为可检索多模态知识档案的 CLI 管线**
 
@@ -47,12 +47,12 @@ TranscreveAI 是一个视频智能 CLI 管线：通过 yt-dlp 下载视频、抽
 ```mermaid
 xychart-beta
     title "DeHor-Labs/transcreve-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChengTang1205/signal-brief
 
-⭐ 7 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ChengTang1205/signal-brief) · [官网](https://signal-brief-e8i.pages.dev/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ChengTang1205/signal-brief) · [官网](https://signal-brief-e8i.pages.dev/) · 个人维护 · 中文 README
 
 **给个人读者的零服务器双语 AI 财经科技早报与行情终端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChengTang1205/signal-brief 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 3 --> 8
-    line [4, 7]
+    title "ChengTang1205/signal-brief 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 9
+    line [4, 7, 8]
 ```
 
-2026-12-13 4 → 2026-12-15 7（+3）
+2026-12-13 4 → 2026-12-16 8（+4）
 
 
 ---

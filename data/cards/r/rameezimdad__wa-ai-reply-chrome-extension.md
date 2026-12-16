@@ -1,6 +1,6 @@
 # rameezimdad/wa-ai-reply-chrome-extension
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rameezimdad/wa-ai-reply-chrome-extension) · [官网](https://rameezscripts.com/wa-ai-reply.php) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rameezimdad/wa-ai-reply-chrome-extension) · [官网](https://rameezscripts.com/wa-ai-reply.php) · 个人维护
 
 **为 WhatsApp Web 商家起草 AI 回复的 Chrome 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rameezimdad/wa-ai-reply-chrome-extension 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

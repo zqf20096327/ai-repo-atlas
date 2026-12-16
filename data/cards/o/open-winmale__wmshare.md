@@ -1,6 +1,6 @@
 # open-winmale/wmshare
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
 
 **面向个人投资者的 A股/港股/美股 Python 数据 SDK**
 
@@ -47,12 +47,12 @@ wmshare 是开放平台 winmale.com 的官方 Python SDK，提供 36 个数据�
 ```mermaid
 xychart-beta
     title "open-winmale/wmshare 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-12 46 → 2026-12-15 46（+0）
+2026-12-12 46 → 2026-12-16 46（+0）
 
 
 ---

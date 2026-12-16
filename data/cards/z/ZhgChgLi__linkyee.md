@@ -1,6 +1,6 @@
 # ZhgChgLi/linkyee
 
-⭐ 194 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ZhgChgLi/linkyee) · [官网](https://link.zhgchg.li/) · 个人维护 · 中文 README
+⭐ 195 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ZhgChgLi/linkyee) · [官网](https://link.zhgchg.li/) · 个人维护 · 中文 README
 
 **部署在 GitHub Pages 的开源自建 LinkTree 替代链接页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhgChgLi/linkyee 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 186 --> 195
-    line [187, 188, 189, 190, 192, 193, 194, 194]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 186 --> 196
+    line [187, 188, 189, 190, 192, 193, 194, 195]
 ```
 
-2026-11-16 187 → 2026-12-15 194（+7）
+2026-11-17 187 → 2026-12-16 195（+8）
 
 
 ---

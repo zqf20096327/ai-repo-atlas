@@ -1,6 +1,6 @@
 # microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator
 
-⭐ 143 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator) · 组织维护
+⭐ 143 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator) · 组织维护
 
 **企业数据上的 Agentic AI 解决方案加速器：Fabric 统一数据 + Agent 自然语言查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 138 --> 144
     line [139, 140, 141, 142, 143, 143]
 ```
 
-2026-11-16 139 → 2026-12-15 143（+4）
+2026-11-17 139 → 2026-12-16 143（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Waikato/moa
 
-⭐ 671 · Java · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Waikato/moa) · [官网](http://moa.cms.waikato.ac.nz/) · 组织维护
+⭐ 671 · Java · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Waikato/moa) · [官网](http://moa.cms.waikato.ac.nz/) · 组织维护
 
 **大数据流挖掘框架：提供流式机器学习算法与评测工具**
 
@@ -45,12 +45,12 @@ Java 编写的大数据流挖掘开源框架，与 WEKA 项目相关。内置分
 ```mermaid
 xychart-beta
     title "Waikato/moa 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-12-16"]
     y-axis "stars" 669 --> 672
     line [671, 670, 671, 671]
 ```
 
-2026-11-16 671 → 2026-12-15 671（+0）
+2026-11-17 671 → 2026-12-16 671（+0）
 
 
 ---

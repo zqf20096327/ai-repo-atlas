@@ -1,6 +1,6 @@
 # Mohammad-Hasan-Kaman/kaman-ai-translator
 
-⭐ 75 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
 **面向书籍译者的 PDF/EPUB 整书 AI 翻译桌面应用**
 
@@ -46,12 +46,12 @@ Persian-first 的 PyQt6 桌面应用，将 PDF/EPUB 整书翻译为学术风格�
 ```mermaid
 xychart-beta
     title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 69 --> 76
-    line [70, 72, 73, 74, 75, 75]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 69 --> 77
+    line [70, 72, 73, 74, 75, 76]
 ```
 
-2026-11-16 70 → 2026-12-15 75（+5）
+2026-11-17 70 → 2026-12-16 76（+6）
 
 
 ---

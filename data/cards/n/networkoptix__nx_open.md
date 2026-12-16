@@ -1,6 +1,6 @@
 # networkoptix/nx_open
 
-⭐ 85 · C++ · 推送 2026-12-12 · [GitHub](https://github.com/networkoptix/nx_open) · [官网](https://networkoptix.com) · 组织维护
+⭐ 85 · C++ · 推送 2026-12-15 · [GitHub](https://github.com/networkoptix/nx_open) · [官网](https://networkoptix.com) · 组织维护
 
 **Nx 视频管理平台桌面客户端的开源组件，可自行构建 VMS 桌面端**
 
@@ -45,12 +45,12 @@ Network Optix 开源的 Meta Platform 组件仓库，包含用于构建 Powered-
 ```mermaid
 xychart-beta
     title "networkoptix/nx_open 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 83 --> 86
     line [84, 85, 85]
 ```
 
-2026-11-16 84 → 2026-12-15 85（+1）
+2026-11-17 84 → 2026-12-16 85（+1）
 
 
 ---

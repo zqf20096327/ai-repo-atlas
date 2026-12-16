@@ -1,6 +1,6 @@
 # boqo-ai/boqo-plugins
 
-⭐ 3 · MIT · 推送 2026-11-15 · [GitHub](https://github.com/boqo-ai/boqo-plugins) · [官网](https://boqo.ai/mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Claude Code 的社媒运营 agent 插件与远程 MCP 服务器入口**
 
@@ -11,7 +11,7 @@ boqo 官方为 Claude Code 提供的插件与插件市场，将 Claude Code 连�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

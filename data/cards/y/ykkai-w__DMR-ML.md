@@ -1,6 +1,6 @@
 # ykkai-w/DMR-ML
 
-⭐ 32 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ykkai-w/DMR-ML) · [官网](https://dmrml.cn/) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ykkai-w/DMR-ML) · [官网](https://dmrml.cn/) · 个人维护 · 中文 README
 
 **给 A 股投资者的双动量轮动 + 机器学习风控量化系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ykkai-w/DMR-ML 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 25 --> 33
+    line [32, 26]
 ```
 
-2026-11-16 32 → 2026-12-15 32（+0）
+2026-11-17 32 → 2026-12-16 26（-6）
 
 
 ---

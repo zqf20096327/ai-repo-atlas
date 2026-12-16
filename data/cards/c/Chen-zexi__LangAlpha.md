@@ -1,6 +1,6 @@
 # Chen-zexi/LangAlpha
 
-⭐ 277 · Jupyter Notebook · 推送 2026-10-05 · [GitHub](https://github.com/Chen-zexi/LangAlpha) · [官网](https://langalpha.ai) · 个人维护
+⭐ 279 · Jupyter Notebook · 推送 2026-10-05 · [GitHub](https://github.com/Chen-zexi/LangAlpha) · [官网](https://langalpha.ai) · 个人维护
 
 **面向美股研究的多智能体金融分析系统，生成 Markdown 研究报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chen-zexi/LangAlpha 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 269 --> 278
-    line [270, 271, 272, 274, 275, 277, 277]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 269 --> 280
+    line [270, 271, 272, 274, 275, 277, 279]
 ```
 
-2026-11-16 270 → 2026-12-15 277（+7）
+2026-11-17 270 → 2026-12-16 279（+9）
 
 
 ---

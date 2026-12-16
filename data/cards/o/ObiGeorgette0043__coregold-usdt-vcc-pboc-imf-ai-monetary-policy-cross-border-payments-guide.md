@@ -1,6 +1,6 @@
 # ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide
 
-⭐ 71 · 推送 2026-12-07 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 76 · 推送 2026-12-07 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向独立开发者与跨境团队的 USDT 充值虚拟卡使用指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ObiGeorgette0043/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 23 --> 75
-    line [27, 42, 63, 71, 71]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 23 --> 80
+    line [27, 42, 63, 71, 76]
 ```
 
-2026-12-10 27 → 2026-12-15 71（+44）
+2026-12-10 27 → 2026-12-16 76（+49）
 
 
 ---

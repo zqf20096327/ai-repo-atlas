@@ -1,6 +1,6 @@
 # QuesmaOrg/BinaryAudit
 
-⭐ 107 · Shell · 推送 2026-10-22 · [GitHub](https://github.com/QuesmaOrg/BinaryAudit) · [官网](https://quesma.com/blog/introducing-binaryaudit/) · 组织维护
+⭐ 109 · Shell · 推送 2026-10-22 · [GitHub](https://github.com/QuesmaOrg/BinaryAudit) · [官网](https://quesma.com/blog/introducing-binaryaudit/) · 组织维护
 
 **评测 AI agent 在编译后二进制中检出后门的基准**
 
@@ -45,12 +45,12 @@ Quesma 维护的开源基准：在 lighttpd、dnsmasq、Dropbear、Sozu、Caddy 
 ```mermaid
 xychart-beta
     title "QuesmaOrg/BinaryAudit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 106 --> 110
+    line [107, 109]
 ```
 
-2026-11-16 107 → 2026-12-15 107（+0）
+2026-11-17 107 → 2026-12-16 109（+2）
 
 
 ---

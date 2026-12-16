@@ -1,6 +1,6 @@
 # wnma3mz/flearn
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/wnma3mz/flearn) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/wnma3mz/flearn) · 个人维护 · 中文 README
 
 **PyTorch 联邦学习框架：多策略聚合与客户端训练模拟**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wnma3mz/flearn 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 24（-1）
 
 
 ---

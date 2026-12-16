@@ -1,6 +1,6 @@
 # saurav-yirifi/blueprint-ai-first-company
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/saurav-yirifi/blueprint-ai-first-company) · [官网](https://aiblueprint.saurav.ai) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/saurav-yirifi/blueprint-ai-first-company) · [官网](https://aiblueprint.saurav.ai) · 个人维护
 
 **AI-first 公司方法论开源书：81K 字 12 章 + 框架与代码配套**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "saurav-yirifi/blueprint-ai-first-company 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-10", "2026-12-16"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    line [23, 24, 25, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 25（+2）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

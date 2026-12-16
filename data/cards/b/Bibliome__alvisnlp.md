@@ -1,6 +1,6 @@
 # Bibliome/alvisnlp
 
-⭐ 19 · Java · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/Bibliome/alvisnlp) · [官网](https://bibliome.github.io/alvisnlp/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可配置的 NLP 批处理流水线引擎，用于文本文档语义标注**
 
@@ -11,7 +11,7 @@ AlvisNLP 是法国 Inra Bibliome 团队维护的可配置 NLP 批处理流水线
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

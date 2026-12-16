@@ -1,6 +1,6 @@
 # BaronCyrus/ShipMyGame
 
-⭐ 20 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/BaronCyrus/ShipMyGame) · 个人维护 · 中文 README
+⭐ 20 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BaronCyrus/ShipMyGame) · 个人维护 · 中文 README
 
 **AI Agent 用的 Unity 游戏上架操作手册：一句话完成全渠道发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BaronCyrus/ShipMyGame 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 14 --> 21
     line [15, 17, 19, 20, 20]
 ```
 
-2026-11-16 15 → 2026-12-15 20（+5）
+2026-11-17 15 → 2026-12-16 20（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nixtla/mlforecast
 
-⭐ 1,316 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nixtla/mlforecast) · [官网](https://nixtlaverse.nixtla.io/mlforecast) · 组织维护
+⭐ 1,319 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Nixtla/mlforecast) · [官网](https://nixtlaverse.nixtla.io/mlforecast) · 组织维护
 
 **面向数据科学者的机器学习时间序列预测框架**
 
@@ -46,12 +46,12 @@ mlforecast 是一个用机器学习模型做时间序列预测的 Python 框架�
 ```mermaid
 xychart-beta
     title "Nixtla/mlforecast 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 1307 --> 1317
-    line [1308, 1309, 1311, 1312, 1313, 1314, 1316, 1316]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 1307 --> 1320
+    line [1308, 1309, 1311, 1312, 1313, 1314, 1316, 1319]
 ```
 
-2026-11-16 1,308 → 2026-12-15 1,316（+8）
+2026-11-17 1,308 → 2026-12-16 1,319（+11）
 
 
 ---

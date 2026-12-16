@@ -1,6 +1,6 @@
 # BryanBradfo/ai-residency-programs
 
-⭐ 37 · 推送 2026-01-20 · [GitHub](https://github.com/BryanBradfo/ai-residency-programs) · 个人维护
+⭐ 36 · 推送 2026-01-20 · [GitHub](https://github.com/BryanBradfo/ai-residency-programs) · 个人维护
 
 **AI 研究驻留/实习/奖学金项目清单，供求职者按年份查机会**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "BryanBradfo/ai-residency-programs 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-09", "2026-12-16"]
     y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    line [35, 36, 37, 36]
 ```
 
-2026-11-16 35 → 2026-12-15 37（+2）
+2026-11-17 35 → 2026-12-16 36（+1）
 
 
 ---

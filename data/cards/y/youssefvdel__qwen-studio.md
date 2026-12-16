@@ -1,6 +1,6 @@
 # youssefvdel/qwen-studio
 
-⭐ 54 · Rust · 推送 2026-05-22 · [GitHub](https://github.com/youssefvdel/qwen-studio) · 个人维护 · 中文 README
+⭐ 55 · Rust · 推送 2026-05-22 · [GitHub](https://github.com/youssefvdel/qwen-studio) · 个人维护 · 中文 README
 
 **Linux 桌面端 Qwen 客户端：补齐官方 Windows/macOS 缺位**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "youssefvdel/qwen-studio 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 48 --> 55
-    line [49, 50, 51, 52, 53, 54, 54]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 48 --> 56
+    line [49, 50, 51, 52, 53, 54, 55]
 ```
 
-2026-11-16 49 → 2026-12-15 54（+5）
+2026-11-17 49 → 2026-12-16 55（+6）
 
 
 ---

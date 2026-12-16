@@ -1,6 +1,6 @@
 # cs-chan/Exclusively-Dark-Image-Dataset
 
-⭐ 657 · MATLAB · BSD-3-Clause · 推送 2026-09-30 · [GitHub](https://github.com/cs-chan/Exclusively-Dark-Image-Dataset) · 组织维护
+⭐ 658 · MATLAB · BSD-3-Clause · 推送 2026-09-30 · [GitHub](https://github.com/cs-chan/Exclusively-Dark-Image-Dataset) · 组织维护
 
 **低光照图像数据集：7,363 张暗光图像带目标框标注**
 
@@ -45,12 +45,12 @@ CVIU2019 论文配套的 Exclusively Dark (ExDark) 数据集，收录 7,363 张�
 ```mermaid
 xychart-beta
     title "cs-chan/Exclusively-Dark-Image-Dataset 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-16"]
     y-axis "stars" 655 --> 659
-    line [657, 658, 656, 658, 657, 657]
+    line [657, 658, 656, 658, 657, 658]
 ```
 
-2026-11-16 657 → 2026-12-15 657（+0）
+2026-11-17 657 → 2026-12-16 658（+1）
 
 
 ---

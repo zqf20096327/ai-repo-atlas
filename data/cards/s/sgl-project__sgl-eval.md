@@ -1,6 +1,6 @@
 # sgl-project/sgl-eval
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/sgl-eval) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/sgl-eval) · 组织维护
 
 **面向 SGLang 的一键准确率评测客户端，指向任意 OpenAI 兼容端点**
 
@@ -45,13 +45,13 @@ sgl-eval 是一个 Python CLI 评测工具，用于对任意 OpenAI 兼容端点
 
 ```mermaid
 xychart-beta
-    title "sgl-project/sgl-eval 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 22 --> 27
-    line [23, 26]
+    title "sgl-project/sgl-eval 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 22 --> 28
+    line [23, 26, 27]
 ```
 
-2026-11-16 23 → 2026-12-15 26（+3）
+2026-11-17 23 → 2026-12-16 27（+4）
 
 
 ---

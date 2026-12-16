@@ -1,6 +1,6 @@
 # safe-graph/graph-fraud-detection-papers
 
-⭐ 1,916 · 推送 2026-11-15 · [GitHub](https://github.com/safe-graph/graph-fraud-detection-papers) · [官网](https://safe-graph.github.io/paper_dashboard/) · 组织维护
+⭐ 1,915 · 推送 2026-11-15 · [GitHub](https://github.com/safe-graph/graph-fraud-detection-papers) · [官网](https://safe-graph.github.io/paper_dashboard/) · 组织维护
 
 **面向反欺诈研究者的图/Transformer 检测论文清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "safe-graph/graph-fraud-detection-papers 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 1907 --> 1917
-    line [1908, 1909, 1910, 1911, 1912, 1914, 1916, 1916]
+    line [1908, 1909, 1910, 1911, 1912, 1914, 1916, 1915]
 ```
 
-2026-11-16 1,908 → 2026-12-15 1,916（+8）
+2026-11-17 1,908 → 2026-12-16 1,915（+7）
 
 
 ---

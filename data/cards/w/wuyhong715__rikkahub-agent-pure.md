@@ -1,6 +1,6 @@
 # wuyhong715/rikkahub-agent-pure
 
-⭐ 98 · Kotlin · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/wuyhong715/rikkahub-agent-pure) · [官网](https://github.com/wuyhong715/rikkahub-agent-pure/releases/latest) · 个人维护 · 中文 README
+⭐ 99 · Kotlin · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/wuyhong715/rikkahub-agent-pure) · [官网](https://github.com/wuyhong715/rikkahub-agent-pure/releases/latest) · 个人维护 · 中文 README
 
 **面向长时间无人值守运行的 Android 本地 AI agent 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wuyhong715/rikkahub-agent-pure 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 84 --> 99
-    line [85, 86, 85, 88, 89, 90, 91, 93, 94, 97, 98, 98]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 84 --> 100
+    line [85, 86, 85, 88, 89, 90, 91, 93, 94, 97, 98, 99]
 ```
 
-2026-11-16 85 → 2026-12-15 98（+13）
+2026-11-17 85 → 2026-12-16 99（+14）
 
 
 ---

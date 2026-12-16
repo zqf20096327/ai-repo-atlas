@@ -1,6 +1,6 @@
 # 30bef100w/interview-agent
 
-⭐ 34 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/30bef100w/interview-agent) · [官网](https://www.deeplyask.online/) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/30bef100w/interview-agent) · [官网](https://www.deeplyask.online/) · 个人维护 · 中文 README
 
 **面向技术求职者的简历驱动 AI 模拟面试平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "30bef100w/interview-agent 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 17 --> 35
-    line [18, 24, 25, 28, 34, 34]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 17 --> 37
+    line [18, 24, 25, 28, 34, 36]
 ```
 
-2026-12-04 18 → 2026-12-15 34（+16）
+2026-12-04 18 → 2026-12-16 36（+18）
 
 
 ---

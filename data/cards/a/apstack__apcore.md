@@ -1,6 +1,6 @@
 # apstack/apcore
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
 **供 agent 与代码调用的应用能力治理微框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apstack/apcore 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16"]
     y-axis "stars" 25 --> 43
-    line [26, 34, 38, 42, 42]
+    line [26, 34, 38, 42, 40]
 ```
 
-2026-12-02 26 → 2026-12-15 42（+16）
+2026-12-02 26 → 2026-12-16 40（+14）
 
 
 ---

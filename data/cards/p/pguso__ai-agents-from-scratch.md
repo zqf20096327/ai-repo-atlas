@@ -1,10 +1,10 @@
 # pguso/ai-agents-from-scratch
 
-⭐ 4,937 · JavaScript · MIT · 推送 2026-07-24 · [GitHub](https://github.com/pguso/ai-agents-from-scratch) · 个人维护
+⭐ 4,939 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pguso/ai-agents-from-scratch) · 个人维护
 
-**教学仓库：用本地 LLM 从零构建 AI agent，不依赖框架**
+**从零用本地 LLM 构建 AI agent 的分步教程（TypeScript）**
 
-面向学习者的 Node.js 教学仓库，通过 15 个渐进式示例讲解 AI agent 的底层机制：从基础 LLM 调用、系统提示词、流式输出，到函数调用、持久记忆、ReAct、Tree/Graph/Chain of Thought、错误处理与基于嵌入的工具路由。全部示例基于 node-llama-cpp 在本地运行 GGUF 模型，另含一个可选的 OpenAI 托管模型示例。每个示例文件夹附逐步代码讲解与概念文档，并有配套网站 agentsfromscratch.com。需 Node.js 18+ 与至少 8GB 内存（推荐 16GB），模型需自行下载放入 ./models/。
+由 15 个递进示例组成的 agent 构建教程，覆盖基础 LLM 交互、system prompt、函数调用、持久记忆、ReAct/AoT/ToT/GoT/CoT 推理模式、流式输出、错误处理与嵌入工具路由。示例用 TypeScript 编写，基于 node-llama-cpp 在本地运行模型，无需框架；每个示例附 CODE.md 逐行讲解与 CONCEPT.md 概念说明，并提供 PromptDebugger 辅助查看发给模型的完整 prompt。另有配套讲解网站 agentsfromscratch.com 与 Python 版教程。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 个渐进式示例覆盖函数调用、记忆、ReAct、ToT/GoT/CoT 等模式
-- 基于 node-llama-cpp 本地运行 GGUF 模型，不依赖框架
-- 每示例附 CODE.md 逐步讲解与 CONCEPT.md 概念文档
-- 含 PromptDebugger 调试工具与配套概念网站
+- 15 个递进示例：函数调用、记忆、ReAct、AoT/ToT/GoT/CoT、错误处理、嵌入工具路由
+- 基于 node-llama-cpp 的本地 LLM 运行路径
+- 每个示例含 CODE.md 逐行讲解与 CONCEPT.md 概念文档
+- PromptDebugger 工具展示 system prompt、函数定义与上下文状态
 
 ## 适用场景
 
-- 在使用生产框架前理解 agent 底层工作原理
-- 动手学习函数调用、记忆与 ReAct 等 agent 模式
-- 对比 Tree of Thought 与 Graph of Thought 等推理范式
+- 我想不依赖框架理解 agent 的底层机制
+- 从零实现函数调用、记忆与 ReAct 模式做学习
+- 教学或自学时按顺序逐步搭建 agent 能力
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: Learn to build AI agents locally without frameworks. Understand what happens under the hood before using production 
 > L9: This repository teaches you to build AI agents from first principles using **local LLMs** and **node-llama-cpp**. By
+> L19: **Philosophy**: Learn by building. Understand deeply, then use frameworks wisely.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pguso/ai-agents-from-scratch 星数(近 17 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4915 --> 4939
-    line [4917, 4922, 4923, 4924, 4925, 4928, 4932, 4933, 4932, 4931, 4930, 4929, 4933, 4934, 4935, 4936, 4937]
+    title "pguso/ai-agents-from-scratch 星数(近 18 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4915 --> 4941
+    line [4917, 4922, 4923, 4924, 4925, 4928, 4932, 4933, 4932, 4931, 4930, 4929, 4933, 4934, 4935, 4936, 4937, 4939]
 ```
 
-2026-11-16 4,917 → 2026-12-15 4,937（+20）
+2026-11-17 4,917 → 2026-12-16 4,939（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `98d804946b77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c99aedecdcda` · [字段定义](../../DATASET.md)*

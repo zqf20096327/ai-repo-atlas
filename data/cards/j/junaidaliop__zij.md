@@ -1,6 +1,6 @@
 # junaidaliop/zij
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/junaidaliop/zij) · [官网](https://junaidaliop.github.io/zij/) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/junaidaliop/zij) · [官网](https://junaidaliop.github.io/zij/) · 个人维护
 
 **深度学习优化器合集：740 个方法的目录加 106 个可运行 PyTorch 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "junaidaliop/zij 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-16 23 → 2026-12-15 24（+1）
+2026-11-17 23 → 2026-12-16 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # stlin256/DSH-Harmony
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/stlin256/DSH-Harmony) · [官网](https://stlin256.github.io/DSH-Harmony/) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/stlin256/DSH-Harmony) · [官网](https://stlin256.github.io/DSH-Harmony/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 HarmonyOS 原生客户端应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "stlin256/DSH-Harmony 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 17 --> 26
-    line [18, 19, 20, 22, 23, 25, 25]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 17 --> 27
+    line [18, 19, 20, 22, 23, 25, 26]
 ```
 
-2026-11-16 18 → 2026-12-15 25（+7）
+2026-11-17 18 → 2026-12-16 26（+8）
 
 
 ---

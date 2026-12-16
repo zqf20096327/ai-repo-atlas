@@ -1,6 +1,6 @@
 # vzxxbacq/orca-colab
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vzxxbacq/orca-colab) · [官网](https://orca.dev/plugins/vzxxbacq/orca-colab) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vzxxbacq/orca-colab) · [官网](https://orca.dev/plugins/vzxxbacq/orca-colab) · 个人维护 · 中文 README
 
 **让 Claude Code 等 AI 编码 agent 调用 Google Colab GPU 的插件与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vzxxbacq/orca-colab 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-16 3 → 2026-12-15 5（+2）
+2026-11-17 3 → 2026-12-16 6（+3）
 
 
 ---

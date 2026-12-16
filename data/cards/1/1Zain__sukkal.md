@@ -1,6 +1,6 @@
 # 1Zain/sukkal
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/1Zain/sukkal) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/1Zain/sukkal) · 个人维护
 
 **团队负责人的 AI 代码审查助手：Claude Code 插件审 PR**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "1Zain/sukkal 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "1Zain/sukkal 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-14 3 → 2026-12-15 4（+1）
+2026-12-14 3 → 2026-12-16 5（+2）
 
 
 ---

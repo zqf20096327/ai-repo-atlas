@@ -1,6 +1,6 @@
 # cypress-io/ai-toolkit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/cypress-io/ai-toolkit) · [官网](https://www.cypress.io) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cypress-io/ai-toolkit) · [官网](https://www.cypress.io) · 组织维护
 
 **Cypress 官方 AI 技能包：让 AI 编码工具正确使用 Cypress**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cypress-io/ai-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-16 49 → 2026-12-15 50（+1）
+2026-11-17 49 → 2026-12-16 50（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Akimiya-z/codex-guard
 
-⭐ 130 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Akimiya-z/codex-guard) · [官网](https://akimiya-z.github.io/codex-guard/) · 个人维护
+⭐ 126 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Akimiya-z/codex-guard) · [官网](https://akimiya-z.github.io/codex-guard/) · 个人维护
 
 **拦截 AI 生成 PR 常见问题的 GitHub Actions 质量门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Akimiya-z/codex-guard 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 129 --> 133
-    line [132, 131, 130, 130]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 125 --> 133
+    line [132, 131, 130, 126]
 ```
 
-2026-11-16 132 → 2026-12-15 130（-2）
+2026-11-17 132 → 2026-12-16 126（-6）
 
 
 ---

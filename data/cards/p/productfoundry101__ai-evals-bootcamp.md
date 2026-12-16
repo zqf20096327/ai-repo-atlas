@@ -1,6 +1,6 @@
 # productfoundry101/ai-evals-bootcamp
 
-⭐ 15 · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/productfoundry101/ai-evals-bootcamp) · 个人维护
+⭐ 16 · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/productfoundry101/ai-evals-bootcamp) · 个人维护
 
 **面向产品经理的 AI 评测训练营：用 Claude Code 做交互式导师**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "productfoundry101/ai-evals-bootcamp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

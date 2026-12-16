@@ -1,6 +1,6 @@
 # ThousandBirdsInc/chidori
 
-⭐ 1,372 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ThousandBirdsInc/chidori) · [官网](https://thousandbirdsinc.github.io/chidori/) · 组织维护
+⭐ 1,371 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ThousandBirdsInc/chidori) · [官网](https://thousandbirdsinc.github.io/chidori/) · 组织维护
 
 **面向开发者的可持久化、可回放、可恢复的 TypeScript agent 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThousandBirdsInc/chidori 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-04", "2026-12-16"]
     y-axis "stars" 1370 --> 1374
-    line [1373, 1372, 1371, 1372, 1373, 1372, 1372]
+    line [1373, 1372, 1371, 1372, 1373, 1372, 1371]
 ```
 
-2026-11-16 1,373 → 2026-12-15 1,372（-1）
+2026-11-17 1,373 → 2026-12-16 1,371（-2）
 
 
 ---

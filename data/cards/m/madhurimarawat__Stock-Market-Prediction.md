@@ -1,6 +1,6 @@
 # madhurimarawat/Stock-Market-Prediction
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-02-20 · [GitHub](https://github.com/madhurimarawat/Stock-Market-Prediction) · [官网](https://stock-market-numerical-text-hybrid-prediction.streamlit.app/) · 组织维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-02-20 · [GitHub](https://github.com/madhurimarawat/Stock-Market-Prediction) · [官网](https://stock-market-numerical-text-hybrid-prediction.streamlit.app/) · 组织维护
 
 **股票价格混合预测项目：数值数据+新闻文本分析预测股价**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "madhurimarawat/Stock-Market-Prediction 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-16 22 → 2026-12-15 23（+1）
+2026-11-17 22 → 2026-12-16 24（+2）
 
 
 ---

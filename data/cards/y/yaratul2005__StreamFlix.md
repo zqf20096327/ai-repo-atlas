@@ -1,6 +1,6 @@
 # yaratul2005/StreamFlix
 
-⭐ 20 · TypeScript · 推送 2026-10-22 · [GitHub](https://github.com/yaratul2005/StreamFlix) · [官网](https://streamflix-coral-six.vercel.app/) · 个人维护
+⭐ 21 · TypeScript · 推送 2026-10-22 · [GitHub](https://github.com/yaratul2005/StreamFlix) · [官网](https://streamflix-coral-six.vercel.app/) · 个人维护
 
 **基于 Next.js 的影视流媒体浏览与播放平台（Netflix 风格）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yaratul2005/StreamFlix 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 21（+1）
 
 
 ---

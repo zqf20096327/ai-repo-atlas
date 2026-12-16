@@ -1,6 +1,6 @@
 # vfaner/jargus
 
-⭐ 35 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vfaner/jargus) · [官网](https://jargus.qqmu.com/) · 个人维护 · 中文 README
+⭐ 34 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vfaner/jargus) · [官网](https://jargus.qqmu.com/) · 个人维护 · 中文 README
 
 **中小 Java 团队的开箱即用代码评审平台，可选 AI 深度评审**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vfaner/jargus 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-12", "2026-12-16"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    line [33, 34, 35, 34]
 ```
 
-2026-11-16 33 → 2026-12-15 35（+2）
+2026-11-17 33 → 2026-12-16 34（+1）
 
 
 ---

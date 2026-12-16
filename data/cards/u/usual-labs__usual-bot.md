@@ -1,6 +1,6 @@
 # usual-labs/usual-bot
 
-⭐ 19 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
+⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
 
 **Mac/iPhone 原生消息客户端：连接 Hermes 网关与 Bot 对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "usual-labs/usual-bot 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 9 --> 20
-    line [10, 13, 14, 15, 16, 17, 19]
+    title "usual-labs/usual-bot 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 9 --> 21
+    line [10, 13, 14, 15, 16, 17, 19, 20]
 ```
 
-2026-11-16 10 → 2026-12-15 19（+9）
+2026-11-17 10 → 2026-12-16 20（+10）
 
 
 ---

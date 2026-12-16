@@ -1,6 +1,6 @@
 # MercurieVV/ScalaSemantic
 
-⭐ 24 · Scala · MIT · 推送 2026-12-07 · [GitHub](https://github.com/MercurieVV/ScalaSemantic) · [官网](https://mercurievv.github.io/ScalaSemantic/) · 个人维护
+⭐ 24 · Scala · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MercurieVV/ScalaSemantic) · [官网](https://mercurievv.github.io/ScalaSemantic/) · 个人维护
 
 **给 AI 编码代理的 Scala 语义分析 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MercurieVV/ScalaSemantic 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 24（+1）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

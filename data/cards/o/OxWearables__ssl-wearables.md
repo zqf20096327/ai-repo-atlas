@@ -1,6 +1,6 @@
 # OxWearables/ssl-wearables
 
-⭐ 175 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OxWearables/ssl-wearables) · [官网](https://oxwearables.github.io/ssl-wearables/) · 组织维护
+⭐ 176 · Jupyter Notebook · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OxWearables/ssl-wearables) · [官网](https://oxwearables.github.io/ssl-wearables/) · 组织维护
 
 **为科研人员提供可穿戴加速度计数据的自监督预训练模型与训练流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OxWearables/ssl-wearables 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 173 --> 176
-    line [174, 175, 175]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 173 --> 177
+    line [174, 175, 176]
 ```
 
-2026-12-12 174 → 2026-12-15 175（+1）
+2026-12-12 174 → 2026-12-16 176（+2）
 
 
 ---

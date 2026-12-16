@@ -1,6 +1,6 @@
 # pic-standard/pic-standard
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
 
 **给 AI agent 的高危工具调用加证据验证门的开源标准**
 
@@ -46,12 +46,12 @@ PIC（Provenance & Intent Contracts）是一个开放协议及 Python 参考实�
 ```mermaid
 xychart-beta
     title "pic-standard/pic-standard 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 74, 74]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 72 --> 76
+    line [74, 75, 74, 73]
 ```
 
-2026-11-16 74 → 2026-12-15 74（+0）
+2026-11-17 74 → 2026-12-16 73（-1）
 
 
 ---

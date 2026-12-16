@@ -1,6 +1,6 @@
 # LinaNoor-AGI/noor-research
 
-⭐ 15 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/LinaNoor-AGI/noor-research) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LinaNoor-AGI/noor-research) · 个人维护
 
 **Noor 认知研究合集：汇总符号 AI 规格与理论文献的元项目**
 
@@ -45,12 +45,12 @@ Noor Research Collective 的元项目仓库，收录支撑 Noor 认知体系的�
 ```mermaid
 xychart-beta
     title "LinaNoor-AGI/noor-research 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

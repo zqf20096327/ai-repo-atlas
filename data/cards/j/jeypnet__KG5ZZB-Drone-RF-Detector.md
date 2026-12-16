@@ -1,6 +1,6 @@
 # jeypnet/KG5ZZB-Drone-RF-Detector
 
-⭐ 3 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/jeypnet/KG5ZZB-Drone-RF-Detector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给关键设施安保人员：SDR+神经网络被动探测无人机射频信号**
 
@@ -11,7 +11,7 @@ Windows 上的被动无人机射频探测应用：用 RTL-SDR 扫描 902-928 MHz
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

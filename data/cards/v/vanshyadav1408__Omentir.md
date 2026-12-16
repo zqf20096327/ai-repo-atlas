@@ -1,6 +1,6 @@
 # vanshyadav1408/Omentir
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
 
 **自托管 LinkedIn 销售触达工作区：找线索、写话术、跑营销活动**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vanshyadav1408/Omentir 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-15"]
+    title "vanshyadav1408/Omentir 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 53 --> 65
-    line [54, 55, 56, 59, 61, 62, 64, 63]
+    line [54, 55, 56, 59, 61, 62, 64, 63, 64]
 ```
 
-2026-11-16 54 → 2026-12-15 63（+9）
+2026-11-17 54 → 2026-12-16 64（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # kk8o/wuxian-workshop
 
-⭐ 29 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kk8o/wuxian-workshop) · [官网](https://wuxianwow.com/workshop) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kk8o/wuxian-workshop) · [官网](https://wuxianwow.com/workshop) · 个人维护 · 中文 README
 
 **让 AI Agent 编写并调试魔兽世界插件的本地 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kk8o/wuxian-workshop 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-16"]
     y-axis "stars" 22 --> 30
     line [23, 24, 25, 26, 27, 28, 29, 29]
 ```
 
-2026-11-16 23 → 2026-12-15 29（+6）
+2026-11-17 23 → 2026-12-16 29（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # freezinlove/Earth-Online
 
-⭐ 23 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/freezinlove/Earth-Online) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/freezinlove/Earth-Online) · 个人维护 · 中文 README
 
 **给旅行者：AI 自动整理照片并在 3D 地球上可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "freezinlove/Earth-Online 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 20 --> 24
+    line [22, 23, 21]
 ```
 
-2026-11-16 22 → 2026-12-15 23（+1）
+2026-11-17 22 → 2026-12-16 21（-1）
 
 
 ---

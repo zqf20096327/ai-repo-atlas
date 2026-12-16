@@ -1,6 +1,6 @@
 # shun0t/versatile_bot_project
 
-⭐ 34 · 推送 2026-06-27 · [GitHub](https://github.com/shun0t/versatile_bot_project) · 个人维护
+⭐ 35 · 推送 2026-06-27 · [GitHub](https://github.com/shun0t/versatile_bot_project) · 个人维护
 
 **将 NotebookLM 改造为多功能机器人的提示词文档集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shun0t/versatile_bot_project 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-16 33 → 2026-12-15 34（+1）
+2026-11-17 33 → 2026-12-16 35（+2）
 
 
 ---

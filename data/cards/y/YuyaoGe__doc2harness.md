@@ -1,6 +1,6 @@
 # YuyaoGe/doc2harness
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/YuyaoGe/doc2harness) · [官网](https://geyuyao.com/doc2harness/) · 个人维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/YuyaoGe/doc2harness) · [官网](https://geyuyao.com/doc2harness/) · 个人维护
 
 **评测 LLM 构建编码 agent harness 能力的基准**
 
@@ -46,12 +46,12 @@ Doc2Harness 是论文配套基准，衡量模型能否从开发文档和接口�
 ```mermaid
 xychart-beta
     title "YuyaoGe/doc2harness 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 28 --> 125
+    line [117, 36]
 ```
 
-2026-11-16 117 → 2026-12-15 117（+0）
+2026-11-17 117 → 2026-12-16 36（-81）
 
 
 ---

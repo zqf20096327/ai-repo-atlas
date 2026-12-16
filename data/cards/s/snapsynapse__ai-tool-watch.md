@@ -1,6 +1,6 @@
 # snapsynapse/ai-tool-watch
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/snapsynapse/ai-tool-watch) · [官网](https://aitool.watch) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/snapsynapse/ai-tool-watch) · [官网](https://aitool.watch) · 组织维护
 
 **面向人和 agent 的 AI 工具能力/价格/可用性参考库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snapsynapse/ai-tool-watch 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

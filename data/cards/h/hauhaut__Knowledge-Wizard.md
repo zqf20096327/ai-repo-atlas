@@ -1,6 +1,6 @@
 # hauhaut/Knowledge-Wizard
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hauhaut/Knowledge-Wizard) · 个人维护
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hauhaut/Knowledge-Wizard) · 个人维护
 
 **浏览器侧栏问答扩展：对页面/文件/视频提问并核验引用出处**
 
@@ -46,13 +46,13 @@ Chrome/Firefox 侧栏扩展，用户可跨打开的标签页、PDF、表格和�
 
 ```mermaid
 xychart-beta
-    title "hauhaut/Knowledge-Wizard 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 9
-    line [7, 8]
+    title "hauhaut/Knowledge-Wizard 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 10]
 ```
 
-2026-12-14 7 → 2026-12-15 8（+1）
+2026-12-14 7 → 2026-12-16 10（+3）
 
 
 ---

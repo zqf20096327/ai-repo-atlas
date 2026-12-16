@@ -1,6 +1,6 @@
 # jgravelle/jdatamunch-mcp
 
-⭐ 85 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/jgravelle/jdatamunch-mcp) · 个人维护
+⭐ 84 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/jgravelle/jdatamunch-mcp) · 个人维护
 
 **面向 AI agent 的表格数据 MCP 服务器，节省上下文 token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jgravelle/jdatamunch-mcp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 82 --> 86
-    line [83, 85, 85]
+    line [83, 85, 84]
 ```
 
-2026-11-16 83 → 2026-12-15 85（+2）
+2026-11-17 83 → 2026-12-16 84（+1）
 
 
 ---

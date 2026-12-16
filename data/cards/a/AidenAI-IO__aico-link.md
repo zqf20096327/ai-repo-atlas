@@ -1,6 +1,6 @@
 # AidenAI-IO/aico-link
 
-⭐ 88 · C · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AidenAI-IO/aico-link) · [官网](https://aico.link/) · 组织维护 · 中文 README
+⭐ 88 · C · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AidenAI-IO/aico-link) · [官网](https://aico.link/) · 组织维护 · 中文 README
 
 **让 AI Agent 通过 HDMI 采集+USB HID 操作手机的硬件**
 
@@ -45,13 +45,13 @@ Aico Link 是一块口袋大小的硬件板，固件、C++ 硬件服务与 Go Ag
 
 ```mermaid
 xychart-beta
-    title "AidenAI-IO/aico-link 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-15"]
+    title "AidenAI-IO/aico-link 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 76 --> 89
-    line [77, 78, 81, 82, 83, 84, 85, 86, 87, 88]
+    line [77, 78, 81, 82, 83, 84, 85, 86, 87, 88, 88]
 ```
 
-2026-11-16 77 → 2026-12-15 88（+11）
+2026-11-17 77 → 2026-12-16 88（+11）
 
 
 ---

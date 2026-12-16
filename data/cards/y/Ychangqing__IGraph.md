@@ -1,6 +1,6 @@
 # Ychangqing/IGraph
 
-⭐ 55 · TypeScript · 推送 2026-08-12 · [GitHub](https://github.com/Ychangqing/IGraph) · [官网](https://ychangqing.github.io/IGraph/) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · 推送 2026-08-12 · [GitHub](https://github.com/Ychangqing/IGraph) · [官网](https://ychangqing.github.io/IGraph/) · 个人维护 · 中文 README
 
 **把代码仓库构建为知识图谱的 CLI 工具，可接入 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ychangqing/IGraph 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 50 --> 56
+    line [55, 51]
 ```
 
-2026-11-16 55 → 2026-12-15 55（+0）
+2026-11-17 55 → 2026-12-16 51（-4）
 
 
 ---

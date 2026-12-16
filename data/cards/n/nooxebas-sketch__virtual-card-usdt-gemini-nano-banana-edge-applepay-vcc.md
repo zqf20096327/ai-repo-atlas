@@ -1,6 +1,6 @@
 # nooxebas-sketch/virtual-card-usdt-gemini-nano-banana-edge-applepay-vcc
 
-⭐ 123 · 推送 2026-11-16 · [GitHub](https://github.com/nooxebas-sketch/virtual-card-usdt-gemini-nano-banana-edge-applepay-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 118 · 推送 2026-11-16 · [GitHub](https://github.com/nooxebas-sketch/virtual-card-usdt-gemini-nano-banana-edge-applepay-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向独立开发者的虚拟卡+USDT+Apple Pay 跨境支付方案推广页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nooxebas-sketch/virtual-card-usdt-gemini-nano-banana-edge-applepay-vcc 星数(近 17 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 0 --> 140
-    line [7, 12, 16, 26, 41, 62, 89, 103, 111, 112, 114, 116, 123, 128, 125, 123, 123]
+    line [7, 12, 16, 26, 41, 62, 89, 103, 111, 112, 114, 116, 123, 128, 125, 123, 118]
 ```
 
-2026-11-16 7 → 2026-12-15 123（+116）
+2026-11-17 7 → 2026-12-16 118（+111）
 
 
 ---

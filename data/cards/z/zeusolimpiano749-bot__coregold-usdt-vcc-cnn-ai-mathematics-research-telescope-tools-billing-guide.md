@@ -1,6 +1,6 @@
 # zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide
 
-⭐ 49 · 推送 2026-12-09 · [GitHub](https://github.com/zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 73 · 推送 2026-12-09 · [GitHub](https://github.com/zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向科研人群的 CoreGold 虚拟卡开卡充值与支付教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 1 --> 53
-    line [5, 21, 42, 49, 49]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 0 --> 79
+    line [5, 21, 42, 49, 73]
 ```
 
-2026-12-10 5 → 2026-12-15 49（+44）
+2026-12-10 5 → 2026-12-16 73（+68）
 
 
 ---

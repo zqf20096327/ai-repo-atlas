@@ -1,6 +1,6 @@
 # huspacy/huspacy
 
-⭐ 195 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/huspacy/huspacy) · [官网](https://huspacy.github.io) · 组织维护
+⭐ 194 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/huspacy/huspacy) · [官网](https://huspacy.github.io) · 组织维护
 
 **面向开发者的匈牙利语工业级 spaCy NLP 流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huspacy/huspacy 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
     y-axis "stars" 193 --> 196
-    line [194, 195, 195]
+    line [194, 195, 194]
 ```
 
-2026-11-16 194 → 2026-12-15 195（+1）
+2026-11-17 194 → 2026-12-16 194（+0）
 
 
 ---

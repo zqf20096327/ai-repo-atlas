@@ -1,6 +1,6 @@
 # TacoTakumi/specflo
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/TacoTakumi/specflo) · [官网](https://tacotakumi.github.io/specflo/) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/TacoTakumi/specflo) · [官网](https://tacotakumi.github.io/specflo/) · 个人维护
 
 **给 AI 编码 agent 的规范驱动开发 CLI：脑暴→规范→计划→执行**
 
@@ -47,12 +47,12 @@ Python CLI 加一组 skills 与 hooks，为 AI 编码 agent 提供纪律化的 b
 ```mermaid
 xychart-beta
     title "TacoTakumi/specflo 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

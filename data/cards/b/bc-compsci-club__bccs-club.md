@@ -1,6 +1,6 @@
 # bc-compsci-club/bccs-club
 
-⭐ 15 · TypeScript · 推送 2026-02-03 · [GitHub](https://github.com/bc-compsci-club/bccs-club) · [官网](https://bccs.club) · 组织维护
+⭐ 14 · TypeScript · 推送 2026-02-03 · [GitHub](https://github.com/bc-compsci-club/bccs-club) · [官网](https://bccs.club) · 组织维护
 
 **布鲁克林学院计算机科学俱乐部官网**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "bc-compsci-club/bccs-club 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 14（-1）
 
 
 ---

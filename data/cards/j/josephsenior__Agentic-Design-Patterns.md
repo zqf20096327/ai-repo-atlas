@@ -1,6 +1,6 @@
 # josephsenior/Agentic-Design-Patterns
 
-⭐ 41 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/josephsenior/Agentic-Design-Patterns) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/josephsenior/Agentic-Design-Patterns) · 个人维护
 
 **21 种 LLM Agent 设计模式的可运行参考实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "josephsenior/Agentic-Design-Patterns 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-16 41 → 2026-12-15 41（+0）
+2026-11-17 41 → 2026-12-16 42（+1）
 
 
 ---

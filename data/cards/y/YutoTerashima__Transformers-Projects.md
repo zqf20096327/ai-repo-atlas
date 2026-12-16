@@ -1,6 +1,6 @@
 # YutoTerashima/Transformers-Projects
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-05-02 · [GitHub](https://github.com/YutoTerashima/Transformers-Projects) · 个人维护 · 中文 README
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-05-02 · [GitHub](https://github.com/YutoTerashima/Transformers-Projects) · 个人维护 · 中文 README
 
 **中文 NLP Transformer 项目集：9 类任务笔记与训练结果档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YutoTerashima/Transformers-Projects 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [16, 14]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 14（-2）
 
 
 ---

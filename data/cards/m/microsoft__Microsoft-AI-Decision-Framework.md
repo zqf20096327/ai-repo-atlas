@@ -1,6 +1,6 @@
 # microsoft/Microsoft-AI-Decision-Framework
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Microsoft-AI-Decision-Framework) · 组织维护
+⭐ 109 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/Microsoft-AI-Decision-Framework) · 组织维护
 
 **帮企业选对微软 AI 技术的决策指南框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Microsoft-AI-Decision-Framework 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-16"]
     y-axis "stars" 103 --> 110
     line [104, 105, 106, 107, 108, 109, 109]
 ```
 
-2026-11-16 104 → 2026-12-15 109（+5）
+2026-11-17 104 → 2026-12-16 109（+5）
 
 
 ---

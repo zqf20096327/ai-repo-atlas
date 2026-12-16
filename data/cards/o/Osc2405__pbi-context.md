@@ -1,6 +1,6 @@
 # Osc2405/pbi-context
 
-⭐ 15 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Osc2405/pbi-context) · [官网](https://pypi.org/project/pbi-docs/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Osc2405/pbi-context) · [官网](https://pypi.org/project/pbi-docs/) · 个人维护
 
 **把 Power BI .pbit/.pbip 模型编译为可查询上下文供 AI agent 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Osc2405/pbi-context 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

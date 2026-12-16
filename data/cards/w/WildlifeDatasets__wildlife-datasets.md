@@ -1,6 +1,6 @@
 # WildlifeDatasets/wildlife-datasets
 
-⭐ 225 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/WildlifeDatasets/wildlife-datasets) · [官网](https://wildlifedatasets.github.io/wildlife-datasets/) · 组织维护
+⭐ 225 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/WildlifeDatasets/wildlife-datasets) · [官网](https://wildlifedatasets.github.io/wildlife-datasets/) · 组织维护
 
 **野生动物个体重识别数据集工具包：63 个数据集统一格式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WildlifeDatasets/wildlife-datasets 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 217 --> 226
     line [218, 219, 220, 221, 222, 223, 225, 224, 225, 225]
 ```
 
-2026-11-16 218 → 2026-12-15 225（+7）
+2026-11-17 218 → 2026-12-16 225（+7）
 
 
 ---

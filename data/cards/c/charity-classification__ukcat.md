@@ -46,12 +46,12 @@ UK Charity Activity Tags 项目仓库：使用 UK-CAT 与 ICNP/TSO 两套分类�
 ```mermaid
 xychart-beta
     title "charity-classification/ukcat 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

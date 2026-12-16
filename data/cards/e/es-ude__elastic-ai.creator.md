@@ -1,6 +1,6 @@
 # es-ude/elastic-ai.creator
 
-⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/es-ude/elastic-ai.creator) · [官网](https://es-ude.github.io/elastic-ai.creator/) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/es-ude/elastic-ai.creator) · [官网](https://es-ude.github.io/elastic-ai.creator/) · 组织维护
 
 **面向 FPGA 的神经网络设计训练与 VHDL 生成库**
 
@@ -47,12 +47,12 @@ University of Duisburg-Essen 智能嵌入式系统实验室开发的 Python 库�
 ```mermaid
 xychart-beta
     title "es-ude/elastic-ai.creator 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-16 27 → 2026-12-15 28（+1）
+2026-11-17 27 → 2026-12-16 28（+1）
 
 
 ---

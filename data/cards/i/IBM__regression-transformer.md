@@ -45,13 +45,13 @@ Regression Transformer 的官方开发代码库：把回归（属性预测）与
 
 ```mermaid
 xychart-beta
-    title "IBM/regression-transformer 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
+    title "IBM/regression-transformer 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-15", "2026-12-16"]
     y-axis "stars" 158 --> 162
-    line [159, 160, 161]
+    line [159, 160, 161, 161]
 ```
 
-2026-11-16 159 → 2026-12-15 161（+2）
+2026-11-17 159 → 2026-12-16 161（+2）
 
 
 ---

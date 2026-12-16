@@ -1,6 +1,6 @@
 # Laurent00TT/PharosRAG
 
-⭐ 241 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Laurent00TT/PharosRAG) · 个人维护 · 中文 README
+⭐ 223 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Laurent00TT/PharosRAG) · 个人维护 · 中文 README
 
 **团队文档库的本地 RAG 问答系统：多格式入库、混合检索、企业权限**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Laurent00TT/PharosRAG 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 240 --> 242
-    line [241, 241]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 222 --> 242
+    line [241, 223]
 ```
 
-2026-11-16 241 → 2026-12-15 241（+0）
+2026-11-17 241 → 2026-12-16 223（-18）
 
 
 ---

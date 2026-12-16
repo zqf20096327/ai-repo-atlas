@@ -1,6 +1,6 @@
 # lei-ctyh/MacroHardTodo
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
 
 **本地优先的 Microsoft To Do 开源替代品，支持迁移/同步/AI 代理接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lei-ctyh/MacroHardTodo 星数(近 9 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 10 --> 35
-    line [12, 16, 18, 20, 24, 27, 29, 31, 33]
+    title "lei-ctyh/MacroHardTodo 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 10 --> 37
+    line [12, 16, 18, 20, 24, 27, 29, 31, 33, 35]
 ```
 
-2026-12-03 12 → 2026-12-15 33（+21）
+2026-12-03 12 → 2026-12-16 35（+23）
 
 
 ---

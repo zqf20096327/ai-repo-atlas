@@ -1,6 +1,6 @@
 # Rullst/Rullst
 
-⭐ 21 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Rullst/Rullst) · [官网](https://rullst.win) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Rullst/Rullst) · [官网](https://rullst.win) · 个人维护
 
 **面向人类与 AI 辅助编码设计的 Rust 全栈 Web 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rullst/Rullst 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

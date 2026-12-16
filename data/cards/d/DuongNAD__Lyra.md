@@ -1,6 +1,6 @@
 # DuongNAD/Lyra
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/DuongNAD/Lyra) · 个人维护 · 中文 README
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/DuongNAD/Lyra) · 个人维护 · 中文 README
 
 **Windows 本地优先桌面 AI 助手：语音、记忆与桌面自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DuongNAD/Lyra 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-12 13 → 2026-12-15 13（+0）
+2026-12-12 13 → 2026-12-16 13（+0）
 
 
 ---

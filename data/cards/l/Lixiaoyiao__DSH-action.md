@@ -1,6 +1,6 @@
 # Lixiaoyiao/DSH-action
 
-⭐ 72 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Lixiaoyiao/DSH-action) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Lixiaoyiao/DSH-action) · 个人维护 · 中文 README
 
 **在 GitHub PR/Issue/CI 中运行 DeepSeek Harness 的社区 Action**
 
@@ -44,13 +44,13 @@ GitHub Action 形式的社区项目，通过 @dsh 提及在 PR、Issue、失败 
 
 ```mermaid
 xychart-beta
-    title "Lixiaoyiao/DSH-action 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 62 --> 73
-    line [63, 64, 65, 67, 69, 70, 71, 72]
+    title "Lixiaoyiao/DSH-action 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 62 --> 74
+    line [63, 64, 65, 67, 69, 70, 71, 72, 73]
 ```
 
-2026-11-16 63 → 2026-12-15 72（+9）
+2026-11-17 63 → 2026-12-16 73（+10）
 
 
 ---

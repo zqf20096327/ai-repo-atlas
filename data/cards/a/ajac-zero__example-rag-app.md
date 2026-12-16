@@ -1,6 +1,6 @@
 # ajac-zero/example-rag-app
 
-⭐ 166 · TypeScript · MIT · 推送 2026-01-15 · [GitHub](https://github.com/ajac-zero/example-rag-app) · 个人维护
+⭐ 165 · TypeScript · MIT · 推送 2026-01-15 · [GitHub](https://github.com/ajac-zero/example-rag-app) · 个人维护
 
 **Python RAG 参考应用：FastAPI/CLI 暴露检索问答管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ajac-zero/example-rag-app 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 164 --> 167
-    line [165, 166, 166]
+    line [165, 166, 165]
 ```
 
-2026-11-16 165 → 2026-12-15 166（+1）
+2026-11-17 165 → 2026-12-16 165（+0）
 
 
 ---

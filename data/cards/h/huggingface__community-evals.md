@@ -1,6 +1,6 @@
 # huggingface/community-evals
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-03-23 · [GitHub](https://github.com/huggingface/community-evals) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/community-evals) · 组织维护
 
 **社区工具：向 HF 模型仓库提交结构化评测结果 PR**
 
@@ -46,12 +46,12 @@ Hugging Face 社区评测工具仓库：从模型卡 README 表格或 Artificial
 ```mermaid
 xychart-beta
     title "huggingface/community-evals 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

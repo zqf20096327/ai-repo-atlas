@@ -1,6 +1,6 @@
 # sixteen-miles-labs/sparklab
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/sixteen-miles-labs/sparklab) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sixteen-miles-labs/sparklab) · 组织维护
 
 **在 NVIDIA DGX Spark 上本地私有运行前沿开源权重模型的推理产品**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sixteen-miles-labs/sparklab 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

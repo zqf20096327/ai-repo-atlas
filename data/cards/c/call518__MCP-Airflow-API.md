@@ -1,6 +1,6 @@
 # call518/MCP-Airflow-API
 
-⭐ 54 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/call518/MCP-Airflow-API) · [官网](https://deepwiki.com/call518/MCP-Airflow-API) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/call518/MCP-Airflow-API) · [官网](https://deepwiki.com/call518/MCP-Airflow-API) · 组织维护
 
 **MCP 服务器：用自然语言查询和操作 Apache Airflow 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "call518/MCP-Airflow-API 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-13", "2026-12-16"]
     y-axis "stars" 52 --> 55
     line [54, 53, 54, 54]
 ```
 
-2026-11-16 54 → 2026-12-15 54（+0）
+2026-11-17 54 → 2026-12-16 54（+0）
 
 
 ---

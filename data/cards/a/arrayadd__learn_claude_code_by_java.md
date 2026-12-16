@@ -46,12 +46,12 @@ shareAI-lab/learn-claude-code（Python 版）的 Java 重写，把 Claude Code �
 ```mermaid
 xychart-beta
     title "arrayadd/learn_claude_code_by_java 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

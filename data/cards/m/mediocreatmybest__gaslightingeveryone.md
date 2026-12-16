@@ -1,6 +1,6 @@
 # mediocreatmybest/gaslightingeveryone
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/mediocreatmybest/gaslightingeveryone) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mediocreatmybest/gaslightingeveryone) · 个人维护
 
 **为 Stable Diffusion 整理图像标注与批量图像处理的脚本集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mediocreatmybest/gaslightingeveryone 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

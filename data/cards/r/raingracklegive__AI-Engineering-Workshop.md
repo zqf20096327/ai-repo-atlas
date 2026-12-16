@@ -1,6 +1,6 @@
 # raingracklegive/AI-Engineering-Workshop
 
-⭐ 116 · 推送 2026-12-09 · [GitHub](https://github.com/raingracklegive/AI-Engineering-Workshop) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向初学者与研究者的 LLM/RAG/Agent 教程示例集**
 

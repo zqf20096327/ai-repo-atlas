@@ -1,6 +1,6 @@
 # maklachur/MambaLiteUNet
 
-⭐ 45 · Python · 推送 2026-11-18 · [GitHub](https://github.com/maklachur/MambaLiteUNet) · [官网](https://openaccess.thecvf.com/content/CVPR2026/html/Rahman_MambaLiteUNet_Cross-Gated_Adaptive_Feature_Fusion_for_Robust_Skin_Lesion_Segmentation_CVPR_2026_paper.html) · 个人维护
+⭐ 44 · Python · 推送 2026-11-18 · [GitHub](https://github.com/maklachur/MambaLiteUNet) · [官网](https://openaccess.thecvf.com/content/CVPR2026/html/Rahman_MambaLiteUNet_Cross-Gated_Adaptive_Feature_Fusion_for_Robust_Skin_Lesion_Segmentation_CVPR_2026_paper.html) · 个人维护
 
 **皮肤病变分割模型 MambaLiteUNet 的论文代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maklachur/MambaLiteUNet 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-16"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    line [43, 44, 45, 44]
 ```
 
-2026-11-16 43 → 2026-12-15 45（+2）
+2026-11-17 43 → 2026-12-16 44（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SPEAR-UIC/LASSI
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/SPEAR-UIC/LASSI) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/SPEAR-UIC/LASSI) · 组织维护
 
 **面向 HPC 研究者的 LLM 驱动 CUDA/OpenMP 并行代码互译自校正流水线**
 
@@ -46,12 +46,12 @@ LASSI 用大语言模型在 CUDA 与 OpenMP GPU offload 两种编程模型之间
 ```mermaid
 xychart-beta
     title "SPEAR-UIC/LASSI 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 14（+1）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

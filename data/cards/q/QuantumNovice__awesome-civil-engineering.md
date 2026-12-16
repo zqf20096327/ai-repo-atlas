@@ -1,6 +1,6 @@
 # QuantumNovice/awesome-civil-engineering
 
-⭐ 130 · Python · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/QuantumNovice/awesome-civil-engineering) · [官网](https://quantumnovice.github.io/awesome-civil-engineering/) · 个人维护
+⭐ 130 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/QuantumNovice/awesome-civil-engineering) · [官网](https://quantumnovice.github.io/awesome-civil-engineering/) · 个人维护
 
 **土木工程软件与编程资源清单（awesome 列表）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "QuantumNovice/awesome-civil-engineering 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 120 --> 131
     line [121, 122, 123, 125, 126, 127, 126, 127, 129, 130, 130]
 ```
 
-2026-11-16 121 → 2026-12-15 130（+9）
+2026-11-17 121 → 2026-12-16 130（+9）
 
 
 ---

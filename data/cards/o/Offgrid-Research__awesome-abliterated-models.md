@@ -1,6 +1,6 @@
 # Offgrid-Research/awesome-abliterated-models
 
-⭐ 199 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
+⭐ 200 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
 
 **去审查模型的社区索引：查权重下载与基准对比**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Offgrid-Research/awesome-abliterated-models 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 53 --> 212
-    line [66, 91, 108, 119, 134, 164, 173, 182, 190, 199]
+    title "Offgrid-Research/awesome-abliterated-models 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 53 --> 213
+    line [66, 91, 108, 119, 134, 164, 173, 182, 190, 199, 200]
 ```
 
-2026-12-04 66 → 2026-12-15 199（+133）
+2026-12-04 66 → 2026-12-16 200（+134）
 
 
 ---

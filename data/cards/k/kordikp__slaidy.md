@@ -1,6 +1,6 @@
 # kordikp/slaidy
 
-⭐ 10 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/kordikp/slaidy) · [官网](https://kordikp.github.io/slaidy/) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kordikp/slaidy) · [官网](https://kordikp.github.io/slaidy/) · 个人维护
 
 **单文件 HTML 幻灯片编辑器，deck 以 markdown+SVG 存盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kordikp/slaidy 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

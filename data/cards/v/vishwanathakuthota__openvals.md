@@ -1,6 +1,6 @@
 # vishwanathakuthota/openvals
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
+⭐ 58 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
 
 **面向企业的 LLM 评测与信任基准框架**
 
@@ -47,12 +47,12 @@ OpenVals 是一个以 Python 包（pip install openvals）安装、CLI 驱动的
 ```mermaid
 xychart-beta
     title "vishwanathakuthota/openvals 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-16"]
     y-axis "stars" 50 --> 63
-    line [52, 51, 52, 62, 62]
+    line [52, 51, 52, 62, 58]
 ```
 
-2026-11-16 52 → 2026-12-15 62（+10）
+2026-11-17 52 → 2026-12-16 58（+6）
 
 
 ---

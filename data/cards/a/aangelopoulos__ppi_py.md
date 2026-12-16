@@ -1,6 +1,6 @@
 # aangelopoulos/ppi_py
 
-⭐ 313 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aangelopoulos/ppi_py) · 个人维护
+⭐ 315 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/aangelopoulos/ppi_py) · 个人维护
 
 **预测赋能推断（PPI）Python 库：用机器学习预测做统计推断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aangelopoulos/ppi_py 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-27", "2026-12-07", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 308 --> 314
-    line [309, 310, 311, 312, 313, 313]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-27", "2026-12-07", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 308 --> 316
+    line [309, 310, 311, 312, 313, 315]
 ```
 
-2026-11-16 309 → 2026-12-15 313（+4）
+2026-11-17 309 → 2026-12-16 315（+6）
 
 
 ---

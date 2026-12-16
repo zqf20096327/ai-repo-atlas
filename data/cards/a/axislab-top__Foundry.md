@@ -1,6 +1,6 @@
 # axislab-top/Foundry
 
-⭐ 395 · TypeScript · GPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/axislab-top/Foundry) · [官网](https://www.axislab.top) · 组织维护 · 中文 README
+⭐ 375 · TypeScript · GPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/axislab-top/Foundry) · [官网](https://www.axislab.top) · 组织维护 · 中文 README
 
 **开源 AI 数字公司平台：多 Agent 自主协作完成任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axislab-top/Foundry 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 391 --> 396
-    line [392, 393, 394, 395, 395]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 373 --> 397
+    line [392, 393, 394, 395, 375]
 ```
 
-2026-11-16 392 → 2026-12-15 395（+3）
+2026-11-17 392 → 2026-12-16 375（-17）
 
 
 ---

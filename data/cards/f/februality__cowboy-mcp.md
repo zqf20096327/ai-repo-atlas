@@ -1,6 +1,6 @@
 # februality/cowboy-mcp
 
-⭐ 23 · PHP · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/februality/cowboy-mcp) · [官网](https://cowboymcp.com) · 个人维护
+⭐ 24 · PHP · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/februality/cowboy-mcp) · [官网](https://cowboymcp.com) · 个人维护
 
 **将 WordPress 站点变为 MCP 服务器的插件：AI 客户端用自然语言管理站点**
 
@@ -46,12 +46,12 @@ WordPress 插件，把站点自身变成 Streamable HTTP 上的 MCP 端点，提
 ```mermaid
 xychart-beta
     title "februality/cowboy-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-16 20 → 2026-12-15 23（+3）
+2026-11-17 20 → 2026-12-16 24（+4）
 
 
 ---

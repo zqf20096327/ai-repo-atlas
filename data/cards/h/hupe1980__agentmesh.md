@@ -1,6 +1,6 @@
 # hupe1980/agentmesh
 
-⭐ 10 · Go · Apache-2.0 · 推送 2025-12-23 · [GitHub](https://github.com/hupe1980/agentmesh) · [官网](https://hupe1980.github.io/agentmesh/) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2025-12-23 · [GitHub](https://github.com/hupe1980/agentmesh) · [官网](https://hupe1980.github.io/agentmesh/) · 个人维护
 
 **Go 多智能体编排框架，以 Pregel BSP 图执行构建 AI 工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hupe1980/agentmesh 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

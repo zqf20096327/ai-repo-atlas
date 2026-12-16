@@ -1,6 +1,6 @@
 # fastxyz/skill-optimizer
 
-⭐ 86 · TypeScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/fastxyz/skill-optimizer) · 组织维护
+⭐ 87 · TypeScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/fastxyz/skill-optimizer) · 组织维护
 
 **在 Docker 中对 agent 技能做确定性评测的 CLI 与插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fastxyz/skill-optimizer 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-15"]
+    title "fastxyz/skill-optimizer 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-15", "2026-12-16"]
     y-axis "stars" 84 --> 88
-    line [85, 86, 87, 86]
+    line [85, 86, 87, 86, 87]
 ```
 
-2026-11-16 85 → 2026-12-15 86（+1）
+2026-11-17 85 → 2026-12-16 87（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # YuBing-link/noveltrans
 
-⭐ 32 · Java · MIT · 推送 2026-06-03 · [GitHub](https://github.com/YuBing-link/noveltrans) · 个人维护 · 中文 README
+⭐ 30 · Java · MIT · 推送 2026-06-03 · [GitHub](https://github.com/YuBing-link/noveltrans) · 个人维护 · 中文 README
 
 **面向网文作者与译者的 AI 翻译 SaaS 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuBing-link/noveltrans 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 29 --> 33
+    line [31, 32, 30]
 ```
 
-2026-11-16 31 → 2026-12-15 32（+1）
+2026-11-17 31 → 2026-12-16 30（-1）
 
 
 ---

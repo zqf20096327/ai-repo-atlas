@@ -1,6 +1,6 @@
 # p2plabsxyz/peer-llm
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
 
 **把多台设备的内存与算力组成 P2P 网格，共同运行本地 LLM**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "p2plabsxyz/peer-llm 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "p2plabsxyz/peer-llm 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-13 4 → 2026-12-15 6（+2）
+2026-12-13 4 → 2026-12-16 7（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # echoVic/risso
 
-⭐ 521 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护
+⭐ 491 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护
 
 **面向终端的 DeepSeek 原生编码 Agent，读码改文件跑命令直至完成任务**
 
@@ -46,12 +46,12 @@ Risso Agent（前名 Orca）是运行于终端的 DeepSeek 原生编码 agent：
 ```mermaid
 xychart-beta
     title "echoVic/risso 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-15"]
-    y-axis "stars" 520 --> 522
-    line [521, 521]
+    x-axis ["2026-12-06", "2026-12-16"]
+    y-axis "stars" 488 --> 524
+    line [521, 491]
 ```
 
-2026-12-06 521 → 2026-12-15 521（+0）
+2026-12-06 521 → 2026-12-16 491（-30）
 
 
 ---

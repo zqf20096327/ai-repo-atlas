@@ -1,6 +1,6 @@
 # wannabespace/tamery
 
-⭐ 1,472 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/wannabespace/tamery) · [官网](https://tamery.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者与 AI agent 使用的桌面/网页数据库客户端**
 
@@ -11,7 +11,7 @@ Tamery 是一款桌面与网页版数据库客户端，支持 PostgreSQL、MySQL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

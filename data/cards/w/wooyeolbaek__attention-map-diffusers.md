@@ -1,6 +1,6 @@
 # wooyeolbaek/attention-map-diffusers
 
-⭐ 413 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/wooyeolbaek/attention-map-diffusers) · [官网](https://huggingface.co/spaces/We-Want-GPU/diffusers-cross-attention-map-SDXL-t2i) · 个人维护
+⭐ 413 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/wooyeolbaek/attention-map-diffusers) · [官网](https://huggingface.co/spaces/We-Want-GPU/diffusers-cross-attention-map-SDXL-t2i) · 个人维护
 
 **面向 Diffusers 图像/视频管线的注意力捕获与可视化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wooyeolbaek/attention-map-diffusers 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-16"]
     y-axis "stars" 411 --> 416
     line [415, 414, 413, 412, 413, 413]
 ```
 
-2026-11-16 415 → 2026-12-15 413（-2）
+2026-11-17 415 → 2026-12-16 413（-2）
 
 
 ---

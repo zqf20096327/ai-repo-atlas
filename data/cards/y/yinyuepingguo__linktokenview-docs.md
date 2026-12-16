@@ -1,6 +1,6 @@
 # yinyuepingguo/linktokenview-docs
 
-⭐ 35 · HTML · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/yinyuepingguo/linktokenview-docs) · [官网](https://linktokenview.com) · 组织维护 · 中文 README
+⭐ 34 · HTML · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/yinyuepingguo/linktokenview-docs) · [官网](https://linktokenview.com) · 组织维护 · 中文 README
 
 **面向开发者的国产大模型 Token API 聚合平台（内测中）**
 
@@ -46,12 +46,12 @@ LinkTokenView（联视未来）是一个国产大模型 API 聚合平台，处�
 ```mermaid
 xychart-beta
     title "yinyuepingguo/linktokenview-docs 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 33 --> 36
+    line [35, 34]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 34（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SeanEllyJames/deep-research-skill
 
-⭐ 188 · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/SeanEllyJames/deep-research-skill) · 个人维护 · 中文 README
+⭐ 172 · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/SeanEllyJames/deep-research-skill) · 个人维护 · 中文 README
 
 **让 AI Agent 做带判断的深度调研的即插即用提示词 skill 文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SeanEllyJames/deep-research-skill 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 185 --> 189
-    line [186, 187, 188, 187, 188, 188]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 171 --> 189
+    line [186, 187, 188, 187, 188, 172]
 ```
 
-2026-11-16 186 → 2026-12-15 188（+2）
+2026-11-17 186 → 2026-12-16 172（-14）
 
 
 ---

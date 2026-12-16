@@ -1,6 +1,6 @@
 # ModelOriented/shapviz
 
-⭐ 126 · R · GPL-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/ModelOriented/shapviz) · [官网](https://modeloriented.github.io/shapviz/) · 组织维护
+⭐ 125 · R · GPL-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/ModelOriented/shapviz) · [官网](https://modeloriented.github.io/shapviz/) · 组织维护
 
 **R 包：把 SHAP 值可视化成多种解释图形**
 
@@ -45,12 +45,12 @@ R 语言的可解释性可视化包，围绕 'shapviz' 对象提供 SHAP 图形�
 ```mermaid
 xychart-beta
     title "ModelOriented/shapviz 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-09", "2026-12-16"]
     y-axis "stars" 123 --> 127
-    line [124, 125, 126, 126]
+    line [124, 125, 126, 125]
 ```
 
-2026-11-16 124 → 2026-12-15 126（+2）
+2026-11-17 124 → 2026-12-16 125（+1）
 
 
 ---

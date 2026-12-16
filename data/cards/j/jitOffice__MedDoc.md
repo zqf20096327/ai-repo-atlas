@@ -1,6 +1,6 @@
 # jitOffice/MedDoc
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jitOffice/MedDoc) · [官网](https://med.jitword.com) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jitOffice/MedDoc) · [官网](https://med.jitword.com) · 组织维护 · 中文 README
 
 **面向医疗机构的协同档案系统，含质控与AI证据问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jitOffice/MedDoc 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 4 --> 13
-    line [5, 11, 12, 12]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 4 --> 14
+    line [5, 11, 12, 13]
 ```
 
-2026-12-09 5 → 2026-12-15 12（+7）
+2026-12-09 5 → 2026-12-16 13（+8）
 
 
 ---

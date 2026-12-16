@@ -1,6 +1,6 @@
 # dshakes/compass
 
-⭐ 23 · Shell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/dshakes/compass) · [官网](https://dshakes.github.io/compass/) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/dshakes/compass) · [官网](https://dshakes.github.io/compass/) · 个人维护
 
 **给 AI 编程代理加护栏的本地配置层：预算硬停、命令拦截与自修复 PR 循环**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dshakes/compass 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

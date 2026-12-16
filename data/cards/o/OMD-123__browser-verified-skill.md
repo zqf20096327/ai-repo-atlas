@@ -1,6 +1,6 @@
 # OMD-123/browser-verified-skill
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/OMD-123/browser-verified-skill) · [官网](https://github.com/OMD-123/browser-verified-skill#readme) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OMD-123/browser-verified-skill) · [官网](https://github.com/OMD-123/browser-verified-skill#readme) · 个人维护
 
 **给 AI agent 的带审计证据的浏览器自动化技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OMD-123/browser-verified-skill 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 12 --> 16
     line [13, 15, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

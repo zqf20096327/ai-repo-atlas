@@ -1,6 +1,6 @@
 # wosledon/Hetu
 
-⭐ 14 · C# · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/wosledon/Hetu) · [官网](https://wosledon.github.io/Hetu/) · 个人维护 · 中文 README
+⭐ 14 · C# · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/wosledon/Hetu) · [官网](https://wosledon.github.io/Hetu/) · 个人维护 · 中文 README
 
 **本地优先的 AI 知识与 Agent 工作台桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wosledon/Hetu 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-16"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-16 12 → 2026-12-15 14（+2）
+2026-11-17 12 → 2026-12-16 14（+2）
 
 
 ---

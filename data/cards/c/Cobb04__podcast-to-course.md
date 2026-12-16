@@ -1,6 +1,6 @@
 # Cobb04/podcast-to-course
 
-⭐ 115 · CSS · 推送 2026-08-11 · [GitHub](https://github.com/Cobb04/podcast-to-course) · 个人维护 · 中文 README
+⭐ 110 · CSS · 推送 2026-08-11 · [GitHub](https://github.com/Cobb04/podcast-to-course) · 个人维护 · 中文 README
 
 **把播客转写稿变成框架卡、决策清单与交互式 HTML 课程的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cobb04/podcast-to-course 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 109 --> 116
+    line [115, 110]
 ```
 
-2026-11-16 115 → 2026-12-15 115（+0）
+2026-11-17 115 → 2026-12-16 110（-5）
 
 
 ---

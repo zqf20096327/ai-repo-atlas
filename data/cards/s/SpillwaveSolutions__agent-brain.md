@@ -1,6 +1,6 @@
 # SpillwaveSolutions/agent-brain
 
-⭐ 124 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/SpillwaveSolutions/agent-brain) · [官网](https://github.com/SpillwaveSolutions/agent-brain/wiki) · 组织维护
+⭐ 123 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/SpillwaveSolutions/agent-brain) · [官网](https://github.com/SpillwaveSolutions/agent-brain/wiki) · 组织维护
 
 **面向 AI agent 的本地 RAG 文档/代码索引检索系统**
 
@@ -45,12 +45,12 @@ Agent Brain 是为 AI agent 与应用提供的 RAG 文档与源码索引及语�
 ```mermaid
 xychart-beta
     title "SpillwaveSolutions/agent-brain 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-16"]
     y-axis "stars" 120 --> 125
-    line [121, 122, 123, 124, 124]
+    line [121, 122, 123, 124, 123]
 ```
 
-2026-11-16 121 → 2026-12-15 124（+3）
+2026-11-17 121 → 2026-12-16 123（+2）
 
 
 ---

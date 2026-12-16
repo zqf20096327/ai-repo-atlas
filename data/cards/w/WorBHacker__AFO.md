@@ -1,6 +1,6 @@
 # WorBHacker/AFO
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/WorBHacker/AFO) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/WorBHacker/AFO) · 个人维护
 
 **Windows 本地 AI 生态：管理项目/终端/模型的枢纽加轻量桌面窗口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WorBHacker/AFO 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-16 3 → 2026-12-15 4（+1）
+2026-11-17 3 → 2026-12-16 4（+1）
 
 
 ---

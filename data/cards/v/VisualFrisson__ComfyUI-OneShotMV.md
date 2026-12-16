@@ -1,6 +1,6 @@
 # VisualFrisson/ComfyUI-OneShotMV
 
-⭐ 37 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/VisualFrisson/ComfyUI-OneShotMV) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/VisualFrisson/ComfyUI-OneShotMV) · 个人维护
 
 **给音乐人和创作者：一首歌加一句话生成本地口型音乐视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VisualFrisson/ComfyUI-OneShotMV 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 24 --> 38
-    line [25, 27, 29, 31, 32, 34, 35, 37, 37]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 24 --> 40
+    line [25, 27, 29, 31, 32, 34, 35, 37, 39]
 ```
 
-2026-11-16 25 → 2026-12-15 37（+12）
+2026-11-17 25 → 2026-12-16 39（+14）
 
 
 ---

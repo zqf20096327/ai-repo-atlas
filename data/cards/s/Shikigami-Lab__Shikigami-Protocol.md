@@ -1,6 +1,6 @@
 # Shikigami-Lab/Shikigami-Protocol
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/Shikigami-Lab/Shikigami-Protocol) · 组织维护 · 中文 README
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Shikigami-Lab/Shikigami-Protocol) · 组织维护 · 中文 README
 
 **本地优先的有状态 AI 角色陪伴框架，带长期记忆与主动发言**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shikigami-Lab/Shikigami-Protocol 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 22, 22]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 18 --> 25
+    line [19, 20, 22, 24]
 ```
 
-2026-11-16 19 → 2026-12-15 22（+3）
+2026-11-17 19 → 2026-12-16 24（+5）
 
 
 ---

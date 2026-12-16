@@ -1,6 +1,6 @@
 # iAmGiG/OptionsCommander
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/iAmGiG/OptionsCommander) · [官网](https://github.com/iAmGiG/OptionsCommander/wiki) · 个人维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/iAmGiG/OptionsCommander) · [官网](https://github.com/iAmGiG/OptionsCommander/wiki) · 个人维护
 
 **Alpaca 模拟账户上的多 agent 期权/股票交易研究平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iAmGiG/OptionsCommander 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

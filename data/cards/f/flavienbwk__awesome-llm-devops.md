@@ -1,6 +1,6 @@
 # flavienbwk/awesome-llm-devops
 
-⭐ 61 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/flavienbwk/awesome-llm-devops) · 个人维护
+⭐ 62 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/flavienbwk/awesome-llm-devops) · 个人维护
 
 **面向 DevOps 工程师的 LLM 工具分类清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flavienbwk/awesome-llm-devops 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-16 61 → 2026-12-15 61（+0）
+2026-11-17 61 → 2026-12-16 62（+1）
 
 
 ---

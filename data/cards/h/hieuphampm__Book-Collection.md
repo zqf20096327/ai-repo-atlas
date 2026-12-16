@@ -1,6 +1,6 @@
 # hieuphampm/Book-Collection
 
-⭐ 25 · 推送 2026-09-02 · [GitHub](https://github.com/hieuphampm/Book-Collection) · 个人维护
+⭐ 26 · 推送 2026-09-02 · [GitHub](https://github.com/hieuphampm/Book-Collection) · 个人维护
 
 **免费编程/AI/数据科学书籍的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hieuphampm/Book-Collection 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 26（+1）
 
 
 ---

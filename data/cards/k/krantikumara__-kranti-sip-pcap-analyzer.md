@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "krantikumara/-kranti-sip-pcap-analyzer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 132 --> 134
     line [133, 133]
 ```
 
-2026-11-16 133 → 2026-12-15 133（+0）
+2026-11-17 133 → 2026-12-16 133（+0）
 
 
 ---

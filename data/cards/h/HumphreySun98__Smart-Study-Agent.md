@@ -1,6 +1,6 @@
 # HumphreySun98/Smart-Study-Agent
 
-⭐ 59 · JavaScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/HumphreySun98/Smart-Study-Agent) · [官网](https://huggingface.co/spaces/HumphreySun98/smart-study-agent) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/HumphreySun98/Smart-Study-Agent) · [官网](https://huggingface.co/spaces/HumphreySun98/smart-study-agent) · 个人维护 · 中文 README
 
 **自适应学习 agent：RL 决定学什么、FSRS 排复习、LLM 出题**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HumphreySun98/Smart-Study-Agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 58 --> 61
-    line [60, 59, 59]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 51 --> 61
+    line [60, 59, 52]
 ```
 
-2026-11-16 60 → 2026-12-15 59（-1）
+2026-11-17 60 → 2026-12-16 52（-8）
 
 
 ---

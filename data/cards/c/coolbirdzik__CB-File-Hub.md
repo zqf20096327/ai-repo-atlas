@@ -1,6 +1,6 @@
 # coolbirdzik/CB-File-Hub
 
-⭐ 21 · Dart · 推送 2026-12-11 · [GitHub](https://github.com/coolbirdzik/CB-File-Hub) · 个人维护
+⭐ 22 · Dart · 推送 2026-12-11 · [GitHub](https://github.com/coolbirdzik/CB-File-Hub) · 个人维护
 
 **跨平台文件管理器，带 AI 助手做自然语言文件搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coolbirdzik/CB-File-Hub 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-16 20 → 2026-12-15 21（+1）
+2026-11-17 20 → 2026-12-16 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # naimjeem/agent-lens
 
-⭐ 21 · HTML · 推送 2026-05-13 · [GitHub](https://github.com/naimjeem/agent-lens) · 个人维护
+⭐ 21 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/naimjeem/agent-lens) · 个人维护
 
 **本地仪表盘：汇总可视化 8 种 AI 编程 agent 的用量与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "naimjeem/agent-lens 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

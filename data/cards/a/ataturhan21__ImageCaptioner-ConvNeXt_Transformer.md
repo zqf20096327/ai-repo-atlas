@@ -1,6 +1,6 @@
 # ataturhan21/ImageCaptioner-ConvNeXt_Transformer
 
-⭐ 24 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/ataturhan21/ImageCaptioner-ConvNeXt_Transformer) · 个人维护
+⭐ 24 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/ImageCaptioner-ConvNeXt_Transformer) · 个人维护
 
 **ConvNeXt+Transformer 图像描述生成研究 notebook（Flickr8k）**
 
@@ -45,12 +45,12 @@ PyTorch 研究 notebook：用 ImageNet 预训练的 ConvNeXt Small 作图像编�
 ```mermaid
 xychart-beta
     title "ataturhan21/ImageCaptioner-ConvNeXt_Transformer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 24（+0）
 
 
 ---

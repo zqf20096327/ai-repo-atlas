@@ -1,6 +1,6 @@
 # XiaoConstantine/dspy-go
 
-⭐ 206 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/XiaoConstantine/dspy-go) · [官网](https://xiaoconstantine.github.io/dspy-go/) · 个人维护
+⭐ 206 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoConstantine/dspy-go) · [官网](https://xiaoconstantine.github.io/dspy-go/) · 个人维护
 
 **DSPy 框架的 Go 原生实现：模块化构建 LLM 应用**
 
@@ -45,12 +45,12 @@ DSPy 框架的 Go 语言实现，提供系统化提示工程能力：以 Signatu
 ```mermaid
 xychart-beta
     title "XiaoConstantine/dspy-go 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-12", "2026-12-16"]
     y-axis "stars" 203 --> 207
     line [204, 205, 206, 206]
 ```
 
-2026-11-16 204 → 2026-12-15 206（+2）
+2026-11-17 204 → 2026-12-16 206（+2）
 
 
 ---

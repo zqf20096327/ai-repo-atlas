@@ -1,6 +1,6 @@
 # Orenda-Project/rumi-platform
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Orenda-Project/rumi-platform) · [官网](https://hellorumi.ai) · 组织维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Orenda-Project/rumi-platform) · [官网](https://hellorumi.ai) · 组织维护
 
 **运行在 WhatsApp 上的开源 AI 教学助手：辅导、阅读测评与备课**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Orenda-Project/rumi-platform 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

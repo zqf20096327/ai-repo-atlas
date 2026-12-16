@@ -1,6 +1,6 @@
 # sudiptacmd/kaleidb
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sudiptacmd/kaleidb) · [官网](https://sudiptacmd.github.io/kaleidb/) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sudiptacmd/kaleidb) · [官网](https://sudiptacmd.github.io/kaleidb/) · 个人维护
 
 **给开发者的桌面数据库查看器，内置 MCP 供 AI agent 访问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sudiptacmd/kaleidb 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 4（+1）
 
 
 ---

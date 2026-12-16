@@ -1,6 +1,6 @@
 # Kevoyuan/AgentSCAD
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
 
 **自然语言生成可编辑 OpenSCAD 模型的本地 CAD 工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kevoyuan/AgentSCAD 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 25 --> 42
-    line [26, 27, 28, 29, 30, 41]
+    title "Kevoyuan/AgentSCAD 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 24 --> 51
+    line [26, 27, 28, 29, 30, 41, 49]
 ```
 
-2026-11-16 26 → 2026-12-15 41（+15）
+2026-11-17 26 → 2026-12-16 49（+23）
 
 
 ---

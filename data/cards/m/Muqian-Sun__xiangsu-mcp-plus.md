@@ -1,6 +1,6 @@
 # Muqian-Sun/xiangsu-mcp-plus
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Muqian-Sun/xiangsu-mcp-plus) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Muqian-Sun/xiangsu-mcp-plus) · 个人维护 · 中文 README
 
 **给像塑（抖音 AR）用户的 MCP 服务：让 agent 操作编辑器与运营流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Muqian-Sun/xiangsu-mcp-plus 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 7, 8, 8]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 7, 8, 9]
 ```
 
-2026-11-28 3 → 2026-12-15 8（+5）
+2026-11-28 3 → 2026-12-16 9（+6）
 
 
 ---

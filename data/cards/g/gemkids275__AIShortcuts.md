@@ -1,6 +1,6 @@
 # gemkids275/AIShortcuts
 
-⭐ 15 · Swift · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/gemkids275/AIShortcuts) · [官网](https://aishortcuts.github.io/) · 个人维护
+⭐ 15 · Swift · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/gemkids275/AIShortcuts) · [官网](https://aishortcuts.github.io/) · 个人维护
 
 **系统级 AI 写作助手：任意应用选中文字按热键就地润色/改写/摘要**
 
@@ -46,12 +46,12 @@ WritingTools 的 fork，由个人维护。在 macOS/Windows/Linux 上运行：�
 ```mermaid
 xychart-beta
     title "gemkids275/AIShortcuts 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-16"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

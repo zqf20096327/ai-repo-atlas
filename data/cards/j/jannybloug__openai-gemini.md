@@ -1,6 +1,6 @@
 # jannybloug/openai-gemini
 
-⭐ 33 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/jannybloug/openai-gemini) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/jannybloug/openai-gemini) · 个人维护
 
 **把 Gemini API 代理为 OpenAI 兼容接口的 serverless 转发层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jannybloug/openai-gemini 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 32 --> 51
-    line [50, 34, 33, 33]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 23 --> 52
+    line [50, 34, 33, 25]
 ```
 
-2026-11-16 50 → 2026-12-15 33（-17）
+2026-11-17 50 → 2026-12-16 25（-25）
 
 
 ---

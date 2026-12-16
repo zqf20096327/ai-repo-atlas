@@ -1,6 +1,6 @@
 # gosuda/dalgona
 
-⭐ 59 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/gosuda/dalgona) · [官网](https://dalgona.si) · 个人维护
+⭐ 59 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/gosuda/dalgona) · [官网](https://dalgona.si) · 个人维护
 
 **给开发者的多后端编码 agent 运行框架：TUI/Web/桌面三端**
 
@@ -46,12 +46,12 @@ Go 编写的编码 agent 运行框架，提供两个二进制：`dal` 进程内�
 ```mermaid
 xychart-beta
     title "gosuda/dalgona 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-12-14 59 → 2026-12-15 59（+0）
+2026-12-14 59 → 2026-12-16 59（+0）
 
 
 ---

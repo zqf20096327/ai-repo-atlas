@@ -1,6 +1,6 @@
 # microsoft/AI-in-One-Dashboard
 
-⭐ 115 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/AI-in-One-Dashboard) · [官网](https://aka.ms/Analytics-Hub) · 组织维护
+⭐ 115 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/AI-in-One-Dashboard) · [官网](https://aka.ms/Analytics-Hub) · 组织维护
 
 **监测 Microsoft 365 Copilot 采用情况的免费 Power BI 仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AI-in-One-Dashboard 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-16"]
     y-axis "stars" 108 --> 116
     line [109, 110, 111, 112, 113, 114, 115, 115]
 ```
 
-2026-11-16 109 → 2026-12-15 115（+6）
+2026-11-17 109 → 2026-12-16 115（+6）
 
 
 ---

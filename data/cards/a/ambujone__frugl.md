@@ -1,6 +1,6 @@
 # ambujone/frugl
 
-⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
 
 **在低内存设备上微调与运行 LLM 的语言与编译器**
 
@@ -46,13 +46,13 @@ frugl 是一门用于在限定内存内训练和运行 LLM 的小型编程语言
 
 ```mermaid
 xychart-beta
-    title "ambujone/frugl 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "ambujone/frugl 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 11
+    line [5, 9, 10]
 ```
 
-2026-12-13 5 → 2026-12-15 9（+4）
+2026-12-13 5 → 2026-12-16 10（+5）
 
 
 ---

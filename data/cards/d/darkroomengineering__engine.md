@@ -1,6 +1,6 @@
 # darkroomengineering/engine
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
 **为 Claude Code/Codex 等编码代理安装团队标准与工作流配置**
 
@@ -46,12 +46,12 @@ Engine 是 Darkroom Engineering 团队的编码代理配置包：通过安装器
 ```mermaid
 xychart-beta
     title "darkroomengineering/engine 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-13 58 → 2026-12-15 58（+0）
+2026-12-13 58 → 2026-12-16 58（+0）
 
 
 ---

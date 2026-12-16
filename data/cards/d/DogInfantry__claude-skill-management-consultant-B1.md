@@ -1,6 +1,6 @@
 # DogInfantry/claude-skill-management-consultant-B1
 
-⭐ 185 · HTML · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/DogInfantry/claude-skill-management-consultant-B1) · 个人维护
+⭐ 188 · HTML · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/DogInfantry/claude-skill-management-consultant-B1) · 个人维护
 
 **给 AI 助手安装的管理咨询知识库技能（138 个参考模块）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DogInfantry/claude-skill-management-consultant-B1 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 167 --> 186
-    line [168, 169, 170, 171, 172, 174, 175, 176, 177, 178, 180, 182, 184, 185]
+    title "DogInfantry/claude-skill-management-consultant-B1 星数(近 15 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 166 --> 190
+    line [168, 169, 170, 171, 172, 174, 175, 176, 177, 178, 180, 182, 184, 185, 188]
 ```
 
-2026-11-16 168 → 2026-12-15 185（+17）
+2026-11-17 168 → 2026-12-16 188（+20）
 
 
 ---

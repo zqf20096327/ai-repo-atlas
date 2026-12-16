@@ -1,6 +1,6 @@
 # fabsig/GPBoost
 
-⭐ 709 · C++ · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/fabsig/GPBoost) · 个人维护
+⭐ 709 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/fabsig/GPBoost) · 个人维护
 
 **结合树提升与高斯过程/混合效应模型的机器学习库**
 
@@ -45,12 +45,12 @@ GPBoost 是以 C++ 为主实现的建模库，提供 Python 与 R 包及 C 接�
 ```mermaid
 xychart-beta
     title "fabsig/GPBoost 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-28", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-12-05", "2026-12-16"]
     y-axis "stars" 705 --> 710
     line [708, 706, 707, 709, 709]
 ```
 
-2026-11-16 708 → 2026-12-15 709（+1）
+2026-11-17 708 → 2026-12-16 709（+1）
 
 
 ---

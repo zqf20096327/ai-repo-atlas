@@ -45,12 +45,12 @@ Rust 核心 + Kotlin/Jetpack Compose 的 Android 应用，功能为任务管理�
 ```mermaid
 xychart-beta
     title "Echoer009/Nion 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

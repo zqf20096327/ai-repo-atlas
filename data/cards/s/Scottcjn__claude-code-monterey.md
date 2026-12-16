@@ -1,6 +1,6 @@
 # Scottcjn/claude-code-monterey
 
-⭐ 81 · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/claude-code-monterey) · [官网](https://rustchain.org) · 个人维护
+⭐ 82 · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/claude-code-monterey) · [官网](https://rustchain.org) · 个人维护
 
 **在 macOS Monterey 上安装运行 Claude Code 的兼容性文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/claude-code-monterey 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 77 --> 82
-    line [80, 78, 80, 81, 80, 79, 81, 81]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 77 --> 83
+    line [80, 78, 80, 81, 80, 79, 81, 82]
 ```
 
-2026-11-16 80 → 2026-12-15 81（+1）
+2026-11-17 80 → 2026-12-16 82（+2）
 
 
 ---

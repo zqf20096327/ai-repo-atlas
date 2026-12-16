@@ -1,6 +1,6 @@
 # inuxmax/JVcompany
 
-⭐ 5 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/inuxmax/JVcompany) · [官网](https://inuxmax.github.io/JVcompany/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管多 Agent 编排平台：10 个 AI 部门在 3D 办公室协作交付软件任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

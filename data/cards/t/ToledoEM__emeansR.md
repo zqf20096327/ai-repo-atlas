@@ -1,6 +1,6 @@
 # ToledoEM/emeansR
 
-⭐ 4 · R · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/ToledoEM/emeansR) · [官网](https://toledoem.github.io/emeansR/) · 个人维护
+⭐ 5 · R · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ToledoEM/emeansR) · [官网](https://toledoem.github.io/emeansR/) · 个人维护
 
 **R 包：为大数据集提供 e-means 聚类实现**
 
@@ -45,12 +45,12 @@ R 实现的 e-means 算法（Bessa et al., 2026, arXiv:2611.09501），作为 Ll
 ```mermaid
 xychart-beta
     title "ToledoEM/emeansR 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-20", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-20 3 → 2026-12-15 4（+1）
+2026-11-20 3 → 2026-12-16 5（+2）
 
 
 ---

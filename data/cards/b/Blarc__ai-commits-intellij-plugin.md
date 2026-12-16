@@ -1,6 +1,6 @@
 # Blarc/ai-commits-intellij-plugin
 
-⭐ 873 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Blarc/ai-commits-intellij-plugin) · [官网](https://plugins.jetbrains.com/plugin/21335-ai-commits) · 个人维护
+⭐ 872 · Kotlin · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Blarc/ai-commits-intellij-plugin) · [官网](https://plugins.jetbrains.com/plugin/21335-ai-commits) · 个人维护
 
 **JetBrains IDE 插件：用 LLM 从 git diff 生成提交信息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Blarc/ai-commits-intellij-plugin 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 872 --> 876
-    line [874, 875, 874, 873, 873]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 871 --> 876
+    line [874, 875, 874, 873, 872]
 ```
 
-2026-11-16 874 → 2026-12-15 873（-1）
+2026-11-17 874 → 2026-12-16 872（-2）
 
 
 ---

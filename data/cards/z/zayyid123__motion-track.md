@@ -1,6 +1,6 @@
 # zayyid123/motion-track
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/zayyid123/motion-track) · [官网](https://motion-track.repomaniac.com) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/zayyid123/motion-track) · [官网](https://motion-track.repomaniac.com) · 个人维护
 
 **浏览器端的等距贴纸动画工作室：可视化编辑与 GIF/MP4/MOV 导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zayyid123/motion-track 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 12（+2）
 
 
 ---

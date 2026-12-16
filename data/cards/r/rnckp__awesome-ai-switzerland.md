@@ -1,6 +1,6 @@
 # rnckp/awesome-ai-switzerland
 
-⭐ 18 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/rnckp/awesome-ai-switzerland) · [官网](https://rnckp.github.io/awesome-ai-switzerland/) · 个人维护
+⭐ 19 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/rnckp/awesome-ai-switzerland) · [官网](https://rnckp.github.io/awesome-ai-switzerland/) · 个人维护
 
 **瑞士 Apertus 开源模型生态策展清单：模型、数据集、工具与研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rnckp/awesome-ai-switzerland 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-16 14 → 2026-12-15 18（+4）
+2026-11-17 14 → 2026-12-16 19（+5）
 
 
 ---

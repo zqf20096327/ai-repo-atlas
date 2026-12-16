@@ -1,6 +1,6 @@
 # howdeploy/OpenANImates
 
-⭐ 10 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/howdeploy/OpenANImates) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/howdeploy/OpenANImates) · 组织维护
 
 **本地优先的开源 3D AI 陪伴引擎，桌面/CLI/Telegram 多端运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "howdeploy/OpenANImates 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 4 --> 11
     line [5, 7, 8, 10, 10]
 ```
 
-2026-12-07 5 → 2026-12-15 10（+5）
+2026-12-07 5 → 2026-12-16 10（+5）
 
 
 ---

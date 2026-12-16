@@ -1,6 +1,6 @@
 # NMitchem/SkillScan
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/NMitchem/SkillScan) · 个人维护
 
 **给 AI agent SKILL.md 技能文件做恶意模式安全扫描的工具**
 
@@ -11,7 +11,7 @@ SkillScan 是面向 AI agent 技能文件（SKILL.md）的安全扫描 CLI，提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SkillScan 是面向 AI agent 技能文件（SKILL.md）的安全扫描 CLI，提
 ```mermaid
 xychart-beta
     title "NMitchem/SkillScan 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-09"]
+    x-axis ["2026-12-04", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-09 10（+0）
+2026-12-04 10 → 2026-12-16 10（+0）
 
 
 ---

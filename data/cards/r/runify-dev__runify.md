@@ -1,6 +1,6 @@
 # runify-dev/runify
 
-⭐ 41 · Java · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/runify-dev/runify) · [官网](https://runify.cn) · 组织维护 · 中文 README
+⭐ 39 · Java · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/runify-dev/runify) · [官网](https://runify.cn) · 组织维护 · 中文 README
 
 **轻量白盒多智能体平台：可视化编排工作流与知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "runify-dev/runify 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 38 --> 42
+    line [40, 41, 39]
 ```
 
-2026-11-16 40 → 2026-12-15 41（+1）
+2026-11-17 40 → 2026-12-16 39（-1）
 
 
 ---

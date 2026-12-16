@@ -1,6 +1,6 @@
 # yangyunice/WorkMesh
 
-⭐ 95 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/yangyunice/WorkMesh) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/yangyunice/WorkMesh) · 个人维护 · 中文 README
 
 **开源 AI 时代就业平台原型：连接个人、企业、治理与 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yangyunice/WorkMesh 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 91 --> 96
+    line [95, 92]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 92（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Thinklab-SJTU/EDA-AI
 
-⭐ 327 · C · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Thinklab-SJTU/EDA-AI) · 组织维护 · 中文 README
+⭐ 328 · C · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Thinklab-SJTU/EDA-AI) · 组织维护 · 中文 README
 
 **芯片布局布线深度学习论文的官方代码实现集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Thinklab-SJTU/EDA-AI 星数(近 4 点)"
-    x-axis ["2026-10-20", "2026-11-11", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-10-21", "2026-11-11", "2026-12-13", "2026-12-16"]
     y-axis "stars" 326 --> 329
-    line [327, 328, 327, 327]
+    line [327, 328, 327, 328]
 ```
 
-2026-10-20 327 → 2026-12-15 327（+0）
+2026-10-21 327 → 2026-12-16 328（+1）
 
 
 ---

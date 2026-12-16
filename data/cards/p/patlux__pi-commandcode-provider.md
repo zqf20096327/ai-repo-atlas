@@ -1,6 +1,6 @@
 # patlux/pi-commandcode-provider
 
-⭐ 221 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
+⭐ 222 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
 
 **为 pi 接入 Command Code Provider API 的自定义 provider 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patlux/pi-commandcode-provider 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 213 --> 223
-    line [217, 216, 214, 215, 216, 217, 218, 222, 221, 221]
+    line [217, 216, 214, 215, 216, 217, 218, 222, 221, 222]
 ```
 
-2026-11-16 217 → 2026-12-15 221（+4）
+2026-11-17 217 → 2026-12-16 222（+5）
 
 
 ---

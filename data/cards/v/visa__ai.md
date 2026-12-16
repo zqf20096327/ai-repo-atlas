@@ -1,6 +1,6 @@
 # visa/ai
 
-⭐ 49 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/visa/ai) · [官网](https://developer.visa.com/capabilities/visa-intelligent-commerce) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/visa/ai) · [官网](https://developer.visa.com/capabilities/visa-intelligent-commerce) · 组织维护
 
 **连接 AI agent 与 Visa 智能商务平台的集成工具包**
 
@@ -46,12 +46,12 @@ Visa 官方维护的 AI 集成工具仓库：提供用于 Visa API 接入的可�
 ```mermaid
 xychart-beta
     title "visa/ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 47 --> 50
+    line [49, 48]
 ```
 
-2026-11-16 49 → 2026-12-15 49（+0）
+2026-11-17 49 → 2026-12-16 48（-1）
 
 
 ---

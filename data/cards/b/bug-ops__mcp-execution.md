@@ -1,6 +1,6 @@
 # bug-ops/mcp-execution
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
 
 **把 MCP 服务器生成为 TypeScript SDK，减少模型上下文占用**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具：introspect 一个 MCP 服务器，为每个工具生
 ```mermaid
 xychart-beta
     title "bug-ops/mcp-execution 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-11-16 47 → 2026-12-15 48（+1）
+2026-11-17 47 → 2026-12-16 48（+1）
 
 
 ---

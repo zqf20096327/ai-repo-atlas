@@ -1,6 +1,6 @@
 # junaidaslam2006/pakData
 
-⭐ 15 · Jupyter Notebook · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/junaidaslam2006/pakData) · 个人维护
+⭐ 15 · Jupyter Notebook · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/junaidaslam2006/pakData) · 个人维护
 
 **巴基斯坦本地开源 ML 数据集库，兼容 scikit-learn API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "junaidaslam2006/pakData 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-12", "2026-12-15"]
+    title "junaidaslam2006/pakData 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 9 --> 16
-    line [10, 11, 14, 15]
+    line [10, 11, 14, 15, 15]
 ```
 
-2026-12-03 10 → 2026-12-15 15（+5）
+2026-12-03 10 → 2026-12-16 15（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-ruby
 
-⭐ 383 · Ruby · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
+⭐ 383 · Ruby · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
 
 **Ruby 应用接入 Claude API 的官方 SDK**
 
@@ -45,12 +45,12 @@ Anthropic 官方的 Ruby 语言 SDK，让 Ruby 应用通过 Claude API 调用模
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-ruby 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-16"]
     y-axis "stars" 377 --> 384
     line [379, 378, 379, 380, 382, 383, 383]
 ```
 
-2026-11-16 379 → 2026-12-15 383（+4）
+2026-11-17 379 → 2026-12-16 383（+4）
 
 
 ---

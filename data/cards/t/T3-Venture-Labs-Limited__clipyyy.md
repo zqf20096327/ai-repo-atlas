@@ -1,6 +1,6 @@
 # T3-Venture-Labs-Limited/clipyyy
 
-⭐ 9 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/T3-Venture-Labs-Limited/clipyyy) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/T3-Venture-Labs-Limited/clipyyy) · 组织维护
 
 **自托管的 AI 视频切片工具：长视频转短视频切片**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "T3-Venture-Labs-Limited/clipyyy 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 9]
+    title "T3-Venture-Labs-Limited/clipyyy 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 9, 11]
 ```
 
-2026-11-19 3 → 2026-12-15 9（+6）
+2026-11-19 3 → 2026-12-16 11（+8）
 
 
 ---

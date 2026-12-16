@@ -1,6 +1,6 @@
 # Manevoappraise/TanStack-AI-SDK
 
-⭐ 116 · 推送 2026-12-09 · [GitHub](https://github.com/Manevoappraise/TanStack-AI-SDK) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TypeScript 开发者构建流式聊天、Agent 与多模态应用的 SDK**
 

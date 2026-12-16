@@ -1,6 +1,6 @@
 # aybrk-art/studai
 
-⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aybrk-art/studai) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aybrk-art/studai) · 个人维护
 
 **本地多 Agent 编排桌面工作台：统一调度多个编程 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aybrk-art/studai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

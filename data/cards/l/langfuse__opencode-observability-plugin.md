@@ -45,12 +45,12 @@ OpenCode 插件，将 OpenCode 会话遥测数据发送到 Langfuse，追踪用�
 ```mermaid
 xychart-beta
     title "langfuse/opencode-observability-plugin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 38（+0）
 
 
 ---

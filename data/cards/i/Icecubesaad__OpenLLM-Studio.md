@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Icecubesaad/OpenLLM-Studio 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "Icecubesaad/OpenLLM-Studio 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 62 --> 72
-    line [63, 71]
+    line [63, 71, 71]
 ```
 
-2026-11-16 63 → 2026-12-15 71（+8）
+2026-11-17 63 → 2026-12-16 71（+8）
 
 
 ---

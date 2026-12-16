@@ -1,6 +1,6 @@
 # pulla-ai/pulla
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pulla-ai/pulla) · 组织维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/pulla-ai/pulla) · 组织维护 · 中文 README
 
 **企业自托管 AI 工单系统：以文件交付与人工确认约束 agent 执行**
 
@@ -45,12 +45,12 @@ Pulla 是自托管的 pull 式 AI 工单平台：工单只声明业务意图、�
 ```mermaid
 xychart-beta
     title "pulla-ai/pulla 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

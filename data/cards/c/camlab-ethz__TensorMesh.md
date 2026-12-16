@@ -1,6 +1,6 @@
 # camlab-ethz/TensorMesh
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/camlab-ethz/TensorMesh) · [官网](https://www.tensor-mesh.com/) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/camlab-ethz/TensorMesh) · [官网](https://www.tensor-mesh.com/) · 组织维护
 
 **基于 PyTorch 的可微分有限元求解库，面向 PDE 求解**
 
@@ -46,12 +46,12 @@ TensorMesh 是原生构建在 PyTorch 上的有限元方法（FEM）库，用于
 ```mermaid
 xychart-beta
     title "camlab-ethz/TensorMesh 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-07", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 237 --> 241
-    line [239, 238, 239, 240, 240]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-07", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 237 --> 242
+    line [239, 238, 239, 240, 241]
 ```
 
-2026-11-16 239 → 2026-12-15 240（+1）
+2026-11-17 239 → 2026-12-16 241（+2）
 
 
 ---

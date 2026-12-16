@@ -1,6 +1,6 @@
 # August06exe/ai-landing-consultant
 
-⭐ 52 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/August06exe/ai-landing-consultant) · 个人维护 · 中文 README
+⭐ 43 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/August06exe/ai-landing-consultant) · 个人维护 · 中文 README
 
 **给非技术用户交付专属自托管 AI agent 的顾问方法库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "August06exe/ai-landing-consultant 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 51 --> 60
-    line [59, 52, 52]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 42 --> 60
+    line [59, 52, 43]
 ```
 
-2026-11-16 59 → 2026-12-15 52（-7）
+2026-11-17 59 → 2026-12-16 43（-16）
 
 
 ---

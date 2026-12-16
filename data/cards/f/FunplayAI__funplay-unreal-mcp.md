@@ -1,6 +1,6 @@
 # FunplayAI/funplay-unreal-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/FunplayAI/funplay-unreal-mcp) · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/FunplayAI/funplay-unreal-mcp) · 组织维护 · 中文 README
 
 **让 AI 客户端通过 MCP 直接操作 Unreal 编辑器的插件服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FunplayAI/funplay-unreal-mcp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    title "FunplayAI/funplay-unreal-mcp 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-16 11 → 2026-12-15 13（+2）
+2026-11-17 11 → 2026-12-16 14（+3）
 
 
 ---

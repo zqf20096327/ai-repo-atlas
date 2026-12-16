@@ -1,6 +1,6 @@
 # daniandtheweb/sd.cpp-webui
 
-⭐ 180 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/daniandtheweb/sd.cpp-webui) · 个人维护
+⭐ 181 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/daniandtheweb/sd.cpp-webui) · 个人维护
 
 **为本地 stable-diffusion.cpp 提供轻量 Gradio 图像/视频生成界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daniandtheweb/sd.cpp-webui 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 174 --> 181
-    line [175, 176, 177, 178, 179, 180, 180]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 174 --> 182
+    line [175, 176, 177, 178, 179, 180, 181]
 ```
 
-2026-11-16 175 → 2026-12-15 180（+5）
+2026-11-17 175 → 2026-12-16 181（+6）
 
 
 ---

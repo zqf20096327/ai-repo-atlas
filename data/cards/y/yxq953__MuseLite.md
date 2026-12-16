@@ -1,6 +1,6 @@
 # yxq953/MuseLite
 
-⭐ 93 · Python · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/yxq953/MuseLite) · 个人维护 · 中文 README
+⭐ 87 · Python · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/yxq953/MuseLite) · 个人维护 · 中文 README
 
 **Android 原生 AI 工作台：聊天、Agent 工具、沙箱与手机控制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yxq953/MuseLite 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 86 --> 94
+    line [93, 87]
 ```
 
-2026-11-16 93 → 2026-12-15 93（+0）
+2026-11-17 93 → 2026-12-16 87（-6）
 
 
 ---

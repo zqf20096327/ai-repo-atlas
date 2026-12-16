@@ -1,6 +1,6 @@
 # henricksmedia/shimmer
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
 
 **清理 AI 音乐生成伪影并完成发行母带处理的离线工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "henricksmedia/shimmer 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 21 --> 34
-    line [22, 23, 24, 25, 26, 27, 28, 29, 32, 33, 33]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 21 --> 35
+    line [22, 23, 24, 25, 26, 27, 28, 29, 32, 33, 34]
 ```
 
-2026-11-16 22 → 2026-12-15 33（+11）
+2026-11-17 22 → 2026-12-16 34（+12）
 
 
 ---

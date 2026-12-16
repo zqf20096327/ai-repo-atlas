@@ -1,6 +1,6 @@
 # ofershap/real-browser-mcp
 
-⭐ 63 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ofershap/real-browser-mcp) · 个人维护
+⭐ 63 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ofershap/real-browser-mcp) · 个人维护
 
 **让 AI 代理控制你已登录的真实 Chrome 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ofershap/real-browser-mcp 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 58 --> 64
     line [59, 60, 61, 62, 63, 63]
 ```
 
-2026-11-16 59 → 2026-12-15 63（+4）
+2026-11-17 59 → 2026-12-16 63（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # RevEngAI/plugin-ghidra
 
-⭐ 205 · Java · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RevEngAI/plugin-ghidra) · [官网](https://reveng.ai) · 组织维护
+⭐ 205 · Java · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/RevEngAI/plugin-ghidra) · [官网](https://reveng.ai) · 组织维护
 
 **逆向工程师用的 Ghidra 插件：上传二进制做 AI 分析与函数改名**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RevEngAI/plugin-ghidra 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 200 --> 206
     line [201, 202, 203, 205, 205]
 ```
 
-2026-11-16 201 → 2026-12-15 205（+4）
+2026-11-17 201 → 2026-12-16 205（+4）
 
 
 ---

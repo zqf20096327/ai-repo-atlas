@@ -1,6 +1,6 @@
 # ooolzhas/annotatekit
 
-⭐ 29 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ooolzhas/annotatekit) · [官网](https://annotatekit.com) · 个人维护
+⭐ 30 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ooolzhas/annotatekit) · [官网](https://annotatekit.com) · 个人维护
 
 **iOS 应用内的可视化标注反馈工具：把绘图与批注转成编码代理的提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ooolzhas/annotatekit 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-11-16 27 → 2026-12-15 29（+2）
+2026-11-17 27 → 2026-12-16 30（+3）
 
 
 ---

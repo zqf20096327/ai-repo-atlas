@@ -1,6 +1,6 @@
 # utopusc/livinity-io
 
-⭐ 72 · TypeScript · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/utopusc/livinity-io) · [官网](https://livinity.io/) · 组织维护
+⭐ 73 · TypeScript · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/utopusc/livinity-io) · [官网](https://livinity.io/) · 组织维护
 
 **自托管云端 AI 计算机：浏览器里的操作系统与应用商店**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "utopusc/livinity-io 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 70 --> 73
-    line [72, 71, 72, 72]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 70 --> 74
+    line [72, 71, 72, 73]
 ```
 
-2026-11-16 72 → 2026-12-15 72（+0）
+2026-11-17 72 → 2026-12-16 73（+1）
 
 
 ---

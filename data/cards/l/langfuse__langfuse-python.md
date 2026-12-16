@@ -1,6 +1,6 @@
 # langfuse/langfuse-python
 
-⭐ 530 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/langfuse/langfuse-python) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
+⭐ 530 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-python) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
 
 **为 Python 开发者提供 Langfuse 平台的 LLM 可观测 SDK**
 
@@ -44,13 +44,13 @@ Langfuse 官方 Python SDK（v5，基于 OpenTelemetry），覆盖 Langfuse 平�
 
 ```mermaid
 xychart-beta
-    title "langfuse/langfuse-python 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "langfuse/langfuse-python 星数(近 15 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 514 --> 531
-    line [516, 515, 516, 517, 519, 520, 522, 524, 525, 526, 527, 529, 528, 530]
+    line [516, 515, 516, 517, 519, 520, 522, 524, 525, 526, 527, 529, 528, 530, 530]
 ```
 
-2026-11-16 516 → 2026-12-15 530（+14）
+2026-11-17 516 → 2026-12-16 530（+14）
 
 
 ---

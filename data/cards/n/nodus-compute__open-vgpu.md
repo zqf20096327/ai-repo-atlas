@@ -46,13 +46,13 @@ Nodus Compute 开源的 GPU 虚拟化与本地 AI 编排工具，以 CLI 形式�
 
 ```mermaid
 xychart-beta
-    title "nodus-compute/open-vgpu 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
+    title "nodus-compute/open-vgpu 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 3（+0）
 
 
 ---

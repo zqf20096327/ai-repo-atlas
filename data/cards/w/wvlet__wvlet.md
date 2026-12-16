@@ -1,6 +1,6 @@
 # wvlet/wvlet
 
-⭐ 165 · Scala · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
+⭐ 165 · Scala · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
 
 **供数据工程用的流式查询语言，可编译为多种 SQL**
 
@@ -45,12 +45,12 @@ Wvlet 是一种 flow-style 查询语言：查询从表出发，按数据流顺�
 ```mermaid
 xychart-beta
     title "wvlet/wvlet 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16"]
     y-axis "stars" 160 --> 166
     line [161, 162, 163, 164, 165, 165]
 ```
 
-2026-11-16 161 → 2026-12-15 165（+4）
+2026-11-17 161 → 2026-12-16 165（+4）
 
 
 ---

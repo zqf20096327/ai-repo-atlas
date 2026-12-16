@@ -1,6 +1,6 @@
 # Future-Proof-DS/mlops-for-data-scientists
 
-⭐ 147 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
 
 **面向数据科学家的免费 5 部分 MLOps 动手课程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Future-Proof-DS/mlops-for-data-scientists 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 161
-    line [4, 118, 131, 141, 145, 147]
+    title "Future-Proof-DS/mlops-for-data-scientists 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 165
+    line [4, 118, 131, 141, 145, 147, 151]
 ```
 
-2026-12-09 4 → 2026-12-15 147（+143）
+2026-12-09 4 → 2026-12-16 151（+147）
 
 
 ---

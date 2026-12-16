@@ -46,12 +46,12 @@ International Journal of Molecular Science 所载 deepskin 算法的官方 Pytho
 ```mermaid
 xychart-beta
     title "Nico-Curti/Deepskin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 29（+0）
 
 
 ---

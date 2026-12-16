@@ -1,6 +1,6 @@
 # github/copilot-language-server-release
 
-⭐ 296 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/github/copilot-language-server-release) · [官网](https://www.npmjs.com/package/@github/copilot-language-server) · 组织维护
+⭐ 296 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/github/copilot-language-server-release) · [官网](https://www.npmjs.com/package/@github/copilot-language-server) · 组织维护
 
 **让任意编辑器经 LSP 接入 GitHub Copilot 的语言服务器**
 
@@ -45,13 +45,13 @@ GitHub 官方发布的 Copilot 语言服务器：通过 Language Server Protocol
 
 ```mermaid
 xychart-beta
-    title "github/copilot-language-server-release 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-05", "2026-12-15"]
+    title "github/copilot-language-server-release 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-05", "2026-12-15", "2026-12-16"]
     y-axis "stars" 294 --> 298
-    line [295, 296, 297, 296]
+    line [295, 296, 297, 296, 296]
 ```
 
-2026-11-16 295 → 2026-12-15 296（+1）
+2026-11-17 295 → 2026-12-16 296（+1）
 
 
 ---

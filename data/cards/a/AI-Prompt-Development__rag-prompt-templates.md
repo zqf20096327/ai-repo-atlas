@@ -1,6 +1,6 @@
 # AI-Prompt-Development/rag-prompt-templates
 
-⭐ 12 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/rag-prompt-templates) · [官网](https://AI-Prompt-Development.github.io/rag-prompt-templates) · 个人维护
+⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/rag-prompt-templates) · [官网](https://AI-Prompt-Development.github.io/rag-prompt-templates) · 个人维护
 
 **面向 RAG 系统开发者的提示词模板集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/rag-prompt-templates 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-12-04 11 → 2026-12-15 12（+1）
+2026-12-04 11 → 2026-12-16 14（+3）
 
 
 ---

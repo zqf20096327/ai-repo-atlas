@@ -1,6 +1,6 @@
 # Data-Mirai/openmirai
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Data-Mirai/openmirai) · [官网](https://datamirai.com) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Data-Mirai/openmirai) · [官网](https://datamirai.com) · 组织维护
 
 **Rust 单二进制的 AI agent 工作流执行引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Data-Mirai/openmirai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

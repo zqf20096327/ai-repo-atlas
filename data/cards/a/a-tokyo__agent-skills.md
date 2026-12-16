@@ -1,6 +1,6 @@
 # a-tokyo/agent-skills
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/a-tokyo/agent-skills) · [官网](https://skills.sh/a-tokyo/agent-skills) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/a-tokyo/agent-skills) · [官网](https://skills.sh/a-tokyo/agent-skills) · 个人维护
 
 **面向 AI 编码助手的可复用技能集合（6 个技能）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "a-tokyo/agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 20（+2）
 
 
 ---

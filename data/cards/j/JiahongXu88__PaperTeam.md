@@ -1,6 +1,6 @@
 # JiahongXu88/PaperTeam
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JiahongXu88/PaperTeam) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JiahongXu88/PaperTeam) · 个人维护 · 中文 README
 
 **面向学术写作者的文献核验与论文写作 Agent 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JiahongXu88/PaperTeam 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 84 --> 96
+    line [95, 85]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 85（-10）
 
 
 ---

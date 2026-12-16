@@ -1,6 +1,6 @@
 # sailry/sailry-harness
 
-⭐ 577 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/sailry/sailry-harness) · [官网](https://sailry.dev) · 组织维护 · 中文 README
+⭐ 577 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sailry/sailry-harness) · [官网](https://sailry.dev) · 组织维护 · 中文 README
 
 **给 Go 开发者的纯 Go AI agent 运行时与原生应用 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sailry/sailry-harness 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 575 --> 578
     line [576, 577, 577]
 ```
 
-2026-12-12 576 → 2026-12-15 577（+1）
+2026-12-12 576 → 2026-12-16 577（+1）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MindrLabs/image-editing-qwen-image-multiple-angles 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-10 4 → 2026-12-15 5（+1）
+2026-12-10 4 → 2026-12-16 5（+1）
 
 
 ---

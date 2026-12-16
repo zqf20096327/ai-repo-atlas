@@ -1,6 +1,6 @@
 # alexjiaguo/dify-mcp
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/alexjiaguo/dify-mcp) · [官网](https://github.com/alexjiaguo/dify-mcp) · 个人维护
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/alexjiaguo/dify-mcp) · [官网](https://github.com/alexjiaguo/dify-mcp) · 个人维护
 
 **面向 AI agent 的 Dify 工作流自动化 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexjiaguo/dify-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 32, 33, 34]
 ```
 
-2026-11-16 30 → 2026-12-15 33（+3）
+2026-11-17 30 → 2026-12-16 34（+4）
 
 
 ---

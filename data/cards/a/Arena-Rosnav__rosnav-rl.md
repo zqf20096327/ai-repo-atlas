@@ -1,6 +1,6 @@
 # Arena-Rosnav/rosnav-rl
 
-⭐ 110 · Python · 推送 2026-12-02 · [GitHub](https://github.com/Arena-Rosnav/rosnav-rl) · [官网](https://docs.arena-rosnav.org/en/latest/arena_training/) · 组织维护
+⭐ 110 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Arena-Rosnav/rosnav-rl) · [官网](https://docs.arena-rosnav.org/en/latest/arena_training/) · 组织维护
 
 **面向科研的 ROS2 机器人 DRL 导航模块化训练与部署框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Arena-Rosnav/rosnav-rl 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-16"]
     y-axis "stars" 107 --> 111
     line [108, 109, 110, 110]
 ```
 
-2026-11-16 108 → 2026-12-15 110（+2）
+2026-11-17 108 → 2026-12-16 110（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lachhebo/pyclustertend
 
-⭐ 51 · Python · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/lachhebo/pyclustertend) · [官网](https://pyclustertend.readthedocs.io/en/master/index.html) · 个人维护
+⭐ 51 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/lachhebo/pyclustertend) · [官网](https://pyclustertend.readthedocs.io/en/master/index.html) · 个人维护
 
 **评估数据集聚类倾向的 Python 统计库**
 
@@ -45,12 +45,12 @@ pyclustertend 是专注聚类倾向评估的 Python 包：判断对给定数据�
 ```mermaid
 xychart-beta
     title "lachhebo/pyclustertend 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-16 51 → 2026-12-15 51（+0）
+2026-11-17 51 → 2026-12-16 51（+0）
 
 
 ---

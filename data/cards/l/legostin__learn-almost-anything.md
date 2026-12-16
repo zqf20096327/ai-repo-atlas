@@ -1,6 +1,6 @@
 # legostin/learn-almost-anything
 
-⭐ 24 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/legostin/learn-almost-anything) · [官网](https://github.com/legostin/learn-almost-anything/releases) · 个人维护
+⭐ 26 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/legostin/learn-almost-anything) · [官网](https://github.com/legostin/learn-almost-anything/releases) · 个人维护
 
 **本地桌面 AI 导师：把任意主题生成为含测验作业的完整课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "legostin/learn-almost-anything 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 13 --> 26
-    line [14, 15, 18, 19, 22, 24, 25, 24, 24]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 13 --> 27
+    line [14, 15, 18, 19, 22, 24, 25, 24, 26]
 ```
 
-2026-11-16 14 → 2026-12-15 24（+10）
+2026-11-17 14 → 2026-12-16 26（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # dean9703111/ai-agent-skill-for-video-workflow
 
-⭐ 230 · Python · 推送 2026-01-28 · [GitHub](https://github.com/dean9703111/ai-agent-skill-for-video-workflow) · [官网](https://youtu.be/xe00zJEtuMo) · 个人维护 · 中文 README
+⭐ 232 · Python · 推送 2026-01-28 · [GitHub](https://github.com/dean9703111/ai-agent-skill-for-video-workflow) · [官网](https://youtu.be/xe00zJEtuMo) · 个人维护 · 中文 README
 
 **影片字幕处理 AI Agent Skills 集合：转字幕、优化、字卡、社群摘要**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dean9703111/ai-agent-skill-for-video-workflow 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 225 --> 231
-    line [226, 227, 228, 229, 230, 230]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 225 --> 233
+    line [226, 227, 228, 229, 230, 232]
 ```
 
-2026-11-16 226 → 2026-12-15 230（+4）
+2026-11-17 226 → 2026-12-16 232（+6）
 
 
 ---

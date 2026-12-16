@@ -1,6 +1,6 @@
 # the-protobuf-project/mcp
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/the-protobuf-project/mcp) · [官网](https://the-protobuf-project.org/ecosystem/mcp) · 组织维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/the-protobuf-project/mcp) · [官网](https://the-protobuf-project.org/ecosystem/mcp) · 组织维护
 
 **protoc 插件：从 .proto 生成 Go/Rust/C++ 的 MCP 服务器**
 
@@ -46,12 +46,12 @@ spec-first 的 protoc-gen-mcp 插件，读取带 MCP 注解的 .proto 文件，�
 ```mermaid
 xychart-beta
     title "the-protobuf-project/mcp 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-19", "2026-12-02", "2026-12-06", "2026-12-16"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-19 12 → 2026-12-15 14（+2）
+2026-11-19 12 → 2026-12-16 14（+2）
 
 
 ---

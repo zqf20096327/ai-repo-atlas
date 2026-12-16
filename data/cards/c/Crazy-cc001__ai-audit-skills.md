@@ -1,6 +1,6 @@
 # Crazy-cc001/ai-audit-skills
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Crazy-cc001/ai-audit-skills) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Crazy-cc001/ai-audit-skills) · 个人维护 · 中文 README
 
 **给审计财务人员的 AI Agent 技能库：对账、底稿、招采审核**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Crazy-cc001/ai-audit-skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-15 3（+0）
+2026-11-26 3 → 2026-12-16 4（+1）
 
 
 ---

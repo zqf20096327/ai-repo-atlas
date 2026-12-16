@@ -1,6 +1,6 @@
 # Berchez/SteamReveal
 
-⭐ 30 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/Berchez/SteamReveal) · [官网](https://steam-reveal.vercel.app) · 个人维护
+⭐ 31 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/Berchez/SteamReveal) · [官网](https://steam-reveal.vercel.app) · 个人维护
 
 **分析 Steam 玩家公开数据，推断其可能位置与密友圈，并给出 CS 作弊概率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Berchez/SteamReveal 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-16 29 → 2026-12-15 30（+1）
+2026-11-17 29 → 2026-12-16 31（+2）
 
 
 ---

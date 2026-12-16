@@ -1,6 +1,6 @@
 # Iamsohungrynow/compagnon-eveil
 
-⭐ 19 · HTML · 推送 2026-07-07 · [GitHub](https://github.com/Iamsohungrynow/compagnon-eveil) · [官网](https://compagnon-eveil.vercel.app/) · 个人维护
+⭐ 16 · HTML · 推送 2026-07-07 · [GitHub](https://github.com/Iamsohungrynow/compagnon-eveil) · [官网](https://compagnon-eveil.vercel.app/) · 个人维护
 
 **学习陪伴与情绪打卡的 AI 伴侣演示应用（Next.js）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Iamsohungrynow/compagnon-eveil 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 15 --> 20
+    line [18, 19, 16]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 16（-2）
 
 
 ---

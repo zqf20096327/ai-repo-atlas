@@ -1,6 +1,6 @@
 # RobotFlow-Labs/gsplat-mlx
 
-⭐ 22 · Python · 推送 2026-03-15 · [GitHub](https://github.com/RobotFlow-Labs/gsplat-mlx) · [官网](https://robotflowlabs.com/) · 组织维护
+⭐ 23 · Python · 推送 2026-03-15 · [GitHub](https://github.com/RobotFlow-Labs/gsplat-mlx) · [官网](https://robotflowlabs.com/) · 组织维护
 
 **gsplat 的 MLX 移植：在 Apple Silicon 上原生运行 3DGS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RobotFlow-Labs/gsplat-mlx 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # probelabs/visor
 
-⭐ 28 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/probelabs/visor) · [官网](https://probelabs.com/visor) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/probelabs/visor) · [官网](https://probelabs.com/visor) · 组织维护
 
 **YAML 驱动的 AI 工作流引擎：编排检查、MCP 工具与 AI 供应商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "probelabs/visor 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/ShadowFrog
 
-⭐ 37 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/ShadowFrog) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/ShadowFrog) · 组织维护
 
 **为编码 agent 构建代码库影子知识库的技能套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ShadowFrog 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-15"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-16"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-11-16 34 → 2026-12-15 37（+3）
+2026-11-17 34 → 2026-12-16 38（+4）
 
 
 ---

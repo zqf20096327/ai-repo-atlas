@@ -1,6 +1,6 @@
 # openai/transformer-debugger
 
-⭐ 4,122 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/transformer-debugger) · 组织维护
+⭐ 4,123 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/transformer-debugger) · 组织维护
 
 **OpenAI 出品的小语言模型行为调查工具（可解释性）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/transformer-debugger 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-15"]
+    title "openai/transformer-debugger 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 4121 --> 4125
-    line [4124, 4123, 4122, 4123, 4122, 4123, 4122]
+    line [4124, 4123, 4122, 4123, 4122, 4123, 4122, 4123]
 ```
 
-2026-11-16 4,124 → 2026-12-15 4,122（-2）
+2026-11-17 4,124 → 2026-12-16 4,123（-1）
 
 
 ---

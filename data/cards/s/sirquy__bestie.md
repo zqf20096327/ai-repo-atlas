@@ -1,6 +1,6 @@
 # sirquy/bestie
 
-⭐ 84 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sirquy/bestie) · [官网](https://bestieagent.com) · 个人维护 · 中文 README
+⭐ 83 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sirquy/bestie) · [官网](https://bestieagent.com) · 个人维护 · 中文 README
 
 **自托管本地优先的越南语 AI 伴侣运行时，带记忆/技能/权限门控**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 CLI/运行时，用于运行个性化的 AI 伴侣：默认
 ```mermaid
 xychart-beta
     title "sirquy/bestie 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 83 --> 104
-    line [103, 86, 85, 84, 84]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-16"]
+    y-axis "stars" 81 --> 105
+    line [103, 86, 85, 84, 83]
 ```
 
-2026-11-16 103 → 2026-12-15 84（-19）
+2026-11-17 103 → 2026-12-16 83（-20）
 
 
 ---

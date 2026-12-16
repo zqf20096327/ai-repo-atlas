@@ -1,6 +1,6 @@
 # MTG/mtg-jamendo-dataset
 
-⭐ 417 · Python · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/MTG/mtg-jamendo-dataset) · 组织维护
+⭐ 418 · Python · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/MTG/mtg-jamendo-dataset) · 组织维护
 
 **音乐自动标注开放数据集：5.5万首曲目、195个标签及基线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MTG/mtg-jamendo-dataset 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 412 --> 418
-    line [417, 413, 414, 415, 417, 417]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 412 --> 419
+    line [417, 413, 414, 415, 417, 418]
 ```
 
-2026-11-16 417 → 2026-12-15 417（+0）
+2026-11-17 417 → 2026-12-16 418（+1）
 
 
 ---

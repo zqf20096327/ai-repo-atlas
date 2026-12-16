@@ -1,6 +1,6 @@
 # bezonka1/demon-gpt
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/bezonka1/demon-gpt) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/bezonka1/demon-gpt) · 个人维护
 
 **Linux 本地优先 AI 助手平台：语音、3D 头像、命令执行与 OSINT**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bezonka1/demon-gpt 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 4（+1）
 
 
 ---

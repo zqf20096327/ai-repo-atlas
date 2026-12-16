@@ -1,6 +1,6 @@
 # armyofbear136/PHOBOS
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/armyofbear136/PHOBOS) · [官网](https://www.autarch.net) · 个人维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/armyofbear136/PHOBOS) · [官网](https://www.autarch.net) · 个人维护
 
 **本地优先的自托管创意 AI 平台：LLM/图像/音频/任务编排一体**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "armyofbear136/PHOBOS 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 18 --> 25
-    line [19, 20, 21, 23, 24]
+    title "armyofbear136/PHOBOS 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 21, 23, 24, 25]
 ```
 
-2026-11-16 19 → 2026-12-15 24（+5）
+2026-11-17 19 → 2026-12-16 25（+6）
 
 
 ---

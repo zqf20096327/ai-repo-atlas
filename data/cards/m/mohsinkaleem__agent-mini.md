@@ -1,6 +1,6 @@
 # mohsinkaleem/agent-mini
 
-⭐ 29 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsinkaleem/agent-mini) · [官网](https://mohsinkaleem.github.io/agent-mini/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsinkaleem/agent-mini) · [官网](https://mohsinkaleem.github.io/agent-mini/) · 个人维护
 
 **本地优先的轻量 CLI AI agent：shell/文件/网络/记忆工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohsinkaleem/agent-mini 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 24 --> 30
-    line [25, 26, 27, 29, 29]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 24 --> 31
+    line [25, 26, 27, 29, 30]
 ```
 
-2026-11-16 25 → 2026-12-15 29（+4）
+2026-11-17 25 → 2026-12-16 30（+5）
 
 
 ---

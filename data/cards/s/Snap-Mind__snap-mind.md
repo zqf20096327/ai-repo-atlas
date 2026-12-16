@@ -1,6 +1,6 @@
 # Snap-Mind/snap-mind
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Snap-Mind/snap-mind) · [官网](https://snap-mind.github.io/) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Snap-Mind/snap-mind) · [官网](https://snap-mind.github.io/) · 组织维护 · 中文 README
 
 **跨平台桌面 AI 助手：热键即时调用 LLM 处理选中文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Snap-Mind/snap-mind 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 46 --> 49
     line [48, 47, 47]
 ```
 
-2026-11-16 48 → 2026-12-15 47（-1）
+2026-11-17 48 → 2026-12-16 47（-1）
 
 
 ---

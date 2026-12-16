@@ -1,6 +1,6 @@
 # sirsjg/flux
 
-⭐ 110 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/sirsjg/flux) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sirsjg/flux) · 个人维护
 
 **人与 AI agent 共用的多项目看板任务管理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sirsjg/flux 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
     y-axis "stars" 108 --> 111
     line [109, 110, 110]
 ```
 
-2026-11-16 109 → 2026-12-15 110（+1）
+2026-11-17 109 → 2026-12-16 110（+1）
 
 
 ---

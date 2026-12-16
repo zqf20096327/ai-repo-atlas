@@ -1,6 +1,6 @@
 # betoxf/Usagebar
 
-⭐ 21 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/betoxf/Usagebar) · [官网](https://bullfighterstudio.com/usagebar) · 个人维护
+⭐ 22 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/betoxf/Usagebar) · [官网](https://bullfighterstudio.com/usagebar) · 个人维护
 
 **macOS 菜单栏应用：显示 Claude/Codex/Cursor 等 AI 编程工具的用量限额**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "betoxf/Usagebar 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 15 --> 22
-    line [16, 19, 21, 21]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 15 --> 23
+    line [16, 19, 21, 22]
 ```
 
-2026-11-16 16 → 2026-12-15 21（+5）
+2026-11-17 16 → 2026-12-16 22（+6）
 
 
 ---

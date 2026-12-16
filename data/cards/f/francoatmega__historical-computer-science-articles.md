@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "francoatmega/historical-computer-science-articles 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-10 21 → 2026-12-15 21（+0）
+2026-12-10 21 → 2026-12-16 21（+0）
 
 
 ---

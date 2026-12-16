@@ -1,6 +1,6 @@
 # MagentaHokageType/ollama-windows-model-library-manager
 
-⭐ 21 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/MagentaHokageType/ollama-windows-model-library-manager) · 个人维护
+⭐ 20 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/MagentaHokageType/ollama-windows-model-library-manager) · 个人维护
 
 **Windows 下的 Ollama 模型库管理与本地模型下载工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MagentaHokageType/ollama-windows-model-library-manager 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 20（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # olanokhin/micro-qwen3-esp32
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/olanokhin/micro-qwen3-esp32) · [官网](https://tensorlupa.com/flash) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/olanokhin/micro-qwen3-esp32) · [官网](https://tensorlupa.com/models/micro-qwen3) · 个人维护
 
 **在 ESP32-S3 上离线运行 1M 参数 Qwen3 风格模型的固件与训练代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "olanokhin/micro-qwen3-esp32 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-16"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-26 4 → 2026-12-15 5（+1）
+2026-11-26 4 → 2026-12-16 5（+1）
 
 
 ---

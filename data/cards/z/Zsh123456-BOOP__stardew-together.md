@@ -1,6 +1,6 @@
 # Zsh123456-BOOP/stardew-together
 
-⭐ 196 · C# · 推送 2026-09-23 · [GitHub](https://github.com/Zsh123456-BOOP/stardew-together) · 组织维护 · 中文 README
+⭐ 185 · C# · 推送 2026-09-23 · [GitHub](https://github.com/Zsh123456-BOOP/stardew-together) · 组织维护 · 中文 README
 
 **星露谷物玩 AI Agent：自主经营农场并推进任务与全成就**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zsh123456-BOOP/stardew-together 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 194 --> 197
-    line [196, 195, 196, 196]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 184 --> 197
+    line [196, 195, 196, 185]
 ```
 
-2026-11-16 196 → 2026-12-15 196（+0）
+2026-11-17 196 → 2026-12-16 185（-11）
 
 
 ---

@@ -1,6 +1,6 @@
 # curiosity-ai/umap-sharp
 
-⭐ 51 · C# · MIT · 推送 2026-01-22 · [GitHub](https://github.com/curiosity-ai/umap-sharp) · 组织维护
+⭐ 51 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/curiosity-ai/umap-sharp) · 组织维护
 
 **C# 实现的 UMAP 降维库：把高维向量投影到 2D/3D**
 
@@ -45,12 +45,12 @@ UMAP 算法的 C# 重实现（自 JavaScript 版转写，源自 Python 版），
 ```mermaid
 xychart-beta
     title "curiosity-ai/umap-sharp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-16 51 → 2026-12-15 51（+0）
+2026-11-17 51 → 2026-12-16 51（+0）
 
 
 ---

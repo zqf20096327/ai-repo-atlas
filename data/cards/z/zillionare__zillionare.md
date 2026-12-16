@@ -1,6 +1,6 @@
 # zillionare/zillionare
 
-⭐ 332 · Python · 推送 2026-12-02 · [GitHub](https://github.com/zillionare/zillionare) · [官网](http://ke.quantide.cn) · 组织维护 · 中文 README
+⭐ 333 · Python · 推送 2026-12-02 · [GitHub](https://github.com/zillionare/zillionare) · [官网](http://ke.quantide.cn) · 组织维护 · 中文 README
 
 **量化投资博客索引页：为量化研究者导航文章资源**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zillionare/zillionare 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-16"]
     y-axis "stars" 329 --> 334
-    line [330, 331, 330, 331, 333, 332, 332]
+    line [330, 331, 330, 331, 333, 332, 333]
 ```
 
-2026-11-16 330 → 2026-12-15 332（+2）
+2026-11-17 330 → 2026-12-16 333（+3）
 
 
 ---

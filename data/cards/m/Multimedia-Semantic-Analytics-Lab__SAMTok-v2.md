@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Multimedia-Semantic-Analytics-Lab/SAMTok-v2 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    title "Multimedia-Semantic-Analytics-Lab/SAMTok-v2 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 12 --> 18
-    line [13, 14, 15, 17]
+    line [13, 14, 15, 17, 17]
 ```
 
-2026-12-12 13 → 2026-12-15 17（+4）
+2026-12-12 13 → 2026-12-16 17（+4）
 
 
 ---

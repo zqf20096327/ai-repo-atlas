@@ -1,6 +1,6 @@
 # Visko-Platform/VEFX-Bench
 
-⭐ 178 · Python · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/Visko-Platform/VEFX-Bench) · [官网](https://xiangbogaobarry.github.io/VEFX-Bench/) · 组织维护
+⭐ 168 · Python · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/Visko-Platform/VEFX-Bench) · [官网](https://xiangbogaobarry.github.io/VEFX-Bench/) · 组织维护
 
 **视频编辑与视觉特效评测基准及 VLM 奖励模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Visko-Platform/VEFX-Bench 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 176 --> 179
-    line [177, 178, 178]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 167 --> 179
+    line [177, 178, 168]
 ```
 
-2026-11-16 177 → 2026-12-15 178（+1）
+2026-11-17 177 → 2026-12-16 168（-9）
 
 
 ---

@@ -1,6 +1,6 @@
 # RegiaYoung/SlideDP
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/RegiaYoung/SlideDP) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/RegiaYoung/SlideDP) · 个人维护
 
 **多 GPU 共享主机内存的 LLM 全参数微调运行时**
 
@@ -45,12 +45,12 @@ SlideDP 是面向主机驻留模型状态的 LLM 全参数微调的同步数据�
 ```mermaid
 xychart-beta
     title "RegiaYoung/SlideDP 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 19（-1）
 
 
 ---

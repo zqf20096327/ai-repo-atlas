@@ -1,6 +1,6 @@
 # sourceant/sourceant
 
-⭐ 35 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sourceant/sourceant) · [官网](https://sourceant.ai) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sourceant/sourceant) · [官网](https://sourceant.ai) · 组织维护
 
 **为 AI 编码代理提供持久记忆与代码图谱的 MCP 服务器**
 
@@ -46,12 +46,12 @@ SourceAnt 将仓库解析为文件、符号及其关系的代码图谱，并通�
 ```mermaid
 xychart-beta
     title "sourceant/sourceant 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 35（+0）
 
 
 ---

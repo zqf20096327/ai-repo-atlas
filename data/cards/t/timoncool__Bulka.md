@@ -1,6 +1,6 @@
 # timoncool/Bulka
 
-⭐ 80 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
+⭐ 80 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
 
 **带 AI 代理的浏览器端 live-coding 音乐平台**
 
@@ -47,12 +47,12 @@ Bulka 是 Strudel 的浏览器化 fork，用于在浏览器里写代码实时生
 ```mermaid
 xychart-beta
     title "timoncool/Bulka 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-14", "2026-12-16"]
     y-axis "stars" 72 --> 81
     line [73, 75, 76, 77, 78, 79, 80, 80]
 ```
 
-2026-11-16 73 → 2026-12-15 80（+7）
+2026-11-17 73 → 2026-12-16 80（+7）
 
 
 ---

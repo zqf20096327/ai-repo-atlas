@@ -1,6 +1,6 @@
 # RegiaYoung/SlideFormer
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/RegiaYoung/SlideFormer) · [官网](https://dl.acm.org/doi/10.1145/3770743.3804125) · 个人维护
+⭐ 129 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/RegiaYoung/SlideFormer) · [官网](https://dl.acm.org/doi/10.1145/3770743.3804125) · 个人维护
 
 **单 GPU 全参数微调 LLM 的异构运行时，卸载至 CPU/NVMe**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RegiaYoung/SlideFormer 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 136 --> 139
-    line [138, 137, 138, 138]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 128 --> 139
+    line [138, 137, 138, 129]
 ```
 
-2026-11-16 138 → 2026-12-15 138（+0）
+2026-11-17 138 → 2026-12-16 129（-9）
 
 
 ---

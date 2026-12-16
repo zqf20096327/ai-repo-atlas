@@ -1,6 +1,6 @@
 # alexrudall/ruby-openai
 
-⭐ 3,214 · Ruby · MIT · 推送 2026-05-01 · [GitHub](https://github.com/alexrudall/ruby-openai) · [官网](https://insertrobot.com) · 个人维护
+⭐ 3,213 · Ruby · MIT · 推送 2026-05-01 · [GitHub](https://github.com/alexrudall/ruby-openai) · [官网](https://insertrobot.com) · 个人维护
 
 **Ruby 的 OpenAI API 客户端库：聊天/Responses/嵌入等接口封装**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexrudall/ruby-openai 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 3213 --> 3220
-    line [3219, 3218, 3217, 3216, 3215, 3216, 3215, 3214]
+    title "alexrudall/ruby-openai 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3212 --> 3220
+    line [3219, 3218, 3217, 3216, 3215, 3216, 3215, 3214, 3213]
 ```
 
-2026-11-16 3,219 → 2026-12-15 3,214（-5）
+2026-11-17 3,219 → 2026-12-16 3,213（-6）
 
 
 ---

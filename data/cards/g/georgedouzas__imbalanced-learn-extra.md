@@ -1,6 +1,6 @@
 # georgedouzas/imbalanced-learn-extra
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/georgedouzas/imbalanced-learn-extra) · [官网](https://georgedouzas.github.io/imbalanced-learn-extra/) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/georgedouzas/imbalanced-learn-extra) · [官网](https://georgedouzas.github.io/imbalanced-learn-extra/) · 个人维护
 
 **为 imbalanced-learn 扩展新颖过采样算法的 Python 库**
 
@@ -45,12 +45,12 @@ imbalanced-learn-extra 是一个扩展 imbalanced-learn 的 Python 包，收录�
 ```mermaid
 xychart-beta
     title "georgedouzas/imbalanced-learn-extra 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-10 34 → 2026-12-15 34（+0）
+2026-12-10 34 → 2026-12-16 34（+0）
 
 
 ---

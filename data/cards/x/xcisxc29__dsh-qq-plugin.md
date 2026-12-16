@@ -1,6 +1,6 @@
 # xcisxc29/dsh-qq-plugin
 
-⭐ 47 · JavaScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/xcisxc29/dsh-qq-plugin) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xcisxc29/dsh-qq-plugin) · 个人维护 · 中文 README
 
 **在 QQ 中远程驱动本机 DeepSeek Harness agent 的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xcisxc29/dsh-qq-plugin 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-16"]
     y-axis "stars" 45 --> 49
     line [46, 47, 48, 47, 48, 47, 47]
 ```
 
-2026-11-16 46 → 2026-12-15 47（+1）
+2026-11-17 46 → 2026-12-16 47（+1）
 
 
 ---

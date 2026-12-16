@@ -1,6 +1,6 @@
 # eulercodes/Loom
 
-⭐ 3 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/eulercodes/Loom) · [官网](https://eulercodes.github.io/Loom/) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/eulercodes/Loom) · [官网](https://eulercodes.github.io/Loom/) · 个人维护
 
 **可视化搭建并运行 ML 管线的桌面应用，附带 LLM 检查**
 
@@ -47,12 +47,12 @@ Loom 是一个 Qt 6 桌面应用：为指定包创建 Python 虚拟环境，扫�
 ```mermaid
 xychart-beta
     title "eulercodes/Loom 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

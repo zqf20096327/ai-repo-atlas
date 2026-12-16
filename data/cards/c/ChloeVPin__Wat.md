@@ -1,6 +1,6 @@
 # ChloeVPin/Wat
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ChloeVPin/Wat) · [官网](https://ohwat.vercel.app) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ChloeVPin/Wat) · [官网](https://ohwat.vercel.app) · 个人维护
 
 **终端命令失败时输入 wat，生成手绘修复面板并一键修复**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChloeVPin/Wat 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "ChloeVPin/Wat 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 8]
 ```
 
-2026-12-14 4 → 2026-12-15 5（+1）
+2026-12-14 4 → 2026-12-16 8（+4）
 
 
 ---

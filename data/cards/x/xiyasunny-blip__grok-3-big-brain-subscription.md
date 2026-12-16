@@ -1,6 +1,6 @@
 # xiyasunny-blip/grok-3-big-brain-subscription
 
-⭐ 124 · 推送 2026-11-06 · [GitHub](https://github.com/xiyasunny-blip/grok-3-big-brain-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 121 · 推送 2026-11-06 · [GitHub](https://github.com/xiyasunny-blip/grok-3-big-brain-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推销 CoreGold 虚拟卡以订阅 Grok 3 的推广文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiyasunny-blip/grok-3-big-brain-subscription 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 46 --> 135
-    line [53, 57, 68, 88, 112, 116, 119, 124, 128, 125, 126, 124, 124]
+    line [53, 57, 68, 88, 112, 116, 119, 124, 128, 125, 126, 124, 121]
 ```
 
-2026-11-16 53 → 2026-12-15 124（+71）
+2026-11-17 53 → 2026-12-16 121（+68）
 
 
 ---

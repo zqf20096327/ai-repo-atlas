@@ -1,6 +1,6 @@
 # ManimCommunity/manim-voiceover
 
-⭐ 334 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/ManimCommunity/manim-voiceover) · [官网](https://voiceover.manim.community/en/stable) · 组织维护
+⭐ 335 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/ManimCommunity/manim-voiceover) · [官网](https://voiceover.manim.community/en/stable) · 组织维护
 
 **给 Manim 动画视频直接添加配音的插件**
 
@@ -45,12 +45,12 @@ Manim Community 维护的 Manim 插件：在 Python 中直接为 Manim 视频添
 ```mermaid
 xychart-beta
     title "ManimCommunity/manim-voiceover 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 326 --> 335
-    line [327, 328, 329, 330, 331, 332, 334, 334]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 326 --> 336
+    line [327, 328, 329, 330, 331, 332, 334, 335]
 ```
 
-2026-11-16 327 → 2026-12-15 334（+7）
+2026-11-17 327 → 2026-12-16 335（+8）
 
 
 ---

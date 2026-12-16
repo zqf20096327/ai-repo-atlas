@@ -1,6 +1,6 @@
 # nicolasramos/odooclaw
 
-⭐ 82 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
+⭐ 82 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
 
 **本地运行的 Odoo ERP AI 代理：在 Discuss 内对话操作业务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nicolasramos/odooclaw 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    title "nicolasramos/odooclaw 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 79 --> 83
-    line [80, 82]
+    line [80, 82, 82]
 ```
 
-2026-12-14 80 → 2026-12-15 82（+2）
+2026-12-14 80 → 2026-12-16 82（+2）
 
 
 ---

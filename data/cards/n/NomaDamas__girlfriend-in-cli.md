@@ -1,6 +1,6 @@
 # NomaDamas/girlfriend-in-cli
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/NomaDamas/girlfriend-in-cli) · 个人维护
+⭐ 67 · Python · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/NomaDamas/girlfriend-in-cli) · 个人维护
 
 **住在终端里的 AI 女友/男友聊天应用：角色扮演+对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NomaDamas/girlfriend-in-cli 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-16 66 → 2026-12-15 66（+0）
+2026-11-17 66 → 2026-12-16 67（+1）
 
 
 ---

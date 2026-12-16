@@ -46,12 +46,12 @@ AdaSwarm 是基于同名 IEEE 论文的 PyTorch 损失函数库：在损失层�
 ```mermaid
 xychart-beta
     title "AdaSwarm/AdaSwarm 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 18（+0）
 
 
 ---

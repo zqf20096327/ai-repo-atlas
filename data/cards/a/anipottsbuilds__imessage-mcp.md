@@ -1,6 +1,6 @@
 # anipottsbuilds/imessage-mcp
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/anipottsbuilds/imessage-mcp) · [官网](https://npmjs.com/package/imessage-mcp) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/anipottsbuilds/imessage-mcp) · [官网](https://npmjs.com/package/imessage-mcp) · 个人维护
 
 **让 Claude/Cursor 等 MCP 客户端搜索和读取 iMessage 历史的本地服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anipottsbuilds/imessage-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-05", "2026-12-16"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-11-16 33 → 2026-12-15 35（+2）
+2026-11-17 33 → 2026-12-16 35（+2）
 
 
 ---

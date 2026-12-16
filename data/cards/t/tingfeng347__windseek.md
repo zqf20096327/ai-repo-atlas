@@ -1,6 +1,6 @@
 # tingfeng347/windseek
 
-⭐ 29 · Python · 推送 2026-11-29 · [GitHub](https://github.com/tingfeng347/windseek) · 个人维护 · 中文 README
+⭐ 27 · Python · 推送 2026-11-29 · [GitHub](https://github.com/tingfeng347/windseek) · 个人维护 · 中文 README
 
 **团队与个人的多知识库 RAG 问答平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tingfeng347/windseek 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-10", "2026-12-16"]
     y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    line [27, 28, 29, 27]
 ```
 
-2026-11-29 27 → 2026-12-15 29（+2）
+2026-11-29 27 → 2026-12-16 27（+0）
 
 
 ---

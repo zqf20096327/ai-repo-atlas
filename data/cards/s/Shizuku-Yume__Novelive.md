@@ -46,12 +46,12 @@ Novelive 是基于 Electron 的桌面应用，提供两种模式：导入 TXT/EP
 ```mermaid
 xychart-beta
     title "Shizuku-Yume/Novelive 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

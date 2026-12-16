@@ -1,6 +1,6 @@
 # CamusGIT/EvoQuant
 
-⭐ 145 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/CamusGIT/EvoQuant) · 组织维护 · 中文 README
+⭐ 129 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/CamusGIT/EvoQuant) · 组织维护 · 中文 README
 
 **量化投研自主 AI 研究代理：从研报到因子实验全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CamusGIT/EvoQuant 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 143 --> 146
-    line [144, 145, 145]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 128 --> 146
+    line [144, 145, 129]
 ```
 
-2026-11-16 144 → 2026-12-15 145（+1）
+2026-11-17 144 → 2026-12-16 129（-15）
 
 
 ---

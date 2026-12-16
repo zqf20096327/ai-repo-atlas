@@ -1,6 +1,6 @@
 # TianyuDu/posterior
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/TianyuDu/posterior) · [官网](https://tianyudu.github.io/posterior/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TianyuDu/posterior) · [官网](https://tianyudu.github.io/posterior/) · 个人维护
 
 **macOS 应用：向多个 AI agent 提同一问题并生成对比报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TianyuDu/posterior 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-12 4 → 2026-12-15 4（+0）
+2026-12-12 4 → 2026-12-16 5（+1）
 
 
 ---

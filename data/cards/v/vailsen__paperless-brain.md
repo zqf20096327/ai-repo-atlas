@@ -1,6 +1,6 @@
 # vailsen/paperless-brain
 
-⭐ 33 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vailsen/paperless-brain) · [官网](https://github.com/vailsen/paperless-brain#quick-start-docker) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vailsen/paperless-brain) · [官网](https://github.com/vailsen/paperless-brain#quick-start-docker) · 个人维护
 
 **给 Paperless-ngx 档案库加上可对话的 AI 阅读层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vailsen/paperless-brain 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-13", "2026-12-16"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-16 31 → 2026-12-15 33（+2）
+2026-11-17 31 → 2026-12-16 33（+2）
 
 
 ---

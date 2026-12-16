@@ -1,6 +1,6 @@
 # jinhanbuilds/bushiershi
 
-⭐ 53 · MIT · 推送 2026-08-26 · [GitHub](https://github.com/jinhanbuilds/bushiershi) · 个人维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-08-26 · [GitHub](https://github.com/jinhanbuilds/bushiershi) · 个人维护 · 中文 README
 
 **对抗中文写作 AI 味表达习惯的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jinhanbuilds/bushiershi 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 52 --> 64
-    line [63, 53, 53]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 7 --> 68
+    line [63, 53, 12]
 ```
 
-2026-11-16 63 → 2026-12-15 53（-10）
+2026-11-17 63 → 2026-12-16 12（-51）
 
 
 ---

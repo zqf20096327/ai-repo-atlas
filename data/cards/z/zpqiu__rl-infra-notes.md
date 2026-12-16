@@ -1,6 +1,6 @@
 # zpqiu/rl-infra-notes
 
-⭐ 16 · HTML · 推送 2026-09-08 · [GitHub](https://github.com/zpqiu/rl-infra-notes) · 个人维护 · 中文 README
+⭐ 17 · HTML · 推送 2026-09-08 · [GitHub](https://github.com/zpqiu/rl-infra-notes) · 个人维护 · 中文 README
 
 **LLM 强化学习训练基础设施的源码级分析笔记集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zpqiu/rl-infra-notes 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-16 15 → 2026-12-15 16（+1）
+2026-11-17 15 → 2026-12-16 17（+2）
 
 
 ---

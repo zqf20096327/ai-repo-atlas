@@ -1,6 +1,6 @@
 # alecs5am/ralphy
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/alecs5am/ralphy) · [官网](https://alecs5am.com/ralphy) · 个人维护
+⭐ 146 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alecs5am/ralphy) · [官网](https://alecs5am.com/ralphy) · 个人维护
 
 **给编码 Agent 加短视频制作与发布能力的插件**
 
@@ -46,12 +46,12 @@ Ralphy 以插件形式接入 Claude Code、Codex 或任何读取 skills 的 Agen
 ```mermaid
 xychart-beta
     title "alecs5am/ralphy 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-30", "2026-12-16"]
     y-axis "stars" 143 --> 147
     line [144, 145, 146, 146]
 ```
 
-2026-11-16 144 → 2026-12-15 146（+2）
+2026-11-17 144 → 2026-12-16 146（+2）
 
 
 ---

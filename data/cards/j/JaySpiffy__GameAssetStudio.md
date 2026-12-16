@@ -1,6 +1,6 @@
 # JaySpiffy/GameAssetStudio
 
-⭐ 391 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
+⭐ 414 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
 
 **本地生成 2D 游戏美术资产的开源套件：精灵、动画、音频直出引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JaySpiffy/GameAssetStudio 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 426
-    line [33, 186, 258, 311, 363, 377, 391]
+    title "JaySpiffy/GameAssetStudio 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 452
+    line [33, 186, 258, 311, 363, 377, 391, 414]
 ```
 
-2026-12-07 33 → 2026-12-15 391（+358）
+2026-12-07 33 → 2026-12-16 414（+381）
 
 
 ---

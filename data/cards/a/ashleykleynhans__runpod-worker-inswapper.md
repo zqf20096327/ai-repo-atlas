@@ -1,6 +1,6 @@
 # ashleykleynhans/runpod-worker-inswapper
 
-⭐ 30 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ashleykleynhans/runpod-worker-inswapper) · 个人维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ashleykleynhans/runpod-worker-inswapper) · 个人维护
 
 **RunPod Serverless 换脸推理 worker：14 种模型可选**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/runpod-worker-inswapper 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 30（+0）
 
 
 ---

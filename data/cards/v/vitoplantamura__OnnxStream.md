@@ -1,6 +1,6 @@
 # vitoplantamura/OnnxStream
 
-⭐ 2,094 · C++ · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/vitoplantamura/OnnxStream) · [官网](https://whisper.vitoplantamura.com/) · 个人维护
+⭐ 2,093 · C++ · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/vitoplantamura/OnnxStream) · [官网](https://whisper.vitoplantamura.com/) · 个人维护
 
 **C++ 极低内存 ONNX 推理库，可在 RPI Zero 2 跑 SDXL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vitoplantamura/OnnxStream 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2089 --> 2095
-    line [2090, 2092, 2091, 2092, 2093, 2094, 2093, 2094, 2094]
+    line [2090, 2092, 2091, 2092, 2093, 2094, 2093, 2094, 2093]
 ```
 
-2026-11-16 2,090 → 2026-12-15 2,094（+4）
+2026-11-17 2,090 → 2026-12-16 2,093（+3）
 
 
 ---

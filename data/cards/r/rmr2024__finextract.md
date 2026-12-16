@@ -1,6 +1,6 @@
 # rmr2024/finextract
 
-⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rmr2024/finextract) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rmr2024/finextract) · 个人维护
 
 **基准+流水线：LLM 从 SEC 10-K 提取财务数字并测错因**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmr2024/finextract 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 24（+0）
 
 
 ---

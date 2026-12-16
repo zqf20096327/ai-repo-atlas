@@ -1,6 +1,6 @@
 # mholzen/workflowy
 
-⭐ 73 · Go · MIT · 推送 2026-08-14 · [GitHub](https://github.com/mholzen/workflowy) · [官网](https://workflowy.com) · 个人维护
+⭐ 74 · Go · MIT · 推送 2026-08-14 · [GitHub](https://github.com/mholzen/workflowy) · [官网](https://workflowy.com) · 个人维护
 
 **WorkFlowy 的 MCP 服务器与 CLI：让 AI 助手和终端操作大纲数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mholzen/workflowy 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-16 73 → 2026-12-15 73（+0）
+2026-11-17 73 → 2026-12-16 74（+1）
 
 
 ---

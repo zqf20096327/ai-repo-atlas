@@ -1,6 +1,6 @@
 # ajshajib/dolphin
 
-⭐ 28 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/ajshajib/dolphin) · [官网](https://dolphin-docs.readthedocs.io) · 个人维护
+⭐ 28 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/ajshajib/dolphin) · [官网](https://dolphin-docs.readthedocs.io) · 个人维护
 
 **给科研用户的强引力透镜自动建模流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ajshajib/dolphin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

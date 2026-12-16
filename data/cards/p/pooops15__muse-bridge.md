@@ -1,6 +1,6 @@
 # pooops15/muse-bridge
 
-⭐ 41 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pooops15/muse-bridge) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pooops15/muse-bridge) · 个人维护
 
 **把 Muse agent 变成 9Router 内可用模型供 Hermes 调用的桥接器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pooops15/muse-bridge 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 35 --> 42
-    line [37, 36, 37, 38, 40, 41, 41]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 35 --> 46
+    line [37, 36, 37, 38, 40, 41, 45]
 ```
 
-2026-11-16 37 → 2026-12-15 41（+4）
+2026-11-17 37 → 2026-12-16 45（+8）
 
 
 ---

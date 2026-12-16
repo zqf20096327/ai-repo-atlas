@@ -44,12 +44,12 @@ lucidrains 实现的 Multiscreen：一种非 softmax 注意力机制，采用 Re
 ```mermaid
 xychart-beta
     title "lucidrains/multiscreen 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 19（+0）
 
 
 ---

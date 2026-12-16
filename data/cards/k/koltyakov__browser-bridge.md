@@ -1,6 +1,6 @@
 # koltyakov/browser-bridge
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
 
 **让编码 Agent 访问真实 Chrome 标签页的本地桥接工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "koltyakov/browser-bridge 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-16 31 → 2026-12-15 32（+1）
+2026-11-17 31 → 2026-12-16 33（+2）
 
 
 ---

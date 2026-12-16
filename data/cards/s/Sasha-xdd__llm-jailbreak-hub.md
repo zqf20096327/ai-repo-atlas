@@ -1,6 +1,6 @@
 # Sasha-xdd/llm-jailbreak-hub
 
-⭐ 110 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Sasha-xdd/llm-jailbreak-hub) · 个人维护
+⭐ 113 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Sasha-xdd/llm-jailbreak-hub) · 个人维护
 
 **面向 AI 安全审查者的越狱提示词集合与对比测试工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sasha-xdd/llm-jailbreak-hub 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 109 --> 111
-    line [110, 110]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 109 --> 114
+    line [110, 113]
 ```
 
-2026-12-14 110 → 2026-12-15 110（+0）
+2026-12-14 110 → 2026-12-16 113（+3）
 
 
 ---

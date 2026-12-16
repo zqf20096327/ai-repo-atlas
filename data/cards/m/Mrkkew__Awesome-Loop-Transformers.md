@@ -1,6 +1,6 @@
 # Mrkkew/Awesome-Loop-Transformers
 
-⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers) · [官网](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 48 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers) · [官网](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) · 个人维护 · 中文 README
 
 **Loop Transformer 与潜在推理研究论文双语图谱（332 篇）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mrkkew/Awesome-Loop-Transformers 星数(近 16 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 16 --> 48
-    line [18, 19, 20, 23, 25, 26, 29, 30, 32, 35, 36, 40, 42, 44, 45, 46]
+    title "Mrkkew/Awesome-Loop-Transformers 星数(近 17 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 15 --> 51
+    line [18, 19, 20, 23, 25, 26, 29, 30, 32, 35, 36, 40, 42, 44, 45, 46, 48]
 ```
 
-2026-11-16 18 → 2026-12-15 46（+28）
+2026-11-17 18 → 2026-12-16 48（+30）
 
 
 ---

@@ -1,6 +1,6 @@
 # yannickYamo/atelier
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yannickYamo/atelier) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从你的已发表作品学习文风、代写并核查事实的写作 CLI**
 
@@ -11,7 +11,7 @@ Atelier 是一个命令行工具：从用户选定的成稿中学习写作习惯
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

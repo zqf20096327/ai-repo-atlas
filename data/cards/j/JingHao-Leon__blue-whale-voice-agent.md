@@ -1,6 +1,6 @@
 # JingHao-Leon/blue-whale-voice-agent
 
-⭐ 57 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/JingHao-Leon/blue-whale-voice-agent) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/JingHao-Leon/blue-whale-voice-agent) · 个人维护 · 中文 README
 
 **园区访客登记 AI 语音 Agent：电话/浏览器/小程序三入口，25 秒推企微访客卡**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JingHao-Leon/blue-whale-voice-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 52 --> 58
+    line [56, 57, 53]
 ```
 
-2026-11-16 56 → 2026-12-15 57（+1）
+2026-11-17 56 → 2026-12-16 53（-3）
 
 
 ---

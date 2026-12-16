@@ -1,6 +1,6 @@
 # Buffalo2024/Rulora
 
-⭐ 136 · JavaScript · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Buffalo2024/Rulora) · 个人维护 · 中文 README
+⭐ 132 · JavaScript · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Buffalo2024/Rulora) · 个人维护 · 中文 README
 
 **可嵌入 AI Agent 的控制组件：输出校验、有界循环与群体决策冻结**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Buffalo2024/Rulora 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 134 --> 137
-    line [135, 136, 136]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 131 --> 137
+    line [135, 136, 132]
 ```
 
-2026-11-16 135 → 2026-12-15 136（+1）
+2026-11-17 135 → 2026-12-16 132（-3）
 
 
 ---

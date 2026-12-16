@@ -1,6 +1,6 @@
 # arminfabritzek/WatchMyBirds
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/arminfabritzek/WatchMyBirds) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/arminfabritzek/WatchMyBirds) · 个人维护
 
 **从摄像头实时检测与分类鸟类的自托管监控应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arminfabritzek/WatchMyBirds 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-10", "2026-12-16"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-16 29 → 2026-12-15 31（+2）
+2026-11-17 29 → 2026-12-16 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # BoltAI/Inka
 
-⭐ 33 · Kotlin · MIT · 推送 2026-08-14 · [GitHub](https://github.com/BoltAI/Inka) · [官网](https://inka.page) · 个人维护
+⭐ 34 · Kotlin · MIT · 推送 2026-08-14 · [GitHub](https://github.com/BoltAI/Inka) · [官网](https://inka.page) · 个人维护
 
 **BOOX 墨水屏平板的原生 Android AI 手写对话日记本**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "BoltAI/Inka 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 33, 33]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 33, 34]
 ```
 
-2026-11-16 30 → 2026-12-15 33（+3）
+2026-11-17 30 → 2026-12-16 34（+4）
 
 
 ---

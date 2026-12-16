@@ -1,6 +1,6 @@
 # pleasedodisturb/awesome-llm-token-optimization
 
-⭐ 126 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pleasedodisturb/awesome-llm-token-optimization) · 个人维护
+⭐ 128 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pleasedodisturb/awesome-llm-token-optimization) · 个人维护
 
 **降低 LLM token 成本的策略、工具与论文清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pleasedodisturb/awesome-llm-token-optimization 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 122 --> 128
-    line [123, 124, 126, 127, 126, 126]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 122 --> 129
+    line [123, 124, 126, 127, 126, 128]
 ```
 
-2026-11-16 123 → 2026-12-15 126（+3）
+2026-11-17 123 → 2026-12-16 128（+5）
 
 
 ---

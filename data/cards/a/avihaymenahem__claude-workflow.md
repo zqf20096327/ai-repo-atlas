@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "avihaymenahem/claude-workflow 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-15 4（+0）
+2026-12-14 4 → 2026-12-16 4（+0）
 
 
 ---

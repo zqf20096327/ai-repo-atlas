@@ -1,6 +1,6 @@
 # ZC89757/story-claw
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ZC89757/story-claw) · [官网](https://zc89757.github.io/story-claw/) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ZC89757/story-claw) · [官网](https://zc89757.github.io/story-claw/) · 个人维护 · 中文 README
 
 **开源小说转短视频流水线：本地渲染短剧/MG/分镜成片**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZC89757/story-claw 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 31 --> 38
-    line [32, 34, 35, 36, 37]
+    title "ZC89757/story-claw 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 31 --> 39
+    line [32, 34, 35, 36, 37, 38]
 ```
 
-2026-11-16 32 → 2026-12-15 37（+5）
+2026-11-17 32 → 2026-12-16 38（+6）
 
 
 ---

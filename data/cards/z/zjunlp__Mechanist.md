@@ -1,6 +1,6 @@
 # zjunlp/Mechanist
 
-⭐ 83 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
 
 **科研人员的 LLM 机制可解释性自主研究 Agent**
 
@@ -47,12 +47,12 @@ Mechanist 将关于大语言模型内部机制的研究问题转化为带证据�
 ```mermaid
 xychart-beta
     title "zjunlp/Mechanist 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-03", "2026-12-16"]
     y-axis "stars" 80 --> 84
     line [81, 82, 83, 83]
 ```
 
-2026-11-16 81 → 2026-12-15 83（+2）
+2026-11-17 81 → 2026-12-16 83（+2）
 
 
 ---

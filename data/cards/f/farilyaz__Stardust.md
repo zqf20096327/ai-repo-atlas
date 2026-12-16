@@ -1,6 +1,6 @@
 # farilyaz/Stardust
 
-⭐ 15 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
 **用 Rust 编写的自研国际象棋引擎（双神经网络）**
 
@@ -45,12 +45,12 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络�
 ```mermaid
 xychart-beta
     title "farilyaz/Stardust 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-13 14 → 2026-12-15 15（+1）
+2026-12-13 14 → 2026-12-16 16（+2）
 
 
 ---

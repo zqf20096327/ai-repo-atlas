@@ -1,6 +1,6 @@
 # su-yunhe/AgentMeter
 
-⭐ 26 · Rust · 推送 2026-06-26 · [GitHub](https://github.com/su-yunhe/AgentMeter) · 个人维护 · 中文 README
+⭐ 25 · Rust · 推送 2026-06-26 · [GitHub](https://github.com/su-yunhe/AgentMeter) · 个人维护 · 中文 README
 
 **本地桌面工具：汇总 AI Coding 工具的 Token 与成本使用数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "su-yunhe/AgentMeter 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 25（-1）
 
 
 ---

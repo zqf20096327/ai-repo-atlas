@@ -1,6 +1,6 @@
 # Rishab87/tarn
 
-⭐ 11 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Rishab87/tarn) · [官网](https://www.tarndesk.com) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Rishab87/tarn) · [官网](https://www.tarndesk.com) · 个人维护
 
 **在 Mac 本地运行开源模型的隐私 AI 聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rishab87/tarn 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 4 --> 12
-    line [5, 6, 7, 10, 11, 11]
+    line [5, 6, 7, 10, 11, 10]
 ```
 
-2026-11-16 5 → 2026-12-15 11（+6）
+2026-11-17 5 → 2026-12-16 10（+5）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahkarami/Great-Deep-Learning-Tutorials 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 423 --> 425
     line [424, 424]
 ```
 
-2026-11-16 424 → 2026-12-15 424（+0）
+2026-11-17 424 → 2026-12-16 424（+0）
 
 
 ---

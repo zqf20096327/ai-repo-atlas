@@ -1,6 +1,6 @@
 # meawoppl/agent-portal
 
-⭐ 21 · Rust · 推送 2026-12-12 · [GitHub](https://github.com/meawoppl/agent-portal) · [官网](https://txcl.io) · 个人维护
+⭐ 21 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/meawoppl/agent-portal) · [官网](https://txcl.io) · 个人维护
 
 **在自有机器上运行编程 agent 并从浏览器远程操控的门户**
 
@@ -45,12 +45,12 @@ Rust 实现的 agent 会话门户：在每台机器部署常驻 launcher 守护�
 ```mermaid
 xychart-beta
     title "meawoppl/agent-portal 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 17 --> 22
     line [19, 18, 19, 20, 21, 21]
 ```
 
-2026-11-16 19 → 2026-12-15 21（+2）
+2026-11-17 19 → 2026-12-16 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # gogoymh/ontology-anything
 
-⭐ 554 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
+⭐ 662 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
 
 **把文本、文档、图像、音视频转成带出处的本体/知识图谱的 Rust 引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gogoymh/ontology-anything 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 91 --> 596
-    line [133, 407, 554]
+    title "gogoymh/ontology-anything 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 81 --> 714
+    line [133, 407, 554, 662]
 ```
 
-2026-12-13 133 → 2026-12-15 554（+421）
+2026-12-13 133 → 2026-12-16 662（+529）
 
 
 ---

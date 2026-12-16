@@ -1,6 +1,6 @@
 # pydn/ComfyUI-to-Python-Extension
 
-⭐ 2,396 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/pydn/ComfyUI-to-Python-Extension) · 个人维护
+⭐ 2,397 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/pydn/ComfyUI-to-Python-Extension) · 个人维护
 
 **将 ComfyUI 可视化工作流导出为可执行 Python 脚本的扩展**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pydn/ComfyUI-to-Python-Extension 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2392 --> 2397
-    line [2394, 2393, 2394, 2395, 2396, 2395, 2396, 2395, 2396]
+    title "pydn/ComfyUI-to-Python-Extension 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2392 --> 2398
+    line [2394, 2393, 2394, 2395, 2396, 2395, 2396, 2395, 2396, 2397]
 ```
 
-2026-11-16 2,394 → 2026-12-15 2,396（+2）
+2026-11-17 2,394 → 2026-12-16 2,397（+3）
 
 
 ---

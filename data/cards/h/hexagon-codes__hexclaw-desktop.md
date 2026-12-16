@@ -1,6 +1,6 @@
 # hexagon-codes/hexclaw-desktop
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/hexagon-codes/hexclaw-desktop) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/hexagon-codes/hexclaw-desktop) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
 
 **给普通用户与家庭的 AI Agent 桌面工作台：对话、知识库与作业辅导**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hexagon-codes/hexclaw-desktop 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 34, 34]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 34, 35]
 ```
 
-2026-11-16 31 → 2026-12-15 34（+3）
+2026-11-17 31 → 2026-12-16 35（+4）
 
 
 ---

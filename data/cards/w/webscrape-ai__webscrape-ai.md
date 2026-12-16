@@ -1,6 +1,6 @@
 # webscrape-ai/webscrape-ai
 
-⭐ 13 · Java · MIT · 推送 2026-07-07 · [GitHub](https://github.com/webscrape-ai/webscrape-ai) · [官网](https://webscrape.ai) · 组织维护
+⭐ 13 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/webscrape-ai/webscrape-ai) · [官网](https://webscrape.ai) · 组织维护
 
 **webscrape.ai 网页抓取 API 的官方客户端 SDK 集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "webscrape-ai/webscrape-ai 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-12-16"]
     y-axis "stars" 11 --> 17
     line [16, 12, 13, 13]
 ```
 
-2026-11-16 16 → 2026-12-15 13（-3）
+2026-11-17 16 → 2026-12-16 13（-3）
 
 
 ---

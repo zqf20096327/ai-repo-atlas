@@ -1,6 +1,6 @@
 # AarambhDevHub/aarambh-studio
 
-⭐ 115 · Rust · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/AarambhDevHub/aarambh-studio) · 组织维护
+⭐ 116 · Rust · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/AarambhDevHub/aarambh-studio) · 组织维护
 
 **纯 Rust 从零实现的 decoder-only LLM 全流程系统（训练到服务）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AarambhDevHub/aarambh-studio 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 111 --> 116
-    line [112, 113, 114, 113, 115, 115]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 111 --> 117
+    line [112, 113, 114, 113, 115, 116]
 ```
 
-2026-11-16 112 → 2026-12-15 115（+3）
+2026-11-17 112 → 2026-12-16 116（+4）
 
 
 ---

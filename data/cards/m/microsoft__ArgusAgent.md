@@ -1,6 +1,6 @@
 # microsoft/ArgusAgent
 
-⭐ 157 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/ArgusAgent) · [官网](https://argusbot.cn) · 组织维护 · 中文 README
+⭐ 158 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/ArgusAgent) · [官网](https://argusbot.cn) · 组织维护 · 中文 README
 
 **面向长周期研究与工程的多智能体持久运行时**
 
@@ -46,12 +46,12 @@ Argus 是一个由 Manager/Planner/Engineer/Reviewer 四角色分工的多智能
 ```mermaid
 xychart-beta
     title "microsoft/ArgusAgent 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 148 --> 158
-    line [149, 150, 151, 152, 153, 154, 155, 157, 157]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 148 --> 159
+    line [149, 150, 151, 152, 153, 154, 155, 157, 158]
 ```
 
-2026-11-16 149 → 2026-12-15 157（+8）
+2026-11-17 149 → 2026-12-16 158（+9）
 
 
 ---

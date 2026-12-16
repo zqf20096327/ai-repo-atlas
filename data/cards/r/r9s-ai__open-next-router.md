@@ -1,6 +1,6 @@
 # r9s-ai/open-next-router
 
-⭐ 28 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/r9s-ai/open-next-router) · 组织维护 · 中文 README
+⭐ 28 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/r9s-ai/open-next-router) · 组织维护 · 中文 README
 
 **面向开发者的 DSL 驱动 LLM API 网关：路由与规范化多上游**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "r9s-ai/open-next-router 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

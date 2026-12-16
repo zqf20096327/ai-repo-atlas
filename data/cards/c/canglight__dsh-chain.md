@@ -1,6 +1,6 @@
 # canglight/dsh-chain
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/canglight/dsh-chain) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/canglight/dsh-chain) · 个人维护 · 中文 README
 
 **DSH 记忆插件：记录决策理由并每轮注入提示**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "canglight/dsh-chain 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-12", "2026-12-16"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    line [22, 23, 24, 23]
 ```
 
-2026-11-16 22 → 2026-12-15 24（+2）
+2026-11-17 22 → 2026-12-16 23（+1）
 
 
 ---

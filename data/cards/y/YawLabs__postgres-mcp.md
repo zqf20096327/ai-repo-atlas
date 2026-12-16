@@ -1,6 +1,6 @@
 # YawLabs/postgres-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/YawLabs/postgres-mcp) · [官网](https://yaw.sh/mcp-servers/postgres-mcp/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/YawLabs/postgres-mcp) · [官网](https://yaw.sh/mcp-servers/postgres-mcp/) · 组织维护
 
 **面向 AI agent 的 PostgreSQL MCP 服务器：查询、检查、诊断数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YawLabs/postgres-mcp 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-16"]
     y-axis "stars" 9 --> 15
     line [10, 12, 11, 12, 13, 14, 14]
 ```
 
-2026-11-16 10 → 2026-12-15 14（+4）
+2026-11-17 10 → 2026-12-16 14（+4）
 
 
 ---

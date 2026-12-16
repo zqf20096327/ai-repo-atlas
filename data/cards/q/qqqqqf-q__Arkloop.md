@@ -1,6 +1,6 @@
 # qqqqqf-q/Arkloop
 
-⭐ 382 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/qqqqqf-q/Arkloop) · [官网](https://arkloop.io) · 个人维护 · 中文 README
+⭐ 383 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/qqqqqf-q/Arkloop) · [官网](https://arkloop.io) · 个人维护 · 中文 README
 
 **本地优先的个人 AI Agent 桌面平台，开箱即用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qqqqqf-q/Arkloop 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 374 --> 383
-    line [375, 376, 377, 379, 381, 382, 382]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 374 --> 384
+    line [375, 376, 377, 379, 381, 382, 383]
 ```
 
-2026-11-16 375 → 2026-12-15 382（+7）
+2026-11-17 375 → 2026-12-16 383（+8）
 
 
 ---

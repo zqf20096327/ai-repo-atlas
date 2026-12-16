@@ -1,6 +1,6 @@
 # zjunlp/SciAtlas
 
-⭐ 179 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zjunlp/SciAtlas) · [官网](http://sciatlas.openkg.cn/) · 组织维护 · 中文 README
+⭐ 180 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zjunlp/SciAtlas) · [官网](http://sciatlas.openkg.cn/) · 组织维护 · 中文 README
 
 **面向科研人员的文献知识图谱 CLI 客户端与研究工作流工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/SciAtlas 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 172 --> 180
-    line [173, 174, 175, 176, 177, 179, 179]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 172 --> 181
+    line [173, 174, 175, 176, 177, 179, 180]
 ```
 
-2026-11-16 173 → 2026-12-15 179（+6）
+2026-11-17 173 → 2026-12-16 180（+7）
 
 
 ---

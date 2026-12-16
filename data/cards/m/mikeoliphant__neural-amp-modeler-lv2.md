@@ -1,6 +1,6 @@
 # mikeoliphant/neural-amp-modeler-lv2
 
-⭐ 562 · C++ · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/mikeoliphant/neural-amp-modeler-lv2) · 个人维护
+⭐ 563 · C++ · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/mikeoliphant/neural-amp-modeler-lv2) · 个人维护
 
 **吉他音箱神经网络模型的 LV2 播放插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikeoliphant/neural-amp-modeler-lv2 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 552 --> 563
-    line [553, 554, 555, 557, 558, 559, 560, 561, 562]
+    title "mikeoliphant/neural-amp-modeler-lv2 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 552 --> 564
+    line [553, 554, 555, 557, 558, 559, 560, 561, 562, 563]
 ```
 
-2026-11-16 553 → 2026-12-15 562（+9）
+2026-11-17 553 → 2026-12-16 563（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # Anton2025-11-06/DRAGON-AI
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Anton2025-11-06/DRAGON-AI) · 个人维护 · 中文 README
+⭐ 204 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Anton2025-11-06/DRAGON-AI) · 个人维护 · 中文 README
 
 **开源企业 Agent 平台：网关/RAG/工作流/智能体一体的 AI 中台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Anton2025-11-06/DRAGON-AI 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 208 --> 214
-    line [209, 212, 213, 213]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 203 --> 214
+    line [209, 212, 213, 204]
 ```
 
-2026-11-21 209 → 2026-12-15 213（+4）
+2026-11-21 209 → 2026-12-16 204（-5）
 
 
 ---

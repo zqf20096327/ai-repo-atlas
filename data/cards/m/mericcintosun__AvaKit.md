@@ -1,6 +1,6 @@
 # mericcintosun/AvaKit
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mericcintosun/AvaKit) · [官网](https://avakit.dev/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mericcintosun/AvaKit) · [官网](https://avakit.dev/) · 个人维护
 
 **面向 Avalanche 的 AI 原型 dapp 脚手架与开发工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mericcintosun/AvaKit 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

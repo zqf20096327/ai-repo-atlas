@@ -1,6 +1,6 @@
 # freddy-schuetz/n8n-claw-agents
 
-⭐ 10 · 推送 2026-04-20 · [GitHub](https://github.com/freddy-schuetz/n8n-claw-agents) · [官网](https://n8n-claw.com) · 个人维护
+⭐ 11 · 推送 2026-04-20 · [GitHub](https://github.com/freddy-schuetz/n8n-claw-agents) · [官网](https://n8n-claw.com) · 个人维护
 
 **n8n-claw 自托管 agent 系统的 106 个专家角色提示词集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "freddy-schuetz/n8n-claw-agents 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

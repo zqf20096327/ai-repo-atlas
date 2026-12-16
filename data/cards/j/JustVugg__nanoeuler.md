@@ -1,6 +1,6 @@
 # JustVugg/nanoeuler
 
-⭐ 127 · Cuda · MIT · 推送 2026-06-18 · [GitHub](https://github.com/JustVugg/nanoeuler) · 个人维护
+⭐ 128 · Cuda · MIT · 推送 2026-06-18 · [GitHub](https://github.com/JustVugg/nanoeuler) · 个人维护
 
 **从零手写 C/CUDA 实现的 GPT-2 级 LLM 训练管线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JustVugg/nanoeuler 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-15"]
+    title "JustVugg/nanoeuler 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 125 --> 129
-    line [127, 126, 127, 128, 127]
+    line [127, 126, 127, 128, 127, 128]
 ```
 
-2026-11-16 127 → 2026-12-15 127（+0）
+2026-11-17 127 → 2026-12-16 128（+1）
 
 
 ---

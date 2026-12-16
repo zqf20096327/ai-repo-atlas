@@ -1,6 +1,6 @@
 # Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation
 
-⭐ 144 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation) · 个人维护
+⭐ 143 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation) · 个人维护
 
 **ComfyUI 自定义节点：DLSS 5 视频/图像超分与插帧**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-16"]
     y-axis "stars" 140 --> 145
-    line [141, 142, 143, 144, 144]
+    line [141, 142, 143, 144, 143]
 ```
 
-2026-11-16 141 → 2026-12-15 144（+3）
+2026-11-17 141 → 2026-12-16 143（+2）
 
 
 ---

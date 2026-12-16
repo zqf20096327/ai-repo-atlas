@@ -43,12 +43,12 @@ langchain-ai 维护的仓库，为 LangChain Academy 课程提供基于技能（
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-tutors 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 22（+0）
 
 
 ---

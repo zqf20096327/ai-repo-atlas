@@ -1,6 +1,6 @@
 # gladia-research-group/perseus
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
+⭐ 40 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
 
 **单 GPU 上全同态加密运行 transformer 推理的框架**
 
@@ -46,12 +46,12 @@ Perseus 在单块 GPU 上以全同态加密（CKKS）运行 transformer 及 CNN 
 ```mermaid
 xychart-beta
     title "gladia-research-group/perseus 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 24 --> 40
-    line [25, 28, 29, 33, 34, 36, 37, 38, 39, 39]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 24 --> 41
+    line [25, 28, 29, 33, 34, 36, 37, 38, 39, 40]
 ```
 
-2026-11-16 25 → 2026-12-15 39（+14）
+2026-11-17 25 → 2026-12-16 40（+15）
 
 
 ---

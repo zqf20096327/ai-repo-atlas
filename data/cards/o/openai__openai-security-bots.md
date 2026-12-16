@@ -1,6 +1,6 @@
 # openai/openai-security-bots
 
-⭐ 406 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/openai-security-bots) · 组织维护
+⭐ 405 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/openai-security-bots) · 组织维护
 
 **OpenAI 官方的 Slack 安全团队机器人集合**
 
@@ -43,12 +43,12 @@ OpenAI 维护的开源仓库，提供一组接入 OpenAI API 的 Slack 机器人
 ```mermaid
 xychart-beta
     title "openai/openai-security-bots 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-16"]
     y-axis "stars" 402 --> 407
-    line [404, 403, 404, 405, 406, 406]
+    line [404, 403, 404, 405, 406, 405]
 ```
 
-2026-11-16 404 → 2026-12-15 406（+2）
+2026-11-17 404 → 2026-12-16 405（+1）
 
 
 ---

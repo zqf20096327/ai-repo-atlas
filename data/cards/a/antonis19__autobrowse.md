@@ -1,6 +1,6 @@
 # antonis19/autobrowse
 
-⭐ 115 · Python · 推送 2026-08-29 · [GitHub](https://github.com/antonis19/autobrowse) · 个人维护
+⭐ 116 · Python · 推送 2026-08-29 · [GitHub](https://github.com/antonis19/autobrowse) · 个人维护
 
 **自主 AI agent：接收任务后自动操作浏览器完成网页操作**
 
@@ -45,12 +45,12 @@ AutoBrowse 是一个自主网页浏览 agent：用户给出自然语言任务（
 ```mermaid
 xychart-beta
     title "antonis19/autobrowse 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 113 --> 116
-    line [114, 115, 115]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 113 --> 117
+    line [114, 115, 116]
 ```
 
-2026-11-16 114 → 2026-12-15 115（+1）
+2026-11-17 114 → 2026-12-16 116（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PuxHocDL/m-gpux
 
-⭐ 20 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PuxHocDL/m-gpux) · [官网](https://puxhocdl.github.io/m-gpux/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PuxHocDL/m-gpux) · [官网](https://puxhocdl.github.io/m-gpux/) · 个人维护
 
 **Modal GPU 云的 CLI 工作台：开发盒/Jupyter/托管/LLM 服务/计费管理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PuxHocDL/m-gpux 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
+    title "PuxHocDL/m-gpux 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-15", "2026-12-16"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20]
+    line [18, 19, 20, 20]
 ```
 
-2026-11-16 18 → 2026-12-15 20（+2）
+2026-11-17 18 → 2026-12-16 20（+2）
 
 
 ---

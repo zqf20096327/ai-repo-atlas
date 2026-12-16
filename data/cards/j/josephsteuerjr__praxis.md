@@ -1,6 +1,6 @@
 # josephsteuerjr/praxis
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护
 
 **面向独立 agent 的桌面宿主：持久记忆、工具、Telegram 与可选本地语音**
 
@@ -45,12 +45,12 @@ Hélène 是一个桌面应用，为独立运行的 agent 提供住所：每个 
 ```mermaid
 xychart-beta
     title "josephsteuerjr/praxis 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-16"]
     y-axis "stars" 16 --> 22
     line [17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-16 17 → 2026-12-15 21（+4）
+2026-11-17 17 → 2026-12-16 21（+4）
 
 
 ---

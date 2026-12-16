@@ -1,6 +1,6 @@
 # OpenCSGs/coagent
 
-⭐ 34 · Python · AGPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/OpenCSGs/coagent) · 组织维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/OpenCSGs/coagent) · 组织维护
 
 **构建单体或分布式 agentic 系统的开源框架**
 
@@ -45,12 +45,12 @@ OpenCSGs 维护的 agent 框架，覆盖从简单 LLM 调用到组合式工作�
 ```mermaid
 xychart-beta
     title "OpenCSGs/coagent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    line [33, 34, 33]
 ```
 
-2026-11-16 33 → 2026-12-15 34（+1）
+2026-11-17 33 → 2026-12-16 33（+0）
 
 
 ---

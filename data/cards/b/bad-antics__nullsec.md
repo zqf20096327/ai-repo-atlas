@@ -1,6 +1,6 @@
 # bad-antics/nullsec
 
-⭐ 80 · Shell · 推送 2026-04-16 · [GitHub](https://github.com/bad-antics/nullsec) · [官网](https://nullsec.us) · 组织维护
+⭐ 81 · Shell · 推送 2026-04-16 · [GitHub](https://github.com/bad-antics/nullsec) · [官网](https://nullsec.us) · 组织维护
 
 **含 AI 助手的渗透测试/红队框架（ParrotSec 定制发行版）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bad-antics/nullsec 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 75 --> 81
-    line [79, 78, 77, 76, 77, 79, 80]
+    title "bad-antics/nullsec 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 75 --> 82
+    line [79, 78, 77, 76, 77, 79, 80, 81]
 ```
 
-2026-11-16 79 → 2026-12-15 80（+1）
+2026-11-17 79 → 2026-12-16 81（+2）
 
 
 ---

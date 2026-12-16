@@ -1,6 +1,6 @@
 # microsoft/finnts
 
-⭐ 283 · R · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/finnts) · [官网](https://microsoft.github.io/finnts) · 组织维护
+⭐ 284 · R · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/finnts) · [官网](https://microsoft.github.io/finnts) · 组织维护
 
 **微软开源的 R 自动化金融时间序列预测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/finnts 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 281 --> 284
-    line [283, 282, 283, 283]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 281 --> 285
+    line [283, 282, 283, 284]
 ```
 
-2026-11-16 283 → 2026-12-15 283（+0）
+2026-11-17 283 → 2026-12-16 284（+1）
 
 
 ---

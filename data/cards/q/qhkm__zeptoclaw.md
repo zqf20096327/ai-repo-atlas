@@ -1,6 +1,6 @@
 # qhkm/zeptoclaw
 
-⭐ 657 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/qhkm/zeptoclaw) · [官网](https://zeptoclaw.com/) · 组织维护
+⭐ 657 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qhkm/zeptoclaw) · [官网](https://zeptoclaw.com/) · 组织维护
 
 **单个 Rust 二进制的本地优先个人 AI 助手基础设施**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qhkm/zeptoclaw 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-15"]
+    title "qhkm/zeptoclaw 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-15", "2026-12-16"]
     y-axis "stars" 652 --> 658
-    line [653, 654, 655, 656, 657]
+    line [653, 654, 655, 656, 657, 657]
 ```
 
-2026-11-16 653 → 2026-12-15 657（+4）
+2026-11-17 653 → 2026-12-16 657（+4）
 
 
 ---

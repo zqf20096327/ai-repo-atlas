@@ -1,6 +1,6 @@
 # aetna000/atmem
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 个人维护
 
 **面向 AI agent 的本地优先可审计记忆控制平面**
 
@@ -45,12 +45,12 @@ AtMem 是给 agent 运行时（OpenClaw、Pydantic AI、LangChain/LangGraph）�
 ```mermaid
 xychart-beta
     title "aetna000/atmem 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-16 14 → 2026-12-15 16（+2）
+2026-11-17 14 → 2026-12-16 17（+3）
 
 
 ---

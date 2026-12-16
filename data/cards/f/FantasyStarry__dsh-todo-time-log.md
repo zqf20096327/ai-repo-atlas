@@ -1,6 +1,6 @@
 # FantasyStarry/dsh-todo-time-log
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/FantasyStarry/dsh-todo-time-log) · [官网](https://www.npmjs.com/package/dsh-todo-time-log) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/FantasyStarry/dsh-todo-time-log) · [官网](https://www.npmjs.com/package/dsh-todo-time-log) · 个人维护 · 中文 README
 
 **DeepSeek Harness 待办插件：自动记录每条待办耗时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FantasyStarry/dsh-todo-time-log 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-15 3（+0）
+2026-11-17 3 → 2026-12-16 3（+0）
 
 
 ---

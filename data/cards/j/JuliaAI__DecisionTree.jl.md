@@ -1,6 +1,6 @@
 # JuliaAI/DecisionTree.jl
 
-⭐ 365 · Julia · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JuliaAI/DecisionTree.jl) · 组织维护
+⭐ 365 · Julia · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/JuliaAI/DecisionTree.jl) · 组织维护
 
 **Julia 决策树（CART）与随机森林算法实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JuliaAI/DecisionTree.jl 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-11-02", "2026-11-06", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-10-18", "2026-11-02", "2026-11-06", "2026-12-12", "2026-12-16"]
     y-axis "stars" 363 --> 366
     line [364, 365, 364, 365, 365]
 ```
 
-2026-10-18 364 → 2026-12-15 365（+1）
+2026-10-18 364 → 2026-12-16 365（+1）
 
 
 ---

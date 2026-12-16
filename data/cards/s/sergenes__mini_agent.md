@@ -1,6 +1,6 @@
 # sergenes/mini_agent
 
-⭐ 38 · Python · 推送 2026-08-31 · [GitHub](https://github.com/sergenes/mini_agent) · 个人维护
+⭐ 39 · Python · 推送 2026-08-31 · [GitHub](https://github.com/sergenes/mini_agent) · 个人维护
 
 **从零实现的极简 AI agent：纯 Python 循环加工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sergenes/mini_agent 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 35 --> 40
+    line [36, 37, 38, 39]
 ```
 
-2026-11-16 36 → 2026-12-15 38（+2）
+2026-11-17 36 → 2026-12-16 39（+3）
 
 
 ---

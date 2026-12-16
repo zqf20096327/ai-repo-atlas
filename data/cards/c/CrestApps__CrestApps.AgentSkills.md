@@ -1,6 +1,6 @@
 # CrestApps/CrestApps.AgentSkills
 
-⭐ 15 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CrestApps/CrestApps.AgentSkills) · [官网](https://crestapps.com/) · 个人维护
+⭐ 16 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CrestApps/CrestApps.AgentSkills) · [官网](https://crestapps.com/) · 个人维护
 
 **.NET 与 Orchard Core 的共享 AI agent 技能与 MCP 工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CrestApps/CrestApps.AgentSkills 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 16（+3）
 
 
 ---

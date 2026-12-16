@@ -1,6 +1,6 @@
 # ZeroDot1/LLMWikiNG
 
-⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
+⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
 
 **自托管知识库平台：以 Markdown 存储、由 AI 维护的团队 wiki**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZeroDot1/LLMWikiNG 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-16 44 → 2026-12-15 44（+0）
+2026-11-17 44 → 2026-12-16 44（+0）
 
 
 ---

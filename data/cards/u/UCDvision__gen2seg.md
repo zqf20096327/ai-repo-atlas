@@ -46,12 +46,12 @@ UC Davis 团队在 ICLR 2026 发表的 gen2seg 论文官方代码：将 Stable D
 ```mermaid
 xychart-beta
     title "UCDvision/gen2seg 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-16 80 → 2026-12-15 80（+0）
+2026-11-17 80 → 2026-12-16 80（+0）
 
 
 ---

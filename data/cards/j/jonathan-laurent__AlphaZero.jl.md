@@ -1,6 +1,6 @@
 # jonathan-laurent/AlphaZero.jl
 
-⭐ 1,340 · Julia · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jonathan-laurent/AlphaZero.jl) · [官网](https://jonathan-laurent.github.io/AlphaZero.jl/stable/) · 个人维护
+⭐ 1,341 · Julia · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jonathan-laurent/AlphaZero.jl) · [官网](https://jonathan-laurent.github.io/AlphaZero.jl/stable/) · 个人维护
 
 **Julia 编写的通用 AlphaZero 算法实现，供研究与教学训练游戏智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonathan-laurent/AlphaZero.jl 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 1337 --> 1341
-    line [1339, 1340, 1338, 1339, 1340, 1340]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-16"]
+    y-axis "stars" 1337 --> 1342
+    line [1339, 1340, 1338, 1339, 1340, 1341]
 ```
 
-2026-11-16 1,339 → 2026-12-15 1,340（+1）
+2026-11-17 1,339 → 2026-12-16 1,341（+2）
 
 
 ---

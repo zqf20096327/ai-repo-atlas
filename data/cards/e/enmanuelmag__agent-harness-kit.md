@@ -1,6 +1,6 @@
 # enmanuelmag/agent-harness-kit
 
-⭐ 186 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/enmanuelmag/agent-harness-kit) · [官网](https://stack.cardor.dev/ahk) · 个人维护
+⭐ 187 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/enmanuelmag/agent-harness-kit) · [官网](https://stack.cardor.dev/ahk) · 个人维护
 
 **为 AI 编码工具提供多 agent 结构化工作流的脚手架套件**
 
@@ -45,12 +45,12 @@ Agent Harness Kit（AHK）以 npm 包形式发布全局 `ahk` 命令，为 AI �
 ```mermaid
 xychart-beta
     title "enmanuelmag/agent-harness-kit 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-04", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 182 --> 187
-    line [184, 183, 184, 186, 186]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-04", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 182 --> 188
+    line [184, 183, 184, 186, 187]
 ```
 
-2026-11-16 184 → 2026-12-15 186（+2）
+2026-11-17 184 → 2026-12-16 187（+3）
 
 
 ---

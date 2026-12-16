@@ -46,12 +46,12 @@ Abluva 维护的 mcp-remote 分支：以 stdio 代理形式让仅支持本地 st
 ```mermaid
 xychart-beta
     title "abluva/mcp-remote 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-16 54 → 2026-12-15 54（+0）
+2026-11-17 54 → 2026-12-16 54（+0）
 
 
 ---

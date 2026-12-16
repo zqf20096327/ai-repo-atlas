@@ -1,6 +1,6 @@
 # kstawiski/OmicSelector
 
-⭐ 36 · R · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/kstawiski/OmicSelector) · [官网](https://kstawiski.github.io/OmicSelector/) · 组织维护
+⭐ 36 · R · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/kstawiski/OmicSelector) · [官网](https://kstawiski.github.io/OmicSelector/) · 组织维护
 
 **面向生物标志物研究者的特征选择与单样本分类 R 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kstawiski/OmicSelector 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-16 36 → 2026-12-15 36（+0）
+2026-11-17 36 → 2026-12-16 36（+0）
 
 
 ---

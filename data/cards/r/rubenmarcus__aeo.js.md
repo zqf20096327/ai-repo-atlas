@@ -1,6 +1,6 @@
 # rubenmarcus/aeo.js
 
-⭐ 151 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/rubenmarcus/aeo.js) · [官网](https://aeojs.org) · 个人维护
+⭐ 152 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/rubenmarcus/aeo.js) · [官网](https://aeojs.org) · 个人维护
 
 **面向 AI 搜索引擎的站点优化工具：生成 llms.txt 等发现性文件**
 
@@ -46,12 +46,12 @@ npm 包 aeo.js，为网站生成供 AI 爬虫与回答引擎读取的 robots.txt
 ```mermaid
 xychart-beta
     title "rubenmarcus/aeo.js 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-30", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 146 --> 152
-    line [147, 148, 149, 150, 151, 151]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-30", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 146 --> 153
+    line [147, 148, 149, 150, 151, 152]
 ```
 
-2026-11-16 147 → 2026-12-15 151（+4）
+2026-11-17 147 → 2026-12-16 152（+5）
 
 
 ---

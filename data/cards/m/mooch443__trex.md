@@ -1,6 +1,6 @@
 # mooch443/trex
 
-⭐ 132 · C++ · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/mooch443/trex) · [官网](https://trex.run) · 个人维护
+⭐ 132 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/mooch443/trex) · [官网](https://trex.run) · 个人维护
 
 **多动物追踪软件：计算机视觉追踪、无标记识别与姿态估计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mooch443/trex 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-02", "2026-12-16"]
     y-axis "stars" 129 --> 133
     line [130, 131, 132, 132]
 ```
 
-2026-11-16 130 → 2026-12-15 132（+2）
+2026-11-17 130 → 2026-12-16 132（+2）
 
 
 ---

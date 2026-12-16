@@ -1,6 +1,6 @@
 # captain-marketing/anti-slop-fr
 
-⭐ 17 · MIT · 推送 2026-05-25 · [GitHub](https://github.com/captain-marketing/anti-slop-fr) · [官网](https://captainmarketing.io) · 个人维护
+⭐ 18 · MIT · 推送 2026-05-25 · [GitHub](https://github.com/captain-marketing/anti-slop-fr) · [官网](https://captainmarketing.io) · 个人维护
 
 **法语写作用 Claude skill：让 AI 文本读起来更像人写的**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "captain-marketing/anti-slop-fr 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-05", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 16, 17, 17]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-05", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 16, 17, 18]
 ```
 
-2026-11-16 16 → 2026-12-15 17（+1）
+2026-11-17 16 → 2026-12-16 18（+2）
 
 
 ---

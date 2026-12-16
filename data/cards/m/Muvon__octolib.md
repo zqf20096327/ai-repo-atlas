@@ -1,6 +1,6 @@
 # Muvon/octolib
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Muvon/octolib) · [官网](https://octomind.run/product/octolib) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Muvon/octolib) · [官网](https://octomind.run/product/octolib) · 个人维护
 
 **统一接口接入 30+ AI 提供商的 Rust 库，内置成本追踪**
 
@@ -47,12 +47,12 @@ Octolib 是一个 Rust 库，通过 `provider:model` 字符串（如 `openai:gpt
 ```mermaid
 xychart-beta
     title "Muvon/octolib 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-09", "2026-12-16"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-16 10 → 2026-12-15 12（+2）
+2026-11-17 10 → 2026-12-16 12（+2）
 
 
 ---

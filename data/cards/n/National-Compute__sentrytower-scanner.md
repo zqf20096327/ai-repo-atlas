@@ -1,6 +1,6 @@
 # National-Compute/sentrytower-scanner
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/National-Compute/sentrytower-scanner) · [官网](https://sentrytower.com) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/National-Compute/sentrytower-scanner) · [官网](https://sentrytower.com) · 组织维护
 
 **AI agent 集群扫描代码仓库并报告漏洞的 CLI**
 
@@ -47,12 +47,12 @@ SentryTower 是漏洞管理平台 SentryTower 的开源命令行扫描器部分�
 ```mermaid
 xychart-beta
     title "National-Compute/sentrytower-scanner 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-15 10（+0）
+2026-12-03 10 → 2026-12-16 11（+1）
 
 
 ---

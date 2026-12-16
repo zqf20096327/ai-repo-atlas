@@ -1,6 +1,6 @@
 # darkskygit/Vesperforge
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/darkskygit/Vesperforge) · [官网](https://vesperforge.dev) · 个人维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/darkskygit/Vesperforge) · [官网](https://vesperforge.dev) · 个人维护
 
 **Apple 芯片原生长上下文 LLM 与图像生成推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "darkskygit/Vesperforge 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-10 4 → 2026-12-15 5（+1）
+2026-12-10 4 → 2026-12-16 5（+1）
 
 
 ---

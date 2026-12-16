@@ -1,6 +1,6 @@
 # limpiddorg/sloporsane
 
-⭐ 8 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/limpiddorg/sloporsane) · [官网](https://www.limpidd.com/) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/limpiddorg/sloporsane) · [官网](https://www.limpidd.com/) · 个人维护
 
 **AI 编码 harness（TUI/CLI）：让人审查并掌控 AI 生成代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "limpiddorg/sloporsane 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-11-16 8 → 2026-12-15 8（+0）
+2026-11-17 8 → 2026-12-16 8（+0）
 
 
 ---

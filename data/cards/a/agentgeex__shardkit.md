@@ -1,6 +1,6 @@
 # agentgeex/shardkit
 
-⭐ 31 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/agentgeex/shardkit) · [官网](https://agentgeex.github.io/shardkit/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/agentgeex/shardkit) · [官网](https://agentgeex.github.io/shardkit/) · 个人维护 · 中文 README
 
 **可复制进项目的 React 后台管理页面与组件库（27 页面+42 组件）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentgeex/shardkit 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-15"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-29", "2026-12-16"]
+    y-axis "stars" 29 --> 32
+    line [31, 30]
 ```
 
-2026-11-29 31 → 2026-12-15 31（+0）
+2026-11-29 31 → 2026-12-16 30（-1）
 
 
 ---

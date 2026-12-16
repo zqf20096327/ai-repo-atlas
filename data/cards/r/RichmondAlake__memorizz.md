@@ -1,6 +1,6 @@
 # RichmondAlake/memorizz
 
-⭐ 803 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/RichmondAlake/memorizz) · [官网](https://github.com/RichmondAlake/memorizz) · 个人维护
+⭐ 803 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/RichmondAlake/memorizz) · [官网](https://github.com/RichmondAlake/memorizz) · 个人维护
 
 **为 AI agent 提供持久记忆层的 Python 框架**
 
@@ -46,13 +46,13 @@ Memorizz 是一个 Python 框架，为持久化 agent 提供记忆管理：支�
 
 ```mermaid
 xychart-beta
-    title "RichmondAlake/memorizz 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15"]
+    title "RichmondAlake/memorizz 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 790 --> 805
-    line [791, 792, 791, 794, 795, 798, 801, 803, 804, 803]
+    line [791, 792, 791, 794, 795, 798, 801, 803, 804, 803, 803]
 ```
 
-2026-11-16 791 → 2026-12-15 803（+12）
+2026-11-17 791 → 2026-12-16 803（+12）
 
 
 ---

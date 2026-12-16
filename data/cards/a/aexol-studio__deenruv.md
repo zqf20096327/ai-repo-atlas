@@ -1,6 +1,6 @@
 # aexol-studio/deenruv
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/aexol-studio/deenruv) · [官网](https://deenruv.com) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/aexol-studio/deenruv) · [官网](https://deenruv.com) · 组织维护
 
 **开源 headless 电商框架：GraphQL API+React 管理后台+插件体系**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aexol-studio/deenruv 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-13", "2026-12-16"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

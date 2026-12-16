@@ -1,6 +1,6 @@
 # Lzh-xbccz/hermes-finance
 
-⭐ 32 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Lzh-xbccz/hermes-finance) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Lzh-xbccz/hermes-finance) · 个人维护 · 中文 README
 
 **面向 AI Agent 的多市场金融分析框架（MCP+Skills）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lzh-xbccz/hermes-finance 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-16 29 → 2026-12-15 32（+3）
+2026-11-17 29 → 2026-12-16 33（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # cohere-ai/cohere-megakernel
 
-⭐ 115 · C++ · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/cohere-ai/cohere-megakernel) · 组织维护
+⭐ 116 · C++ · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/cohere-ai/cohere-megakernel) · 组织维护
 
 **面向 H100 的 decode megakernel 推理服务引擎，服务 North Mini Code**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-megakernel 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 108 --> 116
-    line [109, 110, 111, 112, 113, 114, 115, 115]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 108 --> 117
+    line [109, 110, 111, 112, 113, 114, 115, 116]
 ```
 
-2026-11-16 109 → 2026-12-15 115（+6）
+2026-11-17 109 → 2026-12-16 116（+7）
 
 
 ---

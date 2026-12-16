@@ -1,6 +1,6 @@
 # Slightlyhug/OmniK
 
-⭐ 5 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Slightlyhug/OmniK) · [官网](https://doi.org/10.5281/zenodo.24533479) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Slightlyhug/OmniK) · [官网](https://doi.org/10.5281/zenodo.24533479) · 个人维护
 
 **预测赖氨酸位点八类翻译后修饰的多模态模型与基准**
 
@@ -45,12 +45,12 @@ OmniK 在赖氨酸位点同时预测八种 PTM 标签，融合 ESM-2 序列嵌�
 ```mermaid
 xychart-beta
     title "Slightlyhug/OmniK 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-15 5（+2）
+2026-12-03 3 → 2026-12-16 6（+3）
 
 
 ---

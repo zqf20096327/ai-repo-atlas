@@ -1,6 +1,6 @@
 # justinjjlee/NHL-Analytics
 
-⭐ 33 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/justinjjlee/NHL-Analytics) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/justinjjlee/NHL-Analytics) · 个人维护
 
 **NHL 冰球数据的端到端分析平台与公开数据湖仓**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "justinjjlee/NHL-Analytics 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-12-10", "2026-12-16"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-16 30 → 2026-12-15 33（+3）
+2026-11-17 30 → 2026-12-16 33（+3）
 
 
 ---

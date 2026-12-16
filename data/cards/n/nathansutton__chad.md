@@ -1,6 +1,6 @@
 # nathansutton/chad
 
-⭐ 144 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nathansutton/chad) · 个人维护
+⭐ 144 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nathansutton/chad) · 个人维护
 
 **在 Apple Silicon Mac 上本地运行的编程 Agent（MLX + 27B 模型）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nathansutton/chad 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-04", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-04", "2026-12-07", "2026-12-16"]
     y-axis "stars" 142 --> 146
     line [143, 144, 145, 144, 144]
 ```
 
-2026-11-16 143 → 2026-12-15 144（+1）
+2026-11-17 143 → 2026-12-16 144（+1）
 
 
 ---

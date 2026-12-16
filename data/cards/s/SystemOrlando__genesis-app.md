@@ -1,6 +1,6 @@
 # SystemOrlando/genesis-app
 
-⭐ 3 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/SystemOrlando/genesis-app) · [官网](https://systemorlando.github.io/genesis-app/) · 组织维护
+⭐ 3 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/SystemOrlando/genesis-app) · [官网](https://systemorlando.github.io/genesis-app/) · 组织维护
 
 **给个人用户的桌面执行 Agent：替你操作电脑与服务并保留跨引擎记忆**
 
@@ -46,12 +46,12 @@ Rust 开发的桌面 Agent 应用（Windows/Linux，Beta）：用户以自然语
 ```mermaid
 xychart-beta
     title "SystemOrlando/genesis-app 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 3（+0）
 
 
 ---

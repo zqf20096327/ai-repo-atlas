@@ -1,6 +1,6 @@
 # ThePlasmak/faster-whisper
 
-⭐ 10 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/ThePlasmak/faster-whisper) · [官网](https://clawhub.ai/ThePlasmak/faster-whisper) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/ThePlasmak/faster-whisper) · [官网](https://clawhub.ai/ThePlasmak/faster-whisper) · 个人维护
 
 **OpenClaw agent 技能：用 faster-whisper 转录音频并做说话人分离**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThePlasmak/faster-whisper 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-16"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10, 10]
+    line [10, 11, 10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

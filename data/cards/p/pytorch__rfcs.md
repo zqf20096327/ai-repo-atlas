@@ -1,6 +1,6 @@
 # pytorch/rfcs
 
-⭐ 156 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/pytorch/rfcs) · 组织维护
+⭐ 157 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/pytorch/rfcs) · 组织维护
 
 **PyTorch 官方 RFC 流程文档仓库：功能设计提案的提交与评审规范**
 
@@ -45,12 +45,12 @@ PyTorch 官方维护的 Requests for Comments 仓库，存放向 PyTorch 提议�
 ```mermaid
 xychart-beta
     title "pytorch/rfcs 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 155 --> 158
-    line [156, 157, 156, 156]
+    line [156, 157, 156, 157]
 ```
 
-2026-11-16 156 → 2026-12-15 156（+0）
+2026-11-17 156 → 2026-12-16 157（+1）
 
 
 ---

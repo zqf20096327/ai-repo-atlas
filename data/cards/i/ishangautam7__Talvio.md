@@ -1,6 +1,6 @@
 # ishangautam7/Talvio
 
-⭐ 65 · Rust · MIT · 推送 2026-10-27 · [GitHub](https://github.com/ishangautam7/Talvio) · [官网](https://talvio.sentramind.dev) · 个人维护 · 中文 README
+⭐ 66 · Rust · MIT · 推送 2026-10-27 · [GitHub](https://github.com/ishangautam7/Talvio) · [官网](https://talvio.sentramind.dev) · 个人维护 · 中文 README
 
 **本地优先的桌面语音助手：任意应用听写、语音执行命令与会议记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ishangautam7/Talvio 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 59 --> 66
-    line [60, 62, 65, 65]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 59 --> 67
+    line [60, 62, 65, 66]
 ```
 
-2026-11-16 60 → 2026-12-15 65（+5）
+2026-11-17 60 → 2026-12-16 66（+6）
 
 
 ---

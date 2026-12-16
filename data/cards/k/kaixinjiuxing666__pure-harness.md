@@ -1,6 +1,6 @@
 # kaixinjiuxing666/pure-harness
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-08-08 · [GitHub](https://github.com/kaixinjiuxing666/pure-harness) · 个人维护 · 中文 README
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-08-08 · [GitHub](https://github.com/kaixinjiuxing666/pure-harness) · 个人维护 · 中文 README
 
 **教学库：28 个 Notebook 从零实现 LLM Agent 执行 Harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kaixinjiuxing666/pure-harness 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-15"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-28", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-28 19 → 2026-12-15 19（+0）
+2026-11-28 19 → 2026-12-16 18（-1）
 
 
 ---

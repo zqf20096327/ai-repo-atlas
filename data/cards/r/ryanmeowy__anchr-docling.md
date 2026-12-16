@@ -1,6 +1,6 @@
 # ryanmeowy/anchr-docling
 
-⭐ 25 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ryanmeowy/anchr-docling) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ryanmeowy/anchr-docling) · 个人维护 · 中文 README
 
 **面向 Anchr App 的异步 Docling 文档解析 sidecar 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ryanmeowy/anchr-docling 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 22 --> 26
+    line [25, 23]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 23（-2）
 
 
 ---

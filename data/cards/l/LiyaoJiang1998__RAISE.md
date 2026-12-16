@@ -1,6 +1,6 @@
 # LiyaoJiang1998/RAISE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-06-03 · [GitHub](https://github.com/LiyaoJiang1998/RAISE) · [官网](https://arxiv.org/abs/2603.00483) · 个人维护
 
 **免训练的需求自适应文生图对齐框架，供研究复现**
 
@@ -45,12 +45,12 @@ CVPR 2026 论文 RAISE 的官方实现：将文生图生成建模为需求驱动
 ```mermaid
 xychart-beta
     title "LiyaoJiang1998/RAISE 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-01"]
+    x-axis ["2026-11-23", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-01 10（+0）
+2026-11-23 10 → 2026-12-16 10（+0）
 
 
 ---

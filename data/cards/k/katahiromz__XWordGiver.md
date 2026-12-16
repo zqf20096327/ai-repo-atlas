@@ -1,6 +1,6 @@
 # katahiromz/XWordGiver
 
-⭐ 17 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/katahiromz/XWordGiver) · [官网](https://katahiromz.web.fc2.com/xword/en/) · 个人维护
+⭐ 17 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/katahiromz/XWordGiver) · [官网](https://katahiromz.web.fc2.com/xword/en/) · 个人维护
 
 **Windows 免费填字游戏（ crossword）数据生成器，面向日语字谜**
 
@@ -45,12 +45,12 @@ Windows 平台的免费软件（MIT 许可），用于生成填字游戏数据�
 ```mermaid
 xychart-beta
     title "katahiromz/XWordGiver 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AbdelStark/lejudge-jev-jepa
 
-⭐ 16 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/AbdelStark/lejudge-jev-jepa) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/AbdelStark/lejudge-jev-jepa) · 个人维护
 
 **用自然语言约束 JEPA 世界模型规划的判定模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AbdelStark/lejudge-jev-jepa 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

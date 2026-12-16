@@ -1,6 +1,6 @@
 # watt-mind/pii-guard
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/watt-mind/pii-guard) · [官网](https://guard.watt-mind.com) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/watt-mind/pii-guard) · [官网](https://guard.watt-mind.com) · 组织维护
 
 **AI agent 隐私网关：将个人数据替换为可逆占位符后再发给 LLM**
 
@@ -46,12 +46,12 @@ OpenAI 兼容的隐私网关：请求经网关时用规则加本地 NER（XLM-Ro
 ```mermaid
 xychart-beta
     title "watt-mind/pii-guard 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 17（+0）
 
 
 ---

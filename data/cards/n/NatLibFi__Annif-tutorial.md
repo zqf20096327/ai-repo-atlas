@@ -1,6 +1,6 @@
 # NatLibFi/Annif-tutorial
 
-⭐ 51 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-07-20 · [GitHub](https://github.com/NatLibFi/Annif-tutorial) · 组织维护
+⭐ 52 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-07-20 · [GitHub](https://github.com/NatLibFi/Annif-tutorial) · 组织维护
 
 **图书馆员/开发者的 Annif 自动主题标引教学材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NatLibFi/Annif-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 49 --> 53
+    line [50, 51, 52]
 ```
 
-2026-11-16 50 → 2026-12-15 51（+1）
+2026-11-17 50 → 2026-12-16 52（+2）
 
 
 ---

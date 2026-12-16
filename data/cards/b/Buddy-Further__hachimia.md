@@ -1,6 +1,6 @@
 # Buddy-Further/hachimia
 
-⭐ 40 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Buddy-Further/hachimia) · [官网](https://github.com/Buddy-Further/hachimia/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Buddy-Further/hachimia) · [官网](https://github.com/Buddy-Further/hachimia/releases/latest) · 个人维护 · 中文 README
 
 **把 Android 手机变成本地 AI 编程工作站的客户端**
 
@@ -46,13 +46,13 @@ Android 原生应用，在本机以无 root、无 proot 方式运行约 250 个 
 
 ```mermaid
 xychart-beta
-    title "Buddy-Further/hachimia 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 22 --> 41
-    line [23, 32, 34, 40]
+    title "Buddy-Further/hachimia 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 22 --> 42
+    line [23, 32, 34, 40, 41]
 ```
 
-2026-12-12 23 → 2026-12-15 40（+17）
+2026-12-12 23 → 2026-12-16 41（+18）
 
 
 ---

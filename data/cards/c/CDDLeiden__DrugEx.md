@@ -1,6 +1,6 @@
 # CDDLeiden/DrugEx
 
-⭐ 194 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CDDLeiden/DrugEx) · [官网](https://cddleiden.github.io/DrugEx/docs/) · 组织维护
+⭐ 194 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/CDDLeiden/DrugEx) · [官网](https://cddleiden.github.io/DrugEx/docs/) · 组织维护
 
 **深度学习多目标强化学习的小分子从头设计库，面向药物发现研究者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CDDLeiden/DrugEx 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 193 --> 195
     line [194, 194]
 ```
 
-2026-11-16 194 → 2026-12-15 194（+0）
+2026-11-17 194 → 2026-12-16 194（+0）
 
 
 ---

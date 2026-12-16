@@ -1,6 +1,6 @@
 # onism1767-creator/potato
 
-⭐ 164 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/onism1767-creator/potato) · 个人维护 · 中文 README
+⭐ 150 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/onism1767-creator/potato) · 个人维护 · 中文 README
 
 **测量品牌在 AI 搜索回答中被提及与引用频率的本地工具**
 
@@ -46,12 +46,12 @@ Potato 向 Claude、ChatGPT、Gemini、Perplexity、Grok 等 5 个引擎的 27 �
 ```mermaid
 xychart-beta
     title "onism1767-creator/potato 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 163 --> 165
-    line [164, 164]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 149 --> 165
+    line [164, 150]
 ```
 
-2026-11-16 164 → 2026-12-15 164（+0）
+2026-11-17 164 → 2026-12-16 150（-14）
 
 
 ---

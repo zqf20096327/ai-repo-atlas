@@ -1,6 +1,6 @@
 # kyh/ai-canvas
 
-⭐ 40 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/kyh/ai-canvas) · [官网](https://canvas.kyh.io) · 个人维护
+⭐ 41 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/kyh/ai-canvas) · [官网](https://canvas.kyh.io) · 个人维护
 
 **可 Fork 的 Next.js AI 设计画布模板：自然语言生成编辑画布内容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyh/ai-canvas 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 39 --> 42
-    line [40, 41, 40, 40]
+    line [40, 41, 40, 41]
 ```
 
-2026-11-16 40 → 2026-12-15 40（+0）
+2026-11-17 40 → 2026-12-16 41（+1）
 
 
 ---

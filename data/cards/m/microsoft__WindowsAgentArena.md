@@ -1,6 +1,6 @@
 # microsoft/WindowsAgentArena
 
-⭐ 930 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/WindowsAgentArena) · [官网](https://microsoft.github.io/WindowsAgentArena) · 组织维护
+⭐ 929 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/WindowsAgentArena) · [官网](https://microsoft.github.io/WindowsAgentArena) · 组织维护
 
 **给 AI 研究者的 Windows 桌面 Agent 基准测试平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/WindowsAgentArena 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 915 --> 931
-    line [916, 917, 918, 920, 921, 923, 924, 926, 927, 930, 930]
+    line [916, 917, 918, 920, 921, 923, 924, 926, 927, 930, 929]
 ```
 
-2026-11-16 916 → 2026-12-15 930（+14）
+2026-11-17 916 → 2026-12-16 929（+13）
 
 
 ---

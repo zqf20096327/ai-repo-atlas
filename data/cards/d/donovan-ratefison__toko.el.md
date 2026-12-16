@@ -1,6 +1,6 @@
 # donovan-ratefison/toko.el
 
-⭐ 4 · Emacs Lisp · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/donovan-ratefison/toko.el) · [官网](https://donovan-ratefison.github.io/toko/#toko-el) · 个人维护
+⭐ 6 · Emacs Lisp · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/donovan-ratefison/toko.el) · [官网](https://donovan-ratefison.github.io/toko/#toko-el) · 个人维护
 
 **Emacs 中的编码 Agent 提示板：卡片发任务、答案回板**
 
@@ -45,13 +45,13 @@ toko.el 是桌面应用 Toko 的 Emacs 移植版：用户以卡片形式编写�
 
 ```mermaid
 xychart-beta
-    title "donovan-ratefison/toko.el 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "donovan-ratefison/toko.el 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-13 3 → 2026-12-15 4（+1）
+2026-12-13 3 → 2026-12-16 6（+3）
 
 
 ---

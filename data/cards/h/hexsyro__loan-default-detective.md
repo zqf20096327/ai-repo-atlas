@@ -1,6 +1,6 @@
 # hexsyro/loan-default-detective
 
-⭐ 57 · Jupyter Notebook · MIT · 推送 2026-10-30 · [GitHub](https://github.com/hexsyro/loan-default-detective) · 个人维护
+⭐ 56 · Jupyter Notebook · MIT · 推送 2026-10-30 · [GitHub](https://github.com/hexsyro/loan-default-detective) · 个人维护
 
 **用 6 种经典 ML 模型预测 135 万笔贷款违约的教学型分析项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hexsyro/loan-default-detective 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 56 --> 62
-    line [61, 60, 59, 58, 57, 57]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 55 --> 62
+    line [61, 60, 59, 58, 57, 56]
 ```
 
-2026-11-16 61 → 2026-12-15 57（-4）
+2026-11-17 61 → 2026-12-16 56（-5）
 
 
 ---

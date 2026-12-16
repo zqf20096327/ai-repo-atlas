@@ -1,6 +1,6 @@
 # microsoft/benchmark-qed
 
-⭐ 107 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/benchmark-qed) · [官网](https://microsoft.github.io/benchmark-qed/) · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/benchmark-qed) · [官网](https://microsoft.github.io/benchmark-qed/) · 组织维护
 
 **微软开源的 RAG 系统自动化基准评测工具套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/benchmark-qed 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-04", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 102 --> 108
-    line [104, 103, 105, 106, 107, 107]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-04", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 102 --> 110
+    line [104, 103, 105, 106, 107, 109]
 ```
 
-2026-11-16 104 → 2026-12-15 107（+3）
+2026-11-17 104 → 2026-12-16 109（+5）
 
 
 ---

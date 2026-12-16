@@ -1,6 +1,6 @@
 # SourceShift/InterLock
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/SourceShift/InterLock) · [官网](https://interlock.sourceshift.ai/) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/SourceShift/InterLock) · [官网](https://interlock.sourceshift.ai/) · 组织维护
 
 **给 AI agent 的进程内护栏库：拦截/改写工具与 MCP 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SourceShift/InterLock 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-12-16"]
     y-axis "stars" 6 --> 19
     line [7, 18, 18]
 ```
 
-2026-10-28 7 → 2026-12-15 18（+11）
+2026-10-29 7 → 2026-12-16 18（+11）
 
 
 ---

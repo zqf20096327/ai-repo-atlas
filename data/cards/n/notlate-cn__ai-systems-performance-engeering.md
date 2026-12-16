@@ -1,6 +1,6 @@
 # notlate-cn/ai-systems-performance-engeering
 
-⭐ 132 · 推送 2026-07-24 · [GitHub](https://github.com/notlate-cn/ai-systems-performance-engeering) · [官网](https://aispe.notlate.cn) · 个人维护 · 中文 README
+⭐ 133 · 推送 2026-07-24 · [GitHub](https://github.com/notlate-cn/ai-systems-performance-engeering) · [官网](https://aispe.notlate.cn) · 个人维护 · 中文 README
 
 **AI 系统性能工程一书的中英对照翻译阅读站**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "notlate-cn/ai-systems-performance-engeering 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 115 --> 133
-    line [116, 118, 119, 120, 122, 123, 124, 125, 126, 127, 130, 131, 132]
+    title "notlate-cn/ai-systems-performance-engeering 星数(近 14 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 115 --> 134
+    line [116, 118, 119, 120, 122, 123, 124, 125, 126, 127, 130, 131, 132, 133]
 ```
 
-2026-11-16 116 → 2026-12-15 132（+16）
+2026-11-17 116 → 2026-12-16 133（+17）
 
 
 ---

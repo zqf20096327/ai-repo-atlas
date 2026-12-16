@@ -1,6 +1,6 @@
 # mair-community/mosaic
 
-⭐ 15 · Vue · MIT · 推送 2026-09-08 · [GitHub](https://github.com/mair-community/mosaic) · [官网](https://mosaic.mair.ma) · 组织维护
+⭐ 14 · Vue · MIT · 推送 2026-09-08 · [GitHub](https://github.com/mair-community/mosaic) · [官网](https://mosaic.mair.ma) · 组织维护
 
 **摩洛哥相关开源 AI 项目的策展目录**
 
@@ -44,12 +44,12 @@ MAIR 社区维护的结构化目录（非产品代码库），收录由摩洛哥
 ```mermaid
 xychart-beta
     title "mair-community/mosaic 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    line [14, 15, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

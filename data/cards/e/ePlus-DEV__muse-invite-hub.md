@@ -1,6 +1,6 @@
 # ePlus-DEV/muse-invite-hub
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ePlus-DEV/muse-invite-hub) · [官网](https://muse.eplus.dev/) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ePlus-DEV/muse-invite-hub) · [官网](https://muse.eplus.dev/) · 组织维护
 
 **社区共享的 Muse AI 邀请码目录站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ePlus-DEV/muse-invite-hub 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 10
-    line [3, 5, 6, 7, 8, 9, 9]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 12
+    line [3, 5, 6, 7, 8, 9, 11]
 ```
 
-2026-11-26 3 → 2026-12-15 9（+6）
+2026-11-26 3 → 2026-12-16 11（+8）
 
 
 ---

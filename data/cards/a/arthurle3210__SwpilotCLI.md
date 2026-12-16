@@ -1,6 +1,6 @@
 # arthurle3210/SwpilotCLI
 
-⭐ 42 · C# · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/arthurle3210/SwpilotCLI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **嵌入 Claude Code/Codex CLI 的 SolidWorks AI 自动化插件**
 
@@ -11,7 +11,7 @@ C# .NET 编写的 SolidWorks Add-in，将 Claude Code CLI 或 Codex CLI 嵌入�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

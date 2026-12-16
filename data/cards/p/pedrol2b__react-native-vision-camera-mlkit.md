@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pedrol2b/react-native-vision-camera-mlkit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-16 58 → 2026-12-15 58（+0）
+2026-11-17 58 → 2026-12-16 58（+0）
 
 
 ---

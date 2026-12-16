@@ -1,6 +1,6 @@
 # esa/dSGP4
 
-⭐ 103 · Python · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/esa/dSGP4) · [官网](https://esa.github.io/dSGP4/) · 组织维护
+⭐ 104 · Python · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/esa/dSGP4) · [官网](https://esa.github.io/dSGP4/) · 组织维护
 
 **可微 SGP4 轨道传播库：PyTorch 自动微分+ML 集成**
 
@@ -46,12 +46,12 @@ ESA 维护的 PyTorch 版 SGP4 轨道传播实现，支持对传播状态关于�
 ```mermaid
 xychart-beta
     title "esa/dSGP4 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 101 --> 104
-    line [102, 103, 103]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104]
 ```
 
-2026-11-16 102 → 2026-12-15 103（+1）
+2026-11-17 102 → 2026-12-16 104（+2）
 
 
 ---

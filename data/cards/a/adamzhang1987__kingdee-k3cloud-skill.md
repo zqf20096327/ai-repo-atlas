@@ -1,6 +1,6 @@
 # adamzhang1987/kingdee-k3cloud-skill
 
-⭐ 45 · Makefile · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/adamzhang1987/kingdee-k3cloud-skill) · [官网](https://adamzhang1987.github.io/kingdee-k3cloud-skill/) · 个人维护 · 中文 README
+⭐ 44 · Makefile · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/adamzhang1987/kingdee-k3cloud-skill) · [官网](https://adamzhang1987.github.io/kingdee-k3cloud-skill/) · 个人维护 · 中文 README
 
 **为 Claude Code 等 Agent 注入金蝶云星空 ERP 查询知识的 Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adamzhang1987/kingdee-k3cloud-skill 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-27", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-27", "2026-12-09", "2026-12-16"]
     y-axis "stars" 39 --> 46
-    line [40, 41, 42, 45, 45]
+    line [40, 41, 42, 45, 44]
 ```
 
-2026-11-16 40 → 2026-12-15 45（+5）
+2026-11-17 40 → 2026-12-16 44（+4）
 
 
 ---

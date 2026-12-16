@@ -1,6 +1,6 @@
 # crisandrews/ClawCode
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
 
 **给 Claude Code 用户加持久记忆与人格的插件**
 
@@ -46,12 +46,12 @@ ClawCode 是 Claude Code 的插件（非独立运行时），在会话生命周�
 ```mermaid
 xychart-beta
     title "crisandrews/ClawCode 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-16 64 → 2026-12-15 64（+0）
+2026-11-17 64 → 2026-12-16 64（+0）
 
 
 ---

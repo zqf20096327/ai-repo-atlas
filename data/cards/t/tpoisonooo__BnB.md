@@ -1,6 +1,6 @@
 # tpoisonooo/BnB
 
-⭐ 30 · JavaScript · 推送 2026-10-16 · [GitHub](https://github.com/tpoisonooo/BnB) · [官网](https://h3aajdlti6teq.kimi.site/) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · 推送 2026-10-16 · [GitHub](https://github.com/tpoisonooo/BnB) · [官网](https://h3aajdlti6teq.kimi.site/) · 个人维护 · 中文 README
 
 **复刻盛大泡泡堂的多人网页对战游戏，Bot 补位**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tpoisonooo/BnB 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 25 --> 31
-    line [26, 27, 28, 29, 30, 30]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 25 --> 32
+    line [26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-16 26 → 2026-12-15 30（+4）
+2026-11-17 26 → 2026-12-16 31（+5）
 
 
 ---

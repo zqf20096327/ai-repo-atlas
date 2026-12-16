@@ -1,6 +1,6 @@
 # CommonstackAI/TwinRouterBench
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/CommonstackAI/TwinRouterBench) · [官网](https://commonstackai.github.io/TwinRouterBench/) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/CommonstackAI/TwinRouterBench) · [官网](https://commonstackai.github.io/TwinRouterBench/) · 组织维护
 
 **LLM 逐步路由评测基准：为 agent 每步调用选出足够的最便宜模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CommonstackAI/TwinRouterBench 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-12-09", "2026-12-16"]
     y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    line [34, 35, 36, 37, 36]
 ```
 
-2026-11-16 34 → 2026-12-15 37（+3）
+2026-11-17 34 → 2026-12-16 36（+2）
 
 
 ---

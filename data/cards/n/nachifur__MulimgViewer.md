@@ -1,6 +1,6 @@
 # nachifur/MulimgViewer
 
-⭐ 1,413 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/) · 个人维护 · 中文 README
+⭐ 1,414 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/) · 个人维护 · 中文 README
 
 **多图像并排查看器：一界面内对比与拼接多来源图像视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nachifur/MulimgViewer 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1403 --> 1414
-    line [1406, 1404, 1406, 1407, 1408, 1410, 1411, 1412, 1413]
+    title "nachifur/MulimgViewer 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1403 --> 1415
+    line [1406, 1404, 1406, 1407, 1408, 1410, 1411, 1412, 1413, 1414]
 ```
 
-2026-11-16 1,406 → 2026-12-15 1,413（+7）
+2026-11-17 1,406 → 2026-12-16 1,414（+8）
 
 
 ---

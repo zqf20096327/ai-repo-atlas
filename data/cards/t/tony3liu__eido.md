@@ -1,6 +1,6 @@
 # tony3liu/eido
 
-⭐ 306 · Rust · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/tony3liu/eido) · [官网](https://cairno.cn/eido/) · 个人维护 · 中文 README
+⭐ 282 · Rust · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/tony3liu/eido) · [官网](https://cairno.cn/eido/) · 个人维护 · 中文 README
 
 **面向 macOS 用户的 AI 工作区：会话为中心完成任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tony3liu/eido 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 305 --> 309
-    line [306, 307, 308, 306, 306]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 280 --> 310
+    line [306, 307, 308, 306, 282]
 ```
 
-2026-11-16 306 → 2026-12-15 306（+0）
+2026-11-17 306 → 2026-12-16 282（-24）
 
 
 ---

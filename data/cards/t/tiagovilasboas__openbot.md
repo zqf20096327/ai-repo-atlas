@@ -1,6 +1,6 @@
 # tiagovilasboas/openbot
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tiagovilasboas/openbot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的九个 AI 机器人团队应用：主任机器人分派任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

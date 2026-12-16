@@ -1,6 +1,6 @@
 # 123Cx330Yrx/riftcoach-agent
 
-⭐ 98 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/123Cx330Yrx/riftcoach-agent) · 个人维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/123Cx330Yrx/riftcoach-agent) · 个人维护 · 中文 README
 
 **为英雄联盟玩家生成质量门控赛后复盘报告的 Agent 引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "123Cx330Yrx/riftcoach-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 97 --> 100
-    line [99, 98, 98]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 87 --> 100
+    line [99, 98, 88]
 ```
 
-2026-11-16 99 → 2026-12-15 98（-1）
+2026-11-17 99 → 2026-12-16 88（-11）
 
 
 ---

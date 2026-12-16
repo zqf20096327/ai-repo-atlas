@@ -1,6 +1,6 @@
 # bsimone0/vabs
 
-⭐ 8 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/bsimone0/vabs) · 个人维护
+⭐ 9 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/bsimone0/vabs) · 个人维护
 
 **终端里轮换免费模型的 AI 编码助手，支持手机与语音控制**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bsimone0/vabs 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 9
-    line [5, 8]
+    title "bsimone0/vabs 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 10
+    line [5, 8, 9]
 ```
 
-2026-12-14 5 → 2026-12-15 8（+3）
+2026-12-14 5 → 2026-12-16 9（+4）
 
 
 ---

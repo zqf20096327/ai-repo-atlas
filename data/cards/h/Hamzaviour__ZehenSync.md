@@ -1,6 +1,6 @@
 # Hamzaviour/ZehenSync
 
-⭐ 14 · HTML · 推送 2026-11-22 · [GitHub](https://github.com/Hamzaviour/ZehenSync) · [官网](https://zehensync-landing.vercel.app) · 组织维护
+⭐ 13 · HTML · 推送 2026-11-22 · [GitHub](https://github.com/Hamzaviour/ZehenSync) · [官网](https://zehensync-landing.vercel.app) · 组织维护
 
 **面向患者与心理医生的多模态心理健康筛查辅助平台**
 
@@ -46,12 +46,12 @@ ZehenSync 定位为心理健康领域的多模态筛查支持平台，服务对�
 ```mermaid
 xychart-beta
     title "Hamzaviour/ZehenSync 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-13", "2026-12-16"]
     y-axis "stars" 12 --> 17
-    line [13, 15, 16, 15, 14, 14]
+    line [13, 15, 16, 15, 14, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 14（+1）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

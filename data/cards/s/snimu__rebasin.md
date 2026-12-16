@@ -1,6 +1,6 @@
 # snimu/rebasin
 
-⭐ 19 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/snimu/rebasin) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/snimu/rebasin) · 个人维护
 
 **将 Git Re-Basin 论文方法应用于任意 PyTorch 模型的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "snimu/rebasin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 19（+0）
 
 
 ---

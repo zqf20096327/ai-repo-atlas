@@ -1,6 +1,6 @@
 # pralab/modsec-advlearn
 
-⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/pralab/modsec-advlearn) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/pralab/modsec-advlearn) · 组织维护
 
 **论文配套实验代码：用鲁棒 ML 对抗 SQL 注入攻击 WAF 场景**
 
@@ -45,12 +45,12 @@ IEEE TIFS 论文 ModSec-AdvLearn 的实验复现代码：围绕 ModSecurity v3.0
 ```mermaid
 xychart-beta
     title "pralab/modsec-advlearn 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

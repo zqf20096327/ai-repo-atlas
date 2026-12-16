@@ -1,6 +1,6 @@
 # jasoncheng7115/jt-ipam
 
-⭐ 141 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
+⭐ 141 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
 
 **自托管 IPAM：深度集成网络设备并带本地 LLM 查询**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jasoncheng7115/jt-ipam 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-15"]
+    title "jasoncheng7115/jt-ipam 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-16"]
     y-axis "stars" 135 --> 142
-    line [136, 137, 138, 139, 140, 141]
+    line [136, 137, 138, 139, 140, 141, 141]
 ```
 
-2026-11-16 136 → 2026-12-15 141（+5）
+2026-11-17 136 → 2026-12-16 141（+5）
 
 
 ---

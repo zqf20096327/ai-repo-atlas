@@ -1,6 +1,6 @@
 # torchgeo/terratorch
 
-⭐ 896 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/torchgeo/terratorch) · [官网](https://torchgeo.github.io/terratorch/) · 组织维护
+⭐ 897 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/torchgeo/terratorch) · [官网](https://torchgeo.github.io/terratorch/) · 组织维护
 
 **地理空间基础模型微调的 Python 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "torchgeo/terratorch 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 880 --> 897
-    line [881, 882, 883, 886, 887, 889, 890, 894, 895, 896]
+    title "torchgeo/terratorch 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 880 --> 898
+    line [881, 882, 883, 886, 887, 889, 890, 894, 895, 896, 897]
 ```
 
-2026-11-16 881 → 2026-12-15 896（+15）
+2026-11-17 881 → 2026-12-16 897（+16）
 
 
 ---

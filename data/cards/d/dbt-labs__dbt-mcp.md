@@ -1,6 +1,6 @@
 # dbt-labs/dbt-mcp
 
-⭐ 628 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dbt-labs/dbt-mcp) · 组织维护
+⭐ 627 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dbt-labs/dbt-mcp) · 组织维护
 
 **让 AI agent 操作 dbt 的 MCP 服务器**
 
@@ -46,12 +46,12 @@ dbt Labs 官方维护的 Model Context Protocol 服务器，向 Claude、Cursor 
 ```mermaid
 xychart-beta
     title "dbt-labs/dbt-mcp 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 622 --> 629
-    line [623, 624, 625, 626, 627, 628, 628]
+    line [623, 624, 625, 626, 627, 628, 627]
 ```
 
-2026-11-16 623 → 2026-12-15 628（+5）
+2026-11-17 623 → 2026-12-16 627（+4）
 
 
 ---

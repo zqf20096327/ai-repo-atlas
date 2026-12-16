@@ -1,6 +1,6 @@
 # macrocosm-os/apex
 
-⭐ 139 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/macrocosm-os/apex) · [官网](https://apex.macrocosmos.ai/) · 组织维护
+⭐ 139 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/macrocosm-os/apex) · [官网](https://apex.macrocosmos.ai/) · 组织维护
 
 **Bittensor 子网平台：把可度量问题外包给全球竞争网络求解**
 
@@ -47,12 +47,12 @@ Apex 是运行在 Bittensor 网络 Subnet 1 上的去中心化智能外包平台
 ```mermaid
 xychart-beta
     title "macrocosm-os/apex 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 137 --> 140
     line [138, 139, 139]
 ```
 
-2026-11-16 138 → 2026-12-15 139（+1）
+2026-11-17 138 → 2026-12-16 139（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # YuanMouJun/yuanmou-ppt-skill
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/YuanMouJun/yuanmou-ppt-skill) · [官网](https://ppt.resourcehub.dpdns.org) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/YuanMouJun/yuanmou-ppt-skill) · [官网](https://ppt.resourcehub.dpdns.org) · 个人维护 · 中文 README
 
 **装进 agent 的一句话生成可编辑 PPTX 的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YuanMouJun/yuanmou-ppt-skill 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-12", "2026-12-16"]
     y-axis "stars" 4 --> 8
     line [5, 6, 7, 7]
 ```
 
-2026-11-28 5 → 2026-12-15 7（+2）
+2026-11-28 5 → 2026-12-16 7（+2）
 
 
 ---

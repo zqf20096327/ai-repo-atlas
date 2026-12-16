@@ -1,6 +1,6 @@
 # Blandskron/KronDocs
 
-⭐ 17 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Blandskron/KronDocs) · [官网](https://blandskron.github.io/KronDocs/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Blandskron/KronDocs) · [官网](https://blandskron.github.io/KronDocs/) · 组织维护
 
 **基于 RAG 的智能文档管理与问答平台，供团队查阅文档并引用来源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blandskron/KronDocs 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 14, 15, 16, 17]
+    title "Blandskron/KronDocs 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 11 --> 19
+    line [12, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-11-26 12 → 2026-12-15 17（+5）
+2026-11-26 12 → 2026-12-16 18（+6）
 
 
 ---

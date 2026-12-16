@@ -1,6 +1,6 @@
 # QAInsights/jmeter-ai
 
-⭐ 67 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
+⭐ 66 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
 
 **Apache JMeter 的 AI 插件：用自然语言构建和编辑压测计划**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "QAInsights/jmeter-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    line [66, 67, 66]
 ```
 
-2026-11-16 66 → 2026-12-15 67（+1）
+2026-11-17 66 → 2026-12-16 66（+0）
 
 
 ---

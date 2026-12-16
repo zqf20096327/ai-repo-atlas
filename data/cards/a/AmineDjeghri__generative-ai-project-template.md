@@ -1,6 +1,6 @@
 # AmineDjeghri/generative-ai-project-template
 
-⭐ 120 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AmineDjeghri/generative-ai-project-template) · [官网](http://aminedjeghri.com/generative-ai-project-template/) · 个人维护
+⭐ 119 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AmineDjeghri/generative-ai-project-template) · [官网](http://aminedjeghri.com/generative-ai-project-template/) · 个人维护
 
 **生成式 AI 项目脚手架：FastAPI+NiceGUI 聊天模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmineDjeghri/generative-ai-project-template 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 117 --> 121
-    line [118, 120, 120]
+    line [118, 120, 119]
 ```
 
-2026-11-16 118 → 2026-12-15 120（+2）
+2026-11-17 118 → 2026-12-16 119（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hoangtng/real-estate-agents
 
-⭐ 39 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/hoangtng/real-estate-agents) · 个人维护
+⭐ 40 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/hoangtng/real-estate-agents) · 个人维护
 
 **面向 Claude 的房地产垂直 agent 与技能库：12 个角色 + 12 个交付技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hoangtng/real-estate-agents 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 31 --> 40
-    line [33, 32, 33, 36, 37, 38, 39]
+    title "hoangtng/real-estate-agents 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 31 --> 41
+    line [33, 32, 33, 36, 37, 38, 39, 40]
 ```
 
-2026-11-16 33 → 2026-12-15 39（+6）
+2026-11-17 33 → 2026-12-16 40（+7）
 
 
 ---

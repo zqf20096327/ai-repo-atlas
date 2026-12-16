@@ -1,6 +1,6 @@
 # abranchesia/doneguard
 
-⭐ 9 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/abranchesia/doneguard) · [官网](https://pypi.org/project/doneguard/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编码代理装停止门：检查不过不许说完成**
 
@@ -11,7 +11,7 @@ doneguard 是一个 stop hook 工具：当 Claude Code、Codex、Cursor 等编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AlfredQianQian/Business-Investment-Intelligence
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AlfredQianQian/Business-Investment-Intelligence) · [官网](https://alfredqianqian.github.io/Business-Investment-Intelligence/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlfredQianQian/Business-Investment-Intelligence) · [官网](https://alfredqianqian.github.io/Business-Investment-Intelligence/) · 个人维护 · 中文 README
 
 **面向投资分析者的上市公司尽调与估值 AI agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlfredQianQian/Business-Investment-Intelligence 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-15"]
+    x-axis ["2026-12-02", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-15 10（+0）
+2026-12-02 10 → 2026-12-16 10（+0）
 
 
 ---

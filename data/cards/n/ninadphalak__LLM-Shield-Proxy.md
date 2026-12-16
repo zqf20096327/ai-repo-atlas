@@ -1,6 +1,6 @@
 # ninadphalak/LLM-Shield-Proxy
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
 
 **面向 OpenAI 兼容 API 的自托管隐私脱敏网关及配套检测工具**
 
@@ -47,12 +47,12 @@ LLM-Shield-Proxy 是自托管的 LLM 隐私网关：请求发给模型提供商�
 ```mermaid
 xychart-beta
     title "ninadphalak/LLM-Shield-Proxy 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 19, 20, 20]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 19, 20, 21]
 ```
 
-2026-11-16 17 → 2026-12-15 20（+3）
+2026-11-17 17 → 2026-12-16 21（+4）
 
 
 ---

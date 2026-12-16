@@ -1,6 +1,6 @@
 # kivio-app/kivio
 
-⭐ 672 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
+⭐ 679 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
 
 **开发者的本地桌面工作台：统一编排 Claude Code 等编码 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kivio-app/kivio 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 613 --> 677
-    line [618, 642, 644, 651, 657, 672]
+    title "kivio-app/kivio 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 612 --> 685
+    line [618, 642, 644, 651, 657, 672, 679]
 ```
 
-2026-12-09 618 → 2026-12-15 672（+54）
+2026-12-09 618 → 2026-12-16 679（+61）
 
 
 ---

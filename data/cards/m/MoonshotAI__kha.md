@@ -1,6 +1,6 @@
 # MoonshotAI/kha
 
-⭐ 20 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/MoonshotAI/kha) · 组织维护 · 中文 README
+⭐ 21 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/MoonshotAI/kha) · 组织维护 · 中文 README
 
 **Kimi Hosted Agents 的官方 Go SDK 与 CLI 客户端**
 
@@ -46,12 +46,12 @@ MoonshotAI 官方出品的 Go SDK 和命令行工具，用于接入 Kimi Hosted 
 ```mermaid
 xychart-beta
     title "MoonshotAI/kha 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-18 17 → 2026-12-15 20（+3）
+2026-11-18 17 → 2026-12-16 21（+4）
 
 
 ---

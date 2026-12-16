@@ -1,6 +1,6 @@
 # danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide
 
-⭐ 7 · 推送 2026-12-12 · [GitHub](https://github.com/danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-12-12 · [GitHub](https://github.com/danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向数据工程师的虚拟信用卡预算封顶开卡充值指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 5 --> 31
+    line [7, 29]
 ```
 
-2026-12-14 7 → 2026-12-15 7（+0）
+2026-12-14 7 → 2026-12-16 29（+22）
 
 
 ---

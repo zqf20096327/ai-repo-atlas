@@ -1,6 +1,6 @@
 # fox-in-the-box-ai/fox-in-the-box
 
-⭐ 92 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fox-in-the-box-ai/fox-in-the-box) · [官网](https://foxinthebox.io) · 组织维护
+⭐ 92 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fox-in-the-box-ai/fox-in-the-box) · [官网](https://foxinthebox.io) · 组织维护
 
 **自托管私人 AI 助手桌面应用：一键安装 Docker 化 Hermes Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fox-in-the-box-ai/fox-in-the-box 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-16"]
     y-axis "stars" 87 --> 93
     line [89, 88, 89, 90, 91, 92, 92]
 ```
 
-2026-11-16 89 → 2026-12-15 92（+3）
+2026-11-17 89 → 2026-12-16 92（+3）
 
 
 ---

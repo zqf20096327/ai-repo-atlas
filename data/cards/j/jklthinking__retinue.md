@@ -1,6 +1,6 @@
 # jklthinking/retinue
 
-⭐ 115 · Python · AGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/jklthinking/retinue) · [官网](https://jklthinking.github.io/retinue/) · 个人维护 · 中文 README
+⭐ 112 · Python · AGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/jklthinking/retinue) · [官网](https://jklthinking.github.io/retinue/) · 个人维护 · 中文 README
 
 **人与 AI agent 共用的自托管任务看板与协作审计层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jklthinking/retinue 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 113 --> 116
-    line [115, 114, 115, 115]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 111 --> 116
+    line [115, 114, 115, 112]
 ```
 
-2026-11-16 115 → 2026-12-15 115（+0）
+2026-11-17 115 → 2026-12-16 112（-3）
 
 
 ---

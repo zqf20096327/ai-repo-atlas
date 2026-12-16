@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://www.npmjs.com/package/@maimaimai/opencode-armor-auth) · 个人维护 · 中文 README
+⭐ 138 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://www.npmjs.com/package/@maimaimai/opencode-armor-auth) · 个人维护 · 中文 README
 
 **面向授权红队评测的 Magpie provider 加固插件**
 
@@ -44,13 +44,13 @@ Magpie 的 provider 插件：包住一个 OpenAI 兼容上游，把上游模型�
 
 ```mermaid
 xychart-beta
-    title "hg552/magpie-armor 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 48
-    line [3, 5, 44]
+    title "hg552/magpie-armor 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 151
+    line [3, 5, 44, 138]
 ```
 
-2026-12-13 3 → 2026-12-15 44（+41）
+2026-12-13 3 → 2026-12-16 138（+135）
 
 
 ---

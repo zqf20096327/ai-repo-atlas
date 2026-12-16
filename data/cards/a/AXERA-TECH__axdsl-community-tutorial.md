@@ -1,6 +1,6 @@
 # AXERA-TECH/axdsl-community-tutorial
 
-⭐ 4 · Python · BSD-3-Clause · 推送 2026-11-09 · [GitHub](https://github.com/AXERA-TECH/axdsl-community-tutorial) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 AX8860 NPU 开发者的中文 AXDSL 教程站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

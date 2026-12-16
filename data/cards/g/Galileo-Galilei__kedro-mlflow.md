@@ -1,6 +1,6 @@
 # Galileo-Galilei/kedro-mlflow
 
-⭐ 238 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow) · [官网](https://kedro-mlflow.readthedocs.io/) · 组织维护
+⭐ 238 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow) · [官网](https://kedro-mlflow.readthedocs.io/) · 组织维护
 
 **Kedro 插件：在 Kedro 项目中集成 MLflow 实验追踪与模型打包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Galileo-Galilei/kedro-mlflow 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 237 --> 239
     line [238, 238]
 ```
 
-2026-11-16 238 → 2026-12-15 238（+0）
+2026-11-17 238 → 2026-12-16 238（+0）
 
 
 ---

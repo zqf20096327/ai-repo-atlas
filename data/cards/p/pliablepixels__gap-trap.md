@@ -1,6 +1,6 @@
 # pliablepixels/gap-trap
 
-⭐ 182 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pliablepixels/gap-trap) · [官网](https://pliablepixels.github.io/gap-trap/) · 个人维护
+⭐ 182 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pliablepixels/gap-trap) · [官网](https://pliablepixels.github.io/gap-trap/) · 个人维护
 
 **为 AI 编码 agent 仓库生成规则与提交门禁的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pliablepixels/gap-trap 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-27", "2026-12-16"]
     y-axis "stars" 179 --> 183
     line [180, 181, 182, 182]
 ```
 
-2026-11-16 180 → 2026-12-15 182（+2）
+2026-11-17 180 → 2026-12-16 182（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # JustasMonkev/mcp-accessibility-scanner
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
 
 **让编码 Agent 对网页执行无障碍审计的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JustasMonkev/mcp-accessibility-scanner 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-16 59 → 2026-12-15 59（+0）
+2026-11-17 59 → 2026-12-16 59（+0）
 
 
 ---

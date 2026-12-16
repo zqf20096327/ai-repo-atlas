@@ -1,6 +1,6 @@
 # henrykbrzoska/bebok
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
 
 **本地优先的无头 AI 编码 agent 引擎加 Angular/Tauri 桌面客户端**
 
@@ -47,12 +47,12 @@ Bebok 由 Rust 无头引擎（axum + tokio，HTTP + SSE + WebSocket）承担会�
 ```mermaid
 xychart-beta
     title "henrykbrzoska/bebok 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 14, 14]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 9 --> 17
+    line [10, 12, 14, 16]
 ```
 
-2026-12-07 10 → 2026-12-15 14（+4）
+2026-12-07 10 → 2026-12-16 16（+6）
 
 
 ---

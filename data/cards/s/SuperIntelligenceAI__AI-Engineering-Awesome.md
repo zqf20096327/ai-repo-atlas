@@ -1,6 +1,6 @@
 # SuperIntelligenceAI/AI-Engineering-Awesome
 
-⭐ 34 · GPL-3.0 · 推送 2026-01-22 · [GitHub](https://github.com/SuperIntelligenceAI/AI-Engineering-Awesome) · [官网](https://amzn.to/3Wl5Tum) · 组织维护
+⭐ 33 · GPL-3.0 · 推送 2026-01-22 · [GitHub](https://github.com/SuperIntelligenceAI/AI-Engineering-Awesome) · [官网](https://amzn.to/3Wl5Tum) · 组织维护
 
 **AI 工程（ML Sys + 软硬件协同设计）学习资源精选清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SuperIntelligenceAI/AI-Engineering-Awesome 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 32 --> 35
+    line [34, 33]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 33（-1）
 
 
 ---

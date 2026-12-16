@@ -1,6 +1,6 @@
 # bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide
 
-⭐ 5 · 推送 2026-12-12 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 26 · 推送 2026-12-12 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向科研团队的 USDT 虚拟卡开卡充值操作指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 3 --> 28
+    line [5, 26]
 ```
 
-2026-12-14 5 → 2026-12-15 5（+0）
+2026-12-14 5 → 2026-12-16 26（+21）
 
 
 ---

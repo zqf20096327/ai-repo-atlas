@@ -1,6 +1,6 @@
 # mingti-org/phyai
 
-⭐ 171 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
 
 **Physical AI 模型的低延迟推理服务引擎**
 
@@ -45,13 +45,13 @@ PhyAI 定位为面向 Physical AI 的 latency-first 推理服务引擎，主要�
 
 ```mermaid
 xychart-beta
-    title "mingti-org/phyai 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 155 --> 172
-    line [156, 157, 158, 159, 160, 161, 160, 171]
+    title "mingti-org/phyai 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 155 --> 173
+    line [156, 157, 158, 159, 160, 161, 160, 171, 172]
 ```
 
-2026-11-16 156 → 2026-12-15 171（+15）
+2026-11-17 156 → 2026-12-16 172（+16）
 
 
 ---

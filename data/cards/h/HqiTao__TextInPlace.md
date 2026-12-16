@@ -1,6 +1,6 @@
 # HqiTao/TextInPlace
 
-⭐ 20 · Python · 推送 2025-12-27 · [GitHub](https://github.com/HqiTao/TextInPlace) · [官网](https://arxiv.org/abs/2503.06501) · 个人维护
+⭐ 21 · Python · 推送 2025-12-27 · [GitHub](https://github.com/HqiTao/TextInPlace) · [官网](https://arxiv.org/abs/2503.06501) · 个人维护
 
 **室内视觉位置识别框架：结合场景文本检测识别重复结构**
 
@@ -46,12 +46,12 @@ IROS 2025 论文的官方代码，提出 TextInPlace 视觉位置识别（VPR）
 ```mermaid
 xychart-beta
     title "HqiTao/TextInPlace 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 21（+2）
 
 
 ---

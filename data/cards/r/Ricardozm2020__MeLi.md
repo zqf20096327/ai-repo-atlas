@@ -1,6 +1,6 @@
 # Ricardozm2020/MeLi
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Ricardozm2020/MeLi) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Ricardozm2020/MeLi) · 个人维护 · 中文 README
 
 **本地优先的个人 AI agent：隐私网关+可查记忆+E2EE 消息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ricardozm2020/MeLi 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

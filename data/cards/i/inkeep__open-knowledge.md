@@ -1,6 +1,6 @@
 # inkeep/open-knowledge
 
-⭐ 5,000 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/inkeep/open-knowledge) · [官网](https://openknowledge.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给知识库/wiki 使用者的 AI 原生 Markdown 编辑器**
 
@@ -11,7 +11,7 @@ OpenKnowledge 是一款所见即所得的 Markdown/MDX 编辑器，提供 macOS/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

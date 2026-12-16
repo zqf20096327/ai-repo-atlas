@@ -1,6 +1,6 @@
 # statefulai/doc-to-sketch
 
-⭐ 11 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/statefulai/doc-to-sketch) · 组织维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/statefulai/doc-to-sketch) · 组织维护 · 中文 README
 
 **把文档转为中文手绘技术解释图的 AI Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "statefulai/doc-to-sketch 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

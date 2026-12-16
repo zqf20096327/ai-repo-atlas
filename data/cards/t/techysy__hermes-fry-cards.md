@@ -1,6 +1,6 @@
 # techysy/hermes-fry-cards
 
-⭐ 20 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/techysy/hermes-fry-cards) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/techysy/hermes-fry-cards) · 个人维护 · 中文 README
 
 **Hermes Agent 网关的飞书流式卡片输出插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "techysy/hermes-fry-cards 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 22]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # growupanand/ConvoForm
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
+⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
 
 **给表单创建者的 AI 对话式表单工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "growupanand/ConvoForm 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-16 102 → 2026-12-15 102（+0）
+2026-11-17 102 → 2026-12-16 102（+0）
 
 
 ---

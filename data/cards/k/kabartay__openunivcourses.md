@@ -1,6 +1,6 @@
 # kabartay/openunivcourses
 
-⭐ 257 · Astro · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kabartay/openunivcourses) · [官网](https://www.organokov.com/openunivcourses/) · 个人维护
+⭐ 259 · Astro · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kabartay/openunivcourses) · [官网](https://www.organokov.com/openunivcourses/) · 个人维护
 
 **整合多所大学机器学习免费课程的搜索式目录页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kabartay/openunivcourses 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 254 --> 258
-    line [255, 256, 257]
+    title "kabartay/openunivcourses 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 254 --> 260
+    line [255, 256, 257, 259]
 ```
 
-2026-11-16 255 → 2026-12-15 257（+2）
+2026-11-17 255 → 2026-12-16 259（+4）
 
 
 ---

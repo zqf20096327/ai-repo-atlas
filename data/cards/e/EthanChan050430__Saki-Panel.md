@@ -1,6 +1,6 @@
 # EthanChan050430/Saki-Panel
 
-⭐ 185 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/EthanChan050430/Saki-Panel) · [官网](https://dreamstarry.top/saki-panel/) · 个人维护 · 中文 README
+⭐ 174 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/EthanChan050430/Saki-Panel) · [官网](https://dreamstarry.top/saki-panel/) · 个人维护 · 中文 README
 
 **面向运维/homelab 用户的服务器面板，内置 SRE Agent 辅助诊断**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EthanChan050430/Saki-Panel 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 182 --> 186
-    line [184, 183, 184, 185, 185]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 173 --> 186
+    line [184, 183, 184, 185, 174]
 ```
 
-2026-11-16 184 → 2026-12-15 185（+1）
+2026-11-17 184 → 2026-12-16 174（-10）
 
 
 ---

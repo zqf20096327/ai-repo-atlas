@@ -1,6 +1,6 @@
 # rriyansh/RAG-Assistant
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rriyansh/RAG-Assistant) · [官网](https://iamreyansh.online/projects/resoagent) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rriyansh/RAG-Assistant) · [官网](https://iamreyansh.online/projects/resoagent) · 个人维护
 
 **面向个人与团队的 PDF 问答工作区，带页码引用溯源**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rriyansh/RAG-Assistant 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-13 4 → 2026-12-15 4（+0）
+2026-12-13 4 → 2026-12-16 4（+0）
 
 
 ---

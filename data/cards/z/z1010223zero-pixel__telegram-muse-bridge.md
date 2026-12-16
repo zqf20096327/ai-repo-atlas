@@ -1,6 +1,6 @@
 # z1010223zero-pixel/telegram-muse-bridge
 
-⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
 
 **把 Meta Muse AI agent 接入 Telegram 的自托管桥接架构与脚本集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "z1010223zero-pixel/telegram-muse-bridge 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-12", "2026-12-15"]
+    title "z1010223zero-pixel/telegram-muse-bridge 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-04 3 → 2026-12-15 5（+2）
+2026-12-04 3 → 2026-12-16 5（+2）
 
 
 ---

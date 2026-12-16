@@ -44,13 +44,13 @@ Aura 是一个自主任务编排器：将 Markdown 目标分解为子任务树�
 
 ```mermaid
 xychart-beta
-    title "erickong/aura-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "erickong/aura-agent 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 47 --> 50
-    line [49, 48]
+    line [49, 48, 48]
 ```
 
-2026-11-16 49 → 2026-12-15 48（-1）
+2026-11-17 49 → 2026-12-16 48（-1）
 
 
 ---

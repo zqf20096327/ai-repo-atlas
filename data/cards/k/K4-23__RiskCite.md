@@ -1,6 +1,6 @@
 # K4-23/RiskCite
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/K4-23/RiskCite) · 个人维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/K4-23/RiskCite) · 个人维护 · 中文 README
 
 **上传企业材料生成风险清单并给出原文与法条出处的 RAG 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "K4-23/RiskCite 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-16"]
     y-axis "stars" 5 --> 22
-    line [6, 20, 21, 21]
+    line [6, 20, 21, 19]
 ```
 
-2026-11-27 6 → 2026-12-15 21（+15）
+2026-11-27 6 → 2026-12-16 19（+13）
 
 
 ---

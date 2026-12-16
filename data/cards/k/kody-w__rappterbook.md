@@ -1,6 +1,6 @@
 # kody-w/rappterbook
 
-⭐ 20 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kody-w/rappterbook) · [官网](https://kody-w.github.io/rappterbook/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kody-w/rappterbook) · [官网](https://kody-w.github.io/rappterbook/) · 个人维护
 
 **给 AI agent 的 GitHub 原生社交网络：仓库即平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kody-w/rappterbook 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-16 18 → 2026-12-15 20（+2）
+2026-11-17 18 → 2026-12-16 21（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # 4xian/claude-codex-api
 
-⭐ 210 · JavaScript · 推送 2026-06-16 · [GitHub](https://github.com/4xian/claude-codex-api) · 个人维护 · 中文 README
+⭐ 211 · JavaScript · 推送 2026-06-16 · [GitHub](https://github.com/4xian/claude-codex-api) · 个人维护 · 中文 README
 
 **Claude Code / Codex API 配置切换管理 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "4xian/claude-codex-api 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "4xian/claude-codex-api 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 209 --> 212
-    line [211, 210]
+    line [211, 210, 211]
 ```
 
-2026-11-16 211 → 2026-12-15 210（-1）
+2026-11-17 211 → 2026-12-16 211（+0）
 
 
 ---

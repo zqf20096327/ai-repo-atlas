@@ -1,6 +1,6 @@
 # agent0ai/a0lite
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/agent0ai/a0lite) · [官网](https://agent-zero.ai) · 组织维护
+⭐ 177 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/agent0ai/a0lite) · [官网](https://agent-zero.ai) · 组织维护
 
 **极简终端 AI 编码 agent：单工具、零依赖运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "agent0ai/a0lite 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 11 --> 42
-    line [13, 32, 40]
+    title "agent0ai/a0lite 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 193
+    line [13, 32, 40, 177]
 ```
 
-2026-12-13 13 → 2026-12-15 40（+27）
+2026-12-13 13 → 2026-12-16 177（+164）
 
 
 ---

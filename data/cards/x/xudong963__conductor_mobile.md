@@ -1,6 +1,6 @@
 # xudong963/conductor_mobile
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/xudong963/conductor_mobile) · [官网](https://xudong963.github.io/bringing-conductor-to-my-phone/) · 个人维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/xudong963/conductor_mobile) · [官网](https://xudong963.github.io/bringing-conductor-to-my-phone/) · 个人维护
 
 **用 Telegram 远程操控 Mac 上 Conductor 编码代理的桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xudong963/conductor_mobile 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 22（+1）
 
 
 ---

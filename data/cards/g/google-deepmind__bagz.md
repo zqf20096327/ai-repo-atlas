@@ -1,6 +1,6 @@
 # google-deepmind/bagz
 
-⭐ 72 · C++ · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/google-deepmind/bagz) · 组织维护
+⭐ 72 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/bagz) · 组织维护
 
 **面向开发者：存储序列化记录序列的 Bagz 文件格式与 Python 读写库**
 
@@ -45,12 +45,12 @@ Bagz 是一种存储字节记录（通常为序列化 protocol buffer）序列�
 ```mermaid
 xychart-beta
     title "google-deepmind/bagz 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-07", "2026-12-16"]
     y-axis "stars" 69 --> 73
     line [70, 71, 72, 72]
 ```
 
-2026-11-16 70 → 2026-12-15 72（+2）
+2026-11-17 70 → 2026-12-16 72（+2）
 
 
 ---

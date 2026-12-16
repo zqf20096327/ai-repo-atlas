@@ -1,6 +1,6 @@
 # MinishLab/vicinity
 
-⭐ 352 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/MinishLab/vicinity) · [官网](https://minish.ai/packages/vicinity/introduction) · 组织维护
+⭐ 352 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/vicinity) · [官网](https://minish.ai/packages/vicinity/introduction) · 组织维护
 
 **轻量向量检索库：统一接口适配多种近邻搜索后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MinishLab/vicinity 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-12-13", "2026-12-16"]
     y-axis "stars" 350 --> 354
     line [353, 352, 351, 352, 352]
 ```
 
-2026-11-16 353 → 2026-12-15 352（-1）
+2026-11-17 353 → 2026-12-16 352（-1）
 
 
 ---

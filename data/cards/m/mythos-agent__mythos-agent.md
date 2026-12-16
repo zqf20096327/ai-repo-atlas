@@ -1,6 +1,6 @@
 # mythos-agent/mythos-agent
 
-⭐ 50 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/mythos-agent/mythos-agent) · [官网](https://mythos-agent.com) · 组织维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/mythos-agent/mythos-agent) · [官网](https://mythos-agent.com) · 组织维护 · 中文 README
 
 **面向开发者的 AI 代码安全审查工具，检测漏洞并生成修复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mythos-agent/mythos-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-11-16 49 → 2026-12-15 50（+1）
+2026-11-17 49 → 2026-12-16 51（+2）
 
 
 ---

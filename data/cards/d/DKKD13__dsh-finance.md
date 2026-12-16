@@ -1,6 +1,6 @@
 # DKKD13/dsh-finance
 
-⭐ 170 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/DKKD13/dsh-finance) · 个人维护 · 中文 README
+⭐ 155 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/DKKD13/dsh-finance) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的金融研究插件：Skills、资料库与模拟基金**
 
@@ -46,12 +46,12 @@ DKKD13 个人开发的第三方 DeepSeek Harness 插件，与 DeepSeek 官方无
 ```mermaid
 xychart-beta
     title "DKKD13/dsh-finance 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 160 --> 171
-    line [161, 167, 168, 167, 168, 169, 170, 170]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 154 --> 171
+    line [161, 167, 168, 167, 168, 169, 170, 155]
 ```
 
-2026-11-16 161 → 2026-12-15 170（+9）
+2026-11-17 161 → 2026-12-16 155（-6）
 
 
 ---

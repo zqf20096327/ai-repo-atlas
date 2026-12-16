@@ -1,6 +1,6 @@
 # reacher-z/gpu-monitor
 
-⭐ 33 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/reacher-z/gpu-monitor) · [官网](https://reacher-z.github.io/gpu-monitor/) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/reacher-z/gpu-monitor) · [官网](https://reacher-z.github.io/gpu-monitor/) · 个人维护 · 中文 README
 
 **NVIDIA GPU 训练监控告警工具：崩溃/过热/OOM 即时通知**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reacher-z/gpu-monitor 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 20 --> 34
+    line [33, 21]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 21（-12）
 
 
 ---

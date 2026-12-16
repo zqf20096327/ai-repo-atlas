@@ -1,6 +1,6 @@
 # Zero-stargazer/group-meeting-ppt-skill
 
-⭐ 24 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Zero-stargazer/group-meeting-ppt-skill) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Zero-stargazer/group-meeting-ppt-skill) · 个人维护 · 中文 README
 
 **输入论文 PDF 生成可编辑中文组会汇报 PPTX 的 Codex Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zero-stargazer/group-meeting-ppt-skill 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 18 --> 25
-    line [19, 20, 22, 23, 24, 23, 24, 24]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 22, 23, 24, 23, 24, 25]
 ```
 
-2026-11-16 19 → 2026-12-15 24（+5）
+2026-11-17 19 → 2026-12-16 25（+6）
 
 
 ---

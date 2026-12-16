@@ -1,6 +1,6 @@
 # UtrechtUniversity/animal-sounds
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/UtrechtUniversity/animal-sounds) · [官网](https://utrechtuniversity.github.io/animal-sounds) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/UtrechtUniversity/animal-sounds) · [官网](https://utrechtuniversity.github.io/animal-sounds) · 组织维护
 
 **检测野生动物录音中黑猩猩叫声的音频分类流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "UtrechtUniversity/animal-sounds 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

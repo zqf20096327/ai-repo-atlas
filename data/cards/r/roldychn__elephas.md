@@ -1,6 +1,6 @@
 # roldychn/elephas
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/roldychn/elephas) · [官网](https://roldychn.github.io/elephas/) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/roldychn/elephas) · [官网](https://roldychn.github.io/elephas/) · 个人维护 · 中文 README
 
 **给 MCP agent 提供本地 SQLite 记忆，压缩后恢复被改掉的决策**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roldychn/elephas 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

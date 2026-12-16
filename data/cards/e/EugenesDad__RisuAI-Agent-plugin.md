@@ -1,6 +1,6 @@
 # EugenesDad/RisuAI-Agent-plugin
 
-⭐ 20 · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/EugenesDad/RisuAI-Agent-plugin) · 个人维护 · 中文 README
+⭐ 20 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/EugenesDad/RisuAI-Agent-plugin) · 个人维护 · 中文 README
 
 **RisuAI 角色扮演插件：后台多代理管记忆与剧情**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EugenesDad/RisuAI-Agent-plugin 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-16"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-16 18 → 2026-12-15 20（+2）
+2026-11-17 18 → 2026-12-16 20（+2）
 
 
 ---

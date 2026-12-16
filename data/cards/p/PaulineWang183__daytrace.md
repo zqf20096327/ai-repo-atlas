@@ -1,6 +1,6 @@
 # PaulineWang183/daytrace
 
-⭐ 95 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/PaulineWang183/daytrace) · 个人维护 · 中文 README
+⭐ 86 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/PaulineWang183/daytrace) · 个人维护 · 中文 README
 
 **面向学生与知识工作者的本地优先 AI 桌面时间规划助手**
 
@@ -46,12 +46,12 @@ Electron + Flask + SQLite 构建的 macOS（Apple Silicon）桌面应用：用�
 ```mermaid
 xychart-beta
     title "PaulineWang183/daytrace 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 85 --> 96
+    line [95, 86]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 86（-9）
 
 
 ---

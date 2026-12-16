@@ -1,6 +1,6 @@
 # BabitMF/bmf
 
-⭐ 1,042 · C++ · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/BabitMF/bmf) · [官网](https://babitmf.github.io/) · 组织维护 · 中文 README
+⭐ 1,044 · C++ · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/BabitMF/bmf) · [官网](https://babitmf.github.io/) · 组织维护 · 中文 README
 
 **字节跳动开源的跨平台多媒体处理框架，支持 AI 推理集成**
 
@@ -47,12 +47,12 @@ BMF（Babit Multimedia Framework）是字节跳动开发的跨平台多媒体处
 ```mermaid
 xychart-beta
     title "BabitMF/bmf 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1037 --> 1043
-    line [1038, 1039, 1040, 1041, 1042, 1042]
+    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1037 --> 1045
+    line [1038, 1039, 1040, 1041, 1042, 1044]
 ```
 
-2026-11-15 1,038 → 2026-12-15 1,042（+4）
+2026-11-16 1,038 → 2026-12-16 1,044（+6）
 
 
 ---

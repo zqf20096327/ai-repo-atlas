@@ -1,6 +1,6 @@
 # AIPMAndy/PPTskill
 
-⭐ 64 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/PPTskill) · [官网](https://github.com/AIPMAndy/PPTskill) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/PPTskill) · [官网](https://github.com/AIPMAndy/PPTskill) · 个人维护
 
 **AI Skill：给开发者在 Claude Code/OpenClaw 中生成可编辑 PPTX**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIPMAndy/PPTskill 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 57 --> 65
-    line [58, 59, 60, 61, 62, 63, 64]
+    title "AIPMAndy/PPTskill 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 57 --> 66
+    line [58, 59, 60, 61, 62, 63, 64, 65]
 ```
 
-2026-11-16 58 → 2026-12-15 64（+6）
+2026-11-17 58 → 2026-12-16 65（+7）
 
 
 ---

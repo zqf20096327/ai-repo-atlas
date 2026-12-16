@@ -1,6 +1,6 @@
 # epam/ai-dial-chat
 
-⭐ 500 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/epam/ai-dial-chat) · [官网](https://chat.dialx.ai) · 组织维护
+⭐ 500 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/epam/ai-dial-chat) · [官网](https://chat.dialx.ai) · 组织维护
 
 **AI DIAL 平台的默认全栈聊天界面**
 
@@ -46,12 +46,12 @@ AI DIAL Chat 是 EPAM AI DIAL 平台的聊天应用，前端为 React 19 + TypeS
 ```mermaid
 xychart-beta
     title "epam/ai-dial-chat 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 498 --> 503
     line [501, 502, 501, 500, 499, 500, 500]
 ```
 
-2026-11-16 501 → 2026-12-15 500（-1）
+2026-11-17 501 → 2026-12-16 500（-1）
 
 
 ---

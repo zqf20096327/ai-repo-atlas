@@ -1,6 +1,6 @@
 # cocoonstack/cocoon
 
-⭐ 276 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
+⭐ 276 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
 
 **面向 AI 沙箱等场景的轻量 MicroVM 引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cocoonstack/cocoon 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15"]
+    title "cocoonstack/cocoon 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 265 --> 277
-    line [266, 268, 269, 271, 272, 273, 274, 275, 276]
+    line [266, 268, 269, 271, 272, 273, 274, 275, 276, 276]
 ```
 
-2026-11-16 266 → 2026-12-15 276（+10）
+2026-11-17 266 → 2026-12-16 276（+10）
 
 
 ---

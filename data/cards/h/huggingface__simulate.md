@@ -1,6 +1,6 @@
 # huggingface/simulate
 
-⭐ 198 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/simulate) · [官网](https://huggingface.co/docs/simulate) · 组织维护
+⭐ 199 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/simulate) · [官网](https://huggingface.co/docs/simulate) · 组织维护
 
 **创建与共享智能体仿真环境的 Python 库**
 
@@ -44,12 +44,12 @@ Hugging Face 维护的 Python 库，用于创建、保存和共享面向智能�
 ```mermaid
 xychart-beta
     title "huggingface/simulate 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 196 --> 199
-    line [197, 198, 198]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 196 --> 200
+    line [197, 198, 199]
 ```
 
-2026-11-16 197 → 2026-12-15 198（+1）
+2026-11-17 197 → 2026-12-16 199（+2）
 
 
 ---

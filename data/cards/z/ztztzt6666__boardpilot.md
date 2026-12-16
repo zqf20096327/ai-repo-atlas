@@ -1,6 +1,6 @@
 # ztztzt6666/boardpilot
 
-⭐ 12 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ztztzt6666/boardpilot) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ztztzt6666/boardpilot) · 个人维护 · 中文 README
 
 **面向嘉立创EDA专业版的硬件设计 Agent：需求到 Gerber 全链路**
 
@@ -45,13 +45,13 @@ BoardPilot 以「约束锁定 + 增量改版 + 闭环复验」方式驱动嘉立
 
 ```mermaid
 xychart-beta
-    title "ztztzt6666/boardpilot 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 13
-    line [8, 12]
+    title "ztztzt6666/boardpilot 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7 --> 14
+    line [8, 12, 13]
 ```
 
-2026-12-14 8 → 2026-12-15 12（+4）
+2026-12-14 8 → 2026-12-16 13（+5）
 
 
 ---

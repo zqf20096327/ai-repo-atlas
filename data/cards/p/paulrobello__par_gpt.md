@@ -1,6 +1,6 @@
 # paulrobello/par_gpt
 
-⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulrobello/par_gpt) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/paulrobello/par_gpt) · 个人维护
 
 **多模型 CLI 工具：命令行调用各类 LLM 与可执行工具的 Agent 模式**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paulrobello/par_gpt 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 12（+1）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sterll/claude-terminal
 
-⭐ 85 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Sterll/claude-terminal) · [官网](https://claudeterminal.dev) · 个人维护
+⭐ 85 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Sterll/claude-terminal) · [官网](https://claudeterminal.dev) · 个人维护
 
 **管理 Claude Code 项目的跨平台桌面终端应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sterll/claude-terminal 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-16"]
     y-axis "stars" 80 --> 87
     line [81, 82, 84, 85, 86, 85, 85]
 ```
 
-2026-11-16 81 → 2026-12-15 85（+4）
+2026-11-17 81 → 2026-12-16 85（+4）
 
 
 ---

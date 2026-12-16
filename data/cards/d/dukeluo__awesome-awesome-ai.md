@@ -1,6 +1,6 @@
 # dukeluo/awesome-awesome-ai
 
-⭐ 139 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dukeluo/awesome-awesome-ai) · 个人维护 · 中文 README
+⭐ 139 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dukeluo/awesome-awesome-ai) · 个人维护 · 中文 README
 
 **AI 清单的清单：聚合各 AI 主题 awesome list 的导航目录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dukeluo/awesome-awesome-ai 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-10", "2026-12-16"]
     y-axis "stars" 138 --> 141
     line [139, 140, 139, 139]
 ```
 
-2026-11-16 139 → 2026-12-15 139（+0）
+2026-11-17 139 → 2026-12-16 139（+0）
 
 
 ---

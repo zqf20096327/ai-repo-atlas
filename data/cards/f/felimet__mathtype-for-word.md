@@ -1,6 +1,6 @@
 # felimet/mathtype-for-word
 
-⭐ 31 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/felimet/mathtype-for-word) · 个人维护 · 中文 README
+⭐ 31 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/felimet/mathtype-for-word) · 个人维护 · 中文 README
 
 **让 AI agent 在 Word/PowerPoint 中创建可编辑 MathType 公式的技能与 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "felimet/mathtype-for-word 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "felimet/mathtype-for-word 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 20 --> 32
-    line [21, 23, 24, 25, 27, 28, 29, 30, 31]
+    line [21, 23, 24, 25, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-16 21 → 2026-12-15 31（+10）
+2026-11-17 21 → 2026-12-16 31（+10）
 
 
 ---

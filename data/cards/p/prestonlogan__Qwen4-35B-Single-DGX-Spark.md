@@ -1,6 +1,6 @@
 # prestonlogan/Qwen4-35B-Single-DGX-Spark
 
-⭐ 32 · Python · 推送 2026-12-10 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
+⭐ 35 · Python · 推送 2026-12-10 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上以 vLLM 部署 Qwen4-35B-A3B 的运行配方**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prestonlogan/Qwen4-35B-Single-DGX-Spark 星数(近 8 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 34
-    line [4, 14, 17, 19, 23, 28, 29, 32]
+    title "prestonlogan/Qwen4-35B-Single-DGX-Spark 星数(近 9 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1 --> 38
+    line [4, 14, 17, 19, 23, 28, 29, 32, 35]
 ```
 
-2026-12-05 4 → 2026-12-15 32（+28）
+2026-12-05 4 → 2026-12-16 35（+31）
 
 
 ---

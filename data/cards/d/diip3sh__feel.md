@@ -1,6 +1,6 @@
 # diip3sh/feel
 
-⭐ 70 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/diip3sh/feel) · [官网](https://diip3sh.github.io/feel) · 个人维护
+⭐ 69 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/diip3sh/feel) · [官网](https://diip3sh.github.io/feel) · 个人维护
 
 **给 Claude Code 的物理动效技能：描述手感生成弹簧组件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "diip3sh/feel 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    title "diip3sh/feel 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-15", "2026-12-16"]
     y-axis "stars" 67 --> 71
-    line [68, 69, 70]
+    line [68, 69, 70, 69]
 ```
 
-2026-11-16 68 → 2026-12-15 70（+2）
+2026-11-17 68 → 2026-12-16 69（+1）
 
 
 ---

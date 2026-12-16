@@ -1,6 +1,6 @@
 # googleanalytics/google-analytics-mcp
 
-⭐ 3,977 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/googleanalytics/google-analytics-mcp) · 组织维护
+⭐ 3,984 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/googleanalytics/google-analytics-mcp) · 组织维护
 
 **让 Gemini/Claude 等 AI 助手查询 Google Analytics 数据的 MCP 服务器**
 
@@ -46,13 +46,13 @@ Google 官方提供的 MCP 服务器：通过 Google Analytics Admin API 与 Dat
 
 ```mermaid
 xychart-beta
-    title "googleanalytics/google-analytics-mcp 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3948 --> 3979
-    line [3950, 3958, 3968, 3972, 3977]
+    title "googleanalytics/google-analytics-mcp 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3947 --> 3987
+    line [3950, 3958, 3968, 3972, 3977, 3984]
 ```
 
-2026-12-10 3,950 → 2026-12-15 3,977（+27）
+2026-12-10 3,950 → 2026-12-16 3,984（+34）
 
 
 ---

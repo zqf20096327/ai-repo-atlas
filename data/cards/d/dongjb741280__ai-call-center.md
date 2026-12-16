@@ -1,6 +1,6 @@
 # dongjb741280/ai-call-center
 
-⭐ 115 · Java · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护 · 中文 README
+⭐ 112 · Java · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护 · 中文 README
 
 **面向企业客服/外呼业务的开源呼叫中心系统，可作为 AI 语音应用底座**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dongjb741280/ai-call-center 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-28", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-28", "2026-12-04", "2026-12-16"]
     y-axis "stars" 99 --> 116
-    line [100, 113, 114, 115, 115]
+    line [100, 113, 114, 115, 112]
 ```
 
-2026-11-16 100 → 2026-12-15 115（+15）
+2026-11-17 100 → 2026-12-16 112（+12）
 
 
 ---

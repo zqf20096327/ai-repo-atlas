@@ -1,6 +1,6 @@
 # LY2260879/scientific-illustrator-agent
 
-⭐ 307 · Python · 推送 2026-12-09 · [GitHub](https://github.com/LY2260879/scientific-illustrator-agent) · 个人维护 · 中文 README
+⭐ 310 · Python · 推送 2026-12-09 · [GitHub](https://github.com/LY2260879/scientific-illustrator-agent) · 个人维护 · 中文 README
 
 **让 AI Agent 在 Adobe Illustrator 中生成可编辑科研插图的技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LY2260879/scientific-illustrator-agent 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 298 --> 308
-    line [299, 303, 306, 307]
+    title "LY2260879/scientific-illustrator-agent 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 298 --> 311
+    line [299, 303, 306, 307, 310]
 ```
 
-2026-12-10 299 → 2026-12-15 307（+8）
+2026-12-10 299 → 2026-12-16 310（+11）
 
 
 ---

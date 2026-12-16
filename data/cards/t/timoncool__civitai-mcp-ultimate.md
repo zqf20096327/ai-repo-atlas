@@ -1,6 +1,6 @@
 # timoncool/civitai-mcp-ultimate
 
-⭐ 27 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/timoncool/civitai-mcp-ultimate) · [官网](https://pypi.org/project/civitai-mcp-ultimate/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/timoncool/civitai-mcp-ultimate) · [官网](https://pypi.org/project/civitai-mcp-ultimate/) · 个人维护
 
 **Civitai API 的 MCP 服务器：让 AI 助手搜索与下载模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "timoncool/civitai-mcp-ultimate 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-16 26 → 2026-12-15 27（+1）
+2026-11-17 26 → 2026-12-16 27（+1）
 
 
 ---

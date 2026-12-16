@@ -1,6 +1,6 @@
 # TDahlmann/canpp
 
-⭐ 98 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/TDahlmann/canpp) · 个人维护
+⭐ 97 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/TDahlmann/canpp) · 个人维护
 
 **面向 Windows 用户的 CAN 总线收发、仿真与分析 GUI 工具**
 
@@ -47,12 +47,12 @@ CAN++ 是一款免费的 Windows 桌面程序，用于接收、发送、仿真�
 ```mermaid
 xychart-beta
     title "TDahlmann/canpp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-07", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-07", "2026-12-10", "2026-12-16"]
     y-axis "stars" 94 --> 99
-    line [95, 96, 97, 98, 98]
+    line [95, 96, 97, 98, 97]
 ```
 
-2026-11-16 95 → 2026-12-15 98（+3）
+2026-11-17 95 → 2026-12-16 97（+2）
 
 
 ---

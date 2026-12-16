@@ -1,6 +1,6 @@
 # vanities/swiftbible
 
-⭐ 13 · Swift · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/vanities/swiftbible) · [官网](https://apps.apple.com/us/app/swiftbible/id6670373108) · 个人维护
+⭐ 13 · Swift · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/vanities/swiftbible) · [官网](https://apps.apple.com/us/app/swiftbible/id6670373108) · 个人维护
 
 **iOS/Android 开源圣经阅读应用，附 AI 注释功能**
 
@@ -46,12 +46,12 @@ SwiftUI（iOS）与 Jetpack Compose（Android）构建的开源圣经应用，�
 ```mermaid
 xychart-beta
     title "vanities/swiftbible 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

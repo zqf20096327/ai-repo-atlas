@@ -1,6 +1,6 @@
 # bandr-ai/opentrain
 
-⭐ 11 · Python · 推送 2026-12-13 · [GitHub](https://github.com/bandr-ai/opentrain) · 组织维护
+⭐ 11 · Python · 推送 2026-12-15 · [GitHub](https://github.com/bandr-ai/opentrain) · 组织维护
 
 **在私有仓库上微调专属编码智能体的训练工具**
 
@@ -46,12 +46,12 @@ OpenTrain 是面向开发者的开源后训练工具：读取本机多种编码�
 ```mermaid
 xychart-beta
     title "bandr-ai/opentrain 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-14 11 → 2026-12-15 11（+0）
+2026-12-14 11 → 2026-12-16 11（+0）
 
 
 ---

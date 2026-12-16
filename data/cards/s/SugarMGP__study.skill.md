@@ -1,6 +1,6 @@
 # SugarMGP/study.skill
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/SugarMGP/study.skill) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/SugarMGP/study.skill) · 组织维护 · 中文 README
 
 **Agent 技能包：让 AI 助手备课、带学并安排复习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SugarMGP/study.skill 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-16 20 → 2026-12-15 21（+1）
+2026-11-17 20 → 2026-12-16 22（+2）
 
 
 ---

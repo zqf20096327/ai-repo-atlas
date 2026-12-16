@@ -44,12 +44,12 @@ Pinecone 官方维护的 Rust SDK，供 Rust 开发者以代码方式访问 Pine
 ```mermaid
 xychart-beta
     title "pinecone-io/pinecone-rust-client 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SkywalkerJi/Clash-Rules
 
-⭐ 126 · GPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/SkywalkerJi/Clash-Rules) · 个人维护 · 中文 README
+⭐ 127 · GPL-3.0 · 推送 2026-09-10 · [GitHub](https://github.com/SkywalkerJi/Clash-Rules) · 个人维护 · 中文 README
 
 **自用 Clash 策略规则集合：覆盖游戏、AI 服务与加密货币分流**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SkywalkerJi/Clash-Rules 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 125 --> 127
-    line [126, 126]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 125 --> 128
+    line [126, 127]
 ```
 
-2026-11-16 126 → 2026-12-15 126（+0）
+2026-11-17 126 → 2026-12-16 127（+1）
 
 
 ---

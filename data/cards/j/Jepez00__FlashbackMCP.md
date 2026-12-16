@@ -1,6 +1,6 @@
 # Jepez00/FlashbackMCP
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Jepez00/FlashbackMCP) · 个人维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Jepez00/FlashbackMCP) · 个人维护
 
 **让 AI 客户端操控 Minecraft Flashback 回放剪辑的本地 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jepez00/FlashbackMCP 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 13
-    line [3, 4, 5, 8, 9, 10, 11, 12]
+    title "Jepez00/FlashbackMCP 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 15
+    line [3, 4, 5, 8, 9, 10, 11, 12, 14]
 ```
 
-2026-11-16 3 → 2026-12-15 12（+9）
+2026-11-17 3 → 2026-12-16 14（+11）
 
 
 ---

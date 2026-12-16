@@ -1,6 +1,6 @@
 # Kuberwastaken/picogpt
 
-⭐ 137 · HTML · 推送 2026-02-17 · [GitHub](https://github.com/Kuberwastaken/picogpt) · [官网](https://kuber.studio/picogpt/) · 个人维护
+⭐ 137 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/Kuberwastaken/picogpt) · [官网](https://kuber.studio/picogpt/) · 个人维护
 
 **可塞进二维码的极简 GPT：纯 JS 训练与推理实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kuberwastaken/picogpt 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-12", "2026-12-16"]
     y-axis "stars" 134 --> 138
     line [135, 136, 137, 137]
 ```
 
-2026-11-16 135 → 2026-12-15 137（+2）
+2026-11-17 135 → 2026-12-16 137（+2）
 
 
 ---

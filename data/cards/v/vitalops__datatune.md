@@ -1,6 +1,6 @@
 # vitalops/datatune
 
-⭐ 153 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/vitalops/datatune) · [官网](https://github.com/vitalops/datatune) · 组织维护
+⭐ 152 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/vitalops/datatune) · [官网](https://github.com/vitalops/datatune) · 组织维护
 
 **让 LLM/Agent 对超大规模数据做行级语义变换的 Python 库**
 
@@ -45,12 +45,12 @@ Datatune 是一个 Python 数据变换库，面向需要用 LLM 对大量数据�
 ```mermaid
 xychart-beta
     title "vitalops/datatune 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 152 --> 154
-    line [153, 153]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 151 --> 154
+    line [153, 152]
 ```
 
-2026-11-16 153 → 2026-12-15 153（+0）
+2026-11-17 153 → 2026-12-16 152（-1）
 
 
 ---

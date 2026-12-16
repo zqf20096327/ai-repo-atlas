@@ -1,6 +1,6 @@
 # SRN0129/Agenttrust
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/SRN0129/Agenttrust) · 个人维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/SRN0129/Agenttrust) · 个人维护
 
 **给企业开发者的 AI agent 零信任安全网关与审计基础设施**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SRN0129/Agenttrust 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-16"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-16 22 → 2026-12-15 24（+2）
+2026-11-17 22 → 2026-12-16 24（+2）
 
 
 ---

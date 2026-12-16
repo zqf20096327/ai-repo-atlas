@@ -1,6 +1,6 @@
 # Oriva-Foundation/maid
 
-⭐ 16 · Dart · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Oriva-Foundation/maid) · 组织维护
+⭐ 17 · Dart · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Oriva-Foundation/maid) · 组织维护
 
 **AI 文档阅读器：用 LLM 对 PDF/Docs 摘要、高亮与交互**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Oriva-Foundation/maid 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

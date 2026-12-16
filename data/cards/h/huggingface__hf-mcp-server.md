@@ -1,6 +1,6 @@
 # huggingface/hf-mcp-server
 
-⭐ 330 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
+⭐ 331 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
 **把 LLM 客户端连接到 Hugging Face Hub 与 Gradio 应用的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Hugging Face 官方 MCP 服务器，让 Claude Desktop/claude.ai、Claude Code�
 ```mermaid
 xychart-beta
     title "huggingface/hf-mcp-server 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 318 --> 332
-    line [319, 321, 322, 323, 325, 324, 325, 326, 329, 331, 330, 330]
+    line [319, 321, 322, 323, 325, 324, 325, 326, 329, 331, 330, 331]
 ```
 
-2026-11-16 319 → 2026-12-15 330（+11）
+2026-11-17 319 → 2026-12-16 331（+12）
 
 
 ---

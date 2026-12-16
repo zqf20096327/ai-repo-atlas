@@ -1,6 +1,6 @@
 # Cryolite/kanachan
 
-⭐ 348 · Python · 推送 2026-11-14 · [GitHub](https://github.com/Cryolite/kanachan) · 个人维护 · 中文 README
+⭐ 347 · Python · 推送 2026-11-14 · [GitHub](https://github.com/Cryolite/kanachan) · 个人维护 · 中文 README
 
 **日本立直麻将 AI 训练框架（含标注、模拟器与训练程序）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cryolite/kanachan 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 346 --> 350
-    line [347, 348, 349, 348, 348]
+    line [347, 348, 349, 348, 347]
 ```
 
-2026-11-16 347 → 2026-12-15 348（+1）
+2026-11-17 347 → 2026-12-16 347（+0）
 
 
 ---

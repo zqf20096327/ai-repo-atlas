@@ -1,6 +1,6 @@
 # xeronsh/KomaSlate
 
-⭐ 414 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/xeronsh/KomaSlate) · [官网](https://xeronsh.github.io/KomaSlate/) · 个人维护 · 中文 README
+⭐ 414 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/xeronsh/KomaSlate) · [官网](https://xeronsh.github.io/KomaSlate/) · 个人维护 · 中文 README
 
 **面向创作者的本地优先 AI 分镜与短片制作工作室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xeronsh/KomaSlate 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-15"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-16"]
     y-axis "stars" 412 --> 415
     line [413, 414, 414]
 ```
 
-2026-11-08 413 → 2026-12-15 414（+1）
+2026-11-08 413 → 2026-12-16 414（+1）
 
 
 ---

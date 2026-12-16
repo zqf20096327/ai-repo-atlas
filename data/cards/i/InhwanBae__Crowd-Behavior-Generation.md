@@ -45,12 +45,12 @@ Continuous Locomotive Crowd Behavior Generation（CVPR 2025）官方实现，含
 ```mermaid
 xychart-beta
     title "InhwanBae/Crowd-Behavior-Generation 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-16 54 → 2026-12-15 54（+0）
+2026-11-17 54 → 2026-12-16 54（+0）
 
 
 ---

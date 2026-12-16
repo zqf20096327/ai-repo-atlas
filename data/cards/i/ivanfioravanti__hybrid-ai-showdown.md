@@ -1,6 +1,6 @@
 # ivanfioravanti/hybrid-ai-showdown
 
-⭐ 4 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ivanfioravanti/hybrid-ai-showdown) · [官网](https://ivanfioravanti.github.io/hybrid-ai-showdown/) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ivanfioravanti/hybrid-ai-showdown) · [官网](https://ivanfioravanti.github.io/hybrid-ai-showdown/) · 个人维护
 
 **本地与前沿模型混合 AI 的基准对比与解谜游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ivanfioravanti/hybrid-ai-showdown 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-14 4 → 2026-12-15 4（+0）
+2026-12-14 4 → 2026-12-16 5（+1）
 
 
 ---

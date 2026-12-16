@@ -1,6 +1,6 @@
 # dadwritestech/parmanu
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dadwritestech/parmanu) · [官网](https://parmanu.dev) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dadwritestech/parmanu) · [官网](https://parmanu.dev) · 个人维护
 
 **面向小型本地开放权重模型的终端编码 Agent**
 
@@ -47,12 +47,12 @@ parmanu 是一个命令行编码 Agent，目标是让 9B 级小型本地模型�
 ```mermaid
 xychart-beta
     title "dadwritestech/parmanu 星数(近 7 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 4 --> 15
-    line [5, 9, 8, 9, 10, 14, 14]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 4 --> 16
+    line [5, 9, 8, 9, 10, 14, 15]
 ```
 
-2026-12-06 5 → 2026-12-15 14（+9）
+2026-12-06 5 → 2026-12-16 15（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lightning-AI/torchmetrics
 
-⭐ 2,487 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Lightning-AI/torchmetrics) · [官网](https://lightning.ai/docs/torchmetrics/) · 组织维护
+⭐ 2,488 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Lightning-AI/torchmetrics) · [官网](https://lightning.ai/docs/torchmetrics/) · 组织维护
 
 **为 PyTorch 开发者提供 100+ 机器学习指标实现与自定义 API**
 
@@ -46,12 +46,12 @@ TorchMetrics 是面向 PyTorch 应用的机器学习指标库，提供 100+ 覆�
 ```mermaid
 xychart-beta
     title "Lightning-AI/torchmetrics 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2482 --> 2488
-    line [2484, 2485, 2483, 2485, 2486, 2487, 2487]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 2482 --> 2489
+    line [2484, 2485, 2483, 2485, 2486, 2487, 2488]
 ```
 
-2026-11-16 2,484 → 2026-12-15 2,487（+3）
+2026-11-17 2,484 → 2026-12-16 2,488（+4）
 
 
 ---

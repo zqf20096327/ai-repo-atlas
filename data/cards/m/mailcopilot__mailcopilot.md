@@ -1,6 +1,6 @@
 # mailcopilot/mailcopilot
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mailcopilot/mailcopilot) · [官网](https://mailcopilot.io) · 组织维护
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mailcopilot/mailcopilot) · [官网](https://mailcopilot.io) · 组织维护
 
 **AI 助手集成的开源桌面邮件客户端，通过 IMAP/SMTP 接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mailcopilot/mailcopilot 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    title "mailcopilot/mailcopilot 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-27", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 16]
 ```
 
-2026-11-18 10 → 2026-12-15 13（+3）
+2026-11-18 10 → 2026-12-16 16（+6）
 
 
 ---

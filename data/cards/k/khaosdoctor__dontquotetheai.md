@@ -1,6 +1,6 @@
 # khaosdoctor/dontquotetheai
 
-⭐ 180 · HTML · MIT · 推送 2026-09-27 · [GitHub](https://github.com/khaosdoctor/dontquotetheai) · [官网](https://dontquotetheai.com) · 个人维护
+⭐ 179 · HTML · MIT · 推送 2026-09-27 · [GitHub](https://github.com/khaosdoctor/dontquotetheai) · [官网](https://dontquotetheai.com) · 个人维护
 
 **讽刺网站：发给直接粘贴 AI 长回答而不读的人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khaosdoctor/dontquotetheai 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16"]
     y-axis "stars" 177 --> 181
-    line [178, 179, 178, 179, 180, 179, 180, 180]
+    line [178, 179, 178, 179, 180, 179, 180, 179]
 ```
 
-2026-11-16 178 → 2026-12-15 180（+2）
+2026-11-17 178 → 2026-12-16 179（+1）
 
 
 ---

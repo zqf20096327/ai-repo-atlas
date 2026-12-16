@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-HarmonyOS
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-HarmonyOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-HarmonyOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **HarmonyOS 实时交互视频生成 SDK：接入 Xmax 模型 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-HarmonyOS 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    line [39, 40, 39]
 ```
 
-2026-11-16 39 → 2026-12-15 40（+1）
+2026-11-17 39 → 2026-12-16 39（+0）
 
 
 ---

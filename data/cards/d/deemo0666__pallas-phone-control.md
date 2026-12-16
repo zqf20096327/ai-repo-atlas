@@ -45,12 +45,12 @@ Pallas Agent（TestFlight）的可选插件，让 AI 通过无障碍树、OCR �
 ```mermaid
 xychart-beta
     title "deemo0666/pallas-phone-control 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-12 22 → 2026-12-15 22（+0）
+2026-12-12 22 → 2026-12-16 22（+0）
 
 
 ---

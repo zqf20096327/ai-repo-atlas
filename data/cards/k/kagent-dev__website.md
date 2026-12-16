@@ -1,6 +1,6 @@
 # kagent-dev/website
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/kagent-dev/website) · [官网](https://kagent.dev) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kagent-dev/website) · [官网](https://kagent.dev) · 组织维护
 
 **Kubernetes 原生 AI agent 框架 kagent 的官网与文档仓库**
 
@@ -43,12 +43,12 @@ kagent-dev/kagent 项目的网站与文档仓库，内容为 kagent 框架的介
 ```mermaid
 xychart-beta
     title "kagent-dev/website 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 23（+0）
 
 
 ---

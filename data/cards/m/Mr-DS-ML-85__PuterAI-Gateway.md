@@ -1,6 +1,6 @@
 # Mr-DS-ML-85/PuterAI-Gateway
 
-⭐ 15 · HTML · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Mr-DS-ML-85/PuterAI-Gateway) · [官网](http://putergatewayai.devforge.qzz.io/) · 个人维护
+⭐ 16 · HTML · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Mr-DS-ML-85/PuterAI-Gateway) · [官网](http://putergatewayai.devforge.qzz.io/) · 个人维护
 
 **通过浏览器 Puter.js 免 API key 调用五个前沿模型的 OpenAI 兼容网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mr-DS-ML-85/PuterAI-Gateway 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-21", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 11 --> 16
-    line [13, 12, 14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-21", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 11 --> 17
+    line [13, 12, 14, 15, 16]
 ```
 
-2026-10-31 13 → 2026-12-15 15（+2）
+2026-11-01 13 → 2026-12-16 16（+3）
 
 
 ---

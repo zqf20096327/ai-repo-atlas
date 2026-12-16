@@ -1,6 +1,6 @@
 # ALLENYEUNG365/AI-GO-Community-English-Learning
 
-⭐ 47 · TypeScript · 推送 2026-09-13 · [GitHub](https://github.com/ALLENYEUNG365/AI-GO-Community-English-Learning) · [官网](https://english-learning-circle.vercel.app) · 个人维护
+⭐ 44 · TypeScript · 推送 2026-09-13 · [GitHub](https://github.com/ALLENYEUNG365/AI-GO-Community-English-Learning) · [官网](https://english-learning-circle.vercel.app) · 个人维护
 
 **面向职业教育与终身学习者的社区英语学习平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ALLENYEUNG365/AI-GO-Community-English-Learning 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 43 --> 48
+    line [47, 44]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 44（-3）
 
 
 ---

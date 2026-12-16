@@ -1,6 +1,6 @@
 # shiquda/SpotAsk
 
-⭐ 25 · Swift · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/shiquda/SpotAsk) · [官网](https://shiquda.github.io/SpotAsk/) · 个人维护 · 中文 README
+⭐ 26 · Swift · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/shiquda/SpotAsk) · [官网](https://shiquda.github.io/SpotAsk/) · 个人维护 · 中文 README
 
 **macOS 菜单栏 AI 助手：快捷键唤起提问并路由到多端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shiquda/SpotAsk 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-16 24 → 2026-12-15 25（+1）
+2026-11-17 24 → 2026-12-16 26（+2）
 
 
 ---

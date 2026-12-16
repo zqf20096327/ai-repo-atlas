@@ -1,6 +1,6 @@
 # nirholas/defi-agents
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nirholas/defi-agents) · [官网](https://sperax.click/docs/) · 个人维护
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/nirholas/defi-agents) · [官网](https://sperax.click/docs/) · 个人维护
 
 **DeFi/Crypto AI agent 定义库：42 个 agent 的 JSON API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nirholas/defi-agents 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-23", "2026-11-08", "2026-12-15"]
+    x-axis ["2026-10-18", "2026-10-23", "2026-11-08", "2026-12-16"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-10-18 35 → 2026-12-15 37（+2）
+2026-10-18 35 → 2026-12-16 37（+2）
 
 
 ---

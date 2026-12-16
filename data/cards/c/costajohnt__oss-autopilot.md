@@ -1,6 +1,6 @@
 # costajohnt/oss-autopilot
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
 
 **面向开源贡献者的 PR/issue 管理 autopilot：Claude Code 插件+MCP+CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "costajohnt/oss-autopilot 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 29 --> 35
-    line [30, 31, 33, 34, 34]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 29 --> 36
+    line [30, 31, 33, 34, 35]
 ```
 
-2026-11-16 30 → 2026-12-15 34（+4）
+2026-11-17 30 → 2026-12-16 35（+5）
 
 
 ---

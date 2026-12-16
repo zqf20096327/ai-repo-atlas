@@ -1,6 +1,6 @@
 # ziweiknows/ziwei-chat
 
-⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ziweiknows/ziwei-chat) · [官网](https://ziweichat.vercel.app/) · 组织维护 · 中文 README
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/ziweiknows/ziwei-chat) · [官网](https://ziweichat.vercel.app/) · 组织维护 · 中文 README
 
 **开源紫微斗数对话 Agent：基于确定性排盘事实的可追溯问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ziweiknows/ziwei-chat 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 37 --> 41
+    line [39, 40, 38]
 ```
 
-2026-11-16 39 → 2026-12-15 40（+1）
+2026-11-17 39 → 2026-12-16 38（-1）
 
 
 ---

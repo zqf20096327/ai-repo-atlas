@@ -1,6 +1,6 @@
 # hshatti/Envision
 
-⭐ 33 · Pascal · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hshatti/Envision) · 个人维护
+⭐ 33 · Pascal · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hshatti/Envision) · 个人维护
 
 **纯 Pascal 编写的 FLUX2/ZImage 文生图推理引擎，供 Delphi/FPC/Lazarus 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hshatti/Envision 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-16 32 → 2026-12-15 33（+1）
+2026-11-17 32 → 2026-12-16 33（+1）
 
 
 ---

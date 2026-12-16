@@ -44,12 +44,12 @@ ICLR 2026 论文 Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detect
 ```mermaid
 xychart-beta
     title "ymxlzgy/FoundAD 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-16"]
     y-axis "stars" 109 --> 114
     line [110, 111, 112, 113, 113]
 ```
 
-2026-11-16 110 → 2026-12-15 113（+3）
+2026-11-17 110 → 2026-12-16 113（+3）
 
 
 ---

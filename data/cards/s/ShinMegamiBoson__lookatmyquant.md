@@ -1,6 +1,6 @@
 # ShinMegamiBoson/lookatmyquant
 
-⭐ 1,152 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
+⭐ 1,248 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
 **量化编译器与 MLX/CUDA/Swift 运行时：把大模型压进预算**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShinMegamiBoson/lookatmyquant 星数(近 8 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 743 --> 1189
-    line [780, 803, 813, 837, 970, 1060, 1099, 1152]
+    title "ShinMegamiBoson/lookatmyquant 星数(近 9 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 734 --> 1294
+    line [780, 803, 813, 837, 970, 1060, 1099, 1152, 1248]
 ```
 
-2026-12-06 780 → 2026-12-15 1,152（+372）
+2026-12-06 780 → 2026-12-16 1,248（+468）
 
 
 ---

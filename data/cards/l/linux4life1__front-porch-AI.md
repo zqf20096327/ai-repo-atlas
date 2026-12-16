@@ -1,6 +1,6 @@
 # linux4life1/front-porch-AI
 
-⭐ 102 · Dart · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
+⭐ 102 · Dart · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
 
 **本地优先的角色聊天与 roleplay 桌面应用，内置 Realism Engine**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "linux4life1/front-porch-AI 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15"]
+    title "linux4life1/front-porch-AI 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 91 --> 103
-    line [92, 93, 95, 96, 97, 98, 101, 102]
+    line [92, 93, 95, 96, 97, 98, 101, 102, 102]
 ```
 
-2026-11-16 92 → 2026-12-15 102（+10）
+2026-11-17 92 → 2026-12-16 102（+10）
 
 
 ---

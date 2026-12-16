@@ -1,6 +1,6 @@
 # Neyt/How-To-Backtest-Correctly
 
-⭐ 19 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/Neyt/How-To-Backtest-Correctly) · 个人维护
+⭐ 21 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/Neyt/How-To-Backtest-Correctly) · 个人维护
 
 **量化回测方法论库：实现 AFML 的标签、CV 与统计检验工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Neyt/How-To-Backtest-Correctly 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 20
-    line [18, 19]
+    title "Neyt/How-To-Backtest-Correctly 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 21]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 21（+3）
 
 
 ---

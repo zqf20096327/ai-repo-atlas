@@ -1,6 +1,6 @@
 # lucidrains/SRT-H
 
-⭐ 30 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
 
 **斯坦福/约翰霍普金斯 SRT-H 手术机器人模型架构实现**
 
@@ -43,12 +43,12 @@ lucidrains 对 Stanford / Johns Hopkins 提出的 SRT-H（A Hierarchical Framewo
 ```mermaid
 xychart-beta
     title "lucidrains/SRT-H 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 30（+0）
 
 
 ---

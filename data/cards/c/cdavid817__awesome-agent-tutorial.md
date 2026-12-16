@@ -1,6 +1,6 @@
 # cdavid817/awesome-agent-tutorial
 
-⭐ 60 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/cdavid817/awesome-agent-tutorial) · 个人维护 · 中文 README
+⭐ 61 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/cdavid817/awesome-agent-tutorial) · 个人维护 · 中文 README
 
 **面向转型工程师的企业级 Agent 工程化中文教程（27 章+贯穿项目）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cdavid817/awesome-agent-tutorial 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 46 --> 61
-    line [47, 48, 49, 50, 51, 52, 53, 54, 56, 59, 60]
+    title "cdavid817/awesome-agent-tutorial 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 46 --> 62
+    line [47, 48, 49, 50, 51, 52, 53, 54, 56, 59, 60, 61]
 ```
 
-2026-11-16 47 → 2026-12-15 60（+13）
+2026-11-17 47 → 2026-12-16 61（+14）
 
 
 ---

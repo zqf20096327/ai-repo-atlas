@@ -1,6 +1,6 @@
 # asgard-ai-platform/skills
 
-⭐ 252 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/asgard-ai-platform/skills) · [官网](https://vault.asgard-ai.com/skills/) · 组织维护 · 中文 README
+⭐ 253 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/asgard-ai-platform/skills) · [官网](https://vault.asgard-ai.com/skills/) · 组织维护 · 中文 README
 
 **301 個開源 coding agent skills 知識庫，覆蓋 22 個領域方法論**
 
@@ -45,12 +45,12 @@ Asgard AI Platform 的技能原料庫：收錄 301 個獨立 SKILL.md 格式的 
 ```mermaid
 xychart-beta
     title "asgard-ai-platform/skills 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 247 --> 253
-    line [248, 249, 250, 251, 252, 252]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 247 --> 254
+    line [248, 249, 250, 251, 252, 253]
 ```
 
-2026-11-16 248 → 2026-12-15 252（+4）
+2026-11-17 248 → 2026-12-16 253（+5）
 
 
 ---

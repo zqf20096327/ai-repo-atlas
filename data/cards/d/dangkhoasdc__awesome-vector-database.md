@@ -1,6 +1,6 @@
 # dangkhoasdc/awesome-vector-database
 
-⭐ 362 · CC0-1.0 · 推送 2026-11-06 · [GitHub](https://github.com/dangkhoasdc/awesome-vector-database) · 个人维护
+⭐ 363 · CC0-1.0 · 推送 2026-11-06 · [GitHub](https://github.com/dangkhoasdc/awesome-vector-database) · 个人维护
 
 **向量数据库与向量检索领域资源的策展清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dangkhoasdc/awesome-vector-database 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-12", "2026-12-16"]
     y-axis "stars" 361 --> 364
-    line [362, 363, 362, 362]
+    line [362, 363, 362, 363]
 ```
 
-2026-11-16 362 → 2026-12-15 362（+0）
+2026-11-17 362 → 2026-12-16 363（+1）
 
 
 ---

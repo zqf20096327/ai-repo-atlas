@@ -1,6 +1,6 @@
 # KeWang0622/agent-zero-to-hero
 
-⭐ 58 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/KeWang0622/agent-zero-to-hero) · [官网](https://github.com/KeWang0622/agent-zero-to-hero) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/KeWang0622/agent-zero-to-hero) · [官网](https://github.com/KeWang0622/agent-zero-to-hero) · 个人维护 · 中文 README
 
 **从零构建 agent harness 的 Python 教学课程（20+3 课）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KeWang0622/agent-zero-to-hero 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 54 --> 59
-    line [55, 56, 58, 57, 58]
+    title "KeWang0622/agent-zero-to-hero 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 54 --> 60
+    line [55, 56, 58, 57, 58, 59]
 ```
 
-2026-11-16 55 → 2026-12-15 58（+3）
+2026-11-17 55 → 2026-12-16 59（+4）
 
 
 ---

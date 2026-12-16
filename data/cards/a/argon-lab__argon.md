@@ -1,6 +1,6 @@
 # argon-lab/argon
 
-⭐ 185 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
+⭐ 185 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
 
 **为 AI agent 提供可分支、可合并的 MongoDB 沙盒数据库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "argon-lab/argon 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 178 --> 186
     line [179, 180, 181, 182, 183, 185, 185]
 ```
 
-2026-11-16 179 → 2026-12-15 185（+6）
+2026-11-17 179 → 2026-12-16 185（+6）
 
 
 ---

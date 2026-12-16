@@ -1,6 +1,6 @@
 # piyook/llm-mock
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/piyook/llm-mock) · [官网](https://www.npmjs.com/package/llmock) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/piyook/llm-mock) · [官网](https://www.npmjs.com/package/llmock) · 个人维护
 
 **本地模拟 LLM API 的测试服务器，OpenAI/Claude 格式兼容**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "piyook/llm-mock 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 23 --> 27
     line [24, 26, 26]
 ```
 
-2026-11-16 24 → 2026-12-15 26（+2）
+2026-11-17 24 → 2026-12-16 26（+2）
 
 
 ---

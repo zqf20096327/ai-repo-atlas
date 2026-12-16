@@ -1,6 +1,6 @@
 # chenweil/skillcaddy
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenweil/skillcaddy) · [官网](https://skillcaddy.51ai.vip) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chenweil/skillcaddy) · [官网](https://skillcaddy.51ai.vip) · 个人维护 · 中文 README
 
 **本地 AI 技能中央库：按需 symlink 到各项目与 agent 目录**
 
@@ -47,12 +47,12 @@ Node.js 工具，用一个库目录（official/github/personal/archived 四类�
 ```mermaid
 xychart-beta
     title "chenweil/skillcaddy 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-09", "2026-12-16"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-16 31 → 2026-12-15 33（+2）
+2026-11-17 31 → 2026-12-16 33（+2）
 
 
 ---

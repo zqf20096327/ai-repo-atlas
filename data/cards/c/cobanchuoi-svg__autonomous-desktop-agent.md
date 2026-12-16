@@ -1,6 +1,6 @@
 # cobanchuoi-svg/autonomous-desktop-agent
 
-⭐ 5 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/cobanchuoi-svg/autonomous-desktop-agent) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cobanchuoi-svg/autonomous-desktop-agent) · 个人维护
 
 **面向 Windows 桌面的自主自动化 Agent，本地 OCR 加可选 LLM 路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cobanchuoi-svg/autonomous-desktop-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-16 5 → 2026-12-15 5（+0）
+2026-11-17 5 → 2026-12-16 5（+0）
 
 
 ---

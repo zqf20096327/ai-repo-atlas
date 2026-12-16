@@ -1,6 +1,6 @@
 # Lionheart005/FluidForge
 
-⭐ 20 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Lionheart005/FluidForge) · 个人维护
+⭐ 20 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Lionheart005/FluidForge) · 个人维护
 
 **为工程师用代码生成形状并跑 CFD 求解与自动优化**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lionheart005/FluidForge 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "Lionheart005/FluidForge 星数(近 5 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 9 --> 21
-    line [10, 18, 19, 20]
+    line [10, 18, 19, 20, 20]
 ```
 
-2026-12-07 10 → 2026-12-15 20（+10）
+2026-12-07 10 → 2026-12-16 20（+10）
 
 
 ---

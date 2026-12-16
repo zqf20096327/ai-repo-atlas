@@ -1,6 +1,6 @@
 # phonny40rowle/rag-search
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/phonny40rowle/rag-search) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/phonny40rowle/rag-search) · 个人维护
 
 **自托管的 RAG 搜索 API：联网检索、抽取、嵌入与答案生成**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "phonny40rowle/rag-search 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 25 --> 53
-    line [51, 29, 28, 27, 27]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 23 --> 53
+    line [51, 29, 28, 27, 25]
 ```
 
-2026-11-16 51 → 2026-12-15 27（-24）
+2026-11-17 51 → 2026-12-16 25（-26）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/RepoLaunch
 
-⭐ 217 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/RepoLaunch) · [官网](https://repolaunch.github.io/) · 组织维护
+⭐ 212 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/RepoLaunch) · [官网](https://repolaunch.github.io/) · 组织维护
 
 **为 coding agent 自动构建仓库运行与测试环境的工具**
 
@@ -45,13 +45,13 @@ RepoLaunch 给定仓库与 commit，在容器中构建项目并产出可复用�
 
 ```mermaid
 xychart-beta
-    title "microsoft/RepoLaunch 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 215 --> 218
-    line [216, 217]
+    title "microsoft/RepoLaunch 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 211 --> 218
+    line [216, 217, 212]
 ```
 
-2026-12-14 216 → 2026-12-15 217（+1）
+2026-12-14 216 → 2026-12-16 212（-4）
 
 
 ---

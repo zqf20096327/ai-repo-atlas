@@ -1,6 +1,6 @@
 # Tairitsua/Monica
 
-⭐ 18 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Tairitsua/Monica) · [官网](https://monica.dpdns.org/) · 个人维护 · 中文 README
+⭐ 18 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Tairitsua/Monica) · [官网](https://monica.dpdns.org/) · 个人维护 · 中文 README
 
 **面向 agent 驱动开发的模块化 .NET 后端基础设施框架**
 
@@ -45,12 +45,12 @@ Monica 是 .NET 模块化基础设施库集合：通过 AddMonica 回调构建�
 ```mermaid
 xychart-beta
     title "Tairitsua/Monica 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-16 17 → 2026-12-15 18（+1）
+2026-11-17 17 → 2026-12-16 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark) · 个人维护
 
 **在双 DGX Spark 节点上部署 DeepSeek-V4.1-Flash 的脚本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-16 11 → 2026-12-15 12（+1）
+2026-11-17 11 → 2026-12-16 13（+2）
 
 
 ---

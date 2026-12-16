@@ -1,6 +1,6 @@
 # bhanuprassad/lifefetch
 
-⭐ 27 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bhanuprassad/lifefetch) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bhanuprassad/lifefetch) · [官网](https://bhanupilleti.dev/#projects) · 个人维护
 
 **Linux/macOS CLI 工具：评估硬件寿命与本地 LLM/游戏运行能力**
 
@@ -45,12 +45,12 @@ Rust 编写的零依赖 CLI 二进制，读取系统硬件信息（DMI/SMBIOS、
 ```mermaid
 xychart-beta
     title "bhanuprassad/lifefetch 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 29
-    line [6, 24, 27, 27]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 4 --> 30
+    line [6, 24, 27, 28]
 ```
 
-2026-12-12 6 → 2026-12-15 27（+21）
+2026-12-12 6 → 2026-12-16 28（+22）
 
 
 ---

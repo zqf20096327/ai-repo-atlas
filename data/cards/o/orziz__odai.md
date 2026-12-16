@@ -1,6 +1,6 @@
 # orziz/odai
 
-⭐ 131 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/orziz/odai) · 个人维护 · 中文 README
+⭐ 131 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/orziz/odai) · 个人维护 · 中文 README
 
 **AI agent 通用任务治理框架：治理执行到可验证交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "orziz/odai 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-12-16"]
     y-axis "stars" 130 --> 134
     line [133, 132, 131, 131]
 ```
 
-2026-11-16 133 → 2026-12-15 131（-2）
+2026-11-17 133 → 2026-12-16 131（-2）
 
 
 ---

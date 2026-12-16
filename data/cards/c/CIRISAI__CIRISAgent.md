@@ -1,6 +1,6 @@
 # CIRISAI/CIRISAgent
 
-⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 个人维护
+⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 个人维护
 
 **可审计的伦理 AI 助手，支持自托管与移动端**
 
@@ -47,12 +47,12 @@ CIRIS 是一个开源 AI 助手：在每次响应外包一层推理管线，依�
 ```mermaid
 xychart-beta
     title "CIRISAI/CIRISAgent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 57 --> 60
     line [59, 58, 58]
 ```
 
-2026-11-16 59 → 2026-12-15 58（-1）
+2026-11-17 59 → 2026-12-16 58（-1）
 
 
 ---

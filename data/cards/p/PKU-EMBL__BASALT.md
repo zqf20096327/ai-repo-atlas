@@ -1,6 +1,6 @@
 # PKU-EMBL/BASALT
 
-⭐ 230 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/PKU-EMBL/BASALT) · [官网](https://basalt-guide.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 221 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/PKU-EMBL/BASALT) · [官网](https://basalt-guide.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **宏基因组分箱工具包：从组装与测序数据恢复并精修 MAGs**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PKU-EMBL/BASALT 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 227 --> 231
-    line [228, 229, 230, 230]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 220 --> 231
+    line [228, 229, 230, 221]
 ```
 
-2026-11-16 228 → 2026-12-15 230（+2）
+2026-11-17 228 → 2026-12-16 221（-7）
 
 
 ---

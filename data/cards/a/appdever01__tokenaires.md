@@ -1,6 +1,6 @@
 # appdever01/tokenaires
 
-⭐ 40 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/appdever01/tokenaires) · [官网](https://tokenaires.cc) · 个人维护
+⭐ 41 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/appdever01/tokenaires) · [官网](https://tokenaires.cc) · 个人维护
 
 **按 AI token 消耗量给开发者排名的 CLI 与榜单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "appdever01/tokenaires 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 35 --> 41
-    line [36, 37, 38, 39, 40, 40]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 35 --> 42
+    line [36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-16 36 → 2026-12-15 40（+4）
+2026-11-17 36 → 2026-12-16 41（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # kirkchinese/Diffable_Drone_Pytorch3D
 
-⭐ 11 · Jupyter Notebook · GPL-3.0 · 推送 2026-08-29 · [GitHub](https://github.com/kirkchinese/Diffable_Drone_Pytorch3D) · 个人维护 · 中文 README
+⭐ 11 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kirkchinese/Diffable_Drone_Pytorch3D) · 个人维护 · 中文 README
 
 **可微分仿真无人机避障训练器：梯度下降训练视觉飞行策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kirkchinese/Diffable_Drone_Pytorch3D 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-16"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-15 11（+1）
+2026-11-30 10 → 2026-12-16 11（+1）
 
 
 ---

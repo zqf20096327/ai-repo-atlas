@@ -1,6 +1,6 @@
 # x1zzdev/Xazz
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/x1zzdev/Xazz) · 个人维护 · 中文 README
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/x1zzdev/Xazz) · 个人维护 · 中文 README
 
 **Rust 编写的 AI 管线治理 DSL：编译期类型安全与安全护栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "x1zzdev/Xazz 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

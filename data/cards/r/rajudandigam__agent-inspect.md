@@ -1,6 +1,6 @@
 # rajudandigam/agent-inspect
 
-⭐ 223 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
+⭐ 223 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
 
 **TypeScript AI agent 的本地轨迹调试与 CI 检查工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rajudandigam/agent-inspect 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 211 --> 224
     line [212, 213, 214, 215, 221, 222, 223, 223]
 ```
 
-2026-11-16 212 → 2026-12-15 223（+11）
+2026-11-17 212 → 2026-12-16 223（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # KorroAi/kinloom
 
-⭐ 6 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/KorroAi/kinloom) · [官网](https://korrocorp.com/devlog/kinloom) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给游戏开发者提供可接入任意引擎与模型的 AI NPC/内容生成 SDK**
 
@@ -11,7 +11,7 @@ Kinloom 是面向游戏开发的 AI 集成工具：提供 decide/create/chat/act
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

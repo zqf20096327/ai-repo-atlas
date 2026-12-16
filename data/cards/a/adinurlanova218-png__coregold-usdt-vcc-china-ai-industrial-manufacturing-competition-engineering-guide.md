@@ -1,6 +1,6 @@
 # adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide
 
-⭐ 32 · 推送 2026-12-10 · [GitHub](https://github.com/adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 55 · 推送 2026-12-10 · [GitHub](https://github.com/adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向科创团队与工业 AI 工程师的 CoreGold 虚拟卡使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 24 --> 33
-    line [25, 32, 32]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 22 --> 58
+    line [25, 32, 55]
 ```
 
-2026-12-13 25 → 2026-12-15 32（+7）
+2026-12-13 25 → 2026-12-16 55（+30）
 
 
 ---

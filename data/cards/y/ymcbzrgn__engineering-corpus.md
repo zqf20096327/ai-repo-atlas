@@ -1,6 +1,6 @@
 # ymcbzrgn/engineering-corpus
 
-⭐ 8 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ymcbzrgn/engineering-corpus) · [官网](https://engineeringcorpus.com) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ymcbzrgn/engineering-corpus) · [官网](https://engineeringcorpus.com) · 个人维护
 
 **面向编码 agent 的本地代码语料研究工具，每条引用附精确出处回执**
 
@@ -46,12 +46,12 @@ MCP server 与 CLI：对用户选定的公开 GitHub 仓库建索引（浅克隆
 ```mermaid
 xychart-beta
     title "ymcbzrgn/engineering-corpus 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 2 --> 9
     line [3, 5, 6, 7, 8, 8]
 ```
 
-2026-11-27 3 → 2026-12-15 8（+5）
+2026-11-27 3 → 2026-12-16 8（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # tenstorrent/vllm-tt-plugin
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/tenstorrent/vllm-tt-plugin) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tenstorrent/vllm-tt-plugin) · 组织维护
 
 **将 Tenstorrent 硬件接入 vLLM 的后端插件，面向 TT 设备做 LLM 推理**
 
@@ -46,12 +46,12 @@ vLLM TT Plugin 通过 vLLM 标准插件机制把 Tenstorrent 硬件注册为 vLL
 ```mermaid
 xychart-beta
     title "tenstorrent/vllm-tt-plugin 星数(近 6 点)"
-    x-axis ["2026-10-20", "2026-10-28", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-10-21", "2026-10-28", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-16"]
     y-axis "stars" 10 --> 21
     line [18, 19, 18, 20, 11, 11]
 ```
 
-2026-10-20 18 → 2026-12-15 11（-7）
+2026-10-21 18 → 2026-12-16 11（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # oyi77/1ai-skills
 
-⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oyi77/1ai-skills) · [官网](https://oyi77.github.io/1ai-skills) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oyi77/1ai-skills) · [官网](https://oyi77.github.io/1ai-skills) · 个人维护
 
 **面向 AI agent 的技能库：1188 个跨 19 类工作流技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oyi77/1ai-skills 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 17 --> 21
+    line [19, 18, 19, 20]
 ```
 
-2026-11-14 19 → 2026-12-15 19（+0）
+2026-11-15 19 → 2026-12-16 20（+1）
 
 
 ---

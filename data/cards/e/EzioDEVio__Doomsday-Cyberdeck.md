@@ -1,6 +1,6 @@
 # EzioDEVio/Doomsday-Cyberdeck
 
-⭐ 30 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/EzioDEVio/Doomsday-Cyberdeck) · 个人维护
+⭐ 31 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/EzioDEVio/Doomsday-Cyberdeck) · 个人维护
 
 **基于树莓派5的离线生存电脑DIY项目，带离线AI助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EzioDEVio/Doomsday-Cyberdeck 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 31（+1）
 
 
 ---

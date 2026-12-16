@@ -1,6 +1,6 @@
 # Zara-Toorox/weather-fusion-ai
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-06-21 · [GitHub](https://github.com/Zara-Toorox/weather-fusion-ai) · 个人维护
+⭐ 44 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Zara-Toorox/weather-fusion-ai) · 个人维护
 
 **Home Assistant 本地多源天气融合预报集成，从自有传感器学习**
 
@@ -46,12 +46,12 @@ Home Assistant 自定义集成，将 Open-Meteo(GFS)、Bright Sky(ICON)、wttr.i
 ```mermaid
 xychart-beta
     title "Zara-Toorox/weather-fusion-ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-16 44 → 2026-12-15 44（+0）
+2026-11-17 44 → 2026-12-16 44（+0）
 
 
 ---

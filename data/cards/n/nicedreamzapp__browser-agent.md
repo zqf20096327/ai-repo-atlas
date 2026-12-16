@@ -1,6 +1,6 @@
 # nicedreamzapp/browser-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
 
 **本地浏览器 AI 代理与共享浏览器安全代理（Apple Silicon/MLX）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nicedreamzapp/browser-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jamiezigelbaum/Olympus
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jamiezigelbaum/Olympus) · [官网](https://olympusplugin.ai) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jamiezigelbaum/Olympus) · [官网](https://olympusplugin.ai) · 个人维护
 
 **本地优先的个人知识库：让 AI 应用安全引用你的私密数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jamiezigelbaum/Olympus 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

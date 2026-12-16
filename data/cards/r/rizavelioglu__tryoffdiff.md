@@ -1,6 +1,6 @@
 # rizavelioglu/tryoffdiff
 
-⭐ 151 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/rizavelioglu/tryoffdiff) · [官网](https://rizavelioglu.github.io/tryoffdiff/) · 个人维护
+⭐ 152 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/rizavelioglu/tryoffdiff) · [官网](https://rizavelioglu.github.io/tryoffdiff/) · 个人维护
 
 **从人物照片重建平铺服装图像的扩散模型（Virtual Try-Off）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rizavelioglu/tryoffdiff 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 149 --> 152
-    line [150, 151, 151]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 149 --> 153
+    line [150, 151, 152]
 ```
 
-2026-11-16 150 → 2026-12-15 151（+1）
+2026-11-17 150 → 2026-12-16 152（+2）
 
 
 ---

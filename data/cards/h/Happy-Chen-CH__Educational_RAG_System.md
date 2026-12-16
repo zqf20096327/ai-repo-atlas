@@ -1,6 +1,6 @@
 # Happy-Chen-CH/Educational_RAG_System
 
-⭐ 35 · Python · 推送 2026-06-22 · [GitHub](https://github.com/Happy-Chen-CH/Educational_RAG_System) · 个人维护 · 中文 README
+⭐ 31 · Python · 推送 2026-06-22 · [GitHub](https://github.com/Happy-Chen-CH/Educational_RAG_System) · 个人维护 · 中文 README
 
 **教育场景的中文 RAG 智能问答系统，双引擎检索加流式生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Happy-Chen-CH/Educational_RAG_System 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 30 --> 36
+    line [34, 35, 31]
 ```
 
-2026-11-16 34 → 2026-12-15 35（+1）
+2026-11-17 34 → 2026-12-16 31（-3）
 
 
 ---

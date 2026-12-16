@@ -1,6 +1,6 @@
 # moshesipper/Applied-Machine-Learning-Course
 
-⭐ 58 · Python · 推送 2026-12-07 · [GitHub](https://github.com/moshesipper/Applied-Machine-Learning-Course) · 个人维护
+⭐ 58 · Python · 推送 2026-12-14 · [GitHub](https://github.com/moshesipper/Applied-Machine-Learning-Course) · 个人维护
 
 **机器学习应用课程大纲与配套文章/笔记本资源清单**
 
@@ -45,12 +45,12 @@ Moshe Sipper 整理的应用机器学习课程页面，按授课顺序组织主�
 ```mermaid
 xychart-beta
     title "moshesipper/Applied-Machine-Learning-Course 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-16 58 → 2026-12-15 58（+0）
+2026-11-17 58 → 2026-12-16 58（+0）
 
 
 ---

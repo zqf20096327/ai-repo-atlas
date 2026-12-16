@@ -1,6 +1,6 @@
 # sufirehman/carbon-aware-ml-scheduler
 
-⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sufirehman/carbon-aware-ml-scheduler) · [官网](https://carbon-aware-ml-scheduler.vercel.app) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sufirehman/carbon-aware-ml-scheduler) · [官网](https://carbon-aware-ml-scheduler.vercel.app) · 个人维护
 
 **面向研究者的碳感知 ML 训练调度器：按 UK 电网碳强度择时**
 
@@ -46,12 +46,12 @@ CAML-TC 是基于强化学习与启发式混合的碳感知调度系统：读取
 ```mermaid
 xychart-beta
     title "sufirehman/carbon-aware-ml-scheduler 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 19（+0）
 
 
 ---

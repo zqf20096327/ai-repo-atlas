@@ -1,6 +1,6 @@
 # worklyn-ai/worklyn
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/worklyn-ai/worklyn) · [官网](https://www.worklyn.team) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/worklyn-ai/worklyn) · [官网](https://www.worklyn.team) · 组织维护
 
 **自托管的多编码代理编排平台：计划、构建、审查由人审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "worklyn-ai/worklyn 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-12 12 → 2026-12-15 12（+0）
+2026-12-12 12 → 2026-12-16 12（+0）
 
 
 ---

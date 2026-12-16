@@ -1,6 +1,6 @@
 # 2captcha/mcp-captcha-solver
 
-⭐ 11 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/2captcha/mcp-captcha-solver) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/2captcha/mcp-captcha-solver) · 组织维护
 
 **面向 AI agent 的 MCP 验证码工具服务器：以专用工具处理 reCAPTCHA v2**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2captcha/mcp-captcha-solver 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 12（+2）
 
 
 ---

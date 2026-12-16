@@ -1,10 +1,10 @@
 # microsoft/semantic-kernel
 
-⭐ 28,875 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/semantic-kernel) · [官网](https://aka.ms/semantic-kernel) · 组织维护
+⭐ 28,881 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/semantic-kernel) · [官网](https://aka.ms/semantic-kernel) · 组织维护
 
-**面向开发者的 LLM Agent 编排 SDK（Python/.NET/Java）**
+**给开发者用的模型无关 LLM Agent 编排 SDK**
 
-Semantic Kernel 是微软维护的模型无关 SDK，用于构建、编排和部署 AI Agent 与多 Agent 系统。提供 Agent 框架、多 Agent 协作编排、插件生态（原生函数、提示模板、OpenAPI、MCP）、向量数据库集成与结构化业务流程建模（Process Framework）。支持 OpenAI、Azure OpenAI、Hugging Face 等云端模型及 Ollama、LMStudio、ONNX 本地部署，多语言发行于 Python、.NET 与 Java。README 注明其继任者为 Microsoft Agent Framework。
+Semantic Kernel 是微软维护的模型无关 SDK，提供 Python、.NET、Java 三种语言包，用于构建、编排和部署 AI Agent 与多 Agent 系统。关键机制包括：插件/工具接入（原生函数、prompt 模板、OpenAPI、MCP）、多 Agent 协作编排、向量数据库集成与多模态输入处理。README 声明该框架已由 Microsoft Agent Framework 作为其继任者承接，并附迁移指引。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ Semantic Kernel 是微软维护的模型无关 SDK，用于构建、编排和部
 
 ## 能力要点
 
-- 模型无关 SDK，内置 OpenAI、Azure OpenAI、Hugging Face、NVIDIA 等连接器
-- Agent 框架支持工具/插件、记忆与规划能力
-- 插件生态：原生函数、提示模板、OpenAPI 规范、MCP
-- 支持 Ollama、LMStudio、ONNX 本地部署与多模态输入
+- 提供 Python/.NET/Java 三语言 SDK 与 100+ 示例
+- 内置 OpenAI、Azure OpenAI、Hugging Face、NVIDIA 等模型连接
+- 通过 Ollama、LMStudio、ONNX 支持本地模型部署
+- 插件机制覆盖原生函数、prompt 模板、OpenAPI 与 MCP
 
 ## 适用场景
 
-- 在 Python/.NET/Java 应用中接入 LLM 构建 chatbot
-- 编排多个专业化 Agent 协作完成复杂工作流
-- 通过插件与 MCP 扩展 Agent 的工具能力
-- 企业环境中构建可观测、可扩展的 Agent 系统
+- 在企业应用中接入多种 LLM 构建聊天助手
+- 编排多个专职 Agent 协作完成复杂工作流
+- 将自有代码函数以插件形式暴露给模型调用
+- 在本地环境用 Ollama/ONNX 运行模型驱动 Agent
 
 ## 场景标签
 
@@ -47,20 +47,19 @@ Semantic Kernel 是微软维护的模型无关 SDK，用于构建、编排和部
 
 > L17: Semantic Kernel is a model-agnostic SDK that empowers developers to build, orchestrate, and deploy AI agents and mu
 > L29: - **Agent Framework**: Build modular AI agents with access to tools/plugins, memory, and planning capabilities
-> L4: > Semantic Kernel is now Microsoft Agent Framework! Microsoft Agent Framework (MAF) is the enterprise‑ready successo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/semantic-kernel 星数(近 24 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 28774 --> 28884
-    line [28783, 28787, 28788, 28792, 28791, 28792, 28790, 28796, 28808, 28809, 28813, 28816, 28820, 28826, 28832, 28835, 28840, 28844, 28853, 28864, 28866, 28872, 28874, 28875]
+    title "microsoft/semantic-kernel 星数(近 25 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 28774 --> 28890
+    line [28783, 28787, 28788, 28792, 28791, 28792, 28790, 28796, 28808, 28809, 28813, 28816, 28820, 28826, 28832, 28835, 28840, 28844, 28853, 28864, 28866, 28872, 28874, 28875, 28881]
 ```
 
-2026-11-16 28,783 → 2026-12-15 28,875（+92）
+2026-11-17 28,783 → 2026-12-16 28,881（+98）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `f602b39cb1e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `aa390a188433` · [字段定义](../../DATASET.md)*

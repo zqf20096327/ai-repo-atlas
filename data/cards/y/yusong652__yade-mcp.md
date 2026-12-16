@@ -1,6 +1,6 @@
 # yusong652/yade-mcp
 
-⭐ 27 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yusong652/yade-mcp) · [官网](https://pypi.org/project/yade-mcp/) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yusong652/yade-mcp) · [官网](https://pypi.org/project/yade-mcp/) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 直接运行 YADE 离散元仿真的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yusong652/yade-mcp 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-16"]
     y-axis "stars" 14 --> 28
     line [15, 16, 23, 24, 27, 27]
 ```
 
-2026-11-16 15 → 2026-12-15 27（+12）
+2026-11-17 15 → 2026-12-16 27（+12）
 
 
 ---

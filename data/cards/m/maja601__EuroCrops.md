@@ -1,6 +1,6 @@
 # maja601/EuroCrops
 
-⭐ 227 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-03-11 · [GitHub](https://github.com/maja601/EuroCrops) · 组织维护
+⭐ 228 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-03-11 · [GitHub](https://github.com/maja601/EuroCrops) · 组织维护
 
 **欧盟各国自报农作物数据集集合，含 HCAT 分类体系**
 
@@ -44,12 +44,12 @@ EuroCrops 是汇总欧盟各成员国公开的自报农作物申报数据的矢�
 ```mermaid
 xychart-beta
     title "maja601/EuroCrops 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 225 --> 228
-    line [226, 227, 227]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 225 --> 229
+    line [226, 227, 228]
 ```
 
-2026-11-16 226 → 2026-12-15 227（+1）
+2026-11-17 226 → 2026-12-16 228（+2）
 
 
 ---

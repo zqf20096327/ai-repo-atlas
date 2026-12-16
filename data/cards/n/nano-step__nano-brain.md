@@ -1,6 +1,6 @@
 # nano-step/nano-brain
 
-⭐ 15 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nano-step/nano-brain) · 组织维护
+⭐ 15 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nano-step/nano-brain) · 组织维护
 
 **面向 AI 编码 agent 的持久记忆与代码智能 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nano-step/nano-brain 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-13", "2026-12-16"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

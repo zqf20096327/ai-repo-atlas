@@ -1,6 +1,6 @@
 # mylxsw/aidea-server
 
-⭐ 1,772 · Go · 推送 2026-12-14 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
+⭐ 1,773 · Go · 推送 2026-12-14 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
 **开源个人 AI Agent 应用的后端服务（Go 实现）**
 
@@ -46,12 +46,12 @@ aidea-server 是 AIdea 的服务端，Go 编写。README 说明该项目正演�
 ```mermaid
 xychart-beta
     title "mylxsw/aidea-server 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1768 --> 1773
-    line [1770, 1769, 1770, 1771, 1772, 1772]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1768 --> 1774
+    line [1770, 1769, 1770, 1771, 1772, 1773]
 ```
 
-2026-11-16 1,770 → 2026-12-15 1,772（+2）
+2026-11-17 1,770 → 2026-12-16 1,773（+3）
 
 
 ---

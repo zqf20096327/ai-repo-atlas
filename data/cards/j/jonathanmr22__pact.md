@@ -1,6 +1,6 @@
 # jonathanmr22/pact
 
-⭐ 16 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/jonathanmr22/pact) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jonathanmr22/pact) · 个人维护
 
 **面向 AI 编码代理的治理框架：用钩子与检查点约束代理行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonathanmr22/pact 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

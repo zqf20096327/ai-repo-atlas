@@ -1,6 +1,6 @@
 # SeraphimSerapis/tool-eval-bench
 
-⭐ 446 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
+⭐ 448 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
 
 **面向开发者的 LLM 推理栈与工具调用确定性基准 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SeraphimSerapis/tool-eval-bench 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 445 --> 447
-    line [446, 446]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 445 --> 449
+    line [446, 448]
 ```
 
-2026-12-14 446 → 2026-12-15 446（+0）
+2026-12-14 446 → 2026-12-16 448（+2）
 
 
 ---

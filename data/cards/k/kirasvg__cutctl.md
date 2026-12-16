@@ -46,13 +46,13 @@ cutctl 在本地运行，agent 写入 JSON 时间线，cutctl 确定性渲染视
 
 ```mermaid
 xychart-beta
-    title "kirasvg/cutctl 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    title "kirasvg/cutctl 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-13 5 → 2026-12-15 6（+1）
+2026-12-13 5 → 2026-12-16 6（+1）
 
 
 ---

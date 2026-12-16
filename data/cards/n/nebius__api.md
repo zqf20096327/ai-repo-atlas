@@ -1,6 +1,6 @@
 # nebius/api
 
-⭐ 21 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nebius/api) · [官网](https://nebius.com) · 组织维护
+⭐ 21 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nebius/api) · [官网](https://nebius.com) · 组织维护
 
 **Nebius AI Cloud 的 gRPC API .proto 定义文件仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nebius/api 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AI-KSK/krea2-prompt-suite
 
-⭐ 28 · Python · 推送 2026-07-20 · [GitHub](https://github.com/AI-KSK/krea2-prompt-suite) · 组织维护 · 中文 README
+⭐ 27 · Python · 推送 2026-07-20 · [GitHub](https://github.com/AI-KSK/krea2-prompt-suite) · 组织维护 · 中文 README
 
 **面向 Krea 2 文生图的 Codex 技能：提示词创建、反推与修复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AI-KSK/krea2-prompt-suite 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-14", "2026-12-16"]
     y-axis "stars" 22 --> 29
-    line [23, 24, 26, 27, 28, 28]
+    line [23, 24, 26, 27, 28, 27]
 ```
 
-2026-11-16 23 → 2026-12-15 28（+5）
+2026-11-17 23 → 2026-12-16 27（+4）
 
 
 ---

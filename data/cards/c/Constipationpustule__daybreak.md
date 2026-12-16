@@ -1,6 +1,6 @@
 # Constipationpustule/daybreak
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Constipationpustule/daybreak) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Constipationpustule/daybreak) · 个人维护 · 中文 README
 
 **macOS 浏览器：AI Agent 在独立工作台代你查资料、填表、下载**
 
@@ -47,12 +47,12 @@ Daybreak 是一款可与 AI Agent 配合使用的 macOS 浏览器：用户在普
 ```mermaid
 xychart-beta
     title "Constipationpustule/daybreak 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

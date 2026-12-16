@@ -1,6 +1,6 @@
 # qdrant/qdrant-client
 
-⭐ 1,386 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/qdrant/qdrant-client) · [官网](https://qdrant.tech) · 组织维护
+⭐ 1,385 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qdrant/qdrant-client) · [官网](https://qdrant.tech) · 组织维护
 
 **Qdrant 向量搜索引擎的 Python 客户端库与 SDK**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "qdrant/qdrant-client 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15"]
+    title "qdrant/qdrant-client 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 1377 --> 1387
-    line [1378, 1379, 1380, 1381, 1380, 1382, 1383, 1386]
+    line [1378, 1379, 1380, 1381, 1380, 1382, 1383, 1386, 1385]
 ```
 
-2026-11-16 1,378 → 2026-12-15 1,386（+8）
+2026-11-17 1,378 → 2026-12-16 1,385（+7）
 
 
 ---

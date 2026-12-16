@@ -1,6 +1,6 @@
 # BerriAI/ai-gateway-bench
 
-⭐ 25 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/BerriAI/ai-gateway-bench) · 组织维护
+⭐ 26 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/BerriAI/ai-gateway-bench) · 组织维护
 
 **AI 网关开销的可复现基准测试：测量网关叠加在 LLM 之上的延迟与资源成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/ai-gateway-bench 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-16 23 → 2026-12-15 25（+2）
+2026-11-17 23 → 2026-12-16 26（+3）
 
 
 ---

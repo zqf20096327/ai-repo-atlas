@@ -1,6 +1,6 @@
 # henjicc/say-it
 
-⭐ 119 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/henjicc/say-it) · [官网](https://henjicc.github.io/say-it/) · 个人维护 · 中文 README
+⭐ 156 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/henjicc/say-it) · [官网](https://sayit.henjihenji.com/) · 个人维护 · 中文 README
 
 **面向桌面用户的免费开源 AI 语音工具：听写润色、字幕生成与实时双语字幕**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "henjicc/say-it 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 36 --> 126
-    line [43, 85, 119]
+    title "henjicc/say-it 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 32 --> 167
+    line [43, 85, 119, 156]
 ```
 
-2026-12-13 43 → 2026-12-15 119（+76）
+2026-12-13 43 → 2026-12-16 156（+113）
 
 
 ---

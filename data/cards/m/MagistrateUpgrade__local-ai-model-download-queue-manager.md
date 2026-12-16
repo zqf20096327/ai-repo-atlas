@@ -1,6 +1,6 @@
 # MagistrateUpgrade/local-ai-model-download-queue-manager
 
-⭐ 21 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/MagistrateUpgrade/local-ai-model-download-queue-manager) · 个人维护
+⭐ 20 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/MagistrateUpgrade/local-ai-model-download-queue-manager) · 个人维护
 
 **Windows 本地 AI 模型下载队列管理工具，支持断点续传**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MagistrateUpgrade/local-ai-model-download-queue-manager 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 20（-1）
 
 
 ---

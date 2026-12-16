@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "snehitvaddi/Deep-Fake_First_Order_Model 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-16 64 → 2026-12-15 64（+0）
+2026-11-17 64 → 2026-12-16 64（+0）
 
 
 ---

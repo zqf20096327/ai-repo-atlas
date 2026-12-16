@@ -1,6 +1,6 @@
 # Drlinglong/Remis
 
-⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Drlinglong/Remis) · [官网](https://drlinglong.github.io/Remis/) · 个人维护 · 中文 README
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Drlinglong/Remis) · [官网](https://drlinglong.github.io/Remis/) · 个人维护 · 中文 README
 
 **AI 游戏模组本地化桌面系统：术语感知翻译与人工审核**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Drlinglong/Remis 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-03", "2026-12-16"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-16 29 → 2026-12-15 31（+2）
+2026-11-17 29 → 2026-12-16 31（+2）
 
 
 ---

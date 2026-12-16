@@ -1,6 +1,6 @@
 # abra5umente/youtube-transcript-api
 
-⭐ 20 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/abra5umente/youtube-transcript-api) · 个人维护
+⭐ 21 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/abra5umente/youtube-transcript-api) · 个人维护
 
 **家庭宽带 IP 代理的 YouTube 字幕获取 API，供 Claude 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abra5umente/youtube-transcript-api 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 21（+1）
 
 
 ---

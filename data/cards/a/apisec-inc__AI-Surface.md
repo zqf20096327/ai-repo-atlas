@@ -1,6 +1,6 @@
 # apisec-inc/AI-Surface
 
-⭐ 146 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/apisec-inc/AI-Surface) · [官网](https://apisec.ai) · 组织维护
+⭐ 147 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/apisec-inc/AI-Surface) · [官网](https://apisec.ai) · 组织维护
 
 **扫描代码库中 AI 攻击面的本地静态分析工具，PR 时与编码工具内可用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "apisec-inc/AI-Surface 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 143 --> 147
-    line [144, 145, 146, 146]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 143 --> 148
+    line [144, 145, 146, 147]
 ```
 
-2026-11-16 144 → 2026-12-15 146（+2）
+2026-11-17 144 → 2026-12-16 147（+3）
 
 
 ---

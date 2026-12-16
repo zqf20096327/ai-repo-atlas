@@ -1,6 +1,6 @@
 # petrenk0n/stepzero
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/petrenk0n/stepzero) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/petrenk0n/stepzero) · 个人维护
 
 **在自己 GPU 上训练小型 LLM 来学习 LLM 训练原理的本地实验室**
 
@@ -46,13 +46,13 @@ PyTorch 小型代码库（decoder-only Transformer、预训练脚本、AdamW 与
 
 ```mermaid
 xychart-beta
-    title "petrenk0n/stepzero 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 5 --> 49
-    line [8, 25, 38, 39, 42, 44, 46]
+    title "petrenk0n/stepzero 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 5 --> 50
+    line [8, 25, 38, 39, 42, 44, 46, 47]
 ```
 
-2026-12-07 8 → 2026-12-15 46（+38）
+2026-12-07 8 → 2026-12-16 47（+39）
 
 
 ---

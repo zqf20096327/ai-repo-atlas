@@ -1,6 +1,6 @@
 # AnotiaWang/deepfolio
 
-⭐ 2,233 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
+⭐ 2,235 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
 
 **自托管的 AI 深度研究 agent：把问题变成带引用的报告**
 
@@ -46,12 +46,12 @@ DeepFolio 是一个开源深度研究工作台：输入问题后由自主 agent 
 ```mermaid
 xychart-beta
     title "AnotiaWang/deepfolio 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 2231 --> 2234
-    line [2232, 2233, 2233]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 2231 --> 2236
+    line [2232, 2233, 2235]
 ```
 
-2026-12-04 2,232 → 2026-12-15 2,233（+1）
+2026-12-04 2,232 → 2026-12-16 2,235（+3）
 
 
 ---

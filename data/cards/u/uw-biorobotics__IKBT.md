@@ -1,6 +1,6 @@
 # uw-biorobotics/IKBT
 
-⭐ 221 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/uw-biorobotics/IKBT) · [官网](https://www.jair.org/index.php/jair/article/view/11592) · 组织维护
+⭐ 221 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/uw-biorobotics/IKBT) · [官网](https://www.jair.org/index.php/jair/article/view/11592) · 组织维护
 
 **为机械臂研究者生成逆运动学符号/混合闭式解的 Python 包**
 
@@ -46,12 +46,12 @@ IKBT 是一个 Python 系统，用行为树做动作选择，为机械臂逆运�
 ```mermaid
 xychart-beta
     title "uw-biorobotics/IKBT 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
     y-axis "stars" 220 --> 223
     line [222, 221, 221]
 ```
 
-2026-11-16 222 → 2026-12-15 221（-1）
+2026-11-17 222 → 2026-12-16 221（-1）
 
 
 ---

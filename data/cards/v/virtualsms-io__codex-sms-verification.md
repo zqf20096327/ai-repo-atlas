@@ -1,6 +1,6 @@
 # virtualsms-io/codex-sms-verification
 
-⭐ 26 · MIT · 推送 2026-07-19 · [GitHub](https://github.com/virtualsms-io/codex-sms-verification) · [官网](https://virtualsms.io/mcp) · 组织维护
+⭐ 25 · MIT · 推送 2026-07-19 · [GitHub](https://github.com/virtualsms-io/codex-sms-verification) · [官网](https://virtualsms.io/mcp) · 组织维护
 
 **给 OpenAI Codex CLI 接入 VirtualSMS 短信验证 MCP 的配置示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "virtualsms-io/codex-sms-verification 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 25（-1）
 
 
 ---

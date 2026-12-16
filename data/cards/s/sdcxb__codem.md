@@ -1,6 +1,6 @@
 # sdcxb/codem
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sdcxb/codem) · [官网](https://github.com/sdcxb/codem/blob/master/docs/project-guide/README.md) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sdcxb/codem) · [官网](https://github.com/sdcxb/codem/blob/master/docs/project-guide/README.md) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 编程工作台，Agent 循环可视化可审查**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sdcxb/codem 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-09 11 → 2026-12-15 11（+0）
+2026-12-09 11 → 2026-12-16 11（+0）
 
 
 ---

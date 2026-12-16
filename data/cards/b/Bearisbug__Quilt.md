@@ -1,6 +1,6 @@
 # Bearisbug/Quilt
 
-⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/Bearisbug/Quilt) · 个人维护 · 中文 README
+⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/Bearisbug/Quilt) · 个人维护 · 中文 README
 
 **本地运行的设计工具：一句话生成多屏 HTML 原型并支持 agent 读写画布**
 
@@ -47,12 +47,12 @@ Quilt 是一个在本地单进程运行的设计工具，无账号、无云后�
 ```mermaid
 xychart-beta
     title "Bearisbug/Quilt 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-02", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 104 --> 109
-    line [106, 105, 106, 108, 108]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-02", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 101 --> 109
+    line [106, 105, 106, 108, 102]
 ```
 
-2026-11-16 106 → 2026-12-15 108（+2）
+2026-11-17 106 → 2026-12-16 102（-4）
 
 
 ---

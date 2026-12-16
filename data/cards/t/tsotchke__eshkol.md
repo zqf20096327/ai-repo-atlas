@@ -1,6 +1,6 @@
 # tsotchke/eshkol
 
-⭐ 178 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
+⭐ 178 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
 **面向科学计算与 AI 的 Scheme 方言编程语言，内建自动微分**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tsotchke/eshkol 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-02", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-02", "2026-12-10", "2026-12-16"]
     y-axis "stars" 174 --> 179
     line [175, 176, 177, 178, 178]
 ```
 
-2026-11-16 175 → 2026-12-15 178（+3）
+2026-11-17 175 → 2026-12-16 178（+3）
 
 
 ---

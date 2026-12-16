@@ -1,6 +1,6 @@
 # xusenlin/workavera
 
-⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/xusenlin/workavera) · [官网](https://workavera.com) · 个人维护 · 中文 README
+⭐ 60 · TypeScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/xusenlin/workavera) · [官网](https://workavera.com) · 个人维护 · 中文 README
 
 **自托管 AI 团队工作区：会话、知识、任务与文档整合一处**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xusenlin/workavera 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16"]
     y-axis "stars" 58 --> 63
-    line [59, 60, 61, 60, 61, 62, 62]
+    line [59, 60, 61, 60, 61, 62, 60]
 ```
 
-2026-11-16 59 → 2026-12-15 62（+3）
+2026-11-17 59 → 2026-12-16 60（+1）
 
 
 ---

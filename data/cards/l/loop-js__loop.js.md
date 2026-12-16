@@ -1,6 +1,6 @@
 # loop-js/loop.js
 
-⭐ 137 · TypeScript · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/loop-js/loop.js) · [官网](https://loop-js.mintlify.site/) · 组织维护
+⭐ 131 · TypeScript · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/loop-js/loop.js) · [官网](https://loop-js.mintlify.site/) · 组织维护
 
 **面向开发者的循环工程框架：目标驱动多轮 agent 运行直至独立验证通过**
 
@@ -46,12 +46,12 @@ loop.js 是一个 TypeScript/Node.js 框架，实现所谓 loop engineering：�
 ```mermaid
 xychart-beta
     title "loop-js/loop.js 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 136 --> 139
-    line [137, 138, 137, 137]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 130 --> 139
+    line [137, 138, 137, 131]
 ```
 
-2026-11-16 137 → 2026-12-15 137（+0）
+2026-11-17 137 → 2026-12-16 131（-6）
 
 
 ---

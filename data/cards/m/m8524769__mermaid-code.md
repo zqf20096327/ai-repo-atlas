@@ -1,6 +1,6 @@
 # m8524769/mermaid-code
 
-⭐ 22 · Svelte · MIT · 推送 2026-12-14 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
+⭐ 22 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
 
 **本地优先的 Mermaid 图表编辑器，内置 AI Agent 面板与 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m8524769/mermaid-code 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-05", "2026-12-13", "2026-12-16"]
     y-axis "stars" 18 --> 23
     line [19, 20, 21, 22, 22]
 ```
 
-2026-11-16 19 → 2026-12-15 22（+3）
+2026-11-17 19 → 2026-12-16 22（+3）
 
 
 ---

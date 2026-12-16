@@ -1,6 +1,6 @@
 # zapplyjobs/awesome-ml-internships-2027
 
-⭐ 479 · 推送 2026-12-14 · [GitHub](https://github.com/zapplyjobs/awesome-ml-internships-2027) · [官网](https://softwarejobs.dev/?ref=gh-awesome-ml-internships) · 组织维护
+⭐ 479 · 推送 2026-12-15 · [GitHub](https://github.com/zapplyjobs/awesome-ml-internships-2027) · [官网](https://softwarejobs.dev/?ref=gh-awesome-ml-internships) · 组织维护
 
 **面向学生的 AI/ML/数据科学实习岗位实时清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zapplyjobs/awesome-ml-internships-2027 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-16"]
     y-axis "stars" 469 --> 480
     line [471, 470, 472, 474, 475, 476, 477, 479, 479]
 ```
 
-2026-11-16 471 → 2026-12-15 479（+8）
+2026-11-17 471 → 2026-12-16 479（+8）
 
 
 ---

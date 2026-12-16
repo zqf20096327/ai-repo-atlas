@@ -1,6 +1,6 @@
 # SillyBunnyTeam/SillyBunny
 
-⭐ 164 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/SillyBunnyTeam/SillyBunny) · 组织维护
+⭐ 168 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/SillyBunnyTeam/SillyBunny) · 组织维护
 
 **SillyTavern 的分支前端：自托管角色扮演聊天界面**
 
@@ -45,13 +45,13 @@ SillyTavern 的 fork，前端经重设计为 GNOME/KDE 风格的图形 shell，�
 
 ```mermaid
 xychart-beta
-    title "SillyBunnyTeam/SillyBunny 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 163 --> 168
-    line [166, 167, 166, 164]
+    title "SillyBunnyTeam/SillyBunny 星数(近 5 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 163 --> 169
+    line [166, 167, 166, 164, 168]
 ```
 
-2026-12-07 166 → 2026-12-15 164（-2）
+2026-12-07 166 → 2026-12-16 168（+2）
 
 
 ---

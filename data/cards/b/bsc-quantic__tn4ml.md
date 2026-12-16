@@ -1,6 +1,6 @@
 # bsc-quantic/tn4ml
 
-⭐ 23 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/bsc-quantic/tn4ml) · [官网](https://tn4ml.readthedocs.io) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bsc-quantic/tn4ml) · [官网](https://tn4ml.readthedocs.io) · 组织维护
 
 **基于张量网络做机器学习的 Python 库**
 
@@ -45,12 +45,12 @@ tn4ml 是用于机器学习应用的张量网络 Python 库，构建在 Quimb（
 ```mermaid
 xychart-beta
     title "bsc-quantic/tn4ml 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-16 23 → 2026-12-15 23（+0）
+2026-11-17 23 → 2026-12-16 23（+0）
 
 
 ---

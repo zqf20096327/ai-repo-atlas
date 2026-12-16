@@ -1,6 +1,6 @@
 # wudidianzishu/dsh-purge-preset
 
-⭐ 16 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/wudidianzishu/dsh-purge-preset) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/wudidianzishu/dsh-purge-preset) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加“破甲模式”系统提示词预设，官方通道整段替换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wudidianzishu/dsh-purge-preset 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

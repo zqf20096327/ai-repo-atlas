@@ -1,6 +1,6 @@
 # antonellof/ggufc
 
-⭐ 6 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/antonellof/ggufc) · [官网](https://antonellof.github.io/ggufc/) · 个人维护
+⭐ 5 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/antonellof/ggufc) · [官网](https://antonellof.github.io/ggufc/) · 个人维护
 
 **把 GGUF 模型编译为无运行时 C99 代码的提前编译器**
 
@@ -46,12 +46,12 @@ GGUFC 读取一个 GGUF 模型文件与目标 CPU 描述文件，在构建机上
 ```mermaid
 xychart-beta
     title "antonellof/ggufc 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    line [3, 4, 5, 6, 5]
 ```
 
-2026-12-06 3 → 2026-12-15 6（+3）
+2026-12-06 3 → 2026-12-16 5（+2）
 
 
 ---

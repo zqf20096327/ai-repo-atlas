@@ -1,6 +1,6 @@
 # justjavac/free-models
 
-⭐ 35 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/justjavac/free-models) · [官网](https://models.denohub.com) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/justjavac/free-models) · [官网](https://models.denohub.com) · 个人维护 · 中文 README
 
 **只收录免费额度 LLM 中转站的目录站，附可编程数据端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "justjavac/free-models 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 31 --> 36
-    line [33, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 31 --> 37
+    line [33, 32, 33, 34, 35, 36]
 ```
 
-2026-11-16 33 → 2026-12-15 35（+2）
+2026-11-17 33 → 2026-12-16 36（+3）
 
 
 ---

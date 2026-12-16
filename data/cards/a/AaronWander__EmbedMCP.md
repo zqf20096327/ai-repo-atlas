@@ -1,6 +1,6 @@
 # AaronWander/EmbedMCP
 
-⭐ 38 · C · MIT · 推送 2026-02-10 · [GitHub](https://github.com/AaronWander/EmbedMCP) · 个人维护 · 中文 README
+⭐ 39 · C · MIT · 推送 2026-02-10 · [GitHub](https://github.com/AaronWander/EmbedMCP) · 个人维护 · 中文 README
 
 **轻量 C 库：把嵌入式 C 函数封装成 MCP 服务器供 AI 调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AaronWander/EmbedMCP 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 35 --> 40
+    line [36, 37, 38, 39]
 ```
 
-2026-11-16 36 → 2026-12-15 38（+2）
+2026-11-17 36 → 2026-12-16 39（+3）
 
 
 ---

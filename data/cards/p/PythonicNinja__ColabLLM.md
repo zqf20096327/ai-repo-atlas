@@ -1,6 +1,6 @@
 # PythonicNinja/ColabLLM
 
-⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
 
 **把 Colab GPU/TPU 上的开源 LLM 暴露为本地 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PythonicNinja/ColabLLM 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 6 --> 13
-    line [7, 11, 12, 12]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 6 --> 15
+    line [7, 11, 12, 14]
 ```
 
-2026-12-09 7 → 2026-12-15 12（+5）
+2026-12-09 7 → 2026-12-16 14（+7）
 
 
 ---

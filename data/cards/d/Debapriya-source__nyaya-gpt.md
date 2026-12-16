@@ -45,12 +45,12 @@ Nyaya-GPT 是一个法律问答应用：用户通过 Streamlit 界面就印度�
 ```mermaid
 xychart-beta
     title "Debapriya-source/nyaya-gpt 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-11-16 83 → 2026-12-15 83（+0）
+2026-11-17 83 → 2026-12-16 83（+0）
 
 
 ---

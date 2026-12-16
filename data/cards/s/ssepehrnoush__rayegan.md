@@ -1,6 +1,6 @@
 # ssepehrnoush/rayegan
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/ssepehrnoush/rayegan) · [官网](https://github.com/ssepehrnoush/rayegan#readme) · 个人维护
 
 **为伊朗开发者聚合免费 LLM API 配额的本地 OpenAI 兼容网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssepehrnoush/rayegan 星数(近 8 点)"
-    x-axis ["2026-10-20", "2026-10-24", "2026-10-25", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 4, 5, 4, 5, 7, 7]
+    x-axis ["2026-10-21", "2026-10-24", "2026-10-25", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 4, 5, 4, 5, 7, 10]
 ```
 
-2026-10-20 3 → 2026-11-22 7（+4）
+2026-10-21 3 → 2026-12-16 10（+7）
 
 
 ---

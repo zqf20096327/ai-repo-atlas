@@ -1,6 +1,6 @@
 # berelevant-ai/slopless
 
-⭐ 342 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/berelevant-ai/slopless) · [官网](https://www.npmjs.com/package/slopless) · 个人维护
+⭐ 343 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/berelevant-ai/slopless) · [官网](https://www.npmjs.com/package/slopless) · 个人维护
 
 **检测英文 Markdown 中 AI 腔写作套话的 textlint 规则与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "berelevant-ai/slopless 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16"]
     y-axis "stars" 340 --> 346
-    line [341, 342, 343, 342, 343, 344, 345, 344, 343, 342, 342]
+    line [341, 342, 343, 342, 343, 344, 345, 344, 343, 342, 343]
 ```
 
-2026-11-16 341 → 2026-12-15 342（+1）
+2026-11-17 341 → 2026-12-16 343（+2）
 
 
 ---

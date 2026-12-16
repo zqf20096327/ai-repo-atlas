@@ -1,6 +1,6 @@
 # hitSlop/dotpop
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/hitSlop/dotpop) · [官网](https://dotpop.click) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/hitSlop/dotpop) · [官网](https://dotpop.click) · 组织维护
 
 **用 Svelte 加 AI 编码 agent 在 Mac 上构建并分享本地迷你应用**
 
@@ -46,12 +46,12 @@ macOS 桌面应用与 CLI 组成的迷你应用平台：每个应用打包为单
 ```mermaid
 xychart-beta
     title "hitSlop/dotpop 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-28", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-15 10（+0）
+2026-11-28 10 → 2026-12-16 11（+1）
 
 
 ---

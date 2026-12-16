@@ -1,6 +1,6 @@
 # visserle/AnkiOps
 
-⭐ 24 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
 
 **Anki 与 Markdown 双向同步工具，支持 Git 与 LLM 编辑**
 
@@ -47,12 +47,12 @@ AnkiOps 将 Anki 牌组映射为 Markdown 文件，提供笔记、笔记类型�
 ```mermaid
 xychart-beta
     title "visserle/AnkiOps 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 24（+0）
 
 
 ---

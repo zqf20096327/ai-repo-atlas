@@ -1,6 +1,6 @@
 # HOPPINZQ/hoppinai-agent
 
-⭐ 158 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HOPPINZQ/hoppinai-agent) · [官网](https://hoppinzq.com/agent/index.html) · 个人维护 · 中文 README
+⭐ 157 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HOPPINZQ/hoppinai-agent) · [官网](https://hoppinzq.com/agent/index.html) · 个人维护 · 中文 README
 
 **Java 版 AI Agent 教学项目：11 个模块从零构建类 Claude Code 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HOPPINZQ/hoppinai-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 157 --> 160
-    line [159, 158, 158]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 156 --> 160
+    line [159, 158, 157]
 ```
 
-2026-11-16 159 → 2026-12-15 158（-1）
+2026-11-17 159 → 2026-12-16 157（-2）
 
 
 ---

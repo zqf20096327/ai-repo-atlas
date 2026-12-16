@@ -1,6 +1,6 @@
 # Wei-1/Scala-Machine-Learning
 
-⭐ 34 · Scala · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Wei-1/Scala-Machine-Learning) · 个人维护
+⭐ 35 · Scala · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Wei-1/Scala-Machine-Learning) · 个人维护
 
 **零依赖 Scala 机器学习算法集：分类/聚类/强化学习等实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Wei-1/Scala-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 35（+1）
 
 
 ---

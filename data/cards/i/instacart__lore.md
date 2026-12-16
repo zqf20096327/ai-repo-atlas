@@ -1,6 +1,6 @@
 # instacart/lore
 
-⭐ 1,544 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/instacart/lore) · 组织维护
+⭐ 1,544 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/instacart/lore) · 组织维护
 
 **面向软件工程师的机器学习工具（已于 2022 年弃用）**
 
@@ -42,12 +42,12 @@ Instacart 开源的机器学习项目，定位是让软件工程师更容易使�
 ```mermaid
 xychart-beta
     title "instacart/lore 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 1543 --> 1545
     line [1544, 1544]
 ```
 
-2026-12-14 1,544 → 2026-12-15 1,544（+0）
+2026-12-14 1,544 → 2026-12-16 1,544（+0）
 
 
 ---

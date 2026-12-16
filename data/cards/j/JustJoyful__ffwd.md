@@ -1,6 +1,6 @@
 # JustJoyful/ffwd
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/JustJoyful/ffwd) · [官网](https://ffwd.pages.dev/) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/JustJoyful/ffwd) · [官网](https://ffwd.pages.dev/) · 个人维护
 
 **面向非开发者的 0.6B 本地模型：将自然语言视频剪辑需求转为经校验的 FFmpeg 操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JustJoyful/ffwd 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-12-15 3（+0）
+2026-11-27 3 → 2026-12-16 4（+1）
 
 
 ---

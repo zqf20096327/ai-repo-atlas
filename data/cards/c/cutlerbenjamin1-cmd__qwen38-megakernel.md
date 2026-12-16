@@ -1,6 +1,6 @@
 # cutlerbenjamin1-cmd/qwen38-megakernel
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/cutlerbenjamin1-cmd/qwen38-megakernel) · 个人维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/cutlerbenjamin1-cmd/qwen38-megakernel) · 个人维护
 
 **单张24GB GPU运行Qwen3.8-27B的CUDA推理引擎与服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cutlerbenjamin1-cmd/qwen38-megakernel 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16"]
     y-axis "stars" 21 --> 35
     line [22, 23, 28, 29, 30, 31, 34, 33, 33]
 ```
 
-2026-11-16 22 → 2026-12-15 33（+11）
+2026-11-17 22 → 2026-12-16 33（+11）
 
 
 ---

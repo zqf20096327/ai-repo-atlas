@@ -1,6 +1,6 @@
 # shlokchorge/Fine-Tuning-QWEN2vl
 
-⭐ 65 · Jupyter Notebook · 推送 2026-06-25 · [GitHub](https://github.com/shlokchorge/Fine-Tuning-QWEN2vl) · [官网](https://huggingface.co/spaces/shlokchorge2929/visiontex) · 个人维护
+⭐ 66 · Jupyter Notebook · 推送 2026-06-25 · [GitHub](https://github.com/shlokchorge/Fine-Tuning-QWEN2vl) · [官网](https://huggingface.co/spaces/shlokchorge2929/visiontex) · 个人维护
 
 **微调 Qwen2-VL-7B 实现数学表达式图像转 LaTeX**
 
@@ -45,12 +45,12 @@ VisionTeX 是在 LaTeX OCR 数据集上用 Unsloth 与 LoRA 微调 Qwen2-VL-7B-I
 ```mermaid
 xychart-beta
     title "shlokchorge/Fine-Tuning-QWEN2vl 星数(近 17 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 39 --> 67
-    line [41, 43, 44, 45, 47, 48, 50, 51, 52, 54, 55, 57, 58, 59, 62, 65, 65]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 39 --> 68
+    line [41, 43, 44, 45, 47, 48, 50, 51, 52, 54, 55, 57, 58, 59, 62, 65, 66]
 ```
 
-2026-11-16 41 → 2026-12-15 65（+24）
+2026-11-17 41 → 2026-12-16 66（+25）
 
 
 ---

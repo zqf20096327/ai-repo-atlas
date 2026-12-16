@@ -1,6 +1,6 @@
 # tmlr-group/AlphaApollo
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tmlr-group/AlphaApollo) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
+⭐ 203 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tmlr-group/AlphaApollo) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
 
 **给研究者的跨领域深度 agentic 推理执行系统**
 
@@ -46,13 +46,13 @@ AlphaApollo 将基础模型、领域工具与技能、专家模型及可验证�
 
 ```mermaid
 xychart-beta
-    title "tmlr-group/AlphaApollo 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 49 --> 118
-    line [54, 66, 74, 106, 113]
+    title "tmlr-group/AlphaApollo 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 40 --> 217
+    line [54, 66, 74, 106, 113, 203]
 ```
 
-2026-12-07 54 → 2026-12-15 113（+59）
+2026-12-07 54 → 2026-12-16 203（+149）
 
 
 ---

@@ -1,6 +1,6 @@
 # jongko54/webEmbedding
 
-⭐ 15 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/jongko54/webEmbedding) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jongko54/webEmbedding) · 个人维护
 
 **给 AI 编程 agent 的网页克隆引擎：按 URL 生成带自验证的克隆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jongko54/webEmbedding 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

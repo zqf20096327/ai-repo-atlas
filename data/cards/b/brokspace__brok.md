@@ -1,6 +1,6 @@
 # brokspace/brok
 
-⭐ 16 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/brokspace/brok) · [官网](https://brokspace.org) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brokspace/brok) · [官网](https://brokspace.org) · 组织维护
 
 **开发者本地工作区的代码搜索与 agent 工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brokspace/brok 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16"]
     y-axis "stars" 10 --> 17
     line [11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-26 11 → 2026-12-15 16（+5）
+2026-11-26 11 → 2026-12-16 16（+5）
 
 
 ---

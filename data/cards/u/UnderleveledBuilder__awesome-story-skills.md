@@ -1,6 +1,6 @@
 # UnderleveledBuilder/awesome-story-skills
 
-⭐ 26 · Python · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/UnderleveledBuilder/awesome-story-skills) · 个人维护 · 中文 README
+⭐ 27 · Python · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/UnderleveledBuilder/awesome-story-skills) · 个人维护 · 中文 README
 
 **可安装的 AI 写故事工具清单：845 个 skill/应用按叙事方法分类**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "UnderleveledBuilder/awesome-story-skills 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 10 --> 27
-    line [11, 12, 13, 16, 18, 19, 22, 23, 24, 25, 26, 26]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 10 --> 28
+    line [11, 12, 13, 16, 18, 19, 22, 23, 24, 25, 26, 27]
 ```
 
-2026-11-16 11 → 2026-12-15 26（+15）
+2026-11-17 11 → 2026-12-16 27（+16）
 
 
 ---

@@ -1,10 +1,10 @@
 # Human-Agent-Society/reef
 
-⭐ 7,582 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
+⭐ 7,607 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
 
-**持续自我改进 agent 的推理与训练基础设施**
+**供 agent 开发者持续自我改进模型与 harness 的基础设施**
 
-Reef 把 agent 视为 harness 与模型的组合，提供记录-训练-评估-上线的学习循环：推理层记录每次模型调用及其反馈（测试结果、评分、用户评级），采样层将反馈转为训练样本，训练层生成新模型权重或新 harness（提示词/规则/技能），评估层决定哪个版本对外服务并保留全部版本。面向构建或研究 agent 的开发者；权重训练需 GPU 栈（Slime）或 Tinker，harness 进化仅需模型 API。以 PyPI 包 reef-infra 与源码方式提供，artifacts 依赖 git-lfs。
+Reef 将推理服务与持续学习结合为一个基础设施：记录每次模型调用及其反馈（测试结果、评分、用户评价），据此训练新的模型权重或演化 harness（提示、规则、技能），并在 agent 不中断的情况下切换服务版本。学习循环含推理、采样、训练、评估四步；权重训练依赖 Slime/SGLang GPU 栈或 Tinker，harness 演化仅需模型 API 无需 GPU。提供 recipes 体系（sft、tttd、gepa 等算法），支持 OpenAI 兼容 API，从源码或 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Reef 把 agent 视为 harness 与模型的组合，提供记录-训练-评估-�
 
 ## 能力要点
 
-- 闭环学习循环：推理记录→采样→训练→评估→上线，版本可持续管理
-- 支持权重训练（Slime/Tinker，sft、tttd 等算法）与 harness 进化（GEPA、ACE 等）
-- 兼容 OpenAI Responses API 与 /v1/chat/completions 接口，通过 receipt 机制关联调用与反馈
-- 训练期间保持服务在线，流量可跨版本拆分
+- 记录模型调用与反馈，闭环训练新权重或新 harness
+- 服务版本管理与流量切分，更新期间保持在线
+- 权重训练支持 Slime/SGLang GPU 栈与 Tinker，harness 演化仅需模型 API
+- 内置 sft、tttd、gepa、openclawrl 等训练/演化算法
 
 ## 适用场景
 
-- 让 agent 从真实用户使用反馈中持续更新模型权重或 harness
-- 无 GPU 条件下仅用模型 API 进化编码 agent 的提示词与技能
-- 对开放性科研问题做 test-time training 与可度量目标优化
+- 让部署的 agent 从真实使用反馈中持续改进模型
+- 无需 GPU，仅用模型 API 演化 coding agent 的提示与技能
+- 科研场景下对开放问题做 test-time training
+- 管理多版本模型工件并灰度切换线上流量
 
 ## 场景标签
 
-`强化学习` `提示工程` `微调` · 领域:Agent 开发
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L3:  Infrastructure for continually self‑improving agents
+> L14: An AI agent is a harness and a model. Reef encompasses both. It records each model call and the feedback on it, suc
 > L98: |Ability|Inference engine (vLLM, SGLang, …)|RL training framework (Slime, veRL, AReaL, …)|**Reef**|
-> L110: Each learning cycle has four steps:
-> L117: |**4&nbsp;·&nbsp;Evaluate**|Decide whether the new version serves, and keep every version.|`evaluation/` — candida
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Human-Agent-Society/reef 星数(近 21 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
+    title "Human-Agent-Society/reef 星数(近 22 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 7526 --> 7869
-    line [7832, 7838, 7841, 7709, 7661, 7649, 7643, 7636, 7623, 7618, 7611, 7588, 7577, 7572, 7560, 7559, 7554, 7562, 7568, 7567, 7582]
+    line [7832, 7838, 7841, 7709, 7661, 7649, 7643, 7636, 7623, 7618, 7611, 7588, 7577, 7572, 7560, 7559, 7554, 7562, 7568, 7567, 7582, 7607]
 ```
 
-2026-11-16 7,832 → 2026-12-15 7,582（-250）
+2026-11-17 7,832 → 2026-12-16 7,607（-225）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5c108a301d07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `23be052be218` · [字段定义](../../DATASET.md)*

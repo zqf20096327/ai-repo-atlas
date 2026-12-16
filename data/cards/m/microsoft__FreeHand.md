@@ -1,6 +1,6 @@
 # microsoft/FreeHand
 
-⭐ 11,446 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
+⭐ 12,057 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
 
 **把决策交给模型的极简 coding agent harness（CLI/桌面）**
 
@@ -46,13 +46,13 @@ Microsoft Research AgentOpt 系列中的 agent harness：只给模型约 200 词
 
 ```mermaid
 xychart-beta
-    title "microsoft/FreeHand 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 12495
-    line [950, 1701, 2458, 3388, 6184, 9395, 9981, 10611, 11043, 11446]
+    title "microsoft/FreeHand 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 13167
+    line [950, 1701, 2458, 3388, 6184, 9395, 9981, 10611, 11043, 11446, 12057]
 ```
 
-2026-12-04 950 → 2026-12-15 11,446（+10,496）
+2026-12-04 950 → 2026-12-16 12,057（+11,107）
 
 
 ---

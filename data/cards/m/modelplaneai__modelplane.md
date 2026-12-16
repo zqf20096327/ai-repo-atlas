@@ -1,6 +1,6 @@
 # modelplaneai/modelplane
 
-⭐ 254 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/modelplaneai/modelplane) · [官网](https://modelplane.ai) · 组织维护
+⭐ 254 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelplaneai/modelplane) · [官网](https://modelplane.ai) · 组织维护
 
 **Kubernetes 上的 AI 推理控制平面：编排模型部署与服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "modelplaneai/modelplane 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16"]
     y-axis "stars" 240 --> 255
     line [241, 242, 243, 244, 245, 246, 249, 252, 254, 254]
 ```
 
-2026-11-16 241 → 2026-12-15 254（+13）
+2026-11-17 241 → 2026-12-16 254（+13）
 
 
 ---

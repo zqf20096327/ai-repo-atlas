@@ -1,6 +1,6 @@
 # neurarch-ai/awesome-llm-system-design
 
-⭐ 39 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/neurarch-ai/awesome-llm-system-design) · 组织维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/neurarch-ai/awesome-llm-system-design) · 组织维护 · 中文 README
 
 **LLM 系统设计面试指南：18 个主题讲义与可验证架构图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neurarch-ai/awesome-llm-system-design 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39, 39]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 35 --> 41
+    line [36, 37, 38, 39, 40]
 ```
 
-2026-11-16 36 → 2026-12-15 39（+3）
+2026-11-17 36 → 2026-12-16 40（+4）
 
 
 ---

@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 122,829 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护 · 中文 README
+⭐ 122,973 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为编码 Agent 提供跨会话持久记忆的工具**
+**为编码 Agent 提供跨会话持久记忆的插件**
 
-在编码代理旁运行一个观察代理，记录会话中的操作并压缩存储，下个会话开始时注入相关上下文索引，按需加载细节。通过 npx 安装器自动发现并接入本机上的多个代理（Claude Code、Codex、Cursor、OpenCode 等），部分代理仅支持记忆搜索。数据默认存于本地 ~/.claude-mem，云同步可选；记忆提供方可选 claude-mem observer（含 30 天试用）、自有 OpenRouter/Gemini key 或 Anthropic 计划。
+Claude-Mem 在编码 Agent 工作时运行一个记录型 Agent，将观察内容以 AI 压缩存入本地 ~/.claude-mem，下一会话注入分层索引并按需拉取细节。通过 npx 安装器或 Claude Code 插件市场接入 14+ 个 Agent（Claude Code、Codex、Cursor、OpenCode 等）；部分 Agent 仅支持记忆搜索。提供本地 My Work 页面管理请求/规则/回顾，Cloud Sync 为可选付费项（30 天试用，$12/月），npm -g 安装仅装 SDK 不注册 hooks。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 自动捕获会话观察并压缩，下个会话注入分层上下文索引
-- mem-search 技能按索引/时间线/详情三步检索项目历史
-- My Work 本地页面展示请求、焦点区域、规则与待审卡片
-- <private> 块在存储、搜索与同步前被移除
+- 旁路记录 Agent 自动捕获会话观察并压缩注入后续会话
+- 支持 Claude Code、Codex、Cursor、OpenCode 等 14+ Agent，部分仅搜索
+- 本地记忆存储 ~/.claude-mem，Cloud Sync 为可选购（$12/月）
+- My Work 本地页面：请求跟踪、规则沉淀、mem-search 三步检索
 
 ## 适用场景
 
-- 让编码代理在新会话中延续上次的工作上下文
-- 跨多个会话检索与回顾项目历史决策与修复记录
-- 团队共享代理工作清单与发现（TeamBrain）
+- 让 Claude Code 新会话延续上次的工作上下文
+- 跨多个编码 Agent 查找历史会话记录
+- 团队共享部分工作上下文（TeamBrain）
 
 ## 场景标签
 
@@ -44,22 +44,22 @@
 
 ## 证据(README 行号)
 
-> L46:  Your coding agent forgets everything between sessions. Claude-Mem remembers for it.
 > L104:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
-> L116: The installer sets everything up first, then asks you to sign in to claude-mem in your browser (email magic link, 
+> L111: npx claude-mem install
+> L211: - 🧠 **The next session starts where the last one left off.** Each session opens with a compact index of past obser
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "thedotmack/claude-mem 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 117170 --> 123343
-    line [117684, 117981, 118219, 118425, 118623, 118823, 119048, 119329, 119760, 119976, 120203, 120399, 120645, 120950, 121297, 121535, 121755, 121869, 122000, 122159, 122398, 122536, 122626, 122733, 122829]
+    title "thedotmack/claude-mem 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 117156 --> 123501
+    line [117684, 117981, 118219, 118425, 118623, 118823, 119048, 119329, 119760, 119976, 120203, 120399, 120645, 120950, 121297, 121535, 121755, 121869, 122000, 122159, 122398, 122536, 122626, 122733, 122829, 122973]
 ```
 
-2026-11-16 117,684 → 2026-12-15 122,829（+5,145）
+2026-11-17 117,684 → 2026-12-16 122,973（+5,289）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `64a4afd10c1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `67c72d88cb6d` · [字段定义](../../DATASET.md)*

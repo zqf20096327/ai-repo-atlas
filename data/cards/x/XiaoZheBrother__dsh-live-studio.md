@@ -46,12 +46,12 @@ DeepSeek Harness (DSH) 的虚拟主播插件：接收 B 站直播弹幕并合并
 ```mermaid
 xychart-beta
     title "XiaoZheBrother/dsh-live-studio 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-15 3（+0）
+2026-11-17 3 → 2026-12-16 3（+0）
 
 
 ---

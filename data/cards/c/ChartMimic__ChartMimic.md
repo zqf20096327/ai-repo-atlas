@@ -1,6 +1,6 @@
 # ChartMimic/ChartMimic
 
-⭐ 136 · Python · 推送 2025-12-19 · [GitHub](https://github.com/ChartMimic/ChartMimic) · [官网](https://chartmimic.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICLR 2025 基准：评估多模态模型由图表生成代码的跨模态推理能力**
 

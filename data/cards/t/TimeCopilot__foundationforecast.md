@@ -1,6 +1,6 @@
 # TimeCopilot/foundationforecast
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/TimeCopilot/foundationforecast) · [官网](https://docs.timecopilot.dev/foundationforecast) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/TimeCopilot/foundationforecast) · [官网](https://docs.timecopilot.dev/foundationforecast) · 组织维护
 
 **时序基础模型统一 Python API：预测、交叉验证与异常检测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TimeCopilot/foundationforecast 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-16"]
     y-axis "stars" 35 --> 41
     line [36, 37, 38, 39, 40, 40]
 ```
 
-2026-11-16 36 → 2026-12-15 40（+4）
+2026-11-17 36 → 2026-12-16 40（+4）
 
 
 ---

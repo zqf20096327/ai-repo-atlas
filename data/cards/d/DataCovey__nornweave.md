@@ -1,6 +1,6 @@
 # DataCovey/nornweave
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/DataCovey/nornweave) · [官网](https://nornweave.datacovey.com/) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DataCovey/nornweave) · [官网](https://nornweave.datacovey.com/) · 个人维护
 
 **为 AI Agent 提供的自托管收件箱即服务（Inbox-as-a-Service）API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DataCovey/nornweave 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-04", "2026-12-16"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-16 30 → 2026-12-15 32（+2）
+2026-11-17 30 → 2026-12-16 32（+2）
 
 
 ---

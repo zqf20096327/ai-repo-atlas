@@ -1,6 +1,6 @@
 # zhinjs/zhin
 
-⭐ 136 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhinjs/zhin) · [官网](http://zhin.js.org/) · 组织维护 · 中文 README
+⭐ 136 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zhinjs/zhin) · [官网](http://zhin.js.org/) · 组织维护 · 中文 README
 
 **TypeScript 机器人框架：一套代码跑 20+ 聊天平台，可选 AI Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhinjs/zhin 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 134 --> 138
     line [137, 136, 135, 136, 136]
 ```
 
-2026-11-16 137 → 2026-12-15 136（-1）
+2026-11-17 137 → 2026-12-16 136（-1）
 
 
 ---

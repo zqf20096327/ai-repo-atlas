@@ -1,6 +1,6 @@
 # phoenixlucky/zerotoken-skill
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/phoenixlucky/zerotoken-skill) · [官网](https://clawhub.ai/phoenixlucky/zerotoken-skill) · 个人维护 · 中文 README
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/phoenixlucky/zerotoken-skill) · [官网](https://clawhub.ai/phoenixlucky/zerotoken-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 的省 token 提示词纪律规范技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phoenixlucky/zerotoken-skill 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
     y-axis "stars" 19 --> 22
     line [21, 20, 20]
 ```
 
-2026-11-16 21 → 2026-12-15 20（-1）
+2026-11-17 21 → 2026-12-16 20（-1）
 
 
 ---

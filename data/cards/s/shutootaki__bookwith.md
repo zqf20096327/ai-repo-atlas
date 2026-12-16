@@ -1,6 +1,6 @@
 # shutootaki/bookwith
 
-⭐ 314 · TypeScript · AGPL-3.0 · 推送 2026-05-10 · [GitHub](https://github.com/shutootaki/bookwith) · 个人维护 · 中文 README
+⭐ 317 · TypeScript · AGPL-3.0 · 推送 2026-05-10 · [GitHub](https://github.com/shutootaki/bookwith) · 个人维护 · 中文 README
 
 **面向读者的 AI 对话式电子书阅读平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shutootaki/bookwith 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 311 --> 315
-    line [312, 313, 312, 314, 314]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 311 --> 318
+    line [312, 313, 312, 314, 317]
 ```
 
-2026-11-16 312 → 2026-12-15 314（+2）
+2026-11-17 312 → 2026-12-16 317（+5）
 
 
 ---

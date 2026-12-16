@@ -1,6 +1,6 @@
 # StratumManateeSpirit/Topaz-Video-AI-4K-Upscaler
 
-⭐ 11 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/StratumManateeSpirit/Topaz-Video-AI-4K-Upscaler) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向照片/视频的 AI 降噪锐化与 4K 放大工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

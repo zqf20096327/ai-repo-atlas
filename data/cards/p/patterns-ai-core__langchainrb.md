@@ -1,6 +1,6 @@
 # patterns-ai-core/langchainrb
 
-⭐ 2,007 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/patterns-ai-core/langchainrb) · [官网](https://rubydoc.info/gems/langchainrb) · 个人维护
+⭐ 2,008 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/patterns-ai-core/langchainrb) · [官网](https://rubydoc.info/gems/langchainrb) · 个人维护
 
 **Ruby 开发者的 LLM 应用构建框架：统一接口接入多家模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patterns-ai-core/langchainrb 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-12-05", "2026-12-16"]
     y-axis "stars" 2005 --> 2009
-    line [2008, 2007, 2006, 2007, 2007]
+    line [2008, 2007, 2006, 2007, 2008]
 ```
 
-2026-11-16 2,008 → 2026-12-15 2,007（-1）
+2026-11-17 2,008 → 2026-12-16 2,008（+0）
 
 
 ---

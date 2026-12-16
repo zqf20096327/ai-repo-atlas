@@ -1,6 +1,6 @@
 # vladkondratyev/gebrpa
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vladkondratyev/gebrpa) · [官网](https://gebrpa.ru) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vladkondratyev/gebrpa) · [官网](https://gebrpa.ru) · 组织维护
 
 **开源 RPA 平台：按文字描述生成流程，含银行模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vladkondratyev/gebrpa 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

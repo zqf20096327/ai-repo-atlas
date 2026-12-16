@@ -1,6 +1,6 @@
 # colloq-edu/colloq
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/colloq-edu/colloq) · [官网](https://colloq.cc) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/colloq-edu/colloq) · [官网](https://colloq.cc) · 个人维护
 
 **自托管的 Python/数据科学/ML 共享课堂，浏览器一键加入**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "colloq-edu/colloq 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-12-16"]
     y-axis "stars" 23 --> 29
     line [24, 27, 28, 28]
 ```
 
-2026-11-16 24 → 2026-12-15 28（+4）
+2026-11-17 24 → 2026-12-16 28（+4）
 
 
 ---

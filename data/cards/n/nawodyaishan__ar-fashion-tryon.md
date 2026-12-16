@@ -1,6 +1,6 @@
 # nawodyaishan/ar-fashion-tryon
 
-⭐ 16 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nawodyaishan/ar-fashion-tryon) · [官网](https://ar-fashion-tryon.vercel.app) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nawodyaishan/ar-fashion-tryon) · [官网](https://ar-fashion-tryon.vercel.app) · 个人维护
 
 **面向购物者的虚拟试衣应用：AR 实时预览与照片试穿生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nawodyaishan/ar-fashion-tryon 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

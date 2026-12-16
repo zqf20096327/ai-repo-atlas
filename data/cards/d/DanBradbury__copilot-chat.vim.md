@@ -1,6 +1,6 @@
 # DanBradbury/copilot-chat.vim
 
-⭐ 136 · Vim Script · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DanBradbury/copilot-chat.vim) · 个人维护
+⭐ 136 · Vim Script · MIT · 推送 2026-12-15 · [GitHub](https://github.com/DanBradbury/copilot-chat.vim) · 个人维护
 
 **在 Vim 内使用 GitHub Copilot Chat 的对话插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DanBradbury/copilot-chat.vim 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 134 --> 137
     line [135, 136, 136]
 ```
 
-2026-11-16 135 → 2026-12-15 136（+1）
+2026-11-17 135 → 2026-12-16 136（+1）
 
 
 ---

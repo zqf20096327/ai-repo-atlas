@@ -1,6 +1,6 @@
 # saicv8/openyoke
 
-⭐ 10 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/saicv8/openyoke) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/saicv8/openyoke) · 个人维护
 
 **基于 Ollama 的本地桌面聊天应用，对话以树状图分支管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saicv8/openyoke 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-15 10（+0）
+2026-12-12 10 → 2026-12-16 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/aerial-cuda-accelerated-ran
 
-⭐ 780 · C++ · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
+⭐ 796 · C++ · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
 
 **面向 NVIDIA GPU 的 5G/6G 基站软件 SDK，构建 O-RAN 合规 gNB**
 
@@ -44,13 +44,13 @@ NVIDIA Aerial CUDA-Accelerated RAN 是用于构建商用级、符合 3GPP 与 O-
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/aerial-cuda-accelerated-ran 星数(近 15 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 427 --> 812
-    line [459, 460, 462, 464, 465, 468, 470, 475, 569, 660, 717, 735, 750, 769, 780]
+    title "NVIDIA/aerial-cuda-accelerated-ran 星数(近 16 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 426 --> 829
+    line [459, 460, 462, 464, 465, 468, 470, 475, 569, 660, 717, 735, 750, 769, 780, 796]
 ```
 
-2026-11-16 459 → 2026-12-15 780（+321）
+2026-11-17 459 → 2026-12-16 796（+337）
 
 
 ---

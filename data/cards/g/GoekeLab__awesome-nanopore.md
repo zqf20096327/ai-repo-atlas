@@ -1,6 +1,6 @@
 # GoekeLab/awesome-nanopore
 
-⭐ 343 · MIT · 推送 2026-05-20 · [GitHub](https://github.com/GoekeLab/awesome-nanopore) · 组织维护
+⭐ 344 · MIT · 推送 2026-05-20 · [GitHub](https://github.com/GoekeLab/awesome-nanopore) · 组织维护
 
 **纳米孔测序数据分析软件包策展清单（basecall 到转录组学）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GoekeLab/awesome-nanopore 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 340 --> 344
-    line [341, 342, 343, 343]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 340 --> 345
+    line [341, 342, 343, 344]
 ```
 
-2026-11-16 341 → 2026-12-15 343（+2）
+2026-11-17 341 → 2026-12-16 344（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # dnotitia/akb
 
-⭐ 170 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/dnotitia/akb)
+⭐ 170 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dnotitia/akb)
 
 **面向 AI agent 的 MCP 知识库：文档/表格/文件统一存取与检索**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dnotitia/akb 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 162 --> 171
-    line [163, 166, 167, 168, 169, 170, 170]
+    title "dnotitia/akb 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 165 --> 171
+    line [166, 167, 168, 169, 170, 170]
 ```
 
-2026-11-07 163 → 2026-12-15 170（+7）
+2026-11-08 166 → 2026-12-16 170（+4）
 
 
 ---

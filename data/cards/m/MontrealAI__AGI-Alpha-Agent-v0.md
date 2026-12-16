@@ -1,6 +1,6 @@
 # MontrealAI/AGI-Alpha-Agent-v0
 
-⭐ 310 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MontrealAI/AGI-Alpha-Agent-v0) · [官网](https://montrealai.github.io/AGI-Alpha-Agent-v0/) · 组织维护
+⭐ 309 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/MontrealAI/AGI-Alpha-Agent-v0) · [官网](https://montrealai.github.io/AGI-Alpha-Agent-v0/) · 组织维护
 
 **面向研究者与 agent 开发者的 AGI 架构研究论文集与配套实验工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MontrealAI/AGI-Alpha-Agent-v0 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-16"]
     y-axis "stars" 308 --> 312
-    line [311, 310, 309, 310, 310]
+    line [311, 310, 309, 310, 309]
 ```
 
-2026-11-16 311 → 2026-12-15 310（-1）
+2026-11-17 311 → 2026-12-16 309（-2）
 
 
 ---

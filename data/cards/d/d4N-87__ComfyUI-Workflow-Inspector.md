@@ -1,6 +1,6 @@
 # d4N-87/ComfyUI-Workflow-Inspector
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/d4N-87/ComfyUI-Workflow-Inspector) · [官网](https://d4n-87.github.io/ComfyUI-Workflow-Inspector/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/d4N-87/ComfyUI-Workflow-Inspector) · [官网](https://d4n-87.github.io/ComfyUI-Workflow-Inspector/) · 个人维护
 
 **浏览器端查看 ComfyUI 工作流元数据的 React 检视工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d4N-87/ComfyUI-Workflow-Inspector 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

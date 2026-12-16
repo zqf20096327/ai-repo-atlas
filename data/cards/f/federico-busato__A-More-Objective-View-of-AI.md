@@ -1,6 +1,6 @@
 # federico-busato/A-More-Objective-View-of-AI
 
-⭐ 36 · HTML · CC-BY-SA-4.0 · 推送 2026-08-28 · [GitHub](https://github.com/federico-busato/A-More-Objective-View-of-AI) · 个人维护
+⭐ 37 · HTML · CC-BY-SA-4.0 · 推送 2026-08-28 · [GitHub](https://github.com/federico-busato/A-More-Objective-View-of-AI) · 个人维护
 
 **AI 能力与局限的循证综述笔记（PDF/HTML，双许可）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "federico-busato/A-More-Objective-View-of-AI 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-11-16 35 → 2026-12-15 36（+1）
+2026-11-17 35 → 2026-12-16 37（+2）
 
 
 ---

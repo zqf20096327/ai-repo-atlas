@@ -1,6 +1,6 @@
 # saadnvd1/hydra
 
-⭐ 21 · Go · MIT · 推送 2026-04-21 · [GitHub](https://github.com/saadnvd1/hydra) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 编程 CLI 的统一包装器：限流时自动切换并传递上下文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

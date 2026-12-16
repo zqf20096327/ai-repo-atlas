@@ -1,6 +1,6 @@
 # asgard-ai-platform/mcp-shopline
 
-⭐ 21 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/asgard-ai-platform/mcp-shopline) · 组织维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/asgard-ai-platform/mcp-shopline) · 组织维护 · 中文 README
 
 **将 Shopline 开放 API 封装为 143 个 AI 可调用工具的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asgard-ai-platform/mcp-shopline 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

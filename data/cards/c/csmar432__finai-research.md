@@ -1,6 +1,6 @@
 # csmar432/finai-research
 
-⭐ 113 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/csmar432/finai-research) · [官网](https://csmar432.github.io/finai-research/) · 个人维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/csmar432/finai-research) · [官网](https://csmar432.github.io/finai-research/) · 个人维护 · 中文 README
 
 **面向经济金融实证研究者的可核验 AI 研究工作流**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "csmar432/finai-research 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-28", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 109 --> 114
-    line [110, 111, 112, 113, 113]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-28", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 86 --> 115
+    line [110, 111, 112, 113, 88]
 ```
 
-2026-11-16 110 → 2026-12-15 113（+3）
+2026-11-17 110 → 2026-12-16 88（-22）
 
 
 ---

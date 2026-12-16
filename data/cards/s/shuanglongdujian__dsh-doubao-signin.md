@@ -1,6 +1,6 @@
 # shuanglongdujian/dsh-doubao-signin
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
 
 **把豆包网页账号封装为 DSH 插件与本地 API 网关的工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shuanglongdujian/dsh-doubao-signin 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
+    title "shuanglongdujian/dsh-doubao-signin 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 6 --> 15
-    line [7, 12, 13, 14]
+    line [7, 12, 13, 14, 14]
 ```
 
-2026-12-10 7 → 2026-12-15 14（+7）
+2026-12-10 7 → 2026-12-16 14（+7）
 
 
 ---

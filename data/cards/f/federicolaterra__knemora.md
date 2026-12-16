@@ -1,6 +1,6 @@
 # federicolaterra/knemora
 
-⭐ 22 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/federicolaterra/knemora) · [官网](https://knemora.space) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/federicolaterra/knemora) · [官网](https://knemora.space) · 个人维护
 
 **本地优先的 AI（SI）第二大脑：知识图谱+Wiki+本地推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "federicolaterra/knemora 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-11-16 19 → 2026-12-15 22（+3）
+2026-11-17 19 → 2026-12-16 23（+4）
 
 
 ---

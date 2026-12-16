@@ -1,6 +1,6 @@
 # blackhaiyu-sudo/specrag
 
-⭐ 100 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/blackhaiyu-sudo/specrag) · [官网](https://github.com/blackhaiyu-sudo/specrag#readme) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/blackhaiyu-sudo/specrag) · [官网](https://github.com/blackhaiyu-sudo/specrag#readme) · 个人维护 · 中文 README
 
 **面向业务文档与产品截图的证据型 RAG 知识库**
 
@@ -45,12 +45,12 @@ SpecRAG 是一个将 PRD、业务规则、SOP、流程文档与产品截图转�
 ```mermaid
 xychart-beta
     title "blackhaiyu-sudo/specrag 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 51 --> 104
+    line [99, 100, 55]
 ```
 
-2026-11-16 99 → 2026-12-15 100（+1）
+2026-11-17 99 → 2026-12-16 55（-44）
 
 
 ---

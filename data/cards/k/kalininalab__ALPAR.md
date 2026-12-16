@@ -1,6 +1,6 @@
 # kalininalab/ALPAR
 
-⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kalininalab/ALPAR) · [官网](https://alpar.readthedocs.io) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kalininalab/ALPAR) · [官网](https://alpar.readthedocs.io) · 组织维护
 
 **抗菌素耐药性（AMR）自动化机器学习流水线，供基因组学研究者使用**
 
@@ -44,12 +44,12 @@ ALPAR 是面向抗菌素耐药性研究的命令行流水线：从细菌基因�
 ```mermaid
 xychart-beta
     title "kalininalab/ALPAR 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

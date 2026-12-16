@@ -1,6 +1,6 @@
 # yan-mc/blockbench-ysm-agent
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/yan-mc/blockbench-ysm-agent) · [官网](https://github.com/yan-mc/blockbench-ysm-agent/releases) · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/yan-mc/blockbench-ysm-agent) · [官网](https://github.com/yan-mc/blockbench-ysm-agent/releases) · 个人维护 · 中文 README
 
 **给 dsh 里的 AI 接入 Blockbench：语义建模 YSM 模型与贴图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yan-mc/blockbench-ysm-agent 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 12 --> 21
     line [13, 14, 15, 16, 17, 18, 19, 20, 20]
 ```
 
-2026-11-16 13 → 2026-12-15 20（+7）
+2026-11-17 13 → 2026-12-16 20（+7）
 
 
 ---

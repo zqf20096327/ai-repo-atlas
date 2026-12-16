@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hghalebi/category_theory_transformer_rs 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    title "hghalebi/category_theory_transformer_rs 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-15", "2026-12-16"]
     y-axis "stars" 114 --> 118
-    line [117, 116, 115]
+    line [117, 116, 115, 115]
 ```
 
-2026-11-16 117 → 2026-12-15 115（-2）
+2026-11-17 117 → 2026-12-16 115（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # dowellhz/LeafReader
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/dowellhz/LeafReader) · [官网](https://leafreader.space/) · 个人维护 · 中文 README
+⭐ 12 · Swift · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/dowellhz/LeafReader) · [官网](https://leafreader.space/) · 个人维护 · 中文 README
 
 **macOS 原生 PDF/EPUB/DOCX 阅读器：AI 辅助阅读、背单词与本地朗读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dowellhz/LeafReader 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-12-10 10 → 2026-12-15 10（+0）
+2026-12-10 10 → 2026-12-16 12（+2）
 
 
 ---

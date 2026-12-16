@@ -1,6 +1,6 @@
 # netgrif/ai-code
 
-⭐ 15 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/netgrif/ai-code) · [官网](https://netgrif.com) · 组织维护
+⭐ 16 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/netgrif/ai-code) · [官网](https://netgrif.com) · 组织维护
 
 **低代码流程平台模板：用 AI 助手把业务流程生成可运行应用**
 
@@ -46,12 +46,12 @@ Netgrif 平台的本地模板仓库：用自然语言或 Word 文档向 AI 编�
 ```mermaid
 xychart-beta
     title "netgrif/ai-code 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-13 15 → 2026-12-15 15（+0）
+2026-12-13 15 → 2026-12-16 16（+1）
 
 
 ---

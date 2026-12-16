@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rootsongjc/rag-chatbot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-15"]
+    title "rootsongjc/rag-chatbot 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-15", "2026-12-16"]
     y-axis "stars" 60 --> 63
-    line [61, 62]
+    line [61, 62, 62]
 ```
 
-2026-11-26 61 → 2026-12-15 62（+1）
+2026-11-26 61 → 2026-12-16 62（+1）
 
 
 ---

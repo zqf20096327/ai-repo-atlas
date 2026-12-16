@@ -1,6 +1,6 @@
 # xianyu-sheng/SmartBench
 
-⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
 
 **给安全/质量审计者用证据约束的 LLM 代码诊断工作台**
 
@@ -47,12 +47,12 @@ Python 编写的证据约束式代码诊断工作台：确定性分析器持有�
 ```mermaid
 xychart-beta
     title "xianyu-sheng/SmartBench 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 25 --> 55
+    line [27, 53]
 ```
 
-2026-12-14 27 → 2026-12-15 27（+0）
+2026-12-14 27 → 2026-12-16 53（+26）
 
 
 ---

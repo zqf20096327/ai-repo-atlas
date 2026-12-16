@@ -1,6 +1,6 @@
 # Goudu666/chatgpt-web-mcp
 
-⭐ 21 · JavaScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/Goudu666/chatgpt-web-mcp) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/Goudu666/chatgpt-web-mcp) · 个人维护 · 中文 README
 
 **本地非官方 MCP Server：让 Codex 等客户端经持久浏览器操作 ChatGPT 网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Goudu666/chatgpt-web-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-16 18 → 2026-12-15 21（+3）
+2026-11-17 18 → 2026-12-16 22（+4）
 
 
 ---

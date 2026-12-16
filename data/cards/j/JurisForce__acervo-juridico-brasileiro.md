@@ -1,6 +1,6 @@
 # JurisForce/acervo-juridico-brasileiro
 
-⭐ 3 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/acervo-juridico-brasileiro) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 5 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/JurisForce/acervo-juridico-brasileiro) · [官网](https://jurisforce.com.br) · 组织维护
 
 **面向法律从业者的巴西法律数据集：4700万判决+120万法规，每日更新**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JurisForce/acervo-juridico-brasileiro 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 5（+2）
 
 
 ---

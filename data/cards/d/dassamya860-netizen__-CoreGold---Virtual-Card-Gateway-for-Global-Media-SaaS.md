@@ -1,6 +1,6 @@
 # dassamya860-netizen/-CoreGold---Virtual-Card-Gateway-for-Global-Media-SaaS
 
-⭐ 128 · 推送 2026-10-28 · [GitHub](https://github.com/dassamya860-netizen/-CoreGold---Virtual-Card-Gateway-for-Global-Media-SaaS) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 124 · 推送 2026-10-28 · [GitHub](https://github.com/dassamya860-netizen/-CoreGold---Virtual-Card-Gateway-for-Global-Media-SaaS) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向出海企业的 Visa/Mastercard 虚拟卡发卡平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dassamya860-netizen/-CoreGold---Virtual-Card-Gateway-for-Global-Media-SaaS 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 107 --> 135
-    line [109, 110, 111, 120, 121, 122, 128, 133, 130, 128, 128]
+    line [109, 110, 111, 120, 121, 122, 128, 133, 130, 128, 124]
 ```
 
-2026-11-16 109 → 2026-12-15 128（+19）
+2026-11-17 109 → 2026-12-16 124（+15）
 
 
 ---

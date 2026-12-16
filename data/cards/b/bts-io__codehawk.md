@@ -1,6 +1,6 @@
 # bts-io/codehawk
 
-⭐ 101 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bts-io/codehawk) · [官网](https://codehawk.app) · 组织维护
+⭐ 98 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bts-io/codehawk) · [官网](https://codehawk.app) · 组织维护
 
 **在自家 GitHub Actions 中运行的 AI PR 审查与安全扫描工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bts-io/codehawk 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 22 --> 108
-    line [29, 61, 83, 94, 101, 101]
+    line [29, 61, 83, 94, 101, 98]
 ```
 
-2026-12-06 29 → 2026-12-15 101（+72）
+2026-12-06 29 → 2026-12-16 98（+69）
 
 
 ---

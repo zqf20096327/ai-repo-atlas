@@ -1,6 +1,6 @@
 # zeekk0/OpenSakura
 
-⭐ 104 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/zeekk0/OpenSakura) · [官网](https://www.mekahime.com/sakura) · 个人维护
+⭐ 105 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/zeekk0/OpenSakura) · [官网](https://www.mekahime.com/sakura) · 个人维护
 
 **面向个人用户的开源 3D 语音 AI 陪伴原型，可本地或云端运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeekk0/OpenSakura 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 98 --> 105
-    line [99, 100, 101, 102, 103, 102, 103, 104]
+    title "zeekk0/OpenSakura 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 98 --> 106
+    line [99, 100, 101, 102, 103, 102, 103, 104, 105]
 ```
 
-2026-11-16 99 → 2026-12-15 104（+5）
+2026-11-17 99 → 2026-12-16 105（+6）
 
 
 ---

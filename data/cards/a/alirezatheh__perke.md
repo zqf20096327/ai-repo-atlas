@@ -1,6 +1,6 @@
 # alirezatheh/perke
 
-⭐ 75 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/alirezatheh/perke) · [官网](https://perke-demo.streamlit.app) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/alirezatheh/perke) · [官网](https://perke-demo.streamlit.app) · 个人维护
 
 **波斯语文本关键短语抽取的 Python 库**
 
@@ -46,12 +46,12 @@ Perke 是面向波斯语的 Python 关键短语抽取包，提供端到端抽取
 ```mermaid
 xychart-beta
     title "alirezatheh/perke 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-14", "2026-12-16"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-16 74 → 2026-12-15 75（+1）
+2026-11-17 74 → 2026-12-16 75（+1）
 
 
 ---

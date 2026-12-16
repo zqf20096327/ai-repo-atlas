@@ -1,6 +1,6 @@
 # nKiNk/openKINDart
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nKiNk/openKINDart) · [官网](https://nkink.github.io/openKINDart/) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nKiNk/openKINDart) · [官网](https://nkink.github.io/openKINDart/) · 个人维护
 
 **韩国上市公司披露从业者：本地编写 DART/KIND 公告并核验财报的 AI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nKiNk/openKINDart 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 5（+2）
 
 
 ---

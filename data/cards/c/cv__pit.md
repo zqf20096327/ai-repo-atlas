@@ -1,6 +1,6 @@
 # cv/pit
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cv/pit) · [官网](https://github.com/cv/pit/tree/main/docs/case_study) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cv/pit) · [官网](https://github.com/cv/pit/tree/main/docs/case_study) · 个人维护
 
 **把 Pi 编码 agent 的工具箱替换为单一 TypeScript 工具的扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cv/pit 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-16"]
     y-axis "stars" 17 --> 24
     line [18, 19, 20, 21, 22, 23, 23]
 ```
 
-2026-11-16 18 → 2026-12-15 23（+5）
+2026-11-17 18 → 2026-12-16 23（+5）
 
 
 ---

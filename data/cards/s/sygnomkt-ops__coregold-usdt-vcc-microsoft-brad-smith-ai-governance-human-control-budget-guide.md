@@ -1,6 +1,6 @@
 # sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide
 
-⭐ 54 · 推送 2026-12-09 · [GitHub](https://github.com/sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 78 · 推送 2026-12-09 · [GitHub](https://github.com/sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向企业的海外 AI 工具采购虚拟卡使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sygnomkt-ops/coregold-usdt-vcc-microsoft-brad-smith-ai-governance-human-control-budget-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 58
-    line [7, 24, 46, 54, 54]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 0 --> 85
+    line [7, 24, 46, 54, 78]
 ```
 
-2026-12-10 7 → 2026-12-15 54（+47）
+2026-12-10 7 → 2026-12-16 78（+71）
 
 
 ---

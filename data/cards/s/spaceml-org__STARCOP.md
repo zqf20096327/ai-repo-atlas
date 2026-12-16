@@ -45,12 +45,12 @@ STARCOP 是用于高光谱（AVIRIS-NG、EMIT）与多光谱（WorldView-3 模�
 ```mermaid
 xychart-beta
     title "spaceml-org/STARCOP 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-16 74 → 2026-12-15 74（+0）
+2026-11-17 74 → 2026-12-16 74（+0）
 
 
 ---

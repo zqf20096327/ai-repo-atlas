@@ -1,6 +1,6 @@
 # Cloud-CV/EvalAI-Starters
 
-⭐ 87 · Python · 推送 2026-03-26 · [GitHub](https://github.com/Cloud-CV/EvalAI-Starters) · 组织维护
+⭐ 86 · Python · 推送 2026-03-26 · [GitHub](https://github.com/Cloud-CV/EvalAI-Starters) · 组织维护
 
 **EvalAI 竞赛创建模板仓库：快速搭建 AI 评测挑战**
 
@@ -46,12 +46,12 @@ Cloud-CV 维护的模板仓库，用于在 EvalAI 平台上创建数据科学/�
 ```mermaid
 xychart-beta
     title "Cloud-CV/EvalAI-Starters 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 85 --> 88
+    line [87, 86]
 ```
 
-2026-11-16 87 → 2026-12-15 87（+0）
+2026-11-17 87 → 2026-12-16 86（-1）
 
 
 ---

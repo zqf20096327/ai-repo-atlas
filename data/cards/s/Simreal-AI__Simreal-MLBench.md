@@ -1,6 +1,6 @@
 # Simreal-AI/Simreal-MLBench
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/Simreal-AI/Simreal-MLBench) · [官网](https://simreal.co) · 组织维护
+⭐ 246 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/Simreal-AI/Simreal-MLBench) · [官网](https://simreal.co) · 组织维护
 
 **面向 ML 研究 agent 的外部打分评测基准（60 任务，双层开放）**
 
@@ -46,12 +46,12 @@ Simreal 公司运营的机器学习研究 agent 评测基准：60 个任务覆�
 ```mermaid
 xychart-beta
     title "Simreal-AI/Simreal-MLBench 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 268 --> 270
-    line [269, 269]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 244 --> 271
+    line [269, 246]
 ```
 
-2026-11-16 269 → 2026-12-15 269（+0）
+2026-11-17 269 → 2026-12-16 246（-23）
 
 
 ---

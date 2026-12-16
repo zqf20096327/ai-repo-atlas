@@ -1,6 +1,6 @@
 # bansalkanav/GenAI-AgenticAI-From-Zero-to-Production
 
-⭐ 116 · Jupyter Notebook · 推送 2026-05-10 · [GitHub](https://github.com/bansalkanav/GenAI-AgenticAI-From-Zero-to-Production) · 个人维护
+⭐ 117 · Jupyter Notebook · 推送 2026-05-10 · [GitHub](https://github.com/bansalkanav/GenAI-AgenticAI-From-Zero-to-Production) · 个人维护
 
 **从零到生产学习 GenAI 与 Agentic AI 的教程仓库**
 
@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "bansalkanav/GenAI-AgenticAI-From-Zero-to-Production 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-13", "2026-12-15"]
+    title "bansalkanav/GenAI-AgenticAI-From-Zero-to-Production 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-12-13", "2026-12-16"]
     y-axis "stars" 115 --> 120
-    line [117, 118, 119, 116, 116]
+    line [118, 119, 116, 117]
 ```
 
-2026-11-07 117 → 2026-12-15 116（-1）
+2026-11-08 118 → 2026-12-16 117（-1）
 
 
 ---

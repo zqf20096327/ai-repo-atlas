@@ -1,6 +1,6 @@
 # Dawncoral/wallaby-memory
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Dawncoral/wallaby-memory) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Dawncoral/wallaby-memory) · 个人维护 · 中文 README
 
 **为 AI 编码代理建立基于 Markdown 文件的长期记忆系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dawncoral/wallaby-memory 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-12 14 → 2026-12-15 14（+0）
+2026-12-12 14 → 2026-12-16 14（+0）
 
 
 ---

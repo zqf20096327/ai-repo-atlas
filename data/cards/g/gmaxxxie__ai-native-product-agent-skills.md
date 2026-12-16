@@ -1,6 +1,6 @@
 # gmaxxxie/ai-native-product-agent-skills
 
-⭐ 45 · Python · 推送 2026-09-09 · [GitHub](https://github.com/gmaxxxie/ai-native-product-agent-skills) · 个人维护 · 中文 README
+⭐ 44 · Python · 推送 2026-09-09 · [GitHub](https://github.com/gmaxxxie/ai-native-product-agent-skills) · 个人维护 · 中文 README
 
 **AI 产品方法论技能包：80 个 SKILL 助产品经理分阶段决策**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gmaxxxie/ai-native-product-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-11-16 45 → 2026-12-15 45（+0）
+2026-11-17 45 → 2026-12-16 44（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zavalishev/awesome-claude-skills
 
-⭐ 11 · 推送 2026-02-22 · [GitHub](https://github.com/zavalishev/awesome-claude-skills) · 个人维护
+⭐ 12 · 推送 2026-02-22 · [GitHub](https://github.com/zavalishev/awesome-claude-skills) · 个人维护
 
 **面向 Claude Code 开发者的 81 条 AI 技能策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zavalishev/awesome-claude-skills 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 12（+2）
 
 
 ---

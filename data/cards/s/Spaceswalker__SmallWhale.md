@@ -1,6 +1,6 @@
 # Spaceswalker/SmallWhale
 
-⭐ 122 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Spaceswalker/SmallWhale) · 个人维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Spaceswalker/SmallWhale) · 个人维护 · 中文 README
 
 **给 QQ 用户一个带长期记忆与拟人语气的 AI 陪伴角色工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Spaceswalker/SmallWhale 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-16"]
     y-axis "stars" 27 --> 130
-    line [35, 45, 60, 77, 90, 122, 122]
+    line [35, 45, 60, 77, 90, 122, 114]
 ```
 
-2026-11-26 35 → 2026-12-15 122（+87）
+2026-11-26 35 → 2026-12-16 114（+79）
 
 
 ---

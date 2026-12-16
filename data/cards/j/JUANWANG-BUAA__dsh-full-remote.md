@@ -1,6 +1,6 @@
 # JUANWANG-BUAA/dsh-full-remote
 
-⭐ 52 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/JUANWANG-BUAA/dsh-full-remote) · [官网](https://www.npmjs.com/package/dsh-full-remote) · 个人维护 · 中文 README
+⭐ 52 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/JUANWANG-BUAA/dsh-full-remote) · [官网](https://www.npmjs.com/package/dsh-full-remote) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：带令牌认证的反向代理，实现远程/移动访问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JUANWANG-BUAA/dsh-full-remote 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 50 --> 53
     line [51, 52, 51, 52, 52]
 ```
 
-2026-11-16 51 → 2026-12-15 52（+1）
+2026-11-17 51 → 2026-12-16 52（+1）
 
 
 ---

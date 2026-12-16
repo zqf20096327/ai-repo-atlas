@@ -1,6 +1,6 @@
 # nanguoyu/minirun-app
 
-⭐ 74 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护 · 中文 README
+⭐ 75 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护 · 中文 README
 
 **在 Mac/iPhone 上运行超出内存的开源大模型**
 
@@ -46,12 +46,12 @@ Minirun 是原生 macOS/iOS 应用，通过从外接 NVMe SSD 按层流式读取
 ```mermaid
 xychart-beta
     title "nanguoyu/minirun-app 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-11-28", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 69 --> 75
-    line [70, 71, 70, 71, 73, 74, 74]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-11-28", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 69 --> 76
+    line [70, 71, 70, 71, 73, 74, 75]
 ```
 
-2026-11-16 70 → 2026-12-15 74（+4）
+2026-11-17 70 → 2026-12-16 75（+5）
 
 
 ---

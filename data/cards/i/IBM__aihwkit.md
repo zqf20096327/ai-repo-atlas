@@ -1,6 +1,6 @@
 # IBM/aihwkit
 
-⭐ 536 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/IBM/aihwkit) · [官网](https://aihwkit.readthedocs.io) · 组织维护
+⭐ 537 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/IBM/aihwkit) · [官网](https://aihwkit.readthedocs.io) · 组织维护
 
 **面向 AI 研究者的模拟存内计算器件模拟与训练工具包**
 
@@ -45,13 +45,13 @@ IBM 开源的 Python 工具包，用于在 AI 场景下探索和使用存内计�
 
 ```mermaid
 xychart-beta
-    title "IBM/aihwkit 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 529 --> 537
-    line [530, 531, 533, 534, 535, 534, 536]
+    title "IBM/aihwkit 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 529 --> 538
+    line [530, 531, 533, 534, 535, 534, 536, 537]
 ```
 
-2026-11-16 530 → 2026-12-15 536（+6）
+2026-11-17 530 → 2026-12-16 537（+7）
 
 
 ---

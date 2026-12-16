@@ -1,6 +1,6 @@
 # sixtysevenlf/dsh-skill-blender-modeling
 
-⭐ 83 · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/sixtysevenlf/dsh-skill-blender-modeling) · 个人维护 · 中文 README
+⭐ 84 · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/sixtysevenlf/dsh-skill-blender-modeling) · 个人维护 · 中文 README
 
 **给 AI agent 读的 Blender 建模流程技能文档（SKILL.md）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sixtysevenlf/dsh-skill-blender-modeling 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 75 --> 84
-    line [76, 77, 79, 80, 81, 82, 83]
+    title "sixtysevenlf/dsh-skill-blender-modeling 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 75 --> 85
+    line [76, 77, 79, 80, 81, 82, 83, 84]
 ```
 
-2026-11-16 76 → 2026-12-15 83（+7）
+2026-11-17 76 → 2026-12-16 84（+8）
 
 
 ---

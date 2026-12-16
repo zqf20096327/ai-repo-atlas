@@ -1,6 +1,6 @@
 # RamyAkin/panelsmith
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RamyAkin/panelsmith) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RamyAkin/panelsmith) · 个人维护
 
 **在本地运行的 AI 漫画生成器：从主题到成页漫画**
 
@@ -45,13 +45,13 @@ Panelsmith 是一个在本机运行的开源漫画制作工具：输入主题后
 
 ```mermaid
 xychart-beta
-    title "RamyAkin/panelsmith 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 11 --> 20
-    line [12, 19]
+    title "RamyAkin/panelsmith 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 11 --> 25
+    line [12, 19, 24]
 ```
 
-2026-12-14 12 → 2026-12-15 19（+7）
+2026-12-14 12 → 2026-12-16 24（+12）
 
 
 ---

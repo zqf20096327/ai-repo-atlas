@@ -1,6 +1,6 @@
 # iambiniyam/ai-infra-roadmap
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/iambiniyam/ai-infra-roadmap) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iambiniyam/ai-infra-roadmap) · 个人维护
 
 **AI 基础设施学习路线图：9 层栈地图与 6 阶段进阶**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iambiniyam/ai-infra-roadmap 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 14, 15, 15]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 14, 15, 16]
 ```
 
-2026-11-16 11 → 2026-12-15 15（+4）
+2026-11-17 11 → 2026-12-16 16（+5）
 
 
 ---

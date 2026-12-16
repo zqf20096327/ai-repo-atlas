@@ -1,6 +1,6 @@
 # QiYao-Wang/AutoPatent
 
-⭐ 220 · JavaScript · 推送 2026-01-04 · [GitHub](https://github.com/QiYao-Wang/AutoPatent) · [官网](https://autopatent.wangqiyao.me/) · 组织维护 · 中文 README
+⭐ 221 · JavaScript · 推送 2026-01-04 · [GitHub](https://github.com/QiYao-Wang/AutoPatent) · [官网](https://autopatent.wangqiyao.me/) · 组织维护 · 中文 README
 
 **多智能体框架：从草稿自动生成完整专利文档（附 D2P 基准）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QiYao-Wang/AutoPatent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 218 --> 221
-    line [219, 220, 220]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 218 --> 222
+    line [219, 220, 221]
 ```
 
-2026-11-16 219 → 2026-12-15 220（+1）
+2026-11-17 219 → 2026-12-16 221（+2）
 
 
 ---

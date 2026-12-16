@@ -1,6 +1,6 @@
 # liyupi/github-global
 
-⭐ 130 · TypeScript · 推送 2026-03-03 · [GitHub](https://github.com/liyupi/github-global) · [官网](https://www.codefather.cn/course/2014303010343092226) · 个人维护 · 中文 README
+⭐ 129 · TypeScript · 推送 2026-03-03 · [GitHub](https://github.com/liyupi/github-global) · [官网](https://www.codefather.cn/course/2014303010343092226) · 个人维护 · 中文 README
 
 **教学项目：GitHub 仓库文档 AI 多语言翻译 SaaS 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/github-global 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 129 --> 132
-    line [131, 130, 130]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 128 --> 132
+    line [131, 130, 129]
 ```
 
-2026-11-16 131 → 2026-12-15 130（-1）
+2026-11-17 131 → 2026-12-16 129（-2）
 
 
 ---

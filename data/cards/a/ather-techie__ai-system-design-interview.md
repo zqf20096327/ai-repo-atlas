@@ -1,6 +1,6 @@
 # ather-techie/ai-system-design-interview
 
-⭐ 33 · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ather-techie/ai-system-design-interview) · 个人维护
+⭐ 34 · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ather-techie/ai-system-design-interview) · 个人维护
 
 **面向工程师的 AI/ML 系统设计面试准备指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ather-techie/ai-system-design-interview 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 34（+1）
 
 
 ---

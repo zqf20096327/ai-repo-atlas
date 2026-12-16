@@ -1,6 +1,6 @@
 # betoxf/universal-computer-use
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/betoxf/universal-computer-use) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/betoxf/universal-computer-use) · 个人维护
 
 **让 AI agent 在后台操作 Mac 应用的 MCP 服务器**
 
@@ -45,12 +45,12 @@ UCU 是一个 MCP 服务器，供 Claude Code、opencode 及其他 MCP 客户端
 ```mermaid
 xychart-beta
     title "betoxf/universal-computer-use 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-21", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-21 3 → 2026-12-15 4（+1）
+2026-11-21 3 → 2026-12-16 4（+1）
 
 
 ---

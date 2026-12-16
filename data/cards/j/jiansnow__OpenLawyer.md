@@ -1,6 +1,6 @@
 # jiansnow/OpenLawyer
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jiansnow/OpenLawyer) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jiansnow/OpenLawyer) · 个人维护 · 中文 README
 
 **面向中国执业律师与当事人的本地案卷脱敏与证据台账引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiansnow/OpenLawyer 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 4（+1）
 
 
 ---

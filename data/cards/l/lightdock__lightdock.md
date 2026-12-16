@@ -1,6 +1,6 @@
 # lightdock/lightdock
 
-⭐ 415 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/lightdock/lightdock) · [官网](https://lightdock.org/) · 组织维护
+⭐ 417 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/lightdock/lightdock) · [官网](https://lightdock.org/) · 组织维护
 
 **蛋白质-蛋白质/肽/DNA 对接模拟框架，基于萤火虫群优化算法**
 
@@ -44,13 +44,13 @@ LightDock 是一个分子对接框架，用 Glowworm Swarm Optimization（GSO）
 
 ```mermaid
 xychart-beta
-    title "lightdock/lightdock 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 412 --> 417
-    line [413, 414, 415, 416, 415]
+    title "lightdock/lightdock 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 412 --> 418
+    line [413, 414, 415, 416, 415, 417]
 ```
 
-2026-11-16 413 → 2026-12-15 415（+2）
+2026-11-17 413 → 2026-12-16 417（+4）
 
 
 ---

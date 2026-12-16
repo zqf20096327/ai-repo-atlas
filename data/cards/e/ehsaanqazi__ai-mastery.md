@@ -1,6 +1,6 @@
 # ehsaanqazi/ai-mastery
 
-⭐ 9 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/ehsaanqazi/ai-mastery) · [官网](https://ehsaanqazi.github.io/ai-mastery/) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/ehsaanqazi/ai-mastery) · [官网](https://ehsaanqazi.github.io/ai-mastery/) · 个人维护
 
 **面向 AI 工程方向学习者的结构化课程与路线图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ehsaanqazi/ai-mastery 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-15"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-11-28", "2026-12-16"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-11-28 9 → 2026-12-15 9（+0）
+2026-11-28 9 → 2026-12-16 10（+1）
 
 
 ---

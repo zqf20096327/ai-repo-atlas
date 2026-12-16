@@ -1,6 +1,6 @@
 # java-ai-in-action/framework-compare
 
-⭐ 11 · Java · MIT · 推送 2026-09-23 · [GitHub](https://github.com/java-ai-in-action/framework-compare) · 个人维护 · 中文 README
+⭐ 12 · Java · MIT · 推送 2026-09-23 · [GitHub](https://github.com/java-ai-in-action/framework-compare) · 个人维护 · 中文 README
 
 **Java 开发者对比 Spring AI/LangChain4j/SAA 三框架的可运行示例仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "java-ai-in-action/framework-compare 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

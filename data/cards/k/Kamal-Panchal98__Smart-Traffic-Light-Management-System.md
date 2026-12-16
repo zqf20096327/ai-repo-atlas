@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kamal-Panchal98/Smart-Traffic-Light-Management-System 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 26（+0）
 
 
 ---

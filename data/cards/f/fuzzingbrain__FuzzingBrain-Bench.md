@@ -1,6 +1,6 @@
 # fuzzingbrain/FuzzingBrain-Bench
 
-⭐ 10 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/fuzzingbrain/FuzzingBrain-Bench) · [官网](https://fuzzingbrain.github.io/benchmark.html) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/fuzzingbrain/FuzzingBrain-Bench) · [官网](https://fuzzingbrain.github.io/benchmark.html) · 组织维护
 
 **评测 LLM agent 发现与复现真实 0-day 漏洞的基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fuzzingbrain/FuzzingBrain-Bench 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-18", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-11-18 10 → 2026-12-15 10（+0）
+2026-11-18 10 → 2026-12-16 12（+2）
 
 
 ---

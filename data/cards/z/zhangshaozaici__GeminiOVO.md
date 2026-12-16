@@ -1,6 +1,6 @@
 # zhangshaozaici/GeminiOVO
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhangshaozaici/GeminiOVO) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zhangshaozaici/GeminiOVO) · 个人维护 · 中文 README
 
 **让 MCP Agent 以玩家身份进入原版 Minecraft 生存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhangshaozaici/GeminiOVO 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

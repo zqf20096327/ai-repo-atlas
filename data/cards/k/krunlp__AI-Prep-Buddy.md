@@ -1,6 +1,6 @@
 # krunlp/AI-Prep-Buddy
 
-⭐ 10 · HTML · MIT · 推送 2026-09-08 · [GitHub](https://github.com/krunlp/AI-Prep-Buddy) · [官网](https://krunlp.github.io/AI-Prep-Buddy/) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-09-08 · [GitHub](https://github.com/krunlp/AI-Prep-Buddy) · [官网](https://krunlp.github.io/AI-Prep-Buddy/) · 个人维护
 
 **AI/ML 面试题库+答案框架+语音模拟面试的备考站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "krunlp/AI-Prep-Buddy 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-28", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-15 10（+0）
+2026-11-28 10 → 2026-12-16 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # radicalbit/radicalbit-ai-gateway
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/radicalbit/radicalbit-ai-gateway) · [官网](https://docs.ai-gateway.radicalbit.ai/) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/radicalbit/radicalbit-ai-gateway) · [官网](https://docs.ai-gateway.radicalbit.ai/) · 组织维护
 
 **面向开发者的 LLM 网关：统一代理模型并提供护栏与路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "radicalbit/radicalbit-ai-gateway 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-16 72 → 2026-12-15 72（+0）
+2026-11-17 72 → 2026-12-16 72（+0）
 
 
 ---

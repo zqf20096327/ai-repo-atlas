@@ -1,6 +1,6 @@
 # shisisishi/wechat-agent-bridge
 
-⭐ 54 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
 
 **微信/QQ/企微群聊本地只读转待办的桌面工作台，AI 提炼待办**
 
@@ -44,13 +44,13 @@ Windows 桌面应用，通过三种只读方式接入消息源：微信 4.x 本�
 
 ```mermaid
 xychart-beta
-    title "shisisishi/wechat-agent-bridge 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 59
-    line [4, 17, 28, 34, 42, 45, 48, 51, 53, 54]
+    title "shisisishi/wechat-agent-bridge 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 61
+    line [4, 17, 28, 34, 42, 45, 48, 51, 53, 54, 56]
 ```
 
-2026-12-04 4 → 2026-12-15 54（+50）
+2026-12-04 4 → 2026-12-16 56（+52）
 
 
 ---

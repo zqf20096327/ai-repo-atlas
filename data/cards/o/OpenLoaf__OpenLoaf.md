@@ -1,6 +1,6 @@
 # OpenLoaf/OpenLoaf
 
-⭐ 115 · TypeScript · AGPL-3.0 · 推送 2026-05-14 · [GitHub](https://github.com/OpenLoaf/OpenLoaf) · [官网](https://openloaf-website.hexems.com/) · 组织维护 · 中文 README
+⭐ 116 · TypeScript · AGPL-3.0 · 推送 2026-05-14 · [GitHub](https://github.com/OpenLoaf/OpenLoaf) · [官网](https://openloaf-website.hexems.com/) · 组织维护 · 中文 README
 
 **本地优先的项目式 AI 生产力桌面应用，多代理+文档+邮件日历**
 
@@ -46,12 +46,12 @@ OpenLoaf 是以项目为独立工作区的本地优先 AI 桌面应用（Electro
 ```mermaid
 xychart-beta
     title "OpenLoaf/OpenLoaf 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-16"]
     y-axis "stars" 113 --> 117
-    line [114, 115, 116, 115, 116, 115, 115]
+    line [114, 115, 116, 115, 116, 115, 116]
 ```
 
-2026-11-16 114 → 2026-12-15 115（+1）
+2026-11-17 114 → 2026-12-16 116（+2）
 
 
 ---

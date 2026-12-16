@@ -1,6 +1,6 @@
 # shidesheng0218/repo-ready
 
-⭐ 27 · JavaScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/shidesheng0218/repo-ready) · [官网](https://www.npmjs.com/package/@shidesheng0218/repo-ready) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/shidesheng0218/repo-ready) · [官网](https://www.npmjs.com/package/@shidesheng0218/repo-ready) · 个人维护 · 中文 README
 
 **检查仓库是否适合 AI 编程代理协作的 CLI 工具**
 
@@ -46,12 +46,12 @@ CLI 优先的 AI 编程代理就绪度检查与修复工具：静态扫描仓库
 ```mermaid
 xychart-beta
     title "shidesheng0218/repo-ready 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 22 --> 28
+    line [27, 23]
 ```
 
-2026-11-16 27 → 2026-12-15 27（+0）
+2026-11-17 27 → 2026-12-16 23（-4）
 
 
 ---

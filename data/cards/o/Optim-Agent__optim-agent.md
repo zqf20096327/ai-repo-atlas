@@ -1,6 +1,6 @@
 # Optim-Agent/optim-agent
 
-⭐ 801 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/Optim-Agent/optim-agent) · [官网](https://optim-agent.github.io/optim-agent/) · 组织维护 · 中文 README
+⭐ 791 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/Optim-Agent/optim-agent) · [官网](https://optim-agent.github.io/optim-agent/) · 组织维护 · 中文 README
 
 **让 Claude Code/Codex 等 coding agent 充当超参数优化器的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Optim-Agent/optim-agent 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 795 --> 802
-    line [796, 798, 799, 800, 801, 801]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 790 --> 802
+    line [796, 798, 799, 800, 801, 791]
 ```
 
-2026-11-16 796 → 2026-12-15 801（+5）
+2026-11-17 796 → 2026-12-16 791（-5）
 
 
 ---

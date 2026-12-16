@@ -1,6 +1,6 @@
 # 0xcd21h/borg-commander
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xcd21h/borg-commander) · [官网](https://0xcd21h.github.io/borg-commander/) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xcd21h/borg-commander) · [官网](https://0xcd21h.github.io/borg-commander/) · 个人维护
 
 **面向 macOS/Linux 的双栏文件管理器，内嵌 shell 并支持 AI 代理远程接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xcd21h/borg-commander 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-16 23 → 2026-12-15 25（+2）
+2026-11-17 23 → 2026-12-16 26（+3）
 
 
 ---

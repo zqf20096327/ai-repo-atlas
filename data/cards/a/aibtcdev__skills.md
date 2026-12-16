@@ -1,6 +1,6 @@
 # aibtcdev/skills
 
-⭐ 11 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/aibtcdev/skills) · [官网](https://aibtc.com/skills) · 组织维护
+⭐ 11 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/aibtcdev/skills) · [官网](https://aibtc.com/skills) · 组织维护
 
 **给 Claude Code agent 的 Bitcoin/Stacks/DeFi 技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aibtcdev/skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

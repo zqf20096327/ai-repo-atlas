@@ -1,6 +1,6 @@
 # thevseprod/humanizer-ru
 
-⭐ 55 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/thevseprod/humanizer-ru) · [官网](https://t.me/klimchenko_ai) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/thevseprod/humanizer-ru) · [官网](https://t.me/klimchenko_ai) · 个人维护
 
 **去除 AI 文本痕迹的规则包：面向俄语，附 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thevseprod/humanizer-ru 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 45 --> 56
-    line [46, 47, 48, 49, 50, 51, 52, 54, 55, 55]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 45 --> 57
+    line [46, 47, 48, 49, 50, 51, 52, 54, 55, 56]
 ```
 
-2026-11-16 46 → 2026-12-15 55（+9）
+2026-11-17 46 → 2026-12-16 56（+10）
 
 
 ---

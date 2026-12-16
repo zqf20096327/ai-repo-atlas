@@ -1,6 +1,6 @@
 # microsoft/ORBIT-Dataset
 
-⭐ 114 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/microsoft/ORBIT-Dataset) · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/ORBIT-Dataset) · 组织维护
 
 **视障人士拍摄的真实少样本物体识别数据集与基准**
 
@@ -45,12 +45,12 @@ ORBIT 是由盲人/低视力用户用手机在干净与杂乱场景中拍摄的�
 ```mermaid
 xychart-beta
     title "microsoft/ORBIT-Dataset 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-16 114 → 2026-12-15 114（+0）
+2026-11-17 114 → 2026-12-16 114（+0）
 
 
 ---

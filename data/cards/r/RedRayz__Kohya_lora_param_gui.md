@@ -1,6 +1,6 @@
 # RedRayz/Kohya_lora_param_gui
 
-⭐ 179 · C# · MIT · 推送 2026-11-23 · [GitHub](https://github.com/RedRayz/Kohya_lora_param_gui) · 个人维护
+⭐ 180 · C# · MIT · 推送 2026-11-23 · [GitHub](https://github.com/RedRayz/Kohya_lora_param_gui) · 个人维护
 
 **Windows 桌面 GUI：为 kohya sd-scripts 设定 LoRA 训练参数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RedRayz/Kohya_lora_param_gui 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 178 --> 180
-    line [179, 179]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 178 --> 181
+    line [179, 180]
 ```
 
-2026-11-16 179 → 2026-12-15 179（+0）
+2026-11-17 179 → 2026-12-16 180（+1）
 
 
 ---

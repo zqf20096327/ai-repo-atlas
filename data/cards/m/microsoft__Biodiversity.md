@@ -1,6 +1,6 @@
 # microsoft/Biodiversity
 
-⭐ 1,096 · HTML · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/Biodiversity) · [官网](https://microsoft.github.io/Biodiversity/) · 组织维护
+⭐ 1,095 · HTML · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/Biodiversity) · [官网](https://microsoft.github.io/Biodiversity/) · 组织维护
 
 **Microsoft 保护生物学 AI 项目群目录：SPARROW 生态导航**
 
@@ -46,12 +46,12 @@ Microsoft AI for Good Lab 维护的目录型仓库，将 SPARROW 生态下的生
 ```mermaid
 xychart-beta
     title "microsoft/Biodiversity 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16"]
     y-axis "stars" 1089 --> 1097
-    line [1091, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1096]
+    line [1091, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1095]
 ```
 
-2026-11-16 1,091 → 2026-12-15 1,096（+5）
+2026-11-17 1,091 → 2026-12-16 1,095（+4）
 
 
 ---

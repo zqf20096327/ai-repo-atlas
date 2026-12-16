@@ -1,6 +1,6 @@
 # roots/acorn-ai
 
-⭐ 27 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/roots/acorn-ai) · [官网](https://roots.io/announcing-acorn-ai/) · 组织维护
+⭐ 27 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/roots/acorn-ai) · [官网](https://roots.io/announcing-acorn-ai/) · 组织维护
 
 **为 WordPress/Acorn 提供 laravel/ai 封装与 Abilities API 集成的 PHP 包**
 
@@ -44,12 +44,12 @@ Roots 维护的 Acorn 扩展包：在 WordPress 环境中引入 laravel/ai 的�
 ```mermaid
 xychart-beta
     title "roots/acorn-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-16 26 → 2026-12-15 27（+1）
+2026-11-17 26 → 2026-12-16 27（+1）
 
 
 ---

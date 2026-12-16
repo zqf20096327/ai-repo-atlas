@@ -1,6 +1,6 @@
 # backrunner/start-claude
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/backrunner/start-claude) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/backrunner/start-claude) · 个人维护
 
 **管理并启动 Claude Code 多配置的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "backrunner/start-claude 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-10 33 → 2026-12-15 33（+0）
+2026-12-10 33 → 2026-12-16 33（+0）
 
 
 ---

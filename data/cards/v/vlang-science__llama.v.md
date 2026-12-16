@@ -1,6 +1,6 @@
 # vlang-science/llama.v
 
-⭐ 23 · V · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 个人维护
+⭐ 23 · V · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 个人维护
 
 **用 V 语言编写的 GGUF 本地文本/多模态推理命令行工具**
 
@@ -45,13 +45,13 @@ llama.v 是以 V 语言实现的命令行推理工具，读取小型 GGUF 模型
 
 ```mermaid
 xychart-beta
-    title "vlang-science/llama.v 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    title "vlang-science/llama.v 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-12-13 21 → 2026-12-15 23（+2）
+2026-12-13 21 → 2026-12-16 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # zorost/alchemylake-databricks
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/zorost/alchemylake-databricks) · [官网](https://app.alchemylake.com) · 组织维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/zorost/alchemylake-databricks) · [官网](https://app.alchemylake.com) · 组织维护
 
 **把 Databricks 治理数据生成为封印溯源的汇报物（deck/PDF/视频/播客）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zorost/alchemylake-databricks 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 116 --> 119
-    line [118, 117, 117]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 114 --> 119
+    line [118, 117, 115]
 ```
 
-2026-11-16 118 → 2026-12-15 117（-1）
+2026-11-17 118 → 2026-12-16 115（-3）
 
 
 ---

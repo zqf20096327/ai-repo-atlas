@@ -1,6 +1,6 @@
 # DoubangoTelecom/ultimateALPR-SDK
 
-⭐ 754 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/DoubangoTelecom/ultimateALPR-SDK) · [官网](https://www.doubango.org/webapps/alpr/) · 组织维护
+⭐ 755 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/DoubangoTelecom/ultimateALPR-SDK) · [官网](https://www.doubango.org/webapps/alpr/) · 组织维护
 
 **离线车牌识别（ANPR/ALPR）SDK，覆盖多芯片多系统**
 
@@ -45,12 +45,12 @@ UltimateALPR 是一个面向嵌入式设备与服务器的车牌识别 SDK，可
 ```mermaid
 xychart-beta
     title "DoubangoTelecom/ultimateALPR-SDK 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 748 --> 755
-    line [749, 750, 751, 749, 750, 751, 752, 754, 753, 754, 754]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 748 --> 756
+    line [749, 750, 751, 749, 750, 751, 752, 754, 753, 754, 755]
 ```
 
-2026-11-16 749 → 2026-12-15 754（+5）
+2026-11-17 749 → 2026-12-16 755（+6）
 
 
 ---

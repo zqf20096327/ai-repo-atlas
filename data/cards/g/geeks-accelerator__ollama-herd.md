@@ -1,6 +1,6 @@
 # geeks-accelerator/ollama-herd
 
-⭐ 40 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/geeks-accelerator/ollama-herd) · [官网](https://ollamaherd.com) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/geeks-accelerator/ollama-herd) · [官网](https://ollamaherd.com) · 组织维护
 
 **把自有 Mac/Linux/Windows 机器组成一个 AI 推理端点的路由器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geeks-accelerator/ollama-herd 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-16"]
     y-axis "stars" 35 --> 41
     line [36, 37, 38, 39, 40, 40]
 ```
 
-2026-11-16 36 → 2026-12-15 40（+4）
+2026-11-17 36 → 2026-12-16 40（+4）
 
 
 ---

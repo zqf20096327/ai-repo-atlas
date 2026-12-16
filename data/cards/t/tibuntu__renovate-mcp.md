@@ -1,6 +1,6 @@
 # tibuntu/renovate-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/tibuntu/renovate-mcp) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tibuntu/renovate-mcp) · 个人维护
 
 **交互式设计 Renovate 配置的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tibuntu/renovate-mcp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 14（+1）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

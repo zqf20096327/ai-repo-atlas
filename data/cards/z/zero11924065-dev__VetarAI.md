@@ -1,6 +1,6 @@
 # zero11924065-dev/VetarAI
 
-⭐ 104 · Swift · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/zero11924065-dev/VetarAI) · 个人维护 · 中文 README
+⭐ 96 · Swift · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/zero11924065-dev/VetarAI) · 个人维护 · 中文 README
 
 **macOS 本地桌面应用：多 Agent 协作、知识仓库与工作流编排**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zero11924065-dev/VetarAI 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-15"]
-    y-axis "stars" 84 --> 105
-    line [85, 104, 104]
+    title "zero11924065-dev/VetarAI 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-16"]
+    y-axis "stars" 95 --> 105
+    line [104, 96]
 ```
 
-2026-11-07 85 → 2026-12-15 104（+19）
+2026-11-08 104 → 2026-12-16 96（-8）
 
 
 ---

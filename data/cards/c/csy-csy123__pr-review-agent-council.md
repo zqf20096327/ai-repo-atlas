@@ -1,6 +1,6 @@
 # csy-csy123/pr-review-agent-council
 
-⭐ 90 · Python · 推送 2026-05-24 · [GitHub](https://github.com/csy-csy123/pr-review-agent-council) · [官网](https://github.com/csy-csy123/pr-review-agent-council#readme) · 个人维护 · 中文 README
+⭐ 88 · Python · 推送 2026-05-24 · [GitHub](https://github.com/csy-csy123/pr-review-agent-council) · [官网](https://github.com/csy-csy123/pr-review-agent-council#readme) · 个人维护 · 中文 README
 
 **多 Agent 辩论式 PR 代码审查工具，含 AI Judge 质量评估**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "csy-csy123/pr-review-agent-council 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 87 --> 91
+    line [89, 90, 88]
 ```
 
-2026-11-16 89 → 2026-12-15 90（+1）
+2026-11-17 89 → 2026-12-16 88（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OmarAmir2001/clinic-assistant
 
-⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/OmarAmir2001/clinic-assistant) · 个人维护
+⭐ 3 · Python · 推送 2026-12-14 · [GitHub](https://github.com/OmarAmir2001/clinic-assistant) · 个人维护
 
 **AI 工程课程的诊所预约助手教学项目（阿拉伯语/英语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OmarAmir2001/clinic-assistant 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 3（+0）
 
 
 ---

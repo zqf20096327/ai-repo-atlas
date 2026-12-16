@@ -1,6 +1,6 @@
 # gulagala001/oh-my-dsh
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gulagala001/oh-my-dsh) · [官网](https://gulagala001.github.io/oh-my-dsh/) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gulagala001/oh-my-dsh) · [官网](https://gulagala001.github.io/oh-my-dsh/) · 个人维护 · 中文 README
 
 **DSH 的增强插件：上下文压缩、记忆与多智能体工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gulagala001/oh-my-dsh 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-12-16"]
     y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    line [51, 52, 53, 52]
 ```
 
-2026-11-16 51 → 2026-12-15 53（+2）
+2026-11-17 51 → 2026-12-16 52（+1）
 
 
 ---

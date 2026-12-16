@@ -1,6 +1,6 @@
 # RedLnx-dev/redlnx
 
-⭐ 64 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/RedLnx-dev/redlnx) · [官网](https://redlnx.dev) · 个人维护
+⭐ 68 · Rust · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/RedLnx-dev/redlnx) · [官网](https://redlnx.dev) · 个人维护
 
 **本地优先的照片工作站：管理、RAW 显影与 AI 辅助修图**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RedLnx-dev/redlnx 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 9 --> 69
-    line [14, 51, 55, 59, 60, 64]
+    title "RedLnx-dev/redlnx 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 9 --> 73
+    line [14, 51, 55, 59, 60, 64, 68]
 ```
 
-2026-12-09 14 → 2026-12-15 64（+50）
+2026-12-09 14 → 2026-12-16 68（+54）
 
 
 ---

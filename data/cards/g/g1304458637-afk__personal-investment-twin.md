@@ -1,6 +1,6 @@
 # g1304458637-afk/personal-investment-twin
 
-⭐ 39 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/g1304458637-afk/personal-investment-twin) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/g1304458637-afk/personal-investment-twin) · 个人维护 · 中文 README
 
 **个人投资者的本地 AI 投资决策复盘教练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "g1304458637-afk/personal-investment-twin 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 39]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 36 --> 41
+    line [40, 39, 37]
 ```
 
-2026-11-16 40 → 2026-12-15 39（-1）
+2026-11-17 40 → 2026-12-16 37（-3）
 
 
 ---

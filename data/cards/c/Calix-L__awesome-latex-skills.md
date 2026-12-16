@@ -1,6 +1,6 @@
 # Calix-L/awesome-latex-skills
 
-⭐ 194 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Calix-L/awesome-latex-skills) · 个人维护 · 中文 README
+⭐ 184 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/Calix-L/awesome-latex-skills) · 个人维护 · 中文 README
 
 **面向 Claude Code/Codex 的五个 LaTeX 论文工作流 agent 技能工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Calix-L/awesome-latex-skills 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 187 --> 195
-    line [188, 189, 190, 191, 193, 194, 194]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 183 --> 195
+    line [188, 189, 190, 191, 193, 194, 184]
 ```
 
-2026-11-16 188 → 2026-12-15 194（+6）
+2026-11-17 188 → 2026-12-16 184（-4）
 
 
 ---

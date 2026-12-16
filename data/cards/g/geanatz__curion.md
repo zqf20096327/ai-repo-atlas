@@ -1,6 +1,6 @@
 # geanatz/curion
 
-⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/geanatz/curion) · [官网](https://www.npmjs.com/package/@geanatz/curion) · 个人维护
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/geanatz/curion) · [官网](https://www.npmjs.com/package/@geanatz/curion) · 个人维护
 
 **为 AI 编码 agent 提供项目级本地记忆的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Curion 以 MCP stdio 服务器形式运行，向兼容的 AI 编码 agent 提供
 ```mermaid
 xychart-beta
     title "geanatz/curion 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-16 32 → 2026-12-15 32（+0）
+2026-11-17 32 → 2026-12-16 33（+1）
 
 
 ---

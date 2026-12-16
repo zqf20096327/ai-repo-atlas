@@ -1,6 +1,6 @@
 # Absurdity233/PhysPCB-Agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Absurdity233/PhysPCB-Agent) · [官网](https://absurdity233.github.io/PhysPCB-Agent/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Absurdity233/PhysPCB-Agent) · [官网](https://absurdity233.github.io/PhysPCB-Agent/) · 个人维护 · 中文 README
 
 **面向嘉立创EDA工程的物理场感知PCB自动精修Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Absurdity233/PhysPCB-Agent 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-12-13 3 → 2026-12-15 6（+3）
+2026-12-13 3 → 2026-12-16 6（+3）
 
 
 ---

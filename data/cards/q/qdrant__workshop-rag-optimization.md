@@ -44,12 +44,12 @@ Qdrant 官方维护的 RAG 优化工作坊材料仓库，以一系列 Jupyter �
 ```mermaid
 xychart-beta
     title "qdrant/workshop-rag-optimization 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

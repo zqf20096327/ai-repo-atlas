@@ -1,6 +1,6 @@
 # tony1223/better-agent-terminal
 
-⭐ 523 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/tony1223/better-agent-terminal) · 个人维护 · 中文 README
+⭐ 523 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tony1223/better-agent-terminal) · 个人维护 · 中文 README
 
 **给开发者的多工作区终端聚合器，内置 Claude Code/Codex agent 面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tony1223/better-agent-terminal 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 522 --> 524
     line [523, 523]
 ```
 
-2026-11-16 523 → 2026-12-15 523（+0）
+2026-11-17 523 → 2026-12-16 523（+0）
 
 
 ---

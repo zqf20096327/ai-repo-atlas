@@ -1,6 +1,6 @@
 # blackhaiyu-sudo/spec2case
 
-⭐ 69 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/blackhaiyu-sudo/spec2case) · [官网](https://github.com/blackhaiyu-sudo/spec2case) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/blackhaiyu-sudo/spec2case) · [官网](https://github.com/blackhaiyu-sudo/spec2case) · 个人维护 · 中文 README
 
 **把 PRD/原型图转为结构化测试用例的 AI 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blackhaiyu-sudo/spec2case 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 62 --> 70
+    line [68, 69, 63]
 ```
 
-2026-11-16 68 → 2026-12-15 69（+1）
+2026-11-17 68 → 2026-12-16 63（-5）
 
 
 ---

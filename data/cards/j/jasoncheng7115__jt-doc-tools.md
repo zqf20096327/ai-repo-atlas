@@ -1,6 +1,6 @@
 # jasoncheng7115/jt-doc-tools
 
-⭐ 253 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
+⭐ 253 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
 
 **自架开源的 PDF/Office 文件处理平台，55 个工具整合**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "jasoncheng7115/jt-doc-tools 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-03", "2026-12-16"]
     y-axis "stars" 249 --> 254
     line [250, 251, 253, 253]
 ```
 
-2026-11-16 250 → 2026-12-15 253（+3）
+2026-11-17 250 → 2026-12-16 253（+3）
 
 
 ---

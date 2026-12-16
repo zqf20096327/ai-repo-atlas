@@ -1,6 +1,6 @@
 # mandarwagh9/openeyes
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/mandarwagh9/openeyes) · [官网](https://www.openeyes.cc/) · 个人维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mandarwagh9/openeyes) · [官网](https://www.openeyes.cc/) · 个人维护
 
 **边缘设备机器人视觉框架：实时检测/跟踪/深度/跟随**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mandarwagh9/openeyes 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-11-16 101 → 2026-12-15 101（+0）
+2026-11-17 101 → 2026-12-16 101（+0）
 
 
 ---

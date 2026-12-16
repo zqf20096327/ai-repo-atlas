@@ -1,6 +1,6 @@
 # MarceloBear8052/huggingface-pro-inference-endpoints-vcc
 
-⭐ 122 · 推送 2026-11-11 · [GitHub](https://github.com/MarceloBear8052/huggingface-pro-inference-endpoints-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 118 · 推送 2026-11-11 · [GitHub](https://github.com/MarceloBear8052/huggingface-pro-inference-endpoints-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **CoreGold 虚拟卡开通 Hugging Face Pro 与推理端点的付费指南**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "MarceloBear8052/huggingface-pro-inference-endpoints-vcc 星数(近 18 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 23 --> 135
-    line [32, 36, 40, 50, 65, 86, 104, 106, 107, 108, 111, 115, 121, 126, 123, 124, 122, 122]
+    line [32, 36, 40, 50, 65, 86, 104, 106, 107, 108, 111, 115, 121, 126, 123, 124, 122, 118]
 ```
 
-2026-11-16 32 → 2026-12-15 122（+90）
+2026-11-17 32 → 2026-12-16 118（+86）
 
 
 ---

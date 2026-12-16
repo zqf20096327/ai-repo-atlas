@@ -1,6 +1,6 @@
 # AmanPriyanshu/Awesome-AI-For-Security
 
-⭐ 158 · CC0-1.0 · 推送 2026-10-05 · [GitHub](https://github.com/AmanPriyanshu/Awesome-AI-For-Security) · [官网](https://amanpriyanshu.github.io/Awesome-AI-For-Security/) · 个人维护
+⭐ 158 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/AmanPriyanshu/Awesome-AI-For-Security) · [官网](https://amanpriyanshu.github.io/Awesome-AI-For-Security/) · 个人维护
 
 **AI 应用于网络安全的工具/论文/数据集策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AmanPriyanshu/Awesome-AI-For-Security 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 155 --> 159
     line [156, 158, 158]
 ```
 
-2026-11-16 156 → 2026-12-15 158（+2）
+2026-11-17 156 → 2026-12-16 158（+2）
 
 
 ---

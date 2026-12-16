@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide
 
-⭐ 69 · 推送 2026-12-08 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 75 · 推送 2026-12-08 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向跨境电商卖家的虚拟卡使用指南（CoreGold 推广文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 20 --> 73
-    line [24, 40, 61, 69, 69]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 19 --> 80
+    line [24, 40, 61, 69, 75]
 ```
 
-2026-12-10 24 → 2026-12-15 69（+45）
+2026-12-10 24 → 2026-12-16 75（+51）
 
 
 ---

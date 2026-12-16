@@ -1,6 +1,6 @@
 # EasyCode-Obsidian/Stone
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-08-29 · [GitHub](https://github.com/EasyCode-Obsidian/Stone) · [官网](https://github.com/EasyCode-Obsidian/Stone/releases/latest) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地优先的桌面 AI 网关：把编码客户端接入多供应商账号池**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

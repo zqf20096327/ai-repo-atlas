@@ -45,12 +45,12 @@ Apache Cloudberry 的平台扩展框架（源自 greenplum/pxf 定制），使�
 ```mermaid
 xychart-beta
     title "apache/cloudberry-pxf 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

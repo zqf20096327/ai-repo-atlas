@@ -1,6 +1,6 @@
 # antoriv123/fintrk
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/antoriv123/fintrk) · [官网](https://fintrk.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/antoriv123/fintrk) · 个人维护
 
 **可自托管的个人记账应用，AI 自动归类交易**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antoriv123/fintrk 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

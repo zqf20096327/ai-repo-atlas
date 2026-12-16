@@ -1,6 +1,6 @@
 # chenglin1112/AgentTrust
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/chenglin1112/AgentTrust) · [官网](https://arxiv.org/abs/2605.04785) · 个人维护
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/chenglin1112/AgentTrust) · [官网](https://arxiv.org/abs/2605.04785) · 个人维护
 
 **工具型 AI agent 的执行前安全门禁与能力控制框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenglin1112/AgentTrust 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-16 30 → 2026-12-15 30（+0）
+2026-11-17 30 → 2026-12-16 31（+1）
 
 
 ---

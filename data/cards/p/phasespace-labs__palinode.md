@@ -1,6 +1,6 @@
 # phasespace-labs/palinode
 
-⭐ 46 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/phasespace-labs/palinode) · [官网](https://phasespace.co) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/phasespace-labs/palinode) · [官网](https://phasespace.co) · 个人维护
 
 **给 coding agent 提供可审计、可更正的项目记忆服务**
 
@@ -46,12 +46,12 @@ Palinode 是一个本地运行的 AI agent 记忆服务：以 Markdown 文件为
 ```mermaid
 xychart-beta
     title "phasespace-labs/palinode 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-16 46 → 2026-12-15 46（+0）
+2026-11-17 46 → 2026-12-16 46（+0）
 
 
 ---

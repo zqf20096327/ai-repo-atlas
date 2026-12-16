@@ -1,6 +1,6 @@
 # backblaze-labs/awesome-image-generation
 
-⭐ 11 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/backblaze-labs/awesome-image-generation) · [官网](https://blze.ai/storage) · 组织维护
+⭐ 12 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/backblaze-labs/awesome-image-generation) · [官网](https://blze.ai/storage) · 组织维护
 
 **面向开发者的 AI 图像生成 API、模型与工具清单**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "backblaze-labs/awesome-image-generation 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "backblaze-labs/awesome-image-generation 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-16 10 → 2026-12-15 11（+1）
+2026-11-17 10 → 2026-12-16 12（+2）
 
 
 ---

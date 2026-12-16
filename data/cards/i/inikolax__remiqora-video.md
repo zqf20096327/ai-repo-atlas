@@ -1,6 +1,6 @@
 # inikolax/remiqora-video
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护
+⭐ 23 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护
 
 **本地 GPU 视频工作室：一句话创意由本地 LLM 写分镜再逐场景生成影片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inikolax/remiqora-video 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 17, 18, 20, 21, 22, 22]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 14 --> 24
+    line [15, 16, 17, 18, 20, 21, 22, 23]
 ```
 
-2026-11-16 15 → 2026-12-15 22（+7）
+2026-11-17 15 → 2026-12-16 23（+8）
 
 
 ---

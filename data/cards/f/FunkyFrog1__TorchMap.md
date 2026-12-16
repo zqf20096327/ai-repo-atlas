@@ -1,6 +1,6 @@
 # FunkyFrog1/TorchMap
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FunkyFrog1/TorchMap) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FunkyFrog1/TorchMap) · 个人维护 · 中文 README
 
 **本地模型谱系与训练曲线看板，供开发者追踪模型版本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FunkyFrog1/TorchMap 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 5 --> 10
-    line [6, 8, 9, 9]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 9, 10]
 ```
 
-2026-12-03 6 → 2026-12-15 9（+3）
+2026-12-03 6 → 2026-12-16 10（+4）
 
 
 ---

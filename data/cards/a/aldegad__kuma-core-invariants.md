@@ -1,6 +1,6 @@
 # aldegad/kuma-core-invariants
 
-⭐ 44 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aldegad/kuma-core-invariants) · [官网](https://github.com/aldegad/alex-core-invariants) · 个人维护
+⭐ 43 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aldegad/kuma-core-invariants) · [官网](https://github.com/aldegad/alex-core-invariants) · 个人维护
 
 **AI 辅助工程八条不变量：单一权威策略库，供其他仓库引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aldegad/kuma-core-invariants 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
     y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    line [43, 44, 43]
 ```
 
-2026-11-16 43 → 2026-12-15 44（+1）
+2026-11-17 43 → 2026-12-16 43（+0）
 
 
 ---

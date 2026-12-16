@@ -1,6 +1,6 @@
 # Sunne927/Codex-CLI-Bridge-for-Lark-Feishu
 
-⭐ 31 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/Sunne927/Codex-CLI-Bridge-for-Lark-Feishu) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/Sunne927/Codex-CLI-Bridge-for-Lark-Feishu) · 个人维护 · 中文 README
 
 **在飞书（Lark）中远程操控 Codex CLI 任务的桥接器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sunne927/Codex-CLI-Bridge-for-Lark-Feishu 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-15"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-06", "2026-12-16"]
+    y-axis "stars" 18 --> 32
+    line [31, 19]
 ```
 
-2026-11-02 31 → 2026-12-15 31（+0）
+2026-11-06 31 → 2026-12-16 19（-12）
 
 
 ---

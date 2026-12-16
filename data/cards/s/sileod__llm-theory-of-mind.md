@@ -45,12 +45,12 @@ MindGames 论文（EMNLP Findings 2023）的配套代码与数据集：基于动
 ```mermaid
 xychart-beta
     title "sileod/llm-theory-of-mind 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 22（+0）
 
 
 ---

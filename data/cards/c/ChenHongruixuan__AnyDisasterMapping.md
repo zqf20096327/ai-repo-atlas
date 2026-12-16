@@ -1,6 +1,6 @@
 # ChenHongruixuan/AnyDisasterMapping
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/ChenHongruixuan/AnyDisasterMapping) · [官网](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6725082) · 组织维护
+⭐ 76 · Python · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/ChenHongruixuan/AnyDisasterMapping) · [官网](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6725082) · 组织维护
 
 **遥感灾害制图统一基准与深度学习训练评测框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChenHongruixuan/AnyDisasterMapping 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-11-16 75 → 2026-12-15 75（+0）
+2026-11-17 75 → 2026-12-16 76（+1）
 
 
 ---

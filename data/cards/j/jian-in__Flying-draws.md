@@ -1,6 +1,6 @@
 # jian-in/Flying-draws
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jian-in/Flying-draws) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jian-in/Flying-draws) · 个人维护 · 中文 README
 
 **给开发者用画布圈选批注驱动 Agent 改代码的本地桌面工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jian-in/Flying-draws 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

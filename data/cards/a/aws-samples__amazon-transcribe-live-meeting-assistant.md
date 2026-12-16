@@ -1,6 +1,6 @@
 # aws-samples/amazon-transcribe-live-meeting-assistant
 
-⭐ 177 · Python · MIT-0 · 推送 2026-12-11 · [GitHub](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant) · [官网](https://aws-samples.github.io/amazon-transcribe-live-meeting-assistant/) · 组织维护
+⭐ 177 · Python · MIT-0 · 推送 2026-12-14 · [GitHub](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant) · [官网](https://aws-samples.github.io/amazon-transcribe-live-meeting-assistant/) · 组织维护
 
 **加入在线会议的 AI 助手：实时转写、翻译、问答与摘要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aws-samples/amazon-transcribe-live-meeting-assistant 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-16"]
     y-axis "stars" 171 --> 178
     line [172, 173, 174, 175, 177, 177]
 ```
 
-2026-11-16 172 → 2026-12-15 177（+5）
+2026-11-17 172 → 2026-12-16 177（+5）
 
 
 ---

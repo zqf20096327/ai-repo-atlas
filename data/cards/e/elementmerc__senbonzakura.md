@@ -1,6 +1,6 @@
 # elementmerc/senbonzakura
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/elementmerc/senbonzakura) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/elementmerc/senbonzakura) · 个人维护
 
 **开源权重模型去审查（abliteration）编辑与代价测量工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elementmerc/senbonzakura 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-27", "2026-11-06", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 11, 15, 15]
+    x-axis ["2026-10-18", "2026-10-27", "2026-11-06", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 11, 15, 16]
 ```
 
-2026-10-18 11 → 2026-12-15 15（+4）
+2026-10-18 11 → 2026-12-16 16（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # notch776/law_rag_system
 
-⭐ 62 · Python · 推送 2026-06-28 · [GitHub](https://github.com/notch776/law_rag_system) · 个人维护 · 中文 README
+⭐ 63 · Python · 推送 2026-06-28 · [GitHub](https://github.com/notch776/law_rag_system) · 个人维护 · 中文 README
 
 **面向公司法的 RAG 问答系统：多路召回+重排的法律问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "notch776/law_rag_system 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 61 --> 64
+    line [62, 63]
 ```
 
-2026-11-16 62 → 2026-12-15 62（+0）
+2026-11-17 62 → 2026-12-16 63（+1）
 
 
 ---

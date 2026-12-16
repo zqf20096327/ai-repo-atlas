@@ -1,6 +1,6 @@
 # f4roukb/open-data-sci
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
 
 **自主完成数据科学与机器学习全流程的 AI agent，本地/云均可运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "f4roukb/open-data-sci 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-16 37 → 2026-12-15 37（+0）
+2026-11-17 37 → 2026-12-16 37（+0）
 
 
 ---

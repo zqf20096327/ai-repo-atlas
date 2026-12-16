@@ -1,6 +1,6 @@
 # execunix228/AI-Prompt-Jalbreak-
 
-⭐ 30 · 推送 2026-11-01 · [GitHub](https://github.com/execunix228/AI-Prompt-Jalbreak-) · 个人维护
+⭐ 31 · 推送 2026-11-01 · [GitHub](https://github.com/execunix228/AI-Prompt-Jalbreak-) · 个人维护
 
 **面向使用者的 AI jailbreak 提示词合集（1811 条压缩包）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "execunix228/AI-Prompt-Jalbreak- 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30]
+    title "execunix228/AI-Prompt-Jalbreak- 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 30, 31]
 ```
 
-2026-11-16 27 → 2026-12-15 30（+3）
+2026-11-17 27 → 2026-12-16 31（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # newfound-labs/ResearchScope
 
-⭐ 114 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/newfound-labs/ResearchScope) · [官网](https://newfound-labs.github.io/ResearchScope/) · 个人维护
+⭐ 114 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/newfound-labs/ResearchScope) · [官网](https://newfound-labs.github.io/ResearchScope/) · 个人维护
 
 **面向 CS 研究者的论文情报平台：评分、排序与缺口发现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "newfound-labs/ResearchScope 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-12-13 114 → 2026-12-15 114（+0）
+2026-12-13 114 → 2026-12-16 114（+0）
 
 
 ---

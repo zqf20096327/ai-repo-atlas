@@ -1,6 +1,6 @@
 # bigduu/Bamboo-agent
 
-⭐ 28 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **本地优先的 Rust agent 运行时：终端/浏览器/SDK 里跑 AI 代理**
 
@@ -46,12 +46,12 @@ Bamboo 是 Zenith 体系中的本地 agent harness/runtime：给定工作区与�
 ```mermaid
 xychart-beta
     title "bigduu/Bamboo-agent 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-16"]
     y-axis "stars" 23 --> 29
     line [24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-16 24 → 2026-12-15 28（+4）
+2026-11-17 24 → 2026-12-16 28（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/MegaDetector-Overhead
 
-⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/MegaDetector-Overhead) · [官网](https://microsoft.github.io/Biodiversity/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/MegaDetector-Overhead) · [官网](https://microsoft.github.io/Biodiversity/) · 组织维护
 
 **微软开源的航拍野生动物点检测模型（OWL 系列）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/MegaDetector-Overhead 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    title "microsoft/MegaDetector-Overhead 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 22]
 ```
 
-2026-11-16 21 → 2026-12-15 23（+2）
+2026-11-17 21 → 2026-12-16 22（+1）
 
 
 ---

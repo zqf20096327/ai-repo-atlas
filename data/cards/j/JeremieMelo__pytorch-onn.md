@@ -1,6 +1,6 @@
 # JeremieMelo/pytorch-onn
 
-⭐ 336 · Python · MIT · 推送 2026-01-13 · [GitHub](https://github.com/JeremieMelo/pytorch-onn) · 个人维护
+⭐ 337 · Python · MIT · 推送 2026-01-13 · [GitHub](https://github.com/JeremieMelo/pytorch-onn) · 个人维护
 
 **光子神经网络仿真与协同设计的 PyTorch 库，面向光子 AI 研究者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JeremieMelo/pytorch-onn 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 332 --> 337
-    line [333, 334, 335, 336, 336]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 332 --> 338
+    line [333, 334, 335, 336, 337]
 ```
 
-2026-11-16 333 → 2026-12-15 336（+3）
+2026-11-17 333 → 2026-12-16 337（+4）
 
 
 ---

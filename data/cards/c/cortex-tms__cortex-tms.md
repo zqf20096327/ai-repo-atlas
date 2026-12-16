@@ -1,6 +1,6 @@
 # cortex-tms/cortex-tms
 
-⭐ 180 · MDX · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cortex-tms/cortex-tms) · [官网](https://cortex-tms.org/) · 个人维护
+⭐ 180 · MDX · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cortex-tms/cortex-tms) · [官网](https://cortex-tms.org/) · 个人维护
 
 **为 AI 编码代理生成并校验项目治理文档的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cortex-tms/cortex-tms 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 179 --> 181
     line [180, 180]
 ```
 
-2026-11-16 180 → 2026-12-15 180（+0）
+2026-11-17 180 → 2026-12-16 180（+0）
 
 
 ---

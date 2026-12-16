@@ -1,6 +1,6 @@
 # wne-uw-mjwozniak/wne-uw-ml1-qf-labs-materials
 
-⭐ 15 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/wne-uw-mjwozniak/wne-uw-ml1-qf-labs-materials) · 组织维护
+⭐ 15 · Jupyter Notebook · 推送 2026-12-14 · [GitHub](https://github.com/wne-uw-mjwozniak/wne-uw-ml1-qf-labs-materials) · 组织维护
 
 **华沙大学金融机器学习课程的实验 Notebook 教学材料**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wne-uw-mjwozniak/wne-uw-ml1-qf-labs-materials 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-12-16"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

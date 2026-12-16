@@ -1,6 +1,6 @@
 # iamahsanmehmood/saie
 
-⭐ 15 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iamahsanmehmood/saie) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/iamahsanmehmood/saie) · 个人维护
 
 **让 AI agent 通过 MCP 驱动 SketchUp 2025 建模的桥接工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iamahsanmehmood/saie 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

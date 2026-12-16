@@ -1,6 +1,6 @@
 # ilkruglov/developing-ai-agents-skill
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ilkruglov/developing-ai-agents-skill) · 个人维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ilkruglov/developing-ai-agents-skill) · 个人维护
 
 **面向 Claude Code/Codex 的 AI Agent 设计调试评测 skill 插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ilkruglov/developing-ai-agents-skill 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 51 --> 59
-    line [52, 53, 54, 55, 58]
+    title "ilkruglov/developing-ai-agents-skill 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 51 --> 63
+    line [52, 53, 54, 55, 58, 62]
 ```
 
-2026-11-16 52 → 2026-12-15 58（+6）
+2026-11-17 52 → 2026-12-16 62（+10）
 
 
 ---

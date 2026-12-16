@@ -1,6 +1,6 @@
 # egeominotti/bunqueue
 
-⭐ 602 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 602 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
 **给后台任务与 AI/GPU 应用提供的作业队列，默认 SQLite 存储**
 
@@ -47,12 +47,12 @@ MIT 许可的作业队列与工作流引擎，覆盖队列、重试、cron、LLM
 ```mermaid
 xychart-beta
     title "egeominotti/bunqueue 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16"]
     y-axis "stars" 592 --> 604
     line [593, 594, 595, 597, 599, 602, 603, 602, 602]
 ```
 
-2026-11-16 593 → 2026-12-15 602（+9）
+2026-11-17 593 → 2026-12-16 602（+9）
 
 
 ---

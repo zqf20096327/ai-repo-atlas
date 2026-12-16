@@ -1,6 +1,6 @@
 # neurodata/treeple
 
-⭐ 87 · Jupyter Notebook · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/neurodata/treeple) · [官网](https://treeple.ai) · 组织维护
+⭐ 87 · Jupyter Notebook · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/neurodata/treeple) · [官网](https://treeple.ai) · 组织维护
 
 **scikit-learn 兼容的扩展决策树/森林 Python 库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "neurodata/treeple 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-16 87 → 2026-12-15 87（+0）
+2026-11-17 87 → 2026-12-16 87（+0）
 
 
 ---

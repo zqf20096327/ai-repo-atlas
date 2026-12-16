@@ -1,6 +1,6 @@
 # weir36/novel-config-copilot
 
-⭐ 19 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/weir36/novel-config-copilot) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/weir36/novel-config-copilot) · 个人维护 · 中文 README
 
 **面向网文编辑的资源配置决策系统：GraphRAG+Agent+规则引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weir36/novel-config-copilot 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 17 --> 28
-    line [27, 19, 18, 19, 19]
+    line [27, 19, 18, 19, 18]
 ```
 
-2026-11-16 27 → 2026-12-15 19（-8）
+2026-11-17 27 → 2026-12-16 18（-9）
 
 
 ---

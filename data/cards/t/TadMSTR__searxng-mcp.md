@@ -1,6 +1,6 @@
 # TadMSTR/searxng-mcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/TadMSTR/searxng-mcp) · [官网](https://www.npmjs.com/package/@tadmstr/searxng-mcp) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TadMSTR/searxng-mcp) · [官网](https://www.npmjs.com/package/@tadmstr/searxng-mcp) · 个人维护
 
 **给 AI agent 提供隐私网页搜索的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TadMSTR/searxng-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-16"]
     y-axis "stars" 28 --> 34
     line [29, 30, 32, 33, 33]
 ```
 
-2026-11-16 29 → 2026-12-15 33（+4）
+2026-11-17 29 → 2026-12-16 33（+4）
 
 
 ---

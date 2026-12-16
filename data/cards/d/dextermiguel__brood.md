@@ -1,6 +1,6 @@
 # dextermiguel/brood
 
-⭐ 16 · Elixir · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
+⭐ 18 · Elixir · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
 
 **Elixir/OTP 守护进程上运行的多 agent 编码集群调度框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dextermiguel/brood 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 17
-    line [5, 13, 15, 16]
+    title "dextermiguel/brood 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 19
+    line [5, 13, 15, 16, 18]
 ```
 
-2026-12-09 5 → 2026-12-15 16（+11）
+2026-12-09 5 → 2026-12-16 18（+13）
 
 
 ---

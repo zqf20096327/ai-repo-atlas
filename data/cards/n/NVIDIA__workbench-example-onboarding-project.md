@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA/workbench-example-onboarding-project 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 34（+0）
 
 
 ---

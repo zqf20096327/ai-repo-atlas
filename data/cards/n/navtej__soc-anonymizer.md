@@ -1,6 +1,6 @@
 # navtej/soc-anonymizer
 
-⭐ 3 · Python · 推送 2026-10-30 · [GitHub](https://github.com/navtej/soc-anonymizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SOC 安全导出数据的本地离线匿名化脚本工具**
 

@@ -1,6 +1,6 @@
 # poddubnyoleg/lightdash_mcp
 
-⭐ 24 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/poddubnyoleg/lightdash_mcp) · [官网](https://pypi.org/project/lightdash-mcp/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/poddubnyoleg/lightdash_mcp) · [官网](https://pypi.org/project/lightdash-mcp/) · 个人维护
 
 **连接 AI 助手与 Lightdash 分析平台的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "poddubnyoleg/lightdash_mcp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 25（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # google/adk-go
 
-⭐ 9,089 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google/adk-go) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 9,093 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/adk-go) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
-**Go 开发者构建与部署 AI Agent 的代码优先工具包**
+**Go 语言的 AI Agent 开发框架工具包**
 
-Google 开源的 Agent Development Kit（ADK）Go 版本，以代码优先方式定义 Agent 逻辑、工具与编排，支持模块化多 Agent 系统的组合设计，并覆盖构建、评估、部署流程。定位为灵活、模块化的框架，将软件工程原则应用于 Agent 开发；针对云原生场景（如 Google Cloud Run）支持容器化部署。要求 Go 1.26.11 或更高版本，通过 go get 引入项目，另提供面向 AI 编码代理的 llms.txt 文档索引。
+Agent Development Kit 的 Go 版本，代码优先的模块化框架，将软件工程原则应用于 Agent 构建：用 Go 定义 Agent 逻辑、工具与编排，支持多 Agent 组合、预置/自定义工具集成，可容器化部署到 Cloud Run 等云原生环境。针对 Gemini 优化但与模型无关。面向构建云原生 Agent 应用的 Go 开发者，需 Go 1.26.12+，通过 go get 引入。另有 Python/Java/Kotlin/TypeScript 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Google 开源的 Agent Development Kit（ADK）Go 版本，以代码优先方式
 
 ## 能力要点
 
-- 代码优先：在 Go 中直接定义 Agent 逻辑、工具与编排
-- 模块化多 Agent 系统设计
-- 预置工具、自定义函数与现有工具集成
-- 支持容器化部署，含 Google Cloud Run 支持
+- 代码优先：直接在 Go 中定义 Agent 逻辑、工具与编排
+- 模块化多 Agent 系统组合
+- 模型无关、部署无关，兼容其他框架
+- 提供 llms.txt 机器可读文档供编码 Agent 使用
 
 ## 适用场景
 
 - 用 Go 构建云原生 Agent 应用
-- 组合多个专职 Agent 形成多 Agent 系统
-- 将 Agent 容器化并部署到云端
+- 组合多个专用 Agent 构建复杂工作流
+- 让编码 Agent 参考 ADK 文档生成 Agent 代码
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ Google 开源的 Agent Development Kit（ADK）Go 版本，以代码优先方式
 
 > L11:  An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibi
 > L24: Agent Development Kit (ADK) is a flexible and modular framework that applies software development principles to AI 
-> L38: ADK Go requires Go 1.26.11 or later (see go.mod).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google/adk-go 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 8959 --> 9100
-    line [8970, 8976, 8984, 8986, 8990, 8992, 8990, 8999, 9012, 9018, 9020, 9023, 9027, 9031, 9034, 9038, 9044, 9048, 9050, 9059, 9070, 9078, 9079, 9085, 9089]
+    title "google/adk-go 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 8958 --> 9105
+    line [8970, 8976, 8984, 8986, 8990, 8992, 8990, 8999, 9012, 9018, 9020, 9023, 9027, 9031, 9034, 9038, 9044, 9048, 9050, 9059, 9070, 9078, 9079, 9085, 9089, 9093]
 ```
 
-2026-11-16 8,970 → 2026-12-15 9,089（+119）
+2026-11-17 8,970 → 2026-12-16 9,093（+123）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b90b8803d5be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0608468695a5` · [字段定义](../../DATASET.md)*

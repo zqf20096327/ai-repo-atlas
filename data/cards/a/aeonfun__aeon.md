@@ -1,6 +1,6 @@
 # aeonfun/aeon
 
-⭐ 807 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aeonfun/aeon) · [官网](https://www.aeon.fun) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让个人在 GitHub Actions 上 24/7 无人值守运行 agent 技能群的框架**
 
@@ -11,7 +11,7 @@ Aeon 是一个把 agent 技能（SKILL.md 文件）调度到 GitHub Actions 上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

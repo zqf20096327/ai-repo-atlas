@@ -1,6 +1,6 @@
 # Ferhat-Yasinoglu/pusula
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ferhat-Yasinoglu/pusula) · [官网](https://pusula.fyajan.com) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Ferhat-Yasinoglu/pusula) · [官网](https://pusula.fyajan.com) · 个人维护
 
 **本地 AI 网关：一个端点路由数百个 AI 提供商并自动降级**
 
@@ -46,13 +46,13 @@ Pusula 是一个本地运行的 AI 网关（TypeScript/Node.js），将 375 个�
 
 ```mermaid
 xychart-beta
-    title "Ferhat-Yasinoglu/pusula 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    title "Ferhat-Yasinoglu/pusula 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 17 --> 22
-    line [18, 21]
+    line [18, 21, 21]
 ```
 
-2026-12-14 18 → 2026-12-15 21（+3）
+2026-12-14 18 → 2026-12-16 21（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # geohi-ai/geohi
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/geohi-ai/geohi) · [官网](https://geohi.ai) · 组织维护 · 中文 README
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/geohi-ai/geohi) · [官网](https://geohi.ai) · 组织维护 · 中文 README
 
 **自托管 GEO 平台：跟踪品牌在 AI 搜索答案中的提及与引用**
 
@@ -47,12 +47,12 @@ GeoHi 是一个可自托管的生成式引擎优化（GEO）平台，面向品�
 ```mermaid
 xychart-beta
     title "geohi-ai/geohi 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-13 5 → 2026-12-15 5（+0）
+2026-12-13 5 → 2026-12-16 6（+1）
 
 
 ---

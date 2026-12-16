@@ -45,12 +45,12 @@ GRANSO 的 PyTorch 移植版 NCVX 初始求解器，用 BFGS-SQP 算法求解带
 ```mermaid
 xychart-beta
     title "sun-umn/PyGRANSO 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-16 44 → 2026-12-15 44（+0）
+2026-11-17 44 → 2026-12-16 44（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iamNCJ/RenderFormer-Studio
 
-⭐ 47 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/iamNCJ/RenderFormer-Studio) · [官网](https://renderformer.github.io/v2/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/iamNCJ/RenderFormer-Studio) · [官网](https://renderformer.github.io/v2/) · 组织维护
 
 **RenderFormer/V2 神经渲染官方实现：数据生成、训练与推理一体化**
 
@@ -45,12 +45,12 @@ RenderFormer（SIGGRAPH 2025）与 RenderFormer-V2（ECCV 2026）的官方代码
 ```mermaid
 xychart-beta
     title "iamNCJ/RenderFormer-Studio 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47, 47]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 47, 48]
 ```
 
-2026-11-16 45 → 2026-12-15 47（+2）
+2026-11-17 45 → 2026-12-16 48（+3）
 
 
 ---

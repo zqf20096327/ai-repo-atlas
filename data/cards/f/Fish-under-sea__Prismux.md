@@ -1,6 +1,6 @@
 # Fish-under-sea/Prismux
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Fish-under-sea/Prismux) · [官网](https://github.com/Fish-under-sea/Prismux#readme) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Fish-under-sea/Prismux) · [官网](https://github.com/Fish-under-sea/Prismux#readme) · 个人维护 · 中文 README
 
 **给多 Agent 用户的纯本地桌面工作台，统一管理多家 Coding Agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Fish-under-sea/Prismux 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 3 --> 11
-    line [4, 7, 8, 9, 10]
+    title "Fish-under-sea/Prismux 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 12
+    line [4, 7, 8, 9, 10, 11]
 ```
 
-2026-11-26 4 → 2026-12-15 10（+6）
+2026-11-26 4 → 2026-12-16 11（+7）
 
 
 ---

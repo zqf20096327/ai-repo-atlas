@@ -1,6 +1,6 @@
 # gabrielmaialva33/winx-code-agent
 
-⭐ 41 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/gabrielmaialva33/winx-code-agent) · [官网](https://crates.io/crates/winx-code-agent) · 个人维护
+⭐ 41 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gabrielmaialva33/winx-code-agent) · [官网](https://crates.io/crates/winx-code-agent) · 个人维护
 
 **让远程 AI agent 通过 MCP 接入本地开发环境的运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabrielmaialva33/winx-code-agent 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-12-16"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-11-16 39 → 2026-12-15 41（+2）
+2026-11-17 39 → 2026-12-16 41（+2）
 
 
 ---

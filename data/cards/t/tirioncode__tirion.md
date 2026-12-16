@@ -1,6 +1,6 @@
 # tirioncode/tirion
 
-⭐ 22 · PowerShell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tirioncode/tirion) · [官网](https://tirioncode.com) · 组织维护
+⭐ 28 · PowerShell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/tirioncode/tirion) · [官网](https://tirioncode.com) · 组织维护
 
 **面向开发者的桌面与终端编码 agent，可接入自有模型或本地模型**
 
@@ -45,13 +45,13 @@ Tirion 提供 Desktop 与 CLI 两种形态的编码 agent：在会话中回答�
 
 ```mermaid
 xychart-beta
-    title "tirioncode/tirion 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 23
-    line [14, 16, 22]
+    title "tirioncode/tirion 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 13 --> 29
+    line [14, 16, 22, 28]
 ```
 
-2026-12-12 14 → 2026-12-15 22（+8）
+2026-12-12 14 → 2026-12-16 28（+14）
 
 
 ---

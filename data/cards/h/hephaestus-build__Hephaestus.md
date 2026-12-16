@@ -1,6 +1,6 @@
 # hephaestus-build/Hephaestus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hephaestus-build/Hephaestus) · [官网](https://hephaestus.build) · 组织维护
 
 **给软件团队提供工程实践反馈的 GitHub/GitLab 自托管应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hephaestus-build/Hephaestus 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-04"]
+    title "hephaestus-build/Hephaestus 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-04", "2026-12-16"]
     y-axis "stars" 22 --> 25
-    line [23, 24]
+    line [23, 24, 24]
 ```
 
-2026-11-19 23 → 2026-12-04 24（+1）
+2026-11-19 23 → 2026-12-16 24（+1）
 
 
 ---

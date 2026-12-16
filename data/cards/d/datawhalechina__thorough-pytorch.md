@@ -1,6 +1,6 @@
 # datawhalechina/thorough-pytorch
 
-⭐ 3,888 · Jupyter Notebook · NOASSERTION · 推送 2026-01-18 · [GitHub](https://github.com/datawhalechina/thorough-pytorch) · [官网](https://datawhalechina.github.io/thorough-pytorch/) · 组织维护 · 中文 README
+⭐ 3,890 · Jupyter Notebook · NOASSERTION · 推送 2026-01-18 · [GitHub](https://github.com/datawhalechina/thorough-pytorch) · [官网](https://datawhalechina.github.io/thorough-pytorch/) · 组织维护 · 中文 README
 
 **Datawhale 出品的 PyTorch 中文入门教程（组队学习课程）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datawhalechina/thorough-pytorch 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 3862 --> 3890
-    line [3864, 3867, 3872, 3874, 3875, 3876, 3874, 3876, 3878, 3882, 3885, 3887, 3888, 3888]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 3862 --> 3892
+    line [3864, 3867, 3872, 3874, 3875, 3876, 3874, 3876, 3878, 3882, 3885, 3887, 3888, 3890]
 ```
 
-2026-11-16 3,864 → 2026-12-15 3,888（+24）
+2026-11-17 3,864 → 2026-12-16 3,890（+26）
 
 
 ---

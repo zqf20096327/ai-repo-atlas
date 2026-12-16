@@ -1,6 +1,6 @@
 # adongwanai/adong-media-desk
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/adongwanai/adong-media-desk) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/adongwanai/adong-media-desk) · 个人维护 · 中文 README
 
 **给自媒体创作者的本地个人 IP 内容生产工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "adongwanai/adong-media-desk 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 8 --> 26
-    line [9, 13, 14, 17, 18, 19, 22, 23, 25]
+    title "adongwanai/adong-media-desk 星数(近 10 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 8 --> 27
+    line [9, 13, 14, 17, 18, 19, 22, 23, 25, 26]
 ```
 
-2026-11-28 9 → 2026-12-15 25（+16）
+2026-11-28 9 → 2026-12-16 26（+17）
 
 
 ---

@@ -45,12 +45,12 @@ Apple AIML Research 出品的 Svelte 图可视化库，用于快速生成机器�
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-mycelium 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-16 80 → 2026-12-15 80（+0）
+2026-11-17 80 → 2026-12-16 80（+0）
 
 
 ---

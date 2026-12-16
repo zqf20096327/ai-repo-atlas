@@ -1,6 +1,6 @@
 # jedarden/zai-proxy
 
-⭐ 11 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedarden/zai-proxy) · [官网](https://jedarden.com) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jedarden/zai-proxy) · [官网](https://jedarden.com) · 个人维护
 
 **为 Z.AI Claude API 提供代理、限流与指标看板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jedarden/zai-proxy 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

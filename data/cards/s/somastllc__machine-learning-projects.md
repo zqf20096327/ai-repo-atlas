@@ -1,6 +1,6 @@
 # somastllc/machine-learning-projects
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/somastllc/machine-learning-projects) · [官网](https://youtu.be/Has3_C-tVP0?si=ohrtJdw_7oJiaUiX) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/somastllc/machine-learning-projects) · [官网](https://youtu.be/Has3_C-tVP0) · 个人维护
 
 **Somast 的九个机器学习实战项目集：回归/分类/聚类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "somastllc/machine-learning-projects 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-05", "2026-12-16"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-16 19 → 2026-12-15 21（+2）
+2026-11-17 19 → 2026-12-16 21（+2）
 
 
 ---

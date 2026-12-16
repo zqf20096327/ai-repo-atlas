@@ -1,6 +1,6 @@
 # V1rtual-Klavte/Desk-Pet
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/V1rtual-Klavte/Desk-Pet) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/V1rtual-Klavte/Desk-Pet) · 个人维护 · 中文 README
 
 **常驻桌面的 AI 陪伴桌宠：聊天、记忆与工具执行**
 
@@ -46,12 +46,12 @@ Rust 原生宿主 + 随包分发 Node 运行时的桌面宠物应用，角色以
 ```mermaid
 xychart-beta
     title "V1rtual-Klavte/Desk-Pet 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-25 10 → 2026-12-15 10（+0）
+2026-11-25 10 → 2026-12-16 11（+1）
 
 
 ---

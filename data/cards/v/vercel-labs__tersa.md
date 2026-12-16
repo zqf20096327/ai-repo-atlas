@@ -1,6 +1,6 @@
 # vercel-labs/tersa
 
-⭐ 1,049 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/vercel-labs/tersa) · [官网](https://tersa-phi.vercel.app) · 组织维护
+⭐ 1,050 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/vercel-labs/tersa) · [官网](https://tersa-phi.vercel.app) · 组织维护
 
 **可视化拖拽画布，用于搭建和运行 AI 工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vercel-labs/tersa 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 1043 --> 1050
-    line [1046, 1044, 1046, 1047, 1048, 1049, 1049]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 1043 --> 1051
+    line [1046, 1044, 1046, 1047, 1048, 1049, 1050]
 ```
 
-2026-11-16 1,046 → 2026-12-15 1,049（+3）
+2026-11-17 1,046 → 2026-12-16 1,050（+4）
 
 
 ---

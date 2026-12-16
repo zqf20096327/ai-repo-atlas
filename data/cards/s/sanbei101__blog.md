@@ -1,6 +1,6 @@
 # sanbei101/blog
 
-⭐ 84 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/sanbei101/blog) · [官网](https://blog.sanbei101.cn) · 个人维护 · 中文 README
+⭐ 80 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/sanbei101/blog) · [官网](https://blog.sanbei101.cn) · 个人维护 · 中文 README
 
 **Go 全栈工程师的 AI 人机协同工程实践博客**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sanbei101/blog 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 83 --> 86
-    line [85, 84, 84]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 79 --> 86
+    line [85, 84, 80]
 ```
 
-2026-11-16 85 → 2026-12-15 84（-1）
+2026-11-17 85 → 2026-12-16 80（-5）
 
 
 ---

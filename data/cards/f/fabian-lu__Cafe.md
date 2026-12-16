@@ -1,6 +1,6 @@
 # fabian-lu/Cafe
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/fabian-lu/Cafe) · [官网](https://cafe-ai.de) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/fabian-lu/Cafe) · [官网](https://cafe-ai.de) · 个人维护
 
 **复合 AI 系统的实验设计评估平台：量化各技术对质量的贡献**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fabian-lu/Cafe 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-11-16 47 → 2026-12-15 48（+1）
+2026-11-17 47 → 2026-12-16 48（+1）
 
 
 ---

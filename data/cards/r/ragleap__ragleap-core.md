@@ -1,6 +1,6 @@
 # ragleap/ragleap-core
 
-⭐ 32 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 组织维护
 
 **自托管的企业级 AI 员工系统：46 个岗位角色、审批制自主执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ragleap/ragleap-core 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-15"]
+    title "ragleap/ragleap-core 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 22 --> 33
-    line [23, 24, 25, 26, 27, 28, 32]
+    line [23, 24, 25, 26, 27, 28, 32, 32]
 ```
 
-2026-11-16 23 → 2026-12-15 32（+9）
+2026-11-17 23 → 2026-12-16 32（+9）
 
 
 ---

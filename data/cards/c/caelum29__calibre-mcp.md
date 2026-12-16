@@ -1,6 +1,6 @@
 # caelum29/calibre-mcp
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/caelum29/calibre-mcp) · [官网](https://www.npmjs.com/package/calibre-mcp) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/caelum29/calibre-mcp) · [官网](https://www.npmjs.com/package/calibre-mcp) · 个人维护
 
 **连接 Claude 等 MCP 客户端与 Calibre 书库的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Node 实现的 MCP 服务器，通过 Calibre Content Server 接入电子书库�
 ```mermaid
 xychart-beta
     title "caelum29/calibre-mcp 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 30 --> 37
-    line [31, 32, 33, 34, 35, 36, 36]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-04", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 30 --> 38
+    line [31, 32, 33, 34, 35, 36, 37]
 ```
 
-2026-11-16 31 → 2026-12-15 36（+5）
+2026-11-17 31 → 2026-12-16 37（+6）
 
 
 ---

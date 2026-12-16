@@ -1,6 +1,6 @@
 # yushui2022/Moltskin-Browser
 
-⭐ 64 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
 **面向社媒运营者的本地反指纹浏览器与多窗口 AI 自动化工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yushui2022/Moltskin-Browser 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 16 --> 68
-    line [20, 21, 22, 23, 24, 37, 50, 62, 64, 64]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 15 --> 82
+    line [20, 21, 22, 23, 24, 37, 50, 62, 64, 77]
 ```
 
-2026-12-04 20 → 2026-12-15 64（+44）
+2026-12-04 20 → 2026-12-16 77（+57）
 
 
 ---

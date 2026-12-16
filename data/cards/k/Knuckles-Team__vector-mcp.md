@@ -1,6 +1,6 @@
 # Knuckles-Team/vector-mcp
 
-⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Knuckles-Team/vector-mcp) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Knuckles-Team/vector-mcp) · 组织维护
 
 **面向 AI agent 的向量数据库 MCP 服务器，支持多后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Knuckles-Team/vector-mcp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hogan-tech/brand-loom
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/hogan-tech/brand-loom) · [官网](https://neoxra.com) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/hogan-tech/brand-loom) · [官网](https://neoxra.com) · 个人维护
 
 **给营销内容创作者：任意模型上运行的营销技能库（钩子/文案/SEO）**
 
@@ -46,12 +46,12 @@ Python 营销技能库：提供 hook、caption、hashtags、repurpose、SEO 大�
 ```mermaid
 xychart-beta
     title "hogan-tech/brand-loom 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 26（+1）
 
 
 ---

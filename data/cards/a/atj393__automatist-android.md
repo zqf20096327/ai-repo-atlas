@@ -1,6 +1,6 @@
 # atj393/automatist-android
 
-⭐ 21 · Kotlin · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/atj393/automatist-android) · [官网](https://play.google.com/store/apps/details?id=com.automatist.app) · 个人维护
+⭐ 22 · Kotlin · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/atj393/automatist-android) · [官网](https://play.google.com/store/apps/details?id=com.automatist.app) · 个人维护
 
 **Android 本地 AI 工作流自动化应用：手机定时运行 AI 任务**
 
@@ -46,12 +46,12 @@ Apache-2.0 的 Android 应用（Kotlin/Jetpack Compose），让用户在手机�
 ```mermaid
 xychart-beta
     title "atj393/automatist-android 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-16 19 → 2026-12-15 21（+2）
+2026-11-17 19 → 2026-12-16 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # douglac/banco-mcp
 
-⭐ 35 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/douglac/banco-mcp) · [官网](https://github.com/douglac/banco-mcp) · 个人维护
+⭐ 36 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/douglac/banco-mcp) · [官网](https://github.com/douglac/banco-mcp) · 个人维护
 
 **连接巴西 30+ 银行 Open Finance 数据到 AI agent 的 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "douglac/banco-mcp 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 26 --> 36
-    line [27, 28, 29, 30, 31, 34, 35, 35]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 26 --> 37
+    line [27, 28, 29, 30, 31, 34, 35, 36]
 ```
 
-2026-11-16 27 → 2026-12-15 35（+8）
+2026-11-17 27 → 2026-12-16 36（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # srvskr1/stellenpilot
 
-⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/srvskr1/stellenpilot) · [官网](https://stellenpilot.dev) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/srvskr1/stellenpilot) · [官网](https://stellenpilot.dev) · 个人维护
 
 **德国求职者的本地求职助手：每日找岗、评分并生成求职信**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "srvskr1/stellenpilot 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 11 --> 19
-    line [12, 13, 14, 15, 17, 18, 18]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 11 --> 20
+    line [12, 13, 14, 15, 17, 18, 19]
 ```
 
-2026-11-16 12 → 2026-12-15 18（+6）
+2026-11-17 12 → 2026-12-16 19（+7）
 
 
 ---

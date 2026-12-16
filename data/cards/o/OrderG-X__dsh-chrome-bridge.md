@@ -1,6 +1,6 @@
 # OrderG-X/dsh-chrome-bridge
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OrderG-X/dsh-chrome-bridge) · [官网](https://chromewebstore.google.com/detail/bippcbbbipppmhjkjomgdnjbooecbimo) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OrderG-X/dsh-chrome-bridge) · [官网](https://chromewebstore.google.com/detail/bippcbbbipppmhjkjomgdnjbooecbimo) · 个人维护 · 中文 README
 
 **让 DSH agent 操控你现有 Chrome 的浏览器桥接插件**
 
@@ -47,12 +47,12 @@ DSH (DeepSeek Harness) 的浏览器插件：通过 Chrome 原生消息管道与 
 ```mermaid
 xychart-beta
     title "OrderG-X/dsh-chrome-bridge 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-16"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-16 10 → 2026-12-15 13（+3）
+2026-11-17 10 → 2026-12-16 13（+3）
 
 
 ---

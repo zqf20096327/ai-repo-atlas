@@ -1,6 +1,6 @@
 # dotberg/pwnagotchi-zero
 
-⭐ 24 · Java · MIT · 推送 2026-10-12 · [GitHub](https://github.com/dotberg/pwnagotchi-zero) · 个人维护
+⭐ 23 · Java · MIT · 推送 2026-10-12 · [GitHub](https://github.com/dotberg/pwnagotchi-zero) · 个人维护
 
 **把 root 安卓手机变为自主 WiFi 安全测试平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dotberg/pwnagotchi-zero 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-16"]
     y-axis "stars" 18 --> 25
-    line [19, 21, 22, 23, 24, 24]
+    line [19, 21, 22, 23, 24, 23]
 ```
 
-2026-11-16 19 → 2026-12-15 24（+5）
+2026-11-17 19 → 2026-12-16 23（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Android-PowerUser/ScreenOperator
 
-⭐ 16 · HTML · 推送 2026-12-10 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
+⭐ 16 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
 
 **Android 应用：用视觉 LLM 的指令操作手机屏幕**
 
@@ -45,12 +45,12 @@ Android 端应用，接收视觉 LLM 下发的指令并执行屏幕操作，可�
 ```mermaid
 xychart-beta
     title "Android-PowerUser/ScreenOperator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xmindflow/cenet
 
-⭐ 43 · Python · 推送 2026-11-11 · [GitHub](https://github.com/xmindflow/cenet) · 组织维护
+⭐ 42 · Python · 推送 2026-11-11 · [GitHub](https://github.com/xmindflow/cenet) · 组织维护
 
 **医学图像分割模型 CENet 的 PyTorch 实现，供科研使用**
 
@@ -45,12 +45,12 @@ MICCAI 2025 论文 CENet 的官方 PyTorch 实现，覆盖心脏 MRI（ACDC）�
 ```mermaid
 xychart-beta
     title "xmindflow/cenet 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-12", "2026-12-16"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    line [41, 42, 43, 42]
 ```
 
-2026-11-16 41 → 2026-12-15 43（+2）
+2026-11-17 41 → 2026-12-16 42（+1）
 
 
 ---

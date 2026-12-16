@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-node
 
-⭐ 198 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/milvus-io/milvus-sdk-node) · [官网](https://milvus-io.github.io/milvus-sdk-node/) · 组织维护
+⭐ 199 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/milvus-io/milvus-sdk-node) · [官网](https://milvus-io.github.io/milvus-sdk-node/) · 组织维护
 
 **Milvus 向量数据库的官方 Node.js SDK 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-node 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-09", "2026-12-16"]
     y-axis "stars" 197 --> 200
-    line [198, 199, 198, 198]
+    line [198, 199, 198, 199]
 ```
 
-2026-11-16 198 → 2026-12-15 198（+0）
+2026-11-17 198 → 2026-12-16 199（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhou293130/yundian-ai-downloads
 
-⭐ 14 · 推送 2026-12-06 · [GitHub](https://github.com/zhou293130/yundian-ai-downloads) · [官网](https://www.ai-yundian.com/) · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-12-06 · [GitHub](https://github.com/zhou293130/yundian-ai-downloads) · [官网](https://www.ai-yundian.com/) · 组织维护 · 中文 README
 
 **面向电商商家的 Windows 自动化工作台：AI 生图与批量上架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhou293130/yundian-ai-downloads 星数(近 10 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 15
-    line [3, 4, 5, 7, 8, 9, 10, 12, 13, 14]
+    title "zhou293130/yundian-ai-downloads 星数(近 11 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 16
+    line [3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15]
 ```
 
-2026-11-20 3 → 2026-12-15 14（+11）
+2026-11-20 3 → 2026-12-16 15（+12）
 
 
 ---

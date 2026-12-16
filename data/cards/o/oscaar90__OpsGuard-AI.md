@@ -1,6 +1,6 @@
 # oscaar90/OpsGuard-AI
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/oscaar90/OpsGuard-AI) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/oscaar90/OpsGuard-AI) · 个人维护
 
 **面向 GitHub PR 的 AI 安全门禁：本地规则+LLM 语义审查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oscaar90/OpsGuard-AI 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 17（+0）
 
 
 ---

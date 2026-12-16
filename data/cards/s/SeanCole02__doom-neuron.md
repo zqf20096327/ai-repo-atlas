@@ -1,6 +1,6 @@
 # SeanCole02/doom-neuron
 
-⭐ 311 · Python · GPL-3.0 · 推送 2026-05-09 · [GitHub](https://github.com/SeanCole02/doom-neuron) · 个人维护
+⭐ 312 · Python · GPL-3.0 · 推送 2026-05-09 · [GitHub](https://github.com/SeanCole02/doom-neuron) · 个人维护
 
 **用 CL1 生物神经元通过 PPO 学习玩 Doom 的实验代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SeanCole02/doom-neuron 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 309 --> 313
-    line [310, 312, 311, 311]
+    line [310, 312, 311, 312]
 ```
 
-2026-11-16 310 → 2026-12-15 311（+1）
+2026-11-17 310 → 2026-12-16 312（+2）
 
 
 ---

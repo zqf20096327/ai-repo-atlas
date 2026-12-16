@@ -1,6 +1,6 @@
 # isdk/web-fetcher.js
 
-⭐ 24 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/isdk/web-fetcher.js) · 组织维护 · 中文 README
+⭐ 25 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/isdk/web-fetcher.js) · 组织维护 · 中文 README
 
 **供 AI agent 用的声明式网页自动化库，双引擎抓取与反检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "isdk/web-fetcher.js 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-16 23 → 2026-12-15 24（+1）
+2026-11-17 23 → 2026-12-16 25（+2）
 
 
 ---

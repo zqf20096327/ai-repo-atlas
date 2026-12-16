@@ -1,6 +1,6 @@
 # majiayu000/harness
 
-⭐ 96 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
+⭐ 96 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
 
 **Rust 控制平面：治理并行运行的编码 Agent 舰队**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "majiayu000/harness 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16"]
     y-axis "stars" 91 --> 97
     line [92, 93, 94, 96, 96]
 ```
 
-2026-11-16 92 → 2026-12-15 96（+4）
+2026-11-17 92 → 2026-12-16 96（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio
 
-⭐ 62 · 推送 2026-12-11 · [GitHub](https://github.com/EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio) · 个人维护
+⭐ 58 · 推送 2026-12-11 · [GitHub](https://github.com/EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio) · 个人维护
 
 **本地离线运行 LLM、图像与视频 AI 模型的桌面应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EchoDruidExhibit/Local-Uncensored-LLM-AI-Studio 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 61 --> 64
-    line [63, 62, 62]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 57 --> 64
+    line [63, 62, 58]
 ```
 
-2026-12-13 63 → 2026-12-15 62（-1）
+2026-12-13 63 → 2026-12-16 58（-5）
 
 
 ---

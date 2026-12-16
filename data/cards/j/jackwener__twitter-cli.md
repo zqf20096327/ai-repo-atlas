@@ -1,6 +1,6 @@
 # jackwener/twitter-cli
 
-⭐ 3,072 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/twitter-cli) · 个人维护 · 中文 README
+⭐ 3,076 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jackwener/twitter-cli) · 个人维护 · 中文 README
 
 **面向人类与 AI agent 的 Twitter/X 终端命令行工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jackwener/twitter-cli 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3057 --> 3073
-    line [3058, 3063, 3067, 3070, 3072]
+    title "jackwener/twitter-cli 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3057 --> 3077
+    line [3058, 3063, 3067, 3070, 3072, 3076]
 ```
 
-2026-12-10 3,058 → 2026-12-15 3,072（+14）
+2026-12-10 3,058 → 2026-12-16 3,076（+18）
 
 
 ---

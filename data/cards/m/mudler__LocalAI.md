@@ -1,10 +1,10 @@
 # mudler/LocalAI
 
-⭐ 50,864 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mudler/LocalAI) · [官网](https://localai.io) · 组织维护
+⭐ 50,891 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mudler/LocalAI) · [官网](https://localai.io) · 组织维护
 
-**本地运行任意模型的推理服务端，兼容 OpenAI/Anthropic API**
+**本地运行各类开源模型的推理服务器：兼容 OpenAI API**
 
-LocalAI 是一个可在自有机器上运行多种开源模型（文本、视觉、语音、图像、视频）的推理引擎，对外提供 OpenAI 与 Anthropic 格式的 API，并附带聊天界面、agent、文件与团队协作功能。核心机制是 80 余个可插拔后端（多为 llama.cpp、vLLM 等上游引擎的封装，另含 18 个自研 C++/GGML 后端），按需拉取镜像；后端可经模型画廊动态安装。支持 Docker Compose、脚本、桌面应用与 Kubernetes 部署；无 GPU 也能运行，GPU 仅加速。分布式模式依赖 PostgreSQL 与 NATS。
+LocalAI 是一个自托管的 AI 引擎，在用户自己的机器上运行聊天、图像、语音、视频等模型，API 同时提供 OpenAI 与 Anthropic 两种格式，内置聊天、Agent、文件、团队共享与模型画廊。核心服务通过 80 余个后端接入 llama.cpp、vLLM 等引擎，其中 19 个为自研 C++/GGML 后端，推理无需 Python。提供脚本、Docker Compose、桌面应用与 Kubernetes 等安装方式，支持 CPU 运行、GPU 加速与分布式部署，MIT 许可。
 
 ## 筛选速览
 
@@ -26,39 +26,40 @@ LocalAI 是一个可在自有机器上运行多种开源模型（文本、视觉
 
 ## 能力要点
 
-- 80+ 可插拔后端，统一以 OpenAI/Anthropic 兼容 API 暴露文本、语音、图像、视频、嵌入与重排能力
-- 自研 18 个 C++/GGML 后端（vllm.cpp、parakeet.cpp、RF-DETR 检测、TTS/ASR 等），推理不含 Python
-- 支持 CPU-only 运行与 NVIDIA/AMD/Intel/Apple Silicon/Vulkan/Jetson 加速，模型与数据留在本机
-- 模型画廊与后端画廊动态安装，支持 MCP 客户端/服务端、分布式模式（PostgreSQL+NATS）与 P2P
+- 一套 API 以 OpenAI 与 Anthropic 格式调用 80+ 后端，覆盖文本、语音、图像、视频生成
+- 19 个自研 C++/GGML 后端（vllm.cpp、parakeet.cpp 等），推理不依赖 Python
+- CPU 可运行，支持 NVIDIA/AMD/Intel/Apple Silicon/Vulkan 加速与分布式模式
+- 提供桌面应用、模型画廊、MCP 客户端与服务器、Add-ons 库
 
 ## 适用场景
 
-- 在内网或离线环境用自有硬件搭建 OpenAI 兼容的模型推理服务
-- 为团队提供带权限、配额和共享目录的聊天与 agent 平台
-- 在无 GPU 的笔记本或服务器上运行本地 LLM 和语音/图像模型
+- 在内网服务器上为团队提供不外传数据的模型 API
+- 无 GPU 的笔记本或 CPU 服务器上运行聊天与语音模型
+- 部署带用户、角色、配额的团队级 AI 工作台
+- 按需从画廊加载 Hugging Face 模型并自动拉取对应后端镜像
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: **LocalAI** runs open models for chat, images, speech and video on your own machines. The API speaks the OpenAI and
-> L20: LocalAI is a small core with an API, chats and agents, files, collections, team sharing, a model gallery and an MCP
 > L17: - **Every kind of model, one API**: text, vision, speech to text, text to speech, images, video, music and sound, e
+> L20: LocalAI is a small core with an API, chats and agents, files, collections, team sharing, a model gallery and an MCP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mudler/LocalAI 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 50347 --> 50911
-    line [50394, 50419, 50440, 50454, 50474, 50491, 50499, 50514, 50543, 50565, 50590, 50600, 50614, 50633, 50654, 50673, 50694, 50713, 50729, 50745, 50786, 50804, 50825, 50843, 50864]
+    title "mudler/LocalAI 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 50345 --> 50940
+    line [50394, 50419, 50440, 50454, 50474, 50491, 50499, 50514, 50543, 50565, 50590, 50600, 50614, 50633, 50654, 50673, 50694, 50713, 50729, 50745, 50786, 50804, 50825, 50843, 50864, 50891]
 ```
 
-2026-11-16 50,394 → 2026-12-15 50,864（+470）
+2026-11-17 50,394 → 2026-12-16 50,891（+497）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `abe2d05abaa5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9c85432fdf75` · [字段定义](../../DATASET.md)*

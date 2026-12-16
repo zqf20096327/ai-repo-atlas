@@ -1,6 +1,6 @@
 # ThomasVitale/modular-rag
 
-⭐ 76 · Java · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ThomasVitale/modular-rag) · 个人维护
+⭐ 76 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ThomasVitale/modular-rag) · 个人维护
 
 **用 Spring AI 和 Ollama 演示模块化 RAG 架构模式的示例集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThomasVitale/modular-rag 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 74 --> 77
     line [75, 76, 76]
 ```
 
-2026-11-16 75 → 2026-12-15 76（+1）
+2026-11-17 75 → 2026-12-16 76（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # mnfst/llm-gateway
 
-⭐ 7,703 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
+⭐ 7,705 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
 
-**给 AI agent 和应用用的开源 LLM 网关：统一接入多提供商**
+**为 AI 应用与 agent 提供统一 OpenAI 兼容端点的开源 LLM 网关**
 
-开源 LLM 网关，将 API key、订阅和本地模型汇接到一个 OpenAI 兼容端点，按请求路由到对应模型。功能包括自定义路由、成功与错误的完整请求日志、费用追踪与限额通知、失败时跨模型 fallback。内置 35 个提供商连接（300+ 模型）并支持任意 OpenAI/Anthropic 兼容自定义端点，支持 18 种订阅复用流程。以 Docker 镜像分发，也提供 $19/月的云版本；旧的 npm 自托管路径已停止支持。
+自托管的 LLM 网关：把 API key、订阅账户与本地模型接入同一个 OpenAI 兼容端点，按请求路由到对应模型。提供自定义路由（API key/订阅/本地模型/自定义 provider）、成功与错误的完整请求日志、费用追踪与限额通知、查询失败时的模型 fallback。通过 Docker 镜像分发，支持 Railway/Render/AWS/GCP 等多种一键部署路径；另有 $19/月的云版本。旧 npm 自托管路径已不再支持。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容端点统一路由 35 个内置提供商连接与自定义端点
-- "model": "auto" 自动选择模型，失败请求跨模型 fallback
-- 逐条请求日志、按美元计的费用追踪与限额通知
-- 支持 API key、18 种订阅流程与本地模型三种接入方式
+- 700+ 模型、35 个内置 provider 连接，统一 OpenAI 兼容端点
+- 18 种订阅复用流程与 BYOK API key 接入
+- 请求级费用追踪、限额通知与失败 fallback 路由
+- 完整请求体日志（含错误消息）与可持久化录制存储
 
 ## 适用场景
 
-- 为多个 AI 应用提供统一网关，避免单一提供商锁定
-- 追踪并控制团队在多个模型提供商上的支出
-- 将 ChatGPT/Claude 订阅与 API key、本地模型混合复用
-- 查询失败时自动切换到备用模型保持服务可用
+- 为多个 AI 应用统一管理各家模型 API key 并路由请求
+- 追踪和限制团队的 LLM 调用开销
+- 在模型请求失败时自动切换备用模型
+- 把 ChatGPT/Claude 等订阅与本地模型接入同一端点
 
 ## 场景标签
 
@@ -39,20 +39,21 @@
 ## 证据(README 行号)
 
 > L30: Manifest LLM Gateway is an open-source LLM gateway for AI agents and apps. Connect your API keys, subscriptions, an
-> L71: Manifest connects to **300+ models through 35 built-in provider connections** plus any custom OpenAI/Anthropic-comp
+> L32: - 🔀 Custom Routing: API keys, Subscriptions, Local models, Custom providers
+> L71: Manifest connects to **700+ models through 35 built-in provider connections** plus any custom OpenAI/Anthropic-comp
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mnfst/llm-gateway 星数(近 22 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 7631 --> 7710
-    line [7637, 7639, 7641, 7647, 7649, 7651, 7653, 7654, 7658, 7659, 7660, 7663, 7665, 7669, 7672, 7675, 7677, 7689, 7699, 7701, 7704, 7703]
+    title "mnfst/llm-gateway 星数(近 23 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7631 --> 7711
+    line [7637, 7639, 7641, 7647, 7649, 7651, 7653, 7654, 7658, 7659, 7660, 7663, 7665, 7669, 7672, 7675, 7677, 7689, 7699, 7701, 7704, 7703, 7705]
 ```
 
-2026-11-16 7,637 → 2026-12-15 7,703（+66）
+2026-11-17 7,637 → 2026-12-16 7,705（+68）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7eed761b5144` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bcac2ed5153a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # violit-dev/violit
 
-⭐ 479 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/violit-dev/violit) · [官网](https://violit.cloud) · 组织维护
+⭐ 478 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/violit-dev/violit) · [官网](https://violit.cloud) · 组织维护
 
 **纯 Python Web 框架：Streamlit 式写法、无全脚本重跑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "violit-dev/violit 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-16"]
     y-axis "stars" 475 --> 480
-    line [477, 478, 476, 477, 479, 479]
+    line [477, 478, 476, 477, 479, 478]
 ```
 
-2026-11-16 477 → 2026-12-15 479（+2）
+2026-11-17 477 → 2026-12-16 478（+1）
 
 
 ---

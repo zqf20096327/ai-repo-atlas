@@ -1,6 +1,6 @@
 # Taxueovo/Shaft-Machining-Planner
 
-⭐ 38 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Taxueovo/Shaft-Machining-Planner) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Taxueovo/Shaft-Machining-Planner) · 个人维护
 
 **电机轴加工工艺规划工具：输入几何生成工艺路线并导出工艺卡**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Taxueovo/Shaft-Machining-Planner 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 37（-1）
 
 
 ---

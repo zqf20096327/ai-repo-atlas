@@ -1,6 +1,6 @@
 # 0xZKnw/mlxl3
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Apple Silicon 与 Windows GPU 上本地运行 EXL3 模型的桌面应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

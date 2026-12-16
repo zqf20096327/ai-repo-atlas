@@ -1,6 +1,6 @@
 # pdovhomilja/nextcrm-app
 
-⭐ 755 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
+⭐ 756 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
 
 **可自托管的 CRM：内置 MCP 服务器供 AI agent 操作数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pdovhomilja/nextcrm-app 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 745 --> 756
-    line [746, 749, 750, 752, 754, 755, 755]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 745 --> 757
+    line [746, 749, 750, 752, 754, 755, 756]
 ```
 
-2026-12-02 746 → 2026-12-15 755（+9）
+2026-12-02 746 → 2026-12-16 756（+10）
 
 
 ---

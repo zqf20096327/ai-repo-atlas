@@ -1,6 +1,6 @@
 # zhu-tingshuai/personal_wxwork_ZTS
 
-⭐ 28 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/zhu-tingshuai/personal_wxwork_ZTS) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/zhu-tingshuai/personal_wxwork_ZTS) · 个人维护 · 中文 README
 
 **不依赖企微 API 的企业微信私聊自动回复桌面系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhu-tingshuai/personal_wxwork_ZTS 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-16"]
     y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    line [25, 26, 27, 28, 27]
 ```
 
-2026-11-16 25 → 2026-12-15 28（+3）
+2026-11-17 25 → 2026-12-16 27（+2）
 
 
 ---

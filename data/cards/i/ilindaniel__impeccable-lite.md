@@ -1,6 +1,6 @@
 # ilindaniel/impeccable-lite
 
-⭐ 28 · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/ilindaniel/impeccable-lite) · 个人维护
+⭐ 29 · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/ilindaniel/impeccable-lite) · 个人维护
 
 **给编码 agent 的单一前端设计判断技能文件（SKILL.md）**
 
@@ -44,13 +44,13 @@ Impeccable 的独立精简衍生品：仅保留一个 SKILL.md 文件，内含�
 
 ```mermaid
 xychart-beta
-    title "ilindaniel/impeccable-lite 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-15"]
+    title "ilindaniel/impeccable-lite 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-15", "2026-12-16"]
     y-axis "stars" 26 --> 30
-    line [28, 29, 28, 27, 28, 29, 28]
+    line [28, 29, 28, 27, 28, 29, 28, 29]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 29（+1）
 
 
 ---

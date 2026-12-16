@@ -1,6 +1,6 @@
 # jamesrochabrun/SwiftOpenAI
 
-⭐ 664 · Swift · MIT · 推送 2026-10-05 · [GitHub](https://github.com/jamesrochabrun/SwiftOpenAI) · 个人维护
+⭐ 663 · Swift · MIT · 推送 2026-10-05 · [GitHub](https://github.com/jamesrochabrun/SwiftOpenAI) · 个人维护
 
 **Swift 开发者调用 OpenAI API 的开源 SDK 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jamesrochabrun/SwiftOpenAI 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-16"]
     y-axis "stars" 662 --> 667
-    line [666, 665, 664, 663, 664, 664]
+    line [666, 665, 664, 663, 664, 663]
 ```
 
-2026-11-16 666 → 2026-12-15 664（-2）
+2026-11-17 666 → 2026-12-16 663（-3）
 
 
 ---

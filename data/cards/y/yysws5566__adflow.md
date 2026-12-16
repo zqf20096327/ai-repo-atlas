@@ -1,6 +1,6 @@
 # yysws5566/adflow
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yysws5566/adflow) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为非技术用户提供的本地广告短视频批量混剪生产线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

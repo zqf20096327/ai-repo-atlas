@@ -1,6 +1,6 @@
 # alexwkleung/reika
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/alexwkleung/reika) · [官网](https://reikacode.com) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alexwkleung/reika) · [官网](https://reikacode.com) · 个人维护 · 中文 README
 
 **面向小型本地模型的编码 agent CLI（优先本地运行时）**
 
@@ -46,12 +46,12 @@ Reika 是一个终端编码 agent CLI，面向本地与托管模型，设计上�
 ```mermaid
 xychart-beta
     title "alexwkleung/reika 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-16"]
     y-axis "stars" 13 --> 19
     line [14, 17, 18, 18]
 ```
 
-2026-11-16 14 → 2026-12-15 18（+4）
+2026-11-17 14 → 2026-12-16 18（+4）
 
 
 ---

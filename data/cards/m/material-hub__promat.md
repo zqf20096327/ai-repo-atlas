@@ -1,6 +1,6 @@
 # material-hub/promat
 
-⭐ 4 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/material-hub/promat) · [官网](https://huggingface.co/spaces/Habibur1003266/PROMAT) · 组织维护
+⭐ 6 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/material-hub/promat) · [官网](https://huggingface.co/spaces/Habibur1003266/PROMAT) · 组织维护
 
 **为材料研究者生成晶体结构的微调 Gemma 语言模型**
 
@@ -46,12 +46,12 @@ PROMAT 是在 110,728 条 Materials Project 晶体上用 LoRA 微调的 Gemma 4 
 ```mermaid
 xychart-beta
     title "material-hub/promat 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-14 4 → 2026-12-15 4（+0）
+2026-12-14 4 → 2026-12-16 6（+2）
 
 
 ---

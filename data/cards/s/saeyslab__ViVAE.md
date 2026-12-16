@@ -1,6 +1,6 @@
 # saeyslab/ViVAE
 
-⭐ 13 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/saeyslab/ViVAE) · 组织维护
+⭐ 14 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/saeyslab/ViVAE) · 组织维护
 
 **单细胞数据去噪与降维工具包（基于 VAE）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saeyslab/ViVAE 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

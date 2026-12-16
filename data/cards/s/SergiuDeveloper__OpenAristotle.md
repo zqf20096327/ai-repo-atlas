@@ -1,6 +1,6 @@
 # SergiuDeveloper/OpenAristotle
 
-⭐ 16 · Prolog · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/SergiuDeveloper/OpenAristotle) · [官网](https://open-aristotle.com) · 个人维护
+⭐ 17 · Prolog · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/SergiuDeveloper/OpenAristotle) · [官网](https://open-aristotle.com) · 个人维护
 
 **给 AI Agent 用的符号化知识库：Prolog 推理、答案可溯源**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SergiuDeveloper/OpenAristotle 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 10 --> 17
-    line [11, 13, 14, 15, 16]
+    title "SergiuDeveloper/OpenAristotle 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 10 --> 18
+    line [11, 13, 14, 15, 16, 17]
 ```
 
-2026-12-10 11 → 2026-12-15 16（+5）
+2026-12-10 11 → 2026-12-16 17（+6）
 
 
 ---

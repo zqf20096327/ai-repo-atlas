@@ -1,6 +1,6 @@
 # VinceGHER/openwren
 
-⭐ 234 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/VinceGHER/openwren) · [官网](https://openwren.app) · 个人维护
+⭐ 237 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/VinceGHER/openwren) · [官网](https://openwren.app) · 个人维护
 
 **开源隐私邮件客户端，AI 辅助写回信、改写与摘要**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VinceGHER/openwren 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 225 --> 236
-    line [226, 231, 235, 234]
+    title "VinceGHER/openwren 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 225 --> 238
+    line [226, 231, 235, 234, 237]
 ```
 
-2026-12-12 226 → 2026-12-15 234（+8）
+2026-12-12 226 → 2026-12-16 237（+11）
 
 
 ---

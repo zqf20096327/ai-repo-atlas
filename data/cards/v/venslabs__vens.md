@@ -1,6 +1,6 @@
 # venslabs/vens
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
 
 **用 LLM 按系统上下文对 CVE 做风险重评分的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "venslabs/vens 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-16"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-16 24 → 2026-12-15 27（+3）
+2026-11-17 24 → 2026-12-16 27（+3）
 
 
 ---

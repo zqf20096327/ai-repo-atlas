@@ -1,6 +1,6 @@
 # MacPaw/ai-sdk-typescript
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MacPaw/ai-sdk-typescript) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MacPaw/ai-sdk-typescript) · 组织维护
 
 **MacPaw AI Gateway 的 TypeScript 客户端 SDK：统一接入网关模型能力**
 
@@ -46,12 +46,12 @@ MacPaw 官方发布的 TypeScript SDK，定位为 Vercel AI SDK 的扩展层，�
 ```mermaid
 xychart-beta
     title "MacPaw/ai-sdk-typescript 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-16 58 → 2026-12-15 58（+0）
+2026-11-17 58 → 2026-12-16 58（+0）
 
 
 ---

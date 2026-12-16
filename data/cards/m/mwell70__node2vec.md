@@ -1,6 +1,6 @@
 # mwell70/node2vec
 
-⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mwell70/node2vec) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mwell70/node2vec) · 个人维护
 
 **node2vec 算法的 Python 实现：为网络节点生成向量嵌入**
 
@@ -45,12 +45,12 @@ node2vec 算法（Grover & Leskovec, KDD 2016）的 Python3 实现，通过有�
 ```mermaid
 xychart-beta
     title "mwell70/node2vec 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-27", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 27 --> 52
-    line [50, 49, 33, 29, 29]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-27", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 23 --> 52
+    line [50, 49, 33, 29, 25]
 ```
 
-2026-11-16 50 → 2026-12-15 29（-21）
+2026-11-17 50 → 2026-12-16 25（-25）
 
 
 ---

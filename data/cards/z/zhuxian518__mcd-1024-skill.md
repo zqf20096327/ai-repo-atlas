@@ -1,6 +1,6 @@
 # zhuxian518/mcd-1024-skill
 
-⭐ 534 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zhuxian518/mcd-1024-skill) · 个人维护 · 中文 README
+⭐ 491 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zhuxian518/mcd-1024-skill) · 个人维护 · 中文 README
 
 **给麦当劳常客的 MCP 点餐 Skill：一句话只回一个推荐**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhuxian518/mcd-1024-skill 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 533 --> 537
-    line [536, 534, 534]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 487 --> 540
+    line [536, 534, 491]
 ```
 
-2026-11-16 536 → 2026-12-15 534（-2）
+2026-11-17 536 → 2026-12-16 491（-45）
 
 
 ---

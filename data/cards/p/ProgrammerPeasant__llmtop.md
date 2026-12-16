@@ -1,6 +1,6 @@
 # ProgrammerPeasant/llmtop
 
-⭐ 15 · Rust · MIT · 推送 2026-06-05 · [GitHub](https://github.com/ProgrammerPeasant/llmtop) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-06-05 · [GitHub](https://github.com/ProgrammerPeasant/llmtop) · 个人维护
 
 **终端 GPU 监控器：关联本地 LLM 服务与功耗/成本指标**
 
@@ -46,12 +46,12 @@ Rust 编写的终端 TUI GPU 监控工具，面向本地 LLM 服务器运维：�
 ```mermaid
 xychart-beta
     title "ProgrammerPeasant/llmtop 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 16（+2）
 
 
 ---

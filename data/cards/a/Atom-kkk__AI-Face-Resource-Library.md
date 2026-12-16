@@ -1,6 +1,6 @@
 # Atom-kkk/AI-Face-Resource-Library
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/Atom-kkk/AI-Face-Resource-Library) · [官网](https://atom-kkk.github.io/AI-Face-Resource-Library/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI 绘画/视频制作者提供 1499 张 CC0 人脸参考图与搜索工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

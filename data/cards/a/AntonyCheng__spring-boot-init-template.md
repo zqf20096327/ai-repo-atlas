@@ -1,6 +1,6 @@
 # AntonyCheng/spring-boot-init-template
 
-⭐ 545 · Java · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/AntonyCheng/spring-boot-init-template) · 个人维护 · 中文 README
+⭐ 544 · Java · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/AntonyCheng/spring-boot-init-template) · 个人维护 · 中文 README
 
 **整合 Spring AI 的 Java Web 后端初始化模板，开箱即用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AntonyCheng/spring-boot-init-template 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-27", "2026-12-16"]
     y-axis "stars" 543 --> 546
-    line [545, 544, 545, 545]
+    line [545, 544, 545, 544]
 ```
 
-2026-11-16 545 → 2026-12-15 545（+0）
+2026-11-17 545 → 2026-12-16 544（-1）
 
 
 ---

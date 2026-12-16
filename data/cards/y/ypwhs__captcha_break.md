@@ -1,6 +1,6 @@
 # ypwhs/captcha_break
 
-⭐ 2,820 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ypwhs/captcha_break) · 个人维护 · 中文 README
+⭐ 2,821 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ypwhs/captcha_break) · 个人维护 · 中文 README
 
 **深度学习破解 captcha 验证码的教程代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ypwhs/captcha_break 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2817 --> 2821
-    line [2818, 2819, 2820, 2820]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 2817 --> 2822
+    line [2818, 2819, 2820, 2821]
 ```
 
-2026-12-10 2,818 → 2026-12-15 2,820（+2）
+2026-12-10 2,818 → 2026-12-16 2,821（+3）
 
 
 ---

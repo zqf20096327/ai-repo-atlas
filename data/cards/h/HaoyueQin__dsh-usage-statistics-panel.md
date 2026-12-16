@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的 web 插件，作为插件页与左侧栏的独立�
 ```mermaid
 xychart-beta
     title "HaoyueQin/dsh-usage-statistics-panel 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-16 28 → 2026-12-15 29（+1）
+2026-11-17 28 → 2026-12-16 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # johnsonlee/graphite
 
-⭐ 80 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
+⭐ 80 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
 
 **为 AI agent 提供可查询代码程序图的静态分析工具**
 
@@ -46,12 +46,12 @@ Graphite 从 JVM 字节码、编译后的 JavaScript 产物和 Swift/Objective-C
 ```mermaid
 xychart-beta
     title "johnsonlee/graphite 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-16"]
     y-axis "stars" 76 --> 81
     line [77, 78, 79, 80, 80]
 ```
 
-2026-11-16 77 → 2026-12-15 80（+3）
+2026-11-17 77 → 2026-12-16 80（+3）
 
 
 ---

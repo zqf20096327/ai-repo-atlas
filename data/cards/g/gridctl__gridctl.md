@@ -1,6 +1,6 @@
 # gridctl/gridctl
 
-⭐ 47 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/gridctl/gridctl) · 个人维护
+⭐ 48 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/gridctl/gridctl) · 个人维护
 
 **把 MCP 服务器栈声明为文件并通过单一网关运行的工具**
 
@@ -46,12 +46,12 @@ Gridctl 用 YAML 声明一组 MCP 服务器，启动后经统一网关暴露工�
 ```mermaid
 xychart-beta
     title "gridctl/gridctl 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-06", "2026-12-16"]
     y-axis "stars" 46 --> 49
-    line [47, 48, 47, 47]
+    line [47, 48, 47, 48]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 48（+1）
 
 
 ---

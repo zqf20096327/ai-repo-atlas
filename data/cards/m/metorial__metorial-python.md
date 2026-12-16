@@ -1,6 +1,6 @@
 # metorial/metorial-python
 
-⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/metorial/metorial-python) · [官网](https://metorial.com) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/metorial/metorial-python) · [官网](https://metorial.com) · 组织维护
 
 **给 AI agent 接入 MCP 工具的 Python SDK**
 
@@ -46,12 +46,12 @@ Metorial 平台的官方 Python SDK：通过 MCP 协议让 AI agent 使用 Slack
 ```mermaid
 xychart-beta
     title "metorial/metorial-python 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

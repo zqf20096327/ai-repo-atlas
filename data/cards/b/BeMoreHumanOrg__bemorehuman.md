@@ -1,6 +1,6 @@
 # BeMoreHumanOrg/bemorehuman
 
-⭐ 51 · C · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BeMoreHumanOrg/bemorehuman) · [官网](https://bemorehuman.org) · 组织维护
+⭐ 51 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BeMoreHumanOrg/bemorehuman) · [官网](https://bemorehuman.org) · 组织维护
 
 **面向个体偏好的实时推荐引擎：输入评分数据，REST 输出推荐**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BeMoreHumanOrg/bemorehuman 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-16 51 → 2026-12-15 51（+0）
+2026-11-17 51 → 2026-12-16 51（+0）
 
 
 ---

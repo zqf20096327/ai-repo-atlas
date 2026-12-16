@@ -1,6 +1,6 @@
 # supervisely/supervisely
 
-⭐ 550 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/supervisely/supervisely) · [官网](https://supervisely.com) · 组织维护
+⭐ 551 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/supervisely/supervisely) · [官网](https://supervisely.com) · 组织维护
 
 **计算机视觉平台的 Python SDK：自动化与扩展标注平台**
 
@@ -45,12 +45,12 @@ Supervisely 计算机视觉平台的官方 Python SDK，供开发者通过脚本
 ```mermaid
 xychart-beta
     title "supervisely/supervisely 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 547 --> 551
-    line [548, 549, 550, 550]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 547 --> 552
+    line [548, 549, 550, 551]
 ```
 
-2026-11-16 548 → 2026-12-15 550（+2）
+2026-11-17 548 → 2026-12-16 551（+3）
 
 
 ---

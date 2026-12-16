@@ -1,6 +1,6 @@
 # xiaojumaoaihuaban/grok-unleashed
 
-⭐ 89 · Shell · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/xiaojumaoaihuaban/grok-unleashed) · 个人维护
+⭐ 81 · Shell · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/xiaojumaoaihuaban/grok-unleashed) · 个人维护
 
 **去除 x.ai 依赖与遥测的 grok-build CLI 补丁版，可接任意 OpenAI 兼容端点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaojumaoaihuaban/grok-unleashed 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 88 --> 91
-    line [90, 89, 89]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 80 --> 91
+    line [90, 89, 81]
 ```
 
-2026-11-16 90 → 2026-12-15 89（-1）
+2026-11-17 90 → 2026-12-16 81（-9）
 
 
 ---

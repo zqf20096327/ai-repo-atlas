@@ -1,6 +1,6 @@
 # GladLuter/Alethite
 
-⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/GladLuter/Alethite) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GladLuter/Alethite) · 个人维护
 
 **Windows 下 Claude Code 插件：发送前看价格、聊天交接与本地记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GladLuter/Alethite 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-19 3 → 2026-12-15 4（+1）
+2026-11-19 3 → 2026-12-16 4（+1）
 
 
 ---

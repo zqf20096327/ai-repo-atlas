@@ -1,6 +1,6 @@
 # rommelporras/kiro-config
 
-⭐ 14 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/rommelporras/kiro-config) · [官网](https://rommelporras.com) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/rommelporras/kiro-config) · [官网](https://rommelporras.com) · 个人维护
 
 **Kiro CLI 的多 agent 编排配置：orchestrator+专家模式与安全钩子**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rommelporras/kiro-config 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

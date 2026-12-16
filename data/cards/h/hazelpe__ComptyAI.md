@@ -1,6 +1,6 @@
 # hazelpe/ComptyAI
 
-⭐ 47 · JavaScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/hazelpe/ComptyAI) · [官网](https://www.compty.ai/) · 个人维护
+⭐ 44 · JavaScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/hazelpe/ComptyAI) · [官网](https://www.compty.ai/) · 个人维护
 
 **代币手续费转化为代币持有者 GPU 算力额度的协议原型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hazelpe/ComptyAI 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 43 --> 48
+    line [47, 44]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 44（-3）
 
 
 ---

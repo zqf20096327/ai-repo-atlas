@@ -1,6 +1,6 @@
 # shanraisshan/codex-cli-hooks
 
-⭐ 76 · Python · 推送 2026-06-04 · [GitHub](https://github.com/shanraisshan/codex-cli-hooks) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
+⭐ 77 · Python · 推送 2026-06-04 · [GitHub](https://github.com/shanraisshan/codex-cli-hooks) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
 
 **Codex CLI 钩子集合：为各事件添加提示音与上下文注入**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/codex-cli-hooks 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 73 --> 77
-    line [74, 75, 76, 76]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 73 --> 78
+    line [74, 75, 76, 77]
 ```
 
-2026-11-16 74 → 2026-12-15 76（+2）
+2026-11-17 74 → 2026-12-16 77（+3）
 
 
 ---

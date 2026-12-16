@@ -1,6 +1,6 @@
 # duncatzat/vigils
 
-⭐ 75 · Rust · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/duncatzat/vigils) · [官网](https://vigils.ai) · 个人维护 · 中文 README
+⭐ 69 · Rust · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/duncatzat/vigils) · [官网](https://vigils.ai) · 个人维护 · 中文 README
 
 **AI agent 本地控制平面：审计、审批、防泄密与沙箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duncatzat/vigils 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 68 --> 76
+    line [75, 69]
 ```
 
-2026-11-16 75 → 2026-12-15 75（+0）
+2026-11-17 75 → 2026-12-16 69（-6）
 
 
 ---

@@ -1,6 +1,6 @@
 # b-editor/beutl
 
-⭐ 1,256 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护 · 中文 README
+⭐ 1,257 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护 · 中文 README
 
 **人机共编辑同一时间线的开源视频合成软件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "b-editor/beutl 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1253 --> 1257
-    line [1254, 1255, 1256, 1256]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1253 --> 1258
+    line [1254, 1255, 1256, 1257]
 ```
 
-2026-12-10 1,254 → 2026-12-15 1,256（+2）
+2026-12-10 1,254 → 2026-12-16 1,257（+3）
 
 
 ---

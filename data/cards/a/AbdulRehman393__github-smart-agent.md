@@ -1,6 +1,6 @@
 # AbdulRehman393/github-smart-agent
 
-⭐ 17 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/AbdulRehman393/github-smart-agent) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/AbdulRehman393/github-smart-agent) · 个人维护
 
 **面向开发者的 GitHub 仓库 RAG 分析与问答工具**
 
@@ -45,12 +45,12 @@ Python 编写的 AI 开发者工具：输入 GitHub 仓库地址后，解析并�
 ```mermaid
 xychart-beta
     title "AbdulRehman393/github-smart-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 18（+1）
 
 
 ---

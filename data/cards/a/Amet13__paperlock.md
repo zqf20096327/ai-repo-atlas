@@ -1,6 +1,6 @@
 # Amet13/paperlock
 
-⭐ 58 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
+⭐ 58 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
 
 **让 LaTeX 论文中的数字与实验结果文件保持一致的 CLI**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具，属于 paper pipeline（paperlock → overfull �
 ```mermaid
 xychart-beta
     title "Amet13/paperlock 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-13 58 → 2026-12-15 58（+0）
+2026-12-13 58 → 2026-12-16 58（+0）
 
 
 ---

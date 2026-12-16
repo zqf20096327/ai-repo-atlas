@@ -1,6 +1,6 @@
 # FimawLLC/fimaw-skills
 
-⭐ 3 · Python · 推送 2026-10-30 · [GitHub](https://github.com/FimawLLC/fimaw-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Fimaw Code 及任意 agent 运行时提供的 118 个技能库**
 

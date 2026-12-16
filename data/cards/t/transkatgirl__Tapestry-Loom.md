@@ -1,6 +1,6 @@
 # transkatgirl/Tapestry-Loom
 
-⭐ 96 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/transkatgirl/Tapestry-Loom) · 个人维护
+⭐ 96 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/transkatgirl/Tapestry-Loom) · 个人维护
 
 **面向高级用户的 LLM 基础模型 Loom 界面：树状分支生成与 token 概率分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "transkatgirl/Tapestry-Loom 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-16"]
     y-axis "stars" 91 --> 97
     line [92, 93, 94, 95, 96, 96]
 ```
 
-2026-11-16 92 → 2026-12-15 96（+4）
+2026-11-17 92 → 2026-12-16 96（+4）
 
 
 ---

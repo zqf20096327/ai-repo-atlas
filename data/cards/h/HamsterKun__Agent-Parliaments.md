@@ -1,6 +1,6 @@
 # HamsterKun/Agent-Parliaments
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HamsterKun/Agent-Parliaments) · [官网](https://github.com/HamsterKun/Agent-Parliaments/releases/latest) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HamsterKun/Agent-Parliaments) · [官网](https://github.com/HamsterKun/Agent-Parliaments/releases/latest) · 个人维护 · 中文 README
 
 **召集本地 AI coding agent 开会辩论、投票达成共识的桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HamsterKun/Agent-Parliaments 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "HamsterKun/Agent-Parliaments 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 4 --> 12
+    line [5, 9, 11]
 ```
 
-2026-12-14 5 → 2026-12-15 9（+4）
+2026-12-14 5 → 2026-12-16 11（+6）
 
 
 ---

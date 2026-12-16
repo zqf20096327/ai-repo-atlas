@@ -1,6 +1,6 @@
 # armgabrielyan/primer
 
-⭐ 15 · Rust · MIT · 推送 2026-03-29 · [GitHub](https://github.com/armgabrielyan/primer) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-03-29 · [GitHub](https://github.com/armgabrielyan/primer) · 个人维护
 
 **给学习者的 AI 编程代理引导式构建工作流 CLI：按里程碑构建真实软件**
 
@@ -46,12 +46,12 @@ Rust 编写的 primer CLI 面向用 AI 编程代理（Claude Code、Codex、Open
 ```mermaid
 xychart-beta
     title "armgabrielyan/primer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 14（-1）
 
 
 ---

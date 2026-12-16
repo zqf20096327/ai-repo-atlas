@@ -1,6 +1,6 @@
 # Aaryan-Kapoor/d2l-cli
 
-⭐ 12 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Aaryan-Kapoor/d2l-cli) · [官网](https://pypi.org/project/d2l-cli/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Aaryan-Kapoor/d2l-cli) · [官网](https://pypi.org/project/d2l-cli/) · 个人维护
 
 **给 AI agent 提供只读访问 D2L Brightspace 课程数据的 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Aaryan-Kapoor/d2l-cli 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-16 10 → 2026-12-15 12（+2）
+2026-11-17 10 → 2026-12-16 13（+3）
 
 
 ---

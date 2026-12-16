@@ -1,6 +1,6 @@
 # zachmueller/notor
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zachmueller/notor) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zachmueller/notor) · 个人维护
 
 **Obsidian 内的透明 AI 笔记助手插件，读写笔记并可控审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zachmueller/notor 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

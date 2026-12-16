@@ -1,6 +1,6 @@
 # prayangshuuu/hummingbird
 
-⭐ 71 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
+⭐ 72 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
 
 **零依赖 C17 LLM 推理运行时：统一 SSD/RAM/VRAM 跑超大 MoE 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "prayangshuuu/hummingbird 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 66 --> 72
-    line [67, 68, 69, 70, 71]
+    title "prayangshuuu/hummingbird 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 66 --> 73
+    line [67, 68, 69, 70, 71, 72]
 ```
 
-2026-11-16 67 → 2026-12-15 71（+4）
+2026-11-17 67 → 2026-12-16 72（+5）
 
 
 ---

@@ -45,12 +45,12 @@ BentoML 官方示例项目，演示如何用 BentoML Service 将 OCR 模型提�
 ```mermaid
 xychart-beta
     title "bentoml/BentoOCR 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-16 60 → 2026-12-15 60（+0）
+2026-11-17 60 → 2026-12-16 60（+0）
 
 
 ---

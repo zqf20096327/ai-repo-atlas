@@ -1,6 +1,6 @@
 # iyashjayesh/tokenchit
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iyashjayesh/tokenchit) · [官网](https://tokenchit.app) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/iyashjayesh/tokenchit) · [官网](https://tokenchit.app) · 个人维护
 
 **读取本地 AI 编程代理日志并生成可提交到 README 的用量统计卡**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iyashjayesh/tokenchit 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-14", "2026-12-16"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

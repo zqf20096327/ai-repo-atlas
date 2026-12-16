@@ -1,6 +1,6 @@
 # JunsW/feature-track
 
-⭐ 106 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/JunsW/feature-track) · 个人维护
+⭐ 99 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/JunsW/feature-track) · 个人维护
 
 **给 AI 编程 agent 的仓库内共享记忆层：Markdown 特性索引与轨道文件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JunsW/feature-track 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 105 --> 107
-    line [106, 106]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 98 --> 107
+    line [106, 99]
 ```
 
-2026-11-16 106 → 2026-12-15 106（+0）
+2026-11-17 106 → 2026-12-16 99（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # smendesjunior/WinStatusBar
 
-⭐ 4 · C# · 推送 2026-12-12 · [GitHub](https://github.com/smendesjunior/WinStatusBar) · [官网](https://github.com/smendesjunior/WinStatusBar/releases/latest) · 个人维护
+⭐ 4 · C# · 推送 2026-12-15 · [GitHub](https://github.com/smendesjunior/WinStatusBar) · [官网](https://github.com/smendesjunior/WinStatusBar/releases/latest) · 个人维护
 
 **Windows 11 原生命令栏：一个入口接入多家 AI 与本地模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "smendesjunior/WinStatusBar 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-16 3 → 2026-12-15 4（+1）
+2026-11-17 3 → 2026-12-16 4（+1）
 
 
 ---

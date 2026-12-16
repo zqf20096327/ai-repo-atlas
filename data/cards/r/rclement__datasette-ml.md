@@ -1,6 +1,6 @@
 # rclement/datasette-ml
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/rclement/datasette-ml) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/rclement/datasette-ml) · 个人维护
 
 **Datasette 插件：用 SQL 函数训练/评估/预测机器学习模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rclement/datasette-ml 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 18（+0）
 
 
 ---

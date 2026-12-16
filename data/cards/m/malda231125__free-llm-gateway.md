@@ -1,6 +1,6 @@
 # malda231125/free-llm-gateway
 
-⭐ 19 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/malda231125/free-llm-gateway) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/malda231125/free-llm-gateway) · 个人维护 · 中文 README
 
 **为开发者聚合 7 家免费 LLM API 并按提示词智能路由的网关**
 
@@ -45,12 +45,12 @@ OpenAI 兼容的 LLM 网关，聚合 Google、Groq、Cerebras、Mistral、NVIDIA
 ```mermaid
 xychart-beta
     title "malda231125/free-llm-gateway 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-07", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-07", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-11-16 16 → 2026-12-15 19（+3）
+2026-11-17 16 → 2026-12-16 20（+4）
 
 
 ---

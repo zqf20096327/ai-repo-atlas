@@ -1,6 +1,6 @@
 # fourzkw/dsh-drawai
 
-⭐ 1,069 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/fourzkw/dsh-drawai) · [官网](https://fourzkw.github.io/dsh-drawai/) · 个人维护 · 中文 README
+⭐ 1,098 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/fourzkw/dsh-drawai) · [官网](https://fourzkw.github.io/dsh-drawai/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：AI 生成可编辑画布/动画/剪辑工程**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的视觉创作插件：用户与 AI 在同一份 .draw
 ```mermaid
 xychart-beta
     title "fourzkw/dsh-drawai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 1068 --> 1070
-    line [1069, 1069]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 1067 --> 1100
+    line [1069, 1098]
 ```
 
-2026-12-14 1,069 → 2026-12-15 1,069（+0）
+2026-12-14 1,069 → 2026-12-16 1,098（+29）
 
 
 ---

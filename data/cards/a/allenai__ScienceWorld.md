@@ -1,6 +1,6 @@
 # allenai/ScienceWorld
 
-⭐ 414 · Scala · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/allenai/ScienceWorld) · [官网](https://sciworld.apps.allenai.org/) · 组织维护
+⭐ 415 · Scala · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/allenai/ScienceWorld) · [官网](https://sciworld.apps.allenai.org/) · 组织维护
 
 **面向小学科学课程任务的文本虚拟环境，供智能体研究与评测**
 
@@ -45,12 +45,12 @@ ScienceWorld 是围绕标准化小学科学课程任务构建的文本交互虚�
 ```mermaid
 xychart-beta
     title "allenai/ScienceWorld 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 409 --> 415
-    line [410, 411, 412, 414, 414]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 409 --> 416
+    line [410, 411, 412, 414, 415]
 ```
 
-2026-11-16 410 → 2026-12-15 414（+4）
+2026-11-17 410 → 2026-12-16 415（+5）
 
 
 ---

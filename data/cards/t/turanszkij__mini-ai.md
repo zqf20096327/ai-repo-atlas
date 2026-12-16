@@ -1,6 +1,6 @@
 # turanszkij/mini-ai
 
-⭐ 24 · C++ · 推送 2026-12-13 · [GitHub](https://github.com/turanszkij/mini-ai) · 个人维护
+⭐ 24 · C++ · 推送 2026-12-14 · [GitHub](https://github.com/turanszkij/mini-ai) · 个人维护
 
 **本地运行多模态 AI 生成的 Windows 图形小应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "turanszkij/mini-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-16 23 → 2026-12-15 24（+1）
+2026-11-17 23 → 2026-12-16 24（+1）
 
 
 ---

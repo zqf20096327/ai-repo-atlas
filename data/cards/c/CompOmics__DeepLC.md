@@ -1,6 +1,6 @@
 # CompOmics/DeepLC
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/CompOmics/DeepLC) · [官网](https://iomics.ugent.be/deeplc) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/CompOmics/DeepLC) · [官网](https://iomics.ugent.be/deeplc) · 组织维护
 
 **蛋白质组学工具：预测携带任意修饰肽段的液相保留时间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CompOmics/DeepLC 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-16 81 → 2026-12-15 81（+0）
+2026-11-17 81 → 2026-12-16 81（+0）
 
 
 ---

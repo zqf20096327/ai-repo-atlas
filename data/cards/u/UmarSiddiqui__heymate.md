@@ -1,6 +1,6 @@
 # UmarSiddiqui/heymate
 
-⭐ 10 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
+⭐ 11 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
 
 **给 Mac 用户的语音桌面 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UmarSiddiqui/heymate 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-06", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-06 10 → 2026-12-15 10（+0）
+2026-12-06 10 → 2026-12-16 11（+1）
 
 
 ---

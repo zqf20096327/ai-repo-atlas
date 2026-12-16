@@ -1,6 +1,6 @@
 # anhermon/awesome-agent-observability
 
-⭐ 70 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/anhermon/awesome-agent-observability) · [官网](https://anhermon.dev/awesome-agent-observability/) · 个人维护
+⭐ 70 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/anhermon/awesome-agent-observability) · [官网](https://anhermon.dev/awesome-agent-observability/) · 个人维护
 
 **面向 agent 工程师的 LLM 可观测性与评测工具策展清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anhermon/awesome-agent-observability 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 63 --> 71
     line [64, 65, 66, 67, 69, 70, 70]
 ```
 
-2026-11-16 64 → 2026-12-15 70（+6）
+2026-11-17 64 → 2026-12-16 70（+6）
 
 
 ---

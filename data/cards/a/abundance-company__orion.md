@@ -1,6 +1,6 @@
 # abundance-company/orion
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/abundance-company/orion) · [官网](https://orion.abundance.company) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/abundance-company/orion) · [官网](https://orion.abundance.company) · 组织维护
 
 **从头戴立体相机视频做 3D 双手追踪的模型库**
 
@@ -46,12 +46,12 @@ Orion 从头戴式立体相机的左右视频中追踪佩戴者双手，输入�
 ```mermaid
 xychart-beta
     title "abundance-company/orion 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 17 --> 22
-    line [18, 21, 21]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 17 --> 24
+    line [18, 21, 23]
 ```
 
-2026-12-12 18 → 2026-12-15 21（+3）
+2026-12-12 18 → 2026-12-16 23（+5）
 
 
 ---

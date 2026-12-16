@@ -1,6 +1,6 @@
 # BurninIce/nurture-a-life
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/BurninIce/nurture-a-life) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/BurninIce/nurture-a-life) · 个人维护 · 中文 README
 
 **自托管 QQ 角色陪伴机器人：角色卡驱动、长期记忆与关系分档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BurninIce/nurture-a-life 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-15"]
+    x-axis ["2026-12-03", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-15 4（+0）
+2026-12-03 4 → 2026-12-16 4（+0）
 
 
 ---

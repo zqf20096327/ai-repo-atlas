@@ -1,6 +1,6 @@
 # navbytes/pi-context-tree
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/navbytes/pi-context-tree) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/navbytes/pi-context-tree) · 个人维护
 
 **为 pi 编码代理提供 git 式上下文分支/合并/裁剪与会话面板**
 
@@ -47,12 +47,12 @@ pi（编码代理）的扩展包，把会话树组织成 git 风格工作流：/
 ```mermaid
 xychart-beta
     title "navbytes/pi-context-tree 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

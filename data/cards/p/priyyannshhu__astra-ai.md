@@ -1,6 +1,6 @@
 # priyyannshhu/astra-ai
 
-⭐ 11 · JavaScript · 推送 2026-05-07 · [GitHub](https://github.com/priyyannshhu/astra-ai) · [官网](https://astra-aii.vercel.app) · 个人维护
+⭐ 10 · JavaScript · 推送 2026-05-07 · [GitHub](https://github.com/priyyannshhu/astra-ai) · [官网](https://astra-aii.vercel.app) · 个人维护
 
 **把自然语言描述转化为可运行 React 应用的 AI 应用构建器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "priyyannshhu/astra-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [12, 11, 10]
 ```
 
-2026-11-16 12 → 2026-12-15 11（-1）
+2026-11-17 12 → 2026-12-16 10（-2）
 
 
 ---

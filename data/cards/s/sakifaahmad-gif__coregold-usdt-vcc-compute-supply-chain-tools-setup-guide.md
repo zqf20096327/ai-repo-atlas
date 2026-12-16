@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide
 
-⭐ 89 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 84 · 推送 2026-11-30 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者与投资者的 USDT 虚拟卡开卡与绑定教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 5 --> 96
-    line [12, 40, 54, 63, 73, 74, 77, 81, 89, 89]
+    line [12, 40, 54, 63, 73, 74, 77, 81, 89, 84]
 ```
 
-2026-12-02 12 → 2026-12-15 89（+77）
+2026-12-02 12 → 2026-12-16 84（+72）
 
 
 ---

@@ -45,12 +45,12 @@ Splunk App for Data Science and Deep Learning（DSDL）的容器镜像构建仓�
 ```mermaid
 xychart-beta
     title "splunk/splunk-mltk-container-docker 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-16 63 → 2026-12-15 63（+0）
+2026-11-17 63 → 2026-12-16 63（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # weaviate/docs
 
-⭐ 21 · Python · 推送 2026-12-12 · [GitHub](https://github.com/weaviate/docs) · [官网](https://docs.weaviate.io) · 组织维护
+⭐ 21 · Python · 推送 2026-12-14 · [GitHub](https://github.com/weaviate/docs) · [官网](https://docs.weaviate.io) · 组织维护
 
 **Weaviate 数据库、云服务与 Query Agent 的官方文档仓库**
 
@@ -45,12 +45,12 @@ docs.weaviate.io 的源仓库，收录 Weaviate 向量数据库、Weaviate Cloud
 ```mermaid
 xychart-beta
     title "weaviate/docs 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-16 20 → 2026-12-15 21（+1）
+2026-11-17 20 → 2026-12-16 21（+1）
 
 
 ---

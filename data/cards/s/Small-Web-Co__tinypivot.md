@@ -1,6 +1,6 @@
 # Small-Web-Co/tinypivot
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Small-Web-Co/tinypivot) · [官网](https://tiny-pivot.com) · 组织维护
+⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Small-Web-Co/tinypivot) · [官网](https://tiny-pivot.com) · 组织维护
 
 **Vue/React 数据表格与透视表组件，Pro 版含 AI 数据分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Small-Web-Co/tinypivot 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-13", "2026-12-16"]
     y-axis "stars" 12 --> 22
     line [13, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-16 13 → 2026-12-15 21（+8）
+2026-11-17 13 → 2026-12-16 21（+8）
 
 
 ---

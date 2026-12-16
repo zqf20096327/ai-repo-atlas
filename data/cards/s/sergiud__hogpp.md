@@ -1,6 +1,6 @@
 # sergiud/hogpp
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sergiud/hogpp) · [官网](https://hogpp.readthedocs.io) · 个人维护
+⭐ 14 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sergiud/hogpp) · [官网](https://hogpp.readthedocs.io) · 个人维护
 
 **R-HOG 特征快速计算的 Python/C++ 库，基于积分直方图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sergiud/hogpp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

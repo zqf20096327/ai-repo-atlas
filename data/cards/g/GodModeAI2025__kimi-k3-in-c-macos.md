@@ -1,6 +1,6 @@
 # GodModeAI2025/kimi-k3-in-c-macos
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/GodModeAI2025/kimi-k3-in-c-macos) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GodModeAI2025/kimi-k3-in-c-macos) · 个人维护
 
 **把 kimi-k3-in-c 推理引擎移植到 macOS（Apple Silicon）的补丁与安装器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GodModeAI2025/kimi-k3-in-c-macos 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-16"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-16 14 → 2026-12-15 16（+2）
+2026-11-17 14 → 2026-12-16 16（+2）
 
 
 ---

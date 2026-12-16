@@ -1,6 +1,6 @@
 # Wolfe-Jam/faf-cli
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 个人维护
 
 **为 AI 编码代理生成统一项目上下文文件的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wolfe-Jam/faf-cli 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 46, 47, 47]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 46, 47, 48]
 ```
 
-2026-11-16 44 → 2026-12-15 47（+3）
+2026-11-17 44 → 2026-12-16 48（+4）
 
 
 ---

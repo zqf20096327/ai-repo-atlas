@@ -1,6 +1,6 @@
 # zhaoyachao/zdh_web
 
-⭐ 536 · HTML · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/zhaoyachao/zdh_web) · 个人维护 · 中文 README
+⭐ 534 · HTML · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/zhaoyachao/zdh_web) · 个人维护 · 中文 README
 
 **大数据采集调度可视化管理平台，降低数据开发门槛**
 
@@ -47,12 +47,12 @@ zdh 系列服务的 Web 管理端，提供可视化配置界面，覆盖数据�
 ```mermaid
 xychart-beta
     title "zhaoyachao/zdh_web 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 535 --> 537
-    line [536, 536]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 533 --> 537
+    line [536, 534]
 ```
 
-2026-12-14 536 → 2026-12-15 536（+0）
+2026-12-14 536 → 2026-12-16 534（-2）
 
 
 ---

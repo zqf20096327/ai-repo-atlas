@@ -1,6 +1,6 @@
 # adityamwagh/SuperSLAM
 
-⭐ 185 · C++ · LGPL-2.1 · 推送 2026-07-10 · [GitHub](https://github.com/adityamwagh/SuperSLAM) · 个人维护
+⭐ 186 · C++ · LGPL-2.1 · 推送 2026-07-10 · [GitHub](https://github.com/adityamwagh/SuperSLAM) · 个人维护
 
 **基于深度学习特征的实时双目/RGB-D 视觉 SLAM 系统**
 
@@ -45,12 +45,12 @@ SuperSLAM 是面向机器人定位建图的双目与 RGB-D 视觉 SLAM 系统：
 ```mermaid
 xychart-beta
     title "adityamwagh/SuperSLAM 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 184 --> 186
-    line [185, 185]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 184 --> 187
+    line [185, 186]
 ```
 
-2026-11-16 185 → 2026-12-15 185（+0）
+2026-11-17 185 → 2026-12-16 186（+1）
 
 
 ---

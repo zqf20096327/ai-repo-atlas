@@ -1,6 +1,6 @@
 # hanlulong/econ-paper-review-skill
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hanlulong/econ-paper-review-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
+⭐ 45 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hanlulong/econ-paper-review-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
 
 **给经济学论文生成审稿式评审报告与修改计划的 Agent Skill**
 
@@ -45,12 +45,12 @@ econ-review 是一个可安装到 Claude Code 和 Codex 的 Agent Skill：以期
 ```mermaid
 xychart-beta
     title "hanlulong/econ-paper-review-skill 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 35 --> 45
-    line [36, 37, 39, 41, 42, 43, 44, 44]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 35 --> 46
+    line [36, 37, 39, 41, 42, 43, 44, 45]
 ```
 
-2026-11-16 36 → 2026-12-15 44（+8）
+2026-11-17 36 → 2026-12-16 45（+9）
 
 
 ---

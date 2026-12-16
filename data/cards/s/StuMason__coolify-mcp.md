@@ -1,6 +1,6 @@
 # StuMason/coolify-mcp
 
-⭐ 632 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/StuMason/coolify-mcp) · [官网](https://coolify-mcp.stumason.dev) · 个人维护
+⭐ 632 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/StuMason/coolify-mcp) · [官网](https://coolify-mcp.stumason.dev) · 个人维护
 
 **让 AI 客户端用自然语言管理自托管 PaaS Coolify 的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "StuMason/coolify-mcp 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-16"]
     y-axis "stars" 624 --> 633
     line [625, 626, 628, 627, 629, 631, 632, 632]
 ```
 
-2026-11-16 625 → 2026-12-15 632（+7）
+2026-11-17 625 → 2026-12-16 632（+7）
 
 
 ---

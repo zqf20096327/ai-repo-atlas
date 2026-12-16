@@ -1,6 +1,6 @@
 # gahingwoo/woa-rk3576-npu
 
-⭐ 3 · C · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/gahingwoo/woa-rk3576-npu) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 RK3576 NPU 在 Windows on Arm 上运行 LLM 的驱动与运行时移植**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

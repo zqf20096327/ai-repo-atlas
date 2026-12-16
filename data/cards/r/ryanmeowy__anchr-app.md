@@ -1,6 +1,6 @@
 # ryanmeowy/anchr-app
 
-⭐ 110 · Java · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ryanmeowy/anchr-app) · [官网](https://anchr.cloud) · 个人维护 · 中文 README
+⭐ 107 · Java · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ryanmeowy/anchr-app) · [官网](https://anchr.cloud) · 个人维护 · 中文 README
 
 **自托管文档知识库/RAG 后端：混合检索、带引用回答与 Agent 深读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ryanmeowy/anchr-app 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 108 --> 111
-    line [109, 110, 110]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 106 --> 111
+    line [109, 110, 107]
 ```
 
-2026-11-16 109 → 2026-12-15 110（+1）
+2026-11-17 109 → 2026-12-16 107（-2）
 
 
 ---

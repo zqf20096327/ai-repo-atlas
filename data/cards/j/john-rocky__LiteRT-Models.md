@@ -1,6 +1,6 @@
 # john-rocky/LiteRT-Models
 
-⭐ 37 · Kotlin · MIT · 推送 2026-12-12 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 37 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **120+ 已转换为 TFLite 的模型库，供 Android 端侧运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/LiteRT-Models 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 28 --> 38
     line [29, 30, 31, 32, 33, 34, 36, 37, 37]
 ```
 
-2026-11-16 29 → 2026-12-15 37（+8）
+2026-11-17 29 → 2026-12-16 37（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # biaogebusy/web-builder
 
-⭐ 586 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/biaogebusy/web-builder) · [官网](https://builder.design) · 个人维护 · 中文 README
+⭐ 585 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/biaogebusy/web-builder) · [官网](https://builder.design) · 个人维护 · 中文 README
 
 **AI 对话生成 UI 的低代码建站与内容发布平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "biaogebusy/web-builder 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 585 --> 588
-    line [587, 586, 586]
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 584 --> 588
+    line [587, 586, 585]
 ```
 
-2026-11-15 587 → 2026-12-15 586（-1）
+2026-11-16 587 → 2026-12-16 585（-2）
 
 
 ---

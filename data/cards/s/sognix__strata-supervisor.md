@@ -1,6 +1,6 @@
 # sognix/strata-supervisor
 
-⭐ 4 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sognix/strata-supervisor) · [官网](https://github.com/sognix/unraid-templates) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sognix/strata-supervisor) · [官网](https://github.com/sognix/unraid-templates) · 个人维护
 
 **为 Strata 本地 LLM 服务器提供 Web UI，手动管理多个模型配置的加载卸载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sognix/strata-supervisor 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-04 3 → 2026-12-15 4（+1）
+2026-12-04 3 → 2026-12-16 5（+2）
 
 
 ---

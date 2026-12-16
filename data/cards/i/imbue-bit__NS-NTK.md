@@ -1,6 +1,6 @@
 # imbue-bit/NS-NTK
 
-⭐ 49 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/imbue-bit/NS-NTK) · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/imbue-bit/NS-NTK) · 组织维护
 
 **金融连续分布偏移论文官方代码：NS-NTK 理论实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "imbue-bit/NS-NTK 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
     y-axis "stars" 48 --> 51
-    line [50, 49, 49]
+    line [50, 49, 50]
 ```
 
-2026-11-16 50 → 2026-12-15 49（-1）
+2026-11-17 50 → 2026-12-16 50（+0）
 
 
 ---

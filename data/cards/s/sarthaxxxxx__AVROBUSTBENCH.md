@@ -1,6 +1,6 @@
 # sarthaxxxxx/AVROBUSTBENCH
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-03-28 · [GitHub](https://github.com/sarthaxxxxx/AVROBUSTBENCH) · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-03-28 · [GitHub](https://github.com/sarthaxxxxx/AVROBUSTBENCH) · 组织维护
 
 **音视频识别模型测试时鲁棒性基准（75 种相关双模态扰动）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sarthaxxxxx/AVROBUSTBENCH 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Martossien/transcria
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Martossien/transcria) · 个人维护 · 中文 README
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Martossien/transcria) · 个人维护 · 中文 README
 
 **自托管会议转录门户：录音转说话人标注转录稿、摘要与会议纪要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Martossien/transcria 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 46 --> 51
-    line [47, 48, 49, 50, 50]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 46 --> 52
+    line [47, 48, 49, 50, 51]
 ```
 
-2026-11-16 47 → 2026-12-15 50（+3）
+2026-11-17 47 → 2026-12-16 51（+4）
 
 
 ---

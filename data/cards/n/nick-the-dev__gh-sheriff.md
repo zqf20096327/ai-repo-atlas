@@ -1,6 +1,6 @@
 # nick-the-dev/gh-sheriff
 
-⭐ 7 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nick-the-dev/gh-sheriff) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nick-the-dev/gh-sheriff) · 个人维护
 
 **用 AI 在 CI 中审查 AI 代理提交的 PR，通过后才放行合并**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nick-the-dev/gh-sheriff 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-15"]
+    title "nick-the-dev/gh-sheriff 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-16"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-11-25 5 → 2026-12-15 7（+2）
+2026-11-25 5 → 2026-12-16 7（+2）
 
 
 ---

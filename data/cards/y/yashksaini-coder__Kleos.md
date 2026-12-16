@@ -1,6 +1,6 @@
 # yashksaini-coder/Kleos
 
-⭐ 20 · Python · 推送 2025-12-19 · [GitHub](https://github.com/yashksaini-coder/Kleos) · [官网](https://dev.to/yashksaini/kleos-cli-mindsdb-knowledge-base-supercharged-1a83) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **操作 MindsDB 知识库与 AI Agent 的命令行工具**
 

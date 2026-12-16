@@ -1,6 +1,6 @@
 # shogo-labs/shogo-ai
 
-⭐ 409 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/shogo-labs/shogo-ai) · [官网](https://shogo.ai) · 组织维护
+⭐ 409 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/shogo-labs/shogo-ai) · [官网](https://shogo.ai) · 组织维护
 
 **面向开发团队的开源 AI agent 构建与运行平台**
 
@@ -46,13 +46,13 @@ TypeScript monorepo 平台，将 Hono API、Expo 客户端、agent 运行时、�
 
 ```mermaid
 xychart-beta
-    title "shogo-labs/shogo-ai 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
+    title "shogo-labs/shogo-ai 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 0 --> 447
-    line [20, 21, 22, 366, 407, 408, 409]
+    line [20, 21, 22, 366, 407, 408, 409, 409]
 ```
 
-2026-11-16 20 → 2026-12-15 409（+389）
+2026-11-17 20 → 2026-12-16 409（+389）
 
 
 ---

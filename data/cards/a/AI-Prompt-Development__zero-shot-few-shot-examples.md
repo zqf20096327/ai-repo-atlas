@@ -1,6 +1,6 @@
 # AI-Prompt-Development/zero-shot-few-shot-examples
 
-⭐ 12 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples) · [官网](https://AI-Prompt-Development.github.io/zero-shot-few-shot-examples) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples) · [官网](https://AI-Prompt-Development.github.io/zero-shot-few-shot-examples) · 个人维护 · 中文 README
 
 **面向提示工程使用者的零样本/少样本示例集合（20+ 任务类型）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/zero-shot-few-shot-examples 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-12-04 11 → 2026-12-15 12（+1）
+2026-12-04 11 → 2026-12-16 14（+3）
 
 
 ---

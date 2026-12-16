@@ -1,6 +1,6 @@
 # lpaiu-cs/osk-system
 
-⭐ 165 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
+⭐ 165 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
 **面向 LLM agent 的本地 Markdown 记忆运行时与 Obsidian 仓库模板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lpaiu-cs/osk-system 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-26", "2026-12-04", "2026-12-13", "2026-12-15"]
+    title "lpaiu-cs/osk-system 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 66 --> 174
-    line [76, 75, 76, 163, 165]
+    line [76, 75, 76, 163, 165, 165]
 ```
 
-2026-11-07 76 → 2026-12-15 165（+89）
+2026-11-08 76 → 2026-12-16 165（+89）
 
 
 ---

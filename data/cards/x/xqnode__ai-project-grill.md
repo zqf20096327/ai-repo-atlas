@@ -1,6 +1,6 @@
 # xqnode/ai-project-grill
 
-⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/xqnode/ai-project-grill) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/xqnode/ai-project-grill) · 个人维护 · 中文 README
 
 **面向 AI 应用工程师的简历测谎、代码审计与模拟面试 Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xqnode/ai-project-grill 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
 ```
 
-2026-12-13 5 → 2026-12-15 5（+0）
+2026-12-13 5 → 2026-12-16 8（+3）
 
 
 ---

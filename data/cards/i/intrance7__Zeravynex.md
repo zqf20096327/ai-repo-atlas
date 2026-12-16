@@ -45,12 +45,12 @@ Zeravynex 是对 Windows PE（.exe/.dll）文件做静态恶意软件分析与�
 ```mermaid
 xychart-beta
     title "intrance7/Zeravynex 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 20（+0）
 
 
 ---

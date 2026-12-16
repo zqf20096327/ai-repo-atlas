@@ -1,6 +1,6 @@
 # demeyer1/Autobot
 
-⭐ 26 · Shell · MIT · 推送 2026-10-02 · [GitHub](https://github.com/demeyer1/Autobot) · [官网](https://demeyer1.github.io/Autobot/) · 组织维护
+⭐ 26 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/demeyer1/Autobot) · [官网](https://demeyer1.github.io/Autobot/) · 组织维护
 
 **在 Mac 上为 ChatGPT/Codex 加载的开源 agent harness**
 
@@ -46,12 +46,12 @@ MIT 开源项目（v0.5.0），以 agent harness 形式加载到 Mac 上 ChatGPT
 ```mermaid
 xychart-beta
     title "demeyer1/Autobot 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-10", "2026-12-16"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-11-16 24 → 2026-12-15 26（+2）
+2026-11-17 24 → 2026-12-16 26（+2）
 
 
 ---

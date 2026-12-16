@@ -1,6 +1,6 @@
 # JayceHuang/dsh-hxm-bdmx
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的本地模型插件：按配置推荐并一键运行模型**
 
@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的本地模型插件：检测电脑配置（苹果芯�
 
 ```mermaid
 xychart-beta
-    title "JayceHuang/dsh-hxm-bdmx 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 14 --> 22
-    line [15, 18, 21]
+    title "JayceHuang/dsh-hxm-bdmx 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 14 --> 24
+    line [15, 18, 21, 23]
 ```
 
-2026-12-13 15 → 2026-12-15 21（+6）
+2026-12-13 15 → 2026-12-16 23（+8）
 
 
 ---

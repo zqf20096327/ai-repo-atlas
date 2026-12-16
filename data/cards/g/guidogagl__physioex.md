@@ -1,6 +1,6 @@
 # guidogagl/physioex
 
-⭐ 34 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 组织维护
 
 **面向睡眠研究者的可解释睡眠分期深度学习 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guidogagl/physioex 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 30 --> 35
     line [31, 32, 33, 34, 34]
 ```
 
-2026-11-16 31 → 2026-12-15 34（+3）
+2026-11-17 31 → 2026-12-16 34（+3）
 
 
 ---

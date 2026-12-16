@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BAMresearch/automatic-sem-image-segmentation 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-12", "2026-12-15"]
+    title "BAMresearch/automatic-sem-image-segmentation 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 81 --> 87
-    line [82, 83, 85, 86]
+    line [82, 83, 85, 86, 86]
 ```
 
-2026-11-16 82 → 2026-12-15 86（+4）
+2026-11-17 82 → 2026-12-16 86（+4）
 
 
 ---

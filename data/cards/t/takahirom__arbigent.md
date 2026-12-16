@@ -1,6 +1,6 @@
 # takahirom/arbigent
 
-⭐ 659 · Kotlin · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/takahirom/arbigent) · 个人维护
+⭐ 661 · Kotlin · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/takahirom/arbigent) · 个人维护
 
 **面向 QA 与开发者的 Android/iOS/Web 应用 AI Agent 测试框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "takahirom/arbigent 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 656 --> 660
-    line [658, 657, 658, 657, 658, 659]
+    title "takahirom/arbigent 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 656 --> 662
+    line [658, 657, 658, 657, 658, 659, 661]
 ```
 
-2026-11-16 658 → 2026-12-15 659（+1）
+2026-11-17 658 → 2026-12-16 661（+3）
 
 
 ---

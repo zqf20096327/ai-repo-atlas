@@ -1,6 +1,6 @@
 # WindustH/wish-web
 
-⭐ 11 · Vue · MIT · 推送 2026-12-13 · [GitHub](https://github.com/WindustH/wish-web) · 个人维护 · 中文 README
+⭐ 11 · Vue · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WindustH/wish-web) · 个人维护 · 中文 README
 
 **AI agent harness Wish 的跨设备 Web 界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WindustH/wish-web 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

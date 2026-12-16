@@ -1,6 +1,6 @@
 # duongngocbinh56599-ui/local-llm-lab
 
-⭐ 93 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/duongngocbinh56599-ui/local-llm-lab) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/duongngocbinh56599-ui/local-llm-lab) · 个人维护
 
 **本地 LLM 部署规划与基准测试 CLI，判断模型能否装进内存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duongngocbinh56599-ui/local-llm-lab 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 86 --> 94
+    line [93, 87]
 ```
 
-2026-11-16 93 → 2026-12-15 93（+0）
+2026-11-17 93 → 2026-12-16 87（-6）
 
 
 ---

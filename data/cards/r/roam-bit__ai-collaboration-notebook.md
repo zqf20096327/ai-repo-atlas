@@ -1,6 +1,6 @@
 # roam-bit/ai-collaboration-notebook
 
-⭐ 127 · MIT · 推送 2026-06-25 · [GitHub](https://github.com/roam-bit/ai-collaboration-notebook) · 个人维护 · 中文 README
+⭐ 116 · MIT · 推送 2026-06-25 · [GitHub](https://github.com/roam-bit/ai-collaboration-notebook) · 个人维护 · 中文 README
 
 **让 AI 记错题、自我迭代的协作机制与错题本文档框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roam-bit/ai-collaboration-notebook 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 126 --> 128
-    line [127, 127]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 115 --> 128
+    line [127, 116]
 ```
 
-2026-11-16 127 → 2026-12-15 127（+0）
+2026-11-17 127 → 2026-12-16 116（-11）
 
 
 ---

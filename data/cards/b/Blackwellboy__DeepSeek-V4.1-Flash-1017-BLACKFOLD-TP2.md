@@ -1,6 +1,6 @@
 # Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2) · [官网](https://huggingface.co/BlackwellBoy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-EXL3-2.9bpw-TP2) · 个人维护
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2) · [官网](https://huggingface.co/BlackwellBoy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-EXL3-2.9bpw-TP2) · 个人维护
 
 **在双 DGX Spark 上运行 DeepSeek-V4.1-Flash 的 TP2 部署配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 62 --> 67
-    line [63, 64, 65, 66, 65, 65]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 65, 66, 65, 67]
 ```
 
-2026-11-22 63 → 2026-12-15 65（+2）
+2026-11-22 63 → 2026-12-16 67（+4）
 
 
 ---

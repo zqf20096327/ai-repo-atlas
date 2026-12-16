@@ -1,6 +1,6 @@
 # WhaleCrochet/Claude-Codex-Multi-Agent-Runner
 
-⭐ 62 · 推送 2026-12-11 · [GitHub](https://github.com/WhaleCrochet/Claude-Codex-Multi-Agent-Runner) · 个人维护
+⭐ 58 · 推送 2026-12-11 · [GitHub](https://github.com/WhaleCrochet/Claude-Codex-Multi-Agent-Runner) · 个人维护
 
 **并行运行多个 AI 编码 agent 的桌面启动器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WhaleCrochet/Claude-Codex-Multi-Agent-Runner 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 61 --> 64
-    line [63, 62, 62]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 57 --> 64
+    line [63, 62, 58]
 ```
 
-2026-12-13 63 → 2026-12-15 62（-1）
+2026-12-13 63 → 2026-12-16 58（-5）
 
 
 ---

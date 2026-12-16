@@ -1,6 +1,6 @@
 # RantAI-dev/peregrine
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/RantAI-dev/peregrine) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/RantAI-dev/peregrine) · 组织维护
 
 **面向开发者/终端用户的 CPU 端语言模型推理引擎（Rust/GGUF）**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "RantAI-dev/peregrine 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-15 3（+0）
+2026-11-17 3 → 2026-12-16 3（+0）
 
 
 ---

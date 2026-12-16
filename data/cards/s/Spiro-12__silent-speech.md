@@ -1,6 +1,6 @@
 # Spiro-12/silent-speech
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Spiro-12/silent-speech) · [官网](https://spiro-12.github.io/silent-speech/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Spiro-12/silent-speech) · [官网](https://spiro-12.github.io/silent-speech/) · 个人维护
 
 **用 AirPods 运动传感器在 Mac 上无声识别默念句子的辅助工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Spiro-12/silent-speech 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 4（+1）
 
 
 ---

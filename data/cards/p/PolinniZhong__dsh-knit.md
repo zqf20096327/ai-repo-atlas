@@ -1,6 +1,6 @@
 # PolinniZhong/dsh-knit
 
-⭐ 49 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PolinniZhong/dsh-knit) · [官网](https://www.npmjs.com/package/dsh-knit) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PolinniZhong/dsh-knit) · [官网](https://www.npmjs.com/package/dsh-knit) · 个人维护 · 中文 README
 
 **给 AI 编码 Agent 用的本地任务上下文检索与追踪插件**
 
@@ -46,12 +46,12 @@ DSH 的一个插件，扫描整个工作区的文档、代码与媒体，按当�
 ```mermaid
 xychart-beta
     title "PolinniZhong/dsh-knit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 43 --> 50
+    line [49, 44]
 ```
 
-2026-11-16 49 → 2026-12-15 49（+0）
+2026-11-17 49 → 2026-12-16 44（-5）
 
 
 ---

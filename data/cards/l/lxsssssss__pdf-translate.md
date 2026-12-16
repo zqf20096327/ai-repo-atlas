@@ -1,6 +1,6 @@
 # lxsssssss/pdf-translate
 
-⭐ 92 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lxsssssss/pdf-translate) · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lxsssssss/pdf-translate) · 个人维护 · 中文 README
 
 **为 AI Agent 提供高保真 PDF 翻译技能：还原排版并自动审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lxsssssss/pdf-translate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 81 --> 93
+    line [92, 82]
 ```
 
-2026-11-16 92 → 2026-12-15 92（+0）
+2026-11-17 92 → 2026-12-16 82（-10）
 
 
 ---

@@ -1,6 +1,6 @@
 # everyinfra/jev-radar
 
-⭐ 41 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
+⭐ 41 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
 
 **面向开发者的 Jev 生态追踪器：3,844 条分级验证条目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "everyinfra/jev-radar 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    title "everyinfra/jev-radar 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-15", "2026-12-16"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-11-16 39 → 2026-12-15 41（+2）
+2026-11-17 39 → 2026-12-16 41（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide
 
-⭐ 51 · 推送 2026-12-09 · [GitHub](https://github.com/mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 76 · 推送 2026-12-09 · [GitHub](https://github.com/mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的海外云服务虚拟信用卡使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 55
-    line [4, 21, 43, 51, 51]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 0 --> 83
+    line [4, 21, 43, 51, 76]
 ```
 
-2026-12-10 4 → 2026-12-15 51（+47）
+2026-12-10 4 → 2026-12-16 76（+72）
 
 
 ---

@@ -1,6 +1,6 @@
 # r1c7/CluxMate
 
-⭐ 140 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/r1c7/CluxMate) · 个人维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/r1c7/CluxMate) · 个人维护 · 中文 README
 
 **给开发者的 AI 编码代理：一个 Python 核心，三种前端**
 
@@ -47,12 +47,12 @@ CluxMate 是一个读取代码库、规划变更、编辑文件、执行命令�
 ```mermaid
 xychart-beta
     title "r1c7/CluxMate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 139 --> 141
-    line [140, 140]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 107 --> 143
+    line [140, 110]
 ```
 
-2026-11-16 140 → 2026-12-15 140（+0）
+2026-11-17 140 → 2026-12-16 110（-30）
 
 
 ---

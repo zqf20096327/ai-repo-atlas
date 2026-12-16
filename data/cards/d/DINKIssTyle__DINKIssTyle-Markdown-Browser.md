@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DINKIssTyle/DINKIssTyle-Markdown-Browser 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-16 43 → 2026-12-15 43（+0）
+2026-11-17 43 → 2026-12-16 43（+0）
 
 
 ---

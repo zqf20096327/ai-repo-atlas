@@ -1,6 +1,6 @@
 # Sun-Shun/OpenUsage
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sun-Shun/OpenUsage) · [官网](https://github.com/Sun-Shun/OpenUsage/releases) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sun-Shun/OpenUsage) · [官网](https://github.com/Sun-Shun/OpenUsage/releases) · 个人维护 · 中文 README
 
 **macOS/Linux 桌面悬浮窗：汇总本地 AI 编码工具的用量**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sun-Shun/OpenUsage 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "Sun-Shun/OpenUsage 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-07 3 → 2026-12-15 4（+1）
+2026-12-07 3 → 2026-12-16 5（+2）
 
 
 ---

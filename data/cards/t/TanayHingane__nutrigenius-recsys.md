@@ -1,6 +1,6 @@
 # TanayHingane/nutrigenius-recsys
 
-⭐ 62 · Python · 推送 2026-12-02 · [GitHub](https://github.com/TanayHingane/nutrigenius-recsys) · [官网](https://nutrigenius-recsys.onrender.com) · 个人维护
+⭐ 60 · Python · 推送 2026-12-02 · [GitHub](https://github.com/TanayHingane/nutrigenius-recsys) · [官网](https://nutrigenius-recsys.onrender.com) · 个人维护
 
 **印度食谱搜索基准：对比关键词、TF-IDF 与 MiniLM 排序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TanayHingane/nutrigenius-recsys 星数(近 9 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 32 --> 64
-    line [34, 47, 49, 53, 57, 60, 61, 62, 62]
+    line [34, 47, 49, 53, 57, 60, 61, 62, 60]
 ```
 
-2026-12-04 34 → 2026-12-15 62（+28）
+2026-12-04 34 → 2026-12-16 60（+26）
 
 
 ---

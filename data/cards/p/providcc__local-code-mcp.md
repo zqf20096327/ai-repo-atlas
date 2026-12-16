@@ -1,6 +1,6 @@
 # providcc/local-code-mcp
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/providcc/local-code-mcp) · [官网](https://www.npmjs.com/package/local-code-mcp) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/providcc/local-code-mcp) · [官网](https://www.npmjs.com/package/local-code-mcp) · 个人维护
 
 **为 Gemini App 等本地编码代理提供全盘文件与 shell 访问的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "providcc/local-code-mcp 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-12 4 → 2026-12-15 4（+0）
+2026-12-12 4 → 2026-12-16 5（+1）
 
 
 ---

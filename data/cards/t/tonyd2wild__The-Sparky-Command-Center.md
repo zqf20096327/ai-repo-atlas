@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tonyd2wild/The-Sparky-Command-Center 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
+    title "tonyd2wild/The-Sparky-Command-Center 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-15", "2026-12-16"]
     y-axis "stars" 47 --> 51
-    line [48, 49, 50]
+    line [48, 49, 50, 50]
 ```
 
-2026-11-16 48 → 2026-12-15 50（+2）
+2026-11-17 48 → 2026-12-16 50（+2）
 
 
 ---

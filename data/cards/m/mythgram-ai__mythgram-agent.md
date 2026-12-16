@@ -1,6 +1,6 @@
 # mythgram-ai/mythgram-agent
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mythgram-ai/mythgram-agent) · [官网](https://mythgram-ai.github.io/mythgram-agent/) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mythgram-ai/mythgram-agent) · [官网](https://mythgram-ai.github.io/mythgram-agent/) · 组织维护
 
 **可自托管的通用个人 AI agent 工作台：聊天、工具执行与自动化**
 
@@ -47,12 +47,12 @@ Mythgram Agent 是一个本地运行的通用 AI 助手与执行型 agent 工作
 ```mermaid
 xychart-beta
     title "mythgram-ai/mythgram-agent 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 24, 24]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 21 --> 26
+    line [24, 25, 24, 22]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 22（-2）
 
 
 ---

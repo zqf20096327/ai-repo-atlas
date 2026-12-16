@@ -1,6 +1,6 @@
 # Dicklesworthstone/franken_whisper
 
-⭐ 99 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
+⭐ 100 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
 **Agent-first Rust 语音识别栈：统一接口运行多 Whisper 后端并产出转录**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/franken_whisper 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 96 --> 100
-    line [97, 98, 99, 99]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 96 --> 101
+    line [97, 98, 99, 100]
 ```
 
-2026-11-16 97 → 2026-12-15 99（+2）
+2026-11-17 97 → 2026-12-16 100（+3）
 
 
 ---

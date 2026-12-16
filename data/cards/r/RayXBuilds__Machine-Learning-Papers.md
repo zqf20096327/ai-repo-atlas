@@ -1,6 +1,6 @@
 # RayXBuilds/Machine-Learning-Papers
 
-⭐ 72 · Python · 推送 2026-12-14 · [GitHub](https://github.com/RayXBuilds/Machine-Learning-Papers) · 个人维护 · 中文 README
+⭐ 72 · Python · 推送 2026-12-15 · [GitHub](https://github.com/RayXBuilds/Machine-Learning-Papers) · 个人维护 · 中文 README
 
 **机器学习论文中文导读与历史资料库（155 篇导读）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RayXBuilds/Machine-Learning-Papers 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-11-16 71 → 2026-12-15 72（+1）
+2026-11-17 71 → 2026-12-16 72（+1）
 
 
 ---

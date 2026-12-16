@@ -1,6 +1,6 @@
 # b-ostrov/precog-kv-llama
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/b-ostrov/precog-kv-llama) · [官网](https://huggingface.co/B-ostrov/PreCogKV-v1.0-Decider4B-Qwen38) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 llama.cpp 提供 KV-cache 直接注入与结构化预填充加速的模块集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

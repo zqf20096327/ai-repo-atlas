@@ -1,6 +1,6 @@
 # zakariaf/Flutter-Skills
 
-⭐ 77 · Dart · MIT · 推送 2026-09-23 · [GitHub](https://github.com/zakariaf/Flutter-Skills) · [官网](https://zakaria.dev/Flutter-Skills/) · 个人维护
+⭐ 78 · Dart · MIT · 推送 2026-09-23 · [GitHub](https://github.com/zakariaf/Flutter-Skills) · [官网](https://zakaria.dev/Flutter-Skills/) · 个人维护
 
 **面向 AI 编码代理的 Flutter 工程技能集（40 个 SKILL.md）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zakariaf/Flutter-Skills 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 66 --> 78
-    line [67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77]
+    title "zakariaf/Flutter-Skills 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 66 --> 79
+    line [67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-11-16 67 → 2026-12-15 77（+10）
+2026-11-17 67 → 2026-12-16 78（+11）
 
 
 ---

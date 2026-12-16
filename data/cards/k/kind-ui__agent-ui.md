@@ -1,6 +1,6 @@
 # kind-ui/agent-ui
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kind-ui/agent-ui) · [官网](https://kindui.dev/docs/agent-ui/) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kind-ui/agent-ui) · [官网](https://kindui.dev/docs/agent-ui/) · 组织维护
 
 **面向 React/Web Components 的 agent 界面组件库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kind-ui/agent-ui 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-15"]
+    title "kind-ui/agent-ui 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 10
-    line [3, 4, 6, 7, 8, 9, 8]
+    line [3, 4, 6, 7, 8, 9, 8, 8]
 ```
 
-2026-11-22 3 → 2026-12-15 8（+5）
+2026-11-22 3 → 2026-12-16 8（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # omnifaces/claude-faces-expert
 
-⭐ 32 · Shell · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/omnifaces/claude-faces-expert) · 组织维护
+⭐ 32 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/omnifaces/claude-faces-expert) · 组织维护
 
 **为 Claude Code 注入 Jakarta Faces 知识库的知识包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "omnifaces/claude-faces-expert 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-02", "2026-12-16"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-16 30 → 2026-12-15 32（+2）
+2026-11-17 30 → 2026-12-16 32（+2）
 
 
 ---

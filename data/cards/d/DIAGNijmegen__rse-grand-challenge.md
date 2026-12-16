@@ -1,6 +1,6 @@
 # DIAGNijmegen/rse-grand-challenge
 
-⭐ 198 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DIAGNijmegen/rse-grand-challenge) · [官网](https://grand-challenge.org) · 组织维护
+⭐ 198 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DIAGNijmegen/rse-grand-challenge) · [官网](https://grand-challenge.org) · 组织维护
 
 **生物医学影像机器学习方案协作开发平台**
 
@@ -46,12 +46,12 @@ grand-challenge.org 是一个面向生物医学影像机器学习方案的端到
 ```mermaid
 xychart-beta
     title "DIAGNijmegen/rse-grand-challenge 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-10", "2026-12-16"]
     y-axis "stars" 194 --> 199
     line [195, 196, 198, 198]
 ```
 
-2026-11-16 195 → 2026-12-15 198（+3）
+2026-11-17 195 → 2026-12-16 198（+3）
 
 
 ---

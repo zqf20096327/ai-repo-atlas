@@ -1,6 +1,6 @@
 # voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher
 
-⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher) · 个人维护
+⭐ 59 · 推送 2026-12-11 · [GitHub](https://github.com/voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher) · 个人维护
 
 **在 NVIDIA/AMD/Intel GPU 上本地运行 GGUF 模型的桌面界面**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "voidpuffinlink/LlamaCpp-GGUF-Desktop-Launcher 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 63 --> 66
-    line [65, 64, 64]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 58 --> 66
+    line [65, 64, 59]
 ```
 
-2026-12-13 65 → 2026-12-15 64（-1）
+2026-12-13 65 → 2026-12-16 59（-6）
 
 
 ---

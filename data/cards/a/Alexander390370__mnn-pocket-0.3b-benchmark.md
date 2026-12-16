@@ -1,6 +1,6 @@
 # Alexander390370/mnn-pocket-0.3b-benchmark
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Alexander390370/mnn-pocket-0.3b-benchmark) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Alexander390370/mnn-pocket-0.3b-benchmark) · 个人维护 · 中文 README
 
 **端侧小模型 MNN-Pocket-0.3B 的 291 次调用实测评测报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alexander390370/mnn-pocket-0.3b-benchmark 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 4（+1）
 
 
 ---

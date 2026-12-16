@@ -1,6 +1,6 @@
 # ThetaCursed/ComfyUI-MOSSImageTextEncoder
 
-⭐ 56 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/ThetaCursed/ComfyUI-MOSSImageTextEncoder) · [官网](https://workflow.thetacursed.com) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/ThetaCursed/ComfyUI-MOSSImageTextEncoder) · [官网](https://workflow.thetacursed.com) · 个人维护
 
 **ComfyUI 节点：将参考图经 Qwen3.5-9B 视觉塔注入文本提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThetaCursed/ComfyUI-MOSSImageTextEncoder 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16"]
     y-axis "stars" 49 --> 57
-    line [50, 52, 53, 55, 56, 56]
+    line [50, 52, 53, 55, 56, 55]
 ```
 
-2026-11-16 50 → 2026-12-15 56（+6）
+2026-11-17 50 → 2026-12-16 55（+5）
 
 
 ---

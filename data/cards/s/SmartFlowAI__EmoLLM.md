@@ -1,6 +1,6 @@
 # SmartFlowAI/EmoLLM
 
-⭐ 1,802 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/SmartFlowAI/EmoLLM) · [官网](https://openxlab.org.cn/apps/detail/chg0901/EmoLLMV3.0) · 组织维护 · 中文 README
+⭐ 1,801 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/SmartFlowAI/EmoLLM) · [官网](https://openxlab.org.cn/apps/detail/chg0901/EmoLLMV3.0) · 组织维护 · 中文 README
 
 **面向心理健康辅导的开源中文大模型及微调/数据/评测全链路仓库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SmartFlowAI/EmoLLM 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15"]
+    title "SmartFlowAI/EmoLLM 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 1796 --> 1803
-    line [1799, 1797, 1798, 1799, 1800, 1801, 1800, 1801, 1802]
+    line [1799, 1797, 1798, 1799, 1800, 1801, 1800, 1801, 1802, 1801]
 ```
 
-2026-11-16 1,799 → 2026-12-15 1,802（+3）
+2026-11-17 1,799 → 2026-12-16 1,801（+2）
 
 
 ---

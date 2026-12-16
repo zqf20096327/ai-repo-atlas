@@ -1,6 +1,6 @@
 # ShaoDingBao/ComfyUI-MoBack
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
 
 **给视频换背景并保光照一致性的 ComfyUI 节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShaoDingBao/ComfyUI-MoBack 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 5 --> 34
-    line [7, 15, 21, 32]
+    title "ShaoDingBao/ComfyUI-MoBack 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 58
+    line [7, 15, 21, 32, 54]
 ```
 
-2026-12-12 7 → 2026-12-15 32（+25）
+2026-12-12 7 → 2026-12-16 54（+47）
 
 
 ---

@@ -1,6 +1,6 @@
 # husu/loom
 
-⭐ 262 · 推送 2026-05-28 · [GitHub](https://github.com/husu/loom) · [官网](https://loom.vegamo.cn) · 组织维护 · 中文 README
+⭐ 245 · 推送 2026-05-28 · [GitHub](https://github.com/husu/loom) · [官网](https://loom.vegamo.cn) · 组织维护 · 中文 README
 
 **用对话生成 JSON Schema 接口文档的 CLI 工具，含浏览与 Mock**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "husu/loom 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 261 --> 263
-    line [262, 262]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 244 --> 263
+    line [262, 245]
 ```
 
-2026-11-16 262 → 2026-12-15 262（+0）
+2026-11-17 262 → 2026-12-16 245（-17）
 
 
 ---

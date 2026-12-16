@@ -1,6 +1,6 @@
 # raimbekovm/cs231n-2025-notes
 
-⭐ 48 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/raimbekovm/cs231n-2025-notes) · [官网](https://raimbekovm.github.io/cs231n-2025-notes/) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/raimbekovm/cs231n-2025-notes) · [官网](https://raimbekovm.github.io/cs231n-2025-notes/) · 个人维护
 
 **Stanford CS231n 2025 课程深度学习讲义（非官方续写）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raimbekovm/cs231n-2025-notes 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 42 --> 49
-    line [43, 44, 45, 46, 47, 48, 48]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 42 --> 50
+    line [43, 44, 45, 46, 47, 48, 49]
 ```
 
-2026-11-16 43 → 2026-12-15 48（+5）
+2026-11-17 43 → 2026-12-16 49（+6）
 
 
 ---

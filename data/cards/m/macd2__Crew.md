@@ -1,6 +1,6 @@
 # macd2/Crew
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 个人维护
 
 **Hermes 插件：一条 /crew 消息变成看板上经证明完成的工作**
 
@@ -46,12 +46,12 @@ Hermes Agent 的多智能体看板插件：用户发送一条 /crew 消息后，
 ```mermaid
 xychart-beta
     title "macd2/Crew 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 20 --> 28
+    line [21, 22, 23, 24, 25, 27]
 ```
 
-2026-11-16 21 → 2026-12-15 25（+4）
+2026-11-17 21 → 2026-12-16 27（+6）
 
 
 ---

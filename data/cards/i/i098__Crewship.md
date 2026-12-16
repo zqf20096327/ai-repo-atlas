@@ -1,6 +1,6 @@
 # i098/Crewship
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/i098/Crewship) · [官网](https://crewship.si) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/i098/Crewship) · [官网](https://crewship.si) · 组织维护
 
 **在一台 Ubuntu VPS 上自托管并行运行 AI 编码 agent 的工具包**
 
@@ -46,12 +46,12 @@ Crewship 把一台 Ubuntu 服务器配置为自托管的 AI 编码 agent 服务�
 ```mermaid
 xychart-beta
     title "i098/Crewship 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-05", "2026-12-16"]
     y-axis "stars" 7 --> 11
     line [10, 9, 8, 10, 10]
 ```
 
-2026-10-30 10 → 2026-12-15 10（+0）
+2026-10-31 10 → 2026-12-16 10（+0）
 
 
 ---

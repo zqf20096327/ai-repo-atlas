@@ -1,6 +1,6 @@
 # kkollsga/kglite
 
-⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
+⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
 
 **给 LLM agent 用的嵌入式 Cypher 知识图谱库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kkollsga/kglite 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-05", "2026-12-16"]
     y-axis "stars" 77 --> 83
     line [78, 79, 80, 81, 82, 82]
 ```
 
-2026-11-16 78 → 2026-12-15 82（+4）
+2026-11-17 78 → 2026-12-16 82（+4）
 
 
 ---

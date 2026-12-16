@@ -1,6 +1,6 @@
 # JoseEstevez520/curio
 
-⭐ 14 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/JoseEstevez520/curio) · [官网](https://curio-landing-phi.vercel.app) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/JoseEstevez520/curio) · [官网](https://curio-landing-phi.vercel.app) · 个人维护
 
 **本地阅读伴侣：点击文中词汇即就地上下文解释**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JoseEstevez520/curio 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 14, 14]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 14, 15]
 ```
 
-2026-12-06 10 → 2026-12-15 14（+4）
+2026-12-06 10 → 2026-12-16 15（+5）
 
 
 ---

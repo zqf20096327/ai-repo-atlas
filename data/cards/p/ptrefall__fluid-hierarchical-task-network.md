@@ -1,6 +1,6 @@
 # ptrefall/fluid-hierarchical-task-network
 
-⭐ 461 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ptrefall/fluid-hierarchical-task-network) · 个人维护
+⭐ 462 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ptrefall/fluid-hierarchical-task-network) · 个人维护
 
 **C# 编写的 HTN 规划器库：为游戏 AI 生成任务分解计划**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ptrefall/fluid-hierarchical-task-network 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-16"]
     y-axis "stars" 459 --> 464
-    line [463, 462, 461, 460, 461, 461]
+    line [463, 462, 461, 460, 461, 462]
 ```
 
-2026-11-16 463 → 2026-12-15 461（-2）
+2026-11-17 463 → 2026-12-16 462（-1）
 
 
 ---

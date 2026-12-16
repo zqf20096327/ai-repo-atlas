@@ -1,6 +1,6 @@
 # Netxeo/skill-file-security
 
-⭐ 82 · JavaScript · 推送 2026-06-22 · [GitHub](https://github.com/Netxeo/skill-file-security) · [官网](https://security.ai-dev-skills.com/) · 组织维护
+⭐ 83 · JavaScript · 推送 2026-06-22 · [GitHub](https://github.com/Netxeo/skill-file-security) · [官网](https://security.ai-dev-skills.com/) · 组织维护
 
 **一条命令为 AI 编程助手注入 29 项安全检查技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Netxeo/skill-file-security 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 78 --> 83
-    line [79, 80, 81, 82, 82]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 78 --> 84
+    line [79, 80, 81, 82, 83]
 ```
 
-2026-11-16 79 → 2026-12-15 82（+3）
+2026-11-17 79 → 2026-12-16 83（+4）
 
 
 ---

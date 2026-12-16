@@ -1,6 +1,6 @@
 # light-and-ray/awesome-alternative-uis-for-comfyui
 
-⭐ 141 · 推送 2026-10-31 · [GitHub](https://github.com/light-and-ray/awesome-alternative-uis-for-comfyui) · 个人维护
+⭐ 142 · 推送 2026-10-31 · [GitHub](https://github.com/light-and-ray/awesome-alternative-uis-for-comfyui) · 个人维护
 
 **基于 ComfyUI 后端的替代 UI 收录清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "light-and-ray/awesome-alternative-uis-for-comfyui 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 135 --> 142
-    line [136, 138, 139, 140, 141, 141]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 135 --> 143
+    line [136, 138, 139, 140, 141, 142]
 ```
 
-2026-11-16 136 → 2026-12-15 141（+5）
+2026-11-17 136 → 2026-12-16 142（+6）
 
 
 ---

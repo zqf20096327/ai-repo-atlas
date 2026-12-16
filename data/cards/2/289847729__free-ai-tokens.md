@@ -1,6 +1,6 @@
 # 289847729/free-ai-tokens
 
-⭐ 5 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/289847729/free-ai-tokens) · [官网](https://x.com/GANGDANwangw/status/2126512318137999840) · 个人维护 · 中文 README
+⭐ 7 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/289847729/free-ai-tokens) · [官网](https://x.com/GANGDANwangw/status/2126512318137999840) · 个人维护 · 中文 README
 
 **为开发者追踪全网免费 AI 模型与 API 免费额度状态的清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "289847729/free-ai-tokens 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "289847729/free-ai-tokens 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-12-07 3 → 2026-12-15 5（+2）
+2026-12-07 3 → 2026-12-16 7（+4）
 
 
 ---

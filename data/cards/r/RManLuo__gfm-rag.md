@@ -1,6 +1,6 @@
 # RManLuo/gfm-rag
 
-⭐ 315 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/RManLuo/gfm-rag) · [官网](https://rmanluo.github.io/gfm-rag/) · 个人维护 · 中文 README
+⭐ 315 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RManLuo/gfm-rag) · [官网](https://rmanluo.github.io/gfm-rag/) · 个人维护 · 中文 README
 
 **面向开发者的图基础模型 RAG 检索框架，图上多跳推理检索文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RManLuo/gfm-rag 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-10", "2026-12-16"]
     y-axis "stars" 313 --> 316
     line [315, 314, 315, 315]
 ```
 
-2026-11-16 315 → 2026-12-15 315（+0）
+2026-11-17 315 → 2026-12-16 315（+0）
 
 
 ---

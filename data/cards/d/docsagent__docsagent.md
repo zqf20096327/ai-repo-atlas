@@ -1,6 +1,6 @@
 # docsagent/docsagent
 
-⭐ 580 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/docsagent/docsagent) · [官网](https://apps.apple.com/us/app/docsagent/id6829574595) · 组织维护
+⭐ 563 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/docsagent/docsagent) · [官网](https://apps.apple.com/us/app/docsagent/id6829574595) · 组织维护
 
 **MCP 服务器：让 AI agent 本地搜索 Zotero/Obsidian/Apple Notes**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "docsagent/docsagent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 579 --> 581
-    line [580, 580]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 562 --> 581
+    line [580, 563]
 ```
 
-2026-11-16 580 → 2026-12-15 580（+0）
+2026-11-17 580 → 2026-12-16 563（-17）
 
 
 ---

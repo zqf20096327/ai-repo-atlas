@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mila-iqia/ResearchTemplate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "mila-iqia/ResearchTemplate 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-11-16 54 → 2026-12-15 55（+1）
+2026-11-17 54 → 2026-12-16 55（+1）
 
 
 ---

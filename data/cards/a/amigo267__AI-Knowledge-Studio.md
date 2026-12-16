@@ -1,6 +1,6 @@
 # amigo267/AI-Knowledge-Studio
 
-⭐ 24 · 推送 2026-12-09 · [GitHub](https://github.com/amigo267/AI-Knowledge-Studio) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-12-09 · [GitHub](https://github.com/amigo267/AI-Knowledge-Studio) · 个人维护 · 中文 README
 
 **面向本地笔记用户的纯本机 RAG 知识库问答工具**
 
@@ -47,12 +47,12 @@ Windows 原生桌面客户端，约 40MB 单机运行，免 Docker/Python/向量
 ```mermaid
 xychart-beta
     title "amigo267/AI-Knowledge-Studio 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 17 --> 25
-    line [18, 19, 21, 23, 24, 24]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 17 --> 26
+    line [18, 19, 21, 23, 24, 25]
 ```
 
-2026-12-03 18 → 2026-12-15 24（+6）
+2026-12-03 18 → 2026-12-16 25（+7）
 
 
 ---

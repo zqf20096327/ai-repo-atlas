@@ -1,6 +1,6 @@
 # Unknownx007/DEDSEC-AI
 
-⭐ 14 · Python · 推送 2026-11-20 · [GitHub](https://github.com/Unknownx007/DEDSEC-AI) · 个人维护
+⭐ 15 · Python · 推送 2026-11-20 · [GitHub](https://github.com/Unknownx007/DEDSEC-AI) · 个人维护
 
 **面向安全/渗透人员的终端 CLI 黑帽人格 AI 聊天工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Unknownx007/DEDSEC-AI 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-16 11 → 2026-12-15 14（+3）
+2026-11-17 11 → 2026-12-16 15（+4）
 
 
 ---

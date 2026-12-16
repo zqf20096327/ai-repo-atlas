@@ -1,6 +1,6 @@
 # openstory-so/openstory
 
-⭐ 732 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/openstory-so/openstory) · [官网](https://openstory.so) · 组织维护
+⭐ 733 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/openstory-so/openstory) · [官网](https://openstory.so) · 组织维护
 
 **本地运行的开源 AI 影片生成工作室，脚本生成完整短片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openstory-so/openstory 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 725 --> 733
-    line [726, 727, 728, 729, 730, 731, 732, 732]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 725 --> 734
+    line [726, 727, 728, 729, 730, 731, 732, 733]
 ```
 
-2026-11-16 726 → 2026-12-15 732（+6）
+2026-11-17 726 → 2026-12-16 733（+7）
 
 
 ---

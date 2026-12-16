@@ -1,6 +1,6 @@
 # taoshidev/vanta-network
 
-⭐ 81 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/taoshidev/vanta-network) · [官网](https://taoshi.io) · 组织维护
+⭐ 81 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/taoshidev/vanta-network) · [官网](https://taoshi.io) · 组织维护
 
 **给量化/深度学习交易者的 Bittensor 交易信号激励网络**
 
@@ -46,12 +46,12 @@ Taoshi 开发的 Bittensor 子网代码：矿工运行量化或深度学习交�
 ```mermaid
 xychart-beta
     title "taoshidev/vanta-network 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-16"]
     y-axis "stars" 75 --> 82
     line [76, 77, 78, 80, 81, 81]
 ```
 
-2026-11-16 76 → 2026-12-15 81（+5）
+2026-11-17 76 → 2026-12-16 81（+5）
 
 
 ---

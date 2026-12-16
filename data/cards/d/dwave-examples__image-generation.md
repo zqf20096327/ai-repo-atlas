@@ -1,6 +1,6 @@
 # dwave-examples/image-generation
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/dwave-examples/image-generation) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dwave-examples/image-generation) · 组织维护
 
 **量子-经典混合示例：用 DVAE+GRBM 在 MNIST 上生成手写数字图像**
 
@@ -46,12 +46,12 @@ D-Wave 官方示例仓库，演示混合量子-经典机器学习架构：经典
 ```mermaid
 xychart-beta
     title "dwave-examples/image-generation 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-16 27 → 2026-12-15 27（+0）
+2026-11-17 27 → 2026-12-16 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # willianpinho/large-file-mcp
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/willianpinho/large-file-mcp) · [官网](https://large-file-mcp.dev.willianpinho.com) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/willianpinho/large-file-mcp) · [官网](https://large-file-mcp.dev.willianpinho.com) · 个人维护
 
 **给 AI 客户端处理大文件的 MCP 服务器：分块/搜索/流式读取**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，向 Claude Code、Claude Desktop、Cursor�
 ```mermaid
 xychart-beta
     title "willianpinho/large-file-mcp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

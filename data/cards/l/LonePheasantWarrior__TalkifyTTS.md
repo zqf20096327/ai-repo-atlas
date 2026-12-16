@@ -1,6 +1,6 @@
 # LonePheasantWarrior/TalkifyTTS
 
-⭐ 428 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LonePheasantWarrior/TalkifyTTS) · [官网](https://gitee.com/LonePheasantWarrior/talkify) · 个人维护 · 中文 README
+⭐ 431 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LonePheasantWarrior/TalkifyTTS) · [官网](https://gitee.com/LonePheasantWarrior/talkify) · 个人维护 · 中文 README
 
 **Android TTS 引擎：聚合云端大模型与离线本地语音合成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LonePheasantWarrior/TalkifyTTS 星数(近 16 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 400 --> 430
-    line [402, 403, 406, 407, 408, 409, 410, 414, 416, 419, 422, 424, 423, 425, 426, 428]
+    title "LonePheasantWarrior/TalkifyTTS 星数(近 17 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 400 --> 433
+    line [402, 403, 406, 407, 408, 409, 410, 414, 416, 419, 422, 424, 423, 425, 426, 428, 431]
 ```
 
-2026-11-16 402 → 2026-12-15 428（+26）
+2026-11-17 402 → 2026-12-16 431（+29）
 
 
 ---

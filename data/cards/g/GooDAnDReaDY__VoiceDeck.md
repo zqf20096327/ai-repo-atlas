@@ -1,6 +1,6 @@
 # GooDAnDReaDY/VoiceDeck
 
-⭐ 3 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
 
 **Windows/Linux 离线语音输入工具：本地识别、翻译与文本润色**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GooDAnDReaDY/VoiceDeck 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

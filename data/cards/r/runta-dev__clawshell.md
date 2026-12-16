@@ -1,6 +1,6 @@
 # runta-dev/clawshell
 
-⭐ 354 · Rust · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/runta-dev/clawshell) · [官网](https://clawshell.org) · 组织维护
+⭐ 355 · Rust · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/runta-dev/clawshell) · [官网](https://clawshell.org) · 组织维护
 
 **为 OpenClaw/Hermes Agent 代理 LLM API 的安全网关，保护密钥与拦截 PII**
 
@@ -46,12 +46,12 @@ Rust 编写的安全特权代理进程，部署在 OpenClaw/Hermes Agent 与上�
 ```mermaid
 xychart-beta
     title "runta-dev/clawshell 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 349 --> 355
-    line [351, 350, 351, 352, 353, 354, 354]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 349 --> 356
+    line [351, 350, 351, 352, 353, 354, 355]
 ```
 
-2026-11-16 351 → 2026-12-15 354（+3）
+2026-11-17 351 → 2026-12-16 355（+4）
 
 
 ---

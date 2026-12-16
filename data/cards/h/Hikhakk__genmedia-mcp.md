@@ -1,6 +1,6 @@
 # Hikhakk/genmedia-mcp
 
-⭐ 110 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Hikhakk/genmedia-mcp) · [官网](https://docs.higgsfield.ai/docs) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Hikhakk/genmedia-mcp) · [官网](https://docs.higgsfield.ai/docs) · 个人维护
 
 **本地 MCP 服务器：让 MCP 客户端调用 Higgsfield 等图像视频生成 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hikhakk/genmedia-mcp 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 109 --> 112
-    line [111, 110, 110]
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 108 --> 112
+    line [111, 110, 109]
 ```
 
-2026-12-05 111 → 2026-12-15 110（-1）
+2026-12-05 111 → 2026-12-16 109（-2）
 
 
 ---

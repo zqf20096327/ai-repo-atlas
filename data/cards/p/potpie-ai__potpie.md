@@ -1,10 +1,10 @@
 # potpie-ai/potpie
 
-⭐ 5,814 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/potpie-ai/potpie) · [官网](https://potpie.ai) · 组织维护
+⭐ 5,816 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/potpie-ai/potpie) · [官网](https://potpie.ai) · 组织维护
 
-**把代码库与研发流程索引为 AI agent 上下文图谱的 CLI 工具**
+**为开发者提供本地代码上下文图的 CLI，供编码 agent 读写**
 
-面向开发者的 CLI 工具：将代码结构、决策、源码历史、团队知识与工程工作流索引为可被 AI agent 使用的上下文图谱，使 agent 能基于项目上下文回答问题、规划改动、调试与写代码。通过 uv/pip 从 PyPI 安装，setup 向导配置本地存储、守护进程与 agent 技能；支持 GitHub/Linear/Jira/Confluence 集成，并为 Claude Code、OpenAI Codex、Cursor、OpenCode 等编码 harness 安装技能。提供 resolve/search/record/graph 等命令与本地 Web 图谱浏览器。采用 CLI-first 架构，部分功能（potpie login）为账号托管型。
+Potpie 是一个本地运行的 CLI：为每个项目在机器上维护一张上下文图（context graph），将代码与决策、历史修复、负责人、约定等事实关联，每条事实保留来源引用。安装时通过 setup 向导创建 `~/.potpie` 目录、内置图数据库与本地守护进程，并为编码 agent 安装 skills，使 Claude Code、Codex、Cursor、OpenCode 在任务前读取图、任务后记录所学。提供图浏览器 UI、resolve/search/record 等命令，以及 GitHub、Linear、Jira、Confluence 集成；本地使用无需账号，团队共享需配置托管主机。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 把代码库、决策与团队知识索引为上下文图谱
-- potpie resolve 按任务拉取 agent 所需上下文
-- GitHub/Linear/Jira/Confluence 集成索引
-- 为 Claude Code/OpenAI Codex/Cursor/OpenCode 安装技能
-- 本地守护进程提供 Web 图谱浏览器
+- 为每个项目在本地存储上下文图，事实条目带来源引用
+- 为 Claude Code、Codex、Cursor、OpenCode 安装 skills 并自动读写图
+- 提供 `potpie ui` 图浏览器与 resolve/search/record 等命令
+- 支持 GitHub、Linear、Jira、Confluence 集成，agent 可读取其数据
 
 ## 适用场景
 
-- 为编码 agent 提供项目专属上下文
-- 在 AI 辅助开发前按任务检索相关文件与决策记录
-- 沉淀团队工程决策供 agent 查询
+- 让编码 agent 在动工前获取仓库决策、修复历史与约定
+- 沉淀项目知识供团队与 agent 后续任务复用
+- 浏览项目实体之间的关系图
+- 通过 agent 记录开发过程中的决策与偏好
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: Potpie turns your codebase and software development lifecycle into a living context graph for AI agents.
-> L12: It indexes code, structure, decisions, source history, team knowledge and engineering workflows, so agents can answ
+> L11: Potpie is a CLI that stores a context graph for each project on your machine. The graph links code to the decisions
+> L31: The wizard creates the Potpie home directory (`~/.potpie`), provisions the local graph database, and starts the dae
+> L103: ## Architecture
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "potpie-ai/potpie 星数(近 17 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 5796 --> 5817
-    line [5802, 5800, 5799, 5798, 5797, 5801, 5804, 5805, 5806, 5809, 5810, 5811, 5812, 5816, 5815, 5814, 5814]
+    line [5802, 5800, 5799, 5798, 5797, 5801, 5804, 5805, 5806, 5809, 5810, 5811, 5812, 5816, 5815, 5814, 5816]
 ```
 
-2026-11-16 5,802 → 2026-12-15 5,814（+12）
+2026-11-17 5,802 → 2026-12-16 5,816（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `3bdb47897e6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `813595845ecb` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # regents-ai/cloak
 
-⭐ 12 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
+⭐ 14 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
 
 **macOS 菜单栏应用：本地离线 AI 推理与密钥脱敏代理网关**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "regents-ai/cloak 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 13
-    line [4, 5, 6, 9, 10, 12]
+    title "regents-ai/cloak 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 15
+    line [4, 5, 6, 9, 10, 12, 14]
 ```
 
-2026-12-03 4 → 2026-12-15 12（+8）
+2026-12-03 4 → 2026-12-16 14（+10）
 
 
 ---

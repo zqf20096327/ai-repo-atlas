@@ -1,6 +1,6 @@
 # Rath-Team/OpenRath
 
-⭐ 955 · Python · BSD-3-Clause · 推送 2026-09-28 · [GitHub](https://github.com/Rath-Team/OpenRath) · [官网](https://www.openrath.com/) · 组织维护 · 中文 README
+⭐ 944 · Python · BSD-3-Clause · 推送 2026-09-28 · [GitHub](https://github.com/Rath-Team/OpenRath) · [官网](https://www.openrath.com/) · 组织维护 · 中文 README
 
 **多智能体多会话运行时框架：像 PyTorch 一样组合 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rath-Team/OpenRath 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 953 --> 958
-    line [957, 956, 955, 954, 955, 955]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 943 --> 958
+    line [957, 956, 955, 954, 955, 944]
 ```
 
-2026-11-16 957 → 2026-12-15 955（-2）
+2026-11-17 957 → 2026-12-16 944（-13）
 
 
 ---

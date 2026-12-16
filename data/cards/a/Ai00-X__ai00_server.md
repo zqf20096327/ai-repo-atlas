@@ -1,6 +1,6 @@
 # Ai00-X/ai00_server
 
-⭐ 624 · Rust · MIT · 推送 2026-06-09 · [GitHub](https://github.com/Ai00-X/ai00_server) · [官网](https://ai00-x.github.io/ai00_server/) · 组织维护 · 中文 README
+⭐ 625 · Rust · MIT · 推送 2026-06-09 · [GitHub](https://github.com/Ai00-X/ai00_server) · [官网](https://ai00-x.github.io/ai00_server/) · 组织维护 · 中文 README
 
 **基于 Vulkan 的 RWKV 推理 API 服务器，兼容 OpenAI 接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ai00-X/ai00_server 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 623 --> 625
-    line [624, 624]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 623 --> 626
+    line [624, 625]
 ```
 
-2026-11-16 624 → 2026-12-15 624（+0）
+2026-11-17 624 → 2026-12-16 625（+1）
 
 
 ---

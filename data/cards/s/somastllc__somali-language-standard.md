@@ -1,6 +1,6 @@
 # somastllc/somali-language-standard
 
-⭐ 109 · Rust · MIT · 推送 2026-10-28 · [GitHub](https://github.com/somastllc/somali-language-standard) · [官网](https://www.goobolabs.so) · 组织维护
+⭐ 109 · Rust · MIT · 推送 2026-10-28 · [GitHub](https://github.com/somastllc/somali-language-standard) · [官网](https://www.somast.so) · 组织维护
 
 **索马里语的开放机器可读标准（正字法/语法/术语/AI资源）**
 
@@ -46,12 +46,12 @@ SLS 为索马里语定义正字法、语法、术语、翻译指南与 AI/基准
 ```mermaid
 xychart-beta
     title "somastllc/somali-language-standard 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-16 109 → 2026-12-15 109（+0）
+2026-11-17 109 → 2026-12-16 109（+0）
 
 
 ---

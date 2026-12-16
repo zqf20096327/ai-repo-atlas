@@ -1,6 +1,6 @@
 # Burgstall-labs/ComfyUI-SpEdE
 
-⭐ 46 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/Burgstall-labs/ComfyUI-SpEdE) · 组织维护
+⭐ 47 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/Burgstall-labs/ComfyUI-SpEdE) · 组织维护
 
 **高斯泼溅场景物体编辑引擎：点击后移除/替换/提取 3D 对象**
 
@@ -45,13 +45,13 @@ ComfyUI 节点包加本地 Web Studio：在 3D 高斯泼溅（3DGS）场景中�
 
 ```mermaid
 xychart-beta
-    title "Burgstall-labs/ComfyUI-SpEdE 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 37 --> 47
-    line [38, 40, 42, 43, 45, 46]
+    title "Burgstall-labs/ComfyUI-SpEdE 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 37 --> 48
+    line [38, 40, 42, 43, 45, 46, 47]
 ```
 
-2026-11-16 38 → 2026-12-15 46（+8）
+2026-11-17 38 → 2026-12-16 47（+9）
 
 
 ---

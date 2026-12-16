@@ -1,6 +1,6 @@
 # oxmumu3/ui-deslop
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oxmumu3/ui-deslop) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oxmumu3/ui-deslop) · 个人维护 · 中文 README
 
 **给 coding agent 用的 UI AI 味审计 Skill 与独立提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oxmumu3/ui-deslop 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 5（+2）
 
 
 ---

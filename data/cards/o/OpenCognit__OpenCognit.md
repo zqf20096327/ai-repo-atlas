@@ -1,6 +1,6 @@
 # OpenCognit/OpenCognit
 
-⭐ 179 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
+⭐ 178 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
 
 **本地一窗口并排运行多个编程 agent 的桌面编排器**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，把 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等
 
 ```mermaid
 xychart-beta
-    title "OpenCognit/OpenCognit 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-15"]
+    title "OpenCognit/OpenCognit 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 0 --> 196
-    line [4, 160, 179]
+    line [4, 160, 179, 178]
 ```
 
-2026-11-30 4 → 2026-12-15 179（+175）
+2026-11-30 4 → 2026-12-16 178（+174）
 
 
 ---

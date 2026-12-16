@@ -1,6 +1,6 @@
 # Pixfanthav/Kroma
 
-⭐ 22 · Kotlin · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Pixfanthav/Kroma) · 个人维护
+⭐ 30 · Kotlin · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Pixfanthav/Kroma) · 个人维护
 
 **在骁龙手机 NPU 上离线运行图像生成模型的安卓应用**
 
@@ -44,13 +44,13 @@ Android 应用，通过自研 NPU 引擎 Kengine 在骁龙手机上以 fp16 或 
 
 ```mermaid
 xychart-beta
-    title "Pixfanthav/Kroma 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 23
-    line [3, 6, 10, 15, 22]
+    title "Pixfanthav/Kroma 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1 --> 32
+    line [3, 6, 10, 15, 22, 30]
 ```
 
-2026-12-10 3 → 2026-12-15 22（+19）
+2026-12-10 3 → 2026-12-16 30（+27）
 
 
 ---

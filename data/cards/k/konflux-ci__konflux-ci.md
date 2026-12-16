@@ -1,6 +1,6 @@
 # konflux-ci/konflux-ci
 
-⭐ 232 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/konflux-ci/konflux-ci) · [官网](https://konflux-ci.dev/) · 组织维护
+⭐ 234 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/konflux-ci/konflux-ci) · [官网](https://konflux-ci.dev/) · 组织维护
 
 **Kubernetes 原生 CI/CD 平台：构建、测试与发布可信软件制品**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "konflux-ci/konflux-ci 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 225 --> 233
-    line [226, 229, 230, 231, 232, 232]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 225 --> 235
+    line [226, 229, 230, 231, 232, 234]
 ```
 
-2026-11-16 226 → 2026-12-15 232（+6）
+2026-11-17 226 → 2026-12-16 234（+8）
 
 
 ---

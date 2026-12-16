@@ -1,6 +1,6 @@
 # singjc/redeem
 
-⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/singjc/redeem) · 个人维护
+⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/singjc/redeem) · 个人维护
 
 **质谱蛋白质组学深度学习模型库（Rust），预测肽段性质**
 
@@ -45,12 +45,12 @@ Rust workspace 形式的质谱蛋白质组学库，提供基于 candle 的深度
 ```mermaid
 xychart-beta
     title "singjc/redeem 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # d-ouyang/mcd-worth-it
 
-⭐ 106 · HTML · MIT · 推送 2026-10-13 · [GitHub](https://github.com/d-ouyang/mcd-worth-it) · [官网](https://github.com/d-ouyang/mcd-worth-it/) · 个人维护 · 中文 README
+⭐ 99 · HTML · MIT · 推送 2026-10-13 · [GitHub](https://github.com/d-ouyang/mcd-worth-it) · [官网](https://github.com/d-ouyang/mcd-worth-it/) · 个人维护 · 中文 README
 
 **麦当劳 MCP 权益精算 Skill：按档口与账户权益实时核价点单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d-ouyang/mcd-worth-it 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 104 --> 107
-    line [106, 105, 106, 106]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 98 --> 107
+    line [106, 105, 106, 99]
 ```
 
-2026-11-16 106 → 2026-12-15 106（+0）
+2026-11-17 106 → 2026-12-16 99（-7）
 
 
 ---

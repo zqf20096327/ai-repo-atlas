@@ -1,6 +1,6 @@
 # jam-cc/paper-review.skill
 
-⭐ 21 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/jam-cc/paper-review.skill) · 个人维护 · 中文 README
+⭐ 22 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/jam-cc/paper-review.skill) · 个人维护 · 中文 README
 
 **供 AI 助手执行的研究论文审稿 skill：生成有据可查的审稿意见**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jam-cc/paper-review.skill 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 17, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 17, 20, 21, 22]
 ```
 
-2026-11-16 17 → 2026-12-15 21（+4）
+2026-11-17 17 → 2026-12-16 22（+5）
 
 
 ---

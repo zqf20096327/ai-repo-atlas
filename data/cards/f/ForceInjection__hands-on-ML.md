@@ -1,6 +1,6 @@
 # ForceInjection/hands-on-ML
 
-⭐ 95 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/ForceInjection/hands-on-ML) · 个人维护 · 中文 README
+⭐ 96 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/ForceInjection/hands-on-ML) · 个人维护 · 中文 README
 
 **机器学习学习路径清单：整合课程、代码与实战案例**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ForceInjection/hands-on-ML 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 89 --> 96
-    line [90, 92, 93, 94, 95, 95]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 89 --> 97
+    line [90, 92, 93, 94, 95, 96]
 ```
 
-2026-11-16 90 → 2026-12-15 95（+5）
+2026-11-17 90 → 2026-12-16 96（+6）
 
 
 ---

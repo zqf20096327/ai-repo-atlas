@@ -1,6 +1,6 @@
 # paradedb/superkmeans-rs
 
-⭐ 16 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/paradedb/superkmeans-rs) · [官网](https://crates.io/crates/superkmeans-rs) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/paradedb/superkmeans-rs) · [官网](https://crates.io/crates/superkmeans-rs) · 组织维护
 
 **SuperKMeans 论文的 Rust 移植：高维向量 k-means 聚类**
 
@@ -45,12 +45,12 @@ CWI SuperKMeans 论文的 Rust 实现，用于高维向量嵌入的 k-means 聚�
 ```mermaid
 xychart-beta
     title "paradedb/superkmeans-rs 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 16（+1）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

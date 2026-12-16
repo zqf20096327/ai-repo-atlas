@@ -1,6 +1,6 @@
 # lacymorrow/juno
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/lacymorrow/juno) · [官网](https://junebug.ai) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/lacymorrow/juno) · [官网](https://junebug.ai) · 个人维护
 
 **让 AI 控制你 Mac 的桌面自动化应用：描述任务即可自动执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lacymorrow/juno 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

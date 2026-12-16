@@ -46,12 +46,12 @@ Swift/SwiftUI 编写的 macOS 菜单栏应用，以 OpenCode 作为 agent 引擎
 ```mermaid
 xychart-beta
     title "geezerrrr/motive 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 119 --> 121
     line [120, 120]
 ```
 
-2026-11-16 120 → 2026-12-15 120（+0）
+2026-11-17 120 → 2026-12-16 120（+0）
 
 
 ---

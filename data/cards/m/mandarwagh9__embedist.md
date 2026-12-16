@@ -1,6 +1,6 @@
 # mandarwagh9/embedist
 
-⭐ 47 · TypeScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/mandarwagh9/embedist) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mandarwagh9/embedist) · 个人维护
 
 **Windows 桌面嵌入式开发环境，内置多模型 AI 辅助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mandarwagh9/embedist 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 47（+0）
 
 
 ---

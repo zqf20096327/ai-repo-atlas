@@ -1,6 +1,6 @@
 # SilentFleetKK/qingming-bianjing
 
-⭐ 18 · HTML · 推送 2026-09-23 · [GitHub](https://github.com/SilentFleetKK/qingming-bianjing) · [官网](https://silentfleetkk.github.io/qingming-bianjing/) · 个人维护 · 中文 README
+⭐ 19 · HTML · 推送 2026-09-23 · [GitHub](https://github.com/SilentFleetKK/qingming-bianjing) · [官网](https://silentfleetkk.github.io/qingming-bianjing/) · 个人维护 · 中文 README
 
 **同一提示词下两个大模型生成汴京实时 3D 网页的对比测评仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SilentFleetKK/qingming-bianjing 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-16 16 → 2026-12-15 18（+2）
+2026-11-17 16 → 2026-12-16 19（+3）
 
 
 ---

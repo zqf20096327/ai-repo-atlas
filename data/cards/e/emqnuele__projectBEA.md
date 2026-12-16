@@ -1,6 +1,6 @@
 # emqnuele/projectBEA
 
-⭐ 34 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
 **跨 Discord/Telegram/Twitch/Minecraft 的持久人格 AI 代理引擎**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "emqnuele/projectBEA 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 34, 34]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 34, 36]
 ```
 
-2026-11-16 31 → 2026-12-15 34（+3）
+2026-11-17 31 → 2026-12-16 36（+5）
 
 
 ---

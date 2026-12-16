@@ -46,12 +46,12 @@ Quill 是一款 macOS Markdown 编辑器，把 Claude Code、Codex、Cursor 等�
 ```mermaid
 xychart-beta
     title "hridaya423/quill 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-16 5 → 2026-12-15 5（+0）
+2026-11-17 5 → 2026-12-16 5（+0）
 
 
 ---

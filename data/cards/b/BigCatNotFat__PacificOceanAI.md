@@ -1,6 +1,6 @@
 # BigCatNotFat/PacificOceanAI
 
-⭐ 141 · TypeScript · AGPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/BigCatNotFat/PacificOceanAI) · 个人维护 · 中文 README
+⭐ 127 · TypeScript · AGPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/BigCatNotFat/PacificOceanAI) · 个人维护 · 中文 README
 
 **Overleaf LaTeX 编辑器的 AI 写作助手浏览器扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BigCatNotFat/PacificOceanAI 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 140 --> 142
-    line [141, 141]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 126 --> 142
+    line [141, 127]
 ```
 
-2026-11-16 141 → 2026-12-15 141（+0）
+2026-11-17 141 → 2026-12-16 127（-14）
 
 
 ---

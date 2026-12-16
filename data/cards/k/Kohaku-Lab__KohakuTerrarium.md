@@ -1,6 +1,6 @@
 # Kohaku-Lab/KohakuTerrarium
 
-⭐ 561 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
+⭐ 562 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
 **Python 多智能体框架：构建、运行、组合独立 agent 与团队**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Kohaku-Lab/KohakuTerrarium 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 552 --> 562
-    line [553, 554, 555, 556, 555, 556, 557, 558, 559, 560, 561, 561]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 552 --> 563
+    line [553, 554, 555, 556, 555, 556, 557, 558, 559, 560, 561, 562]
 ```
 
-2026-11-16 553 → 2026-12-15 561（+8）
+2026-11-17 553 → 2026-12-16 562（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # sectr-dev/sectr
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sectr-dev/sectr) · [官网](https://sectr.dev) · 组织维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sectr-dev/sectr) · [官网](https://sectr.dev) · 组织维护
 
 **为 AI agent 前端与计算之间提供会话存储、流式与恢复的协调服务**
 
@@ -46,13 +46,13 @@ Sectr 定位为 agent 前端与计算之间的数据库与协调器：为基于 
 
 ```mermaid
 xychart-beta
-    title "sectr-dev/sectr 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
+    title "sectr-dev/sectr 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-12 3 → 2026-12-15 5（+2）
+2026-12-12 3 → 2026-12-16 5（+2）
 
 
 ---

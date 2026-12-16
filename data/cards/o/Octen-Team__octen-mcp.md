@@ -1,6 +1,6 @@
 # Octen-Team/octen-mcp
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Octen-Team/octen-mcp) · [官网](https://docs.octen.ai/integrations/octen-mcp-server) · 组织维护
+⭐ 24 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Octen-Team/octen-mcp) · [官网](https://docs.octen.ai/integrations/octen-mcp-server) · 组织维护
 
 **给 MCP 客户端的 Octen 联网搜索/网页抽取服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Octen-Team/octen-mcp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-16 25 → 2026-12-15 24（-1）
+2026-11-17 25 → 2026-12-16 24（-1）
 
 
 ---

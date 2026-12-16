@@ -45,12 +45,12 @@ AdaLLM 是针对 Ada Lovelace 架构 GPU（如 RTX 4090）的 NVFP4 优先推理
 ```mermaid
 xychart-beta
     title "BenChaliah/NVFP4-on-4090-vLLM 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 155 --> 157
     line [156, 156]
 ```
 
-2026-11-16 156 → 2026-12-15 156（+0）
+2026-11-17 156 → 2026-12-16 156（+0）
 
 
 ---

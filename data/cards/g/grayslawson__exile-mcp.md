@@ -1,6 +1,6 @@
 # grayslawson/exile-mcp
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://www.npmjs.com/package/exile-mcp) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://www.npmjs.com/package/exile-mcp) · 个人维护
 
 **给任意 AI Agent 接入 PoE2 1.0 游戏知识引擎的 MCP 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "grayslawson/exile-mcp 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

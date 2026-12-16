@@ -1,6 +1,6 @@
 # huggingface/hub-sync
 
-⭐ 26 · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/huggingface/hub-sync) · 组织维护
+⭐ 26 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/hub-sync) · 组织维护
 
 **把 GitHub 仓库同步到 Hugging Face Hub 的 GitHub Action**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/hub-sync 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "huggingface/hub-sync 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-16 25 → 2026-12-15 26（+1）
+2026-11-17 25 → 2026-12-16 26（+1）
 
 
 ---

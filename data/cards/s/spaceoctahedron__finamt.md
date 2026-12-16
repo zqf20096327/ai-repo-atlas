@@ -1,6 +1,6 @@
 # spaceoctahedron/finamt
 
-⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/spaceoctahedron/finamt) · 个人维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/spaceoctahedron/finamt) · 个人维护
 
 **本地化处理收据发票并生成德国报税报表的 Python 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "spaceoctahedron/finamt 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 40
-    line [15, 38]
+    title "spaceoctahedron/finamt 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 11 --> 63
+    line [15, 38, 59]
 ```
 
-2026-12-14 15 → 2026-12-15 38（+23）
+2026-12-14 15 → 2026-12-16 59（+44）
 
 
 ---

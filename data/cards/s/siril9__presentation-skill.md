@@ -1,6 +1,6 @@
 # siril9/presentation-skill
 
-⭐ 115 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/siril9/presentation-skill) · [官网](https://github.com/siril9/presentation-skill#readme) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/siril9/presentation-skill) · [官网](https://github.com/siril9/presentation-skill#readme) · 个人维护
 
 **给编码 agent 的 PowerPoint 技能：从 JSON 源生成可编辑幻灯片并做版式 QA**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "siril9/presentation-skill 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 106 --> 116
-    line [107, 108, 110, 111, 112, 113, 114, 113, 114, 115, 115]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 106 --> 117
+    line [107, 108, 110, 111, 112, 113, 114, 113, 114, 115, 116]
 ```
 
-2026-11-16 107 → 2026-12-15 115（+8）
+2026-11-17 107 → 2026-12-16 116（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # somastllc/feb-ds-ml-bootcamp-2026
 
-⭐ 100 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/feb-ds-ml-bootcamp-2026) · [官网](https://www.goobolabs.so) · 个人维护
+⭐ 100 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/feb-ds-ml-bootcamp-2026) · [官网](https://www.somast.so) · 个人维护
 
 **一个月数据科学与机器学习训练营的课程资料仓库**
 
@@ -46,12 +46,12 @@ Somast 主办的一月期数据科学与机器学习训练营配套仓库，收�
 ```mermaid
 xychart-beta
     title "somastllc/feb-ds-ml-bootcamp-2026 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-11-16 99 → 2026-12-15 100（+1）
+2026-11-17 99 → 2026-12-16 100（+1）
 
 
 ---

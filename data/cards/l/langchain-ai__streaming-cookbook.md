@@ -1,6 +1,6 @@
 # langchain-ai/streaming-cookbook
 
-⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/langchain-ai/streaming-cookbook) · 组织维护
+⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/langchain-ai/streaming-cookbook) · 组织维护
 
 **LangChain 生态流式能力的可运行示例与文档集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/streaming-cookbook 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-11-16 58 → 2026-12-15 58（+0）
+2026-11-17 58 → 2026-12-16 59（+1）
 
 
 ---

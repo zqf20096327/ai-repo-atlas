@@ -1,6 +1,6 @@
 # raminmohammadi/MLOps
 
-⭐ 307 · Jupyter Notebook · CC0-1.0 · 推送 2026-10-11 · [GitHub](https://github.com/raminmohammadi/MLOps) · [官网](https://www.mlwithramin.com/) · 组织维护
+⭐ 308 · Jupyter Notebook · CC0-1.0 · 推送 2026-10-11 · [GitHub](https://github.com/raminmohammadi/MLOps) · [官网](https://www.mlwithramin.com/) · 组织维护
 
 **东北大学 MLOps 课程的实验与阅读材料仓库**
 
@@ -45,12 +45,12 @@ Northeastern University DADS 7305 MLOps 课程的教学资源仓库，收录课�
 ```mermaid
 xychart-beta
     title "raminmohammadi/MLOps 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 306 --> 308
-    line [307, 307]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 306 --> 309
+    line [307, 308]
 ```
 
-2026-11-16 307 → 2026-12-15 307（+0）
+2026-11-17 307 → 2026-12-16 308（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kellyiscute/nestjs-llm-tools
 
-⭐ 173 · TypeScript · 推送 2026-11-01 · [GitHub](https://github.com/kellyiscute/nestjs-llm-tools) · 个人维护
+⭐ 166 · TypeScript · 推送 2026-11-01 · [GitHub](https://github.com/kellyiscute/nestjs-llm-tools) · 个人维护
 
 **用装饰器把 NestJS 方法定义为 LLM 函数调用工具的模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kellyiscute/nestjs-llm-tools 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 172 --> 174
-    line [173, 173]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 165 --> 174
+    line [173, 166]
 ```
 
-2026-11-16 173 → 2026-12-15 173（+0）
+2026-11-17 173 → 2026-12-16 166（-7）
 
 
 ---

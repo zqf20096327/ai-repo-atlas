@@ -1,6 +1,6 @@
 # pennyzhaozhao/AI-interview-Assistant
 
-⭐ 32 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
+⭐ 33 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
 
 **给求职者的桌面端 AI 面试准备与实时辅助工具**
 
@@ -47,12 +47,12 @@ macOS（SwiftUI）与 Windows（WPF/.NET 10）双端桌面应用，功能覆盖�
 ```mermaid
 xychart-beta
     title "pennyzhaozhao/AI-interview-Assistant 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 14 --> 33
-    line [15, 18, 19, 21, 23, 24, 27, 30, 32, 32]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 14 --> 34
+    line [15, 18, 19, 21, 23, 24, 27, 30, 32, 33]
 ```
 
-2026-11-25 15 → 2026-12-15 32（+17）
+2026-11-25 15 → 2026-12-16 33（+18）
 
 
 ---

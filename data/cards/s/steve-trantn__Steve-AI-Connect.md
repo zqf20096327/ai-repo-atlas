@@ -1,6 +1,6 @@
 # steve-trantn/Steve-AI-Connect
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/steve-trantn/Steve-AI-Connect) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/steve-trantn/Steve-AI-Connect) · 个人维护
 
 **把 ZWCAD/AutoCAD/ADSCivil 连到 Claude/ChatGPT/Gemini 的 MCP 连接器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "steve-trantn/Steve-AI-Connect 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 3 --> 8
-    line [4, 6, 7, 7]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 3 --> 9
+    line [4, 6, 7, 8]
 ```
 
-2026-12-04 4 → 2026-12-15 7（+3）
+2026-12-04 4 → 2026-12-16 8（+4）
 
 
 ---

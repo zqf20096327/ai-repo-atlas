@@ -1,6 +1,6 @@
 # devkindhq/routineos
 
-⭐ 4 · HTML · MIT · 推送 2026-11-22 · [GitHub](https://github.com/devkindhq/routineos) · [官网](https://routineos.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Claude Code 定时任务提供类型化设置与审批门的框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

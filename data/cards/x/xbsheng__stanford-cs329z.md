@@ -1,6 +1,6 @@
 # xbsheng/stanford-cs329z
 
-⭐ 15 · JavaScript · 推送 2026-10-27 · [GitHub](https://github.com/xbsheng/stanford-cs329z) · [官网](https://xbsheng.github.io/stanford-cs329z/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · 推送 2026-10-27 · [GitHub](https://github.com/xbsheng/stanford-cs329z) · [官网](https://xbsheng.github.io/stanford-cs329z/) · 个人维护 · 中文 README
 
 **斯坦福 CS329Z agent 工程课程的中文讲义站点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xbsheng/stanford-cs329z 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 16
-    line [4, 5, 6, 7, 9, 11, 13, 15, 15]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 17
+    line [4, 5, 6, 7, 9, 11, 13, 15, 16]
 ```
 
-2026-11-25 4 → 2026-12-15 15（+11）
+2026-11-25 4 → 2026-12-16 16（+12）
 
 
 ---

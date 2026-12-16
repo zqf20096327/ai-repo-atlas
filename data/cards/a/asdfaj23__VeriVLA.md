@@ -1,6 +1,6 @@
 # asdfaj23/VeriVLA
 
-⭐ 13 · Python · 推送 2026-10-10 · [GitHub](https://github.com/asdfaj23/VeriVLA) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-10-10 · [GitHub](https://github.com/asdfaj23/VeriVLA) · 个人维护 · 中文 README
 
 **从零跑通多模态工具调用 Agent 后训练全链路的项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asdfaj23/VeriVLA 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 14（+2）
 
 
 ---

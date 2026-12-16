@@ -1,6 +1,6 @@
 # wshm-dev/wshm
 
-⭐ 96 · Rust · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/wshm-dev/wshm) · [官网](https://wshm.dev) · 组织维护
+⭐ 97 · Rust · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/wshm-dev/wshm) · [官网](https://wshm.dev) · 组织维护
 
 **自托管仓库 Agent：为多平台 Git 仓库自动化 issue 分诊与 PR 分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wshm-dev/wshm 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 92 --> 97
-    line [93, 95, 96, 96]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 92 --> 98
+    line [93, 95, 96, 97]
 ```
 
-2026-11-16 93 → 2026-12-15 96（+3）
+2026-11-17 93 → 2026-12-16 97（+4）
 
 
 ---

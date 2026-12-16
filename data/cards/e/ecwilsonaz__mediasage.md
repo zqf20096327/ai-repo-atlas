@@ -1,6 +1,6 @@
 # ecwilsonaz/mediasage
 
-⭐ 147 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ecwilsonaz/mediasage) · 个人维护
+⭐ 147 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ecwilsonaz/mediasage) · 个人维护
 
 **自托管 Plex/Jellyfin 音乐库的 AI 歌单与专辑推荐工具**
 
@@ -47,12 +47,12 @@ MediaSage 是一个自托管 Web 应用，结合 LLM 与用户的 Plex 或 Jelly
 ```mermaid
 xychart-beta
     title "ecwilsonaz/mediasage 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-16"]
     y-axis "stars" 138 --> 148
     line [139, 140, 142, 143, 144, 146, 147, 147]
 ```
 
-2026-11-16 139 → 2026-12-15 147（+8）
+2026-11-17 139 → 2026-12-16 147（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # UMass-Embodied-AGI/SyncWorld
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/UMass-Embodied-AGI/SyncWorld) · [官网](https://umass-embodied-agi.github.io/SyncWorld/) · 组织维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/UMass-Embodied-AGI/SyncWorld) · [官网](https://umass-embodied-agi.github.io/SyncWorld/) · 组织维护
 
 **视觉校准世界模型：单一检查点零样本充当未见过环境的模拟器**
 
@@ -45,13 +45,13 @@ NeurIPS 2026 论文 SyncWorld 的训练与评测代码，源自 NVIDIA Cosmos-Fr
 
 ```mermaid
 xychart-beta
-    title "UMass-Embodied-AGI/SyncWorld 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 25 --> 32
-    line [26, 29, 30, 31]
+    title "UMass-Embodied-AGI/SyncWorld 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 25 --> 33
+    line [26, 29, 30, 31, 32]
 ```
 
-2026-11-16 26 → 2026-12-15 31（+5）
+2026-11-17 26 → 2026-12-16 32（+6）
 
 
 ---

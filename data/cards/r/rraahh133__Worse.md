@@ -1,6 +1,6 @@
 # rraahh133/Worse
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/rraahh133/Worse) · [官网](https://rraahh133.github.io/Worse/) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/rraahh133/Worse) · [官网](https://rraahh133.github.io/Worse/) · 个人维护
 
 **在单一桌面应用中并排运行多个 AI 编码 agent 并管理配额切换**
 
@@ -46,12 +46,12 @@ Rust 编写的原生桌面 GUI，通过 Agent Client Protocol (ACP) 驱动外部
 ```mermaid
 xychart-beta
     title "rraahh133/Worse 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 12
     line [3, 7, 8, 9, 10, 11, 11]
 ```
 
-2026-11-20 3 → 2026-12-15 11（+8）
+2026-11-20 3 → 2026-12-16 11（+8）
 
 
 ---

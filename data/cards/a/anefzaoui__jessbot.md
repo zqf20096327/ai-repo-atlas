@@ -1,6 +1,6 @@
 # anefzaoui/jessbot
 
-⭐ 4 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/anefzaoui/jessbot) · [官网](https://anefzaoui.github.io/jessbot/) · 个人维护
+⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/anefzaoui/jessbot) · [官网](https://anefzaoui.github.io/jessbot/) · 个人维护
 
 **家庭自托管 AI 助手：后台持续干活，外发消费须人工批准**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anefzaoui/jessbot 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-03 3 → 2026-12-15 4（+1）
+2026-12-03 3 → 2026-12-16 5（+2）
 
 
 ---

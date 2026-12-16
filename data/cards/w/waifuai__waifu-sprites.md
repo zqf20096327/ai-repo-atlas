@@ -1,6 +1,6 @@
 # waifuai/waifu-sprites
 
-⭐ 23 · JavaScript · MIT-0 · 推送 2026-11-10 · [GitHub](https://github.com/waifuai/waifu-sprites) · [官网](https://hermes-agent.nousresearch.com/marketplace/waifu-sprites) · 个人维护
+⭐ 24 · JavaScript · MIT-0 · 推送 2026-11-10 · [GitHub](https://github.com/waifuai/waifu-sprites) · [官网](https://hermes-agent.nousresearch.com/marketplace/waifu-sprites) · 个人维护
 
 **hermes-agent 的桌宠插件：随 agent 状态换播情绪视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "waifuai/waifu-sprites 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-16 21 → 2026-12-15 23（+2）
+2026-11-17 21 → 2026-12-16 24（+3）
 
 
 ---

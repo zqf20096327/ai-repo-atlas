@@ -1,6 +1,6 @@
 # Generated-Computers/GCPU
 
-⭐ 188 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 207 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
 
 **为 AI agent 提供完全驻留 GPU 的操作系统与推理运行时**
 
@@ -45,13 +45,13 @@ GCPU 将推理控制平面与 agent 执行环境放入单个常驻 CUDA graph：
 
 ```mermaid
 xychart-beta
-    title "Generated-Computers/GCPU 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 205
-    line [17, 25, 86, 188]
+    title "Generated-Computers/GCPU 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 226
+    line [17, 25, 86, 188, 207]
 ```
 
-2026-12-12 17 → 2026-12-15 188（+171）
+2026-12-12 17 → 2026-12-16 207（+190）
 
 
 ---

@@ -1,6 +1,6 @@
 # aws/amazon-q-developer-cli
 
-⭐ 1,984 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aws/amazon-q-developer-cli) · [官网](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/command-line-installing.html) · 组织维护
+⭐ 1,985 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/aws/amazon-q-developer-cli) · [官网](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/command-line-installing.html) · 组织维护
 
 **AWS 出品的终端 AI 聊天 CLI（已停止积极维护）**
 
@@ -42,13 +42,13 @@ Rust 编写的命令行工具 chat_cli（命令 q），让用户在终端中与 
 
 ```mermaid
 xychart-beta
-    title "aws/amazon-q-developer-cli 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15"]
+    title "aws/amazon-q-developer-cli 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 1983 --> 1988
-    line [1986, 1987, 1986, 1985, 1986, 1987, 1986, 1987, 1986, 1985, 1984]
+    line [1986, 1987, 1986, 1985, 1986, 1987, 1986, 1987, 1986, 1985, 1984, 1985]
 ```
 
-2026-11-16 1,986 → 2026-12-15 1,984（-2）
+2026-11-17 1,986 → 2026-12-16 1,985（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # liguge/Journals-of-Prognostics-and-Health-Management
 
-⭐ 504 · 推送 2026-12-09 · [GitHub](https://github.com/liguge/Journals-of-Prognostics-and-Health-Management) · 个人维护 · 中文 README
+⭐ 505 · 推送 2026-12-09 · [GitHub](https://github.com/liguge/Journals-of-Prognostics-and-Health-Management) · 个人维护 · 中文 README
 
 **面向 PHM 研究者的智能故障诊断与寿命预测英文期刊推荐列表**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liguge/Journals-of-Prognostics-and-Health-Management 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 503 --> 509
-    line [506, 507, 508, 505, 504, 504]
+    line [506, 507, 508, 505, 504, 505]
 ```
 
-2026-11-16 506 → 2026-12-15 504（-2）
+2026-11-17 506 → 2026-12-16 505（-1）
 
 
 ---

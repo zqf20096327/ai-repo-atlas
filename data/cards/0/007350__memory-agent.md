@@ -1,6 +1,6 @@
 # 007350/memory-agent
 
-⭐ 22 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/007350/memory-agent) · [官网](https://007350.github.io/memory-agent/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/007350/memory-agent) · [官网](https://007350.github.io/memory-agent/) · 个人维护 · 中文 README
 
 **AI/计算机科学学习助手：多智能体问答+图谱RAG+三层记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "007350/memory-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 17 --> 23
+    line [21, 22, 18]
 ```
 
-2026-11-16 21 → 2026-12-15 22（+1）
+2026-11-17 21 → 2026-12-16 18（-3）
 
 
 ---

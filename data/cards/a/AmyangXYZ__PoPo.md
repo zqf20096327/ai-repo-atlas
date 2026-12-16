@@ -1,6 +1,6 @@
 # AmyangXYZ/PoPo
 
-⭐ 292 · TypeScript · GPL-3.0 · 推送 2026-02-10 · [GitHub](https://github.com/AmyangXYZ/PoPo) · [官网](https://popo-topaz-five.vercel.app) · 个人维护
+⭐ 293 · TypeScript · GPL-3.0 · 推送 2026-02-10 · [GitHub](https://github.com/AmyangXYZ/PoPo) · [官网](https://popo-topaz-five.vercel.app) · 个人维护
 
 **用自然语言生成 MMD 角色姿势与动画的 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmyangXYZ/PoPo 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 284 --> 293
-    line [285, 286, 288, 289, 291, 292, 292]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 284 --> 294
+    line [285, 286, 288, 289, 291, 292, 293]
 ```
 
-2026-11-16 285 → 2026-12-15 292（+7）
+2026-11-17 285 → 2026-12-16 293（+8）
 
 
 ---

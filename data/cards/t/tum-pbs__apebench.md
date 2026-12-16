@@ -1,6 +1,6 @@
 # tum-pbs/apebench
 
-⭐ 112 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/tum-pbs/apebench) · [官网](https://tum-pbs.github.io/apebench/) · 组织维护
+⭐ 111 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/tum-pbs/apebench) · [官网](https://tum-pbs.github.io/apebench/) · 组织维护
 
 **JAX 基础的 PDE 自回归神经模拟器评测基准套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tum-pbs/apebench 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 111 --> 113
-    line [112, 112]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 110 --> 113
+    line [112, 111]
 ```
 
-2026-11-16 112 → 2026-12-15 112（+0）
+2026-11-17 112 → 2026-12-16 111（-1）
 
 
 ---

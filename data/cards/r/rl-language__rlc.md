@@ -1,6 +1,6 @@
 # rl-language/rlc
 
-⭐ 62 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/rl-language/rlc) · 组织维护
+⭐ 63 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/rl-language/rlc) · 组织维护
 
 **Rulebook 语言与编译器：用于编写强化学习环境等交互系统**
 
@@ -41,13 +41,13 @@ RLC 项目提供名为 Rulebook 的语言及其编译器，用于编写复杂交
 
 ```mermaid
 xychart-beta
-    title "rl-language/rlc 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "rl-language/rlc 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 61 --> 65
-    line [64, 62]
+    line [64, 62, 63]
 ```
 
-2026-11-16 64 → 2026-12-15 62（-2）
+2026-11-17 64 → 2026-12-16 63（-1）
 
 
 ---

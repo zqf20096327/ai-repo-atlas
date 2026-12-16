@@ -1,6 +1,6 @@
 # FareedKhan-dev/thirty-agents
 
-⭐ 49 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FareedKhan-dev/thirty-agents) · [官网](https://medium.com/@fareedkhandev/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407) · 个人维护
+⭐ 57 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FareedKhan-dev/thirty-agents) · [官网](https://medium.com/@fareedkhandev/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407) · 个人维护
 
 **30 种 agent 架构课程：每种都对比最简设计的实测结果**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/thirty-agents 星数(近 8 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 53
-    line [7, 8, 22, 29, 31, 35, 46, 49]
+    title "FareedKhan-dev/thirty-agents 星数(近 9 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 62
+    line [7, 8, 22, 29, 31, 35, 46, 49, 57]
 ```
 
-2026-12-06 7 → 2026-12-15 49（+42）
+2026-12-06 7 → 2026-12-16 57（+50）
 
 
 ---

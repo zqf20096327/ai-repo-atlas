@@ -1,6 +1,6 @@
 # cacheplane/threadplane
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
+⭐ 165 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
 
 **给 Angular 开发者构建 agent 聊天界面的开源线程层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cacheplane/threadplane 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-16"]
     y-axis "stars" 162 --> 188
-    line [185, 186, 169, 165, 164, 165, 166, 166]
+    line [185, 186, 169, 165, 164, 165, 166, 165]
 ```
 
-2026-11-16 185 → 2026-12-15 166（-19）
+2026-11-17 185 → 2026-12-16 165（-20）
 
 
 ---

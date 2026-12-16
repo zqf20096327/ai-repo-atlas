@@ -1,6 +1,6 @@
 # DaizeDong/buy-me-a-car
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/DaizeDong/buy-me-a-car) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/DaizeDong/buy-me-a-car) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
 
 **面向 Claude 类 agent 的 16 项美国购车研究技能包**
 
@@ -47,12 +47,12 @@ Claude Code Skill 形式的 agent 技能包：一个编排技能加 15 个专项
 ```mermaid
 xychart-beta
     title "DaizeDong/buy-me-a-car 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-05", "2026-12-16"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

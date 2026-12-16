@@ -1,6 +1,6 @@
 # 885732789abc-max/Hakimi-Desktop-Pet
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/885732789abc-max/Hakimi-Desktop-Pet) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/885732789abc-max/Hakimi-Desktop-Pet) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 AI 桌宠，提供读屏吐槽与游戏弹幕陪伴**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "885732789abc-max/Hakimi-Desktop-Pet 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-07 3 → 2026-12-15 4（+1）
+2026-12-07 3 → 2026-12-16 5（+2）
 
 
 ---

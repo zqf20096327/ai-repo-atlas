@@ -1,6 +1,6 @@
 # FutureMLS-Lab/FlashStates
 
-⭐ 427 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FutureMLS-Lab/FlashStates) · [官网](https://flashstates.ai/) · 组织维护
+⭐ 448 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FutureMLS-Lab/FlashStates) · [官网](https://flashstates.ai/) · 组织维护
 
 **面向 Agent 式 LLM 推理的混合状态管理 vLLM 扩展**
 
@@ -45,13 +45,13 @@ FlashStates 针对 Agent 式推理中每轮重发增长上下文的场景，在�
 
 ```mermaid
 xychart-beta
-    title "FutureMLS-Lab/FlashStates 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 392 --> 430
-    line [395, 404, 415, 422, 423, 425, 426, 427]
+    title "FutureMLS-Lab/FlashStates 星数(近 9 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 390 --> 453
+    line [395, 404, 415, 422, 423, 425, 426, 427, 448]
 ```
 
-2026-12-04 395 → 2026-12-15 427（+32）
+2026-12-04 395 → 2026-12-16 448（+53）
 
 
 ---

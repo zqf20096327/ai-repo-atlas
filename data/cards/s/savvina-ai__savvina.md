@@ -1,6 +1,6 @@
 # savvina-ai/savvina
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/savvina-ai/savvina) · 组织维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/savvina-ai/savvina) · 组织维护
 
 **自托管自然语言查数据库工具：英文提问生成 SQL 与结果**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "savvina-ai/savvina 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 19（+0）
 
 
 ---

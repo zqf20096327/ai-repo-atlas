@@ -1,16 +1,16 @@
 # enricoros/big-AGI
 
-⭐ 7,182 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/enricoros/big-AGI) · [官网](https://big-agi.com) · 个人维护
+⭐ 7,183 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/enricoros/big-AGI) · [官网](https://big-agi.com) · 个人维护
 
-**面向专家的多模型 AI 工作区，自托管聊天与模型对比**
+**面向专家的多模型 AI 工作区，聊天中切换 800+ 模型**
 
-Big-AGI Open 是多模型 AI 工作区的开源基础：在对话中切换 800+ 模型、并排运行 Beam 多模型对比、检查请求与响应、支持 personas、图像生成与带引用的网页搜索。以自建 API 密钥（BYO keys）方式使用，提供 Docker 自托管与 Vercel 部署两种途径，另有 big-agi.com 免费与 Pro 订阅托管版本（$10.99/月）为开发提供资金。配置需用户自己的 API keys，模型用量不计费。
+自托管的多模型 AI 聊天工作区，提供 Beam 多模型并行对比与合并、40+ 参数调节、AI Personas、语音通话、图像生成、带引用的网页搜索、AI Inspector 请求检查等功能。数据本地存储，BYO API keys，支持 Docker 或 Vercel 部署。官方另提供 big-agi.com 免费版与 $10.99/mo 的 Pro 订阅（含跨设备 Sync），Pro 订阅为该项目提供开发资金。目标用户为工程师、创始人、研究者等需要多模型对比与决策的专家群体。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,40 @@ Big-AGI Open 是多模型 AI 工作区的开源基础：在对话中切换 800+ 
 
 ## 能力要点
 
-- Beam & Merge 多模型并排对比与合并输出
-- 本地优先（local-first）Web 应用，数据存储在本地
-- 支持 20+ 供应商、100s 模型，含任意 OpenAI 兼容端点自动检测
-- 提供 Docker / Vercel 自托管部署途径
+- Beam & Merge：多模型并行生成对比，用于降低幻觉
+- 支持 20+ 供应商、500+ 模型，可在聊天中途切换模型
+- 本地优先：数据本地存储，BYO API keys，无供应商锁定
+- 提供 Docker 与 Vercel 两种自托管部署途径
 
 ## 适用场景
 
-- 用自有 API 密钥自托管一个多模型聊天工作区
-- 用 Beam 并排运行多个模型对比回答
-- 接入本地模型服务（LocalAI/Ollama/LM Studio）进行本地推理聊天
+- 用 Beam 并行对比多个模型回答，辅助系统架构与决策
+- 自托管一个统一接入多家模型 API 的私有聊天前端
+- 接入自定义 OpenAI 兼容端点管理自有模型
+- 通过 Personas、语音通话等方式与模型交互
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L21: Big-AGI is the multi-model AI workspace for experts: Engineers architecting systems. Founders making decisions. Res
-> L255: |Opensource Servers|LocalAI · Ollama|
-> L258: |LLM services|Alibaba · DeepSeek · Groq · Mistral · Moonshot · NVIDIA NIM · OpenRouter · Perplexity · Together AI 
+> L19: This is the open-source foundation of **Big-AGI**, ___the multi-model AI workspace for experts___.
+> L85: - Develop locally or self-host with Docker on your own infrastructure – guide
+> L251: Configure 100s of AI models from 20+ providers:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "enricoros/big-AGI 星数(近 15 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 7165 --> 7183
-    line [7167, 7168, 7167, 7169, 7166, 7168, 7167, 7171, 7172, 7174, 7176, 7179, 7181, 7180, 7182]
+    title "enricoros/big-AGI 星数(近 16 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7165 --> 7184
+    line [7167, 7168, 7167, 7169, 7166, 7168, 7167, 7171, 7172, 7174, 7176, 7179, 7181, 7180, 7182, 7183]
 ```
 
-2026-11-21 7,167 → 2026-12-15 7,182（+15）
+2026-11-21 7,167 → 2026-12-16 7,183（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `0c8060e57922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4ed655cabf0c` · [字段定义](../../DATASET.md)*

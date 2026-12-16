@@ -1,6 +1,6 @@
 # gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide
 
-⭐ 89 · 推送 2026-12-03 · [GitHub](https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 84 · 推送 2026-12-03 · [GitHub](https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **独立站卖家 AI Agent 运营自动化指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 7 --> 96
-    line [14, 23, 34, 44, 61, 82, 89, 89]
+    line [14, 23, 34, 44, 61, 82, 89, 84]
 ```
 
-2026-12-04 14 → 2026-12-15 89（+75）
+2026-12-04 14 → 2026-12-16 84（+70）
 
 
 ---

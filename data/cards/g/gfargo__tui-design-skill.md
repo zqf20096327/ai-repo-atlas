@@ -1,6 +1,6 @@
 # gfargo/tui-design-skill
 
-⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gfargo/tui-design-skill) · [官网](https://griffen.codes/post/tui-design-skill-claude/) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gfargo/tui-design-skill) · [官网](https://griffen.codes/post/tui-design-skill-claude/) · 个人维护
 
 **给编码 Agent 用的终端 UI/CLI 设计技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gfargo/tui-design-skill 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-11-30", "2026-12-15"]
+    title "gfargo/tui-design-skill 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-11-30", "2026-12-15", "2026-12-16"]
     y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51]
+    line [48, 49, 50, 51, 50]
 ```
 
-2026-11-16 48 → 2026-12-15 51（+3）
+2026-11-17 48 → 2026-12-16 50（+2）
 
 
 ---

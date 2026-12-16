@@ -1,6 +1,6 @@
 # paraboy-s/mcd-meal-pairing
 
-⭐ 125 · Python · 推送 2026-10-22 · [GitHub](https://github.com/paraboy-s/mcd-meal-pairing) · [官网](https://paraboy-s.github.io/mcd-meal-pairing/preview.html) · 个人维护 · 中文 README
+⭐ 120 · Python · 推送 2026-10-22 · [GitHub](https://github.com/paraboy-s/mcd-meal-pairing) · [官网](https://paraboy-s.github.io/mcd-meal-pairing/preview.html) · 个人维护 · 中文 README
 
 **给点麦当劳的人算最优配餐的 Agent Skill：确定性求解、可追溯**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "paraboy-s/mcd-meal-pairing 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 119 --> 126
+    line [125, 120]
 ```
 
-2026-11-16 125 → 2026-12-15 125（+0）
+2026-11-17 125 → 2026-12-16 120（-5）
 
 
 ---

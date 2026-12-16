@@ -1,6 +1,6 @@
 # gabors-data-analysis/da-w-ai
 
-⭐ 22 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gabors-data-analysis/da-w-ai) · [官网](https://gabors-data-analysis.com/ai-course/) · 组织维护
+⭐ 22 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gabors-data-analysis/da-w-ai) · [官网](https://gabors-data-analysis.com/ai-course/) · 组织维护
 
 **面向数据分析学生的 AI 应用课程教材（含讲义与作业）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabors-data-analysis/da-w-ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 22（+0）
 
 
 ---

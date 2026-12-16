@@ -1,6 +1,6 @@
 # gambletan/cortex
 
-⭐ 38 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/gambletan/cortex) · [官网](https://gambletan.github.io/cortex/) · 个人维护 · 中文 README
+⭐ 39 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/gambletan/cortex) · [官网](https://gambletan.github.io/cortex/) · 个人维护 · 中文 README
 
 **给个人 AI agent 的本地优先端到端加密记忆引擎（Rust，MCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gambletan/cortex 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-05", "2026-12-16"]
     y-axis "stars" 37 --> 40
-    line [38, 39, 38, 38]
+    line [38, 39, 38, 39]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # svenjacobs/claude-cage
 
-⭐ 14 · Dockerfile · 推送 2026-07-06 · [GitHub](https://github.com/svenjacobs/claude-cage) · 个人维护
+⭐ 15 · Dockerfile · 推送 2026-07-06 · [GitHub](https://github.com/svenjacobs/claude-cage) · 个人维护
 
 **在隔离的 Podman 沙箱中运行 Claude Code**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "svenjacobs/claude-cage 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 10 --> 15
-    line [11, 14, 14]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 15]
 ```
 
-2026-12-12 11 → 2026-12-15 14（+3）
+2026-12-12 11 → 2026-12-16 15（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # joinly-ai/joinly
 
-⭐ 580 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/joinly-ai/joinly) · [官网](https://joinly.ai) · 组织维护
+⭐ 581 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/joinly-ai/joinly) · [官网](https://joinly.ai) · 组织维护
 
 **让 AI Agent 加入并参与视频会议的连接中间件（MCP）**
 
@@ -45,12 +45,12 @@ joinly.ai 是自托管的开源连接中间件，通过 MCP server 提供会议�
 ```mermaid
 xychart-beta
     title "joinly-ai/joinly 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 572 --> 581
-    line [573, 574, 575, 576, 578, 580, 580]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 572 --> 582
+    line [573, 574, 575, 576, 578, 580, 581]
 ```
 
-2026-11-16 573 → 2026-12-15 580（+7）
+2026-11-17 573 → 2026-12-16 581（+8）
 
 
 ---

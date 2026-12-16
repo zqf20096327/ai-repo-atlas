@@ -1,6 +1,6 @@
 # explainX/explainx
 
-⭐ 458 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/explainX/explainx) · 组织维护
+⭐ 459 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/explainX/explainx) · 组织维护
 
 **黑盒 ML 模型的解释与调试 Python 库，可经 MCP 供 LLM agent 调用**
 
@@ -47,12 +47,12 @@ explainX 3.0 是可解释性（XAI）引擎：对已训练的任意框架模型�
 ```mermaid
 xychart-beta
     title "explainX/explainx 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 455 --> 459
-    line [456, 457, 456, 457, 458, 458]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-22", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 455 --> 460
+    line [456, 457, 456, 457, 458, 459]
 ```
 
-2026-11-16 456 → 2026-12-15 458（+2）
+2026-11-17 456 → 2026-12-16 459（+3）
 
 
 ---

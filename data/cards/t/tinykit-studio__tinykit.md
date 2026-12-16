@@ -1,6 +1,6 @@
 # tinykit-studio/tinykit
 
-⭐ 534 · Svelte · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tinykit-studio/tinykit) · [官网](https://tinykit.studio) · 组织维护
+⭐ 536 · Svelte · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tinykit-studio/tinykit) · [官网](https://tinykit.studio) · 组织维护
 
 **自托管的 AI 应用构建平台，含实时数据库与部署**
 
@@ -46,12 +46,12 @@ Tinykit 是开源的 AI Web 应用构建与部署平台：通过提示让 AI 编
 ```mermaid
 xychart-beta
     title "tinykit-studio/tinykit 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 528 --> 535
-    line [529, 530, 531, 532, 533, 534, 534]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 528 --> 537
+    line [529, 530, 531, 532, 533, 534, 536]
 ```
 
-2026-11-16 529 → 2026-12-15 534（+5）
+2026-11-17 529 → 2026-12-16 536（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlr-org/mlr3fselect
 
-⭐ 43 · R · LGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/mlr-org/mlr3fselect) · [官网](https://mlr3fselect.mlr-org.com/) · 组织维护
+⭐ 43 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3fselect) · [官网](https://mlr3fselect.mlr-org.com/) · 组织维护
 
 **mlr3 生态的特征选择 R 包：为任意 learner 选最优特征集**
 
@@ -46,12 +46,12 @@ mlr3fselect 是 mlr3 机器学习生态中的特征选择 R 包，面向使用 R
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3fselect 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-16 43 → 2026-12-15 43（+0）
+2026-11-17 43 → 2026-12-16 43（+0）
 
 
 ---

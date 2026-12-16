@@ -1,6 +1,6 @@
 # nozomio-labs/nia
 
-⭐ 73 · MIT · 推送 2026-04-06 · [GitHub](https://github.com/nozomio-labs/nia) · [官网](https://www.trynia.ai/) · 组织维护
+⭐ 74 · MIT · 推送 2026-04-06 · [GitHub](https://github.com/nozomio-labs/nia) · [官网](https://www.trynia.ai/) · 组织维护
 
 **给编码 agent 的上下文增强 API/MCP 服务：索引多源资料供 AI 检索**
 
@@ -46,12 +46,12 @@ Nozomio Labs（Y Combinator 支持）开发的 API 层产品：将 GitHub 仓库
 ```mermaid
 xychart-beta
     title "nozomio-labs/nia 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-16 73 → 2026-12-15 73（+0）
+2026-11-17 73 → 2026-12-16 74（+1）
 
 
 ---

@@ -45,13 +45,13 @@ kv 是运行在本机的加密保险库与 MCP stdio 服务器：把 API token�
 
 ```mermaid
 xychart-beta
-    title "DFanso/key-vault-for-llm 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    title "DFanso/key-vault-for-llm 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-12 10 → 2026-12-15 11（+1）
+2026-12-12 10 → 2026-12-16 11（+1）
 
 
 ---

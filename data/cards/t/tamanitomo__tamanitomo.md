@@ -1,6 +1,6 @@
 # tamanitomo/tamanitomo
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/tamanitomo/tamanitomo) · 个人维护
+⭐ 45 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/tamanitomo/tamanitomo) · 个人维护
 
 **自托管 AI 陪伴应用：本地运行、持久记忆、自主日程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tamanitomo/tamanitomo 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-11-16 44 → 2026-12-15 44（+0）
+2026-11-17 44 → 2026-12-16 45（+1）
 
 
 ---

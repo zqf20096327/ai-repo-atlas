@@ -1,6 +1,6 @@
 # BrokkAi/muse-acp
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/BrokkAi/muse-acp) · [官网](https://github.com/BrokkAi/muse-acp/releases/latest) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BrokkAi/muse-acp) · [官网](https://github.com/BrokkAi/muse-acp/releases/latest) · 组织维护
 
 **让 Zed 与 JetBrains 等 ACP 客户端使用 Muse Code 订阅的 Rust 适配器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrokkAi/muse-acp 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-12-09", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-22", "2026-12-09", "2026-12-13", "2026-12-16"]
     y-axis "stars" 25 --> 32
     line [26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-16 26 → 2026-12-15 31（+5）
+2026-11-17 26 → 2026-12-16 31（+5）
 
 
 ---

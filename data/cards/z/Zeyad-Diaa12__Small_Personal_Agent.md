@@ -1,6 +1,6 @@
 # Zeyad-Diaa12/Small_Personal_Agent
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Zeyad-Diaa12/Small_Personal_Agent) · [官网](https://github.com/Zeyad-Diaa12/Small_Personal_Agent/releases) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Zeyad-Diaa12/Small_Personal_Agent) · [官网](https://github.com/Zeyad-Diaa12/Small_Personal_Agent/releases) · 个人维护
 
 **本地优先的桌面 AI 个人代理，用小模型执行任务与控制电脑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zeyad-Diaa12/Small_Personal_Agent 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-15"]
+    title "Zeyad-Diaa12/Small_Personal_Agent 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 7
-    line [3, 5, 6]
+    line [3, 5, 6, 6]
 ```
 
-2026-12-09 3 → 2026-12-15 6（+3）
+2026-12-09 3 → 2026-12-16 6（+3）
 
 
 ---

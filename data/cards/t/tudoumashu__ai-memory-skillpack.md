@@ -1,6 +1,6 @@
 # tudoumashu/ai-memory-skillpack
 
-⭐ 491 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/tudoumashu/ai-memory-skillpack) · 个人维护 · 中文 README
+⭐ 454 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/tudoumashu/ai-memory-skillpack) · 个人维护 · 中文 README
 
 **给 Codex CLI/Claude Code 的有界项目记忆技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tudoumashu/ai-memory-skillpack 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 490 --> 494
-    line [492, 493, 491, 491]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 451 --> 496
+    line [492, 493, 491, 454]
 ```
 
-2026-11-16 492 → 2026-12-15 491（-1）
+2026-11-17 492 → 2026-12-16 454（-38）
 
 
 ---

@@ -1,6 +1,6 @@
 # swiss-ai/apertus-finetuning-recipes
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/swiss-ai/apertus-finetuning-recipes) · [官网](https://apertus-ai.org/docs/tech/fine-tuning/) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/swiss-ai/apertus-finetuning-recipes) · [官网](https://apertus-ai.org/docs/tech/fine-tuning/) · 组织维护
 
 **Apertus 系列模型的全参数与 LoRA 微调配方仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "swiss-ai/apertus-finetuning-recipes 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-16 40 → 2026-12-15 40（+0）
+2026-11-17 40 → 2026-12-16 41（+1）
 
 
 ---

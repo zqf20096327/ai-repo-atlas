@@ -1,6 +1,6 @@
 # Ka1003ik/FinRoute-AI
 
-⭐ 3 · Python · 推送 2026-11-20 · [GitHub](https://github.com/Ka1003ik/FinRoute-AI) · 个人维护
+⭐ 3 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Ka1003ik/FinRoute-AI) · 个人维护
 
 **对 CFPB 消费者金融投诉文本做 11 类分类的 NLP 项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ka1003ik/FinRoute-AI 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-22", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-22 3 → 2026-12-15 3（+0）
+2026-11-22 3 → 2026-12-16 3（+0）
 
 
 ---

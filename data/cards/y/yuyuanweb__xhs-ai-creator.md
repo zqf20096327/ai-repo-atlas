@@ -1,6 +1,6 @@
 # yuyuanweb/xhs-ai-creator
 
-⭐ 25 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/yuyuanweb/xhs-ai-creator) · 组织维护 · 中文 README
+⭐ 28 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/yuyuanweb/xhs-ai-creator) · 组织维护 · 中文 README
 
 **面向开发者的 AI 小红书图文卡片创作工具教学项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuyuanweb/xhs-ai-creator 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 17 --> 26
-    line [18, 22, 24, 25]
+    title "yuyuanweb/xhs-ai-creator 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 17 --> 29
+    line [18, 22, 24, 25, 28]
 ```
 
-2026-12-12 18 → 2026-12-15 25（+7）
+2026-12-12 18 → 2026-12-16 28（+10）
 
 
 ---

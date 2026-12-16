@@ -1,6 +1,6 @@
 # rmpmrepo1278/swapback
 
-⭐ 4 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rmpmrepo1278/swapback) · [官网](https://pypi.org/project/swapback/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rmpmrepo1278/swapback) · [官网](https://pypi.org/project/swapback/) · 个人维护
 
 **本地代理：把 PII 替换为占位符后再发给 LLM，回复中还原**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmpmrepo1278/swapback 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-16"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-11-25 3 → 2026-12-15 4（+1）
+2026-11-25 3 → 2026-12-16 3（+0）
 
 
 ---

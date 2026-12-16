@@ -1,6 +1,6 @@
 # awslabs/generative-ai-cdk-constructs
 
-⭐ 543 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/awslabs/generative-ai-cdk-constructs) · [官网](https://awslabs.github.io/generative-ai-cdk-constructs/) · 组织维护
+⭐ 543 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/awslabs/generative-ai-cdk-constructs) · [官网](https://awslabs.github.io/generative-ai-cdk-constructs/) · 组织维护
 
 **AWS CDK 的生成式 AI 基础设施模式库：用代码定义可复用架构**
 
@@ -49,12 +49,12 @@ AWS CDK 的开源扩展库，为生成式 AI 场景提供多服务、高层抽�
 ```mermaid
 xychart-beta
     title "awslabs/generative-ai-cdk-constructs 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 542 --> 545
     line [544, 543, 544, 543, 543]
 ```
 
-2026-11-16 544 → 2026-12-15 543（-1）
+2026-11-17 544 → 2026-12-16 543（-1）
 
 
 ---

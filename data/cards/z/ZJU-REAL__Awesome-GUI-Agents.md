@@ -1,6 +1,6 @@
 # ZJU-REAL/Awesome-GUI-Agents
 
-⭐ 473 · 推送 2026-12-09 · [GitHub](https://github.com/ZJU-REAL/Awesome-GUI-Agents) · [官网](https://arxiv.org/abs/2504.13865) · 组织维护 · 中文 README
+⭐ 474 · 推送 2026-12-09 · [GitHub](https://github.com/ZJU-REAL/Awesome-GUI-Agents) · [官网](https://arxiv.org/abs/2504.13865) · 组织维护 · 中文 README
 
 **面向研究者的 GUI Agents 资源与论文清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZJU-REAL/Awesome-GUI-Agents 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 468 --> 474
-    line [469, 470, 471, 472, 473, 473]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 468 --> 475
+    line [469, 470, 471, 472, 473, 474]
 ```
 
-2026-11-16 469 → 2026-12-15 473（+4）
+2026-11-17 469 → 2026-12-16 474（+5）
 
 
 ---

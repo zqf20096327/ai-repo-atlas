@@ -1,6 +1,6 @@
 # clawdotnet/openclaw.net
 
-⭐ 541 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/clawdotnet/openclaw.net) · [官网](https://www.agentqi.dev) · 组织维护 · 中文 README
+⭐ 541 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/clawdotnet/openclaw.net) · [官网](https://www.agentqi.dev) · 组织维护 · 中文 README
 
 **.NET 自托管 AI agent 运行时，带桌面伴侣应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "clawdotnet/openclaw.net 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-07", "2026-12-16"]
     y-axis "stars" 535 --> 542
     line [536, 537, 538, 539, 541, 541]
 ```
 
-2026-11-16 536 → 2026-12-15 541（+5）
+2026-11-17 536 → 2026-12-16 541（+5）
 
 
 ---

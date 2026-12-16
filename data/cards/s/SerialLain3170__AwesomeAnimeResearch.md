@@ -1,6 +1,6 @@
 # SerialLain3170/AwesomeAnimeResearch
 
-⭐ 1,261 · 推送 2026-07-20 · [GitHub](https://github.com/SerialLain3170/AwesomeAnimeResearch) · 个人维护
+⭐ 1,261 · 推送 2026-12-14 · [GitHub](https://github.com/SerialLain3170/AwesomeAnimeResearch) · 个人维护
 
 **动画/漫画研究的论文与数据集策展清单**
 
@@ -44,12 +44,12 @@ Awesome 系列的学术资源聚合仓库，收录动画与漫画方向的论文
 ```mermaid
 xychart-beta
     title "SerialLain3170/AwesomeAnimeResearch 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 1257 --> 1262
     line [1259, 1260, 1259, 1258, 1260, 1261, 1261]
 ```
 
-2026-11-16 1,259 → 2026-12-15 1,261（+2）
+2026-11-17 1,259 → 2026-12-16 1,261（+2）
 
 
 ---

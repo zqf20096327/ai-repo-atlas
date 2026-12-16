@@ -1,6 +1,6 @@
 # findscripter/everything-skills
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/findscripter/everything-skills) · [官网](https://findscripter.github.io/everything-skills/) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/findscripter/everything-skills) · [官网](https://findscripter.github.io/everything-skills/) · 个人维护 · 中文 README
 
 **按任务查找/组合/安装 Agent Skills 的技能目录与索引工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "findscripter/everything-skills 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-16"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-16 11 → 2026-12-15 14（+3）
+2026-11-17 11 → 2026-12-16 14（+3）
 
 
 ---

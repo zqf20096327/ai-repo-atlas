@@ -1,6 +1,6 @@
 # arenekosreal/role-playing
 
-⭐ 12 · WTFPL · 推送 2025-12-25 · [GitHub](https://github.com/arenekosreal/role-playing) · 个人维护
+⭐ 13 · WTFPL · 推送 2025-12-25 · [GitHub](https://github.com/arenekosreal/role-playing) · 个人维护
 
 **为 LLM 角色扮演提供系统提示词的资料集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arenekosreal/role-playing 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-16 10 → 2026-12-15 12（+2）
+2026-11-17 10 → 2026-12-16 13（+3）
 
 
 ---

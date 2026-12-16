@@ -1,6 +1,6 @@
 # sui-ni2/personal-ai-os
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/sui-ni2/personal-ai-os) · 个人维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sui-ni2/personal-ai-os) · 个人维护 · 中文 README
 
 **本地优先、供应商中立的个人 AI 工作台，含聊天/记忆/MCP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sui-ni2/personal-ai-os 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 55 --> 60
+    line [58, 59, 56]
 ```
 
-2026-11-16 58 → 2026-12-15 59（+1）
+2026-11-17 58 → 2026-12-16 56（-2）
 
 
 ---

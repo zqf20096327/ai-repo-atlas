@@ -1,6 +1,6 @@
 # ChromaDotNet/ChromaDB.Client
 
-⭐ 37 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client) · [官网](https://chromadotnet.org) · 组织维护
+⭐ 37 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client) · [官网](https://chromadotnet.org) · 组织维护
 
 **给 .NET 开发者提供 Chroma 向量数据库的客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChromaDotNet/ChromaDB.Client 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-16 36 → 2026-12-15 37（+1）
+2026-11-17 36 → 2026-12-16 37（+1）
 
 
 ---

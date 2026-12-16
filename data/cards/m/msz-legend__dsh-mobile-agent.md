@@ -1,6 +1,6 @@
 # msz-legend/dsh-mobile-agent
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/msz-legend/dsh-mobile-agent) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/msz-legend/dsh-mobile-agent) · 个人维护 · 中文 README
 
 **手机安全接入 DSH Desktop 并让 Agent 操作安卓的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "msz-legend/dsh-mobile-agent 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-15"]
+    x-axis ["2026-12-02", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-15 3（+0）
+2026-12-02 3 → 2026-12-16 3（+0）
 
 
 ---

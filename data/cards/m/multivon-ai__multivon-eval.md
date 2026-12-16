@@ -1,6 +1,6 @@
 # multivon-ai/multivon-eval
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
 
 **面向生产团队的 LLM 应用评测库：确定性检查+LLM 裁判**
 
@@ -47,12 +47,12 @@ Python 测试库，用于评测 LLM 应用、RAG 系统与 agent：定义任务�
 ```mermaid
 xychart-beta
     title "multivon-ai/multivon-eval 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 26（+0）
 
 
 ---

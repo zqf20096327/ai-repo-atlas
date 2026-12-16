@@ -1,6 +1,6 @@
 # xpert-ai/xpert
 
-⭐ 467 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
+⭐ 466 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
 
 **构建与治理 AI Agent 团队的开源平台及桌面应用**
 
@@ -47,12 +47,12 @@ Xpert 是用于构建、运行和治理 AI Agent 团队的开源平台，提供�
 ```mermaid
 xychart-beta
     title "xpert-ai/xpert 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-04", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 466 --> 471
-    line [470, 469, 468, 467, 467]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-04", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 465 --> 471
+    line [470, 469, 468, 467, 466]
 ```
 
-2026-11-16 470 → 2026-12-15 467（-3）
+2026-11-17 470 → 2026-12-16 466（-4）
 
 
 ---

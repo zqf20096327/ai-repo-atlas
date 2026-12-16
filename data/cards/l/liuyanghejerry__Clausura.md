@@ -1,6 +1,6 @@
 # liuyanghejerry/Clausura
 
-⭐ 205 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
+⭐ 205 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
 
 **面向 CI/CD 流水线的 LLM agent 门禁 CLI 工具**
 
@@ -47,12 +47,12 @@ Clausura 是为 CI/CD 流水线设计的 CLI 工具：对代码库运行有界�
 ```mermaid
 xychart-beta
     title "liuyanghejerry/Clausura 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 204 --> 206
     line [205, 205]
 ```
 
-2026-11-16 205 → 2026-12-15 205（+0）
+2026-11-17 205 → 2026-12-16 205（+0）
 
 
 ---

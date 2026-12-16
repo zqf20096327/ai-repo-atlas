@@ -1,6 +1,6 @@
 # Ahren09/SARA
 
-⭐ 257 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Ahren09/SARA) · [官网](https://ahren09.github.io/SARA/) · 组织维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Ahren09/SARA) · [官网](https://ahren09.github.io/SARA/) · 组织维护
 
 **论文官方实现：RAG 上下文压缩方法 SARA，k 条文本+n−k 压缩嵌入**
 
@@ -45,12 +45,12 @@ ACL 2026 论文 SARA 的官方实现（Georgia Tech 与 Visa Research 合作）�
 ```mermaid
 xychart-beta
     title "Ahren09/SARA 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 256 --> 259
-    line [258, 257, 257]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 232 --> 260
+    line [258, 257, 234]
 ```
 
-2026-11-16 258 → 2026-12-15 257（-1）
+2026-11-17 258 → 2026-12-16 234（-24）
 
 
 ---

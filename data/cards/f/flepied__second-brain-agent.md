@@ -1,6 +1,6 @@
 # flepied/second-brain-agent
 
-⭐ 314 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/flepied/second-brain-agent) · 个人维护
+⭐ 315 · Python · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/flepied/second-brain-agent) · 个人维护
 
 **个人 Markdown 笔记的自动索引与问答 AI agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "flepied/second-brain-agent 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-15"]
+    title "flepied/second-brain-agent 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-15", "2026-12-16"]
     y-axis "stars" 311 --> 316
-    line [312, 313, 314, 315, 314]
+    line [312, 313, 314, 315, 314, 315]
 ```
 
-2026-11-16 312 → 2026-12-15 314（+2）
+2026-11-17 312 → 2026-12-16 315（+3）
 
 
 ---

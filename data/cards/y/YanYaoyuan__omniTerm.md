@@ -1,6 +1,6 @@
 # YanYaoyuan/omniTerm
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/YanYaoyuan/omniTerm) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向开发者：集成 Codex Agent 的跨平台终端工作台**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，把本地 shell 标签、分屏、SSH、图形化 SFTP �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

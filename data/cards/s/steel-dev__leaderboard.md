@@ -1,6 +1,6 @@
 # steel-dev/leaderboard
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/steel-dev/leaderboard) · [官网](https://leaderboard.steel.dev) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/steel-dev/leaderboard) · [官网](https://leaderboard.steel.dev) · 组织维护
 
 **浏览器 Agent 与编码 Agent 基准排行榜的开放参考**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "steel-dev/leaderboard 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 47 --> 50
-    line [49, 48, 49, 49]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 47 --> 51
+    line [49, 48, 49, 50]
 ```
 
-2026-11-16 49 → 2026-12-15 49（+0）
+2026-11-17 49 → 2026-12-16 50（+1）
 
 
 ---

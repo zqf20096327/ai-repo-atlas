@@ -1,6 +1,6 @@
 # run-llama/llama-agents
 
-⭐ 474 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/run-llama/llama-agents) · [官网](https://www.llamaindex.ai/) · 组织维护
+⭐ 474 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/run-llama/llama-agents) · [官网](https://www.llamaindex.ai/) · 组织维护
 
 **构建与部署文档中心 AI agent 的 Python 编排框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "run-llama/llama-agents 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-16"]
     y-axis "stars" 466 --> 475
     line [467, 468, 469, 470, 471, 472, 473, 474, 474]
 ```
 
-2026-11-16 467 → 2026-12-15 474（+7）
+2026-11-17 467 → 2026-12-16 474（+7）
 
 
 ---

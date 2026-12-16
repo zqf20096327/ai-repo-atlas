@@ -1,6 +1,6 @@
 # slax-lab/slax-reader
 
-⭐ 87 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/slax-lab/slax-reader) · [官网](https://slax.com/reader/) · 组织维护 · 中文 README
+⭐ 87 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/slax-lab/slax-reader) · [官网](https://slax.com/reader/) · 组织维护 · 中文 README
 
 **开源 AI 稍后读应用：保存网页、划线并讨论**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "slax-lab/slax-reader 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-09", "2026-12-16"]
     y-axis "stars" 84 --> 88
     line [85, 86, 87, 87]
 ```
 
-2026-11-16 85 → 2026-12-15 87（+2）
+2026-11-17 85 → 2026-12-16 87（+2）
 
 
 ---

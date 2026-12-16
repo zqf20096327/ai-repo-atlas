@@ -1,6 +1,6 @@
 # mlr-org/mlr3book
 
-⭐ 284 · TeX · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/mlr-org/mlr3book) · [官网](https://mlr3book.mlr-org.com/) · 组织维护
+⭐ 284 · TeX · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3book) · [官网](https://mlr3book.mlr-org.com/) · 组织维护
 
 **mlr3 机器学习框架的免费在线书籍构建仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3book 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 282 --> 285
     line [283, 284, 284]
 ```
 
-2026-11-16 283 → 2026-12-15 284（+1）
+2026-11-17 283 → 2026-12-16 284（+1）
 
 
 ---

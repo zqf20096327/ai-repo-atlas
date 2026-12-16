@@ -1,6 +1,6 @@
 # rmstools/Multinode-Flux2-Klein-for-ComfyUI
 
-⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rmstools/Multinode-Flux2-Klein-for-ComfyUI) · 组织维护
+⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/rmstools/Multinode-Flux2-Klein-for-ComfyUI) · 组织维护
 
 **ComfyUI 单节点工作区：FLUX.2 Klein 图像生成、编辑与合成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rmstools/Multinode-Flux2-Klein-for-ComfyUI 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-15 5（+2）
+2026-12-03 3 → 2026-12-16 6（+3）
 
 
 ---

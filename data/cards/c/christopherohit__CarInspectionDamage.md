@@ -1,6 +1,6 @@
 # christopherohit/CarInspectionDamage
 
-⭐ 24 · Python · 推送 2026-12-12 · [GitHub](https://github.com/christopherohit/CarInspectionDamage) · [官网](https://christopherohit.github.io/CarInspectionDamage/) · 个人维护
+⭐ 24 · Python · 推送 2026-12-14 · [GitHub](https://github.com/christopherohit/CarInspectionDamage) · [官网](https://christopherohit.github.io/CarInspectionDamage/) · 个人维护
 
 **基于 YOLO 与 Detectron2 的车辆损伤自动检测与定损流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "christopherohit/CarInspectionDamage 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-12 24 → 2026-12-15 24（+0）
+2026-12-12 24 → 2026-12-16 24（+0）
 
 
 ---

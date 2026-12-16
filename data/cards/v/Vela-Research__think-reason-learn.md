@@ -1,6 +1,6 @@
 # Vela-Research/think-reason-learn
 
-⭐ 23 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Vela-Research/think-reason-learn) · [官网](https://thinkreasonlearn.com/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Vela-Research/think-reason-learn) · [官网](https://thinkreasonlearn.com/) · 组织维护
 
 **以 LLM 为推理函数重写经典 ML 算法的 Python 库**
 
@@ -46,12 +46,12 @@ TRL 扩展传统机器学习：将决策树、随机森林等核心算法重新�
 ```mermaid
 xychart-beta
     title "Vela-Research/think-reason-learn 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-16 22 → 2026-12-15 23（+1）
+2026-11-17 22 → 2026-12-16 23（+1）
 
 
 ---

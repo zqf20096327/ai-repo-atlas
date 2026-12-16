@@ -1,6 +1,6 @@
 # mobinbiback/Subify
 
-⭐ 51 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mobinbiback/Subify) · [官网](http://sub-ify.site/) · 个人维护
+⭐ 52 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mobinbiback/Subify) · [官网](http://sub-ify.site/) · 个人维护
 
 **给网页视频用户提供 AI 字幕翻译、双语字幕与配音的浏览器扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mobinbiback/Subify 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 46 --> 52
-    line [47, 48, 49, 50, 51, 51]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 46 --> 53
+    line [47, 48, 49, 50, 51, 52]
 ```
 
-2026-11-16 47 → 2026-12-15 51（+4）
+2026-11-17 47 → 2026-12-16 52（+5）
 
 
 ---

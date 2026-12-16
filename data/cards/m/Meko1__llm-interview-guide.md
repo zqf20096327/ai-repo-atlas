@@ -1,6 +1,6 @@
 # Meko1/llm-interview-guide
 
-⭐ 46 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Meko1/llm-interview-guide) · [官网](https://meko1.github.io/llm-interview-guide/) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Meko1/llm-interview-guide) · [官网](https://meko1.github.io/llm-interview-guide/) · 个人维护 · 中文 README
 
 **面向面试者与入门开发者的大模型知识地图与学习路径**
 
@@ -46,12 +46,12 @@ Atlas（原 LLMGuide）是一个 VitePress 构建的开源中文文档站点，�
 ```mermaid
 xychart-beta
     title "Meko1/llm-interview-guide 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 37 --> 47
-    line [38, 39, 42, 43, 44, 45, 46, 46]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 37 --> 48
+    line [38, 39, 42, 43, 44, 45, 46, 47]
 ```
 
-2026-11-16 38 → 2026-12-15 46（+8）
+2026-11-17 38 → 2026-12-16 47（+9）
 
 
 ---

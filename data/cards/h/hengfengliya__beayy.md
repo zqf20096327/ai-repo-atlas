@@ -1,6 +1,6 @@
 # hengfengliya/beayy
 
-⭐ 97 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/hengfengliya/beayy) · [官网](https://beayy.com) · 个人维护 · 中文 README
+⭐ 98 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/hengfengliya/beayy) · [官网](https://beayy.com) · 个人维护 · 中文 README
 
 **本地优先的多设备自动日记工具，AI 定时写摘要**
 
@@ -46,12 +46,12 @@ Beayy 在 Mac、Windows 电脑后台采集 app 与窗口切换、键入内容、
 ```mermaid
 xychart-beta
     title "hengfengliya/beayy 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 93 --> 99
-    line [94, 95, 96, 98, 96, 97, 97]
+    line [94, 95, 96, 98, 96, 97, 98]
 ```
 
-2026-11-16 94 → 2026-12-15 97（+3）
+2026-11-17 94 → 2026-12-16 98（+4）
 
 
 ---

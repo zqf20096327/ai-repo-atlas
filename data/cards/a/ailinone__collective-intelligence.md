@@ -1,6 +1,6 @@
 # ailinone/collective-intelligence
 
-⭐ 236 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护 · 中文 README
+⭐ 236 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护 · 中文 README
 
 **让大量 AI 模型以 32 种策略协同生成结果的集体智能引擎**
 
@@ -47,12 +47,12 @@ Ailin¹ 是一个开源集体智能引擎：通过持续发现引擎索引约 90
 ```mermaid
 xychart-beta
     title "ailinone/collective-intelligence 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 226 --> 237
     line [227, 228, 229, 233, 236, 236]
 ```
 
-2026-11-16 227 → 2026-12-15 236（+9）
+2026-11-17 227 → 2026-12-16 236（+9）
 
 
 ---

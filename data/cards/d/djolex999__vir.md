@@ -1,6 +1,6 @@
 # djolex999/vir
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/djolex999/vir) · [官网](https://virwiki.dev) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/djolex999/vir) · [官网](https://virwiki.dev) · 个人维护
 
 **从 Claude Code/Codex 会话记录蒸馏个人 LLM 知识库的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "djolex999/vir 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-16 20 → 2026-12-15 23（+3）
+2026-11-17 20 → 2026-12-16 24（+4）
 
 
 ---

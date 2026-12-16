@@ -1,6 +1,6 @@
 # workaipvlinh-byte/qwen4-35b-a3b-desktop-ui
 
-⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 Qwen4-35B-A3B 本地桌面聊天界面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 19 --> 29
-    line [20, 25, 27, 28]
+    title "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 19 --> 32
+    line [20, 25, 27, 28, 31]
 ```
 
-2026-12-12 20 → 2026-12-15 28（+8）
+2026-12-12 20 → 2026-12-16 31（+11）
 
 
 ---

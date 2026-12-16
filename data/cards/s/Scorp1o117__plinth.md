@@ -1,6 +1,6 @@
 # Scorp1o117/plinth
 
-⭐ 124 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
+⭐ 136 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
 
 **给 Windows/Linux 用户一键运行本地 LLM 并提供固定 OpenAI 兼容地址**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Scorp1o117/plinth 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 29 --> 132
-    line [37, 64, 81, 100, 124]
+    title "Scorp1o117/plinth 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 28 --> 145
+    line [37, 64, 81, 100, 124, 136]
 ```
 
-2026-12-10 37 → 2026-12-15 124（+87）
+2026-12-10 37 → 2026-12-16 136（+99）
 
 
 ---

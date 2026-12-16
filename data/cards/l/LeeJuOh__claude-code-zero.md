@@ -1,6 +1,6 @@
 # LeeJuOh/claude-code-zero
 
-⭐ 52 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/LeeJuOh/claude-code-zero) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LeeJuOh/claude-code-zero) · 个人维护
 
 **为 Claude Code 用户提供插件与技能的市场合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LeeJuOh/claude-code-zero 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-16 52 → 2026-12-15 52（+0）
+2026-11-17 52 → 2026-12-16 52（+0）
 
 
 ---

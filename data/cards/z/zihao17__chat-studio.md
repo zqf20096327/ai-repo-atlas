@@ -1,6 +1,6 @@
 # zihao17/chat-studio
 
-⭐ 38 · TypeScript · 推送 2026-04-17 · [GitHub](https://github.com/zihao17/chat-studio) · [官网](http://8.130.174.186/) · 个人维护 · 中文 README
+⭐ 37 · TypeScript · 推送 2026-04-17 · [GitHub](https://github.com/zihao17/chat-studio) · [官网](http://8.130.174.186/) · 个人维护 · 中文 README
 
 **开源 AI 对话平台：多会话聊天、知识库 RAG 与工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zihao17/chat-studio 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 37（-1）
 
 
 ---

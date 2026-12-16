@@ -1,6 +1,6 @@
 # Adolanium/hermes-clinepass
 
-⭐ 21 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Adolanium/hermes-clinepass) · [官网](https://github.com/Adolanium/hermes-clinepass) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Adolanium/hermes-clinepass) · [官网](https://github.com/Adolanium/hermes-clinepass) · 个人维护
 
 **让 Hermes Agent 通过 ClinePass 调用 Kimi/GLM/DeepSeek 等模型的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Adolanium/hermes-clinepass 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 13 --> 22
-    line [14, 17, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 13 --> 23
+    line [14, 17, 20, 21, 22]
 ```
 
-2026-11-16 14 → 2026-12-15 21（+7）
+2026-11-17 14 → 2026-12-16 22（+8）
 
 
 ---

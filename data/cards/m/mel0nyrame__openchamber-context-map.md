@@ -1,6 +1,6 @@
 # mel0nyrame/openchamber-context-map
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/mel0nyrame/openchamber-context-map) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenChamber 面板：查看上次模型请求的上下文占用分布**
 
@@ -11,7 +11,7 @@ OpenChamber 的 rail 面板扩展，将当前会话最近一次模型请求的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

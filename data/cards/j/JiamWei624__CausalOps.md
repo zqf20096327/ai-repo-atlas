@@ -1,6 +1,6 @@
 # JiamWei624/CausalOps
 
-⭐ 104 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JiamWei624/CausalOps) · 个人维护 · 中文 README
+⭐ 93 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JiamWei624/CausalOps) · 个人维护 · 中文 README
 
 **面向因果分析与可复现研究的本地 AI 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JiamWei624/CausalOps 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-15"]
-    y-axis "stars" 103 --> 105
-    line [104, 104]
+    x-axis ["2026-12-05", "2026-12-16"]
+    y-axis "stars" 92 --> 105
+    line [104, 93]
 ```
 
-2026-12-05 104 → 2026-12-15 104（+0）
+2026-12-05 104 → 2026-12-16 93（-11）
 
 
 ---

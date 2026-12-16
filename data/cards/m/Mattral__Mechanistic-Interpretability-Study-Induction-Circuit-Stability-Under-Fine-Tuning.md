@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-12", "2026-12-16"]
     y-axis "stars" 11 --> 16
     line [15, 13, 12, 12]
 ```
 
-2026-11-16 15 → 2026-12-15 12（-3）
+2026-11-17 15 → 2026-12-16 12（-3）
 
 
 ---

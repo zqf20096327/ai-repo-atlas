@@ -1,6 +1,6 @@
 # ZhiDuan-art/Klipora-app
 
-⭐ 13 · 推送 2026-12-11 · [GitHub](https://github.com/ZhiDuan-art/Klipora-app) · 个人维护 · 中文 README
+⭐ 13 · 推送 2026-12-14 · [GitHub](https://github.com/ZhiDuan-art/Klipora-app) · 个人维护 · 中文 README
 
 **Apple Silicon Mac 上的一体化本地 AI 创作工作站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhiDuan-art/Klipora-app 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
+    x-axis ["2026-12-07", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-07 13 → 2026-12-15 13（+0）
+2026-12-07 13 → 2026-12-16 13（+0）
 
 
 ---

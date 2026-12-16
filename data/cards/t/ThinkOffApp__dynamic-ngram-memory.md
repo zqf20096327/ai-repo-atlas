@@ -1,6 +1,6 @@
 # ThinkOffApp/dynamic-ngram-memory
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ThinkOffApp/dynamic-ngram-memory) · [官网](https://doi.org/10.5281/zenodo.23604600) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ThinkOffApp/dynamic-ngram-memory) · [官网](https://doi.org/10.5281/zenodo.23604600) · 组织维护
 
 **为语言模型推理引擎提供可编辑显式笔记记忆的模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThinkOffApp/dynamic-ngram-memory 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-27", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-27 15 → 2026-12-15 15（+0）
+2026-11-27 15 → 2026-12-16 16（+1）
 
 
 ---

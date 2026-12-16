@@ -1,6 +1,6 @@
 # leopiney/linus-torvalds-skills
 
-⭐ 305 · 推送 2026-04-23 · [GitHub](https://github.com/leopiney/linus-torvalds-skills) · 个人维护 · 中文 README
+⭐ 306 · 推送 2026-04-23 · [GitHub](https://github.com/leopiney/linus-torvalds-skills) · 个人维护 · 中文 README
 
 **约束 AI 编程助手行为的单文件准则（CLAUDE.md）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leopiney/linus-torvalds-skills 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 298 --> 306
-    line [299, 300, 301, 302, 303, 304, 305, 305]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 298 --> 307
+    line [299, 300, 301, 302, 303, 304, 305, 306]
 ```
 
-2026-11-16 299 → 2026-12-15 305（+6）
+2026-11-17 299 → 2026-12-16 306（+7）
 
 
 ---

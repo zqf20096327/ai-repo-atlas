@@ -1,6 +1,6 @@
 # kyegomez/Lets-Verify-Step-by-Step
 
-⭐ 120 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kyegomez/Lets-Verify-Step-by-Step) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 120 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kyegomez/Lets-Verify-Step-by-Step) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **OpenAI 过程监督论文的 PyTorch 实现，含 PRM 奖励模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/Lets-Verify-Step-by-Step 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-12", "2026-12-16"]
     y-axis "stars" 117 --> 121
     line [118, 119, 120, 120]
 ```
 
-2026-11-16 118 → 2026-12-15 120（+2）
+2026-11-17 118 → 2026-12-16 120（+2）
 
 
 ---

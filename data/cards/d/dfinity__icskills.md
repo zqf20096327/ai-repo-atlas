@@ -1,6 +1,6 @@
 # dfinity/icskills
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/dfinity/icskills) · [官网](https://skills.internetcomputer.org) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dfinity/icskills) · [官网](https://skills.internetcomputer.org) · 组织维护
 
 **面向 ICP 开发的 Agent 可读技能文件库，减少 AI 幻觉**
 
@@ -45,12 +45,12 @@ DFINITY 维护的 Internet Computer（ICP）开发技能文件集合：每个能
 ```mermaid
 xychart-beta
     title "dfinity/icskills 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16"]
     y-axis "stars" 39 --> 43
     line [40, 41, 42, 41, 41]
 ```
 
-2026-11-16 40 → 2026-12-15 41（+1）
+2026-11-17 40 → 2026-12-16 41（+1）
 
 
 ---

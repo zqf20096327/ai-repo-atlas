@@ -1,6 +1,6 @@
 # ymcui/Chinese-LLaMA-Alpaca-3
 
-⭐ 1,975 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/Chinese-LLaMA-Alpaca-3) · 个人维护 · 中文 README
+⭐ 1,973 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/Chinese-LLaMA-Alpaca-3) · 个人维护 · 中文 README
 
 **基于 Meta Llama-3 的中文增量预训练与指令精调开源大模型**
 
@@ -45,12 +45,12 @@ Chinese-LLaMA-Alpaca 系列第三期项目，开源 Llama-3-Chinese-8B 基座模
 ```mermaid
 xychart-beta
     title "ymcui/Chinese-LLaMA-Alpaca-3 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 1974 --> 1979
-    line [1978, 1977, 1978, 1977, 1976, 1975, 1975]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 1972 --> 1979
+    line [1978, 1977, 1978, 1977, 1976, 1975, 1973]
 ```
 
-2026-11-16 1,978 → 2026-12-15 1,975（-3）
+2026-11-17 1,978 → 2026-12-16 1,973（-5）
 
 
 ---

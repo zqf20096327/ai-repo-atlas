@@ -1,6 +1,6 @@
 # smarter-sh/smarter
 
-⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/smarter-sh/smarter) · [官网](https://smarter.sh/) · 组织维护
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/smarter-sh/smarter) · [官网](https://smarter.sh/) · 组织维护
 
 **YAML 声明式构建 AI 应用与资源管理的云原生平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smarter-sh/smarter 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-16"]
     y-axis "stars" 15 --> 19
     line [17, 16, 17, 18, 18]
 ```
 
-2026-11-16 17 → 2026-12-15 18（+1）
+2026-11-17 17 → 2026-12-16 18（+1）
 
 
 ---

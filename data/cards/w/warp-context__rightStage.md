@@ -1,6 +1,6 @@
 # warp-context/rightStage
 
-⭐ 339 · Shell · MIT · 推送 2026-09-07 · [GitHub](https://github.com/warp-context/rightStage) · [官网](https://github.com/warp-context/rightStage) · 个人维护 · 中文 README
+⭐ 326 · Shell · MIT · 推送 2026-09-07 · [GitHub](https://github.com/warp-context/rightStage) · [官网](https://github.com/warp-context/rightStage) · 个人维护 · 中文 README
 
 **跨终端窗口同步 AI 上下文的三个 shell 脚本工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "warp-context/rightStage 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 338 --> 340
-    line [339, 339]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 325 --> 340
+    line [339, 326]
 ```
 
-2026-11-16 339 → 2026-12-15 339（+0）
+2026-11-17 339 → 2026-12-16 326（-13）
 
 
 ---

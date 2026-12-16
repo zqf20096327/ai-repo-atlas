@@ -1,6 +1,6 @@
 # OEvortex/ctx-coding-agent
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/OEvortex/ctx-coding-agent) · [官网](https://oevortex.github.io/ctx-coding-agent/) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/OEvortex/ctx-coding-agent) · [官网](https://oevortex.github.io/ctx-coding-agent/) · 组织维护
 
 **终端里的极简编程 agent：读码改码跑命令完成多步任务**
 
@@ -46,12 +46,12 @@ Ctx 是一个编程 agent harness：给定目标和工作目录后读取文件�
 ```mermaid
 xychart-beta
     title "OEvortex/ctx-coding-agent 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-12 11 → 2026-12-15 11（+0）
+2026-12-12 11 → 2026-12-16 12（+1）
 
 
 ---

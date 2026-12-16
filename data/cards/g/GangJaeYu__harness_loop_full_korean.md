@@ -1,6 +1,6 @@
 # GangJaeYu/harness_loop_full_korean
 
-⭐ 11 · MIT · 推送 2026-11-01 · [GitHub](https://github.com/GangJaeYu/harness_loop_full_korean) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GangJaeYu/harness_loop_full_korean) · 个人维护 · 中文 README
 
 **面向 Claude Code 与 Codex 的韩语智能体开发技能插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GangJaeYu/harness_loop_full_korean 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-10-29", "2026-11-20", "2026-12-09", "2026-12-16"]
     y-axis "stars" 3 --> 12
     line [4, 10, 11, 11]
 ```
 
-2026-10-28 4 → 2026-12-15 11（+7）
+2026-10-29 4 → 2026-12-16 11（+7）
 
 
 ---

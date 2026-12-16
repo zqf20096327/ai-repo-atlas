@@ -1,6 +1,6 @@
 # ry-ops/unifi-mcp-server
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.dev/unifi-mcp-server/) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.dev/unifi-mcp-server/) · 个人维护
 
 **面向 Claude 等 MCP 客户端的 UniFi 网络管理服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ry-ops/unifi-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-30 15 → 2026-12-15 17（+2）
+2026-11-30 15 → 2026-12-16 18（+3）
 
 
 ---

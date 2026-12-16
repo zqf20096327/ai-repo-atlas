@@ -1,6 +1,6 @@
 # quantumnic/ssd-llm
 
-⭐ 70 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/quantumnic/ssd-llm) · 个人维护
+⭐ 70 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/quantumnic/ssd-llm) · 个人维护
 
 **在 Apple Silicon 上用 SSD 扩展内存运行 70B+ LLM 的推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "quantumnic/ssd-llm 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-15"]
+    title "quantumnic/ssd-llm 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 64 --> 71
-    line [65, 66, 67, 68, 67, 68, 70]
+    line [65, 66, 67, 68, 67, 68, 70, 70]
 ```
 
-2026-11-16 65 → 2026-12-15 70（+5）
+2026-11-17 65 → 2026-12-16 70（+5）
 
 
 ---

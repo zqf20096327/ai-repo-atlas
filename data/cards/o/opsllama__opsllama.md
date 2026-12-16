@@ -1,6 +1,6 @@
 # opsllama/opsllama
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/opsllama/opsllama) · [官网](https://opsllama.ai) · 组织维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/opsllama/opsllama) · [官网](https://opsllama.ai) · 组织维护
 
 **本地模型驱动的 Kubernetes/AWS SRE 诊断 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "opsllama/opsllama 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 20 --> 25
-    line [21, 23, 24, 24]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 20 --> 26
+    line [21, 23, 24, 25]
 ```
 
-2026-12-10 21 → 2026-12-15 24（+3）
+2026-12-10 21 → 2026-12-16 25（+4）
 
 
 ---

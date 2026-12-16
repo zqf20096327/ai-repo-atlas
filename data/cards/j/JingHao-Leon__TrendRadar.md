@@ -1,6 +1,6 @@
 # JingHao-Leon/TrendRadar
 
-⭐ 47 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/JingHao-Leon/TrendRadar) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/JingHao-Leon/TrendRadar) · 个人维护 · 中文 README
 
 **聚合微博/知乎/B站热点并做情感趋势分析的CLI工具**
 
@@ -45,12 +45,12 @@ Python 命令行工具，一条流水线完成并发抓取三个平台公开榜�
 ```mermaid
 xychart-beta
     title "JingHao-Leon/TrendRadar 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 43 --> 48
+    line [47, 44]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 44（-3）
 
 
 ---

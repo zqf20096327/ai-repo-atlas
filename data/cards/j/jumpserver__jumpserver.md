@@ -1,10 +1,10 @@
 # jumpserver/jumpserver
 
-⭐ 32,130 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/jumpserver/jumpserver) · [官网](https://jumpserver.com) · 组织维护 · 中文 README
+⭐ 32,142 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/jumpserver/jumpserver) · [官网](https://jumpserver.com) · 组织维护 · 中文 README
 
-**面向 DevOps/IT 团队的开源 PAM 堡垒机平台，带 AI 能力**
+**给 DevOps/IT 团队提供 AI 能力加持的开源堡垒机 PAM 平台**
 
-开源特权访问管理（PAM）平台，即堡垒机：为 DevOps 与 IT 团队提供统一工作区，安全接入 SSH、RDP、Kubernetes、数据库、网站、RemoteApp、VirtualApp 等资产。组件按角色划分：核心项目含 Web 界面（Lina）、Web 终端（Luna）、协议连接代理（KoKo）、数据库连接器（Chen）与 AI 组件（Kael）；企业组件扩展 Windows 应用、RDP、数据库、VNC 代理等接入。快速入门要求 64 位 Linux 服务器（≥4 核 8 GB），通过官方脚本一键部署后经浏览器访问。版本维护分 5.x、4.10.x LTS 与 3.10.x，V3 社区版/企业版分别公布生命周期终止日期。
+JumpServer 是一个开源特权访问管理（PAM）平台，即堡垒机，为 DevOps 与 IT 团队提供统一工作区，安全接入 SSH、RDP、Kubernetes、数据库、网站、RemoteApp、VirtualApp 等资源。平台自托管、可离线运行、无运行时遥测。组件按角色划分：核心项目（Lina Web 界面、Luna Web 终端、KoKo 协议连接代理、Chen 数据库连接器、Kael AI 组件）提供平台基础与 AI 能力，另有企业版组件扩展应用与协议接入，部署通过一键脚本完成。
 
 ## 筛选速览
 
@@ -26,39 +26,39 @@
 
 ## 能力要点
 
-- 统一接入 SSH、RDP、Kubernetes、数据库、RemoteApp、VirtualApp 等多种资产
-- Kael AI 组件提供终端 AI 提示与 AI 助手（截图展示）
-- KoKo TUI 支持多 SSH 会话管理与可搜索的授权资产列表
-- 提供 11 种语言文档与一键部署脚本
+- 统一接入 SSH/RDP/Kubernetes/数据库/网站/RemoteApp/VirtualApp
+- Kael AI 组件与终端 AI 提示、AI 助手界面
+- 完全自托管、可离线运行、无运行时遥测
+- 一键脚本快速部署，默认 admin 账号 Web 访问
 
 ## 适用场景
 
-- 为企业服务器和数据库统一管控特权访问并留存会话审计
-- IT 团队通过堡垒机代理接入 RDP/VNC/应用等异构资源
-- 运维团队借助内置 AI 助手处理终端操作
+- 为团队搭建统一的服务器与数据库安全接入入口
+- 对 SSH/RDP/Kubernetes 等资产做集中访问管理与审计
+- 离线内网环境中自托管堡垒机
 
 ## 场景标签
 
- · 领域:企业 IT/安全运维
+ · 领域:信息安全/运维工具
 
 ## 证据(README 行号)
 
-> L17: JumpServer is an open-source Privileged Access Management (PAM) platform with AI-powered capabilities. It gives Dev
-> L59: JumpServer groups its components by role. Core projects provide the platform, web interface, terminal, protocol con
-> L89:  JumpServer AI component
+> L19: JumpServer is an open-source Privileged Access Management (PAM) platform with AI-powered capabilities. It gives Dev
+> L91:  Kael
+> L93:  JumpServer AI component
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jumpserver/jumpserver 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 31956 --> 32145
-    line [31971, 31981, 31988, 31990, 31992, 31998, 32006, 32024, 32048, 32055, 32057, 32061, 32062, 32064, 32074, 32080, 32086, 32090, 32091, 32100, 32110, 32123, 32124, 32129, 32130]
+    title "jumpserver/jumpserver 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 31954 --> 32159
+    line [31971, 31981, 31988, 31990, 31992, 31998, 32006, 32024, 32048, 32055, 32057, 32061, 32062, 32064, 32074, 32080, 32086, 32090, 32091, 32100, 32110, 32123, 32124, 32129, 32130, 32142]
 ```
 
-2026-11-16 31,971 → 2026-12-15 32,130（+159）
+2026-11-17 31,971 → 2026-12-16 32,142（+171）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `920467e9454b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5f7ddc756ef3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # boromat/polcv
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/boromat/polcv) · [官网](https://boromat.pl/#polcv) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/boromat/polcv) · [官网](https://boromat.pl/#polcv) · 个人维护
 
 **面向波兰求职者的本地简历定制生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boromat/polcv 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-15 3（+0）
+2026-11-17 3 → 2026-12-16 3（+0）
 
 
 ---

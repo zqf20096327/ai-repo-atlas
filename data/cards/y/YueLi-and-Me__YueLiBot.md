@@ -1,6 +1,6 @@
 # YueLi-and-Me/YueLiBot
 
-⭐ 48 · Python · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/YueLi-and-Me/YueLiBot) · [官网](https://docs.yuelibot.org/) · 个人维护 · 中文 README
+⭐ 47 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/YueLi-and-Me/YueLiBot) · [官网](https://docs.yuelibot.org/) · 个人维护 · 中文 README
 
 **LLM 驱动的 QQ 陪伴智能体：有记忆、性格与作息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YueLi-and-Me/YueLiBot 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-12-12", "2026-12-16"]
     y-axis "stars" 45 --> 49
-    line [46, 47, 46, 48, 48]
+    line [46, 47, 46, 48, 47]
 ```
 
-2026-11-16 46 → 2026-12-15 48（+2）
+2026-11-17 46 → 2026-12-16 47（+1）
 
 
 ---

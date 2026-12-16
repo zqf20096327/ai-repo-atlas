@@ -1,6 +1,6 @@
 # Geoalert/mapflow-qgis
 
-⭐ 35 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Geoalert/mapflow-qgis) · [官网](https://docs.mapflow.ai/api/qgis_mapflow.html) · 组织维护
+⭐ 35 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Geoalert/mapflow-qgis) · [官网](https://docs.mapflow.ai/api/qgis_mapflow.html) · 组织维护
 
 **QGIS 插件：在 QGIS 内用 AI 模型从影像提取建筑物、道路、林地等要素**
 
@@ -47,12 +47,12 @@ Geoalert 的 Mapflow 官方 QGIS 插件（4.0 版，Mapflow Next）：在 QGIS �
 ```mermaid
 xychart-beta
     title "Geoalert/mapflow-qgis 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 35（+0）
 
 
 ---

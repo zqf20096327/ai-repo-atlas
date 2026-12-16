@@ -1,6 +1,6 @@
 # BowyerHearth76/WSL2-RAM-Disk-Cleaner
 
-⭐ 65 · 推送 2026-12-11 · [GitHub](https://github.com/BowyerHearth76/WSL2-RAM-Disk-Cleaner) · 个人维护
+⭐ 60 · 推送 2026-12-11 · [GitHub](https://github.com/BowyerHearth76/WSL2-RAM-Disk-Cleaner) · 个人维护
 
 **给 Windows 开发者压缩 WSL2 虚拟磁盘并释放占用内存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BowyerHearth76/WSL2-RAM-Disk-Cleaner 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 64 --> 67
-    line [66, 65, 65]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 59 --> 67
+    line [66, 65, 60]
 ```
 
-2026-12-13 66 → 2026-12-15 65（-1）
+2026-12-13 66 → 2026-12-16 60（-6）
 
 
 ---

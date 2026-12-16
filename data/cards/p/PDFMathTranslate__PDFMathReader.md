@@ -1,6 +1,6 @@
 # PDFMathTranslate/PDFMathReader
 
-⭐ 100 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护 · 中文 README
+⭐ 101 · JavaScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护 · 中文 README
 
 **在任意平台实时翻译并阅读科学 PDF 文献**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PDFMathTranslate/PDFMathReader 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15"]
+    title "PDFMathTranslate/PDFMathReader 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 95 --> 102
-    line [96, 97, 98, 99, 100, 101, 100, 101, 100, 101, 100]
+    line [96, 97, 98, 99, 100, 101, 100, 101, 100, 101, 100, 101]
 ```
 
-2026-11-16 96 → 2026-12-15 100（+4）
+2026-11-17 96 → 2026-12-16 101（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # vbcherepanov/total-agent-memory
 
-⭐ 79 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护 · 中文 README
 
 **为 AI 编程 agent 提供本地持久记忆的 MCP 服务器**
 
@@ -47,12 +47,12 @@ TAM 是面向 AI 编程 agent 的开源记忆服务器：在本地 SQLite 上存
 ```mermaid
 xychart-beta
     title "vbcherepanov/total-agent-memory 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 75 --> 80
-    line [77, 76, 77, 78, 79, 78, 79, 79]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 75 --> 81
+    line [77, 76, 77, 78, 79, 78, 79, 80]
 ```
 
-2026-11-16 77 → 2026-12-15 79（+2）
+2026-11-17 77 → 2026-12-16 80（+3）
 
 
 ---

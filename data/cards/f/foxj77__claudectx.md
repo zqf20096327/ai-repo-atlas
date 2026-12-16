@@ -1,6 +1,6 @@
 # foxj77/claudectx
 
-⭐ 144 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/foxj77/claudectx) · 个人维护
+⭐ 144 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/foxj77/claudectx) · 个人维护
 
 **Claude Code 配置切换 CLI：一条命令切换多套配置档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "foxj77/claudectx 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 143 --> 145
     line [144, 144]
 ```
 
-2026-11-16 144 → 2026-12-15 144（+0）
+2026-11-17 144 → 2026-12-16 144（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # beh74/pgassistant-community
 
-⭐ 57 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/beh74/pgassistant-community) · [官网](https://beh74.github.io/pgassistant-blog/) · 个人维护
+⭐ 58 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/beh74/pgassistant-community) · [官网](https://beh74.github.io/pgassistant-blog/) · 个人维护
 
 **面向开发者与 DBA 的 PostgreSQL 持续优化平台**
 
@@ -47,12 +47,12 @@ pgAssistant 是一个开源 PostgreSQL 改进平台，将数据库内省、负�
 ```mermaid
 xychart-beta
     title "beh74/pgassistant-community 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-16 57 → 2026-12-15 57（+0）
+2026-11-17 57 → 2026-12-16 58（+1）
 
 
 ---

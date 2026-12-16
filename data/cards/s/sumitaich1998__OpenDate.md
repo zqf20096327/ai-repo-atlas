@@ -1,6 +1,6 @@
 # sumitaich1998/OpenDate
 
-⭐ 20 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/sumitaich1998/OpenDate) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/sumitaich1998/OpenDate) · 个人维护
 
 **个人用 AI 约会 agent：用自有 Tinder token 与 LLM 代为筛选和聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sumitaich1998/OpenDate 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-28", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 17 --> 21
-    line [19, 18, 19, 20, 20]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-28", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 17 --> 22
+    line [19, 18, 19, 20, 21]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 21（+2）
 
 
 ---

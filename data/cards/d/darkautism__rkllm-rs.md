@@ -1,6 +1,6 @@
 # darkautism/rkllm-rs
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/darkautism/rkllm-rs) · [官网](https://github.com/darkautism/rkllm-rs) · 个人维护
+⭐ 15 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/darkautism/rkllm-rs) · [官网](https://github.com/darkautism/rkllm-rs) · 个人维护
 
 **RKLLM Runtime 的 Rust FFI 绑定：在 RK3588 上运行本地 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "darkautism/rkllm-rs 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
     y-axis "stars" 12 --> 16
     line [13, 15, 15]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 15（+2）
 
 
 ---

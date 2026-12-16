@@ -1,6 +1,6 @@
 # zjyzhj/harness-system
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zjyzhj/harness-system) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zjyzhj/harness-system) · 个人维护 · 中文 README
 
 **macOS 本地 AI 智能体指挥中心：统一管理多 bot 与 Coding CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zjyzhj/harness-system 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 10, 10]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 12
+    line [4, 6, 10, 11]
 ```
 
-2026-11-16 4 → 2026-12-15 10（+6）
+2026-11-17 4 → 2026-12-16 11（+7）
 
 
 ---

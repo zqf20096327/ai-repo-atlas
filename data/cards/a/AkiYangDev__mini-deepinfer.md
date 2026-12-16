@@ -1,6 +1,6 @@
 # AkiYangDev/mini-deepinfer
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/AkiYangDev/mini-deepinfer) · 个人维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/AkiYangDev/mini-deepinfer) · 个人维护 · 中文 README
 
 **面向 Ascend 910C 的教学型 LLM 推理引擎，还原 DeepInfer 执行设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkiYangDev/mini-deepinfer 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 28 --> 32
+    line [31, 30, 29]
 ```
 
-2026-11-16 31 → 2026-12-15 30（-1）
+2026-11-17 31 → 2026-12-16 29（-2）
 
 
 ---

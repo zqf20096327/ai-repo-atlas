@@ -1,6 +1,6 @@
 # mandeal303/tiktokenizer
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mandeal303/tiktokenizer) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mandeal303/tiktokenizer) · 个人维护
 
 **在线对比不同语言模型分词效果的交互式 playground**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "mandeal303/tiktokenizer 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 22 --> 52
-    line [50, 30, 28, 24, 24]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 14 --> 53
+    line [50, 30, 28, 24, 17]
 ```
 
-2026-11-16 50 → 2026-12-15 24（-26）
+2026-11-17 50 → 2026-12-16 17（-33）
 
 
 ---

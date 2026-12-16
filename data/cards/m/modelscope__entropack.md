@@ -1,6 +1,6 @@
 # modelscope/entropack
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/modelscope/entropack) · 组织维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelscope/entropack) · 组织维护 · 中文 README
 
 **PyTorch 张量压缩库：无损/有损压缩模型权重**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "modelscope/entropack 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-16"]
     y-axis "stars" 27 --> 33
     line [28, 30, 31, 30, 32, 32]
 ```
 
-2026-11-16 28 → 2026-12-15 32（+4）
+2026-11-17 28 → 2026-12-16 32（+4）
 
 
 ---

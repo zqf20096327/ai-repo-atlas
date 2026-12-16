@@ -1,6 +1,6 @@
 # microsoft/wassette
 
-⭐ 986 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/wassette) · [官网](https://microsoft.github.io/wassette/) · 组织维护
+⭐ 987 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/wassette) · [官网](https://microsoft.github.io/wassette/) · 组织维护
 
 **通过 MCP 安全运行 WebAssembly 组件的工具运行时**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/wassette 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 975 --> 987
-    line [977, 976, 977, 978, 979, 982, 983, 984, 985, 986]
+    title "microsoft/wassette 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 975 --> 988
+    line [977, 976, 977, 978, 979, 982, 983, 984, 985, 986, 987]
 ```
 
-2026-11-16 977 → 2026-12-15 986（+9）
+2026-11-17 977 → 2026-12-16 987（+10）
 
 
 ---

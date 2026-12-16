@@ -1,6 +1,6 @@
 # ceyyy427/finathink
 
-⭐ 248 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ceyyy427/finathink) · [官网](https://github.com/ceyyy427/finathink) · 个人维护 · 中文 README
+⭐ 232 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ceyyy427/finathink) · [官网](https://github.com/ceyyy427/finathink) · 个人维护 · 中文 README
 
 **本机运行的量化投研工作台：点内数据因子复算与纸面回测**
 
@@ -46,12 +46,12 @@ Finathink 是一个在本地运行的金融研究工具，围绕 point-in-time �
 ```mermaid
 xychart-beta
     title "ceyyy427/finathink 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 246 --> 249
-    line [247, 248, 248]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 231 --> 249
+    line [247, 248, 232]
 ```
 
-2026-11-16 247 → 2026-12-15 248（+1）
+2026-11-17 247 → 2026-12-16 232（-15）
 
 
 ---

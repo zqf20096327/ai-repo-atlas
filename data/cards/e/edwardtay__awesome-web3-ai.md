@@ -1,6 +1,6 @@
 # edwardtay/awesome-web3-ai
 
-⭐ 10 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/edwardtay/awesome-web3-ai) · 个人维护
+⭐ 10 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/edwardtay/awesome-web3-ai) · 个人维护
 
 **面向 Web3 开发者的 Web3 x AI 项目精选清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "edwardtay/awesome-web3-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-15 10（+0）
+2026-11-26 10 → 2026-12-16 10（+0）
 
 
 ---

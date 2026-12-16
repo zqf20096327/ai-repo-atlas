@@ -1,6 +1,6 @@
 # Gupta-Aryaman/ScanPlus
 
-⭐ 13 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Gupta-Aryaman/ScanPlus) · [官网](https://aryaman.space/from-scribbles-to-structured-data-processing-handwritten-prescriptions-with-spark-nlp/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Gupta-Aryaman/ScanPlus) · [官网](https://aryaman.space/from-scribbles-to-structured-data-processing-handwritten-prescriptions-with-spark-nlp/) · 个人维护
 
 **将医生手写处方转为结构化文本并分类药品、定时提醒的系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gupta-Aryaman/ScanPlus 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

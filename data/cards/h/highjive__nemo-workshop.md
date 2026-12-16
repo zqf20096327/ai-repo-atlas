@@ -1,6 +1,6 @@
 # highjive/nemo-workshop
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/highjive/nemo-workshop) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/highjive/nemo-workshop) · 个人维护
 
 **本地离线运行的创意助手：硬件/故事/艺术等部门化创作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "highjive/nemo-workshop 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-16 4 → 2026-12-15 4（+0）
+2026-11-17 4 → 2026-12-16 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # realspqrk/harness-subagent
 
-⭐ 19 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/realspqrk/harness-subagent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Codex/Grok 等编码 agent CLI 作为一次性子代理调度的 Claude 技能**
 
@@ -11,7 +11,7 @@ Agent Skills 格式的技能：宿主 agent（如 Claude Code）写任务简报�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

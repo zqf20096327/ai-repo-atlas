@@ -1,6 +1,6 @@
 # Seeed-Studio/AcousticsLab
 
-⭐ 24 · C++ · GPL-3.0 · 推送 2026-08-27 · [GitHub](https://github.com/Seeed-Studio/AcousticsLab) · [官网](https://seeed-studio.github.io/AcousticsLab/) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Seeed-Studio/AcousticsLab) · [官网](https://seeed-studio.github.io/AcousticsLab/) · 组织维护
 
 **面向 MCU/SBC 的声音与振动分析嵌入式 AI 框架**
 
@@ -11,7 +11,7 @@ Seeed Studio 维护的跨平台声学与振动分析框架，运行于 ESP32 等
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Seeed Studio 维护的跨平台声学与振动分析框架，运行于 ESP32 等
 ```mermaid
 xychart-beta
     title "Seeed-Studio/AcousticsLab 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-16 24 → 2026-12-15 24（+0）
+2026-11-17 24 → 2026-12-16 24（+0）
 
 
 ---

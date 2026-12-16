@@ -1,6 +1,6 @@
 # P-Slark/MiniGPT
 
-⭐ 90 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/P-Slark/MiniGPT) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/P-Slark/MiniGPT) · 个人维护
 
 **从零用 PyTorch 逐模块实现小型 LLM 的学习型代码库与历程记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "P-Slark/MiniGPT 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 89 --> 91
-    line [90, 90]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 88 --> 91
+    line [90, 89]
 ```
 
-2026-11-16 90 → 2026-12-15 90（+0）
+2026-11-17 90 → 2026-12-16 89（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # deathcats4/scholar-ppt-cn
 
-⭐ 71 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/deathcats4/scholar-ppt-cn) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/deathcats4/scholar-ppt-cn) · 个人维护 · 中文 README
 
 **给 Codex/ChatGPT 的中文学术 PPT 生成技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deathcats4/scholar-ppt-cn 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 59 --> 72
-    line [60, 61, 62, 64, 66, 67, 69, 70, 71]
+    title "deathcats4/scholar-ppt-cn 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 59 --> 73
+    line [60, 61, 62, 64, 66, 67, 69, 70, 71, 72]
 ```
 
-2026-11-16 60 → 2026-12-15 71（+11）
+2026-11-17 60 → 2026-12-16 72（+12）
 
 
 ---

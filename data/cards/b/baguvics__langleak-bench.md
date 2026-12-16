@@ -1,6 +1,6 @@
 # baguvics/langleak-bench
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/baguvics/langleak-bench) · [官网](https://baguvics.github.io/langleak-bench/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/baguvics/langleak-bench) · [官网](https://baguvics.github.io/langleak-bench/) · 个人维护 · 中文 README
 
 **LLM 多语言回答语言混杂（中文/英文混入）评测基准**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "baguvics/langleak-bench 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    title "baguvics/langleak-bench 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-15 4（+1）
+2026-12-13 3 → 2026-12-16 4（+1）
 
 
 ---

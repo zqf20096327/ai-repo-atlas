@@ -1,6 +1,6 @@
 # deemo0666/pallas-iphone-dsh-plugin
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/deemo0666/pallas-iphone-dsh-plugin) · [官网](https://pallas-agent.com/features/multi-device-ai) · 个人维护
+⭐ 18 · JavaScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/deemo0666/pallas-iphone-dsh-plugin) · [官网](https://pallas-agent.com/features/multi-device-ai) · 个人维护
 
 **为 Pallas Agent 用户提供 iPhone 配对与屏幕控制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deemo0666/pallas-iphone-dsh-plugin 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-12-12 19 → 2026-12-15 19（+0）
+2026-12-12 19 → 2026-12-16 18（-1）
 
 
 ---

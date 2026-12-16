@@ -1,6 +1,6 @@
 # AbsoluteMode/whytap
 
-⭐ 16 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
+⭐ 20 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
 
 **Mac 刘海区一站式工具：听写/会议纪要/Agent/截图等合于一体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AbsoluteMode/whytap 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 9 --> 17
-    line [10, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 9 --> 21
+    line [10, 13, 14, 15, 16, 20]
 ```
 
-2026-12-03 10 → 2026-12-15 16（+6）
+2026-12-03 10 → 2026-12-16 20（+10）
 
 
 ---

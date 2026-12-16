@@ -1,6 +1,6 @@
 # sattyamjjain/agent-audit-kit
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/sattyamjjain/agent-audit-kit) · [官网](https://auditkit.sattyamjjain.in) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sattyamjjain/agent-audit-kit) · [官网](https://auditkit.sattyamjjain.in) · 个人维护
 
 **MCP 连接的 AI agent 管道静态安全扫描器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sattyamjjain/agent-audit-kit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 12（+0）
 
 
 ---

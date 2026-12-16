@@ -1,6 +1,6 @@
 # HexamindOrganisation/hexgate
 
-⭐ 30 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/HexamindOrganisation/hexgate) · [官网](https://hexgate.ai) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HexamindOrganisation/hexgate) · [官网](https://hexgate.ai) · 组织维护
 
 **AI agent 工具调用的运行时授权与审计 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HexamindOrganisation/hexgate 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 24 --> 31
     line [25, 26, 27, 29, 30, 30]
 ```
 
-2026-11-16 25 → 2026-12-15 30（+5）
+2026-11-17 25 → 2026-12-16 30（+5）
 
 
 ---

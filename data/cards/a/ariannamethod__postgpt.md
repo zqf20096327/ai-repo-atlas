@@ -46,12 +46,12 @@ Python/C 双实现的约 140K 参数小型 transformer（2 层、4 头，含 Con
 ```mermaid
 xychart-beta
     title "ariannamethod/postgpt 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 26（+0）
 
 
 ---

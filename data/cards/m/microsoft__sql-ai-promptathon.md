@@ -45,12 +45,12 @@ Codespaces 就绪的练习工作区：预配置含 Zava 公司销售/客服/产�
 ```mermaid
 xychart-beta
     title "microsoft/sql-ai-promptathon 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-16 49 → 2026-12-15 49（+0）
+2026-11-17 49 → 2026-12-16 49（+0）
 
 
 ---

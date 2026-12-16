@@ -1,6 +1,6 @@
 # shivammehta25/Matcha-TTS
 
-⭐ 1,376 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
+⭐ 1,376 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
 
 **基于条件流匹配的非自回归神经 TTS 模型官方实现**
 
@@ -46,12 +46,12 @@ ICASSP 2024 论文 Matcha-TTS 的官方 PyTorch 实现：非自回归 TTS 架构
 ```mermaid
 xychart-beta
     title "shivammehta25/Matcha-TTS 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-06", "2026-12-16"]
     y-axis "stars" 1372 --> 1377
     line [1373, 1375, 1374, 1375, 1376, 1376]
 ```
 
-2026-11-16 1,373 → 2026-12-15 1,376（+3）
+2026-11-17 1,373 → 2026-12-16 1,376（+3）
 
 
 ---

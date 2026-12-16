@@ -1,6 +1,6 @@
 # saltysalrua/Novelai-harness
 
-⭐ 24 · Dart · MIT · 推送 2026-12-14 · [GitHub](https://github.com/saltysalrua/Novelai-harness) · 个人维护 · 中文 README
+⭐ 24 · Dart · MIT · 推送 2026-12-15 · [GitHub](https://github.com/saltysalrua/Novelai-harness) · 个人维护 · 中文 README
 
 **NovelAI 第三方跨平台客户端与 AI 对话工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "saltysalrua/Novelai-harness 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-16"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-27 25 → 2026-12-15 24（-1）
+2026-11-27 25 → 2026-12-16 24（-1）
 
 
 ---

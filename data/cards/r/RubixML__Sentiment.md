@@ -45,12 +45,12 @@ Rubix ML 官方示例项目：用多层感知机（Multilayer Perceptron）在 I
 ```mermaid
 xychart-beta
     title "RubixML/Sentiment 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-16 119 → 2026-12-15 119（+0）
+2026-11-17 119 → 2026-12-16 119（+0）
 
 
 ---

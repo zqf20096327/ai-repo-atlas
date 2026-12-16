@@ -1,6 +1,6 @@
 # ragpi/ragpi
 
-⭐ 261 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/ragpi/ragpi) · [官网](https://docs.ragpi.io) · 组织维护
+⭐ 260 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/ragpi/ragpi) · [官网](https://docs.ragpi.io) · 组织维护
 
 **基于自有文档构建知识库并生成回答的开源 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ragpi/ragpi 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 259 --> 262
-    line [260, 261, 261]
+    line [260, 261, 260]
 ```
 
-2026-11-16 260 → 2026-12-15 261（+1）
+2026-11-17 260 → 2026-12-16 260（+0）
 
 
 ---

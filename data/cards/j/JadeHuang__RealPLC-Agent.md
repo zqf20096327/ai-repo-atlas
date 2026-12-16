@@ -1,6 +1,6 @@
 # JadeHuang/RealPLC-Agent
 
-⭐ 50 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
+⭐ 50 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
 **给 PLC 工程师用 AI 在 CODESYS/TIA 里验证生成代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JadeHuang/RealPLC-Agent 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16"]
     y-axis "stars" 42 --> 51
     line [43, 44, 45, 46, 47, 48, 49, 50, 50]
 ```
 
-2026-11-16 43 → 2026-12-15 50（+7）
+2026-11-17 43 → 2026-12-16 50（+7）
 
 
 ---

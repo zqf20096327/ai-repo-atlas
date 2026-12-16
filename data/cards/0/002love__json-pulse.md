@@ -1,6 +1,6 @@
 # 002love/json-pulse
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/002love/json-pulse) · [官网](https://json.dentry.rocks) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/002love/json-pulse) · [官网](https://json.dentry.rocks) · 个人维护
 
 **面向前端开发者的流式 JSON 实时检视 React 组件**
 
@@ -44,13 +44,13 @@ json-pulse 是一个 React 19 的 JSON 检视组件库：通过增量流式解�
 
 ```mermaid
 xychart-beta
-    title "002love/json-pulse 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    title "002love/json-pulse 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-14 3 → 2026-12-15 6（+3）
+2026-12-14 3 → 2026-12-16 6（+3）
 
 
 ---

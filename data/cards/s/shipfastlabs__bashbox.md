@@ -1,6 +1,6 @@
 # shipfastlabs/bashbox
 
-⭐ 49 · PHP · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shipfastlabs/bashbox) · 组织维护
+⭐ 49 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/shipfastlabs/bashbox) · 组织维护
 
 **给 AI agent 用的沙箱化 bash 解释器（纯 PHP 实现）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shipfastlabs/bashbox 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-16 48 → 2026-12-15 49（+1）
+2026-11-17 48 → 2026-12-16 49（+1）
 
 
 ---

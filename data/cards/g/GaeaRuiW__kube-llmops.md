@@ -1,6 +1,6 @@
 # GaeaRuiW/kube-llmops
 
-⭐ 102 · Go · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/GaeaRuiW/kube-llmops) · 个人维护 · 中文 README
+⭐ 95 · Go · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/GaeaRuiW/kube-llmops) · 个人维护 · 中文 README
 
 **Kubernetes 原生 LLMOps 平台：一条命令部署整套 LLM 运维栈**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GaeaRuiW/kube-llmops 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 101 --> 103
-    line [102, 102]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 94 --> 103
+    line [102, 95]
 ```
 
-2026-11-16 102 → 2026-12-15 102（+0）
+2026-11-17 102 → 2026-12-16 95（-7）
 
 
 ---

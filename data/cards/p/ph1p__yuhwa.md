@@ -1,6 +1,6 @@
 # ph1p/yuhwa
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ph1p/yuhwa) · [官网](https://ph1p.github.io/yuhwa/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ph1p/yuhwa) · [官网](https://ph1p.github.io/yuhwa/) · 个人维护
 
 **文本生成 SVG 图表的语言工具，支持 AI agent 起草与校验**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ph1p/yuhwa 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-15 3（+0）
+2026-12-09 3 → 2026-12-16 3（+0）
 
 
 ---

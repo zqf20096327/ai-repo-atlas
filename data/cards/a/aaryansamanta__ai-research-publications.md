@@ -1,6 +1,6 @@
 # aaryansamanta/ai-research-publications
 
-⭐ 664 · HTML · 推送 2026-12-13 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
+⭐ 651 · HTML · 推送 2026-12-13 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
 
 **高中生 AI 科研作品集：2 篇论文与多个 ML 项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aaryansamanta/ai-research-publications 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 663 --> 665
-    line [664, 664]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 650 --> 665
+    line [664, 651]
 ```
 
-2026-11-16 664 → 2026-12-15 664（+0）
+2026-11-17 664 → 2026-12-16 651（-13）
 
 
 ---

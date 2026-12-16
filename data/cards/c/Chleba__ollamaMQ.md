@@ -1,6 +1,6 @@
 # Chleba/ollamaMQ
 
-⭐ 134 · Rust · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Chleba/ollamaMQ) · 个人维护
+⭐ 134 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Chleba/ollamaMQ) · 个人维护
 
 **为多用户多后端 LLM API 提供排队调度与负载均衡的代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chleba/ollamaMQ 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-30", "2026-12-15"]
+    title "Chleba/ollamaMQ 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-30", "2026-12-15", "2026-12-16"]
     y-axis "stars" 131 --> 135
-    line [133, 132, 133, 134]
+    line [133, 132, 133, 134, 134]
 ```
 
-2026-11-16 133 → 2026-12-15 134（+1）
+2026-11-17 133 → 2026-12-16 134（+1）
 
 
 ---

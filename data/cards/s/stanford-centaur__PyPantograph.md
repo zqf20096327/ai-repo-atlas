@@ -1,6 +1,6 @@
 # stanford-centaur/PyPantograph
 
-⭐ 153 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/stanford-centaur/PyPantograph) · [官网](https://centaur.stanford.edu/PyPantograph/) · 组织维护
+⭐ 154 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/stanford-centaur/PyPantograph) · [官网](https://centaur.stanford.edu/PyPantograph/) · 组织维护
 
 **Lean 4 的 Python 交互接口：程序化执行策略与提取数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stanford-centaur/PyPantograph 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 151 --> 154
-    line [152, 153, 152, 153, 153]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 151 --> 155
+    line [152, 153, 152, 153, 154]
 ```
 
-2026-11-16 152 → 2026-12-15 153（+1）
+2026-11-17 152 → 2026-12-16 154（+2）
 
 
 ---

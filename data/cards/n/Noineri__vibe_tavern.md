@@ -1,6 +1,6 @@
 # Noineri/vibe_tavern
 
-⭐ 89 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Noineri/vibe_tavern) · [官网](https://vibe-tavern.com) · 个人维护
+⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Noineri/vibe_tavern) · [官网](https://vibe-tavern.com) · 个人维护
 
 **本地优先的 AI 角色扮演客户端：聊天、角色卡、语音一站式自托管**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Noineri/vibe_tavern 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 83 --> 90
-    line [84, 85, 86, 84, 85, 87, 88, 89]
+    title "Noineri/vibe_tavern 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 83 --> 91
+    line [84, 85, 86, 84, 85, 87, 88, 89, 90]
 ```
 
-2026-11-16 84 → 2026-12-15 89（+5）
+2026-11-17 84 → 2026-12-16 90（+6）
 
 
 ---

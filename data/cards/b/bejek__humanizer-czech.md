@@ -1,6 +1,6 @@
 # bejek/humanizer-czech
 
-⭐ 29 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/bejek/humanizer-czech) · 个人维护
+⭐ 30 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/bejek/humanizer-czech) · 个人维护
 
 **捷克语 AI 文本人性化 skill：检测并改写 27 种 AI 写作痕迹**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bejek/humanizer-czech 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-16"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-16 28 → 2026-12-15 29（+1）
+2026-11-17 28 → 2026-12-16 30（+2）
 
 
 ---

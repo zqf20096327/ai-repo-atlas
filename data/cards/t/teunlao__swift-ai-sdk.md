@@ -1,6 +1,6 @@
 # teunlao/swift-ai-sdk
 
-⭐ 160 · Swift · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/teunlao/swift-ai-sdk) · [官网](https://swift-ai-sdk-docs.vercel.app) · 个人维护
+⭐ 161 · Swift · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/teunlao/swift-ai-sdk) · [官网](https://swift-ai-sdk-docs.vercel.app) · 个人维护
 
 **面向 Apple 平台的 Swift 统一 AI SDK，单一 API 接 36 家模型商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "teunlao/swift-ai-sdk 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 156 --> 161
-    line [157, 158, 159, 160, 160]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 156 --> 162
+    line [157, 158, 159, 160, 161]
 ```
 
-2026-11-16 157 → 2026-12-15 160（+3）
+2026-11-17 157 → 2026-12-16 161（+4）
 
 
 ---

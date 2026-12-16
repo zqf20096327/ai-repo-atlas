@@ -1,6 +1,6 @@
 # croit/aiplane
 
-⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/croit/aiplane) · [官网](https://www.croit.io/solutions/aiplane) · 组织维护
+⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/croit/aiplane) · [官网](https://www.croit.io/solutions/aiplane) · 组织维护
 
 **自托管企业 AI 网关与 agent 平台：接入模型、工具与数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "croit/aiplane 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-12", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-12", "2026-12-14", "2026-12-16"]
     y-axis "stars" 33 --> 42
     line [34, 36, 37, 38, 40, 41, 41]
 ```
 
-2026-11-16 34 → 2026-12-15 41（+7）
+2026-11-17 34 → 2026-12-16 41（+7）
 
 
 ---

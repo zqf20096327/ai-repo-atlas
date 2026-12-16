@@ -44,12 +44,12 @@ hf-endpoints-emulator 由 Hugging Face 团队维护，提供命令行工具 hf-e
 ```mermaid
 xychart-beta
     title "huggingface/hf-endpoints-emulator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-16 25 → 2026-12-15 25（+0）
+2026-11-17 25 → 2026-12-16 25（+0）
 
 
 ---

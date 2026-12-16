@@ -1,6 +1,6 @@
 # HunterLzap/rag-tender
 
-⭐ 96 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/HunterLzap/rag-tender) · 个人维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/HunterLzap/rag-tender) · 个人维护 · 中文 README
 
 **面向招投标的本地化 RAG 工作台：标书解读、资质对标与填写建议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HunterLzap/rag-tender 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 96, 96]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 84 --> 98
+    line [96, 97, 96, 85]
 ```
 
-2026-11-16 96 → 2026-12-15 96（+0）
+2026-11-17 96 → 2026-12-16 85（-11）
 
 
 ---

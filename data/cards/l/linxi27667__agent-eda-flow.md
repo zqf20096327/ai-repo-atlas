@@ -1,6 +1,6 @@
 # linxi27667/agent-eda-flow
 
-⭐ 7 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
 
 **面向嘉立创 EDA 用户的 AI Agent PCB 设计引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "linxi27667/agent-eda-flow 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 8
-    line [3, 6, 7]
+    title "linxi27667/agent-eda-flow 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 12
+    line [3, 6, 7, 11]
 ```
 
-2026-12-09 3 → 2026-12-15 7（+4）
+2026-12-09 3 → 2026-12-16 11（+8）
 
 
 ---

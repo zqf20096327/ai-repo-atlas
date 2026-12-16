@@ -1,6 +1,6 @@
 # langfuse/langfuse-workshop
 
-⭐ 67 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langfuse/langfuse-workshop) · [官网](https://langfuse.com/workshop) · 组织维护
+⭐ 68 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langfuse/langfuse-workshop) · [官网](https://langfuse.com/workshop) · 组织维护
 
 **面向开发者的 Langfuse 端到端 AI 工程实战教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-workshop 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 62 --> 68
-    line [63, 65, 66, 67, 67]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 62 --> 69
+    line [63, 65, 66, 67, 68]
 ```
 
-2026-11-16 63 → 2026-12-15 67（+4）
+2026-11-17 63 → 2026-12-16 68（+5）
 
 
 ---

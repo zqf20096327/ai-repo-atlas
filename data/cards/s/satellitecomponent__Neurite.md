@@ -1,6 +1,6 @@
 # satellitecomponent/Neurite
 
-⭐ 2,178 · JavaScript · MIT · 推送 2026-03-16 · [GitHub](https://github.com/satellitecomponent/Neurite) · [官网](https://neurite.network/) · 组织维护
+⭐ 2,179 · JavaScript · MIT · 推送 2026-03-16 · [GitHub](https://github.com/satellitecomponent/Neurite) · [官网](https://neurite.network/) · 组织维护
 
 **在曼德博分形集中做思维导图并嵌入 AI agent 的知识工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "satellitecomponent/Neurite 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-15"]
+    title "satellitecomponent/Neurite 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2167 --> 2180
-    line [2168, 2169, 2170, 2172, 2174, 2176, 2179, 2178]
+    line [2168, 2169, 2170, 2172, 2174, 2176, 2179, 2178, 2179]
 ```
 
-2026-11-16 2,168 → 2026-12-15 2,178（+10）
+2026-11-17 2,168 → 2026-12-16 2,179（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # andreluizbvs/InsPLAD
 
-⭐ 189 · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/andreluizbvs/InsPLAD) · [官网](https://andreluizbvs.github.io/InsPLAD/) · 组织维护
+⭐ 190 · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/andreluizbvs/InsPLAD) · [官网](https://andreluizbvs.github.io/InsPLAD/) · 组织维护
 
 **电力线部件巡检无人机图像数据集与基准（1 万余张）**
 
@@ -45,12 +45,12 @@ InsPLAD 是面向电力线部件巡检的无人机彩色图像数据集与基准
 ```mermaid
 xychart-beta
     title "andreluizbvs/InsPLAD 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 182 --> 190
-    line [183, 184, 186, 187, 188, 189, 189]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 182 --> 191
+    line [183, 184, 186, 187, 188, 189, 190]
 ```
 
-2026-11-16 183 → 2026-12-15 189（+6）
+2026-11-17 183 → 2026-12-16 190（+7）
 
 
 ---

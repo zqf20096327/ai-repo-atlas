@@ -1,6 +1,6 @@
 # chopratejas/headroom-zed
 
-⭐ 67 · Rust · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/chopratejas/headroom-zed) · [官网](https://github.com/chopratejas/headroom) · 个人维护
+⭐ 66 · Rust · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/chopratejas/headroom-zed) · [官网](https://github.com/chopratejas/headroom) · 个人维护
 
 **Zed 编辑器扩展：为 AI agent 接入 Headroom 上下文压缩 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chopratejas/headroom-zed 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 65 --> 68
+    line [67, 66]
 ```
 
-2026-11-16 67 → 2026-12-15 67（+0）
+2026-11-17 67 → 2026-12-16 66（-1）
 
 
 ---

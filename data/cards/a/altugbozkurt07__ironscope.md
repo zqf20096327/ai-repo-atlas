@@ -1,6 +1,6 @@
 # altugbozkurt07/ironscope
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/altugbozkurt07/ironscope) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/altugbozkurt07/ironscope) · 个人维护
 
 **用 eBPF 追踪并管控 LLM agent 工具的系统调用行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "altugbozkurt07/ironscope 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

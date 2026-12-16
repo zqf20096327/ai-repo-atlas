@@ -46,12 +46,12 @@ DeepSeek Harness 的社区插件（独立于 DeepSeek AI），以施工现场协
 ```mermaid
 xychart-beta
     title "AIRPhoon/dsh-construction-site 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-16 3 → 2026-12-15 4（+1）
+2026-11-17 3 → 2026-12-16 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OriginTrail/dkg
 
-⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
+⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
 
 **给多智能体系统提供可验证共享知识图谱记忆的节点软件**
 
@@ -46,13 +46,13 @@ DKG V10 节点 monorepo，包含节点守护进程、CLI、仪表盘 UI、协议
 
 ```mermaid
 xychart-beta
-    title "OriginTrail/dkg 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-14", "2026-11-20", "2026-12-02", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 132 --> 142
-    line [141, 135, 136, 133, 134, 140, 140]
+    title "OriginTrail/dkg 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-11-20", "2026-12-02", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 132 --> 141
+    line [135, 136, 133, 134, 140, 140]
 ```
 
-2026-11-02 141 → 2026-12-15 140（-1）
+2026-11-08 135 → 2026-12-16 140（+5）
 
 
 ---

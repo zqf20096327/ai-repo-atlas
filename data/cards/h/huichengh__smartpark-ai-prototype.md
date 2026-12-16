@@ -1,6 +1,6 @@
 # huichengh/smartpark-ai-prototype
 
-⭐ 95 · Python · 推送 2026-12-13 · [GitHub](https://github.com/huichengh/smartpark-ai-prototype) · [官网](https://smartpark-prototype.app.workbuddy.host/?sharecode=OZRLZ6WAJN) · 个人维护 · 中文 README
+⭐ 88 · Python · 推送 2026-12-13 · [GitHub](https://github.com/huichengh/smartpark-ai-prototype) · [官网](https://smartpark-prototype.app.workbuddy.host/?sharecode=OZRLZ6WAJN) · 个人维护 · 中文 README
 
 **面向园区运营方的多租户 AI 智能体管理平台原型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huichengh/smartpark-ai-prototype 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 93 --> 96
-    line [95, 94, 95, 95]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 87 --> 96
+    line [95, 94, 95, 88]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 88（-7）
 
 
 ---

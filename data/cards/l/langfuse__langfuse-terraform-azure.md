@@ -1,6 +1,6 @@
 # langfuse/langfuse-terraform-azure
 
-⭐ 38 · HCL · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langfuse/langfuse-terraform-azure) · 组织维护
+⭐ 38 · HCL · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-terraform-azure) · 组织维护
 
 **在 Azure 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-terraform-azure 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 38（+0）
 
 
 ---

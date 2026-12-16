@@ -1,6 +1,6 @@
 # DCAN-Labs/BIBSnet
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/DCAN-Labs/BIBSnet) · [官网](https://bibsnet.readthedocs.io/en/latest/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/DCAN-Labs/BIBSnet) · [官网](https://bibsnet.readthedocs.io/en/latest/) · 组织维护
 
 **婴儿脑部 MRI 解剖分割的 BIDS App 深度学习容器**
 
@@ -44,12 +44,12 @@ BIBSNet（Baby and Infant Brain Segmentation Neural Network）是以 BIDS App �
 ```mermaid
 xychart-beta
     title "DCAN-Labs/BIBSnet 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-16 13 → 2026-12-15 15（+2）
+2026-11-17 13 → 2026-12-16 16（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/clarity-mcp-server
 
-⭐ 156 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/clarity-mcp-server) · [官网](https://clarity.microsoft.com) · 组织维护
+⭐ 157 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/clarity-mcp-server) · [官网](https://clarity.microsoft.com) · 组织维护
 
 **让 MCP 客户端用自然语言查询 Microsoft Clarity 分析数据的服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/clarity-mcp-server 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 142 --> 157
-    line [143, 144, 145, 146, 147, 148, 149, 151, 152, 154, 155, 156]
+    title "microsoft/clarity-mcp-server 星数(近 13 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 142 --> 158
+    line [143, 144, 145, 146, 147, 148, 149, 151, 152, 154, 155, 156, 157]
 ```
 
-2026-11-16 143 → 2026-12-15 156（+13）
+2026-11-17 143 → 2026-12-16 157（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # yanliudesign/job-description-skill
 
-⭐ 118 · 推送 2026-07-24 · [GitHub](https://github.com/yanliudesign/job-description-skill) · 个人维护 · 中文 README
+⭐ 119 · 推送 2026-07-24 · [GitHub](https://github.com/yanliudesign/job-description-skill) · 个人维护 · 中文 README
 
 **解析职位描述并生成求职策略报告的 Claude 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yanliudesign/job-description-skill 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 115 --> 119
-    line [116, 117, 118, 118]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 115 --> 120
+    line [116, 117, 118, 119]
 ```
 
-2026-11-16 116 → 2026-12-15 118（+2）
+2026-11-17 116 → 2026-12-16 119（+3）
 
 
 ---

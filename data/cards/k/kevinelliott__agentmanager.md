@@ -1,6 +1,6 @@
 # kevinelliott/agentmanager
 
-⭐ 44 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kevinelliott/agentmanager) · [官网](https://kevinelliott.github.io/agentmanager/) · 个人维护
+⭐ 45 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kevinelliott/agentmanager) · [官网](https://kevinelliott.github.io/agentmanager/) · 个人维护
 
 **检测、安装与管理 AI Agent CLI 工具的 CLI/TUI 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kevinelliott/agentmanager 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 39 --> 45
-    line [41, 40, 41, 40, 41, 42, 43, 44, 44]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 39 --> 46
+    line [41, 40, 41, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-11-16 41 → 2026-12-15 44（+3）
+2026-11-17 41 → 2026-12-16 45（+4）
 
 
 ---

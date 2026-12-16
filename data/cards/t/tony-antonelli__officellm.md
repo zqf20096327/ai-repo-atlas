@@ -1,6 +1,6 @@
 # tony-antonelli/officellm
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/tony-antonelli/officellm) · [官网](https://officellm.vn) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/tony-antonelli/officellm) · [官网](https://officellm.vn) · 个人维护
 
 **调用本机 AI agent CLI 撰写 LaTeX/HTML 文档的桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tony-antonelli/officellm 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 5 --> 15
-    line [6, 12, 13, 14, 14]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 5 --> 17
+    line [6, 12, 13, 14, 16]
 ```
 
-2026-12-07 6 → 2026-12-15 14（+8）
+2026-12-07 6 → 2026-12-16 16（+10）
 
 
 ---

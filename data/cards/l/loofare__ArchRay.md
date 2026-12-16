@@ -1,6 +1,6 @@
 # loofare/ArchRay
 
-⭐ 4 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/loofare/ArchRay) · [官网](https://archray.dev) · 个人维护 · 中文 README
+⭐ 5 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/loofare/ArchRay) · [官网](https://archray.dev) · 个人维护 · 中文 README
 
 **给 AI 编码代理生成离线 3D/2D 架构图的开发工具**
 
@@ -45,12 +45,12 @@ ArchRay 以技能/命令形式装入 Claude Code、Cursor、Codex、Pi、Antigra
 ```mermaid
 xychart-beta
     title "loofare/ArchRay 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-28 3 → 2026-12-15 4（+1）
+2026-11-28 3 → 2026-12-16 5（+2）
 
 
 ---

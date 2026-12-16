@@ -1,6 +1,6 @@
 # sb-ai-lab/LightAutoML
 
-⭐ 1,487 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/sb-ai-lab/LightAutoML) · 组织维护
+⭐ 1,487 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sb-ai-lab/LightAutoML) · 组织维护
 
 **面向数据科学家的 AutoML 框架：少量代码自动生成 ML 模型**
 
@@ -46,12 +46,12 @@ LightAutoML (LAMA) 是用 Python 编写的 AutoML 框架，支持表格、时间
 ```mermaid
 xychart-beta
     title "sb-ai-lab/LightAutoML 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-16"]
     y-axis "stars" 1482 --> 1488
     line [1483, 1484, 1486, 1487, 1487]
 ```
 
-2026-11-16 1,483 → 2026-12-15 1,487（+4）
+2026-11-17 1,483 → 2026-12-16 1,487（+4）
 
 
 ---

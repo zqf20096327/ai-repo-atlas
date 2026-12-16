@@ -1,6 +1,6 @@
 # thejanu-dileepa/wifi-human-detector-esp32
 
-⭐ 12 · Python · 推送 2026-10-04 · [GitHub](https://github.com/thejanu-dileepa/wifi-human-detector-esp32) · 个人维护
+⭐ 13 · Python · 推送 2026-10-04 · [GitHub](https://github.com/thejanu-dileepa/wifi-human-detector-esp32) · 个人维护
 
 **用 Wi-Fi CSI 在 ESP32-S3 上做人体存在与活动检测的开源项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thejanu-dileepa/wifi-human-detector-esp32 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

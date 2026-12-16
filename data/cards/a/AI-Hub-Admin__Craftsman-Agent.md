@@ -1,6 +1,6 @@
 # AI-Hub-Admin/Craftsman-Agent
 
-⭐ 35 · Python · 推送 2026-11-02 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护 · 中文 README
+⭐ 37 · Python · 推送 2026-11-02 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护 · 中文 README
 
 **创意设计 Agent 平台：把想法生成为 3D 模型、拼装图纸与实体产品**
 
@@ -46,13 +46,13 @@ Craftsman Agent 是一个创意设计 Agent 应用与商店：通过 20+ 个 Age
 
 ```mermaid
 xychart-beta
-    title "AI-Hub-Admin/Craftsman-Agent 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 20 --> 36
-    line [21, 22, 27, 28, 29, 30, 31, 32, 35]
+    title "AI-Hub-Admin/Craftsman-Agent 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 20 --> 38
+    line [21, 22, 27, 28, 29, 30, 31, 32, 35, 37]
 ```
 
-2026-11-16 21 → 2026-12-15 35（+14）
+2026-11-17 21 → 2026-12-16 37（+16）
 
 
 ---

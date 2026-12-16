@@ -1,6 +1,6 @@
 # aixplain/aiXplain
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/aixplain/aiXplain) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aixplain/aiXplain) · 组织维护
 
 **Python SDK：把 AI Agent 描述后一键部署为可调用的 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aixplain/aiXplain 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-16 59 → 2026-12-15 59（+0）
+2026-11-17 59 → 2026-12-16 59（+0）
 
 
 ---

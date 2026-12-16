@@ -1,6 +1,6 @@
 # seven0x16/chalklee
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/seven0x16/chalklee) · [官网](https://www.chalklee.com) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/seven0x16/chalklee) · [官网](https://www.chalklee.com) · 个人维护 · 中文 README
 
 **给老师用的开源本地题库与备课桌面工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seven0x16/chalklee 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 12
     line [3, 4, 7, 9, 10, 11, 11]
 ```
 
-2026-11-28 3 → 2026-12-15 11（+8）
+2026-11-28 3 → 2026-12-16 11（+8）
 
 
 ---

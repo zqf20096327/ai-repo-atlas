@@ -1,6 +1,6 @@
 # midcodehub/miaoCut
 
-⭐ 59 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/midcodehub/miaoCut) · [官网](https://miaocut.app) · 个人维护 · 中文 README
+⭐ 60 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/midcodehub/miaoCut) · [官网](https://miaocut.app) · 个人维护 · 中文 README
 
 **免注册的在线 AI 图像工具箱：一键抠图、去水印、老照片修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "midcodehub/miaoCut 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 55, 56, 58, 59, 59]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 54 --> 61
+    line [55, 56, 55, 56, 58, 59, 60]
 ```
 
-2026-11-16 55 → 2026-12-15 59（+4）
+2026-11-17 55 → 2026-12-16 60（+5）
 
 
 ---

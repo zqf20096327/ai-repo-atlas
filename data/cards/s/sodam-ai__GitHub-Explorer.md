@@ -1,6 +1,6 @@
 # sodam-ai/GitHub-Explorer
 
-⭐ 14 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/sodam-ai/GitHub-Explorer) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/sodam-ai/GitHub-Explorer) · 个人维护 · 中文 README
 
 **自然语言搜索 GitHub 仓库/代码/Issue 的桌面应用，AI 为可选功能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sodam-ai/GitHub-Explorer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 15（+1）
 
 
 ---

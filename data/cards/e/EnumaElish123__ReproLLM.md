@@ -1,6 +1,6 @@
 # EnumaElish123/ReproLLM
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/EnumaElish123/ReproLLM) · 个人维护
+⭐ 250 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/EnumaElish123/ReproLLM) · 个人维护
 
 **LLM 实验可复现性工具：审计、锁存、记录与漂移比对**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EnumaElish123/ReproLLM 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 268 --> 271
-    line [270, 269, 269]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 248 --> 272
+    line [270, 269, 250]
 ```
 
-2026-11-16 270 → 2026-12-15 269（-1）
+2026-11-17 270 → 2026-12-16 250（-20）
 
 
 ---

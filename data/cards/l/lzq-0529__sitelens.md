@@ -1,6 +1,6 @@
 # lzq-0529/sitelens
 
-⭐ 6 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/lzq-0529/sitelens) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/lzq-0529/sitelens) · 个人维护 · 中文 README
 
 **独立站自托管运营监控台：流量、SEO、GEO 引用与转化**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "lzq-0529/sitelens 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-16 6 → 2026-12-15 6（+0）
+2026-11-17 6 → 2026-12-16 7（+1）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SaimNadeemdev/MindWhisperAI-Cluely-Free-Alternative 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-16 39 → 2026-12-15 39（+0）
+2026-11-17 39 → 2026-12-16 39（+0）
 
 
 ---

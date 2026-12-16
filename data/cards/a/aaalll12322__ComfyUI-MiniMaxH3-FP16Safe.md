@@ -1,6 +1,6 @@
 # aaalll12322/ComfyUI-MiniMaxH3-FP16Safe
 
-⭐ 25 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-FP16Safe) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-FP16Safe) · 个人维护 · 中文 README
 
 **让 MiniMax H3 在无 bf16 硬件（如 V100）上以 fp16 稳定运行的 ComfyUI 节点**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，针对 MiniMax H3 音视频 DiT 官方不支持 fp16 �
 ```mermaid
 xychart-beta
     title "aaalll12322/ComfyUI-MiniMaxH3-FP16Safe 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-29", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-29", "2026-12-12", "2026-12-16"]
     y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    line [22, 23, 24, 25, 24]
 ```
 
-2026-11-16 22 → 2026-12-15 25（+3）
+2026-11-17 22 → 2026-12-16 24（+2）
 
 
 ---

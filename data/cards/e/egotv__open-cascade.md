@@ -1,6 +1,6 @@
 # egotv/open-cascade
 
-⭐ 123 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/egotv/open-cascade) · [官网](https://huggingface.co/ego-ai/Gemma-4-31b-Persona-Voice) · 组织维护
+⭐ 137 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/egotv/open-cascade) · [官网](https://huggingface.co/ego-ai/Gemma-4-31b-Persona-Voice) · 组织维护
 
 **全本地开源语音对话管线，替代 GPT-Live**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "egotv/open-cascade 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 71 --> 127
-    line [75, 95, 123]
+    title "egotv/open-cascade 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 69 --> 143
+    line [75, 95, 123, 137]
 ```
 
-2026-12-13 75 → 2026-12-15 123（+48）
+2026-12-13 75 → 2026-12-16 137（+62）
 
 
 ---

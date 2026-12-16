@@ -1,6 +1,6 @@
 # modelscope/ultron
 
-⭐ 206 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/modelscope/ultron) · [官网](https://writtingforfun-ultron.ms.show) · 组织维护 · 中文 README
+⭐ 205 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/modelscope/ultron) · [官网](https://writtingforfun-ultron.ms.show) · 组织维护 · 中文 README
 
 **面向通用 AI agent 的共享记忆/技能/配置 collective intelligence 系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "modelscope/ultron 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    title "modelscope/ultron 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 194 --> 207
-    line [196, 195, 197, 198, 199, 200, 201, 203, 206]
+    line [196, 195, 197, 198, 199, 200, 201, 203, 206, 205]
 ```
 
-2026-11-16 196 → 2026-12-15 206（+10）
+2026-11-17 196 → 2026-12-16 205（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # RapidSailorFreeze/studsmith
 
-⭐ 97 · 推送 2026-11-13 · [GitHub](https://github.com/RapidSailorFreeze/studsmith) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 端 Roblox Studio AI 智能体，用自然语言写 Luau 代码**
 

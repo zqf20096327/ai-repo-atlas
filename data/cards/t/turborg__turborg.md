@@ -1,6 +1,6 @@
 # turborg/turborg
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/turborg/turborg) · [官网](https://turborg.com) · 组织维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/turborg/turborg) · [官网](https://turborg.com) · 组织维护
 
 **Go 单二进制 IRC 机器人框架：连接器+弹跳器+Web UI+可选 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "turborg/turborg 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # donk569/blender-ai-character-skill
 
-⭐ 19 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/donk569/blender-ai-character-skill) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/donk569/blender-ai-character-skill) · 个人维护 · 中文 README
 
 **给 AI 助手用的 Blender 角色流水线：图→模型→骨架→动画**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "donk569/blender-ai-character-skill 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 10 --> 20
-    line [11, 14, 18, 19, 19]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 10 --> 21
+    line [11, 14, 18, 19, 20]
 ```
 
-2026-12-06 11 → 2026-12-15 19（+8）
+2026-12-06 11 → 2026-12-16 20（+9）
 
 
 ---

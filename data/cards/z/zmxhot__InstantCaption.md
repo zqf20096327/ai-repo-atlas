@@ -1,6 +1,6 @@
 # zmxhot/InstantCaption
 
-⭐ 43 · Java · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/zmxhot/InstantCaption) · [官网](https://github.com/zmxhot/InstantCaption/releases/tag/v1.20.1-beta.1) · 个人维护 · 中文 README
+⭐ 44 · Java · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/zmxhot/InstantCaption) · [官网](https://github.com/zmxhot/InstantCaption/releases/tag/v1.20.1-beta.1) · 个人维护 · 中文 README
 
 **Android 离线 AI 同声传译应用：本地大模型实时翻译字幕**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zmxhot/InstantCaption 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 26 --> 44
-    line [27, 28, 29, 31, 32, 33, 34, 35, 37, 39, 40, 43, 43]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 26 --> 45
+    line [27, 28, 29, 31, 32, 33, 34, 35, 37, 39, 40, 43, 44]
 ```
 
-2026-11-16 27 → 2026-12-15 43（+16）
+2026-11-17 27 → 2026-12-16 44（+17）
 
 
 ---

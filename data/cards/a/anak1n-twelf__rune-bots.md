@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-bots
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
 **给 OpenCode Rune 用户的插件：把 agent 变成有记忆的持久队友**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anak1n-twelf/rune-bots 星数(近 7 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 11 --> 29
-    line [12, 17, 18, 21, 25, 28, 28]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 11 --> 32
+    line [12, 17, 18, 21, 25, 28, 31]
 ```
 
-2026-12-04 12 → 2026-12-15 28（+16）
+2026-12-04 12 → 2026-12-16 31（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # Router0824/OpsPilot-AI
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Router0824/OpsPilot-AI) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Router0824/OpsPilot-AI) · 个人维护 · 中文 README
 
 **给项目团队的AI运营工作台：把会议文档转为任务与决策**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Router0824/OpsPilot-AI 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 72 --> 78
+    line [76, 77, 73]
 ```
 
-2026-11-16 76 → 2026-12-15 77（+1）
+2026-11-17 76 → 2026-12-16 73（-3）
 
 
 ---

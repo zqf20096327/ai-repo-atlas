@@ -1,6 +1,6 @@
 # Saturday-Company/monsters
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Saturday-Company/monsters) · [官网](https://getmonsters.dev) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Saturday-Company/monsters) · [官网](https://getmonsters.dev) · 组织维护 · 中文 README
 
 **本地多智能体桌面应用：一队 AI agent 在自己电脑上干活**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saturday-Company/monsters 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 16（+0）
 
 
 ---

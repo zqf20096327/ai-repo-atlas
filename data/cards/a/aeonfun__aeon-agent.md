@@ -1,6 +1,6 @@
 # aeonfun/aeon-agent
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aeonfun/aeon-agent) · [官网](https://t.me/aeon_agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 GitHub Actions 上定时无人值守运行的自主 agent 框架实例**
 
@@ -11,7 +11,7 @@ aeonfun/aeon-agent 是 Aeon 框架的公开运行实例（growth agent），驱�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

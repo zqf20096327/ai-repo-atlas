@@ -1,6 +1,6 @@
 # commercetools/commercetools-sdk-typescript
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/commercetools/commercetools-sdk-typescript) · [官网](https://commercetools.github.io/commercetools-sdk-typescript/) · 组织维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/commercetools/commercetools-sdk-typescript) · [官网](https://commercetools.github.io/commercetools-sdk-typescript/) · 组织维护
 
 **面向开发者的 commercetools API TypeScript SDK 集合**
 
@@ -43,13 +43,13 @@ commercetools 维护的 monorepo，包含从 commercetools API 参考自动生�
 
 ```mermaid
 xychart-beta
-    title "commercetools/commercetools-sdk-typescript 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "commercetools/commercetools-sdk-typescript 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 62 --> 65
-    line [64, 63]
+    line [64, 63, 63]
 ```
 
-2026-11-16 64 → 2026-12-15 63（-1）
+2026-11-17 64 → 2026-12-16 63（-1）
 
 
 ---

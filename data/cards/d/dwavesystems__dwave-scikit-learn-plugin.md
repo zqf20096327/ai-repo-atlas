@@ -1,6 +1,6 @@
 # dwavesystems/dwave-scikit-learn-plugin
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-01-14 · [GitHub](https://github.com/dwavesystems/dwave-scikit-learn-plugin) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-01-14 · [GitHub](https://github.com/dwavesystems/dwave-scikit-learn-plugin) · 组织维护
 
 **scikit-learn 插件：用量子-经典混合求解器做特征选择**
 
@@ -44,12 +44,12 @@ D-Wave 出品的 scikit-learn 插件包，提供 SelectFromQuadraticModel 转换
 ```mermaid
 xychart-beta
     title "dwavesystems/dwave-scikit-learn-plugin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

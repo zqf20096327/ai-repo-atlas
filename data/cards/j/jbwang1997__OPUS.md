@@ -1,6 +1,6 @@
 # jbwang1997/OPUS
 
-⭐ 189 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/jbwang1997/OPUS) · 组织维护 · 中文 README
+⭐ 190 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/jbwang1997/OPUS) · 组织维护 · 中文 README
 
 **自动驾驶 3D 占用预测框架：稀疏点集直接预测占用状态与语义**
 
@@ -45,12 +45,12 @@ NeurIPS 2024 论文 OPUS 及其后续 OPUS-V2 的官方实现，面向自动驾�
 ```mermaid
 xychart-beta
     title "jbwang1997/OPUS 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 186 --> 190
-    line [187, 188, 189, 189]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 186 --> 191
+    line [187, 188, 189, 190]
 ```
 
-2026-11-16 187 → 2026-12-15 189（+2）
+2026-11-17 187 → 2026-12-16 190（+3）
 
 
 ---

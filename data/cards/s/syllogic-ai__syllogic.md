@@ -1,6 +1,6 @@
 # syllogic-ai/syllogic
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-10-27 · [GitHub](https://github.com/syllogic-ai/syllogic) · [官网](https://syllogic.ai/) · 组织维护
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-10-27 · [GitHub](https://github.com/syllogic-ai/syllogic) · [官网](https://syllogic.ai/) · 组织维护
 
 **自托管个人财务看板：AI 分类、订阅追踪与 CSV 导入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "syllogic-ai/syllogic 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 20（+1）
 
 
 ---

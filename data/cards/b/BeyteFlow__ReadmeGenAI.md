@@ -1,6 +1,6 @@
 # BeyteFlow/ReadmeGenAI
 
-⭐ 148 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/BeyteFlow/ReadmeGenAI) · [官网](https://readmegen-ai.vercel.app/) · 个人维护
+⭐ 147 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BeyteFlow/ReadmeGenAI) · [官网](https://readmegen-ai.vercel.app/) · 个人维护
 
 **为开发者从 GitHub 仓库 URL 生成 README 的 Web 工具**
 
@@ -46,12 +46,12 @@ ReadmeGenAI 是一个面向开发者的 Web 应用：粘贴 GitHub 仓库 URL �
 ```mermaid
 xychart-beta
     title "BeyteFlow/ReadmeGenAI 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-12-07", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-12-07", "2026-12-10", "2026-12-16"]
     y-axis "stars" 146 --> 154
-    line [153, 150, 148, 147, 148, 148]
+    line [153, 150, 148, 147, 148, 147]
 ```
 
-2026-11-16 153 → 2026-12-15 148（-5）
+2026-11-17 153 → 2026-12-16 147（-6）
 
 
 ---

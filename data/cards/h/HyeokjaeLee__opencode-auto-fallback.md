@@ -1,6 +1,6 @@
 # HyeokjaeLee/opencode-auto-fallback
 
-⭐ 13 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/HyeokjaeLee/opencode-auto-fallback) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HyeokjaeLee/opencode-auto-fallback) · 个人维护
 
 **OpenCode 插件：模型出错时自动切换备用链与重试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HyeokjaeLee/opencode-auto-fallback 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

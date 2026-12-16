@@ -46,12 +46,12 @@ Atlas Cloud 发布的 n8n 社区节点包，通过一个 OpenAI 兼容 API 在 n
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/n8n-nodes-atlascloud 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mai-yyy/multi-llm-mcp
 
-⭐ 118 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/mai-yyy/multi-llm-mcp) · 个人维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/mai-yyy/multi-llm-mcp) · 个人维护 · 中文 README
 
 **让 Claude Code 调度 Codex CLI 并行调用多模型的 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mai-yyy/multi-llm-mcp 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 117 --> 119
-    line [118, 118]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 108 --> 119
+    line [118, 109]
 ```
 
-2026-11-16 118 → 2026-12-15 118（+0）
+2026-11-17 118 → 2026-12-16 109（-9）
 
 
 ---

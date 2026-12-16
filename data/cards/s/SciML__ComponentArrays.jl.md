@@ -45,12 +45,12 @@ Julia 包，核心导出 ComponentArray 类型：数组块可按命名索引访�
 ```mermaid
 xychart-beta
     title "SciML/ComponentArrays.jl 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 377 --> 379
     line [378, 378]
 ```
 
-2026-11-16 378 → 2026-12-15 378（+0）
+2026-11-17 378 → 2026-12-16 378（+0）
 
 
 ---

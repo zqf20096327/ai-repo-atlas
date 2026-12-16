@@ -1,6 +1,6 @@
 # cyberagiinc/DevDocs
 
-⭐ 2,110 · TypeScript · Apache-2.0 · 推送 2026-02-04 · [GitHub](https://github.com/cyberagiinc/DevDocs) · [官网](https://www.cyberagi.ai) · 组织维护
+⭐ 2,111 · TypeScript · Apache-2.0 · 推送 2026-02-04 · [GitHub](https://github.com/cyberagiinc/DevDocs) · [官网](https://www.cyberagi.ai) · 组织维护
 
 **面向开发者的免费自托管技术文档爬取与 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyberagiinc/DevDocs 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 2104 --> 2111
-    line [2106, 2105, 2107, 2109, 2108, 2110, 2110]
+    x-axis ["2026-11-17", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 2104 --> 2112
+    line [2106, 2105, 2107, 2109, 2108, 2110, 2111]
 ```
 
-2026-11-16 2,106 → 2026-12-15 2,110（+4）
+2026-11-17 2,106 → 2026-12-16 2,111（+5）
 
 
 ---

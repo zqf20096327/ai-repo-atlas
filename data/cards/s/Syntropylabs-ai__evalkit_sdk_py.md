@@ -1,6 +1,6 @@
 # Syntropylabs-ai/evalkit_sdk_py
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Syntropylabs-ai/evalkit_sdk_py) · [官网](https://syntropylabs.ai/docs) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Syntropylabs-ai/evalkit_sdk_py) · [官网](https://syntropylabs.ai/docs) · 组织维护
 
 **LLM 应用追踪与评测 SDK：记录 agent 行为并模拟评测**
 
@@ -46,12 +46,12 @@ SyntropyLabs 的 Python SDK，通过一次 init() 调用自动插桩 LLM 客户�
 ```mermaid
 xychart-beta
     title "Syntropylabs-ai/evalkit_sdk_py 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
+    x-axis ["2026-12-07", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-07 11 → 2026-12-15 11（+0）
+2026-12-07 11 → 2026-12-16 11（+0）
 
 
 ---

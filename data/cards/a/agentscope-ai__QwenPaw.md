@@ -1,10 +1,10 @@
 # agentscope-ai/QwenPaw
 
-⭐ 38,765 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/agentscope-ai/QwenPaw) · [官网](http://qwenpaw.agentscope.io/) · 组织维护 · 中文 README
+⭐ 38,381 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentscope-ai/QwenPaw) · [官网](http://qwenpaw.agentscope.io/) · 组织维护 · 中文 README
 
-**可本地或云端部署的个人 AI 助手，多渠道接入**
+**可自托管的个人 AI 助手：本地/云部署，多渠道接入**
 
-以 Agent 为核心的个人 AI 助手框架：三层记忆（工作上下文、完整历史、自演化知识库）、内核级沙箱与工具防护、多 Agent 并行与 ACP 协议编排、MCP 与插件/技能市场扩展。通过 DingTalk、Lark、微信、Discord、Telegram、QQ 等渠道接入对话，同时提供 Console、TUI 与桌面应用。内置 QwenPaw-Flash 模型的本地运行时，无需 API key，也可对接 Ollama、LM Studio 或 14+ 云端服务商。提供 pip、脚本、Docker、云平台与桌面 Beta 等多种部署路径。
+面向个人用户的 AI 助手框架，支持本地或云端部署，通过钉钉、飞书、微信、Discord、Telegram、QQ 等多渠道对话。内置三层记忆机制（工作上下文、完整历史、基于 ReMe 的自演进知识库）、内核级沙箱与工具防护等安全模块、多 Agent 并行与 ACP 协议、插件与 Skill 扩展体系及 MCP 集成。内置 QwenPaw Local 运行时可离线运行（无需 API key），也可接入 Ollama、LM Studio 或 14+ 云端提供商。提供 pip、脚本、Docker、桌面应用等多种安装方式。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 三层记忆系统，对话与资源转化为可检索的 Markdown 记忆
-- 内置 QwenPaw-Flash（2B–35B-A3B）本地运行时，无 API key 可运行
+- 三层记忆：工作上下文、完整历史、自演进个人知识库
+- 内置 QwenPaw-Flash 模型（2B/4B/9B/35B-A3B/27B）与本地运行时，无 API key 可运行
 - 内核级沙箱、Tool Guard、Skill Scanner 等安全机制
-- 一个实例接入 DingTalk/Lark/微信/Discord/Telegram/QQ 等多渠道
+- 钉钉/飞书/微信/Discord/Telegram/QQ 等多渠道接入
 
 ## 适用场景
 
-- 在自己的电脑或云上部署私有个人助手
-- 通过钉钉/微信/QQ 等渠道统一收发消息与定时任务
-- 本地运行模型、不依赖云端 API 使用助手
-- 用技能与插件组合自定义工作流（文档处理、浏览器、资讯摘要等）
+- 在本地部署一个不忘记对话历史的个人助手
+- 把提醒、新闻摘要等定时任务推送到聊天渠道
+- 通过插件与 Skill 扩展文档处理、浏览器等能力
 
 ## 场景标签
 
@@ -47,20 +46,20 @@
 
 > L26: Your personal AI assistant — deploy locally or in the cloud, extend with Skills & Plugins, connect across every cha
 > L31: |**Local or cloud, runs free**|QwenPaw-Flash models (2B / 4B / 9B / 35B-A3B / 27B) trained for agent tasks. Built-i
-> L36: |**Reachable anywhere**|DingTalk, Lark, WeChat, Discord, Telegram, iMessage, QQ — one instance, all channels. Conso
+> L71: pip install qwenpaw
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "agentscope-ai/QwenPaw 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    title "agentscope-ai/QwenPaw 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 37729 --> 38859
-    line [37823, 37886, 37934, 37977, 38036, 38080, 38105, 38134, 38202, 38231, 38263, 38281, 38314, 38355, 38405, 38457, 38493, 38515, 38540, 38570, 38655, 38697, 38731, 38749, 38765]
+    line [37823, 37886, 37934, 37977, 38036, 38080, 38105, 38134, 38202, 38231, 38263, 38281, 38314, 38355, 38405, 38457, 38493, 38515, 38540, 38570, 38655, 38697, 38731, 38749, 38765, 38381]
 ```
 
-2026-11-16 37,823 → 2026-12-15 38,765（+942）
+2026-11-17 37,823 → 2026-12-16 38,381（+558）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `07ca747bf5bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4592864a63b6` · [字段定义](../../DATASET.md)*

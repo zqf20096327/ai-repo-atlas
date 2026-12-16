@@ -1,6 +1,6 @@
 # newt239/ginga-ui
 
-⭐ 40 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/newt239/ginga-ui) · [官网](https://ginga-ui.vercel.app) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/newt239/ginga-ui) · [官网](https://ginga-ui.vercel.app) · 个人维护
 
 **React UI 组件库：用 LLM 按内容或提示生成主题样式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "newt239/ginga-ui 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-16 40 → 2026-12-15 40（+0）
+2026-11-17 40 → 2026-12-16 40（+0）
 
 
 ---

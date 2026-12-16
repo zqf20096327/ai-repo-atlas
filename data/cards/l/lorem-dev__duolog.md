@@ -1,6 +1,6 @@
 # lorem-dev/duolog
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lorem-dev/duolog) · 组织维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lorem-dev/duolog) · 组织维护
 
 **让 Claude Code 与 Codex 在同一项目中结对协作的 CLI 工具**
 
@@ -46,12 +46,12 @@ duolog 将 Claude Code 和 Codex 两个 agent 会话接入同一项目：通过�
 ```mermaid
 xychart-beta
     title "lorem-dev/duolog 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-16 4 → 2026-12-15 4（+0）
+2026-11-17 4 → 2026-12-16 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mllam/weather-model-graphs
 
-⭐ 35 · Python · 推送 2026-12-10 · [GitHub](https://github.com/mllam/weather-model-graphs) · [官网](https://kutt.to/mllam) · 组织维护
+⭐ 35 · Python · 推送 2026-12-14 · [GitHub](https://github.com/mllam/weather-model-graphs) · [官网](https://kutt.to/mllam) · 组织维护
 
 **构建、可视化与存储数据驱动天气模型图的 Python 工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mllam/weather-model-graphs 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 35（+0）
 
 
 ---

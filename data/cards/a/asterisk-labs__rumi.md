@@ -1,6 +1,6 @@
 # asterisk-labs/rumi
 
-⭐ 60 · C · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
+⭐ 61 · C · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
 **AI4EO 遥感栅格的无状态存储库：按帧切片读取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asterisk-labs/rumi 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 9 --> 64
-    line [13, 46, 53, 55, 56, 57, 60, 60]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 9 --> 65
+    line [13, 46, 53, 55, 56, 57, 60, 61]
 ```
 
-2026-11-16 13 → 2026-12-15 60（+47）
+2026-11-17 13 → 2026-12-16 61（+48）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bettermelsm/sgMAP
 
-⭐ 12 · Python · 推送 2026-11-29 · [GitHub](https://github.com/Bettermelsm/sgMAP) · 组织维护 · 中文 README
+⭐ 13 · Python · 推送 2026-11-29 · [GitHub](https://github.com/Bettermelsm/sgMAP) · 组织维护 · 中文 README
 
 **连接多机 AI 智能体的多智能体协同调度平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bettermelsm/sgMAP 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

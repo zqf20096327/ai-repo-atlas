@@ -46,12 +46,12 @@ Sherlock 是一组可安装到 AI 编程代理宿主的技能集，含 Paper2Cod
 ```mermaid
 xychart-beta
     title "proyecto26/sherlock-ai-plugin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-16 39 → 2026-12-15 39（+0）
+2026-11-17 39 → 2026-12-16 39（+0）
 
 
 ---

@@ -46,13 +46,13 @@ Rust 编写的本地优先工具：将 Markdown 库索引为知识图（语义�
 
 ```mermaid
 xychart-beta
-    title "devwhodevs/engraph 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-15"]
-    y-axis "stars" 171 --> 176
-    line [172, 175, 175]
+    title "devwhodevs/engraph 星数(近 2 点)"
+    x-axis ["2026-11-08", "2026-12-16"]
+    y-axis "stars" 174 --> 176
+    line [175, 175]
 ```
 
-2026-11-07 172 → 2026-12-15 175（+3）
+2026-11-08 175 → 2026-12-16 175（+0）
 
 
 ---

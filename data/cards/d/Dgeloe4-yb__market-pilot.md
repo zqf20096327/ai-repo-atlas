@@ -1,6 +1,6 @@
 # Dgeloe4-yb/market-pilot
 
-⭐ 40 · JavaScript · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Dgeloe4-yb/market-pilot) · [官网](https://marketpilot.worldon.ai/) · 个人维护 · 中文 README
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Dgeloe4-yb/market-pilot) · [官网](https://marketpilot.worldon.ai/) · 个人维护 · 中文 README
 
 **证据可溯源的市场研究原型：公开信号转为可核查报告**
 
@@ -46,12 +46,12 @@ React 前端加 FastAPI 后端的市场研究产品原型：从收集的公开�
 ```mermaid
 xychart-beta
     title "Dgeloe4-yb/market-pilot 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 37 --> 41
+    line [39, 40, 38]
 ```
 
-2026-11-16 39 → 2026-12-15 40（+1）
+2026-11-17 39 → 2026-12-16 38（-1）
 
 
 ---

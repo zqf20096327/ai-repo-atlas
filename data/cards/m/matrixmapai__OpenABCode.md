@@ -1,6 +1,6 @@
 # matrixmapai/OpenABCode
 
-⭐ 494 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/matrixmapai/OpenABCode) · [官网](https://openabcode.com) · 个人维护
+⭐ 483 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/matrixmapai/OpenABCode) · [官网](https://openabcode.com) · 个人维护
 
 **给开发者的编码 agent：按任务类型自动路由到合适模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "matrixmapai/OpenABCode 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 489 --> 495
-    line [490, 492, 493, 494]
+    title "matrixmapai/OpenABCode 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 482 --> 495
+    line [490, 492, 493, 494, 483]
 ```
 
-2026-12-10 490 → 2026-12-15 494（+4）
+2026-12-10 490 → 2026-12-16 483（-7）
 
 
 ---

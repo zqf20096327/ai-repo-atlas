@@ -1,6 +1,6 @@
 # HoboStank/icecore
 
-⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
 
 **本地查看 GGUF 模型文件内部的逐层可视化工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HoboStank/icecore 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+    title "HoboStank/icecore 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 17
-    line [3, 8, 10, 13, 15, 16]
+    line [3, 8, 10, 13, 15, 16, 16]
 ```
 
-2026-12-09 3 → 2026-12-15 16（+13）
+2026-12-09 3 → 2026-12-16 16（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xueyang-Song/academia-ml
 
-⭐ 16 · TypeScript · 推送 2026-05-12 · [GitHub](https://github.com/Xueyang-Song/academia-ml) · 个人维护
+⭐ 14 · TypeScript · 推送 2026-05-12 · [GitHub](https://github.com/Xueyang-Song/academia-ml) · 个人维护
 
 **面向科研人员的本地 AI 笔记本研究工作台**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，为处理表格数据的科学家提供 notebook-first �
 ```mermaid
 xychart-beta
     title "Xueyang-Song/academia-ml 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [16, 14]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 14（-2）
 
 
 ---

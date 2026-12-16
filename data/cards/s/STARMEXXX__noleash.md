@@ -1,6 +1,6 @@
 # STARMEXXX/noleash
 
-⭐ 61 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/STARMEXXX/noleash) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/STARMEXXX/noleash) · 个人维护
 
 **本地无审查 LLM 一键选型安装工具，接入 Telegram**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "STARMEXXX/noleash 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 26 --> 64
-    line [29, 57, 61]
+    title "STARMEXXX/noleash 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 26 --> 65
+    line [29, 57, 61, 62]
 ```
 
-2026-12-13 29 → 2026-12-15 61（+32）
+2026-12-13 29 → 2026-12-16 62（+33）
 
 
 ---

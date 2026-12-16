@@ -1,6 +1,6 @@
 # gregordinary/rockchip-npu-notes
 
-⭐ 34 · Shell · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/gregordinary/rockchip-npu-notes) · 个人维护
+⭐ 35 · Shell · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/gregordinary/rockchip-npu-notes) · 个人维护
 
 **面向直接编程 RK3588 NPU 的开发者的硬件与 regcmd 参考笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gregordinary/rockchip-npu-notes 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-16"]
     y-axis "stars" 32 --> 36
-    line [35, 34, 33, 34, 34]
+    line [35, 34, 33, 34, 35]
 ```
 
-2026-11-16 35 → 2026-12-15 34（-1）
+2026-11-17 35 → 2026-12-16 35（+0）
 
 
 ---

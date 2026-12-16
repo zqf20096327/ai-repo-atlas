@@ -1,6 +1,6 @@
 # asigatchov/fast-volleyball-tracking-inference
 
-⭐ 79 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/asigatchov/fast-volleyball-tracking-inference) · 个人维护
+⭐ 80 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/asigatchov/fast-volleyball-tracking-inference) · 个人维护
 
 **排球球体检测与追踪推理管线，CPU 实时输出坐标与集锦视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asigatchov/fast-volleyball-tracking-inference 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 75 --> 80
-    line [76, 77, 78, 79, 79]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 75 --> 81
+    line [76, 77, 78, 79, 80]
 ```
 
-2026-11-16 76 → 2026-12-15 79（+3）
+2026-11-17 76 → 2026-12-16 80（+4）
 
 
 ---

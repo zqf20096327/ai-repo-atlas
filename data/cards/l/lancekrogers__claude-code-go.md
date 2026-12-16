@@ -1,6 +1,6 @@
 # lancekrogers/claude-code-go
 
-⭐ 59 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lancekrogers/claude-code-go) · 个人维护
+⭐ 60 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lancekrogers/claude-code-go) · 个人维护
 
 **Go 开发者用 SDK：以编程方式接入 Claude Code CLI 构建智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lancekrogers/claude-code-go 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-15"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 58, 59, 59]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-16"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 58, 59, 60]
 ```
 
-2026-11-16 58 → 2026-12-15 59（+1）
+2026-11-17 58 → 2026-12-16 60（+2）
 
 
 ---

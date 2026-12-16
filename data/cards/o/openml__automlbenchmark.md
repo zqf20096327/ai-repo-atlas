@@ -1,6 +1,6 @@
 # openml/automlbenchmark
 
-⭐ 471 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/openml/automlbenchmark) · [官网](https://openml.github.io/automlbenchmark) · 组织维护
+⭐ 471 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/openml/automlbenchmark) · [官网](https://openml.github.io/automlbenchmark) · 组织维护
 
 **评估与对比开源 AutoML 系统的基准测试框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openml/automlbenchmark 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-09", "2026-12-16"]
     y-axis "stars" 470 --> 475
     line [474, 473, 472, 471, 471]
 ```
 
-2026-11-16 474 → 2026-12-15 471（-3）
+2026-11-17 474 → 2026-12-16 471（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # tensorly/tensorly
 
-⭐ 1,694 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/tensorly/tensorly) · [官网](http://tensorly.org) · 组织维护
+⭐ 1,694 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tensorly/tensorly) · [官网](http://tensorly.org) · 组织维护
 
 **Python 张量学习库：张量分解、张量代数与多后端计算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tensorly/tensorly 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16"]
     y-axis "stars" 1691 --> 1695
     line [1693, 1692, 1693, 1694, 1693, 1694, 1694]
 ```
 
-2026-11-16 1,693 → 2026-12-15 1,694（+1）
+2026-11-17 1,693 → 2026-12-16 1,694（+1）
 
 
 ---

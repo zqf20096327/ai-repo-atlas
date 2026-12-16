@@ -1,6 +1,6 @@
 # samuel325365/Tellcut
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/samuel325365/Tellcut) · [官网](https://samuel325365.github.io/Tellcut/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/samuel325365/Tellcut) · [官网](https://samuel325365.github.io/Tellcut/) · 个人维护 · 中文 README
 
 **对话式本地视频剪辑器：AI agent 看素材、写分镜并剪初稿**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "samuel325365/Tellcut 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-16 9 → 2026-12-15 10（+1）
+2026-11-17 9 → 2026-12-16 10（+1）
 
 
 ---

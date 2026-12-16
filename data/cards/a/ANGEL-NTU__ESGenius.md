@@ -1,6 +1,6 @@
 # ANGEL-NTU/ESGenius
 
-⭐ 18 · HTML · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/ANGEL-NTU/ESGenius) · [官网](https://angel-ntu.github.io/ESGenius/) · 组织维护
+⭐ 19 · HTML · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/ANGEL-NTU/ESGenius) · [官网](https://angel-ntu.github.io/ESGenius/) · 组织维护
 
 **评测 LLM 的 ESG 与可持续知识基准（1,136 题多项选择）**
 
@@ -45,12 +45,12 @@ EMNLP 2025 Main Oral 论文配套基准：1,136 道带出处（IPCC、GRI、SASB
 ```mermaid
 xychart-beta
     title "ANGEL-NTU/ESGenius 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

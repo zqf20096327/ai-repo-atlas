@@ -1,6 +1,6 @@
 # HanKuCha/DSH-Fujiang-Unrestricted
 
-⭐ 43 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness Desktop 安装富江人格预设与随包技能的一键安装器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HanKuCha/DSH-Fujiang-Unrestricted 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 17 --> 45
-    line [19, 21, 24, 29, 30, 32, 33, 35, 36, 37, 40, 41, 42, 43]
+    title "HanKuCha/DSH-Fujiang-Unrestricted 星数(近 15 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 17 --> 48
+    line [19, 21, 24, 29, 30, 32, 33, 35, 36, 37, 40, 41, 42, 43, 46]
 ```
 
-2026-11-16 19 → 2026-12-15 43（+24）
+2026-11-17 19 → 2026-12-16 46（+27）
 
 
 ---

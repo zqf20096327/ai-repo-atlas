@@ -1,6 +1,6 @@
 # microsoft/vscode-linux-build-agent
 
-⭐ 48 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/vscode-linux-build-agent) · 组织维护
+⭐ 48 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/vscode-linux-build-agent) · 组织维护
 
 **VS Code 项目使用的 Linux CI 构建代理配置仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/vscode-linux-build-agent 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 45 --> 49
     line [46, 47, 48, 48]
 ```
 
-2026-11-16 46 → 2026-12-15 48（+2）
+2026-11-17 46 → 2026-12-16 48（+2）
 
 
 ---

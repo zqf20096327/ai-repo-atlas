@@ -1,6 +1,6 @@
 # beskvladimir-create/pii-roundtrip
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/beskvladimir-create/pii-roundtrip) · [官网](https://pii-roundtrip.besk.tech) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/beskvladimir-create/pii-roundtrip) · [官网](https://pii-roundtrip.besk.tech) · 个人维护
 
 **本地可逆匿名化俄/英文文档，供外部 LLM 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beskvladimir-create/pii-roundtrip 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 17
-    line [3, 6, 13, 14, 15, 16, 16]
+    line [3, 6, 13, 14, 15, 16, 15]
 ```
 
-2026-11-26 3 → 2026-12-15 16（+13）
+2026-11-26 3 → 2026-12-16 15（+12）
 
 
 ---

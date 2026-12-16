@@ -1,6 +1,6 @@
 # speedyk-005/yasbd-lib
 
-⭐ 40 · Python · MPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
+⭐ 40 · Python · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
 
 **面向 NLP 管线的多语言规则句子边界检测库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "speedyk-005/yasbd-lib 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 34 --> 41
     line [35, 36, 37, 39, 40, 40]
 ```
 
-2026-11-16 35 → 2026-12-15 40（+5）
+2026-11-17 35 → 2026-12-16 40（+5）
 
 
 ---

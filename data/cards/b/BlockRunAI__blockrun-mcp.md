@@ -1,6 +1,6 @@
 # BlockRunAI/blockrun-mcp
 
-⭐ 393 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BlockRunAI/blockrun-mcp) · [官网](https://www.npmjs.com/package/@blockrun/mcp) · 组织维护
+⭐ 392 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BlockRunAI/blockrun-mcp) · [官网](https://www.npmjs.com/package/@blockrun/mcp) · 组织维护
 
 **为 AI agent 提供实时数据与交易工具的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BlockRunAI/blockrun-mcp 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-30", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-30", "2026-12-05", "2026-12-16"]
     y-axis "stars" 389 --> 394
-    line [390, 391, 392, 393, 393]
+    line [390, 391, 392, 393, 392]
 ```
 
-2026-11-16 390 → 2026-12-15 393（+3）
+2026-11-17 390 → 2026-12-16 392（+2）
 
 
 ---

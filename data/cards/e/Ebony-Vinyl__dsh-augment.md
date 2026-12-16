@@ -1,6 +1,6 @@
 # Ebony-Vinyl/dsh-augment
 
-⭐ 7 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ebony-Vinyl/dsh-augment) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ebony-Vinyl/dsh-augment) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 桌面端提供 token 压缩与自我进化的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ebony-Vinyl/dsh-augment 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-22", "2026-11-27", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-16", "2026-11-22", "2026-11-27", "2026-12-14", "2026-12-16"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    line [4, 5, 6, 7, 6]
 ```
 
-2026-11-15 4 → 2026-12-15 7（+3）
+2026-11-16 4 → 2026-12-16 6（+2）
 
 
 ---

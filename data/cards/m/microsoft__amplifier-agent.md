@@ -1,6 +1,6 @@
 # microsoft/amplifier-agent
 
-⭐ 12 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/amplifier-agent) · [官网](https://microsoft.github.io/amplifier-agent/) · 组织维护
+⭐ 12 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/amplifier-agent) · [官网](https://microsoft.github.io/amplifier-agent/) · 组织维护
 
 **可嵌入应用的 agent 库：替产品承担 agentic 工程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/amplifier-agent 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-07 10 → 2026-12-15 12（+2）
+2026-12-07 10 → 2026-12-16 12（+2）
 
 
 ---

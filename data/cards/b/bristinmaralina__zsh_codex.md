@@ -1,6 +1,6 @@
 # bristinmaralina/zsh_codex
 
-⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/bristinmaralina/zsh_codex) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/bristinmaralina/zsh_codex) · 个人维护
 
 **把自然语言注释转成 shell 命令的 Zsh 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bristinmaralina/zsh_codex 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 27 --> 52
-    line [50, 32, 31, 29, 29]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 23 --> 52
+    line [50, 32, 31, 29, 25]
 ```
 
-2026-11-16 50 → 2026-12-15 29（-21）
+2026-11-17 50 → 2026-12-16 25（-25）
 
 
 ---

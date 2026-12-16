@@ -1,6 +1,6 @@
 # GG14127/RealPref
 
-⭐ 12 · Python · 推送 2026-03-13 · [GitHub](https://github.com/GG14127/RealPref) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/GG14127/RealPref) · 个人维护
 
 **评测 LLM 长程偏好跟随能力的个性化基准数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GG14127/RealPref 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 12（+0）
 
 
 ---

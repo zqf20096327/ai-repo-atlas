@@ -1,6 +1,6 @@
 # lucienhuangfu/eLLM
 
-⭐ 605 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lucienhuangfu/eLLM) · 个人维护 · 中文 README
+⭐ 606 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lucienhuangfu/eLLM) · 个人维护 · 中文 README
 
 **让 CPU 服务器跑长程 Agent 推理的 LLM 框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lucienhuangfu/eLLM 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 601 --> 606
-    line [602, 603, 604, 605, 605]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 601 --> 607
+    line [602, 603, 604, 605, 606]
 ```
 
-2026-11-26 602 → 2026-12-15 605（+3）
+2026-11-26 602 → 2026-12-16 606（+4）
 
 
 ---

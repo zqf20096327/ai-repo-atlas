@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）桌面版的插件：注册 `rwkv` 模型提供方，�
 ```mermaid
 xychart-beta
     title "No-22-Github/dsh-rwkv-plugin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-16 3 → 2026-12-15 3（+0）
+2026-11-17 3 → 2026-12-16 3（+0）
 
 
 ---

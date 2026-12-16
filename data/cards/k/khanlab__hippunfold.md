@@ -1,6 +1,6 @@
 # khanlab/hippunfold
 
-⭐ 70 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/khanlab/hippunfold) · [官网](https://hippunfold.readthedocs.io) · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/khanlab/hippunfold) · [官网](https://hippunfold.readthedocs.io) · 组织维护
 
 **海马体 MRI 自动展开与亚区分割的神经影像工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khanlab/hippunfold 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-16 70 → 2026-12-15 70（+0）
+2026-11-17 70 → 2026-12-16 71（+1）
 
 
 ---

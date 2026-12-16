@@ -1,6 +1,6 @@
 # jin-zi-xuan/kaobuddy-pwa
 
-⭐ 407 · TypeScript · 推送 2026-09-17 · [GitHub](https://github.com/jin-zi-xuan/kaobuddy-pwa) · 个人维护 · 中文 README
+⭐ 408 · TypeScript · 推送 2026-09-17 · [GitHub](https://github.com/jin-zi-xuan/kaobuddy-pwa) · 个人维护 · 中文 README
 
 **给临时抱佛脚者的 AI 备考工作台，BYOK 自带 Key**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jin-zi-xuan/kaobuddy-pwa 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 398 --> 408
-    line [400, 399, 400, 401, 404, 405, 406, 407]
+    title "jin-zi-xuan/kaobuddy-pwa 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 398 --> 409
+    line [400, 399, 400, 401, 404, 405, 406, 407, 408]
 ```
 
-2026-11-16 400 → 2026-12-15 407（+7）
+2026-11-17 400 → 2026-12-16 408（+8）
 
 
 ---

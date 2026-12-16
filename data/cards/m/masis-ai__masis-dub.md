@@ -1,6 +1,6 @@
 # masis-ai/masis-dub
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/masis-ai/masis-dub) · [官网](https://masis.ai) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/masis-ai/masis-dub) · [官网](https://masis.ai) · 组织维护
 
 **本地运行的 AI 视频配音工具：翻译为 600+ 种语言并保留原声**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "masis-ai/masis-dub 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 8 --> 21
-    line [9, 20]
+    title "masis-ai/masis-dub 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 8 --> 25
+    line [9, 20, 24]
 ```
 
-2026-12-14 9 → 2026-12-15 20（+11）
+2026-12-14 9 → 2026-12-16 24（+15）
 
 
 ---

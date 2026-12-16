@@ -1,6 +1,6 @@
 # sjmoran/deeplpf-image-enhancement
 
-⭐ 261 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/sjmoran/deeplpf-image-enhancement) · 组织维护
+⭐ 262 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/sjmoran/deeplpf-image-enhancement) · 组织维护
 
 **CVPR 2020 可解释图像增强模型：学习三次/渐变/椭圆三类滤镜**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sjmoran/deeplpf-image-enhancement 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 260 --> 262
-    line [261, 261]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 260 --> 263
+    line [261, 262]
 ```
 
-2026-11-16 261 → 2026-12-15 261（+0）
+2026-11-17 261 → 2026-12-16 262（+1）
 
 
 ---

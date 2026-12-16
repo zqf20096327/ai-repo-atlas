@@ -1,6 +1,6 @@
 # getan/golder
 
-⭐ 33 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
+⭐ 33 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
 
 **开源 Go AI 编码 agent，覆盖桌面 GUI、Android 与终端/CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "getan/golder 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 25 --> 34
     line [26, 27, 28, 29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-16 26 → 2026-12-15 33（+7）
+2026-11-17 26 → 2026-12-16 33（+7）
 
 
 ---

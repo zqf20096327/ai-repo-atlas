@@ -1,6 +1,6 @@
 # adamdoesrobloxx/adam-does-roblox-vault
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/adamdoesrobloxx/adam-does-roblox-vault) · [官网](https://adamroblox.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教 AI 编码工具开发 Roblox 游戏的 Obsidian 知识库（1,480+ 笔记）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

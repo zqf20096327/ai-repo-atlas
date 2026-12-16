@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-bigtool
 
-⭐ 564 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langgraph-bigtool) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 库：为 LangGraph agent 提供海量工具的检索接入**
 
@@ -11,7 +11,7 @@ langchain-ai 团队维护的 Python 库，基于 LangGraph 长期记忆存储，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

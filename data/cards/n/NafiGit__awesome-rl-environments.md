@@ -1,6 +1,6 @@
 # NafiGit/awesome-rl-environments
 
-⭐ 11 · NOASSERTION · 推送 2026-06-23 · [GitHub](https://github.com/NafiGit/awesome-rl-environments) · 个人维护
+⭐ 12 · NOASSERTION · 推送 2026-06-23 · [GitHub](https://github.com/NafiGit/awesome-rl-environments) · 个人维护
 
 **强化学习环境资源清单：从经典控制到 LLM-agent 训练环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NafiGit/awesome-rl-environments 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-29 10 → 2026-12-15 11（+1）
+2026-11-29 10 → 2026-12-16 12（+2）
 
 
 ---

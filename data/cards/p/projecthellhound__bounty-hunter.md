@@ -1,6 +1,6 @@
 # projecthellhound/bounty-hunter
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/projecthellhound/bounty-hunter) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自主漏洞赏金/渗透测试 AI agent：从侦察到利用到报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

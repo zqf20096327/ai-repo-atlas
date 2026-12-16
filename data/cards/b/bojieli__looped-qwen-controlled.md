@@ -1,6 +1,6 @@
 # bojieli/looped-qwen-controlled
 
-⭐ 9 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bojieli/looped-qwen-controlled) · [官网](https://huggingface.co/boj-pine/looped-qwen-controlled-adapters) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bojieli/looped-qwen-controlled) · [官网](https://huggingface.co/boj-pine/looped-qwen-controlled-adapters) · 个人维护
 
 **8 个 Qwen 模型上 looped adapter 推理效果的控制实验代码与数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bojieli/looped-qwen-controlled 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 9, 9]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 9, 10]
 ```
 
-2026-12-10 6 → 2026-12-15 9（+3）
+2026-12-10 6 → 2026-12-16 10（+4）
 
 
 ---

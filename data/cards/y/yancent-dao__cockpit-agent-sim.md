@@ -1,6 +1,6 @@
 # yancent-dao/cockpit-agent-sim
 
-⭐ 100 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/yancent-dao/cockpit-agent-sim) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/yancent-dao/cockpit-agent-sim) · 个人维护 · 中文 README
 
 **面向智能座舱业务的零后端 Agent 演示框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yancent-dao/cockpit-agent-sim 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 96 --> 101
-    line [97, 98, 99, 100]
+    title "yancent-dao/cockpit-agent-sim 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 91 --> 101
+    line [97, 98, 99, 100, 92]
 ```
 
-2026-11-16 97 → 2026-12-15 100（+3）
+2026-11-17 97 → 2026-12-16 92（-5）
 
 
 ---

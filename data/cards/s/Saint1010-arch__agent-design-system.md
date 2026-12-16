@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saint1010-arch/agent-design-system 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "Saint1010-arch/agent-design-system 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 88 --> 91
-    line [89, 90]
+    line [89, 90, 90]
 ```
 
-2026-11-16 89 → 2026-12-15 90（+1）
+2026-11-17 89 → 2026-12-16 90（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nano-Collective/prompt-scrubber
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber) · 组织维护
 
 **本地优先的提示词脱敏工具：发送云端 LLM 前替换敏感信息**
 
@@ -45,12 +45,12 @@ prompt-scrub 在提示词离开本机前检测并替换邮箱、密钥、路径�
 ```mermaid
 xychart-beta
     title "Nano-Collective/prompt-scrubber 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-16 26 → 2026-12-15 26（+0）
+2026-11-17 26 → 2026-12-16 26（+0）
 
 
 ---

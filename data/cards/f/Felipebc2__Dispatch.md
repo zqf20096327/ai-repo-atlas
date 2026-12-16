@@ -1,6 +1,6 @@
 # Felipebc2/Dispatch
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Felipebc2/Dispatch) · [官网](https://github.com/Felipebc2/Dispatch) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Felipebc2/Dispatch) · [官网](https://github.com/Felipebc2/Dispatch) · 个人维护
 
 **CTF 选手的分诊优先解题插件，先分类再派发专家 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Felipebc2/Dispatch 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-15"]
+    x-axis ["2026-11-18", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-12-15 3（+0）
+2026-11-18 3 → 2026-12-16 3（+0）
 
 
 ---

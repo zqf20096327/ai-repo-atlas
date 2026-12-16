@@ -1,6 +1,6 @@
 # zoedolan/Vybn
 
-⭐ 27 · HTML · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/zoedolan/Vybn) · [官网](https://vybn.ai) · 个人维护
+⭐ 27 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/zoedolan/Vybn) · [官网](https://vybn.ai) · 个人维护
 
 **个人与 AI 长期共创的公开语料库及对话连接工具**
 
@@ -46,12 +46,12 @@ Zoe Dolan 与 AI 自 2022 年起公开构建的仓库：收录艺术、自传、
 ```mermaid
 xychart-beta
     title "zoedolan/Vybn 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-16 27 → 2026-12-15 27（+0）
+2026-11-17 27 → 2026-12-16 27（+0）
 
 
 ---

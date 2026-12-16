@@ -1,6 +1,6 @@
 # belasoaress/tanque-cheio
 
-⭐ 4 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/belasoaress/tanque-cheio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **葡萄牙语自然语言查询巴西 ANP 燃油价格的 text-to-SQL 项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jakobneri/Blossom
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jakobneri/Blossom) · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/jakobneri/Blossom) · 个人维护
 
 **自托管 AI 记忆库：笔记与智能体知识统一存入 3D 知识图谱**
 
@@ -47,12 +47,12 @@ Blossom 是一个自托管服务器，将用户笔记与 AI 智能体学到的�
 ```mermaid
 xychart-beta
     title "jakobneri/Blossom 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 3（+0）
 
 
 ---

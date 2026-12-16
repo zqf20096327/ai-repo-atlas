@@ -1,6 +1,6 @@
 # zhushen12580/tangshi-gpt
 
-⭐ 140 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
+⭐ 159 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
 
 **浏览器内从零训练 1M 参数 GPT 生成五言绝句的教学演示**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhushen12580/tangshi-gpt 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 74 --> 146
-    line [80, 118, 123, 140]
+    title "zhushen12580/tangshi-gpt 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 73 --> 166
+    line [80, 118, 123, 140, 159]
 ```
 
-2026-12-12 80 → 2026-12-15 140（+60）
+2026-12-12 80 → 2026-12-16 159（+79）
 
 
 ---

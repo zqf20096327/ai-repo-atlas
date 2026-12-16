@@ -1,6 +1,6 @@
 # yj94/JADX-NO-MCP
 
-⭐ 13 · Python · 推送 2026-12-10 · [GitHub](https://github.com/yj94/JADX-NO-MCP) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-12-10 · [GitHub](https://github.com/yj94/JADX-NO-MCP) · 个人维护 · 中文 README
 
 **APK 逆向分析辅助工具：整合 JADX、安全扫描并产出 AI 可读报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yj94/JADX-NO-MCP 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 14（+1）
 
 
 ---

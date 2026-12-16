@@ -1,6 +1,6 @@
 # NVlabs/nanolize
 
-⭐ 1,115 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 1,320 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
 **用编码 Agent 将任意仓库重写为省 token 的 nano 版本**
 
@@ -44,13 +44,13 @@ nanolize 以插件/MCP 服务器形式接入用户已有的编码 Agent（Claude
 
 ```mermaid
 xychart-beta
-    title "NVlabs/nanolize 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 142 --> 1203
-    line [230, 716, 907, 978, 1022, 1115]
+    title "NVlabs/nanolize 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 121 --> 1429
+    line [230, 716, 907, 978, 1022, 1115, 1320]
 ```
 
-2026-12-09 230 → 2026-12-15 1,115（+885）
+2026-12-09 230 → 2026-12-16 1,320（+1,090）
 
 
 ---

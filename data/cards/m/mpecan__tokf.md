@@ -1,6 +1,6 @@
 # mpecan/tokf
 
-⭐ 204 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mpecan/tokf) · [官网](https://tokf.net) · 个人维护
+⭐ 204 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mpecan/tokf) · [官网](https://tokf.net) · 个人维护
 
 **压缩 CLI 命令输出以减少 AI agent 上下文消耗的工具**
 
@@ -46,12 +46,12 @@ Rust 编写的配置驱动 CLI 工具：拦截 git、cargo、docker、npm 等命
 ```mermaid
 xychart-beta
     title "mpecan/tokf 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 199 --> 205
     line [200, 201, 202, 203, 204, 204]
 ```
 
-2026-11-16 200 → 2026-12-15 204（+4）
+2026-11-17 200 → 2026-12-16 204（+4）
 
 
 ---

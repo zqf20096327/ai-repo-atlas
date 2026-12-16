@@ -1,6 +1,6 @@
 # loumalouomega/meshioplusplus
 
-⭐ 24 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
+⭐ 24 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
 
 **多格式非结构网格读写与转换库（C++ 核心、多语言绑定）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "loumalouomega/meshioplusplus 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-16"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 23, 24, 24]
 ```
 
-2026-11-16 22 → 2026-12-15 24（+2）
+2026-11-17 22 → 2026-12-16 24（+2）
 
 
 ---

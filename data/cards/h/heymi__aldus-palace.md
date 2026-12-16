@@ -1,6 +1,6 @@
 # heymi/aldus-palace
 
-⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/heymi/aldus-palace) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/heymi/aldus-palace) · 个人维护 · 中文 README
 
 **面向 AI 助手的本地上下文层：自由文本变带证据的类型化承诺与记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heymi/aldus-palace 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 85 --> 96
+    line [95, 86]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 86（-9）
 
 
 ---

@@ -1,6 +1,6 @@
 # 89luca89/clampdown
 
-⭐ 132 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/89luca89/clampdown) · 个人维护
+⭐ 133 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/89luca89/clampdown) · 个人维护
 
 **在加固容器沙箱中运行 AI 编程 agent 的安全工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "89luca89/clampdown 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
-    y-axis "stars" 130 --> 133
-    line [131, 132, 132]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
+    y-axis "stars" 130 --> 134
+    line [131, 132, 133]
 ```
 
-2026-11-16 131 → 2026-12-15 132（+1）
+2026-11-17 131 → 2026-12-16 133（+2）
 
 
 ---

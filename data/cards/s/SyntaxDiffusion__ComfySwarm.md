@@ -1,6 +1,6 @@
 # SyntaxDiffusion/ComfySwarm
 
-⭐ 77 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SyntaxDiffusion/ComfySwarm) · 个人维护
+⭐ 78 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SyntaxDiffusion/ComfySwarm) · 个人维护
 
 **给 ComfyUI 用户的画布内 Claude agent 群，实时搭建工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SyntaxDiffusion/ComfySwarm 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 0 --> 84
-    line [3, 56, 67, 74, 75, 77]
+    title "SyntaxDiffusion/ComfySwarm 星数(近 7 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 85
+    line [3, 56, 67, 74, 75, 77, 78]
 ```
 
-2026-12-07 3 → 2026-12-15 77（+74）
+2026-12-07 3 → 2026-12-16 78（+75）
 
 
 ---

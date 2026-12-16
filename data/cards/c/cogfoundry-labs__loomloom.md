@@ -1,6 +1,6 @@
 # cogfoundry-labs/loomloom
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cogfoundry-labs/loomloom) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 AI 工作流编译打包为可复用软件的编译器与运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jungang/alumnet
 
-⭐ 167 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/jungang/alumnet) · 个人维护 · 中文 README
+⭐ 147 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/jungang/alumnet) · 个人维护 · 中文 README
 
 **面向校史馆与校友会的开源校史展示与校友管理系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jungang/alumnet 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 166 --> 168
-    line [167, 167]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 145 --> 169
+    line [167, 147]
 ```
 
-2026-11-16 167 → 2026-12-15 167（+0）
+2026-11-17 167 → 2026-12-16 147（-20）
 
 
 ---

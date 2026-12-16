@@ -1,6 +1,6 @@
 # orrery-node/orrery
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/orrery-node/orrery) · [官网](https://orrerynode.com) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/orrery-node/orrery) · [官网](https://orrerynode.com) · 组织维护
 
 **P2P AI 推理路由器：直连节点用 Solana 按答案付款，零抽成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "orrery-node/orrery 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-12-13", "2026-12-16"]
     y-axis "stars" 3 --> 9
     line [4, 5, 6, 8, 8]
 ```
 
-2026-11-16 4 → 2026-12-15 8（+4）
+2026-11-17 4 → 2026-12-16 8（+4）
 
 
 ---

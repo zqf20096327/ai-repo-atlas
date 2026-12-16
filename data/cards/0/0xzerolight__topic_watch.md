@@ -1,6 +1,6 @@
 # 0xzerolight/topic_watch
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/0xzerolight/topic_watch) · 个人维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/0xzerolight/topic_watch) · 个人维护
 
 **自托管新闻监控：仅在有真正新信息时通知用户**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xzerolight/topic_watch 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-16 17 → 2026-12-15 18（+1）
+2026-11-17 17 → 2026-12-16 18（+1）
 
 
 ---

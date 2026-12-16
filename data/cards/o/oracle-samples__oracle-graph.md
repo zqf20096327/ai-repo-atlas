@@ -1,6 +1,6 @@
 # oracle-samples/oracle-graph
 
-⭐ 60 · PLSQL · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/oracle-samples/oracle-graph) · [官网](https://www.oracle.com/database/integrated-graph-database/) · 组织维护
+⭐ 60 · PLSQL · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/oracle-samples/oracle-graph) · [官网](https://www.oracle.com/database/integrated-graph-database/) · 组织维护
 
 **Oracle 数据库内图功能的示例、AI 笔记本与算法样例集**
 
@@ -47,12 +47,12 @@ Oracle Graph 的官方示例仓库：收录属性图、RDF 图与知识图谱示
 ```mermaid
 xychart-beta
     title "oracle-samples/oracle-graph 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-16"]
     y-axis "stars" 57 --> 61
     line [58, 59, 60, 60]
 ```
 
-2026-11-16 58 → 2026-12-15 60（+2）
+2026-11-17 58 → 2026-12-16 60（+2）
 
 
 ---

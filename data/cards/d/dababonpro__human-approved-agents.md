@@ -1,6 +1,6 @@
 # dababonpro/human-approved-agents
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dababonpro/human-approved-agents) · [官网](https://dababon.pro/playbook/) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dababonpro/human-approved-agents) · [官网](https://dababon.pro/playbook/) · 组织维护
 
 **给小团队用的 AI agent 治理手册、模板与技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dababonpro/human-approved-agents 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-16 5 → 2026-12-15 5（+0）
+2026-11-17 5 → 2026-12-16 5（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # 0xPlaygrounds/rig
 
-⭐ 9,441 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
+⭐ 9,463 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
-**Rust 开发者构建模块化 LLM 应用与终端 coding agent 的框架**
+**Rust 的 LLM 应用开发库与可拆装终端编码 Agent**
 
-提供两部分：rig-core 库以统一接口接入 20+ 模型提供商，支持将 Rust 函数作为工具、流式输出、类型化 hooks、向量存储、嵌入/转录/音频/图像模型，并遵循 OpenTelemetry GenAI 约定；在此之上构建终端 coding agent，其工具、命令、会话等均为 Bevy 插件，可拆卸替换，支持 /reload 热重建、JSON 协议被外部脚本驱动。cargo 安装，运行于 Linux/macOS，需 Rust 1.97.1+。
+Rig 包含两部分：一是 Rust 库，提供聊天、工具调用、嵌入批处理、向量检索、流式输出、多模态补全等接口，通过更换 model 行切换 provider，向量存储、本地模型等以 Cargo features 形式集成；二是基于 Bevy 插件体系构建的终端编码 Agent，其工具、命令、会话等均为可关闭、替换或新增的插件，支持子代理、rig-bridge 桥接其他编码 Agent 作为模型提供方。原生目标支持 WASM 构建，Linux/macOS 需 Rust 1.97.1+。
 
 ## 筛选速览
 
@@ -13,46 +13,45 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一接口接入 20+ 模型提供商，换提供商仅改一行模型代码
-- 终端 coding agent 以 Bevy 插件组织，各组件可关闭、替换或扩展
-- rig-bridge 插件可用 Claude Code、Codex、Copilot CLI 等作为模型提供方，无需 API key
-- rig-core 与 rig-agent 支持 browser WASM 构建
+- Rust 库形式提供模型调用、typed tools、嵌入与向量检索统一接口
+- 编码 Agent 的工具/命令/会话均为 Bevy 插件，可 /reload 热重建
+- rig-bridge 插件可复用 Claude Code/Codex/Copilot CLI 等的登录作模型提供方
+- rig-core 与 rig-agent 支持 browser WASM，含 OpenTelemetry GenAI 埋点
 
 ## 适用场景
 
-- 用 Rust 编写带工具调用与流式输出的 LLM agent
-- 在终端运行可定制、可插件化扩展的 coding agent
-- 通过 stdin/stdout JSON 协议让脚本或其他 agent 驱动 rig
+- 在 Rust 项目中构建带工具调用与流式输出的 LLM 应用
+- 用终端编码 Agent 修复失败测试并输出 JSON 事件供脚本驱动
+- 通过子代理并行分配 worktree 任务并汇总报告
+- 接入向量存储做文档嵌入检索
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Rig is a harness: a Rust library for writing AI agents, and a coding agent built on top of it.
-> L60: One interface over more than 20 model providers. Give an agent a plain Rust
-> L17: ## The coding agent
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "0xPlaygrounds/rig 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 9133 --> 9469
-    line [9161, 9166, 9180, 9190, 9203, 9214, 9219, 9240, 9265, 9280, 9289, 9306, 9312, 9333, 9352, 9374, 9388, 9392, 9399, 9406, 9416, 9424, 9428, 9432, 9441]
+    title "0xPlaygrounds/rig 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 9131 --> 9493
+    line [9161, 9166, 9180, 9190, 9203, 9214, 9219, 9240, 9265, 9280, 9289, 9306, 9312, 9333, 9352, 9374, 9388, 9392, 9399, 9406, 9416, 9424, 9428, 9432, 9441, 9463]
 ```
 
-2026-11-16 9,161 → 2026-12-15 9,441（+280）
+2026-11-17 9,161 → 2026-12-16 9,463（+302）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `57a7b05ea4c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9d3021785540` · [字段定义](../../DATASET.md)*

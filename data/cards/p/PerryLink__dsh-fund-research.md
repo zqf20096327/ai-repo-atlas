@@ -1,6 +1,6 @@
 # PerryLink/dsh-fund-research
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/PerryLink/dsh-fund-research) · [官网](https://www.npmjs.com/package/dsh-fund-research) · 个人维护 · 中文 README
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-fund-research) · [官网](https://www.npmjs.com/package/dsh-fund-research) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的基金研究报告插件：数字可回溯**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-fund-research 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-13", "2026-12-16"]
     y-axis "stars" 66 --> 74
     line [67, 69, 71, 72, 73, 72, 72]
 ```
 
-2026-11-16 67 → 2026-12-15 72（+5）
+2026-11-17 67 → 2026-12-16 72（+5）
 
 
 ---

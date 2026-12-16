@@ -1,6 +1,6 @@
 # studycom69-debug/momsafe
 
-⭐ 13 · TypeScript · 推送 2026-10-30 · [GitHub](https://github.com/studycom69-debug/momsafe) · [官网](https://momsafe.in) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向孕妇的持续健康监测平台：可穿戴体征采集、风险评分与就医定位**
 

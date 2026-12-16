@@ -1,6 +1,6 @@
 # llm-exe/llm-exe
 
-⭐ 138 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 个人维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 个人维护
 
 **JS/TS 库：提供建构块简化 LLM 应用开发维护**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "llm-exe/llm-exe 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 137 --> 139
-    line [138, 138]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 137 --> 140
+    line [138, 139]
 ```
 
-2026-11-16 138 → 2026-12-15 138（+0）
+2026-11-17 138 → 2026-12-16 139（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # KXHXK/opercerta
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/KXHXK/opercerta) · [官网](https://opercerta-kxh.netlify.app) · 个人维护 · 中文 README
+⭐ 36 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/KXHXK/opercerta) · [官网](https://opercerta-kxh.netlify.app) · 个人维护 · 中文 README
 
 **可审计的运维 Agent 应用：库存/设备/任务异常的受控处置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KXHXK/opercerta 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 35 --> 39
+    line [38, 36]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 36（-2）
 
 
 ---

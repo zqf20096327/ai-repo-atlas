@@ -1,6 +1,6 @@
 # mir-group/pair_nequip_allegro
 
-⭐ 67 · C++ · MIT · 推送 2026-10-09 · [GitHub](https://github.com/mir-group/pair_nequip_allegro) · [官网](https://arxiv.org/pdf/2504.16068) · 组织维护
+⭐ 67 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mir-group/pair_nequip_allegro) · [官网](https://arxiv.org/pdf/2504.16068) · 组织维护
 
 **在 LAMMPS 分子模拟中运行 NequIP/Allegro 机器学习势的 pair style**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mir-group/pair_nequip_allegro 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-16 66 → 2026-12-15 67（+1）
+2026-11-17 66 → 2026-12-16 67（+1）
 
 
 ---

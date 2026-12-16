@@ -1,6 +1,6 @@
 # CoderLim/awesome-ai-image-prompts
 
-⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/CoderLim/awesome-ai-image-prompts) · [官网](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/CoderLim/awesome-ai-image-prompts) · [官网](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts) · 个人维护 · 中文 README
 
 **AI 图像提示词精选清单：1728 条含示例图的分类目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CoderLim/awesome-ai-image-prompts 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-10 30 → 2026-12-15 30（+0）
+2026-12-10 30 → 2026-12-16 30（+0）
 
 
 ---

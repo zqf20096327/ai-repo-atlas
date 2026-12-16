@@ -1,6 +1,6 @@
 # 0xCodez/all-uncensored-ai
 
-⭐ 27 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/0xCodez/all-uncensored-ai) · [官网](https://beyond-media.ai/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/0xCodez/all-uncensored-ai) · [官网](https://beyond-media.ai/) · 个人维护
 
 **一条命令为本机硬件挑选、安装并调优本地无审查 LLM**
 
@@ -46,13 +46,13 @@ uai 是一个命令行工具：读取设备的 GPU、RAM、显存与磁盘空间
 
 ```mermaid
 xychart-beta
-    title "0xCodez/all-uncensored-ai 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    title "0xCodez/all-uncensored-ai 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 9 --> 28
-    line [10, 26, 27]
+    line [10, 26, 27, 27]
 ```
 
-2026-12-13 10 → 2026-12-15 27（+17）
+2026-12-13 10 → 2026-12-16 27（+17）
 
 
 ---

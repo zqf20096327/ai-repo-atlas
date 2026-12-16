@@ -1,6 +1,6 @@
 # xiaojie-yahu/xiaozhi-esp32-music-wechat
 
-⭐ 10 · C++ · MIT · 推送 2026-02-04 · [GitHub](https://github.com/xiaojie-yahu/xiaozhi-esp32-music-wechat) · 个人维护 · 中文 README
+⭐ 11 · C++ · MIT · 推送 2026-02-04 · [GitHub](https://github.com/xiaojie-yahu/xiaozhi-esp32-music-wechat) · 个人维护 · 中文 README
 
 **ESP32 小智 AI 语音机器人的音乐播放与微信留言固件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaojie-yahu/xiaozhi-esp32-music-wechat 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

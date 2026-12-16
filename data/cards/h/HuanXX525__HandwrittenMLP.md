@@ -1,6 +1,6 @@
 # HuanXX525/HandwrittenMLP
 
-⭐ 12 · Python · 推送 2025-12-19 · [GitHub](https://github.com/HuanXX525/HandwrittenMLP) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **纯 NumPy 手写 MLP 框架：课程作业实现前向/反向传播与三种优化器**
 

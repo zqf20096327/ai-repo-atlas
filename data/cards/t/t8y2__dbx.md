@@ -1,10 +1,10 @@
 # t8y2/dbx
 
-⭐ 33,161 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
+⭐ 33,333 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 组织维护 · 中文 README
 
-**面向开发者/DBA 的轻量跨平台数据库客户端，内置 AI 助手**
+**轻量跨平台数据库客户端，内置 AI 助手与 MCP**
 
-用 Rust 构建的开源数据库管理工具，单一约 25 MB 二进制文件支持 100+ 数据库及消息队列/中间件控制台，桌面端覆盖 macOS/Windows/Linux，另提供 Docker/Web 部署与 CLI。内置 AI SQL 助手可将自然语言转为 SQL、解释查询、优化与纠错，运行前经安全检查；附带独立 MCP Server，使 Claude Code、Cursor 等 AI agent 通过已配置连接查询数据库，并提供只读/读写/完全访问三级权限模式。支持从 DBeaver/Navicat 导入连接配置。
+约 25 MB 单二进制的数据库管理工具，支持 100+ 数据库及 Kafka、Redis 等中间件控制台，提供桌面端（macOS/Windows/Linux）、Docker/Web 自托管与 CLI。AI 部分：自然语言生成/解释/优化 SQL，生成的 SQL 经内置安全检查后执行，可接入 Claude、OpenAI 或 Ollama 本地模型；另提供独立分发的 MCP server，让 Claude Code、Cursor 等 agent 复用 DBX 中配置的连接查询数据库，并支持只读/读写/完全访问三级权限模式。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 单一 ~25 MB 二进制，无 JRE/Python/Chromium 依赖
-- AI SQL 助手支持自然语言转 SQL，运行前安全检查
-- 独立 MCP Server，可配置 read_only/safe_write/high_risk_write 三级权限
-- 插件商店签名+沙箱机制，Go/TypeScript SDK 可自建插件
+- 支持 100+ 数据库（含达梦、人大金仓等国产库）与消息队列控制台
+- 自然语言生成 SQL，执行前经内置安全检查
+- 独立 MCP server 支持只读/读写/完全访问三级权限
+- 签名沙箱插件系统，提供 Go/TypeScript SDK
 
 ## 适用场景
 
-- 用一款工具连接管理 MySQL、Redis、MongoDB、达梦等 100+ 数据库
-- 自然语言描述需求直接生成并执行 SQL
-- 让 Claude Code/Cursor 等 agent 安全访问团队数据库
-- Docker 自托管给团队提供浏览器端访问
+- 用一个工具管理 MySQL、Redis、MongoDB 等多种数据库连接
+- 在编辑器里用自然语言生成并执行 SQL
+- 让 Claude Code/Cursor 等 AI agent 通过 MCP 查询已有数据库连接
+- 团队通过 Docker 自托管共享数据库访问入口
 
 ## 场景标签
 
@@ -45,22 +45,22 @@
 
 ## 证据(README 行号)
 
-> L114:  🤖 AI that lives in your editor
+> L112:  No Java JRE. No Python venv. No bundled Chromium. DBX ships as a single small binary — download, install, connect
+> L115:  Highlight a table, describe what you want, get SQL back — no copy-paste between tools. Works with Claude, OpenAI,
 > L118:  DBX speaks the Model Context Protocol. Claude Code, Cursor, Windsurf, and other AI coding agents can query your d
-> L131: ### 100+ Databases, One Tool
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "t8y2/dbx 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 30255 --> 33425
-    line [30519, 30629, 30775, 30924, 31055, 31099, 31141, 31226, 31428, 31537, 31711, 31766, 31834, 31980, 32189, 32326, 32434, 32482, 32528, 32641, 32842, 32979, 33064, 33110, 33161]
+    title "t8y2/dbx 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 30238 --> 33614
+    line [30519, 30629, 30775, 30924, 31055, 31099, 31141, 31226, 31428, 31537, 31711, 31766, 31834, 31980, 32189, 32326, 32434, 32482, 32528, 32641, 32842, 32979, 33064, 33110, 33161, 33333]
 ```
 
-2026-11-16 30,519 → 2026-12-15 33,161（+2,642）
+2026-11-17 30,519 → 2026-12-16 33,333（+2,814）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `acc48b260666` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fab925012f79` · [字段定义](../../DATASET.md)*

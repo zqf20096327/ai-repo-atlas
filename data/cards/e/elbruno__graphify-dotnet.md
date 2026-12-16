@@ -45,12 +45,12 @@ graphify 的 .NET 10 移植版，以 .NET 全局工具（dotnet tool）形式分
 ```mermaid
 xychart-beta
     title "elbruno/graphify-dotnet 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-16 99 → 2026-12-15 99（+0）
+2026-11-17 99 → 2026-12-16 99（+0）
 
 
 ---

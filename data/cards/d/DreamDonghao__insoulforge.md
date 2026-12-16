@@ -1,6 +1,6 @@
 # DreamDonghao/insoulforge
 
-⭐ 58 · C++ · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/DreamDonghao/insoulforge) · 个人维护 · 中文 README
+⭐ 58 · C++ · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/DreamDonghao/insoulforge) · 个人维护 · 中文 README
 
 **面向 QQ 群聊的 Agent 架构聊天机器人后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DreamDonghao/insoulforge 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-16 57 → 2026-12-15 58（+1）
+2026-11-17 57 → 2026-12-16 58（+1）
 
 
 ---

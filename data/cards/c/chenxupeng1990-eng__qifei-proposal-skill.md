@@ -1,6 +1,6 @@
 # chenxupeng1990-eng/qifei-proposal-skill
 
-⭐ 138 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/chenxupeng1990-eng/qifei-proposal-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Agent 用的商业提案生产与离线 HTML 演播 skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

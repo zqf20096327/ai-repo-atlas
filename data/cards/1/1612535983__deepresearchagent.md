@@ -1,6 +1,6 @@
 # 1612535983/deepresearchagent
 
-⭐ 53 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/1612535983/deepresearchagent) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/1612535983/deepresearchagent) · 个人维护 · 中文 README
 
 **基于 LangGraph 的可恢复可审计深度研究 Agent，兼作学习参考**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1612535983/deepresearchagent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
     y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    line [52, 53, 52]
 ```
 
-2026-11-16 52 → 2026-12-15 53（+1）
+2026-11-17 52 → 2026-12-16 52（+0）
 
 
 ---

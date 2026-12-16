@@ -1,6 +1,6 @@
 # shootthesound/comfyui-model-diff-to-lora
 
-⭐ 13 · Python · 推送 2026-07-27 · [GitHub](https://github.com/shootthesound/comfyui-model-diff-to-lora) · 个人维护
+⭐ 12 · Python · 推送 2026-07-27 · [GitHub](https://github.com/shootthesound/comfyui-model-diff-to-lora) · 个人维护
 
 **ComfyUI 节点：将两个模型差异提取为可分发的 LoRA 文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shootthesound/comfyui-model-diff-to-lora 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    line [12, 13, 12]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 12（+0）
 
 
 ---

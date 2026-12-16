@@ -1,6 +1,6 @@
 # StanislavV01/pdfctx
 
-⭐ 201 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
+⭐ 211 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
 
 **为 AI agent 提供本地文档检索的 MCP 服务器**
 
@@ -46,12 +46,12 @@ pdfctx 将 PDF、Word、PowerPoint、HTML、Markdown 文档解析为带页码与
 ```mermaid
 xychart-beta
     title "StanislavV01/pdfctx 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 200 --> 202
-    line [201, 201]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 200 --> 212
+    line [201, 211]
 ```
 
-2026-12-14 201 → 2026-12-15 201（+0）
+2026-12-14 201 → 2026-12-16 211（+10）
 
 
 ---

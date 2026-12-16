@@ -1,6 +1,6 @@
 # NVIDIA/local-ai-inference-recipes
 
-⭐ 43 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA/local-ai-inference-recipes) · [官网](https://nvidia.github.io/local-ai-inference-recipes/) · 组织维护
+⭐ 45 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/NVIDIA/local-ai-inference-recipes) · [官网](https://nvidia.github.io/local-ai-inference-recipes/) · 组织维护
 
 **NVIDIA 本地硬件上运行模型推理的配方集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/local-ai-inference-recipes 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 29 --> 44
-    line [30, 32, 33, 34, 36, 37, 38, 39, 41, 42, 43]
+    title "NVIDIA/local-ai-inference-recipes 星数(近 12 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 29 --> 46
+    line [30, 32, 33, 34, 36, 37, 38, 39, 41, 42, 43, 45]
 ```
 
-2026-11-16 30 → 2026-12-15 43（+13）
+2026-11-17 30 → 2026-12-16 45（+15）
 
 
 ---

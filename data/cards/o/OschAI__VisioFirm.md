@@ -1,6 +1,6 @@
 # OschAI/VisioFirm
 
-⭐ 448 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 个人维护
+⭐ 449 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 个人维护
 
 **给 CV 数据集做 AI 预标注的标注工具，人工复核修正**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OschAI/VisioFirm 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16"]
     y-axis "stars" 443 --> 450
-    line [444, 445, 447, 449, 448, 448]
+    line [444, 445, 447, 449, 448, 449]
 ```
 
-2026-11-16 444 → 2026-12-15 448（+4）
+2026-11-17 444 → 2026-12-16 449（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # livehl/aimirror
 
-⭐ 222 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/livehl/aimirror) · 个人维护 · 中文 README
+⭐ 218 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/livehl/aimirror) · 个人维护 · 中文 README
 
 **给 AI 工程师的多源下载镜像加速代理服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "livehl/aimirror 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 219 --> 223
-    line [220, 221, 220, 221, 222]
+    title "livehl/aimirror 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 217 --> 223
+    line [220, 221, 220, 221, 222, 218]
 ```
 
-2026-11-16 220 → 2026-12-15 222（+2）
+2026-11-17 220 → 2026-12-16 218（-2）
 
 
 ---

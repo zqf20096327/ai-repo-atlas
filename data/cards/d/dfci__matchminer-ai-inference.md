@@ -1,6 +1,6 @@
 # dfci/matchminer-ai-inference
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/dfci/matchminer-ai-inference) · [官网](https://dfci.github.io/matchminer-ai-inference/) · 组织维护
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/dfci/matchminer-ai-inference) · [官网](https://dfci.github.io/matchminer-ai-inference/) · 组织维护
 
 **癌症临床试验匹配的推断工作流 Python 包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dfci/matchminer-ai-inference 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 29（+0）
 
 
 ---

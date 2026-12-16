@@ -1,6 +1,6 @@
 # slopedrop/contop
 
-⭐ 17 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/slopedrop/contop) · [官网](https://www.contop.app) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/slopedrop/contop) · [官网](https://www.contop.app) · 个人维护
 
 **用手机语音/文字远程 AI 控制桌面电脑的应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slopedrop/contop 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 18（+1）
 
 
 ---

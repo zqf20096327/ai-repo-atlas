@@ -1,6 +1,6 @@
 # KorroAi/claude-creativity
 
-⭐ 48 · TeX · MIT · 推送 2026-10-10 · [GitHub](https://github.com/KorroAi/claude-creativity) · [官网](https://korrocorp.com) · 个人维护
+⭐ 49 · TeX · MIT · 推送 2026-10-10 · [GitHub](https://github.com/KorroAi/claude-creativity) · [官网](https://korrocorp.com) · 个人维护
 
 **给 Claude Code 加 15 种创意技法的头脑风暴技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KorroAi/claude-creativity 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 40 --> 49
-    line [41, 42, 44, 46, 47, 48, 48]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 40 --> 50
+    line [41, 42, 44, 46, 47, 48, 49]
 ```
 
-2026-11-16 41 → 2026-12-15 48（+7）
+2026-11-17 41 → 2026-12-16 49（+8）
 
 
 ---

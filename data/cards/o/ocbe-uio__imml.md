@@ -1,6 +1,6 @@
 # ocbe-uio/imml
 
-⭐ 40 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
+⭐ 40 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
 
 **处理不完整多模态数据的机器学习 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ocbe-uio/imml 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16"]
     y-axis "stars" 36 --> 41
     line [37, 38, 39, 40, 40]
 ```
 
-2026-11-16 37 → 2026-12-15 40（+3）
+2026-11-17 37 → 2026-12-16 40（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # eyuputku57-ops/-CoreGold---Global-Virtual-Card-Platform-for-Media-Buying-AI-SaaS-Cross-Border-Payments
 
-⭐ 129 · 推送 2026-10-28 · [GitHub](https://github.com/eyuputku57-ops/-CoreGold---Global-Virtual-Card-Platform-for-Media-Buying-AI-SaaS-Cross-Border-Payments) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 124 · 推送 2026-10-28 · [GitHub](https://github.com/eyuputku57-ops/-CoreGold---Global-Virtual-Card-Platform-for-Media-Buying-AI-SaaS-Cross-Border-Payments) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向出海团队的 Visa/Mastercard 虚拟卡服务：USDT 充值开卡、多卡隔离**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eyuputku57-ops/-CoreGold---Global-Virtual-Card-Platform-for-Media-Buying-AI-SaaS-Cross-Border-Payments 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 114 --> 134
-    line [115, 117, 119, 120, 127, 133, 130, 131, 129, 129]
+    line [115, 117, 119, 120, 127, 133, 130, 131, 129, 124]
 ```
 
-2026-11-16 115 → 2026-12-15 129（+14）
+2026-11-17 115 → 2026-12-16 124（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # gligli/tilemotion
 
-⭐ 15 · Pascal · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/gligli/tilemotion) · [官网](https://gligli.github.io/tilemotion/) · 个人维护
+⭐ 15 · Pascal · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/gligli/tilemotion) · [官网](https://gligli.github.io/tilemotion/) · 个人维护
 
 **解码端极简的视频编解码器，解码器仅需 JavaScript/Canvas**
 
@@ -45,12 +45,12 @@ GliGli 开发的有损视频编解码器，目标是让解码计算开销极低�
 ```mermaid
 xychart-beta
     title "gligli/tilemotion 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

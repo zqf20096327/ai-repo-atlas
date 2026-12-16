@@ -1,6 +1,6 @@
 # oneal2000/SR-Agents
 
-⭐ 114 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/oneal2000/SR-Agents) · [官网](https://sr-agents.github.io/) · 组织维护
+⭐ 115 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/oneal2000/SR-Agents) · [官网](https://sr-agents.github.io/) · 组织维护
 
 **技能检索增强（SRA）基准与评测工具包：评估 LLM agent 的技能检索能力**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oneal2000/SR-Agents 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 109 --> 115
-    line [111, 110, 111, 112, 113, 114, 114]
+    title "oneal2000/SR-Agents 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 109 --> 116
+    line [110, 111, 112, 113, 114, 115]
 ```
 
-2026-11-07 111 → 2026-12-15 114（+3）
+2026-11-08 110 → 2026-12-16 115（+5）
 
 
 ---

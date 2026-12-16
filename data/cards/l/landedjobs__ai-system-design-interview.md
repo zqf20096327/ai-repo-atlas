@@ -1,6 +1,6 @@
 # landedjobs/ai-system-design-interview
 
-⭐ 8 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-system-design-interview) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-system-design-interview&utm_content=repo-about) · 组织维护
+⭐ 9 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-system-design-interview) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-system-design-interview&utm_content=repo-about) · 组织维护
 
 **AI 工程师的 LLM 系统设计面试题解集：16 篇完整答案**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "landedjobs/ai-system-design-interview 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 7, 8]
+    title "landedjobs/ai-system-design-interview 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 7, 8, 9]
 ```
 
-2026-11-20 3 → 2026-12-15 8（+5）
+2026-11-20 3 → 2026-12-16 9（+6）
 
 
 ---

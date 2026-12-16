@@ -1,6 +1,6 @@
 # Geekhyt/dsh-genui-a2ui
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Geekhyt/dsh-genui-a2ui) · [官网](https://www.npmjs.com/package/dsh-genui-a2ui) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Geekhyt/dsh-genui-a2ui) · [官网](https://www.npmjs.com/package/dsh-genui-a2ui) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供 AI 生成交互式界面回复的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Geekhyt/dsh-genui-a2ui 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 7, 8, 9, 10]
+    title "Geekhyt/dsh-genui-a2ui 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 7, 8, 9, 10, 12]
 ```
 
-2026-11-21 3 → 2026-12-15 10（+7）
+2026-11-21 3 → 2026-12-16 12（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # jiatastic/GPTInterviewer
 
-⭐ 267 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jiatastic/GPTInterviewer) · [官网](https://aiinterviewer.streamlit.app/) · 个人维护
+⭐ 266 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jiatastic/GPTInterviewer) · [官网](https://aiinterviewer.streamlit.app/) · 个人维护
 
 **面向求职者的 AI 模拟面试应用：按简历与 JD 生成定制问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiatastic/GPTInterviewer 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 266 --> 268
-    line [267, 267]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 265 --> 268
+    line [267, 266]
 ```
 
-2026-12-13 267 → 2026-12-15 267（+0）
+2026-12-13 267 → 2026-12-16 266（-1）
 
 
 ---

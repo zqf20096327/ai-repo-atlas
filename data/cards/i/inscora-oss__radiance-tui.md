@@ -1,6 +1,6 @@
 # inscora-oss/radiance-tui
 
-⭐ 3 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/inscora-oss/radiance-tui) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/inscora-oss/radiance-tui) · 个人维护
 
 **Linux 终端下实时展示 radiance 推理引擎统计的 TUI 仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inscora-oss/radiance-tui 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
+    x-axis ["2026-12-07", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-15 3（+0）
+2026-12-07 3 → 2026-12-16 3（+0）
 
 
 ---

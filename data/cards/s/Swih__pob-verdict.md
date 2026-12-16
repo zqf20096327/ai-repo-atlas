@@ -1,6 +1,6 @@
 # Swih/pob-verdict
 
-⭐ 3 · Lua · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Swih/pob-verdict) · [官网](https://github.com/Swih/pob-verdict/releases/latest) · 个人维护
+⭐ 3 · Lua · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Swih/pob-verdict) · [官网](https://github.com/Swih/pob-verdict/releases/latest) · 个人维护
 
 **把 Claude/Codex 等 MCP 客户端接入本地 PoB，回答 PoE2 配装问题**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Swih/pob-verdict 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kirozaku/Marina-GPT
 
-⭐ 79 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Kirozaku/Marina-GPT) · [官网](https://github.com/Kirozaku/Marina-GPT/) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Kirozaku/Marina-GPT) · [官网](https://github.com/Kirozaku/Marina-GPT/) · 个人维护
 
 **面向渗透测试学习场景的无限制 CLI 聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kirozaku/Marina-GPT 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 73 --> 80
-    line [74, 75, 76, 78, 79, 79]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 73 --> 81
+    line [74, 75, 76, 78, 79, 80]
 ```
 
-2026-11-16 74 → 2026-12-15 79（+5）
+2026-11-17 74 → 2026-12-16 80（+6）
 
 
 ---

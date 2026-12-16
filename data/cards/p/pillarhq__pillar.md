@@ -1,6 +1,6 @@
 # pillarhq/pillar
 
-⭐ 41 · Python · AGPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/pillarhq/pillar) · [官网](https://trypillar.com) · 组织维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/pillarhq/pillar) · [官网](https://trypillar.com) · 组织维护
 
 **面向 SaaS 的开源 AI 副驾平台：在应用中嵌入可执行操作的智能体**
 
@@ -46,12 +46,12 @@ Pillar 是可嵌入的开源 AI copilot 平台，包含 Django 后端 API（RAG 
 ```mermaid
 xychart-beta
     title "pillarhq/pillar 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-16 41 → 2026-12-15 41（+0）
+2026-11-17 41 → 2026-12-16 42（+1）
 
 
 ---

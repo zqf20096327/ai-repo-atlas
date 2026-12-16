@@ -1,6 +1,6 @@
 # scicode-bench/SciCode
 
-⭐ 250 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/scicode-bench/SciCode) · 组织维护
+⭐ 250 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scicode-bench/SciCode) · 组织维护
 
 **科学家标注的科研编程基准：评测 LM 解决科学研究问题的能力**
 
@@ -46,12 +46,12 @@ SciCode 是评测语言模型科研编程能力的基准：80 个来自真实研
 ```mermaid
 xychart-beta
     title "scicode-bench/SciCode 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-10", "2026-12-16"]
     y-axis "stars" 245 --> 251
     line [246, 248, 250, 250]
 ```
 
-2026-11-16 246 → 2026-12-15 250（+4）
+2026-11-17 246 → 2026-12-16 250（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
+⭐ 82 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
 
 **为 AI agent 提供无选择器的浏览器自动化库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "idan-rubin/browserclaw 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-14", "2026-12-16"]
     y-axis "stars" 81 --> 84
     line [82, 83, 82, 82]
 ```
 
-2026-11-16 82 → 2026-12-15 82（+0）
+2026-11-17 82 → 2026-12-16 82（+0）
 
 
 ---

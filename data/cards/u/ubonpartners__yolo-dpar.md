@@ -1,6 +1,6 @@
 # ubonpartners/yolo-dpar
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-06-14 · [GitHub](https://github.com/ubonpartners/yolo-dpar) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-06-14 · [GitHub](https://github.com/ubonpartners/yolo-dpar) · 组织维护
 
 **单次前向同时输出检测/姿态/属性/ReID/人脸质量的 YOLO 模型库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ubonpartners/yolo-dpar 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-15 10（+0）
+2026-11-26 10 → 2026-12-16 11（+1）
 
 
 ---

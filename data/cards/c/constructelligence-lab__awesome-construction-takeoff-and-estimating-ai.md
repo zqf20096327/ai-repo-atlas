@@ -1,6 +1,6 @@
 # constructelligence-lab/awesome-construction-takeoff-and-estimating-ai
 
-⭐ 4 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) · [官网](https://constructelligence.co/open-source/) · 组织维护 · 中文 README
+⭐ 4 · Python · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai) · [官网](https://constructelligence.co/open-source/) · 组织维护 · 中文 README
 
 **建筑算量与造价估算开源项目清单，含许可与活跃度核验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "constructelligence-lab/awesome-construction-takeoff-and-estimating-ai 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-15 4（+1）
+2026-12-09 3 → 2026-12-16 4（+1）
 
 
 ---

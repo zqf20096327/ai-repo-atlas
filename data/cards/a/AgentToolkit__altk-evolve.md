@@ -1,6 +1,6 @@
 # AgentToolkit/altk-evolve
 
-⭐ 144 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AgentToolkit/altk-evolve) · [官网](https://agenttoolkit.github.io/altk-evolve/) · 组织维护
+⭐ 145 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AgentToolkit/altk-evolve) · [官网](https://agenttoolkit.github.io/altk-evolve/) · 组织维护
 
 **让 AI agent 从历史轨迹学习可复用准则的记忆中间件**
 
@@ -45,12 +45,12 @@ Evolve 将 agent 的过往执行轨迹转化为可复用的 guideline，在新�
 ```mermaid
 xychart-beta
     title "AgentToolkit/altk-evolve 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-29", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 139 --> 145
-    line [140, 142, 143, 144, 144]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-29", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 139 --> 146
+    line [140, 142, 143, 144, 145]
 ```
 
-2026-11-16 140 → 2026-12-15 144（+4）
+2026-11-17 140 → 2026-12-16 145（+5）
 
 
 ---

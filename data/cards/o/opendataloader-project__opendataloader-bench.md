@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opendataloader-project/opendataloader-bench 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-12-13 109 → 2026-12-15 109（+0）
+2026-12-13 109 → 2026-12-16 109（+0）
 
 
 ---

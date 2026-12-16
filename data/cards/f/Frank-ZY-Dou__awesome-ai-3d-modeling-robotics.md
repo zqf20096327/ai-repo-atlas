@@ -1,6 +1,6 @@
 # Frank-ZY-Dou/awesome-ai-3d-modeling-robotics
 
-⭐ 102 · 推送 2026-12-13 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 个人维护
+⭐ 105 · 推送 2026-12-15 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 个人维护
 
 **面向研究者的 AI 用于 3D 建模与机器人案例溯源档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 93 --> 103
-    line [94, 96, 97, 98, 99, 100, 101, 102, 102]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 93 --> 106
+    line [94, 96, 97, 98, 99, 100, 101, 102, 105]
 ```
 
-2026-11-16 94 → 2026-12-15 102（+8）
+2026-11-17 94 → 2026-12-16 105（+11）
 
 
 ---

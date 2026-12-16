@@ -1,6 +1,6 @@
 # vipshop/cache-dit
 
-⭐ 1,317 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/vipshop/cache-dit) · [官网](https://cache-dit.readthedocs.io) · 组织维护 · 中文 README
+⭐ 1,317 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/vipshop/cache-dit) · [官网](https://cache-dit.readthedocs.io) · 组织维护 · 中文 README
 
 **为 DiT 扩散模型提供缓存/量化/并行的推理引擎**
 
@@ -46,13 +46,13 @@ Cache-DiT 是一个 PyTorch 原生的 DiT 推理引擎，提供缓存加速、�
 
 ```mermaid
 xychart-beta
-    title "vipshop/cache-dit 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
+    title "vipshop/cache-dit 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 1315 --> 1318
-    line [1317, 1316, 1317]
+    line [1317, 1316, 1317, 1317]
 ```
 
-2026-12-10 1,317 → 2026-12-15 1,317（+0）
+2026-12-10 1,317 → 2026-12-16 1,317（+0）
 
 
 ---

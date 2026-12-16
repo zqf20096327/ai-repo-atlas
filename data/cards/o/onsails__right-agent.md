@@ -1,6 +1,6 @@
 # onsails/right-agent
 
-⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/onsails/right-agent) · [官网](https://right-agent.ai/) · 个人维护
+⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/onsails/right-agent) · [官网](https://right-agent.ai/) · 个人维护
 
 **通过 Telegram 对话驱动的沙箱化 AI agent 运行器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "onsails/right-agent 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-16 36 → 2026-12-15 37（+1）
+2026-11-17 36 → 2026-12-16 37（+1）
 
 
 ---

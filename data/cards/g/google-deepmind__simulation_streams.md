@@ -45,12 +45,12 @@ DeepMind 发布的基于 LLM 的模拟开发平台：采用 Entity-Component-Sys
 ```mermaid
 xychart-beta
     title "google-deepmind/simulation_streams 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-16"]
     y-axis "stars" 27 --> 32
     line [28, 30, 31, 31]
 ```
 
-2026-11-16 28 → 2026-12-15 31（+3）
+2026-11-17 28 → 2026-12-16 31（+3）
 
 
 ---

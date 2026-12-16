@@ -1,6 +1,6 @@
 # tiantianmanmanzou/EasyView_Md
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tiantianmanmanzou/EasyView_Md) · [官网](https://easyview.wonderxy.art) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tiantianmanmanzou/EasyView_Md) · [官网](https://easyview.wonderxy.art) · 个人维护 · 中文 README
 
 **面向 VS Code/Cursor 与桌面的可视化 Markdown 编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tiantianmanmanzou/EasyView_Md 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 16（+1）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

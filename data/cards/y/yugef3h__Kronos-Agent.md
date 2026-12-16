@@ -1,6 +1,6 @@
 # yugef3h/Kronos-Agent
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/yugef3h/Kronos-Agent) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/yugef3h/Kronos-Agent) · 个人维护 · 中文 README
 
 **面向开发者的全栈 AI Agent 工作台：对话、Workflow 编排与 RAG 评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yugef3h/Kronos-Agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 23
+    line [22, 20]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 20（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # piersolenski/wtf.nvim
 
-⭐ 612 · Lua · WTFPL · 推送 2026-06-02 · [GitHub](https://github.com/piersolenski/wtf.nvim) · 个人维护
+⭐ 613 · Lua · WTFPL · 推送 2026-06-02 · [GitHub](https://github.com/piersolenski/wtf.nvim) · 个人维护
 
 **Neovim 插件：用 AI 解释与修复 LSP 诊断信息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "piersolenski/wtf.nvim 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-12-05", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 609 --> 613
-    line [610, 611, 612, 612]
+    x-axis ["2026-11-16", "2026-12-05", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 609 --> 614
+    line [610, 611, 612, 613]
 ```
 
-2026-11-15 610 → 2026-12-15 612（+2）
+2026-11-16 610 → 2026-12-16 613（+3）
 
 
 ---

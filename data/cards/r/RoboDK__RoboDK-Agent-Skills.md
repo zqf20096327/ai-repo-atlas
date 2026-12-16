@@ -46,13 +46,13 @@ RoboDK 官方发布的 agent 技能集合，以 SKILL.md 格式供 Claude Code �
 
 ```mermaid
 xychart-beta
-    title "RoboDK/RoboDK-Agent-Skills 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-26", "2026-12-15"]
+    title "RoboDK/RoboDK-Agent-Skills 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-26", "2026-12-15", "2026-12-16"]
     y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12]
+    line [9, 10, 11, 12, 12]
 ```
 
-2026-11-10 9 → 2026-12-15 12（+3）
+2026-11-11 9 → 2026-12-16 12（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # 894x/llm-test-studio
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/894x/llm-test-studio) · 个人维护 · 中文 README
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/894x/llm-test-studio) · 个人维护 · 中文 README
 
 **LLM API 测试与基准工具：验证兼容性、压测并对比渠道**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "894x/llm-test-studio 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-09 10 → 2026-12-15 12（+2）
+2026-12-09 10 → 2026-12-16 13（+3）
 
 
 ---

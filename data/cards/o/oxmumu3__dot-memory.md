@@ -1,6 +1,6 @@
 # oxmumu3/dot-memory
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/oxmumu3/dot-memory) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-memory) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/oxmumu3/dot-memory) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-memory) · 个人维护 · 中文 README
 
 **为多本机 AI Agent 提供跨端共享本地记忆总线的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oxmumu3/dot-memory 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-16"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-05 6 → 2026-12-15 7（+1）
+2026-12-05 6 → 2026-12-16 7（+1）
 
 
 ---

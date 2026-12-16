@@ -1,6 +1,6 @@
 # NVIDIA/xr-ai
 
-⭐ 111 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/xr-ai) · [官网](https://nvidia.github.io/xr-ai/) · 组织维护
+⭐ 111 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/xr-ai) · [官网](https://nvidia.github.io/xr-ai/) · 组织维护
 
 **NVIDIA 开源 XR 实时多模态对话 AI 基础框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA/xr-ai 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16"]
     y-axis "stars" 103 --> 112
     line [104, 106, 108, 110, 111, 111]
 ```
 
-2026-11-16 104 → 2026-12-15 111（+7）
+2026-11-17 104 → 2026-12-16 111（+7）
 
 
 ---

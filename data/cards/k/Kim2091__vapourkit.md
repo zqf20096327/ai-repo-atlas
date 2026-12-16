@@ -1,6 +1,6 @@
 # Kim2091/vapourkit
 
-⭐ 107 · TypeScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Kim2091/vapourkit) · [官网](https://www.vapourkit.app/) · 个人维护
+⭐ 107 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kim2091/vapourkit) · [官网](https://www.vapourkit.app/) · 个人维护
 
 **面向用户的 VapourSynth AI 视频超分/增强前端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kim2091/vapourkit 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15"]
+    title "Kim2091/vapourkit 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 100 --> 108
-    line [101, 102, 103, 104, 105, 106, 107]
+    line [101, 102, 103, 104, 105, 106, 107, 107]
 ```
 
-2026-11-16 101 → 2026-12-15 107（+6）
+2026-11-17 101 → 2026-12-16 107（+6）
 
 
 ---

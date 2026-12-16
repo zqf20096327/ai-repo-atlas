@@ -1,6 +1,6 @@
 # zach0028/oxil
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/zach0028/oxil) · 个人维护
+⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/zach0028/oxil) · 个人维护
 
 **面向 Apple Silicon 的 Rust+Metal 本地 LLM/VLM 推理引擎**
 
@@ -46,12 +46,12 @@ OXIL 是用 Rust 与 C++20 基于 libmlx 编写、带手写 Metal 内核的本�
 ```mermaid
 xychart-beta
     title "zach0028/oxil 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 11 --> 55
+    line [14, 52]
 ```
 
-2026-12-14 14 → 2026-12-15 14（+0）
+2026-12-14 14 → 2026-12-16 52（+38）
 
 
 ---

@@ -1,6 +1,6 @@
 # aiongo/mini-coding-agent-eino
 
-⭐ 45 · Go · MIT · 推送 2026-08-25 · [GitHub](https://github.com/aiongo/mini-coding-agent-eino) · 个人维护 · 中文 README
+⭐ 43 · Go · MIT · 推送 2026-08-25 · [GitHub](https://github.com/aiongo/mini-coding-agent-eino) · 个人维护 · 中文 README
 
 **基于 eino 框架的本地极简编码 agent（Go CLI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aiongo/mini-coding-agent-eino 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 42 --> 46
+    line [45, 43]
 ```
 
-2026-11-16 45 → 2026-12-15 45（+0）
+2026-11-17 45 → 2026-12-16 43（-2）
 
 
 ---

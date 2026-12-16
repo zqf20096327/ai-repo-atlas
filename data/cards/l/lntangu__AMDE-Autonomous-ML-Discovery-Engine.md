@@ -1,6 +1,6 @@
 # lntangu/AMDE-Autonomous-ML-Discovery-Engine
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lntangu/AMDE-Autonomous-ML-Discovery-Engine) · [官网](https://amde-autonomous-ml-discovery-engine.pages.dev/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lntangu/AMDE-Autonomous-ML-Discovery-Engine) · [官网](https://amde-autonomous-ml-discovery-engine.pages.dev/) · 个人维护
 
 **面向结构化数据的 AutoML 工具包，含可复现模型搜索**
 
@@ -46,12 +46,12 @@ AMDE 是一个 Python AutoML 工具包，提供兼容 scikit-learn 接口的表�
 ```mermaid
 xychart-beta
     title "lntangu/AMDE-Autonomous-ML-Discovery-Engine 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

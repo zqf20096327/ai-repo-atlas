@@ -1,6 +1,6 @@
 # amkkoussay/Mersad
 
-⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护 · 中文 README
 
 **给 AI agent 共享本地记忆库：双时态事实与决策日志**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amkkoussay/Mersad 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 6 --> 17
-    line [7, 13, 16, 16]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 6 --> 21
+    line [7, 13, 16, 20]
 ```
 
-2026-11-16 7 → 2026-12-15 16（+9）
+2026-11-17 7 → 2026-12-16 20（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # peremartra/Large-Language-Model-Notebooks-Course
 
-⭐ 1,826 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) · [官网](https://medium.com/@peremartra/list/large-language-models-practical-course-66b4ce5943ce) · 个人维护
+⭐ 1,825 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) · [官网](https://medium.com/@peremartra/list/large-language-models-practical-course-66b4ce5943ce) · 个人维护
 
 **LLM 实践课程仓库：含教程文章、notebook 与小型项目**
 
@@ -45,12 +45,12 @@ Apress 书籍《Large Language Models》的非官方配套仓库，提供基于 
 ```mermaid
 xychart-beta
     title "peremartra/Large-Language-Model-Notebooks-Course 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1825 --> 1829
-    line [1828, 1827, 1826, 1827, 1826, 1826]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1824 --> 1829
+    line [1828, 1827, 1826, 1827, 1826, 1825]
 ```
 
-2026-11-16 1,828 → 2026-12-15 1,826（-2）
+2026-11-17 1,828 → 2026-12-16 1,825（-3）
 
 
 ---

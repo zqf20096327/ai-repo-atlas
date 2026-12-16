@@ -1,6 +1,6 @@
 # synpse-hq/synpse
 
-⭐ 21 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/synpse-hq/synpse) · [官网](https://synpse.com) · 组织维护
+⭐ 21 · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/synpse-hq/synpse) · [官网](https://synpse.com) · 组织维护
 
 **服务器与 IoT 设备集群管理平台：声明式部署、SSH 隧道与 OTA 更新**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "synpse-hq/synpse 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

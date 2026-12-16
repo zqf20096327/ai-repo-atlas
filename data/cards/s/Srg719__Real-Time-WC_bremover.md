@@ -1,6 +1,6 @@
 # Srg719/Real-Time-WC_bremover
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Srg719/Real-Time-WC_bremover) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Srg719/Real-Time-WC_bremover) · 个人维护
 
 **给直播/会议用户的实时摄像头 AI 背景替换工具**
 
@@ -45,12 +45,12 @@ Python 编写的实时网络摄像头背景替换工作室，使用 ONNX Runtime
 ```mermaid
 xychart-beta
     title "Srg719/Real-Time-WC_bremover 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-15 3（+0）
+2026-12-07 3 → 2026-12-16 4（+1）
 
 
 ---

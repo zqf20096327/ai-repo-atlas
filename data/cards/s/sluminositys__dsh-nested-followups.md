@@ -1,6 +1,6 @@
 # sluminositys/dsh-nested-followups
 
-⭐ 55 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/sluminositys/dsh-nested-followups) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/sluminositys/dsh-nested-followups) · 个人维护
 
 **给 DeepSeek Harness 加对话任意回答递归分支追问的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sluminositys/dsh-nested-followups 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-16"]
     y-axis "stars" 52 --> 56
-    line [54, 55, 53, 54, 55, 55]
+    line [54, 55, 53, 54, 55, 54]
 ```
 
-2026-11-16 54 → 2026-12-15 55（+1）
+2026-11-17 54 → 2026-12-16 54（+0）
 
 
 ---

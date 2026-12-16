@@ -1,6 +1,6 @@
 # axcel-blade/Illustrator-MCP
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/axcel-blade/Illustrator-MCP) · [官网](https://axcel-blade.github.io/Illustrator-MCP/) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/axcel-blade/Illustrator-MCP) · [官网](https://axcel-blade.github.io/Illustrator-MCP/) · 个人维护
 
 **让 Claude Desktop/ChatGPT 通过 MCP 在 Adobe Illustrator 中做设计的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "axcel-blade/Illustrator-MCP 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "axcel-blade/Illustrator-MCP 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-12 3 → 2026-12-15 4（+1）
+2026-12-12 3 → 2026-12-16 6（+3）
 
 
 ---

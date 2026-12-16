@@ -1,6 +1,6 @@
 # raiyyan729-cloud/llmfit-gui
 
-⭐ 28 · PowerShell · 推送 2026-09-02 · [GitHub](https://github.com/raiyyan729-cloud/llmfit-gui) · [官网](https://github.com/AlexsJones/llmfit) · 个人维护
+⭐ 29 · PowerShell · 推送 2026-09-02 · [GitHub](https://github.com/raiyyan729-cloud/llmfit-gui) · [官网](https://github.com/AlexsJones/llmfit) · 个人维护
 
 **Windows GUI，按硬件选型、下载并基准测试本地 LLM**
 
@@ -44,13 +44,13 @@ PowerShell + WinForms 编写的 Windows 桌面应用，封装 llmfit CLI：根�
 
 ```mermaid
 xychart-beta
-    title "raiyyan729-cloud/llmfit-gui 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 22 --> 29
-    line [23, 24, 25, 26, 27, 28]
+    title "raiyyan729-cloud/llmfit-gui 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 22 --> 30
+    line [23, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-16 23 → 2026-12-15 28（+5）
+2026-11-17 23 → 2026-12-16 29（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # DominikScholz/walzer
 
-⭐ 791 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DominikScholz/walzer) · [官网](https://dominikscholz.github.io/walzer/) · 个人维护
+⭐ 804 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DominikScholz/walzer) · [官网](https://dominikscholz.github.io/walzer/) · 个人维护
 
 **让开发者与 AI 用几行 JS 写歌并在应用中播放的音乐引擎**
 
@@ -44,13 +44,13 @@ Walzer 提供两部分：浏览器交互式编辑器（人或 agent 写歌并实
 
 ```mermaid
 xychart-beta
-    title "DominikScholz/walzer 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 0 --> 865
-    line [48, 652, 697, 726, 753, 791]
+    title "DominikScholz/walzer 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 879
+    line [48, 652, 697, 726, 753, 791, 804]
 ```
 
-2026-12-09 48 → 2026-12-15 791（+743）
+2026-12-09 48 → 2026-12-16 804（+756）
 
 
 ---

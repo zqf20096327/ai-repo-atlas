@@ -1,6 +1,6 @@
 # ayyitong888/VRCForge
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 个人维护 · 中文 README
+⭐ 23 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 个人维护 · 中文 README
 
 **面向 VRChat Avatar 创作者的 AI 辅助改模工具与 Unity MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ayyitong888/VRCForge 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "ayyitong888/VRCForge 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 21 --> 24
-    line [22, 23]
+    line [22, 23, 23]
 ```
 
-2026-11-16 22 → 2026-12-15 23（+1）
+2026-11-17 22 → 2026-12-16 23（+1）
 
 
 ---

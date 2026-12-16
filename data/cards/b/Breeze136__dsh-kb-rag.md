@@ -1,6 +1,6 @@
 # Breeze136/dsh-kb-rag
 
-⭐ 23 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护 · 中文 README
 
 **DSH 插件：本地文献知识库 RAG，答案定位到段落/页码/DOI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Breeze136/dsh-kb-rag 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-16"]
     y-axis "stars" 20 --> 24
     line [21, 22, 21, 22, 23, 23]
 ```
 
-2026-11-16 21 → 2026-12-15 23（+2）
+2026-11-17 21 → 2026-12-16 23（+2）
 
 
 ---

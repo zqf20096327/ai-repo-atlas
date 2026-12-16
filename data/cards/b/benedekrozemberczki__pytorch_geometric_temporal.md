@@ -1,6 +1,6 @@
 # benedekrozemberczki/pytorch_geometric_temporal
 
-⭐ 2,999 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/benedekrozemberczki/pytorch_geometric_temporal) · 个人维护
+⭐ 3,001 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/benedekrozemberczki/pytorch_geometric_temporal) · 个人维护
 
 **面向研究者的时序图神经网络模型库：动态图深度学习扩展**
 
@@ -46,12 +46,12 @@ PyTorch Geometric 的时序（动态）扩展库，收录来自已发表论文�
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/pytorch_geometric_temporal 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2993 --> 3000
-    line [2997, 2996, 2995, 2994, 2995, 2996, 2999, 2999]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 2993 --> 3002
+    line [2997, 2996, 2995, 2994, 2995, 2996, 2999, 3001]
 ```
 
-2026-11-16 2,997 → 2026-12-15 2,999（+2）
+2026-11-17 2,997 → 2026-12-16 3,001（+4）
 
 
 ---

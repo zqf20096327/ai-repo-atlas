@@ -1,6 +1,6 @@
 # sanidhyy/lovable-clone
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sanidhyy/lovable-clone) · [官网](https://clone-vibe.vercel.app) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sanidhyy/lovable-clone) · [官网](https://clone-vibe.vercel.app) · 个人维护
 
 **开源 Lovable 克隆：通过对话让 AI 生成应用与网站的 Next.js 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanidhyy/lovable-clone 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-16 25 → 2026-12-15 26（+1）
+2026-11-17 25 → 2026-12-16 27（+2）
 
 
 ---

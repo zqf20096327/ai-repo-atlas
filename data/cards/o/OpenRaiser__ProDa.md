@@ -1,6 +1,6 @@
 # OpenRaiser/ProDa
 
-⭐ 150 · TypeScript · 推送 2026-06-12 · [GitHub](https://github.com/OpenRaiser/ProDa) · [官网](https://openraiser.github.io/ProDa/) · 组织维护 · 中文 README
+⭐ 145 · TypeScript · 推送 2026-06-12 · [GitHub](https://github.com/OpenRaiser/ProDa) · [官网](https://openraiser.github.io/ProDa/) · 组织维护 · 中文 README
 
 **垂直领域 AI 数据构建与模型迭代一站式 Web IDE**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenRaiser/ProDa 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 149 --> 152
-    line [150, 151, 150, 150]
+    x-axis ["2026-11-17", "2026-11-30", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 144 --> 152
+    line [150, 151, 150, 145]
 ```
 
-2026-11-16 150 → 2026-12-15 150（+0）
+2026-11-17 150 → 2026-12-16 145（-5）
 
 
 ---

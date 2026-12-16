@@ -1,6 +1,6 @@
 # Syfyivan/lark-codex-bridge
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Syfyivan/lark-codex-bridge) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Syfyivan/lark-codex-bridge) · 个人维护 · 中文 README
 
 **把飞书/Lark 消息接入本地 AI 编码 Agent 的零依赖桥接器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Syfyivan/lark-codex-bridge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-12-14 26 → 2026-12-15 26（+0）
+2026-12-14 26 → 2026-12-16 25（-1）
 
 
 ---

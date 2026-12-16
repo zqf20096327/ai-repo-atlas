@@ -1,6 +1,6 @@
 # ScientistCrew/scientistcrew
 
-⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ScientistCrew/scientistcrew) · [官网](https://scientistcrew.github.io/scientistcrew/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ScientistCrew/scientistcrew) · [官网](https://scientistcrew.github.io/scientistcrew/) · 个人维护
 
 **给科研者从代码仓库自动写作并校验学术论文的多智能体管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ScientistCrew/scientistcrew 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 16
-    line [4, 14, 15, 15]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 18
+    line [4, 14, 15, 17]
 ```
 
-2026-12-09 4 → 2026-12-15 15（+11）
+2026-12-09 4 → 2026-12-16 17（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # prompt2app/100mail
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
+⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
 
 **开源本地优先的 Mac/Windows 邮件客户端，附带供 AI 智能体调用的命令行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prompt2app/100mail 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 3 --> 13
     line [4, 10, 12, 12]
 ```
 
-2026-12-09 4 → 2026-12-15 12（+8）
+2026-12-09 4 → 2026-12-16 12（+8）
 
 
 ---

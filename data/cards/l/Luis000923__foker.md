@@ -1,6 +1,6 @@
 # Luis000923/foker
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
 
 **为 AI 编码代理提供项目地图、最小上下文与校验门的 MCP 基础设施**
 
@@ -46,12 +46,12 @@ Foker 是装在仓库里的 CLI 与 MCP 服务器，面向在 TypeScript monorep
 ```mermaid
 xychart-beta
     title "Luis000923/foker 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
 ```
 
-2026-12-14 14 → 2026-12-15 14（+0）
+2026-12-14 14 → 2026-12-16 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/agentcap
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/huggingface/agentcap) · 组织维护
+⭐ 40 · Rust · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/huggingface/agentcap) · 组织维护
 
 **采集、分析并导出编码 agent 会话的运行框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/agentcap 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-16 38 → 2026-12-15 39（+1）
+2026-11-17 38 → 2026-12-16 40（+2）
 
 
 ---

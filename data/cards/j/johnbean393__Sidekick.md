@@ -1,6 +1,6 @@
 # johnbean393/Sidekick
 
-⭐ 3,328 · Swift · MIT · 推送 2026-09-30 · [GitHub](https://github.com/johnbean393/Sidekick) · [官网](https://johnbean393.github.io/Sidekick/) · 个人维护
+⭐ 3,327 · Swift · MIT · 推送 2026-09-30 · [GitHub](https://github.com/johnbean393/Sidekick) · [官网](https://johnbean393.github.io/Sidekick/) · 个人维护
 
 **macOS 本地 LLM 聊天应用：离线对话并引用本机文件与网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "johnbean393/Sidekick 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-16"]
     y-axis "stars" 3323 --> 3329
-    line [3325, 3324, 3326, 3328, 3327, 3328, 3328]
+    line [3325, 3324, 3326, 3328, 3327, 3328, 3327]
 ```
 
-2026-11-16 3,325 → 2026-12-15 3,328（+3）
+2026-11-17 3,325 → 2026-12-16 3,327（+2）
 
 
 ---

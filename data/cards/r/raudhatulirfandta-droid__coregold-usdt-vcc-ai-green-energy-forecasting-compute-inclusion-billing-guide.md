@@ -1,6 +1,6 @@
 # raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide
 
-⭐ 30 · 推送 2026-12-11 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 51 · 推送 2026-12-11 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向数据与算力团队的 CoreGold USDT 虚拟卡控费使用指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raudhatulirfandta-droid/coregold-usdt-vcc-ai-green-energy-forecasting-compute-inclusion-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 21 --> 31
-    line [22, 30, 30]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 20 --> 53
+    line [22, 30, 51]
 ```
 
-2026-12-13 22 → 2026-12-15 30（+8）
+2026-12-13 22 → 2026-12-16 51（+29）
 
 
 ---

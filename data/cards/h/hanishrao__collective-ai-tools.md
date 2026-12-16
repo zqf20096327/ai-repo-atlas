@@ -1,6 +1,6 @@
 # hanishrao/collective-ai-tools
 
-⭐ 265 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
+⭐ 266 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
 **面向开发者与研究者策展的 AI 工具与资源检索清单**
 
@@ -45,12 +45,12 @@ collectiveai.tools 的开源仓库，以 awesome-list 形式收集并分类 AI �
 ```mermaid
 xychart-beta
     title "hanishrao/collective-ai-tools 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 258 --> 266
-    line [259, 260, 261, 262, 263, 265, 265]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 258 --> 267
+    line [259, 260, 261, 262, 263, 265, 266]
 ```
 
-2026-11-16 259 → 2026-12-15 265（+6）
+2026-11-17 259 → 2026-12-16 266（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # ather-techie/rag-interview-system
 
-⭐ 204 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ather-techie/rag-interview-system) · [官网](https://ather-techie.github.io/rag-interview-system/) · 个人维护
+⭐ 205 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ather-techie/rag-interview-system) · [官网](https://ather-techie.github.io/rag-interview-system/) · 个人维护
 
 **面向 AI/LLM 工程师的 RAG 面试题库（1619 题、52 种架构）**
 
@@ -46,12 +46,12 @@ RAG 面试准备知识库：收录 1619 道问答，覆盖 52 种 RAG 架构、�
 ```mermaid
 xychart-beta
     title "ather-techie/rag-interview-system 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 182 --> 206
-    line [184, 186, 187, 188, 195, 198, 200, 202, 203, 204, 203, 204, 204]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 182 --> 207
+    line [184, 186, 187, 188, 195, 198, 200, 202, 203, 204, 203, 204, 205]
 ```
 
-2026-11-16 184 → 2026-12-15 204（+20）
+2026-11-17 184 → 2026-12-16 205（+21）
 
 
 ---

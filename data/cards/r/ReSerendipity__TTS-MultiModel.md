@@ -1,6 +1,6 @@
 # ReSerendipity/TTS-MultiModel
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ReSerendipity/TTS-MultiModel) · 组织维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ReSerendipity/TTS-MultiModel) · 组织维护 · 中文 README
 
 **自托管多引擎 TTS 平台：六本地引擎统一 Web 工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ReSerendipity/TTS-MultiModel 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-12", "2026-11-16", "2026-12-09", "2026-12-16"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-11 14 → 2026-12-15 16（+2）
+2026-11-12 14 → 2026-12-16 16（+2）
 
 
 ---

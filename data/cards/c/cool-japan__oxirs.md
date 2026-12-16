@@ -1,6 +1,6 @@
 # cool-japan/oxirs
 
-⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/cool-japan/oxirs) · [官网](https://github.com/cool-japan/oxirs) · 组织维护
+⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cool-japan/oxirs) · [官网](https://github.com/cool-japan/oxirs) · 组织维护
 
 **Rust 实现的语义网平台：SPARQL 1.2/GraphQL 服务与 AI 增强推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cool-japan/oxirs 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-16"]
     y-axis "stars" 110 --> 120
     line [111, 112, 113, 114, 115, 117, 118, 119, 119]
 ```
 
-2026-11-16 111 → 2026-12-15 119（+8）
+2026-11-17 111 → 2026-12-16 119（+8）
 
 
 ---

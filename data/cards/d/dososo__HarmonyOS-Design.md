@@ -1,6 +1,6 @@
 # dososo/HarmonyOS-Design
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/dososo/HarmonyOS-Design) · 个人维护 · 中文 README
+⭐ 41 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/dososo/HarmonyOS-Design) · 个人维护 · 中文 README
 
 **面向 AI Agent 的 HarmonyOS/ArkUI 设计规则与 Skill 库及评测基线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dososo/HarmonyOS-Design 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 40 --> 43
+    line [42, 41]
 ```
 
-2026-11-16 42 → 2026-12-15 42（+0）
+2026-11-17 42 → 2026-12-16 41（-1）
 
 
 ---

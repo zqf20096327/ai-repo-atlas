@@ -1,6 +1,6 @@
 # yokingma/SearChat
 
-⭐ 1,062 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/yokingma/SearChat) · [官网](https://isou.chat) · 个人维护 · 中文 README
+⭐ 1,061 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/yokingma/SearChat) · [官网](https://isou.chat) · 个人维护 · 中文 README
 
 **AI 对话式搜索引擎：多模型接入，带 DeepResearch 报告生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yokingma/SearChat 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1061 --> 1065
-    line [1063, 1062, 1063, 1064, 1063, 1062, 1062]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1060 --> 1065
+    line [1063, 1062, 1063, 1064, 1063, 1062, 1061]
 ```
 
-2026-11-16 1,063 → 2026-12-15 1,062（-1）
+2026-11-17 1,063 → 2026-12-16 1,061（-2）
 
 
 ---

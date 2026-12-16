@@ -1,6 +1,6 @@
 # Egcoo/company-research-agent
 
-⭐ 53 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Egcoo/company-research-agent) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Egcoo/company-research-agent) · 个人维护 · 中文 README
 
 **输入代码与研究问题，生成中文 Markdown 投资研究报告的 Agent 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Egcoo/company-research-agent 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-16"]
     y-axis "stars" 33 --> 54
-    line [34, 43, 52, 53, 53]
+    line [34, 43, 52, 53, 51]
 ```
 
-2026-11-16 34 → 2026-12-15 53（+19）
+2026-11-17 34 → 2026-12-16 51（+17）
 
 
 ---

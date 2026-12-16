@@ -1,6 +1,6 @@
 # Zefan-Cai/R-KV
 
-⭐ 1,224 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Zefan-Cai/R-KV) · [官网](https://zefan-cai.github.io/R-KV.page/) · 个人维护
+⭐ 1,223 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Zefan-Cai/R-KV) · [官网](https://zefan-cai.github.io/R-KV.page/) · 个人维护
 
 **面向推理模型的冗余感知 KV 缓存压缩方法，降显存提吞吐**
 
@@ -45,13 +45,13 @@ NeurIPS 2025 论文 R-KV 的官方实现：在解码时对新生成的 token 先
 
 ```mermaid
 xychart-beta
-    title "Zefan-Cai/R-KV 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-12-15"]
+    title "Zefan-Cai/R-KV 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-12-15", "2026-12-16"]
     y-axis "stars" 1222 --> 1225
-    line [1223, 1224, 1223, 1224]
+    line [1223, 1224, 1223, 1224, 1223]
 ```
 
-2026-11-16 1,223 → 2026-12-15 1,224（+1）
+2026-11-17 1,223 → 2026-12-16 1,223（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # matematicsolutions/patron
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/matematicsolutions/patron) · [官网](https://matematicsolutions.com) · 组织维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/matematicsolutions/patron) · [官网](https://matematicsolutions.com) · 组织维护
 
 **律所本地优先的 AI 工作台：卷宗留在本机，自带可验证审计链**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matematicsolutions/patron 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

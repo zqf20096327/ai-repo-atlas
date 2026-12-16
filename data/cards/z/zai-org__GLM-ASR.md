@@ -1,6 +1,6 @@
 # zai-org/GLM-ASR
 
-⭐ 872 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/zai-org/GLM-ASR) · [官网](https://autoglm.zhipuai.cn/autotyper) · 组织维护 · 中文 README
+⭐ 873 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/zai-org/GLM-ASR) · [官网](https://autoglm.zhipuai.cn/autotyper) · 组织维护 · 中文 README
 
 **面向终端用户的 1.5B 参数开源语音识别模型**
 
@@ -45,12 +45,12 @@ GLM-ASR-Nano-2512 是 zai-org 发布的 1.5B 参数开源语音识别模型，�
 ```mermaid
 xychart-beta
     title "zai-org/GLM-ASR 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 862 --> 873
-    line [863, 865, 866, 868, 870, 871, 872, 872]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 862 --> 874
+    line [863, 865, 866, 868, 870, 871, 872, 873]
 ```
 
-2026-11-16 863 → 2026-12-15 872（+9）
+2026-11-17 863 → 2026-12-16 873（+10）
 
 
 ---

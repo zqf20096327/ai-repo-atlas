@@ -1,6 +1,6 @@
 # Deep-Spark/DeepSparkInference
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Deep-Spark/DeepSparkInference) · [官网](https://gitee.com/deep-spark/deepsparkinference) · 组织维护 · 中文 README
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Deep-Spark/DeepSparkInference) · [官网](https://gitee.com/deep-spark/deepsparkinference) · 组织维护 · 中文 README
 
 **面向国产 GPU 的推理模型库：提供各领域模型的推理示例**
 
@@ -45,12 +45,12 @@ DeepSpark 开源社区的推理模型库，2024 年 3 月开源，一期收录 4
 ```mermaid
 xychart-beta
     title "Deep-Spark/DeepSparkInference 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-16 37 → 2026-12-15 38（+1）
+2026-11-17 37 → 2026-12-16 38（+1）
 
 
 ---

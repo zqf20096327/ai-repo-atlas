@@ -1,6 +1,6 @@
 # Rifteo/skills
 
-⭐ 38 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Rifteo/skills) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Rifteo/skills) · 组织维护
 
 **面向安全测试/审计/合规的 AI agent 技能库（28 技能，53 agents）**
 
@@ -46,12 +46,12 @@ Rifteo 维护的 agent 技能库：以方法论文件形式向 AI agent 注入�
 ```mermaid
 xychart-beta
     title "Rifteo/skills 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-11-16 38 → 2026-12-15 38（+0）
+2026-11-17 38 → 2026-12-16 37（-1）
 
 
 ---

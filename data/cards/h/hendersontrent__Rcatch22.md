@@ -1,6 +1,6 @@
 # hendersontrent/Rcatch22
 
-⭐ 25 · C · 推送 2026-11-01 · [GitHub](https://github.com/hendersontrent/Rcatch22) · 个人维护
+⭐ 25 · C · 推送 2026-12-14 · [GitHub](https://github.com/hendersontrent/Rcatch22) · 个人维护
 
 **计算 22 个时间序列规范特征的 R 包**
 
@@ -44,12 +44,12 @@ Rcatch22 是一个 R 包，提供对 catch22 这套 22 个时间序列规范特�
 ```mermaid
 xychart-beta
     title "hendersontrent/Rcatch22 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-16"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-16 24 → 2026-12-15 25（+1）
+2026-11-17 24 → 2026-12-16 25（+1）
 
 
 ---

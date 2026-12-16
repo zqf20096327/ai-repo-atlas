@@ -1,6 +1,6 @@
 # neuralmagic/crucible
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/neuralmagic/crucible) · [官网](https://neuralmagic.github.io/crucible/) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/neuralmagic/crucible) · [官网](https://neuralmagic.github.io/crucible/) · 组织维护
 
 **以 Starlark 声明任务图运行 agent 工作流与自动优化的引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neuralmagic/crucible 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-15"]
+    title "neuralmagic/crucible 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 11 --> 29
-    line [12, 13, 12, 13, 27, 28]
+    line [12, 13, 12, 13, 27, 28, 28]
 ```
 
-2026-11-16 12 → 2026-12-15 28（+16）
+2026-11-17 12 → 2026-12-16 28（+16）
 
 
 ---

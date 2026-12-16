@@ -1,6 +1,6 @@
 # somastllc/SomNLP-Translate
 
-⭐ 33 · Rust · 推送 2026-07-22 · [GitHub](https://github.com/somastllc/SomNLP-Translate) · [官网](https://www.goobolabs.so) · 组织维护
+⭐ 33 · Rust · 推送 2026-07-22 · [GitHub](https://github.com/somastllc/SomNLP-Translate) · [官网](https://www.somast.so) · 组织维护
 
 **英索平行语料数据集项目：面向机器翻译的可复现数据管线**
 
@@ -45,12 +45,12 @@ SomNLP-Translate 是面向英语–索马里语机器翻译的平行数据项目
 ```mermaid
 xychart-beta
     title "somastllc/SomNLP-Translate 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 33（+0）
 
 
 ---

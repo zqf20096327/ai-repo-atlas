@@ -1,6 +1,6 @@
 # gangtao/AgentPitch
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
+⭐ 30 · HTML · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
 
 **LLM 驱动的足球模拟：每个球员是 AI agent，策略随比赛进化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gangtao/AgentPitch 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 30（+1）
 
 
 ---

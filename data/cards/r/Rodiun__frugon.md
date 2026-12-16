@@ -1,6 +1,6 @@
 # Rodiun/frugon
 
-⭐ 220 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Rodiun/frugon) · [官网](https://frugon.rodiun.io) · 组织维护
+⭐ 220 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Rodiun/frugon) · [官网](https://frugon.rodiun.io) · 组织维护
 
 **本地运行的 LLM 账单分析器：定位成本泄漏并给出路由建议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rodiun/frugon 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 217 --> 221
     line [218, 219, 220, 220]
 ```
 
-2026-11-16 218 → 2026-12-15 220（+2）
+2026-11-17 218 → 2026-12-16 220（+2）
 
 
 ---

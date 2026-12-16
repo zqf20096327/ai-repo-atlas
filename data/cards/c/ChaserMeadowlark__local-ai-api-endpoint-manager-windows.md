@@ -1,6 +1,6 @@
 # ChaserMeadowlark/local-ai-api-endpoint-manager-windows
 
-⭐ 20 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/ChaserMeadowlark/local-ai-api-endpoint-manager-windows) · 个人维护
+⭐ 19 · CSS · MIT · 推送 2026-10-19 · [GitHub](https://github.com/ChaserMeadowlark/local-ai-api-endpoint-manager-windows) · 个人维护
 
 **Windows 本地 AI API 端点管理工具：组织配置、检查与恢复流程**
 
@@ -44,12 +44,12 @@ Windows 桌面小工具（单文件 exe，从 GitHub Releases 下载 ZIP 运行�
 ```mermaid
 xychart-beta
     title "ChaserMeadowlark/local-ai-api-endpoint-manager-windows 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-16 20 → 2026-12-15 20（+0）
+2026-11-17 20 → 2026-12-16 19（-1）
 
 
 ---

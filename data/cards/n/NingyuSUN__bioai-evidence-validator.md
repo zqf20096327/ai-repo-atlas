@@ -1,6 +1,6 @@
 # NingyuSUN/bioai-evidence-validator
 
-⭐ 150 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NingyuSUN/bioai-evidence-validator) · [官网](https://ningyusun.github.io/bioai-evidence-validator/) · 个人维护
+⭐ 137 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NingyuSUN/bioai-evidence-validator) · [官网](https://ningyusun.github.io/bioai-evidence-validator/) · 个人维护
 
 **给生物文献策展流程校验 AI 生成声明证据的门控引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NingyuSUN/bioai-evidence-validator 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-16"]
     y-axis "stars" 85 --> 157
-    line [91, 93, 108, 109, 116, 132, 140, 150, 151, 150, 150]
+    line [91, 93, 108, 109, 116, 132, 140, 150, 151, 150, 137]
 ```
 
-2026-11-16 91 → 2026-12-15 150（+59）
+2026-11-17 91 → 2026-12-16 137（+46）
 
 
 ---

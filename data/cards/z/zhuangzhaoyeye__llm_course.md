@@ -1,6 +1,6 @@
 # zhuangzhaoyeye/llm_course
 
-⭐ 73 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zhuangzhaoyeye/llm_course) · [官网](https://zhuangzhaoyeye.github.io/llm-course/) · 个人维护 · 中文 README
+⭐ 73 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuangzhaoyeye/llm_course) · [官网](https://zhuangzhaoyeye.github.io/llm-course/) · 个人维护 · 中文 README
 
 **面向算法工程师的中文大模型课程：48 课用数字推演机制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhuangzhaoyeye/llm_course 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-16"]
     y-axis "stars" 43 --> 75
     line [45, 65, 70, 71, 72, 73, 73]
 ```
 
-2026-11-16 45 → 2026-12-15 73（+28）
+2026-11-17 45 → 2026-12-16 73（+28）
 
 
 ---

@@ -1,6 +1,6 @@
 # m-sanchez/calendo
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/m-sanchez/calendo) · [官网](https://m-sanchez.github.io/calendo/) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/m-sanchez/calendo) · [官网](https://m-sanchez.github.io/calendo/) · 个人维护
 
 **TypeScript 自然语言日期解析库：把英文转成精确日期区间，含糊时提问**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "m-sanchez/calendo 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-12 6 → 2026-12-15 6（+0）
+2026-12-12 6 → 2026-12-16 6（+0）
 
 
 ---

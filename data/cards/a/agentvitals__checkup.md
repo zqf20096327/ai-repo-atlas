@@ -1,6 +1,6 @@
 # agentvitals/checkup
 
-⭐ 91 · Shell · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/agentvitals/checkup) · [官网](https://ai.ddl99.com) · 组织维护 · 中文 README
+⭐ 84 · Shell · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/agentvitals/checkup) · [官网](https://ai.ddl99.com) · 组织维护 · 中文 README
 
 **AI agent 健康体检技能：双轴评分并进入跨平台排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentvitals/checkup 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 90 --> 92
-    line [91, 91]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 83 --> 92
+    line [91, 84]
 ```
 
-2026-11-16 91 → 2026-12-15 91（+0）
+2026-11-17 91 → 2026-12-16 84（-7）
 
 
 ---

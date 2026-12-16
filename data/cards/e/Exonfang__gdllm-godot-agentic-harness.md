@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Exonfang/gdllm-godot-agentic-harness 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
+    title "Exonfang/gdllm-godot-agentic-harness 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-15", "2026-12-16"]
     y-axis "stars" 38 --> 41
-    line [40, 39, 40]
+    line [40, 39, 40, 40]
 ```
 
-2026-11-16 40 → 2026-12-15 40（+0）
+2026-11-17 40 → 2026-12-16 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CatCatUncle/AijentraWork
 
-⭐ 464 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://openworkbuddy.work) · 个人维护 · 中文 README
+⭐ 467 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
 
 **给办公用户的本地 AI Agent：一句话生成可编辑的 PPT/Word/Excel**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CatCatUncle/AijentraWork 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 461 --> 465
-    line [464, 462, 464, 464]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 461 --> 468
+    line [464, 462, 464, 467]
 ```
 
-2026-12-10 464 → 2026-12-15 464（+0）
+2026-12-10 464 → 2026-12-16 467（+3）
 
 
 ---

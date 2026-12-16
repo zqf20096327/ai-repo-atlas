@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/the-harness
 
-⭐ 216 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://agent.lmms-lab.com) · 组织维护 · 中文 README
+⭐ 221 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
 
 **驻留本地的自主 agent 框架：事件驱动+记忆+自建技能**
 
@@ -47,12 +47,12 @@ LMMs-Lab 开发的常驻自主 agent 运行框架（Ghost Bot），基于四层�
 ```mermaid
 xychart-beta
     title "EvolvingLMMs-Lab/the-harness 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 191 --> 218
-    line [193, 209, 210, 216, 216]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 191 --> 223
+    line [193, 209, 210, 216, 221]
 ```
 
-2026-12-10 193 → 2026-12-15 216（+23）
+2026-12-10 193 → 2026-12-16 221（+28）
 
 
 ---

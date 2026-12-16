@@ -1,6 +1,6 @@
 # kevin-iverson/knodo
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kevin-iverson/knodo) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kevin-iverson/knodo) · 个人维护 · 中文 README
 
 **本地优先的 Windows 待办与笔记应用，任务笔记同库关联**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kevin-iverson/knodo 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16"]
     y-axis "stars" 2 --> 8
     line [3, 5, 6, 7, 7]
 ```
 
-2026-12-04 3 → 2026-12-15 7（+4）
+2026-12-04 3 → 2026-12-16 7（+4）
 
 
 ---

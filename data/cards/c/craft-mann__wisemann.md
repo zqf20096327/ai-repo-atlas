@@ -1,6 +1,6 @@
 # craft-mann/wisemann
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/craft-mann/wisemann) · [官网](https://www.craftmann.app/wisemann/) · 组织维护 · 中文 README
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/craft-mann/wisemann) · [官网](https://www.craftmann.app/wisemann/) · 组织维护 · 中文 README
 
 **本地离线的引用式文档问答 Mac 应用，保护隐私**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "craft-mann/wisemann 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-16"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-12-03 4 → 2026-12-15 6（+2）
+2026-12-03 4 → 2026-12-16 6（+2）
 
 
 ---

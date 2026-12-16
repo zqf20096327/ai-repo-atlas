@@ -1,6 +1,6 @@
 # mmhorda/eclipse
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/mmhorda/eclipse) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mmhorda/eclipse) · 个人维护
 
 **自托管的个人 AI agent：Rust 单二进制，TUI+面板+网关**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "mmhorda/eclipse 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-13 3 → 2026-12-15 5（+2）
+2026-12-13 3 → 2026-12-16 5（+2）
 
 
 ---

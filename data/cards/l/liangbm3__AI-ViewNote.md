@@ -1,6 +1,6 @@
 # liangbm3/AI-ViewNote
 
-⭐ 29 · TypeScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/liangbm3/AI-ViewNote) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/liangbm3/AI-ViewNote) · 个人维护 · 中文 README
 
 **AI 音视频笔记桌面应用：把音视频转成结构化文字笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liangbm3/AI-ViewNote 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 17 --> 30
+    line [29, 18]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 18（-11）
 
 
 ---

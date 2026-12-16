@@ -1,6 +1,6 @@
 # sunnypatneedi/claude-starter-kit
 
-⭐ 11 · Shell · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/sunnypatneedi/claude-starter-kit) · 个人维护
+⭐ 12 · Shell · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/sunnypatneedi/claude-starter-kit) · 个人维护
 
 **面向 Claude Code/Cowork 的 70+ agents、skills、hooks 与 MCP 配置套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sunnypatneedi/claude-starter-kit 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

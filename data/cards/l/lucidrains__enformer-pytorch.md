@@ -1,6 +1,6 @@
 # lucidrains/enformer-pytorch
 
-⭐ 577 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/lucidrains/enformer-pytorch) · 个人维护
+⭐ 576 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/lucidrains/enformer-pytorch) · 个人维护
 
 **Deepmind Enformer 基因表达预测模型的 PyTorch 实现与微调库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/enformer-pytorch 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-16"]
     y-axis "stars" 575 --> 578
-    line [576, 577, 576, 577, 577]
+    line [576, 577, 576, 577, 576]
 ```
 
-2026-11-16 576 → 2026-12-15 577（+1）
+2026-11-17 576 → 2026-12-16 576（+0）
 
 
 ---

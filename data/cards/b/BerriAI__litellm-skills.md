@@ -1,6 +1,6 @@
 # BerriAI/litellm-skills
 
-⭐ 115 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litellm-skills) · [官网](https://github.com/BerriAI/litellm-skills) · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litellm-skills) · [官网](https://github.com/BerriAI/litellm-skills) · 组织维护
 
 **管理 LiteLLM proxy 部署的 Agent 技能集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/litellm-skills 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-16"]
     y-axis "stars" 106 --> 116
-    line [107, 108, 109, 110, 111, 113, 114, 115, 115]
+    line [107, 108, 109, 110, 111, 113, 114, 115, 114]
 ```
 
-2026-11-16 107 → 2026-12-15 115（+8）
+2026-11-17 107 → 2026-12-16 114（+7）
 
 
 ---

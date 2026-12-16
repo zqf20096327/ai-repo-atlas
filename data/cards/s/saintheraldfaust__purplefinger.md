@@ -1,6 +1,6 @@
 # saintheraldfaust/purplefinger
 
-⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-07-18 · [GitHub](https://github.com/saintheraldfaust/purplefinger) · 个人维护
+⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-07-18 · [GitHub](https://github.com/saintheraldfaust/purplefinger) · 个人维护
 
 **实时人脸替换流式系统：轻客户端+远程 GPU 推理节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saintheraldfaust/purplefinger 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Quartermaster-Labs/Quartermaster
 
-⭐ 38 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 组织维护
+⭐ 39 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 组织维护
 
 **家庭本地 AI 推理编排平台：按显存自动配参并热切换模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Quartermaster-Labs/Quartermaster 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 32 --> 39
-    line [33, 35, 36, 37, 38, 38]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 32 --> 40
+    line [33, 35, 36, 37, 38, 39]
 ```
 
-2026-11-16 33 → 2026-12-15 38（+5）
+2026-11-17 33 → 2026-12-16 39（+6）
 
 
 ---

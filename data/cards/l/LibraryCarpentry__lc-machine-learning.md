@@ -44,12 +44,12 @@ Library Carpentry 孵化的教学课程，面向美术馆、图书馆、档案�
 ```mermaid
 xychart-beta
     title "LibraryCarpentry/lc-machine-learning 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # buqi-code/buqi-minimax-h3-multigpu
 
-⭐ 41 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/buqi-code/buqi-minimax-h3-multigpu) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/buqi-code/buqi-minimax-h3-multigpu) · 个人维护 · 中文 README
 
 **ComfyUI 节点：MiniMax H3 多卡 Ulysses 序列并行推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buqi-code/buqi-minimax-h3-multigpu 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-16"]
     y-axis "stars" 37 --> 42
-    line [38, 39, 40, 41, 41]
+    line [38, 39, 40, 41, 40]
 ```
 
-2026-11-16 38 → 2026-12-15 41（+3）
+2026-11-17 38 → 2026-12-16 40（+2）
 
 
 ---

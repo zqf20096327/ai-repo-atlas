@@ -1,6 +1,6 @@
 # NeptuneHub/AudioMuse-AI-DCLAP
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-06-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-DCLAP) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-06-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-DCLAP) · 个人维护
 
 **7M 参数蒸馏版 CLAP，轻量快速的文本搜音乐模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeptuneHub/AudioMuse-AI-DCLAP 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    line [11, 12, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 12（+1）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

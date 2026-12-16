@@ -1,6 +1,6 @@
 # luoyi0914/ofm-gateway-android
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/luoyi0914/ofm-gateway-android) · [官网](https://github.com/luoyi0914/ofm-gateway-magisk) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/luoyi0914/ofm-gateway-android) · [官网](https://github.com/luoyi0914/ofm-gateway-magisk) · 个人维护 · 中文 README
 
 **把 OFM 本机 AI 网关打包成免 root 的 Android 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luoyi0914/ofm-gateway-android 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-15"]
-    y-axis "stars" 8 --> 20
-    line [9, 10, 13, 14, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-16"]
+    y-axis "stars" 8 --> 21
+    line [9, 10, 13, 14, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-16 9 → 2026-12-15 19（+10）
+2026-11-17 9 → 2026-12-16 20（+11）
 
 
 ---

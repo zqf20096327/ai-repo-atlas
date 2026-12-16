@@ -1,6 +1,6 @@
 # M1r0er/moshen
 
-⭐ 113 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/M1r0er/moshen) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/M1r0er/moshen) · 个人维护 · 中文 README
 
 **本地优先的个人写作 Agent：整理资料、核对设定、追踪伏笔，不代写正文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "M1r0er/moshen 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 104 --> 114
+    line [112, 113, 105]
 ```
 
-2026-11-16 112 → 2026-12-15 113（+1）
+2026-11-17 112 → 2026-12-16 105（-7）
 
 
 ---

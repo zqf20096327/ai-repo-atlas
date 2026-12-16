@@ -1,6 +1,6 @@
 # polaris-smart/mcd-agent-gourmet
 
-⭐ 147 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/polaris-smart/mcd-agent-gourmet) · [官网](https://polaris-smart.github.io/mcd-agent-gourmet/) · 个人维护 · 中文 README
+⭐ 142 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/polaris-smart/mcd-agent-gourmet) · [官网](https://polaris-smart.github.io/mcd-agent-gourmet/) · 个人维护 · 中文 README
 
 **帮个人用户算清麦当劳点单的 MCP Skill：一句话得核价餐单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "polaris-smart/mcd-agent-gourmet 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 146 --> 149
-    line [148, 147, 147]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 141 --> 149
+    line [148, 147, 142]
 ```
 
-2026-11-16 148 → 2026-12-15 147（-1）
+2026-11-17 148 → 2026-12-16 142（-6）
 
 
 ---

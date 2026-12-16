@@ -1,6 +1,6 @@
 # garyqlin/gbase
 
-⭐ 116 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/garyqlin/gbase) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/garyqlin/gbase) · 个人维护
 
 **递归自我改进 AI agent 框架：记忆、进化、质量门禁**
 
@@ -45,12 +45,12 @@ Python 编写的 AI agent 框架，围绕长期记忆（Mirror Memory）、递�
 ```mermaid
 xychart-beta
     title "garyqlin/gbase 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 116]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 108 --> 117
+    line [115, 116, 109]
 ```
 
-2026-11-16 115 → 2026-12-15 116（+1）
+2026-11-17 115 → 2026-12-16 109（-6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Miyamoto-Renya/LaplacesScissors
 
-⭐ 33 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Miyamoto-Renya/LaplacesScissors) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Miyamoto-Renya/LaplacesScissors) · 个人维护
 
 **开源 LLM 输出矩阵诊断与修正研究工具（Rust+Triton）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Miyamoto-Renya/LaplacesScissors 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-16 32 → 2026-12-15 33（+1）
+2026-11-17 32 → 2026-12-16 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # whz39coding/GithubCollectAgent
 
-⭐ 33 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/whz39coding/GithubCollectAgent) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/whz39coding/GithubCollectAgent) · 个人维护 · 中文 README
 
 **定时抓取 GitHub Trending 并用 LLM 生成分析报告推送到 IM 的自动化 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whz39coding/GithubCollectAgent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 30 --> 34
+    line [33, 31]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 31（-2）
 
 
 ---

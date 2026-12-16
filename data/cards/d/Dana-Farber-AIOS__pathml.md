@@ -1,6 +1,6 @@
 # Dana-Farber-AIOS/pathml
 
-⭐ 469 · Python · GPL-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/Dana-Farber-AIOS/pathml) · [官网](https://pathml.org) · 组织维护
+⭐ 470 · Python · GPL-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/Dana-Farber-AIOS/pathml) · [官网](https://pathml.org) · 组织维护
 
 **面向研究者的计算病理学工具包：全切片图像分析与建模**
 
@@ -46,12 +46,12 @@ Dana-Farber 维护的开源 Python 研究工具包，目标是降低数字病理
 ```mermaid
 xychart-beta
     title "Dana-Farber-AIOS/pathml 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
     y-axis "stars" 468 --> 471
-    line [470, 469, 469]
+    line [470, 469, 470]
 ```
 
-2026-11-16 470 → 2026-12-15 469（-1）
+2026-11-17 470 → 2026-12-16 470（+0）
 
 
 ---

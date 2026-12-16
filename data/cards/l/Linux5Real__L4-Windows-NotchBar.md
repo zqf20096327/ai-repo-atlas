@@ -1,6 +1,6 @@
 # Linux5Real/L4-Windows-NotchBar
 
-⭐ 47 · TypeScript · GPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/Linux5Real/L4-Windows-NotchBar) · 个人维护
+⭐ 48 · TypeScript · GPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/Linux5Real/L4-Windows-NotchBar) · 个人维护
 
 **Windows 的 Dynamic Island 式刘海工具栏，聚合快捷工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Linux5Real/L4-Windows-NotchBar 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 39 --> 48
-    line [40, 42, 43, 44, 45, 46, 47, 47]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 39 --> 49
+    line [40, 42, 43, 44, 45, 46, 47, 48]
 ```
 
-2026-11-16 40 → 2026-12-15 47（+7）
+2026-11-17 40 → 2026-12-16 48（+8）
 
 
 ---

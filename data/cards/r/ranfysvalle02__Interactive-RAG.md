@@ -1,6 +1,6 @@
 # ranfysvalle02/Interactive-RAG
 
-⭐ 43 · JavaScript · Apache-2.0 · 推送 2025-12-19 · [GitHub](https://github.com/ranfysvalle02/Interactive-RAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 MongoDB Atlas 的交互式 RAG agent，可对话式管理知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

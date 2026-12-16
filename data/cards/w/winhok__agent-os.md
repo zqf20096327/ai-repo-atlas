@@ -1,6 +1,6 @@
 # winhok/agent-os
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/winhok/agent-os) · 个人维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/winhok/agent-os) · 个人维护 · 中文 README
 
 **通过飞书编排 Claude Code 与 Codex 多智能体的自托管系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "winhok/agent-os 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-12-12", "2026-12-16"]
+    y-axis "stars" 89 --> 96
+    line [95, 90]
 ```
 
-2026-12-12 95 → 2026-12-15 95（+0）
+2026-12-12 95 → 2026-12-16 90（-5）
 
 
 ---

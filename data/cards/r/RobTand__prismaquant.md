@@ -1,6 +1,6 @@
 # RobTand/prismaquant
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
 **LLM 混合精度量化工具：自动分配 NVFP4/FP8/BF16 精度并在 vLLM 上部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RobTand/prismaquant 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16"]
     y-axis "stars" 104 --> 107
     line [105, 106, 106]
 ```
 
-2026-12-10 105 → 2026-12-15 106（+1）
+2026-12-10 105 → 2026-12-16 106（+1）
 
 
 ---

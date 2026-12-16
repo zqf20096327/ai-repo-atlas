@@ -1,6 +1,6 @@
 # usnistgov/ns3-oran
 
-⭐ 59 · C++ · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/usnistgov/ns3-oran) · 组织维护
+⭐ 59 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/usnistgov/ns3-oran) · 组织维护
 
 **NIST 开发的 ns-3 O-RAN 网络仿真建模模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "usnistgov/ns3-oran 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-16 58 → 2026-12-15 59（+1）
+2026-11-17 58 → 2026-12-16 59（+1）
 
 
 ---

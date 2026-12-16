@@ -1,6 +1,6 @@
 # nik1138/two-brothers-harness
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nik1138/two-brothers-harness) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **双 AI 角色协作的 CLI harness：senior 与 junior 共享上下文做决策**
 
@@ -11,7 +11,7 @@ TypeScript 编写的 CLI harness，编排两个 AI agent 的协作：senior（�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

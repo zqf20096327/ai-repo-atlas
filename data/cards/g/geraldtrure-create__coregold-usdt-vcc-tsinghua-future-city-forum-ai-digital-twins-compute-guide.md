@@ -1,6 +1,6 @@
 # geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide
 
-⭐ 48 · 推送 2026-12-10 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 72 · 推送 2026-12-10 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向科研与设计团队的云 GPU 预算管理指南（CoreGold 虚拟卡）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 13 --> 51
-    line [16, 40, 48, 48]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 11 --> 77
+    line [16, 40, 48, 72]
 ```
 
-2026-12-12 16 → 2026-12-15 48（+32）
+2026-12-12 16 → 2026-12-16 72（+56）
 
 
 ---

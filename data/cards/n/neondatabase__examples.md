@@ -1,6 +1,6 @@
 # neondatabase/examples
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/neondatabase/examples) · [官网](https://fuzzy-semantic-search-nextjs-theta.vercel.app) · 组织维护
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/neondatabase/examples) · [官网](https://fuzzy-semantic-search-nextjs-theta.vercel.app) · 组织维护
 
 **Neon 数据库的集成示例与 starter 项目合集**
 
@@ -46,12 +46,12 @@ Neon 官方示例仓库，每个子目录是自包含项目：克隆后配置 DA
 ```mermaid
 xychart-beta
     title "neondatabase/examples 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-13", "2026-12-16"]
     y-axis "stars" 81 --> 85
     line [82, 83, 84, 84]
 ```
 
-2026-11-16 82 → 2026-12-15 84（+2）
+2026-11-17 82 → 2026-12-16 84（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # begin0808/LiveCaption
 
-⭐ 108 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
+⭐ 110 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
 
 **本机离线的网页影片实时双语字幕系统（Chrome 扩展+Python 后端）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "begin0808/LiveCaption 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 103 --> 109
-    line [104, 105, 106, 107, 108, 108]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 103 --> 111
+    line [104, 105, 106, 107, 108, 110]
 ```
 
-2026-11-16 104 → 2026-12-15 108（+4）
+2026-11-17 104 → 2026-12-16 110（+6）
 
 
 ---

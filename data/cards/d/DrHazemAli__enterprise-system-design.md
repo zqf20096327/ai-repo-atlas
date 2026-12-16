@@ -1,6 +1,6 @@
 # DrHazemAli/enterprise-system-design
 
-⭐ 666 · 推送 2026-11-12 · [GitHub](https://github.com/DrHazemAli/enterprise-system-design) · 个人维护
+⭐ 675 · 推送 2026-11-12 · [GitHub](https://github.com/DrHazemAli/enterprise-system-design) · 个人维护
 
 **面向工程师的企业系统设计课程与架构参考（Azure/AI 工作负载）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DrHazemAli/enterprise-system-design 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 659 --> 667
-    line [660, 662, 663, 664, 665, 666, 665, 666, 665, 666]
+    title "DrHazemAli/enterprise-system-design 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 659 --> 676
+    line [660, 662, 663, 664, 665, 666, 665, 666, 665, 666, 675]
 ```
 
-2026-11-16 660 → 2026-12-15 666（+6）
+2026-11-17 660 → 2026-12-16 675（+15）
 
 
 ---

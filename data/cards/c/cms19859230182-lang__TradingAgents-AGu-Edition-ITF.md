@@ -1,6 +1,6 @@
 # cms19859230182-lang/TradingAgents-AGu-Edition-ITF
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/cms19859230182-lang/TradingAgents-AGu-Edition-ITF) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **A 股投资者：多智能体 LLM 投研分析桌面工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # slavabars/decision-cascade
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护
+⭐ 125 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护
 
 **本地决策引擎：输出类型化、可校准的概率决策而非文本生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slavabars/decision-cascade 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-14", "2026-12-16"]
     y-axis "stars" 14 --> 135
     line [74, 80, 83, 24, 125, 125]
 ```
 
-2026-11-16 74 → 2026-12-15 125（+51）
+2026-11-17 74 → 2026-12-16 125（+51）
 
 
 ---

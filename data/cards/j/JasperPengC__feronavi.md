@@ -1,6 +1,6 @@
 # JasperPengC/feronavi
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JasperPengC/feronavi) · [官网](https://feronavi.com) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JasperPengC/feronavi) · [官网](https://feronavi.com) · 个人维护 · 中文 README
 
 **给团队与 Agent 的自托管项目协作平台，内置 MCP Server 与 RAG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JasperPengC/feronavi 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 19
-    line [4, 5, 16, 18, 18]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 3 --> 20
+    line [4, 5, 16, 18, 19]
 ```
 
-2026-11-20 4 → 2026-12-15 18（+14）
+2026-11-20 4 → 2026-12-16 19（+15）
 
 
 ---

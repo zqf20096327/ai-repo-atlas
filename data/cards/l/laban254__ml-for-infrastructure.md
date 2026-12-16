@@ -1,6 +1,6 @@
 # laban254/ml-for-infrastructure
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/laban254/ml-for-infrastructure) · [官网](https://colab.research.google.com/github/laban254/ml-for-infrastructure/blob/main/05_sre_applications/anomaly_detection/prometheus_anomaly.ipynb) · 个人维护
+⭐ 27 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/laban254/ml-for-infrastructure) · [官网](https://colab.research.google.com/github/laban254/ml-for-infrastructure/blob/main/05_sre_applications/anomaly_detection/prometheus_anomaly.ipynb) · 个人维护
 
 **面向 SRE/DevOps 的机器学习教学 notebook 集（27 本）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "laban254/ml-for-infrastructure 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-16 27 → 2026-12-15 27（+0）
+2026-11-17 27 → 2026-12-16 27（+0）
 
 
 ---

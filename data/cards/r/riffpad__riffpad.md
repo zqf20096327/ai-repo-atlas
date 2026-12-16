@@ -1,6 +1,6 @@
 # riffpad/riffpad
 
-⭐ 113 · Go · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/riffpad/riffpad) · [官网](https://riffpad.ai) · 组织维护 · 中文 README
+⭐ 112 · Go · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/riffpad/riffpad) · [官网](https://riffpad.ai) · 组织维护 · 中文 README
 
 **从手机远程监控与批准 AI 编程 CLI 会话的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "riffpad/riffpad 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 112 --> 118
-    line [117, 113, 113]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 111 --> 118
+    line [117, 113, 112]
 ```
 
-2026-11-16 117 → 2026-12-15 113（-4）
+2026-11-17 117 → 2026-12-16 112（-5）
 
 
 ---

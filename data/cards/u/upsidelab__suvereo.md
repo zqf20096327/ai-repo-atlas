@@ -1,6 +1,6 @@
 # upsidelab/suvereo
 
-⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/upsidelab/suvereo) · [官网](https://upsidelab.io/suvereo) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/upsidelab/suvereo) · [官网](https://upsidelab.io/suvereo) · 组织维护
 
 **在自有基础设施上运行 AI agent 的开源框架**
 
@@ -47,12 +47,12 @@ Suvereo 是一个用于在企业自有系统上运行 AI agent 的框架：通�
 ```mermaid
 xychart-beta
     title "upsidelab/suvereo 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-26 14 → 2026-12-15 15（+1）
+2026-11-26 14 → 2026-12-16 16（+2）
 
 
 ---

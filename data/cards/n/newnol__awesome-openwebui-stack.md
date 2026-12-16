@@ -1,6 +1,6 @@
 # newnol/awesome-openwebui-stack
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/newnol/awesome-openwebui-stack) · [官网](https://newnol.github.io/awesome-openwebui-stack/#/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/newnol/awesome-openwebui-stack) · [官网](https://newnol.github.io/awesome-openwebui-stack/#/) · 个人维护
 
 **Open WebUI 生态工具与集成栈的策展目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "newnol/awesome-openwebui-stack 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-16 17 → 2026-12-15 17（+0）
+2026-11-17 17 → 2026-12-16 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tandemai-inc/rdkit-mcp-server
 
-⭐ 48 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/tandemai-inc/rdkit-mcp-server) · [官网](https://tandemai.com) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/tandemai-inc/rdkit-mcp-server) · [官网](https://tandemai.com) · 组织维护
 
 **让语言模型通过自然语言调用 RDKit 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tandemai-inc/rdkit-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-16 48 → 2026-12-15 48（+0）
+2026-11-17 48 → 2026-12-16 49（+1）
 
 
 ---

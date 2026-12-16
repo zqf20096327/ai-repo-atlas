@@ -1,6 +1,6 @@
 # Shashwat-19/build-your-own-ai
 
-⭐ 6 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shashwat-19/build-your-own-ai) · 个人维护
+⭐ 7 · Python · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/Shashwat-19/build-your-own-ai) · 个人维护
 
 **AI/LLM/Agent 学习者的从零构建指南策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shashwat-19/build-your-own-ai 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "Shashwat-19/build-your-own-ai 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-10 4 → 2026-12-15 6（+2）
+2026-12-10 4 → 2026-12-16 7（+3）
 
 
 ---

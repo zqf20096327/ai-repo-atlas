@@ -1,6 +1,6 @@
 # Erehr/ComfyUI-EreNodes
 
-⭐ 91 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Erehr/ComfyUI-EreNodes) · 个人维护
+⭐ 92 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Erehr/ComfyUI-EreNodes) · 个人维护
 
 **ComfyUI 提示词管理节点集：可切换标签、标签库与 booru 浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Erehr/ComfyUI-EreNodes 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 85 --> 92
-    line [86, 88, 89, 90, 91, 91]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 85 --> 93
+    line [86, 88, 89, 90, 91, 92]
 ```
 
-2026-11-16 86 → 2026-12-15 91（+5）
+2026-11-17 86 → 2026-12-16 92（+6）
 
 
 ---

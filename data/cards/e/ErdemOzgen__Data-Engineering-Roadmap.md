@@ -1,6 +1,6 @@
 # ErdemOzgen/Data-Engineering-Roadmap
 
-⭐ 271 · Java · 推送 2026-07-01 · [GitHub](https://github.com/ErdemOzgen/Data-Engineering-Roadmap) · 个人维护
+⭐ 272 · Java · 推送 2026-07-01 · [GitHub](https://github.com/ErdemOzgen/Data-Engineering-Roadmap) · 个人维护
 
 **数据工程学习路线图与资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ErdemOzgen/Data-Engineering-Roadmap 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 264 --> 272
-    line [265, 267, 268, 269, 270, 271, 271]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 264 --> 273
+    line [265, 267, 268, 269, 270, 271, 272]
 ```
 
-2026-11-16 265 → 2026-12-15 271（+6）
+2026-11-17 265 → 2026-12-16 272（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # BigFatFish4Wm/PwA
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/BigFatFish4Wm/PwA) · [官网](https://github.com/BigFatFish4Wm/PwA) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI 助手陪玩杀戮尖塔 2 的桥接 Mod 与工具世界**
 
@@ -11,7 +11,7 @@ PwA 由两部分组成：PwABridge Mod 把《杀戮尖塔 2》游戏窗口的状
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

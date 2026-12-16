@@ -44,13 +44,13 @@ AI Singapore 维护的东南亚语言大模型评测套件 SEA-HELM，覆盖 NLP
 
 ```mermaid
 xychart-beta
-    title "aisingapore/SEA-HELM 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    title "aisingapore/SEA-HELM 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-15", "2026-12-16"]
     y-axis "stars" 41 --> 45
-    line [42, 43, 44]
+    line [42, 43, 44, 44]
 ```
 
-2026-11-16 42 → 2026-12-15 44（+2）
+2026-11-17 42 → 2026-12-16 44（+2）
 
 
 ---

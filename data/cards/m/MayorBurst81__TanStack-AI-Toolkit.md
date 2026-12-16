@@ -1,6 +1,6 @@
 # MayorBurst81/TanStack-AI-Toolkit
 
-⭐ 116 · 推送 2026-12-09 · [GitHub](https://github.com/MayorBurst81/TanStack-AI-Toolkit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 TypeScript 开发者的类型安全流式聊天与工具调用 SDK**
 

@@ -1,6 +1,6 @@
 # liangtongt/RH_Helper
 
-⭐ 106 · 推送 2026-12-13 · [GitHub](https://github.com/liangtongt/RH_Helper) · 个人维护 · 中文 README
+⭐ 106 · 推送 2026-12-14 · [GitHub](https://github.com/liangtongt/RH_Helper) · 个人维护 · 中文 README
 
 **给 RunningHub 用户的 latent 解码与去水印辅助工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liangtongt/RH_Helper 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-07", "2026-12-16"]
     y-axis "stars" 102 --> 107
     line [103, 104, 105, 106, 106]
 ```
 
-2026-11-16 103 → 2026-12-15 106（+3）
+2026-11-17 103 → 2026-12-16 106（+3）
 
 
 ---

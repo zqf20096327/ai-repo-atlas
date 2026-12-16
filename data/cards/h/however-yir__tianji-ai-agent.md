@@ -1,6 +1,6 @@
 # however-yir/tianji-ai-agent
 
-⭐ 47 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/however-yir/tianji-ai-agent) · [官网](https://github.com/however-yir/tianji-ai-agent/tree/main/docs) · 个人维护 · 中文 README
+⭐ 45 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/however-yir/tianji-ai-agent) · [官网](https://github.com/however-yir/tianji-ai-agent/tree/main/docs) · 个人维护 · 中文 README
 
 **面向生产的多 Agent 课程顾问应用：治理、评测与 SSE 全链路**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "however-yir/tianji-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 44 --> 48
+    line [47, 45]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 45（-2）
 
 
 ---

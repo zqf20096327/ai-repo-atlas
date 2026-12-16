@@ -1,6 +1,6 @@
 # lab-cosmo/flashmd
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lab-cosmo/flashmd) · [官网](https://papers.nips.cc/paper_files/paper/2025/file/7ffade093764c9a59a777c3cbe346b97-Paper-Conference.pdf) · 组织维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lab-cosmo/flashmd) · [官网](https://papers.nips.cc/paper_files/paper/2025/file/7ffade093764c9a59a777c3cbe346b97-Paper-Conference.pdf) · 组织维护
 
 **用长步长机器学习模型预测分子动力学轨迹的工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lab-cosmo/flashmd 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-16 61 → 2026-12-15 61（+0）
+2026-11-17 61 → 2026-12-16 61（+0）
 
 
 ---

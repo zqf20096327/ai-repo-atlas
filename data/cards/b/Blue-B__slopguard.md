@@ -1,6 +1,6 @@
 # Blue-B/slopguard
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Blue-B/slopguard) · 个人维护
+⭐ 66 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Blue-B/slopguard) · 个人维护
 
 **GitHub App：给 AI 生成的低质量 PR/issue 评分、溯源并隔离**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Blue-B/slopguard 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-16 64 → 2026-12-15 65（+1）
+2026-11-17 64 → 2026-12-16 66（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rap3/NuclearOption-PlayableVehicles 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "Rap3/NuclearOption-PlayableVehicles 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-15 8 → 2026-12-15 10（+2）
+2026-11-16 9 → 2026-12-16 10（+1）
 
 
 ---

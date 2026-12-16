@@ -1,6 +1,6 @@
 # 24kchengYe/MemoMind
 
-⭐ 606 · Python · 推送 2026-08-07 · [GitHub](https://github.com/24kchengYe/MemoMind) · 个人维护 · 中文 README
+⭐ 593 · Python · 推送 2026-08-07 · [GitHub](https://github.com/24kchengYe/MemoMind) · 个人维护 · 中文 README
 
 **给 AI 编码代理提供持久记忆的本地记忆系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "24kchengYe/MemoMind 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 602 --> 607
-    line [603, 604, 605, 606, 606]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 592 --> 607
+    line [603, 604, 605, 606, 593]
 ```
 
-2026-11-16 603 → 2026-12-15 606（+3）
+2026-11-17 603 → 2026-12-16 593（-10）
 
 
 ---

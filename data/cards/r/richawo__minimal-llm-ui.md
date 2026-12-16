@@ -1,6 +1,6 @@
 # richawo/minimal-llm-ui
 
-⭐ 360 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/richawo/minimal-llm-ui) · 个人维护
+⭐ 361 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/richawo/minimal-llm-ui) · 个人维护
 
 **本地 LLM 聊天界面：通过网页 UI 使用 Ollama 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "richawo/minimal-llm-ui 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 358 --> 361
-    line [359, 360, 360]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 358 --> 362
+    line [359, 360, 361]
 ```
 
-2026-11-16 359 → 2026-12-15 360（+1）
+2026-11-17 359 → 2026-12-16 361（+2）
 
 
 ---

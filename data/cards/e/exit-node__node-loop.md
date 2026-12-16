@@ -1,6 +1,6 @@
 # exit-node/node-loop
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/exit-node/node-loop) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/exit-node/node-loop) · 组织维护
 
 **omp 终端编码代理的多智能体编码循环插件**
 
@@ -46,12 +46,12 @@ omp（终端编码代理）的插件：给定目标后运行多智能体循环�
 ```mermaid
 xychart-beta
     title "exit-node/node-loop 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-16 16 → 2026-12-15 18（+2）
+2026-11-17 16 → 2026-12-16 19（+3）
 
 
 ---

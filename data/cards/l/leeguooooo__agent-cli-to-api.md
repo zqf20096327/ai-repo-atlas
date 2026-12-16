@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leeguooooo/agent-cli-to-api 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "leeguooooo/agent-cli-to-api 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 84 --> 87
-    line [85, 86]
+    line [85, 86, 86]
 ```
 
-2026-11-16 85 → 2026-12-15 86（+1）
+2026-11-17 85 → 2026-12-16 86（+1）
 
 
 ---

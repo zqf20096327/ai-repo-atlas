@@ -1,6 +1,6 @@
 # tmlr-group/AlphaCore
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tmlr-group/AlphaCore) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tmlr-group/AlphaCore) · [官网](https://alphaapollo.org/) · 组织维护 · 中文 README
 
 **给 Alpha 系 agent 应用提供共享执行运行时与工具沙箱**
 
@@ -46,12 +46,12 @@ AlphaCore 是 Alpha 生态四个 Python 包中的基础层，为 AlphaApollo、A
 ```mermaid
 xychart-beta
     title "tmlr-group/AlphaCore 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 3 --> 29
-    line [5, 24, 27, 27]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 3 --> 31
+    line [5, 24, 27, 29]
 ```
 
-2026-12-07 5 → 2026-12-15 27（+22）
+2026-12-07 5 → 2026-12-16 29（+24）
 
 
 ---

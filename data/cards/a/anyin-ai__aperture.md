@@ -1,6 +1,6 @@
 # anyin-ai/aperture
 
-⭐ 32 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
 
 **品牌 AI 可见性监控与分析的自托管平台（尚无代码）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anyin-ai/aperture 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-16 31 → 2026-12-15 32（+1）
+2026-11-17 31 → 2026-12-16 32（+1）
 
 
 ---

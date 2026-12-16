@@ -1,6 +1,6 @@
 # artificemachine/superharness
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/artificemachine/superharness) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/artificemachine/superharness) · 个人维护
 
 **协调多个 AI 编码 agent 的任务编排工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "artificemachine/superharness 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 9 --> 13
+    line [11, 10, 11, 12]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 12（+1）
 
 
 ---

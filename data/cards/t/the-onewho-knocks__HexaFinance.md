@@ -1,6 +1,6 @@
 # the-onewho-knocks/HexaFinance
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/the-onewho-knocks/HexaFinance) · 个人维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/the-onewho-knocks/HexaFinance) · 个人维护
 
 **Go 金融模拟平台，附 LangGraph 多代理股票研究服务**
 
@@ -46,12 +46,12 @@ Clean/六边形架构的 Go 后端，模拟投资组合管理、买卖交易、�
 ```mermaid
 xychart-beta
     title "the-onewho-knocks/HexaFinance 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 18（+0）
 
 
 ---

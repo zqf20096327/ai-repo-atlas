@@ -1,6 +1,6 @@
 # Lomnus-ai/TokenBurner
 
-⭐ 176 · MIT · 推送 2026-05-03 · [GitHub](https://github.com/Lomnus-ai/TokenBurner) · 组织维护
+⭐ 164 · MIT · 推送 2026-05-03 · [GitHub](https://github.com/Lomnus-ai/TokenBurner) · 组织维护
 
 **Claude Code 技能：按需在扩展思考中消耗 token 的负载工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Lomnus-ai/TokenBurner 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 173 --> 177
-    line [174, 175, 176, 176]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 163 --> 177
+    line [174, 175, 176, 164]
 ```
 
-2026-11-16 174 → 2026-12-15 176（+2）
+2026-11-17 174 → 2026-12-16 164（-10）
 
 
 ---

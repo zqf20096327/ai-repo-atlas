@@ -1,6 +1,6 @@
 # monkey-sking/ai-memory-hub
 
-⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/monkey-sking/ai-memory-hub) · [官网](https://amh-hub.app.workbuddy.host/) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/monkey-sking/ai-memory-hub) · [官网](https://amh-hub.app.workbuddy.host/) · 个人维护 · 中文 README
 
 **多 AI 编码工具共享的本地记忆与协调层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "monkey-sking/ai-memory-hub 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-16 22 → 2026-12-15 23（+1）
+2026-11-17 22 → 2026-12-16 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # matrixorigin/memoria
 
-⭐ 632 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/matrixorigin/memoria) · [官网](https://thememoria.ai/) · 组织维护
+⭐ 631 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/matrixorigin/memoria) · [官网](https://thememoria.ai/) · 组织维护
 
 **AI Agent 记忆的持久化版本管理层：快照/分支/回滚**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matrixorigin/memoria 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-12-10", "2026-12-16"]
     y-axis "stars" 628 --> 633
-    line [629, 630, 631, 632, 632]
+    line [629, 630, 631, 632, 631]
 ```
 
-2026-11-16 629 → 2026-12-15 632（+3）
+2026-11-17 629 → 2026-12-16 631（+2）
 
 
 ---

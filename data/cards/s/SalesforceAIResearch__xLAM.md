@@ -1,6 +1,6 @@
 # SalesforceAIResearch/xLAM
 
-⭐ 643 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/SalesforceAIResearch/xLAM) · 组织维护
+⭐ 642 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/SalesforceAIResearch/xLAM) · 组织维护
 
 **Salesforce 的大动作模型系列：面向 Agent 的函数调用与多轮对话模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SalesforceAIResearch/xLAM 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-16"]
     y-axis "stars" 640 --> 644
-    line [642, 643, 642, 641, 643, 643]
+    line [642, 643, 642, 641, 643, 642]
 ```
 
-2026-11-16 642 → 2026-12-15 643（+1）
+2026-11-17 642 → 2026-12-16 642（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # leemysw/feishu-docx
 
-⭐ 279 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/leemysw/feishu-docx) · 个人维护 · 中文 README
+⭐ 280 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/leemysw/feishu-docx) · 个人维护 · 中文 README
 
 **飞书文档读写与云空间管理 CLI/TUI，供 AI Agent 接入知识库**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "leemysw/feishu-docx 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 276 --> 280
-    line [277, 278, 279, 279]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 276 --> 281
+    line [277, 278, 279, 280]
 ```
 
-2026-11-16 277 → 2026-12-15 279（+2）
+2026-11-17 277 → 2026-12-16 280（+3）
 
 
 ---

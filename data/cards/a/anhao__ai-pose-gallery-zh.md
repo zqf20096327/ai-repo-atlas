@@ -1,6 +1,6 @@
 # anhao/ai-pose-gallery-zh
 
-⭐ 10,537 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
+⭐ 10,588 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
 
 **AI 绘画创作者的中文角色参考图库与三合一生图合成工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anhao/ai-pose-gallery-zh 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 10536 --> 10538
-    line [10537, 10537]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 10532 --> 10593
+    line [10537, 10588]
 ```
 
-2026-12-14 10,537 → 2026-12-15 10,537（+0）
+2026-12-14 10,537 → 2026-12-16 10,588（+51）
 
 
 ---

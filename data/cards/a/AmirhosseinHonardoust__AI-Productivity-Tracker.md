@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/AI-Productivity-Tracker 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-16 35 → 2026-12-15 34（-1）
+2026-11-17 35 → 2026-12-16 34（-1）
 
 
 ---

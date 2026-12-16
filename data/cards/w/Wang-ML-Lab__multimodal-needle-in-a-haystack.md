@@ -45,12 +45,12 @@ NAACL 2025 Oral 论文的代码与数据仓库：在由多张拼接子图组成�
 ```mermaid
 xychart-beta
     title "Wang-ML-Lab/multimodal-needle-in-a-haystack 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-16 57 → 2026-12-15 57（+0）
+2026-11-17 57 → 2026-12-16 57（+0）
 
 
 ---

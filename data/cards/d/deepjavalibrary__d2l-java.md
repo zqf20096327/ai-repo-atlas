@@ -1,6 +1,6 @@
 # deepjavalibrary/d2l-java
 
-⭐ 193 · Jupyter Notebook · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/deepjavalibrary/d2l-java) · [官网](https://d2l.djl.ai) · 组织维护
+⭐ 193 · Jupyter Notebook · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/deepjavalibrary/d2l-java) · [官网](https://d2l.djl.ai) · 组织维护
 
 **《动手学深度学习》Java 版教材：基于 DJL 的可运行 Jupyter 笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deepjavalibrary/d2l-java 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 192 --> 194
     line [193, 193]
 ```
 
-2026-11-16 193 → 2026-12-15 193（+0）
+2026-11-17 193 → 2026-12-16 193（+0）
 
 
 ---

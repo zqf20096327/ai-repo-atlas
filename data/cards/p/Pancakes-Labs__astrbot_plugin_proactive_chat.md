@@ -1,6 +1,6 @@
 # Pancakes-Labs/astrbot_plugin_proactive_chat
 
-⭐ 549 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Pancakes-Labs/astrbot_plugin_proactive_chat) · 个人维护 · 中文 README
+⭐ 549 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Pancakes-Labs/astrbot_plugin_proactive_chat) · 个人维护 · 中文 README
 
 **AstrBot 主动消息插件：让 Bot 按沉默计时主动发起拟人对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pancakes-Labs/astrbot_plugin_proactive_chat 星数(近 12 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16"]
     y-axis "stars" 536 --> 550
     line [537, 538, 540, 539, 540, 542, 543, 545, 546, 548, 549, 549]
 ```
 
-2026-11-16 537 → 2026-12-15 549（+12）
+2026-11-17 537 → 2026-12-16 549（+12）
 
 
 ---

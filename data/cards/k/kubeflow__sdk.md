@@ -1,6 +1,6 @@
 # kubeflow/sdk
 
-⭐ 168 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kubeflow/sdk) · [官网](https://sdk.kubeflow.org/en/latest/) · 组织维护
+⭐ 170 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kubeflow/sdk) · [官网](https://sdk.kubeflow.org/en/latest/) · 组织维护
 
 **在 Kubernetes 上运行 AI 工作负载的统一 Python SDK**
 
@@ -46,12 +46,12 @@ Kubeflow 生态的统一 Python API 集合，用一致的 Pythonic 接口覆盖�
 ```mermaid
 xychart-beta
     title "kubeflow/sdk 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 161 --> 169
-    line [162, 163, 164, 163, 164, 165, 167, 168, 168]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 161 --> 171
+    line [162, 163, 164, 163, 164, 165, 167, 168, 170]
 ```
 
-2026-11-16 162 → 2026-12-15 168（+6）
+2026-11-17 162 → 2026-12-16 170（+8）
 
 
 ---

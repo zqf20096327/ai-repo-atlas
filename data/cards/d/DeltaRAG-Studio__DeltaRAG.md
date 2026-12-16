@@ -1,6 +1,6 @@
 # DeltaRAG-Studio/DeltaRAG
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DeltaRAG-Studio/DeltaRAG) · [官网](https://app.deltarag.org) · 组织维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DeltaRAG-Studio/DeltaRAG) · [官网](https://app.deltarag.org) · 组织维护 · 中文 README
 
 **面向频繁修订文档的确定性增量检索知识引擎**
 
@@ -47,12 +47,12 @@ DeltaRAG 是面向持续修订语料的知识引擎与研究平台：摄取阶�
 ```mermaid
 xychart-beta
     title "DeltaRAG-Studio/DeltaRAG 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-15 4（+0）
+2026-12-14 4 → 2026-12-16 4（+0）
 
 
 ---

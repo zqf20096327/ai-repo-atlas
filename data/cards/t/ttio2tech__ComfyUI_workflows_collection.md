@@ -1,6 +1,6 @@
 # ttio2tech/ComfyUI_workflows_collection
 
-⭐ 178 · 推送 2026-09-23 · [GitHub](https://github.com/ttio2tech/ComfyUI_workflows_collection) · [官网](https://agireact.com/workflow-download) · 个人维护
+⭐ 179 · 推送 2026-09-23 · [GitHub](https://github.com/ttio2tech/ComfyUI_workflows_collection) · [官网](https://agireact.com/workflow-download) · 个人维护
 
 **ComfyUI 工作流合集：文生图/图生图/文生视频的可用 workflow 文件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ttio2tech/ComfyUI_workflows_collection 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 175 --> 179
-    line [176, 177, 178]
+    title "ttio2tech/ComfyUI_workflows_collection 星数(近 4 点)"
+    x-axis ["2026-11-17", "2026-12-04", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 175 --> 180
+    line [176, 177, 178, 179]
 ```
 
-2026-11-16 176 → 2026-12-15 178（+2）
+2026-11-17 176 → 2026-12-16 179（+3）
 
 
 ---

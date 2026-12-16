@@ -1,6 +1,6 @@
 # johnkerl/miller
 
-⭐ 10,076 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
+⭐ 10,074 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
 
 **面向 CSV/TSV/JSON 等表格数据的命令行处理工具**
 
@@ -46,13 +46,13 @@ Miller 以类 Unix 工具（awk/sed/cut/join/sort）的方式处理按名称索�
 
 ```mermaid
 xychart-beta
-    title "johnkerl/miller 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15"]
+    title "johnkerl/miller 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 10072 --> 10077
-    line [10073, 10074, 10075, 10076]
+    line [10073, 10074, 10075, 10076, 10074]
 ```
 
-2026-12-06 10,073 → 2026-12-15 10,076（+3）
+2026-12-06 10,073 → 2026-12-16 10,074（+1）
 
 
 ---

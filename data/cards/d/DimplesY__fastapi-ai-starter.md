@@ -1,6 +1,6 @@
 # DimplesY/fastapi-ai-starter
 
-⭐ 34 · Python · 推送 2026-07-31 · [GitHub](https://github.com/DimplesY/fastapi-ai-starter) · 个人维护 · 中文 README
+⭐ 34 · Python · 推送 2026-12-14 · [GitHub](https://github.com/DimplesY/fastapi-ai-starter) · 个人维护 · 中文 README
 
 **构建 AI 应用的 FastAPI 后端项目模板（Celery+pgvector+Redis）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DimplesY/fastapi-ai-starter 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-16 34 → 2026-12-15 34（+0）
+2026-11-17 34 → 2026-12-16 34（+0）
 
 
 ---

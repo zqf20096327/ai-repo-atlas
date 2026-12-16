@@ -1,6 +1,6 @@
 # landpai/cwick
 
-⭐ 261 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护
+⭐ 267 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护
 
 **单台 Apple Silicon Mac 上完整运行 12 个原版大模型检查点的纯 C 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "landpai/cwick 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 260 --> 262
-    line [261, 261]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 260 --> 268
+    line [261, 267]
 ```
 
-2026-12-14 261 → 2026-12-15 261（+0）
+2026-12-14 261 → 2026-12-16 267（+6）
 
 
 ---

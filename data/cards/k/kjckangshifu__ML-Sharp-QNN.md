@@ -1,6 +1,6 @@
 # kjckangshifu/ML-Sharp-QNN
 
-⭐ 39 · C++ · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/kjckangshifu/ML-Sharp-QNN) · [官网](https://github.com/kjckangshifu/ML-Sharp-QNN) · 个人维护 · 中文 README
+⭐ 40 · C++ · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/kjckangshifu/ML-Sharp-QNN) · [官网](https://github.com/kjckangshifu/ML-Sharp-QNN) · 个人维护 · 中文 README
 
 **将苹果 SHARP 单图 3D 高斯泼溅移植到骁龙手机离线运行的安卓应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kjckangshifu/ML-Sharp-QNN 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-16 38 → 2026-12-15 39（+1）
+2026-11-17 38 → 2026-12-16 40（+2）
 
 
 ---

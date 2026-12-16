@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "T-Onix/opencode-provider-manager 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    title "T-Onix/opencode-provider-manager 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-10 4 → 2026-12-15 5（+1）
+2026-12-10 4 → 2026-12-16 5（+1）
 
 
 ---

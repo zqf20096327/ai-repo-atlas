@@ -1,6 +1,6 @@
 # manti-by/demetra
 
-⭐ 28 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/manti-by/demetra) · 个人维护
+⭐ 28 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/manti-by/demetra) · 个人维护
 
 **面向开发者的多 AI agent 协同自动化开发平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manti-by/demetra 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

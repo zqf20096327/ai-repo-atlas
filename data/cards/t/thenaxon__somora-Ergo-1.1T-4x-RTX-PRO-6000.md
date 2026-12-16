@@ -1,6 +1,6 @@
 # thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000) · [官网](https://somora.ai) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000) · [官网](https://somora.ai) · 个人维护
 
 **在单机4×RTX PRO 6000上以vLLM部署Amazon Ergo 1.1T的部署配方**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 4（+1）
 
 
 ---

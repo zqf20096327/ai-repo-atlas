@@ -1,6 +1,6 @@
 # dialog-tools/reddit-research-mcp
 
-⭐ 286 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/dialog-tools/reddit-research-mcp) · [官网](https://dialog.tools/) · 组织维护
+⭐ 287 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/dialog-tools/reddit-research-mcp) · [官网](https://dialog.tools/) · 组织维护
 
 **面向 AI 助手的 Reddit 研究数据接入 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dialog-tools/reddit-research-mcp 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 264 --> 288
-    line [266, 268, 270, 273, 279, 281, 282, 285, 286]
+    title "dialog-tools/reddit-research-mcp 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 264 --> 289
+    line [266, 268, 270, 273, 279, 281, 282, 285, 286, 287]
 ```
 
-2026-11-16 266 → 2026-12-15 286（+20）
+2026-11-17 266 → 2026-12-16 287（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # happy-momo/neo4j-kg-mcp
 
-⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/happy-momo/neo4j-kg-mcp) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/happy-momo/neo4j-kg-mcp) · 个人维护 · 中文 README
 
 **面向 AI agent 的 Neo4j 知识图谱抽取 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "happy-momo/neo4j-kg-mcp 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    title "happy-momo/neo4j-kg-mcp 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 4（+1）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

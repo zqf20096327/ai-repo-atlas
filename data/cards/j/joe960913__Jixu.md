@@ -1,6 +1,6 @@
 # joe960913/Jixu
 
-⭐ 95 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/joe960913/Jixu) · [官网](https://jixu.dev) · 个人维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/joe960913/Jixu) · [官网](https://jixu.dev) · 个人维护 · 中文 README
 
 **TypeScript 单 Agent 可恢复运行框架：持久化 Thread 与原生 TUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joe960913/Jixu 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 89 --> 96
+    line [94, 95, 90]
 ```
 
-2026-11-16 94 → 2026-12-15 95（+1）
+2026-11-17 94 → 2026-12-16 90（-4）
 
 
 ---

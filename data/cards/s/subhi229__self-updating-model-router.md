@@ -1,6 +1,6 @@
 # subhi229/self-updating-model-router
 
-⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/subhi229/self-updating-model-router) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/subhi229/self-updating-model-router) · 个人维护
 
 **为 AI 编码 Agent 按实时榜单自动选模型与订阅配额的路由技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "subhi229/self-updating-model-router 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-15 4（+0）
+2026-12-10 4 → 2026-12-16 4（+0）
 
 
 ---

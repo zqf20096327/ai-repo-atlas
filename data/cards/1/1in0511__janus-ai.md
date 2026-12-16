@@ -1,6 +1,6 @@
 # 1in0511/janus-ai
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/1in0511/janus-ai) · 个人维护 · 中文 README
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/1in0511/janus-ai) · 个人维护 · 中文 README
 
 **基于重建帧上下文架构的桌面 AI agent 应用**
 
@@ -45,12 +45,12 @@ Rust 编写的跨平台桌面 agent 应用（egui/eframe GUI），围绕 rebuilt
 ```mermaid
 xychart-beta
     title "1in0511/janus-ai 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-15"]
+    x-axis ["2026-12-03", "2026-12-16"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-03 6 → 2026-12-15 6（+0）
+2026-12-03 6 → 2026-12-16 6（+0）
 
 
 ---

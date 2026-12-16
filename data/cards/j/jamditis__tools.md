@@ -1,6 +1,6 @@
 # jamditis/tools
 
-⭐ 15 · HTML · 推送 2026-11-12 · [GitHub](https://github.com/jamditis/tools) · [官网](http://tools.amditis.tech/) · 个人维护
+⭐ 16 · HTML · 推送 2026-11-12 · [GitHub](https://github.com/jamditis/tools) · [官网](http://tools.amditis.tech/) · 个人维护
 
 **面向记者与开发者的 AI 工具、模板与指南资源合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jamditis/tools 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

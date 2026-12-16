@@ -1,6 +1,6 @@
 # ilang-ai/Mem-Forever
 
-⭐ 37 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护 · 中文 README
 
 **给 AI agent 的 Git 原生持久记忆引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ilang-ai/Mem-Forever 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 27 --> 38
-    line [28, 34, 36, 37, 37]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 27 --> 39
+    line [28, 34, 36, 37, 38]
 ```
 
-2026-11-16 28 → 2026-12-15 37（+9）
+2026-11-17 28 → 2026-12-16 38（+10）
 
 
 ---

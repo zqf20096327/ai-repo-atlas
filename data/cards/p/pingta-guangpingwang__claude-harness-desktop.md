@@ -1,6 +1,6 @@
 # pingta-guangpingwang/claude-harness-desktop
 
-⭐ 29 · TypeScript · 推送 2026-05-31 · [GitHub](https://github.com/pingta-guangpingwang/claude-harness-desktop) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · 推送 2026-05-31 · [GitHub](https://github.com/pingta-guangpingwang/claude-harness-desktop) · 个人维护 · 中文 README
 
 **指挥多个 Claude Code 实例协同的 Electron 桌面驾驶舱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pingta-guangpingwang/claude-harness-desktop 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 26 --> 30
+    line [29, 27]
 ```
 
-2026-11-16 29 → 2026-12-15 29（+0）
+2026-11-17 29 → 2026-12-16 27（-2）
 
 
 ---

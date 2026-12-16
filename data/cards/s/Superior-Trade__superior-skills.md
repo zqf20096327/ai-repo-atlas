@@ -1,6 +1,6 @@
 # Superior-Trade/superior-skills
 
-⭐ 235 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Superior-Trade/superior-skills) · 组织维护
+⭐ 231 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Superior-Trade/superior-skills) · 组织维护
 
 **面向交易 agent 的技能与工具模式包：Hyperliquid 回测部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Superior-Trade/superior-skills 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 232 --> 237
-    line [233, 234, 235, 236, 235, 235]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 230 --> 237
+    line [233, 234, 235, 236, 235, 231]
 ```
 
-2026-11-16 233 → 2026-12-15 235（+2）
+2026-11-17 233 → 2026-12-16 231（-2）
 
 
 ---

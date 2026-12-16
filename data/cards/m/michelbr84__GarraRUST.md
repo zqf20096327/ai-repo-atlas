@@ -1,6 +1,6 @@
 # michelbr84/GarraRUST
 
-⭐ 19 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/michelbr84/GarraRUST) · [官网](https://garraia.org) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/michelbr84/GarraRUST) · [官网](https://garraia.org) · 个人维护
 
 **运行在本机的个人 AI 助手，单二进制接入多个聊天平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "michelbr84/GarraRUST 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-16 19 → 2026-12-15 19（+0）
+2026-11-17 19 → 2026-12-16 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # promptise-com/Foundry
 
-⭐ 900 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/promptise-com/Foundry) · [官网](https://www.promptise.com/) · 组织维护
+⭐ 901 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/promptise-com/Foundry) · [官网](https://www.promptise.com/) · 组织维护
 
 **构建与运行 AI agent 的 Python 框架，含运行时与治理**
 
@@ -47,12 +47,12 @@ Promptise 是一个用于构建 agentic 系统的 Python 框架，分为三层�
 ```mermaid
 xychart-beta
     title "promptise-com/Foundry 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 895 --> 901
-    line [897, 896, 897, 898, 899, 900, 900]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 895 --> 902
+    line [897, 896, 897, 898, 899, 900, 901]
 ```
 
-2026-11-16 897 → 2026-12-15 900（+3）
+2026-11-17 897 → 2026-12-16 901（+4）
 
 
 ---

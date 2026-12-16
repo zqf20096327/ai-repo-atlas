@@ -1,6 +1,6 @@
 # UoA-CARES/cares_reinforcement_learning
 
-⭐ 43 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/UoA-CARES/cares_reinforcement_learning) · 组织维护
+⭐ 43 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/UoA-CARES/cares_reinforcement_learning) · 组织维护
 
 **面向机器人研究的模块化强化学习训练与评估框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UoA-CARES/cares_reinforcement_learning 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-16 43 → 2026-12-15 43（+0）
+2026-11-17 43 → 2026-12-16 43（+0）
 
 
 ---

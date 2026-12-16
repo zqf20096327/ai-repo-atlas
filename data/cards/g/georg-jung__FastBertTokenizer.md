@@ -1,6 +1,6 @@
 # georg-jung/FastBertTokenizer
 
-⭐ 55 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/georg-jung/FastBertTokenizer) · [官网](https://fastberttokenizer.gjung.com/) · 个人维护
+⭐ 55 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/georg-jung/FastBertTokenizer) · [官网](https://fastberttokenizer.gjung.com/) · 个人维护
 
 **.NET 平台的 BERT WordPiece 分词库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georg-jung/FastBertTokenizer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-16 55 → 2026-12-15 55（+0）
+2026-11-17 55 → 2026-12-16 55（+0）
 
 
 ---

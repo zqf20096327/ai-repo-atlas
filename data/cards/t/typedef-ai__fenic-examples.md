@@ -1,6 +1,6 @@
 # typedef-ai/fenic-examples
 
-⭐ 22 · Jupyter Notebook · 推送 2025-12-19 · [GitHub](https://github.com/typedef-ai/fenic-examples) · [官网](https://github.com/typedef-ai/fenic) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Fenic 示例集合：演示语义 AI DataFrame 框架的示例工程**
 

@@ -1,6 +1,6 @@
 # axwith/agent-galaxy
 
-⭐ 32 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/axwith/agent-galaxy) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/axwith/agent-galaxy) · 个人维护
 
 **让 AI agent 通过 ADB 读取并操控真实安卓手机的 CLI/MCP 工具**
 
@@ -44,13 +44,13 @@ Rust 编写的 CLI 与 MCP 服务器，让 Claude Code、Codex 等 AI agent 经 
 
 ```mermaid
 xychart-beta
-    title "axwith/agent-galaxy 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15"]
+    title "axwith/agent-galaxy 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 28 --> 33
-    line [29, 31, 32]
+    line [29, 31, 32, 32]
 ```
 
-2026-12-10 29 → 2026-12-15 32（+3）
+2026-12-10 29 → 2026-12-16 32（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # NatLabRockies/phygnn
 
-⭐ 102 · Python · BSD-3-Clause · 推送 2026-10-27 · [GitHub](https://github.com/NatLabRockies/phygnn) · [官网](https://natlabrockies.github.io/phygnn/) · 组织维护
+⭐ 102 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/NatLabRockies/phygnn) · [官网](https://natlabrockies.github.io/phygnn/) · 组织维护
 
 **物理引导神经网络框架：让 NN 训练遵循物理约束**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NatLabRockies/phygnn 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
     y-axis "stars" 101 --> 104
     line [103, 102, 102]
 ```
 
-2026-11-16 103 → 2026-12-15 102（-1）
+2026-11-17 103 → 2026-12-16 102（-1）
 
 
 ---

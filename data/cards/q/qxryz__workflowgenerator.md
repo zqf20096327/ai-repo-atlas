@@ -1,6 +1,6 @@
 # qxryz/workflowgenerator
 
-⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/qxryz/workflowgenerator) · [官网](https://workflow.zhouzhou.dev) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/qxryz/workflowgenerator) · [官网](https://workflow.zhouzhou.dev) · 个人维护 · 中文 README
 
 **给创作者的无限画布 Agent 工作台：生成图片视频短剧**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qxryz/workflowgenerator 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 44 --> 48
+    line [47, 45]
 ```
 
-2026-11-16 47 → 2026-12-15 47（+0）
+2026-11-17 47 → 2026-12-16 45（-2）
 
 
 ---

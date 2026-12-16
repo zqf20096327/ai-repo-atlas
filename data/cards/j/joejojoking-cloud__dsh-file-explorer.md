@@ -1,6 +1,6 @@
 # joejojoking-cloud/dsh-file-explorer
 
-⭐ 21 · TypeScript · 推送 2026-08-31 · [GitHub](https://github.com/joejojoking-cloud/dsh-file-explorer) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · 推送 2026-08-31 · [GitHub](https://github.com/joejojoking-cloud/dsh-file-explorer) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的全局文件资源管理器插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joejojoking-cloud/dsh-file-explorer 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 22（+1）
 
 
 ---

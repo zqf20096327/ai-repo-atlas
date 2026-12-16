@@ -1,6 +1,6 @@
 # PIGU-PPPgu/class-teacher-skills
 
-⭐ 13 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/PIGU-PPPgu/class-teacher-skills) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/PIGU-PPPgu/class-teacher-skills) · 个人维护 · 中文 README
 
 **给班主任的 AI 技能仓库：43 个班务场景模板与脚本**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PIGU-PPPgu/class-teacher-skills 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-15"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-16 12 → 2026-12-15 13（+1）
+2026-11-17 12 → 2026-12-16 14（+2）
 
 
 ---

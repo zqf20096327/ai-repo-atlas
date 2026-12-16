@@ -1,6 +1,6 @@
 # joyzhang14-14/STBLarge
 
-⭐ 62 · Cuda · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
+⭐ 90 · Cuda · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
 
 **面向 DGX Spark 的 SSD 流式本地大模型推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joyzhang14-14/STBLarge 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 1 --> 67
-    line [6, 27, 29, 42, 47, 62]
+    title "joyzhang14-14/STBLarge 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 98
+    line [6, 27, 29, 42, 47, 62, 90]
 ```
 
-2026-12-09 6 → 2026-12-15 62（+56）
+2026-12-09 6 → 2026-12-16 90（+84）
 
 
 ---

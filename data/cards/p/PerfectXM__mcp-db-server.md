@@ -1,6 +1,6 @@
 # PerfectXM/mcp-db-server
 
-⭐ 52 · Java · MIT · 推送 2026-07-06 · [GitHub](https://github.com/PerfectXM/mcp-db-server) · 个人维护 · 中文 README
+⭐ 51 · Java · MIT · 推送 2026-07-06 · [GitHub](https://github.com/PerfectXM/mcp-db-server) · 个人维护 · 中文 README
 
 **无状态 MCP 数据库服务：让 AI 客户端直连六种数据库执行 SQL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PerfectXM/mcp-db-server 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
     y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    line [51, 52, 51]
 ```
 
-2026-11-16 51 → 2026-12-15 52（+1）
+2026-11-17 51 → 2026-12-16 51（+0）
 
 
 ---

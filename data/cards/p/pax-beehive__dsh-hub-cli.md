@@ -1,6 +1,6 @@
 # pax-beehive/dsh-hub-cli
 
-⭐ 274 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pax-beehive/dsh-hub-cli) · [官网](https://dshpluginhub.ai) · 组织维护 · 中文 README
+⭐ 253 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pax-beehive/dsh-hub-cli) · [官网](https://dshpluginhub.ai) · 组织维护 · 中文 README
 
 **DeepSeek Harness 插件的版本化分享与安装 CLI（Preset/Profile 管理）**
 
@@ -46,12 +46,12 @@ DSH Plugin Hub 的开源客户端，面向 DeepSeek Harness（DSH）插件生态
 ```mermaid
 xychart-beta
     title "pax-beehive/dsh-hub-cli 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 272 --> 275
-    line [274, 273, 274, 274]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 251 --> 276
+    line [274, 273, 274, 253]
 ```
 
-2026-11-16 274 → 2026-12-15 274（+0）
+2026-11-17 274 → 2026-12-16 253（-21）
 
 
 ---

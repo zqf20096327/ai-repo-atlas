@@ -1,6 +1,6 @@
 # luisg0nc/molda
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/luisg0nc/molda) · [官网](https://molda.luisg.me) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/luisg0nc/molda) · [官网](https://molda.luisg.me) · 个人维护
 
 **让 Claude Code 智能体建造 CAD 零件与电路板的 Linux 桌面工作台**
 
@@ -46,12 +46,12 @@ MOLDA 是一个桌面工作台，将 Claude Code 作为命令行程序运行在�
 ```mermaid
 xychart-beta
     title "luisg0nc/molda 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

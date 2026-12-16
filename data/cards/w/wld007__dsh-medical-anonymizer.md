@@ -1,6 +1,6 @@
 # wld007/dsh-medical-anonymizer
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/wld007/dsh-medical-anonymizer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **医疗病历批量匿名化 DSH 插件：假名替换+评估报告**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 插件，批量处理病历文本、表格与 DICOM 元数据�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

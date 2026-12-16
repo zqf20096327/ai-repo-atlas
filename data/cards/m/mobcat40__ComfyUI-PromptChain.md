@@ -1,6 +1,6 @@
 # mobcat40/ComfyUI-PromptChain
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/mobcat40/ComfyUI-PromptChain) · 个人维护
+⭐ 37 · Python · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/mobcat40/ComfyUI-PromptChain) · 个人维护
 
 **ComfyUI 可视化提示词工程与图像迭代节点套件**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点包，把提示词框变为结构化工作流：节点内
 ```mermaid
 xychart-beta
     title "mobcat40/ComfyUI-PromptChain 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-05", "2026-12-16"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36, 36]
+    line [36, 37, 36, 37]
 ```
 
-2026-11-16 36 → 2026-12-15 36（+0）
+2026-11-17 36 → 2026-12-16 37（+1）
 
 
 ---

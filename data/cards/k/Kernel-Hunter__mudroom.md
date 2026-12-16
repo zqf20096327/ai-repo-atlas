@@ -1,6 +1,6 @@
 # Kernel-Hunter/mudroom
 
-⭐ 23 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Kernel-Hunter/mudroom) · [官网](https://kernel-hunter.github.io/mudroom/) · 个人维护
+⭐ 24 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Kernel-Hunter/mudroom) · [官网](https://kernel-hunter.github.io/mudroom/) · 个人维护
 
 **在 Linux 微型 VM 沙箱中运行编码代理并按 PR 方式审查变更**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kernel-Hunter/mudroom 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 18 --> 24
-    line [19, 20, 22, 21, 22, 23, 23]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 18 --> 25
+    line [19, 20, 22, 21, 22, 23, 24]
 ```
 
-2026-11-16 19 → 2026-12-15 23（+4）
+2026-11-17 19 → 2026-12-16 24（+5）
 
 
 ---

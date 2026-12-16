@@ -1,6 +1,6 @@
 # unisong/agent-title-sync
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/unisong/agent-title-sync) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/unisong/agent-title-sync) · 个人维护 · 中文 README
 
 **给多 AI Coding Agent 统一母语会话标题与实时任务状态的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "unisong/agent-title-sync 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-13 6 → 2026-12-15 6（+0）
+2026-12-13 6 → 2026-12-16 6（+0）
 
 
 ---

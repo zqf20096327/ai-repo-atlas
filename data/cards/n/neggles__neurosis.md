@@ -1,6 +1,6 @@
 # neggles/neurosis
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/neggles/neurosis) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/neggles/neurosis) · 个人维护
 
 **Stable Diffusion 扩散模型的 PyTorch Lightning 训练器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neggles/neurosis 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-16 14 → 2026-12-15 14（+0）
+2026-11-17 14 → 2026-12-16 14（+0）
 
 
 ---

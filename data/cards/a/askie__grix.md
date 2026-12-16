@@ -1,6 +1,6 @@
 # askie/grix
 
-⭐ 158 · Go · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/askie/grix) · [官网](https://grix.im/) · 组织维护 · 中文 README
+⭐ 149 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/askie/grix) · [官网](https://grix.im/) · 组织维护 · 中文 README
 
 **让用户像聊天一样与 AI 编码代理协作的跨平台即时通讯应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "askie/grix 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 156 --> 159
-    line [157, 158, 158]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 148 --> 159
+    line [157, 158, 149]
 ```
 
-2026-11-16 157 → 2026-12-15 158（+1）
+2026-11-17 157 → 2026-12-16 149（-8）
 
 
 ---

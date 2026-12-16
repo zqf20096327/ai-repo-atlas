@@ -1,6 +1,6 @@
 # Sakeeb91/market-regime-detection
 
-⭐ 20 · 推送 2025-12-31 · [GitHub](https://github.com/Sakeeb91/market-regime-detection) · 个人维护
+⭐ 21 · 推送 2025-12-31 · [GitHub](https://github.com/Sakeeb91/market-regime-detection) · 个人维护
 
 **用隐马尔可夫模型识别市场状态（牛/熊/高波动）的量化系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sakeeb91/market-regime-detection 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-15"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-16 19 → 2026-12-15 20（+1）
+2026-11-17 19 → 2026-12-16 21（+2）
 
 
 ---

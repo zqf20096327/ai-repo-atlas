@@ -1,6 +1,6 @@
 # ilyautov/rag-manual-lab
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ilyautov/rag-manual-lab) · 个人维护
+⭐ 6 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ilyautov/rag-manual-lab) · 个人维护
 
 **俄语免费 RAG 教材与 TypeScript 实验室，可运行检索实验**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ilyautov/rag-manual-lab 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "ilyautov/rag-manual-lab 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-02 3 → 2026-12-15 5（+2）
+2026-12-02 3 → 2026-12-16 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # deadsoul44/perpetual
 
-⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://perpetual-ml.github.io/perpetual) · 个人维护
+⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
 
 **无需调参的梯度提升库：以 budget 参数单次训练获得预测模型**
 
@@ -46,12 +46,12 @@ PerpetualBooster 是一个梯度提升机（GBM）实现，通过 `budget` 参�
 ```mermaid
 xychart-beta
     title "deadsoul44/perpetual 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
+    x-axis ["2026-12-10", "2026-12-16"]
     y-axis "stars" 720 --> 722
     line [721, 721]
 ```
 
-2026-12-10 721 → 2026-12-15 721（+0）
+2026-12-10 721 → 2026-12-16 721（+0）
 
 
 ---

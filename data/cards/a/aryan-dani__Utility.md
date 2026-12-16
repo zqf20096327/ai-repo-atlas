@@ -1,6 +1,6 @@
 # aryan-dani/Utility
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aryan-dani/Utility) · [官网](https://utilityos.tech) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/aryan-dani/Utility) · [官网](https://utilityos.tech) · 个人维护
 
 **大学生学术工作台：笔记库、RAG 学习问答与规划工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aryan-dani/Utility 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-12-15 11（+0）
+2026-11-17 11 → 2026-12-16 11（+0）
 
 
 ---

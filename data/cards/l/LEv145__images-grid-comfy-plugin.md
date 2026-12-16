@@ -44,13 +44,13 @@ ComfyUI 的自定义节点插件，用于生成图像网格与类似 auto1111 �
 
 ```mermaid
 xychart-beta
-    title "LEv145/images-grid-comfy-plugin 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    title "LEv145/images-grid-comfy-plugin 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
     y-axis "stars" 207 --> 210
-    line [208, 209]
+    line [208, 209, 209]
 ```
 
-2026-11-16 208 → 2026-12-15 209（+1）
+2026-11-17 208 → 2026-12-16 209（+1）
 
 
 ---

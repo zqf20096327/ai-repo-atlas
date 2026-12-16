@@ -1,6 +1,6 @@
 # rse/ase
 
-⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
+⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
 
 **面向软件开发者的 Claude Code agentic 技能与工具集**
 
@@ -47,12 +47,12 @@ Agentic Software Engineering (ASE) 是一个开源配套工具包，将 agentic 
 ```mermaid
 xychart-beta
     title "rse/ase 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-12-16"]
     y-axis "stars" 75 --> 79
     line [76, 77, 78, 78]
 ```
 
-2026-11-16 76 → 2026-12-15 78（+2）
+2026-11-17 76 → 2026-12-16 78（+2）
 
 
 ---

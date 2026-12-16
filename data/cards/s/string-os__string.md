@@ -1,6 +1,6 @@
 # string-os/string
 
-⭐ 78 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/string-os/string) · [官网](https://string-os.org) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/string-os/string) · [官网](https://string-os.org) · 组织维护
 
 **AI agent 的 Markdown 应用框架与浏览器，统一开放/调用界面**
 
@@ -46,12 +46,12 @@ String 将应用、网页与 Markdown 文档统一为同一套 agent 交互界�
 ```mermaid
 xychart-beta
     title "string-os/string 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-16 78 → 2026-12-15 78（+0）
+2026-11-17 78 → 2026-12-16 78（+0）
 
 
 ---

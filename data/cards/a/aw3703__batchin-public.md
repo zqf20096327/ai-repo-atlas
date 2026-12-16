@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
 
 **面向 AI Agent 的推理网关与可验证控制面，降低尾延迟与故障**
 
@@ -45,12 +45,12 @@ BatchIn 定位为 AI 推理控制面/网关：通过双路对冲分发在 P90 TT
 ```mermaid
 xychart-beta
     title "aw3703/batchin-public 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 88 --> 90
-    line [89, 89]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 80 --> 90
+    line [89, 81]
 ```
 
-2026-11-16 89 → 2026-12-15 89（+0）
+2026-11-17 89 → 2026-12-16 81（-8）
 
 
 ---

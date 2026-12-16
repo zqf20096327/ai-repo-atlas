@@ -1,6 +1,6 @@
 # Kai26-Han/miniLLM
 
-⭐ 61 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Kai26-Han/miniLLM) · [官网](https://www.modelscope.cn/studios/kayson2026/miniLLM) · 个人维护 · 中文 README
+⭐ 57 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Kai26-Han/miniLLM) · [官网](https://www.modelscope.cn/studios/kayson2026/miniLLM) · 个人维护 · 中文 README
 
 **单卡从零训练 200M 参数语言模型的教学实验项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kai26-Han/miniLLM 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 56 --> 62
+    line [61, 57]
 ```
 
-2026-11-16 61 → 2026-12-15 61（+0）
+2026-11-17 61 → 2026-12-16 57（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # DJH-001/multi-agent-job-search
 
-⭐ 18 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/DJH-001/multi-agent-job-search) · [官网](https://github.com/DJH-001/multi-agent-job-search) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/DJH-001/multi-agent-job-search) · [官网](https://github.com/DJH-001/multi-agent-job-search) · 个人维护 · 中文 README
 
 **求职准备多 Agent 流水线：定轨选岗、定制简历、生成面试准备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DJH-001/multi-agent-job-search 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 19
+    line [18, 16]
 ```
 
-2026-11-16 18 → 2026-12-15 18（+0）
+2026-11-17 18 → 2026-12-16 16（-2）
 
 
 ---

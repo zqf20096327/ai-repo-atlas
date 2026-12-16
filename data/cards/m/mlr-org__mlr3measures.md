@@ -1,6 +1,6 @@
 # mlr-org/mlr3measures
 
-⭐ 13 · R · LGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/mlr-org/mlr3measures) · [官网](https://mlr3measures.mlr-org.com) · 组织维护
+⭐ 13 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3measures) · [官网](https://mlr3measures.mlr-org.com) · 组织维护
 
 **R 包：为 mlr3 提供 40+ 种监督学习性能度量**
 
@@ -44,12 +44,12 @@ mlr3 生态的 R 包，实现 40 余种用于回归与分类任务的监督学�
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3measures 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

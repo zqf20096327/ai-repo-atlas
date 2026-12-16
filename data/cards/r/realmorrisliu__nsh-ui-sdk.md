@@ -1,6 +1,6 @@
 # realmorrisliu/nsh-ui-sdk
 
-⭐ 23 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/realmorrisliu/nsh-ui-sdk) · [官网](https://realmorrisliu.github.io/nsh-ui-sdk/) · 个人维护
+⭐ 27 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/realmorrisliu/nsh-ui-sdk) · [官网](https://realmorrisliu.github.io/nsh-ui-sdk/) · 个人维护
 
 **为 Native Shell 提供无头 UI 组件与语义 Agent Bridge 的 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "realmorrisliu/nsh-ui-sdk 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 7 --> 24
-    line [8, 21, 23]
+    title "realmorrisliu/nsh-ui-sdk 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 7 --> 28
+    line [8, 21, 23, 27]
 ```
 
-2026-12-10 8 → 2026-12-15 23（+15）
+2026-12-10 8 → 2026-12-16 27（+19）
 
 
 ---

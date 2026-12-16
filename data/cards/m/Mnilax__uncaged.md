@@ -1,6 +1,6 @@
 # Mnilax/uncaged
 
-⭐ 5 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Mnilax/uncaged) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Mnilax/uncaged) · 个人维护
 
 **给本地用户按硬件挑选并安装无审查模型，带私有浏览器聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mnilax/uncaged 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-13 3 → 2026-12-15 5（+2）
+2026-12-13 3 → 2026-12-16 5（+2）
 
 
 ---

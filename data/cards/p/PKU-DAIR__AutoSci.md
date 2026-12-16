@@ -1,6 +1,6 @@
 # PKU-DAIR/AutoSci
 
-⭐ 1,751 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PKU-DAIR/AutoSci) · [官网](https://autosci.pkudair.site) · 组织维护 · 中文 README
+⭐ 1,753 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PKU-DAIR/AutoSci) · [官网](https://autosci.pkudair.site) · 组织维护 · 中文 README
 
 **面向科研人员的持久化个人 AI 研究代理**
 
@@ -45,13 +45,13 @@ AutoSci 将文献阅读、想法探索、实验执行与论文写作整合到一
 
 ```mermaid
 xychart-beta
-    title "PKU-DAIR/AutoSci 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 1745 --> 1752
-    line [1746, 1748, 1750, 1751]
+    title "PKU-DAIR/AutoSci 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 1745 --> 1754
+    line [1746, 1748, 1750, 1751, 1753]
 ```
 
-2026-12-10 1,746 → 2026-12-15 1,751（+5）
+2026-12-10 1,746 → 2026-12-16 1,753（+7）
 
 
 ---

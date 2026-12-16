@@ -1,6 +1,6 @@
 # StartLuxLabs/DecisionPivot
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/StartLuxLabs/DecisionPivot) · [官网](https://huggingface.co/datasets/startlux-models/DecisionPivot) · 组织维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/StartLuxLabs/DecisionPivot) · [官网](https://huggingface.co/datasets/startlux-models/DecisionPivot) · 组织维护
 
 **评测 LLM 系统中决策模型的诊断基准（对比组+独立求解器）**
 
@@ -46,12 +46,12 @@ DecisionPivot（原名 DecideBench）是评测 LLM 系统控制点上决策模�
 ```mermaid
 xychart-beta
     title "StartLuxLabs/DecisionPivot 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
-    y-axis "stars" 153 --> 156
-    line [154, 155, 155]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    y-axis "stars" 153 --> 157
+    line [154, 155, 156]
 ```
 
-2026-11-16 154 → 2026-12-15 155（+1）
+2026-11-17 154 → 2026-12-16 156（+2）
 
 
 ---

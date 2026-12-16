@@ -1,6 +1,6 @@
 # GreenHacker420/Tally_sync
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/GreenHacker420/Tally_sync) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/GreenHacker420/Tally_sync) · 个人维护 · 中文 README
 
 **已停维护的原型：带 Tally ERP 9 同步的云端 ERP 系统**
 
@@ -47,12 +47,12 @@ FinSync360 是一个已声明不再维护的原型项目，定位为带 Tally ER
 ```mermaid
 xychart-beta
     title "GreenHacker420/Tally_sync 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-19", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-19 21 → 2026-12-15 21（+0）
+2026-11-19 21 → 2026-12-16 20（-1）
 
 
 ---

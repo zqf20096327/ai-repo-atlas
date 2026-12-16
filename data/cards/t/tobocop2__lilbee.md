@@ -1,6 +1,6 @@
 # tobocop2/lilbee
 
-⭐ 74 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
 
 **单可执行文件的本地模型引擎：跑本地模型并对你的文件给出带引用的答案**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tobocop2/lilbee 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 70 --> 75
-    line [71, 72, 73, 74, 74]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 70 --> 76
+    line [71, 72, 73, 74, 75]
 ```
 
-2026-11-16 71 → 2026-12-15 74（+3）
+2026-11-17 71 → 2026-12-16 75（+4）
 
 
 ---

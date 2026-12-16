@@ -1,6 +1,6 @@
 # gilf/webmcp-bridge
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gilf/webmcp-bridge) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/gilf/webmcp-bridge) · 个人维护
 
 **让 Web 应用安全向 AI agent 暴露 WebMCP 工具的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gilf/webmcp-bridge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # flatkey-ai/flatkey-cli
 
-⭐ 866 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
+⭐ 800 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
 
 **媒体团队的终端媒体生成 CLI：统一密钥与额度生成图/视频/音频/文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flatkey-ai/flatkey-cli 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 865 --> 869
-    line [868, 866, 866]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 794 --> 874
+    line [868, 866, 800]
 ```
 
-2026-11-16 868 → 2026-12-15 866（-2）
+2026-11-17 868 → 2026-12-16 800（-68）
 
 
 ---

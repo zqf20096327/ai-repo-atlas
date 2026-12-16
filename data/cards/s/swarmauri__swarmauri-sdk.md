@@ -1,6 +1,6 @@
 # swarmauri/swarmauri-sdk
 
-⭐ 106 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/swarmauri/swarmauri-sdk) · [官网](https://swarmauri.com) · 组织维护
+⭐ 106 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/swarmauri/swarmauri-sdk) · [官网](https://swarmauri.com) · 组织维护
 
 **面向开发者的模块化 Python SDK：组合 agent、LLM、向量库等组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swarmauri/swarmauri-sdk 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-26", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-13", "2026-12-16"]
     y-axis "stars" 104 --> 108
     line [105, 106, 107, 106, 106]
 ```
 
-2026-11-16 105 → 2026-12-15 106（+1）
+2026-11-17 105 → 2026-12-16 106（+1）
 
 
 ---

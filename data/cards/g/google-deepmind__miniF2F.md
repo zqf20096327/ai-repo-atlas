@@ -1,6 +1,6 @@
 # google-deepmind/miniF2F
 
-⭐ 15 · Lean · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/google-deepmind/miniF2F) · 组织维护
+⭐ 16 · Lean · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/google-deepmind/miniF2F) · 组织维护
 
 **形式化奥数基准的 Lean 4 移植版（AlphaProof 评测所用）**
 
@@ -46,12 +46,12 @@ openai/miniF2F 的 fork，将原 Lean 3 题目经 mathport 翻译为 Lean 4，�
 ```mermaid
 xychart-beta
     title "google-deepmind/miniF2F 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Patdolitse/piia-engram
 
-⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Patdolitse/piia-engram) · [官网](https://pypi.org/project/piia-engram/) · 个人维护 · 中文 README
+⭐ 160 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Patdolitse/piia-engram) · [官网](https://pypi.org/project/piia-engram/) · 个人维护 · 中文 README
 
 **给 MCP 编码工具用户提供跨工具可携带的本地 AI 身份记忆层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Patdolitse/piia-engram 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 165 --> 167
-    line [166, 166]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 159 --> 167
+    line [166, 160]
 ```
 
-2026-11-16 166 → 2026-12-15 166（+0）
+2026-11-17 166 → 2026-12-16 160（-6）
 
 
 ---

@@ -1,6 +1,6 @@
 # HoppouAI/ProjectGabriel-Remastered
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/HoppouAI/ProjectGabriel-Remastered) · [官网](https://hoppou.ai) · 组织维护
+⭐ 34 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/HoppouAI/ProjectGabriel-Remastered) · [官网](https://hoppou.ai) · 组织维护
 
 **VRChat 实时 AI 伴侣：Gemini Live 语音对话、视觉与 OSC 控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HoppouAI/ProjectGabriel-Remastered 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-11-16 31 → 2026-12-15 33（+2）
+2026-11-17 31 → 2026-12-16 34（+3）
 
 
 ---

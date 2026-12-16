@@ -1,6 +1,6 @@
 # fengyiqicoder/onetag
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fengyiqicoder/onetag) · [官网](https://onetagai.com) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fengyiqicoder/onetag) · [官网](https://onetagai.com) · 个人维护
 
 **把 Claude Code 会话接入 Telegram/Discord/Slack 群聊的 CLI**
 
@@ -46,12 +46,12 @@ OneTag 提供一个 npm CLI 与共享中继服务：用户在群组添加官方 
 ```mermaid
 xychart-beta
     title "fengyiqicoder/onetag 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-12 5 → 2026-12-15 6（+1）
+2026-12-12 5 → 2026-12-16 7（+2）
 
 
 ---

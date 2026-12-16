@@ -1,6 +1,6 @@
 # NavyAccountant/AI-SDK-TypeScript-Toolkit
 
-⭐ 116 · 推送 2026-12-09 · [GitHub](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 TypeScript AI 应用与 Agent 构建工具包**
 

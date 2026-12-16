@@ -46,12 +46,12 @@ bitfrost 把 Python LLM 库已产生的 OpenTelemetry span 转换为可查询的
 ```mermaid
 xychart-beta
     title "Voightxyz/bitfrost 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 10（+0）
 
 
 ---

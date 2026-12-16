@@ -1,6 +1,6 @@
 # yohey-w/multi-agent-shogun
 
-⭐ 1,419 · Shell · MIT · 推送 2026-08-06 · [GitHub](https://github.com/yohey-w/multi-agent-shogun) · 个人维护
+⭐ 1,420 · Shell · MIT · 推送 2026-08-06 · [GitHub](https://github.com/yohey-w/multi-agent-shogun) · 个人维护
 
 **用 tmux 并行编排 7 种 AI 编码 CLI 的多 agent 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yohey-w/multi-agent-shogun 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-16"]
     y-axis "stars" 1416 --> 1422
-    line [1421, 1420, 1418, 1417, 1419, 1419]
+    line [1421, 1420, 1418, 1417, 1419, 1420]
 ```
 
-2026-11-16 1,421 → 2026-12-15 1,419（-2）
+2026-11-17 1,421 → 2026-12-16 1,420（-1）
 
 
 ---

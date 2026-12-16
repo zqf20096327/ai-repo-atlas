@@ -1,10 +1,10 @@
 # QwenLM/qwen-code
 
-⭐ 31,360 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/qwen-code) · [官网](https://qwenlm.github.io/qwen-code-docs/en/users/overview) · 组织维护 · 中文 README
+⭐ 31,390 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/QwenLM/qwen-code) · [官网](https://qwenlm.github.io/qwen-code-docs/en/users/overview) · 组织维护 · 中文 README
 
-**面向开发者的终端 AI 编码代理 CLI**
+**面向开发者的终端 AI 编码代理，多接口多模型**
 
-Qwen Code 是一个开源 AI 编码代理，主形态为终端 CLI，另提供桌面应用、Web UI、IDE 插件（VS Code/Zed/JetBrains）与聊天渠道集成（Telegram/钉钉/微信/飞书等）。内置 SubAgents、Agent Teams、Auto-Memory、Skills、MCP、Hooks、沙箱与 Git worktree 等机制，支持 headless 模式、daemon 模式（HTTP+SSE）以及 TypeScript/Python/Java SDK。支持 OpenAI/Anthropic/Gemini/Qwen API 及本地模型（Ollama/vLLM），可在运行时切换。安装依赖 Node.js 22+。
+开源的 AI 编码代理，以终端为主要界面，同时提供桌面应用、Web UI、IDE 插件（VS Code/Zed/JetBrains）与聊天渠道集成。核心是 agent harness：SubAgents、Agent Teams、Auto-Memory、Skills、MCP、Hooks、沙箱与 Git worktree 隔离等机制内置。支持 OpenAI、Anthropic、Gemini、Qwen API 及本地模型（Ollama/vLLM），可在运行时切换；SDK 提供 TypeScript/Python/Java 集成，daemon 模式以 HTTP+SSE 共享会话。
 
 ## 筛选速览
 
@@ -27,40 +27,38 @@ Qwen Code 是一个开源 AI 编码代理，主形态为终端 CLI，另提供�
 
 ## 能力要点
 
-- 终端 CLI 为主，另有桌面、Web UI、IDE 插件与 IM 渠道等多种接口
-- 内置 SubAgents、Agent Teams、Auto-Memory、Skills 的 agent 框架
-- 多协议接入 OpenAI/Anthropic/Gemini/Qwen API 与本地模型，运行时可切换
-- daemon 模式提供 HTTP+SSE API，支持多 workspace 与会话重连
+- 终端、桌面、Web、IDE、聊天多接口，headless 与 daemon 模式
+- 多协议接入：OpenAI/Anthropic/Gemini/Qwen API 与本地模型，运行时可切换
+- 内置 agent harness：SubAgents、Auto-Memory、Skills、MCP、Hooks、沙箱
+- TypeScript/Python/Java SDK 与自动化脚本入口
 
 ## 适用场景
 
-- 在终端中用自然语言完成代码审查、修复与批量修改
-- 在 CI/CD 脚本中通过 headless 模式运行编码任务
-- 接入 MCP 服务器扩展工具并通过 IDE 插件协同编码
-- 用本地模型（Ollama/vLLM）作为后端运行编码代理
+- 在终端用自然语言让代理解释、修改和审查代码
+- CI/CD 或脚本中以 headless 模式批量执行编码任务
+- 通过 MCP 与 LSP 扩展工具能力并接入既有开发流程
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: **The open-source AI coding agent for your terminal, editor, desktop, browser, and chat.**
-> L26: - **Agentic out of the box** — Auto-Memory, Skills, SubAgents, and MCP work from the first session. Agent Teams, Ag
-> L138: Qwen Code ships with a complete agent harness — multi-agent orchestration, persistent memory, and deep extensibili
+> L28: - **Multi-protocol** — Supports OpenAI, Anthropic, Gemini, and Qwen APIs. Any third-party provider or local model (
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "QwenLM/qwen-code 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 30570 --> 31431
-    line [30641, 30729, 30764, 30789, 30815, 30845, 30871, 30903, 30939, 30962, 30988, 31010, 31038, 31059, 31088, 31104, 31121, 31137, 31164, 31194, 31251, 31286, 31313, 31339, 31360]
+    title "QwenLM/qwen-code 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 30567 --> 31464
+    line [30641, 30729, 30764, 30789, 30815, 30845, 30871, 30903, 30939, 30962, 30988, 31010, 31038, 31059, 31088, 31104, 31121, 31137, 31164, 31194, 31251, 31286, 31313, 31339, 31360, 31390]
 ```
 
-2026-11-16 30,641 → 2026-12-15 31,360（+719）
+2026-11-17 30,641 → 2026-12-16 31,390（+749）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `e26b80d2218f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `140454c6838b` · [字段定义](../../DATASET.md)*

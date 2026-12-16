@@ -1,6 +1,6 @@
 # FennelFetish/qapyq
 
-⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
+⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
 
 **大型图像/视频数据集的 AI 辅助标注与整理桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FennelFetish/qapyq 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-22", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-22", "2026-12-03", "2026-12-16"]
     y-axis "stars" 162 --> 167
     line [164, 163, 164, 166, 166]
 ```
 
-2026-11-16 164 → 2026-12-15 166（+2）
+2026-11-17 164 → 2026-12-16 166（+2）
 
 
 ---

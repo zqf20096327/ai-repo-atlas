@@ -1,6 +1,6 @@
 # 18534516725/llm-api-setup-guides
 
-⭐ 61 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
+⭐ 62 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
 
 **面向国内用户的 AI API 接入中文教程集（149 篇，108 款工具）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "18534516725/llm-api-setup-guides 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 57 --> 62
-    line [58, 59, 60, 61, 61]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 57 --> 63
+    line [58, 59, 60, 61, 62]
 ```
 
-2026-11-16 58 → 2026-12-15 61（+3）
+2026-11-17 58 → 2026-12-16 62（+4）
 
 
 ---

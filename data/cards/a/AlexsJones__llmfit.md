@@ -1,10 +1,10 @@
 # AlexsJones/llmfit
 
-⭐ 40,318 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
+⭐ 41,012 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
 
-**本地 LLM 用户：一条命令找出硬件能跑哪些模型**
+**按本机硬件推荐可运行 LLM 的终端工具**
 
-llmfit 是检测本地硬件并推荐可运行开源 LLM 的终端工具：读取 CPU、内存、GPU/VRAM 配置，对模型目录按内存占用、速度、质量、上下文四个维度打分，覆盖 GGUF/AWQ/GPTQ/EXL2 量化格式。提供交互式 TUI、CLI、Web 仪表盘与 REST API；支持多 GPU、MoE 架构、Kubernetes/Ray 集群模式，以及 Ollama、llama.cpp、MLX、LM Studio 等本地运行时的配合使用。用 Rust 编写，通过 WinGet/Scoop/Homebrew/cargo/Docker 等多渠道分发。
+llmfit 用 Rust 编写，检测 CPU、内存、GPU/VRAM 与加速器配置，对模型目录按显存占用、速度、质量、上下文四个维度评分，推荐可在本机运行的量化模型。提供交互式 TUI 与 CLI 两种模式，支持多 GPU、MoE 架构与本地运行时后端；可读取 Kubernetes/Ray 集群做部署前规划，输出 REST JSON 接口供编排流水线集成；支持社区基准数据提交。集群模式仅做规划，不负责启动与调度。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@ llmfit 是检测本地硬件并推荐可运行开源 LLM 的终端工具：读�
 
 ## 能力要点
 
-- 硬件自动检测：CPU/内存/GPU/VRAM 与 CUDA、Apple Silicon、ROCm、OneAPI
-- 模型兼容性引擎：按量化格式估算内存占用与 token/s
-- 集群模式：对 Kubernetes/Ray 集群排序 vLLM 可服务变体
-- TUI、Web 仪表盘与 REST API 多种交互方式
+- 硬件自动检测：CPU、RAM、GPU/VRAM 与统一内存架构
+- 模型兼容性分析：GGUF/AWQ/GPTQ/EXL2 量化格式的内存与速度估算
+- 集群模式：读取 Kubernetes、Ray 或 cluster.toml 做 GPU 布局规划
+- TUI/Web 面板/REST API 多形态输出，JSON 供脚本与 agent 使用
 
 ## 适用场景
 
-- 购买或配置本地推理硬件前，先查哪些模型能跑
-- 在多 GPU 服务器上规划 vLLM 部署的切分方式
-- 向自动化流水线输出硬件遥测与推荐 JSON
+- 下载模型前确认本机内存与显存能否跑得动
+- 为 GPU 集群规划部署哪些模型变体与副本
+- 在自动化脚本中用 JSON 输出做模型选型
+- 提交本机实测 tok/s 数据回馈社区基准表
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型选型
+ · 领域:LLM 本地部署/基础设施
 
 ## 证据(README 行号)
 
 > L17: Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. `llmfit` inspects your C
-> L34: - **REST API Endpoint**: Exposes standard HTTP JSON endpoints (`/api/v1/system`, `/api/v1/models`) for integration 
+> L38: A terminal tool that right-sizes LLM models to your system's RAM, CPU, and GPU. Detects your hardware, scores each 
 > L40: Ships with an interactive TUI (default) and a classic CLI mode. Supports multi-GPU setups, MoE architectures, dynam
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AlexsJones/llmfit 星数(近 25 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 38896 --> 40447
-    line [39025, 39049, 39084, 39112, 39148, 39197, 39241, 39270, 39312, 39381, 39439, 39462, 39496, 39515, 39533, 39575, 39603, 39620, 39640, 39662, 39715, 39746, 39772, 39922, 40318]
+    title "AlexsJones/llmfit 星数(近 26 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 38827 --> 41210
+    line [39025, 39049, 39084, 39112, 39148, 39197, 39241, 39270, 39312, 39381, 39439, 39462, 39496, 39515, 39533, 39575, 39603, 39620, 39640, 39662, 39715, 39746, 39772, 39922, 40318, 41012]
 ```
 
-2026-11-16 39,025 → 2026-12-15 40,318（+1,293）
+2026-11-17 39,025 → 2026-12-16 41,012（+1,987）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c14fcb01da4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9c307c369c69` · [字段定义](../../DATASET.md)*

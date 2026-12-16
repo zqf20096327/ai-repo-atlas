@@ -1,6 +1,6 @@
 # oh-jon-paul/awesome-i18n
 
-⭐ 411 · 推送 2026-10-21 · [GitHub](https://github.com/oh-jon-paul/awesome-i18n) · 个人维护
+⭐ 422 · 推送 2026-12-14 · [GitHub](https://github.com/oh-jon-paul/awesome-i18n) · 个人维护
 
 **i18n 资源策展清单：收录各语言框架的国际化工具与教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oh-jon-paul/awesome-i18n 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 410 --> 413
-    line [411, 412, 411, 411]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 410 --> 423
+    line [411, 412, 411, 422]
 ```
 
-2026-11-16 411 → 2026-12-15 411（+0）
+2026-11-17 411 → 2026-12-16 422（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # TKGEKKOU/charactoid
 
-⭐ 21 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/TKGEKKOU/charactoid) · [官网](https://tkgekkou.github.io/charactoid/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/TKGEKKOU/charactoid) · [官网](https://tkgekkou.github.io/charactoid/) · 个人维护 · 中文 README
 
 **本地优先的角色 Agent 工作台：对话中管理资源、语音与知识任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TKGEKKOU/charactoid 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-16 21 → 2026-12-15 21（+0）
+2026-11-17 21 → 2026-12-16 20（-1）
 
 
 ---

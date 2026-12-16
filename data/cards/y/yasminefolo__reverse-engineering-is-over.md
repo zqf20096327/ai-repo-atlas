@@ -1,6 +1,6 @@
 # yasminefolo/reverse-engineering-is-over
 
-⭐ 118 · Python · 推送 2026-05-25 · [GitHub](https://github.com/yasminefolo/reverse-engineering-is-over) · 个人维护 · 中文 README
+⭐ 113 · Python · 推送 2026-05-25 · [GitHub](https://github.com/yasminefolo/reverse-engineering-is-over) · 个人维护 · 中文 README
 
 **AI 辅助逆向工程案例研究论文：还原抖音签名算法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yasminefolo/reverse-engineering-is-over 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 114 --> 119
-    line [115, 116, 117, 118, 118]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 112 --> 119
+    line [115, 116, 117, 118, 113]
 ```
 
-2026-11-16 115 → 2026-12-15 118（+3）
+2026-11-17 115 → 2026-12-16 113（-2）
 
 
 ---

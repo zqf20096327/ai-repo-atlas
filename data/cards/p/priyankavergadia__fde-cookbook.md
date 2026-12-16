@@ -1,6 +1,6 @@
 # priyankavergadia/fde-cookbook
 
-⭐ 150 · Python · 推送 2026-12-13 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
+⭐ 244 · Python · 推送 2026-12-14 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
 
 **面向 FDE 学习者的 30 个 AI 系统设计教程（含可运行应用）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "priyankavergadia/fde-cookbook 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 3 --> 163
-    line [16, 80, 150]
+    title "priyankavergadia/fde-cookbook 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 0 --> 266
+    line [16, 80, 150, 244]
 ```
 
-2026-12-13 16 → 2026-12-15 150（+134）
+2026-12-13 16 → 2026-12-16 244（+228）
 
 
 ---

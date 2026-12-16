@@ -1,6 +1,6 @@
 # Mocas-12/ai-model-rankings
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Mocas-12/ai-model-rankings) · [官网](https://ai-model-rankings.streamlit.app/) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Mocas-12/ai-model-rankings) · [官网](https://ai-model-rankings.streamlit.app/) · 个人维护 · 中文 README
 
 **水墨风大模型实时战力榜：用量/基准/性价比可视化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mocas-12/ai-model-rankings 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-10", "2026-12-15"]
+    title "Mocas-12/ai-model-rankings 星数(近 5 点)"
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28]
+    line [25, 26, 27, 28, 28]
 ```
 
-2026-11-16 25 → 2026-12-15 28（+3）
+2026-11-17 25 → 2026-12-16 28（+3）
 
 
 ---

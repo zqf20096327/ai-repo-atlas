@@ -1,6 +1,6 @@
 # Yhoanes/opencode-android
 
-⭐ 28 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
+⭐ 29 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
 
 **把 OpenCode 自主编程 IDE 以原生 ARM64 APK 形式带到 Android 设备**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yhoanes/opencode-android 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 3 --> 30
-    line [5, 6, 9, 13, 14, 15, 17, 20, 22, 25, 27, 28]
+    title "Yhoanes/opencode-android 星数(近 13 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 3 --> 31
+    line [5, 6, 9, 13, 14, 15, 17, 20, 22, 25, 27, 28, 29]
 ```
 
-2026-11-30 5 → 2026-12-15 28（+23）
+2026-11-30 5 → 2026-12-16 29（+24）
 
 
 ---

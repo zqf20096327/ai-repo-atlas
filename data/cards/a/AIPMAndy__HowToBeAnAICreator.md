@@ -1,6 +1,6 @@
 # AIPMAndy/HowToBeAnAICreator
 
-⭐ 35 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/HowToBeAnAICreator) · [官网](https://aipmandy.github.io/HowToBeAnAICreator/) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/HowToBeAnAICreator) · [官网](https://aipmandy.github.io/HowToBeAnAICreator/) · 个人维护 · 中文 README
 
 **零基础者的 AI 博主起号实操手册：选题实测到商单**
 
@@ -46,12 +46,12 @@ AI 酋长 Andy 编写的免费开源中文手册，面向零基础自媒体新�
 ```mermaid
 xychart-beta
     title "AIPMAndy/HowToBeAnAICreator 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-16"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-16 34 → 2026-12-15 35（+1）
+2026-11-17 34 → 2026-12-16 36（+2）
 
 
 ---

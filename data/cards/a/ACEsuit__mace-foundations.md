@@ -1,6 +1,6 @@
 # ACEsuit/mace-foundations
 
-⭐ 332 · Shell · MIT · 推送 2026-08-26 · [GitHub](https://github.com/ACEsuit/mace-foundations) · [官网](https://mace-docs.readthedocs.io/en/latest/guide/foundation_models.html) · 组织维护
+⭐ 333 · Shell · MIT · 推送 2026-08-26 · [GitHub](https://github.com/ACEsuit/mace-foundations) · [官网](https://mace-docs.readthedocs.io/en/latest/guide/foundation_models.html) · 组织维护
 
 **材料化学预训练机器学习势模型集合：覆盖 89 种元素**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ACEsuit/mace-foundations 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 324 --> 333
-    line [325, 326, 327, 328, 329, 330, 331, 332, 332]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 324 --> 334
+    line [325, 326, 327, 328, 329, 330, 331, 332, 333]
 ```
 
-2026-11-16 325 → 2026-12-15 332（+7）
+2026-11-17 325 → 2026-12-16 333（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # giantswarm/muster
 
-⭐ 45 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/giantswarm/muster) · [官网](https://giantswarm.github.io/muster/) · 组织维护
+⭐ 45 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/giantswarm/muster) · [官网](https://giantswarm.github.io/muster/) · 组织维护
 
 **MCP 聚合网关：为组织提供一个端点接入所有 MCP 服务器**
 
@@ -47,12 +47,12 @@ muster 是一个聚合型 Model Context Protocol 服务器，把组织内运行�
 ```mermaid
 xychart-beta
     title "giantswarm/muster 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-16"]
     y-axis "stars" 39 --> 46
     line [40, 41, 42, 43, 44, 45, 45]
 ```
 
-2026-11-16 40 → 2026-12-15 45（+5）
+2026-11-17 40 → 2026-12-16 45（+5）
 
 
 ---

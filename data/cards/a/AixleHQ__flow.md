@@ -1,6 +1,6 @@
 # AixleHQ/flow
 
-⭐ 50 · Ruby · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AixleHQ/flow) · [官网](https://flow.aixle.com) · 组织维护
+⭐ 50 · Ruby · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AixleHQ/flow) · [官网](https://flow.aixle.com) · 组织维护
 
 **团队级 AI 编码 agent 编排控制台：看板触发容器化工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AixleHQ/flow 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
     y-axis "stars" 44 --> 51
     line [45, 48, 49, 50, 50]
 ```
 
-2026-12-09 45 → 2026-12-15 50（+5）
+2026-12-09 45 → 2026-12-16 50（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # shawntabrizi/polkadot-chat-agents
 
-⭐ 10 · JavaScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/shawntabrizi/polkadot-chat-agents) · [官网](https://www.shawntabrizi.com/polkadot-chat-agents/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/shawntabrizi/polkadot-chat-agents) · [官网](https://www.shawntabrizi.com/polkadot-chat-agents/) · 个人维护
 
 **在 Polkadot 应用中运行并对话自建 AI 代理的部署工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shawntabrizi/polkadot-chat-agents 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-15 10（+0）
+2026-12-12 10 → 2026-12-16 10（+0）
 
 
 ---

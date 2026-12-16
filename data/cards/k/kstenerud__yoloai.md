@@ -1,6 +1,6 @@
 # kstenerud/yoloai
 
-⭐ 260 · Go · MIT · 推送 2026-10-12 · [GitHub](https://github.com/kstenerud/yoloai) · [官网](https://yoloai.dev) · 个人维护
+⭐ 261 · Go · MIT · 推送 2026-10-12 · [GitHub](https://github.com/kstenerud/yoloai) · [官网](https://yoloai.dev) · 个人维护
 
 **AI 编程 agent 的沙箱运行器：隔离文件/凭据/网络**
 
@@ -45,13 +45,13 @@ Go 编写的命令行工具，为 AI 编程 agent（Claude Code、Codex、Gemini
 
 ```mermaid
 xychart-beta
-    title "kstenerud/yoloai 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 255 --> 261
-    line [256, 257, 258, 257, 258, 260]
+    title "kstenerud/yoloai 星数(近 7 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 255 --> 262
+    line [256, 257, 258, 257, 258, 260, 261]
 ```
 
-2026-11-16 256 → 2026-12-15 260（+4）
+2026-11-17 256 → 2026-12-16 261（+5）
 
 
 ---

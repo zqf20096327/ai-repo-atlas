@@ -1,6 +1,6 @@
 # exasol/mcp-server
 
-⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/exasol/mcp-server) · [官网](https://exasol.github.io/mcp-server/main/index.html) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/exasol/mcp-server) · [官网](https://exasol.github.io/mcp-server/main/index.html) · 组织维护
 
 **让 LLM 通过 MCP 访问 Exasol 数据库的服务器**
 
@@ -45,12 +45,12 @@ Exasol 官方维护的 Model Context Protocol 服务器，为 MCP 客户端（�
 ```mermaid
 xychart-beta
     title "exasol/mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-16 18 → 2026-12-15 19（+1）
+2026-11-17 18 → 2026-12-16 19（+1）
 
 
 ---

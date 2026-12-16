@@ -1,6 +1,6 @@
 # vercel-labs/github-tools
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vercel-labs/github-tools) · [官网](https://github-tools.com) · 组织维护
+⭐ 147 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vercel-labs/github-tools) · [官网](https://github-tools.com) · 组织维护
 
 **给 agent 接入 GitHub API 的 TypeScript 工具层 SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vercel-labs/github-tools 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-16"]
     y-axis "stars" 140 --> 148
     line [141, 143, 145, 146, 145, 146, 147, 147]
 ```
 
-2026-11-16 141 → 2026-12-15 147（+6）
+2026-11-17 141 → 2026-12-16 147（+6）
 
 
 ---

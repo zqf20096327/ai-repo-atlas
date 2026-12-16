@@ -1,6 +1,6 @@
 # melandlabs/openloomi
 
-⭐ 1,047 · TypeScript · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/melandlabs/openloomi) · [官网](https://openloomi.ai/) · 组织维护 · 中文 README
+⭐ 1,044 · TypeScript · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/melandlabs/openloomi) · [官网](https://openloomi.ai/) · 组织维护 · 中文 README
 
 **开源桌面 AI 同事：连接工作工具，汇总上下文并主动提醒待办**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "melandlabs/openloomi 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-16"]
     y-axis "stars" 1042 --> 1048
-    line [1043, 1045, 1046, 1047, 1047]
+    line [1043, 1045, 1046, 1047, 1044]
 ```
 
-2026-11-16 1,043 → 2026-12-15 1,047（+4）
+2026-11-17 1,043 → 2026-12-16 1,044（+1）
 
 
 ---

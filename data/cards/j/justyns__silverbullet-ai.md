@@ -1,6 +1,6 @@
 # justyns/silverbullet-ai
 
-⭐ 111 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/justyns/silverbullet-ai) · [官网](https://ai.silverbullet.md/) · 个人维护
+⭐ 112 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/justyns/silverbullet-ai) · [官网](https://ai.silverbullet.md/) · 个人维护
 
 **为 SilverBullet 笔记工具集成 LLM 的插件**
 
@@ -46,12 +46,12 @@ SilverBullet（markdown 笔记工具）的插件，将 LLM 功能嵌入笔记工
 ```mermaid
 xychart-beta
     title "justyns/silverbullet-ai 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 108 --> 112
-    line [109, 110, 111, 111]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 108 --> 113
+    line [109, 110, 111, 112]
 ```
 
-2026-11-16 109 → 2026-12-15 111（+2）
+2026-11-17 109 → 2026-12-16 112（+3）
 
 
 ---

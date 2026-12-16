@@ -1,6 +1,6 @@
 # ForeverBlue816/PhysioWave
 
-⭐ 258 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ForeverBlue816/PhysioWave) · [官网](https://huggingface.co/ForeverBlue) · 个人维护
+⭐ 215 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ForeverBlue816/PhysioWave) · [官网](https://huggingface.co/ForeverBlue) · 个人维护
 
 **面向 EEG/ECG/sEMG 的小波基础模型与多模态融合代码库**
 
@@ -47,12 +47,12 @@ NeurIPS 2025 论文 PhysioWave-T 的官方实现：提供 EEG、ECG、sEMG 三�
 ```mermaid
 xychart-beta
     title "ForeverBlue816/PhysioWave 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 254 --> 302
-    line [297, 298, 287, 288, 283, 258, 258]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 207 --> 306
+    line [297, 298, 287, 288, 283, 258, 215]
 ```
 
-2026-11-16 297 → 2026-12-15 258（-39）
+2026-11-17 297 → 2026-12-16 215（-82）
 
 
 ---

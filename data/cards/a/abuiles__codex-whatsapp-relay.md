@@ -1,6 +1,6 @@
 # abuiles/codex-whatsapp-relay
 
-⭐ 52 · JavaScript · 推送 2026-03-31 · [GitHub](https://github.com/abuiles/codex-whatsapp-relay) · 个人维护
+⭐ 54 · JavaScript · 推送 2026-03-31 · [GitHub](https://github.com/abuiles/codex-whatsapp-relay) · 个人维护
 
 **把 Codex 接入 WhatsApp 的插件：手机扫码聊天控制 Codex**
 
@@ -45,12 +45,12 @@ Codex 插件，通过一次 QR 扫描将本地 WhatsApp 账号接入 Codex：Cod
 ```mermaid
 xychart-beta
     title "abuiles/codex-whatsapp-relay 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-29", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    x-axis ["2026-11-17", "2026-11-29", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 49 --> 55
+    line [50, 51, 52, 54]
 ```
 
-2026-11-16 50 → 2026-12-15 52（+2）
+2026-11-17 50 → 2026-12-16 54（+4）
 
 
 ---

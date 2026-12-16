@@ -1,6 +1,6 @@
 # afx-team/hebb-mind
 
-⭐ 59 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/afx-team/hebb-mind) · [官网](https://afx-team.github.io/hebb-mind/) · 组织维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/afx-team/hebb-mind) · [官网](https://afx-team.github.io/hebb-mind/) · 组织维护 · 中文 README
 
 **给 AI agent 的记忆框架：编码→巩固→检索→遗忘闭环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "afx-team/hebb-mind 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-26", "2026-12-16"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 59]
 ```
 
-2026-11-16 57 → 2026-12-15 59（+2）
+2026-11-17 57 → 2026-12-16 59（+2）
 
 
 ---

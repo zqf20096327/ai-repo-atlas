@@ -1,6 +1,6 @@
 # johunsang/semble_rs
 
-⭐ 222 · Rust · 推送 2026-06-01 · [GitHub](https://github.com/johunsang/semble_rs) · [官网](https://github.com/johunsang/semble_rs) · 个人维护
+⭐ 220 · Rust · 推送 2026-06-01 · [GitHub](https://github.com/johunsang/semble_rs) · [官网](https://github.com/johunsang/semble_rs) · 个人维护
 
 **给 AI 编码代理用的 Rust 代码搜索与 CI 输出压缩 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "johunsang/semble_rs 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-15"]
+    title "johunsang/semble_rs 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16"]
     y-axis "stars" 217 --> 223
-    line [218, 219, 220, 221, 220, 221, 222]
+    line [218, 219, 220, 221, 220, 221, 222, 220]
 ```
 
-2026-11-16 218 → 2026-12-15 222（+4）
+2026-11-17 218 → 2026-12-16 220（+2）
 
 
 ---

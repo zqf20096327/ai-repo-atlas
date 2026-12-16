@@ -1,6 +1,6 @@
 # Scorp1o117/FIT-GGUF
 
-⭐ 27 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Scorp1o117/FIT-GGUF) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Scorp1o117/FIT-GGUF) · 个人维护 · 中文 README
 
 **按字节预算对 GGUF 做确定性混合量化的规划工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Scorp1o117/FIT-GGUF 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-15"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 27, 26, 27]
+    title "Scorp1o117/FIT-GGUF 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 27, 26, 27, 28]
 ```
 
-2026-11-16 24 → 2026-12-15 27（+3）
+2026-11-17 24 → 2026-12-16 28（+4）
 
 
 ---

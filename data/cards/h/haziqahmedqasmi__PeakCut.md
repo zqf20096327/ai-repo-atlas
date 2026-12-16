@@ -1,6 +1,6 @@
 # haziqahmedqasmi/PeakCut
 
-⭐ 2,323 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/haziqahmedqasmi/PeakCut) · [官网](https://peakcut.live) · 个人维护
+⭐ 2,333 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/haziqahmedqasmi/PeakCut) · [官网](https://peakcut.live) · 个人维护
 
 **给内容创作者：把长视频/直播自动剪成带字幕竖版短视频**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "haziqahmedqasmi/PeakCut 星数(近 8 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2196 --> 2334
-    line [2207, 2244, 2263, 2290, 2299, 2310, 2311, 2323]
+    title "haziqahmedqasmi/PeakCut 星数(近 9 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2195 --> 2345
+    line [2207, 2244, 2263, 2290, 2299, 2310, 2311, 2323, 2333]
 ```
 
-2026-12-06 2,207 → 2026-12-15 2,323（+116）
+2026-12-06 2,207 → 2026-12-16 2,333（+126）
 
 
 ---

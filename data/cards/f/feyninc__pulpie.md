@@ -1,6 +1,6 @@
 # feyninc/pulpie
 
-⭐ 82 · HTML · Apache-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/feyninc/pulpie) · [官网](https://usefeyn.com/blog/pulpie-pareto-optimal-models-for-cleaning-the-web/) · 组织维护
+⭐ 83 · HTML · Apache-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/feyninc/pulpie) · [官网](https://usefeyn.com/blog/pulpie-pareto-optimal-models-for-cleaning-the-web/) · 组织维护
 
 **编码器模型从 HTML 中抽取正文内容并输出 HTML/Markdown**
 
@@ -45,12 +45,12 @@ Python 库，内置基于 EuroBERT 的三个编码器模型（210M/610M/2.1B，�
 ```mermaid
 xychart-beta
     title "feyninc/pulpie 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 79 --> 83
-    line [80, 81, 82, 82]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 79 --> 84
+    line [80, 81, 82, 83]
 ```
 
-2026-11-16 80 → 2026-12-15 82（+2）
+2026-11-17 80 → 2026-12-16 83（+3）
 
 
 ---

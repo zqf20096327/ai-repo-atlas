@@ -1,6 +1,6 @@
 # yuzhiqiang1993/antigravity-studio
 
-⭐ 81 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
+⭐ 82 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
 
 **给 Antigravity 用户的本地多账号调度与模型代理网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuzhiqiang1993/antigravity-studio 星数(近 15 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 44 --> 84
-    line [47, 48, 49, 50, 52, 57, 58, 60, 62, 67, 71, 76, 79, 80, 81]
+    title "yuzhiqiang1993/antigravity-studio 星数(近 16 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 44 --> 85
+    line [47, 48, 49, 50, 52, 57, 58, 60, 62, 67, 71, 76, 79, 80, 81, 82]
 ```
 
-2026-11-16 47 → 2026-12-15 81（+34）
+2026-11-17 47 → 2026-12-16 82（+35）
 
 
 ---

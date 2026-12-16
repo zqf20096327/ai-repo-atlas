@@ -1,6 +1,6 @@
 # jedarden/CLASP
 
-⭐ 27 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedarden/CLASP) · [官网](https://jedarden.com/projects/clasp/) · 个人维护
+⭐ 27 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jedarden/CLASP) · [官网](https://jedarden.com/projects/clasp/) · 个人维护
 
 **让 Claude Code 接入任意 LLM 提供商的 Go 代理**
 
@@ -46,12 +46,12 @@ Go 编写的轻量代理，部署在 Claude Code 与用户选择的 LLM 提供�
 ```mermaid
 xychart-beta
     title "jedarden/CLASP 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-04", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-04", "2026-12-16"]
     y-axis "stars" 26 --> 30
     line [29, 28, 27, 27]
 ```
 
-2026-11-16 29 → 2026-12-15 27（-2）
+2026-11-17 29 → 2026-12-16 27（-2）
 
 
 ---

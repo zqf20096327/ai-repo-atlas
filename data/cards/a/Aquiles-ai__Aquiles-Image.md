@@ -1,6 +1,6 @@
 # Aquiles-ai/Aquiles-Image
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Aquiles-ai/Aquiles-Image) · [官网](https://aquiles-ai.vercel.app) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Aquiles-ai/Aquiles-Image) · [官网](https://aquiles-ai.vercel.app) · 组织维护
 
 **自托管扩散模型图像/视频生成推理服务器，OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aquiles-ai/Aquiles-Image 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-16 28 → 2026-12-15 28（+0）
+2026-11-17 28 → 2026-12-16 28（+0）
 
 
 ---

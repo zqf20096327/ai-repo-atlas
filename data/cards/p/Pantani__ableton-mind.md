@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，将 Ableton Live 的 Live Object Model 全�
 ```mermaid
 xychart-beta
     title "Pantani/ableton-mind 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 12（+0）
 
 
 ---

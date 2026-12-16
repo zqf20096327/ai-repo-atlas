@@ -1,6 +1,6 @@
 # NextAdminHQ/nextjs-admin-dashboard
 
-⭐ 613 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/NextAdminHQ/nextjs-admin-dashboard) · [官网](https://nextadmin.co) · 组织维护
+⭐ 614 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/NextAdminHQ/nextjs-admin-dashboard) · [官网](https://nextadmin.co) · 组织维护
 
 **为开发者提供带 AI agent 协作规范的 Next.js 后台仪表盘模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NextAdminHQ/nextjs-admin-dashboard 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 607 --> 614
-    line [610, 609, 608, 609, 610, 611, 612, 613, 612, 613, 613]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 607 --> 615
+    line [610, 609, 608, 609, 610, 611, 612, 613, 612, 613, 614]
 ```
 
-2026-11-16 610 → 2026-12-15 613（+3）
+2026-11-17 610 → 2026-12-16 614（+4）
 
 
 ---

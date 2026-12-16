@@ -1,6 +1,6 @@
 # SJTU-DENG-Lab/Discrete-Diffusion-Forcing
 
-⭐ 264 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/SJTU-DENG-Lab/Discrete-Diffusion-Forcing) · [官网](https://SJTU-DENG-Lab.github.io/Discrete-Diffusion-Forcing/) · 组织维护 · 中文 README
+⭐ 265 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/SJTU-DENG-Lab/Discrete-Diffusion-Forcing) · [官网](https://SJTU-DENG-Lab.github.io/Discrete-Diffusion-Forcing/) · 组织维护 · 中文 README
 
 **加速扩散语言模型推理的训练与推理范式（D2F）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SJTU-DENG-Lab/Discrete-Diffusion-Forcing 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 263 --> 265
-    line [264, 264]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 263 --> 266
+    line [264, 265]
 ```
 
-2026-11-16 264 → 2026-12-15 264（+0）
+2026-11-17 264 → 2026-12-16 265（+1）
 
 
 ---

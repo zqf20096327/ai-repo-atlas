@@ -1,6 +1,6 @@
 # palindrome-rl/AGENT8088
 
-⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/palindrome-rl/AGENT8088) · [官网](https://palindromerl.com) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/palindrome-rl/AGENT8088) · [官网](https://palindromerl.com) · 组织维护
 
 **面向小模型可靠任务完成的开源 agent 运行框架**
 
@@ -45,12 +45,12 @@ Palindrome Research Labs 开源的 agentic harness，围绕模型处理小模型
 ```mermaid
 xychart-beta
     title "palindrome-rl/AGENT8088 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-16"]
     y-axis "stars" 14 --> 21
     line [15, 16, 17, 18, 19, 20, 20]
 ```
 
-2026-11-16 15 → 2026-12-15 20（+5）
+2026-11-17 15 → 2026-12-16 20（+5）
 
 
 ---

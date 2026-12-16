@@ -1,6 +1,6 @@
 # somastllc/Jun-ds-ml-bootcamp-2026
 
-⭐ 223 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/Jun-ds-ml-bootcamp-2026) · [官网](https://youtu.be/Ln9f16vI67U) · 组织维护
+⭐ 224 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/Jun-ds-ml-bootcamp-2026) · [官网](https://youtu.be/Ln9f16vI67U) · 组织维护
 
 **一个月数据科学与机器学习训练营的课程资料库**
 
@@ -46,12 +46,12 @@ Somast 主办的为期一个月的数据科学与机器学习训练营配套仓�
 ```mermaid
 xychart-beta
     title "somastllc/Jun-ds-ml-bootcamp-2026 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 219 --> 224
-    line [220, 221, 222, 223, 222, 223, 223]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 219 --> 225
+    line [220, 221, 222, 223, 222, 223, 224]
 ```
 
-2026-11-16 220 → 2026-12-15 223（+3）
+2026-11-17 220 → 2026-12-16 224（+4）
 
 
 ---

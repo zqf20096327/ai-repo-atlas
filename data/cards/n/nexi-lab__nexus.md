@@ -1,6 +1,6 @@
 # nexi-lab/nexus
 
-⭐ 196 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nexi-lab/nexus) · [官网](https://nexi-lab.github.io/nexus/) · 组织维护
+⭐ 196 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nexi-lab/nexus) · [官网](https://nexi-lab.github.io/nexus/) · 组织维护
 
 **面向多智能体系统的分布式 VFS 与共享上下文基础设施**
 
@@ -45,12 +45,12 @@ Nexus 是为多智能体系统提供共享存储、权限、消息与协调的�
 ```mermaid
 xychart-beta
     title "nexi-lab/nexus 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-12-05", "2026-12-16"]
     y-axis "stars" 193 --> 197
     line [194, 195, 196, 196]
 ```
 
-2026-11-16 194 → 2026-12-15 196（+2）
+2026-11-17 194 → 2026-12-16 196（+2）
 
 
 ---

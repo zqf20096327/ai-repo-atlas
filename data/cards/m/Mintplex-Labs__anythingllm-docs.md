@@ -1,6 +1,6 @@
 # Mintplex-Labs/anythingllm-docs
 
-⭐ 438 · MDX · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-docs) · [官网](https://docs.anythingllm.com) · 组织维护
+⭐ 439 · MDX · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-docs) · [官网](https://docs.anythingllm.com) · 组织维护
 
 **AnythingLLM 官方文档站点仓库，供本地开发与贡献**
 
@@ -43,13 +43,13 @@ Mintplex Labs 维护的 AnythingLLM 产品文档仓库，基于 Next.js 构建�
 
 ```mermaid
 xychart-beta
-    title "Mintplex-Labs/anythingllm-docs 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15"]
+    title "Mintplex-Labs/anythingllm-docs 星数(近 11 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
     y-axis "stars" 431 --> 440
-    line [432, 434, 435, 436, 437, 438, 439, 438, 439, 438]
+    line [432, 434, 435, 436, 437, 438, 439, 438, 439, 438, 439]
 ```
 
-2026-11-16 432 → 2026-12-15 438（+6）
+2026-11-17 432 → 2026-12-16 439（+7）
 
 
 ---

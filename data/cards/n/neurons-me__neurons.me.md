@@ -1,6 +1,6 @@
 # neurons-me/neurons.me
 
-⭐ 64 · HTML · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/neurons-me/neurons.me) · [官网](https://neurons.me) · 个人维护
+⭐ 64 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/neurons-me/neurons.me) · [官网](https://neurons.me) · 个人维护
 
 **主权身份与联邦计算平台：跨设备语义解析**
 
@@ -40,12 +40,12 @@ neurons.me 自述为主权身份与联邦计算平台，协调跨设备、跨域
 ```mermaid
 xychart-beta
     title "neurons-me/neurons.me 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-16 64 → 2026-12-15 64（+0）
+2026-11-17 64 → 2026-12-16 64（+0）
 
 
 ---

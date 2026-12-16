@@ -1,6 +1,6 @@
 # lunashia/code-generation-skill
 
-⭐ 31 · PowerShell · 推送 2026-06-19 · [GitHub](https://github.com/lunashia/code-generation-skill) · 个人维护 · 中文 README
+⭐ 29 · PowerShell · 推送 2026-06-19 · [GitHub](https://github.com/lunashia/code-generation-skill) · 个人维护 · 中文 README
 
 **供 Codex/Claude 共用的代码生成工作流约束 skill**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lunashia/code-generation-skill 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
     y-axis "stars" 16 --> 32
-    line [17, 31, 31]
+    line [17, 31, 29]
 ```
 
-2026-11-16 17 → 2026-12-15 31（+14）
+2026-11-17 17 → 2026-12-16 29（+12）
 
 
 ---

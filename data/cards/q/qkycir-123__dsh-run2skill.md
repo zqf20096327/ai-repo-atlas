@@ -1,6 +1,6 @@
 # qkycir-123/dsh-run2skill
 
-⭐ 112 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/qkycir-123/dsh-run2skill) · 个人维护 · 中文 README
+⭐ 106 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/qkycir-123/dsh-run2skill) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 会话经验整理成可复用 Skill 的 DSH 插件**
 
@@ -46,12 +46,12 @@ Run2Skill 是 DeepSeek Harness（DSH）的插件，把用户在会话中向 Agen
 ```mermaid
 xychart-beta
     title "qkycir-123/dsh-run2skill 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-15"]
-    y-axis "stars" 108 --> 113
-    line [109, 110, 111, 112, 112]
+    x-axis ["2026-11-17", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-16"]
+    y-axis "stars" 105 --> 113
+    line [109, 110, 111, 112, 106]
 ```
 
-2026-11-16 109 → 2026-12-15 112（+3）
+2026-11-17 109 → 2026-12-16 106（-3）
 
 
 ---

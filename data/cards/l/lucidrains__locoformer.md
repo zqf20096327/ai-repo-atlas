@@ -1,6 +1,6 @@
 # lucidrains/locoformer
 
-⭐ 132 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
+⭐ 133 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
 
 **机器人跨本体运动控制研究库：Transformer-XL 上下文自适应**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/locoformer 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 129 --> 133
-    line [130, 131, 132, 132]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 129 --> 134
+    line [130, 131, 132, 133]
 ```
 
-2026-11-16 130 → 2026-12-15 132（+2）
+2026-11-17 130 → 2026-12-16 133（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # philipperemy/keras-attention
 
-⭐ 2,808 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/philipperemy/keras-attention) · 个人维护
+⭐ 2,807 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/philipperemy/keras-attention) · 个人维护
 
 **Keras 注意力层库：实现 Luong 与 Bahdanau 打分函数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "philipperemy/keras-attention 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-05", "2026-12-15"]
-    y-axis "stars" 2807 --> 2812
-    line [2811, 2809, 2808, 2808]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-05", "2026-12-16"]
+    y-axis "stars" 2806 --> 2812
+    line [2811, 2809, 2808, 2807]
 ```
 
-2026-11-16 2,811 → 2026-12-15 2,808（-3）
+2026-11-17 2,811 → 2026-12-16 2,807（-4）
 
 
 ---

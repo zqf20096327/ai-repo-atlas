@@ -1,6 +1,6 @@
 # miantiao-me/hacker-podcast
 
-⭐ 2,607 · TypeScript · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/miantiao-me/hacker-podcast) · [官网](https://hacker-podcast.agi.li) · 个人维护 · 中文 README
+⭐ 2,608 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/miantiao-me/hacker-podcast) · [官网](https://hacker-podcast.agi.li) · 个人维护 · 中文 README
 
 **每天将 Hacker News 热文转成 AI 中文播客的项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "miantiao-me/hacker-podcast 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 2603 --> 2608
-    line [2605, 2606, 2607, 2606, 2604, 2606, 2605, 2606, 2607, 2607]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 2603 --> 2609
+    line [2605, 2606, 2607, 2606, 2604, 2606, 2605, 2606, 2607, 2608]
 ```
 
-2026-11-16 2,605 → 2026-12-15 2,607（+2）
+2026-11-17 2,605 → 2026-12-16 2,608（+3）
 
 
 ---

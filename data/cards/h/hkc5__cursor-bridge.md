@@ -1,6 +1,6 @@
 # hkc5/cursor-bridge
 
-⭐ 71 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/hkc5/cursor-bridge) · 个人维护
+⭐ 70 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/hkc5/cursor-bridge) · 个人维护
 
 **用 Cursor 订阅后端运行 Claude Code 的 Rust 单二进制代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hkc5/cursor-bridge 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-30", "2026-12-04", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-30", "2026-12-04", "2026-12-12", "2026-12-16"]
     y-axis "stars" 68 --> 72
-    line [71, 70, 69, 70, 71, 71]
+    line [71, 70, 69, 70, 71, 70]
 ```
 
-2026-11-16 71 → 2026-12-15 71（+0）
+2026-11-17 71 → 2026-12-16 70（-1）
 
 
 ---

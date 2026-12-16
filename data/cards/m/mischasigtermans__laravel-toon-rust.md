@@ -1,6 +1,6 @@
 # mischasigtermans/laravel-toon-rust
 
-⭐ 3 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mischasigtermans/laravel-toon-rust) · [官网](https://mischa.sigtermans.me/project/laravel-toon-rust) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mischasigtermans/laravel-toon-rust) · [官网](https://mischa.sigtermans.me/project/laravel-toon-rust) · 个人维护
 
 **Rust 库：将数据编码为 TOON 格式以减少发送给 LLM 的 token**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mischasigtermans/laravel-toon-rust 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 3（+0）
 
 
 ---

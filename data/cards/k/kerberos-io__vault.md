@@ -45,12 +45,12 @@ Kerberos.io 生态的存储组件：将 Kerberos Agent 的录像从本地磁盘�
 ```mermaid
 xychart-beta
     title "kerberos-io/vault 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-16 42 → 2026-12-15 42（+0）
+2026-11-17 42 → 2026-12-16 42（+0）
 
 
 ---

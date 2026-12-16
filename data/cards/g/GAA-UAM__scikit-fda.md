@@ -1,6 +1,6 @@
 # GAA-UAM/scikit-fda
 
-⭐ 359 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/GAA-UAM/scikit-fda) · [官网](https://fda.readthedocs.io) · 组织维护
+⭐ 360 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/GAA-UAM/scikit-fda) · [官网](https://fda.readthedocs.io) · 组织维护
 
 **函数型数据分析（FDA）Python 库：为依赖连续参数的数据提供统计工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GAA-UAM/scikit-fda 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-22", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-12-10", "2026-12-16"]
     y-axis "stars" 357 --> 361
-    line [360, 359, 358, 359, 359]
+    line [360, 359, 358, 359, 360]
 ```
 
-2026-11-16 360 → 2026-12-15 359（-1）
+2026-11-17 360 → 2026-12-16 360（+0）
 
 
 ---

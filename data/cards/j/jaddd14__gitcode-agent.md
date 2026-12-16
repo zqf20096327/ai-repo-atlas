@@ -1,6 +1,6 @@
 # jaddd14/gitcode-agent
 
-⭐ 11 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jaddd14/gitcode-agent) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jaddd14/gitcode-agent) · 个人维护
 
 **本地优先的终端编码 agent：在仓库中读改代码并按权限执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaddd14/gitcode-agent 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 6 --> 12
-    line [7, 9, 10, 11, 11]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 6 --> 13
+    line [7, 9, 10, 11, 12]
 ```
 
-2026-11-16 7 → 2026-12-15 11（+4）
+2026-11-17 7 → 2026-12-16 12（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # abcwyc/MeetMemo
 
-⭐ 62 · Swift · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/abcwyc/MeetMemo) · [官网](https://meetmemo.348580.xyz) · 个人维护 · 中文 README
+⭐ 63 · Swift · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/abcwyc/MeetMemo) · [官网](https://meetmemo.348580.xyz) · 个人维护 · 中文 README
 
 **本地运行的 macOS AI 会议纪要助手：录音转写并生成纪要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abcwyc/MeetMemo 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 57 --> 63
-    line [58, 59, 60, 61, 62, 62]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 57 --> 64
+    line [58, 59, 60, 61, 62, 63]
 ```
 
-2026-11-16 58 → 2026-12-15 62（+4）
+2026-11-17 58 → 2026-12-16 63（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # vercel-labs/vectr
 
-⭐ 113 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/vercel-labs/vectr) · [官网](https://vectr.store/) · 组织维护
+⭐ 112 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/vercel-labs/vectr) · [官网](https://vectr.store/) · 组织维护
 
 **自然语言图片语义搜索的开源应用模板（Vercel 部署）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vercel-labs/vectr 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 112 --> 114
-    line [113, 113]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 111 --> 114
+    line [113, 112]
 ```
 
-2026-11-16 113 → 2026-12-15 113（+0）
+2026-11-17 113 → 2026-12-16 112（-1）
 
 
 ---

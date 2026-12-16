@@ -1,6 +1,6 @@
 # ewhacc/tandem
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ewhacc/tandem) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ewhacc/tandem) · 个人维护
 
 **在工作站 GPU+CPU 协同上以 vLLM 服务 MoE 大模型的推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ewhacc/tandem 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "ewhacc/tandem 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-15 5（+2）
+2026-12-03 3 → 2026-12-16 6（+3）
 
 
 ---

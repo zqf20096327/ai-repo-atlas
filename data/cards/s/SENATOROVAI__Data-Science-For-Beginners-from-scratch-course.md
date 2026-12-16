@@ -1,6 +1,6 @@
 # SENATOROVAI/Data-Science-For-Beginners-from-scratch-course
 
-⭐ 222 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SENATOROVAI/Data-Science-For-Beginners-from-scratch-course) · [官网](https://SenatorovAI.com) · 组织维护
+⭐ 223 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SENATOROVAI/Data-Science-For-Beginners-from-scratch-course) · [官网](https://SenatorovAI.com) · 组织维护
 
 **数据科学从零到中级的学习课程资料库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SENATOROVAI/Data-Science-For-Beginners-from-scratch-course 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-16"]
     y-axis "stars" 216 --> 224
-    line [217, 218, 219, 221, 222, 223, 222, 223, 222, 222]
+    line [217, 218, 219, 221, 222, 223, 222, 223, 222, 223]
 ```
 
-2026-11-16 217 → 2026-12-15 222（+5）
+2026-11-17 217 → 2026-12-16 223（+6）
 
 
 ---

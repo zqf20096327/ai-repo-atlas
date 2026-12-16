@@ -1,6 +1,6 @@
 # kengio/databricks-certification-study-guide
 
-⭐ 94 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kengio/databricks-certification-study-guide) · 个人维护
+⭐ 96 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kengio/databricks-certification-study-guide) · 个人维护
 
 **面向备考者的 Databricks 六项认证开源学习指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kengio/databricks-certification-study-guide 星数(近 15 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 70 --> 96
-    line [72, 74, 76, 77, 78, 79, 82, 85, 86, 88, 89, 90, 91, 92, 94]
+    title "kengio/databricks-certification-study-guide 星数(近 16 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 70 --> 98
+    line [72, 74, 76, 77, 78, 79, 82, 85, 86, 88, 89, 90, 91, 92, 94, 96]
 ```
 
-2026-11-16 72 → 2026-12-15 94（+22）
+2026-11-17 72 → 2026-12-16 96（+24）
 
 
 ---

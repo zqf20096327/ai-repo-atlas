@@ -1,6 +1,6 @@
 # embedding-shapes/one-agent-one-browser
 
-⭐ 230 · Rust · 推送 2026-01-27 · [GitHub](https://github.com/embedding-shapes/one-agent-one-browser) · [官网](https://emsh.cat/one-human-one-agent-one-browser/) · 个人维护
+⭐ 231 · Rust · 推送 2026-01-27 · [GitHub](https://github.com/embedding-shapes/one-agent-one-browser) · [官网](https://emsh.cat/one-human-one-agent-one-browser/) · 个人维护
 
 **由人类与 AI agent 协作从零编写的实验性浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "embedding-shapes/one-agent-one-browser 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-06", "2026-12-15"]
-    y-axis "stars" 227 --> 231
-    line [228, 229, 230, 230]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-06", "2026-12-16"]
+    y-axis "stars" 227 --> 232
+    line [228, 229, 230, 231]
 ```
 
-2026-11-16 228 → 2026-12-15 230（+2）
+2026-11-17 228 → 2026-12-16 231（+3）
 
 
 ---

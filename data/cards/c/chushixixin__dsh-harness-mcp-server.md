@@ -1,6 +1,6 @@
 # chushixixin/dsh-harness-mcp-server
 
-⭐ 17 · TypeScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/chushixixin/dsh-harness-mcp-server) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/chushixixin/dsh-harness-mcp-server) · 个人维护
 
 **把 DeepSeek Harness agent 能力暴露为 MCP 服务器的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chushixixin/dsh-harness-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-16 16 → 2026-12-15 17（+1）
+2026-11-17 16 → 2026-12-16 18（+2）
 
 
 ---

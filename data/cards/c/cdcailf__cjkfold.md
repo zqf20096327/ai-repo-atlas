@@ -1,6 +1,6 @@
 # cdcailf/cjkfold
 
-⭐ 200 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/cdcailf/cjkfold) · 个人维护 · 中文 README
+⭐ 183 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/cdcailf/cjkfold) · 个人维护 · 中文 README
 
 **折叠 PDF 提取中文里的形近异码字符，让文本重新可匹配**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cdcailf/cjkfold 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 185 --> 202
-    line [186, 201, 200, 200]
+    title "cdcailf/cjkfold 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 182 --> 202
+    line [201, 200, 183]
 ```
 
-2026-11-07 186 → 2026-12-15 200（+14）
+2026-11-08 201 → 2026-12-16 183（-18）
 
 
 ---

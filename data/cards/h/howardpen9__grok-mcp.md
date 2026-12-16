@@ -1,6 +1,6 @@
 # howardpen9/grok-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-07-28 · [GitHub](https://github.com/howardpen9/grok-mcp) · [官网](https://www.npmjs.com/package/grok-cli-mcp) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-07-28 · [GitHub](https://github.com/howardpen9/grok-mcp) · [官网](https://www.npmjs.com/package/grok-cli-mcp) · 个人维护 · 中文 README
 
 **让 Claude Code/Cursor 等 MCP 宿主调用 Grok 做代码评审的 MCP 服务器**
 
@@ -45,12 +45,12 @@ MCP 服务器（npm 包 grok-cli-mcp），把 xAI Grok 接入 Claude Code、Curs
 ```mermaid
 xychart-beta
     title "howardpen9/grok-mcp 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-16 11 → 2026-12-15 13（+2）
+2026-11-17 11 → 2026-12-16 14（+3）
 
 
 ---

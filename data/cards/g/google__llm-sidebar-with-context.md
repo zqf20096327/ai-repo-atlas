@@ -1,6 +1,6 @@
 # google/llm-sidebar-with-context
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google/llm-sidebar-with-context) · 组织维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google/llm-sidebar-with-context) · 组织维护
 
 **浏览器侧边栏扩展：以多标签页为上下文与 LLM 对话**
 
@@ -46,12 +46,12 @@ Chrome 扩展，在侧边栏中与 Gemini、本地 Ollama 或 OpenRouter 模型�
 ```mermaid
 xychart-beta
     title "google/llm-sidebar-with-context 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-16 36 → 2026-12-15 37（+1）
+2026-11-17 36 → 2026-12-16 38（+2）
 
 
 ---

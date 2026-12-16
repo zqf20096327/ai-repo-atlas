@@ -1,6 +1,6 @@
 # microsoft/byol
 
-⭐ 16 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/microsoft/byol) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/microsoft/byol) · 组织维护
 
 **微软工具包：把低资源语言适配进 LLM 的全流程框架**
 
@@ -45,12 +45,12 @@ BYOL 面向低资源与极低资源语言，提供从语言数字资源评估、
 ```mermaid
 xychart-beta
     title "microsoft/byol 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-16 16 → 2026-12-15 16（+0）
+2026-11-17 16 → 2026-12-16 17（+1）
 
 
 ---

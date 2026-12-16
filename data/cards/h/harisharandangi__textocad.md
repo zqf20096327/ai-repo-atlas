@@ -1,6 +1,6 @@
 # harisharandangi/textocad
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/harisharandangi/textocad) · [官网](https://textocad.com) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/harisharandangi/textocad) · [官网](https://textocad.com) · 个人维护
 
 **给工程师/创客：英文描述生成可编辑参数化 CAD 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "harisharandangi/textocad 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-15"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-16"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-16 5 → 2026-12-15 6（+1）
+2026-11-17 5 → 2026-12-16 7（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # VT777/pageindex-chat-studio
 
-⭐ 41 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/VT777/pageindex-chat-studio) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/VT777/pageindex-chat-studio) · 个人维护 · 中文 README
 
 **AI 文档工作台：复杂文档结构化索引与带引用溯源的问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VT777/pageindex-chat-studio 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 29 --> 42
+    line [41, 30]
 ```
 
-2026-11-16 41 → 2026-12-15 41（+0）
+2026-11-17 41 → 2026-12-16 30（-11）
 
 
 ---

@@ -1,6 +1,6 @@
 # plingjs/pling
 
-⭐ 126 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
+⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
 **给 Web 应用声明 agent 能力边界的开放接口层**
 
@@ -46,12 +46,12 @@ Pling 提供 Web 应用与 agent 运行时之间的受控接口层：应用主�
 ```mermaid
 xychart-beta
     title "plingjs/pling 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 125 --> 127
-    line [126, 126]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 122 --> 127
+    line [126, 123]
 ```
 
-2026-11-16 126 → 2026-12-15 126（+0）
+2026-11-17 126 → 2026-12-16 123（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # pratikgx/local-ai-field-notes
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/pratikgx/local-ai-field-notes) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pratikgx/local-ai-field-notes) · 个人维护
 
 **个人本地 AI 运行日志与基准脚本：给非工程师的笔记集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pratikgx/local-ai-field-notes 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 11 --> 24
-    line [12, 13, 16, 17, 20, 21, 22, 23]
+    title "pratikgx/local-ai-field-notes 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 11 --> 25
+    line [12, 13, 16, 17, 20, 21, 22, 23, 24]
 ```
 
-2026-11-16 12 → 2026-12-15 23（+11）
+2026-11-17 12 → 2026-12-16 24（+12）
 
 
 ---

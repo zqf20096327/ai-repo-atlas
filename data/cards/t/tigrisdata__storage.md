@@ -1,6 +1,6 @@
 # tigrisdata/storage
 
-⭐ 96 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tigrisdata/storage) · [官网](https://www.tigrisdata.com) · 组织维护
+⭐ 96 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tigrisdata/storage) · [官网](https://www.tigrisdata.com) · 组织维护
 
 **Tigris 对象存储的 JavaScript/TypeScript SDK 合集（含 AI agent 工具）**
 
@@ -46,12 +46,12 @@ Tigris 是全球分布式、S3 兼容的对象存储服务，本 monorepo 收录
 ```mermaid
 xychart-beta
     title "tigrisdata/storage 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-09", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-09", "2026-12-16"]
     y-axis "stars" 93 --> 97
     line [94, 95, 96, 96]
 ```
 
-2026-11-16 94 → 2026-12-15 96（+2）
+2026-11-17 94 → 2026-12-16 96（+2）
 
 
 ---

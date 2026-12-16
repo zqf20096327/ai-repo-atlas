@@ -1,6 +1,6 @@
 # fxerkan/concealer
 
-⭐ 18 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/fxerkan/concealer) · [官网](https://fxerkan.github.io/concealer/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fxerkan/concealer) · [官网](https://fxerkan.github.io/concealer/) · 个人维护
 
 **本地优先的密钥管理器，让 AI agent 用密钥而不见明文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fxerkan/concealer 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-06", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-06", "2026-12-16"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-16 16 → 2026-12-15 18（+2）
+2026-11-17 16 → 2026-12-16 18（+2）
 
 
 ---

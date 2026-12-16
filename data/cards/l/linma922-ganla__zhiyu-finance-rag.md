@@ -1,6 +1,6 @@
 # linma922-ganla/zhiyu-finance-rag
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/linma922-ganla/zhiyu-finance-rag) · [官网](https://www.zhihu.com/project/detail/30901) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/linma922-ganla/zhiyu-finance-rag) · [官网](https://www.zhihu.com/project/detail/30901) · 个人维护 · 中文 README
 
 **本地运行的中文财经快讯问答系统，带引用与日期核验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linma922-ganla/zhiyu-finance-rag 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 6（+3）
 
 
 ---

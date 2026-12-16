@@ -1,6 +1,6 @@
 # TileAreaNurture/Flux-Local-Ai
 
-⭐ 81 · 推送 2026-12-09 · [GitHub](https://github.com/TileAreaNurture/Flux-Local-Ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 便携打包的本地配置工具：热键与配置文件管理**
 

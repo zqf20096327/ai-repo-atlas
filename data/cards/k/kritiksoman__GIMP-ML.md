@@ -1,6 +1,6 @@
 # kritiksoman/GIMP-ML
 
-⭐ 1,556 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/kritiksoman/GIMP-ML) · [官网](https://kritiksoman.github.io/GIMP-ML-Docs/guide.html) · 个人维护
+⭐ 1,555 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/kritiksoman/GIMP-ML) · [官网](https://kritiksoman.github.io/GIMP-ML-Docs/guide.html) · 个人维护
 
 **在 GIMP 3 中调用 Gemini 生成和编辑图像的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kritiksoman/GIMP-ML 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-16"]
     y-axis "stars" 1554 --> 1558
-    line [1556, 1555, 1556, 1557, 1556, 1556]
+    line [1556, 1555, 1556, 1557, 1556, 1555]
 ```
 
-2026-11-16 1,556 → 2026-12-15 1,556（+0）
+2026-11-17 1,556 → 2026-12-16 1,555（-1）
 
 
 ---

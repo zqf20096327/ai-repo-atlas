@@ -1,6 +1,6 @@
 # open-webui/computer
 
-⭐ 773 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/open-webui/computer) · [官网](https://openwebui.com/computer) · 组织维护
+⭐ 774 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/open-webui/computer) · [官网](https://openwebui.com/computer) · 组织维护
 
 **在浏览器中远程操作自己机器的文件与终端工作区**
 
@@ -45,12 +45,12 @@ Open WebUI Computer（命令名 cptr）以 pip 包形式提供，在本地机器
 ```mermaid
 xychart-beta
     title "open-webui/computer 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 765 --> 774
-    line [766, 768, 769, 770, 771, 772, 773, 773]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 765 --> 775
+    line [766, 768, 769, 770, 771, 772, 773, 774]
 ```
 
-2026-11-16 766 → 2026-12-15 773（+7）
+2026-11-17 766 → 2026-12-16 774（+8）
 
 
 ---

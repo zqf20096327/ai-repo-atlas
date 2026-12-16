@@ -1,6 +1,6 @@
 # vulgar-sir/superbot
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/vulgar-sir/superbot) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/vulgar-sir/superbot) · 个人维护 · 中文 README
 
 **自托管多 Agent 协作平台：机器人共享房间、团队、工具与记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vulgar-sir/superbot 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-15 3（+0）
+2026-12-10 3 → 2026-12-16 4（+1）
 
 
 ---

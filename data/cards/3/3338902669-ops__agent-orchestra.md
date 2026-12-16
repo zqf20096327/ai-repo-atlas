@@ -1,6 +1,6 @@
 # 3338902669-ops/agent-orchestra
 
-⭐ 93 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/3338902669-ops/agent-orchestra) · 个人维护 · 中文 README
+⭐ 88 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/3338902669-ops/agent-orchestra) · 个人维护 · 中文 README
 
 **多智能体协作治理协议：以代码强制八类契约与验证门**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "3338902669-ops/agent-orchestra 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 92 --> 95
-    line [94, 93, 93]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 87 --> 95
+    line [94, 93, 88]
 ```
 
-2026-11-16 94 → 2026-12-15 93（-1）
+2026-11-17 94 → 2026-12-16 88（-6）
 
 
 ---

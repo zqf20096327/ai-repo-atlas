@@ -1,6 +1,6 @@
 # aartiq/nowaikit
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
+⭐ 21 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
 
 **连接 AI 客户端与 ServiceNow 的 MCP 服务器（500+ 工具）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aartiq/nowaikit 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-16 18 → 2026-12-15 20（+2）
+2026-11-17 18 → 2026-12-16 21（+3）
 
 
 ---

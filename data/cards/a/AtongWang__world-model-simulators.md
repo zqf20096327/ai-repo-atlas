@@ -1,6 +1,6 @@
 # AtongWang/world-model-simulators
 
-⭐ 25 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/AtongWang/world-model-simulators) · [官网](https://arxiv.org/abs/2608.23070) · 个人维护
+⭐ 26 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/AtongWang/world-model-simulators) · [官网](https://arxiv.org/abs/2608.23070) · 个人维护
 
 **生成式世界模型论文清单：200 篇按 8 类模拟能力组织**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AtongWang/world-model-simulators 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-15"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-16"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-16 23 → 2026-12-15 25（+2）
+2026-11-17 23 → 2026-12-16 26（+3）
 
 
 ---

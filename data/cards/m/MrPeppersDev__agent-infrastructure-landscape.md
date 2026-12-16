@@ -1,6 +1,6 @@
 # MrPeppersDev/agent-infrastructure-landscape
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/MrPeppersDev/agent-infrastructure-landscape) · [官网](https://mrpeppersdev.github.io/agent-infrastructure-landscape/) · 个人维护
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MrPeppersDev/agent-infrastructure-landscape) · [官网](https://mrpeppersdev.github.io/agent-infrastructure-landscape/) · 个人维护
 
 **为构建 agent 系统的开发者提供带引证的基础设施选型目录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MrPeppersDev/agent-infrastructure-landscape 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-15 10（+0）
+2026-12-12 10 → 2026-12-16 10（+0）
 
 
 ---

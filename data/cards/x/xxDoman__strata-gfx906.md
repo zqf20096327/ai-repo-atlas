@@ -1,6 +1,6 @@
 # xxDoman/strata-gfx906
 
-⭐ 35 · Shell · MIT · 推送 2026-11-22 · [GitHub](https://github.com/xxDoman/strata-gfx906) · [官网](https://hub.docker.com/r/xxdoman/strata-mi50) · 个人维护
+⭐ 36 · Shell · MIT · 推送 2026-11-22 · [GitHub](https://github.com/xxDoman/strata-gfx906) · [官网](https://hub.docker.com/r/xxdoman/strata-mi50) · 个人维护
 
 **在 AMD MI50/MI60/Radeon VII 上通过 Docker 运行 Strata 推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xxDoman/strata-gfx906 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 26 --> 36
-    line [27, 28, 29, 30, 31, 32, 33, 34, 35]
+    title "xxDoman/strata-gfx906 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 26 --> 37
+    line [27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-16 27 → 2026-12-15 35（+8）
+2026-11-17 27 → 2026-12-16 36（+9）
 
 
 ---

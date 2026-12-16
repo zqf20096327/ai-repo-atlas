@@ -1,6 +1,6 @@
 # Biohub/VisCy
 
-⭐ 108 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/Biohub/VisCy) · [官网](https://biohub.github.io/VisCy/) · 组织维护
+⭐ 110 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/Biohub/VisCy) · [官网](https://biohub.github.io/VisCy/) · 组织维护
 
 **单细胞表型分析显微镜图像的深度学习视觉模型管线**
 
@@ -45,12 +45,12 @@ VisCy 是用于训练与部署计算机视觉模型的深度学习管线，面�
 ```mermaid
 xychart-beta
     title "Biohub/VisCy 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 107 --> 110
-    line [109, 108, 108]
+    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 107 --> 111
+    line [109, 108, 110]
 ```
 
-2026-11-16 109 → 2026-12-15 108（-1）
+2026-11-17 109 → 2026-12-16 110（+1）
 
 
 ---

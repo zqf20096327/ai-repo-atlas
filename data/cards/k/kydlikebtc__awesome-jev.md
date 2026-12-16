@@ -1,6 +1,6 @@
 # kydlikebtc/awesome-jev
 
-⭐ 466 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护
+⭐ 456 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护
 
 **基于 Jev 决策模型的产品发布榜与公开示例目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kydlikebtc/awesome-jev 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 449 --> 619
-    line [602, 603, 605, 463, 464, 465, 466, 466]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 442 --> 619
+    line [602, 603, 605, 463, 464, 465, 466, 456]
 ```
 
-2026-11-16 602 → 2026-12-15 466（-136）
+2026-11-17 602 → 2026-12-16 456（-146）
 
 
 ---

@@ -1,6 +1,6 @@
 # 8b-is/smart-tree
 
-⭐ 274 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/8b-is/smart-tree) · [官网](https://s.8b.is/q/3PNnlY6jT) · 个人维护
+⭐ 273 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/8b-is/smart-tree) · [官网](https://s.8b.is/q/3PNnlY6jT) · 个人维护
 
 **AI 原生目录分析与压缩工具，为 AI Agent 提供 50+ MCP 工具**
 
@@ -46,12 +46,12 @@ Rust 编写的目录分析工具，自称较传统 tree 快 10–24 倍，输出
 ```mermaid
 xychart-beta
     title "8b-is/smart-tree 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 273 --> 276
-    line [274, 275, 274, 274]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 272 --> 276
+    line [274, 275, 274, 273]
 ```
 
-2026-11-16 274 → 2026-12-15 274（+0）
+2026-11-17 274 → 2026-12-16 273（-1）
 
 
 ---

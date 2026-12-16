@@ -1,6 +1,6 @@
 # mist-medical/MIST
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mist-medical/MIST) · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mist-medical/MIST) · 组织维护
 
 **给医学影像研究者用的 3D 分割端到端训练与推理框架**
 
@@ -46,12 +46,12 @@ MIST 覆盖从原始 NIfTI 文件到训练完成模型与评估预测的完整�
 ```mermaid
 xychart-beta
     title "mist-medical/MIST 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-03", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-25", "2026-12-03", "2026-12-16"]
     y-axis "stars" 55 --> 59
-    line [58, 56, 57, 57]
+    line [58, 56, 57, 58]
 ```
 
-2026-11-16 58 → 2026-12-15 57（-1）
+2026-11-17 58 → 2026-12-16 58（+0）
 
 
 ---

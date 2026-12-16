@@ -1,6 +1,6 @@
 # sepiablue-ai/ComfyUI-MossPanelDataset
 
-⭐ 46 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-MossPanelDataset) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-MossPanelDataset) · 组织维护
 
 **给 MOSS-Image 漫画创作者的 ComfyUI 自定义节点：从见本选分镜再填人物台词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sepiablue-ai/ComfyUI-MossPanelDataset 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-11-17", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-16 43 → 2026-12-15 46（+3）
+2026-11-17 43 → 2026-12-16 47（+4）
 
 
 ---

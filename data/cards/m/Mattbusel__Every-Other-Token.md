@@ -1,6 +1,6 @@
 # Mattbusel/Every-Other-Token
 
-⭐ 33 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Mattbusel/Every-Other-Token) · [官网](https://mattbusel.github.io/Every-Other-Token/) · 个人维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Mattbusel/Every-Other-Token) · [官网](https://mattbusel.github.io/Every-Other-Token/) · 个人维护 · 中文 README
 
 **CLI 工具：实时查看 LLM 对每个 token 的置信度**
 
@@ -45,12 +45,12 @@ Rust 编写的命令行工具与单一二进制，流式输出时逐 token 显�
 ```mermaid
 xychart-beta
     title "Mattbusel/Every-Other-Token 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-12-12", "2026-12-16"]
     y-axis "stars" 26 --> 34
     line [27, 29, 31, 32, 33, 33]
 ```
 
-2026-11-16 27 → 2026-12-15 33（+6）
+2026-11-17 27 → 2026-12-16 33（+6）
 
 
 ---

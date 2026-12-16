@@ -1,6 +1,6 @@
 # dropshelf/dropshelf
 
-⭐ 36 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/dropshelf/dropshelf) · [官网](https://dropshelf.ai) · 组织维护
+⭐ 41 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dropshelf/dropshelf) · [官网](https://dropshelf.ai) · 组织维护
 
 **自托管的 agent 产物发布平台：集中存放、分享与迭代 agent 产出**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dropshelf/dropshelf 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 19 --> 37
-    line [20, 29, 33, 36]
+    title "dropshelf/dropshelf 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 18 --> 43
+    line [20, 29, 33, 36, 41]
 ```
 
-2026-12-12 20 → 2026-12-15 36（+16）
+2026-12-12 20 → 2026-12-16 41（+21）
 
 
 ---

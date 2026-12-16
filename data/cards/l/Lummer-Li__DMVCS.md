@@ -1,6 +1,6 @@
 # Lummer-Li/DMVCS
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/Lummer-Li/DMVCS) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/Lummer-Li/DMVCS) · 组织维护
 
 **面向研究者的多视图聚类论文官方实现（TKDE 2026）**
 
@@ -46,12 +46,12 @@ DMVCS 论文的官方代码实现，发表于 IEEE TKDE 2026，作者来自北�
 ```mermaid
 xychart-beta
     title "Lummer-Li/DMVCS 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-16 12 → 2026-12-15 12（+0）
+2026-11-17 12 → 2026-12-16 13（+1）
 
 
 ---

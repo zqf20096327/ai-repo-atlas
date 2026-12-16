@@ -1,6 +1,6 @@
 # rdh9616/ComfyUI-Open-H3-Regenerate
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/rdh9616/ComfyUI-Open-H3-Regenerate) · 个人维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/rdh9616/ComfyUI-Open-H3-Regenerate) · 个人维护
 
 **ComfyUI 节点包：用 NVIDIA Open-H3 在 3 步内重生成视频草稿至高分辨率**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rdh9616/ComfyUI-Open-H3-Regenerate 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 48 --> 59
-    line [49, 50, 51, 53, 54, 55, 56, 57, 58]
+    title "rdh9616/ComfyUI-Open-H3-Regenerate 星数(近 10 点)"
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 48 --> 60
+    line [49, 50, 51, 53, 54, 55, 56, 57, 58, 59]
 ```
 
-2026-11-16 49 → 2026-12-15 58（+9）
+2026-11-17 49 → 2026-12-16 59（+10）
 
 
 ---

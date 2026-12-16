@@ -1,6 +1,6 @@
 # alvarolorentedev/opencode-taskfeed
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/alvarolorentedev/opencode-taskfeed) · [官网](https://www.npmjs.com/package/@alvarolorentedev/opencode-taskfeed) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alvarolorentedev/opencode-taskfeed) · [官网](https://www.npmjs.com/package/@alvarolorentedev/opencode-taskfeed) · 个人维护
 
 **把 GitHub issue 转成 AI 编码 agent 任务并产出待审 PR 的 OpenCode 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvarolorentedev/opencode-taskfeed 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
+    x-axis ["2026-12-13", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-15 3（+0）
+2026-12-13 3 → 2026-12-16 3（+0）
 
 
 ---

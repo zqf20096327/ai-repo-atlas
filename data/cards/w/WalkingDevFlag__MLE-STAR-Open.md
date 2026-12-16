@@ -45,12 +45,12 @@ MLE-STAR 的非官方、去 Google 依赖重实现：多阶段 agent 管线覆�
 ```mermaid
 xychart-beta
     title "WalkingDevFlag/MLE-STAR-Open 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-16 35 → 2026-12-15 35（+0）
+2026-11-17 35 → 2026-12-16 35（+0）
 
 
 ---

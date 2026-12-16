@@ -1,6 +1,6 @@
 # dashscope/dashscope-sdk-python
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dashscope/dashscope-sdk-python) · [官网](https://dashscope.github.io/dashscope-sdk-python/) · 组织维护 · 中文 README
+⭐ 85 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dashscope/dashscope-sdk-python) · [官网](https://dashscope.github.io/dashscope-sdk-python/) · 组织维护 · 中文 README
 
 **阿里云百炼（DashScope）官方 Python SDK 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dashscope/dashscope-sdk-python 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-16"]
     y-axis "stars" 80 --> 86
     line [81, 82, 83, 84, 85, 85]
 ```
 
-2026-11-16 81 → 2026-12-15 85（+4）
+2026-11-17 81 → 2026-12-16 85（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # girijesh-ai/ai-interview-codex
 
-⭐ 546 · Python · 推送 2026-01-16 · [GitHub](https://github.com/girijesh-ai/ai-interview-codex) · 个人维护
+⭐ 547 · Python · 推送 2026-01-16 · [GitHub](https://github.com/girijesh-ai/ai-interview-codex) · 个人维护
 
 **ML/AI 工程岗面试备考资料库：从算法到 LLM 系统设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "girijesh-ai/ai-interview-codex 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 539 --> 547
-    line [540, 541, 542, 543, 544, 546, 546]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-16"]
+    y-axis "stars" 539 --> 548
+    line [540, 541, 542, 543, 544, 546, 547]
 ```
 
-2026-11-16 540 → 2026-12-15 546（+6）
+2026-11-17 540 → 2026-12-16 547（+7）
 
 
 ---

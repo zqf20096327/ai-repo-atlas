@@ -1,6 +1,6 @@
 # 05yuki/deepseek-v4.1-flash-1017-ktransformers
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/05yuki/deepseek-v4.1-flash-1017-ktransformers) · [官网](https://github.com/05yuki/yuzuri-deepseek-v4.1-flash-1017) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/05yuki/deepseek-v4.1-flash-1017-ktransformers) · [官网](https://github.com/05yuki/yuzuri-deepseek-v4.1-flash-1017) · 个人维护
 
 **单机部署 DeepSeek-V4.1-Flash-1017 的 CPU/GPU 混合推理脚本集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "05yuki/deepseek-v4.1-flash-1017-ktransformers 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 12
-    line [3, 4, 5, 7, 9, 8, 10, 11]
+    title "05yuki/deepseek-v4.1-flash-1017-ktransformers 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 7, 9, 8, 10, 11, 12]
 ```
 
-2026-11-01 3 → 2026-12-15 11（+8）
+2026-11-02 3 → 2026-12-16 12（+9）
 
 
 ---

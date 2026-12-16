@@ -1,6 +1,6 @@
 # leptonai/leptonai
 
-⭐ 2,827 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/leptonai/leptonai) · [官网](https://lepton.ai/) · 组织维护
+⭐ 2,828 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/leptonai/leptonai) · [官网](https://lepton.ai/) · 组织维护
 
 **NVIDIA DGX Cloud Lepton 平台的 Python 库与 lep CLI**
 
@@ -46,13 +46,13 @@ LeptonAI Python 库与 lep 命令行工具，用于从 Python 和终端操作 NV
 
 ```mermaid
 xychart-beta
-    title "leptonai/leptonai 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 2824 --> 2828
-    line [2826, 2827, 2826, 2825, 2826, 2825, 2827]
+    title "leptonai/leptonai 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 2824 --> 2829
+    line [2826, 2827, 2826, 2825, 2826, 2825, 2827, 2828]
 ```
 
-2026-11-16 2,826 → 2026-12-15 2,827（+1）
+2026-11-17 2,826 → 2026-12-16 2,828（+2）
 
 
 ---

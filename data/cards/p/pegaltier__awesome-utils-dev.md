@@ -1,6 +1,6 @@
 # pegaltier/awesome-utils-dev
 
-⭐ 312 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/pegaltier/awesome-utils-dev) · 个人维护
+⭐ 313 · JavaScript · 推送 2026-12-14 · [GitHub](https://github.com/pegaltier/awesome-utils-dev) · 个人维护
 
 **面向开发者的 IT 工具与资源策展清单**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "pegaltier/awesome-utils-dev 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15"]
+    title "pegaltier/awesome-utils-dev 星数(近 9 点)"
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
     y-axis "stars" 309 --> 314
-    line [311, 310, 311, 312, 313, 312, 311, 312]
+    line [311, 310, 311, 312, 313, 312, 311, 312, 313]
 ```
 
-2026-11-16 311 → 2026-12-15 312（+1）
+2026-11-17 311 → 2026-12-16 313（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # esterhuizen/opensidekick
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
 
 **供用户自带任意 LLM 的 Chrome 开源浏览器操作 Agent 侧边栏扩展**
 
@@ -46,12 +46,12 @@ MV3 Chrome 扩展，在侧边栏提供感知当前页面的对话与代理式浏
 ```mermaid
 xychart-beta
     title "esterhuizen/opensidekick 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-06", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-17", "2026-11-21", "2026-12-06", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-16 18 → 2026-12-15 21（+3）
+2026-11-17 18 → 2026-12-16 22（+4）
 
 
 ---

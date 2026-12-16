@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-precedentes-vinculantes
 
-⭐ 3 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-precedentes-vinculantes) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-precedentes-vinculantes) · [官网](https://jurisforce.com.br) · 组织维护
 
 **面向法律研究与 RAG 的巴西司法判例与 súmula 结构化数据集**
 
@@ -46,12 +46,12 @@ JurisForce 维护的巴西约束性判例数据集，收录 68 个法院的 17,2
 ```mermaid
 xychart-beta
     title "JurisForce/jurisforce-precedentes-vinculantes 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

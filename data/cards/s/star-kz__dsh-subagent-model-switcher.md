@@ -1,6 +1,6 @@
 # star-kz/dsh-subagent-model-switcher
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/star-kz/dsh-subagent-model-switcher) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/star-kz/dsh-subagent-model-switcher) · 个人维护 · 中文 README
 
 **DSH 子 agent 会话的模型与思考强度切换插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "star-kz/dsh-subagent-model-switcher 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-15"]
+    x-axis ["2026-11-23", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-12-15 3（+0）
+2026-11-23 3 → 2026-12-16 3（+0）
 
 
 ---

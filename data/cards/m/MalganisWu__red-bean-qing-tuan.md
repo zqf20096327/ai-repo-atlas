@@ -1,6 +1,6 @@
 # MalganisWu/red-bean-qing-tuan
 
-⭐ 95 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/MalganisWu/red-bean-qing-tuan) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/MalganisWu/red-bean-qing-tuan) · 个人维护 · 中文 README
 
 **可嵌入的 TypeScript Agent Runtime：model→tool 循环与 checkpoint**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MalganisWu/red-bean-qing-tuan 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 91 --> 96
+    line [95, 92]
 ```
 
-2026-11-16 95 → 2026-12-15 95（+0）
+2026-11-17 95 → 2026-12-16 92（-3）
 
 
 ---

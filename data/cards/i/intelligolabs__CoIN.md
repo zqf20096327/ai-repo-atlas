@@ -45,12 +45,12 @@ ICCV 2025 论文 'Collaborative Instance Object Navigation' 的官方代码库�
 ```mermaid
 xychart-beta
     title "intelligolabs/CoIN 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-16 33 → 2026-12-15 33（+0）
+2026-11-17 33 → 2026-12-16 33（+0）
 
 
 ---

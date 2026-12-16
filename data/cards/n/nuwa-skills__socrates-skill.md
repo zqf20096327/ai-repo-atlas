@@ -1,6 +1,6 @@
 # nuwa-skills/socrates-skill
 
-⭐ 18 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/socrates-skill) · 个人维护 · 中文 README
+⭐ 19 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/socrates-skill) · 个人维护 · 中文 README
 
 **苏格拉底人设的 Agent Skill：提供可运行的批判性提问框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nuwa-skills/socrates-skill 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-09", "2026-12-15"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-09", "2026-12-16"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-16 16 → 2026-12-15 18（+2）
+2026-11-17 16 → 2026-12-16 19（+3）
 
 
 ---

@@ -46,13 +46,13 @@ PenAI Workbench 是 PenAI 自动化渗透测试系统的开源操作端：React 
 
 ```mermaid
 xychart-beta
-    title "penai-sec/penai-workbench 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    title "penai-sec/penai-workbench 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-12 4 → 2026-12-15 6（+2）
+2026-12-12 4 → 2026-12-16 6（+2）
 
 
 ---

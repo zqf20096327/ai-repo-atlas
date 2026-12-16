@@ -46,12 +46,12 @@ Hugging Face 维护的分词器（tokenizer）性能基准：一个引擎一个�
 ```mermaid
 xychart-beta
     title "huggingface/tokbench 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-16 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jiripolasek/RegistryEditor
 
-⭐ 29 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jiripolasek/RegistryEditor) · [官网](http://registryeditor.jiripolasek.com/) · 个人维护
+⭐ 31 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jiripolasek/RegistryEditor) · [官网](http://registryeditor.jiripolasek.com/) · 个人维护
 
 **面向 Windows 管理员的现代化注册表编辑器，含 AI 代理聊天**
 
@@ -46,12 +46,12 @@ Windows 注册表编辑器，提供标签页浏览、跨窗口拖拽、编辑撤
 ```mermaid
 xychart-beta
     title "jiripolasek/RegistryEditor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 28 --> 32
+    line [29, 31]
 ```
 
-2026-12-14 29 → 2026-12-15 29（+0）
+2026-12-14 29 → 2026-12-16 31（+2）
 
 
 ---

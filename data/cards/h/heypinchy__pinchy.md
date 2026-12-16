@@ -1,6 +1,6 @@
 # heypinchy/pinchy
 
-⭐ 194 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/heypinchy/pinchy) · [官网](https://heypinchy.com) · 个人维护
+⭐ 194 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/heypinchy/pinchy) · [官网](https://heypinchy.com) · 个人维护
 
 **企业自托管 AI agent 平台：为 OpenClaw 加权限与审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heypinchy/pinchy 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-16"]
     y-axis "stars" 191 --> 195
     line [192, 193, 192, 193, 194, 194]
 ```
 
-2026-11-16 192 → 2026-12-15 194（+2）
+2026-11-17 192 → 2026-12-16 194（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # VedanthB/context7-cli
 
-⭐ 22 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/VedanthB/context7-cli) · [官网](https://vedanthb.github.io/context7-cli/) · 个人维护
+⭐ 22 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/VedanthB/context7-cli) · [官网](https://vedanthb.github.io/context7-cli/) · 个人维护
 
 **在终端获取最新版库文档的 Context7 CLI，无需 MCP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VedanthB/context7-cli 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-16 22 → 2026-12-15 22（+0）
+2026-11-17 22 → 2026-12-16 22（+0）
 
 
 ---

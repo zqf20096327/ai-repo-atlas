@@ -1,6 +1,6 @@
 # IBM/cpex
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/IBM/cpex) · [官网](https://contextforge-org.github.io/cpex) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/IBM/cpex) · [官网](https://contextforge-org.github.io/cpex) · 组织维护
 
 **AI agent 的策略执行运行时：拦截并管控每次能力调用**
 
@@ -47,12 +47,12 @@ CPEX 是一个策略执行运行时，充当 agent 与其调用的每项能力�
 ```mermaid
 xychart-beta
     title "IBM/cpex 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-15"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-13", "2026-12-16"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-13 16 → 2026-12-15 16（+0）
+2026-12-13 16 → 2026-12-16 17（+1）
 
 
 ---

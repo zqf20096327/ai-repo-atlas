@@ -1,6 +1,6 @@
 # Umair706/amazon-omniscient
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/Umair706/amazon-omniscient) · 个人维护
+⭐ 60 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/Umair706/amazon-omniscient) · 个人维护
 
 **自托管的 Amazon FBA 选品研究引擎：选品评分与利润测算**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Umair706/amazon-omniscient 星数(近 7 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-15"]
-    y-axis "stars" 50 --> 60
-    line [51, 52, 53, 54, 55, 58, 59]
+    title "Umair706/amazon-omniscient 星数(近 8 点)"
+    x-axis ["2026-11-17", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 50 --> 61
+    line [51, 52, 53, 54, 55, 58, 59, 60]
 ```
 
-2026-11-16 51 → 2026-12-15 59（+8）
+2026-11-17 51 → 2026-12-16 60（+9）
 
 
 ---

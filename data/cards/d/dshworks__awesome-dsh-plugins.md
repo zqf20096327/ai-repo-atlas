@@ -1,6 +1,6 @@
 # dshworks/awesome-dsh-plugins
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件/技能的开源数据化注册表**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dshworks/awesome-dsh-plugins 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-25", "2026-12-10", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-12-10", "2026-12-13", "2026-12-16"]
     y-axis "stars" 34 --> 40
     line [35, 36, 37, 38, 39, 39]
 ```
 
-2026-11-16 35 → 2026-12-15 39（+4）
+2026-11-17 35 → 2026-12-16 39（+4）
 
 
 ---

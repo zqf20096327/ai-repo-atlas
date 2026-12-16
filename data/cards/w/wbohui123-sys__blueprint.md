@@ -1,6 +1,6 @@
 # wbohui123-sys/blueprint
 
-⭐ 63 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/wbohui123-sys/blueprint) · [官网](https://github.com/wbohui123-sys/blueprint/releases/latest) · 个人维护 · 中文 README
+⭐ 73 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/wbohui123-sys/blueprint) · [官网](https://github.com/wbohui123-sys/blueprint/releases/latest) · 个人维护 · 中文 README
 
 **可视化多智能体系统：一句话生成并指挥 AI 团队完成任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wbohui123-sys/blueprint 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 17 --> 67
-    line [22, 21, 22, 42, 63]
+    title "wbohui123-sys/blueprint 星数(近 6 点)"
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 16 --> 78
+    line [22, 21, 22, 42, 63, 73]
 ```
 
-2026-11-16 22 → 2026-12-15 63（+41）
+2026-11-17 22 → 2026-12-16 73（+51）
 
 
 ---

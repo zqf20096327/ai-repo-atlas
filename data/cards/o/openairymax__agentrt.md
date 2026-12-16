@@ -1,6 +1,6 @@
 # openairymax/agentrt
 
-⭐ 1,241 · C · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/openairymax/agentrt) · [官网](https://atomgit.com/openairymax) · 组织维护 · 中文 README
+⭐ 1,194 · C · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/openairymax/agentrt) · [官网](https://atomgit.com/openairymax) · 组织维护 · 中文 README
 
 **AgentRT 仓库的 CI/CD 与多平台发布工程文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openairymax/agentrt 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15"]
-    y-axis "stars" 1240 --> 1245
-    line [1242, 1243, 1242, 1243, 1244, 1242, 1241, 1241]
+    x-axis ["2026-11-17", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
+    y-axis "stars" 1189 --> 1249
+    line [1242, 1243, 1242, 1243, 1244, 1242, 1241, 1194]
 ```
 
-2026-11-16 1,242 → 2026-12-15 1,241（-1）
+2026-11-17 1,242 → 2026-12-16 1,194（-48）
 
 
 ---

@@ -1,6 +1,6 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 3,133 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
+⭐ 3,388 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
 **浏览器里的 Live2D 工作室：设定图拆层、面捕驱动虚拟形象**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Misakago/langcore-live2d-studio 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 420 --> 3379
-    line [666, 2092, 2719, 2963, 3133]
+    title "Misakago/langcore-live2d-studio 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 394 --> 3660
+    line [666, 2092, 2719, 2963, 3133, 3388]
 ```
 
-2026-12-10 666 → 2026-12-15 3,133（+2,467）
+2026-12-10 666 → 2026-12-16 3,388（+2,722）
 
 
 ---

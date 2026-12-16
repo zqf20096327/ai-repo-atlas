@@ -1,6 +1,6 @@
 # thinkingdev923/EstateWise-ChatBot
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/thinkingdev923/EstateWise-ChatBot) · [官网](https://estatewise.vercel.app) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/thinkingdev923/EstateWise-ChatBot) · [官网](https://estatewise.vercel.app) · 个人维护
 
 **面向 Chapel Hill 地区购房者的 AI 房产问答与推荐应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thinkingdev923/EstateWise-ChatBot 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-02", "2026-12-04", "2026-12-15"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-17", "2026-12-02", "2026-12-04", "2026-12-16"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-16 18 → 2026-12-15 20（+2）
+2026-11-17 18 → 2026-12-16 21（+3）
 
 
 ---

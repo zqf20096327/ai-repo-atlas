@@ -1,6 +1,6 @@
 # erkamyaman/sleepytoken
 
-⭐ 1,246 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
+⭐ 1,665 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
 **夜间编排已有编码代理消耗闲置订阅额度，自动完成你的点子**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erkamyaman/sleepytoken 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 509 --> 1313
-    line [576, 761, 969, 1098, 1246]
+    title "erkamyaman/sleepytoken 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 468 --> 1773
+    line [576, 761, 969, 1098, 1246, 1665]
 ```
 
-2026-12-10 576 → 2026-12-15 1,246（+670）
+2026-12-10 576 → 2026-12-16 1,665（+1,089）
 
 
 ---

@@ -1,6 +1,6 @@
 # LSUDOKO/Phone-Senses
 
-⭐ 70 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护
 
 **经 Termux:API 让 Hermes/Claude agent 读取 Android 手机通知、短信与防骗工具集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LSUDOKO/Phone-Senses 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15"]
+    title "LSUDOKO/Phone-Senses 星数(近 7 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-16"]
     y-axis "stars" 13 --> 75
-    line [18, 46, 59, 68, 69, 70]
+    line [18, 46, 59, 68, 69, 70, 69]
 ```
 
-2026-11-30 18 → 2026-12-15 70（+52）
+2026-11-30 18 → 2026-12-16 69（+51）
 
 
 ---

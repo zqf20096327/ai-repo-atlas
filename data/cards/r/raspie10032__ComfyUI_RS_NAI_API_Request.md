@@ -1,6 +1,6 @@
 # raspie10032/ComfyUI_RS_NAI_API_Request
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/raspie10032/ComfyUI_RS_NAI_API_Request) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/raspie10032/ComfyUI_RS_NAI_API_Request) · 个人维护
 
 **ComfyUI 节点：通过 NovelAI API 生成与修整多角色图像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raspie10032/ComfyUI_RS_NAI_API_Request 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-15 10（+0）
+2026-11-17 10 → 2026-12-16 11（+1）
 
 
 ---

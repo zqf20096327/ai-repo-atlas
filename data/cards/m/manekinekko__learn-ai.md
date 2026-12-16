@@ -1,6 +1,6 @@
 # manekinekko/learn-ai
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/manekinekko/learn-ai) · [官网](https://learn-ai.wassim.dev) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/manekinekko/learn-ai) · [官网](https://learn-ai.wassim.dev) · 个人维护
 
 **浏览器内可视化 LLM 原理的教学交互场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manekinekko/learn-ai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-15 3（+0）
+2026-12-14 3 → 2026-12-16 4（+1）
 
 
 ---

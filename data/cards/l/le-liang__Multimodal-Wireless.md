@@ -1,6 +1,6 @@
 # le-liang/Multimodal-Wireless
 
-⭐ 37 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/le-liang/Multimodal-Wireless) · [官网](https://le-liang.github.io/mmw/) · 组织维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/le-liang/Multimodal-Wireless) · [官网](https://le-liang.github.io/mmw/) · 组织维护 · 中文 README
 
 **面向通信科研的无线多模态数据集扩展与回放工具包**
 
@@ -46,12 +46,12 @@ Multimodal-Wireless 数据集的配套工具包，提供环境配置脚本与流
 ```mermaid
 xychart-beta
     title "le-liang/Multimodal-Wireless 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-02", "2026-12-15"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-02", "2026-12-16"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-11-16 35 → 2026-12-15 37（+2）
+2026-11-17 35 → 2026-12-16 38（+3）
 
 
 ---

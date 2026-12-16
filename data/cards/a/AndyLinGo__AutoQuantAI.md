@@ -1,6 +1,6 @@
 # AndyLinGo/AutoQuantAI
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-02-22 · [GitHub](https://github.com/AndyLinGo/AutoQuantAI) · [官网](https://qt.iyesdo.com) · 组织维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-02-22 · [GitHub](https://github.com/AndyLinGo/AutoQuantAI) · [官网](https://qt.iyesdo.com) · 组织维护 · 中文 README
 
 **开源 AI 量化交易智能体平台：A股盯盘、RAG 与策略分析**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AndyLinGo/AutoQuantAI 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 13 --> 16
-    line [14, 15]
+    title "AndyLinGo/AutoQuantAI 星数(近 3 点)"
+    x-axis ["2026-11-17", "2026-12-15", "2026-12-16"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-16 14 → 2026-12-15 15（+1）
+2026-11-17 14 → 2026-12-16 16（+2）
 
 
 ---

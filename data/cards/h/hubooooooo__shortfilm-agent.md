@@ -1,6 +1,6 @@
 # hubooooooo/shortfilm-agent
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/hubooooooo/shortfilm-agent) · 个人维护 · 中文 README
+⭐ 9 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/hubooooooo/shortfilm-agent) · 个人维护 · 中文 README
 
 **为 AI 产品课程与开发者提供的多场景图像/视频生成流水线底座**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hubooooooo/shortfilm-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-11-16 8 → 2026-12-15 8（+0）
+2026-11-17 8 → 2026-12-16 9（+1）
 
 
 ---

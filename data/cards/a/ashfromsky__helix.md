@@ -1,6 +1,6 @@
 # ashfromsky/helix
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2025-12-19 · [GitHub](https://github.com/ashfromsky/helix) · [官网](https://ashfromsky.github.io/helix-page/#) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **零配置 AI Mock 服务器：按 schema 生成模拟 API 数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

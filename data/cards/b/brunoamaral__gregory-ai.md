@@ -1,6 +1,6 @@
 # brunoamaral/gregory-ai
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
 
 **用机器学习追踪临床研究并筛选相关论文的系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brunoamaral/gregory-ai 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-16"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-16 58 → 2026-12-15 59（+1）
+2026-11-17 58 → 2026-12-16 59（+1）
 
 
 ---

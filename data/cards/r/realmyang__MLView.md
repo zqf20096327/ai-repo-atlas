@@ -1,6 +1,6 @@
 # realmyang/MLView
 
-⭐ 464 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/realmyang/MLView) · [官网](https://github.com/realmyang/MLView#readme) · 个人维护
+⭐ 429 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/realmyang/MLView) · [官网](https://github.com/realmyang/MLView#readme) · 个人维护
 
 **编程助手生成 ML 工作流交互图并在 VS Code 中查看的工具**
 
@@ -46,12 +46,12 @@ MLView 由三部分组成：面向 GitHub Copilot、Codex 和 Claude Code 的 ag
 ```mermaid
 xychart-beta
     title "realmyang/MLView 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 463 --> 467
-    line [466, 464, 464]
+    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 426 --> 469
+    line [466, 464, 429]
 ```
 
-2026-11-16 466 → 2026-12-15 464（-2）
+2026-11-17 466 → 2026-12-16 429（-37）
 
 
 ---

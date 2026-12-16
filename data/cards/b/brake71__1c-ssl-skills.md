@@ -1,6 +1,6 @@
 # brake71/1c-ssl-skills
 
-⭐ 91 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护
 
 **面向 1С:БСП 应用的 AI agent 技能包（Claude Code/Codex）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brake71/1c-ssl-skills 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-15"]
-    y-axis "stars" 86 --> 92
-    line [87, 88, 89, 90, 91, 91]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-16"]
+    y-axis "stars" 86 --> 93
+    line [87, 88, 89, 90, 91, 92]
 ```
 
-2026-11-16 87 → 2026-12-15 91（+4）
+2026-11-17 87 → 2026-12-16 92（+5）
 
 
 ---

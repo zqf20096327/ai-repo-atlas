@@ -1,6 +1,6 @@
 # PiscesGameDev/UniAI
 
-⭐ 31 · C# · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/PiscesGameDev/UniAI) · 组织维护 · 中文 README
+⭐ 27 · C# · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/PiscesGameDev/UniAI) · 组织维护 · 中文 README
 
 **Unity 的 AI 交互框架：统一 Chat/Agent/Tool/MCP 与多模态能力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PiscesGameDev/UniAI 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 26 --> 32
+    line [31, 27]
 ```
 
-2026-11-16 31 → 2026-12-15 31（+0）
+2026-11-17 31 → 2026-12-16 27（-4）
 
 
 ---

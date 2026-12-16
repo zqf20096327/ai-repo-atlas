@@ -1,6 +1,6 @@
 # cherryblossomhq/pcb-editor
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/cherryblossomhq/pcb-editor) · [官网](https://www.trycherryblossom.com) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/cherryblossomhq/pcb-editor) · [官网](https://www.trycherryblossom.com) · 组织维护 · 中文 README
 
 **浏览器内开源 PCB 编辑器，可让 AI 经 MCP 设计电路板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cherryblossomhq/pcb-editor 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 11 --> 21
-    line [12, 14, 16, 18, 19, 20, 20]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 11 --> 22
+    line [12, 14, 16, 18, 19, 20, 21]
 ```
 
-2026-12-03 12 → 2026-12-15 20（+8）
+2026-12-03 12 → 2026-12-16 21（+9）
 
 
 ---

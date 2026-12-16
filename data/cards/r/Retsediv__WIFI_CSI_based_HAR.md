@@ -1,6 +1,6 @@
 # Retsediv/WIFI_CSI_based_HAR
 
-⭐ 216 · Jupyter Notebook · GPL-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Retsediv/WIFI_CSI_based_HAR) · 组织维护
+⭐ 215 · Jupyter Notebook · GPL-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Retsediv/WIFI_CSI_based_HAR) · 组织维护
 
 **基于 WiFi CSI 的人体活动识别深度学习源码（论文配套）**
 
@@ -46,12 +46,12 @@ Ukrainian Catholic University 学位论文及配套论文的源码仓库，实�
 ```mermaid
 xychart-beta
     title "Retsediv/WIFI_CSI_based_HAR 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
     y-axis "stars" 214 --> 217
-    line [215, 216, 216]
+    line [215, 216, 215]
 ```
 
-2026-11-16 215 → 2026-12-15 216（+1）
+2026-11-17 215 → 2026-12-16 215（+0）
 
 
 ---

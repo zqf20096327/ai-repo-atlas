@@ -1,6 +1,6 @@
 # kandada/fastclaw
 
-⭐ 169 · Python · GPL-3.0 · 推送 2026-10-08 · [GitHub](https://github.com/kandada/fastclaw) · [官网](https://fastclaw-ai.com/) · 个人维护
+⭐ 162 · Python · GPL-3.0 · 推送 2026-10-08 · [GitHub](https://github.com/kandada/fastclaw) · [官网](https://fastclaw-ai.com/) · 个人维护
 
 **Python 轻量级 AI Agent 框架：多渠道、工具调用与定时任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kandada/fastclaw 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 168 --> 170
-    line [169, 169]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 161 --> 170
+    line [169, 162]
 ```
 
-2026-11-16 169 → 2026-12-15 169（+0）
+2026-11-17 169 → 2026-12-16 162（-7）
 
 
 ---

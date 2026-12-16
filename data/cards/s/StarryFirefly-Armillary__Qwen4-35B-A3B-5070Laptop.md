@@ -1,6 +1,6 @@
 # StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop
 
-⭐ 6 · Python · 推送 2026-12-13 · [GitHub](https://github.com/StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop) · 个人维护 · 中文 README
+⭐ 7 · Python · 推送 2026-12-14 · [GitHub](https://github.com/StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop) · 个人维护 · 中文 README
 
 **在 8GB 显存笔记本上跑通 Qwen4-35B-A3B 的部署记录与调参指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6, 6]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 6, 7]
 ```
 
-2026-12-10 3 → 2026-12-15 6（+3）
+2026-12-10 3 → 2026-12-16 7（+4）
 
 
 ---

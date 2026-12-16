@@ -1,6 +1,6 @@
 # FrankHui/paragents
 
-⭐ 233 · Python · 推送 2026-04-30 · [GitHub](https://github.com/FrankHui/paragents) · 个人维护 · 中文 README
+⭐ 213 · Python · 推送 2026-04-30 · [GitHub](https://github.com/FrankHui/paragents) · 个人维护 · 中文 README
 
 **单面板并行运行多个 AI agent 会话的 Python TUI 运行时**
 
@@ -45,12 +45,12 @@ Paragents 是一个基于 asyncio 的多会话并行 agent 运行时，以 TUI �
 ```mermaid
 xychart-beta
     title "FrankHui/paragents 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 232 --> 234
-    line [233, 233]
+    x-axis ["2026-11-17", "2026-12-16"]
+    y-axis "stars" 211 --> 235
+    line [233, 213]
 ```
 
-2026-11-16 233 → 2026-12-15 233（+0）
+2026-11-17 233 → 2026-12-16 213（-20）
 
 
 ---

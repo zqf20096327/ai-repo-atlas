@@ -1,6 +1,6 @@
 # Wither033/FastFrames-PixelHead-Trainer
 
-⭐ 7 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/FastFrames-PixelHead-Trainer) · [官网](https://huggingface.co/collections/pocis/fastframes-zero-vae-direct-pixelheads-comfyui-6b031df8e9212f8bae294154) · 个人维护 · 中文 README
+⭐ 8 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/FastFrames-PixelHead-Trainer) · [官网](https://huggingface.co/collections/pocis/fastframes-zero-vae-direct-pixelheads-comfyui-6b031df8e9212f8bae294154) · 个人维护 · 中文 README
 
 **为 ComfyUI 中 DiT 模型训练直接像素读取头的 PyTorch 工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wither033/FastFrames-PixelHead-Trainer 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-15"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-16"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-11-26 6 → 2026-12-15 7（+1）
+2026-11-26 6 → 2026-12-16 8（+2）
 
 
 ---

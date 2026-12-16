@@ -1,6 +1,6 @@
 # yourbossdonpely/musecodeicon
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/yourbossdonpely/musecodeicon) · [官网](https://github.com/yourbossdonpely/musecodeicon/releases/latest) · 个人维护
+⭐ 3 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/yourbossdonpely/musecodeicon) · [官网](https://github.com/yourbossdonpely/musecodeicon/releases/latest) · 个人维护
 
 **为 Muse Code CLI 提供桌面 GUI 的非官方客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yourbossdonpely/musecodeicon 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-15"]
+    x-axis ["2026-12-12", "2026-12-16"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-15 3（+0）
+2026-12-12 3 → 2026-12-16 3（+0）
 
 
 ---

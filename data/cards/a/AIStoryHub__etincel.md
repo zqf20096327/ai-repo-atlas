@@ -1,6 +1,6 @@
 # AIStoryHub/etincel
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/AIStoryHub/etincel) · [官网](https://etincel.ai) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AIStoryHub/etincel) · [官网](https://etincel.ai) · 个人维护
 
 **检测 AI 痕迹文风的本地确定性审计工具，含 MCP/CLI/CI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIStoryHub/etincel 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-15"]
+    x-axis ["2026-11-19", "2026-12-16"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-19 10 → 2026-12-15 10（+0）
+2026-11-19 10 → 2026-12-16 10（+0）
 
 
 ---

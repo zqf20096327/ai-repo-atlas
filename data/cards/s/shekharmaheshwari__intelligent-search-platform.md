@@ -1,6 +1,6 @@
 # shekharmaheshwari/intelligent-search-platform
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
 
 **自托管的混合搜索与 RAG 问答平台，面向控制 LLM 成本的团队**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shekharmaheshwari/intelligent-search-platform 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-16"]
     y-axis "stars" 43 --> 51
     line [44, 48, 49, 50, 50]
 ```
 
-2026-11-16 44 → 2026-12-15 50（+6）
+2026-11-17 44 → 2026-12-16 50（+6）
 
 
 ---

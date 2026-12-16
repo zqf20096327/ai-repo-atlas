@@ -1,6 +1,6 @@
 # omerbsezer/Fast-LLM-Agent-MCP
 
-⭐ 96 · HTML · 推送 2026-11-02 · [GitHub](https://github.com/omerbsezer/Fast-LLM-Agent-MCP) · 个人维护
+⭐ 97 · HTML · 推送 2026-11-02 · [GitHub](https://github.com/omerbsezer/Fast-LLM-Agent-MCP) · 个人维护
 
 **LLM/Agent/MCP 概念教程与三框架示例代码合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "omerbsezer/Fast-LLM-Agent-MCP 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-09", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 93 --> 97
-    line [94, 95, 96, 96]
+    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 93 --> 98
+    line [94, 95, 96, 97]
 ```
 
-2026-11-16 94 → 2026-12-15 96（+2）
+2026-11-17 94 → 2026-12-16 97（+3）
 
 
 ---

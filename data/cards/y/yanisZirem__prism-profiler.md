@@ -1,6 +1,6 @@
 # yanisZirem/prism-profiler
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/yanisZirem/prism-profiler) · [官网](https://prism-profiler.univ-lille.fr/) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/yanisZirem/prism-profiler) · [官网](https://prism-profiler.univ-lille.fr/) · 组织维护
 
 **本地离线运行的多组学数据分析桌面平台**
 
@@ -45,12 +45,12 @@ Profiler 桌面版是完全离线运行的多组学数据交互分析平台：�
 ```mermaid
 xychart-beta
     title "yanisZirem/prism-profiler 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-16"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-16 13 → 2026-12-15 13（+0）
+2026-11-17 13 → 2026-12-16 13（+0）
 
 
 ---

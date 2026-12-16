@@ -1,6 +1,6 @@
 # izzoa/polyrouter
 
-⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/izzoa/polyrouter) · [官网](https://polyrouter.app) · 个人维护
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/izzoa/polyrouter) · [官网](https://polyrouter.app) · 个人维护
 
 **可自托管的 LLM 路由/网关：统一端点、多供应商路由与预算控制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "izzoa/polyrouter 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-05", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-05", "2026-12-16"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-16 25 → 2026-12-15 26（+1）
+2026-11-17 25 → 2026-12-16 26（+1）
 
 
 ---

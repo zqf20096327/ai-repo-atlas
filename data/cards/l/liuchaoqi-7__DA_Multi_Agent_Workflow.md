@@ -1,6 +1,6 @@
 # liuchaoqi-7/DA_Multi_Agent_Workflow
 
-⭐ 41 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuchaoqi-7/DA_Multi_Agent_Workflow) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuchaoqi-7/DA_Multi_Agent_Workflow) · 个人维护 · 中文 README
 
 **电商多平台数据中台：n8n+LLM 实现 ETL、数仓建模与飞书智能问数**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liuchaoqi-7/DA_Multi_Agent_Workflow 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-27", "2026-12-12", "2026-12-15"]
-    y-axis "stars" 36 --> 42
-    line [37, 39, 40, 41, 41]
+    x-axis ["2026-11-17", "2026-11-25", "2026-11-27", "2026-12-12", "2026-12-16"]
+    y-axis "stars" 36 --> 43
+    line [37, 39, 40, 41, 42]
 ```
 
-2026-11-16 37 → 2026-12-15 41（+4）
+2026-11-17 37 → 2026-12-16 42（+5）
 
 
 ---
