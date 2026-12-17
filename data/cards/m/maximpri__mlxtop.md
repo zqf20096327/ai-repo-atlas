@@ -2,9 +2,9 @@
 
 ⭐ 166 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
-**本地 LLM 推理监控工具：定位模型变慢的机器侧原因**
+**本地 LLM 推理监控工具：定位慢的原因**
 
-mlxtop 是一个终端仪表盘类监控工具，读取本地推理引擎进程与本地 API，把内存、分页、压缩、GPU 负载/功耗/时钟等机器读数与引擎自身的 tokens/s、队列、缓存复用并排展示，并输出一条判定行指明模型变慢时哪个资源发生了变化。支持 macOS、Linux、Windows，单二进制、无需 sudo、不发数据。限制：一次只监控一个服务器，GPU 活动为整机读数，会话由 prompt 增长推断而非引擎上报。
+类 top 的终端仪表盘，读取 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 个本地推理引擎的本地 API，将内存压力、换页、GPU 负载与引擎自身的 tokens/s 并排显示，输出一行健康判定与瓶颈说明。支持多会话/Agent 共享模型时的逐会话行、首 token 等待时间与 KV 缓存展示；对安静引擎提供本机代理模式采集速度计数。单二进制、无需 sudo，数据留在本机。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ mlxtop 是一个终端仪表盘类监控工具，读取本地推理引擎进程�
 
 ## 能力要点
 
-- 并排展示机器读数（内存/分页/GPU）与引擎 tokens/s、队列、缓存
-- 判定行命名瓶颈：重分页、首 token 等待、模型部分落 CPU、GPU 满/降频
-- 支持 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 个引擎
-- JSON 导出、stream 输出与 Prometheus/Grafana 集成端点
+- 读取 17 个推理引擎的本地 API，显示 tokens/s、队列与缓存
+- 内存/GPU/换页与引擎指标同屏，输出瓶颈判定与修改建议
+- 代理模式为本机回环转发，仅保留计数不存储对话
+- JSON 导出、Prometheus/Grafana 端点与录制回放
 
 ## 适用场景
 
-- 排查本地模型推理变慢是内存压力、交换还是 GPU 所限
-- 判断一个模型能否装进本机内存、何时开始交换
-- 观察多个 agent 会话共享同一模型时的排队与首 token 延迟
-- 把推理指标接入 Prometheus/Grafana 或脚本
+- 排查本地模型为什么变慢（内存不足、换页、GPU 满载）
+- 监控多个 Agent 会话共享一个模型时的排队与首 token 延迟
+- 把推理指标接入 Prometheus/Grafana 或自建脚本
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ mlxtop 是一个终端仪表盘类监控工具，读取本地推理引擎进程�
 
 ## 证据(README 行号)
 
-> L5: The `top` for local inference: memory, paging and the GPU next to the engine's
-> L181: mlxtop finds a running engine by its process and reads its local API. The
-> L246: Hardware monitors show the machine. mlxtop also reads the inference engine,
+> L5: The `top` for local inference. It shows memory, paging and the GPU next to
+> L147: ## Supported inference engines
+> L175: mlxtop monitors one server at a time and finds its port from the engine's
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6eb1b9d63588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `09cd3b4eb0c0` · [字段定义](../../DATASET.md)*

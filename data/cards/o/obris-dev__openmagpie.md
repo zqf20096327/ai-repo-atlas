@@ -2,35 +2,34 @@
 
 ⭐ 128 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管社交监听工具：本地 LLM 过滤社媒相关讨论**
+**自托管的开源社交监听工具：监控社交媒体并按自然语言标准筛选提及**
 
-开源、可自托管的社交监听系统。用户从 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展 Feed，用自然语言描述相关性标准，由通过 OpenAI 兼容端点运行的 LLM 对每条新帖打分，匹配项经 webhook、OpenBower 信号或日志交付。架构基于 Feed/Watch/动作链：semantic_filter 门控，webhook/log/bower 投递，支持即时与摘要两种模式。通过 magpie CLI 与 make 管理运行、调度与升级；需要 Docker、uv 与自带 LLM 端点。UI 尚未发布。
+OpenMagpie 是可自托管的开源社交监听工具，扫描 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等平台的对话。用户策展来源为 feed，用自然语言描述相关性标准，由经 OpenAI 兼容端点运行的本地 LLM 对每条新帖打分，命中项通过 webhook、OpenBower 信号或日志送达。架构为 Feed/Watch/动作链模型，semantic_filter 门控后接 webhook/log 投递，支持即时或摘要模式、回填与后台调度。提供 magpie CLI，UI 尚未发布。运行需 Docker 与 uv，LLM 端点自备。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言相关性标准 + LLM 对新帖打分的语义过滤
-- 支持 Ollama/vLLM/llama.cpp/LM Studio 等 OpenAI 兼容端点，默认 Ollama 本地运行
-- Feed/Watch 动作链架构，webhook/OpenBower/日志多路投递
-- magpie CLI 支持设备流与个人访问 token 认证，含后台调度与原地升级
+- 扫描 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源
+- 自然语言相关性描述 + 本地 LLM 对新帖语义打分（semantic_filter）
+- BYO LLM：支持任意 OpenAI 兼容端点（Ollama/vLLM/llama.cpp/LM Studio/托管 API）
+- Feed/Watch 动作链架构，webhook/OpenBower/日志投递，CLI 驱动
 
 ## 适用场景
 
-- 监控社媒上关于自己产品的讨论并及时回复
-- 用自然语言规则过滤 Reddit/HN 等社区的相关帖子
-- 自托管场景下用本地模型做内容筛选
-- 把匹配的帖子推送到 webhook 或 OpenBower 信号做后续处理
+- 监控各社交平台上关于我产品或行业的讨论与提问
+- 本地 LLM 按自定义标准过滤信息流，只读命中项
+- 将命中的帖子通过 webhook 推送到自有系统或 OpenBower
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L19: You scan social platforms and community sites (X/Twitter, YouTube, Reddit, Hacker News, RSS feeds, and more) lookin
 > L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
 > L67: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
-> L130: A `Feed` is a reusable, curated stream (a set of sources plus an item log). A `Watch` subscribes to one or more fe
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bafca5c5a377` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b09284d90f43` · [字段定义](../../DATASET.md)*

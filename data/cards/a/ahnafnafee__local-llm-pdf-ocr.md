@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ahnafnafee/local-llm-pdf-ocr) · [官网](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) · 个人维护
 
-**本地视觉 LLM 将扫描 PDF/图片转为可搜索文档（Web UI/CLI）**
+**用本地视觉 LLM 将扫描 PDF/图片转为可搜索文档的工具**
 
-Python 编写的 OCR 工具，通过任意 OpenAI 兼容视觉服务接口对扫描 PDF 与图片做转录，在原页面图上叠加可选中文本层，输出可搜索 PDF、HTML 覆盖层、Markdown 或纯文本。提供三条执行路径：默认混合路径（Surya 版面检测 + 本地 LLM 整页转录 + Needleman-Wunsch 动态规划对齐，低置信框做裁剪重识别回退）、可选 grounded 路径（模型直接返回文本与坐标）、纯文本快速路径。支持 .env 与 CLI/UI 参数配置端点与模型，Surya 首次运行从 Hugging Face 下载约 500MB 检测模型。
+面向需要在本地处理扫描件的 Python 用户：调用任意 OpenAI 兼容的视觉模型服务器（默认 Ollama/vLLM/llama.cpp）对页面转写，由 Surya 检测版面框，经 Needleman–Wunsch 动态规划将 LLM 行绑定到正确框，生成带可选文本层的 sandwich PDF，另支持 HTML/Markdown/text 输出。提供 FastAPI Web UI 与 CLI 两种入口，支持密集页模式与逐框裁剪回退；默认端点 localhost:1234，MIT 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Python 编写的 OCR 工具，通过任意 OpenAI 兼容视觉服务接口对扫
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Python 编写的 OCR 工具，通过任意 OpenAI 兼容视觉服务接口对扫
 
 ## 能力要点
 
-- 支持 PDF 及 8 种图片格式输入，多帧 TIFF 展开为多页
-- 三种 OCR 路径：混合对齐、grounded（文本+坐标）、纯文本快速路径
-- 四种输出格式：可搜索 PDF / HTML 覆盖层 / Markdown / 纯文本
-- Web UI 与 CLI 暴露同一套完整选项，模型可从服务端自动发现
+- LLM 转写 + Surya 版面检测 + DP 对齐生成可搜索 PDF
+- 支持四种输出格式与密集页逐框 OCR 模式
+- 接入任意 OpenAI 兼容视觉服务器（Ollama/vLLM/llama.cpp）
+- 提供 Web UI 与 CLI，支持 PDF 及多种图片格式输入
 
 ## 适用场景
 
-- 把扫描版 PDF 转成可全文检索的文档
-- 离线环境批量处理含手写或表单的扫描件
-- 对密集排版的页面按框切分识别，规避整页幻觉
+- 把纸质扫描件批量转成可搜索的 PDF 存档
+- 对含手写笔记的文档做本地离线 OCR
+- 隐私敏感场景下处理文档而不经过云端
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Python 编写的 OCR 工具，通过任意 OpenAI 兼容视觉服务接口对扫
 
 ## 证据(README 行号)
 
+> L5: **Turn scanned PDFs and images into fully searchable, selectable documents — with a local vision LLM.**
 > L17: > **Local LLM PDF OCR** uses vision models such as `olmOCR`, `Qwen3-VL`, or `GLM-OCR` to transcribe documents and a
-> L27: - **🤝 DP-Based Text↔Box Alignment** — **Surya** detects layout boxes; a **local LLM** transcribes the whole page; a
-> L87: 2. **A vision model served through an OpenAI-compatible API**. Choose your server and use the defaults below or con
+> L31: - **🔒 Local & Private** — Run offline with your own vision model server. Ollama, vLLM, llama.cpp, and other servers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b2304def0186` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `11ef5ec0bcd3` · [字段定义](../../DATASET.md)*

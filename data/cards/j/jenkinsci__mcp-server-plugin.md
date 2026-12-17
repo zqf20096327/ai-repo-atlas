@@ -2,9 +2,9 @@
 
 ⭐ 122 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
 
-**让 Jenkins 作为 MCP 服务器向 AI 客户端暴露 CI 工具的插件**
+**让 Jenkins 成为 MCP 服务器的插件，供 LLM 应用调用**
 
-Jenkins 的 MCP Server 插件，实现 Model Context Protocol 服务端，将 Jenkins 的任务与构建操作以 MCP 工具和资源形式暴露给 LLM 应用或 IDE 等客户端。安装后自动配置端点，默认提供任务/构建交互工具与构建日志搜索，支持 SSE、Streamable HTTP、Stateless 三种传输，可通过 McpServerExtension 接口扩展。提供健康检查与指标端点、会话清理、优雅关闭，并给出 CSRF、Origin 校验与正则开销等安全与性能配置项。
+实现 Model Context Protocol 服务端规范的 Jenkins 插件，安装后自动配置端点与工具，无需额外设置。将 Jenkins 的任务与构建功能以 MCP 工具和资源形式暴露给 MCP 客户端（如 LLM 应用或 IDE），基于 MCP Java SDK 0.17.2（规范版本 2025-06-18）。支持 SSE 与 Streamable HTTP 两种传输、健康与指标端点、空闲会话清理与优雅停机，通过系统属性与 Configuration as Code 配置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Jenkins 的 MCP Server 插件，实现 Model Context Protocol 服务端，将 Je
 
 ## 能力要点
 
-- 安装即用：自动建立 MCP 端点与默认工具，无需额外配置
-- 三种传输端点（SSE/Streamable HTTP/Stateless）可独立启停
-- 提供 /mcp-health 健康端点与连接指标端点，支持优雅关闭与空闲会话回收
-- 基于 MCP Java SDK 0.17.2（MCP 规范 2025-06-18），可经 McpServerExtension 扩展
+- 将 Jenkins 任务/构建操作封装为 MCP 工具，支持 McpServerExtension 扩展
+- 支持 SSE、Streamable HTTP 与无状态端点三种传输方式
+- 提供健康检查端点、连接指标与优雅停机机制
+- 可配置日志行数上限与正则搜索成本预算
 
 ## 适用场景
 
-- 让 AI 客户端通过 MCP 查询构建状态与搜索构建日志
-- 在 IDE 中的 AI 助手里触发和管理 Jenkins 构建
-- 为 CI 系统构建代理化运维与自动化诊断流程
+- 让 AI 编程助手通过 MCP 读取构建日志、触发 Jenkins 构建
+- 在 IDE 中以 MCP 客户端连接 CI 系统查询任务状态
+- 为 LLM 应用提供站点级的任务使用指引（instructions）
 
 ## 场景标签
 
- · 领域:开发工具/CI-CD 集成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L2: The MCP (Model Context Protocol) Server Plugin for Jenkins implements the server-side component of the Model Context
 > L7: - **Jenkins Integration**: Exposes Jenkins functionalities as MCP tools and resources.
-> L157: For better connection reliability, we recommend using **Streamable HTTP** (`/mcp-server/mcp`) instead of **SSE** (
+> L25: The MCP Server plugin automatically sets up necessary endpoints and tools upon installation, requiring no additiona
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cf9c734427ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ecbcf7abb300` · [字段定义](../../DATASET.md)*

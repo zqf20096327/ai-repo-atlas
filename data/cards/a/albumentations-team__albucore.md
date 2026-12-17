@@ -2,9 +2,9 @@
 
 ⭐ 121 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
 
-**面向计算机视觉开发者的高性能图像处理原子函数库**
+**为 Albumentations 提供优化图像处理原子函数的 Python 库**
 
-Albucore 提供一组经基准选路的图像处理原子函数（算术、逐元素、归一化、统计、LUT、几何变换、类型转换），按 dtype、尺寸、布局与通道数将每个操作路由到 NumPy、OpenCV、NumKong、StringZilla 或 CPU PyTorch 实现，是 AlbumentationsX 图像增强库的基础层。支持 uint8/float16/float32，提供 out= 复用缓冲区与显式 layout 约定，含 2D 与 3D 体数据（DHWC/CDHW）的仿射、remap 与模糊操作。需 Python 3.11+，依赖 OpenCV 与 PyTorch 运行时。
+面向计算机视觉的图像处理函数库，提供算术、逐元素数学、归一化、统计、LUT、几何/空间变换、类型转换等原子操作函数。核心机制是按输入 dtype、尺寸、布局与通道数，将每个操作路由到经基准测试选择的 NumPy、OpenCV、NumKong、StringZilla 或 CPU PyTorch 实现。要求 Python 3.11+，通过 pip 安装，支持 headless/gui/contrib 等 OpenCV extra 组合。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ Albucore 提供一组经基准选路的图像处理原子函数（算术、逐�
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 dtype/布局/尺寸基准选路到 NumPy/OpenCV/NumKong/StringZilla/CPU Torch 实现
-- 支持 out= 目标缓冲区复用，无 out 时不写输入存储
-- 提供 3D 体数据处理：warp_affine3d、remap3d、gaussian_blur3d、pad3d
-- uint8 LUT 路径使用 StringZilla 字节翻译与 cv2.LUT
+- 按 dtype/尺寸/布局/通道数基准选路的操作路由机制
+- 图像路由支持 uint8、float16、float32（不支持 float64）
+- 提供 3D 体数据的 warp_affine3d、remap3d 等体积操作
+- 支持 NumPy channel-last 与 CPU Torch CHW/NCHW 等布局
 
 ## 适用场景
 
-- 为计算机视觉数据增强管道提供底层图像操作
-- 处理 3D 体数据（如医学影像）的仿射与重采样
-- 在数据预处理中批量执行归一化、统计与 LUT 变换
+- 为图像增强流水线提供底层图像处理函数
+- 在数据增强前对图像做归一化与统计计算
+- 对 3D 医学影像等体数据做仿射与重采样变换
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Albucore 提供一组经基准选路的图像处理原子函数（算术、逐�
 
 > L7: Albucore is a library of optimized atomic functions designed for efficient image processing. These functions serve a
 > L24: Image processing operations can be implemented in several ways, with performance depending on dtype, size, layout, 
-> L30: **Requires Python 3.11+.** CI covers Python 3.11, 3.12, 3.13, and 3.14. Choose and install the PyTorch build for yo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1421276213a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fbb65bceaa70` · [字段定义](../../DATASET.md)*

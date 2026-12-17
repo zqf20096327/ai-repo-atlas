@@ -2,9 +2,9 @@
 
 ⭐ 117 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/chen-985211/cleancode) · 个人维护 · 中文 README
 
-**人机协作的画布式 ADE：在统一画布上编排多个编码 Agent**
+**多 AI 编码 Agent 协作的桌面画布工作区**
 
-一个画布式 Agentic Development Environment（ADE），将 Agents、终端与项目工作空间放到同一画布上：画布布局（堆叠/展开/网格）、33 个编码 Agent CLI 的启动配置与自动检测、通过 CleanCode MCP 让 Agent 操作画布/创建 Agent/分配任务、基于 Git worktree 的分支工作空间并行开发、GitHub Issue 关联的分支、按依赖运行的自动化工作流、端口管理与模板复用。桌面版覆盖 macOS/Windows/Linux，未签名需手动移除 quarantine；源码运行需 Node.js >= 24 与 pnpm >= 10。
+一个桌面端 Agentic Development Environment（ADE）：在同一画布上运行 Codex、Claude Code 等 33 种命令行编码 Agent、本地终端与 Git 工作区。提供图到源码的跳转、双 Agent 实现与审查协作、待办与 GitHub Issues 关联工作区、Git worktree 并行改动、终端命令保存为可复用工作流等机制。Agent 通过 CleanCode MCP 可画图、建工作流、管理待办、互相委派任务。安装包需校验 SHA-256；GitHub Issues 集成依赖本机安装并登录 GitHub CLI（gh）。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 33 个编码 Agent CLI 启动配置，自动检测本机已安装工具
-- CleanCode MCP 让 Agent 操作画布、构建工作流、创建 Agent 并分配任务
-- Git worktree 分支工作空间：每分支独立画布、终端与 Agent 会话
-- 终端命令/脚本/非交互 AI CLI 按依赖串联的自动化工作流
+- 检测本机已装的 33 种 CLI 编码 Agent，任意 CLI Agent 也可在终端直接运行
+- CleanCode MCP 使 Agent 可画图、建工作流、管理待办并委派任务给其他 Agent
+- 图节点点击文件名跳转编辑器源码，支持 Explore/Ask Agent
+- Git worktree 并行工作区，各画布独立终端与 Agent 会话
 
 ## 适用场景
 
-- 在一张画布上同时管理多个编码 Agent 与终端任务
-- 用 Git 分支工作空间并行推进多项改动
-- 把 Issue 链接到分支工作空间做 Issue 驱动开发
-- 把常用终端与工作流保存为模板一键执行
+- 让一个 Agent 实现功能、另一个 Agent 审查未提交改动
+- 把安装依赖、启动前后端、跑测试的命令编排成工作流模板
+- 从待办卡片或 GitHub Issue 直接创建分支工作区
+- 让 Agent 画出项目调用链图并跳转到源码阅读
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L34: **CleanCode is a canvas ADE (Agentic Development Environment) for human–AI collaboration.** It brings Agents, termi
-> L46: - 🤖 **Multiple Agents**: Use 33 Agent CLIs, including Codex and Claude Code, with notifications from some tools whe
-> L47: - 🤝 **Native Agent Collaboration**: Use CleanCode MCP to let Agents operate the canvas, build workflows, create oth
+> L34: CleanCode is a desktop app that brings coding agents like Codex and Claude Code, local terminals, and Git workspace
+> L200: CleanCode is a canvas-based Agentic Development Environment (ADE). An agent can find the right tools, work out the
+> L157: CleanCode is built on terminals and includes launch configurations for **33 Coding Agents**, with automatic detect
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b0b3421187ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6af8bc04f9bb` · [字段定义](../../DATASET.md)*

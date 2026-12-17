@@ -2,9 +2,9 @@
 
 ⭐ 200 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
 
-**面向 AI 编程用户的资源索引：检索安装 MCP/Skills/Rules/Prompts**
+**为 AI 编程用户聚合可检索安装的 MCP/Skills/Rules/Prompts 索引**
 
-持续从 9+ 上游来源（官方 registry、awesome 清单、prompts.chat 等）同步、去重并评分的编程 AI 资源知识库，覆盖 MCP Servers（5220 条）、Skills（31433 条）、Rules（243 条）、Prompts（1035 条）、Plugins（3354 条）。每条包含 LLM 六维编码相关性评分与新鲜度/星标等健康信号，周更索引。通过 GitHub 目录、网页目录浏览，或经 install.sh/install.ps1 安装的 Coding Hub 命令在四种 AI 编码平台内搜索与安装资源。
+以 GitHub 知识库形式持续聚合 9+ 上游来源的 AI 编程资源：5213 条 MCP Server、30910 条 Skills、243 条 Rules、1035 条 Prompts、3678 条 Plugins，每周脚本同步、跨源去重，并用 LLM 对每条做 6 维评分（final_score = LLM×0.85 + health×0.15），按分数排序发布 README 表与网页目录。附带 Coding Hub CLI/agent 技能，支持在 Claude Code、Costrict、Opencode、VSCode Costrict (Roo Code) 四个平台内搜索并安装资源，提供 curl|bash 安装脚本与手动安装回退。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 聚合 50300+ 条资源，来自 9+ 上游来源并去重评分
-- 0-100 综合评分（LLM×0.85 + 健康信号×0.15）与 accept/review/reject 决策
-- 提供脚本流水线：周更同步、合并、LLM 评估、打包发布
-- Coding Hub CLI 支持四种平台内 /eac 搜索、安装、卸载命令
+- 聚合 49300+ 条目，覆盖 MCP/Skills/Rules/Prompts/Plugins 五类
+- 每周自动同步 9+ 上游来源并跨源去重
+- LLM 六维评分 + 新鲜度/流行度健康信号，≥65 接收、<50 拒绝
+- 提供 /eac-search、/eac-install 等命令在四个编程平台内直接安装
 
 ## 适用场景
 
-- 为 AI 编码代理查找可靠的 MCP server 或可复用 skill
-- 按评分与新鲜度筛选编程规则与提示词模板
-- 气隙网络环境下通过私有部署镜像分发插件目录
+- 在 Claude Code 里用一条命令搜索并安装 MCP server
+- 安装前按 LLM 评分与新鲜度信号筛选资源质量
+- 为团队沉淀可复用的编码规范 Rules 与任务 Prompts
+- 气隙环境下通过私有化镜像获取插件目录
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8057489b8863` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1a416eb78610` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 133 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
 
-**给产品内 AI agent 提供多租户自托管后端**
+**给产品内嵌 AI Agent 的开源后端：多租户托管与沙箱执行**
 
-Stigmer 是嵌入应用后端的 agent 运行平台：每个终端客户获得带独立沙箱计算机的 agent，可长时间执行任务、行动前请求确认、数据按客户隔离。任务以 YAML 定义，通过 API/SDK/React 聊天组件接入应用；支持安装 Claude Code、Cursor、Codex 插件及 MCP server，提供 brew/脚本/Docker/Kubernetes 多种部署方式，开源版使用 SQLite 或 Postgres 存储，Beta 阶段，Apache 2.0 许可并有单独授权的 Enterprise 版。
+以自托管服务形式运行在应用背后的 Agent 后端：每个终端客户获得独立沙箱计算机上的 Agent，按 YAML 定义任务，支持长时间作业、执行前确认与客户间数据隔离。提供 CLI、Go/TypeScript/Python/Java/React/Ink 六种 SDK，兼容既有 Claude Code、Cursor、Codex 插件与 MCP server，资源可部署于本机、Docker Compose、Kubernetes 或其托管云。当前处于 Beta，open source 版单组织，Enterprise 版按年授权支持多组织。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Stigmer 是嵌入应用后端的 agent 运行平台：每个终端客户获得�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个客户独立沙箱计算机，任务隔离与行动前确认机制
-- Agent 任务以 YAML 定义，支持 channels/routines/API 多种触发方式
-- 提供 Go/TypeScript/Python/Java/React/Ink 六种 SDK
-- 自带 MCP server 供 IDE 访问 Stigmer 资源
+- 每个客户一个独立沙箱环境的 Agent，数据相互隔离
+- Go/TypeScript/Python/Java/React/Ink 六种 SDK，React 提供 AgentChat 组件
+- 复用既有 Claude Code、Cursor、Codex 插件与 MCP servers，沙箱化执行
+- Agent 以 YAML 定义，CLI 与 gRPC 接口对接同一后端
 
 ## 适用场景
 
-- 在自己的 SaaS 产品中为每个客户嵌入长时运行的 agent 功能
-- 用 Docker Compose 或 Kubernetes 自托管 agent 基础设施
-- 用 React SDK 快速给应用加上 agent 聊天与审批界面
+- 在自己开发的 SaaS 产品中为每个客户嵌入可执行任务的 Agent
+- 自托管方式运行多租户 Agent 服务并保留数据所有权
+- 用现成 IDE/编码插件生态扩展 Agent 的工具能力
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Stigmer 是嵌入应用后端的 agent 运行平台：每个终端客户获得�
 
 > L7: **The open-source backend for the agents in your product.** It runs behind
 > L52: Your app calls Stigmer, and Stigmer runs the agent on your model provider. Each
-> L64: - Agent: the definition of a job,
+> L132: Stigmer runs no model of its own: every edition runs your agents on your own provider key. Stigmer Enterprise is l
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `686831e883b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a1cb8479b596` · [字段定义](../../DATASET.md)*

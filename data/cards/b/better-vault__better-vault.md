@@ -2,9 +2,9 @@
 
 ⭐ 170 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/better-vault/better-vault) · [官网](https://better-vault.dev) · 组织维护
 
-**开源 NotebookLM 替代：对资料提问并生成学习材料**
+**开源 NotebookLM 替代品：用自选模型与来源对话并生成学习材料**
 
-自托管的 research notebook：用户向笔记本添加 PDF、网页、笔记等来源，通过自选模型对话并获得带引用的回答，在 Studio 中从来源生成报告、闪卡、测验、数据表、思维导图、幻灯片、信息图等，支持 Word/Markdown/PowerPoint 等格式导出。模型可用 OpenAI/Anthropic/Google 的自有 key 或本地 Ollama/LM Studio。Web 版数据存浏览器 IndexedDB，桌面版存 SQLite，无账号与服务器数据库。音频/视频概览不在范围内。
+本地优先的研究笔记本应用：用户将 PDF、网页、笔记等来源加入 notebook，与来源对话并获得带引文的回答，或在 Studio 中生成报告、闪卡、测验、表格、思维导图、幻灯片、信息图等学习材料，支持导出为 Word、Markdown、Anki CSV、PowerPoint 等格式。模型自选：使用自己的 OpenAI、Anthropic、Google API key，或连接 Ollama/LM Studio 本地模型。数据存储在浏览器 IndexedDB 或桌面端 SQLite 文件中，无需账户与服务器数据库。音频/视频概览不在范围内。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 带引用的来源问答，Web 模式可用内置联网搜索的 provider
-- Studio 生成报告、闪卡、测验、思维导图、幻灯片等 9 类产出并可导出
-- BYOK：OpenAI/Anthropic/Google 自有 key 或本地 Ollama/LM Studio
-- local-first：数据存浏览器 IndexedDB 或桌面版 SQLite，无账号
+- 对话回答引用来源段落，支持内置搜索的 Web 模式
+- Studio 生成 9 类学习材料，支持多种导出格式
+- 自选模型：自带 API key 或 Ollama/LM Studio 本地模型
+- 本地优先：数据存于 IndexedDB 或 SQLite，无账户与服务器数据库
 
 ## 适用场景
 
-- 把论文和网页资料导入笔记本做带引用的提问
-- 从课程材料生成闪卡、测验和学习指南
-- 不依赖云账号、用本地模型处理个人资料
+- 将自己的文献资料导入笔记本，进行带引文的问答
+- 从学习资料生成闪卡与测验用于复习
+- 离线或隐私要求下用本地模型处理个人文档
+- 从来源生成幻灯片与报告用于汇报
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`文档问答` `科研工具` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5: **An open-source, bring-your-own-model alternative to NotebookLM.**
 > L25: better-vault is a free, open-source alternative to Google NotebookLM (now Gemini Notebook). It is a research notebo
 > L31: **Choose your model** from OpenAI, Anthropic and Google with your own key, or run a local model through Ollama or L
-> L33: **Keep your data on your device.** The web app stores everything in your browser's IndexedDB, and the **desktop app
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `713d3e05930a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2464483f0435` · [字段定义](../../DATASET.md)*

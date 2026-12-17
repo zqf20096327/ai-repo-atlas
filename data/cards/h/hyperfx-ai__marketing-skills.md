@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hyperfx-ai/marketing-skills) · [官网](https://www.hyperfx.ai/mcp) · 组织维护
 
-**给 AI agent 用的营销技能集：广告投放、SEO、竞品研究等 24 项**
+**给 AI agent 提供营销技能包，经 Hyper MCP 执行广告与社媒任务**
 
-面向 AI agent 的营销领域技能集合，含 24 个 SKILL.md 格式技能，覆盖付费广告（Google/Meta/TikTok 等 9 个平台）、社交媒体发布、SEO 与竞品研究、图片/视频创意生成、邮件生命周期与分析。技能本身是 markdown 工作流与决策规则，实际工具调用通过 Hyper MCP 提供（100+ 集成与内置工具），可在支持 Agent Skills 规范的 50+ agent 中运行。需在 app.hyperfx.ai 配置 MCP 并接入对应平台集成。
+一组 SKILL.md 格式的营销技能集合，覆盖付费广告（Google/Meta/TikTok/Amazon 等）、社媒发布、SEO 研究、竞品调研、广告素材生成、邮件生命周期与分析，共 24 个技能。技能本身是包含工作流与决策规则的 markdown 文件，实际工具调用由 Hyper MCP 提供（100+ 平台集成与内置抓取、图像/视频生成工具），可在支持 Agent Skills 规范的多个 agent 上运行。每个动作可配置审批门槛。安装依赖 npx 命令。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 24 个营销技能：付费广告、社媒、SEO、竞品、创意生成、邮件、分析
-- 通过 Hyper MCP 提供 100+ 直接集成与内置工具（爬虫、图像/视频生成等）
-- 支持 Claude Code、Cursor、Codex 等 50+ 兼容 Agent Skills 规范的 agent
-- 技能可组合执行多步骤营销任务，每个动作可配置审批规则
+- 24 个营销技能（广告投放、SEO、竞品、创意、邮件、分析），可组合执行
+- 依赖 Hyper MCP 提供 100+ 平台集成与内置抓取/生成工具
+- 兼容支持 Agent Skills 规范的 50+ agent（Claude Code、Cursor、Codex 等）
+- 动作级审批权限配置，防止未授权操作
 
 ## 适用场景
 
-- 让 agent 规划并上线 Google/Meta/TikTok 广告投放
-- 自动进行关键词研究与竞品情报汇总
-- 批量生成符合品牌风格的广告图片与视频创意
-- 搭建冷邮件外联与用户生命周期邮件流程
+- 让 agent 端到端规划并投放 Google/Meta/TikTok 广告
+- 抓取竞品广告与社媒内容生成周报
+- 从聊天界面操作 GA4/Search Console 生成流量报告
+- 批量生成符合品牌风格的广告图文与短视频
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`工作流自动化` `视频生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: # Marketing Skills for AI Agents
+> L3: Agent Skills for marketing — paid ads, social media, SEO, AI search, competitor research, ad creative generation, em
 > L9: A skill is a markdown file (`SKILL.md`) with the workflows, decision rules, and example tool calls your agent needs 
-> L5: These skills run on the Hyper MCP, which gives your agent 100+ direct integrations and built-in marketing tools thro
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b2ce11cad743` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a697e74be9a0` · [字段定义](../../DATASET.md)*

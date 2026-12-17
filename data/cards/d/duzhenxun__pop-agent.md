@@ -2,9 +2,9 @@
 
 ⭐ 168 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
 
-**本地 web UI，让你查看并介入编码 agent 的运行过程**
+**给本地编码 Agent 提供网页工作台的 UI，可旁观推理并中途插话**
 
-PopAgent 是一个运行在本地的编码 agent 前端：读取 pi、Codex、Claude Code、OpenCode、DeepSeek Harness 等引擎的原生会话文件（JSONL），在网页中展示思考块、工具调用、变更文件、token 与成本，并支持回合中途打断纠正。提供语音输入/TTS、cron 定时任务、macOS 无障碍树驱动的电脑控制、任务画布、Web Push 推送与局域网远程访问。会话不落数据库、不需账号；macOS 提供 .dmg，其余平台 npm 安装（Node ≥ 22.19），Linux 编译 node-pty 需 make/g++/python3。
+PopAgent 是一个面向已安装编码 Agent 引擎的本地 Web 前端：左侧会话列表、中间流式展示思考块、工具调用、改动文件与 token/成本，用户可在回合中途插话纠正；会话直接读取引擎自身的 JSONL/线程文件，无数据库、无账号。支持 pi、Codex、Claude Code、OpenCode、DeepSeek Harness 等引擎，各自走原生循环；提供多引擎交叉审校、回合级 fork/跨引擎切换、12 种画布视图、免费中继远程访问、会话分享、语音、定时任务、桌面控制与手机推送。macOS 提供 .dmg，命令行经 npm 全局安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ PopAgent 是一个运行在本地的编码 agent 前端：读取 pi、Codex、Cl
 
 ## 能力要点
 
-- 以原生 SDK/JSON-RPC/ACP 接入 5 种引擎，能力矩阵控制 UI 按钮
-- 回合中途打断纠正（steering），会话保持引擎自身文件
-- 本地语音识别/TTS、cron 定时任务、Web Push 无第三方服务
-- 读取 macOS 无障碍元素树的电脑控制
+- 流式展示思考块/工具调用/成本，并支持回合中途插话
+- 多引擎并行只读审校与 PK（@codex @claude 等）
+- 回合级 fork、cherry-pick 与跨引擎交接
+- 免费公共中继实现无公网 IP 的远程 HTTPS 访问
 
 ## 适用场景
 
-- 在网页里查看编码 agent 的思考与工具调用过程并中途纠正
-- 手机远程查看/操作本机编码 agent 会话
-- 定时无人值守运行 agent 任务并接收推送
+- 在网页里实时旁观编码 Agent 的推理与文件改动并随时纠正
+- 让两个引擎对同一问题并行作答并比对结论
+- 在手机上远程查看和操控本机 Agent 会话
+- 把 Agent 会话以链接或离线 HTML 分享给他人
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ PopAgent 是一个运行在本地的编码 agent 前端：读取 pi、Codex、Cl
 ## 证据(README 行号)
 
 > L19: **What it is**: a front end that lays an agent's *process* open — thinking blocks, tool calls, changed files, token
-> L21: **What it isn't**: not another agent engine, and not a SaaS that moves your sessions to the cloud. It doesn't rewri
-> L96: |Engine|How it's wired|Notes|
+> L122: |**pi** (default)|native SDK|full plugin / skill ecosystem, lazy tool loading, approval gate, subagents, **native 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `47b307d6adc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `860a7b452dc4` · [字段定义](../../DATASET.md)*

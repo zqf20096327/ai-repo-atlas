@@ -2,9 +2,9 @@
 
 ⭐ 140 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google/doubleml-pipeline) · [官网](https://pypi.org/project/doubleml-pipeline/) · 组织维护
 
-**营销分析者的因果推断自动化库：估计促销/定价/媒体的增量效果与 ROI**
+**营销因果推断 Python 库：估计促销/定价/媒体的增量效果与 ROI**
 
-基于 DoubleML 与 AutoML（FLAML）的因果推断流水线：输入 date × region × product 的面板数据，自动完成模型选择、超参调优、交叉拟合、重复估计、置信区间、敏感性分析与报告生成，输出增量 KPI、CATE、ROI 及自包含 HTML 报告。可选的 Saturation DML 阶段估计媒体花费的饱和响应曲线并做预算分配优化。由 Google APAP 营销效果团队构建，依赖 Python 3.10+，从 PyPI 安装。
+基于 Double Machine Learning 的自动化因果推断流水线，从面板数据（日期×地区×产品）估计促销、折扣、定价与媒体投放的增量 KPI、CATE 与 ROI。FLAML 自动执行干扰模型选择，内置交叉拟合、多次重复估计、聚类稳健置信区间、遗漏变量敏感性分析与 HTML 报告输出。可选的 Saturation DML 阶段建模边际递减并附带预算优化器。由 Google APAP 营销效能团队构建，建立在 doubleml.org 的 DoubleML 包之上；AI 洞察解读部分独立于库本身，不引入 LLM 依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- run_full_pipeline 一次调用完成调参、交叉拟合、重复估计与 HTML 报告输出
-- FLAML 自动选择 nuisance 模型，支持并行候选学习器网格搜索
-- Saturation DML 可选阶段：饱和曲线估计与 KKT 预算分配优化
-- Agentic AI 结果解读示例：Gemini agent 加载 causal-insights 技能读取运行结果
+- run_full_pipeline 一键完成模型选择、交叉拟合、重复估计、置信区间与诊断报告
+- FLAML AutoML 自动调参，候选学习器并行拟合并排名
+- 可选 Saturation DML：估计响应曲线并做 KKT 预算分配优化
+- 输出自包含 HTML 报告、各阶段 CSV 与 metadata.json
 
 ## 适用场景
 
-- 估计上季度折扣带来的增量收入与 ROI
-- 评估电视广告花费是否已饱和
-- 找出促销在哪些地区、哪些时段效果最好
-- 在区域和周期之间重新分配营销预算
+- 估计上季度折扣带来的额外收入及其 ROI
+- 评估电视投放是否已饱和、是否仍值得继续
+- 找出促销在哪些地区、哪些月份效果最好并重新分配预算
+- 对无法做 A/B 测试的观测数据做敏感性分析
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: (date × region × product). It uses Double Machine Learning (DML) to remove the
-> L80: `run_full_pipeline` takes your data frame and your choice of Y / T / X and runs
-> L112: ### Agentic AI utilization for insight generation
+> L10: `doubleml-pipeline` estimates the incremental sales and ROI of promotions,
+> L13: influence of confounders such as seasonality and holidays, and AutoML (FLAML)
+> L67: never saw it) — and `doubleml-pipeline` adds the automation around it: model
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b71b353d93b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `125c2c1a7ca3` · [字段定义](../../DATASET.md)*

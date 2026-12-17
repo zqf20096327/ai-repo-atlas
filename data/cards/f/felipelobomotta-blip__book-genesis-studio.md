@@ -2,9 +2,9 @@
 
 ⭐ 183 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/felipelobomotta-blip/book-genesis-studio) · [官网](https://felipelobomotta-blip.github.io/book-genesis-studio/) · 个人维护
 
-**给 AI agent 提供从想法到成书的写作工作流插件**
+**依托自有 AI CLI 把一句话创意推进到 EPUB 成书的本地写作工作室**
 
-Book Genesis 为 Claude Code、Codex、OpenCode 等多个 agent 宿主安装一套写作技能：将想法转化为书籍需经过 intake、架构、逐章草稿、盲读者批评、有界修订与导出打包等阶段，输出 manuscript.md 与验证的 EPUB（DOCX/PDF 需既有依赖）。工作流以文件形式保存在用户自己的文件夹中，修订对每个 gate 最多三轮。作者声明为 beta，完整无人值守运行仍在验证，质量 gate 未达成会被记录在交付报告中。附本地 Web UI 与独立安装器。
+本地编辑工作台与 8 阶段写作流水线：输入一句话创意后，经角色构建、章节大纲、起草、对抗审计、有界 A/B 修订到 EPUB 导出，运行在用户已有的 AI CLI（codex/claude 等）之上，无需 API 代理或 pip 安装，纯 Python 标准库零依赖。核心机制包括四读者盲评隔离、连续性台账、确定性 Prose X-Ray 文本遥测。也可作为插件安装到 16 种 agent CLI，并提供无头 CLI 控制器与 doctor/new/resume 命令。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Book Genesis 为 Claude Code、Codex、OpenCode 等多个 agent 宿主安装一�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Book Genesis 为 Claude Code、Codex、OpenCode 等多个 agent 宿主安装一�
 
 ## 能力要点
 
-- 四模拟读者盲评 + 十维 rubric 评分 + 只读审计员引用原文
-- 修订按读者 gate 与 rubric gate 各限三轮，保留原稿与证据
-- 导出 manuscript.md、验证 EPUB 与编辑打包（logline/blurb/synopsis 等）
-- 纯 Python 标准库的本地 Web UI，仅监听 localhost
+- 8 阶段流水线：从创意催化到 EPUB 与编辑营销包导出
+- 四类盲评读者在隔离上下文中评估，不见大纲与评分标准
+- 确定性 Prose X-Ray 纯代码遥测（EN/PT-BR）测量对话比例与句式节奏
+- 可安装为 16 种 agent CLI 的可移植技能插件，含无头 CLI 控制器
 
 ## 适用场景
 
-- 让 AI agent 按阶段流程把一个想法写成完整书籍草稿
-- 对已有稿件运行盲读者批评与编辑打包技能
-- 独立作者生成 EPUB 与营销文案（hook test、query letter）
+- 把一句话小说创意推进到完整书稿并导出 EPUB
+- 为已有草稿运行独立的盲读者评审面板
+- 在 Codex/Claude Code 等 agent 中以插件方式写书
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Book Genesis 为 Claude Code、Codex、OpenCode 等多个 agent 宿主安装一�
 
 ## 证据(README 行号)
 
-> L5: Book Genesis gives your AI agent a workflow for turning an idea into a complete book: planning, chapter-by-chapter w
-> L48: **Install beta 7 in your existing agent.** No Book Genesis account or separate API key. Python 3.10+ and your host'
+> L3: **Turn a one-line shower idea into an audited, EPUB-ready book — locally, on your own AI CLI.**
+> L27: Your browser opens at `http://127.0.0.1:4173` (localhost-only). Drop a one-line shower idea, optionally **Shape int
+> L94: python runner/installer.py install claude   # or: codex, opencode, hermes, openclaw, antigravity, cursor, ...
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fd9893a1bd1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `d99a10cf44ca` · [字段定义](../../DATASET.md)*

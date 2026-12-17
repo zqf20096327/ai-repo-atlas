@@ -2,9 +2,9 @@
 
 ⭐ 123 · C++ · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
 
-**在 DAW 内直接调用 8 个 AI 音乐模型生成音频的 VST3/AU 插件**
+**把 8 个开源 AI 音乐模型装进 DAW 的 VST3/AU 插件**
 
-基于 JUCE 的音频插件（VST3/AU/独立版），面向在 Ableton、FL Studio 等 DAW 中工作的音乐人，把 yuey(YuE2)、sa3(stable-audio-3)、gary(musicgen)、jerry(stable-audio-open-small)、rc-jerry(foundation-1)、carey(ace-step)、terry(melodyflow)、darius(magenta-realtime) 八个音乐生成/变换模型接入音轨，并内置基于 stems.cpp 的本地分轨器。后端可选远程托管或本地 gary4local 应用（Windows CUDA/Vulkan、Linux Vulkan、macOS Metal）。插件本体无需编译，从发布包安装。
+基于 JUCE 的音频插件（VST3/AU/独立版），面向在 DAW 中工作的音乐人，将 YuE2、stable-audio-3、musicgen、stable-audio-open-small、foundation-1、ace-step、melodyflow、magenta-realtime 3 八个模型封装为插件内功能，提供文本到音频、循环生成、音频延续/变换、伴奏渲染与基于 stems.cpp 的本地 stem 分离。推理经自托管远程后端或本机 gary4local 完成，本地生成需 GPU，Windows 支持 CUDA 或 Vulkan，Linux 用 Vulkan，macOS 用 Metal。提供 Windows/Linux/macOS 安装包，Linux 为 preview。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 在 DAW 内直接生成、续写、变换音频并可作为 MIDI 拖入工程
-- 八模型接入与内置本地 stem separator（stems.cpp）
-- 远程后端与本地 gary4local 双路径，支持跨机部署（端口 8020 + 配对令牌）
-- yuey 支持记录转谱、乐谱编辑、BPM/调性感知与 LoRA 风格
+- 8 个 AI 音乐模型以插件形式在 DAW 内直接生成音频
+- 渲染结果可作为 MIDI 拖入 DAW 或在乐谱窗口编辑后再渲染
+- 内置基于 stems.cpp 的本地 stem 分离（Vulkan 或 CPU 回退）
+- 本地后端 gary4local 可运行于另一台机器，经端口/令牌接入
 
 ## 适用场景
 
-- 在 DAW 会话内用文本提示生成/续写音乐片段
-- 把录音 buffer 变换为其他音色或重制为不同风格
-- 将生成乐谱拖入工程作为 MIDI 继续编辑
+- 在 Ableton/FL Studio 等宿主中按工程 BPM 与调性生成循环与延续
+- 录制一段音频后让模型做伴奏、变换或翻唱式重制
+- 把生成的旋律导出为 MIDI 继续编曲
+- 在本机分离录音或模型输出的 stem
 
 ## 场景标签
 
- · 领域:音乐制作/AI 音频工具
+ · 领域:音乐/音频制作工具
 
 ## 证据(README 行号)
 
 > L5: a VST3/AU plugin for musicians who want AI to meet them where they actually
 > L44: gary4juce now gives you **eight AI music models** directly in your DAW:
-> L169: - **localhost** - your machine, requires GPU, full control
+> L61: > yuey runs on the remote backend for everyone, and locally through gary4local on Windows, macOS and Linux.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b9cad926e05e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `221575dde79a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 134 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
 
-**自托管的 AI agent 操作系统：构建、运行并扩展带工具能力的 agent**
+**开源 AI Agent 操作系统：构建、运行和扩展具备工具能力的智能体**
 
-以 fair source（AGPL v3）许可发布的平台，用于构建和运行可持久化、多工具、自主执行的 AI agent。核心机制包括：带个性、记忆与工具的 Agent，名为 MCA（Model Context Apps）的工具系统（内置 70+ 应用，覆盖邮件/日历/GitHub/部署等），多 agent 协作的 Workspaces，以及可按 agent 配置的 LLM 后端（Anthropic/OpenAI/Gemini/Ollama 等及任意 OpenAI 兼容端点）。技术栈为 TypeScript + Node.js + MongoDB + React Native/Expo，通过 Docker Compose 自托管，每 24 小时发送一次可关闭的遥测报告。
+Teros 是一个以 TypeScript 编写、通过 Docker 自托管的 AI Agent 平台，采用 GNU AGPL v3 许可。其核心概念包括：带人格、记忆与系统提示的 Agent，可多 Agent 在工作区协作并共享任务列表；以及名为 MCA 的工具系统，内置 70 余个应用，覆盖生产力、开发、AI/媒体与业务集成类。每个 Agent 可指定不同的 LLM 提供商，支持本地 Ollama 与任意 OpenAI 兼容端点。安装脚本需 Docker，约 5–10 分钟；开发环境还需 Node 26、pnpm 12 与 C/C++ 工具链。平台每 24 小时发送一次遥测报告，管理员可在设置中关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MCA 工具系统开箱内置 70+ 应用，可自行构建扩展
-- 多 agent Workspaces 共享上下文与 Tasks 列表
-- 支持多家 LLM 提供商及任意 OpenAI 兼容端点，每个 agent 可配不同模型
-- 内置本地 Whisper 与 Qdrant，端口冲突自动协商迁移
+- 内置 70 余个 MCA 工具应用，覆盖 Gmail/GitHub/Slack/Notion 等服务
+- 多 Agent 工作区：共享上下文与可被认领的 Tasks 任务列表
+- 支持多个 LLM 提供商及任意 OpenAI 兼容端点，每个 Agent 可用不同模型
+- 端口冲突自动协商、版本固定与应用内更新机制
 
 ## 适用场景
 
-- 搭建可自主执行任务的私人 AI 助手（邮件、日历、代码、部署）
-- 为团队自托管多 agent 协作工作区
-- 通过本地 Ollama 或自建 vLLM 端点运行本地模型的 agent 平台
+- 自托管一个可持续运行、能调用多种工具的个人 AI 助手
+- 让多个 Agent 在共享工作区协作处理项目任务
+- 接入本地模型或自有 OpenAI 兼容端点运行 Agent
 
 ## 场景标签
 
-`AI 助手` `多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L35: Teros is a fair source platform for building and running **AI agents with real tool capabilities**. Think of it as 
-> L55: LLM backends. Teros supports Anthropic, OpenAI, Google Gemini, OpenRouter, Ollama (local and cloud), Zhipu, MiniMax
 > L49: The tool system, called **Agent Apps** in the app (MCAs, Model Context Apps, in the code). An MCA is a self-contain
+> L55: LLM backends. Teros supports Anthropic, OpenAI, Google Gemini, OpenRouter, Ollama (local and cloud), Zhipu, MiniMax
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f67ea1cb56d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `974c393f3fb9` · [字段定义](../../DATASET.md)*

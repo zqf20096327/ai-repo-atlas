@@ -1,10 +1,10 @@
 # Robin-WZQ/Awesome-Backdoor-on-LMMs
 
-⭐ 116 · 推送 2026-12-14 · [GitHub](https://github.com/Robin-WZQ/Awesome-Backdoor-on-LMMs) · [官网](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176618816.64264497/v3) · 个人维护 · 中文 README
+⭐ 116 · 推送 2026-12-14 · [GitHub](https://github.com/Robin-WZQ/Awesome-Backdoor-on-LMMs) · [官网](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176618816.64264497/v3) · 组织维护
 
 **面向安全研究者的 LMM 后门攻击与防御论文清单**
 
-与其综述论文配套维护的论文聚合清单，收录大规模多模态模型（视觉语言预训练模型、文本条件扩散模型、VLM 与 Agent）上的后门攻击与防御研究。按模型类别与攻击/防御两个维度分节，每条条目含发表时间、标题、发表会议/期刊、论文链接与代码链接，欢迎社区通过 PR/issue 补充条目并附引用指南。
+与团队综述《Backdoor Attacks and Defenses on Large Multimodal Models》配套的论文策展仓库，按模型类别分节收录：视觉语言预训练模型、文本条件扩散模型、VLM 与 Agent 等方向的后门攻击与防御工作，每条列出时间、标题、发表会议、论文链接与代码链接。目录结构化组织，欢迎社区通过 PR 与 issue 补充条目，并给出引用方式与联系邮箱。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按模型类别（VLP、文本条件扩散模型等）与攻击/防御分节组织
-- 每条条目附论文链接、发表会议与代码链接
-- 与作者的 LMM 后门攻防综述论文对齐
-- 接受社区 PR/issue 补充
+- 按 VLP / 扩散模型等类别分节收录攻击与防御两条线
+- 每条论文附会议来源、论文链接与代码链接
+- 与作者的 LMM 后门综述论文对齐
 
 ## 适用场景
 
-- 调研多模态模型后门攻击与防御的研究进展
-- 查找带开源实现的攻防方法论文
-- 综述写作或安全课程选题时收集文献
+- 查找多模态模型后门攻击方向的论文与代码
+- 调研针对 CLIP、扩散模型的后门防御方法
+- 跟进安全领域的最新发表记录
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L3:  Curated list of backdoor attacks and defenses on Large Multimodal Models (LMMs), aligned with our work: Backdoor At
-> L24: |Time|Title|Venue|Paper|Code|
+> L18: ## 👑 Awesome Papers
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `10410c2a59b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cd08a125ae4f` · [字段定义](../../DATASET.md)*

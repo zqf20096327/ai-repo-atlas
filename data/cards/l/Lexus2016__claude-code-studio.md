@@ -1,10 +1,10 @@
 # Lexus2016/claude-code-studio
 
-⭐ 147 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/Lexus2016/claude-code-studio) · [官网](https://lexus2016.github.io/claude-code-studio/) · 个人维护
+⭐ 147 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/Lexus2016/claude-code-studio) · [官网](https://lexus2016.github.io/claude-code-studio/) · 个人维护 · 中文 README
 
-**为 Claude Code CLI 提供网页/桌面工作台的 WebUI**
+**Claude Code CLI 的自托管网页/桌面工作台**
 
-自托管的工作区，把 Claude Code CLI 包装成浏览器或原生桌面应用使用：SQLite 存储的会话与项目历史、看板任务队列与定时任务、多 agent 编排、MCP 服务器与 skills 管理、SSH/Telegram 远程访问，并提供文件/截图附件、任务中插入澄清指令、思考过程持久化与翻译等能力。前置要求为 Node.js 18+ 与已登录的 Claude Code CLI（Claude Pro/Max 订阅），默认仅监听 localhost，桌面版单用户绑定 127.0.0.1。
+为 Claude Code CLI 提供浏览器或原生窗口形式的工作区：以 SQLite 存储会话与项目设置，提供看板任务队列、定时任务与可配置 task worker、多 agent 编排、MCP 服务器与 skills 管理、SSH/Telegram 远程接入及实时输出流。前提是本机已安装并登录 Claude Code CLI（Claude Pro 或 Max 订阅）；默认仅监听 localhost，桌面版为单用户并绑定 127.0.0.1。提供 macOS/Windows/Linux 安装包，也支持 npx、npm、源码与 Docker 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 聊天、看板任务、定时任务与多 agent 编排集成在统一界面
-- 支持 MCP 服务器、skills 管理与 Claude CLI 会话导入
-- SSH 与 Telegram 远程访问，任务进行中可插入澄清或排队指令
-- 提供 macOS/Windows/Linux 桌面安装包并内置自更新
+- 网页与桌面（Electron）两种形态，共享同一本地服务器，支持旧版数据一键迁移
+- Kanban 任务队列、定时任务与多 agent 编排，任务结果可先审核再采信
+- 导入 Claude Code CLI 已有会话，持久化 thinking blocks 并支持界面语言翻译
+- SSH 与 Telegram 远程接入，Docker 部署与容器升级数据迁移指引
 
 ## 适用场景
 
-- 在浏览器或桌面窗口中使用 Claude Code 而不是终端
-- 用看板和定时任务组织多个编码任务的队列与结果审查
-- 通过 Telegram 或 SSH 远程操控本地 Claude Code 会话
+- 在浏览器里使用 Claude Code 并按项目组织聊天与任务
+- 用看板和定时任务管理多个 Claude Code 作业
+- 通过 SSH 或 Telegram 远程访问家中的 Claude Code 环境
+- 导入并回看 CLI 历史会话中的推理过程
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L5: **A self-hosted web and desktop workspace for Claude Code CLI: chat, Kanban tasks, and project management.**
-> L23: Use Claude Code from a browser or desktop window, with project work organized in one interface.
 > L66: **Prerequisites:** Node.js 18+ + Claude Code CLI installed and logged in (Claude Pro or Max subscription)
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `97842882d85b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb7bd90bdc71` · [字段定义](../../DATASET.md)*

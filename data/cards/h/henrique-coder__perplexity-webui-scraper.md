@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/henrique-coder/perplexity-webui-scraper) · [官网](https://perplexity-webui-scraper.readthedocs.io) · 个人维护
 
-**Perplexity WebUI 的非官方 Python 客户端、CLI、MCP 服务器与 OpenAI 兼容 API**
+**面向开发者的 Perplexity WebUI 非官方 Python 客户端、CLI、MCP 与 API 服务**
 
-调用 Perplexity WebUI 的未公开端点实现对话、文件上传与流式输出，非抓取页面 HTML。需 Perplexity 账户会话凭证（wsk_ 压缩 token 或原始 cookie），免费账户限文本提示，Pro/Max 模型与文件上传需付费。提供 token 生成/转换命令、OpenAI 兼容 REST API（仅 /v1/chat/completions，含流式与图片 Data URL）、MCP 服务器，可将各模型作为工具暴露给 AI agent。发布于 PyPI 与 GHCR 容器镜像。README 声明非官方工具，内部 API 可能变更。
+通过 Perplexity 未公开的 WebUI 端点提供会话对话、文件上传与流式输出的非官方客户端，不抓取页面 HTML。提供四种形态：Python 库、生成 wsk_ 会话凭证的 CLI、OpenAI 兼容的 REST API 服务器（FastAPI/Uvicorn）以及把各模型暴露为工具的 MCP 服务器。需 Perplexity 账户的会话 cookie 或 wsk_ 凭证，免费账户仅文本提问，Pro/Max 模型与文件上传需付费账户。README 声明内部 API 可能变动，风险自担。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Python 库、CLI、OpenAI 兼容 REST API、MCP 服务器四种形态
-- wsk_ 压缩凭证生成、转换与还原的 token 命令
-- 模型可用性状态（available/unknown/unavailable）与账户层级检查
-- MCP 服务器将每个 Perplexity 模型暴露为 AI agent 工具
+- Python 客户端、CLI、OpenAI 兼容 REST API、MCP 服务器四种形态
+- token 命令经邮箱验证生成可逆混淆的 wsk_ 会话凭证
+- 模型状态分级：available/unknown/unavailable，非可用状态需 allow_risky_model=True 确认
+- Chat Completions 支持流式、base64 图片与线程延续，内置拒绝自主 agent 循环的系统指令
 
 ## 适用场景
 
-- 用 OpenAI 兼容接口接入 Perplexity 模型做问答
-- 为 Claude Desktop 等 agent 配置 Perplexity 搜索问答工具
-- 命令行生成和管理 Perplexity 会话凭证
+- 用 OpenAI SDK 调用本地 API 服务器获取 Perplexity 回答
+- 给 Claude Desktop 等 AI 客户端配置 Perplexity 模型的 MCP 工具
+- 在 Python 脚本中以流式方式查询 Perplexity 会话
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/API 接入
 
 ## 证据(README 行号)
 
 > L5: Unofficial Python client for Perplexity's WebUI-backed endpoints. It does not scrape page HTML.
-> L15: This unofficial client uses undocumented Perplexity WebUI endpoints for conversations, file uploads, and streaming;
-> L125: `POST /v1/chat/completions` is the only text-generation endpoint. It is a read-only question-answering mirror of P
+> L113: |`perplexity-webui-scraper api`|`api`|Start the OpenAI-compatible REST API server|
+> L120: `POST /v1/chat/completions` is the only text-generation endpoint. It is a read-only question-answering mirror of P
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `c5644ed801ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `981492b0b524` · [字段定义](../../DATASET.md)*

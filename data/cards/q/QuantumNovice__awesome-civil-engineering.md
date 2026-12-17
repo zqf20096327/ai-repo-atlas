@@ -2,9 +2,9 @@
 
 ⭐ 131 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/QuantumNovice/awesome-civil-engineering) · [官网](https://quantumnovice.github.io/awesome-civil-engineering/) · 个人维护
 
-**土木工程软件与编程资源清单（awesome 列表）**
+**土木工程软件与编程资源清单，按方向分类收录**
 
-以 awesome-list 形式组织的土木工程软件与编程资源目录，按报告文档、水資源与排水、结构分析与设计、结构仿真、岩土工程、交通工程等类别罗列条目，每条附一句功能描述；条目覆盖商用软件（SAP2000、ETABS、PLAXIS 等）与开源项目（OpenSees、FEniCSx、CalculiX、EPA SWMM 等）。README 本身不含安装或运行说明，定位为领域资源索引，供工程师与研究者检索工具。
+一份以 awesome-list 形式维护的土木工程软件与编程资源目录，按报告文档、水资源与排水、结构分析与设计、结构仿真、岩土工程、交通工程等章节组织条目；每条为软件名称加一句功能说明，覆盖商业软件与开源项目（如 EPA SWMM、OpenSees、CalculiX、FEniCSx、OpenGeoSys 等）。目录本身不提供安装或运行方式，以条目索引与外部链接为主，欢迎社区贡献。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按水利、结构、岩土、交通等工程子领域分类组织
-- 混合收录商业软件与开源有限元/水力建模工具
-- 每条目提供一行功能描述
+- 按水利、结构、岩土、交通等工程方向分章节组织条目
+- 同时收录商业软件（SAP2000、Abaqus、PLAXIS 等）与开源项目（OpenSees、Code_Aster、FEniCSx 等）
+- 含贡献邀请（contributions-welcome 主题标签）
 
 ## 适用场景
 
-- 为水利/洪水建模寻找可用的开源求解器
-- 对比了解各结构分析与有限元软件的功能定位
-- 按工程子领域检索行业软件工具
+- 查找某个工程方向可用的分析与设计软件
+- 对比商业与开源的有限元/水力建模选项
+- 为课程或项目整理土木软件参考清单
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 > L1: # Awesome Civil Engineering Awesome
 > L5: ## Contents
+> L55: ## Structural Analysis & Design Software
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2d84f49d1e39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e200fa653acd` · [字段定义](../../DATASET.md)*

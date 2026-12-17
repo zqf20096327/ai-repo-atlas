@@ -2,9 +2,9 @@
 
 ⭐ 146 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tapilot-ai/tapilot) · [官网](https://tapilot.lifeos.md) · 组织维护 · 中文 README
 
-**用自然语言操控 Android 手机的 AI agent 应用**
+**用自然语言操控 Android 手机屏幕的 AI agent 应用**
 
-运行在 arm64 Android 11+ 手机上的原生应用：用户以自然语言下达任务，由 Midscene 提供基于截图的视觉规划、定位与动作执行，通过 Android 无障碍权限操作屏幕，完成跨应用任务并生成 HTML 回放报告。日常使用无需 ADB、Shizuku 或 root，但需配置远程视觉模型 API；端侧编排不等于离线推理。支持语音输入（Volcengine/Deepgram 可选）、Wi-Fi 电脑端控制插件及实验性后台屏幕功能。项目自述为实验性。
+Tapilot 是一个 Android 应用，用户以自然语言下达任务，由 Midscene 提供视觉规划、定位、动作执行与 HTML 回放报告，应用自身提供原生 UI、设备适配层、模型传输、会话保存与任务生命周期管理。通过 Android Accessibility 执行操作，日常使用无需 ADB、Shizuku 或 root；模型推理走用户配置的远程 HTTP(S) API，本地编排不等于离线推理。要求 arm64 Android 11+ 手机与受支持的视觉模型，项目处于实验阶段，Beta APK 分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言驱动的截屏视觉理解与跨应用任务执行（Midscene）
-- 支持任务接管/继续、逐步骤截图校验与 HTML 回放报告
-- 可选 Volcengine/Deepgram 语音转录与语音播放
-- Wi-Fi 电脑端控制插件（pinned TLS）与实验性后台屏幕
+- 自然语言跨应用任务执行，可中途追加指令、停止与接管
+- 每步操作附带独立截图校验，生成 Midscene HTML 回放报告
+- 内置 Node.js worker 在手机上运行编排
+- 可选 Volcengine/Deepgram 语音输入与朗读
 
 ## 适用场景
 
-- 让手机按一句话完成跨应用的查找与操作任务
-- 动口不动手：用语音向手机下达指令
-- 在电脑上通过 Wi-Fi 远程操控已配对的手机
+- 让 AI 代为在手机上点按、滑动、输入并完成跨应用任务
+- 执行后回看截图与操作记录核验结果
+- 通过 Wi-Fi 从电脑配对控制手机
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Give your Android phone a task in plain language.**
-> L37: - **Operate apps in natural language.** Tap, swipe, scroll, type, launch apps and
-> L115: Midscene supplies the visual planning, locating, action execution and reports.
+> L118: Midscene supplies the visual planning, locating, action execution and reports.
+> L121: model inference uses the configured remote provider. **On-device orchestration
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `db8eac21885b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b7eb7aacc04d` · [字段定义](../../DATASET.md)*

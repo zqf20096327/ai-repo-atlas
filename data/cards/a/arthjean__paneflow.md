@@ -2,9 +2,9 @@
 
 ⭐ 113 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
 
-**面向编码 Agent 的原生终端多路复用器**
+**面向 coding agent 的原生终端多路复用器**
 
-用 Rust 与 GPUI 构建的原生终端多路复用器，用于并行运行编码 Agent：项目以标签页与分格组织，支持 Git worktree 隔离任务；提供 Changes（对 HEAD 的 diff）、Files（集成编辑器）与终端三联 dock，可读取、中断或接管任一终端。Agent 以普通 CLI 进程运行并自行连接其模型提供方；会话由独立宿主进程承载，可在退出应用后保持运行。预填充提示、提交需显式确认并受权限控制；提供 paneflow CLI 供脚本或 Agent 读取、监控与控制窗格。
+用 Rust 与 GPUI 构建的原生终端复用器，面向 coding agent 工作流：以标签页与分窗组织项目，并行运行多个 CLI agent，关闭应用后经独立宿主进程保持会话存活，Changes 面板对比 checkout 与 HEAD 的 diff，Files 面板提供带 Git 标记的集成编辑器。提供 paneflow CLI 让脚本或其他 agent 读取、检索、写入任意窗格，配套 hooks、status line 与 paneflow-conductor skill 集成；文本注入与提示提交均为显式、需授权触发。GPL-3.0-or-later，提供 Linux/macOS/Windows 原生安装包。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 任意 CLI Agent 均可运行（Claude Code、Codex、Gemini、opencode 等）
-- 会话由独立宿主进程承载，退出应用后可保持运行并重连
-- paneflow CLI 支持跨窗格 read/search/write/ask/do，含不可信数据包装与配对授权
-- flow.toml 声明式工作区编排，依赖排序与就绪模式等待
+- 并行运行任意 CLI agent，关闭应用后会话由宿主进程保持存活
+- paneflow CLI 支持 agent 间读取窗格回滚、搜索与受限写入
+- Changes 面板 diff 审阅 + 带 Git 标记的集成编辑器
+- flow.toml 声明式工作区编排，提交显式且需授权
 
 ## 适用场景
 
-- 在同一界面并行管理多个编码 Agent 会话
-- 让一个 Agent 读取另一个 Agent 的窗格输出避免手动复制
-- 脚本化编排多窗格任务并等待完成信号
-- 审查 Agent 产生的代码改动并逐块回退
+- 在同一界面并行管理多个 coding agent 会话
+- 让一个 agent 读取/指挥另一个 agent 的窗格而无需复制粘贴
+- 审阅 agent 修改的代码 diff 并回退个别代码块
+- 用 flow.toml 编排多窗格自动化流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
 > L10: Paneflow is a native terminal multiplexer for coding agents. Run agents in parallel, keep their sessions running wh
 > L14: Works with any CLI agent - Claude Code, Codex, Gemini, opencode, Pi, Hermes, you name it.
-> L16: Paneflow runs locally: agents are ordinary CLI processes in ordinary terminals and connect to their own model provi
+> L18: Free and open source under GPL-3.0-or-later. Built with Rust and Zed's GPUI, using Ghostty's `libghostty-vt` termin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e68b83158b91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `88125f4cd443` · [字段定义](../../DATASET.md)*

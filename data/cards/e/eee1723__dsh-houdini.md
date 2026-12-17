@@ -2,9 +2,9 @@
 
 ⭐ 128 · Python · 推送 2026-12-16 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
 
-**DeepSeek Harness 桌面插件：让 AI Agent 用自然语言构建 Houdini 工程**
+**让 AI Agent 用自然语言构建与维护 Houdini 工程的 DSH 插件**
 
-为 DeepSeek Harness Desktop 提供的插件，新增一个 Houdini 模式，使 AI Agent 能以自然语言创建、检查和维护可继续编辑的 SideFX Houdini 工程，产出节点网络、参数和数字资产而非生成图。覆盖程序化建模、HDA 封装、场景排错诊断、HIP 保存与渲染结果查看。通过 Desktop 插件索引或 npm 包名安装，需配合指定版本的 Desktop 宿主与 Houdini 21.0/22.0 使用。
+官方 DeepSeek Harness Desktop 的插件，在 Desktop 中增加 Houdini 模式：Agent 经本机 Bridge 进入 Houdini 主线程串行队列，通过 HOM 调用观察、创建、修改节点网络并交付可编辑工程。覆盖程序化建模、HDA 制作、既有工程修复、Solaris/Karma 渲染、教程重建与独立 hython 计算等方向。会话、模型、账户与文件权限由 Desktop 管理；工程选择、节点修改权限与文件授权分别维护。当前版本面向 Windows x64、DSH 0.3.0-rc.2 与 Houdini 21.0/22.0，仓库尚未声明许可证。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 在 Desktop 内以自然语言搭建可编辑的 Houdini 节点网络与参数控制节点
-- 支持封装 HDA、保存 HIP、定位网络错误与查看执行回执
-- 提供插件索引与 npm 包名两种安装途径，兼容 npmmirror 镜像
-- 支持从 Houdini 内 Open Workspace 回到同一对话现场
+- 交付原生节点网络、HIP 与 HDA，而非仅生成脚本或图片
+- HOM 调用经本机 Bridge 进入 Houdini 主线程串行队列执行
+- 区分执行回执、几何检查与视觉验证等不同事实，未观察内容标记未验证
+- 支持独立 hython 进程运行工程副本，不触碰 live 现场
 
 ## 适用场景
 
-- 让 AI 按文字描述搭一套参数化的程序化模型（如螺旋楼梯）
-- 在 Houdini 场景里定位错误并查看渲染与任务执行回执
-- 整理节点、封装 HDA 后交付 Unreal 使用
-- 把文字/视频教程转成可调整的示例工程
+- 让 Agent 搭建参数化可编辑的程序化资产
+- 定位并修复既有网络中的 cook 与依赖问题
+- 把确认过的网络整理成 HDA 工具
+- 根据本地教程重建可继续修改的教学工程
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: 在 DeepSeek Harness Desktop 里用自然语言操作真实的 Houdini 工程。得到的是可以继续改的节点网络、参数和数字资产，不是一张生成图。插件增加一个 **Houdini** 模式，不替换 Desktop，也
-> L17: **Windows x64 · DSH 0.2.3-alpha.2 / 0.2.2-rc.5 · Houdini 21.0 / 22.0**。先在 Desktop 设置中查看宿主版本：仍使用 rc.3 时选插件 **0.1.12*
+> L14: DSH-Houdini 是官方 **DeepSeek Harness（DSH）Desktop** 的标准插件。它在 Desktop 中增加一个 **Houdini 模式**，让 Agent 在你明确选择的 Houdini 现场里观
+> L29: - **继续使用 DSH。** 会话、模型、账户、任务、文件权限和通用界面都由 Desktop 管理，不复制第二套账户或聊天系统。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ce74a004da88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `494578c9e67a` · [字段定义](../../DATASET.md)*

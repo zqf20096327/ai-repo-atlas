@@ -2,9 +2,9 @@
 
 ⭐ 160 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sleeplesshan/dual-brain) · 个人维护
 
-**为 AI 编程助手提供左右脑互补审查与项目记忆的技能**
+**可移植 AI 技能：做设计评审、实现验证与自主改进实验**
 
-一个可移植的 agent 技能（skill）：Right Brain 负责宏观架构、跨组件影响与备选方案，Left Brain 负责契约、边界用例与代码级检查，主 agent 负责整合修改。内置 .dual-brain/MEMORY.md 的四级项目记忆（Hot/Warm/Cold/Archived），审查者只输出带证据的有限发现。适用于模糊设计、风险重构与陌生集成；简单改动走本地短审查路径。README 声明不保证每个任务结果更好或延迟更低，聊天模式下仅输出分析与补丁建议。
+以 agent 技能形式分发（SKILL.md + references/），加载到 Codex、Claude Code 等宿主后运行：给定目标与评估标准，agent 测量基线、提出假设、实现候选并按同一标准验证，保留最优已验证结果。内部由 Right Brain（系统级找因）、Left Brain（契约/边界/测量检查）与主 agent 协作，评审结果只读时保持 read-only。项目记忆存于 .dual-brain/MEMORY.md，分 Hot/Warm/Cold/Archived。仅聊天模式下只能给出分析或补丁建议，不能写入文件或运行测试。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 左右脑分工的多 agent 审查工作流（宏观架构 vs 代码契约）
-- .dual-brain/MEMORY.md 四级项目记忆与迁移规则
-- 支持 Codex、Claude Code、Grok、Grok Bot、Muse 五种接入方式
-- 附带 benchmark 套件：对比单 agent 与 Dual-Brain 的表现
+- 目标+评估标准驱动的迭代改进循环，可设时间/试验预算
+- Right/Left Brain 双评审角色与本地两轮回退机制
+- 支持 Codex/Claude Code/Grok/Muse 等宿主的加载路径
+- 项目记忆契约：仅存决策依据与证据，不存日志
 
 ## 适用场景
 
-- 重构授权层等高风险变更前做双重审查
-- 对照已有项目决策比较多个缓存设计方案
-- 在陌生第三方集成时让两个独立审查者互补检查
+- 给 agent 一个性能目标让它迭代优化并验证
+- 对模糊设计或高风险重构做双人独立评审
+- 评审代码，无可证实问题时保持不变
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: A portable skill for complementary review and durable project memory. The Right Brain takes the macro view of the pr
-> L91: ## Current Codex and models
-> L97: For a particular task, compare correctness, elapsed time, and reported token usage separately. More reasoning, more
+> L7: Dual-Brain reviews designs, verifies implementations and runs experiments to improve a result. Right Brain looks for
+> L34: |Environment|How to load Dual-Brain|
+> L49: git clone https://github.com/sleeplesshan/dual-brain.git ~/.agents/skills/dual-brain
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `316dd64d9bd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b7cea544224` · [字段定义](../../DATASET.md)*

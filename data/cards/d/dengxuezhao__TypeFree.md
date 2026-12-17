@@ -2,45 +2,45 @@
 
 ⭐ 144 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/dengxuezhao/TypeFree) · [官网](https://typefree.xuezhao.space) · 个人维护 · 中文 README
 
-**Android 双引擎输入法：Rime 打字 + BYOK/离线 AI 语音与帮写**
+**Android 本地优先双引擎输入法：Rime 打字加离线/BYOK AI 语音**
 
-面向 Android 用户的输入法应用，将两套引擎合为一体：打字侧内置 C++ librime 1.17.0，支持全拼、九键 T9、6 种双拼及多种形码方案导入，智能英文含滑行输入与自动纠错；AI 侧可零 Key 离线运行（sherpa-onnx 语音 + llama.cpp 本地 Qwen 0.8B），或用户自填 API Key 直连 Gemini Live、DeepSeek、阿里云百炼、豆包、OpenAI、本地 Ollama，提供悬浮语音胶囊、划词问 AI 与零读屏帮写。GPL-3.0 开源核心，官方完整版含 14 天体验与 Pro 席位买断。
+基于 Kotlin + Jetpack Compose + C++ librime 的 Android 输入法（Android 8.0+），GPL-3.0 开源，零中心服务器、零埋点。打字侧内置智能英文、雾凇全拼、九键 T9、6 种双拼并支持导入第三方 Rime 方案；AI 侧内置 8 款 sherpa-onnx 离线语音引擎与 llama.cpp 运行的本地 Qwen 0.8B 净写，也可填自有 API Key 直连多家服务商实现流式听写与帮写。离线推理运行于独立 :local_ai 进程。提供官方完整版与纯开源 foss-libre 两款安装包，Pro 功能一次买断；Windows/macOS 桌面端公测中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- librime 1.17.0 引擎，内置雾凇拼音、6 种双拼与键道 6/五笔 86/虎码等开源方案一键部署
-- 零 Key 离线语音与 Qwen 0.8B 端侧净写，断网可用
-- BYOK 直连 Gemini Live / DeepSeek / 阿里云百炼 / 豆包 / OpenAI / 本地 Ollama，支持 1-Token 测速
-- Open-Core 双安装包：完整版与 100% 源码编译的 foss-libre 版
+- 双引擎打字：librime 1.17.0 + 智能英文，支持 .zip Rime 方案与 .dict.yaml 词库直装
+- 8 款 sherpa-onnx 离线语音引擎 + llama.cpp 本地 Qwen 0.8B，断网可用
+- BYOK 直连 Gemini Live / DeepSeek / 百炼 / 豆包 / OpenAI / 本地 Ollama
+- 手机↔电脑 mTLS/BLE 零服务器协同与 WebDAV 加密同步
 
 ## 适用场景
 
-- 用双拼、音形、五笔等 Rime 码表高效打字
-- 断网或不出设备的环境下完成语音听写与文字净写
-- 用自己的 API Key 在聊天中边说边写、划词问 AI
-- 多设备间加密同步词库与配置
+- 在 Android 上使用 Rime 方案并自定主题与 2D 配列
+- 无网络环境下离线语音听写与本地 AI 净写
+- 用自己的 API Key 做低延迟流式语音输入
+- 手机与电脑之间传剪贴板、无线麦克风与拍图 OCR
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7:  Android 原生「智能英文 / librime 中文码表全键盘 + 端侧离线 / BYOK AI 语音与创作」双引擎输入法
-> L38: - **想说话或求助 AI 时**：既可**零 Key 纯端侧离线运行**（`sherpa-onnx` 离线语音 + `llama.cpp` 本地 Qwen 0.8B 净写/基础改写），也可用你自己的 API Key 直连 Gem
-> L141: 2. **纯打字与端侧离线语音零 Key 可用**：智能英文、离线中文打字、26 键手势、剪贴板、计算提示与 Rime 方案导入开箱即用；在 **语音与 AI → 离线模型** 下载本地语音模型与 `Qwen 0.8B` 后，断
+> L7:  本地优先的原生双引擎输入法：高效打字（智能英文 + C++ librime）× 端侧离线 / BYOK AI 语音与写作
+> L43: - **零 Key 端侧离线 AI + BYOK 极速语音**：内置 8 款 `sherpa-onnx` 离线语音引擎 + `llama.cpp` 本地 `Qwen 0.8B` 免费净写（断网可用、零 API 费）；也可填自有 A
+> L90: - **纯开源版（`TypeFree-vX.Y.Z-foss-libre.apk`）**：100% 由本仓库 GPL-3.0 源码直接编译，不含任何闭源扩展或激活模块。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `647981c57cf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `67b15f27ab4b` · [字段定义](../../DATASET.md)*

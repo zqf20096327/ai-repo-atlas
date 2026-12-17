@@ -2,9 +2,9 @@
 
 ⭐ 155 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 组织维护
 
-**把 Pi/OpenCode/Codex/Claude Code 等编码代理接入 Antigravity 模型的 MCP 桥**
+**把 Pi/OpenCode/Codex/Claude Code 通过 MCP 接入 Gemini 的桥接服务器**
 
-一个本地 MCP stdio 服务器，将支持 stdio 的编码代理宿主（Pi、OpenCode、Codex CLI、Claude Code）连接到经过认证的 Antigravity CLI（agy），把研究、代码审查、实现等任务委派给账户内的 Gemini 4 等模型运行。提供模型 ID 解析、会话保持、用量上报、部分失败诊断与输出长度上限；支持 set_model 切换模型与 follow_up 续接会话。要求 macOS/Linux、Node.js（推荐 24）与已认证的 agy CLI，从 npm 或源码构建安装。为独立维护的第三方集成。
+一个本地 MCP stdio 服务器，把编码代理主机的委派任务经已认证的 Antigravity CLI（agy）转发到账号可用清单中的 Gemini 等模型；主机保留自身模型与工作流，委派任务返回结果、用量与会话元数据，follow_up 可续接会话。提供 set_model 固定模型、按 agy models 实时清单自动选路、输出字符上限，并附 Claude Code 插件与 /agy 实时监控面板。要求 macOS/Linux，Windows 为实验性；依赖 Node.js 20+ 与已认证的 agy CLI，模型访问与计费走 AGY 账号体系。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP stdio 将四个编码代理宿主接入 Antigravity 账户模型
-- 模型 ID 解析、会话保持与 follow_up 续接、用量与部分失败上报
-- 输出长度可通过 AGY_MAX_OUTPUT_CHARS 封顶
-- 附带两个可复用 skills 及独立安装器
+- 通过本地 MCP stdio 服务器向 Pi、OpenCode、Codex、Claude Code 提供 Gemini 委派通道
+- 按 agy models 实时清单解析模型 ID，Gemini 4 优先、旧版 Flash/Pro 回退，可 set_model 固定
+- 可恢复会话：follow_up 续接同一 AGY 会话，返回用量与部分失败诊断
+- Claude Code 插件一步注册 MCP 服务器并启用 /agy 实时监控
 
 ## 适用场景
 
-- 在 Claude Code 或 Codex 中把研究/审查任务委派给 Gemini 4 模型
-- 保留宿主原有模型与工作流，按任务切换 Antigravity 模型档位
-- 跨会话续接被委派的对话以追问或修正结果
+- 在 Claude Code 里把研究、代码审查类任务委派给 Gemini 模型
+- 多个编码代理共享同一套 AGY 账号与模型路由
+- 长任务中断后通过 follow_up 在原会话继续追问
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: **Connect your coding agent to Antigravity models for research, code review, and implementation.** Use Pi, OpenCode
-> L23: Choose Gemini 4 Neon or another model in your account's live inventory. The bridge resolves model IDs, preserves co
-> L125: Other clients need local MCP stdio support. Hosts without it can use the bundled CLI relay, which has a separate r
+> L16: **Connect your coding agent to Antigravity models for research, code review, and implementation.** Use Pi, OpenCode
+> L141: - macOS or Linux, with a coding-agent host that supports local MCP stdio (serves **MCP `2026-07-28`** with `server
+> L143: - **Node.js 20+** (Node.js 24 recommended, matching CI). The server builds on `@modelcontextprotocol/server` v2 wi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `10ead0b4406d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e228b032cde3` · [字段定义](../../DATASET.md)*

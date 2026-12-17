@@ -2,9 +2,9 @@
 
 ⭐ 141 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/milvus-io/milvus-sdk-csharp) · 组织维护
 
-**给 .NET 开发者提供 Milvus 向量数据库的官方客户端 SDK**
+**Milvus 向量数据库的官方 C#/.NET 客户端 SDK**
 
-Milvus 官方 C# SDK，包含 V1（Milvus.Client，维护模式）与 V2（Milvus.Client.V2，当前版本）两代 API。通过 NuGet 分发，覆盖集合创建、Schema、索引、DML/DQL、数据库与 RBAC 等操作；V2 支持文本嵌入函数、Large TopK、快照、RLS、外部集合与 BM25 相关功能（v3.0.0 起部分破坏性变更）。支持 .NET 8（V2）及 .NET Core 2.1+/Framework 4.6.1+（V1），仓库内含 8 个递进式教程项目、示例代码与 V1 Jupyter notebooks，依赖外部运行的 Milvus 服务器（默认 localhost:19530）。
+提供两个版本的客户端程序集：V2（Milvus.Client.V2，当前版本，请求/响应式 API，与 Java/C++/Rust V2 SDK 对齐）与 V1（Milvus.Client，维护模式，仅兼容保留）。通过 NuGet 分发，支持 .NET 8（V2）与 .NET Core 2.1+/Framework 4.6.1+（V1）。README 提供连接示例、8 个递进式教程项目、示例集合，并通过 Microsoft.Extensions.Logging 输出诊断日志（不记录凭据与向量数据）。使用需连接已运行的 Milvus 服务端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Milvus 官方 C# SDK，包含 V1（Milvus.Client，维护模式）与 V2（Milvu
 
 ## 能力要点
 
-- V1/V2 两代客户端 API，V2 与 Java/C++/Rust V2 SDK 对齐
-- NuGet 分发：dotnet add package Milvus.Client.V2
-- 8 个递进式教程项目（Quickstart 到 RBAC）与示例程序
-- 基于 Microsoft.Extensions.Logging 的 SDK 诊断日志
+- V1/V2 双版本 SDK，V2 与 Java/C++/Rust V2 SDK API 对齐
+- NuGet 包分发，dotnet add package 安装
+- 8 个教程项目覆盖集合、Schema、索引、DML、DQL、RBAC 等
+- V2 日志支持重试与 RPC 失败观测，不记录向量数据
 
 ## 适用场景
 
-- 在 .NET 应用中连接并操作 Milvus 向量数据库
-- 对 Milvus 执行向量插入、索引构建与搜索/查询
-- 按教程从入门到进阶学习 Milvus C# 客户端开发
+- 在 .NET 应用中连接 Milvus 做向量数据的增删查
+- 按教程从零学习 Milvus 集合、索引与检索操作
+- 为 C# 项目接入向量检索能力
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Milvus 官方 C# SDK，包含 V1（Milvus.Client，维护模式）与 V2（Milvu
 ## 证据(README 行号)
 
 > L3: The official C# SDK for Milvus.
-> L20: |**V2** — `Milvus.Client.V2`|`Milvus.Client.V2.dll`|Current; request/response DTO API aligned with the Java/C++/Rus
 > L35: New applications should use `MilvusClientV2`, which provides the current request/response-style API.
+> L116: `Milvus.Client` (V1) and `Milvus.Client.V2` (V2) are delivered via the NuGet package manager.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d3637d209185` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `572a5a9a4e9e` · [字段定义](../../DATASET.md)*

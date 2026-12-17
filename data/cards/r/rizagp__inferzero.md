@@ -2,9 +2,9 @@
 
 ⭐ 174 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
 
-**在 Intel 核显上本地运行 LLM 的 C++ 推理引擎**
+**Intel 核显本地运行 LLM 的 C++ 推理引擎**
 
-用 C++ 基于 Level Zero 从零编写的推理引擎，面向 Intel 集成显卡（Xe-LPG/Xe2/Xe3）及 Arc 独显。直接读取 GGUF 文件，提供兼容 OpenAI、Anthropic、Ollama 的 API 与 Web UI（含网页搜索、语音对话、PDF/图像 OCR、长文档读取），一条命令接入 Pi 编码代理。通过 int8 DP4a、MoE 专家从 SSD 流式加载、投机解码（MTP/DFlash2）等机制运行，并与 llama.cpp 的速度和困惑度对照。Windows 提供打包发布，Linux 提供压缩包、Docker 与 compose 文件。
+用 C++ 基于 Level Zero 从零编写的推理引擎，面向 Intel 集成 GPU（Xe-LPG/Xe2/Xe3）与实验性支持独立 Arc 显卡，直接读取 GGUF 文件，提供 OpenAI/Anthropic/Ollama 兼容 API 与带网页搜索、语音对话的 Web UI。包含推测解码、MoE 专家从 SSD 流式加载、会话缓存、PDF/图像 OCR、语音转写等功能。Windows 提供压缩包免编译运行，Linux 提供 tar 包与 Dockerfile；需 Intel 显卡驱动与 Core Ultra/Arc 硬件。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 直接加载 GGUF，提供 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI
-- MoE 专家从 SSD 流式加载，可运行超过 GPU 显存的模型
-- MTP 与 DFlash2 投机解码，输出与普通解码一致
-- 每个模型对照独立 f32 CPU 实现校验精度并测量困惑度
+- 直接加载 GGUF 文件，提供 OpenAI/Anthropic/Ollama 兼容 API
+- 支持 MoE 专家从 SSD 流式加载，可运行超过显存的模型
+- 推测解码（MTP/DFlash2）不改写输出文本
+- Web UI 含网页搜索、语音对话、PDF OCR 与会议转写
 
 ## 适用场景
 
-- 在没有独显的 Intel Core Ultra 笔记本上本地运行大模型
-- 为编码代理接入本地 LLM 服务
-- 通过 Web UI 进行带网页搜索和语音的对话
-- 转写并总结音视频会议录音文件
+- 在没有独立显卡的 Intel Core Ultra 笔记本上本地运行大模型
+- 为 Pi 编码代理等工具提供本地 OpenAI 兼容 API
+- 用本地模型处理长文档阅读、PDF OCR 与音视频转写
+- 在多张 Arc 显卡间拆分运行一个大模型
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` `语音识别` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: **Fast local LLMs on an Intel laptop iGPU.** A from-scratch inference engine for **Intel integrated GPUs
 > L5: C++ on **Level Zero**. It loads GGUF files directly, serves an **OpenAI-, Anthropic- and Ollama-compatible API with
-> L16: - **Prompts 2.7-7.4x faster than llama.cpp** (Vulkan / SYCL) on the same GGUF files and laptop, by building every
+> L61: GPU runtime and nothing else (bash, curl): docs/install.md. A `Dockerfile`, a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3746b72a5add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `70bcbed9d599` · [字段定义](../../DATASET.md)*

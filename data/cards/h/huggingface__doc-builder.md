@@ -2,9 +2,9 @@
 
 ⭐ 147 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
 
-**为 Hugging Face 各仓库构建文档站点的 Python 包**
+**Hugging Face 文档站构建工具：将 markdown/MDX 构建为文档页面**
 
-doc-builder 是 Hugging Face 用于构建其仓库文档的工具：读取 Markdown/MDX 源文件，通过 preview 命令本地预览、build 命令生成 MDX 或 HTML（需 Node 14+），支持版本指定、页面级 HTML 缓存、notebook 转 MDX、runnable 代码块标注与 pytest 执行、docstring 样式化及 pre-commit 钩子。提供轻量安装路径，通过 mock 依赖避免为构建文档安装 torch 等重型依赖；--html 构建时同时输出 Markdown 版页面与 llms.txt 供 agent 读取。
+Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本地预览、build 生成 MDX/HTML（HTML 需 Node ≥14）、--version 版本指定、页面级 HTML 构建缓存（hf://bucket 存储）。通过 mock 重量级依赖（如 torch、deepspeed）使文档构建无需安装被文档库的完整依赖树，配 light-install 子命令与 mock_deps 注册表。还支持教程转 notebook、runnable 代码块测试（DocIntegrationTest）、docstring/代码示例样式化（style 子命令与 pre-commit 钩子），以及 --html 时生成每页 Markdown 版本与 llms.txt 系列文件供 agent 读取。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ doc-builder 是 Hugging Face 用于构建其仓库文档的工具：读取 Markd
 
 ## 能力要点
 
-- preview/build 命令支持 MDX 与 HTML 输出，页面级缓存跳过未变更页面
-- mock 重型依赖（torch/deepspeed 等）实现文档构建的轻量安装
-- --html 构建同时生成每页 Markdown 与 llms.txt/llms-full.txt 供 agent 读取
-- doc-builder style 与 pre-commit 钩子做文档样式检查
+- preview/build CLI：本地预览与生成 MDX/HTML 文档
+- mock 重量级依赖机制，无 torch 等也可构建文档（附 light-install 子命令）
+- --html 页面级缓存，仅重建内容变化的页面
+- 生成每页 Markdown 版本与 llms.txt/llms-full.txt 供 agent 获取
 
 ## 适用场景
 
-- 为 Python 库或非 Python 项目构建版本化文档站点
-- 在 CI 中只安装轻量依赖即可构建 transformers 等库的文档
-- 将 jupyter notebook 教程转换为 MDX 文档
-- 为 agent 提供 llms.txt 格式的文档订阅源
+- 为 Python 库构建和预览文档站点
+- 不安装 torch 等重型依赖即可构建 transformers/accelerate 类库的文档
+- 在 CI 中用 DocIntegrationTest 执行文档中的 runnable 代码块
+- 为文档站生成 llms.txt 供 agent 按限额获取
 
 ## 场景标签
 
- · 领域:开发者工具/文档
+ · 领域:开发者工具/文档构建
 
 ## 证据(README 行号)
 
 > L3: This is the package we use to build the documentation of our Hugging Face repos.
 > L177: With `--html`, every page also gets a Markdown version (`<page>.md`), served by huggingface.co for "Copy page", fo
-> L43: doc-builder build {package_name} {path_to_docs} --build_dir {build_dir}
+> L187: - It splits a section longer than the limit into `llms-full/<section>-<n>.txt` files that each fit. A page longer 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `96b13d579284` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `12f476094e00` · [字段定义](../../DATASET.md)*

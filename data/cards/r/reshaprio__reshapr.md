@@ -2,9 +2,9 @@
 
 ⭐ 183 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/reshaprio/reshapr) · [官网](https://reshapr.io) · 组织维护
 
-**把现有 API 转为 MCP 工具的运行时，服务 AI Agent 接入**
+**把现有 API 转为 MCP 工具的运行时，供 agent 接入**
 
-reShapr 是一个开源运行时，将既有 REST/GraphQL/gRPC 服务转换为可治理、可发现、上下文优化的 MCP 工具，无需重写 API。核心机制是 Context Control：在负载送达 LLM 前过滤与精简，缓解 Context Overload；导入 OpenAPI 契约即可生成 MCP Server，无需为每个 API 单独搭建 MCP 服务器。提供 npm 安装的 CLI、Docker Compose 本地平台、在线沙盒 try.reshapr.io 与 Web UI。
+reShapr 是一个开源运行时，将既有 REST/GraphQL/gRPC 服务转换为受治理、可发现、上下文优化的 MCP 工具，无需重写 API 或为每个 API 单独写 MCP 服务器。核心机制是 Context Control：在载荷到达 LLM 前过滤和精简，缓解 Context Overload 导致的 token 浪费。通过 CLI 导入 OpenAPI 契约即生成 MCP Server，本地以 Docker 容器运行控制平面，需 Node.js。提供在线沙盒与本地部署两种方式，面向 API 开发者与 AI agent 基础设施建设者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ reShapr 是一个开源运行时，将既有 REST/GraphQL/gRPC 服务转换为�
 
 ## 能力要点
 
-- 将 REST/GraphQL/gRPC API 自动转换为 LLM 友好的 MCP 工具
-- Context Control 在负载到达 LLM 前过滤与精简
-- 导入 OpenAPI 契约即可生成 MCP Server，零重写
-- 提供 CLI、Docker Compose 平台与在线沙盒三种上手方式
+- 将 REST/GraphQL/gRPC API 自动转换为 MCP 工具
+- Context Control 在载荷到达 LLM 前过滤与精简
+- 导入现有契约即可生成 MCP Server，零重写
+- CLI 一条命令拉起 Docker 全家桶，含控制平面
 
 ## 适用场景
 
-- 把公司现有 API 快速暴露给 AI Agent 调用
-- 为多协议服务统一生成 MCP Server 而不逐一开发
-- 精简 API 响应以控制 LLM token 消耗
+- 把公司既有 API 开放给 AI agent 调用
+- 精简传给 LLM 的接口响应以节省 token
+- 统一管理多个 API 的 MCP 暴露而不用逐个写 server
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 基础设施/API-MCP 转换
 
 ## 证据(README 行号)
 
 > L17: **reShapr** is the open source runtime that turns your existing APIs AI-Native, without rebuilding them. It bridges
-> L36: * AI-Native Transformation: Auto-transform API services into LLM-friendly tools.
 > L39: * Zero Rewrite: Import an existing contract and get working MCP tools in minutes, with no bespoke MCP server per AP
+> L62: Assuming you have Docker installed, you can run the platform locally with the following command:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `8aac05a3644f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c24abdd32025` · [字段定义](../../DATASET.md)*

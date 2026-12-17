@@ -2,44 +2,43 @@
 
 ⭐ 144 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/born-ml/born) · [官网](https://pkg.go.dev/github.com/born-ml/born) · 组织维护
 
-**纯 Go 深度学习框架：单二进制训练与部署模型**
+**面向 Go 开发者的纯 Go 深度学习框架，模型编译为单一二进制部署**
 
-面向 Go 开发者的深度学习框架，受 Rust 的 Burn 启发。提供泛型类型安全的 Tensor API、自动微分、NN 模块、SGD/Adam 优化器；通过零 CGO 的 WebGPU 后端（gogpu/wgpu）提供 38+ GPU 算子，当前仅支持 Windows (D3D12)，Linux/macOS 为规划项。支持 LLM 推理（Flash Attention 2、投机解码、KV-Cache、GQA），可导入 ONNX（57 算子）、GGUF（含 K-quant 反量化，验证于 TinyLlama 1.1B）与 SafeTensors，导出原生 .born 格式。训练与部署编译为单二进制，无需 Python 运行时。安装方式为 git clone 源码构建，需 Go 1.26+。
+Born 是受 Burn（Rust）启发的 Go 深度学习框架，提供张量运算、自动微分、神经网络模块、优化器与损失函数。支持 CPU 与纯 Go 实现的 WebGPU 后端（38+ GPU 算子），无需 CGO；提供 ONNX/GGUF/SafeTensors 模型导入与 `.born` 原生格式导出，LLM 推理部分包含 Flash Attention 2、KV-Cache、投机解码与流式文本生成。要求 Go 1.27+，从源码构建，官方验证模型为 TinyLlama 1.1B；WebGPU 后端当前仅在 Windows (D3D12) 支持，Vulkan/Metal/CUDA 后端处于计划中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Go、零 CGO，模型编译为单二进制部署
-- WebGPU 后端 38+ GPU 算子（MatMul 基准 123x 加速，Windows D3D12）
-- LLM 推理原语：Flash Attention 2、投机解码、KV-Cache、GQA、RoPE
-- 模型导入：ONNX 57 算子、GGUF K-quant、SafeTensors；原生 .born 格式
+- 纯 Go 实现、零 CGO，交叉编译与单二进制部署
+- WebGPU GPU 加速后端，38+ GPU 算子
+- ONNX/GGUF/SafeTensors 模型导入，支持 LLaMA 类模型推理
+- 泛型类型安全 API 与自动微分
 
 ## 适用场景
 
-- 在 Go 服务中训练和部署 ML 模型，避免 Python 运行时依赖
-- 导入 PyTorch 训练的 ONNX/GGUF 模型以单二进制方式推理
-- 在 Go 中运行 LLaMA 类模型的 GPU 推理（含流式生成）
-- 编译到 WebAssembly 在浏览器中运行推理
+- 在 Go 后端中训练与部署 ML 模型，不引入 Python 运行时
+- 加载 PyTorch/TensorFlow 导出的 ONNX 或 GGUF 模型做推理
+- 在浏览器中通过 WebAssembly 运行推理
 
 ## 场景标签
 
-`模型训练` `推理引擎` · 领域:训练与推理
+ · 领域:机器学习框架
 
 ## 证据(README 行号)
 
-> L18: Born is a modern deep learning framework for Go, inspired by Burn (Rust). Build ML models in pure Go and deploy as 
-> L150: Born uses a backend interface for device independence:
+> L19: Born is a modern deep learning framework for Go, inspired by Burn (Rust). Build ML models in pure Go and deploy as 
+> L53: - **Autodiff** - Automatic differentiation via decorator pattern
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `0dcfd0278ba8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2e776bd49eed` · [字段定义](../../DATASET.md)*

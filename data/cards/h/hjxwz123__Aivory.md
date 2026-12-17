@@ -2,9 +2,9 @@
 
 ⭐ 124 · Go · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护 · 中文 README
 
-**自托管 AI 工作区：个人与团队的对话、研究、知识库与协作平台**
+**自托管 AI 工作区：对话、研究、知识库与团队协作一体**
 
-以 Docker 部署的自托管 AI 工作区，将多模型对话、引用来源的深度研究、知识库、文件与团队协作集中在一处，数据存于用户自己的服务器。服务器为 Go 单容器，客户端含 React 19 Web（PWA）与 Electron 桌面应用；桌面 Work mode 基于 Pi SDK 构建编码代理，支持计划审批、Git、终端与检查点。部署分个人档（SQLite）与完整档（PostgreSQL+Redis+Qdrant），多通道按优先级与权重路由并在失败时转移。
+面向个人和团队的自托管 AI 工作区，将对话、深度研究、知识库、文件与团队协作整合在同一平台。Go 服务端提供模型路由（按优先级与权重的通道故障转移）、RAG、工具调用、计费与管理后台；桌面端 Work mode 是可读写文件、运行命令、执行 Git 操作的 agent。部署分个人档（SQLite）与完整档（PostgreSQL+Redis+Qdrant），Apache 2.0 许可，个人与商业使用免费，无需许可密钥。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多模型接入与多通道路由：按优先级与权重排序，输出前失败自动转移到下一通道
-- 深度研究结论交叉核验并标注 confirmed/disputed/unverified，知识库回答引用所用片段
-- 桌面 Work mode 代理：计划先行、逐工具审批、可展开工具调用与 Git diff
-- 团队管理台：计划、积分、兑换码、支付、配额、用量分析与审计日志
+- 多模型接入与按优先级/权重排序的通道故障转移
+- 深度研究将结论标注为已确认、有争议或未验证并引用来源
+- 持久化 Python 沙箱生成报告、表格、演示文稿等文件
+- 桌面 Work mode 提供计划审批、Git diff、终端与检查点
 
 ## 适用场景
 
-- 个人或团队在自己的服务器上部署多模型对话与研究平台
-- 为团队搭建带知识库引用与权限管理的 AI 工作区
-- 在桌面上用代理模式读写项目文件并查看 Git diff
+- 团队在自有服务器上部署统一的 AI 对话与研究平台
+- 让 agent 在项目目录中编辑代码并审查每一步变更
+- 把常用文档建成知识库并让回答引用出处
 
 ## 场景标签
 
-`聊天机器人` `RAG` `知识库管理` `编码 Agent` · 领域:编码与开发
+`模型网关` `RAG` `聊天机器人` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: **A self-hosted AI workspace for individuals and teams.** Conversations, research, knowledge bases, files, and team
-> L31:  Connect OpenAI Chat and Responses, Anthropic, Gemini, DeepSeek, or any OpenAI-compatible endpoint. Channels are or
-> L77: - Deep research: several rounds of searching, reading, and reflecting. Conclusions are cross-checked and labeled co
+> L20: **A self-hosted AI workspace for individuals and teams.** Conversations, research, knowledge bases, files, and team
+> L34:  Connect OpenAI Chat and Responses, Anthropic, Gemini, DeepSeek, or any OpenAI-compatible endpoint. Channels are or
+> L80: - Deep research: several rounds of searching, reading, and reflecting. Conclusions are cross-checked and labeled co
+> L118: - **Work mode agent:** the desktop agent runtime is built on the Pi SDK (`@earendil-works/pi-coding-agent` and `@e
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `db6866b0ed2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `75e11617fd37` · [字段定义](../../DATASET.md)*

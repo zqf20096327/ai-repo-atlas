@@ -1,10 +1,10 @@
 # gianlucamazza/xllama
 
-⭐ 112 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 个人维护
+⭐ 112 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 组织维护
 
-**在 Xbox Series X|S 开发者模式本地运行大语言模型**
+**在 Xbox Series X|S 上本地运行大语言模型的应用**
 
-MIT 许可的独立开源项目，通过侧载 UWP 应用在 Xbox Series X|S 开发者模式上运行本地语言模型推理：llama.cpp 处理 GGUF 模型（CPU 与自研 d3d12 GPU 后端），部分目录模型走 ONNX/DirectML。提供聊天界面、默认关闭且无鉴权的局域网 OpenAI/Ollama 兼容 API、SD-Turbo 图像生成与基准测试。模型需联网单独下载，不随包附带。使用需自备 Partner Center 开发者账户激活开发者模式。
+MIT 许可的独立开源项目，在 Xbox Series X|S（开发者模式）上以 UWP 应用形式运行本地语言模型推理：内置聊天界面、可选的局域网 API（兼容 OpenAI 与 Ollama 协议，默认关闭且无鉴权）、SD-Turbo 图像生成与基准测试。推理基于 llama.cpp（GGUF，CPU 与 D3D12 GPU 后端）及 ONNX 导出模型，模型不含在包内，需联网从目录下载，推荐 LFM2.5-350M。另提供无需主机的 Linux CLI 构建。局域网 API 一次仅处理一个请求，多数模型上下文上限 2048 token。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ MIT 许可的独立开源项目，通过侧载 UWP 应用在 Xbox Series X|S 开
 
 ## 能力要点
 
-- llama.cpp GGUF 推理，支持 CPU 与自研 d3d12 GPU 后端
-- OpenAI 兼容与 Ollama 原生聊天端点的局域网 API（默认关闭、无鉴权）
-- GGUF 模型支持 /v1/chat/completions 工具调用（含流式 tool_calls）
-- SD-Turbo 控制台端图像生成与可追溯基准测试
+- 在 Xbox Series S 实测模型目录，附带可追溯的 tok/s 与内存基准数据
+- OpenAI 兼容 API 与 Ollama 原生端点（/api/chat 等），支持流式 tool_calls 与 embeddings
+- CPU（llama.cpp）与 D3D12 GPU 双推理后端，另有 ONNX/DirectML 导出模型
+- 提供 Linux CLI 前端，无需游戏主机即可运行
 
 ## 适用场景
 
-- 在 Xbox 主机开发者模式下离线运行聊天模型
-- 把主机作为局域网内的本地推理 API 服务器
-- 在游戏主机上测试小模型的推理速度与内存占用
+- 把 Xbox 主机当作本地 LLM 推理设备跑聊天
+- 在局域网内用 OpenAI/Ollama 客户端调用主机上的模型
+- 在小内存设备上测试小型 GGUF 模型的实际速度与占用
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: xllama is a free, MIT-licensed open-source project for running local language models on Xbox Series X|S in Developer
-> L132: Two runtimes, dispatched per model: GGUF through llama.cpp, on the CPU or on xllama's own `d3d12` GPU backend (GGU
+> L3: xllama is a free, MIT-licensed open-source project for running local language models on Xbox Series X|S. It comes in
+> L64: - **LAN API** — OpenAI-compatible and native Ollama chat (`/api/chat`, `/api/generate`, `/api/ps`) on your local ne
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f7b9eff355ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `304ad0c4edcf` · [字段定义](../../DATASET.md)*

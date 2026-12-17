@@ -1,10 +1,10 @@
 # ultralytics/yolo26
 
-⭐ 209 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolo26) · [官网](https://platform.ultralytics.com/ultralytics/yolo26) · 组织维护 · 中文 README
+⭐ 209 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolo26) · [官网](https://platform.ultralytics.com/ultralytics/yolo26) · 组织维护
 
-**Ultralytics YOLO26：多任务视觉模型，覆盖检测/分割/深度/姿态等**
+**为开发者提供 YOLO26 视觉模型的检测、分割、跟踪等任务入口**
 
-Ultralytics YOLO26 官方发现页仓库：通过 ultralytics Python 包提供目标检测、实例与语义分割、深度估计、分类、姿态估计、旋转框检测与跟踪能力，支持 Python 与 CLI 工作流。本仓库为轻量介绍页，具体实现、包发布与 issue 管理位于 ultralytics/ultralytics 仓库。模型权重首次使用时自动下载，提供 n/s/m/l/x 五档规模，支持 TensorRT、ONNX、CoreML、TFLite 等导出格式。许可为 AGPL-3.0 与企业商业双轨。
+本仓库是 Ultralytics YOLO26 的轻量发现页，规范实现、包发布、模型下载与 issue 均在 ultralytics/ultralytics 维护。通过 pip 安装 ultralytics 包（Python>=3.8、PyTorch），以 Python 与 CLI 两种工作流运行；支持目标检测、实例/语义分割、深度估计、分类、姿态估计、旋转框检测与跟踪，模型权重首次使用时自动下载。提供 TensorRT、ONNX、CoreML、TFLite 等导出集成。双许可：AGPL-3.0 与企业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ultralytics YOLO26 官方发现页仓库：通过 ultralytics Python 包提供�
 
 ## 能力要点
 
-- 单模型家族覆盖 7 类视觉任务（检测/两种分割/深度/分类/姿态/OBB）
-- Python 与 CLI 两种使用方式，pip 安装 ultralytics 包
-- 模型权重首次使用时自动下载，n/s/m/l/x 五档规模
-- 支持 TensorRT/ONNX/CoreML/TFLite 等导出格式
+- 支持检测、实例/语义分割、深度估计、分类、姿态、OBB、跟踪七类任务
+- CLI 一行命令即可运行预测
+- 模型权重首次使用时自动从官方资产发布下载
+- 导出格式支持 TensorRT、ONNX、CoreML、TFLite
 
 ## 适用场景
 
-- 我在图片或视频流上做目标检测与跟踪
-- 我需要实例/语义分割、深度估计或姿态估计的预训练模型
-- 我把训练好的模型导出到 ONNX/TensorRT 等格式部署到边缘设备
+- 一行 CLI 命令快速跑通图像目标检测
+- 为业务数据训练检测/分割/姿态模型
+- 将模型导出为 TensorRT/ONNX/CoreML/TFLite 用于部署
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Ultralytics YOLO26 官方发现页仓库：通过 ultralytics Python 包提供�
 ## 证据(README 行号)
 
 > L18: through the official Ultralytics YOLO package. It supports object
-> L19: detection, instance segmentation, semantic segmentation, depth estimation, image classification, pose estimation,
-> L20: oriented object detection, and tracking in a fast, accurate, and easy to use Python and CLI workflow.
+> L22: This repository is a lightweight discovery page for YOLO26. The canonical implementation, package releases, model
+> L58: pip install ultralytics
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `41285e7af6b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8e3c681199c2` · [字段定义](../../DATASET.md)*

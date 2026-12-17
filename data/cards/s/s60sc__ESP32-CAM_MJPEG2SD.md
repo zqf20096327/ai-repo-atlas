@@ -2,9 +2,9 @@
 
 ⭐ 1,823 · C++ · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/s60sc/ESP32-CAM_MJPEG2SD) · 个人维护
 
-**ESP32 摄像头动态捕捉应用：录像存 SD 卡并流式传输**
+**给 ESP32-CAM 用户的移动侦测录像与 MJPEG 串流固件**
 
-运行于 ESP32/ESP32S3 与 OV2640/OV3660/OV5640/PY260 摄像头的 Arduino 应用，将运动检测或连续录像的 JPEG 帧合并保存为 SD 卡上的 AVI 文件，并向浏览器回放 MJPEG 流；配备麦克风时可同时生成 WAV 音频。支持 PIR/雷达/加速度计触发、RTSP 服务、时间 lapse 与行车记录仪式连续录像，以及 FTP/HTTPS/WebDAV 传输、MQTT 与 Home Assistant 集成。需在 Arduino IDE 中编译烧录，编译要求 arduino-esp32 核心 v3.1.1 以上并启用 PSRAM。
+运行在 ESP32/ESP32S3 上的 Arduino 固件应用，将摄像头 JPEG 帧写入 SD 卡生成 AVI 录像，并向浏览器以 MJPEG 串流；支持摄像头或 PIR/雷达/加速度计触发移动侦测、延时与行车记录仪式连续录制、I2S/PDM 麦克风录音、云台舵机与灯光控制、RTSP 串流、Telegram/Email 报警、FTP/HTTPS/WebDAV 传输及 MQTT/Home Assistant 集成。需在 Arduino IDE 中编译烧录，PSRAM 需启用；ESP32 因堆空间限制无法开启全部功能，README 建议使用 ESP32S3 开发板。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 运动检测由摄像头本身或 PIR/雷达/加速度计/声音传感器触发
-- 录像保存为按日期分文件夹的 AVI 文件，支持正确帧率回放
-- RTSP 服务器同时串流视频、音频与字幕，并支持 NVR 并发串流
-- 支持摄像头云台舵机、遥测记录、以太网接口与多设备 Camera Hub
+- 移动侦测触发或连续录制，JPEG 合成 AVI 存 SD 卡并可浏览器回放
+- 支持 PIR/雷达/加速度计等多触发源与 I2S/PDM 麦克风录音
+- RTSP 串流、MQTT/Home Assistant 集成、Telegram/Email 报警
+- 提供机器学习接口与多外设（舵机、步进电机、GNSS 等）支持
 
 ## 适用场景
 
-- 搭建基于 ESP32-CAM 的安防监控摄像头
-- 野外 wildlife 监测或火箭飞行记录
-- FPV 车辆远程控制与遥测
-- 通过 Home Assistant/MQTT 接入智能家居
+- 搭一个写入 SD 卡的移动侦测安防摄像头
+- 野外动物监测或火箭飞行录像
+- FPV 车辆的摄像头遥控与录制
+- 配合 Home Assistant 做摄像头联动
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: Application for ESP32 / ESP32S3 with OV2640 / OV3660 / OV5640 / PY260 camera to record JPEGs to SD card as AVI files
 > L19: * Interface for Machine Learning support.
-> L26: The ESP32 cannot support all of the features as it will run out of heap space. For better functionality and perform
+> L39: The application enables video capture of motion detection or continuous recording. Examples include security camera
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5a06bf028db3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6613bbfeaa22` · [字段定义](../../DATASET.md)*

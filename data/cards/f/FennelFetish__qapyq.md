@@ -2,9 +2,9 @@
 
 ⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
 
-**大型图像/视频数据集的 AI 辅助标注与整理桌面工具**
+**大型图像/视频数据集的 AI 辅助整理工具，服务 LoRA 训练**
 
-基于 Qt 的桌面应用，面向 LoRA/diffusion 训练工作流，为大规模图像与视频数据集提供打标、裁剪、掩码与整理功能。支持百万级文件浏览、多窗口多标签界面、批量处理与 CSV 导出；AI 部分支持本地或经 SSH 的远程推理，涵盖打标、字幕生成、LLM 改写、超分、掩码分割与嵌入排序等模型架构，提供 GPU 加速、NF4/INT8 量化与独立推理子进程以隔离崩溃并释放显存。
+基于 Qt 的桌面应用，为扩散模型/LoRA 训练数据准备提供一站式流程：媒体浏览、图像与掩码编辑、手动与自动打标（支持 grounding 与多轮对话模板）、批量处理与统计过滤。AI 部分通过独立推理子进程在本地或经 SSH 在远程机器上运行多种打标、描述、分割、放大、嵌入模型，支持 GPU 加速、CPU offload 与 NF4/INT8 量化。可仅安装 GUI 而不带 AI 组件，也可在无头服务器上仅装推理后端。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 JoyTag、Florence-2、Qwen 系列、GGUF 模型等多类打标/字幕/掩码/超分架构
-- 本地推理与多台远程机器 SSH 推理，独立子进程隔离崩溃并清理 VRAM
-- 批量打标、掩码、裁剪、缩放与文件整理，支持用户自定义宏
-- 语义图像排序（CLIP/SigLIP 嵌入）与 CLIP Token 计数
+- 支持 JoyTag、Florence-2、Qwen-VL、JoyCaption 等多种打标/描述/分割模型架构
+- 本地及多台远程机器 SSH 推理，独立子进程隔离崩溃并完全清理 VRAM
+- 批量打标、裁剪、掩码与缩放，含宏录制与规则化标签变换
+- 安装时可选择纯 GUI（不含 AI 组件）或仅推理后端
 
 ## 适用场景
 
-- 为 LoRA/diffusion 训练准备图像与视频数据集的标注与掩码
-- 批量管理百万级图片库并按语义排序筛选子集
-- 在本地或多台远程 GPU 机器上批量生成字幕与标签
+- 为 LoRA/扩散模型训练批量生成图像打标与掩码
+- 裁剪、缩放、分割处理训练用图像和视频
+- 按语义提示对大型数据集排序与筛选子集
 
 ## 场景标签
 
-`图像视频处理` `目标检测` `语义搜索` · 领域:知识与检索
+`图像视频处理` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: **AI-assisted media curator for large image/video datasets. Streamlined captioning, cropping, masking for LoRA/diffu
-> L74: - **🔮 AI Assistance**:
-> L78:  - Run inference locally and/or on multiple remote machines over SSH ?
+> L76:  - Support for state-of-the-art captioning and masking models
+> L145: 2. Run `setup.sh` on Linux, `setup.bat` on Windows.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `173c1401c2a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7664fdb22b20` · [字段定义](../../DATASET.md)*

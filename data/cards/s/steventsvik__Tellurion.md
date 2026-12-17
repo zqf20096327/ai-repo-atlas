@@ -2,16 +2,16 @@
 
 ⭐ 151 · Zig · MIT · 推送 2026-12-16 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
-**面向多 AI 编码 agent 的 macOS 终端监控与编排**
+**macOS 终端：集中监控与操控多个 AI 编码 agent**
 
-基于 Ghostty 的 macOS 终端分支（AGPL-3.0，Apple silicon、macOS 13+），供同时运行多个 AI 编码 agent（Claude Code、Codex、Gemini CLI 等）的开发者使用。实时展示每个 agent 的读取、编辑、等待状态与工具调用时间线；提供逐回合快照撤销、审批通知可从手机应答、project memory 共享、agent 间交接、Orchestrator 编排、任务列表夜班执行、按 agent 预算上限，以及通过 Ollama 在本机离线对话本地模型。为非官方分支，跟踪 Ghostty 官方发布。
+基于 Ghostty 的 macOS 终端分支（非官方 fork，遵循 MIT），面向同时运行多个 AI 编码 agent 的开发者。它实时显示每个 agent 正在读写的文件、在项目中的位置与状态；提供侧边栏、Mission Control、跟随 agent 编辑的代码编辑器、逐回合快照撤销、手机端远程审批、review 收件箱、Orchestrator 编排、本地模型聊天等功能。要求 Apple silicon 与 macOS 13+，通过 curl 安装脚本分发，Ghostty 原有配置可直接沿用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 实时呈现 9 个 agent 的工作状态、diff 与工具调用时间线
-- 逐回合快照撤销与 review inbox
-- Orchestrator 由 Claude Code 或 Codex 作 lead agent 分派任务，可在退出后恢复
-- 通过 Ollama 在 Mac 本机离线对话模型，另提供 Mac 上的模型训练（Model lab）
+- 九个 agent 实时状态上报（Claude Code、Codex、Gemini CLI、Copilot CLI 等），另有八个被识别名称与标志
+- 每回合项目快照，一键撤销该回合的更改
+- Orchestrator 由一个 lead agent 分派与回收项目任务，支持先出计划再执行、崩溃后继续
+- 本地模型聊天与 Model lab：在 Mac 上用自有样本训练开源模型
 
 ## 适用场景
 
-- 同时管理跨多个项目的多个编码 agent
-- 从手机审批 agent 的权限请求
-- 让多个 agent 跑同一任务并保留最佳结果
-- 在无网络环境下与本机模型对话
+- 同时跑多个 agent 处理多个项目，在一个界面监控与审批
+- 在手机上查看终端并回答 agent 的权限请求
+- 让多个 agent 做同一任务并保留最好结果
+- 用预算上限与冲突雷达控制多 agent 并行改动
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `微调` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: **Tellurion is a macOS terminal for developers who run several AI coding agents,
-> L37: Ghostty, the fast native terminal, that shows what every agent is
-> L43: Everything Ghostty does still works, and your Ghostty config works as-is. This fork tracks
+> L36: **Tellurion is a macOS terminal for developers who run several AI coding agents,
+> L38: Ghostty, the fast native terminal, that shows what every agent is
+> L44: Everything Ghostty does still works, and your Ghostty config works as-is. This fork tracks
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f93fd158ddf0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a50a8a46172d` · [字段定义](../../DATASET.md)*

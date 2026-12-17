@@ -2,9 +2,9 @@
 
 ⭐ 154 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
 
-**轻量原生桌面 AI 编程助手：对话理解与修改本地项目代码**
+**原生桌面 AI 编程助手：对话式理解与修改本地项目代码**
 
-使用 Go 与 MyGo 构建的原生桌面 AI 编程助手，跨 Windows、macOS、Linux。通过对话读取/搜索/编辑项目文件、运行命令，支持多工作区、并行子代理、SSH 远程开发授权、分阶段工具调用编排。模型接入走 OpenAI/Anthropic 协议及兼容服务或 ChatGPT 登录，支持多 API Key 故障转移与 prompt 缓存。带 MCP、Skills、JS/TS 插件系统与本地 HTTP API，支持无头运行。安装从 Releases 下载安装包；配置与数据存于 ~/.ally_agent。
+使用 Go 与 MyGo 构建的轻量桌面编程助手，覆盖 Windows、macOS 和 Linux。核心机制：对项目文件进行读取、搜索、编辑与删除（内置 ripgrep 和 fd，写入带工作区边界与原子写入保护）；授权 SSH 节点后可操作远程主机；支持并行子代理与多工作区。模型接入 OpenAI/Anthropic 协议及兼容服务，多 API Key 故障转移，通过系统提示词冻结与稳定前缀复用实现高 prompt 缓存命中率。支持 MCP、Skills 自动发现、JS/TS 插件与无头运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- SSH 远程开发：读写远程文件、执行命令、批量传输文件
-- 分阶段（stage）工具调用：同段并发、段间顺序、失败即停
-- MCP（stdio/SSE/Streamable HTTP）、Skills 与 JS/TS 插件系统
-- 本地 HTTP API 与 --headless 无头运行，可被脚本与自动化调用
+- 文件读写/搜索/编辑与 SSH 远程开发，发行包内置 ripgrep 和 fd
+- 多工作区并行子代理，实时展示步骤、工具活动与 Token 用量
+- MCP（stdio/SSE/Streamable HTTP）与 Skills 自动发现
+- 本地 HTTP API 与 --headless 无头运行，供脚本与自动化工具调用
 
 ## 适用场景
 
-- 在桌面端通过对话理解并修改本地项目代码
-- 授权 SSH 节点后把编码任务交给远程主机
-- 用并行子代理拆分并执行复杂开发任务
-- 通过本地 HTTP API 把编程助手集成进自动化流程
+- 在桌面上通过对话理解、搜索和修改本地项目代码
+- 授权 SSH 节点后把开发任务交给远程主机执行
+- 配置多个 API Key 做故障转移的日常编程助手
+- 无头模式下用 HTTP API 把 AI 编程能力接入自动化流程
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L5: Ally Agent 是一款轻量的原生桌面 AI 编程助手，使用 Go 与 MyGo 构建，支持 Windows、macOS 和 Linux。通过对话理解项目、修改代码、运行命令，也可以授权 SSH 节点，把工作交给远程主机。
+> L26: - 读取、搜索、创建、编辑及删除项目文件，写入受工作区边界、文本匹配和原子写入保护；发行包内置 ripgrep 和 fd，无需额外安装。
 > L34: - 支持 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 及兼容服务，也可通过 ChatGPT 登录接入已授权账号的模型。
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `484e489881f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8da596b3d03e` · [字段定义](../../DATASET.md)*

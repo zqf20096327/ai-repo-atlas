@@ -2,9 +2,9 @@
 
 ⭐ 116 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/mitmath/JuliaComputation) · [官网](https://computationalthinking.mit.edu) · 组织维护
 
-**MIT 2026 秋季 Julia 计算课程资料：交互式 Pluto 笔记本教学**
+**MIT Julia 计算课程材料：交互式笔记本教用计算解决实际问题**
 
-MIT 数学系 Fall 2026 课程 Common Ground C25 的仓库，讲师 Alan Edelman，交叉列为 1.C25/6.C25/18.C25 等。内容为互动式 Julia 课程材料：以 Pluto 交互笔记本替代教材，主题涵盖自动微分、气候模型（Oceananigans、环流模型）、图像变换、期权定价、排队论等。课程采用 LLM 辅助教学实验，学生可用 LLM 学习超纲内容并制作笔记本 seminar 式讲授；作业含多份 notebook 任务与期末展示。
+MIT 数学系 2026 秋季课程 Common Ground C25 的仓库，讲师 Alan Edelman，跨 6 个院系开设。内容包括交互式 Pluto 笔记本形式的讲义（可在网页上改参数、运行代码）、5 次作业（自动微分、项目提案等）、学生演讲日程与 15 份期末项目笔记本（Hodgkin–Huxley、气候模型、期权定价等）的静态 HTML 与 Julia 源码。课程采用教学实验：允许并鼓励用 LLM 辅助学习超前提材并撰写笔记本做研讨式讲授。成绩由作业、两次演讲、课堂参与和期末项目组成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MIT 数学系 Fall 2026 课程 Common Ground C25 的仓库，讲师 Alan Edelman
 
 ## 能力要点
 
-- 交互式 Pluto 笔记本：可在线改代码、滑动条运行模拟
-- LLM 辅助学习实验：学生用 LLM 学超纲主题并制笔记本讲授
-- 主题覆盖自动微分、气候模型、图像处理、期权定价、排队论
-- 作业与课表完整，含静态 HTML 渲染版本
+- 交互式 Pluto 笔记本讲义，网页端可改参数并运行任意代码
+- 15 份学生期末项目笔记本，附静态 HTML 与可运行的 Julia 源码
+- 课程明确允许用 LLM 辅助学习与撰写笔记本
+- 覆盖自动微分、气候模型、浮点格式、线性代数等专题
 
 ## 适用场景
 
-- 自学 Julia 科学计算并跟随课程作业练习
-- 参考自动微分与气候建模的交互式教学材料
-- 借鉴 LLM 辅助教学的课程设计方式
+- 自学 Julia 语言与科学计算入门
+- 查阅自动微分、气候建模等主题的交互式笔记本示例
+- 借鉴用 LLM 辅助超前提材学习的教学实验做法
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ MIT 数学系 Fall 2026 课程 Common Ground C25 的仓库，讲师 Alan Edelman
 ## 证据(README 行号)
 
 > L1: # Julia: Solving Real-World Problems with Computation, Fall 2026 *(course material work in progress)*
-> L7: |Revolutionary interactivity Our course material is built using real code, and instead of a book, we have a series o
-> L25: 2. LLMs can help us leapfrog our learning.
+> L10: > # Check out our interactive lecture material on computationalthinking.mit.edu!
+> L131: Read the completed presentations below as static HTML snapshots with rendered results. Download the Julia source t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e3d6634bf6ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c9ef35a21ce8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 113 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 组织维护 · 中文 README
 
-**给蓝队/安全运营者的 Wazuh SIEM MCP 服务器：让 Claude 客户端执行 174 个安全工具**
+**面向蓝队/安全运营的 Wazuh SIEM MCP 服务器**
 
-面向蓝队（防御方）的 MCP 服务器，供 Claude Desktop 或任意 MCP 客户端接入，提供 174 个工具与 4 个资源，覆盖 Wazuh SIEM 查询、多供应商威胁情报富化、基于 MITRE ATT&CK 的 APT 关联、攻击图、LangGraph 调查工作流、本地案例 RAG 与主机取证。所有工具调用经过审计、脱敏、截断管线；默认入站 API key 为只读 wazuh:read 范围，支持 WAZUH_READ_ONLY 模式与 stdio/streamable_http 两种传输。
+面向 Claude Desktop 或任意 MCP 客户端的防御性 MCP 服务器，接入 Wazuh SIEM（OpenSearch 索引器与 Manager API），提供 174 个工具与 4 个资源，覆盖威胁情报查询、MITRE ATT&CK 关联、攻击图、LangGraph 调查工作流、本地案例 RAG、主机取证等。所有工具调用经审计、脱敏、截断管线；传输支持 stdio 与带 API key 鉴权的 streamable_http。依赖外部 Wazuh 实例与各威胁情报 API key（均可选）。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 174 个工具 + 4 个资源，统一经过审计→脱敏→截断调用管线
-- 接入 Wazuh Indexer (OpenSearch) 与 Manager API (JWT 认证)
-- 多供应商威胁情报集成（VirusTotal、AbuseIPDB、MISP、OTX 等，均为可选）
-- 内置熔断器、速率限制、配额管理与响应上限等防护机制
+- 174 个工具 + 4 个资源，支持 WAZUH_READ_ONLY 只读模式与默认 wazuh:read 范围的入站 API key
+- 统一管线：审计日志 → 调用 → 脱敏 → 截断，出站 HTTP 带熔断器
+- 接入 9+ 威胁情报提供方（AbuseIPDB、VirusTotal、MISP 等，均可选）
+- 本地案例 RAG（SQLite 检索语料）与调查记忆为可选功能
 
 ## 适用场景
 
-- 让 Claude Desktop 查询和分析 Wazuh 告警与事件数据
-- 对 IOC 做多源威胁情报富化与 MITRE ATT&CK 关联分析
-- 通过 LangGraph 工作流执行结构化的事件调查
-- 以只读模式为安全运营团队提供受控的 SIEM AI 接入
+- 让 MCP 客户端通过对话查询和分析 Wazuh 告警与事件
+- 蓝队对 IOC 做多源威胁情报富化与 ATT&CK 关联
+- 在只读模式下为分析师提供安全的 SIEM 查询入口
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: A defensive MCP server for Claude Desktop / any MCP client, the blue-team counterpart to
-> L10: offensive tooling. **174 tools + 4 resources** (154 declare read-only; 146 register when `WAZUH_READ_ONLY=true`, of
+> L11: intelligence, MITRE-driven 3-Sum APT correlation, attack graphing, LangGraph investigation
+> L22:                  ├─ wazuh/         Indexer (OpenSearch) + Manager API (JWT auth)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `943b56354361` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cacc6c93ae19` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 134 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
 
-**SwiftUI 宝可梦图鉴与回合制对战示例应用，供 iOS 工程师学习**
+**SwiftUI 宝可梦图鉴与对战游戏，含规则 AI 与本地联机**
 
-基于 PokeAPI 的 SwiftUI 应用：浏览图鉴、查看宝可梦详情，并支持与基于规则的 AI 或本地好友进行回合制对战（MultipeerConnectivity）。架构采用 Protocol-Oriented MVVM，Swift 6 语言模式实现编译期数据竞争检查，SwiftData 作为数据源、网络仅作首次回填。AI 为 PokeBattleKit 的规则型对战 AI，经过全图鉴模拟测试，含三个难度等级。README 定位为现代 SwiftUI 模式的可读实例，代码带注释解释设计决策。
+基于 PokeAPI 的 SwiftUI iOS 应用：完整图鉴浏览、野外遭遇、按游戏公式计算的捕捉概率、升级/进化/商店循环，以及回合制对战。对战 AI 为规则型，并经全图鉴模拟测试校验；本地多人通过 MultipeerConnectivity 以主机权威架构实现。代码以 Swift 6 严格并发、面向协议 MVVM、SwiftData 后台管道组织，面向想学习现代 SwiftUI 模式的 iOS 工程师与初学者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Swift 6 语言模式的编译期数据竞争检查（零警告）
-- 规则型对战 AI（全图鉴模拟测试，三档难度）
-- MultipeerConnectivity 本地多人对战（host 权威架构）
-- SwiftData 为数据源、@ModelActor 后台导入管道
+- 回合制对战引擎（PokeBattleKit），规则 AI 经全图鉴模拟测试
+- MultipeerConnectivity 本地多人对战，主机权威架构
+- 捕捉概率沿用游戏原公式，支持多种精灵球加成
+- Swift 6 语言模式编译期数据竞争检查，零警告
 
 ## 适用场景
 
-- 学习 Swift 6 严格并发、actor 与 @Observable 的真实应用写法
-- 浏览宝可梦图鉴并与规则 AI 回合制对战
-- 参考 Protocol-Oriented MVVM 与依赖注入组织方式
+- 学习 Swift 6 并发与 MVVM 在真实应用中的组织方式
+- 体验图鉴收集、养成与回合制对战玩法
+- 与附近的朋友进行本地多人对战
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:游戏/移动应用
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `048c6d7c23ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `34fcd87a08be` · [字段定义](../../DATASET.md)*

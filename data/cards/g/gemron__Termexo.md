@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 128 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 128 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护
 
-**本地优先的 AI coding agent 管理工作台：让 AI 通过 MCP 操作其他 agent 终端**
+**本地优先的编码 Agent 终端工作台，支持手机远程接管**
 
-基于 Tauri 2 + Angular 的桌面应用（Windows/macOS/Linux），将 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity 六类 coding agent 的真实终端汇聚在同一工作台中：通过本地 MCP 服务器让一个 AI 查找其他 agent 的终端、发送提示、提交并读取回复；提供工作区组织、任务板、浮动 HUD 状态提醒、原生会话恢复与交接包。远程访问需自建 relay 或可信 LAN/VPN，默认关闭；MCP 默认关闭且仅限主机使用。模型订阅需自行配置，产品本身不含。
+基于 Tauri 2 与 Angular 22 构建的本地终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等八个编码 Agent 各提供一个终端，支持会话恢复、跨 Agent 任务交接、浮动 HUD 提示待处理终端、通过自建 relay 或局域网/VPN 从手机重连续发指令，并可经本地 MCP 让一个 AI 操作另一个 Agent。不含模型订阅，需自行安装 Agent CLI 并配置模型访问。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 MCP 服务器：让接入的 AI 操作六个 agent 终端（查找/发送/提交/读回复）
-- 浮动 HUD 显示运行中的 agent、token 用量与等待批准通知
-- 工作区、任务板与状态提醒，支持原生会话搜索恢复与交接包
-- 自托管 relay/LAN/VPN 实现手机续连，AES-256-GCM 加密会话
+- 同时管理多个编码 Agent 终端并支持会话搜索与恢复
+- 本地 MCP 服务器让 AI 用自然语言列出/操作工作台终端与任务
+- 通过自托管 relay、可信局域网或 VPN 从手机重连终端，AES-256-GCM 加密
+- Termexo Fleet 伴侣应用按任务难度在多机节点间分配任务
 
 ## 适用场景
 
-- 同时运行多个 coding agent 时在一个界面跟进进度与批准请求
-- 让一个 AI 代为向 Claude Code/Codex 等终端下发指令并读取结果
-- 离开工位后从手机回复批准请求或继续任务
-- 按项目分组管理终端、布局与模型配置
+- 让 Claude Code 写代码同时用 Codex 审查 diff
+- 长任务离开电脑后用手机查看进度并回复审批
+- 在多个 Agent 间交接任务上下文继续工作
+- 在多台机器间路由分配编码任务并跟踪成本
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L34: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
-> L60: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
-> L75: **Available today and planned:** These scenarios center on individuals and team members operating their own workben
+> L5:  A local terminal workbench for your coding agents.
+> L25: Let Claude Code implement a change while Codex reviews the diff beside it. Termexo gives each agent a terminal in y
+> L87: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to th
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `69d3d6e7f763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6876144bbf8c` · [字段定义](../../DATASET.md)*

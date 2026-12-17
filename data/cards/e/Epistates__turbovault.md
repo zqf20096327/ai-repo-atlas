@@ -2,9 +2,9 @@
 
 ⭐ 162 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Epistates/turbovault) · 个人维护
 
-**让 AI agent 安全读写 Obsidian 笔记库的 MCP 服务器与 Rust SDK**
+**让 AI agent 安全读写 Obsidian 笔记库的 MCP 服务器**
 
-TurboVault 以单个二进制形式提供 MCP 服务器与一组 Rust crates：AI agent 可通过注册的 vault 对 Obsidian 笔记执行读取、写入、编辑、移动等操作，写入走原子重命名加哈希前置条件的统一路径，Git 后端可逐次提交。服务前先比对增量索引，外部编辑可被感知。提供全文搜索、链接图分析、相似度、vault 健康评分、canvas、任务与周期笔记、frontmatter SQL 等约 50 个工具，笔记作为可订阅的 MCP 资源暴露，破坏性操作支持客户端确认。面向使用 Claude Desktop/Claude Code 等客户端管理知识库的用户。
+由 Rust 编写的 MCP 服务器与 OFM Markdown 处理 crate 集合，单一二进制、无运行时依赖。为 AI agent 提供 40 余个工具：笔记增删改移（含链接重写）、BM25 搜索、链接图谱分析、相似度、frontmatter SQL 查询、canvas/base/任务/周期笔记读写、质量评分与导出。写入走原子重命名加哈希前置条件或 Git 提交，服务前先增量更新索引以感知外部编辑；破坏性操作在客户端支持时请求用户确认。通过预编译二进制、cargo 或 Docker 分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TurboVault 以单个二进制形式提供 MCP 服务器与一组 Rust crates：A
 
 ## 能力要点
 
-- 统一写入路径：原子重命名+哈希前置条件，或 Git 逐次提交
-- 增量索引：服务前比对变更，覆盖网络/云同步 vault
-- 约 50 个知识工具：BM25 搜索、链接图、相似度、健康评分、frontmatter SQL
-- 破坏性操作在客户端支持时请求用户确认
+- 单一写入路径：原子重命名加哈希前置条件，或每次写入一个 Git 提交
+- 服务搜索/图谱/相似度前对比索引增量，可感知 Obsidian、同步客户端与 git pull 的外部编辑
+- 40+ 工具覆盖笔记读写、图谱、搜索、SQL、canvas、任务与周期笔记
+- 破坏性调用在客户端支持时请求确认，笔记可作为可订阅的 MCP 资源
 
 ## 适用场景
 
-- 让 Claude Desktop 或 Claude Code 读写和管理我的 Obsidian 笔记库
-- 对 vault 做全文搜索、链接图分析与健康检查
-- 自动修复断链、重命名笔记并同步改写引用
+- 让 Claude Desktop/Code 等客户端通过 MCP 管理和检索 Obsidian 笔记库
+- 在 agent 中对笔记库做全量搜索、图谱与健康度分析
+- 批量改写笔记并保证原子性与可回滚审计
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b88d30985dcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `faed1cb833d5` · [字段定义](../../DATASET.md)*

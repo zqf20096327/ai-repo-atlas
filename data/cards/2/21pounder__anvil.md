@@ -2,9 +2,9 @@
 
 ⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/21pounder/anvil) · 个人维护 · 中文 README
 
-**终端 AI 编码 agent：从粗略想法到可运行代码**
+**终端编码 agent：自然语言描述目标直达可运行代码**
 
-在终端运行的 AI 编码 agent：用户描述要构建或修复的内容，agent 探索仓库、读取搜索文件、应用编辑、运行 shell 命令与测试并汇报变更。支持可恢复会话（anvil -c）、上下文压缩、项目记忆与任务列表；可配置子代理、技能、斜杠命令、MCP 服务器、hooks 与插件。模型侧内置多家 provider 并支持 OpenAI 兼容网关，凭据存于系统 keychain。需 Node.js 22+，经 npm 注册表或 Git 源码构建安装， Apache-2.0/双文件许可（v2 包为 MIT）。
+开源终端编码 agent，与 Codex、Claude Code 同类：用自然语言描述目标后，可探索代码库、规划变更、跨文件编辑并用测试验证；复杂任务可委托并行子代理处理探索、实现与验证。支持会话保存与恢复（anvil -c）、上下文压缩、项目记忆与任务列表。通过 npm 安装，需 Node.js 22+ 与所选提供商的 API key；支持内置提供商及 OpenAI 兼容网关，凭据优先存入系统 keychain。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可恢复会话与上下文压缩（/resume、/compact），项目记忆跨会话延续
-- 内置多 provider 与 OpenAI 兼容自定义网关，终端内查看 token 用量与成本
-- MCP 服务器、skills、hooks、插件（本地或 Git）扩展机制
-- 权限规则与可选 macOS/Linux shell 沙箱
+- 并行子代理委托探索、实现与验证任务
+- 会话保存/恢复与上下文压缩，支持长任务跨中断续作
+- 内置多提供商或 OpenAI 兼容自定义网关，终端内查看用量与成本
+- 支持 MCP 服务器、skills、slash commands、hooks 与插件扩展
 
 ## 适用场景
 
-- 在现有代码库中定位入口、执行修改并跑相关测试
-- 从脚本发起一次性任务（如运行测试并解释失败原因）
-- 用斜杠命令、@文件引用在终端内完成多轮编码工作流
+- 在终端里用自然语言让 agent 修改代码并跑测试验证
+- 长任务中断后用 anvil -c 继续之前的会话
+- 接入自建 OpenAI 兼容网关或 DeepSeek/智谱/豆包等 API
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Anvil is an AI coding agent that runs in your terminal. Describe what you want to build or fix, and it can explore t
-> L23: - **Choose your model.** Use a built-in provider or an OpenAI-compatible gateway. Review account and model selectio
+> L5: Anvil is an open-source terminal coding agent in the same category as Codex and Claude Code. Many of its interaction
+> L22: - **Work in your repository.** Read and search files, apply edits, run shell commands and tests, and review diffs i
+> L62: Open the project directory you want Anvil to work in and run `anvil`. On first launch, choose OpenAI, Anthropic, Cu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7ee7ba09fe9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `72c8f15673ac` · [字段定义](../../DATASET.md)*

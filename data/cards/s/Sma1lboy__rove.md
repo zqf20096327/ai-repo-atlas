@@ -1,10 +1,10 @@
 # Sma1lboy/rove
 
-⭐ 203 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
+⭐ 203 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
 
-**终端里统一管理多个编码 Agent 的工作区**
+**统一终端工作区：并行管理多个编程 Agent 会话**
 
-Rove 是一个运行于终端的 Agentic 开发环境：在一个界面中并排运行 Claude Code、Codex、Copilot 等多个编码 Agent CLI，每个任务分配独立 git worktree 与分支，断开后会话继续运行。提供任务切换（额度用尽换引擎）、Agent 间通过 `rove api` 互相派发与回报、TUI/浏览器/桌面应用/手机多端访问同一会话、Kanban、定时任务（Routines）、SSH 远程机器接入以及 mod 扩展机制。需要 git 与至少一个 Agent CLI 在 PATH 上。
+一个终端内的 Agent 编排工作区（ADE）：在同一窗口并排运行 Claude Code、Codex、Copilot 等多个编码 Agent CLI，每个任务独立 git worktree 与分支，断开后会话继续运行。提供任务切换引擎、Agent 间直接通信（rove api）、Kanban 工作看板、定时/触发式例程、SSH 多机接入，并可通过 TUI、桌面应用、浏览器和手机访问同一会话。基于 Bun ≥ 1.3.11 运行，MIT 许可，由个人 Jackson Chen 维护。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Rove 是一个运行于终端的 Agentic 开发环境：在一个界面中并排
 
 ## 能力要点
 
-- 一个任务界面并排运行多个编码 Agent CLI，各任务独立 git worktree 与分支
-- Agent 间通过 `rove api add` 派发任务并回收报告
-- 会话持久化：退出 TUI 或断开 SSH 后 Agent 继续运行，可重新接管
-- 终端/浏览器/桌面/手机访问同一会话，支持 mod 扩展引擎与面板
+- 每任务独立 git worktree 与分支，多 Agent 并行互不覆盖
+- 配额耗尽时将任务切换到另一引擎并接续同一分支
+- rove api 提供脚本与 Agent 可调用的任务模型
+- 同一会话可在终端、桌面应用、浏览器、手机访问
 
 ## 适用场景
 
-- 在多个编码 Agent CLI 之间切换任务而不丢上下文
-- 让一个 Agent 拆分任务并协调其他 Agent 并行完成
-- 从手机或浏览器查看和回复正在远程运行的编码任务
+- 在多个编码 Agent 间分配和切换开发任务
+- 断开 SSH 后让 Agent 在主机上继续工作
+- 从手机或聊天应用查看和回复 Agent 会话
+- 用 Kanban 和定时例程管理例行开发工作
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `047486921972` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f87fd27501db` · [字段定义](../../DATASET.md)*

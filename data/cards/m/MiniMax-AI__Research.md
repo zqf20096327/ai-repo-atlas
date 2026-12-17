@@ -1,10 +1,10 @@
 # MiniMax-AI/Research
 
-⭐ 169 · TeX · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/Research) · 组织维护
+⭐ 169 · TeX · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/Research) · 组织维护 · 中文 README
 
-**MiniMax 发布内部模型产出的研究成果与论文**
+**MiniMax 研究论文、技术报告与开源项目索引目录**
 
-MiniMax 用于发布其内部模型所产生研究成果的仓库，首个栏目为 Cryptography：收录自动密码分析项目的结果、论文与配套工件，涵盖对 COLM、TII McEliece、ARADI、HAWK、SBC-VOLE、Blender 等方案的密码分析条目，并附发布日期与团队联系邮箱。另一成果为对 Tokareva 弯函数猜想构造显式反例，证明以 Lean 4 形式化验证。仓库仅提供结果与工件链接，未包含统一安装或运行说明，整体采用 Apache 2.0 许可。
+汇总 MiniMax 的研究论文、技术报告与开源项目链接：覆盖 LLM 架构（稀疏注意力、KV 与存储协同设计）、大规模训练观测诊断系统、Agent 强化学习、金融评测基准，以及由内部模型自动发现的密码分析成果集（含对 COLM、ARADI、HAWK、McEliece 等方案的攻击结果与配套工件）。本体为论文与项目索引，不含代码运行或安装说明，仓库本身以 Apache 2.0 许可发布。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ MiniMax 用于发布其内部模型所产生研究成果的仓库，首个栏目
 
 ## 能力要点
 
-- 收录内部模型发现的密码分析与密码学结果、论文及配套工件
-- 条目覆盖 AEAD、后量子签名/KEM、分组密码、哈希函数等类别
-- Tokareva 猜想反例的证明经 Lean 4 形式化验证
-- 以 Apache 2.0 许可发布
+- 汇总 MiniMax 研究论文、技术报告与开源项目的 arXiv/GitHub/Blog 链接
+- 收录内部模型自动发现的密码分析成果及配套论文与代码工件
+- 涵盖 LLM 训练观测系统、稀疏注意力、Agent RL、金融评测等方向
 
 ## 适用场景
 
-- 查看 MiniMax 内部模型在自动密码分析方向的产出结果
-- 获取各密码方案攻击结果的论文与工件
-- 研究布尔弯函数猜想的反例构造
+- 查找 MiniMax 各项研究成果的论文与代码入口
+- 了解自动密码分析项目的攻击结果与工件
+- 跟踪 MiniMax 技术报告更新
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: In this repository, we plan to share research projects and findings from MiniMax internal models.
-> L9: The `Cryptography` directory contains results in cryptography and cryptanalysis, along with papers and supporting ar
+> L5: This repository brings together research papers, technical reports, and open-source projects from MiniMax.
+> L22: The `Cryptography` directory contains results in cryptography and cryptanalysis, along with papers and supporting a
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `caaf06f72d14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f720db6de386` · [字段定义](../../DATASET.md)*

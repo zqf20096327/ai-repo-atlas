@@ -2,9 +2,9 @@
 
 ⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
 
-**开发者用的全栈 Agent 应用：治理机制完备的对话与客服演示**
+**全端 AI Agent 应用：售后客服示例带引用 RAG 与人工核准**
 
-由 Frontend、BFF 与 LangGraph Runtime 组成的全端 Agent 应用，含 Agent 平台层与业务场景层。平台提供五个共用 Runtime 的 Graph（研究、对话、购物、算式、MCP）、流式输出、图片多模态输入、人工核准（HITL）、幂等键副作用控制与 OpenTelemetry/Opik 观测。业务场景 Gun Shop 为一条带引用检索、证据门槛拒答、退款人工核准的模拟客服链路，订单工具为模拟，不触真实交易。默认仅本地开发部署。
+由 Frontend、BFF 与 LangGraph Runtime 组成的全端 Agent 应用，分为两层：底层 Agent 平台负责工具统一调度、检索答案回溯、外部状态变更需人工核准与幂等键保证；上层业务场景包括 Gun Chat 对话/深度研究与 Gun Shop 售后客服链路（意图分流→商品卡片→政策问答→退款申请→人工核准→幂等执行）。检索基于 PostgreSQL + pgvector，配 rerank 与证据门槛，无依据时拒答；提供 OpenTelemetry/Opik 观测与两层评测。业务语料与订单工具为模拟数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五个共用 Runtime 的 Graph：Deep Researcher、Chat Assistant、Shopping Assistant、Math Solver、MCP Agent
-- 副作用治理：工具呼叫先经人工核准，幂等键保证重复提交只生效一次
-- 带引用的 RAG：PostgreSQL + pgvector，经 qwen3-rerank 与证据门槛后拒答无依据问题
-- 提供 OpenTelemetry 与 Opik tracing，以及 deterministic/live 两层评测
+- 五个 Graph 共用同一 Runtime（Deep Researcher、Chat Assistant、Shopping Assistant、Math Solver、MCP Agent）
+- 副作用治理：外部状态变更先经持久化人工核准，幂等键使重复送出只生效一次
+- PostgreSQL + pgvector 检索配 qwen3-rerank 与证据门槛，无依据明确拒答
+- 提供 Metrics、OpenTelemetry 与 Opik tracing 及 deterministic/live 两层评测
 
 ## 适用场景
 
-- 体验带人工核准与幂等控制的 Agent 副作用执行流程
-- 搭建带引用溯源与拒答机制的知识库客服
-- 本地运行多 Graph Agent 应用并接入 MCP 工具
+- 搭建需要人工核准外部操作（如退款）的客服 Agent
+- 参考带引用、可拒答的 RAG 检索管线实现
+- 了解 Agent 副作用幂等与状态可观测的工程做法
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L34: Chat Gun 是一套由 Frontend、BFF 與 LangGraph Runtime 組成的全端 Agent 應用。
 > L36: - AI 業務場景：是上層功能，建立在平台能力之上，目前有兩個入口 **Gun Chat** 處理一般對話與深度研究，**Gun Shop** 是一條從商品查詢、政策問答到退款核准的 AI 智能客服鏈路。
-> L63: - **Multimodal input**：接受 PNG、JPEG 與 WebP 圖片，經 vision model 分析後納入回答或研究流程。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `b37653eba1c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45eb6e04d94d` · [字段定义](../../DATASET.md)*

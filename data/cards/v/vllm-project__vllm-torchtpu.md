@@ -2,9 +2,9 @@
 
 ⭐ 158 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vllm-project/vllm-torchtpu) · [官网](https://vllm-torchtpu.readthedocs.io/) · 组织维护
 
-**vLLM 的 PyTorch 原生 TPU 后端插件：在 TPU 上运行 vLLM**
+**vLLM 的 PyTorch 原生 TPU 后端插件，不改模型代码在 Google TPU 上运行推理**
 
-以 vllm-torchtpu 包发布的 vLLM 平台插件，通过 TorchTPU 与自定义 Pallas 内核（注意力、MoE、量化矩阵乘）在 Google Cloud TPU 上运行 vLLM 标准模型，无需修改模型代码；保留原 CLI 与 OpenAI 兼容服务器。支持 TP/DP/PP/EP 多种并行、投机解码、前缀缓存、多 LoRA 与多模态。面向需在 TPU 硬件上部署大模型推理服务的运维与开发者。
+vLLM 的 out-of-tree 平台插件（vllm-torchtpu），通过 TorchTPU（torch.compile backend=tpu）与 Pallas 自定义内核（注意力、MoE、量化矩阵乘），把 vLLM 标准的 PyTorch 模型定义运行在 Google Cloud TPU 上。保持与 vLLM 相同的 CLI、OpenAI 兼容服务器与模型定义，支持 TP/DP/PP/EP 多维并行、前缀缓存、投机解码、结构化输出与多模态输入。需 Python 3.12 与 Cloud TPU VM，支持 TPU v7x/v6e/v5e 等代次；纯 JAX 模型部署路径由独立的 vLLM JAX 承担。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- PyTorch 模型无需重写即可在 TPU 上运行
-- Pallas 内核：Ragged Paged Attention、稀疏/稠密 MLA、融合 MoE、FP8/INT8/MXFP4 量化
-- 单机/多机 TPU slice 的并行扩展与 P/D 分离服务
-- 复用标准 vLLM 功能与 OpenAI 兼容接口
+- 以 vLLM 平台插件形式运行标准 PyTorch 模型定义，无需改模型代码
+- Pallas 内核：Ragged Paged Attention、fused MoE、FP8/INT8/MXFP4 量化矩阵乘
+- TP/DP/PP/EP 并行与 prefill/decode 分离服务，支持单机与多机 TPU slice
+- 沿用 vLLM 标准功能：投机解码、前缀缓存、多 LoRA、结构化输出、多模态
 
 ## 适用场景
 
-- 在 Cloud TPU 上部署 OpenAI 兼容的模型推理服务
-- 多主机 TPU 集群上的大规模并行推理
-- 为现有 vLLM 部署迁移到 TPU 硬件
+- 在 Cloud TPU 上以 vLLM 部署并服务 PyTorch 模型
+- 利用多主机 TPU slice 做大规模并行推理与 P/D 分离部署
+- 在 TPU 上运行 FP8/INT8/MXFP4 量化模型
+- 通过 Kubernetes 部署 TPU 推理服务
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L9: **vLLM TorchTPU** is the PyTorch-native TPU backend for vLLM. It is an out-of-tree vLLM platform plugin, packaged as
 > L11: The goal is simple: **the same vLLM you already use — same CLI, same OpenAI-compatible server, same model definitio
-> L21: ## Supported hardware
+> L35: `vllm-torchtpu` requires **Python 3.12** on a Cloud TPU VM. Install `vllm-torchtpu` from PyPI and a matching vLLM w
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1ed8d45c91b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d3a9e668648c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 175 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) · 组织维护
 
-**面向 VFI 研究者的视频帧插值论文综述清单（250+ 篇）**
+**面向 VFI 研究者的视频帧插值论文与基准资源综述清单**
 
-配合 IEEE TCSVT'26 综述论文《AceVFI》维护的策展清单：按运动补偿、核卷积、光流、相位、GAN、Transformer、Mamba、扩散模型等方法学分类整理 250+ 篇 VFI 论文，覆盖 Center-Time 与 Arbitrary-Time 两类学习范式、数据集、损失函数与评测指标，以及事件相机、卡通、医学图像等应用方向。面向 VFI 领域的新人和研究者提供统一参考，接受社区以 PR 方式提交新方法、数据集与资源。
+配套 IEEE TCSVT'26 综述 AceVFI 的资源仓库：收录 250+ 篇视频帧插值论文，按运动补偿、核方法、光流、相位、GAN、Transformer、Mamba、扩散模型等方法学分类组织，并区分 Center-Time 与 Arbitrary-Time 两类学习范式；内容覆盖数据集、损失函数、评价指标及事件相机、卡通、医学图像等应用方向。仓库接受社区以 PR 形式提交新方法与资源。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 250+ 篇 VFI 论文的综述配套清单
-- 按方法学分类组织（核/流/相位/GAN/Transformer/Mamba/扩散）
-- 区分 CTFI 与 ATFI 两类学习范式
-- 接受社区 PR 持续收录新方法与数据集
+- 按 8 类方法学组织的 250+ 篇 VFI 论文清单
+- CTFI/ATFI 学习范式分类与挑战分析（大运动、遮挡、光照变化等）
+- 覆盖数据集、损失函数与评价指标的综述资源
+- 接受社区 PR 持续更新论文条目（更新至 2026-10）
 
 ## 适用场景
 
-- 快速了解视频帧插值各技术路线的代表工作
-- 查找 VFI 标准数据集与评测指标资料
-- 科研入门时按类别系统阅读相关论文
+- 查找视频帧插值某类方法（如光流法、扩散模型）的代表论文
+- 入门 VFI 领域时按分类体系系统了解研究脉络
+- 为新方法寻找合适的数据集与评价指标参考
+- 投稿或调研时确认自身工作在该领域分类中的位置
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L12: This repository provides a curated collection of papers, benchmarks, and resources from our survey:
 > L21: Video Frame Interpolation (VFI) is a fundamental Low-Level Vision (LLV) task that synthesizes intermediate frames b
-> L63: 📄 arXiv:2506.01061
+> L17: > 🎓 **Institution**: CMLab, Chung-Ang University
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9db82d26902c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `10c596e43801` · [字段定义](../../DATASET.md)*

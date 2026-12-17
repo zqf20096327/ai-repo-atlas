@@ -2,9 +2,9 @@
 
 ⭐ 146 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护 · 中文 README
 
-**给编码 agent 加验证与凭据的开源约束工具**
+**开源 agent harness：让 AI agent 交付前留下可验证证据**
 
-AgentSmith 是一个面向编码 agent 的开源 harness：在 Claude Code、Codex 等 agent 外围提供精简规则层与项目自有检查。核心机制包括 `agentsmith verify` 运行 `.harness/verify.conf` 中的检查并记录回执、无人值守 maker/checker 沙箱运行（无网络、预算与次数上限）、以及对比 lean/guided/无规则三种配置的事前固定评测。提供独立可执行文件安装（含运行时，无需 Python），另有向导式引导设置与让 agent 按 AGENT-INSTALL.md 自装的路径。安装脚本未签名，macOS/Windows 可能需系统确认。
+围绕 Claude Code、Codex 等 coding agent 的工作流工具：为每类任务（代码、数据、文档、研究、营销、安全等）定义工作 profile，说明何为“完成”；`agentsmith verify` 运行项目自有检查并生成 receipt；无人值守运行采用 maker/checker 沙箱模式，限制网络与预算；内置对照评测框架衡量规则的实际作用。默认精简规则约 100 行，`--tier guided` 为较小或本地模型提供完整流程规则。安装提供 macOS/Windows/Linux 独立构建包，运行时不依赖 Python。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ AgentSmith 是一个面向编码 agent 的开源 harness：在 Claude Code、Cod
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- `agentsmith verify` 运行项目检查并写回执（proof before done）
-- 精简规则约 100 行，`--tier guided` 为小型/本地模型保留完整流程规则
-- 无人值守 maker/checker：沙箱、无网络、预算与尝试上限
-- 9 种工作 profile 定义'完成'的证明标准
+- `agentsmith verify` 运行 .harness/verify.conf 中的检查并写入 receipt
+- 精简/引导（guided）两级规则：--tier guided 适配较小或本地模型
+- 无人值守 maker/checker 运行：沙箱、无网络、预算与尝试次数上限
+- 9 种工作 profile 定义各类任务的完成标准与证明形式
 
 ## 适用场景
 
-- 给现有项目的编码 agent 加最小规则与可复核检查
-- 带预算与合并人把关的无人值守 agent 运行
-- 对比不同规则档位对任务通过率的实际影响
+- 为交给 coding agent 的任务建立完成前验证与证据留存
+- 限制无人值守 agent 运行的范围与风险
+- 按代码/文档/数据等任务类型为 agent 项目配置规则与检查
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ AgentSmith 是一个面向编码 agent 的开源 harness：在 Claude Code、Cod
 
 ## 证据(README 行号)
 
-> L9: # AgentSmith — the open-source harness for coding agents
-> L22: Your agent can do the work. AgentSmith makes it prove the result. It runs your project's own
-> L40: AgentSmith, state December 2026: lean rules and your project's checks around Claude Code or Codex; understand and b
+> L9: # AgentSmith — the open-source agent harness
+> L25: Your agent can do the work. AgentSmith makes it prove the result. It runs your project's own
+> L43: AgentSmith, state December 2026: lean rules and your project's checks around Claude Code or Codex; understand and b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5afc0b00056a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `111c15adb2cc` · [字段定义](../../DATASET.md)*

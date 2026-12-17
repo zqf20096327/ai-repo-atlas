@@ -2,9 +2,9 @@
 
 ⭐ 179 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/enclavum/otaku) · [官网](https://otaku.sh) · 组织维护
 
-**本地运行的角色扮演与创意写作 LLM 前端**
+**本地运行的 LLM 角色扮演前端：连接本地后端与云厂商进行互动叙事**
 
-开源 LLM 前端，面向角色扮演场景，在本机运行并连接本地后端与云端提供商。提供网页（针对移动端优化）与终端两套界面；内置短期/长期记忆系统（场景拆分与两级摘要）、上下文管理与 token 分段统计、角色卡导入（含 SillyTavern）、故事模式、后台 Agent（supervisor/extractor/warm-up）。单命令安装且自动发现本地后端与模型；数据存于本地 SQLite，支持静态加密与每日备份。要求 Python 3.11+。
+Otaku 是一个开源 LLM 前端，运行在用户本机，连接本地 LLM 后端与云服务提供商，提供 Web（针对移动端优化）和终端两种界面。核心机制包括：短期/长期记忆系统（场景划分与两级摘要）、上下文管理（中间消息替换为摘要、token 分区统计）、后台 agent（Supervisor 维护故事状态、Extractor 提取摘要与角色、Warm-up 预填充 KV cache）、场景插画生成与书籍视图重读。数据存于本地 SQLite，支持静态加密与每日备份；支持 HTTPS 与密码保护。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 网页与终端双界面，故事与功能共享
-- 短期/长期记忆与两级摘要，角色视角摘要
-- 上下文分段 token 统计与自定义上下文上限
-- 后台 Agent：状态跟踪、摘要抽取、本地后端预热
+- Web 与终端双界面，故事与功能共享
+- 两级摘要的记忆系统与上下文 token 分区展示
+- 四个后台 agent：Supervisor/Extractor/Illustrator/Warm-up
+- 本地 SQLite 存储、每日备份与可选静态加密
 
 ## 适用场景
 
-- 连接本地 LLM 后端玩角色扮演故事
-- 长篇互动小说写作，让 LLM 续写剧情
-- 从 SillyTavern 导入角色卡开展对话
+- 在本地 LLM 上进行角色扮演与互动小说创作
+- 移动端浏览器连接自托管 Web 界面游玩
+- 在终端里像使用编码 agent 一样进行对话叙事
+- 长篇故事中自动生成场景摘要与角色档案
 
 ## 场景标签
 
-`聊天机器人` `AI 写作` · 领域:对话与助手
+`聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L1: # otaku — AI roleplay app
 > L10: Otaku is a free open source LLM frontend for roleplay. It runs on your machine and connects to
-> L11: your local LLM backends and cloud providers. Otaku offers two interfaces — web (optimized for
+> L124: **Memory system** — otaku has *short-term* and *long-term* memories. Short-term memory is updated
+> L161: ### Agentic support
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c3a6d5092648` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cd5e6ee926bf` · [字段定义](../../DATASET.md)*

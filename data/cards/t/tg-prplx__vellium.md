@@ -1,10 +1,10 @@
 # tg-prplx/vellium
 
-⭐ 155 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tg-prplx/vellium) · 个人维护 · 中文 README
+⭐ 155 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tg-prplx/vellium) · 个人维护
 
-**本地优先的桌面 AI 角色扮演、对话与长文写作工作台**
+**本地优先的桌面 AI 工作台：角色扮演/多角色聊天/长文写作/RAG**
 
-Vellium 是一个本地优先的桌面 AI 工作台，覆盖角色扮演聊天（分支时间线、多角色、LoreBooks、personas）、实时语音对话（Whisper 兼容 STT、流式 TTS、Inochi2D 口型/表情驱动）、长文写作（章节/场景、Character Forge、DOCX 导入导出）以及知识库 RAG 与 MCP 工具调用。连接 OpenAI 兼容 API、OpenRouter、Ollama、LM Studio、KoboldCpp 等端点，数据存于本地 SQLite。Agents 功能已弃用，仅在 Legacy 设置中保留兼容。
+基于 Electron 的本地优先桌面工作台，覆盖 AI 聊天、角色扮演、实时语音对话与长文写作。聊天支持分支时间线、多角色、LoreBooks、prompt 块与自动回合；写作模块提供章节管理、改写扩写与 DOCX 导入导出；RAG 模块支持集合摄入、嵌入与可选重排。接入 OpenAI 兼容 API、OpenRouter、Ollama、KoboldCpp 等后端及自定义端点，支持任务级模型路由与手动回退。数据以 SQLite 存于本地，提供 Full Local Mode 与权限门控插件，界面含中英俄日四语。Agent 功能已弃用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Vellium 是一个本地优先的桌面 AI 工作台，覆盖角色扮演聊天�
 
 ## 能力要点
 
-- 角色扮演聊天：分支时间线、多角色、LoreBooks、prompt blocks
-- 实时语音：Whisper 兼容 STT、流式 TTS、Inochi2D 口型同步与情绪驱动
-- 知识库 RAG：嵌入、可选重排序、Chat/Writing 显式绑定
-- 本地优先：SQLite 持久化、Full Local Mode、权限门控插件
+- 聊天/写作/RAG/MCP 工具/插件一体化的桌面工作台
+- 接入 OpenAI 兼容 API、OpenRouter、Ollama、KoboldCpp 等多种后端
+- SQLite 本地存储与 Full Local Mode，可阻断公网 provider 端点
+- Whisper 兼容 STT、流式 TTS 与 Inochi2D 皮套口型/表情驱动
 
 ## 适用场景
 
-- 与多个 AI 角色进行本地存储的角色扮演对话
-- 带 RAG 上下文进行长篇写作与章节管理
-- 通过 Ollama 或 LM Studio 使用本地模型进行语音对话
-- 通过 MCP 工具扩展聊天能力
+- 本地运行多角色对话与角色扮演聊天
+- 用章节、角色与 RAG 上下文辅助长篇写作
+- 通过知识集合为聊天与写作挂载个人资料
+- 接入本地模型（Ollama/KoboldCpp）离线使用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Vellium 是一个本地优先的桌面 AI 工作台，覆盖角色扮演聊天�
 ## 证据(README 行号)
 
 > L10: Vellium is a local-first desktop workbench for AI chat, character roleplay, live
+> L13: KoboldCpp, and configurable custom endpoints. Chats, characters, projects, settings, and knowledge collections are
 > L31: - **Chat and roleplay:** branching timelines, message editing, multiple
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `1f470da1d48e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1c6f70c415f1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 149 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
 
-**本地 PDF/图片表格提取工具：输出按表头匹配的 CSV/JSON/Markdown**
+**本地运行的 Python PDF/图片表格提取工具，输出 CSV/JSON/Markdown**
 
-纯本地运行的 Python 库与 CLI：用 OpenCV 形态学网格检测定位表格，数字 PDF 走 pypdfium2 原生文本快速路径，扫描件/图片自动回退 RapidOCR（ONNX Runtime），自动去斜、去重表头、合并无表头续页，并将表头一致的多页表归组为独立的 schema 匹配 CSV，另支持 JSON、Markdown、DataFrame 输出。内置 50 种 OCR 语言包并可自装模型。支持 CPU/CUDA/ROCm 与多核并行，无需外部 OS 二进制，模型缓存后可离线运行。
+以 Python 库和 CLI 形式提供的本地表格提取工具：数字 PDF 走 pypdfium2 文本层快速路径；扫描件、图片、无框线表格走 ONNX 方向分类与版面检测模型加 OpenCV 网格与 RapidOCR。支持跨页同 schema 表格合并、51 种语言 OCR、欧洲数字规范化与 CWE-1236 公式转义导出，模型缓存后可完全离线运行。要求 Python 3.11–3.14，不依赖 PyTorch、Java、Ghostscript、Poppler 或 Tesseract。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 原生文本快速路径 + OCR 自动路由（--text-source auto）
-- 多页表头去重与无表头续页自动合并，输出 schema 匹配 CSV
-- 50 种内置 OCR 语言包，支持自定义 ONNX 识别模型
-- CPU/CUDA/ROCm 加速与多目标 Docker 镜像
+- 数字 PDF 走 pypdfium2 文本层，扫描/图片走 ONNX 版面检测 + RapidOCR
+- 跨页同 schema 表格自动合并为单个 CSV，无关表格分文件输出
+- 内置 51 种语言 OCR 包（含 4 种 RTL 脚本），模型可预装离线运行
+- 输出 CSV/ZIP/JSON/Markdown/DataFrame，支持 --strict 校验与逐格置信度
 
 ## 适用场景
 
-- 把扫描版 PDF 报表批量转成可分析的 CSV
-- 处理表头重复/缺失的多页表格文档
-- 离线环境中提取含中文/多语言的表格图片
+- 把扫描版报表和图片中的表格批量转成结构化 CSV
+- 为 RAG 流程把 PDF 文档表格转为 Markdown/JSON
+- 无外网环境下本地提取多语言（含阿拉伯语/波斯语）表格
+- 将多页同结构表格合并成单一数据集
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: **100% local, private, zero-config** table extraction powered by a **native OpenCV multi-table engine + PDFium nati
-> L41: - **Pluggable & user-installable RapidOCR language packs (50 popular built-in languages + script aliases):**
-> L44: - **Hardware acceleration:** Automatic `--device auto|cpu|cuda|rocm` routing, `pdf2csv-tables doctor` diagnostics, 
+> L8: Lightweight, local Python library and CLI for extracting tables from digital PDFs, scanned PDFs, and images into CSV
+> L10: Digital pages read word boxes directly from the PDF text layer via `pypdfium2` with `0 ms` ML overhead on clean bor
+> L57: - `--layout auto` (default) skips visual ONNX models (`0 ms` overhead) on clean pure-digital bordered PDF pages and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8889e0d0bea7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `80aa9fa945b7` · [字段定义](../../DATASET.md)*

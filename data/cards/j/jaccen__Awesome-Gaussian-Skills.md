@@ -2,9 +2,9 @@
 
 ⭐ 210 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
 
-**面向 AI agent 的 3DGS 论文知识库与技能集：查方法、跑研究流程**
+**面向 AI agent 的 3DGS 研究方法目录与技能包（1292 条）**
 
-以 SKILL.md 技能文件加 MCP 服务器形式交付的 3D Gaussian Splatting 方法目录：收录 1000+ 条经 arXiv API 复核的方法条目，按 26 个类别组织，配套交互式浏览器、104 条已知 bug 模式、实验设计与论文写作流程技能，以及一本围绕 3DGS 的开源在线书。通过 Claude Code/OpenClaw 插件市场、DSH 插件或任意 MCP 客户端（stdio, 34 工具）加载，每周经官方 arXiv API 流水线增量入库。
+以 arXiv 核验方式收录 1292 个 3D Gaussian Splatting 方法，按 26 类组织，每周通过官方 arXiv API 走采集-裁定-核验流水线增补条目。以 SKILL.md 技能文件（18 个，分 3 个插件）、34 工具的 MCP server（stdio，Node）和交互式方法浏览器三种载体提供，配套一本围绕 3DGS 的空间与具身智能开源电子书。知识库已在上海完成数据产品知识产权登记。定位是让 AI agent 直接消费这份论文目录，用户为 3DGS 研究者与工程师。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 1164 个 3DGS 方法条目、26 类，配可搜索/过滤/排序的交互式浏览器
-- 15+ AI agent 技能（SKILL.md）覆盖论文写作全流程、bug 模式检测、NeRF→3DGS 迁移
-- MCP 服务器提供 34 个工具（21 核心 + 13 实验性），适配任意 MCP 客户端
-- 每周经官方 arXiv API 流水线收录新方法并做条目级复核
+- 1292 个经 arXiv API 逐条核验的方法条目，26 类组织，每周增量更新
+- 18 个 SKILL.md 技能以 3 个插件分发，覆盖研究、工程、领域三类
+- MCP server 暴露 34 个工具（21 核心 + 13 实验性），stdio 传输
+- 配套 13 章开源电子书，章节回链方法表与技能
 
 ## 适用场景
 
-- 让 AI agent 代读并比较 3DGS 论文方法
-- 撰写 3DGS 论文时获取实验设计、骨架与审稿回复流程支持
-- 检索 3DGS 方法时替代在多个仓库间逐一搜索
-- NeRF 项目向 3DGS 迁移时查阅分步指南
+- 让 Claude Code 类 agent 帮我对比、检索 3DGS 方法并设计实验
+- 查 3DGS 论文时用交互浏览器按类别和引用数筛选
+- 按书中章节边学 3DGS 边跑对应的工程技能与 MCP 工具
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: ### The Most Comprehensive 3D Gaussian Splatting Catalog — 1164 methods, 26 Categories, Interactive Explorer
 > L34: Other awesome lists give you paper titles. **We give you paper titles + an AI toolkit that makes you faster.** The 
-> L55: Each skill is a standalone SKILL.md file —copy it to your Agent's skills directory.
+> L70: This repo ships as both **AI agent skills** and an **MCP server**, so it works across agent runtimes and MCP client
+> L132: ### Release snapshot (Nov 15, 2026): **v0.9.15 — Weekly arXiv Ingest + Full-Library Audit: 19 New Methods (1066 → 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ab0eab919141` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0abf6d66665b` · [字段定义](../../DATASET.md)*

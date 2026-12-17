@@ -2,9 +2,9 @@
 
 ⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Bevel-Software/Hexis) · [官网](https://demo.bevel.software/) · 组织维护
 
-**自托管 Git 化平台：集中管理组织 AI agent 的技能与权限**
+**组织级 AI agent 技能/工具/权限集中管理控制平面**
 
-Hexis 是 AI agent 技能、工具、上下文、权限与身份的集中管理控制平面，以 Git 仓库为存储层、以 MCP 为原生接口。技能与工具手册是可评审的文件，受保护分支的变更须经文件属主审批后生效，agent 也可提议修改。按文件粒度解析权限，agent 只能执行运行者可做的事且不持有凭据；支持角色访问控制与自托管部署（自有 SSO 之后）。提供 Docker Compose 五分钟部署与托管实例选项。
+自托管、以 git 为存储层的 AI agent 内容控制平面：将技能、工具手册、上下文、权限与身份作为仓库中的文件集中管理，通过分支保护与审批流程实现变更评审，agent 经 MCP 连接读取其角色可见的内容。提供基于角色的访问控制、agent 提议修复的变更请求机制，支持 SSO、多租户与托管实例。核心为开源（Apache-2.0），部署依赖 Docker Compose 与一个 git 仓库，源码运行需 Node 22.13+ 与 Postgres 17。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Hexis 是 AI agent 技能、工具、上下文、权限与身份的集中管理�
 
 ## 能力要点
 
-- 技能/工具/上下文以 Git 仓库文件存储，审计轨迹即存储层
-- 受保护分支的变更须属主审批，agent 可提议修复并由人决定
-- MCP 原生：Claude、Cline 等以远程 MCP 客户端接入
-- 按文件粒度权限解析，agent 不持有其使用的凭据
+- git 仓库即审计层：谁改了什么、何时、谁批准、如何回滚
+- agent 经 MCP（Streamable HTTP）发现并加载已审批的技能与上下文
+- 基于角色的细粒度访问控制，agent 权限受限于运行者
+- 双向管理：用户可提议并审批新技能，agent 也可提交变更请求
 
 ## 适用场景
 
-- 企业集中管理全员可用的 agent 技能与工具
-- 非技术成员浏览、提议并审批技能变更
-- 在自有基础设施与 SSO 之后运行 agent 内容平台
+- 企业内集中管理团队共享的 agent 技能与工具手册
+- 需要审批流控制 agent 内容变更的合规团队
+- 让非技术成员也能浏览、提议和管理 agent 插件
 
 ## 场景标签
 
-`Agent 框架` `知识库管理` · 领域:Agent 开发
+`知识库管理` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: **Git-backed control plane for AI-agent skills, tools, context, permissions and
-> L9: identity. Self-hosted and MCP-native.**
-> L11: One place where your company's AI plugins, tools and knowledge live: centrally
 > L86: Cline can connect directly to Hexis as a remote Streamable HTTP MCP server.
+> L50: resolved per file, and it never holds the credentials it uses. Runs on your
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `be5492532580` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3e365d6cf821` · [字段定义](../../DATASET.md)*

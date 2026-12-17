@@ -2,9 +2,9 @@
 
 ⭐ 192 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
 
-**单二进制自托管应用环境：AI 搭建草稿，人工确认发布**
+**让 AI 搭建、由人发布的单文件自托管应用/CMS 环境**
 
-一个约 13 MB 的 Rust 单二进制程序，承载任意多个独立系统（各自的数据、后端、前端与用户），数据存于 SQLite 文件，无需 Node、Redis 或构建步骤。AI 读取前端项目所调用的接口，生成 routes.json、迁移 SQL、函数与管理页面作为草稿；发布前经 check_system 检查，草稿仅在预览的临时数据副本上运行。无模型时管理与 API 仍可工作，只是没有聊天。面向为客户交付系统的开发者/工作室及自托管的学校与小机构。
+约 13 MB 的单一 Rust 二进制，同时充当 Web 产品的后端与后台：前端项目原样接入（zip 上传或 agent 调用 wrap_project），AI 读取前端发请求（read_front_end）后在 _server/ 下生成路由、SQL 迁移与函数，草稿在预览的临时数据副本上运行，发布需经检查（check_system）与人工确认。数据默认存 SQLite，也可接外部 Postgres/MySQL；内置 MCP server 与内建后台表格页，每个表格可检索、编辑、撤销。无 Node、Redis 或构建步骤，支持 Docker、二进制下载与源码构建（Rust 1.98+）。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 MCP server，可连接外部 agent 调用工具
-- AI 读取前端 fetch/表单自动生成后端（路由、迁移、函数、接口文档）
-- 草稿-发布机制：未经确认不上线，迁移失败自动回滚并先备份数据
-- 单二进制内多系统隔离，支持 Postgres/MySQL 作为系统数据存放
+- 单二进制约 13 MB，多系统共存且数据互不共享
+- AI 读取前端请求自动生长出 _server/ 后端（routes.json、migrations、_fn/*.js、interface.md）
+- 草稿-发布机制：预览在临时数据副本上运行，发布需人工确认，迁移不可行则不出
+- 内置 MCP server，agent 可直接调用 wrap_project、read_front_end、check_system 等工具
 
 ## 适用场景
 
-- 为客户的 web 项目快速补齐 API、数据库与管理后台
-- 交付后由客户通过对话自行修改系统
-- 学校或小机构在自有服务器上运行数据不外流的应用
+- 给客户交付网站/系统，交付后客户用自然语言让 AI 改动再自己发布
+- 学校/小企业在自己服务器上运行，数据留在本地
+- 已有前端但缺后端：让 AI 按现有接口生成 API 与数据表
+- 小程序/App 需要同一套后端接口（token 登录、任意形状路由）
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L6:  No back end to write, no admin to build. Data in plain SQLite files. No Node, no Redis, no build step.
 > L43: A front end is only half of a web product. The other half is writing the API, setting up the database, doing sign-i
 > L94: The chat model can come from the environment instead of Settings: `LLM_PROVIDER` (`anthropic` or `openai`), `LLM_AP
-> L117: - 🔌 **A front end comes in untouched; the back end grows to fit it.** Upload a project's zip (or have your agent c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `34f48539ccdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `72216185c623` · [字段定义](../../DATASET.md)*

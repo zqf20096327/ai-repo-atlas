@@ -2,9 +2,9 @@
 
 ⭐ 123 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yotsuda/PowerShell.MCP) · [官网](https://www.powershellgallery.com/packages/PowerShell.MCP) · 个人维护
 
-**让 Claude Code 等 MCP 客户端在可见控制台运行 PowerShell 与 CLI 工具**
+**让 Claude Code 等 MCP 客户端在可见控制台中运行 PowerShell 与 CLI 工具**
 
-一个 MCP 服务器模块：AI 客户端通过它在本机打开 PowerShell 控制台并执行命令与 CLI 工具，用户在桌面窗口实时观看每条命令、亲自输入密码/MFA/口令、关闭窗口即中断命令而会话不终止。提供 11 个 MCP 工具（本机控制台与最多四个远程控制台的启动、执行、取消、断开），支持随时授予/回收管理员权限，通过命名管道本地运行、仅远程控制时开 TCP 端口。需 PowerShell 7.4+，经 PowerShell Gallery 安装。
+一个面向 MCP 客户端的 PowerShell 服务器模块：AI 在用户桌面打开的 PowerShell 控制台中执行命令与 CLI 工具，用户可实时查看每条命令、代为输入密码/MFA/sudo 等敏感凭据、随时关闭窗口终止命令而不中断会话，并可随时授予或收回管理员权限。支持多并行控制台、最多四台远程机器、会话转录审计；凭命名管道本地运行，仅远程控制时开放 TCP 端口。通过 PowerShell Gallery 安装，提供 Add-PwshMcp 一条命令接入 Claude Code/Claude Desktop/OpenCode。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 共享控制台：实时查看命令、亲自输入机密信息、关窗即停
-- 11 个 MCP 工具，支持本机与最多 4 台远程机器的并行控制台
-- 随时授予/回收管理员权限，会话可不中断切换
-- 默认命名管道本地通信，附powershell-mcp-security 安全审计插件
+- AI 与用户共享同一控制台，命令实时可见、交互提示由用户本人应答
+- 敏感输入（密码、MFA、sudo、gpg 口令）由用户键入，不经过 AI
+- 可随时授予/收回管理员权限，关窗即终止命令而不结束会话
+- 一台会话驱动最多四个远程控制台，本地默认命名管道通信
 
 ## 适用场景
 
-- 让 Claude Code 代为执行 Azure/云资源管理等 PowerShell 运维任务
-- AI 协助对本机或远程服务器做只读优先的网络安全审计
-- 在可监督的环境下让 AI 组合 gh/git/docker 等命令构建流水线
+- 让 AI 用 Az、AWS.Tools、kubectl、gh 等现有模块和 CLI 完成运维任务
+- 与 AI 协作排查服务器网络安全隐患并按需修复
+- 跨多台远程机器在同一会话中让 AI 执行命令
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/AI 客户端基础设施
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8eeaff31b413` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `596d7c528e6c` · [字段定义](../../DATASET.md)*

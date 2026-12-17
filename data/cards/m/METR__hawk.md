@@ -2,9 +2,9 @@
 
 ⭐ 128 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/METR/hawk) · [官网](https://hawk.metr.org) · 组织维护
 
-**在 AWS 云端运行 Inspect AI 评测的基础设施**
+**在 AWS 上部署与运行 Inspect AI 评测的云平台**
 
-由 METR 开发的评测运行平台：通过 Pulumi 在 AWS 上部署 EKS/ECS/Aurora/S3 等组件，以 Kubernetes pod 隔离运行 Inspect AI 评测任务。一个 eval-set YAML 定义任务、agent 与模型组合，平台运行全部排列；内置 LLM 代理管理 OpenAI、Anthropic、Google Vertex 的令牌刷新，结果写入 PostgreSQL 仓库并通过 Web UI 浏览、过滤与导出 CSV。提供 CLI、Python client、本地调试模式与 microVM 沙箱隔离选项。使用需 AWS 账户与域名。
+METR 开发的评测平台，通过 CLI（hawk eval-set）向云端提交 Inspect AI 评测任务，任务以隔离 Kubernetes pod 运行，结果存入 Aurora PostgreSQL 并可经 Web viewer 浏览与检索 transcript。内置 Middleman LLM 代理统一托管多家模型密钥、沙箱默认无网络并可选 gVisor/Kata 加固运行时，提供模型与代码的访问控制。CLI 经 PyPI 安装；自建实例需 AWS 账户、域名、Pulumi、Docker 等。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 YAML 定义任务/agent/模型，运行全部组合
-- Kubernetes 原生：每个评测独立 pod 与全新 virtualenv，沙箱网络隔离
-- 内置 LLM 代理，管理 OpenAI/Anthropic/Google Vertex 令牌刷新
-- 结果入 PostgreSQL 数据仓库，Web UI 支持过滤、全文搜索与 CSV 导出
+- 一个 YAML 定义 Inspect 任务/agent/模型组合，hawk 运行全部组合
+- Middleman LLM 代理托管 Anthropic/OpenAI/Google 等密钥并按各厂商 API 格式转发
+- 沙箱默认无互联网，可运行于 gVisor/AWS Nitro/Kata microVM 加固运行时
+- Web viewer 实时查看运行状态、搜索 transcript，Scout 扫描器可对 transcript 跑扫描
 
 ## 适用场景
 
-- 在 AWS 上自建 Inspect AI 评测基础设施
-- 按权限控制多人运行模型、查看日志与扫描评测集
-- 大规模评测任务的实时日志监控与结果分析
+- 用 YAML 配置批量运行 AI agent 评测集
+- 在云端隔离沙箱中安全运行不可信的 agent 任务
+- 对已完成的评测 transcript 做人工基线评测与扫描分析
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Run evals at scale in AWS
-> L68: - 📋 **One YAML, full grid.** Define tasks, agents, and models. Hawk runs every combination.
-> L71: - 🔑 **Built-in LLM proxy.** Managed proxy for OpenAI, Anthropic, and Google Vertex with automatic token refresh. Br
+> L5:  Run AI agent evaluations on AWS
+> L69: - **Eval sets**: one YAML file names Inspect tasks, agents and models, and Hawk runs every combination.
+> L73: - **LLM proxy**: Middleman holds the keys for Anthropic, OpenAI, Google and others, and forwards calls in each prov
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c6c5594ca959` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `57858f2f50ce` · [字段定义](../../DATASET.md)*

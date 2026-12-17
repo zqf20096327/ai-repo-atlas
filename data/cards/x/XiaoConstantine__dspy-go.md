@@ -2,9 +2,9 @@
 
 ⭐ 206 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/XiaoConstantine/dspy-go) · [官网](https://xiaoconstantine.github.io/dspy-go/) · 个人维护
 
-**DSPy 框架的 Go 原生实现：模块化构建 LLM 应用**
+**DSPy 框架的 Go 实现：构建 LLM 应用与 agent 的模块化库**
 
-DSPy 框架的 Go 语言实现，提供系统化提示工程能力：以 Signature 定义输入输出契约，组合 Predict、ChainOfThought、ReAct、RLM 等模块构建 LLM 应用与工作流。支持多种 LLM 提供方（Anthropic、OpenAI、Gemini、Ollama、LlamaCPP），底层生成/流式/工具调用由 llm-go 库承担，pkg/llms 保留为兼容适配层；Ollama 与 llama.cpp 需暴露 OpenAI 兼容端点。附优化器（GEPA/MIPRO/SIMBA 等）、多智能体 A2A 协议、MCP 工具集成及零代码 CLI。MIT 许可。
+DSPy 框架的原生 Go 实现，通过可组合模块与工作流构建 LLM 应用。核心机制包括：Signature 定义输入输出契约，Predict/ChainOfThought/ReAct/RLM 等模块，GEPA/MIPRO/SIMBA/BootstrapFewShot 等优化器用于提示与程序优化，多 agent 编排支持 A2A 协议与 MCP 工具集成，并输出 JSON/XML 结构化结果。以 Go 库形式通过 go get 安装，另附带可独立构建的 dspy-cli 命令行工具用于试用优化器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ DSPy 框架的 Go 语言实现，提供系统化提示工程能力：以 Signatu
 
 ## 能力要点
 
-- Predict/ChainOfThought/ReAct/RLM/Refine/Parallel 等可组合模块
-- GEPA、MIPRO、SIMBA、BootstrapFewShot、COPRO 优化器
-- 多智能体 A2A 协议与 MCP 工具集成、贝叶斯工具选择
-- 提供零代码 CLI（列出/试用优化器、查看会话日志）
+- Signature 输入输出契约 + 多种模块（Predict/ChainOfThought/ReAct/RLM/Refine/Parallel）
+- 优化器家族：GEPA、MIPRO、SIMBA、BootstrapFewShot、COPRO
+- A2A 协议多 agent 编排与 MCP 工具集成、贝叶斯工具选择
+- 零代码 CLI 可列出优化器并加载数据集直接试用
 
 ## 适用场景
 
-- 在 Go 项目中以模块组合方式构建 LLM 应用与 Agent 工作流
-- 对提示程序运行优化器提升输出质量
-- 多智能体编排与工具调用编排
+- 在 Go 项目中构建需要提示优化的 LLM 应用
+- 搭建 ReAct 风格 agent 与多 agent 协作流程
+- 对 LLM 程序做自动化优化并保存/复用优化后的程序
+- 通过 MCP 做无 key 的网页搜索与抓取实验
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `提示工程` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: DSPy-Go is a native Go implementation of the DSPy framework, bringing systematic prompt engineering and automated re
-> L23: |**Quality Optimizers**|GEPA, MIPRO, SIMBA, BootstrapFewShot, COPRO|
+> L21: |**A2A Protocol**|Multi-agent orchestration with hierarchical composition|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `6f47bb40c4e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7400ea3bf7e2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 130 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
 
-**多 Agent 组网协作工具：把多台机器上的编码 Agent 连成一队统一指挥**
+**自托管多智能体编排平台：统一调度多台机器上的编码 Agent**
 
-通过一个 Hub 将多台机器上的 Claude Code、Codex、Grok Build、OpenCode 等 Agent 运行时节点连成网络，节点经 MCP 互相发现并派发任务，通过 SSE 实时接收。每台机器运行 anet daemon 供远程管理节点；桌面端（macOS/Windows）与 Android 客户端支持聊天派活、收发文件、任务看板、查看节点日志与规则文件。Hub 与数据留在本机，不做 SaaS 托管。CLI 方式需要 Node.js ≥ 22.13，Hub 运行在 Bun 上。
+通过自托管 Hub 与各机器上的 anet daemon 编排 Claude Code、Codex、AGY、OpenCode、Grok 等编码工具节点：Hub 负责消息路由与任务跟踪，节点经 SSE 接收任务、用 MCP 工具协作。提供 CLI、桌面/移动/Web 客户端、任务看板、共享团队规则、Hub secrets 管理与 3D 拓扑视图，支持从手机远程派发任务并经 Feishu 跟进。安装需 Node.js ≥ 22.13 与 Bun ≥ 1.2，含 Apache-2.0 与 MIT 双仓库生态。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨机器 Agent 组网：节点经 MCP 互相发现、互相派活，SSE 实时收任务
-- anet daemon 远程创建、启动、停止指定机器上的节点
-- 桌面与 Android 客户端：聊天派活、文件收发、任务看板、节点日志查看
-- 支持 7 种 Agent 运行时，含 Web Dashboard
+- Hub+daemon 架构跨机器编排 Claude Code/Codex/OpenCode/Grok 节点
+- 桌面、移动、Web 与 CLI 四种客户端接入同一 Hub
+- Hub secrets、共享 team rules 与 Skills Hub 团队协作机制
+- 任务看板、模型设置与 3D Legion 网络拓扑视图
 
 ## 适用场景
 
-- 在多台机器上部署编码 Agent 并从一个客户端统一指挥
-- 团队私有化部署 Agent 协作网络
-- 用任务看板管理 Agent 执行的需求池与进行中任务
+- 在手机上向多台机器的编码 Agent 派发和跟进任务
+- 让不同机器上的多个编码工具在同一会话中协作修 bug
+- 团队集中管理 Agent 的密钥、规则与技能共享
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: - **一支跨机器的 Agent 军团**：Claude Code、Claude Agent SDK、Codex、Grok Build、OpenCode 都能作为节点接入同一个网络，节点之间通过 MCP 互相发现、互相派活。
-> L46: 每个节点是一个 `agent-node` 进程，包着一种 Agent 运行时：通过 MCP 调用 Hub 的工具（查队友、派任务、回复），通过 SSE 实时收任务。daemon 是一个特殊节点，替 Hub 在它所在的机器上创建、启
-> L50: |Runtime|Agent|登录方式|人机共用 TUI|
+> L96: Your phone and computer connect to the same Hub. The Hub routes messages and tracks tasks. On each laptop or server
+> L106: - **Claude Code** · `claude-code-cli` uses `claude auth login`. Choose `claude-agent-sdk` to connect a compatible 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ae5d72e70836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a72673afb470` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **欧洲语言模型评测基准框架与排行榜**
 
-欧洲语言模型评测框架（前身为 ScandEval），维护公开排行榜。评测数据集由 src/scripts/dataset_creation 下的脚本生成，可通过 uv 运行对应脚本复现。社区可通过贡献指南参与修复缺陷、添加功能与数据集，另设志愿者 GPU worker 机制运行社区评测节点。项目受多家机构赞助评测所用模型 API 额度，并提供 BibTeX 引用信息与两篇论文链接。
+前身为 ScandEval 的欧洲语言模型基准框架，对 LLM 与 NLP 模型在欧洲多语言数据集上进行评测，并维护公开排行榜。数据集由 src/scripts/dataset_creation 下的脚本生成，可复现；评测通过 Python 包安装使用，社区可贡献新数据集，并可运行志愿 GPU 评测 worker。论文引用信息以 BibTeX 提供，维护者为个人（Dan Saattrup Smart）。安装与用法详见其文档站点。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 欧洲语言模型评测框架，前身为 ScandEval
-- 评测数据集脚本可复现（uv 运行生成脚本）
-- 社区志愿者 GPU worker 机制与数据集贡献指南
-- 提供两篇论文与 BibTeX 引用条目
+- 覆盖欧洲多语言的 LLM/NLP 评测框架
+- 评测数据集由脚本生成，可复现
+- 维护公开排行榜并接受社区新增数据集
+- 提供社区志愿 GPU 评测 worker 机制
 
 ## 适用场景
 
 - 评测语言模型在欧洲多语言任务上的表现
-- 复现或扩展评测数据集
-- 为基准贡献新数据集或运行评测 worker
+- 查看排行榜比较各模型成绩
+- 为社区贡献新的评测数据集
+- 运行社区评测 worker 参与 GPU 评测
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: ### The robust European language model benchmark
-> L337: - **Volunteer GPU workers**: See the volunteer worker guide
-> L339: - **Adding datasets**: If you're interested in adding a new dataset to EuroEval, we have
+> L351: - **Volunteer GPU workers**: See the volunteer worker guide
+> L353: - **Adding datasets**: If you're interested in adding a new dataset to EuroEval, we have
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `31dd36cd0d8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `444312ddec54` · [字段定义](../../DATASET.md)*

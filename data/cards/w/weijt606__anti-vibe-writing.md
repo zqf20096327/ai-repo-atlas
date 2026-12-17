@@ -2,9 +2,9 @@
 
 ⭐ 140 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/weijt606/anti-vibe-writing) · 个人维护 · 中文 README
 
-**给 agent 用的去 AI 味写作技能：去除模板腔保留原意**
+**中英文 AI 味去除写作技能：给 agent 一套去模板腔的改写规则**
 
-一组 markdown 规则文件（SKILL.md + references/ + assets/），作为 Claude Code、Codex 等可读文件的 agent 技能运行，对英文和中文草稿做最后一道编辑：移除模板化措辞、咨询腔、markdown 堆砌、em-dash 与模型残留标记（oaicite/turn0search0 等）。提供三种模式：默认 clean、可注入不规则质感的人味模式、以及基于用户真实样本文本建立声音档案的学习模式，并可叠加推文/微博/博客/播客/报告等场景预设。安装方式包括 Claude Code 插件、gh skill 命令或手动复制规则文件。
+以纯 markdown 规则文件（SKILL.md + references/ + assets/）形式分发的 agent 写作技能，不绑定特定 agent。功能是作为草稿完成后的最后一道编辑工序：去除模板化措辞、咨询腔、markdown 堆叠、破折号及 chat/search 模型残留标记，保留原意。支持中英文，提供三种模式：默认 clean、注入不规则质感的 human-texture、以及基于用户样本构建可复用 host profile 的 learning mode，另有推文/微博/博客/播客/报告等场景预设。明确声明不适用于从零写初稿、编造内容或绕过 AI 检测器。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 中英双语的 AI 痕迹清除规则集，含中文翻译腔与"赋能/打通"式套话模式
-- 三种模式：clean、human-texture、learning（从用户样本学习个人声音）
-- 推文/微博/博客/播客/报告五种场景预设
-- 安装方式覆盖 Claude Code 插件、gh skill 命令、手动放置规则文件
+- 纯 markdown 规则集，任何能读文件或接受提示词的 agent 均可使用
+- 中英文双轨模式规则，含中文翻译腔层（L152、L157 引证来源）
+- 三种声音模式（clean / human-texture / learning）加场景预设组合
+- 支持一键安装：Claude Code 插件命令或 gh skill install
 
 ## 适用场景
 
-- 把明显 AI 味的中文推文改写成真人手打的感觉
-- 发布前清理博客、公众号文章中的模型残留标记
-- 用学习模式让系列内容保持个人声音一致
-- 清理 README 和产品文档的过度结构化排版
+- 把明显 AI 味的中文推文改成真人语感
+- 清洗 LLM 生成的 README、产品文档与落地页文案
+- 用 learning mode 让系列内容保持一致的个人声音
+- 先诊断文本为何读起来像 AI，再做轻度清理
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4bf218411917` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `efcf4dc8062a` · [字段定义](../../DATASET.md)*

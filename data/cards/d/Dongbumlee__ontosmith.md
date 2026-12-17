@@ -2,9 +2,9 @@
 
 ⭐ 321 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Dongbumlee/ontosmith) · [官网](https://dongbumlee.github.io/ontosmith/) · 个人维护
 
-**给文档构建受治理、可溯源知识图谱的抽取管线**
+**从文档构建受治理知识图谱的本体驱动工具，每条事实可溯源**
 
-以本体为先的知识图谱构建管线：先用确定性 corpus profiler 分析语料，人工审批后生成 hash 锁定的本体 pack，再由批处理管线分层构建图谱——LLM 提候选三元组，Jev 决策模型逐条裁决，仅写入带证据片段与出处的事实。构建写入 Neo4j（图遍历+向量+全文检索），提供 search/serve/API/MCP 等服务出口。构建需 LLM 连接与 Neo4j；分析、检索示例等步骤可无 key 运行；每次构建前给出成本预估并记录账本。
+以本体为起点的知识图谱构建流水线：用户先设计（或导入）扁平抽取契约式的 schema 并经人工批准，再由分阶段批处理管线在 schema 下建图——廉价模型提出候选三元组，Jev 决策模型对照证据判定是否写入，每条写入的三元组携带证据片段与溯源。图存于 Neo4j（5.x，Community 版即可），建前计价、花销入账。配套语料画像、验证核、检索服务（search/示例 API/MCP server）与四个领域 pack。要求 Linux（Windows 走 WSL2）、Python ≥3.11，步骤 1–2 无需 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提案/裁决分离的构建循环：候选事实经 Jev 决策模型逐条把关后才写入
-- 每条写入三元组携带证据片段与 provenance
-- 四领域 pack + Core 基线，本体以数据形式版本化并 hash 锁定
-- 提供 search、示例 API 与五工具只读 MCP server 三类服务出口
+- 提出/判定分离的建图管线，每条三元组携带证据片段与溯源
+- 本体作为数据打包（pack），sha256 锁定，仅在人工批准后产出
+- 构建前计价、花销台账与可选 USD 止损线
+- 检索服务三种出口：CLI search、示例 API、MCP server
 
 ## 适用场景
 
-- 把合同、文档语料转成可溯源的领域知识图谱
-- 基于构建好的图谱做证据级检索与问答
-- 按领域定制或导入已有本体后批量构建图谱
+- 把合同、文档语料构建成可审计的知识图谱
+- 构建后为搜索和 AI agent 提供图谱检索问答
+- 为自有领域设计或导入本体 schema
+- 对自己语料先行画像评估是否适合建图
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L22: Most knowledge-graph tooling starts from whatever a model
-> L27: that separates proposing from judging. Models propose
-> L222: |Serving|Sentence-level evidence retrieval via `ontosmith search` (direct sentence index + graph pool + beam trave
+> L23: happens to extract. OntoSmith starts from the ontology:
+> L26: the graph is then built *under* that schema by a pipeline
+> L30: Jev decision model decide what is true enough to write.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `10da63733e63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fd67e97ff58a` · [字段定义](../../DATASET.md)*

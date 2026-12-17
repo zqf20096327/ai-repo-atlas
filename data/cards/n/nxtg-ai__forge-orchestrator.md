@@ -2,9 +2,9 @@
 
 ⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
-**面向多 AI 编码工具共享仓库的 MCP 编排服务器**
+**为 Claude Code 等多 AI 编码工具在共享仓库上提供编排与文件锁**
 
-单个 Rust 二进制的 MCP 编排服务器，为在同一仓库上运行多个 AI 编码工具（Claude Code 为主、Codex CLI 与 Antigravity CLI 作为任务执行器）提供共享状态层：文件锁、任务板、知识库、事件日志存于 .forge/ 目录，12 个 MCP 工具向任何接入的 AI 客户端暴露编排状态。支持 forge plan 规格生成任务图、TUI 仪表盘与面向 CI 的无头运行；漂移检测需 openai brain，默认规则版不评分。处于 Alpha 阶段，接口可能变更。
+单个 Rust 二进制实现的 MCP 服务器与 CLI，面向在共享仓库上使用多个 AI 编码工具的开发者：提供文件锁定、跨工具知识库、任务规划、漂移检测与任务看板。以 Claude Code 为主要编排对象，Codex CLI 与 Antigravity CLI（agy）作为任务运行器；12 个 MCP 工具向任意连接的 AI 客户端暴露编排状态。状态存于 .forge/ 文件目录，无守护进程、无数据库。漂移检测需配置 openai brain；v1.7.0 处于 alpha 阶段，接口可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 12 个 MCP 工具经 stdio 向任意接入的 AI 客户端暴露任务/锁/知识状态
-- 文件锁：任务声明所触文件，持有锁时其他任务认领被拒
-- 知识飞轮：决策与经验自动分类存入 .forge/knowledge/ 可跨会话检索
-- forge run 无头自主执行与 TUI 仪表盘；可作 Rust 库 forge_orchestrator 使用
+- 文件锁定：任务声明触碰文件，重叠即拒绝 claim
+- 知识库捕获决策与模式，跨工具、跨会话可搜索
+- forge plan --generate 生成依赖感知的任务图
+- TUI dashboard 与 headless forge run（可用于 CI）
 
 ## 适用场景
 
-- 多个 AI 编码工具共用一个代码库时避免相互覆盖
-- 通过共享任务板与文件锁协调任务分工
-- 用 CI 无头模式自主执行任务流水线
-- 沉淀并跨会话检索项目决策与经验
+- 多个 AI 编码工具在同一仓库上避免互相覆盖改动
+- 在 CI/CD 中以 headless 模式执行任务
+- 跨会话沉淀项目决策与经验供任意接入工具检索
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L9: **Orchestration for Claude Code on shared repos, with Codex CLI and Antigravity CLI (`agy`) as task runners — single
 > L13: It adds file locking, knowledge capture, task planning, drift detection, and multi-tool orchestration to your devel
+> L94: |MCP server|12 tools accessible by any connected AI tool via stdio, including `forge_create_task`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `91a717a982f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0e69f1e52415` · [字段定义](../../DATASET.md)*

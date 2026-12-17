@@ -1,10 +1,10 @@
 # isjinghao/OralGPT
 
-⭐ 115 · Python · 推送 2026-12-14 · [GitHub](https://github.com/isjinghao/OralGPT) · [官网](https://arxiv.org/abs/2509.09254) · 组织维护 · 中文 README
+⭐ 115 · Python · 推送 2026-12-14 · [GitHub](https://github.com/isjinghao/OralGPT) · [官网](https://arxiv.org/abs/2509.09254) · 组织维护
 
-**面向数字牙科的牙科 AI 模型族与基准集合**
+**牙科 AI 模型与基准系列：口腔影像分析与临床评估**
 
-OralGPT Family 汇总了牙科多模态大模型、检测器与评测基准：覆盖全景 X 光分析（OralGPT）、多模态牙科理解（OralGPT-Omni）、经强化学习使用视觉工具的变体（OralGPT-Plus）、五模态开放词汇检测（OralDetect）等模型，权重发布在 Hugging Face；配套 MMOral-OPG-Bench、OralQA-ZH 等临床评测集及 MMOral-Bench-EvalKit 评测工具。面向研究者提供论文与基准，面向开发者提供训练与评测入口。
+OralGPT Family 汇总面向数字牙科的模型与基准：全景 X 光分析 MLLM、覆盖口内照片/视频/影像/病理的多模态模型、强化学习视觉工具调用模型、开放词表检测器、菌斑检测与报告生成等，配套 MMOral-OPG-Bench 等临床评测集与评估工具包 MMOral-Bench-EvalKit。面向研究者提供论文、基准与评估入口，面向开发者提供训练/评估代码与 Hugging Face 权重；部分子项目标注 Coming/Ongoing，PlaqueSAM 独立成仓。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ OralGPT Family 汇总了牙科多模态大模型、检测器与评测基准：�
 
 ## 能力要点
 
-- 模型族覆盖全景 X 光、口内照片/视频、组织病理等多模态输入
-- 权重在 Hugging Face 发布，仓库含训练与评测入口
-- MMOral-OPG-Bench 评测支持接入 VLMEvalKit
-- OralDetect 提供 oraldetect-finetune agent skill，一条提示完成微调到 HTML 报告的流程
+- 系列覆盖全景 X 光、口内照片/视频、CBCT/MRI 等多种口腔影像与文本问答
+- MMOral-OPG-Bench、OralDetect-Bench、OralQA-ZH 等基准，条目经临床牙医审核
+- 权重发布于 Hugging Face，仓库内含训练与评估入口
+- 提供 oraldetect-finetune agent skill，一条提示词完成微调全流程
 
 ## 适用场景
 
-- 评估自有多模态模型在牙科影像理解任务上的表现
-- 基于发布权重做牙科影像描述、问答或检测的推理
-- 用自己的牙科数据微调开放词汇检测模型
+- 评估多模态大模型在口腔 X 光理解任务上的表现
+- 对牙科影像做检测、描述或诊断推理研究
+- 用自己的牙科数据微调开放词表检测模型
 
 ## 场景标签
 
-`模型评测` `多模态` `微调` `目标检测` · 领域:评测与运维
+`模型评测` `多模态` `微调` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L39: **OralGPT** is a family of dental AI **models** and **benchmarks** for digital dentistry, covering multimodal large
 > L74: |**OralGPT**|Dental MLLM for panoramic X-ray analysis, with chain-of-thought diagnostic reasoning|NeurIPS 2025|MMOr
-> L106: |MMOral-Bench-EvalKit|Evaluation toolkit for MMOral-OPG-Bench, MMOral-Omni-Bench, and newer splits|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1fbcd7d87b4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0cc34b8e2a1d` · [字段定义](../../DATASET.md)*

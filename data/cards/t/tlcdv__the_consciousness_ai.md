@@ -2,9 +2,9 @@
 
 ⭐ 116 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 个人维护
 
-**研究合成意识涌现的开源实验框架（Python）**
+**面向研究者的合成意识涌现研究框架**
 
-开源研究框架，通过模拟智能体研究合成觉知的涌现，核心假设是意识源于在复杂环境中维持稳定性的涌现解。架构包含多感官空间整合层（视觉/听觉/体感）、Kuramoto 振荡绑定机制、全局工作空间竞争广播、PAD 情绪调节与稳态驱动等模块，基于 Feinberg & Mallatt 的神经演化意识理论设计。README 报告了多个尚未验证或已失败的子目标，并记录了当前实现的已知限制。
+以'功能涌现主义'为哲学基础的研究框架，通过模拟智能体探究合成意识的形成。架构按神经演化理论分层：感知顶盖（视觉/听觉/体感多模态整合）、振荡绑定（AKOrN/KomplexNet）、全局工作空间广播、情感核心（PAD 模型与稳态驱动）与 RSSM 世界模型。README 记录了多个已验证失败的结果（如价值等价目标未能修复工作记忆、Dominance 恒为 0），并以 docs/results 的失败优先记录方式维护研究过程。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多感官整合层：视觉卷积栈、Gammatone 听觉管线、体感通道在共同坐标网格融合
-- 两种可选绑定机制：AKOrN（默认）与 KomplexNet，训练时切换
-- 全局工作空间实现 sigmoid 点火、循环回响与重入处理
-- 公开记录失败实验与当前代码的实测限制（如 Dominance 恒为 0.0）
+- 基于 Feinberg & Mallatt 神经演化理论的六项生物特征设计架构
+- 视听体感三模态在统一拓扑坐标下经逆有效度融合
+- 双 Kuramoto 绑定机制（AKOrN 默认/KomplexNet）训练时可选
+- 失败结果优先的公开研究记录（含日期与配置）
 
 ## 适用场景
 
-- 研究意识理论的功能主义模拟实验
-- 复现或扩展全局工作空间/振荡绑定架构
-- 开展多感官整合与情绪调节机制的消融实验
+- 复现或扩展意识研究的模拟实验
+- 研究全局工作空间与振荡绑定的计算实现
+- 作为多模态（视觉/听觉/体感）认知架构的训练参考
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`多模态` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L21: **The Consciousness AI** is a research framework investigating the emergence of synthetic awareness. Unlike traditi
-> L49: ## Architecture
+> L55: The system is built on a biologically grounded architecture informed by Feinberg & Mallatt's neuroevolutionary theo
+> L65: * **Visual Pathway (Spatial):** A 4-layer strided convolutional stack (`RetinotopicConvStack`) that keeps the retin
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `bfc41fc886a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `55d8fb3fbcbb` · [字段定义](../../DATASET.md)*

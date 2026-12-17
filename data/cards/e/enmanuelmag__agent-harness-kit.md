@@ -2,9 +2,9 @@
 
 ⭐ 187 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/enmanuelmag/agent-harness-kit) · [官网](https://stack.cardor.dev/ahk) · 个人维护
 
-**为 AI 编码工具提供多 agent 结构化工作流的脚手架套件**
+**为编码 agent 提供项目指南、技能与任务记录的多代理脚手架工具**
 
-Agent Harness Kit（AHK）以 npm 包形式发布全局 `ahk` 命令，为 AI 编码 provider（Claude Code、Codex CLI、Cursor、Grok Build、OpenCode 等）提供共享工作流：用例澄清、功能/技术规格、任务认领、交接与健康检查证据。通过 MCP 服务器管理任务状态与动作日志，文档以带日期前缀的 Markdown 存放于 docs 目录；提供 ahk init 初始化、ahk doctor 诊断与数据库延迟观测。README 声明 prompt 指令不是安全边界，权限为工具级控制而非 OS 沙箱。
+AHK 是一个与 provider 无关的脚手架工具：在代码库中生成项目指南、四类角色定义（Engineer/Explorer/Consultant/Reviewer）、可复用技能与 MCP 服务器，用于运行结构化多代理工作流。Engineer 负责从调查到实现与验证的完整任务，高风险变更（认证、权限、破坏性迁移等）要求独立 Reviewer 审查。任务通过 SQLite 存储，动作与验证证据经 MCP 记录，提供 ahk doctor/health/check/status 等 CLI 命令。支持从 v3 升级与项目采纳。
 
 ## 筛选速览
 
@@ -12,33 +12,35 @@ Agent Harness Kit（AHK）以 npm 包形式发布全局 `ahk` 命令，为 AI �
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 个技能（ahk-spec/ahk-triage/ahk-review 等）覆盖从用例到评审的工作流
-- MCP 管理任务认领、动作日志、交接与健康门（health gate）
-- 支持 Claude Code/Codex CLI/Cursor/Grok Build/OpenCode 及 OpenCode V2
-- 提供 ahk doctor 数据库延迟诊断与 SQLite 历史规模探测
+- 支持 Claude Code、Codex CLI、Cursor、Grok Build、OpenCode 五类 provider 的角色与 MCP 配置生成
+- 13 个具名技能（ahk-explore/ahk-implement/ahk-review 等）覆盖从提问到实现验证的流程
+- 高风险变更强制独立审查，任务状态与动作经 MCP 记录到 SQLite
+- 提供 ahk detect/adopt 用于无配置仓库的采纳与 provider 迁移预览
 
 ## 适用场景
 
-- 在代码库中给 AI 编码代理建立规格先行、审批后再实现的工作流
-- 用健康脚本作为任务完成证据，跟踪多角色交接
-- 为团队统一管理 use-case/spec 等规格文档
+- 在既有代码库中为编码 agent 建立项目指南与多代理协作规范
+- 对认证、权限等高风险变更强制独立 reviewer 审查
+- 在多个 agent 客户端之间迁移或共存同一套代理配置
+- 用 ahk check 在 CI 中校验代理配置与技能一致性
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: Agent Harness Kit (AHK) gives AI coding providers a shared workflow for documents, tracked tasks, handoffs, and heal
-> L73: The lead coordinates the five roles. A reviewer may send bounded feedback back to the builder. MCP owns the task cl
+> L6: Agent Harness Kit (AHK) gives coding agents a project guide, reusable skills and a record of what they changed and t
+> L38: |Provider|Value for `--provider`|Agent files|MCP configuration|
+> L40: |Claude Code|`claude-code`|`.claude/agents/`|`.mcp.json`|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `adb7006a4229` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dbf82051f1ac` · [字段定义](../../DATASET.md)*

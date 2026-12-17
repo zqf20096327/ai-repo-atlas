@@ -2,9 +2,9 @@
 
 ⭐ 149 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mileson/open-vibecoding) · 个人维护 · 中文 README
 
-**为编码 Agent 提供可审查工作流的协作框架**
+**给编码 Agent 提供产品/设计/研发/测试技能的协作框架**
 
-Open VibeCoding 是一个接入现有编码 Agent（Codex、Claude Code、Cursor、Gemini CLI）的协作框架：用户描述任务，Agent 按需组合产品、交互设计、研发、测试等领域的 Skill，交付改动与验证结果。能力以 SKILL.md 形式保存在仓库内随版本管理，统筹层按用户意图组合子能力，并通过 CLI 提供确定性工具（测试报告、质量检查、Playwright/Maestro 工具准备、PRD 导出、知识库绑定）。需要 Node.js 20.19+ 与用户已有的编码 Agent，经 npm 全局安装后初始化项目。
+以 npm 全局命令分发的能力增强型 Harness：在现有项目中运行 init 后，向 Codex、Claude Code、Cursor、Gemini CLI 等编码 Agent 提供按任务组合的 Skill 体系，覆盖产品诊断、交互设计、研发拆解、测试验证（Playwright/Maestro 用例与 HTML 报告）等场景。技能与项目经验以 SKILL.md 形式随仓库管理，支持能力目录查询、知识库绑定（本地目录或飞书）、冲突保留与版本迁移。需 Node.js 20.19+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Open VibeCoding 是一个接入现有编码 Agent（Codex、Claude Code、Cursor
 
 ## 能力要点
 
-- 按用户意图组合产品/设计/研发/测试 Skill，不靠固定关键词匹配
-- 能力目录与路由入口提供机器可读接口（capabilities list|get|contract）
-- 确定性 CLI 工具：test-report、project-quality、tools ensure、knowledge bind
-- 业务 Skill 与项目经验统一存于 .agents/skills/ 随仓库管理，冲突时保留双版本供人工核对
+- 按用户意图路由组合产品、设计、研发、测试子能力，提供机器可读能力目录
+- 测试用例生成与 Playwright/Maestro 端到端执行，输出带证据的 HTML 报告
+- 技能与晋级经验保存为 .agents/skills/<name>/SKILL.md 随仓库管理
+- 支持绑定本地目录或飞书知识库，引用附原文出处
 
 ## 适用场景
 
-- 在现有项目中让 Agent 结合规范实现功能并交付验证结果
-- 为改动生成测试用例、跑测试并产出 HTML 报告
-- 绑定本地或飞书知识库供 Agent 引用业务规则
-- 让 Agent 参照已有视觉语言生成和精修界面
+- 让现有编码 Agent 按项目规范实现功能并交付验证结果
+- 按改动风险生成测试用例并留存验收证据
+- 给已有产品做界面精修并对照截图核对
+- 绑定团队工程知识库供 Agent 按需查询
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `7a893df743ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `294318254a0a` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **面向 Visual Studio 用户的 DeepSeek 编码助手扩展**
 
-一个 VSIX 形式的 Visual Studio 扩展，在 IDE 内提供流式聊天、行内代码补全与五个专职 Agent（Ask/Explore/Plan/Edit/Build），可读取搜索解决方案、修改文件、运行构建测试、操作 Git 与浏览器，所有写操作经审批模式控制；30 个内置工具加 MCP 工具。默认使用 DeepSeek 官方 API，也可配置任意 OpenAI 兼容端点。通过 Releases 下载 .vsix 安装，需 Visual Studio 2022 17.14+ 或 2026、Windows x64、.NET Framework 4.7.2。
+VSIX 扩展形式，将对话问答、内联代码补全、逐块可审阅 diff 编辑与多 Agent 自主编码整合进 Visual Studio 2022/2026 IDE。五个专职 Agent（Ask/Explore/Plan/Edit/Build）互相交接任务，内置 30 个工具并支持 MCP 工具，可在审批模型下读取解决方案、修改文件、运行构建测试与 Git 操作。默认使用 DeepSeek 官方 API，亦可配置任意 OpenAI 兼容端点（含 Anthropic Messages 等三种线协议）。仅支持 Windows x64 与 .NET 桌面工作负载。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 五个专职 Agent 通过 request_handoff 交接，3 个并行 Explore 子 Agent
+- 五个 Agent 分工协作：问答、代码库研究、计划、编辑、构建修复
 - 30 个内置工具加 MCP 工具，读写边界在运行时强制执行
-- AI 改动以逐 hunk 可审阅 diff 呈现，破坏性操作前自动备份
-- 双语 UI（2,100+ 本地化字符串），本地 OCR 支持 PaddleOCR 与 Windows 内置引擎
+- 内联补全（ghost text）与 Ctrl+I 自然语言内联编辑
+- 双语 UI 含 2100+ 本地化字符串，支持 PaddleOCR 或 Windows 内置 OCR
 
 ## 适用场景
 
-- 在 Visual Studio 内对话式解释代码、修 bug、写测试
-- 让 Agent 制定多文件改动计划并逐步执行、构建验证
-- 接入自定义 OpenAI 兼容端点进行行内补全与编辑
+- 在 Visual Studio 中对话式解释与修改代码
+- 让 Agent 自主完成多文件改动的规划与实施
+- 自定义 OpenAI 兼容端点接入自有模型服务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `代码生成` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: **DeepSeek Chat for Visual Studio** is a VSIX extension that brings a full agentic coding assistant into the
-> L93: **Agentic** — five specialised agents (Ask / Explore / Plan / Edit / Build) that hand work off to each other;
-> L105: **Platform** — a fully bilingual UI with 2,100+ localized strings (including system prompts); DeepSeek official
-> L124: The default provider requires a DeepSeek API key (platform.deepseek.com);
+> L103: **Agentic** — five specialised agents (Ask / Explore / Plan / Edit / Build) that hand work off to each other;
+> L134: The default provider requires a DeepSeek API key (platform.deepseek.com);
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `352a738cd8be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `376b9cfb0fce` · [字段定义](../../DATASET.md)*

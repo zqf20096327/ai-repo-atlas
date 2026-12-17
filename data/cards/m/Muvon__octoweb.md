@@ -2,15 +2,15 @@
 
 ⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Muvon/octoweb) · [官网](https://octoweb.xyz) · 个人维护
 
-**macOS 键盘优先 AI 浏览器：侧边栏助手与 MCP 驱动浏览**
+**键盘优先的 macOS AI 浏览器，内置 AI 侧边栏与 MCP 服务**
 
-基于 WebKit 与 Rust 的 macOS 浏览器，围绕键盘操作设计：命令面板模糊搜索、页面全文记忆、私有标签、多工作区隔离（独立 WebKit 数据存储）、邮件/日历/任务/终端面板、Chrome 扩展支持与广告拦截。AI 部分：侧边栏通过本地 octomind agent server 以 WebSocket 通信，支持选区提问、内联文本改写、后台浏览模式学习（默认关闭）；内置 MCP 服务器暴露 47 个工具供 Claude Desktop 等 MCP 客户端直接控制浏览器。AI 调用需自行配置 API key，数据不经浏览器出站。
+基于 WebKit 与 Rust 的 macOS 浏览器，以键盘操作为核心：所有动作提供快捷键、命令面板模糊搜索标签与历史。AI 部分通过本地 octomind agent 服务器驱动侧边栏对话、划词解释、内联改写与后台浏览模式学习；浏览器内运行 MCP 服务器（localhost:3434/mcp）暴露 40 余个工具供 Claude Desktop 等 MCP 客户端控制浏览、邮件、日历与任务。AI 需自备 API key（如 OpenRouter），默认不主动学习。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器（localhost:3434/mcp），暴露 47 个工具供 AI 客户端控制浏览器
-- 侧边栏 AI 助手经本地 octomind agent server 运行，支持流式输出与 A2UI v1.0 界面渲染
-- 多工作区隔离：独立标签、历史、AI 会话与 WebKit 数据存储
-- 支持 Chrome Web Store 扩展、页面全文记忆搜索与后台主动学习（默认关闭）
+- 内置 AI 侧边栏与划词/内联 AI 编辑，经本地 octomind 服务器流式输出
+- 浏览器内运行 MCP 服务器，暴露 40 余个工具供外部 AI 客户端控制
+- A2UI v1.0：agent 经 render_ui 工具在侧边栏内渲染交互界面
+- 隔离工作区、私有标签、命令面板与页面全文记忆
 
 ## 适用场景
 
-- 纯键盘操作浏览网页并快速检索访问过的页面内容
-- 让 Claude Desktop 等 MCP 客户端自动化操作浏览器
-- 在浏览器侧边栏就当前页面提问、总结或翻译选中文本
-- 按工作区隔离浏览器配置并同时管理邮件、日历与任务
+- 用键盘快捷键完成浏览器导航、标签与历史检索
+- 让 Claude Desktop 等 MCP 客户端代理操作网页浏览与内容提取
+- 在浏览器侧边栏就当前页面提问、总结、翻译或改写文本
+- 在同一浏览器中隔离管理邮件、日历与任务面板
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Octoweb — the keyboard-first AI browser for macOS
-> L9: Built on WebKit and Rust. No Electron. No Chrome. No mouse required.
+> L17: Most browsers are built around the mouse. Octoweb is built around the keyboard — and around the idea that your brow
 > L25: 3. **MCP server inside the browser** — Your AI tools can actually *drive* the browser. Octoweb runs an MCP server o
+> L79: octomind is a plug-and-play AI agent runtime. You install it once, point it at an API key, and get a fully configur
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `89738600b393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3bdc2136e6c1` · [字段定义](../../DATASET.md)*

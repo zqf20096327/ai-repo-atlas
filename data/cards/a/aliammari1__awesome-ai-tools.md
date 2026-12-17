@@ -2,9 +2,9 @@
 
 ⭐ 123 · Astro · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev/en/) · 个人维护
 
-**按19类整理的400+AI工具目录，供按任务查找选型**
+**按任务分类检索 500+ AI 工具的 CC0 目录，可导出 JSON/CSV**
 
-以 awesome 清单形式组织的 AI 工具目录，条目按 AI Agents、Productivity、Creativity & Design、Communication & Writing 等 19 个类别分组，每条附一句功能描述与外链。README 声明可检索版目录托管在 docs.aliammari.dev，可按任务查找并比较已记录的定价与开源信息，未采集到的元数据保持空白。README 附安全声明：条目仅为第三方服务或仓库链接，列出不代表背书，并给出恶意链接举报渠道。目录维护依赖社区建议工具与公开的收录方法说明。
+策展型 AI 工具目录：收录 500+ 条工具条目，按 19 个类别（Agent、生产力、创意设计、写作等）组织，每条记录定价与开源状态，支持在线可搜索目录浏览。提供两种访问方式：终端命令 npx aifind 检索，以及可挂给 AI agent 的 MCP server（aifind-mcp）。目录以 CC0 许可发布，可下载为 JSON 或 CSV，并接受条目纠错与收录建议。README 明确声明收录非背书，使用前需自行审查第三方工具的隐私与安全策略。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 400+ 条目按 19 个类别组织，覆盖 Agent 框架、生产力、设计、写作等领域
-- 提供可检索在线目录，记录定价与开源信息
-- 每条目附功能描述与第三方链接
-- 附安全声明与恶意链接举报机制
+- 500+ 条工具条目按 19 个类别组织
+- CC0 许可，目录可下载为 JSON 或 CSV
+- 提供 npx aifind 终端检索命令
+- 提供 aifind-mcp MCP server，可接入 AI agent
 
 ## 适用场景
 
-- 按任务类型查找可用的 AI 工具
-- 比较同类工具的定价与是否开源
-- 为工具目录提交或发现新条目
+- 按具体任务查找可用的 AI 工具并比较定价与开源状态
+- 把 MCP server 接入 agent 让其检索工具目录
+- 下载 CC0 数据集用于自己的分析或再分发
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > A curated catalog of **400+ AI tools** across **19 categories**.
-> L6: Find AI tools by task, then compare recorded pricing and open-source information in the searchable directory. Unknow
+> L3: > A curated catalog of **500+ AI tools** across **19 categories**.
+> L6: Find AI tools by task, then compare recorded pricing and open-source information in the searchable directory. Downlo
+> L8: Search it from a terminal with `npx aifind find "free tool to transcribe meetings"`, or give an AI agent the MCP ser
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7ffe6755fe2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1ce17cbf233a` · [字段定义](../../DATASET.md)*

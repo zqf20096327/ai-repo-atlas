@@ -2,9 +2,9 @@
 
 ⭐ 187 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nuxt-modules/mcp-toolkit) · [官网](https://mcp-toolkit.nuxt.dev) · 组织维护
 
-**Nuxt 模块：在 Nuxt 应用内直接创建 MCP 服务器**
+**在 Nuxt 应用内零配置构建 MCP 服务器的模块**
 
-面向 Nuxt 开发者的模型上下文协议（MCP）服务器构建模块：以文件约定方式自动发现并注册 tools、resources、prompts 与 apps，无需配置。支持在单应用中创建多个 MCP 端点、向 MCP Apps 兼容宿主提供 Vue UI 组件、在 Nuxt DevTools 中内置可视化调试器，并使用 Zod 做输入输出校验。另提供 Agent Skills，可让 AI 编码助手代为搭建、审查 MCP 实现。通过 npx nuxt add 或 npm 手动安装。
+一个 Nuxt 模块，用于在 Nuxt 应用内直接创建 Model Context Protocol (MCP) 服务器：以文件方式定义 tools、resources 与 prompts，自动发现并注册，无需配置。支持为每个 MCP 端点配置独立的定义与认证，内置 Nuxt DevTools 中的可视化 Inspector 调试工具，基于 Standard Schema 提供输入输出的类型校验。1.0 beta 依赖共享的 Nitro MCP 运行时，要求 Nuxt 4.6 及以上。另提供 Agent Skills 供 AI 编码助手安装使用。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 文件约定自动发现并注册 tools/resources/prompts
-- 单应用支持多个 MCP 端点
-- 内置 Nuxt DevTools 可视化调试器与 Zod 校验
-- 提供 Agent Skills 供 AI 编码助手搭建与审查 MCP 实现
+- 文件式定义 tools/resources/prompts，自动发现注册，零配置
+- 独立端点：每个 MCP 服务器拥有自己的定义与认证
+- Nuxt DevTools 内置 Inspector 可视化调试
+- 提供 Agent Skills 辅助 AI 编码助手搭建与管理 MCP 服务器
 
 ## 适用场景
 
-- 在现有 Nuxt 应用中为自己的产品暴露 MCP 工具
-- 向 MCP Apps 兼容宿主提供交互式 Vue UI 组件
-- 让 AI 编码助手按最佳实践创建与排查 MCP 实现
+- 在 Nuxt 应用中为 AI 客户端暴露 tools 与 resources
+- 为多个 MCP 服务器配置独立的定义和认证
+- 借助 DevTools Inspector 调试 MCP 实现
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L12: A Nuxt module to easily create a Model Context Protocol (MCP) server directly in your Nuxt application. Define MCP 
-> L16: - 🎯 **Zero Configuration** - Automatic discovery of tools, resources, prompts, and apps
+> L20: - 🚀 **Independent Endpoints** - Give each MCP server its own definitions and authentication
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `f07e4b667011` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5f9becc7193d` · [字段定义](../../DATASET.md)*

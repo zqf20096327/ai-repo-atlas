@@ -2,9 +2,9 @@
 
 ⭐ 123 · Zig · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
-**本地执行工具、云端托管的 Agent 桌面客户端**
+**在本地执行工具的桌面 AI agent 应用，配合托管账户使用**
 
-Agent Garrett 的桌面端程序，用户登录账号后可在本机使用聊天、定时任务与多 Agent 协作（swarm）。模型请求全部发往官方托管服务并计入套餐额度，不提供本地或自定义模型；工具执行在本地，聊天可运行 shell 命令与 Python、读写工作目录文件、抓取网页。程序本身是一个可执行文件，启动本地服务器并叠加桌面窗口，用 Zig 编写。需要有效套餐才能使用，可选浏览器扩展让应用驱动用户浏览器的一个后台标签页。
+单一程序 `garrett` 启动本地服务器并打开桌面窗口，提供可执行 shell 命令、Python、读写文件与抓取网页的聊天，以及定时任务与多 agent 协作的 swarms（需 Max plan）。桌面聊天默认走托管推理并计入账户额度；也可通过 `garrett private` 连接自建的本地推理服务器，跳过登录、工具与历史记录。分发覆盖 Windows/macOS/Linux 及移动端 web app，支持 Microsoft Store、Homebrew、多发行版仓库与安装脚本。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Agent Garrett 的桌面端程序，用户登录账号后可在本机使用聊天
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@ Agent Garrett 的桌面端程序，用户登录账号后可在本机使用聊天
 
 ## 能力要点
 
-- 可执行操作的聊天：本地运行 shell 命令、Python、读写文件、抓取网页
-- 定时任务与多 Agent 协作（swarm 需 Max 套餐）
-- 模型托管在官方服务，工具在用户本机执行
-- 可选浏览器扩展，用用户自身登录态驱动后台标签页
+- 聊天可本地运行 shell/Python、读写文件并抓取网页
+- 定时任务与多 agent 协作 swarms（swarms 需 Max plan）
+- 提供 `garrett private` 模式接入用户自建的本地推理服务器
+- 可选浏览器扩展驱动用户自己浏览器中的一个后台标签页
 
 ## 适用场景
 
-- 在本机让 Agent 代为执行命令、写文件、查网页
-- 按计划自动运行某个提示词任务
-- 多个 Agent 协同完成一个目标
-- 在桌面端继续网页端的聊天记录
+- 让 agent 在自己电脑上代为执行命令与文件操作
+- 给 prompt 设定计划并定时自动运行
+- 通过本地推理服务器做不经过托管账户的私密对话
+- 多个 agent 协作推进同一目标
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: The Agent Garrett desktop app. Sign in with your Agent Garrett account and work from your own computer:
-> L30: - **The model is hosted.** Every model request goes to Agent Garrett under your sign-in and counts
+> L3: The Agent Garrett desktop app runs tools on your computer. Regular chats, scheduled tasks and
+> L21: - **Chat.** A chat that can act: it runs shell commands and Python, reads and writes files in its
+> L40: - **Desktop chat uses hosted inference.** Requests count against your allowance and credits.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `07263af4e397` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e459e2e4d643` · [字段定义](../../DATASET.md)*

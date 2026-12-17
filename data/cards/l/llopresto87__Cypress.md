@@ -2,9 +2,9 @@
 
 ⭐ 140 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/llopresto87/Cypress) · 个人维护
 
-**给 AI 编码工具安装一套多角色 Agent 工作流规范的种子文件**
+**为现有 AI 编码工具安装多角色专家团队与项目知识图谱的种子文件包**
 
-一个面向既有 AI 编码工具（Claude Code、opencode、Prime Agent 等）的安装器：向仓库写入指令文件、Markdown 方法文本与少量仅依赖 Python 标准库的脚本，为会话提供按角色划分的专家团队、命名协议和渐进式发现的知识图谱。会话按任务风险分级（T0–T3）决定流程强度，要求先写规格、变更附证据、干净上下文的步骤交给子 Agent。多数机制是对模型的请求而非工具强制；每次会话约有 66 949 字节的常载内容开销，实测单任务多耗约 11% token。
+CYPRESS 是一个面向 AI 编码工具的安装器：向仓库复制指令文件、Markdown 方法文档与约二十个仅依赖标准库的 Python 脚本，本身不是库、服务或模型。安装后通过粘贴一段提示词启动会话，读取仓库构建知识图谱（docs/graph/ 下的短链接笔记），后续会话由路由脚本按任务只加载所需笔记以节省上下文；方法要求先写规格再写代码、按任务风险分级（T0-T3）、把需要干净上下文的步骤交给独立 agent。支持 Claude Code、opencode、Prime Agent、Codex CLI 一等接入，GitHub Copilot 为冻结安装。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 写入 CLAUDE.md/AGENTS.md 内核文件、.claude/ 目录与 docs/graph/ 知识图谱骨架
-- 按风险分级（T0–T3）的协议化工作流，含 architect/tester/reviewer 等子 Agent 角色
-- 渐进式披露：会话先读路由索引，仅加载任务所需的图谱节点
-- install.sh 仅放置文件，不修改应用源码、.gitignore、git 历史或 CI
+- 路由脚本 graph-lint.py 按任务只加载所需笔记并给出 token 估算
+- T0-T3 任务分级，高风险任务全部交给 clean-context specialist agent
+- 首次会话构建知识图谱，.cypress/coverage.json 记录覆盖情况，growth-audit.py 审计缺口
+- 约二十个脚本仅依赖 Python 标准库
 
 ## 适用场景
 
-- 在现有仓库中为 AI 编码会话建立规格先行、测试先做的工作流程
-- 让多会话共享知识图谱，避免每次重读代码
-- 按任务风险控制 AI 编码的流程开销
+- 让多个编码会话共享项目记忆而不必每次重读代码
+- 给 AI 编码工具建立先规格后代码的工作流程
+- 按任务风险决定 AI 流程的繁简程度
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: CYPRESS is an installer that gives the AI coding tool you already use a written way of working on your repository. I
-> L11: It is for developers who work in a code repository through a coding harness the installer supports: Claude Code, Pr
+> L16: CYPRESS is an installer for the AI coding tool you already use. It copies three kinds of file into the repository: 
+> L63: It is for developers who work in a code repository through a coding harness. Claude Code, opencode (OpenCode 2), Pr
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aeff868c6fc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `94020aa1a835` · [字段定义](../../DATASET.md)*

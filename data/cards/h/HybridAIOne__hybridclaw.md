@@ -2,15 +2,15 @@
 
 ⭐ 165 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
-**自托管企业 AI 助手运行时，提供沙箱执行与审批治理**
+**自托管企业 AI 助手运行时：沙箱执行、凭据隔离与审批治理**
 
-HybridClaw 是一个可自托管运行的 AI 助手运行时，围绕一个本地网关提供 web 聊天、TUI、管理控制台、Apps 画廊和 OpenAI 兼容 API 等多种交互面。内置 79 个面向 CRM、营销、财务、办公等业务的技能包，带评测场景与审批分级。安全机制包括加密凭据存储（SecretRef 使密钥不进入模型上下文）、沙箱边界、审批策略与哈希链审计。支持本地代理与对等实例间的加密 A2A 通信，可从 OpenClaw/Hermes 迁移导入。要求 Node.js >=22，Docker 用于默认沙箱。
+以 Node.js 网关服务为核心的自托管 AI 助手运行时，捆绑 CRM、营销、财务、办公等业务技能包，内置 eval 场景、审批分级与 SecretRef 凭据隔离（密钥不进入模型上下文）。多通道接入 Discord/Slack/Teams/Telegram/邮件/语音等，本地代理与可信对等实例间支持端到端加密 A2A 通信。提供 Web 聊天、TUI、管理控制台与 OpenAI 兼容 API，支持 Apple silicon 上 MLX 本地模型，可选用 HybridAI 云平台托管。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@ HybridClaw 是一个可自托管运行的 AI 助手运行时，围绕一个本�
 
 ## 能力要点
 
-- 79 个内置业务技能，经 Qwen/Qwen3.6-27B-FP8 基线验证
-- SecretRef 凭据隔离：密钥不进入模型上下文
-- 网关统一支持 Discord、Slack、Teams、Telegram、邮件、语音等多渠道
-- 本地代理与可信对等实例间的端到端加密 A2A 通信
+- SecretRef 凭据隔离：密钥存于加密存储，模型上下文不含原始 API key
+- 多代理 A2A 加密通信与审批感知的通道路由
+- 捆绑带 eval 场景的业务技能，以 Qwen3.6-27B-FP8 作为小模型验证基线
+- 一个运行时覆盖 web/TUI/Discord/Slack/Teams/邮件/语音/API 多种接入面
 
 ## 适用场景
 
-- 在企业内网自托管多渠道 AI 助手并控制敏感操作审批
-- 让小参数模型通过结构化技能完成 CRM、财务等业务流程
-- 在 Mac 上通过 MLX 运行本地模型驱动的助手
-- 将多个代理组成可互相通信的协作网络
+- 企业自托管部署可审批、可审计的 AI 助手团队
+- 让小模型在结构化护栏下操作 Salesforce/HubSpot/Microsoft 365 等业务工具
+- 在 Mac 上本地运行模型驱动助手，凭据不出本机
+- 跨实例组织多个角色化代理协作并交换加密消息
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: HybridClaw - Enterprise-ready self-hosted AI assistant runtime
 > L68: |Assistants that can act, not just chat|A gateway, web chat, Apps gallery, TUI, admin console, scheduler, tools, an
+> L133: |Runtime|Gateway service, TUI client, web chat with Ideas, Outputs and notifications, Apps gallery, searchable adm
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dcbae4373f28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae3d871f6b67` · [字段定义](../../DATASET.md)*

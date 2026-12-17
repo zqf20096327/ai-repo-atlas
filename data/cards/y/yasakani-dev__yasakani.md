@@ -1,10 +1,10 @@
 # yasakani-dev/yasakani
 
-⭐ 209 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护 · 中文 README
+⭐ 209 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
-**在单张 RTX GPU 上本地运行 Qwen/Gemma 等模型的推理引擎**
+**面向个人开发者的本地 LLM 推理引擎，浏览器离线对话并提供 OpenAI 兼容 API**
 
-面向 Windows/Linux PC 的本地 LLM 推理引擎，支持 Qwen3.8-27B、Qwen4-35B-A3B 及实验性 Inkling-2 Mini、Gemma 4 31B。提供浏览器 GUI（离线聊天、分支对话、诊断、文件附件、代码编辑）与 OpenAI 兼容 API（127.0.0.1:8765/v1），可接入编码工具。技术包括 4-bit RotG4 KV、Tensor 并行（TP=2）、host-RAM 专家卸载与多轮前缀缓存。Windows 提供 CUDA 构建，Linux 提供 ROCm HIP 源码构建；开发者声明仅在 RTX 5090 上实测。
+YASAKANI 是一个本地推理引擎，在 Windows/Linux 单卡 NVIDIA RTX GPU 上运行 Qwen3.8-27B、Qwen4-35B-A3B 等模型（并实验性支持 Inkling-2 Mini、Gemma 4 31B），采用 4-bit RotG4 KV、DFlash2 解码与张量并行（TP=2）等机制。安装后经浏览器完成零终端配置，可离线对话、分支会话、运行诊断、附加文件与编辑代码；同时暴露 OpenAI 兼容 API（127.0.0.1:8765/v1）供编码工具接入。Windows 提供预编译 DLL，Linux/V100/AMD ROCm HIP 路径为源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 与浏览器 GUI，支持完全离线运行
-- 4-bit RotG4 KV 量化与 TP=2 双 GPU 张量并行
-- host-RAM 专家层卸载、VRAM 缓存与 131K+ 上下文 prefill
-- 多轮编码 agent 前缀缓存复用与条件激活引导（CAST）
+- OpenAI 兼容 API（/v1），供 Cursor、Claude Code、Cline 等工具接入
+- 支持 NVIDIA CUDA 与 AMD ROCm HIP（含 RDNA 4 gfx12 FP8 路径）及可选 Vulkan 1.3 后端
+- 2-GPU 张量并行（TP=2）与 4-bit RotG4 KV、DFlash2 投机解码
+- 浏览器离线 GUI：对话、分支、诊断、附加文件、代码编辑
 
 ## 适用场景
 
-- 在本地 GPU 上离线运行 Qwen/Gemma 模型对话
-- 为 Cursor/Cline/Claude Code 等编码工具提供本地模型后端
-- 在 16 GB VRAM 消费级 GPU 上运行 27B-35B 级模型
+- 在没有网络的本地 PC 上离线运行 30B 级模型并对话
+- 为本地编码代理（Cursor/Cline/Roo Code 等）提供 OpenAI 兼容推理后端
+- 在 AMD RDNA 4/ROCm 环境下运行 Qwen4 模型
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L8:  * **Qwen4-35B-A3B 12 GB Opt-In Host-RAM Expert Offload, VRAM Cache & >131K Prefill Restoration (#75, #77, #78, #79,
+> L21:  * **Streaming OpenCC Output Filter (#70) & Opt-In Vulkan 1.3 Qwen4 Source Backend (#71)**: Adds `--opencc` / `YASA
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e6bcb7fc6783` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2e3f3b632af3` · [字段定义](../../DATASET.md)*

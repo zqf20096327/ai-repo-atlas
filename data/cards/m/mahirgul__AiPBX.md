@@ -2,9 +2,9 @@
 
 ⭐ 178 · PHP · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
-**自托管企业 IP PBX：内置 AI 语音客服的 unified 通信系统**
+**自托管企业 IP PBX 电话系统，内置 AI 语音坐席**
 
-基于原生 Asterisk 22 的自托管企业电话系统，MIT 许可、无按席位收费。功能覆盖 PJSIP 分机/中继/IVR/会议/T.38 传真、呼叫中心（队列、监听/耳语/强插、报表导出）、WebRTC 网页软电话与 SFU 视频会议、Go WebSocket 聊天及 Android/iOS 原生应用。AI 部分：Cascade（STT→LLM→TTS）与 Realtime 语音 agent、知识库 RAG、本地 CPU TTS（Piper/Kokoro）、语音信箱摘要与话务评分。安装脚本面向 Ubuntu Server 26.04 LTS+，门户支持 23 种语言。
+基于 Asterisk 22 + PHP 8 + MariaDB 的自托管企业电话与统一通信系统，MIT 许可、零坐席费。提供分机/中继/IVR、WebRTC 软电话、团队聊天、传真、呼叫中心队列与报表，配 Android/iOS 应用。AI 部分：STT→LLM→TTS 级联与 Realtime 语音坐席、知识库 RAG、本地 CPU TTS、语音信箱摘要与呼叫评分；另有自然语言拨号计划助手。经安装脚本部署于 Ubuntu，需 2 GB 内存与 10 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 内置 Cascade（STT→LLM→TTS）与 Realtime AI 语音 agent（ARI/AudioSocket）
-- 知识库 RAG、本地 CPU TTS（EMA/Piper/Kokoro）、语音信箱摘要与话务评分
+- 级联（STT→LLM→TTS）与 Realtime 语音坐席（ARI/AudioSocket）
+- 知识库 RAG 与本地 CPU TTS（EMA、Piper、Kokoro）
 - 呼叫中心：实时队列、监听/耳语/强插、PDF/XLSX 报表
-- 443 端口多路复用：HTTPS/WebRTC/TURNS/SIP-TLS 单端口穿透防火墙
+- Nginx 443 单端口复用 HTTPS/WebRTC/TURNS/SIP-TLS
 
 ## 适用场景
 
-- 企业自托管替换商业 PBX，零按席位费用
-- 搭建带 AI 语音客服与呼叫中心的客服系统
-- 浏览器与移动端统一的通话、聊天、视频会议
-- 需 GDPR/HIPAA 等合规预设的通话录音与隐私管理
+- 搭建自托管的企业电话系统与呼叫中心
+- 为客服热线配置 AI 语音坐席与知识库问答
+- 统一管理桌面话机、浏览器软电话与手机分机
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L31: **AiPBX** is a self-hosted enterprise phone system built on **native Asterisk 22** with built-in AI voice agents, c
 > L34: - **Built-in AI** — Cascade (STT → LLM → TTS) and Realtime voice agents (ARI/AudioSocket), Knowledge Base RAG, loca
-> L36: - **Unified Communications** — in-browser WebRTC softphone, SFU video meetings with guest links, Go WebSocket chat,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `369dea3b5d6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `454b41551c99` · [字段定义](../../DATASET.md)*

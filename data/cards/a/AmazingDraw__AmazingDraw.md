@@ -2,9 +2,9 @@
 
 ⭐ 135 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AmazingDraw/AmazingDraw) · [官网](https://t.me/AmazingDraw) · 个人维护 · 中文 README
 
-**给 AI Agent 用的 ComfyUI 抽卡技能包：一句话生成提示词出图**
+**给 AI Agent 安装的 ComfyUI 抽卡技能包，一句话生成提示词出图**
 
-以 SKILL.md 形式分发的抽卡引擎，交给 Cursor、Cherry Studio 等 AI Agent 后，用户用中文口语下指令，引擎自动抽场景、选角色、定构图、组装提示词并投递到本机 ComfyUI 出图。内置 16 套词库与场景自动路由，附可选 WebUI 卡片工作台与 CLI 连抽命令。要求 Python 3.12，出图须自备 ComfyUI 与模型，非独立画图软件。
+以 SKILL.md 形式分发的技能包：用户对 AI Agent 说一句中文口语指令，引擎随机抽场景、选角色、定构图、组装提示词并投递到本机 ComfyUI 渲染出图。内含 16 套词库上百章节、场景自动路由、L1–L6 裸露分级锁定，附带可选 WebUI 卡片工作台与 CLI 连抽命令。限制：非独立软件，需已装 ComfyUI 与模型、Python 3.12，并要求用户有 Agent 使用经验。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
+- SKILL.md 技能包形式，交给 Cursor / dsh / Cherry Studio 等 Agent 即用
 - 16 套词库、上百章节，命中场景自动路由选词
-- 一句话抽卡/连抽，中文口语直接下指令
+- 出图走本机 ComfyUI，附 moss/krea/zi 三套官方工作流
 - 可选 WebUI 卡片工作台与 CLI 连抽命令
-- 三套官方 ComfyUI 工作流（moss/krea/zi）自动拷入
 
 ## 适用场景
 
-- 不会写复杂提示词时，用一句话让 Agent 随机抽卡出图
-- 批量连抽指定场景的角色立绘卡片
-- 在本地 ComfyUI 上管理抽卡队列与成品相册
+- 不会写提示词时用中文口语一句话抽卡出图
+- 批量连抽指定场景的插画卡片
+- 在已有 ComfyUI 环境上扩展自定义场景与角色词库
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `ad44ce67997f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f90e646457da` · [字段定义](../../DATASET.md)*

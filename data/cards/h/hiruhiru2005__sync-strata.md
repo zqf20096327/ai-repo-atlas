@@ -2,9 +2,9 @@
 
 ⭐ 161 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hiruhiru2005/sync-strata) · 个人维护
 
-**在家庭单机上一键运行 Qwen3.8-Flash-Next 量化模型的应用**
+**一键在家用 PC 上本地运行 Qwen 系大模型的聊天应用**
 
-面向 Windows/Linux 家庭 PC 用户：运行 125B MoE 模型 Qwen3.8-Flash-Next 的再量化版本（Sync-XS/S/M），引擎为 Strata 的 fork。安装器检测 GPU 并下载匹配引擎，应用按内存自动选择模型档位；附带聊天应用 dsh，可通过桌面应用、手机（同 Wi-Fi 扫码或 Tailscale）、命令行及 OpenAI/Anthropic 兼容 API 使用。README 标注为实验性，模型与引擎格式不兼容上游 Strata 或 llama.cpp。
+将 Qwen3.8-Flash-Next 的 Sync-XS/S/M/L 量化版与 Qwen4-35B-A3B 重新量化版（Melc-L）打包为 Windows/Linux 桌面应用，引擎为 Strata 的 fork。安装程序检测 GPU 并下载匹配引擎，按内存自动选模型，提供桌面端、手机扫码、命令行 dsh 及 OpenAI/Anthropic 兼容 API 四种使用方式。支持尾部专家跳过、上下文长度与 KV 量化等 auto 设置；与上游 Strata 及 llama.cpp 的格式不兼容。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 提供 Sync-XS/S/M 三档量化模型，按内存档位自动推荐
-- 附 dsh 聊天应用，支持桌面、手机扫码、CLI 与 API 四种入口
-- 提供 OpenAI 兼容 /v1 与 Anthropic 兼容 /v1/messages 端点
-- 内存挤压、会话状态保存、上下文与 KV 量化自动配置
+- Windows/Linux 一键安装，按 GPU 自动下载匹配引擎
+- OpenAI 兼容 /v1/chat/completions、/v1/responses 与 Anthropic 兼容 /v1/messages API
+- 按已装 RAM 自动选择 Sync-XS/S/M/L 或 Melc-L 模型
+- 同 Wi-Fi 手机扫码连接（3 分钟一次性通行码），外部访问走 Tailscale
 
 ## 适用场景
 
-- 在单张消费级 GPU 的家用 PC 上运行大参数本地模型
-- 通过手机在局域网或 Tailscale 下与本地模型聊天
-- 以 OpenAI 兼容 API 接入其他程序调用本地模型
+- 在单张消费级显卡的家用电脑上本地跑大模型聊天
+- 在手机上通过局域网访问家里 PC 的本地模型
+- 用 OpenAI 兼容 API 接入自己的本地推理端点
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Sync-Strata runs Qwen3.8-Flash-Next (a 125B MoE model) on a single home PC.
-> L6: The engine is a fork of Strata, and the models, **Sync-XS, Sync-S and Sync-M**, are re-quantized to run faster than 
+> L5: Sync-Strata runs Qwen3.8-Flash-Next (a 125B MoE model) and Qwen4-35B-A3B on a single home PC.
 > L7: A chat app (dsh) comes with the engine, and you can use it from the desktop app, your phone, the command line or an 
+> L64: - **Desktop app**: from the desktop icon. When you close the window you can choose "close the app only", "close the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e4f39f459da3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `445987886f0a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 185 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护
 
-**Docker Compose 一键部署本地 AI 服务栈：聊天/语音/文档/RAG/MCP**
+**Docker Compose 一键部署本地 AI 服务栈（LLM/语音/文档/MCP）**
 
-用 Docker Compose 编排的一套自托管 AI 服务栈：Ollama 运行本地 LLM，AnythingLLM 提供带密码保护的网页聊天，LiteLLM 网关路由请求并管理密钥与用量，另含向量嵌入、Whisper 语音转写（含实时）、Kokoro 语音合成、Docling 文档解析与 MCP 工具服务。首次启动自动配置、自动生成密钥；提供 8 个预配置轻量栈（内存 4.5-6.5 GB）、可选 Caddy HTTPS、NVIDIA CUDA 加速与 Podman 运行方式，面向在 Linux 服务器上自行部署的用户。
+以 Docker Compose 编排的自托管 AI 服务栈，包含本地 LLM 运行（Ollama）、聊天界面（AnythingLLM）、AI 网关（LiteLLM）、向量嵌入、Whisper 语音转录、Kokoro TTS、MCP 工具与 Docling 文档解析共九个服务。首次启动自动配置，AnythingLLM 默认密码保护，API 服务自动生成密钥；提供八种轻量子栈（最低约 4.5 GB 内存）、可选 Caddy HTTPS 覆盖层、NVIDIA CUDA GPU 加速与 Podman 运行说明。需 Linux 服务器与 Docker。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一键 docker compose 部署含 LLM、聊天 UI、网关、嵌入、转写、TTS、文档解析、MCP 工具的完整栈
-- 零配置自动初始化：AnythingLLM 密码保护、API 服务自动生成密钥
-- 8 个预配置轻量子栈（内存低至约 4.5 GB）按场景组合服务
-- 可选 NVIDIA CUDA 加速、Caddy HTTPS、Podman 支持
+- 九个服务一键编排：本地 LLM、聊天 UI、AI 网关、嵌入、STT/TTS、MCP 工具、文档解析
+- 八种预配置轻量子栈（chat-ui、rag-pipeline、voice-pipeline 等）按需组合
+- 默认安全：自动密码保护与 API 密钥自动生成，可选 Caddy HTTPS 覆盖层
+- 支持 NVIDIA CUDA GPU 加速、linux/amd64 与 arm64 双架构及 Podman 运行
 
 ## 适用场景
 
-- 在本地或云 Linux 服务器搭建私有 LLM 聊天界面
-- 搭语音输入/输出对话流水线
-- 搭文档解析加语义搜索的 RAG 问答环境
-- 为 goose 等编码 agent 提供本地模型与 MCP 工具接入点
+- 在内网服务器上自托管一套本地大模型问答系统
+- 搭建语音输入输出或文档问答（RAG）流水线
+- 给 AI 编码代理提供本地模型端点与 MCP 工具接入
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `RAG` `文档解析` · 领域:对话与助手
+`模型网关` `聊天机器人` `语音合成` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Run local AI models, chat with your documents, transcribe audio, and connect MCP tools with Docker Compose. Optiona
 > L33: |**GatewayCrate (LiteLLM)**|AI gateway with Admin UI — routes requests to InferCrate and 100+ providers|`4000`|
-> L45: - A Linux server (local or cloud) with Docker installed
+> L55: docker compose up -d
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c01b436bff05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `265f270453e1` · [字段定义](../../DATASET.md)*

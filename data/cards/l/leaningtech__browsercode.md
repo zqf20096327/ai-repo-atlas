@@ -2,9 +2,9 @@
 
 ⭐ 185 · Svelte · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/leaningtech/browsercode) · [官网](https://browsercode.io) · 组织维护
 
-**在浏览器中运行 AI 编码 CLI 的沙箱 IDE**
+**在浏览器里通过 WASM 运行 AI 编码 CLI 的沙箱 IDE**
 
-基于 BrowserPod（WebAssembly 多语言沙箱，支持 Node.js、Rust 与预览版 Python）的浏览器端编码环境，客户端运行未修改的 Claude Code、Codex CLI 与 Pi，并可在浏览器内启动和预览 Vite、Next、Nuxt 等框架项目。提供类 POSIX 文件系统、bash/git/npm 等命令行工具、受限出站网络白名单与 URL 即时预览；支持通过 iframe 嵌入其他站点。当前为 beta，不支持原生二进制与 iOS/iPadOS，agent 运行需支持 JSPI 的浏览器。
+BrowserCode 是基于 BrowserPod（多语言 WebAssembly 沙箱）构建的浏览器端编码沙箱与 IDE：客户端运行未修改的 Claude Code、Codex CLI 与 Pi 等 AI 编码 CLI，并可在浏览器内克隆 GitHub 仓库、运行与预览 Vite/Next/Express 等框架，Java 项目经 CheerpJ 编译运行。无本地安装、无服务器、无云端算力；出站网络仅限白名单主机（npm registry、GitHub、主要 AI 提供商 API）。需支持 JSPI 的浏览器；Node/Rust/Python 项目要求 Chrome/Edge 137+ 等，暂不支持 iOS/iPadOS。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 客户端运行 Claude Code、Codex CLI 与 Pi，无需本地安装
-- BrowserPod WebAssembly 沙箱内含 Node.js/Rust/Python 与 POSIX 式文件系统
-- 出站网络限白名单（npm registry、GitHub、主流 AI provider API）
-- 支持 iframe 嵌入（Java 用 CheerpJ 免隔离头）
+- 在浏览器客户端运行未修改的 Claude Code、Codex CLI 和 Pi
+- BrowserPod WASM 沙箱运行 Node.js v22、Rust 与 Python (preview)，bash/git/npm 等命令行工具
+- 浏览器内克隆 GitHub 仓库并即时预览，支持 Vite/Next/React/Vue 等框架与 CheerpJ Java 运行时
+- 通过 iframe 嵌入外部页面，提供 llms.txt 供 AI 助手查阅用法
 
 ## 适用场景
 
-- 在浏览器里试用 AI 编码 CLI 而不安装任何东西
-- 即时预览 agent 生成的全栈应用原型
-- 将可运行的开发/agent 环境嵌入自己的网页
-- 克隆 GitHub 仓库并在浏览器沙箱内运行
+- 在浏览器里快速试用 AI 编码 agent，无需本地安装
+- 克隆任意 GitHub 仓库在沙箱中运行和编辑
+- 即时原型化 agent 产出的全栈应用并分享预览
+- 将 Java 或 Node 运行环境嵌入自己的网站页面
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13:  BrowserCode is a browser-based playground for fast-prototyping full-stack apps and sharing them instantly. It runs
-> L34: BrowserCode 2.2.0 is our latest beta release. It runs a full code editor, development environment, and unmodified v
+> L11:  Run AI coding CLIs and frameworks in the browser
+> L32: BrowserCode started out as a way to run AI coding CLIs entirely client-side. It's since grown into a full IDE: alon
+> L34: BrowserCode 2.2.0 is our latest beta release. It runs a full code editor, development environment and unmodified ve
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `30a19f3c128a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `860530c003bc` · [字段定义](../../DATASET.md)*

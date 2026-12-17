@@ -2,9 +2,9 @@
 
 ⭐ 183 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
 
-**人与 AI agent 共用的本体治理知识图谱操作系统**
+**面向人与 AI Agent 的本体治理知识图谱平台**
 
-Invana 在单一受治理的知识图谱上提供决策智能：接入数据源、建模本体，并让人员和 agent 在同一套规则下工作。核心机制包括：按 Worlds 限定模型与类型可见范围、Guardrails 字段脱敏、助手只提案权写操作由人批准、本体编辑器支持 LinkML/OWL/SHACL/RDF 导入导出与一致性修复、每次 LLM/工具调用全链路追踪并输出 OpenTelemetry。支持 Neo4j、Memgraph、ArcadeDB、JanusGraph、TinkerGraph 五种图数据库连接器。目前处于 beta，无正式发布版，需从源码以 Docker Compose 运行。
+在单一受治理的知识图谱上做决策智能：连接多种数据源建模，并让人与 Agent 在统一策略下工作。核心机制包括按字段 Hidden/Masked/Readable 的 Agent 访问策略、对每个 LLM/MCP 目的地的用量上限、每次调用记录与拒绝说明、签名证据包与审批流程；支持 Neo4j 等 5 种图数据库及 Cypher/Gremlin 双查询语言编译，提供本体编辑器（LinkML/OWL/SHACL/RDF 导入导出）、自然语言生成实时看板与 LLM 可观测性追踪。尚无正式发布版本，需 Docker 从源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Invana 在单一受治理的知识图谱上提供决策智能：接入数据源�
 
 ## 能力要点
 
-- 助手只提案不直写，每个步骤需人工接受
-- 五种图数据库连接器，查询计划可编译为 Cypher 或 Gremlin
-- LLM 调用、工具调用与查询全量追踪，支持 OpenTelemetry
-- 自然语言提问生成最多 12 个实时查询面板的看板
+- 按字段与目的地粒度的 Agent 访问策略、用量上限与审批机制
+- 支持 Neo4j/Memgraph/ArcadeDB/JanusGraph/TinkerGraph 五种图数据库
+- 本体编辑器支持 LinkML、OWL、SHACL、RDF 导入导出与一致性修复
+- 每次 LLM 调用与查询可追踪，OpenTelemetry 日志/追踪/指标
 
 ## 适用场景
 
-- 为团队和 AI agent 建立统一治理的知识图谱访问层
-- 对企业数据做本体建模并检测数据漂移
-- 追踪审计 agent 会话中每次 LLM 与工具调用的用量
+- 为多个 AI Agent 建立统一的数据访问与安全治理策略
+- 在受治理的知识图谱上做业务智能分析与可视化看板
+- 追踪审计 LLM 调用的用量、拒绝与失败记录
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Invana 在单一受治理的知识图谱上提供决策智能：接入数据源�
 ## 证据(README 行号)
 
 > L3: **The ontology-governed operating system for humans and AI agents.**
-> L44: - **Every LLM call, tool call and query is traced**
-> L54: |REST API|Every Studio action, with OpenAPI at <http://localhost:8200/api/docs>|✅|
+> L5: Decision intelligence on one governed knowledge graph: connect your sources, model them, and let people and agents
+> L16: - **A cap on every destination** ✅: each LLM provider and MCP server gets at most what its cap allows, and the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `27a4ef927460` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `30ec95034140` · [字段定义](../../DATASET.md)*

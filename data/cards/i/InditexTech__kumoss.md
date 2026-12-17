@@ -2,9 +2,9 @@
 
 ⭐ 163 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/InditexTech/kumoss) · [官网](https://inditextech.github.io/kumoss) · 组织维护
 
-**给平台/开发团队用自然语言生成合规 Terraform PR 的助手**
+**帮开发者用自然语言生成合规 Terraform/OpenTofu PR 的平台工程助手**
 
-面向 day-2 云基础设施运维的助手与 harness：将自然语言请求转化为经过 plan 验证的 Terraform/OpenTofu 拉取请求，包含漂移检测与回写、OPA 合规检查与管理员审批。通过 LiteLLM 接入任意自配模型，多云支持 AWS/Azure/GCP/OCI/Kubernetes/vSphere，组件（授权、IaC 执行器、通知、仓库映射）以 OpenAPI sidecar 契约形式可替换，带 FastAPI、管理面板与 OpenTelemetry/Langfuse 追踪。全栈可由 Docker Compose 本地运行。
+面向平台工程、DevOps/SRE 与开发团队的 day-2 基础设施助手：把自然语言请求转为通过 Terraform/OpenTofu plan 验证的 HCL 代码与拉取请求，过程中读取实际部署状态修正漂移、支持导入控制台创建的资源，并用 Rego/OPA 策略在应用前做合规审计。高风险或违规变更锁定会话等待管理员批准。通过 Docker Compose 快速启动本地全栈，模型与身份提供方外部配置，支持任何 LiteLLM 兼容模型与 OIDC 提供方。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 自然语言到已验证 plan 的 Terraform/OpenTofu PR，含漂移修复与资源导入
-- 模型经 LiteLLM 自选（含自托管），身份走任意 OIDC 提供商
-- 授权、IaC、通知、仓库映射为 OpenAPI sidecar 契约，可整体替换
-- 高风险/不合规变更锁会话等待管理员审批，OpenTelemetry + Langfuse 全链路追踪
+- 自然语言→plan 验证通过的 Terraform/OpenTofu 拉取请求
+- OPA/Rego 策略合规检查与人工审批闸门
+- 漂移检测与修正纳入同一拉取请求
+- 任何 LiteLLM 支持的模型均可外接，含自托管模型
 
 ## 适用场景
 
-- 开发者用一句话自助创建和变更基础设施，无需 HCL 经验
-- 平台团队把架构与安全标准变成每个请求都执行的 guardrails
-- 检测云上漂移并在同一 PR 中回写修正
-- 对每次基础设施变更做合规审计与成本估算报告
+- 开发者一句话自助创建和维护基础设施，无需 IaC 专业背景
+- 平台团队把架构与安全标准固化为每个请求都执行的护栏
+- 持续修正云上实际状态与代码仓库之间的漂移
+- 对基础设施变更做合规审计与成本预估报告
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `7b03a98ea589` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `39e25c87d204` · [字段定义](../../DATASET.md)*

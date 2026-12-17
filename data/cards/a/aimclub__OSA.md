@@ -2,9 +2,9 @@
 
 ⭐ 152 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/aimclub/OSA) · [官网](https://aimclub.github.io/OSA/) · 组织维护 · 中文 README
 
-**用 LLM agent 提升科研开源项目质量的工具**
+**用 LLM agent 自动改进开源科研仓库质量的工具**
 
-OSA（Open-Source-Advisor）面向科研开源项目，自动化生成 README、Python docstring 文档、CI/CD 工作流，并可克隆仓库、建分支、提交修改并创建 Pull Request。支持通过 API（OpenAI 兼容端点、VseGPT、Ollama、GigaChat）、订阅制 Host provider 或 ITMO 托管的 osa_bot 调用 LLM。提供论文仓库分析模式，抽取论文声明并对照仓库验证，可选仓库质量评分。通过 PyPI、源码或 Docker 安装，需 Python 3.11+ 与 Git 平台 token。
+OSA（Open-Source-Advisor）是面向科研开源项目的 LLM 工具，自动生成 README、Python docstring 文档与 CI/CD 工作流，并对仓库给出建议与形式化质量评分。它会克隆仓库、建分支、提交修改并创建 pull request。支持 OpenAI 兼容 API、本地 Ollama、GigaChat、VseGPT 等多种提供方，也可使用 ITMO 服务器托管的 osa_bot。另含论文声明提取与仓库验证模式，需 Python 3.11+ 与 Git token。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OSA（Open-Source-Advisor）面向科研开源项目，自动化生成 README、
 
 ## 能力要点
 
-- 自动生成 README、docstring 与 CI/CD 工作流并创建 PR
-- 论文仓库分析模式：抽取论文声明并对照仓库验证
-- 支持多 LLM 接入：OpenAI 兼容端点、Ollama、GigaChat、Host provider
-- 仓库质量评分与按任务分别配置模型的 TOML 配置
+- 自动生成 README、文档与可定制 CI/CD 工作流
+- 克隆仓库、建分支、提交并创建 pull request
+- 支持 OpenAI 兼容端点、Ollama、GigaChat、VseGPT、订阅式 Host 提供方
+- 论文声明提取与验证及仓库质量评分模式
 
 ## 适用场景
 
-- 为基于论文的仓库自动生成 README 与文档
-- 给 Python 科研仓库补齐单元测试、格式检查、PyPI 发布等 CI 流水线
-- 核验论文中的声明是否在仓库中实现
-- 批量评估开源仓库的 README、license 等规范性
+- 为基于论文的科研项目自动生成结构化 README
+- 批量检查科研仓库是否具备 README、license 等基本要素
+- 为 Python 仓库一键生成单元测试、格式化、PyPI 发布等 CI 流水线
+- 用本地模型离线分析仓库并生成建议
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ OSA（Open-Source-Advisor）面向科研开源项目，自动化生成 README、
 ## 证据(README 行号)
 
 > L22: OSA (Open-Source-Advisor) is a LLM-based tool for improving the quality of scientific open source projects and help
-> L42: 3. **Automatic implementation of changes**: Clones the repository, creates a branch, commits and pushes changes, an
 > L45: 4. **Various LLMs**: Use OSA with an LLM accessible via API (e.g., OpenAI, VseGPT, Ollama), a local server, or try
+> L158: python -m osa_tool.run -r {repository} [--api {api}] [--base-url {base_url}] [--model {model_name}] [--attachment 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `18ddeabf3b91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4bdf75bc00b0` · [字段定义](../../DATASET.md)*

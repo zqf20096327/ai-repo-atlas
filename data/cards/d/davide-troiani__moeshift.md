@@ -2,15 +2,15 @@
 
 ⭐ 185 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
 
-**在 Apple Silicon 上以 SSD 流式读取方式本地运行超出内存的 MoE 大模型**
+**Mac 用户：让超过内存的 MoE LLM 在 Apple Silicon 上运行**
 
-MoEShift 面向 Apple Silicon Mac 用户，将完整 MoE 模型保存在 SSD 上、运行时按需读取所需部分，使 24 GB 内存的机器可运行 35B 级模型，同时为其他应用保留内存。提供 setup wizard 选择模型并下载准备文件，启动 localhost 服务器暴露 OpenAI 兼容 API（127.0.0.1:8080/v1），可配合 OpenCode 等 OpenAI 兼容客户端使用；单次处理一个推理请求。通过 Homebrew 安装，内置基准测试流程并收集用户实测结果。
+面向 Apple Silicon 的 SSD 流式 MoE 推理引擎：按需从 SSD 加载专家权重，降低推理时的内存占用，使超过 Mac 内存的模型可运行。首次启动通过向导选择预设模型，下载量化权重后启动本地服务器，每次处理一个推理请求；提供 OpenAI 兼容接口（127.0.0.1:8080/v1），可接入 OpenCode 等客户端。README 给出基于 Qwen4-35B-A3B 量化的延迟、吞吐与峰值内存基准，但未提供可复现的测试细节链接内容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ MoEShift 面向 Apple Silicon Mac 用户，将完整 MoE 模型保存在 SSD 上
 
 ## 能力要点
 
-- SSD 流式加载：完整模型存于 SSD，按需读取所需部分
-- 提供 setup wizard 下载模型并启动 OpenAI 兼容 localhost 服务器
-- 三个 wizard 预设均支持 SSD streaming，其他 GGUF 模型可直接加载
-- 内置基准测试流程并收集不同配置 Mac 的实测分享
+- 按需从 SSD 流式加载 MoE 专家权重，峰值内存 3.43 GB 运行 35B 量化模型
+- 本地 OpenAI 兼容服务器（127.0.0.1:8080/v1）
+- 首次启动向导提供三个预设模型并自动下载与准备文件
+- 基于 llama.cpp / ggml 构建的 brew 安装包
 
 ## 适用场景
 
-- 在内存有限的 Mac 上本地运行超过物理内存的 MoE 模型
-- 为 OpenCode 等编码代理提供本地 OpenAI 兼容 API 后端
-- 在不影响编辑器、浏览器的前提下运行本地助手
+- 在小内存 Mac 上运行超过物理内存的量化 MoE 模型
+- 作为本地 OpenAI 兼容后端接入 OpenCode 等客户端
+- 在 24 GB 以下内存的 Mac 上做本地 LLM 推理并分享基准结果
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ MoEShift 面向 Apple Silicon Mac 用户，将完整 MoE 模型保存在 SSD 上
 
 ## 证据(README 行号)
 
-> L3: **Run a local language model that’s bigger than your Mac’s memory.**
-> L5: On Apple Silicon, MoEShift keeps the full model on your SSD and reads the
-> L31: and starts a localhost server that handles one inference request at a time.
+> L5: MoEShift is an SSD-streaming inference engine for Apple Silicon. It loads model experts on demand, leaving more memo
+> L50: brew install davide-troiani/moeshift/moeshift
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b35ae4986d3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ba2cb05daf28` · [字段定义](../../DATASET.md)*

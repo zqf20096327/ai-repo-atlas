@@ -2,9 +2,9 @@
 
 ⭐ 155 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
 
-**给开发者的 TypeScript MCP 服务器构建框架**
+**TypeScript MCP 服务器框架：让开发者构建带鉴权的工具服务**
 
-FrontMCP 是一个用 TypeScript 构建 MCP 服务器的框架：开发者以类型化类配合 Zod schema 编写 tools、resources 和 prompts，框架负责传输、依赖注入、会话、认证、测试、agents 与后台任务，并通过 Model Context Protocol 提供服务（支持 MCP 2026-07-28 无状态修订版及更早版本）。可部署到 Node.js、Vercel、AWS Lambda 和 Cloudflare Workers。通过 npx CLI 创建或初始化项目，功能以 @frontmcp/* 包与官方插件形式提供。
+FrontMCP 是用于构建 MCP（Model Context Protocol）服务器的 TypeScript 框架：开发者以带 Zod schema 的类型化类编写 tools、resources 和 prompts，框架负责传输、依赖注入、会话、认证与执行流程，同一服务器可在本地与生产环境运行。支持 Node.js、Vercel、AWS Lambda 与 Cloudflare Workers 部署，协议支持 MCP 2026-07-28 无状态修订版及更早版本。提供 CLI（create/init/dev/build/test/inspector）、E2E 测试框架、OpenAPI 适配器及官方插件（缓存、会话记忆、人工审批门、仪表盘等）。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ FrontMCP 是一个用 TypeScript 构建 MCP 服务器的框架：开发者以类
 
 ## 能力要点
 
-- 以类型化类与 Zod schema 编写 MCP tools/resources/prompts
-- 内置依赖注入、认证（OAuth/JWKS）、测试与后台任务
-- 支持 Node.js、Vercel、AWS Lambda、Cloudflare Workers 多种构建目标
-- 提供 CLI（create/init/dev/build/test/inspector）与浏览器 Playground
+- 以类型化类 + Zod schema 编写 MCP tools/resources/prompts
+- 内置 OAuth/JWKS/DCR 认证、E2E 测试框架与依赖注入
+- 同一服务器可部署到 Node、Vercel、AWS Lambda、Cloudflare Workers
+- 官方插件体系：缓存、会话记忆、人工审批门、Web 仪表盘等
 
 ## 适用场景
 
-- 为 AI agent 构建、部署带认证的 MCP 工具服务器
-- 从 OpenAPI 规范生成 MCP tools
-- 在边缘运行时（Cloudflare Workers）托管无状态 MCP 服务器
+- 为 LLM 客户端构建带鉴权与后台任务的 MCP 工具服务器
+- 从 OpenAPI 规范生成 MCP 工具暴露现有后端 API
+- 在 Cloudflare Workers 等边缘运行时部署无状态 MCP 服务器
+- 为 MCP 服务器编写端到端测试
 
 ## 场景标签
 
- · 领域:AI 生态/开发框架
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: **FrontMCP is the TypeScript framework for MCP servers.** You write tools, resources and prompts as typed classes w
-> L22: Classes in, protocol out. FrontMCP handles transport, DI, sessions, auth and execution flow, and the same server ru
+> L33: ## Start
+> L60: Install `frontmcp` (CLI) and `@frontmcp/sdk`. The rest is pulled in for you, or opt-in. Keep every `@frontmcp/*` pa
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0fa87d1b7432` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b5e38e6d7340` · [字段定义](../../DATASET.md)*

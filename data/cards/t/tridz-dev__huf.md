@@ -2,9 +2,9 @@
 
 ⭐ 128 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/tridz-dev/huf) · [官网](https://huf.ai/) · 组织维护
 
-**团队与应用的自托管多智能体 AI 基础设施平台**
+**面向团队与应用的自托管多 Agent AI 基础设施**
 
-基于 Frappe 框架的自托管 AI 层，提供多智能体构建与编排能力：带作用域记忆的 Agent 系统、多后端知识检索（FTS5 BM25、ChromaDB、pgvector）、可插拔代码执行沙箱（本地/venv/SSH/Docker）、React Flow 可视化流程构建器（含人工审批节点）、文档事件与定时触发器，以及接入 Gmail/Telegram/Slack/WhatsApp 的多通道网关。支持云端与本地模型，附技能与 Huf Apps 打包生态。面向在自有基础设施上构建智能体应用与内部 AI 平台的团队，当前处于 beta 阶段，升级需执行 bench migrate。
+基于 Frappe 框架的自托管 AI 层：提供多 Agent 系统（指令、角色权限、持久化记忆）、知识库与 RAG（FTS5 BM25、ChromaDB、pgvector）、代码执行沙箱（本地/venv/SSH/Docker）、可视化流程编排（含 HITL 审批）、多渠道网关（Telegram/Slack/WhatsApp/Gmail/Webhook）以及触发器、成本追踪与执行审计。定位为产品与组织内部的后端 AI 基础设施而非聊天机器人，数据保留在自有服务器上。当前处于 beta 阶段（beta.12），升级需 bench migrate。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多后端知识检索：FTS5 BM25 全文、ChromaDB 向量、pgvector
-- 可插拔执行沙箱：本地 Python、隔离 venv、SSH、Docker 容器
-- React Flow 可视化流程构建器，内置 Human-in-the-Loop 审批门
-- 多通道网关接入 Gmail/Telegram/Slack/WhatsApp 与 Webhook
+- 支持接入 Ollama、LM Studio 等 OpenAI 兼容本地端点与云厂商
+- 可插拔执行环境：本地 Python、隔离 venv、SSH、Docker 容器
+- 知识库支持 BM25、ChromaDB、pgvector 混合检索与引用
+- 可视化流程编排（React Flow/XYFlow）与 Human-in-the-Loop 审批门
 
 ## 适用场景
 
-- 给 Frappe/ERPNext 业务系统添加智能体与自动化流程
-- 搭建基于内部文档与 ERP 数据的企业内部问答助手
-- 将 AI 能力作为后端引擎嵌入自己的 SaaS 产品
-- 通过 Telegram/WhatsApp 等渠道触发并交付智能体任务
+- 为 Frappe/ERPNext 之上的 AI 产品提供后端 Agent 引擎
+- 构建基于公司文档与 ERP 数据的内部角色助手
+- 以多步流程加人工审批自动化业务系统间的操作
+- 为 SaaS 产品内嵌 copilot 并控制成本与执行审计
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: HUF is a complete, self-hosted AI layer built on open standards. It gives teams everything needed to create intellig
-> L49: |**Universal AI Access**|Connect to major cloud providers or local models — with unified routing and open-router fr
+> L45: HUF is the **core AI infrastructure layer** inside an organization or product, not a surface-level chatbot or a sin
+> L51: |**Universal AI Access**|Connect to major cloud providers or local models — with unified routing and open-router fr
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `f7d5d62776fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `515dee0965dd` · [字段定义](../../DATASET.md)*

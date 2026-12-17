@@ -2,15 +2,15 @@
 
 ⭐ 177 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
 
-**为 ComfyUI 用户提供图像视频编辑节点的自定义节点包**
+**面向图像与视频 ComfyUI 工作流的作者自用节点包**
 
-作者为自己的 ComfyUI 工作流编写的自定义节点集合，覆盖图像与视频处理：点击或按名称生成蒙版、拖拽手柄做裁剪/旋转/填充、局部重绘与外绘后通过 Stitch Inpaint 保留原始像素、分块放大（SeedVR2/Kandinsky SR/放大模型）、视频时间线裁剪、文件夹批量处理、LoRA 堆叠加载等。通过 ComfyUI-Manager、comfy CLI 或 git clone 安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，模型权重需自行放置，包本身不下载权重。另提供 skills 文件供 AI agent 学习使用这些工作流。
+作者为自己 ComfyUI 工作流编写的自定义节点集合，持续更新。覆盖交互式遮罩（点击或按名称）、拖拽手柄的裁剪/旋转/填充、修复与外绘后用 stitcher 保留原始像素、分块放大、视频剪辑时间线、文件夹批处理、布局框与 LoRA 栈等。依赖 ComfyUI 自带的 Pillow、NumPy、Torch、PyAV，不自动下载权重；通过 ComfyUI-Manager、comfy CLI 或 git clone 安装，并提供 skill 文件供 AI agent 学习其视频工作流。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Mask by Touch 点击取蒙版、Mask by Name 按文本描述取蒙版
-- Stitch Inpaint 将重绘/外绘区域以外的部分还原为原始像素
-- 一次运行内对比多个放大模型（SeedVR2、Kandinsky SR、放大模型）
-- 提供 skills/SKILL.md 供 Claude Code、Codex、Cursor 等 agent 学习视频工作流
+- Mask by Touch 点击取掩码，Mask by Name 按文字描述取掩码
+- 裁剪/旋转/填充输出 stitcher，配合 Stitch Inpaint 恢复未被修改的原始像素
+- Upscale 节点支持 SeedVR2、Kandinsky SR 与放大模型，一次运行中多方案对比
+- npx skills add 提供 SKILL.md，供 Claude Code/Codex/Cursor 等 agent 学习使用
 
 ## 适用场景
 
-- 在 ComfyUI 里做局部重绘和外绘且保留原图像素
-- 把照片旋转、填充到新比例后一次完成外绘
-- 批量为文件夹里的多张图片跑同一工作流
-- 让 AI agent 帮忙配置和运行这些视频工作流
+- 为局部重绘和外绘工作流准备画布并保留原图像素
+- 批量勾选文件夹中的图片跑同一工作流
+- 在节点内比较多个放大模型的效果后选用
+- 让 AI agent 按文档帮自己配置和运行视频工作流
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L2:  ComfyUI nodes for image and video work.
 > L12: I made these nodes for my own ComfyUI workflows, mostly because I wanted features I couldn't find in other packs. I
-> L34: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
+> L22: - **Upscale:** make a picture or a video larger and sharper with SeedVR2, Kandinsky SR or an upscale model, and com
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4f2c6c8d26b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `852812875300` · [字段定义](../../DATASET.md)*

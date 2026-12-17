@@ -4,7 +4,7 @@
 
 **在 Android 手机上原生运行官方 Claude Code 的开发启动器**
 
-面向 Android 8.0+ 设备的第三方启动器，安装并运行未经修改的官方 Claude Code（安装时从 Anthropic 官方渠道下载，对照官方 sha256 校验），无需 root、chroot、proot 或 VM。提供聊天 GUI、终端、文件浏览器/编辑器、Git 面板、APK 构建工具链与定时任务；模型推理在云端进行，代码、文件与工具链保留在本地设备，环境跨会话持久。支持多 provider 与多语言界面。
+cccodroid 是一个 Android 应用（8.0+），免 root、免 proot/chroot，在手机 Linux 内核上原生运行从 Anthropic 官方渠道下载、经 sha256 校验的未修改版 Claude Code，提供聊天 GUI、终端、文件浏览/编辑、Git 面板、会话管理与定时任务。模型推理在云端，代码、文件与工具链（C/C++ 编译、Python/Node、git、APK 构建）留在本地且跨会话持久。项目声明为第三方，与 Anthropic 无隶属关系；架构不绑定单一 agent，任何 arm64 Linux 命令行 AI agent 均可按同样方式运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 以 GUI 运行官方未修改的 Claude Code，无 root/proot
-- 内置终端、文件编辑器、Git 面板与 HTML 实时预览
-- 定时任务（cron 表达式）与可限制只读/成本/时长的执行
-- 显示 Claude 账户配额与 DeepSeek/Kimi 等余额与用量统计
+- 免 root 原生运行官方未修改的 Claude Code（sha256 校验）
+- 聊天 GUI 覆盖流式输出、工具调用、队列消息、会话血缘图与定时任务
+- 内置终端与工具链：在手机上编译 C/C++、运行 Python/Node、构建 APK 并 git 推送
+- UI 支持 10 种语言，含平板多栏与折叠屏适配
 
 ## 适用场景
 
-- 在手机上直接编写、编译 C/C++、运行 Python/Node 并用 git 推送
-- 让 AI agent 读取和修改本机文件而非云端沙箱
-- 按计划定时让 agent 执行任务
-- 在平板上以多栏布局同时查看聊天与工作区
+- 在手机上让 AI 直接读写本地文件并执行命令做开发
+- 出门在外时用手机继续推进代码项目并提交 git
+- 设置定时任务让 agent 按计划自动处理项目工作
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8a89d7b8ebe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d624cbfc7a8a` · [字段定义](../../DATASET.md)*

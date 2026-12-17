@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ypollak2/llm-router) · 个人维护
 
-**为 AI 编码工具做免费模型优先路由的本地 LLM 路由器**
+**给 AI 编码工具做的 LLM 路由器：免费/本地模型先答，节省订阅额度**
 
-以钩子方式接入 Claude Code 等 AI 编码工具，在提示词送达模型前先行拦截：先用正则启发式分类，可路由的提示词交由免费或本地模型起草，必要时沿链路上探到付费模型。通过 MCP 工具与本地模型运行，Claude 订阅下无需 API key；草稿默认仅为建议性输出。提供熔断降级、密钥内容仅走本地回环 Ollama 的安全策略、会话成本摘要与本地路由 RAM 配置表。面向 Claude Pro/Max 订阅的个人开发者与小团队。
+挂接到编码工具自身的生命周期（hooks/MCP），在宿主模型读取提示词前先用免费或本地模型生成草稿答案，只有需要时才沿链路上溯到付费模型；支持 Claude Pro/Max 订阅下无 API key 运行，含熔断降级、含密钥提示词仅走本地回环 Ollama、会话结束成本汇总等机制。默认回答为建议性，零 Claude 模式需显式开启。通过 PyPI 安装，提供 `llm-router install --host <名称>` 接入各宿主。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 拦截提示词→免费/本地模型优先起草→按需上探付费模型的回退链
-- 含密钥的请求仅发送至本地回环 Ollama 或直接拒绝
-- 13 类编码工具宿主一键安装（llm-router install --host）
-- 熔断器跳过失败/限流提供方，状态与节省量分类为 verified/unverified
+- hooks 在宿主模型读取前拦截提示词，正则启发式先行分类
+- 无 API key 可用（Claude 订阅 + MCP 工具 + 本地模型）
+- 含密钥的提示词仅发送到本地回环 Ollama 或拒绝处理
+- 熔断器自动跳过失败/限流的提供商，状态行显示路由与健康
 
 ## 适用场景
 
-- 订阅额度被简单问题消耗时把低价值提示词路由到免费模型
-- 在无 API key 的订阅环境中接入本地与免费模型池
-- 涉及密钥的提示词强制走本地模型
-- 查看按提供方、延迟分位数拆分的成本与路由统计
+- Claude Pro/Max 用户减少额度被简单问题消耗
+- 让部分编码提示词走免费或本地模型
+- 统一管理多个 AI 编码工具的路由与成本统计
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  llm-router hooks into your coding tool's own lifecycle, reads each prompt before the
-> L67: Python agents route in-process, no server: `from llm_router import Router; r = Router(budget_usd=0.50).run("...")` 
-> L167: |Providers|Free-first — Ollama (local), OpenRouter, Gemini, Groq, your Claude subscription|guide/PROVIDERS.md|
+> L62: Works with **no API keys** on a Claude Pro/Max subscription — routing goes
+> L116: draft from a free/local model first, then walks up the chain toward paid
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5eb6acf0bc3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `14d797da0093` · [字段定义](../../DATASET.md)*

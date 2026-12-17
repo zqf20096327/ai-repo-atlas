@@ -2,9 +2,9 @@
 
 ⭐ 196 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
 
-**为使用 AI 编码 CLI 的开发者统一追踪 token 用量与成本**
+**AI 编程 CLI 的本地 token 用量与成本追踪仪表盘**
 
-用 Rust 编写的 CLI/TUI 工具，聚合 Claude Code、Copilot CLI、Codex CLI、Gemini CLI、Qwen Code 等多个 AI 编码 CLI 的会话日志，读取本地 JSONL/db 文件后计算 token 与费用，提供五标签 TUI 面板、daily/weekly/monthly/stats 命令、JSON 输出、SVG 用量报告与 shell prompt 集成。核心机制是持久化缓存：每日汇总写入 ~/.toktrack 且不可变，故在源 CLI（如 Claude Code 默认 30 天清理）删除原始会话文件后历史仍可查；成本对无自带价格的来源按 LiteLLM 牌价估算并以 ~ 标记，支持定价自定义与远程 Codex 日志的 ssh/rsync 同步。
+用 Rust 编写的 CLI/TUI 工具：读取 Claude Code、Copilot CLI、Codex、Gemini CLI 等多个 AI 编程 CLI 的本地会话日志，建立持久化缓存以避免 CLI 30 天删除会话数据导致历史丢失；提供 5 个标签页的 TUI 仪表盘、daily/weekly/monthly/stats 命令、按项目拆分、SVG 报告和年度回顾视频导出。成本由 LiteLLM 价格表估算或直接读取日志自带价格，支持离线价目快照与自定义 pricing.toml。视频导出需 Node.js 18+，安装无需 Rust 工具链。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 持久化缓存使成本历史在 CLI 删除会话文件后仍保留，audit 命令可逐日核对数据状态
-- 一个面板聚合 10 种 AI 编码 CLI 的 token 与费用数据
-- simd-json + rayon 并行解析，冷启动约 1 秒、缓存查询约 0.04 秒
-- 支持远程 Codex 日志经 ssh/rsync 同步与自定义定价文件
+- 持久缓存防止 CLI 30 天删除会话后历史丢失
+- 10 个 AI 编程 CLI 的用量汇总到一个仪表盘
+- simd-json + rayon 解析，缓存查询约 0.04 秒
+- 支持 SSH 远程 Codex 日志同步与自定义价格表
 
 ## 适用场景
 
-- 查证几个月前在 Claude Code 上的总花费（原始日志已被清理）
-- 把多个 AI 编码 CLI 的支出汇总到一个仪表盘按项目查看
-- 在 shell 提示符里实时显示当日 AI 花费
+- 追踪我在多个 AI 编程 CLI 上的 token 花费
+- 保留超过 30 天的历史用量与成本记录
+- 按项目查看每天、每个模型的用量明细
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/LLM 用量与成本监控
 
 ## 证据(README 行号)
 
 > L13: Track usage across **all your AI coding CLIs** — Claude Code, GitHub Copilot CLI, Codex CLI, Gemini CLI, Qwen Code,
-> L171: |CLI|Status|Data Location|
+> L59: - **Data Preservation** — Persistent cache keeps your cost history even after a CLI deletes its own session files
+> L203: |CLI|Status|Data Location|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5288730e6d21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f7f46537ccab` · [字段定义](../../DATASET.md)*

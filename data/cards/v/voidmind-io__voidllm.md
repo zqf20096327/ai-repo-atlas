@@ -2,9 +2,9 @@
 
 ⭐ 149 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
-**自托管 LLM 代理与 AI 网关：密钥管理、路由与用量追踪**
+**自托管 LLM 代理与 AI 网关：多提供商路由、密钥与用量管理**
 
-用 Go 编写的自托管 LLM 代理，部署在应用与 LLM 提供商之间，提供 OpenAI 兼容接口及面向 Claude Code/Codex CLI 的原生端点。核心机制包括模型别名路由、多部署负载均衡与自动故障转移、org/team/user/key 四级 RBAC、速率限制与 token 预算、用量与成本追踪。零知识架构不存储任何 prompt/响应内容，仅记录元数据。支持 Docker、Helm、二进制与源码部署；付费版提供成本报告、SSO/OIDC、审计日志、OpenTelemetry 等功能。
+用 Go 编写的自托管 LLM 代理，部署在应用与 LLM 提供商之间，应用以 OpenAI 兼容 API 调用它。提供虚拟 API 密钥与 RBAC（org/team/user/key 层级）、按密钥/团队的用量与成本追踪、速率限制与令牌预算、模型别名、多部署负载均衡与自动故障转移。零知识架构：不存储、不记录任何提示词与响应内容，仅记录元数据。另提供 MCP 网关与 WASM 沙箱化的 Code Mode。部署方式含 Docker Compose、Helm、二进制与源码。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零知识代理架构：不存储、记录或持久化 prompt/响应内容，仅追踪元数据
-- 多提供商路由：OpenAI、Anthropic、Azure、Gemini、Vertex AI、AWS Bedrock、Ollama、vLLM 及自定义端点
-- 模型别名 + 多部署负载均衡（round-robin/least-latency/weighted/priority）与自动故障转移
-- MCP 网关：内置管理工具，代理外部 MCP 服务器，WASM 沙箱 Code Mode 编排多工具调用
+- 零知识代理架构：提示词内容不经磁盘，仅记录元数据
+- OpenAI 兼容代理，支持原生 Anthropic/OpenAI 编码代理 API 转发
+- 多部署负载均衡（round-robin/least-latency/weighted/priority）与熔断故障转移
+- MCP 网关与 WASM 沙箱 Code Mode 编排多工具调用
 
 ## 适用场景
 
-- 为团队统一管理多个 LLM 提供商的 API 密钥与访问控制
-- 合规或隐私场景下需要不记录 prompt 内容的自托管网关
-- 通过模型别名和负载均衡在不改动客户端的情况下切换或冗余部署提供商
-- 用 RBAC、速率限制和 token 预算控制组织内 LLM 开销
+- 团队统一管理共享的 LLM API 密钥与预算，避免密钥散落在 Slack
+- 合规场景下需要代理但不记录提示词与响应内容
+- 自托管 vLLM/Ollama 与托管提供商混合使用时统一控制面
+- 为 Claude Code、Codex CLI 等编码代理提供网关接入
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L15: VoidLLM is a self-hosted LLM proxy that sits between your applications and LLM providers - OpenAI, Anthropic, Azure
 > L49: Your apps speak the OpenAI API to VoidLLM. It authenticates the key, applies RBAC, rate limits and budgets, resolve
+> L54: - Self-host LLM infrastructure (vLLM, Ollama) or use managed providers and need one control plane
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `40e1b4ce041b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `83a5d8910ddf` · [字段定义](../../DATASET.md)*

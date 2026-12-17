@@ -2,9 +2,9 @@
 
 ⭐ 194 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
 
-**ppt-master 的本机 ComfyUI 配图分支：本地生成可编辑 PPTX 插图**
+**本机 ComfyUI 配图的 PPT 生成技能，产出可编辑 PPTX**
 
-ppt-master v6.10.0 的个人机分支，在保留上游可编辑 PPTX 全流程的基础上新增本机 ComfyUI 文生图后端并默认启用：默认 Qwen-Image-2.1 工作流，可按 deck 切换 MOSS-Image SFT 与 Z-Image Turbo，配图完全在本机运行、不需 API Key。以 agent 技能目录形式分发，放入技能目录或任何可执行 Python 的 agent 即可使用；运行需本机 ComfyUI 集成包与对应模型权重，Qwen/MOSS 权重许可证限制商用。
+ppt-master v6.11.0 的 fork，整条可编辑 PPTX 生成工作流与上游一致，差异在于把 AI 配图后端替换为本机 ComfyUI：默认 Qwen-Image-2.1 文生图（7B DiT int8 + Qwen3-VL 8B int8，原生 RGBA），可按 deck 切换 MOSS-Image SFT 与 Z-Image Turbo。通过 D0–D9 访谈门禁逐项确认大纲、页数、动效与模型选择，导出后经 PDF 逐页渲染校验，支持 manifest 断点续跑与参考图 DAG 排序。以 agent 技能目录形式安装，无需 API Key。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ ppt-master v6.10.0 的个人机分支，在保留上游可编辑 PPTX 全流程�
 
 ## 能力要点
 
-- 本地 ComfyUI 后端默认 Qwen-Image-2.1，可切换 MOSS-Image SFT / Z-Image Turbo
-- ComfyUI 未运行时自动启动集成包并打开 Web UI
-- 导出后转 PDF 逐页校验的渲染产出门禁与 manifest 续跑机制
-- 每个 deck 通过访谈门禁 D5 确认一次出图模型
+- 三个本地 ComfyUI 工作流可按 deck 通过 COMFY_MODEL 切换
+- ComfyUI 未运行时自动启动集成包并可打开 Web UI
+- manifest 签名续跑：编辑单个 prompt 不必重渲整套 deck
+- 导出后经 soffice 转 PDF 并用 pymupdf 逐页校验
 
 ## 适用场景
 
-- 无 API Key、本机 GPU 环境下为演示文稿生成插图
-- 需要提示词不出网、隐私敏感场景的 PPT 配图
-- 编辑含原生 RGBA 透明插图的可编辑 PPTX
+- 在个人机器上离线生成带 AI 配图的可编辑演示文稿
+- 不希望 prompt 离开本机的隐私敏感配图场景
+- 需要用参考图控制版面留白与透明 PNG 素材的幻灯片制作
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`工作流自动化` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: **PPT Master + local ComfyUI image backend.** This is a personal-machine fork of ppt-master (v6.10.0, MIT, Copyrigh
-> L53: 2. Drop this folder into your agent's skills directory (e.g. `~/.hermes/skills/`, `~/.agents/skills/`), or use it w
+> L11: **PPT Master + local ComfyUI image backend.** This is a personal-machine fork of ppt-master (v6.11.0 + `f266a329`, 
+> L18: |Generation engine|cloud models|local ComfyUI = **Qwen-Image-2.1** (7B DiT int8 + Qwen3-VL 8B int8, native RGBA) by
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `05b8c834efe6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6bfc3f8b2380` · [字段定义](../../DATASET.md)*

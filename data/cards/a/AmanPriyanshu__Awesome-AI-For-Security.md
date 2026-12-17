@@ -2,9 +2,9 @@
 
 ⭐ 158 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/AmanPriyanshu/Awesome-AI-For-Security) · [官网](https://amanpriyanshu.github.io/Awesome-AI-For-Security/) · 个人维护
 
-**AI 应用于网络安全的工具/论文/数据集策展清单**
+**面向安全研究者的 AI 安全应用工具/论文/数据集清单**
 
-策展类 awesome 清单：汇集将 LLM、Agent、多模态等 AI 技术应用于网络安全任务的模型、数据集、基准、论文、工具与安全 Agent。条目按类别组织：专用安全模型（Foundation-Sec、Antares 等）、预训练与指令微调数据集、漏洞评估与威胁情报基准、对抗 ML 与红队工具，以及自主渗透测试/安全审计 Agent。面向安全研究者和从业者选型参考，仓库以 CC0 许可发布，无安装运行需求。
+以 awesome list 形式组织的精选目录，收录将 AI（重点是 LLM、Agent 与多模态系统）应用于网络安全任务的工具、论文与数据集。条目按专用安全模型、数据集、基准评测、出版物、工具框架、安全 Agent 等分类编排，并链接其他相关清单（如面向 pre-LLM 时代 ML 安全应用的集合与 AI 安全方向的互补清单）。本体为目录索引，不包含可运行代码，维护方邀请社区贡献并接受 Star 支持，采用 CC0 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录专用安全模型、数据集、基准、工具与安全 Agent 六大类资源
-- 覆盖漏洞定位、CTI、CTF 攻防、对抗 ML 等安全场景
-- 含 OWASP Agent Memory Guard、garak、promptfoo 等工具与相关论文条目
+- 收录专用安全模型（如 Antares、Foundation-Sec、Llama-Primus 系列）条目
+- 按模型/数据集/基准/论文/工具/Agent 分类组织
+- 列出训练与微调用网络安全语料与指令数据集
+- 附带相关 awesome 清单导航
 
 ## 适用场景
 
-- 查找面向安全任务的专用 LLM 与微调数据集
-- 为 LLM 安全评估寻找基准与红队工具
-- 调研自主渗透测试与安全审计 Agent 项目
+- 查找可用于漏洞定位、威胁情报的安全领域模型
+- 为安全方向模型训练寻找数据集与基准
+- 调研 AI 驱动的渗透测试与红队工具
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: > A curated list of tools, papers, and datasets for applying AI to cybersecurity tasks. This list primarily focuses 
-> L101: ## Tools & Frameworks
+> L7: ## Contents
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c0c5078ebf52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb91e865d160` · [字段定义](../../DATASET.md)*

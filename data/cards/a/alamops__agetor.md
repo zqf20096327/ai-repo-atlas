@@ -2,9 +2,9 @@
 
 ⭐ 146 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/alamops/agetor) · [官网](https://agetor.dev) · 个人维护
 
-**本地铁看板：并行运行多个 CLI 编码代理并用 git worktree 隔离**
+**本地看板编排器：并行运行多个 CLI 编码 agent**
 
-本地优先的桌面看板应用，把编码代理任务组织为卡片，覆盖 Backlog→Running→Blocked→Review 流转。按下 Run 时为每个任务创建独立 git worktree（独立分支），在其中启动用户已安装的代理 CLI（Claude Code、Codex、Cursor、Gemini CLI、fx、Antigravity、GitHub Copilot、OpenCode 共 8 种），并将结构化会话流式显示在侧栏。支持把多个 Agent 串成 Pipeline 图、双账号 failover（Stacks）、用量面板与 GitHub/GitLab/Bitbucket 集成。不含云中继、遥测与账号系统；六个非默认 harness 标注为 experimental。
+本地优先的看板应用，把 Claude Code、Codex、Cursor 等 8 种编码 agent CLI 作为 harness 并行运行：每张卡片对应一个提示词、仓库与 harness，运行时创建隔离的 git worktree 并在其中启动 agent 自身的 CLI，对话流式显示在面板上。提供 Pipeline 编排、多账号备份切换、用量统计、diff 审查与 GitHub/GitLab/Bitbucket 集成。无账号、无云中继、无遥测，不安装 hooks 或 MCP server。基于 Bun 构建，MIT 许可，提供 macOS 与 Windows 桌面安装包。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每任务独立 git worktree（分支 agetor/<id>-<slug>）避免并行冲突
-- 8 种 harness 接入，保留各 CLI 原有登录、skills、MCP 与配置
-- 同款 harness 多账号 Stack，配额耗尽自动切换并延续会话
-- Pipeline 画布将 Agent 链为 Plan→Implement→Review 类图结构
+- 8 种 harness 并行运行，每任务独立 git worktree 与分支
+- Agent host 后台进程保证重启安全，退出后可恢复进行中的回合
+- Pipeline 画布把多个 Agent 串成 Plan→Implement→Review 图
+- 同 harness 多账号 stack，配额耗尽自动按序切换并延续对话
 
 ## 适用场景
 
-- 同时用多个编码代理在同一仓库并行开发互不干扰
-- 用看板统一查看、回复与审查多个代理会话的产出
-- 多账号场景下代理配额耗尽时自动切到备用账号继续任务
-- 通过 issue 评论发起任务并用 PR 流程交付代理工作
+- 同时开多个编码 agent 在同一仓库的不同任务上并行干活
+- 在一张看板上审查、答复和合入多个 agent 的产出
+- 用备份账号避免单个 Claude Code/Codex 账户限额中断任务
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: A local-first kanban for running Claude Code, Codex, Cursor, Gemini CLI, fx, Antigravity, GitHub Copilot and OpenCod
+> L5: **The harness orchestrator.**
 > L20: Coding agents are good enough now that the limiting factor is you: one terminal, one conversation, one branch at a 
-> L62: A **harness** is the agent CLI Agetor drives. Agetor launches the real binary on your `PATH` with your existing log
+> L34: - **Eight harnesses, many accounts.** Run Claude Code, Codex, Cursor, Gemini CLI, fx, Antigravity, GitHub Copilot a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1f6fceef2e77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f2f9beb762e8` · [字段定义](../../DATASET.md)*

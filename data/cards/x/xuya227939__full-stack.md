@@ -1,10 +1,10 @@
 # xuya227939/full-stack
 
-⭐ 119 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/xuya227939/full-stack) · [官网](https://course.jchencode.com) · 个人维护 · 中文 README
+⭐ 119 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/xuya227939/full-stack) · [官网](https://course.jchencode.com) · 个人维护
 
-**全栈造站学习项目：Next.js+React 的 SaaS 模板与教程配套仓库**
+**面向电动车商业场景的全栈电商站点模板**
 
-基于 Next.js 16 与 React 19 的全栈项目，配套「造站计划」课程，主题为从零搭建网站、学习 SEO、网站变现与用 AI 辅助创作内容。项目提供 Web 前端与 API 路由、用户认证与 Supabase 数据访问、Stripe/支付宝支付链路、邮件发送、任务清理脚本、R2 存储与 Redis 支持、SEO 与多语言等功能。运行需 Node.js >=20.9 与 Bun >=1.2.x，并需按启用的功能配置 Supabase、Redis、支付渠道等环境变量。仓库还列出 SnapVee、SkillHub、Meshivo 3D 三个网站案例。
+基于 Next.js 16 与 React 19 的高尔夫球车电商项目，提供 Supabase 商品目录与客户账户、Stripe 车辆结账、受保护的运营控制台以及 ERP/邮件 outbox。使用 bun 安装运行，支持演示模式预览，真实写入需配置服务并应用 SQL 迁移。当前品牌、价格、规格等为示例内容，预览模式不伪造支付与询价成功。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 覆盖认证（Supabase/NextAuth）、Stripe 与支付宝支付、邮件、存储、Redis 等全栈链路
-- 提供 .env 多环境变量加载顺序规则与常见问题排查指南
-- 包含 SEO 优化、博客内容与多语言处理
-- 列出 SnapVee、SkillHub、Meshivo 3D 三个建站案例
+- Next.js 16 + React 19 店面，集成 Supabase 与 Stripe
+- 带受保护的 /admin 运营控制台与 ERP/邮件 outbox
+- 演示模式预览七类商品，不伪造支付结果
+- 提供测试、类型检查与构建命令
 
 ## 适用场景
 
-- 作为模板从零搭建带认证与支付的 SaaS 网站
-- 学习 SEO、网站变现与 AI 辅助内容创作的课程配套实践
-- 复用支付、邮件、存储等基础能力做二次开发
+- 搭建车辆类商品的全栈电商站点
+- 本地演示模式下预览完整商店流程
+- 作为含后台控制台与 ERP 对接的全栈参考工程
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:电商/全栈开发
 
 ## 证据(README 行号)
 
-> L3: 一个基于 Next.js 16 + React 19 的全栈项目。
-> L8: > 从零搭建网站，学习 SEO、网站变现和用 AI 辅助创作内容。
-> L16: - Web 前端与 API 路由
+> L3: Next.js 16 + React 19 storefront with Supabase catalog, inquiries, customer accounts, Stripe vehicle checkout, a pro
+> L7: COMMERCE_DEMO_MODE=true bun run dev
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `74f08730d124` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1bd3e7f25625` · [字段定义](../../DATASET.md)*

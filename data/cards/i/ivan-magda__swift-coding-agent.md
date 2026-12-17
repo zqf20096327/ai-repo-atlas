@@ -2,9 +2,9 @@
 
 ⭐ 187 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ivan-magda/swift-coding-agent) · [官网](https://swift-coding-agent.ivanmagda.dev) · 个人维护
 
-**Swift 重写的 Claude Code 风格编码 agent CLI，分阶段学习项目**
+**Swift 逐阶段重写的 Claude Code 风格编码 Agent CLI，用于学习架构**
 
-由 9 部分学习系列配套的 Swift 教学项目：用 Swift 6.2 从零重建 Claude Code 风格的命令行编码 agent，固定一个 agent loop，按 9 个阶段逐步叠加 bash 工具、文件读写编辑、todo 跟踪、子 agent、技能加载、三层上下文压缩、任务系统与后台任务。直接通过 raw HTTP 调用 Anthropic Messages API，采用两 target 的 SPM 结构（Core 库 + CLI 可执行文件），运行于 macOS/Linux。README 明确声明它不是完整克隆、非生产就绪。
+以 Swift 6.2 从零实现一个 Claude Code 风格的终端编码 Agent，按 9 个阶段递进构建：核心循环 + bash 工具、文件读写与路径安全、Todo 追踪、子 Agent、技能加载、三层上下文压缩、基于依赖 DAG 的任务系统、后台任务。架构为双 target 的 SPM 工程（Core 库 + CLI 可执行文件 `agent`），直接以 AsyncHTTPClient 调用 Anthropic Messages API，运行于 macOS/Linux。定位是编码 Agent 架构的阶段性探索，明确声明不是 Claude Code 的完整克隆或生产级工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 固定 agent loop + 小工具集的设计，按 00-08 阶段递进实现
-- 支持 bash 执行、read/write/edit_file（含路径安全）、todo 写入等工具
-- 三层上下文压缩策略（micro/auto/manual）与基于文件的依赖 DAG 任务系统
-- 直接对 Anthropic Messages API 发 raw HTTP，基于 AsyncHTTPClient 流式 SSE
+- 固定的 Agent 循环 + 可扩展工具处理器字典的极简架构
+- 9 个阶段覆盖工具分发、子 Agent、技能加载与上下文压缩
+- 直接对 Anthropic Messages API 发 HTTP 请求（含 SSE 流式）
+- 配套 9 篇系列文章说明每阶段机制
 
 ## 适用场景
 
-- 逐阶段学习编码 agent 的内部架构与设计取舍
-- 以 Swift 6.2 严格并发为参照实现 agent loop 与工具调度
-- 研究上下文压缩、子 agent、任务持久化等产品机制的单独实现
+- 想逐阶段理解编码 Agent 内部机制的开发者学习
+- 参考其 Swift 实现构建自己的命令行编码助手
+- 研究小工具集 + 紧凑循环这类 Agent 设计取舍
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Exploring the architecture of coding agents by rebuilding a Claude Code-style CLI from scratch in Swift.
-> L81: The agent talks to `POST https://api.anthropic.com/v1/messages` over raw HTTP, built on AsyncHTTPClient. It runs on
+> L81: **CLI** is the entry point. The executable is named `agent`.
+> L83: The agent talks to `POST https://api.anthropic.com/v1/messages` over raw HTTP, built on AsyncHTTPClient. It runs on
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `678d51a7e080` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `911da836d33f` · [字段定义](../../DATASET.md)*

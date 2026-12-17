@@ -2,9 +2,9 @@
 
 ⭐ 120 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
-**基于 LLM Agent 的 PR/MR 代码审查工具，输出结构化发现**
+**给 GitHub PR/GitLab MR 提供 LLM 代理代码审查的 CLI 工具**
 
-面向 GitHub PR、GitLab MR、Gitea/Forgejo PR 与本地 diff 的自动化代码审查工具。工作方式：检出变更后，向受限的 LLM agent 开放只读检查工具（git_diff/read/grep/find/ls），要求其返回结构化发现，再以行内评论、摘要评论或 stdout 输出。支持 --post 回帖、commit status、Code Quality 报告、增量审查与已修复线程确认；通过 ANTHROPIC/OPENAI/OPENROUTER 等 API key 配置模型，可经 npx、npm 全局安装或 Docker 镜像在 CI 中运行，并可推送 Prometheus 指标。
+Hodor 以命令行/CI 形式运行：检出待审变更，向受限的 LLM 代理开放只读检查工具（git_diff、read、grep、find、ls），收集结构化审查发现并以行内评论与摘要贴回 PR/MR，或本地打印。支持 GitHub、GitLab、Gitea/Forgejo 及本地 diff 模式；可加载 AGENTS.md/CLAUDE.md 项目指令、安全 profile、优先级阈值退出码，并在 CI 中推送 Prometheus 指标与 Code Quality 报告。模型通过 provider/model-id 指定，API key 经环境变量配置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Agent 具备只读仓库检查工具集（git_diff/read/grep/find/ls）并输出结构化发现
-- 支持 GitHub/GitLab/Gitea/Forgejo 与本地 diff（--local）四种审查入口
-- 安全 profile（--profile security）、--focus 指令与 AGENTS.md/CLAUDE.md 项目约定加载
-- CI 集成：Prometheus/VictoriaMetrics 指标推送、Grafana 面板、commit status 与增量审查
+- 多步推理代理：配备 git_diff/read/grep/find/ls 只读工具，跨文件分析代码变更
+- 支持 GitHub/GitLab/Gitea/Forgejo PR 链接与本地未提交变更审查（--local）
+- CI 集成：Prometheus/VictoriaMetrics 指标推送、commit status、Code Quality 报告、P0-P3 优先级退出码
+- 增量审查与已修复验证：携带此前发现线程与人工评论，区分新增与未解决发现
 
 ## 适用场景
 
-- 在 CI 中自动审查每个 PR/MR 并以行内评论提交发现
-- 推送前对本地未提交改动做预检审查
-- 按 security profile 只报告安全漏洞
-- 用 Grafana 看板跟踪各项目审查成本、token 用量与发现分布
+- 在 CI 流水线中自动审查每个 PR/MR 并行内评论
+- push 前对本地未提交改动做一次预审
+- 为安全审计单独跑一个 --profile security 的审查任务
+- 在 Gitea/Forgejo 自托管平台上接入 AI 代码审查
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L3: > Agentic code reviewer for GitHub PRs, GitLab MRs, Gitea/Forgejo PRs, and local diffs.
 > L5: Hodor checks out the change, gives an LLM agent confined inspection tools (`git_diff`, `read`, `grep`, `find`, `ls`)
-> L23: export ANTHROPIC_API_KEY=sk-...     # Anthropic (default)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `10d15886192d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `180b2f6df987` · [字段定义](../../DATASET.md)*

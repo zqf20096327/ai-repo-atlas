@@ -2,9 +2,9 @@
 
 ⭐ 210 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production) · 组织维护
 
-**AI Agent 从开发到上线的全生命周期教学课程**
+**面向开发者的 AI Agent 从构建到生产部署课程**
 
-微软出品的 AI Agent 开发生命周期课程，覆盖设计、开发、评估、部署、托管运行、多智能体与 A2A、监控、CI/CD、记忆与技能等 13 课。各课提供可运行示例，基于 Microsoft Agent Framework 与 Microsoft Foundry（GPT-5 系列模型部署），通过 devcontainer 提供 Python 3.12/Node.js 22/Azure CLI 环境。需 Azure 账号与 Foundry 项目，实操课程会创建真实 Azure 资源并产生费用，课程列出模型退役时间表并每周运行 CI 校验。
+微软出品的课程仓库，按循序渐进的课时讲授 AI Agent 开发生命周期，覆盖设计、开发（基于 Microsoft Agent Framework）、评估、部署、生产托管、多智能体与 A2A 协议、语音 Agent、监控与 CI/CD 等主题。课程通过 Microsoft Foundry 调用 GPT-5 系列模型，多数课时含可运行样例；需要 Python 3.12+、Azure CLI，并提供 devcontainer/GitHub Codespaces 环境与模型退役周期说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 13 节课程覆盖 Agent 从设计到生产监控的全生命周期
-- 基于 Microsoft Agent Framework 与 Microsoft Foundry 运行示例
-- 提供 devcontainer 配置与 GitHub Codespaces 支持
-- CI 校验模型退役、依赖变更与仓库契约
+- 13+ 课时覆盖 Agent 设计、开发、评估、部署到生产监控全流程
+- devcontainer 配置含 Python 3.12、Node.js 22、Azure CLI、azd，支持 GitHub Codespaces
+- 每周 CI 校验样例可运行性，并在模型临近退役时告警
+- 支持 A2A 协议、MCP 工具箱与托管的语音 Agent 样例
 
 ## 适用场景
 
-- 系统学习 AI Agent 的构建与部署流程
-- 了解托管 Agent、MCP 工具箱与 A2A 协议的实践用法
-- 为团队搭建 Agent 评估与 CI/CD 流程提供参考
+- 从零系统学习构建和部署生产级 AI Agent
+- 了解 Foundry 托管 Agent、AKS 部署与 Agent 评估的实操
+- 为团队搭建 Agent 生产化与 CI/CD 流程提供参考
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a59ed658f945` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `708dbd7be292` · [字段定义](../../DATASET.md)*

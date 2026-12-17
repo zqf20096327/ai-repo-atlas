@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · 推送 2026-12-13 · [GitHub](https://github.com/gudaochangsheng/WaDi) · [官网](https://gudaochangsheng.github.io/WaDi-Page/) · 组织维护 · 中文 README
 
-**给科研/开发者：一步图像生成的扩散蒸馏训练框架**
+**面向视觉生成研究者的少步蒸馏框架 WaDi 与 LoRaD 适配器**
 
-CVPR 2026 论文的官方 PyTorch 实现：提出 LoRaD 低秩旋转适配器建模蒸馏中的权重方向变化，基于 VSD 构建 WaDi 一步蒸馏框架，把多步扩散模型（SD1.5/SD2.1/PixArt）蒸馏为一步生成器。在 COCO 2014/2017 上报告 FID 结果，可训练参数约为原 U-Net/DiT 的 10%，蒸馏模型支持可控生成、relation inversion 与高分辨率合成。提供 Hugging Face 在线 Demo、模型权重（HF/ModelScope）与本地训练/推理脚本，本地运行需 git clone 并安装依赖，推理用 GPU 训练环境。
+CVPR 2026 论文的官方 PyTorch 实现，并提出期刊扩展版。方法上分析蒸馏中权重方向变化大于范数变化且呈低秩结构，据此提出 LoRaD（低秩旋转矩阵适配器），与 VSD 结合构建 WaDi 蒸馏框架；图像侧仅训练约 10% 的 U-Net/DiT 参数，期刊版扩展到少步视频、因果非对称蒸馏（块因果注意力 + KV cache）与音视频联合蒸馏，覆盖 SD1.5/SD2.1/PixArt/Wan2.1/MiniMax-H3。提供在线 Demo、图像推理代码与各版本权重；视频训练代码标注为待发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ CVPR 2026 论文的官方 PyTorch 实现：提出 LoRaD 低秩旋转适配器建
 
 ## 能力要点
 
-- LoRaD 低秩旋转适配器建模权重方向变化
-- 基于 VSD 的一步蒸馏框架，~10% 可训练参数
-- 覆盖 SD1.5/SD2.1（U-Net）与 PixArt（DiT）
-- 提供浏览器在线 Demo 与 HF/ModelScope 权重下载
+- LoRaD：基于可学习低秩旋转矩阵的参数高效适配器
+- 发布 SD1.5/SD2.1/PixArt/Wan2.1/MiniMax-H3 权重与推理代码
+- 图像侧仅训练约 10% 的 U-Net/DiT 参数
+- 支持可控生成、relation inversion 与高分辨率合成
 
 ## 适用场景
 
-- 把多步扩散模型蒸馏成一步生成器以加速推理
-- 复现 CVPR 2026 论文的一步蒸馏训练与推理
-- 在可控生成、高分辨率合成等下游任务中使用蒸馏模型
+- 复现论文的少步蒸馏图像/视频生成实验
+- 在自己的扩散模型上做参数高效的蒸馏适配
+- 在浏览器中直接试用一步图像与四步音视频生成
 
 ## 场景标签
 
-`图像生成` `科研工具` `微调` · 领域:内容生成
+`图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L124: - We build **WaDi**, a weight direction-aware one-step distillation framework based on **VSD**.
-> L150: Motivated by this finding, we propose **LoRaD** (**Lo**w-rank **Ra**tation of weight **D**irection), a lightweight
-> L152: WaDi achieves **state-of-the-art FID** on **COCO 2014** and **COCO 2017** while using only **~10%** of the trainab
+> L190: **WaDi** is a weight direction-aware distillation framework for visual generation. Our analysis reveals that chang
+> L192: The conference version (CVPR 2026) covers one-step image synthesis. This journal version extends WaDi to **few-ste
+> L206: - ✅ Release image training and inference code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `2a8d7993c438` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b1a919ecdfa6` · [字段定义](../../DATASET.md)*

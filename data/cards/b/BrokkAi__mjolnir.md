@@ -2,9 +2,9 @@
 
 ⭐ 143 · Go · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
 
-**给多编码 Agent 用户统一管理会话、环境与配额的控制台**
+**多编码 Agent 的终端/Web 控制平面：持久会话与配额管理**
 
-Mjolnir 是一个 Rust 编写的终端仪表盘与后台服务，同时提供 Web UI，用于管理 Claude Code、Codex、Kimi Code 等多种遵循 Agent Client Protocol 的编码 Agent。支持持久会话（关闭终端后继续运行）、会话在账户/Agent/机器间迁移、Docker/Podman/SSH/EC2 等隔离运行环境、订阅配额监控、跨 Agent 任务委派、独立代码评审、HTTP API 与 `mj acp` 脚本化控制。默认会话状态通过托管分类器 Jev 识别，可在设置中关闭。
+Rust 编写的终端仪表盘与后台服务，基于 Agent Client Protocol 管理多个编码 Agent（Claude Code、Codex、Kimi Code、Grok Build、Muse Code、OpenCode、DSH、Antigravity）。会话可在本地、容器、SSH 主机或 EC2 运行，关闭终端后继续工作；支持会话跨账户/跨 Agent/跨机器迁移、多账户配额监控、子 Agent 委派、独立工作区隔离与推送前代码审查。默认通过托管分类器 Jev 判断 Agent 状态，可在设置中关闭。提供终端、桌面与 Web 三种界面，GPL-3.0-only 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Mjolnir 是一个 Rust 编写的终端仪表盘与后台服务，同时提供 We
 
 ## 能力要点
 
-- 会话脱离终端继续运行，可在账户、Agent、机器间迁移并带检查点验证
-- 每个会话可在本地、Docker/Podman 容器、SSH 主机或 EC2 上隔离运行
-- 监控多账户订阅配额与主机容量，触限会话可在重置后自动恢复
-- 提供终端与 Web UI、HTTP API 及供编辑器接入的 ACP 接口
+- 会话脱离终端持续运行，支持 detach/reattach 与检查点恢复
+- 每个会话可独立工作区隔离，避免相互干扰
+- 多账户配额视图，限额会话可在重置后自动恢复
+- 支持跨账户、跨 Agent、跨机器迁移会话
 
 ## 适用场景
 
-- 同时管理多个仓库、多个订阅下的编码 Agent 会话
-- 让长时间任务在离开电脑后继续运行并在需要时通知我
-- 在不同模型或账户之间迁移进行中的会话而不丢失进度
-- 提交前用独立的 reviewer Agent 检查代码
+- 同时管理多个仓库的多个编码 Agent 会话
+- 离开电脑后让编码任务继续运行
+- 用不同订阅账户监控各 Agent 的配额使用
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Mjolnir (`mj`) is a terminal dashboard and background service for Claude Code,
-> L6: Codex, Kimi Code, Grok Build, Muse Code, OpenCode, DSH, and Antigravity. Each session runs
-> L57:  API, or `mj acp` for editors.
+> L30: Running one agent in one terminal needs no help. Mjolnir is for when you have
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `252574551799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c1daa35d3067` · [字段定义](../../DATASET.md)*

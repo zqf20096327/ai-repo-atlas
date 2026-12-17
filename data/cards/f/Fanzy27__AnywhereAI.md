@@ -2,9 +2,9 @@
 
 ⭐ 160 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
 
-**自托管的个人 AI 工作区：统一调度多台设备上的编码 agent**
+**自托管个人 AI 工作台：统一调度多编码 Agent 并汇总审阅**
 
-AnywhereAI 是一个开源、自托管（Apache 2.0）的个人 agent 平台，由 Server 与多端客户端组成。它监视用户选定的邮件与聊天源（Gmail、Outlook、IMAP、飞书、Slack、Discord、Telegram、微信及自定义 HTTP 摄入端点），将任务经 Chief 与 Project Bot 分派到各电脑和 SSH 服务器上的编码 agent，完成的工件以验收卡片形式回到统一 Inbox 审阅。项目、待办、日历、笔记以纯 Markdown 文件为唯一事实来源，Postgres 与 pgvector 仅作搜索与同步索引；支持桌面（macOS/Windows/Linux）、iOS/Android 客户端与 24/7 服务器部署。
+开源、自托管的个人 agent 平台，由 Server（建议部署在 24/7 Linux 主机）与多端客户端（macOS/Windows/Linux/iOS/Android）组成。机制：按层级将会话路由到 Chief 与 Project Bot，再分发到本机或 SSH 服务器上的编码 agent（开箱适配 6 种，含 Claude Code、Codex 等）；完成的任务以验收卡形式回到集中 Inbox 审阅；笔记、日程、待办以纯 Markdown 文件为唯一事实源同步存储，Postgres/pgvector 仅作索引；支持 Gmail/IMAP/飞书/Slack/微信等来源的只读监控与自定义 ingest 接入。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AnywhereAI 是一个开源、自托管（Apache 2.0）的个人 agent 平台，�
 
 ## 能力要点
 
-- 开箱适配 6 个编码 agent（Claude Code、OpenAI Codex、Cursor、Antigravity、DSH、CodeBuddy），理论上兼容 ACP 协议的 CLI agent
-- 统一 Inbox 验收机制：agent 不可直接勾销待办，须提交含报告/截图/文件的验收卡片供审批
-- 纯 Markdown vault 为事实来源，5 层校验门、变更集一键撤销、sealed/ 目录对 agent 隔离
-- 支持桌面、移动、SSH 多机 relay 及每源分级自主权（L1 确认/L2 仅记录/L3 结构化更新）
+- 开箱适配 6 种编码 agent，其他实现 ACP 协议的 CLI agent 理论兼容
+- 分层会话路由：Chief 与 Project Bot 分发任务至多台机器/SSH 服务器
+- 集中 Inbox 审阅：agent 不可直接勾销待办，交付物以验收卡呈现
+- 纯 Markdown vault 为事实源，编辑经 5 层校验并支持一键 Undo
 
 ## 适用场景
 
-- 把邮件/群聊中的任务自动路由到对应项目的编码 agent
-- 在手机上审批 agent 在 GPU 服务器上完成的工作
-- 将现有 Obsidian vault 迁入并与 agent 共享的同步笔记库
-- 在一处管理多台电脑上并行的多个 agent 会话
+- 在多台电脑和 SSH 服务器上统一管理多个编码 agent 会话
+- 把邮件与聊天中的任务自动路由给对应项目 bot 并集中验收
+- 用 Markdown 库让人与 agent 共享笔记、日程与项目上下文
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ AnywhereAI 是一个开源、自托管（Apache 2.0）的个人 agent 平台，�
 
 ## 证据(README 行号)
 
-> L16:  AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents.
-> L99: - **6 tested work agents out of the box.** Adapted and tested with **Claude Code, OpenAI Codex, Cursor, Antigravity
-> L150: |**Desktop Client (macOS / Windows / Linux)**|Install on every computer where you work or run agents (all connect 
+> L17:  AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents.
+> L100: - **6 tested work agents out of the box.** Adapted and tested with **Claude Code, OpenAI Codex, Cursor, Antigravit
+> L150: |**Server**|**Recommended on a 24/7 Linux server** (VPS / cloud box / always-on home host); you can also use the l
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `214e491a38f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `db83660917ed` · [字段定义](../../DATASET.md)*

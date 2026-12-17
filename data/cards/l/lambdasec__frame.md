@@ -2,9 +2,9 @@
 
 ⭐ 145 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/lambdasec/frame) · [官网](https://lambdasec.github.io/) · 组织维护
 
-**面向开发者的开源 SAST 扫描器：一处覆盖代码、依赖、密钥与 AI 调用**
+**面向现代应用的统一开源 SAST 安全扫描工具**
 
-基于数据流追踪与求解器（分离逻辑引擎，Z3）验证的静态应用安全测试工具，扫描范围覆盖五种语言的代码、11 个生态的依赖可达性、密钥（含 git 历史）、IaC（Kubernetes/Dockerfile/Terraform/CloudFormation）、容器镜像与 AI 应用（提示注入、MCP）。每条发现以求解器证明而非模式匹配，修复可通过可运行测试验证。通过 pip 安装，可离线运行；可选 LLM 层支持任意 OpenAI 兼容端点，规则与公告以公开数据集形式发布。
+以 Python 包发布的静态/动态安全分析工具，通过跟踪攻击者数据在代码中的流向并使用 Z3 求解器证明可达性来报告漏洞。扫描范围覆盖代码（5 种语言、121 个框架包）、依赖（OSV 离线匹配）、密钥（含 git 历史）、基础设施（Kubernetes/Terraform/CloudFormation）、容器、AI 应用（prompt injection、MCP）与运行中的应用。可选 LLM 层支持任意 OpenAI 兼容端点用于业务逻辑类缺陷的检测、分诊与修复建议，输出 SARIF/JSON/Markdown 等格式，可离线运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 数据流跨文件追踪，发现由 Z3 求解器证明，附带可运行复现测试
-- 扫描代码、依赖、密钥、IaC、容器与 AI 调用（提示注入、MCP 元数据）
-- 可选 AI 层适配任意 OpenAI 兼容模型（本地或托管），用于检测增强、分诊与修复建议
-- 规则包与公告库作为版本化公开数据集发布，支持气隙环境锁定
+- 五语言跨文件污点分析，100+ 漏洞类型，Z3 求解器证明可达性
+- 依赖按可达性排序匹配 OSV，支持 SBOM/VEX 与自动升级验证
+- AI 应用安全：prompt injection、模型输出到 sink、MCP 工具元数据
+- 可选 LLM 层支持任意 OpenAI 兼容模型，含本地端点
 
 ## 适用场景
 
-- 在 CI 中只对求解器证明的发现执行失败阻断
-- 按可达性排查依赖漏洞并自动升级、重新锁定
-- 检测授权缺失、业务逻辑缺陷与 git 历史中的密钥泄漏
-- 扫描 AI 应用中的提示注入与 MCP 工具元数据攻击
+- 在 CI 中只对已被证明的发现阻断流水线
+- 扫描依赖并判断攻击者数据是否真的到达脆弱函数
+- 检测 AI 应用中的 prompt injection 与 MCP 工具隐藏指令
+- 对运行中的应用做带认证的授权测试与漏洞复现
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L11: Frame finds vulnerabilities by **following attacker data through your code**, across functions, files and layers, a
-> L34: - **Runs on open models, local or hosted**: an optional LLM layer adds recall for business-logic and authorization 
-> L40: pip install "frame-security[scan]"
+> L58: - **Runs on open models, local or hosted**: an optional LLM layer adds recall for business-logic and authorization 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `82b553451c6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f839d9db445c` · [字段定义](../../DATASET.md)*

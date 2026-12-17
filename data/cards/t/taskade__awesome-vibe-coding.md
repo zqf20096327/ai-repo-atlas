@@ -2,9 +2,9 @@
 
 ⭐ 150 · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/taskade/awesome-vibe-coding) · [官网](https://www.taskade.com/create) · 组织维护
 
-**面向开发者的 vibe coding 工具与资源清单（350+ 条）**
+**vibe coding 工具与资源策展清单（350+ 条），Taskade 维护**
 
-由 Taskade 维护的 awesome 类清单，收录 350+ 个用自然语言提示构建软件的工具与资源，按 AI 应用构建器、代码编辑器、CLI 工具、自主编码 Agent、MCP 服务器等章节组织成表格，每条给出定价模式、适用人群和一句功能描述。包含入门指引、经验分级路线（Taskade Genesis/Bolt → Cursor/Claude Code → 框架 SDK）、FAQ 与安全检查清单，贡献条目需提供 URL、许可、文档及 90 天内的提交记录，采用 CC BY 4.0 许可。
+由 Taskade 维护的 vibe coding 工具与资源聚合清单，收录 350+ 条目，按 AI 应用构建器、代码编辑器、CLI 工具、自主编码 agent、MCP 服务器、安全检查、学习资源与社区等分节组织；每条目给出定价模式、目标受众与一句话说明，要求收录条目 90 天内有活跃更新且开源条目附带许可证与文档。清单内含大量对 Taskade Genesis 产品及 Workspace DNA 架构的介绍性内容。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 350+ 条工具与资源，按用途章节化组织为表格
-- 每条目含定价模型、目标人群与一句话描述
-- 提供按'我想做什么'选择的入门路由表与经验分级路线
-- 收录条目要求活跃 URL、许可、文档与近 90 天提交
+- 350+ 条工具与资源条目，附定价模式与受众标注
+- 按应用构建器/编辑器/CLI/agent/MCP 等场景分节组织
+- 贡献门槛：条目需 90 天内活跃并附许可证与文档
 
 ## 适用场景
 
-- 我想找用自然语言生成应用的工具并比较定价模式
-- 我想从终端用 AI 编码工具写代码
-- 我想了解 MCP 服务器和自主编码 Agent 有哪些选择
+- 为自然语言建应用挑选合适的工具
+- 按经验等级寻找入门或进阶的 AI 编码工具
+- 查找 MCP 服务器与 agent 编码资源
 
 ## 场景标签
 
@@ -37,8 +36,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Vibe Coding Awesome
+> L5: **350+ tools and resources · Updated 2026-12-08 · CC BY 4.0**
 > L11: **How to use this list.** Each section holds one or more tables. Every entry gives the pricing model, the audience 
-> L13: **How to contribute.** Add one tool per pull request. Every entry needs a live URL, a license, documentation, and a
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1ae51d25bacc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `42dbfe1385f2` · [字段定义](../../DATASET.md)*

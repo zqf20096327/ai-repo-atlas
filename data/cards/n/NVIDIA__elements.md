@@ -2,9 +2,9 @@
 
 ⭐ 125 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
 
-**面向 AI 工厂/机器人/自动驾驶的 NVIDIA 设计系统与 UI Agent 工具集**
+**面向 AI 工厂/机器人/自动驾驶的 UI SDK 与 agent 工具包**
 
-NVIDIA 维护的设计系统仓库：包含核心 UI 组件库（Web Components，支持 React/Angular/Vue 等）、主题库、CSS 工具与 starter 应用，用于构建 AI/ML 工厂、自动驾驶与机器人操作界面。Agent 相关部分：CLI 与 MCP 向终端和 AI 助手暴露组件 API、tokens、示例与校验，可通过 skills CLI 安装 Elements agent skill。开发采用 pnpm monorepo，依赖 mise 管理工具链（Node.js、pnpm、Go、Git LFS 等），完整 CI 需安装 Go 1.26.x。
+NVIDIA Elements 是一套 UI SDK 与面向 agent 的开发者工具集：以 Web Components 形式提供设计系统组件，可在 React、Angular、Vue、Svelte、Lit 及纯 HTML 等多种框架与混合技术栈中运行。仓库含 starters、core 组件库、themes、styles 等多个子项目，并配有 CLI 与 MCP server，向终端和 AI 助手暴露组件 API、tokens、示例、导入校验与安装流程；通过 mise + pnpm 统一管理工具链，使用 Semantic Release 自动化发布。README 主要面向贡献者描述开发与 PR 流程。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ NVIDIA 维护的设计系统仓库：包含核心 UI 组件库（Web Components�
 
 ## 能力要点
 
-- Web Components 框架无关，可运行于 React/Angular/Vue/Svelte/Lit/纯 HTML
-- CLI 与 MCP 暴露组件 API、tokens、示例与校验给 AI 助手
-- 主题库与 CSS 工具库配套
-- 提供标准化 starter 应用套件
+- CLI 与 MCP 将组件 API、tokens、示例、校验与设置暴露给终端和 AI 助手
+- 框架无关：Web Components 支持 React/Angular/Vue/Svelte/Lit/纯 HTML/服务端模板
+- 包含 starters、core、themes、styles 等子项目的 monorepo 结构
+- 提供 skills 安装命令与 lint 静态分析指导
 
 ## 适用场景
 
-- 为 AI 基础设施或机器人控制台搭建操作界面
-- 让 AI 编码助手通过 MCP 获取组件规范与示例
-- 跨框架项目中复用统一的 NVIDIA 风格设计系统
+- 为 AI/ML 工作负载构建运维操作界面
+- 搭建自动驾驶工具与机器人控制台 UI
+- 让 AI 助手读取组件 API 与用法定义
 
 ## 场景标签
 
- · 领域:前端/设计系统（AI 基础设施方向）
+ · 领域:开发者工具/UI 设计系统
 
 ## 证据(README 行号)
 
-> L3: NVIDIA Design System and UI Agent Harness for AI/ML Factories, Robotics, and Autonomous Vehicles.
 > L5: - **Agent-ready tooling:** CLI and MCP expose component APIs, tokens, examples, imports, validation, and setup to te
 > L7: - **Built for AI infrastructure:** Operational UI for AI/ML workloads, autonomous vehicle tools, and robotics consol
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6b6391355007` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `158966c79c9a` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 147 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
 
-**Svelte 5 的 Markdown/HTML 渲染器组件，面向流式 AI 输出**
+**Svelte 5 的 Markdown/HTML 渲染组件，面向 AI agent 流式输出**
 
-Svelte 5 组件库，用 HTMLParser2 + Marked 解析 Markdown 与混合 HTML 并渲染为 Svelte 组件。为流式 LLM 输出设计：增量解析与 LRU token 缓存、writeChunk 支持乱序分片重组、流式过程中持续执行 URL 与属性消毒（协议白名单、去除 on* 事件处理器）。提供 renderer 映射、Svelte 5 snippet 内联覆写、自定义 HTML 标签路由到自定义组件，以及 allow/exclude 辅助函数。要求 Svelte 5 与 Node.js 22+。
+为 Svelte 5 提供的 Markdown 与 HTML 渲染组件库，基于 HTMLParser2 与 Marked 解析，默认启用 URL 协议白名单与 on* 属性剥离的安全处理。针对 AI agent 输出场景提供增量解析与 LRU token 缓存的流式渲染、乱序数据包的 writeChunk 组装，以及将 markdown 与 HTML 混合渲染的能力；支持自定义 renderer、Svelte 5 snippet 内联覆盖、任意自定义 HTML 标签渲染及 Shiki/TanStack Highlight 语法高亮（可 tree-shaking）。要求 Svelte 5 与 Node.js 22+，通过 npm 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ Svelte 5 组件库，用 HTMLParser2 + Marked 解析 Markdown 与混合 HTML 并
 
 ## 能力要点
 
-- LLM 流式渲染：增量解析 + LRU token 缓存，writeChunk 支持乱序/迟到分片
-- 默认 XSS 消毒：javascript: 协议拦截与 on* 处理器剥离，流式期间同样生效
-- 完整 TypeScript 类型与 Svelte 5 runes 兼容
-- 支持 KaTeX 等 Marked 扩展及可选语法高亮（Shiki/TanStack）
+- 流式增量解析与 LRU token 缓存，支持乱序/迟到数据包的 writeChunk 组装
+- 默认 XSS 安全处理：协议白名单与 on* 处理器剥离，流式过程中同样生效
+- 支持自定义 HTML 标签（如 <thinking>）路由到自有组件，snippet 优先级高于组件 renderer
+- 可选语法高亮引擎（Shiki/TanStack Highlight），从核心包 tree-shaken
 
 ## 适用场景
 
-- 在 Svelte 应用中渲染 ChatGPT/Claude Code 等 agent 的流式 Markdown 输出
-- 渲染 agent 产出的混合 Markdown+HTML 内容并防止 XSS
-- 将 <tool-call>、<thinking> 等自定义标签路由到自定义组件
+- 在 Svelte 应用中渲染 Claude Code、Codex 等 agent 的 markdown+HTML 流式输出
+- 对 LLM 输出中的自定义标签（如 tool-call、thinking）映射到自有组件
+- 按 allow/deny 策略限制可渲染的 HTML 标签与 markdown 元素
 
 ## 场景标签
 
- · 领域:前端组件/LLM 应用开发
+ · 领域:前端开发/AI 应用 UI
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `09c0acc84bf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `206b266f7149` · [字段定义](../../DATASET.md)*

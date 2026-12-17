@@ -2,15 +2,15 @@
 
 ⭐ 113 · TeX · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
 
-**支持英语与波斯语关键字的通用系统编程语言及编译器**
+**支持英语/波斯语关键词的通用与系统编程语言及编译器**
 
-Salam 是一门静态类型、可编译的通用与系统编程语言，内置 DSL（page: 块编译为 HTML/CSS/JS）。编译器提供五种代码生成方式：LLVM、C、原生机器码、JavaScript 和字节码 VM 解释执行；支持 --platform 指定 web/android/ios/linux/macos/windows 等目标。语言可用英语与波斯语两套关键字编写，面向初学者与波斯语使用者。提供 shell/PowerShell 安装脚本、VS Code 及 11 个编辑器扩展，并带伊朗镜像 CDN 加速下载。编译器与标准库以 Salam 自举实现。
+Salam 是静态类型编译型语言，含内建 DSL，编译器、标准库与工具链均用 Salam 自身实现（自举）。提供五种代码生成方式：LLVM、C 后端、自有 native 后端、JavaScript 输出和字节码 VM/树遍历解释器；`page:` 块编译为 HTML/CSS/JS，并支持 web/桌面/移动多平台目标。关键词有英语与波斯语两套，面向波斯语使用者与初学者。安装提供 shell/PowerShell/bat 脚本与伊朗镜像源，VS Code 官方扩展及 11 个编辑器集成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Salam 是一门静态类型、可编译的通用与系统编程语言，内置 D
 
 ## 能力要点
 
-- 五种后端：LLVM、C、原生、JavaScript、字节码 VM
-- 英语与波斯语双语关键字，11 个编辑器语法高亮扩展
-- page: 块编译为 HTML/CSS/JS，一次编写多平台输出
-- 内置伊朗镜像 CDN，下载失败自动回退 GitHub 并校验 sha256
+- 五种生成器：LLVM、C、native、JavaScript、字节码 VM 解释器
+- 英语与波斯语双语关键词包，编辑器高亮由编译器词表生成
+- 自举实现：编译器与标准库用 Salam 编写并自我构建
+- 自建 CDN 镜像（cdn.salamlang.ir）供受限网络下载，带 sha256 校验
 
 ## 适用场景
 
-- 用母语（波斯语/英语）编写系统级程序
-- 一份 page: 代码构建 web、桌面与移动端应用
-- 从零学习编程的入门语言
+- 波斯语使用者用母语关键词编写程序
+- 同一份 page: 代码构建 web、桌面与移动应用
+- 通过字节码 VM 在无 C 工具链环境直接运行程序
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Salam 是一门静态类型、可编译的通用与系统编程语言，内置 D
 
 > L5: Salam is a general-purpose and systems programming language designed for efficient software development, featuring a
 > L172: Salam is statically typed and compiled. It has **five generators**, each one
-> L42: - 🌍 **Localized for Persian Speakers**: Write and read code in your native language.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a93022fc3189` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `1b7800cca178` · [字段定义](../../DATASET.md)*

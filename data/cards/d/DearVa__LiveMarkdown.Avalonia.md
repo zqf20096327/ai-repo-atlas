@@ -1,10 +1,10 @@
 # DearVa/LiveMarkdown.Avalonia
 
-⭐ 191 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护
+⭐ 191 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护 · 中文 README
 
-**面向 LLM 流式输出的 Avalonia 实时 Markdown 渲染控件库**
+**给 Avalonia 应用提供的实时 Markdown 流式渲染控件**
 
-为 Avalonia 应用提供 Markdown 渲染控件，通过 ObservableStringBuilder 的变更事件增量更新可视化树，面向需要动态更新文本的场景，尤其是流式接收大模型输出的应用。基于 Markdig 解析，通过可选 NuGet 包扩展 LaTeX（RaTeX）、SVG 与 Mermaid 图表渲染；支持代码高亮（TextMateSharp）、表格、图片异步加载与缓存、文本搜索高亮及流式文字淡入动画。库本身不含模型调用，AI 相关性体现在其目标用途。
+面向 Avalonia 桌面应用的 Markdown 渲染控件库，通过 ObservableStringBuilder 事件增量更新视觉树，实现流式内容的实时渲染，定位场景为大模型输出的动态展示。功能覆盖表格、代码块语法高亮（TextMateSharp）、异步图片加载、跨元素文本选择、文本搜索高亮，LaTeX、SVG、Mermaid 图表通过可选 NuGet 子包启用；渲染管线可注册自定义节点扩展。提供流式文本淡入动画配置，暂不支持 HTML。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 增量式实时渲染，适配流式接收大模型输出的场景
-- 可选扩展包支持 LaTeX 数学公式与 Mermaid 图表（流程图/时序图/类图等）
-- 图片异步加载，支持内存/文件缓存与 HTTP 新鲜度头
-- 可扩展的 Markdown 管线：注册自定义节点与生命周期钩子
+- 基于事件增量更新的实时流式 Markdown 渲染
+- LaTeX/RaTeX 数学公式与 24 种 Mermaid 图表原生渲染（可选子包）
+- 代码块语法高亮（TextMateSharp）与异步图片加载（在线/本地/avares）
+- 可扩展的 Markdown 管线与自定义节点注册
 
 ## 适用场景
 
-- 在聊天应用中实时渲染 AI 流式返回的 Markdown 回复
-- 桌面应用中展示含公式、图表、代码高亮的技术文档
-- 需要文本可选、可搜索的 Markdown 查看界面
+- 在 Avalonia 聊天应用中流式渲染 LLM 输出
+- 渲染含公式和图表的技术文档界面
+- 给 Markdown 内容加搜索高亮与可选中文本
 
 ## 场景标签
 
- · 领域:开发工具/UI 组件
+ · 领域:开发者工具/UI 组件
 
 ## 证据(README 行号)
 
+> L5: **High performance, real-time Markdown renderer for AI/LLM**
 > L18: `LiveMarkdown.Avalonia` is a High-performance Markdown viewer for Avalonia applications.
-> L19: It supports **real-time rendering** of Markdown content, so it's ideal for applications that require dynamic text
 > L20: updating, **especially when streaming large model outputs**.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `27ce5d9d23bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `594b660b30e0` · [字段定义](../../DATASET.md)*

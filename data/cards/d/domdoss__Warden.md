@@ -2,9 +2,9 @@
 
 ⭐ 175 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
 
-**本地桌面个人 AI 助理：本地+云混合模型执行日常操作**
+**本地优先的桌面个人 AI 助手，可直接操作电脑**
 
-Warden 是一个运行在用户桌面上的个人 AI 助理应用，通过 Ollama 运行本地模型处理快速、私有任务，并调用云端模型处理更重的工作，两者在单一对话中混合使用。它执行 shell 命令、控制鼠标键盘、驱动真实浏览器、收发邮件、管理日历，并可编辑和重启自身源代码；README 明确声明无沙箱与容器隔离，模型错误或提示注入可能造成与用户终端权限相当的任意操作。采用多 seat 架构：主 seat 直接执行多数任务，仅将邮件/日程、重代码、审计等移交给子 agent，后台任务通过 inbox 与确定性 churn detector 管理。
+Warden 是一个运行在本机的个人 AI 助手（dockbox.dev 的 fork），采用"座位"架构：一个主 LLM 负责应答并直接执行浏览器、桌面、shell、文件等操作，把邮件日历、重型代码等移交专属座位。本地推理默认由 Strata 引擎承担，Ollama 服务 toolcall 与嵌入模型，云端模型可按角色混入。README 以显著警告声明无沙箱、与用户同权限运行并可视风险自负；后台子代理任务通过确定性 churn 检测器与按需监督（非自动 watchdog）管理，结果经收件箱回传并自动续链。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ Warden 是一个运行在用户桌面上的个人 AI 助理应用，通过 Ollam
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 Ollama 模型与云端模型在同一对话中混合路由
-- 多 seat 架构：主 seat 自行执行浏览器/桌面/shell 任务，按 WHAT brief 移交子 agent
-- 确定性 churn detector 检测只读调用循环并注入 commit nudge
-- 后台任务 inbox 与失败自动重委托机制
+- 座位架构：单一主 LLM 直接执行浏览器/桌面/shell，按职责移交专属座位
+- 本地优先：Strata 引擎运行主模型，Ollama 服务 toolcall 与嵌入模型，云模型按角色混入
+- 默认座位模型为 35B MoE（3B 激活参数），小模型可监督大模型
+- 后台任务经确定性 churn 检测器提醒、收件箱回传并自动重试/续链
 
 ## 适用场景
 
-- 在个人桌面机上通过对话让 agent 代替操作浏览器、文件和 shell
-- 本地模型处理私密任务、云端模型处理重任务的混合使用
-- 长任务的委托与后台运行、完成结果统一汇报
+- 在个人电脑上运行一个能操作浏览器、终端和文件的本地 AI 助手
+- 混合使用本地与云端模型处理不同复杂度的任务
+- 让后台子代理自动执行多步骤长任务并汇报结果
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Warden 是一个运行在用户桌面上的个人 AI 助理应用，通过 Ollam
 
 ## 证据(README 行号)
 
-> L27: Warden is an AI agent with **the same access as your user account**. It executes shell commands, moves your mouse a
-> L37: Warden is a personal AI assistant that lives on your desktop. It runs local models through Ollama for fast, private
+> L43: Warden is a personal AI assistant that lives on your desktop. It is **local-first and cloud-friendly**: local model
+> L49: A single LLM — **Warden**, the captain's first officer — runs the show, and it is the only thing you talk to. It bo
+> L71: This is the counterintuitive part: the seat can be a model with very few *active* parameters, and that's by design.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `7f92443b3ded` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3a00f53c9449` · [字段定义](../../DATASET.md)*

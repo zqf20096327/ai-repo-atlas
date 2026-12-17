@@ -2,9 +2,9 @@
 
 ⭐ 164 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sohaibt/product-mode) · [官网](https://sohaibthiab.me/product-mode/) · 个人维护
 
-**给编码 agent 注入产品判断力的 CLAUDE.md/AGENTS.md 指令集**
+**为用编码 agent 的 PM 与工程团队提供产品判断准则的指令文件**
 
-一组 MIT 许可的指令文件（CLAUDE.md/AGENTS.md），可直接放入使用 Claude Code、Cursor、Codex 等编码 agent 的项目，向 agent 注入七条产品原则：问题框定、假设显性化、最小可行变更、权衡命名、以结果定义完成、上线前埋点、决策日志；另含五问预检清单与可跳过严谨流程的判定表。可选的 npm CLI 提供交互式 checklist/decision 命令、trivial 变更检测与三个 slash 命令，产物保存在 .product-mode/ 目录。面向 PM+工程混合团队与独立创始人。
+提供一份可放入项目的 CLAUDE.md / AGENTS.md 指令文件，内容为 7 条产品原则（问题框定、假设显性化、最小变更、取舍说明、以结果定义完成、上线前埋点、决策日志），外加 5 问 pre-flight 清单与豁免规则表，灵感来自 Karpathy 的观察。通过 curl 下载或手动合并使用，另有可选 Node CLI（npm 安装，需 Node 20.19+），提供 checklist、decision、trivial 等命令并向 agent 聊天安装 /preflight、/decision、/product-review 斜杠命令。文件不知道用户的具体业务，缺失证据需自行补充。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 七条产品原则指令文件，drop-in 兼容 CLAUDE.md/AGENTS.md 格式
-- 可选 npm CLI：checklist、decision、trivial 变更检测
-- init 安装 /preflight、/decision、/product-review 三个 agent slash 命令
-- 自带六个评估用例与 Node 20.19/22/24 的 CI 测试
+- 7 条产品原则 + pre-flight 清单 + 何时可跳过严谨流程的判定表
+- 可选 CLI 生成并保存清单与决策记录到 .product-mode/ 目录
+- 向 Claude Code/Codex/Cursor 安装 /preflight、/decision、/product-review 斜杠命令
+- /product-review 按七原则检查计划、代码变更或仓库并只读输出缺口
 
 ## 适用场景
 
-- AI 辅助开发前让 agent 先做问题框定与范围裁剪
-- 团队把预检清单和决策记录沉淀到仓库供后续 agent 读取
-- 用 trivial 检测判断小改动可否跳过完整流程
+- 让 Claude Code/Cursor 在写代码前先做问题框定与范围收敛
+- 团队用决策日志避免重复犯错
+- 独立开发者给自己加防范围蔓延的护栏
+- 检查开发计划是否符合最小变更与可衡量结果原则
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: **Give your coding agent product judgment before it starts building.**
 > L7: Free, MIT-licensed instructions for framing the problem, cutting scope, naming tradeoffs, and defining success. A dr
-> L101: The instruction files work on their own. The CLI provides interactive commands that save checklists and decision l
+> L103: The instruction files work on their own. The CLI provides interactive commands that save checklists and decision l
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `f65588abad02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `98a5e40085a9` · [字段定义](../../DATASET.md)*

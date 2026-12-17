@@ -2,9 +2,9 @@
 
 ⭐ 173 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Nayjest/lm-proxy) · 个人维护
 
-**面向开发者的 OpenAI 兼容多提供商 LLM 代理网关**
+**统一多家 LLM 提供商与本地推理的 OpenAI 兼容 HTTP 网关**
 
-基于 Python/FastAPI 的轻量 HTTP 代理服务，将 OpenAI、Anthropic、Google（Vertex AI / AI Studio）及本地 PyTorch 推理统一到单一 OpenAI 兼容 API 端点，可作为 Python 库或独立服务运行。机制包括按模型名通配符的动态路由、实时 token 流式传输、虚拟 API Key 与上游 Key 分离管理、用户组访问控制与外部 OIDC 验证（Keycloak/Auth0/Okta），支持 TOML/YAML/JSON/Python 配置及官方 Docker 镜像。需 Python 3.11+，Anthropic/Google 连接器为可选依赖安装。
+基于 Python 与 FastAPI 构建的 HTTP 代理服务器，将 Google、Anthropic、OpenAI 等云端提供商与本地 PyTorch 推理统一到单一 OpenAI 格式 API 端点。支持按模型名通配符模式动态路由请求、实时 token 流式输出、虚拟 API 密钥管理与分组访问控制（可对接 Keycloak/OIDC 校验），配置文件支持 TOML/YAML/JSON/Python，可通过 pip 安装作为 Python 库导入或以独立服务运行，官方提供 Docker 镜像与 Docker Compose 示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 OpenAI 兼容端点统一接入 OpenAI/Anthropic/Google/本地 PyTorch 推理
-- 按模型名通配符的动态路由与随机负载均衡
-- 虚拟 API Key 与上游 Provider Key 分离，支持用户组粒度访问控制
-- 可作为 Python 库或独立 HTTP 服务/Docker 容器运行
+- 按模型名模式（通配符）将请求路由到不同提供商
+- 虚拟 API 密钥与用户分组访问控制，支持外部 HTTP 校验（Keycloak/OIDC）
+- TOML/YAML/JSON/Python 四种配置格式与 env: 环境变量引用
+- 可作为 Python 库导入或独立 HTTP 服务运行，支持负载均衡配置示例
 
 ## 适用场景
 
-- 不改客户端代码即可在云提供商与本地模型间切换
-- 团队内按用户组分配可用模型与配额
-- 通过 OIDC（Keycloak/Auth0/Okta）令牌做 API 鉴权
+- 不改客户端代码切换云端提供商与本地模型
+- 为团队按分组分配不同模型的访问权限与配额
+- 在多个上游服务间做简单负载均衡
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3:  Lightweight, OpenAI-compatible HTTP proxy server / gateway unifying access to multiple Large Language Model provide
 > L15: Built with Python, FastAPI and MicroCore, **LM-Proxy** seamlessly integrates cloud providers like Google, Anthropic
-> L17: It works as a drop-in replacement for OpenAI's API, allowing you to switch between cloud providers and local models
+> L27: - **Dynamic Routing**: Route requests to different LLM providers based on model name patterns
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `ae34ef8ddaf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb611fbfc9ac` · [字段定义](../../DATASET.md)*

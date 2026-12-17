@@ -2,15 +2,15 @@
 
 ⭐ 192 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
 
-**为 Codex Agent 提供的照片转艺术风格技能集**
+**给 AI agent 用的 71 款照片转艺术风格技能包**
 
-面向 OpenAI Codex 的可安装视觉风格 Skill 仓库：每个风格为独立目录，Agent 通过安装 URL 按需下载单个 Skill，用户选择风格、提交照片后由 Agent 产出成品设计图，无需提示词工程或参数调节。风格按人像、儿童、合影海报、宠物、通用五类组织，每个条目给出调用名与适配照片建议。工具链 MIT、视觉内容非商业许可；提供在线试用站点与中英文档。
+面向 OpenAI Codex 等 agent 的视觉风格 Skills 集合：用户选定风格、提交照片，agent 按 Skill 指令生成成品图，无需提示词工程或参数调整。71 个风格各自独立目录、可单独安装（提供 GitHub 子目录 URL，agent 端拉取对应 Skill），按人像、儿童、风景等主题组织并给出照片适配建议。工具部分 MIT 许可，视觉内容为非商业许可；另有在线试用站点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 62 个独立可安装的视觉风格 Skill，按需下载单个目录
-- 通过 $call-name 命令在 Codex 任务中调用，首次交互展示欢迎卡
-- 按照片类型组织风格索引并给出适用照片建议
-- 提供在线试用站点（style.abdc.online）
+- 71 个可单独安装的视觉风格 Skill，按主题分类并标注适用照片类型
+- 以 $call-name 命令在 agent 任务中调用，首次回合带欢迎卡片
+- 每个风格位于隔离目录，安装时仅下载所选 Skill
+- 工具链 MIT 许可、视觉内容非商业许可，双语文档
 
 ## 适用场景
 
-- 把自拍或人像照片转成漫画/贴纸/海报风格作品
-- 把宠物照片转成简笔画或蜡笔风格图
-- 把合影、街拍转成电影质感或游戏封面海报
-- 为 Agent 按需安装特定视觉风格能力
+- 把日常自拍、宠物照转成漫画、蜡笔、电影剧照等风格图
+- 在 Codex 中按需装一个风格 Skill 处理单张照片
+- 为社交媒体内容批量生成风格化头像与海报
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L12:  71 individually installable visual style Skills ·
 > L20: > **For AI Agents**: This repository provides modular, production-ready visual style Skills for OpenAI Codex. The u
-> L5:  Pick a style, send a photo, get a finished artwork. No prompt engineering, no parameter tuning.
+> L22: > - **Available Skills**: See the All styles directory below, organized by subject with style names, invocation slu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `dd172d6ab989` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `831d375437f8` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # devlint/GitWand
 
-⭐ 205 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 组织维护
+⭐ 205 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 个人维护
 
-**原生 Git 客户端：确定性冲突自动解决与 AI 辅助工作流**
+**桌面 Git 客户端：确定性引擎自动解冲突，AI 功能可选**
 
-基于 Tauri 2 与 Vue 3 的桌面 Git 客户端，覆盖暂存、提交、分支、推送/拉取等日常工作流；核心是冲突解决引擎，按模式注册表（12 个模式、8 个自动应用）自动处理琐碎冲突，其余以完整 trace 呈现给用户。自 v1.3 起 AI 参与分支命名、PR 撰写、hunk 级审查、语义 squash 与自然语言提交搜索；v2.8 起支持 MCP Agent Sessions 与集成终端中的 Claude Code/Codex 标签页。提供 macOS/Linux/Windows 安装包与 winget 安装。
+基于 Tauri 2 + Rust + Vue 3 的本地优先 Git 桌面客户端，覆盖 macOS/Linux/Windows。日常功能包括变更暂存、Git Tree 历史视图、堆叠分支、PR 评审（支持六个代码托管平台）、worktree 环境管理与多仓库收件箱。核心机制是确定性冲突解决引擎：12 个模式中 8 个自动应用，仅剩需人工决策的 hunk 留给用户，并附置信度与决策轨迹。同一引擎以库、CLI、MCP server 与 VS Code 扩展分发。AI 功能全部可选，须用户显式选择提供方，非本地端点需批准。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 冲突解决引擎：12 个模式注册表，8 个自动应用，每个 hunk 携带 ConfidenceScore
-- 跨 GitHub/GitLab/Bitbucket/Azure DevOps/Gitea/Forgejo 的 PR 浏览与内联审查
-- Agent Sessions（MCP）与集成终端中的 claude/codex 标签页，可在隔离 worktree 中运行 AI 任务
-- Git Tree 主视图以 SVG 渲染分支拓扑 DAG
+- 8 个确定性模式自动解 trivial 冲突，复杂 hunk 交还用户并附解释
+- Conflict Predictor 用 git merge-tree 预演合并
+- 桌面、CLI、@gitwand/core 库、MCP server、VS Code 扩展五种形态
+- AI 端点须逐个批准，CLI agent 以受限权限运行
 
 ## 适用场景
 
-- 日常 Git 操作：暂存、提交、分支、推送/拉取与合并预览
-- 合并前预判冲突结果，自动解决琐碎冲突、手动处理其余
-- 在一个应用内完成多 forge 的 PR 创建与代码审查
-- 在隔离 worktree 中一键启动 AI 编码任务并合并回结果
+- 合并/rebase 时让工具自动处理无需决策的冲突
+- 在图形界面完成六个托管平台的 PR 评审与合并
+- 为 AI agent 创建隔离 worktree 并在完成后合回
+- 多仓库场景集中查看待处理的 PR 与冲突
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  A fast, native Git client with built-in smart conflict resolution
-> L23: GitWand is a lightweight, native Git client built with Tauri 2 and Vue 3. It covers the full daily workflow — chang
-> L99: Language (English, French, Spanish, Brazilian Portuguese, Simplified Chinese — OS auto-detected), theme (dark/light
+> L27: GitWand is a desktop Git client for macOS, Linux and Windows, built with Tauri 2, Rust and Vue 3. It covers the dai
+> L29: It is local-first: no account is required, nothing leaves your machine unless you connect a forge or an AI provider
+> L112: AI features use the provider you choose: Claude API, any OpenAI-compatible endpoint, Ollama, or a local CLI agent 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7adeb7290d16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `307243de0dbb` · [字段定义](../../DATASET.md)*

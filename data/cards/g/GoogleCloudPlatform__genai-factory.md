@@ -2,9 +2,9 @@
 
 ⭐ 198 · HCL · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/GoogleCloudPlatform/genai-factory) · 组织维护
 
-**在 GCP 上部署生成式 AI 基础设施的 Terraform 蓝图集**
+**在 GCP 上以 Terraform 部署生成式 AI 基础设施的蓝图集**
 
-Google Cloud Platform 提供的一组端到端基础设施蓝图，用 Terraform（借助 Cloud Foundations Fabric 模块）在 GCP 上部署生成式 AI 环境，遵循最小权限与共享 VPC 等安全实践。包含十余个 "Factories" 场景：Gemini Enterprise 平台、Agent Runtime、Cloud Run 部署（含自托管 Gemma 3 / Nvidia L4）、私有化部署 Vertex AI Model Garden 开放模型、NL2SQL、多种 RAG 架构、AI 搜索、Dialogflow CX 等。部署分 0-prereqs（项目/网络/IAM）与 1-apps（应用）两个阶段，可与 Cloud Foundation Fabric FAST 项目工厂配合。面向需要在 GCP 上搭建生成式 AI 基础设施的工程团队。
+GenAI Factory 是一组面向 GCP 的端到端基础设施蓝图，使用 Terraform 与 Cloud Foundations Fabric 模块实现 IaC，遵循最小权限与共享 VPC 等安全实践。提供 10 个工厂（factories）：Gemini Enterprise Agent Platform、Agent Runtime、Cloud Run 部署、Vertex AI Model Garden 开源模型私有部署、NL2SQL agent、三种 RAG 架构（CloudSQL/AlloyDB/Vector Search）、Vector AI Search、Dialogflow CX 等。每个工厂分 0-prereqs 与 1-apps 两阶段，可复用已有网络栈，兼容 Cloud Foundation Fabric FAST。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Google Cloud Platform 提供的一组端到端基础设施蓝图，用 Terraform
 
 ## 能力要点
 
-- Terraform 实现的基础设施即代码蓝图，基于 Cloud Foundations Fabric 模块
-- 覆盖 RAG（Cloud SQL/AlloyDB/Vector Search）、NL2SQL、AI 搜索等示例架构
-- 支持通过 Private Service Connect 私有部署 Gemma 3 等开放模型（Nvidia L4）
-- 含 Agent Registry / Agent Gateway 管理 MCP 服务器与 agent 的平台蓝图
+- 10 个端到端 GCP 生成式 AI 基础设施蓝图
+- Terraform + Cloud Foundations Fabric 模块实现 IaC
+- 最小权限原则：无默认服务账号、原始角色最少化
+- 支持通过 Private Service Connect 私有部署 Model Garden 开源模型
 
 ## 适用场景
 
-- 在 GCP 上快速搭建带安全基线的生成式 AI 平台
-- 部署私有化的开放模型推理服务
-- 搭建 RAG 或自然语言查库（NL2SQL）的基础设施
-- 集中注册与治理 MCP 服务器和 agent 端点
+- 在 GCP 上搭建带安全基线的 RAG 系统
+- 私有化部署 Gemma 3 等开源模型
+- 以自然语言查询 BigQuery 数据
+- 部署并治理 agent 与 MCP 服务器
 
 ## 场景标签
 
- · 领域:云计算/基础设施即代码
+`RAG` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Genai-factory is a collection of **end-to-end blueprints to deploy generative AI infrastructures** in GCP, following
 > L7: - Embraces IaC best practices. Infrastructure is implemented in Terraform, leveraging Terraform resources and Cloud 
-> L19: - Gemini Enterprise Agent Platform - A central place to deploy Gemini Enterprise applications and datastores, and t
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `a7035a2d9cb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3df645864b4e` · [字段定义](../../DATASET.md)*

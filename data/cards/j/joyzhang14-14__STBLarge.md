@@ -2,9 +2,9 @@
 
 ⭐ 115 · Cuda · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
 
-**面向 DGX Spark 的 SSD 流式本地大模型推理引擎**
+**小内存机器上高速运行大模型的 SSD 流式推理引擎**
 
-针对 NVIDIA DGX Spark 单机环境的推理引擎，通过 SSD 流式读取消除磁盘等待：将模型权重重新打包（非量化）以减少 SSD 读取量并让更多专家驻留内存。支持三个大参数量模型（最大 510 GB 下载），提供 `stblarge run` 命令行聊天/单提示推理与 `stblarge serve` HTTP API 服务（兼容 /v1/chat/completions 等端点，支持流式与工具调用）。限制：仅贪心解码、单请求串行、仅支持三款模型且仅在 DGX Spark 上开发测试。
+面向 NVIDIA DGX Spark 的本地推理引擎，通过 SSD 流式与 I/O 调度在不量化官方权重的前提下运行数百 GB 的大模型，输出与官方实现逐位对齐。提供 stblarge run（下载、转换、终端聊天）、list、doctor 与 serve 等子命令；serve 暴露 /v1/chat/completions 等 OpenAI 风格 HTTP 端点，支持流式、工具调用与 --parallel 多槽位。当前仅支持 CUDA 13 的 DGX Spark，Python 3.12+，从源码安装。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SSD 流式推理：权重重打包非量化，解码结果与原始权重完全一致
-- 提供 run（交互聊天）与 serve（OpenAI 风格 HTTP API，支持流式与 tools）两种使用方式
-- 专家缓存与前缀缓存机制（--cache-max-gib、--max-prefixes 等参数）
-- 目前仅支持三款模型、仅贪心解码、单请求串行
+- SSD 流式推理，131 GB 内存运行 510 GB 级模型，解码均值 28.1 tokens/s（双机）
+- 不量化优先：保留权重原始比特，输出与官方实现逐位对比
+- stblarge serve 提供 /v1/chat/completions 等端点，支持流式、工具与并行槽位
+- run/convert/list/doctor 全流程命令与断点续传下载
 
 ## 适用场景
 
-- 在 DGX Spark 上本地运行 300-500 GB 级大模型
-- 通过 HTTP API 在本地提供 OpenAI 兼容的补全服务
-- 单用户交互式对话与推理模式测试
+- 在 DGX Spark 上以全精度运行 DeepSeek、Qwen、GLM 等大模型
+- 本地起一个 OpenAI 兼容的 HTTP 推理服务
+- 终端内直接与本地大模型对话或管道式单轮问答
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  SSD-streaming inference engine that eliminates waiting on the disk and pushes the machine to its limit.
-> L13: It needs an NVIDIA DGX Spark (CUDA 13) and Python 3.12 or later.
-> L57: `stblarge serve MODEL` serves an HTTP API (`/v1/chat/completions`, `/v1/completions`, `/v1/messages`), with streami
+> L60: It needs an NVIDIA DGX Spark (CUDA 13) and Python 3.12 or later.
+> L165: `stblarge serve MODEL` serves an HTTP API (`/v1/chat/completions`, `/v1/completions`, `/v1/responses`, `/v1/messag
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8b88437aedaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `51eefd0c55c3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 167 · MLIR · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
 
-**基于 MLIR 的线性代数 TPP 编译器实验，自动选择最优微内核**
+**用 MLIR 为线性代数自动选择张量处理原语的实验项目**
 
-libxsmm 组织维护的 out-of-tree MLIR 方言项目：用 MLIR 自动为线性代数运算选择最优 Tensor Processing Primitives（TPP），提供 opt 类编译工具与 runner 类内核执行/基准工具，并通过 recipes 在 MLIR 内调用 LIBXSMM，供其他工具驱动其编译 pass。构建需先编译 LLVM/MLIR，依赖 libxsmm 与 libxsmm-dnn 由构建系统自动拉取，可选 OpenMP，支持 Linux/macOS，提供 Conda 环境方案。前身为 tpp-sandbox。
+基于 MLIR 的实验项目，目标是自动为线性代数选择最佳 Tensor Processing Primitives。仓库提供 out-of-tree MLIR dialect、类似 opt 的 pass 操作工具，以及可执行并基准测试 MLIR kernel 的 runner 工具；另含在 MLIR 内使用 LIBXSMM 的配方，其他工具可通过其驱动这些 pass。面向编译器与 HPC/深度学习内核开发者，需自行构建 LLVM/MLIR，依赖项由构建系统自动获取，可选 OpenMP 启用多线程，提供 Conda 环境配置方案。项目原名为 tpp-sandbox。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ libxsmm 组织维护的 out-of-tree MLIR 方言项目：用 MLIR 自动为线性
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MLIR 方言 + opt 类工具，自动选择线性代数最优 TPP
-- runner 类工具执行与基准测试 MLIR 内核
-- recipes 支持从 MLIR 内部调用 LIBXSMM
-- 提供 Conda 最小环境与多平台 CI（含 Arm Graviton 3）
+- out-of-tree MLIR dialect 与 opt 类 pass 操作工具
+- runner 工具执行并基准测试 MLIR kernel
+- 构建系统自动获取 libxsmm 与 libxsmm-dnn 依赖
+- 可选 OpenMP 支持多线程运行
 
 ## 适用场景
 
-- 为线性代数/HPC 内核生成优化的 CPU 微内核
-- 研究 MLIR 编译 pass 与 TPP 抽象的实验平台
-- 对 MLIR 内核做执行与性能基准测试
+- 探索在 MLIR 中自动生成线性代数内核的编译流程
+- 执行并基准测试基于 TPP 的 MLIR kernel
+- 在 MLIR 集成 LIBXSMM 的高性能原语
 
 ## 场景标签
 
- · 领域:AI 编译器/HPC
+ · 领域:AI 编译器/高性能计算
 
 ## 证据(README 行号)
 
 > L3: This is an experiment in using MLIR to automatically select the best Tensor Processing Primitives for linear algebra
 > L5: This repository contains an out-of-tree MLIR dialect as well as an `opt`-like tool to operate on that dialect and a 
-> L7: It also contains the recipes to use LIBXSMM from inside MLIR and can be used by other tools to drive our passes.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `a1c4ce57caa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d106ec06c00a` · [字段定义](../../DATASET.md)*

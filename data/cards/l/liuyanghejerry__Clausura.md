@@ -1,10 +1,10 @@
 # liuyanghejerry/Clausura
 
-⭐ 205 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
+⭐ 205 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护
 
-**面向 CI/CD 流水线的 LLM agent 门禁 CLI 工具**
+**在 CI 流水线中以确定性规则把关 LLM agent 审查结果的 CLI**
 
-Clausura 是为 CI/CD 流水线设计的 CLI 工具：对代码库运行有界的 LLM agent 任务，抽取结构化发现（findings），按确定性门禁规则评估，并以退出码 0/1/2/3 与 SARIF v2.1.0 输出 pass/fail 信号，过程无人工介入。支持 OpenAI 兼容、Anthropic 兼容与自定义三类 LLM 后端，通过 max_iterations、token 预算等约束运行边界，缺省 fail-closed；支持社区 Markdown skill 文件作为审查提示，提供发现验证（决策模型或 LLM-as-a-Judge）、快照检查点与多模型评测矩阵。Rust 编写，分发为静态单二进制。
+面向 CI/CD 流水线的 agent CLI：对代码库运行有界的 LLM agent 任务，提取结构化 findings，再由确定性规则引擎评估并输出 0/1/2/3 退出码与 SARIF v2.1.0 报告。提供迭代次数、超时、token 预算等运行上限，缺省 fail-closed；支持复用社区 skill 文件作为审查提示，并可选 LLM-as-a-Judge 或决策模型对 findings 二次核验。单一静态二进制，无运行时依赖，支持 OpenAI 兼容、Anthropic 兼容及自定义三类供应商接入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Clausura 是为 CI/CD 流水线设计的 CLI 工具：对代码库运行有界�
 
 ## 能力要点
 
-- 确定性门禁：LLM 找问题，规则引擎裁决，输出退出码 + SARIF v2.1.0
-- 运行边界控制：max_iterations、timeout_secs、token_budget，缺省 fail-closed
-- 三类 LLM 后端：OpenAI 兼容、Anthropic 原生 Messages API、自定义认证头
-- 社区 skill 文件复用 + 渐进式披露以节省 token 预算
+- LLM 产出 findings、规则引擎判定、流水线获得二进制结果的三段式闭环
+- max_iterations/timeout_secs/token_budget 等运行边界，缺省 fail-closed
+- 兼容 OpenAI 与 Anthropic 两类 API 及企业自定义端点
+- 可复用社区 SKILL.md，采用渐进式披露节省 token 预算
 
 ## 适用场景
 
-- 在 PR 合并前做代码审查门禁，按阈值决定流水线是否失败
-- 跨仓库强制执行编码规范与架构合规检查
-- 扫描源码校验 i18n 词条覆盖与翻译完整性
-- 对多个模型运行同一评测场景并生成对比报告
+- 在 PR 合并前对代码审查违规设置流水线门禁
+- 跨仓库强制执行编码规范的一致性检查
+- 按 findings 阈值决定流水线是否失败
+- 扫描源码验证 i18n 词条覆盖与架构约束
 
 ## 场景标签
 
-`代码审查` `模型评测` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: Clausura is a platform-agnostic agent CLI tool built for CI/CD pipelines. It runs bounded LLM agent tasks against y
 > L13: **Key philosophy: closed-loop execution with deterministic gating.** The LLM finds issues. The rule engine decides 
-> L82: Clausura supports three vendor categories out of the box:
+> L31: If you are building an interactive coding agent, use a generic harness. If you need a *deterministic gate in CI* — 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d7cd5d012741` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5160ce555ebb` · [字段定义](../../DATASET.md)*

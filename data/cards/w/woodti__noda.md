@@ -2,9 +2,9 @@
 
 ⭐ 133 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
 
-**macOS 原生无限白板，AI 生成架构图与思维导图**
+**让 Claude Code/Codex 画架构图并在 macOS 原生白板中精修**
 
-基于 Swift/SwiftUI/AppKit 的 macOS 无限画布工具，提供 Excalidraw 手绘与 Draw.io 精准两种风格切换、多分页工作簿、原生思维导图（三种自动布局）、可编辑表格（Markdown 粘贴互转）、Mermaid 双向工作室及 Excalidraw/SVG/PNG 导入导出。本地优先，画板存于本地文件夹，支持拼音首字母搜索与 Spotlight 同步。AI 部分包括一句话生成架构图/导图/表格、局部精准改图与 SKILL.md 技能模板；不配置密钥即可离线使用全部画布功能。要求 macOS 26+ 与 Apple Silicon。
+纯 Swift 编写的 macOS 白板应用（约 3.5 MB，无 Electron），提供 `noda` CLI 与 Agent Skill，供 Claude Code、Codex 等编码 agent 创建、检查、增量修补和导出图表；用户随后在画布上拖拽、改线、调样式，agent 修改支持热重载与单步撤销。支持手绘/建筑双视觉引擎、7 主题、多页工作簿、思维导图、结构化表格、Mermaid 与 .excalidraw 双向转换。画布功能 100% 离线可用，AI Studio 为可选项。要求 macOS 26+ 与 Apple Silicon。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 手绘/架构双风格一键切换，7 套主题与 5 种底纹
-- AI 四大模式：生成架构图、思维导图、表格与局部精准改图
-- 内置云原生架构师、AI Agent & RAG 蓝图等 8 套 SKILL.md 技能
-- Mermaid 双向互转，导入导出 Excalidraw/SVG/PNG
+- `noda` CLI 支持 create/patch/mermaid 命令，agent 编辑画布热重载并可 ⌘Z 撤销
+- 手绘（Excalidraw 风格）与建筑（Draw.io 风格）双引擎一键切换，7 主题 5 网格背景
+- 本地 JSON 文件存储（~/Documents/Noda/），支持全文搜索、拼音检索与 Spotlight 索引
+- AI Studio 可接 DeepSeek、Apple Intelligence、OpenAI 兼容端点或本地 Ollama
 
 ## 适用场景
 
-- 绘制系统架构图并放进技术评审文档
-- 头脑风暴时用思维导图整理思路
-- 一句话生成云原生架构或 ER 图草稿
-- 本地管理上百份架构画板文档并全文检索
+- 让编码 agent 扫描仓库并生成服务架构图
+- 把 RFC 文档转成思维导图与对比表格
+- 为 PR 导出高分辨率架构图 PNG
+- 离线管理与 Git 版本化本地图表文件
 
 ## 场景标签
 
- · 领域:效率工具/图表绘制
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L40: > **拒绝笨重的网页套壳。** 诺达画板（Noda）完全基于 **Swift + SwiftUI + AppKit** 原生构建，遵循 macOS 26 Liquid Glass 设计语言，零 Electron、秒开即用、120
-> L78: - **AI & Skills 架构工作室（`⇧⌘A`）**
-> L135: 不配置任何密钥即可离线使用全部画布、思维导图、表格、画廊与搜索功能。如需启用云端 AI 架构生成：
+> L50: > Noda gives **Claude Code**, **Codex**, and other coding agents a native CLI (`noda`) and Agent Skill to create, i
+> L174: All canvas, CLI, mind map, table, gallery, and export features work 100% offline with no API key. If you also want
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b8168696d559` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dc9c89d6c897` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **让 LLM 在 Kali 上自主执行授权渗透测试的 harness**
 
-运行于 Kali Linux 的 Python 工具，让大模型通过 bash 调用系统内任意已装渗透工具，自主规划攻击路径并处理输出。关键机制包括：持久 PTY 会话驱动 msfconsole/ssh 等交互式工具、nmap/sqlmap 等输出解析为原子事实写入 SQLite 索引、scope 护栏逐条校验命令、append-only JSONL 哈希链审计及 replay/verify 只读核验。环境要求 Kali 与 Python ≥ 3.12；protected 网络隔离模式仅支持 root 启动的 Linux，真实 Kali 安装验收明确延期。
+Kali Linux 原生的 LLM 渗透测试 harness：模型自行规划攻击路径、通过 bash 驱动 Kali 已装的任意工具（无需逐工具适配），处理输出并管理 msfconsole/ssh 等交互式会话；人只需定义授权 scope 与目标。内置 scope 命令级护栏、append-only 哈希链审计与 replay/verify 只读核验，工具输出解析为原子事实写入 SQLite 索引。需 Kali 环境、Python ≥3.12 与 LLM API key，protected 模式仅支持 root 启动的 Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- LLM 经 bash 自由调用 Kali 任意已装工具，无需逐工具适配
-- 持久 PTY 会话与交互提示识别，支持 msfconsole 等交互工具
-- scope 护栏逐命令校验授权范围，越界拒绝并留痕
-- 哈希链审计链与 foam replay/verify 只读核验
+- LLM 经 bash 直接使用 Kali 全部已装工具，输出落盘并记录 sha256
+- 持久 PTY 会话支持 msfconsole/ssh/sqlmap 等交互式工具
+- scope 护栏校验每条命令，越界拒绝并留痕
+- 哈希链审计与 foam replay/verify 只读校验
 
 ## 适用场景
 
-- 在授权范围内让模型自主完成靶机渗透并产出报告
-- 对渗透过程做哈希链审计与事后重放核验
-- 教学与靶场演练中演示模型自主攻击链决策
+- 对已授权靶场让模型自主完成侦察到利用的完整攻击链
+- 渗透测试结束后用审计链重放核验每一步操作
+- headless/CI 中以 scope 文件约束自动化安全测试
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e81eed5bbfd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d605ab3c668f` · [字段定义](../../DATASET.md)*

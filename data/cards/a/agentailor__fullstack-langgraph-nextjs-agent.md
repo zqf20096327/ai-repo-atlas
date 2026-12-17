@@ -2,9 +2,9 @@
 
 ⭐ 136 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agentailor/fullstack-langgraph-nextjs-agent) · 个人维护
 
-**基于 Next.js 与 LangGraph.js 的全栈 AI Agent 开发模板**
+**LangGraph.js + Next.js 的 AI agent 全栈模板**
 
-面向开发者的生产就绪 Next.js 模板，用于构建 LangGraph.js AI Agent 应用。提供 MCP 动态工具加载（stdio/HTTP 两种传输）、人工审批工具调用（允许/拒绝/修改）、基于 PostgreSQL 的持久会话记忆、多模态文件上传（S3/MinIO 存储）、SSE 实时流式响应，以及 Langfuse 可观测性集成。技术栈为 TypeScript、React 19、Prisma、Tailwind CSS，支持 OpenAI/Google/Anthropic 模型。运行需 Node.js 18+、pnpm、Docker（启动 PostgreSQL 与 MinIO）及至少一家模型 API key。
+基于 Next.js 与 LangGraph.js 的 TypeScript 模板，用于搭建 AI agent 应用：可从 UI 添加 stdio 或 HTTP 的 MCP 服务器并支持 OAuth，工具执行前有审批环节，会话历史经 LangGraph checkpointer 持久化到 PostgreSQL，响应通过 Server-Sent Events 流式输出，文件上传存入 S3 兼容存储，可选接入 Langfuse 追踪。模板刻意保持小巧，修复与依赖更新持续，新功能进入衍生的 Cameron 项目。无内置认证，默认仅绑定 127.0.0.1。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 集成：通过 Web UI 添加工具服务器，支持 stdio 与 HTTP 传输
-- 人工在环工具审批（允许/拒绝/修改参数），可暂停流式执行
-- LangGraph checkpointer + PostgreSQL 持久会话记忆，跨会话恢复
-- Langfuse 端到端追踪（agent 运行/LLM 调用/工具/token 用量）
+- 从 UI 添加 stdio/HTTP MCP 服务器，需要时走 OAuth
+- 工具执行前人工审批（允许/拒绝）
+- PostgreSQL 持久化完整会话历史（LangGraph checkpointer）
+- SSE 流式输出，支持 OpenAI、Google、Anthropic 模型
 
 ## 适用场景
 
-- 快速搭建带人工审批机制的全栈 AI Agent 应用
-- 需要持久记忆与多模态文件上传的对话式 Agent 项目
-- 通过 MCP 动态接入外部工具而无需改代码
+- 快速搭建带工具调用与审批的 LLM agent 应用
+- 给 agent 接入自己的 MCP 工具服务器
+- 需要会话持久化与可观测性的 agent 原型转自托管部署
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **A production-ready Next.js template for building AI agents with LangGraph.js, featuring Model Context Protocol (
-> L32: ## Features
+> L1: # LangGraph.js AI Agent Template
+> L3: A Next.js template for building AI agents with LangGraph.js: tools from MCP servers, human approval
+> L13: ## What you get
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `2e5030f27ee1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7c7c71f26a72` · [字段定义](../../DATASET.md)*

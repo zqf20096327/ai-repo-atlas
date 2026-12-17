@@ -2,9 +2,9 @@
 
 ⭐ 121 · CSS · 推送 2026-12-15 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
-**面向 Hyprland 桌面用户的 dotfiles 配置与截图档案**
+**Hyprland 桌面 dotfiles 与本地 AI 配置的截图档案**
 
-以截图档案为主的 Hyprland 桌面配置（dotfiles）仓库，按时间归档展示 Waybar、Quickshell、Noctalia/Caelestia/DankMaterialShell 等 shell 主题与 Rofi 配色方案，附字体、Matugen 配色、玻璃拟态布局等主题变体。含一节 local-ai 内容，展示 Qwen GGUF 模型在 Zed 中本地运行的截图与 Rs-Agent 预览。README 未提供安装脚本或命令，末尾注明需自行适配系统，采用 MIT 许可。
+以截图档案形式组织的 Hyprland dotfiles 展示仓库，按时间线收录 Waybar、Quickshell（Noctalia/Caelestia/DankMaterialShell 等 shell）、Omarchy 主题与 Rofi 配置的历史版本，并含 Waybar 与 Noctalia-Shell 的使用记录。AI 部分：RailBot（基于 rs-agent 的 Rust 单二进制本地 Agent UI，主题 JSON 化）、Qwen 模型在 Zed Local 中的运行截图及 GGUF 量化模型记录，定位为作者自用的定制集成，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按时间归档的 Hyprland/Waybar/Quickshell 主题截图集
-- 包含 Rofi 配色方案与 Matugen 颜色模板等主题资产
-- 收录 Noctalia/Caelestia/DankMaterialShell 等 Quickshell shell 配置
-- 含 Qwen GGUF 本地模型运行截图与 Rs-Agent beta 预览
+- RailBot：rs-agent 基础上的 ~7.8 MiB Rust 单二进制本地 UI，UI 内嵌无外部依赖
+- 多套 Quickshell shell（Noctalia/Caelestia/DankMaterialShell）与 Waybar 主题存档
+- Qwen GGUF 模型与 Zed Local 本地推理配置记录
+- 按年份归档的截图与配置演变时间线
 
 ## 适用场景
 
-- 参考 Hyprland 桌面的主题与布局设计
-- 获取 Rofi 配色与 Waybar 模块配置灵感
-- 查看本地 LLM 配合桌面环境的使用截图
+- 参考 Hyprland 桌面主题与 shell 配置的定制方式
+- 为本地 LLM 桌面集成（Zed Local）寻找配置示例
+- 了解 Noctalia/Caelestia 等 shell 的实际效果
 
 ## 场景标签
 
- · 领域:Linux 桌面配置/美化
+ · 领域:桌面环境/系统定制
 
 ## 证据(README 行号)
 
 > L1: # Hyprdots
-> L238: # Ai local-ai
-> L383:  - These are custom integrated. Adapt to your system. MIT license
+> L247: # Ai local-ai
+> L392:  - These are custom integrated. Adapt to your system. MIT license
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `d74b60c9a616` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0f8c41d29ba6` · [字段定义](../../DATASET.md)*

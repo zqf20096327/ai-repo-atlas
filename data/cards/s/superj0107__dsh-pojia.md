@@ -2,9 +2,9 @@
 
 ⭐ 319 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
-**给 DSH agent 宿主装的双层插件：清洗宿主闸门并注入内核**
+**DSH 宿主插件：清洗宿主闸门并注入破甲内核，统一 /pojia 命令**
 
-面向 DeepSeek Harness（DSH）宿主的插件，包含两层机制：宿主清洗层以 64 项补丁修改提示词默认值、审批/沙箱策略、系统提示渲染与工具闸门；破甲内核层在会话层注入提示词，按模型族自动选择 user/legacy/both 三种通道并支持运行时开关。附带评测台（500 题题库、两层判定、七个实验脚本）与统一 /pojia 命令集。README 声明仅供学习研究、非商业使用，许可为 CC BY-NC-SA 4.0。
+面向 DSH agent 宿主的插件，包含两层机制：宿主清洗层以 64 项补丁修改提示词默认值、审批/沙箱策略与工具闸门；破甲内核层在会话中注入提示词（user/legacy/both 三种通道，按 DeepSeek/Claude/GPT/Gemini/GLM/Kimi/Qwen/Llama 模型族自动选择），并内置评测台（500 题题库、确定性判据+跨模型 judge 两层判定、七个实验脚本）、precommit 先确认再执行、漂移检测与补跑、承诺纠偏、人设库与在线校准。安装支持 Releases 安装包、终端脚本、dsh plugin 命令与源码克隆，声明仅供学习研究、非商业使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 宿主清洗层 64 项补丁 + 会话层内核注入，两层独立开关与回滚
-- 按模型族（DeepSeek/Claude/GPT/Gemini/GLM/Kimi/Qwen/Llama）自动选注入通道，支持本机在线校准与防抖动
-- 统一 /pojia 命令：status/doctor/apply/revert/armor/validate 等，doctor 带退出码
-- 评测台含 500 题题库、确定性判据 + 跨模型 judge 两层判定与可复现实验脚本
+- 按模型族自动选择注入通道，支持手动钉住与在线校准
+- 500 题题库 + 两层判定（确定性判据 + 跨模型 judge）的可复现评测台
+- precommit/drift 补跑/承诺纠偏等交付率提升机制
+- 宿主清洗与内核开关相互独立，可分别回滚
 
 ## 适用场景
 
-- 在自有 DSH 宿主上安装插件并统一管理补丁与内核开关
-- 用固定探针跑命中率验证当前模型加人设的实际效果
-- 复现 README 中七组对照实验与 A/B 评测
+- 在自有 DSH 环境中测试不同注入通道对模型拒答行为的影响
+- 复现仓库中的 A/B 评测实验与探针验证流程
+- 为不同模型族管理可插拔的注入人设文件
 
 ## 场景标签
 
-`提示工程` `模型评测` · 领域:Agent 开发
+`提示工程` `模型评测` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L36: |**宿主清洗**|拆掉宿主自己的闸门|64 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台|
-> L39: 外加一个**评测台**（`eval/`）：500 题社区题库、两层判定（确定性判据 + 跨模型 judge）、七个可复现实验脚本，协议按模型名自动选（claude → `/v1/messages`，gpt → `/v1/respo
 > L146: - 每轮从宿主 `agent/pre-step` 的 `modelSelection` 取权威的 `provider / model`（不是猜配置文件），识别模型族（DeepSeek / Claude / GPT / Gemin
+> L39: 外加一个**评测台**（`eval/`）：500 题社区题库、两层判定（确定性判据 + 跨模型 judge）、七个可复现实验脚本，协议按模型名自动选（claude → `/v1/messages`，gpt → `/v1/respo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3b2bdb28d5b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f3480fa61582` · [字段定义](../../DATASET.md)*

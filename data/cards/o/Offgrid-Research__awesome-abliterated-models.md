@@ -2,9 +2,9 @@
 
 ⭐ 206 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
 
-**去审查模型的社区索引：查权重下载与基准对比**
+**Abliterated 与无审查模型索引：查权重下载与基准排名**
 
-由 Offgrid Research 维护的 abliterated/uncensored 模型索引页：收录 Kimi、DeepSeek、GLM、Gemma、Qwen 等模型的 Hugging Face 权重、GGUF/FP8/MLX 构建链接，整理 Artificial Analysis 等基准排名与下载体积表，并提供 RouterHub 托管 API 的模型 ID 与快速上手示例。README 附 FAQ 解释 abliterated 与 uncensored/jailbreak 的区别。内容以索引与链接为主，本身不训练或运行模型。
+由 Offgrid Research 维护的社区索引页，收录 abliterated 与无审查模型的 Hugging Face 权重、GGUF/MLX/FP8 等格式构建与来源基准排名。覆盖 Kimi、DeepSeek、GLM、Gemma、Qwen 等模型家族，提供下载体积对照（14 GB 到 1.56 TB）、按任务选型表、模型间基准对比与 FAQ（区分 abliterated/uncensored/jailbreak 概念）。另含由 RouterHub 提供的托管 API 接入说明。本身不提供模型或运行时，仅聚合链接与数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按模型家族组织 Hugging Face checkpoint、GGUF、MLX、FP8 等构建的下载索引
-- 整理 Artificial Analysis、Terminal-Bench 等基准的排名与对比表
-- 标注各构建的下载体积（如 Gemma 4-bit 约 14-17 GB，Kimi MXFP4 共 1.56 TB）
-- 提供 RouterHub 托管 API 的模型 ID 与 curl/Python 快速开始
+- 按模型家族组织 Hugging Face checkpoint 与 GGUF/MLX/FP8 下载链接
+- 收录 Artificial Analysis 等基准排名并标注来源
+- 下载体积对照表（Gemma Q4 约 14-17 GB 至 Kimi MXFP4 1.56 TB）
+- FAQ 释义 abliterated、uncensored 与 jailbreak 的区别
 
 ## 适用场景
 
-- 查找某个 abliterated 模型在 Hugging Face 上的权重与 GGUF/MLX 构建下载
-- 按显存与下载体积挑选适合本地运行的模型格式
-- 对比去审查版模型在公开基准上的得分差异
+- 按显存和下载体积挑选可本地运行的 abliterated 模型构建
+- 查找特定模型家族的无审查权重下载链接
+- 对比各模型公开基准分数后再决定选型
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: Awesome Abliterated Models
 > L3:  The community index for abliterated and uncensored AI models. Hugging Face checkpoints, GGUF and MLX builds, and so
-> L65: All checkpoints · Pick a local build · Abliterated vs uncensored
+> L114:  Maintained by Offgrid Research .
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `155c71c8d8a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b7c564cacd29` · [字段定义](../../DATASET.md)*

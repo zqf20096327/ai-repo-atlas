@@ -2,9 +2,9 @@
 
 ⭐ 154 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/velocity) · [官网](https://www.ultralytics.com) · 组织维护
 
-**基于 ML 与运动恢复结构的车辆测速研究工具库**
+**用机器学习与SFM从图像估算车辆速度的研究工具集**
 
-Ultralytics 维护的研究代码库，结合机器学习与 Structure-from-Motion 从图像序列估计车辆速度，面向交通监控、道路安全与自动驾驶系统研究。包含小型 data/ 示例集但非公开基准数据集，方法设计用于接入自定义数据。依赖 Python 3.7+（numpy/scipy/torch/opencv/exifread），部分脚本需 MATLAB 2018a+ 及其统计与信号处理工具箱；README 未给出具体运行命令，建议通过 Issue 获取指导。
+Ultralytics Velocity 仓库结合机器学习与运动恢复结构（SFM）技术，从图像中估算车辆速度，服务于交通监测、道路安全与自动驾驶研究。提供 Python 脚本（依赖 PyTorch、OpenCV、SciPy 等）和部分 MATLAB 脚本（需 2018a 以上及三个工具箱）。仓库含小型示例数据集，方法面向接入用户自定义数据集；详细运行说明需联系作者或提 Issue 获取。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@ Ultralytics 维护的研究代码库，结合机器学习与 Structure-from-Moti
 
 ## 能力要点
 
-- ML 与 SFM 结合的车辆速度估计方法集
-- 附小型示例数据，支持接入自定义图像数据集
-- Python 与 MATLAB 双语言脚本，提供 DOI 可引用
+- 基于 ML 与 SFM 的车辆速度估算方法
+- Python 脚本依赖 torch/opencv/scipy，MATLAB 脚本需三个工具箱
+- 附小型示例数据集，设计为接入自定义数据集
 
 ## 适用场景
 
-- 交通监控场景下从图像估计车辆速度
-- 道路安全分析中获取速度数据
-- 自动驾驶相关研究的基线方法参考
+- 从图像估算车速用于交通监测
+- 道路安全分析研究
+- 自动驾驶系统相关研究
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `d043b33815aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f926d72472fe` · [字段定义](../../DATASET.md)*

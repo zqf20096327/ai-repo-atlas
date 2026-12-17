@@ -2,9 +2,9 @@
 
 ⭐ 171 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FronkonGames/Steam-Games-Scraper) · [官网](https://fronkongames.github.io/) · 个人维护
 
-**抓取 Steam 全部游戏信息并存为 JSON 的 Python 脚本**
+**通过 Steam Web API 抓取全部游戏信息并存为 JSON 的采集脚本**
 
-通过 Steam Web API 抓取已发售游戏的名称、开发者、价格等数据，并补充 SteamSpy 的额外信息，以 JSON 格式存储；首次运行生成超过 14 万条 AppID 的 applist.json，后续运行增量更新。仅保存已发售且开发者字段非空的游戏，DLC、音乐、工具等被排除。需 Python 3.10+ 与 Steam API Key（.env 配置），默认按 1.5 秒间隔限速请求。作者用其生成 'Steam Games Dataset' 数据集。支持 uv 或 pip 安装运行，提供输入输出文件、货币、语言、自动保存等参数。
+Python 脚本，调用 Steam Web API 获取超过 14 万个应用 ID，抓取已发布游戏数据并保存为 JSON，另从 SteamSpy 采集补充数据。支持增量更新、按最早检查时间刷新旧条目、批量抓取 AI 生成内容声明字段，以及 JSON 转 CSV。需用户自备 Steam API Key 写入 .env；内置 1.5 秒请求间隔、指数退避重试与自动保存。仅保存正价发售且开发者字段非空的游戏，DLC、试玩版等写入 discarded.json。作者用它生成公开的 Steam Games Dataset。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 Steam Web API 抓取全部已发售游戏数据并存为 JSON
-- 合并 SteamSpy 额外数据（可关闭）
-- applist.json 增量更新，未发售游戏单独记录不重复请求
-- 支持货币/语言/限速/重试/自动保存等命令行参数
+- 抓取 Steam Web API 与 SteamSpy 双源数据，输出 JSON 并可转 CSV
+- 增量机制：新建 applist.json、跳过已存条目、discarded/notreleased 分类记录
+- 每轮批量更新各游戏的 AI 生成内容披露字段（100 个/次请求）
+- 速率限制适配：默认 1.5 秒间隔、指数退避、429 遵循 Retry-After
 
 ## 适用场景
 
-- 构建 Steam 游戏数据集用于数据分析或机器学习
-- 跟踪 Steam 新上架游戏的增量更新
-- 按指定货币与语言批量获取游戏价格信息
+- 为游戏行业分析或机器学习训练构建 Steam 游戏数据集
+- 定期刷新游戏价格、评测、玩家人数等会过期的字段
+- 筛选带有 AI 生成内容声明的 Steam 游戏
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L1: Extract information from all games published in Steam thanks to its Web API, and store it in JSON format. It also co
 > L3: I used this code to generate these dataset: 'Steam Games Dataset'.
+> L65: 3. Updates the **AI generated content disclosure** of all games (in batches of 100, it takes a few minutes).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 low · 依据 README sha `6fe0b8f9efd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5bc2307b26c3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 165 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
 
-**为编码 agent 提供本地沙箱隔离与全程行为审计记录**
+**给 coding agent 沙箱隔离环境并审计其文件与网络行为**
 
-将 Claude Code 或 Codex 运行在 Docker+gVisor+Lima 构建的 Linux VM 隔离沙箱中，由沙箱外的采集器记录每条命令的真实退出码、文件读写与网络连接，并与 agent 上报的 tool calls 双层对照展示于本地仪表盘（默认 127.0.0.1:8797）。支持文件风险评估与限制、逐步快照 fork 重放（Playground）、会话搜索与 PR 报告。本地沙箱免费且 MIT 许可，云端沙箱可选；链路归因与解释功能需用户自行配置模型。
+在本地 Lima Linux VM 内以 gVisor 运行 coding agent 的沙箱工具：为 agent 提供 Git 项目的副本以隔离工作区，由独立的 collector 在沙箱外记录进程退出码、文件变更与网络连接，并与 agent 的工具调用记录合并到本地 dashboard 对照核验。支持 Claude Code、Codex、Gemini CLI、OpenCode、Hermes Agent 五种启动方式，可将录制的一次运行 fork 到 Playground 改变指令后对比结果。首次运行需设置 Linux VM，需先审查隔离边界再授予敏感文件访问。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 沙箱外采集器记录命令、退出码、文件变更与网络连接，agent 无法关闭
-- Tool calls 与 Sandbox evidence 双层对照，文件 diff 可导出为 patch
-- Playground 从任意步骤 fork 重放并对比结果（可加 npm test 检查）
-- 提供 npm/PyPI CLI 与 MCP 接入，本地数据不上传
+- 沙箱内运行 agent，沙箱外 collector 记录进程、文件与网络证据
+- agent 工具调用与实际执行记录在 dashboard 中对照
+- Playground 可 fork 已录制运行、修改指令后对比结果
+- npm 与 pip 两种安装方式，PyPI 包内置 Node.js 运行时
 
 ## 适用场景
 
-- 在本地隔离环境中运行 Claude Code/Codex 而不暴露本机文件
-- 核对 agent 声称的测试结果与真实执行记录是否一致
-- 比较不同模型或消息修改下 agent 行为的差异
+- 核验 agent 汇报的测试结果是否真的运行且未被篡改
+- 让 coding agent 在隔离副本中工作，保持本地检出不被改动
+- 录制 agent 运行并对比不同指令下的执行结果
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L53: RayTrace runs Claude Code or Codex in that isolated copy, records what actually
-> L56: Each local sandbox is a Docker container under gVisor,
-> L63: The dashboard has two layers. **Tool calls** are what the agent reported.
+> L5:  Run coding agents in a sandbox. Check their answers against what actually ran.
+> L64: A local sandbox runs under gVisor inside a Lima Linux VM. RayTrace brings two records together in the dashboard. Th
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `37bc45aac172` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `303a419e6651` · [字段定义](../../DATASET.md)*

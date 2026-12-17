@@ -1,10 +1,10 @@
 # slavabars/decision-cascade
 
-⭐ 123 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护
+⭐ 123 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护 · 中文 README
 
-**本地决策引擎：输出类型化、可校准的概率决策而非文本生成**
+**本地决策引擎：类型化校准决策，大模型仅在需要时介入**
 
-面向开发者的本地决策服务：将状态编码为特征，由决策头返回类型化、可校准的概率输出——Noul（是/否）、Choice（选项）、Score（量表），无自回归生成。覆盖训练（SFT）→RLCD 校准→ECE/Brier 评估→延迟剖析→部署的完整流程，以 FastAPI 服务（/v1/systemone 协议）+ Python SDK 形式提供。支持从 hash 编码器（离线）、gpt2（CPU）到 gemma-4-12B（GPU）的模型选择，可级联'便宜→强'的 escalation，也可代理到外部 SystemOne 兼容服务（vLLM/SGLang 部署的 Clef-Flash 等）。README 自述为开放 beta，开箱头部为随机初始化，需自行标注数据或下载权重包。
+本地运行的开源决策引擎：将状态编码为特征，由决策头返回类型化、概率化且校准的输出（Noul 是/否、Choice 选选项、Score 打分），不做文本生成。提供 cheap→strong 级联升级（按成本表决定何时调用更强模型）、温度缩放校准（ECE/Brier 指标）、SystemOne /v1/systemone 协议、MCP 服务器与 Python SDK，支持 SFT/RLCD 训练自有决策头，权重包从 Hugging Face 下载并哈希校验。定位为控制与透明的开源引擎：开箱决策头未训练，有意义的质量需自有标注或已发布权重包。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Noul/Choice/Score 类型化输出，附 confidence 与版本化 schema
-- 内置 ECE/Brier 校准指标与 RLCD 校准训练路径
-- 级联 escalation（置信度阈值/风险预算）+ 外部 SystemOne 后端代理
-- 多模型后端：hash/gpt2(CPU)/gemma-4-12B(GPU)，CLIP/SigLIP 图像输入
+- 类型化校准输出：Noul/Choice/Score 三种决策头，返回经验证的概率分布
+- cheap→strong 级联：11-18% 升级率换取精度提升，成本表可按 USD 计价
+- 温度缩放校准：AG News ECE 从 0.144 降至 0.024
+- MCP 服务器（decide/feedback/capabilities/calibrate 工具）与 CLI 工具链
 
 ## 适用场景
 
-- 在自有服务器上以校准概率输出替代 LLM 文本决策
-- 对'便宜→强'模型做级联路由并按置信度升级
-- 与 SystemOne 协议生态（Clef/Perplexity Decider）互操作或代理
+- 需要可验证、可校准概率输出的决策场景
+- 本地/私有化部署，数据不出机器
+- 用 10-50 条标注样本构建领域决策头
+- 为 AI agent 提供快速离散决策接口
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`Agent 框架` `模型训练` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Вместо того чтобы заставлять LLM генерировать текст ответа, модель **решает**:
-> L9: **типизированные, вероятностные и калибруемые** ответы — Noul (да/нет),
-> L25: ```
+> L22: A local, machine-native decision engine in the spirit of **Jev (TypeSafe AI)** — open source, running entirely on y
+> L24: Instead of asking an LLM to generate an answer, the model **decides**: a state becomes features, and decision heads
+> L45: - MCP: `decision mcp --stdio`, tools `capabilities`, `decide`, `feedback`, `calibrate` — `docs/en/mcp.md`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `402e8ee5c18c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `733c175c9318` · [字段定义](../../DATASET.md)*

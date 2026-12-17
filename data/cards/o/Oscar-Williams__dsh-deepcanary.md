@@ -2,9 +2,9 @@
 
 ⭐ 161 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Oscar-Williams/dsh-deepcanary) · [官网](https://www.npmjs.com/package/dsh-deepcanary) · 个人维护 · 中文 README
 
-**DeepSeek Harness 任务收件箱与本地/远程提醒插件**
+**DeepSeek Harness 任务提醒插件：待办收件箱+本地/离席通知**
 
-以 DSH 第三方插件形式分发，监视 DeepSeek Harness 中运行的会话、子代理、用户提问与后台任务，将阻塞审批、失败与停滞按 C3/C2/C1/C0 四级确定性分类，通过原生工作区、侧边栏指示、本地通知呈现，并可按延迟将未处理告警以仅元数据的 webhook 升级到 Feishu/DingTalk/WeCom/Bark/ntfy 等通道，支持免打扰时段与每小时 C2 上限，不持久化或传输提示词与凭据。Windows Desktop 与 WebUI 双形态，WebUI 需 Node.js >=24.9.0。
+DeepSeek Harness（DSH）的第三方插件，监视会话、子代理、审批/提问提示与后台任务，无需切换标签页即可发现卡住或需要人工介入的运行。按四个确定性级别（C0–C3）分诊，在原生 DSH 工作区呈现任务收件箱，支持侧边栏指示、快速预览弹窗、免打扰时段与每小时告警上限；用户离开时可按延迟将仅元数据的通知转发到飞书、钉钉、Slack、Telegram 等 10 类 webhook 通道。要求 DSH >=0.3.0-rc.2，通过 dsh plugin 命令或桌面插件面板安装。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四级确定性告警分类（C3 阻塞/C2 失败停滞/C1 活动/C0 健康）
-- 原生 DSH 工作区集成：两栏面板、侧边栏状态点、快捷抽屉与键盘快捷键
-- SSE 实时多标签同步与 ETag 回退
-- 仅元数据 webhook 升级，可选 HMAC-SHA256 签名
+- 四级告警分诊（Needs Input/Issue/Notice/Silent）与 Pending/Snoozed/History 三个收件箱视图
+- 10 类 webhook 离席推送通道，支持 HMAC-SHA256 签名与二次跟进
+- 仅元数据隐私策略：不持久化或发送提示词、聊天记录、凭据
+- 免打扰时段、每小时告警上限与多标签页去重同步
 
 ## 适用场景
 
-- 多会话并行跑 DSH 任务时不再手动轮询各标签页
-- 离开电脑时通过飞书/钉钉/ntfy 等接收未处理的阻塞审批提醒
-- 为后台长任务设置免打扰时段与失败告警上限
+- 同时跑多个 agent 会话时不错过阻塞式审批请求
+- 长时间后台任务离席时通过手机/IM 接收告警
+- 集中处理分散在各会话中的失败与停滞任务
 
 ## 场景标签
 
- · 领域:开发工具/agent 运行监控
+ · 领域:AI 代理工具/监控与通知
 
 ## 证据(README 行号)
 
-> L3: **Native task inbox, real-time local notifications, and away-from-desk webhook alerts for DeepSeek Harness.**
-> L18: DeepCanary monitors running sessions, subagents, user questions, and background jobs in DeepSeek Harness so you do 
-> L36: |**Deterministic Triage**|Classifies every session signal into **C3** blocking waits, **C2** failures or stalls, **
+> L18: DeepCanary watches your DeepSeek Harness sessions, subagents, approval/question prompts, and background jobs so you
+> L36: |**Clear Signal Triage**|Separates authoritative blocking waits (**Needs Input / C3**), repeated failures or stalls
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b153dbacec1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7d2049fc9ea4` · [字段定义](../../DATASET.md)*

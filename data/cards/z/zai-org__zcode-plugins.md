@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/zai-org/zcode-plugins) · 组织维护 · 中文 README
 
-**ZCode 的官方插件市场：浏览、安装与贡献插件**
+**ZCode 官方插件市场：浏览安装内置与社区插件**
 
-ZCode 的官方插件市场仓库，收录 ZCode 官方维护与社区贡献的插件，涵盖开发者工具（CloudBase、GitHub、GitLab、阿里云 CLI）、办公协作 CLI（飞书、钉钉、企微）、UI 插件（Excalidraw、OpenPencil、九个 Craft 系列）与十个金融领域插件。ZCode 内置该市场，可在插件管理器中直接安装；源码开发需 Node.js 24+ 与 pnpm 10.33.2，UI 插件的 dist 构建产物不随仓库分发，需自行构建。许可为 Apache 2.0。
+ZCode 的官方插件市场仓库，收录官方维护与社区贡献的插件，覆盖开发工具、办公效率、金融数据、法律研究等类别。插件以 MCP 服务与 Skills 形式接入 ZCode；UI 插件（Excalidraw、九个 Craft 编辑器等）需从源码构建，发布管线用 Node.js 24+ 与 pnpm 构建并发布 ZIP。用户可在 ZCode 插件管理器中直接安装，或从源码注册本地市场测试；部分旧版金融插件已退役需手动卸载。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ZCode 的官方插件市场仓库，收录 ZCode 官方维护与社区贡献的�
 
 ## 能力要点
 
-- 收录开发者工具、协作 CLI、UI 与金融四类插件
-- 九个 Craft 插件内嵌固定版本的 Trunk/WASM 编辑器，连接 334 个上游 MCP 工具定义
-- 金融插件通过 ZCode host 认证远程行情 MCP 服务器，无需配置数据商账户
-- 提供中文的贡献指南、分发格式与插件开发教程
+- 官方与社区插件统一收录，通过 GitHub PR 提交新插件
+- 金融类别含 5 个独立数据源插件（Wind/同花顺 iFinD/天眼查/SEC 等）与 1 个领域插件（11 个 Skills）
+- 九个 Craft UI 插件内嵌 Trunk/WASM 编辑器，连接 334 个上游 MCP 工具定义
+- 从源码测试插件：pnpm 构建 dist/local-marketplace 后在插件市场中注册
 
 ## 适用场景
 
-- 在 ZCode 插件管理器中安装 GitHub/GitLab 等工作流插件
-- 为 ZCode 开发并注册自己的插件到本地市场
-- 使用金融插件做股票研究、基金筛选或月末结账复核
+- 在 ZCode 中一站式安装 GitHub/GitLab/阿里云等 CLI 工作流插件
+- 为 ZCode 接入金融或法律数据源的 MCP 服务
+- 开发自己的 ZCode 插件并通过本地市场测试
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: The official plugins marketplace for ZCode, featuring plugins maintained by ZCode and contributions from the communi
-> L36: - `zcode-mcp-app-dev` `0.1.1`: Develop MCP Apps for ZCode with official SDKs and a small host-extension reference.
-> L48: These nine Craft plugins embed pinned Trunk/WASM editors, with workspace imports, saves and all 334 upstream MCP to
+> L54: The finance category contains five independent data-source plugins and one `finance` domain plugin. Data sources ex
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `83e656e1556b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `2afca2ad4282` · [字段定义](../../DATASET.md)*

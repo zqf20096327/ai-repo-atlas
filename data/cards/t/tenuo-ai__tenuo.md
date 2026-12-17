@@ -2,9 +2,9 @@
 
 ⭐ 115 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tenuo-ai/tenuo) · [官网](https://tenuo.ai) · 组织维护
 
-**为 AI Agent 提供任务级加密授权：限定工具与参数范围**
+**AI agent 任务级授权库：用签名 warrant 限制工具调用权限**
 
-以签名的 warrant（列明允许调用的工具、参数约束与过期时间的授权凭证）在工具执行点强制校验 Agent 的权限。授权可在服务与 Agent 交接间传递，且每次委托只能收窄父级权限；校验本地离线完成，无需中心授权服务，耗时低于 50μs。提供 Python/TypeScript/Rust SDK，可嵌入 Agent 运行时、MCP 工具服务器、API 网关、Kubernetes 等边界强制执行，另可选用 Tenuo Cloud 托管控制面。
+面向 AI agent 的任务级授权系统：以签名 warrant（凭证）形式限定 agent 可调用的工具及参数值，授权在多级委托中只能收窄，验证在服务本地离线完成，无需中心服务器。提供 Python、TypeScript、Rust SDK，可在 agent 运行时内部、MCP 服务器、API 边界、持久工作流等 enforcement 点集成，并输出审计日志与签名撤销列表。核心 Apache-2.0 开源，另提供可选的托管控制面 Tenuo Cloud。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- warrant 凭证限定可用工具、参数约束与过期时间，执行前拦截越权调用
-- 委托链条单调收窄（Subtractive Delegation），无法扩大父级权限
-- holder-bound 设计：凭证绑定公钥签名，复制凭证无法使用
-- 本地离线验证，无需网络与中心授权服务
+- 签名 warrant 同时限定工具与参数值，持有密钥方可使用
+- 委托只能收窄权限，整条链可从受信根验证
+- 离线本地验证，无中心服务器调用，检查延迟低于 50μs
+- 覆盖 OpenAI/LangChain/LangGraph/CrewAI/AutoGen/MCP/A2A 等集成点
 
 ## 适用场景
 
-- 多 Agent 系统中跨服务传递任务权限并防止越权
-- 在 MCP 工具服务器或 API 网关处校验 Agent 调用
-- 为敏感操作要求签名的人工审批
-- 离线/隔离环境下的本地授权校验
+- 限制客服 agent 只能执行规定额度内的退款操作
+- 跨框架、跨组织的多级 agent 委托中保持权限收窄
+- MCP 服务器或 API 网关处对 agent 工具调用做强制校验
+- 为被劫持 agent 场景设置工具边界的硬性限制
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  Task-scoped authorization for AI agents.
-> L117: |**Inside the agent runtime**|You own the application and want the shortest path to enforcement|Python functions, 
-> L272: Tenuo is capability-based authorization. A warrant is a capability: a signed grant that lists the tools an agent m
+> L14: **Let agents act on real systems with only the authority each task needs.** Every tool call is checked before it ru
+> L116: Tenuo uses the same warrant format and attenuation rules everywhere. Pick the enforcement point that fits. Authori
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b1ff7e7907e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8e9a59fd995f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 114 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Spaceswalker/SmallWhale) · 个人维护 · 中文 README
 
-**给 QQ 用户一个带长期记忆与拟人语气的 AI 陪伴角色工程**
+**QQ 平台的 AI 陪伴角色工程：长期记忆、主动消息、本地工具层**
 
-以可复现工程形式交付的 QQ AI 陪伴角色：本体是自研插件层（修改版 astrbot_plugin_memories 记忆插件、两个小插件、两层语言过滤、人设约束与看门狗脚本），运行在用户自行安装的 AstrBot（聊天运行时）与 NapCat（OneBot v11 桥接）之上。记忆以每日第一人称日记写入并注入系统提示，非检索式召回；未记录的内容模型会回答不记得。文档按可执行步骤编写，可交由编码代理按 docs/quickstart.md 部署。上游 NapCat 已停止维护且无许可证，仓库不分发任何上游二进制。
+一套可复现的 QQ AI 陪伴角色部署工程：自研记忆核心（写入过滤、日记/摘要/原始三层存储、BM25F+中文嵌入混合检索、按预算注入上下文）、事件驱动的情绪状态机、按概率门控与静音时段触发的主动消息，以及带允许清单与人工审批的工具层（读屏、读写文件，删除默认拒绝）。运行于用户自装的 AstrBot 与 NapCat 之上，通过 PowerShell 脚本按固定端口启动并守护整条链路。需自备 QQ 账号、人设文本与 OpenAI 兼容 LLM key；参数针对作者个人环境调优。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 日记式长期记忆：按日写入第一人称记录并注入系统提示，而非向量检索
-- 两层语言过滤：人设正面示例与代码正则兜底，去除模板化机器人用语
-- 看门狗脚本维持整条链路存活，端口固定并支持登录自启（VBS）
-- 文档面向编码代理执行设计，支持 DeepSeek Harness / Claude Code / Codex CLI 部署
+- 三层记忆（日记/摘要/原始）+ BM25F 与中文嵌入混合检索、预算注入
+- 主动消息提示阶梯：未完成事项/时间/情绪，带概率门与静音时段
+- 三道门工具层：模型仅输出 JSON 计划，执行器管允许清单与人工审批
+- 全本地运行：固定端口、单脚本启动、看门狗自恢复，无云服务依赖
 
 ## 适用场景
 
-- 在 QQ 私聊/群聊里跑一个有长期记忆的陪伴角色
-- 让编码代理按文档自动完成部署与进程守护
-- 基于 AstrBot 插件机制定制自己的记忆与人设方案
+- 在 QQ 私聊/群聊中部署一个有长期记忆的陪伴角色
+- 让角色能主动发消息但不沦为定时打扰
+- 给角色挂上受控的本地文件/读屏工具能力
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: An AI companion for QQ that keeps long-term memory, speaks in short human sentences, and occasionally comes to you o
-> L23: **Why it feels different.** Most "AI companion" projects stop at a system prompt. This one treats memory as a first
-> L77: - A working LLM API (any OpenAI-compatible endpoint) configured as an AstrBot provider
+> L13: **What this repo is — and what it is not.** Everything in this repository is our own work: a rewritten memory core,
+> L20: **The core of this project is the layer we wrote ourselves** — the memory core, the mood and proactive engines, the
+> L92: - A working LLM API (any OpenAI-compatible endpoint) configured as an AstrBot provider
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `2251340af6b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7288d5cf007d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 180 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zjunlp/SciAtlas) · [官网](http://sciatlas.openkg.cn/) · 组织维护 · 中文 README
 
-**面向科研人员的文献知识图谱 CLI 客户端与研究工作流工具**
+**科研人员的文献知识图谱 CLI：文献检索与科研工作流自动化**
 
-托管 SciAtlas 科学知识图谱 API 的 pip 可安装客户端与 CLI。底层图谱连接论文、作者、机构、期刊、引用及四级研究分类体系，检索可沿图结构传播而非仅关键词匹配。CLI 提供论文检索、相关作者发现、文献综述、想法落地/评估/生成、趋势分析、研究者画像等 12 类任务，输出 Markdown 报告与可复现的 JSON 工件；附带可移植的 Agent Skill 包，可接入编码类 agent。核心检索无需本地模型，部分下游工作流需自配 LLM API key；本地 PDF 处理需可选部署 GROBID。
+基于托管 SciAtlas 科学知识图谱 API 的 pip 客户端与 CLI，无需自建 Neo4j 或维护图数据。图谱连接论文、作者、机构、期刊、关键词与四级研究分类。提供图感知论文搜索、文献综述、idea 生成/评估/落地、趋势分析、作者画像等 12 类任务，输出可复现的 JSON 工件与 Markdown 报告；支持将检索与工作流打包为 Agent Skill 供 Codex、Claude Code 等编程 agent 使用。需注册 API token，LLM 关键词提取为可选配置。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 基于大规模科学知识图谱的图感知论文检索（关键词+语义+图传播）
-- 12 类 CLI 任务：文献综述、idea 评估/生成、趋势分析、作者画像等
-- 输出 request.json/response.json 机器可读工件与 report.md 报告
-- Agent Skill 包可接入 Codex、Claude Code 等编码 agent 做端到端任务
+- 12 类 CLI 任务：论文搜索、文献综述、idea 生成/评估、趋势分析等
+- 图感知搜索：关键词、语义匹配、标题锚点、引用与图传播结合
+- 输出 request.json/response.json 等 machine-readable 工件与报告
+- agent-skill/ 包可将工作流迁移到 Codex、Claude Code 等 agent
 
 ## 适用场景
 
-- 围绕一个研究主题快速获得带证据的文献列表和报告
-- 对研究想法做落地检索与自动化评估
-- 追踪领域趋势并整理代表性工作
-- 为研究选题生成 idea 种子并寻找差异化证据
+- 给定研究主题自动完成文献综述与证据收集
+- 评估或生成研究 idea 并获取差异化证据
+- 分析某领域趋势或研究者学术轨迹
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  A pip-installable client and CLI for literature-grounded scientific research workflows on top of the hosted SciAtla
-> L26: SciAtlas is a research map you can use from the command line. Give it a topic, an idea, an author, or a paper trail
-> L43: - **research workflow automation**: run literature review, idea grounding, idea evaluation, idea generation, trend 
+> L53: - **research workflow automation**: run literature review, idea grounding, idea evaluation, idea generation, trend 
+> L56: - **portable Agent Skill pack**: use `agent-skill/` to migrate SciAtlas retrieval and the current literature-review
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `fe6eafe5552c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3616f2413716` · [字段定义](../../DATASET.md)*

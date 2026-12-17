@@ -2,15 +2,15 @@
 
 ⭐ 115 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
 
-**本地运行的多人文桌面应用：AI 担任 5e 游戏主持人**
+**本地运行的 AI 5e 跑团应用：AI 当 DM，服务器管规则**
 
-在用户自己的机器上运行多人（及单人）5e 战役桌面应用：AI 按选定后端生成叙事，服务器端引擎负责骰子、生命值、法术位、状态等 5e 规则计算与校验，模型只能通过服务器工具修改游戏状态。叙事后端可为本地模型（llama.cpp/Ollama/LM Studio/vLLM）、API key 或 CLI agent；另提供人类 GM 模式。支持战役管理、战斗地图、角色卡、语音聊天、工坊内容编辑与插件/扩展。需 Node 22+ 或 Docker 运行服务器，桌面与 Android 应用可自行托管世界。
+在用户自己的机器上运行多人（或单人）5e 战役：AI Game Master 负责叙述与推进秘密故事线，服务端引擎负责骰子、生命值、法术位、状态等规则计算与校验，模型只能通过服务器验证的工具改动游戏状态。叙事模型可选本地模型（llama.cpp、Ollama、LM Studio、vLLM）、OpenAI/OpenRouter 等兼容 API，或已有订阅的 CLI agent（Codex、Claude Code 等）。提供 Docker 与源码两种服务器部署方式，桌面与 Android 应用可自行托管世界。本地模型要求至少 16 GB 显存。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地模型/云端 API/CLI agent 三类叙事后端可选
-- 服务器端引擎强制执行 5e 规则，模型不拥有数值
-- 隐藏故事弧、战争迷雾战斗地图、AI 队友自动升级
-- 本地加密 SQLite 存储，支持语音聊天与实体骰子
+- 叙事模型可选本地模型、OpenAI 兼容 API 或 CLI agent 订阅
+- 服务端引擎强制执行 5e 规则，模型数值被钳制并写入审计日志
+- 秘密故事线、战争迷雾战斗地图、实时多人协作（SSE）
+- 语音聊天、TTS、像素蓝牙骰子、加密本地 SQLite 存储
 
 ## 适用场景
 
-- 与朋友在线跑团，让 AI 主持 5e 战役
-- 在本地 GPU 上离线私密地进行 AI 跑团
-- 由真人 GM 主持时用它管理角色卡、骰子与地图
+- 和朋友在线上跑一场 5e 战役，AI 出 DM
+- 断网环境下用本地模型进行私人跑团
+- 真人当 DM 时用应用管理角色卡、骰子和地图
+- 用自己的 Codex/Claude Code 订阅驱动叙事和配图
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:游戏/TTRPG 工具
 
 ## 证据(README 行号)
 
-> L22: **Open Game Master** runs multiplayer (and solo) 5e
-> L30: players and the GM. **The narrator never owns the numbers**: dice, hit points, spell slots, conditions, and the dea
-> L90:  A human-GM mode where a person narrates (usually over the voice chat) and the app keeps sheets, dice, maps and the
+> L17: **Open Game Master** runs multiplayer (and solo) 5e
+> L19: AI you already have: **a local model** (llama.cpp, Ollama, LM Studio, vLLM), **an
+> L107: You need **Node 22.18+, 24 or 26+** (or Docker) and **a storyteller**: a local
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0b17eb6eaaa1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cd3f09399a41` · [字段定义](../../DATASET.md)*

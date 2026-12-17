@@ -2,9 +2,9 @@
 
 ⭐ 137 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NingyuSUN/bioai-evidence-validator) · [官网](https://ningyusun.github.io/bioai-evidence-validator/) · 个人维护
 
-**给生物文献策展流程校验 AI 生成声明证据的门控引擎**
+**审计 AI 生成的生物医学声明并按用途决定是否收录**
 
-面向 AI 辅助生物医学文献策展的确定性校验与策略引擎：将 AI 生成的声明对照 SHA-256 固定的来源逐条审计，按用途（research_summary/curated_catalog/training_data）独立判定准入、拒绝或转人工。核心机制为 5 层流水线——LinkML 记录契约、六个离线来源 grounders、语义支持守卫、带防博弈反馈回路的逐用途策略、含 Krippendorff's α 的分级参考层；不可修复的冲突直送人工，可修复错误返回精确替换 ID。提供 PyPI 包、CLI、Python API 与 GitHub Actions 门控，离线复算在本地 CPU 运行。临床诊断用途声明在范围之外。
+面向生物文献策展（biocuration）场景的确定性证据校验与策略引擎：将 AI 生成的声明对照 SHA-256 固定的来源做逐字节重算校验，覆盖标识符、引文、本体 ID、HGVS、语义支持与数值边界，按 research_summary / curated_catalog / training_data 等不同用途分别给出 admit/reject/review 决策；可修复错误回馈给模型，矛盾与语义漂移直接路由给人工。提供 CLI、Python API 与 GitHub Actions 接入，Apache-2.0，临床诊断明确排除在范围之外。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 层确定性校验流水线，27 条规则码，逐用途准入判定
-- SHA-256 快照固定来源，离线字节级复算（本地 CPU，0.48 ms/item）
-- 可修复错误返回精确替换 ID，冲突与语义漂移直送人工
-- 提供 CLI、Python API 与 GitHub Actions PR 门控
+- 5 层确定性校验管线，离线 CPU 重算（约 0.48 ms/item）
+- 27 条规则码（BEV001–BEV027）区分可修复错误与需人工裁决项
+- 防博弈反馈回路：判定类问题不回馈模型，precedent 只收紧不放宽
+- CLI + Python API + GitHub Actions 门禁接入
 
 ## 适用场景
 
-- 在文献综述/策展目录中拦截 AI 生成的错误 PMID、错误术语或伪造引文
-- 将声明校验嵌入 CI 对策展记录 YAML 做 PR 门控
-- 按下游用途区分准入策略并保留 SHA-256 审计痕迹
+- 在文献策展流水线中拦截 AI 生成的错误 PMID/引文/本体 ID
+- 在 GitHub Actions 中对声明记录做 PR 门禁
+- 为研究摘要与人工策展目录设置不同的收录策略
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L17: **BioAI Evidence Validator** deterministically audits AI-generated biomedical claims against SHA-256-pinned sources
-> L52: **LinkML is only Layer 1 (the typed record contract).** A **5-layer deterministic verification pipeline** separates
 > L61: |**L4 · Per-Use Policy & Feedback**|`engine.py`, `profiles/*.yaml`, `feedback.py`|Evaluates `research_summary`, `cu
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `37ec51ec54d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e24d8df19965` · [字段定义](../../DATASET.md)*

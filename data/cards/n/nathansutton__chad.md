@@ -2,9 +2,9 @@
 
 ⭐ 144 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nathansutton/chad) · 个人维护
 
-**在 Apple Silicon Mac 上本地运行的编程 Agent（MLX + 27B 模型）**
+**在 Apple Silicon Mac 上本地运行的编码 agent，无需 API key**
 
-面向 MacBook Pro 用户的本地编程 Agent：基于 MLX 在 Apple Silicon 上运行单个 Qwen 3.8 27B 模型（Unsloth Q3 GGUF 权重），无需 API key，首次运行下载约 14 GB 模型。Agent 循环直接持有后端进程而非走 /completions 端点，配合自定义 kernel 与 dflash2 drafter 实现约 50 tokens/s 生成。定位为'监督下的编程'：自动读代码、改代码、跑测试直到通过。限制：需要 24 GB 内存的 Apple Silicon 设备，不支持自选模型。
+chad 是一个完全运行在 Apple Silicon Mac 上的编码 agent，通过 MLX 推理，使用单一 Qwen4-35B-A3B 模型（约 27 GB 下载），无需 API key。agent 循环直接持有后端进程而非走标准 /completions 端点，以保持 KV cache 稳定；权重为 Unsloth 的 GGUF 量化格式原生读入 MLX。以 PyPI 包 chad-code 分发，可通过 uvx 运行；附带 prove 离线冒烟测试和 chad-bench 吞吐基准。限制：需要 24 GB 以上内存的 Apple Silicon，不支持自选模型，不面向数据中心级前沿模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 MLX 全本地运行，单模型（Qwen 27B）无 API key
-- Agent 循环直接管理后端进程，KV cache 更稳定
-- 提供 uvx 一键运行与离线冒烟测试（4 个修复任务）
-- 支持 MCP servers、Agent Skills、plan mode 等配置
+- 通过 MLX 与定制 Metal 内核在 Apple Silicon 上本地推理
+- 单一模型（Qwen4-35B-A3B）+ 紧耦合 agent 循环，无 API key
+- M4 Pro 上基准读取约 415 tokens/秒、写入超 100 tokens/秒
+- 自带 prove 冒烟测试与 chad-bench 性能基准工具
 
 ## 适用场景
 
-- 在 MacBook Pro 上离线跑通失败测试的自动修复流程
-- 不想付 API 费用、数据不出本地的辅助编程
-- 让 Agent 在监督下完成读码、改码、跑测试的闭环
+- 在没有独立 GPU 的 MacBook Pro 上让本地模型修复失败的测试
+- 离线/无 API key 环境下进行受监督的编码任务
+- 复现或测量本机上的本地模型吞吐数据
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: chad is a coding agent that runs entirely on an Apple Silicon Mac via
-> L21: chad fixing a failing test end to end: reason, read, edit, run pytest, confirm green, all on a local model
-> L32: **1 capable model**. `Qwen 3.8 27B`. This isn't the frontier, but you probably aren't solving frontier problems. Fo
+> L11: MLX. One 35B model and no API key.
+> L32: **1 capable model**. `Qwen4-35B-A3B`. This isn't the frontier, but you probably aren't solving frontier problems. F
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `e3fd95594246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5757b2846116` · [字段定义](../../DATASET.md)*

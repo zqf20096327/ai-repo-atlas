@@ -2,9 +2,9 @@
 
 ⭐ 138 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/igorls/comfyui-h3-editor) · [官网](https://igorls.github.io/comfyui-h3-editor/) · 个人维护
 
-**ComfyUI 内的 MiniMax H3 时间线视频剪辑编辑器**
+**ComfyUI 内的 MiniMax H3 时间线视频编辑器，支持 Agent 自动化**
 
-运行在 ComfyUI 内的自定义节点包，为 MiniMax H3 视频生成提供时间线编辑器：用户写分镜文本，由本机 GPU 渲染视频片段，支持角色一致性（@Name 引用带图片与语音的成员）、片段延长/桥接/合并、剪辑分割变速转场、音乐与旁白混音导出。内置多个 H3 系模型选择，可挂 LoRA 与加速节点，也支持语言模型代写分镜（OpenAI 兼容端点/Anthropic/Gemini/Ollama）。通过 Comfy Registry 或 git clone 安装，首套模型约 54 GB。
+作为 ComfyUI 自定义节点安装，在 ComfyUI 内提供时间线式视频编辑：用文字描述镜头并渲染画面与同步音频，支持剪辑（裁切/变速/拼接）、最多 8 个参考图的固定角色、最长 30 秒的动作迁移、游戏精灵四向/八向循环制作，输出 MP4 或透明 WebM。依赖 ComfyUI 0.43+ 与本地 GPU 上的 H3 模型权重（起步约 54 GB，提供 16–24 GB VRAM 的 GGUF 量化方案），并附带 HTTP API、agent skill 与零依赖 Python 客户端供自动化调用。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 写分镜即生成：编辑器自动构建并排队 ComfyUI 图，边采样边预览
-- 角色一致性：成员最多 8 张参考图，@Name 或拖入文本引用
-- 无可见切点的片段延长/桥接，从真实帧与声音延续
-- 全部功能以 HTTP 调用暴露，附 agent skill 供 agent 生成视频
+- 写镜头而非连节点：文字描述生成画面与同步音频，时间线剪辑与导出
+- 固定角色（8 个参考图/声音）与最长 30 秒动作迁移
+- 13 个内置 H3 模型档位，支持 GGUF 量化与 4B/8B 文本编码器降低显存
+- Agent-ready HTTP API、agent skill 与零依赖 Python 客户端
 
 ## 适用场景
 
-- 在 ComfyUI 里写分镜并用自己的 GPU 渲染短片
-- 保持角色与场景一致地生成多镜头成片
-- 让 agent 通过 HTTP 接口自动产出视频
+- 在 ComfyUI 内用文字描述生成并剪辑多镜头视频
+- 为视频保持固定角色形象与声音的一致性
+- 通过 HTTP API 让 agent 自动完成视频制作流程
+- 制作游戏角色的四向/八向行走循环精灵图
 
 ## 场景标签
 
@@ -37,9 +38,10 @@
 
 ## 证据(README 行号)
 
-> L3: A timeline video editor for MiniMax H3, inside ComfyUI. Write your shots,
-> L53: - **Let an agent make the video.** Everything the editor does is an HTTP call,
-> L69: You need a recent ComfyUI with its built-in MiniMax H3 support: 0.43 or newer.
+> L8: **A timeline video editor for MiniMax H3, built right inside ComfyUI.**
+> L9: Write shots, render picture and synchronized sound on your own GPU, and cut them together — without wiring node grap
+> L40: - **Vision AI writer** — draft or rewrite shots from your cast and reference images via local ComfyUI, OpenAI-compa
+> L41: - **Agent-ready API** — automate the entire editor over HTTP with the included skill and zero-dependency Python cli
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e4b8c8e03458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4951ed2b45ec` · [字段定义](../../DATASET.md)*

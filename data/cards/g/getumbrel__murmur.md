@@ -2,9 +2,9 @@
 
 ⭐ 127 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/getumbrel/murmur) · 组织维护
 
-**Hermes agent 的多端聊天界面客户端**
+**为 Hermes agents 提供多端聊天界面的客户端应用**
 
-面向 Hermes Agent 的界面应用：让用户在浏览器、macOS/Windows/Linux 桌面端或手机上与自托管硬件上的 agent 单聊或群聊，支持为每个 agent 设定模板与配色、连接 Notion 等应用、通过 WhatsApp/Telegram/Matrix 收发消息，并提供计划展示、语音对话、例行任务与记忆管理。Hermes 可内置运行或连接已有实例，agent 数据保留在 Hermes 侧。需 Hermes Agent 0.21.4 或更新版本。
+Murmur 是 Hermes Agent 的图形前端：以 Buddy 角色形式管理多个 agent，支持单独或群聊对话、流式输出、计划清单展示、语音通话，并接入 Notion/Gmail 等外部应用。通过 WhatsApp/Telegram/Matrix 收发消息，浏览器、macOS/Windows/Linux 桌面应用与 iPhone/Android 应用共享同一份数据。模型来源可用 ChatGPT 账号、Umbrel 本地模型、Ollama 或 API key。架构上是 React 应用加小型 Node 服务器，读取/写入 Hermes 的 profiles 与 sessions。
 
 ## 筛选速览
 
@@ -16,31 +16,29 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 同一实例覆盖浏览器、桌面应用与手机，聊天跨设备接续
-- 内置或外接 Hermes Agent，读取已有记忆与聊天记录
-- 接入 Ollama、OpenRouter、OpenAI、Anthropic 等模型来源，可随时切换
-- 通过 WhatsApp/Telegram/Matrix 与 agent 文字对话，agent 变更操作前需确认
+- 多端同步：浏览器、桌面应用与手机应用连接同一 Hermes
+- 接入 WhatsApp/Telegram/Matrix，以短信形式与 agent 对话
+- agent 执行敏感操作前展示内容并等待用户确认
+- 支持模板快速创建 agent 并赋予个性与颜色
 
 ## 适用场景
 
-- 在自己服务器或 Umbrel 上运行 agent 并从多设备访问
-- 把多个 agent 拉进群聊协作完成任务
-- 在 WhatsApp 或 Telegram 里直接给 agent 发消息
-- 让 agent 定时执行晨报等例行任务并管理其记忆
+- 在自己的硬件上运行 AI agent 并从手机随时对话
+- 让多个 agent 在群聊中协作完成任务
+- 把 agent 接入 WhatsApp/Telegram 随时差遣
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: Murmur is the app for Hermes Agent, the open-source agent that runs on your own hardware, remembers what matters, u
-> L135: - **Hermes does the work.** Agents are Hermes profiles and chats are Hermes sessions. Murmur reads and writes the 
-> L137: - **Murmur is the experience.** A mobile-first React app and a tiny Node server with no dependencies. The browser 
+> L149: - **Hermes does the work.** Agents are Hermes profiles and chats are Hermes sessions. Murmur reads and writes the 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `85b1a4cb9b98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b1c970d92c68` · [字段定义](../../DATASET.md)*

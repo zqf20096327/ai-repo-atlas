@@ -2,15 +2,15 @@
 
 ⭐ 135 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/flamehaven01/AI-SLOP-Detector) · [官网](https://flamehaven.space/work/ai-slop-detector/) · 个人维护
 
-**检测 AI 生成代码中空壳与虚假文档的本地静态分析器**
+**检测 AI 生成代码中空壳实现的本地静态分析工具**
 
-面向开发者与 AI agent 的本地静态分析器，针对 Python、JS/TS、Go、Rust 检测空函数、虚假文档、被吞错误等结构性警示信号，为每个文件给出 0-100 分与 57 条规则命中。分析全程本地确定性运行，无需 API key、模型下载或网络调用，且不判断代码出自人还是 AI。为 agent 提供 AI 工单（绑定文件 SHA-256）、snapshot/prove 修复循环、MCP server 与 Claude Code skill；可通过 pip、npm、VS Code 扩展安装，并支持 CI 门禁与 pre-commit。
+面向 Python、JS/TS、Go、Rust 的确定性静态分析器，通过 AST/正则/词法扫描检测空函数、吞错、假文档、残留调试宏等 57 条规则，并为文件输出 0-100 缺陷分。面向开发者与 AI agent：提供 CLI、VS Code 扩展、CI 门禁（soft/hard/quarantine 模式）、pre-commit，以及面向 agent 的工单格式（SHA-256 绑定文件、ACK/REJECT 响应格式）和 snapshot/prove 修复核验回执；还提供 MCP server。全程本地运行，无需 API key、模型下载或网络调用，不判断代码由人还是 AI 编写。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 57 条规则覆盖 Python(39)、JS/TS(8)、Go(6)、Rust(4)
-- 本地确定性分析：无 API key、无模型下载、扫描期间无网络调用
-- AI 工单绑定文件 SHA-256，配套 snapshot/prove 修复验证循环
-- 提供 MCP server、Claude Code skill 与本地 REST API 接入 agent
+- 57 条规则覆盖 4 种语言，Python 基于 AST（39 条）
+- snapshot/prove 机制区分真修复、抑制注释与删除函数
+- AI 工单绑定文件 SHA-256，禁止用抑制注释消除警告
+- CLI、VS Code 扩展、CI 门禁、MCP server 多形态交付
 
 ## 适用场景
 
-- 在 CI 门禁中拦截 AI 生成的高分警示代码合并
-- 让 AI agent 按工单修复空壳函数并由 prove 验证结果
-- 用 VS Code 扩展在编辑器内查看行级警示与文件评分
+- 在 CI 中设置门禁拦截含空壳实现的合并
+- 为 AI agent 生成修复工单并用 prove 核验结果
+- 本地扫描代码库中吞错、stub、todo!() 等结构性问题
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8: Local, deterministic static analysis for Python, JavaScript/TypeScript, Go and Rust,
-> L40: AI-SLOP Detector is a static analyzer for that gap. It reads your code without
-> L49: - **Local only**: no API key, no model download, no network call during a scan
+> L10:  No API key. No model download. No network calls during analysis.
+> L43: tell whether a person or an AI wrote the code; it reports what is in the code.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `478b5491fc15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `95c246eb8b1f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 602 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
 
-**Google 训练的野生动物相机陷阱图像物种分类模型**
+**保护研究者用 AI 识别红外相机图像中的野生动物物种**
 
-由 Google 训练的两级模型级联：MegaDetector 检测器定位图像中的动物、人与车辆，SpeciesNet 分类器（EfficientNet V2 M 架构，训练数据超 6500 万张图像）将目标分类到 2000+ 标签（物种、高级分类单元与非动物类别）。提供 Python 包安装，支持按国家/地区代码做地理过滤，输出 JSON 预测结果并可转换为 MegaDetector 格式供 Timelapse 等工具使用。无 NVIDIA GPU 时也可在 CPU 上运行。
+Google 发布的物种识别模型级联：MegaDetector 检测相机陷阱图像中的动物/人/车辆，SpeciesNet 分类器（EfficientNet V2 M，2000+ 标签，6500 万图像训练）将检测目标分类到物种级，集成地理过滤与分类学归并，输出 JSON 格式预测。经 pip 安装 Python 包运行，可分步执行检测/分类/集成；支持视频（配合 megadetector 包）与 NVIDIA GPU 加速；模型权重可从 Kaggle 直接下载以供离线使用。也用于 Wildlife Insights 平台。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 检测器+分类器级联，覆盖 2000+ 物种与分类标签
-- 基于超 6500 万张地理多样图像训练
-- 支持 ISO 国家代码地理过滤（geofencing）与分类学汇总
-- 支持 NVIDIA GPU（CUDA）加速与 CPU 回退
+- 两模型级联：MegaDetector 目标检测 + SpeciesNet 物种分类（2000+ 标签）
+- 支持按 ISO 国家代码地理过滤预测并做分类学归并
+- run_model 可断点续跑，权重可从 Kaggle 下载供离线使用
+- 输出可转换为 MegaDetector 格式以导入 Timelapse 等审查工具
 
 ## 适用场景
 
-- 批量处理相机陷阱图像并输出物种识别结果
-- 保护从业者加速野生动物监测图像的分类整理
-- 配合 Timelapse 等图像审查工具使用识别输出
+- 批量处理野生动物相机陷阱图像并识别物种
+- 将识别结果导入 Timelapse 等图像审查工具复核
+- 在 GPU 服务器或 CPU 环境离线批量分类野外监测图像
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a18eaaa4db4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `94798cb68acb` · [字段定义](../../DATASET.md)*

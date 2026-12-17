@@ -2,9 +2,9 @@
 
 ⭐ 143 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
 
-**并行运行多个 AI 编码代理并进行编排调度的桌面与终端工具**
+**并行运行与编排多个 AI coding agent 的桌面/终端工具**
 
-DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，用于同时运行 Claude Code、Codex、OpenCode 等多个 AI 编码代理并查看其实时状态（Idle/Thinking/Working）。通过 .dot-agent-deck.toml 定义角色编排（orchestrator/coder/reviewer/release），调度代理基于 git worktree 创建仓库副本派发任务而不触碰工作区。支持 cron 定时任务、ssh 远程运行守护进程、OpenTelemetry 元数据遥测，桌面应用还支持语音指令。桌面版为 alpha，限 macOS Apple Silicon 与 Linux amd64；CLI 支持 macOS/Linux/WSL。
+以桌面应用和终端 UI 两种客户端形式并行运行多个 AI coding agent（Claude Code、Codex、OpenCode 等），通过后台 daemon 统一跟踪各 agent 的实时状态（Idle/Thinking/Working）。支持在 .dot-agent-deck.toml 中定义 orchestrator/coder/reviewer/release 等角色做编排，dispatcher 通过 git worktree 在独立副本中派发任务而不触碰工作区，另提供 cron 定时任务、ssh 远程运行与 OpenTelemetry 遥测。需用户已安装所接入的 agent CLI。
 
 ## 筛选速览
 
@@ -16,25 +16,25 @@ DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，用于同时运行
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行运行多个 AI 编码代理并显示实时状态，支持 detach 后恢复会话
-- 基于 .dot-agent-deck.toml 的角色编排（orchestrator/coder/reviewer/release）
-- 调度模式用 git worktree 创建仓库副本派发任务，不触碰原工作区
-- 支持 cron 定时、ssh 远程守护进程与 OpenTelemetry 遥测
+- 桌面应用与终端 UI 共享同一 daemon，agent 状态互通
+- 基于 git worktree 的 dispatch 模式，任务在仓库副本中执行
+- 角色编排（orchestrator/coder/reviewer/release）由 TOML 配置定义
+- 支持 cron 调度、ssh 远程环境与 OpenTelemetry 遥测
 
 ## 适用场景
 
-- 在同一界面并行管理多个编码代理的工作进度
-- 按角色编排让多个代理协作完成开发任务
-- 通过调度代理在隔离副本中执行改动并回报结果
-- 在多台机器上远程运行代理并保持会话
+- 同时运行多个 AI coding agent 并查看各自进度
+- 用角色编排让 orchestrator 把工作分派给 coder/reviewer
+- 在不影响本地工作区的情况下派发任务到独立副本
+- 通过 ssh 在远程机器上运行 agent 并断开连接
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4bbf2c412745` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0b33f1e02946` · [字段定义](../../DATASET.md)*

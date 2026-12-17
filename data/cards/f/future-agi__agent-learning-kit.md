@@ -2,16 +2,16 @@
 
 ⭐ 131 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
 
-**面向 AI agent 开发者的本地优先测试、仿真、红队与优化 SDK/CLI**
+**AI Agent 测试、仿真、红队与优化的本地 SDK/CLI 工具包**
 
-Agent Learning Kit 是 Future AGI 开源的本地优先 SDK 与 CLI（Python 包 agent-learning-kit、CLI agent-learn、TypeScript 包），将 simulate、evals、optimize 三个引擎合并为一个可复现的循环：仿真 agent 工作流、评估提示/输出/运行时契约/轨迹/记忆/检索/安全、优化薄弱层，并生成可回放的发布工件与本地发布门禁。提供 harness：指向 agent 源码即自动构建世界与测试场景，可经终端或 localhost:8777 网页对话驱动。快速起步完全离线、无需 API key；接入 Future AGI 平台评测为可选模式。
+由 Future AGI 维护的 Apache-2.0 开发者工具包，将 simulate、evals、optimize 三个引擎整合为 SDK 与 CLI（agent-learn）：支持本地世界与任务仿真、提示与输出评估、运行时契约与轨迹检查、红队攻击活动，以及覆盖提示/智能体/多智能体交互的优化搜索。全部流程可离线运行、无需 API key，并可将结果固化为可回放工件用于 CI 发布门禁；提供 Python 与 TypeScript 两种 SDK。面向开发 AI Agent 工作流的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,21 +20,21 @@ Agent Learning Kit 是 Future AGI 开源的本地优先 SDK 与 CLI（Python 包
 
 ## 能力要点
 
-- simulate/evals/optimize 三引擎四工作流（红队复用 simulate 与 evals）
-- harness 指向 agent 源码自动构建环境与已验证的测试场景
-- 本地发布门禁 release-check/release-proof 产出可回放发布证据
-- 框架适配探针覆盖 LangChain/LangGraph/LlamaIndex/AutoGen/CrewAI/MCP 等
+- simulate/evals/optimize 三引擎合一：仿真、评估、优化、红队四类工作流
+- 可离线全流程运行，无 API key 与网络依赖
+- harness 可读取 agent 源码自动构建世界与测试场景，终端或网页对话驱动
+- release-check/release-proof 本地发布门禁与可回放工件
 
 ## 适用场景
 
-- 在 CI 中对 agent 工作流做仿真、评估与回归回放
-- 对提示、记忆、检索、安全与鲁棒性做证据化评估
-- 运行红队活动检查 agent 的持久状态与自适应行为
-- 搜索优化提示、多 agent 交互与工作流配置
+- 在 CI 中为 Agent 工作流加评估与回归门禁
+- 发布前对 Agent 跑红队攻击活动
+- 对提示词、记忆、检索质量做本地评估
+- 对 LangChain/LangGraph 等框架接入层做探针测试
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `提示工程` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b5dc692d9a54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d37aeb5101a5` · [字段定义](../../DATASET.md)*

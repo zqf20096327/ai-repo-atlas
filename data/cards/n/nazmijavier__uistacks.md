@@ -2,9 +2,9 @@
 
 ⭐ 115 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
 
-**面向 AI agent/仪表盘/结账界面的 React 动效组件库**
+**面向 AI agent/仪表盘界面的动画 React 组件库（72 个免费组件）**
 
-提供 72 个 MIT 许可的免费 React 组件（每组件一个 .tsx 文件），覆盖 AI 聊天与 agent 流程、仪表盘图表、表单与结账等界面，基于 TypeScript、Tailwind CSS 4 与 Motion 编写，含 Light/Dark 主题、键盘可访问性与 reduced-motion 回退。设计为可被编码 agent 使用：提供 shadcn registry、MCP 服务器与 Claude Code skill，组件页附带可粘贴给 agent 的提示词。另有 Pro 付费组件集（395 组件等），不在本仓库内，需许可密钥。
+UI Stacks 是一套用 TypeScript、Tailwind CSS 4 和 Motion 编写的动画 React 组件库，面向 AI 聊天、agent 流程、仪表盘、表单与结算等界面。本仓库提供 MIT 许可的 72 个免费组件，每个组件为单个 .tsx 文件，含浅色/深色主题、键盘可访问性与 reduced motion 降级。安装方式包括复制文件、shadcn CLI、以及让编码 agent 通过提示词、agent skill 或 MCP 服务器查找并添加组件。另有付费的 UI Stacks Pro（401 个组件、166 个 block、21 个应用模板），代码不在本仓库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 72 个免费组件，MIT 许可，每组件一个 .tsx 文件
-- 提供 shadcn registry、MCP 服务器与 Claude Code skill 供 agent 检索安装组件
-- 基于 Motion 的动效，支持 reduced-motion 回退
-- 颜色/圆角/阴影由 styles/tokens.css 中 CSS 变量统一管理
+- 72 个免费组件，MIT 许可，每个为单个 .tsx 文件
+- 提供 shadcn registry、MCP 服务器与 agent skill 供编码 agent 查找和添加组件
+- 浅色/深色主题内置，支持键盘操作与屏幕阅读器标签
+- 动画由 Motion 驱动，系统要求 reduced motion 时回退为静态版本
 
 ## 适用场景
 
-- 为 AI 聊天或 agent 运行界面搭建前端 UI
-- 用 shadcn CLI 或编码 agent 按名安装动效组件
-- 构建带图表与计数动效的仪表盘页面
+- 为 AI 聊天或 agent 界面添加审批请求、生成进度等组件
+- 用 shadcn CLI 将组件直接加入 React/Next.js 项目
+- 让 Claude Code/Cursor 等编码 agent 通过 MCP 自动查找并安装组件
 
 ## 场景标签
 
- · 领域:前端/UI 组件库
+ · 领域:前端组件库/开发工具
 
 ## 证据(README 行号)
 
 > L26: **UI Stacks components for AI agents.** Animated React components for the screens people build most: AI chat and ag
 > L32: - **Built to be used by agents.** Each component page has a prompt you can paste into Claude Code, Cursor, Codex or
+> L188: The free set is a slice of the full library. **UI Stacks Pro** adds 401 more components, 166 blocks and 21 full ap
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7a8d059e2a6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `58c51aa25ddb` · [字段定义](../../DATASET.md)*

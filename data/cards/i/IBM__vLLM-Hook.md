@@ -2,9 +2,9 @@
 
 ⭐ 182 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/IBM/vLLM-Hook) · [官网](https://arxiv.org/abs/2603.06588) · 组织维护
 
-**vLLM 插件库：检视、分析与干预运行中 LLM 的内部状态**
+**vLLM 插件库：让开发者检查与操控模型内部状态**
 
-IBM Research 开发的 vLLM 插件库（MIA），面向开发者与研究人员，可检视、分析和干预部署在 vLLM 推理引擎上的大模型内部操作，包括注意力模式、注意力头、激活值的动态捕获与激活转向干预。模型无关、无需重写模型文件；以 MiaLLM 离线进程或 vllm serve+MiaClient 服务化两种方式运行，默认在 CUDA graphs 下工作，捕获与转向仅占解码吞吐量几个百分点。要求 Linux、NVIDIA GPU（CUDA 13 驱动）与 vLLM V2 模型运行器，不支持流水线并行。
+MIA（vLLM-Hook）是 IBM Research 发起的 vLLM 插件库，提供对运行于 vLLM 推理引擎的大模型的内部状态检查、分析与操控能力，包括注意力模式/注意力头/隐藏态捕获与激活转向干预，无需改写模型文件。支持离线（MiaLLM）与服务器（vllm serve + MiaClient）两种运行方式，默认在 CUDA graphs 下运行；要求 vLLM 0.32 的 V2 model runner、Linux、NVIDIA GPU（CUDA 13 驱动，在 H100 80GB 上验证）。提供注意力追踪安全护栏、重排序、幻觉检测等示例应用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ IBM Research 开发的 vLLM 插件库（MIA），面向开发者与研究人员�
 
 ## 能力要点
 
-- 模型无关插件系统，不重写模型文件即可接入 vLLM 引擎
-- 支持注意力/激活值捕获与激活转向（steering）干预
-- 默认保留引擎 CUDA graphs，捕获与转向开销为解码吞吐的百分之几
-- 提供安全护栏、重排序、幻觉检测等示例用例
+- 模型无关的 vLLM 插件系统，不重写模型文件
+- 支持内部状态捕获（hidden states、Q/K、attention）与激活转向
+- 默认保留引擎 CUDA graphs，捕获/转向开销为解码吞吐的百分之几
+- 支持张量并行（部分用例）与 rpc/disk 两种存储方式
 
 ## 适用场景
 
-- 研究 LLM 内部注意力与激活的运行机制
-- 为推理服务加入模型内部的安全护栏
-- 对已部署模型做激活转向以增强指令遵循
-- 构建基于内部状态的幻觉检测器
+- 在 vLLM 服务运行时捕获与分析注意力/隐藏态
+- 通过激活转向增强指令遵循
+- 构建模型内安全护栏与幻觉检测
+- 调试开放权重模型的内部行为
 
 ## 场景标签
 
-`网络安全` `LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/模型内部检查与操控
 
 ## 证据(README 行号)
 
-> L2: *A modular plugin library for vLLM.*
-> L8: MIA is a plugin library designed to let developers and researchers **inspect**, **analyze**, and **steer** the inter
-> L16: MIA is vLLM-Hook for vLLM 0.32 and its V2 model runner, under CUDA graphs by default. Two ways to run it:
+> L10: MIA is a plugin library designed to let developers and researchers **inspect**, **analyze**, and **steer** the inte
+> L118: MIA registers itself as a vLLM plugin, so every vLLM engine in this environment loads it: without
+> L290: vLLM-Hook MIA was started by IBM Research.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `e605e5682688` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `80834ec99b9f` · [字段定义](../../DATASET.md)*

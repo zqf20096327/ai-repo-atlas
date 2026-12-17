@@ -1,10 +1,10 @@
 # AtlasOmnia/hermes-tool-router
 
-⭐ 150 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 组织维护 · 中文 README
+⭐ 150 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 个人维护
 
-**Hermes Agent 插件：首轮确定性收敛工具面以降低 token 开销**
+**为 Hermes Agent 提供确定性工具路由的插件：缩小每轮发送给模型的工具列表**
 
-面向 Hermes Agent 的独立实验性插件，在首轮对话前通过确定性规则或可选的小型分类器收敛工具 schema，减少发送给主模型的首轮 token 开销；不确定时 fail-open 保留完整工具面，后续按需永久补加工具集，会话粘性不复裁剪。分类器默认关闭，可接入 OpenRouter 做首轮意图分类。README 明确标注实验性质，建议先在独立 profile 测试，且列出多项已知限制（恢复丢弃宿主新增工具、注册表移除后无法按名加载等）。
+AtlasOmnia Hermes Agent 工具集中的一个插件，控制每次聊天发送给模型的工具清单：用户可用预设（preset）指定聊天可用的工具集，或开启可选的自动路由，用首轮提示词收窄工具列表并可在后续轮次恢复；支持斜杠命令、config.yaml 与 presets.yaml 配置、每聊天状态持久化、越权工具调用拦截。路由确定性规则失败时 fail-open 发送全量工具；可选接入 OpenRouter 快速分类器提升首轮路由质量。声明 0.3.0 为实验版本，建议在独立 Hermes 配置文件上测试。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 首轮确定性/可选分类器路由收敛工具 schema
-- fail-open：不确定、超时、输出无效时保留完整工具面
-- 可选 OpenRouter 小分类器，仅用于首轮分类请求
-- 附带 python diagnostics.py 诊断脚本（退出码 0/2 判定路由可用性）
+- 每聊天工具预设，状态持久化并随上下文压缩保留
+- 首轮自动路由：确定性意图分类收窄工具面，支持单调恢复与会话粘性
+- fail-open 设计：分类器不可用/超时/低置信时回退全量工具面
+- 可选 OpenRouter 分类器，路由不可用时立即本地回退
 
 ## 适用场景
 
-- 工具集很多的 Hermes Agent 降低首轮 token 与延迟成本
-- 在保留模型能力感知（'what can you do?'）前提下裁剪工具面
-- 用 /router off 随时关闭路由而不调用模型
+- 减少 Agent 首轮请求中发送的工具定义 token 量
+- 为不同聊天固定可用的工具集（如 coding/daily）
+- 阻止模型调用预设之外的工具并提示切换方式
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Experimental standalone Hermes Agent plugin for reducing first-turn tool-schema overhead without repeatedly changing
-> L13: The router classifies only the first turn. High-confidence routes send a smaller tool schema to the main model; unc
-> L21: OpenRouter is used only for the small first-turn classification request; it does not replace your main Hermes model
+> L1: # Hermes Tool Router
+> L13: A **preset** sets the tool list for one chat. **Automatic routing** is optional: it uses the first prompt to narrow
+> L121: - **First-turn routing:** deterministic intent classification narrows the live tool surface before the first provi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `bc06f8cf35b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `baaf2b7fde71` · [字段定义](../../DATASET.md)*

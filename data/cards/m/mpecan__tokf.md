@@ -2,15 +2,15 @@
 
 ⭐ 204 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mpecan/tokf) · [官网](https://tokf.net) · 个人维护
 
-**压缩 CLI 命令输出以减少 AI agent 上下文消耗的工具**
+**压缩 CLI 命令输出的工具，降低 LLM 上下文消耗**
 
-Rust 编写的配置驱动 CLI 工具：拦截 git、cargo、docker、npm 等命令输出，应用 TOML 过滤器后只输出关键信息，声称降低 60–90% 的 LLM 上下文消耗。过滤器以纯 TOML 文件定义，无需重编译即可编写、分享或覆盖；内置覆盖 git、cargo、npm、kubectl 等的过滤器库，另有 err/test/summary 三个通用压缩子命令。通过 hook 集成到 Claude Code 等 AI 编码工具实现自动过滤，支持自动包裹 make/just 逐行过滤、退出码透传与彩色输出保留。面向使用 AI 编码代理的开发者。
+以 Rust 编写的 CLI 工具：拦截 git push、cargo test、docker build 等命令的冗长输出，按 TOML 过滤规则只保留关键行，README 声称减少 60–90% 上下文消耗。面向使用 AI 编码工具的开发者，通过安装 hook 让 AI agent 执行的每条命令自动过滤。内置 git/cargo/npm/docker/kubectl 等过滤器库，无专用过滤器时提供 err/test/summary 三个通用子命令；过滤规则为可编写、共享与覆盖的 TOML 文件，无需重编译，并提供过滤结果的可恢复原始输出（tokf raw）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Rust 编写的配置驱动 CLI 工具：拦截 git、cargo、docker、npm 等命
 
 ## 能力要点
 
-- TOML 过滤器无需重编译，可编写、分享、覆盖（项目级/用户级 shadow 机制）
-- 内置 git/cargo/docker/npm/kubectl/gradle 等过滤器库，git status 实测平均降低 24.4% token
-- tokf err / test / summary 三个通用子命令处理任意命令输出
-- hook 集成 AI 编码工具自动过滤，make/just 逐行包裹，退出码掩码与透传控制
+- TOML 配置驱动的命令输出过滤，无需重编译
+- 内置 git/cargo/npm/docker/gradle/kubectl/pytest 等过滤器库
+- tokf err/test/summary 三个通用命令处理任意输出
+- tokf setup 自动检测 AI 工具并安装 hook，tokf gain 统计节省 token
 
 ## 适用场景
 
-- 让 AI 编码代理看到的命令输出更精简，节省上下文窗口
-- 从长构建日志中只提取错误与测试失败信息
-- 自定义并分享团队常用命令的输出过滤规则
+- 让 AI 编码 agent 执行命令时只看到精简输出，节省上下文窗口
+- 查看 cargo test / git push 等命令时过滤编译与进度噪声
+- 统计 AI 会话中命令输出的 token 节省量
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Rust 编写的配置驱动 CLI 工具：拦截 git、cargo、docker、npm 等命
 
 ## 证据(README 行号)
 
+> L8: **tokf.net** — reduce LLM context consumption from CLI commands by 60–90%.
 > L10: Commands like `git push`, `cargo test`, and `docker build` produce verbose output packed with progress bars, compil
-> L90: ## Set up automatic filtering
-> L92: If you use an AI coding tool, install the hook so every command is filtered automatically — no `tokf run` prefix ne
+> L50: tokf setup                      # detect your AI tools and install hooks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `f05e7f0fb7c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `80a63b64d5e8` · [字段定义](../../DATASET.md)*

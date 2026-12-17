@@ -2,9 +2,9 @@
 
 ⭐ 131 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sosadly/blockbench-mcp) · 个人维护
 
-**让 AI 助手直接操控 Blockbench 建模的 MCP 服务器与插件**
+**让 AI 助手直接控制 Blockbench 编辑器的 MCP 服务器与插件**
 
-由桥接插件和 MCP 服务器两部分组成：插件在 Blockbench 桌面版内通过 127.0.0.1:8787 的本地 HTTP 端点执行命令，Node 进程通过 stdio 将 Blockbench 暴露为 MCP 工具。提供 86 个工具，覆盖建模、贴图、骨骼绑定、关键帧动画、参考图检索、复杂度审计、截图自检、人工审核门与 glTF 导出。需 Blockbench 桌面版 4.8+、Node.js 18+ 和支持 MCP 的客户端。
+由两部分组成：运行在 Blockbench 桌面版内的桥接插件（在 127.0.0.1:8787 提供本地 HTTP 端点）和一个由 AI 客户端启动的 Node MCP 服务器（stdio 传输），将 Blockbench 暴露为 86 个 MCP 工具。AI 可创建 Minecraft Java/Bedrock/GeckoLib 模型、逐像素绘制纹理、搭建骨架、写关键帧动画、安装插件并截图自查；各阶段设有质量门（cube 预算、密度审计、z-fighting 自动修复）。要求 Blockbench 桌面版 4.8+ 与 Node.js 18+，Web 版不支持。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 86 个 MCP 工具覆盖 blockout、贴图、绑定、动画到导出的流程
-- 阶段间质量门：复杂度审计、z-fighting 自动修复、动画行程检测
-- request_review 人工审核门与 MCP Copilot 面板实时显示命令日志
-- 默认 glTF 导出可导入 Godot、Unity、Blender
+- 86 个 MCP 工具覆盖建模、纹理、绑骨、动画与导出全流程
+- 阶段间质量门：cube 预算、audit_complexity 密度分级、z-fighting 世界空间检测与自动修复
+- generate_animation 生成 idle/walk/run/attack 等基础循环动画，analyze_animation 量化校验
+- request_review 人工审核门与 compare_reference 轮廓 IoU 匹配
 
 ## 适用场景
 
-- 用 Claude Code 或 Cursor 生成 Minecraft Java/Bedrock/GeckoLib 模型
-- 让 AI 逐像素绘制贴图并写关键帧动画
-- AI 生成模型后通过截图和参考图比对自检
+- 让 Claude Code/Cursor 等 AI 客户端在 Blockbench 里生成并打磨 Minecraft 模型
+- 为 GeckoLib 等 Mod 格式批量产出带绑骨与动画的实体模型
+- 导出 glTF 供 Godot/Unity/Blender 后续使用
 
 ## 场景标签
 
- · 领域:AI 工具/3D 建模
+ · 领域:游戏美术/3D 建模工具链
 
 ## 证据(README 行号)
 
 > L15: **Blockbench MCP** is an open-source Model Context Protocol server that connects AI assistants such as **Claude Cod
 > L17: It has **86 MCP tools** over one local connection. They cover blockout, detailing, texturing, rigging, animation an
-> L57: |**Bridge plugin** (`plugin/blockbench_mcp.js`)|Inside Blockbench (desktop)|Hosts a local HTTP endpoint on `127.0.0
+> L93: - **Blockbench desktop app 4.8+.** The web app cannot host the bridge; see Limitations.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b707669af257` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f63d3e1da081` · [字段定义](../../DATASET.md)*

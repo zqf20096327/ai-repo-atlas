@@ -2,9 +2,9 @@
 
 ⭐ 116 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
 
-**面向开发者的 ElevenLabs 平台 CLI：全 API 接入与 Agents as Code 管理**
+**面向 ElevenLabs 平台用户的命令行客户端与语音 Agent 配置管理工具**
 
-ElevenLabs 平台的命令行客户端，提供两类能力：将平台全部 API 端点映射为子命令；以及 Agents as Code——以本地 JSON/YAML/TOML 配置文件管理 Conversational AI agent，支持 init 脚手架、push/pull 无损同步、分支与模板、workflow 流程图绘制（本地读取、无需 API key）。认证支持环境变量、.env 文件、单次传参及 CI 场景下的 workload identity federation（OIDC 换取短时 token）。通过 Homebrew/Scoop/npm/安装脚本分发，也可从 Rust 源码构建。
+为 ElevenLabs 平台提供的 Rust 编写 CLI：一方面把平台全部 API 端点映射为子命令，用户可从终端调用语音合成、Flows 图像/视频生成等接口；另一方面提供 Agents as Code 工作流，用本地 JSON/YAML/TOML 配置文件管理对话式 AI Agent，支持 init/push/pull 同步、分支、模板与工作流流程图绘制。认证支持 API key 环境变量、.env 文件及 CI 场景下的 workload identity federation（OIDC 换取短期令牌）。安装覆盖 Homebrew/Scoop/npm/脚本/源码构建。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@ ElevenLabs 平台的命令行客户端，提供两类能力：将平台全部 AP
 
 ## 能力要点
 
-- 全部 ElevenLabs API 端点均可作为子命令调用
-- Agents as Code：本地配置文件与云端 agent 的无损 push/pull 同步
-- workload identity federation：CI/云环境免存储 API key 认证
-- agents workflow diagram 将 workflow 配置绘制为 ASCII/mermaid 流程图
+- 全部 API 端点暴露为 `elevenlabs <resource> <method>` 子命令
+- Agents as Code：本地 JSON/YAML/TOML 配置与平台无损往返同步
+- workload identity federation 支持 GitHub Actions/GCP/AWS/Azure/K8s OIDC 令牌认证
+- `agents workflow diagram` 本地离线渲染工作流 ASCII/mermaid 流程图
 
 ## 适用场景
 
-- 在终端直接调用语音合成、图像生成等 ElevenLabs API
-- 以配置文件版本化管理对话式 AI agent 并同步到云端
-- 在 CI 中免密认证调用 ElevenLabs API
-- 审阅 agent workflow 的 diff 时生成流程图
+- 在终端直接调用文本转语音并播放（elevenlabs say）
+- 以配置文件方式版本化管理对话式 AI Agent 并推拉同步
+- 在 CI 中无静态密钥认证并调用 ElevenLabs API
+- 用流程图审阅 Agent 工作流的结构与分支
 
 ## 场景标签
 
-`语音合成` `图像生成` · 领域:内容生成
+`语音合成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Command-line interface for the ElevenLabs platform.
 > L9: - **Full API access** — every ElevenLabs API endpoint is available as a subcommand (`elevenlabs <resource> <method>`
 > L10: - **Agents as Code** — manage Conversational AI agents from local configuration files, with templates, branches, an
-> L163: Manage Conversational AI agents from local configuration files. `elevenlabs agents init` scaffolds a project; agen
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3a7866870b1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `045a04c7409f` · [字段定义](../../DATASET.md)*

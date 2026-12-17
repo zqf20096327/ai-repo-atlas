@@ -2,9 +2,9 @@
 
 ⭐ 118 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
 
-**PyTorch 多因子量化研究流水线：因子构建到成本感知回测**
+**基于 PyTorch 的 A 股多因子量化研究工具库**
 
-面向横截面因子研究的可复现 PyTorch 研究栈：流水线覆盖数据、涨跌停/停牌掩码、213 个因子、模型打分（MLP/Transformer，含 IC/RankIC 损失）、组合构建与成本感知回测。明确声明自身为研究基线而非实盘交易系统，提供合成数据零配置演示（无需行情账户或 API key，CPU 笔记本约 30-90 秒跑完），并要求以可复现性契约留存运行证据，失败与阻塞结果同样记录。以 PyPI 包与源码安装提供，附 Colab 入口。
+实现 Yimin Du 论文中的 mask-first 方法：213 个掩码感知因子（204 个手工因子 + 9 个 Alpha101 公式）、公共数据验证、Markowitz 组合优化与成本感知回测，面向中国 A 股截面研究。快速开始用 pip 安装后一条命令跑合成数据演示，无需 API key 可在 CPU 运行。带统计推断审计（Newey–West、Benjamini–Yekutieli 校正）、walk-forward 重训练 MLP/Transformer 预测，以及与 Qlib/pandas/Polars 的算子基准对比。声明仅用于研究与教育，论文数据面板需单独许可。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 213 个 mask-aware PyTorch 因子，含 Alpha101 风格因子与中性化模块
-- 端到端路径：数据→掩码→因子→打分→组合权重→成本感知回测
-- 四条数据路径：合成数据、AkShare、Baostock、yfinance
-- 类型化组合决策适配器（asset_action/target_weight 等）
+- 213 个 mask-first 因子，支持逐因子流式 IC 筛查
+- 带 Newey–West 与 Benjamini–Yekutieli 校正的因子显著性审计
+- 三种回测记账模式（target_difference/self_financing/constrained）
+- 组合决策 adapter 供研究 agent 查询目标权重，不下单
 
 ## 适用场景
 
-- 在公开数据上复现 A 股横截面因子研究流程
-- 无需行情账户即可跑通合成数据的完整研究流水线
-- 为编码/量化 agent 提供可复现性基准挑战
-- 教学与科研中展示因子到回测的完整工作流
+- 复现论文中的 A 股多因子截面研究流程
+- 在自己的 CSV/面板数据上做因子构建与 IC 筛查
+- 评估交易成本敏感性对轮动策略的影响
+- 用组合决策 adapter 做量化 agent 基准测试
 
 ## 场景标签
 
-`金融量化` `科研工具` · 领域:学习与行业
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: **A reproducible PyTorch research stack for cross-sectional factor research:
-> L93: `ml-quant-trading` is a reproducible quant research baseline, not a live
-> L50: data -> masks -> 213 factors -> model scores -> portfolio weights -> cost-aware backtest
+> L164: The demo trains an MLP with
+> L116: The engine runs **204 handcrafted factors** and **9 Alpha101 formulas**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `87325625a1f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7b8ec3f78e60` · [字段定义](../../DATASET.md)*

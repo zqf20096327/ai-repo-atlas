@@ -2,9 +2,9 @@
 
 ⭐ 169 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xu20060420fan-cell/workbuddy2api-trae-qoder-minimax-panel) · [官网](https://xspirt.online/portal/resource/workbuddy2api-panel/) · 个人维护 · 中文 README
 
-**自托管多平台账号池网关：统一 OpenAI 兼容接口与管理面板**
+**多平台 AI 账号池的 OpenAI 兼容网关与自托管管理面板**
 
-Go 编写的自托管账号管理面板与 OpenAI 兼容网关，聚合 WorkBuddy、CodeBuddy、Trae、Qoder、MiniMax、豆包、华为云 CodeArts 账号及 Google Gemini 官方 Key。提供账号池轮转、切号、冷却熔断、会话粘性、每日签到保活与任务中心；网关暴露 chat/completions、Responses 与模型列表接口，支持 SSE 流式。模型名前缀区分平台。限制：仅供本人账号自用，不支持共享号池与付费服务；CodeArts 因接口变动频繁仅承诺尽力维护。
+自托管网关与 Web 面板，把 WorkBuddy、CodeBuddy、Trae、Qoder、MiniMax、豆包、华为云 CodeArts 等平台的个人账号统一为 OpenAI 兼容 API，支持聊天补全、Responses 接口与 SSE 流式响应。核心机制包括账号池轮转、一键切号、会话粘性、冷却与熔断，并执行每日签到、保活与成长任务领取；也可接入 Google Gemini 官方 API Key。仅限本人有权使用的账号，不涉及共享号池。提供发行版二进制、Docker Compose 与源码三种运行方式，凭据均保存在本机。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的自托管账号管理面板与 OpenAI 兼容网关，聚合 WorkBudd
 
 ## 能力要点
 
-- 多平台账号聚合：OAuth/浏览器授权登录、账号池轮转与一键切号
-- OpenAI 兼容网关：chat/completions、Responses 接口与 SSE 流式
-- 每日签到、保活与任务中心自动领取
-- 冷却熔断与会话粘性的账号池调度
+- 多平台账号统一为 OpenAI 兼容网关（chat/completions、Responses、SSE 流式）
+- 账号池轮转、会话粘性、冷却与熔断
+- 全平台每日签到、保活与成长任务一键完成
+- 自托管设计，凭据与会话保存在本机
 
 ## 适用场景
 
-- 把多个编码助手账号统一暴露成 OpenAI 兼容接口供本地工具调用
-- 自托管管理个人各平台账号的签到与保活
-- 接入 Gemini 官方 Key 并与其他平台统一分组管理
+- 把多个 coding 助手账号聚合成一个 OpenAI 兼容接口供本地客户端调用
+- 用 Web 面板管理多账号的签到与积分任务
+- 在本地部署替代第三方中转服务，凭据不出本机
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Go 编写的自托管账号管理面板与 OpenAI 兼容网关，聚合 WorkBudd
 
 ## 证据(README 行号)
 
-> L5: 一个自托管的账号管理面板和 OpenAI 兼容网关。用 Web 面板管理自己的 WorkBuddy、CodeBuddy、Trae、Qoder、MiniMax、豆包和华为云 CodeArts 账号，也可以接入 Google Gemin
-> L47: - 网关提供聊天补全、Responses 和模型列表，支持 SSE 流式响应。账号池支持轮转、会话粘性、冷却与熔断。
+> L7: 一个自托管的账号管理面板和 OpenAI 兼容网关。用 Web 面板管理自己的 WorkBuddy、CodeBuddy、Trae、Qoder、MiniMax、豆包和华为云 CodeArts 账号，也可以接入 Google Gemin
+> L49: - 网关提供聊天补全、Responses 和模型列表，支持 SSE 流式响应。账号池支持轮转、会话粘性、冷却与熔断。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0687d64bc864` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `74deea35ce33` · [字段定义](../../DATASET.md)*

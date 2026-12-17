@@ -2,9 +2,9 @@
 
 ⭐ 158 · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/GenAI-Gurus/awesome-eu-ai-act) · [官网](https://github.com/GenAI-Gurus/awesome-eu-ai-act#readme) · 组织维护
 
-**面向 AI Act 合规需求的官方资源与工具清单**
+**欧盟 AI 法案合规资源清单：官方文本、工具与开源项目**
 
-围绕欧盟 AI Act 合规的聚合清单：收录 EUR-Lex 法规文本、欧盟委员会与 AI Office 指南等官方来源，以及商业治理平台、AI Act 专用工具、开源合规项目（风险分级、Annex IV 文档生成、MCP 服务器）、风险评估工具与 agent 治理参考实现。面向需要理解和落地 AI Act 义务的开发者与企业合规人员，按类别组织链接并提供各条目的一句话说明。
+围绕欧盟 AI 法案合规维护的聚合清单：收录 EUR-Lex 法规文本与欧盟委员会、AI Office、欧洲议会发布的官方指南链接，第三方权威参考站，企业治理平台与 AI 法案专项工具（风险分级、Art.50 标识、AI 登记、素养自查等），以及开源合规平台、参考实现与风险评估分类工具。按官方来源、合规工具、开源项目、教育资料等章节组织，条目附一句功能说明。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 官方来源：法规全文、委员会指南、GPAI Code of Practice 等链接汇总
-- 收录 10+ 个开源 AI Act 合规平台与风险分级工具
-- 覆盖 agent 治理工具及与 NIST AI RMF、SOC 2 等框架的映射
-- 包含面向初创与中小企业的交互式指南与教育资源
+- 官方来源章节覆盖 EUR-Lex 法规全文、委员会指南与 GPAI 行为准则
+- 合规工具按企业级治理平台与 AI 法案专项工具分类，覆盖风险分级与 Art.50 标识
+- 开源项目章节收录约 20 个合规平台、参考实现与风险评估 CLI/分类器
+- 条目标注许可证与星数量等信息（如 MIT、~247 stars）
 
 ## 适用场景
 
-- 查找我的 AI 系统适用哪些 AI Act 风险等级与义务
-- 为企业合规流程选型治理平台或开源工具
-- 了解 GPAI 模型提供者的透明度与版权义务
-- 为 AI agent 的运行时治理寻找开源方案
+- 查找 AI 系统风险分级的官方依据与自查工具
+- 为企业选型 AI 治理平台提供候选清单
+- 寻找开源工具生成 Annex IV 技术文档或合规证据包
+- 了解 AI 法案实施时间线与最新修订动态
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L1: # Awesome EU AI Act Awesome
-> L5: ## Contents
-> L90: ## Open-Source Projects
+> L105: ## Open-Source Projects
+> L141: ### Educational & Informational
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `1e25dd611516` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `968f0b2dfbaa` · [字段定义](../../DATASET.md)*

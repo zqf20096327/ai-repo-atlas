@@ -2,16 +2,16 @@
 
 ⭐ 134 · Kotlin · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**把安卓手机变成后台自主操作应用的 AI 智能体**
+**安卓手机上的 Codex CLI，用虚拟屏执行跨应用任务**
 
-面向安卓用户的手机自动化 agent：在一台手机上运行四个独立后台虚拟屏（Android 10–17，1080p），通过读取屏幕、点击与输入执行跨应用任务，覆盖购物比价、游戏挂机、日程、办公文件编辑、来电处理与个人记忆索引等场景，提供 460+ 预置工作流与本地 mini-app 生成。支付类操作会中断并要求人工确认。以 ARM64/通用 APK 分发，支持 BYOK 自带 API key 或指向私有服务器，54+ 工具可无模型运行。
+独立发行（与 OpenAI 无关联）的 Android 应用，将 Codex CLI 直接运行在手机上：用户描述任务后自动决定使用命令行或在虚拟屏中打开应用操作。支持最多四个 1080p 虚拟屏并行、跨应用比价、圈搜识图、17 工具个人助理、语音指令驱动游戏任务等。本地运行 CLI 与虚拟屏；模型由用户选择 provider（可自带端点或 CC Switch），托管模型为可选，需账号登录，中国大陆充值经人工验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一台手机运行四个独立后台虚拟屏，主屏幕不被占用
-- 屏幕读取与自校验的跨应用自动化，弹窗自动恢复
-- 游戏可在后台画中画自主游玩，内置充值锁防止误付费
-- BYOK：自带 API key 或私有服务器，54+ 本地工具可无模型运行
+- 在 Android 10–17 手机本地运行 Codex CLI 与最多四个虚拟屏
+- 跨应用自动化：读屏取址、按钮移动后重校验、并行搜索比价
+- 17 工具个人助理（/assist）：翻译、会议纪要、收据提取、媒体编辑
+- 可自接兼容端点或自有服务器（BYOK/CC Switch）
 
 ## 适用场景
 
-- 一句话完成跨应用操作：从聊天取地址、查地图、写入日程
-- 后台自动跑游戏日常任务，主屏同时使用手机
-- 两个虚拟屏同时打开电商 App 做比价
-- 生成离线可用的迷你应用并固定到主屏
+- 在手机上用一句话让 agent 跨淘宝/京东比价并汇总表格
+- 让 agent 在后台虚拟屏里自动跑游戏任务，主屏保持可用
+- 拍菜单或截图做翻译、识图、要点提取
+- 提取收据图片/PDF 明细并导出 CSV 对账
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: **Your pocket productivity agent.**
-> L13: Sol Next turns the Android phone in your hand into four more phones. Real apps. Real games. Real taps, real typing,
-> L15: You give it one sentence. Sol finds the right buttons, handles the pop-ups, reads the screen to check its own work,
+> L13: **Bring Codex to your phone. Run tasks in Android apps on virtual screens.**
+> L15: Codex CLI runs directly on your Android phone. Describe a task and codex go decides when to use the command line an
+> L21: **What runs on the phone?** The CLI and virtual screens run locally without a computer. You choose a model provider
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dfd39fc83c71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e00d6d580ec1` · [字段定义](../../DATASET.md)*

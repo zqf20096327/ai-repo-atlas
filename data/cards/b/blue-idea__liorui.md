@@ -1,10 +1,10 @@
 # blue-idea/liorui
 
-⭐ 126 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://blueecho-six.vercel.app/products/liorui) · 个人维护
+⭐ 126 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://blueecho-six.vercel.app/products/liorui) · 组织维护
 
-**面向开发者的本地优先桌面 AI UI 原型生成器**
+**本地优先的桌面 AI UI 原型生成器，提示词/截图转可编辑 React 项目**
 
-跨平台桌面应用，将自然语言提示、截图或设计参考转换为可运行、可编辑的 React / Next.js / Expo 项目，项目文件、SQLite 状态、预览与 Git 快照均保留在本地。生成前先通过结构化问题产出设计蓝图供审批；生成后支持点击元素定位到组件文件行范围做局部编辑，并自动运行 TypeScript 诊断与构建校验进行修复循环。模型通过自带 API key 使用 OpenAI、DeepSeek、本地 Ollama 或任意 OpenAI 兼容端点。源码当前未公开，计划在达到 2k stars 后发布。
+桌面应用：用自然语言或截图生成可运行的 React / Next.js / Expo 项目原型，走蓝图确认、本地沙盒构建预览、元素级定位编辑的流程，每次迭代生成本地 Git 快照。BYOK 模式：用户自备 OpenAI、DeepSeek 密钥或运行本地 Ollama，应用本身免费、无账号无订阅。数据存本地 SQLite。构建生成项目需本地安装 pnpm 与 Expo 环境。提供 macOS Homebrew 安装与 Windows/Linux 安装包。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提示词/截图生成可运行 React / Next.js / Expo 项目
-- 点击元素定位源码行范围的局部编辑（Local Edit）
-- 本地 Ollama 与 OpenAI 兼容端点等 BYOK 模型配置
-- 每次 AI 迭代自动创建本地 Git 快照，可回滚
+- 提示词/截图生成 React、Next.js、React Native 三类可交付项目
+- Local Edit：点击预览元素定位组件文件与行号做局部修改，无需整页重生成
+- BYOK：OpenAI、DeepSeek、本地 Ollama 或任意 OpenAI 兼容端点
+- 每次 AI 迭代自动创建本地 Git 快照，可查看 diff 并回滚
 
 ## 适用场景
 
-- 在本地把产品想法快速变成可运行的前端原型
-- 对生成的原型逐元素调整样式与交互
-- 用自有模型 key 生成移动端 Expo 原型
+- 快速把产品想法变成可运行可编辑的前端原型
+- 在无订阅、数据不出本机的约束下做 UI 设计迭代
+- 移动端原型用 Expo 生成后继续在本地开发
+- 从品牌参考或设计截图提取风格预设复用
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **Code builds everything.** LiorUI is a local-first **AI UI generator** that turns a prompt, a screenshot or a des
-> L172: |**Local-First Workspace**|Project files, SQLite app state, chat history, previews, and version snapshots stay on 
-> L174: |**Custom Models & Providers**|Supports OpenAI, DeepSeek, local Ollama, and any OpenAI-compatible endpoint with in
+> L6:  LiorUI builds Web, Desktop and Mobile UI prototypes with AI and outputs deliverable React / Next.js / React Native 
+> L33: > 🌟 **Completely free, no account, no subscription.** LiorUI is a free desktop app. You only pay your own model pro
+> L106: 7. **Any model** — OpenAI, DeepSeek and local Ollama, each configured independently with a built-in connectivity t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c1fb9034c565` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `417424087415` · [字段定义](../../DATASET.md)*

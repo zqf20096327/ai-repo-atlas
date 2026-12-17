@@ -2,9 +2,9 @@
 
 ⭐ 172 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AlaeddineMessadi/opencode-mcp) · [官网](https://www.npmjs.com/package/opencode-mcp) · 个人维护
 
-**将 OpenCode 无头 API 接入 MCP 客户端的桥接服务器**
+**让 MCP 客户端通过 70 个工具调用 OpenCode 执行编码任务**
 
-opencode-mcp 是一个 MCP server，把 Claude、Cursor、VS Code 等 MCP 客户端连接到 OpenCode 的无头 API：提供 70 个工具、10 个资源、5 个提示词，用于提问、实现功能、后台任务监控、回应权限与问题、审查跨项目变更。任务状态分为 accepted/running/input_required/completed/failed/cancelled/unknown，通过轮询获取；默认需预先运行 OpenCode 服务器，自动启动仅限本地回环地址，可通过环境变量配置端点、认证与默认 provider/model。要求 Node.js 22+ 与 OpenCode 1.x。
+opencode-mcp 是一个 MCP 服务器，将 Claude、Cursor、VS Code 等 MCP 客户端连接到 OpenCode 2.x 的 headless API。提供 70 个工具、10 个资源与 5 个 prompt，覆盖提问、实现功能、后台任务监控、权限/问题应答与变更评审等编码工作流。支持同步与异步任务（accepted/running/completed 等状态）、多项目目录操作与按会话切换模型。要求预运行 OpenCode 2.x 服务器与 Node.js 22+，通过 HTTP Basic 认证连接；1.x 服务器会被检测并拒绝。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ opencode-mcp 是一个 MCP server，把 Claude、Cursor、VS Code 等 MCP 客户
 
 ## 能力要点
 
-- 70 个工具覆盖设置、提问、后台任务、权限回应与变更审查
-- 后台任务支持 accepted/running/input_required 等七种状态与轮询查询
-- 多项目支持：directory 接受 POSIX/Windows/UNC 绝对路径
-- 兼容 MCP Tasks 扩展，现代客户端可用于 opencode_run
+- 70 个工具、10 个资源、5 个 prompt 对接 OpenCode headless API
+- 异步任务生命周期管理（fire/check/wait/job 系列）与权限/输入应答工具
+- 多项目支持：POSIX/Windows/UNC 路径，建议 Git worktree 隔离并行任务
+- MCP Tasks 扩展支持与 essential/full 工具集配置
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 中委托 OpenCode 实现功能并运行测试
-- 后台批量发起编码任务并轮询进度、审查结果
-- 同时管理多个项目目录的编码任务
+- 在 Claude Code 或 Cursor 里把编码任务委派给 OpenCode 执行
+- 后台发起重构/测试任务并轮询进度、处理输入请求
+- 多项目环境下集中评审 OpenCode 产生的代码变更
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ opencode-mcp 是一个 MCP server，把 Claude、Cursor、VS Code 等 MCP 客户
 ## 证据(README 行号)
 
 > L7: **Delegate coding work to OpenCode from your MCP client.**
-> L9: opencode-mcp connects Claude, Cursor, VS Code, and other MCP clients to OpenCode's headless API. Ask questions, impl
-> L40: Client-specific configuration includes VS Code, Windsurf, Continue, Zed, and Amazon Q. To test unreleased changes, 
+> L9: opencode-mcp connects Claude, Cursor, VS Code, and other MCP clients to OpenCode's headless API (OpenCode 2.x). Ask 
+> L11: > Version 4.x requires an **OpenCode 2.x server** (tested with 2.4.6) and **Node.js 22 or newer**. OpenCode 1.x ser
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `546063af162c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `380e1c4418ab` · [字段定义](../../DATASET.md)*

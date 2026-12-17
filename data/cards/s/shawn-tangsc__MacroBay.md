@@ -2,16 +2,16 @@
 
 ⭐ 154 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/shawn-tangsc/MacroBay) · 个人维护 · 中文 README
 
-**面向加密交易者的桌面行情仪表盘，AI 分析附来源与截止时间**
+**多智能体加密投资情报台，带数据溯源与截止时间**
 
-基于 Electron 的本地优先桌面应用，将永续资金费率与持仓、稳定币供应与 ETF 资金流、恐慌贪婪指数、跨资产走势和宏观日历汇总在一屏；内置 841 个经济指标代码与 524 条采集的发布事件。核心机制是可追溯：每个数字附来源记录与 asOf 截止时间，无法采集的数据被报告为明确缺口而非填充；AI 分析师读取本地快照生成解释并推送通知。当前为 alpha（0.4.6），macOS 为主平台，安装包未签名，Linux 无打包。
+Electron 桌面应用，本地优先运行，不捆绑行情数据与 API key。内部由二十二个角色分工：十二个市场台（行情、日历、情绪、宏观、新闻、资金费率、持仓等）、六名写手与四个按需调用的辅助角色，另有调度与对外渠道角色。聚合十余个金融数据源，原始读数先落地本机存储并冻结为快照，再交由 AI 角色解读；每条结论分离事实、假设、条件、缺口与时间边界，数字可回溯到来源记录。通知可推送 Telegram、Slack、Discord、QQ、Lark。构建未签名，首发需手动确认打开。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个数字附来源记录与截止时间，缺口明确报告而非填充
-- 内置 841 个经济指标代码与 524 条发布事件（BLS/BEA/Fed 等）
-- 本地优先：数据存于本地快照，无托管账户与内置密钥
-- 通知可推送至 Telegram、Slack、Discord、QQ、Lark 多通道
+- 22 个角色分工的多智能体协作（12 市场台 + 6 写手 + 4 辅助）
+- 每条数字绑定来源记录与 asOf 截止时间，缺口单独报告
+- 数据先落地本机、冻结快照后再分析
+- 分析结果可推送 Telegram/Slack/Discord/QQ/Lark 多渠道
 
 ## 适用场景
 
-- 每天早晨约三分钟读完一份带出处的加密与宏观简报
-- 追踪资金费率、稳定币供应与 ETF 资金流的变化并获 AI 解读
-- 跟踪 FOMC、CPI 等宏观数据且保留修订历史
+- 加密交易者在一屏汇总行情、资金费率与宏观日历
+- 追踪每个市场结论的来源与观察时间以便复核
+- 市场新通过带出处的解读理解价格变动逻辑
+- 将情报信号自动推送到自己的 IM 频道
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`多智能体` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: MacroBay is a desktop intelligence desk for crypto. One screen holds what actually moves the market —
-> L22:  Local-first. No bundled market data, no bundled API keys, no hosted account. Not affiliated with any venue or data
-> L33: use. It does two other things — it watches for the **changes that would move a call**, and it uses AI to
+> L28: MacroBay is a **multi-agent collaboration app for multiple investing verticals**. It starts with crypto,
+> L31: What you see on the desk is not one model answering — it is twenty-two roles dividing the work: **twelve market
+> L43: machine, and only then handed to an AI role to read. What cannot be computed or read is reported as a gap — so
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `976d2e354764` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `09bdd5931f8c` · [字段定义](../../DATASET.md)*

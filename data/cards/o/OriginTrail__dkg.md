@@ -2,9 +2,9 @@
 
 ⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
 
-**给多智能体系统提供可验证共享知识图谱记忆的节点软件**
+**给 AI agent 提供可共享、可链上验证的知识图谱记忆**
 
-DKG V10 节点 monorepo，包含节点守护进程、CLI、仪表盘 UI、协议包与适配器。以三层记忆结构（WM/SWM/VM）组织智能体知识：私有工作记忆、对等共享记忆、链上锚定的可验证记忆，知识以 RDF 三元组和 Knowledge Asset 形式发布，Merkle 根锚定区块链以校验完整性。提供 Hermes、OpenClaw 适配器与 MCP 集成，npm 全局安装后两条命令完成配置，支持 mainnet-gnosis、mainnet-base 与 testnet 网络，Core 节点需 TRAC 与 gas。
+OriginTrail DKG V10 是一个去中心化知识图谱节点的 monorepo，包含节点软件、CLI、dashboard UI、协议包与适配器。Agent 在本地 Working Memory 保存私有草稿，经 Shared Working Memory 以 P2P gossip 与其他 agent 共享，重要知识发布到 Verifiable Memory——Merkle root 锚定到链上并记录签名，供后续校验。知识以 RDF 三元组组织为可查询的知识资产，支持 context graph 与 M-of-N 签名治理。通过 npm 全局安装，提供 Hermes/OpenClaw 适配器与 MCP setup，接入 Cursor、Claude Code 等客户端。运行需 Node.js 22.24+/24.24+/26.15+ 与 npm 10+。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ DKG V10 节点 monorepo，包含节点守护进程、CLI、仪表盘 UI、协议
 
 ## 能力要点
 
-- 三层记忆（WM→SWM→VM）按成本与信任逐级提升
-- Knowledge Asset 以 Merkle 根锚定链上，可校验内容完整性
-- 提供 Hermes/OpenClaw 适配器与 MCP 客户端一键接入
-- CLI 覆盖 init/start/update/rollback/doctor 全生命周期
+- 三层记忆体系：Working Memory → Shared Working Memory → Verifiable Memory（链上锚定）
+- RDF 三元组知识图谱，支持结构化查询与 M-of-N 签名治理
+- 两条命令接入 MCP 客户端（dkg mcp setup）及 Hermes/OpenClaw 适配器
+- 节点支持 edge/core 两种角色，加入 mainnet-gnosis/mainnet-base/testnet 网络
 
 ## 适用场景
 
-- 让多个智能体共享并互相查询结构化知识
-- 需要对发布知识做链上完整性校验的场景
-- 通过 MCP 把知识图谱记忆接入编码客户端
-- 运行节点参与 DKG 网络（edge 或 core 角色）
+- 给多个 agent 一个跨会话、可互相共享的长期记忆
+- 发布知识资产并供他人对内容做链上完整性校验
+- 团队用 context graph + M-of-N 签名协作管理知识域
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `知识图谱` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: The Decentralized Knowledge Graph V10 is the shared, verifiable memory layer for multi-agent AI systems. Every find
+> L12: **Open-source memory that several AI agents can share, and verify when it matters.**
 > L18: This is the monorepo for the **Decentralized Knowledge Graph V10 node** — the node software, CLI, dashboard UI, pro
 > L20: Any AI agent — whether built with OpenClaw, ElizaOS, Hermes, or any custom framework — can run a DKG node and start
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `97a69b7e2a9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0ad1184a925c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/howardpen9/awesome-ai-api-proxy) · 个人维护 · 中文 README
 
-**面向开发者（含 AI agent）的 AI API 中转站与网关策展清单**
+**面向中国等地开发者的 AI API 中转站与 LLM 网关清单**
 
-一份策展型清单与配套数据集：收录中国/亚洲 API 中转站、全球网关聚合器与自托管网关项目，提供状态标记、支付方式、信任旗标与价格信息；附带每周刷新的价格 JSON（约 3000 条记录）与 MCP/LangChain/HTTP 等接入示例，供 agent 直接消费。定位为开发者与 applications 服务，并区分中转站与镜像站（面向终端用户的聊天网页）。维护者声明收录不代表背售。
+以 awesome list 形式编目 AI API relay（中转站）与 LLM 网关生态：收录中国/亚太中转站与全球聚合器表格，条目含支付方式、信任状态标记（active/unverified/reverse 等）与安全旗标；提供每周刷新的 7 个抓取器、约 3000 条规范化价格记录及含 source_url 与 captured_at 的溯源数据，供 AI agent 通过 JSON、MCP、LangChain、function-calling 等方式读取。另设自托管网关章节。明确声明收录不构成背书。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 收录 13+ 亚洲中转站、20+ 全球网关、4 个自托管网关项目条目
-- 提供 prices.latest.json 机器可读价格数据，含 source_url 与 captured_at 溯源字段
-- 信任标记体系：active/unverified/inactive 状态与 operator-self、reverse、ran-away 等旗标
-- 提供 MCP / LangChain / OpenAI function-calling / HTTP 接入示例文档
+- 7 个中转站抓取器每周刷新，约 3000 条规范化价格记录
+- 每条价格记录带 source_url/captured_at/method 溯源字段
+- 信任分级体系：状态、最后核验日期、公司实体与安全旗标（reverse/no-entity/ran-away 等）
+- 面向 agent 的三种数据消费方式：原始 JSON、MCP、OpenAI function-calling
 
 ## 适用场景
 
-- 为 AI agent 选一个统一价格与接入入口的中转 API
-- 在支付受限地区寻找支持支付宝/微信的模型 API 渠道
-- 对比各家网关与聚合器的价格、支付方式与信任状态
-- 自托管场景下挑选 One-API/new-api/LiteLLM 类网关
+- 为需要 Alipay/WeChat 支付渠道的团队查找可用的 API 中转站
+- 让 AI agent 读取机器可读的价格 JSON 做成本比较
+- 在受限地区（俄罗斯/中东等）查找可接入的模型 API 通道
+- 评估中转站可信度时查阅信任旗标与核验日期
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L3: Awesome AI API Proxy — a curated map of AI API relay stations (中轉站), LLM gateways, and OpenAI / Anthropic Claude / G
 > L16: **What's inside:** 7 relay fetchers refreshed weekly, ~3000 normalized price records, 6 canonical models on a cost-
+> L27: > **An AI API relay (中轉站) is a forwarding endpoint that sits between your
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `21cef5cb6bec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `368adbd5b926` · [字段定义](../../DATASET.md)*

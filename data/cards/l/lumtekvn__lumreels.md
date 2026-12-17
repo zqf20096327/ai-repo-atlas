@@ -1,10 +1,10 @@
 # lumtekvn/lumreels
 
-⭐ 848 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 个人维护 · 中文 README
+⭐ 848 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护 · 中文 README
 
-**给创作者与 AI agent 的文生竖版视频工具，AI 编码场景并渲染 9:16 MP4**
+**把文本生成为 9:16 竖版视频，供内容创作者与 AI 代理调用**
 
-LumReels 将一段文本转为 1080×1920 竖版视频，160+ 种视觉风格，每种风格是一个文本规格文件而非视频模板；由 LLM（默认 Anthropic/Claude Code）为每条内容编写全新 HTML/SVG/WebGL 场景，并自查预览帧后修正，再合成带音乐、音效与英/越语配音的 MP4，渲染按时间纯函数确定性输出。另含口播剪辑、长视频切条、B-roll 推荐（beta），并提供 MCP server、CLI 与 REST 接口供 agent 调用。运行需 Node 22+、ffmpeg 与 Chrome，AI 场景写手为必需项。
+LumReels 读取一段文本，由 AI 按风格描述编写 HTML/SVG/WebGL 场景并渲染为 1080×1920 MP4，含音乐、音效与英文或越南语配音，内置 160+ 风格模板（文本文件定义调色板、字体与节拍）。支持本地录制素材剪辑（Whisper 转写+Claude 剪辑）、长视频拆条、B-roll 建议（Pexels/Pixabay）。提供 Web UI、CLI、REST 与 MCP server；场景生成依赖 Anthropic key 或 Claude Code，也可配置 OpenRouter/DeepSeek/Gemini/Ollama/LM Studio。安装需 Node 22+、ffmpeg、Chrome。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ LumReels 将一段文本转为 1080×1920 竖版视频，160+ 种视觉风格，
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,17 +20,17 @@ LumReels 将一段文本转为 1080×1920 竖版视频，160+ 种视觉风格，
 
 ## 能力要点
 
-- AI 为每条内容编写全新 HTML/SVG/WebGL 场景，无素材库与模板
-- 160+ 风格、6 种音乐与约 30 个合成音效，配音本地运行（Kokoro/VieNeu）
-- 提供 MCP server、CLI、REST 供 AI agent 创建、预览、渲染与定时投放
-- 支持口播剪辑转写与长视频（最长 4 小时）自动切条为 reels（beta）
+- 160+ 风格由 AI 现场编写 HTML/SVG/WebGL 场景而非模板套用
+- MCP server、CLI 与 REST 三种接口供 AI 代理创建/提交/渲染视频
+- 英文 Kokoro 与越南语 VieNeu 本地配音，edge-tts 兜底，混音至 −14 LUFS
+- 自带素材剪辑（beta）：转写、剪停顿、词级字幕、人脸跟随 9:16 重构图
 
 ## 适用场景
 
-- 把文字稿批量生成为多种风格的无脸解说短视频
-- 让 Claude/Codex 等 agent 通过 MCP 定时生成视频并放入 Google Drive
-- 把自己的口播长视频自动切条并重新构图成 9:16 短视频
-- 给拍摄素材自动配 B-roll 与词级字幕
+- 把文章或新闻转成带配音的竖版短视频
+- 代理定时任务：每天自动把新闻做成视频存入 Drive
+- 把播客/直播录像切成多条独立成片的 reels
+- 给自己拍的口播视频做自动剪辑与加字幕
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ LumReels 将一段文本转为 1080×1920 竖版视频，160+ 种视觉风格，
 ## 证据(README 行号)
 
 > L11:  LumReels turns a piece of text into a 1080×1920 vertical video in one of 160+ visual styles, with new styles added
-> L12:  No stock footage and no drag-and-drop templates. The AI reads a written description of the style and codes a brand
 > L25: |🤖 **Built for AI agents**|MCP server, CLI and REST. Claude, Codex or any agent can create a video, submit a scene,
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `dae2ffb1ce16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `819e569fa778` · [字段定义](../../DATASET.md)*

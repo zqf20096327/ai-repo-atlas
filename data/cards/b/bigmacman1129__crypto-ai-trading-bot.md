@@ -2,34 +2,35 @@
 
 ⭐ 204 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/bigmacman1129/crypto-ai-trading-bot) · 个人维护
 
-**自托管加密做市与流动性信号交易机器人（Node.js）**
+**自托管加密货币流动性检测与算法交易机器人**
 
-基于 Node.js 的自托管加密现货交易机器人：做市（经典洗量与 Avellaneda–Stoikov 风格双边报价）、跨交易所与三角套利扫描、订单簿流动性分析（microprice、失衡、墙、缺口、扫荡）。通过 ADAMANT 信使命令控制，可选 Telegram/CLI 与本地健康 API。套利默认仅扫描告警，实盘需双所 API key 且声明为实验性；未提供经验证的历史回测。适配多个 CEX 现货交易所。
+基于 Node.js 的自托管加密现货交易机器人，监控订单簿并发布库存感知报价，扫描跨交易所与三角套利机会。核心功能包括流动性检测（缺口、墙、扫荡）、Avellaneda–Stoikov 风格双向报价、订单簿失衡信号与风控限制。通过 ADAMANT 消息命令控制，可选 Telegram/CLI，附带本地健康 API，支持 Docker Compose 部署并依赖 MongoDB。仓库未附带经验证的历史回测数据，实盘套利为可选模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 订单簿流动性信号：止损簇、缺口、墙移除、扫荡事件
-- Avellaneda–Stoikov 风格双边报价与库存偏斜
-- 跨交易所与三角套利扫描（默认告警模式）
-- 风控引擎：最大订单、库存、名义敞口、日亏损熔断
+- 订单簿流动性检测：缺口、大墙、扫荡事件的实时信号
+- Avellaneda–Stoikov 风格智能双向报价与库存偏移
+- 跨交易所 bid/ask 扫描与三角套利（默认仅扫描告警）
+- ADAMANT 聊天命令控制，支持 Docker Compose 部署
 
 ## 适用场景
 
-- 自托管加密做市与流动性信号交易
-- 订单簿与市场微观结构量化研究
-- 将流动性事件作为 AI/ML 策略的特征或触发器
+- 加密货币做市与库存感知报价
+- 订单簿失衡与流动性扫荡策略研究
+- 跨交易所价差与三角套利扫描
+- 将流动性事件作为量化策略的特征或触发器
 
 ## 场景标签
 
@@ -37,8 +38,7 @@
 
 ## 证据(README 行号)
 
-> L17: Most crypto trading bots rely only on **price and technical indicators**. Professional traders, however, monitor **
-> L75: Order-book analytics (microprice, imbalance, walls, gaps)
+> L19: This project focuses on **liquidity-aware trading signals** instead of lagging indicators: it detects gaps, walls, 
 > L200: - **AI/ML strategy dev** — Use liquidity events as features or triggers.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `a8bb7c777cc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e40c52d56351` · [字段定义](../../DATASET.md)*

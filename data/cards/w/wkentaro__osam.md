@@ -2,9 +2,9 @@
 
 ⭐ 134 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wkentaro/osam) · 个人维护
 
-**本地运行 SAM/SAM2/SAM3 等可提示视觉模型的 Python 库与 CLI**
+**本地运行 SAM/YOLO-World 等可提示视觉模型的 Python 库与 CLI**
 
-Osam 是在本地运行开源可提示视觉模型（SAM、SAM2、SAM3、EfficientSAM、YOLO-World）的 Python 库与 CLI。每条命令在私有服务进程中运行模型；`osam serve` 提供可选共享服务器，其命令与 HTTP API 遵循 Ollama 风格。支持 CLI、Python 与 HTTP 三种接口，模型按需下载（支持自定义镜像端点并以 SHA-256 校验），CPU/CUDA/WebGPU/CoreML 设备可按模型选择。labelme 等应用嵌入它；SAM3 在 CUDA 上需 Python 3.11+，Linux WebGPU 需系统 Vulkan loader。
+Osam 是一个 Python 库与 CLI，在本地运行 SAM、SAM2、SAM3、EfficientSAM、YOLO-World 等开源可提示视觉模型，提供 CLI、Python 与 HTTP 三种接口。模型经 onnxruntime 在 CPU、CUDA、WebGPU 或 CoreML 上推理，支持点、框、文本提示及视频跟踪；`osam serve` 提供共享服务，其命令与 HTTP API 仿照 Ollama，模型可从镜像端点按 SHA-256 校验下载。labelme 等应用嵌入它使用；SAM3 在 CUDA 上需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Osam 是在本地运行开源可提示视觉模型（SAM、SAM2、SAM3、Efficie
 
 ## 能力要点
 
-- 模型库含 SAM 100M–600M、SAM2 各档、SAM3、EfficientSAM、YOLO-World，CLI 一条命令下载并运行
-- CLI、Python（osam.Client）与 HTTP API 三种接口，私有服务进程保持模型与图像嵌入常驻
-- 支持 cpu/cuda/coreml/webgpu 执行设备与自定义 onnxruntime execution providers
-- 支持视频跟踪（client.track）与非极大值抑制工具 osam.non_maximum_suppression
+- 支持 SAM/SAM2/SAM3/EfficientSAM/YOLO-World 共 11 个规格的模型下载与运行
+- 提供 CLI、Python（osam.Client）与 HTTP API 三种调用方式
+- 可在 CPU、CUDA、WebGPU、CoreML 上推理，支持 --device/OSAM_ONNX_PROVIDERS 选择执行后端
+- 支持点、框、负框、文本提示及视频目标跟踪，附带基准测试脚本
 
 ## 适用场景
 
-- 在本地 CPU 或 GPU 上对图像做点/框/文本提示的分割与检测
-- labelme 等标注工具嵌入本地分割模型
-- 通过 osam serve 在另一台机器（如 GPU 服务器）上远程运行模型
-- 对视频帧序列做 SAM3 对象跟踪
+- 在本地给图像生成分割掩码或按文本检测目标
+- 为标注工具（如 labelme）提供模型推理后端
+- 对视频帧序列做目标跟踪
+- 在离线/受限网络环境通过镜像端点下载模型权重
 
 ## 场景标签
 
-`目标检测` `推理引擎` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: *Osam* (/oʊˈsɑm/) is a Python library and CLI that runs open-source promptable
 > L14: - **Promptable Vision Models** - Segment Anything Model (SAM), SAM2, SAM3, EfficientSAM, YOLO-World;
-> L15: - **Local APIs** - CLI & Python & HTTP interface.
+> L171: `cpu`, `cuda`, `coreml` and `webgpu` are supported. An unavailable device raises an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1995ff8b82b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2993faa0d3cf` · [字段定义](../../DATASET.md)*

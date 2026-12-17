@@ -2,9 +2,9 @@
 
 ⭐ 170 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 组织维护
 
-**面向 AI 应用的流式 Markdown 渲染库（React/Vue）**
+**为 AI 应用提供流式 Markdown 渲染的前端库**
 
-用于渲染 AI 生成回复的 Markdown 组件库，覆盖增量流式输入、KaTeX 数学公式、GFM 语法与 CJK 排版（中日韩感知解析、盘古混排间距）。核心架构分为框架无关的 @ai-markdown/core 与 @ai-markdown/engine，上层提供 React、Vue 3.5 适配器及 React+Mantine 集成（代码高亮、Mermaid 图表）。支持跨 chunk 文档协调共享脚注与链接定义，块级 memoization 复用未变更渲染结果。要求 React 19，不支持 React 18。MIT 许可，npm 安装。
+面向 AI 聊天等场景的 Markdown 渲染库，解决流式输出中途解析的中间状态问题：增量复用已验证前缀、块级 memoization、跨 chunk 共享脚注与链接引用。支持 GFM、KaTeX 数学公式、CJK 感知解析与盘古空格、流式光标与逐字打字机效果、XSS 双重防护。提供 React/Vue 适配器与共享的 core/engine 包，React 侧另有 Mantine 集成（代码高亮、Mermaid 图）。MIT 许可，npm 安装，KaTeX 为必需 peer 依赖。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 增量流式解析：追加输入时复用已验证前缀，避免全量重解析
-- 跨 chunk 文档协调：多个渲染器通过 documentId 共享脚注与链接/图片定义
-- CJK 感知解析与可选 pangu 混排间距，数学定界符智能预处理
-- 块级 memoization 复用 React 元素，流式期间子组件状态仍可更新
+- 流式输入的增量解析：追加时复用已验证前缀，否则全量解析
+- 跨 chunk 协调：AIMarkdownDocuments 通过 documentId 共享脚注与引用定义
+- CJK 感知解析、全角标点截断的裸 URL 与可选盘古空格
+- GFM、KaTeX 数学（含货币符号与括号定界符预处理）、Mermaid 图表
 
 ## 适用场景
 
-- 为 AI 聊天界面渲染逐 token 流式输出的 Markdown 回复
-- 渲染含 LaTeX 公式与化学式的模型输出
-- 处理含中文排版与中英混排的 LLM 回复展示
+- 为 AI 聊天界面渲染流式 Markdown 回答
+- 渲染含 LaTeX 公式与代码高亮的技术问答内容
+- 处理中日韩混排文本的排版与空格
 
 ## 场景标签
 
- · 领域:前端组件库/AI 应用开发
+ · 领域:AI 应用前端/开发工具
 
 ## 证据(README 行号)
 
 > L17: > React and Vue Markdown rendering for AI responses: GFM, KaTeX math, CJK-aware parsing, incremental streaming, and
-> L5: Render streaming Markdown in React and Vue, with shared parsing and document coordination. Start with the package RE
+> L23: An AI response changes while the user reads it. A fence may be incomplete, a citation definition may arrive after i
+> L25: ai-markdown addresses those concerns at distinct layers:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0cf5b0a210e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `81aba9984852` · [字段定义](../../DATASET.md)*

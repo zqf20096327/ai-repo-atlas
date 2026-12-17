@@ -2,9 +2,9 @@
 
 ⭐ 144 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Gary2005/cs-net) · 个人维护 · 中文 README
 
-**本地运行的 CS2 比赛录像 AI 分析与 3D 回放工具**
+**CS2 比赛录像的本地 AI 分析与 3D 回放工具**
 
-读取 Counter-Strike 2 的 .dem 录像文件，提取为压缩的 .csz 格式（每 tick 采样，含烟雾体素与火焰单元），并在 Flask + Three.js 的 Web 应用中提供 3D 回放、选手数据聚合与 AI 预测面板（回合胜率、对枪胜负）。模型权重共 665 MB 托管于 Hugging Face，应用内一键下载并自动切换镜像。需 Python ≥ 3.10；另提供免 Python 的 Windows x64 zip 版本。游戏内容资产受 Valve 版权约束，代码部分为 MIT。
+读取 Counter-Strike 2 的 .dem 录像文件，在本地运行 Transformer 模型生成 AI 预测：回合胜率、每名玩家五项指标、对枪胜负弧线，并内置 3D 回放页面（玩家、烟雾、燃烧、击杀信息、小地图）。由 Flask + SQLite 组成的 web 应用提供录像库管理、玩家数据聚合与 PNG 分享。推理只接受经温度校准的权重；两个模型共 665 MB 存放于 Hugging Face，可自动切换镜像下载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- .dem → .csz 精确编解码（save/load 位级一致），≈64Hz 逐 tick 采样
-- Go side-channel 解析烟雾体素与火焰单元
-- AI 预测面板：回合胜率、选手五头输出、对枪胜负弧线
-- 模型下载脚本自动探测 huggingface.co 并回退 hf-mirror.com
+- 本地运行的 AI 预测面板：回合胜率、玩家五头指标、对枪胜负
+- .dem → .csz 抽取器按每 tick（≈64Hz）采样，含烟雾体素与火焰单元，经 Go 侧通道读取
+- 3D 回放工作室（Flask + Three.js）与录像库管理
+- 权重仅从 Hugging Face 下载一次，失败时自动切换 hf-mirror.com
 
 ## 适用场景
 
-- 本地扫描/上传 CS2 录像并在浏览器中回放分析
-- 跨平台跟踪同一 Steam 账号的选手数据
-- 查看回合胜率与对枪胜负的 AI 预测
+- 回放自己的 CS2 比赛录像并查看 AI 胜率与对枪预测
+- 聚合多场录像生成玩家瞄准/影响统计
+- 离线环境使用含权重的完整版分析录像
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L26: cs-net v5 is an AI analysis tool that runs locally, with 3D replay built in.
-> L95: 5. **Turn on AI** — bottom of the replay page: **AI 预测面板** (round win chance,
-> L96:  per-player five heads) and **AI 对枪** (who wins the next duel, as an arc).
+> L131: 5. **Turn on AI** — bottom of the replay page: **AI 预测面板** (round win chance,
+> L132:  per-player five heads) and **AI 对枪** (who wins the next duel, as an arc).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `911cb32d3eea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `89017127d4c2` · [字段定义](../../DATASET.md)*

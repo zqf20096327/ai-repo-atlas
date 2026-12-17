@@ -4,7 +4,7 @@
 
 **Qwen3/Gemma 等模型全部神经元与注意力头的可解释性目录**
 
-该项目通过三种方式读取多个开源模型族的每个 MLP 神经元与注意力头：仅从权重经 R/S 两种 Jacobian lens、基于 15M token 真实文本的激活统计、以及逐 token 的精确驱动测量。对 Qwen3-8B 与 Gemma 4 12B 做最深读取，产出按模型族组织的公开数据集（stdlogits/neuron-lens-<family>）与 lens 权重仓库，另提供网站浏览、MCP 服务器入口与方法文档。用户可用它查询单元含义、定位概念对应单元、自动标注神经元或在其他模型上复跑同一流程。
+通过 R-lens 与 S-lens 两种 Jacobian 读法、激活统计与精确 token 驱动三种方式，逐个读取 Qwen3-8B、Gemma 4 12B 等开放模型的每个 MLP 神经元和注意力头，产出公开目录数据集（stdlogits/neuron-lens-<family>）与镜片权重仓库（stdlogits/rs-lenses-<family>），覆盖 Qwen3/3.5、OLMo 3、Olmicro、Pythia 等 7 个家族。可通过 neuron-lens.com 浏览，或经 MCP 服务器接入 AI 助手查询；镜片拟合在单张 H100 上进行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 Qwen3、Qwen3.5、Gemma 4、OLMo 3、Pythia 五个模型族的目录与 lens
-- 三种读取方式：权重 lens、激活统计、精确 token 驱动
-- 提供 MCP 服务器（https://neuron-lens.com/mcp）供 AI 助手接入
-- 标签由 Claude Haiku 5.5 生成；Gemma 4 另有图像与声音的 S-lens
+- 逐个编目 Qwen3-8B 的 442,368 个神经元（含正负 pole）与 1,152 个头
+- 提供 R-lens/S-lens 镜片仓库与逐家族目录数据集
+- Gemma 4 的 S-lens 另在图像（COCO）与声音（ESC-50）上拟合
+- 经 MCP 服务器（neuron-lens.com/mcp）供 AI 助手直接查询
 
 ## 适用场景
 
-- 查找某个概念或行为背后的神经元和注意力头
-- 不动模型、直接从权重读取一个方向
-- 自动为神经元生成文字标签
-- 在自己的模型上复跑同一可解释性流程
+- 查询某个神经元或注意力头响应什么、输出什么
+- 定位承载某概念或行为的神经元单位
+- 在不运行模型的情况下从权重读取方向
+- 把同一套流水线应用到其他模型上
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: What does each part of a large language model do? This project reads every MLP neuron and every attention head of
 > L9: see what changes with size, architecture and training. The result is a public catalog, the lenses that produced it, 
-> L24: - **Catalog:** a dataset per family, `stdlogits/neuron-lens-<family>`:
+> L26: - **Catalog:** a dataset per family, `stdlogits/neuron-lens-<family>`:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `0a6dcdb9c607` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `78eee89b0113` · [字段定义](../../DATASET.md)*

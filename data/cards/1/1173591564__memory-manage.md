@@ -2,9 +2,9 @@
 
 ⭐ 170 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/1173591564/memory-manage) · 个人维护 · 中文 README
 
-**LLM/coding agent 的长期记忆层：任务日志存储与检索**
+**给 LLM Agent 的四层长期记忆引擎库**
 
-面向 coding agent 的有界长期记忆层 tasklog：以任务分段的事件日志形式记录交互，写入侧零 LLM（纯正则符号抽取），基于 TypeScript + SQLite/FTS5 实现，通过 MCP 工具面向 agent 提供五个查询接口。支持 OpenCode 与 Devin 原始日志导入、embedding 检索与秩融合、切点快照与三臂评估。已导入 Devin 12 个真实会话、23,424 条去重事件；首个真实三臂评估中该任务上记忆未展示收益（n=1）。附设计文档与研究笔记。
+面向 LLM Agent 的 TypeScript 长期记忆引擎，提供 L0 工作记忆 / L1 用户画像 / L2 确定性 Q↔A Block / L3 冷细节储藏室四层结构，配合 FTS5 词法倒排、Int8 向量池、纯图书管理员子代理与只读核验逃生口，做写穿透自动分流与跨会话统一召回编排。可脱离宿主独立运行（Node 22+）或经 configureMemoryHost 嵌入宿主应用。README 附 C-MTEB DuRetrieval、LongMemEval_S、LongMemEval-V2 的实测数据与实验账本，评测使用 deepseek-flash 作为 Reader。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 写入侧零 LLM：事件日志 + 纯正则符号抽取，SQLite/FTS5 存储
-- 通过 MCP 暴露五个查询工具供 coding agent 接入
-- OpenCode 与 Devin 原始日志导入及出处只读快照
-- 九个测试套件共 322 项机制/集成检查，三臂评估框架
+- 四层记忆结构 + 写穿透自动分流与跨会话召回编排
+- 零第三方运行时依赖，基于 Node 22+ 原生 node:sqlite (FTS5)
+- Int8 向量池常驻内存，支持 Schema 原位零重算迁移
+- 提供 LongMemEval-V2 评测套件复现指南
 
 ## 适用场景
 
-- 为 coding agent 提供跨会话的任务历史记忆与检索
-- 导入 OpenCode/Devin 日志构建可查询的项目事件库
-- 对 agent 记忆机制做对照评估实验
+- 为多轮长对话 Agent 增加跨会话记忆与偏好召回
+- 把工具/MCP 返回的长文本与核心对话语义分流存储
+- 复现 LongMemEval 系列长记忆基准评测
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4: 按任务分段的事件日志，coding agent 的记忆层。写入侧零 LLM。TypeScript + SQLite/FTS5 + MCP。
-> L22: 状态：全部机制测试通过，`tsc --noEmit` 零错误。已导入 Devin 的 12 个真实会话、23,424 条去重事件并核对原文。Devin ACP provider 已打通（凭据本地注入、隔离会话库、`swe-2-ma
+> L3: > **面向 LLM Agent 的零运行时依赖四层长期记忆引擎**
+> L7: - `mvp-3` (**默认分支 / 当前主线**)：零运行时依赖 TypeScript 四层记忆引擎（L0 工作记忆 / L1 独立用户画像 / L2 确定性 `Q↔A` Block / L3 外部冷细节储藏室 + `detai
+> L112: ### 方式 2：作为外部引擎嵌入宿主应用（如 `git submodule`）
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6979a3e01117` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e145f1dc902c` · [字段定义](../../DATASET.md)*

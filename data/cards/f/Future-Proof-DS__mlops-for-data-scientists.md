@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Future-Proof-DS/mlops-for-data-scientists) · [官网](https://futureproofds.com/blog/mlops-for-data-scientists) · 个人维护
 
-**面向数据科学家的免费 5 部分 MLOps 动手课程**
+**面向数据科学家的免费 5 部 MLOps 实操迷你课程**
 
-面向数据科学家的免费 MLOps 迷你课程，5 个部分从 notebook 到生产：uv 项目结构化、FastAPI+Docker 模型服务、MLflow 实验跟踪与模型注册、GitHub Actions CI/CD、Evidently 漂移监控。每部分含文字课程、视频讲解与可运行代码，各部分是独立小项目（pyproject.toml + uv.lock），在本地笔记本即可运行。作者为个人（Spotify 顾问），课程免费，另有收费训练营。
+一个免费 MLOps 迷你课程仓库，分 5 部分：uv 项目结构与环境、FastAPI+Docker 模型服务、MLflow 实验跟踪与模型注册、GitHub Actions CI/CD、Evidently 漂移监控。每部分配文字课程、视频走读和可运行代码，各部分是独立小项目（含各自 pyproject.toml）。定位人群是会训练模型但不熟悉上线流程的数据科学家；全部内容可本地运行，Part 5 笔记本可在 Colab 打开。课程内容免费，另提供付费的 ML in Production 训练营。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 5 部分课程：uv 结构化、FastAPI+Docker 服务、MLflow 跟踪、GitHub Actions CI/CD、Evidently 监控
-- 每部分含书面课程、视频讲解与可运行代码
-- 各部分独立项目，含 pyproject.toml 与 uv.lock，本地可运行
-- Part 5 监控 notebook 可在 Colab 或本地打开
+- 5 部课程覆盖从项目结构到生产监控的完整链路
+- 每部分附带可运行代码与各文件夹独立 README
+- Part 4 通过 fork 仓库即可在自己账号下运行 CI/CD 流水线
+- 架构贯穿：MLflow 注册表、GitHub Actions 部署镜像、Evidently 漂移报告回馈再训练/回滚
 
 ## 适用场景
 
-- 把训练好的模型从 notebook 推到可被调用的服务
-- 学习 MLflow 实验跟踪与模型版本晋升/回滚
-- 在 fork 仓库上观察 CI/CD 流水线运行
-- 学习数据漂移检测与重训/回滚策略
+- 学习如何把训练好的模型从 notebook 推向可被调用的服务
+- 按部分在自己的笔记本上练习 Docker 打包与 CI/CD 部署
+- 了解 MLflow 模型注册、版本晋升与回滚的做法
+- 学习 Evidently 漂移报告并触发再训练或回滚
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `MLOps` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L2:  A free, hands-on MLOps mini course for data scientists. Five parts with working code: project structure with uv, mo
-> L12:  MLOps for Data Scientists, a free mini course in 5 parts. Architecture: a structured ML project on your laptop log
+> L20: That gap is why I built this mini course. Its five parts pick up where the model ends: structuring the project, ser
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `8a298ea070d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `c9b830efba13` · [字段定义](../../DATASET.md)*

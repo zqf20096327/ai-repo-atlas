@@ -2,9 +2,9 @@
 
 ⭐ 192 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
 
-**AI 简历平台：对话生成、诊断并直出 XeLaTeX 一页纸 PDF**
+**给求职者用 AI 从简历材料生成可编辑的高清 LaTeX PDF 简历**
 
-面向求职者与开发者的 AI 简历工作站：通过自研 Pi-Core 流式 Agent 串联读档解析、可解释诊断与 JD/ATS 对齐、建议卡片与局部改写，每次修改同步驱动右侧实时预览。支持 PDF/图片/截图解析导入，缺失数据标为【待补】而非编造。交付以服务端 XeLaTeX+CTeX 编译一页纸 PDF 为主、27 套 HTML 模板为辅，内置 30 枚公司 Logo 与 33 枚高校校徽。支持 BYOK、隐私脱敏，另提供零依赖 Agent Skill 与 cococv/resume-agent CLI，可接入 Codex、Claude Code、Cursor 等本地编码助手。
+开源的 AI 简历平台与 LaTeX 编辑器，提供网页工作台与本地 Agent Skill 两条路径：本地侧通过 skills/resume-agent/ 纯标准库脚本，在 Codex、Claude Code、Cursor 等宿主中整理材料、离线诊断评分并生成结构化简历；网页侧提供 AI 助手完成对话成稿、PDF/图片解析导入与 ATS 诊断改写，服务端 XeLaTeX 编译直出可复制检索的一页纸 PDF。免登录免费导出，支持 BYOK 与隐私脱敏；云端编译无需本机 TeX，本机离线编译需已有完整 CLI 与 XeLaTeX 环境。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Pi-Core Agent 四工具链：cv_reader→cv_analyzer→cv_suggestions→cv_editor，支持单条一键改写
-- XeLaTeX + HTML 双渲染引擎，内置中文 /ToUnicode CMap，文字可复制检索
-- 零依赖 Agent Skill（仅需 Python 3.10+），适配 Codex/Claude Code/Cursor 等宿主
-- 隐私模式下大模型调用前自动匿名化个人信息、返回后本地还原
+- 宿主无关的 Agent Skill，纯标准库脚本仅需 Python 3.10+
+- XeLaTeX + HTML 双渲染引擎，27 套实时模板与 5 套皮肤
+- 离线 diagnose 输出结构评分、分级问题与面试风险，缺失数据标【待补】
+- 隐私模式自动匿名化姓名、手机号、邮箱与证件号
 
 ## 适用场景
 
-- 从旧简历 PDF/截图或零素材问答引导生成求职简历
-- 按目标 JD 做 ATS 对齐诊断并逐条改写
-- 在 Codex/Claude Code 等本地助手里用 Skill 离线整理简历并云端编译 PDF
-- 本地 Docker 部署私有简历服务并保留纯离线 HTML 导出
+- 从现有 PDF/简历分轮问答生成一套 LaTeX 一页纸简历
+- 在 Codex/Claude Code 等本地 AI 宿主里用 Skill 整理简历材料
+- 对简历做 ATS 诊断并按建议逐条改写
+- 自部署团队内部简历生成服务
 
 ## 场景标签
 
-`文档解析` `AI 写作` · 领域:内容生成
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: ### AI 简历工作室 · 对话成稿、可解释诊断与 XeLaTeX 一页纸高清直出
-> L83: - **专职工具链闭环**：串联 **读档解析（`cv_reader`）→ 可解释诊断与 JD / ATS 对齐（`cv_analyzer`）→ 结构化建议卡片（`cv_suggestions`）→ 精准局部改写（`cv_edit
-> L111: cp .env.example .env   # 填入 DEEPSEEK_API_KEY / ZHIPU_API_KEY / JWT_SECRET_KEY
+> L5: ### AI 简历工作室 · 本地 Skill 成稿、离线诊断与 XeLaTeX 一页纸高清直出
+> L28: - **Skill-First · CLI & Agent Skill**：优先在本地 AI 宿主使用宿主无关的 `skills/resume-agent/`（纯标准库脚本，仅需 Python 3.10+），也提供 `cococv
+> L83: **主流程：本地 AI 宿主 + Skill 整理材料 → `validate` 校验与离线 `diagnose` → 明确同意后 `handoff` 生成 60 分钟云端链接 → 可视化工作台（Visual Workspace）
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `761019d53c6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eb6cf0b03362` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 179 · Kotlin · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/garfiec/Librechat-Mobile) · [官网](https://garfiec.com/Librechat-Mobile/) · 个人维护
 
-**LibreChat 原生 Android/iOS 移动客户端：手机端连接自建 AI 服务**
+**LibreChat 的 Android/iOS 原生移动客户端**
 
-将 LibreChat 网页应用重建为 Kotlin Multiplatform/Compose 原生移动应用，连接用户自有的 LibreChat 服务器使用。功能覆盖流式对话、消息分支、多账号多服务器切换、双模型并排对比、Agent 市场与 MCP 配置、内联 artifacts 渲染、定时聊天、离线缓存阅读与设备端语音听写。Android 通过 GitHub Releases APK、Obtainium、F-Droid、Google Play 分发，iOS 处于 TestFlight 公测；兼容服务端版本 v0.8.4–v0.8.9。
+名为 Switchboard 的开源应用，以 Compose Multiplatform 原生实现对 LibreChat 服务端的移动端接入，兼容 LibreChat v0.8.4–v0.8.9+dev。功能覆盖流式对话、消息分支、多模型对比、Agents 与 MCP 配置、Skills、定时对话、Artifacts 内联渲染、离线缓存已读会话、多服务器多账号切换、语音听写与 TTS。Android 提供 APK/Obtainium/F-Droid/Google Play，iOS 经 TestFlight 公测或侧载，连接时需在服务端 .env 增加一行配置。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 原生移动应用，支持多账号多服务器即时切换
-- 双模型对比：同一消息同时发送到两个模型
-- Agent 市场与 MCP 服务器配置，技能创建与导入
-- 离线缓存会话列表与已读会话，支持后台预取
+- 连接任意标准 LibreChat 服务器，输入 URL 即可接入
+- 本地缓存会话支持离线阅读与全量搜索
+- 双模型同问对比与 Agents/MCP/Skills 支持
+- 发布 APK 带签名证书与 SLSA 构建来源验证
 
 ## 适用场景
 
-- 在手机上访问自己部署的 LibreChat 服务器与多模型对话
-- 在弱网或无网环境下继续阅读历史聊天记录
-- 对比两个模型的回答并排查看
-- 把模型生成的应用或图表固定到手机主屏幕
+- 在手机上连接自建的 LibreChat 服务器聊天
+- 弱网或无网环境下继续阅读过往会话
+- 同时对比两个模型的回答
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: All of LibreChat, built for Android and iOS. Switchboard keeps the experience you're used to while making it faster 
-> L37: - **Everything where you'd look for it** — your model, its settings, tools, and attachments sit together right wher
-> L51: - **Agents** — Marketplace with search and categories, MCP server configuration
+> L5:  A native LibreChat mobile client for Android and iOS.
+> L150: The app works with any standard LibreChat server. During onboarding, you'll enter your server URL (e.g., `https://
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `acb46b27eb58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a71a33ed96bf` · [字段定义](../../DATASET.md)*

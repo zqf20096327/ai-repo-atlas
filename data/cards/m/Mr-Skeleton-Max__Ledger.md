@@ -2,9 +2,9 @@
 
 ⭐ 113 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Mr-Skeleton-Max/Ledger) · 个人维护 · 中文 README
 
-**亚线性 KV 缓存稀疏注意力方法的官方实现库**
+**长上下文 Transformer 的次线性 KV 缓存注意力机制官方实现库**
 
-论文《Ledger: Sublinear KV-Cache Attention via Token Last Occurrences》的官方实现，含 Triton/CUDA 核心库与实验归档。机制上按 token 最后出现规则永久删除旧 KV 条目，配合跨层中继与 Split-Horizon 评分实现无需校准的长度外推。面向研究人员复现论文结果：提供 9 个经 GPU 验证的 Hugging Face 检查点与 42 MB 打包验证数据，可无需下载完整训练语料直接验证指标；附数据准备与实验脚本。要求 Python>=3.10、PyTorch>=2.4、Triton>=3.0 与 CUDA GPU（推荐 Ampere/Ada/Hopper）。
+论文《Ledger: Sublinear KV-Cache Attention via Token Last Occurrences》的官方实现与实验存档：提供 Triton/CUDA 核函数与 pte 核心库，实现 Token 末次出现读取规则与跨层中继机制，使 KV 缓存随上下文次线性增长；通过 Split-Horizon 评分在不改动缓存键的情况下做免校准长度外推。面向研究人员复现论文实验，发布 10 个 Hugging Face BF16 检查点与 42MB 验证数据，附数据准备与实验复现脚本。要求 CUDA GPU，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Last-Occurrence 访问规则使 KV 缓存随上下文亚线性增长
-- 单个融合 Triton kernel 实现 Split-Horizon 评分（零校准外推）
-- 发布 9 个 GPU 验证的 BF16 检查点与 42 MB 打包验证数据
-- results/ 归档论文全部原始实验日志
+- Token 末次出现访问规则与永久 KV 删除，缓存随 1M→64M token 仅增长 1.89×
+- Split-Horizon 评分实现 8k 训练到 512k 的零校准外推
+- 发布 10 个经 GPU 验证的 BF16 检查点及 42MB 打包验证数据
+- results/ 下存档论文全部原始实验日志（JSON）
 
 ## 适用场景
 
-- 复现论文中的 RULER 外推与 PG19 语言建模实验
-- 在 GPU 上用预训练检查点快速验证长上下文指标
-- 研究亚线性 KV 缓存注意力机制的实现细节
+- 复现论文中 RULER 长度外推与 PG19 语言建模实验
+- 在自己的长上下文训练中集成次线性 KV 缓存注意力
+- 在 GPU 上用打包检查点快速验证论文结果
 
 ## 场景标签
 
- · 领域:机器学习/大模型长上下文
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: Official implementation, Triton/CUDA kernels, and experimental archive for **Ledger: Sublinear KV-Cache Attention v
-> L19: ## How Ledger Works
-> L61: ## Installation
+> L23: **Ledger** takes a different route — it replaces indefinite retention with a simple, causal, **token-recurrence acc
+> L33:  Post-hoc RoPE scaling methods (YaRN, NTK, PI) require knowing the target length $L_{\text{test}}$ in advance, warp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `5bbae842ec87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0b999f3e1dce` · [字段定义](../../DATASET.md)*

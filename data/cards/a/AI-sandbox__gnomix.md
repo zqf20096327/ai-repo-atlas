@@ -2,9 +2,9 @@
 
 ⭐ 136 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
 
-**基因组本地祖先推断工具：为遗传数据预测区段祖先来源**
+**基因组本地血统推断工具：推断 DNA 片段的人群来源**
 
-Gnomix 的 Python 实现，用于基因组数据的本地祖先去卷积：支持用参考训练数据从头训练模型，或加载预训练模型，对已分相（beagle/shapeit/eagle）的查询数据推断各标记位点的祖先成分。训练流程内置模拟算法生成训练数据，模型为基模型（逻辑回归/字符串核）加平滑器（xgboost/CRF/卷积）的组合，可经 config.yaml 调整。输出每个标记的祖先估计、概率文件及可视化，并可复用训练出的模型。需源码克隆并经 pip 安装依赖，无预编译安装包。
+Gnomix 是一个本地血统推断（local ancestry inference）的 Python 实现：对已分相（beagle/shapeit/eagle）且与参考面板位点对齐的查询数据，逐片段推断其来自各参考人群的血统，输出每个标记的血统估计（.msp）、概率估计（.fb）及可选的 SNP 级标注与 Tagore 可视化。支持两种用法：用参考 VCF 与样本映射经模拟算法训练新模型，或加载预训练模型。可自定义 base 模型与 smoother 组合（如 logistic regression + XGBoost/CRF），并提供 config.yaml 高级参数与 phasing 纠错输出。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Gnomix 的 Python 实现，用于基因组数据的本地祖先去卷积：支�
 
 ## 能力要点
 
-- 两种用法：参考数据从头训练或加载预训练模型
-- 多种基模型+平滑器组合（best/fast/large/default），适配全基因组与芯片数据
-- 输出 msp/fb/lai 多种祖先推断结果文件与 Tagore 可视化
-- 内置模拟算法自动生成训练数据，模型可复用
+- 支持从头训练与加载预训练模型两种推断路径
+- 多种 base+smoother 组合（best/fast/large/default）适配数组与全基因组数据
+- 输出血统区间估计、概率估计与混淆矩阵/准确率日志
+- 支持 phasing 错误纠正并导出分相后的 VCF
 
 ## 适用场景
 
-- 对已分相的基因组数据推断各区段祖先来源
-- 用参考面板人群数据训练本地祖先推断模型
-- 为下游 GWAS/PRS/PCA 分析准备祖先注释
+- 对全基因组或基因分型芯片数据做本地血统去卷积
+- 为下游 GWAS/PRS/PCA/Tracts 分析准备血统标注
+- 训练自定义参考人群的本地血统模型并复用于其他数据集
 
 ## 场景标签
 
- · 领域:生物信息学/基因组学
+ · 领域:基因组学/生物信息
 
 ## 证据(README 行号)
 
-> L9: This repository includes a Python implementation of Gnomix, a fast, scalable, and accurate local ancestry method. Se
-> L16: In both cases the models are used to infer local ancestry on provided query data that has already been phased (usin
+> L10: This repository includes a Python implementation of Gnomix, a fast, scalable, and accurate local ancestry method. S
+> L17: In both cases the models are used to infer local ancestry on provided query data that has already been phased (usin
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `01bd5f5e2abe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9df3b8ab8f7d` · [字段定义](../../DATASET.md)*

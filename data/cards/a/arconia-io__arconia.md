@@ -2,9 +2,9 @@
 
 ⭐ 202 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/arconia-io/arconia) · [官网](https://docs.arconia.io) · 组织维护
 
-**Spring Boot 增强框架：为 Java 企业应用提供云原生与开发体验扩展**
+**Spring Boot 增强框架：提升开发体验与云原生能力**
 
-以 Spring Boot 附加组件形式存在的 Java 框架，模块覆盖 Dev Services（用容器自动配置外部服务）、开发模式 Web UI、OpenTelemetry/Micrometer 统一可观测性、多租户、数据访问扩展与 Testcontainers 模块。AI 相关部分为可插拔的 AI 可观测性语义约定（OpenInference/OpenLIT/OpenLLMetry 等）与基于 Docling 的文档内容抽取。项目处于首个稳定版本开发中，以 Apache 2.0 许可发布。
+面向 Java/Spring Boot 企业的模块化工具集，按需添加依赖即可获得开发体验增强与云原生模式：Dev Services 通过容器自动启动并连接数据库/消息代理，提供 Dev UI 开发态界面、Bootstrap 模式与配置文件自动激活。云原生侧提供 OpenTelemetry 可观测性、OpenFeature 特性开关；企业特性含多租户、多数据库支持，以及基于 Docling 的文档解析用于 AI 管道。以 Maven Central 发布，Apache 2.0 许可，尚未发布首个稳定版。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Dev Services 自动以容器供给外部服务，支持开发与测试模式
-- AI 可观测性语义约定（OpenTelemetry/OpenInference/OpenLIT/OpenLLMetry/LangSmith）
-- 开发模式自带 Web UI，可查看配置、日志、Bean 与数据库迁移
-- 提供 Langfuse、OpenLIT、Arize Phoenix、Redis 的 Testcontainers 模块
+- Dev Services：零代码零配置自动启动并连接容器化依赖服务
+- 统一 OpenTelemetry 可观测性与生成式 AI 语义约定（OpenInference/OpenLLMetry/Langfuse 等）
+- OpenFeature 特性开关与 Web/数据/安全多租户支持
+- Docling 文档结构化提取，用于 AI 管道
 
 ## 适用场景
 
-- 本地开发 Spring Boot 应用时自动搭建依赖的外部服务
-- 为含 LLM 组件的应用接入统一日志/指标/追踪观测
-- 构建多租户 Java 企业应用
+- 为现有 Spring Boot 应用引入开箱即用的可观测性与特性开关
+- 开发测试时自动管理数据库、消息代理等容器依赖
+- 构建服务多租户的企业应用
+- 从 PDF/Office 文档提取结构化内容供 AI 管道使用
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `文档解析` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5:  An add-on framework for Spring Boot, designed to enhance modern enterprise applications built with Java.
-> L20: - **AI Observability.** Pluggable semantic conventions for AI observability, including OpenTelemetry, OpenInference
-> L21: - **Docling.** AI-powered document processing, enabling structured content extraction from PDFs, Office files, and 
+> L7:  Arconia is a modular toolkit for Spring Boot. Pick what you need and add it one dependency at a time,
+> L20: Spring Boot made production readiness the default. Arconia does the same for development, and takes production furt
+> L60: - **Docling.** AI-powered document processing, extracting structured content from PDFs, Office files, and HTML docu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e7092a217e15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0612e8e75c43` · [字段定义](../../DATASET.md)*

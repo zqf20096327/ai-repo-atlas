@@ -2,34 +2,35 @@
 
 ⭐ 182 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
 
-**保护 AI agent 免受提示注入攻击的防御库**
+**为 LLM agent 检测并拦截 prompt injection 的 Python 安全库**
 
-面向 LLM agent 的提示注入防御 Python 库：内置 840+ 检测模式，覆盖越狱、注入、MCP 滥用、反向 shell、隐蔽外泄等攻击类型，支持 10 种语言、混淆编码解码（Base64/ROT13/URL 等）、严重度分级与输出 DLP 脱敏。提供 CLI、Python API 与 Docker 容器化 API 服务，可接入 LangChain 等框架。默认通过 API 拉取最新模式，断网时以内置模式完全离线运行；可选 LLM 语义检测（BYOK 或本地 Ollama/vLLM 等）。
+以规则库为核心的 prompt injection 防御引擎：内置 840+ 条模式覆盖注入、越狱、MCP 滥用、反向 shell、隐写外传等威胁，输出 SAFE 到 CRITICAL 的五级严重度评分；支持 10 种语言检测、Base64/ROT13/同形字等混淆解码、输出侧 DLP（15+ 密钥格式脱敏）、canary token 探测系统提示词抽取，以及带哈希链防篡改的 JSONL 日志。提供 CLI、Python API、HTTP 容器服务与 SHIELD.md 分类合规输出；可选接入模式更新 API 与本地/云端 LLM 语义检测（默认关闭）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 840+ 检测模式，10 种语言，严重度 SAFE→CRITICAL 五级分级
-- 输出 DLP：扫描 LLM 回复中的凭据泄露并先行脱敏
-- 混淆检测：Homoglyph/Base64/Hex/ROT13/URL/HTML 实体/Unicode
-- 遵循 SHIELD.md 威胁分类标准，提供 JSONL SIEM 日志
+- 840+ 条检测模式，覆盖注入、越狱、MCP 滥用、隐写外传等类别
+- 10 种语言检测与 Base64/ROT13/URL/同形字等混淆解码
+- 输出侧 DLP 扫描 LLM 回复中的凭据泄漏并脱敏（15+ 密钥格式）
+- 可选语义检测：Ollama/LM Studio/vLLM 本地服务或 BYOK 云端模型
 
 ## 适用场景
 
-- 在 agent 处理用户输入前拦截提示注入与越狱攻击
-- 扫描 LLM 输出防止 API key 等凭据泄露
-- 通过部署蜜罐 token 检测系统提示词被提取
+- 给能读邮件、执行代码的 agent 加一层输入注入拦截
+- 扫描 LLM 回复防止 API key 等凭据外泄
+- 以 SIEM 兼容日志审计 agent 安全事件
+- 离线环境下用内置规则库做检测
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L13:  Prompt injection defense for any LLM agent
-> L16:  Works with Clawdbot, LangChain, AutoGPT, CrewAI, or any LLM-powered system.
+> L81: |🔍 **840+ Patterns**|Jailbreaks, injection, MCP abuse, reverse shells, skill weaponization, steganographic exfiltra
+> L348: ## 🧠 Semantic Detection (Optional, v3.7.0)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `813bc9c89b75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c5a9960c4eb8` · [字段定义](../../DATASET.md)*

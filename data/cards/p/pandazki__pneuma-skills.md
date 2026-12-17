@@ -2,9 +2,9 @@
 
 ⭐ 162 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pandazki/pneuma-skills) · 个人维护 · 中文 README
 
-**人与代码 Agent 共创内容的可视化环境与模式分发平台**
+**人类与代码 agent 共创内容的可视化环境与模式分发系统**
 
-在主流编码 Agent（Claude Code、Codex、Kimi）之上提供协作基础设施：Agent 直接操作磁盘文件，Pneuma 以领域化视图（幻灯片、画板、项目）实时呈现其产出，人类可在 UI 中直接编辑或提出结构化建议。四大支柱为可视化环境、按模式注入的技能与持久会话、跨会话偏好学习（由 Evolution Agent 提议增删技能指南）、以及通过 Mode Maker 制作并经 marketplace 分发自定义模式。通过 bunx/npm 分发，另有桌面版；图像/视频/语音等工具需配置 OpenRouter 或 fal.ai 的 API key。
+Pneuma Skills 构建在 Claude Code、Codex、Kimi Code 等主流代码 agent 之上，提供四大支柱：可视化环境（agent 直接在磁盘文件上工作，查看器以领域形式实时呈现输出）、按模式注入的领域技能与跨会话持久化、持续学习（偏好沉淀与 Evolution Agent 提议技能增删）、以及通过 Mode Maker 构建并发布到市场的分发机制。内置 20 余种模式覆盖网页、视频、排版、幻灯片、写作、插画、游戏动画等，另有 Pneuma Base 管理产出物并回到原始会话。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 每个任务提供实时视图，人类可在线编辑而不打断 Agent 流程
-- 内置 20 余个模式（webcraft、slide、clipcraft、remotion、sprite 等）
+- 以 Claude Code / Codex / Kimi Code 为后端的共享运行时，会话时选择
+- 四大支柱：可视化环境、Skills 注入、持续学习、模式分发
+- 20+ 内置模式（webcraft、slide、remotion、wordtaste、sprite 等），各自独立版本化
 - Mode Maker 用 AI 创建自定义模式并发布到 marketplace
-- Pneuma Base 集中收藏 Agent 产出并可回到原始会话继续编辑
 
 ## 适用场景
 
-- 让 Agent 帮我做 HTML 演示文稿并实时查看和修改
-- 与 Agent 协作制作品牌视觉、插画或视频内容
-- 把微信/Telegram/LINE 聊天表情包一键导出为各平台格式
-- 在可视面板中追踪 Agent 的网页开发过程并直接参与编辑
+- 与代码 agent 共同制作幻灯片、网页、视频、插画等内容
+- 管理 agent 产出的多个作品并在 Base 中回到原始会话继续编辑
+- 构建并分享面向特定领域的自定义 agent 工作模式
+- 人机协同的中文长文写作与讲解板书制作
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `视频生成` · 领域:编码与开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2267e4ad7596` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `02a83cd7c950` · [字段定义](../../DATASET.md)*

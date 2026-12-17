@@ -2,15 +2,15 @@
 
 ⭐ 113 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/OfinTech/ofinTech-Desk) · [官网](https://ofintech.ai/) · 组织维护
 
-**面向财务会计团队的 AI 工作台：数字可溯源到凭证**
+**面向财务会计团队的 AI 工作台：每个数字可溯源**
 
-一个面向财务与会计团队的开源 AI 工作台：读取总账、表格、文档与收件箱，用代码完成计算，填充用户自己的 Excel/Word 文件并为每个数字标注来源，发送或修改前需人工审批。支持接入 QuickBooks Online、Zoho Books、Xero、Odoo 及通过开放连接器接入任意账套；内置 15 个财务技能、35 个标准 KPI、预测、成本中心与月末结账功能。桌面应用加可选 Team Server，支持英文、阿拉伯语、西班牙语和法语。
+面向财务与会计团队的开源桌面应用，读取总账、电子表格、文档与收件箱，用代码完成计算，填充用户自己的 Excel/Word 模板并为每个数字标注来源。关键机制包括：数字核对清单标记无来源数值、任何对外动作需人工审批、记忆条目需人批准后才保存、内置 OCR 与检索、15 个内置财务技能与 35 个标准 KPI。支持 Team Server 协作、四种界面语言、通过开放连接器接入任意账套。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个数字均标注来源，数字检查列出答案中无出处的数值
-- 自带密钥接入多家云端模型或 Ollama/LM Studio 本地模型
-- 人工审批机制：发邮件、跑工作流、MCP 工具均需批准
-- 内置 OCR 的统一搜索，无需外部搜索引擎
+- 读取总账/表格/文档并生成带来源标注的 Excel 与 Word 文件
+- 接入 OpenAI、Anthropic、Ollama、LM Studio 等云端或本地模型
+- 所有对外动作（发邮件、跑工作流、MCP 工具）需人工审批
+- 内置 OCR、全文检索、15 个财务技能与月结/预测/成本中心功能
 
 ## 适用场景
 
-- 让助手基于总账回答经营状况并下钻到凭证
-- 月初填充公司自己的 Excel/Word 模板并保留版本
-- 月末结账：银行对账、漏记费用提议、审批后导出分录
-- 用开放连接器接入任意账套或 ERP 做只读分析
+- 会计团队生成带审计痕迹的报表与工作底稿
+- 从总账数据生成月度损益、现金流与 KPI 面板
+- 通过工作流自动执行银行对账与月结准备
+- 让助手基于公司账套回答财务问题并核验每个数字
 
 ## 场景标签
 
-`数据分析` `文档问答` · 领域:效率与自动化
+`工作流自动化` `OCR` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An open-source AI workspace for finance and accounting teams, in which every figure is traced to its source.
-> L44: |**Any model**|Bring your own key: OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, OpenRouter, xAI, Toge
+> L19: OfinTech Desk reads your ledger, spreadsheets, documents and inbox, does the arithmetic in code, fills in your own
+> L46: |**Any model**|Bring your own key: OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, OpenRouter, xAI, Toge
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `731610728a5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `826f6ae6ae48` · [字段定义](../../DATASET.md)*

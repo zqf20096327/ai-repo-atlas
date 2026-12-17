@@ -2,9 +2,9 @@
 
 ⭐ 214 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rtmandreyev/construct) · [官网](https://constrvct.dev) · 个人维护
 
-**为 AI agent 提供持久、可编辑、可溯源的对象建模工具**
+**让 AI agent 把事物研究成可核验、可复用的持久 3D 对象**
 
-Construct 是面向 AI agent 的工具：agent 对某个实物做研究并写出含命名部件、真实尺寸、装配与开合方式的结构化描述，Construct 校验该描述并据此构建；每个部件标注其尺寸与形状是测得、查得还是推测。同一描述可重建为网页动画、带铰链的 3D 模型、打印件、CAD 文件或游戏关卡。多个 construct 可组合成 world。仅依赖 Python 标准库与浏览器，无 API key 与内置网络服务。通过 Hermes 插件、MCP server、命令行与 skills 提供接口。
+面向 AI agent 的工具：agent 对某个事物做分部件研究，写出带真实尺寸、装配与开合方式的描述；Construct 校验该描述并据此构建，同一描述总是得到同一结果。每个部件分别标注尺寸与形状的来源，猜测以确定度深浅显示。对象可组合成世界，并可导出为动画网页、3D 模型、打印件、模型套件、CAD 文件（FreeCAD/STEP）、Blender/Godot/FBX/USD 等形式。提供 Hermes 插件、MCP 服务器、命令行与 skills，仅依赖 Python 标准库和浏览器，无 API key 与内置网络服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Construct 是面向 AI agent 的工具：agent 对某个实物做研究并写出
 
 ## 能力要点
 
-- agent 写描述、Construct 校验并构建，同一描述结果确定
-- 每个部件分别标注尺寸与形状的已知程度（测得/查得/推测）
-- 导出 Blender、Godot、FreeCAD/STEP、FBX、USD、glTF、OBJ
-- 单张照片可生成 world（如 Rain Harbour 游戏关卡）
+- 分部件描述，逐件标注测量/来源/猜测及其确定度
+- 同一描述可复现构建，并导出 Blender、Godot、FBX、USD、FreeCAD/STEP、打印套件
+- 提供 Hermes 插件（13 个工具）、MCP 服务器、命令行与 agent skills
+- 仅依赖 Python 标准库与浏览器，无 API key、无内置网络服务
 
 ## 适用场景
 
-- 为 3D 打印机生成带校验的打印件或模型套件
-- 从一张照片重建街景或建筑并逐件标注依据
-- 为游戏引擎生成带可用铰链的命名部件道具
-- 博物馆/档案的重建展示，引用来源并保留推测标记
+- 让 agent 把我描述的或我拥有的物件变成可把玩、可打印的 3D 模型
+- 从一张照片重建街道或广场，做博物馆式的"所知如实"复原
+- 为游戏生成带活动铰链、可入 Godot/Unity 的命名部件道具或整关地图
+- 给缺失或损坏的零件建模并输出可打印的 CAD 文件
 
 ## 场景标签
 
- · 领域:AI agent 工具/3D 内容生成
+ · 领域:3D 建模/创意工具
 
 ## 证据(README 行号)
 
-> L9: **Construct is a tool for AI agents. It turns everything that can be found out about a thing into one exact,
-> L44: - **Construct for Hermes.** A native Hermes plugin. Ask for a thing in plain words and the construct appears live i
-> L50: - **Nothing to install.** It needs only Python's standard library and a browser. There are no API keys and no netwo
+> L11: **Construct is a tool for AI agents. It turns everything that can be found out about a thing into one exact,
+> L48: - **Construct for Hermes.** A native Hermes plugin. Ask for a thing in plain words and the construct appears live i
+> L54: - **Nothing to install.** It needs only Python's standard library and a browser. There are no API keys and no netwo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `666602ffdd0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e24f10e94acb` · [字段定义](../../DATASET.md)*

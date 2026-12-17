@@ -2,15 +2,15 @@
 
 ⭐ 153 · HTML · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/guguzea/MC-AI-Coding-Assistant-Tool) · 个人维护 · 中文 README
 
-**本地 MCP 工具库，让 AI 编程助手正确编写 Minecraft 模组**
+**让 AI 编程助手更好编写 Minecraft 模组的 MCP 知识/工具库**
 
-以 MCP 服务器 + CLI 形式在本地运行的知识/工具库，供 Cursor、Claude Code 等 AI 编程助手接入。提供 8 个模组加载器与 2 个服务端面的逐版规则、官方文档向量检索、六层映射互转、崩溃日志分析、48 个库模组 API 摘要、脚手架与跨版本移植工作流、反编译解析及游戏内自测流程，共 89 个工具。前置要求 Node.js >= 22.5（部分版本需 --experimental-sqlite），写盘等操作要求用户确认（人在环）。
+以本地 MCP 服务器与 CLI 形式运行的知识/工具库，供 Cursor、Claude Code 等 AI 编程助手接入，覆盖 8 个模组加载器与 Paper/Spigot 服务端面的逐版本规则、官方文档向量检索、六层映射互转、崩溃日志分析、脚手架与代码生成工作流、跨版本移植及游戏内自测（输出截图、qa.log、state.json）。安装需 Node.js ≥ 22.5（部分版本需 --experimental-sqlite 启动），提供 Agent 引导安装与手动安装说明；写盘等高风险操作要求用户确认（人在环）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 Forge/Fabric/NeoForge/Quilt/LiteLoader/Rift/ModLoader/基岩 + Paper/Spigot 的逐版规则与文档数据
-- 官方文档原文向量检索与六层映射（mojang/mcp/yarn/parchment/obfuscated/intermediary）互转
+- 8 个加载器 + 2 个服务端面的逐版本规则与 89 个 MCP 工具
+- 官方文档按版本向量检索与六层映射互转（mojang/mcp/yarn/parchment 等）
 - 崩溃日志分析、跨版本移植路径分析与移植工作流
-- 客户端/服务端 driver 真机自测，产出截图、qa.log、state.json
+- 游戏内自测流程，出截图、qa.log、state.json 才算通过
 
 ## 适用场景
 
-- 让 Cursor/Claude Code 按我工程的精确版本查 API、生成模组代码
+- 用 AI 编程助手从零编写 Forge/Fabric/NeoForge 模组
 - 把只有 Forge 版的模组移植到 Fabric
-- 把 crash-report 扔给 AI 解析崩溃原因
-- 查基岩版/Paper 服务端文档时避免 AI 编造 API
+- 把 crash-report 交给 AI 解析可能原因
+- 开发 Paper/Spigot 服务端插件时检索 API 签名
 
 ## 场景标签
 
-`代码生成` `知识库管理` · 领域:编码与开发
+`代码生成` `编码 Agent` `语义搜索` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: ### 一个跑在本地的 MCP知识/工具库：一站式MC模组解决方案
-> L45:  Agent 会自己认宿主 → 检查 Node → `cd mcp-server && npm ci && npm run build` → 按该宿主格式生成配置草稿；**它先把目标文件与 diff 给你看，你确认后它才写**（不
-> L48: **前置要求**：**Node.js >= 22.5**（`node -v` 自查）。**22.5–22.12 与 23.0–23.3 必须加 `--experimental-sqlite` 启动**——内置 `node:sqli
+> L36: 让 AI 编程助手（Cursor / Claude Code 等）能更好地编写 Minecraft 模组的完整工具包：消除知识陈旧、API 版本混淆、构建系统复杂、映射不一致等结构性障碍，覆盖从编写到测试模组的全流程。
+> L51: **想手动装 / 装坏了要修**：唯一说明书是 AUTO_SETUP.md（Step 0-pre 校验旧路径 → Step 0 识别宿主 → Step 2 编译 → Step 4 按宿主生成配置 → Step 5 重载并验收）；服
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `11116b6dd0e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7999907ae1d5` · [字段定义](../../DATASET.md)*

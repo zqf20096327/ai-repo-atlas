@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
 
-**把各种 agent 框架与本地 agent 包装成 A2A 协议服务器的 SDK/CLI**
+**把各类 agent 封装为 A2A 协议服务器的 Python SDK 与 CLI**
 
-a2a-adapter 通过官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生命周期与流式输出，把 agent CLI、本地 agent、工作流引擎和 Python agent 框架统一暴露为 A2A 服务器。提供两种用法：Python SDK 在代码中包裹自建 agent（serve_agent/to_a2a），CLI 用一条命令启动 Claude Code、Pi 等既有本地 agent，无需写代码。支持 127.0.0.1 默认绑定、auth_token 鉴权、推送通知（默认关闭）与每请求超时；被包裹的 agent 需自行安装并登录。
+通过官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生命周期与流式输出，将 agent CLI、本地 agent、工作流引擎与 Python agent 框架封装在 A2A 协议之后。两种使用方式：作为 SDK 在代码中包装自有 agent（serve_agent 一行启动），或作为 CLI 将 Claude Code、Codex 等本地 agent 一条命令挂为 A2A 服务器。默认绑定 127.0.0.1，远程暴露需 auth_token；推送通知默认关闭，对私有/元数据地址的推送 URL 有校验。需 Python 3.11+，被包装的 agent 需自行安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ a2a-adapter 通过官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生�
 
 ## 能力要点
 
-- Python SDK 与 CLI 两种接入方式，几行代码或一条命令即可暴露 A2A 服务器
-- 支持 15 类适配器（Claude Code、Codex、LangGraph、CrewAI、Ollama、Python callable 等）
-- 基于官方 A2A SDK 处理 AgentCard、JSON-RPC、任务生命周期与流式传输
-- 内置鉴权、推送通知 URL 校验、超时取消与进程清理机制
+- 支持 14 类适配器：Claude Code、Codex、Antigravity CLI、Pi、omp、OpenClaw、n8n、LangGraph、LangChain、CrewAI、Ollama、Hermes Agent、DeepSeek Harness、Python callable
+- SDK 与 CLI 双形态：代码包装或一条命令将本地 agent 挂为 A2A 服务器
+- 自动生成 Agent Card（/.well-known/agent-card.json），支持流式输出
+- 图像输入支持（多款 agent，默认关闭，带格式与大小限制）
 
 ## 适用场景
 
-- 让自研 Python agent 兼容 A2A 协议被其他 agent 调用
-- 把本地已有的 Claude Code/Pi 等 agent 一条命令变成 A2A 服务器
-- 在多 agent 系统中通过统一协议接入不同框架的 agent
+- 为自己的 agent 框架添加 A2A 协议支持
+- 把 Claude Code、Codex 等本地 agent 无代码地暴露为 A2A 服务器
+- 在多个 agent 框架间以统一协议互操作
 
 ## 场景标签
 
- · 领域:AI 基础设施/agent 协议适配
+ · 领域:AI 基础设施/Agent 协议适配
 
 ## 证据(README 行号)
 
 > L10: `a2a-adapter` wraps agent CLIs, local agents, workflow engines, and Python agent
 > L11: frameworks behind the A2A (Agent-to-Agent) Protocol.
-> L13: the official A2A SDK, so your adapter only needs to invoke the underlying agent.
+> L15: Works with Claude Code, Codex, Antigravity CLI, Pi, omp, OpenClaw, n8n, LangGraph, LangChain,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `71f37dc7f7a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `60f16f33f962` · [字段定义](../../DATASET.md)*

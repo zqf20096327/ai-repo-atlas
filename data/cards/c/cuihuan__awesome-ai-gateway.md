@@ -1,10 +1,10 @@
 # cuihuan/awesome-ai-gateway
 
-⭐ 171 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
+⭐ 171 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护
 
-**为开发者筛选 AI 网关的策展清单：280+ 网关决策树与手册**
+**为工程师提供 AI 网关选型清单与原理手册**
 
-一个 awesome 类清单仓库，覆盖 280+ 个 AI 网关（LiteLLM、OpenRouter、Bifrost、new-api、Kong、Higress 等），提供按需求（路由、成本、可观测性、合规、K8s、MCP/agents）选择的决策树、解释网关工作与失效机制的 9 章手册、可用脚本复现的成本基准，并为每条主张附日期化证据。提供英文/简体中文双语，CC0 许可，stars 数据经每日 CI 刷新，并列出已归档/停滞项目。
+一份 awesome 类清单项目：对 280+ 个 AI 网关（托管式如 OpenRouter/Vercel/Cloudflare，自托管开源如 LiteLLM/Bifrost/new-api/Kong/Higress）按需求场景（路由、成本、可观测性、合规、缓存、K8s、MCP/agent）组织决策树，并附九章手册讲解网关工作原理与失败模式。成本数据由开源脚本计算并经 CI 每日刷新，声称无厂商赞助、CC0 许可、提供中英双语。定位为选型参考资料而非可运行软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 280+ 网关的需求决策树与五轴评分
-- 9 章手册解释网关工作机制与失效模式
-- 单元测试脚本计算的可复现成本基准
-- 双语（English/简体中文），CC0 许可，无赞助链接
+- 280+ 网关的决策树与按需求场景的快速推荐表
+- 九章在线手册讲解网关路由、缓存、计费、故障转移等机制
+- 成本基准由单元测试脚本计算，stars 经 CI 每日刷新
+- 中英双语、CC0 许可
 
 ## 适用场景
 
-- 为项目按成本、合规或自托管需求挑选一个 AI 网关
-- 了解网关在路由、缓存、计费上的常见失效点
-- 自行复现并核验各模型与网关的成本与延迟数据
+- 为我的项目挑选一个 AI 网关并对比成本
+- 了解网关在缓存、计费、协议兼容上容易出问题的地方
+- 给 Claude Code / Cursor 选一个路由到其他模型的网关
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 280+ gateways, 
+> L26:  Decision tree: which AI gateway should you use? Hosted (OpenRouter, Vercel, Cloudflare, Bedrock, Azure, Vertex, Po
 > L59: > **Why this matters:** the same task can cost **up to ~55× more** depending on the model behind your gateway (2026
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f6ab3c27bbae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `04920068bdaf` · [字段定义](../../DATASET.md)*

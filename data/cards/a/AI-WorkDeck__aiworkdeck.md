@@ -2,9 +2,9 @@
 
 ⭐ 199 · JavaScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/AI-WorkDeck/aiworkdeck) · [官网](https://workdeck.ai) · 组织维护 · 中文 README
 
-**面向法律与文档工作的开源 AI 工作台**
+**面向律师的开源 AI 文档工作台：AI 修改以 Word 修订呈现**
 
-将 IDE 式基础设施引入法律文档工作：按案件（matter）组织文件，AI 编辑以原生 Word 修订（w:ins/w:del）形式写入嵌入式 LibreOffice WASM 编辑器，不直接覆盖文件；结论通过引用锚定到原文段落，锚点失效自动标记；项目历史由 Git 管理，支持条款级文档对比与三方合并。内置仅回环地址的 MCP 服务器，供 Claude Code、Cursor 等客户端读取案卷并提交修订提案，经人工接受/拒绝后生效。提供桌面安装包、浏览器版与本地 Docker 演示。
+为法律与文档密集工作设计的开源桌面工作台：按 matter（案件）组织文件，AI 对 .docx 的编辑以原生 Word 修订（w:ins/w:del）呈现，需人工 Accept/Reject 才落盘；结论通过 Review Sources 面板锚定到原文段落；项目历史由 Git 管理，支持分支与段落级三方合并。内置回环 MCP 服务器，Claude Code、Grok Build、Codex 等客户端经本地 MCP 读取案卷并提交修订提案。含插件 SDK、Skill 与应用市场，界面支持 20 种语言，社区版免费，AGPL-3.0 许可并提供商业许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AI 编辑以字符级原生 Word 修订写入，不静默覆盖文件
-- 本地 MCP 服务器（127.0.0.1:5269），外部客户端提案修订需人工接受/拒绝
-- 引用锚定到源文档段落，自动标记失效锚点
-- Git 历史与条款级合同对比、段落级出处合并
+- AI 编辑以原生 Word 修订写入，人工 Accept/Reject 后生效
+- 回环 MCP 服务器（127.0.0.1:5269），agent 只提案、不直接改文件
+- 结论引用锚定原文段落，锚点失效自动标记
+- Git 版本历史与段落级文档合并
 
 ## 适用场景
 
-- 起草与修订法律文书，逐条接受或拒绝 AI 修订
-- 在案情报告中点击引用直接跳转到证据原文
-- 分支、对比并合并多版合同草稿
-- 通过 MCP 让编程代理读取案卷并提交 .docx 修订提案
+- 让 Claude Code 阅读案卷并对合同提出带理由的修订建议
+- 审查风险报告时点击引用跳转到支持原文
+- 用分支与段落级比较管理合同多版本起草
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8:  AI WorkDeck brings that infrastructure to legal and document-heavy work — organised by matter, every conclusion sou
-> L39:  AI writes native tracked changes. Edits are diffed at character granularity inside an embedded LibreOffice WASM ed
-> L119: The steward is **北京公富信息技术有限公司 (BEIJING GONG FU INFORMATION TECHNOLOGY LIMITED)**. The same entity operates the dom
+> L62:  AI writes native tracked changes. Edits are made inside an embedded LibreOffice WASM editor and written as precise
+> L77: AI WorkDeck runs a loopback-only Model Context Protocol server (`http://127.0.0.1:5269/mcp`). Your agent reads the 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8881b7536af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5be4cfc26788` · [字段定义](../../DATASET.md)*

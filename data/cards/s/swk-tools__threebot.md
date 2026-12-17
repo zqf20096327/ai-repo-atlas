@@ -2,9 +2,9 @@
 
 ⭐ 133 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://threebot.dev/) · 组织维护
 
-**自托管的个人 AI Agent 应用：用已有订阅在本地运行**
+**自托管个人 AI 助手应用：在自有订阅或本地模型上运行多 Bot**
 
-基于 T3 Code 构建的开源自托管个人 AI Agent 应用。每个 Bot 是一个长期存在的 T3 线程，具有头像、Markdown 记忆文件、定时例程、加密登录保险库（Vault）、可连接的应用（Gmail/GitHub/Slack 等），以及可安装到手机的消息 PWA。浏览器应用只与 Node 网关通信，网关再与 T3 Code 交互，无数据库。需要同机安装 T3 Code 并登录 provider，Bot 运行在 T3 Code 所支持的模型/工具之上；项目处于早期状态，依赖 T3 Code 0.1.6+。
+基于 T3 Code 构建的开源自托管个人 AI agents 应用，MIT 许可。每个 Bot 是一个长期运行的 T3 线程，带 Markdown 记忆、定时例程、加密登录保险库、连接的应用、多 Bot 房间与 8 种语言的手机消息端。Bot 使用用户已订阅的 T3 Code 提供商或本地模型，不转售 AI、零加价；每次更新校验 SHA-256，启动失败自动回滚。依赖 Node.js 22.18+ 与 T3 Code（安装器可代为获取）。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个 Bot 是带记忆、定时例程与加密登录保险库的长期 T3 线程
-- 可安装的 PWA 消息应用，支持通知、搜索与 @Bot
-- 通过 Tailscale/Cloudflare/自有域名一键配置远程手机访问
-- 无需额外付费，Bot 使用用户已有的 T3 Code 订阅或本地模型
+- 每个 Bot 为可随时查看或接管的 T3 线程，支持子代理与跨机线程组
+- 模型选择器接入 Claude、Codex、Gemini、Ollama 等 T3 Code 提供商
+- 定时例程带回退链，模型耗尽/限流时切换备用模型
+- 一键 Tailscale/Cloudflare Tunnel 远程访问，iOS/Android 伴随应用
 
 ## 适用场景
 
-- 在自有机器上运行个人 AI 助手，不把数据交给托管服务
-- 为 Bot 配置每日定时例程自动执行任务
-- 在手机上与家中自托管的 Bot 对话
-- 让 Bot 使用加密保险库中的凭据登录网站操作应用
+- 用自己的 AI 订阅在本地运行个人助手
+- 定时例程自动执行每周任务
+- 通过手机消息端与家中机器上的 Bot 对话
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: **Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. Think Grok Bot, but you host i
-> L74: A Bot is a T3 thread, so it runs on whatever T3 Code runs: Claude, Codex, Cursor, Grok Build, OpenCode, Antigravity
-> L104: The browser app talks only to a small Node gateway, and the gateway talks to T3 Code. There is no database: a Bot 
+> L21: **Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. It is a free, MIT-licensed **G
+> L91: |**Models & pricing**|Bring any T3 Code provider (Claude, Codex, Gemini/Antigravity, Cursor, Grok Build, OpenCode, 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `9326d2a3b0d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `74f0967dedc6` · [字段定义](../../DATASET.md)*

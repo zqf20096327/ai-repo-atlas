@@ -2,9 +2,9 @@
 
 ⭐ 177 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/truespar/paddock) · 组织维护
 
-**面向 NVIDIA GPU 与 Apple Silicon 的原生 Rust 开放模型推理服务器**
+**Rust 原生推理服务器：NVIDIA/Apple Silicon 上运行开放模型**
 
-以 Rust 编写的推理服务器，包含 paddock-runner（运行模型）与 paddock（管理器，内建 Studio 网页界面）两个二进制。引擎本身实现调度器、分页 KV cache、内存管理与 CUDA/Metal kernel，OpenAI 与 Anthropic 兼容 API。支持 GGUF 与 safetensors 权重，FP8/NVFP4/MXFP4/Q8_0/Q4 等量化。面向需要在生产环境运行开放模型的组织，目标硬件为 Blackwell 系列 GPU 及 Ampere（A6000），Apple Silicon 支持处于 pre-release，原生 App 尚未功能完备。
+用 Rust 编写的推理服务器，自带调度器、分页 KV cache、内存管理与 CUDA/Metal 内核，非封装实现。提供 OpenAI 与 Anthropic 兼容 API，覆盖 chat、responses、embeddings、图像生成、音频转录、rerank、对齐、说话人分离及 MCP 接口；支持 GGUF 与 safetensors 权重及 FP8/NVFP4/MXFP4/Q8/Q4 等量化。附带内置 Web Studio 用于下载、运行、并排对比模型。面向在 NVIDIA GPU 上生产运行开放模型的组织，macOS 原生应用为 pre-release。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 提供 OpenAI 与 Anthropic 兼容 API（chat/completions/Responses/embeddings/图像/转录/Realtime WebSocket）
-- 支持 GGUF 与 safetensors，FP8/NVFP4/MXFP4/Q8_0/Q4_K 等量化，按张量分发
-- 内建 Studio 网页 UI：下载/管理/运行模型、与 OpenRouter 等云端模型并排对比
-- 面向 agentic 负载的 continuous batching、radix prefix caching 与 KV offload
+- OpenAI 与 Anthropic 兼容 API，含 Realtime WebSocket 与 MCP 接口
+- 原生引擎：调度器、paged KV cache、CUDA/Metal 内核均在仓库内
+- 支持 GGUF 与 safetensors，量化覆盖 FP8/NVFP4/MXFP4/Q8_0/Q4 系列
+- 内置 Studio 可将本地模型与 OpenRouter 等云端模型并排对比
 
 ## 适用场景
 
-- 在组织内部署开放模型的推理服务
-- 将本地模型与 OpenRouter 等云端模型同提示词并排对比测试
-- 为多个 coding-agent 会话提供长上下文推理后端
+- 在 RTX 5090/RTX PRO 6000/B200 等卡上运行开放模型服务
+- 通过 OpenAI/Anthropic 兼容 API 接入现有应用
+- 在 Studio 中并排对比本地模型与云端模型
+- 多编码 agent 会话共享长上下文前缀的服务场景
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 ## 证据(README 行号)
 
 > L11: AI inference server written in Rust, for NVIDIA GPUs and for Apple Silicon, with an OpenAI and
+> L17: Two binaries, paddock-runner is what runs models and is really the only thing needed but we made
 > L215: **APIs.** OpenAI chat completions, completions, the Responses API, embeddings,
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `15f1ef3e3c20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8382c5f65951` · [字段定义](../../DATASET.md)*

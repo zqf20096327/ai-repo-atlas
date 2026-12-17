@@ -2,9 +2,9 @@
 
 ⭐ 154 · Java · GPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/shasankp000/AI-Player) · [官网](https://shasankp000.github.io/AI-Player-Website/) · 个人维护
 
-**Minecraft 模组：添加可对话、可自主行动的 AI 伙伴玩家**
+**给 Minecraft 添加可对话、可自主行动的智能第二玩家**
 
-Fabric 平台的 Minecraft 模组，在游戏中生成一个由 LLM 驱动的服务端“第二玩家”：支持自然语言对话（自研 NLP 管线）、目标规划与自主任务分配、跟随与外出探险、物品交易，以及受玩家行为与世界事件影响的情绪/人设系统。兼容任意 OpenAI API 兼容提供方（OpenRouter、TogetherAI、Groq、LM Studio、llama.cpp 等），Ollama 非必需；集成带网络搜索的 RAG 系统以提供 Minecraft 事实信息。依赖 Carpet 模组内部代码，作者独立维护，进度自标 75.5%。
+Fabric Mod（基于 Carpet mod 内部代码），在 Minecraft 中生成一个服务端侧 bot：支持自然语言对话（NLP 系统）、跟随玩家远征、物品交易、自主领任务在世界中移动、心情与人格系统。LLM 接入层支持任意 OpenAI 兼容端点，自动在 Chat Completions 与 Responses API 间回退；内置带数据库与网络搜索的 RAG 系统降低 Minecraft 事实性幻觉。作者声明非商业化产品，单人维护，进度自述 75.5%，无寻路问题的修复方案。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Fabric 平台的 Minecraft 模组，在游戏中生成一个由 LLM 驱动的服
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 服务端 AI 玩家：对话、自主目标、跟随、交易
-- 兼容任意 OpenAI API 兼容提供方，支持 LM Studio / llama.cpp 本地模型
-- 带网络搜索（Gemini/Serper API）的 RAG 系统降低幻觉
-- 情绪与人设系统受玩家行为和世界事件动态影响
+- 兼容任意 OpenAI API 标准 provider，自动回退 Chat Completions / Responses API
+- bot 具备跟随、交易、自主任务分配与心情人格系统
+- 内置 RAG + 网络搜索（Gemini/Serper/Brave）以提供 Minecraft 事实信息
+- 本地 Llama 模型可通过 LM Studio 或 llama.cpp server 接入
 
 ## 适用场景
 
-- 单人游戏时有个 AI 伙伴陪我聊天和一起探险
-- 用本地运行的 LLM 驱动游戏内 AI 玩家
-- 让 AI 伙伴自主接任务、采集和交易物品
+- 单人玩 Minecraft 时和 AI bot 聊天做伴、一起探索
+- 用本地 Llama 模型离线驱动 bot 行为与对话
+- 让 bot 自主领任务在世界里活动像第二玩家
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L38: A minecraft mod which aims to add a "second player" into the game which will actually be intelligent.
-> L87: An autonomous self goal assignment system for the bot, it gives the bot "quests" to do, so that it automatically mo
 > L95: AI-Player no longer requires ollama to be exclusively used and installed, instead it's now compatible with any Open
+> L233: ### Rewritten RAG & Database System (with Web Search)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `a1593ab044a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6003aaf7ca51` · [字段定义](../../DATASET.md)*

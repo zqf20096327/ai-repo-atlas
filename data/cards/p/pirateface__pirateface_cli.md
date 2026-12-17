@@ -2,9 +2,9 @@
 
 ⭐ 167 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
 
-**通过 BitTorrent P2P 分享/下载 Hugging Face 模型的 CLI**
+**通过 BitTorrent P2P 网络下载 Hugging Face 模型的 CLI 工具**
 
-pirateface_cli 是一个 Python 命令行工具，通过 BitTorrent 网络下载 Hugging Face 模型，并提供 HF hook：transformers、diffusers、hf download 的请求可改由 swarm 拉取，文件先经 HF SHA-256 校验，离线时用 torrent 分片哈希校验；模型不在 swarm 或节点停滞时回退到 Hugging Face。提供 magnet/infohash 下载、torrent 构建（pf work，流式哈希带断点续传）、DHT 指针发布与解析（pf keep，BEP 44）、索引镜像同步等功能。需 Python 3.12/3.13，通过 uv 安装。
+Python 编写的命令行工具，用 BitTorrent 协议从 Pirate Face 种子网络下载 Hugging Face 模型并写入 HF 缓存；提供 HF hook，使 transformers、diffusers、`hf download` 的请求改从 swarm 拉取。文件先对照 Hugging Face 的 SHA-256 校验，离线时对照 torrent 分片哈希；模型不在站点或节点停滞时回退到 HF 下载。支持断点续传、并行哈希、磁力索引镜像（pf index）与基于 DHT BEP 44 的模型指针发布/解析（pf keep）。需要 Python 3.12 或 3.13，依赖 uv 安装。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ pirateface_cli 是一个 Python 命令行工具，通过 BitTorrent 网络下载
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- transformers/diffusers/hf download 的 HF hook，从 swarm 拉取模型文件
-- SHA-256 与 torrent 分片哈希双重校验，站点宕机时用镜像索引继续下载
-- pf keep 用 DHT（BEP 44）发布/解析 repo id 到 torrent 的指针，无需服务器
-- 对接 qBittorrent、Transmission 与 Ollama 模型目录
+- HF hook 使 transformers/diffusers/hf download 自动从 swarm 拉取
+- SHA-256 与 torrent 分片双重校验，站点不可达时可回退 HF
+- pf work 流式构建 torrent，支持并行哈希与检查点续传
+- pf keep 基于 DHT（BEP 44）发布与解析模型磁力指针
 
 ## 适用场景
 
-- 在 Hugging Face 之外用 P2P 方式下载模型
-- 为下架模型发布可发现的 magnet 指针
-- 为排队的模型请求构建 torrent 做种
+- 通过 P2P 网络下载 Hugging Face 模型
+- 在 HF 不可达时从本地索引镜像恢复模型下载
+- 为已下架模型在 DHT 上发布可寻址指针
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型分发
+ · 领域:模型分发/开发者工具
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
-> L11: For the Hugging Face hook (transformers, diffusers, `hf download` pulling from the swarm), install into the environ
-> L24: pf download org/model      # download into the Hugging Face cache (--local-dir DIR for a folder)
+> L19: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `46ac1c484a65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b22d03d52c73` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
-**把 Claude Code、Codex 等 20+ AI agent 以 bot 团队形式放进一个聊天应用**
+**把多个 AI 编码代理当作机器人团队在聊天应用中统一运行与审批**
 
-免费开源的桌面应用（Windows/Linux/macOS 安装包），把本机已有的 agent 程序（Claude Code、Codex、Gemini、Cursor、GitHub Copilot 等 30+ 引擎）作为 bot 团队在单一聊天界面运行。每个 bot 有独立名称、指令、模型与文件夹，支持群聊、任务交接、审批卡片、定时自动化、SKILL.md 技能与记忆。架构为 React/Electron 前端加本地 127.0.0.1 harness 服务器，统一各引擎协议为 SSE 事件流并记录 NDJSON。服务器端提供 npm 包与 Docker 镜像，手机端 App 用于远程审批。
+Seira 是一款 Windows/Linux/macOS 桌面应用（Electron），把本机已安装的 30+ 代理引擎（Claude Code、Codex、Gemini、Cursor、GitHub Copilot 等）作为聊天中的机器人运行，复用用户已有的登录与订阅，不新建账号。每个机器人有独立名称、指令、模型与工作目录，支持群聊与任务交接、审批卡片（危险步骤先确认）、定时与 webhook 自动化、记忆与 SKILL.md 技能、语音回复、手机端配对审批。本地优先：127.0.0.1 的 harness 服务器托管全部代理进程。仍处早期开发，版本迭代频繁。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一个聊天界面运行 30+ 引擎，可混搭引擎与模型
-- 审批卡片机制：shell 命令、文件编辑等风险步骤需允许或拒绝
-- 本地优先：harness 服务器运行在 127.0.0.1，聊天与密钥留在本机
-- 支持 MCP 服务器接入、无头 CLI 与 CI 脚本调用
+- 将 30+ 代理引擎（ACP 与 OpenAI 兼容端点）统一接入一个聊天应用
+- 审批卡片：shell 命令、文件修改等危险步骤需用户允许
+- 本地优先：harness 服务器运行于 127.0.0.1，聊天与密钥留在本机
+- 支持 MCP 服务器、CLI/CI 无头运行与服务器（npm/Docker）部署
 
 ## 适用场景
 
-- 把已有订阅的 agent 程序组成团队协同干活
-- 手机上远程审批 bot 的风险操作
-- 自托管服务器部署 bot 团队供多人使用
-- 用定时任务或 webhook 自动启动 bot 例程
+- 把已有的 Claude Code/Codex 等订阅集中到一个聊天界面统一派活
+- 机器人执行命令前需要人工审批确认
+- 手机上远程回答审批并发起新任务
+- 在 VPS 上自托管代理服务器并通过手机配对
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: It runs more than 20 AI agents, such as Claude Code, Codex, and Gemini, as a team of bots in one chat.
+> L7:  Seira is a free, open source desktop app for Windows and Linux.
 > L56:  Bots run on the agent programs on your computer: Claude Code, Codex, Gemini, Cursor, GitHub Copilot, and more.
-> L190: Seira has more than 30 engines. Install an agent program and sign in, or add an API key.
+> L68:  One small harness server on <code>127.0.0.1</code> owns every agent process. Chats and keys stay on your computer.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `22e6e49906d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `57ee39985827` · [字段定义](../../DATASET.md)*

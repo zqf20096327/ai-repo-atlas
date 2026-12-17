@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/reporails/cli) · [官网](https://reporails.com/) · 组织维护
 
-**为 coding agent 的指令文件提供诊断与评分的 CLI**
+**AI 编码代理指令文件的诊断 CLI：120+ 规则打分**
 
-面向使用 AI coding agent（Claude Code、Codex、Copilot、Cursor、Antigravity 等）的开发者的指令系统诊断工具：对 agentic 指令文件按 120+ 规则、6 个规则包进行检查，输出 Quality 评分与整改建议；提供 xray 本地页面查看 Claude Code 会话上下文窗口占用，可安装为 Claude Code/Codex 插件并经 MCP 连接，支持 GitHub Actions 在 PR 中做回归检查。分析模型约 275 MB 在本地运行。免费匿名 5 次/小时，Pro 订阅解锁自动改写与完整修复细节。License 为 BUSL 1.1，三年后转 Apache 2.0。
+面向编码代理（Claude Code、Codex、Copilot、Cursor、Antigravity）的指令系统诊断工具：对项目中的代理指令文件按 120+ 规则（核心包+各代理专属包）进行检查，输出单一 Quality 分数与发现项。提供 xray 子命令读取 Claude Code 会话转录以展示上下文窗口占用。通过 npx/uvx 免安装运行，install 命令将插件装入 Claude Code 与 Codex，提供 GitHub Action 在 CI 中按分数阈值拦截回归。Free/Pro 分层：免费档每小时 5-100 次检查，Pro 解锁自动修复与跨文件重复定位。许可证为 BUSL 1.1，每版发布三年后转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 120+ 规则、6 个规则包对指令文件做静态检查并给出 Quality 评分
-- xray 从 Claude Code 本地 transcripts 生成上下文窗口占用视图
-- npx/uvx 免安装运行，支持 CI（GitHub Action，strict/min-score 门禁）
-- MCP 服务器与 Claude Code/Codex 插件集成
+- 120+ 规则、六个规则包（核心+各代理专属）的指令诊断
+- xray 从 Claude Code 本地转录重建上下文窗口占用视图
+- GitHub Action 支持 strict 与 min-score 阈值拦截
+- ails install 将插件装入 Claude Code 与 Codex
 
 ## 适用场景
 
-- 在 PR 中拦截指令质量的回归（模糊指令、跨文件重复）
-- 审查 Claude Code 会话上下文窗口被什么占用
-- 为团队统一维护 agent 指令文件并持续评分
+- 在 PR 中检查代理指令质量回归，像 lint 一样拦截
+- 分析 Claude Code 会话上下文窗口随时间的占用
+- 为多代理团队统一检查并修复指令文件
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5da33ad2804e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b32f4c06d7fe` · [字段定义](../../DATASET.md)*

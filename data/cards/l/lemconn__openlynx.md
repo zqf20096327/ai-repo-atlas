@@ -1,10 +1,10 @@
 # lemconn/openlynx
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lemconn/openlynx) · 组织维护
 
-**自托管 LLM/MCP 网关：让模型客户端接入任意上游提供商**
+**自托管 LLM 与 MCP 网关：单一二进制接入多协议模型服务**
 
-面向开发者的自托管网关，单个可执行文件在 127.0.0.1:19530 提供模型与 MCP 工具服务。内置 SQLite 控制台管理提供商、模型与客户端密钥，并展示模型请求日志；MCP 服务可通过 YAML 或本地 SQLite 管理 API 配置。支持临时/持久客户端密钥、内置 Anthropic/DeepSeek/Google/OpenAI/OpenRouter 提供商目录，采用 YAML 声明模型与上游端点。提供 macOS/Linux/Windows 独立二进制，也可用 Rust/Node.js/pnpm 源码构建。
+以单个二进制发布的自托管 LLM 与 MCP 网关：接受 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages、Gemini generateContent 等多种客户端协议，并在上游协议不同时做转换；内置 Anthropic、DeepSeek、Google、OpenAI 四个 provider，也支持自定义上游。管理 API、Web 控制台共用 127.0.0.1:19530 端口，配置与请求日志存于本地 SQLite。支持控制台/YAML/命令行三种运行方式、后台模式与自升级命令。面向需要统一接入多家模型服务的开发者。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单可执行文件自托管，内嵌 SQLite 管理控制台
-- 协议转换：将 Claude Code/Codex/Gemini CLI 等客户端接入任意上游模型
-- YAML 或 SQLite 管理 API 配置模型与 Streamable HTTP MCP 服务
-- 内置 Anthropic、DeepSeek、Google、OpenAI、OpenRouter 提供商目录
+- 多协议接入与协议转换（OpenAI/Anthropic/Gemini 协议）
+- 内置 Anthropic、DeepSeek、Google、OpenAI provider，可添加自定义上游
+- MCP 网关：每个 MCP 服务暴露于 /mcp/{id} 并带工具 allowlist
+- 控制台/YAML/单模型命令行三种运行方式，支持后台模式与自升级
 
 ## 适用场景
 
-- 本地统一代理多个模型客户端与工具的请求
-- 在无attended环境下用固定客户端密钥运行网关
-- 通过浏览器控制台管理模型、密钥并查看请求日志
+- 本地统一代理 Claude Code、Codex、Gemini CLI 等客户端到多家模型服务
+- 为不同协议的客户端与上游之间做协议转换
+- 通过网关统一暴露 MCP 服务并管理工具白名单
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: OpenLynx is a self-hosted LLM and MCP gateway for developers. One executable serves your model clients and tools on 
-> L30: Start with `openlynx --config gateway.yaml`. Point an LLM client at `http://127.0.0.1:19530/v1` and select `my-chat
+> L8:  A self-hosted LLM and MCP gateway in a single binary.
+> L18: - **Multi-protocol clients.** Accepts OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemini generat
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `03d43834d375` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `74ff3a668d29` · [字段定义](../../DATASET.md)*

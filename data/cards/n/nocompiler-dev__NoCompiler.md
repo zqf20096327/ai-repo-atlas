@@ -2,9 +2,9 @@
 
 ⭐ 183 · Lean · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
-**为开发者提供机器码层的 Lean 4 形式化验证与类型化汇编框架**
+**Lean 4 类型化汇编框架：机器码内存安全与等价性形式化验证**
 
-NoCompiler 是一个带 Lean 4 可靠性证明的类型化汇编框架，用于在机器码层验证内存安全与功能等价：汇编带函数签名、内存权限与循环不变式，checker 的可靠性在 Lean 4 中针对形式化机器语义给出证明。提供 CLI（compile/safe check/safe prove/equiv prove/analyze），可从 Rust 与 C/C++ 生成类型化 RV64 汇编，并支持 ELF/PE/Mach-O 反汇编与反编译分析；代码来源可为人工、编译器或 AI agent。支持 RV64、AArch64、Thumb-2 三种架构，Thumb-2 的等价验证为部分完成。安装依赖 clang 或指定 nightly Rust 工具链，AI 驱动的二进制优化以基准数据与论文形式呈现。
+面向机器码层面的形式化验证框架：从 Rust/C/C++ 编译生成带函数签名、内存权限与循环不变量的类型化汇编，用 Lean 4 证明检查器的可靠性，验证内存安全与代码变换的功能等价。提供 CLI（compile/safe/equiv/analyze）与 Lean 4 库两种使用方式，支持 RV64、AArch64、Thumb-2 三个架构，并带 ELF/PE/Mach-O 反汇编分析工具。通过缩小可信基（TCB）降低对编译器的信任依赖。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ NoCompiler 是一个带 Lean 4 可靠性证明的类型化汇编框架，用于�
 
 ## 能力要点
 
-- 类型化汇编含函数签名、内存权限与循环不变式
-- checker 可靠性证明基于 Lean 4 形式化机器语义
-- 从 Rust 和 C/C++ 自动生成类型化 RV64 汇编
-- 支持 ELF/PE/Mach-O 的反汇编、反编译与结构分析
+- 类型化汇编：函数签名、内存权限与循环不变量标注
+- 检查器可靠性在 Lean 4 中给出形式化证明
+- 支持从 Rust 与 C/C++ 自动生成类型化 RV64/AArch64/Thumb-2 汇编
+- 对编译产物做内存安全验证（musl/relibc 评测）与等价性证明
 
 ## 适用场景
 
-- 验证编译器生成机器码的内存安全性
-- 对二进制改写（含 AI 生成优化）做等价性证明
-- 对发布二进制做反汇编与结构分析
-- 在 Lean 4 中直接书写机器码层面的安全与等价定理
+- 对编译器生成的机器码验证内存安全性质
+- 证明两个函数或二进制在机器码层面功能等价
+- 对 AI agent 产出的机器码改写做形式化等价验证
+- 对 ELF/PE/Mach-O 二进制做反汇编与结构分析
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:系统软件/程序验证
 
 ## 证据(README 行号)
 
 > L3: NoCompiler is a typed assembly framework for formally verifying memory safety and functional equivalence at the mach
-> L16: - **Typed assembly:** Assembly with function signatures, memory permissions, and loop invariants.
-> L17: - **Formally verified checker:** Soundness proved in Lean 4 against formal machine semantics.
+> L10: 	- AI agents can discover machine-code optimizations that conventional compilers miss.
+> L99: **Machine-Code Equivalence & AI-Driven Optimization:** AI agents can optimize machine code beyond `-O3`, cutting es
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `00c50601c72b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9735ce5688f0` · [字段定义](../../DATASET.md)*

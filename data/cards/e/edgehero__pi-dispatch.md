@@ -2,9 +2,9 @@
 
 ⭐ 205 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**后台并行运行多个 pi 编码代理的自托管调度器**
+**团队自托管运行多个编码 agent 的控制平面**
 
-pi-dispatch 在自有电脑或服务器上后台运行 pi 编码代理，将单个代理扩展为代理群：任务由定时、issue 标签或评论触发，每个任务在一次性 Docker/Podman 容器中执行，花销达到设定上限即停止；控制台网页集中展示所有任务状态。在 GitHub/GitLab 项目上，变更默认停在提案阶段，由人决定是否合并；可指定某类任务自动落地。按 in the loop / near the loop / out of the loop 三档逐类工作过渡，可由第二个代理做审查。需 Docker 与 Node.js 22.19+，浏览器安装引导仅限 Mac/Linux。
+pi-dispatch 是一个在用户自己的电脑或服务器上后台运行 pi 编码 agent 的控制平面。每个任务在一次性密封容器中执行，到达支出上限即停止，并在网页控制台上实时展示。支持三种监督模式（in/near/out of the loop）：从跟随执行、agent 提问暂停等待答复，到定时/标签/评论触发并由第二个 agent 审查变更。在 GitHub/GitLab 项目上默认停在待审变更，由人决定是否合入。安装依赖 Docker 与 Node.js 22.19+，通过 npm 分发。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ pi-dispatch 在自有电脑或服务器上后台运行 pi 编码代理，将单�
 
 ## 能力要点
 
-- 任务在一次性密封容器中运行，花销上限先行校验
-- 三类参与度分档：跟随工作、按需应答、后台触发+AI 审查
-- 自托管控制台网页，任务状态与问题停等集中呈现
-- 变更默认停在提案，落地需人决定或显式允许
+- 在自有基础设施上后台运行多个编码 agent，支持定时、issue 标签、评论等触发方式
+- 每个任务在用后即弃的密封容器中运行，支持支出上限控制
+- 第二 agent 审查机制与 Zero touch 指标（按项目统计需要人工介入的频率）
+- 本地网页控制台实时查看任务，支持受信任浏览器与 token 登录
 
 ## 适用场景
 
-- 夜间定时或按 issue 标签自动触发修复任务
-- 同时照看多个代理处理整理、回答评论等工作
-- 服务器上长期运行代理群并从网页统一管理
+- 夜间定时批量修复 issue 并由 AI 预审后人工合入
+- 给仓库 issue 打标签自动触发修复任务
+- 在自有服务器上管理一组并行工作的编码 agent 并控制预算
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L18: your own computer or server. Agents start on their own and do the work, and a second agent can review it. Each job 
 > L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c2180ca8ec6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a712b58d1f52` · [字段定义](../../DATASET.md)*

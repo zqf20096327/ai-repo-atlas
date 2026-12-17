@@ -2,9 +2,9 @@
 
 ⭐ 184 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
 
-**单程序推理引擎：压缩后运行开放权重 LLM，兼容多 API**
+**本地/多卡服务器上跑开源 LLM 的 Rust 推理引擎，带无损压缩**
 
-用 Rust 编写、自带 CUDA kernel 的开放权重 LLM 推理引擎：对模型权重做无损或有损压缩（5 个级别），按本机 GPU/RAM/磁盘规划模型部署，通过 OpenAI/Anthropic/Ollama 兼容 API 提供服务，终端聊天或 HTTP 访问。支持多 GPU 分层与多机组网（Beta），识别模型家族而非单个模型，可读取 Hub 与 GGUF/AWQ/GPTQ 等格式。核心安装走脚本安装器；从源码构建需 CUDA toolkit 12.8+。Windows 版为预览，AMD 与纯 CPU 后端为开发/慢速状态。
+用 Rust 编写、自带 CUDA kernel 的开源 LLM 推理引擎：对模型权重做无损或可选有损压缩，按本机 GPU/RAM/磁盘规划模型放置，并以 OpenAI、Anthropic、Ollama 兼容 API 提供服务。单二进制程序、无 Python 依赖。支持 30 余个模型家族（按 config.json 识别家族，任意尺寸/微调可用），可从 GGUF 及 AWQ/GPTQ 等多种量化 checkpoint 加载。Linux x86_64/aarch64 走安装脚本，Windows 为预览版；CPU 后端可用但速度慢。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 个压缩级别（penguin 无损至 hummingbird 2-3 bit MoE 专家压缩），planner 自动选择适配级别
-- 提供 OpenAI、Anthropic、Ollama 三种兼容 API 与结构化输出（GPU 端约束解码）
-- 按模型家族支持：识别 config.json，支持 Gemma/Qwen/Llama/Mistral/DeepSeek 等 40+ 家族
-- 单机多 GPU 分层部署、Starlings 多机运行（Beta）、Prometheus 指标与 OpenTelemetry 追踪
+- penguin 级无损压缩（约 10.8 bits/weight，逐位保持原权重）
+- 单程序提供 OpenAI/Anthropic/Ollama 三种兼容 API，无 Python 依赖
+- planner 按本机 GPU/RAM/磁盘自动选择压缩级别并分配模型部件
+- 多 GPU 分层、多机 Starlings 集群（Beta），另附独立文件无损压缩器
 
 ## 适用场景
 
-- 在笔记本 GPU 上压缩运行大模型而不写 Python
-- 为 LangChain/Open WebUI/Continue 等工具提供本地 OpenAI 兼容 API
-- 多 GPU 或多机服务器上部署同一模型并监控运行状态
+- 在笔记本 GPU 上以压缩级别跑进超出显存的开源模型
+- 为 LangChain/Continue/Claude Code 等工具提供本地 OpenAI 兼容 API
+- 多 GPU 服务器上切分部署大参数 MoE 模型（专家放 RAM/NVMe）
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L20: Glyd is an open-source inference engine for large language models, written in Rust with its own CUDA kernels. It
 > L22: and disk you have, and serves it with OpenAI-, Anthropic- and Ollama-compatible APIs. One program, no Python.
-> L138: |APIs|OpenAI (Chat Completions, Responses), Anthropic Messages, Ollama|
+> L139: |APIs|OpenAI (Chat Completions, Responses), Anthropic Messages, Ollama|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `757ad0c6d748` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b856c940e4a4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 175 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LofiSu/LofiBot) · [官网](lofisu.github.io/LofiBot) · 个人维护 · 中文 README
 
-**本地运行的个人 AI 代理：跨会话记忆、定时任务与原生桌面端**
+**本地运行的个人 AI agent：跨会话记忆、定时任务与桌面客户端**
 
-以本地运行为核心的个人 AI 代理：TypeScript 运行时由 Router 分派消息给后台 Workers，各任务在独立异步 ReAct 会话中执行，状态存于 SQLite，回复经 Outbox 投递到桌面端、CLI 及已接入渠道（Feishu、iMessage、GitHub、A2A）。常驻 daemon 处理例行任务与渠道事件，Watchdog 监测停滞任务；记忆系统保存会话转录、可编辑笔记与主题页，发布新记忆版本前核查来源证据；工具在沙箱中运行，支持可选 MCP 服务器、本地专家代理与所有者审批流；可选 OpenTelemetry 在本地 Phoenix 收集器记录模型与工具调用。要求 Node.js 22.15+、pnpm 与 OpenAI 兼容模型。
+以 TypeScript 运行时的个人 AI agent，本地运行：Router 接收消息并分派给后台 Workers，各 Worker 在独立异步 ReAct 会话中执行任务并经 Outbox 返回回复；状态存储于 SQLite，提供跨会话的转录、笔记与主题页记忆，发布新记忆版本前校验来源证据；常驻 daemon 处理定时例程与频道事件，Watchdog 检测停滞任务。支持沙箱工具、可选 MCP 服务器、本地专家 agent 与所有者审批流。面向想要本地个人助理的个人用户，附 Rust 原生桌面客户端与 CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Router/Workers 架构：后台 ReAct 会话执行任务，Outbox 统一投递回复
-- 跨会话记忆：转录、笔记、主题页，发布新版本前核查来源证据
-- 常驻 daemon 定时任务与渠道事件，Watchdog 检测停滞任务
-- Rust/Rune 原生桌面客户端，支持流式回复、任务审批与项目终端
+- 跨会话记忆：作用域转录、可编辑笔记与主题页，发布前校验来源证据
+- Router/Workers 异步 ReAct 架构与持久 Outbox 回复投递
+- 常驻 daemon 定时例程与 Watchdog 停滞检测
+- 沙箱工具、可选 MCP 服务器与所有者审批流
 
 ## 适用场景
 
-- 在本地保存一个能记住上下文的个人助手
-- 让代理按计划处理例行工作和渠道消息
-- 接入 Feishu、iMessage、GitHub 等渠道收发代理回复
-- 通过 MCP 服务器与专家代理扩展任务能力
+- 在本地运行一个能记住上下文的个人 AI 助理
+- 安排定时例程与频道消息的自动化处理
+- 通过桌面客户端、CLI、Feishu/iMessage 等渠道与 agent 交互
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ec38acf5475b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `adee7f5d6b98` · [字段定义](../../DATASET.md)*

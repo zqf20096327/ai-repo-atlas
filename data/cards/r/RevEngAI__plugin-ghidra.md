@@ -2,9 +2,9 @@
 
 ⭐ 205 · Java · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/RevEngAI/plugin-ghidra) · [官网](https://reveng.ai) · 组织维护
 
-**逆向工程师用的 Ghidra 插件：上传二进制做 AI 分析与函数改名**
+**逆向工程师在 Ghidra 中调用 RevEng.AI 分析二进制**
 
-由 RevEng.AI 开源的 Ghidra 扩展，通过其 API 在 Ghidra 内上传当前打开的二进制进行分析，基于二进制代码相似度在无符号（stripped）二进制中匹配并重命名函数，可单个或批量操作并提供匹配窗口逐个比对差异。还提供 AI 反编译及函数功能的自然语言解释、Agent 对话（可代为重命名和重定类型）、与 Portal 的名称/签名/类型双向同步。需 RevEng.AI API key，支持 Ghidra 11.4+，提供安装脚本、Release 下载与自动更新机制。
+Ghidra 扩展插件，将 Ghidra 接入 RevEng.AI 云端 API：上传当前打开的二进制创建分析，基于二进制代码相似度匹配函数并批量重命名，提供跟随光标 diff 的相似函数窗口、带自然语言解释的 AI 反编译，以及可代为重命名和改类型的 Agent Chat。通过 install.sh/PowerShell 脚本或 Release ZIP 安装，需 Ghidra 11.4+（分别依赖 Java 21/25）并配置 API Key；自定义 Ghidra 版本需用 Gradle 自行构建。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 基于二进制代码相似度的函数匹配与批量重命名
-- AI 反编译并生成函数功能的自然语言解释
-- Agent Chat 可询问当前二进制并代为重命名/重定类型
-- 提供安装脚本、Release 构建、SHA-256 校验的自动更新
+- 基于 RevEng.AI 数据集的函数相似度匹配与单个/批量重命名
+- AI 反编译并附自然语言功能解释
+- Agent Chat 可询问当前二进制并自动重命名、改类型
+- Ghidra 启动时自动检查更新并校验 SHA-256
 
 ## 适用场景
 
-- 逆向无符号二进制时用相似度匹配恢复函数名
-- 用 AI 反编译与解释辅助理解函数行为
-- 通过 Agent 对话批量整理函数名与类型
+- 逆向无符号二进制时借助相似度匹配恢复函数名
+- 用 AI 反编译辅助理解未知函数功能
+- 批量整理 Ghidra 项目中多个程序的分析
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8884e2620b68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `05615a5f519a` · [字段定义](../../DATASET.md)*

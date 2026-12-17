@@ -2,9 +2,9 @@
 
 ⭐ 176 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
 
-**在 Mac 上从 Node.js 运行本地 MLX 模型的引擎与工具集**
+**在 Node.js 中运行 MLX 本地模型的引擎、CLI 与 TypeScript 库**
 
-mlx-node 是一个原生引擎与 TypeScript 包集合，用于在 Node.js 中运行 MLX 模型：提供 CLI、OpenAI/Anthropic 兼容的 HTTP 服务器，以及聊天/工具调用、OCR、语音识别、语音合成、重排序、PII 脱敏、GRPO/SFT 训练等十个公开包。原生层为 Rust/C++，运行时不依赖 Python。主要面向 Apple Silicon（Metal），Linux/Windows arm64 的 CUDA 为推理预览；版本 0.0.x，API 可能在版本间变化。配套 Portato 菜单栏桌面应用捆绑引擎与编码 agent。
+mlx-node 提供从 Node.js 运行 MLX 模型的原生引擎与十个 TypeScript 包，包含 CLI（mlx 命令）、兼容 OpenAI Responses 与 Anthropic Messages API 的 HTTP 服务器，以及聊天/工具调用、OCR、语音识别、语音合成、重排序、PII 遮蔽、GRPO/SFT 训练等库；另提供 Portato 桌面应用，集成聊天、编码 agent、浏览器操作与远程配对。面向希望在 Apple Silicon 设备本地运行模型的 Node.js 开发者。原生层为 Rust/C++，运行时不依赖 Python。当前版本 0.0.x，API 可能在版本间变动。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ mlx-node 是一个原生引擎与 TypeScript 包集合，用于在 Node.js 中�
 
 ## 能力要点
 
-- CLI 提供 download/serve/agent/launch/convert/tts/rerank/redact 等命令
-- HTTP 服务器支持 OpenAI Responses API 与 Anthropic Messages API，无 /v1/chat/completions
-- 支持大于内存的模型（专家权重从 SSD 读取）与并发推理、磁盘缓存
-- 包含 GRPO（四种 loss 类型）与 SFT 训练包 @mlx-node/trl
+- CLI 与 HTTP 服务器，支持 OpenAI Responses API 与 Anthropic Messages API
+- 覆盖聊天、OCR、ASR/TTS、重排序、PII 遮蔽、GRPO/SFT 训练的十个 npm 包
+- 直接加载 GGUF 文件，超大模型专家权重从 SSD 读取
+- Portato 桌面应用捆绑引擎与编码 agent，无需 Node.js
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行 Qwen 等模型做聊天与文档问答
-- 为本地编码 agent 提供模型目录与 HTTP 推理服务
-- 本地做语音转文字、语音合成与文档 OCR
-- 在 Mac 上对 Qwen 系列模型做 GRPO/SFT 训练
+- 在 Mac 上通过 HTTP 服务器向应用提供本地模型推理
+- 在 Node.js 项目中集成聊天、工具调用与多模态能力
+- 本地运行编码 agent 并接入 Claude Code
+- 在 Apple Silicon 上做 GRPO/SFT 训练实验
 
 ## 场景标签
 
-`语音合成` `语音识别` `OCR` `文档问答` · 领域:内容生成
+`推理引擎` `编码 Agent` `语音识别` `语音合成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13:  Run MLX models from Node.js: a CLI, an HTTP server and TypeScript packages on one native engine.
 > L15: The public APIs are TypeScript. The native layer is Rust and C++ on top of MLX, and nothing needs Python at runtime
-> L77: `mlx serve` starts the same server. It speaks the OpenAI Responses API (`POST /v1/responses`) and the Anthropic Mes
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dfc7bf283c21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `893303367878` · [字段定义](../../DATASET.md)*

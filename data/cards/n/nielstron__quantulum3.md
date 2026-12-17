@@ -2,9 +2,9 @@
 
 ⭐ 152 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nielstron/quantulum3) · [官网](https://nielstron.github.io/quantulum3/) · 个人维护
 
-**从非结构化文本中抽取数量与单位的 Python 库**
+**从非结构化文本中提取数量与单位的 Python 库**
 
-从非结构化文本中抽取数量、度量及其单位，能结合上下文区分形似单位（如时间的 minutes 与角度的 minutes）。包含 290+ 单位与 75+ 实体，单位/实体对齐到 Wikipedia 页面；支持无量纲数字、拼写数字、区间与不确定度，可导出/导入 JSON，转换为口语读法。歧义消解默认用词重叠启发式，安装可选 potion 依赖后使用 11 MB 的 int8 ONNX 紧凑注意力分类器（约 1.1 ms，90.3% 准确率），并支持自定义单位/实体与训练自定义消歧模型。
+Python 3 库，从非结构化文本中提取数量、度量及其单位，能基于上下文区分相似单位（如时间与角度的 minutes）。解析基于规则与确定性正则表达式，可在约 1ms 内处理一个数量；歧义消解可选用基于 potion-base-8M 的紧凑注意力分类器（int8 ONNX，11 MB），否则回退到词重叠启发式。包含 290+ 单位、75+ 实体，支持复合数量、区间、口头读法转换、JSON 导入导出与自定义单位。需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 从文本抽取数量与单位，输出数值、单位、原文表面与位置区间
-- 基于 potion-base-8M 的 int8 ONNX 紧凑注意力模型做单位歧义消解，无依赖时回退词重叠启发式
-- 290+ 单位、75+ 实体，与 Wikipedia URI 对齐，支持自定义单位/实体加载
-- 提供 JSON 导出/导入与口语化读法输出（to_spoken）
+- 规则+正则的确定性解析，速度约 1ms/数量
+- 可选 potion 注意力模型消歧（准确率 90.3%），无则回退启发式
+- 290+ 单位、75+ 实体，与 Wikipedia 实体关联
+- 支持自定义单位/实体加载与训练自定义消歧模型
 
 ## 适用场景
 
-- 从报告或文章中批量抽取带单位的数值
-- 为语音系统把数量转成可朗读文本
-- 在 NLP 管道中解析数量并区分歧义单位
-- 扩展自定义领域单位后做领域文本解析
+- 从大量文本语料中批量抽取数量与度量
+- 需要可复现、可调规则的单位解析场景
+- 将数量转为口语化文本（语音场景）
+- 处理含自定义单位的领域文本
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:自然语言处理/信息抽取
 
 ## 证据(README 行号)
 
 > L9: Python library for information extraction of quantities, measurements
 > L12: fine-tuned language model.
-> L171: A compact attention model on top of `potion-base-8M` token vectors (int8 ONNX)
+> L29: - **reliability**: quantum is based on reliable rules and deterministic regular expressions that you can freely ada
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b27f04c8e1b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `92cd0f041afc` · [字段定义](../../DATASET.md)*

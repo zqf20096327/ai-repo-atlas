@@ -2,35 +2,35 @@
 
 ⭐ 120 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
 
-**给 AI Agent 用的六市场股票研究工具箱**
+**AI agent 的股票研究工具集：六市场行情、筛选与回测**
 
-以 Python 工具集形式发布的股票研究插件：77 个工具覆盖行情/K线、财务、资金流、龙虎榜、SEC 申报等数据获取，技术指标分析、多因子选股、YAML 策略回测、盘后复盘、持仓风控与 DCF 估值，另附 22 个按需调用的方法论 Skill。同一套工具通过插件机制接入 Pi Agent、Hermes、OpenClaw、DeepSeek Harness，也可作为 MCP 服务器供 Claude Desktop、Cursor 等客户端调用。需 Python ≥ 3.10，大部分功能无需 API Key；未配置的数据源自动跳过。
+为 Pi Agent、Hermes、OpenClaw、DeepSeek Harness 及 MCP 客户端提供的股票研究插件，覆盖 A股/港股/美股/日股/韩股/台股六个市场。用户以中文对话查询行情、读财报、按市值/PE/增速等条件筛选、用 YAML 定义策略回测（交易次数/最大回撤/扣费收益），并有组合风险计算、涨跌分布复盘等功能。基础行情无需 API Key，可选配置备用数据源、新闻搜索、舆情与 SEC 数据，也可脱离客户端以独立 CLI 运行输出 JSON。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 77 个工具 + 22 个 Skills，覆盖 A/HK/US/JP/KR/TW 六市场
-- 11 个数据源按优先级 Failover，未配 Key 自动跳过
-- YAML 描述策略回测，支持组合再平衡与定投 DCA
-- 无状态研究工具不保存账户与持仓数据
+- 73 个工具 + 26 个 Skills，覆盖行情、财报、选股、回测、组合风险
+- 支持 A/HK/US/JP/KR/TW 六个市场的代码查询
+- 通过 Pi/Hermes/OpenClaw/dsh 插件或 MCP 接入 Claude Desktop、Cursor、WorkBuddy
+- 基础行情无需申请 API Key，另提供独立 CLI 的 JSON 输出
 
 ## 适用场景
 
-- 用自然语言让 Agent 汇总个股的行情、财务、资金流与舆情研报
-- 按 PE/市值等条件做多因子全市场选股
-- 用 YAML 定义策略做回测与参数优化
-- 盘后做指数、涨停池、龙虎榜与市场情绪复盘
+- 用自然语言查贵州茅台等股票的财报要点与经营现金流
+- 按市值、PE、营收增速条件从 A 股筛选标的
+- 用 RSI 等策略对个股做历史回测并与买入持有比较
+- 在 dsh 仪表盘跟踪 30 只自选股的当日表现
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: 给 AI Agent 用的股票研究工具箱，覆盖 **A 股、港股、美股、日股、韩股、台股**。装进你常用的 Agent 后，直接用自然语言查行情、做个股分析、全市场选股、写策略回测、做盘后复盘。
-> L10: 同一套 Python 工具同时支持 Pi Agent、Hermes Agent、OpenClaw、DeepSeek Harness (dsh)，也能作为 MCP 服务器接入 Claude Desktop、Cursor、WorkBu
-> L31: 需要本机有 **Python ≥ 3.10**。插件安装时会在包目录下创建 `.venv` 并装好依赖；dsh 和 OpenClaw 默认不执行安装脚本，处理方法见下方注意事项。
+> L8: 在 Pi、Hermes、OpenClaw 或 DeepSeek Harness 里，用中文查行情、读财报、筛股票、回测策略。Claude Desktop、Cursor 和 WorkBuddy 可以通过 MCP 接入。
+> L14: 准备好 **Python 3.10 或更高版本**，然后选你正在用的客户端。查基础行情无需申请 API Key。
+> L66: - 26 个 Skills · 按分析方法选择工作流。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9b5d86cee67d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `22e84e193b3d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 118 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/calebevans/mulder) · 个人维护
 
-**本地 DFIR 调查 agent 与 MCP 服务器：分析磁盘镜像、内存与流量取证**
+**本地 DFIR 调查 agent 与 MCP 服务器：分析磁盘镜像、内存与流量**
 
-以 MCP 服务器形式在本地检查磁盘镜像、内存转储、数据包捕获与事件日志：工具可将证据目录编目、将 Windows 登录与进程活动关联、从流量中提取 DNS 查询，每个案件有可搜索的 SQLite 数据库与工具调用审计日志。完整发行版含自主调查 agent，按阶段校验并要求结论引用工具调用记录，输出 Markdown/HTML 报告与 IOC、ATT&CK Navigator 层导出。提供 Docker 镜像与 pipx/uv 原生安装；提取器 setup 需下载约 2.2 GB 规则与工具。
+mulder 以 MCP 服务器和自主调查 agent 两种形态运行于本地：前者通过 stdio 供 MCP 客户端调用取证工具，后者按阶段编目证据、提取记录、跨系统关联事件并生成报告，要求结论引用已记录的工具调用。每个案件带有可搜索的 SQLite 数据库和 JSONL 审计日志，支持后台提取任务的状态共享与多服务器观察。MCP 镜像经 Docker 运行（Linux AMD64/ARM64），原生安装需 Python 3.11+ 与 sleuthkit、yara 等取证二进制；部分提取器需额外数据文件（约 2.2 GB）。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 服务器模式，工具本地运行，证据目录只读挂载
-- 每个案件含可搜索 SQLite 数据库与工具调用 JSONL 审计日志
-- 自主调查 agent 输出 Markdown/HTML 报告及 IOC、ATT&CK Navigator 层导出
-- 在 NIST CFReDS 数据集上发布分模型调查基准
+- MCP 服务器形态：本地 stdio 运行，提供 scan_evidence/open_case 等取证工具
+- 自主调查 agent：分阶段执行、检查每阶段、报告引用工具调用记录
+- 每个案件对应可搜索 SQLite 数据库与 JSONL 审计日志
+- 附带 NIST CFReDS 案例的基准测试记录（日志/报告/评分卡）
 
 ## 适用场景
 
-- 对磁盘镜像、内存转储与 pcap 做本地数字取证调查
-- 通过 MCP 客户端在对话中调用取证工具检查证据
-- 事件响应中关联 Windows 登录与进程活动并生成报告
+- 对磁盘镜像、内存转储、pcap 与 Windows 事件日志做事件响应调查
+- 把取证工具接入支持本地 stdio 的 MCP 客户端
+- 让 agent 自主完成证据编目并输出 Markdown/HTML 报告
+- 导出威胁情报指标（IOC）与 ATT&CK Navigator 层
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L10: mulder is an MCP server for examining disk images, memory dumps, packet captures, and event logs.
 > L64: The full distribution includes an agent that catalogs evidence, extracts records, correlates events across systems,
+> L72: pipx install "mulder-dfir[forensics]"
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `152de4491af8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e25c946cb3fb` · [字段定义](../../DATASET.md)*

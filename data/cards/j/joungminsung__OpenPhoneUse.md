@@ -2,9 +2,9 @@
 
 ⭐ 168 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 个人维护
 
-**让 AI 代理替你操作安卓手机的开源 App，免 PC 免 root**
+**在手机上直接运行 AI agent，替用户读屏、点按、输入、切换应用**
 
-OpenPhoneUse 是一个 Kotlin/Jetpack Compose 编写的 Android 应用：通过 AccessibilityService 读取无障碍树与截图（Set-of-Mark 标注），调用用户自选的模型 API 返回 tap/type/scroll/open_app 等工具调用，在手机本地执行，无需 PC、root、ADB 或 Shizuku。每次动作前重读屏幕校验，带风险标签与确认卡机制；付款、改安全设置、批量删除、发送消息等场景强制确认，密码交由用户输入。API 密钥经 Android Keystore 加密，无官方服务器。以 APK 分发，也可自行编译。
+开源 Android 应用（Kotlin/Jetpack Compose），通过 AccessibilityService 读取无障碍树与截图（Set-of-Mark 标号），由所选大模型返回工具调用，经风险检查后由无障碍服务执行点按、输入、滚动与切应用，全程在手机上完成，无需 PC、root、ADB 或 Shizuku。模型可接入 ChatGPT 套餐、OpenAI/Claude/Grok/Gemini API key 或任意 OpenAI 兼容服务器；付费、改安全设置、删除、发送等操作强制确认卡片，密码由用户手动输入。提供 APK 下载，也可自行构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ OpenPhoneUse 是一个 Kotlin/Jetpack Compose 编写的 Android 应用：通过 
 
 ## 能力要点
 
-- 无障碍树+截图双通道读屏，Set-of-Mark 编号定位可操作元素
-- 动作前实时校验屏幕与风险标签，RiskyGuard 关键词兜底确认卡
-- 支持 ChatGPT 账号登录或多家 API 密钥及 OpenAI 兼容服务器
-- 计划清单、委托轻量模型、折叠屏双栏与远程 MCP 服务器
+- 无障碍树+截图双通道读屏，Set-of-Mark 标号供模型按编号操作
+- 风险标签+RiskGuard 关键词的强制确认机制（支付/删除/发送等）
+- update_plan 清单与旧屏摘要机制支持长任务
+- 主模型可经 delegate 工具把重复操作交给轻量辅助模型
 
 ## 适用场景
 
-- 用自然语言让手机自动完成设置、闹钟、通知管理等日常操作
-- 跨多个 App 串联任务，如查天气后定时提醒
-- 在浏览器内完成查价、填表等网页操作
-- 给不想逐项操作的家人朋友代管手机任务
+- 用自然语言让 AI 一次性完成设置、闹钟、勿扰等多步手机操作
+- 在已有应用和网页（Chrome）内自动执行查询、比价、填表
+- 跨应用链式任务（查日落时间再设闹钟等）
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ OpenPhoneUse 是一个 Kotlin/Jetpack Compose 编写的 Android 应用：通过 
 
 > L7: **OpenPhoneUse is an open-source Android app that lets an AI agent operate your phone like a person: it reads the sc
 > L29: Ask in plain language, for example *"Get my phone ready for bed: turn on dark mode, set an alarm for 6:30 AM, and t
-> L33: - **Uses your model.** Your ChatGPT plan, an OpenAI API key, Claude, Grok, Gemini, or any OpenAI-compatible server 
+> L94: 1. **Read the screen two ways.** Android's AccessibilityService gives the app every window as a tree, compressed in
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `123ecb4f256b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d5aabb42c2b2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 142 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
 
-**面向系统程序员的 Ruby agent 运行时，管理工具循环**
+**给 Ruby 系统程序员的 LLM Agent 运行时**
 
-以 Ruby gem 发布的 agentic runtime，核心是 LLM::Agent 高层接口：管理工具循环，支持重试预算与工具调用预算，异常以带内错误回传给模型，中断的工具调用会被自动关闭。并发由 Ractor/fork/Thread/Fiber（async gem 可选）实现，内置工具按需加载且 Ractor 安全，支持 MCP 与 A2A 工具、JSON Schema 结构化输出、上下文序列化落盘（含 ActiveRecord/Sequel 集成），并提供自带 eval 框架与 tracer（stderr 日志/OpenTelemetry/JSON）。仅依赖 Ruby 标准库，可选依赖按需引入。
+以 Ruby gem 形式发布的 LLM agent 运行时，面向系统程序员。核心是 LLM::Agent 高层接口，管理 tool loop，提供重试预算、工具调用预算、异常回传模型等机制；并发由 Ractor/fork/Thread/Fiber 支持，可选 async gem。内置按需加载的工具集（如 git 工具），支持 MCP、A2A、provider 服务端工具，LLM::Intercept 可改写或拒绝工具调用，提供 eval 框架与 CLI runner，Agent/Context 可序列化到文件或 ActiveRecord/Sequel 数据库列。依赖仅 Ruby 标准库，可选依赖按需引入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- LLM::Agent 工具循环：重试/工具调用预算、异常带内回传、中断工具自动关闭
-- Ractor/fork 并行与 Thread/Fiber 并发，内置工具与 MCP/A2A 工具默认 Ractor 安全
-- Agent/Context 可序列化为 JSON 落盘或存入 ActiveRecord/Sequel 列，跨进程恢复
-- 自带 eval 框架与 CLI runner，输出文本和 JSON 报告
+- tool loop 管理含重试预算、工具调用预算与中断机制
+- Ractor/fork/Thread/Fiber 支持并发与并行工具执行
+- 支持 MCP、A2A、server-side 工具及 LLM::Intercept 拦截层
+- 内置 eval 框架与 CLI runner，Agent 可序列化恢复
 
 ## 适用场景
 
-- 用 Ruby 构建可调用文件系统/git 等内置工具的 agent
-- 为 agent 编写 eval 并用 CLI 批量跑分与生成报告
-- 通过 tracer 将运行时事件导出到 OpenTelemetry 或自有数据库
-- 需要将 agent 状态持久化并在其他进程/机器恢复的场景
+- 在 Ruby/Rails 项目中接入 LLM 并构建带工具的 agent
+- 用 MCP/A2A 工具扩展 agent 能力并用 Intercept 做安全控制
+- 为 agent 编写 eval 并通过 CLI 批量运行打分
+- 把 agent 状态持久化到文件或数据库跨进程恢复
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: > An agentic runtime for system programmers - in Ruby.
-> L69: `LLM::Agent`
-> L76: The runtime is designed to keep the tool loop alive and it will
+> L73: `LLM::Agent`
+> L15: The runtime supports concurrent and parallel tool execution.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ddb0a6bbac20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cdf22876e710` · [字段定义](../../DATASET.md)*

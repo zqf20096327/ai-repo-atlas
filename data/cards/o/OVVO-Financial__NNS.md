@@ -2,9 +2,9 @@
 
 ⭐ 117 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/OVVO-Financial/NNS) · [官网](https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md) · 组织维护
 
-**基于偏矩的非线性非参数统计 R 包**
+**基于部分矩的非线性非参数统计 R 包**
 
-NNS 以偏矩（渐近逼近 f(x) 面积的方差基本元素）为基础，为违反对称性、线性或分布假设的真实数据提供非线性分析工具集，功能覆盖数值积分/微分、聚类、非线性相关、因果分析、非线性回归与分类、ANOVA、季节性与自回归建模及蒙特卡洛采样等。它是 Viole 与 Nawrocki (2013) 同名专著的配套 R 包，第二版书籍在线提供；核心数学声明在 Lean 4 中经机器验证，CI 用 lake build --wfail 重建全部证明。安装走 CRAN 或 GitHub 源码。
+NNS 是一个 R 包，以部分矩为基础提供非线性统计分析能力：数值积分与微分、划分与层次聚类、非线性相关与因果分析、非线性回归与分类、ANOVA、季节性与自回归建模、蒙特卡洛采样等。设计面向不满足对称性、线性或分布假设的真实数据。安装走 CRAN 或 GitHub 指定分支；其数学命题在 Lean 4 + Mathlib 中形式化验证，CI 用 lake build 重建全部证明。配套书籍第二版与逐章视频系列。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ NNS 以偏矩（渐近逼近 f(x) 面积的方差基本元素）为基础，为�
 
 ## 能力要点
 
-- 基于偏矩的非线性回归、分类、聚类与因果分析等统计功能集
-- 核心数学在 Lean 4 + Mathlib 中形式化验证，未完成证明会使 CI 失败
-- 配套教材《Nonlinear Nonparametric Statistics》及分章视频与在线第二版
+- 基于部分矩的非线性回归、分类、聚类与因果分析
+- 核心数学命题经 Lean 4 + Mathlib 机器验证
+- CRAN 与 GitHub 双安装途径，附书籍与示例集
 
 ## 适用场景
 
-- 对不满足对称/线性/分布假设的数据做非线性回归与分类
-- 计量经济学中的相关性、因果与季节性分析
-- 对照教材章节学习偏矩方法并复现示例
+- 对不满足线性或分布假设的数据做非参数回归与分类
+- 时间序列的季节性与自回归建模
+- 经济学与计量领域的非线性相关与因果分析
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ NNS 以偏矩（渐近逼近 f(x) 面积的方差基本元素）为基础，为�
 ## 证据(README 行号)
 
 > L11:  - Nonlinear Regression & Classification
-> L49: Please see https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md for basic partial moments 
+> L8:  - Partitional & Hierarchical Clustering
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e9a7ac671df7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `542b306fb1d1` · [字段定义](../../DATASET.md)*

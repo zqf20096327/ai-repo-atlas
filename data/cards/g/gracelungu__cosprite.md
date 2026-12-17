@@ -2,15 +2,15 @@
 
 ⭐ 133 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
 
-**AI 协作像素画编辑器：Agent 画图，你来审阅修改**
+**与 Claude Code 等 agent CLI 协作制作游戏像素美术的编辑器**
 
-本地运行的像素精灵编辑器与 Agent 工作台：Claude Code、Codex CLI、Gemini CLI 或 OpenCode 在项目文件夹里生成与动画化游戏美术，用户在浏览器编辑器（图层、帧、标签、洋葱皮、时间轴、场景合成、导出 PNG/精灵表/GIF）中查看、整理并做小幅修改，全部改动可通过 ⌘Z 撤销。支持 Godot/Unity/Unreal/GameMaker/Phaser 等引擎目录布局，定义了可 diff 的 *.sprite.json 格式与供 Agent 读取的指南，预览覆盖音频、地图、体素等多种资源。编辑器无需 Agent CLI 也可独立使用。
+一个本地运行的像素精灵编辑器：agent CLI（Claude Code、Codex、Gemini CLI、OpenCode）在项目文件夹里设计、绘制和动画游戏素材，cosprite 提供实时查看、组织、审阅与精细修改的界面，所有改动可通过 ⌘Z 撤销。支持 Godot/Unity/Unreal 等引擎的资产目录布局，内置图层、帧、时间轴、洋葱皮、场景合成器与 PNG/精灵表/GIF 导出；聊天内可通过图像/视频 API 生成精灵表与逐帧动画。编辑功能不依赖 agent CLI，可单独使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过用户自有账号运行 Agent CLI，不请求或存储 API key
-- 图层/帧/洋葱皮/时间轴编辑器与 PNG、精灵表、GIF 导出
-- 自定义 *.sprite.json 逐像素行字符串格式，便于 diff 与 Agent 写入
-- 按 Godot/Unity/Unreal/GameMaker/Phaser 引擎规范归档资源
+- 运行用户已有的 agent CLI，使用其自有账号登录，不存储 API key
+- 像素编辑器：图层、帧、标签、洋葱皮、时间轴、场景合成、多格式导出
+- 聊天内图像/视频生成精灵表、动画、三视图与帧编辑（fal/OpenAI/Gemini/Replicate）
+- 自定义 JSON 文件格式便于 diff 与 agent 读写，随附 helper CLI
 
 ## 适用场景
 
-- 让 AI 为游戏项目生成并动画化精灵图，自己再做精修
-- 在既有 Godot/Unity 项目目录里直接管理 AI 产出的美术资源
-- 查看并继续项目文件夹中已有的 Claude Code 会话
+- 在游戏项目中让 AI agent 绘制并动画精灵，同时在编辑器里审阅修改
+- 按 Godot/Unity 等引擎目录规范组织游戏资产
+- 从图像或视频素材中提取帧生成像素精灵
 
 ## 场景标签
 
-`编码 Agent` `图像生成` · 领域:编码与开发
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Cooperative sprite making with AI.** Claude Code (or Codex, Gemini CLI, or OpenCode) designs, draws and animates
+> L4: your game art in your project folder; cosprite is where you see it, organise it, review it and
 > L29: |**An agent CLI** *(optional)*|Needed only for the AI features; the editor works without one. Install at least one 
-> L109: **Ask Claude.** Open the chat (⌘J, or *Ask Claude*). Describe what you want: *"a 32×32 knight idle
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `736a3f0bdfde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f9614a9c1531` · [字段定义](../../DATASET.md)*

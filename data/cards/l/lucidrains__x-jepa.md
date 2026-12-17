@@ -2,15 +2,15 @@
 
 ⭐ 148 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lucidrains/x-jepa) · 个人维护
 
-**面向研究者的 JEPA 世界模型架构探索代码库**
+**JEPA 世界模型方向的实验代码仓库（wip）**
 
-lucidrains 的实验性研究代码库（标注 wip），探索 Yann LeCun 倡导的 JEPA（联合嵌入预测架构）及世界模型方向。README 以引用列表为主体，收录约 24 篇相关论文的 BibTeX，涵盖自监督学习（LeJEPA、VISReg）、强化学习探索、潜在空间规划、循环模型等，涉及多名作者（Yann LeCun、Randall Balestriero 等）。未在 README 中展示安装步骤、使用示例或 API 说明。
+lucidrains 维护的进行中（wip）研究仓库，探索 Yann LeCun 倡导的 JEPA（联合嵌入预测架构）及相关整体性架构。README 除一句简介外全部为 BibTeX 引文列表，覆盖世界模型、自监督学习、强化学习探索、潜在空间规划等方向的约 30 篇论文，包括 LeJEPA、LeWorldModel、LeVLJEPA、AdaJEPA 等。README 未给出安装方式、使用示例或 API 说明，具体实现内容需查看代码本身。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,18 +20,18 @@ lucidrains 的实验性研究代码库（标注 wip），探索 Yann LeCun 倡�
 
 ## 能力要点
 
-- 探索 JEPA（联合嵌入预测架构）与相关方法论
-- 收录约 24 篇相关论文的 BibTeX 引用
-- 主题涵盖自监督学习、世界模型、强化学习探索与潜在规划
+- 围绕 JEPA/世界模型架构的研究性代码仓库（标注 wip）
+- 收录约 30 篇相关论文的 BibTeX 引文，含 LeJEPA、LeWorldModel、AdaJEPA 等
+- 主题覆盖自监督学习、强化学习探索与潜在规划
 
 ## 适用场景
 
-- 研究 JEPA 架构时查找相关论文线索
-- 了解世界模型与自监督学习方向的文献脉络
+- 查阅 JEPA 相关论文脉络并配合代码做复现实验
+- 研究世界模型与联合嵌入预测架构的实现方式
 
 ## 场景标签
 
- · 领域:深度学习研究/世界模型
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `6517eba26392` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3679656a8f46` · [字段定义](../../DATASET.md)*

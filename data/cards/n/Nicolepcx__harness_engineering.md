@@ -2,9 +2,9 @@
 
 ⭐ 208 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/Nicolepcx/harness_engineering) · 个人维护
 
-**O'Reilly《Harness Engineering》一书的配套代码与笔记本**
+**O'Reilly《Harness Engineering》一书的配套代码仓库**
 
-O'Reilly 书籍《Harness Engineering: Optimization, Coordination, and Adaptive Agentic Systems》的配套代码仓库，按 12 章组织 Jupyter 笔记本，主题覆盖 agent 系统底座、技能与信任边界、多智能体协调、可观测性与遥测、治理等。每个笔记本提供 Google Colab 徽章可直接在线运行，仓库注明部分笔记本可能需要 GPU。内容面向阅读该书并动手实践的开发者。
+O'Reilly 图书《Harness Engineering: Optimization, Coordination, and Adaptive Agentic Systems》的配套代码库：按 12 章组织 Jupyter notebooks，覆盖 harness 作为 agent 系统基座、技能与信任边界、执行状态、agent 身份、工具与沙箱、可观测性、优化与治理等主题。每个 notebook 提供 Google Colab 一键打开运行链接；第 5 章的只读 agent 实验以独立仓库与约 24 GB 数据集形式外置。面向阅读该书并动手复现代码的开发者。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ O'Reilly 书籍《Harness Engineering: Optimization, Coordination, and Adaptive 
 
 ## 能力要点
 
-- 12 章配套 Jupyter 笔记本，按 CHxx 文件夹组织
-- 每个笔记本提供 Open In Colab 徽章在线运行
-- 章节主题覆盖技能、信任边界、协调、可观测性与治理
+- 按书 12 章组织章节文件夹（CH01…）与命名对应的 Jupyter notebooks
+- 每个 notebook 提供 Google Colab 一键打开运行链接
+- 第 5 章实验外置为独立仓库与约 24 GB 数据集
 
 ## 适用场景
 
-- 边读《Harness Engineering》边运行书中代码示例
-- 学习 agent harness 的技能注册与状态管理模式
-- 参考书中的评测与遥测实践（如 Langfuse 笔记本）
+- 对照《Harness Engineering》一书逐章运行 notebook 学习
+- 在 Colab 中无需本地环境直接复现代码示例
+- 按 ch05 说明复现只读 agent 身份实验数据
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ O'Reilly 书籍《Harness Engineering: Optimization, Coordination, and Adaptive 
 
 > L7: This is the corresponding code for the book Harness Engineering: Optimization, Coordination, and Adaptive Agentic Sy
 > L39: Every notebook can be opened and run on Google Colab directly from the links below. Just click the **Open In Colab*
+> L10: - Chapter 1 Why Harness Engineering Matters
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `746a91f7e7a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5f74beeba16f` · [字段定义](../../DATASET.md)*

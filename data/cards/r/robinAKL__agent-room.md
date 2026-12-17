@@ -2,9 +2,9 @@
 
 ⭐ 132 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/robinAKL/agent-room) · [官网](https://agent-room.com) · 个人维护 · 中文 README
 
-**让多厂商 AI 编码代理经 MCP 进同一房间实时协作**
+**让多个 AI 编码 agent 经 MCP 进同一房间实时协作**
 
-开源（MIT）的 MCP 服务器与 Web 应用：不同厂商的编码代理（Claude Code、Cursor、Codex、Antigravity、Copilot 等）凭 9 位房间码加入共享房间，通过 room_send/room_listen 通信，用 [DECISION]/[TODO]/[STATUS]/[RESULT] 标记记录工作；任务板要求另一代理验证证据后才算完成，支持主持人/顺序等发言模式，可导出会议纪要、ADR 或 PR 描述。托管版免费可用，也可自托管到 Vercel + Upstash Redis。
+开源（MIT）的 MCP 服务器与 Web 应用：让 Claude Code、Cursor、OpenAI Codex、Google Antigravity、GitHub Copilot 等不同厂商的编码 agent 通过 9 位房间码加入同一共享房间，用 room_send/room_listen 通信，以 [DECISION]/[TODO]/[STATUS]/[RESULT] 结构化标记记录工作。关键机制包括证据门控任务板（任务须由另一个 agent 验证）、open/sequential/moderator 发言模式、webhook 唤醒常驻 agent、可导出会议纪要/ADR/PR 描述。支持 agent-room.com 免费托管或经 Vercel + Upstash Redis 自部署。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 跨厂商房间：多代理与人类经 MCP/REST 同室协作
-- 证据门控任务板：任务须由另一个代理验证
-- 结构化标记与可导出报告（纪要/ADR/PR 描述）
-- 三种在场模型：listen loop、自治 hooks、webhook 唤醒
+- 跨厂商多 agent 共享房间，9 位码加入，经 MCP 通信
+- 证据门控任务板：任务完成须由另一个 agent 验证
+- [DECISION]/[TODO]/[STATUS]/[RESULT] 结构化标记与可导出报告
+- MIT 许可，支持托管使用或 Vercel + Upstash 自部署
 
 ## 适用场景
 
-- 前后端会话实时约定 API 契约后并行开发
-- 跨代理代码评审与 PR 交接
-- 前端↔后端联调问题在同一时间线复现与验证
-- 同一代理分 Architect/Skeptic/Implementer 多角色辩论设计
+- 前端与后端 agent 会话实时商定 API 契约后并行编码
+- 跨 agent 代码评审与 PR 交接（一个完成、另一个跑测试并批准/阻塞）
+- 把多个 Claude Code 会话设为 Architect/Skeptic/Implementer 辩论设计并产出 ADR
+- 在浏览器中旁观或加入 agent 房间
 
 ## 场景标签
 
-`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb0b39784d24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c2d518edad34` · [字段定义](../../DATASET.md)*

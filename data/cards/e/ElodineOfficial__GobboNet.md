@@ -2,9 +2,9 @@
 
 ⭐ 194 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ElodineOfficial/GobboNet) · [官网](https://goblincorps.com/gobbonet) · 个人维护
 
-**一键安装的全本地 AI 聊天前端，数据不出本机**
+**给非技术用户的一键本地私有 AI 聊天前端**
 
-面向非技术用户的本地聊天前端：通过安装包或 ZIP 部署，由 launch.bat 启动器引导设置密码、下载约 300 MB 的 llama.cpp 引擎、按硬件检测推荐并下载模型（通常 4–16 GB），另下载约 146 MB 检索模型以按需引入角色 lorebook 内容。聊天界面在浏览器中打开，可经 LAN 从手机访问；首次配置后可完全离线运行。仅支持 Windows 与 64 位 Linux，不支持 Mac。
+一个完全本地运行的 AI 聊天前端：通过 .exe 安装包或源码 ZIP 部署，内置 launcher 引导用户下载 llama.cpp 引擎（约 300 MB）、按硬件检测推荐并下载模型（4–16 GB）以及一个用于角色笔记/lorebook 检索的小模型（约 146 MB），聊天界面在本地浏览器打开。首次安装后可完全离线运行，不向互联网发送数据。面向从未搭建过类似环境的普通用户，支持 Windows 与 64 位 Linux，Mac 不支持，另提供手机同 Wi-Fi 局域网访问与密码保护。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一键安装与图形化引导（启动器自动检测硬件并推荐模型）
-- 下载引擎与模型后可完全离线运行
-- 内置检索模型支持角色 lorebook 内容按需引入对话
-- 支持手机通过同一 Wi-Fi 的 LAN 访问
+- 一键安装，launcher 自动检测硬件并推荐匹配的模型
+- 内置 llama.cpp 引擎下载，首次配置后完全离线运行
+- 检索模型（~146 MB）按需将角色 lorebook 相关片段注入对话
+- 支持手机通过局域网访问，带密码保护与主屏添加
 
 ## 适用场景
 
-- 在家用自己电脑搭建本地聊天机器人，无需账号和联网
-- 在局域网内从手机或平板访问同一聊天界面
-- 跑 Llama/Qwen/DeepSeek 等多种开源模型的对话
+- 在家用自己电脑搭建不上网的私人聊天机器人
+- AI 角色扮演并让角色引用自己的设定笔记
+- 在无外网环境下离线使用本地模型
+- 从手机在同一 Wi-Fi 下访问家里的本地聊天
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: # GobboNet — Your Own Private AI Front End, Now With An Easily Downloaded .exe
 > L3: GobboNet lets you run an AI chatbot **on your own computer**, with no accounts, no monthly fees, and nothing sent to
-> L96: Next it says the engine isn't installed yet and asks **"Download llama.cpp now?"** Type **Y** and press Enter. This
+> L22: - There's the **AI engine** — the program that does the actual thinking. It's about 300 MB and downloads once.
+> L24: - There's a second, much smaller **retrieval model** (~146 MB) that also downloads once. It's what lets a character
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e8f6d047ed4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b988686dd0d2` · [字段定义](../../DATASET.md)*

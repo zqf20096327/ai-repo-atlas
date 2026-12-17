@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
 
-**给对命理与 AI 感兴趣的用户：事实可核验的多智能体命理咨询应用与 MCP Server**
+**多 Agent 命理咨询应用与 MCP Server：LLM 输出逐项事实校验**
 
-从零手写的 Python LLM Agent 框架（不依赖 LangChain/LangGraph），围绕塔罗、西方占星、八字、五格、解梦、每日运势六个确定性插件构建。所有符号事实（星历、宫位、节气、干支、牌面）由确定性代码计算，LLM 仅做综合叙述，且回答中每条事实与 ref_id 逐项经代码校验，不匹配即拒绝并重写。支持 single/multi 两种执行模式、层级 token 预算、危机表达安全边界；另提供 10 个工具的 MCP stdio Server 供 Claude Desktop 调用。
+以 Python 从零手写的 LLM Agent 运行框架（不依赖 LangChain/LangGraph），内置六个确定性命理插件：塔罗、西洋占星、八字、五格姓名、解梦、每日运势。所有符号事实（星历经度、宫头、节气、干支、牌面）由确定性代码计算，LLM 仅负责综合叙述，其引用的每项事实与 ref_id 由代码逐条校验，不匹配即拒绝并重写。提供 single/multi 两种执行模式、令牌预算控制、危机表达安全边界，并可作为 MCP Server 供 Claude Desktop 调用。本地运行绑定 127.0.0.1，另有 Docker 部署方案。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 确定性排盘 + 逐项事实校验，幻觉回答被代码拒绝并重写
-- multi 模式：编排器并行调度最多 5 个隔离领域专家并合并跨系统信号
-- 10 个确定性工具的 MCP stdio Server，服务内部零 LLM 调用
-- 危机表达即时中断并提供地区匹配的求助热线
+- 确定性排盘 + 逐项事实校验，幻觉内容被拒绝重写
+- single/multi 双模式：编排器并行调度最多 5 个领域专家
+- 10 个确定性计算/查询工具经 stdio MCP 暴露，服务内零 LLM 调用
+- 危机表达即时中止并呈现地区匹配的求助热线
 
 ## 适用场景
 
-- 在 Claude Desktop 中接入八字/占星/塔罗确定性排盘工具
-- 通过 CLI 或 Web UI 进行带事实溯源的命理咨询
-- 作为 LLM Agent 工程的事实性约束参考实现
+- 在线排八字、占星本命盘或抽塔罗并获得可核验的解读
+- 作为 Claude Desktop 的 MCP Server 调用排盘工具
+- 作为 Agent 工程事实校验机制的研究/评测对象
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `聊天机器人` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: **ZhiMing** is a **framework-free LLM agent harness** written from scratch in Python (no LangChain, no LangGraph), 
-> L63: `mcp_server/` exposes **10 deterministic calculation and lookup tools** over standard Model Context Protocol (MCP) 
-> L141: Copy `.env.example` to `.env` and set `DEEPSEEK_API_KEY` (default model `deepseek-flash` in `config.yaml`). OpenAI
+> L18: **ZhiMing** is a **framework-free LLM agent harness** written from scratch in Python (no LangChain, no LangGraph), 
+> L20: **Every symbolic fact—ephemeris longitudes, house cusps, solar terms, stems/branches, and drawn cards—is computed b
+> L64: `mcp_server/` exposes **10 deterministic calculation and lookup tools** over standard Model Context Protocol (MCP) 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f8423482baaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `82d73a80625e` · [字段定义](../../DATASET.md)*

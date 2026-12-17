@@ -1,10 +1,10 @@
 # zexadev/dsh-tether
 
-⭐ 118 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 个人维护 · 中文 README
+⭐ 118 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 组织维护 · 中文 README
 
-**手机远程使用电脑上 DeepSeek Harness 的点对点客户端**
+**手机远程使用电脑上的 DSH 编码代理，点对点直连**
 
-以 dsh 插件加手机 App 形式提供的远程客户端：将电脑上运行的 DeepSeek Harness 网页界面经 iroh 点对点直连传到手机，保留会话、工具调用、审批与设置等原有界面，不重写实现。配对用 6 位码与二维码，跨网络无需公共 IP、自建中继或同一 Wi-Fi，打洞失败时回退到只传输密文的中继。Android 另提供本地模式，APK 内打包 Node 24 运行时与 dsh 依赖，可离线解包直接在手机上运行 dsh；iOS 版为 beta 且需自行签名。
+DSH Tether 是 DeepSeek Harness (dsh) 的独立社区移动客户端插件，声明与 DeepSeek 无隶属关系。机器端经 dsh plugin 安装，手机端为 Android APK / iOS beta IPA；两端通过 iroh 打洞建立跨网直连，无需服务器、公网 IP 或同 Wi-Fi，回退中继仅承载密文。手机呈现 DSH 自身的网页界面（对话、工具调用、审批、设置），支持 6 位码配对、多机切换与审批系统通知。Android arm64 构建可在无电脑时于手机本地运行 dsh（内置 Node 24 与依赖，APK 约 100 MB）；iOS 构建仅在 CI 构建、需自行签名。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 iroh 的跨网点对点直连，回退中继只见密文
-- Android 本地模式内置 Node 24 与 dsh 依赖树，免 Termux 免命令
-- 传输 DSH 自带完整界面（会话/工具调用/审批/设置）并做窄屏适配
-- 审批等待时推送系统通知，6 位 CSPRNG 码配对 + iroh TLS 密钥验证
+- iroh 点对点直连，无需架服务器与公网 IP，回退中继只见密文
+- 使用 DSH 自身网页界面：对话、工具调用、审批与设置
+- Android arm64 本地模式内置 Node 24 运行时，无需 Termux/命令/root
+- 6 位 CSPRNG 配对码（10 分钟有效、3 次尝试）与 iroh QUIC/TLS 端到端加密
 
 ## 适用场景
 
-- 手机在 4G/5G 下远程操作家里开发机上的编程 agent
-- 没有电脑时在 Android 手机本地运行 dsh 会话
-- 在多台已配对电脑之间切换并审批 agent 的工具调用
+- 外出时用手机查看并操作电脑上正在运行的 DSH 会话
+- 代理等待审批时在手机锁屏接收通知并批准
+- 没有电脑时在 Android 手机本地运行 dsh 聊天和读写文件
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L9:  Official repository: github.com/zexadev/dsh-tether — releases and issues live here; forks are not maintained by thi
 > L29: DSH Tether carries the DeepSeek Harness web interface to your phone over a direct peer-to-peer connection. The agen
 > L37: Reaching your own dev machine from a phone usually asks for one of two things: both ends on the same LAN, or a rela
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7b088520bc11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `55c864ab1e45` · [字段定义](../../DATASET.md)*

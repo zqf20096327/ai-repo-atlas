@@ -1,10 +1,10 @@
 # termide/termide
 
-⭐ 199 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
+⭐ 199 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护 · 中文 README
 
-**给开发者的终端一体化工作台：编辑器/文件/git/数据库/编码 Agent 合一**
+**开发者在终端中获得编辑器/文件管理/git/数据库与编码 Agent 的一体化工作区**
 
-单个 Rust 静态二进制实现的终端 TUI 工作台，整合带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/FTPS/SMB/NFSv3）、PTY 终端、git 面板、数据库查看器（SQLite/PostgreSQL/MySQL）、Hex 编辑器、资源监控与 detached 会话保持。内含编码 Agent：可接任意 OpenAI/Anthropic 兼容端点，按工具调用授权、支持 plan 模式、子代理、MCP 服务器与 headless 脚本模式；未配置模型时 Agent 关闭，其余功能独立可用。
+Rust 编写的静态单二进制 TUI 工作区，集成 LSP 代码编辑器、双栏文件管理器（SFTP/FTP/FTPS/SMB/NFSv3）、终端、git 面板、数据库查看器与密码保险库，支持 SSH 断线后保持会话的 detached 实例。内置编码 Agent 支持任意 OpenAI/Anthropic 兼容端点、MCP 服务器、子代理与无头模式运行；Agent 默认关闭，不配置模型时其余功能照常工作。提供 Linux/macOS/Windows 安装包、Homebrew、AUR、Nix 等多种分发方式。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 编码 Agent 支持任意 OpenAI/Anthropic 兼容端点及本地 llama.cpp/Ollama/vLLM
-- 通过 ACP 在同一面板运行 Claude Code、Codex、Gemini CLI
-- 双栏文件管理器含 SFTP/FTP 等纯 Rust 远程文件系统与加密密码库
-- termide --detached 保持会话在 SSH 断开后存活；支持 headless CI 运行 Agent
+- 单静态二进制，无运行时依赖，可在 Alpine、distroless 容器与 Termux 运行
+- 编码 Agent 支持本地或托管模型端点、MCP 服务器与 Agent Client Protocol 接入外部代理
+- Agent 的全部提示词以可读文件形式开放覆盖，密钥存于 Argon2/XChaCha20 加密保险库
+- SSH 断线后工作区保活（--detached/--attach），15 种界面语言与 44 个主题
 
 ## 适用场景
 
-- 在 SSH 服务器上获得编辑器/终端/文件传输/数据库查看合一的工作环境
-- 在终端里调用本地或托管模型让 Agent 修改代码
-- 用 headless 模式在脚本和 CI 中运行编码 Agent
-- 替代分散的 tmux/文件传输/git 工具组合做日常开发
+- 在服务器上通过 SSH 进行代码编辑、文件传输与 git 操作且不惧断线
+- 在终端 TUI 中使用本地或托管模型进行编码辅助
+- 在同一界面查看 SQLite/PostgreSQL/MySQL 数据与远程文件
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L9: An all-in-one terminal workspace for your workstation and your servers: code editor with LSP, dual-pane file manager
-> L74: ### Coding agent
+> L76: - **Bring your own model** - Any OpenAI- or Anthropic-compatible endpoint: llama.cpp, Ollama, vLLM, omlx on your ma
 > L121: **Do I have to use the AI agent?** No. No provider or model is set by default, so the agent does nothing and sends
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fc9bbbcd8a05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2327bf45b328` · [字段定义](../../DATASET.md)*

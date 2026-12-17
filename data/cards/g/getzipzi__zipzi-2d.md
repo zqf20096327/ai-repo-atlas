@@ -2,9 +2,9 @@
 
 ⭐ 248 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 个人维护 · 中文 README
 
-**面向 AI 协作的 2D 建模与动画桌面工具**
+**与 AI Agent 协作的 Live2D/Spine 类 2D 建模与动画桌面工具**
 
-开源的 2D 建模与动画工具，将可视化桌面编辑器与 Python SDK 连接：用户与其 AI coding agent 操作同一模型文档，共享撤销历史，agent 通过 SDK 检查模型、查看渲染图像并执行编辑。支持 Live2D Cubism 的参数化建模与 Spine 骨骼动画，编辑器用 Rust 与 GPUI 构建，提供 PSD 导入与 Cubism/Spine 格式的导入导出。当前为 Alpha 阶段，无稳定版本，仅支持 macOS 与 Windows；Python SDK 要求 CPython 3.14。
+开源 2D 建模与动画工具，连接可视化桌面编辑器（Rust + GPUI 构建）与 Python SDK，用户与 AI 编码 Agent 可对同一模型进行检查、编辑并共享撤销历史。支持 Live2D Cubism 参数化建模与 Spine 骨骼动画，含网格、参数、变形器、BlendShapes 等工作项与 PSD 导入、Cubism/Spine 项目导入导出。编辑器支持 macOS 与 Windows，处于早期开发阶段，API 与文件格式可能变更。Python SDK 为 MIT 许可，编辑器为 GPL-3.0。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 编辑器与 AI agent 共享同一模型文档与撤销历史
-- 通过 Python SDK 供外部 agent 检查、编辑与自动化建模
-- 支持 Live2D Cubism 参数化建模与 Spine 骨骼动画
-- 提供 Python 与 Rust 两套 SDK
+- 可视化编辑器与 Python SDK 编辑同一模型并共享撤销历史
+- 支持 Live2D Cubism 参数化建模与 Spine 骨骼动画工作流
+- AI Agent 可通过 SDK 直接观察网格渲染图并批量编辑
+- 提供 zipzi.local() 本地 Runtime 与编辑器连接两种运行模式
 
 ## 适用场景
 
-- 让 AI coding agent 通过 Python SDK 批量整理网格命名
-- 手工制作 Live2D Cubism 参数化模型与动画
-- 用 Python 脚本在编辑器外做批处理自动化
+- 让 AI 编码 Agent 批量为模型网格生成有语义的命名
+- 制作 Live2D Cubism / Spine 格式的 2D 角色模型与动画
+- 用 Python 脚本在编辑器外自动化批量建模任务
 
 ## 场景标签
 
- · 领域:设计/建模与动画工具
+ · 领域:设计/创作工具
 
 ## 证据(README 行号)
 
 > L5: **An open-source 2D modeling and animation tool for creating alongside AI.**
-> L27: - **Agent-ready** — Create from scratch, collaborate with AI, or import an
+> L7: You shape the artwork. Your AI agent helps with the modeling work. Zipzi connects
+> L11: Zipzi 2D supports parameter-based modeling for Live2D Cubism and skeletal
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `65513e29db9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `af857e058030` · [字段定义](../../DATASET.md)*

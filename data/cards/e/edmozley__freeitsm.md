@@ -2,9 +2,9 @@
 
 ⭐ 148 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/edmozley/freeitsm) · [官网](https://freeitsm.co.uk) · 个人维护
 
-**自托管免费开源 ITSM 平台，24 个模块含 AI 功能**
+**免费自托管 ITSM 平台，内置 AI 功能**
 
-基于 PHP + MySQL 的自托管 IT 服务管理平台，通过 Docker 或 WAMP/XAMPP/LAMP 部署，数据保留在用户自己的服务器上。包含 24 个集成模块：工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS 及面向最终用户的自助服务门户。工单渠道覆盖邮件、WhatsApp、Telegram、Slack、Teams、Mattermost 和网页聊天组件。AI 功能采用自带密钥（BYOK）模式，支持云 API 或本地模型服务器，无云端回退。MIT 许可，无按席位收费。
+基于 PHP + MySQL 的自托管 IT 服务管理平台，含 24 个模块：工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS 及自助服务门户，MIT 许可、无按席位收费。AI 功能包括回复清理、知识问答、表单生成、课程编写、RCA 草拟，采用自带密钥（Anthropic/OpenAI/OpenRouter/Azure OpenAI）或本地模型服务器（Ollama/LM Studio/vLLM 等 OpenAI 兼容端点），无云回退。工单渠道覆盖邮件、WhatsApp、Telegram、Slack、Teams、Mattermost 与可嵌入网页聊天。提供 Docker 镜像与 WAMP/XAMPP/LAMP 手动安装，定时任务运行 php cron/run.php。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 24 个集成模块覆盖工单/资产/CMDB/工作流/LMS 等
-- AI 功能 BYOK：支持云 API 或 Ollama/LM Studio/vLLM 等本地端点
-- 多渠道入票：邮件、WhatsApp、Telegram、Slack、Teams、网页聊天
-- Docker 一键部署，含内置 HTTPS 证书配置
+- 24 个集成模块：工单、资产、CMDB、工作流、LMS 等
+- AI 功能自带密钥或本地模型端点（Ollama/vLLM/OpenAI 兼容）
+- 每个渠道都可转为工单：邮件、WhatsApp、Telegram、Slack 等
+- Docker Compose 一键部署，数据留在自有服务器
 
 ## 适用场景
 
-- 企业内部自托管工单与 IT 资产管理
-- 通过网页聊天与自助门户向终端用户提供服务
-- 用 CMDB 管理配置项与虚拟化环境
-- 搭建内部知识库与 LMS 培训课程
+- 自托管管理 IT 工单、资产与 CMDB
+- 用本地模型服务器处理工单回复清理与知识问答
+- 将邮件、Slack、Telegram 等渠道消息统一转为工单
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `309e764ea679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `174889d2903c` · [字段定义](../../DATASET.md)*

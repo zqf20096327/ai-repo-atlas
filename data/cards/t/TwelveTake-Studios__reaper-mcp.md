@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
 
-**让 AI 助手通过 MCP 控制音乐软件 REAPER 的服务器**
+**让 AI 助手通过 MCP 控制音频工作站 REAPER 进行混音与母带制作**
 
-以 Model Context Protocol 服务器形式发布的工具，通过运行在 REAPER 内的 Lua 桥接脚本与 JSFX 插件，让 MCP 兼容的 AI 助手对 REAPER 执行混音、母带、MIDI 作曲与音乐生产操作。提供 191 个工具，含侧链压缩、母带链、并行压缩等多步工作流一键调用；通信基于文件交换，无需网络配置；所有修改进入 REAPER 撤销历史，可按文件夹与工具名限制助手权限。需 Python 3.10+ 与 MCP 兼容客户端。
+一个 Model Context Protocol 服务器，由 server（AI 应用运行）与 bridge（REAPER 内运行的 Lua 脚本）两部分组成，配合 TwelveTake MCP Analyzer 插件进行电平与响度测量。AI 助手可对已打开的 REAPER 工程执行混音调整、MIDI 编写、录音会话设置、剪辑与母带渲染；每次更改独立记入撤销历史，可限制可访问文件夹与禁用工具，不发送录音音频本身。通过 uvx 运行，支持 ReaPack 安装 bridge。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 191 个工具：FX 参数、路由、自动化包络、MIDI 编辑、响度/真峰测量等
-- 侧链压缩、母带链、并行压缩等多步任务单次调用完成
-- 基于文件信箱通信，零网络配置；每次 AI 修改计入 REAPER 撤销历史
-- 支持 REAPER_MCP_ALLOWED_PATHS 与禁用工具列表限制助手访问范围
+- MCP 服务器 + REAPER 内 bridge 脚本的双组件架构
+- 按歌曲段落标记进行分段混音与母带处理
+- 响度测量与广播参考录音校准（1.14.2 版通过 435 项检查）
+- 文件夹白名单、工具禁用与逐项撤销等访问控制机制
 
 ## 适用场景
 
-- 用对话方式让 AI 助手完成 REAPER 内的混音与路由设置
-- 为母带处理自动搭建效果链并测量响度指标
-- 让 AI 助手批量编辑 MIDI 音符、量化、人性化处理
-- 限制 AI 助手只能访问指定文件夹内的工程项目
+- 用自然语言让 AI 调整轨道电平、效果与自动化
+- 让 AI 按和弦编写贝斯线与鼓点等 MIDI 声部
+- 检查母带是否达到流媒体平台响度标准并渲染导出
+- 让 AI 自动布置录音轨道、输入与节拍器
 
 ## 场景标签
 
- · 领域:音乐制作/AI 工具链
+ · 领域:音频/音乐制作工具
 
 ## 证据(README 行号)
 
-> L13: TwelveTake REAPER MCP is a Model Context Protocol server that enables AI assistants to control REAPER for mixing, m
-> L61: - An MCP-compatible AI assistant
+> L16: Free and open source. Windows, macOS and Linux. Works with Claude Desktop, Claude Code, the ChatGPT
+> L126: You need REAPER and an AI app that supports MCP servers. If your AI app can run commands on your
+> L150: REAPER MCP has two parts: the server, which your AI app runs, and the bridge, a script that runs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `62ce8dd59f9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d43dbf6d3eb4` · [字段定义](../../DATASET.md)*

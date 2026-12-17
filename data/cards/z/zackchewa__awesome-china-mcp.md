@@ -2,9 +2,9 @@
 
 ⭐ 204 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/zackchewa/awesome-china-mcp) · 个人维护 · 中文 README
 
-**面向中文应用的 MCP Server 策展索引：让 AI Agent 接入国内服务**
+**连接中国应用服务的 MCP Server 策展索引清单**
 
-收录可连接中国应用的 Model Context Protocol 服务器清单，按云服务、地图出行、支付、内容社交、电商、生活服务、办公协作等类别组织，标注官方/社区来源、GitHub stars 与鉴权方式（API Key/OAuth/扫码等）。优先收录官方 MCP，附带记录 78 个官方 API 服务的 gap map，及单独标注的 API 与 Agent Skill 条目。使用方式为在 MCP 兼容客户端中配置各服务器；多数国内平台 API 需自备应用凭证，部分需企业资质验证。
+收录可接入中国应用与服务的 MCP Server 目录，按云服务、地图出行、支付、内容社交、电商、生活服务、办公协作等类别组织，标注官方/社区来源、GitHub stars 与授权方式（API Key/OAuth/Cookie 等）。优先收录官方 MCP，另附 78 个仅有官方 API 服务的 gap map。以 Claude Desktop、Cursor 等客户端 JSON 配置方式接入，各服务需自备凭据，部分需企业资质。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按云服务/地图/支付/社交/电商/办公等类别组织的 MCP Server 索引
-- 标注官方（🏢）/社区（👥）来源与鉴权类型（🆓/🔑/🔐/☁️/🪪/📱）
-- 附带 gap map：记录 78 个有官方 API 但无 MCP 的服务
-- 附 2026-10-10 调查与 2026-11-05 文档复核的更新记录说明
+- 按云服务、地图、支付、社交、电商、办公等类别组织的中外文双语索引
+- 标注官方/社区来源、stars、传输方式与授权类型（无密钥/Key/OAuth/Cookie）
+- 优先收录官方 MCP，含 78 个官方 API 服务缺口图（gap map）
+- 标注更新日期与覆盖范围（文档核查，非端到端认证测试）
 
 ## 适用场景
 
-- 为我的 AI Agent 找到接入高德地图、12306、飞书等国内服务的 MCP Server
-- 调研国内 MCP 生态的覆盖范围与缺口
-- 对比同一服务的官方与社区 MCP 实现及各自的鉴权要求
+- 给 AI agent 接入高德地图、12306、小红书、飞书等国内服务
+- 查找某家中国云厂商或应用是否有官方 MCP Server
+- 评估接入某服务需要哪种凭据或企业资质
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome China MCP 🇨🇳
 > L3: > The curated index of **Model Context Protocol (MCP) servers for Chinese apps & services** — give your AI agent the
-> L15: In the West, Composio, Nango and friends give an AI agent one place to connect 1000+ apps. **There is no open-sourc
+> L34: > 🧩 **Also in here:** a gap map recording 78 official-API services from the 2026-10-10 survey, plus separately labe
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `102781375086` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `41cbba9b7558` · [字段定义](../../DATASET.md)*

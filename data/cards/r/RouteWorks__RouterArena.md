@@ -4,13 +4,13 @@
 
 **LLM 路由器的开源评测平台与实时排行榜**
 
-RouterArena 面向 LLM 路由系统提供标准化评测：构建覆盖 9 个领域 44 个类别、含难度分级的数据集，定义准确率、成本、最优性、鲁棒性、延迟五项指标，并提供自动化评测流程——用户继承 BaseRouter 实现路由类、生成预测文件、运行推理与评测脚本，结果提交至实时排行榜。评测仅限评估用途，禁止用其数据训练或拟合路由器。通过 uv 安装，数据集从 Hugging Face 下载，支持商业与开源路由器接入。
+RouterArena 提供针对 LLM router（自动为查询选择模型）的标准化评测框架与在线排行榜。评测数据覆盖 9 个领域、44 个类别，分三个难度等级；指标包括准确率、成本、最优选择、鲁棒性与延迟共五项；提供自动化评测管线，用户继承 BaseRouter 类实现 _get_prediction() 后提交预测文件即可上榜。仅用于评测，禁止在数据上训练或调参 router。安装通过 uv 完成，数据从 Hugging Face 下载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ RouterArena 面向 LLM 路由系统提供标准化评测：构建覆盖 9 个领
 
 ## 能力要点
 
-- 9 领域 44 类别、含难度分级的评测数据集
-- 五项指标：准确率、成本、最优性、鲁棒性、延迟
-- 自动化评测框架与实时排行榜
-- 反作弊规则：禁止用评测数据训练或拟合路由器
+- 9 领域 44 类别、三档难度的评测数据集
+- 五项 router 关键指标：准确率、成本、最优性、鲁棒性、延迟
+- 继承 BaseRouter 实现单方法即可接入自动评测
+- 实时排行榜持续跟踪多维度 router 表现
 
 ## 适用场景
 
-- 为自研 LLM 路由器获取标准化基准分数并提交排行榜
-- 对比开源与商业路由器在准确率与成本上的权衡表现
-- 对路由器做鲁棒性评测
+- 为自己的 LLM router 提交榜单获取标准化评测结果
+- 按准确率/成本权衡对比不同 router 的表现
+- 在 robustness 数据集上检验 router 的鲁棒性
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ RouterArena 面向 LLM 路由系统提供标准化评测：构建覆盖 9 个领
 ## 证据(README 行号)
 
 > L11: **RouterArena** is an open evaluation platform and leaderboard for **LLM routers**—systems that automatically selec
-> L17: - ⚙️ **Automated Evaluation**: An automated evaluation framework to simplify the evaluation process for open-source
-> L20: *We aim for RouterArena to serve as a foundation for the community to evaluate, understand, and advance LLM routing
+> L23: > **RouterArena is an evaluation-only dataset.** Submissions that train, fit, or tune any router component on Route
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e7fd4e224ff3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bb8e0845c400` · [字段定义](../../DATASET.md)*

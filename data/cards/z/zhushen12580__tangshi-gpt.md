@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
 
-**浏览器内从零训练 1M 参数 GPT 生成五言绝句的教学演示**
+**浏览器内从零训练百万参数 GPT 写唐诗的可视化教学应用**
 
-纯浏览器端项目：用 TensorFlow.js 手写 decoder-only GPT（3 层 4 头，约 106 万参数），在浏览器里用 WebGPU/WebGL/CPU 后端训练 3605 字符级词表，数据为 3672 首五言绝句。实时展示损失曲线、每 50 步采样诗歌、3×4 注意力热力图；支持温度调节、五绝格式掩码开关、IndexedDB 存档续训、后端自检降级。无 Python、无 GPU 驱动、无 API key。在线演示直接可用，本地运行需 Node.js 22.12+。明确说明模型会过拟合记忆训练集、学不到语义。
+纯浏览器端应用，用 TensorFlow.js（WebGPU/WebGL/CPU 后端自动回退）从随机权重训练约 100 万参数的字符级 GPT，观察其生成唐诗五言绝句的变化。提供实时损失曲线与基线对照（unigram/bigram）、每 50 步采样诗句、3 层×4 头注意力热力图、下一字概率面板、主题与藏头约束采样、IndexedDB 检查点存取。数据集随仓库附带，安装后无需联网；小数据集约 3 分钟即过拟合，README 明确说明模型学到的是词汇与格式而非语义。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器内训练约 1.06M 参数的字符级 GPT，实时损失曲线与验证损失
-- 每 50 步采样诗歌并标注步数与验证损失，3 层 × 4 头注意力热力图可逐格读取权重
-- WebGPU → WebGL → CPU 自检降级，checkpoint 存 IndexedDB 可暂停续训
-- 数据集 3672 首绝句来自 chinese-poetry (MIT) 固定 commit，可一条命令逐字节重建
+- WebGPU/WebGL/CPU 三后端自动回退，各需通过前向/反向自检
+- 损失曲线带 ln(V)/unigram/bigram 三条基线，量化学到多少
+- 注意力热力图 3 层×4 头可交互查看具体权重数值
+- 模型用 TensorFlow.js 核心算子手写，210 行带中文注释
 
 ## 适用场景
 
-- 直观观察字符级语言模型从随机字符到学会诗歌格式的训练过程
-- 查看 Transformer 各层各头的注意力分布来理解注意力机制
-- 教学中展示过拟合现象（训练损失下降、验证损失上升）
+- 直观理解 GPT 训练过程中损失曲线与过拟合现象
+- 通过注意力热力图观察 transformer 各头关注的字
+- 教学演示：浏览器里几分钟完成一次小模型训练
 
 ## 场景标签
 
-`教程课程` `模型训练` · 领域:学习与行业
+`模型训练` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Train a ~1M-parameter GPT from random weights in your browser, and watch its poems turn from random characters into 
-> L27: - **Live training**: the loss per step and a smoothed EMA, the validation loss every 50 steps, the random baseline 
-> L99: - **Model** (`src/model.ts`): a decoder-only GPT with pre-LayerNorm, 3 layers, 4 heads, d_model 128, FFN 512, GELU,
+> L40: - **Automatic fallback**: WebGPU, then WebGL, then CPU. Each backend must pass a quick forward/backward self-test b
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d593e1e7159d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7a1e9c7fd76e` · [字段定义](../../DATASET.md)*

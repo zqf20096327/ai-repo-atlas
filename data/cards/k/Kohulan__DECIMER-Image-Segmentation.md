@@ -2,9 +2,9 @@
 
 ⭐ 160 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kohulan/DECIMER-Image-Segmentation) · [官网](https://decimer.ai) · 组织维护
 
-**从科学文献中自动检测并分割化学结构图的深度学习工具**
+**从期刊论文页面自动检测并切分化学结构图**
 
-基于 Mask R-CNN 的开源工具，用于从 PDF、扫描页与位图中检测并提取化学结构 depiction：先由模型生成结构掩码，再经后处理扩展掩码以覆盖完整结构。提供 Python API、命令行脚本与 decimer.ai 网页界面；首次使用时自动下载约 270 MB 权重；支持 GPU 加速批处理，CPU 亦可运行。模型权重 DOI 公开，属于 DECIMER 化学结构识别流水线的分割环节。
+开源深度学习工具，读取现代 PDF、扫描历史页面与位图图像，用 Mask R-CNN 检测每页的化学结构并生成掩码，经掩码扩展后切出结构图像，输出原切图、黑白图与 299×299 归一化图三种版本。切出结果可送入 DECIMER Image Transformer 转为 SMILES 字符串。模型权重约 270 MB，首次使用时自动下载。通过 pip 或 GitHub 源码安装，支持 PDF 逐页流式读取、批量推理与命令行脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Mask R-CNN 实例分割检测化学结构，含掩码扩展后处理
-- 支持 PDF（pypdfium2/可选 PyMuPDF）、扫描页与位图输入
-- 提供 CLI、Python API 与 decimer.ai 网页界面
-- 预训练模型约 270 MB，首次使用时自动下载
+- Mask R-CNN 检测加掩码扩展的两阶段切分流程
+- 读取 PDF、扫描页与图像文件，支持返回边界框与页码
+- 模型权重首次使用自动下载并本地缓存
+- 支持批量推理、页流式读取与检测参数配置
 
 ## 适用场景
 
-- 从期刊论文 PDF 批量提取化学结构图片
-- 数字化扫描的历史化学文献页面
-- 为 OCSR 流水线（如 DECIMER Image Transformer 转 SMILES）提供输入
+- 批量提取论文或专利 PDF 中的化学结构图
+- 为 OCSR 流程准备结构切分输入
+- 处理扫描的历史文献页面中的结构图像
 
 ## 场景标签
 
-`科研工具` `目标检测` · 领域:学习与行业
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L27: > Chemistry has accumulated vast amounts of knowledge about chemical compounds, structures, and properties across c
-> L35: DECIMER Segmentation uses advanced deep learning to:
-> L36: - 🔍 **Detect** chemical structure depictions in scientific publications
+> L24: countless scientific publications. DECIMER Segmentation is the first open-source, deep learning-based tool designed
+> L119: DECIMER Segmentation works in two stages. In the **detection stage**, a Mask R-CNN model looks at the page and mak
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `5537f985d645` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3ee7974d2796` · [字段定义](../../DATASET.md)*

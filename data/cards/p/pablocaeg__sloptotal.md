@@ -1,10 +1,10 @@
 # pablocaeg/sloptotal
 
-⭐ 248 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护 · 中文 README
+⭐ 248 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护
 
-**自托管 AI 生成文本检测服务：23 个引擎并行打分，输出一个校准分**
+**自托管 AI 生成文本检测器：23 个引擎并行打分出校准结果**
 
-以 Docker 镜像或源码运行的自托管检测服务：粘贴文本、上传 PDF/Word/URL，由 23 个独立检测引擎（神经分类器、统计检验、语言学启发式）并行打分，经校准集成输出 0-100 的 overall_score 与各引擎逐项结果。首个启动下载约 10 GB 模型，运行需约 12 GB 内存，无需 GPU、账号或 API key。另提供 MCP server（三个工具）、JSON API、Chrome 扩展，并在 SlopBench 公开基准上发布准确率数据与已知失效情况（非母语写作者误报、约 80 词以下弱信号等）。
+自托管 Web 服务与 API：粘贴文本、上传 PDF/Word 或给 URL，23 个独立检测引擎（DeBERTa/RoBERTa 分类器、Binoculars、Fast-DetectGPT、GLTR、困惑度与启发式）并行打分，校准集成输出 0-100 分与逐引擎结果，并附逐段热图。所有精度数字基于公开 SlopBench 基准（1,626 人类文本+1,626 AI 文本）。本地运行数据不出机器，无需 GPU、账号或 API key；约 80 词以下为弱信号，非母语写作者误报率较高。面向需要私有化 AI 内容检测的个人与团队。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 23/24 个检测引擎并行打分，校准集成输出可逐引擎核查
-- 提供 MCP server（analyze_text/analyze_url/check_website_builder），可接入 Claude Code、Cursor、VS Code
-- SlopBench 公开基准：1,626 人类文本 + 1,626 AI 文本，附语料与逐样本分数
-- 网站检测：识别 Lovable、v0、Bolt 等 AI 应用构建器留下的指纹
+- 23 个引擎并行检测，逐引擎结果可查，校准集成输出单一分数
+- SlopBench 公开基准实测精度（AUC 0.942，附语料与原始逐样本分数）
+- 支持文本、URL 与 .pdf/.docx/.txt/.md 上传，提供逐段热图 API
+- 提供 MCP server（analyze_text 等 3 个工具）与 Python/Node/Go/Ruby 客户端示例
 
 ## 适用场景
 
-- 在本地或自己服务器上批量检测文本是否为 AI 生成
-- 通过 MCP 工具让 AI agent 调用文本/URL 检测
-- 检查一个网站是否由 AI 应用构建器（vibe-coded）生成
-- 为检测研究复现基准数据（语料与逐样本分数公开）
+- 在本地或自有服务器上检测文本是否为 AI 生成，不把内容发给第三方
+- 检查某个网页是否由 Lovable、v0、Bolt 等 AI 应用构建器生成
+- 通过 API 批量扫描短句或 URL 列表，对内容做逐段热图分析
+- 作为 MCP 工具接入 Claude Code、Cursor 等客户端供 agent 调用
 
 ## 场景标签
 
- · 领域:AI 内容检测/文本分析
+ · 领域:内容安全/AI 生成内容检测
 
 ## 证据(README 行号)
 
 > L17: give it a URL. Twenty-three independent AI detectors (neural classifiers,
-> L29: **Try it:** sloptotal.com · **Run locally:** `docker run -d --name sloptotal -p 8000:8000 -v sloptotal-models:/app/
-> L154: - **CPU-only is fine.** Auto-detects your hardware; a GPU is optional. Loaded
+> L20: engine. It runs on your own CPU, so nothing you scan leaves your machine.
+> L22: It is a free, self-hosted, open-source alternative to hosted AI content
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `24f4b3dfac49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `660b69fd9919` · [字段定义](../../DATASET.md)*

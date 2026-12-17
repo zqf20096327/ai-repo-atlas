@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
 
-**为 Plex 每个用户生成私人推荐行的 Docker 应用**
+**为每个 Plex 用户生成私有个性化推荐行的自托管工具**
 
-为 Plex 服务器上的每个账户生成个性化推荐行（Picked for You、Because you watched、季节/主题行等），基于各自的观看历史，通过标签和分享过滤器对其他用户隐藏。AI 为可选组件，可用于网页搜索和描述式主题行，也可经 Ollama 或 LM Studio 使用本地模型；无 AI 时仍可运行。单个 Docker 容器部署，支持 amd64/arm64 和 Unraid，需 Plex Pass 管理员账户与 TMDB API key。可通过 MCP 让 AI 助手管理，支持 Radarr/Overseerr 等请求联动。
+面向 Plex 媒体服务器的自托管推荐工具：基于每个用户自己的观看历史与库内容生成 Picked for You、Because you watched、节日/主题行等七类推荐行，通过共享过滤器对其他用户隐藏。以单个 Docker 容器运行，需要 Plex Pass、TMDB API key；AI（Claude/GPT/Gemini/本地模型）为可选项，无 AI 也可工作。可对接 Radarr/Sonarr/Overseerr 发起补片请求，并提供仪表盘与 dry-run 安全模式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六种推荐行，各带独立受众与排期，仅对对应账户可见
-- 可无 AI 运行；AI 用于网页搜索找新片和一句话生成主题行
-- 通过标签与分享过滤器实现按用户隔离，卸载时还原原始过滤器
-- Dry-run 安全模式预览变更；AI 助手可经 MCP 管理
+- 七类推荐行，按用户与时间表独立配置，他人不可见
+- AI 可选：支持 Claude、GPT、Gemini 及 Ollama/LM Studio 本地模型
+- 卸载可还原原始共享过滤器，仅改动 shortlist_* 集合
+- AI 助手可经 MCP 查看或管理 Shortlist，敏感变更需人工批准
 
 ## 适用场景
 
-- 家庭/朋友共用的 Plex 服务器给每人提供个性化推荐行
-- 节假日自动上线圣诞、万圣节等季节性片单并在节后隐藏
-- 把推荐中缺失的影片自动发给 Radarr/Overseerr 请求下载
+- 家庭 Plex 服务器给每个成员展示专属推荐
+- 自动生成万圣节/圣诞等节日主题推荐行
+- 推荐里缺的片子自动发给 Radarr/Sonarr 补充
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L17:  One Docker container. AI optional.
 > L44: - **AI (optional):** Claude, GPT, Gemini, or a local model through Ollama or LM Studio.
-> L74: - Works without AI. Add a key for web search that finds new
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d27349062bce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `698a6c02a9bf` · [字段定义](../../DATASET.md)*

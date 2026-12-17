@@ -2,9 +2,9 @@
 
 ⭐ 161 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zoonk/zoonk) · [官网](https://zoonk.com) · 组织维护
 
-**把学习目标转为每日学习计划的 AI 应用**
+**把学习目标转化为每日学习计划与课程的 AI 应用**
 
-Zoonk 是一个 Web 应用：用户用自己的话描述目标，应用据此生成到截止日期为止的每日学习计划，包含课程、练习与复习内容。仓库以 monorepo 形式提供，需本地运行 Node.js v26、pnpm v12 与 PostgreSQL v18；生成类功能经由 AI Gateway，可用 Zoonk 的 Vercel 团队账号或自设 AI_GATEWAY_API_KEY 启用，未配置的服务保持关闭且无需环境变量。README 面向自托管与贡献场景，提供开发、测试、E2E、i18n 等脚本，并支持 Codex/T3 Code/Claude Code 的 git worktree 自动设置。
+用户用自然语言描述学习目标，应用按截止日期生成逐日计划，包含课程、练习与复习内容；生成类功能通过 Vercel AI Gateway 调用，可使用 Zoonk 团队通道或自行配置 AI_GATEWAY_API_KEY。仓库为 monorepo 形式的 Web 应用（Next.js + PostgreSQL），README 面向本地开发与贡献者，给出环境要求、数据库初始化、多应用启动、测试与 i18n 流程，未提供面向终端用户的部署安装包。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ Zoonk 是一个 Web 应用：用户用自己的话描述目标，应用据此生
 
 ## 能力要点
 
-- 按用户目标生成含课程、练习、复习的每日计划
-- 生成类功能走 AI Gateway，可用自有 AI_GATEWAY_API_KEY 接入
-- 无需环境变量即可本地运行，未配置服务自动关闭
-- 提供 pnpm 脚本覆盖 lint、typecheck、单元与 E2E 测试、i18n
+- 自然语言目标生成逐日学习计划（课程/练习/复习）
+- 生成内容经由 Vercel AI Gateway，支持自配 AI_GATEWAY_API_KEY
+- pnpm monorepo：本地数据库初始化、E2E 测试、i18n 翻译脚本齐备
+- 为 Codex/T3 Code/Claude Code 等 agent 提供worktree 自动化配置
 
 ## 适用场景
 
-- 为备考或技能学习制定每日学习计划
-- 自托管一个 AI 生成课程的学习应用
-- 为学习内容生成配套练习与复习安排
+- 为自己设定一个学习目标并获得按日推进的计划
+- 本地运行和参与该学习应用的开发
+- 在 PR 上运行预览部署后在手机上验证改动
 
 ## 场景标签
 
- · 领域:教育/学习工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L1: Zoonk logo next to the text: Turn your goal into a daily learning plan.
 > L3:  Tell us your goal in your own words. Zoonk plans every day until your date, with lessons, practice and reviews shap
 > L25: No environment variable is required: the apps use local defaults, sign-in codes land in the local mailbox, and serv
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `b3173f2d7bbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `aa11a5dd293a` · [字段定义](../../DATASET.md)*

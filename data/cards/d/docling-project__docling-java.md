@@ -2,9 +2,9 @@
 
 ⭐ 144 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/docling-project/docling-java) · [官网](https://docling-project.github.io/docling-java/) · 组织维护
 
-**给 Java 开发者的 Docling 文档处理 API**
+**Java 开发者使用的 Docling 文档解析 API**
 
-Docling Java 提供 Java 语言的 API，用于使用 Docling 进行文档解析与转换：支持 PDF、DOCX、PPTX、XLSX、HTML、音视频与图片等多种格式的解析，包含 PDF 版面/表格/公式理解、OCR、ASR 及视觉语言模型支持，输出 Markdown、HTML、DocTags、JSON 等格式。项目由多个 Maven 构件组成，核心 API 面向 Docling Serve 后端交互，另提供 Testcontainers 模块以 Docker 容器方式运行 Docling。由 IBM Research Zurich 的 AI for knowledge 团队发起，MIT 许可。README 未给出完整安装命令，仅指向 Maven 构件与文档。
+为 Java 平台提供的 Docling 访问层，包含多个 Maven 工件：docling-core 处理文档表示数据类型，docling-serve-api 提供与 Docling Serve 后端交互的框架无关 API，docling-serve-client 基于 Java HttpClient 与 Jackson 实现连接端点，docling-testcontainers 以 Docker 容器方式运行 Docling 供测试，docling-bom 统一各工件版本。文档转换需依赖 Docling Serve 后端执行。由 IBM Research Zurich 的 AI for knowledge 团队发起，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Docling Java 提供 Java 语言的 API，用于使用 Docling 进行文档解析
 
 ## 能力要点
 
-- 多格式文档解析：PDF/DOCX/PPTX/XLSX/HTML/音频/图片
-- 高级 PDF 理解（版面、表格、公式）与 OCR 支持
-- docling-serve-client 通过 HttpClient 连接 Docling Serve 端点
-- docling-testcontainers 支持以 Docker 容器运行 Docling
+- 支持解析 PDF、DOCX、PPTX、XLSX、HTML、音频与图像等多种文档格式
+- 提供 DoclingDocument 统一表示格式与 Markdown/HTML/DocTags/JSON 导出
+- 集成 LangChain4j，支持 OCR 与 GraniteDocling 视觉语言模型
+- 提供 Testcontainers 模块以 Docker 运行 Docling
 
 ## 适用场景
 
-- 在 Java 应用中把各类文档转换为 Markdown/JSON 供下游使用
-- 为 RAG 流水线准备文档解析与结构化输出
-- 用 Testcontainers 在测试中以容器方式运行 Docling
+- 在 Java 应用中调用 Docling 将 PDF/DOCX 等文档转为结构化文本
+- 为 RAG 流水线准备文档解析环节
+- 用 Testcontainers 在集成测试中运行 Docling
 
 ## 场景标签
 
-`文档解析` `RAG` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: This is the repository for Docling Java, a Java API for using Docling.
+> L41: - `docling-core`: Java API for working with the data types used by Docling for document representation (see Docling
 > L42: - `docling-serve-api`: Java API for interacting with a Docling Serve backend. It's framework‑agnostic.
-> L80: The project was started by the AI for knowledge team at IBM Research Zurich.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `d5f2b182f9e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ddc5326be300` · [字段定义](../../DATASET.md)*

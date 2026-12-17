@@ -1,10 +1,10 @@
 # Prism-Shadow/model-message-stream-protocol
 
-⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Prism-Shadow/model-message-stream-protocol) · [官网](https://mmsp.penguin.ooo/) · 组织维护 · 中文 README
+⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Prism-Shadow/model-message-stream-protocol) · [官网](https://mmsp.penguin.ooo/) · 组织维护
 
-**为开发者统一 1000+ LLM 接入接口的 SDK，零代码切换并内置追踪**
+**统一的 LLM 接入 SDK：一套接口调用多厂商模型并内置追踪**
 
-MMSP 是 Python 与 TypeScript 双语言的 LLM 接入 SDK，核心类 AutoLLMClient 通过统一消息格式（UniMessage）与流式事件语法（UniEvent）屏蔽各厂商 API 差异，切换模型只需改模型 id。提供官方客户端（读取各厂商环境变量密钥）与通用协议客户端（OpenAI Chat/Responses、Anthropic Messages 等）两类 client_type，内置模型注册表可查询变体、供应商与价格（支持 USD/CNY）。通过单一 trace_id 参数提供执行追踪；流式输出以 delta 事件加唯一 stop 事件（携带 usage 与 finish_reason）组织，token 用量拆分为缓存、提示、思考、回答四项。0.5.0 前的消息类型将在 0.6.0 后停止接受。
+MMSP 提供 Python 与 TypeScript SDK，通过统一的 UniConfig/UniMessage/UniEvent 消息格式与流式语法接入多家模型厂商，模型切换零代码改动。提供 AutoLLMClient 主类，支持有状态/无状态流式调用、多步工具调用中的交错思考处理，以及通过单个 trace_id 参数实现无需数据库的执行追踪。内置模型注册表列出模型变体、厂商与定价，支持自定义兼容端点接入 1000+ 在线与本地模型，并为编码助手提供 SKILL 文件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ MMSP 是 Python 与 TypeScript 双语言的 LLM 接入 SDK，核心类 AutoLLMCl
 
 ## 能力要点
 
-- AutoLLMClient 零代码修改切换不同 LLM，覆盖 12 个模型家族及自定义兼容端点
-- 内置模型注册表，可列出所有变体、供应商与定价（USD/CNY）
-- trace_id 参数即得 LLM 执行追踪，无需数据库
-- 流式协议：delta 事件 + 携带 usage/finish_reason 的 stop 事件，token 用量四项细分
+- AutoLLMClient 零代码切换不同 LLM，支持 12 种 client_type
+- 内置观测：单个 trace_id 参数即可审计 LLM 执行
+- 统一流式协议：delta/stop 事件与 usage_metadata 用量统计
+- 内置模型注册表支持按 CNY/USD 查询模型、厂商与定价
 
 ## 适用场景
 
-- 跨多个 LLM 供应商开发 agent，统一接口减少学习成本
-- 多步工具调用中自动处理交错思考，避免性能退化
-- 调试与审计 LLM 执行过程时按 trace_id 追踪
-- 通过通用协议客户端接入任意 OpenAI/Anthropic 兼容端点
+- 在同一套代码中跨多家厂商调用 LLM 并随时切换模型
+- 为跨模型 agent 开发提供统一消息与流式接口
+- 给 LLM 调用加上 trace_id 做调试与审计追踪
+- 让编码助手按 SKILL 文件正确使用该 SDK 生成代码
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: MMSP, the Model Message Stream Protocol, takes the per-provider differences off a developer's mind: one message for
 > L38: Switch different LLMs with **zero code changes** and **no performance loss**.
-> L82: |`openai-chat` (`openai`)|OpenAI Chat Completions (most gateways, SiliconFlow, vLLM)|`OPENAI_API_KEY`, `OPENAI_BASE
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0c3f09fe4bbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `10191e6d6a3f` · [字段定义](../../DATASET.md)*

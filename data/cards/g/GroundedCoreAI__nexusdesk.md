@@ -4,7 +4,7 @@
 
 **自托管企业 AI 员工运行平台，首个应用为 AI 客服**
 
-以「AI 员工」为执行单元的开源自托管企业平台：Agent Runtime 提供基于 LangGraph 的 ReAct 推理循环、任务状态与执行记录；Harness Engineering 提供权限约束、人机协作与审计边界。首个完整参考应用是 AI 客服，覆盖知识检索、工具调用、工单起草与会话接管。默认部署仅需 PostgreSQL，Quickstart 镜像使用模拟模型，官方声明尚未达到开箱生产就绪。
+以 AI 员工为执行单元的企业级 Agent 平台：Agent Runtime 通过异步 LangGraph ReAct 循环执行推理与工具调用，Harness 工程层提供任务管理、权限约束、人工协作与执行审计；扩展架构覆盖模型网关、知识检索、记忆、渠道接入与开放接口。首个完整参考应用为 AI 客服，覆盖知识问答、工单与人工接管。默认部署仅需 PostgreSQL，运行时默认关键词检索，Milvus 向量检索尚未端到端验证，目前仅支持 Docker Compose，尚非开箱即用的生产就绪状态。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于 LangGraph ReAct 循环的 Agent Runtime，含配置发布回滚与执行记录
-- Harness 工程层提供权限、执行边界、人机协作与审计
-- 模型网关统一管理 Chat/Embedding/Rerank/OCR/语音模型连接
-- 接入 WeCom、微信客服、飞书、钉钉、Slack 等消息平台
+- 异步 LangGraph ReAct 执行循环 + Harness 工程约束（权限/审计/人工协作）
+- 模型网关统一管理 Chat/Embedding/Rerank/OCR/语音模型的连接与版本
+- 单一 Docker 镜像快速演示，默认部署仅需 PostgreSQL
+- 接入 WeCom、微信客服、飞书、钉钉、Slack、Telegram、Discord 等渠道
 
 ## 适用场景
 
-- 自托管搭建企业 AI 客服，接入已有消息渠道
-- 用知识库问答结合工单与人工接管处理客户请求
-- 需要权限与审计边界的 Agent 任务执行场景
+- 自托管搭建企业 AI 客服，接入知识库与业务系统工具
+- 在消息渠道中交付带人工接管与审计的 Agent 能力
+- 统一管理多类模型服务与知识文档版本
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` `模型网关` · 领域:Agent 开发
+`Agent 框架` `聊天机器人` `RAG` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **NexusDesk is an open-source, self-hostable, and extensible enterprise AI operations platform.**
-> L70: |Agent configuration and execution|Configure, publish, and roll back agents; run reasoning and tool calls through a
-> L204: |Model access|Any OpenAI-compatible service; Chat / Embedding / Rerank / OCR / speech|
+> L77: |Agent configuration and execution|Configure, publish, and roll back agents; run reasoning and tool calls through a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `05b4d4784e09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a0752e88c40f` · [字段定义](../../DATASET.md)*

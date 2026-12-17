@@ -1,16 +1,16 @@
 # microsoft/Huabu
 
-⭐ 209 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护
+⭐ 209 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护 · 中文 README
 
-**人机共享无限画布：与自己的 AI agent 共同整理思路**
+**人机共思的无限画布：把笔记文件与 AI 代理放在同一空间**
 
-微软开源的研究性项目，提供一块无限工作面（Space），把想法、文件、开放问题与用户已使用的 agent 放在同一可视界面中跨会话保持可见与关联。采用自带 agent（BYOA）机制：连接 ACP 兼容的 agent harness，保留原有模型访问、认证、工具与权限，无需配置内置模型提供方；应用本身不提供 LLM 服务。支持桌面与 Web 两种运行形态，Web 版可远程访问并支持 Disk/SQLite/PostgreSQL 部署。仓库声明仅供研究与实验用途，桌面安装包尚未发布，需从源码构建。
+Huabu 是微软发布的无限画布工作区，用户与外部 AI 代理在同一 Space 中协作，集中管理笔记、文件、对话与产出结果。核心机制是自带代理（bring your own agents）：连接已有的 Claude、Codex、Gemini、GitHub Copilot 等代理，各代理保留自己的模型、工具与权限；支持草图注释、在画布上直接提问、代理进度可视化。Huabu 本身不提供模型服务，模型费用由代理的提供方收取；支持桌面应用、Web 与服务器多设备访问；定位为研究实验用途，数据存储在用户本地目录，无遥测上报。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自带 agent：连接 ACP 兼容 harness，保留模型访问与权限
-- Space 中拖拽整合多来源的笔记、文档与会话输出
-- AI 辅助组织信息，用户可审查并控制每个提议的变更
-- 桌面与 Web 双形态，Web 支持远程访问与可选 PostgreSQL 部署
+- 自带代理机制：连接已有代理，保留其模型、工具与权限
+- 无限画布上对笔记、图片、PDF、网页与 AI 回复做批注
+- 桌面/浏览器/服务器多设备访问同一 Space
+- 本地存储 Space 数据，凭证经操作系统保护存储加密
 
 ## 适用场景
 
-- 把散落在多个会话中的资料拖进一个 Space 统一梳理
-- 让已有 agent 在看到材料间关系的前提下继续工作
-- 与 agent 协作整理思路并逐项审核其改动
+- 在一张画布上汇总资料并与 AI 代理讨论推进工作
+- 把草图迭代成分镜等可视化素材
+- 在多台设备上访问同一个协作 Space
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12: Huabu gives you an infinite work surface where you and your agents think together. Bring ideas, files, open questio
-> L14: **Bring your own agents.** Huabu is a shared visual interface for the agents you already use. Connect a supported a
-> L64: Huabu does not provide an LLM service as part of the application. Use of a model or external capability may require
+> L15: Huabu is an infinite canvas where you and your AI agents work side by side. Keep notes, files, conversations, and r
+> L17: **Bring your own agents.** Connect the agents you already use. They keep their own models, tools, and permissions.
+> L63: Huabu is released for research and experimental use. AI-generated output may be inaccurate, incomplete, biased, or 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `04982839e185` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `85858203f0c2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 122 · Rust · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护
 
-**面向投资者的本地优先 AI 投研桌面应用**
+**本地优先的投资研究 AI Agent 桌面应用**
 
-一个运行在用户机器上的自主投研 Agent，覆盖美股、韩股及全球市场研究。核心机制包括三类持久记忆（Sources 保留引用原文、World 时序知识图谱、Lens 方法页），对答案中的每个数字自动与来源段落或本地离线 Python 计算核对并内联标记差异。支持并行研究会话、定时简报与零 AI 阈值检查，数据连接均为只读，无券商下单能力。模型接入采用自带账号/API key/本地模型方式，无遥测与云同步。声明仅为研究软件，不构成投资建议。
+面向个人投资者的自主投资研究桌面 Agent：跨全球市场检索公开资料，将每个数字回链到来源段落或本地离线 Python 计算，并在后台把证据沉淀为三类持久记忆（Sources、World 时序知识图谱、Lens 方法页）。数据与密钥全部留在本机，无遥测，用户自带 AI 订阅、API key 或本地模型。提供 macOS（Apple Silicon）与 Windows 安装包，仅作研究用途、不含交易执行能力，许可证为 AGPL-3.0-only。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Sources/World/Lens 三层持久记忆，跨会话累积研究结论
-- 答案数字自动与来源或离线 WASI Python 计算核对并标记差异
-- 并行研究会话与定时简报/检查/学习程序
-- 自带 AI 接入：订阅账号、API key、20+ 供应商及本地模型
+- Sources/World/Lens 三层持久记忆，支持方法自动归纳与修订历史
+- 数字逐项核验并内联标记差异，run_python 在离线 WASI 沙箱运行
+- 并行 Research Session、定时简报与零 AI 阈值检查
+- 本地优先：OS 凭据存储、零遥测、自带 AI 账户或本地模型
 
 ## 适用场景
 
-- 持续跟踪公司基本面并保留每条结论的证据链
-- 对财报数字做自动核验与离线计算
-- 配置晨间/晚间自动简报与事实变动监控
-- 美股与韩股市场的本地化投资研究
+- 跟踪全球上市公司财报并自动沉淀研究笔记
+- 对回答中的财务数字做来源核验与离线计算
+- 设置定时简报与事实变更监控
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **An autonomous, local-first AI investing agent that continuously learns on its own.**
-> L7: Loupist runs on your machine, researches US, Korean, and global markets, checks every figure against its source, and
-> L32: |**Numbers**|Unverified figures in prose|Checks every figure against its source passage or offline Python calculati
+> L7: Loupist runs on your machine, researches global markets, checks every figure against its source, and compounds what 
+> L89: Connect what you already use and pick the model per conversation:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4bc1adebc261` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3aebde76144c` · [字段定义](../../DATASET.md)*

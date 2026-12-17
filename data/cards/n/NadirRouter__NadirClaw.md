@@ -2,9 +2,9 @@
 
 ⭐ 664 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
 
-**自托管 LLM 路由器：简单提示走便宜模型以降低成本**
+**自托管 LLM 路由器：按提示复杂度分流降本**
 
-本地运行的 OpenAI 兼容代理，把每个提示先路由到能可靠回答的最便宜模型，用规则启发式验证器对回答打分，低于阈值（τ=0.80）时自动升级到更强模型，并按基线记录每次请求的节省额。功能含三级路由、N 级 YAML 配置、回退链、上下文压缩、成本跟踪与流式支持。以 pip 包提供，PolyForm Noncommercial 1.0.0 许可，商用途径为同团队的托管版 Nadir。面向希望降低 API 成本的个人开发者与自托管用户。
+自托管的 OpenAI 兼容代理，本地监听 8856 端口。机制为三步级联：约 10ms 嵌入分类器预测可胜任的最小模型并优先路由；规则式启发验证器对低成本回答评分（拒绝/截断/JSON 失败）；低于 τ=0.80 阈值时自动升级到下一档模型。附带成本追踪 CLI、上下文压缩、回退链、会话模型固定与 SSE 流式支持。面向个人开发者自托管使用；商用需通过官网获取商业许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Route-Verify-Escalate 三步级联：~10ms 嵌入分类器选最小可用模型，验证不达标自动升级
-- OpenAI 兼容 drop-in 代理，兼容 Claude Code/Cursor/Codex 等客户端
-- 可插拔分类器（centroid/DistilBERT/Laya）与声明式 YAML 级联规则热加载
-- 上下文压缩、回退链、模型别名、会话持久化与成本节省 CLI
+- Route-Verify-Escalate 级联：便宜模型先行，评分不足自动升级
+- OpenAI 兼容 drop-in 代理，适配 Claude Code、Cursor、Codex 等客户端
+- 三级/N 级 YAML 路由配置、可插拔分类器与级联规则引擎
+- 本地运行，API key 不离开本机，附带 savings CLI 成本追踪
 
 ## 适用场景
 
-- 在 Claude Code/Cursor 等编码工具前接入代理，把简单提示分流到便宜模型以降低 API 开销
-- 自托管部署，API key 不离开本机，直接路由到各提供商
-- 为多模型配置设置简单/中间/复杂三级与回退链
-- 通过 savings CLI 跟踪路由节省额与预算告警
+- 让简单编码请求走廉价或本地模型，复杂请求走高端模型以降低 API 开销
+- 为 Claude Code/Codex/Cursor 等工具接入统一的本地路由代理
+- 需要模型故障时自动回退链与每请求成本统计
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12:  NadirClaw is the source-available, self-hosted core of Nadir (getnadir.com), the hosted LLM router built by the sa
+> L8:  NadirClaw routes every prompt to the cheapest model that can reliably answer, verifies the
+> L39: - **Drop-in proxy** — works with any OpenAI-compatible tool
 > L44: > **Your keys. Your models. No middleman.** NadirClaw runs locally and routes directly to providers. No third-party
-> L52: 1. **Route** — a ~10ms embedding classifier predicts the *smallest* model likely to answer and sends the prompt the
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7041df9849b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8bee5abf6cc8` · [字段定义](../../DATASET.md)*

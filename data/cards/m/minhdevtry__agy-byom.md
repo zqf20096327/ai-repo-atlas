@@ -1,10 +1,10 @@
 # minhdevtry/agy-byom
 
-⭐ 175 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://www.npmjs.com/package/agy-byom) · 个人维护
+⭐ 175 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://www.npmjs.com/package/agy-byom) · 个人维护 · 中文 README
 
-**向 Google Antigravity 接入自定义模型密钥的本地网关**
+**把自有模型/订阅接入 Google Antigravity 的本地网关插件**
 
-以本地回环网关加 sidecar 插件形式运行，将用户自有的 API 密钥、本地 LLM 与 ChatGPT 订阅账户接入官方 Google Antigravity App 2.0/IDE/CLI，使自定义模型出现在模型选择器、Orchestrator/Executor 与 /swarm 中。支持 Anthropic Messages、OpenAI Chat Completions 与 Responses API 协议，自动探测 Ollama/LM Studio/vLLM/llama.cpp 本地服务，提供 5 页 BYOM Studio 管理面板与 CLI。不修改 Antigravity 二进制与 app.asar，流量留在 127.0.0.1:24180，不读取 Google OAuth 令牌。提供安装脚本下载二进制并以 systemd/LaunchAgent/Startup 注册后台服务。
+agy-byom 以官方 sidecar 插件方式为 Google Antigravity（App/IDE/CLI）提供本地网关，运行在 127.0.0.1:24180，将用户的 API key 或订阅（ChatGPT 多账号池、Kiro、Anthropic、OpenAI/Anthropic 兼容端点）以及本地运行时引入模型选择器、Orchestrator 与 /swarm。不修改 Antigravity 应用文件，不读取 Google OAuth token；提供 verify/fix/report 自检链路、BYOM Studio 配置界面，并可解锁免费档位的 Orchestrator（默认关闭）。支持 Linux/macOS/Windows。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制网关覆盖 Antigravity App 2.0、IDE 与 CLI，零补丁接入
-- 多账户 ChatGPT OAuth 池轮换、429 冷却与实时配额条
-- 自动探测 Ollama / LM Studio / vLLM / llama.cpp 本地运行时
-- 支持 9 种 subagent 路由与 thinking efforts 的 BySubagent 配置
+- 本地网关接入 OpenAI/Anthropic 兼容 API、ChatGPT 订阅多账号池与本地运行时
+- 不 patch 应用文件、仅监听 127.0.0.1:24180，随 Antigravity 更新保持可用
+- verify/doctor/fix/report 全链路自检与修复
+- 可用自有模型解锁 Orchestrator 与 /swarm（默认关闭）
 
 ## 适用场景
 
-- 用自己的 API 密钥或本地模型在 Antigravity 中替代/补充官方模型额度
-- 把多个 ChatGPT 订阅账户组成池并查看各账户实时配额
-- 在 Antigravity 的 /swarm 中混用 BYOM 与原生模型
+- 在 Antigravity 模型选择器中使用自己的 API key 或 ChatGPT 订阅
+- 让 Orchestrator//swarm 跑在自有模型上而不占 Google 配额
+- 接入 Ollama 等本地模型到 Antigravity
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: A local gateway and Antigravity sidecar plugin by minhdevtry that runs your own API keys, local LLMs (Ollama, LM St
-> L40: - **Any provider protocol:** Anthropic Messages (`/v1/messages`, sliding prompt-cache breakpoints, adaptive thinkin
-> L99:  - **Add API provider:** choose a preset (OpenAI, OpenAI Responses, Anthropic, OpenRouter, DeepSeek, Groq, Together
+> L57: **agy-byom is a plugin for Antigravity**, used the official way as a sidecar plugin. It runs a local gateway that b
+> L71: |**Unlock Orchestrator and `/swarm`, even on free tiers**|Adds an Orchestrator backed by your own models, so Orches
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8ec6e2c3e42c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a4936740268e` · [字段定义](../../DATASET.md)*

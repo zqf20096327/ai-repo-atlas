@@ -2,16 +2,16 @@
 
 ⭐ 158 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
 
-**Ghidra 本地 LLM 类型恢复插件，agent 可经 MCP 查询结构体**
+**逆向工程师用本地 LLM 在 Ghidra 恢复剥离二进制的 C/C++ 类型**
 
-面向逆向工程工作流的 Ghidra 插件与 CLI：本地运行 1.7B 模型（经 llama.cpp/llama-server），从剥离符号的二进制反编译代码中恢复 C/C++ 类型，将结构体应用回 Ghidra，并跨函数拼接共享布局（stitch）。恢复的类型可保存为计划，编码 agent 通过 MCP 的四工具接口查询结构体信息。类型恢复步骤无需 API key 或云端令牌；模型权重首次启动时下载并校验 SHA-256。类型结果为预测，README 要求人工核对；32 位 x86 上置信度估计可靠性较低，Rust/Go 二进制有特殊处理逻辑。
+面向 Ghidra 逆向工作流的类型恢复工具：插件提取反编译代码、内存访问与调用关系，静态证据标记器抽取指针/API/vtable 线索，本地 1.7B 模型（1.16 GiB 量化权重）生成锁定到观测偏移的约束 JSON patch，跨函数两遍插值合并结构体。支持 x64/x86/ARM/MIPS/PowerPC/RISC-V 与 Rust。通过 MCP 可从编程 agent 查询已保存的结构体；推理无需 API key 或云端。需要 Python 3.12+、Ghidra 12.2 与 llama-server；模型权重许可证与源码（MIT）不同。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地 1.7B 模型做类型恢复，该步骤无需 API key 或云端令牌
-- MCP server 提供 4 个工具，供编码 agent 查询已保存的结构体
-- Ghidra 插件 + headless CLI（sweep）两种使用方式，跨函数拼接共享结构
-- 首次下载模型权重并校验 SHA-256，支持离线运行
+- 本地 1.7B 量化模型执行类型/指针/vtable 恢复，无需 API key
+- Ghidra 插件右键应用结构体，Sweep & Stitch 跨函数恢复共享结构
+- MCP server 暴露四工具，供编程 agent 查询保存的结构体
+- 覆盖 x64 至 RISC-V 等多架构，附带基准测试与置信度阈值机制
 
 ## 适用场景
 
-- 逆向剥离符号的二进制时恢复函数参数与结构体字段
-- 在编码 agent 对话中查询已恢复类型并让 agent 解释字段用途
-- 对二进制做批量 headless 类型分析并输出 JSON 结果
+- 在 Ghidra 中恢复被剥离二进制的函数参数与结构体字段
+- 通过编程 agent 查询和追踪二进制中结构体的使用位置
+- 离线环境下做本地二进制分析而不上传代码
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: TypePatch turns stripped binaries into C structs you can inspect in Ghidra or query from your coding agent over MCP.
-> L115: The Ghidra plugin extracts decompiled code, memory accesses and call relationships. The model proposes a JSON patc
+> L45: You need **Python 3.12+**, **Ghidra 12.2** with **JDK 25**, and llama.cpp with `llama-server` on your `PATH` (or se
+> L106: The Ghidra plugin extracts decompiled code, memory accesses, and call relationships. A deterministic static eviden
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c3960d290524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b53d9cfb98e` · [字段定义](../../DATASET.md)*

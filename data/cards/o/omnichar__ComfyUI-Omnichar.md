@@ -2,9 +2,9 @@
 
 ⭐ 147 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/omnichar/ComfyUI-Omnichar) · [官网](https://www.omnichar.org) · 组织维护
 
-**ComfyUI 节点：跨模型保持角色一致的 .char 角色文件**
+**ComfyUI 自定义节点：把角色打包为 .char 文件实现跨模型一致角色**
 
-ComfyUI 的 .char 格式官方集成插件：把角色的参考图、锁定描述、训练好的 LoRA 与语音片段封装为单个 .char 文件，通过 Encode/Decode Character 等节点在 FLUX.2 dev、klein 9B/4B、MiniMax H3、Krea 2 等模型间复用，保持同一角色的脸、身体、服装与声音一致。支持参考图编号槽位、conditioning 直出、参考 latent 接线、带许可密钥的授权角色。需 ComfyUI 与 Python 3.10+，以 git clone 源码方式安装；另提供独立 omnichar-sdk Python 包。
+ComfyUI 官方 OmniChar 自定义节点，将角色的参考图像、锁定描述、训练好的 LoRA 与语音片段打包为 .char 文件，供 FLUX.2 Klein、Krea 2、MiniMax H3 等模型在多次生成中保持同一角色。提供 Encode/Load/Decode Character、Apply Character LoRA 等 8 个节点，支持按模型架构选择参考集、语音按对话自动发送；配套 omnichar-sdk Python 库供 ComfyUI 之外集成。运行需 ComfyUI 与 Python 3.10+，角色 LoRA 训练在 OmniChar Studio/Cloud 完成。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ ComfyUI 的 .char 格式官方集成插件：把角色的参考图、锁定描�
 
 ## 能力要点
 
-- .char 文件封装参考图、描述、LoRA 与语音，跨模型复用
-- 支持批量参考与编号槽位参考、参考图顺序保持
-- 语音片段随对话提示词自动发送至 MiniMax H3
-- 独立的 omnichar-sdk Python 包，可在 ComfyUI 之外读取 .char
+- .char 文件统一承载参考图像、描述、LoRA 与语音
+- 8 个节点覆盖角色编码、加载、解码与 LoRA 应用
+- 按模型架构（flux2-klein 等）切换参考图集合
+- omnichar-sdk 独立 Python 库可在 ComfyUI 外读取 .char
 
 ## 适用场景
 
-- 在多个生成模型中保持同一角色的外观一致
-- 从脸部/身体/服装参考图构建可移植的角色文件
-- 生成带角色固定声音的对话视频
-- 在 ComfyUI 中使用 Omnichar Cloud 授权的角色文件
+- 在 ComfyUI 工作流中跨镜头保持同一角色的脸型、服装与体型
+- 用参考图生成角色图像与带语音的对口型视频
+- 在自己的 GPU 或云上训练角色 LoRA 后于工作流中调用
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ ComfyUI 的 .char 格式官方集成插件：把角色的参考图、锁定描�
 
 ## 证据(README 行号)
 
-> L5: Official `.char` integration for ComfyUI. Build a character once and keep the same face, body,
-> L43: - ComfyUI
+> L5: The official ComfyUI custom node for character consistency. Build a character once as a `.char`
+> L29: on your own GPU or OmniChar Cloud. The same file then feeds FLUX.2,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5175c3acced3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `87cfbb5a0792` · [字段定义](../../DATASET.md)*

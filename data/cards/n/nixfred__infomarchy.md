@@ -2,43 +2,44 @@
 
 ⭐ 150 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
 
-**把 Linux 壁纸变成显示本机 AI agent 会话的信息面板**
+**把 Omarchy 桌面壁纸变成实时 AI 代理会话监控仪表盘**
 
-Omarchy（Hyprland/Quickshell）插件，将桌面壁纸变为信息面板：从 /proc 检测本机运行的 AI agent（Claude Code、Codex、Cursor、Grok、Ollama 等），每 agent 一张卡片，显示项目、时长、pid、当前话题摘要；另有 7 天使用热力图、用量限额、近期任务与机器统计。无需 agent 侧 hook，主题跟随当前桌面；点击卡片可聚焦对应终端或复用器窗口，支持 STALE 会话的停止/结束操作。技术栈为 bun + Quickshell，MIT 许可。
+一个 Omarchy 桌面插件，通过 Quickshell 在 Hyprland 桌面壁纸上绘制可点击的信息面板：从 /proc 检测本机正在运行的 AI 代理（Claude Code、Codex、Grok、Cursor、Ollama 等），显示会话状态、7 天热力图、用量限额、最近任务与机器统计。无需代理端配置；支持点击聚焦对应终端、右键停止僵尸会话、静默会话分组；可选加载本地 Ollama 模型优化会话摘要措辞，但不会自动加载模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 /proc 检测 13 种 AI agent 会话，无需 agent 侧配置
-- 卡片显示项目、目录、运行时长、pid 与会话话题摘要
-- 支持 Claude Code 后台会话的 stop/attach 与 tmux/Herdr/Boomux 内跳转
-- 7 天热力图、用量限额、近期任务与机器统计卡片
+- 从 /proc 检测 13 种 AI 代理会话，无需代理端钩子或配置
+- 支持 tmux/Herdr/Boomux 多路复用器内点击跳转会话
+- STALE 标记与右键停止/终止（二次确认）僵尸会话管理
+- 按提供方对静默会话自动分组，配置持久化于 dashboard.json
 
 ## 适用场景
 
-- 在一台机器上并行跑多个 AI 编码 agent，想一眼看到谁在干活
-- 监控本周用量限额是否接近上限
-- 发现并清理长时间闲置的后台 agent 会话
+- 在一台机器上同时跑多个终端 AI 代理时统一查看状态与耗时
+- 发现并清理后台遗留的僵尸 AI 会话
+- 查看 7 天使用热力图与订阅限额余量
 
 ## 场景标签
 
- · 领域:桌面工具/开发效率
+ · 领域:桌面工具/开发监控
 
 ## 证据(README 行号)
 
 > L7:  Omarchy plugin
 > L31: One card per running agent — **Claude Code, Codex, Cursor, Grok, Grok Bot, Gemini, Hermes, opencode, Pi, Oh My Pi, 
+> L23: Infomarchy puts all of it on the one surface you always have open and never use: **the wallpaper.** It's not a widg
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e14d93730a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f7eaea6123c8` · [字段定义](../../DATASET.md)*

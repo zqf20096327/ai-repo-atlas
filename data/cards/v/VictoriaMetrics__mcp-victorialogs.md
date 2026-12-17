@@ -2,9 +2,9 @@
 
 ⭐ 116 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/VictoriaMetrics/mcp-victorialogs) · [官网](https://victoriametrics.com/) · 组织维护
 
-**VictoriaLogs 的 MCP 服务器：让 AI 客户端查询和调试日志**
+**为 VictoriaLogs 提供 MCP 协议接入的服务器**
 
-为 VictoriaLogs 实现的 Model Context Protocol 服务器，向 AI 客户端暴露 VictoriaLogs 的只读 API：查询与浏览日志、查看实例参数、列出流与字段、以指标形式返回日志统计，并内置可离线搜索的文档。支持 stdio/SSE/Streamable HTTP 三种传输模式，可接入 VictoriaMetrics Cloud 部署，提供环境变量配置、Prometheus 指标、健康检查与 Bearer 认证，并给出 Cursor、Claude Desktop、Claude Code、Codex 等客户端的接入配置。要求已有 VictoriaLogs 实例或云账户。
+VictoriaLogs 的 Model Context Protocol 服务器实现，向 MCP 客户端暴露 VictoriaLogs 的只读 API，覆盖日志查询、实例参数查看、流/字段列举、统计查询等 Web UI 中的功能，并内嵌可离线检索的 VictoriaLogs 文档。支持 stdio、SSE、Streamable HTTP 三种传输模式，可对接 VictoriaMetrics Cloud 部署，提供 Prometheus 格式指标与健康检查端点。由 VictoriaMetrics 团队维护，README 提示响应质量取决于所用客户端与模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 暴露 VictoriaLogs 几乎全部只读 API（查询日志、字段、流、统计指标）
-- 内置最新文档并可离线搜索
-- 支持 stdio/sse/http 三种传输模式与 Helm 部署
-- 提供根端点工具检查页、Prometheus 指标与健康检查端点
+- 暴露 VictoriaLogs 几乎全部只读 API（查询日志、流/字段列举、统计指标）
+- 内嵌最新文档，支持无联网的文档搜索
+- 支持 stdio/SSE/Streamable HTTP 三种模式及 Docker、Helm 部署
+- 可对接 VictoriaMetrics Cloud 的 VictoriaLogs 部署
 
 ## 适用场景
 
-- 在 Claude Desktop / Cursor 里用自然语言查询和分析 VictoriaLogs 日志
-- 让 AI 客户端辅助排查 VictoriaLogs 实例的观测与调试任务
-- 结合其他 observability MCP 服务器组合使用
+- 在 Cursor 或 Claude Desktop 中用自然语言查询和分析 VictoriaLogs 日志
+- 结合日志工具与文档搜索排查 VictoriaLogs 实例问题
+- 将日志观测能力集成到 MCP 客户端自动化流程中
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b1969711a73e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `aa4125a6f420` · [字段定义](../../DATASET.md)*

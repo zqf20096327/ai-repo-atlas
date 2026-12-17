@@ -2,9 +2,9 @@
 
 ⭐ 134 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/flagdizero/jenny-android-ai-agent) · [官网](https://jenny.flagdizero.com) · 个人维护
 
-**本地优先的 Android 个人 AI agent：常驻手机、离线可用**
+**Android 本地优先个人 AI agent：持久记忆、定时自主任务、自写 mini-app**
 
-以 Android 应用形式提供的个人 AI agent，内嵌 CPython 3.11 运行时，以前台服务常驻运行。提供设备端持久记忆（对话蒸馏为结构化 Markdown）、定时自主任务与主动消息、自写 mini-app 并装入应用格、Markdown wiki 编译，并可注册为 HOME 活动充当启动器。数据留在设备，通过 BYOK 接入 40+ 提供商，或指向本地模型实现全离线。仅提供侧载 APK 或源码构建，AGPL-3.0，个人项目，无商店渠道与自动更新。
+带嵌入式 Python 运行时的 Android 应用，注册为 HOME activity 可充当桌面启动器，前台服务支撑屏幕关闭时的定时与主动消息。功能包括设备端永久记忆（Markdown 存储、14 天可撤销）、wiki 编译、自写 Android mini-app、操控其他应用、Telegram 桥（默认关闭）。AGPL-3.0，仅侧载安装，作者单人维护、自述非消费级成品，安全限制（python_exec 非沙箱、密钥明文）在 README 中逐条列出。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 设备端持久记忆：后台将对话蒸馏为结构化 Markdown，存于本地
-- 定时任务与主动消息，息屏时也可触发并先行发消息
-- 按描述自写 Android mini-app，其操作可被 agent 通过 use_app 工具调用
-- BYOK 支持 40+ 提供商，或接 Ollama/LM Studio 全离线运行
+- 40+ 模型提供商 BYOK，或指向 Ollama/LM Studio 实现全离线
+- 设备端永久记忆与自动整理，14 天可撤销
+- 自写 Android mini-app，密钥存于模型不可读的独立 keyring
+- Web UI 默认仅 loopback，8 类出站连接逐条披露
 
 ## 适用场景
 
-- 在个人手机上运行不依赖云服务的 AI 助手
-- 让 agent 按计划自动完成总结、提醒等周期性任务
-- 用聊天描述并生成记录植物状态之类的小工具
-- 把首页替换为对话式启动器
+- 在手机上离线运行个人 AI agent，数据不出设备
+- 用自然语言让 agent 代写小工具并定时执行
+- 把对话界面当作 Android 桌面使用
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: Jenny — a local-first personal AI agent that lives on your Android phone
 > L25: ## An AI agent that runs on your phone, not in someone's cloud
-> L47: - **The model provider is your choice, and it is optional.** Point Jenny at Ollama or
-> L57: **🧠 Permanent on-device memory.** Every couple of hours a background pass replays the recent
+> L83: **🛠️ It writes its own Android mini-apps.** Describe one in chat — "something to track my
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `95b85bc84d3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7898101dce87` · [字段定义](../../DATASET.md)*

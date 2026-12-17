@@ -2,9 +2,9 @@
 
 ⭐ 145 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mugar123/papertok) · [官网](https://papertok.app) · 个人维护
 
-**面向研究者的个性化论文发现信息流应用**
+**个性化学术论文滚动推荐流：发现、分级解读、收藏管理**
 
-PaperTok 是一个可滚动的个性化科学论文信息流：用户选择领域与主题，应用从 arXiv、OpenAlex、PubMed、OpenReview、Hugging Face 等来源聚合论文记录，结合兴趣、关注与阅读互动生成 For you 推荐，并提供搜索、关注实体、相似论文、引用图谱（可导出 BibTeX）、阅读列表、BibTeX/RIS 导出、每周邮件更新与大学图书馆访问校验。对支持全文的论文提供三个级别的 AI 摘要（Beginner/University/Researcher），AI 内容明确标注且不替代原文；全文不可得或达到用量上限时解释可能不可用。前端 React+Vite，API 为 Cloudflare Worker，认证与用户数据用 Firebase。
+一个开源的个性化论文发现应用：用户选择学科与主题后获得可滚动刷读的推荐流，支持检索论文/作者/机构、关注实体、相似论文与引文图谱浏览、阅读列表管理及 BibTeX/RIS 导出。数据源聚合 arXiv、OpenAlex、PubMed、OpenReview 等。阅读侧提供原文访问与三级 AI 释义（Beginner/University/Researcher），标注为改写不替代原文；可验证大学邮箱以检测图书馆访问途径。前端 React+Vite，API 为 Cloudflare Worker，认证与用户数据用 Firebase。项目仍在活跃开发中。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@ PaperTok 是一个可滚动的个性化科学论文信息流：用户选择领�
 
 ## 能力要点
 
-- 聚合 arXiv/OpenAlex/PubMed/OpenReview/Hugging Face 等来源的论文记录
-- 三级 AI 摘要（Beginner/University/Researcher）与选段解释，标注为改写且不替代原文
-- 引用图谱、相似论文、BibTeX/RIS 导出与公共/私人阅读列表
-- 大学邮箱验证后经图书馆路由访问文章
+- 个性化推荐流与 For you / Following 双通道
+- 三级 AI 释义（初学者/大学/研究者）与划词解释、高亮笔记
+- 引文图谱与相似论文推荐，可导出 BibTeX
+- 聚合 arXiv/OpenAlex/PubMed/OpenReview/Hugging Face 等数据源
 
 ## 适用场景
 
-- 按兴趣刷论文信息流，发现未知的相关工作
-- 以不同解释深度阅读跨领域论文
-- 管理论文阅读列表并导出参考文献到 Zotero/EndNote/Mendeley
-- 经大学图书馆校验获取付费文章访问
+- 按兴趣刷读并跟踪自己领域的最新论文
+- 以不同深度阅读论文并获得通俗解释
+- 为论文/课程/读书小组建立可分享的阅读清单
+- 检测学校图书馆是否提供某篇文章的访问权限
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`推荐系统` `知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: PaperTok is a scrollable, personalized feed of scientific papers. Start with a field you
 > L78: **Read article → AI summary** opens an AI adaptation of supported full text when
 > L163: Requires **Node 22.18 or later**. The frontend uses React and Vite, the API runs on a
+> L192: This replaces `npm run dev` and requires **firebase-tools and Java 21 or later**. It starts
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2987653ed312` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `29ac159f657d` · [字段定义](../../DATASET.md)*

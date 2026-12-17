@@ -2,15 +2,15 @@
 
 ⭐ 116 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/impossibleG/phorminx) · [官网](phorminx.net) · 个人维护
 
-**本地优先的 Windows 听写与会议转录笔记应用**
+**Windows 本地优先的听写与会议转录、笔记应用**
 
-面向 Windows 10/11 的本地优先应用：按快捷键说话，语音在本机识别并插入当前应用；会议模式同时采集麦克风与电脑音频，逐行转录并可用本地模型添加翻译；另含 Investigations 卡片式研究笔记（本地 OCR 读截图）、Prompts 指令库、库内精确/本地语义搜索、通过 Tor 的点对点消息。格式化由本地 Ollama 模型执行，Ollama 可选，未配置时仅不启用 AI 格式化；另可经 Claude Code/Codex CLI 连接用户自己的 Claude 或 ChatGPT 账户。当前为 alpha 阶段，未 Authenticode 签名。
+面向 Windows 10/11 的本地优先语音应用：Ctrl+Alt+Space 即时听写，Vosk 快速模式与 Whisper 精确模式（可选 Vulkan GPU）本地识别，可选本地 Ollama 模型做多轮格式化、词库纠错与按应用的 profile 配置。会议功能同时采集麦克风与电脑音频转录并本地翻译；另有 Investigations 卡片研究（本地 OCR、带引用的助手回答）、语义搜索、Actions HTTP 发送，以及经 Tor 的点对点消息。识别、格式化、OCR 均在本机运行，音频仅保留在内存。提供 Windows 安装包与源码构建，MIT 许可，当前为 alpha 版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地语音识别双模式：Vosk 快速、Whisper 准确（可选 Vulkan GPU）
-- 本地 Ollama 多轮格式化，含词典纠正人名术语与按应用配置
-- 会议双方音频转录+本地模型逐行翻译，会话可搜索
-- 本地 OCR 截图识别与 Investigations 卡片时间线/图示视图
+- 本地语音识别：Vosk 即时模式与 Whisper 精确模式（可选 Vulkan GPU）
+- 本地 Ollama 模型多轮格式化、词库纠错与会议行级翻译
+- Investigations 整合文本、截图 OCR、链接与语音笔记为卡片，助手回答带卡片引用
+- 经 Tor 嵌入 Arti 客户端的点对点消息，无中心服务器，默认关闭
 
 ## 适用场景
 
-- 在任意应用中按快捷键口述并自动插入整理后的文本
-- 转录会议双方发言并生成对照翻译
-- 把截图、链接、语音整理成可检索的研究笔记
-- 在不上传录音的前提下留存与检索口述记录
+- 在任意应用中按快捷键口述并由本地模型整理文本
+- 会议中同时转录双方语音并生成翻译
+- 围绕一个问题收集资料、截图与语音笔记并导出 Markdown
+- 不依赖付费 AI 服务地保持语音与笔记的本地存储
 
 ## 场景标签
 
-`语音识别` `OCR` `知识库管理` `语义搜索` · 领域:知识与检索
+`语音识别` `知识库管理` `语义搜索` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L7:  Local-first dictation, meetings and research notes for Windows.
 > L36: Dictation: press Ctrl+Alt+Space, speak, the speech is recognized locally, optionally formatted by a local Ollama mo
-> L70: Both sides of the call, transcribed and translated: your microphone and computer audio go to two local recognizers,
-> L86: Everything about one question, in one place: pasted text, screenshots read by local OCR, links and voice notes beco
+> L174:  individual steps. Ollama is optional; dictation works without AI formatting.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6d949922190a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `97b29a4d24d2` · [字段定义](../../DATASET.md)*

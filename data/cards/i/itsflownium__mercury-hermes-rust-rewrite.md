@@ -1,10 +1,10 @@
 # itsflownium/mercury-hermes-rust-rewrite
 
-⭐ 205 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
+⭐ 205 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护 · 中文 README
 
-**跨平台桌面 AI 助手的原生 Rust 重写版，含持久记忆**
+**Hermes Agent 的原生 Rust 跨平台桌面客户端与 agent 引擎**
 
-以 Rust 重写的 Hermes Agent 桌面应用：UI 用 Iced，代理引擎（回合、流式输出、工具调用、审批、MCP、子代理）也在 Rust 内，整个应用为单一原生程序，不依赖 Electron、Tauri、Node 或捆绑 Chromium，也无需单独安装 Python 后端（仅内嵌 CPython 解释器运行 Python 插件）。支持 Windows/macOS/Linux 三平台预编译包、Reliquary 持久档案记忆、本地语音识别、定时任务、技能与 MCP 服务器接入，并可连接本地/远程/团队网关。README 注明这是独立社区项目，非 Nous Research 官方发布，且当前版本为 prerelease、未签名。
+以 Rust 重写的 Hermes Agent 桌面应用，支持 Windows、macOS 与 Linux，内建 Reliquary 持久记忆（项目与个人记忆分离存储）、可逐文件审查的 /learn 技能变更、本地语音识别与可重连的嵌入式终端。包含 Iced 桌面、profile 网关与内嵌 CPython 的插件宿主；README 声明这是独立社区项目而非 Nous Research 官方发布，并给出与 Hermes Desktop 的体积、内存、进程数等对比数据。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单进程原生应用：无 Electron/Tauri/Node/捆绑 Chromium
-- Reliquary 档案式持久记忆（Dream 日志、Identity、记忆上下文检索）
-- 本地语音听写与语音对话（Windows/Linux 使用 faster-whisper）
-- 支持 MCP 服务器、Python 插件、子代理与多网关连接
+- 内建 Reliquary 记忆：REL/PHY 分层存储、memory_context_retrieval 检索与 create_memory 保存
+- /learn 起草技能，需用户在 Skills 页逐文件审查并批准后生效
+- 支持 Nous Portal、OpenAI Codex、xAI、MiniMax、Qwen 设备登录与 API key/自定义端点
+- 提供安装包/磁盘镜像/归档下载，并支持启动时与每六小时自动检查更新（SHA-256 校验）
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 桌面上使用带持久记忆的 AI 聊天助手
-- 为代理配置工具审批、MCP 服务器与技能变更审查
-- 通过团队网关实现成员注册与角色权限管理
-- 让代理按 cron 例程定时收集数据或执行任务
+- 在 Windows/macOS/Linux 桌面上运行 Hermes Agent 并持久保存对话记忆
+- 通过 /learn 让助手学习自己的发布说明等写作流程并人工审批
+- 本地语音听写与自定义唤醒词的对话交互
+- 通过 CLIProxyAPI 自定义端点发现并使用代理后端的模型目录
 
 ## 场景标签
 
-`AI 助手` `语音识别` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: A native rewrite of the Hermes Agent desktop app in Rust. The UI is Iced and the agent engine (turns, streaming, too
-> L78: - **Chat:**
-> L99: - **Voice:** dictation and voice conversation, recognized on this computer. macOS uses its own recognizer. Windows 
+> L5: **Mercury is a native Rust desktop app and agent engine for Hermes. No Electron and no separate Python backend to in
+> L9: - **Find the conversation behind a decision.** With Reliquary built in, ask why you dropped an approach three weeks 
+> L51: Mercury is an independent Rust desktop and agent engine for Hermes Agent. The Iced desktop runs the profile gateway
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `57a7b57dd248` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0d2a3bafa45e` · [字段定义](../../DATASET.md)*

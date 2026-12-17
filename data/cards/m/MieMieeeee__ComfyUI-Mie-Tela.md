@@ -2,9 +2,9 @@
 
 ⭐ 158 · Python · 推送 2026-12-16 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
-**ComfyUI 插件：用 Tela 运行时生成带音频的 MiniMax H3 视频**
+**ComfyUI 插件：通过 Tela 运行时生成 MiniMax H3 图像与带音轨视频**
 
-面向 ComfyUI 用户的自定义节点集，通过官方 Tela 运行时在 ComfyUI 内生成带音频的 MiniMax H3 视频。提供 FL2VA 文生视频与首末帧动画、Ref2VA 多模态参考（参考图/参考视频/音频轨）、加速 LoRA 堆叠与两段式 AV Latent 上采样。V2 采样器支持可复用的 Runtime/Window/Preview 设置节点、实时预览、VRAM 预算控制与 Spark-H3 注意力开关。Windows 与 Linux 提供 v0.5.18 (cu128) 运行时包及夸克网盘离线镜像。
+在 ComfyUI 中接入官方 Tela 运行时的自定义节点包，调用 MiniMax H3 模型生成图像与带音频的视频。功能覆盖 FL2VA 文本/首尾帧生视频、Ref2VA 多参考输入（最多九图、一参考视频、三个音频参考）、帧定位 pin、加速 LoRA 六步采样、原生与两段式 AV Latent 放大、分段长视频续写与指令式图像编辑。提供运行时版本管理与 Windows/Linux 安装恢复，性能控制含 VRAM 与系统内存预算、模型驻留与采样预览。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- FL2VA 文生视频/首末帧动画与 Ref2VA 多模态参考输入
-- 加速 LoRA 堆叠与两段式 AV Latent 上采样精修
-- VRAM 预算控制（auto/预设/自定义值）与 Live Preview
-- 支持 euler/lcm/piflow/res_multistep 采样器与自定义 SIGMAS
+- FL2VA 文本/首帧/首尾帧生成带音频视频；Ref2VA 支持九图+参考视频+多音频参考
+- 加速 LoRA 六步 Pika 采样，多适配器堆叠且各自独立强度与应用模式
+- 原生与两段式 AV Latent 上采样，支持分段长视频与逐段换提示词
+- Tela Check Runtime 管理运行时版本，支持 cu128/cu134 与官方包导入
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成带音轨的视频
-- 用参考图片或视频控制生成内容（Ref2VA）
-- 低显存环境下通过 VRAM 预算与窗口设置运行生成
+- 在 ComfyUI 工作流里从文本或参考素材生成带音频的视频
+- 用参考图和参考视频合成指定角色或动作的视频片段
+- 对已生成的视频片段做高分辨率放大与分段续写
+- 用指令编辑已有图片或从文本生成图像
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L13: Generate MiniMax H3 video with audio in ComfyUI using the official Tela runtime. **Windows and Linux default to Tel
-> L49: In **Tela H3 Models**, choose the **Main Model (FL2VA / Ref2VA)** that matches the connected sampler, the **Text En
+> L13: Generate MiniMax H3 images and video with audio in ComfyUI using the official Tela runtime. **New Windows and Linux
+> L17: - **FL2VA** generates video with audio from text, a starting image or a pair of first and last frames.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `dd9486e7eb02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0aba4e358542` · [字段定义](../../DATASET.md)*

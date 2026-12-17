@@ -2,9 +2,9 @@
 
 ⭐ 192 · Python · 推送 2026-12-16 · [GitHub](https://github.com/python279/stock-predict) · 个人维护 · 中文 README
 
-**自动抓新闻并用大模型分析股市投资机会的邮件报告系统**
+**给个人投资者的新闻自动抓取+LLM分析日报系统**
 
-Python 编写的全自动系统：每日从 News API、RSS、GDELT DOC API 与 Google News 抓取新闻，经白名单过滤后送入大模型，结合美股/A股/韩股行情、宏观与官方披露数据，生成含黑天鹅预警、宏观传导、四大市场分析等 7 章报告，以 JSON/Markdown/HTML 邮件输出。支持定时调度与 Cron，运行依赖用户自备 LLM API 密钥和邮箱 SMTP 配置，报告内容为模型输出，README 未提供投资准确性的验证方式。
+以 Python 脚本运行的自动化流水线：每日从 News API、RSS、GDELT、Google News 与 IMF 归档抓取新闻，注入 A股/美股/韩股行情、美联储利率预期、宏观与商品数据，调用大模型生成 7 章结构化 Markdown/HTML 报告，覆盖黑天鹅监测、A股/美股/港股/日股分析，经 SMTP 定时发送邮件。面向想自动接收新闻与市场分析的个人使用者。依赖配置文件填入邮箱授权码与模型 API 密钥；首轮运行黑天鹅对比缺少历史缓存，报告质量随运行天数积累提升。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 编写的全自动系统：每日从 News API、RSS、GDELT DOC API 与 G
 
 ## 能力要点
 
-- 多源新闻抓取：News API、RSS、GDELT、Google News，白名单过滤可信媒体
-- 支持 Ollama/OpenAI/Claude/讯飞星火/通义千问等多种 LLM 后端，配置切换
-- 覆盖 A股/美股/港股/日股与商品、宏观数据，生成 7 章结构化报告
-- 内置调度器与 Cron 部署方式，邮件自动发送 HTML 报告
+- 多源新闻抓取：News API、RSS、GDELT DOC API、Google News RSS 与 IMF 归档，白名单过滤聚合源
+- 支持 Ollama/OpenAI/Anthropic/讯飞/通义等多种模型后端，本地 Ollama 为默认免费路径
+- 内置调度器与 Cron 定时运行，报告存为 JSON/Markdown/移动版并经 SMTP 邮件发送
+- 注入市场行情、美联储利率预期、OGE 财务披露与商品趋势等数据增强输入
 
 ## 适用场景
 
-- 每天定时收到一份基于国际新闻的市场分析邮件
-- 用本地 Ollama 免费跑黑天鹅新闻预警分析
-- 跟踪美联储利率、通胀等宏观数据与股市的联动
+- 每天自动收到一份全球新闻与四大市场分析邮件
+- 追踪军事/金融/政治突发信号并生成黑天鹅情景预案
+- 用本地 Ollama 免费跑通新闻分析流水线
+- 补充美联储决议日历与利率预期的应对清单
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Python 编写的全自动系统：每日从 News API、RSS、GDELT DOC API 与 G
 
 > L5: 完全自动化的国际新闻抓取、分析和通知系统。系统每天自动抓取世界各地的权威新闻源，使用大模型进行深度分析，识别**黑天鹅事件**、预测世界局势并分析 **A股/美股/港股/日股** 投资机会，通过邮件自动发送精美 HTML 格式分析报
 > L116: #### 本地 Ollama（默认，免费）
-> L179: .venv/bin/python3 src/main.py
+> L183: 1. 抓取新闻（News API、RSS、GDELT、Google News、IMF 官网归档；耗时取决于网络与启用源）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e4dda1d05275` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e3e4c1278b8f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 175 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/grregis/MuckScraper) · [官网](https://sample.muckscraper.news) · 个人维护
 
-**自托管新闻聚合器：分组报道并本地 LLM 偏见分析与摘要**
+**自托管新闻聚合器：多源聚合成故事并本地 LLM 摘要与偏见打分**
 
-以 Docker 部署在自有硬件上的新闻聚合管道：定时从 RSS（可选 NewsAPI/GNews）抓取文章，用嵌入（nomic-embed-text + pgvector）将多源同类报道归并为单一故事，为每个故事生成摘要、左右翼覆盖对比和深度报告；媒体源带有 AllSides 与模型给出的偏见评级，社论单独归类。默认使用本地 Ollama 运行 LLM，也可切换 Gemini/Groq 等 OpenAI 兼容端点；含登录体系、三档用户角色与可选 MCP 服务器供 AI 助手查询运行状态。
+以 Docker 部署的自托管新闻聚合应用：定时从 RSS（及可选 NewsAPI/GNews）抓取文章，用 nomic-embed-text 嵌入与 pgvector 将同一事件的报道聚合成单条故事；每条故事生成摘要、左右中三派覆盖分析，媒体立场评分取自 AllSides 或模型；社论单独归类不计入报道。默认使用本地 Ollama 运行 LLM，也可配置 Gemini、Groq 或任意 OpenAI 兼容端点。每日两次生成 20 条故事的平衡版面，历史版面可回看，默认所有页面需登录。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多源文章按嵌入相似度归并成单一故事，重复报道与通稿合并计数
-- 每篇故事呈现左/中/右各派覆盖对比，并可一键补抓缺失立场的报道
-- 默认本地 Ollama 运行 LLM 与嵌入，支持 Gemini/Groq/OpenAI 兼容端点
-- 提供可选 MCP 服务器，让 AI 助手只读查询安装状态
+- 嵌入相似度聚合同事件报道，wire copy 按文本重叠去重
+- 每媒体左中右立场评分（AllSides + 模型补全），故事展示三派覆盖对比
+- 本地 Ollama 摘要与深度报告，含截断/幻觉防护栏与质量报告
+- 每日两次发布 20 条故事的平衡版面，历史版面可检索
 
 ## 适用场景
 
-- 在自有服务器上聚合多来源新闻，避免同一事件读十几遍
-- 查看同一事件在不同政治立场媒体上的报道差异
-- 本地运行 LLM 分析媒体偏见，数据留在自己机器上
+- 在自有硬件上聚合多来源新闻并生成 AI 摘要
+- 查看同一事件左右中各派媒体的报道对比
+- 给媒体来源做政治立场评分与量化统计
+- 每天定时获取平衡挑选的新闻版面而非无限信息流
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: > **TL;DR:** MuckScraper pulls news from multiple sources, groups related articles into stories, scores outlet bias,
-> L20: - **One story, every outlet.** Each new article is turned into an embedding (`nomic-embed-text`, stored in pgvector
-> L68: - **LLM Runtime:** Ollama by default; Gemini, Groq, or any OpenAI-compatible endpoint optional
+> L70: - **LLM Runtime:** Ollama by default; Gemini, Groq, or any OpenAI-compatible endpoint optional
+> L94: - Docker with the Compose v2 plugin (`docker compose`). PostgreSQL with pgvector runs as part of the stack.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b30b9e9c7bcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d680ee7c19f9` · [字段定义](../../DATASET.md)*

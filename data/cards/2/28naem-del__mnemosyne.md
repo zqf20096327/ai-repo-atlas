@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/28naem-del/mnemosyne) · [官网](https://mnemosy.ai) · 个人维护
 
-**AI agent 的本地可审计长期记忆库，单 SQLite 文件**
+**给 AI agent 提供本地 SQLite 文件形式可审计长期记忆的 MCP 服务器**
 
-为 AI agent 提供本地优先的长期记忆：单个 SQLite 文件保存 agent 学到的内容及其来源证据，通过 MCP、TypeScript SDK、CLI 或 HTTP 提供给宿主。每条记忆记录来源与信任级别，源修正时自动退役依赖它的记忆，支持历史回放与 bisect 定位失效记录。本地引擎无需模型 API key、数据库服务器或 Docker，要求 Node.js ≥22.16。面向使用 Claude Code、Cursor、Codex 等 MCP 宿主的开发者。
+本地优先的 agent 记忆层：单 SQLite 文件保存 agent 学到的记录及其来源与信任级别，通过 MCP、TypeScript SDK、CLI 或 HTTP 提供给宿主。支持修正传播——源被更正后依赖它的记忆被退役；bisect 可定位把正确结果挤出检索的记录；3.0 增加推断依赖提案、投毒门控与可回滚的整合签名。本地引擎无需模型 API key、数据库服务器或 Docker，需 Node.js ≥22.16。npm 包名 mnemosy-ai，与 Python 的 mnemosyne-memory 为不同项目。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 每条记忆携带来源与信任级别，修正后旧版本仍可查看
-- 修正可传播：依赖被更正前提的过程与技能自动退役
-- bisect 命令定位把正确答案挤出检索结果的记录
-- 同一 SQLite 文件支持 MCP、TypeScript SDK、CLI、HTTP 四种接入方式
+- 每条记忆带来源与信任级别，被替代版本可回查
+- 修正通过推断依赖传播到未显式关联的过程与技能
+- bisect 定位影响检索结果的记录，重放确定性可复现
+- MCP 接入 Claude Code、Cursor、Codex，另有 SDK/CLI/HTTP
 
 ## 适用场景
 
-- 让 Claude Code 或 Cursor 跨会话保留项目经验
-- 需要可审计、可回放的记忆存储的 agent 系统
-- 修正文档后自动清理基于旧前提的 agent 技能
+- 给 Claude Code/Cursor 等 agent 挂接跨会话长期记忆
+- 要求记忆可审计、可重放、可追溯来源的团队
+- 需要在无网络、无 API key 环境本地运行记忆层
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L10: MCP server
 > L23: **Mnemosyne is local-first, long-term memory for AI agents: one SQLite file that keeps what an agent learned togeth
 > L28: - **Any host.** MCP for Claude Code, Cursor and Codex; a TypeScript SDK; a CLI; and authenticated HTTP with a Pytho
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `ef9b033c413e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0c8159eaed27` · [字段定义](../../DATASET.md)*

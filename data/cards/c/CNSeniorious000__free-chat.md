@@ -2,9 +2,9 @@
 
 ⭐ 192 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CNSeniorious000/free-chat) · [官网](https://endless-chat.vercel.app) · 个人维护 · 中文 README
 
-**基于 chatgpt-demo 分叉的 LLM 聊天 Web UI，通过环境变量配置**
+**面向终端用户的 LLM 聊天网页界面**
 
-Fork 自 anse-app/chatgpt-demo 的 LLM 聊天界面，提供线上站点 free-chat.asia，采用 Astro/SolidJS 技术栈。通过环境变量控制行为：OPENAI_API_KEY、自定义 API base URL 与模型 ID、HTTPS 代理、站点密码、页面注入脚本等；使用 tiktoken（cl100k_base）相关资源 URL 配置。分支包括 main（基础样式）、endless（基于 token 的消息裁剪）与 promplate-demo（演示 promplate 用法，活跃开发）。部署说明指向原仓库，MIT 许可。
+一个 LLM 聊天网页界面，从 anse-app 的 chatgpt-demo 分叉而来，提供部署索引站点。通过环境变量控制站点行为：配置 OpenAI API 密钥、自定义 base URL、temperature 参数、模型 ID（默认 gpt-4o-mini）、站点访问密码、代理设置等。另含 token 计数相关配置（tiktoken/cl100k 资源 CDN 地址），部署说明指向原仓库。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ Fork 自 anse-app/chatgpt-demo 的 LLM 聊天界面，提供线上站点 free-ch
 
 ## 能力要点
 
-- 通过环境变量配置 API Key、base URL、模型与代理等
-- endless 分支提供基于 token 的消息列表裁剪
-- 支持站点密码与 API 调用签名（PUBLIC_SECRET_KEY）
+- 通过环境变量配置 API 密钥、base URL、模型与温度等站点行为
+- 支持站点密码访问控制与代理设置
+- 提供 token 计数资源（cl100k_base.json/tiktoken wasm）的 CDN 可配置项
+- main/endless/promplate-demo 三个分支，含基于 token 的消息列表裁剪分支
 
 ## 适用场景
 
-- 部署一个可自定义模型与 API 端点的聊天网页
-- 为自己的 API 服务搭建前端聊天界面
-- 了解 promplate 库的使用方式（promplate-demo 分支）
+- 自建一个网页版 LLM 聊天站点
+- 通过自定义 OPENAI_API_BASE_URL 接入兼容 OpenAI 格式的接口
+- 部署带访问密码的公开聊天服务
 
 ## 场景标签
 
@@ -36,8 +37,8 @@ Fork 自 anse-app/chatgpt-demo 的 LLM 聊天界面，提供线上站点 free-ch
 
 ## 证据(README 行号)
 
-> L1: Free Chat
 > L5: > Forked from chatgpt-demo. Find deployment instructions in the original repository.
+> L19: |`OPENAI_API_KEY`|Your API Key for OpenAI.|`null`|
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `363f6a03da2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `551cf5b73626` · [字段定义](../../DATASET.md)*

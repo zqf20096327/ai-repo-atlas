@@ -2,39 +2,38 @@
 
 ⭐ 112 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
 
-**给 Redmine 加 AI 聊天、Agent、补全与向量搜索的插件**
+**为 Redmine 项目管理加 AI 聊天、MCP 与向量搜索的插件**
 
-Redmine 插件，在界面右侧添加 AI 聊天侧边栏（可切换为可移动弹窗），提供问题搜索与摘要、仓库代码解释、子任务生成、行内补全、错别字检查、待办建议、负责人推荐、自定义命令、项目健康报告（支持 REST API 与 cron 定时生成）等功能。支持多模态附件分析（图片/PDF/音频等）与多种 AI 模型服务；集成 MCP Server，向量搜索依赖 Qdrant（相似问题与重复问题检测需先配置向量搜索）。另提供 Chat Channel Gateway，可从 Slack 等外部聊天工具使用。
+以 Redmine 插件形式提供 AI 辅助功能：在 Redmine 界面右侧增加可弹出/拖动的 AI 聊天侧栏，支持问题检索、Issue 与 Wiki 内容摘要、源码解释、从 Issue 生成子任务、行内补全、拼写检查、待办与负责人建议、自定义提示命令等。集成 MCP Server，使用 Qdrant 做向量搜索以支撑相似 Issue 检索与重复检测；支持多模态附件分析（图片、PDF、音频等）与多种 AI 模型/服务。健康报告支持 Markdown/PDF 导出与 REST API 定时生成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 聊天侧边栏与多模态附件分析（图片/PDF/音频等）
-- 向量搜索支持相似问题检索与重复问题检测（依赖 Qdrant）
-- MCP Server 集成与多 AI 模型/服务支持
-- 项目健康报告生成、历史对比与 Markdown/PDF 导出，REST API 可用 cron 调度
+- AI 聊天侧栏与可复用自定义提示命令（全局/项目/用户三级）
+- 基于 Qdrant 的向量搜索：相似 Issue 检索与重复 Issue 检测
+- 集成 MCP Server，支持多模态附件分析
+- 项目健康报告：历史追踪、图表指令、Markdown/PDF 导出与 REST API
 
 ## 适用场景
 
-- 在 Redmine 内用 AI 摘要问题、生成子任务和评论草稿
-- 提交新问题前用向量搜索检查重复问题
-- 定期自动生成项目健康报告并跟踪趋势
-- 从 Slack 中直接向 Redmine AI 助手提问
+- 在 Redmine 里用 AI 摘要 Issue、生成评论草稿和子任务
+- 创建新 Issue 前用向量搜索检查是否已有重复条目
+- 用 cron 定时通过 REST API 自动生成项目健康报告
 
 ## 场景标签
 
-`AI 助手` `语义搜索` · 领域:对话与助手
+`聊天机器人` `AI 助手` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ddf076632c1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9cf73493ebf8` · [字段定义](../../DATASET.md)*

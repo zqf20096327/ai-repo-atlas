@@ -2,9 +2,9 @@
 
 ⭐ 188 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Comet-zzz/CheckPause) · [官网](https://checkpause.com) · 个人维护 · 中文 README
 
-**面向棋手的桌面国际象棋工具，LLM 解读引擎数据辅助复盘**
+**内置引擎分析+LLM 解说的国际象棋桌面应用**
 
-桌面端国际象棋应用：以 Stockfish 引擎逐着评分并给出局面标记与准确率统计，将引擎数据作为上下文交给 OpenAI 兼容模型，生成自然语言的走法解读问答；另有战术题训练、对弈、入门课程与对局记录模块。棋盘分析、对弈与本地题库无需账号和 API key 即可离线运行，仅 AI 问答需要自备 key 或使用云端托管档。提供 Windows 安装包与 macOS dmg，运行不需 Python。
+基于 PySide6 的国际象棋桌面应用，内置 Stockfish 引擎逐着评分、Polyglot 开局库、12 级着法评级与整局准确率统计，支持标准与 Chess960。引擎数据作为上下文传给 OpenAI 兼容 API 的 LLM，用自然语言解释着法与评估。附带在线/离线题目训练、100–3000 ELO 对弈、云端账号同步（题目评分与错误记录）、托管 AI 层级。Windows/Linux 提供安装包，引擎与资源全部捆绑，无需 Python 环境；本地分析与 API key 不上传。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Stockfish 逐着评分，12 类走法标记与对局准确率统计
-- 引擎数据作为上下文传给 OpenAI 兼容模型，生成走法问答
-- 内嵌 Polyglot 开局库识别，谱着跳过引擎计算
-- 战术题训练支持 Lichess CSV/FEN PGN 导入与云同步
+- Stockfish 后台逐着评分 + 12 级着法评级与准确率统计
+- 引擎数据作上下文的自然语言问答，兼容任何 OpenAI API 模型
+- 云端账号同步题目评分/错误，或完全离线使用
+- 捆绑 Stockfish、开局库与全部资源，无需额外环境
 
 ## 适用场景
 
-- 复盘自己的对局，理解关键决策偏差
-- 无 AI key 时离线做引擎分析与对弈练习
-- 导入 Lichess 题库进行战术训练
-- 配置 DeepSeek 等兼容端点向教练提问
+- 复盘对局时让 AI 用自然语言解释我的着法偏差
+- 无账号离线做题目训练和导入自己的题库
+- 按 ELO 调节与引擎对弈练习
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: CheckPause uses Stockfish for analysis, then lets any OpenAI-compatible model translate the engine data into natural
-> L82: > Analysis and board features work without an API key; only AI chat needs one.
-> L111: - License: CheckPause is proprietary software — Copyright (C) 2026 CometZZZ, all rights reserved. See LICENSE. Bun
+> L6:  CheckPause uses Stockfish for analysis, then lets any OpenAI-compatible LLM turn the data into natural-language exp
+> L55:  A 100–3000 ELO slider; 1320 and above is calibrated by Stockfish's own Elo limiter, and below that Skill Level and
+> L72: Requirements: Windows 10/11 (x64) or Linux (x64, glibc 2.35+ / Ubuntu 22.04 or newer). No Python needed — Stockfish
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2f8a78c52eb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ac9e54019c9c` · [字段定义](../../DATASET.md)*

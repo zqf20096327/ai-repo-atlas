@@ -2,9 +2,9 @@
 
 ⭐ 125 · Dart · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ArkaneFans/servllama) · 组织维护 · 中文 README
 
-**集成本地与云端模型的 Android AI 聊天应用**
+**安卓端统一接入本地与云端 LLM 的聊天应用**
 
-开源 Android 应用，在同一应用内接入设备端 GGUF/MNN 模型与 OpenAI 兼容/Anthropic/Gemini 云端 API，支持离线对话、多助手配置、流式回复与图片输入。内置两个推理引擎（llama.cpp 与 MNN），可从 Hugging Face 和 ModelScope 发现并下载模型；还能把手机变成 OpenAI 兼容的本地 LLM 服务器供其他客户端调用，并提供离线语音转写与合成（sherpa-onnx/CrispASR）。要求 Android 9 及以上、64 位 ARM 设备，通过 GitHub Releases 分发 APK。
+ServLlama 是开源 Android AI 应用：在同一应用内支持离线聊天（llama.cpp 引擎加载 GGUF、MNN 引擎加载 MNN 模型）与自定义 API 云端服务（OpenAI 兼容/Anthropic/Gemini 格式），并可将手机变为 OpenAI 兼容的本地 LLM 服务器供其他客户端调用。附带离线语音工作坊（转录与合成）、内置工具（网页搜索、时间）、Markdown/ZIP 技能包导入及远程 HTTP/SSE MCP 服务器接入。限制：不支持本地 shell 执行与 stdio MCP，同时仅运行一个本地 LLM，工具调用依赖模型能力。通过 GitHub Releases 的 APK 安装，要求 Android 9+ 与 arm64 设备。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- llama.cpp（GGUF）与 MNN 双推理引擎，支持离线聊天
-- 可将手机发布为 OpenAI 兼容本地 LLM 服务器（LAN 访问、可选 API-key 认证）
-- 离线语音工作坊：语音转文字（导出 TXT）与文字转语音（导出 WAV）
-- 支持内置工具、技能导入与远程 HTTP/SSE MCP 服务器接入
+- llama.cpp 与 MNN 双本地推理引擎，支持 GGUF 与 MNN 模型
+- 手机可发布为 OpenAI 兼容本地服务器（/v1/models、/v1/chat/completions，含流式）
+- Voice Workshop 提供离线语音转文字与文字转语音
+- 接入远程 MCP 服务器并管理助手可用工具，工具调用有记录与审批
 
 ## 适用场景
 
-- 无网络环境下用手机本地模型聊天
-- 把手机当本地 LLM 服务器，给局域网内其他 OpenAI 兼容客户端提供接口
-- 离线转写录音或为文本合成语音
-- 同时管理多个云端 API 服务与本地模型的日常对话
+- 在手机上离线运行 GGUF/MNN 模型进行对话
+- 把手机上的本地模型暴露给局域网内其他 OpenAI 兼容客户端
+- 配置自己的 API 服务与本地模型混用聊天
+- 离线转录录音并导出 TXT/WAV
 
 ## 场景标签
 
-`聊天机器人` `语音识别` `语音合成` · 领域:对话与助手
+`聊天机器人` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L17: ServLlama is an open-source Android AI app that integrates local models and cloud providers in one place. You can c
+> L68: - **Local and cloud models:** support OpenAI-compatible, Anthropic, and Gemini APIs alongside on-device GGUF and MN
 > L74: - **Two inference engines:** llama.cpp for GGUF files, and MNN for complete MNN model directories.
-> L17: ServLlama is an open-source Android AI app that integrates local models and cloud providers in one place. You can c
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4cebafd1353b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ecd1d3246899` · [字段定义](../../DATASET.md)*

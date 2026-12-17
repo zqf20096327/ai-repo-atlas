@@ -2,9 +2,9 @@
 
 ⭐ 180 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jihadkhawaja/Egroo) · 个人维护
 
-**自托管实时聊天平台：端到端加密与频道语音通话，AI 代理可入群**
+**自托管端到端加密聊天平台，支持人与 AI agent 同聊**
 
-基于 Blazor、ASP.NET Core、SignalR 与 PostgreSQL 构建的自托管实时聊天平台，面向希望掌控基础设施与数据的团队。功能包括 SignalR 实时消息、按接收方的端到端加密（设备本地 RSA 密钥 + AES-GCM，服务器不持久保存明文）、送达确认后清除密文、频道内 WebRTC 语音通话（需配置 TURN 以跨 NAT）。AI 部分为可选代理：用户可创建、发布代理并加入频道，@提及时响应，支持 OpenAI、Azure OpenAI、Anthropic、Ollama。安装运行依赖 .NET 10 与 PostgreSQL，需自行编译，详细文档在 wiki。
+自托管的聊天平台，提供文字消息、文件分享与语音通话。基于 .NET 10 / ASP.NET Core / SignalR 的 API 加 Avalonia 客户端，客户端覆盖 Windows、macOS、Linux、Android、iOS 与 Web。默认以 SQLite 存储，可切换 PostgreSQL。消息与附件使用设备密钥做端到端加密；支持频道语音通话（WebRTC）与同网段免账号的 Nearby 加密直连。AI 部分：可创建 AI agent，直接私聊、在频道 @ 提及或派发一次性任务，agent 可按频道分别保存与召回笔记（AgentSpace 笔记本）。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按接收方的端到端加密与临时密文投递，服务器不保存消息明文
-- 频道内 WebRTC 语音通话，服务器下发 ICE/TURN 配置
-- AI 代理可作为频道成员参与对话（提及触发）
-- Blazor Server/WebAssembly 双渲染与共享组件库
+- 设备密钥端到端加密消息与附件，待读载荷确认后删除
+- Avalonia 客户端覆盖桌面、移动与 WebAssembly 六端
+- AI agent 支持私聊、频道提及、一次性任务与按频道独立的笔记记忆
+- WebRTC 频道语音通话与免服务器的 Nearby 加密直连
 
 ## 适用场景
 
-- 团队搭建自主可控的私有聊天与语音平台
-- 让 AI 代理加入频道并在被提及时回答问题
-- 对消息隐私有要求、需要端到端加密的组织沟通
+- 自托管一套私有可控的聊天与语音平台
+- 在频道里拉入自己的 AI agent 协助或执行任务
+- 同一局域网内两台设备免账号加密传文本与语音
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Egroo is a self-hosted real-time chat platform built with Blazor, ASP.NET Core, SignalR, and PostgreSQL. It is desig
-> L35: |AI agents|User-owned agents powered by OpenAI, Azure OpenAI, Anthropic, or Ollama|
-> L143: Egroo supports personal AI agents that can be attached to channels and respond when mentioned. Agents can use supp
+> L5: Egroo is a self-hosted chat platform for text, file sharing, and voice calls. The Avalonia client runs on Windows, m
+> L15: - Create AI agents, chat with them directly, mention them in channels, or assign one-time tasks.
+> L16: - Let agents recall saved notes across sessions, with separate memory for each agent and channel.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `47b0ccfa97bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ada6d76c0216` · [字段定义](../../DATASET.md)*

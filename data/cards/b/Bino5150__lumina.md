@@ -2,9 +2,9 @@
 
 ⭐ 210 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Bino5150/lumina) · 个人维护
 
-**本地优先桌面 AI Agent 应用：在消费级硬件上运行带持久记忆的智能体**
+**面向个人用户的本地优先桌面 AI 助手，强调记忆与工具执行**
 
-用 Python 从零编写的本地优先桌面 Agent 应用，基于 PySide6/Qt 构建 UI。提供约 90 个内置工具（可选项开启后达 105）、多层级持久记忆（含 Dreaming、上下文压缩与 Reforge 检查点）、可切换的 14 个 LLM 后端（运行时切换无需重启）、语音克隆与本地 TTS、图像生成与视觉、浏览器伴侣（在用户已登录的 Chrome 中受限导航）、Telegram/Discord 远程访问及 CLI 模式。默认拒绝（default-deny）安全模型、owner 标志与紧急联锁。需 GPU，作者在 4GB VRAM 的 Quadro T1000 上构建测试。状态为公测。
+本地优先的桌面 AI Agent 应用（Python/PySide6），围绕消费级硬件上的本地推理设计：多层持久记忆（MemPalace、Dreaming、上下文压缩）、语音克隆与本地 TTS、视觉与图像生成、浏览器伴侣、约 90 个内置工具与子 Agent 委派，并含软件工程 Agent（Git、测试执行、diff 审查）。LLM 层抽象出 14 个后端，可在设置中切换；安全模型基于 owner 标记与默认拒绝的工具档案。定位 power user 平台：需自备 GPU、可接受终端操作；macOS/Windows 兼容仍在测试阶段，当前为公开 beta。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 约 90 个内置工具（可选功能全开后 105 个），含软件工程 Agent（Git、worktree、结构化测试执行、diff 审查）
-- 14 个可运行时切换的 LLM 后端，每个后端独立记忆上下文窗口与内存注入上限
-- 多层级持久记忆：MemPalace、Dreaming、上下文压缩（实测减少 60–90% 活跃上下文）、FTS5 聊天检索
-- Telegram（完全信任）与 Discord（沙盒）远程访问，沙盒代码执行
+- 14 个可切换 LLM 后端，本地含 llama.cpp/LM Studio/Ollama/vLLM
+- 多层持久记忆体系：MemPalace、Dreaming、/context reforge
+- 约 90 个内置工具（全开 105 个），含软件工程 Agent 与沙箱代码执行
+- Telegram/Discord 远程接入，安全模型按 owner/非 owner 分级
 
 ## 适用场景
 
-- 在本地消费级硬件上运行不外发数据的 AI 助手
-- 让 Agent 管理长期项目并执行软件工程任务
-- 通过 Telegram/Discord 远程访问家中的 Agent
-- 以自定义 persona 与克隆语音定制专属助手
+- 在个人消费级 GPU 上运行完全本地的 AI 助手
+- 让 Agent 处理软件工程任务：Git 工作树、测试与代码审查
+- 通过 Telegram/Discord 在远程与本地 Agent 交互
+- 自定义人设（JSON 导入导出）与克隆语音的个人陪伴助手
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A full featured, powerful, and efficient local-first AI Agentic
 > L24: - 🏠 100% local-first architecture
 > L26: - 🔄 Runtime backend switching across 14 LLM backends
+> L48: There are a lot of AI assistants out there. Most of them are wrappers — a chat box bolted onto an API call, themed 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `be2838523953` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c18ee3e21260` · [字段定义](../../DATASET.md)*

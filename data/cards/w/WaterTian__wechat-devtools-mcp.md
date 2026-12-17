@@ -2,9 +2,9 @@
 
 ⭐ 181 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/WaterTian/wechat-devtools-mcp) · [官网](https://pypi.org/project/wechat-devtools-mcp/) · 个人维护 · 中文 README
 
-**把微信开发者工具封装为 MCP，让编辑器内 AI 编译调试小程序**
+**让 AI agent 编译、截图、调试微信小程序的 MCP server**
 
-以 MCP Server + Skill 两者配套的形式，将微信开发者工具封装为 7 个聚合工具（IDE 生命周期、构建发布、自动化交互、日志采集、长图截图、页面跳转、文件读取），使编辑器内的 AI 能完成小程序的编译、预览、调试与自动化测试闭环；配套 Skill 提供 9 条 SOP 与故障手册。前置要求微信开发者工具 2.x/1.06.x、Node.js ≥ 18、uv，通过 uv tool install 安装，支持 Windows 与 macOS，已上架官方 MCP Registry。
+将微信开发者工具封装为 MCP server 并附配套 Skill：提供 7 个聚合工具（IDE 生命周期、编译/预览/上传、自动化操作、日志捕获、长截图、导航、文件读取），agent 可借此运行时查看小程序页面、读取控制台与 CDP 日志、模拟点击输入与 mock wx API。配套 Skill 内置 10 个 SOP 工作流。需本机安装微信开发者工具并开启服务端口，支持 Windows/macOS/Linux（Linux 为社区构建），需真实 AppID 才能启动自动化。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 7 个聚合工具覆盖编译、预览、上传、自动化交互与运行时日志
-- 长图截图自动滚动拼接整页并识别固定头尾
-- 「瘦 MCP + 胖 Skill」：9 条 SOP 与工具速查在配套 Skill 中
-- CDP 结构化日志可回放采集前的历史并按页面去噪
+- 长页滚动拼接截图与多设备并排对比图
+- 运行时日志捕获：console 与 CDP 日志、按页面分组过滤噪声
+- 自动化：tap/input/call_method/mock wx/执行任意 JS
+- "Lean MCP + Rich Skill"：7 个工具 + 10 个 SOP 工作流
 
 ## 适用场景
 
-- 让编辑器里的 AI 代为编译、预览和上传小程序
-- 用 AI 执行点击、输入、mock wx API 等自动化测试
-- 对小程序做全页面巡检与异常排查
+- 让 AI agent 自主遍历小程序页面并汇总各页报错
+- 多设备尺寸下检查布局断裂并生成对比图
+- 通过 mock 权限拒绝等场景做集成测试
+- 自然语言驱动编译并定位编译错误
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  wechat-devtools-mcp：让编辑器里的 AI 直接编译、预览、调试、自动化测试小程序
-> L11: > 把微信开发者工具封装为 MCP 服务，让编辑器里的 AI 直接完成小程序的**编译、预览、调试、自动化测试**闭环。Windows / macOS，已上架官方 MCP Registry。
-> L146: |`wechat_ide`|IDE 生命周期与环境诊断 `open` `login` `is_login` `close` `quit` `status`|
+> L10:  wechat-devtools-mcp: let your AI agent compile, preview, take long-page screenshots of, debug and automate WeChat 
+> L41: > "Lean MCP + Rich Skill": the server exposes only 7 aggregated tools; workflows and best practices live in the com
+> L176: |`wechat_ide`|IDE lifecycle and diagnostics `open` `login` `is_login` `close` `quit` `status` `devices` `set_devic
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `08577b95844c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8600c154e033` · [字段定义](../../DATASET.md)*

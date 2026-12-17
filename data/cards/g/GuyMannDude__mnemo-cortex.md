@@ -2,9 +2,9 @@
 
 ⭐ 162 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
 
-**为 AI agent 提供本地持久记忆与跨 agent 共享的 MCP 记忆服务器**
+**给 AI agent 提供持久本地记忆的 MCP 服务器**
 
-以 MCP 服务器形式运行的本地记忆层：保存时自动分类（Tier 1 提炼笔记 / Tier 2 原始日志）、语义检索、结构化键值事实存储与置信度追踪、防篡改记忆账本、隔夜整合（dreaming）与 USB 加密同步（Cortex Stick）。支持 Claude Code/Claude Desktop（.mcpb 一键安装）及任意 stdio MCP 客户端；ChatGPT 通过鉴权网关接入而非 MCP。无云端依赖，需在用户自有机器上运行。
+以 MCP 服务器形式运行的 agent 记忆层：入库时由推理模型将记忆分为 Tier 1 分类笔记与 Tier 2 原始日志两级，分类失败时回退到 regex 打标并安排夜间重试；支持语义检索、带置信度阶梯的键值事实库、跨 agent 的 overnight dreaming 合并、USB 加密同步（可选 AES-256）以及防篡改的记忆账本。通过 stdio MCP 或 REST gate 接入，README 列出 Claude Desktop 一键 .mcpb 安装、非交互式 robot-install.sh 等多种部署路径，数据全部留在本地。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 保存时智能分类为 Tier 1/Tier 2，默认召回仅返回提炼笔记
-- 结构化事实键值存储，带三态置信度阶梯与审计历史
-- 防篡改 Memory Ledger 与 verify 命令校验记录是否被更改
-- USB 加密同步与 agent 间共享（Disco-Bus，A2A 兼容）
+- 两级记忆分类：LLM 分类失败回退 regex 打标并不阻塞保存
+- 带三态置信度的结构化事实库与防篡改 Memory Ledger
+- 跨 agent overnight dreaming 与加密 USB courier 同步
+- 面向多种 MCP 客户端与 ChatGPT Actions gate 的多路集成
 
 ## 适用场景
 
-- 让多个 agent 共享同一份本地记忆与上下文
-- 为 Claude Desktop 一键添加持久记忆能力
-- 给 ChatGPT Custom GPT 挂一个不暴露到公网的私有记忆库
+- 让 Claude Code/Claude Desktop 等 agent 跨会话记住上下文
+- 多个 agent 之间共享记忆与事实
+- 本地离线环境下保存与检索 agent 记忆
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L9: MCP server
 > L86: Mnemo Cortex gives AI agents persistent, local, cross-agent memory. It captures what happened, recalls what matters
+> L131: **ChatGPT: supported via a gate, not MCP.** ChatGPT has no local/stdio MCP — its connectors call out from OpenAI's
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `c720715b0e16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `78af79199067` · [字段定义](../../DATASET.md)*

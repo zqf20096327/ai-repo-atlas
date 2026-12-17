@@ -2,9 +2,9 @@
 
 ⭐ 137 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-permission-rules) · [官网](https://www.npmjs.com/package/dsh-permission-rules) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 加声明式工具权限规则的插件**
+**为 DeepSeek Harness 提供声明式工具调用权限规则的插件**
 
-面向 DeepSeek Harness 的社区插件，在 tools/pre-execute 瀑布上为每次工具调用前置一份有序 allow/deny/ask 规则，首个匹配命中；未命中走官方审批接缝交由评审模型或人裁决。规则用 YAML 编写，支持工具名 glob、参数 glob/正则、工作区路径、网络维度匹配，含内置高危基线、试运行模式、热重载与仅日志审计。另带进程级本地 HTTP/CONNECT 代理治理 shell 子进程出站流量。经 dsh plugin 命令安装，也提供 npm 发布版与 DSH Desktop 市场。
+以 DeepSeek Harness 插件形式运行的权限中间件：在 tools/pre-execute waterfall 上为每次工具调用前置有序 allow/deny/ask 规则，规则由用户以 YAML 编写，按工具名、参数 glob/正则、工作区路径等维度匹配，首个命中生效；未命中调用交由官方审批接缝裁决。另含 Codex 风格的进程级网络策略，shell 子进程出站流量经内置本地 HTTP/CONNECT 代理按网络规则裁决，每次命中与透传均写入会话审计日志与可选 JSONL 账本，规则文件支持热重载。安装依赖 dsh plugin 命令或 DSH Desktop 市场。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 有序规则链首个匹配命中，YAML 声明 allow/deny/ask
-- 匹配维度覆盖工具名、agent 身份、参数、工作区路径与网络（domains/ips/ports/schemes）
-- 内置高危基线默认开启，支持试运行（enforce:false）与热重载
-- 每次命中与透传写入 permissionRules/decision 仅日志审计事件
+- YAML 声明的有序 allow/deny/ask 规则，首个匹配胜出
+- 内置不可覆盖的高危 deny/ask 基线与单调拒绝 guard
+- shell 子进程出站流量经本地 HTTP/CONNECT 代理裁决（deny-all/whitelist/allow-all/auto）
+- 命中与透传均审计落盘，可选 append-only JSONL 账本
 
 ## 适用场景
 
-- 给 AI 编码助手的工具调用设白名单，阻断 git push 到受保护路径等操作
-- 治理 shell 子进程的出站网络流量，按域名/端口放行或拦截
-- 用 /rules test 预演规则命中情况再上线
-- 跨会话聚合权限裁决日志做策略审计
+- 限制 agent 可执行的工具与命令，拦截 git push 等破坏性操作
+- 控制 shell 子进程的出站网络流量目标
+- 对权限裁决做会话日志与账本级别的审计留痕
+- 在多个项目中按目录分层合并权限规则
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: 面向 DeepSeek Harness 的 Claude Code 风格声明式权限中间件：规则裁决已知的，评审模型裁决未知的；另带一套 Codex 风格的进程级网络策略与本地代理，管住 shell 子进程的出站流量。
-> L40: `dsh-permission-rules` 在 `tools/pre-execute` waterfall 上为每次工具调用前置一份有序的 **`allow` / `deny` / `ask`** 规则列表——确定、即时、可审计
+> L11: 面向 DeepSeek Harness 的 Claude Code 风格声明式权限中间件：规则裁决已知的，评审模型裁决未知的；另带一套 Codex 风格的进程级网络策略与本地代理，管住 shell 子进程的出站流量。
+> L42: `dsh-permission-rules` 在 `tools/pre-execute` waterfall 上为每次工具调用前置一份有序的 **`allow` / `deny` / `ask`** 规则列表，并额外注册一个单调拒
+> L94: - **`ask`** 走官方审批接缝（挂载外部 `dsh-auto-review` 用第二模型作答，或由人作答；两者皆无时 harness 失败关闭）。官方原生 `auto` permission preset 是 pre-ex
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `752388a0a272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cbe2abbf9069` · [字段定义](../../DATASET.md)*

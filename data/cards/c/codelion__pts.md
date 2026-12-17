@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/codelion/pts) · 个人维护
 
-**面向研究者的模型推理关键事件搜索框架（PTS）**
+**定位 LLM 推理中关键 token/句/潜概念的研究工具包**
 
-PTS 是一个因果事件搜索框架，在潜在元 token、发出的关键 token、推理句子三个尺度上搜索并评分改变模型解题概率的推理事件，用统一公式 event_importance 打分并链接成图。以 Python 包形式提供 CLI 命令（run/enrich/fit-jlens/link/export/steer/serve 等），支持导出 DPO 对与推理模式数据集、构建与验证转向向量、运行带逐请求转向的 OpenAI 兼容服务。结果可在托管可视化器或本地 app.py 中查看。需要 Python 3.9+，Jacobian lens 为独立重实现，作者声明未对照原论文结果验证。
+Python 工具包，在 latent、token、sentence 三个尺度上搜索改变模型解题概率的事件，统一打分公式 event_importance 并链接成图。命令覆盖搜索、J-lens 校准、事件链接、导出（dpo/pivotal_tokens/reasoning_patterns 等）、Hugging Face 上传、转向向量构建与应用，以及带按请求转向的 OpenAI 兼容服务（MLX/PyTorch 双后端）。面向机制可解释性研究者；README 注明结果为观察性而非因果性，latent 部分未对照论文作者结果验证。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ PTS 是一个因果事件搜索框架，在潜在元 token、发出的关键 tok
 
 ## 能力要点
 
-- 三个尺度（潜在/token/句子）统一评分与事件链接
-- 导出 DPO 对、推理模式、转向向量等多种数据格式
-- pts serve 提供带逐请求转向的 OpenAI 兼容服务
-- pts discover 在行为评测上自动生成并对照验证转向向量
+- 三尺度事件搜索（latent/token/sentence）共享 event_importance 打分与统一事件图
+- 可导出 DPO 对、reasoning_patterns 等格式并推送到 Hugging Face
+- 转向向量在 MLX 与 PyTorch 后端残差流同一注入点结果一致
+- import pts 不加载 torch/transformers，模型代码按需加载
 
 ## 适用场景
 
-- 为模型微调生成 DPO 偏好对数据集
-- 机制可解释性研究：定位影响答案的关键推理事件
-- 构建并验证行为转向向量（如 sycophancy 评测）
-- 通过可视化器检查模型推理过程的事件链
+- 定位模型推理中翻转成功概率的关键 token 与推理句
+- 从关键事件导出 DPO 训练数据
+- 在标注行为评测上构建并验证转向向量
+- 用可视化器查看已发布的结果
 
 ## 场景标签
 
-`模型评测` `微调` `科研工具` · 领域:评测与运维
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **A causal-event search framework for model reasoning.**
-> L105: |Command|Does|
-> L107: |`pts run --granularity token\|sentence\|latent\|all`|Search for pivotal events|
+> L5: PTS is a Python toolkit for finding where a language model's reasoning changes its chance of solving a task. It anal
+> L114: |`pts export --format …`|`causal_events`, `metatokens`, `pivotal_tokens`, `thought_anchors`, `dpo`, `reasoning_pat
+> L118: |`pts serve`|OpenAI-compatible server with per-request steering (MLX or PyTorch)|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `a0e875926960` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `25bd65982a2e` · [字段定义](../../DATASET.md)*

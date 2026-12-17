@@ -2,15 +2,15 @@
 
 ⭐ 113 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/tokenlearn) · [官网](https://minish.ai/packages/tokenlearn/usage) · 组织维护
 
-**预训练 Model2Vec 静态词嵌入模型的训练方法库**
+**为 NLP 研究与工程预训练 Model2Vec 静态词嵌入的训练工具**
 
-MinishLab 维护的 Python 包，用于预训练 Model2Vec 静态嵌入模型（如 Potion 系列）。流程分两步：featurize 从任意 sentence transformer 与 HuggingFace 数据集生成 mean token 嵌入数据集，train 以这些嵌入为目标训练静态模型，并可推送至 Hub。训练产出基础模型与加权模型两个版本。限制：代码假设 tokenizer 的 padding token ID 为 0，否则需修改代码。提供 CLI 命令与可选评测依赖。
+Tokenlearn 是 MinishLab 提供的静态嵌入模型训练方法与 Python 包，通过两步流程预训练 Model2Vec 静态嵌入模型：featurize 步骤用 sentence transformer 从 HuggingFace 数据集生成词元平均嵌入，train 步骤以这些嵌入为目标预训练静态模型。曾用于训练 Potion 系列模型（potion-base-32M 至 2M）及 potion-multilingual-128M。提供 CLI 命令、可选评估依赖与引用信息，训练假设 tokenizer 的 padding token ID 为 0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ MinishLab 维护的 Python 包，用于预训练 Model2Vec 静态嵌入模型（
 
 ## 能力要点
 
-- featurize CLI 从 sentence transformer 生成 mean token 嵌入数据集
-- train CLI 训练 Model2Vec 静态模型，产出基础与加权两个版本
-- 数据集与模型支持 HuggingFace Hub 推送与 repo ID 读取
-- 用于训练 Potion 系列模型（potion-base-32M 等）
+- featurize CLI 从任意 HuggingFace 数据集生成词元平均嵌入数据集
+- train CLI 以特征化嵌入为目标预训练 Model2Vec 静态模型
+- 训练输出基础模型与加权模型两个版本，加权版用于下游任务
+- 提供可选评估依赖与 MTEB 类任务评估代码
 
 ## 适用场景
 
-- 训练自己的 Model2Vec 静态嵌入模型
-- 基于任意 HuggingFace 数据集蒸馏 sentence transformer 为静态嵌入
+- 从自有语料预训练静态嵌入模型
 - 复现 Potion 系列模型的训练流程
+- 训练后将模型推送到 HuggingFace Hub 并做基准评估
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ MinishLab 维护的 Python 包，用于预训练 Model2Vec 静态嵌入模型（
 
 ## 证据(README 行号)
 
-> L15: Tokenlearn is a method to pre-train Model2Vec static embedding models. The original version, used to train the firs
-> L25: Tokenlearn consists of two steps: **featurize** (create mean token embeddings from a sentence transformer) and **tr
+> L16: Tokenlearn is a method to pre-train Model2Vec static embedding models. The original version, used to train the firs
+> L26: Tokenlearn consists of two steps: **featurize** (create mean token embeddings from a sentence transformer) and **tr
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ec480a2f7439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6b474fe43657` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **面向研究者的 LLM 推理服务离散事件模拟器**
 
-用于模拟现代 LLM serving 系统的离散事件模拟器，针对复杂并行、运行时优化、MoE 稀疏架构与有状态负载（reasoning agents、RL rollouts）的 serving 设计研究。当前模拟 vLLM 逻辑的 serving 行为。通过校准的算子、通信、传输与 KV-cache 内存模型产出仿真结果，用于在 SLA 约束下比较部署配置，避免在 GPU 集群上反复部署的时间与资金成本。仿真可全 CPU 运行；对新硬件收集 profiling 数据需至少 1 块 GPU，并使用独立的 conda 环境以隔离 vllm/flashinfer 的 CUDA 版本依赖。
+Frontier 是一个 LLM serving 的离散事件模拟器，在 CPU 上追踪请求从到达、调度、GPU 执行、KV cache 传输到 token 交付的全过程，用于在部署到 GPU 集群前比较不同服务架构与并行配置的延迟、吞吐和内存表现。支持 co-located、PDD、AFD 三类架构，可按 vLLM 版本建模调度与算子行为，用 Roofline 预测器或实测 profile 做性能预测。模拟仅需 CPU 与 Python 3.10+；采集实测 profile 则需访问目标 GPU。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持共置、PDD 与 AFD 三类 serving 架构的模拟
-- 将 CUDA Graph、投机解码、前缀缓存、量化等建模为运行时行为而非简单加速系数
-- 仿真可在纯 CPU 机器上借助预编译 profiling 数据库完整执行
-- 提供 SLA 约束下的 Pareto 前沿搜索等四类论文级用例
+- 模拟 co-located、PDD、PD-AF 三类服务架构的请求全流程
+- 按 vLLM 版本（v0.10.2/v0.28.0 等）选择调度与算子 profile
+- Roofline 预测器可在无 GPU、无 profile 表条件下估算算子耗时
+- 对 vLLM 做端到端准确性测试以校准模拟结果
 
 ## 适用场景
 
-- 在 SLA 约束下搜索最优 serving 架构与并行配置
-- 评估异构 GPU 分配下 disaggregated serving 的成本效率
-- 验证多轮推理与 RL rollout 场景的调度策略
-- 在不实际部署的情况下探索大规模 GPU 设计空间
+- 部署前搜索满足 TTFT 与生成速度 SLA 的架构与并行配置
+- 评估异构 GPU 分配在分离式服务下的成本效率
+- 验证多轮推理工作负载的有状态调度策略
+- 测试 RL rollout 中动态切换并行布局对长尾时长的影响
 
 ## 场景标签
 
- · 领域:LLM 基础设施/系统仿真
+ · 领域:LLM 基础设施/推理服务仿真
 
 ## 证据(README 行号)
 
-> L21: Frontier is a discrete-event simulator for modern LLM serving. It is built for serving systems that combine complex
-> L31: - **Fidelity**: Frontier combines calibrated operator, communication, transfer, and KV-cache memory models to make 
+> L22: Frontier is a discrete-event simulator for LLM serving. It tracks requests from arrival through scheduling, GPU exe
+> L29: - **Engine behavior.** Select a vLLM version to model its scheduling, CUDA Graph capture sizes, and KV transfer beh
+> L31: - **Runtime optimizations.** Study how chunked prefill, prefix caching, speculative decoding, and CUDA Graphs affec
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6efc09635c39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `77b15e33e124` · [字段定义](../../DATASET.md)*

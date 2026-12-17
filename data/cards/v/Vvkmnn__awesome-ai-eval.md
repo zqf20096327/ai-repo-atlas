@@ -2,9 +2,9 @@
 
 ⭐ 131 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/Vvkmnn/awesome-ai-eval) · 个人维护
 
-**面向工程师的 LLM/RAG/Agent 评测基准与平台策展清单**
+**面向开发者与评测者的 LLM/RAG/Agent 评测资源清单**
 
-一份按类目组织的 AI 评测资源聚合清单：收录约 90 个基准（按 Agent、通用、长上下文、多模态、安全、垂直领域分节）、约 25 个排行榜，以及云托管与自托管两类评测平台条目，另设指南资源节。每个条目附一句功能描述。面向需要为模型、RAG 管线或 Agent 选择评测方式的工程师与研究者。仓库以 awesome-list 形式维护，含贡献指引，本体不提供评测执行代码。
+一份按类别组织的 AI 评测资源索引，收录基准测试（Agents、General、Long-Context、Multimodal、Safety、Specialized 六类）、公开排行榜（AgentBurn、HELM、Open LLM Leaderboard 等）以及云托管与自托管两类评测平台（LangSmith、Arize Phoenix、Giskard 等）。每条目附一句话说明。清单本身不含代码，无安装与运行流程，通过社区贡献方式维护更新。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 Agent/通用/长上下文/多模态/安全/垂直领域六类组织基准条目
-- 收录云托管、托管与自托管三类评测平台并列对比
-- 包含 MMLU、SWE-bench、GAIA、Humanity's Last Exam 等知名基准条目
-- 附评测课程与失败模式分类等学习资源
+- 按 Agents/General/Long-Context/Multimodal/Safety/Specialized 六类组织基准测试条目
+- 收录公开排行榜与逐任务成本数据集
+- 区分 Cloud、Managed、Self-Hosted 三类评测平台
 
 ## 适用场景
 
-- 为 LLM 应用选型合适的评测基准
-- 查找可自托管的评测与观测平台
-- 为 Agent 的工具调用与安全能力挑选测试集
+- 为模型选型查找合适的基准测试与排行榜
+- 搭建 LLM 应用时挑选评测与监控平台
+- 查找安全性/越狱鲁棒性方向的评测资源
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 
 > L1: # Awesome AI Eval Awesome
 > L7: ## Contents
-> L11: ## Benchmarks
+> L134: ## Platforms
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8e5b48c09652` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cac23f2e0037` · [字段定义](../../DATASET.md)*
