@@ -41,6 +41,18 @@
 > L10: Computational biology labs, CRO startups, and life-science builders rely daily on international cloud compute clust
 > L36: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ObiGeorgette0043/coregold-usdt-vcc-shanghai-baoshan-biopharma-ai-agents-research-saas-guide- 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-16 14 → 2026-12-17 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `7e9418ca6ba9` · [字段定义](../../DATASET.md)*

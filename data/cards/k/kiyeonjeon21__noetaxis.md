@@ -40,6 +40,18 @@
 > L49: QueryPad points an AI at a folder of CSV/Parquet/JSON files (or a live Postgres, MySQL or SQLite database), profile
 > L133: `ask` runs an **agentic loop**: grounded in the inferred relationships and the semantic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kiyeonjeon21/noetaxis 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-16 27 → 2026-12-17 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `68bf35baa760` · [字段定义](../../DATASET.md)*

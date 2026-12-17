@@ -42,6 +42,18 @@
 > L115: |项目|调用名|用途|
 > L117: |Unreal VFX|`$unreal-vfx`|拆解参考视频，制作 Niagara 特效，编排镜头并检查工程改动与成片|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DaxingVFX/UE-VFX-Skill 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 15 --> 24
+    line [16, 23]
+```
+
+2026-12-16 16 → 2026-12-17 23（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fb4217f21a37` · [字段定义](../../DATASET.md)*

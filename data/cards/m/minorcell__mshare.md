@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "minorcell/mshare 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    title "minorcell/mshare 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 3 --> 8
-    line [4, 7]
+    line [4, 7, 7]
 ```
 
-2026-12-14 4 → 2026-12-16 7（+3）
+2026-12-14 4 → 2026-12-17 7（+3）
 
 
 ---

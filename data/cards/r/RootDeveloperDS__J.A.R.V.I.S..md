@@ -45,12 +45,12 @@ Python + CustomTkinter 构建的桌面个人 AI 助手，灵感来自钢铁侠�
 ```mermaid
 xychart-beta
     title "RootDeveloperDS/J.A.R.V.I.S. 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-17 12 → 2026-12-16 12（+0）
+2026-11-18 12 → 2026-12-17 12（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/azure-devops-skills 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
+    title "microsoft/azure-devops-skills 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-23", "2026-12-16", "2026-12-17"]
     y-axis "stars" 56 --> 60
-    line [57, 58, 59]
+    line [57, 58, 59, 59]
 ```
 
-2026-11-17 57 → 2026-12-16 59（+2）
+2026-11-18 57 → 2026-12-17 59（+2）
 
 
 ---

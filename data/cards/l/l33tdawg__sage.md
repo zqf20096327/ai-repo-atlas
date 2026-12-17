@@ -2,9 +2,9 @@
 
 ⭐ 270 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
 
-**为 AI Agent 提供带签名、准入与审计的治理型记忆层**
+**给 AI agent 提供可治理、可审计的记忆与消息层**
 
-SAGE 是面向 AI Agent 的治理型记忆与消息层：每条记忆由 Agent 签名、经审查性准入流程提交、按权限范围限定访问，并保留可检查的审计轨迹。本地运行单个 CometBFT 验证者，多验证者网络需 BFT 法定人数。支持 MCP 客户端（Claude Code、Codex、Cursor）、Python SDK 与签名 REST API 三种接入方式，提供 CEREBRUM 本地仪表盘管理链健康、联邦、召回调优与任务；存储层为 BadgerDB 加 SQLite/PostgreSQL+pgvector。
+SAGE 是面向 AI agent 的受治理记忆与消息层：每条记忆由 agent 签名写入、经可审查的准入生命周期提交，按权限与分级控制访问，并保留可检视的审计轨迹。支持个人单验证器节点与多验证器 BFT 法定人数网络，本地默认存储，可选联邦、连接器与加密保管库。通过 MCP（HTTP/stdio）、Python SDK 或签名 REST API 接入，配套 CEREBRUM 本地仪表盘管理准入、召回与任务协作。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@ SAGE 是面向 AI Agent 的治理型记忆与消息层：每条记忆由 Agent �
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent 签名写入 + 审查准入生命周期 + 审计轨迹的记忆治理
-- 支持 MCP、Python SDK 与签名 REST API 三种接入方式
-- 个人节点单验证者，多验证者部署走 BFT 共识，可联邦多链
-- CEREBRUM 本地仪表盘：3D 记忆脑图、召回引擎调优、vault 加密
+- agent 签名写入 + 审查准入生命周期 + 审计轨迹
+- 支持 CometBFT 共识（个人单验证器 / 多验证器 BFT 网络）
+- MCP、Python SDK、签名 REST API 三种接入方式
+- CEREBRUM 本地仪表盘：链健康、联邦、召回调优、任务与加密控制
 
 ## 适用场景
 
-- 让 AI 客户端跨会话记录并召回有出处的工作经验
-- 团队对 Agent 记忆的准入、权限与分类做管控
-- 多验证者部署下跨链联邦共享 Agent 记忆
+- 让跨会话工作的 agent 记录并召回经验与决策
+- 团队对 agent 记忆的写入、访问与准入做治理审计
+- 多 agent 间的任务分配、收件箱与运行时交接
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: SAGE is a governed memory and messaging layer for AI agents. Every memory is
 > L15: Works with Claude Code, Codex, Cursor and other MCP-capable clients. Developers
-> L206: **Agents are not validators.** Personal mode runs one real CometBFT validator
+> L162: |Python SDK|Building a memory-aware agent or application with sync/async clients|Developer quickstart · SDK refere
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "l33tdawg/sage 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-12", "2026-12-16"]
+    title "l33tdawg/sage 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 264 --> 271
-    line [265, 266, 267, 268, 269, 270]
+    line [265, 266, 267, 268, 269, 270, 270]
 ```
 
-2026-11-17 265 → 2026-12-16 270（+5）
+2026-11-18 265 → 2026-12-17 270（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3fbaeb031c96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `756f21166fcd` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ AWS samples 出品的 Electron 桌面应用 ARchitect：面向会计师、HR、�
 ```mermaid
 xychart-beta
     title "aws-samples/sample-automated-reasoning-formalization 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-17 44 → 2026-12-16 44（+0）
+2026-11-18 44 → 2026-12-17 44（+0）
 
 
 ---

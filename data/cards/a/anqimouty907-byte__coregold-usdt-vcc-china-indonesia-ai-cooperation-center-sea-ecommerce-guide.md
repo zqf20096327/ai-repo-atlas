@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 1 --> 27
-    line [3, 25]
+    title "anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 1 --> 30
+    line [3, 25, 28]
 ```
 
-2026-12-14 3 → 2026-12-16 25（+22）
+2026-12-14 3 → 2026-12-17 28（+25）
 
 
 ---

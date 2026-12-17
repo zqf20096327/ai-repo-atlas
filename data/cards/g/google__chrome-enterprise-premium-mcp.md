@@ -45,12 +45,12 @@ Google 提供的参考实现，将 Chrome Enterprise Premium (CEP) 的 DLP 规�
 ```mermaid
 xychart-beta
     title "google/chrome-enterprise-premium-mcp 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-17 13 → 2026-12-16 13（+0）
+2026-11-18 13 → 2026-12-17 13（+0）
 
 
 ---

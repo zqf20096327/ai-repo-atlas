@@ -2,9 +2,9 @@
 
 ⭐ 280 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/openai/openai-guardrails-python) · [官网](https://guardrails.openai.com) · 组织维护
 
-**给 LLM 应用加可配置安全与合规检查的 Python 护栏库**
+**给 LLM 应用加输入/输出安全合规检查的 Python 库**
 
-OpenAI 官方 Python 库（Preview 阶段），封装 OpenAI Python 客户端，在请求前后执行可配置的护栏检查：关键词过滤、竞品提及、Moderation API、URL 过滤、密钥检测、PII（基于 spaCy 模型）、幻觉检测（对照向量库）、越狱与提示注入检测、NSFW、离题与自定义提示检查等 13 类。护栏配置通过向导导出 JSON 文件使用，触发时可抛出 tripwire 异常；同时集成 OpenAI Agents SDK（GuardrailAgent），并提供在标注数据集上评测护栏表现的评测工具。Requires Python 3.11+，pip 安装。
+OpenAI Guardrails 的 Python 实现，包装 OpenAI Python 客户端，在调用层对输入与输出执行可配置校验，触发 tripwire 时拦截请求；与 OpenAI Agents SDK 通过 GuardrailAgent 集成。内置 12 类检查：关键词过滤、竞品提及、内容审核、URL 白/黑名单、密钥泄露、PII、幻觉检测、越狱与提示注入检测、NSFW、跑题、自定义提示检查。另提供基于标注数据集的评估命令，量化各检查的触发表现。需 Python 3.11+，调用付费 OpenAI API，费用由开发者承担。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 官方 Python 库（Preview 阶段），封装 OpenAI Python 客户端，
 
 ## 能力要点
 
-- 13 类可配置护栏：PII、密钥、幻觉、越狱、提示注入、Moderation 等
-- 封装 OpenAI 客户端与 Agents SDK（GuardrailAgent / GuardrailsOpenAI）
-- 提供标注数据集上的护栏评测与基准工具（benchmark 扩展）
-- 配置经向导导出 JSON，触发护栏抛出 GuardrailTripwireTriggered
+- 包装 OpenAI 客户端，用 GuardrailsOpenAI 替换 OpenAI 即接入校验
+- 12 类内置检查（PII、越狱、提示注入、幻觉检测、密钥泄露等）
+- 与 OpenAI Agents SDK 集成，支持输入/输出与工具检查
+- 基于标注数据集的 guardrail 评估与基准命令
 
 ## 适用场景
 
-- 为我的 LLM 应用在输入输出两侧拦截 PII 与密钥泄露
-- 在 Agents SDK 的 agent 上加越狱与提示注入防护
-- 用标注数据集测量护栏配置的触发准确率
+- 上线前为 LLM 应用加 PII 与密钥泄露拦截
+- 用标注数据集评估 guardrail 配置的触发表现
+- 为 Agents SDK agent 加输入/输出安全检查
 
 ## 场景标签
 
@@ -44,14 +44,14 @@ OpenAI 官方 Python 库（Preview 阶段），封装 OpenAI Python 客户端，
 
 ```mermaid
 xychart-beta
-    title "openai/openai-guardrails-python 星数(近 11 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 266 --> 280
-    line [267, 268, 269, 270, 271, 272, 273, 275, 277, 278, 279]
+    title "openai/openai-guardrails-python 星数(近 12 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 266 --> 281
+    line [267, 268, 269, 270, 271, 272, 273, 275, 277, 278, 279, 280]
 ```
 
-2026-11-17 267 → 2026-12-16 279（+12）
+2026-11-18 267 → 2026-12-17 280（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `e5cc7cf9b56f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `851d70a870f2` · [字段定义](../../DATASET.md)*

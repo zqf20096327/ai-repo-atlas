@@ -42,6 +42,18 @@
 > L14: Linetest is an open-source video editor for macOS and Windows. Connect Codex, Claude or your own model, select a cl
 > L90: The desktop app connects to agents over ACP (Agent Client Protocol). Agents use MCP (Model Context Protocol) tools 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codexiaoke/linetest 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-16 6 → 2026-12-17 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `883f01db5591` · [字段定义](../../DATASET.md)*

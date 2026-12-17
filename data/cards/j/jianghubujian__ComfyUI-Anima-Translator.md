@@ -40,6 +40,18 @@
 > L3: 面向 Anima 模型的提示词翻译节点：把中文画面描述翻成 Danbooru 标签（正面 + 负面），**纯离线**；先查本地词典，翻不出来的残片再交给工作流里的 CLIP 大模型（如 Qwen3-0.6B）补译。附带 LoRA 触
 > L37: |`Anima 提示词翻译器`|输入中文 → 输出 `positive` / `negative` / `report` 三段文本；底部按钮可选 LoRA、提取触发词|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jianghubujian/ComfyUI-Anima-Translator 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-16 10 → 2026-12-17 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c388bff53cdb` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L14: It does not replace Muse: Muse is still the agent. This app only gives it the
 > L61: This app lets an AI use your PC: run commands, change files, see the screen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rody8708/zendrhax-link 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-16 3 → 2026-12-17 7（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `d59d0e38eaf9` · [字段定义](../../DATASET.md)*

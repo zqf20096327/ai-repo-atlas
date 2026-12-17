@@ -41,6 +41,18 @@ VS Code 与 Cursor 扩展，把 Claude Code、Codex、opencode、Pi 四个编码
 > L117: |Agent|Start and resume|Fork|Auto-import|Find Session|Notifications|VS Code panel|
 > L126: Each agent keeps its own sessions. Agntree reads them through the interface that agent supports and copies nothing
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "subhashkhileri/agntree 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d0326e5d6136` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ FAT Forensics（fatf）是基于 SciPy/NumPy 的 Python 工具箱，针对数据
 
 ```mermaid
 xychart-beta
-    title "fat-forensics/fat-forensics 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "fat-forensics/fat-forensics 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 76 --> 79
-    line [77, 78]
+    line [77, 78, 78]
 ```
 
-2026-11-17 77 → 2026-12-16 78（+1）
+2026-11-18 77 → 2026-12-17 78（+1）
 
 
 ---

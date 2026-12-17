@@ -44,13 +44,13 @@ JavaScript 参考实现：将伴侣对话线程组织为三层——近 8 条消
 
 ```mermaid
 xychart-beta
-    title "ellivien/ellivien-three-tier-context 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    title "ellivien/ellivien-three-tier-context 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-10 18 → 2026-12-16 19（+1）
+2026-12-10 18 → 2026-12-17 19（+1）
 
 
 ---

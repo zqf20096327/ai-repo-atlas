@@ -46,12 +46,12 @@ Hermespace 是 Hermes Agent 的配套组件（自述非官方 Nous Research 产�
 ```mermaid
 xychart-beta
     title "PabloTheThinker/hermespace 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-17 10 → 2026-12-16 10（+0）
+2026-11-18 10 → 2026-12-17 10（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L86: **Proposal Skill V2 管的是整条链路**：理解资料、建立观点、写成母稿、锁定视觉语言、逐页生产、吸收评论、核对交付，以及在定稿之后把方案编译成可直接上台投屏的**离线 HTML 讲解台**。Agent 负责推进，
 > L250: 默认安装到 `~/.codex/skills`（已有同名目录会安全中止，确认覆盖加 `--force`）。重启 Agent 后调用 `$qifei-proposal-v2`（或 `/qifei-proposal-v2`）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "coordinate-lab/qifei-proposal-skill 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 138 --> 141
+    line [139, 140]
+```
+
+2026-12-16 139 → 2026-12-17 140（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a8bfb88c809b` · [字段定义](../../DATASET.md)*

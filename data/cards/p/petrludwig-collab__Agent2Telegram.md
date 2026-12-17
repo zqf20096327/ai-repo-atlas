@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "petrludwig-collab/Agent2Telegram 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-12", "2026-12-16"]
+    title "petrludwig-collab/Agent2Telegram 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25]
+    line [23, 24, 25, 25]
 ```
 
-2026-11-17 23 → 2026-12-16 25（+2）
+2026-11-18 23 → 2026-12-17 25（+2）
 
 
 ---

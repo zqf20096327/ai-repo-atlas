@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "liangdabiao/AI-generated-English-podcast-videos 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-12-10", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 188 --> 195
-    line [189, 190, 192, 193, 194]
+    title "liangdabiao/AI-generated-English-podcast-videos 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 188 --> 196
+    line [189, 190, 192, 193, 194, 195]
 ```
 
-2026-11-17 189 → 2026-12-16 194（+5）
+2026-11-18 189 → 2026-12-17 195（+6）
 
 
 ---

@@ -45,12 +45,12 @@ aws-samples 提供的生成式 AI 示例应用：检测 AWS What's New 等网页
 ```mermaid
 xychart-beta
     title "aws-samples/whats-new-summary-notifier 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-17 50 → 2026-12-16 50（+0）
+2026-11-18 50 → 2026-12-17 50（+0）
 
 
 ---

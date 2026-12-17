@@ -46,12 +46,12 @@ MacPaw 开源的 Swift 6.1+ 包，将 AI 管道分为三层：result-builder 声
 ```mermaid
 xychart-beta
     title "MacPaw/ComposablePipelines 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-17"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-17 28 → 2026-12-16 29（+1）
+2026-11-18 28 → 2026-12-17 29（+1）
 
 
 ---

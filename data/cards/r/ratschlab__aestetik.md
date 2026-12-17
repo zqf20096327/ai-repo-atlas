@@ -45,13 +45,13 @@ AESTETIK 是论文 “Representation learning for multi-modal spatially resolved
 
 ```mermaid
 xychart-beta
-    title "ratschlab/aestetik 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "ratschlab/aestetik 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 27 --> 30
-    line [28, 29]
+    line [28, 29, 29]
 ```
 
-2026-11-17 28 → 2026-12-16 29（+1）
+2026-11-18 28 → 2026-12-17 29（+1）
 
 
 ---

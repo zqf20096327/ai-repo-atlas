@@ -42,6 +42,18 @@ DSH Desktop 的插件，把四类外部来源导入本地知识库：Confluence 
 > L49: - **Agent tools with provenance.** `kb_search`, `kb_read`, `kb_review` and `kb_status` return the
 > L73: - DSH Desktop `0.2.2-rc.x` (tested with `0.2.2-rc.5`).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flumpfox/dsh-knowledge-base 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5350e56af108` · [字段定义](../../DATASET.md)*

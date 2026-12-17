@@ -44,13 +44,13 @@ DeepAgent Code 结合桌面编码工作区与终端 agent，共享同一执行�
 
 ```mermaid
 xychart-beta
-    title "deepagent-ltd/deepagent-code 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    title "deepagent-ltd/deepagent-code 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-07", "2026-12-16", "2026-12-17"]
     y-axis "stars" 391 --> 433
-    line [429, 430, 394]
+    line [429, 430, 394, 394]
 ```
 
-2026-11-17 429 → 2026-12-16 394（-35）
+2026-11-18 429 → 2026-12-17 394（-35）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 221 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nolan0722/TRAE-Ollama-Bridge) · 个人维护 · 中文 README
 
-**将本地 Ollama 包装为 OpenAI 兼容接口的桥接代理**
+**给 IDE 用户的 Ollama→OpenAI 兼容接口桥接代理**
 
-面向 TRAE 等无法自定义模型服务商或 Base URL 的 IDE 用户的代理服务：把本地 Ollama 模型包装为 OpenAI 兼容的 /v1 接口，支持流式/非流式响应与模型映射管理。提供 WebUI 管理映射与聊天测试；通过本地 CA 证书、hosts 写入与 443 端口转发的系统拦截策略，透明接管固定访问 api.openai.com 的客户端。需预先配置好可运行的 Ollama 环境，README 声明因 TRAE 已原生支持 Ollama 而停止维护。
+将本地 Ollama 模型封装为 OpenAI 兼容的 /v1 接口，供 TRAE 等固定服务商、不可修改 Base URL 的 IDE 客户端接入本地模型。提供 WebUI 管理模型映射与聊天测试，支持显式桥接与透明拦截两种模式（后者通过本地 CA、hosts 与 443 端口转发接管 api.openai.com 访问）；支持流式/非流式响应、API Key 校验与 think 标签剥离。README 声明项目已停止维护（TRAE 已原生支持 Ollama），仅提供 Windows 启动脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1 接口，支持流式/非流式响应
-- 本地 Ollama 模型映射为 OpenAI 风格模型 ID
-- 透明拦截模式：本地 CA + hosts + 443 端口转发接管固定请求
-- WebUI 管理映射、模型列表与聊天测试，支持可选 API Key 校验
+- OpenAI 兼容 /v1 接口与模型映射管理
+- 透明拦截模式：本地 CA + hosts + 443→PORT 转发
+- WebUI 提供模型列表刷新、映射管理与聊天测试
+- 支持连接远程 Ollama 或 LM Studio 等 OpenAI 兼容服务
 
 ## 适用场景
 
-- 在不能改 Base URL 的 IDE 中调用本地 Ollama 模型
-- 透明接管固定访问 api.openai.com 的客户端
-- 通过 WebUI 管理模型映射并测试连通性
+- 在 TRAE 等 IDE 中使用本地 Ollama 模型
+- 为无法修改 Base URL 的客户端接入自定义模型
+- 通过 WebUI 测试和管理模型映射
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L9:  由于在 TRAE （或其他IDE）中模型服务商被固定，无法使用本地Ollama模型或修改 Base URL。通过本项目，可让这些客户端直接与本地 Ollama 交互，绕开 IDE 限制。
 > L12: 将本地 Ollama 模型包装为 OpenAI 兼容接口，用于解决在 TRAE 等 IDE 中无法自定义模型或 API Base 时的限制。
-> L16: - OpenAI 兼容 `/v1` 接口：即插即用，兼容 TRAE 等主流 IDE 请求格式。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Nolan0722/TRAE-Ollama-Bridge 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-14", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-14", "2026-12-17"]
     y-axis "stars" 219 --> 222
     line [220, 221, 221]
 ```
 
-2026-11-17 220 → 2026-12-16 221（+1）
+2026-11-18 220 → 2026-12-17 221（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9754bc74e764` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `60c80b576d6f` · [字段定义](../../DATASET.md)*

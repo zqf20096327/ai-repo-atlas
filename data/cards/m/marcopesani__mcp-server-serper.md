@@ -42,6 +42,18 @@
 > L15: Serper MCP Server gives your AI assistant live Google results: web search, images, videos, news, places, Google Map
 > L27: - **Stateless.** No sessions and no stored data. The HTTP mode serves each request with a fresh server, so you can 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcopesani/mcp-server-serper 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 171 --> 173
+    line [172, 172]
+```
+
+2026-12-16 172 → 2026-12-17 172（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `28afe3827dec` · [字段定义](../../DATASET.md)*

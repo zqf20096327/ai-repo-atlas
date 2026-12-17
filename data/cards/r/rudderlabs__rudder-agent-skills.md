@@ -44,13 +44,13 @@ RudderStack 官方维护的 Claude Code 插件市场与 Agent Skills 集合，�
 
 ```mermaid
 xychart-beta
-    title "rudderlabs/rudder-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "rudderlabs/rudder-agent-skills 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-17 19 → 2026-12-16 20（+1）
+2026-11-18 19 → 2026-12-17 20（+1）
 
 
 ---

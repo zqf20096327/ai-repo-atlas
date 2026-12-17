@@ -40,6 +40,18 @@
 > L7: **深度拓展：机器人与智能硬件团队的“软件仿真 + 跨境器件海淘”双轨 FinOps 架构**
 > L12: ### 🔍 核心干货：机器人研发与硬件创客团队的 6 个 CoreGold 实战法则
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 21 --> 25
+    line [22, 24]
+```
+
+2026-12-16 22 → 2026-12-17 24（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `def824d73412` · [字段定义](../../DATASET.md)*

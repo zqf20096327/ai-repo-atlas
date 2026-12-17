@@ -41,6 +41,18 @@ Darkwing 是一个终端 CLI 形态的 AI 编码 agent 运行壳（harness），
 > L76: |**Local Servers (Auto-Discovered)**|**Strata** (`:8084`, `v0.2.29 DFlash2` default), **Ollama** (`:11434`), **LM S
 > L78: |**Cloud & Custom APIs**|**Anthropic Claude** (native `/v1/messages` + prompt caching + Extended Thinking), **OpenA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LucasRPC/darkwing 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `261645c89986` · [字段定义](../../DATASET.md)*

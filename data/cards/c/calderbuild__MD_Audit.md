@@ -40,6 +40,18 @@
 > L21: **MD Audit** is a Python-based SEO diagnostic agent for Markdown content. It combines a rule-based engine (75% weig
 > L25: - **Dual-Engine Analysis** - Fast rules + intelligent AI insights
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calderbuild/MD_Audit 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-16 22 → 2026-12-17 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `40c0826fb125` · [字段定义](../../DATASET.md)*

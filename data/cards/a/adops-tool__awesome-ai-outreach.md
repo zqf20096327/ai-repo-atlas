@@ -39,6 +39,18 @@
 > L5: A curated list of AI-powered tools, autonomous SDRs, open-source projects, and agents for lead generation, social li
 > L7: The goal of this repository is to document the **Modern Growth Stack**, moving away from static databases and toward
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adops-tool/awesome-ai-outreach 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-16 3 → 2026-12-17 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e266fdcfe7d2` · [字段定义](../../DATASET.md)*

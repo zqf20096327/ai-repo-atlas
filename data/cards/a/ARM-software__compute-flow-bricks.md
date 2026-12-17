@@ -46,12 +46,12 @@ Arm 维护的 Compute Flow 可复用 AI 构件集合，覆盖 TTS、STT、LLM、
 ```mermaid
 xychart-beta
     title "ARM-software/compute-flow-bricks 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-17 5 → 2026-12-16 5（+0）
+2026-11-18 5 → 2026-12-17 5（+0）
 
 
 ---

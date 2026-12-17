@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "franciscovillaescusa/Quijote-simulations 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-17 107 → 2026-12-16 107（+0）
+2026-11-18 107 → 2026-12-17 107（+0）
 
 
 ---

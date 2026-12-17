@@ -41,6 +41,18 @@
 > L78: MeetSpot is an **AI Agent** - it makes autonomous decisions based on request complexity, not just executes searches
 > L106: Final Score = Rule Score × 0.4 + LLM Score × 0.6
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calderbuild/MeetSpot 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 541 --> 543
+    line [542, 542]
+```
+
+2026-12-16 542 → 2026-12-17 542（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5619f678ebdc` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Auth0 官方发布的 Agent Skills 技能包，供 Claude Code、Cursor、Codex�
 ```mermaid
 xychart-beta
     title "auth0/agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-17"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-17 59 → 2026-12-16 60（+1）
+2026-11-18 59 → 2026-12-17 60（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 533 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
 
-**为 Git/Jujutsu 仓库用多 AI 生成 commit 消息的 CLI**
+**多 AI 生成 Git/Jujutsu 提交信息的响应式 CLI**
 
-命令行工具，自动为 Git、YADM、Jujutsu 仓库生成提交消息，支持自动检测仓库类型。可同时向多个 AI 发起请求并从中选取消息，支持 OpenAI API 兼容服务、prepare-commit-msg 钩子集成、已有提交消息改写、提交前结构化代码审查（含严重级别）、自定义系统提示模板与 diff 压缩（README 称可减少 30-60% token 用量）。提供 Homebrew、npm、Nix、源码等多种安装方式，配套文档站点。
+aicommit2 是一个命令行工具，读取代码改动后调用 AI 生成提交信息，自动检测 Git、YADM、Jujutsu 三类仓库。响应式机制允许同时向多个 AI 发起请求并挑选结果；还提供提交前的 AI 代码审查、改写已有提交信息、prepare-commit-msg 钩子集成、自定义系统提示词模板，以及声称减少 30-60% token 用量的 diff 压缩。可通过 Homebrew、npm、Nix、源码安装。免责声明：项目与各 API 提供方无官方关联，用户需自行遵守 API 条款。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 同时向多个 AI 请求并选取提交消息（Reactive CLI）
+- 同时向多个 AI 发请求并选择提交信息
 - 支持 Git、YADM、Jujutsu 仓库自动检测
-- 可作为 prepare-commit-msg 钩子集成
-- diff 压缩以降低 token 用量，附带 AI 代码审查
+- 兼容任何实现 OpenAI API 规范的服务
+- 提交前的结构化 AI 代码审查
 
 ## 适用场景
 
-- 日常提交时自动生成规范的 commit message
-- 改写已有提交的消息
-- 提交前让 AI 做结构化代码审查
-- 在 LazyGit 等工作流中集成提交消息生成
+- 每次 git commit 自动生成规范提交信息
+- 在多个 AI 生成的候选提交信息中挑选
+- 把生成逻辑接入 prepare-commit-msg 钩子
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L26: _aicommit2_ automatically generates commit messages using AI. It supports Git, YADM (Yet Another Dotfiles Manager),
 > L31: - **Multi-AI Support**: Integrates with OpenAI, Anthropic Claude, Google Gemini, Mistral AI, Cohere, Groq, Ollama a
-> L33: - **Reactive CLI**: Enables simultaneous requests to multiple AIs and selection of the best commit message
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tak-bro/aicommit2 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16"]
+    title "tak-bro/aicommit2 星数(近 8 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17"]
     y-axis "stars" 528 --> 534
-    line [533, 532, 531, 529, 530, 531, 532, 533, 533]
+    line [532, 531, 529, 530, 531, 532, 533, 533]
 ```
 
-2026-11-17 533 → 2026-12-16 533（+0）
+2026-11-18 532 → 2026-12-17 533（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `464bb5b412f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4ec6539ca1bf` · [字段定义](../../DATASET.md)*

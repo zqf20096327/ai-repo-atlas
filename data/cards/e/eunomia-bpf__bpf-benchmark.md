@@ -45,13 +45,13 @@ bpf-bench 将 eBPF 优化定义为 LLM agent 的闭环搜索问题：agent 选�
 
 ```mermaid
 xychart-beta
-    title "eunomia-bpf/bpf-benchmark 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "eunomia-bpf/bpf-benchmark 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-11-17 27 → 2026-12-16 29（+2）
+2026-11-18 28 → 2026-12-17 29（+1）
 
 
 ---

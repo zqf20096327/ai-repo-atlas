@@ -41,6 +41,18 @@
 > L8: 如今越来越多 AI 应用团队和出海软件公司采用**“国内外混合部署”**：国内面向本土用户的核心推理跑在国产算力集群上，而面向海外用户的服务、跨境 CDN 加速、国际域名管理以及特定海外多模态模型调用，则部署在 **AWS、Clou
 > L34: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 17 --> 22
+    line [18, 21]
+```
+
+2026-12-16 18 → 2026-12-17 21（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c0cd2157d3cb` · [字段定义](../../DATASET.md)*

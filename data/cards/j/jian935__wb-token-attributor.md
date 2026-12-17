@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jian935/wb-token-attributor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 23 --> 33
-    line [24, 32]
+    title "jian935/wb-token-attributor 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 23 --> 36
+    line [24, 32, 35]
 ```
 
-2026-12-14 24 → 2026-12-16 32（+8）
+2026-12-14 24 → 2026-12-17 35（+11）
 
 
 ---

@@ -40,6 +40,18 @@
 > L7: It splits your AI agent into separate roles: **the dean** plans your curriculum
 > L76: Works with Claude Code (`claude`), Codex (`codex`), Gemini CLI (`gemini`), pi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luiscleto/opsimath 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `30b00430c4b0` · [字段定义](../../DATASET.md)*

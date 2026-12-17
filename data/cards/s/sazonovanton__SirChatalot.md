@@ -47,12 +47,12 @@ Python 实现的 Telegram 聊天机器人，连接任意 OpenAI 兼容 API（Ope
 ```mermaid
 xychart-beta
     title "sazonovanton/SirChatalot 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-17 74 → 2026-12-16 74（+0）
+2026-11-18 74 → 2026-12-17 74（+0）
 
 
 ---

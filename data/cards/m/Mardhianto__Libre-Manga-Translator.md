@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mardhianto/Libre-Manga-Translator 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    title "Mardhianto/Libre-Manga-Translator 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-16", "2026-12-17"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-11-17 4 → 2026-12-16 6（+2）
+2026-11-18 4 → 2026-12-17 6（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 231 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/yahor-punko/mavericks-os) · 个人维护
 
-**为 Claude Code 子代理提供跨会话持久状态与任务编排**
+**为 Claude Code 子代理提供跨会话状态与多仓库任务编排**
 
-面向 Claude Code 编码代理的编排框架：把项目状态写入版本化文件（BACKLOG.md、TASK_STATUS.md、PROCESS_STATE.json），通过专门化子代理角色（developer、QA、UX、security、architect 等）路由工作，用 pre-commit 校验器阻断状态不同步的提交（exit 2），并支持单/多仓库的 backlog 协调与 QA 门槛。默认以 bypassPermissions 自主执行工具，提供 SECURITY.md 说明与退出方式。安装依赖 Node.js 20+、Claude Code CLI 和 git。
+面向使用 Claude Code 运行 agent 驱动开发的操作者与小型团队：以版本化产物（BACKLOG.md、TASK_STATUS.md、PROCESS_STATE.json）持久化项目状态，使会话重启后从文件而非聊天记录恢复上下文；通过角色化子代理（developer、QA、UX、security、architect 等）路由工作，提供 pre-commit 校验器阻断积压/任务状态不同步的提交，并从单一控制仓库协调多仓库任务。安装经 curl 脚本或 git clone 加 node 脚本引导；依赖 Node.js 20+、Claude CLI 与 git。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 状态以版本化文件持久化，跨会话恢复而非从聊天记录重建
-- pre-commit 校验器阻断 BACKLOG/TASK_STATUS 漂移
-- spec 化子代理角色：developer、QA、UX、security、docs、architect
-- 跨仓库 backlog 协调（附 N=1 案例研究数据）
+- 版本化产物承载跨会话状态，可 diff 的决策历史
+- pre-commit 校验器阻断积压/任务状态漂移（exit 2）
+- 从单一控制仓库声明多仓库任务目标的多仓库协调
+- curl 一键 demo 与 node 脚本引导到已有项目
 
 ## 适用场景
 
-- 在多个仓库间用中央 backlog 协调代理开发任务
-- 长周期项目跨会话保持任务与交接状态
-- 提交前自动检测任务状态与实际改动不同步
+- 在多仓库项目中用 Claude Code 长期推进任务积压
+- 让 agent 会话中断后从文件恢复上下文继续工作
+- 在提交前自动检测积压与任务状态不同步
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: # Mavericks OS for Claude Code
 > L11: Mavericks persists project state across sessions, routes work through
 > L82: |Role-specialised execution & review|❌|❌|⚠️ manual assignment|✅ spec'd sub-agent roles (developer, QA, UX, security
+> L134: - Node.js 20+
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yahor-punko/mavericks-os 星数(近 26 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 97 --> 237
-    line [108, 112, 113, 117, 118, 121, 126, 130, 133, 143, 151, 159, 161, 167, 170, 173, 168, 172, 176, 178, 189, 198, 203, 214, 219, 226]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 101 --> 242
+    line [112, 113, 117, 118, 121, 126, 130, 133, 143, 151, 159, 161, 167, 170, 173, 168, 172, 176, 178, 189, 198, 203, 214, 219, 226, 231]
 ```
 
-2026-11-17 108 → 2026-12-16 226（+118）
+2026-11-18 112 → 2026-12-17 231（+119）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `be27c55f7420` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `937afb001e76` · [字段定义](../../DATASET.md)*

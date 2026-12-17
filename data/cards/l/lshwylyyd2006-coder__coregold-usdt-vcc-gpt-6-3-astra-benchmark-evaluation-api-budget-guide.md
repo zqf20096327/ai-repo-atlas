@@ -40,6 +40,18 @@
 > L8: 每当重磅新模型发布，AI 技术博主、开源榜单维护者以及企业模型选型架构师都要在第一时间做横向对比：把几百道高难度推理题、代码仓库修复任务并发扔给 **GPT-6.3 Astra、Claude、Gemini** 等多款旗舰模型跑分。这
 > L37: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 20 --> 25
+    line [21, 24]
+```
+
+2026-12-16 21 → 2026-12-17 24（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `eecfce3023ea` · [字段定义](../../DATASET.md)*

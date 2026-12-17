@@ -41,6 +41,18 @@
 > L119: cc-stand 用 Go（Golang）实现多 Agent 协作。Proxy 负责理解消息和起草回复，Execution 在独立会话中执行任务，工作台让你随时查看进度、补充信息或接手。
 > L124: - **Session 隔离的 ACP-First Execution**：长程工程任务按独立 **Session 与 Workspace** 派发给 15 类内置 Agent Runtime（优先走 **ACP 协议**，Pr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alibaba/cc-stand 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
+```
+
+2026-12-16 18 → 2026-12-17 19（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f81099988604` · [字段定义](../../DATASET.md)*

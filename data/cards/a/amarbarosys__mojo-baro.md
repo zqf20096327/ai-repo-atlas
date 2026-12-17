@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amarbarosys/mojo-baro 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    title "amarbarosys/mojo-baro 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 10 --> 15
-    line [11, 14]
+    line [11, 14, 14]
 ```
 
-2026-12-14 11 → 2026-12-16 14（+3）
+2026-12-14 11 → 2026-12-17 14（+3）
 
 
 ---

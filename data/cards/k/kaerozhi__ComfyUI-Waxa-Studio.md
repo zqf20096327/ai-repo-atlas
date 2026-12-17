@@ -42,6 +42,18 @@
 > L17: 所以这个包不做节点堆砌，只在三个方向上补工具：**能检索**（独立资产浏览器 + 侧车索引）、**能整理**（模板化归档）、**能输出**（Civitai 发布、PicList 上传、模型名规范化）。所有功能共用一个前提：Comf
 > L228: cd <ComfyUI>/custom_nodes
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaerozhi/ComfyUI-Waxa-Studio 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-16 5 → 2026-12-17 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4fa42993cf68` · [字段定义](../../DATASET.md)*

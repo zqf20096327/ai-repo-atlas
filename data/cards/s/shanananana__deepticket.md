@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shanananana/deepticket 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "shanananana/deepticket 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 53 --> 71
-    line [70, 54]
+    line [70, 54, 54]
 ```
 
-2026-11-17 70 → 2026-12-16 54（-16）
+2026-11-18 70 → 2026-12-17 54（-16）
 
 
 ---

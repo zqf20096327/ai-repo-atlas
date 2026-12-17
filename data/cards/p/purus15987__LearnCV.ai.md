@@ -46,12 +46,12 @@ JBIET 学院 M. Purushotham 讲授的 Computer Vision（2025）官方课程主�
 ```mermaid
 xychart-beta
     title "purus15987/LearnCV.ai 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-17 12 → 2026-12-16 12（+0）
+2026-11-18 12 → 2026-12-17 12（+0）
 
 
 ---

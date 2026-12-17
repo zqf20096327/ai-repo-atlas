@@ -46,13 +46,13 @@ Framewright 是运行于 Windows 工作站的本地优先分镜与前期制作�
 
 ```mermaid
 xychart-beta
-    title "raydeStar/framewright 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    title "raydeStar/framewright 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-10 11 → 2026-12-16 12（+1）
+2026-12-10 11 → 2026-12-17 12（+1）
 
 
 ---

@@ -41,6 +41,18 @@ README 是 CoreGold 虚拟卡平台的使用指南：介绍以 USDT（TRON/TRC20
 > L38: ### Step 1: Register on CoreGold
 > L10: Whether you are subscribing to verified offline GPS mapping apps (like AllTrails+, Gaia GPS, or OnX), booking inter
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 18
+    line [14, 17]
+```
+
+2026-12-16 14 → 2026-12-17 17（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `84d62c5e6c47` · [字段定义](../../DATASET.md)*

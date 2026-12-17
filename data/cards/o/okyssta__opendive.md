@@ -42,6 +42,18 @@
 > L7: OpenDive is a provider-agnostic computer-use agent inspired by OpenAI's
 > L9: screenshot → act → screenshot loop, the model sees a **continuous stream
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okyssta/opendive 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-16 3 → 2026-12-17 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `be9f3e49b439` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CerebralCoding/refract 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    title "CerebralCoding/refract 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 21 --> 26
-    line [22, 25]
+    line [22, 25, 25]
 ```
 
-2026-12-14 22 → 2026-12-16 25（+3）
+2026-12-14 22 → 2026-12-17 25（+3）
 
 
 ---

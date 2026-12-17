@@ -44,13 +44,13 @@ Bagz 是一种存储字节记录（通常为序列化 protocol buffer）序列�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/bagz 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 69 --> 73
-    line [70, 71, 72, 72]
+    title "google-deepmind/bagz 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 70 --> 73
+    line [71, 72, 72]
 ```
 
-2026-11-17 70 → 2026-12-16 72（+2）
+2026-11-18 71 → 2026-12-17 72（+1）
 
 
 ---

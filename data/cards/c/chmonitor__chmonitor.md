@@ -1,10 +1,10 @@
 # chmonitor/chmonitor
 
-⭐ 307 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
+⭐ 307 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 个人维护
 
-**ClickHouse 集群运维监控仪表盘与 AI 优化建议工具**
+**给 ClickHouse 运维者的监控仪表盘与 AI 优化建议工具**
 
-面向 ClickHouse 的仪表盘与运维顾问：读取 system.* 表展示查询、合并、复制、存储与健康状态，并给出 AI 驱动的优化建议（projections、skip indexes、PREWHERE、物化视图），但不会代为执行 DDL。支持多主机单面板查看，内置 AI agent 与 MCP 供 Claude/Cursor 接入，附带 chm CLI 的 TUI 与 chm doctor。通过 Docker/K8s/Workers 等方式自托管，GPL-3.0 免费，商业许可仅提供发票与支持等服务，功能相同。
+面向 ClickHouse 集群的仪表盘与运维顾问：读取 system.* 表展示查询、合并、复制、存储与健康状态，提供 30+ 图表、拓扑视图、只读 SQL 控制台及 chm CLI（TUI 与 chm doctor）。AI 部分包括给出 projections、跳数索引、PREWHERE、物化视图建议的 AI advisor，以及内置 AI agent 和 MCP 接入 Claude/Cursor 等客户端。明确不自动执行 DDL，建议仅为建议。以 Docker/K8s/裸机/Workers 部署，GPL-3.0 可自托管，另有付费商业许可（购买支持与发票，功能相同）。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 读取 system.* 表展示查询、合并、复制、存储与健康状态（30+ 图表）
-- AI advisor 给出 projections、skip indexes、PREWHERE、物化视图建议，不代执行 DDL
-- 内置 AI agent 与 MCP，可接入 Claude / Cursor
-- chm CLI 提供实时 TUI 与 chm doctor 检查
+- 读取 system.* 表展示集群查询、合并、复制、存储、健康状态
+- AI advisor 给出 projections、skip indexes、PREWHERE、物化视图建议
+- 内置 AI agent 并提供 MCP 接入 Claude / Cursor
+- chm CLI 提供终端 TUI 与 chm doctor 检查
 
 ## 适用场景
 
-- 自托管监控多个 ClickHouse 集群的运行状况
-- 让 AI 顾问给出索引与分区优化建议作为第二意见
-- 在终端用 chm doctor 快速诊断集群健康
+- 监控多个 ClickHouse 主机的查询、复制与存储状况
+- 获取索引/分区/物化视图的 AI 优化建议
+- 通过自然语言询问集群 schema、存储与健康状况
+- 终端内用 chm doctor 做集群诊断
 
 ## 场景标签
 
- · 领域:数据库/运维监控
+ · 领域:数据库运维/可观测性
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "chmonitor/chmonitor 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-26", "2026-12-09", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-09", "2026-12-17"]
     y-axis "stars" 304 --> 308
     line [305, 306, 307, 307]
 ```
 
-2026-11-17 305 → 2026-12-16 307（+2）
+2026-11-18 305 → 2026-12-17 307（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `54bdc3884857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eadddb78d606` · [字段定义](../../DATASET.md)*

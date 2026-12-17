@@ -45,12 +45,12 @@ Jarvis-FootBall 定位为足球赛事数据与 AI 分析平台，功能入口包
 ```mermaid
 xychart-beta
     title "jiatonglingit/jarvis-footBall 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-17 13 → 2026-12-16 13（+0）
+2026-11-18 13 → 2026-12-17 13（+0）
 
 
 ---

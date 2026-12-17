@@ -2,9 +2,9 @@
 
 ⭐ 720 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
 
-**无需调参的梯度提升库：以 budget 参数单次训练获得预测模型**
+**免调参梯度提升机：单次运行即可训练，供数据科学家使用**
 
-PerpetualBooster 是一个梯度提升机（GBM）实现，通过 `budget` 参数替代超参数优化，单次运行完成训练。核心用 Rust 编写，提供 Python、R 绑定与 Rust crate。支持二分类、多分类、回归与排序任务，原生处理类别变量、缺失值分裂、单调与特征交互约束，内置因果 ML、持续学习、漂移监测、校准与 SHAP 可解释性。模型可导出为 XGBoost 或 ONNX 格式；pandas/polars/scikit-learn/xgboost/onnxruntime 为可选依赖。
+基于 Rust 核心的梯度提升机（GBM），通过 budget 参数替代超参数优化，单次运行即可训练。支持二分类、多分类、回归与排序任务，原生处理类别变量、缺失值与单调约束。内置因果 ML（处理效应估计）、持续学习、原生校准及无需标签的漂移监控，提供特征重要性、PDP 与 SHAP 解释。提供 Python（pip/conda）、Rust（cargo）、R（install.packages）三种绑定，模型可导出为 XGBoost 或 ONNX 格式部署。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ PerpetualBooster 是一个梯度提升机（GBM）实现，通过 `budget` 参�
 
 ## 能力要点
 
-- budget 参数替代超参数优化，单次运行完成训练
-- Rust 核心，支持 Polars/Arrow 零拷贝数据与 Python/R 绑定
-- 内置因果 ML、漂移监测、持续学习与原生校准
-- 可导出 XGBoost 与 ONNX 格式
+- budget 参数替代超参数优化，单次运行训练
+- Rust 核心，支持 Polars/Arrow 零拷贝，提供 Python 与 R 绑定
+- 内置因果 ML、持续学习、原生校准与漂移监控
+- 可导出为 XGBoost 或 ONNX 格式
 
 ## 适用场景
 
-- 不调超参快速训练分类/回归/排序模型
-- 监测线上数据漂移与概念漂移
-- 对模型预测做校准与 SHAP 解释
-- 以 ONNX/XGBoost 格式部署模型
+- 分类/回归/排序建模中省去超参数调优流程
+- 监测线上模型的数据漂移与概念漂移
+- 导出 ONNX/XGBoost 格式进行生产部署
+- 估计处理效应的因果分析任务
 
 ## 场景标签
 
- · 领域:机器学习/数据科学
+ · 领域:数据科学/机器学习
 
 ## 证据(README 行号)
 
 > L19: PerpetualBooster is a gradient boosting machine (GBM) that doesn't need hyperparameter optimization unlike other GB
-> L25: - **Comprehensive Objectives:** Fully supports Classification (Binary & Multi-class), Regression, and Ranking tasks
+> L23: - **Hyperparameter-Free Learning:** Achieves optimal accuracy in a single run via a simple `budget` parameter, elim
+> L40: |**Python**|`pip install perpetual` `conda install -c conda-forge perpetual`|Python API|`package-python`|PyPI Conda
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "deadsoul44/perpetual 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
-    y-axis "stars" 720 --> 722
-    line [721, 721]
+    x-axis ["2026-12-10", "2026-12-17"]
+    y-axis "stars" 719 --> 722
+    line [721, 720]
 ```
 
-2026-12-10 721 → 2026-12-16 721（+0）
+2026-12-10 721 → 2026-12-17 720（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `81b54c1a7307` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4b680baada56` · [字段定义](../../DATASET.md)*

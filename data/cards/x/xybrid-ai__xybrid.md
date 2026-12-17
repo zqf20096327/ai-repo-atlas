@@ -1,10 +1,10 @@
 # xybrid-ai/xybrid
 
-⭐ 536 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护
+⭐ 536 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护 · 中文 README
 
-**为开发者提供的跨平台端侧 LLM/ASR/TTS 运行工具包**
+**给应用与游戏开发者的端侧 LLM/ASR/TTS 运行工具包**
 
-提供多语言 SDK（Flutter/Swift/Kotlin/React Native/Unity/Rust/Python/Web）与 CLI，使应用与游戏在本地运行 LLM、语音识别与语音合成模型，无需云端。核心机制：模型注册表按 ID 加载、GGUF/ONNX/SafeTensors 自带模型支持、YAML 多模型推理管线（MMP）、本地工具调用。限制：部分能力为实验性（MMP、BYM），Kotlin 需 Android 10+，Expo Go 不支持原生模块。
+多平台端侧 AI 工具包：让应用与游戏在本地运行 LLM、语音识别与语音合成模型，无需云服务。以 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web SDK 及 CLI 形式分发；内置模型注册表（Qwen、Gemma、LFM、Whisper、Kokoro 等），并支持加载任意 GGUF、带元数据的 ONNX 与 Candle 实现的 SafeTensors 模型。提供 YAML 定义的多模型推理管道（MMP），可在 iOS/Android/macOS/Linux/Windows 运行；部分模型限定平台或非商业许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 7 种语言/平台 SDK 与 CLI 覆盖 iOS/Android/macOS/Linux/Windows
-- YAML 定义多模型推理管线（如语音助手 ASR→LLM→TTS）
-- GGUF 直接运行：读取模型头设置，支持 Hugging Face 或本地文件加载
-- 本地工具调用：模型可调用开发者定义的函数
+- 8 种语言/平台 SDK 加 CLI，覆盖移动端、桌面与游戏引擎
+- 支持任意 llama.cpp 可加载的 GGUF，及 ONNX/SafeTensors 自定义模型
+- YAML 多模型推理管道（MMP）可串联 ASR→LLM→TTS
+- 支持工具调用与 Metal/Vulkan 硬件加速
 
 ## 适用场景
 
-- 在移动应用中离线运行语音识别与语音合成
-- 在 Unity 游戏中本地跑 LLM 生成内容
-- 用 YAML 串接 ASR+LLM+TTS 构建本地语音助手
-- 加载自己微调的 GGUF 模型到多端应用
+- 在移动 App 中离线运行语音识别与语音合成
+- Unity 游戏内嵌入本地 LLM 对话能力
+- 用 YAML 管道三行搭建端侧语音助手
+- 隐私敏感场景下无云运行开源模型
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "xybrid-ai/xybrid 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16"]
+    title "xybrid-ai/xybrid 星数(近 13 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-17"]
     y-axis "stars" 523 --> 538
-    line [524, 526, 527, 528, 530, 532, 533, 534, 535, 536, 537, 536]
+    line [524, 526, 527, 528, 530, 532, 533, 534, 535, 536, 537, 536, 536]
 ```
 
-2026-11-17 524 → 2026-12-16 536（+12）
+2026-11-18 524 → 2026-12-17 536（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a88a67459d43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dbdc6380fbea` · [字段定义](../../DATASET.md)*

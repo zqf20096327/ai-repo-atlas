@@ -41,6 +41,18 @@
 > L13: `z-lab/gemma-4-31B-it-DFlash` drafter. It is built for NVIDIA DGX Spark / GB10
 > L171: - DFlash support for Gemma 4 using the vLLM PR #41703 lineage.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/Gemma-4-31B-Uncensored-NVFP4-DFlash 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-16 34 → 2026-12-17 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9e8ee8ef9d00` · [字段定义](../../DATASET.md)*

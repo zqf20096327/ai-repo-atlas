@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "linma922-ganla/zhiyu-finance-rag 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    title "linma922-ganla/zhiyu-finance-rag 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-10 3 → 2026-12-16 6（+3）
+2026-12-10 3 → 2026-12-17 6（+3）
 
 
 ---

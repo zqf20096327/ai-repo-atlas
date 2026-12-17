@@ -45,13 +45,13 @@ Granary 是自托管的免费 ERP，覆盖 CRM 与销售、财务与多币种、
 
 ```mermaid
 xychart-beta
-    title "halogass/Granary-ERP 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-16"]
+    title "halogass/Granary-ERP 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-07 3 → 2026-12-16 5（+2）
+2026-12-07 3 → 2026-12-17 5（+2）
 
 
 ---

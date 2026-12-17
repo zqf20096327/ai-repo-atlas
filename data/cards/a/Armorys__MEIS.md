@@ -41,6 +41,18 @@ MEIS 以 Python 标准库与本地 SQLite 实现的 Agent 配套层，提供带�
 > L15: > **给 AI agent 的读者说明**：本仓库的主要读者是 AI agent。
 > L25: 记忆整理、犯错手册与提案账本合为一体。核心只用 Python 标准库，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Armorys/MEIS 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-16 5 → 2026-12-17 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `06f114541bb6` · [字段定义](../../DATASET.md)*

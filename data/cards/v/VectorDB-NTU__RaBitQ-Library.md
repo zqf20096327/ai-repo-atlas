@@ -2,15 +2,15 @@
 
 ⭐ 304 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/VectorDB-NTU/RaBitQ-Library) · [官网](https://vectordb-ntu.github.io/RaBitQ-Library/) · 组织维护 · 中文 README
 
-**给需要向量检索的开发者提供带理论误差界的量化与 ANN 索引库**
+**给向量检索开发者的 RaBitQ 量化与近邻搜索库**
 
-研究背景的 C++/Python 库，实现 RaBitQ 1–9 位向量量化与近似最近邻搜索，包含 IVF-RaBitQ、HNSW-RaBitQ、SymphonyQG 三种索引，支持 L2、内积、余弦三种度量，可增删向量；也提供 core 与 FastScan 组件供嵌入自建引擎。Python 经 PyPI 安装（wheel 覆盖多平台），C++ 通过源码集成指南构建。x86-64 需 AVX2/FMA（可选 AVX-512），ARM64 用 NEON。作者包含 RaBitQ 原作者。
+研究论文配套的参考实现库，提供 1–9 位码长的 RaBitQ 向量量化与三种向量索引（IVF-RaBitQ、HNSW-RaBitQ、SymphonyQG），支持 L2、内积与余弦度量。Python 端通过 PyPI 安装预编译 wheel 使用，C++ 端可源码构建或仅链接 core/FastScan 量化组件到自有引擎。SIMD 内核优化构建与查询。限制：量化始终是近似的，即使探测全部簇；0.9 版本无法读取 0.10 创建的新索引格式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三种索引支持 L2/内积/余弦与向量增删
-- 1–9 位量化编码具理论误差界
-- core/FastScan 组件可独立集成到自有引擎
-- SIMD 内核（AVX2/AVX-512/NEON）加速构建与查询
+- 1–9 位量化码，带理论误差界，与 RaBitQ 作者共同开发
+- 三种索引支持 L2/内积/余弦，具有不同 QPS–recall 权衡
+- SIMD 优化内核与批量打分（AVX2/AVX-512/NEON）
+- core/FastScan 组件可脱离内置索引独立嵌入自有引擎
 
 ## 适用场景
 
-- 为嵌入检索场景搭建可保存/加载的 ANN 索引
-- 把量化编码组件接入自研向量搜索引擎
-- 复现 RaBitQ 论文的实验与基准测试
+- 为嵌入检索场景构建可保存加载的向量索引
+- 将量化编码与距离估计集成到自研存储搜索引擎
+- 按存储成本与召回需求选择量化位宽与索引结构
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L8: RaBitQ-Library is a research-backed library for vector quantization and
 > L18: - **Use an index or the quantizer.** Build ready-made indexes in Python or C++,
-> L44: |IVF-RaBitQ|Partitioned search with batch scoring.|1–9-bit codes or raw-vector reranking; add/remove.|
+> L100: Integrate encoding and distance estimation into your own storage and search
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "VectorDB-NTU/RaBitQ-Library 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-17"]
     y-axis "stars" 296 --> 305
     line [297, 298, 297, 298, 299, 300, 303, 304, 304]
 ```
 
-2026-11-17 297 → 2026-12-16 304（+7）
+2026-11-18 297 → 2026-12-17 304（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5f3511cd3b52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb5d456ae30f` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ slop-check 是一个零依赖、无需 API key 的 Linter，只读取 git diff �
 
 ```mermaid
 xychart-beta
-    title "tisankanj/slop-check 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    title "tisankanj/slop-check 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-16 4（+1）
+2026-12-10 3 → 2026-12-17 4（+1）
 
 
 ---

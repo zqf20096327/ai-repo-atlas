@@ -45,13 +45,13 @@ imr 是一个开源 LLM 路由工具：在本机运行的小模型（IMR-MODEL�
 
 ```mermaid
 xychart-beta
-    title "sherwinvishesh/Intelligent-Model-Router 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 164 --> 872
-    line [223, 559, 682, 813]
+    title "sherwinvishesh/Intelligent-Model-Router 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 163 --> 891
+    line [223, 559, 682, 813, 831]
 ```
 
-2026-12-13 223 → 2026-12-16 813（+590）
+2026-12-13 223 → 2026-12-17 831（+608）
 
 
 ---

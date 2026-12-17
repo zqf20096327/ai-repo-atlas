@@ -46,12 +46,12 @@ muellerberndt 维护的 Cadence 库配套示例仓库，含 7 个演示：Rover 
 ```mermaid
 xychart-beta
     title "muellerberndt/cadence-demos 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-17 21 → 2026-12-16 21（+0）
+2026-11-18 21 → 2026-12-17 21（+0）
 
 
 ---

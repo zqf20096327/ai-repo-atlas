@@ -41,6 +41,18 @@
 > L31: |🤖|**AI**|Provider-based assistants for categorization, writing, summaries, inbox queries|
 > L32: |🎙️|**Offline speech**|On-device STT + TTS via sherpa-onnx — no API key, no network, audio never leaves the machine
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zakarialabib/smeMaster 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `d845bd2b3dfb` · [字段定义](../../DATASET.md)*

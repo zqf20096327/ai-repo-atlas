@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "syiibfs-hash/cc-agent-brain 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "syiibfs-hash/cc-agent-brain 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 72 --> 84
-    line [83, 73]
+    line [83, 73, 73]
 ```
 
-2026-11-17 83 → 2026-12-16 73（-10）
+2026-11-18 83 → 2026-12-17 73（-10）
 
 
 ---

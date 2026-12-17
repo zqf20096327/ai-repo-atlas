@@ -42,6 +42,18 @@ Pi-Bot 是在本地机器上运行多个持久化 AI Agent（Bot）的自托管�
 > L7: Pi-Bot is not another chat window wrapped around a single system prompt. Every agent — a **Bot** — has its own perso
 > L9: Built on the Pi agent ecosystem (`@earendil-works/pi-*`), Hono, and SQLite. It runs on Node.js, stores all state in 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xggaxlc/pi-bot 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a791c15d2170` · [字段定义](../../DATASET.md)*

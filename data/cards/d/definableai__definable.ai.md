@@ -46,12 +46,12 @@ Definable 是一个构建 LLM agent 应用的 Python 框架，面向开发者，
 ```mermaid
 xychart-beta
     title "definableai/definable.ai 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-17 28 → 2026-12-16 28（+0）
+2026-11-18 28 → 2026-12-17 28（+0）
 
 
 ---

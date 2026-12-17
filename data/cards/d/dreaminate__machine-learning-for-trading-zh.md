@@ -40,6 +40,18 @@ Stefan Jansen《Machine Learning for Trading》第三版的非官方中文学习
 > L3: > **非官方中文学习版。** 本仓库由 dreaminate 维护，把 Stefan Jansen 的 machine-learning-for-trading 译成了中文。原作者没有参与，译文未经其审校。
 > L11: Stefan Jansen 所著 *Machine Learning for Trading, 3rd Edition* 的配套代码：27 章和九个案例研究，围绕一条端到端工作流从头重建，展示如何将研究想法变成能在真实市场中运行并
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dreaminate/machine-learning-for-trading-zh 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 32 --> 36
+    line [33, 35]
+```
+
+2026-12-16 33 → 2026-12-17 35（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7c33b688ef78` · [字段定义](../../DATASET.md)*

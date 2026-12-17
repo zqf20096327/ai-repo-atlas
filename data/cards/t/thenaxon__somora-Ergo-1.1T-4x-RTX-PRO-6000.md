@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-16"]
+    title "thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-16 4（+1）
+2026-12-13 3 → 2026-12-17 4（+1）
 
 
 ---

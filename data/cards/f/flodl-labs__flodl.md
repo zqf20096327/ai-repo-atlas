@@ -45,13 +45,13 @@ floDl 是构建在 libtorch 之上的 Rust 深度学习框架，使用与 PyTorc
 
 ```mermaid
 xychart-beta
-    title "flodl-labs/flodl 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "flodl-labs/flodl 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 62 --> 65
-    line [63, 64]
+    line [63, 64, 64]
 ```
 
-2026-11-17 63 → 2026-12-16 64（+1）
+2026-11-18 63 → 2026-12-17 64（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 604 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation) · [官网](https://nick7nlp.github.io/OPDHub/) · 个人维护
 
-**LLM 在线策略蒸馏论文与资源清单（402 条，随综述更新）**
+**LLM 在线策略蒸馏（OPD）论文与资源清单（464 条）**
 
-配套综述《A Survey of On-Policy Distillation for Large Language Models》的阅读清单：按目标函数与更新规则、监督来源、能力迁移、多智能体等主题组织论文条目，每条含日期、方法分类与摘要式介绍，其中 147 条附代码链接。提供 OPDHub 站点用于搜索过滤，并给出按问题导向的阅读路径（GKD、MiniLLM、OPSD、SDPO 等）。以 GitHub Pages 网站与 README 形式发布，持续更新。
+作为《A Survey of On-Policy Distillation for Large Language Models》的阅读配套资源，收录 464 条条目（155 条附代码），按主题组织并提供阅读路径。条目覆盖目标函数与更新规则、监督来源、推理能力迁移、多智能体蒸馏等方向，每条含日期、分类与一句话摘要；支持在配套站点 OPDHub 上搜索过滤，条目按主题内最新优先排序。适合研究者与工程人员检索该细分方向的文献。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 收录 402 条在线策略蒸馏论文条目，147 条附代码链接
-- 按主题组织并提供问题导向的阅读路径（采样、散度、策略更新等）
-- 配套 OPDHub 站点支持搜索与过滤
-- 与该领域的综述论文互为阅读补充
+- 464 条论文条目，其中 155 条附代码链接
+- 按问题线索组织阅读路径（学生如何学习、监督来源、能力迁移等）
+- 每条目附一句话摘要并标注 Direct/Hybrid OPD、Teacher-mediated RL 等分类
+- 配套 OPDHub 站点提供搜索与过滤
 
 ## 适用场景
 
-- 查找在线策略蒸馏方向的论文与开源实现
-- 按主题系统阅读 OPD 文献
-- 调研蒸馏与 RLHF 结合的最新方法
+- 为在线策略蒸馏方向的研究选题做文献调研
+- 查找带代码实现的 OPD 方法以复现或对比
+- 按阅读路径系统学习 LLM 蒸馏的建模思路
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9:  402 entries · 147 with code · Updated&nbsp;2026&#8209;12&#8209;07
+> L3:  Awesome LLM On-Policy Distillation — learning from teachers on the student’s own trajectories.
 > L11: A reading companion to **A Survey of On-Policy Distillation for Large Language Models**.
+> L9:  464 entries · 155 with code · Updated&nbsp;2026&#8209;12&#8209;15
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nick7nlp/Awesome-LLM-On-Policy-Distillation 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 596 --> 605
-    line [597, 598, 599, 600, 601, 602, 603, 604]
+    x-axis ["2026-11-18", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 597 --> 605
+    line [598, 599, 600, 601, 602, 603, 604, 604]
 ```
 
-2026-11-17 597 → 2026-12-16 604（+7）
+2026-11-18 598 → 2026-12-17 604（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e65e8c8cf359` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8baa941af8db` · [字段定义](../../DATASET.md)*

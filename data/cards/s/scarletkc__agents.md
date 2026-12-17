@@ -2,9 +2,9 @@
 
 ⭐ 233 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scarletkc/agents) · 个人维护
 
-**面向 AI 编码代理的可复用 SKILL.md 技能集**
+**面向 Claude Code/Codex CLI 等 coding agent 的可复用技能集合**
 
-以 SKILL.md 格式组织的技能集合，供 Claude Code、Codex CLI 及其他读取该格式的编码代理使用，收录 13 个技能，涵盖把任务委派给外部 CLI（antigravity/codex/devin/grok）、写作与文案、变更范围控制、worktree-PR 流程、图片水印等；技能摘要由自身元数据生成，可通过 gh skill 或 npx skills CLI 按单个技能安装，并提供 Python 脚本打包为 ZIP 供网页应用上传，CLI 类技能捆绑共享任务运行时以支持独立安装。
+以 SKILL.md 格式组织的技能仓库，收录十余个技能条目：委托 Antigravity/Codex/Devin/Grok 等 CLI 执行任务、范围受控的代码变更、worktree 分支与 PR 准备、图片水印、产品文案与 UX 文案审校等。安装方式为向 coding agent 发送提示词，或通过 GitHub CLI（gh skill install）与 skills CLI（npx skills add）按技能选择安装；附带打包脚本生成可上传的 ZIP，技能 CLI 捆绑共享任务运行时并可独立安装。License 为 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 13 个 SKILL.md 格式技能，可被多种编码代理读取
-- 提供 GitHub CLI 与 skills CLI 两种按技能安装方式
-- Python 脚本将技能打包为 ZIP 供网页应用上传
-- CLI 类技能捆绑共享任务运行时，可独立安装
+- 13 个 SKILL.md 格式技能，含多个外部 coding agent CLI 的委托技能
+- 支持 gh skill install 与 npx skills add 两种安装器，可按技能与目标 agent 选择
+- 提供打包脚本将技能打包为可上传 ZIP，evals 与构建产物被排除
+- 技能共享运行时捆绑分发，测试套件校验副本一致性
 
 ## 适用场景
 
-- 为我的编码代理挑选安装写作、规划或流程类技能
-- 让代理把难任务委派给 Codex/Devin/Grok 等外部 CLI
-- 以统一技能约束变更范围与产品文档写作
+- 为 Claude Code 或 Codex CLI 扩充可复用技能
+- 让主 agent 把有界任务委托给 Devin/Grok 等 CLI 并跟踪进度
+- 给面向用户的文案与文档建立写作/审校规则技能
 
 ## 场景标签
 
-`编码 Agent` `AI 写作` `提示工程` · 领域:Agent 开发
+`提示工程` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Skills for AI coding agents: Claude Code, Codex CLI, and anything else that
-> L17: |Skill|Summary|
-> L39: ## Install skills
+> L12: ## Skills
+> L14: Each summary is generated from the skill's own metadata. Open its `SKILL.md`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "scarletkc/agents 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-15", "2026-12-17"]
     y-axis "stars" 227 --> 234
     line [228, 229, 230, 232, 233, 233]
 ```
 
-2026-11-17 228 → 2026-12-16 233（+5）
+2026-11-18 228 → 2026-12-17 233（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `69e93693601a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c402a67be94a` · [字段定义](../../DATASET.md)*

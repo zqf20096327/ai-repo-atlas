@@ -45,12 +45,12 @@ Clarifai 官方维护的 Python gRPC API 客户端，通过 pip 安装 clarifai-
 ```mermaid
 xychart-beta
     title "Clarifai/clarifai-python-grpc 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-28", "2026-12-17"]
     y-axis "stars" 55 --> 58
     line [57, 56, 56]
 ```
 
-2026-11-17 57 → 2026-12-16 56（-1）
+2026-11-18 57 → 2026-12-17 56（-1）
 
 
 ---

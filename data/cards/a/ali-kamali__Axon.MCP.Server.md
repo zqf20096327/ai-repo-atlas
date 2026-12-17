@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ali-kamali/Axon.MCP.Server 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-16"]
+    title "ali-kamali/Axon.MCP.Server 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 165 --> 168
-    line [166, 167]
+    line [166, 167, 167]
 ```
 
-2026-11-08 166 → 2026-12-16 167（+1）
+2026-11-10 166 → 2026-12-17 167（+1）
 
 
 ---

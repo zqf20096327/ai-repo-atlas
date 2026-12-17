@@ -2,9 +2,9 @@
 
 ⭐ 247 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
 
-**为 LangGraph 提供 Redis 持久化的 checkpoint 与 store 库**
+**为 LangGraph 提供 Redis 持久化与缓存的组件库**
 
-LangGraph 的 Redis 实现库，包含三部分：Checkpointer 用于将 agent 运行状态检查点存入 Redis 并支持 TTL 过期与永久固定；Store 提供带可选向量检索的键值存储；Middleware 为 LangChain agent 提供语义缓存、工具结果缓存、会话记忆与语义路由，并可按元数据规则控制工具调用是否可缓存。通过 pip 安装，要求 Redis 8.0+ 或 Redis Stack（RedisJSON/RediSearch 模块），首次使用需调用 setup() 创建索引。
+面向使用 LangGraph 构建 agent 的开发者，提供 Redis 实现的三类组件：Checkpoint Saver 保存与恢复检查点（含同步/异步/浅存实现）、支持向量检索的 Store 键值存储、以及 LangChain agent 中间件（语义缓存、工具结果缓存、会话记忆、语义路由）。运行需 Redis 8.0+（内置 RedisJSON/RediSearch 模块）或 Redis Stack；TTL 配置可自动清理过期检查点。MIT 许可，PyPI 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ LangGraph 的 Redis 实现库，包含三部分：Checkpointer 用于将 agent �
 
 ## 能力要点
 
-- Redis Checkpoint Savers 支持 TTL 过期、TTL 移除固定线程与浅层（仅存最新检查点）实现
-- Redis Stores 提供键值存储与可选向量相似度检索
-- Middleware 提供 LLM 响应语义缓存与基于元数据优先级链的工具缓存控制
-- 支持异步实现与 Azure Managed Redis / Redis Enterprise 代理层配置
+- Redis Checkpoint Saver：同步/异步/浅存三种实现，需先调用 .setup() 建索引
+- Redis Store 支持 key-value 存储与可选向量相似性检索
+- LangChain agent 中间件：语义缓存、工具结果缓存、会话记忆、语义路由
+- 基于 Redis 原生 TTL/PERSIST 的检查点过期与钉住机制
 
 ## 适用场景
 
 - 为 LangGraph agent 添加跨线程持久化记忆
-- 缓存 LLM 响应和工具执行结果以减少重复开销
-- 需要检查点自动过期清理但保留关键线程的场景
-- 在 Azure 托管 Redis 上运行 LangGraph 持久化
+- 用语义缓存降低 LLM 调用成本与延迟
+- 缓存昂贵的工具调用结果并按元数据控制可缓存性
+- 用向量检索做会话历史的相关性召回
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ LangGraph 的 Redis 实现库，包含三部分：Checkpointer 用于将 agent �
 
 > L15: This repository contains Redis implementations for LangGraph, providing both Checkpoint Savers and Stores functiona
 > L21: 1. **Redis Checkpoint Savers**: Implementations for storing and managing checkpoints using Redis
-> L23: 3. **Redis Middleware**: LangChain agent middleware for semantic caching, tool caching, and conversation memory
+> L192: Redis middleware provides semantic caching, tool result caching, conversation memory, and semantic routing for Lan
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "redis-developer/langgraph-redis 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-26", "2026-12-09", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-09", "2026-12-17"]
     y-axis "stars" 243 --> 248
     line [244, 246, 247, 247]
 ```
 
-2026-11-17 244 → 2026-12-16 247（+3）
+2026-11-18 244 → 2026-12-17 247（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `30059879ca72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `dfdf7baea588` · [字段定义](../../DATASET.md)*

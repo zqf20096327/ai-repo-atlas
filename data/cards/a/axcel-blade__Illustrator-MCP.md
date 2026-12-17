@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "axcel-blade/Illustrator-MCP 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-16"]
+    title "axcel-blade/Illustrator-MCP 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    line [3, 4, 6, 6]
 ```
 
-2026-12-12 3 → 2026-12-16 6（+3）
+2026-12-12 3 → 2026-12-17 6（+3）
 
 
 ---

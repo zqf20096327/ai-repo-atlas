@@ -41,6 +41,18 @@
 > L13: **CoreGold 提供的均为美国发行的卡 BIN**，专门划分了 **AI 工具** 与 **海外电商、广告投放及云服务** 精选卡段，无论是订阅 v0 / Lovable / Cursor，还是绑定 Vercel / Clo
 > L37: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 19 --> 24
+    line [20, 23]
+```
+
+2026-12-16 20 → 2026-12-17 23（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5a7841a38e89` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Rust 编写的本地 CLI，通过 MITM 代理拦截或伪造 agent 与 LLM 提�
 > L41: `rsim` connects directly to your agent harness as a MITM proxy interceptor to proxy, capture, or fake interactions 
 > L43: Interactions can come from production traces, existing tests, or simulated users, so you can replay turns while cha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "runtypelabs/rsim 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-16 7 → 2026-12-17 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d30c0b639785` · [字段定义](../../DATASET.md)*

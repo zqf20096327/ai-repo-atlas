@@ -41,6 +41,18 @@ EMNLP 2024 主会论文《Knowledge Conflicts for LLMs: A Survey》的官方仓�
 > L32: We investigate **three** types of knowledge conflicts: context-memory conflict, inter-context conflict, and intra-m
 > L43: ## 🚀 Table of Contents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pillowsofwind/Knowledge-Conflicts-Survey 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 162 --> 164
+    line [163, 163]
+```
+
+2026-12-16 163 → 2026-12-17 163（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e23182a6271` · [字段定义](../../DATASET.md)*

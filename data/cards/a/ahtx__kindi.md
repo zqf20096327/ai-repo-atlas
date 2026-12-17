@@ -2,9 +2,9 @@
 
 ⭐ 253 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
 
-**低成本 GPU/Arm/CPU 上的本地 LLM 推理引擎**
+**低配 GPU 与 CPU 上的本地 LLM 推理引擎，提供 OpenAI 兼容服务**
 
-Kindi 是一个面向语言模型的本地推理引擎，覆盖从 1 GB 显存的 Quadro K420 到 RTX 50 系列的 NVIDIA 卡、AMD Radeon 780M/840M/8060S、x86-64 CPU。内置 MTP 投机解码头、prompt 缓存、工具调用、思考模式与 OpenAI 兼容服务器，输出可与 llama.cpp 逐 token 对齐。提供 Linux/Windows 安装脚本，安装器自动检测显卡、下载模型并启动 127.0.0.1:8093 服务。AGPL-3.0 许可，另有商业许可。
+Kindi 是一个自研的语言模型推理引擎，面向低价显卡（1 GB Quadro K420 到 RTX 50 系列）、AMD Radeon 与 x86-64/Apple CPU。内置 OpenAI 兼容服务器，提供提示缓存、工具调用、思考模式、投机解码与 MTP 头草拟，输出与 llama.cpp 逐 token 一致（exact head 路径）。以 shell 脚本安装，自动检测显卡、下载模型并启动 127.0.0.1:8093 服务；README 以大量同卡同文件对比基准作为主要内容。AGPL-3.0 许可，另有商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kindi 是一个面向语言模型的本地推理引擎，覆盖从 1 GB 显存�
 
 ## 能力要点
 
-- 支持 Kepler 到 Blackwell 的 NVIDIA 卡、AMD Radeon 与无 AVX 的 x86-64 CPU
-- OpenAI 兼容服务器：prompt 缓存、工具调用、思考模式、投机解码
-- MTP 投机解码在默认路径下保持与普通解码相同的 greedy 输出
-- 内置 kindi verify 校验所选模型与 Prism 运行时参考的一致性
+- OpenAI 兼容服务器：提示缓存、工具调用、思考模式、投机解码
+- 支持 NVIDIA Kepler 至 Blackwell、AMD Radeon 780M/840M/8060S、无 AVX 的 x86-64 CPU 与 Apple silicon
+- MTP 头草拟默认开启，贪心输出与 plain 解码逐 token 一致
+- kindi verify 对照 Prism 运行时参考校验模型
 
 ## 适用场景
 
-- 在显存很小或老旧的 NVIDIA 卡上运行量化 LLM
-- 在无独显的 x86-64 CPU 上运行 Bonsai/A3B 模型
-- 给 Open WebUI、LM Studio、Jan 等客户端提供本地 OpenAI 兼容接口
+- 在旧款或低价 NVIDIA 卡上本地运行大语言模型
+- 在没有独显的 CPU 上运行小型与 MoE 模型
+- 通过 OpenAI 兼容 API 在本地接入现有应用
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Kindi 是一个面向语言模型的本地推理引擎，覆盖从 1 GB 显存�
 
 ## 证据(README 行号)
 
-> L9: Kindi is a custom inference engine for language models on low-cost GPUs. It runs Prism ML's ternary
-> L13: supports AMD Radeon 780M, 840M and 8060S graphics, and x86-64 CPUs. The OpenAI-compatible server has a prompt
-> L126: Run `kindi use bonsai25-27b` to download and select Prism ML's Bonsai 2.5 27B PTQ1_0 text
+> L12: Kindi is a custom inference engine for language models on low-cost GPUs. It runs Prism ML's ternary
+> L16: supports AMD Radeon 780M, 840M and 8060S graphics, and x86-64 CPUs. The OpenAI-compatible server has a prompt
+> L18: the output of llama.cpp for the same model file, token for token. Version 0.7.0 adds Qwen3.8-Flash-Next, a 125B mix
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ahtx/kindi 星数(近 24 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 178 --> 258
-    line [184, 190, 191, 196, 197, 199, 203, 208, 210, 212, 211, 213, 216, 218, 228, 230, 232, 235, 241, 243, 247, 248, 251, 252]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 184 --> 259
+    line [190, 191, 196, 197, 199, 203, 208, 210, 212, 211, 213, 216, 218, 228, 230, 232, 235, 241, 243, 247, 248, 251, 252, 253]
 ```
 
-2026-11-17 184 → 2026-12-16 252（+68）
+2026-11-18 190 → 2026-12-17 253（+63）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a77de67ae200` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `dfc9a602390b` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Foker 是装在仓库里的 CLI 与 MCP 服务器，面向在 TypeScript monorep
 
 ```mermaid
 xychart-beta
-    title "Luis000923/foker 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 13 --> 17
-    line [14, 16]
+    title "Luis000923/foker 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 18
+    line [14, 16, 17]
 ```
 
-2026-12-14 14 → 2026-12-16 16（+2）
+2026-12-14 14 → 2026-12-17 17（+3）
 
 
 ---

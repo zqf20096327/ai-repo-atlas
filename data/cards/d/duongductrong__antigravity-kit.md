@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "duongductrong/antigravity-kit 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-28", "2026-12-16"]
-    y-axis "stars" 48 --> 52
-    line [49, 50, 51, 51]
+    title "duongductrong/antigravity-kit 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-11-28", "2026-12-17"]
+    y-axis "stars" 49 --> 52
+    line [50, 51, 51]
 ```
 
-2026-11-17 49 → 2026-12-16 51（+2）
+2026-11-18 50 → 2026-12-17 51（+1）
 
 
 ---

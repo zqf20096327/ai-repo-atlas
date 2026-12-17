@@ -40,6 +40,18 @@
 > L9: The **G**ener**a**lly **N**uanced **D**eep **L**earning **F**ramework for segmentation, regression and classificatio
 > L21:  - Problem types (segmentation, regression, classification)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mlcommons/GaNDLF 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 190 --> 192
+    line [191, 191]
+```
+
+2026-12-16 191 → 2026-12-17 191（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `8a7940dea4ba` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L40: evicted.install()          # hooks LangChain's trim_messages / BaseChatModel if importable
 > L107: - **Not a framework.** It does not build your context. It watches it go by.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aptes-set/evicted 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `802bbf80cad0` · [字段定义](../../DATASET.md)*

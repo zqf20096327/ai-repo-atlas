@@ -42,6 +42,18 @@ HeFlwr 是一个联邦学习框架，用于在真实环境中部署联邦学习�
 > L27: - Clean interfaces: The design philosophy of HeFlwr is not to introduce additional learning costs. Its interfaces a
 > L29: - Resource monitoring: HeFlwr is designed for real environments. Developers can easily deploy federated learning am
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QVQZZZ/HeFlwr 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 126 --> 128
+    line [127, 127]
+```
+
+2026-12-16 127 → 2026-12-17 127（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ffb72a4b1467` · [字段定义](../../DATASET.md)*

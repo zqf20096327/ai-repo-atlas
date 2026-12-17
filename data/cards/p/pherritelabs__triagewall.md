@@ -41,6 +41,18 @@ TriageWall 面向自托管安全团队与 homelab 运维者，为 Suricata 和 W
 > L29: operator with a prioritization problem. TriageWall adds a local decision layer:
 > L44:  microseconds and send only the residual long tail to a local Ollama model.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pherritelabs/triagewall 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-16 15 → 2026-12-17 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `04d590783aac` · [字段定义](../../DATASET.md)*

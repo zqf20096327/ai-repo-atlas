@@ -46,12 +46,12 @@ Microsoft 与 UIUC 等机构发布的 AsyncWebRL：基于 AReaL 异步 RL 框架
 ```mermaid
 xychart-beta
     title "microsoft/webgym 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
-    y-axis "stars" 50 --> 53
-    line [52, 51, 51]
+    x-axis ["2026-11-18", "2026-11-28", "2026-12-17"]
+    y-axis "stars" 49 --> 53
+    line [52, 51, 50]
 ```
 
-2026-11-17 52 → 2026-12-16 51（-1）
+2026-11-18 52 → 2026-12-17 50（-2）
 
 
 ---

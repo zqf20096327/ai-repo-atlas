@@ -44,13 +44,13 @@ Python 命令行工具，一条流水线完成并发抓取三个平台公开榜�
 
 ```mermaid
 xychart-beta
-    title "JingHao-Leon/TrendRadar 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "JingHao-Leon/TrendRadar 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 43 --> 48
-    line [47, 44]
+    line [47, 44, 44]
 ```
 
-2026-11-17 47 → 2026-12-16 44（-3）
+2026-11-18 47 → 2026-12-17 44（-3）
 
 
 ---

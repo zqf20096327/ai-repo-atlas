@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "razajahangir/inhouse-ai 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 0 --> 48
-    line [3, 12, 44]
+    title "razajahangir/inhouse-ai 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 0 --> 51
+    line [3, 12, 44, 47]
 ```
 
-2026-12-13 3 → 2026-12-16 44（+41）
+2026-12-13 3 → 2026-12-17 47（+44）
 
 
 ---

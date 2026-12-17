@@ -42,6 +42,18 @@ Tauri/Java 桌面应用，本地记录前台应用、窗口标题与活动时间
 > L8: window titles, and activity times to help you review your day. Connect a language model to
 > L9: summarize activities, organize your work history, and ask follow-up questions in chat.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chunleik/self-analyst 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-16 12 → 2026-12-17 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1f8cde4ae35b` · [字段定义](../../DATASET.md)*

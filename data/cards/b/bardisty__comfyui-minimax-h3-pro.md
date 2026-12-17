@@ -41,6 +41,18 @@
 > L10: A community ComfyUI node pack built on top of ComfyUI's native MiniMax H3 support (not affiliated with MiniMax). Th
 > L18: **Fast Sampling** (`MODEL -> MODEL`) speeds up H3 sampling by roughly 2-5x over ComfyUI's stock nodes and cuts peak
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bardisty/comfyui-minimax-h3-pro 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e7d91d6f819a` · [字段定义](../../DATASET.md)*

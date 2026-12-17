@@ -42,6 +42,18 @@
 > L15: - **Two kinds of backends:** the Anthropic API and any OpenAI-compatible server (Strata, llama.cpp, LM Studio, Olla
 > L137: Any server with an OpenAI-compatible API works with `kind = "openai"`, and the Anthropic API with `kind = "anthrop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DmNep/volya 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3963144bbdc8` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ pi（编码代理）的扩展包，把会话树组织成 git 风格工作流：/
 
 ```mermaid
 xychart-beta
-    title "navbytes/pi-context-tree 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "navbytes/pi-context-tree 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-17 10 → 2026-12-16 11（+1）
+2026-11-18 10 → 2026-12-17 11（+1）
 
 
 ---

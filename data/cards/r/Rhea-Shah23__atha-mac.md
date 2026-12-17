@@ -40,6 +40,18 @@
 > L11: Atha is a macOS menu bar app that reads your notification banners, works out what you are doing right now, and
 > L124: 6. Otherwise a local model rates importance from 0 to 10, and Atha compares it to the threshold for your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rhea-Shah23/atha-mac 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9bde247aa28d` · [字段定义](../../DATASET.md)*

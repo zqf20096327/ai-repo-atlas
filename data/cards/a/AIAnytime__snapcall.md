@@ -42,6 +42,18 @@ Snapcall 是一个开源工具包，用于在任意开源模型上训练、评�
 > L52: - 🎯 **Calibration-first training**: SFT → **RLCD** (Reinforcement Learning for Calibrated Decisions) → temperature 
 > L57: - 🚀 **Ship it**: a playground, one-click push to the Hub with an auto-generated model card, and a System One compat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIAnytime/snapcall 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `dce41baaf19c` · [字段定义](../../DATASET.md)*

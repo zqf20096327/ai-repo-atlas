@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lattice1992/Activity2Context-for-openclaw 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "lattice1992/Activity2Context-for-openclaw 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 17 --> 31
-    line [30, 18]
+    line [30, 18, 18]
 ```
 
-2026-11-17 30 → 2026-12-16 18（-12）
+2026-11-18 30 → 2026-12-17 18（-12）
 
 
 ---

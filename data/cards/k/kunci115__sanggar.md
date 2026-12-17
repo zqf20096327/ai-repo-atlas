@@ -41,6 +41,18 @@
 > L10: Type an idea, or paste your own scenes. Sanggar writes it, draws it, reads it aloud, adds captions,
 > L197: |**Comic** (Make a video)|a topic, or your own scenes, optionally a reference video|vertical film, 720x1280, capti
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kunci115/sanggar 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-16 33 → 2026-12-17 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `12ad79747cac` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L131: |2|**OpenAI 兼容云端视觉**（默认）|扫描件/图片或文本置信度不足|走你的 Ark/硅基等额度|
 > L204: - **视觉识别（默认）**：任意 OpenAI-compatible 多模态 API（火山引擎方舟 / 硅基流动 / 自定义）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alan5168/fapiao-clipper 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-16 17 → 2026-12-17 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4ce91272f8f2` · [字段定义](../../DATASET.md)*

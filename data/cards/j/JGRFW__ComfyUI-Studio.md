@@ -45,13 +45,13 @@ ComfyUI Studio 是面向个人创作者的 Windows 桌面客户端，将本地 C
 
 ```mermaid
 xychart-beta
-    title "JGRFW/ComfyUI-Studio 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    title "JGRFW/ComfyUI-Studio 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-16 4（+1）
+2026-12-14 3 → 2026-12-17 4（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "paraboy-s/mcd-meal-pairing 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "paraboy-s/mcd-meal-pairing 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 119 --> 126
-    line [125, 120]
+    line [125, 120, 120]
 ```
 
-2026-11-17 125 → 2026-12-16 120（-5）
+2026-11-18 125 → 2026-12-17 120（-5）
 
 
 ---

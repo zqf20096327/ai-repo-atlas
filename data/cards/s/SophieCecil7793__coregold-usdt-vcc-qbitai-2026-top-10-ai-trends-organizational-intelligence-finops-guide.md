@@ -41,6 +41,18 @@ README 以量子位智库《2026 年度 AI 十大趋势》报告为引子，主�
 > L8: 当企业内部开始跑起十几个自动化 AI 工作流——客服智能体 24 小时响应、销售线索自动清洗、多语种内容批量生产、研发代码自动审查——后台同时对接的海外大模型接口、自动化连接器（如 Zapier / Make / n8n 云版）和云
 > L37: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用公司或负责人常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SophieCecil7793/coregold-usdt-vcc-qbitai-2026-top-10-ai-trends-organizational-intelligence-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 17 --> 22
+    line [18, 21]
+```
+
+2026-12-16 18 → 2026-12-17 21（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `777b7cd51586` · [字段定义](../../DATASET.md)*

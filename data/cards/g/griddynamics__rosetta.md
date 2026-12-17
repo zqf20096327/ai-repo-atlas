@@ -2,9 +2,9 @@
 
 ⭐ 385 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
 
-**给 AI 编码代理注入团队工程规范与上下文的指令层**
+**为 AI 编码代理注入团队共享指令与治理流程的指令层**
 
-为 AI 编码代理提供共享工程治理层：将团队的架构说明、标准、工作流与护栏以 Git 版本化方式加载到每个代理会话中，支持 Claude Code、Cursor、Copilot、Codex 等 MCP 兼容代理。提供 MCP 服务与 CLI 两种形态，包含约 40 个按需加载的技能（需求编写、设计、编码、测试、调试、安全、QA、编排、敏感数据防护等）与五个阶段流程 Prepare→Research→Plan→Act→Validate，关键决策点设人工审批门。
+Rosetta 是面向 AI 编码代理的开源工程治理与上下文层：将团队的共享指令、架构约定、标准与工作流在每个会话中加载，配合 Claude Code、Cursor、Copilot、Codex 等 MCP 兼容工具使用。核心机制为 route（按任务规模选择带审批门的工作流）、tools（可被阶段调用或手动调用的技能）、gates（代理停止等待用户明确批准语句）。内容以 Git 版本化，可在自有边界内运行；以 Claude Code 插件形式安装，其他 IDE 另有安装步骤。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 技能以指令形式按需加载，涵盖需求、设计、编码、测试、安全、QA 等环节
-- orchestration 技能可构建子代理团队并做新鲜上下文交叉审查
-- coding-agents-farm 支持多代理在隔离 git worktree 上并行运行
-- 内置敏感数据防护与危险操作审批门等安全护栏
+- route/tools/gates 三要素：工作流、技能与人工审批门
+- 按任务规模选择轻路线或完整路线（1 或 3 个审批门）
+- 将请求归入 15 种类型并匹配对应工作流的路由命令
+- 内容在 Git 中版本化，数据不出自有边界
 
 ## 适用场景
 
-- 团队统一管理 AI 编码代理的指令与规范，避免各写各的提示词
-- 大型代码库拆分为多个子代理并行处理
-- 用工作流完成需求编写、安全审查或测试生成的端到端任务
+- 团队统一各成员的 AI 编码代理指令与架构约定
+- 大型功能开发中按阶段获得人工审批节点
+- 让代理先读取 ARCHITECTURE.md 与约定再动手改代码
 
 ## 场景标签
 
-`提示工程` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  Engineering governance and context for AI coding agents — shared instructions, architecture, standards, workflows, 
-> L21: That's why we built Rosetta — open-source engineering governance and context for AI coding agents. It's not another
+> L16: That's why we built Rosetta — open-source engineering governance and context for AI coding agents. It's not another
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "griddynamics/rosetta 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-17"]
     y-axis "stars" 374 --> 387
     line [375, 377, 379, 380, 381, 382, 383, 384, 385, 386, 385, 385]
 ```
 
-2026-11-17 375 → 2026-12-16 385（+10）
+2026-11-18 375 → 2026-12-17 385（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bbda88dfbc8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c03edd98e57a` · [字段定义](../../DATASET.md)*

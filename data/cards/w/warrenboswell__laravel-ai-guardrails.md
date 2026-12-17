@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "warrenboswell/laravel-ai-guardrails 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-16"]
-    y-axis "stars" 11 --> 14
-    line [12, 13]
+    title "warrenboswell/laravel-ai-guardrails 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-12-06 12 → 2026-12-16 13（+1）
+2026-12-06 12 → 2026-12-17 14（+2）
 
 
 ---

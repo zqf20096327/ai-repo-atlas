@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "IkarusMK/AIcortex 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "IkarusMK/AIcortex 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-17 11 → 2026-12-16 10（-1）
+2026-11-18 10 → 2026-12-17 10（+0）
 
 
 ---

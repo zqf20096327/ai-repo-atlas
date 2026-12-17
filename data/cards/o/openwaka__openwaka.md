@@ -41,6 +41,18 @@
 > L99: - **Models** — Any model on Vercel AI Gateway, set with `WAKA_MODEL`. The default is Claude Sonnet 5.5.
 > L122: App integrations are powered by OpenConnector, the open source connector gateway from OOMOL. OpenWaka uses OOMOL's
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openwaka/openwaka 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 71 --> 150
+    line [77, 144]
+```
+
+2026-12-16 77 → 2026-12-17 144（+67）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c2d2366bfd7c` · [字段定义](../../DATASET.md)*

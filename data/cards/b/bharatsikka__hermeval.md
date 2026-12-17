@@ -42,6 +42,18 @@ hermeval 将构建系统的封闭性概念应用于 LLM 评测：评测用单个
 > L28: hermeval applies the build-system notion of hermeticity to LLM evaluation:
 > L66: - **Pinned engines**: llama.cpp, Ollama, vLLM, SGLang, a transformers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bharatsikka/hermeval 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bfa18d72c09c` · [字段定义](../../DATASET.md)*

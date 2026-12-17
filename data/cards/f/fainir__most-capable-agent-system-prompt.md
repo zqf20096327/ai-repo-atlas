@@ -2,9 +2,9 @@
 
 ⭐ 900 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
 
-**一份系统提示词：让编码 agent 为你搭建自改进 agent 系统**
+**给编码 agent 用户的一套系统提示词，指导其构建自改进 agent 系统**
 
-提供一段可复制粘贴的系统提示词，面向使用 Claude Code、Codex、Cursor 等编码 agent 的用户。粘贴后，agent 按提示词中的架构与操作规程开始构建一套持久的自改进 agent 系统：任务图、验证闭环、基于文件的记忆（AGENTS.md/plan.md/tasks.md 等）、evals、治理与自改进循环，可作为现有 agent 的 harness 包装或从零写代码。安装方式为复制提示词或终端命令拷贝到剪贴板；另提供免费预发布网站检查演示与付费 setup review 服务。
+一个可直接粘贴的系统提示词：粘贴到 Claude Code、Codex、Cursor 等编码 agent 中后，agent 会按提示词搭建任务图、验证机制、文件式记忆（AGENTS.md/plan.md/tasks.md 等）、eval harness、审批与预算以及自改进循环，目标是可处理软件工程、科研、数据分析、浏览器与桌面自动化的 agent 系统。使用方式为复制提示词文本，无需安装程序；README 另提供 curl+awk 的终端复制命令，并附 CSV 清理等首个验证任务。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 复制粘贴式分发：README 内嵌提示词，附带 curl+pbcopy/xclip/wl-copy 一键复制命令
-- 指导 agent 搭建文件式项目操作系统（AGENTS.md、plan.md、tasks.md 等）与验证、eval、自改进机制
-- 兼容 Claude Code、Codex、Cursor、OpenHands 等可读写文件并执行命令的 agent
-- 提供免费网站预发布检查 demo 与每周复查邮件服务
+- 提示词要求 agent 建立文件式项目操作系统（AGENTS.md、plan.md、tasks.md、knowledge.md、FAILURE.md）
+- 按 BUILD ORDER 依次搭建控制面、workers、记忆、模型路由、审批预算与 eval harness
+- 以闭环验证为首个里程碑：目标→任务图→执行→验证→记忆更新→人工可见
+- 附 curl 终端命令一键复制提示词到剪贴板
 
 ## 适用场景
 
-- 让我的编码 agent 搭建一套可跨会话延续的记忆与验证体系
-- 在现有仓库中为 agent 安装 harness 式包装
-- 用示例工作流 brief 快速验证 agent 是否能闭环完成任务
+- 让 Claude Code/Cursor 等编码 agent 搭建可持续跨会话工作的 agent 系统
+- 为长期多阶段项目建立带验证与记忆的 agent 工作流
+- 用附带的 CSV 等小任务先验证 agent 是否遵循提示词
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` `编码 Agent` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A copy-paste system prompt for people who use coding agents like Claude Code, Codex, or Cursor: paste it in, and you
-> L88: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
+> L13: Left alone, most agent sessions forget everything between runs, call work done without checking it, and stall once 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fainir/most-capable-agent-system-prompt 星数(近 10 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17"]
     y-axis "stars" 888 --> 901
     line [890, 889, 890, 891, 893, 895, 896, 898, 900, 900]
 ```
 
-2026-11-17 890 → 2026-12-16 900（+10）
+2026-11-18 890 → 2026-12-17 900（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e3b4914e6bf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ccfadcf1cf1e` · [字段定义](../../DATASET.md)*

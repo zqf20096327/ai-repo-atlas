@@ -42,6 +42,18 @@
 > L21: 它不替代 ComfyUI，也不打包模型、节点或账号。把 **ComfyUI 当成生成引擎**，把 Studio 当成生成前后的控制台：
 > L34: - 🤖 **为 AI 助手而设计**：`bin/agent.cmd` 提供 JSON/JSONL 标准流，能力目录可查询，读写分离，非读取操作强制 `confirm`，输出字段受投影限制。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LeafOwO/BridgeStudio 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-16 3 → 2026-12-17 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b3a3db02fbb3` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Windows 注册表编辑器，提供标签页浏览、跨窗口拖拽、编辑撤
 
 ```mermaid
 xychart-beta
-    title "jiripolasek/RegistryEditor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 28 --> 32
-    line [29, 31]
+    title "jiripolasek/RegistryEditor 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 28 --> 33
+    line [29, 31, 32]
 ```
 
-2026-12-14 29 → 2026-12-16 31（+2）
+2026-12-14 29 → 2026-12-17 32（+3）
 
 
 ---

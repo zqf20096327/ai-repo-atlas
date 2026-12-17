@@ -2,9 +2,9 @@
 
 ⭐ 271 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
 
-**网页端可嵌入 AI 聊天组件库：零框架依赖、WebMCP 原生**
+**网站嵌入式 AI 聊天 widget：零框架依赖、WebMCP 原生**
 
-Persona 是一个 TypeScript 编写的 AI 聊天挂件，用 Vanilla JS 渲染、无框架依赖，可作为 drop-in UI 嵌入任意网站，也能叠在 React/Vue 等现有前端之上。功能覆盖 SSE 流式响应、clientToken 直连、WebMCP 页面工具、本地客户端工具、语音输入输出、多模态内容、工具调用可视化、审批门、artifact 渲染与插件系统。后端无关，任何 SSE 流式后端均可接入；提供 Floating/Docked/Fullscreen 三种布局，npm 包与 script 标签两种安装方式。
+TypeScript 编写的可主题化、可插拔聊天 widget，零框架依赖，以 Vanilla JS 渲染并控制初始包体积。支持 SSE 流式响应、clientToken 直接安装、WebMCP/页面工具、内置本地客户端工具、语音输入输出、多模态内容、工具调用可视化、审批门、artifact 渲染、安全的 markdown/HTML 渲染，以及覆盖 UI 各层的插件系统。后端无关，可接任意 SSE 后端；仓库另提供可选 Hono 代理包、35+ 演示页与多个框架适配示例。三种布局：Floating/Docked/Fullscreen。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Persona 是一个 TypeScript 编写的 AI 聊天挂件，用 Vanilla JS 渲染�
 
 ## 能力要点
 
-- 零框架依赖的 Vanilla JS 聊天挂件，支持 script 标签免构建嵌入
-- 支持 SSE 流式、WebMCP/页面工具、审批门与工具调用可视化
-- 语音输入输出（Web Speech API 或 WebSocket 语音服务，含打断与 VAD）
-- 后端无关：SSE 协议适配器覆盖多个 agent SDK，Host Matrix 示例可无 API key 运行
+- 零框架依赖，npm 包或 <script> 标签两种安装方式
+- WebMCP/页面工具、工具调用可视化与审批门
+- 语音输入输出（Web Speech API 或 Runtype WebSocket 服务，含 barge-in 与 VAD）
+- SSE 流式渲染，插件系统覆盖 UI 各层
 
 ## 适用场景
 
-- 在现有网站里快速加一个可定制的 AI 助手对话入口
-- 为支持/文档/销售场景配置悬浮、停靠或全屏的 copilot
-- 接入自有 agent 后端并可视化工具调用与审批流程
-- 给页面添加语音对话与多模态文件上传能力
+- 在现有网站上以声明式配置嵌入 AI 助手
+- 用 React/Vue 之外的纯 TS/JS hooks 构建 AI 前端体验
+- 为文档、销售、客服页面添加浮动或停靠的 copilot
 
 ## 场景标签
 
@@ -39,21 +38,20 @@ Persona 是一个 TypeScript 编写的 AI 聊天挂件，用 Vanilla JS 渲染�
 ## 证据(README 行号)
 
 > L7: A themeable, pluggable AI chat widget for websites: built in TypeScript with zero framework dependencies. It renders
-> L9: Persona gives you a drop-in UI for your AI assistant that works on basically any site or product on the web. It ship
 > L64: Persona is designed to be backend-agnostic. You can plug it into any streaming agent or model SDK using the Persona
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "runtypelabs/persona 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16"]
+    title "runtypelabs/persona 星数(近 8 点)"
+    x-axis ["2026-11-18", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 264 --> 272
-    line [266, 265, 266, 267, 268, 270, 271]
+    line [266, 265, 266, 267, 268, 270, 271, 271]
 ```
 
-2026-11-17 266 → 2026-12-16 271（+5）
+2026-11-18 266 → 2026-12-17 271（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ea5a9023b8ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `479573fda055` · [字段定义](../../DATASET.md)*

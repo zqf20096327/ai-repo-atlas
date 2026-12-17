@@ -45,12 +45,12 @@ Babel Street（原 Rosette）Text Analytics 服务的官方 Java 客户端绑定
 ```mermaid
 xychart-beta
     title "rosette-api/java 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-17 15 → 2026-12-16 15（+0）
+2026-11-18 15 → 2026-12-17 15（+0）
 
 
 ---

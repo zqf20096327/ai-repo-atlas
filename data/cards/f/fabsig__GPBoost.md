@@ -2,9 +2,9 @@
 
 ⭐ 709 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/fabsig/GPBoost) · 个人维护
 
-**结合树提升与高斯过程/混合效应模型的机器学习库**
+**树提升与高斯过程/混合效应模型组合的机器学习库**
 
-GPBoost 是以 C++ 为主实现的建模库，提供 Python 与 R 包及 C 接口和 CLI 版本。核心是 GPBoost/LaGaBoost 算法：将梯度树提升与高斯过程、分组随机效应等潜高斯模型结合，支持多种似然、协方差函数与可扩展 GP 近似；也可单独使用 LMM/GLMM、高斯过程或树提升。适用于空间/时空数据、高基数分类变量、纵向与面板数据等带依赖结构的表格数据建模场景。方法论发表于 JMLR 2022 与 TPAMI 2023。
+GPBoost 是一个实现树提升、高斯过程与混合效应模型（潜在高斯模型）的软件库，可将树提升与高斯过程及随机效应模型结合（GPBoost 算法），也可独立使用高斯过程、线性/广义线性混合效应模型和树提升。主体以 C++ 编写，提供 C 接口及 Python、R 包，另有 CLI 版本与 CUDA 版本。方法论依据 Sigrist 的 JMLR/TPAMI 论文，适合统计建模与数据科学场景。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@ GPBoost 是以 C++ 为主实现的建模库，提供 Python 与 R 包及 C 接�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 树提升与高斯过程/随机效应模型的结合算法（GPBoost/LaGaBoost）
-- 支持多种似然、GP 协方差函数与可扩展 GP 近似
-- 提供 Python 包、R 包、C 接口与 CLI
-- 配套 JMLR/TPAMI 论文与 Python/R 示例
+- GPBoost 算法将树提升与高斯过程/分组随机效应模型结合
+- 支持多种似然（GPBoost 与 LaGaBoost）及高斯过程协方差函数、可扩展 GP 近似
+- 以 C++ 编写，提供 C 接口、Python 包、R 包与 CLI 版本
+- 联合学习协方差超参数与预测函数 F()
 
 ## 适用场景
 
-- 对空间或时空数据做带不确定性量化的预测
-- 建模含分组/嵌套/交叉随机效应的纵向与面板数据
-- 处理高基数分类变量的表格数据预测
+- 对表格数据做非线性建模并获得不确定性量化的概率预测
+- 对空间或时空数据进行连续/平滑的空间预测
+- 建模高基数类别变量（分组随机效应）
+- 独立使用高斯过程或（广义）线性混合效应模型
 
 ## 场景标签
 
@@ -38,20 +39,20 @@ GPBoost 是以 C++ 为主实现的建模库，提供 Python 与 R 包及 C 接�
 ## 证据(README 行号)
 
 > L11: **GPBoost is a software library for tree-boosting, Gaussian processes, and mixed-effects models (aka latent Gaussia
-> L36: ## Modeling background
+> L28: The GPBoost algorithm combines tree-boosting with latent Gaussian models such as Gaussian process (GP) and grouped 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fabsig/GPBoost 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-12-05", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-28", "2026-12-05", "2026-12-17"]
     y-axis "stars" 705 --> 710
     line [708, 706, 707, 709, 709]
 ```
 
-2026-11-17 708 → 2026-12-16 709（+1）
+2026-11-18 708 → 2026-12-17 709（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3a98abf908ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `27df7b476ff0` · [字段定义](../../DATASET.md)*

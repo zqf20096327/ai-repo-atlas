@@ -41,6 +41,18 @@
 > L21: - **AI is optional.** On or off, your call. It is a great browser either way.
 > L95: Apache License 2.0. See LICENSE. The Phi Browser framework (our Chromium build) that runs the client is not covered
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phibrowser/phibrowser-win 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
+```
+
+2026-12-16 73 → 2026-12-17 73（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `62621a9aa3b0` · [字段定义](../../DATASET.md)*

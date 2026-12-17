@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lartpang/awesome-segmentation-saliency-dataset 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
-    y-axis "stars" 644 --> 646
-    line [645, 645]
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 644 --> 647
+    line [645, 646]
 ```
 
-2026-11-17 645 → 2026-12-16 645（+0）
+2026-11-18 645 → 2026-12-17 646（+1）
 
 
 ---

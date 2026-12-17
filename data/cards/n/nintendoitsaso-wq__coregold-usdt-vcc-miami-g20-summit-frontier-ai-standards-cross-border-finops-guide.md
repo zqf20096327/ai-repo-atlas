@@ -39,6 +39,18 @@
 > L10: When a remote startup or cross-border agency sells globally, hires distributed contractors, and subscribes to dozen
 > L38: ### Step 1: Register on CoreGold
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 17
+    line [13, 16]
+```
+
+2026-12-16 13 → 2026-12-17 16（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `b9e8e0d88684` · [字段定义](../../DATASET.md)*

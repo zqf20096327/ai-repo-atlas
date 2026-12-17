@@ -41,6 +41,18 @@ Strata v0.2.12 的非官方分支，保留并调优其 DeepSeek-V4.1-Flash 引�
 > L14: - **No binaries, no installer.** Build the engine from source (Building) and run `serve/server.py` from
 > L117: - **CUDA (NVIDIA) only**: CUDA kernels and CUDA graphs. On HIP or Metal builds they do
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "midokino/kuu-Strata-fork 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b2d6620c5a11` · [字段定义](../../DATASET.md)*

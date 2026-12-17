@@ -40,6 +40,18 @@
 > L2: 在 Meta 准备限制 WhatsApp 第三方通用 AI 机器人接入前夕，热门 AI 智能体 Instinct 率先推出独立手机 App——深度拆解 AI 独立开发者与出海客服自动化团队在搭建独立应用与多渠道接口时，怎么用 Cor
 > L8: 随着越来越多人从依赖单一社交平台插件转向构建独立 AI App 或 Web 产品，独立开发者与出海团队每天都需要维护一整套国际账号：**Apple Developer 与 Google Play 开发者年费、Firebase/AWS
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 19 --> 24
+    line [20, 23]
+```
+
+2026-12-16 20 → 2026-12-17 23（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `322b27a233e8` · [字段定义](../../DATASET.md)*

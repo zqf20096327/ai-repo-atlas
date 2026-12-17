@@ -2,9 +2,9 @@
 
 ⭐ 688 · TypeScript · Unlicense · 推送 2026-12-15 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**自托管 WhatsApp/Instagram 消息平台，多租户且可接入 AI agent**
+**为企业和 Agent 提供统一的 WhatsApp/Instagram/TikTok 消息与发布 API**
 
-基于 Deno 与 Postgres（Supabase 托管）的多租户消息平台，通过 WhatsApp、Instagram 官方 API 收发消息并存入数据库，API 以 PostgREST 暴露，每张表即端点。支持 webhook 接收、Standard Webhooks 签名验证、12 小时重试。AI 部分：可创建轻量 agent（内置 MCP/SQL/HTTP 客户端、计算器工具）或对接外部 agent 协议（chat-completions/responses）；提供 MCP 服务器、Claude Code 插件、n8n 节点与 CLI。含托管版（免费到 $99/月四级套餐）与 License: Unlicense。
+开源商业服务平台（Business Service Provider）：以单一 REST API、MCP 服务器、CLI 或 Web UI 形式，接入 WhatsApp、Instagram、TikTok 的官方接口，提供收发私信、回复评论、发帖/快拍、指标分析、定时队列、评论自动转私信等功能。数据存于 Supabase/Postgres，每张表即一个 PostgREST 端点；内置轻量 agent 与外部 agent 协议（chat-completions/responses），并提供 Claude Code 插件与 n8n 节点。有托管版与自托管两种部署方式，托管版按消息量与存储分四级收费。
 
 ## 筛选速览
 
@@ -20,40 +20,41 @@
 
 ## 能力要点
 
-- PostgREST 形式的 API，每张表即一个端点，支持任意 Supabase SDK
-- MCP 服务器（Streamable HTTP）提供 inbox/reply/publish/metrics 等工具
-- 多租户架构与 OAuth 2.1 / API key 双认证（RLS 作用域）
-- 轻量 agent 与外部 agent 解耦：支持 chat-completions 与 responses 协议
+- 单一 API/MCP/CLI/UI 覆盖三个社媒平台的收发消息、发帖与分析
+- 每张数据库表即 PostgREST 端点，可用任意 Supabase SDK 调用
+- 内置 MCP 服务器（OAuth 2.1 与 API key 两种鉴权）供 Claude/ChatGPT/Cursor 等客户端读写消息
+- 轻量 agent 带内置工具（MCP/SQL/HTTP 客户端、计算器），支持外部框架解耦部署
 
 ## 适用场景
 
-- 企业统一管理 WhatsApp 与 Instagram 的客户消息收发
-- 让 Claude/Cursor 等 MCP 客户端代读代回复消息
-- 用 n8n 触发器把带完整上下文的对话交给 AI 节点处理
-- 服务提供商以多租户方式向其他组织提供消息服务
+- 统一管理多个组织的 WhatsApp/Instagram/TikTok 客户对话
+- 让 AI agent 通过 MCP 工具代收代回复社媒消息
+- 用 webhook 接收消息并接入 n8n 或自有系统自动化流程
+- 定时队列发布帖子并跟踪账号与帖子指标
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Open-source WhatsApp and Instagram Business Platform
-> L159: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
-> L177: Create lightweight agents or connect to external, more advanced agents using
+> L3:  A single API, MCP, CLI or UI for WhatsApp, Instagram and TikTok
+> L12:  Open-source Business Service Provider. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡.
+> L176: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
+> L194: Create lightweight agents or connect to external, more advanced agents using
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "matiasbattocchia/open-bsp-api 星数(近 19 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 649 --> 690
-    line [652, 653, 654, 655, 659, 660, 661, 663, 667, 669, 672, 673, 677, 678, 681, 684, 685, 686, 687]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 650 --> 691
+    line [653, 654, 655, 659, 660, 661, 663, 667, 669, 672, 673, 677, 678, 681, 684, 685, 686, 687, 688]
 ```
 
-2026-11-17 652 → 2026-12-16 687（+35）
+2026-11-18 653 → 2026-12-17 688（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `dff4eea4df8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d95dfd7bff68` · [字段定义](../../DATASET.md)*

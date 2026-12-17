@@ -2,9 +2,9 @@
 
 ⭐ 623 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yicheng47/runner) · [官网](https://runnersh.dev/) · 个人维护 · 中文 README
 
-**为开发者编排多个终端编程 agent 协同执行同一任务**
+**让多个终端编码 Agent 协作完成同一任务的桌面终端复用器**
 
-Runner 是一个桌面应用，把多个 CLI 编码 agent（Claude Code、Codex、Antigravity CLI、pi 等）组织进可复用的 crew，在同一任务（mission）中协作：每个 agent 保留自己的 TUI 运行在真实 PTY 终端中，同时共享一条 mission feed 互相交接并向用户提问。提供 `runner` CLI、后台服务 runnerd（关闭应用后 session 保留）、MCP/技能统一管理、文件侧栏、iOS 远程查看（中继服务处于私测，目前仅限中国大陆）。以 MIT 许可发布，基于 GPUI 构建。
+基于 Rust、GPUI 与 libghostty-vt 构建的原生桌面终端复用器，让 Claude Code、Codex、Copilot CLI 等编码 Agent CLI 在同一任务下协作，各自保留独立终端界面。核心机制：可复用 crew（角色+提示词+模型组合）、mission 任务分发与交接、共享消息流中向用户提问、runnerd 后台服务保持会话、runner CLI 支持 --json 结构化调用、iOS 端到端加密远程接入。Agent 分为一线/社区/基线三档支持级别，会话历史保留在本机。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@ Runner 是一个桌面应用，把多个 CLI 编码 agent（Claude Code、Codex�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可复用 crew 配置，支持 .crew.toml / .role.toml 离线导入导出
-- 每个 agent 运行在真实 PTY 终端，基于 libghostty-vt 渲染
-- runnerd 后台服务使 agent 会话在应用关闭后继续存在
-- runner CLI 可在应用关闭时启动聊天、发射 crew、跟踪 mission
+- crew 机制：保存角色提示词、Agent 与模型组合，共享指令协作
+- mission 任务分发，Agent 间交接工作并在共享消息流提问
+- runner CLI 可在桌面应用关闭时启动聊天与 crew，输出 JSON
+- runnerd 后台服务保持会话，支持 iPhone 端到端加密远程连接
 
 ## 适用场景
 
-- 让 coder 与 reviewer 两个 agent 组成 crew 完成编码与代码审查
-- 在一台桌面应用里同时管理多个 CLI 编码 agent 的会话
-- 通过 iPhone 远程查看和响应配对电脑上的 agent 任务
+- 组织 coder/reviewer 配对编程 crew 互相检查 diff
+- 同时运行多个编码 Agent 并在同一界面审阅各自改动
+- 通过 iPhone 远程查看和接管桌面上的 Agent 会话
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17:  Claude Code, Codex, Antigravity CLI and pi on the same task, in one mission. Each agent keeps its own TUI in a rea
-> L43: Runner brings CLI coding agents together in reusable crews, with real terminals and a shared mission feed. Your ses
-> L74: - **The `runner` CLI** — Your agents, scripts and terminal can start chats, launch crews and follow missions with t
+> L17:  Runner is a modern terminal multiplexer for coding agents.
+> L83: - **Runner CLI.** Agents and scripts can use `runner` to start chats, launch crews and follow missions, even with t
+> L90: |First-tier|Claude Code, Codex, Antigravity CLI, pi|The Runner team tests these integrations and tracks upstream CL
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yicheng47/runner 星数(近 26 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 510 --> 642
-    line [521, 527, 537, 541, 543, 546, 548, 551, 561, 574, 580, 583, 586, 591, 592, 596, 600, 601, 600, 602, 616, 620, 622, 626, 631, 621]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 517 --> 641
+    line [527, 537, 541, 543, 546, 548, 551, 561, 574, 580, 583, 586, 591, 592, 596, 600, 601, 600, 602, 616, 620, 622, 626, 631, 621, 623]
 ```
 
-2026-11-17 521 → 2026-12-16 621（+100）
+2026-11-18 527 → 2026-12-17 623（+96）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `5b3889e25656` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8e4d9f5b69fe` · [字段定义](../../DATASET.md)*

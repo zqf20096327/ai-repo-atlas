@@ -45,12 +45,12 @@ SAP Labs 四位研究者发表的 KDD 2025 教程“Evaluation & Benchmarking of
 ```mermaid
 xychart-beta
     title "SAP-samples/llm-agents-eval-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-17 21 → 2026-12-16 22（+1）
+2026-11-18 21 → 2026-12-17 22（+1）
 
 
 ---

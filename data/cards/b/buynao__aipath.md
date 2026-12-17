@@ -2,9 +2,9 @@
 
 ⭐ 555 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/buynao/aipath) · [官网](https://aipath.buynao.com) · 个人维护 · 中文 README
 
-**零数学起点的 AI 通识互动课程：6 阶段 30 课，双语**
+**面向零基础学习者的30课中文双语交互式 AI 通识课程**
 
-面向绝对初学者的 AI 通识课程网站，共 6 个阶段 30 课，从神经网络直觉讲到亲手构建 RAG 知识库。每课约 20 分钟，以 2D/3D 交互演示（调温度旋钮、拖动神经元权重、切分文档喂给 RAG）替代公式堆砌；末阶段写真实代码：调用 LLM API、在本机用 Ollama 运行开源模型、搭建 RAG 知识库并了解评估与安全红线。全部课程内容、演示与前端代码由 Claude Fable 生成，中英双语一键切换，无需注册，基于 Vite + React 构建。
+一个 6 阶段 30 课的 AI 通识课程网站，从中神经网络直觉讲到亲手搭建 RAG 知识库，每课约 20 分钟、以可视化与交互演示承载概念，少用数学。课程内容与前端代码由 Claude 生成并经无头浏览器逐课验证，架构为 Vite + React，提供温度调节、词向量星空等 2D/3D 演示，实践阶段包含调用 LLM API、本地运行 Ollama、RAG 实践与安全评估内容，支持中英双语一键切换。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 6 阶段 30 课，覆盖直觉、深度学习原理、大模型、应用、前沿与动手实践
-- 每个关键概念配 2D/3D/SVG/Canvas 交互演示，可亲手调参数
-- 全部 30 课中英双语，站内一键切换无需刷新
-- 课程内容与前端代码由 Claude Fable 端到端生成并在无头浏览器中逐课验证
+- 6 阶段 30 课核心路径 + 7 个进阶选修专题
+- 每个关键概念配 2D/3D 交互演示（温度、注意力、扩散等）
+- 全部 30 课中英双语，站点内即时切换
+- 课程内容与前端代码由 Claude 生成，无头浏览器逐课验证
 
 ## 适用场景
 
-- 零基础系统入门 AI，靠交互演示建立直觉
-- 从旁观者进阶到能自己搭建 RAG 应用与本地部署模型
-- 中英双语学习与教学参考
+- 零基础自学 AI 原理与 LLM 概念
+- 中文学习者以双语方式入门机器学习
+- 跟着实践课亲手调用 LLM API 并搭建 RAG 应用
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L13: > A from-scratch AI course designed for absolute beginners — **6 stages, 30 lessons**. No piles of formulas, no jar
-> L15: From "what is a neural network" to "building a RAG knowledge base with your own hands," this course takes you the w
+> L13: > A from-scratch AI course designed for absolute beginners — **a 6-stage, 30-lesson core path plus 7 elective deep 
+> L29: |Stage|Theme|Lessons|
+> L31: |1 · Intuition|What AI really is|01 The three circles · 02 How machines learn · 03 A single neuron · 04 Gradient de
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "buynao/aipath 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-30", "2026-12-16"]
-    y-axis "stars" 546 --> 555
-    line [547, 548, 551, 553, 554]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-30", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 547 --> 556
+    line [548, 551, 553, 554, 555]
 ```
 
-2026-11-17 547 → 2026-12-16 554（+7）
+2026-11-18 548 → 2026-12-17 555（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `88a9cc75f745` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dd8cad97c44a` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Engram 为 LLM agent 提供跨会话的持久化、可审计记忆：写入路�
 > L92: |7|**Zero-setup offline core & honest fallbacks**|`scripts/check_zero_setup.py`|Core has **zero hard dependencies**
 > L126: Engram ships a unified multi-tenant service (`MemoryService`), an **MCP server**, a **TypeScript SDK** (`clients/t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ly-wang19/engram 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-16 25 → 2026-12-17 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f993e895eb53` · [字段定义](../../DATASET.md)*

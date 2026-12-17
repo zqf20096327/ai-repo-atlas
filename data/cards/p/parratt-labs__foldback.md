@@ -41,6 +41,18 @@
 > L38: foldback plugs into the Vercel AI SDK, LangChain and the OpenAI Agents SDK. Before each model call it folds the cha
 > L66: ### In your own loop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "parratt-labs/foldback 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-16 7 → 2026-12-17 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9ad4b3b5cc54` · [字段定义](../../DATASET.md)*

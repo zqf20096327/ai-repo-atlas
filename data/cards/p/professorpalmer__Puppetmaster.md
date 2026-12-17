@@ -2,9 +2,9 @@
 
 ⭐ 495 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/professorpalmer/Puppetmaster) · 个人维护
 
-**给 agent 编排工程任务的控制平面：持久化作业、worker 与结果管理**
+**为 agent 编排提供持久化控制平面：任务分发给独立 worker 并落库**
 
-以 Python 包与 CLI 形式提供的 agent 编排控制平面：将工程工作作为持久化作业运行，由 agent 提交任务后启动独立 subprocess worker，按路由策略分配到模型，将带类型的结果存入 SQLite；支持作业检查、恢复与事后读取结果（无需模型调用）。机制包括租约、artifacts、内存、确定性拼接摘要、并发会话与 worktree、预算限额、Dashboard 与 MCP 工具接口。文档含与 LangGraph、CrewAI 的对比章节及自述基准研究。
+Puppetmaster 将工程任务作为持久化作业运行：接收 agent 提交的任务后启动独立子进程 worker，将任务路由到模型，并把带类型的结果存入 SQLite，支持事后查看、恢复作业或无模型成本地读取结果。提供 MCP 工具安装（setup 命令）、CLI、实时作业看板 Dashboard 与手机端查看；通过 adapter 机制接入任意 harness/CLI 或 provider API（无 agent CLI 时内置 agentic 适配器仅需 provider API key），含预算限制与模型路由策略。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 持久化作业：SQLite 存储、可恢复、事后读取结果无需模型调用
-- worker 子进程 fan-out 与模型路由策略（model registry）
-- MCP 工具安装（puppetmaster setup）与内置 agentic 适配器仅需 provider API key
-- Dashboard 作业看板、CLI、移动端查看与预算限额
+- 持久化作业：结果存 SQLite，可检查/恢复/离线读取，无模型成本
+- worker 扇出与模型路由策略（router policies + model registry）
+- 以 MCP 工具/rules/hooks 形式接入现有 agent 工具
+- 预算限制（Budgets）与并发会话/worktree 支持
 
 ## 适用场景
 
-- 把代码评审、实现等工程任务交给多个并行 agent worker 执行
-- 长时间运行的 agent 任务需要可恢复的持久化状态
-- 按成本路由模型并限制 agent 作业预算
-- 通过 MCP 让 Claude Code/Codex 类工具提交与监控作业
+- 让多个 agent CLI worker 并行完成代码审查与实现任务
+- 长时间运行的作业中断后恢复并复用已产生结果
+- 按成本策略路由模型并控制 agent 集群的开销
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`代码审查` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "professorpalmer/Puppetmaster 星数(近 15 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    title "professorpalmer/Puppetmaster 星数(近 16 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 475 --> 496
-    line [476, 477, 480, 481, 482, 484, 485, 487, 488, 489, 491, 492, 493, 494, 495]
+    line [476, 477, 480, 481, 482, 484, 485, 487, 488, 489, 491, 492, 493, 494, 495, 495]
 ```
 
-2026-11-17 476 → 2026-12-16 495（+19）
+2026-11-18 476 → 2026-12-17 495（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `30e089d7e12a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c9c53b8b02c3` · [字段定义](../../DATASET.md)*

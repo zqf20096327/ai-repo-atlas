@@ -46,12 +46,12 @@ KeepContext 是一个带 Web 仪表盘和单一 MCP 端点的自托管服务器�
 ```mermaid
 xychart-beta
     title "darshanbajgain/keepcontext 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-17 5 → 2026-12-16 5（+0）
+2026-11-18 5 → 2026-12-17 5（+0）
 
 
 ---

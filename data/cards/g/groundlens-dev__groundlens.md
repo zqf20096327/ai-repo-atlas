@@ -42,6 +42,18 @@
 > L85: Runs locally: no account, no API key, no model, no network. The signed record is in `records/` before `check` retur
 > L231: The exact checks catch a figure that is wrong, miscalculated, from another company or of another kind than asked. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "groundlens-dev/groundlens 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-16 35 → 2026-12-17 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `7592b6234717` · [字段定义](../../DATASET.md)*

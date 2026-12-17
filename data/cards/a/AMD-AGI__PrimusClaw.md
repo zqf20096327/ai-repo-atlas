@@ -46,12 +46,12 @@ PrimusClaw 包含三部分：Claw 编排平台（API/Brain/Hands 三角色单镜
 ```mermaid
 xychart-beta
     title "AMD-AGI/PrimusClaw 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    x-axis ["2026-12-10", "2026-12-17"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-16 10（+0）
+2026-12-10 10 → 2026-12-17 10（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # xuiltul/animaworks
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/xuiltul/animaworks) · 组织维护 · 中文 README
+⭐ 269 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/xuiltul/animaworks) · 个人维护
 
-**让 AI agent 组成 24/7 自主协作组织的框架**
+**多模型 AI agent 团队运行框架：给 AI 团队分工与记忆**
 
-AnimaWorks 是一个开源框架，将持久化 AI agent（Digital Animas）组织成持续运转的虚拟团队：每个 agent 具备长期记忆、身份、角色与日程。用户通过 LINE 风格聊天界面交互，底层 agent 在隔离 OS 进程中拆解目标、在 git worktree 沙盒并行写码、互相评审、开 PR 并自动修复 CI。提供脑启发式多层记忆（ChromaDB 向量 + BM25 + 事实记录，含睡眠期整合与主动遗忘）、SQLite 任务板、权限与 PII 隔离（Enclave）、Heartbeat/Cron 定时巡逻。安装支持一键脚本、Docker Compose 与 pip；原生 Windows 不支持，需经 WSL 运行。
+AnimaWorks 是一个开源框架，用于运行一支由多个 AI agent 组成的团队，每个成员（Anima）拥有角色、记忆与日程；用户在聊天中下达任务，团队可分工、互相检查结果并汇总决策。关键机制包括 Organization-as-Code（用文本定义角色、委派、记忆检索与审批权限）、脑启发式记忆的增长/巩固/遗忘，以及 Heartbeat/Cron 定时任务。安装需 Git 与 uv，模型用量计入用户的 Claude Code/Codex 套餐或 API 账单；Slack 与 Zoom 集成需额外配置。
 
 ## 筛选速览
 
@@ -12,47 +12,47 @@ AnimaWorks 是一个开源框架，将持久化 AI agent（Digital Animas）组�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 通道自动记忆唤起与混合检索（ChromaDB 向量 + BM25 + 原子事实 + RRF 融合）
-- 睡眠周期式记忆整合与主动遗忘机制
-- LINE 风格聊天 UI，含审批卡片、文件附件、Slack 消息镜像与全屏语音通话
-- Heartbeat/Cron 自主巡逻与 SQLite TaskStore 任务分解
+- 多 agent 团队分工：角色、记忆、日程与互相检查机制
+- Organization-as-Code：文本定义职责、完成标准与人工审批权限
+- 多模型运行时：Claude/Codex/Gemini/Cursor/Ollama
+- Heartbeat/Cron 定时与隔夜值守式任务
 
 ## 适用场景
 
-- 让多个 AI agent 组成团队全天候自主开发与维护软件
-- 通过聊天界面指挥虚拟团队并一键审批 agent 的请求
-- 给 agent 配置带长期记忆与日程的常驻角色（如助理、市场、翻译）
+- 组建一支自主分工、互相校验结果的 AI 团队处理任务
+- 以文本定义角色与审批权限来管理 agent 组织
+- 安排定时/隔夜自动运行的监控与研究任务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: AnimaWorks is an open-source framework that brings together persistent AI agents (**Digital Animas**) — each with th
-> L17: AnimaWorks does not hardcode a rigid build pipeline. Instead, it provides **organizational infrastructure**: neuros
-> L79: 2. **LLM Connection** (Claude Code subscription login, Codex login, API keys, or local Ollama)
+> L7: AnimaWorks is an open-source framework for running a team of AI agents. Each member, called an **Anima**, has a role
+> L58: ## Organization-as-Code
+> L65: Schedule recurring work with Heartbeat and Cron. Slack messaging and joining Zoom meetings require additional setup
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xuiltul/animaworks 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-17"]
     y-axis "stars" 266 --> 270
     line [269, 268, 267, 268, 269, 269]
 ```
 
-2026-11-17 269 → 2026-12-16 269（+0）
+2026-11-18 269 → 2026-12-17 269（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `fcd9fd1f8710` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8ab809fd7e8e` · [字段定义](../../DATASET.md)*

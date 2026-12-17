@@ -2,9 +2,9 @@
 
 ⭐ 308 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
-**给 JVM/Java 开发者提供 GPU 上 LLM 推理与服务引擎**
+**JVM 上的 LLM 推理与服务引擎，经 TornadoVM 运行于多种 GPU**
 
-纯 Java 的 JVM 原生 LLM 推理与服务引擎，通过 TornadoVM 在运行时把 transformer 内核 JIT 编译到 CUDA、OpenCL、HIP、Metal 后端，同一 jar 可在 NVIDIA、Intel、AMD、Apple Silicon 上运行。读取 GGUF 模型文件，支持 F16 至 4-bit 量化，提供 CLI（run/chat/serve/bench/pull）、Java API、OpenAI 兼容 HTTP 服务、LangChain4j 模型提供者与 Spring AI starter。需 JDK 21+ 与对应 GPU 厂商驱动；HIP 后端需自行构建的 TornadoVM SDK。
+jitLLM 是一个 JVM 原生的 LLM 推理与服务引擎：transformer 内核以纯 Java 编写，由 TornadoVM 在运行时 JIT 编译到 CUDA、OpenCL、HIP 或 Apple Metal，后端自动检测并可切换。读取 GGUF 模型文件，支持 Qwen、Gemma、GLM、Llama、DeepSeek-R1-Distill 等多个模型家族及多 GPU 拆分。提供 OpenAI 兼容的 HTTP 服务（含流式与 Prometheus 指标）、CLI（run/chat/serve/bench）以及 Maven/Gradle 依赖与 LangChain4j、Quarkus、Spring AI 集成。运行需要 JDK 21+ 和装有厂商驱动的 GPU。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TornadoVM JIT 编译内核到 CUDA/OpenCL/HIP/Metal，无需 JNI 与原生重建
-- OpenAI 兼容 HTTP 服务，支持流式、连续批处理与多 GPU 分层拆分
-- 官方 LangChain4j 模型提供者与 Spring AI Spring Boot starter
-- 支持 Qwen、Gemma、GLM、Llama、Mistral、Phi-3、DeepSeek-R1-Distill 等 20+ 模型家族
+- 通过 TornadoVM 将 Java 内核 JIT 编译到 CUDA/OpenCL/HIP/Metal，同一 jar 可在 NVIDIA、Intel、AMD、Apple Silicon 上运行
+- 提供 OpenAI 兼容的 HTTP 服务器（jitllm serve），含流式输出与 Prometheus 指标
+- 官方 LangChain4j 模型提供者、Quarkus 推理引擎与 Spring AI starter
+- jitllm bench serve 负载生成器，输出吞吐量与 TTFT/TPOT 等指标
 
 ## 适用场景
 
-- 在 Java 应用中嵌入本地 GPU 推理能力
-- 通过 OpenAI 兼容 API 在 JVM 技术栈内服务 LLM
-- 同一模型跨 NVIDIA/AMD/Apple GPU 部署
-- 用 CLI 对 GGUF 模型做基准测试与终端对话
+- 在 Java 技术栈中嵌入本地 LLM 推理能力
+- 用 OpenAI 兼容 API 在 GPU 上部署开源模型服务
+- 在无 CUDA C 工具链的开发环境中构建 GPU 加速推理
+- 对 OpenAI 兼容服务器做负载与延迟基准测试
 
 ## 场景标签
 
@@ -39,20 +39,21 @@
 ## 证据(README 行号)
 
 > L18: **jitLLM** is a JVM-native LLM inference and serving engine. You write and ship plain Java; **TornadoVM** JIT-compi
-> L29: - 🔌 **Drop-in for the Java AI stack.** Official LangChain4j model provider and Quarkus LangChain4j inference engine
+> L22: Serve it behind an **OpenAI-compatible API**, embed it in **LangChain4j**, **Quarkus** or **Spring AI**, or run it 
+> L30: - ⚡ **Built to serve.** OpenAI-compatible HTTP server (`jitllm serve`) with streaming, batched prefill on tensor co
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "beehive-lab/jitllm 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-16"]
-    y-axis "stars" 295 --> 307
-    line [296, 297, 304, 305, 306, 305, 305]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-17"]
+    y-axis "stars" 295 --> 309
+    line [296, 297, 304, 305, 306, 305, 308]
 ```
 
-2026-11-17 296 → 2026-12-16 305（+9）
+2026-11-18 296 → 2026-12-17 308（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1a62ce03166e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `31952d485518` · [字段定义](../../DATASET.md)*

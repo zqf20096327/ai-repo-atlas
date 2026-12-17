@@ -41,6 +41,18 @@
 > L76: 本倉庫不存放 32 GB 二進位模型檔，提供 **100% 公開可重現工具鏈**，一般家用電腦純 CPU 即可完成打包：
 > L114: **Qwen4-Max-Astra (Formosa Edition)** overhauls **all 3 layers simultaneously** — **Pure-CPU FP32 TSV-M + DAQ Weig
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chang416/Qwen4-Max-Astra 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 15 --> 99
+    line [22, 92]
+```
+
+2026-12-16 22 → 2026-12-17 92（+70）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6e37c6ea2946` · [字段定义](../../DATASET.md)*

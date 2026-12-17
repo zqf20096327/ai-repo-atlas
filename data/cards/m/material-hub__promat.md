@@ -45,13 +45,13 @@ PROMAT 是在 110,728 条 Materials Project 晶体上用 LoRA 微调的 Gemma 4 
 
 ```mermaid
 xychart-beta
-    title "material-hub/promat 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    title "material-hub/promat 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-14 4 → 2026-12-16 6（+2）
+2026-12-14 4 → 2026-12-17 6（+2）
 
 
 ---

@@ -41,6 +41,18 @@ Freebuff 提供多个入口使用 AI 编码 Agent：桌面应用（macOS/Windows
 > L63: Freebuff uses 9 specialized subagents instead of sending every task through one model and one prompt. Depending on 
 > L13: |**Freebuff Desktop**|Run parallel coding agents locally on macOS, Windows, and Linux|Download Freebuff Desktop|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CodebuffAI/freebuff 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14716 --> 14745
+    line [14718, 14743]
+```
+
+2026-12-16 14,718 → 2026-12-17 14,743（+25）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c9ffd788192e` · [字段定义](../../DATASET.md)*

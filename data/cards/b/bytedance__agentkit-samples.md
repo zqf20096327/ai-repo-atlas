@@ -2,9 +2,9 @@
 
 ⭐ 506 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bytedance/agentkit-samples) · 组织维护 · 中文 README
 
-**火山引擎 AgentKit 平台的智能体示例与教程集**
+**火山引擎 AgentKit 平台的 Agent 示例与教程合集**
 
-字节跳动开源的 AgentKit 代码工坊，收录面向火山引擎 AgentKit 平台与 VeADK 的 21 个示例工程，覆盖基础教程（如带短期记忆的对话智能体）与进阶用例（多智能体协作、RAG、记忆管理、实时语音、沙箱文件操作、A2A 分布式通信等）。前置要求 Python 3.10+、安装 veadk-python 与 agentkit-sdk-python，Docker 为可选依赖；提供 agentkit migrate 命令将 LangChain/LangGraph 等框架项目迁移至 AgentKit Runtime。Apache 2.0 许可。
+火山引擎 AgentKit 平台的官方示例库，提供从入门到进阶的 Agent 示例与教程，覆盖多智能体协作、RAG（VikingDB）、记忆管理、A2A 通信、MCP 集成、沙箱文件与代码执行、实时语音等场景，共 20 余个完整用例。面向使用 AgentKit 平台与 VeADK 的开发者。前置要求 Python 3.10+、veadk-python 与 agentkit-sdk-python，Docker 可选用于本地容器构建。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 21 个示例覆盖多智能体、RAG、记忆、语音、沙箱等场景
-- 兼容 LangChain、LangGraph、Strands、Google ADK 框架
-- 提供 agentkit migrate 自动迁移入口生成
-- 支持 MCP 协议与 A2A 智能体间通信示例
+- 20 余个完整 Agent 用例，含多智能体、RAG、记忆、语音、沙箱等场景
+- AgentKit Runtime 兼容 LangChain、LangGraph、Strands、Google ADK 等框架
+- 提供 agentkit migrate 迁移命令，将既有 Python/Workflow 项目转为可部署 veadk 项目
+- 另含 AI 编程助手、客服、旅行规划等业务场景样例
 
 ## 适用场景
 
-- 学习 AgentKit 平台与 VeADK 的开发方法
-- 为客服、数据分析等业务构建智能体示例参考
-- 将现有 LangChain/ADK 项目迁移部署到 AgentKit Runtime
+- 快速上手火山引擎 AgentKit 平台的开发流程
+- 参考多智能体协作与 A2A 通信的实现样例
+- 基于 VikingDB 搭建文档知识库问答与记忆管理
+- 将已有智能体项目迁移到 AgentKit Runtime 部署
 
 ## 场景标签
 
-`教程课程` `多智能体` `RAG` `语音 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` `语音 Agent` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "bytedance/agentkit-samples 星数(近 10 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 489 --> 506
-    line [490, 492, 493, 494, 496, 498, 501, 502, 505, 504]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 491 --> 507
+    line [492, 493, 494, 496, 498, 501, 502, 505, 504, 506]
 ```
 
-2026-11-17 490 → 2026-12-16 504（+14）
+2026-11-18 492 → 2026-12-17 506（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f1f5059bdaec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d24239cfc63b` · [字段定义](../../DATASET.md)*

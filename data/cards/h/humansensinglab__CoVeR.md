@@ -41,6 +41,18 @@ CoVeR 是一篇 3DV 论文的官方仓库：提出面向多视角输入 2D VLM �
 > L24: - ✅ **Coming Soon**: Full CoVeR Codebase. Stay Tuned!
 > L29: Representing a 3D scene as multi-view images allows 2D VLMs to reason in 3D by reusing priors from pre-training, si
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "humansensinglab/CoVeR 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-16 11 → 2026-12-17 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3bc80d104ce0` · [字段定义](../../DATASET.md)*

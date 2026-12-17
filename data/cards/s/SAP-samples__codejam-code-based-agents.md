@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SAP-samples/codejam-code-based-agents 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-12-02", "2026-12-16"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72]
+    title "SAP-samples/codejam-code-based-agents 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-02", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 72, 73]
 ```
 
-2026-11-17 69 → 2026-12-16 72（+3）
+2026-11-18 69 → 2026-12-17 73（+4）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    title "SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
 ```
 
-2026-11-17 35 → 2026-12-16 36（+1）
+2026-11-18 36 → 2026-12-17 36（+0）
 
 
 ---

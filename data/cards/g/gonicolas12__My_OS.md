@@ -41,6 +41,18 @@
 > L103: - **Local by default** — the Qwen model runs on the machine via Ollama. No data leaves
 > L109: - **Safe by design** — every action is classified by risk; sensitive actions ask for
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gonicolas12/My_OS 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2fd1628b9c70` · [字段定义](../../DATASET.md)*

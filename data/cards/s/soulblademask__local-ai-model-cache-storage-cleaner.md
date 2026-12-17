@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "soulblademask/local-ai-model-cache-storage-cleaner 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "soulblademask/local-ai-model-cache-storage-cleaner 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 18 --> 21
-    line [20, 19]
+    line [20, 19, 19]
 ```
 
-2026-11-17 20 → 2026-12-16 19（-1）
+2026-11-18 20 → 2026-12-17 19（-1）
 
 
 ---

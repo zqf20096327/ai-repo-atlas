@@ -40,6 +40,18 @@
 > L11: **Drop-in stdio MCP proxy that slims tool definitions and bounds oversized responses so AI agents spend tokens on t
 > L125: - **No shell execution:** Spawns child MCP servers directly (`shell: false`), never through `/bin/sh` or `cmd.exe`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashanpicture-hue/narrowband 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 17 --> 35
+    line [18, 34]
+```
+
+2026-12-16 18 → 2026-12-17 34（+16）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9341f85b54ec` · [字段定义](../../DATASET.md)*

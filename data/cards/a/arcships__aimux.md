@@ -2,9 +2,9 @@
 
 ⭐ 299 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arcships/aimux) · 个人维护 · 中文 README
 
-**Rust 统一 LLM 接入层：一套 API 接入 330 家服务商**
+**Rust 编写的统一 LLM 接入层：一套 API 覆盖 330 个服务商**
 
-用 Rust 实现的统一 LLM 服务接入层，将各 AI 服务商的 HTTP API 收敛为单一 LanguageModel trait，上游调用点无需改动即可替换服务商。覆盖 330 个服务商名称（283 个 OpenAI-compatible 预设 + 47 个厂商包），支持文本、流式、工具调用、嵌入、图像、语音、转录、视频等操作。通过 C ABI 提供 Node/Python/Swift/Kotlin/Flutter/Go/Java/C 八种绑定。不构建 agent 循环、RAG 或编排，仅聚焦服务接入统一；0.8.0 对 Rust crate 结构为破坏性版本。
+aimux 将各 AI 服务商的 HTTP API 收敛为单一 `dyn LanguageModel` 接口，覆盖 330 个 provider 名称（283 个 registry 支持的 OpenAI 兼容预设 + 47 个 vendor 包），支持文本、流式、工具调用、embedding、图像、语音、转录、视频、rerank 与 realtime 转录会话。内置可观测性（JSONL 记录与离线重放、会话分组、prompt-cache 命中检测）与组合模型（带 fallback 的 RouterModel、mixture-of-agents 式 MoaModel）。明确不做 agent 循环、RAG 与编排。提供 Node/Python/Swift/Kotlin/Flutter/Go/Java/C 共 8 种语言绑定及浏览器调试控制台。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 330 个服务商名称：283 个 registry 预设 + 47 个厂商包
-- 8 种语言绑定（Node/Python/Swift/Kotlin/Flutter/Go/Java/C）
-- 请求/响应可记录为 JSONL 并离线回放，无需网络与 API key
-- RouterModel（fallback 路由）与 MoaModel（mixture-of-agents）组合模型
+- 330 个 provider 名称接入，Ollama/vLLM 等本地引擎作为预设提供
+- 8 种语言绑定共享同一 Rust 核心（C ABI 路径）
+- 请求/响应可记录为 JSONL 并离线重放，测试无需网络与 API key
+- RouterModel（fallback 路由）与 MoaModel（并行聚合）组合模型
 
 ## 适用场景
 
-- 为多语言应用提供统一的 LLM 服务商接入接口
-- 在调用点不变的情况下切换底层 AI 服务商
-- 用录制回放做无网络的回归测试与 CI
+- 在多服务商之间以统一接口调用并按名称切换 LLM
+- 无网络环境下用重放 cassette 做回归测试与 CI
+- 为上游应用做带 fallback 的请求路由
+- 在 Node/Python/Java 等多语言项目中复用同一接入层
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "arcships/aimux 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-17"]
     y-axis "stars" 238 --> 305
-    line [243, 268, 295, 296, 297, 298, 299, 300, 300]
+    line [243, 268, 295, 296, 297, 298, 299, 300, 299]
 ```
 
-2026-11-17 243 → 2026-12-16 300（+57）
+2026-11-18 243 → 2026-12-17 299（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a00fabeb31b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `df8bdd8a7232` · [字段定义](../../DATASET.md)*

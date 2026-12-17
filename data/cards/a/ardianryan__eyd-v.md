@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ardianryan/eyd-v 星数(近 3 点)"
-    x-axis ["2026-11-07", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 5 --> 11
-    line [6, 10, 10]
+    title "ardianryan/eyd-v 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-07 6 → 2026-12-16 10（+4）
+2026-11-18 10 → 2026-12-17 10（+0）
 
 
 ---

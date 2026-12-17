@@ -41,6 +41,18 @@
 > L4: Create images from text, edit them with a brush mask, and combine them with reference images. Nothing leaves your ma
 > L66: |**Windows or Linux with an NVIDIA GPU (8 GB+ VRAM)**|Setup installs the CUDA build of PyTorch. Ran on Linux with a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "orailnoor/private-image-studio 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-16 4 → 2026-12-17 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ad876136239c` · [字段定义](../../DATASET.md)*

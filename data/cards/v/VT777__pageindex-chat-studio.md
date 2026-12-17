@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VT777/pageindex-chat-studio 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "VT777/pageindex-chat-studio 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 29 --> 42
-    line [41, 30]
+    line [41, 30, 30]
 ```
 
-2026-11-17 41 → 2026-12-16 30（-11）
+2026-11-18 41 → 2026-12-17 30（-11）
 
 
 ---

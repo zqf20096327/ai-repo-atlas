@@ -41,6 +41,18 @@ LoomCog 提供 AI work 的编译器与运行时：将提示词、技能与多步
 > L111: - an open-source developer toolkit (CLI)
 > L180: The LoomCog execution platform is CogFoundry's reference implementation of a managed runtime for compiled AI syste
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cogfoundry-labs/LoomCog 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-16 18 → 2026-12-17 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ba75da992f1a` · [字段定义](../../DATASET.md)*

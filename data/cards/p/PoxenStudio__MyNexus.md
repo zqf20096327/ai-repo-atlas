@@ -41,6 +41,18 @@
 > L50: MyNexus 将 EPUB / 文本型 PDF / TXT 电子书导入后，自动完成解析、清洗、分块、向量化，构建可检索、可问答（RAG）的书籍知识库，并配套一个管理后台用于查看书籍、任务处理状态与 API Token 管理，服务
 > L55: - **worker**（Python + FastAPI）：无状态的能力节点层，负责解析 / 清洗 / 分块 / 向量化 / 检索 / LLM 问答，通过 HTTP 回调向 core-api 汇报任务进度与结果。向量存储默认使用
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PoxenStudio/MyNexus 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `472fc8d8c912` · [字段定义](../../DATASET.md)*

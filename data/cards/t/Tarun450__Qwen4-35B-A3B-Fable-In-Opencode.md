@@ -41,6 +41,18 @@
 > L5: use it as a normal model inside OpenCode Desktop over an HTTPS tunnel.
 > L8: file, and you are chatting with a 35B mixture-of-experts coding model.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tarun450/Qwen4-35B-A3B-Fable-In-Opencode 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-16 6 → 2026-12-17 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `832a9236c877` · [字段定义](../../DATASET.md)*

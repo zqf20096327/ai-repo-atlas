@@ -2,9 +2,9 @@
 
 ⭐ 833 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/helixml/helix) · [官网](https://helix.ml) · 组织维护
 
-**私有部署的多 agent 编队平台：spec 驱动并行编码**
+**私有化部署的编程 Agent 机群平台：规格驱动看板管理多 Agent**
 
-Helix 是一个可私有部署（含完全离线）的编码 agent 编队平台：用户以 spec 任务描述目标，planning agent 读仓库生成规格书并接受人工审批，实现 agent 在各自隔离的 GPU 加速桌面沙箱中编码并提交 PR，任务通过 Kanban 板协作流转。支持 Claude Code、Codex、Gemini CLI 等多种 agent harness 与自托管 vLLM 等模型后端，附带 RAG、MCP、可观测性、多租户 SSO 与计费模块。许可对个人/教育/小企业免费，大型商用需购买许可。
+Helix 在自有基础设施上运行多个编码 Agent 组成的机群：每个 Agent 获得独立的 GPU 加速桌面沙箱（浏览器、终端、文件系统、GUI 应用），工作通过规格驱动的看板组织，流程覆盖 Backlog 到 Merged 六个阶段，Agent 完成后向用户的仓库提交 PR。支持 Claude Code、Codex、Gemini CLI 等多种 Agent harness 及 ACP 协议，可接入托管或自托管 LLM。附带 RAG、可观测性、多租户认证、计费等组件，可端到端自托管包括气隙环境。许可对个人、教育、小型企业免费，大型商用需购买许可。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Helix 是一个可私有部署（含完全离线）的编码 agent 编队平台�
 
 ## 能力要点
 
-- 每个 agent 独立 GPU 加速桌面沙箱，可实时观看与中途接管
-- spec 任务流程：规划→审批→实现→PR→合并的 Kanban 流转
-- 可挂接任意 OpenAI 兼容端点（含 vLLM），支持离线部署
-- 附带 RAG、MCP 兼容、tracing、多租户 SSO 与计费模块
+- 每个 Agent 独立的 GPU 加速流式桌面沙箱，文件系统去重实现单机多 Agent 高密度隔离
+- 规格驱动看板流程：规划 Agent 写 spec，用户审批后实施并开 PR
+- 支持 Claude Code/Codex/Gemini CLI/Qwen Code/Goose 等 harness，任务中途可切换且上下文保留
+- 附 RAG、MCP 兼容、令牌追踪与成本分析、OIDC 单点登录、计费计量等完整组件
 
 ## 适用场景
 
-- 团队并行派发多个编码任务并通过 PR 统一评审
-- 在自己的 GPU/Kubernetes 上离线运行 agent 编队
-- 按任务切换 agent harness 与模型以控制成本
+- 在自有服务器上并行运行多个编码 Agent 处理团队 backlog
+- 通过审批规格书的方式控制 Agent 的实现方案再放行编码
+- 在气隙或私有化环境接入自托管 vLLM 模型运行 Agent
+- 多团队按组织/角色隔离使用统一 Agent 平台并计量花费
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `RAG` `LLM 可观测性` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: Helix runs those agents as a **fleet** — many in parallel, each in its own isolated sandbox with a full desktop (br
+> L12: **Run a fleet of coding agents on your own infrastructure. Each agent gets its own GPU-accelerated desktop; you org
+> L18: It runs with the agent harnesses you already use (Claude Code, Codex, Gemini CLI, Qwen Code, or any ACP-compatible 
 > L69: - **Self-hosted models** — attach any OpenAI-compatible endpoint as an external provider. This includes **vLLM**: p
-> L107: ### Install on Kubernetes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "helixml/helix 星数(近 10 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16"]
+    title "helixml/helix 星数(近 11 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 831 --> 836
-    line [832, 833, 834, 833, 834, 835, 834, 833, 832, 833]
+    line [832, 833, 834, 833, 834, 835, 834, 833, 832, 833, 833]
 ```
 
-2026-11-17 832 → 2026-12-16 833（+1）
+2026-11-18 832 → 2026-12-17 833（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d5585ec3a15b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `634539515143` · [字段定义](../../DATASET.md)*

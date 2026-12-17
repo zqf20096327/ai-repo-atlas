@@ -45,12 +45,12 @@ Xagent 是可自托管的 AI teammate 平台：teammate 是针对特定工作配
 ```mermaid
 xychart-beta
     title "xorbitsai/xagent 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 309 --> 311
     line [310, 310]
 ```
 
-2026-11-17 310 → 2026-12-16 310（+0）
+2026-11-18 310 → 2026-12-17 310（+0）
 
 
 ---

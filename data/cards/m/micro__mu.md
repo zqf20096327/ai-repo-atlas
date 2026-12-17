@@ -42,6 +42,18 @@ Mu 以单个 Go 二进制运行，托管账户、数据与共享 Web 界面，�
 > L71: applied to calls. Connect external assistants to `/mcp` using a Services token
 > L76: - TypeScript and Python SDKs — call Mu from your software.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "micro/mu 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 443 --> 445
+    line [444, 444]
+```
+
+2026-12-16 444 → 2026-12-17 444（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `68427aed2d54` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ StockVerse 是一个面向印度股市的自更新仪表盘：每个交易日通
 ```mermaid
 xychart-beta
     title "Nishok-Rajkumar/market-dashboard 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    x-axis ["2026-12-14", "2026-12-17"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-16 3（+0）
+2026-12-14 3 → 2026-12-17 3（+0）
 
 
 ---

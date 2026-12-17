@@ -1,10 +1,10 @@
 # AgentiLoop/Agent
 
-⭐ 664 · Swift · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AgentiLoop/Agent) · [官网](https://agentiloop.ai) · 个人维护
+⭐ 664 · Swift · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AgentiLoop/Agent) · [官网](https://agentiloop.ai) · 组织维护
 
-**Mac 原生自主 agent：驱动任意应用、写码与自动化执行任务**
+**macOS 原生 AI 代理：自动操作应用、写码与执行任务**
 
-基于 Swift 6.4/SwiftUI 的 macOS 原生应用，将 27 个 LLM 提供商（含本地 Ollama/vLLM/LM Studio 与端上 Apple Intelligence）接入自主任务循环：读代码库、改 diff、构建 Xcode 工程、提交 git，经 Accessibility API 与 AppleScript/JXA 驱动任意 Mac 应用，支持用户/root shell、语音唤醒、iMessage 远控、子 agent 与 MCP 扩展。提供签名 `.dmg` 安装包与 Homebrew 安装；从源码构建仅面向开发者，需要 Xcode/Swift 6.4。另有跨平台 Rust/Go CLI 版本。
+Swift/SwiftUI 编写的 macOS 原生应用，将 27 个 LLM 提供方与端上 Apple Intelligence 接入自主任务循环：读取代码库、修复并构建 Xcode 工程、通过 Accessibility API 驱动任意 Mac 应用、以用户或 root 身份运行 shell、运行 AppleScript/JXA、经 iMessage 回报结果、语音唤醒。提供 AgentScript 运行时编译 Swift 脚本、/auto 目标循环、自验证与回滚机制、MCP 服务器接入与最多 3 个并发子代理。面向 Mac 用户；需自带 API key，本地运行受内存限制。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 接入 27 个 LLM 提供商，含本地 Ollama/vLLM/LM Studio 与端上 Apple Intelligence
-- 通过 Accessibility API + AppleScript 动态自动化任意 Mac 应用
-- 自验证任务循环（goal_state 证据标记）、AgentScript 运行时编译 Swift 脚本
-- 语音唤醒、iMessage 远控、最多 3 个并发子 agent 与 MCP 服务器接入
+- 接入 27 个 LLM 提供方（云端与本地 Ollama/vLLM/LM Studio）及端上 Apple Intelligence
+- 通过 Accessibility API 动态自动化任意 Mac 应用，内置 AppleScript/JXA 与 51 个 ScriptingBridge 桥
+- 自验证任务循环：goal_state 需证据标记，可一键回滚或整任务 rewind
+- 支持 MCP 服务器与最多 3 个并发隔离子代理
 
 ## 适用场景
 
-- 让 agent 读取代码库并修复 bug、构建 Xcode 工程并提交 diff
-- 用自然语言或语音操控任意 Mac 应用完成自动化任务
-- 完全离线场景下用本地模型驱动 agent
-- 通过 iMessage 从 iPhone 远程控制 Mac 上的 agent
+- 用自然语言让代理修复 bug、构建 Xcode 工程并提交 diff
+- 自动化日常 Mac 应用操作（音乐播放、发 iMessage、日历查询）
+- 使用本地 Ollama/vLLM 离线运行任务
+- 通过 iPhone 短信远程控制 Mac 执行任务
 
 ## 场景标签
 
-`GUI 自动化` `编码 Agent` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L41: Agent! is a 100% native Swift 6.4 / SwiftUI app that wires **27 LLM providers** — Claude, Codex, OpenAI, Gemini, Gr
-> L39: **One app. Any AI. Total command over your Mac.**
+> L24: **One app. Any AI. Total command over your Mac.**
+> L26: Agent! is a 100% native Swift 6.4 / SwiftUI app that wires **27 LLM providers** — Claude, Codex, OpenAI, Gemini, Gr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AgentiLoop/Agent 星数(近 10 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17"]
     y-axis "stars" 655 --> 665
     line [656, 657, 658, 659, 660, 659, 660, 662, 664, 664]
 ```
 
-2026-11-17 656 → 2026-12-16 664（+8）
+2026-11-18 656 → 2026-12-17 664（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `a1f30f8f59bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d2bcc479b445` · [字段定义](../../DATASET.md)*

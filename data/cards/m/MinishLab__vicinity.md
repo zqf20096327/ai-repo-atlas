@@ -2,9 +2,9 @@
 
 ⭐ 352 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/vicinity) · [官网](https://minish.ai/packages/vicinity/introduction) · 组织维护
 
-**轻量向量检索库：统一接口适配多种近邻搜索后端**
+**统一接口的轻量向量近邻检索库，可切换多种索引后端**
 
-低依赖的 Python 向量存储与最近邻检索库，为 BASIC、HNSW（hnswlib）、Usearch、Annoy、PyNNDescent、FAISS（8 种索引类型）和 Voyager 提供统一接口，支持多种距离度量与后端参数配置。向量库可序列化保存/加载，并可推送到 Hugging Face Hub。内置评测功能，可测量各后端的每秒查询数与召回率。限制：ANN 后端不支持动态删除（需重建索引），仅 FAISS/HNSW/Usearch 支持插入。面向需要实验比较不同索引方案的开发者。
+Vicinity 是一个低依赖的轻量向量存储库，为最近邻搜索提供统一接口，并支持在多个索引后端之间切换：BASIC 精确索引、HNSW、Usearch、Annoy、PyNNDescent、FAISS（flat/ivf/hnsw/lsh/量化等）、Voyager。提供保存/加载持久化、推送到 Hugging Face Hub 及从其加载、按 QPS 与召回率评测各后端的功能。各后端的距离度量与参数通过统一的配置结构指定。ANN 后端不支持动态删除；仅 FAISS、HNSW、Usearch 支持插入，BASIC 支持插入与删除。以 pip 包形式分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 类后端的统一检索接口，含 FAISS 8 种索引类型
-- 内置评测：测量各后端每秒查询数与召回率
-- 向量库可保存/加载并推送至 Hugging Face Hub
-- 低依赖、MIT 许可
+- 统一接口封装多种向量索引后端，便于切换与实验
+- 支持将向量库保存/加载并推送到 Hugging Face Hub
+- 内置按 QPS 与 recall 评测不同后端的能力
+- 声明最小依赖的轻量实现
 
 ## 适用场景
 
-- 统一接口下实验比较不同 ANN 索引方案
-- 保存向量库并托管到 Hugging Face Hub 供复用
-- 评估各后端在我的数据上的召回率与速度
+- 为嵌入向量做最近邻检索并在不同索引方法间比较
+- 持久化向量库并与团队通过 Hugging Face Hub 共享
+- 评测不同 ANN 后端在自己数据上的查询速度与召回率
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L24: Vicinity is a light-weight, low-dependency vector store. It provides a simple and intuitive interface for nearest n
-> L28: This is where Vicinity comes in. Instead of learning a new interface for each new package or backend, Vicinity prov
+> L25: Vicinity is a light-weight, low-dependency vector store. It provides a simple and intuitive interface for nearest n
+> L29: This is where Vicinity comes in. Instead of learning a new interface for each new package or backend, Vicinity prov
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MinishLab/vicinity 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-12-13", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-23", "2026-12-13", "2026-12-17"]
     y-axis "stars" 350 --> 354
     line [353, 352, 351, 352, 352]
 ```
 
-2026-11-17 353 → 2026-12-16 352（-1）
+2026-11-18 353 → 2026-12-17 352（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `73cf482334de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c65ec9fa8b2c` · [字段定义](../../DATASET.md)*

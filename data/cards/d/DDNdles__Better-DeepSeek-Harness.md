@@ -40,6 +40,18 @@
 > L30: 面向 **DeepSeek Harness (DSH)** 的**一站式全家桶插件合集（All-in-One Plugin Suite）**。将 21 个独立开源的 `dsh-*` 插件收拢到单一 `pnpm` Monorepo（
 > L55: |DSH DeepSeek Harness|`>= 0.3.0-rc.1 < 0.4.0`|同时兼容 CLI、Web 与 Desktop 客户端|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DDNdles/Better-DeepSeek-Harness 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-16 3 → 2026-12-17 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `26f298a259c7` · [字段定义](../../DATASET.md)*

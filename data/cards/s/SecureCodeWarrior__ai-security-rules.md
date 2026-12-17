@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SecureCodeWarrior/ai-security-rules 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-16"]
+    title "SecureCodeWarrior/ai-security-rules 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 67 --> 72
-    line [68, 69, 70, 71]
+    line [68, 69, 70, 71, 71]
 ```
 
-2026-11-17 68 → 2026-12-16 71（+3）
+2026-11-18 68 → 2026-12-17 71（+3）
 
 
 ---

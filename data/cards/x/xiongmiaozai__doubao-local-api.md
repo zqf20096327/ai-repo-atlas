@@ -40,6 +40,18 @@
 > L3: 把本机已登录的 **豆包 CLI** 包装成一个只监听 `127.0.0.1` 的 OpenAI 兼容 HTTP 服务。零第三方依赖，只需要 Node.js 18+。
 > L19: 默认 **API 地址（OpenAI SDK 的 `baseURL`）**：`http://127.0.0.1:8787/v1`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiongmiaozai/doubao-local-api 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e0e77984d833` · [字段定义](../../DATASET.md)*

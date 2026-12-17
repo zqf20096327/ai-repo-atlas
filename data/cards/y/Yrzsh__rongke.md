@@ -41,6 +41,18 @@
 > L173: |目标契约 `contract.py`|一句话目标 → 交付物 / 验收标准 / 约束 / 禁止，常驻注入防漂移|
 > L183: |执行引擎 `llm.py`|OpenAI 兼容，不经过任何 agent 运行时|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yrzsh/rongke 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-16 6 → 2026-12-17 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `689352b40e2f` · [字段定义](../../DATASET.md)*

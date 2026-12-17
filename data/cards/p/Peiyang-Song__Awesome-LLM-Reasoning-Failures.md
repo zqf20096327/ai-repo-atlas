@@ -2,9 +2,9 @@
 
 ⭐ 227 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Peiyang-Song/Awesome-LLM-Reasoning-Failures) · 个人维护
 
-**LLM 推理失败研究论文清单：发现、分析与缓解的文献汇编**
+**LLM 推理失败研究论文的策展清单，服务研究者**
 
-与论文《Large Language Model Reasoning Failures》（TMLR 2026 Survey Certification）配套的论文策展清单，按主题分类组织：非形式推理（认知技能与偏差、社会推理）、形式推理（自然语言逻辑、基准逻辑、算术与数学）、具身环境中的推理（文本/感知/真实世界）以及逐案失败研究，并附相关综述与基准（如 REFUTE）。面向需要检索推理失败方向文献的研究者，仅提供论文条目与引用信息，不含代码或运行机制。
+配套 TMLR 2026 综述论文《Large Language Model Reasoning Failures》的论文清单：收录关于 LLM 推理失败的发现、分析与缓解的文献，按非形式推理（认知偏差/社会行为）、形式推理（逻辑/算术）、具身环境推理（1D 文本/2D 感知/3D 真实世界）及个案失败研究等类别组织，每条附作者、发表venue与论文链接，并提供引用 BibTeX。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 收录 TMLR 2026 综述论文并附 BibTeX 引用
-- 按认知偏差、形式推理、具身推理等类别组织论文条目
-- 每条目附论文链接、发表 venue 与作者列表
-- 附带相关综述与基准（REFUTE 等）条目
+- 按非形式/形式/具身推理等类别组织论文条目
+- 配套 TMLR 2026 Survey Certification 综述论文
+- 每条条目附 venue、链接与作者信息
+- 提供 BibTeX 引用条目
 
 ## 适用场景
 
-- 调研 LLM 推理失败与认知偏差相关研究
-- 查找逻辑/数学推理评测与失败的已发表论文
-- 为推理可靠性方向的综述或实验收集参考文献
+- 调研 LLM 推理失败相关文献时按类别查找论文
+- 开展认知偏差、逻辑推理等方向的实验前检索已有研究
+- 撰写综述或相关论文时引用该清单
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8:  A curated list of papers on discovery, analysis, and mitigation of LLM reasoning failures.
 > L9:  This repository accompanies the paper "Large Language Model Reasoning Failures" ( TMLR 2026 Survey Certification ).
-> L22:  Surveys
+> L20:  🗂️ Table of Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Peiyang-Song/Awesome-LLM-Reasoning-Failures 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16"]
-    y-axis "stars" 222 --> 227
-    line [223, 224, 223, 224, 225, 226, 226]
+    x-axis ["2026-11-18", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-17"]
+    y-axis "stars" 222 --> 228
+    line [223, 224, 223, 224, 225, 226, 227]
 ```
 
-2026-11-17 223 → 2026-12-16 226（+3）
+2026-11-18 223 → 2026-12-17 227（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `db7654e3ed67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5ee730ff8fe6` · [字段定义](../../DATASET.md)*

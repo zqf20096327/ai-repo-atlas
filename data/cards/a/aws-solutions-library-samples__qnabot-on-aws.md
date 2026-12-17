@@ -46,12 +46,12 @@ QnABot on AWS 是部署在 AWS 账户内的对话式问答方案：通过 CloudF
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/qnabot-on-aws 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
     y-axis "stars" 447 --> 450
     line [448, 449, 449]
 ```
 
-2026-11-17 448 → 2026-12-16 449（+1）
+2026-11-18 448 → 2026-12-17 449（+1）
 
 
 ---

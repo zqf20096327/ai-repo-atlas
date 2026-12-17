@@ -41,6 +41,18 @@
 > L27: |**Assistant**|voice → text → your assistant → the answer is spoken in the earbuds|
 > L262: - **Speech to text:** faster-whisper with voice
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PopaSpinka/earbud-bridge 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-16 3 → 2026-12-17 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `2152ac858781` · [字段定义](../../DATASET.md)*

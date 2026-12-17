@@ -43,13 +43,13 @@ HazyResearch 发布的论文《MLPs are Hebbians: Constructing Efficient Fact-St
 
 ```mermaid
 xychart-beta
-    title "HazyResearch/hebbian-mlps 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-27", "2026-12-02", "2026-12-16"]
+    title "HazyResearch/hebbian-mlps 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-27", "2026-12-02", "2026-12-16", "2026-12-17"]
     y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37]
+    line [34, 35, 36, 37, 37]
 ```
 
-2026-11-17 34 → 2026-12-16 37（+3）
+2026-11-18 34 → 2026-12-17 37（+3）
 
 
 ---

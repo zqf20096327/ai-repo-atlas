@@ -41,6 +41,18 @@
 > L37: Prebuilt macOS Apple Silicon and Linux CUDA 12.9 tarballs with SHA-256 checksums live on GitHub Releases. Building 
 > L64: `loopy serve` exposes OpenAI `/v1/chat/completions`, `/v1/completions`, `/v1/models`, Anthropic `/v1/messages`, plu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itsthecsguy/loopy 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 23 --> 39
+    line [24, 38]
+```
+
+2026-12-16 24 → 2026-12-17 38（+14）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1e1ef9cce665` · [字段定义](../../DATASET.md)*

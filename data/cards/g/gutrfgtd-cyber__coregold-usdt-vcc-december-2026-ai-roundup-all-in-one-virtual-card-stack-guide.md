@@ -40,6 +40,18 @@
 > L12: ### 🔍 Deep Dive: The 6-Card CoreGold Blueprint for 2027 Builders & Teams
 > L36: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gutrfgtd-cyber/coregold-usdt-vcc-december-2026-ai-roundup-all-in-one-virtual-card-stack-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-16 3 → 2026-12-17 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `87f05df85463` · [字段定义](../../DATASET.md)*

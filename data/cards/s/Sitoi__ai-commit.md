@@ -46,12 +46,12 @@ AI Commit 是一个 VSCode 扩展，读取暂存区 git diff，调用 OpenAI / A
 ```mermaid
 xychart-beta
     title "Sitoi/ai-commit 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-11-17 162 → 2026-12-16 162（+0）
+2026-11-18 162 → 2026-12-17 162（+0）
 
 
 ---

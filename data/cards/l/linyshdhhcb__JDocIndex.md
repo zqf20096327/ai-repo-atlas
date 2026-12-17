@@ -42,6 +42,18 @@ JDocIndex 把 PDF、Word、Excel、PowerPoint 解析、分块并生成带原文�
 > L50: |混合检索|用 BM25 查找型号、编号等关键词，用向量检索语义相近的段落。支持多路召回、结果融合和重排。|
 > L54: 用 Ollama 或兼容 OpenAI 的接口生成向量，接入 pgvector、Qdrant、Milvus 或 Elasticsearch。已有问答应用也可以通过 LangChain4j、Spring AI 或 Dify 查询。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linyshdhhcb/JDocIndex 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0595f508ce6a` · [字段定义](../../DATASET.md)*

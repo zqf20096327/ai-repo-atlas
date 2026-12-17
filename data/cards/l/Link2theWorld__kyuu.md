@@ -42,6 +42,18 @@
 > L5: **Find, rank, and close the exposures attackers can actually reach on Linux and Windows servers, VPS, Docker, Kubern
 > L18: **Low-cost defense that forces attackers to pay far more.** Built for solo developers, site owners, homelab operato
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Link2theWorld/kyuu 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `85fb589cb3ee` · [字段定义](../../DATASET.md)*

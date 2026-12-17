@@ -40,6 +40,18 @@
 > L11: These methods give several values per model, which is useful for estimating error and generalizability, but the val
 > L12: *correctR* implements corrections for this problem proposed by Nadeau and Bengio (2003), including the repeated $k$
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hendersontrent/correctR 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-16 29 → 2026-12-17 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `71c10c4c2bfa` · [字段定义](../../DATASET.md)*

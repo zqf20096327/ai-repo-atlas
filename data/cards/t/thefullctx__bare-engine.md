@@ -42,6 +42,18 @@
 > L22: - **Fits your tools.** OpenAI and Anthropic APIs, so Claude Code runs on it fully local, plus hot-swappable LoRA ad
 > L109: - **Agentic HTTP/SSE Server:** OpenAI (`/v1/chat/completions`, `/v1/completions`, `n = 1..=8`, `response_format` J
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thefullctx/bare-engine 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-16 16 → 2026-12-17 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c2b5fea176b1` · [字段定义](../../DATASET.md)*

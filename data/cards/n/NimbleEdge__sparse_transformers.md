@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NimbleEdge/sparse_transformers 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
-    y-axis "stars" 222 --> 224
-    line [223, 223]
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 221 --> 224
+    line [223, 222]
 ```
 
-2026-11-17 223 → 2026-12-16 223（+0）
+2026-11-18 223 → 2026-12-17 222（-1）
 
 
 ---

@@ -45,13 +45,13 @@ peepshow 是一个 Node CLI，将视频及动图（MP4/MOV/GIF/APNG/WebP）转�
 
 ```mermaid
 xychart-beta
-    title "t0mtaylor/peepshow 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 72, 72]
+    title "t0mtaylor/peepshow 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
+    y-axis "stars" 69 --> 73
+    line [70, 72, 72]
 ```
 
-2026-11-17 69 → 2026-12-16 72（+3）
+2026-11-18 70 → 2026-12-17 72（+2）
 
 
 ---

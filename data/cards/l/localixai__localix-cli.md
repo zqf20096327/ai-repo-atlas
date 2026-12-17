@@ -2,9 +2,9 @@
 
 ⭐ 372 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://cli.localix.ai) · 组织维护
 
-**终端/编辑器/CI 通用的轻量编码 agent CLI**
+**终端/编辑器/CI 通用的轻量编码 agent（单一 Rust 二进制）**
 
-以单个不足 4 MB 的 Rust 二进制发行的编码 agent：在终端循环调用 bash、apply_patch、ask、agents、jobs 五个工具，读写文件、跑测试；通过 ACP 接入 Zed、VS Code 等编辑器；llx exec 以单任务形式在 CI/脚本中运行，返回可分支的退出码并支持 GitHub Action。默认在系统沙箱内执行（仅写项目内、不开网络）。支持 ChatGPT 登录、OpenRouter、200+ provider 密钥或本机模型。README 附带与 Claude Code 的同任务对比测量。
+以不到 4 MB 的单一 Rust 二进制提供的编码 agent：在终端以循环方式调用五个工具（bash、apply_patch、ask、agents、jobs）读取、检索、执行检查并用补丁修改文件；通过 ACP 协议接入 Zed、VS Code 等编辑器；以 `llx exec` 形式在 CI 中执行有界任务并提供 JSON Schema 输出与退出码；支持 ChatGPT 登录、OpenRouter、自有 key 或本地模型。默认在系统沙箱中运行命令，仅写入项目目录且不开放网络。README 中含与其自身基准脚本（benchmark/）对比 Claude Code 的测量数据。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 单一 Rust 二进制（<4 MB），支持终端、编辑器（ACP）与 CI 三种运行方式
-- 五个工具（bash/apply_patch/ask/agents/jobs）驱动的模型循环，默认系统沙箱隔离
-- 接入 200+ provider、1000+ 模型，或本机 Ollama/LM Studio 无需登录
-- 插件系统：skills、MCP 服务器（stdio）与 hooks，遵循 Agent Plugins 1.1.0 规范
+- 单一 Rust 二进制（<4 MB），支持终端、编辑器（ACP v1/v2）与 CI 三种运行方式
+- 可接入 200+ 供应商的 1,000+ 模型，或使用本机模型（Ollama、LM Studio）
+- 默认沙箱：命令仅写入项目目录、不开放网络，越界操作需确认
+- 插件机制支持 skills、MCP servers（stdio 与 streamable-http）与 hooks
 
 ## 适用场景
 
-- 在终端让 agent 修复失败测试、批量处理代码任务
-- 把 llx acp 接入 Zed 或 VS Code 作为外部编码 agent
-- 在 CI 中用 llx exec 做 PR 审查、issue 分诊等流水线任务
-- 让 Claude Code/Codex 等其他 agent 以子任务方式调用 llx
+- 在终端里让 agent 修复失败测试、生成补丁并运行项目检查
+- 把编码任务作为 CI 步骤运行（GitHub Actions / GitLab runner）
+- 在 Zed 或 VS Code 中通过 ACP 连接本地 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "localixai/localix-cli 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 0 --> 408
-    line [4, 368, 369, 368, 369, 370, 371, 372, 372]
+    title "localixai/localix-cli 星数(近 8 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-17"]
+    y-axis "stars" 367 --> 373
+    line [368, 369, 368, 369, 370, 371, 372, 372]
 ```
 
-2026-11-17 4 → 2026-12-16 372（+368）
+2026-11-18 368 → 2026-12-17 372（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `72cf56e55517` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5759b87b5c46` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "virtualsms-io/codex-sms-verification 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "virtualsms-io/codex-sms-verification 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 24 --> 27
-    line [26, 25]
+    line [26, 25, 25]
 ```
 
-2026-11-17 26 → 2026-12-16 25（-1）
+2026-11-18 26 → 2026-12-17 25（-1）
 
 
 ---

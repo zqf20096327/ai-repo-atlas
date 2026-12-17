@@ -44,13 +44,13 @@ Windows 桌面应用（PySide6 控制台，27 个面板）：读取本机微信�
 
 ```mermaid
 xychart-beta
-    title "Eifptaur/Eif-MAPT-PersonaMorph 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-07", "2026-12-16"]
+    title "Eifptaur/Eif-MAPT-PersonaMorph 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-07", "2026-12-16", "2026-12-17"]
     y-axis "stars" 97 --> 100
-    line [98, 99, 98]
+    line [98, 99, 98, 98]
 ```
 
-2026-11-17 98 → 2026-12-16 98（+0）
+2026-11-18 98 → 2026-12-17 98（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erick-hj010/muse-self-guide 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 26 --> 103
-    line [32, 97]
+    title "erick-hj010/muse-self-guide 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 21 --> 158
+    line [32, 97, 147]
 ```
 
-2026-12-14 32 → 2026-12-16 97（+65）
+2026-12-14 32 → 2026-12-17 147（+115）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "uscensusbureau/us-census-bureau-data-api-mcp 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-30", "2026-12-10", "2026-12-16"]
+    title "uscensusbureau/us-census-bureau-data-api-mcp 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 106 --> 110
-    line [107, 108, 109, 108]
+    line [107, 108, 109, 108, 108]
 ```
 
-2026-11-17 107 → 2026-12-16 108（+1）
+2026-11-18 107 → 2026-12-17 108（+1）
 
 
 ---

@@ -41,6 +41,18 @@ PrismMLX 是运行于 MLX 的本地文本模型推理引擎，组合普通目标
 > L55: chat and completion server with a focused `prism-mlx serve` command.
 > L207: The current server runs one worker and one sequence at a time:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tudor-22/PrismMLX 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-16 8 → 2026-12-17 9（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5445cab763a3` · [字段定义](../../DATASET.md)*

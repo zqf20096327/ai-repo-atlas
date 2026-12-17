@@ -41,6 +41,18 @@
 > L190:  macflock submit ──▶ macflock server ◀── worker on each Mac (pulls work)
 > L119: Each Mac runs models with **Ollama** (embeddings and text generation) and, if
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "asrithtanniru/macflock 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3ec174f2e02d` · [字段定义](../../DATASET.md)*

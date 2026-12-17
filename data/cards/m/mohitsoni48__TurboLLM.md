@@ -2,9 +2,9 @@
 
 ⭐ 301 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
 
-**本地 LLM 推理工作区：在自有 GPU 上运行模型并接入编码 Agent**
+**本地 LLM 工作区：按 GPU 自动调优运行任意引擎并提供 API**
 
-通过 npx/npm 分发的本地工具：启动守护进程后自动检测 GPU 并选择匹配的推理引擎，支持 llama.cpp 系引擎与社区 fork，按硬件自动调优启动参数并显示实测 tokens/sec。在同一端口提供 Anthropic 与 OpenAI 兼容 API，可把 Claude Code 等 CLI 指向本地模型。功能含流式聊天、仓库内编码 Agent、自定义 Agent/SKILL.md/MCP、定时任务。需 Node.js 22.13+；GPU 建议非必需；仅做推理，不支持训练/微调。
+以 npm 包与桌面应用分发的本地 LLM 工作区，含流式聊天、编码 agent、自定义 agent/skill/MCP 与定时例程。启动 daemon 后按 GPU 自动选择并调优推理引擎（llama.cpp 兼容，含社区 fork），提供 OpenAI/Anthropic 兼容 API，可将 Claude Code 等编码工具指向本地模型。离线运行、无需账号；需 Node.js 22.13+，GPU 推荐但非必需；仅做推理，不支持训练/微调；默认开启匿名遥测，可用 --no-telemetry 关闭。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 同一端口提供 Anthropic 与 OpenAI 兼容 API，可运行 Claude Code/opencode 等 CLI
-- 自动检测 GPU、按硬件调优启动参数并展示实测 tokens/sec
-- 支持 llama.cpp、ik_llama.cpp、KoboldCpp、MLX、vLLM、SGLang 等引擎及社区 fork
-- 自定义 Agent、SKILL.md 技能、MCP 服务器与定时例程
+- 自动检测 GPU 并调优引擎启动参数，模型列表显示实测 tokens/sec
+- 同端口提供 Anthropic 与 OpenAI 兼容 API，turbollm launch 直接运行 Claude Code 等 CLI
+- 支持 llama.cpp、ik_llama.cpp、KoboldCpp、MLX、vLLM、SGLang 等多引擎与社区 fork
+- 内置聊天、编码 agent、自定义 agent/skill/MCP 与定时例程
 
 ## 适用场景
 
-- 在自有 GPU 上运行本地模型驱动编码 Agent
-- 把已有的 Claude Code 等 CLI 工具切换到本地模型
-- 复用已下载的 GGUF 模型文件而无需重新下载
-- 通过局域网向手机/笔记本提供本地模型服务
+- 在本地 GPU 上搭建 Claude/Codex 风格的工作区
+- 让编码 agent 工具指向本地模型而非云端
+- 复用已为 LM Studio 下载的 GGUF 模型文件
+- 通过 --addr 在局域网内从手机/笔记本访问本地模型
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` `编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L24: That starts a local daemon, opens the app in your browser, and picks the right inference engine
 > L42: TurboLLM speaks the **Anthropic and OpenAI APIs** on the same port, so the tools you already use
-> L56: on your hardware, runs **any** `llama.cpp`-compatible engine (including community forks), and
+> L71: **More than llama.cpp:** llama.cpp, ik_llama.cpp, TurboQuant, KoboldCpp, llamafile, MLX, vLLM,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mohitsoni48/TurboLLM 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 295 --> 301
-    line [296, 297, 296, 298, 300, 300]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 295 --> 302
+    line [296, 297, 296, 298, 300, 301]
 ```
 
-2026-11-17 296 → 2026-12-16 300（+4）
+2026-11-18 296 → 2026-12-17 301（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `df94d94cc363` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2ea8d945a7c3` · [字段定义](../../DATASET.md)*

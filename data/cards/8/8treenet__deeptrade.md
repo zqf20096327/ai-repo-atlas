@@ -44,13 +44,13 @@ Go 编写的加密货币量化交易 Agent，专用于 ETH 期货：并发获取
 
 ```mermaid
 xychart-beta
-    title "8treenet/deeptrade 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    title "8treenet/deeptrade 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
 ```
 
-2026-11-17 62 → 2026-12-16 63（+1）
+2026-11-18 63 → 2026-12-17 63（+0）
 
 
 ---

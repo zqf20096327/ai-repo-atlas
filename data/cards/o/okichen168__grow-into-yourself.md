@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "okichen168/grow-into-yourself 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "okichen168/grow-into-yourself 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 14 --> 18
-    line [17, 15]
+    line [17, 15, 15]
 ```
 
-2026-11-17 17 → 2026-12-16 15（-2）
+2026-11-18 17 → 2026-12-17 15（-2）
 
 
 ---

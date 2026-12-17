@@ -2,9 +2,9 @@
 
 ⭐ 572 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
-**面向 Apple 设备用户的本地优先离线 AI Markdown 笔记编辑器**
+**苹果设备本地优先的 Markdown 笔记编辑器，含离线 AI**
 
-基于 Swift/SwiftUI 的 iPhone/iPad/Mac 原生 Markdown 编辑器，文档以纯 .md 文件存储于本地文件夹或 iCloud Drive。提供三轨私有 AI：Apple MLX 端侧离线模型（按需下载，飞行模式可用）、直连本地/局域网 Ollama 服务器、自带 OpenAI/Claude/DeepSeek 等 OpenAI 兼容 API key。核心编辑、OCR 与 1942 机械打字机皮肤免费，Pro 为 9.99 美元一次性解锁并支持家庭共享。仓库中遗留的 Electron v2.0.1 源码已冻结维护，仅可自行构建。
+面向 iPhone/iPad/Mac 的本地优先 Markdown 编辑器与离线 AI 写作工具：文档以纯 .md/.txt 本地文件或 iCloud 存储，AI 提供三条私有通道——设备端 Apple MLX 离线模型、本地/LAN Ollama、BYOK 云 API。核心编辑与 1942 机械打字机皮肤免费，Pro 为 $9.99 一次性买断并支持家庭共享。本仓库仅保留冻结的 v2.0.1 Electron/TypeScript 旧源码（MIT，可自行构建），v2.1+ 原生 Swift 版本为闭源、经 App Store 分发。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 三轨 AI：Apple MLX 端侧离线、本地/LAN Ollama、BYOK OpenAI 兼容 API
-- 文档为 100% 本地 .md/.txt 文件，支持 iCloud Drive，无强制账号
-- 1942 拟物机械打字机模式（免费皮肤），可导出 Desk Shot/PDF/DOCX/Markdown/HTML
-- 一次购买覆盖 iPhone/iPad/Mac 并支持家庭共享
+- 三通道私有 AI：设备端 Apple MLX 离线模型 + 本地/LAN Ollama + BYOK OpenAI 兼容 API
+- 笔记 100% 为本地纯 .md/.txt 文件，无账号与遥测
+- 免费 1942 机械打字机模式，支持导出 Desk Shot/PDF/DOCX/Markdown/HTML
+- 现代工作区含 GFM 实时预览、LaTeX 数学、Book Mode
 
 ## 适用场景
 
-- 在无网络/飞行模式下用端侧模型总结、翻译、润色笔记
-- 以纯 .md 文件管理个人知识库且不被云端锁定
-- 连接本地 Ollama 服务器在局域网内完成 AI 写作辅助
+- 在 Mac/iPad/iPhone 上离线做摘要、翻译、润色笔记
+- 以纯本地 Markdown 文件管理知识库
+- 连接本地或局域网 Ollama 服务器调用本地模型
 
 ## 场景标签
 
-`知识库管理` `OCR` `AI 写作` `推理引擎` · 领域:内容生成
+`知识库管理` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L44: **WitNote: Markdown Editor** is a **~23 MB native Swift** local-first Markdown editor and offline AI writing worksp
-> L66: - **3-Track Offline & Private AI**
+> L47: **WitNote: Markdown Editor** is a **~23 MB native Swift** local-first Markdown editor and offline AI writing worksp
+> L70:  - **On-Device Offline AI (Apple MLX)**: Base app stays **~23 MB**; download compact local LLMs on demand and summa
+> L116: > - **Legacy Open-Source Code (Frozen / Archived)**: The legacy Electron/Vite source code preserved in this reposi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hooosberg/WitNote 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-17"]
     y-axis "stars" 569 --> 573
     line [571, 570, 571, 570, 572, 571, 572, 572]
 ```
 
-2026-11-17 571 → 2026-12-16 572（+1）
+2026-11-18 571 → 2026-12-17 572（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `eb3a1a4c8274` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ddb0eeba394f` · [字段定义](../../DATASET.md)*

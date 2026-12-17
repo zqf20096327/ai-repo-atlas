@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "israeldi/Final-Project-EECS545 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    title "israeldi/Final-Project-EECS545 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 77 --> 80
-    line [78, 79]
+    line [78, 79, 79]
 ```
 
-2026-12-12 78 → 2026-12-16 79（+1）
+2026-12-12 78 → 2026-12-17 79（+1）
 
 
 ---

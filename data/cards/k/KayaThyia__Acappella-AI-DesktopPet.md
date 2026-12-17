@@ -40,6 +40,18 @@
 > L5: **Acappella（阿卡贝拉）** 是一个基于 Electron + Three.js + `@pixiv/three-vrm` 打造的开源 **通用 3D AI 桌面伙伴与多 Agent 舞台**，支持任意 VRM 角色包、任
 > L13: - **DeepSeek Harness（DSH）双向原生插件（plugins/dsh-desktop-pet）**：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KayaThyia/Acappella-AI-DesktopPet 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `469bcfca27c2` · [字段定义](../../DATASET.md)*

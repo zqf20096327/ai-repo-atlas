@@ -46,13 +46,13 @@ rlx 以终端界面统一管理多个项目下的 Claude Code 与 Codex 编码�
 
 ```mermaid
 xychart-beta
-    title "AISquare-Studio/rlx 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-16"]
-    y-axis "stars" 18 --> 29
-    line [19, 28]
+    title "AISquare-Studio/rlx 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 18 --> 31
+    line [19, 28, 30]
 ```
 
-2026-12-13 19 → 2026-12-16 28（+9）
+2026-12-13 19 → 2026-12-17 30（+11）
 
 
 ---

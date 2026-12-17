@@ -45,12 +45,12 @@ Python 科研代码包，使用类似 VGGNet 的卷积神经网络对石墨烯�
 ```mermaid
 xychart-beta
     title "phanakata/ML_for_kirigami_design 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-17 30 → 2026-12-16 30（+0）
+2026-11-18 30 → 2026-12-17 30（+0）
 
 
 ---

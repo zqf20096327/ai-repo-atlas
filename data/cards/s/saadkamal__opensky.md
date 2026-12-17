@@ -41,6 +41,18 @@
 > L52: |Control your desktop offline|Run a vision model in Ollama or MonstarX Studio and add Whisper for voice.|
 > L112: |Access|Free under the MIT license. Built-in commands need no account. Hosted models can cost extra.|Eligible Chat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saadkamal/opensky 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 248 --> 1418
+    line [345, 1321]
+```
+
+2026-12-16 345 → 2026-12-17 1,321（+976）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5de4c393fa72` · [字段定义](../../DATASET.md)*

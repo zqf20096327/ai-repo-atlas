@@ -42,6 +42,18 @@
 > L12: It also searches them: ask `scripts/search.py` a question and it returns the chunks that hold the answer's evidence
 > L90: For each document, Docling turns the file into a structured tree. Adaptive Chunking Lab groups that tree into block
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Serin-srk/adaptive-chunking-lab 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-16 6 → 2026-12-17 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `83e03d8b0586` · [字段定义](../../DATASET.md)*

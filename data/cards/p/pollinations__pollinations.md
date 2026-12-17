@@ -41,6 +41,18 @@ Pollinations.ai 是开源生成式 AI 平台，通过单个 OpenAI 兼容 API �
 > L4:  Pollinations.ai is an open-source AI platform: one OpenAI-compatible API for image, text, video, audio, 3D, realtim
 > L56: |Models|Create text, images, video, audio, and 3D assets. Use embeddings for search or realtime models for live con
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pollinations/pollinations 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5373 --> 5377
+    line [5374, 5376]
+```
+
+2026-12-16 5,374 → 2026-12-17 5,376（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c890c8e2cbac` · [字段定义](../../DATASET.md)*

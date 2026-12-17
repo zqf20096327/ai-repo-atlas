@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TeresaPeng-zju/be-water 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "TeresaPeng-zju/be-water 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 19 --> 25
-    line [24, 20]
+    line [24, 20, 20]
 ```
 
-2026-11-17 24 → 2026-12-16 20（-4）
+2026-11-18 24 → 2026-12-17 20（-4）
 
 
 ---

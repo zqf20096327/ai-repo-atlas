@@ -42,6 +42,18 @@
 > L9: Firefly III MCP: a security-first, self-hosted MCP server for Firefly III, with 152 operations behind 5 scoped tools
 > L31: - **Read/write/destructive are separately scoped and enforced**, not just annotated — over stdio by the Firefly tok
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YakupEmreYerli/mcp-firefly-iii 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `92d0c631c00d` · [字段定义](../../DATASET.md)*

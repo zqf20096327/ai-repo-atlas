@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/Ethereum-ETH-USDT-Price-Forecasting-using-ARIMA 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-17"]
     y-axis "stars" 48 --> 51
     line [50, 49, 49]
 ```
 
-2026-11-17 50 → 2026-12-16 49（-1）
+2026-11-18 50 → 2026-12-17 49（-1）
 
 
 ---

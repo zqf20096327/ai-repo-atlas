@@ -46,13 +46,13 @@ Apache-2.0 的 TypeScript/Node.js RAG 框架，面向 AI agent 与 MCP 客户端
 
 ```mermaid
 xychart-beta
-    title "hj1105/kontext-brain-ts 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "hj1105/kontext-brain-ts 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-11-17 31 → 2026-12-16 32（+1）
+2026-11-18 31 → 2026-12-17 32（+1）
 
 
 ---

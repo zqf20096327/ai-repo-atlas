@@ -40,6 +40,18 @@ Yuuri-EDA 运行在 Windows 电脑上的本地照片编辑器，将浏览器内�
 > L24: **Edit photos on your Windows PC.** Yuuri-EDA pairs browser-based colour adjustments with ComfyUI and Qwen Image 2.
 > L29: 4. Paint the target in **Mask**. Open **Edit with AI**, describe the result and run. Keep the seed fixed when compa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nguyenminhhieu19nht/Yuuri-EDA 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5a7f5d214b4e` · [字段定义](../../DATASET.md)*

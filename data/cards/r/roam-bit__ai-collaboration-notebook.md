@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "roam-bit/ai-collaboration-notebook 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "roam-bit/ai-collaboration-notebook 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 115 --> 128
-    line [127, 116]
+    line [127, 116, 116]
 ```
 
-2026-11-17 127 → 2026-12-16 116（-11）
+2026-11-18 127 → 2026-12-17 116（-11）
 
 
 ---

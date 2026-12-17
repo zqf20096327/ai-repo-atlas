@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/dynamic-ngram-memory 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-16"]
+    title "ThinkOffApp/dynamic-ngram-memory 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-17"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-27 15 → 2026-12-16 16（+1）
+2026-11-27 15 → 2026-12-17 16（+1）
 
 
 ---

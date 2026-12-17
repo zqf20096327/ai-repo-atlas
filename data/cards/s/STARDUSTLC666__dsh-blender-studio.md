@@ -41,6 +41,18 @@
 > L5: > **给模型布光、设置机位，批量渲染同一场景的不同角度。**
 > L24: `dsh-blender-studio` 为 DeepSeek Harness 提供开箱即用的 **OP-DSH 3D 工作室**、**7 个结构化智能体工具（含工作流录制与重放）**、**9 个跨平台 Blender 3.6–5
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "STARDUSTLC666/dsh-blender-studio 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `03597f424d4b` · [字段定义](../../DATASET.md)*

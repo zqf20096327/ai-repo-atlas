@@ -42,6 +42,18 @@
 > L80: Prism connects to any local or remote server implementing two tiny read-only endpoints:
 > L121: - **Model geometry:** Native 3D Backbone, Layer X-Ray, and microscopes render for both **`Qwen4-35B-A3B`** (`40` l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axel-labs-inc/prism 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-16 8 → 2026-12-17 10（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b6fcde3ad5bf` · [字段定义](../../DATASET.md)*

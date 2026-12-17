@@ -1,10 +1,10 @@
 # instavm/coderunner
 
-⭐ 905 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 个人维护
+⭐ 905 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
 
-**在本地设备运行沙箱 AI 助手并为其他 agent 提供沙箱与文件搜索**
+**本地运行的沙箱 AI 助手，可托管其他 coding agent**
 
-CodeRunner 运行在用户自己的电脑上：安装时读取芯片与内存自动挑选并下载合适的本地模型（自带 llama.cpp，无需另装运行时），助手在带桌面和 Chrome 的 Linux 沙箱 VM 内规划、浏览并执行代码，屏幕实时可见且用户可随时接管。付费、发送、删除等敏感操作需用户审批。沙箱通过带令牌认证的 MCP 服务器向 Claude Code、Codex、Gemini CLI 等客户端开放，另提供本地文件索引搜索（语义+关键词混合）供其他 agent 调用。macOS 26（Apple silicon）或 Linux Docker 可安装，Apache 2.0 许可。
+CodeRunner 在用户自己的设备上运行：安装器读取芯片与内存自动选型并下载本地模型（自带 llama.cpp，可选 Ollama），助手在带桌面和 Chrome 的 Linux VM 沙箱内规划、浏览、运行代码，用户可实时观看并接管屏幕；敏感操作需审批，付费/发送/删除类动作不会自动执行。沙箱同时通过带鉴权的 MCP 服务器向 Claude Code、Codex 等外部 agent 提供代码执行与文件搜索工具。本地文件索引覆盖 PDF、笔记、截图等，且不索引密钥与隐藏目录。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ CodeRunner 运行在用户自己的电脑上：安装时读取芯片与内存自
 
 ## 能力要点
 
-- 读取硬件自动选型本地模型，自带 llama.cpp 或可切换 Ollama
-- Linux 沙箱 VM 可实时观看并接管，敏感操作需审批
-- 通过 MCP 向 Claude Code/Codex/Gemini CLI 等提供沙箱执行
-- 本地文件索引搜索：语义+关键词， secrets 与隐私文件不索引
+- 按硬件自动选择本地模型，可换 Ollama 或自带 Anthropic key 的 Claude
+- Linux VM 沙箱内执行任务，屏幕实时可见且可人工接管
+- MCP 服务器向 Claude Code/Codex 等提供文件搜索与代码执行工具
+- 审批机制：付费、发送、删除、改设置等敏感动作需用户确认
 
 ## 适用场景
 
-- 让 AI 助手在本地 VM 里自主完成研究型任务
-- 给 Claude Code 等 agent 提供安全的代码执行沙箱
-- 在本地对文档、笔记、截图等内容做语义搜索
-- 对联网浏览任务做审批与网络边界控制
+- 让助手在本机沙箱里做浏览调研并生成带来源的报告
+- 为 Claude Code/Codex 提供隔离的代码执行与文件检索环境
+- 在本机索引文档、笔记、邮件并做语义+关键词混合检索
 
 ## 场景标签
 
-`AI 助手` `语义搜索` · 领域:对话与助手
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L8: The sandbox also serves your own agents: Claude Code, Codex and others can run code in it over MCP.
-> L26: - You do not need a model runtime. Setup fetches its own `llama.cpp`: on a Mac with a Core ML embedding model, on L
-> L71: Code runs in a Linux VM (Apple `container` on macOS 26, Docker elsewhere) with an authenticated MCP server and a `/
+> L44: - You do not need a model runtime. Setup fetches its own `llama.cpp`: on a Mac with a Core ML embedding model, on L
+> L91: Code runs in a Linux VM (Apple `container` on macOS 26, Docker elsewhere) with an authenticated MCP server and a `/
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "instavm/coderunner 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-12-12", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-23", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 902 --> 906
-    line [903, 904, 903, 904, 905]
+    line [904, 903, 904, 905, 905]
 ```
 
-2026-11-17 903 → 2026-12-16 905（+2）
+2026-11-18 904 → 2026-12-17 905（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `058a77382f36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d009505bd1c9` · [字段定义](../../DATASET.md)*

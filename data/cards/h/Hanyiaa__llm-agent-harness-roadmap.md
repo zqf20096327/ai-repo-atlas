@@ -40,6 +40,18 @@
 > L3: An English-first knowledge base for training language models and building coding agents. Each of the **67 topics** h
 > L43: |08 · Agentic patterns and framework studies|6|Compare Pi, LangChain, LangGraph, Codex and Claude Code.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hanyiaa/llm-agent-harness-roadmap 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-16 9 → 2026-12-17 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e2d9377d835d` · [字段定义](../../DATASET.md)*

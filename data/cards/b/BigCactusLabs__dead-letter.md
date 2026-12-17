@@ -42,6 +42,18 @@
 > L38: - **RAG and LLM ingestion** — normalize message text, thread structure, links, and attachment metadata before chunk
 > L53: - **MCP server** — integrate with Claude Desktop, Claude Code, Codex, and other MCP clients; converts `.eml` files 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BigCactusLabs/dead-letter 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `54222265ea7d` · [字段定义](../../DATASET.md)*

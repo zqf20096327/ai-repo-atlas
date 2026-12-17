@@ -46,12 +46,12 @@ DM-Call 是一个 function calling 验证 SDK，提供 Python/TypeScript/Go/Rust
 ```mermaid
 xychart-beta
     title "gogoymh/decision-model-guided-function-calling 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-17"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-12-10 7 → 2026-12-16 8（+1）
+2026-12-10 7 → 2026-12-17 8（+1）
 
 
 ---

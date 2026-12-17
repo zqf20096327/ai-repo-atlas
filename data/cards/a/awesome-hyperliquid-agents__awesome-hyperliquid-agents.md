@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "awesome-hyperliquid-agents/awesome-hyperliquid-agents 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 4 --> 25
-    line [5, 9, 24]
+    title "awesome-hyperliquid-agents/awesome-hyperliquid-agents 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 30
+    line [5, 9, 24, 28]
 ```
 
-2026-12-13 5 → 2026-12-16 24（+19）
+2026-12-13 5 → 2026-12-17 28（+23）
 
 
 ---

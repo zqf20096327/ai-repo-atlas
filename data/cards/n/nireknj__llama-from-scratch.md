@@ -40,6 +40,18 @@
 > L8: A clean, modular, from-scratch PyTorch implementation of a modern decoder-only Transformer architecture (**RoPE + RM
 > L40:  - Autoregressive generation supporting **KV-cached prefill + incremental decode**, **temperature**, **top-$k$**, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nireknj/llama-from-scratch 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-16 5 → 2026-12-17 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ac5f14980547` · [字段定义](../../DATASET.md)*

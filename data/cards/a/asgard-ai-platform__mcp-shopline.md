@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asgard-ai-platform/mcp-shopline 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-17 21 → 2026-12-16 21（+0）
+2026-11-18 21 → 2026-12-17 22（+1）
 
 
 ---

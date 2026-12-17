@@ -44,13 +44,13 @@ dsh-model-context-catalog 是 DSH 的模型上下文配置插件：扫描 DSH �
 
 ```mermaid
 xychart-beta
-    title "HOWILLMAKEIT/dsh-model-context-catalog 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "HOWILLMAKEIT/dsh-model-context-catalog 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 28 --> 31
-    line [30, 29]
+    line [30, 29, 29]
 ```
 
-2026-11-17 30 → 2026-12-16 29（-1）
+2026-11-18 30 → 2026-12-17 29（-1）
 
 
 ---

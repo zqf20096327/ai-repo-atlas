@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaShiShark/context-editor-agent 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-26", "2026-12-16"]
+    title "HaShiShark/context-editor-agent 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-16", "2026-12-17"]
     y-axis "stars" 39 --> 45
-    line [44, 43, 40]
+    line [44, 43, 40, 40]
 ```
 
-2026-11-17 44 → 2026-12-16 40（-4）
+2026-11-18 44 → 2026-12-17 40（-4）
 
 
 ---

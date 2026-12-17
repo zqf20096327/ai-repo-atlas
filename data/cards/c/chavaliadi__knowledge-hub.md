@@ -41,6 +41,18 @@ KnowledgeHub 是一个开发者个人知识库与书签管理应用，支持将�
 > L3: KnowledgeHub is a developer-focused, AI-powered personal knowledge base and bookmark manager. It is designed to act 
 > L16: * **SSE Conversational RAG Chat & Failover**: Chat with your files. Retrieves relevant documents, reranks matches, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chavaliadi/knowledge-hub 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-16 14 → 2026-12-17 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `991692e3fc93` · [字段定义](../../DATASET.md)*

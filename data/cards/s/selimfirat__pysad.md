@@ -1,10 +1,10 @@
 # selimfirat/pysad
 
-⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护 · 中文 README
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
 
-**Python 流式异常检测库：单遍实时打分与校准告警**
+**Python 流式异常检测库：逐点在线打分与告警**
 
-PySAD 是 Python 流式异常检测库，对实时遥测、日志、交易与时序数据逐点打分并在线学习，内存有界。提供 50+ 多元/单变量在线检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND、MIDAS 等）、10 个漂移监测器，用 conformal/SPOT 等校准器把原始分数映射到 [0,1] 并配阈值过滤器输出告警，内置 prequential 评估与 17 个 ODDS、58 个 NAB 数据集回放。支持与 PyOD、River、scikit-learn、CapyMoa 的适配器；核心检测器纯 NumPy/SciPy 实现，无需 JVM。经 pyOpenSci 同行评审。
+针对实时遥测、日志、交易与时序数据的流式异常检测库，提供 50+ 多元/单变量在线检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），每个数据点到达时即时学习并打分，内存有界。通过 conformal/SPOT 等校准器将分数映射到 [0,1] 并生成二值告警，内置 10 种漂移监控与 prequential 评估工具，可用 `|` 组合预处理、检测、校准流水线，并提供 PyOD/River/scikit-learn/CapyMoa 适配器。核心检测器纯 NumPy/SciPy 实现，无需 JVM。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ PySAD 是 Python 流式异常检测库，对实时遥测、日志、交易与时
 
 ## 能力要点
 
-- 50+ 单遍在线检测器覆盖统计、森林/草图、子序列与图流
-- Conformal/SPOT 概率校准与动态阈值过滤器输出可解释告警
-- 用 | 组合预处理、检测、校准的管道语法与 LODA 特征归因
-- 与 PyOD/River/scikit-learn/CapyMoa 的适配器，核心零 JVM 依赖
+- 50+ 在线多变量/单变量检测器，逐点 fit/score 接口（fit_score_partial）
+- Conformal/SPOT 概率校准与阈值过滤器生成统一量纲告警
+- 10 种概念漂移监控与漂移自适应检测器
+- prequential 评估与流重放工具（Kafka/CSV/Pandas/Polars 接入）
 
 ## 适用场景
 
-- 对卫星遥测、服务器日志、交易流逐点做实时异常打分
-- 金融交易毫秒级欺诈检测并给出特征归因
-- 在概念漂移的传感器流上做漂移自适应检测
-- 用 NAB/ODDS 数据集对检测器做 prequential 基准评估
+- 对航天遥测、服务器日志流做逐点实时异常打分
+- 交易系统亚毫秒级欺诈检测并解释告警特征
+- 物联网多传感器流中处理概念漂移的在线检测
+- 在 ODDS/NAB 等公开数据集上做流式检测器基准评测
 
 ## 场景标签
 
- · 领域:机器学习/异常检测
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7:  Streaming anomaly detection in Python for real-time telemetry, logs, transactions, and time series.
+> L8:  PySAD scores and learns from each point as it arrives with bounded memory, calibrated alerts, drift handling, and p
 > L160: Batch detectors train on a fixed dataset. Streaming detectors update as points arrive, without waiting for a compl
-> L168: Covers multivariate and univariate streams: robust/seasonal statistics (`MAD`, `SeasonalHybridESD`, `FluxEV`), for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "selimfirat/pysad 星数(近 10 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17"]
     y-axis "stars" 320 --> 329
     line [321, 322, 321, 322, 323, 325, 326, 327, 328, 328]
 ```
 
-2026-11-17 321 → 2026-12-16 328（+7）
+2026-11-18 321 → 2026-12-17 328（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `841ea564050f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8d30a774f83f` · [字段定义](../../DATASET.md)*

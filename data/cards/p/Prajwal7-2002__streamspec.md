@@ -46,12 +46,12 @@ StreamSpec 以 Python/PyTorch 库形式实现推测式解码与分层权重流�
 ```mermaid
 xychart-beta
     title "Prajwal7-2002/streamspec 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-17 6 → 2026-12-16 6（+0）
+2026-11-18 6 → 2026-12-17 6（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 224 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
 
-**面向 AI agent 用户的声明式环境管理器：一份 YAML 管多 agent 的技能与配置**
+**AI agent 环境声明式管理器：用一份 YAML 同步 skills/MCP/指令到多个 agent**
 
-以 Rust 编写的命令行工具，把 AI agent 的 skills、commands、subagents、MCP、instructions、plugins 统一在一个 YAML 配置中声明，通过 kst sync 安装到各 agent 的原生目录并生成锁文件以保证跨机器、跨团队的可复现环境。支持从 GitHub/GitLab/Bitbucket 等公开或私有仓库拉取资产，按 `extends` 组合配置，提供 `${kst_...}` 占位符接入多种密钥管理器，并含 kst audit 安全审计与 kst doctor 诊断命令。分发为 macOS/Linux/Windows 单一静态二进制。
+用 Rust 编写的 CLI 工具（命令名 kst），把 skills、commands、subagents、MCP、instructions、plugins 等资产声明在单个 YAML 配置中，支持 extends 继承组合、全局或项目级作用域；同步时转换成各 agent 的原生格式并写入 lock 文件实现可复现，支持从 GitHub/GitLab/Bitbucket 等公共或私有仓库拉取，内置密钥占位符注入（1Password/Vault/AWS 等来源）与安全审计（skills.sh、OSV、deps.dev）。面向使用多个 AI 编码 agent 的个人与团队。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 一份 YAML 声明 skills/commands/subagents/MCPs/instructions/plugins，自动转换合并为各 agent 原生格式
-- 锁文件机制（kasetto.lock）与 cargo/uv 风格的 add/remove/lock 工作流
-- 支持 25 个 agent 的安装路径，私有权 GitHub/GitLab/Bitbucket/Codeberg/Gitea 及自托管实例
-- 密钥占位符注入，支持 1Password/Vault/AWS/GCP/Azure/KeePassXC 等外部密钥源
+- 单一 YAML 声明五类资产，extends 组合实现组织/团队/项目配置同步
+- 24 种 agent 的安装路径映射，资产转换为各 agent 原生格式
+- lock 文件锁定版本，支持 CI 的 --json 输出与 --locked 校验
+- 密钥占位符运行时解析，值不落入 lock 文件
 
 ## 适用场景
 
-- 为团队统一分发 agent 技能与指令，新成员一条命令搭好环境
-- 在 Claude Code、Cursor、Codex 等多个 agent 之间切换而不重建配置
-- 在 CI 中用 --locked 与 --json 校验 agent 环境版本一致性
+- 团队内统一分发同一套 agent skills 与指令配置
+- 在多个 AI 编码工具间切换而不重建环境
+- CI 中锁定校验保证环境一致性
+- 为 MCP 配置集中管理 token 而不提交明文密钥
 
 ## 场景标签
 
- · 领域:AI agent 工具链/开发效率
+ · 领域:开发者工具/AI agent 环境
 
 ## 证据(README 行号)
 
-> L25: Kasetto is a **community-first** project for a different problem: **declarative, reproducible AI environment manage
-> L29: - **Agent-agnostic**: use Claude Code, Cursor, Codex, Windsurf, Copilot, Gemini CLI, or any supported agent, and sw
-> L133: |`kst sync`|Install skills, MCPs, commands, subagents, and instructions, enable plugins, honoring the lock|
+> L24: Kasetto is a **community-first** project for a different problem: **declarative, reproducible AI environment manage
+> L28: - **Agent-agnostic**: use Claude Code, Cursor, Codex, Windsurf, Copilot, Gemini CLI, or any supported agent, and sw
+> L112: Kasetto pulls the skills, installs them into the right agent directory, and records exactly what it installed in `
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pivoshenko/kasetto 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-16"]
-    y-axis "stars" 217 --> 224
-    line [218, 219, 220, 221, 223, 223]
+    title "pivoshenko/kasetto 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-17"]
+    y-axis "stars" 218 --> 225
+    line [219, 220, 221, 223, 224]
 ```
 
-2026-11-17 218 → 2026-12-16 223（+5）
+2026-11-18 219 → 2026-12-17 224（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3f5158601d6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2371df4c60d2` · [字段定义](../../DATASET.md)*

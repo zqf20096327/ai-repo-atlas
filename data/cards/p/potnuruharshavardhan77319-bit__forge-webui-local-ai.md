@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "potnuruharshavardhan77319-bit/forge-webui-local-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    x-axis ["2026-12-10", "2026-12-17"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-12-10 80 → 2026-12-16 80（+0）
+2026-12-10 80 → 2026-12-17 80（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tonylee2016/guardians_of_the_token 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    title "tonylee2016/guardians_of_the_token 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 73 --> 84
-    line [83, 74]
+    line [83, 74, 74]
 ```
 
-2026-12-10 83 → 2026-12-16 74（-9）
+2026-12-10 83 → 2026-12-17 74（-9）
 
 
 ---

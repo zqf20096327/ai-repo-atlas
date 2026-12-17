@@ -45,12 +45,12 @@ pytrendseries 是一个 Python 库，读取 pandas.DataFrame 格式的时间序�
 ```mermaid
 xychart-beta
     title "rafa-rod/pytrendseries 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-09", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-09", "2026-12-17"]
     y-axis "stars" 168 --> 171
     line [169, 170, 170]
 ```
 
-2026-11-17 169 → 2026-12-16 170（+1）
+2026-11-18 169 → 2026-12-17 170（+1）
 
 
 ---

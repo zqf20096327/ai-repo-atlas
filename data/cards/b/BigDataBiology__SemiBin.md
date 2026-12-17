@@ -45,13 +45,13 @@ SemiBin 是用于宏基因组 binning 的命令行工具，基于自监督深度
 
 ```mermaid
 xychart-beta
-    title "BigDataBiology/SemiBin 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "BigDataBiology/SemiBin 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 174 --> 177
-    line [175, 176]
+    line [175, 176, 176]
 ```
 
-2026-11-17 175 → 2026-12-16 176（+1）
+2026-11-18 175 → 2026-12-17 176（+1）
 
 
 ---

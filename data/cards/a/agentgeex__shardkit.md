@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentgeex/shardkit 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-16"]
+    title "agentgeex/shardkit 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-16", "2026-12-17"]
     y-axis "stars" 29 --> 32
-    line [31, 30]
+    line [31, 30, 30]
 ```
 
-2026-11-29 31 → 2026-12-16 30（-1）
+2026-11-29 31 → 2026-12-17 30（-1）
 
 
 ---

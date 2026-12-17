@@ -40,6 +40,18 @@
 > L7: **Your year in AI.** Stats and a shareable video from your coding agents' history.
 > L13: Requires Node.js 24+. Works with Claude Code, Codex, Grok Build (Cursor), Copilot CLI, Gemini CLI, Qwen Code, OpenC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "midudev/yearin.ai 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-16 12 → 2026-12-17 14（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `380dbdfb333d` · [字段定义](../../DATASET.md)*

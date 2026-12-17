@@ -41,6 +41,18 @@
 > L25: 需要 **Magpie 0.1.2905+**，并在 Magpie 中配置至少一个可用供应商。插件附带所需依赖，无需额外构建前端。
 > L107: 结果、参数、备注、保护状态和用量保存在本机 Magpie 配置目录的 `magpie-pelican-bench/` 中，运行记录位于 `runs/`，可通过「保存位置」打开。测试请求经 Magpie 网关发送至所选供应商；指纹
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaopeng66/magpie-model-lab 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ceb51dc5ff97` · [字段定义](../../DATASET.md)*

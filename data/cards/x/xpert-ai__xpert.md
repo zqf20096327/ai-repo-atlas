@@ -2,9 +2,9 @@
 
 ⭐ 466 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
 
-**构建与治理 AI Agent 团队的开源平台及桌面应用**
+**构建与治理多 Agent 团队的开源平台，附桌面端 Bosi**
 
-Xpert 是用于构建、运行和治理 AI Agent 团队的开源平台，提供运行时、权限、审批与审计；配套桌面应用 Xpert Bosi 汇集数字专家、插件与应用，可在云端计算机或本地 Shell 上执行指令（默认逐命令审批）。平台采用插件优先的 NestJS 架构，Agent 定义编译为 LangGraph 状态图，支持多 Agent 协作、工作流分支与检查点恢复。自托管需 2 CPU 核、4 GiB 内存与 Docker。社区版采用 AGPL-3.0，另有商业许可。
+Xpert 是插件化的 NestJS 平台，用于构建、运行和治理 AI Agent 团队：Agent 定义编译为 LangGraph 状态图，支持多 Agent 协作、工作流编排、RAG/GraphRAG 知识检索、审批与审计等治理机制。桌面应用 Xpert Bosi 作为入口，可连接托管或自托管平台并执行本地 Shell 命令。平台以 Docker Compose 自托管，最低要求 2 核 CPU、4 GiB 内存；社区版采用 AGPL-3.0，另提供商业许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Xpert 是用于构建、运行和治理 AI Agent 团队的开源平台，提供�
 
 ## 能力要点
 
-- Agent 定义编译为 LangGraph 状态图，支持分支、并行、迭代与子流
-- 插件系统覆盖模型、工具/MCP、中间件、RAG、存储与视图等扩展点
-- RAG 与 GraphRAG 证据检索并引用来源
-- ChatKit/SDK 支持在 React、Vue、Angular、SAP UI5、Web Components 中嵌入
+- Agent 编译为 LangGraph 状态图，支持分支、并行、迭代与检查点中断恢复
+- 插件系统覆盖模型、工具/MCP、中间件、Skills、数据/RAG 与存储扩展点
+- PostgreSQL + pgvector、Redis 持久化，内置审批、审计与用量追踪
+- ChatKit/SDK 支持在 React、Vue、Angular 等前端嵌入聊天组件
 
 ## 适用场景
 
-- 搭建多 Agent 团队并通过工作流执行业务流程
-- 在桌面端组合对话、文件与应用视图完成授权的本地操作
-- 企业内通过语义模型与受治理工具查询和操作数据
-- 将流式聊天与工具组件嵌入自有前端产品
+- 搭建企业级多 Agent 团队并通过审批与审计进行治理
+- 通过语义模型和受管工具对业务数据做 Agentic BI 查询
+- 将 Agent 聊天与工具界面嵌入自有前端产品
+- 自托管一套可扩展的 Agent 运行平台
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  Xpert is the open-source platform for building and governing AI teams.
-> L97: Xpert is a **plugin-first, modular NestJS platform**. A shared **Agent + Workflow runtime** powers AI teams, while 
-> L101: - **AI Agents & workflows:** Agent definitions compile into LangGraph state graphs. The model–tool loop combines c
+> L45: Build and publish the AI teams used in Bosi, Xpert Web, or your own product. Xpert provides the runtime, permission
+> L102: - **AI Agents & workflows:** Agent definitions compile into LangGraph state graphs. The model–tool loop combines c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "xpert-ai/xpert 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-12-04", "2026-12-07", "2026-12-16"]
+    title "xpert-ai/xpert 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-17"]
     y-axis "stars" 465 --> 471
-    line [470, 469, 468, 467, 466]
+    line [470, 469, 468, 467, 466, 466]
 ```
 
-2026-11-17 470 → 2026-12-16 466（-4）
+2026-11-18 470 → 2026-12-17 466（-4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `08f4ccf7130d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `041db642ee76` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # brycewang-stanford/StatsPAI
 
-⭐ 397 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护
+⭐ 397 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
-**为实证研究者提供 Python 原生的 Stata/R 因果推断替代路径**
+**面向实证研究者与 AI Agent 的 Python 因果推断/计量库**
 
-面向需要在 Stata、R、Python 之间切换的实证研究者，将常见计量与因果推断工作流（OLS、IV、高维固定效应、交错 DiD、断点回归、合成控制、匹配、DML 等）统一到单一 Python API。每个公开函数注册机器可读 schema，并通过内置 statspai-mcp 服务器暴露给 MCP 客户端。覆盖 1,858 个函数、94 个子模块，内置 14 个离线数据集；每个函数带 validation_status 区分数值对齐证据与仅 API 稳定。需 Python 3.10–3.13，部分重型后端为可选 extra。
+StatsPAI 是 Stanford REAP 团队维护、经 JOSS 发表的 Python 库，将 Stata/R 常用计量与因果推断工作流（OLS、IV、高维固定效应、错时 DiD、RD、合成控制、PSM、DML 等）纳入统一 Python API，输出 .tidy()/.to_latex()/.to_agent_summary() 等结构化结果。全部公开函数带机器可读 schema，并通过 statspai-mcp server 暴露给 MCP 客户端；附带 14 个离线数据集。限制：README 明确说明数值证据 uneven，各函数以 validation_status 标注是否经 Stata/R 数值对齐校验。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 1,858 个注册函数、94 个子模块的统一计量 API
-- 每个公开函数带机器可读 schema，内置 statspai-mcp 服务器
-- 遵循 Stata vce() 语法与 Stata 18 数值对齐（29 个估计器 1e-6 预算）
-- 内置 14 个可离线加载的数据集与验证状态标注
+- 2,266 个注册函数、98 个子模块，覆盖 Stata/R 常用计量工作流
+- 每个函数带机器可读 schema 与 validation_status（certified/validated/API-stable）
+- statspai-mcp server 将估计器暴露给 MCP 客户端
+- 内置 14 个离线数据集；29 个估计器的标准误与 Stata 18 按 1e-6 预算对齐
 
 ## 适用场景
 
-- 把既有 Stata .do 文件命令直接在 Python 中运行或翻译
-- 做 IV、DiD、断点回归等因果推断估计并导出发表级表格
-- 让 agent/notebook 通过统一 API 读取结构化估计结果
-- 对照 R/Stata 逐数核对教材配套代码结果
+- 把 Stata/R 回归、DiD、RD 分析迁移到 Python
+- 让 AI Agent 通过 MCP 调用计量估计函数
+- 把现有 Stata do 文件命令行翻译为 Python 调用
+- 教学场景中用附带数据集演示因果推断方法
 
 ## 场景标签
 
- · 领域:科研/计量经济学与因果推断
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L24: StatsPAI is for empirical researchers who would normally jump between Stata, R,
 > L43: - Agent-native access: every public function is registered with a
-> L46:  estimators to MCP clients such as Claude Code, Claude Desktop, and Cursor.
-> L81: Python 3.10 – 3.13 on Linux and macOS. The core install covers estimation, diagnostics, the bundled
+> L45:  `sp.function_schema()`), and the bundled `statspai-mcp` server exposes the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "brycewang-stanford/StatsPAI 星数(近 16 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17"]
     y-axis "stars" 373 --> 400
-    line [375, 376, 377, 378, 379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 396]
+    line [375, 376, 377, 378, 379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397]
 ```
 
-2026-11-17 375 → 2026-12-16 396（+21）
+2026-11-18 375 → 2026-12-17 397（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `21590ecfbfea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `237f8983d475` · [字段定义](../../DATASET.md)*

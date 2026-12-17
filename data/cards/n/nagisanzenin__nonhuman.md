@@ -1,10 +1,10 @@
 # nagisanzenin/nonhuman
 
-⭐ 223 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
+⭐ 223 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 个人维护
 
-**为编码 Agent 提供的 700-token 节省 token 模式技能**
+**面向编程 agent 的 700-token 技能：降低计费 token 消耗**
 
-以单个约 700-token 技能文件形式分发的编码 Agent 模式：通过 5 条操作规则（合并工具调用、削减叙述性输出、保留类型签名与安全防护、压缩工具输出）减少 Agent 运行的模型调用次数与计费 token。README 给出基于 16 个 held-out SWE-Bench Pro Python 任务的基准数据，在 Claude Code 与 Antigravity 两个运行环境上报告成本下降且 16/16 通过；提供预注册标准与 verify.py 复现脚本。限制：真实仓库任务仅覆盖 Python，n=1/臂，结果基于前沿推理模型。
+nonhuman 是一个约 700 token 的 agent skill，通过 5 条运行规则（批量工具调用、精简输出、保留类型签名与安全防护等）改变编程 agent 的执行方式，目标是降低每次正确结果的计费 token 成本。提供成本核算公式与 SWE-Bench Pro 上 4 个模型的基准数据及验证脚本。通过 Claude Code 插件市场、Antigravity 等安装，其他 agent 复制 rules/ 目录文件或追加 AGENTS.md。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 单个约 700-token 技能文件，适配多种编码 Agent 与 IDE
-- 5 条操作规则：减少调用数、削减叙述输出、保留安全防护
-- 提供预注册基准数据（SWE-Bench Pro 16 任务）与 verify.py 复现脚本
-- 支持社区提交基准结果并附自动化 CI 校验脚本
+- 700-token 单文件技能，适配多种编程 agent（Claude Code、Codex、Gemini CLI、Cursor 等）
+- 5 条运行规则：减少调用次数、裁剪临时输出、保留安全防护代码
+- 给出 agent 运行成本数学模型与计费账目核对脚本 scripts/verify.py
+- 在 16 个 SWE-Bench Pro held-out 任务上公布 4 个模型的成本与解决率数据
 
 ## 适用场景
 
-- 降低编码 Agent 日常任务的计费 token 开销
-- 为其他模型或 Agent 运行环境补充基准测试并提交结果
-- 在保留安全校验与错误处理的前提下精简 Agent 产出
+- 为团队常用的编程 agent 降低计费 token 开销
+- 在保持安全测试通过率的前提下精简 agent 生成行为
+- 按 AGENTS.md 规范为多种 agent 统一配置编码规则
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **Agent-first coding mode. One 700-token skill for any coding agent.**
+> L26:  All supported agents &amp; IDEs (Codex, Gemini CLI, Cursor, Windsurf, Cline, Copilot, Kiro, AGENTS.md)
 > L39: Agent-written code is increasingly read only by agents. Comments, padding, narration, and extra round-trips serve a
-> L45: |**01**|**Fewer calls**|Batch independent tool calls; read targeted ranges once; one edit per file; verify once; ch
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nagisanzenin/nonhuman 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 106 --> 173
-    line [111, 138, 142, 145, 146, 149, 150, 151, 154, 168]
+    title "nagisanzenin/nonhuman 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 100 --> 234
+    line [111, 138, 142, 145, 146, 149, 150, 151, 154, 168, 223]
 ```
 
-2026-12-02 111 → 2026-12-16 168（+57）
+2026-12-02 111 → 2026-12-17 223（+112）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `aae6280c7e2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `34c7d7e569dc` · [字段定义](../../DATASET.md)*

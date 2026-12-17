@@ -45,13 +45,13 @@ Python 金融分析框架，提供数据获取与数据库缓存（Yahoo Finance
 
 ```mermaid
 xychart-beta
-    title "ZmicierGT/fcore 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "ZmicierGT/fcore 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-17 27 → 2026-12-16 28（+1）
+2026-11-18 28 → 2026-12-17 28（+0）
 
 
 ---

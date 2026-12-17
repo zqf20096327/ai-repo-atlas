@@ -46,12 +46,12 @@ CustomGPT.ai 维护的 monorepo，包含 13 个生产可用的集成，分四类
 ```mermaid
 xychart-beta
     title "Poll-The-People/customgpt-integrations 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-17 16 → 2026-12-16 16（+0）
+2026-11-18 16 → 2026-12-17 16（+0）
 
 
 ---

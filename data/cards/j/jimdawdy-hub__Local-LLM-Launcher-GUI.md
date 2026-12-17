@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jimdawdy-hub/Local-LLM-Launcher-GUI 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    x-axis ["2026-12-12", "2026-12-17"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-12-12 51 → 2026-12-16 51（+0）
+2026-12-12 51 → 2026-12-17 51（+0）
 
 
 ---

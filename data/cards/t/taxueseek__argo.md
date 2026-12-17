@@ -1,10 +1,10 @@
 # taxueseek/argo
 
-⭐ 295 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/taxueseek/argo) · 个人维护 · 中文 README
+⭐ 295 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/taxueseek/argo) · 组织维护 · 中文 README
 
-**为 AI agent 提供跨 300+ 源、18 种语言的本地/网络搜索与证据核验**
+**为 AI agent 提供多引擎搜索与证据核验的工具**
 
-Argo 是面向 AI agent 的开源搜索、网页抓取与证据核验引擎：按查询的领域与语言路由到学术、金融、代码、新闻等数百个源，无 API key 时回退到免 key 引擎，并对抓取的全文做可信度评分与数值交叉核验。以 MCP server、CLI 与 Skill 三种形式交付，可直接安装在 Claude Code、Codex、Cursor 等 agent 宿主中，提供 19 个 MCP 工具与 3 个子 Skill（含本地文件搜索 local-seek 与深度研究编排），输出面向 agent 上下文的紧凑格式以减少 token 消耗。需 Python 3.9+ 与 Node.js 18+。
+Argo 是面向 AI agent 的本地+网页搜索、网页抓取与证据核验引擎，运行于 Claude Code、Codex、Cursor、DSH 等 MCP/CLI/Skill 宿主环境中。按查询的领域与语言路由到数百个来源（学术、金融、代码、新闻），API key 缺失时回退到免 key 引擎；对候选结果按来源权威性与全文可读密度评分，支持 --verify 抓取原文与 --numverify 数值交叉核对。提供 3 个 Skill、19 个 MCP 工具与浏览器 Workbench。需 Python 3.9+ 与 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Argo 是面向 AI agent 的开源搜索、网页抓取与证据核验引擎：�
 
 ## 能力要点
 
-- 跨数百个源、18 种语言的统一搜索，无 key 时自动回退免 key 引擎
-- --verify/--numverify 抓取全文并做可信度评分与数值交叉核验
-- 19 个 MCP 工具 + 3 个 Skill，输出紧凑 agent 格式减少 token
-- SSRF 防护、密钥脱敏、提示注入隔离等默认安全机制
+- 免 key 引擎回退，API key 可选自动跳过
+- 按领域（学术/金融/代码/AI 搜索）与 18 种语言做查询路由
+- --verify 全文抓取评分与 --numverify 数值交叉核对
+- 19 个 MCP 工具与 agent 紧凑输出（--yaml/--agent）
 
 ## 适用场景
 
-- 让编码 agent 在 Claude Code/Cursor 中检索代码与文档并核验出处
-- 金融/学术主题的多源深度研究并产出带引用的结构化 dossier
-- 用 local-seek 在本地笔记与代码库中做 BM25F 混合检索
-- 无人值守 cron 任务中以配额限制模式做批量检索
+- 让 Claude Code/Cursor 里的 agent 调用多引擎搜索并核验事实
+- 生成带来源与质量门控的深度研究 dossier
+- 搜索本地笔记、markdown 与代码（local-seek）
 
 ## 场景标签
 
@@ -39,21 +38,20 @@ Argo 是面向 AI agent 的开源搜索、网页抓取与证据核验引擎：�
 ## 证据(README 行号)
 
 > L33: **Argo** is an open-source **local + web search**, web-fetch, and evidence-verification engine **purpose-built for 
-> L36: > - **Runs in**: XiaoDou (小豆), Grok bot, Claude Code, Codex, Cursor, WorkBuddy, Antigravity, DeepSeek Harness (DSH)
 > L38: > - **Built for Agent Context**: Self-describing offline flags (`argo search --schema`), lossless compact `--yaml` 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "taxueseek/argo 星数(近 15 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 267 --> 296
-    line [269, 270, 271, 281, 283, 284, 285, 286, 287, 291, 292, 293, 294, 293, 293]
+    title "taxueseek/argo 星数(近 14 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17"]
+    y-axis "stars" 268 --> 297
+    line [270, 271, 281, 283, 284, 285, 286, 287, 291, 292, 293, 294, 293, 295]
 ```
 
-2026-11-17 269 → 2026-12-16 293（+24）
+2026-11-18 270 → 2026-12-17 295（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a72046d63e37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e67b58c29595` · [字段定义](../../DATASET.md)*

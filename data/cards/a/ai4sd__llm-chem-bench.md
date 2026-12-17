@@ -41,6 +41,18 @@
 > L29: - **Supervised and post-training** — `scripts/train_sft.py` and
 > L40:  `granitechem-eval`): inference, per-task evaluators, pass@*k* scoring,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ai4sd/llm-chem-bench 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-16 4 → 2026-12-17 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5b274b0bfb8f` · [字段定义](../../DATASET.md)*

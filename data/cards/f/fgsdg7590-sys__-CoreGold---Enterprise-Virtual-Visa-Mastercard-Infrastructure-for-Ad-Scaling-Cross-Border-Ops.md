@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fgsdg7590-sys/-CoreGold---Enterprise-Virtual-Visa-Mastercard-Infrastructure-for-Ad-Scaling-Cross-Border-Ops 星数(近 10 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16"]
+    title "fgsdg7590-sys/-CoreGold---Enterprise-Virtual-Visa-Mastercard-Infrastructure-for-Ad-Scaling-Cross-Border-Ops 星数(近 11 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 109 --> 135
-    line [111, 112, 119, 120, 121, 128, 133, 130, 128, 123]
+    line [111, 112, 119, 120, 121, 128, 133, 130, 128, 123, 122]
 ```
 
-2026-11-17 111 → 2026-12-16 123（+12）
+2026-11-18 111 → 2026-12-17 122（+11）
 
 
 ---

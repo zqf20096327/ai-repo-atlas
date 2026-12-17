@@ -40,6 +40,18 @@
 > L13: **Muse Hub** 是一个自托管的多智能体工作台：把多个 Meta Muse 账号接入同一个站点，让它们在群聊里按角色分工、共享任务看板、实时接管云端虚拟机，并直接读写原生的 `SOUL.md` / `MEMORY.md`。
 > L35: - **群聊协作**：`@handle` / `@all` / `/discuss` 路由、`max_hops` 防环、频道级会话隔离。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mengv0320/muse-hub 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 35 --> 45
+    line [36, 44]
+```
+
+2026-12-16 36 → 2026-12-17 44（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8d8c950b78c0` · [字段定义](../../DATASET.md)*

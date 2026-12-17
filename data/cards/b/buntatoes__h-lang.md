@@ -41,6 +41,18 @@ H 是一种 AOT 编译语言，语法受 Ruby 启发，提供编译期 nil 安�
 > L19: > Language syntax is frozen as of `0.4.0`. Main updates ship weekly alongside occasional pre-releases. Also, AI was
 > L28: - **Batteries included:** Ships with the `hlc` compiler, `hlpkg` package manager, `hlfmt` formatter, `hl-lsp` langu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "buntatoes/h-lang 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0a2f33533059` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "salespeak-ai/buyer-eval-skill 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    title "salespeak-ai/buyer-eval-skill 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-16", "2026-12-17"]
     y-axis "stars" 69 --> 73
-    line [70, 71, 72]
+    line [70, 71, 72, 72]
 ```
 
-2026-11-17 70 → 2026-12-16 72（+2）
+2026-11-18 70 → 2026-12-17 72（+2）
 
 
 ---

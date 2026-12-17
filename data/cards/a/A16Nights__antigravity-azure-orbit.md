@@ -41,6 +41,18 @@
 > L55: ### 4. Antigravity 2.32+ ~ 2.35+ 底层补丁引擎（`runtime/`）
 > L80: > **前置要求**：**Node.js >= 22.0.0**（零第三方 npm 运行时依赖，纯 Node.js 原生 ESM 实现）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "A16Nights/antigravity-azure-orbit 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7e7e7741e835` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L10: *Pure Python 3.9+ standard library (`numpy` optional for `.npz` profiling & numeric checks). Zero LLM calls. Zero n
 > L30: Works out of the box with **Claude Code, Codex CLI, Cursor, Antigravity, and OpenCode** (reads `skills/tokendiet/SK
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Andrea010725/tokendiet 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-16 11 → 2026-12-17 12（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a7118eed360d` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L17: Refreshed every 6 hours by GitHub Actions (`.github/workflows/deploy.yml`) and deployed to GitHub Pages.
 > L21: |Artificial Analysis API (free tier, `AA_API_KEY` secret)|Intelligence Index, cost per task, capability indices, to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "melo-foundation/ai-plan-value 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `22c98360a445` · [字段定义](../../DATASET.md)*

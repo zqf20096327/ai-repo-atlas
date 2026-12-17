@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    title "StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    line [3, 4, 6, 7, 7]
 ```
 
-2026-12-10 3 → 2026-12-16 7（+4）
+2026-12-10 3 → 2026-12-17 7（+4）
 
 
 ---

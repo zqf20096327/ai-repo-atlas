@@ -2,9 +2,9 @@
 
 ⭐ 454 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
 
-**让 Python 应用/AI agent 无需 Docker 即可启动沙箱 VM 的库**
+**面向 AI agent 的单依赖沙箱库：以 VM 方式运行容器镜像**
 
-一个 Python 库：将 Docker/OCI 容器镜像在硬件隔离的 Linux 虚拟机中启动，用户安装该包时无需 Docker daemon、WSL2、root 权限或云账号，支持 macOS/Windows/Linux。镜像可从 Docker Hub、GHCR 等注册表按需拉取，或以 PyPI wheel 形式离线分发。内置网络策略（默认离线、域名白名单、端口双向转发）、checkpoint/revert、多 Linux 用户、目录挂载与 Xfce4 桌面控制；提供 Alpine/Ubuntu/Agent/Cua 等 6 个预构建沙箱包，底层使用 QEMU。
+Quicksand 是微软开源的 Python 库，提供 Sandbox 类在 macOS/Windows/Linux 上以单个 Python 依赖启动硬件隔离的 Linux 虚拟机，无需 Docker、WSL2、root 权限或云账户。支持从 Docker Hub/GHCR/任意 OCI registry 拉取镜像、PyPI wheel 打包镜像离线启动、目录挂载、网络策略（默认断网、域名/IP 白名单、双向端口转发）、多 Linux 用户、checkpoint/revert、Xfce4 桌面控制，并提供六个预配置沙箱包。文档含基于 OpenAI Responses API 的宿主侧 agent 循环指南。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 无需 Docker daemon/root 即可从 Python 启动 OCI 容器镜像的 VM
-- 沙箱默认离线启动，支持域名/IP 出站白名单与双向端口转发
-- checkpoint/revert 全 VM 状态回滚，磁盘状态可保存并跨机器加载
-- 预构建 6 个沙箱包，含带 Playwright/Chromium 的 CuaSandbox
+- 单 Python 依赖启动硬件隔离 VM，无需 Docker/root/WSL2
+- 拉取任意 Docker/OCI 镜像，或以 PyPI wheel 分发自定义镜像离线启动
+- 默认断网的网络策略：域名/IP/端口级 egress/ingress 规则与双向端口转发
+- checkpoint/revert、save/load 与多 Linux 用户隔离
 
 ## 适用场景
 
-- 在本地用真实 VM 隔离运行 AI agent 的代码执行
-- 发布带容器化工具的 Python 包而用户零环境配置
-- 实验性操作前打快照，出错后回滚 VM 状态
+- 在本地为 AI agent 提供隔离的执行环境
+- 给用户分发零配置的容器化 Python 工具
+- 危险命令执行前打 checkpoint，出错后回滚
+- 需要浏览器/桌面的 agent 计算机操作场景
 
 ## 场景标签
 
- · 领域:开发工具/沙箱运行时
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: **Run any Docker container from Python, without requiring Docker on your users' machines.**
-> L12: Add `quick-sandbox` as a Python dependency and your app or AI agent can boot hardware-isolated Linux VMs on macOS, 
-> L29: - **Sandbox AI agents locally with real VMs:** Ship hypervisor isolation directly inside your agent package. Sandbo
+> L12: With `quick-sandbox`, your app or AI agent can boot hardware-isolated VMs on macOS, Windows, and Linux. Your users 
+> L35: - **Sandbox AI agents locally with real VMs:** Ship hypervisor isolation directly inside your agent package. Sandbo
+> L252: |Sandboxing an AI Agent|Host-side agent loop with OpenAI Responses API|—|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/quicksand 星数(近 20 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 407 --> 457
-    line [411, 417, 425, 428, 431, 432, 433, 434, 436, 437, 438, 439, 442, 444, 445, 446, 449, 450, 451, 453]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 414 --> 457
+    line [417, 425, 428, 431, 432, 433, 434, 436, 437, 438, 439, 442, 444, 445, 446, 449, 450, 451, 453, 454]
 ```
 
-2026-11-17 411 → 2026-12-16 453（+42）
+2026-11-18 417 → 2026-12-17 454（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `abf9e9f96dcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2d9189dcf6ea` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jrr996shujin-png/openclaw-seo-aeo-skills 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-17 12 → 2026-12-16 12（+0）
+2026-11-18 12 → 2026-12-17 13（+1）
 
 
 ---

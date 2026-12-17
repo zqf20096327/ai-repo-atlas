@@ -2,9 +2,9 @@
 
 ⭐ 266 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/openbin-ai/binny) · [官网](https://openbin.ai/#binny) · 组织维护
 
-**逆向工程开源 agent harness：接任意模型分析二进制并出报告**
+**逆向工程多智能体框架：接入任意模型分析二进制并产出报告**
 
-BINNY 是面向逆向工程与恶意软件分析的 agent harness，本身不提供模型，而是组织工具（反编译函数、字符串、导入表、密封沙箱、本地 Ghidra/JADX）、分诊-调查-起草循环、预算与检查点、报告格式。用户插入自己的模型 key 或本地模型（Ollama/LM Studio/llama.cpp/vLLM），指向二进制或 APK，agent 通过可观测的工具调用逐函数调查，产出供人工审核的草稿报告。支持终端与浏览器图形界面及 Electron 独立桌面。需 Go 1.22+ 从源码构建；本地模型须支持工具调用且上下文窗口足够大。
+面向逆向工程与恶意软件分析的开源 agent harness：本地运行 Ghidra/JADX 反编译，8 个专职 agent（分诊、字符串/IOC、调用路径、密码学、Android、动态验证、复核）协作产出带证据引用的分析报告。模型可插拔，九家服务商预配置并支持任意 OpenAI 兼容端点或本地模型。提供 TUI 与浏览器桌面界面，动态分析（QEMU/Renode/Frida）需按会话手动开启。许可证为 AGPL-3.0-or-later。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ BINNY 是面向逆向工程与恶意软件分析的 agent harness，本身不提
 
 ## 能力要点
 
-- triaage→investigate→draft 循环，每步为可观测的工具调用
-- 本地反编译：Ghidra 处理二进制、JADX 处理 APK，结果留在磁盘不上传
-- 无网络、只读挂载、资源限制的 Docker 沙箱执行工具
-- 自动保存与断点续跑；自主/监督/协作三种运行模式
+- 8 个专职 agent 协作，发现必须附证据引用，Parity 复核后才入报告
+- 本地反编译（Ghidra/JADX），样本不上传；沙箱脚本执行无网络、只读根
+- 九家模型服务商预配置，支持任意 OpenAI 兼容端点与本地模型
+- Missions 保存可复用流水线，支持每步不同模型、检查点与并行步骤
 
 ## 适用场景
 
-- 对可疑二进制或 APK 做恶意软件分诊与函数级调查
-- 用本地模型在离线环境分析样本，数据不出本机
-- 生成含 IOC、分类与覆盖度的分析报告草稿供审核
-- 构建配置提取器、PoC 等防御性工件
+- 对二进制或固件做恶意软件分析并生成可审查报告
+- 对 APK 做组件、权限与调用路径的静态调查
+- 通过 QEMU/Frida 动态验证静态推断的路径或解密行为
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: BINNY is the harness, not the model. It brings the tools (decompiled functions, strings, imports, data, a sealed san
-> L66: Bring your own key. Anthropic, OpenAI, DeepSeek, Qwen, Kimi, Gemini (OpenAI-compatible) and Bedrock are preconfigur
+> L5:  An open source agent harness for reverse engineering.
+> L25: BINNY is the harness, not the model. It brings the tools (decompiled functions, strings, imports, data, a sealed sa
+> L33: - **Any model.** Nine providers preconfigured, plus any OpenAI-compatible endpoint. Local models need no key.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openbin-ai/binny 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 253 --> 266
-    line [254, 256, 258, 260, 261, 260, 261, 264, 265]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 255 --> 267
+    line [256, 258, 260, 261, 260, 261, 264, 265, 266]
 ```
 
-2026-11-17 254 → 2026-12-16 265（+11）
+2026-11-18 256 → 2026-12-17 266（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `d9d7e236a299` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `15d96369ea31` · [字段定义](../../DATASET.md)*

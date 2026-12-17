@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chuang44-tiff/optivibe-mcp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    title "chuang44-tiff/optivibe-mcp 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 22 --> 29
-    line [23, 28]
+    line [23, 28, 28]
 ```
 
-2026-12-10 23 → 2026-12-16 28（+5）
+2026-12-10 23 → 2026-12-17 28（+5）
 
 
 ---

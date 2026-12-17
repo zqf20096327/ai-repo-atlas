@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ITSpecialist111/HASS-AI-Orchestrator 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-05", "2026-12-16"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    title "ITSpecialist111/HASS-AI-Orchestrator 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-05", "2026-12-17"]
+    y-axis "stars" 58 --> 61
+    line [59, 60, 60]
 ```
 
-2026-11-17 58 → 2026-12-16 60（+2）
+2026-11-18 59 → 2026-12-17 60（+1）
 
 
 ---

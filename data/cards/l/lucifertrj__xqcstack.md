@@ -40,6 +40,18 @@
 > L5: **Prompt like XQC.** Agent skills taken from xQc's vibe-coding streams, where he builds Roblox games by shouting at 
 > L20: ## Install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucifertrj/xqcstack 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 17 --> 21
+    line [18, 20]
+```
+
+2026-12-16 18 → 2026-12-17 20（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `33eec78b79be` · [字段定义](../../DATASET.md)*

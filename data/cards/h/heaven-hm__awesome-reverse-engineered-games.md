@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "heaven-hm/awesome-reverse-engineered-games 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-12-04", "2026-12-16"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38]
+    title "heaven-hm/awesome-reverse-engineered-games 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-04", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 37, 38, 39]
 ```
 
-2026-11-17 35 → 2026-12-16 38（+3）
+2026-11-18 35 → 2026-12-17 39（+4）
 
 
 ---

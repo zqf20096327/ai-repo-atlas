@@ -41,6 +41,18 @@
 > L14: - Scan materials and run AI organization: short-audio transcription, OCR, image descriptions, and notes.
 > L81: 4. Add a DeepSeek API key for AI features; optionally add GetNote API Key and Client ID for recorder sync.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PBL-EDU/literacy-assessment-plugin 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `76c0a9f5bcd6` · [字段定义](../../DATASET.md)*

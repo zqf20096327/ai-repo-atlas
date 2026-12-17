@@ -40,6 +40,18 @@ X-MoFE 是一个多模态融合架构项目，针对情感与情绪理解任务�
 > L7: > **Status:** the repository skeleton is in place; implementation is being built phase by phase. The
 > L12: The preliminary preprint — transformer cross-attention fusion on CMU-MOSEI with BERT-CLS text embeddings, time-aver
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JugalGajjar/Multimodal-Sentiment-Analysis-with-MOSEI-Dataset 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-16 15 → 2026-12-17 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c959e5ea117e` · [字段定义](../../DATASET.md)*

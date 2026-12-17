@@ -45,12 +45,12 @@ dense 是 Condense 的开源 CLI：启动 Claude Code、Codex 或 OpenCode 编�
 ```mermaid
 xychart-beta
     title "condense-chat/dense 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-17 16 → 2026-12-16 16（+0）
+2026-11-18 16 → 2026-12-17 16（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
-**本地运行的知识图谱 GraphRAG 框架，回答带出处引用**
+**本地运行的知识图谱+GraphRAG框架，答案带来源引用**
 
-将文档摄取为带溯源的知识图谱（实体与关系在写入时记录来源 chunk），通过图遍历做确定性检索，答案附严格引用校验，证据不足时明确拒答。核心机制包括本体治理流程（proposed→certified→deprecated）、本体编译器、SHA-256 链式审计日志、PII 策略、角色鉴权，以及 Studio / CLI / MCP 三端共享的 SQLite 存储。可只读连接 Postgres、ClickHouse 等结构化数据源生成 SQL 回答。Python 3.10+，MIT 许可。
+面向企业数据的 GraphRAG 框架：从文档构建本体治理的知识图谱，写入时保存每个实体/关系的来源 chunk，回答时校验引用是否匹配检索结果，无法溯源时显式弃答。提供本体编译器（规范化类型/谓词、去重、规则检查）、SHA-256 哈希链审计日志、PII 策略与角色鉴权，还可只读接入 Postgres/MySQL/Snowflake 等数据库生成带收据的 SQL 回答。以 pip 包、Docker Compose 与 MCP server 形式分发，Studio/MCP/CLI 共享同一存储。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 溯源写入数据模型，答案引用与检索来源逐条比对，不匹配时置 grounded:false
-- 本体编译器执行类型/谓词归一、重复合并建议与孤立实体检测
-- SHA-256 哈希链审计日志、快照/恢复与实体合并治理能力
-- Studio、CLI 与 MCP server 共享同一事务存储，支持 docker compose 一键起栈
+- 写入时溯源数据模型，答案携带 grounded/abstained 状态与 answer_id 回执
+- 本体词汇 proposed→certified→deprecated 治理流程与只改明确映射的编译器
+- SHA-256 哈希链审计日志、快照/恢复与实体合并
+- PII 四档策略（off/tag/redact_before_extract/reject）与 viewer/editor/admin 角色
 
 ## 适用场景
 
-- 在我自己的文档上构建带出处引用的多跳问答
-- 给 IDE 里的 agent 接入可审计的知识图谱记忆
-- 在本地或私有环境处理含敏感信息的数据并配置 PII 脱敏
-- 对数据库自然语言查询做语义层治理与收据留痕
+- 在自己的文档上做多跳问答且每条答案可溯源
+- 需要审计日志与本体管控的企业知识库场景
+- 让 IDE 里的 agent 通过 MCP 查询受治理的图谱
+- 对结构化数据库做自然语言查询并生成收据
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`知识图谱` `RAG` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L1: # VeritasGraph — The Governed, On-Prem GraphRAG & Agent Framework
+> L3: **A knowledge graph your agents can trust: every answer cites its sources, the vocabulary is governed by a certified
 > L51: |🧰 **`veritasgraph` CLI**|`serve`, `mcp`, `migrate`, `compile`, `export`, `import --dry-run`, `structured …`.|
-> L52: |🐳 **Docker**|`docker compose up` for Studio + Ollama, an on-prem stack with pgvector, and a hardened MCP container
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bibinprathap/VeritasGraph 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-17"]
     y-axis "stars" 325 --> 329
     line [327, 326, 327, 328, 326, 327, 327]
 ```
 
-2026-11-17 327 → 2026-12-16 327（+0）
+2026-11-18 327 → 2026-12-17 327（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b0ade06af89d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `781f07e43d26` · [字段定义](../../DATASET.md)*

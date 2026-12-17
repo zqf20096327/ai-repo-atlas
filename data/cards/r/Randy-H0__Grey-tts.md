@@ -42,6 +42,18 @@
 > L22: *how* it talks: whispering, acting, fast, slow, timing and emphasis. It makes speech as continuous latents with flo
 > L197: fine-tune of a few speakers (`lora_rank=16`, `grad_ckpt=True`) needs about 3 GB of GPU memory at a 3000-frame batc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Randy-H0/Grey-tts 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c84e5a0c2161` · [字段定义](../../DATASET.md)*

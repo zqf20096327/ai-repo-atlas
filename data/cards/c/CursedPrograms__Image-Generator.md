@@ -45,12 +45,12 @@ Python 命令行工具，通过 SDXL-Turbo 模型提供文生图与图生图两�
 ```mermaid
 xychart-beta
     title "CursedPrograms/Image-Generator 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-17 10 → 2026-12-16 10（+0）
+2026-11-18 10 → 2026-12-17 10（+0）
 
 
 ---

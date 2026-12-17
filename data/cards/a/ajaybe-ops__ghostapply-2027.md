@@ -42,6 +42,18 @@
 > L71: |**Intelligence**|Gemini 2.0 Flash → Groq Llama 3.3 70B → local Ollama|provider free tiers|~15 RPM, 1M tokens/day|
 > L84: |**Score**|768-d embeddings + cosine similarity, then an LLM second pass on the top candidates. Threshold 70/100.|S
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ajaybe-ops/ghostapply-2027 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `248e6978c402` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L18: tracking, anti-bot retries, PDF export, and tools AI agents can call.
 > L28: - **Agent-ready.** `obscrawl mcp` plugs into Claude Code, Cursor and any
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Chelik22/ObsCrawl 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-16 7 → 2026-12-17 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `2a010d0ccdff` · [字段定义](../../DATASET.md)*

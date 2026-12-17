@@ -42,12 +42,12 @@ JetSeg 是一个面向低功耗 GPU 嵌入式设备（如 Jetson AGX Xavier）�
 ```mermaid
 xychart-beta
     title "mmontielpz/jetseg 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-17 26 → 2026-12-16 26（+0）
+2026-11-18 26 → 2026-12-17 26（+0）
 
 
 ---

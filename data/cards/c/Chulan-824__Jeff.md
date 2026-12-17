@@ -41,6 +41,18 @@ Jeff 是一个 macOS 菜单栏应用，支持划词（⌥D）、框选截图（�
 > L37: 1. 从菜单栏打开“设置”中的“服务”，填写 Base URL、模型名称和 API Key。可使用 DeepSeek、OpenAI 或其他兼容 Chat Completions 流式接口的服务。
 > L89: 应用内置原有人情世故资料，以及 `workplace-communication` 和 `tizhi-skill` 的沟通参考资料，按所选场景组合使用。机关、事业单位、国企的专属资料仅在明确选择该场景时加入。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Chulan-824/Jeff 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b6d324db43fd` · [字段定义](../../DATASET.md)*

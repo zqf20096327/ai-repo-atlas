@@ -45,13 +45,13 @@ Milvus 官方 C# SDK，包含 V1（Milvus.Client，维护模式）与 V2（Milvu
 
 ```mermaid
 xychart-beta
-    title "milvus-io/milvus-sdk-csharp 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    title "milvus-io/milvus-sdk-csharp 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-16", "2026-12-17"]
     y-axis "stars" 138 --> 142
-    line [139, 140, 141]
+    line [139, 140, 141, 141]
 ```
 
-2026-11-17 139 → 2026-12-16 141（+2）
+2026-11-18 139 → 2026-12-17 141（+2）
 
 
 ---

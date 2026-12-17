@@ -2,9 +2,9 @@
 
 ⭐ 244 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
-**兼容 OpenAI/Anthropic 协议的推理网关与路由器**
+**面向开发者的 OpenAI/Anthropic 兼容推理网关与路由器**
 
-以单一网关统一接入多个模型与提供商：客户端通过 OpenAI Chat Completions、Responses 或 Anthropic Messages 协议连接，支持跨协议路由、提供商优先级排序与可重试故障回退，路由策略保存在用户自有文件中并需显式发布生效。以 Rust 编写的独立 CLI/服务形式分发，提供 GitHub Releases 安装包，默认监听 127.0.0.1:4356；另含可选的 BRO 本地 harness 与 Agent Skill 辅助安装。托管凭据获取与账号管理不在 OSS 可执行文件内提供。
+以 Rust 编写的独立网关服务：运行一个网关即可接入多个模型与 provider，客户端通过 OpenAI Chat Completions、Responses 或 Anthropic Messages 三种协议连接，支持跨协议路由与按优先级的 provider 回退，路由策略以文件形式保存、显式发布。通过 GitHub Releases 提供各平台独立二进制，也可用 cargo 从源码构建。提供 CLI 发起请求、模型选择器、可选 MCP 上游工具与独立的 BRO 本地 harness。托管云端凭证获取不随开源版本分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个网关同时暴露 OpenAI Chat Completions/Responses 与 Anthropic Messages 端点
-- 跨协议路由与提供商优先级回退
-- 路由策略文件可审查 diff、显式发布生效
-- 提供 /bitrouter Agent Skill 供编码代理辅助安装配置
+- OpenAI 与 Anthropic 协议兼容，一个网关服务多种客户端 SDK
+- 跨协议路由与基于优先级的 provider 回退
+- 路由策略保存在用户自己的文件中，需显式发布生效
+- 提供 /bitrouter Agent Skill 与 npx 安装方式辅助配置
 
 ## 适用场景
 
-- 统一接入多个模型提供商并按优先级自动回退
-- 让现有 OpenAI/Anthropic SDK 客户端不改代码切换后端
-- 用策略文件集中管理 agent 请求的模型选择
+- 在本地统一接入多个 provider 的 API key 并做回退路由
+- 让现有 OpenAI/Anthropic SDK 客户端通过同一网关切换模型
+- 按策略文件做可审查的模型路由与成本控制
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L8: **OpenAI- and Anthropic-compatible inference gateway & router.**
 > L10: Run one gateway for your models and providers. Connect existing clients through
-> L12: routing, provider fallback, and inspectable routing policies.
+> L97: - **OpenAI and Anthropic compatibility** — expose Chat Completions, Responses,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bitrouter/bitrouter 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-17"]
     y-axis "stars" 238 --> 245
     line [239, 240, 242, 243, 244, 244]
 ```
 
-2026-11-17 239 → 2026-12-16 244（+5）
+2026-11-18 239 → 2026-12-17 244（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `2e9962ad8253` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `42d5077c5c89` · [字段定义](../../DATASET.md)*

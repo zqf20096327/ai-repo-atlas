@@ -46,12 +46,12 @@ turboagents 是一个 Python 包，提供 TurboQuant 风格的 KV-cache 与向�
 ```mermaid
 xychart-beta
     title "SuperagenticAI/turboagents 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-17 11 → 2026-12-16 11（+0）
+2026-11-18 11 → 2026-12-17 11（+0）
 
 
 ---

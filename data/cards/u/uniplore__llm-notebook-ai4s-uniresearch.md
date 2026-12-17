@@ -42,6 +42,18 @@ UniResearch 是一个面向研究者与研究生团队的学术科研平台，�
 > L146: - 📄 **One paper in, one-page review out** — method, findings and limitations at a glance
 > L201: - 💻 **Tell AI what you want to analyze** — it generates executable code
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uniplore/llm-notebook-ai4s-uniresearch 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-16 13 → 2026-12-17 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b4df25af5b6e` · [字段定义](../../DATASET.md)*

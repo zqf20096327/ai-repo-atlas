@@ -45,12 +45,12 @@ ICLR 2026 论文 The Curious Case of In-Training Compression of State Space Mode
 ```mermaid
 xychart-beta
     title "camail-official/compressm 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-17 35 → 2026-12-16 35（+0）
+2026-11-18 35 → 2026-12-17 35（+0）
 
 
 ---

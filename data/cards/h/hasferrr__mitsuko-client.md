@@ -42,6 +42,18 @@ Mitsuko 的前端客户端（另有独立后端仓库），与后端配合提供
 > L27: - **Custom model integration** (OpenAI-compatible APIs)
 > L143: - **Framework**: Next.js 16 (App Router) with React 19
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hasferrr/mitsuko-client 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0f0df6640056` · [字段定义](../../DATASET.md)*

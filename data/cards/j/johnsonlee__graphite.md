@@ -45,13 +45,13 @@ Graphite 从 JVM 字节码、编译后的 JavaScript 产物和 Swift/Objective-C
 
 ```mermaid
 xychart-beta
-    title "johnsonlee/graphite 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-16"]
-    y-axis "stars" 76 --> 81
-    line [77, 78, 79, 80, 80]
+    title "johnsonlee/graphite 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-03", "2026-12-17"]
+    y-axis "stars" 77 --> 81
+    line [78, 79, 80, 80]
 ```
 
-2026-11-17 77 → 2026-12-16 80（+3）
+2026-11-18 78 → 2026-12-17 80（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Docling Java 提供 Java 语言的 API，用于使用 Docling 进行文档解析
 
 ```mermaid
 xychart-beta
-    title "docling-project/docling-java 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-03", "2026-12-16"]
+    title "docling-project/docling-java 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-03", "2026-12-16", "2026-12-17"]
     y-axis "stars" 143 --> 146
-    line [144, 145, 144]
+    line [144, 145, 144, 144]
 ```
 
-2026-11-17 144 → 2026-12-16 144（+0）
+2026-11-18 144 → 2026-12-17 144（+0）
 
 
 ---

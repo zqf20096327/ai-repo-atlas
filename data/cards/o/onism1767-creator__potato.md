@@ -45,13 +45,13 @@ Potato 向 Claude、ChatGPT、Gemini、Perplexity、Grok 等 5 个引擎的 27 �
 
 ```mermaid
 xychart-beta
-    title "onism1767-creator/potato 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "onism1767-creator/potato 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 149 --> 165
-    line [164, 150]
+    line [164, 150, 150]
 ```
 
-2026-11-17 164 → 2026-12-16 150（-14）
+2026-11-18 164 → 2026-12-17 150（-14）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Character LoRAs for LTX-Video 2.5, LTX-Video 2.3 and Wan 2.1 that turn a line of text into a video of Manish saying
 > L63: ## Reproducing the pipeline
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manishkatel/Digital-Twin-LoRA 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-16 4 → 2026-12-17 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f929a46d59b7` · [字段定义](../../DATASET.md)*

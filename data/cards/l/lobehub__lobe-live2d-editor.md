@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lobehub/lobe-live2d-editor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 76 --> 81
-    line [77, 80]
+    title "lobehub/lobe-live2d-editor 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 76 --> 83
+    line [77, 80, 82]
 ```
 
-2026-12-14 77 → 2026-12-16 80（+3）
+2026-12-14 77 → 2026-12-17 82（+5）
 
 
 ---

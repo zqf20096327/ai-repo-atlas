@@ -2,9 +2,9 @@
 
 ⭐ 404 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
-**把闲置 Android 手机变成远程 MCP 服务器供 AI agent 操作**
+**把备用 Android 手机变成远程 MCP 服务器供 AI agent 使用**
 
-一个 Android 应用（APK），在手机本机运行 MCP 服务器，通过 Streamable HTTP 与 OAuth 2.0 暴露接口，让远程 agent 读取屏幕（Accessibility 树与截图）、操作应用、读取通知并使用通知内联回复。内嵌 Tailscale Funnel 提供公网或仅 tailnet 的 HTTPS 端点，TLS 在手机上终结。提供 13 个 MCP 工具、六位配对码授权、Sensitive App Guard 屏蔽银行/密码管理类应用、可选通知 webhook。要求 Android 9+ arm64 备用手机与支持远程 MCP 的客户端。
+DroidPod 以单个 APK 的形式在 Android 手机本机运行 MCP 服务器（Streamable HTTP + OAuth 2.0），使远程 agent 能够打开原生应用、读取屏幕内容、回复通知，无需电脑与 root。授权依赖 Accessibility 与通知权限，通过 Tailscale 提供网络入口，内置 Sensitive App Guard、活动记录与 Pause/Revoke 控制开关。要求 Android 9+ 的 ARM 设备，无法解锁屏幕锁，部分厂商对后台服务有限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手机本机运行 MCP 服务器，无需 PC 与 root，HTTPS+OAuth 2.0 远程连接
-- agent 可读取屏幕树/截图、打开应用、回复通知（13 个 MCP 工具）
-- 六位配对码授权与 Sensitive App Guard 默认屏蔽银行/认证类应用
-- 内嵌 Tailscale Funnel，支持 Public Funnel 与 Tailnet Only 两种暴露模式
+- 单 APK 在手机本机运行 MCP 服务器，提供 20 个工具
+- OAuth 2.0 配对（六位配对码）与 Tailscale 网络接入
+- Sensitive App Guard 默认拦截银行/认证/密码管理类应用
+- 通知 webhook 可将选定应用的新提醒转发到自有端点
 
 ## 适用场景
 
-- 让远程 agent 帮我读通知、总结错过消息并代为回复
-- 让 agent 在手机上查找预订信息并发到聊天应用
-- 外出时用手机充当 agent 的实体操作端
+- 让 AI agent 代为读取并汇总错过的手机通知
+- 通过对话让 agent 在手机上跨应用查找并发送信息
+- 自建通知 webhook 驱动的事件式工作流
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L13: Turn a spare Android phone into a remote MCP server. Your agent can open native apps,
 > L11:  MCP Streamable HTTP + OAuth 2.0
-> L40: DroidPod runs the MCP server on the phone itself. You can leave the phone on Wi-Fi
+> L13: Turn a spare Android phone into a remote MCP server. Your agent can open native apps,
+> L141: |MCP tools|All 20 tools, selectors, list reading, scripts, screen trees, action results and safety checks|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HyunSeob/droidpod 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 0 --> 325
-    line [17, 196, 297]
+    title "HyunSeob/droidpod 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 0 --> 442
+    line [17, 196, 297, 404]
 ```
 
-2026-12-14 17 → 2026-12-16 297（+280）
+2026-12-14 17 → 2026-12-17 404（+387）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0c36b05dbfc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8a66fe7df70d` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L58: You end up with your own chat page at `http://<your-phone>:8080`, plus an OpenAI-compatible address at
 > L70: - An Android phone from about 2019 on, with 10 GB of RAM or more and about 30 GB free. 12 GB of RAM gets you the No
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "off-grid-ai/qwen4-phone 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 48 --> 54
+    line [49, 53]
+```
+
+2026-12-16 49 → 2026-12-17 53（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `845e5f56d261` · [字段定义](../../DATASET.md)*

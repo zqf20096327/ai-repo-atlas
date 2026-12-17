@@ -41,6 +41,18 @@ Next.js 15.5 全栈应用，模拟技术、行为与架构面试：解析用户�
 > L29: Conquer is built to bridge the gap between solving coding exercises (e.g., LeetCode) and passing actual engineering
 > L83: * **Inference Provider**: Groq Cloud for low-latency AI inference, with fallbacks to Google Gemini.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chavaliadi/conquer 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-16 13 → 2026-12-17 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `799d61b2fae5` · [字段定义](../../DATASET.md)*

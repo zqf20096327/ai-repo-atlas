@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 31 --> 42
-    line [32, 34, 36, 41]
+    title "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 31 --> 48
+    line [32, 34, 36, 41, 47]
 ```
 
-2026-12-12 32 → 2026-12-16 41（+9）
+2026-12-12 32 → 2026-12-17 47（+15）
 
 
 ---

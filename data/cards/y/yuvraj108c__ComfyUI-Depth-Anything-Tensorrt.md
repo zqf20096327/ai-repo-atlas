@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Depth-Anything-Tensorrt 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 135 --> 137
     line [136, 136]
 ```
 
-2026-11-17 136 → 2026-12-16 136（+0）
+2026-11-18 136 → 2026-12-17 136（+0）
 
 
 ---

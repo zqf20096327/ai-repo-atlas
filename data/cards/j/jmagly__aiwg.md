@@ -1,10 +1,10 @@
 # jmagly/aiwg
 
-⭐ 237 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jmagly/aiwg) · [官网](https://aiwg.io) · 个人维护
+⭐ 237 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jmagly/aiwg) · [官网](https://aiwg.io) · 组织维护
 
-**为既有 AI 编码工具提供可复用项目上下文与专家工作流**
+**为已有 AI 编程工具提供可复用项目上下文与专家工作流的框架**
 
-AIWG 是一个面向已有 AI 编码助手的部署层 CLI（npm 包）：把以 Markdown/YAML 编写的 agents、skills、rules、templates 等资产，按 19 个具名 provider 各自读取的路径复制部署，实现单一事实来源跨工具复用。内置项目工件持久化（.aiwg/）、后台编排、工件索引、成本遥测、健康诊断（aiwg doctor），以及 Jev 决策分流等可选能力；支持项目级、用户镜像与全局三种部署范围，可搭配自托管的 Agentic Sandbox 执行器。
+AIWG 以 agents、skills、rules、templates 等资产形式为 AI 编程助手提供项目上下文与专家流程（如安全审计、测试架构），通过 `aiwg use` 将 Markdown/YAML 源文件部署到各 provider 读取的路径，一套源适配 19 个命名集成加一个 generic 适配器。支持项目级、用户级镜像和全局三种部署范围，`.aiwg/` 目录持久化跨会话工件；另提供可选的 Cockpit 与自托管 Agentic Sandbox 隔离执行器，以及需显式 opt-in 的 Jev 决策卸载。通过 npm 全局安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ AIWG 是一个面向已有 AI 编码助手的部署层 CLI（npm 包）：把以
 
 ## 能力要点
 
-- 单一事实来源部署到 19 个具名 provider 集成路径
-- Agents/Skills/Commands/Rules/Behaviors/Templates 六类可编辑构建块
-- 项目工件记忆 .aiwg/ 支持跨会话延续决策
-- 三种部署范围：project/user 镜像/global bootstrap
+- 一套源文件部署到 19 个命名 provider 集成，另有 generic 适配器输出可移植文件
+- Agents/Skills/Commands/Rules/Behaviors/Templates 六类构建块，工件经 .aiwg/ 跨会话延续
+- Primary Author → Reviewers → Synthesizer → Approval → Archive 的多角色评审流程
+- 可选 Cockpit + 自托管 Docker/KVM 沙箱执行器，带审计与控制路径验证
 
 ## 适用场景
 
-- 让 Claude Code 与 Cursor 共享同一套项目规范与工作流
-- 在编码项目中运行安全审查、测试架构等多角色评审流程
-- 将带边界约束的 LLM 决策分流以节省 token（Jev，需显式 opt-in）
-- 为多仓库工作区建立可共享的用户级指令
+- 让 Claude Code/Codex 等助手遵循团队的安全评审与测试流程
+- 多个项目共享同一套 agent 指令与项目约定
+- 为长期运行的 agent 搭建自托管的隔离执行环境
 
 ## 场景标签
 
-`多智能体` `提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: **Reusable project context and specialist workflows for the AI tools you already use.**
-> L164: instructions to your provider: `aiwg use` copies markdown and YAML source files into the paths each provider reads
-> L168: Around that core, AIWG ships agent-facing utilities for work that benefits from additional structure: persistent
+> L165: instructions to your provider: `aiwg use` copies markdown and YAML source files into the paths each provider reads
+> L166: one source of truth works across 19 named provider integrations. A twentieth `generic` adapter emits portable file
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jmagly/aiwg 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-22", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-17"]
     y-axis "stars" 229 --> 238
     line [230, 232, 233, 232, 233, 234, 235, 237, 237]
 ```
 
-2026-11-17 230 → 2026-12-16 237（+7）
+2026-11-18 230 → 2026-12-17 237（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `76363900efce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a9910d32feb6` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L15: The skills are meant for researchers who need to describe a text, or a group of texts, systematically, matching eac
 > L33: **The simplest way:** drag the `.zip` into a chat window with Claude, GPT, Gemini or another model and type: 'Insta
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Halfofthesky/reading-protocolized 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `78c99d2beaf9` · [字段定义](../../DATASET.md)*

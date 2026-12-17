@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ebimsv/Facial_Age_estimation_PyTorch 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    title "Ebimsv/Facial_Age_estimation_PyTorch 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 88 --> 91
+    line [89, 90]
 ```
 
-2026-11-17 88 → 2026-12-16 89（+1）
+2026-11-18 89 → 2026-12-17 90（+1）
 
 
 ---

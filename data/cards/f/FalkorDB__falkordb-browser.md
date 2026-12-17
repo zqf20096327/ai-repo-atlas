@@ -46,13 +46,13 @@ FalkorDB 的官方 Web 界面：连接数据库后可编写 Cypher 查询，结�
 
 ```mermaid
 xychart-beta
-    title "FalkorDB/falkordb-browser 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 137 --> 140
-    line [138, 139, 139]
+    title "FalkorDB/falkordb-browser 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 138 --> 140
+    line [139, 139]
 ```
 
-2026-11-17 138 → 2026-12-16 139（+1）
+2026-11-18 139 → 2026-12-17 139（+0）
 
 
 ---

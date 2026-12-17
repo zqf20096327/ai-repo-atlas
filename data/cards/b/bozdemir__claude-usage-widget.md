@@ -42,6 +42,18 @@
 > L65: - 5-hour session and weekly utilization from Claude Code's `/api/oauth/usage` endpoint, the data the claude.ai usag
 > L88: - Webhooks to Slack, Discord or any URL on thresholds, daily reports, anomalies, budget projections and burn alerts
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bozdemir/claude-usage-widget 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 87 --> 91
+    line [88, 90]
+```
+
+2026-12-16 88 → 2026-12-17 90（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a6206304b919` · [字段定义](../../DATASET.md)*

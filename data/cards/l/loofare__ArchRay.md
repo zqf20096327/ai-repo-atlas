@@ -44,13 +44,13 @@ ArchRay 以技能/命令形式装入 Claude Code、Cursor、Codex、Pi、Antigra
 
 ```mermaid
 xychart-beta
-    title "loofare/ArchRay 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-16"]
+    title "loofare/ArchRay 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-28 3 → 2026-12-16 5（+2）
+2026-11-28 3 → 2026-12-17 5（+2）
 
 
 ---

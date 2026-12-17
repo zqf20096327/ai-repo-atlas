@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JingHao-Leon/blue-whale-voice-agent 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-02", "2026-12-16"]
+    title "JingHao-Leon/blue-whale-voice-agent 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-16", "2026-12-17"]
     y-axis "stars" 52 --> 58
-    line [56, 57, 53]
+    line [56, 57, 53, 53]
 ```
 
-2026-11-17 56 → 2026-12-16 53（-3）
+2026-11-18 56 → 2026-12-17 53（-3）
 
 
 ---

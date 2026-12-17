@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    title "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 26 --> 92
-    line [31, 44, 52, 63, 65, 81, 87, 83]
+    line [31, 44, 52, 63, 65, 81, 87, 83, 82]
 ```
 
-2026-12-03 31 → 2026-12-16 83（+52）
+2026-12-03 31 → 2026-12-17 82（+51）
 
 
 ---

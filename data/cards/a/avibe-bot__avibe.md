@@ -1,10 +1,10 @@
 # avibe-bot/avibe
 
-⭐ 661 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/avibe-bot/avibe) · [官网](https://avibe.bot) · 组织维护 · 中文 README
+⭐ 661 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/avibe-bot/avibe) · [官网](https://avibe.bot) · 个人维护 · 中文 README
 
-**本地优先的个人 AI 伙伴操作系统，Mac/Win/iPhone/CLI 运行**
+**本地优先的 Agent OS：让个人电脑承载常驻 AI 伙伴**
 
-把用户自己的电脑变成 AI 伙伴的运行环境：内置 Vibey 伙伴，具备长期记忆、定时与后台任务、文件操作、网页监控，输出可分享的 Show Page；文件与密钥留在本机，Vault 机制让 Agent 使用密码但不接触明文。提供 Mac/Windows 桌面应用、iOS beta（TestFlight）与 Linux/服务器的 vibe 命令行。模型经订阅登录或 API key 接入，可并行运行 Claude Code、Codex、OpenCode 等编码代理，支持 Skill 与 MCP 扩展，MIT 开源。
+将 Mac/PC 变为 AI 伙伴运行环境的本地优先 Agent OS：内置伙伴 Vibey 可记忆任务、调度后台工作、操作本地文件并主动回报。提供 Mac/Windows 桌面应用、iPhone beta 应用与 Linux 命令行安装。模型接入依赖用户已有的 Claude/ChatGPT 订阅或 API key；机器人可委托 Claude Code、Codex、OpenCode 等编码代理执行任务。Vault 机制向代理交付密钥但不展示值。需电脑保持开机，本地模型仅以兼容主流服务格式的方式接入。
 
 ## 筛选速览
 
@@ -16,43 +16,42 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 Vibey AI 伙伴，含长期记忆与自设日程的后台任务
-- Vault 机制：Agent 按名取用密钥，签名类密钥仅返回签名结果
-- 官方支持并行运行 Claude Code/Codex/OpenCode/Antigravity CLI
-- 多端触达：桌面、iPhone、浏览器、Slack/Discord/Telegram/微信/Lark
+- 内置伙伴 Vibey 开箱即用，具备长期记忆与定时/后台任务能力
+- Vault 机制：代理按名取用密码/密钥但看不到值
+- 官方 Claude Code、Codex、OpenCode、Antigravity CLI 可原样并置运行
+- 可通过 Slack/Discord/Telegram/微信/Lark 等聊天应用接入
 
 ## 适用场景
 
-- 让 AI 伙伴在本机上整理文件、监控网页变化并主动汇报
-- 用已有 Claude/ChatGPT 订阅驱动个人助理与编码代理协作
-- 通过手机或聊天应用远程查看和控制家中电脑上的 Agent
+- 让 AI 代理在本地整理文件、监控网页变化并定时汇报
+- 通过手机或聊天应用远程查看和指令家中的 AI 任务
+- 让 Vibey 调度 Claude Code/Codex 协作完成编码工作
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`Agent 记忆` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Avibe is the local-first Agent OS: it turns your own Mac or PC into a home for AI partners, where they live and work
-> L33: - **"Have Claude Code build this, have Codex review it, and tell me when it is ready."** If you write software, Vib
-> L97: On long work, Vibey keeps hold of what you asked for and why. Long conversations force any AI to shorten what it re
+> L187: **Bring your coding agents.** The official Claude Code, Codex, OpenCode, and Antigravity CLIs run unchanged next t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "avibe-bot/avibe 星数(近 14 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 640 --> 661
-    line [641, 642, 644, 645, 647, 652, 654, 655, 656, 657, 660, 659, 660, 660]
+    title "avibe-bot/avibe 星数(近 13 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 641 --> 662
+    line [642, 644, 645, 647, 652, 654, 655, 656, 657, 660, 659, 660, 661]
 ```
 
-2026-11-17 641 → 2026-12-16 660（+19）
+2026-11-18 642 → 2026-12-17 661（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `814973080289` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0c2d0b3e9338` · [字段定义](../../DATASET.md)*

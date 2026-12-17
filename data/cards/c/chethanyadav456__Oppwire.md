@@ -40,6 +40,18 @@
 > L12: Oppwire is a self-hosted desktop app that reads your social feeds and turns them into a categorised, prioritised st
 > L36: - Local backend (FastAPI + SQLite) that ingests posts and classifies them as opportunity, event, concept, news or n
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chethanyadav456/Oppwire 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-16 9 → 2026-12-17 10（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `140024852522` · [字段定义](../../DATASET.md)*

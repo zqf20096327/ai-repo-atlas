@@ -43,13 +43,13 @@ STMicroelectronics 维护的仓库，为 MEMS 传感器内置的机器学习核�
 
 ```mermaid
 xychart-beta
-    title "STMicroelectronics/st-mems-machine-learning-core 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    title "STMicroelectronics/st-mems-machine-learning-core 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-13", "2026-12-17"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-17 30 → 2026-12-16 33（+3）
+2026-11-18 31 → 2026-12-17 33（+2）
 
 
 ---

@@ -41,6 +41,18 @@ DesignGurus.io 维护的《Grokking the AI System Design Interview》课程免�
 > L97: All 27 live in building-blocks/. The rest cover drift and retraining, model rollout, two-tower retrieval, grounding
 > L101: Twenty walkthroughs, each at the level of approach, key decisions, and trade-offs, using the seven steps. Full cat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "design-gurus/grokking-ai-system-design 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `62604930915a` · [字段定义](../../DATASET.md)*

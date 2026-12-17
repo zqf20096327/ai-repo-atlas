@@ -42,6 +42,18 @@
 > L4: Talk or type. It sees your screen, moves the mouse, clicks, types, talks back, and shows you what it is doing.
 > L197: |**Agent loop**|about a second per step|multi-step tasks: “reply to Sam”, “rename these files”|any chat model (vis
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rikinshah787/open-skydive 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 18
+    line [5, 17]
+```
+
+2026-12-16 5 → 2026-12-17 17（+12）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e826aaf8ca95` · [字段定义](../../DATASET.md)*

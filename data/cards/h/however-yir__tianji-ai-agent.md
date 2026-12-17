@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "however-yir/tianji-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "however-yir/tianji-ai-agent 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 44 --> 48
-    line [47, 45]
+    line [47, 45, 45]
 ```
 
-2026-11-17 47 → 2026-12-16 45（-2）
+2026-11-18 47 → 2026-12-17 45（-2）
 
 
 ---

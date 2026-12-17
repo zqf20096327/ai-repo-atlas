@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SihyeonJeon/why-was-fable-banned 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
+    title "SihyeonJeon/why-was-fable-banned 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-06", "2026-12-16", "2026-12-17"]
     y-axis "stars" 47 --> 50
-    line [48, 49, 48]
+    line [48, 49, 48, 48]
 ```
 
-2026-11-17 48 → 2026-12-16 48（+0）
+2026-11-18 48 → 2026-12-17 48（+0）
 
 
 ---

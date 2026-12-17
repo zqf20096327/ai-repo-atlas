@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tianma-if/leeef-reader 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 35 --> 48
-    line [36, 47]
+    title "tianma-if/leeef-reader 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 35 --> 53
+    line [36, 47, 52]
 ```
 
-2026-12-14 36 → 2026-12-16 47（+11）
+2026-12-14 36 → 2026-12-17 52（+16）
 
 
 ---

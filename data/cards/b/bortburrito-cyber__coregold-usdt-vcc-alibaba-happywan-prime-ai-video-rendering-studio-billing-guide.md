@@ -40,6 +40,18 @@
 > L10: Producing commercial AI videos, social ads, or localized short dramas involves stacking multiple international tool
 > L48: 1. Click **Apply for Card** in the left menu and choose a **Team Plan** or **Individual Plan** (such as Diamond Pla
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-12-16 12 → 2026-12-17 15（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6b180db2be0f` · [字段定义](../../DATASET.md)*

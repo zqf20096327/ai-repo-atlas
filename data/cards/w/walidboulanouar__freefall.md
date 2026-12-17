@@ -41,6 +41,18 @@
 > L11: Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRou
 > L76: - **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Stu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "walidboulanouar/freefall 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 681 --> 11436
+    line [1577, 10540]
+```
+
+2026-12-16 1,577 → 2026-12-17 10,540（+8,963）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `03474671132f` · [字段定义](../../DATASET.md)*

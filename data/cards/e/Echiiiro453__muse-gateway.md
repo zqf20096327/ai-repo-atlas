@@ -41,6 +41,18 @@
 > L23: |OpenAI-compatible API|`POST /v1/chat/completions` (stream + JSON), `GET /v1/models`|
 > L25: |Native tool calling|Model invokes tools through the daemon's `device_commands` / `client.invoke` protocol — no pro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Echiiiro453/muse-gateway 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-16 4 → 2026-12-17 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `14cf2cf6a9e0` · [字段定义](../../DATASET.md)*

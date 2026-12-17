@@ -2,9 +2,9 @@
 
 ⭐ 21,816 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AI4Finance-Foundation/FinGPT) · [官网](https://fingpt.io) · 组织维护
 
-**面向金融场景的开源金融大语言模型项目**
+**开源金融大语言模型项目：面向研究者的金融 LLM 微调与应用**
 
-由 AI4Finance Foundation 维护的开源金融大语言模型项目，提供基于 Llama2、ChatGLM2、Falcon、Bloom 等基座模型经 LoRA 微调的金融模型，覆盖金融情感分析、关系抽取、命名实体识别、金融问答与股价走势预测（FinGPT-Forecaster）等任务；配套发布指令微调数据集与 Benchmark。模型托管在 HuggingFace，支持在单张 RTX 3090 上以 8bit/QLoRA 微调，也提供云端 API 推理路径与 Replit 运行指引。
+由 AI4Finance Foundation 维护的金融大语言模型项目，提供在金融新闻、推文等数据上以 LoRA 微调的多任务模型（情感分析、关系抽取、NER、金融问答等），模型与指令微调数据集发布在 Hugging Face。核心机制是轻量化适配：在单张 RTX 3090 上用 LoRA/QLoRA 微调，替代整模型重训；另含 FinGPT-Forecaster 股价走势预测 Demo。限制：Forecaster 目前基于美股 DOW 30 数据，其他市场需自行收集数据并微调。
 
 ## 筛选速览
 
@@ -14,7 +14,7 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
@@ -27,39 +27,40 @@
 
 ## 能力要点
 
-- 提供多任务金融 LLM（llama2/falcon/bloom/mpt/chatglm2/qwen 基座 LoRA 微调）
-- 发布金融指令微调数据集（情感分析、关系抽取、NER、QA 等 6 类）
-- FinGPT-Forecaster 提供股票走势预测的 HuggingFace Space 演示
-- 支持 LoRA/8bit/QLoRA 在单张 RTX 3090 上微调
+- 提供情感分析、关系抽取、NER、金融问答等多任务微调模型与指令数据集
+- LoRA/QLoRA 轻量微调，README 给出单张 RTX 3090 上的训练成本数据
+- FinGPT-Forecaster 提供下周股价走势预测的 HuggingFace Space Demo
+- 声明五层全栈框架：数据源、数据工程、LLM、任务、应用
 
 ## 适用场景
 
 - 对金融新闻和推文做情感分析
-- 预测个股未来一周的价格走势
-- 训练自己的金融领域微调模型
-- 复现金融 LLM 基准测试结果
+- 用自己的目标市场数据微调金融 LLM
+- 输入 ticker 获取公司分析与下周股价走势预测
+- 获取金融领域指令微调数据集训练自己的模型
 
 ## 场景标签
 
-`金融量化` `微调` `模型评测` · 领域:评测与运维
+`金融量化` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L22: FinGPT is an open-source financial large language model project developed and maintained by the AI4Finance Foundati
-> L111:  * FinGPT v3 series are LLMs finetuned with the LoRA method on the News and Tweets sentiment analysis dataset whic
+> L20: FinGPT is committed to democratizing financial intelligence through open-source large language models, empowering r
+> L117:  * What's new: **Best trainable and inferable FinGPT for sentiment analysis on a single RTX 3090, which is even be
+> L191: ### FinGPT embraces a full-stack framework for FinLLMs with five layers:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AI4Finance-Foundation/FinGPT 星数(近 25 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 21558 --> 21835
-    line [21581, 21586, 21592, 21594, 21595, 21649, 21681, 21695, 21713, 21724, 21730, 21732, 21741, 21747, 21752, 21757, 21761, 21767, 21773, 21775, 21794, 21798, 21800, 21809, 21812]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 21563 --> 21839
+    line [21586, 21592, 21594, 21595, 21649, 21681, 21695, 21713, 21724, 21730, 21732, 21741, 21747, 21752, 21757, 21761, 21767, 21773, 21775, 21794, 21798, 21800, 21809, 21812, 21816]
 ```
 
-2026-11-17 21,581 → 2026-12-16 21,812（+231）
+2026-11-18 21,586 → 2026-12-17 21,816（+230）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `0d089fcb3cb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `931f548375ab` · [字段定义](../../DATASET.md)*

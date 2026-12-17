@@ -41,6 +41,18 @@ LIA 是一个调查日志文件并生成带原始记录引用报告的 AI Agent�
 > L3: LIA is an AI agent that investigates log files and produces reports with citations to the original records. It can r
 > L133: The model chooses which logs to examine, tests explanations, and writes the report. Pi Coding Agent runs the conve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sumeshi/lia 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
+```
+
+2026-12-16 13 → 2026-12-17 15（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `22a8aa496eac` · [字段定义](../../DATASET.md)*

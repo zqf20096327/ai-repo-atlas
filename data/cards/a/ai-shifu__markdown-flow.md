@@ -45,13 +45,13 @@ MarkdownFlow 是对标准 Markdown 的扩展，作者撰写提示词而非静态
 
 ```mermaid
 xychart-beta
-    title "ai-shifu/markdown-flow 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    title "ai-shifu/markdown-flow 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-16", "2026-12-17"]
     y-axis "stars" 85 --> 88
-    line [86, 87, 86]
+    line [86, 87, 86, 86]
 ```
 
-2026-11-17 86 → 2026-12-16 86（+0）
+2026-11-18 86 → 2026-12-17 86（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: **Trace Java AI applications in Langfuse with OpenTelemetry.** Follow tool and model calls in one
 > L15: |Spring AI or LangChain4j in Spring Boot|Spring Boot starter for automatic tracing of supported model beans|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChoMinGi/langfuse-otel-java 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2614e5c3ec62` · [字段定义](../../DATASET.md)*

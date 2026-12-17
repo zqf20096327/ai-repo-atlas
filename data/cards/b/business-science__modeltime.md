@@ -45,13 +45,13 @@ R 包，为时间序列建模与预测提供统一基础设施：在 tidymodels 
 
 ```mermaid
 xychart-beta
-    title "business-science/modeltime 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 584 --> 587
-    line [585, 586, 586]
+    title "business-science/modeltime 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 585 --> 587
+    line [586, 586]
 ```
 
-2026-11-17 585 → 2026-12-16 586（+1）
+2026-11-18 586 → 2026-12-17 586（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "smallchristy123/mcmeal-compass 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "smallchristy123/mcmeal-compass 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 117 --> 122
-    line [121, 118]
+    line [121, 118, 118]
 ```
 
-2026-11-17 121 → 2026-12-16 118（-3）
+2026-11-18 121 → 2026-12-17 118（-3）
 
 
 ---

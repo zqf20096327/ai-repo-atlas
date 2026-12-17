@@ -45,13 +45,13 @@ Go 编写的单文件静态二进制 CLI：发送 URL 经 DoubleCrawl 服务端�
 
 ```mermaid
 xychart-beta
-    title "DoubleData/doublecrawl-cli 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-03", "2026-12-09", "2026-12-16"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "DoubleData/doublecrawl-cli 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-03", "2026-12-09", "2026-12-17"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8, 8]
 ```
 
-2026-11-17 5 → 2026-12-16 8（+3）
+2026-11-18 6 → 2026-12-17 8（+2）
 
 
 ---

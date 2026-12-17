@@ -44,13 +44,13 @@ RecTools 是用于构建推荐系统的 Python 库，面向推荐系统开发与
 
 ```mermaid
 xychart-beta
-    title "MTSWebServices/RecTools 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "MTSWebServices/RecTools 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 459 --> 462
-    line [460, 461]
+    line [460, 461, 461]
 ```
 
-2026-11-17 460 → 2026-12-16 461（+1）
+2026-11-18 460 → 2026-12-17 461（+1）
 
 
 ---

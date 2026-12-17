@@ -45,12 +45,12 @@ dev-swarm 是一个 Python 包（pip install dev-swarm），提供名为 DevSwar
 ```mermaid
 xychart-beta
     title "kyegomez/dev-swarm 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-17 20 → 2026-12-16 20（+0）
+2026-11-18 20 → 2026-12-17 20（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Simreal 公司运营的机器学习研究 agent 评测基准：60 个任务覆�
 
 ```mermaid
 xychart-beta
-    title "Simreal-AI/Simreal-MLBench 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "Simreal-AI/Simreal-MLBench 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 244 --> 271
-    line [269, 246]
+    line [269, 246, 246]
 ```
 
-2026-11-17 269 → 2026-12-16 246（-23）
+2026-11-18 269 → 2026-12-17 246（-23）
 
 
 ---

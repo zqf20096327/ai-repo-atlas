@@ -46,12 +46,12 @@ SolaraX 从六个渠道（Polymarket、Kalshi、社交、链上治理投票、�
 ```mermaid
 xychart-beta
     title "reunios2024/cortex-sentinel-trading-nexus 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-11-17 125 → 2026-12-16 125（+0）
+2026-11-18 125 → 2026-12-17 125（+0）
 
 
 ---

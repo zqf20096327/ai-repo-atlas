@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lifeidle/qwen4-flash-air-forecast 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    title "lifeidle/qwen4-flash-air-forecast 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-12-14 42 → 2026-12-16 43（+1）
+2026-12-14 42 → 2026-12-17 43（+1）
 
 
 ---

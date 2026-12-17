@@ -40,6 +40,18 @@ README 以上海电气 AI 数据中心电力方案的新闻作为引子，主体
 > L1: # coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide
 > L12: ### 🔍 Deep Dive: 6 Practical Cloud FinOps Tips with CoreGold
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14 --> 19
+    line [15, 18]
+```
+
+2026-12-16 15 → 2026-12-17 18（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5eed669fe54f` · [字段定义](../../DATASET.md)*

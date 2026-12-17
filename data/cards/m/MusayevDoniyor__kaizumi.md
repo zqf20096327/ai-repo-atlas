@@ -43,6 +43,18 @@
 > L42: Kaizumi is not fully offline. Speech, reasoning and screen questions go to the
 > L121: You need Windows 10 or 11, Python 3.11–3.14 and a free Gemini API key from
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MusayevDoniyor/kaizumi 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `7b25c9e7d99e` · [字段定义](../../DATASET.md)*

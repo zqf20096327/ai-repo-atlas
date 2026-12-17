@@ -2,9 +2,9 @@
 
 ⭐ 238 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
-**给 Agent 一个浏览器的浏览器代理：逐条引用页面原文作答**
+**开发者可自托管的浏览器 agent：页面控件驱动、逐句引用出处的任务执行**
 
-fastbrowse 是一个 MIT 许可的浏览器代理工具：把页面索引为可操作控件，由 LLM 按编号指名动作执行；回答中的每条声明引用页面原文并可滚动定位。提交、支付、删除等不可逆操作默认被代码拦截，密钥仅在对应 origin 上输入且模型只见名称。提供 CLI、Python 库、Node/Go SDK、MCP server 与编码代理技能，可驱动本地已登录 Chrome、扩展或 Browser Use Cloud；另提供 fastbrowse Cloud 托管 API 与 Electron 桌面应用。
+以 Python 库、CLI、Node/Go SDK、MCP server 与 Electron 桌面应用形态提供的浏览器 agent：把页面索引为编号控件交给 LLM 选择动作（无可维护选择器），回答中每条声明附页面原文引用与定位链接；提交、支付、删除等不可逆动作与密钥输入由代码门控，支持步骤/时间/金额限额。默认经 OpenRouter 调用模型，也可指向 ollama/lmstudio/vllm 等本地端点免 API key 运行；另有官方托管 Cloud API 可选。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ fastbrowse 是一个 MIT 许可的浏览器代理工具：把页面索引为可�
 
 ## 能力要点
 
-- 页面控件索引化，LLM 只能选择页面上存在的动作
-- 回答中每条声明附带页面原文引用与定位链接
-- 不可逆操作、密钥与花费限额由代码门控
-- 支持 CLI/Python/Node/Go SDK/MCP 多种接口与本地模型端点
+- 页面控件编号索引驱动 LLM 选动作，无需选择器维护
+- 回答每条声明附页面逐字引用与滚动定位链接
+- 不可逆动作与密钥由代码门控，模型仅见密钥名
+- CLI/Python/Node/Go SDK/MCP server/桌面应用多接口
 
 ## 适用场景
 
-- 用自然语言让代理在你的已登录 Chrome 中完成网页任务
-- 需要答案可逐条溯源到页面原文的网页信息提取
-- 在本地/内网模型上运行浏览器代理以保持数据不出网
-- 通过 MCP server 或 SDK 把浏览器能力接入编码代理
+- 让 agent 用自己已登录的 Chrome 完成下单、登录等网页任务
+- 要求答案每句话都能回溯到页面原文的网页信息提取
+- 本地模型端点下不泄漏数据到云端的浏览器自动化
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ fastbrowse 是一个 MIT 许可的浏览器代理工具：把页面索引为可�
 
 ## 证据(README 行号)
 
-> L3: **Give your agent a browser.**
-> L15: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
-> L28: - **One agent, every interface.** A CLI, a Python library, Node and Go SDKs that need no Python, an MCP
+> L5: A browser agent that picks from the controls a page has, cites the page for every claim, and keeps
+> L59: |**Keys and billing**|Bring your own model key (`OPENROUTER_API_KEY`), or point both models at local endpoints with
+> L117: export FASTBROWSE_LLM_PROVIDER=ollama          # or lmstudio, vllm, custom
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agent-labs-dev/fastbrowse 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-17"]
     y-axis "stars" 230 --> 239
     line [231, 232, 234, 235, 236, 237, 238, 238]
 ```
 
-2026-11-17 231 → 2026-12-16 238（+7）
+2026-11-18 231 → 2026-12-17 238（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `f250e363f6f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fae16b96fcb3` · [字段定义](../../DATASET.md)*

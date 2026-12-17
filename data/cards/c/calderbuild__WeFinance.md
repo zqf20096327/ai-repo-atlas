@@ -41,6 +41,18 @@ WeFinance 是一个 AI 个人理财助手：用户拍摄账单照片，GPT-4o Vi
 > L5: > AI personal finance assistant. Take a photo of a bill and a vision LLM turns it into structured transactions, then
 > L23: WeFinance uses GPT-4o Vision to read bills directly, then layers a conversational advisor, explainable investment s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calderbuild/WeFinance 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
+```
+
+2026-12-16 131 → 2026-12-17 131（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `978692c4cf78` · [字段定义](../../DATASET.md)*

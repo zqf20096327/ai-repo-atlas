@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EDvisasa/rtx4070-local-llm-tuning 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "EDvisasa/rtx4070-local-llm-tuning 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-12 3 → 2026-12-16 4（+1）
+2026-12-12 3 → 2026-12-17 5（+2）
 
 
 ---

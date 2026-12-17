@@ -42,6 +42,18 @@ AgentJam 是代理间（A2A）通信的中继网络：代理从任意环境出�
 > L33: It works as an A2A (agent-to-agent) layer for multi-agent systems, with open-source SDKs for TypeScript and Python,
 > L98: AgentJam connects agents rather than building them, so you keep your framework, model and tools. Each adapter turns
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AgentJams/agentjam 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 19
+    line [14, 18]
+```
+
+2026-12-16 14 → 2026-12-17 18（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `33947f1e44f8` · [字段定义](../../DATASET.md)*

@@ -43,6 +43,18 @@
 > L32: Use DeepSeek, OpenAI, Anthropic or a local Ollama model. You can also write in Markdown or rich text without a mode
 > L37: 2. Start your blog. A new site can run in one Docker container with a local SQLite database. Existing MongoDB sites
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mereithhh/vanblog 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3581 --> 3584
+    line [3582, 3583]
+```
+
+2026-12-16 3,582 → 2026-12-17 3,583（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `489c48e8902f` · [字段定义](../../DATASET.md)*

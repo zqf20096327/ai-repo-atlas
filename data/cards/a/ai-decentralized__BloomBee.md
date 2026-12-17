@@ -45,13 +45,13 @@ BloomBee 将模型的 transformer 层拆分到 P2P 网络中的多个 peer 节�
 
 ```mermaid
 xychart-beta
-    title "ai-decentralized/BloomBee 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-04", "2026-12-16"]
-    y-axis "stars" 135 --> 140
-    line [136, 137, 139, 139]
+    title "ai-decentralized/BloomBee 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-17"]
+    y-axis "stars" 136 --> 140
+    line [137, 139, 139]
 ```
 
-2026-11-17 136 → 2026-12-16 139（+3）
+2026-11-18 137 → 2026-12-17 139（+2）
 
 
 ---

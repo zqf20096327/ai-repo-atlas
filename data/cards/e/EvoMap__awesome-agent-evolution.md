@@ -2,9 +2,9 @@
 
 ⭐ 253 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护
 
-**AI Agent 自进化与记忆系统项目的策展清单**
+**AI Agent 自进化与记忆系统的开源项目清单**
 
-以 awesome-list 形式收录 AI Agent 自进化、记忆系统、多智能体协议与开发平台相关的开源项目，按自检分类法（Taxonomy）组织为 Agent Evolution and Self-Improvement、Memory Systems、Agent-to-Agent Protocols、Agent Development Platforms 等章节，每个条目附一句话描述、作者与 star 数。清单由 EvoMap 维护，与 evomap.ai 关联，内容为目录与链接聚合，不提供可运行代码或安装说明。
+按主题分类策展的 awesome 清单，收录 AI Agent 自进化、自我改进、记忆系统、Agent 间协议与开发平台等方向的开源项目，每条附一句话说明、维护者与 star 数；首页以 mermaid 分类图组织条目，由 evomap.ai 维护。清单本身不提供代码或运行时，读者按分类检索相关项目；个别条目注明特殊许可（如 FSL-1.1-ALv2）。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按四层 Taxonomy（单智能体优化/基础设施与协议等）组织条目
-- 覆盖自进化智能体、记忆系统、A2A/MCP 协议与开发平台多个类别
-- 每条目含项目简介、维护者与 star 数
+- 按自进化、记忆系统、Agent 协议、开发平台等类别组织的分类目录
+- 每条项目附一句话说明、作者与 star 数
+- 首页提供 mermaid 分类树
+- 含多个记忆系统专项条目（向量/图/情景/混合）
 
 ## 适用场景
 
-- 为智能体项目选型时查找自进化或记忆方向的候选项目
-- 调研 Agent 记忆系统生态的代表性开源实现
-- 了解 Agent 间通信协议（A2A/MCP）的相关项目
+- 调研 agent 自进化与自我改进方向有哪些开源项目
+- 为 agent 项目选型记忆系统方案
+- 了解 Agent 间通信协议生态
 
 ## 场景标签
 
@@ -38,20 +39,20 @@
 
 > L1: # Awesome Agent Evolution Awesome
 > L3: > AI Agent self-evolution, memory systems, autonomous self-improvement, and the infrastructure that powers them.
-> L5: ## Contents
+> L18: Projects focused on enabling AI agents to evolve, learn, and improve autonomously.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EvoMap/awesome-agent-evolution 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-17"]
     y-axis "stars" 240 --> 254
     line [241, 242, 243, 244, 245, 246, 247, 249, 250, 252, 253, 253]
 ```
 
-2026-11-17 241 → 2026-12-16 253（+12）
+2026-11-18 241 → 2026-12-17 253（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `be2abadfe462` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6e5aa604ce7f` · [字段定义](../../DATASET.md)*

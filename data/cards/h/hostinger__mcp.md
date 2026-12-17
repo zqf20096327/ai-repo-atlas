@@ -46,12 +46,12 @@ Hostinger 官方的 Model Context Protocol 服务器，将 Hostinger API 的 503
 ```mermaid
 xychart-beta
     title "hostinger/mcp 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 181 --> 184
-    line [182, 183, 183]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17"]
+    y-axis "stars" 181 --> 185
+    line [182, 183, 184]
 ```
 
-2026-12-13 182 → 2026-12-16 183（+1）
+2026-12-13 182 → 2026-12-17 184（+2）
 
 
 ---

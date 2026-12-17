@@ -2,9 +2,9 @@
 
 ⭐ 308 · MDX · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**面向 Claude 开发者的资源策展目录（1484+ 条目）**
+**面向 Claude 开发者的资源目录：收录 1500+ 条 agents/MCP/skills 条目**
 
-以目录/注册表形式收录 MCP 服务器、agents、skills、hooks、rules、commands、guides 等构建 Claude 应用的资源，共 1484+ 条目，附来源链接、安装说明与安全提示。通过 PR 单条提交、校验脚本与维护者审核治理内容；同时提供只读 MCP 服务器、npm 注册表包、Raycast 扩展、静态数据导出与 API。条目为文件式内容，不直接运行模型。
+HeyClaude 是一个人工策展的 Claude 生态资源目录，收录 MCP 服务器（559）、agents（106）、skills（203）、rules、commands、hooks、guides 等分类条目，每条带来源链接、安装说明与安全备注。收录标准要求可复现的工作流示例、来源与费用披露，拒绝联盟链接与纯推广页。项目含 npm MCP 包、Raycast 扩展、静态数据导出与只读 MCP 服务器等分发形式，内容经 pnpm 校验流程与维护者人工审核。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录 1484+ 条目，覆盖 MCP 服务器(546)、agents(106)、skills(201)、hooks(90) 等 11 类
-- 提供只读 MCP 服务器、npm 包、Raycast 扩展与静态数据导出多种分发形式
-- PR 单条提交 + pnpm 校验脚本 + 维护者审核的内容治理流程
+- 1501+ 条文件化条目，按 11 个分类组织（MCP 服务器 559、agents 106、skills 203 等）
+- 收录规则要求来源链接、安装步骤、费用与数据共享披露，拒绝联盟返利链接
+- 提供 npm MCP 包、Raycast 扩展、registry feed 与 LLM 文本导出多种访问方式
+- 赞助位与收录分离，声明不接受注册分成
 
 ## 适用场景
 
-- 查找可复用的 Claude Code agent 与 skill 资源
-- 为 Claude 项目挑选合适的 MCP 服务器与集成
-- 向社区提交并经审核发布自己的 Claude 资源条目
+- 为 Claude Code 或 Claude Desktop 查找可用的 MCP 服务器与 skills
+- 按分类浏览社区 agent 提示词与 hook 配置方案
+- 提交自己的 Claude 工作流资源进入目录
 
 ## 场景标签
 
@@ -37,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
-> L11: ## Explore The Directory
-> L13:  🤖 Agents
+> L55: Directory listings are free. We review free and paid tools on the same terms. No free tier is required.
+> L106: 2. For direct content PRs, run `pnpm validate:content:strict` and do not commit generated output.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "JSONbored/awesome-claude 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17"]
     y-axis "stars" 307 --> 311
-    line [310, 309, 310, 309, 308, 309, 309]
+    line [310, 309, 310, 309, 308, 309, 308]
 ```
 
-2026-11-17 310 → 2026-12-16 309（-1）
+2026-11-18 310 → 2026-12-17 308（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `25e5d752dbdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `853e584229b3` · [字段定义](../../DATASET.md)*

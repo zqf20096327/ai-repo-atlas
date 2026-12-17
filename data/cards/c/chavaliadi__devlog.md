@@ -42,6 +42,18 @@
 > L4: Devlog is an intelligent, full-stack platform designed to bridge the gap between low-level version history and profe
 > L66: 2. **Latency Isolation via BullMQ & Redis**: When a webhook is received or a manual sync is clicked, the main Expre
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chavaliadi/devlog 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-16 13 → 2026-12-17 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d157b8f7cb0f` · [字段定义](../../DATASET.md)*

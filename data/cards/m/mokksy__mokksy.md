@@ -45,13 +45,13 @@ Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock 服务器，模拟 Ope
 
 ```mermaid
 xychart-beta
-    title "mokksy/mokksy 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    title "mokksy/mokksy 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 52 --> 56
-    line [53, 55]
+    line [53, 55, 55]
 ```
 
-2026-12-12 53 → 2026-12-16 55（+2）
+2026-12-12 53 → 2026-12-17 55（+2）
 
 
 ---

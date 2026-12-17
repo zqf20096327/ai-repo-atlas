@@ -45,13 +45,13 @@ npm 安装的 Three.js 模块，封装 Google MediaPipe 的 face/body/hands 三�
 
 ```mermaid
 xychart-beta
-    title "bandinopla/three-mediapipe-rig 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-10", "2026-12-15", "2026-12-16"]
+    title "bandinopla/three-mediapipe-rig 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 144 --> 149
-    line [145, 146, 147, 148]
+    line [145, 146, 147, 148, 148]
 ```
 
-2026-11-17 145 → 2026-12-16 148（+3）
+2026-11-18 145 → 2026-12-17 148（+3）
 
 
 ---

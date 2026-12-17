@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "venkatapgummadi/ascend 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 112 --> 115
-    line [113, 114, 114]
+    title "venkatapgummadi/ascend 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 113 --> 115
+    line [114, 114]
 ```
 
-2026-11-17 113 → 2026-12-16 114（+1）
+2026-11-18 114 → 2026-12-17 114（+0）
 
 
 ---

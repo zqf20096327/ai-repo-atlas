@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MalganisWu/red-bean-nian-gao 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "MalganisWu/red-bean-nian-gao 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 94 --> 98
-    line [97, 95]
+    line [97, 95, 95]
 ```
 
-2026-11-17 97 → 2026-12-16 95（-2）
+2026-11-18 97 → 2026-12-17 95（-2）
 
 
 ---

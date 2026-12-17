@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 0 --> 65
-    line [5, 30, 38, 60]
+    title "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 0 --> 67
+    line [5, 30, 38, 60, 62]
 ```
 
-2026-12-12 5 → 2026-12-16 60（+55）
+2026-12-12 5 → 2026-12-17 62（+57）
 
 
 ---

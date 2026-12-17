@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nostrface/nostrface 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 14 --> 41
-    line [16, 39]
+    title "nostrface/nostrface 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 49
+    line [16, 39, 46]
 ```
 
-2026-12-14 16 → 2026-12-16 39（+23）
+2026-12-14 16 → 2026-12-17 46（+30）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamzifei/wechat-article-publisher-skill 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-16"]
-    y-axis "stars" 157 --> 161
-    line [158, 159, 160, 160]
+    title "iamzifei/wechat-article-publisher-skill 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-17"]
+    y-axis "stars" 158 --> 161
+    line [159, 160, 160]
 ```
 
-2026-11-17 158 → 2026-12-16 160（+2）
+2026-11-18 159 → 2026-12-17 160（+1）
 
 
 ---

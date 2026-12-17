@@ -45,13 +45,13 @@ CATIClaude 是一个连接 Claude Desktop 与 CATIA V5 的 MCP 服务器，通�
 
 ```mermaid
 xychart-beta
-    title "pouyabagheri2005-sudo/CATIA-mcp-ai-automation 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-23", "2026-11-25", "2026-12-10", "2026-12-15", "2026-12-16"]
+    title "pouyabagheri2005-sudo/CATIA-mcp-ai-automation 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-23", "2026-11-25", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 14, 15]
+    line [10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-17 10 → 2026-12-16 15（+5）
+2026-11-18 10 → 2026-12-17 15（+5）
 
 
 ---

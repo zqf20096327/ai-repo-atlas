@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tomchang25/whisper-auto-transcribe 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
-    y-axis "stars" 228 --> 230
-    line [229, 229]
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 228 --> 231
+    line [229, 230]
 ```
 
-2026-11-17 229 → 2026-12-16 229（+0）
+2026-11-18 229 → 2026-12-17 230（+1）
 
 
 ---

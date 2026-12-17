@@ -42,6 +42,18 @@
 > L49: ARTEX Continue runs two purpose-built operating modes on one unified scheduling kernel — with **zero cross-contamin
 > L53: |**Primary Mission**|**24/7 Autonomous Engineering & Knowledge Work**: software engineering, deep research, data sc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zlinwzx147258/artex-continue 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 19
+    line [13, 18]
+```
+
+2026-12-16 13 → 2026-12-17 18（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `4b298f67c2a1` · [字段定义](../../DATASET.md)*

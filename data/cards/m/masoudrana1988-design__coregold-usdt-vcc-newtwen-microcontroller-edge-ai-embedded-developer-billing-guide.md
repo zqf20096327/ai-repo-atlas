@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 4 --> 44
-    line [7, 16, 41]
+    title "masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 46
+    line [7, 16, 41, 43]
 ```
 
-2026-12-13 7 → 2026-12-16 41（+34）
+2026-12-13 7 → 2026-12-17 43（+36）
 
 
 ---

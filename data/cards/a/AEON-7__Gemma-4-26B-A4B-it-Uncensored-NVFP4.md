@@ -41,6 +41,18 @@
 > L84: ## Quick Start
 > L141: |Architecture|Gemma 4 Mixture of Experts|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/Gemma-4-26B-A4B-it-Uncensored-NVFP4 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-16 46 → 2026-12-17 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `991a3e85fbfc` · [字段定义](../../DATASET.md)*

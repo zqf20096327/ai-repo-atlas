@@ -41,6 +41,18 @@
 > L104: The local MCP bridge gives an agent structured access to candles, indicator outputs, patterns, market structure, d
 > L113: - Use your own AI client; no hosted model account is built into the app.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Timelk/open-tradingview 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-16 11 → 2026-12-17 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1899dcb6fd3f` · [字段定义](../../DATASET.md)*

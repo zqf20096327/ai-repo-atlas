@@ -40,6 +40,18 @@
 > L3: A comprehensive collection of **125+ shortcut keys, commands and quick-reference cheat sheets** for developers, stud
 > L36: ### 🤖 AI, ML & Data Science
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rsamwilson2323-cloud/DevCheatSheets 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e0289e765461` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L5: LiteNPU gives you a reusable Migen/LiteX tile engine, an ONNX model compiler, a C inference runtime, and ready-to-ru
 > L22: 3. **Choose your runtime:** Run the **Bare-Metal** C99 runtime directly on the SoC (with optional RTL Wishbone feed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tongchen126/LiteNPU 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 14
+    line [3, 13]
+```
+
+2026-12-16 3 → 2026-12-17 13（+10）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5cd854a64dfe` · [字段定义](../../DATASET.md)*

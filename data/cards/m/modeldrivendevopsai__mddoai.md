@@ -46,12 +46,12 @@ MDDOAI 将软件架构模型（.swarch/.pim/.gitlabpsm）经模型驱动转换�
 ```mermaid
 xychart-beta
     title "modeldrivendevopsai/mddoai 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-17 10 → 2026-12-16 10（+0）
+2026-11-18 10 → 2026-12-17 10（+0）
 
 
 ---

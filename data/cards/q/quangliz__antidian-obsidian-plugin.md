@@ -45,12 +45,12 @@ Obsidian 社区插件，将 Google 的 Antigravity agent 接入笔记库：支�
 ```mermaid
 xychart-beta
     title "quangliz/antidian-obsidian-plugin 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    x-axis ["2026-12-12", "2026-12-17"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-12 6 → 2026-12-16 6（+0）
+2026-12-12 6 → 2026-12-17 6（+0）
 
 
 ---

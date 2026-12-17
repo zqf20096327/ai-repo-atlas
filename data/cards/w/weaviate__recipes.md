@@ -2,9 +2,9 @@
 
 ⭐ 955 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
 
-**Weaviate 向量数据库端到端示例笔记本合集**
+**面向开发者的 Weaviate 功能与集成端到端示例集**
 
-Weaviate 官方维护的示例笔记本仓库，按四类组织：可直接导入集群的数据集、与其他技术配合的集成笔记本、覆盖向量/混合/生成式搜索与重排序、多租户、量化等功能特性的笔记本，以及 Query Agent 构建示例。内容以 Jupyter Notebook 形式提供，并附贡献指南说明如何将配方转换为文档格式。仓库声明为持续更新中的项目，通过 GitHub issue 接收功能建议。
+Weaviate 官方 recipes 仓库，以 Jupyter Notebook 形式提供端到端示例，覆盖四类内容：可导入的数据集、与云厂商/计算基础设施/LLM 与 Agent 框架/数据平台/运维工具的集成教程、Weaviate 自身功能（向量/混合/生成式搜索、重排序、多租户、量化、备份、RBAC 等）以及 Query Agent 的使用。内容为示例与教程合集，不包含可独立安装的产品本体，更新通过 GitHub issue 与社区贡献推进。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ Weaviate 官方维护的示例笔记本仓库，按四类组织：可直接导�
 
 ## 能力要点
 
-- 按数据集、集成、功能特性、Query Agent 四类组织的端到端笔记本
-- 集成章节列出云、计算、LLM/Agent 框架、数据平台、运维等类别的外部技术
-- 功能示例覆盖 HNSW 过滤策略对比、PQ/RQ 量化、命名向量与索引管理等
-- 提供配方转文档格式的贡献指南
+- 按 Datasets/Integrations/Weaviate Features/Query Agent 四类组织的 Notebook 示例
+- 覆盖 20+ 个 LLM 与 Agent 框架的集成示例
+- 包含量化、多向量嵌入、备份、RBAC 等功能的用法示例
+- 提供将 Notebook 转换为文档的贡献指南
 
 ## 适用场景
 
-- 按笔记本示例学习 Weaviate 的向量与混合搜索功能
-- 查找 Weaviate 与 LangChain、LlamaIndex 等框架的集成方式
-- 为 Weaviate 集群准备可导入的现成数据集
-- 参考 Query Agent 示例构建问答式检索应用
+- 学习如何把 Weaviate 与 LangChain 等框架搭配使用
+- 查阅向量搜索、混合搜索与重排序的实操示例
+- 参考多租户、备份与 RBAC 等功能的配置方法
 
 ## 场景标签
 
-`向量数据库` `RAG` `教程课程` · 领域:知识与检索
+`RAG` `向量数据库` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: This repository covers end-to-end examples of the various features and integrations with Weaviate.
 > L10: |Integrations|Notebooks showing you how to use Weaviate plus another technology|
-> L11: |Weaviate Features|Notebooks covering vector, hybrid and generative search, reranking, multi-tenancy, and more|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "weaviate/recipes 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-17"]
     y-axis "stars" 950 --> 956
     line [953, 952, 951, 952, 953, 954, 955, 955]
 ```
 
-2026-11-17 953 → 2026-12-16 955（+2）
+2026-11-18 953 → 2026-12-17 955（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3ac44eadf295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1b128774946c` · [字段定义](../../DATASET.md)*

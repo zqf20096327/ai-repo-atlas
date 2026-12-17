@@ -42,13 +42,13 @@ README 以一则 AI 智能体数据互通联盟的新闻为引子，主体内容
 
 ```mermaid
 xychart-beta
-    title "awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    title "awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 21 --> 82
-    line [26, 43, 64, 72, 77]
+    line [26, 43, 64, 72, 77, 76]
 ```
 
-2026-12-10 26 → 2026-12-16 77（+51）
+2026-12-10 26 → 2026-12-17 76（+50）
 
 
 ---

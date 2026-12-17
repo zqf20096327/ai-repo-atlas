@@ -45,13 +45,13 @@ Unity 编辑器插件，通过 OpenClaw 网关或 MCP 直连两种模式，向 A
 
 ```mermaid
 xychart-beta
-    title "TomLeeLive/openclaw-unity-plugin 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "TomLeeLive/openclaw-unity-plugin 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 105 --> 108
-    line [107, 106]
+    line [107, 106, 106]
 ```
 
-2026-11-17 107 → 2026-12-16 106（-1）
+2026-11-18 107 → 2026-12-17 106（-1）
 
 
 ---

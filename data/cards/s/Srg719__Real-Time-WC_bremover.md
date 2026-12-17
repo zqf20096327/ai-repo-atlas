@@ -44,13 +44,13 @@ Python 编写的实时网络摄像头背景替换工作室，使用 ONNX Runtime
 
 ```mermaid
 xychart-beta
-    title "Srg719/Real-Time-WC_bremover 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-16"]
+    title "Srg719/Real-Time-WC_bremover 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-16", "2026-12-17"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-07 3 → 2026-12-16 4（+1）
+2026-12-07 3 → 2026-12-17 4（+1）
 
 
 ---

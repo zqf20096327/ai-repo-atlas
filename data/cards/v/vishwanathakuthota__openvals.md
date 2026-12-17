@@ -46,13 +46,13 @@ OpenVals 是一个以 Python 包（pip install openvals）安装、CLI 驱动的
 
 ```mermaid
 xychart-beta
-    title "vishwanathakuthota/openvals 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-16"]
+    title "vishwanathakuthota/openvals 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-16", "2026-12-17"]
     y-axis "stars" 50 --> 63
-    line [52, 51, 52, 62, 58]
+    line [52, 51, 52, 62, 58, 58]
 ```
 
-2026-11-17 52 → 2026-12-16 58（+6）
+2026-11-18 52 → 2026-12-17 58（+6）
 
 
 ---

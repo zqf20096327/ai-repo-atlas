@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mckinsey/agents-at-scale-marketplace 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-11-28", "2026-12-16"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 21, 21]
+    title "mckinsey/agents-at-scale-marketplace 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-28", "2026-12-17"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 21, 21]
 ```
 
-2026-11-17 20 → 2026-12-16 21（+1）
+2026-11-18 21 → 2026-12-17 21（+0）
 
 
 ---

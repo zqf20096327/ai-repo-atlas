@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Swarm-Corporation/AI-CoScientist 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-16"]
-    y-axis "stars" 133 --> 137
-    line [134, 135, 136, 136]
+    title "The-Swarm-Corporation/AI-CoScientist 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-17"]
+    y-axis "stars" 134 --> 137
+    line [135, 136, 136]
 ```
 
-2026-11-17 134 → 2026-12-16 136（+2）
+2026-11-18 135 → 2026-12-17 136（+1）
 
 
 ---

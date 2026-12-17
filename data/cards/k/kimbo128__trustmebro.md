@@ -41,6 +41,18 @@ TrustMeBro 是一个开放 Agent Skill：对 AI 回答做 SHA-256 哈希并用 E
 > L145: TrustMeBro is the friendly face. Underneath is **AISIG**, a deliberately boring open format (SPEC.md):
 > L149: - **Boring cryptography.** SHA-256, ECDSA P-256 (ES256) or RSA. Built into every OS, every browser and OpenSSL.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kimbo128/trustmebro 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-16 6 → 2026-12-17 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e7fe8e371feb` · [字段定义](../../DATASET.md)*

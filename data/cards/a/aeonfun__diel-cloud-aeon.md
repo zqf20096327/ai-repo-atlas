@@ -42,6 +42,18 @@ Diel Cloud 将 agent 运行装载到用户自己的 GitHub 仓库与 Actions 上
 > L94:  Ten engines, one socket - a SKILL.md flows through run-harness into any of ten agent CLIs: Claude, Grok, Codex, Pi
 > L100: Most agent tools keep you in the loop - approve this call, review this diff. Diel Cloud is built for the work you 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aeonfun/diel-cloud-aeon 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-16 13 → 2026-12-17 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `be79e0f6d934` · [字段定义](../../DATASET.md)*

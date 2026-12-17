@@ -47,12 +47,12 @@ Python 标准库实现的 LALIGA Fantasy 代理：通过游戏非官方 API 与 
 ```mermaid
 xychart-beta
     title "jonortega20/fantasybot 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-17 30 → 2026-12-16 30（+0）
+2026-11-18 30 → 2026-12-17 30（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 997 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officedex.ai/) · 组织维护 · 中文 README
 
-**面向文档用户的 AI 原生桌面 Office 生成工作台**
+**开源 AI 桌面工作区：用自然语言创建和编辑 Word/Excel/PPT 文件**
 
-OfficeCLI 命令行工具的官方桌面应用，通过自然语言生成 .docx/.pptx/.xlsx/.pdf 文件。机制上原生处理 OOXML 格式（不经过 HTML 中间层），带跨会话的风格记忆与多 Agent 协作（规划结构/撰写内容/处理格式），支持图片输入的视觉理解、DOCX/PPTX/XLSX/PDF 内联预览（基于 docx-preview/pdfjs-dist/xlsx）、生成过程中实时流式交互与追问。桌面与预览完全离线，文档生成需配置 LLM；OfficeCLI 引擎本身为闭源独立分发。
+基于 Electron 的本地优先桌面应用，面向 macOS 与 Windows 用户，可直接以 OOXML 格式生成和编辑 .docx/.pptx/.xlsx 文件，无需安装 Microsoft Office。核心机制：内置多标签编辑器支持选区感知的 AI 操作（Dex），可对选中句子、幻灯片或单元格区域就地改写、重构或分析；用户自带 LLM API key（OpenAI/Anthropic/Azure 或 OpenAI 兼容本地服务器），文档处理默认在本地进行。文档生成引擎为闭源的 OfficeCLI 命令行二进制，随安装包捆绑分发，GPL-3.0 许可仅覆盖桌面工作区本身。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ OfficeCLI 命令行工具的官方桌面应用，通过自然语言生成 .docx/
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言直接生成原生 .docx/.pptx/.xlsx，输出即最终文件
-- 内联预览 DOCX/PPTX/XLSX/PDF，无需安装 Office
-- 自定义 LLM 配置：OpenAI 兼容协议/Anthropic/Azure/自托管，含本地模型离线生成
-- 跨会话风格记忆与多 Agent 协作生成
+- 直接操作 OOXML 原生格式生成与编辑 .docx/.pptx/.xlsx，无需 Microsoft Office
+- 选区感知 AI：高亮句子/幻灯片/单元格区域后就地改写或分析，支持一键撤销
+- 自带 API key 接入 OpenAI、Anthropic、Azure 或 Ollama/vLLM 等本地兼容服务器
+- 多标签内置编辑器与流式任务进度、中途澄清问答
 
 ## 适用场景
 
-- 用一句话生成季度销售分析报告等 Word 文档
-- 从内置模板快速产出项目启动、产品发布类幻灯片
-- 不安装 Office 直接预览和交付办公文档
-- 配置本地 Ollama/vLLM 实现完全离线的文档生成
+- 用自然语言生成 Word 报告、Excel 公式分析或 PPT 幻灯片
+- 高亮选中文档片段让 AI 就地修订而不影响其余内容
+- 在本地环境中编辑 Office 文件而不安装 Microsoft Office
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ OfficeCLI 命令行工具的官方桌面应用，通过自然语言生成 .docx/
 
 ## 证据(README 行号)
 
-> L83: In one sentence: **Tell it what you want — it generates Word / PPT / Excel for you.**
-> L89: - ⚙️ **Run locally or hosted** — Bring your own LLM (OpenAI / Claude / self-hosted) or use the OfficeCLI hosted run
-> L231: OfficeDex is the open-source desktop workspace. OfficeCLI is a separately
+> L11: OfficeDex is the GPL-3.0 open-source desktop workspace powered by the OfficeCLI command-line engine. It brings nati
+> L15: - **Selection-aware AI (Dex)** — Highlight a sentence, slide, or cell range and ask Dex to rewrite, restructure, or
+> L17: - **Flexible model setup** — Bring your own LLM API key (OpenAI, Anthropic, Azure, or OpenAI-compatible servers suc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "officecli/officedex 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 990 --> 1074
-    line [1058, 1059, 1060, 1061, 1062, 1063, 1062, 1063, 1065, 1066, 1067, 997]
+    line [1059, 1060, 1061, 1062, 1063, 1062, 1063, 1065, 1066, 1067, 997, 997]
 ```
 
-2026-11-17 1,058 → 2026-12-16 997（-61）
+2026-11-18 1,059 → 2026-12-17 997（-62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cd57e74330d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a7b5c137f620` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Kage 将用户本机已登录的 Claude Code 会话通过 Slack @提及等方式
 ```mermaid
 xychart-beta
     title "aloki-alok/kage 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-17 3 → 2026-12-16 3（+0）
+2026-11-18 3 → 2026-12-17 3（+0）
 
 
 ---

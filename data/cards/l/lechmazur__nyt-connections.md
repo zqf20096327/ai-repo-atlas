@@ -2,9 +2,9 @@
 
 ⭐ 253 · Python · 推送 2026-12-15 · [GitHub](https://github.com/lechmazur/nyt-connections) · 个人维护
 
-**用 940 个加难 NYT Connections 谜题评测 LLM 词语联想推理的基准**
+**用 940 个扩展版 NYT Connections 谜题评测 LLM 的基准**
 
-以《纽约时报》Connections 字谜为载体的 LLM 基准：在原谜题上加入经校验的额外干扰词，构成 940 题（描述为 759 题）的扩展版本，测试词法与文化知识、文字游戏识别、全局约束求解与抗诱饵能力。采用 quadratic-v1 计分（猜对组数的平方/16），README 公布含 150 个模型的成绩榜、最新 100 题榜、成本估算及模型代际对比散点图。
+该项目提供一个 LLM 基准：将 NYT Connections 谜题扩展，每个谜题额外加入最多四个干扰词（经校验不属于任何原有类别），测试模型在组合歧义下的词语联想推理，考察词汇与文化知识、文字游戏识别、全局约束求解与抗干扰能力。提供 940 题排行榜、quadratic-v1 计分（精确分组数的平方占比）、成本估算与模型对比图表，并声明该基准不覆盖软件工程等能力。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 940 个扩展谜题，每题加入最多 4 个经校验不落入原类别的干扰词
-- quadratic-v1 计分：0/1/2/3/4 组对应 0%–100% 阶梯
-- 主榜仅收录完成全部 940 题的模型，另设最新 100 题榜与成本图
-- 提供模型代际对比、输出 token 用量与标准价成本估算
+- 940 个加干扰词的 NYT Connections 谜题
+- quadratic-v1 计分：按精确分组数 (g/4)² 计分
+- 排行榜含得分、完全解出数、最新 100 题得分与成本估算
+- 提供模型间代际对比与 token 用量分析
 
 ## 适用场景
 
-- 测试我关注的大模型在词语联想推理上的表现
-- 比较不同模型的成绩、推理 token 消耗与单题成本
-- 了解各厂商新模型相比前代在该基准上的变化
+- 测试不同 LLM 在词语联想与文字游戏上的推理表现
+- 对比模型新旧版本在同类谜题上的得分变化
+- 估算模型跑完该基准的成本
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: This benchmark evaluates large language models (LLMs) using 940 NYT Connections puzzles, with additional words inclu
-> L7: It is a focused test of verbal associative reasoning under combinatorial
-> L43: |Rank|Model|Score %|#Puzzles|
+> L13: Headline results use quadratic-v1 scoring: a puzzle with `g` exact groups
+> L42: The main board includes only models that completed all 940 puzzles.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lechmazur/nyt-connections 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-10", "2026-12-17"]
     y-axis "stars" 249 --> 254
     line [250, 251, 253, 252, 253, 253]
 ```
 
-2026-11-17 250 → 2026-12-16 253（+3）
+2026-11-18 250 → 2026-12-17 253（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `94ef8f608bdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `999c677ca069` · [字段定义](../../DATASET.md)*

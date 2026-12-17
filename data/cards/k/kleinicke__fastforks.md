@@ -42,6 +42,18 @@
 > L12: - **portable**: the original network in plain PyTorch, checked against the authors' code. Validated on CPU, NVIDIA
 > L119: Requirements: Python >= 3.11 and PyTorch >= 2.8. Metal kernels run on Apple silicon (see the usage guide). The CUD
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kleinicke/fastforks 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
+```
+
+2026-12-16 66 → 2026-12-17 67（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d6a47d5da41e` · [字段定义](../../DATASET.md)*

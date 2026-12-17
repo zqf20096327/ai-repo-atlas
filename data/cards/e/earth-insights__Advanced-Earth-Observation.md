@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "earth-insights/Advanced-Earth-Observation 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-09", "2026-12-12", "2026-12-16"]
+    title "earth-insights/Advanced-Earth-Observation 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 34 --> 40
-    line [35, 36, 37, 39]
+    line [35, 36, 37, 39, 39]
 ```
 
-2026-11-17 35 → 2026-12-16 39（+4）
+2026-11-18 35 → 2026-12-17 39（+4）
 
 
 ---

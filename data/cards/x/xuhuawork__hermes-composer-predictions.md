@@ -44,13 +44,13 @@ Hermes Desktop 的官方插件目录收录扩展：在每轮回复结束后，�
 
 ```mermaid
 xychart-beta
-    title "xuhuawork/hermes-composer-predictions 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 6 --> 13
-    line [7, 8, 10, 12]
+    title "xuhuawork/hermes-composer-predictions 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 14
+    line [7, 8, 10, 12, 13]
 ```
 
-2026-12-04 7 → 2026-12-16 12（+5）
+2026-12-04 7 → 2026-12-17 13（+6）
 
 
 ---

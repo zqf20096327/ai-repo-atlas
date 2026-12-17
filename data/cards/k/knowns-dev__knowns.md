@@ -4,7 +4,7 @@
 
 **为 AI 编码助手提供项目任务/文档/记忆的结构化上下文层**
 
-Knowns 是一个本地优先的项目上下文层与本地 AI worker 工作区：将任务、文档、规格、验收标准与记忆存为仓库内 .knowns/ 目录下的 markdown 文件，通过 CLI 与 MCP 服务器暴露给 AI 编码助手读取，减少每次会话重复粘贴上下文。提供 macOS/Windows 桌面应用（Tauri）与 CLI，可在隔离 git worktree 中启动并监督 Claude Code、Codex、Antigravity 等本地 CLI agent。默认搜索为零依赖 BM25 + 知识图谱，语义 RAG 为可选配置，数据本地存储于 SQLite，无需云服务。
+Knowns 是一个本地优先的项目上下文层与本地 AI worker 工作区：以 markdown 文件形式在仓库的 .knowns/ 目录中存储任务、文档、规格与三层记忆（项目/会话/全局），通过 CLI 与 MCP 协议向 AI 编码助手暴露这些上下文，避免每次会话重复解释架构与约定。附带 macOS/Windows 原生桌面应用（Tauri），支持在隔离 git worktree 中启动并监督 Antigravity、Claude Code、Codex、Devin 等本地 CLI agent，提供看板、多仓库仪表盘与 BM25 离线搜索，语义 RAG 需另行接入 embedding 端点。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Knowns 是一个本地优先的项目上下文层与本地 AI worker 工作区�
 
 ## 能力要点
 
-- 通过 CLI 与 MCP 向 AI 助手提供任务、文档、规格与三层记忆的持久化访问
-- 本地 AI worker：在隔离 git worktree 中启动并监督 Claude Code/Codex/Antigravity 等 CLI agent
-- 默认离线 BM25 + 知识图谱搜索，可选接入 OpenAI 兼容 embedding 端点的语义 RAG
-- 桌面应用与 Web UI 提供看板、实时终端与知识图谱可视化
+- 通过 MCP 与 CLI 向 AI 助手暴露任务、文档、规格与三层记忆
+- 在隔离 git worktree 中启动并监督多个本地 CLI agent（live PTY 与一键接管）
+- 默认零依赖 BM25 + 知识图谱离线搜索，可选 OpenAI 兼容 embedding 的本地 SQLite RAG
+- 数据为纯 markdown 文件存储于 .knowns/ 目录，可提交 Git、无需云端
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话记住项目架构、约定与验收标准
-- 在本地并行运行多个 AI agent 处理看板任务并实时干预
-- 用 markdown 文件在仓库中维护团队文档与规格供 AI 读取
+- 让 AI 编码会话延续之前的架构决策与团队约定
+- 在看板上给 Claude Code / Codex 等 agent 派任务并监督执行
+- 跨多个仓库统一管理 AI 开发任务的进度与健康度
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L67: Knowns is a **local-first project context layer and local AI worker workspace** for AI-native development.
 > L69: It stores your project knowledge in structured, AI-readable files — exposed to AI assistants through CLI and MCP (M
+> L100: 2. **AI reads it** — through MCP integration or CLI commands, your AI assistant accesses exactly the context it ne
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "knowns-dev/knowns 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-16"]
+    title "knowns-dev/knowns 星数(近 10 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-17"]
     y-axis "stars" 250 --> 262
-    line [251, 252, 253, 254, 256, 257, 258, 259, 261]
+    line [251, 252, 253, 254, 256, 257, 258, 259, 261, 261]
 ```
 
-2026-11-17 251 → 2026-12-16 261（+10）
+2026-11-18 251 → 2026-12-17 261（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d8514270ee44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `92ab50abe0a9` · [字段定义](../../DATASET.md)*

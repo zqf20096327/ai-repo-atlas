@@ -42,6 +42,18 @@ MEOW 是一个 Python 实现的图像文件格式，将 AI 元数据（预处理
 > L97: MEOW uses **LSB (Least Significant Bit) steganography** to hide AI data inside standard PNG images:
 > L19: Whether you're a developer looking for a lightweight image format, an AI locked-in person to use the best possible 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kuberwastaken/meow 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 166 --> 168
+    line [167, 167]
+```
+
+2026-12-16 167 → 2026-12-17 167（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c18ecafc540b` · [字段定义](../../DATASET.md)*

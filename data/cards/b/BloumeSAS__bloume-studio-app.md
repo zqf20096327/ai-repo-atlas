@@ -41,6 +41,18 @@ Bloume Studio 是 Bloume SAS 出品的桌面应用，面向创作者、无脸频
 > L25: |Production|AI scripts, voice-over, motion design, 1080p videos and 1080×1920 Shorts|
 > L54: **Is it open source?** No. This repository distributes releases and tracks requests.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BloumeSAS/bloume-studio-app 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-16 7 → 2026-12-17 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `45815069cf62` · [字段定义](../../DATASET.md)*

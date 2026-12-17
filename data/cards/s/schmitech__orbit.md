@@ -2,9 +2,9 @@
 
 ⭐ 375 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
-**自托管 AI 网关：统一 API 接入私有 RAG、数据访问与工具调用代理**
+**自托管 AI 网关：统一端点访问 RAG、NL2SQL 与 agent**
 
-ORBIT（Open Retrieval-Based Inference Toolkit）将 AI 网关、检索引擎与 Agent 宿主整合为一个 Apache 2.0 项目：通过 YAML 配置的适配器连接文件、SQL（9 种方言）、NoSQL、向量库、REST/GraphQL 与 MCP 工具，经一个 OpenAI 兼容 API 提供服务，支持本地或托管模型、自动模型选择与供应商回退。内置 SSO、RBAC、PII 检测、配额、审计日志与管理界面。提供 Docker 多风味镜像（Ollama/OpenAI/Gemini/OpenRouter/Cohere）与本地 tarball 安装（Python 3.12+），并附 orbit-cli 与 OrbitChat 客户端。
+ORBIT（Open Retrieval-Based Inference Toolkit）以 Docker 镜像或源码方式自托管，提供 OpenAI 兼容端点，将文件、SQL/NoSQL、向量库与 API 通过 YAML 适配器接入，支持混合检索与重排序、MCP 工具调用、A2A 协调、多模态处理及结构化决策输出。内置 SSO、角色访问、PII 检测、配额、审计日志等管理功能，元数据可存于 SQLite/PostgreSQL/MongoDB。支持本地模型离线部署，Apache 2.0 无付费层级。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ ORBIT（Open Retrieval-Based Inference Toolkit）将 AI 网关、检索引擎与
 
 ## 能力要点
 
-- YAML 配置适配器接入文件、SQL/NoSQL、向量库、REST/GraphQL 与 MCP 工具
-- 一个 OpenAI 兼容 API 使用本地或托管模型，含自动模型选择与供应商回退
-- 支持 A2A 协调、技能路由与多模型同时对话的三角互证
-- 内置 SSO、RBAC、PII 检测、配额、审计日志与管理面板
+- 一个 OpenAI 兼容端点统一访问本地/托管模型，支持 provider fallback 与自动模型选择
+- YAML 适配器接入文件、SQL、NoSQL、向量库与 API，含混合检索与重排序
+- MCP 工具（含 OAuth 登录）接入与 A2A/异步消息的 agent 协调
+- 内置 SSO、RBAC、PII 检测、审计日志、配额与成本估算
 
 ## 适用场景
 
-- 在自己的基础设施上对 PDF 和数据库做私有问答与检索
-- 通过统一 API 网关接入多个模型供应商并做回退切换
-- 给 Agent 接入 MCP 工具并做权限与审计管理
-- 对路由、工单分诊、内容审核做带概率的结构化实时决策
+- 在自己服务器上用自然语言查询数据库和文档
+- 为私有数据搭建带权限与审计的 RAG 问答服务
+- 通过 MCP 工具让 agent 执行实际操作
+- 离线/内网环境用本地模型部署 AI 服务
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `RAG` `模型网关` · 领域:Agent 开发
+`RAG` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9:  **The self-hosted AI gateway for RAG, agents, and natural-language data access.**
-> L42: |**Your choice of models**|Use local or hosted models through one OpenAI-compatible API, with automatic model selec
-> L260: ORBIT is licensed under the Apache License 2.0.
+> L10:  Self-hosted AI gateway for RAG, agents, and natural-language data access. Works with local or hosted models. Apach
+> L209: An AI gateway, retrieval engine, and agent host in one Apache 2.0 project, with no gated features.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "schmitech/orbit 星数(近 11 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16"]
-    y-axis "stars" 363 --> 376
-    line [364, 365, 366, 367, 366, 368, 369, 371, 374, 375, 375]
+    title "schmitech/orbit 星数(近 10 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-17"]
+    y-axis "stars" 364 --> 376
+    line [365, 366, 367, 366, 368, 369, 371, 374, 375, 375]
 ```
 
-2026-11-17 364 → 2026-12-16 375（+11）
+2026-11-18 365 → 2026-12-17 375（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `8c0a56e2724a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `53d47ecb14e0` · [字段定义](../../DATASET.md)*

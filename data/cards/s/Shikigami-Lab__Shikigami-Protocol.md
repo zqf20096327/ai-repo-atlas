@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shikigami-Lab/Shikigami-Protocol 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-10", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 18 --> 25
-    line [19, 20, 22, 24]
+    title "Shikigami-Lab/Shikigami-Protocol 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 22, 24, 25]
 ```
 
-2026-11-17 19 → 2026-12-16 24（+5）
+2026-11-18 19 → 2026-12-17 25（+6）
 
 
 ---

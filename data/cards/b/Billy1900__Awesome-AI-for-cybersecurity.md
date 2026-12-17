@@ -2,9 +2,9 @@
 
 ⭐ 279 · 推送 2026-12-15 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
 
-**面向安全从业者与研究者：AI 在网络安全各层的论文与资源清单**
+**面向安全从业者的 AI 网络安全资源清单**
 
-按 Gartner PPDR 五类任务（预测/预防/检测/响应/监控）与技术层两个维度组织的论文聚合清单，覆盖网络流量分析与入侵检测、终端反恶意软件、WAF/数据库防火墙、用户行为分析（UBA）、业务流程反欺诈、IDS/IPS 等章节，每个章节给出 ML 任务示例（回归/分类/聚类）并列出对应研究论文、书籍与综述，另设 AI Security Agents 一节收录安全 agent 与 MCP 相关工具。
+一个 Awesome 清单，按 PPDR 五类任务（预测/预防/检测/响应/监控）与五个技术层（网络、终端、应用、用户行为、流程行为）组织 AI 在网络安全中的资源。内容以研究论文、书籍、综述为主，另收录入侵检测、反恶意软件、反欺诈等方向的 ML 任务说明。部分章节（AI Security Agents、LLM Application Firewalls）列出第三方工具与 MCP 服务，含开源与商业项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 PPDR 五类任务 × 技术层双维度组织章节
-- 覆盖网络/终端/应用/用户/流程行为五层安全场景
-- 每层给出回归、分类、聚类的具体 ML 任务示例
-- 收录书单与综述论文，并设 AI Security Agents 章节
+- 按 PPDR 五类任务 × 五个技术层组织内容
+- 收录入侵检测、恶意软件分类、欺诈检测方向的论文与综述
+- 包含 AI Security Agents 与 LLM Application Firewalls 工具列表
+- 附书籍与综述论文阅读清单
 
 ## 适用场景
 
-- 为入侵检测或恶意软件分类课题查找相关论文
-- 安全方向入门者按章节系统了解 ML 在各安全层的应用
-- 调研 AI 安全 agent 与 MCP 安全工具生态
+- 查找入侵检测/恶意ware分类方向的研究论文
+- 了解机器学习在各安全层的应用任务类型
+- 检索 AI 安全 agent 类开源工具
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI for cybersecurity
-> L33: And here are some research papers:
-> L130: ### 8.2 Survey Paper
+> L2: This is a list of AI for cybersecurity, including **network** (network traffic analysis and intrusion detection), **
+> L11: The first dimension is a goal or a task. According to Gartner’s PPDR model, all security tasks can be divided into 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Billy1900/Awesome-AI-for-cybersecurity 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16"]
+    title "Billy1900/Awesome-AI-for-cybersecurity 星数(近 9 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 277 --> 280
-    line [278, 279, 278, 279, 278, 279, 278, 279]
+    line [278, 279, 278, 279, 278, 279, 278, 279, 279]
 ```
 
-2026-11-17 278 → 2026-12-16 279（+1）
+2026-11-18 278 → 2026-12-17 279（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `fca71dbb86e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cbb1316e094e` · [字段定义](../../DATASET.md)*

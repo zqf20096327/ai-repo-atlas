@@ -41,6 +41,18 @@
 > L11: Works with coding harnesses including Claude Code and Codex CLI; integration capabilities and available models vary
 > L39: Install a compatible release binary, choose your harness, review the proposed configuration, and verify the setup. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tiagovilasboas/downshift-ai 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-16 8 → 2026-12-17 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `14da9367f911` · [字段定义](../../DATASET.md)*

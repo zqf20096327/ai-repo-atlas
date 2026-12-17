@@ -2,9 +2,9 @@
 
 ⭐ 266 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/agentscope-ai/QwenPaw-Data) · 组织维护 · 中文 README
 
-**面向企业数据分析的 agentic 数据系统：问题到可溯源报告**
+**面向企业的 agentic 数据分析系统：语义接地+受控执行+独立审查**
 
-围绕数据集为分析单元、语义落地、人机共同演进三原则构建的企业数据分析系统。由五个组件协作：DataBridge 以本体/知识图谱/元数据图/用户图治理企业语义与数据映射；Skill-Hub 存放可复用分析方法（路由、工作流、异常检测、归因等技能）；Host 将技能物化为 DAG 执行图并调度工具（SQL、Python、文件、报告）；Self-Judge 在独立上下文复核需求、过程与证据；RSI 将任务记录与反馈转为经验证的修订。提供浏览器 Console、CLI、Headless HTTP 服务等接入方式，本地安装无需登录与账号。
+面向企业数据分析的 agentic 数据系统，由五个组件协作：DataBridge 维护本体、知识/元数据/用户图以完成语义接地；Skill-Hub 沉淀可复用分析方法；Host 将技能物化为 DAG 执行图并暴露 SQL/Python/文件/报告工具；Self-Judge 在独立上下文审查需求、过程与证据；RSI 将任务记录与用户反馈转化为经验证的修订。提供独立浏览器 Console、CLI、Headless HTTP+SSE 服务与可选 App 集成四种接入方式，本地安装无需登录或账号。README 自述在多个 benchmark 上有评测结果，但注明 Self-Judge 不保证结论正确。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- DataBridge 知识图谱+元数据图将业务术语映射到物理表与字段
-- Host 将技能物化为 DAG 执行图，支持并行调度与工件溯源记录
-- Self-Judge 独立上下文复核，RSI 候选修订先验证后生效、带回滚路径
-- 独立浏览器 Console 免安装免账号，另提供 CLI 与 HTTP+SSE Headless 服务
+- DataBridge 以本体+知识图+元数据图+用户图实现语义接地
+- Host 将技能物化为 DAG 执行图，支持并行分支与工件溯源
+- Self-Judge 在独立上下文审查需求、过程与证据
+- RSI 将任务记录与反馈转化为经验证、可回滚的修订
 
 ## 适用场景
 
-- 监控 DAU、营收等核心指标并定位异常波动的区域或渠道
-- 让分析师通过对话完成取数、下钻、归因到出报告的完整分析
-- 将月度/季度周期性业务报告流程自动化
-- 平台团队通过 DataBridge UI 管理语义配置与图谱资产
+- 跟踪 DAU、收入等核心指标并定位异常波动的驱动因素
+- 从数据取数到决策文档生成月度/季度业务报告
+- 通过对话对业务问题做多维拆解与归因分析
+- 作为平台团队将分析能力以 HTTP/SSE 服务集成到自有系统
 
 ## 场景标签
 
-`数据分析` `知识图谱` · 领域:效率与自动化
+`数据分析` `模型评测` `知识图谱` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: **QwenPaw-Data is an agentic data system built for enterprise data analysis.**
-> L17: QwenPaw-Data 2.0 is organized around three design principles: the **data-native** principle treats the dataset as t
-> L102: QwenPaw-Data is designed for serious analytical work that data teams handle day to day, including:
+> L12: **QwenPaw-Data is an agentic data system built for enterprise data analysis.**
+> L18: QwenPaw-Data 2.0 is organized around three design principles: the **data-native** principle treats the dataset as t
+> L113: For interactive analysis, start with the standalone Console. For automation or integration, use the CLI or the Hos
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agentscope-ai/QwenPaw-Data 星数(近 17 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 195 --> 237
-    line [198, 201, 202, 204, 205, 206, 207, 208, 210, 211, 212, 213, 215, 219, 221, 220, 234]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 195 --> 272
+    line [201, 202, 204, 205, 206, 207, 208, 210, 211, 212, 213, 215, 219, 221, 220, 234, 266]
 ```
 
-2026-11-17 198 → 2026-12-16 234（+36）
+2026-11-18 201 → 2026-12-17 266（+65）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `582da6c51885` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1fcff63b416d` · [字段定义](../../DATASET.md)*

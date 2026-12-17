@@ -2,9 +2,9 @@
 
 ⭐ 340 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/testdriverai/testdriverai) · [官网](https://testdriver.ai) · 组织维护
 
-**面向 E2E 测试的 Computer-Use SDK，用视觉 LLM 驱动测试**
+**给开发团队的 AI 视觉 E2E 测试 SDK：测 Agent 与插件**
 
-TestDriver SDK 是一个 vitest 的 JS 插件，用于生成端到端测试：通过云端沙箱启动临时设备与 Chrome，由视觉 LLM 执行测试步骤并返回带视频回放的结果。定位为传统工具难以覆盖的场景（第三方 Web 应用、桌面应用、VS Code 扩展、OAuth 流程、PDF 内容、iframe/canvas 等）提供测试、调试与监控。使用需创建 TestDriver 账号，通过 npx testdriverai init 初始化项目并配置 API key，可同时为 AI 助手配置 MCP。
+TestDriver SDK 是一个面向 E2E QA 测试的 JS 插件，基于 Vitest 运行：在云端沙箱中生成临时设备，用视觉 LLM 在真实 AI 应用（聊天机器人、VS Code 扩展、Chrome 扩展、桌面应用等）中构建确定性测试，运行后返回带视频回放的结果。使用前需注册 TestDriver 账号并配置 API key，init 命令会创建项目、安装 Vitest 依赖并为 AI 助手配置 MCP。覆盖第三方网页、桌面应用、OAuth 流程、iframe/canvas 等常规工具难以测试的场景。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ TestDriver SDK 是一个 vitest 的 JS 插件，用于生成端到端测试：�
 
 ## 能力要点
 
-- vitest 插件形式，通过 npx 一条命令初始化项目
-- 视觉 LLM 在云端沙箱中运行测试，返回视频回放
-- 支持桌面应用、浏览器扩展、iframe/canvas 等难测场景
-- 初始化时自动为 VS Code/Cursor/Claude Desktop 等配置 MCP
+- Vitest JS 插件形式，npx testdriverai init 一键初始化项目
+- 生成云端沙箱设备并用 AI 视觉执行测试
+- 测试结果附带视频回放
+- init 时为 VS Code/Cursor/Claude Desktop 等配置 MCP
 
 ## 适用场景
 
-- 为第三方 Web 应用和桌面应用编写 E2E 测试
-- 覆盖 OAuth 流程、文件上传等传统工具难测的场景
-- 通过视频回放调试测试失败原因
+- 测试自家 Agent、MCP 服务器与插件在真实 AI 应用中的表现
+- 覆盖第三方 Web/桌面应用等难做 E2E 自动化的流程
+- 在仓库 CI 中运行 acceptance 测试任务
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7:  The TestDriver SDK is a JS plugin for vitest that makes it easy to spawn ephemeral devices and use vision-based LLM
-> L60: 3. Runs your test using AI vision
+> L7:  TestDriver tests your agents, MCP servers, and plugins inside the real AI applications your customers use. The SDK 
+> L15: Don't ship bugs because flows are too hard to test. TestDriver helps engineering teams easily test, debug, and moni
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "testdriverai/testdriverai 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-16"]
-    y-axis "stars" 340 --> 358
-    line [357, 346, 344, 343, 342, 341, 341]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-17"]
+    y-axis "stars" 339 --> 358
+    line [357, 346, 344, 343, 342, 341, 340]
 ```
 
-2026-11-17 357 → 2026-12-16 341（-16）
+2026-11-18 357 → 2026-12-17 340（-17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `f2104d5bc867` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `966b8d0c350c` · [字段定义](../../DATASET.md)*

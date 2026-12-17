@@ -2,9 +2,9 @@
 
 ⭐ 266 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
-**面向开发者与研究者策展的 AI 工具与资源检索清单**
+**面向开发者/研究者/爱好者的 AI 工具策展清单**
 
-collectiveai.tools 的开源仓库，以 awesome-list 形式收集并分类 AI 工具与资源，覆盖 3D、农业、应用构建、艺术、音频语音、头像、浏览器、商业、聊天机器人等类别，按 `#free/#freemium/#paid/#opensource` 等标签供搜索过滤；条目含工具简介与官网信息，通过 Pull Request 与贡献指南进行社区协作维护，仓库附带贡献者统计、license 与 CI 徽章。
+collectiveai.tools 的开源仓库版本，按类别（3D、农业、App Builder、艺术、语音、头像、浏览器、商业、聊天机器人等）收录 AI 工具与资源条目，每个条目附简短描述和定价标签（#free/#freemium/#paid/#opensource），可通过这些标签在搜索中过滤。社区驱动维护，贡献者通过 Pull Request 按贡献指南新增条目；仓库还提供站点搜索，覆盖工具、MCP 服务器、prompts、skills 与趋势仓库。仅收录第三方工具链接，本身不运行模型。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ collectiveai.tools 的开源仓库，以 awesome-list 形式收集并分类 AI �
 
 ## 能力要点
 
-- 按类别组织的策展工具清单，含 3D、农业、音频、商业等分类
-- 以 #free/#freemium/#paid/#opensource 等标签支持搜索过滤
-- 社区协作维护，通过 PR 与贡献指南接受新增条目
+- 按领域分类的 AI 工具清单，条目附定价标签
+- 支持 #free/#freemium/#paid/#opensource 标签过滤
+- 站点搜索覆盖 tools、MCP servers、prompts、skills、trending repos
+- 社区通过 PR 按贡献指南新增条目
 
 ## 适用场景
 
-- 按价格或开源属性筛选特定领域的 AI 工具
-- 为某个工作流寻找候选 AI 工具清单
-- 通过提交 PR 向社区贡献新工具条目
+- 查找某一领域（如 3D 生成、语音转录）的现成 AI 工具
+- 按开源/免费标签筛选预算合适的工具
+- 通过贡献 PR 向清单补充新工具
 
 ## 场景标签
 
@@ -37,21 +38,21 @@ collectiveai.tools 的开源仓库，以 awesome-list 形式收集并分类 AI �
 ## 证据(README 行号)
 
 > L3: > Explore a curated selection of AI tools and resources.
-> L21: Use these hashtags in search to filter out the tools
 > L27: # Table of Contents
+> L29: ## 3D
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hanishrao/collective-ai-tools 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 258 --> 267
-    line [259, 260, 261, 262, 263, 265, 266]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 259 --> 267
+    line [260, 261, 262, 263, 265, 266, 266]
 ```
 
-2026-11-17 259 → 2026-12-16 266（+7）
+2026-11-18 260 → 2026-12-17 266（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `21edd25ce527` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6958155f5edb` · [字段定义](../../DATASET.md)*

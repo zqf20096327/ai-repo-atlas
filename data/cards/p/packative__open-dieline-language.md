@@ -42,6 +42,18 @@ ODL 将包装（折叠纸盒等）刀线定义为文本程序：命名面板、�
 > L131: ## For AI agents
 > L133: ODL is designed to be written by language models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "packative/open-dieline-language 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-16 7 → 2026-12-17 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fc8da2d133b2` · [字段定义](../../DATASET.md)*

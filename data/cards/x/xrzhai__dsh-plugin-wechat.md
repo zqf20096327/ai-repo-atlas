@@ -40,6 +40,18 @@ dsh-plugin-wechat 是 DeepSeek Harness（DSH）的微信插件：通过扫码绑
 > L11: 离开电脑时，直接用手机微信跟电脑上的 **DeepSeek Harness（DSH）** 像老朋友一样闲聊、派活、指挥后台 Agent：
 > L14: - **谈笑间指挥一堆 Agent 干重活**：遇到费时间的活，你只管在微信里动嘴交代，大肥鱼会在电脑后台召唤子智能体（Subagents）并行查资料、写代码、改文档；跑完出结果自动推回你微信，需要电脑里的文件说句话就能直接发给你
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xrzhai/dsh-plugin-wechat 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `308c5ac0ef8c` · [字段定义](../../DATASET.md)*

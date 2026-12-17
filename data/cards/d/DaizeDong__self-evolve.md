@@ -45,12 +45,12 @@ self-evolve 是一个 Claude Code Skill，用于通过提议修改、在 Git wor
 ```mermaid
 xychart-beta
     title "DaizeDong/self-evolve 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-17 27 → 2026-12-16 27（+0）
+2026-11-18 27 → 2026-12-17 27（+0）
 
 
 ---

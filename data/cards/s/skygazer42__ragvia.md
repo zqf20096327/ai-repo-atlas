@@ -1,10 +1,10 @@
 # skygazer42/ragvia
 
-⭐ 643 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/skygazer42/ragvia) · [官网](https://skygazer42.github.io/ragvia/handbook/) · 组织维护 · 中文 README
+⭐ 643 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/skygazer42/ragvia) · [官网](https://skygazer42.github.io/ragvia/handbook/) · 个人维护 · 中文 README
 
-**面向中文企业文档的 RAG 知识库与本体治理平台**
+**面向中文文档的企业知识库与本体管理 RAG 平台**
 
-覆盖文档入库到问答全流程的企业知识库平台：解析、清洗、切块、本体建模、向量/全文/图谱索引、混合检索与逐句引用。各阶段保留输入输出与版本，支持 Golden 评测集回归、消融对比与 Trace 定位问题步骤。提供 30 个解析后端、86 种切块策略、13 类重排器、11 类本体资产，兼容 Dify External Knowledge API。Docker 一键启动或源码运行，许可为 Apache 2.0，默认 PDF 解析路径依赖 AGPL/商业双授权的 PyMuPDF。
+Ragvia 是一个企业级 RAG 知识库平台，覆盖文档预检、解析、清洗、切块、索引、混合检索、重排与逐句引用的完整链路，保留各阶段输入输出与版本以便定位问题。提供 30 个解析后端、86 种切块策略、13 类重排器、11 类企业本体资产，支持知识图谱快照对比与 Golden 评测集回归。通过 Docker Compose 一键启动或源码运行，并可原生接入 Dify External Knowledge API 作为外部知识层。支持 RBAC、文档 ACL、SSO、PII 脱敏与审计日志。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 30 个解析后端、86 种切块策略、13 类重排器可按文档替换
-- 逐句引用与 Evidence Capsule 证据回溯，各阶段 Trace 可审计
-- 11 类企业本体资产建模，运行版本固定并导出问数 Skill 包
-- 原生兼容 Dify External Knowledge API 与 HTTP Workflow 节点接入
+- 30 个解析后端、86 种切块策略、13 类重排器可选可替换
+- 企业本体建模、问数 Skill 包导出与不可变运行版本
+- Golden 回归评测、消融对比、Trace 与证据审计闭环
+- 原生兼容 Dify External Knowledge API
 
 ## 适用场景
 
-- 政务/工业知识库问答需要追溯每条答案的出处
-- 回答出错时定位是解析、切块还是检索环节的问题
-- 用固定题集对知识库版本改动做回归验收
-- 已有 Dify 应用接入可治理的外部知识检索层
+- 政务、工业等中文文档知识库的构建与问答
+- 回答出错时按解析/切块/检索各阶段追溯定位原因
+- 将 Ragvia 作为 Dify 应用的外部可治理知识层
+- 用固定评测题集比较不同版本与配置的检索质量
 
 ## 场景标签
 
-`RAG` `文档问答` `文档解析` `知识图谱` · 领域:知识与检索
+`RAG` `文档解析` `知识图谱` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "skygazer42/ragvia 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 628 --> 642
-    line [629, 634, 635, 636, 641]
+    title "skygazer42/ragvia 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 628 --> 644
+    line [629, 634, 635, 636, 641, 643]
 ```
 
-2026-12-07 629 → 2026-12-16 641（+12）
+2026-12-07 629 → 2026-12-17 643（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `61393cc423ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `acdca92bf640` · [字段定义](../../DATASET.md)*

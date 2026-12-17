@@ -44,13 +44,13 @@ ablitmodels 平台的 Python 示例集合：通过 OpenAI 兼容接口以一个 
 
 ```mermaid
 xychart-beta
-    title "MultipleAIModels/multimodels-python-script 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 7 --> 81
-    line [13, 29, 47, 57, 75]
+    title "MultipleAIModels/multimodels-python-script 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 88
+    line [13, 29, 47, 57, 75, 82]
 ```
 
-2026-12-10 13 → 2026-12-16 75（+62）
+2026-12-10 13 → 2026-12-17 82（+69）
 
 
 ---

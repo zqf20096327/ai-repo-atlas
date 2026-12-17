@@ -46,13 +46,13 @@ LoreCraft 是一个桌面端创作工具：用 Wikipedia 式的 wiki 管理虚�
 
 ```mermaid
 xychart-beta
-    title "CodeCat04/LoreCraft 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-16"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "CodeCat04/LoreCraft 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-17"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-17 4 → 2026-12-16 6（+2）
+2026-11-18 5 → 2026-12-17 6（+1）
 
 
 ---

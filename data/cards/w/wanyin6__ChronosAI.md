@@ -42,6 +42,18 @@
 > L23: 首次使用可选约 491 MB 的 Qwen2.5 0.5B 极速版，或约 1.12 GB 的 1.5B 均衡版。升级后可在设置中切换。下载、加载和输入处理分别显示进度，回复边生成边显示，可随时停止。
 > L43: - 本地构建、测试与提交变更 · Kotlin、Jetpack Compose、Room、WorkManager
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wanyin6/ChronosAI 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `90ca0b708abf` · [字段定义](../../DATASET.md)*

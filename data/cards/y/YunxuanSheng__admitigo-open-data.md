@@ -41,6 +41,18 @@
 > L12: |**Dataset**|12,624 graduate programs · 242 institutions · 14 countries and regions; 2,384 with extracted requireme
 > L13: |**Toolkit**|query and parse (`admitigo_data.py`), audit and diff (`data_audit.py`), link re-check (`verify_links.p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YunxuanSheng/admitigo-open-data 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14 --> 23
+    line [15, 22]
+```
+
+2026-12-16 15 → 2026-12-17 22（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `234550e427a3` · [字段定义](../../DATASET.md)*

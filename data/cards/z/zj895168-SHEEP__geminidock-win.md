@@ -41,6 +41,18 @@
 > L24: - **真正零第三方依赖**：单文件 `server.mjs`，仅使用 Node.js 22+ 原生 `fetch` 与 `WebSocket`，无需 `npm install`、无需 Python、无需编译。
 > L83: claude mcp add --transport stdio --scope user geminidock -- node "C:\path\to\geminidock-win\server.mjs"
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zj895168-SHEEP/geminidock-win 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-16 3 → 2026-12-17 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5ed7779ad542` · [字段定义](../../DATASET.md)*

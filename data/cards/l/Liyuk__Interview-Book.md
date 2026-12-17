@@ -41,6 +41,18 @@
 > L30: - **316 题索引 × MECE 6 域 × 岗位路线直达**：以互相独立、完全穷尽（MECE）的六个能力域组织全书，支持一键切换 **全栈 / AI 全栈 / FDE / 高频冲刺** 路线并实时统计 6 域掌握度。
 > L44: |**4. AI 全栈与 Agent 工程**|流式 Agentic UI/WebRTC、混合检索 RAG/ACL、MCP/Skills 与 Coding Agent Harness、Prompt Caching 与安全门禁|AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Liyuk/Interview-Book 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 438 --> 441
+    line [439, 440]
+```
+
+2026-12-16 439 → 2026-12-17 440（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7923672d2d71` · [字段定义](../../DATASET.md)*

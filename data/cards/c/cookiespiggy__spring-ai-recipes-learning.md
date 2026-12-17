@@ -41,6 +41,18 @@
 > L7: > 📖 跟着 Craig Walls 的 Spring AI Recipes 官方正本，参考并重组为渐进学习路线。
 > L102: > 目录编号（`01-`…`24-`）按创建顺序；**学习顺序请遵循下方「阶段」分组与每表左侧的 `#` 列**。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cookiespiggy/spring-ai-recipes-learning 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `58a743a9f90c` · [字段定义](../../DATASET.md)*

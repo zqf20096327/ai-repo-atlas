@@ -41,6 +41,18 @@
 > L7: MCP server for the **Google Play Console** that exposes the official
 > L26: > **The server is read-only by default.** Write tools (review replies, release, rollout, tester,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OrellBuehler/play-console-mcp 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-16 11 → 2026-12-17 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `75c917e6056f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 277 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/skala) · [官网](https://aka.ms/dft) · 组织维护
 
-**基于深度学习的 DFT 交换相关泛函，供量子化学计算使用**
+**面向DFT计算的深度学习交换相关泛函模型库**
 
-Microsoft Research AI for Science 开发的神经网络交换相关泛函，从电子密度特征预测交换相关能量，用于密度泛函理论（DFT）计算。仓库包含五个组件：已发布的 skala Python 包（加载已发布 checkpoint 并通过 PySCF、GPU4PySCF、ASE 调用）、可训练模型定义、GauXC 集成、基准测试工具与文档站点。支持 Linux 与 Apple Silicon macOS，GPU 加速下 SCF 迭代成本接近半局域泛函；模型约 38.5 万参数，当前推荐版本为 skala-1.1。
+微软研究院 AI for Science 开发的神经网络交换相关泛函：从电子密度特征预测交换相关能量，约38.5万参数，发布版提供 skala-1.1/1.0 检查点，通过 load_functional 加载。仓库含 Python 包、可训练模型定义、GauXC 集成、基准测试与 C++/Fortran 编译示例。支持 PySCF、GPU4PySCF 与 ASE 三种接口，GPU 上开销接近半局域 DFT，CPU 上小分子体系存在开销。官方模型加载时自动校验 SHA-256 哈希。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Microsoft Research AI for Science 开发的神经网络交换相关泛函，从�
 
 ## 能力要点
 
-- 神经网络泛函通过 PySCF/GPU4PySCF/ASE 运行 SCF 与几何优化
-- 提供 C++/Fortran/C 编译示例（libtorch/FTorch/GauXC）
-- 官方 .fun 模型加载时自动校验 SHA-256 完整性
-- 提供 pixi 锁定环境（CUDA 12/13 与 CPU）
+- 基于深度学习的交换相关泛函，约38.5万参数
+- 提供 PySCF、GPU4PySCF、ASE 三种使用接口
+- 支持 Linux 与 macOS Apple Silicon，Python 3.11–3.13
+- 官方模型加载前自动进行 SHA-256 完整性校验
 
 ## 适用场景
 
-- 主族热化学、动力学与非共价相互作用 DFT 计算
-- 通过 GPU4PySCF 加速含数百原子体系的 SCF 迭代
-- 用 ASE 计算器做能量、力与几何优化工作流
-- 通过 GauXC 集成到第三方 DFT 代码
+- 量子化学计算中用 Skala 替代传统泛函进行 SCF 计算
+- 分子体系的能量、力与几何优化工作流
+- 将 Skala 通过 GauXC 集成到第三方 DFT 代码
 
 ## 场景标签
 
@@ -45,14 +44,14 @@ Microsoft Research AI for Science 开发的神经网络交换相关泛函，从�
 
 ```mermaid
 xychart-beta
-    title "microsoft/skala 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-16"]
+    title "microsoft/skala 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-16", "2026-12-17"]
     y-axis "stars" 273 --> 278
-    line [274, 275, 276, 275, 276, 277]
+    line [274, 275, 276, 275, 276, 277, 277]
 ```
 
-2026-11-17 274 → 2026-12-16 277（+3）
+2026-11-18 274 → 2026-12-17 277（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `4eead0e95fd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9e6ea84c3e25` · [字段定义](../../DATASET.md)*

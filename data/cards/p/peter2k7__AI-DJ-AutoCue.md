@@ -41,6 +41,18 @@
 > L33: - **VirtualDJ Support:** Writes up to 12 cue points and labels directly into `database.xml` (automatically creates 
 > L50: - **Serato DJ Pro Support:** Embeds `Serato Markers2` tags with full cue names and RGB colors directly into `.mp3`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "peter2k7/AI-DJ-AutoCue 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ceddfc4542da` · [字段定义](../../DATASET.md)*

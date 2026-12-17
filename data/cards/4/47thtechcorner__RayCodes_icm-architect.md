@@ -41,6 +41,18 @@
 > L36: > **Note**: You can swap `qwen2.5:3b` with any small local Ollama model (e.g. `llama3.2:3b`, `gemma3:4b`) by settin
 > L50: - 🔄 **Zero Vendor Lock-In**: Switch freely between Ollama, Gemini CLI, Claude Code, and Codex using standard `AGENT
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "47thtechcorner/RayCodes_icm-architect 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f0a59fce1bef` · [字段定义](../../DATASET.md)*

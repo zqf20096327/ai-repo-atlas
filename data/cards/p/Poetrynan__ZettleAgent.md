@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Poetrynan/ZettleAgent 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    title "Poetrynan/ZettleAgent 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-17 90 → 2026-12-16 91（+1）
+2026-11-18 91 → 2026-12-17 91（+0）
 
 
 ---

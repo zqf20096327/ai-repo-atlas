@@ -46,13 +46,13 @@ PyQt6 桌面客户端，通过微信官方 iLink Bot（ClawBot）协议扫码连
 
 ```mermaid
 xychart-beta
-    title "mrliuzhiyu/Wechat-Claude-bot 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "mrliuzhiyu/Wechat-Claude-bot 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 18 --> 27
-    line [26, 19]
+    line [26, 19, 19]
 ```
 
-2026-11-17 26 → 2026-12-16 19（-7）
+2026-11-18 26 → 2026-12-17 19（-7）
 
 
 ---

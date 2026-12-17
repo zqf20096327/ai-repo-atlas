@@ -2,9 +2,9 @@
 
 ⭐ 391 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/init-co-jp/diff-tour) · 组织维护
 
-**把 git diff 变成 LLM 生成的分步导览 TUI，供开发者学习**
+**给读代码的开发者：把 git diff 变成 LLM 撰写的引导式 TUI 导览**
 
-diff-tour 是只读终端 TUI，调用用户已登录的 LLM 命令行工具（Claude Code、Codex CLI、Gemini CLI、OpenCode、Copilot CLI、Pi）读取 git 变更，生成带导航的分步导览：改动目的、审阅重点、思考题与答案。它通过向各工具传入严格参数（限只读工具、禁 MCP/网络/写入、会话不持久）控制 LLM 行为，tour 为 JSON 并校验文件行号引用，本工具自身不发起网络请求。需 git 和一个受支持的 LLM CLI；tour 生成需 2-5 分钟。
+一个只读的终端 TUI 工具，用 git archive/diff/log 导出仓库的两个提交快照到缓存目录，在其中以受限的只读权限启动用户已登录的 LLM 命令行工具（Claude Code、Codex CLI、Gemini CLI、OpenCode 2、Copilot CLI 或 Pi），按固定提示词生成一份 JSON 格式的 tour，校验文件与行号引用后以两键翻页呈现：变更目的、阅读顺序、评审问题（先猜答案再看答案）与判定标准。tour 本身不发网络请求、无服务器、不采集遥测；每次生成需 2-5 分钟。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ diff-tour 是只读终端 TUI，调用用户已登录的 LLM 命令行工具（C
 
 ## 能力要点
 
-- 只读 TUI：逐步浏览 LLM 生成的 diff 导览（→/←/q）
-- 对每个 LLM CLI 传入只读限制参数并禁用 MCP、网络与会话持久化
-- 校验导览 JSON 中的文件与行号引用，错误最多回传修正两次
-- 本工具自身无服务器、无遥测，导览缓存后可秒开
+- 只读保证由传给各 LLM 工具的命令行 flags 强制执行，而非仅靠提示词（如 Claude Code 仅留 Read/Grep/Glob）
+- 通过 .gitignore 排除的文件（如 .env）永不导出，导出目录在生成后删除
+- 校验 tour 中的文件/行号引用，错误自动回传 LLM 修复（至多两次）
+- 面向资深工程师视角的评审知识以日语收集于 internal/generate/lessons，每次生成前由 LLM 读取
 
 ## 适用场景
 
-- 接入新代码库时按导览理解一次变更的设计意图
-- 学习资深工程师审阅代码时的关注点与提问方式
-- 在不改动工作区的前提下审阅分支或未提交变更
+- 入职新团队时跟着导览理解分支上的改动
+- 自学阅读代码改动时练习评审视角并核对答案
+- 在不改动工作区的前提下了解一个变更的设计取舍
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ diff-tour 是只读终端 TUI，调用用户已登录的 LLM 命令行工具（C
 
 ## 证据(README 行号)
 
+> L20: You need git and one of Claude Code, Codex CLI, Gemini CLI, OpenCode 2, Copilot CLI or Pi, signed in.
 > L51: `tour` turns a git change into a guided tour you step through with two keys, **→** and **←**. The tour shows what a
 > L60: The tour is written by an LLM you already use: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI or Pi. `to
-> L71: 1. **Export.** `tour` reads your repository with `git archive`, `git diff` and `git log`, and writes the files into
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "init-co-jp/diff-tour 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 375 --> 390
-    line [376, 377, 378, 379, 382, 383, 384, 385, 386, 387, 388, 389]
+    title "init-co-jp/diff-tour 星数(近 13 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 375 --> 392
+    line [376, 377, 378, 379, 382, 383, 384, 385, 386, 387, 388, 389, 391]
 ```
 
-2026-11-17 376 → 2026-12-16 389（+13）
+2026-11-18 376 → 2026-12-17 391（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `27a8317e1f06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f4c26d5bc500` · [字段定义](../../DATASET.md)*

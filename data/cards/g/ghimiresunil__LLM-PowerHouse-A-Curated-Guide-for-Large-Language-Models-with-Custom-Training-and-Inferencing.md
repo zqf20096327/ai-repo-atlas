@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-12", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 733 --> 737
-    line [735, 736, 735, 734, 735, 734, 734]
+    title "ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-12-12", "2026-12-13", "2026-12-17"]
+    y-axis "stars" 732 --> 737
+    line [736, 735, 734, 735, 734, 733]
 ```
 
-2026-11-17 735 → 2026-12-16 734（-1）
+2026-11-18 736 → 2026-12-17 733（-3）
 
 
 ---

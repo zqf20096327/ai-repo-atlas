@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 组织维护
 
-**Python agent 运行时：带策略审批、沙箱与可恢复运行的 agent harness**
+**Python 智能体运行时：策略管控、崩溃可续、全程留痕**
 
-面向 Python 开发者的 agent runtime：在模型外围提供循环、工具（含 MCP 客户端）、上下文、工作区与 sub-agent，并加入每动作策略（allow/ask/deny）、沙箱化命令执行、预算、可从崩溃中恢复的 durable run 与全量轨迹记录。可通过 Python、CLI 或 OmniServe HTTP 服务器使用；内存与任务存储支持 Redis/Postgres/MongoDB，遥测可导出至 OTLP/LangSmith/Opik/JSONL，并可在 Harbor 上跑 Terminal-Bench 基准。要求 Python 3.12–3.14，3.10/3.11 安装会中止。
+OmniCoreAgent 是面向 Python 的智能体运行时，围绕模型提供 harness（工具、上下文、记忆、工作区、子智能体）及运行真实任务所需的管控层：每个动作前的策略门（allow/ask/deny）、沙箱执行边界、美元/令牌预算、崩溃后从检查点恢复且不重复执行副作用、每步可读 trace 并导出至 OTLP/LangSmith/Opik/JSONL。可通过 Python、CLI（含 Harbor 基准与无头运行）或 OmniServe HTTP 服务使用。要求 Python 3.12–3.14。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 每动作策略审批（allow/ask/deny）与前缀规则匹配的 shell 命令管控
-- durable run：暂停恢复、进程死亡后从检查点继续、不重复非幂等调用
-- 沙箱执行支持 Docker、E2B、Modal、Daytona、Vercel 等 provider
-- 支持 MCP 服务器（stdio/SSE/streamable HTTP/OAuth）与 sub-agent worker profile
+- 每个动作前策略门控（allow/ask/deny）与人工审批暂停
+- 运行崩溃后从检查点恢复，非幂等调用不静默重做
+- 每次运行生成完整 trace，可导出 OTLP/LangSmith/Opik/JSONL
+- 沙箱执行（Docker/E2B/Modal/Daytona/Vercel 等）与预算控制
 
 ## 适用场景
 
-- 构建需要人工审批与预算控制的后台 agent 任务
-- 让 agent 在沙箱中执行 shell 命令并保留完整审计轨迹
-- 通过 OmniServe 以 REST/SSE 服务化运行 agent
-- 在 Harbor 上运行 Terminal-Bench 基准评估 agent
+- 让智能体执行退款、修测试等真实操作并保留人工审批环节
+- CI 中无头运行智能体任务并产出可审计轨迹
+- 把智能体部署为后台定时/事件驱动任务并控制花费
+- 在 Terminal-Bench/Harbor 上对智能体做可复现评测
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`多智能体` `模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: OmniCoreAgent is an **agent runtime** for Python. It includes the **harness**,
-> L30: of every step. You use it from Python, from the command line, or as an HTTP
+> L27: OmniCoreAgent is an **agent runtime** for Python. It includes the **harness**,
+> L31: of every step. You use it from Python, from the command line, or as an HTTP
+> L38: |**Control**|decided before every action|a policy (allow, ask a person, or refuse), approvals, budgets, a sandbox t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "omnirexflora-labs/omnicoreagent 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-12-17"]
     y-axis "stars" 252 --> 255
     line [254, 253, 254, 254]
 ```
 
-2026-11-17 254 → 2026-12-16 254（+0）
+2026-11-18 254 → 2026-12-17 254（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `0d91e932553c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `08504ea35db9` · [字段定义](../../DATASET.md)*

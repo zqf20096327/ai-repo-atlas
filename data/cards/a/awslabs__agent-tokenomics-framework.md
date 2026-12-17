@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awslabs/agent-tokenomics-framework 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 4 --> 20
-    line [5, 9, 19]
+    title "awslabs/agent-tokenomics-framework 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 28
+    line [5, 9, 19, 26]
 ```
 
-2026-12-10 5 → 2026-12-16 19（+14）
+2026-12-10 5 → 2026-12-17 26（+21）
 
 
 ---

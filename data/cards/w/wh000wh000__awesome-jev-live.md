@@ -1,10 +1,10 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 360 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
+⭐ 360 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护
 
-**面向开发者的 Jev/System One 生态证据分级索引清单**
+**Jev 决策模型生态的证据分级索引清单，每 2 小时自动重建**
 
-自动重建的 Jev 生态聚合清单：仓库内流水线每 2 小时采集、过滤并复核条目，收录 794 条涵盖官方 SDK、社区客户端、MCP 工具、agent 与应用，支持 20 种界面语言。核心机制是证据分级（official/observed/inferred/unverified），标明每条目的核验程度；首页按证据等级与星数给出分类首推。README 同时解释 Jev 模型的接口形态（Choice/Score/Noul 原语）、已知局限与校准建议。
+围绕 TypeSafe AI 的 Jev/System One 决策模型构建的自动维护型 awesome 清单：由仓库内流水线采集、过滤并复核条目，当前收录 799 项、覆盖 24 种实现语言，按官方 SDK、社区客户端、基准、应用等类别组织，每 2 小时重建一次。每条目附证据分级（official/observed/inferred/unverified）、星标与最后推送时间，并提供 20 种语言的 README 版本。清单本身不含产品安装与运行方式，以 MIT 许可发布，另有站点链接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每 2 小时自动重建的活跃索引，794 条、24 种实现语言
-- official/observed/inferred/unverified 四级证据分级可按级过滤
-- Choice/Score/Noul 类型化决策原语与已知局限的说明表
-- 20 种语言的多语言版本
+- 每 2 小时由流水线自动重建的实时索引，当前 799 条
+- 四级证据分级（official/observed/inferred/unverified）可过滤
+- 20 种语言的 README 版本
+- 按类别给出每类的 Picks 排名（声明为排序而非推荐）
 
 ## 适用场景
 
-- 查找 TypeSafe System One / Jev 相关的 SDK 与客户端
-- 按核验程度筛选可参考的生态项目
-- 了解 Jev 模型的适用任务类型与已知局限
+- 查找接入 TypeSafe System One API 的官方与社区 SDK
+- 按证据可信度筛选 Jev 生态项目
+- 跟踪 Jev 相关基准、评测与开源复现的新收录
 
 ## 场景标签
 
@@ -39,21 +39,20 @@
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
 > L20:  Every entry below was collected, filtered and re-checked by the pipeline in this repository. Numbers and timestamp
-> L81: Most lists in this space assert inclusion. This one says how much it actually verified, then lets you filter accord
-> L87: |`inferred`|Matched on an ambiguous signal plus corroborating vocabulary, but not yet read line by line.|
+> L85: |`official`|Published by TypeSafe AI itself.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wh000wh000/awesome-jev-live 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16"]
+    title "wh000wh000/awesome-jev-live 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 358 --> 383
-    line [380, 379, 380, 381, 360]
+    line [380, 379, 380, 381, 360, 360]
 ```
 
-2026-11-17 380 → 2026-12-16 360（-20）
+2026-11-18 380 → 2026-12-17 360（-20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `8193ba81d735` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f58bf359ee4a` · [字段定义](../../DATASET.md)*

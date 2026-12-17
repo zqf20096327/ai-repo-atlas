@@ -1,10 +1,10 @@
 # agent-sh/computer-use-linux
 
-⭐ 1,069 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/agent-sh/computer-use-linux) · 个人维护
+⭐ 1,069 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/agent-sh/computer-use-linux) · 组织维护
 
-**给 AI agent 提供 Linux 桌面控制的 MCP 服务器与 CLI**
+**为 AI agent 提供对 Linux 桌面的原生控制（MCP 服务器和 CLI）**
 
-Rust 编写的 MCP 服务器与 CLI，提供三个二进制：主服务器/CLI、COSMIC Wayland helper 与点击穿透的活动指示器。供 Claude Code、Codex、Pi、Hermes 等 MCP host 调用，能力覆盖 AT-SPI 语义树读取、窗口枚举与聚焦、截图、点击/拖拽/滚动/输入、语义 accessibility 操作与批量调用。支持 GNOME、KDE、Hyprland、Sway 等 Wayland 合成器与 X11；预编译 x86_64/aarch64 二进制要求 glibc 2.28+，旧系统可从源码构建。
+一个基于 Rust 的 MCP 服务器和 CLI，为 AI agent 提供对 Linux 桌面的结构化控制：语义化 AT-SPI 无障碍树、有限截图、compositor 感知的窗口定位、Wayland/X11 输入合成以及单次往返操作后验证。它支持多个 compositors，包括 GNOME、KDE Plasma、Hyprland、niri、COSMIC、i3、Sway、labwc 以及其他 wlroots compositors 和 X11。它通过 Claude Code/Codex CLI 的插件、Pi 原生工具、Hermes Agent 以及任何 stdio MCP 客户端进行集成。提供 crates.io 和 npm 包，并包含针对 x86_64/aarch64 的预构建二进制文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 MCP 服务器与 CLI，提供三个二进制：主服务器/CLI�
 
 ## 能力要点
 
-- 通过 AT-SPI 语义选择器定位元素，支持点击、输入与 set_value 等操作
-- compositor 感知的窗口注册表，覆盖 GNOME/KWin/Hyprland/niri/i3/labwc 等后端
-- doctor 命令输出结构化 JSON 就绪报告，含阻塞项与建议步骤
-- run_batch 单次调用串行执行最多 100 个桌面工具调用
+- Rust MCP 服务器和 CLI，支持 GNOME、KDE、Hyprland、niri、COSMIC、i3、Sway、labwc、wlroots 和 X11
+- 基于 AT-SPI 的语义元素选择器和操作（点击、类型检查、set_value），具备操作后验证功能
+- compositor 感知的窗口注册表：GNOME Shell 扩展、KWin DBus、hyprctl、niri IPC、i3 IPC 等
+- 基于 MCP 的工具：截图、点击、拖拽、滚动、按键输入、批量调用、可选 shell/REPL 工具
 
 ## 适用场景
 
-- 让编码 agent 操作本地 Linux 桌面完成 GUI 任务
-- 在 Wayland 会话中为 agent 提供截图与窗口控制
-- 通过语义 accessibility 树替代纯坐标点击驱动桌面应用
+- 让 AI agent 通过语义化无障碍选择器点击/输入/操作 Linux 桌面应用
+- 在 Wayland/X11 上自动化基于 GUI 的工作流（窗口定位、截图、输入）
+- 为 agent 工作流提供结构化的桌面就绪度诊断（doctor）
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ Rust 编写的 MCP 服务器与 CLI，提供三个二进制：主服务器/CLI�
 ```mermaid
 xychart-beta
     title "agent-sh/computer-use-linux 星数(近 26 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 880 --> 1066
-    line [895, 899, 903, 907, 912, 916, 920, 928, 946, 952, 955, 961, 965, 972, 980, 983, 989, 992, 998, 1003, 1014, 1021, 1024, 1026, 1028, 1051]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 882 --> 1086
+    line [899, 903, 907, 912, 916, 920, 928, 946, 952, 955, 961, 965, 972, 980, 983, 989, 992, 998, 1003, 1014, 1021, 1024, 1026, 1028, 1051, 1069]
 ```
 
-2026-11-17 895 → 2026-12-16 1,051（+156）
+2026-11-18 899 → 2026-12-17 1,069（+170）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0696029b8ecc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d8285b8fc9ac` · [字段定义](../../DATASET.md)*

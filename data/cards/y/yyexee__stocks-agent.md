@@ -42,6 +42,18 @@
 > L6: ## A benchmark for LLM trading agents, with news replayed by the minute it was published
 > L57: - You **study LLM trading agents** and need data and a setup that others can repeat: three frozen markets (the 2020
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/stocks-agent 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-16 9 → 2026-12-17 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e2c686ce1195` · [字段定义](../../DATASET.md)*

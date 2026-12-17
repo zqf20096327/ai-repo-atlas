@@ -41,6 +41,18 @@ Go 后端 + Next.js 前端 + PostgreSQL 的自主渗透测试平台：agent 探�
 > L3: AI 自主渗透测试系统（Go 后端 + Next.js 前端）
 > L97: > 依赖数据库 **PostgreSQL**；探索需配置 **LLM**（`ANTHROPIC_API_KEY` 或 `OPENAI_API_KEY`，也可在 UI 里配）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "milo-reno/ARTEX-Reno 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-16 3 → 2026-12-17 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0e225a7b4a48` · [字段定义](../../DATASET.md)*

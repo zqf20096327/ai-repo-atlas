@@ -41,6 +41,18 @@
 > L5: **An open-source drone ground station for Windows PCs, handhelds and Apple Silicon Macs.**
 > L38: **Vision** is an experimental tool that runs ONNX models on your device. Download a model from **F2 → Model store**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "josete734/cometa 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-16 11 → 2026-12-17 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8c19bb0732c2` · [字段定义](../../DATASET.md)*

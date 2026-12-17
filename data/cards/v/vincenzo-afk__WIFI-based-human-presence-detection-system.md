@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vincenzo-afk/WIFI-based-human-presence-detection-system 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-03", "2026-12-10", "2026-12-16"]
+    title "vincenzo-afk/WIFI-based-human-presence-detection-system 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 45 --> 49
-    line [46, 47, 48, 47]
+    line [46, 47, 48, 47, 48]
 ```
 
-2026-11-17 46 → 2026-12-16 47（+1）
+2026-11-18 46 → 2026-12-17 48（+2）
 
 
 ---

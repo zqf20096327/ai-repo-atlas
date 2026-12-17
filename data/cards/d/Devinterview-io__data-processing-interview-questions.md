@@ -46,12 +46,12 @@ Devinterview.io 维护的面试题知识库，收录 100 道数据处理（data 
 ```mermaid
 xychart-beta
     title "Devinterview-io/data-processing-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-17 35 → 2026-12-16 35（+0）
+2026-11-18 35 → 2026-12-17 35（+0）
 
 
 ---

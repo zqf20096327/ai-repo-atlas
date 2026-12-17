@@ -42,6 +42,18 @@
 > L25: Ink is a complete paper-like notebook for the BOOX Tab Ultra C Pro, with the tablet's own fast hardware ink, a penc
 > L38: |**Your AI, your choice**|Free services, your own key, a model on your own computer, or your Mac. One tap to switch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rzkowskii/Ink-BOOX 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a9653d2aca0e` · [字段定义](../../DATASET.md)*

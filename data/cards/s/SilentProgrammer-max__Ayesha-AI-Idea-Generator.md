@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "SilentProgrammer-max/Ayesha-AI-Idea-Generator 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-16"]
+    title "SilentProgrammer-max/Ayesha-AI-Idea-Generator 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-17"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-12-16 11（+1）
+2026-11-28 10 → 2026-12-17 11（+1）
 
 
 ---

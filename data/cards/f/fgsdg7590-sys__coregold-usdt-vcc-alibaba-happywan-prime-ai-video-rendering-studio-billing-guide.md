@@ -41,6 +41,18 @@
 > L24: Select a **Team Plan** under **Apply for Card** when multiple creators need isolated cards funded from a central st
 > L41: ### Step 2: Deposit USDT via TRON (TRC20)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-16 5 → 2026-12-17 8（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c103d162188d` · [字段定义](../../DATASET.md)*

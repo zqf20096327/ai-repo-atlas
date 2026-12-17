@@ -45,12 +45,12 @@ Abdallah Dib 的 GitHub Pages 个人网站，作者任职于 Ubisoft La Forge（
 ```mermaid
 xychart-beta
     title "abdallahdib/abdallahdib.github.io 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-17 29 → 2026-12-16 29（+0）
+2026-11-18 29 → 2026-12-17 29（+0）
 
 
 ---

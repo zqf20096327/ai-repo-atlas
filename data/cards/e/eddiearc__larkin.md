@@ -45,13 +45,13 @@ Larkin 是一个本地 Runtime Host 进程，将外部安装的五种 Coding Age
 
 ```mermaid
 xychart-beta
-    title "eddiearc/larkin 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "eddiearc/larkin 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 100 --> 114
-    line [113, 101]
+    line [113, 101, 101]
 ```
 
-2026-11-17 113 → 2026-12-16 101（-12）
+2026-11-18 113 → 2026-12-17 101（-12）
 
 
 ---

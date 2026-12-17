@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "whz39coding/GithubCollectAgent 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "whz39coding/GithubCollectAgent 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 30 --> 34
-    line [33, 31]
+    line [33, 31, 31]
 ```
 
-2026-11-17 33 → 2026-12-16 31（-2）
+2026-11-18 33 → 2026-12-17 31（-2）
 
 
 ---

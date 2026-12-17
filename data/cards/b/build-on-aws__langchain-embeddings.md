@@ -45,13 +45,13 @@ AWS build-on-aws 维护的学习型仓库，用 Python 演示基于 Amazon Bedro
 
 ```mermaid
 xychart-beta
-    title "build-on-aws/langchain-embeddings 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-12-16"]
+    title "build-on-aws/langchain-embeddings 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-17"]
     y-axis "stars" 57 --> 60
-    line [58, 59, 58, 58]
+    line [59, 58, 58]
 ```
 
-2026-11-17 58 → 2026-12-16 58（+0）
+2026-11-18 59 → 2026-12-17 58（-1）
 
 
 ---

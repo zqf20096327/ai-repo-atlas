@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HarcoChen/dsh-vsc-integration 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-05", "2026-12-16"]
+    title "HarcoChen/dsh-vsc-integration 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-05", "2026-12-16", "2026-12-17"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23]
+    line [23, 24, 23, 23]
 ```
 
-2026-11-17 23 → 2026-12-16 23（+0）
+2026-11-18 23 → 2026-12-17 23（+0）
 
 
 ---

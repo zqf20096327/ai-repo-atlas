@@ -45,12 +45,12 @@ TReND-CaMinA 入门级密集课程的配套仓库，存放课程编码练习；�
 ```mermaid
 xychart-beta
     title "trendinafrica/TReND-CaMinA 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-17 33 → 2026-12-16 33（+0）
+2026-11-18 33 → 2026-12-17 34（+1）
 
 
 ---

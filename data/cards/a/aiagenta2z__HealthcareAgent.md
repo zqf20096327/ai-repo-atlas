@@ -45,12 +45,12 @@ PyPI 包 HealthcareAgent 的官方仓库，为开发医疗健康相关 AI Agent 
 ```mermaid
 xychart-beta
     title "aiagenta2z/HealthcareAgent 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-17 31 → 2026-12-16 31（+0）
+2026-11-18 31 → 2026-12-17 31（+0）
 
 
 ---

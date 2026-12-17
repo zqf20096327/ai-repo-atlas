@@ -44,12 +44,12 @@ lucidrains 对 UCSD Ye 等人 Dex1B 论文（Learning with 1B Demonstrations for
 ```mermaid
 xychart-beta
     title "lucidrains/Dex1B 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-05", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-05", "2026-12-10", "2026-12-17"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-17 31 → 2026-12-16 33（+2）
+2026-11-18 31 → 2026-12-17 33（+2）
 
 
 ---

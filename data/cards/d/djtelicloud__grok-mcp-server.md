@@ -45,13 +45,13 @@ UniGrok 是以 Docker Compose 运行的本地 MCP 服务与网关，在 4765 端
 
 ```mermaid
 xychart-beta
-    title "djtelicloud/grok-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "djtelicloud/grok-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-11-17 24 → 2026-12-16 25（+1）
+2026-11-18 24 → 2026-12-17 25（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L7:  Self-hosted agent orchestrator. Your agents work in a VM, you steer from your phone.
 > L28: You hand unc a piece of work and pick a workflow for it. An agent or a team of agents runs it on your own machine o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uncooks/unc 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-16 11 → 2026-12-17 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `708abec91b80` · [字段定义](../../DATASET.md)*

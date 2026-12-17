@@ -41,6 +41,18 @@
 > L24: Tenable Docs MCP indexes that structure and exposes it through MCP tools, so an assistant can:
 > L153: The server speaks MCP over stdio, so a client runs it as a command. **Connecting MCP clients** has a guide for eac
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lanz/tenable-docs-mcp 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d79ef970ceae` · [字段定义](../../DATASET.md)*

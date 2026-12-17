@@ -40,6 +40,18 @@
 > L11: The purpose of that labour is not data cleaning as such, but training a model that translates between Zhuang and Ch
 > L86: - **An agentic data-engineering pipeline** (`data_pipeline/`) with all four stages: segmentation and language class
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "e3chovivi/ZhuangLLM 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 16
+    line [8, 15]
+```
+
+2026-12-16 8 → 2026-12-17 15（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f195a1f18dd9` · [字段定义](../../DATASET.md)*

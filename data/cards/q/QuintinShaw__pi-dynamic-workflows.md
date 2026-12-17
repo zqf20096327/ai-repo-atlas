@@ -2,9 +2,9 @@
 
 ⭐ 621 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/QuintinShaw/pi-dynamic-workflows) · [官网](https://quintinshaw.github.io/pi-dynamic-workflows/) · 个人维护
 
-**给 Pi 编码代理增加多子代理动态编排工作流的扩展包**
+**面向 Pi 的动态子代理编排扩展：一个提示分发为多代理工作流**
 
-面向 Pi 编码代理的扩展包：把一个请求转成 JavaScript 编排脚本，通过 agent/parallel/pipeline/phase 等运行时函数将任务分发到隔离的子代理会话，支持按 small/medium/big 分层或指定 provider/model 路由、git worktree 隔离、日志化断点续跑与 token/成本统计。提供 /workflows 交互导航、5 个内置工作流（deep-research、code-review 等）、关键词触发与 /ultracode 常开模式。通过 npm 安装，需在 Pi 环境中运行。
+Pi 编辑器的扩展包，把单个请求编译为确定性的 JavaScript 编排脚本，通过 agent()/parallel()/pipeline() 等运行时函数将任务分发给最多 16 个并发、1000 个总计的隔离子代理会话，支持按 small/medium/big 层级或指定 provider/model 路由模型、git worktree 分支隔离、日志式断点续跑（复用已完成调用）、逐代理 token 与成本计量、/workflows 交互面板与后台运行控制。内置 deep-research、code-review 等 5 种模式，关键词 workflow 触发或命令显式调用。以 npm 包形式通过 pi install 安装。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- JavaScript 编排脚本：agent/parallel/pipeline/verify/judgePanel 等运行时函数
-- 最多 16 并发/1000 总量子代理，支持 git worktree 分支隔离
-- 日志化断点续跑（prefix 与 replay-completed 两种恢复模式）
-- 逐会话记录真实 token 与成本，支持 run/phase/agent 预算
+- agent()/parallel()/pipeline() 等 JavaScript 运行时编排原语，含 verify/judgePanel 等质量模式
+- 按层级或指定 provider/model 的逐代理模型路由
+- 日志式 resume 与 git worktree 隔离，逐代理 token/成本计量
+- /workflows TUI 面板与 list/status/pause/resume/stop 运行控制
 
 ## 适用场景
 
-- 对整个代码库的路由做缺失鉴权检查等范围较大的审计
-- 多视角代码评审与对抗式评审
-- 大型重构拆分给并行子代理执行
-- 带来源核验与引用的深度研究
+- 对整个代码库做路由鉴权缺失等大范围审计
+- 多视角代码评审与大型重构的并行分发
+- 需要来源核查的深度研究任务
+- 中断后按日志复用已完成子代理结果继续跑
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: pi-dynamic-workflows turns one prompt into a routed, resumable, cross-checked fleet of Pi subagents
 > L11: Turn one request into a JavaScript orchestration script that fans work out across isolated subagents, routes each t
-> L20: pi install npm:@quintinshaw/pi-dynamic-workflows
+> L37: 1. **Orchestrate** — Pi writes a deterministic JavaScript workflow with `agent()`, `parallel()`, `pipeline()`, and 
+> L53: - **Per-agent model routing** — use `small`, `medium`, or `big` tiers, or choose an exact provider/model and thinki
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "QuintinShaw/pi-dynamic-workflows 星数(近 21 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    title "QuintinShaw/pi-dynamic-workflows 星数(近 22 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 593 --> 624
-    line [596, 597, 595, 596, 602, 604, 605, 606, 605, 608, 611, 612, 611, 612, 615, 619, 621, 622, 621, 620, 621]
+    line [596, 597, 595, 596, 602, 604, 605, 606, 605, 608, 611, 612, 611, 612, 615, 619, 621, 622, 621, 620, 621, 621]
 ```
 
-2026-11-17 596 → 2026-12-16 621（+25）
+2026-11-18 596 → 2026-12-17 621（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1c489db3fb5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `24bbc2eaf99c` · [字段定义](../../DATASET.md)*

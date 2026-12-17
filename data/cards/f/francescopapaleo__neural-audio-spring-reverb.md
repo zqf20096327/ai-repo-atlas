@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "francescopapaleo/neural-audio-spring-reverb 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "francescopapaleo/neural-audio-spring-reverb 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-17 66 → 2026-12-16 67（+1）
+2026-11-18 67 → 2026-12-17 67（+0）
 
 
 ---

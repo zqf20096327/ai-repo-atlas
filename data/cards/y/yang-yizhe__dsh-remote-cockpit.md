@@ -41,6 +41,18 @@
 > L3: Remote compute cockpit for DeepSeek Harness (DSH): SSH servers, live GPU/CPU telemetry, durable jobs, prompt plans, 
 > L45: Requirements: DeepSeek Harness `>=0.3.0-rc.1 <0.4.0`. No separate Node.js install is needed.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yang-yizhe/dsh-remote-cockpit 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `de19b599d88d` · [字段定义](../../DATASET.md)*

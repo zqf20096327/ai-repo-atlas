@@ -41,6 +41,18 @@
 > L203: |**AI**|Google Gemini REST API: a fast model for stuck detection, a main model for the interviewer and evaluation,
 > L217: |Gemini API key|Optional. Without it the app still runs, using heuristics and hint templates|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JatinRawal30/Cognify-AI 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cffa30ff492f` · [字段定义](../../DATASET.md)*

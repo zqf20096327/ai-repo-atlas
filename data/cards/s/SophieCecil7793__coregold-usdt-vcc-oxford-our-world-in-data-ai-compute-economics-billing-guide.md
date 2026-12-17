@@ -44,13 +44,13 @@ README 为一篇运营性指南，围绕 CoreGold 虚拟卡（以 USDT/TRON TRC2
 
 ```mermaid
 xychart-beta
-    title "SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    title "SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 22 --> 82
-    line [27, 43, 65, 72, 77]
+    line [27, 43, 65, 72, 77, 77]
 ```
 
-2026-12-10 27 → 2026-12-16 77（+50）
+2026-12-10 27 → 2026-12-17 77（+50）
 
 
 ---

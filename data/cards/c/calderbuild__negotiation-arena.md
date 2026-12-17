@@ -41,6 +41,18 @@ A2A 谈判应用：用户经 SecondMe OAuth 登录后，其 AI 分身作为甲�
 > L17: - **甲方 (Agent A):** SecondMe Chat API 驱动，代表用户立场
 > L18: - **乙方 (Agent B):** DeepSeek LLM 驱动，扮演谈判对手
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calderbuild/negotiation-arena 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ecd02d2d7de3` · [字段定义](../../DATASET.md)*

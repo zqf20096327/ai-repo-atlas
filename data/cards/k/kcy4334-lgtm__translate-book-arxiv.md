@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kcy4334-lgtm/translate-book-arxiv 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-09", "2026-12-16"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "kcy4334-lgtm/translate-book-arxiv 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-09", "2026-12-17"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-11-17 43 → 2026-12-16 45（+2）
+2026-11-18 44 → 2026-12-17 45（+1）
 
 
 ---

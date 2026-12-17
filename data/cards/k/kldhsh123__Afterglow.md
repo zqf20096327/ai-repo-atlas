@@ -2,9 +2,9 @@
 
 ⭐ 332 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kldhsh123/Afterglow) · [官网](https://afterglow.kldhsh.top) · 个人维护 · 中文 README
 
-**用真实聊天记录经 RAG 构建本地 AI 陪伴应用**
+**从真实聊天记录构建关系记忆的本地 AI 陪伴工具**
 
-Afterglow 是一个本地托管的 AI 陪伴应用：从 QQ、微信、抖音、WhatsApp、Telegram、Discord 等导出的聊天记录中清洗、切分并向量化，构建可检索的关系记忆、角色设定与表达风格，通过五路向量混合检索（RRF、可选重排）为聊天模型提供历史证据，生成延续原交流风格的回复。不微调模型权重；数据默认留在本地 LanceDB，支持 PII 脱敏与 Bearer 鉴权，提供 OpenAI 兼容 API 及 QQ/微信机器人适配器。README 提醒需获得数据授权并区分生成文本与真人。
+本地部署的 AI 陪伴应用：将导出的真实聊天记录清洗、切分并向量化（LanceDB 本地存储），结合角色设定、作息模式、生活状态与关系记忆，通过 RAG 五路向量检索为聊天模型提供历史证据，生成延续原有交流风格的回复；提供 OpenAI 兼容 API 供外部客户端接入。不做模型微调、不修改权重。支持 QQ/微信/抖音/WhatsApp/Telegram/Discord 等多种导出格式导入，提供 Windows 桌面客户端、Docker 部署与源码运行三种方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Afterglow 是一个本地托管的 AI 陪伴应用：从 QQ、微信、抖音、
 
 ## 能力要点
 
-- 多来源聊天导入：QQ、微信、抖音、WhatsApp、Telegram、Discord 等 7 种导出格式
-- 五路向量混合检索，覆盖三类文本历史、图片描述与 Live memory，RRF 合并
-- 分层人设与状态：persona、作息画像、Life state、关系记忆与回复策略
-- OpenAI 兼容 Chat Completions/Responses API，可接外部客户端
+- 三层文本历史、图像描述与 Live 记忆的五路向量混合检索（RRF，可选重写/rerank）
+- 支持 QQChatExporter、WeFlow、抖音、WhatsApp、Telegram、DiscordChatExporter 多源导入
+- 本地优先存储：LanceDB 向量、角色与资源缓存，含 PII 脱敏与 Bearer 认证
+- OpenAI 兼容 Chat Completions/Responses API，配套 QQ/微信 bot 适配器
 
 ## 适用场景
 
-- 把和亲友的聊天记录变成可对话的记忆库
-- 自建带人设与作息状态的 AI 陪伴服务
-- 通过 QQ/微信机器人接入日常聊天
+- 将多年聊天记录转化为 AI 陪伴对话的记忆来源
+- 为 QQ/微信搭建延续个人表达风格的聊天 bot
+- 离线分析聊天记录的时间线、性格与关系报告
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Afterglow 是一个本地托管的 AI 陪伴应用：从 QQ、微信、抖音、
 
 ## 证据(README 行号)
 
-> L9: 通过真实聊天记录构建可检索的关系记忆、角色设定与表达风格。结合 RAG、角色上下文和兼容 OpenAI 的 API，让 AI 在新的对话中延续熟悉的交流方式。
 > L38: Afterglow is a locally hosted AI companion. It cleans, splits and vectorizes real chats, then combines persona, cir
 > L52: |Open integration|OpenAI-compatible Chat Completions and Responses APIs for external clients|
+> L84: Afterglow Desktop is the Windows desktop client for Afterglow. It bundles the original Afterglow core and a portabl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kldhsh123/Afterglow 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 326 --> 332
-    line [327, 328, 327, 329, 331, 331]
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-17"]
+    y-axis "stars" 326 --> 333
+    line [327, 328, 327, 329, 331, 332]
 ```
 
-2026-11-17 327 → 2026-12-16 331（+4）
+2026-11-18 327 → 2026-12-17 332（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `37b8638f1b85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `798f7c504771` · [字段定义](../../DATASET.md)*

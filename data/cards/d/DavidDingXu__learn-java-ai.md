@@ -41,6 +41,18 @@
 > L16: 以 Java 后端工程师熟悉的客户服务场景为主线，逐步理解模型调用、企业 RAG、受控 Agent，以及它们怎样接入现有业务系统。
 > L18: 适合有 Java / Spring Boot 经验的开发者。52 篇文章已全部公开，以 Spring AI 为主线，并通过独立实验比较其他框架与协议。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DavidDingXu/learn-java-ai 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7bc49f85619a` · [字段定义](../../DATASET.md)*

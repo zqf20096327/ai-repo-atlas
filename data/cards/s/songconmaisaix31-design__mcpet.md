@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "songconmaisaix31-design/mcpet 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 310 --> 313
-    line [311, 312, 312]
+    title "songconmaisaix31-design/mcpet 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 311 --> 313
+    line [312, 312]
 ```
 
-2026-11-17 311 → 2026-12-16 312（+1）
+2026-11-18 312 → 2026-12-17 312（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 3 --> 40
-    line [6, 15, 16, 37]
+    title "sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 42
+    line [6, 15, 16, 37, 39]
 ```
 
-2026-12-13 6 → 2026-12-16 37（+31）
+2026-12-13 6 → 2026-12-17 39（+33）
 
 
 ---

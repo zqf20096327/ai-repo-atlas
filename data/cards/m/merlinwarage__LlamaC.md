@@ -42,6 +42,18 @@
 > L5: LlamaC is one portable `.exe`: no installer, no runtime, no built-in browser, and about 4 MB of memory. It is made f
 > L63: 3. Run `llamac.exe`, open **Settings** (the cog at the top right), and enter the server address, for example `http:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "merlinwarage/LlamaC 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-16 14 → 2026-12-17 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `16d2782c6507` · [字段定义](../../DATASET.md)*

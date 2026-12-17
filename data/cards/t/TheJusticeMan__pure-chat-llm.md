@@ -47,12 +47,12 @@ Obsidian 社区插件，将任意笔记转为内联 AI 聊天界面，支持 Ope
 ```mermaid
 xychart-beta
     title "TheJusticeMan/pure-chat-llm 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-17 18 → 2026-12-16 18（+0）
+2026-11-18 18 → 2026-12-17 18（+0）
 
 
 ---

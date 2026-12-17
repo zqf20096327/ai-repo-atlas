@@ -40,6 +40,18 @@ Looprails 将 agent 技能从『模型自行遵循的指令文件』转为『由
 > L14: Looprails are what skills should have always been. A **controlled workflow process** that confines agents to what t
 > L20: One file runs four ways: in a terminal, in a browser, from a program over JSON lines, or from an agent through MCP 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SkyG-Org/Looprails 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-16 4 → 2026-12-17 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5f19e4d3cff6` · [字段定义](../../DATASET.md)*

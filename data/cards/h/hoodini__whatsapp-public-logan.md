@@ -41,6 +41,18 @@
 > L6:  It removes spam, answers when someone calls it, writes the daily summary, and locks the groups for Shabbat.
 > L46:     WAHA -- "events (websocket)" --> L["Logan<br/>Node.js + TypeScript"]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hoodini/whatsapp-public-logan 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
+```
+
+2026-12-16 90 → 2026-12-17 90（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d2a8442ca972` · [字段定义](../../DATASET.md)*

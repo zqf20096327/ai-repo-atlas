@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kun-lawyer/tianshu-legal-hub 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-14", "2026-12-17"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-14 12 → 2026-12-16 12（+0）
+2026-12-14 12 → 2026-12-17 13（+1）
 
 
 ---

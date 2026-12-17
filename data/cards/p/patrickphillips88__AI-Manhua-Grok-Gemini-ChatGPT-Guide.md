@@ -41,6 +41,18 @@
 > L9: 本文将详细介绍如何从零制作 AI 漫剧，以及如何通过 KJCARD 虚拟 Visa 卡准备海外 AI 工具订阅所需的支付方式。
 > L27: AI 工具准备 → 剧本创作 → 人物设计 → 分镜生成 → 图片转视频 → AI 配音 → 剪辑合成 → 发布运营
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9d3cbda0e439` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L4: > 将微信公众号文章转化为**无尾部脏字符、带规范 YAML Frontmatter、自动去重、支持多号定时追更**的高质量 Markdown，直接适配 Obsidian / Notion / 本地知识库与 AI RAG。
 > L22: - **开箱即用的本地 MCP 服务（16 个工具）**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MuelsyseStudio/WeChatSiphon 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f6fe161abf24` · [字段定义](../../DATASET.md)*

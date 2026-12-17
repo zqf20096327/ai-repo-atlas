@@ -45,12 +45,12 @@ Turftopic 是一个主题建模库，使用 sentence-transformers 产生的上�
 ```mermaid
 xychart-beta
     title "x-tabdeveloping/turftopic 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-17 128 → 2026-12-16 128（+0）
+2026-11-18 128 → 2026-12-17 128（+0）
 
 
 ---

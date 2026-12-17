@@ -46,12 +46,12 @@ Tenets 将版本化的架构规则安装到仓库本地，供 Claude Code、Curs
 ```mermaid
 xychart-beta
     title "bardiakhosravi/tenets 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-17 48 → 2026-12-16 48（+0）
+2026-11-18 48 → 2026-12-17 48（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 268 · 推送 2026-12-13 · [GitHub](https://github.com/Ye-D/PPML-Resource) · 个人维护
 
-**面向隐私保护机器学习研究者的论文与工具策展清单**
+**面向研究者的隐私保护机器学习论文索引清单**
 
-一个聚焦隐私保护机器学习的资料集合：收录 2026 年度 158 篇论文，按 9 个主题（安全推理、联邦学习、差分隐私、隐私泄露等）与 20 个发表 venue（安全、密码学、ML、系统、体系结构会议）双维度组织，提供 CSV 导出与选文标准说明，另设阅读路径板块按研究问题推荐对比阅读，并汇总早期论文、MPC/同态加密软件实现与博客教程。可通过邮件或提交渠道贡献条目。
+一份关于隐私保护机器学习（PPML）的论文聚合清单，覆盖安全多方计算（MPC）与同态加密（HE）在经典机器学习、深度学习和大语言模型训练与推理中的应用。条目按年份（2015–2027）组织，标注方法类型（2PC/3PC/4PC、FHE、CKKS、TFHE、FSS 等协议与方案分类），并附论文发表会议/期刊及部分论文的代码、ePrint、OpenReview 链接。该清单被收录于 IEEE 通信学会的 Best Readings 专题。内容为文献索引，不提供可运行的软件。
 
 ## 筛选速览
 
@@ -20,37 +20,39 @@
 
 ## 能力要点
 
-- 158 篇 2026 年论文按 9 主题与 20 venue 组织，提供 CSV
-- 按研究问题给出建议阅读路径（私有推理、加密训练、隐私审计）
-- 汇总 MPC、同态加密软件与教程等学习资源
+- 按年份组织的 MPC/HE 隐私保护机器学习论文索引（2015–2027）
+- 按方法分类标注：2PC/3PC/4PC、GC、FSS、FHE、CKKS、TFHE
+- 部分条目附 Code、ePrint、OpenReview 链接
+- 被收录于 IEEE Communications Society Best Readings
 
 ## 适用场景
 
-- 查找隐私保护机器学习方向的论文阅读切入点
-- 按会议或主题浏览安全推理/联邦学习研究进展
-- 查找 MPC 与同态加密的软件实现和基准
+- 查找 MPC/HE 在 LLM 推理保护方向的最新论文
+- 调研隐私保护机器学习各年度研究进展
+- 为相关研究定位论文代码与预印本链接
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A curated collection of papers and tools for protecting training data, queries and model weights.
-> L9: **158 papers** · **9 topics** · **20 venues** · CSV · Selection criteria
+> L3: Papers on **secure multi-party computation (MPC)** and **homomorphic encryption (HE)** for training and inference in
+> L5: > **PPML-Resource** has been included in the IEEE Communications Society’s **Best Readings in Privacy Preservation f
+> L9: ## Papers by year
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ye-D/PPML-Resource 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-12-06", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 263 --> 268
-    line [265, 264, 265, 267, 267]
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-06", "2026-12-15", "2026-12-17"]
+    y-axis "stars" 263 --> 269
+    line [265, 264, 265, 267, 268]
 ```
 
-2026-11-17 265 → 2026-12-16 267（+2）
+2026-11-18 265 → 2026-12-17 268（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `cce744907670` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9b845b550f60` · [字段定义](../../DATASET.md)*

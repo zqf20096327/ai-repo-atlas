@@ -41,6 +41,18 @@
 > L98: Every task message goes through one loop, assembled from Anthropic's own guidance (docs/anthropic-workflow.md):
 > L131: |`hooks/`|16 hooks: task contract, 4 guards, the main-mind board hooks, resource ledger, memory health, reply lang
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byigorduvanov/claude-adaptive-orchestration 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-16 20 → 2026-12-17 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7c8154db0330` · [字段定义](../../DATASET.md)*

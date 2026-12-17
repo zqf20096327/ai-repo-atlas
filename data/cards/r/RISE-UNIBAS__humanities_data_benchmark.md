@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RISE-UNIBAS/humanities_data_benchmark 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-02", "2026-12-09", "2026-12-16"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 36]
+    title "RISE-UNIBAS/humanities_data_benchmark 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-02", "2026-12-09", "2026-12-17"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36, 36]
 ```
 
-2026-11-17 33 → 2026-12-16 36（+3）
+2026-11-18 34 → 2026-12-17 36（+2）
 
 
 ---

@@ -45,12 +45,12 @@ rufler 是围绕 TypeScript 编排 CLI ruflo（claude-flow 家族）的 Python �
 ```mermaid
 xychart-beta
     title "lib4u/rufler 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-06", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-06", "2026-12-17"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-17 25 → 2026-12-16 26（+1）
+2026-11-18 25 → 2026-12-17 26（+1）
 
 
 ---

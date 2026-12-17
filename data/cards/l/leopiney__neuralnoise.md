@@ -2,9 +2,9 @@
 
 ⭐ 230 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
 
-**AI 播客工作室：多 agent 从网页/PDF 生成脚本与配音音频**
+**多 AI agent 协作的播客制作工具：从素材生成脚本与音频**
 
-NeuralNoise 是一个 Python 包，用 AG2 多 agent 协作完成内容分析、脚本撰写与音频生成：内容策展 agent 用 Firecrawl 搜索并挑选来源，媒体描述 agent 读取网页与 PDF 中的图表图像，另有赞助商口播与节目笔记生成。LLM 经 any-llm 路由到 OpenAI、Anthropic、Gemini、Ollama 等提供方；配音默认用 ElevenLabs，也可本机运行 Kokoro 或 Qwen3-TTS（无需 API key）。输出 MP3 携带 ID3 章节标记。安装需 Python 3.11–3.13 与 FFmpeg。
+以 Python 包和 `nn` 命令行提供：多个 AG2 agent 分工完成网页/PDF/YouTube 素材的内容分析（含图文与图表描述）、脚本撰写、编辑与广告口播，再经所选 TTS 引擎（ElevenLabs 云端，或本机 Kokoro/Qwen3-TTS）合成音频，输出带章节与 show notes 的 MP3/WAV。需 Python 3.11–3.13 与 FFmpeg，LLM 与语音 provider 经 `nn init` 配置，语音类本地引擎以可选 extra 安装。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ NeuralNoise 是一个 Python 包，用 AG2 多 agent 协作完成内容分析、
 
 ## 能力要点
 
-- 三种节目格式：双人对话、专家访谈、单叙述者故事
-- 媒体描述 agent 读取网页/PDF 中的图像与短视频（每页最多 10 个）
-- LLM 经 any-llm 路由，本地配音支持 Kokoro 与 Qwen3-TTS
-- MP3 输出内嵌节目笔记与每节章节标记
+- 三种节目格式：双主持对话、专家访谈、单叙述者故事
+- Content curator 按主题联网检索并挑选最多三个来源
+- Media describer 读取页面/PDF 中的图片与短视频并生成图注
+- 本地 TTS 支持 Kokoro 与 Qwen3-TTS，无需 API key
 
 ## 适用场景
 
-- 把网页文章或 PDF 转成可发布的播客节目
-- 给一个主题让策展 agent 自动搜资料并选来源
-- 在本机用免费 TTS 模型生成配音，不走付费 API
-- 手动编辑脚本的片段后重新生成音频
+- 把网页文章或论文转成一集播客
+- 给自己主持的节目自动生成脚本与音频初版
+- 为 MP3 输出附带章节标记与 show notes 用于播客托管
 
 ## 场景标签
 
-`多智能体` `语音合成` `AI 写作` · 领域:Agent 开发
+`语音合成` `AI 写作` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@ NeuralNoise 是一个 Python 包，用 AG2 多 agent 协作完成内容分析、
 
 ```mermaid
 xychart-beta
-    title "leopiney/neuralnoise 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-16"]
+    title "leopiney/neuralnoise 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17"]
     y-axis "stars" 227 --> 231
-    line [228, 229, 230]
+    line [228, 229, 230, 230]
 ```
 
-2026-12-03 228 → 2026-12-16 230（+2）
+2026-12-03 228 → 2026-12-17 230（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `687c96a9c20b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `59140f6ae047` · [字段定义](../../DATASET.md)*

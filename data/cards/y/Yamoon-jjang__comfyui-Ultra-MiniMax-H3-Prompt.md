@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-16"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    title "Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-27", "2026-12-17"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17, 17]
 ```
 
-2026-11-17 14 → 2026-12-16 17（+3）
+2026-11-18 15 → 2026-12-17 17（+2）
 
 
 ---

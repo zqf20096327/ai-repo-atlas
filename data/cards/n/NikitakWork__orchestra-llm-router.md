@@ -41,6 +41,18 @@ ORCHESTRA 是一个 LLM 推理路由器与控制平面：将 OpenAI 兼容的推
 > L3: ORCHESTRA routes OpenAI-compatible inference requests across heterogeneous local and cluster LLM backends with real-
 > L16: - **OpenAI-Compatible Gateway:** Exposes `POST /v1/chat/completions` (streaming SSE and non-streaming JSON) with re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NikitakWork/orchestra-llm-router 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d35ead04750` · [字段定义](../../DATASET.md)*

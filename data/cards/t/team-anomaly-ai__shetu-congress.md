@@ -42,6 +42,18 @@
 > L137: - Pluggable AI: Groq, Gemini, Claude, OpenRouter or a **local model** so company data never leaves the organizatio
 > L143: Every rule is a pure Python function in `apps/api/src/shetu_api/domain/rules.py` with unit tests for passing, fail
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "team-anomaly-ai/shetu-congress 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `afca7f89f6bb` · [字段定义](../../DATASET.md)*

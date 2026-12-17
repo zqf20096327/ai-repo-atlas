@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BioinfoMachineLearning/PoseBench 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 253 --> 255
     line [254, 254]
 ```
 
-2026-11-17 254 → 2026-12-16 254（+0）
+2026-11-18 254 → 2026-12-17 254（+0）
 
 
 ---

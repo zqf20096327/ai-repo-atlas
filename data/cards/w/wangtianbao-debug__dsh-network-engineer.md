@@ -44,13 +44,13 @@ DeepSeek Harness 插件，分发一个「网络工程师助手」预设 Agent �
 
 ```mermaid
 xychart-beta
-    title "wangtianbao-debug/dsh-network-engineer 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-03", "2026-12-04", "2026-12-16"]
+    title "wangtianbao-debug/dsh-network-engineer 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-17"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-11-17 14 → 2026-12-16 17（+3）
+2026-11-18 14 → 2026-12-17 17（+3）
 
 
 ---

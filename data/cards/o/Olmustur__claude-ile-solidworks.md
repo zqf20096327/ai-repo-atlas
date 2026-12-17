@@ -40,6 +40,18 @@
 > L13: Bu depo o dört haftanın günlüğü: 57 deneme, ne yapıldığı, neyin kırıldığı ve ne öğrenildiği.
 > L30: - **Araç:** SolidWorks 2024. Claude, SolidWorks'e bir MCP bağlantısı ve PowerShell/C# betikleriyle doğrudan COM API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Olmustur/claude-ile-solidworks 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ad08f8c07aa4` · [字段定义](../../DATASET.md)*

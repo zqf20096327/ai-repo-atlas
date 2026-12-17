@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yishu-ziyu/By-Your-Side 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-16"]
-    y-axis "stars" 10 --> 13
-    line [11, 12]
+    title "yishu-ziyu/By-Your-Side 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-12-09 11 → 2026-12-16 12（+1）
+2026-12-09 11 → 2026-12-17 14（+3）
 
 
 ---

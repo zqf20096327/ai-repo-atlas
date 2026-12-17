@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thinakaranmanokaran/opencode_prompt_enhancer 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 9, 10]
+    title "thinakaranmanokaran/opencode_prompt_enhancer 星数(近 6 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 9, 10, 11]
 ```
 
-2026-12-12 5 → 2026-12-16 10（+5）
+2026-12-12 5 → 2026-12-17 11（+6）
 
 
 ---

@@ -41,6 +41,18 @@
 > L16: - Hybrid `qwen3_5_moe`: 40 layers (30 GatedDeltaNet + 10 full-attn), 256 experts + shared (A3B), vision, 256K ctx, 
 > L46: ## Quickstart (vLLM)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/Ornith-1.0-35B-AEON-Ultimate-Uncensored 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 89 --> 92
+    line [90, 91]
+```
+
+2026-12-16 90 → 2026-12-17 91（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `969f47da20a4` · [字段定义](../../DATASET.md)*

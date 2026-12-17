@@ -41,6 +41,18 @@
 > L19: It is written in Swift with no third-party packages. It talks directly to the AI provider of your choice with **you
 > L87: ## Bring your own model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nikolicfi/Flick 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4c54a5e31187` · [字段定义](../../DATASET.md)*

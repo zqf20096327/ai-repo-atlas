@@ -46,12 +46,12 @@ Zeiss 显微镜部门维护的智能显微培训仓库，围绕 ZEN 软件、CZI
 ```mermaid
 xychart-beta
     title "zeissmicroscopy/ZEN_API_Python_CZI_workshop 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-17 20 → 2026-12-16 20（+0）
+2026-11-18 20 → 2026-12-17 20（+0）
 
 
 ---

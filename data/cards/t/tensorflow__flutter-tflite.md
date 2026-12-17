@@ -2,9 +2,9 @@
 
 ⭐ 654 · Dart · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tensorflow/flutter-tflite) · 组织维护
 
-**Flutter 的 TensorFlow Lite 推理插件：加载 TFLite 模型执行推理**
+**Flutter 应用调用 TensorFlow Lite 执行端侧推理的插件**
 
-TensorFlow 维护的 Flutter 插件，直接绑定 TFLite C API，提供类似 Java/Swift API 的接口加载任意 .tflite 模型并执行单/多输入输出推理；支持 NNAPI、GPU（Android）、Metal/CoreML（iOS）、XNNPack（桌面）加速代理，并提供 IsolateInterpreter 在独立 isolate 中异步推理以免阻塞 UI 线程。Android/iOS 支持动态库下载，macOS/Linux/Windows 需手动编译并添加 TFLite 动态库。项目自述为进行中状态，原 helper 库已弃用并由 flutter-mediapipe 替代。
+为 Flutter 提供 TensorFlow Lite 解释器绑定的插件，API 类似 TFLite Java/Swift API，直接绑定 TFLite C API；支持 Android/iOS，通过 NNAPI、GPU delegate（Android）、Metal/CoreML delegate（iOS）、XNNPack（桌面）加速，IsolateInterpreter 可在独立 isolate 中异步推理避免阻塞 UI 线程。需手动为 macOS/Linux/Windows 构建并添加动态库。该包已声明不再维护，迁移至 flutter_litert。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ TensorFlow 维护的 Flutter 插件，直接绑定 TFLite C API，提供类似 J
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 直接绑定 TFLite C API，加载任意 .tflite 模型推理
-- 多平台加速代理：NNAPI/GPU/Metal/CoreML/XNNPack
-- IsolateInterpreter 异步推理避免阻塞 UI 线程
-- 支持 Android/iOS/macOS/Linux/Windows（后三者需手动构建动态库）
+- 直接绑定 TFLite C API 的 Flutter 推理插件
+- 支持 NNAPI/GPU/Metal/CoreML/XNNPack 等加速 delegate
+- IsolateInterpreter 异步推理避免阻塞 UI
+- 支持任意 TFLite 模型与多输入多输出
 
 ## 适用场景
 
-- 在 Flutter 应用中运行 TensorFlow Lite 模型做设备端推理
-- 构建跨 Android/iOS 的机器学习移动应用
-- 利用 GPU/NNAPI 代理加速端侧推理
+- 在 Flutter 应用中加载 .tflite 模型做端侧推理
+- 移动端推理时避免卡顿 UI 线程
+- Android/iOS 上启用 GPU/NNAPI 加速推理
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ TensorFlow 维护的 Flutter 插件，直接绑定 TFLite C API，提供类似 J
 
 ## 证据(README 行号)
 
-> L31: TensorFlow Lite Flutter plugin provides a flexible and fast solution for accessing TensorFlow Lite interpreter and 
-> L19: This repo is a TensorFlow managed fork of the tflite_flutter_plugin project by the amazing Amish Garg. The goal of 
+> L22: TensorFlow Lite Flutter plugin provides a flexible and fast solution for accessing TensorFlow Lite interpreter and 
+> L4: > **`tflite_flutter` is no longer maintained.** Use **`flutter_litert`** instead.
+> L26: - Multi-platform Support for Android and iOS
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tensorflow/flutter-tflite 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-10-24"]
+    x-axis ["2026-10-18", "2026-12-17"]
     y-axis "stars" 653 --> 655
     line [654, 654]
 ```
 
-2026-10-18 654 → 2026-10-24 654（+0）
+2026-10-18 654 → 2026-12-17 654（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `4172704d4635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `40a39812dae4` · [字段定义](../../DATASET.md)*

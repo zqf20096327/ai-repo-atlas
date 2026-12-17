@@ -42,12 +42,12 @@ langchain-ai 维护的官方集成仓库，包含单一包 langchain-neo4j，用
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-neo4j 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-17 40 → 2026-12-16 40（+0）
+2026-11-18 40 → 2026-12-17 40（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucapersichini/carillon 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 6 --> 16
-    line [7, 15]
+    title "lucapersichini/carillon 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 18
+    line [7, 15, 17]
 ```
 
-2026-12-14 7 → 2026-12-16 15（+8）
+2026-12-14 7 → 2026-12-17 17（+10）
 
 
 ---

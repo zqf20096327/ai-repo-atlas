@@ -42,6 +42,18 @@
 > L53: - Ships with three agents: pi (Pi SDK), codex and opencode (CLI). The `AgentGateway` and `AgentAdapter` contract ma
 > L58: - Admins configure OpenAI-compatible model providers once — API keys stay on the server, and members use the models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oteam-ai/oteam 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-16 29 → 2026-12-17 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1454ce65829c` · [字段定义](../../DATASET.md)*

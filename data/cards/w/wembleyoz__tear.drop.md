@@ -40,6 +40,18 @@ Web 沉思应用：用户与基于 Claude 的「见证者」agent 对话，agent
 > L11: Teardrop pomaga człowiekowi zobaczyć coś prawdziwego o sobie, zamiast mu to mówić. Świadek (agent na Claude) nie oc
 > L13: To repozytorium zawiera aplikację webową: Next.js na Vercelu, Postgres na Neon i agenta w Claude Managed Agents. De
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wembleyoz/tear.drop 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 11
+    line [6, 10]
+```
+
+2026-12-16 6 → 2026-12-17 10（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `11b763eaf1df` · [字段定义](../../DATASET.md)*

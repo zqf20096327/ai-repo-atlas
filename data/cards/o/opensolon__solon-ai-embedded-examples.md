@@ -46,12 +46,12 @@ Solon 官方示例仓库，演示 solon-ai、solon-ai-mcp、solon-ai-flow、solo
 ```mermaid
 xychart-beta
     title "opensolon/solon-ai-embedded-examples 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
+    x-axis ["2026-12-14", "2026-12-17"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-16 10（+0）
+2026-12-14 10 → 2026-12-17 10（+0）
 
 
 ---

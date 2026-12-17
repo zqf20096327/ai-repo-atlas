@@ -41,6 +41,18 @@
 > L13: AgenticDataBench enables detailed evaluation of data agents, offering both overall accuracy and fine-grained, skill
 > L25: - **DevSet Evaluation (246 public tasks)**: Run your agent locally with the official evaluator (`v1.2`) and submit 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AgenticDataBench/AgenticDataBench 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-16 46 → 2026-12-17 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `caf904849de7` · [字段定义](../../DATASET.md)*

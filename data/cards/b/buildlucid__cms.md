@@ -40,6 +40,18 @@ TypeScript 优先的无头 CMS，以代码定义集合与字段进行内容建�
 > L11: Lucid CMS is a TypeScript-first headless CMS for teams that need flexible content modeling, polished editorial work
 > L23: - **Use AI where it helps:** generate and edit images, generate alt text, and track AI usage.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "buildlucid/cms 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-16 24 → 2026-12-17 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6641c20b1958` · [字段定义](../../DATASET.md)*

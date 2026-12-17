@@ -41,6 +41,18 @@
 > L4: engine, written in Rust, built for AI agents (it ships an MCP server) and for people who would rather describe a
 > L89: viczx-sculpt ships an MCP server, so Claude Code, Cursor, Codex and other
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "viczx1/viczx-sculpt 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-16 6 → 2026-12-17 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e24803c18866` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ React + Node.js 全栈应用：用户提交食材，后端经 Groq LLM API 生�
 > L11: - 🤖 Generate AI-powered recipes
 > L29: - Groq AI API (LLM)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tanvir0072309/Recipe-App 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-16 16 → 2026-12-17 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4980822cbf39` · [字段定义](../../DATASET.md)*

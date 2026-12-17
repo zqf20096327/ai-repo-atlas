@@ -41,6 +41,18 @@ Windows 桌面应用（Tauri），为 Muse 云端 Agent 提供经过授权的 PC
 > L5: The cloud agent thinks; the PC app acts. The goal is simple: let Muse do anything on the PC that a good engineer sit
 > L19: 3. MCP, hosted both ways
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darek225/muse-pc-app 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-16 5 → 2026-12-17 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `daf73e0fd94a` · [字段定义](../../DATASET.md)*

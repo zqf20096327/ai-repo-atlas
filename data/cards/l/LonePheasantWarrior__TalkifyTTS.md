@@ -2,9 +2,9 @@
 
 ⭐ 433 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/LonePheasantWarrior/TalkifyTTS) · [官网](https://gitee.com/LonePheasantWarrior/talkify) · 个人维护 · 中文 README
 
-**Android TTS 引擎：聚合云端大模型与离线本地语音合成**
+**Android 系统级 TTS 引擎：在任意阅读应用中使用云端大模型朗读**
 
-基于 Kotlin/Jetpack Compose 的 Android TTS 连接器，实现标准 Android Text-to-Speech 接口，供阅读软件（如 Google Play 图书）调用。接入微软 Azure、火山引擎豆包、腾讯云、阿里云通义千问、MiniMax、小米 MiMo、Google Gemini TTS、OpenAI 八家云端供应商，支持自定义 BaseURL 与模型 ID、HTTP/SOCKS 代理；另内置离线 ZipVoice-Distill 本地引擎（sherpa-onnx int8 推理，12 种中文音色，约 200MB 模型按需下载，非商业许可）。支持流式合成降低首字延迟，最低兼容 Android 11。
+安装后注册为 Android 系统默认「文字转语音」引擎，供 Legado、Google Play 图书等任意支持 TTS 的应用调用。接入 8 家云端供应商（Azure、火山引擎、腾讯云、阿里云百炼、MiniMax、小米 MiMo、Google Gemini、OpenAI），用户填入 API Key 后切换；Azure 45 种音色与本地 ZipVoice-Distill 离线模型（sherpa-onnx，约 200 MB 按需下载）开箱即用。支持旁白/对白角色分音色、分块流式合成预取、自定义 API 地址与代理。APK 从 Releases 下载，支持 Android 7.0+ 多 ABI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 家云端 TTS 供应商一键切换，Azure 免 API Key 开箱可用
-- 离线 ZipVoice-Distill 本地引擎（12 种音色，无网络无调用费用）
-- 实现标准 Android TTS 接口，供任意阅读软件调用
-- 支持自定义 BaseURL、第三方转接平台与 HTTP/SOCKS 代理
+- 统一封装为系统 TextToSpeechService，任意支持 TTS 的应用可直接调用
+- 8 家云端大模型供应商可随时切换，Azure 音色无需 API Key
+- 本地离线合成 12 个中文音色，断网可用且不上传数据
+- 按角色分配音色的沉浸式朗读与长文分块预取
 
 ## 适用场景
 
-- 用电子书阅读器朗读时替换系统默认 TTS 获得拟人语音
-- 断网环境下用本地离线引擎继续朗读
-- 通过自然语言风格指令控制朗读情感与语速
+- 在 Legado 等阅读软件中用大模型音色朗读小说
+- 为无障碍朗读场景配置系统级中文 TTS
+- 离线场景下用本地模型合成语音朗读
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: Talkify 是一款基于 Android 的现代化 TTS 连接器。它将云端顶尖大模型（微软、通义千问、豆包、腾讯云、MiniMax、小米 MiMo、Google Gemini TTS、OpenAI）的高质量拟人语音合成能力，以及
-> L22: - **📱 系统级集成**：实现标准 Android TTS 接口，无缝支持 Legado（阅读）、Google Play图书 等任意支持调用TTS引擎的阅读软件。
+> L7:  一款 Android 系统级 TTS 引擎。安装一次，即可在 Legado（开源阅读）、Google Play 图书等任意支持 TTS 的应用中，使用 8 家云端大模型与本地离线音色朗读。
+> L31: |**8 家云端大模型**|阿里云百炼、火山引擎、腾讯云、微软 Azure、MiniMax、小米 MiMo、Google Gemini、OpenAI，随时切换。|
+> L56: - **分层清晰**：MVVM + Clean Architecture，`domain / service / infrastructure / ui` 单向依赖；云端供应商与本地引擎统一封装为标准 `TextToSpeechS
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LonePheasantWarrior/TalkifyTTS 星数(近 17 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 400 --> 433
-    line [402, 403, 406, 407, 408, 409, 410, 414, 416, 419, 422, 424, 423, 425, 426, 428, 431]
+    title "LonePheasantWarrior/TalkifyTTS 星数(近 18 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 399 --> 436
+    line [402, 403, 406, 407, 408, 409, 410, 414, 416, 419, 422, 424, 423, 425, 426, 428, 431, 433]
 ```
 
-2026-11-17 402 → 2026-12-16 431（+29）
+2026-11-18 402 → 2026-12-17 433（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `504949936722` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b4af7531a5d4` · [字段定义](../../DATASET.md)*

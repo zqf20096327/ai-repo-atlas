@@ -41,6 +41,18 @@ SwarmIt 是一门编译到 WebAssembly 的静态类型编程语言，设计目�
 > L33: More and more code is written by AI agents and reviewed by people. SwarmIt is designed to make that review easy and
 > L148: SwarmIt is **v0.2.0 and experimental**. Syntax and the ABI may change before 1.0, and every change will be listed 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swarmit-lang/swarmit 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0125a41d21c2` · [字段定义](../../DATASET.md)*

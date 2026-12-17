@@ -41,6 +41,18 @@
 > L40: |查询为什么可以继续？|Deep Agents 委派任务真正开始调用工具后，任务管理器将它转入后台。工具启动前的推理可以随当前轮取消。|工具事件 · 任务管理 · 打断测试|
 > L73: |端到端实时语音：连续对话、语音输入和输出|`SEEDUPLEX_URL`、`SEEDUPLEX_MODEL`、`SEEDUPLEX_SPEAKER`、`SEEDUPLEX_API_KEY`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IcecreamAgent/CoverDrive 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-16 8 → 2026-12-17 9（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ed6f45834460` · [字段定义](../../DATASET.md)*

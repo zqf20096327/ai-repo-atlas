@@ -41,6 +41,18 @@
 > L82: ### 5. 飞书 + 钉钉 + 企业微信三端融合 + 网页工作台 + OpenAI 兼容网关
 > L216: ### 10 大 Go 接口全链路可插拔（`server/internal/core/interfaces.go`）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "corpdock-ai/corpdock 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 167 --> 185
+    line [168, 184]
+```
+
+2026-12-16 168 → 2026-12-17 184（+16）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e7e2aeba7fd` · [字段定义](../../DATASET.md)*

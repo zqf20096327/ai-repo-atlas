@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "songs-aaa/shared-memory-vault 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "songs-aaa/shared-memory-vault 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 96 --> 101
-    line [100, 97]
+    line [100, 97, 97]
 ```
 
-2026-11-17 100 → 2026-12-16 97（-3）
+2026-11-18 100 → 2026-12-17 97（-3）
 
 
 ---

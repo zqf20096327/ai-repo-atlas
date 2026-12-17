@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "israelbls/notebooklm-podcast-automator 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 117 --> 119
     line [118, 118]
 ```
 
-2026-11-17 118 → 2026-12-16 118（+0）
+2026-11-18 118 → 2026-12-17 118（+0）
 
 
 ---

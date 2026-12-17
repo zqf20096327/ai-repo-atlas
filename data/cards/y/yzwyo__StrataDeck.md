@@ -42,6 +42,18 @@
 > L19: 版本和路径一改就报错。StrataDeck 在它外面做了一层可视化壳：**模型下载安装、引擎更新、参数调优、
 > L116: 系统 | Windows 10 / 11 x64 |
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yzwyo/StrataDeck 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `075d017a831e` · [字段定义](../../DATASET.md)*

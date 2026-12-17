@@ -46,13 +46,13 @@ FinSync360 是一个已声明不再维护的原型项目，定位为带 Tally ER
 
 ```mermaid
 xychart-beta
-    title "GreenHacker420/Tally_sync 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-16"]
+    title "GreenHacker420/Tally_sync 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-16", "2026-12-17"]
     y-axis "stars" 19 --> 22
-    line [21, 20]
+    line [21, 20, 20]
 ```
 
-2026-11-19 21 → 2026-12-16 20（-1）
+2026-11-19 21 → 2026-12-17 20（-1）
 
 
 ---

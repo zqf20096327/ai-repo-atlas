@@ -40,6 +40,18 @@
 > L3: **Ask Claude, or any AI assistant that speaks MCP, about your YNAB budget in plain English, and let it make changes 
 > L7: **Using YNAB with ChatGPT, Claude or Gemini?** How to use YNAB with Claude, ChatGPT or another AI assistant shows ho
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calebl/ynab-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 173 --> 176
+    line [174, 175]
+```
+
+2026-12-16 174 → 2026-12-17 175（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `adeffdcebc9f` · [字段定义](../../DATASET.md)*

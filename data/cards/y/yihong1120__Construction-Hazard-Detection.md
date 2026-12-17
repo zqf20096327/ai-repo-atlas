@@ -2,9 +2,9 @@
 
 ⭐ 352 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/yihong1120/Construction-Hazard-Detection) · [官网](https://visionnaire-cda17.web.app/) · 个人维护 · 中文 README
 
-**给工地安全团队：YOLO 视频检测未戴安全帽/背心等危险行为并告警**
+**给工地安全团队用 YOLO 视频检测违规并告警的系统**
 
-用 YOLO 分析施工现场实时视频，检测缺失安全帽与安全背心、人员进入禁区、靠近机械或车辆、机械靠近电线杆等危险情形；HDBSCAN 对安全锥坐标聚类生成监控区域，后处理算法改进检测精度。提供 Python 摄像头服务（uv 安装、Redis/PostgreSQL/MediaMTX 配合）与独立 Rust 管线（TensorRT/CUDA GPU 推理）两种运行时，支持 RTSP/HTTP/本地视频输入，告警与界面覆盖中英法泰等多语言。
+对工地摄像头实时视频流运行 YOLO 检测，识别未戴安全帽、未穿反光背心、进入限制区、靠近机械/车辆等违规，并在画面上叠加标注，事件经 PostgreSQL 存证后推送通知。限制区由 HDBSCAN 对安全锥坐标聚类生成，另有后处理算法提升检测精度；提供 Python 摄像头服务（uv/CPython，配合 MediaMTX 与 Redis）与独立 Rust 管线（TensorRT/CUDA/OpenCV）两种运行时，配套 Flutter 客户端与 MCP 服务器接口，界面与通知支持繁简中文、英法泰越印尼日八种语言。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- YOLO 检测安全帽、安全背心、禁区闯入与机械接近等危险
-- HDBSCAN 聚类安全锥坐标生成监控区域
-- Python 与 Rust（TensorRT/CUDA）双运行时，支持 RTSP/本地视频
-- 提供 YOLO 推理 API 与 MCP server 供外部工具调用
+- YOLO 检测多类工地违规并生成带标注画面与告警
+- HDBSCAN 用安全锥坐标聚类生成监控限制区
+- Python 共享 worker 与独立 Rust/TensorRT 管线两种部署方式
+- 对外提供 YOLO 推理 API 与 MCP 服务器，支持 Firebase 推送
 
 ## 适用场景
 
-- 工地摄像头实时监测工人是否佩戴安全帽与背心
-- 用安全锥划定禁区并检测工人闯入
-- 管理多个站点的摄像头并回看违规记录与图片
-- 通过 API 将检测器接入其他工具
+- 在工地摄像头接入后实时发现未戴安全帽/反光背心的工人
+- 用安全锥划定限制区并监测工人闯入
+- 通过 API 或 MCP 从其他工具调用检测器
+- 审查违规记录与事件截图并推送通知
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L5: **Construction Hazard Detection** analyses live construction-site video with YOLO. Site teams can watch annotated fe
 > L42: |Standalone Rust pipeline|Build `construction-pipeline` with TensorRT, CUDA and OpenCV for GPU inference. Configure
+> L76: |Call the detector from another tool|YOLO inference API · Model Context Protocol (MCP) server|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yihong1120/Construction-Hazard-Detection 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-15", "2026-12-17"]
     y-axis "stars" 350 --> 355
     line [354, 352, 353, 352, 351, 352, 352]
 ```
 
-2026-11-17 354 → 2026-12-16 352（-2）
+2026-11-18 354 → 2026-12-17 352（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `ce47b2c6604e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `858d468eafda` · [字段定义](../../DATASET.md)*

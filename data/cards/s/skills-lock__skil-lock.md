@@ -41,6 +41,18 @@
 > L7: `skil-lock` pins the *capability surface* - the shell commands, network hosts, and file paths each Claude Code and C
 > L7: `skil-lock` pins the *capability surface* - the shell commands, network hosts, and file paths each Claude Code and C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skills-lock/skil-lock 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8d0ec69156eb` · [字段定义](../../DATASET.md)*

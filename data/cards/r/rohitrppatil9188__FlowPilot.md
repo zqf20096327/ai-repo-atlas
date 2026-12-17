@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rohitrppatil9188/FlowPilot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    title "rohitrppatil9188/FlowPilot 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 6 --> 12
-    line [7, 11]
+    line [7, 11, 11]
 ```
 
-2026-12-12 7 → 2026-12-16 11（+4）
+2026-12-12 7 → 2026-12-17 11（+4）
 
 
 ---

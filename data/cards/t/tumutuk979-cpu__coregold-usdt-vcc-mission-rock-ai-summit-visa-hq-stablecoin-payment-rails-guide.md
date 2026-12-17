@@ -44,13 +44,13 @@ CoreGold 平台的使用指南文档：介绍将 USDT（TRON/TRC20）充值入�
 
 ```mermaid
 xychart-beta
-    title "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    title "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 4 --> 90
-    line [11, 33, 50, 71, 79, 83]
+    line [11, 33, 50, 71, 79, 83, 82]
 ```
 
-2026-12-09 11 → 2026-12-16 83（+72）
+2026-12-09 11 → 2026-12-17 82（+71）
 
 
 ---

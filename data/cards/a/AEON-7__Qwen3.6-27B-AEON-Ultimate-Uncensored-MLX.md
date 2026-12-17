@@ -41,6 +41,18 @@
 > L25: **0 → running on a fresh Mac** (no Python, no tools needed) — `uv` installs a correct Python + the deps for you. Th
 > L141: |**Apple Silicon (M1+), 24 GB**|**MLX-FP4** (this release)|16 GB on disk, ~17 GB peak, 15 tok/s (26.5 +MTP)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-MLX 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-16 43 → 2026-12-17 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0e77de410839` · [字段定义](../../DATASET.md)*

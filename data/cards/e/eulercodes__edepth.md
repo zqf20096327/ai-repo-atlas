@@ -41,6 +41,18 @@
 > L10: into a full-resolution depth map. One codebase trains two kinds of model:
 > L70: - Works at **any input resolution** (multiples of 14 are snapped internally; the output always matches the input si
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eulercodes/edepth 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-16 42 → 2026-12-17 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f05e1078b33b` · [字段定义](../../DATASET.md)*

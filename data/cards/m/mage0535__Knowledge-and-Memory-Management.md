@@ -43,6 +43,18 @@
 > L29: |**笔记 RAG**|`src/notes_rag/`|语义搜索、向量检索、三层上下文召回|
 > L30: |**云盘同步**|`src/cloud_sync/`|rclone 统一驱动，12+ 云盘双向同步|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mage0535/Knowledge-and-Memory-Management 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-16 11 → 2026-12-17 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `b014fa0c04f7` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Milvus 向量数据库的 Java SDK，通过 Maven Central 发布。README 给出
 
 ```mermaid
 xychart-beta
-    title "milvus-io/milvus-sdk-java 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    title "milvus-io/milvus-sdk-java 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-16", "2026-12-17"]
     y-axis "stars" 499 --> 502
-    line [501, 500, 501]
+    line [501, 500, 501, 501]
 ```
 
-2026-11-17 501 → 2026-12-16 501（+0）
+2026-11-18 501 → 2026-12-17 501（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Stanford Ribonanza 竞赛（第 7 名金牌）方案的源码：用 Transformer 
 ```mermaid
 xychart-beta
     title "DrHB/rna-stanford 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-17 11 → 2026-12-16 11（+0）
+2026-11-18 11 → 2026-12-17 11（+0）
 
 
 ---

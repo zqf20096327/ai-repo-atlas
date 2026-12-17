@@ -42,6 +42,18 @@
 > L48: - **混合检索**：pgvector 向量 + pg_trgm 全文 + RRF 融合重排，small-to-big 喂给 LLM
 > L18: 和 Obsidian、Notion 这类「你自己负责整理」的工具不同，baleen 在**导入时**就用三道闸替你过滤——G0 解析（能不能读）、G1 价值（有没有实质内容）、G2 归属（属不属于这个知识库），没价值或不相关的进不
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pmlpl/baleen 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a4990bb35ae7` · [字段定义](../../DATASET.md)*

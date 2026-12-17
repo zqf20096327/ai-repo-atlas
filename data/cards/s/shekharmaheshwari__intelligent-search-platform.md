@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shekharmaheshwari/intelligent-search-platform 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-16"]
-    y-axis "stars" 43 --> 51
-    line [44, 48, 49, 50, 50]
+    title "shekharmaheshwari/intelligent-search-platform 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-12-17"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50, 50]
 ```
 
-2026-11-17 44 → 2026-12-16 50（+6）
+2026-11-18 48 → 2026-12-17 50（+2）
 
 
 ---

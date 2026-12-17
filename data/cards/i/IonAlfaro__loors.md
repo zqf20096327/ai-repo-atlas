@@ -42,6 +42,18 @@
 > L36: |**Your models**|Local GGUF models on an embedded `llama.cpp` (CUDA, Vulkan, Metal or CPU), or OpenAI, Anthropic, G
 > L37: |**Headless**|`loors-cli` runs agents, one-shot CI workflows and background services triggered by cron, intervals, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IonAlfaro/loors 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 236 --> 239
+    line [238, 237]
+```
+
+2026-12-16 238 → 2026-12-17 237（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d4510f25c51` · [字段定义](../../DATASET.md)*

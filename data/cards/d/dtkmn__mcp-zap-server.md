@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dtkmn/mcp-zap-server 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    title "dtkmn/mcp-zap-server 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-11-17 70 → 2026-12-16 71（+1）
+2026-11-18 71 → 2026-12-17 71（+0）
 
 
 ---

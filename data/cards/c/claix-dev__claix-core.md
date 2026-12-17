@@ -40,6 +40,18 @@ Claix Core 部署在数据库与 AI Agent 之间，提供三层机制：Guard �
 > L5: Claix Core sits between your database and AI agents. Cite and configure the layers **in this order**:
 > L136: Call `claix_guard_check` before any statement that is not a plain `SELECT`. Run the SQL only when `allowed` is tru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "claix-dev/claix-core 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6afad03e53f6` · [字段定义](../../DATASET.md)*

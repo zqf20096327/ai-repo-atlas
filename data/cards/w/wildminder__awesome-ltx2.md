@@ -2,9 +2,9 @@
 
 ⭐ 608 · 推送 2026-12-14 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
 
-**LTX-2 视频生成模型、编码器、工作流与 LoRA 的策展清单**
+**LTX-2 视频生成模型/编码器/LoRA 资源清单，面向 ComfyUI 用户**
 
-面向 ComfyUI 用户的 LTX-2 视频生成资源聚合清单：收录官方与社区权重的 checkpoint（bf16/fp8/int8/nvfp4/GGUF 等量化格式，附文件大小与下载链接）、文本编码器、VAE、LoRA、桌面工具与 ComfyUI 节点包，并含 LTX-2 视频水印标记（PixelSeal/AudioSeal）的权重说明与加载参数。条目以分类目录组织，指向 HuggingFace/GitHub 下载源。本仓库本身不训练、不推理，仅做资源编目与下载指引。
+围绕 LTX-2 视频生成套件的策展清单，收录官方与第三方模型权重、文本编码器、工具与 LoRA 资源链接。内容分为 Apps & Tools 与 Models 两个板块：前者列出桌面端整合应用、LoRA 训练节点包、低显存模型包、不可见水印标记方案与稀疏编辑权重；后者以表格列出各版本 checkpoint 的精度与体积及 HuggingFace 下载链接，涵盖 bf16、fp8、nvfp4、GGUF 等量化格式。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 汇总 LTX-2/2.3/2.5 各版本、多精度量化 checkpoint 的下载清单
-- 收录低显存桌面工具与节点包（最低 6–24 GB VRAM 的使用说明）
-- 包含 PixelSeal/AudioSeal 隐形水印权重的配置与启用方法
-- 附带 WanGP 用的约 984 GB 预打包完整模型包说明
+- 汇总 LTX-2/2.3/2.5 各精度量化权重（bf16/fp8/nvfp4/int8/GGUF）下载链接
+- 收录低显存运行方案（最低约 6 GB VRAM 的 WanGP 模型包）
+- 包含 PixelSeal/AudioSeal 不可见水印权重及启用方式说明
+- 列出 LoRA 训练节点包与编辑类权重（Revelio）
 
 ## 适用场景
 
-- 为 ComfyUI 搭建 LTX-2 视频生成环境时下载对应量化权重
-- 按自己的显存大小挑选合适的模型版本与工具
-- 查找 LTX-2 相关 LoRA 与文本编码器资源
+- 为 ComfyUI 搭建 LTX-2 视频生成工作流时查找所需权重
+- 按显存条件挑选合适的量化版本模型
+- 查找 LTX-2 的 LoRA 训练与视频编辑相关工具
 
 ## 场景标签
 
-`精选清单` `视频生成` · 领域:内容生成
+`视频生成` `精选清单` `微调` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: # Awesome LTX-2
 > L3: A curated list of models, text encoders, and tools for the LTX-2 video generation suite.
-> L82: ## ▓ Models
+> L89: ## ▓ Models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wildminder/awesome-ltx2 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-16"]
-    y-axis "stars" 600 --> 608
-    line [601, 603, 604, 605, 606, 605, 607, 606]
+    title "wildminder/awesome-ltx2 星数(近 9 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 600 --> 609
+    line [601, 603, 604, 605, 606, 605, 607, 606, 608]
 ```
 
-2026-11-17 601 → 2026-12-16 606（+5）
+2026-11-18 601 → 2026-12-17 608（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d2a4a71ccfcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `424e3bba0119` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 323 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
 
-**面向开发者的 Kubernetes CRD，编排多角色 LLM 推理服务**
+**在 Kubernetes 上编排多角色 LLM 推理服务的工作负载 API**
 
-RBG（RoleBasedGroup）是 Kubernetes 自定义 API 与控制器，将 LLM 推理服务视为一个多角色、有状态的组（如 gateway→router→prefill→decode）统一管理。核心机制：Role 为调度与发布单元，RoleInstance 支持 Pod 组原地更新，CoordinatedPolicy 跨角色协调滚动更新与扩缩容；调度具有硬件亲和性（GPU-NVLink→PCIe→RDMA→VPC）与拓扑感知服务发现。通过 Helm 安装，附 kubectl-rbg CLI 与 SGLang/Dynamo/Mooncake 的 PD 分离推理示例；v1alpha1 及旧工作负载类型已声明废弃。
+RBG 是一个 Kubernetes CRD/Operator，将 LLM 推理服务建模为基于角色的有状态组（如 gateway → router → prefill → decode），以单一单元管理部署、升级、扩缩容与故障恢复。核心机制包括 Role/RoleInstance 概念、CoordinatedPolicy 跨角色协调策略、拓扑感知调度（NVLink → PCIe → RDMA → VPC 亲和）与内置服务发现。通过 Helm 从 GitHub Releases 安装，附带 kubectl-rbg CLI（源码构建），并提供 SGLang PD 分离等推理示例，兼容 NVIDIA Dynamo、Mooncake 等生态组件。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ RBG（RoleBasedGroup）是 Kubernetes 自定义 API 与控制器，将 LLM 推�
 
 ## 能力要点
 
-- 以 RoleBasedGroup CRD 将多角色推理服务作为单一逻辑单元管理
-- CoordinatedPolicy 控制跨角色滚动更新的 maxSkew 与 progression
+- 多角色拓扑编排：Role、RoleInstance 与跨角色 CoordinatedPolicy CRD
 - 硬件亲和调度：GPU-NVLink → PCIe → RDMA → VPC
-- 提供 kubectl-rbg CLI 与 SGLang PD 分离/聚合推理示例
+- standalone 与 leader-worker 两种部署模式及 RoleTemplates 复用
+- kubectl-rbg CLI 管理 RBG 资源与 LLM 部署
 
 ## 适用场景
 
-- 在 Kubernetes 上部署 SGLang prefill/decode 分离的 LLM 推理服务
-- 多节点张量并行推理的 leader-worker 拓扑编排
-- 跨角色的原子升级、扩缩容与故障恢复
-- 配合 Dynamo/Mooncake 做分布式 KV cache 传输推理
+- 在 K8s 上部署 prefill/decode 分离的 SGLang 推理服务
+- 多节点张量并行推理的统一部署与滚动升级
+- 按 GPU/网络拓扑调度性能敏感的推理工作负载
 
 ## 场景标签
 
@@ -40,20 +39,20 @@ RBG（RoleBasedGroup）是 Kubernetes 自定义 API 与控制器，将 LLM 推�
 
 > L10: > 🎯 A Kubernetes API for orchestrating distributed, stateful AI inference workloads with **multi-role collaboration
 > L33: |Multi-role topologies|gateway → router → prefill → decode|
-> L44: |**RoleBasedGroup**|A group of roles forming one logical service (e.g., one LLM inference deployment).|
+> L37: **RBG** treats an inference service as a **role-based group** — a topologized, stateful, coordinated multi-role org
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sgl-project/rbg 星数(近 11 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16"]
+    title "sgl-project/rbg 星数(近 10 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17"]
     y-axis "stars" 314 --> 324
-    line [315, 316, 315, 316, 317, 318, 319, 320, 322, 323, 323]
+    line [316, 315, 316, 317, 318, 319, 320, 322, 323, 323]
 ```
 
-2026-11-17 315 → 2026-12-16 323（+8）
+2026-11-18 316 → 2026-12-17 323（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `887b5ab3790d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `84b9a69149f1` · [字段定义](../../DATASET.md)*

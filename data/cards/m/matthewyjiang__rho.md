@@ -45,12 +45,12 @@ Rho 是一个以 Rust 实现的终端优先 agent harness，面向开发者。�
 ```mermaid
 xychart-beta
     title "matthewyjiang/rho 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-17 17 → 2026-12-16 17（+0）
+2026-11-18 17 → 2026-12-17 17（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 471 · MDX · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langchain-ai/docs) · [官网](https://docs.langchain.com) · 组织维护
 
-**LangChain 项目的统一文档构建流水线仓库**
+**为 LangChain 系列项目贡献与构建统一文档的仓库**
 
-该仓库包含 LangChain 系列项目（LangChain、LangGraph、LangSmith、LangChain Labs）文档站点的构建流水线，托管于 Mintlify。贡献者通过 git clone 获取源码后，使用 Make 命令进行本地预览、构建、死链检查、孤儿文件清理、lint 与格式化；另提供 docs CLI 工具，支持 MkDocs/Docusaurus 格式迁移、文件移动并更新交叉引用。注意 API 参考站点不在本仓库构建，离线导出功能需 Mintlify Enterprise 计划与 Node.js LTS 20/22。
+该仓库包含 LangChain、LangGraph、LangSmith 等项目文档（docs.langchain.com）的构建流水线，基于 Mintlify，源文件为 /src 下的 .mdx，构建产物在 /build。提供 git clone 后经 make install / make dev 进行本地预览的工作流，配套 make build、断链检查、孤儿文件清理、markdown 与英文文案 lint（Vale、Codespell）等 Make 命令，以及 docs CLI（uv run docs）用于 MkDocs/Docusaurus 格式迁移、文件移动更新交叉引用与热重载开发服务器。API 参考站点不由此仓库构建，离线导出需 Mintlify Enterprise 计划。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- Mintlify 流水线：.mdx 源文件在 /src，构建产物在 /build
-- docs CLI 支持 MkDocs/Docusaurus 格式迁移与文件移动
-- make 命令覆盖死链检查、孤儿文件清理、Vale 文风 lint
-- make skills 将 .agents/skills 链接为 Claude Code 技能目录
+- Mintlify 文档流水线：.mdx 源文件构建至 /build 目录
+- make dev / docs dev 支持文件监听、热重载与浏览器自动刷新
+- docs CLI 支持 MkDocs 与 Docusaurus 内容迁移及交叉引用更新
+- Vale 文案 lint、Codespell 拼写检查与断链/孤儿文件检查
 
 ## 适用场景
 
-- 为 LangChain 系列文档提交修改并本地预览
-- 将旧 MkDocs/Docusaurus 文档迁移到 Mintlify 格式
-- 检查文档站点的死链与未被引用的页面
+- 为 LangChain/LangGraph/LangSmith 文档提交修改前本地预览
+- 将 MkDocs 或 Docusaurus 格式文档迁移到 Mintlify 格式
+- 检查文档断链、拼写与写作风格是否符合规范
 
 ## 场景标签
 
- · 领域:开发者工具/文档
+ · 领域:开发者文档/文档构建
 
 ## 证据(README 行号)
 
 > L3: 🦜 **Welcome!** This repository contains the documentation build pipeline for LangChain projects.
-> L5: * 🏠 `docs.langchain.com` is our docs home, centralizing documentation for LangChain, LangGraph, LangSmith, and LangC
+> L54: The Mintlify docs pipeline is structured with `.mdx` source files in `/src` and build artifacts in `/build`. Mintli
+> L91: * `make skills` - Link `.agents/skills` into `.claude/skills` for Claude Code. Runs as part of `make install`; re-r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/docs 星数(近 15 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 451 --> 472
-    line [452, 455, 456, 457, 459, 458, 460, 461, 462, 465, 467, 468, 469, 471, 471]
+    title "langchain-ai/docs 星数(近 14 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17"]
+    y-axis "stars" 454 --> 472
+    line [455, 456, 457, 459, 458, 460, 461, 462, 465, 467, 468, 469, 471, 471]
 ```
 
-2026-11-17 452 → 2026-12-16 471（+19）
+2026-11-18 455 → 2026-12-17 471（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `5f3df19be443` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a78cc5d90407` · [字段定义](../../DATASET.md)*

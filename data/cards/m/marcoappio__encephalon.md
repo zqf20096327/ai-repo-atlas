@@ -40,6 +40,18 @@
 > L5: Encephalon gives coding agents durable, repository-local knowledge. Small JSON records travel with your code in Git;
 > L7: Use it for decisions, architecture, conventions and repeatable workflows that would otherwise be lost between tasks.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcoappio/encephalon 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
+```
+
+2026-12-16 95 → 2026-12-17 95（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `40cd38ddfc0c` · [字段定义](../../DATASET.md)*

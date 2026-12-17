@@ -41,6 +41,18 @@
 > L91: ### Hardware (mandatory — image is purpose-built for this only)
 > L162: The production container is now the **unified `ghcr.io/aeon-7/aeon-vllm-ultimate:latest`** (= `:2026-06-18-v0.23.0
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 152 --> 154
+    line [153, 153]
+```
+
+2026-12-16 153 → 2026-12-17 153（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `09735c9d7315` · [字段定义](../../DATASET.md)*

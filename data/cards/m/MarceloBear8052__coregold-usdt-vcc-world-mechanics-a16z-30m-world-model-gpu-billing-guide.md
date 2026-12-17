@@ -41,6 +41,18 @@
 > L8: 随着世界模型、3D 空间重建与可视化调试工具成为前沿热点，越来越多独立开发者与仿真团队在云端租用高显存 GPU 跑实验，同时订阅海外 3D 渲染、科学可视化与 AI 代码助手软件。这类研发工作流具有明显的**“阶段性集中冲刺”特征*
 > L37: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录进入用户后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 16 --> 20
+    line [17, 19]
+```
+
+2026-12-16 17 → 2026-12-17 19（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a8b88cbd9d8b` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L7: Makes Claude Code check its own work before handing it back, and report in a fixed format what it verified and what 
 > L27: |Verification gate|`hooks/verify_gate.py`|Stop hook: if files changed this turn, or your message says "high-risk", 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ilkido-dot/proof-of-done 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `62b768838d62` · [字段定义](../../DATASET.md)*

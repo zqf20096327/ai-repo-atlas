@@ -41,6 +41,18 @@ galdr 将音频信号转化为时序化的、可检视的监听状态轨迹：�
 > L7: galdr runs signal analysis first. It samples timed features (the perception stream uses half-second hops by default)
 > L27: - **Prompt packets for AI agents:** assembled evidence for Claude, `llm`, OpenClaw, or another runtime.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sellemain/galdr 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2f983ca30353` · [字段定义](../../DATASET.md)*

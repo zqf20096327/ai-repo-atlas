@@ -40,6 +40,18 @@
 > L12: ### 🔍 Deep Dive: 6 Practical Cloud FinOps Tips with CoreGold
 > L36: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
+```
+
+2026-12-16 8 → 2026-12-17 12（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fa3ecfda1e2c` · [字段定义](../../DATASET.md)*

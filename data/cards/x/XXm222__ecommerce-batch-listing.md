@@ -41,6 +41,18 @@
 > L54: - **内置本机 MCP 协议通道（外部 Agent 接入）**：在「设置 → 连接与环境 → MCP 通道」一键启用并复制配置，即可让外部 AI Agent（Claude Desktop、Cursor、OpenClaw 等）通过
 > L27: 当前仓库为**公开开放版本**（面向非经营性学习与单店基础评估）；面向多店商家、供应链、代运营及电商工作室的**商业版（Pro）**独立维护，已完整落地以下高阶能力：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XXm222/ecommerce-batch-listing 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-16 42 → 2026-12-17 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0f40456c9047` · [字段定义](../../DATASET.md)*

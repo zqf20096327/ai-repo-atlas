@@ -41,6 +41,18 @@
 > L85: |`/bossy:orchestrate`|Leads one request on your session's model and gives each worker the cheapest model that fits|
 > L96: |orchestrator|The boss: splits the work, picks a model|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blauwtje/bossy 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-16 15 → 2026-12-17 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `53aa0af3fcf8` · [字段定义](../../DATASET.md)*

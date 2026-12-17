@@ -42,6 +42,18 @@
 > L7: - **Sensory I/O & Talker (`:8082`, LAN HTTPS):** `LFM3-Omni-2B-Uncensored` (FP16 PyTorch/CUDA on a dedicated 1-worke
 > L8: - **Modular Reasoning Brain (`:8083`, `127.0.0.1` HTTP):** Isolated `llama-server.exe` running **Gemma 4 12B QAT + M
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Recaperare/lfm3-cognitive-shunt 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2c494e95fc2d` · [字段定义](../../DATASET.md)*

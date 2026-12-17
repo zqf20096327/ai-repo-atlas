@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "antonkarasbiz/littleaibox 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    title "antonkarasbiz/littleaibox 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-16", "2026-12-17"]
     y-axis "stars" 59 --> 62
-    line [60, 61, 60]
+    line [60, 61, 60, 60]
 ```
 
-2026-11-17 60 → 2026-12-16 60（+0）
+2026-11-18 60 → 2026-12-17 60（+0）
 
 
 ---

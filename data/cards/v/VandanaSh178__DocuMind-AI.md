@@ -41,6 +41,18 @@ React 前端 + FastAPI 后端的文档问答应用：用户上传 PDF，PyPDF �
 > L20: - **Grounded AI Answers:** Generate context-aware answers using Groq LLM.
 > L243: The Groq-hosted `openai/gpt-oss-120b` model generates answers using the retrieved document context.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VandanaSh178/DocuMind-AI 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-16 7 → 2026-12-17 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `80125b8dacc2` · [字段定义](../../DATASET.md)*

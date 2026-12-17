@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "beiming183-cloud/industrial-product-design-gbt 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-04", "2026-12-16"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    title "beiming183-cloud/industrial-product-design-gbt 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-17"]
+    y-axis "stars" 12 --> 15
+    line [13, 14, 14]
 ```
 
-2026-11-17 12 → 2026-12-16 14（+2）
+2026-11-18 13 → 2026-12-17 14（+1）
 
 
 ---

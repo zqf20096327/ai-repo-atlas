@@ -41,6 +41,18 @@
 > L74: ├── notebook/                                                      # 10 step-by-step interactive lectures
 > L81: Each notebook follows a bottom-up pedagogical workflow designed for deep understanding:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hoangquan-ai/Attention-is-All-You-Need 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-16 5 → 2026-12-17 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3fc37392574f` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Bun workspace monorepo，核心是发布到 npm 的 MIT 开源 CLI：通过 Open
 ```mermaid
 xychart-beta
     title "foodaka/openllmrank 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    x-axis ["2026-12-12", "2026-12-17"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-12 11 → 2026-12-16 11（+0）
+2026-12-12 11 → 2026-12-17 11（+0）
 
 
 ---

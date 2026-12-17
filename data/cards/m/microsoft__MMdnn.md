@@ -42,6 +42,18 @@ MMdnn（model management + deep neural network）是微软发布的跨框架深�
 > L88: We provide a model converter to help developers convert models between frameworks through an intermediate represent
 > L101: - TensorFlow (Experimental) (We highly recommend you read the README of TensorFlow first)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/MMdnn 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5798 --> 5801
+    line [5800, 5799]
+```
+
+2026-12-16 5,800 → 2026-12-17 5,799（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `16a8055a4193` · [字段定义](../../DATASET.md)*

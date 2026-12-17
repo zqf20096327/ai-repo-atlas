@@ -44,13 +44,13 @@ codeably 是一个开源 agentic 软件工厂：从任务跟踪器读取工单�
 
 ```mermaid
 xychart-beta
-    title "codeably-ai/codeably 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-16"]
+    title "codeably-ai/codeably 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-17"]
     y-axis "stars" 46 --> 51
-    line [47, 50]
+    line [47, 50, 50]
 ```
 
-2026-12-02 47 → 2026-12-16 50（+3）
+2026-12-02 47 → 2026-12-17 50（+3）
 
 
 ---

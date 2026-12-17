@@ -42,6 +42,18 @@ NUPM 是一个跨 Windows 与 Linux 的通用包管理器：`nupm setup` 探测 
 > L25: nupm dev-tools --yes    # llama.cpp + Rust toolchain, parallel downloads with progress + ETA
 > L32: `nupm dev-tools` adds the latest llama.cpp plus Rust (cargo, clippy, rust-std,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Invarisum/Novium-Universal-Package-Manager 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d80b464884ba` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L6:  An open-source desktop agent that sees your screen, clicks, types, and draws on top of your apps.
 > L29: Windows, macOS and Linux, and works with whichever model you choose:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abhishek764/opensky 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 1 --> 26
+    line [3, 24]
+```
+
+2026-12-16 3 → 2026-12-17 24（+21）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `7cfadc81cab2` · [字段定义](../../DATASET.md)*

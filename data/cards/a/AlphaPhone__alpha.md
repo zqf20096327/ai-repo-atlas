@@ -41,6 +41,18 @@ Alpha 是由 Alpha Compute 构建的开源移动 agentic 操作系统：内置�
 > L9: agent, its memory and its database run on the device; a cloud account
 > L34: are the open-source elizaOS packages on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlphaPhone/alpha 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 25 --> 29
+    line [26, 28]
+```
+
+2026-12-16 26 → 2026-12-17 28（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c285a105f150` · [字段定义](../../DATASET.md)*

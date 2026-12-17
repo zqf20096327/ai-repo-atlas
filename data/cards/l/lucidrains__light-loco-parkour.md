@@ -43,13 +43,13 @@ Light Origins Labs 论文《Light Loco Parkour: Versatile Perceptive Whole-Body 
 
 ```mermaid
 xychart-beta
-    title "lucidrains/light-loco-parkour 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-25", "2026-12-16"]
+    title "lucidrains/light-loco-parkour 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-16", "2026-12-17"]
     y-axis "stars" 76 --> 80
-    line [77, 78, 79]
+    line [77, 78, 79, 79]
 ```
 
-2026-11-17 77 → 2026-12-16 79（+2）
+2026-11-18 77 → 2026-12-17 79（+2）
 
 
 ---

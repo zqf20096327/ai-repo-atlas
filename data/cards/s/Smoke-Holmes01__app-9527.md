@@ -41,6 +41,18 @@
 > L24: - **Multi-LLM Chat** — Switch seamlessly across **OpenAI**, **Google Gemini**, **Anthropic Claude**, **DeepSeek**, 
 > L26: - **Web Search & Agent Tools** — Built-in web search (Bing, Tavily, Exa, Zhipu, SearXNG), native **MCP** servers wi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Smoke-Holmes01/app-9527 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fd024458f421` · [字段定义](../../DATASET.md)*

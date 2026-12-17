@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mfaizan-ai/Brain-Tumors-Segmentation 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-12-16"]
-    y-axis "stars" 102 --> 106
-    line [103, 104, 105, 105]
+    title "mfaizan-ai/Brain-Tumors-Segmentation 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
+    y-axis "stars" 103 --> 106
+    line [104, 105, 105]
 ```
 
-2026-11-17 103 → 2026-12-16 105（+2）
+2026-11-18 104 → 2026-12-17 105（+1）
 
 
 ---

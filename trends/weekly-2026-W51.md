@@ -1,7 +1,7 @@
 # 周趋势 2026-W51
 
 > 数据窗口:最近 2 天快照(星数序列累积中,窗口将逐日放大至 90 天)。
-> A 层卡片 54571 张,其中 593 张带涨星数据。
+> A 层卡片 54590 张,其中 593 张带涨星数据。
 
 ## 涨星 Top 20
 
@@ -25,23 +25,23 @@
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 122,248 | +610 | 团队工作场景中编排管理多 AI Agent 的开源控制台 |
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 111,120 | +571 | 把想法、计划或代码库转成交互式图表与单页解答的 Agent Skill |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 161,486 | +566 | 给 AI 编码助手把代码库映射成可查询知识图谱的技能 |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 84,965 | +511 | 在任意 AI Agent 工具中运行，把文档或主题生成原生可编辑 PPTX |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 84,965 | +511 | 让 AI 把文档或主题生成原生可编辑的 PowerPoint 演示文稿 |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,319 | +487 | 输入主题一键生成配音字幕齐全的高清短视频 |
 
 ## 场景标签分布(Top 12)
 
-- `编码 Agent` ×4200
-- `教程课程` ×3756
-- `AI 助手` ×3218
-- `多智能体` ×3130
-- `Agent 框架` ×2821
-- `模型评测` ×2813
-- `RAG` ×2577
-- `科研工具` ×2455
-- `聊天机器人` ×2396
-- `精选清单` ×2160
-- `Agent 记忆` ×2093
-- `图像生成` ×2054
+- `编码 Agent` ×4203
+- `教程课程` ×3754
+- `AI 助手` ×3223
+- `多智能体` ×3125
+- `Agent 框架` ×2823
+- `模型评测` ×2811
+- `RAG` ×2578
+- `科研工具` ×2457
+- `聊天机器人` ×2400
+- `精选清单` ×2164
+- `Agent 记忆` ×2098
+- `图像生成` ×2055
 
 ## 维护健康分布
 
@@ -50,4 +50,4 @@
 - `maintenance` ×35
 
 ---
-*由流水线自动生成于 2026-12-16。*
+*由流水线自动生成于 2026-12-17。*

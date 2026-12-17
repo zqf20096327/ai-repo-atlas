@@ -44,13 +44,13 @@ Julia 语言的开源数值优化包，提供针对含非光滑项目标函数�
 
 ```mermaid
 xychart-beta
-    title "JuliaFirstOrder/ProximalAlgorithms.jl 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 141 --> 144
-    line [142, 143, 143]
+    title "JuliaFirstOrder/ProximalAlgorithms.jl 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 142 --> 144
+    line [143, 143]
 ```
 
-2026-11-17 142 → 2026-12-16 143（+1）
+2026-11-18 143 → 2026-12-17 143（+0）
 
 
 ---

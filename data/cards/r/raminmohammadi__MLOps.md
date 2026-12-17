@@ -44,13 +44,13 @@ Northeastern University DADS 7305 MLOps 课程的教学资源仓库，收录课�
 
 ```mermaid
 xychart-beta
-    title "raminmohammadi/MLOps 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "raminmohammadi/MLOps 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 306 --> 309
-    line [307, 308]
+    line [307, 308, 308]
 ```
 
-2026-11-17 307 → 2026-12-16 308（+1）
+2026-11-18 307 → 2026-12-17 308（+1）
 
 
 ---

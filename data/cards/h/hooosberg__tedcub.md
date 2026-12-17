@@ -41,6 +41,18 @@ SOP.md 协议的桌面参考实现：以群聊形式编排多个 AI 智能体，
 > L3:  Built-in Free Model Aggregators + Bring-Your-Own-AI, Local-First Desktop Chat OS — Flagship Reference App of SOP.md
 > L24: > **Built on SOP.md** — While **SOP.md** defines the open plain-text workflow contract, bounded time-decaying routi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hooosberg/tedcub 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 8 --> 13
+    line [9, 12]
+```
+
+2026-12-16 9 → 2026-12-17 12（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `945b65207349` · [字段定义](../../DATASET.md)*

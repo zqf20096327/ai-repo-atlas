@@ -46,12 +46,12 @@ PLDI 2025 论文 Type-Constrained Code Generation with Language Models 的复现
 ```mermaid
 xychart-beta
     title "eth-sri/type-constrained-code-generation 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-17"]
     y-axis "stars" 105 --> 110
     line [106, 107, 108, 109, 109]
 ```
 
-2026-11-17 106 → 2026-12-16 109（+3）
+2026-11-18 106 → 2026-12-17 109（+3）
 
 
 ---

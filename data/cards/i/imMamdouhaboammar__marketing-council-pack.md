@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "imMamdouhaboammar/marketing-council-pack 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-14", "2026-12-16"]
+    title "imMamdouhaboammar/marketing-council-pack 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-12-04 10 → 2026-12-16 13（+3）
+2026-12-04 10 → 2026-12-17 13（+3）
 
 
 ---

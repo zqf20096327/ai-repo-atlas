@@ -41,6 +41,18 @@
 > L16: VibeDoc takes a rough product idea and writes the plan you would otherwise spend days on: a product overview, a tec
 > L144: - **Model**: Qwen2.5-72B-Instruct via the SiliconFlow API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calderbuild/VibeDoc 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 374 --> 376
+    line [375, 375]
+```
+
+2026-12-16 375 → 2026-12-17 375（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `18f282b8277f` · [字段定义](../../DATASET.md)*

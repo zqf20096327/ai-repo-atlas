@@ -40,6 +40,18 @@
 > L10: **AM-Studio** is a lightweight native cross-platform desktop GUI (**Windows 10–11, Linux, macOS Apple Silicon**) fo
 > L16: - **Built-in Model Manager (1-Click Download):** Download ready-to-use quantized GGUF builds inside the app (**Fibo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amgasanoff/AM-Studio 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
+```
+
+2026-12-16 46 → 2026-12-17 47（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `70086291e274` · [字段定义](../../DATASET.md)*

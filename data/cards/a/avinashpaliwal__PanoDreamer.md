@@ -45,13 +45,13 @@ SIGGRAPH Asia 2025 论文的官方实现：从单张输入图像出发，基于�
 
 ```mermaid
 xychart-beta
-    title "avinashpaliwal/PanoDreamer 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 111 --> 115
-    line [112, 113, 114, 114]
+    title "avinashpaliwal/PanoDreamer 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
+    y-axis "stars" 112 --> 115
+    line [113, 114, 114]
 ```
 
-2026-11-17 112 → 2026-12-16 114（+2）
+2026-11-18 113 → 2026-12-17 114（+1）
 
 
 ---

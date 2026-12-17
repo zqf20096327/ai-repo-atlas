@@ -41,6 +41,18 @@
 > L7: **Pi Long Task** is a long-running task runner and subagent orchestrator for the Pi coding agent. It is a Pi extensi
 > L9: If you are looking for a way to run long-running, multi-step, autonomous coding tasks with Pi — refactors, test cove
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thestuntcoder/pi-long-task 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c0cf5bbc6c67` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # yile2020/fastapi-react-admin
 
-⭐ 252 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 组织维护 · 中文 README
+⭐ 252 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
 
-**FastAPI+React 19 中后台单体仓库基座：权限/审批/文件开箱即用**
+**给开发者的 FastAPI+React 管理后台底座，含权限、审批与 MCP 接入**
 
-一个把新系统通用部分（登录、RBAC 与行级数据权限、审批流、文件存储、通知、定时任务、审计）预置好的 admin 基座，后端 FastAPI + Celery，前端 React 19 + shadcn/ui，web、Electron 桌面与 Expo 移动端同仓（pnpm+turbo）。面向在此基座上直接写业务逻辑的开发团队。AI 相关：能力经 MCP 暴露给外部 agent hub（委托 JWT 以登录用户身份调用、写操作需网页确认并审计）、审批流中的 AI 预审/表单填写，以及 50+ 面向编码助手的 CLAUDE.md/AGENTS.md 规则文件。要求 Node ≥22.13、Python ≥3.11、uv 与 Docker；移动端尚未发布签名 APK、无 iOS 构建。
+pnpm+turbo 单仓管理后端（FastAPI+Celery）、Web 管理台、Electron 桌面模板与 Expo 移动模板，一个 pnpm dev 同时启动前后端。内置 RBAC 与行级数据权限、飞书式审批流设计器、S3 兼容文件存储、开放 API 与通知路由。AI 相关机制：能力经 MCP 以委派 JWT 按登录用户权限暴露给外部 agent 中心，写操作需 Web 端确认；审批流支持 AI 预审与表单填写，可接任意 OpenAI 兼容 API；目录级 CLAUDE.md/AGENTS.md 规则文件供编码助手读取。要求 Node ≥ 22.13、Python ≥ 3.11、uv 与 Docker。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 菜单/按钮之外的行级数据权限（按角色限定可见数据行）
-- Feishu 风格审批流设计器，含或签/会签/加签/超时处理
-- MCP 接入以登录用户身份委托调用，写操作预览+网页确认+审计
-- OpenAPI 生成前后端契约 + 1,600+ 真实数据库/浏览器测试
+- 行级数据权限：同一张表按部门等规则限制可见行
+- 外部 agent 经 MCP 以短时委派 JWT 调用工具，写操作需 Web 确认并留审计
+- PostgreSQL / SQL Server / MySQL 三库同码切换
+- web、桌面（Electron）、移动（Expo）共用一个单仓与类型契约
 
 ## 适用场景
 
-- 新中后台系统直接在基座上写业务逻辑
-- 让外部 AI agent 以受控权限代用户操作系统功能
-- 审批流中引入 AI 预审与表单自动填写
+- 新建管理系统时直接在底座上写业务逻辑
+- 让外部 AI agent 在登录用户权限范围内查询和操作后台数据
+- 搭建带审批流的内部业务系统
+- 需要桌面端（静默打印、本地硬件）或移动端审批的管理场景
 
 ## 场景标签
 
- · 领域:企业应用开发/中后台框架
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: **A batteries-included admin foundation · FastAPI + React 19 + shadcn/ui**
 > L64: - **A backend inside the AI ecosystem** — Python + FastAPI; capabilities are exposed over MCP to an external agent 
 > L71: - **MCP access that can't overreach** — an external agent hub (Yuxi, LibreChat, Claude Desktop…) calls tools as the
+> L100: |**MCP access**|expose capabilities to an external agent hub over MCP · delegation JWT acting as the signed-in use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yile2020/fastapi-react-admin 星数(近 10 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-16"]
+    title "yile2020/fastapi-react-admin 星数(近 11 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-17"]
     y-axis "stars" 233 --> 269
-    line [236, 237, 257, 262, 263, 264, 263, 265, 266, 252]
+    line [236, 237, 257, 262, 263, 264, 263, 265, 266, 252, 252]
 ```
 
-2026-11-20 236 → 2026-12-16 252（+16）
+2026-11-20 236 → 2026-12-17 252（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `02e1768fd779` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `d5fbad9d0277` · [字段定义](../../DATASET.md)*

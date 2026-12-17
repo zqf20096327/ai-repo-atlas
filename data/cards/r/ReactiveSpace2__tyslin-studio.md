@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ReactiveSpace2/tyslin-studio 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-17 7 → 2026-12-16 7（+0）
+2026-11-18 7 → 2026-12-17 7（+0）
 
 
 ---

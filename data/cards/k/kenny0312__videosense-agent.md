@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kenny0312/videosense-agent 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "kenny0312/videosense-agent 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 25 --> 29
-    line [28, 26]
+    line [28, 26, 26]
 ```
 
-2026-11-17 28 → 2026-12-16 26（-2）
+2026-11-18 28 → 2026-12-17 26（-2）
 
 
 ---

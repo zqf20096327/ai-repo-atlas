@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Relic-Studios/ComfyUI-Universal-LoRA-Hub 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    title "Relic-Studios/ComfyUI-Universal-LoRA-Hub 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 11 --> 18
-    line [12, 13, 16, 17]
+    line [12, 13, 16, 17, 17]
 ```
 
-2026-12-13 12 → 2026-12-16 17（+5）
+2026-12-13 12 → 2026-12-17 17（+5）
 
 
 ---

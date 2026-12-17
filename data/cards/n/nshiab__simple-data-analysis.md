@@ -2,9 +2,9 @@
 
 ⭐ 361 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
 
-**基于 DuckDB 的 TypeScript 数据分析库，含 AI 与地理空间功能**
+**基于 DuckDB 的 TypeScript 数据分析库，含 AI 数据增强**
 
-SDA 是一个运行在 Node.js 上的 TypeScript 库，基于 DuckDB 提供表格分析、地理空间分析、向量相似性搜索与图表/地图生成。拆分为 core 包（数据加载、过滤、连接、汇总）和含 AI 方法、Google Cloud Storage/Sheets 集成与 dataviz 的完整包，AI 功能由 journalism-ai、journalism-google、journalism-dataviz 库支撑。AI 部分支持 Gemini API、Vertex AI 与本地 Ollama 三种配置，提供逐行 LLM 处理、嵌入、RAG 与自然语言查询，LLM 响应和嵌入默认缓存以避免重复调用。作者为 CBC News 计算记者，配套免费的 Code Like a Journalist 课程与项目脚手架工具。
+运行于 Node.js 的 TypeScript 数据分析库，底层通过 DuckDB 执行 SQL，支持表格、地理空间、网络图分析与可视化。全量包在核心之上扩展 AI 方法（逐行 LLM 处理、embeddings、向量相似检索、混合搜索、RAG、自然语言查询）、Google Sheets/Cloud Storage 集成与图表功能，AI 依赖按需懒加载。API 语法借鉴 Pandas 与 Tidyverse，转换操作链式排队并合并为单条 DuckDB 语句。面向数据记者与 JS/TS 数据分析用户，另提供面向 AI agent 的项目脚手架与 skill。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ SDA 是一个运行在 Node.js 上的 TypeScript 库，基于 DuckDB 提供表�
 
 ## 能力要点
 
-- 基于 DuckDB 的链式 API，操作队列融合以减少数据库往返
-- AI 方法：逐行 LLM 处理、嵌入生成、向量相似性、RAG、自然语言查询
+- DuckDB 底层的表格、地理空间、网络图分析与向量相似检索
+- AI 方法：逐行 LLM 处理、embeddings、混合搜索、RAG、自然语言查询
 - 支持 Gemini API、Vertex AI 与本地 Ollama 三种模型配置
-- 提供地理空间操作、终端图表及 Observable Plot 图表/地图输出
+- 提供 setup-data-project 脚手架与面向 coding agent 的 skill
 
 ## 适用场景
 
-- 在 JavaScript/TypeScript 中完成数据清洗、汇总与地理空间分析
-- 用 LLM 对表格数据批量分类、抽取和富化
-- 对表格内容生成嵌入并做语义搜索与可视化
-- 从 Statistics Canada、OpenStreetMap 等公共数据源直接加载数据
+- 在 JavaScript/TypeScript 中完成数据清洗、汇总与统计
+- 加载 CSV/GeoJSON/StatCan/OpenStreetMap 数据并生成图表和地图
+- 用 LLM 批量分类、抽取和 enrich 表格数据
+- 对表格文本做 embeddings 语义搜索与 RAG 问答
 
 ## 场景标签
 
-`数据分析` `语义搜索` `RAG` · 领域:效率与自动化
+`数据分析` `RAG` `语义搜索` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: SDA is a fast and easy-to-use TypeScript library for tabular, geospatial,
 > L33: - **`simple-data-analysis`** (this package) extends the core with additional
-> L34:  features: AI methods (row-by-row processing, embeddings, vector similarity,
+> L290: ### AI
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nshiab/simple-data-analysis 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-28", "2026-12-09", "2026-12-17"]
     y-axis "stars" 358 --> 362
     line [360, 359, 360, 361, 361]
 ```
 
-2026-11-17 360 → 2026-12-16 361（+1）
+2026-11-18 360 → 2026-12-17 361（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `9cee150dda91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae3c55395a1e` · [字段定义](../../DATASET.md)*

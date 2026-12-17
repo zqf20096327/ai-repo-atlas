@@ -41,6 +41,18 @@
 > L45: Rollout is vLLM for every model.
 > L122: Clone only the branch you need; code branches contain full framework trees:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vllm-project/zero-mismatch-rl 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 60 --> 64
+    line [61, 63]
+```
+
+2026-12-16 61 → 2026-12-17 63（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3e71b2e4b62d` · [字段定义](../../DATASET.md)*

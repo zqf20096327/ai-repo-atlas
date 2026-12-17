@@ -40,6 +40,18 @@
 > L5: **Image and video generation for DeepSeek Harness — real chat cards, not bare links.**
 > L35: |**DeepSeek Harness** (`@deepseek-ai/dsh-*`)|`0.2.2-rc.5`|The host application. It supplies the tool registry (`ctx
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yangyi-student/dsh-plugin-muse2api-media 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `384069f25b8c` · [字段定义](../../DATASET.md)*

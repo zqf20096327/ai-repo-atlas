@@ -45,12 +45,12 @@ Android 应用，通过 ONNX Runtime QNN 后端与 Qualcomm QNN Runtime，在 Sn
 ```mermaid
 xychart-beta
     title "carrycooldude/On-Device-Image-Generation 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-17 4 → 2026-12-16 4（+0）
+2026-11-18 4 → 2026-12-17 4（+0）
 
 
 ---

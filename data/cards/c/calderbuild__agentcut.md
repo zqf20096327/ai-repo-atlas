@@ -40,6 +40,18 @@
 > L8: Turn a text prompt into a finished video. Six AI agents (director, scriptwriter, visual, voice, music, editor) work 
 > L54: |Backend|Python FastAPI + SSE streaming|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calderbuild/agentcut 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
+```
+
+2026-12-16 71 → 2026-12-17 71（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a3602cd57e40` · [字段定义](../../DATASET.md)*

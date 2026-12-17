@@ -2,9 +2,9 @@
 
 ⭐ 410 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
 
-**MCP 服务器：让任意 AI agent 安全操控桌面 GUI**
+**MCP 服务器：让 AI agent 通过屏幕安全操控桌面 GUI**
 
-开源 MIT 的本地 MCP 服务器，为 Claude、Codex、Cursor 或本地模型等任意 MCP 客户端提供六个工具（accessibility/system/window/browser/computer/batch），在 Windows、macOS、Linux 上读取屏幕并以元素名称执行点击、输入等操作。按页面直连（Playwright/CDP）、无障碍树、OCR、截图的顺序选择读取方式，每次操作后回读屏幕并报告 confirmed/unverified/refused/failed。自身不含模型、不需要 API key；支持多显示器，需用户一次性授权，无内置策略引擎，依赖应用暴露无障碍信息。
+开源的本地 MCP 服务器，任何 MCP 客户端连接后获得六个工具，可对 Windows、macOS、Linux 的真实计算机进行 GUI 操作。读取屏幕按优先级依次为浏览器页面（经 Playwright/CDP）、无障碍树、OCR 文本识别，截图为最后手段；按元素名称执行动作并在每次操作后回报 confirmed/unverified/refused/failed 状态。自身不含模型、不需 API key；本地运行、绑定 127.0.0.1、需令牌，提供停止/暂停按钮、密码字段不读取、禁发锁定按键等保护，但无内置策略引擎。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六个 MCP 工具按页面/无障碍树/OCR/截图四级顺序读取屏幕，按元素名称操作
-- 每次操作回读屏幕并报告 confirmed/unverified/refused/failed，支持 expect 偏差检测
-- Stop 按钮、暂停/恢复、屏幕状态提示、密码字段不读取等本机安全机制
-- 本地运行仅绑定 127.0.0.1 且需 bearer token，屏幕文本以不可信数据标记传递
+- 六个 MCP 工具（accessibility/system/window/browser/computer/batch），默认紧凑模式共 90 个细粒度工具
+- 按优先级读取屏幕：页面→无障碍树→OCR→截图，按元素名称而非坐标执行动作
+- 每次动作后回报状态，支持 expect 参数的 DEVIATION 复检
+- 本地运行、带令牌鉴权、Stop/Pause 控件与密码字段保护
 
 ## 适用场景
 
-- 让 AI agent 在无 API/CLI 的 GUI 应用中代为完成操作
-- 自动化桌面流程时要求人工接管登录、2FA 等步骤
-- 通过无障碍树按名称操作应用而非依赖截图坐标
+- 让 AI agent 完成 GUI 中没有 API 或 CLI 的操作步骤
+- 自动化涉及登录、2FA 等需人工接管一步的桌面流程
+- 多显示器环境下让 agent 在后台窗口操作而不抢占焦点
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "AmrDab/clawdcursor 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-16"]
+    title "AmrDab/clawdcursor 星数(近 8 点)"
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17"]
     y-axis "stars" 405 --> 411
-    line [406, 407, 408, 409, 407, 408, 410]
+    line [406, 407, 408, 409, 407, 408, 410, 410]
 ```
 
-2026-11-17 406 → 2026-12-16 410（+4）
+2026-11-18 406 → 2026-12-17 410（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `86152f894461` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f12367f435ab` · [字段定义](../../DATASET.md)*

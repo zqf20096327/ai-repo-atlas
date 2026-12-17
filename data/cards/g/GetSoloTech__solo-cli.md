@@ -2,9 +2,9 @@
 
 ⭐ 302 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/GetSoloTech/solo-cli) · [官网](https://getsolo.tech/) · 组织维护
 
-**面向 Physical AI 的命令行工具：微调并部署边缘端模型**
+**物理 AI 开发者的终端 CLI：校准、遥操作、录制、训练与部署机器人策略**
 
-Python 3.12+ 的 CLI 工具，用于在本地/边缘硬件上部署 Physical AI：通过 Solo Hub 认证与下载模型，solo serve 以 Ollama 等为服务端启动本地模型，暴露 OpenAI 兼容与 Ollama API 端点；solo robo 提供机器人校准、遥操作、录制与训练流程，依赖 solo-bot（需 Git LFS）。另提供 OpenClaw 技能包，让 AI 代理代为执行命令。经 git clone + uv pip install -e . 源码安装，Docker 为 solo serve 的前提。
+面向 SO100/SO101、Koch、RealMan、I2RT YAM 等机械臂的一体化命令行工具，覆盖电机设置、关节校准、遥操作、LeRobot 数据集录制、SmolVLA/ACT/PI0/PI0.5/GR00T 策略训练与上臂推理。提供 34 个带 JSON schema 与 SHA-256 摘要的确定性技能（IK、轨迹、抓取、导航、安全检查），可作为 LLM agent 的工具或 HTTP 服务。模型服务由 solo-router/solo-swarm 承担，solo-cli 本体不再启动模型服务器。要求 Python 3.12+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Python 3.12+ 的 CLI 工具，用于在本地/边缘硬件上部署 Physical AI�
 
 ## 能力要点
 
-- solo serve 支持以 Ollama 为服务端启动本地模型（如 llama3.2:1b）
-- 提供 OpenAI 兼容与 Ollama 两种 API 端点
-- solo robo 覆盖机器人校准、遥操作、录制与训练
-- OpenClaw 技能包支持 AI 代理自动执行命令
+- 六条命令完成机械臂从开箱到策略推理（calibrate/teleop/record/train/inference）
+- 34 个确定性物理 AI 技能，每次调用返回可重放的 SHA-256 摘要
+- solo skills tools 输出 OpenAI tools 数组供 function calling 使用
+-  workshops 模块以带脚本课程形式内置随 CLI 分发
 
 ## 适用场景
 
-- 在本地/边缘设备上部署和运行语言/视觉模型
-- 通过 CLI 完成机器人手臂的校准与遥操作采集
-- 以 OpenAI 兼容接口在终端环境调用本地模型
+- 在终端里完成机械臂标定、示教录制与策略训练全流程
+- 让 LLM agent 通过确定性技能驱动机械臂执行动作
+- 按 workshop 模块在家学习 Physical AI 的各环节操作
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+ · 领域:机器人/物理 AI 开发工具
 
 ## 证据(README 行号)
 
-> L9: **Fastest way to deploy Physical AI on your hardware**
-> L11: Simple CLI for Physical AI:
-> L115: solo serve --server ollama --model llama3.2:1b
+> L7: **Calibrate, teleoperate, record, train and deploy robot policies, pull robots, models, skills and hands-on workshop
+> L42: formats, training scripts and, now, LLM agents that want to drive the robot. Solo CLI puts the whole loop behind on
+> L203: Running LLMs and VLMs (vLLM, Ollama, llama.cpp, SGLang), routing between them and the cloud, and sharing GPUs is
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GetSoloTech/solo-cli 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-17"]
     y-axis "stars" 301 --> 304
     line [303, 302, 302]
 ```
 
-2026-11-17 303 → 2026-12-16 302（-1）
+2026-11-18 303 → 2026-12-17 302（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `d3c95ac4c48f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cca8dee4f880` · [字段定义](../../DATASET.md)*

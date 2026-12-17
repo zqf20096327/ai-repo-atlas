@@ -1,10 +1,10 @@
 # HojoAI/Hojo-ASR
 
-⭐ 449 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护
+⭐ 449 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护 · 中文 README
 
-**给开发者提供基于 LLM 解码器的语音识别模型**
+**面向工业部署的对话语音识别模型，基于 LLM 解码器**
 
-Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的对话语音识别模型，采用 Encoder-Adapter-LLM 框架，经多阶段模块化训练与强化学习优化，面向嘈杂环境、非正式发音、口头更正与中英混说等场景，支持普通话、英语、粤语、四川话识别。通过 PyPI 包安装使用，需 Linux 与 NVIDIA Ampere/Ada/Hopper GPU，提供公开数据集 WER 基准，另提供商业支持服务。
+Hojo-ASR-V1.5 是采用 Encoder-Adapter-LLM 框架、以 Qwen3 LLM 解码器驱动的对话语音识别模型，经多阶段模块化训练与强化学习优化，针对嘈杂环境、非正式发音、口语纠正及中英混说等复杂真实场景，支持普通话、英语、粤语和四川话识别。通过 PyPI 包提供推理库，要求 Linux、NVIDIA Ampere/Ada/Hopper GPU 与 FFmpeg 共享库；README 提供 WER 评测表、arXiv 技术报告链接及商业化支持渠道。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的对话语音识别模型，采用 
 
 ## 能力要点
 
-- Encoder-Adapter-LLM 架构，使用 Qwen3 解码器
-- 支持普通话、英语、粤语、四川话及中英混说
-- 提供公开数据集 WER 基准评测结果
-- Apache 2.0 开源，允许学术与商业二次开发
+- 支持普通话、英语、粤语、四川话及中英 code-switching 识别
+- Encoder-Adapter-LLM 框架，Qwen3 解码器驱动
+- 提供公开英文数据集 WER 评测表（LibriSpeech Clean 1.15）
+- 提供面向企业集成的商业支持与定制语音开发
 
 ## 适用场景
 
-- 为工业部署场景转录对话语音
-- 处理含噪声、口语更正的音频识别
-- 中英文混合语音的转写
+- 为产品集成对话语音转写能力
+- 嘈杂环境或口语化场景下的语音识别部署
+- 中英混说内容的转写
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的对话语音识别模型，采用 
 
 > L7: Hojo-ASR-V1.5 is a high-performance conversational speech recognition model powered by the Qwen3 LLM decoder. It ado
 > L9: Optimized with multi-stage modular training and reinforcement learning, the model specializes in complex real-world 
-> L17: The easiest way to use Hojo-ASR is to install the `hojo_asr_fa` Python package from PyPI.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HojoAI/Hojo-ASR 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-27", "2026-12-16"]
-    y-axis "stars" 448 --> 472
-    line [470, 469, 450]
+    title "HojoAI/Hojo-ASR 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-27", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 447 --> 472
+    line [470, 469, 450, 449]
 ```
 
-2026-11-17 470 → 2026-12-16 450（-20）
+2026-11-18 470 → 2026-12-17 449（-21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `727799ff5827` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c21895b8cddf` · [字段定义](../../DATASET.md)*

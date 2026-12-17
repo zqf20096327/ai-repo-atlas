@@ -41,6 +41,18 @@ Electron 桌面应用，接收姓名、邮箱、用户名、域名或照片作�
 > L8: web, reads the metadata, maps the infrastructure, and draws everything she finds into a knowledge graph that
 > L85: **Three access levels, and one of them asks.** *Safe* is collection only — search, recon, the graph, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fknMega/Aether 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 188 --> 190
+    line [189, 189]
+```
+
+2026-12-16 189 → 2026-12-17 189（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `81ce127e1ace` · [字段定义](../../DATASET.md)*

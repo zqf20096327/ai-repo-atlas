@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mistrysiddh/hermes-brain-template 星数(近 5 点)"
-    x-axis ["2026-10-22", "2026-11-18", "2026-11-20", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 6 --> 13
-    line [7, 10, 11, 12, 12]
+    title "mistrysiddh/hermes-brain-template 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-10-22 7 → 2026-12-16 12（+5）
+2026-11-18 10 → 2026-12-17 12（+2）
 
 
 ---

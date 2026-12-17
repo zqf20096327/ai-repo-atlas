@@ -44,13 +44,13 @@ RXNMapper v2 基于 ALBERT 模型，通过掩码语言建模从无监督的反�
 
 ```mermaid
 xychart-beta
-    title "yvsgrndjn/RXNMapper_v2 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    title "yvsgrndjn/RXNMapper_v2 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-11-17 21 → 2026-12-16 23（+2）
+2026-11-18 23 → 2026-12-17 23（+0）
 
 
 ---

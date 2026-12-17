@@ -1,10 +1,10 @@
 # api7/aisix
 
-⭐ 254 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护
+⭐ 254 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护 · 中文 README
 
-**为平台团队统一代理与治理 LLM/AI agent 流量的 Rust 网关**
+**面向 LLM 与 AI Agent 的开源 Rust 网关，统一接入多家模型**
 
-以 Rust 编写的 AI 网关，对外暴露单个 OpenAI 兼容（及 Anthropic Messages）API，后端接入 OpenAI、Anthropic、Gemini/Vertex、Bedrock、Azure OpenAI、DeepSeek 等提供商。核心机制包括六种路由/故障转移策略、语义路由、ensemble 模型、限流与并发控制、输入输出 guardrails、精确匹配响应缓存与 prompt 缓存、MCP/A2A 网关、API key/OIDC 入站认证与 Prometheus/OTLP 可观测性。以单静态二进制运行，声明式 resources.yaml 配置，SIGHUP 热重载或多副本集群用 etcd；预算与集中管控属商业版 Enterprise/Cloud 功能。
+由 Apache APISIX 原作者团队以 Rust 编写的开源 AI 网关，在所有模型服务商之前提供单一 OpenAI 兼容 API。以单个静态二进制运行，通过声明式 resources.yaml 或 etcd 配置，支持 SIGHUP 热重载；内置路由与故障转移（六种策略）、限流与并发控制、护栏（关键词/PII/多家内容安全服务）、响应缓存、MCP 与 A2A 代理、入站 API key/OIDC 认证，以及 Prometheus/OTLP 等可观测性导出。同时提供商业版 Enterprise 与 Cloud 控制面。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 两种线格式入站，翻译到任意配置的上游提供商
-- 路由与故障转移六策略（加权轮询、一致性哈希、least_cost/latency/busy）
-- Guardrails 支持 PII 检测、Presidio、Lakera、Bedrock Guardrails 等多后端
-- MCP 服务器与 A2A agent 网关，带网关持有凭据与逐调用方访问控制
+- OpenAI 与 Anthropic 双线格式入口，翻译到各上游服务商
+- 路由策略含 round_robin/consistent_hash/failover/least_cost/least_latency/least_busy
+- MCP 网关（/mcp）与 A2A agent 网关（/a2a/:agent）
+- 护栏支持 Presidio、Lakera、OpenAI Moderation、Bedrock Guardrails、Azure AI Content Safety 等
 
 ## 适用场景
 
-- 为内部平台团队统一管理多提供商 LLM 流量与密钥
-- 对 LLM 请求做限流、内容策略与 PII 红action治理
-- 多副本集群共享限流计数与集中配置（etcd）
-- 在前端代理 MCP 服务器与 A2A agent 并控制访问
+- 为平台团队统一代理多家 LLM 流量并做路由与故障转移
+- 对 LLM 输入输出执行内容策略与 PII 检测
+- 为 MCP 服务器与 A2A agent 提供网关托管凭据与访问控制
+- 多副本集群下通过 etcd 共享配置与 Redis 共享限流计数
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3: ### The open-source, Rust-native AI gateway for LLMs and AI agents
+> L25: **AISIX OSS** is the open-source product built around the Rust-native AISIX gateway. The
+> L26: gateway puts a single, OpenAI-compatible API in front of every LLM provider — OpenAI,
 > L97: - **One API, every model.** Speak the OpenAI *or* Anthropic wire format in; the gateway
-> L121: - **Routing & failover** — virtual/routing models with six strategies: `round_robin`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "api7/aisix 星数(近 18 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 219 --> 257
-    line [222, 224, 226, 227, 229, 230, 231, 236, 238, 239, 241, 243, 244, 247, 250, 251, 252, 254]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 221 --> 257
+    line [224, 226, 227, 229, 230, 231, 236, 238, 239, 241, 243, 244, 247, 250, 251, 252, 254, 254]
 ```
 
-2026-11-17 222 → 2026-12-16 254（+32）
+2026-11-18 224 → 2026-12-17 254（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b69a5ec9020c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ca2743283701` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 770 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
-**无需 Office/COM 的 .NET 文档库：创建、读取、转换 Office/PDF 等百余种格式**
+**免 COM 的 .NET Office/PDF/邮件文档读写转换库**
 
-一组 MIT 许可、托管代码实现的 .NET 库，覆盖 101 种格式与 371 条转换路由，包括 Word/Excel/PowerPoint/PDF 的创建、读取、编辑、转换，以及 Visio、OneNote、Email、电子书、BibTeX 等；转换返回损失报告并支持 FailOnLoss。可按格式引用独立 NuGet 包，另提供 PowerShell 模块、CLI 工具、MCP server（供 AI agent 调用）、桌面应用与浏览器工具。无需 Microsoft Office 或 COM，支持 NativeAOT 与 WebAssembly。
+一组 MIT 许可的 .NET 托管代码库，支持创建、读取、编辑、转换 Word、Excel、PowerPoint、PDF、Visio、OneNote、邮件、电子书等 101 种格式（371 条转换路由），不依赖 Microsoft Office 或 COM，可运行于 Windows/macOS/Linux、容器与浏览器（WebAssembly）。除 NuGet 库外，还提供 PowerShell 模块、CLI 工具、桌面应用 OfficeIMO Studio，并可作为 MCP 服务器供 AI agent 调用。转换会返回丢失内容的报告，可选 LossPolicy 在有损转换时中止；面向 AI 管线提供文档读取器与内容安全检查。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 101 种格式、371 条转换路由，按格式拆分为独立 NuGet 包
-- 转换返回损失报告，可设 FailOnLoss 阻止有损写出
-- 提供 MCP server 与 Document Tools 插件供 AI agent 调用
-- 无 Office/COM/原生依赖，支持 Windows/macOS/Linux、NativeAOT 与 WebAssembly
+- 101 种格式、371 条转换路由，转换返回丢失内容报告并可配置有损中止
+- 无 Office/COM/原生依赖，支持 NativeAOT 与 WebAssembly
+- 提供 MCP 服务器（officeimo mcp serve）供 AI agent 调用文档工具
+- OfficeDocumentReader 输出文本/表格/元数据/分块，供索引或 AI 管线使用
 
 ## 适用场景
 
-- 在 .NET 应用中生成或转换 Word/Excel/PPT/PDF 文档
-- 在 CI 或脚本中用 PowerShell/CLI 批量转换文件夹
-- 把文档读取成文本、表格与分块供搜索或 AI 管道索引
-- 在浏览器中本地转换与整理文件，无需上传
+- 在 .NET 应用中生成与转换 Word/Excel/PPT/PDF 文档
+- 批量提取文档内容用于搜索索引或 AI 管线
+- 为 AI agent 提供文档读写与转换的 MCP 工具
+- 在 CI 或容器中做无 Office 依赖的文档自动化
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L9: OfficeIMO creates, edits, reads and converts Word, Excel, PowerPoint and PDF files, plus Visio, Project, Access, Ope
 > L18: |An AI agent|The same tool as an MCP server, with the Document Tools plugin for Claude Code, Codex, VS Code and Cur
+> L113: Every library targets `netstandard2.0` and `net10.0`; Windows builds also target `net472`, so .NET Framework appli
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EvotecIT/OfficeIMO 星数(近 22 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 708 --> 776
-    line [713, 714, 718, 719, 721, 722, 725, 731, 743, 749, 750, 752, 756, 758, 759, 761, 764, 767, 768, 769, 770, 771]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 709 --> 776
+    line [714, 718, 719, 721, 722, 725, 731, 743, 749, 750, 752, 756, 758, 759, 761, 764, 767, 768, 769, 770, 771, 770]
 ```
 
-2026-11-17 713 → 2026-12-16 771（+58）
+2026-11-18 714 → 2026-12-17 770（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `c53df1407f25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ecb1a5dc4cef` · [字段定义](../../DATASET.md)*

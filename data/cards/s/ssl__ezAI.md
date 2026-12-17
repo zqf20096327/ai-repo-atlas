@@ -42,6 +42,18 @@ ezAI 是一个本地优先的 AI 客户端应用：将 Claude、ChatGPT、Google
 > L18: * **Chat or Code.** Chat talks to the model directly. Code is an agent that reads and edits files, runs commands an
 > L26: * **Local first.** Sessions, files and keys stay on your machine. No hosted service, no telemetry.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ssl/ezAI 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e93ff941ad3` · [字段定义](../../DATASET.md)*

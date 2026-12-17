@@ -43,12 +43,12 @@ Amey Thakur 的 GitHub 个人主页配置仓库：README 以链接列表形式�
 ```mermaid
 xychart-beta
     title "Amey-Thakur/Amey-Thakur 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-17 15 → 2026-12-16 15（+0）
+2026-11-18 15 → 2026-12-17 15（+0）
 
 
 ---

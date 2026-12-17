@@ -2,9 +2,9 @@
 
 ⭐ 541 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ds-kimi/keytremor) · 个人维护
 
-**从 MacBook 运动传感器读取击键的安全研究工具**
+**安全研究演示：用 MacBook 内置运动传感器读取击键内容**
 
-keytremor 是基于 Apple Silicon MacBook 内置加速度计与陀螺仪的非声学击键推断实现：任意应用在 macOS 26 可无权限以 800 Hz 读取传感器，每颗按键产生的机壳振动不同，小型残差 CNN 据此识别字符，再经语言模型解码成词；在未见过的打字会话上恢复 87.9% 字符。仓库提供浏览器游戏演示、完整评估（`keytremor eval`）、防御工具（进程传感器占用检查与触觉电机干扰）与隐私说明。仅限自有设备与非商业安全研究，模型需目标用户本人打字数据训练，评估样本来自单打字者单台设备。
+读取 Apple Silicon MacBook 内置加速度计与陀螺仪（800 Hz、无需权限提示）的振动信号，用小型残差 CNN 从每次按键约 130 ms 的振动中识别按键，再经语言模型解码成词；击键时机可经 macOS 的 HIDIdleTime 计数器获取。仓库包含浏览器游戏（3 分钟输入训练、约 10 秒 GPU 训练）、完整评估报告（留一会话外推，发布时 87.9% 字符恢复率，更新后 93.0%）与若干防御讨论。全部本地运行，数据不上传。作者声明为单机单人的概念验证。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ keytremor 是基于 Apple Silicon MacBook 内置加速度计与陀螺仪的非�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 加速度计+陀螺仪推断击键，130 ms 振动窗口识别按键
-- 未知会话上 87.9% 字符恢复率，附完整评估与混淆矩阵
-- 防御工具：whoreads 列出占用传感器的进程，shield 触觉电机干扰
-- 全部本地运行，不上传数据
+- 从内置加速度计+陀螺仪的振动识别按键，无需麦克风/摄像头/键盘记录器
+- 残差 CNN + 词对语言模型 + AdaBN 测试时自适应，未见过会话上字符恢复 93.0%
+- 浏览器游戏形式：用户键入约 3-15 分钟即可在本机训练个性化模型
+- 附完整评估（混淆矩阵、学习曲线、逐表面数据）与防御讨论
 
 ## 适用场景
 
-- 在自己的 MacBook 上复现并验证传感器侧信道风险
-- 检测哪些进程正在读取运动传感器
-- 研究击键推断与防御的评估方法
+- 在 Apple Silicon MacBook 上复现运动传感器侧信道击键推断攻击
+- 安全研究中评估该攻击的可检测性与防御手段
+- 验证 macOS 26/27 传感器读取与 HIDIdleTime 是否仍无需权限
 
 ## 场景标签
 
@@ -37,10 +37,22 @@ keytremor 是基于 Apple Silicon MacBook 内置加速度计与陀螺仪的非�
 
 ## 证据(README 行号)
 
-> L11: Apple Silicon MacBooks have an accelerometer and a gyroscope inside. On macOS 26 any app can read them 800 times a 
-> L43: A small residual network learns what each of your keys feels like from a few minutes of your typing. After that it 
-> L93: |`keytremor eval`|the full evaluation: kNN, CNNs, gradient boosting, nested model selection by session|
+> L5: keytremor reads what you type on a MacBook from the laptop's built-in motion sensor.
+> L11: Apple Silicon MacBooks have an accelerometer and a gyroscope inside. On macOS 26 and macOS 27 any app can read them
+> L49: A small residual network learns what each of your keys feels like from a few minutes of your typing. After that it 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ds-kimi/keytremor 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 296 --> 563
+    line [318, 541]
+```
+
+2026-12-16 318 → 2026-12-17 541（+223）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9eb3a57df93b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `53f72547577d` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide 星数(近 10 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
+    title "gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide 星数(近 11 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 10 --> 108
-    line [18, 35, 64, 77, 86, 96, 97, 100, 98, 94]
+    line [18, 35, 64, 77, 86, 96, 97, 100, 98, 94, 93]
 ```
 
-2026-11-29 18 → 2026-12-16 94（+76）
+2026-11-29 18 → 2026-12-17 93（+75）
 
 
 ---

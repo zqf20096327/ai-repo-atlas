@@ -2,9 +2,9 @@
 
 ⭐ 380 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Entelligence-AI/agentplay) · [官网](https://entelligence.ai/agentplay) · 组织维护
 
-**回放编码 agent 会话的本地查看器：地图+时间线审计工具**
+**把编码 agent 会话回放为地图与时间线的本地工具**
 
-读取本机已存的编码 agent 会话记录（~/.claude、~/.codex、~/.cursor 等目录），为每个会话构建经脱敏的回放地图与时间线，展示读取的文件、编辑、命令失败、上下文窗口与子 agent 产出。以 uvx/pipx/pip 运行，除标准库外无运行时依赖，本地起 127.0.0.1 查看器；地图文件不含提示词与文件内容，支持 dirs_only/hashed 路径模式与单会话导出。面向使用 Claude Code、Codex、Cursor 等编码 agent 的开发者。
+agentplay 读取本机上已有的编码 agent 会话记录（如 Claude Code 的 JSONL、Cursor 的 SQLite），为每个会话生成脱敏后的地图（radial tree，覆盖文件、工具、MCP 服务器、subagent、模型）与可播放的时间线，并在本地 127.0.0.1 启动查看器。无运行时依赖、无需账号与 API key，会话数据不离开本机；地图文档不包含提示词、回复文本、文件内容与命令参数，仅保留路径、工具名、token 数、错误类别等元数据，并提供三种路径脱敏模式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单命令 uvx agentplay@latest 扫描本机会话并打开本地查看器，无需账号与 API key
-- 地图为径向树：文件、shell 动词、MCP 服务器、子 agent、模型、产出（commit/PR/ticket）
-- 时间线支持 1x/4x/16x 回放、键盘快捷跳转与按任务/模型/子 agent 重新定界
-- 隐私契约：会话数据不出本机，地图不含提示词文本与文件内容，支持路径脱敏模式
+- 一条 uvx 命令发现本机会话并构建脱敏回放，本地查看器无需账号或 API key
+- 支持 10 种编码 agent 的会话解析（Claude Code、Codex、Cursor、Copilot、Kiro、Gemini CLI 等）
+- 时间线支持 1x/4x/16x 播放、按键跳转到编辑/错误/重试，按任务/模型/subagent 重新定界
+- 隐私设计：无遥测，地图不含提示词、文件内容与命令参数，路径可选 dirs_only/hashed 模式
 
 ## 适用场景
 
-- 排查 agent 编辑某文件前读过哪些文件、漏掉了什么
-- 统计会话中重复失败并重试的命令
-- 回放定位上下文窗口何时填满、子 agent 返回了什么
-- 以脱敏地图形式向他人分享 agent 工作过程
+- 回放 Claude Code 会话，定位重试循环与失败命令
+- 检查 agent 在编辑文件前读了哪些文件、漏掉了什么
+- 查看会话中哪些 MCP 服务器失败、subagent 返回了什么
+- 以脱敏地图形式向他人展示某个 agent 会话的过程
 
 ## 场景标签
 
@@ -39,21 +39,20 @@
 ## 证据(README 行号)
 
 > L10: **See what your coding agent actually did. Replay every session as a map and a timeline: what it read, what it edit
-> L28: Your agent's transcripts already record what it did: which files it read before editing, which commands it retried,
-> L30: agentplay makes that data readable. Every session becomes a map of everything it touched and a timeline you can pla
+> L116: ## Supported agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Entelligence-AI/agentplay 星数(近 9 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-17"]
     y-axis "stars" 369 --> 381
-    line [370, 371, 372, 373, 375, 376, 380, 379, 379]
+    line [370, 371, 372, 373, 375, 376, 380, 379, 380]
 ```
 
-2026-11-17 370 → 2026-12-16 379（+9）
+2026-11-18 370 → 2026-12-17 380（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c0098ff57d9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cf1203f5d673` · [字段定义](../../DATASET.md)*

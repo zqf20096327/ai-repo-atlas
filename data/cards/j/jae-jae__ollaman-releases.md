@@ -42,6 +42,18 @@
 > L20: Monitor and operate your local Ollama environment without touching a terminal.
 > L37: - **Agent Mode & Skills**: Enable tool-using workflows so local models can read/edit files and run shell commands w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jae-jae/ollaman-releases 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-16 30 → 2026-12-17 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `28bb969c2e7f` · [字段定义](../../DATASET.md)*

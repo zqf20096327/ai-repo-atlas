@@ -2,15 +2,15 @@
 
 ⭐ 272 · Rust · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
 
-**本地优先知识管理 CLI，为人类与 AI 代理提供记忆检索**
+**面向人类与 AI agent 的本地知识管理 CLI：存任意内容并按语义检索**
 
-基于 Rust 与 SQLite 的本地知识管理工具，管理 URL 书签、代码片段、Shell 命令、Markdown、环境变量等内容类型，按类型执行相应动作（打开浏览器、复制、执行、渲染）。搜索层提供全文检索（FTS+FZF）与混合检索（FTS+语义、RRF 融合），嵌入在本地用 ONNX 离线生成，无需 API key。通过 `_mem_` 系统标签与 `hsearch` 构成 AI 代理的读写长期记忆接口，并提供可安装到代理技能目录的 bkmr-memory 技能；CLI 支持 `--json`、非交互模式，内置 LSP 服务器供编辑器补全片段。Linux 剪贴板依赖外部工具。
+Rust 编写的本地知识管理工具，存储 URL、代码片段、Shell 命令、Markdown、环境变量与本地文件，按内容类型自动分派动作（打开/复制/执行/渲染）。检索支持全文（FTS）、模糊（FZF）与混合语义搜索（RRF 融合，本地 ONNX 嵌入离线运行，无需 API key）。提供 `_mem_` 系统标签与 hsearch 构成的 agent 记忆读写接口，并可安装 bkmr-memory 技能到 agent skills 目录。内置 LSP 服务器供编辑器补全片段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- `_mem_` 标签 + `hsearch` 混合检索构成的代理读写记忆接口
-- 本地 ONNX 嵌入，语义搜索离线运行、无 API key
-- 内置 LSP 服务器，兼容 VS Code/Vim/Emacs 等编辑器
-- 按内容类型自动分派动作（7 类系统标签）
+- 混合搜索：FTS + 语义（本地 ONNX 嵌入，离线无 API key），命中带相似度分数
+- _mem_ 标签 + hsearch 提供 agent 长期记忆读写接口，附 bkmr-memory 技能安装
+- 内容类型感知动作分派（URL/片段/脚本/Markdown/环境变量），JSON 输出与非交互模式面向自动化
+- 内置 LSP 服务器，兼容 VS Code/Vim/Emacs 及 JetBrains 插件
 
 ## 适用场景
 
-- 为 Claude 类代理安装持久长期记忆技能
-- 统一管理书签、代码片段与 Shell 命令并按语义检索
-- 在编辑器内通过补全快速调用保存的片段
-- 以 JSON 输出把知识库接入自动化管道
+- 作为 agent 的持久长期记忆：写入事实并用语义搜索取回
+- 统一管理书签、代码片段、常用命令与 Markdown 笔记
+- 在编辑器中通过 LSP 补全直接插入片段
+- 本地离线环境下做全文与语义检索（隐私优先）
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L10: # Beyond Bookmarks and Snippets: Knowledge Management for Humans and Agents
-> L25: - **Developer- and agent-focused**: Integrates seamlessly with workflow and toolchain
-> L36: Persistent long-term memory for AI agents. The `_mem_` system tag and `hsearch` (hybrid FTS + semantic search) crea
+> L29: - **Privacy-focused**: Fully local — database, embeddings, and search all run offline
+> L118: |`hsearch`|Hybrid search: FTS + semantic with RRF fusion; `--mode exact`: keywords only; `--mode semantic`: meanin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sysid/bkmr 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-29", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 268 --> 272
-    line [269, 270, 271, 271]
+    x-axis ["2026-11-18", "2026-11-29", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 268 --> 273
+    line [269, 270, 271, 272]
 ```
 
-2026-11-17 269 → 2026-12-16 271（+2）
+2026-11-18 269 → 2026-12-17 272（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0a9fb0583a1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a23b1aa32a99` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L6: This project presents an AI-powered **Pothole Detection System** using YOLOv8 (You Only Look Once) and Computer Visi
 > L8: The system detects potholes in road images and videos and classifies their severity into three categories: **Low, Me
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Princegautam007/Pothole-Detection 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-16 10 → 2026-12-17 12（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a405c6591077` · [字段定义](../../DATASET.md)*

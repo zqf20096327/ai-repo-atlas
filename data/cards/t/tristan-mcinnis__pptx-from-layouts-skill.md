@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tristan-mcinnis/pptx-from-layouts-skill 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-23", "2026-12-16"]
+    title "tristan-mcinnis/pptx-from-layouts-skill 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-23", "2026-12-16", "2026-12-17"]
     y-axis "stars" 41 --> 46
-    line [42, 44, 45]
+    line [42, 44, 45, 45]
 ```
 
-2026-11-17 42 → 2026-12-16 45（+3）
+2026-11-18 42 → 2026-12-17 45（+3）
 
 
 ---

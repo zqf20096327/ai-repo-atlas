@@ -42,6 +42,18 @@ Relay 为使用编码代理开发软件提供一套方法与小型 CLI：项目�
 > L40: Version 1.x: the method end to end — a new project from nothing (`relay-start`), estimates in person-days (`relay-e
 > L102: - **Agents and trackers.** Claude Code, Codex, Antigravity, Gemini CLI, Cursor, Copilot. Tasks in markdown, GitHub
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "myk-d/relay 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a9bd0b0d2aab` · [字段定义](../../DATASET.md)*

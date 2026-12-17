@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 0 --> 63
-    line [4, 29, 36, 58]
+    title "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 0 --> 65
+    line [4, 29, 36, 58, 60]
 ```
 
-2026-12-12 4 → 2026-12-16 58（+54）
+2026-12-12 4 → 2026-12-17 60（+56）
 
 
 ---

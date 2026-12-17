@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheRealPSV/ha-openwebui-conversation 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-05", "2026-12-06", "2026-12-16"]
+    title "TheRealPSV/ha-openwebui-conversation 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-17"]
     y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54]
+    line [51, 52, 53, 54, 54]
 ```
 
-2026-11-17 51 → 2026-12-16 54（+3）
+2026-11-18 51 → 2026-12-17 54（+3）
 
 
 ---

@@ -45,13 +45,13 @@ LinkTokenView（联视未来）是一个国产大模型 API 聚合平台，处�
 
 ```mermaid
 xychart-beta
-    title "yinyuepingguo/linktokenview-docs 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "yinyuepingguo/linktokenview-docs 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 33 --> 36
-    line [35, 34]
+    line [35, 34, 34]
 ```
 
-2026-11-17 35 → 2026-12-16 34（-1）
+2026-11-18 35 → 2026-12-17 34（-1）
 
 
 ---

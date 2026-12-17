@@ -42,6 +42,18 @@
 > L53: ## 0.Papers (论文)
 > L243: ## 7.Datasets and Benchmarks (数据集与评测结果)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jindongwang/transferlearning 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 14382 --> 14384
+    line [14383, 14383]
+```
+
+2026-12-16 14,383 → 2026-12-17 14,383（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2ff7c60a716b` · [字段定义](../../DATASET.md)*

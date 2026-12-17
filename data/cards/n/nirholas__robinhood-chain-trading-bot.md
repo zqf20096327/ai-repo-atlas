@@ -46,12 +46,12 @@ TypeScript 框架与可运行的 agent 舰队，针对 Robinhood Chain（chain I
 ```mermaid
 xychart-beta
     title "nirholas/robinhood-chain-trading-bot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    x-axis ["2026-12-12", "2026-12-17"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-12 13 → 2026-12-16 13（+0）
+2026-12-12 13 → 2026-12-17 13（+0）
 
 
 ---

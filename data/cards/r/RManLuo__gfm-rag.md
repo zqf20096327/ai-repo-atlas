@@ -1,16 +1,16 @@
 # RManLuo/gfm-rag
 
-⭐ 315 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RManLuo/gfm-rag) · [官网](https://rmanluo.github.io/gfm-rag/) · 个人维护 · 中文 README
+⭐ 315 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RManLuo/gfm-rag) · [官网](https://rmanluo.github.io/gfm-rag/) · 组织维护 · 中文 README
 
-**面向开发者的图基础模型 RAG 检索框架，图上多跳推理检索文档**
+**面向 RAG 的图基础模型检索器：从知识图谱检索相关文档**
 
-基于图神经网络预训练的图基础模型（GFM）检索器构建的 RAG 框架：先从文档构建图索引，再将查询与图索引输入预训练 GFM 检索器获取相关文档供 LLM 生成。检索器经 286 个知识图谱大规模训练，可直接用于未见数据集，也可在自有数据上微调（多 GPU/多节点支持）。提供统一图接口：已有 nodes/relations/edges 三文件格式图可跳过建索引直接使用。依赖 Python 3.12 与 CUDA 12 及以上，通过 pip 安装，附 GFM-RAG-8M 与 G-reasoner-34M 预训练检查点。成果发表于 NeurIPS 2025 与 ICLR 2026。
+GFM-RAG 是基于图神经网络的 RAG 检索流水线：先从文档构建图索引捕捉知识关系，再将查询与图索引导入预训练的图基础模型检索器，输出相关文档供 LLM 生成回答。检索器经大规模训练，可直接用于未见过的数据集而无需微调，也可在自有数据上微调以适配特定领域。以 Python 包形式发布，依赖 Python 3.12 与 CUDA 12+，支持多 GPU/多节点训练，已发布 8M 与 34M 两个预训练检查点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 预训练图基础模型检索器，无需微调即可用于未见数据集
-- 单步检索完成多跳推理，支持展示推理路径
-- 统一图接口：已有三文件格式图可直接加载，跳过建索引
-- 支持自有数据集微调（多 GPU / 多节点训练）
+- 图基础模型检索器可直接泛化到未见数据集，无需微调
+- 支持从原始文档自动建图，或直接载入 nodes/relations/edges 三文件格式的既有图
+- 单步检索完成多跳推理，并可展示推理路径
+- 支持多 GPU 与多节点微调训练，兼容任意 agent 框架做多步推理
 
 ## 适用场景
 
-- 在自有文档上构建图索引并做基于图的检索问答
-- 把已有知识图谱直接接入 RAG 检索流程
-- 在特定领域数据上微调 GFM 检索器以提升检索效果
+- 在自己的文档集上构建图索引并检索相关文档用于问答
+- 已有知识图谱直接接入检索器做检索与推理
+- 在特定领域数据上微调图检索模型提升检索效果
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L20: The GFM-RAG is the first graph foundation model-powered RAG pipeline that combines the power of graph neural networ
-> L22: We first build a graph-index from the documents to capture the relationships between knowledge. Then, we feed the q
-> L32: - **[2025-09-19]** We are excited to share that GFM-RAG has been accepted by NeurIPS 2025.
+> L21: The GFM-RAG is the first graph foundation model-powered RAG pipeline that combines the power of graph neural networ
+> L23: We first build a graph-index from the documents to capture the relationships between knowledge. Then, we feed the q
+> L49: - Python 3.12
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RManLuo/gfm-rag 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-12-10", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-10", "2026-12-17"]
     y-axis "stars" 313 --> 316
     line [315, 314, 315, 315]
 ```
 
-2026-11-17 315 → 2026-12-16 315（+0）
+2026-11-18 315 → 2026-12-17 315（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a9e2c599b51e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `720da4ea4677` · [字段定义](../../DATASET.md)*

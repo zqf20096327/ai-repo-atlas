@@ -45,13 +45,13 @@ Cloud-CV 维护的模板仓库，用于在 EvalAI 平台上创建数据科学/�
 
 ```mermaid
 xychart-beta
-    title "Cloud-CV/EvalAI-Starters 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "Cloud-CV/EvalAI-Starters 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 85 --> 88
-    line [87, 86]
+    line [87, 86, 86]
 ```
 
-2026-11-17 87 → 2026-12-16 86（-1）
+2026-11-18 87 → 2026-12-17 86（-1）
 
 
 ---

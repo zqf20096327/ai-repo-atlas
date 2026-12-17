@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 0 --> 79
-    line [5, 21, 42, 49, 73]
+    title "zeusolimpiano749-bot/coregold-usdt-vcc-cnn-ai-mathematics-research-telescope-tools-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 0 --> 80
+    line [5, 21, 42, 49, 73, 74]
 ```
 
-2026-12-10 5 → 2026-12-16 73（+68）
+2026-12-10 5 → 2026-12-17 74（+69）
 
 
 ---

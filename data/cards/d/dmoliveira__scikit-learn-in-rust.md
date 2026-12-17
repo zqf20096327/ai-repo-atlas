@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dmoliveira/scikit-learn-in-rust 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 35 --> 96
-    line [40, 91]
+    title "dmoliveira/scikit-learn-in-rust 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 34 --> 108
+    line [40, 91, 102]
 ```
 
-2026-12-14 40 → 2026-12-16 91（+51）
+2026-12-14 40 → 2026-12-17 102（+62）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vercel-labs/nitro-imessage-agent-template 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-17 61 → 2026-12-16 61（+0）
+2026-11-18 61 → 2026-12-17 61（+0）
 
 
 ---

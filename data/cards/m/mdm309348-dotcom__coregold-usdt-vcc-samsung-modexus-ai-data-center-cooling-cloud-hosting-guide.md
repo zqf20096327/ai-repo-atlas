@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 0 --> 83
-    line [4, 21, 43, 51, 76]
+    title "mdm309348-dotcom/coregold-usdt-vcc-samsung-modexus-ai-data-center-cooling-cloud-hosting-guide 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 0 --> 85
+    line [4, 21, 43, 51, 76, 78]
 ```
 
-2026-12-10 4 → 2026-12-16 76（+72）
+2026-12-10 4 → 2026-12-17 78（+74）
 
 
 ---

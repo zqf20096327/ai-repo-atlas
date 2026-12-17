@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanhuoya/BALONG-AI-e-commerce-customer-service 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 10, 12, 13]
+    title "yanhuoya/BALONG-AI-e-commerce-customer-service 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 15
+    line [8, 9, 10, 12, 13, 14]
 ```
 
-2026-12-10 8 → 2026-12-16 13（+5）
+2026-12-10 8 → 2026-12-17 14（+6）
 
 
 ---

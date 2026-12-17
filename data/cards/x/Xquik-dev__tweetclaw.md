@@ -45,13 +45,13 @@ TweetClaw 是面向 OpenClaw agent 的 X (Twitter) 插件，将 Xquik 付费抓�
 
 ```mermaid
 xychart-beta
-    title "Xquik-dev/tweetclaw 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-12-16"]
+    title "Xquik-dev/tweetclaw 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-16", "2026-12-17"]
     y-axis "stars" 95 --> 99
-    line [96, 97, 98]
+    line [96, 97, 98, 98]
 ```
 
-2026-11-17 96 → 2026-12-16 98（+2）
+2026-11-18 96 → 2026-12-17 98（+2）
 
 
 ---

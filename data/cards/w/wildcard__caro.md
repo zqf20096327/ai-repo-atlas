@@ -44,13 +44,13 @@ Rust 编写的 CLI，将自然语言描述转换为 POSIX shell 命令，单二�
 
 ```mermaid
 xychart-beta
-    title "wildcard/caro 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "wildcard/caro 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-17 40 → 2026-12-16 41（+1）
+2026-11-18 41 → 2026-12-17 41（+0）
 
 
 ---

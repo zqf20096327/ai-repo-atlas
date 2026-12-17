@@ -45,13 +45,13 @@ all2md 提供 PDF、Office 文件、电子书、邮件等 40+ 格式与 Markdown
 
 ```mermaid
 xychart-beta
-    title "thomas-villani/all2md 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    title "thomas-villani/all2md 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-16", "2026-12-17"]
     y-axis "stars" 32 --> 36
-    line [35, 34, 33]
+    line [35, 34, 33, 33]
 ```
 
-2026-11-17 35 → 2026-12-16 33（-2）
+2026-11-18 35 → 2026-12-17 33（-2）
 
 
 ---

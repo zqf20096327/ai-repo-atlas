@@ -42,6 +42,18 @@
 > L103: 本项目需要支持 Agent Skills 的 AI 工具、Python 3.10 或更高版本，以及 AI 工具调用本地文件和 Python 的能力。Pro、Max 读取并视觉核对来源 PPTX 时需要 LibreOffice 渲
 > L146: Lite 和 Plus 使用旧版单体流程处理讲义；Plus 在交付前调用独立质量审计 Skill。Pro 和 Max 根据材料选择读取方式，翻译正文，按需生成测验，经质量审计 Skill 审计后发布所选格式。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Koloyaaa/academic-translation-toolkit 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 166 --> 169
+    line [167, 168]
+```
+
+2026-12-16 167 → 2026-12-17 168（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c123cf2d19cd` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "meat-daemon-404/agent-immune 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    title "meat-daemon-404/agent-immune 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-17 5 → 2026-12-16 6（+1）
+2026-11-18 6 → 2026-12-17 6（+0）
 
 
 ---

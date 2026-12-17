@@ -44,13 +44,13 @@ Aviary 是一个 AI 助手平台：把用户的 AI 模型连接到 Slack、Signa
 
 ```mermaid
 xychart-beta
-    title "lsegal/aviary 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "lsegal/aviary 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-17 12 → 2026-12-16 13（+1）
+2026-11-18 12 → 2026-12-17 13（+1）
 
 
 ---

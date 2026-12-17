@@ -41,6 +41,18 @@
 > L15:  checklora see if input file is a SD 1.x LoRA file
 > L27: Many safetensors files, for example LoRA files, have a \_\_metadata\_\_ field that records metadata such as learnin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "by321/safetensors_util 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
+```
+
+2026-12-16 102 → 2026-12-17 102（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `99557658b611` · [字段定义](../../DATASET.md)*

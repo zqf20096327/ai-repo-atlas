@@ -46,13 +46,13 @@ Self-hosted 的 AI 客服代理平台，运行于 LangGraph TS，接入 WhatsApp
 
 ```mermaid
 xychart-beta
-    title "fazer-ai/agents 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-16"]
+    title "fazer-ai/agents 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 148 --> 151
-    line [149, 150]
+    line [149, 150, 150]
 ```
 
-2026-12-12 149 → 2026-12-16 150（+1）
+2026-12-12 149 → 2026-12-17 150（+1）
 
 
 ---

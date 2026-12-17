@@ -45,12 +45,12 @@ AIOZ AI 发布的 MICCAI 2019 论文《Overcoming Data Limitation in Medical Vis
 ```mermaid
 xychart-beta
     title "aioz-ai/MICCAI19-MedVQA 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-17 70 → 2026-12-16 70（+0）
+2026-11-18 70 → 2026-12-17 70（+0）
 
 
 ---

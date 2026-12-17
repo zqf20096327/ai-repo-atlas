@@ -41,6 +41,18 @@ OpenKnowledge 是一个用于知识库、wiki、规格文档和笔记的 Markdow
 > L33: - Integrated **side-by-side AI-editing** with **Claude, Codex, OpenCode, Pi and others**. Can be used with any harn
 > L34: - Out-of-the-box **MCP**, **skills**, and **agentic search** for LLM Wikis, second brains, and knowledge graphs.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inkeep/openknowledge 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5004 --> 5013
+    line [5005, 5012]
+```
+
+2026-12-16 5,005 → 2026-12-17 5,012（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cb828faf77ec` · [字段定义](../../DATASET.md)*

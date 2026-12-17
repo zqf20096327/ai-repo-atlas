@@ -45,13 +45,13 @@ Windows 全局热key听写工具：Ctrl+Win 切换录音，麦克风采集后用
 
 ```mermaid
 xychart-beta
-    title "cth9191/whisperflow-local 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "cth9191/whisperflow-local 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-17 13 → 2026-12-16 14（+1）
+2026-11-18 14 → 2026-12-17 14（+0）
 
 
 ---

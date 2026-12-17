@@ -41,6 +41,18 @@
 > L15: **Talk to Kiku through your microphone or in a Discord voice channel.** Kiku runs speech recognition, conversation 
 > L92: **Cascade** transcribes speech, generates a reply and reads it aloud. **Duplex** handles audio directly, for exampl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "levox00/Kiku 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e8ef9e0d695` · [字段定义](../../DATASET.md)*

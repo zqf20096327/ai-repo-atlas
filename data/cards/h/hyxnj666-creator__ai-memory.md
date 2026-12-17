@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hyxnj666-creator/ai-memory 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "hyxnj666-creator/ai-memory 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 42 --> 45
-    line [44, 43]
+    line [44, 43, 43]
 ```
 
-2026-11-17 44 → 2026-12-16 43（-1）
+2026-11-18 44 → 2026-12-17 43（-1）
 
 
 ---

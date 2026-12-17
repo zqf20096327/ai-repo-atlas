@@ -41,6 +41,18 @@
 > L6: 能直接操作浏览器实况执行、能交付**原生可编辑 PPT / Excel / 报告**、带**桌宠人工安全闸门**与 **0-Token 流程复用** 的本地桌面智能体。
 > L25: |**办公交付**|只吐 Markdown 文本或不能改的死图|**交付原生可编辑 `.pptx` / `.xlsx` / `.docx` / `.pdf` / 离线 HTML**，且交付前自动跑 **VLM 逐页视觉终审**|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sanzi8/xiaomang-releases 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7f2fd75f4052` · [字段定义](../../DATASET.md)*

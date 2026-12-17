@@ -2,9 +2,9 @@
 
 ⭐ 478 · Markdown · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向 AI/ML 岗位求职者的面试问答速查清单**
+**机器学习面试问答清单：覆盖 AI/ML/深度学习备考**
 
-由 Outcome School 创始人维护的机器学习面试问答清单，按 AI Engineering（LLM、RAG、MCP、Agent、微调、量化）、机器学习基础、算法、特征工程、优化、深度学习等主题组织问题，每题附指向外部文章的答案链接。声明会持续更新新增问答。面向准备 AI Engineer、MLOps、数据科学家、深度学习工程师等岗位面试的读者。
+机器学习面试问题与答案的整理清单，面向 AI 工程师、Gen AI 工程师、MLOps 工程师、机器学习工程师、数据科学家、深度学习工程师等岗位的面试准备。内容按 AI 工程（LLM、RAG、MCP、Agent、微调、量化）、机器学习基础、算法、数据预处理与特征工程、优化、深度学习等主题组织，每条问题附指向答案文章的外链。由 Outcome School 创始人 Amit Shekhar 维护，声明会持续更新新问题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 LLM、RAG、MCP、Agent、Fine-tuning、Quantization 的 AI Engineering 专题
-- 按基础/算法/特征工程/优化/深度学习多主题组织的问答清单
-- 每题附外部文章形式的答案链接
+- 按 AI 工程、ML 基础、算法、特征工程、优化、深度学习等主题分类组织
+- 涵盖 LLM、RAG、MCP、Agent、微调、量化等 AI 工程主题
+- 每条问题附答案文章外链
 - 声明持续更新新问题与答案
 
 ## 适用场景
 
-- 准备 AI Engineer 或机器学习工程师岗位面试
-- 系统复习监督学习、优化器、Transformer 等基础概念
-- 查找特定概念（如 KL 散度、批归一化）的讲解文章
+- 准备机器学习/深度学习工程师岗位面试
+- 复习强化学习、优化器、Transformer 等核心概念
+- 系统梳理面试常见的算法与特征工程问题
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L3: # Machine Learning Interview Questions and Answers
 > L5: > Machine Learning Interview Questions and Answers - Your Cheat Sheet For Machine Learning Interview
-> L7: > These interview questions and answers are helpful for roles such as:
+> L15: ## Table of Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/machine-learning-interview-questions 星数(近 13 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 458 --> 479
-    line [459, 460, 462, 464, 466, 467, 468, 469, 470, 473, 474, 476, 478]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 459 --> 479
+    line [460, 462, 464, 466, 467, 468, 469, 470, 473, 474, 476, 478, 478]
 ```
 
-2026-11-17 459 → 2026-12-16 478（+19）
+2026-11-18 460 → 2026-12-17 478（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `33deed9897f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6dd1e44057d5` · [字段定义](../../DATASET.md)*

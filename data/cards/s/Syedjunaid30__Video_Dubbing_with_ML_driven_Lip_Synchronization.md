@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Syedjunaid30/Video_Dubbing_with_ML_driven_Lip_Synchronization 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-04", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-17"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-17 10 → 2026-12-16 11（+1）
+2026-11-18 10 → 2026-12-17 11（+1）
 
 
 ---

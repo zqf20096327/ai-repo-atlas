@@ -44,13 +44,13 @@ Quesma 维护的开源基准：在 lighttpd、dnsmasq、Dropbear、Sozu、Caddy 
 
 ```mermaid
 xychart-beta
-    title "QuesmaOrg/BinaryAudit 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "QuesmaOrg/BinaryAudit 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 106 --> 110
-    line [107, 109]
+    line [107, 109, 109]
 ```
 
-2026-11-17 107 → 2026-12-16 109（+2）
+2026-11-18 107 → 2026-12-17 109（+2）
 
 
 ---

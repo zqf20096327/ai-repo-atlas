@@ -42,6 +42,18 @@
 > L38: |**Your model, always free**|Bring-your-own-model is the *only* mode. No account, no subscription, no "Pro" tier.|
 > L109: |**Agent, Ask, Team**|mode menu|**Agent** builds and edits files, **Ask** only answers, **Team** lets several AIs 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlexOfTheForest/glazecode 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-16 5 → 2026-12-17 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6b497b5ad8d5` · [字段定义](../../DATASET.md)*

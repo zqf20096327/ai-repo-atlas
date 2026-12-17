@@ -41,6 +41,18 @@
 > L8: - 🧠 **内置 DeepSeek 支持**（`deepseek-v4-flash` / `deepseek-v4-pro`，官方最新模型），对中文书籍分析效果出色
 > L96: 菜单 → X-Ray → 获取 AI 数据
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kerwin75631591/xray-zh.koplugin 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-16 10 → 2026-12-17 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4724e84dfef0` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ toko.el 是桌面应用 Toko 的 Emacs 移植版：用户以卡片形式编写�
 
 ```mermaid
 xychart-beta
-    title "donovan-ratefison/toko.el 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    title "donovan-ratefison/toko.el 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 6, 7]
 ```
 
-2026-12-13 3 → 2026-12-16 6（+3）
+2026-12-13 3 → 2026-12-17 7（+4）
 
 
 ---

@@ -41,6 +41,18 @@
 > L46: |**⌨️ 热键唤起**|`Ctrl+Alt+M` 随时叫出窗口；剪贴板里是聊天时直接生成|
 > L62: 2. **打开设置**：填入任意 OpenAI 兼容接口的 `Base URL`、`API Key`、模型名（默认 DeepSeek）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mine1178/goutoujunshi-assistant 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8e895cd71bd6` · [字段定义](../../DATASET.md)*

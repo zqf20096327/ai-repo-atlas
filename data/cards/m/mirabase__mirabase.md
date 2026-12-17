@@ -1,10 +1,10 @@
 # mirabase/mirabase
 
-⭐ 311 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
+⭐ 311 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护 · 中文 README
 
-**AI agent 的文件系统+知识库+长期记忆引擎**
+**给 AI agent 提供统一文件、知识与记忆的开源上下文引擎**
 
-Mirabase 提供一个自托管或托管的引擎：agent 通过 REST 或 MCP 读写带版本的文件，每次改动被解析并索引以支持语义搜索，并从中提取带出处的记忆（每条记忆引用其来源文件版本与句子）。其 context compiler 按任务在 token 预算内返回所需段落与记忆。README 提供 LoCoMo 基准数据：与整段对话放入 prompt 相比输入 token 减少 82%，准确率保持在 96%。本地 starter 以 Docker 运行，记忆与回答需自接模型（provider key 或 Ollama）。
+面向 agent 网络的开源上下文引擎，将版本化文件系统、知识库与长期记忆建立在同一数据层上：每次改动皆为可 diff/回滚的版本，记忆条目引用来源版本与句子，文件变更后在连接语言模型的前提下后台更新。Context Compiler 按令牌预算返回带来源的片段与记忆，README 称 LoCoMo 测试中输入令牌降 82%、保持 96% 准确率。通过 MCP、REST API、多语言 SDK 与 CLI 接入；支持 Docker 自托管或 Mirabase Cloud 托管服务。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Mirabase 提供一个自托管或托管的引擎：agent 通过 REST 或 MCP 读
 
 ## 能力要点
 
-- 版本化文件系统：REST/MCP 写入，改动可 diff 与回滚
-- 记忆带出处：引用文件版本与来源句子，随文件变化跟随
-- context compiler 在 token 预算内返回任务所需段落与记忆
-- MCP 端点支持按 agent 发放作用域受限的 API key
+- 文件、知识库与长期记忆绑定同一版本化数据层
+- 记忆引用来源版本与句子，随文件变更后台更新
+- Context Compiler 在令牌预算内返回带来源的片段与记忆
+- 多语言 SDK（TypeScript/Python/Go）与 MCP 服务器接入
 
 ## 适用场景
 
-- 让编码 agent（Claude Code/Codex）跨会话保存和检索项目记忆
-- 为多 agent 团队搭建共享的文件与知识库
-- 按 token 预算为 agent 任务组装带出处的上下文
+- 让多个 coding agent（Claude Code/Codex 等）共享同一份文件与记忆
+- agent 交接任务时延续上下文，避免各持不同事实
+- 文件改动后自动更新由此衍生的记忆条目
+- 在令牌预算内检索带引用的上下文片段
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ Mirabase 提供一个自托管或托管的引擎：agent 通过 REST 或 MCP 读
 
 ## 证据(README 行号)
 
-> L10: **Mirabase is the open-source agentic Dropbox: one engine that gives AI agents a file system, a knowledge base and 
-> L26: - **Versioned files.** Agents write files and conversations over REST or MCP; every change is a version you can dif
-> L146: To do it by hand: the engine serves an MCP endpoint at `$MIRABASE_API_URL/mcp`. Never put the root key in a long-l
+> L3: **Mirabase is everything you need to give your agents better context: one open-source engine for versioned files, a 
+> L91: **The problem: split systems and drifting context.** Files, search indexes, memory stores, and each agent's notes a
+> L96: - **Context Compiler.** One call returns the passages and memories a task needs, with their sources, within a token
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mirabase/mirabase 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 62 --> 259
-    line [78, 91, 113, 149, 189, 243]
+    title "mirabase/mirabase 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 55 --> 334
+    line [78, 91, 113, 149, 189, 243, 311]
 ```
 
-2026-12-10 78 → 2026-12-16 243（+165）
+2026-12-10 78 → 2026-12-17 311（+233）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `734c6ba1d69d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cfd51d7af016` · [字段定义](../../DATASET.md)*

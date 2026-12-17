@@ -2,9 +2,9 @@
 
 ⭐ 220 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cobanov/awesome-diffusion) · 个人维护
 
-**扩散模型学习资源清单：为图像生成者汇编教程与工具**
+**扩散模型笔记本、工具与教程的资源清单**
 
-一份扩散模型方向的 awesome 清单，按 Colab Notebook、扩散模型、Prompt 工程、工具、基准、教程、论文、Discord 频道等分类汇编外部资源链接，覆盖 Disco Diffusion、Stable Diffusion 等模型与图像修复、插帧、放大类工具。条目多为待补充描述的聚合列表，面向希望上手或查找扩散模型资源的读者，仓库本身不包含代码或安装方式。
+面向扩散模型使用者的资源聚合清单，按 Colab 笔记本、扩散模型、提示词工程、工具、基准、教程、论文、Discord 频道等分类组织条目，覆盖 Disco Diffusion、Stable Diffusion、latent diffusion 等项目，以及图像修复、视频插帧、本地生成应用等工具链接。多数条目仅有链接与一句描述，部分条目标注描述待补。
 
 ## 筛选速览
 
@@ -20,22 +20,24 @@
 
 ## 能力要点
 
-- 按 Notebook/模型/工具/教程/论文等分类组织的扩散模型资源汇编
-- 收录 GFPGAN、Real-ESRGAN、diffusers 等图像生成与修复工具条目
-- 含 VRAM 需求指南与 text-to-image 模型排行榜等教程与基准链接
+- 按笔记本/模型/提示词/工具/基准/教程/论文/社区分类组织
+- 收录 Disco Diffusion 与 Stable Diffusion 相关的多个 Colab 笔记本
+- 包含本地运行 stable-diffusion.cpp 的桌面与移动应用条目
+- 提供提示词搜索、生成与基准评测类资源链接
 
 ## 适用场景
 
-- 查找扩散模型的 Colab Notebook 快速上手
-- 检索图像生成、修复、放大相关工具
-- 了解 text-to-image 模型的基准与社区资源
+- 查找扩散模型生成图像的笔记本和工具
+- 寻找提示词工程与 AI 绘画的学习资料
+- 了解文本到图像模型的基准与社区渠道
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L1: # Awesome Diffusion Awesome
 > L3: A curated list of awesome Diffusion notebooks, tools, software, tutorials and resources.
 > L7: ## Colab Notebooks
 
@@ -44,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "cobanov/awesome-diffusion 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-12-17"]
     y-axis "stars" 218 --> 221
     line [219, 220, 220]
 ```
 
-2026-11-17 219 → 2026-12-16 220（+1）
+2026-11-18 219 → 2026-12-17 220（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `08e50117976c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `62bf7491fac0` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L51: |① 生图|Flux GGUF，中文自动翻译；可选三视图转面图自动切分|`01_image.png`|
 > L97: app.py                 FastAPI 五阶段调度
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "donk569/local-3d-character-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-16 4 → 2026-12-17 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a95bd5454801` · [字段定义](../../DATASET.md)*

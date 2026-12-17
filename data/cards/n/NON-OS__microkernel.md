@@ -2,9 +2,9 @@
 
 ⭐ 221 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
 
-**面向 AI 场景的 Rust 能力微内核操作系统**
+**面向 AI 工作负载的隐私微内核操作系统，本地 CPU 运行 LLM**
 
-用 Rust 编写的能力（capability）微内核操作系统，标注支持 x86-64、aarch64（含 Apple silicon 经 QEMU）与 riscv64。核心机制包括：系统调用级 capability 检查、STARK 证明验证的内核加载、ML-DSA-65 与 Ed25519 双签名的发布证书、Lean 4 形式化定理（自称 2,560 条、无 sorry）、关机/panic 时的记忆清除、默认走 Nym/Tor 网络。内置 Tide 在 CPU 上运行本地 LLM（以 llama.cpp 为基准给出解码速度数据），并有以 NOX 代币结算的 Agora 市场。README 明示 0.9.4 未发布、无外部审计。
+以 Rust 编写的能力微内核操作系统，提供能力位权限检查、STARK 证明验证的内核加载、ML-DSA-65 后量子签名、会话关机擦除（amnesia）、Nym/Tor 默认匿名网络路由。内置 Tide 推理引擎在 CPU 上运行本地 LLM（如 Qwen2.5-Coder），并含 Agora/NOX 应用市场机制。形式化验证用 Lean 4 完成 1,586 条定理。当前 0.9.4 未发布，尚未经外部审计；x86-64 为发布目标，aarch64 可在 QEMU 启动。构建仅需 Nix with flakes。
 
 ## 筛选速览
 
@@ -20,27 +20,38 @@
 
 ## 能力要点
 
-- 系统调用级 capability 隔离与 Lean 4 形式化证明
-- STARK 证明验证内核 + 后量子双签名发布证书
-- Tide 在 CPU 上运行本地 LLM（Qwen2.5-Coder 实测数据）
-- 有序关机清除内存/缓存/密钥库的失忆机制
+- 能力微内核：无能力位的系统调用返回 EPERM，越清单调用触发 SIGSYS
+- Tide 引擎在 CPU 上运行本地 LLM，权重共享读取批量推进会话
+- Lean 4 形式化证明 1,586 条定理，无 sorry
+- 默认 Nym、备选 Tor，关机擦除设备缓冲与进程内存
 
 ## 适用场景
 
-- 在自有硬件上运行带本地 LLM 的隐私导向操作系统
-- 研究 capability 微内核与形式化验证的实现
-- 在隔离环境中运行代理完成带封存测试的开发任务
+- 在自有硬件上运行不保留状态的本地 LLM 会话
+- 研究能力模型微内核与形式化验证的内核设计
+- 需要后量子签名与匿名网络的系统实验环境
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`网络安全` `推理引擎` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: **The private operating system for AI, on hardware the person owns.**
-> L5: A capability microkernel in Rust. Post-quantum signatures, Nym and Tor by default, nothing kept
-> L87: Qwen2.5-Coder 1.5B Q4_K_M, 4 threads, host runs in one KVM guest, model held in memory (measured.md).
+> L14:  Private by default Nothing is kept unless the person installs. Nym by default, Tor the alternative, and no silent 
+> L3: **The private operating system for AI.**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NON-OS/microkernel 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 220 --> 222
+    line [221, 221]
+```
+
+2026-12-16 221 → 2026-12-17 221（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `978dede2d4b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6a3fda4b365a` · [字段定义](../../DATASET.md)*

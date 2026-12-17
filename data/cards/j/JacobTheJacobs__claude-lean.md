@@ -45,12 +45,12 @@ Claude Code 的优化插件：通过关闭 next-prompt 建议、自动会话标�
 ```mermaid
 xychart-beta
     title "JacobTheJacobs/claude-lean 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 8 --> 12
-    line [9, 11, 11]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17"]
+    y-axis "stars" 8 --> 13
+    line [9, 11, 12]
 ```
 
-2026-12-13 9 → 2026-12-16 11（+2）
+2026-12-13 9 → 2026-12-17 12（+3）
 
 
 ---

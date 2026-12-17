@@ -42,6 +42,18 @@ Tauri 桌面应用：收集用户浏览、群聊、视频、邮件与本地文�
 > L43: Nuttle runs a local MCP server (streamable HTTP, localhost only) while the app is open:
 > L41: ## Use it with Claude Code or any MCP client
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shiyue1250/nuttle 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-16 11 → 2026-12-17 14（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5b009e9da6dd` · [字段定义](../../DATASET.md)*

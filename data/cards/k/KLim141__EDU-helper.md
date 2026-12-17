@@ -41,6 +41,18 @@
 > L36: - **Ответы и мини-чат:** краткий ответ в одну строку с кнопкой копирования, раскрываемое пояснение (Markdown + LaTe
 > L40: - **4 провайдера:** **Google Gemini** (Effort `MINIMAL`–`HIGH`), **OpenAI-совместимые** (OpenAI, OpenRouter, Groq, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KLim141/EDU-helper 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b40c1510c48a` · [字段定义](../../DATASET.md)*

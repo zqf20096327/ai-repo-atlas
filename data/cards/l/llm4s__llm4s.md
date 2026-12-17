@@ -2,9 +2,9 @@
 
 ⭐ 294 · Scala · MIT · 推送 2026-12-16 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
 
-**Scala/JVM 的 LLM 应用开发框架：统一接入 18 家聊天服务商**
+**Scala/JVM 开发者构建 LLM 应用的统一工具包**
 
-面向 Scala 3 / JDK 21 的 LLM 应用开发框架，发布于 Maven Central（v1.0.0 起 7 个冻结模块按语义化版本维护，MiMa 检查兼容性）。提供多服务商客户端、Agent 与工具调用、RAG 与向量存储、记忆、guardrails、追踪与指标、工作区隔离、MCP 支持、图像与语音 API；自 0.5.0 起按模块拆分，服务商经 SPI 注册，核心模块不含任何服务商客户端。另有 cookbook 示例（无需 API key 即可运行）与 doctor 配置自检 CLI。
+LLM4S 是面向 Scala 3 与 JVM 的 LLM 应用开发框架，通过单一 API 接入 18 家聊天服务商，提供 agent 与工具调用、RAG 与向量存储、memory、guardrails、追踪与指标、MCP 支持及图像语音 API。0.5.0 起按模块拆分（core/agent/observability/各 provider 客户端），七个冻结模块在 1.x 内保持源码与二进制兼容并由 MiMa 校验；发布于 Maven Central，要求 Scala 3.7.x 与 JDK 21。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 一个 API 后接 18 家聊天服务商，含本地 Ollama 与 JVM 内运行的 Jlama
-- Agent 框架、RAG（含 RAGAS 评估）、guardrails、MCP 支持与可观测性模块
-- 7 个冻结模块在 1.x 内保证源码与二进制兼容，由 MiMa 检查
-- 提供 Java/Kotlin/Spring/Gradle 互操作与 doctor 一键配置自检
+- 18 家聊天服务商统一 API，含 Ollama 本地模型与 JVM 内运行的 Jlama
+- agent 框架、工具调用、RAG、RAGAS 评测、MCP 支持
+- 七个冻结模块 1.x 源码/二进制兼容，MiMa 逐 PR 校验
+- Langfuse 追踪与 Prometheus 指标模块化集成
 
 ## 适用场景
 
-- 在 Scala/JVM 企业系统中构建 LLM 应用与多 Agent 工作流
-- 通过统一配置切换云端服务商或本地 Ollama 模型
-- 为 LLM 应用接入追踪、指标与成本追踪等可观测性能力
+- 用 Scala/JVM 技术栈构建 LLM 应用而不切换到 Python
+- 同一套代码在多家云端与本地 Ollama 间切换或回退
+- 构建单/多 agent 工作流与工具调用管线
+- 需要追踪、指标与成本控制的 LLM 服务工程化
 
 ## 场景标签
 
-`Agent 框架` `RAG` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L53: LLM4S provides a simple, robust, and scalable framework for building LLM applications in Scala. While most LLM work
-> L61: The framework already provides multi-provider clients, agents and tool calling, RAG and vector stores, memory, guar
-> L63: Since 0.5.0, llm4s ships as separate modules. RAG, knowledge graph, memory, MCP, shared media types, image, and spe
+> L82: - **Multi-Provider Support**: Eighteen chat providers behind one API: OpenAI, Azure OpenAI, Requesty, Anthropic, Go
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "llm4s/llm4s 星数(近 17 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 278 --> 296
-    line [279, 280, 279, 280, 279, 280, 281, 282, 284, 285, 287, 289, 290, 291, 292, 293, 295]
+    line [280, 279, 280, 279, 280, 281, 282, 284, 285, 287, 289, 290, 291, 292, 293, 295, 294]
 ```
 
-2026-11-17 279 → 2026-12-16 295（+16）
+2026-11-18 280 → 2026-12-17 294（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `da26075ac2f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c4d83c86dd73` · [字段定义](../../DATASET.md)*

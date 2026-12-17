@@ -40,6 +40,18 @@
 > L11: A Day-1 and migration-safe Starter Kit for **any AI agent** (Muse, Hermes, Claude Code, Codex, Cursor, OpenClaw, or
 > L79: The installer selects **exactly one** adapter. Unselected adapters are never copied and add zero bytes. Adapters co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xnici/lean-agent 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9fa75b8bed66` · [字段定义](../../DATASET.md)*

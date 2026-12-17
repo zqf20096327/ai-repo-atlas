@@ -45,12 +45,12 @@ Python 库与 CLI：读取 PubMed Central 文章与 JATS XML（按 PMCID/PMID/DO
 ```mermaid
 xychart-beta
     title "rajdeepmondaldotcom/pmcgrab 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-28", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-28", "2026-12-17"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-17 24 → 2026-12-16 25（+1）
+2026-11-18 24 → 2026-12-17 25（+1）
 
 
 ---

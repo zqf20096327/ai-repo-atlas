@@ -2,9 +2,9 @@
 
 ⭐ 427 · 推送 2026-12-14 · [GitHub](https://github.com/oh-jon-paul/awesome-i18n) · 个人维护
 
-**i18n 资源策展清单：收录各语言框架的国际化工具与教程**
+**面向多语言开发者的 i18n 工具与资源策展清单**
 
-面向开发者的 awesome 类清单，收录 i18n 库（JavaScript/TypeScript、React、Angular、Svelte、Vue、Nuxt、Java、Swift、Ruby、Python、Jekyll）、日期电话号码等工具、翻译管理与桌面翻译应用、文本翻译服务及博客/数据集/标准指南等资源。条目按类别组织，贡献规则限定免费项、不收付费/freemium 服务与所谓 AI slop 工具，单条不超过 120 字符。清单本身不提供软件安装，仅收录链接与简介。
+按类别组织的国际化/本地化资源清单：收录 JavaScript/TypeScript、React、Angular、Vue、Java、Python、Ruby 等语言与框架的 i18n 库，以及日期/电话号码等本地化工具、翻译管理应用、翻译服务和参考资料。收录规则排除付费/免费增值服务与 AI slop 工具，要求条目简短（少于 120 字符），支持社区贡献补充。纯文档仓库，无安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 10+ 语言/框架类别收录 i18n 库与 CLI 工具
-- 收录 LibreTranslate、Argos Translate 等开源翻译应用与自托管方案
-- 贡献规则明确排除付费服务与依赖付费服务的库
-- 附 hreflang、ICU、W3C i18n 标准等资源与社区技巧
+- 覆盖 JS/React/Angular/Vue/Java/Python/Ruby 等多语言生态的 i18n 库
+- 含翻译管理应用、文本翻译服务与 W3C/Unicode 参考资料
+- 收录规则明确排除付费服务、AI slop 工具与重复链接
 
 ## 适用场景
 
-- 为项目选型查找所用语言/框架的 i18n 库
-- 寻找开源离线/自托管翻译工具
-- 查阅 i18n 标准与实践指南
+- 为 Next.js/React 项目挑选国际化方案
+- 查找手机号格式化、阿拉伯语复数等本地化工具
+- 查阅 hreflang、语言与地区差异等参考资料
 
 ## 场景标签
 
@@ -37,21 +36,21 @@
 
 ## 证据(README 行号)
 
+> L3: # awesome-i18n Awesome
 > L5: > A curated list of i18n tools, i18n libraries, localization software, localization programs and translation managem
-> L23: ## 📦 Libraries
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "oh-jon-paul/awesome-i18n 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 410 --> 423
-    line [411, 412, 411, 422]
+    title "oh-jon-paul/awesome-i18n 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 410 --> 428
+    line [411, 412, 411, 422, 427]
 ```
 
-2026-11-17 411 → 2026-12-16 422（+11）
+2026-11-18 411 → 2026-12-17 427（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `09e4dea11d38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `529ff0024fd7` · [字段定义](../../DATASET.md)*

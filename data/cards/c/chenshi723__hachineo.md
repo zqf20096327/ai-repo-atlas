@@ -46,13 +46,13 @@ HachiNeo 是安卓原生 App，在手机/平板上运行官方未修改的 Antig
 
 ```mermaid
 xychart-beta
-    title "chenshi723/hachineo 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 2 --> 11
-    line [3, 10]
+    title "chenshi723/hachineo 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 15
+    line [3, 10, 14]
 ```
 
-2026-12-14 3 → 2026-12-16 10（+7）
+2026-12-14 3 → 2026-12-17 14（+11）
 
 
 ---

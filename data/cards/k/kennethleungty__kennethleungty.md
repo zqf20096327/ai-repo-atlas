@@ -45,12 +45,12 @@ Kenneth Leung 的个人技术作品集主页，以分类清单形式整理其撰
 ```mermaid
 xychart-beta
     title "kennethleungty/kennethleungty 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-17 33 → 2026-12-16 33（+0）
+2026-11-18 33 → 2026-12-17 33（+0）
 
 
 ---

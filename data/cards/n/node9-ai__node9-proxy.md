@@ -2,9 +2,9 @@
 
 ⭐ 229 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
-**给 AI 编码代理设置访问控制的门卫：拦截、审批、留痕**
+**为 AI agent 设置工具调用访问控制与审批的安全网关**
 
-node9 是面向 AI 编码代理的开源访问控制工具，以三种形式交付：扫描 PR 中代理配置的 GitHub Action、拦截每次工具调用的本机 CLI，以及团队级 OWASP Agentic Top 10 报告。CLI 挂在代理的 hook 中，默认阻止读取 ~/.ssh、~/.aws、.env 等凭据，破坏性 git、无 WHERE 的 SQL、curl|bash 等操作需人工批准，其余写入审计记录。命令按 shell AST 解析防止绕过；需 Node.js 22+，本地防护离线可用，也可作为 MCP 服务器运行。
+node9 以单一开源包提供三种使用方式：GitHub Action 扫描 PR 中的 agent 配置风险；本机 CLI 位于 agent 与工具调用之间，对每个调用做放行、拦截或等待人工审批，并记录审计日志；团队模式下提供跨机器的汇总报告与中心化策略。默认拦截 ~/.ssh、~/.aws、.env 读取，内置破坏性 git、无 WHERE 的 SQL、curl|bash 等规则；命令按 shell AST 解析而非文本匹配。可脱机运行，无需账号；另可作为 MCP server 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ node9 是面向 AI 编码代理的开源访问控制工具，以三种形式交�
 
 ## 能力要点
 
-- 凭据监牢：从每个工具阻止读取 ~/.ssh、~/.aws、.env 与私钥
-- 破坏性 git、无 WHERE SQL、curl|bash、越权 sudo 需人工批准
-- shell AST 解析判定命令意图，防包装绕过
-- GitHub Action 扫描 PR 中可被利用的代理配置，无需账号与密钥
+- 以 hook 方式拦截 agent 工具调用：放行/拦截/等待人工审批三种判定
+- 凭据监禁：~/.ssh、~/.aws、.env 与私钥读取默认拦截，覆盖所有工具
+- shell AST 解析判定命令语义，绕过包装写法仍被识别
+- GitHub Action 扫描 PR 中可被利用的 agent 配置，另支持 MCP gateway 与容器沙箱
 
 ## 适用场景
 
-- 防止被入侵的 npm 包驱动本机 AI 代理窃取 SSH 密钥与云凭据
-- 团队集中查看各机器代理操作记录并审批高危动作
-- CI 中检查 PR 是否引入可被陌生人操控的代理工作流
+- 防止编码 agent 读取本机 SSH 密钥或云凭据
+- 破坏性操作（删文件、强推、无 WHERE 的 SQL）先经人工审批
+- 在 CI 中扫描 PR 是否引入可被滥用的 agent 配置
+- 团队集中查看所有机器上 agent 的操作记录与统一策略
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ node9 是面向 AI 编码代理的开源访问控制工具，以三种形式交�
 ## 证据(README 行号)
 
 > L2:  Access control for AI agents
-> L20: |**On your machine**|The `node9` CLI sits in front of every tool call your agents make: allowed, blocked, or held f
-> L151: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
+> L161: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
+> L198: |**MCP gateway**|wrap any MCP server, authorise each tool, and pin tool definitions so a server cannot change them
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "node9-ai/node9-proxy 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-17"]
     y-axis "stars" 224 --> 230
     line [225, 226, 227, 228, 229, 229]
 ```
 
-2026-11-17 225 → 2026-12-16 229（+4）
+2026-11-18 225 → 2026-12-17 229（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `fb08d21acc0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `67b1ed4168a1` · [字段定义](../../DATASET.md)*

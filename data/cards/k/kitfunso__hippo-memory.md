@@ -2,9 +2,9 @@
 
 ⭐ 809 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**为多编码 agent 提供共享本地记忆库的工具**
+**给多编码 Agent 共享本地记忆库，避免换工具重头教**
 
-Hippo 把你在某个编码 agent 会话中纠正过的规则与错误写入仓库内 .hippo/ 存储（SQLite 加可提交的 markdown 镜像），其他 agent 从同一存储读取，跨 agent 切换不丢失记忆。写入默认零模型调用，检索为关键词搜索加可选本地 Transformers.js 嵌入（约 480MB，可用 --no-embeddings 跳过）。提供 Claude Code 插件、Gemini CLI 扩展、MCP server（13 个工具）、本地 dashboard、每日定时从 git 提交学习，以及记忆衰减、pin、supersede 与 outcome 反馈机制。需 Node.js 22.16+。
+Hippo 以 npm 包形式为编码 Agent 提供共享记忆层：session 结束的 hook 捕获用户以 always/never/must 表述的规则与错误，写入项目内 `.hippo/` SQLite 存储，并生成可提交、可 grep 的 markdown 镜像；检索默认走关键词匹配，零模型调用、零运行时依赖，可选本地 Transformers.js 嵌入器（约 480 MB）做语义召回。配套 daily 定时学习 git 提交、dashboard 面板、MCP server（13 个工具）及对 Claude Code/Codex/Cursor 等多 agent 的 hook/插件接入。预注册基准显示重复错误率下降；商业版（SSO/托管）处于规划阶段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hippo 把你在某个编码 agent 会话中纠正过的规则与错误写入仓�
 
 ## 能力要点
 
-- 多 agent 共享一个记忆存储，支持 Claude Code、Codex、Cursor、Gemini CLI 及任意 MCP 客户端等
-- 默认路径零 LLM 调用存储与关键词检索，嵌入器为本地 Transformers.js（可选 API 嵌入）
-- 记忆衰减/pin/supersede/outcome 反馈与 git 提交学习（hippo learn --git、hippo sleep）
-- markdown 镜像可 grep、commit、在 PR 中评审，Obsidian 可作为 vault 浏览
+- 默认路径零 LLM 调用存取记忆，SQLite + markdown 镜像可 git 提交与 PR 评审
+- 单一存储被所有 agent 读取：支持 Claude Code、Codex、Cursor、Gemini CLI、任意 MCP 客户端等
+- 记忆衰减机制：错误标记削弱、supersede 替换、未用记忆随时间淡化
+- hippo sleep 可选外发 LLM，支持 HIPPO_LLM_BASE_URL 指向 OpenAI 兼容自托管端点
 
 ## 适用场景
 
-- 多个编码 agent 之间共享我教过的规则与教训，切换工具不重头再来
-- 把 agent 记忆作为可读可提交的文件纳入团队代码评审
-- 减少 agent 在后续会话中重复已纠正过的错误
+- 同时使用多个编码 agent 时让修正一次的规则在所有会话生效
+- 把团队 agent 规则作为 markdown 提交进仓库做代码评审
+- 在内网自托管模型端点上做 agent 记忆抽取，数据不出机器
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Hippo 把你在某个编码 agent 会话中纠正过的规则与错误写入仓�
 
 ## 证据(README 行号)
 
-> L23: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
-> L58: `hippo init` creates a `.hippo/` store in the project, adds a short block to an existing `CLAUDE.md` or `AGENTS.md`
+> L5: Inspired by the human hippocampus, hippo saves what you teach one coding agent in your repo, and your other agents r
 > L152: |Any MCP client|`hippo mcp`, 13 tools|
+> L23: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kitfunso/hippo-memory 星数(近 15 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 792 --> 809
-    line [793, 794, 795, 794, 793, 795, 796, 799, 801, 802, 803, 805, 807, 808, 808]
+    title "kitfunso/hippo-memory 星数(近 14 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17"]
+    y-axis "stars" 792 --> 810
+    line [794, 795, 794, 793, 795, 796, 799, 801, 802, 803, 805, 807, 808, 809]
 ```
 
-2026-11-17 793 → 2026-12-16 808（+15）
+2026-11-18 794 → 2026-12-17 809（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `01f6fe6142e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d156221cb29e` · [字段定义](../../DATASET.md)*

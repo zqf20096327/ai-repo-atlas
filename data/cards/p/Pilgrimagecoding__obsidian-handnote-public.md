@@ -40,6 +40,18 @@
 > L7: Write on iPad, Android tablets and desktop with Apple Pencil, a stylus, pen tablet, touch or mouse. Annotate documen
 > L9: **Handwriting works on its own. No AI, MCP, Node.js or Chromium required.**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pilgrimagecoding/obsidian-handnote-public 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-16 22 → 2026-12-17 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d47a8330a2a8` · [字段定义](../../DATASET.md)*

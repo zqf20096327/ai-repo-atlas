@@ -2,9 +2,9 @@
 
 ⭐ 356 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cortexkit/aft) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护
 
-**为编码 agent 提供 IDE 式工具与 OS 层能力的插件**
+**为 OpenCode/Pi 编码 agent 提供符号级编辑、语义搜索等 IDE/OS 工具**
 
-AFT 是一个以 Rust 二进制发布的插件，介于 agent 推理与代码库之间，为 OpenCode、Pi、OMP（oh-my-pi）等宿主提供三类能力：感知层（符号大纲、按语义检索、调用图、代码健康检查、trigram 索引的 grep/glob）、行动层（按符号名编辑、AST 结构化搜索替换、多文件事务与回滚）、以及脑干层（后台 bash 任务、PTY 会话、输出压缩、撤销栈）。安装时通过 setup 自动检测宿主并替换其内置工具槽位。支持约 30 种语言的结构化操作，语义检索需配置嵌入后端。
+AFT 是 Rust 二进制形式的编码 agent 工具层，通过插件接入 OpenCode、Pi、OMP 宿主，替换其内置 read/edit/grep/bash 等工具，改为基于 tree-sitter 解析、索引搜索与符号感知的实现，并提供 aft_outline、aft_search、aft_callgraph 等扩展工具。安装通过 npx setup 自动检测宿主并配置，也支持手动注册插件；aft 二进制首次运行时自动下载，或经 AFT_BINARY_PATH 指定自建版本。支持 20 余种语言的 outline、编辑、AST 与语义检索，能力程度因语言而异。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ AFT 是一个以 Rust 二进制发布的插件，介于 agent 推理与代码库
 
 ## 能力要点
 
-- 提供 aft_outline/aft_search/aft_callgraph 等符号级代码感知工具
-- ast_grep 结构化搜索替换与符号级编辑、多文件事务与原子回滚
-- 后台任务、PTY 会话与多级输出压缩，任务可跨重启存活
-- 支持 TypeScript/Python/Rust/Go 等约 30 种语言的 outline/edit/AST 操作
+- 符号级编辑：按名称替换、批量编辑、多文件事务与 AST 结构化搜索替换
+- 混合语义+词法代码检索，支持本地、OpenAI 兼容或 Ollama 嵌入后端
+- 后台 bash 任务、PTY 会话与多级输出压缩
+- 每次修改解析、格式化、备份，含 undo 栈与检查点恢复
 
 ## 适用场景
 
-- 让编码 agent 通过语义检索和调用图理解大型代码库结构
-- 让 agent 执行按符号名的精确编辑与跨文件重构
-- 管理 agent 的长时后台任务与交互式终端会话
-- 压缩测试/安装等命令输出以减少 token 消耗
+- 让 OpenCode/Pi agent 以符号而非行号方式编辑代码
+- 为 agent 提供语义代码搜索与调用图分析
+- 压缩 bash 输出降低 agent token 消耗
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L31: AFT gives it the real thing. It sits between an agent's reasoning and your codebase as a **sensorimotor cortex**, t
 > L41: AFT ships as a Rust binary with thin adapters for OpenCode, Pi, and OMP (oh-my-pi). It **hoists the host's built-in
+> L47: |**OpenCode**|Native adapter|`@cortexkit/aft-opencode`|`disabled_tools`, `indexes`, `edit_mode`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cortexkit/aft 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 343 --> 357
-    line [344, 345, 347, 348, 349, 350, 349, 350, 353, 354, 355, 356]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 344 --> 357
+    line [345, 347, 348, 349, 350, 349, 350, 353, 354, 355, 356, 356]
 ```
 
-2026-11-17 344 → 2026-12-16 356（+12）
+2026-11-18 345 → 2026-12-17 356（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `428bfbb6d975` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6aa88d3fbeb1` · [字段定义](../../DATASET.md)*

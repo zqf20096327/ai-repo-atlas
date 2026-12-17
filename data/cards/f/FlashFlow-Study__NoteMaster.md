@@ -45,13 +45,13 @@ NoteMaster 是一个面向学习者的网页应用：用户添加 PDF、链接�
 
 ```mermaid
 xychart-beta
-    title "FlashFlow-Study/NoteMaster 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 10 --> 39
-    line [12, 37]
+    title "FlashFlow-Study/NoteMaster 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 40
+    line [12, 37, 38]
 ```
 
-2026-12-14 12 → 2026-12-16 37（+25）
+2026-12-14 12 → 2026-12-17 38（+26）
 
 
 ---

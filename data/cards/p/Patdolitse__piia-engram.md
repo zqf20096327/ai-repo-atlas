@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Patdolitse/piia-engram 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "Patdolitse/piia-engram 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 159 --> 167
-    line [166, 160]
+    line [166, 160, 160]
 ```
 
-2026-11-17 166 → 2026-12-16 160（-6）
+2026-11-18 166 → 2026-12-17 160（-6）
 
 
 ---

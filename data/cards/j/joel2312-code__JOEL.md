@@ -42,6 +42,18 @@
 > L25: |🧠 **Any AI brain**|10+ providers plus local models, with automatic key rotation when one hits its limit.|
 > L89: |`groq`|Groq|Free tier. Also used for speech recognition, web search and screen vision.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joel2312-code/JOEL 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-16 13 → 2026-12-17 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fc401547f9e2` · [字段定义](../../DATASET.md)*

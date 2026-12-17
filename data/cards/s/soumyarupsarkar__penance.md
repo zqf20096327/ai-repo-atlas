@@ -41,6 +41,18 @@ Penance 针对 Heretic 式消融（abliteration）导致模型降低对工具调
 > L9: Penance: Prompt-Injection Hardening Across Three MoE Architectures
 > L11: *Standard LoRAs train locally in ~2h on 1–2× NVIDIA DGX Spark with no external teacher model. Built on vanilla PyTo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soumyarupsarkar/penance 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f67db4ce1317` · [字段定义](../../DATASET.md)*

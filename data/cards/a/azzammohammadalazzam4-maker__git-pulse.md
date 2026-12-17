@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "azzammohammadalazzam4-maker/git-pulse 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-16"]
+    x-axis ["2026-12-10", "2026-12-17"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-16 6（+0）
+2026-12-10 6 → 2026-12-17 6（+0）
 
 
 ---

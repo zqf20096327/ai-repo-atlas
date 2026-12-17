@@ -42,6 +42,18 @@
 > L19: - **A lightweight, fast local LLM runtime.** A minimal runtime written in Rust · 7–38 MB of runtime, a Docker image
 > L169: - **Connect coding tools.** Set up Claude Code and Zed in the app. Other clients can use the OpenAI- and Anthropic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Micrinf/micrinf 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-16 3 → 2026-12-17 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `35a6e9b47b8a` · [字段定义](../../DATASET.md)*

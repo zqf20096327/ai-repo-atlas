@@ -41,6 +41,18 @@
 > L13: - **Context assembly** gives an agent the pinned documents, the best-matching approved sections and the relevant no
 > L22: Everything runs on your infrastructure: for a team, one Go binary and PostgreSQL; for one person, the `dolphin` bin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manab-pr/dolphin 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-16 8 → 2026-12-17 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `eab72fd88fa5` · [字段定义](../../DATASET.md)*

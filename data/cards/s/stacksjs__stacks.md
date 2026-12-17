@@ -1,10 +1,10 @@
 # stacksjs/stacks
 
-⭐ 640 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 个人维护
+⭐ 640 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 组织维护
 
-**全栈开发框架：一站式开发前端、后端、桌面应用与云基础设施**
+**全栈开发框架：一站式开发 Web、桌面、移动应用与云基础设施**
 
-Stacks 是一个约定优于配置的全栈开发框架，包含前端引擎（组件、UI Kit、路由模板、桌面/移动端）、后端引擎（API、ORM、缓存、队列、通知、支付）与云引擎（serverless、CDN、域名、部署管理、基础设施即代码）。通过统一的 Buddy CLI 驱动开发、构建、测试、迁移与部署流程，支持将 Web 应用转为桌面/托盘/移动应用。要求通过 Pantry 工具链管理 Bun、Git、SQLite 等依赖，当前仅支持 macOS/Linux/WSL。
+Stacks 是一个约定优于配置的全栈开发框架，通过 Buddy CLI 统一开发、构建、测试、迁移与部署流程，覆盖前端组件库、后端 API、ORM、缓存、队列，以及云基础设施创建与维护（Serverless、CDN、DNS、IaC）。依赖 Pantry 工具链固定 Bun 等运行环境，当前仅支持 macOS/Linux/WSL，Windows 原生支持在路线图中。框架含 AI 集成功能（agentic workflow 构建、模型微调）及面向 Claude Code/Codex/Cursor 的 agent skills，但本体为非 AI 产品，去除 AI 部分仍完整可用。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Stacks 是一个约定优于配置的全栈开发框架，包含前端引擎（�
 
 ## 能力要点
 
-- Buddy CLI 统一 dev/build/test/migrate/deploy 工作流
-- 同一套视图生成 Web、桌面、系统托盘与 iOS/Android 应用
-- 内置 AI 集成与基于应用数据微调基础模型的能力
-- LLM-Friendly Authoring：模型生成紧凑应用意图而非框架胶水代码
+- Buddy 单一 CLI 覆盖 dev/build/test/migrate/deploy 全流程
+- 前端、后端、云基础设施三合一引擎架构
+- 支持构建 Web、桌面、系统托盘、iOS 与 Android 应用
+- 通过 Pantry 固定工具链版本，含 LLM-Friendly Authoring
 
 ## 适用场景
 
-- 快速搭建含数据库、API 与部署的全栈 Web 应用
-- 将现有 Web 应用打包为桌面或移动应用
-- 用一套代码库管理云基础设施与 CI/CD 发布
+- 从零搭建含 API、数据库与云部署的全栈项目
+- 将同一套 Web 视图打包为桌面或移动应用
+- 以代码方式管理云基础设施与零停机部署
 
 ## 场景标签
 
- · 领域:Web 开发框架
+ · 领域:开发框架/全栈开发
 
 ## 证据(README 行号)
 
 > L15: Stacks is a rapid development framework, where the goal is to _help you_ create & maintain frontends, backends, and
 > L129: - 🪄 **AI** _deep AI integrations to simplify building agentic workflow_
-> L177: - 🧠 **LLM-Friendly Authoring** _models generate compact application intent instead of repeating framework glue or 
+> L40: Stacks uses Pantry to provision Bun, Git, SQLite, and the project-specific tools declared by the framework. You'll 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "stacksjs/stacks 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-29", "2026-12-13", "2026-12-14", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-29", "2026-12-13", "2026-12-14", "2026-12-17"]
     y-axis "stars" 636 --> 641
     line [638, 637, 638, 639, 640, 640]
 ```
 
-2026-11-17 638 → 2026-12-16 640（+2）
+2026-11-18 638 → 2026-12-17 640（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ccfbd61cbbab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ce7aacb8f3b6` · [字段定义](../../DATASET.md)*

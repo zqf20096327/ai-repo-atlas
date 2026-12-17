@@ -44,13 +44,13 @@ Google Marketing Solutions 下的 Python 包：读取 Google Ads 账户中已有
 
 ```mermaid
 xychart-beta
-    title "google-marketing-solutions/copycat 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 87 --> 97
-    line [88, 89, 90, 92, 95, 96, 96]
+    title "google-marketing-solutions/copycat 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17"]
+    y-axis "stars" 88 --> 97
+    line [89, 90, 92, 95, 96, 96]
 ```
 
-2026-11-17 88 → 2026-12-16 96（+8）
+2026-11-18 89 → 2026-12-17 96（+7）
 
 
 ---

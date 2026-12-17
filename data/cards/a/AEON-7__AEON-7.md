@@ -41,6 +41,18 @@ AEON-7 的 GitHub Profile 仓库，本身不承载代码，而是按类别索引
 > L21: |Section|What you'll find there|
 > L22: |---|---|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/AEON-7 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-16 43 → 2026-12-17 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `834dd8c1cd1e` · [字段定义](../../DATASET.md)*

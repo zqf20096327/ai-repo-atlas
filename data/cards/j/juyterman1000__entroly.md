@@ -1,10 +1,10 @@
 # juyterman1000/entroly
 
-⭐ 496 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护 · 中文 README
+⭐ 496 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
 
-**给编码 agent 与 LLM 应用做本地上下文预算与核验的效率层**
+**面向编码 Agent 与 LLM 应用的本地上下文压缩与核验层**
 
-Entroly 是面向 AI 编码 agent 与 LLM 应用的本地优先工具：在 token 预算内选择上下文证据，生成 receipt 记录保留与省略内容及原因，并可从本地内容寻址存储恢复被省略的原始源码片段；提供 WITNESS 检查回答是否有源支撑、entroly-work resume 跨 agent 续接未完成任务，以及本地代理拦截 API 请求以查看用量与缓存计数。通过 MCP、编辑器 prompt hook 或代理接入既有 agent，不需要改代码，本地验证无需 API key；answer 质量评估不在此范围内。
+Entroly 为 AI 编码代理和 LLM 应用提供令牌效率工具：在令牌预算内选择证据片段，生成 Context Receipts 记录保留与省略内容及原因，并从本地内容寻址存储恢复被省略的原始字节；WITNESS 可标记无来源支撑的声明，entroly-work resume 可从仓库证据重建另一代理未完成的工作。通过代理拦截 API 流量或编辑器 prompt hook 运行，不改代码、可保留现有模型与代理配置。提供 pip/npm/brew/docker 等多种安装路径，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Entroly 是面向 AI 编码 agent 与 LLM 应用的本地优先工具：在 toke
 
 ## 能力要点
 
-- token 预算内的上下文选择与 receipt 记录，省略片段可从本地存储精确恢复
-- WITNESS 标记无源支撑的声明，verify-claims 与 simulate 本地运行无需 API key
-- entroly-work resume 从仓库证据重构被中断的任务，供接手 agent 确认
-- 本地代理与 OpenTelemetry 桥导出 provider token/cache 计数与目录计价成本
+- 令牌预算内的上下文选择与可恢复压缩（receipt 记录省略原因）
+- 本地内容寻址存储逐字节恢复被省略源码
+- WITNESS 声明核验与 entroly-work 跨代理工作恢复
+- 本地代理拦截 API 流量并导出 OpenTelemetry 用量/成本指标
 
 ## 适用场景
 
-- 上下文接近上限的长 agent 会话需要压缩且保留可恢复证据
-- 跨多个编码 agent 切换时恢复未完成的工作状态
-- 在不改代码的前提下让既有编辑器插件和代理路由经过本地上下文优化
-- 核对 AI 输出的每个声明是否有仓库源码支撑
+- 长会话逼近上下文上限时自动压缩工具输出并保留前缀缓存
+- 核验代理回答是否有源码依据，标记无支撑声明
+- 切换编码代理后从仓库证据恢复未完成任务
+- 检查代理请求的输入/输出/缓存令牌与成本
 
 ## 场景标签
 
@@ -38,22 +38,22 @@ Entroly 是面向 AI 编码 agent 与 LLM 应用的本地优先工具：在 toke
 
 ## 证据(README 行号)
 
-> L38:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
-> L59: Entroly provides context assurance and token-efficiency tooling for AI coding
-> L185: |**"I have an API key and my own app."** *(proxy user)*|`entroly proxy` → point `ANTHROPIC_BASE_URL` / `OPENAI_BAS
+> L44:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
+> L65: Entroly provides token-efficiency tooling for AI coding agents and LLM apps.
+> L87: tools that an agent may skip; API traffic is intercepted only when it is routed
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "juyterman1000/entroly 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-23", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 487 --> 496
-    line [488, 489, 491, 492, 493, 495, 495]
+    x-axis ["2026-11-18", "2026-11-23", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17"]
+    y-axis "stars" 487 --> 497
+    line [488, 489, 491, 492, 493, 495, 496]
 ```
 
-2026-11-17 488 → 2026-12-16 495（+7）
+2026-11-18 488 → 2026-12-17 496（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7b79e25c31fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8521a5716c87` · [字段定义](../../DATASET.md)*

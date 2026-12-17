@@ -2,9 +2,9 @@
 
 ⭐ 305 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/Yigtwxx/awesome-rag-production) · [官网](https://yigtwxx.github.io/awesome-rag-production/) · 个人维护
 
-**生产级 RAG 工具与实践的策展清单**
+**生产级 RAG 系统的工具与实践策展清单**
 
-面向构建可扩展生产级 RAG 系统的工程师，收录工具、框架与最佳实践。清单附决策树指南、三套参考架构（本地/中型/企业级）、来自 LinkedIn 与 DoorDash 的案例研究，以及框架与向量数据库对比表。每条 benchmark 数据标注来源（第三方/厂商/作者），每周通过 discovery_engine 做新鲜度审计，并提供可检索的配套网站。许可证为 CC0-1.0。
+面向构建可扩展、生产级检索增强生成（RAG）系统的精选清单：收录框架、向量数据库、评估与可观测性工具，每条目带来源标注（[3P]/[V]/[A]），每周经 discovery_engine 做新鲜度审计。提供选型决策树、三套参考架构（本地→企业）、框架对比表及 LinkedIn、DoorDash 真实案例研究，配套网站支持目录检索与堆栈对比。以 CC0-1.0 许可发布，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 条目按生产用途筛选，benchmark 数据标注 [3P]/[V]/[A] 来源
-- 提供框架、向量库、嵌入模型、重排序与分块策略的选择决策树
-- 三套参考架构覆盖本地原型到企业级部署（Ollama→Qdrant→Milvus/vLLM）
-- 每周新鲜度审计，附 LinkedIn/DoorDash 真实案例
+- 每条基准数据带来源标注（第三方/厂商/作者），无来源即删除
+- 三套按成熟度分级的参考架构：本地、中规模、企业
+- 决策树与框架对比表覆盖框架、向量库、嵌入模型、重排序
+- 每周新鲜度审计并标注上游停更项目
 
 ## 适用场景
 
-- 搭建生产级 RAG 系统时选型框架和向量数据库
-- 按成熟度阶段选择参考架构（原型/中型/企业）
-- 为 RAG 流水线挑选文档解析与评估工具
+- 搭建生产级 RAG 系统前选择框架与向量数据库
+- 按项目规模参考对应的参考架构与技术栈
+- 了解 LinkedIn、DoorDash 等大规模检索系统实践
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: > A curated collection of battle-tested tools, frameworks, and best practices for building, scaling, and monitoring 
 > L26: **Not a link dump.** Every entry is selected for production use, and every
-> L44: ## Decision Guide: How to Choose
+> L35: This repository bridges the gap between prototype RAG tutorials and **production-grade systems** at scale.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Yigtwxx/awesome-rag-production 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16"]
+    title "Yigtwxx/awesome-rag-production 星数(近 9 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 296 --> 306
-    line [298, 297, 299, 300, 301, 302, 304, 305]
+    line [298, 297, 299, 300, 301, 302, 304, 305, 305]
 ```
 
-2026-11-17 298 → 2026-12-16 305（+7）
+2026-11-18 298 → 2026-12-17 305（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d23766f6c0e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8034a1e2edd2` · [字段定义](../../DATASET.md)*

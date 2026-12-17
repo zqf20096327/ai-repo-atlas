@@ -42,6 +42,18 @@
 > L74:  Runs Hermes Agent inside a dedicated Debian QEMU/KVM (or WHPX) virtual machine over VSOCK (<code>8642</code>). Ena
 > L80:  Strictly local Whisper speech-to-text with global push-to-talk HUD and zero cloud audio uploads. Includes a host-s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Normahub/dictator-liberated 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-12-16 3 → 2026-12-17 10（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f4537ee1aa47` · [字段定义](../../DATASET.md)*

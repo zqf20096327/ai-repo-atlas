@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yangyunice/WorkMesh 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "yangyunice/WorkMesh 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 91 --> 96
-    line [95, 92]
+    line [95, 92, 92]
 ```
 
-2026-11-17 95 → 2026-12-16 92（-3）
+2026-11-18 95 → 2026-12-17 92（-3）
 
 
 ---

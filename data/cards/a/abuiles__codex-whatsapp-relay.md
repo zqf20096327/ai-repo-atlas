@@ -44,13 +44,13 @@ Codex 插件，通过一次 QR 扫描将本地 WhatsApp 账号接入 Codex：Cod
 
 ```mermaid
 xychart-beta
-    title "abuiles/codex-whatsapp-relay 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-29", "2026-12-12", "2026-12-16"]
+    title "abuiles/codex-whatsapp-relay 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-29", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 49 --> 55
-    line [50, 51, 52, 54]
+    line [50, 51, 52, 54, 54]
 ```
 
-2026-11-17 50 → 2026-12-16 54（+4）
+2026-11-18 50 → 2026-12-17 54（+4）
 
 
 ---

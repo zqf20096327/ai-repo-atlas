@@ -44,13 +44,13 @@ Julia 语言的 SVR.jl 包，调用 libSVM 库实现支持向量回归分析与�
 
 ```mermaid
 xychart-beta
-    title "madsjulia/SVR.jl 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    title "madsjulia/SVR.jl 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-11-17 19 → 2026-12-16 20（+1）
+2026-11-18 20 → 2026-12-17 20（+0）
 
 
 ---

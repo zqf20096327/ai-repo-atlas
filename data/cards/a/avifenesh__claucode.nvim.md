@@ -46,12 +46,12 @@ Neovim 插件，自身不实现 AI，而是调用已安装的 Claude Code CLI：
 ```mermaid
 xychart-beta
     title "avifenesh/claucode.nvim 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-17 25 → 2026-12-16 25（+0）
+2026-11-18 25 → 2026-12-17 25（+0）
 
 
 ---

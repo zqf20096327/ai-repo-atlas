@@ -41,6 +41,18 @@
 > L19: 这本手册把两样东西整理成中文，再补上原创的图解、贯穿案例和模板。
 > L63: 不是。这是 @wquguru 整理的非官方学习指南，与 Anthropic 没有关联，也未获其认可。方法论出处见 官方资源，有出入以原文为准。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wquguru/fde-handbook-zh 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8c1ba2a7e65b` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ FaceLookup 是一个托管在 facelookup.online 的反向人脸搜索网站：�
 > L7:  FaceLookup is a reverse face search tool — upload a photo and discover where
 > L18:  Instead of searching by name, you search with a face. Upload a photo and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pretty021/FaceLookup.online 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 26 --> 33
+    line [27, 32]
+```
+
+2026-12-16 27 → 2026-12-17 32（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `2c13e568dc4f` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Neo.mjs 组织的 Agent Institution 是面向操作员（operator）的 Web 应�
 
 ```mermaid
 xychart-beta
-    title "neomjs/neo-agent-institution 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-16"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "neomjs/neo-agent-institution 星数(近 2 点)"
+    x-axis ["2026-11-18", "2026-12-17"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-17 12 → 2026-12-16 13（+1）
+2026-11-18 13 → 2026-12-17 13（+0）
 
 
 ---

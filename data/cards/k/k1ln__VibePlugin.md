@@ -46,12 +46,12 @@ VibePlugin 提供两个 VST3 插件（效果器 FX 与合成器 Synth），本�
 ```mermaid
 xychart-beta
     title "k1ln/VibePlugin 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-14", "2026-12-17"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-14 10 → 2026-12-16 10（+0）
+2026-12-14 10 → 2026-12-17 11（+1）
 
 
 ---

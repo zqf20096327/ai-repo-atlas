@@ -41,6 +41,18 @@
 > L19: Say what you want in your own words. OPENDIVE plans it with a streaming LLM, runs each step the moment it is writte
 > L63: |**Claude** (Anthropic)|the default; understands tasks best; Fastest adds fast mode|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-ternellius/OPENDIVE 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-16 8 → 2026-12-17 10（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7f9a8320029d` · [字段定义](../../DATASET.md)*

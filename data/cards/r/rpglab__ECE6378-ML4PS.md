@@ -41,6 +41,18 @@
 > L22: The complete course package contains the materials below. Folder names refer to the package as downloaded from Figs
 > L35: **Where to find the materials.** The complete course package is archived on Figshare. A companion GitHub repository
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rpglab/ECE6378-ML4PS 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 10 --> 16
+    line [11, 15]
+```
+
+2026-12-16 11 → 2026-12-17 15（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4eb81edef3b1` · [字段定义](../../DATASET.md)*

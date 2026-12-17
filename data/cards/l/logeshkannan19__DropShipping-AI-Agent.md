@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "logeshkannan19/DropShipping-AI-Agent 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    title "logeshkannan19/DropShipping-AI-Agent 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-12-02 10 → 2026-12-16 13（+3）
+2026-12-02 10 → 2026-12-17 14（+4）
 
 
 ---

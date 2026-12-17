@@ -41,6 +41,18 @@
 > L9: Agentless GitOps console for managing Docker Compose services across your VPS and home servers.
 > L25: - **Built for both humans and AI coding agents**: Ships a Go CLI (`homelab`), an installable Agent Skill, and a bui
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Honahec/homelab-console 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-16 4 → 2026-12-17 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6f85b108440f` · [字段定义](../../DATASET.md)*

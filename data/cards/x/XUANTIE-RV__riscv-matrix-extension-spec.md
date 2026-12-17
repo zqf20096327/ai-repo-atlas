@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XUANTIE-RV/riscv-matrix-extension-spec 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 190 --> 192
     line [191, 191]
 ```
 
-2026-11-17 191 → 2026-12-16 191（+0）
+2026-11-18 191 → 2026-12-17 191（+0）
 
 
 ---

@@ -42,6 +42,18 @@ Storytake 是自托管的 AI 视频生成应用，把一句想法、剧本或故
 > L55: Storytake needs two things: an AI that **writes and plans** the video, and a service that **makes** its pictures, c
 > L137: Storytake is built to be driven by AI coding agents. Agent mode runs your own Codex or Claude Code with Storytake'
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opus-pro/storytake 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-16 13 → 2026-12-17 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `013823bfa96f` · [字段定义](../../DATASET.md)*

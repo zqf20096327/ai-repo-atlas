@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的视觉创作插件：用户与 AI 在同一份 .draw
 
 ```mermaid
 xychart-beta
-    title "fourzkw/dsh-drawai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-16"]
-    y-axis "stars" 1067 --> 1100
-    line [1069, 1098]
+    title "fourzkw/dsh-drawai 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 1065 --> 1113
+    line [1069, 1098, 1109]
 ```
 
-2026-12-14 1,069 → 2026-12-16 1,098（+29）
+2026-12-14 1,069 → 2026-12-17 1,109（+40）
 
 
 ---

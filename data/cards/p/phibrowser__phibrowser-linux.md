@@ -40,6 +40,18 @@
 > L7: Phi Browser for Linux is a Chromium-based browser. It is a clean everyday browser first, with the power tools one re
 > L36: - **Any AI is welcome.** Let the AI tools you already use drive Phi Browser for you.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phibrowser/phibrowser-linux 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-16 4 → 2026-12-17 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `32ea6e60d3cf` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L13: - 🎨 Create and edit images, video, music, and voice overs with hundreds of models
 > L16: - 🔒 Sandboxed: Dez won't harm your computer. (Seatbelt on macOS, Landlock on Linux)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "taoeffect/dez 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-16 12 → 2026-12-17 13（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5c1a845a1aa2` · [字段定义](../../DATASET.md)*

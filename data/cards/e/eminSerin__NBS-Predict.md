@@ -45,12 +45,12 @@ NBS-Predict 是 Network-based Statistic 的预测式扩展，以交叉验证结�
 ```mermaid
 xychart-beta
     title "eminSerin/NBS-Predict 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-17 40 → 2026-12-16 40（+0）
+2026-11-18 40 → 2026-12-17 40（+0）
 
 
 ---

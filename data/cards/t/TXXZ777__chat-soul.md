@@ -41,6 +41,18 @@
 > L24:  - **主动联系**（engine/heartbeat.py）。引擎定期结合沉默时长、当天小事和关系变化，判断是否让她考虑主动开口。暂停、静默时段、冷却时间和每日上限都会影响主动联系。
 > L153: - **本地视觉模型转述（省钱推荐）**：在 `.env` 中配置 `VISION_MODEL=qwen3.5:9b`（及 `VISION_BASE=http://127.0.0.1:11434`），由本地 Ollama 把图片
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TXXZ777/chat-soul 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-16 6 → 2026-12-17 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `079ff93bdce9` · [字段定义](../../DATASET.md)*

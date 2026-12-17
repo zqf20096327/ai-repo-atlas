@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ProofAgent-ai/proofagent-harness 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-12-04", "2026-12-16"]
+    title "ProofAgent-ai/proofagent-harness 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-17"]
     y-axis "stars" 39 --> 42
-    line [41, 40, 41, 41]
+    line [40, 41, 41]
 ```
 
-2026-11-17 41 → 2026-12-16 41（+0）
+2026-11-18 40 → 2026-12-17 41（+1）
 
 
 ---

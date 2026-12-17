@@ -46,12 +46,12 @@ Lumen 是面向 SaaS 开发者的计费与授权（entitlements）平台：以�
 ```mermaid
 xychart-beta
     title "pretzelai/lumen 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-17 29 → 2026-12-16 29（+0）
+2026-11-18 29 → 2026-12-17 29（+0）
 
 
 ---

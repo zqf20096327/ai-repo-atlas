@@ -2,9 +2,9 @@
 
 ⭐ 402 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kraina-ai/srai) · [官网](https://kraina-ai.github.io/srai/) · 组织维护
 
-**给地理空间机器学习研究者提供区域化与空间嵌入的 Python 工具库**
+**地理空间机器学习 Python 库：获取空间数据并生成区域嵌入**
 
-面向矢量几何数据的地理空间机器学习 Python 库，流程为：从 OSM/Overture Maps/GTFS 等来源下载数据，用 H3/S2/Voronoi 等算法将区域切分为微区域，再用 Hex2Vec、GTFS2Vec、CountEmbedder、Highway2Vec 等方法（含 PyTorch 模型，接口类似 scikit-learn 估计器）将区域嵌入向量空间，供下游任务使用。附带数据集与基准模块、可视化工具及部分方法的预训练模型。通过 pip 安装，按功能提供可选依赖组；README 声明库处于重度开发中，小版本间可能出现破坏性变更。
+面向地理空间机器学习的 Python 库，聚焦矢量几何数据。功能覆盖 OSM/Overture Maps 数据下载、矢量数据处理、GTFS 特征提取、区域化切分（H3/S2/Voronoi/行政边界）与区域嵌入（Hex2Vec、GTFS2Vec、CountEmbedder、Highway2Vec 等，部分基于 PyTorch），并提供下游任务数据集与基准模块。通过 pip 安装，含可选依赖组；README 声明库处于重度开发中，小版本间可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- OSM/Overture Maps/GTFS 多源空间数据下载与处理
-- H3/S2/Voronoi/行政边界等多种区域化算法
-- Hex2Vec/GTFS2Vec/Highway2Vec 等嵌入方法，共享统一 API
-- 提供下游任务数据集、基准模块与预训练模型
+- OSM/OvertureMaps 数据下载与矢量数据处理工具
+- 多种区域化算法（Uber H3、Google S2、Voronoi、行政边界）
+- 多种区域嵌入方法，统一 API，部分兼容 scikit-learn 用法
+- 提供预训练模型下载与下游任务数据集/基准模块
 
 ## 适用场景
 
-- 为城市区域生成空间嵌入向量用于下游预测任务
-- 下载并处理指定区域的 OpenStreetMap 数据
-- 把城市切分为微区域并比较公共交通供给
+- 为指定区域下载并处理 OpenStreetMap 数据
+- 将城市区域切分为微区域并生成向量嵌入
+- 从 GTFS 数据提取公共交通特征
+- 使用公开数据集做地理空间下游任务基准测试
 
 ## 场景标签
 
-`数据分析` `科研工具` · 领域:效率与自动化
+ · 领域:地理空间机器学习/数据科学
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "kraina-ai/srai 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 392 --> 395
-    line [394, 393, 394, 394]
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-13", "2026-12-17"]
+    y-axis "stars" 392 --> 403
+    line [394, 393, 394, 402]
 ```
 
-2026-11-17 394 → 2026-12-16 394（+0）
+2026-11-18 394 → 2026-12-17 402（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `d359ad5ea89d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `40269a0e26ee` · [字段定义](../../DATASET.md)*

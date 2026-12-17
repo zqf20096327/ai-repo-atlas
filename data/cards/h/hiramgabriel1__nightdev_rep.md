@@ -45,12 +45,12 @@ Nightdev 是一个 TypeScript 编写的 Telegram 机器人，用户以自然语�
 ```mermaid
 xychart-beta
     title "hiramgabriel1/nightdev_rep 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-17 11 → 2026-12-16 11（+0）
+2026-11-18 11 → 2026-12-17 11（+0）
 
 
 ---

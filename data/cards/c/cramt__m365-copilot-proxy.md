@@ -2,9 +2,9 @@
 
 ⭐ 223 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
-**把已有的 M365 Copilot 许可证转为 OpenAI 兼容后端供编码 agent 使用**
+**把已有的 M365 Copilot 许可证封装为 OpenAI 兼容后端供编码 agent 使用**
 
-将 Microsoft 365 Copilot 的 SignalR WebSocket 协议翻译为 OpenAI 兼容接口的代理：提供 /v1/chat/completions 与 /v1/models 端点，并附带 OpenClaw 插件与配置 CLI。由于 M365 不原生支持 tool_calls，项目以 Markdown 围栏格式模拟工具调用，并借助 Copilot Studio agent 与 shell 路由实现多轮循环。要求 Node.js 24+、pnpm 10+ 及持有 M365 Copilot 的企业（Entra ID）账号，登录需 TOTP 种子或交互式批准；个人账号不受支持。
+将 Microsoft 365 Copilot 的 SignalR WebSocket 协议翻译为 OpenAI 兼容的 /v1/chat/completions 与 /v1/models 接口，面向 pi、OpenClaw 等 OpenAI 兼容编码 agent。核心机制：通过 Copilot Studio agent 注入服务端系统提示、以 Markdown fence 格式模拟 tool_calls、并借助 shell 路由利用模型自发生成 bash 块的行为实现多轮工具调用；每会话复用同一 M365 会话以节省每会话 600 条的消息配额。限制：仅支持工作/学校 Entra ID 账户，个人账户不可用；登录需 TOTP 种子或一次性交互审批。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 将 M365 Copilot WebSocket/SignalR 协议封装为 OpenAI 兼容 API（/v1/chat/completions、/v1/models）
-- 以 Markdown 围栏格式模拟 tool_calls，经 shell 路由实现多轮 agent 循环
-- 首次使用时通过 PowerPlatform API 自动创建带工具指令的 Copilot Studio agent
-- 返回 reasoning_content，支持流式 delta 输出，另有 OpenClaw 插件与配置 CLI
+- 将 M365 Copilot WebSocket/SignalR API 封装为 OpenAI 兼容接口，支持 /v1/chat/completions 与 /v1/models
+- 以 Markdown fence + shell 路由模拟 OpenAI tool_calls，无需额外许可证或 MCP
+- 经 PowerPlatform API 自动创建 Copilot Studio agent 作为服务端系统提示
+- 返回模型思维链为 reasoning_content，支持流式 delta 与 pi/opencode 的思考展示
 
 ## 适用场景
 
-- 用已有的企业 M365 Copilot 许可证为 pi、OpenClaw 等编码 agent 提供模型后端
-- 让 OpenAI 兼容客户端接入 M365 Copilot 的对话服务
-- 阅读 docs/m365-copilot-api.md 了解 M365 Copilot 未公开的 WebSocket 协议细节
+- 用已有的 M365 Copilot 企业许可证作为编码 agent 的 LLM 后端
+- 让 pi、OpenClaw 等 OpenAI 兼容客户端接入 M365 Copilot
+- 企业内 MFA 受限租户下配置无头登录
 
 ## 场景标签
 
- · 领域:LLM 基础设施/代理
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Use Microsoft 365 Copilot as an LLM backend for OpenAI-compatible coding agents like pi and OpenClaw. Wraps M365 Cop
+> L9: M365 Copilot uses a SignalR WebSocket protocol, not the OpenAI API. This project translates between the two:
 > L11: 1. **Standalone proxy** — HTTP server with `/v1/chat/completions` and `/v1/models` endpoints. Works with any OpenAI
-> L12: 2. **OpenClaw plugin** — Config generator + setup CLI for OpenClaw's provider system.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cramt/m365-copilot-proxy 星数(近 19 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 176 --> 225
-    line [180, 181, 183, 184, 185, 187, 191, 195, 200, 201, 203, 207, 211, 213, 214, 215, 217, 218, 221]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 177 --> 227
+    line [181, 183, 184, 185, 187, 191, 195, 200, 201, 203, 207, 211, 213, 214, 215, 217, 218, 221, 223]
 ```
 
-2026-11-17 180 → 2026-12-16 221（+41）
+2026-11-18 181 → 2026-12-17 223（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f0e097e0c790` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8e10133748fb` · [字段定义](../../DATASET.md)*

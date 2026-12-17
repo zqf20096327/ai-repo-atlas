@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StayCurious-Xuan/wayfinder 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "StayCurious-Xuan/wayfinder 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 81 --> 93
-    line [92, 82]
+    line [92, 82, 82]
 ```
 
-2026-11-17 92 → 2026-12-16 82（-10）
+2026-11-18 92 → 2026-12-17 82（-10）
 
 
 ---

@@ -1,10 +1,10 @@
 # CX-ArtLab/BoopFace
 
-⭐ 260 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 组织维护 · 中文 README
+⭐ 260 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 个人维护 · 中文 README
 
-**给 AI 机器人/智能体提供可表达情绪的机器人头像组件**
+**为 AI 机器人/Agent 提供表情化的机器人头像 Web 组件**
 
-BoopFace 是一个基于原生 Web Component 与 SVG 的零依赖 JavaScript 头像组件，为聊天助手、编码 agent、桌面伴侣等提供表情与状态反馈：内置 40+ 表达式、22 种头型、268 套皮肤，支持 2D/3D 头部切换与指针跟随、拖拽等交互。通过 connectAgent() 可将 AG-UI、OpenAI、Anthropic、Vercel AI SDK 的事件流映射为表情；另含语音对话表情集与可在 ESP32/STM32/Pico 屏幕上运行的 Embedded 版本。lite 构建约 66 KB。
+BoopFace 是一个基于 SVG 与原生 JavaScript 的 Web Component 机器人头像组件，零运行时依赖，MIT 许可。为聊天助手、编码 Agent、桌面伴侣、虚拟宠物等提供表情与状态反馈：40+ 表达、22 种头形、268 种皮肤，支持平面与 3D 头部，眼睛跟随指针并响应拖拽、挤压、抚摸等交互。提供 connectAgent() 接收 AI SDK 流事件自动切换表情，支持 AG-UI、OpenAI、Anthropic、Vercel AI SDK 格式，含语音对话表达组；BoopFace Embedded 可在 ESP32 等板载屏幕运行。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ BoopFace 是一个基于原生 Web Component 与 SVG 的零依赖 JavaScript 头
 
 ## 能力要点
 
-- 原生 Web Component + SVG，零运行时依赖，lite 构建约 66 KB
-- connectAgent() 将 AG-UI/OpenAI/Anthropic/Vercel AI SDK 流事件映射为表情
-- 40+ 表达式、22 种头型、268 套纯 SVG 皮肤，支持 2D/3D 切换
-- BoopFace Embedded 可在 ESP32/STM32/Raspberry Pi Pico 板载屏幕运行
+- 40+ 表达覆盖等待、思考、成功、失败等 Agent 状态
+- connectAgent() 直接消费 AI 流事件（AG-UI/OpenAI/Anthropic/Vercel AI SDK）
+- 原生 Web Component，SVG 渲染，零运行时依赖，lite 构建约 66 KB
+- BoopFace Embedded 在 ESP32/STM32/Raspberry Pi Pico 板载屏幕运行同套表达
 
 ## 适用场景
 
-- 给聊天机器人或 agent 前端加一个会表达状态的头像
-- 语音助手按听说流程切换倾听/思考/说话表情
-- 在嵌入式设备屏幕上显示同一套机器人表情
+- 给我的聊天机器人加一个可交互的表情头像
+- Agent 等待/工具调用/出错时用表情做状态反馈
+- 语音助手界面中展示听/想/说各阶段
+- 在 ESP32 屏幕上给嵌入式设备加表情脸
 
 ## 场景标签
 
- · 领域:前端组件/机器人 UI
+ · 领域:前端 UI 组件/机器人交互
 
 ## 证据(README 行号)
 
 > L13: BoopFace is a lightweight, expressive robot avatar component for AI bots, agents and interactive apps. Every state 
 > L56: - Events from AI streams drive the expressions directly (AG-UI, OpenAI, Anthropic, Vercel AI SDK), voice conversati
+> L58: - BoopFace Embedded: the same expressions run on board screens (ESP32, STM32, Raspberry Pi Pico)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CX-ArtLab/BoopFace 星数(近 21 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16"]
-    y-axis "stars" 170 --> 267
-    line [178, 188, 199, 205, 208, 209, 210, 214, 223, 227, 231, 235, 244, 245, 246, 248, 250, 252, 256, 257, 259]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 181 --> 267
+    line [188, 199, 205, 208, 209, 210, 214, 223, 227, 231, 235, 244, 245, 246, 248, 250, 252, 256, 257, 259, 260]
 ```
 
-2026-11-17 178 → 2026-12-16 259（+81）
+2026-11-18 188 → 2026-12-17 260（+72）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `088743eea229` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d61eaf3adfb` · [字段定义](../../DATASET.md)*

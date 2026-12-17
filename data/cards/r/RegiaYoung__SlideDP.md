@@ -44,13 +44,13 @@ SlideDP 是面向主机驻留模型状态的 LLM 全参数微调的同步数据�
 
 ```mermaid
 xychart-beta
-    title "RegiaYoung/SlideDP 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    title "RegiaYoung/SlideDP 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
     y-axis "stars" 18 --> 21
-    line [20, 19]
+    line [20, 19, 19]
 ```
 
-2026-11-17 20 → 2026-12-16 19（-1）
+2026-11-18 20 → 2026-12-17 19（-1）
 
 
 ---

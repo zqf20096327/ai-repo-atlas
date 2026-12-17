@@ -46,13 +46,13 @@ SwiftUI 编写的 macOS 原生应用，围绕 Apple container CLI 1.5.0 与 Dock
 
 ```mermaid
 xychart-beta
-    title "MacHatter1/ContainerDesk 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-12-10", "2026-12-16"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 42, 42]
+    title "MacHatter1/ContainerDesk 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-10", "2026-12-17"]
+    y-axis "stars" 41 --> 44
+    line [42, 43, 42, 42]
 ```
 
-2026-11-17 41 → 2026-12-16 42（+1）
+2026-11-18 42 → 2026-12-17 42（+0）
 
 
 ---

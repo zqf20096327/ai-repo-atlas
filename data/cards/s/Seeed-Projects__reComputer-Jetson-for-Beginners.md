@@ -44,13 +44,13 @@ Seeed 维护的 reComputer Jetson Orin 入门教程仓库：以 10 个模块覆�
 
 ```mermaid
 xychart-beta
-    title "Seeed-Projects/reComputer-Jetson-for-Beginners 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-16"]
-    y-axis "stars" 191 --> 197
-    line [192, 193, 194, 195, 196, 195, 195]
+    title "Seeed-Projects/reComputer-Jetson-for-Beginners 星数(近 6 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-17"]
+    y-axis "stars" 192 --> 197
+    line [193, 194, 195, 196, 195, 195]
 ```
 
-2026-11-17 192 → 2026-12-16 195（+3）
+2026-11-18 193 → 2026-12-17 195（+2）
 
 
 ---

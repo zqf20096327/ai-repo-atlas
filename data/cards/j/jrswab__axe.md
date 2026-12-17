@@ -2,9 +2,9 @@
 
 ⭐ 919 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
-**用 TOML 定义并从命令行运行单一职责 LLM agent 的 CLI 工具**
+**给开发者的单用途 LLM agent 命令行执行器**
 
-Axe 是一个运行 LLM agent 的 Go 编写的 CLI 执行器：每个 agent 在 TOML 文件中声明系统提示、模型选择、技能文件、上下文、工作目录、持久记忆与子 agent 委托，通过终端、管道、git hooks、cron 或 CI 触发。定位为执行器而非调度器，可与 cron、git hooks、管道等 Unix 工具组合。支持 stdin 管道输入、JSON 结构化输出、token 预算、MCP 外部工具、重试与 dry-run。提供预编译二进制、go install、源码构建与 Docker 镜像（含 compose 与 Ollama sidecar）。
+以 Go 编写的 CLI 工具，用 TOML 文件声明式定义 LLM agent，每个 agent 有独立的系统提示词、模型选择、技能文件、上下文、工作目录与持久记忆，可委托子 agent。定位为执行器而非调度器，通过与 cron、git hooks、管道等 Unix 工具组合触发运行；支持 stdin 管道输入、JSON 输出、token 预算、MCP 工具接入与 Docker 隔离运行。需 Go 1.26.11+ 源码构建或使用预编译二进制。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Axe 是一个运行 LLM agent 的 Go 编写的 CLI 执行器：每个 agent 在 
 
 ## 能力要点
 
-- TOML 声明式定义 agent，含持久记忆与记忆 GC（`axe gc`）
-- 子 agent 委托（带深度限制与并行执行）与 stdin 管道输入
-- 多 provider：Anthropic、OpenAI、Ollama（本地模型）、OpenCode、AWS Bedrock
-- Docker 容器加固运行：非 root、只读根文件系统、SSRF 输出白名单
+- TOML 声明式 agent 配置，支持子 agent 委托（深度限制与并行执行）
+- 多提供商支持：Anthropic、OpenAI、Ollama、OpenCode、AWS Bedrock
+- stdin 管道输入与 JSON 结构化输出，便于脚本化组合
+- 持久记忆与 LLM 辅助的记忆垃圾回收（axe gc）
 
 ## 适用场景
 
-- 在 git hook 或 CI 中对 git diff 自动执行代码审查
-- 把日志或错误输出通过管道交给专职 agent 分析
-- 用 cron 定时触发带持久记忆的单用途 agent 任务
+- 用 git hooks 触发 agent 做提交前代码审查
+- 把 git diff 或日志通过管道喂给 agent 分析
+- 用 cron 定时运行单用途 agent 处理重复任务
+- 在 Docker 容器中隔离运行本地或云端模型的 agent
 
 ## 场景标签
 
@@ -45,14 +46,14 @@ Axe 是一个运行 LLM agent 的 Go 编写的 CLI 执行器：每个 agent 在 
 
 ```mermaid
 xychart-beta
-    title "jrswab/axe 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16"]
-    y-axis "stars" 910 --> 920
-    line [911, 912, 913, 914, 915, 918, 919, 919]
+    title "jrswab/axe 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-17"]
+    y-axis "stars" 911 --> 920
+    line [912, 913, 914, 915, 918, 919, 919]
 ```
 
-2026-11-17 911 → 2026-12-16 919（+8）
+2026-11-18 912 → 2026-12-17 919（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6033bc1d66e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ffa56c57f6a1` · [字段定义](../../DATASET.md)*

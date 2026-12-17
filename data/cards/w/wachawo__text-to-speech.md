@@ -42,6 +42,18 @@
 > L15: * **One way to work with different engines.** Pick the engine you need and call it through the CLI (`ttsgen`), the 
 > L17: * **A ready-to-use HTTP server is included.** `ttssrv` loads the model at startup and serves requests from other ma
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wachawo/text-to-speech 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-16 37 → 2026-12-17 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5cef55eaf500` · [字段定义](../../DATASET.md)*

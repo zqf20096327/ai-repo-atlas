@@ -2,9 +2,9 @@
 
 ⭐ 421 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
-**面向 AI agents 的 MySQL 兼容 HTAP 数据库**
+**给 AI Agent 与 HTAP 场景使用的 MySQL 兼容 Rust 数据库**
 
-用 Rust 编写的通用数据库，面向 HTAP 混合负载、AI agents 与 MySQL 兼容三个目标。在同一份数据上同时处理事务读写与分析查询，内置全文与向量检索、RRF 混合检索及 SQL 外部模型调用，并通过 REST 与 MCP 接口让 agents 直接访问引擎。应用可复用 MySQL 客户端与 JDBC 驱动，支持 ROW/FULL binlog。提供 macOS/Linux/Windows 安装包、systemd 安装脚本与 Docker 镜像；源码构建需 Rust 1.95.0、C/C++ 工具链、Perl 与 MySQL 8.0 客户端。
+用 Rust 编写的通用数据库，定位为 HTAP（混合事务/分析处理）与 AI Agent 场景，兼容 MySQL 语法与协议，并提供 sequences、RETURNING、部分索引等 PostgreSQL 风格特性。AI 相关能力包括原生向量与属性图存储检索、RRF 混合检索、SQL 模型调用，以及可选的 REST SQL API 和 MCP Server 接口。提供 macOS/Linux/Windows 预编译包、Docker 镜像与源码构建（需 Rust 工具链、C/C++、Perl），支持 systemd/Windows 服务部署。README 含 sysbench、TPC-C/TPC-H/TPC-DS 与向量检索基准数据及测试说明。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- MySQL 兼容协议与 binlog 集成，可复用 MySQL 客户端与 JDBC 驱动
-- 原生向量检索、RRF 混合检索与 SQL 模型调用，REST/MCP 接口供 agents 访问
-- 自动 Zone Maps 免手动建索引，支持在线 schema 变更与可直接查询的备份
-- 提供二进制包、systemd 安装脚本与 Docker 部署方式
+- 原生向量与属性图存储检索，RRF 混合检索与 SQL 模型调用
+- MySQL 语法与协议兼容，支持 JDBC 驱动与 ROW/FULL binlog
+- 可选 REST SQL API 与 MCP Server（schema 检查、SQL 执行、会话管理）
+- 预编译包、Docker 镜像与源码构建三种安装方式
 
 ## 适用场景
 
-- 为 AI agent 提供同时支持事务、分析查询与向量检索的数据库
-- 在单引擎上混合运行 OLTP 与 OLAP 工作负载
-- 用现有 MySQL 客户端和驱动接入新数据库
-- 通过 MCP 接口把业务数据直接暴露给 agent
+- 用 MySQL 客户端和 JDBC 接入的 HTAP 业务数据存储
+- 为 AI Agent 提供向量/图检索与业务数据的一体化访问
+- 通过 MCP Server 让 Agent 发现表结构并执行 SQL
+- 需要事务与分析查询跑在同一份数据上的场景
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L17: wodenbase is a general-purpose database built in Rust for **HTAP (hybrid
-> L34: |**Built for AI agents**|Native vectors, RRF hybrid retrieval, SQL model calls, and REST/MCP access connect agents 
-> L20: with analytical queries over the same business data. Native full-text and
+> L28: |**Built for AI agents**|Native vectors and property graph storage and retrieval, RRF hybrid retrieval, SQL model c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yzsind/wodenbase 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 259 --> 418
-    line [272, 274, 276, 405]
+    title "yzsind/wodenbase 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 258 --> 435
+    line [272, 274, 276, 405, 421]
 ```
 
-2026-12-10 272 → 2026-12-16 405（+133）
+2026-12-10 272 → 2026-12-17 421（+149）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `eb1d079faaf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8b13247b607e` · [字段定义](../../DATASET.md)*

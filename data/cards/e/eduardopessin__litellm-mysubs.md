@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eduardopessin/litellm-mysubs 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-12-16"]
-    y-axis "stars" 2 --> 11
-    line [3, 10]
+    title "eduardopessin/litellm-mysubs 星数(近 3 点)"
+    x-axis ["2026-10-26", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-10-26 3 → 2026-12-16 10（+7）
+2026-10-26 3 → 2026-12-17 11（+8）
 
 
 ---

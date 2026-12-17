@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kmkarakaya/qwen-subagent-for-claude 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16"]
+    title "kmkarakaya/qwen-subagent-for-claude 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
     y-axis "stars" 9 --> 19
-    line [10, 15, 18]
+    line [10, 15, 18, 18]
 ```
 
-2026-12-14 10 → 2026-12-16 18（+8）
+2026-12-14 10 → 2026-12-17 18（+8）
 
 
 ---

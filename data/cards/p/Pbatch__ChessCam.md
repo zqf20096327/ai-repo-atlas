@@ -2,9 +2,9 @@
 
 ⭐ 278 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
 
-**用手机摄像头替代国际象棋电子棋盘、直播记谱的应用**
+**用手机摄像头实时记录对局并上传 PGN 到 Lichess**
 
-运行在浏览器中的应用，将摄像头对准实体棋盘，随对局实时记录着法并生成 PGN；支持将对局视频转为 PGN、在实体棋盘上进行 Lichess 对局、边下边向 Lichess 直播，并可将棋局上传到 Lichess 或保存为 PGN 文件。首次访问后可离线使用。主题标签显示其采用计算机视觉与机器学习（dinov3、LiteRT）实现棋盘识别，面向拥有实体棋盘的棋手。README 自述处于活跃开发中，可能存在小问题。
+以浏览器应用形式运行的象棋对局记录工具：将手机摄像头对准实体棋盘，逐手识别棋步并生成 PGN，可将棋谱导出或上传到 Lichess，还支持在真实棋盘上玩 Lichess 对局、边下边直播到 Lichess。识别模型为 MobileNetV4 编码器加 transformer 解码器（基于 ChessQueries 论文，64 个方格查询），发布在 Hugging Face；追踪器用束搜索将读盘结果转为棋步，npm 包 @chesscam/recorder 发布。首次访问后可离线运行。项目处于活跃开发期，通过 Discord 接收问题反馈。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 摄像头实时记录实体棋盘着法并生成 PGN
-- 将对局视频转为 PGN
-- 支持在实体棋盘上打 Lichess 对局并向 Lichess 直播
-- 浏览器运行，首次访问后可离线使用
+- 摄像头实时读盘，对局过程逐手记录为棋步
+- 视频转 PGN，可导出或上传 Lichess
+- 基于 64 方格查询的 MobileNetV4+transformer 读盘模型，发布于 Hugging Face
+- 浏览器内运行，首次访问后可离线使用
 
 ## 适用场景
 
-- 没有电子棋盘时用手机记录实体对局
-- 把已下的对局视频整理成 PGN 存档
-- 在实体棋盘上体验线上 Lichess 对局并直播
+- 下实体棋时自动记录完整棋谱
+- 把线下对局同步到 Lichess 或做直播转播
+- 在真实棋盘上玩 Lichess 线上对局
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L9: Replace Chess eBoards with your phone camera using ChessCam (https://www.chesscam.net).
-> L17: * **Record**: point your camera at the board and the moves are recorded as you play
+> L20: * **Record**: point your camera at the board and the moves are recorded as you play
+> L31: The model is a MobileNetV4 encoder with a transformer decoder based on
+> L32: ChessQueries (paper), which reads
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Pbatch/ChessCam 星数(近 11 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
     y-axis "stars" 269 --> 279
-    line [270, 271, 270, 271, 272, 273, 274, 275, 276, 277, 278]
+    line [271, 270, 271, 272, 273, 274, 275, 276, 277, 278, 278]
 ```
 
-2026-11-17 270 → 2026-12-16 278（+8）
+2026-11-18 271 → 2026-12-17 278（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `e9a2cba81d83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `20524bb1e38b` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/ConsumptionCentral-for-Microsoft-Copilot 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-05", "2026-12-16"]
-    y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37, 37]
+    title "microsoft/ConsumptionCentral-for-Microsoft-Copilot 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-27", "2026-12-05", "2026-12-17"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37, 37]
 ```
 
-2026-11-17 33 → 2026-12-16 37（+4）
+2026-11-18 34 → 2026-12-17 37（+3）
 
 
 ---

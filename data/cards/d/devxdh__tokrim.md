@@ -41,6 +41,18 @@ tkr 是一个 Rust 编写的命令行包装器，置于 gh、curl、wget 之前�
 > L12: `tkr` is a small Rust binary that sits in front of `gh`, `curl`, and `wget`. It cleans output locally using fixed f
 > L67: Run `tkr init` to automatically add `tkr` rules to any installed AI coding agent on your machine (or pass `--all` /
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "devxdh/tokrim 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-16 7 → 2026-12-17 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5726e69cf985` · [字段定义](../../DATASET.md)*

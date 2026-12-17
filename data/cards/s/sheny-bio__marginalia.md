@@ -42,6 +42,18 @@
 > L12: Marginalia brings AI chat into Zotero’s PDF reader. Select a passage to translate it into Chinese, quote several pa
 > L21: 2. Open **Settings → Marginalia**. Enter your API URL, API key and model name. Choose a provider that supports Open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sheny-bio/marginalia 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-16 20 → 2026-12-17 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `38c6798e70f1` · [字段定义](../../DATASET.md)*

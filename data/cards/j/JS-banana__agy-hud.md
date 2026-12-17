@@ -41,6 +41,18 @@ AGY HUD 以 Node.js 22+ 零运行时依赖实现，作为 Antigravity CLI（agy�
 > L19: - **Lightweight & reversible**: Narrow-terminal adaptation, EN/ZH labels, zero runtime dependencies on Node.js 22+,
 > L52: Requires **macOS, Linux, or Windows**, **Node.js 22+**, and an **`agy` version that supports custom status lines**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JS-banana/agy-hud 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-16 9 → 2026-12-17 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `494d00e520b7` · [字段定义](../../DATASET.md)*

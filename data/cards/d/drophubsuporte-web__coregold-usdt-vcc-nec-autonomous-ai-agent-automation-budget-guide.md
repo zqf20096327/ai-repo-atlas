@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"]
+    title "drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
     y-axis "stars" 8 --> 95
-    line [15, 29, 38, 49, 59, 80, 88, 83]
+    line [15, 29, 38, 49, 59, 80, 88, 83, 82]
 ```
 
-2026-12-03 15 → 2026-12-16 83（+68）
+2026-12-03 15 → 2026-12-17 82（+67）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BuFuuu/shiftgrid 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-16"]
-    y-axis "stars" 45 --> 49
-    line [46, 48]
+    title "BuFuuu/shiftgrid 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 45 --> 51
+    line [46, 48, 50]
 ```
 
-2026-12-13 46 → 2026-12-16 48（+2）
+2026-12-13 46 → 2026-12-17 50（+4）
 
 
 ---

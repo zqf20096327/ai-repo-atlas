@@ -41,6 +41,18 @@
 > L11: Early and unfinished (March to April 2024). The dataset in `data/dataset_entries.json` has 15 hand-picked pull requ
 > L70: ## PullRequestBenchmark vs. SWE-bench
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrconter1/PullRequestBenchmark 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-16 13 → 2026-12-17 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4eda7ee1c92a` · [字段定义](../../DATASET.md)*

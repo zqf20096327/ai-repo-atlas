@@ -41,6 +41,18 @@
 > L9: Deep Fingerprinting: Undermining Website Fingerprinting Defenses with Deep Learning.
 > L16: # Closed-World Evaluation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deep-fingerprinting/df 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 206 --> 208
+    line [207, 207]
+```
+
+2026-12-16 207 → 2026-12-17 207（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4953399a31bc` · [字段定义](../../DATASET.md)*

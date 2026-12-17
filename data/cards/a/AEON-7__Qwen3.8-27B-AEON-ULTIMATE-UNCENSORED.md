@@ -40,6 +40,18 @@
 > L15: This is the public recipe card for **Qwen3.8-27B AEON Ultimate Uncensored** - a willfully compliant 27B that answer
 > L150: - **Base:** Qwen/Qwen3.8-27B
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-16 21 → 2026-12-17 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4dab4ae4720d` · [字段定义](../../DATASET.md)*

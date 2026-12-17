@@ -46,13 +46,13 @@ ShyftLabs 维护的 Python 框架（Apache-2.0），用于构建、编排和部�
 
 ```mermaid
 xychart-beta
-    title "shyftlabs/continuum 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-25", "2026-12-16"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    title "shyftlabs/continuum 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-17"]
+    y-axis "stars" 84 --> 87
+    line [85, 86, 86]
 ```
 
-2026-11-17 84 → 2026-12-16 86（+2）
+2026-11-18 85 → 2026-12-17 86（+1）
 
 
 ---

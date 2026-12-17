@@ -41,6 +41,18 @@
 > L18: 手机上的 AI 客户端大多只是个壳：模型在云端，工具在云端，你的文件、终端、项目全都不在。大肥鱼走的是另一条路——**把一个完整的 DeepSeek Harness 引擎塞进 Android**。
 > L52: 本机 PRoot 引擎，免 Root、免 Termux；内置 DSH 0.2.2-rc.5，支持本机 / SSH / 远程主机三种模式切换
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cjosn/babywhale 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-16 7 → 2026-12-17 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4bf5f738d6ba` · [字段定义](../../DATASET.md)*

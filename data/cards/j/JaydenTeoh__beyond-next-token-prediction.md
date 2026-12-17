@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JaydenTeoh/beyond-next-token-prediction 星数(近 5 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-22", "2026-12-16"]
-    y-axis "stars" 38 --> 44
-    line [39, 40, 41, 43, 43]
+    title "JaydenTeoh/beyond-next-token-prediction 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-22", "2026-12-17"]
+    y-axis "stars" 39 --> 44
+    line [40, 41, 43, 43]
 ```
 
-2026-11-17 39 → 2026-12-16 43（+4）
+2026-11-18 40 → 2026-12-17 43（+3）
 
 
 ---

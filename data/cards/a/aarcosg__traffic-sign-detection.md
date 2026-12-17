@@ -40,6 +40,18 @@
 > L6: This is the code for the paper
 > L14: The paper addresses the problem of traffic sign detection analysing the state-of-the-art of several object-detectio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aarcosg/traffic-sign-detection 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 333 --> 335
+    line [334, 334]
+```
+
+2026-12-16 334 → 2026-12-17 334（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6c505c57d88d` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5: Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who c
 > L7: Website · Deadline calendar · MCP server · RSS · 中文
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nietzsci/AiContestInfo 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-16 3 → 2026-12-17 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2da08e9f1386` · [字段定义](../../DATASET.md)*

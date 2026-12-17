@@ -46,13 +46,13 @@ NoCompiler 是一个带 Lean 4 可靠性证明的类型化汇编框架，用于�
 
 ```mermaid
 xychart-beta
-    title "nocompiler-dev/NoCompiler 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-16"]
-    y-axis "stars" 173 --> 183
-    line [174, 175, 182]
+    title "nocompiler-dev/NoCompiler 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
+    y-axis "stars" 173 --> 184
+    line [174, 175, 182, 183]
 ```
 
-2026-12-12 174 → 2026-12-16 182（+8）
+2026-12-12 174 → 2026-12-17 183（+9）
 
 
 ---

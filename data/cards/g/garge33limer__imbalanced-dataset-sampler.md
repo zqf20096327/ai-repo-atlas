@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "garge33limer/imbalanced-dataset-sampler 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-11-27", "2026-12-13", "2026-12-16"]
+    title "garge33limer/imbalanced-dataset-sampler 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-27", "2026-12-13", "2026-12-16", "2026-12-17"]
     y-axis "stars" 21 --> 53
-    line [51, 36, 29, 23]
+    line [51, 36, 29, 23, 23]
 ```
 
-2026-11-17 51 → 2026-12-16 23（-28）
+2026-11-18 51 → 2026-12-17 23（-28）
 
 
 ---

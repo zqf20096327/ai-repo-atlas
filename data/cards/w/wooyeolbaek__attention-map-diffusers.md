@@ -2,15 +2,15 @@
 
 ⭐ 413 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/wooyeolbaek/attention-map-diffusers) · [官网](https://huggingface.co/spaces/We-Want-GPU/diffusers-cross-attention-map-SDXL-t2i) · 个人维护
 
-**面向 Diffusers 图像/视频管线的注意力捕获与可视化工具**
+**为 Hugging Face Diffusers 扩散模型生成注意力图可视化的工具**
 
-为 Hugging Face Diffusers 的图像与视频生成管线提供关系感知的注意力捕获与可视化：支持 token↔token、text↔image、text↔video、video↔video 等关系的注意力图输出，覆盖 FLUX、SD/SDXL/SD3、Sana、CogVideoX、Wan、HunyuanVideo 等 13 个模型检查点。提供 Python API 与共享 runner 脚本，输出含 metadata 的可视化结果，默认保留最后时间步与 head 均值，含 8 GiB 累计捕获防护、逐层/全时间步选项及生成一致性校验脚本。需 Python 3.10+ 与 diffusers>=0.39.0，以 pip 包形式安装。
+面向 Hugging Face Diffusers 图像与视频管线的注意力捕获与可视化工具：在去噪过程中截取各关系（text→text、text→image、image→text、image→image 及视频对应关系）的交叉/自注意力图，输出叠加可视化、per-frame PNG 与可选 raw .pt 张量及 metadata。支持 FLUX、SD3/SDXL、Qwen-Image、Wan、CogVideoX、HunyuanVideo 等 17 个模型检查点。以 Python 库形式通过 pip 安装，附带 demo 脚本与 pytest 校验入口，默认保留末时间步与 head 均值，内置 8 GiB 累计捕获上限。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 支持 13 个检查点、覆盖 image/text 与 video/text 全部注意力关系
-- 默认 8 GiB 累计捕获防护，防止内存/显存静默耗尽
-- 含审计覆盖与生成一致性校验脚本（pytest/dry-run/parity）
-- 提供 metadata.json 记录出处与捕获设置
+- 捕获 text↔image、text↔text、image↔image 四类关系及视频 text/video 关系的注意力图
+- 覆盖 17 个图像/视频扩散模型检查点（FLUX、SD3.5、Qwen-Image、Wan、CogVideoX 等）
+- 支持 raw .pt 张量保存、全时间步/逐层捕获与 8 GiB 内存防护
+- 提供 pytest 校验、dry-run 与覆盖率审计脚本
 
 ## 适用场景
 
-- 可视化 text-to-image/video 模型中 prompt token 与生成内容的注意力关系
-- 对比不同扩散模型检查点的交叉注意力与自注意力行为
-- 研究中核对注意力捕获完整性与生成结果一致性
+- 分析文生图/文生视频模型中 prompt 各 token 与图像区域的注意力对应
+- 对比不同图像/视频扩散模型检查点的注意力行为
+- 调参时排查注意力模块是否被正确捕获（layer/processor 报告）
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Relation-aware attention capture and visualization for Hugging Face Diffusers
-> L49: |Key|Checkpoint|Relations|
+> L78: pip install attention-map-diffusers==1.1.0
+> L100: from attention_map_diffusers import AttentionCapture, text_tokenizers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wooyeolbaek/attention-map-diffusers 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-17"]
     y-axis "stars" 411 --> 416
     line [415, 414, 413, 412, 413, 413]
 ```
 
-2026-11-17 415 → 2026-12-16 413（-2）
+2026-11-18 415 → 2026-12-17 413（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `6e4136518b33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0896d7fc35df` · [字段定义](../../DATASET.md)*

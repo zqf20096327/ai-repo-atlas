@@ -2,9 +2,9 @@
 
 ⭐ 261 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PriorLabs/tabpfn-client) · [官网](https://www.priorlabs.ai) · 组织维护
 
-**为数据科学工作者提供表格基础模型 TabPFN 的 API 客户端**
+**表格基础模型 TabPFN 的云端 API 客户端库**
 
-该仓库是 TabPFN（表格数据基础模型）的 Python 客户端库，通过云端 API 调用服务端完成分类与回归推理，数据会上传至官方服务器处理。提供模型版本固定、thinking mode（以更多 fit 计算换取预测质量）、fit 缓存、已拟合模型的保存/跨机器加载、异步提交 fit/predict、耗时统计与回归分布绘图等功能。使用前需在 platform.priorlabs.ai 生成 token 进行认证，每日用量有限额。
+TabPFN 是面向表格数据的预训练基础模型，本仓库是其云端 API 的 Python 客户端：以 scikit-learn 风格的 TabPFNClassifier/TabPFNRegressor 提供分类与回归预测，数据上传至 PriorLabs 服务器处理。支持版本固定、thinking mode（多档算力换预测质量）、fit 缓存、拟合模型跨进程保存/加载、异步提交 fit/predict 与耗时统计；需先在平台生成 API token，每日用量与 thinking 配额受账号限制。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- sklearn 风格接口：TabPFNClassifier / TabPFNRegressor 的 fit/predict
-- thinking mode 多档 effort 与分组/时间列支持
-- fit_with_cache 与已拟合模型的保存、加载、跨进程复用
-- submit_fit/submit_predict 异步提交与 wait 轮询机制
+- scikit-learn 风格接口调用云端 TabPFN 做表格分类/回归
+- thinking mode 提供从 micro 到 max 的多档 effort 与超时/指标配置
+- fit_with_cache 与 save_model/load_model 支持拟合结果跨机器复用
+- submit_fit/wait_for_fit 等异步提交与轮询机制
 
 ## 适用场景
 
-- 几行代码完成表格数据的分类与回归预测
-- 在小数据集上以 API 方式使用表格基础模型
-- 拟合开销大的任务中断后恢复并等待同一 fit
+- 在表格数据上快速训练分类或回归模型
+- 在 Colab 笔记本中跟随教程体验 TabPFN
+- 拟合耗时长时异步提交并跨进程复用拟合结果
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:机器学习/表格数据建模
 
 ## 证据(README 行号)
 
 > L12: TabPFN is a foundation model for tabular data that outperforms traditional methods while being dramatically faster.
-> L25: This is a cloud-based service: your data will be sent to our servers for processing.
 > L33: - **TabPFN Client (this repo)**: Easy-to-use API client for cloud-based inference
+> L25: This is a cloud-based service: your data will be sent to our servers for processing.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PriorLabs/tabpfn-client 星数(近 7 点)"
-    x-axis ["2026-11-17", "2026-11-25", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-11-25", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-17"]
     y-axis "stars" 255 --> 262
     line [256, 257, 258, 259, 260, 261, 261]
 ```
 
-2026-11-17 256 → 2026-12-16 261（+5）
+2026-11-18 256 → 2026-12-17 261（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5a1e5ad39856` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6d7394be70c5` · [字段定义](../../DATASET.md)*

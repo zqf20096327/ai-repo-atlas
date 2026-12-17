@@ -47,13 +47,13 @@ DoSync 是免费的 Android 应用（8.0+），将手机作为智能家居中枢
 
 ```mermaid
 xychart-beta
-    title "giulianireg-spec/dosync-app-beta 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-10", "2026-12-13", "2026-12-16"]
+    title "giulianireg-spec/dosync-app-beta 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17"]
     y-axis "stars" 5 --> 9
-    line [6, 7, 8, 7]
+    line [6, 7, 8, 7, 7]
 ```
 
-2026-11-17 6 → 2026-12-16 7（+1）
+2026-11-18 6 → 2026-12-17 7（+1）
 
 
 ---

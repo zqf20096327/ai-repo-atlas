@@ -41,6 +41,18 @@
 > L10: Cross-border e-commerce sellers and creative studios rely daily on an interconnected stack: **AI image/video genera
 > L36: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-16 3 → 2026-12-17 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5ff2bef1c863` · [字段定义](../../DATASET.md)*

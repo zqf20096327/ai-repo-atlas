@@ -40,6 +40,18 @@ Cedana 框架的命令行客户端，面向开发者提供对其系统的试验�
 > L3: Cedana is a framework for the democritization and (eventually) commodification of compute. We achieve this by levera
 > L35: - Deploy and manage any kind of job, whether a pyTorch training job, a webservice or a multibody physics simulation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cedana/cedana-cli 星数(近 2 点)"
+    x-axis ["2026-12-16", "2026-12-17"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
+```
+
+2026-12-16 60 → 2026-12-17 60（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `49c43d1d6154` · [字段定义](../../DATASET.md)*

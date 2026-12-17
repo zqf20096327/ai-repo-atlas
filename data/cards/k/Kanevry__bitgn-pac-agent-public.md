@@ -47,12 +47,12 @@ BitGN Personal Agent Challenge 2026（Vienna 赛区第一名）的参赛代码�
 ```mermaid
 xychart-beta
     title "Kanevry/bitgn-pac-agent-public 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-16"]
+    x-axis ["2026-11-18", "2026-12-17"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-17 10 → 2026-12-16 10（+0）
+2026-11-18 10 → 2026-12-17 10（+0）
 
 
 ---

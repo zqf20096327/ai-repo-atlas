@@ -2,9 +2,9 @@
 
 ⭐ 935 · Ruby · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/superiorlu/AITreasureBox) · 个人维护 · 中文 README
 
-**自动更新的实用 AI 资源聚合清单：仓库、工具、论文与教程**
+**自动更新排序的实用 AI 资源聚合清单**
 
-以 awesome-list 形式收录 AI 相关的开源仓库、工具、网站、论文与教程，通过 GitHub Workflow 每 2 小时自动抓取并按 star 数重新排序，目录分 Repos/Tools/Websites/Papers/Tutorials 等类目。内容含英文与中文版本（README 注明由 ChatGPT 翻译）。本身不提供任何功能代码，所有条目均为外部项目链接，使用时需逐条跳转到对应仓库查看各自的安装与运行方式。
+以表格形式收录实用的 AI 仓库、工具、网站、论文与教程，通过 GitHub Workflow 每 2 小时自动更新条目的星标数并自动重新排序，条目按仓库与类别目录组织，提供英文与中文双语版本。README 说明列表内容由 ChatGPT 翻译、配图来自 Midjourney。自身无安装或运行步骤，属于链接型知识清单，收录对象涵盖 agent 框架、编码工具、LLM 应用、机器学习框架与编程教程等。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- GitHub Workflow 每 2 小时自动更新条目与 star 数并自动重排
-- 覆盖 repos、tools、websites、papers、tutorials 五类资源
-- 提供英文与中文双语版本
+- 每 2 小时自动更新星标数并自动重新排序（GitHub Workflow）
+- 中英双语版本
+- 收录仓库、工具、网站、论文与教程多类资源
+- 按目录分类组织条目
 
 ## 适用场景
 
-- 按 star 排名浏览热门 AI 开源项目
-- 查找 AI 学习教程与论文资料
-- 发现 AI 工具与实用网站
+- 浏览当前热门的 AI 开源项目排行
+- 查找 AI 编码 agent、RAG、语音等方向的工具
+- 作为了解 AI 生态资源跳转的入口
 
 ## 场景标签
 
@@ -38,20 +39,19 @@
 
 > L5:  Collect practical AI repos, tools, websites, papers and tutorials on AI.
 > L15: > updated repos and stars every 2 hours and re-ranking automatically.
-> L17: |No.|Repos|Description|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "superiorlu/AITreasureBox 星数(近 12 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16"]
-    y-axis "stars" 927 --> 937
-    line [928, 930, 932, 930, 931, 932, 933, 935, 936, 935, 936, 936]
+    title "superiorlu/AITreasureBox 星数(近 11 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-17"]
+    y-axis "stars" 929 --> 937
+    line [930, 932, 930, 931, 932, 933, 935, 936, 935, 936, 935]
 ```
 
-2026-11-17 928 → 2026-12-16 936（+8）
+2026-11-18 930 → 2026-12-17 935（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `4c300d322b02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6adaa303b32c` · [字段定义](../../DATASET.md)*
