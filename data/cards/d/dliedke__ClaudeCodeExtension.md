@@ -2,9 +2,9 @@
 
 ⭐ 90 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
 
-**VS 内嵌多 AI 编码 Agent 的客户端扩展**
+**在 Visual Studio 内托管多种 AI 编码 Agent 的扩展界面**
 
-Visual Studio 2022/2026 扩展，把 Claude Code、OpenAI Codex、Cursor Agent、Open Code、Devin、PI、Google Antigravity、Reasonix、Qwen Code、Grok 等 AI 编码 Agent 嵌入 VS 工具窗口运行。提供原生聊天模式（带彩色 diff、耗时/费用统计）、图片粘贴与文件附件、会话历史、用量进度条、Agent 完成后自动构建/跑测试、GitHub Issues 自动修复分支流程、模型选择器与 20 种界面语言。默认仅显示 Claude Code，其他 Agent 需在设置中启用。
+面向 Visual Studio 的扩展，在 IDE 内以原生聊天或嵌入终端方式运行 Claude Code、OpenAI Codex、Cursor Agent、Devin 等 10 个 AI 编码 Agent。提供图片/文件粘贴、集成 diff 查看器、Agent 完成后自动动作、用量跟踪、会话历史、GitHub Issues 自动修复等。要求 VS 2022/2026 与 Windows 11；Agent 本身需另行安装并持有相应订阅或账号。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Visual Studio 2022/2026 扩展，把 Claude Code、OpenAI Codex、Cursor Agent�
 
 ## 能力要点
 
-- 在 VS 工具窗口内嵌终端或原生聊天模式运行多种 AI 编码 Agent
-- 文件编辑以彩色 diff 呈现，支持 Keep/Undo 逐文件审阅
-- Agent 完成后可自动执行构建/运行/测试/脚本，自动发送构建与运行时错误
-- GitHub Issues 逐条在独立分支/worktree/会话中修复并提交合并
+- 原生聊天模式：格式化回答、彩色 diff、耗时与费用统计、可中途切换 agent/模型/权限
+- 集成 diff 查看器与每文件 Keep/Undo 审查，支持 git pull 前置与构建错误自动回传
+- On Agent Finish 自动动作、GitHub Issues 分支化自动修复、生成提交信息
+- 20 种界面语言与主题自适应，设置持久化到本地 JSON
 
 ## 适用场景
 
-- 在 Visual Studio 里不切窗口地与 Claude Code/Codex 等 Agent 协作编码
-- 让 Agent 自动读取并修复构建错误与 GitHub Issues
-- 跟踪 Claude 用量、管理会话历史与提示词模板
+- 在 Visual Studio 里用聊天界面代替终端操作 Claude Code/Codex 等 Agent
+- 让 Agent 在独立分支中逐个修复 GitHub Issues
+- 自动把构建错误和未处理异常回传给 Agent 修复
+- 跟踪 Claude 用量并管理历史会话
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ Visual Studio 2022/2026 扩展，把 Claude Code、OpenAI Codex、Cursor Agent�
 
 > L5: Native chat or terminal inside Visual Studio for the best AI coding agents on the market: **Claude Code, OpenAI Code
 > L17: - **Embedded AI terminal** — Run any supported AI coding agent inside a Visual Studio tool window. Auto-detects the
+> L85: By default only **Claude Code** is shown in the agent picker — use *⚙ → Configure Visible Code Agents...* to opt in
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `043e7f70dc14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `80478bdadc12` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # meshapplied/goethe
 
-⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 个人维护
+⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
 
-**自托管推理网关：在自己机器上三步提供 OpenAI 兼容 API**
+**自托管模型推理网关：三步把自有机器变成 API 服务**
 
-Rust 编写的模型服务网关，把一台机器变成兼容 OpenAI/Anthropic/LiteLLM 的 API 端点：安装后添加模型，应用、团队或其它机器指向同一地址即可调用。通过优化内核包加速受支持的 GPU 模型，无内核包时回退到 SGlang 或 llama.cpp 运行时；GGUF 模型经 llama.cpp 提供。提供 API key 哈希存储与限速/过期/撤销管理、按模型和 key 的指标统计、跨多 GPU 拆分大模型与重启自动恢复。依赖 NVIDIA 驱动，自带 CUDA 运行时。
+用 Rust 编写的自托管推理服务：安装后将本机或自有基础设施变为兼容 OpenAI、Anthropic 与 LiteLLM API 的模型服务地址，多个模型在同一 URL 下按名称路由。内置内核包机制按模型与 GPU 预校验优化内核，其余模型通过 SGLang 或 llama.cpp 引擎运行；提供密钥哈希存储与限速/过期/撤销管理、本机指标统计、重启后模型自动恢复。要求 NVIDIA GPU（580+ 驱动，数据中心卡 535+），自带 CUDA 13 运行时，仅支持 Linux、Apple Silicon macOS 及 Windows WSL2。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 编写的模型服务网关，把一台机器变成兼容 OpenAI/Anthropic/
 
 ## 能力要点
 
-- 单地址同时兼容 OpenAI、Anthropic、LiteLLM 三种 API 的自托管网关
-- 优化内核包加速，不可用时依次回退 SGlang/llama.cpp
-- API key 仅存哈希，支持限速/过期/作用域/续期/撤销
-- 自带 CUDA 13 运行时与编译器，机器无需另装 CUDA toolkit
+- 同一地址服务多模型，兼容 OpenAI/Anthropic/LiteLLM API 客户端
+- 内核包按模型与 GPU 预校验，引擎可选 SGLang 或 llama.cpp
+- 密钥仅存哈希，支持限速、过期、作用域与撤销
+- goethe metrics 输出每模型/密钥的请求、token 与 GPU 使用指标
 
 ## 适用场景
 
-- 在自有工作站或服务器上托管模型并对外提供 API
-- 团队或多台机器共享同一模型服务地址
-- 数据不出本地的私有化 LLM 部署
+- 在自有工作站或服务器上托管模型供团队应用调用
+- 云 GPU 虚拟机或 RunPod/Vast.ai 容器中部署推理服务
+- 为 Claude Code、Codex 等编码 agent 设置本地 API 地址
+- 需要数据不出本机的私有模型服务
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ Rust 编写的模型服务网关，把一台机器变成兼容 OpenAI/Anthropic/
 
 ## 证据(README 行号)
 
-> L16:  Run and share your models on your own infra in 3 steps, and run them fast.
 > L20: Goethe turns a machine into your own API, compatible with OpenAI, Anthropic and LiteLLM clients. Install it, add a 
-> L99: - Optimised kernel packs need `goethe login` on the node. If optimised kernels are not available for a given model,
+> L54: - **Engines.** Goethe runs SGLang and llama.cpp and names the engine on every load; goethe-engine is the thin, gene
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `932560ddb7ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `56a5ecae85f0` · [字段定义](../../DATASET.md)*

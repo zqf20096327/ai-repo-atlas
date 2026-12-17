@@ -2,9 +2,9 @@
 
 ⭐ 97 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**为 Antigravity 桌面端/IDE 提供护栏与自动路由的插件**
+**Antigravity 桌面端/IDE 插件：任务路由与防偷懒守护**
 
-面向 Google Antigravity Desktop/IDE 的插件，为 AI 编码代理提供护栏与任务路由：按任务规模自动路由到计划流程或原生工作流，Stop 钩子在测试失败时阻止提前停止并自动重试至上限；重复失败时切换为只读根因诊断（免费档派只读调查子代理，付费档可自动派 Boost）；只读 Plan Mode 下强制在对话中内联计划并阻止绕过审批。支持免费档配额保护、面板实时调整参数与 SHA-256 自更新。需 Node.js 20+，以 MIT 许可发布。
+面向 Google Antigravity Desktop/IDE 的守护与自动路由插件：按任务规模路由指令（小改动直通、≥3 文件先出计划待批），Stop-hook 自动重试阻止失败测试下的提前停止；确定性本地钩子拦截假绿测试、弱化断言、可执行 stub 等偷懒行为且不消耗额外配额；重复失败时切换到只读诊断或 Boost 子代理；提供免费档保护与只读计划模式的绕过拦截。安装需 Node.js 20+，提供 PowerShell/Shell 一行安装、离线 ZIP、git clone 与独立规则等多种方式，右侧面板提供实时控制与经验证的自动更新。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Stop-hook 自动重试：测试失败时阻止提前停止直至通过或达上限
-- 范围感知路由：小改动直通，大改动先出计划等待批准
-- 卡壳循环熔断：连续失败转为只读根因诊断，付费档自动派 Boost 子代理
-- 免费档保护：付费专属命令默认关闭，主会话顺序执行以节省周配额
+- Stop-hook 自动重试：失败测试阻止提前停止，直至通过或达到重试上限
+- Anti-Shortcut Integrity Guard：本地钩子拦截 || true 等假绿掩蔽，零额外配额
+- 按范围自动路由：小任务直通、3+ 文件先计划审批、批量任务走原生工作流
+- 免费档保护：默认关闭付费专属命令，阻止 exit_plan_mode 绕过
 
 ## 适用场景
 
-- 让 AI 编码代理修 bug 时防止测试未过就宣布完成
-- 免费账户避免误触发付费命令导致任务中断
-- 大型多模块改动自动路由到 swarm/工作流并走计划审批
+- 阻止编码代理在测试未通过时宣称完成
+- 免费账户下避免误触付费命令消耗额度
+- 大改动前强制生成计划并等待人工批准
+- 重复失败时自动切换诊断视角而非盲目重试
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Guardrail & auto-router plugin for Google Antigravity Desktop / IDE: never stop on failing tests · fresh-perspecti
-> L25: **`agy-cmd` puts guardrails around Google Antigravity Desktop / IDE.** Install once and let it watch silently in th
+> L71: Coding agents still announce "all done" on red tests, mask failures with `|| true` or weakened assertions, skip app
+> L74: - **Stop-hook auto-retry**: failing tests or builds block early stop and keep the agent fixing until green or the r
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8dc683bb8a25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b2e2083c3858` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AssemblyAI/assemblyai-node-sdk) · [官网](https://www.assemblyai.com) · 组织维护
 
-**AssemblyAI API 的 JavaScript SDK：语音转写与音频智能接入**
+**Node.js 开发者调用 AssemblyAI 转写与音频理解 API 的官方 SDK**
 
-为 Node.js/TypeScript 开发者提供的 AssemblyAI API 客户端 SDK，支持异步与流式转写、文本转语音及 Speech Understanding 模型（如说话人分离），提供 transcribe/submit 轮询、waitUntilReady、句子/段落/SRT/VTT 字幕导出、transcript 分页管理等接口；另提供 client.sync 单连接同步转写与 openLive()/transcribeLive() 边录边传模式。通过 npm/yarn/pnpm/bun 安装，也支持 UNPKG CDN 以 script 标签加载。需 AssemblyAI API key。
+AssemblyAI 官方 JavaScript SDK，以 TypeScript 编写并导出全部类型，主要面向 Node.js，也兼容其他运行时与 CDN 加载。提供音频/视频文件转写（远程 URL、本地文件、流、buffer）、同步与流式/实时转写接口（transcribe/submit/openLive/transcribeLive）、说话人分离等 Speech Understanding 选项、句子/段落/字幕（SRT/VTT）提取与转写管理。README 还给出与 Claude Code、Cursor、Copilot 等编码代理配合的 CLAUDE.md 上下文、docs MCP 服务器与 skill 安装方式。使用需 AssemblyAI API key。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 异步转写与流式转写、文本转语音接口
-- client.sync 单连接同步转写与 openLive/transcribeLive 边录边传
-- 字幕导出（SRT/VTT）、说话人分离等 Speech Understanding 选项
-- 提供 CLAUDE.md、docs MCP server 与 agent skill 供 AI 编码助手使用
+- 支持异步、同步与流式/实时语音转写（transcripts/sync/streaming 接口）
+- 提供说话人分离等 Speech Understanding 模型选项与语言检测
+- 支持 SRT/VTT 字幕生成、词级时间戳与转写分页管理
+- 提供 CLAUDE.md 上下文文件、docs MCP 服务器与 agent skill 供编码代理使用
 
 ## 适用场景
 
-- 在 Node.js 应用中接入语音转文字功能
-- 对音视频文件生成字幕或做说话人分离分析
-- 在录制过程中流式上传音频以降低整体延迟
+- 在 Node.js 应用中把音频或视频文件转成文字稿
+- 为直播/通话等实时音频流做实时转写
+- 生成 SRT/VTT 字幕或做说话人分离分析
 
 ## 场景标签
 
-`语音识别` `语音合成` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e1d9fef15f8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `70bfe5065c46` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 93 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/jordan-gibbs/prosode) · [官网](https://prosode.dev) · 个人维护
 
-**为编码代理训练私有写作风格 LoRA 并经 MCP 输出改写**
+**为编程 agent 训练个人文风 LoRA 的工具：按你的语料微调改写文案**
 
-从 20-200 条真实写作样本出发，先经 Zero-Orphan Cleanroom 过滤，抽取无损事实要点，在 pre-RLHF 的 Qwen/Qwen3.5-9B-Base 权重上训练 LoRA 适配器（r=32, alpha=64）；推理时经 vLLM 或 PEFT 采样 K=6 候选，用 cross-encoder/nli-deberta-v3-small 做 NLI 重排与锚点校验，再通过 MCP 供编码代理调用。README 声称端到端约 8-16 秒延迟。托管服务首配免费，后续按声音与 token 计费；自托管需 Python 3.10+ 与 CUDA GPU。
+Prosode 在 pre-RLHF 的 Qwen/Qwen3.5-9B-Base 权重上，用 20-200 条真实写作样本训练私人文风 LoRA 适配器，并搭配 NLI 语义事实重排（cross-encoder/nli-deberta-v3-small）。工作流是编程 agent 提供事实要点，微调模型负责用用户本人的文风渲染成文。流程包括样本清洗（去签名/引文/AI 粘贴）、事实抽取、LoRA 训练（r=32）与 MCP 暴露。支持托管 MCP（OAuth 2.1）或自托管，自托管需 Python 3.10+ 与 24GB+ VRAM 的 CUDA GPU。托管服务首例免费，其后收费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 H100/H200 上约 3 分钟完成 20-200 样本的风格 LoRA 训练
-- 推理时 NLI 语义事实重排与精确锚点校验
-- 提供 SKILL.md/AGENTS.md/CLAUDE.md 等文件，由编码代理驱动完整设置流程
-- 托管 MCP（Streamable HTTP + Browser OAuth 2.1）与自托管两条路径
+- 在 pre-RLHF Qwen3.5-9B-Base 上训练私人文风 LoRA（r=32, alpha=64）
+- 推理时 K=6 候选经 NLI 重排与精确锚点检查，保留事实数字与 URL
+- 通过 Streamable HTTP MCP 或本地 stdio MCP 接入编程 agent
+- 含 Zero-Orphan Cleanroom 样本清洗与 SKILL.md/AGENTS.md 等 agent 驱动安装文件
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等代理的输出用我的写作口吻
-- 代理起草时保留事实与链接，风格由微调模型渲染
-- 在自有 GPU 上训练并本地托管个人 voice 适配器
+- 让 Claude Code/Cursor 等 agent 输出的文案改写成我的个人文风
+- 用自己的聊天/邮件样本训练专属 LoRA 语音
+- 在 24GB+ CUDA GPU 上自托管完整训练与推理管线
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: Prosode trains private voice LoRA adapters on pure pre-RLHF `Qwen/Qwen3.5-9B-Base` weights from 20 to 200 real writ
-> L49: We train a LoRA adapter (`r=32`, `alpha=64`) on pure pre-RLHF `Qwen/Qwen3.5-9B-Base` weights. At inference time, `e
-> L77: Requires Python 3.10+ and a CUDA GPU (24GB+ VRAM recommended for `Qwen/Qwen3.5-9B-Base` bf16 training and serving).
+> L15: Prosode trains private voice LoRA adapters on pure pre-RLHF `Qwen/Qwen3.5-9B-Base` weights from 20 to 200 real writ
+> L32: For **T3 Code** (Settings / MCP Gateway), **Claude** (Settings -> Connectors -> Add custom connector), **Cursor**, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `76b30f8d77ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c137a3b5dec1` · [字段定义](../../DATASET.md)*

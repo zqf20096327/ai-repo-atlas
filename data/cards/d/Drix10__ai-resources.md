@@ -2,9 +2,9 @@
 
 ⭐ 139 · JavaScript · CC-BY-4.0 · 推送 2026-12-16 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
-**给工程师/研究者/投资人的 10 万+ 条带溯源 AI 简报库**
+**面向 AI 用户的 AI 新闻简报档案：10 万+条可溯源简报**
 
-由自动化流水线生成的 AI 领域简报档案：从 41 个类别的人工筛选 X 列表读取帖子，每条强帖生成一条简报，经事实门校验（数字、单位、版本须出自原帖）后以纯 Markdown 提交，共 100,000+ 条、10,800+ 个摘要文件，CC BY 4.0 许可。提供 MCP 服务器（npm 包）、Agent Skill、JSON API、llms.txt/RSS 与 git clone 五种接入方式，供 Claude Code、Cursor、VS Code、Windsurf 等客户端或自建 RAG/评测语料使用；Signals 页面按简报计数统计持续三周上升的主题。README 声明旧档案部分无源链接、内容可能出错。
+每日读取人工筛选的 X 列表，按 41 个类别自动生成带日期的简报（Markdown，10 万+条），每条经事实门核验数字/版本/名称后附原文链接；旧简报无来源链接。通过 npm 上的 MCP server、Agent Skill、JSON API、RSS、博客与 Hugging Face 数据集供读取，也可 git clone 全量档案用于 RAG、评测或离线索引。管道与博客代码在仓库内以 MIT 许可提供，简报内容为 CC BY 4.0。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 100,000+ 条简报，每条含标题、事实句、关键数字与源帖链接
-- 事实门机制：数字/单位/版本不在原帖中的简报被拒绝重写
-- 五种接入路径：MCP 服务器、Agent Skill、JSON API、llms.txt、原始 Markdown
-- Signals 每周基于简报计数（一票一简报）计算加速主题
+- 41 个类别、100,000+ 条带日期简报，每条新简报对照原文核验并附链接
+- MCP server 提供 search_briefings/latest/trending 等 6 个工具，无需 key 或账号
+- git clone 全量档案可用于 RAG、评测或离线索引
+- SIGNALS.md 统计哪些名称本周覆盖度高于常规水平
 
 ## 适用场景
 
-- 向 Claude Code/Cursor 提问"Anthropic 本周发布了什么"并要求引用来源
-- 把档案作为 RAG、评测或离线索引的语料库
-- 跟踪 AI 融资、模型发布、开发工具的周度变化
-- 通过 Signals 页面查看覆盖量持续攀升的主题
+- 让 Claude Code、Cursor 等代理检索最新 AI 产品发布与融资数据
+- 为 RAG 或评测构建离线 AI 新闻索引
+- 按主题订阅 RSS 追踪某类 AI 资讯
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L13:  41 categories Models, dev tools, research and funding, plus robotics, climate, quantum, security and crypto.
-> L35: 100,000+ dated, sourced briefings in plain Markdown for RAG, evals or an offline index. Every <code>resources-NNN.m
-> L56: - **Anyone building RAG, agents or evals.** A 100,000-item corpus of dated, sourced AI news under CC BY 4.0.
+> L14: An open archive of AI news. A pipeline reads hand-picked X lists for 41 categories every day, writes one short brie
+> L61:  The pipeline: read hand-picked X lists for 41 categories, write one briefing per strong post, check it against the
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2ee467dddc02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e46106c8cdc5` · [字段定义](../../DATASET.md)*

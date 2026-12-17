@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/frenchmarcel/auralis) · [官网](https://auralis.readthedocs.io) · 个人维护
 
-**房间声学混合可听化引擎：模拟并双耳聆听房间声音**
+**混合声学可听化引擎：模拟房间与户外场景的声音供聆听**
 
-Auralis 加载房间模型、指定材质并放置声源与听者，输出双耳脉冲响应、多普勒移动声源与 ISO 3382 参数。采用混合架构：过渡频率以下由 GPU 上的 FDTD 波动求解器捕获房间模式、干涉与衍射，以上由声线追踪与虚源法覆盖，经交叉频率合成单一脉冲响应并用实测头部模型渲染到耳机。在柏林工业大学 BRAS 基准的四个房间及反射/衍射场景上验证，材质取自 BRAS 数据且未对测量调参；支持 GPU 缺失时回退到 CPU 与纯 Python 并给出明确提示。
+Auralis 用波动求解器处理低频、光线追踪处理高频，对室内或户外场景做声学仿真并渲染出可听结果（双耳渲染示例含维也纳音乐厅的莫扎特交响曲）。提供 Python API、命令行（ISO 3382 参数计算、材料库检索）与浏览器 Web 应用。安装时需 C++ 编译器构建原生库，检测到 nvcc 时构建 GPU 库。仿真结果对照 TU Berlin 的 BRAS 基准与真实测量验证，数据来自 BRAS 且不针对测量调参。代码 MIT 许可，数据另有许可条款。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@ Auralis 加载房间模型、指定材质并放置声源与听者，输出双耳
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- FDTD 波动求解器 + 声线追踪/虚源法的混合引擎，交叉频率拼接
-- 在 TU Berlin BRAS 基准上验证，含反射与衍射场景
-- 双耳脉冲响应渲染、移动声源多普勒效应、ISO 3382 参数输出
-- GPU→CPU→纯 Python 逐级回退，失败明确提示
+- 低频波动求解 + 高频光线追踪的混合仿真路径
+- 提供 Python API、命令行工具与浏览器 Web 应用
+- 对照 BRAS 基准验证并公布各场景误差与复现命令
+- 内置材料库检索（auralis materials）
 
 ## 适用场景
 
-- 在装修或设计前试听房间的声学效果
-- 为房间声学研究生成可与 BRAS 对比的双耳脉冲响应
-- 模拟移动声源（含多普勒）在房间内的听感
+- 设计前预听房间或音乐厅的声学效果
+- 计算任意冲激响应的 ISO 3382 声学参数
+- 检索与评估声学材料的吸声数据
+- 在 CPU 上以教程笔记本学习声学仿真
 
 ## 场景标签
 
- · 领域:声学仿真/科研工具
+ · 领域:声学/科学仿真
 
 ## 证据(README 行号)
 
-> L9: Auralis simulates the sound of a room and lets you listen to it. Load a
-> L18: Auralis is a hybrid engine. Below a transition frequency, a **wave solver**
+> L8: Auralis simulates how a room or an outdoor scene sounds, and lets you listen
+> L9: to it. A wave solver handles the low frequencies and ray tracing the high ones.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `b79ffffb0453` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `065f9270c768` · [字段定义](../../DATASET.md)*

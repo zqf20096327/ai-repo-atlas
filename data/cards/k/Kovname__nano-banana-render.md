@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
 
-**Blender 插件：用 Gemini 图像/视频模型渲染场景与编辑素材**
+**Blender 云端 AI 渲染引擎插件：零本地 VRAM 生成图像与视频**
 
-以原生 Blender 渲染引擎与编辑器面板形式接入 Google Gemini 系列图像与视频模型：可将深度/雾通道或 Eevee 草稿转为成品图（1K-4K，含 Nano Banana 系列模型）、用 Omni Engine 将粗动画重渲为 720p 视频并保留相机运动、在 Video Sequencer 内做文生视频/图生视频/AI 视频剪辑、图像局部编辑（蒙版/Smart Points）与 AI 材质贴图。面向 Blender 创作者；使用需 Google 登录消耗 Nanode 积分，或切换 Personal API 模式自带 API key。GPL-3.0 开源，安装说明在官方文档而非 README。
+一个开源（GPL-3.0）的 Blender 4.5–5.2 插件，将深度图、Eevee 草稿、手绘遮罩与动画引导转为 AI 图像和视频，作为原生渲染引擎与编辑器面板运行于 Blender 内。核心模型为 gemini-nano-banana-3（1K–8K、原生 RGBA alpha、放大/抠图/网格贴图）与 gemini-omni-1.2-flash（720p 视频）。云端渲染，无需本地 VRAM；新账号获 100 免费额度，或使用个人 Google API Key（BYOK）绕过额度。安装与鉴权细节在外部文档中维护。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 原生 Blender 渲染引擎：深度/Eevee 引导图转成品图像，支持 1K-4K
-- Omni Engine 将粗动画重渲为 720p 视频，保留相机运动与时序
-- 覆盖 Veo 3.1 系列（720p/1080p/4K）与 Gemini Omni Flash 视频生成
-- AI 图像编辑（蒙版 inpainting/Smart Points）、AI 材质生成与视频剪辑面板
+- Nano Banana 3 支持 1K–8K 输出与原生 RGBA alpha 透明背景
+- Gemini Omni 1.2 Flash 生成 720p（4s–10s）带同步音频的视频
+- AI Texturing 从多角度正交相机投影 PBR/风格化纹理到 3D 网格
+- 云端渲染零本地 VRAM，支持 100 免费额度或 BYOK 模式
 
 ## 适用场景
 
-- 把 Blender 场景草稿或深度图快速转为成品渲染图
-- 将粗略动画引导重渲为带成品材质光影的视频
-- 在 Blender 内直接做文生视频、图生视频与 AI 视频剪辑
-- 为模型对象生成风格可控的 AI 材质贴图
+- 在 Blender 内把深度图或 Eevee 草稿转成写实渲染图
+- 笔记本/Mac 等无高显存设备上做 3D AI 渲染出图
+- 生成带透明背景的 8K 产品图或视频序列
+- 为 3D 模型一键投影 AI 纹理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L17: Nanode turns Blender blockouts, Eevee renders, animation guides, and reference images into finished AI-assisted ima
-> L3: **Native Gemini image and video workflows for Blender**
+> L22: Nanode turns Blender blockouts, Mist depth maps, Eevee renders, hand-painted lighting masks, and animation guides i
+> L59: - **Nano Banana 3 (`gemini-nano-banana-3`) is default** across Nano Banana Render Engine, Nanode AI Editor, and AI 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `bbc953648826` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `147646ddab14` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
-**面向编码 agent 的单卡 NVIDIA RTX 推理引擎，提供 OpenAI 兼容 API**
+**单张 RTX 显卡上的本地 LLM/图像推理引擎，服务编码 agent**
 
-Ignis 是一个针对单一模型家族与 NVIDIA RTX 显卡专门化的推理引擎：加载 NVFP4/量化格式的 Qwen3.8-27B、Qwen3.8-Flash-Next 125B MoE 与 Qwen-Image-2.1-Turbo，通过 OpenAI 兼容 HTTP API 提供流式补全与图像生成/编辑路由，二进制内附带 Playground、Monitor 与 Prometheus 指标。架构上 Rust 负责调度与 KV 记账，C++/CUDA 实现前向计算；8 条常驻解码 lane 按 batch-wide round 运行，支持模型间不重启切换、空闲自动卸载、对话状态保留与推测解码。发布物为 Windows/Linux 预编译包与容器镜像，权重托管在 Hugging Face（图像模型权重仅限非商用）。
+面向 NVIDIA RTX 显卡（30 系起、12GB 起）的专用推理引擎，服务 Qwen3.8-27B、Flash-Next 125B MoE 与 Qwen-Image-2.1-Turbo，定位为编码 agent 主代理加子代理同时访问一张卡的负载形态。提供 OpenAI 兼容 HTTP API、Playground、Monitor 与 Prometheus 指标，全部打包在单个二进制中；模型可在不重启的情况下切换，空闲五分钟后卸载。Rust 负责调度与服务，前向计算在 C++/CUDA 库中。发布物面向 compute capability 8.6 与 12.0，NVFP4 构建仅限 Blackwell 32GB 以上。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ignis 是一个针对单一模型家族与 NVIDIA RTX 显卡专门化的推理�
 
 ## 能力要点
 
-- OpenAI 兼容 v1 API、Playground、Monitor 与 Prometheus 指标集成在单一二进制
-- 8 条常驻解码 lane 的 batch-wide round 与逐字节预算的 paged KV cache
-- 服务器不重启切换模型，空闲 5 分钟自动卸载释放显存
-- 支持 NVFP4、trellis 重量化与 DFlash2 推测解码等量化/加速路径
+- OpenAI 兼容 API、Playground、Monitor、Prometheus 指标打包在单个二进制
+- 支持 8 条常驻解码 lane 的批量轮次与分页 KV 缓存
+- 服务器可在不重启的情况下切换模型，空闲模型 5 分钟后自动卸载
+- 支持 DFlash2 投机解码、YaRN 上下文扩展与图像输入/生成路由
 
 ## 适用场景
 
-- 为编码 agent 及其 subagents 提供本地 LLM 后端
-- 在单张 RTX 卡上同时运行文本、图像生成与图像编辑路由
-- 在 12-32 GB 显存的消费级卡上运行量化版大模型
+- 在一张 RTX 5090 上本地运行 Qwen3.8 服务编码 agent
+- 通过 OpenAI 兼容 API 接入本地代码助手客户端
+- 在同一台机器上按需在文本模型与图像生成模型间切换
 
 ## 场景标签
 
@@ -37,10 +37,9 @@ Ignis 是一个针对单一模型家族与 NVIDIA RTX 显卡专门化的推理�
 
 ## 证据(README 行号)
 
-> L56: Ignis is a deliberately specialized engine: **one model family, NVIDIA RTX
+> L7:  OpenAI-compatible HTTP API &nbsp;·&nbsp; Rust core &nbsp;·&nbsp; C++/CUDA kernel leaf &nbsp;·&nbsp; one RTX card
 > L60: completions over the OpenAI v1 API, and is shaped around the workload a
-> L118: Rust owns everything above the *step* — scheduling, admission, KV accounting,
-> L126: Take a build from **Releases** — a
+> L129: Take a build from **Releases** — a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0468d0414061` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `064cff5cd9ed` · [字段定义](../../DATASET.md)*

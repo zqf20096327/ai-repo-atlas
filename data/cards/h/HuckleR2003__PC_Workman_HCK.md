@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
 
-**面向 PC 用户的本地离线 AI 系统监控与诊断工具**
+**学习本机常态的 Windows 系统监控器，附离线问答助手**
 
-Windows 桌面系统监控应用：实时跟踪 CPU/GPU/RAM、温度、网络与进程，并内置本地聊天助手 hck_GPT，用自然语言回答诊断与优化问题。助手采用规则引擎（245 种回答类型、119 训练意图）加可选本地 Ollama 模型的混合方案，无需 API key 或云端 LLM。通过 Welford 在线统计学习本机各负载下的温度基线，对电压轨做 SPC 异常检测，维护 373 条进程知识库与离线硬件兼容库。提供 Microsoft Store 安装包、ZIP 免安装包与源码运行方式。
+面向 Windows 用户的系统监控与诊断工具：实时跟踪 CPU/GPU/RAM、温度、每应用网络带宽与历史日志；通过 Welford 在线统计学习本机各负载下的温度基线，用 SPC 方法分析电压轨异常；内置离线助手 hck_GPT，244 种回答类型、英/波双语、规则引擎加可选本地 Ollama 模型，无需 API key 与云端 LLM。通过 Microsoft Store 或 ZIP 发布，Sigstore 签名，GPL-3.0，由个人在公开构建方式下开发。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ Windows 桌面系统监控应用：实时跟踪 CPU/GPU/RAM、温度、网络与
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地混合引擎：规则意图匹配 + 可选 Ollama 本地模型，无 API key、无云端
-- 按工作负载学习的温度基线（Welford 在线累积器）与电压轨 SPC 检测（Median+MAD、Nelson Rules）
-- 离线硬件兼容库（174 CPU/79 GPU/58 芯片组）与升级建议
-- 波/英双语自动检测，学习中心展示本机习得数据
+- hck_GPT 离线助手：244 种回答类型、119 个训练意图，100% 本机运行
+- Thermal Baseline Engine 用 Welford 在线累加器学习各负载温度基线
+- Voltage Rail Analyzer 对 12V/5V/3.3V 轨做 SPC（Median+MAD、Nelson 规则）
+- 471 条离线硬件库支持升级兼容性判定（CPU/主板/内存搭配）
 
 ## 适用场景
 
-- 用自然语言询问电脑为什么变慢、某进程是否可疑
-- 按本机历史判断温度/电压是否异常
-- 装机前离线核对 CPU/主板/内存兼容性
-- 管理开机自启动项与驱动健康检查
+- 用自然语言询问'为什么我的电脑现在很慢'并获得解释
+- 检查陌生进程是否可疑（如 cs2.exe 身份核验）
+- 规划硬件升级前判断 CPU/主板/内存是否兼容
+- 按游戏负载学习本机正常温度范围并主动推送异常告警
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Windows 桌面系统监控应用：实时跟踪 CPU/GPU/RAM、温度、网络与
 
 ## 证据(README 行号)
 
-> L26: **245 answer types, 119 trained intents. The assistant runs 100% on your machine, no API key, no cloud LLM. Just yo
-> L99: - **Hybrid Engine**: rule-based responses for known intents, an optional local Ollama model for open-ended question
+> L24: Most monitoring tools give you numbers. PC Workman gives you **answers**.
+> L30: **244 answer types, 119 trained intents. The assistant runs 100% on your machine, no API key, no cloud LLM. Just yo
+> L112: - **Hybrid Engine**: rule-based responses for known intents, an optional local Ollama model for open-ended questio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `33155e98a437` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `5bcebe2b0748` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 100 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/heidsoft/itsm) · [官网](https://cloudmesh.top) · 组织维护 · 中文 README
 
-**面向国内企业的开源 ITSM 工单与 ITIL 流程平台**
+**面向国内企业的开源 AI 辅助 ITSM 平台，覆盖 ITIL 核心流程**
 
-以 Go + Next.js 构建的 IT 服务管理系统，覆盖 ITIL 事件、问题、变更、CMDB、SLA、服务目录与知识库，使用 BPMN 2.0 编排审批流程，支持 RBAC、审计日志与多租户隔离（private/SaaS/MSP 三种部署模式）。AI 定位为辅助功能：LLM Gateway 提供分诊、摘要与 RAG 检索，无模型时主流程可降级运行。异步操作采用事务 + outbox 模式。通过 Docker Compose 部署，依赖 PostgreSQL、Redis、MinIO，v1.6.x 处于生产加固阶段，部分模块标注为预览状态。
+以 Go + Next.js 构建的 IT 服务管理系统，覆盖工单/事件/问题/变更/SLA/CMDB/知识库等 ITIL 流程，使用 BPMN 2.0 做审批与工作流编排，支持多租户隔离与审计。AI 部分（LLM Gateway、分诊、摘要、RAG）处于预览阶段，可按配置降级，不绕过人工审批；无可用模型时主流程保持运行。通过 Docker Compose 部署，支持 private/saas/saas_msp 三种模式，v1.6.x 处于生产加固阶段。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖事件/问题/变更/SLA/CMDB 等 ITIL 核心流程，BPMN 2.0 流程编排
-- 多租户隔离、RBAC、审计日志与 outbox 可靠异步模式
-- 内置 MCP Server 将 353 条命令暴露给 Claude Desktop 等 Agent 客户端
-- 支持 Prometheus Alertmanager/PagerDuty 告警源接入与 Milvus/Qdrant/PGVector 向量存储
+- BPMN 2.0 工作流编排，审批唯一走 BPMN 通道
+- CMDB 配置项关系进入事件/变更流程做影响分析，支持五类云资源自动发现（预览）
+- MCP server 将 353 条命令暴露给 Claude Desktop 等 Agent 客户端
+- 事务 + outbox 模式保证异步操作可靠性
 
 ## 适用场景
 
-- 企业 IT 服务台统一受理、分派和跟踪员工请求
-- 通过 BPMN 配置审批与跨系统自动化流程
-- 私有化或 MSP 模式下的多租户 IT 运维治理
-- 让 Agent 通过 MCP 直接操作工单、事件等 ITSM 命令
+- IT 服务台统一受理、分派和跟踪员工请求
+- 私有化或 SaaS/MSP 模式下的多组织 IT 运维治理
+- 通过 BPMN 配置审批和跨系统流程自动化
+- 让 Agent 通过 MCP 直接操作 ITSM 工单
 
 ## 场景标签
 
- · 领域:企业 IT 服务管理
+`模型网关` `工作流自动化` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L43: - **AI 是辅助不是替代**：分诊、摘要、知识检索可以用 AI，但必须能降级、有审计记录，不会绕过人工审批
 > L5: 一个面向国内企业的开源 IT 服务管理系统，覆盖 ITIL 核心流程，支持 BPMN 工作流编排、CMDB、SLA、知识库和多租户。
+> L43: - **AI 是辅助不是替代**：分诊、摘要、知识检索可以用 AI，但必须能降级、有审计记录，不会绕过人工审批
 > L70: |AI 辅助|预览|LLM Gateway、分诊、摘要、RAG|
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `23ea152eba41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `87bdd1b0931f` · [字段定义](../../DATASET.md)*

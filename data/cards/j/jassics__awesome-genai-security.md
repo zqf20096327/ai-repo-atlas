@@ -2,9 +2,9 @@
 
 ⭐ 96 · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
 
-**GenAI/LLM/Agent 安全资源的策展清单**
+**GenAI/LLM/Agent 安全资源清单：链接、事件、课程与实践**
 
-面向 GenAI、LLM、RAG、MCP、Agent 及 Agentic AI 安全领域的链接与参考资料清单，收录图书、视频、播客、教程（免费或付费）、课程、认证、红队指南及攻击事件时间线。按 LLM、RAG、MCP、Agent、多 Agent、运行时、可观测性、事件响应等子领域分页面组织，每个类别含论文/标准、工具、攻击事件与 CTF 实践。定位为 practitioner-focused，学术追踪指向关联清单 awesome-llm-security 与 awesome-mcp-security。许可为 GPL v3，接受 PR。
+面向从业者的生成式 AI 安全资源策展清单，覆盖 LLM、RAG、MCP、Agent 与多智能体安全等子域。结构上按七个类别页面组织（各自含论文/标准、工具、攻击事件、CTF 练习），另设书籍、视频/播客、课程、认证、红队指南、真实事件时间线等跨领域板块，并以威胁演变表归纳 2023-2026 年攻击模式。原 awesome-agentic-ai-security 清单已并入本列表。许可证为 GPL v3，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 按 8 个 GenAI 安全子领域组织，各含论文/标准、工具、攻击与 CTF
-- 收录图书、课程、认证、学习路线图与面试题库
-- 维护按时间排列的真实攻击事件时间线及威胁演化观察
-- 合并了 awesome-agentic-ai-security 清单，并提供关联专深清单
+- 按 LLM/RAG/MCP/Agent/多智能体等 7 个安全子域分类组织资源
+- 收录书籍、课程、认证、红队指南、CTF 与实践路线图
+- 维护真实攻击事件时间线（JADEPUFFER、EchoLeak、墨西哥政府入侵等）
+- 合并了原 awesome-agentic-ai-security 清单内容
 
 ## 适用场景
 
-- 系统学习 GenAI/LLM 安全的入门与进阶路径
-- 准备 AI 安全岗位的认证与面试
-- 为 Agent/RAG 系统做威胁建模时查找攻击案例与红队指南
-- 跟踪 GenAI 领域的安全事件与供应链威胁
+- 入门 GenAI/LLM 安全并查找系统学习路线
+- 为 AI 应用红队演练与安全评估寻找工具与指南
+- 跟踪最新 Agent/MCP 安全事件与攻击模式
+- 备考 AI 安全认证（CAISP/GAIPS 等）
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: A curated list of links, references, books, videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices, etc.
 > L15: Each sub-domain of GenAI security has its own page with papers/standards, tools, attacks & incidents, and practice/
-> L28: Cross-cutting material that doesn't belong to a single category — books, courses, certifications, regulation, and t
+> L30: ## Table of Contents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `82f01352d482` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `81f527c1c080` · [字段定义](../../DATASET.md)*

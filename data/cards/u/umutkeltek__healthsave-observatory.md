@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
 
-**自托管健康数据观测台：聚合多源健康数据并给出基线对照分析**
+**自托管健康数据仪表盘：本机汇总穿戴与体检数据**
 
-面向拥有 iPhone 健康数据与可穿戴设备的个人用户：通过 HealthSave iPhone 应用、早期可穿戴插件与 Garmin/Samsung 文件导入，把睡眠、活动、血液检测等读数汇总到自托管 TimescaleDB 单一记录中，各设备数据保持分离、缺数显示为空隙。每项读数与个人近期历史基线对照，用普通统计计算趋势、离群值、信号关联与恢复分。提供 Web 仪表盘、Grafana、只读 API 与 CSV/JSON 导出，可选本地 Ollama 模型生成周报，默认拒绝数据外发。
+与 HealthSave iPhone 应用配套的自托管仪表盘：将 Apple Health、早期插件及 Garmin/Samsung 文件导入的数据汇入本机 TimescaleDB 单一记录，各设备数据保持独立。Worker 用普通统计计算趋势、离群值、信号关联与恢复分（无需 AI 模型）；数据按个人基线解读而非人群均值。可选本地 LLM（Ollama）生成摘要，云模型仅在用户开启并同意后接收已推导的发现。支持 Home Assistant/MQTT、Grafana、只读 API 与 CSV/JSON 导出，默认拒绝外发流量。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Apple Health、Whoop/Amazfit 插件、Garmin/Samsung 文件导入汇聚为 TimescaleDB 单一记录
-- 读数对照个人基线而非人群均值，计算过程与数值透明展示
-- MCP 只读接口可让 Claude Code/Claude Desktop 查询个人记录
-- 默认拒绝出站（default-deny egress），原始数据不出服务器
+- Apple Health、Whoop/Amazfit 插件、Garmin/Samsung 文件导入汇入 TimescaleDB
+- 发现由普通统计计算，不依赖 AI 模型，每条附数据与计算过程
+- 可选 Ollama 本地模型生成周报，云模型仅接收推导后的发现
+- MCP 只读接入 Claude Code/Claude Desktop 查询自己的记录
 
 ## 适用场景
 
-- 把 Apple Watch、 Garmin 等多设备数据汇总到自建服务器的统一记录
-- 查看睡眠、心率、血液指标相对于自己近期基线的趋势与异常
-- 通过 Home Assistant、MQTT 或 Grafana 接入自有数据流
-- 让本地大模型基于已计算的发现生成每周健康简报
+- 在自有服务器/NAS 上集中存放全年健康数据并按个人基线解读
+- 将睡眠、活动、血液检查等指标发布到 Home Assistant 传感器
+- 用 Grafana 对健康数据写自定义 SQL 图表
+- 通过对话式 AI 客户端查询自己的健康记录
 
 ## 场景标签
 
- · 领域:个人健康数据/自托管应用
+ · 领域:健康/自托管数据平台
 
 ## 证据(README 行号)
 
-> L145: The API stores every reading with the device it came from. The worker computes findings with plain statistics: tre
-> L139: - **A weekly brief, if you want one.** A local model (Ollama) can summarize findings that were already computed. A
+> L147: The API stores every reading with the device it came from. The worker computes findings with plain statistics: tre
+> L141: - **A weekly brief, if you want one.** A local model (Ollama) can summarize findings that were already computed. A
+> L214: Optional layers stay off until you turn them on: local AI (`healthsave up --ai`), agents (`--agents`), an MQTT bro
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `021ca40854fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e234f4f552f6` · [字段定义](../../DATASET.md)*

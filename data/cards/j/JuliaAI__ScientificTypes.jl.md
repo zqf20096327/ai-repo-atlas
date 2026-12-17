@@ -2,9 +2,9 @@
 
 ⭐ 99 · Julia · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JuliaAI/ScientificTypes.jl) · 组织维护
 
-**Julia 数据科学类型约定库：按数据用途而非机器类型分派**
+**为 Julia 机器学习生态提供科学类型分派 API 的数据工具库**
 
-Julia 包，区分机器类型与科学类型：机器类型指 Julia 底层数据类型（如 Float64），科学类型指数据的解释方式（如 Continuous、Multiclass）。包重导出 ScientificTypesBase.jl 的科学类型与方法，提供默认约定的 scitype 定义、按指定科学解释转换机器类型的 coerce 函数，以及推测科学类型的 autotype 函数。面向希望以通用、面向目的的方式声明数据类型要求的统计与科学软件开发者；约定最初为 MLJ 生态开发。通过 Julia Pkg 安装。
+区分 Julia 对象的机器类型（如 Float64）与科学类型（如 Continuous、Multiclass），提供 scitype 默认约定、coerce 类型转换函数与 autotype 类型推断函数，使统计与科学软件能以面向用途的通用方式声明数据类型要求。该约定最初为 MLJ 生态开发，也可在一般场景使用。通过 Julia Pkg 安装，重导出 ScientificTypesBase.jl 中定义的类型与方法。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Julia 包，区分机器类型与科学类型：机器类型指 Julia 底层数�
 
 ## 能力要点
 
-- 区分机器类型与科学类型并按科学类型分派
-- coerce 函数将机器类型转换为指定科学解释
-- autotype 函数推测数据的科学类型
+- scitype 默认约定：将机器类型映射为科学类型
+- coerce 函数按指定科学解释转换机器类型
+- autotype 函数推断数据的预期科学类型
+- 源自 MLJ 生态的通用数据类型约定
 
 ## 适用场景
 
-- 统计软件开发者以通用方式声明数据类型要求
-- 在 MLJ 生态中统一数据解释约定
-- 数据预处理时按科学类型转换列类型
+- 为 Julia 统计/科学软件包声明通用的数据类型要求
+- 在 MLJ 工作流中把列转换为 Multiclass/Count 等科学类型
+- 自动推断表格数据的预期科学解释
 
 ## 场景标签
 
- · 领域:机器学习基础设施/数据类型
+ · 领域:机器学习/数据基础设施
 
 ## 证据(README 行号)
 
-> L7: This package makes a distinction between **machine type** and
 > L29: - developers of statistical and scientific software who want to
-> L38: The module `ScientificTypes` defined in this repo rexports the
+> L33:  what purpose (a convention first developed for the MLJ ecosystem,
+> L42: - a collection of `scitype` definitions that
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e642f5c91850` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6ad5c8ccc611` · [字段定义](../../DATASET.md)*

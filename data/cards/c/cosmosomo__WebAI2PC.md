@@ -1,10 +1,10 @@
 # cosmosomo/WebAI2PC
 
-⭐ 106 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cosmosomo/WebAI2PC) · [官网](https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en) · 个人维护 · 中文 README
+⭐ 106 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cosmosomo/WebAI2PC) · [官网](https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en) · 组织维护 · 中文 README
 
-**自托管远程 MCP 服务器：让 Gemini/ChatGPT 网页版操作本地 PC**
+**自托管 MCP 网关：把 Gemini/ChatGPT 接入本地 PC 执行文件、Shell、Python 与 Office 任务**
 
-开源自托管的 Model Context Protocol 服务器（cosmos-mcp），附带本地可视化控制台 Cosmos Studio，运行于 Windows 10/11、macOS 与 Linux。通过 Streamable HTTP 与 OAuth 2.1 + PKCE、RFC 8707 受众隔离暴露 HTTPS 端点，使 Google Gemini Web（含任务模式、定时操作、移动端）与 OpenAI ChatGPT Web 能读写本地代码库、执行无窗口 shell/Python、查看 PDF/图片、原位编辑 Word/Excel，复用现有网页订阅，无需单独 API key。提供 16 个核心工具，含目录范围限制、会话目录锁、撤销快照与回收站机制。
+开源自托管 MCP 服务器与本地控制台（Cosmos Studio），运行于 Windows/macOS/Linux，暴露带 OAuth 2.1 + PKCE 与 RFC 8707 受众隔离的 Streamable HTTP 端点，供 Gemini Web 与 ChatGPT Web 检查编辑本地代码库、执行无窗口 Shell/Python、读取 PDF 并就地修改 Word/Excel。提供 16 个核心工作区工具，含文件夹范围 L1–L4 护栏、会话目录锁、undo 快照与回收站恢复。复用既有网页订阅，无需另购 API key。Windows 发布包内嵌 Python 3.12，其余平台需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Streamable HTTP + OAuth 2.1 PKCE + RFC 8707 受众隔离的远程 MCP 端点
-- 16 个核心本地工具：AST 导航、模糊补丁、无窗口 shell/Python、保留格式的 docx/xlsx 原位编辑
-- 安全机制：L1–L4 目录范围防护、会话目录锁、history 撤销快照与 trash 恢复
-- Windows 发布包内嵌 Python 3.12，解压即可启动
+- 通过 Streamable HTTP + OAuth 2.1/PKCE 端点连接 Gemini Web 与 ChatGPT Web 到本地 PC
+- 16 个核心工具：AST 符号导航、多文件模糊补丁、Shell/Python 执行、保留格式的 .docx/.xlsx 就地编辑
+- 安全机制：文件夹范围 L1–L4 护栏、sid 目录锁、undo 快照、回收站、托盘只读停止
+- 支持本地 stdio 客户端（Claude Desktop、Cursor、Gemini CLI、Codex CLI）
 
 ## 适用场景
 
-- 让网页版 Gemini 或 ChatGPT 读写本地代码库并运行脚本
-- 在对话中直接修改本地 Word/Excel 文件且保留格式
-- 复用现有网页订阅对本地电脑执行自动化任务，不购 API key
-- 通过 Claude Desktop/Cursor 等本地 stdio 客户端接入同一工具集
+- 让网页版 Gemini/ChatGPT 直接读写本地代码库并跑测试
+- 用既有订阅生成并验证本地 WebGL2 项目，不产生 API 费用
+- 在移动端或定时任务中操控家里 PC 上的文件与脚本
+- 通过 Claude Desktop/Cursor 等本地客户端以 stdio 方式使用本地工具
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L20: **WebAI2PC** (`cosmos-mcp`) is an open-source, self-hosted **Model Context Protocol (MCP)** server and local visual
-> L11:  Supported Protocol: MCP Streamable HTTP and OAuth 2.1
+> L53: |AI Host / Client|Official Account & Policy Requirement|WebAI2PC Endpoint|Capabilities Unlocked|
+> L58: |**Local `stdio` Clients (Claude Desktop, Cursor, Gemini CLI, Codex CLI)**|Any desktop OS with Python `3.10+` (`man
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5d2a43db3150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a2103aba37f7` · [字段定义](../../DATASET.md)*

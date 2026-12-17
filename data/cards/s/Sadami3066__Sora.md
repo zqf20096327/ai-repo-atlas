@@ -2,9 +2,9 @@
 
 ⭐ 82 · Kotlin · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Sadami3066/Sora) · [官网](https://sadami3066.github.io/Sora/zh/) · 个人维护 · 中文 README
 
-**跨 Android/桌面/自建 Relay 的本地优先个人 AI Agent**
+**跨手机/电脑/服务器的本地优先个人 Agent 网络**
 
-Sora 是一个本地优先的多设备个人 AI Agent 系统，覆盖 Android、Windows/macOS/Linux 桌面与无头 Linux 服务器。每个 Bot 维持单一连续会话，带独立 AGENTS.md、模型选择、MCP 服务器与记忆范围；支持跨设备群组 @ 路由与并行回复、桌面端每 Bot 工作台（文件预览、可接管的内嵌浏览器、远程 PTY 终端）、Android 端 proot Alpine 工作区与签名插件。对话存本地 JSONL，Memory v3 存本地 SQLite，无遥测；跨设备经自托管 Relay v2 桥接。
+Sora 是一个可安装在 Android、Windows/macOS/Linux、命令行与无界面 Host 上的多端个人 Agent：设备配对后共享同一份记忆，主入口 Sora 负责理解需求并把任务分派到各设备上的 Bot，Bot 有独立模型配置、工具权限与工作目录，多 Bot 可组建群组共享目录协作。数据存于本地 SQLite/JSONL，无账号体系与遥测；跨设备需自托管 Relay 中继。手机端可后台操作 App，桌面端可读写代码、跑终端、自动化浏览器；模型需自行填 API Key/OAuth 或接本地端点。暂无 iOS 版。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Sora 是一个本地优先的多设备个人 AI Agent 系统，覆盖 Android、
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每 Bot 独立会话、MCP 服务器、工具审批与记忆范围隔离
-- 跨设备群组：@ 路由、并行流式回复与定向定时器
-- 42+ 模型提供商接入，支持自定义 OpenAI 兼容与本地端点
-- 本地优先存储：JSONL 会话与 SQLite Memory v3，零遥测
+- 手机/桌面/服务器多端安装，配对后共享记忆并互派任务
+- Bot 群组共享工作目录协作，@ 定向触发并标注产物出处
+- 记忆存本地 SQLite，可查看、编辑、回退，可按 Bot 设权限
+- 内置 42 家模型服务商，支持 Ollama/LM Studio/vLLM 等 OpenAI 兼容本地端点
 
 ## 适用场景
 
-- 在手机与 PC 之间让多个 Bot 共处一个群组协作完成任务
-- 通过桌面工作台查看代码 diff 并随时接管 Agent 的浏览器操作
-- 用自托管 Relay 把手机、PC 与 GPU 服务器组成设备网格
+- 在手机上远程指挥电脑上的 Bot 改代码、跑测试
+- 把抓取、批处理、定时备份等长任务托管到服务器
+- 多 Bot 按前端/后端/测试分工协作一个代码项目
+- 一句话让手机 Bot 操作 App、记日程、整理本机文件
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `多智能体` `Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: ### Local-First Cross-Device Personal Super Agent
-> L28: Sora brings **Personal Memory**, **Coding & Workspace Execution**, and **Cross-Device Orchestration** into one loca
-> L101: - **42+ Model Providers.** Built-in API key and OAuth flows plus custom OpenAI-compatible and local model endpoint
+> L30: Sora 是一个本地优先的多端个人 Agent，可以直接装在你的手机、电脑和服务器上运行：
+> L40: |**Sora**|你的主入口，保存你的个人记忆，负责理解需求并把任务分派给对应的 Bot 或群组|
+> L46: - **真正动手干活**：不只是陪聊，而是能直接操作文件、终端、浏览器和手机 App。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `83d68af0bcad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cd285b539bc6` · [字段定义](../../DATASET.md)*

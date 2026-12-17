@@ -2,9 +2,9 @@
 
 ⭐ 95 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/hemekci/AIE640) · [官网](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · 组织维护
 
-**面向研究生的 LLM 实践课程资料库：覆盖 transformer 到微调部署**
+**面向研究生 LLM 实践课程的配套实验与作业仓库**
 
-Hacettepe 大学信息学研究所 14 周研究生课程 AIE640 的配套仓库，按《Hands-On Large Language Models》一书组织，提供章节 Jupyter notebook（含 Easy/Medium/Hard 分级任务与参考答案）、阅读笔记、课件与 4 次作业说明。每周含实验与练习，最终项目要求写成会议风格研究论文。笔记本可在 Google Colab（免费 GPU）运行，或本地 git clone 后用 pip 安装依赖运行；建议 T4 或更好的 CUDA GPU。
+Hacettepe University 信息研究所研究生课程 AIE640 的配套仓库，围绕 14 周 LLM 课程组织内容：章节 Jupyter 实验笔记本（含 Easy/Medium/Hard 分级练习与参考解答）、章节阅读笔记、讲义幻灯片与 4 次作业说明。课程以 O'Reilly《Hands-On Large Language Models》为主要教材，笔记本为该书代码的扩展版本。运行依赖 Python 环境与 GPU 资源（推荐 T4 或更好），笔记本各自在首单元格安装章节依赖；评分以项目与研究论文为主（占 70%）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hacettepe 大学信息学研究所 14 周研究生课程 AIE640 的配套仓库�
 
 ## 能力要点
 
-- 14 周课程覆盖 transformer、提示工程、RAG、微调与多模态
-- Lab-Notebooks 含分级任务（Easy/Medium/Hard）与参考答案
-- 提供章节阅读笔记（Markdown+PDF）与课件
-- 最终项目要求产出会议风格研究论文（含消融与评测协议）
+- 章节实验笔记本附 Easy/Medium/Hard 分级练习与参考解答
+- 内容覆盖 transformers、嵌入、prompt engineering、RAG、微调与多模态
+- 提供 Colab 与本地 venv 两种运行路径，笔记本自装章节依赖
+- 配套笔记、幻灯片与 4 份作业说明
 
 ## 适用场景
 
-- 作为研究生系统学习 LLM 原理与实践的课程材料
-- 跟随章节 notebook 完成分类、聚类、RAG、微调等练习
-- 参考其作业与项目要求设计自己的 LLM 课程
+- 跟读 14 周课程时逐章完成实践练习
+- 自学者按 RAG、微调、多模态等主题查阅对应章节笔记本
+- 准备 LLM 相关研究项目时参考作业与项目要求
 
 ## 场景标签
 
-`教程课程` `RAG` `微调` `提示工程` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L13: This graduate course provides a comprehensive and practical introduction to modern
-> L18: the O'Reilly book *"Hands-On Large Language Models"* by Jay Alammar and Maarten
-> L54: |`Lab-Notebooks/`|Chapter Jupyter notebooks, graded tasks (Easy / Medium / Hard) and worked solutions|
+> L45: - **Primary Textbook:** *"Hands-On Large Language Models"* by Jay Alammar and Maarten Grootendorst
+> L50: ## Repository Structure
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `053873b4a8f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `002369ccd83f` · [字段定义](../../DATASET.md)*

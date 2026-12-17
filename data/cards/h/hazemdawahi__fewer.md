@@ -2,9 +2,9 @@
 
 ⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
 
-**Claude Code 用户的 token 节省代理：同答少耗 86% tokens**
+**降低 Claude Code 长输出 token 消耗的本地 CLI 工具**
 
-以 Rust 编写的 CLI 代理（代理主题标签 rust），插入 Claude Code 的交互过程：预读用户提问、压缩长输出、把上下文逐字存入自有记忆供后续读取，并在 /clear 后携带上下文开新会话。提供 fewer analyze（token 用途画像）、tokens/memory/off/on/autlear 等管理命令，以及 Claude Code 插件形态（自动开新会话、工具描述裁剪）。支持 macOS/Linux/Windows，依赖 Claude Code，基准测试给出各模型下的 token 与费用对比数据。
+面向 Claude Code 用户的本地 CLI 工具：长输出（测试日志、文件、网页）以短版本进入聊天，全文保留在本机，Claude 需要时按需取回。机制包括短版本替换、预读消息中提到的文件、聊天重读达 80K token 后自动开启新会话、长运行助手交接给新助手以丢弃历史。自测基准在 GitHub 的 Linux/Windows 机器上跑 9 项任务，共 216 次运行并自动核对答案。提供 fewer tokens/analyze/memory 等命令及 1.3 版的十余个配置开关；依赖本机已安装 Claude Code。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 拦截并改写 Claude Code 会话，自称降低 86% token 消耗
-- 自带记忆存储：/clear 后新会话接续上下文
-- fewer analyze 提供 30 天 token 用途分解地图
-- 提供插件市场安装路径与自动 /clear 机制
+- 长输出以短版本进入聊天，全文留在本机可按需取回
+- 聊天重读 80K token 后自动转移到新会话接续上下文
+- 提供 fewer tokens/analyze 等命令统计与定位 token 消耗
+- 1.3 版提供十余个可选配置开关（remember/pick/safe_skills 等）
 
 ## 适用场景
 
-- 降低日常 Claude Code 编码会话的 token 消耗
-- 长会话中自动开新会话并保留上下文
-- 分析项目里 token 都花在哪些环节
+- 在 Claude Code 长会话中减少重复读入日志和文件消耗的 token
+- 统计并分析自己的 token 花在哪里
+- 为 README 生成基于自己实测节省量的 badge
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L17: ## What is Fewer?
-> L26:  Each time Claude replies, it reads your whole chat again. Fewer plugs into Claude Code: it reads ahead what you as
-> L91: Use Claude Code as usual, in any project: it uses Fewer by itself. These are for you:
+> L5:  Claude reads the short version of long outputs. The full text stays on your computer for when it needs more.
+> L78:  Without Fewer, a long output (a test run, a log, a file, a web page) goes into the chat in full, and Claude reads 
+> L89: Nothing to do: use Claude Code as usual, in any project. It uses Fewer by itself. These are for you:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a820d939498d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cf99a8e3aad4` · [字段定义](../../DATASET.md)*

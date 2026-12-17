@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/swarmauri/swarmauri-sdk) · [官网](https://swarmauri.com) · 组织维护
 
-**面向开发者的模块化 Python SDK：组合 agent、LLM、向量库等组件**
+**构建 AI agent 与 LLM 应用的模块化 Python SDK**
 
-由多个可独立安装的分发包组成的 monorepo SDK：swarmauri_core 提供接口契约，swarmauri_base 提供基类与组件注册，swarmauri_standard 提供标准组件，社区与插件包提供向量库、嵌入模型、解析器、签名、密钥管理、计费等组件族集成。应用通过命名空间导入与入口点发现已安装组件，自行负责提供商选择、凭据与部署。支持 Python 3.10–3.14，通过 uv/pip/poetry 安装。
+Swarmauri 是一个 monorepo 形式的 Python SDK，将组件契约与实现分离：swarmauri_core 提供接口，swarmauri_base 提供 Pydantic 基类与动态组件注册，swarmauri_standard 提供第一方标准组件，另有可独立安装的社区与插件包，覆盖 agents、LLM、embeddings、parsers、vector stores、signing、key providers、transports、middleware、billing 等组件族。通过命名空间导入与 entry point 声明实现插件发现。面向需要组合多种组件构建 Python 应用的开发者，本身不代管凭证与部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 接口与实现分离的命名空间包架构，组件通过入口点动态注册发现
+- 接口契约与实现分离的命名空间包架构（swarmauri_core / swarmauri_base / swarmauri_standard）
 - 组件族覆盖 agents、LLM、embeddings、parsers、vector stores、signing、billing 等
-- 分发包可独立安装（如 swarmauri_vectorstore_pinecone、swarmauri_signing_ed25519）
-- 支持 Python 3.10 至 3.14
+- 通过 pyproject entry points 声明实现插件发现与组件注册
+- 支持 Python 3.11–3.15，提供 uv/pip/poetry 安装方式
 
 ## 适用场景
 
-- 为 agent 应用组合多种 LLM、向量库与工具组件而不绑定单一提供商
-- 按 swarmauri_core 契约开发自定义组件并以插件包形式分发
-- 需要签名、密钥管理或计费等基础设施组件的项目集成
+- 组合 agent、工具与 vector store 构建类型化的 Python AI 应用
+- 为特定 provider 编写可插拔的组件包并接入命名空间发现
+- 按需安装单一组件族以保持依赖精简
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dfedafa36c51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e218bd21e745` · [字段定义](../../DATASET.md)*

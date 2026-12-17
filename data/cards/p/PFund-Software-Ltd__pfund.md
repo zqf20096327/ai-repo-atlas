@@ -2,15 +2,15 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
 
-**面向个人交易者的 ML 算法交易框架：回测到实盘一体**
+**面向交易者的算法交易框架：回测→训练→实盘→监控**
 
-Python 算法交易框架，覆盖向量化回测、事件驱动回测、模拟交易、实盘交易与机器学习训练工作流。支持以 DataFrame 为中心的交易流程，原生使用 ML 模型与特征工程，且与具体 ML 框架无关（ML-framework agnostic）；提供 LEGO 式策略/模型组合机制，切换回测与实盘只需改一行代码。支持股票（Interactive Brokers）与加密（Bybit、Binance 等）场所，当前多场所功能标注为进行中或待办。README 明确声明该库在 0.1.0 发布前不可用，且仅供教育与研究用途。
+pfund 是基于 Polars 的 Python 算法交易框架，覆盖向量化和事件驱动回测、模拟交易、实盘交易与机器学习训练工作流。核心机制包括 dataframe 为中心的交易流程、ML-framework agnostic 的模型训练（可用用户自选的框架）、LEGO 式策略与模型组合，以及改一行代码即可从回测切换到实盘。README 明确声明库尚未就绪（等待 0.1.0 版本发布），且仅供教育与研究用途，实盘使用风险自担。数据工作由姊妹库 PFeed 承担。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,24 @@ Python 算法交易框架，覆盖向量化回测、事件驱动回测、模拟�
 
 ## 能力要点
 
-- 向量化与事件驱动两种回测模式，支持 tick/秒/分钟级数据
-- ML-framework agnostic：可用自有框架训练模型并接入交易
-- LEGO 式策略与模型组合，策略可嵌套策略、模型可嵌套模型
-- 回测切换实盘仅需将 BacktestEngine 改为 TradeEngine
+- 支持向量化和事件驱动回测，覆盖 tick/秒/分钟等多分辨率数据
+- ML-framework agnostic：用自选框架训练机器学习模型
+- 改一行代码（BacktestEngine→TradeEngine）切换回测与实盘
+- LEGO 式策略/模型组合：策略可嵌套策略、模型可嵌套模型
 
 ## 适用场景
 
-- 回测并迭代开发量化交易策略后部署实盘
-- 在策略中接入机器学习模型并做超参数调优
-- 同时覆盖股票与加密货币的多场所交易
+- 对股票和加密货币策略做向量化原型回测与事件驱动回测
+- 在 TradFi/CeFi/DeFi 交易场所接入实盘交易
+- 为交易策略做参数训练与超参数调优
+- 把机器学习模型直接嵌入交易策略流程
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L20:  pfund is an open-source Python algorithmic trading framework
 > L31: PFund (/piː fʌnd/), which stands for "**Personal Fund**", is an **algo-trading framework** designed for using **mac
 > L36: - [x] Supports machine learning models, features, technical analysis indicators
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `661124cdf0da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `5e9619d37f3b` · [字段定义](../../DATASET.md)*

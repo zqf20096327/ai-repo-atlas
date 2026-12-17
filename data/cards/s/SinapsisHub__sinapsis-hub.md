@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SinapsisHub/sinapsis-hub) · [官网](https://sinapsis.tech/) · 组织维护
 
-**用统一契约组合模型/框架/API 的 AI 系统构建框架**
+**AI 生态统一契约框架：以可复用组件组合 AI 系统**
 
-Sinapsis 是一个 AI 系统组合框架：把模型、库、API 与自定义 Python 代码封装为可复用的 Template，再组合成 Agent，通过统一接口与共享数据模型互联，各组件可保持各自的依赖栈与执行环境。以 100+ 独立包构成 monorepo 生态，按需安装（如 sinapsis-doctr、sinapsis-openai），提供 CLI、Python、API、VS Code 等访问方式，UI 尚未发布，Cloud 托管平台提供隔离环境、分布式执行与部署能力。面向构建生产级 AI 系统的开发者。
+Sinapsis 提供一个统一的计算契约，将模型、框架、API、数据与自定义 Python 代码封装为可复用 Template，并组合为 Agent，允许不同依赖栈与执行环境共存于同一系统。核心机制是计算与执行分离：本地开发后可选择并发、多进程、远程或分布式执行策略。生态含 100+ 独立包，通过 CLI 安装所需的包（如 sinapsis-openai、sinapsis-doctr），需 Python 3.13+，另提供尚在开发中的 UI 与托管云服务 Sinapsis Cloud。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Sinapsis 是一个 AI 系统组合框架：把模型、库、API 与自定义 Py
 
 ## 能力要点
 
-- Template/Agent 模型：组件组合、统一契约、计算与执行分离
-- 100+ 独立包生态，按需安装，各包独立依赖与版本
-- 同一 Agent 模型可通过 Python/CLI/UI/VS Code/API 访问
-- Sinapsis Cloud 提供隔离环境、分布式执行与托管部署
+- Template/Agent 组件模型：统一接口与共享数据模型组合异构技术
+- 计算与执行分离，支持并发、多进程、远程与分布式负载
+- 100+ 独立包生态，按需安装，各自维护依赖与发布周期
+- 提供 Agent Skills 与可选 MCP server，供 AI 编码助手构建与调试
 
 ## 适用场景
 
-- 组合 OCR、目标检测等 CV 模型与数据处理构建流水线
-- 组合 OpenAI/Anthropic 等模型与自定义逻辑构建 agent 工作流
-- 在本地开发后将 Agent 分布式部署到自有基础设施或云
+- 将不同依赖栈的模型与 API 组合成一条 AI 工作流
+- 构建 OCR、目标检测、语音转写等视觉/语音处理管线
+- 本地开发后切换到远程或分布式执行而无需改代码
 
 ## 场景标签
 
-`Agent 框架` `OCR` `目标检测` · 领域:Agent 开发
+`Agent 框架` `OCR` `目标检测` `语音识别` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: A single contract for the AI ecosystem.
 > L14: Compose and build AI systems from reusable components. Combine models, frameworks, APIs, data, and custom code thro
-> L160: - AI agents and workflows — Compose models, APIs and custom Python logic into real-time or event-driven applicatio
-> L197: **No forced model provider. No single required runtime.**
+> L191: Package capabilities as reusable **Templates**. Combine them into **Agents**, reuse them across applications, and 
+> L209: A Template can run a model, call an API, train a network, process an image, query a database, wrap an existing lib
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9d23ef2025d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `76b9fac2482c` · [字段定义](../../DATASET.md)*

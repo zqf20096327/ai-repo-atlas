@@ -2,9 +2,9 @@
 
 ⭐ 110 · JavaScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/QuantiusBenignus/blurt) · [官网](https://extensions.gnome.org/extension/6742/blurt/) · 个人维护
 
-**GNOME Shell 离线语音转文字输入扩展**
+**Linux GNOME 离线语音转文字输入扩展，基于 whisper.cpp**
 
-基于 whisper.cpp 的 GNOME Shell 扩展，通过快捷键或点击顶栏图标触发录音，用 sox 以 16kHz 采集语音，交给本地 whisper.cpp（whisper-cli/whisper-server）、远程 whisper.cpp 服务器或 whisperfile（llamafile 便携可执行文件）转写，结果经清理格式化后送入 X11/Wayland 剪贴板或 PRIMARY selection，可在任意可编辑字段粘贴。支持 GNOME Shell 49 及以下版本，可从 GNOME 扩展网站一键安装或手动克隆安装，需自行配置 wsi 编排脚本与推理引擎。
+GNOME Shell 扩展，通过快捷键或顶栏图标触发录音，用 whisper.cpp 将语音片段离线转录为文本并送入剪贴板/PRIMARY 选择，可在任意可编辑字段输入。支持三种推理路径：本地 whisper-cli、whisper.cpp 服务器、或 llamafile 项目的 whisperfile 单文件可执行。依赖 sox 录音、xsel/wl-copy 写剪贴板；提供 wsi 脚本内的配置块设定模型路径与服务器地址，支持多语言转录。适用于 GNOME 46–49 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地 whisper.cpp / whisper.cpp 服务器 / whisperfile 三种转写通道
-- 快捷键或图标点击启停，结果送剪贴板可在任意输入框粘贴
-- whisper 多语言模型支持，可固定语言代码
-- 自动粘贴可用 xdotool 实现
+- 离线语音转文字，文本送入剪贴板，支持 X11 与 Wayland
+- 三种推理方式：本地 whisper-cli、whisper.cpp 服务器、whisperfile
+- 快捷键/鼠标触发录音与停止，图标颜色显示状态
+- whisper 多语言转录，可经 -l 参数固定语言
 
 ## 适用场景
 
-- 在 Linux 桌面任意应用中用语音输入文字
-- 离线（不联网）语音听写与听写式录入
-- 远程服务器统一承载 whisper.cpp 推理的听写工作流
+- 在 Linux 任意文本框中用语音输入文字
+- 无网络环境下进行离线语音听写
+- 通过 whisper.cpp 服务器加速转录
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **Blurt** is a simple Gnome shell extension based on the command line utility NoteWhispers, which itself, is built a
-> L19: When Blurt is enabled (indicated with &#x1E04; in the top bar), one can input text from speech into any editable fi
+> L19: When Blurt is enabled (indicated with a̞ in the top bar), one can input text from speech into any editable field (s
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `19c201021649` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9d4ecab14f6b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # pi-infected/tokenade
 
-⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 组织维护
+⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 个人维护
 
-**本地压缩 AI 编程 agent 的 token 消耗，自动折叠冗余输出**
+**本地压缩 AI 编码代理 token 消耗的 Rust CLI 工具**
 
-Tokenade 是一个 Rust 单二进制工具，部署在编程 agent（Claude Code、Codex、Cursor、Copilot CLI 等）与模型之间，在计费前剥离构建日志、整文件读取、冗长 MCP 载荷与重复上下文，并保留可按需还原的哈希引用。通过 hooks、插件或本地 LLM 代理通道接入受支持的 agent，提供命令压缩、读取去重、代码智能查询、MCP 包装、文档/媒体转文本、密钥脱敏与本地节省统计仪表盘。npm 提供预编译二进制，也可从源码用 cargo 构建。
+单一 Rust 二进制，插在编码代理（Claude Code、Codex、Cursor、Copilot CLI 等）与模型之间，在计费前剥离模型不需要的内容：折叠冗长的测试/构建日志、去重重复读取、包装 MCP 服务器压缩大结果、把网页转成紧凑 Markdown，并将 PDF/Office/音视频转文本。每个折叠带哈希，可用 expand-ref 还原原文。通过 `tokenade install` 自动探测本机代理并按 hooks/插件/本地代理等方式接入，节省账本与仪表盘留在本机。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Tokenade 是一个 Rust 单二进制工具，部署在编程 agent（Claude Code
 
 ## 能力要点
 
-- 命令输出压缩与读取去重，折叠内容带哈希可完整还原
-- 通过 hooks/插件/本地 LLM 代理三种通道接入多种编程 agent
-- 支持 PDF/Office/音视频/图片转文本（whisper、tesseract 可选）
-- 节省账本与仪表盘留在本地，自动更新带签名校验
+- 命令输出折叠、读取去重与 prompt-cache 感知压缩
+- MCP 服务器包装与传输中大结果压缩
+- 秘密凭据从日志/缓存/折叠内容中清除
+- 支持本地 whisper/tesseract 时提供音视频转录与 OCR
 
 ## 适用场景
 
-- 降低长时间 agent 编程会话的 token 账单
-- 让 agent 少读整文件、多定位关键代码片段
-- 审计与还原被压缩的 agent 上下文内容
+- 降低长会话下编码代理的 token 账单
+- 让代理少读整文件、用 map/skeleton 定位代码
+- 把 PDF/音视频等文档转为代理可用的文本
+- 审计本机代理接入与节省情况（dashboard/gain）
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bbd690b355c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4be7d8a754eb` · [字段定义](../../DATASET.md)*

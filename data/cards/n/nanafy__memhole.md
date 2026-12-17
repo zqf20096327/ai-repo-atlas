@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
 
-**为多个编码 agent 提供本地共享聊天记忆的检索层**
+**为编码 agent 提供本地化聊天记忆索引与跨工具检索**
 
-memhole 在本机自动保存 Claude Code、Codex、Antigravity、pi、opencode 等编码 agent 的每段聊天并建立索引，任一 agent 可通过 MCP 按语义与精确词检索全部历史，回答附原文与日期。无需账号与 API key，首次启动下载模型并索引已有聊天；支持接入 Obsidian/笔记文件夹与自建同步服务器。安装通过 claude/codex 插件市场完成，需 Node 22+。许可对 100+ 人或百万美元营收以上公司收费。
+memhole 是一个编码 agent 的本地记忆层：将用户与 Claude Code、Codex、Antigravity、pi、opencode 等工具的原始对话在本地索引（非 LLM 摘要），任何接入的 agent 可通过 MCP 搜索同一数据库。机制包括混合检索（语义+关键词）、按时间戳排列决策、会话开场时间线、重复提问转为规则/技能，并自报 LongMemEval-S 基准成绩。安装需 Node 22+，首次启动下载本地模型，本地运行无需账号与 API key。许可为个人/小公司/学校/慈善免费，大公司另有条款。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ memhole 在本机自动保存 Claude Code、Codex、Antigravity、pi、opencode 
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@ memhole 在本机自动保存 Claude Code、Codex、Antigravity、pi、opencode 
 
 ## 能力要点
 
-- 自动保存并索引所有 agent 的聊天，支持语义与精确词混合检索
-- Claude Code、Codex、Antigravity、pi、opencode 共享同一份记忆
-- 任何支持 MCP 的 agent 均可接入检索
-- 全本地索引，无账号、无 API key，支持自建同步服务器
+- 本地索引原始对话（非 LLM 摘要），检索结果带日期与原文
+- 多个编码 agent 与 MCP 客户端共享同一本地记忆库
+- 混合检索：按含义与精确关键词同时匹配
+- 自托管 sync server 可跨机器同步聊天记录
 
 ## 适用场景
 
-- 隔周回到项目时询问上次进行到哪里
-- 跨 agent 查询此前在 Codex 里做过的决定
-- 长聊天被压缩后找回被摘要丢弃的上下文
+- 隔了一周回来让 agent 接续上次进度
+- 在 Codex 里修的 bug 到 Claude Code 里提问
+- 新会话丢失上下文时找回被摘要丢弃的搜索结果
+- 把反复口头要求沉淀为规则或技能
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16:  memhole saves every chat by itself, on your machine, and lets every agent search all of it.
-> L66:  it in Codex, ask in Claude Code. Any other agent that speaks MCP can search it too. Agents
+> L14:  memhole indexes your chats locally as the original conversations, not LLM-written summaries. When a summary drops 
+> L167: 2. **Works across all your agents.** Claude Code's files only have Claude Code chats in them. memhole indexes
+> L169:  about it in Claude Code. Any MCP client can search it too. Agents
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f12d279347f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `81b88dbe0a20` · [字段定义](../../DATASET.md)*

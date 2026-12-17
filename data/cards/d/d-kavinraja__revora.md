@@ -2,15 +2,15 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
-**自托管的整仓库索引 AI 代码审查平台**
+**自托管的 PR AI 代码审查平台：整仓索引后生成并核验评审意见**
 
-Revora 是一个开源、自托管的 AI 代码审查平台：在每次 pull request 时克隆仓库，构建整仓库索引（8 类代码图谱与仓库智能分析），检索与 diff 相关的文件并压缩进预算化提示词，再调用用户配置的 LLM 产出审查意见；发布前由验证引擎对照代码复核发现项，去重并排序。架构为 FastAPI 后端 + Next.js 前端 + PostgreSQL，经 GitHub App 接收 webhook。自带聊天工作区、kLLM 本地推理管理、管理后台。要求 BYO API key，无托管配额。
+Revora 是 MIT 许可的开源自托管代码审查平台，面向需要 GitHub PR 自动评审的开发者/团队。核心机制：每次 PR 时克隆仓库，构建含 8 种代码图（import/call/module/file/API/config/DB/test）与 17 种仓库智能检测器的索引，检索 diff 相关文件并按 token 预算压缩成提示词，再调用用户自配的 LLM 生成发现；验证引擎对模型输出逐条对照代码复核，去幻觉、去重、按严重度排序后才发布到 PR。支持 BYOK 多提供商路由、本地 kLLM 推理、AI 聊天工作区与管理控制台。Docker Compose 或 no-Docker 启动器两种运行方式，默认本地 SQLite 存储。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@ Revora 是一个开源、自托管的 AI 代码审查平台：在每次 pull req
 
 ## 能力要点
 
-- 每次 PR 构建整仓库索引与 8 类代码图谱，再检索 diff 相关上下文
-- 验证引擎在发布前对照代码复核模型发现项
-- BYOK 多供应商路由（LiteLLM），key 加密存储且执行上下文不可变
-- Docker Compose 自托管，数据存于自有 PostgreSQL
+- 整仓索引：8 种代码图 + 17 类仓库智能分析，检索 diff 相关上下文
+- 验证引擎复核 AI 发现，去幻觉、去重、按严重度排序后发布
+- BYOK 多提供商：Gemini/OpenAI/Claude/DeepSeek/Groq/NVIDIA NIM/OpenRouter/Cohere/Mistral/xAI/Ollama 经 LiteLLM 路由，支持 OpenAI 兼容自定义 base_url
+- kLLM 本地推理为默认路径，kLLM Cloud 为可选中继
 
 ## 适用场景
 
-- 自托管替代托管型审查 bot，保留数据与模型选择权
-- 让 PR 审查意见基于仓库全量上下文而非仅 diff
-- 团队为不同仓库配置不同供应商与模型路由
+- 给自己的 GitHub 仓库配置自动化 PR 代码审查
+- 本地模式下审查本地 checkout 的代码而不接入 GitHub
+- 自托管并保留全部数据，使用自己的 API key 与模型配置
 
 ## 场景标签
 
-`代码审查` `模型网关` · 领域:Agent 开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Self-hosted AI code review that indexes your whole repo before commenting on your PR.
-> L30: Most AI review bots see only the diff. Revora is built around the idea that useful review
+> L3:  Self-hosted AI code review that indexes your whole repo before commenting on your PR.
+> L36: Revora is **self-hosted** and **bring-your-own-key**: you run the stack (Docker Compose or the
+> L65: - **Bring your own key** across Gemini, OpenAI, Claude, DeepSeek, Groq, NVIDIA NIM, OpenRouter, Cohere, Mistral, xA
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eefea9cb2d9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6c617f41edc7` · [字段定义](../../DATASET.md)*

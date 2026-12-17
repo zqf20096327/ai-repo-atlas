@@ -1,16 +1,16 @@
 # TowayWorld/tostore
 
-⭐ 77 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护
+⭐ 77 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护 · 中文 README
 
-**面向 RAG/Agent 的跨平台统一数据引擎：向量、KV、SQL、全文检索一体**
+**面向端边云的 Dart/Flutter 多模型数据引擎，支撑 RAG 与 Agent 存储**
 
-以纯 Dart SDK 发布的嵌入式数据引擎，统一关系表、KV、稠密/稀疏向量与文本四种数据模型，内置 BM25 全文、向量检索、神经稀疏检索及多路召回融合（加权/RRF）。提供三种模式：KV、结构化表、内存模式；支持运行时声明式 schema 演进、JOIN、聚合、TTL、FIFO/LRU 淘汰、事务、多空间隔离与静态加密（ChaCha20-Poly1305/AES-256-GCM）。架构上含 Self-Routing 分布式节点与多种分布式主键算法，可从本地嵌入式扩展为多节点集群。经由 pub.dev 以 `tostore` 包分发。
+纯 Dart 实现的嵌入式数据引擎，统一关系表、KV、稠密向量、神经稀疏向量与文本五类数据模型，内置 BM25 全文检索、向量检索与多路混合召回（加权/RRF）。支持声明式 schema 在线变更、自路由分布式节点、ACID 事务、JOIN、表级 TTL、FIFO/LRU 容量淘汰、ChaCha20-Poly1305 与 AES-256-GCM 静态加密。可作本地嵌入式库使用，也可扩展为云边多节点集群；README 中其数据能力面向 LLM 应用、RAG、Agent 短长期记忆等场景，本身不执行模型推理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单引擎统一关系表、KV、稠密/稀疏向量与文本，BM25+向量+稀疏检索一条链
-- 纯 Dart SDK 无原生二进制，统一移动/桌面/服务器/Web (Wasm/IndexedDB) API
-- 声明式 schema 在线变更、键轮换与数据重构不停服
-- Self-Routing 分布式节点架构与 timestampBased 等分布式主键算法
+- 统一存储关系表/KV/稠密向量/稀疏向量/文本，单一查询链完成 BM25+向量+稀疏混合检索
+- 声明式 schema 在线变更、键轮换与大规模重构不停服
+- Self-Routing 分布式节点架构，弹性水平扩展，多种分布式主键算法
+- 纯 Dart SDK 无原生二进制，覆盖移动/桌面/服务器/Web (Wasm/IndexedDB)
 
 ## 适用场景
 
-- 为 RAG 和本地知识库存储与混合检索向量及文本数据
-- 为 Agent 提供长期记忆存储与多租户数据隔离
-- 移动/桌面应用的嵌入式离线优先数据库
-- 用内存模式做 TTL/LRU 缓存与全局状态管理
+- 为 RAG 与本地知识库提供混合检索的数据底座
+- 管理 Agent 的短期/长期记忆与多租户数据隔离
+- Flutter 应用离线加密存储与响应式 UI 刷新
+- 从本地嵌入式库演进为云边协同的多节点集群
 
 ## 场景标签
 
-`RAG` `向量数据库` · 领域:知识与检索
+`向量数据库` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L33: ToStore is a next-generation data engine for the AGI era, covering local, edge, and cloud scenarios with a unified 
+> L37: As immersive open worlds, mixed reality, and always-on companion agents move into production, computing extends to 
 > L53:  - Unified API across mobile, desktop, server, and Web (Wasm / IndexedDB)
 > L59:  - BM25 full-text search, vector search, and neural sparse retrieval on one chain
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7b91d56f1a15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0457899ac385` · [字段定义](../../DATASET.md)*

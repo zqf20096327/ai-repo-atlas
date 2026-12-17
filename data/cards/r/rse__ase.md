@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
 
-**面向软件开发者的 Claude Code agentic 技能与工具集**
+**为软件开发者在 Claude Code 中提供工程化 agent 技能工具包**
 
-Agentic Software Engineering (ASE) 是一个开源配套工具包，将 agentic AI coding 与传统软件工程方法结合，主要面向 Anthropic Claude Code，并以减少支持的方式兼容 GitHub Copilot CLI 与 OpenAI Codex CLI（通过 ASE_TOOL 环境变量切换）。它提供 65 个 agent skills、hooks、sub-agents、一个 MCP 服务和带任务存储/任务看板/自治 agent 的 CLI，覆盖计划管理、代码分析、文档处理、变更审查、规格编辑等开发流程环节，强调 Human-in-the-Loop。
+面向软件开发者与架构师的开源工具包，将 agentic AI 编码与传统软件工程方法结合，主要运行于 Anthropic Claude Code，次要支持 GitHub Copilot CLI 与 OpenAI Codex CLI。包含 65 个 agent skills、hooks、sub-agents、一个 MCP 服务和 CLI（含任务存储、任务看板与自主 agent）。功能覆盖任务规划、代码分析、文档处理、规格管理、变更集拆分与评审等，强调 Human-in-the-Loop，自主 agent 为可选补充。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Agentic Software Engineering (ASE) 是一个开源配套工具包，将 agentic 
 
 ## 能力要点
 
-- 提供 65 个 agent skills、hooks、sub-agents 与 MCP 服务
-- 带任务存储、任务看板与自治 agent 的命令行界面（CLI）
-- 主支持 Claude Code，次支持 GitHub Copilot CLI 与 OpenAI Codex CLI
-- 提供计划/任务驱动的多步操作流程，保留 Human-in-the-Loop 机制
+- 65 个 agent skills、hooks、sub-agents 及 MCP 服务
+- CLI 提供任务存储、看板与自主 agent
+- 覆盖计划、实现、证明、集成的任务全生命周期命令
+- 主要面向 Claude Code，可通过环境变量切换到 Copilot CLI / Codex CLI
 
 ## 适用场景
 
-- 在 Claude Code 会话中使用结构化的计划/任务流程管理开发任务
-- 对代码进行词法与逻辑分析、漏洞排查（CVE triage）
-- 自动生成变更日志、审查 Git 变更、拆分大型变更集
-- 生成与同步 SpecBook 规格文档并导出为 HTML/PDF
+- 在 Claude Code 会话中进行结构化的计划驱动的任务实现
+- 对代码做词汇与逻辑分析、漏洞排查
+- 自动生成 CHANGELOG、AGENTS.md 与规格文档导出
+- 拆分、评审与分批提交大型变更集
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Agentic Software Engineering (ASE) 是一个开源配套工具包，将 agentic 
 
 ## 证据(README 行号)
 
-> L19: in the software development tool [Anthropic Claude
 > L24: **ASE** ships with 65 agent skills, agent hooks, agent sub-agents, an
-> L26: (CLI) with a task store, task boards, and autonomous agents, incorporating
+> L57: > **TOOL SUPPORT FOCUS**: The primary focus of **ASE** is on the Agentic AI Coding tool [*Claude
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `dd532603f778` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d63731b86d4d` · [字段定义](../../DATASET.md)*

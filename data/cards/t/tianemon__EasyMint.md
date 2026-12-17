@@ -2,9 +2,9 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tianemon/EasyMint) · [官网](https://tianemon.github.io/EasyMint/) · 个人维护 · 中文 README
 
-**面向非技术用户的桌面 AI 编程工作台**
+**面向非技术用户的桌面 AI 编程工作台与可自部署个人 Agent**
 
-基于 Electron 的桌面 AI 编程平台，内置 Pi Coding Agent 引擎，覆盖 macOS/Windows/Linux。用户通过四步表单（基本信息、功能清单、视觉方向、交付偏好）把模糊想法转成项目约束，再由 Mint 多 Agent 分工（项目经理/编码/验收）推进原型与实现。提供三档权限（只读/标准/完全访问）、沙盒执行、本地数据存储、手机端局域网配对、记忆与定时任务。支持多供应商模型预设与自定义兼容接口，模型调用按供应商计费。安装包未经 Apple 签名公证，macOS 需手动放行。
+EasyMint 是基于 Electron 的开源 AI 编程工作台，内置 Pi Agent（pi-coding-agent），支持创建项目、试用可点击原型、查看每轮代码差异、运行测试，并可打开已有目录继续开发。配套 MiBo：可自部署的个人 Super Agent，支持后台定时派单、在已授权 Windows 电脑上执行任务、与 EasyMint 配对连接，并提供安卓端聊天。桌面端提供 macOS/Windows/Linux 安装包，MiBo 可部署到自有云服务器并接入所选模型供应商。项目 MIT 许可，模型与服务器费用由第三方各自计费。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四步项目定义表单把模糊想法转成可讨论的项目约束
-- Mint/Builder/Evaluator 多 Agent 分工与类型化子 Agent 委派
-- 三档权限与系统沙盒（Seatbelt/bubblewrap/MXC）执行前判定
-- 自动发现并复用 Claude Code、Codex、GitHub Agent Skills 生态
+- 图形化 AI 编程流程：描述想法→原型→实现→查看代码差异
+- MiBo 可自部署到云服务器或局域网主机，支持后台定时派单
+- 安卓端扫码连接 MiBo 主机，聊天、收文件、处理待办
+- 本地保存项目文件与会话，开发会话可选只读/标准/完全访问三级权限
 
 ## 适用场景
 
-- 不会写代码的人通过对话和表单做出自己的小产品
-- 开发者把它作为日常多 Agent 编程工作台
-- 界面项目先试用 HTML 原型再确认正式实现
-- 手机扫码在局域网内查看和推进电脑上的开发会话
+- 不会写代码，想用 AI 做出自己的项目
+- 在内网或自有服务器部署 AI Agent 接入团队模型
+- 在手机上连接家里的 Agent 主机，远程派单和收结果
+- 用自有云服务器和 DeepSeek API 替代海外助手订阅
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L18: 说出你想做什么，与 Mint 一起明确功能，在同一个桌面工作台里推进设计、开发与验收。需要原型的界面项目，可以先选择视觉方向、试用可交互页面，再确认正式实现。
-> L20: EasyMint 内置 Pi Coding Agent 编程引擎，支持 macOS、Windows 和 Linux：新手可以通过项目引导逐步推进，开发者可以把它作为日常的多 Agent 编程工作台。
-> L218: 内置 **Anthropic、OpenAI、OpenAI Codex、GitHub Copilot、OpenRouter、DeepSeek、智谱 GLM（Z.AI）、Kimi、MiniMax、Qwen、小米 MiMo、xAI、G
+> L7:  开源 AI 编程工作台，以及可以自部署的个人 Super Agent。
+> L18: - **做一个自己的项目。** 用 EasyMint 说清想法、试用可点击的原型，再让 Mint 实现。已有项目也能直接打开，继续开发、运行测试、查看每轮代码改动。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2355be2d0dfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b2fbb41ff3c` · [字段定义](../../DATASET.md)*

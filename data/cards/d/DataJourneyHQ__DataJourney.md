@@ -2,15 +2,15 @@
 
 ⭐ 94 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DataJourneyHQ/DataJourney) · [官网](https://datajourneyhq.com/) · 组织维护
 
-**教开发者组装 AI 数据产品的开源学习工具包**
+**开源 AI 与数据系统设计的教学环境与工作流工具包**
 
-DataJourney 是一个 design-first 的开源工具包，用于学习如何将数据与 AI 组装成可用的数据产品。每个工作流都是 Pixi 任务，配有 DJ_explain CLI 提供的纯语言说明（摘要、前置条件、预期输出、常见错误）。工作流覆盖数据编目、profiling、RAG 检索（ChromaDB）、LLM 分析、FastHTML/Flask/Panel 界面、Dagster 编排与 LLM 评测。基础工作流无需凭证即可运行；模型调用类工作流需配置 GitHub Models 或 Hugging Face token。
+DataJourney 将数据与 AI 系统设计组织为一系列可运行的工作流：数据发现、画像、检索、模型分析、界面、评估与打包，每个工作流对应一个 Pixi 任务并配有说明层（JSON 目录驱动的 DJ_explain CLI）。面向想理解 AI 与数据系统设计的学习者和贡献者。模型相关工作流需 GITHUB_TOKEN 或 HF_TOKEN 调用托管模型；其余基础工作流无需凭证即可运行，环境与依赖由 Pixi 统一管理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ DataJourney 是一个 design-first 的开源工具包，用于学习如何将数
 
 ## 能力要点
 
-- 每个工作流是一个 Pixi 任务，DJ_explain CLI 基于 JSON 目录提供纯语言说明
-- RAG 路径演示 prepare context → retrieve → reason → explainable 流程，每次运行在内存中构建向量库
-- 分层设计（Base/Tooling/Maintenance/Abstraction）覆盖数据、检索、界面、编排与评测
-- 基础工作流无需凭证，AI 工作流通过 GitHub Models / Hugging Face token 调用托管模型
+- 每个工作流是 Pixi 任务，说明层记录用途、前置条件、常见错误与下一步
+- AI-first 路径覆盖准备上下文→检索→有依据推理→可解释（ChromaDB、RAG、prompt 增强）
+- DJ_explain CLI 由单个 JSON 目录驱动，贡献者无需改工作流代码即可改进文档
+- 分层设计：Base/Tooling/Maintenance/Abstraction 四层叠加
 
 ## 适用场景
 
-- 学习数据、AI 与打包如何组合成一个可用系统
-- 按工作流目录运行 RAG、语义检索、LLM 分析等可复现示例
-- 通过改进工作流说明层完成首次开源贡献
+- 通过可运行示例学习 AI 与数据系统的端到端设计
+- 按类别浏览并运行 RAG、LLM 分析、翻译等工作流
+- 为教学或团队培训搭建带解释层的数据工作流环境
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L20: DataJourney is a design-first open-source toolkit for learning how to assemble AI-powered data products.
-> L26: - a learning environment for understanding AI and data system design
+> L23: - a learning environment for understanding AI and data system design
+> L92: Then follow the AI-first path, which shows the core design idea: **prepare context → retrieve → reason over grounde
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ca6a6cbfc31d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ed58f134dcfa` · [字段定义](../../DATASET.md)*

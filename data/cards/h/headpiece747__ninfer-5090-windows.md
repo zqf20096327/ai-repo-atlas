@@ -2,15 +2,15 @@
 
 ⭐ 96 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/headpiece747/ninfer-5090-windows) · 个人维护
 
-**RTX 5090 专用的 Windows 原生本地 LLM 推理引擎**
+**面向 RTX 5090 的本地 LLM 推理引擎 Windows 原生移植**
 
-NInfer 引擎的 Windows 原生移植版，用 MSVC 与 CUDA 13.3 在 Windows 11 x64 上编译，不依赖 WSL2 或 Docker。通过本地 CLI 或 OpenAI-/Anthropic 兼容 HTTP API 运行文本、图像、视频输入；单 GPU、单常驻模型，支持 262,144 上下文与 DFlash2/MTP 投机解码。随附 8 个针对 Qwen3.8-27B 四条 nvfp4 产物线的启动器，发布页提供压缩包下载，也可经 build_windows.bat 一键源码构建。限制：仅支持 RTX 5090（sm_120a），仅接受 v3 容器格式。
+NInfer 引擎（C++/CUDA）的 Windows 原生移植版，在 Windows 11 x64 上用 MSVC 与 CUDA 13.3 编译，无需 WSL2 或 Docker。通过本地 CLI 或 OpenAI/Anthropic 兼容 HTTP API 运行文本、图像、视频提示，单 GPU 单常驻模型，支持 Qwen3.8-27B 的五类 nvfp4 量化产物与 DFlash2/MTP 投机解码，全部 8 个启动器支持视觉与 262,144 token 上下文。模型不预构建下载，由脚本按固定版本拉取源权重并用自带转换器本地生成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ NInfer 引擎的 Windows 原生移植版，用 MSVC 与 CUDA 13.3 在 Windows 11
 
 ## 能力要点
 
-- 8 个预置启动器覆盖 Qwen3.8-27B 的五条 nvfp4 产物线
-- 支持 DFlash2 与 MTP 投机解码及全 262,144 上下文的视觉输入
-- OpenAI-/Anthropic 兼容 HTTP API 与本地 CLI 两种运行方式
-- 提供 build_windows.bat 一键自动构建（自动下载 FFmpeg/libjpeg-turbo）
+- OpenAI/Anthropic 兼容 HTTP API 与本地 CLI 两种运行方式
+- 五类 nvfp4 量化 Qwen3.8-27B 产物，8 个预配置启动器
+- DFlash2/MTP 投机解码，262,144 token 上下文与视觉输入
+- v3 产物支持前缀 KV 复用与资源感知调度
 
 ## 适用场景
 
-- 在 RTX 5090 上本地运行 Qwen3.8-27B 的多模态推理
-- 通过 OpenAI 兼容 API 在本机搭建推理服务
-- 复用前缀 checkpoint 加速长上下文重复请求
+- 在 RTX 5090 单卡上本地部署 Qwen3.8-27B 推理服务
+- 需要长上下文（262,144）与图像/视频输入的本地推理
+- 通过 OpenAI 兼容 API 为本地应用接入模型输出
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: Docker. It runs text, image, and video prompts through a local CLI or OpenAI-/Anthropic-compatible
-> L91: - Windows 11 x64 and an NVIDIA GeForce RTX 5090 (`sm_120a`);
+> L8: HTTP APIs. The runtime is deliberately specialized: one GPU, one resident model, and a configurable
+> L87: Upstream builds on 64-bit Linux only. This tree carries a Windows layer that compiles the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5f72aee1464d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `73f1786c1df4` · [字段定义](../../DATASET.md)*

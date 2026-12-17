@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
 
-**Python/YAML 构建与运行 AI agent 的框架与终端客户端**
+**将任意 AI 模型变为 CLI 助手的 Python agent 框架**
 
-由 Domyn 团队维护的 Python agent 框架：可用 Python 库或 YAML 配置定义 agent，配备工具、多 agent 协作与人工审批机制；同时提供 `domyn run` 终端 agent，含设置向导、会话保存与恢复、上下文压缩。模型侧支持 vLLM、OpenAI、Anthropic、Cerebras、OpenRouter 及任意 OpenAI 兼容端点。可选扩展集成 OpenTelemetry tracing、LangChain、LangGraph、Slack、Telegram 与本地语音转文字。安装方式包括安装脚本、uv、pip。
+Domyn Agents 是开源 AI agent 框架与终端助手：将模型接入本地 CLI，执行代码、自动化任务和多步骤工作流。命令默认在容器中隔离运行，写文件和执行命令前请求用户批准。模型侧支持多后端（vLLM、OpenAI、Anthropic 等 OpenAI 兼容端点），工具侧支持 Python 函数与远程 MCP 服务器。既可作为 PyPI 上的终端命令使用，也可作为 Python 库或用 YAML 定义构建自有 agent，支持多 agent 协作、SKILL.md 技能、持久记忆与会话恢复。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Python 或 YAML 定义 agent，支持工具、多 agent 交接与人工审批
-- 支持 vLLM、OpenAI、Anthropic、Cerebras、OpenRouter 及 OpenAI 兼容端点
-- 终端 agent 提供设置向导、会话恢复与上下文压缩
-- SKILL.md 技能文件与 SOUL.md/AGENTS.md 常驻指令
+- 终端 agent：本地执行命令，容器隔离并带分级批准机制
+- 模型无关：vLLM、OpenAI、Anthropic、Cerebras、OpenRouter 及 OpenAI 兼容端点
+- 完整框架：Python/YAML 定义 agent，支持多 agent、hooks、SKILL.md 技能与持久记忆
+- 可选集成 extras：OpenTelemetry tracing、langchain、langgraph、Slack、Telegram、Kafka、本地语音转文本
 
 ## 适用场景
 
-- 在终端里以对话方式让 agent 读写项目文件并执行命令
-- 用 Python/YAML 构建自定义多 agent 工作流
-- 接入自有 vLLM 端点运行 agent
+- 在终端用自然语言驱动 AI 助手完成编码与自动化任务
+- 在 Python 应用中构建带审批规则的自有 agent
+- 为无原生工具调用的端点搭建 prompt 协议的 agent
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Build AI agents in Python or YAML, run them on any model, and work with them from the terminal.
-> L16: Domyn Agents also allows to build your own agents. Define them with the Python library or a YAML config, give them 
+> L58: With pip, run `pip install "domyn[cli]"`. Agents import from `domyn.agents` (`from domyn.agents import Agent, Runne
+> L72: Besides the CLI, Domyn Agents is a full framework. You can build your own agents in Python or YAML, with your own t
+> L76: - **Any model**: vLLM, OpenAI, Anthropic, Cerebras, OpenRouter or any OpenAI-compatible endpoint, with native tool 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e30b56875e56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2825b9ccc039` · [字段定义](../../DATASET.md)*

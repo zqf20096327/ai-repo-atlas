@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
 
-**Rust 版 AI 记忆引擎：将文本/文件/URL 变为可查询记忆**
+**给 AI 应用提供本地持久化记忆的 Rust 引擎**
 
-以 Rust 实现的设备端 AI 记忆引擎，将原始文本、文件与 URL 摄取为持久的知识图谱并提供检索。核心是 remember/recall/improve/forget 四动词记忆 API，通过 cognee-cli 使用；recall 未指定查询类型时自动路由检索方式。默认特性集内嵌 SQLite、Ladybug 图存储与 LanceDB，无外部服务依赖；LLM 需 OpenAI 兼容 API key，可用 ONNX 或 Ollama 本地嵌入。库发布于 crates.io，并提供 JS/TS、Python（源码构建）、C FFI、Java 四种语言绑定，定位为 Python cognee SDK 的配套。
+以 Rust 实现的 AI 记忆引擎：把文本、文件、URL 摄入为可持久查询的知识图谱，提供 remember/recall/improve/forget 四动词记忆 API，CLI（cognee-cli）与 Rust 库 crate 两种使用形态，另有 JavaScript、Python、C、Java 四种语言绑定。默认特性集内嵌 SQLite、Ladybug（图）、LanceDB，无外部服务依赖；LLM 通过 OpenAI 兼容 API key 接入，embedding 可切换 ONNX/Ollama 本地运行。构建需 Rust 工具链、C/C++ 编译器、cmake 与 protoc。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- remember/recall/improve/forget 四动词记忆 API 与会话级临时记忆
-- 默认内嵌 SQLite + Ladybug + LanceDB，无外部服务依赖
-- 提供 JS/TS、Python、C、Java 四种语言绑定
-- 支持 ONNX/Ollama 本地嵌入与 Phi4 级设备端小模型
+- 四动词记忆 API（remember/recall/improve/forget）与会话级记忆作用域
+- 默认全内嵌存储栈（SQLite+Ladybug+LanceDB），无外部服务
+- OpenAI 兼容 LLM 接入，embedding 支持 ONNX/Ollama 本地运行
+- JS/Python/C/Java 四种语言绑定共享同一实现
 
 ## 适用场景
 
-- 为 AI Agent 添加持久化知识图谱记忆
-- 设备端小模型场景下构建本地记忆存储
-- 通过 CLI 记录并检索个人/团队知识条目
+- 给 AI Agent 添加跨会话的持久化记忆
+- 把文档和 URL 构建成可检索的知识图谱
+- 在本地设备上用小模型运行记忆管线
 
 ## 场景标签
 
@@ -37,10 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: # Cognee-RS — Rust AI Memory
 > L7: **On-device AI memory in Rust.** Turn raw text, files, and URLs into a
-> L9: to be a drop-in companion to the Python `cognee` SDK.
 > L21: The four-verb **memory API** (`remember` / `recall` / `improve` / `forget`)
-> L194: |**JavaScript/TypeScript** (Neon)|`npm install @cognee/cognee-ts` (npm)|ts/README.md|`import { Cognee } from '@cog
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `241e594ebc57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `d307b2565cba` · [字段定义](../../DATASET.md)*

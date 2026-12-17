@@ -2,9 +2,9 @@
 
 ⭐ 100 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 组织维护
 
-**在受限沙箱容器中运行 coding agent 的工具**
+**给编码 agent 提供受限沙盒与任务队列的开发者工具**
 
-co:op 把 Claude Code、Codex、Gemini CLI、Grok 等 coding agent 放进 Docker 容器里运行：只挂载当前项目目录，隐藏 SSH 密钥、.env、API 令牌与 Git 凭据，网络默认过滤为仅可达 AI 提供方与已批准域名。提供任务队列（coop loop 无人值守逐任务运行）、本地 fork 审阅合并、多账号与模型预设切换、usage 统计、模型评测，以及 Zed/ACP 编辑器接入。依赖 Docker，提供 curl 安装脚本与单个静态二进制。
+co:op 是一个静态二进制 CLI，将 Claude Code、Codex CLI、Antigravity CLI、Grok CLI 等编码 agent 运行在容器沙盒中：仅挂载当前项目，隐藏 SSH 密钥、.env 与云登录，默认过滤网络只放行 AI 供应商与批准域名。提供 coop secrets 占位符替换、coop doctor 自检、任务队列与无人值守循环（coop loop）、本地 fork 审查合并、多账户/预设切换、用量统计与模型评测。依赖 Docker 或 Apple Container 作为隔离运行时，支持 Zed 等 ACP 编辑器接入。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ co:op 把 Claude Code、Codex、Gemini CLI、Grok 等 coding agent 放进 Docker
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 容器内运行多个主流 coding agent，隐藏密钥与凭据并默认过滤网络
-- 任务队列与 coop loop 无人值守运行，每任务用新 agent 避免上下文填满
-- 本地 fork 机制：agent 在临时克隆中工作，合并前按 PR 方式审阅
-- 多账号/模型预设与用量上限自动切换、评测对比
+- 容器沙盒隔离：仅挂载项目目录，隐藏密钥文件与凭据，默认过滤网络
+- 任务队列 coop loop 无人值守逐任务运行，每任务新 agent 避免上下文填满
+- coop secrets add 以假值注入 API token，仅在批准的请求上替换真实值
+- 评测模块：独立 verifier 给结果打分，支持 dry-run 不启动容器
 
 ## 适用场景
 
-- 让 agent 整夜处理积压的编码任务而不接触本地密钥
-- 大型重构先在 fork 中由 agent 完成，审阅后再合并
-- 比较不同模型或预设在同一批任务上的表现
+- 让编码 agent 过夜处理积压任务队列
+- 在不受信代码库上运行 agent 而不暴露 SSH 密钥和环境变量
+- 多账户/多模型间自动切换以规避用量限制
+- 用同一组任务对比不同模型或预设的表现
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ co:op 把 Claude Code、Codex、Gemini CLI、Grok 等 coding agent 放进 Docker
 ## 证据(README 行号)
 
 > L14: co:op runs the agent in a box: a container with your project mounted inside and nothing else of
-> L53: co:op runs on macOS and Linux and needs Docker. `coop` is one static binary. To build it from
+> L3: Run Claude Code, Codex, Antigravity CLI and Grok in a sandbox where they can't read your secrets, API keys or other 
 > L136: approach it. `coop loop` works through the queue unattended, with a fresh agent for every task, so
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6a90fc3c966d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `067303f6e18e` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
-**把 PDF/Office/HWP 等文档转成 LLM 可用的 Markdown 的 Python 库**
+**为开发者将 PDF/Office/HWP 等文档转为 LLM 可用的 Markdown**
 
-提供单一 Python 函数将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片转换为 Markdown，保留合并单元格、脚注、公式（转 LaTeX）等结构，并按文件内容而非扩展名识别格式。针对不可信上传提供进程隔离、内存/时间限制与字符预算控制。自带 CLI，并配有 LangChain/LlamaIndex/LightRAG 加载器、MCP server 及 Dify、Open WebUI、Hermes Agent、Claude Code 插件。MIT 许可，无 GPU 与模型下载要求；图片描述需接入视觉模型。
+一个 Python 文档转换库：通过单个 convert_file 函数把 PDF、DOCX、PPTX、XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件和图片转换为 Markdown，保留合并单元格、多栏 PDF、脚注、公式（转 LaTeX）等结构。无需 GPU、无需下载模型，离线确定性运行；图片与扫描页可接入 OpenAI/Anthropic/Gemini 视觉模型描述或转录。提供 LangChain/LlamaIndex/LightRAG 加载器、MCP server、CLI 及 Dify、Open WebUI 等集成。MIT 许可，需 Python 3.11.5+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单一 convert_file 函数支持十余种格式到 Markdown 的离线确定性转换
-- 从零实现的 HWP 5.x/HWPX 解析器，面向韩文办公文档场景
-- 图片/扫描页可接入 OpenAI、Claude 或 Gemini 视觉模型描述或转录
-- 提供 LangChain、LlamaIndex、LightRAG、MCP 及 Dify/Open WebUI 等集成
+- 从零实现的 HWP 5.x/HWPX 解析器，支持韩文办公文档
+- 按内容而非扩展名检测格式，对不可信上传有内存/时间限制的隔离 worker 进程
+- 提供 LangChain、LlamaIndex、LightRAG、MCP server、Dify、Open WebUI 等集成
+- max_chars 字符预算在超限时直接停止而非事后截断
 
 ## 适用场景
 
-- 为 RAG 流程准备干净的 Markdown 语料
-- 批量解析韩文 HWP/HWPX 报告
-- 在服务端安全转换不可信的用户上传文件
-- 给 Claude Code/Cursor 等 agent 接入本地文档读取能力
+- 把韩文 HWP 报告或 Excel 表格转成 Markdown 供 RAG 系统索引
+- 给 agent（MCP/Claude Code/Dify）提供本地文档的读取能力
+- 批量将混合格式文档库统一转为 LLM 训练或检索用文本
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Turn any document into clean, LLM-ready Markdown.
-> L45: - **At home in Python.** One `pip install` and one function. There are loaders for LangChain, LlamaIndex and
-> L141: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
+> L5:  One Python function. No GPU, no model to download, MIT licensed.
+> L46: - **At home in Python.** One `pip install` and one function. There are loaders for LangChain, LlamaIndex and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4da81d865c95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ea70e7581d58` · [字段定义](../../DATASET.md)*

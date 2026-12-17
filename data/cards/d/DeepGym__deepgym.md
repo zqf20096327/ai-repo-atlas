@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
-**给 RL 训练团队与研究者的可验证奖励环境库**
+**为 RL 训练团队与研究者的可验证奖励环境库**
 
-DeepGym 是一个 Python 库，用于构建带可验证奖励的 RL 环境并记录 agent 轨迹：内置 QA 门用捷径答案（空答案、作弊答案）攻击环境，验证器与答案分进程隔离运行（无网络、只回传纯数据），基础设施故障时返回无裁决而非 0 分，避免污染训练基线。提供 38 个内置环境、基准导入（SWE-bench Pro、BigCodeBench 等）、轨迹导出（JSONL/Parquet/ATIF）、本地 Web UI 与 REST API，并与 TRL、verl、OpenRLHF、Axolotl 等训练框架集成。训练者与研究 RL 环境构建者是目标用户。
+Python 库，用于构建带可验证奖励的 RL 环境并记录 agent 轨迹。关键机制包括：QA 门（用空答案与 reward-hacking 答案攻击环境，得分即失败）、答案与验证器隔离运行（独立进程、无网络）、基础设施故障不计分（无 verdict 而非 0）。内置 38 个环境与多基准导入，支持 Docker/Daytona/Modal/E2B 沙箱，提供 verl、TRL、OpenRLHF、Axolotl、lm-eval 集成与本地 Web UI。许可为 PolyForm Noncommercial。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ DeepGym 是一个 Python 库，用于构建带可验证奖励的 RL 环境并记
 
 ## 能力要点
 
-- QA 门：用空答案/作弊答案攻击环境，任何环境作弊得奖励即判失败
-- 答案与验证器分进程隔离运行，基础设施故障返回无裁决而非 0 分
-- 轨迹逐步记录含出处、token 用量与成本，支持 JSONL/Parquet/ATIF 导出
-- 38 个内置环境，兼容 verl/TRL/OpenRLHF/Axolotl 训练框架
+- QA 门攻击环境：空答案、stub 或 reward-hack 答案得分则环境判失败
+- 答案在独立无网络进程运行，不能读取期望输出或篡改验证器
+- 基础设施故障返回无 verdict，训练集成将其排除在外
+- 轨迹记录含 provenance、token 用量与成本，导出 JSONL/Parquet/ATIF
 
 ## 适用场景
 
-- 为 GRPO 等强化学习训练构建防奖励作弊的环境
-- 记录并导出 agent 轨迹作为训练数据集
-- 对比 base 模型与 checkpoint 在同一任务上的 pass@k 表现
-- 组织专家盲评队列并校准 LLM judge
+- 为 GRPO 等 RL 训练构建通过 QA 检查的奖励环境
+- 将 Claude Code/Codex 等 agent 的多轮任务轨迹导出为训练数据
+- 对比 base 模型与 checkpoint 的 pass@k 并做显著性检验
+- 标注 LLM judge 与专家评审的一致性后再用于训练奖励
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ DeepGym 是一个 Python 库，用于构建带可验证奖励的 RL 环境并记
 ## 证据(README 行号)
 
 > L11: DeepGym is a Python library for teams that build gyms and trace datasets, and for
-> L67: |Traces|Agent episodes are recorded step by step with their provenance, token usage and cost, and exported as JSONL
-> L216: |Training and eval|[verl][verl] (reward function and agent loops), [TRL][trl], [OpenRLHF][openrlhf], [Axolotl][axo
+> L73: |A QA gate|Before you train, `deepgym qa` attacks each environment with answers that should earn nothing: empty, st
+> L227: |Training and eval|[verl][verl] (reward function and agent loops), [TRL][trl], [OpenRLHF][openrlhf], [Axolotl][axo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c13cf8eb4acb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7f912af8e056` · [字段定义](../../DATASET.md)*

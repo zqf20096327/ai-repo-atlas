@@ -2,9 +2,9 @@
 
 ⭐ 107 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/last9/awesome-sre-agents) · [官网](https://last9.io) · 组织维护
 
-**SRE/DevOps AI agent 策展清单：收录排障与运维代理工具**
+**SRE/DevOps 场景的 AI agent 工具与资源策展清单**
 
-由 last9 维护的 awesome 类型清单，收录用于站点可靠性工程（SRE）与 DevOps 的 AI 代理、平台与资源。内容按类别组织：agent 基准测试（SRE Bench）、事件响应代理（Beeps、incident.io 等）、代理构建平台（Obot、RunWhen 等）、SRE 代理（Holmes GPT、k8s-GPT 等），并单列已归档条目（IncidentFox）。条目以一句话功能描述标注，部分标注开源属性。给关注可靠性自动化选型的工程师与团队做发现与比较用。
+以 awesome-list 形式收录面向站点可靠性工程与 DevOps 运维自动化的 AI agent、工具与资源。按类别组织：Agent 基准测试（如 ORCA-bench、SRE Bench）、事件响应 agent、agent 平台、SRE agent 主体条目，并设有 Archived 分区。条目逐条附一句话功能描述，部分标注 Open Source 与自托管属性，覆盖根因分析、告警分诊、runbook 执行、MCP 服务器等方向，用于发现与检索该领域的现成项目。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按基准测试/事件响应/平台/SRE 代理等类别组织条目
-- 每条目附一句话功能说明并标注是否开源
-- 单列 Archived 分区跟踪停止维护的条目
+- 按基准测试、事件响应、agent 平台、SRE agent 等类别组织的策展清单
+- 条目标注 Open Source / 自托管属性与功能摘要
+- 收录 ORCA-bench、SRE Bench 等 agent 评测基准
+- 含 MCP 服务器类工具与 Archived 存档分区
 
 ## 适用场景
 
-- 为运维团队挑选事件响应或根因分析 agent
-- 查找可构建/托管 SRE 代理的平台
-- 了解 SRE 领域 agent 生态的覆盖范围
+- 为团队选型 SRE 自动化 agent 时检索候选项目
+- 查找可在本地自托管的事件调查与根因分析工具
+- 了解 SRE agent 领域有哪些可用的评测基准
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Awesome SRE Agents Awesome
-> L3: AI agents that automate site reliability engineering and DevOps operations.
+> L5: ## Contents
+> L9: - ORCA-bench (Open Source) - Benchmark that replays 755 incidents in the OpenTelemetry demo shop and scores agents o
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `146e7a662542` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45d4588a5081` · [字段定义](../../DATASET.md)*

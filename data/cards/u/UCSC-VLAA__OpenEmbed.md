@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
 
-**面向检索开发者的多模态嵌入模型（0.8B–9B，开源数据与权重）**
+**面向研究者的开源多模态嵌入模型（0.8B–9B），附完整训练数据与代码**
 
-UCSC 团队发布的 4 个多模态嵌入模型，将文本、图像、文档页与图文组合嵌入同一向量空间，规模 0.8B/2B/4B/9B，从 Qwen3.5 基座两阶段训练（对比学习 + 去耦蒸馏）。发布内容含 51M 训练对（109 个数据集、逐条溯源）、缓存教师嵌入、训练代码与配方及权重。推理经 sentence-transformers 或 transformers 使用，也可用 vLLM 起嵌入服务；训练栈基于 JAX/Flax，发布实验在 TPU v5p 上运行，权重许可为 CC BY-NC 4.0（代码 Apache 2.0）。
+UCSC 等机构发布的嵌入模型系列，将文本、图像、文档页和图文组合嵌入到统一向量空间，用于检索类任务。提供 0.8B/2B/4B/9B 四个规格，从 Qwen3.5 基座经两阶段后训练得到，并公开 51M 训练对、教师嵌入缓存、训练代码与配方。推理路径支持 sentence-transformers、原生 Transformers 与 vLLM serving；训练基于 Jax/Flax，需 TPU v5p 集群。代码 Apache 2.0，权重为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ UCSC 团队发布的 4 个多模态嵌入模型，将文本、图像、文档页
 
 ## 能力要点
 
-- 将文本、图像、文档页与图文组合嵌入同一空间，四个规模可选
-- 开源后训练全流程：51M 训练对（逐条溯源）、教师嵌入、代码与配方
-- sentence-transformers/transformers 直接加载，无需远程代码；vLLM 服务示例
-- 提供 MMEB-V2/MTEB 评测复现脚本
+- 文本、图像、文档页与图文组合统一嵌入，四个规模（0.8B/2B/4B/9B）
+- 完整开放后训练材料：51M 对、教师嵌入缓存、训练代码与配方
+- vLLM serving 暴露 OpenAI 风格 /v1/embeddings 接口，无需远程代码
+- 提供 MMEB-V2、MTEB 评测脚本一键复现
 
 ## 适用场景
 
-- 为文档检索与 RAG 生成多模态嵌入
-- 图文跨模态搜索（标题找图、问题找文档页）
-- 复现训练配方或在自有数据上微调嵌入模型
+- 为图像和视觉文档检索生成嵌入向量
+- 基于 RAG 场景做多模态文档检索
+- 复现训练流程或在其配方基础上继续训练
+- 在 MMEB-V2/MTEB 上评测嵌入模型
 
 ## 场景标签
 
-`多模态` `微调` `语义搜索` · 领域:知识与检索
+`多模态` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L33: OpenEmbed embeds text, images, document pages, and image-text combinations into one space. The models, at 0.8B, 2B,
-> L91: from sentence_transformers import SentenceTransformer
-> L107:  vLLM serving
+> L85: pip install torch torchvision "transformers>=5.15.0" "sentence-transformers>=5.7.0"
+> L147: **Requirements.** TPU v5p: the released runs used v5p-64 (8 hosts) and v5p-128 (16 hosts) slices, and each recipe
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `47982168ebe6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3cf847faaa2a` · [字段定义](../../DATASET.md)*

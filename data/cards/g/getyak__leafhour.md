@@ -2,15 +2,15 @@
 
 ⭐ 69 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
 
-**开源个人阅读 agent：在书页上提问并溯源回原文**
+**面向个人读者的开源阅读 Agent：边读书边提问并核验出处**
 
-开源阅读 agent 应用，覆盖 Web、iPhone/iPad 与 Mac 端：选中文本提问后展示 agent 引用的原文出处并可跳转；支持导入 PDF/EPUB/TXT/Markdown、原文与译文对照、笔记搜索导出为 Markdown。内建 agent 运行在 DeepSeek Harness 上，Mac 端可切换本机已装的 Codex CLI、Claude Code 等引擎；通过 MCP 与 A2A 协议接入外部 agent。语音朗读集成 Seed TTS 3.0、ElevenLabs 等在线语音与 Mac 端本地 Qwen3-TTS。本地运行需 Node.js 22+，agent 与 AI 翻译需配置 DEEPSEEK_API_KEY；代码采用 AGPL-3.0 许可。
+开源阅读应用，提供 Web、macOS、iPhone/iPad 多端阅读器，支持导入 PDF/EPUB/TXT/Markdown 并保留阅读进度。阅读时可向内置 Agent 提问，答案附引文可跳回原文；支持原文与译文对照、语音朗读（在线 TTS 与 Mac 端侧 Qwen3-TTS 离线合成）、高亮笔记检索与 Markdown 导出。阅读与导入书籍无需 AI key；Agent 功能需配置 DeepSeek API key，Mac 端可切换为本地安装的 Codex CLI、Claude Code 等引擎。代码采用 AGPL-3.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 回答附带引用原文出处，可从回答跳回文本
-- 通过 MCP（OAuth/本地 stdio）与 A2A 网关连接外部 agent
-- Mac 端可在多个本机 CLI 引擎间切换（Settings → AI Engines）
-- 无 AI key 也可阅读：导入书并使用离线章节
+- 选中文本提问，答案带可跳转的原文引文
+- MCP 与 A2A 接口向外部 Agent 开放书籍工具（读取章节、检索原文、获取引文）
+- 原文/译文并排对照，直译与意译分存
+- Mac 端 Apple silicon 可下载 Qwen3-TTS 0.6B/1.7B 离线朗读
 
 ## 适用场景
 
-- 阅读时对疑难句子提问并核对引用出处
-- 用自有 agent 通过 MCP 检索书库与原文引文
-- 原文与译文对照阅读并积累可导出的笔记
-- 生成周末重读计划并保存到书库
+- 读经典或自有电子书时对某句话提问并核对出处
+- 原文与译文对照阅读外语书籍
+- 用高亮、笔记和阅读日历记录并导出读书过程
+- 让外部 Agent 通过 MCP 检索书库并生成重读计划
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  An open-source reading agent for the books you want to finish.
-> L55: - **MCP gives an agent book tools.** Read the table of contents and chapters, search the original text, and retriev
+> L9: **Leafhour is an open-source reading agent.** Ask about a sentence, check the passage the answer cites, and read on.
+> L38: Use Node.js 22.13 or later in the 22.x series. Reading and importing books work without an AI key.
+> L49: For the reading agent and AI translation, create `.env` from `.env.example` and set `DEEPSEEK_API_KEY`. See configu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a126f6ceb2e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `923c4deefbfb` · [字段定义](../../DATASET.md)*

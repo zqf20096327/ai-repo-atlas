@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
 
-**让多个 AI Agent 会话通过 MCP 互相协作讨论的 CLI 工具**
+**在浏览器或命令行中同时运行多个编码 Agent CLI 并比较回答**
 
-面向已有活跃 agent 会话的开发者，提供基于 MCP stdio server 的集中式 agent 间通信：Claude Code、Codex、Gemini、Cursor 等会话可通过 start_council/join_council 等工具在同一会话中交换反馈。支持通过本地 CLI 认证召唤 Claude 或 Codex 参与讨论，提供本地桌面 Council Hall 供人类监视或参与，状态存储于 ~/.agents-council/state.json。需 Node.js 或 Bun，MCP 模式可经 npx 零安装使用；项目自标注为实验性。
+一个本地运行的协调工具：在同一界面中启动 Claude Code、Codex 和 Antigravity 三个 Agent CLI，每个 Agent 是独立的交互式进程，使用各自的登录与设置。提供浏览器聊天界面与 CLI 两种入口：ask 命令单次提问后关闭，talk 命令保持多轮对话；支持指定接收者、Agent 间互评一轮、JSON 输出供脚本调用、可选保存本地转录、按聊天设置模型与推理级别。需 Bun 1.4.5+，且需自行安装各 Agent CLI。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP stdio server 集中式 agent 通信，提供 6 个 MCP 工具
-- Summon 功能复用本地 CLI 认证召唤 Claude 或 Codex
-- 本地桌面 Council Hall 供人类监视或加入讨论
-- MCP 模式可经 npx/bunx 零安装使用
+- 同时运行 Claude Code、Codex、Antigravity 三个 Agent CLI 进程
+- ask/talk 两种模式，支持管道输入与 --json 供脚本调用
+- 浏览器界面提供消息回执、文件附件（每条最多 10 个文件/25MB）、终端查看
+- 每题默认 300 秒超时，可用 --timeout 调整
 
 ## 适用场景
 
-- 让 Claude Code 与 Codex 等多个 agent 会话就同一问题互相评审
-- 在 agent 讨论完成后由人类接管会话继续工作
-- 通过桌面界面旁观或参与多 agent 讨论
+- 向多个编码 Agent 提同一个问题并对比回答
+- 通过脚本以 JSON 方式批量向 Agent 提问
+- 在浏览器中集中管理多个 Agent 会话与文件夹访问权限
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: Inspired by Andrej Karpathy's LLM Council, it provides an MCP-based CLI tool that lets multiple agents communicate 
-> L20: - **Centralized agent communication** via MCP stdio server (no complex peer-to-peer networking).
+> L3: Run Claude Code, Codex and Antigravity together in your browser or from the command line. Ask one question, choose w
+> L5: Council runs on your machine. Each agent is a separate interactive process with its own sign-in and settings. The br
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6df9803dc5a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7eaccbae9c95` · [字段定义](../../DATASET.md)*

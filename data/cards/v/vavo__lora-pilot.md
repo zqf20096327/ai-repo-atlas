@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vavo/lora-pilot) · [官网](https://www.lorapilot.com) · 个人维护
 
-**容器化一体化工作台：从数据集训练 LoRA 并生成图像视频**
+**给创作者的浏览器端一站式 LoRA 训练与图像/视频生成工作台**
 
-将数据准备、模型管理、LoRA 训练与推理生成打包进单个 Docker 容器，以 /workspace 持久化模型、数据集、输出与配置。内置 Kohya SS、AI Toolkit、Diffusion Pipe 三个训练栈与 ComfyUI、InvokeAI 两个推理界面，由 supervisord 编排，ControlPilot 提供服务管理面板，附带 TagPilot 打标、TrainPilot 引导训练、MediaPilot 输出浏览与 models 命令行下载器。支持本地 Docker Compose 或 RunPod 模板部署，也可接入 AI agent。
+以单个 Docker 容器交付的 Stable Diffusion 全流程工作区：打包数据集打标/准备、模型管理、LoRA 训练（Kohya SS、AI Toolkit、Diffusion Pipe 三套训练栈，覆盖 62 个训练模型组）与推理渲染（ComfyUI、InvokeAI），所有模型、数据集、输出与配置持久化在 /workspace，由 supervisord 编排服务。可部署在自有 GPU 或 RunPod，ControlPilot 面板统一管理服务、日志与模型下载；要求 NVIDIA runtime，容器盘建议 30GB、/workspace 卷至少 100GB。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 62 个训练模型组（图像 39、视频 14、音频 3、进阶 6），覆盖 FLUX、SD、Wan、HunyuanVideo 等系列
-- 集成 Kohya SS / AI Toolkit / Diffusion Pipe 训练栈与 ComfyUI / InvokeAI 推理界面
-- /workspace 持久化设计，模型、数据集、输出、配置、日志统一存放
-- 内置 models 命令行下载器与 ControlPilot 服务管理面板
+- 三套 LoRA 训练栈（Kohya SS / AI Toolkit / Diffusion Pipe）集成于一个容器
+- 62 个训练模型组，覆盖图像、视频与音频模型
+- ComfyUI + InvokeAI 渲染，共享模型与持久化输出
+- ControlPilot 控制面板与 models/trainpilot/pilot CLI 工具
 
 ## 适用场景
 
-- 把自己的图片数据集训练成 LoRA 并在同一环境里出图对比
-- 在单个容器里跑通图像/视频生成模型的数据准备到训练全流程
-- 在 RunPod 上租 GPU 快速部署一套训练推理环境
-- 集中管理多个 SD 系模型的下载与推理服务
+- 从图片数据集训练自己的 LoRA 并在 ComfyUI 中对比效果
+- 在 RunPod 或本地 GPU 上一键部署 SD 训练与生成环境
+- 集中管理 FLUX/SD/Wan/HunyuanVideo 等模型权重与数据集
+- 用 Gallery 浏览、打标和整理生成的图像与视频
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: > End-to-end Stable Diffusion workspace in one container, with one persistent `/workspace`.
-> L17: - **Three proven LoRA trainer stacks** in one place: Kohya SS, AI Toolkit, and Diffusion Pipe (plus TrainPilot for 
-> L45: **62 model groups**, including their listed variants, checked against the pinned trainer source on November 23, 202
+> L6: LoRA Pilot bundles dataset prep, model management, training, inference, and media workflow into one integrated stack
+> L20: - **Full SD lifecycle covered**: dataset tagging/prep, model/dataset management, training, inference tuning, and me
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `bb60af608558` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1916f089190e` · [字段定义](../../DATASET.md)*

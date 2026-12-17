@@ -4,7 +4,7 @@
 
 **给 .NET 开发者的非官方 DashScope（百炼）服务 SDK**
 
-由博客园团队维护的非官方 DashScope（百炼）.NET SDK，提供三个 NuGet 包：通用客户端、ASP.NET Core 集成包与 Microsoft.Extensions.AI 适配包。支持文本补全、嵌入、对话、TTS、语音识别、实时会话与图像生成客户端；按模型白名单自动选择多模态/文本端点，支持 AutoSyncModelList 从服务端模型列表查询，提供 OpenTelemetry 遥测、工具调用、联网搜索与代码解释器的映射。默认北京区域，可指定新加坡等其他区域。
+由博客园（Cnblogs）维护的 .NET SDK，封装 DashScope（百炼）服务的 HTTP 与 WebSocket 接口，提供三个 NuGet 包：通用客户端、ASP.NET Core 依赖注入集成，以及对接 Microsoft.Extensions.AI 抽象的适配包。支持文本/多模态对话、嵌入、TTS、实时语音识别、Omni 实时会话、图像生成、托管文件上传与服务端工具（联网搜索、代码解释器）。默认北京区域，其他区域需显式传入 region 参数。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三个 NuGet 包：通用 SDK、ASP.NET Core DI 集成、Microsoft.Extensions.AI 适配
-- 支持对话、嵌入、TTS、语音转文字、实时会话、图像生成等客户端类型
-- 内置多模态/文本端点白名单，支持 AutoSyncModelList 服务端模型列表查询
-- OpenTelemetry 遥测、函数调用、HostedWebSearchTool 与 HostedCodeInterpreterTool 映射
+- 三个 NuGet 包：通用 SDK、ASP.NET Core 集成、Microsoft.Extensions.AI 适配
+- 支持对话、嵌入、TTS、语音识别、实时多模态会话与图像生成 API
+- 文本/多模态端点按模型自动路由，可配置 AutoSyncModelList 同步模型列表
+- 支持 OpenTelemetry 遥测及 RawRepresentation 传递未封装参数
 
 ## 适用场景
 
-- 在 .NET 应用中通过依赖注入接入 DashScope 服务
-- 用 Microsoft.Extensions.AI 的 IChatClient 抽象调用通义千问等模型
-- 在 ASP.NET Core 中配置 API key 与区域后直接调用文本补全与嵌入
-- 为模型管线接入 OpenTelemetry 遥测与联网搜索/代码解释器工具
+- 在 .NET 应用中接入通义千问等百炼模型生成对话与嵌入
+- 在 ASP.NET Core 中通过依赖注入调用 DashScope 客户端
+- 为应用添加语音合成、实时语音识别与文生图能力
+- 使用 IChatClient 抽象统一管理服务端搜索与代码解释器工具
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L7: A non-official DashScope (Bailian) service SDK maintained by Cnblogs.
-> L57: var client = new DashScopeClient("your-api-key", region: DashScopeRegion.Singapore).AsChatClient("qwen4-max");
+> L52: ### Using `Microsoft.Extensions.AI`
+> L29: builder.AddDashScopeClient(builder.Configuration);
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `39502a39aafa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5390ad87d93e` · [字段定义](../../DATASET.md)*

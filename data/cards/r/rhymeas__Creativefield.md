@@ -2,9 +2,9 @@
 
 ⭐ 89 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/rhymeas/Creativefield) · [官网](https://www.creativefield.app) · 个人维护
 
-**给创作者的本地开源生成工作室：文字生成视频、图片与 3D**
+**面向创作者的本地生成工作室：文字生成视频、图片与 3D**
 
-基于 ComfyUI 的开源创作工作室，覆盖视频、图片、3D 三类生成与 FotoField 照片编辑器。本地模式以 HyperFlow H3 Flash 等模型运行在自有 GPU 上；在线模式通过用户自己的 Comfy API key 在 Comfy Router 上渲染。按功能组织菜单，可将 Comfy 工作流模板转为菜单内的应用。开发与测试环境为 Windows + RTX 4090 + 64 GB 内存，README 明确限制为 Windows 与 NVIDIA。
+基于 ComfyUI 的开源创意工作室，通过图形化菜单把生成工作流组织为视频、图片、3D 三类工具，本地运行依赖 Windows 与 NVIDIA GPU，也可通过 Comfy API key 在 Comfy Router 云端以自有额度渲染。内置 FotoField 照片编辑器（SAM 3 快速选择、分层、蒙版编辑）。每个功能指定单一默认模型（如本地视频用 HyperFlow H3 Flash，图像用 FLUX 3 Klein/Qwen Image 2.1），并支持把 ComfyUI 工作流模板转成应用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 视频、图片、3D 与 FotoField 照片编辑一体化工作流
-- 本地模式与在线 Comfy Router（用户自有 credits）双路径
-- Comfy 工作流可被检查并转换为菜单中的应用
-- 单个工具对应单一默认模型，按任务选型
+- 文生视频、图生视频、关键帧时间线与效果片段等视频工具集
+- FotoField 照片编辑器：SAM 3 快速选择、图层、蒙版编辑、局部重绘
+- 每个功能绑定单一默认模型，本地/云端（Comfy Router）双路径
+- 可浏览官方 Comfy 模板并把工作流转换成应用菜单项
 
 ## 适用场景
 
-- 从文字或图片生成视频、关键帧动画与效果片段
-- 在本地 GPU 上做图片生成、重光照、放大与抠图
-- 把官方 Comfy 模板工作流接入自己的创作菜单
-- 用 FotoField 做选区编辑与图层式照片修改
+- 在自己的 GPU 上用文字提示生成视频和图片
+- 用 FotoField 做选区、换物、重绘、放大等图片编辑
+- 把 ComfyUI 工作流封装成菜单里的应用给他人使用
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L6:  Runs on ComfyUI
 > L17:  **A free, open-source creative studio on ComfyUI: video, pictures and 3D from a few words, plus FotoField, an AI p
 > L87: **On an RTX 4090, locally.** CreativeField has been developed and tested on a Windows computer with an RTX 4090 and
-> L107: |**HyperFlow H3 Flash**|The default for local video: from words, from a picture, between a first and last frame, E
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `22e94b430ffd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `aa9832c22a38` · [字段定义](../../DATASET.md)*

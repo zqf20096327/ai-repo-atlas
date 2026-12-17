@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/GGZ14/BetterBench) · [官网](https://discord.gg/launch80) · 个人维护
 
-**面向 LLM 推理服务的百分位基准测试工具，支持 1% 级 A/B 判定**
+**面向 LLM 推理服务器的真实场景百分位基准测试工具**
 
-针对任意 OpenAI 兼容 /v1 端点（vLLM、llama.cpp server、SGLang、TGI、Ollama、LM Studio 等）的基准测试 CLI。以真实任务类别（散文、推理、数学、代码、JSON、文件编辑、摘要、对话）测量 TTFT、token 间延迟与吞吐的分布（1% low/中位/均值/99% high），通过成对漂移消除的 A/B 测量判定约 1% 量级差异，95% 置信区间内拒绝在噪声带内宣布胜者。每次运行生成自包含离线 HTML 报告。pip 安装，仅需 Python 3.10+、标准库与 numpy。
+针对 OpenAI 兼容 /v1 端点的基准测试工具：测量服务器首 token 延迟、token 流式速率与并发处理能力，覆盖代码、数学、推理、JSON、摘要、聊天等 8 类工作负载。提供单流/预填充/并发三阶段测量、配对 A/B 对比（95% 置信区间，噪声区间内拒绝判定赢家），结果写入 JSON 并生成单文件离线 HTML 报告。安装仅需 Python 3.10+、stdlib 与 numpy；被测端点支持 vLLM、llama.cpp、SGLang、TGI、Ollama、LM Studio。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- TTFT/ITL/吞吐的百分位分布报告，非单一均值
-- 成对 A/B 测量，95% CI 且拒绝噪声带内的胜者判定
-- prefill 深度扫描（2K→64K）与并发扫描定位吞吐/延迟拐点
-- 单文件离线 HTML 报告，无外部网络资源
+- 配对 A/B 测试输出 95% CI，并在噪声区间内拒绝给出赢家判定
+- 8 类工作负载与 prefill 2K→64K 深度扫描、并发级别扫描
+- 对 thinking 模型输出推理/回答拆分与 TTFA 指标
+- 每个 run 生成单文件离线 HTML 报告，支持暗色/亮色主题
 
 ## 适用场景
 
-- 对比两套推理服务或两个版本的端到端性能差异
-- 测量不同并发级别下服务的吞吐/延迟拐点
-- 生成长上下文/RAG 场景下的 prefill 吞吐报告
+- 对比两个推理服务器/配置的解码吞吐差异是否显著
+- 评估长上下文/RAG 场景下 prompt 处理吞吐的扩展性
+- 定位并发加压下的吞吐/延迟拐点
+- 本地离线浏览历史 run 的图表报告
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: A real-world, percentile-based benchmark for LLM inference servers. Point it at any
-> L4: **OpenAI-compatible `/v1` endpoint** (vLLM, llama.cpp server, SGLang, TGI, Ollama, LM Studio, …)
-> L29: pip install -e .          # editable install works out of the box; needs Python 3.10+, stdlib + numpy only
+> L3: BetterBench measures how quickly an LLM server starts answering, how smoothly it
+> L4: streams tokens, and how many requests it can handle at once. It works with any
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `65040631ac59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `575382d783ed` · [字段定义](../../DATASET.md)*

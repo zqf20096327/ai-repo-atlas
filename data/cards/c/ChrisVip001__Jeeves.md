@@ -1,10 +1,10 @@
 # ChrisVip001/Jeeves
 
-⭐ 112 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
+⭐ 112 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护
 
-**通用 Agent 运行时平台，首个产品为个人助理**
+**为开发者提供 Rust 编写的通用 Agent 运行时与 Harness 平台**
 
-用 Rust 实现的 Agent Runtime 与 Harness 平台：Core 层统一管理协议、状态、安全、工具、记忆、验证、规划与评测，执行模式和能力包以插件方式接入。首个产品是基于该引擎的 jeeves 个人助理，支持自然语言下任务、中断恢复、交付回执与人工审批，提供 CLI、桌面、Web 工作台、iOS PWA 与 Go 网关等形态。托管版经 Go 网关登录，自托管用 just local-up 启动并需自行连接模型。
+用 Rust 实现的 agent 引擎：统一以 `run_command` 一个工具驱动模型，由引擎管理上下文、审批、中断恢复与结果校验。在同一引擎上提供两个 agent：Studio（修 bug、跑测试、写发布说明）与个人 agent（记忆偏好、跟踪承诺）。支持 MCP 接入既有工具、语义记忆与定时任务等 host-control 工具、浏览器与桌面操作工具，并提供 95 个公开 benchmark 用例。构建需要 Rust 1.100+ 与 Cargo；可配置本地或远程模型。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Core/Execution/Capabilities/Profiles/Products 分层架构，能力包可插拔
-- 26 个内置工具（15 常开、11 开关控制）并支持接入 MCP 服务器
-- 任务回执、审批流与全局紧急停止等安全机制
-- 确定性评测与 replay evals 作为发布门槛，judge 评估回答质量
+- 单一 `run_command` 工具加权限检查的执行模型，含沙箱与白名单命令
+- 支持审批恢复、中断重启后任务恢复与结果校验
+- MCP 协议接入既有工具，提供语义记忆与定时任务等 host-control 工具
+- 内置浏览器与桌面窗口操作工具，附 95 个公开评测用例
 
 ## 适用场景
 
-- 用自然语言委派耗时数天的长期任务并跟踪交付
-- 通过 Feishu 聊天卡片审批和收发任务消息
-- 在私有 Git worktree 中运行编码任务并整合子任务结果
-- 自托管个人助理，本地管理日历、邮件与记忆
+- 让 agent 在仓库中修 bug、跑测试并生成发布说明
+- 构建需要审批、恢复与结果校验的 agent 应用
+- 用公开 benchmark 用例评测 agent 行为
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `模型评测` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: Jeeves is a general-purpose Agent Runtime and Harness platform. One Core owns the protocol, state, security, tools, 
-> L13: |Core|Shared protocol, state, security, tools, memory, context, verification, planner, harness, runtime and eval|
-> L17: |Products|CLI, desktop, web workbench, channels, browser worker and the Go agent server|
+> L9: # Jeeves · An open-source agent engine for frontier LLMs
+> L11: **One model tool, `run_command`, serves both agents.** Start with Bash and add research, browser control or long-te
+> L55: All you need is Rust 1.100+ and Cargo. Run this example from the repository root. It uses a local scripted model an
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f8c74f792520` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8adf83aacc8f` · [字段定义](../../DATASET.md)*

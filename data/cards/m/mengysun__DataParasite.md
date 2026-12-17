@@ -2,9 +2,9 @@
 
 ⭐ 101 · JavaScript · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/mengysun/DataParasite) · 个人维护
 
-**基于 coding agent 的可扩展在线数据采集框架**
+**面向科研者的 LLM 并行在线实体数据采集框架**
 
-DataParasite 面向需要为长实体列表采集结构化数据的研究者：以 CSV 实体清单为输入，通过单个 Python 脚本按实体并行发起 agentic 网络搜索，任务结构由 YAML 配置文件定义（schema、prompt、输出列），输出 JSONL（含 token 用量、耗时、成本估算）并自动生成清洗后的 CSV。主要用法是把任务交给 coding agent（Cursor-agent CLI、Codex CLI），也可脱离 agent 手动运行脚本；支持无输入文件的在线实体列表自采集。限制为结果中引用 URL 可能指向搜索起始页或失效。
+利用现成编码 agent（如 Cursor-agent CLI、Codex CLI）作为编排器，把长清单实体信息采集拆解为可并行的独立子任务：单个 Python 脚本按 CSV 输入与 YAML 配置（任务结构、提示词、schema）执行并行 agentic 网络搜索，也可由 agent 先在线策展实体列表再运行管线。支持人工在环、纯手动 CLI 流程，以及用 ChatGPT 网页版起草配置。输出 JSONL 记录含计时、token 用量与成本估算。README 注明结果中的 URL 可能指向搜索起始页或失效，需人工核验来源。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ DataParasite 面向需要为长实体列表采集结构化数据的研究者：�
 
 ## 能力要点
 
-- 实体采集按实体并行化，将长程任务转为可扩展并行流程
-- 复用现成 coding agent 作编排器，无需自建多 agent 框架
-- YAML 配置文件同时充当可复现的任务文档
-- JSONL 记录含 token 用量、耗时与成本估算，便于审计
+- 以编码 agent 为编排器，避免自建多 agent 框架
+- 并行 agentic 网络搜索处理长实体清单
+- 零输入引导：联网 agent 可先在线策展实体列表
+- JSONL 记录含计时、token 用量与成本估算
 
 ## 适用场景
 
-- 为上百名学者批量采集学术履历等结构化信息
-- 结合 coding agent 的联网能力从公开网页自建实体清单再抽取数据
-- 计算社会科学研究中的数据整理与采集
-- 复用任务模板文件夹适配新的采集问题
+- 批量采集多位学者的学术履历数据
+- 从公开网页策展实体清单后进入提取管线
+- 计算社会科学研究中的可复现数据策展
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ DataParasite 面向需要为长实体列表采集结构化数据的研究者：�
 ## 证据(README 行号)
 
 > L5: DataParasite is a simple yet versatile context engineered for scalable online data collection with LLMs. The project
-> L10: Traditional deep research tools excel at individual deep-dive inquiries but struggle with structured data collectio
+> L13: Implementing parallel collection of entity information typically demands sophisticated multi-agent orchestration sy
+> L30: 2. Ensure Python 3.10+ and install dependencies: `pip install -r requirements.txt`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a1f9a6f4ebbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6b8845af05e3` · [字段定义](../../DATASET.md)*

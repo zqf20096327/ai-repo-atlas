@@ -2,9 +2,9 @@
 
 ⭐ 105 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/hajdu-patrik/clippy) · [官网](https://clippyai.vercel.app) · 个人维护
 
-**给内容创作者的本地 AI 视频切片工具：链接进竖屏短视频出**
+**本地 AI 视频切片工具：长视频一键生成带字幕的竖屏 9:16 短片**
 
-Clippy 将视频、播客或直播链接（YouTube、Twitch、TikTok 等）在本机处理为带字幕的 9:16 竖屏片段：本地 LLM（Ollama 运行 Qwen3-14B）挑选高吸引力时刻，Whisper 转录生成逐词动画字幕，虚拟相机做镜头检测与人脸跟踪，并按 −14 LUFS 调音。提供聊天式 Web 应用与 CLI 两种入口，可在聊天中用自然语言编辑片段。依赖 NVIDIA 12-16 GB VRAM（推荐），也可在 CPU 运行；界面仅英文。
+在本地电脑上把视频、播客或直播（YouTube、TikTok、Twitch 等）转换为竖屏 9:16 短片：用本地 LLM（Qwen3-14B via Ollama）挑选高吸引力片段、切掉空话与填充词、虚拟相机跟拍说话者、逐词动画字幕、手机端响度处理。提供 ChatGPT 风格的聊天界面与 CLI 两种入口，剪辑操作通过自然语言对话完成，每次修改生成新版本并支持撤销。无订阅、不上传；推荐 NVIDIA GPU，也可在 CPU 上运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Clippy 将视频、播客或直播链接（YouTube、Twitch、TikTok 等）在�
 
 ## 能力要点
 
-- 本地 LLM（Qwen3-14B via Ollama）挑选并排序片段时刻
-- Whisper 转录驱动逐词动画字幕，支持多语言视频
-- 虚拟相机：镜头检测、人脸跟踪、活跃说话人识别
-- 聊天式自然语言编辑，每次修改生成新版本并可撤销
+- 本地 LLM（Qwen3-14B via Ollama）挑选片段并全局重排
+- 虚拟相机：镜头检测、人脸跟踪、活跃说话者识别
+- 逐词动画字幕 + 语音 EQ/压缩/两遍 −14 LUFS 响度处理
+- 聊天式编辑：自然语言转为经校验的剪辑操作，先 dry run 再执行
 
 ## 适用场景
 
-- 把播客和直播自动切成带字幕的竖屏短视频
-- 发布 TikTok/Shorts/Reels 时生成配套帖文文案
-- 用自然语言对已生成的片段做剪辑修改
-- 本地处理视频，不上传、无订阅
+- 把播客和直播流切成 TikTok/Shorts/Reels 竖屏短片
+- 通过对话让 AI 帮我改字幕、加文字、调速度
+- 剪片代理 campaign：按 brief 批量切片并读取播放量结算
+- 本地离线处理，不想把视频上传到云端
 
 ## 场景标签
 
-`AI 写作` `语音识别` `图像视频处理` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L20: **Clippy** turns a video, podcast or stream (YouTube, TikTok, Instagram, Twitch, Kick, Facebook…) into vertical **9
 > L23: * **picks the moments with the strongest hooks** with a local LLM (Qwen3-14B through Ollama), ranked against each o
-> L86: link ─► yt-dlp (≤4K SDR + Opus) ─► Demucs voice isolation ─► Whisper large-v3-turbo, the clips again with large-v3 
+> L67: |`clippy llm [mode]`|show or change the AI (`ollama`, `openrouter`, `claude`, `codex`, `none`); `--model`, `--test`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4cd306b35626` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cda2c104d811` · [字段定义](../../DATASET.md)*

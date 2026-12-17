@@ -1,10 +1,10 @@
 # ultralytics/iSky
 
-⭐ 88 · Swift · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/iSky) · [官网](https://apps.apple.com/us/app/isky/id1445737240) · 组织维护 · 中文 README
+⭐ 88 · Swift · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/iSky) · [官网](https://apps.apple.com/us/app/isky/id1445737240) · 组织维护
 
-**iOS 实时风格迁移相机应用：五种名画风格处理实时视频**
+**iOS 实时风格迁移相机应用，将摄像头画面转为名画风格**
 
-Ultralytics 开发的 iPhone/iPad 应用，使用 Core ML 风格迁移模型对设备摄像头实时视频做风格化处理，提供梵高星空、马赛克、Rain Princess、Candie、Udnie 五种风格，点击屏幕切换，支持暂停/播放与画面分享。源码以 Xcode 工程形式提供，需自行获取五个 .mlmodel 模型文件后编译安装，iOS 12.0+，App Store 提供发行版。采用 AGPL-3.0 与企业双许可。
+Ultralytics 出品的 iOS 应用，读取 iPhone/iPad 实时摄像头画面，用五个 Core ML 风格迁移模型（candy/mosaic/rain_princess/starrynight/udnie）生成名画风格视频，点击屏幕切换风格并支持暂停/分享。仓库不含模型文件，需自行准备五个 .mlmodel 放入 Models/ 目录，再以 Xcode 构建、开发者账号签名后安装到 iOS 12.0+ 设备；App Store 亦可直接获取。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Ultralytics 开发的 iPhone/iPad 应用，使用 Core ML 风格迁移模型对�
 
 ## 能力要点
 
-- Core ML 风格迁移模型实时处理摄像头视频
-- 五种绘画风格一键切换
-- 支持暂停/播放与画面分享
-- App Store 提供发行版，亦可从源码用 Xcode 构建
+- 五个 Core ML 风格迁移模型实时处理摄像头视频
+- 点击屏幕循环切换 5 种名画风格
+- 提供 App Store 安装与 Xcode 源码构建两种获取方式
 
 ## 适用场景
 
-- 用名画风格实时滤镜拍摄和创作视频画面
-- iOS 上体验设备端实时神经风格迁移
-- 学习 Core ML 与 Swift 的实时推理工程实现
+- 用 iPhone/iPad 实时把眼前的画面变成名画风格
+- 录制或分享风格化的视频内容
+- 在 iOS 设备上测试 Core ML 实时推理效果
 
 ## 场景标签
 
@@ -38,6 +37,8 @@ Ultralytics 开发的 iPhone/iPad 应用，使用 Core ML 风格迁移模型对�
 ## 证据(README 行号)
 
 > L10: Welcome to the Ultralytics iSky iOS App GitHub repository! 📖 This app leverages advanced neural network style-trans
+> L42: - **Core ML Style Models:** The five style-transfer models the Xcode project expects (`candy.mlmodel`, `mosaic.mlmo
+> L70: - **Tap the screen to cycle through 5 different painting styles:**
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a38d51f09468` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bf901ae24fa6` · [字段定义](../../DATASET.md)*

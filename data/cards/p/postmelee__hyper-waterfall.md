@@ -1,10 +1,10 @@
 # postmelee/hyper-waterfall
 
-⭐ 81 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/postmelee/hyper-waterfall) · 个人维护 · 中文 README
+⭐ 81 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/postmelee/hyper-waterfall) · 个人维护
 
-**人类主导的 AI 编码工作流：把会话上下文沉淀为可复用项目记忆**
+**给 AI 编码工作流的方法论：把会话上下文沉淀为可恢复的项目记忆**
 
-一套人机治理的 AI 编码方法论：将临时会话中的意图、决策、进度与验证证据，以 Issue、计划、Stage 报告、commit 与 PR 等结构化工件形式沉淀为持久项目记忆，使新会话、agent 或贡献者可从文档化基线继续工作。工作被拆分为带人工审批门的 Stage，推荐『1 Issue = 1 Task = 1 Branch = 1 Session』的小会话模式。通过向 AI 编码工具发送一句提示（从 docs/agent-entrypoint.en.md 开始）或 npx/brew CLI 采纳，支持 en/ko/zh-CN 三种语言包。
+Hyper-Waterfall 是一套人主导的 AI 编码工作流方法论：将临时会话中的意图、范围、计划、决策与验证证据定期沉淀为 Issue、计划文档、Stage 报告、commit、PR 等结构化项目工件，供新会话、agent 或贡献者从文档基线恢复上下文继续工作。推荐 1 Issue = 1 Task = 1 Branch = 1 Session 的小会话单元，源码改动前设人工审批门。通过向 AI 编码工具发送提示词或 npx/Homebrew CLI 完成 adoption，支持 en/ko/zh-CN 三种 locale，假定仓库使用 GitHub Issue、branch、PR 流程。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 会话上下文蒸馏为 Issue、Stage 报告、commit、PR 等结构化工件
-- 任务计划、实施计划与 Stage 边界处设人工决策门
-- 推荐 1 Issue = 1 Task = 1 Branch = 1 Session 的小会话模式
-- npx / Homebrew CLI 支持本地初始化（--dry-run 检查）
+- 把会话上下文蒸馏为 Issue、计划、Stage 报告、commit、PR 等持久项目工件
+- 源码修改前设人工审批门，保留方向、架构与质量决策权
+- 支持 Codex、Claude Code、Gemini CLI 等多个 AI 编码 agent 共用同一流程
+- 提供 npx 与 Homebrew 两种 CLI 安装/检查途径，支持 en/ko/zh-CN locale
 
 ## 适用场景
 
-- 跨多天、多会话、多 agent 的真实源码改动需要可追溯、可恢复
-- 让 Codex、Claude Code 等多种 AI 编码工具在同一纪律与共享上下文下工作
-- PR 评审者需要了解改了什么、为什么改、如何验证
+- 跨多天、多会话、多 agent 或多贡献者延续的源码开发任务
+- 让 AI 编码工具改代码但人保留范围与质量审批权
+- PR 审查时需要看到改动原因与验证证据
+- 新会话或新贡献者仅凭项目工件即可接手继续开发
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L11: Hyper-Waterfall is a **human-governed AI coding workflow** that distills ephemeral session context into persistent 
 > L95: > Hyper-Waterfall lets anyone apply the method to a GitHub repository and makes multiple AI coding agents, includin
-> L114: Hyper-Waterfall turns both weaknesses into workflow constraints. It distills work memory into project artifacts an
+> L81: npx hyper-waterfall@0.4.0 init --repo . --locale en --dry-run
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5271583ff012` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dab1a1a46efd` · [字段定义](../../DATASET.md)*

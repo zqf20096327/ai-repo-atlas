@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/MuLiuSaMa/MeowCode) · [官网](https://meowcode.cn) · 个人维护 · 中文 README
 
-**架构可自由编辑的本地编程 Agent 桌面应用**
+**可自由编辑架构的本地编程 Agent 桌面应用**
 
-基于 Electron + React 的本地编程 Agent 桌面应用，内核以本地 HTTP/SSE 服务运行、与界面仅通过事件流通信，可脱离 Electron 单独运行。提供文件读写、命令执行、浏览器操作、电脑控制等工具与四档审批机制，内置 13 种 Agent 角色的分层编排（架构以 JSON 配置编辑、保存即生效），并包含 Token 压缩治理、插件/MCP/技能市场、多来源数据导入与实验性自我学习。需 Windows 10/11 x64、Node.js 20+ 与 pnpm，密钥仅驻留内存。
+基于 Electron + React 的桌面编程 Agent，内核为独立 Rust 服务端（meow-agent-server），UI 仅通过 HTTP/SSE 通信，内核可单独运行或替换。支持 Anthropic/OpenAI 三种协议接入多家服务商，提供文件编辑、命令执行、浏览器操作、子 Agent 与 T0/T1/T2 分层编排；角色、门禁、工具白名单写在可编辑的架构图配置中，保存即生效。Token 治理、审批四档、会话持久化与自我学习（实验性，默认关闭）为内置能力。需要 Windows 10/11、Node.js 20+ 与 Rust 1.85+，从源码构建或打包安装。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内核与界面解耦，agent server 可被任意 HTTP 客户端接入
-- 13 种角色、T0/T1/T2 分层编排，架构存于可编辑的 harness.json
-- Token 治理：原生压缩、本地摘要、工具输出三层治理与输出预算预检
-- 内置市场 186 条技能/插件/MCP，支持从 Qoder、Codex 等应用导入数据
+- 内核与界面解耦：Rust 服务端可独立运行，任何 HTTP 客户端可接入
+- 架构图配置化编排：13 种角色、三层 lane、门禁条件保存即生效
+- Token 三层治理：原生压缩、本地摘要、输出预算预检
+- 内置市场 186 条技能/插件/MCP，支持从多款同类工具导入数据
 
 ## 适用场景
 
-- 在桌面端用自然语言驱动 Agent 完成代码修复与实现
-- 按项目自定义多 Agent 编排与审批门禁
-- 长会话场景下控制 Token 消耗与缓存命中
-- 把其他 Agent 工具的技能、记忆与 MCP 配置迁移过来
+- 让 Agent 在本地工作区完成代码修复、重构与验证
+- 通过编辑 harness.json 自定义多 Agent 编排流程
+- 长会话下控制 Token 消耗与缓存命中
+- 将其他 Agent 工具的技能与会话迁移到本工具
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L18: 一个**架构可以随你改**的本地编程 Agent 桌面应用。
-> L36: - 支持 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三种协议。
-> L55: - 13 种内置角色：`general` / `explore` / `planner` / `scoper` / `depth-prober` / `implementer` / `reviewer` / `verifier` 
+> L37: 一个**架构可以随你改**的本地编程 Agent 桌面应用。
+> L55: - 支持 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三种协议。
+> L169: 需要 Windows 10/11 x64、Node.js 20+、pnpm 与 Rust 1.85+（edition 2024）。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6694eabc6ed4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `becda7b3c9ad` · [字段定义](../../DATASET.md)*

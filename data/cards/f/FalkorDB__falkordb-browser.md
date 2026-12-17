@@ -2,9 +2,9 @@
 
 ⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/FalkorDB/falkordb-browser) · [官网](https://www.falkordb.com/) · 组织维护
 
-**FalkorDB 图数据库的浏览器端查询可视化管理界面**
+**FalkorDB 图数据库的 Web 可视化与管理界面**
 
-FalkorDB 的官方 Web 界面：连接数据库后可编写 Cypher 查询，结果以交互式 2D/3D 图或表格呈现，支持画布上就地增删改节点与关系、图的管理与 CSV 导入、用户与角色等服务器管理。可选启用 AI 辅助：自然语言转 Cypher 聊天、Fix with AI 与查询优化，可接 OpenAI、Groq、xAI、Ollama 或 LM Studio 模型。以 Docker 镜像、Kubernetes Helm、桌面应用、移动 shell 或源码方式运行，许可为 SSPL v1。
+面向 FalkorDB 的浏览器端管理界面：连接数据库后可编写 Cypher 查询，以交互式 2D/3D 图或表格查看结果，并在画布上直接增删改节点与关系；支持查询计划树（EXPLAIN/PROFILE）、图导入导出、CSV 导入、用户与角色管理及 OpenAPI 文档。部署形态包括 Docker、Kubernetes/Helm、Electron 桌面应用与移动端 shell，支持 FalkorDB 4.x/6.x 与 Redis/Valkey 后端。AI 辅助（自然语言转 Cypher、修复、优化）为可选功能，需自行配置模型接入。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ FalkorDB 的官方 Web 界面：连接数据库后可编写 Cypher 查询，结�
 
 ## 能力要点
 
-- Cypher 编辑器：语法高亮、自动补全、内联诊断与查询历史
-- 交互式 2D/3D 图画布，可按标签筛选与样式化节点
-- 可选 AI 辅助：自然语言转 Cypher、Fix with AI、Optimize，支持 OpenAI/Groq/xAI/Ollama/LM Studio
-- 多种部署形态：Docker、Kubernetes Helm、桌面安装包、移动 shell
+- Cypher 编辑器：语法高亮、自动补全、诊断修复与查询历史
+- 交互式 2D/3D 图画布，支持画布上直接编辑节点与关系
+- 可选 AI 辅助：自然语言转 Cypher、Fix with AI、Optimize
+- Docker/Kubernetes(Helm)/桌面/移动多形态部署
 
 ## 适用场景
 
-- 为 FalkorDB 图数据库编写并可视化探索 Cypher 查询结果
-- 在画布上直接编辑节点与关系、导入 CSV 数据
-- 用自然语言生成 Cypher 查询并获得修复与优化建议
-- 在 Kubernetes 集群中部署图数据库管理界面
+- 浏览和管理 FalkorDB 知识图谱数据
+- 用自然语言生成 Cypher 查询图数据库
+- 通过 Helm 在生产集群部署图数据库管理界面
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`知识图谱` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L20: FalkorDB Browser is the web interface for FalkorDB. Connect to a database, write Cypher,
-> L36: - **AI assistance (optional).** Chat (English to Cypher), **Fix with AI** and **Optimize**, with
-> L22: server, all from one place. It runs as a Docker image, on Kubernetes, as a desktop app or
+> L37: - **AI assistance (optional).** Chat (English to Cypher), **Fix with AI** and **Optimize**, with
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9d70eb1b1807` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ad554ea37af7` · [字段定义](../../DATASET.md)*

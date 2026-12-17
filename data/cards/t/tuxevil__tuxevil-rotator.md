@@ -2,9 +2,9 @@
 
 ⭐ 89 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**面向 agent 用户的多提供商多账号 LLM 代理网关**
+**多提供商多账号 AI 代理轮换网关：聚合免费额度统一本地端点**
 
-提供 OpenAI 兼容的本地网关端点，将请求路由到多个免费额度的 LLM 提供商账号：支持多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现已泛化为跨提供商轮换层（Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen），声明新提供商可在不修改核心引擎逻辑的情况下接入。提供 npm 包、Docker 镜像及面向非开发者的 agent 引导安装文档。README 明确警告使用该代理可能导致账号受到提供商 ToS 处罚（限制、封禁），建议使用一次性账号。
+OpenAI 兼容的本地网关，将多个免费额度 LLM 提供商聚合为单一端点，供 agent 调用。核心机制包括多账号负载均衡、按模型配额路由（sticky-quota/sequential-quota 等策略）、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现已泛化为可插拔提供商的轮换层。README 警告该非官方代理可能触发提供商 ToS 风控导致账号受限或封禁，建议使用低风险账号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容单一本地端点，支持 Chat Completions、Responses 与 Anthropic Messages 线格式
-- 多账号负载均衡、按模型配额路由与账号健康评分
-- Virtual Keys 访问控制与成本审计、遥测仪表盘
-- 提供 agent 引导安装文档（docs/agent-install-prompt.md）与旧版配置自动迁移
+- OpenAI 兼容单一本地端点，支持多账号负载均衡与按模型配额路由
+- 接入 Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen 等提供商
+- 账号健康评分、Virtual Keys 访问控制与成本审计
+- 非开发者可通过 AI agent 按 docs/agent-install-prompt.md 自动安装
 
 ## 适用场景
 
-- 让 Codex/Claude Code 等 agent 通过单一端点使用多个免费额度账号
-- 按模型配额自动在多个提供商账号间轮换请求
-- 对 agent 产生的 token 用量与成本进行审计
+- 为 Claude Code/Codex 等 agent CLI 聚合多个免费账号额度
+- 单账号下统一管理多提供商配额并路由请求
+- 通过仪表盘审计 token 用量与成本节省
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `986d64d5092f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `71af25842081` · [字段定义](../../DATASET.md)*

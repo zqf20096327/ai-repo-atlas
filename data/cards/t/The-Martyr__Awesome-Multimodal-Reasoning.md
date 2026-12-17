@@ -2,9 +2,9 @@
 
 ⭐ 111 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/The-Martyr/Awesome-Multimodal-Reasoning) · 个人维护
 
-**面向科研者的多模态 LLM 推理与生成论文清单**
+**面向研究者的多模态推理论文聚合清单**
 
-一个组织多模态大语言模型（图像、视频）推理相关论文的清单仓库，覆盖基于 RL 的推理方法与视觉生成（图像/视频生成）方向，并按 Survey、Image Reasoning 等类别组织条目。README 声明目标是尽可能全面覆盖所有相关论文以支持研究综述，而非只收录精选论文。条目按日期排列并附 arXiv 链接，部分附 GitHub 链接，列表处于持续更新状态。
+整理多模态大语言模型（图像/视频）中与推理相关的论文，并收录结合 RL/CoT 的视觉生成（图像/视频生成）方向论文。条目按 Survey、Image Reasoning 等类别组织，每条附 arXiv 链接与部分 GitHub 链接，持续更新。仓库声明目标是覆盖所有可能相关的论文以支持文献综述，而非仅挑选代表性工作，适用对象为开展相关研究的研究者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 持续更新的多模态推理论文清单，按 Survey、Image Reasoning 等类别组织
-- 覆盖基于 RL 的推理与视觉生成（图像/视频生成）方向
-- 声明以全面覆盖所有相关论文为目标，支持研究综述
+- 按 Survey、Image Reasoning 等类别组织论文条目
+- 覆盖 RL/CoT 驱动的多模态推理与视觉生成方向
+- 声明目标是全量覆盖相关论文以支持文献综述
+- 部分条目附 GitHub 代码链接
 
 ## 适用场景
 
-- 跟踪多模态推理与 RL 方向的最新论文
-- 撰写多模态推理相关综述时收集文献
-- 查找视觉生成与 CoT 结合的研究工作
+- 开展多模态推理方向的文献调研与综述撰写
+- 跟踪 RL/CoT 在多模态大模型中的最新论文
+- 为相关课题查找已有的代码与论文资源
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This is a repository for organizing papers related to Multimodal Reasoning in Multimodal Large Language Models (Imag
 > L9: **This repository aims to cover ALL possibly relevant papers to support research surveys, not just selected best pap
-> L17: ### Survey
+> L15: ## Paper List (Updating...)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a1dea8c55e7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `782547c83af8` · [字段定义](../../DATASET.md)*

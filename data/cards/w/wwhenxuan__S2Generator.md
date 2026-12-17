@@ -1,10 +1,10 @@
 # wwhenxuan/S2Generator
 
-⭐ 152 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wwhenxuan/S2Generator) · 组织维护 · 中文 README
+⭐ 152 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wwhenxuan/S2Generator) · 个人维护
 
-**面向时序基础模型预训练的序列-符号双模态数据生成库**
+**为时序基础模型预训练生成符号-序列双模态数据**
 
-从时序是复杂动力系统外在表现的角度，构建符号表达式与激励时序的双模态数据生成机制：基于二叉树构建多样的复杂系统 f(·)，用 5 种激励生成方法（MixedDistribution、ARMA、ForecastPFN、KernelSynth、IntrinsicModeFunction）采样输入 X，输出响应序列 Y=f(X)。另含 ARIMA、KalmanFilter、MarkovSwitching 等可学习模拟器与 SCM 模块。已封装上传 PyPI，论文被 NeurIPS 2025 接收，用其预训练的 SymTime 完成预测/分类/插补/异常检测微调。
+以时间序列是复杂动力学系统外部表现这一视角为出发点，通过二元树构建符号表达式 f(·) 表示的复杂系统，配合 5 种激励序列生成方法（混合分布、ARMA、ForecastPFN、KernelSynth、本征模态函数），采样激励 X 并生成响应 Y=f(X)，实现符号表达式与时序数据的成对无限生成。以 pip 包发布，提供统一接口 SeriesSymbolGenerator、自定义表达式生成器与可视化工具。NeurIPS 2025 论文配套代码，SymTime 在该合成数据上预训练。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 二叉树构建复杂系统 + 5 种激励生成方法组合出多样时序数据
-- CustomSymbolGenerator 支持绑定用户指定的符号表达式
+- 符号表达式（复杂系统）与时序数据成对生成
+- 5 种激励序列生成方法（混合分布/ARMA/ForecastPFN/KernelSynth/IMF）
+- 支持用户自定义符号表达式绑定生成
 - 多变量维度与序列长度可在 run 方法中调整
-- 配套 IQSimulator 与 SCM 复现模块（TabPFNv3、CauKer、TiRex-2）
 
 ## 适用场景
 
-- 为时序基础模型预训练批量生成合成训练数据
-- 按自定义复杂系统表达式采样激励-响应序列
-- 研究符号回归与时序生成结合的算法实验
+- 为时序基础模型预训练生成合成数据
+- 按自定义复杂系统表达式生成激励-响应序列
+- 复现论文中的 SCM、VARX 等生成算法用于研究
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:时序数据合成/科研工具
 
 ## 证据(README 行号)
 
 > L7: This mechanism enables the unrestricted generation of a vast number of complex systems represented as symbolic expre
-> L8: By inputting the excitation into these complex systems, we obtain the corresponding response time series $Y=f(X)$.
-> L21: **[Sep. 2025]** Our paper "Synthetic Series-Symbol Data Generation for Time Series Foundation Models" has been acce
+> L9: This method allows for the unrestricted creation of high-quality time series data for pre-training the time series f
+> L56: symbols, inputs, outputs = generator.run(
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `513f315c77c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c7e92d46e9ea` · [字段定义](../../DATASET.md)*

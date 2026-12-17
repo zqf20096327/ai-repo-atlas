@@ -1,10 +1,10 @@
 # sawfwair/mere-run
 
-⭐ 102 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 个人维护
+⭐ 102 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 组织维护
 
-**面向开发者和创作者的本地 AI 媒体生成与推理运行时**
+**本地 AI 运行时：CLI 生成图文音视频并托管 OpenAI 兼容 API**
 
-mere.run 是一个本地 AI 运行时，通过 CLI 提供图像生成、文本对话、语音合成与转录、音乐/视频生成、视觉分析、3D 重建、地理空间推理等命令，并支持 LoRA 适配器训练、模型评估和可移植工作流图。内置模型管理（pull/info/preflight）与 OpenAI 兼容 API 服务器。以 Apple Silicon macOS 为主要平台，同时提供 headless Linux CUDA 包；仓库附带核心库与 mere.run 可执行文件，另有 macOS Studio 应用与 iOS 客户端。
+面向开发者与创作者的本地 AI 运行时，以 CLI（mere.run）为核心，覆盖文本对话、图像/视频/音乐/音效/语音生成、视觉分析与三维重建等流程，并提供模型下载管理、LoRA 适配器训练、评测、可移植工作流图，以及回环 OpenAI 兼容 API 服务。Apple Silicon macOS 为主要平台，另提供无头 Linux CUDA 包；macOS Studio 应用与 iOS 客户端共用同一 CLI、模型库与运行历史。模型许可与内存需求各异，下载前需查看目录条目并运行 preflight。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@ mere.run 是一个本地 AI 运行时，通过 CLI 提供图像生成、文本�
 
 ## 能力要点
 
-- CLI 覆盖文本、图像、视频、音乐、语音、视觉、3D、地理空间等工作流
-- 模型拉取含 preflight 检查、清单校验与许可条款确认
-- 提供 OpenAI 兼容 API 服务器（chat/embeddings/images/speech 等）
-- 支持本地 LoRA 适配器训练与评估包运行
+- 命令行覆盖文本、图像、视频、音乐、语音、视觉、三维等多类生成与分析工作流
+- 提供 OpenAI 兼容的 chat/embeddings/images/speech/transcription API 服务
+- 支持本地 LoRA 适配器训练、评测包运行与模型基准检查
+- 类型化工作流图支持本地、SSH 或 relay 执行，可恢复、可重试
 
 ## 适用场景
 
-- 在没有托管推理服务的情况下本地生成图像/音乐/视频
-- 通过 OpenAI 兼容 API 在本机为应用提供模型服务
-- 本地训练 LoRA 适配器并运行模型评估
-- 在 Apple Silicon 机器上运行多模态推理工作流
+- 在 Apple Silicon 机器上离线运行文本与多模态模型
+- 本地生成与编辑图像、视频、音乐和语音
+- 为本地模型暴露 OpenAI 兼容 API 供客户端接入
+- 训练并管理 LoRA 适配器与运行评测
 
 ## 场景标签
 
-`图像生成` `语音合成` `视频生成` `多模态` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: mere.run is a local AI runtime for developers and creators. Use its command-line
+> L14: geospatial data. You can also train adapters, evaluate models, serve an
 > L17: Apple Silicon macOS is the primary platform. Headless Linux CUDA packages are
+> L108: |API serving|`api serve`, `open-webui quickstart`, `model runtime`, `status`|OpenAI-compatible chat, embeddings, i
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `243fc6a49d25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `2b1135b53bfb` · [字段定义](../../DATASET.md)*

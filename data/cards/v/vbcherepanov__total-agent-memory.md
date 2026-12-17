@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护 · 中文 README
 
-**为 AI 编程 agent 提供本地持久记忆的 MCP 服务器**
+**为 AI 编码智能体提供本地持久记忆的 MCP 服务器**
 
-TAM 是面向 AI 编程 agent 的开源记忆服务器：在本地 SQLite 上存储决策、方案、事实、错误与会话摘要，通过 MCP 提供给 Claude Code、Codex CLI、Cursor 等任意 MCP 客户端使用，无需改代码。检索融合 BM25、本地嵌入、模糊匹配与知识图谱，经本地交叉编码器重排；默认配置写入和检索均不调用 LLM，可离线复现。事实可带有效期并可被新值取代。面向日常使用编程 agent 的开发者和需要本地可检视记忆基线的研究者，也可作为带角色与审计的团队服务器运行。
+total-agent-memory（TAM）是一个开源记忆服务器：在本地存储编码智能体的决策、解法、事实、错误与会话摘要，通过 MCP 供任意 MCP 客户端调用，无需改代码。检索融合 BM25 全文、本地嵌入、模糊匹配与知识图谱，经 RRF 融合后再由本地 cross-encoder 重排；默认档写入与检索均不调用 LLM，可离线复现。事实支持有效期与新旧替换。README 给出 LoCoMo/LongMemEval/BEAM 基准数据与复现脚本；同一包可作团队服务器运行，区分个人/部门/公司存储并带审计记录。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ TAM 是面向 AI 编程 agent 的开源记忆服务器：在本地 SQLite 上存
 
 ## 能力要点
 
-- 74 个 MCP 工具，本地检索融合 BM25/嵌入/知识图谱并交叉编码器重排
-- 默认路径不调用 LLM，检索可离线测量与复现
-- 事实带有效期（kg_add_fact/kg_at），新值可取代旧值
-- 多种安装渠道：PyPI、Docker、npx 连接器、Claude Code 插件
+- 通过 MCP 提供 74 个工具，注册向导自动检测 Claude Code、Codex、Cursor 等 9 类客户端
+- BM25+本地嵌入+模糊匹配+知识图谱的 RRF 融合，本地 cross-encoder 重排，默认路径零 LLM 调用
+- 事实可带有效期区间，单值事实新值可替代旧值
+- PyPI/Docker/npx/插件/源码多通道分发，数据存于本机（~/.tam/）
 
 ## 适用场景
 
-- 让编程 agent 跨会话记住技术决策与项目约定
-- 新会话直接查询此前的方案与错误修复记录
-- 团队共享记忆：个人/部门/公司分区与审计
-- 本地可复现的记忆基线用于研究评测
+- 让编码智能体在新会话中回忆此前的技术决策与项目约定
+- 需要可本地运行、可检视的记忆基线做研究对比
+- 团队共享一份记忆并区分个人/部门/公司存储范围
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: total-agent-memory (TAM) is an open-source memory server for AI coding agents.
 > L20: through the Model Context Protocol (MCP), so
-> L21: any MCP client can use it without code changes.
+> L58: **Register it with your clients.** Run `tam setup` at a terminal. The wizard
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5837d8792bf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `da39eb663787` · [字段定义](../../DATASET.md)*

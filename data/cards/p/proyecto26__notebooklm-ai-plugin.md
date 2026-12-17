@@ -1,10 +1,10 @@
 # proyecto26/notebooklm-ai-plugin
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/proyecto26/notebooklm-ai-plugin) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/proyecto26/notebooklm-ai-plugin) · 组织维护
 
-**让 Claude Code 等 AI agent 操作 NotebookLM 的技能插件**
+**让 AI Agent 操作 Google NotebookLM 的技能插件**
 
-遵循 Agent Plugins v1.0.0 与 Agent Skills 规范的 NotebookLM 技能插件，供 Claude Code、OpenClaw 等可执行 shell 命令的 AI agent 调用。功能包括：与笔记本 AI 对话（带引用）、生成 9 类产物（幻灯片、音频/视频概览、思维导图、闪卡、测验、信息图、报告、数据表）、管理来源（URL/YouTube/文件）、快慢两档网络研究与笔记管理。机制上用 Chrome DevTools Protocol 完成 Google 登录并缓存 Cookie，之后通过 Google 内部 batchexecute RPC 直接调用；无官方 API，RPC 方法 ID 可能随 Google 变更而失效，受 NotebookLM 免费版每日额度限制。
+以 Agent Skills/Claude Code 插件形式发布的技能包，安装在 .claude/skills/ 目录后，由 Claude Code、OpenClaw 等可执行 shell 命令的 Agent 触发，通过自然语言指令调用 Google NotebookLM：与笔记本 AI 对话、管理来源（URL/YouTube/文件/文本）、运行快/深度网络检索、管理笔记，并生成幻灯片、音频/视频概述、思维导图、闪卡、测验、信息图、漫画、报告等 9 类产物。架构上先用 Chrome DevTools Protocol 完成 Google 登录并缓存 Cookie，之后直接走 batchexecute RPC，免浏览器开销。限制包括流式媒体需手动下载、RPC 方法 ID 可能随 Google 变更失效。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 生成 9 类产物：幻灯片、音频/视频概览、思维导图、闪卡、测验、信息图、报告、数据表
-- CDP 完成一次性 Google 登录后走 batchexecute RPC，产物生成无浏览器开销
-- 来源管理支持 URL、YouTube、PDF/DOCX/EPUB 等文件与粘贴文本
-- 同时提供根 plugin.json（可移植）与 .claude-plugin/ 清单（Claude Code 原生安装）
+- 生成 9 类产物：PDF/PPTX 幻灯片、M4A 音频、MP4 视频、思维导图、闪卡、测验、信息图、漫画、报告
+- 混合架构：CDP 完成一次认证，后续操作走 batchexecute RPC 直连
+- 来源管理支持 URL、YouTube 字幕、多格式文件上传与粘贴文本
+- 遵循 Agent Plugins v1.0.0 打包标准与 Agent Skills 规范，兼容 Claude Code 原生清单
 
 ## 适用场景
 
-- 在终端里通过对话让 Claude 操作我的 NotebookLM 笔记本
-- 把研究论文上传为来源并自动生成学习指南或播客式音频
-- 让 agent 跑深度网络研究并自动把来源导入笔记本
+- 在终端用自然语言让 Agent 为笔记本生成学习指南或幻灯片
+- 把网页、YouTube 视频和本地文件批量导入 NotebookLM 笔记本
+- 跑深度网络检索并自动把结果导入笔记本
+- 为课程材料批量生成闪卡与测验
 
 ## 场景标签
 
-`知识库管理` `科研工具` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: **Bring the full Google NotebookLM experience to Claude Code, OpenClaw and any other AI agents that execute shell co
 > L16: This plugin follows the Agent Plugins v1.0.0 packaging standard
-> L202: **Hybrid approach:** Chrome DevTools Protocol (CDP) handles Google authentication once, then all operations use di
+> L205: **Hybrid approach:** Chrome DevTools Protocol (CDP) handles Google authentication once, then all operations use di
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5da0fe273406` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `321be4070949` · [字段定义](../../DATASET.md)*

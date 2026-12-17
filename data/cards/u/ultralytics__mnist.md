@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/mnist) · [官网](https://ultralytics.com) · 组织维护
 
-**MNIST 手写数字数据集上的卷积网络实验沙盒**
+**在 MNIST 上试验 CNN、ResNet 等架构的 PyTorch 沙盒**
 
-Ultralytics 维护的 PyTorch 实验仓库：在 MNIST 手写数字数据集上训练和测试卷积网络、ResNet 等神经网络架构。默认 train.py 训练 ConvNetb 20 个 epoch，读取自带的 MATLAB .mat 格式训练/测试文件（源自 Yann LeCun 的 MNIST 数据库）；另提供 train_resnet.py、train_sandd.py、train_xview_classes.py 等实验入口。需要 Python 3.7+，依赖 numpy、scipy、torch、torchvision、opencv-python、h5py、tqdm，通过 pip 安装 requirements.txt 后运行。采用 AGPL-3.0 与企业双许可模式。
+Ultralytics 维护的 MNIST 实验沙盒仓库，提供在 MNIST 数字数据集上训练与测试不同神经网络架构的代码。默认脚本 train.py 以打包的 .mat 数据训练 ConvNetb 20 个 epoch，另提供 train_resnet.py、train_sandd.py、train_xview_classes.py 等实验入口。依赖 numpy/scipy/torch/torchvision/opencv-python/h5py/tqdm，Python 3.7+，通过 pip 安装 requirements.txt 后即可运行。以 AGPL-3.0 许可开源，商业用途需企业许可。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@ Ultralytics 维护的 PyTorch 实验仓库：在 MNIST 手写数字数据集上�
 
 ## 能力要点
 
-- 在 MNIST 上训练卷积网络、ResNet 等多种架构
-- 默认脚本训练 ConvNetb 20 个 epoch，使用自带 .mat 数据文件
-- 提供 train_resnet.py / train_sandd.py / train_xview_classes.py 等实验入口
+- 默认脚本训练 ConvNetb 20 epochs，使用打包的 MNIST .mat 数据
+- 提供 train_resnet.py、train_sandb.py、train_xview_classes.py 等多个实验入口
+- h5py 支持 v7.3 .mat 文件读取
 
 ## 适用场景
 
-- 在手写数字数据集上快速试验不同网络结构
-- 作为卷积网络与 ResNet 的学习/教学实验代码
-- 对比多种架构在 MNIST 上的训练表现
+- 在 MNIST 上训练和测试自定义卷积网络架构
+- 运行 ResNet 等架构的入门实验
+- 学习 PyTorch 训练流程的沙盒环境
 
 ## 场景标签
 
-`目标检测` `教程课程` · 领域:学习与行业
+ · 领域:机器学习/计算机视觉实验
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6029df59e711` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7bd72aceb9b1` · [字段定义](../../DATASET.md)*

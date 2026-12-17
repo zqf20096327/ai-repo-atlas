@@ -1,10 +1,10 @@
 # GetStream/awesome-ai-news
 
-⭐ 104 · 推送 2026-12-15 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 组织维护
+⭐ 104 · 推送 2026-12-15 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 个人维护
 
-**面向开发者的按月整理 AI 新闻与资源清单**
+**面向开发者的月度 AI 新闻与资源清单**
 
-按月（2026 年 9 月至 12 月）收录 AI 领域动态的清单仓库：每条目列出模型发布、产品更新、开源项目与收购事件，覆盖语音、视觉、推理、Agent 等方向，条目附公司名、参数规模、许可证或试用链接等一句话说明。无安装与运行内容，读者以浏览条目获取当月资讯。条目按月份分节组织，无分类索引。
+以 Markdown 清单形式按月汇总 AI 领域动态，覆盖模型发布（语音、图像、视频、代码、决策等方向）、开源权重模型与相关工具。内容为带一句话说明的新闻条目列表，部分条目附论文、博客或项目链接。仓库本身不提供代码、安装方式或运行说明，定位为面向开发者追踪当月 AI 进展的资源索引，可按月份浏览条目。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按月分节收录 AI 模型发布与产品动态
-- 条目覆盖语音、视觉、Agent、TTS/STT 等多个方向
-- 注明部分开源模型的许可证（Apache-2.0 等）与发布渠道
+- 按月份组织的 AI 新闻条目清单（December 2026 / November 2026 / October 2026 等）
+- 覆盖语音、图像、视频生成、代码、时序预测、决策模型等多类模型发布
+- 部分条目附论文、博客、项目页或 X 帖子链接
 
 ## 适用场景
 
-- 快速浏览本月 AI 领域发布了哪些新模型与产品
-- 跟踪开源模型发布及其许可证信息
-- 了解 AI 公司的收购与合作动态
+- 想快速浏览当月 AI 模型发布动态
+- 查找某月开源权重模型与相关工具的发布线索
+- 跟踪语音/多模态/Agent 领域新模型的论文与项目链接
 
 ## 场景标签
 
@@ -36,8 +36,8 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI News & Tools For Developers
 > L3: AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for de
-> L5: ## December 2026
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `dfb0decefd86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d9487969823f` · [字段定义](../../DATASET.md)*

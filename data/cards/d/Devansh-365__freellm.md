@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
 
-**自托管 OpenAI 兼容网关：聚合 10 家免费 LLM 供应商自动切换**
+**自托管的 OpenAI 兼容免费 LLM 网关，多服务商自动切换**
 
-以 TypeScript 编写的自托管 API 网关，将 Groq、Gemini、NVIDIA NIM、Cloudflare Workers AI、Amazon Nova、OpenRouter、Z.ai、Requesty、Kilo Gateway 与本地 Ollama 聚合到单个 OpenAI 兼容端点。核心机制包括限流/故障时的自动 failover、多密钥轮换、响应缓存、熔断器、三个策略型 meta-model（free/free-fast/free-smart）以及实时仪表盘。面向不想为开发期 LLM 调用付费的开发者；各供应商免费额度条款与隐私限制由用户自行确认。提供 Docker 镜像、Railway/Render 一键部署与源码运行三种方式。
+以 TypeScript 编写的自托管网关：把 Groq、Gemini、NVIDIA NIM、Cloudflare Workers AI、Amazon Nova、OpenRouter、Z.ai、Requesty、Kilo Gateway 与本地 Ollama 的免费额度聚合到一个 OpenAI 兼容端点，单个服务商限流或故障时自动路由到下一个。提供 free/free-fast/free-smart 三个元模型、多 key 轮换、响应缓存、熔断器、虚拟子密钥、浏览器安全令牌与实时仪表盘。各免费层附有配额与隐私限制（部分免费提示可能被用于训练），作者定位为个人或团队自托管使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI SDK 兼容：改 base URL 即可接入，支持 Python 与 TypeScript 客户端
-- 自动 failover 与熔断器：限流或宕机的供应商被跳过，路由原因写入响应头
-- 多密钥轮换、虚拟子密钥、每用户限流与浏览器安全令牌
-- 响应缓存（SHA-256 键 + LRU + TTL）与 24h 令牌预算追踪仪表盘
+- 一个 OpenAI 兼容端点接入 10 个服务商、30+ 模型，限流自动故障转移
+- 三个元模型（free/free-fast/free-smart）按可用性、延迟或能力路由
+- 多 key 轮换、熔断器、响应缓存（~23ms、零配额消耗）
+- 虚拟子密钥、按用户限流与浏览器安全 HMAC 令牌
 
 ## 适用场景
 
-- 开发迭代期零成本调用多家免费 LLM，避免 429 限流中断
-- 为自建应用暴露网关并给终端用户分配限流子密钥
-- 静态站点通过短签名令牌直接调用，无需自建鉴权后端
-- 敏感场景下启用隐私路由，跳过会用提示词训练的供应商
+- 不付费调用多家免费 LLM 服务商的 API
+- 开发迭代中用响应缓存避免重复消耗配额
+- 给应用终端用户暴露带限流的 LLM 网关
+- 把本地 Ollama 作为免费兜底服务商
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L15: FreeLLM is an OpenAI-compatible gateway that routes across Groq, Gemini, NVIDIA NIM, Cloudflare Workers AI, Amazon 
 > L19: Drop-in for any OpenAI SDK. Swap the base URL. Keep your code.
-> L50: - **Drop-in OpenAI SDK.** Swap your base URL. Keep your code.
+> L99: > FreeLLM is self-hosted software for personal or team use with your own API keys. Deploying it puts it on infrastr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `131971e5807d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `acd99fc5f357` · [字段定义](../../DATASET.md)*

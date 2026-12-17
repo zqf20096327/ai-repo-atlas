@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Liam-Frost/AutoApply) · 个人维护 · 中文 README
 
-**本地运行的求职 AI Agent：找职位、评分、代填申请并跟踪结果**
+**求职者本地运行的 AI 投递 Agent：找职位、打分、填表、追踪**
 
-AutoApply 是运行在用户自己电脑上的求职助手：读取所选雇主（Greenhouse、Lever、Ashby、SmartRecruiters、Workday 等 46 家雇主、16 个职位板）的招聘页，按用户可编辑的自然语言规则打分；一个 AI agent 打开雇主站点逐项完成申请表（读取页面、注册登录、从简历与档案填表、上传文件），缺什么向用户提问而不臆造；提交方式由用户选定（自动/审批/交还窗口），并以只读方式收邮件跟踪结果，提供日历、面试准备页、Telegram/Discord 卡片与逐次模型调用成本记录。依赖 Claude 或 ChatGPT 订阅或 API key；不绕过 CAPTCHA 与人工验证。
+运行在用户自己电脑上的求职申请 Agent：读取指定雇主招聘页（支持 Greenhouse/Lever/Ashby/SmartRecruiters/Workday 等平台，46 家雇主与 16 个职位板），用可编辑的自然语言规则打分过滤，再由 AI agent 打开雇主网站完成登录注册、按简历与档案填写表单、上传材料；无法回答的问题向用户询问，提交方式由用户逐条审批或授权自动。同时只读邮箱追踪回执、维护日历、生成面试准备页，并记录每次模型调用的 token 与费用。无屏幕环境可经 Docker/systemd 服务运行。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ AutoApply 是运行在用户自己电脑上的求职助手：读取所选雇主�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI agent 逐步代填申请表，缺口信息向用户提问而非臆造
-- 提交三种人工门控模式：自动（默认）、审批后、停在最后一步交还窗口
-- 只读邮箱跟踪确认/拒信/面试邀请并更新申请状态
-- 每次模型请求记录 token 与成本；单次申请默认 400 步、45 分钟预算
+- AI agent 逐步操作雇主网站完成申请，缺答内容询问用户而非猜测
+- 自然语言打分规则先过滤职位，节省 AI 消耗
+- 邮箱只读追踪回执/拒信/面试邀请并更新申请状态
+- 每次模型请求记录 token、费用与单次申请成本
 
 ## 适用场景
 
-- 让 agent 代我逐个完成目标雇主的在线申请表
-- 跟踪所有申请的状态并集中管理面试日程
-- 在 Linux 服务器/NAS 上长期定时跑职位扫描
+- 让 AI 替我批量跟进目标雇主的招聘页并代填申请表
+- 统一追踪投递进度、面试日程与邮箱里的回执
+- 为每场面试生成带来源核对的准备页并练习问答
 
 ## 场景标签
 
-`AI 助手` `网页抓取` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4:  It finds postings, scores them against your own rules, and an AI agent works each application
 > L24: |**Applies**|For a posting worth it, one AI agent opens the employer's site and works the application the way a car
+> L99: 2. Connect an AI service when you need it. Add your résumé and check any profile draft against it. A cover letter i
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e55d5b1f2003` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0cdabe30eb26` · [字段定义](../../DATASET.md)*

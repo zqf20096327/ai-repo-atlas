@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**自托管/本地优先的邮件日历工具，可选 AI 筛选**
+**自主可控邮箱的自动化邮件/日历客户端，AI 筛选可选**
 
-ohmail 是以同意优先为原则的邮件与日历工具，连接用户已有的邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 服务器）。核心机制包括首次来信者进入 Screener 等待用户逐一决定、分类整理为 News 与 Receipts 列表、规则存储在邮箱自身的 IMAP 文件夹中。提供 Standalone Desktop、ohmail Cloud 与自托管服务器三种形态，支持 Linux/macOS/Windows/iOS/Android。AI 功能默认关闭，可用 Anthropic/OpenAI key 或通过 Ollama 接本地模型。许可为 AGPL-3.0。
+连接用户已有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP）的邮件与日历工具，核心机制包括首次发件人待审的 Screener、新闻/收据分类、对话视图、即时搜索、键盘操作，并以真实 IMAP 移动和存于邮箱内的规则保持数据归属。AI（云端或经 Ollama 本地模型）仅在用户开启时提供建议与草稿，不替代用户决策。提供 Cloud 托管、Docker Compose 自托管与桌面/移动客户端，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ohmail 是以同意优先为原则的邮件与日历工具，连接用户已有�
 
 ## 能力要点
 
-- Screener 首次来信需用户同意，规则可读可撤销
-- 邮箱保持 IMAP 源头，规则以 JSON 消息存在邮箱内
-- AI 可选用 Anthropic/OpenAI key 或经 Ollama 使用本地模型
-- 支持 Docker Compose 自托管与桌面/移动/网页多端
+- Screener 首次发件人按地址/域名一次决定，规则存于邮箱本身
+- AI 建议/草稿可选：自有 API key 或经 Ollama 本地模型
+- 真实 IMAP 移动到少量普通文件夹，设置以版本化 JSON 存在邮箱中
+- 默认拦截追踪像素、伪装企业身份邮件直接入 Spam，无遥测
 
 ## 适用场景
 
-- 自托管一套连接现有邮箱的邮件客户端
-- 对陌生发件人逐一审批后再收入收件箱
-- 用本地模型做可选的邮件建议与草稿
+- 自托管一套连接现有 IMAP 邮箱的隐私邮件客户端
+- 用首次发件人筛选机制控制谁能进入收件箱
+- 在桌面、手机与自托管服务器间同步使用同一邮箱的规则
 
 ## 场景标签
 
- · 领域:效率工具/邮件与日历
+ · 领域:效率/邮件工具
 
 ## 证据(README 行号)
 
-> L3:  Consent-first, automated mail. and calendar.
 > L81: - **AI only if you want it.** Standalone Desktop uses your own Anthropic, OpenAI or OpenCode Go key, or a local mod
-> L100: ## Install
+> L96: Gmail, iCloud, Fastmail, Microsoft 365 and any IMAP server. Gmail and iCloud connect with an app password. Microsof
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `27b16f747357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `afe6c5555622` · [字段定义](../../DATASET.md)*

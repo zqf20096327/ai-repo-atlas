@@ -2,15 +2,15 @@
 
 ⭐ 85 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
 
-**给独立 DIT 与小团队的本地优先媒体资产管理器，AI 元数据与语义搜索**
+**本地优先的媒体素材管理器，AI 语义搜索找镜头**
 
-面向独立 DIT 和小型摄制团队、本地自托管的素材管理层：摄入素材后生成 AI 元数据（Whisper large-v3-turbo 转写带四层防幻觉保护、qwen2.5vl 视觉描述、自动标签），提供中/英/日语义搜索与库内对话（RAG）；同时覆盖现场 DIT 流程——多目标并行卸载卡、逐文件哈希校验、ASC MHL v2 清单、摄影机报告 CSV。通过 DaVinci Resolve 插件、EDL/FCPXML 导出、REST API 与只读 MCP 接入剪辑流程。读取 Sony XAVC sidecar、EXIF 等专业相机元数据，360 素材（Insta360/GoPro Max）先重投影再索引。许可为 PolyForm Perimeter（source-available，任何用途含商用免费）。macOS/Windows 提供安装包，仍需 FFmpeg 与 Ollama。
+arkiv 是面向 DIT 工作流的本地素材元数据层：摄取素材后用 Whisper 转录、qwen2.5vl 视觉打标生成元数据，经 ChromaDB 建立中/英/日语义搜索索引；提供 DaVinci Resolve 插件（搜索、带 clip color 导入、帧标记）、EDL/FCPXML 导出、卡片 offload（多目标校验、ASC MHL v2）、REST API 与只读 MCP 服务。支持 Sony XAVC sidecar 与 Insta360/GoPro Max 360 素材重投影。桌面版用 Tauri 打包，另有源码运行方式；Intel Mac 与 Linux 无预编译包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Whisper large-v3-turbo 转写 + 四层防幻觉保护（VAD→no_speech→空/重复过滤→LLM 纠正）
-- 中/英/日三语语义搜索与带会话记忆的库内 Chat（RAG）
-- 多目标并行卸载 + 哈希校验 + ASC MHL v2 清单，卸载过程不删源卡
-- DaVinci Resolve 插件：库内搜索、带片段颜色导入、打帧标记；另有 EDL/FCPXML/CSV 导出与 REST API/只读 MCP
+- 中/英/日语义搜索画面内容与转录，含 Library Chat RAG 助手
+- Whisper large-v3-turbo 转录 + 4 层反幻觉防护链
+- DaVinci Resolve 插件与 EDL/FCPXML/SRT 导出，ASC MHL v2 offload
+- 读取 Sony XAVC sidecar 元数据并重投影 360 素材
 
 ## 适用场景
 
-- 海量素材里用自然语言（中/英/日）找到想要的镜头
-- 现场 DIT 做卡备份、校验与 MHL 哈希清单
-- 把 AI 标签、评分和相机元数据带进 DaVinci Resolve 剪辑流程
+- 单人 DIT 或小团队管理现场素材卡 offload 与备份校验
+- 用自然语言在素材库中找特定画面和镜头（含无人声 B-roll）
+- 在 DaVinci Resolve 内检索并导入带元数据的片段
+- 让 Claude/OpenClaw 通过 MCP 查询素材库
 
 ## 场景标签
 
-`语义搜索` `语音识别` · 领域:知识与检索
+`RAG` `语义搜索` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: arkiv sits between your media drive and DaVinci Resolve: it ingests your footage, attaches AI-generated metadata (t
-> L16: Designed for solo DITs and small crews who own their data: local-first, self-hosted, source-available (PolyForm Per
-> L61: - Card offload: parallel multi-destination copy + per-file hash verify + resumable, and it **never deletes the sour
+> L55: - Whisper large-v3-turbo transcription + a **4-layer anti-hallucination guard** (VAD silence filter → no_speech thr
+> L66: - DaVinci Resolve plugin: search, import with clip color, add frame markers
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c11ce1909f3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f86c089cd6c1` · [字段定义](../../DATASET.md)*

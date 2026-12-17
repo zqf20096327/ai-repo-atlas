@@ -1,10 +1,10 @@
 # llm-exe/llm-exe
 
-⭐ 139 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 个人维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 组织维护
 
-**JS/TS 库：提供建构块简化 LLM 应用开发维护**
+**构建 LLM 应用的 JS/TS 基础组件库**
 
-面向 JavaScript/TypeScript 的 LLM 应用开发包，提供 useLlm、createChatPrompt、createParser、createLlmExecutor、defineSchema 等构件：提示词模板支持 Handlebars 语法，内置解析器将 LLM 文本回复转为带类型的值（JSON、数字、布尔、列表等），支持自定义解析器与 schema 校验；提供状态管理（对话历史）、onSuccess/onError/onComplete 事件钩子用于日志与指标，支持 LLM 函数调用与执行器嵌套调用。通过 npm 安装，ESM-first 且兼容 CommonJS。
+面向 JavaScript/TypeScript 开发者的构建组件库，提供 useLlm 调用多提供商模型、基于 Handlebars 的类型化提示模板、将 LLM 文本回复解析为 JSON/数字/布尔等类型值的解析器，以及 LLM 执行器、状态管理与成功/错误事件钩子。通过统一接口在不修改代码的情况下切换 OpenAI、Anthropic、xAI、Google、AWS Bedrock、Ollama、DeepSeek 等提供商的模型，另提供无需 API key 的 mock 模式便于测试。通过 npm 安装，ESM 优先，兼容 CommonJS。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- useLlm/createChatPrompt/createParser/createLlmExecutor 等模块化构件
-- 内置解析器将 LLM 回复转为带类型值，支持自定义解析器与 schema 校验
-- 提供对话状态管理与 onSuccess/onError/onComplete 事件钩子
-- 内置 chat-mock 模型可无 API key 本地测试
+- 统一接口调用多家提供商模型而无需改动代码（OpenAI/Anthropic/xAI/Google/AWS Bedrock/Ollama/DeepSeek）
+- Handlebars 提示模板支持类型检查与 strict 输入校验
+- 内置解析器将 LLM 回复转为类型化值（JSON/数字/布尔/列表等），支持自定义解析器
+- 无需 API key 的 chat-mock 模式，便于本地测试
 
 ## 适用场景
 
-- 在 TypeScript 中编写带类型输出的 LLM 函数
-- 切换不同 LLM 提供商而无需修改调用代码
-- 用 Handlebars 模板管理结构化提示词
-- 为 LLM 调用添加日志与指标钩子
+- 在 TypeScript 项目中以类型安全方式构建 LLM 驱动的函数
+- 在不改代码的前提下切换不同 LLM 提供商
+- 解析并校验 LLM 的结构化输出
+- 无 key 环境下用 mock 模式开发测试提示逻辑
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:LLM 应用开发框架
 
 ## 证据(README 行号)
 
 > L7: A package that provides simplified base components to make building and maintaining LLM-powered applications easier.
+> L9: - Write functions powered by LLMs with easy-to-use building blocks.
 > L14: - Call LLMs from different providers without changing your code. (OpenAI/Anthropic/xAI/Google/AWS Bedrock/Ollama/De
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `73a231e4c22b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8133484e11e7` · [字段定义](../../DATASET.md)*

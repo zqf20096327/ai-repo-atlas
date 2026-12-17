@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
 
-**中文 AI Agent 31 章教程手册 + 项目体检 CLI**
+**中文 AI Agent 可靠性手册 + 给 Agent 项目打分的静态评估 CLI**
 
-包含两部分：31 章中文 Agent 教程手册，覆盖入门、框架选型、上下文工程、生产化五支柱（任务边界/上下文/状态/恢复/权限）等主题；以及一个配套 CLI（agent-handbook doctor），静态扫描用户项目并给出五支柱评分与补齐建议，支持全文检索章节与生成 Agent 骨架，可接入 GitHub Actions 在 CI 中按分数拦截。零依赖、纯标准库、离线可用，MIT 许可，由在校学生课余维护。
+由 31 章中文手册与一个评估 CLI 组成：手册按可靠性契约、上下文工程、评测与回归、可观测回放等主线组织实现与领域参考；CLI（handbook）对任意 Agent 项目做八维静态证据评估（结果契约/上下文/状态/恢复/权限/可观测/评测/单位经济），输出 E0–E4 等级与分数，支持 JSON 输出、CI 门禁与 GitHub Action。边界明确：只读静态评估，不执行被评估项目代码，不替代沙箱与人工审批。提供 uvx/pip/git clone 安装途径。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- doctor 命令对 Agent 项目做五支柱静态扫描与 0-10 分评级
-- 31 章全文检索（handbook search）并定位章节行号
-- 生成自带五支柱的 Agent 项目骨架（handbook new）
-- GitHub Action 集成，分数低于阈值使 PR 失败
+- 八维 × 五级证据的静态评估模型，总体等级取最弱项
+- handbook assess/report/doctor/search/new 五个命令，JSON 输出可作 CI artifact
+- GitHub Action 门禁：低于指定等级/分数则失败
+- 附离线确定性 E3 参考项目与 E1 反例样本
 
 ## 适用场景
 
-- Agent 项目上生产前检查任务边界与状态管理等是否齐备
-- 团队想系统学习 Agent 工程方法而不是某个框架用法
-- 在 CI 中约束每次改动不降低 Agent 项目体检分数
+- 给团队 Agent 项目做可靠性自评并接入 CI 门禁
+- 按三条阅读路径系统学习从 demo 走向生产的 Agent 工程
+- 在选型前用决策树梳理任务约束，再查实现图鉴
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型评测` `教程课程` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: **31 章中文教程 + 一个能给你项目打分的命令行工具。**
-> L6: 不是教你"会用"某个框架，而是让你看清一个 Agent 项目缺哪根柱子。
-> L26: `doctor` 静态扫描你的代码，告诉你缺哪根、该读手册的哪一节——把方法论变成可核对的清单。
+> L3: # AI Agent 实战手册
+> L103: handbook assess .                    # 八维证据评估
+> L111: |`handbook assess`|哪些能力有可核对证据？|只读、静态、不执行项目命令|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `26a4718df5c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `71596f1b22cf` · [字段定义](../../DATASET.md)*

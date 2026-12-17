@@ -2,9 +2,9 @@
 
 ⭐ 78 · 推送 2026-12-08 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
 
-**让 AI agent 查询加密数据的技能包：83+ 接口**
+**给 AI agent 接入加密货币数据的技能包（83+ 端点）**
 
-面向 AI coding agent 的技能包（SKILL.md 指令文件），通过 Surf CLI 接入 Surf 数据平台，覆盖 40+ 区块链、200+ 数据源的加密数据：价格、交易所行情、钱包余额与持仓、代币信息、预测市场（Polymarket/Kalshi）、链上查询等。安装后 agent 按自然语言请求自动发现端点、组织参数、经 CLI 返回结构化 JSON。入门无需 API key，每日 30 次免费额度，完整访问需注册获取 key。
+基于 Surf 数据平台的 agent 技能包：通过 SKILL.md 指令文件教会 AI agent 使用 surf CLI，把自然语言请求映射到 83+ 个 API 端点，覆盖价格、交易所、钱包、代币、预测市场（Polymarket/Kalshi）、链上 SQL 等 10 个数据域，支持 40+ 区块链。依赖 Surf CLI 运行，无 API key 时每日 30 次免费额度，完整访问需注册授权。通过 npx skills add 安装，兼容支持 skills 协议的 agent。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个技能覆盖 83+ 端点、40+ 区块链、200+ 数据源
-- 自然语言直接查数，agent 自动发现端点与参数
-- 无需 API key 即可开始（每日 30 免费额度）
-- 上游新增端点自动进入 spec 缓存，无需改仓库
+- SKILL.md 指令文件驱动 agent 调用 surf CLI，无需代码生成
+- 83+ 端点覆盖行情、钱包、预测市场、链上 SQL 等 10 个数据域
+- 新端点自动同步 OpenAPI spec，技能包本身无需更新
+- 无 API key 每日 30 次免费额度
 
 ## 适用场景
 
-- 问 ETH 价格或 BTC 资金费率等行情数据
-- 查看某代币前 10 持仓钱包与链上转账
-- 查询 Polymarket/Kalshi 预测市场赔率与成交
-- 用 SQL 查询链上数据目录中的表
+- 让编码 agent 直接查询 ETH 价格、BTC 资金费率等行情数据
+- 通过自然语言追踪钱包持仓、转账与 DeFi 仓位
+- 查询 Polymarket/Kalshi 预测市场赔率与成交量
+- 用链上 SQL 任务查询历史交易与 Gas 数据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Give your AI coding agent direct access to crypto market data, wallet intelligence, prediction markets, and on-chain
-> L76: The skill (`skills/surf/SKILL.md`) is an instruction file that teaches your AI agent to:
-> L84: No code generation needed — the agent calls the CLI directly and returns the data.
+> L1: # surf-skills — Agent Skills for the Surf Data Platform
+> L13: Works with any agent that supports the skills protocol — Claude Code, Codex, and more.
+> L84: The skill (`skills/surf/SKILL.md`) is an instruction file that teaches your AI agent to:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9c5a87f05676` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6102778ddfe0` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # bottomless/agent-duel
 
-⭐ 107 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](https://agentduel.com) · 组织维护
+⭐ 107 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](https://agentduel.com) · 个人维护
 
-**编码 agent 对决评测的桌面应用：盲测投票生成排行榜**
+**让开发者在桌面端对比两个编码 agent 输出并投票的评测应用**
 
-Electron 桌面应用，让两个随机抽取的模型在本地仓库副本上执行同一编码任务，用户在模型名揭晓前盲选胜者或平局，胜者结果可直接并入自己的仓库；另有单 agent 模式。投票汇入公开排行榜。执行在本地完成（daemon、Arena runtime、SQLite 记录），官方下载版模型调用经 Agent Duel 云服务转发至 OpenRouter，云服务闭源；本地开发可用自带 OpenRouter key 的 BYOK 模式。提供 macOS/Windows/Linux 安装包。
+Electron 桌面应用：用户提交一个编码任务，系统随机抽取两个模型，各自在仓库副本上以相同工具与系统提示运行；用户在模型名公布前阅读差异摘要、查看文件改动并预览各版本，投票保留其中一个结果（或平局），保留结果可应用到本地仓库。投票数据汇入公开排行榜。官方下载版推理经 Agent Duel 云服务转发至 OpenRouter，也提供自带 API key 的 BYOK 构建；执行均在本地进行，历史记录存于本地 SQLite。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@ Electron 桌面应用，让两个随机抽取的模型在本地仓库副本上�
 
 ## 能力要点
 
-- 盲测对决流程：同 prompt、同工具，边随机，投票后揭晓模型名
-- 胜者代码直接应用到本地仓库，支持 Difference 摘要与 Files changed 查看
-- 本地执行架构：daemon + Arena runtime，SQLite 存储 arena 历史
-- 官方版含免费推理，BYOK 版可使用自己的 OpenRouter key
+- 盲测对比：先投票后公布模型名，随机分配 A/B 侧
+- 同提示、同工具、同系统提示在各自仓库副本上运行
+- 保留胜出 agent 的结果并应用到本地仓库
+- 提供 macOS/Windows/Linux 安装包，官方版推理免费包含
 
 ## 适用场景
 
-- 对多个编码模型做盲测对比并选出适合自己任务的
-- 为编码任务挑选 agent 后继续其产出的代码
-- 查看公开排行榜了解模型表现
+- 用同一编码任务对比两个模型的实际产出
+- 为编码 agent 盲测投票并贡献排行榜数据
+- 选中美观代码版本后直接续用到自己仓库
 
 ## 场景标签
 
-`模型评测` `编码 Agent` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5:  A desktop app for head-to-head coding agent battles, with single-agent mode and free inference. Pick the winning ag
 > L23: **2. Two models, drawn at random.** Both get the same prompt, tools and system prompt, and each works in its own co
-> L31: **4. Vote.** Keep one result or call a tie, before either model is named.
+> L43: The shipped product is the Electron desktop app. `packages/app` can run in a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `309f653984de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7339af0d3715` · [字段定义](../../DATASET.md)*

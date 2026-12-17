@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · [官网](https://tools.gingiris.com/skills/) · 个人维护 · 中文 README
 
-**为创始人与增长团队提供基于证据的 AI agent 技能库**
+**为创始人与增长团队提供的 AI agent 技能库，覆盖研究、内容、SEO/GEO 与增长**
 
-开源的 agent 技能库，收录 66 个技能包，覆盖竞品研究、用户访谈、内容运营、小红书创作、SEO/GEO 策略、产品发布与开源增长等任务。每个包含 SKILL.md 指令与中英双语指南，强调证据分栏（观察/动作/判断）与可复核的实验设计。通过 npx skills 命令按任务安装，需要支持 Skills 的 agent 宿主运行；技能本身不提供缺失的客户证据或自动发布连接。
+开源的 agent 技能库，包含 66 个按任务组织的技能包，每个包内含 SKILL.md 指令、中英双语使用指南与完整示例。工作流覆盖竞品研究、用户访谈、AI 内容运营、小红书创作、SEO/AI 搜索、KOL 外联、出海、产品发布、开源增长、B2B 诊断等场景。要求 Node.js/npm 与支持 Skills 协议的 agent 宿主；通过 npx 安装指定技能，或克隆仓库获取模板与文档。README 明确说明技能不补足缺失的客户证据或自动发布连接。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 66 个技能包按任务组织，含兼容名称与专用变体
-- 每个包提供英文与中文双语使用指南
-- npx 命令行按任务安装，安装器中可选择实际 agent
-- 示例使用虚构简报以展示交付物与编辑推理
+- 66 个按任务组织的技能包，含双语指南与完整示例
+- npx 一条命令按任务安装指定工作流
+- 浏览器端免费工具与技能使用相同方法，无需注册
+- 技能间有组合使用路径（研究→内容→渠道→复盘）
 
 ## 适用场景
 
-- 把用户访谈观察转化为可测试的需求与优先级
-- 将受众问题转化为研究过的选题与完整草稿
-- 规划 SEO 与 AI 搜索的可度量改进方案
-- 诊断 B2B 买家、定价与激活环节的增长瓶颈
+- 把用户访谈观察转化为内容选题与发布计划
+- 研究竞品内容并设计一个可验证的增长实验
+- 规划产品发布路径与首批用户获取
+- 把一篇长文改写成多渠道社交草稿
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: An open-source library for founders and growth teams working with AI agents. Bring your product context and source m
-> L51: Requires Node.js/npm and an agent that supports Skills. Install the workflow for the task you have; choose your act
-> L129: The repository contains **66 packages**, including compatibility names and specialized variants. Each has English 
+> L133: The repository contains **66 packages**, including compatibility names and specialized variants. Each has English 
+> L137: ├── SKILL.md              Agent instructions and workflow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e1352341e06b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8f43c3e32bfe` · [字段定义](../../DATASET.md)*

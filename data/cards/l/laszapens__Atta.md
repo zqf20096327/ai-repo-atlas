@@ -1,10 +1,10 @@
 # laszapens/Atta
 
-⭐ 72 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/laszapens/Atta) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/laszapens/Atta) · 个人维护 · 中文 README
 
-**供 LLM agent 驱动的参数化 CAD 内核：先测量验证再交付**
+**给 LLM 用的参数化 CAD 建模内核：规格驱动+量化验证**
 
-用 JSON spec 描述零件的参数化 CAD 内核，核心几何、测量与校验全部以 numpy 实现：agent 写入 spec 后，Atta 构建几何并返回包围盒、体积、壁厚、拓扑等实测数值，verify 给出 pass/degraded/fail 三态判定与回执，deliver 仅导出通过校验的模型。15 个工具经 MCP 暴露给 Claude Desktop、Cursor、ZCode 等宿主；Blender 仅作为渲染与 GLB/BLEND 导出的可选后端；另支持 DSH 插件与 Antigravity 安装。
+Atta 是面向 LLM 的 3D 建模与 CAD 内核：用户以声明式 JSON Spec v3 描述模型，内核在纯 Python（numpy/scipy/manifold3d/trimesh）中构建几何，按四种 intent 档位测量验证，三态判定 pass/degraded/fail，仅导出通过验证的模型；导出 .glb/.3mf/.stl/.step/.dxf 等格式。核心不依赖 Blender，通过 MCP 服务器接入 agent（4 个核心工具+7 个惰性模块），支持 52 个本地种子。需 Python≥3.10，git clone 源码 pip 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- spec 即模型：同一 spec 重建得到相同几何哈希
-- 三态校验（pass/degraded/fail）与带修复提示的错误码
-- describe 约 0.3 秒返回实测数值与 ASCII 剖面，替代截图判断
-- 15 个 atta_ 前缀 MCP 工具，覆盖建模、测量、校验、装配与雕刻
+- 声明式 JSON Spec v3 驱动，同规格产出确定性几何哈希
+- 三态验证（pass/degraded/fail）门控导出，错误带修复提示
+- MCP 接入：4 个核心工具约 1,000 schema tokens，7 个按需惰性模块
+- 84 种纯几何运算、20 种装配 mate、21 种 2D 草图约束，Blender 可选
 
 ## 适用场景
 
-- 让 LLM agent 生成可校验闭合实体的参数化零件
-- 3D 打印前做壁厚、可打印性等设计规则检查
-- 通过 spec 参数空间采样求解目标尺寸的零件变体
-- 导出 GLB/OBJ/STL/STEP/DXF 交付文件
+- 让 LLM agent 按规格生成可制造验证的 3D 零件
+- 3D 打印前做壁厚、可打印性等 DFM 规则检查
+- 脚本化批量构建多零件装配体并导出工程图纸
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: Atta is a parametric CAD kernel meant to be driven by an LLM agent. You write a
-> L177: ## Connecting an agent
-> L181: The server speaks stdio JSON-RPC. Print the config for your host and paste it in:
+> L7: Atta is a zero-Blender, LLM-native 3D modeling & CAD kernel — built as general-purpose **3D modeling hands for LLMs*
+> L162: The server speaks stdio JSON-RPC 2.0 with dynamic `notifications/tools/list_changed`:
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `244638b87289` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a4a4a850de11` · [字段定义](../../DATASET.md)*

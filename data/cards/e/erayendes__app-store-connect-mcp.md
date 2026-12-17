@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
 
-**让 AI 通过 MCP 直接操作 App Store Connect/TestFlight 的本地服务器**
+**让 AI 通过 MCP 操作 App Store Connect 与 TestFlight**
 
-Heimdall 是一个基于 Apple 官方 OpenAPI 规范生成的 MCP 服务器，覆盖 App Store Connect API 与 App Store Server API（StoreKit 2），提供 14 个 profile、790 个工具。每个 profile 作为独立的小 MCP 服务器运行，可按需增删，提供 starter packs 按角色推荐组合。写入类操作前要求确认，支持只读模式；密钥存于 macOS Keychain，本地运行经 stdio 通信。个人业余开发，MIT 许可。
+基于 Apple 官方 OpenAPI 规范生成的 App Store Connect MCP 服务器，覆盖 App Store Connect API 与 App Store Server API（StoreKit 2），提供 14 个 profile、790 个工具，按发布、TestFlight、订阅与内购、商店页面与评论等职能拆分，可按需增减。本地运行，通过 Keychain 读取密钥并签名短时令牌直连 Apple。写入类操作前要求确认，支持只读模式；匿名遥测可通过环境变量关闭。以 npm 包分发，一条 npx 命令完成安装配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Heimdall 是一个基于 Apple 官方 OpenAPI 规范生成的 MCP 服务器，�
 
 ## 能力要点
 
-- 从 Apple OpenAPI 规范生成 738 个工具并手写 52 个，共 790 个
-- 14 个 profile/51 个子 profile 按需加载与增删
-- 写入前确认机制（CONFIRM 输入、专用确认窗口）与审计日志（audit 命令）
-- 密钥经 macOS Keychain 保存，本地 stdio 通信不经中间层
+- 从 Apple OpenAPI 规范生成，14 profiles / 790 tools
+- 写入操作前确认机制与只读模式
+- 本地运行，密钥经 macOS Keychain 保存并签发短时令牌
+- 提供 doctor 检查与 audit 写操作日志命令
 
 ## 适用场景
 
-- 让 AI 汇总差评并起草回复、排查卡在审核的构建
-- 一句话在全球各国家/地区调整订阅定价
-- 通过 AI 完成 TestFlight 分组添加构建等操作
+- 让 AI 汇总一周一星评论并起草回复
+- 查询订阅在全球各国的定价并批量调价
+- 排查卡在审核中的构建与 Xcode Cloud 失败原因
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Heimdall 是一个基于 Apple 官方 OpenAPI 规范生成的 MCP 服务器，�
 
 > L29: One package for the **App Store Connect API** and the **App Store Server API (StoreKit 2)**, built from Apple's own
 > L43: ### Runs on your machine
-> L80: npx -y @erayendes/asc-mcp setup
+> L49:   ai["Your AI app"] -->|"stdio, no network"| h
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b0f9e0a2ee68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ff8e9453afe3` · [字段定义](../../DATASET.md)*

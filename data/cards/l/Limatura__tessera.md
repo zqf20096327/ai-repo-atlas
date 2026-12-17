@@ -2,9 +2,9 @@
 
 ⭐ 92 · Rust · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Limatura/tessera) · [官网](https://tessera-docs-three.vercel.app) · 个人维护 · 中文 README
 
-**自托管文件/笔记分享服务：过期与限次下载后自动删除**
+**自托管文件与笔记分享服务，到期自动删除**
 
-单二进制自托管分享服务：上传文件、文件夹、代码片段或链接后返回短码与 URL，接收者在到期或达到下载次数上限前可访问，之后自动删除。支持密码保护、端侧加密、语法高亮预览、匿名或 OpenID Connect 登录、角色与配额管理；后端支持 SQLite/PostgreSQL/MySQL 与本地磁盘、S3 兼容存储、Azure Blob、GCS、WebDAV 混合存储。带管理面板、CLI 客户端（tess）、curl 直传和 OpenAPI 接口。适合个人、公共实例与团队三类部署场景。
+Tessera 是一个自托管的文件/文件夹/代码片段/链接分享服务：上传后获得短码和 URL，到期或达到下载次数上限后自动删除。以单个二进制运行，内置 Web 界面，支持 SQLite/PostgreSQL/MySQL 与本地磁盘/S3/Azure/GCS/WebDAV 多种存储后端。面向个人设备间传输、面向陌生人的公共实例、或通过 OpenID Connect 接入的团队组织三类场景。提供管理面板、CLI 客户端（tess）与 OpenAPI 接口，支持客户端加密与密码保护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 分享带过期时间与下载次数上限，条件式数据库更新防止并发超限
-- CLI 的 --encrypt 在本机加密，密钥置于链接 # 之后不经服务器
-- 多种存储后端可混合使用并可从管理面板热插拔
-- 提供 CLI 客户端 tess、curl 直传与 OpenAPI 接口
+- 过期与下载次数上限，一次性分享的并发检索由数据库条件更新保证
+- 本地磁盘/S3/Azure Blob/GCS/WebDAV 存储后端可混合使用，管理面板动态增删
+- CLI 客户端 tess 支持 --encrypt 客户端加密，密钥（URL # 后部分）服务器不可见
+- OpenAPI 契约由服务端代码生成并在 CI 中 fuzz 测试
 
 ## 适用场景
 
-- 在家庭服务器/NAS 上给自己的设备间传文件
-- 搭建带容量与时效限制的公共分享实例
-- 团队内通过 OpenID 登录按角色配额分享文件
+- 在家庭服务器/NAS 上于自己的设备间传文件
+- 搭建对陌生人开放的公共分享实例并限制容量与时效
+- 团队通过 OIDC 登录、按角色和配额管理上传
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  Self-hosted file and note sharing that cleans up after itself.
-> L16: Upload a file, a folder, a snippet of code or a link, and get back a short code and a URL. Whoever has them can ope
-> L137: `--encrypt` seals the content before it leaves your machine; the key is the part of the link after `#`, which the 
+> L17: Upload a file, a folder, a snippet of code or a link, and get back a short code and a URL. Whoever has them can ope
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `dde102903022` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1709053fb8aa` · [字段定义](../../DATASET.md)*

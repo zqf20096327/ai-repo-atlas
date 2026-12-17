@@ -2,9 +2,9 @@
 
 ⭐ 84 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Microck/discord.py-self-mcp) · [官网](https://www.npmjs.com/package/discord-selfbot-mcp) · 个人维护
 
-**把个人 Discord 账号接入 AI 助手的 MCP 服务器**
+**让 AI 助手以本人身份操作 Discord 账号的 MCP 服务器**
 
-基于 discord.py-self 库构建的本地 MCP 服务器，以用户账号（selfbot）身份运行，为 Claude Code、OpenCode、Codex 等 MCP 客户端提供约 70 个工具，覆盖消息收发与搜索、DM 管理、频道与线程操作、语音频道、好友关系、角色与权限管理、邀请、服务器文件夹整理、斜杠命令与模态交互等。默认 stdio 传输，亦支持 Streamable HTTP。README 明确提示：自动化用户账号违反 Discord 服务条款，使用风险自负。
+基于 discord.py-self 的本地 MCP 服务器（stdio 默认，可切 Streamable HTTP），把 Claude Code、OpenCode、Codex 等 MCP 客户端桥接到用户个人 Discord 账号，以 selfbot 形式运行。提供约 80 个工具，覆盖消息收发、DM 管理、语音频道、好友关系、角色权限、邀请、线程、服务器文件夹与发现等。附交互式 setup 向导，可经 Playwright 提取 token 并生成客户端配置。README 注明自动化用户账号违反 Discord ToS。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 约 70 个 MCP 工具覆盖消息、DM、频道、角色权限、邀请等账号操作
-- 支持斜杠命令、按钮、菜单与模态表单等交互类工具
-- 提供 npm wrapper、uv/pip 安装及交互式配置向导（含浏览器提取 token）
-- 默认 stdio 本地传输，可选 Streamable HTTP（默认仅监听 localhost）
+- 约 80 个工具覆盖消息/DM/语音/成员/角色/权限/邀请/线程等类别
+- setup 向导可经浏览器会话提取 token 并写入客户端配置
+- 支持 stdio 与 Streamable HTTP 两种传输方式
+- npm 包为 Node.js 封装，底层为 Python 实现
 
 ## 适用场景
 
-- 让 AI 助手代为读取和回复个人 DM 与服务器消息
-- 用自然语言整理服务器角色、权限与文件夹布局
-- 让 AI 代理点击按钮、提交模态、调用斜杠命令
+- 让 AI 助手代为读取和回复我的 Discord 私信
+- 用自然语言管理我的服务器角色与频道权限
+- 批量整理服务器文件夹和列表布局
 
 ## 场景标签
 
- · 领域:AI 生态/工具集成
+ · 领域:即时通讯/AI 工具接入
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3e504e4c3e00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7eecb361c426` · [字段定义](../../DATASET.md)*

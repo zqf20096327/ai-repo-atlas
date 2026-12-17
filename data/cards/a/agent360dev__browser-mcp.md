@@ -1,10 +1,10 @@
 # agent360dev/browser-mcp
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 组织维护
+⭐ 71 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 个人维护
 
-**让 AI agent 控制用户已登录 Chrome 的 MCP 浏览器工具**
+**让 AI agent 操控你已登录的 Chrome 并可中途向用户询问的 MCP 服务器**
 
-MCP 服务器与 Chrome 扩展组合：MCP 客户端（Claude Code、Cursor、VS Code agent 模式等）通过它接管用户已登录的真实 Chrome，操作 cookies、会话与已登录站点，提供 41 个工具（截图、点击、填写、读取验证码、reCAPTCHA 复选框、网络监控、CORS 绕过等），支持最多 20 个 agent 并行并按颜色分组标签页。可在命中登录墙时暂停询问用户（browser_ask_user）再继续，适合无 API 平台操作与端到端 QA。需本地运行，MIT 许可，无账号与遥测；Chrome 限制后台标签页的鼠标键盘事件为已知硬限制。
+由 Chrome 扩展与 MCP 服务器两部分组成：AI 客户端通过 MCP 协议调用服务器，服务器经扩展驱动用户当前已登录的 Chrome 浏览器，提供 47 个工具（导航、截图、点击、填写、网络监控等）。核心机制是 human-in-the-loop：agent 遇到 2FA 验证码、CAPTCHA 或敏感操作时可暂停并向页面上的用户提问；支持最多 20 个并发 agent，各占独立着色标签组。本地运行、MIT 许可、无账号与遥测。依赖 Chrome 扩展与 MCP 服务器配对（1.35+ 需一次性配对码）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ MCP 服务器与 Chrome 扩展组合：MCP 客户端（Claude Code、Cursor、VS
 
 ## 能力要点
 
-- 41 个浏览器操作工具，本地运行，MIT，无遥测
-- 命中 2FA/CAPTCHA 等敏感步骤时暂停并在屏幕上询问用户
-- 驱动已登录的真实 Chrome 会话，最多 20 个 agent 各自标签页分组
-- 可通过读取 Gmail 验证码完成无 API 平台的登录流程
+- 提供 47 个浏览器操作工具，经扩展驱动用户已登录的真实 Chrome
+- browser_ask_user 支持 2FA/CAPTCHA/敏感操作时中途询问用户
+- 支持最多 20 个并发 agent，各自独立着色标签组
+- 扩展与服务器无遥测，本地运行，MIT 许可
 
 ## 适用场景
 
-- 在无 API 的内部仪表盘、后台管理面板上自动化操作
-- 以真实用户会话对我的 Web 应用做端到端 QA
-- 让 agent 代我完成已登录站点（如 LinkedIn、Reddit）上的日常任务
+- 在无 API 的内部仪表盘或管理面板上自动执行已登录操作
+- 让 agent 读取 Gmail 验证码完成登录流程
+- 以真实用户浏览器对自己的产品做端到端 QA
+- 自动填写表单，敏感步骤前暂停征求确认
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ MCP 服务器与 Chrome 扩展组合：MCP 客户端（Claude Code、Cursor、VS
 
 ## 证据(README 行号)
 
-> L35: Agent360 Browser MCP gives Claude Code (and MCP clients that run local servers, such as Cursor and VS Code agent mo
-> L39: 41 tools. Auto-clicks the reCAPTCHA v2 checkbox, with a human fallback for the rest. Multi-session color-coded tab 
-> L56: claude mcp add --scope user browser-mcp -- npx @agent360/browser-mcp@latest
+> L3: Your agent in the Chrome you're already signed into. It can stop and ask you for a 2FA code. MIT, runs on your machi
+> L58: ||Browser MCP|Playwright MCP|BrowserMCP.io (`BrowserMCP/mcp`)|mcp-chrome (`hangwin/mcp-chrome`)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c34d5e79c2d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9c03a1679372` · [字段定义](../../DATASET.md)*

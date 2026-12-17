@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kim2091/vapourkit) · [官网](https://www.vapourkit.app/) · 个人维护
 
-**面向用户的 VapourSynth AI 视频超分/增强前端**
+**面向视频超分需求的 VapourSynth 图形前端**
 
-免费开源的视频超分与增强应用，基于 VapourSynth 处理管线与 AI 模型，运行于 Windows 与 Linux。推理后端按系统区分：Windows 支持 TensorRT、DirectML、NCNN Vulkan、MIGraphX；Linux 支持 NCNN Vulkan、TensorRT、MIGraphX。提供拖放选片、选模型、批处理队列、实时预览与源/输出对比查看器；支持数十种预置滤镜、自定义 VapourSynth 滤镜链、可保存的模板与工作流（.vkfilter/.vkworkflow）以及导入自定义 ONNX 模型。Windows 提供安装包，Linux 以 AppImage 分发，首次启动自动创建私有虚拟环境安装 VapourSynth、插件与模型。
+Windows 与 Linux 桌面应用，通过 VapourSynth 与 AI 模型对视频进行放大与修复。用户选择视频、选择放大模型、配置输出后一键处理，支持实时预览、内置对比查看器、批量队列与自定义 VapourSynth 滤镜链，可导入 ONNX 模型并分享 .vkfilter/.vkworkflow 模板。推理后端按平台提供 TensorRT、DirectML、NCNN Vulkan、MIGraphX。安装为压缩包/安装器或 AppImage，首次启动向导在私有虚拟环境中安装 VapourSynth、插件与模型，不写入全局 Python。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AI 视频超分，支持 TensorRT/DirectML/NCNN Vulkan/MIGraphX 多推理后端
-- 实时预览与内置源/输出并排对比查看器
-- 批处理与可保存/分享的滤镜模板（.vkfilter）和工作流（.vkworkflow）
-- 可导入自定义 ONNX 模型
+- 四种推理后端按操作系统与 GPU 自动可用：TensorRT/DirectML/NCNN Vulkan/MIGraphX
+- 拖放视频、选模型、一键超分的图形化流程，含实时预览与对比查看器
+- 可导入自定义 ONNX 模型，保存并分享滤镜与工作流模板
+- 首启向导在私有 venv 安装依赖，不污染全局 Python、无需 sudo
 
 ## 适用场景
 
-- 用 AI 模型对旧视频或低分辨率视频做超分修复
-- 批量处理多个视频并套用自定义滤镜工作流
-- 并排对比源视频与输出结果以检查处理效果
+- 把低分辨率老视频批量放大到高分辨率
+- 用图形界面组合 VapourSynth 滤镜做视频修复
+- 在 AMD/Intel/NVIDIA 不同 GPU 上选择可用的推理后端跑超分
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `7bed15a6aa28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2a30e5c3849a` · [字段定义](../../DATASET.md)*

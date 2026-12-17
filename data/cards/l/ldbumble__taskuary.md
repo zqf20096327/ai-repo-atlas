@@ -2,9 +2,9 @@
 
 ⭐ 157 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
-**把邮件/聊天/工单聚成一列、由 agent 处理且需人工批准的本地工作台**
+**把邮件、聊天、工单合并为一个任务清单并交 AI agent 处理**
 
-本地运行的开源工作台：将 Gmail/Outlook、Slack/Teams/WhatsApp/Telegram、GitHub、告警与定时报告汇入同一列表并分拣为 Tasks/Reports/FYI；agent 对每条任务读取线索、查询系统、使用真实浏览器，产出回复、带附件的帖子、代填的支付页等成品，每项外发动作以卡片形式等待用户点击 Send/Pay/Post 批准。通过 LEARNED.md 记忆用户偏好；针对提示注入采取分级防护（triage 无工具、陌生人不触发 agent、凭据不进入托管模型提示）。Windows 安装包或 pip/Docker 运行，需 Python 3.10+，自带浏览器 Demo；早期版本 v0.4.8.3，1.0 前可能有破坏性变更。
+本地运行的桌面工作管理工具：将邮件、Teams/Gmail/WhatsApp 等渠道消息按来源、发件人、会话与用户规则路由为任务，可合并相关消息、归档例行更新到 FYI；通用与编码 agent 可自动或手动接手任务，回复发送与关闭任务需用户分开批准，并保留审批与权限撤销机制。支持 Windows 安装包或 pip 安装，内置无需账号与 AI key 的演示数据。当前版本 v0.5.0.15，1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 邮件/聊天/工单/报告汇入单一列表并自动分拣为 Tasks、Reports、FYI
-- agent 产出成品（回复、帖子、填好的支付页），外发全部需人工按钮批准
-- 提示注入防护：triage 无工具、陌生发件人需 Trust、凭据从提示中剥离
-- 本地文件存储；配本地模型时数据不出本机
+- 多渠道消息合并为任务并解释路由原因（Came from）
+- agent 工作需用户审批后才能对外发送（human-in-the-loop）
+- 内置演示数据，无需账号或 AI key 即可体验
+- agent 可等待指定人员回复或定时回查任务
 
 ## 适用场景
 
-- 把多个收件箱和群聊统一到一个待办列表处理
-- 让 agent 起草回复/帖子/表格，人工确认后再发出
-- 用本地模型处理邮件以保持数据不出本机
-- 通过 WhatsApp 或 Telegram 在手机上处理任务列表
+- 把六个渠道的邮件与工单整理成一张待办清单
+- 让 agent 先做例行调查，代码改动留给人工交接
+- 审批 agent 生成的回复草稿后再对外发送
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: Taskuary pulls mail, chats, tickets and reports into one list. An agent works each item - researches, drafts the
-> L14: reply, builds the spreadsheet, fills the form - and hands you one button: **Send**, **Pay**, **Post**. Nothing goes
-> L17: Runs on your computer. Free, open source, bring your own AI (Claude Code, Codex, Gemini, an API key, or a local
+> L12: Taskuary brings email, chats and tickets into one work list. It groups related messages, sets aside routine updates
+> L27: |An agent can do the work|General and coding agents have separate auto-start settings. Eligible work can begin whil
+> L69: pip install taskuary
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `610cc146ddef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3fabb167c3eb` · [字段定义](../../DATASET.md)*

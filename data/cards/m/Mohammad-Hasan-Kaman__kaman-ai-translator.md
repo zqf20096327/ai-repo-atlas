@@ -2,16 +2,16 @@
 
 ⭐ 76 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
-**面向书籍译者的 PDF/EPUB 整书 AI 翻译桌面应用**
+**面向波斯语等用户的 Windows 整本书 PDF/EPUB AI 翻译器**
 
-Persian-first 的 PyQt6 桌面应用，将 PDF/EPUB 整书翻译为学术风格的波斯语（支持英/波/阿任意方向互译）。针对聊天窗口整书翻译失败的场景设计：段落级智能分块、滚动上下文尾、按书检测页眉页脚、结构模板注入提示词、每页即时保存与断点续翻、暂停/恢复、逐页人工审阅标记、扫描页 OCR、QC 对照复审循环。API key 经 Windows DPAPI 加密，仅本地存储；导出 TXT/Markdown/RTL HTML。仅提供 Windows 版本。
+Windows 桌面应用，将整本 PDF/EPUB 书籍在波斯语、英语、阿拉伯语、法语 12 个方向间翻译。围绕长文档设计：提取书籍结构，逐节按全书术语表翻译，附草稿加审校双遍的质量流程，逐页即时保存以支持暂停、续翻与配额中断后恢复。用户提供自己的 API key（Gemini、Anthropic 或任何 OpenAI 兼容服务器，含 Ollama/LM Studio 本地服务），key 以 Windows DPAPI 加密存储；扫描/损坏页回退到图像读取；内置可选安全连接仅在直连不可达时使用。导出 TXT/Markdown/HTML。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@ Persian-first 的 PyQt6 桌面应用，将 PDF/EPUB 整书翻译为学术风格�
 
 ## 能力要点
 
-- 整书批处理翻译：暂停/恢复/取消，逐页自动保存并跨重启续翻
-- 质量引擎：段落级分块 + 滚动上下文尾 + 按书结构模板 + 可选 QC 复审循环
-- 扫描页经图像 OCR 翻译；空白页自动跳过不计费
-- 支持 Gemini、Anthropic 及任意 OpenAI 兼容端点（含 Ollama/LM Studio 本地运行）
+- 整本/页区间翻译，逐页保存，支持暂停续翻与配额停止后恢复
+- 草稿加审校双遍质量流程、全书术语表与脚注/否定词保留检查
+- 支持 Gemini、Claude 与 OpenAI 兼容本地服务器（Ollama/LM Studio）
+- 波斯语/英语/阿拉伯语三语界面与 RTL/LTR 布局适配
 
 ## 适用场景
 
-- 把整本 PDF/EPUB 教材或书籍翻译成学术波斯语
-- 用本地模型离线翻译书籍内容
-- 翻译过程中逐页人工校对并标记审阅状态
+- 把整本 PDF 或 EPUB 书籍翻译成波斯语或其它支持语言
+- 在受限网络环境下通过内置安全连接访问翻译服务商
+- 用本地 Ollama/LM Studio 在本机完成翻译不外传文本
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+ · 领域:翻译工具/桌面应用
 
 ## 证据(README 行号)
 
-> L10: **A Persian-first desktop studio that turns PDF & EPUB books into fluent, academic translations between English, Pe
-> L69: - **Google Gemini** (official SDK), **Anthropic Claude** (native Messages API), or **any OpenAI-compatible endpoint
-> L46: - **Scanned pages** are not skipped: they are translated through image-based OCR.
+> L7: **Translate a whole PDF or EPUB book — one page or the entire book — between Persian, English, Arabic and French, us
+> L17: Kaman AI Translator is a Windows desktop app for long documents. A chat
+> L77: - **Google Gemini**, **Anthropic Claude**, or **any
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `20035558d2fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2a0a93272532` · [字段定义](../../DATASET.md)*

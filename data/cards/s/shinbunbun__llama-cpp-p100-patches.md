@@ -1,10 +1,10 @@
 # shinbunbun/llama-cpp-p100-patches
 
-⭐ 74 · Nix · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护 · 中文 README
+⭐ 74 · Nix · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护
 
-**针对 Tesla P100 调优的 39 个 llama.cpp 性能补丁集**
+**为 Tesla P100 优化的 51 个 llama.cpp 性能补丁集**
 
-一组针对 llama.cpp 的 41 个补丁，在 Tesla P100（GP100，sm_60）上开发并实测；其中仅 7 个受限于 Pascal 时代硬件，其余为通用的内核融合、索引算术修正、调度器补丁等。补丁按 llama.cpp v1.1.0 生成，通过 nix flake 构建并提供 nix flake check 验证补丁适用性。每个补丁附有测量数据，docs/patches.md 按作用域分组；部分补丁默认关闭，需环境变量启用。
+针对 llama.cpp 的补丁集合：51 个性能补丁在 Tesla P100（GP100, sm_60）上开发并测量，其中仅 7 个限定于 Pascal 时代硬件，其余 43 个不限定硬件范围（kernel 融合、索引算术修复、调度器补丁等），另含 1 个允许新版基座加载新模型的后移植补丁和 1 个解析器修复。部分补丁默认关闭、通过环境变量启用；每个补丁附有测量数据，README 给出 stock 与 patched 的端到端 decode 吞吐对比及多次 rebase（v0.2.0–v1.1.0）的非回归测量，通过 nix 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 41 个补丁对 llama.cpp v1.1.0 零 fuzz 零 offset 适用，nix flake check 验证
-- 在 P100 上实测：9B 密集模型 +76.8%、MoE 模型 +79.9% 解码吞吐
-- 仅 7 个补丁限定 Pascal 硬件，其余为跨 GPU 通用改动
-- 每个补丁附带测量数据与被拒绝方案的记录
+- 51 个补丁，其中 43 个不限硬件范围，7 个限定 Pascal 时代硬件
+- 针对无 DP4A、全速率 HFMA2 的 GP100 利用 sm60 补丁路径
+- 每个补丁附带测量数据，含被否决的备选方案记录
+- 支持 MTP 投机解码与 262,144 token 上下文配置的测量
 
 ## 适用场景
 
-- 在 Tesla P100 上运行 llama.cpp 并提升量化推理吞吐
-- 复用非硬件限定的通用内核融合与调度器补丁
-- 参考带测量记录的补丁方法进行 llama.cpp 性能调优
+- 在 Tesla P100 上运行 llama.cpp 并提升推理吞吐
+- 为无 DP4A 的 Pascal GPU 调整量化矩阵乘路径
+- 长上下文（40k–210k token）场景下的 decode/prefill 性能调优
+- 将其中不限硬件的补丁应用到其他 GPU 环境测试
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: 39 performance patches for llama.cpp,
-> L175: - All 41 patches are generated against llama.cpp **`v1.1.0`**, where they
+> L3: 51 performance patches for llama.cpp,
+> L14: GP100 is the reason this exists. Alone among Pascal chips it has no DP4A and
+> L15: has full-rate HFMA2 — so llama.cpp's quantized matmul paths fall back to
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1fca16c7fbfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c3628619ffdb` · [字段定义](../../DATASET.md)*

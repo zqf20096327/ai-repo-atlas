@@ -2,15 +2,15 @@
 
 ⭐ 78 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/omnesis-dev/Omnesis) · [官网](https://omnesis.dev) · 组织维护
 
-**本地优先的个人数据索引与搜索服务，含内置问答 agent**
+**本地优先的个人数据索引与搜索网关，支持 AI 问答**
 
-Omnesis 将邮件、消息、笔记、日历、文件、健康、财务等 40 余类来源同步到自托管机器上的统一索引，支持关键词+语义混合搜索、结构化过滤和 SQL 查询，并通过人物图与引用图关联跨平台数据。内置 agent 可基于数据回答并附引用，也可通过 MCP 接入 Claude、ChatGPT 等外部 agent，按连接审批并限制访问范围。数据留在自有设备，无账号要求；安装器依赖 Node，Windows 部分需从源码手动运行。
+自托管网关+采集器架构：同步 email、消息、笔记、日历、文件、健康、财务等 40+ 数据源到自有机器上的统一索引，提供关键词+语义混合搜索、结构化过滤与 SQL 查询，并构建人物图与引用图。内置 Agent 基于数据回答问题并附引用，也可经 MCP 端点接入外部 Agent（Claude、ChatGPT 等），按连接审批并限定访问级别，支持隐私审查。数据留在本地，账户可选。当前处于 alpha 阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Omnesis 将邮件、消息、笔记、日历、文件、健康、财务等 40 �
 
 ## 能力要点
 
-- 同步 40 余类个人数据源到本地统一索引
-- 关键词+语义混合搜索、结构化过滤与 SQL 查询
-- 内置 agent 与经 MCP 接入的外部 agent（Answer/Direct/Notes 三级访问）
-- 静态加密、scoped token 与隐私审查机制
+- 40+ 数据源同步为单一混合搜索索引（关键词+语义+SQL）
+- 人物图跨平台归并同一联系人，引用图关联线程/附件/文档
+- 内置沙箱 Agent 带引用作答，外部 Agent 经 OAuth MCP 接入并可配隐私审查
+- 静态加密、设备级 scoped token、数据不出自有机器
 
 ## 适用场景
 
-- 在一个入口搜索跨平台的邮件、聊天与文档历史
-- 让 agent 基于个人数据回答消费、健康、日程等问题
-- 自托管环境中管理个人知识库并控制隐私披露
+- 用一个问题跨邮件/消息/健康/账单数据源检索与统计
+- 让 AI 基于个人历史数据回答问题并给出处
+- 将自有 Agent（Claude Code/Codex 等）接入个人数据并控制其读取范围
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` `语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L15: Omnesis syncs your email, messages, notes, calendars, tasks, contacts, files, health data, finances, meetings, phot
-> L19: On top sits a built-in **agent**, in the web portal and the iOS and Android apps, that answers questions from your 
-> L113: **External agents** reach Omnesis through one MCP endpoint, `/mcp`, with OAuth. You approve each connection and ch
+> L13:  Index, search, and reason about your entire digital life. On machines you own, with the models you choose.
+> L113: **The built-in agent** is off until you give it a model. It can run entirely on a local model, on a cloud provider
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cd7ef154e2e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `e07076b35bce` · [字段定义](../../DATASET.md)*

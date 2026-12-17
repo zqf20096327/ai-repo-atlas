@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/janosh/tensorboard-reducer) · [官网](https://pypi.org/project/tensorboard-reducer) · 个人维护
 
-**对多个 TensorBoard 训练运行做统计归约的工具**
+**为研究者合并多条 TensorBoard 训练曲线并计算统计量**
 
-读取多个 TensorBoard run 目录中的事件文件，计算 mean/std/min/max/median 等 numpy/pandas 统计操作，用于模型集成训练时降低 loss/accuracy 曲线噪声、评估性能提升的统计显著性。结果可写回新的 TensorBoard run 或导出 CSV/JSON/Excel。提供 CLI（tb-reducer）与 Python API 两种使用方式，支持 --lax-tags/--lax-steps 等处理不同步数或标签集的选项。可读取 PyTorch 与 TensorFlow 的事件文件，但 README 声明主要在 PyTorch 下测试。
+读取 PyTorch SummaryWriter、TensorFlow 等工具写入的 TensorBoard event 文件，对多次运行（如模型集成训练）的标量指标逐步计算 mean/std/min/max/median 等 pandas DataFrame 归约，输出为新的 TensorBoard runs 或 CSV/JSON/Excel 文件。提供 CLI（tb-reducer）与 Python API 两种用法，不要求安装 PyTorch 或 TensorFlow；提供 --lax-tags/--lax-steps 等标志处理标签集或步数不一致的情况，Excel 支持需额外安装依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对多个 TensorBoard run 计算 mean/std/min/max/median 等 pandas 归约操作
-- 输出为新的 TensorBoard run 或 CSV/JSON/Excel 文件
-- 同时提供 CLI（tb-reducer）与 Python API
-- 可读取 PyTorch 与 TensorFlow 事件文件
+- 对多条 run 的每个标量做逐步统计归约（支持任意 pandas 归约方法）
+- 输出为 TensorBoard runs 或 CSV/JSON/Excel，支持 .gz/.bz2 压缩
+- 读取 event 文件无需安装 PyTorch 或 TensorFlow
+- 提供 CLI 与 Python API，附 Binder/Colab 示例 notebook
 
 ## 适用场景
 
-- 训练模型集成时聚合多条 loss/accuracy 曲线并降低噪声
-- 对比不同模型或训练技巧时建立统计显著性
-- 把 TensorBoard 指标导出为 CSV/JSON/Excel 供后续分析
+- 训练模型集成时平均 loss/accuracy 曲线以降低噪声
+- 比较不同模型或训练方法时建立性能差异的统计显著性
+- 把多次实验指标导出为 CSV/JSON 供后续分析
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: Compute statistics (`mean`, `std`, `min`, `max`, `median` or any other `numpy` operation) of multiple TensorBoard r
-> L24: ## Installation
+> L9: Combine several TensorBoard runs into one: compute per-step statistics (`mean`, `std`, `min`, `max`, `median` or any
+> L11: It reads event files written by PyTorch's `SummaryWriter`, TensorFlow or anything else that logs TensorBoard scalar
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f91d2919a700` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b84857ac0e40` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
 
-**Linux 桌面应用：把已登录的 AI CLI 组成多 agent 实验室分工协作**
+**Linux 桌面应用：把多个 AI CLI 组成多智能体实验室协作**
 
-Principal 是一个 Linux 桌面应用（Electron + Python 后台），把本机已登录的 AI 命令行工具（Claude Code、Codex、Gemini、Kimi、DeepSeek）组织成分工团队：秘书负责转达与派活，每个项目文件夹作为一个实验室，含 PI、执行与只读复核岗位，岗位各自选择厂商与模型。AI 互相交叉检查，每轮列出实际文件改动并可一键撤销，sudo/git push 等危险命令需用户确认。不提供模型或服务器，使用用户自己的订阅额度；当前仅支持 Linux，界面为中文，处于 v0.7.0 Alpha 阶段。
+Principal 是一个 Linux 桌面应用（Electron + Python 后台），把用户已登录的 Claude Code、Codex、Gemini、Kimi、DeepSeek 命令行工具组织成分岗位的团队：PI 定方案派活、执行干活、复核只读独立检查，任务带验收标准并可退回。秘书角色统一接收指令、跨多个 Lab 转派与汇报，支持飞书/Telegram 手机端确认。危险命令需人工批准，复核岗位在 bubblewrap 沙箱只读运行，文件改动按轮对比可撤销。仅支持 Linux，界面为中文，v0.7.0 Alpha。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Principal 是一个 Linux 桌面应用（Electron + Python 后台），把本机
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按岗位分工的多 agent 实验室：PI、执行、只读复核，每岗位可选厂商与模型
-- 另一家模型担任复核，交叉检查方案与代码
-- 每轮自动对比文件实际改动，支持一键撤销与检查点
-- 危险命令请示机制与操作系统级只读受保护文件夹；支持飞书/Telegram 移动端
+- PI/执行/复核三岗位分工，岗位各自选厂商、模型与思考强度
+- 秘书统一跨多个 Lab 转派任务，飞书/Telegram 手机端接续
+- 危险命令人工确认，复核岗位 bubblewrap 沙箱系统级只读
+- 按轮对比文件改动（不依赖 AI 自述）并支持一键撤销
 
 ## 适用场景
 
-- 让多家 AI 互相检查彼此的代码和结论，省去手动复制粘贴
-- 长任务（训练、评测）后台运行并自动交回结果
-- 通过飞书或 Telegram 在手机上审批 AI 的危险操作
-- 管理 SSH 可达的机器人和 GPU 服务器上的任务排队
+- 让多个 AI 互相质疑、推敲同一方案而不是自己来回传话
+- 多个科研项目并行推进，用秘书统一查进度和派任务
+- 训练/评测长任务后台运行，手机上批准关键操作
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `模型评测` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: Principal 是一个 Linux 桌面应用。它把你电脑上已经登录的 AI 命令行工具（Claude Code、Codex、Gemini、Kimi、DeepSeek）组织成一个有分工的团队：**秘书**替你接话、汇报、转达，每
-> L45: |**按岗位分工**|每个项目文件夹是一个实验室：PI 定方案、拆任务、验收，执行岗位干活，复核岗位只读、只给意见。每个岗位各自选厂商、模型和思考强度。|
-> L108: **需要**：Linux 桌面（在 Ubuntu 24.04 上开发），uv（`curl -LsSf https://astral.sh/uv/install.sh | sh`），以及至少一个装好并登录的 AI 命令行工具。有一
+> L26: 于是有了 **Principal**。这个 Linux 桌面应用把你已经登录的 Claude Code、Codex、Gemini、Kimi 和 DeepSeek 组织成团队。你可以让不同的 AI 直接讨论方案，保留每一轮的问答，随
+> L116:  每个岗位背后是它那一家 真正的命令行工具 ：Claude Code、Codex、Kimi、Gemini（DeepSeek 借 Claude Code 运行）。在它的对话顶上切到"终端"就能直接用，工具自带的功能都照常，比如 C
+> L150: **需要**：Linux 桌面（在 Ubuntu 24.04 上开发），uv（`curl -LsSf https://astral.sh/uv/install.sh | sh`），以及至少一个装好并登录的 AI 命令行工具。有一
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a5a8d021a2b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `431633732bcc` · [字段定义](../../DATASET.md)*

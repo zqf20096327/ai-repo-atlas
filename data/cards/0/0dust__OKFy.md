@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/0dust/OKFy) · 个人维护
 
-**把文档转成 agent 可检索的本地知识包（MCP 服务器）**
+**把文档转成 agent 可检索知识包的本地 MCP 工具**
 
-npm 包（okfy-ai）与 CLI：把文档网站或 Markdown/Obsidian 文件夹爬取/导入为 Open Knowledge Format v0.1 格式的类型化、带链接的 Markdown bundle，通过本地只读 MCP 服务器让 Claude、Codex、Cursor 等 coding agent 执行确定性词法检索（search_concepts/read_concept/get_neighbors），并返回原始出处。无需 LLM API key 或嵌入服务，支持多源 workspace、源刷新（stale-while-refresh/blocking/off）、静态 HTML Inspector 与程序化 API。限制：不解析 Canvas/PDF/图片等，不做语义/向量检索。
+OKFy 将文档网站和 Markdown/MDX 文件夹转换为 Open Knowledge Format v0.1 格式的知识包：带类型和链接的 Markdown 文件，可人工检查、可 Git diff。通过本地只读 MCP 服务器（stdio）供 Claude、Codex、Cursor 等 agent 搜索概念、读取章节、跟随链接并返回原始来源引用。检索为确定性词法搜索，无需嵌入服务或 LLM API key，无托管索引，数据和刷新状态留在本机；支持 stale-while-refresh 后台刷新与 Obsidian 仓库导入。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ npm 包（okfy-ai）与 CLI：把文档网站或 Markdown/Obsidian 文件夹爬�
 
 ## 能力要点
 
-- 文档爬取/本地导入生成 Git 可 diff 的 OKF bundle
-- 本地只读 MCP 服务器暴露 6 个检索工具，无需 LLM key
-- 确定性词法检索并保留原始 URL/文件出处
-- 支持多源 workspace、源新鲜度管理与 HTML Inspector
+- 文档网站/Markdown 导入为可检查、Git 可 diff 的 OKF 知识包
+- 本地只读 MCP 服务器（stdio），提供 search/read/neighbors 等 6 个工具
+- 确定性词法搜索，无需嵌入服务或 LLM API key
+- 保留来源 URL/文件引用，支持 stale-while-refresh 自动刷新
 
 ## 适用场景
 
-- 给 coding agent 提供可检视、带出处的项目/产品文档
-- 把团队 Obsidian vault 转成 agent 可检索的知识包
-- 在多个文档源上做来源感知的检索与去歧义
+- 让编码 agent 按需检索文档而非一次性塞满上下文
+- 团队以 Git 方式审阅和版本化 agent 可用知识
+- 将 Obsidian 仓库导入为 agent 可读的知识库
+- 本地管理多个项目文档源并统一通过一个 MCP 服务器提供
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L25: OKFy turns documentation websites and Markdown folders into Open Knowledge Format v0.1-conformant bundles: typed, l
-> L267: The MCP server exposes read-only tools. Auto-refresh is server-side source maintenance, not an agent-callable writ
 > L57: No embedding service or LLM API key is required. Website sources are cached under `~/.okfy` and can refresh when st
+> L79: |OKFy|Typed, linked Markdown on disk, deterministic lexical search, visible source references, and local MCP access
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d97f2f55f81d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5ff4f5163ab8` · [字段定义](../../DATASET.md)*

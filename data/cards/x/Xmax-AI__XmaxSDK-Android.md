@@ -2,9 +2,9 @@
 
 ⭐ 82 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Android) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
-**Android 实时交互视频生成 SDK：接入 Xmax 模型**
+**Android 开发者实时交互式视频生成的原生 SDK**
 
-面向 Android 开发者的原生 SDK，封装 Xmax 模型的端到端实时视频生成管线，覆盖媒体采集、视频流传输、逐帧生成与端侧渲染。支持角色替换、虚拟换装、视频风格化、AI 伴侣、Live Photo 等场景，通过提示词与参考图控制生成。经 Maven Central 分发，需 Android 6.0+、Kotlin 2.1.21、JDK 17 与 Xmax API key，依赖 Agora RTC 与腾讯云 COS SDK。
+面向 Android 平台的原生 SDK，通过 Xmax 模型实现实时交互式视频生成，覆盖媒体采集、视频流传输、逐帧生成与端侧渲染的端到端流程。提供角色替换、虚拟试穿、视频风格化、AI 伙伴、动态照片等用例能力，依赖 Agora RTC SDK 与腾讯云 COS SDK，通过 Maven Central 分发，要求 Android 6.0+、Kotlin 2.1 与 Xmax API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 端到端管线：媒体采集、视频流、逐帧生成与端侧渲染
-- 五种实时用例：角色替换、虚拟换装、风格化、AI 伴侣、Live Photo
-- 经 Maven Central 分发，Gradle 一行接入
-- 示例工程 XLab 覆盖摄像头、静态图片与本地视频输入
+- 端到端流程：媒体采集、视频流、逐帧生成、端侧渲染
+- 实时生成端到端延迟为数百毫秒，支持最高 1080p
+- 提供角色替换、虚拟试穿、视频风格化、AI 伙伴、动态照片五类用例
+- 通过 Maven Central 分发，附 Jetpack Compose 示例工程
 
 ## 适用场景
 
-- 直播中实时把画面人物替换为指定角色
-- 短视频应用里做实时换装或风格化特效
-- 在应用中让参考图角色进入摄像头画面并与用户互动
+- 在直播画面中实时将人物替换为指定角色
+- 为电商应用接入实时换装与虚拟试穿
+- 将拍摄视频转换为指定艺术风格
+- 在摄像头画面中召唤可与手势交互的虚拟角色
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L8: We introduce XmaxSDK, a native Android SDK designed for real-time interactive video generation via Xmax models. Xmax
-> L108: - An Xmax API key
 > L117: XmaxSDK is distributed through **Maven Central**.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fc39008955e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `651b9eb319e4` · [字段定义](../../DATASET.md)*

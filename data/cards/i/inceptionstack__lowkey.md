@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
-**把多种自托管 AI 编程 Agent 一键部署到 AWS 的安装器**
+**一键向 AWS 账户部署自托管 AI 编码 Agent 的安装器**
 
-面向拥有 AWS 管理权限的开发者的部署工具：通过 curl 一行命令交互式选择 agent 包、权限档位、实例规格，用 CloudFormation 在专用沙箱账号的 EC2 上部署 OpenClaw、Claude Code、Hermes、Codex CLI 等 10 种 agent 运行时。核心机制是 pack 架构：每个包自带安装脚本与 manifest，依赖由 registry.yaml 自动解析；bedrockify 基础包在 8090 端口提供 Bedrock 的 OpenAI 兼容代理。内置三种 IAM 权限档位区分 builder/只读/纯助手，部署后通过引导脚本配置告警、记忆、Telegram 等能力。限制：多数实验性包需 SSM 登录后手动完成认证。
+通过 shell 安装器与 CloudFormation 模板，将多种 AI Agent 运行时（OpenClaw、Claude Code、Hermes、NemoClaw、Kiro CLI、Codex CLI 等 pack）部署到用户自己的 AWS 账户 EC2 实例上。提供三种权限 profile（builder/account_assistant/personal_assistant）控制 IAM 权限，附带 bedrockify 基础 pack 提供 OpenAI 兼容代理访问 Bedrock，并内置 CloudWatch 告警、内存搜索、Telegram 集成等引导脚本。要求专用沙箱 AWS 账户与 AWS CLI 管理权限。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 种 agent pack（OpenClaw/Claude Code/Codex CLI 等）经 CloudFormation 部署到 EC2
-- bedrockify 基础包提供 Amazon Bedrock 的 OpenAI 兼容代理
-- builder/account_assistant/personal_assistant 三档 IAM 权限配置
-- 部署后可用引导脚本配置告警、记忆搜索、Telegram/Discord/Slack 集成
+- 一条 curl 命令交互式部署，支持 bash/zsh/AWS CloudShell
+- 9+ 个 Agent pack 与 3 种 IAM 权限 profile 组合
+- bedrockify 基础 pack 提供 OpenAI 兼容的 Amazon Bedrock 代理
+- 内置 essential/optional/telegram 三组引导脚本与卸载命令
 
 ## 适用场景
 
-- 在隔离的 AWS 沙箱账号里运行有完整权限的编程 agent
-- 给 AI agent 配置只读或纯 Bedrock 的受限权限档位
-- 让 agent 24/7 在云端常驻并通过 Telegram/Discord 交互
+- 在自己的 AWS 账户里搭建 24/7 在线运行的 AI 编码 Agent
+- 以只读权限部署账户助手做成本分析与架构审查
+- 通过 Telegram 与自托管 Agent 交互
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L160: Lowkey uses a **pack-based architecture** for deploying different AI agent runtimes. Each pack is a self-contained
-> L181: install.sh → picks pack → CloudFormation → EC2 instance
+> L51: Run `curl -sfL install.lowkey.run | bash` — the installer walks you through **pack**, **profile**, **instance size*
+> L64: |`--pack <name>`|Agent pack: `openclaw`, `claude-code`, `hermes`, `nemoclaw`, `kiro-cli`, `codex-cli`, `pi`, `ironc
+> L164: Lowkey uses a **pack-based architecture** for deploying different AI agent runtimes. Each pack is a self-contained
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8d1e715a65e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `05cf2e094ed9` · [字段定义](../../DATASET.md)*

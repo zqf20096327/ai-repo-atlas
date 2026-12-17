@@ -2,15 +2,15 @@
 
 ⭐ 101 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的社区 MiniApp 插件官方集合仓库**
+**为 MiniMax Code 桌面应用收集社区 MiniApp 插件的官方仓库**
 
-MiniMax Code 桌面应用的官方社区仓库，收录以 MiniMax Plugin 形式打包的交互式 MiniApp，按 `plugins/<github-username>/<plugin-id>/` 组织，开发者可通过 pull request 贡献插件；用户可下载插件并手动安装到 MiniMax Code，或以插件源码为起点开发自己的应用。收录约 29 个插件，涵盖直播控制台、Token 用量面板、视频/图像编辑、Git 提交图、番茄钟、占卜等，含官方插件 MiniMax Bot 与 Self-drive Route Planner。架构上 MiniApp 运行于 Electron 宿主，分展示层（Chromium）、应用层（Node.js）与能力/数据访问层，Agent 经宿主 MCP 客户端通信，凭据保留在宿主侧。
+MiniMax Code 桌面应用的官方社区插件仓库：收录以 MiniMax Plugin 形式打包的交互式 MiniApp，按作者目录组织，每个插件附源文件与使用说明，用户可下载后手动安装进 MiniMax Code，或以源码为起点开发自己的插件。仓库阐述 Agent OS 与 Human-in-the-Loop 产品理念，架构上由宿主管理、展示层（Chromium）、应用层（Node.js）与能力/数据访问四层协作，Agent 经宿主 MCP 客户端通信。收录直播控制、Token 用量看板、视频剪辑、CAD 查看器等数十个插件，部分标注为官方插件并要求特定版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ MiniMax Code 桌面应用的官方社区仓库，收录以 MiniMax Plugin 形式
 
 ## 能力要点
 
-- 约 29 个社区与官方插件按作者目录组织，可下载手动安装
-- 四层架构：Electron 宿主、Chromium 展示层、Node.js 应用层、MCP/Connector 能力层
-- Agent 通过宿主 MCP 客户端与 MiniApp 通信，凭据与控制留在宿主
-- 产品立场为 Human-in-the-Loop，强调人在工作区中审阅、编辑、确认
+- 按 plugins/<github-username>/<plugin-id>/ 组织的社区插件合集，欢迎 PR 贡献
+- 四层架构：Electron 宿主管理、Chromium 展示、Node.js 应用层、Connector/MCP 能力访问
+- 收录数十个 MiniApp，含直播控制、Token 用量看板、视频剪辑、CadQuery 查看器等
+- 部分插件标注为官方插件，要求 MiniMax Code 3.1.2 或更高版本
 
 ## 适用场景
 
-- 在 MiniMax Code 桌面应用中查找并安装社区 MiniApp 插件
-- 下载插件源码作为开发自己 MiniApp 的起点
-- 通过 PR 向社区贡献自己开发的插件
+- 为 MiniMax Code 桌面应用查找并安装社区 MiniApp 插件
+- 参考插件源码开发自己的 MiniMax 插件
+- 用直播控制、视频剪辑、路线规划等垂直场景插件扩展 Agent 工作台
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
 > L11: This repository is open to the community: anyone can contribute a MiniApp plugin by opening a pull request. MiniApp
-> L13: Packages are organized by author under `plugins/<github-username>/<plugin-id>/`. You can download an app, install i
+> L43: MiniApps run inside the MiniMax Code desktop host through four cooperating layers:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5ffdaee8700d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4742c3c43826` · [字段定义](../../DATASET.md)*

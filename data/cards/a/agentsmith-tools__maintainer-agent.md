@@ -2,15 +2,15 @@
 
 ⭐ 87 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
 
-**给开源仓库的无人值守 AI 维护者：审 PR、发 issue、按证据合并**
+**开源仓库的无人值守 AI 维护代理：审查 PR、立 issue、按凭证合并**
 
-面向开源仓库维护者的无人值守维护 agent：定时运行 Claude Code（或 Codex、Cursor、opencode）来审阅 pull request、建 issue、审计 tracker、加固 CI、清理已合并分支并提示发布时机，结果发布到 GitHub。关键机制是分层遏制：默认 POST=off 拒绝所有 GitHub 写动词；合并不走 gh pr merge，而是由 maintainer-merge 基于变异验证（守卫被改动后测试必须变红）签发的 receipt 与七项条件决定，且后端 deny 列表封禁 91 个写动词。用 git clone 加 new-profile.sh/install.sh 安装。
+以定时任务运行 Claude Code（或 Codex、Cursor、opencode）的仓库维护代理，执行 PR 审查、issue 建立与去重、tracker 审计、CI 加固、已合并分支清理及发布提示，并把结果发到 GitHub。安全机制包括：新配置默认 POST=off（所有 GitHub 写操作被拒绝）、后端 91 条拒绝动词清单、合并需七项条件与变更测试（mutation）验证凭证，Dependabot PR 走独立的依赖分类路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 定时驱动 Claude Code/Codex/Cursor/opencode 执行维护任务并发布到 GitHub
-- 默认 POST=off：所有 GitHub 写动词被 settings deny 拒绝，先离线试运行
-- 合并凭据制：变异验证守卫失败才签 receipt，七项条件齐备才合并
-- Dependabot PR 专用路径：semver 分类并给出 rebase/wait/verify/human 等下一步
+- 支持 POST=off 冷启动模式：只写报告不发言，观察后再开启发布
+- 合并须基于变异测试验证凭证（observed/dependency/workflow/asserted 四类）
+- 后端拒绝列表含 91 个写动词（git push、gh pr merge、npm publish 等）
+- Dependabot PR 专用 rebase/recreate/wait/investigate 流程与 semver 自动合并策略
 
 ## 适用场景
 
-- 让 AI 按计划审阅和合并我的开源仓库 PR
-- 自动整理 issue、清理已合并分支并提示该发版了
-- 在无人值守自动化下控制 AI 的写权限与误操作风险
+- 让无人值守代理定时审查与合并自己维护的仓库 PR
+- 在 xz-utils 类社工风险场景下约束 AI 代理的写权限
+- 自动分类并跟进大量 Dependabot 依赖升级请求
 
 ## 场景标签
 
-`代码审查` `编码 Agent` `工作流自动化` · 领域:效率与自动化
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: An unattended maintainer for an open-source repository. It runs Claude Code (or
+> L14: Codex, Cursor, or opencode) on a timer to review pull requests, file and place
 > L16: release is owed. It posts the results to GitHub for real.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `31d3e7fd8c29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3886aee02183` · [字段定义](../../DATASET.md)*

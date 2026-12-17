@@ -2,9 +2,9 @@
 
 ⭐ 134 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/x-ppo) · 个人维护
 
-**面向强化学习研究者的 PyTorch PPO 算法实现库**
+**研究者在 PyTorch 中实现并组合多种 PPO 变体的强化学习库**
 
-以 PyTorch 实现 PPO 及多项近期改进的 Python 库：提供 PPO/SPO/HPO actor loss、GSPO 序列级 loss、clipped value loss、GAE 与 Semi-Markov GAE 优势估计、multi-critic 优势组合，以及可将任意 teacher 蒸馏到任意 student 的 DAgger 模块（支持复合动作空间与 repa 对齐）。附 train.py 与 train_sequence_wise.py 端到端示例，兼容 gymnasium 环境信号。README 说明 phasic 部分已移除。
+lucidrains 维护的 PyTorch 强化学习实现库，围绕 PPO 提供多种 actor loss 变体（PPO/SPO/HPO）、序列级 loss（GSPO 式轨迹比率裁剪）、GAE 优势估计（含有限时间修正与 Semi-Markov 变体）、多 critic 分组优势组合、水平线拆分/多通道损失，以及不依赖环境的 DAgger 蒸馏模块。安装后可直接作为 Python 库导入，也附带 train.py、序列级、MuJoCo Walker、微电网等端到端示例脚本。作者声明 phasic 部分已移除且仓库将更名。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 ppo/spo/hpo 三种 actor loss 及序列级 GSPO loss
-- calc_gae 支持 gymnasium 的 terminated/truncated 信号与 Semi-Markov GAE
-- DaggerDistiller 单模块实现 teacher→student 蒸馏，支持复合动作空间
-- multi-critic 按奖励组分别归一化优势后组合
+- 提供 ppo/spo/hpo 三种 actor loss 及序列级（轨迹级）裁剪变体
+- GAE 优势估计含有限时间修正、Semi-Markov 变体与 gymnasium 信号支持
+- 多 critic 分组优势组合与水平线拆分/多通道损失
+- DaggerDistiller 支持任意动作空间、repa 表示对齐与 KL/MSE 目标的教师蒸馏
 
 ## 适用场景
 
-- 训练 CartPole 等 gymnasium 环境的策略梯度智能体
-- 将已训练的教师策略蒸馏到学生网络
-- 在 LLM/序列任务上按轨迹级比率做策略优化实验
+- 训练和对比 PPO 及其变体的策略梯度算法
+- 在 gymnasium/MuJoCo 环境中跑强化学习基准实验
+- 将已有教师策略蒸馏到任意学生网络
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L7: An implementation of PPO with recent random improvements
-> L39: import torch
-> L104: For gymnasium environments, pass `terminated` and `truncated` directly and let `calc_gae` derive the masks - boots
+> L76: `train_sequence_wise.py` is an end-to-end example - full-episode rollouts, z-scored cumulative rewards, sequence ra
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c19751587b5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `70eafbb3d853` · [字段定义](../../DATASET.md)*

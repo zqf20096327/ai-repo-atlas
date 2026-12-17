@@ -2,15 +2,15 @@
 
 ⭐ 87 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/scitex-ai/scitex-python) · [官网](https://scitex.ai) · 组织维护
 
-**面向科研工作者的统一 Python 科学工具集，接入 AI agent 接口**
+**科研工作流的 Python 工具集：文献、统计、绘图、写作统一接口**
 
-通过共享 Python 命名空间串联各专门科学包（文件 I/O、统计、绘图、文献、论文写作、实验会话），提供五种接口：Python API、CLI、MCP 工具、skills 与 Web API。核心机制是伞形包委托实现给独立叶子包，并通过 scitex-clew 记录数据来源与输入-执行-输出关系以支持结果溯源验证。SciTeX Cloud 处于 alpha 阶段，功能与数据格式可能变动。安装需创建虚拟环境后用 uv pip 安装，可选功能需额外 extras。
+通过共享 Python 命名空间串联文献检索（scitex-scholar）、统计（scitex-stats）、图表与 recipe（figrecipe）、LaTeX 写作（scitex-writer）等子包的伞形工具库，提供 Python API、CLI、MCP、skills 与 Web API 五种接口；scitex-clew 记录数据-脚本-输出的溯源链以支持结果核验。面向科研人员及 AI agent，按 extras 选择安装模块。SciTeX Cloud 处于 alpha 阶段，格式可能变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -21,19 +21,20 @@
 ## 能力要点
 
 - 五种接口：Python API、CLI、MCP 工具、skills、Web API
-- scitex-clew 记录来源数据与依赖关系，支持向后验证
-- 伞形命名空间整合 scitex.io/stats/plt/scholar/writer/session 等子包
-- FigRecipe 绘图同时保存图形与配方文件
+- scitex-clew 记录 source data 与输入-可执行-输出关系，支持反向溯源核验
+- FigRecipe 生成图片同时保存可复现的 recipe 文件
+- 按子任务拆分为独立 leaf package，可单独使用
 
 ## 适用场景
 
-- 将文献检索、数据分析、绘图到论文写作整合在一个 Python 工作流中
-- 让 AI agent 通过 MCP 接口调用统计分析与绘图工具
-- 需要追踪结果来源数据的研究可复现场景
+- 文献综述到论文写作的科研流程管理
+- 生成图表时保留可复现的绘图 recipe
+- 为 AI agent 提供 MCP 接口操作科研任务
+- 记录并核验分析结果的数据溯源
 
 ## 场景标签
 
-`数据分析` `科研工具` `工作流自动化` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c4c8fa17f57b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6e3c395198d3` · [字段定义](../../DATASET.md)*

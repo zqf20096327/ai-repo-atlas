@@ -2,9 +2,9 @@
 
 ⭐ 91 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dallay/agentsync) · [官网](https://dallay.github.io/agentsync/) · 个人维护
 
-**CLI 工具：用符号链接把 AI agent 配置同步到多个编码助手**
+**为多 AI 编码助手统一同步 agent 配置的 CLI 工具**
 
-Rust 编写的命令行工具，将 `.agents/` 目录作为唯一配置源，通过符号链接把 agent 指令、命令、技能与 MCP 服务器配置同步到 Claude Code、GitHub Copilot、Cursor、Gemini CLI 等多个 AI 编码助手各自的配置位置。提供 init/apply/status/revert 命令，支持 TOML 配置、.gitignore 自动管理、现有文件备份、merge 策略，并可从 dallay/agents-skills 等集合安装技能。跨 Linux/macOS/Windows，以 npm 包、cargo、预编译二进制或源码构建方式分发。
+AgentSync 是一个用符号链接同步 AI 编码助手配置的便携 CLI。它把 `.agents/` 目录作为单一配置源，向 Claude Code、GitHub Copilot、Gemini CLI、Cursor 等 15 种工具创建符号链接，覆盖 instructions、commands、agents、skills、MCP 服务器等条目；支持 `init`、`apply`、`status` 等命令，同步时不修改用户级全局配置，并在合并 MCP 配置时保留未被管理的服务器。面向在多个 AI 编码工具间维护一致配置的开发者。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Rust 编写的命令行工具，将 `.agents/` 目录作为唯一配置源，通
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- `.agents/` 单一配置源，symlink 同步到 9+ 个 agent 工具的配置位置
-- 在 agentsync.toml 定义一次 MCP servers，自动生成各 agent 格式的配置文件
-- 支持 symlink/symlink-contents/nested-glob/module-map 四种目标类型
-- 可从 dallay/agents-skills 集合或外部来源安装技能
+- 以符号链接（非复制）同步，配置变更即时传播
+- 覆盖 15 种 AI 编码助手的配置路径差异
+- MCP 配置合并时保留未管理的服务器与无关设置
+- 不写入用户级全局配置（如 ~/.claude/）
 
 ## 适用场景
 
-- 多个 AI 编码助手共用一套项目指令与命令，避免重复维护
-- 在团队中统一 MCP 服务器配置并随项目安装自动同步
-- monorepo 中各子目录的 AGENTS.md 按模式批量生成符号链接
+- 团队内为多种 AI 编码工具维护统一的 instructions 与 agents 配置
+- 迁移现有配置到 `.agents/` 单一来源
+- 在不同项目工具组合下复用同一套 skills 与 MCP 服务器配置
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 配置管理
+ · 领域:开发工具/配置管理
 
 ## 证据(README 行号)
 
 > L22: A fast, portable CLI tool for synchronizing AI agent configurations and MCP servers across multiple
-> L262: AgentSync can automatically generate MCP configuration files for supported agents (Claude Code,
+> L66: AgentSync maintains a **single source of truth** in `.agents/` and creates symlinks where an agent
+> L211: ## Features
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0317b154722a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b81456fa12c5` · [字段定义](../../DATASET.md)*

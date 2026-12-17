@@ -2,15 +2,15 @@
 
 ⭐ 76 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ThomasVitale/modular-rag) · 个人维护
 
-**用 Spring AI 和 Ollama 演示模块化 RAG 架构模式的示例集**
+**面向 Java 开发者的模块化 RAG 架构模式示例集**
 
-面向 Java 开发者的示例工程集合：基于 Spring AI 构建模块化 RAG 应用，模型推理由 Ollama 提供（可本地运行或由 Arconia Dev Services 经 Testcontainers 自动拉起），Spring AI 启动时自动拉取缺失模型。可选接入 Tavily Search API 作为检索来源，需自备 API key。运行时通过 Arconia 自动启动 PostgreSQL、Grafana LGTM/Arize Phoenix 可观测平台与 Docling Serve；应用提供 Gradle 运行方式并在 8080 端口访问。前置要求 Java 25 与 Podman/Docker。
+基于 Spring AI 与 Ollama 展示模块化 RAG 架构模式的示例代码集合。应用运行时从 Ollama 推理服务器获取模型（本地无服务器时由 Arconia Dev Services 自动拉起），可选接入 Tavily Search API；底层通过 Testcontainers 自动启动 PostgreSQL、Langfuse 可观测平台和 Docling Serve 实例。前置要求 Java 25 与 Podman/Docker，提供 Gradle bootRun 与 Arconia CLI 两种运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Spring AI + Ollama 的模块化 RAG 架构模式示例
-- Arconia Dev Services 自动拉起 PostgreSQL、可观测平台与 Ollama 服务
-- 可选 Tavily Search API 作为检索数据源
-- 日志/指标/追踪经 OTLP 导出到 Grafana
+- 展示模块化 RAG 架构模式的 Spring AI 示例代码
+- Ollama 服务可本地已有或由 Arconia Dev Services 自动启动
+- 自动拉起 PostgreSQL、Langfuse、Docling Serve（Testcontainers）
+- 可选集成 Tavily Search API
 
 ## 适用场景
 
-- 学习如何在 Java/Spring 技术栈中搭建模块化 RAG 应用
-- 参考 Ollama 本地模型与 Dev Services 的集成方式
-- 了解 RAG 应用结合 Grafana/Phoenix 的可观测性配置
+- 学习用 Spring AI 构建模块化 RAG 应用的架构模式
+- 搭建带可观测平台的 Java RAG 示例环境
+- 参考检索增强生成与网络搜索结合的实现方式
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Samples showing architectural patterns for Modular RAG using Spring AI and Ollama.
-> L12: The application consumes models from an Ollama inference server. You can either run Ollama locally on your laptop, 
-> L44: Under the hood, the Arconia framework will automatically spin up a PostgreSQL database, a Grafana LGTM or Arize Pho
+> L5: ## Pre-requisites
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5459ccbd1fcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0f2164f9dd85` · [字段定义](../../DATASET.md)*

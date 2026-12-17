@@ -2,9 +2,9 @@
 
 ⭐ 82 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/a4webdev/tiacommander-mcp) · [官网](https://tiacommander.com/) · 组织维护
 
-**通过 MCP 将 AI 助手接入西门子 TIA Portal 的服务器**
+**把 MCP 兼容 AI 助手接入西门子 TIA Portal 的 MCP 服务器**
 
-以 .NET Framework 4.8 运行的 MCP 服务器，通过 Siemens Openness API 将 MCP 兼容的 AI 客户端连接到 TIA Portal（V17–V20），提供 19 个工具、239 个动作，覆盖 PLC 编程、项目管理、库操作、硬件组态、交叉引用分析与下载部署，全部经自然语言驱动。分发形式为免安装的便携 zip 与 Claude Desktop 的 .mcpb 包；运行前提是本机装有启用 Openness 组件的 TIA Portal，缺失时以降级模式启动。许可为专有（免费 beta）。
+TiaCommander 是一个运行在 Windows 上的 MCP 服务器（stdio 协议，.NET Framework 4.8），通过西门子 TIA Portal 的 Openness API 让 AI 助手以自然语言执行 PLC 编程、项目管理、库操作、硬件配置、交叉引用分析与下载部署。提供 19 个工具、239 个动作，覆盖项目全生命周期；需本机安装 TIA Portal V17–V20 并启用 Openness 组件，无 TIA Portal 时以降级模式启动。以便携 zip 分发，另提供 Claude Desktop 的 .mcpb 安装包；许可为专有的免费 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 19 个工具、239 个动作覆盖 TIA Portal 项目生命周期
-- 支持块（SCL/LAD/FBD/STL）、UDT、标签表、报警文本、监控表的读写与 XLSX/CSV 导入导出
-- 编译校验的 PLC 下载/上传与在线状态、实时值读取
-- 提供 Claude Desktop .mcpb 扩展包与免安装便携包
+- 19 个 MCP 工具、239 个动作，覆盖 TIA Portal 项目全生命周期
+- 通过 Openness API 支持块读写（SCL/LAD/FBD/STL）、下载上传、交叉引用与实时数据
+- v3.46 新增 PLC 块 know-how 保护，密码由 Windows 加密存储
+- 报警文本与标签表的 XLSX 导入/导出
 
 ## 适用场景
 
-- 用自然语言让 AI 助手创建和编辑 PLC 块与数据类型
-- 对 TIA 项目做交叉引用分析与未使用块清理
-- 向 PLC 编译下载并读取运行中的实时数据与诊断
+- 在 Claude Desktop/Cursor 等 AI 客户端中用自然语言编写和修改 PLC 块
+- 通过 AI 助手做项目归档、硬件组态与编译下载到 PLC
+- 批量导入导出报警文本与监视表用于文档化
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L6: |**Protocol**|MCP 2024-11-05 (stdio)|
 > L17: TiaCommander is an MCP server that connects AI assistants to Siemens TIA Portal via the Openness API. It enables AI
-> L21: **19 tools, 239 actions** covering the full TIA Portal project lifecycle.
 > L58: > **Prerequisite:** Siemens TIA Portal V17 or later must be installed on your machine with the **Openness** compone
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `64d51c76cb25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `df9a89d95cad` · [字段定义](../../DATASET.md)*

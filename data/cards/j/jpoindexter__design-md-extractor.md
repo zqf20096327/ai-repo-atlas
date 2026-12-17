@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jpoindexter/design-md-extractor) · 个人维护
 
-**从网站提取设计系统并生成 DESIGN.md 与设计 tokens 的工具**
+**从网站提取设计系统为 DESIGN.md、tokens 与 AI 提示词的工具**
 
-输入 URL，用 Playwright 在桌面/平板/手机三种视口加载真实浏览器、滚动触发懒加载、触发 hover/focus 捕捉交互状态，读取计算样式并按出现频率排出置信度，输出 DESIGN.md、evidence.json、tokens.css、Tailwind 主题、W3C 设计 tokens、AI 提示词、预览页与截图。提供 CLI、本地 GUI 和 MCP server 三种使用方式；全程本地运行，不调用任何 AI、无需 API key。附 Claude Code skill 供 agent 按提取结果重建站点样式；支持 Cookie 文件与持久 Chrome profile 绕过 Cloudflare/登录墙。需要 Node.js ≥18.18 与 Playwright Chromium。
+用 Playwright 加载目标网站（桌面/平板/手机三种视口），滚动触发懒加载内容、读取计算样式、触发真实 hover/focus 捕获交互状态，按出现频率给 token 置信度分级。每次运行输出 DESIGN.md、evidence.json、tokens.css、Tailwind 主题配置、W3C 格式 design tokens、AI 重建提示词与截图。提供 CLI、本地 GUI 和 MCP server 三种使用方式；全程本地运行，不调用任何 AI 服务、无需 API key。需 Node.js ≥ 18.18 与 Playwright Chromium，从源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Playwright 多视口真实浏览器采集：颜色/字体/间距/组件/动效/交互状态
-- 输出 DESIGN.md、W3C 设计 tokens、Tailwind 主题、CSS 变量、AI 提示词等多种格式
-- MCP server 暴露 extract_design/list_runs/get_run 工具供任意 MCP 兼容 agent 调用
-- Cookie 注入与持久 Chrome profile 两种方式处理 Cloudflare/登录墙
+- Playwright 真实浏览器捕获：三视口加载、触发 hover/focus 采集交互状态
+- 输出 W3C Design Tokens、tokens.css、Tailwind 主题配置等多种格式
+- 提供 MCP server，使兼容的 AI agent 可直接调用提取管线
+- Cookie 文件与持久 Chrome profile 两种方式应对 Cloudflare/登录墙
 
 ## 适用场景
 
-- 把现有网站的设计系统转成 tokens 用于重建或复刻页面
-- 让 AI 编码 agent 通过 MCP 调用提取流程并获得可直接消费的 DESIGN.md
-- 为设计系统文档生成结构化的颜色/字体/间距参考
+- 把自己维护的网站视觉体系整理成设计 tokens 与样式文档
+- 为 AI 编码 agent 生成重建/扩展站点样式的提示词
+- 从竞品或参考站点收集配色、字体、组件模式作为参考材料
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L5: Point it at a URL. It loads the site in a real browser across desktop, tablet, and mobile, scrolls to trigger lazy c
 > L7: > Fully local. It never calls an AI or needs an API key — the "AI Assistant" picker only chooses which prompt templa
-> L105: The MCP server exposes the full extraction pipeline as tools so any MCP-compatible AI agent can call it — no GUI, 
-> L211: ## Use with an AI coding agent (Claude Code skill)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `626e5457115b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2a2627543a49` · [字段定义](../../DATASET.md)*

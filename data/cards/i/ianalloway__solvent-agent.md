@@ -2,9 +2,9 @@
 
 ⭐ 116 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
 
-**离线优先的 Python agent：模拟经营一个研究业务，亏损单自动拒接**
+**离线优先的 Python agent：模拟经营一个有盈亏约束的研究业务**
 
-以 CLI 交付的自主 agent，模拟一个小型研究业务的完整经营闭环：对每个任务先核算成本再报价，低于利润底线或最小订单额即拒绝并给出还价；收款走 Stripe test-mode Payment Links/Checkout，付款用 Stripe Issuing 虚拟卡，所有支付经供应商白名单、单笔上限、24 小时滚动预算与现金储备等策略筛查。核心仅用 Python 标准库，无密钥时以确定性 stub 离线运行；Nemotron 推理与 Stripe 测试模式为可选启用。附 SQLite 财务报表、HTML 仪表盘及 SpendAudit 基准。
+以 CLI 形式运行的自主业务模拟 agent：每个任务先核算成本再报价，利润率低于下限时拒单并给出反向报价；收款走 Stripe（默认离线桩），支出受供应商白名单、单笔上限、24 小时滚动预算与现金储备等策略约束。核心仅用 Python 标准库，无 API key 时全程以确定性桩离线运行；Stripe 测试模式、NVIDIA Nemotron 推理为可选开启。附带 SQLite 财务账本、HTML 仪表盘、FastAPI 任务服务与 Telegram 通道。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 利润门槛前置：报价前核算成本，亏损单拒绝并附还价
-- 支出策略护栏：白名单、单笔上限、24h 滚动预算、现金储备、负 ROI 规则
-- 离线零依赖：核心仅标准库，无 API key 时整循环以 stub 运行
-- SQLite 金库输出利润表、单位经济、runway 与 HTML 仪表盘
+- 利润门槛（margin gate）：低于利润率的任务在触及 Stripe 前拒单并给出反向报价
+- 支出策略护栏：白名单、单笔上限、24h 滚动预算、现金储备、负 ROI 拒付，模型调用先预留最大成本
+- SQLite 财务账本生成利润表、单位经济与 HTML 仪表盘，支持 CSV/JSON 导出
+- 零依赖离线优先：无 key 时用确定性桩跑通完整闭环，第三方功能为可选 extras
 
 ## 适用场景
 
-- 无真实资金下模拟 agent 的完整收付款经营流程
-- 研究/复现 SpendAudit 支出审计基准
-- 演示支出护栏策略与利润门控机制
-- 接入 Stripe 测试模式与本地 OpenAI 兼容模型做实验
+- 无真实资金演示带支付与支出护栏的 agent 业务闭环
+- 作为 SpendAudit 基准的支出策略标签来源研究 LLM 审计
+- 离线环境（无 API key）运行 agent 全流程演示
 
 ## 场景标签
 
-`工作流自动化` `模型评测` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L28: > **Demo by default.** With no keys set, `solvent` runs an **offline, zero-key simulation** of the whole loop. Doll
-> L38: - **Offline first.** The core uses only the standard library. With no keys, the whole loop runs on deterministic st
+> L3: **A Python agent that runs a tiny research business: it quotes each job against its own costs, gets paid through Str
+> L34: - **Spend policy guardrails.** Every payment is screened against a vendor allowlist, a per-transaction cap, a rolli
 > L157: |**Analyst / reasoning**|NVIDIA Nemotron (Llama-3.1-Nemotron-Ultra)|`solvent/nemotron.py`|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e73019869565` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6532be1742b0` · [字段定义](../../DATASET.md)*

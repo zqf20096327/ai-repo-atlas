@@ -2,9 +2,9 @@
 
 ⭐ 92 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
-**TypeScript 多 Agent 编排器：共享状态、护栏与 32 个框架适配器**
+**AI agent 编排治理层：为多智能体栈提供共享状态与护栏**
 
-面向 TypeScript/Node.js 的多 Agent 编排库，通过原子黑板（propose→validate→commit 加锁）解决并行 Agent 写共享状态时的覆盖问题，提供 FSM 治理、token 预算、HMAC/Ed25519+ML-DSA-65 审计链与权限门控。以库、MCP server、CLI、Claude Code 插件、Gemini CLI 扩展、OpenClaw skill 六种形式交付，附 32 个框架适配器与可选的 ASI 严格模式、租约制长期运行模块。
+TypeScript/Node.js 多智能体编排器，向任意 agent 栈添加协调、护栏与治理。核心机制包括：带锁的原子黑板（propose→validate→commit）避免并行 agent 写冲突、FSM 治理与逐 agent token 预算、32 个框架适配器（LangChain/AutoGen/CrewAI/MCP 等）、模型交互层治理（拒绝检测→跨模型回退→计费重估）。可作为库、MCP 服务器、CLI、Claude Code 插件、Gemini CLI 扩展使用。提供 npm 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 带锁共享黑板，propose→validate→commit 防止并行 Agent 状态覆盖
-- 32 个框架适配器（LangChain/AutoGen/CrewAI/OpenAI Assistants 等）
-- GovernedModelGateway 治理模型拒绝→回退→计费链路，含按模型 USD 预算
-- 可选 ASI 严格模式：证明携带操作、BFT 共识、审计员回执、终止开关
+- 原子黑板 propose→validate→commit 防并行写冲突
+- 32 个框架适配器，含流式支持
+- GovernedModelGateway：模型拒绝→回退→计费链统一治理
+- OWASP Agentic AI Top 10 风险覆盖与可选 ASI 严格模式
 
 ## 适用场景
 
-- 多个并行 Agent 共写状态时防止结果互相覆盖
-- 为 LLM 调用加预算、审计与跨模型回退治理
-- 按 OWASP Agentic AI 清单为 Agent 系统补充安全控制
-- 让 Agent 长期运行且由操作员签名租约约束
+- 多个并行 agent 写共享状态时防止互相覆盖
+- 给 agent 部署加护栏、预算与审计追踪
+- 跨 LangChain/AutoGen/CrewAI 等框架协调 agent
+- 需要紧急停止开关（kill switch）的长期运行 agent 系统
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L26: Network-AI is a TypeScript/Node.js multi-agent orchestrator that adds coordination, guardrails, and governance to a
 > L31: - **32 adapters** — LangChain (+ streaming), AutoGen, CrewAI, OpenAI Assistants, OpenAI Responses (Assistants succe
-> L44: - An **MCP server** — `npx -y -p network-ai@7.4.0 network-ai-server --port 3001`
+> L44: - An **MCP server** — `npx -y -p network-ai@8.0.1 network-ai-server --port 3001`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9a7693abfe3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `759d53924a6f` · [字段定义](../../DATASET.md)*

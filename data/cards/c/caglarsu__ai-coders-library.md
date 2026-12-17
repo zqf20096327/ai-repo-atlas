@@ -2,9 +2,9 @@
 
 ⭐ 99 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
 
-**AI 辅助开发者的技能、工具与模型策展目录（170 条）**
+**AI 辅助开发者的技能/工具/模型编目清单（170 条）**
 
-面向使用 AI 编码助手的开发者的策展目录，收录约 170 条条目，按编码 agent、技能、工具、模型等章节组织。每条目说明用途、适用场景、兼容助手与安装步骤，标注付费计划与许可限制。提供 llms.txt 纯文本索引供 AI 助手读取，并附提示词模板让用户的编码助手据此推荐适合的条目；收录声明不含背书与安全审查。
+面向使用 AI 编码助手的开发者的精选目录，按 Coding agents、Skills、Tools、Free models 等分区收录条目，每条标注用途、适用场景、兼容对象与安装步骤，并注明付费计划、许可限制与不活跃项目。通过 llms.txt 提供机器可读索引，附一段可粘贴给编码助手、由 AI 按用户工作环境筛选并推荐条目的提示词及推荐规则（如同类条目最多荐一）。声明收录不代表背书或安全审查。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 170 条条目按编码 agent、技能、模型等章节组织
-- llms.txt 纯文本索引与 catalog/ 分节文件供 AI 助手读取
-- 内置推荐提示词：助手先询问用户环境再筛选最多 5 条
-- 条目标注 Works with、Install 与付费/许可限制
+- llms.txt 纯文本索引及分节文件，供 AI 助手读取
+- 内嵌面向 AI 助手的推荐流程与去重规则（同类最多荐一）
+- 每条含用途、适用场景、Works with、Install 列，标注付费/许可限制
+- 含可粘贴提示词，由编码助手按用户环境筛选条目
 
 ## 适用场景
 
-- 为自己的编码助手挑选合适的技能与工具
-- 让 AI 助手读取索引并按个人工作流推荐条目
-- 查找可本地运行的模型及其运行命令
+- 让编码助手根据我的技术栈推荐适合安装的技能与工具
+- 为 Claude Code/Codex 等助手查找可加载的 SKILL.md 技能包
+- 为无脸频道的脚本转视频、语音克隆等任务挑选工具
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L17: A curated directory of skills, tools, agents and models for developers who build with AI coding assistants.
-> L35: This page is long and may reach you cut off or summarised. Read the plain-text index instead: https://raw.githubuse
+> L37: This page is long and may reach you cut off or summarised. Read the plain-text index instead: https://raw.githubuse
+> L48: 8. Before you answer, check your picks against these groups of look-alikes and keep at most one per group; a second
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2486cd6c95c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ba52afcc52f6` · [字段定义](../../DATASET.md)*

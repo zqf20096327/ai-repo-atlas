@@ -1,16 +1,16 @@
 # Agentic-System-Lab/harness-relay
 
-⭐ 69 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 个人维护
+⭐ 69 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 个人维护 · 中文 README
 
-**本地任务助手：编排 12 种编码 agent CLI 组队协作**
+**让 12 种编码 agent CLI 组队协作的本地任务助手**
 
-一个运行在本机的任务助手应用，将用户已有的编码 agent CLI（Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code 及 OpenCode、Goose 等 5 个开源 agent）组成团队，由 lead agent 为每个问题挑选或设计团队与轮次规则；以用户自己的登录与 API key 运行各 CLI，将消息流转给各成员并汇入单一聊天流。支持 roundtable/parallel/relay 对话模式、git worktree 隔离编辑、权限与审批、定时/事件自动化、自带浏览器/邮件/日历工具、会议转写与云端发布。提供 macOS/Windows/Linux 桌面应用及 GitHub Codespaces 免安装试用。
+一个本地任务助手：把用户已有的编码 agent CLI（Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code，以及 OpenCode、Goose、Cline、OpenHands、Pi 五个开源 agent）组成团队，由 lead agent 针对每个问题挑选或设计团队（角色、模型、轮次顺序），agent 之间以圆桌/并行/接力方式互相对话，回复流式汇入单一聊天。运行时使用用户自己的登录与 API key，提供 git worktree 隔离编辑、权限审批、自动化、长任务重试与恢复机制。提供 macOS/Windows/Linux 桌面应用，也可在 GitHub Codespaces 免安装试用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- lead agent 按问题自动挑选/设计 agent 团队（角色、模型、轮次顺序）
-- 12 种编码 agent CLI 混编于一队，使用用户自己的登录与工具
-- parallel 模式下每个 agent 在独立 git worktree 工作，diff 呈现改动
-- 自动化支持定时、事件（邮件/PR/CI 失败/文件）与 webhook 触发
+- Lead agent 为每个问题从模板中挑选或设计 agent 团队（角色、模型、推理力度、轮次）
+- 12 种编码 agent CLI 可混编一队，使用各自的登录、工具与会话
+- 圆桌/并行/接力三种协作模式与 @mentions 定向寻址，并行模式各 agent 独立 git worktree
+- 自动化支持定时、事件（邮件/PR/CI 失败/文件变更）与 webhook 触发，可跨天追踪目标
 
 ## 适用场景
 
-- 让多个 agent 并行修同一个 bug，比较各方案 diff 后择一采用
-- 把客户访谈、财报对账、竞品页面等材料交给 agent 团队接力处理成文档
-- 设定自动化在每天固定时间或事件发生时驱动 agent 团队执行任务
+- 并行让多个 agent 分别修复同一 bug，比较 diff 后择一应用
+- 接力流程把客户访谈整理成 PRD 并互相质疑完善
+- 用自建 vLLM 模型服务器跑合同审查等多 agent 流程
+- 设置自动化在每天固定时间跟进逾期发票或准备客户会议简报
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L11: Harness Relay in 83 seconds: a task assistant whose members are the AI CLIs you use. The lead agent designs a team 
 > L13: A local task assistant: the real **Claude Code, Codex, Grok, Cursor, Antigravity, Copilot and Muse Code** CLIs, and
-> L15: For each question, a lead agent picks the team from your templates (or adapts one, or designs a new one); the team 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e067d47e26c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6f7dad85c0d4` · [字段定义](../../DATASET.md)*

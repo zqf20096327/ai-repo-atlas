@@ -2,15 +2,15 @@
 
 ⭐ 74 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
 
-**让 agent 生成可离线播放的单文件 HTML 幻灯片的技能**
+**为 AI agent 生成单文件 HTML 幻灯片的技能包**
 
-一个面向代码类 agent（Claude Code、Codex、Antigravity CLI 等）的技能包，用户提交笔记、提纲或数据并说明受众，由 agent 生成自包含的单文件 HTML 幻灯片，可离线演示或分享。支持键盘/鼠标/翻页器逐步播放、适配投影仪与宽屏的版式、reduced-motion 动效，以及保留手动修改的定向编辑（可选 patch 辅助需 Python 3.8+）。通过 npx skills 命令安装，以斜杠命令 /slideshow 调用。README 附 4 个示例幻灯片，并注明示例用 Gemini 模型生成。
+以 agent skill 形式提供的幻灯片构建工具：用户把笔记、大纲或数据交给已安装该技能的 agent（Claude Code、Codex、Antigravity CLI 等），由 agent 生成可在浏览器离线播放的单文件 HTML 演示文稿。支持键盘/鼠标/翻页器逐步播放的 slide builds、reduced-motion 动效、适配投影仪与宽屏的布局，以及保留手工改动的定向编辑；可选 patch helper 依赖 Python 3.8+。通过 npx skills 命令安装，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 生成可离线播放的单文件 HTML 幻灯片
-- 支持键盘、鼠标或翻页器的分步构建播放
-- 定向编辑保留用户的手动修改
-- 通过 npx skills 安装，支持多款 agent CLI
+- 生成单文件 HTML 幻灯片，可离线播放
+- 支持键盘、鼠标、翻页器逐步播放的 slide builds
+- 定向编辑保留用户手工改动，可选 patch helper（Python 3.8+）
+- 通过 npx skills 命令安装到 agent
 
 ## 适用场景
 
-- 把课堂讲稿或提纲转成课堂演示幻灯片
-- 快速生成季度数据汇报页面
-- 准备离线可用、可分享的演讲文件
+- 让学生把课程笔记转成课堂演示文稿
+- 把季度数据整理成汇报用幻灯片
+- 无网络环境下离线演示
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L2:  An agent skill for building and editing standalone HTML slide decks. Read the skill
-> L8: Install for Claude Code, Codex, Antigravity CLI, or another supported agent.
+> L5:  An agent skill for building and editing standalone HTML slide decks. Read the skill
+> L11: Install for Claude Code, Codex, Antigravity CLI, or another supported agent.
+> L19: Pretty simple. Ask your agent to use Slideshow. If your agent supports skill slash commands, type `/slideshow`.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d3dd388c1d9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d68ee6f173ae` · [字段定义](../../DATASET.md)*

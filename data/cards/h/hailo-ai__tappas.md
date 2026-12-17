@@ -2,9 +2,9 @@
 
 ⭐ 205 · C++ · LGPL-2.1 · 推送 2026-12-08 · [GitHub](https://github.com/hailo-ai/tappas) · [官网](http://hailo.ai/) · 组织维护
 
-**面向 Hailo 设备的视频 AI 管线构建基础设施**
+**为使用 Hailo 硬件的系统提供视频 AI 流水线构建基础设施**
 
-Hailo TAPPAS 是 Hailo 的应用构建基础设施，提供管线元素与预训练 AI 任务实现，基于 GStreamer 构建视频处理管线。面向使用 Hailo-8/Hailo-10H 设备的开发者，用于缩短开发与部署周期、简化与 Hailo 运行时软件栈的集成，并作为应用微调的起点。需配备 Hailo 设备与 HailoRT PCIe 驱动，至少 6GB 磁盘空间；支持 Ubuntu x86/aarch64、Yocto 与 Raspberry Pi 5 安装；示例应用大多已迁移到 hailo-apps-infra 仓库。
+TAPPAS 是 Hailo 面向视频处理的流水线基础设施，提供 GStreamer 元素、后处理组件、裁剪器与预训练 AI 任务实现，用于在 Hailo-8/Hailo-10H 设备上构建应用。README 说明其定位为应用构建基础设施与系统集成的参考实现，包含单流目标检测示例应用。安装支持 Hailo SW Suite、手动安装、Yocto 与 Raspberry Pi 5 四种途径，需 HailoRT 运行时与 PCIe 驱动；v5.6.0 起移除部分组件，Hailo-15 另行发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hailo TAPPAS 是 Hailo 的应用构建基础设施，提供管线元素与预训
 
 ## 能力要点
 
-- 基于 GStreamer 的管线元素与预训练 AI 任务基础设施
-- 提供单流目标检测示例管线及 C++ 后处理元素编写指南
-- 支持 SW Suite、手动、Yocto、Raspberry Pi 5 多种安装途径
-- 附带调试、性能剖析与交叉编译文档
+- 提供基于 GStreamer 的视频处理流水线元素（counter、overlay、muxer 等）
+- 包含多种后处理实现（yolo、scrfd、classification、yolov8pose 等）
+- 支持 Ubuntu x86/aarch64、Yocto 与 Raspberry Pi 5 安装
+- 附带单流目标检测示例应用与交叉编译工具
 
 ## 适用场景
 
-- 在 Hailo-8/Hailo-10H 设备上搭建视频分析管线
-- 评估 Hailo 设备的系统集成场景与参考实现
-- 以示例代码为起点定制边缘视频 AI 应用
+- 在 Hailo-8/10H 设备上搭建视频目标检测应用
+- 为客户应用提供可微调的参考流水线起点
+- 嵌入式场景下通过 Yocto 集成 Hailo 推理流水线
 
 ## 场景标签
 
-`图像视频处理` `目标检测` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L32: TAPPAS is Hailo's infrastructure for building applications, implementing pipeline elements and
-> L97: TAPPAS includes a `single-stream object detection pipeline <apps/detection/README.rst>`_ built on top of GStreamer.
-> L49: * Hailo-8 or Hailo-10H device
+> L81: TAPPAS is Hailo's infrastructure for building applications, implementing pipeline elements and
+> L90: * Simplifying integration with Hailo’s runtime SW stack
+> L146: TAPPAS includes a `single-stream object detection pipeline <apps/detection/README.rst>`_ built on top of GStreamer
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5d2716a5d0a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a672dbd21009` · [字段定义](../../DATASET.md)*

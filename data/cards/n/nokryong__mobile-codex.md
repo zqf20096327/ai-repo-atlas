@@ -2,9 +2,9 @@
 
 ⭐ 108 · Java · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nokryong/mobile-codex) · 个人维护
 
-**Codex 的独立 Android 客户端，可在同一会话邀请 Claude/Gemini**
+**在 Android 设备上运行 Codex 并协作多 agent 的客户端**
 
-基于 Codex app-server 构建的独立 Android 客户端，内置 Codex Android 移植版、Python、Node.js 与 Git，无需 Termux 或 PC 服务器。提供项目级聊天、文件管理、Git 变更审查、插件/技能/MCP 配置、多 ChatGPT 账户管理与用量图表；可语音对话（Codex Live，25 种语音），并可从输入框邀请 Claude 与 Gemini (Antigravity) 参与同一会话。模型推理需联网与具备 Codex 权限的账户；Codex 进程与文件/命令工具在设备本地运行。
+独立的第三方 Android 客户端，打包了 Codex app-server、Git、Python 与 Node.js，无需 Termux 或 PC 服务器即可在设备上运行 Codex。支持邀请 Claude 与 Gemini 参与同一对话，用 @ 提及指定参与者；提供文件搜索与编辑、Git diff 审查与 worktree 比较、Codex Live 实时语音、可选的 Arch Linux ARM 环境以使用官方 Linux CLI、插件/Skill/MCP 扩展。需 ChatGPT 账号登录且 Codex 请求需联网；Claude/Antigravity 需可选 Linux 环境与对应 provider 登录。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一 Codex 会话中邀请 Claude 与 Gemini (Antigravity) 参与协作
-- Codex Live 语音对话与后台语音、通知栏控制
-- 内置 Python/pip、Node.js/npm 与 Git，设备本地运行文件与命令工具
-- 多 ChatGPT 账户本地管理、用量配额图表与桌面小组件
+- APK 打包 Codex app-server、Git、Python 与 Node.js，无需 PC 服务器或 Termux
+- 邀请 Claude/Gemini 加入对话，@ 提及路由回复
+- Git 对比审查（unified/并排）、worktree 比较、编辑器与终端内查找
+- Codex Live 实时语音；可选下载 Arch Linux ARM 环境切换官方 Linux ARM64 CLI
 
 ## 适用场景
 
-- 在 Android 手机/平板上直接使用 Codex 进行项目编码
-- 通过语音向 Codex 下达项目工作指令并听取结果
-- 让 Claude/Gemini 与 Codex 在同一会话中协作并逐个回复
+- 在 Android 手机/平板上直接与 Codex 讨论并修改项目代码
+- 让 Codex、Claude、Gemini 在同一会话中协作并审查变更
+- 通过语音对话下达项目指令并听取结果
+- 在无 PC 的场景下进行 Git 审查与文件编辑
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L25: Mobile Codex is an independent Android client built around the Codex app-server. It bundles an Android port of Code
-> L116: |Invited agents|Claude and Gemini (Antigravity) in the current Codex chat; participant mentions, concurrent replie
-> L135: You need an **ARM64 device running Android 10 or later**, an up-to-date Android System WebView, internet access, a
+> L5: Run Codex on Android, invite Claude or Gemini to the conversation, and review changes in the same project. The APK b
+> L11: > Mobile Codex is an independent client. OpenAI does not publish this app. Codex requests require internet access a
+> L63: Add Claude or Gemini (Antigravity) from **+ → Invite agents**. They read the conversation so far. Without a partici
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `47b9cc5de695` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `497830f56683` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 70 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/quantumnic/ssd-llm) · 个人维护
 
-**在 Apple Silicon 上用 SSD 扩展内存运行 70B+ LLM 的推理引擎**
+**让 Mac 用户在内存不足时用 SSD 流式运行 70B+ GGUF 大模型**
 
-面向 Mac 的本地 LLM 推理运行时：以 mmap+madvise 将 GGUF 模型层从 SSD 按需流式载入统一内存，配合预测预取与 LRU 缓存，使大内存模型可在 16–36GB 统一内存的 MacBook 上运行。基于 Rust 编写，使用 Metal GPU 计算，提供 Ollama 兼容与 OpenAI 兼容 API 服务器、交互式聊天 CLI、模型下载器与基准测试套件。README 基准表中估计 tok/s 标注为 TBD。
+用 Rust 编写的 GGUF 模型推理引擎：按内存预算常驻尽可能多的 transformer 层，其余每轮从 SSD 流式读取，使超过 RAM 的模型在 Apple Silicon 上运行。内存映射权重、NEON/Accelerate 量化内核、逐层批处理 prompt 以摊薄 SSD 读取；输出与 llama.cpp 对照校验（log-prob 偏差 ≤0.003）。提供 pull/run/chat/serve CLI，兼容 Ollama 与 OpenAI HTTP API，支持 LoRA、推测解码与 GBNF 语法约束。GPU 推理未接入，超 RAM 模型速度受 SSD 带宽限制，仅适合批处理。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按层流式加载：同一时间仅 1-2 个 transformer 层驻留内存
-- Ollama 兼容与 OpenAI 兼容 HTTP API，含流式输出与 /metrics 监控端点
-- 投机解码、GBNF 语法约束、LoRA 加载、MoE 专家按需加载
-- KV cache 溢出至 SSD 与 INT8 量化换页，支持超长上下文
+- 内存预算外的层从 SSD 流式读取，运行超过 RAM 的 GGUF 模型
+- 兼容 Ollama 与 OpenAI HTTP API（生成/嵌入/模型管理端点）
+- 推测解码：草稿模型批量提议，大批量摊薄流式权重读取
+- 与 llama.cpp 对照的逐 token 正确性测试
 
 ## 适用场景
 
-- 在 16–36GB 内存的 MacBook 上运行 70B 级 GGUF 模型
-- 为本地应用提供 Ollama/OpenAI 兼容的推理 API 服务
-- RAG 流水线中调用本地 embeddings 接口
-- 对量化模型做困惑度评测与基准测试
+- 在 16GB Mac 上批处理运行 40GB 级大模型任务
+- 用现有 Ollama/OpenAI 客户端接入本地推理服务
+- 需要语法约束输出的确定性生成场景
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: **Run 70B+ LLMs on Apple Silicon by using SSD as extended memory.**
-> L27: Instead of loading the entire model, **ssd-llm** streams transformer layers on-demand from SSD to unified memory, c
-> L152: The `serve` command starts an Ollama-compatible HTTP server:
+> L5: **Run GGUF language models on a Mac, including models bigger than your RAM.**
+> L7: ssd-llm keeps as many transformer layers in memory as your budget allows and
+> L8: streams the rest from SSD on every pass. It speaks the Ollama and OpenAI HTTP
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dad5986ea843` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9ae2edba6f4a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 个人维护
 
-**在 Blackwell GPU 上用 Basalt 量化部署 Qwen4-35B-A3B 的验证配方集**
+**在 Blackwell GPU 本地运行 Qwen4-35B-A3B NVFP4 的配方与配置**
 
-为 Basalt 推理引擎提供 Qwen4-35B-A3B NVFP4 的服务化部署配方与配置：覆盖 16 GB 消费级显卡到 DGX Spark 等多档 Blackwell 硬件，按 GPU 分层给出固定引擎分支提交、启动脚本 tier 参数与基准数据（tok/s、bit-exact 一致性计数）。提供 install.sh 一键构建（含下载约 46 GB 权重包）、start.sh 分层启动命令，以及可直接粘贴给编码 Agent 的故障安全安装提示词。要求 CUDA Toolkit 13.0+，仅支持 sm_120/sm_121，不支持 Ampere/Ada/Hopper。
+提供 Qwen4-35B-A3B NVFP4 模型在 Basalt 引擎上的本地部署配方：以单个 46.2 GB 的 .basalt 打包文件分发（NVFP4 专家 + Q6_K 稠密部分 + 内置 dflash2-nvfp4），附带固定 commit 的 basalt 构建。install.sh 检测 GPU、检查磁盘并下载校验权重包，start.sh 启动本地 OpenAI 兼容服务（127.0.0.1:8080/v1）。针对 16 GB 至 96 GB 消费卡、工作站与 DGX Spark 提供五个硬件档位的 pin 与逐负载速度表，附 aktor-verify 本地校验工具。仅支持 NVIDIA Blackwell（sm_120/sm_121）+ CUDA 13.0+，不支持 Pre-Blackwell GPU。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按硬件分层（16GB/32GB/PRO/96GB/DGX Spark/多卡）提供经 parity 验证的部署配方
-- git clone + install.sh 一键构建引擎并下载约 46 GB 权重包
-- 提供可直接粘贴给 Claude Code/Cursor 等编码 Agent 的安装提示词
-- 附带各 tier 的 HTTP 实测 tok/s 与 bit-exact 验证计数数据
+- 单文件 .basalt 分发，含权重与 drafter，无需转换
+- 五个硬件档位 pin，逐负载（prose/code/conv）速度表
+- aktor-verify 本地离线校验并生成 SHA-256 收据
+- 面向 coding agent 的机器可读 pin（ENGINE_PIN.json/AGENTS.md）
 
 ## 适用场景
 
-- 在 RTX 50 系/PRO 系显卡上本地部署 Qwen4-35B-A3B NVFP4
-- 在 DGX Spark 统一内存设备上运行本地大模型服务
-- 让编码 Agent 自动完成 GPU 检测、引擎构建与服务启动
+- 在 RTX 50 系/PRO 6000 本地跑量化 Qwen4 模型
+- 为 DGX Spark 获取已验证的 NVFP4 部署配置
+- 用 coding agent 自动完成模型部署与验证流程
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L8: Reproducible, bit-exact greedy parity-verified recipes for serving **Qwen4-35B-A3B NVFP4** on **Basalt** across NVID
-> L26: > **Requirement:** Basalt is built specifically for **NVIDIA Blackwell (`sm_120` / `sm_121`) + CUDA Toolkit 13.0+**
-> L33: ./tools/start.sh --tier <tier> --basalt-bin ./basalt/bin/basalt --model ./weights/Qwen4-35B-A3B-NVFP4.basalt   # se
+> L12: # Qwen4-35B-A3B NVFP4 on Basalt
+> L16: Run **Qwen4-35B-A3B NVFP4** locally on **NVIDIA Blackwell (`sm_120` / `sm_121`)** — from 16 GB (`RTX 5060 Ti`, `507
+> L30: ./tools/start.sh --tier <tier> --basalt-bin ./basalt/bin/basalt --model ./weights/Qwen4-35B-A3B-NVFP4.basalt
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bdcffd8c2131` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9d13a4f3a5b1` · [字段定义](../../DATASET.md)*

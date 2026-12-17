@@ -2,9 +2,9 @@
 
 ⭐ 82 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
 
-**给 Pi 编码代理提供第二意见顾问工作流的插件**
+**为 Pi 编码智能体提供可配置的第二意见顾问工作流插件**
 
-pi-advisor-flow 是 Pi Coding Agent 的扩展插件：让一个模型专注执行，并在关键决策、停滞或收尾审查时调用第二个模型给出风险、备选方案与验证建议，但不接管工作或运行工具。提供按需咨询工具、可配置审查门、循环检测、双模型独立配置与回退、用量核算、隐私脱敏等机制。需 Pi 1.0.0+，通过 npm/GitHub 安装。
+pi-advisor-flow 是 Pi Coding Agent 的扩展插件，将执行模型与顾问模型分离：执行者负责写代码，顾问在关键决策、循环卡死与完成前审查时提供风险评估、替代方案和验证步骤，但不接管工作、不运行工具。机制包括 ask_advisor 工具、可配置审查门、循环检测、模型白名单、token/成本核算与隐私控制（密钥脱敏、上下文披露上限）。需 Pi 1.0.0+，通过 pi install 或 npm 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi-advisor-flow 是 Pi Coding Agent 的扩展插件：让一个模型专注执�
 
 ## 能力要点
 
-- ask_advisor 按需第二意见与配置化审查门（计划前、失败后、完成前）
-- Executor 与 Advisor 模型独立配置，支持回退模型与模型白名单
-- 循环检测可基于失败策略停止工具动作或会话
-- 令牌/成本核算与 /advisor-stats 结果采纳统计
+- ask_advisor 按需征询 + 计划前/重复失败后/完成前的自动审查门
+- 重复工具调用循环检测，输出 proceed/revise/blocked 决定
+- 执行者与顾问独立的模型与推理控制，同模型征询默认跳过
+- 按响应的 token 与成本核算，并计入 Pi /cost
 
 ## 适用场景
 
-- 编码任务中在关键决策处获得第二模型审查
-- 检测并阻断重复失败的工具调用循环
-- 按需控制会话历史与代码上下文向顾问模型的披露范围
+- 让快速模型干活、仅在关键决策时借用更强模型
+- 为智能体卡死或反复失败的情况加入自动拦截审查
+- 完成前对代码改动做独立复核
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ pi-advisor-flow 是 Pi Coding Agent 的扩展插件：让一个模型专注执�
 
 > L9: `pi-advisor-flow` keeps one model focused on execution and makes a second, smarter model available for consequential
 > L44: ## Install
-> L46: Requires Pi 1.0.0+ (1.x).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1ebab9d10994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1da591299c00` · [字段定义](../../DATASET.md)*

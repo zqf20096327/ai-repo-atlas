@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · [官网](https://oxylabs.io/) · 组织维护
 
-**给 MCP 客户端提供网页抓取与结构化数据提取的服务器**
+**为 AI 助手提供网页抓取能力的 MCP 服务器**
 
-Oxylabs 官方维护的 MCP 服务器，在 AI 模型与网页之间提供桥接：支持抓取任意 URL、JavaScript 渲染、HTML 转 Markdown、CAPTCHA 处理，并通过覆盖 195+ 国家的代理池访问地理受限内容。提供两组共 10 个工具（Web Scraper API 与 AI Studio 系列，含 AI 驱动抽取、爬取、浏览器代理与网站映射）。可通过官方托管实例免安装使用，或经 uvx/本地克隆在本地运行；需要 Oxylabs 账号凭据（API token 或 AI Studio API key）方可调用工具。
+基于 Model Context Protocol 的服务器，充当 AI 模型与网页之间的桥接：支持抓取任意 URL、渲染 JavaScript 页面、将 HTML 清理为 Markdown、抓取 Google/Amazon 结果并解析为结构化 JSON，并提供 AI Studio 系列工具（AI 抓取、爬取、浏览器 Agent、搜索、站点映射）共 10 个工具。使用需 Oxylabs API 凭据；可通过托管实例（免安装）或 uvx 本地运行。Web Scraper API 工具目前仅面向现有客户，新集成指向其 Web API MCP 仓库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Oxylabs 官方维护的 MCP 服务器，在 AI 模型与网页之间提供桥接
 
 ## 能力要点
 
-- 提供 universal_scraper、google/amazon 抓取等 Web Scraper API 工具与 ai_scraper、ai_crawler、ai_browser_agent 等 AI Studio 工具
-- 支持托管实例（mcp.oxylabs.io）与本地运行（uvx 或 streamable-HTTP 自托管）两种接入方式
-- 自动 HTML→Markdown 转换与无头浏览器 JavaScript 渲染，输出可嵌入向量库或提示词
-- 凭据按需配置，未配置所需凭据的工具调用返回错误提示
+- 10 个 MCP 工具：通用抓取、Google/Amazon 抓取、AI 抓取/爬取/浏览器 Agent/搜索/站点映射
+- HTML 自动清理转 Markdown，可选结构化 JSON 解析
+- 托管服务器（mcp.oxylabs.io/mcp）免安装，或本地 uvx/HTTP 自托管
+- 195+ 国家代理 IP 轮换与 CAPTCHA 管理
 
 ## 适用场景
 
-- 在 AI 助手内直接读取任意网页内容
-- 将 Google/Amazon 结果以结构化 JSON 拉取给模型使用
-- 把清洗后的 Markdown 文本喂入提示词或向量数据库
-- 访问有地理限制或反爬机制的页面
+- 在 AI 助手内读取任意网页并喂给 LLM 或向量库
+- 获取 Google/Amazon 搜索与商品数据的结构化 JSON
+- 按提示词驱动真实浏览器完成导航与表单操作
+- 抓取地理受限页面内容
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Oxylabs 官方维护的 MCP 服务器，在 AI 模型与网页之间提供桥接
 
 ## 证据(README 行号)
 
-> L33: The Oxylabs MCP server provides a bridge between AI models and the web. It enables them to scrape any URL, render J
-> L35: It is built on the Model Context Protocol (MCP), the open standard for connecting AI assistants to external tools a
+> L31: The Oxylabs MCP server provides a bridge between AI models and the web. It enables them to scrape any URL, render J
+> L33: It is built on the Model Context Protocol (MCP), the open standard for connecting AI assistants to external tools a
+> L177: MCP_TRANSPORT=streamable-http MCP_HOST=0.0.0.0 MCP_PORT=8000 uvx oxylabs-mcp
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `18dfdf9a58e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8f75f43e8468` · [字段定义](../../DATASET.md)*

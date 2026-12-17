@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**OpenClaw 的 X (Twitter) 插件：搜索推文、导出关注者、发布内容**
+**OpenClaw 的 X (Twitter) 插件：搜索推文、导出粉丝并代理发帖**
 
-TweetClaw 是面向 OpenClaw agent 的 X (Twitter) 插件，将 Xquik 付费抓取 API 接入 agent 工具体系：通过 `explore` 本地目录查询 224 个 API 操作中的 192 个，`tweetclaw` 工具调用搜索、时间线、导出关注者、监控、发帖等端点。写入类调用须逐次审批，工具默认关闭需加入 tools.alsoAllow。计费走 Xquik API key 或 MPP 单次支付，不使用官方 X API。提供 ClawHub/npm/Skills.sh 安装途径。
+TweetClaw 把 Xquik REST API 接入 OpenClaw agent 运行时，提供 explore（本地目录搜索）与 tweetclaw（调用 API 端点）两个工具，覆盖搜索、时间线读取、粉丝/关注导出、监控、发帖回帖等 192 个操作。写入、私密读取与付费调用均触发逐次审批门控，未经批准不发布。计费走 Xquik 预付点数或 MPP 单次付费，非官方 X API；插件通过 ClawHub/npm 安装，也可经 skills.sh 安装 SKILL.md。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TweetClaw 是面向 OpenClaw agent 的 X (Twitter) 插件，将 Xquik 付费抓�
 
 ## 能力要点
 
-- 接入 Xquik API：搜索、时间线读取、关注者/正在关注导出、监控、发帖回复
-- 写入/私读/付费调用逐次审批，未授权工具默认不加载
-- 免费本地目录 `explore` 无网络请求，标注每条 MPP 路由单价
-- 支持 ClawHub、npm 版本锁定、Skills.sh SKILL.md 与 Nix 源安装
+- 接入 Xquik API 的 224 个操作中 192 个可由 agent 调用
+- explore 工具离线检索 API 目录，无网络请求
+- 写入/私密读取/付费调用需逐次审批（OpenClaw 双门控）
+- 支持 ClawHub、npm、固定版本与 Nix 源安装方式
 
 ## 适用场景
 
-- 让 OpenClaw agent 用自然语言搜索推文和监控账号/关键词
-- 批量导出某账号的关注者列表（如抽奖/ giveaway 场景）
-- 经审批后由 agent 代为发帖和回复
+- 用自然语言让 agent 搜索推文并导出目标账号的粉丝列表
+- 监控指定账号或关键词的新推文、回复与转推事件
+- 经审批流程代用户发帖、回帖与 DM
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ TweetClaw 是面向 OpenClaw agent 的 X (Twitter) 插件，将 Xquik 付费抓�
 
 > L5: TweetClaw brings the Xquik API to OpenClaw.
 > L7: Use this OpenClaw Twitter plugin by Xquik to search tweets, export followers & post.
-> L20: openclaw plugins install clawhub:@xquik/tweetclaw
+> L125: TweetClaw is an OpenClaw plugin, not an MCP server.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f41e26290963` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `54945ac34a2d` · [字段定义](../../DATASET.md)*

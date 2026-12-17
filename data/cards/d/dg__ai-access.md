@@ -2,9 +2,9 @@
 
 ⭐ 70 · PHP · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
 
-**PHP 库：统一接口接入 OpenAI/Claude/Gemini 等多家 AI 模型**
+**PHP 库：以统一接口接入多家 LLM 提供商**
 
-面向 PHP 开发者的多模型接入库：以统一接口封装 OpenAI、Claude、Gemini、DeepSeek、Grok 五家服务商，并自带一个面向 OpenAI 兼容方言的通用客户端。能力矩阵覆盖对话、推理力度、工具调用、流式、多模态输入、结构化输出、批处理与嵌入，且逐项标注各服务商差异。零依赖（纯 PHP+curl），要求 PHP 8.3+，通过 Composer 安装；切换服务商只改一行客户端初始化代码。
+面向 PHP 开发者的 AI 模型接入库，通过统一接口访问 OpenAI、Claude、Gemini、DeepSeek 与 Grok，切换提供商只需更改客户端初始化一行。能力覆盖多轮对话、系统指令、推理力度设置、流式输出、工具调用、token 用量与缓存命中率报告、批量处理与 embeddings，并以能力对照表标明各提供商支持差异。零依赖，仅用 PHP 与 curl；要求 PHP 8.3+，通过 Composer 安装。未覆盖的差异以类型化命名参数暴露在各提供商类上。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 五家服务商加通用客户端的统一接口，切换只改一行
-- 对话/流式/工具调用/批处理/嵌入等能力矩阵及逐项差异标注
-- 零依赖：纯 PHP 与 curl，无第三方 SDK
-- 服务商专有选项以类型化命名参数暴露，附 IDE 自动补全
+- 统一接口接入 OpenAI/Claude/Gemini/DeepSeek/Grok，切换只需改一行
+- 零外部依赖，纯 PHP 加 curl
+- 支持多轮对话、流式输出、工具调用与推理力度统一设置
+- token 用量与缓存命中率报告，提供批量处理与 embeddings
 
 ## 适用场景
 
-- 在 PHP 应用中以同一套代码接入多家 LLM 服务商并灵活切换
-- 为 PHP 项目添加聊天、工具调用或流式输出能力
-- 需要批处理降低成本或使用嵌入功能的 PHP 后端
+- 在 PHP 应用中接入多家 LLM 并保留切换余地
+- 为聊天应用实现流式输出与多轮对话
+- 用工具调用让模型执行业务代码
+- 按用量与缓存命中率控制调用成本
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L8: **One clean PHP interface for OpenAI, Claude, Gemini, DeepSeek and Grok.** Write your AI integration once, switch pr
+> L27: **Zero dependencies.** Pure PHP and curl. No vendor SDKs, no HTTP framework, no transitive dependency conflicts wit
 > L63: composer require ai-access/ai-access
-> L66: Requires PHP 8.3 or later.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `838334b0632a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dcc78e5d381a` · [字段定义](../../DATASET.md)*

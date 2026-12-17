@@ -1,16 +1,16 @@
 # yincongcyincong/VA
 
-⭐ 109 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yincongcyincong/VA) · 组织维护 · 中文 README
+⭐ 109 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
 
-**给本地 AI agent 会话加上可语音交互的 3D 桌面虚拟形象**
+**给 AI agent 会话加上可语音交互的 3D 桌面形象**
 
-开源桌面应用（macOS/Windows），为已连接的 Codex、Claude Code 或 DeepSeek Harness 会话提供悬浮 3D 头像：麦克风对话、朗读回复、说话时附带动作与表情，支持口型同步。可自带 VRM 模型、本地克隆声音、自定义动作；agent 可通过 CLI 或 MCP 控制头像动作与拍照，并可经 AstrBot/OpenClaw 插件将回复展示到桌面并回传头像自拍。默认头像使用 Hunyuan3D 本地重建；macOS 部分功能依赖 Swift 辅助组件与特定系统版本。
+开源桌面应用（macOS/Windows），为已运行的 Codex、Claude Code、DeepSeek Harness 会话提供悬浮 3D 头像：通过麦克风对话，头像朗读并展示回复，说话时可做动作。支持自带 VRM 模型、本地语音克隆、动作与表情自定义，Agent 可经 CLI 或 MCP 控制头像、拍照。另提供 AstrBot 与 OpenClaw 插件实现频道消息在桌面显示及头像自拍回传。默认头像基于 Hunyuan3D-2mv 本地重建，画廊模型预览图采用 CC BY-NC-SA 4.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 连接现有 Codex/Claude Code/DeepSeek Harness 会话，语音输入并朗读回复
-- VRM 模型支持骨骼动画、口型同步与表情，可更换第三方模型
-- CLI 与 MCP 工具（va_act/va_say/va_photo 等）供 agent 控制头像
-- 提供 AstrBot 与 OpenClaw 插件，支持频道消息展示与头像自拍回传
+- 接入现有 Codex/Claude Code/DeepSeek Harness 会话，语音输入与朗读回复
+- VRM 3D 头像支持骨骼动画、口型同步与表情，可自带模型
+- CLI 与 MCP（va_start/va_say/va_selfie 等）供 Agent 控制头像与拍照
+- AstrBot/OpenClaw 插件：频道消息桌面显示与头像自拍回传
 
 ## 适用场景
 
-- 给本地编程 agent 会话配一个能对话、会做动作的桌面 3D 形象
-- 通过 MCP 让 agent 拍摄头像自拍并发回聊天频道
-- 本地克隆声音并自定义虚拟形象的语气与动作
+- 给本地运行的编码 agent 会话加一个会说话跳舞的桌面形象
+- 通过语音与 AI agent 免手操作对话
+- 让聊天机器人向群里发头像自拍图片
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6844f43c5978` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `87f935139434` · [字段定义](../../DATASET.md)*

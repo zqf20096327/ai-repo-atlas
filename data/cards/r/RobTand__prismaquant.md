@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
-**LLM 混合精度量化工具：自动分配 NVFP4/FP8/BF16 精度并在 vLLM 上部署**
+**给 LLM 做混合精度量化的工具链，产出可在 vLLM 上部署的模型**
 
-面向大语言模型的混合精度量化工具链，用 PACT v2 速率-失真求解器替代逐层手工精度启发式：先以 KL-Fisher 探针测得各 Linear/MoE 栈的敏感性，再由 Rust 求解器 pact-solve-rs 在精确字节数、显存与延迟约束下做多约束精确搜索，最终以留出集上的完整词表 vLLM KL 选型并封存 shipcard。产物经 compressed-tensors 或 Tessera 容器在未分叉 vLLM 上服务，覆盖 Qwen/GLM/DeepSeek 等多个模型族 profile。要求 Python ≥3.12，GPU 服务为可选 extras。
+PrismaQuant 是一个 LLM 量化工具，用 PACT v2 速率-失真分配方法替代逐层手工精度启发式：对每个 Linear 层与 MoE 栈在 NVFP4、FP8、BF16 三种格式间求解精确的多约束前沿（线字节、常驻显存、核混合开销），求解器为 Rust 实现的 pact-solve-rs，发布前用 held-out 全词表 vLLM KL 门禁。产物通过 compressed-tensors 或 Tessera 容器在未分叉 vLLM 上服务；覆盖 Qwen、GLM、DeepSeek、MiniMax 等多个模型 profile，另在 Hugging Face 发布约 40 万下载量的量化产物。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PACT v2 五阶段流水线：探针、物理定价、精确求解、服务端 KL 门控、封存 shipcard
-- Rust 引擎（14 个 crates）实现搜索/定价/I/O，禁用 unsafe 代码
-- 支持 NVFP4、FP8_DYNAMIC、BF16 等 3 精度家族的精确多约束前沿分配
-- 提供 compressed-tensors 与 Tessera 两种输出容器，配 platform tiers 适配 Blackwell/FP8/A16 平台
+- PACT v2 五阶段 fail-closed 流水线：敏感性探测、物理定价、精确求解、真实 KL 筛选、shipcard 封存
+- 14 个 Rust crates 实现搜索/定价/I/O 热路径，pact-solve-rs 禁用 unsafe
+- 支持 compressed-tensors（NVFP4/FP8/BF16）与 Tessera trellis 两种服务容器
+- 首类支持 Qwen/LFM/GLM/Tencent Hy3/DeepSeek/Gemma/MiniMax 等模型的 profile 注册
 
 ## 适用场景
 
-- 在显存受限设备上为 MoE 大模型自动寻找低比特混合精度配置
-- 为已部署的 vLLM 服务生成符合延迟/显存 SLO 的量化检查点
-- 复用已有探针/成本产物对新模型做独立重分配
+- 把大模型量化到 4–6 bpp 并在 vLLM 上部署服务
+- 在显存受限设备上按 wire/VRAM/延迟约束求解精度分配
+- 为新增模型架构注册量化 profile 并做导出前 KL 门禁
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: **Mixed-precision LLM quantization with PACT v2 rate-distortion allocation across NVFP4, FP8, and BF16 — shipping ar
 > L41: Mixed-precision quantization has two orthogonal parts: **local rounding** (given a fixed format, how to encode one 
-> L91: Requires **Python >= 3.12**. Optional extras: `pip install -e '.[serve]'` (vLLM), `'.[task-suite]'` (`lm-eval`), `'
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b4b75c061a3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bbd2af108b00` · [字段定义](../../DATASET.md)*

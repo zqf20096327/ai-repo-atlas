@@ -2,9 +2,9 @@
 
 ⭐ 82 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
 
-**为 AI agent 提供无选择器的浏览器自动化库**
+**为 AI agent 提供基于文本快照与 ref 定位的浏览器操作库**
 
-基于 Playwright 的 TypeScript/Node 浏览器自动化库：调用 snapshot() 生成带编号 ref 的 AI 可读文本树，模型返回 ref ID 后由库通过 Playwright locator 定位并执行动作。库内不调用模型、不做决策，推理循环由调用方代码持有，LLM 与 agent 为独立分层。支持 connect() 接入已启动的 Chrome（CDP 重试）、per-run 隔离 profile、stealth 反检测补丁，以及 Cloudflare/CAPTCHA 拦截页检测。可通过 npm 安装，并提供 skill/插件供编码 agent 驱动；配套开源 driver browserclaw-agent 以 Docker/Node 运行。
+TypeScript 编写的 npm 库，将网页转为带编号 ref 的文本快照，模型读取后选择 ref，库通过 Playwright locator 将其解析为唯一元素并执行点击、输入等操作。定位为浏览器工具而非完整 agent：不调用 LLM、不内置决策循环，由使用者的代码掌控推理流程。文本快照相较截图消耗更少 token，且无需视觉模型。内置私网地址阻断、密码字段脱敏、ref 失效即报错等机制，需 Node.js 22+ 与已安装的 Chromium 系浏览器。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Snapshot + ref 定位：编号 ref 经 Playwright locator 解析到唯一元素，无 CSS/XPath/视觉模型
-- 库内无 LLM 调用与决策，agent 循环由调用方持有
-- 检测 Cloudflare/hCaptcha/reCAPTCHA/Turnstile 拦截页并可等待
-- connect() 接入已运行 Chrome，支持隔离 profile 与 stealth 补丁
+- 页面转带编号 ref 的文本快照，ref 经 Playwright locator 确定性解析到单一元素
+- 库内不含 LLM 调用与 agent 循环，快照为纯文本输入、ref 为纯文本输出
+- 默认阻断私网地址，密码/验证码/卡号字段以 [redacted] 输出
+- 支持 headless 运行于服务器、CI 或容器
 
 ## 适用场景
 
-- 在自己的 agent 循环中嵌入浏览器操作能力
-- 让 Claude Code/Codex/Cursor 驱动浏览器执行网页任务
-- 在服务器、CI 或容器中无头运行浏览器自动化
-- 在 agent 中检测并响应反爬挑战页
+- 让自有 agent 以纯文本方式读取并操作网页
+- 在 CI 或容器中以 headless 方式自动化浏览器任务
+- 为编程 agent（Claude Code 等）安装技能以驱动浏览器
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: **The browser tool, not the agent. You bring the brain.**
-> L15: browserclaw is just the eyes and hands. Call `snapshot()` and get an AI-readable text tree where every interactive 
-> L50: browserclaw never calls an LLM or decides anything; you do. The whole integration is snapshot in, ref out, act — he
+> L40: browserclaw is the browser tool, not the agent. Your model reads text, the thing it's best at, and hands back a ref
+> L58:  No framework opinions, no agent loop, no hosted platform. An npm library that runs headless on a server, in CI, or
+> L131: browserclaw never calls an LLM or decides anything; you do. Here is the whole loop wired to a real model. Install 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `33ffb8e36dc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6bf8cda68867` · [字段定义](../../DATASET.md)*

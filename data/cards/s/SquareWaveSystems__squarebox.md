@@ -2,15 +2,15 @@
 
 ⭐ 73 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SquareWaveSystems/squarebox) · 组织维护
 
-**容器化便携开发环境：预装现代 CLI/TUI 工具与 AI 编码助手**
+**打包 CLI/TUI 工具与 AI 编码助手的便携开发容器**
 
-基于 Docker/Podman 的可移植终端开发环境，一键安装后在桌面、服务器或 Codespace 中运行同一套工具集。内置 bat、fzf、ripgrep、lazygit、yazi 等 CLI/TUI 工具，可选安装 Claude Code、Gemini CLI、Codex CLI、opencode 等 AI 编码助手及 Neovim、helix 等编辑器。工作区与持久卷在重建后保留，首次运行提供向导式配置，可通过修改 Dockerfile 与工具注册表自定义内容。AI 助手为可选组件，非环境运行前提。
+一个容器化终端开发环境：在同一容器内预装 bat/fzf/ripgrep/lazygit 等一批 CLI/TUI 工具，以及 Claude Code、Gemini CLI、Codex CLI 等多个 AI 编码助手，可选安装文本编辑器、shell 与多语言 SDK。通过一键脚本安装，依赖 Docker 或 Podman 与 Git；workspace 与持久化 volume 使代码、凭据、助手数据在容器重建后保留；支持服务器/NAS 部署、Dev Containers 与 Codespaces，提供卸载与重建更新命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 一行脚本安装（Bash/PowerShell），支持 Docker 或 Podman 运行时自动检测
-- 内置约 20 个 CLI/TUI 工具，可选 AI 编码助手、编辑器、多路复用器按需组合
-- workspace 与 squarebox-home 持久卷在 Box 重建后保留
-- 首运行向导配置 Git 身份、GitHub 登录与可选工具，sqrbx-setup 可随时重配
+- 一键安装脚本（Linux/macOS/Git Bash 与 PowerShell），首次登录向导配置 Git 身份与可选工具
+- 预装约 20 个 CLI 工具与多类 TUI 工具、终端复用器、编辑器
+- 可选安装 7 个 AI 编码助手，含多 agent 复用器 herdr
+- workspace 与 squarebox-home 持久卷，容器替换后数据保留
 
 ## 适用场景
 
-- 在不同机器上获得一致的终端开发环境
-- 在服务器或 Codespaces 中快速搭建带 AI 编码助手的开发箱
-- 按需挑选 AI 助手、编辑器与 CLI 工具组合，重建时自动复用选择
+- 在桌面、服务器或 Codespace 中获得一致的终端开发环境
+- 在容器内同时使用多个 AI 编码 CLI 助手
+- 在 NAS 或服务器上部署持久化开发容器
 
 ## 场景标签
 
- · 领域:开发者工具/容器化环境
+ · 领域:开发者工具/容器化开发环境
 
 ## 证据(README 行号)
 
-> L3: **Modern CLI/TUI tools and AI coding assistants in a portable development Box.**
+> L3: **Modern CLI/TUI tools and AI coding assistants in a portable development container.**
 > L84: ### AI Coding Assistants
 > L88: |Claude Code|AI coding assistant|
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `a7bad53d52a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `76be48978741` · [字段定义](../../DATASET.md)*

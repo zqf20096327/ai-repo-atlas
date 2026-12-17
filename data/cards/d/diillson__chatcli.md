@@ -2,15 +2,15 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
-**终端里的多模型 LLM CLI 客户端，带 coder agent 与质量检查框架**
+**给终端用户的单二进制 LLM CLI：对话、编码代理与质量校验**
 
-Go 编写的单二进制命令行应用，通过统一接口接入 14 个 LLM 提供商，支持会话中途切换模型、自动故障转移和成本/令牌统计。内置 ReAct 循环的 /coder agent（50 个工具，带 allow/ask/deny 策略与影子仓库检查点）、Mixture-of-Agents 交叉评审、七种质量模式（Self-Refine、CoVe、Reflexion、RAG+HyDE 等）。同一 agent 可经 MCP/ACP、浏览器 UI、聊天应用网关、gRPC 服务与 Kubernetes operator 使用；数据默认 AES-256-GCM 加密。
+用 Go 编写的命令行 LLM 客户端，一个二进制覆盖终端、编辑器（ACP）、聊天应用、webhook、gRPC 服务器与 Kubernetes 等运行面，会话、记忆与工具跨界面共享。内置 15 个 LLM provider 接入与故障转移链；/coder 提供带 52 个工具、allow/ask/deny 策略与检查点回滚的 ReAct 编码代理；含 MoA 交叉评审、七种质量模式、实时运行仪表盘、定时 bot 与 YAML 评测套件。安装方式为 Homebrew、go install 及 Helm chart。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@ Go 编写的单二进制命令行应用，通过统一接口接入 14 个 LLM �
 
 ## 能力要点
 
-- 14 个内置 LLM 提供商统一接口，含回退链与中途切换
-- /coder agent：50 个工具、策略门控、可回滚检查点
-- 七种质量模式与 Mixture-of-Agents 交叉评审
-- 终端/浏览器/编辑器/聊天应用/K8s 共享会话与工具
+- 内置 15 个 LLM provider，单一接口切换、故障转移与提示缓存
+- ReAct 编码代理：52 个内置工具、安全策略门控、shadow 仓库检查点
+- 七种质量模式（Self-Refine、CoVe、Reflexion、RAG+HyDE、MoA 等）
+- MCP 客户端/服务端、ACP、插件系统与 Telegram/Slack/Discord/WhatsApp 网关
 
 ## 适用场景
 
-- 在终端与多个 LLM 提供商交互式对话或管道式单次提问
-- 让 agent 在受控策略下读写、测试代码库
-- 通过 Telegram/Slack/Discord/WhatsApp 网关复用同一 agent
-- 在 Kubernetes 中运行带审批的运维修复 operator
+- 在终端与代码仓库交互式对话并让代理读写、测试代码
+- 通过 Telegram/Slack 等聊天渠道运行同一个代理会话
+- 在 Kubernetes 中以 operator 形式运行并生成事件处置建议
+- 用 YAML 评测套件对代理输出做回归检测
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  One binary for AI everywhere you work:
 > L47: - **Every major model, one interface.** Switch provider or model mid-conversation; fail over automatically; keep co
-> L139: 14 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
+> L139: 15 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c7d26ec059cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `73d244db47c9` · [字段定义](../../DATASET.md)*

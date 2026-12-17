@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
 
-**自托管会议记录服务：浏览器录制、本地转录、无机器人入会**
+**自托管会议记录服务：浏览器录制会议、本地转写、MCP 供 AI 读写**
 
-以 Docker Compose 部署的自托管服务，从浏览器录制 Meet、Teams 与 Zoom 通话并在自有硬件上转录，无机器人加入会议。内置 MCP 服务器向 Claude、ChatGPT 等客户端提供 40 个工具（23 个可写入），可搜索、修订转录并整理行动项；支持跨会议声纹识别说话人、日历同步、按音频统计发言时长，以及 PDF/Word/纯文本导出。AI 可走 API 提供商、Claude/ChatGPT 订阅或本机 Ollama。转录建议 NVIDIA GPU；CPU 模式较慢，或改用外部语音转文本端点。
+部署在自有服务器上的会议笔记应用：通过浏览器录制 Meet、Teams 与 Zoom 会议音频（无机器人入会），在本机硬件上完成转写与说话人声纹识别。内置 MCP server 向 Claude、ChatGPT 等客户端提供 40 个工具，可搜索会议、修改听错的行、将行动项归档为任务。笔记生成可走 API 提供商、自有订阅或同机 Ollama 本地处理。以 Docker Compose 部署，提供托管版（每人每月 £24.99 起），AGPLv3 许可，内置遥测可在设置或 .env 关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器提供 40 个工具（23 个可写入）供 AI 客户端操作会议库
-- 跨会议说话人声纹匹配，可人工校正并重建
-- AI 路径可选 API 提供商、Claude/ChatGPT 订阅或本机 Ollama
-- 基于音频的发言时长、轮替与重叠统计
+- 浏览器录制 Meet/Teams/Zoom，无机器人入会，音频留在本地
+- MCP server 提供 40 个工具（23 个写入类）供 AI 客户端读写会议库
+- 说话人声纹跨会议识别，可人工修正并重建
+- 支持 API 提供商、Claude/ChatGPT 订阅或 Ollama 本地三种笔记生成路径
 
 ## 适用场景
 
-- 自托管记录线上会议并生成转录与纪要
-- 让 Claude/ChatGPT 通过 MCP 搜索和编辑会议记录
-- 无 GPU 或注重隐私的环境下用 Ollama 做全本地处理
+- 在自有服务器上记录并转写团队在线会议
+- 让 Claude/ChatGPT 通过 MCP 搜索、整理与修改会议记录
+- 分析会议发言时长占比与对话轮替等音频指标
+- 将会议行动项自动整理为任务并同步日历
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`知识库管理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L1: Nojoin: open-source meeting notes on a server you own. Records Meet, Teams and Zoom from your browser, with no bot i
 > L8: Nojoin records your Meet, Teams and Zoom calls from the browser and transcribes them on your own hardware, so no bot
-> L14: - **Notes from the model you choose:** an API provider, your existing Claude or ChatGPT subscription, or Ollama on 
-> L21: You need Docker with Compose. An NVIDIA GPU is strongly recommended (GTX 16 or RTX 20 series or newer, driver 580 o
+> L12: - **Your assistant works on your meetings.** A built-in MCP server gives Claude, ChatGPT and other clients 40 tools
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `562a7ee1a9b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `db3f35584be8` · [字段定义](../../DATASET.md)*

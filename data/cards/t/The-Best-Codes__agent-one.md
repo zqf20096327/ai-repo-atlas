@@ -2,9 +2,9 @@
 
 ⭐ 72 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/The-Best-Codes/agent-one) · [官网](https://www.agent-one.dev) · 个人维护
 
-**面向终端用户的免费开源 AI 代理与深度研究桌面应用**
+**免费开源 AI agent 桌面应用：整合 MCP 扩展与 230+ 模型服务商**
 
-AgentOne 是基于 Tauri 的桌面端 AI 代理应用，支持 Windows/macOS/Linux。核心机制：通过 MCP 服务器浏览与连接 20,000+ 扩展（应用/服务/网站），支持本地 STDIO 与远程 HTTP 两种接入方式；内置 AI Model Directory 每 24 小时自动更新，开箱支持 22,000+ 模型并可添加 OpenAI 兼容供应商。提供免费方案（无需 API key）与可选账号同步；智能路由 API 为闭源。无 CLI 计划，从源码构建文档尚未发布。
+基于 Tauri 2（Rust 后端 + React 前端）构建的桌面 AI agent 与深度研究应用，运行于 Windows/macOS/Linux。通过 MCP 协议连接 100,000+ 扩展（本地 STDIO 与远程 HTTP），支持 34,000+ 模型、230+ 内置服务商（模型目录每 24 小时自动更新），也可添加 OpenAI 兼容服务商。提供免费计划无需 API key，登录用户可同步设置并使用闭源智能路由 API；数据经 SQLite 本地存储，默认本地运行。安装方式为官网下载安装包，源码构建文档尚未发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AgentOne 是基于 Tauri 的桌面端 AI 代理应用，支持 Windows/macOS/Lin
 
 ## 能力要点
 
-- 内置 20,000+ MCP 扩展浏览器与自定义 MCP 服务器支持（本地/远程）
-- AI Model Directory 每 24 小时自动更新，开箱支持 22,000+ 模型
-- 本地模型通过 Ollama、LM Studio、Llama 支持；BYOK 无加价
-- 基于 Tauri 2 + React 19 + SQLite，数据默认本地运行
+- 支持 MCP：本地 STDIO 与远程 HTTP 自定义服务器，扩展可在聊天内渲染交互应用
+- 内置 34,000+ 模型、230+ 服务商，亦可添加 OpenAI 兼容服务商或本地模型（Ollama、LM Studio）
+- 多会话并行、逐会话模型参数配置，所有数据默认本地运行
+- 提供免费计划，无需 API key 即可试用
 
 ## 适用场景
 
-- 让 AI 代理调用扩展完成从研究到产出的多步任务
-- 通过 MCP 连接本地工具与服务并在聊天中渲染交互应用
-- 使用自有 API key 或本地模型在桌面端运行多个并发聊天
+- 用一个桌面客户端接入多家模型服务商并管理多个并行会话
+- 通过 MCP 扩展让 agent 操作 Gmail、Excalidraw 等外部应用完成端到端任务
+- 不注册、不付费地在本地试用 AI agent 与深度研究功能
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A free AI agent and deep-researcher.
-> L59: - **Extensions & MCP:** AgentOne ships with **20,000+ built-in extensions** and supports the Model Context Protocol
-> L61: - **Private by default:** Everything runs locally on your device.
+> L22: Most AI tools are either too simple (a chatbot) or too specialized (they only work for one task). **AgentOne unifie
+> L30: Importantly, AgentOne is a desktop app. There are currently no plans for a CLI. I may add a mobile app in the futur
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9d6fd122a492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `28492c974449` · [字段定义](../../DATASET.md)*

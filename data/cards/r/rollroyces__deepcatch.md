@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
 
-**cfDNA 多癌早检开源方法基准：公开血浆队列上可复现评分**
+**基于 cfDNA 的多癌早检开源方法基准：供科研人员复现与验证**
 
-面向 cfDNA 多癌早期检测（MCED）研究的开源计算框架与基准：将肿瘤知情突变 panel 与肿瘤不可知片段组学通道融合为约 70 维特征，配合贝叶斯 Kalman 纵向追踪与两阶段 CET 流程，输出癌症检测分数与组织起源预测。所有实验基于公开数据（FinaleDB、TCGA、GEO），每个数字对应已提交的 JSON 工件，可端到端审计；带 FastAPI /predict 接口与 Jupyter 快速上手 notebook。项目声明仅供方法研究、未经临床验证、非医疗器械，并公开征集湿实验室队列合作。
+面向多癌早期检测（MCED）研究的开源计算框架与开放数据基准：将肿瘤变异 panel 与肿瘤无关的片段组学通道结合，用贝叶斯 Kalman 滤波做纵向追踪并预测组织起源，采用两阶段 CET 流水线。所有数字运行于公开数据（FinaleDB/TCGA/GEO），每个结果可溯源到已提交的 JSON 工件；声明仅限研究用途，未经临床验证，不具备医疗器械地位，目前缺少配对纵向标本与前瞻验证数据。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 5 通道 DELFI 片段组学特征提取 + TCGA 突变 panel（CADD/AlphaMissense 加权）融合
-- 跨研究基准含真混杂对照与留一研究外推两种验证协议
-- FastAPI Swagger UI 提供 POST /predict 推理接口
-- 公开征集带肿瘤负荷轴的临床血浆队列做外部验证
+- 变异 panel + 肿瘤无关片段组学双通道的两阶段 CET 流水线
+- 跨研究基准与留一研究法迁移测量，附带混杂对照
+- 5 通道 DELFI 特征提取器与正则化后期融合/贝叶斯模型平均
+- FastAPI 服务提供 POST /predict，含浏览器实录演示与 notebook 快速上手
 
 ## 适用场景
 
-- 在公开 cfDNA 队列上复现或扩展 MCED 检测基准
-- 评估新片段组学/甲基化特征在跨研究设定下的迁移性
-- 为 cfDNA 方法学论文生成带混杂对照的基准数字
-- 作为湿实验室合作的现成分析管线基线
+- 在公开血浆队列上复现多癌早检基准结果
+- 为 cfDNA 方法研究做跨研究迁移与混杂因素评估
+- 寻找外部临床队列做验证合作的课题组入手现成分析基线
 
 ## 场景标签
 
- · 领域:生物医学/癌症检测方法研究
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L18: **DeepCatch** is an open-source computational framework for multi-cancer early detection (MCED) from cell-free DNA 
-> L88: - **Cross-study cancer detection** — pooled 5-seed × 5-fold OOF on open-data cfDNA (FinaleDB pubs 6 + 8, n=627 samp
+> L1: > **⚠️ STATUS: research-use-only software benchmark.** NOT clinically validated. NOT a medical device. NOT FDA-appro
+> L2: > Headline: open-data cross-study AUC **0.9770 ± 0.0013** on FinaleDB publications 6+8 (n=627), on the per-sample-no
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d676fc8424ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5cb7ada703df` · [字段定义](../../DATASET.md)*

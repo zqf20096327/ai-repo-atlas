@@ -1,10 +1,10 @@
 # 1mrnewton/cutlass
 
-⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
+⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护 · 中文 README
 
-**开源时间线视频编辑器：可用自然语言助手驱动剪辑**
+**开源时间线视频编辑器，内置可对话的剪辑助手**
 
-以 Rust 编写的时间线视频编辑器，覆盖轨道剪辑、变速/关键帧、调色、200 种效果与 180 种转场、字幕与贴纸、导出等，支持 macOS/Windows/Linux 及移动端。编解码器（H.264、HEVC、AV1、ProRes 等）以 Rust 自研于仓库内，不打包 FFmpeg。内置可对话的剪辑助手，通过本机模型运行器（Ollama、llama.cpp server、LM Studio）驱动，改动可逐步撤销；并经 `cutlass mcp` 以 MCP 暴露编辑工具供外部 agent 调用。机器学习工具在本机运行，不上传素材。
+Cutlass 是用 Rust 编写的时间线视频编辑器，覆盖轨道剪辑、变速/关键帧、调色、效果转场、文字字幕、跟踪、导出等流程，全部操作也可手动完成。内置 assistant 可用自然语言描述剪辑并直接在时间线上执行，默认连接本机模型运行时（Ollama、llama.cpp server、LM Studio），也可用自有 key 接入云端模型；通过 `cutlass mcp` 以 stdio 暴露工具给任意 MCP 客户端。编解码器为仓库内 Rust 自研，不捆绑 FFmpeg。提供各平台安装包，也可从源码构建；部分 AI 功能仅限桌面端。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 剪辑助手在本机模型运行器上运行，提示词不出本机
-- `cutlass mcp` 经 stdio 提供 MCP 工具，Claude 等 MCP 客户端可列出/打开/编辑项目
-- H.264、HEVC、AV1、ProRes 等编解码器为仓库内 Rust 实现，不打包 FFmpeg
-- 助手可截取指定时间帧自查排版与效果，并内置 captions 等技能
+- 自然语言剪辑助手，每次修改为一个 undo 步骤
+- 默认本地模型运行时（Ollama/llama.cpp server/LM Studio），提示词不出本机
+- `cutlass mcp` 将剪辑工具以 MCP stdio 服务暴露
+- 自研 Rust 编解码器（H.264/HEVC/AV1/ProRes 等），不捆绑 FFmpeg
 
 ## 适用场景
 
-- 用自然语言描述剪辑意图，让助手在时间线上完成操作
-- 离线/本地环境下完成视频剪辑、调色、字幕与导出
-- 让外部 MCP 客户端批量创建和编辑 Cutlass 项目
+- 在本地离线环境下剪辑视频并生成字幕
+- 用自然语言让助手代为完成时间线剪辑操作
+- 通过 MCP 客户端程序化批量创建和编辑视频项目
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:视频编辑/桌面创作工具
 
 ## 证据(README 行号)
 
 > L22: Cutlass is a timeline video editor. Bring in footage, sound and pictures, cut them on tracks, add text, effects and
-> L68: - **It runs on your machine.** The assistant talks to a model runner on your own computer, such as Ollama, the llam
+> L67: ## The assistant
+> L71: - **It runs on your machine.** By default the assistant talks to a model runner on your own computer, such as Ollam
+> L76: - **Other agents can drive Cutlass too.** `cutlass mcp` serves the same tools over stdio with no window, so Claude 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c221503fbd8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fc3ff51c5b54` · [字段定义](../../DATASET.md)*

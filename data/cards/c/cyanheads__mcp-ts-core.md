@@ -2,9 +2,9 @@
 
 ⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/cyanheads/mcp-ts-core) · [官网](https://www.npmjs.com/package/@cyanheads/mcp-ts-core) · 个人维护
 
-**给开发者的 TypeScript 框架：构建 MCP 服务器**
+**面向开发者的 TypeScript MCP 服务器构建框架**
 
-基于 TypeScript 的 MCP（Model Context Protocol）服务器开发框架，运行于 Bun、Node.js 24+ 或 Cloudflare Workers。提供 tool/resource/prompt 等 typed 构建器、JWT/OAuth 鉴权、租户级存储、stdio 与 HTTP 传输、结构化日志与可选 OpenTelemetry。每个脚手架附带 Agent Skills 与 CLAUDE.md/AGENTS.md，供 Claude Code、Codex 等 agent 按工作流构建、测试、审查与发布服务器。可选集成 DuckDB、Supabase、OpenTelemetry SDK 以 peer dependency 形式按需安装。
+用于构建 Model Context Protocol 服务器的 TypeScript 框架：提供 tool/resource/prompt 等类型化构建器、createApp 入口、JWT/OAuth 鉴权、多种可切换存储后端、结构化日志与可选 OpenTelemetry。采用 agent-native 工作流：脚手架附带 Agent Skills（设计工具、测试、安全审查、发布），开发者可在 Claude Code/Codex 等 agent 中按技能驱动开发。运行于 Bun、Node.js 24+ 或 Cloudflare Workers，支持 stdio 与 HTTP 传输。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 tool/resource/prompt/appTool 等 typed 构建器与 createApp() 入口
-- 支持 JWT/OAuth 鉴权、租户级存储（in-memory/filesystem/Supabase/Cloudflare D1/KV/R2）
-- 附带 Agent Skills 供 agent 构建、测试、审查与发布 MCP 服务器
-- 支持 Cloudflare Workers 部署与 SEP-2640 Skills 扩展
+- 提供 tool/resource/prompt/MCP Apps 的类型化构建器与 createApp 入口
+- enrichment/errors 声明式契约，经 tools/list 对客户端可见并有 lint 校验
+- 支持 stdio 与 HTTP 传输，可部署于 Bun/Node.js 24+/Cloudflare Workers
+- 脚手架内置 Agent Skills 工作流与 CLAUDE.md/AGENTS.md
 
 ## 适用场景
 
-- 用 TypeScript 快速搭建连接内部 API 的 MCP 服务器
-- 将数据集或工作流通过 MCP 接入 AI agent
+- 将团队内部 API 封装为 MCP 工具供 AI agent 调用
+- 构建需要鉴权、租户隔离存储的 MCP 服务器
 - 在 Cloudflare Workers 上托管 MCP 服务
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 框架
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d1f140624f4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `70ef5382faba` · [字段定义](../../DATASET.md)*

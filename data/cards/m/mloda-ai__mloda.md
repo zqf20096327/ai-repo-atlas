@@ -2,9 +2,9 @@
 
 ⭐ 105 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
 
-**为 AI agent 提供可追溯、可审计数据访问的开源数据层**
+**AI agent 与数据源之间的插件化数据访问层**
 
-mloda 是位于 AI agent 与数据源之间的开源数据层：agent 按名称请求所需特征，mloda 依据团队预先验证过的逻辑读取并转换数据，每次运行附带数据溯源。架构为全插件式，插件分三类——FeatureGroup（数据源或操作）、ComputeFramework（运行引擎）、Extender（日志/审计/访问门控等附加行为）。默认以 MCP 服务器形式接入编码 agent，提供 plan 模式，需切换 execute 模式才执行。Apache-2.0 许可，经 PyPI 分发，自建基础设施运行。
+mloda 是一个位于 AI agent 与数据源之间的开源数据层：agent 按名称请求数据特征（如 income__sum_aggr），mloda 通过预先由团队验证的 FeatureGroup 逻辑读取并转换数据，每次运行附带可追溯、可审计的数据链路，全部运行在用户自己的基础设施上。一切皆插件，分 FeatureGroup（数据源/操作）、ComputeFramework（运行引擎）、Extender（日志/审计/访问控制）三类；无法生成请求特征时明确报错而非猜测。提供 PyPI 安装、uvx demo 及 MCP 服务器（默认 plan 模式，需显式切换 execute 模式）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ mloda 是位于 AI agent 与数据源之间的开源数据层：agent 按名称�
 
 ## 能力要点
 
-- agent 按名称请求特征，mloda 规划并执行取数，附完整数据溯源
-- 全插件架构：FeatureGroup / ComputeFramework / Extender 三类扩展点
-- 通过 MCP 服务器接入 agent，默认 plan 模式、显式开启 execute 才执行
-- 数据源统一接入点，多个 agent 与应用共享同一套已验证逻辑
+- 按特征名称请求即获取数据及其完整数据链路（trace）
+- 插件化架构：FeatureGroup / ComputeFramework / Extender 三类
+- MCP 服务器接入 AI 助手，默认 plan 模式、显式切换 execute
+- 同一访问逻辑可被多个 agent、报告和笔记本共享
 
 ## 适用场景
 
-- 让 AI agent 从多个数据源按需取数而不用现写 SQL
-- 要求每次数据读取可审计、可追踪的合规场景
-- 多个 agent 或应用复用同一套数据访问与特征工程逻辑
+- 让 agent 从多个数据源按名称获取数据而不临时写 SQL
+- 需要每次数据访问结果可追溯、可审计的团队
+- 多个 agent 或应用共享同一套经过验证的数据访问逻辑
 
 ## 场景标签
 
- · 领域:数据工程/AI 基础设施
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3:  Empower AI agents to access the data they actually need.
 > L5: mloda is an open-source, deterministic data layer between your AI agents and your data sources. Instead of writing S
-> L72:  A plugin is a FeatureGroup (a data source or an operation), a ComputeFramework (an engine to run on) or an Extende
+> L44: pip install "mloda[mcp]"           # Install the MCP extra
+> L59: The MCP server starts in plan mode: your agent can find features and plan requests, but nothing runs until you set
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3efa2a9a6104` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a08e349e8584` · [字段定义](../../DATASET.md)*

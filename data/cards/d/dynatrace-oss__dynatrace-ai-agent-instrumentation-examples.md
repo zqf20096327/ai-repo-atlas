@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**AI agent 可观测性示例集：将 agent 工作负载接入 Dynatrace 监控**
+**面向 AI agent 开发者的 Dynatrace 可观测性接入示例集**
 
-Dynatrace 官方维护的示例仓库，演示如何通过 OneAgent、OpenTelemetry SDK 或 OTel Collector 为 AI agent 添加遥测埋点，监控 agent 执行、工具调用、prompt/response 流、token 消耗与成本，并使用 Dynatrace 内置评估能力检验回答的 faithfulness、PII 泄露、偏见等指标。覆盖多个模型 SDK 与 agent 框架的示例，以及 Claude Code、Cursor 等编码 agent 的零代码接入指南。运行需 Dynatrace 租户（提供试用入口）。
+Dynatrace 维护的示例仓库，演示如何用 OpenTelemetry 或 OneAgent 为 AI agent 接入可观测性：覆盖 agent 执行追踪、工具调用链路、token/成本统计、分布式拓扑，以及内置的 LLM 评估（faithfulness、PII、bias 等指标）。提供三组 demo：模型 SDK 监控（Bedrock/Anthropic/OpenAI/Ollama 等）、agent 框架监控（LangGraph/CrewAI/MCP 等）、零代码的编码 agent 监控（Claude Code/Cursor/Copilot 等）。各 demo 统一用 uv + make 运行，需 Dynatrace 租户。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Dynatrace 官方维护的示例仓库，演示如何通过 OneAgent、OpenTeleme
 
 ## 能力要点
 
-- 覆盖约 20 个模型 SDK 与 agent 框架的埋点示例
-- 编码 agent 零代码监控（token/成本/会话/工具调用）
-- 内置 LLM 评估：faithfulness、PII 泄露、偏见、上下文相关性
-- 三种遥测路径：OneAgent、OTel SDK、OTel Collector
+- 覆盖模型 SDK、agent 框架、编码 agent 三类 demo，各标注 OneAgent/OpenInference/OTel 支持矩阵
+- 提供 token 消耗、成本驱动、服务依赖的运行时可观测性
+- 内置 LLM 评估：faithfulness、PII 泄漏、bias、上下文相关性等维度
+- 编码 agent 场景零代码接入，按 user/session/organization 归因
 
 ## 适用场景
 
-- 为生产环境中的 AI agent 工作流添加运行时可观测性
-- 按模型/用户/团队追踪 agent 的 token 与成本开销
-- 对 agent 回答做规模化质量评估
-- 监控组织内编码 agent 的代码产出与工具行为
+- 给我的 agent 应用接入 Dynatrace 追踪与成本监控
+- 调试复杂 agent 工作流中的工具调用与依赖链路
+- 在租户层面批量评估 agent 回答质量
+- 统计团队使用编码 agent 的 token 花费与产出
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Dynatrace 官方维护的示例仓库，演示如何通过 OneAgent、OpenTeleme
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
 > L45: - Developers building AI-powered applications
-> L87: Monitor AI agent frameworks with Dynatrace.
+> L66: Monitor specific AI provider SDKs with Dynatrace.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0bbd8ca38fad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `21801c93c7fb` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 79 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/daniel-furman/sft-demos) · [官网](https://huggingface.co/dfurman) · 个人维护
 
-**LLM 微调示例集：展示对话与指令跟随模型的 SFT/ORPO 训练与评测**
+**LLM 微调示例集：ORPO/SFT 训练与推理演示**
 
-收录多个开源 LLM（Llama 3、Qwen、Mixtral 等）的微调演示，按基础模型组织训练运行（LoRA/ORPO），附 Open LLM Leaderboard 评测结果表，并提供基于 transformers 的推理示例代码（含输入输出对照）。另含与 RunPod 合作的 B300 与 H100 GPU 训练基准数据（吞吐、耗时、成本对比）。推理部分要求 GPU 集群，环境为 Python 3.12+ 的 venv。
+该仓库展示如何对 Llama、Qwen 等开源大语言模型做微调（含 ORPO 与 LoRA 适配器），覆盖训练记录（_peft）、评测（_eval，含 Open LLM Leaderboard 指标）与 transformers 推理示例。面向希望微调开源 LLM 的开发者/研究者。包含 RunPod 上 B300 与 H100 训练 Qwen4 的对比基准与成本数据；推理示例要求 GPU 集群。环境通过 venv 与 requirements.txt 搭建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多个开源 LLM 的 ORPO/LoRA 微调训练运行示例
-- Open LLM Leaderboard 评测指标表（MMLU-PRO、IFEval 等）
-- transformers 推理代码与三组输入输出对照示例
-- B300 与 H100 SXM 的训练吞吐与成本基准
+- 提供 Qwen4/Llama-3 等模型的 ORPO 微调脚本与 LoRA 适配器产物
+- RunPod 上 B300 与 H100 SXM 的微调吞吐/成本对比数据
+- 附 transformers 推理代码示例与输出结果
+- _peft 与 _eval 目录分别整理训练与评测记录
 
 ## 适用场景
 
-- 参考他人微调流程训练自己的对话/指令模型
-- 查看开源微调模型在公开榜单上的评测数据
-- 在 GPU 云上复现模型训练与推理
+- 我想参考微调脚本来训练自己的对话模型
+- 我需要在租用 GPU 上跑 ORPO 偏好优化并对比成本
+- 我想查看微调后模型在公开榜单上的评测结果
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: This repo shows how to fine-tune large language models (LLMs) like
-> L45: *Note*: See `_peft` for training runs, as organized by base model.
-> L58: *Note*: See `_eval` for evaluation runs.
+> L12: for chat, instruction following and multi-turn conversations.
+> L66: An example:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `48bd83d5b579` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d88beb5150a1` · [字段定义](../../DATASET.md)*

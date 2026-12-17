@@ -1,10 +1,10 @@
 # Frank-ZY-Dou/awesome-ai-3d-modeling-robotics
 
-⭐ 106 · 推送 2026-12-16 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 个人维护
+⭐ 106 · 推送 2026-12-16 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 组织维护
 
-**面向研究者的 AI 用于 3D 建模与机器人案例溯源档案**
+**面向研究者收录前沿模型在3D建模与机器人领域的应用案例档案**
 
-公开的、带来源链接的通用 AI 模型应用案例汇编，覆盖 3D 建模、工业设计与 CAD、机器人控制、动画与逆向工程，案例收集自 X、LinkedIn、YouTube、Bilibili、Reddit 与 GitHub。每条目链接原始出处、标注作者与日期、引用作者原话表述数字与主张，演示视频归档于仓库内。案例按应用分组而非按模型分组，条目内设 Model 字段命名所用模型；配套 MIT CDFG 的综述论文与可检索画廊。
+MIT CSAIL 计算设计与制造小组维护的活体调研配套档案，按 3D 建模、工业设计与 CAD、机器人控制等领域追踪人们用前沿模型构建的项目。每个案例对应一个项目，标注创建者并链接原始来源，记录作者使用的模型名称并对未确认的模型身份加以标记；对无发布公告的案例，以论文或代码仓库作为一手来源。条目按可实现（实现/演示/图像视频记录）分级排列，并附存档视频。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条案例带来源链接、作者、日期与归档视频
-- 按应用分组，条目内 Model 字段标注所用模型
-- 配套综述论文与可检索案例画廊
-- 引用作者原话佐证每项数字与主张
+- 每个案例注明所用的前沿模型名称并标记未确认身份
+- Rank 1-3 分别指向实现代码、在线演示与图像/视频记录
+- 30 个无发布公告的案例以论文（10）或代码仓库（20）为一手来源
+- 附随一份由 MIT CSAIL 维护的活体调研论文
 
 ## 适用场景
 
-- 查找某个 3D 重建或机器人控制任务已公开的模型演示案例
-- 为综述或调研追溯演示视频的原始出处
-- 对比多个模型在同一任务上的公开表现案例
+- 查找用前沿模型做 3D 重建或场景生成的实际案例
+- 为机器人仿真资产构建调研参考实现
+- 按基准对比不同模型在同类任务上的结果
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI for 3D modeling & Robotics
-> L5: Public, source-linked examples of general AI models used for 3D modeling, industrial design and CAD, robot control, 
-> L7: Every link was opened at its original source before the entry was written; media are archived in this repository. Ca
+> L5: This archive accompanies On the Opportunities and Risks of Frontier Models for 3D Modeling, Computational Design and
+> L7: **One case covers one project.** Each entry credits its creator and links to the original source. Follow-ups, repost
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `82c82ac3171d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5900938bbb66` · [字段定义](../../DATASET.md)*

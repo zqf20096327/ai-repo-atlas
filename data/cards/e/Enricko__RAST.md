@@ -2,9 +2,9 @@
 
 ⭐ 98 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
 
-**把 Linux 服务器变成自托管网页桌面的单二进制管理套件**
+**把 Linux 服务器变为自托管网页桌面的单二进制工具箱**
 
-以单个 Rust 二进制交付的自托管 Web 桌面：内置文件管理、域名邮箱、实时资源监控、Docker Compose 栈部署、浏览器终端、NAS 式权限控制、备份中心与 App Center。AI 部分为可选安装的 RAST AI 助手，接入用户自配的模型（API key 或登录），使用文件、沙箱浏览器与服务器工具，并可在 WordCraft 等应用内写入内容。服务器端不依赖 Node.js 与外部数据库，通过 systemd 服务运行，监听 127.0.0.1:8720。
+RAST 以单个 Rust 二进制将 Linux 服务器转为浏览器中的桌面环境：内置文件管理、邮件、终端、资源监控、Docker Compose 栈管理、备份中心与 NAS 式权限控制，前端嵌入且使用 SQLite，无需 Node.js 或外部数据库。通过 App Center 安装运行时、网页应用与 RAST AI 助手；AI 部分接入用户自配的 26 家模型供应商，可在 WordCraft 等应用内写作。要求 Linux x86_64/aarch64 且 systemd，Docker 可选；AGPL-3.0，pre-1.0 阶段 API 可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单二进制（Rust + Axum + 内嵌 SQLite），前端与 Docker worker 为独立进程
-- RAST AI 支持 26 家模型提供方、多账号轮询、agent/skill 与会话记忆
-- NAS 级访问控制：分组、共享文件夹规则、Effective Access 审查器与活动日志
-- 发布附带 SHA256SUMS 与 Sigstore 构建来源证明
+- 单 Rust 二进制，内嵌前端与 SQLite，服务器不运行 Node.js
+- 内置 File Station、Mail、Terminal、Docker 管理等应用
+- RAST AI 支持接入 26 家模型供应商，含代理技能、记忆与沙盒浏览器
+- NAS 级访问控制：组、共享文件夹规则、Effective Access 检查器与活动日志
 
 ## 适用场景
 
-- 在家用服务器上搭建文件、邮箱、终端一体的自托管桌面
-- 通过网页界面部署和管理 Docker Compose 栈
-- 给团队账号分配带配额与审计的共享存储
-- 在自托管文档应用中调用接入模型的 AI 助手
+- 家用服务器/homelab 上自托管文件与 NAS 式共享
+- 在浏览器中统一管理服务器终端、Docker 栈与备份
+- 为团队账户配置受控的应用运行时与文件权限
+- 在自己域名的邮箱上收发邮件
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7: Files, mail, live metrics, Docker Compose stacks, browser terminals, NAS-style permissions, an AI assistant that wor
 > L34: - **An AI assistant that works in your apps** — **RAST AI** chats with the models you connect, uses your files, a b
-> L60: |**RAST AI**|An AI assistant for every account: 26 model providers (API keys or plan sign-ins, several accounts eac
+> L63: |**RAST AI**|An AI assistant for every account: 26 model providers (API keys or plan sign-ins, several accounts eac
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `cd8b47c453b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e7a0eb471d29` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
 
-**给 AI 编码工具的共享记忆库：混合检索、带引文问答、MCP 接入**
+**给 AI 编码工具提供可溯源共享记忆的本地 MCP 服务器**
 
-loci 把散落的笔记、项目文档与 agent 记忆整合为本机知识库，结合向量检索与 BM25 输出带 `file > section` 引文的答案。以 MCP 服务器为核心形态，可挂载到 Claude Desktop、Cursor 等 MCP 客户端，同一 LOCI_HOME 实例供多工具共享；另提供终端 CLI 与内置 Web 控制台作为备选前端。索引本地存储，embedding 与聊天请求发往用户配置的 provider，本地端点可全离线运行。附带决策替代链、记忆健康审计、精确键结构化状态等记忆治理机制。
+loci 为多个 AI 工具提供同一份本地知识库：混合检索（向量+BM25）返回带 `file > section` 引用的答案，记忆以 Markdown 文件持久化，支持 supersession 链的决策历史、基于引用/反馈台账的 memory-health 报告、按精确键存取的结构化状态，以及内置 Web 控制台和 harness 记忆发现。索引与文件留在本机，embedding/chat 请求发往所配置的 provider，可用本地端点离线运行。提供 Python 版（PyPI/源码）与 Rust 原生单二进制版（SQLite 存储，功能为子集）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ loci 把散落的笔记、项目文档与 agent 记忆整合为本机知识库�
 
 ## 能力要点
 
-- 向量 + BM25 混合检索，答案附 `file > section` 引文，支持逐句核验
-- MCP 服务器暴露 20+ 工具（检索、问答、记忆存取、结构化状态、健康审计等）
-- 决策替代链（supersedes frontmatter）与记忆健康报告（引用/纠正/年龄）
-- 提供 Python 与 Rust 原生两种构建，原生版索引为单个 SQLite 文件
+- 混合检索返回 file > section 引用，支持逐条声明核验（--verify）
+- MCP 工具集覆盖检索、记忆存取、结构化状态、治理与质量扫描
+- supersession frontmatter + loci history 维护决策替换链
+- Rust 原生构建：单二进制、索引为单个 SQLite 文件，支持导入/导出迁移
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一份项目记忆与决策记录
-- 在笔记库中检索决策并核验其是否仍有效
-- 通过记忆健康报告清理长期未被引用或被纠正的过时笔记
-- 完全离线环境下用 BM25 检索本地文档
+- 让多个 MCP 客户端共享同一份笔记索引与持久记忆
+- 向 AI 工具提问并核对答案引用的原文段落
+- 按引用与纠错证据清理过时或无效的记忆笔记
+- 在无 API key/无网络环境下先用 BM25 关键词检索试用
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `RAG` · 领域:Agent 开发
+`知识库管理` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: loci combines vector search with BM25 and returns answers with `file > section` citations. Your files and index sta
-> L16: **MCP is the point.** Mount `loci-mcp` in Claude Desktop, Cursor, Cline or any other MCP host and your assistant ge
+> L1: loci — shared memory for your AI tools
+> L22: loci combines vector search with BM25 and returns answers with `file > section` citations. Your files and index sta
+> L177: Point each MCP client at the **same `LOCI_HOME`** so they share the same config, index and memory files:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `578cb4ed2128` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2b29168c4a30` · [字段定义](../../DATASET.md)*

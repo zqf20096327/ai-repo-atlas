@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/listill/Tunesync) · 个人维护 · 中文 README
 
-**自托管的跨平台歌单同步中枢，覆盖13个音乐/视频平台**
+**自托管跨平台歌单同步枢纽，覆盖 13 个音乐平台**
 
-本地运行于 Mac、Linux、NAS 或 Docker 的歌单元数据同步工具，在 QQ 音乐、网易云、Spotify、Apple Music、YouTube/Bilibili 视频音乐及 Navidrome/Jellyfin/Plex 本地媒体服务器之间做单向/镜像/双向同步。提供 Studio/Live/MV 版本识别、AI 非音乐内容过滤（可插接 Ollama 或 OpenAI 兼容端点）、死链扫描与跨平台救援、库审计、内置 MCP Server（61 工具）供 AI 客户端自动化操作。仅同步元数据，不下载或转码音视频；凭据以 AES-256-GCM 本地加密。
+运行在自有 Mac、Linux、NAS 或 Docker 上的歌单同步服务，连接 QQ 音乐、网易云、Spotify、Apple Music、YouTube(音乐)、Bilibili、Tidal、Deezer、Qobuz 及 Navidrome/Jellyfin/Plex 与本地目录，支持 Append/Mirror/三向双向/1→N/N→1 拓扑与 Dry Run 预览。凭据以 SQLite + AES-256-GCM 本地加密。附带视频音乐匹配（官方 MV 优先、清晰度门槛）、库审计、每日发现、发行雷达，以及可插拔 AI（Ollama / OpenAI 兼容）和内置 61 工具的 MCP Server。AGPL-3.0，Docker 镜像支持 amd64/arm64。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 13 平台歌单同步：追加/镜像（防清空熔断）/真三方双向/1→N/N→1
-- 视频音乐匹配：官方 MV 优先、画质门限、AI 非音乐内容净化
-- 内置 MCP Server（61 工具/3 资源/3 提示），支持只读安全模式
-- 本地 AES-256-GCM 凭据加密与 WebDAV 加密备份
+- 13 平台歌单同步：流媒体 + Bilibili/YouTube 视频 + NAS 与本地文件夹
+- 多种同步拓扑（Append/Mirror/双向三向/1→N/N→1）与 Dry Run 预览
+- 可插拔 AI：Disabled / Ollama / OpenAI 兼容引擎，含 AI 批量审核与自动打标
+- 内置 MCP Server：61 工具/3 资源/3 提示，适配 Claude Desktop、Cursor、Windsurf 等
 
 ## 适用场景
 
-- 在 QQ 音乐、网易云与 Spotify 等平台间保持歌单一致
-- 把 Bilibili 收藏夹/YouTube 歌单与音乐 App 双向同步
-- 将流媒体歌单接入自建 Navidrome/Jellyfin/Plex 音乐库
-- 通过 MCP 让 AI 客户端代管歌单同步与库审计
+- 在多个国内外音乐流媒体之间持续同步歌单
+- 把 Bilibili 收藏夹和 YouTube 歌单与音乐应用互相同步
+- 自建 Navidrome/Jellyfin/Plex 曲库与云端歌单互通
+- 用 AI 策展人按语言/年代/流派批量生成并推送歌单
 
 ## 场景标签
 
- · 领域:音乐工具/自托管服务
+ · 领域:音乐工具/自托管同步
 
 ## 证据(README 行号)
 
-> L3:  Local-first, self-hosted cross-platform music &amp; video-music playlist sync hub
-> L84: |**Matching & Pluggable AI**|Studio / Live / Strict version policies · ISRC & MusicBrainz backfill · CJK/English al
-> L93: Built-in **Model Context Protocol (MCP)** exposing **61 tools, 3 resources, and 3 workflow prompts** for **Antigrav
+> L19: Tunesync runs on your own Mac, Linux box, NAS, or Docker host to keep playlists continuously synchronized across **
+> L98: |**Matching & Pluggable AI**|Coexisting priority version order (Studio / Live / Remaster) · ISRC & MusicBrainz back
+> L107: Built-in **Model Context Protocol (MCP)** exposing **61 tools, 3 resources, and 3 workflow prompts** for **Antigra
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `485916416abe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `c097dc22d5e5` · [字段定义](../../DATASET.md)*

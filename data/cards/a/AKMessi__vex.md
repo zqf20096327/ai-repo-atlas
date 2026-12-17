@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/AKMessi/vex) · 个人维护
 
-**用自然语言在浏览器或终端完成 AI 视频生成与剪辑**
+**给创作者与开发者：自然语言驱动的 AI 视频生成与剪辑工具**
 
-Vex 是一个 source-available、非商业许可的 AI 视频工作室：可从零生成视频，也可导入素材后用英文指令完成剪辑。核心操作覆盖时间戳修剪、静音移除、自动调色、字幕烧录、转码压缩、长视频转 shorts 等，编辑在项目副本上进行以保护原始素材，支持时间线历史与撤销。默认使用 Gemini，也可配置 Claude、Groq Qwen 或本地 OpenAI 兼容提供商；依赖 FFmpeg，提供 Web Studio 与终端两种运行方式。
+Vex 是一个 source-available（非商用许可）的 AI 视频工作室，可在浏览器或终端运行。用户用自然语言描述要生成的视频或对导入素材提出剪辑需求，Vex 通过 agent 执行裁剪、去静音、自动调色、字幕烧录、音频编辑、导出等操作，并可从脚本生成带旁白的动画解说片。机制上以 FFmpeg 执行实际编码，通过 Gemini/Claude/Groq 或本地 OpenAI 兼容后端驱动，支持 Hyperframes/Manim/Remotion 多种渲染器，内置本地 Video Understanding Graph 做剪辑评分与质量门槛。限制：许可为非商业用途。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ Vex 是一个 source-available、非商业许可的 AI 视频工作室：可从�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言驱动的核心剪辑：修剪、调色、字幕、音频替换、静音清理、导出
-- 本地 Whisper 转写与 transcript 驱动的 shorts/视觉素材生成流水线
-- 可配置多提供商：Gemini 默认，Claude、Groq Qwen、本地 OpenAI 兼容后端
-- 原创素材不被修改，编辑作用于可重建的项目工作副本
+- 自然语言驱动剪辑：trim、调色、去静音、字幕、导出等真实编辑操作，原片不动、编辑工作副本
+- 从提示生成完整解说视频：旁白、字幕、多渲染器（Hyperframes/Manim/Remotion/Blender 模板）合成
+- 转录驱动的自动 shorts 流水线：片段评分、竖屏重构、hook、元数据与质量门槛校验
+- 多 provider：默认 Gemini，支持 Claude、Groq Qwen 及本地 OpenAI 兼容后端
 
 ## 适用场景
 
-- 用一句英文指令完成 trim、调色、加字幕等剪辑操作
-- 把播客长视频自动切成带字幕和封面的竖屏 shorts
-- 为讲解类视频按转写内容自动生成 B-roll 与动画插入
-- MOV 转 MP4 并压缩等格式转换与编码任务
+- 把播客长视频自动切成多条带字幕的竖屏 shorts
+- 用英文描述对已有素材做剪辑、调色、加字幕
+- 从提示词生成带旁白与动画的科普解说短片
+- 为讲解视频自动生成语义对齐的 B-roll 与自定义视觉
 
 ## 场景标签
 
-`视频生成` `图像视频处理` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: Vex is a source-available, non-commercial AI video studio. Describe a video to
 > L79: - Multi-provider ready: Gemini by default, Claude, Groq Qwen native vision, or local OpenAI-compatible providers wh
-> L110: - Transcribe video locally with Whisper
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `baf9bfa20acf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2cebb102344d` · [字段定义](../../DATASET.md)*

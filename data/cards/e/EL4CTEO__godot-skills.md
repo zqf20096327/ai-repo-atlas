@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/EL4CTEO/godot-skills) · 个人维护
 
-**为 AI 编码 agent 提供 27 个 Godot 4.7 技能包**
+**面向 AI 编码代理的 23 个 Godot 4.8 技能集**
 
-面向 Claude Code、Codex、OpenCode、Gemini CLI、Copilot、Cursor 等 AI 编码 agent 的 Godot 4.7 技能集，覆盖 GDScript 与 C#/.NET，共 27 个技能，按核心 API、2D/3D、物理、动画、着色器、网络、导出 CI、迁移等主题组织。Agent 可从本地安装的引擎查 API、通过 Godot 安全编辑场景，并用真实编译/测试/导出验证；示例均在 Godot 4.7.2 上经测试套件编译。要求 Godot 4.7+ 与 Python 3.9+，C# 需 .NET 8+ SDK。
+为 AI 编码代理（Claude Code、Codex、OpenCode、Gemini CLI、Copilot、Cursor）提供的 23 个 Godot 4.8 技能，覆盖 GDScript 与 C#/.NET。机制：代理从用户已安装的引擎查询精确 API、通过 Godot 本体安全编辑场景，并以真实编译、测试和导出运行做校验；代码示例均由测试套件在 Godot 4.8 上编译。安装支持 Claude Code/Codex 插件市场、npm 安装器或克隆仓库运行脚本，写入 ~/.claude/skills 与 ~/.agents/skills。限制：要求 Godot 4.8 与 Python 3.9+，C# 需 .NET 10 SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 27 个 Godot 4.7 技能，覆盖 GDScript 与 C#/.NET 双语言
-- 从本地安装的引擎进行精确 API 查询
-- 通过 Godot 本体安全编辑场景，并以真实编译、测试、导出运行验证
-- 安装器支持按 agent 与项目目录定向安装（--agent/--project/--skills）
+- 23 个技能覆盖 2D/3D、物理、动画、着色器、联网、导出等主题
+- 从用户已安装引擎查询精确 API 并安全编辑场景
+- 以真实编译/测试/导出运行校验，示例经 Godot 4.8 编译
+- 2.0 版提供 4.7→4.8 迁移扫描器
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 按 Godot 4.7 API 编写游戏代码
-- 修复升级到 4.7 后的 C# 构建错误
-- 用 agent 添加带寻路与行为树的敌人等玩法逻辑
+- 让 Claude Code/Cursor 等代理按 Godot 4.8 API 写 GDScript 或 C# 代码
+- 让代理通过 Godot 本体安全修改场景文件
+- 排查升级到 4.8 后的 C# 构建错误
+- 代理执行迁移扫描完成 4.7→4.8 升级
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: 27 Godot **4.7** skills for AI coding agents (Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor), GDScript 
+> L10: # Godot Agent Skills
+> L12: 23 Godot **4.8** skills for AI coding agents (Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor), GDScript 
 > L14: Agents look up exact APIs from **your installed engine**, edit scenes safely through Godot itself, and verify with 
-> L46: **Requirements:** Godot 4.7+ (standard or .NET) and Python 3.9+. For C#, the .NET 8+ SDK. If Godot isn't found auto
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `092be014b296` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `96249946bfc7` · [字段定义](../../DATASET.md)*

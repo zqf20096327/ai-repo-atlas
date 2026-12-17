@@ -2,9 +2,9 @@
 
 ⭐ 87 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/atagon-GmbH/kogiqa-mcp) · [官网](https://www.npmjs.com/package/kogiqa-mcp) · 组织维护
 
-**给编程 agent 提供浏览器控制能力的 MCP 服务器**
+**给编码 agent 提供浏览器能力的 MCP 服务器**
 
-kogiQA MCP 服务器通过 MCP 协议为编码 agent 提供浏览器操作能力：agent 用自然语言描述页面元素，由内置的 kogiQA 元素解析算法在页面上定位，无需维护 CSS 选择器，也不依赖截图或视觉模型。可用于调试样式问题、收集并修复 console 错误、生成端到端测试（Cypress）、绘制应用页面结构文档、性能追踪（FCP/LCP）与探索性测试。以 npm 包发布，通过 npx 运行，支持 Claude Code、VS Code、Cursor 等 MCP 客户端。
+kogiQA MCP 服务器通过 npm 发布，为 MCP 客户端中的编码 agent 接入浏览器：agent 用自然语言描述页面元素（如 "the search button"），由 kogiQA 浏览器控制算法按语义定位元素，无需维护 CSS 选择器、截图或视觉模型。用途包括调试样式问题、收集并修复 console 错误、为应用生成文档、编写端到端测试与探索性测试、性能追踪（FCP/LCP）。要求 Node.js 20 及以上与某个 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ kogiQA MCP 服务器通过 MCP 协议为编码 agent 提供浏览器操作能力
 
 ## 能力要点
 
-- 自然语言元素定位算法，agent 无需维护选择器
-- 无需截图或视觉模型，以纯语言方式操作网页
-- 支持生成 Cypress 端到端测试与性能追踪（FCP/LCP）
-- npm 包一键安装，适配多种 MCP 客户端
+- 按语义定位页面元素，无需选择器与视觉模型
+- 提供 Claude Code / VS Code / Cursor 等多种 MCP 客户端安装方式
+- 支持性能追踪并导出 traceEvents JSON 到 Chrome DevTools
 
 ## 适用场景
 
-- 让 agent 自动调试页面的样式与 console 错误
-- 为 Web 应用自动生成端到端测试
-- 自动遍历站点并生成页面功能文档
-- 对本地开发中的 Web 应用做探索性测试
+- 让 agent 自动定位并修复页面的样式溢出问题
+- 自动收集各页面 console 错误并在源码中修复
+- 为注册流程自动生成 Cypress 端到端测试
+- 让 agent 做探索性测试并报告异常行为
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ kogiQA MCP 服务器通过 MCP 协议为编码 agent 提供浏览器操作能力
 ## 证据(README 行号)
 
 > L7: An MCP server that gives your coding agent a browser through kogiQA.
-> L8: Agents can work with web pages in plain language, without screenshots or a vision model.
-> L121: - VS Code, Cursor, Windsurf, Claude Desktop, Goose, Junie, or another MCP client
+> L122: - VS Code, Cursor, Windsurf, Claude Desktop, Goose, Junie, or another MCP client
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3954f0639760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5edd145e1c4e` · [字段定义](../../DATASET.md)*

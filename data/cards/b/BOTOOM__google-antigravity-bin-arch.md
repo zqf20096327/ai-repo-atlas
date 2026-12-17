@@ -2,9 +2,9 @@
 
 ⭐ 71 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/BOTOOM/google-antigravity-bin-arch) · [官网](https://antigravity-arch.edwardiaz.dev/) · 个人维护
 
-**为 Arch/Manjaro 用户提供 Google Antigravity IDE 的一键安装器**
+**在 Arch/Manjaro 上安装 Google Antigravity IDE 的一键脚本**
 
-面向 Arch Linux 及衍生发行版（如 Manjaro）的非官方打包安装项目，覆盖 Google Antigravity IDE 与 Antigravity 2.0 两个产品。提供 curl 一行命令安装脚本（内部经 makepkg 构建安装），以及基于 Docker 的本地维护脚本，可绕过仓库等待直接从 Google 发布元数据获取最新版本并更新 PKGBUILD。GitHub Actions 每 5 小时自动跟踪官方 Linux 下载源更新包定义。README 声明为非官方包，重打包 Google 官方 .tar.gz。
+面向 Arch Linux 及其衍生发行版（如 Manjaro）用户的非官方打包安装器，覆盖 Google Antigravity IDE 与 Antigravity 2.0 两个产品。提供 curl 一行式安装脚本（内部 clone 仓库、用 makepkg 构建安装 PKGBUILD 包）和本地维护脚本：后者借助 Docker 从 Google 发布元数据拉取最新版本号并更新本地 PKGBUILD。仓库由 GitHub Actions 每 5 小时自动跟踪官方 Linux 下载并更新包定义。README 声明这是非官方包，仅重新打包 Google 官方 .tar.gz。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 两个产品各提供 curl 一行命令快速安装（makepkg 构建）
-- Docker 本地维护脚本可直接从 Google 获取最新版本号并更新 PKGBUILD
-- GitHub Actions 每 5 小时自动更新包定义
+- curl 一行式安装 Antigravity IDE 与 Antigravity 2.0 两个产品
+- GitHub Actions 每 5 小时自动更新 PKGBUILD 版本
+- 本地 Docker 维护脚本可自行从 Google 元数据检查新版本
+- PKGBUILD 重新打包 Google 官方 .tar.gz 归档
 
 ## 适用场景
 
-- 在 Arch Linux/Manjaro 上安装 Google Antigravity IDE
-- 仓库尚未同步新版时自行拉取最新版本并构建安装
+- 在 Arch Linux/Manjaro 上快速装好 Antigravity IDE
+- 在官方源更新前自行拉取最新版本并打包安装
+- 维护自己的 Antigravity 包构建流程
 
 ## 场景标签
 
@@ -36,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: This project allows you to install both **Google Antigravity IDE** and **Google Antigravity 2.0** on Arch Linux (and
-> L8: It provides quick install scripts for each product and local maintenance scripts that can fetch the absolute latest 
+> L16: curl -sSL https://raw.githubusercontent.com/BOTOOM/google-antigravity-bin-arch/main/install_antigravity | bash
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `00c13da1987e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a825f4442bae` · [字段定义](../../DATASET.md)*

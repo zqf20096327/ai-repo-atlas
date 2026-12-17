@@ -2,9 +2,9 @@
 
 ⭐ 80 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
 
-**让 DSH 上的 Agent 通过 CDP 接入真实浏览器的可视化插件**
+**让 AI Agent 通过 CDP 接入并操作真实浏览器的 DSH 插件**
 
-面向 DeepSeek Harness（DSH）的浏览器插件，内置 ego 兼容 Chromium 运行时，以 35 个 bcdp_* 结构化工具驱动 Chrome/Edge/Brave/Lightpanda/Tabbit 等浏览器，并提供实时观察窗：SSE/FFmpeg 双后端推流、鼠标直操回传、点选元素引用进对话输入框、验证码提醒。支持按域名导入日常浏览器登录态并落盘持久化。安装走 dsh plugin GitHub 直装或本地 tarball，仅 bcdp_help 常驻以降低 schema token 占用。
+面向 DeepSeek Harness 的浏览器插件：内置 ego 兼容 Chromium 运行时，提供 35 个结构化 bcdp_* 工具驱动浏览器，支持 CDP 端点、本机 ego CLI、Tabbit CLI、Lightpanda 等连接目标。带实时观察窗（SSE 推流/截图），支持点击、滚动、中文输入与元素点选引用，并提供登录态按域名导入与磁盘持久化。仅 `bcdp_help` 常驻，其余工具按活动批次解锁以减少 schema 占用。需 DSH 宿主与 Node ≥ 22。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 35 个结构化 bcdp_* 工具，按活动批次解锁，仅 bcdp_help 常驻
-- 实时观察窗：CDP JPEG / FFmpeg H.264 推流，鼠标点击/滚动/中文输入直操
-- 按域名导入 Chrome/Edge/Brave 登录态，导入前自动备份 cookie 库
-- 自动探测平台与浏览器，root/Docker/无显示器环境免配置运行
+- 35 个 bcdp_* 工具，仅 bcdp_help 常驻、其余按批次解锁
+- 实时观察窗支持直接点击/滚动/中文输入与元素点选引用进输入框
+- 按域名导入 Chrome/Edge/Brave 登录 cookie，配合持久化 Profile 跨重启保留
+- 支持 CDP 端点/ego CLI/Tabbit CLI/Lightpanda/obscura/Moli 多类连接目标
 
 ## 适用场景
 
-- 让 Agent 登录知网、谷歌学术抓取文献和数据，全程可视监督
-- Agent 填表遇验证码时人工接管后交还
-- 用 Agent 对自家产品做 QA/冒烟测试并回看历史轨迹
-- 观察 Agent 操作 DSH 自身界面（会话管理、设置）
+- 让 agent 登录学术站点翻页抓取文献与 PDF
+- agent 填表时人在观察窗接管点验证码再交还
+- 用 agent 对自家产品做 QA/冒烟测试并回看轨迹
+- 观察并随时接管 agent 对 DSH 自身界面的操作
 
 ## 场景标签
 
-`浏览器自动化` `科研工具` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L45: 一款 **CDP 浏览器代理**：内置 **ego 兼容运行时**（供 AI Agent 用的 Chromium，来源与许可逐文件见 THIRD_PARTY_NOTICES.md）接入 DeepSeek Harness，以 **3
 > L13: > 看得见的 Agent 浏览器（CDP 接入），同时驱动 egolite / Tabbit / Chrome / Edge / Brave / Lightpanda。常驻只有 `bcdp_help`（504 字符，零副作用入口 
+> L45: 一款 **CDP 浏览器代理**：内置 **ego 兼容运行时**（供 AI Agent 用的 Chromium，来源与许可逐文件见 THIRD_PARTY_NOTICES.md）接入 DeepSeek Harness，以 **3
+> L103: |要求|说明|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `665d5e5e15ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ca5942c4d854` · [字段定义](../../DATASET.md)*

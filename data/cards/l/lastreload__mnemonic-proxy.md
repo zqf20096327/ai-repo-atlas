@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
 
-**为编码 agent 管理上下文窗口的本地代理：逐字存档、按需召回**
+**给本地模型编码 agent 的上下文管理代理：保留全文可按需召回**
 
-位于编码 agent 与本地模型服务器之间的 Python 代理：当 prompt 增长时，将旧的工具输出与推理替换为单行回执，原文逐字存入本地 SQLite 归档；模型通过 recall 工具检索并读回所需内容，代理自行应答这些调用。支持保存引擎状态的服务器实现快速恢复会话。要求 Python ≥3.10、已运行的模型服务器（上下文 ≥16K）及可调用工具的模型；代理本身不运行模型，搜索按词而非按语义匹配。
+一个位于编码 agent 与本地模型服务器之间的代理层：当上下文窗口将满时，把旧的工具输出替换为带 id 的单行回执，原文逐字存入本地 SQLite 归档，模型通过 recall 工具按需检索回读；支持在能保存引擎状态的服务器上持久化状态以快速恢复会话。面向运行本地模型服务（llama-server、Ollama、LM Studio 等兼容 OpenAI 接口）并用 Claude Code、Codex 等编码 agent 的用户，替代自动压缩（auto-compaction）路径。限制：搜索按词匹配而非语义，快速恢复仅限支持保存状态的服务器。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 旧工具输出逐字存入 SQLite 归档，不经摘要不丢弃
-- recall 工具供模型检索读回归档内容，代理不感知
-- 在支持的服务器上保存引擎状态，长会话秒级恢复
-- 隐私为本地运行：仅与指定服务器通信，无遥测
+- 旧工具输出逐字存入 SQLite 归档，模型用 recall 工具按需读回
+- 单 GPU 12GB 上 3 小时会话 448K tokens 历史、峰值 105K 在窗口内（自述数据）
+- 支持保存引擎状态的服务器上 110K 会话约 1.4 秒恢复
+- 兼容 OpenAI 接口的服务器，配置 Claude Code/Codex/opencode 等多 agent
 
 ## 适用场景
 
-- 本地小上下文模型上让编码 agent 连续工作数小时
-- 替代 agent 自带的 auto-compaction 避免摘要叠加摘要
-- 长会话中断后从磁盘快速恢复上下文
+- 本地小上下文模型跑数小时编码会话而不丢失早期细节
+- 替掉 agent 的 auto-compaction，避免'摘要的摘要'
+- 恢复长会话时快速从磁盘载入引擎状态
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: Mnemonic Proxy works differently. It sits between your agent and your model server. Old tool outputs leave the
-> L20: It is for you if you run a local model server (Strata, llama-server, Ollama, LM Studio, Unsloth, ds4-server,
 > L62: The proxy does not run a model itself. It talks to your server.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `94bb1c4d359f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `039edce608f8` · [字段定义](../../DATASET.md)*

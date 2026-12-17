@@ -1,10 +1,10 @@
 # xlnfinance/xln
 
-⭐ 101 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 个人维护
+⭐ 101 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
 
-**面向金融机构的链下账户证明与净结算 L2 协议**
+**面向 EVM 与 CBDC 辖区的链下净额结算账户 L2 支付协议**
 
-以 Jurisdiction/Entity/Account（J/E/A）三层结构复刻现有金融账户体系，将账户状态变为可复制、可验证的确定性状态机；支付与兑换在链下本地更新，管辖区链负责注册、抵押、结算与争议。双向账户绑定（RCPAN）结合授信、抵押与可编程条件，链下签名为 EOA 或递归 ERC-1271。以 TypeScript 引擎（core/runtime.ts 为公共门面）与 Solidity 合约实现，测试网部署于 Sepolia、Tron Nile 与 Tempo。附独立可审计的钱包派生模块 BrainVault。
+xln（Cross-Local Network）是一个支付/清算层协议：两方通过签署共享账户的状态更新完成付款、资产交换或借贷，双方自行设定信用额度与抵押品数量；hub 可跨多个账户路由支付，每对账户保留各自的签名状态，争议可提交结算链处理。合约架构包含 EntityRegistry、Depository、ClauseEvaluator 等入口，支持 ERC-20/721/1155 资产，并有 TRON 构建分支。开发基于 bun 与 Hardhat，React 与 Svelte 双钱包前端共享同一 TypeScript 运行时。README 标注为 DRAFT，主网工作仍在进行。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- J/E/A 三层确定性状态机：Runtime 单写入者、WAL 先于外部副作用提交
-- 链下签名的双边账户协议，管辖链强制抵押、结算与争议
-- 独立可打包审计的 memory-hard 钱包派生模块 BrainVault
-- 自建 XLN-1000 就绪度评分工具（当前 229.5/1000）
+- 双边账户通过签名状态更新实现付款、交换与借贷
+- hub 跨账户路由支付，路径寻找提供候选路由
+- 支持 ERC-20/ERC-721/ERC-1155 资产托管，含 TRON 构建
+- 争议可提交结算链，合约字节码有 24 KiB/500 bytes 尺寸约束
 
 ## 适用场景
 
-- 为 EVM 及 CBDC 管辖区建立可证明的机构间双边账户网络
-- 在链下完成支付与兑换、由链上强制结算与争议
-- 审计者按规范级联路径审查共识与结算实现
+- 两方之间建立信用与抵押相结合的链下支付账户
+- 通过 hub 跨多账户路由支付
+- 在 EVM 链上进行链下状态争议与结算
 
 ## 场景标签
 
- · 领域:金融科技/区块链基础设施
+ · 领域:区块链/支付与清算
 
 ## 证据(README 行号)
 
-> L35: ├── core/                         # Canonical TypeScript engine & node infrastructure
-> L54: - `ethereum-sepolia` (`chainId: 11155111`) · `tron-nile` (`chainId: 3448148188`)
+> L3: Two parties can pay, swap assets or lend by signing updates to a shared
+> L40: |Entry point|Responsibility|Linked libraries|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f0e1fefbcea2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `18d098edc66b` · [字段定义](../../DATASET.md)*

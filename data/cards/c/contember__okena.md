@@ -2,9 +2,9 @@
 
 ⭐ 109 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
 
-**用 Rust/GPUI 构建的终端复用器：多项目工作区与工作区恢复**
+**面向开发者的 Rust 原生终端复用器，含工作区与 AI 工具集成**
 
-Okena 是基于 Rust 与 GPUI（Zed 编辑器 UI 框架的 retained-mode 构建）的原生终端复用器，提供分屏、标签页、可分离窗口、命令面板与工作区状态自动持久化。功能覆盖 alacritty_terminal 终端仿真、搜索、图片粘贴、会话持久化（dtach/tmux/screen 后端）、git worktree 管理、Docker Compose 服务面板、远程 HTTP/WebSocket 控制与移动端/Web 客户端。通过官方脚本安装于 macOS/Linux/Windows，内置自动更新与 SHA256 校验；也可用 cargo 从源码构建。
+基于 Rust 与 GPUI Fast（Zed 编辑器 UI 框架构建）的终端复用器，提供分屏、标签页、可分离窗口、命令面板、工作区持久化，以及 git worktree 管理、生命周期钩子、Docker Compose 服务管理、dtach/tmux/screen 会话后端。提供远程控制 API、移动端伴侣应用与 Web 客户端。AI 相关功能为可选集成：Claude Code 与 Codex 的状态及用量监控、图片粘贴到 TUI。通过三平台安装脚本安装，也可 cargo 构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Okena 是基于 Rust 与 GPUI（Zed 编辑器 UI 框架的 retained-mode 构建�
 
 ## 能力要点
 
-- 分屏、标签、可分离窗口与工作区自动保存/恢复
-- 基于 dtach/tmux/screen 的会话持久化与自动检测
-- git worktree 管理：创建、同步监视、关闭时 merge/stash
-- Claude Code / Codex 状态与用量监控（设置中可选择性开启）
+- 分屏/标签/可分离窗口/命令面板与自动工作区恢复
+- Git worktree 项目管理与 30 秒同步监听
+- dtach/tmux/screen 会话后端自动检测，跨重启保留终端
+- 远程 HTTP/WebSocket API 与移动端、Web 伴侣客户端
 
 ## 适用场景
 
-- 在同一界面管理多个项目的终端、服务与 git worktree
-- 重启应用后恢复此前的布局与终端状态
-- 通过远程 API 或移动端/Web 客户端访问本地终端
-- 监控 Claude Code 与 Codex 的状态和用量限额
+- 多项目并排管理终端布局并自动恢复工作区
+- 通过 git worktree 组织并行开发分支
+- 监控 Claude Code / Codex 的状态与用量额度
+- 通过手机或浏览器远程接入本机终端
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Okena 是基于 Rust 与 GPUI（Zed 编辑器 UI 框架的 retained-mode 构建�
 
 > L5: A fast, native terminal multiplexer built in Rust with GPUI Fast, a retained-mode build of GPUI (the UI framework fr
 > L112: ### AI Tool Integration
-> L63: - **Session backends** - Keep terminals alive across app restarts using dtach, tmux, or screen (Unix)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `148d77f35938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b9c2d3f5f716` · [字段定义](../../DATASET.md)*

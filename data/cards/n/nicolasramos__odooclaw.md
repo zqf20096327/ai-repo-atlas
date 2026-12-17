@@ -2,9 +2,9 @@
 
 ⭐ 82 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
 
-**本地运行的 Odoo ERP AI 代理：在 Discuss 内对话操作业务**
+**在 Odoo Discuss 内对话的本地运行 AI ERP 智能体**
 
-以 Go 编写、部署在用户自有硬件上的 Odoo AI 代理：驻留在 Odoo Discuss 中接收消息，通过 odoo-mcp 桥接工具执行 Odoo ORM 操作，并动态继承 Odoo 用户权限以遵循 Record Rules。功能覆盖发票 OCR 入账、销售单创建、记账与人事操作工具、双层会话记忆、SQLite 知识库检索、自我改进技能存储与确定性开发工具。网关为 OpenAI 兼容接口，模型不可知；推荐 LFM3 家族或自带微调模型（HuggingFace 开放权重），也可指向任意 OpenAI 兼容端点。MIT 许可。
+面向 Odoo ERP 用户的本地 AI 智能体：驻留在 Odoo Discuss 中，继承 Odoo 用户权限并按记录规则执行 ORM 操作，覆盖发票 OCR 入账、销售订单创建、考勤工时、银行对账等业务工具，以及语音转写/合成、知识库检索、会话记忆与自我改进技能存储。模型可本地运行（llama.cpp/oMLX）或指向任意 OpenAI 兼容端点；安装采用一键脚本，Mac 上使用 MLX，Linux 使用 llama.cpp。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 驻留 Odoo Discuss，动态继承 Odoo 用户权限，防止绕过原生安全规则
-- odoo-mcp 桥提供带校验、黑白名单的业务工具与 CRUD 动词
-- 4 层模型无关 OCR 流水线与附件转账单/费用流程
-- 自带微调模型（Light 1.2B / Medium 2.6B / Vision）以 GGUF/MLX 格式发布在 HuggingFace
+- 通过 odoo-mcp 桥提供权限继承的 Odoo ORM 工具（含 denylist/allowlist 控制）
+- 自训练开源权重模型（Light 1.2B / Medium 2.6B / Vision）发布在 HuggingFace
+- 4 层模型无关 OCR 管线处理 PDF 发票并生成供应商账单
+- 自我改进技能机制：skill_write/patch/rollback 存于版本化 SQLite
 
 ## 适用场景
 
-- 在 Odoo 聊天中让 AI 代理代为创建销售订单、查询记录
-- 扫描 PDF 供应商发票自动生成账单或采购单
-- 员工通过语音消息与代理交互（STT/TTS）
-- 全本地部署、数据不出自有服务器的 ERP 场景
+- 在 Odoo 聊天里直接让 AI 建销售单、录账单
+- 本地扫描 PDF 发票自动生成供应商账单
+- 员工发送语音便签并自动转写为业务记录
 
 ## 场景标签
 
-`OCR` `语音合成` `聊天机器人` · 领域:对话与助手
+`语音识别` `OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `44a6468968a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `00308877551c` · [字段定义](../../DATASET.md)*

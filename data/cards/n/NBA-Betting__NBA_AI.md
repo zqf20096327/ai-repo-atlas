@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NBA-Betting/NBA_AI) · [官网](https://nba-ai.us) · 个人维护
 
-**用深度学习与 ML 模型预测 NBA 比赛让分与胜负的系统**
+**用深度学习与传统 ML 预测 NBA 比赛让分与胜者的系统**
 
-自动化日更流水线：从 NBA API、ESPN、Covers 采集比赛数据、球员数据、伤病与盘口写入 SQLite，多个预测引擎生成赛前让分与胜负预测，Flask 网页应用展示预测与 Vegas 盘口对比，仪表盘跟踪各模型实际表现。包含 4 层分层神经网络、Transformer、Ridge/XGBoost/MLP 及等权集成等引擎；附带预训练的四个轻量模型，深度模型需自行用完整历史数据训练，首次回填数据可能耗时 10-30 分钟以上。
+自动化每日流水线从 NBA API、ESPN 和 Covers 采集比赛数据、球员报告与盘口，写入 SQLite；多个预测引擎（分层神经架构 Phase5、时序 Transformer Phase3、Ridge/XGBoost/MLP 及等权 Ensemble）生成赛前让分与胜者预测；Flask Web 应用将预测与 Vegas 盘口并列展示，仪表盘跟踪各模型赛后表现。仓库附带四个已训练模型的起步数据库，深度学习模型需自行用约 28GB 的全量数据库训练，其中 Phase3 训练需要 CUDA GPU。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多预测引擎：分层神经网络、Transformer、Ridge/XGBoost/MLP 与等权集成
-- 自动采集 NBA API、ESPN、Covers 数据入 SQLite，支持 cron 定时更新
-- 仪表盘跟踪各模型赛前预测的实时战绩与回测
-- 附带预训练模型开箱即用，深度模型提供训练脚本
+- 每日自动流水线采集数据并生成赛前预测
+- 5 类预测引擎含等权 Ensemble（spread 算术平均、胜率 log-odds 平均）
+- Flask Web 应用展示预测与 Vegas 盘口对比及模型表现仪表盘
+- 起步数据库含四个开箱即用的已训练模型
 
 ## 适用场景
 
-- 获取每日 NBA 比赛的赛前让分与胜负预测
-- 对比各预测模型与 Vegas 收盘线的准确度
-- 跟踪模型在整个赛季中的实际预测记录
+- 本地运行 NBA 赛前预测流水线并跟踪模型战绩
+- 用比赛逐回合数据训练分层或 Transformer 预测模型
+- 对比自家模型与 Vegas 收盘线的差距
 
 ## 场景标签
 
- · 领域:体育数据分析/预测
+ · 领域:体育数据/预测分析
 
 ## 证据(README 行号)
 
 > L9: #### Using AI to predict the outcomes of NBA games.
-> L21: * **Prediction Models** — Multiple prediction engines analyze the data and generate pre-game spread and winner pred
+> L13: The system runs a fully automated daily pipeline that collects game data, updates player ability models, and genera
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `71ff3753ab83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45e0ec2a4651` · [字段定义](../../DATASET.md)*

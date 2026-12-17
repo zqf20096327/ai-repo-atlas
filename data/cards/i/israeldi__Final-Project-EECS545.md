@@ -2,15 +2,15 @@
 
 ⭐ 79 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/israeldi/Final-Project-EECS545) · [官网](https://israeldi.github.io/projects/pairs-trading-machine-learning/) · 个人维护
 
-**密歇根大学 EECS 545 课程项目：股票配对交易方法比较**
+**密歇根大学 EECS 545 配对交易课程项目的报告与笔记本存档**
 
-2019 年秋季密歇根大学 EECS 545 课程团队 KIWY 的期末项目，内容为比较选择股票配对的方法以及价差方向的分类方法。项目页面链接团队报告、海报与置顶的 notebook，并对历史比较作说明。README 未提供安装步骤、运行说明或代码使用文档，属于课程研究项目的展示性仓库。
+2019 年密歇根大学 EECS 545 课程 Team KIWY 的课程项目存档，比较股票配对选择与价差方向分类的方法。README 链接团队报告 PDF、海报 PDF 以及历史笔记本：股票聚类与配对筛选笔记本、价差方向分类笔记本。另附按时间顺序切分数据时标签可观测性的练习示例，以及实现波动率比较、时序训练行判定的 Python 练习材料。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,22 +20,24 @@
 
 ## 能力要点
 
-- 比较股票配对选择方法与价差方向分类方法
-- 提供团队报告、海报与 notebook 的链接入口
-- 附历史比较说明
+- 提供课程项目报告与海报的 PDF 链接
+- 包含股票聚类、配对筛选与价差方向分类的历史笔记本
+- 提供时间序列按时间切分时标签可观测性的讲解示例
 
 ## 适用场景
 
-- 查看课程项目中配对交易策略的实现与比较
-- 参考课程报告与 notebook 了解分类方法的实验设置
+- 查阅配对交易选股与价差分类的课程级实现流程
+- 学习时间序列建模中训练/测试切分的标签泄漏问题
+- 参考课程项目的报告与海报写法
 
 ## 场景标签
 
- · 领域:金融/机器学习研究
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L4: This Fall 2019 University of Michigan project compared methods for selecting stock pairs and classifying spread dire
+> L10: - Follow the stock-pair selection notebook for the clustering and pair-screening steps, then open the spread-direct
 
 ## 星数曲线
 
@@ -51,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `78b35ebe4605` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2f76bc04aa1a` · [字段定义](../../DATASET.md)*

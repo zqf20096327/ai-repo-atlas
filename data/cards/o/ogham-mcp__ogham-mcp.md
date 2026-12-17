@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ogham-mcp/ogham-mcp) · [官网](https://ogham-mcp.dev) · 个人维护
 
-**为 AI 编码 agent 提供跨客户端持久共享记忆的 MCP 服务器**
+**给 AI 编码 agent 提供跨客户端持久共享记忆的 MCP 服务器**
 
-以 MCP 服务器形式运行的记忆检索引擎：将 agent 会话中的决策、事实与偏好存入 PostgreSQL（pgvector + tsvector 混合检索 + 递归 CTE 遍历的类型边知识图），供 Claude Code、Cursor、OpenCode 等多个客户端跨会话共享读取。提供 `ogham init` 向导完成数据库连接、嵌入服务商选择与客户端配置写入；支持 stdio 与 Streamable HTTP 传输，多 agent 可共享同一服务器实例；另含导入器、Obsidian/Telegram/Slack 摄取适配器与 ONNX 本地嵌入选项。
+以 MCP 服务器形式运行的共享记忆检索引擎：将决策、事实、偏好等存入 Postgres（Supabase/Neon/自托管），用 pgvector 余弦相似度与全文检索经 RRF 融合的混合搜索，配合递归 CTE 遍历的类型边知识图谱回答两事实连接类问题。通过 uvx/Docker/源码安装，`ogham init` 向导完成数据库连接、嵌入提供商选择与 MCP 客户端配置写入；默认 stdio 传输，可用 streamable-http 让多 agent 共享一个服务实例。需要先准备一个外部数据库。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- pgvector + 全文检索 RRF 混合搜索，单条 Postgres 查询完成检索
-- 类型边知识图（store_triple / query_join）支持两事实 join 查询
-- 跨客户端共享：多客户端连同一数据库，HTTP 模式共享一个服务器实例
-- 可选 ONNX 本地嵌入（BGE-M3）与 Ollama 本地模型
+- pgvector + tsvector 单条 SQL 的混合检索（RRF 融合）与类型边知识图谱
+- 跨 MCP 客户端共享同一数据库记忆，支持 stdio 与 streamable-http 多 agent 模式
+- README 报告 LongMemEval R@10 97.2%、AMB 85.8% QA 等基准数据
+- ONNX 本地嵌入（BGE-M3）、FlashRank 可选重排、五家嵌入提供商
 
 ## 适用场景
 
-- 让 Claude Code 与 Cursor 等多个编码 agent 共享同一份项目决策记忆
-- 跨会话保留代码库的踩坑记录与架构决策，避免重复解释
-- 将 Obsidian/Telegram/Slack 中的内容摄取进可检索记忆
+- 在 Claude Code、Cursor、OpenCode 等客户端之间延续项目上下文
+- 多 agent 环境共享同一份记忆服务
+- 把 Claude Code 自动记忆、Claude.ai 导出、Obsidian/Telegram/Slack 内容汇入可检索记忆库
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `afdbbd740c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `456a76d8126c` · [字段定义](../../DATASET.md)*

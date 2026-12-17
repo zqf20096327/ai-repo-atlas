@@ -1,10 +1,10 @@
 # enapt/SwarmLLM
 
-⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
+⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 个人维护
 
-**本地运行开源聊天模型并联网协同跑大模型的应用**
+**在个人电脑上运行开源聊天模型，并可联网分片协同运行超大模型**
 
-以 Rust 编写的免费应用：在本机用开源模型提供 ChatGPT 式聊天界面（浏览器访问 localhost:8800），模型格式为 GGUF，来自 Hugging Face；单机放不下的模型由多台设备通过 libp2p 组网接力分层推理（类似 BitTorrent 的分工思路）。提供 OpenAI 与 Anthropic 兼容 API，可接入 Claude Code、Continue、Home Assistant 等既有工具。提供 Windows/macOS/Linux 安装包、.deb/.rpm 与 Docker 镜像，应用自动更新，落后两个版本会被断开 swarm。无账号、无订阅、无加密货币机制。
+以 Rust 编写的单二进制桌面应用：本地运行 GGUF 开源模型（Llama、Qwen、Gemma、Mistral 等）提供类 ChatGPT 网页聊天界面，同时开放 localhost:8800 上的 OpenAI/Anthropic 兼容 API（chat completions、Responses、Messages、embeddings、tool calls、MCP server）。当模型超过单机容量时，通过 libp2p 点对点网络将模型按层切分到多台计算机流水线协同推理，支持最高 70B 参数模型。提供 Windows/Mac/Linux 安装包、Docker 与 .deb/.rpm 包，支持自动更新、21 种语言界面。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型按层切分、多机互联网接力推理（libp2p，无中心服务器）
-- 提供 OpenAI/Anthropic 兼容 API，可接入既有 agent 与编码工具
-- 提供安装包、.deb/.rpm、Docker 镜像，支持自动更新与 21 种语言界面
-- 模型分片在到达与启动时校验，坏副本被替换
+- OpenAI 与 Anthropic 兼容 API，可对接 OpenAI SDK、Claude Code、Continue、Cline、Home Assistant 等
+- 基于 libp2p 的流水线并行：多台计算机各持模型分片协同推理，含投机解码与分片哈希校验
+- 自研推理引擎（基于 Candle，含 CUDA kernel 与 x86/Apple 芯片调优代码），单二进制无运行时依赖
+- 安装包、Docker、.deb/.rpm 多种分发方式，应用自动更新
 
 ## 适用场景
 
-- 在本机私有运行聊天助手，对话不出本机
-- 把 Claude Code/Continue 等编码工具指向本地开源模型免按 token 计费
-- 多台家庭/办公设备组网共同运行 27B–70B 模型
-- 用旧电脑（仅 CPU）为 swarm 贡献算力
+- 在本地电脑离线运行私有聊天助手，对话不出本机
+- 把 Claude Code、Cline 等编码工具指向本地 API 使用开源模型
+- 多台家庭/办公设备组网协同运行单机放不下的大模型
+- 利用无显卡的旧电脑以 CPU 参与网络共享算力
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: SwarmLLM is a free app that gives you a ChatGPT-style assistant running on
-> L102: `ghcr.io/enapt/swarmllm:latest` (`:latest-cuda` for an NVIDIA card), and
-> L125:  or Anthropic's API — chat apps, agent frameworks, Home Assistant, OpenClaw —
+> L11: A ChatGPT-style app for everyone, and an OpenAI- and Anthropic-compatible
+> L177: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
+> L214: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `34a82a95e14e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ce9ff4b70c45` · [字段定义](../../DATASET.md)*

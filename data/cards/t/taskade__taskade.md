@@ -2,9 +2,9 @@
 
 ⭐ 74 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
-**Taskade 官方文档与 App Kit 仓库：一个提示生成带 Agent 与自动化的应用**
+**面向企业与开发者的 AI 工作区平台：一个提示词生成带 agent 与自动化的应用**
 
-本仓库承载 Taskade Genesis/EVE 的公开文档、对比指南与可克隆的 App Kit，明确声明不含产品源码。产品本身是一个 AI 工作空间平台：用户用自然语言提示生成带数据库、AI Agent、自动化流程与界面的托管应用，支持项目记忆、知识导入（PDF/网页/YouTube）、100+ 集成（Stripe/Gmail/Slack 等）、多端发布与实时协作。开发者可通过 Claude Code 插件、SKILL.md、托管 MCP 服务器、REST API 与 llms.txt 接入。定价起价 $0/月。
+该仓库为 Taskade 平台的公开资料库，不含产品源码：收录文档、指南、可直接克隆的 App Kit 以及 issue 反馈入口。平台本体（Taskade Genesis）从一段自然语言提示生成带数据库、AI agent、自动化流程与界面的托管应用；Taskade EVE 用于演示从提示构建活动报名类应用。开发者接入路径包括 Claude Code 插件、SKILL.md、托管 MCP 服务器、REST API 与 llms.txt；产品覆盖 Web、桌面、移动端与浏览器扩展。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 一个提示生成含数据库、Agent 与自动化的托管应用
-- 提供 SKILL.md、托管 MCP 服务器、Claude Code 插件与 REST API 供 Agent 接入
-- App Factory 提供可克隆的成品 App Kit
-- 内置 Stripe checkout 与 100+ 集成
+- 一个提示词生成含数据库、agent 与自动化的托管应用
+- 提供 SKILL.md、托管 MCP 服务器、REST API 与 Claude Code 插件等开发者接口
+- 100+ 集成（Stripe、Gmail、Slack 等）与内置 Stripe checkout
+- App Kit 可在 App Factory 中克隆到用户工作区
 
 ## 适用场景
 
-- 不写代码为团队生成 CRM、门户、表单等内部工具
-- 训练基于自有项目与文件的 AI Agent 并部署为网站聊天组件
-- 克隆现成 App Kit 快速搭建活动报名、商店等应用
-- 通过 MCP/API 将自有 AI Agent 接入 Taskade 工作空间
+- 用自然语言快速搭建 CRM、门户、表单等内部工具
+- 训练基于自有项目与文件的 AI agent 并嵌入网站对话
+- 通过触发器与多步流程自动化业务工作流
 
 ## 场景标签
 
-`工作流自动化` `代码生成` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `faae95b58017` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `844eff33112a` · [字段定义](../../DATASET.md)*

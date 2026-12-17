@@ -2,9 +2,9 @@
 
 ⭐ 103 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
 
-**自托管的成员与 AI bot 协作工作区**
+**自托管的人机协作工作区：创建 bots 与团队共同工作**
 
-自托管工作区：用户创建 bot，与团队成员一起加入项目，运行可调用内置工具与 MCP 连接器的聊天。每个 bot 可绑定不同模型（Anthropic、OpenAI、兼容服务或本地模型），bot 之间可在同一聊天中互相引用协作；连接 Linear、Notion、Stripe 等服务时支持工具执行审批；支持 webhook/GitHub 事件触发的自动化，bot 可在专属计算机上运行代码与浏览网页。数据存于本地安装，提供按 bot 与模型的用量成本统计。
+Sugabots 是一个自托管工作区，成员与 bots 在项目中协作：聊天记录、结果与审批对全员可见；bot 可通过 @ 提及互相协助。每个 bot 可绑定不同模型（Anthropic、OpenAI、兼容服务或本地模型），支持接入 Linear/Notion/Stripe/Jira/MCP/HTTP API 并设置工具审批，支持 webhook/GitHub 事件触发的自动化，bot 可在独立计算机上运行代码和浏览网页。Docker 一键安装，数据存储在本地安装中。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每个 bot 可绑定不同模型，含本地模型与 OpenAI/Anthropic 兼容服务
-- bot 可在同一聊天中互相引用协作
-- 工具连接器支持人工审批（哪些立即执行、哪些需确认）
-- webhook/GitHub 事件触发自动化，bot 可运行代码并浏览网页
+- 项目内多 bot 协作，bot 间可通过提及互相请求帮助
+- 每个 bot 可配置不同模型，包括 OpenAI/Anthropic 兼容服务与本地模型
+- MCP 连接器与工具审批机制，区分自动执行与需人工确认
+- webhook/GitHub 事件触发的自动化与按 bot/模型统计的成本面板
 
 ## 适用场景
 
-- 团队与多个 AI bot 在同一项目中共享聊天与结果
-- 让 bot 定时或按事件执行例程并汇报给团队
-- 接入 Linear/Jira/Stripe 等 API 让 bot 代为执行工作并可控审批
+- 团队在共享项目中让 bot 起草回复并互相协作审核
+- 把内部 API 和 SaaS 工具接入 bot 并控制审批流程
+- 用定时或事件触发的自动化让 bot 执行例行任务
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `工作流自动化` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4ba7a1788a71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bd2e429a8ea4` · [字段定义](../../DATASET.md)*

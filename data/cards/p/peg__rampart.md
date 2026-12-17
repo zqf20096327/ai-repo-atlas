@@ -2,9 +2,9 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
 
-**本地模型编码 agent 的安全护栏：先审后放操作**
+**本地模型编码 agent 的护栏：先审命令再放行**
 
-Rampart 面向在本地模型上运行的编码 agent：agent 读取文件、执行命令、访问网络前，先按本机 YAML 规则对每个动作判定 deny/ask/allow，无需模型调用、不发送流量，并保留决策日志（rampart log）。launch 命令安装钩子、验证拦截有效后再启动 agent，支持 claude/codex/opencode 等客户端经 Ollama、llama.cpp、LM Studio 接入本地模型。README 明确其不是沙箱，仅能看到钩子报告的内容。
+面向运行在本地模型上的编码 agent 的安全护栏工具：agent 读取文件、执行命令、发起网络调用前，Rampart 依据本机 YAML 规则对每个动作给出 deny/ask/allow 判定，并保留可实时查看的决策日志。通过 rampart launch 启动 agent 时安装并验证 hooks；需配合 Ollama、llama.cpp 或 LM Studio 等本地运行时使用。README 明确其不是沙箱，只可见 agent hooks 暴露的内容。提供 macOS/Linux/Windows 安装脚本及 Homebrew、Go 等其他安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rampart 面向在本地模型上运行的编码 agent：agent 读取文件、执
 
 ## 能力要点
 
-- 动作级三态判定：deny/ask/allow，规则为本机 YAML
-- launch 安装钩子并先验证拦截有效再启动 agent
-- 决策实时日志 rampart log --follow
-- 通过 --base-url 对接 llama.cpp / LM Studio 等本地后端
+- 动作前置检查：deny/ask/allow 三态判定，规则为本机 YAML
+- 决策日志可实时追踪（rampart log --follow）
+- launch 安装 hooks 并验证阻断后启动 agent
+- 无需模型调用、不外发流量
 
 ## 适用场景
 
-- 让编码 agent 读本地文件时拦截私钥等敏感凭据访问
-- 生产环境变更命令（如 kubectl apply）执行前需人工确认
-- 审计 agent 在本机的文件、命令与网络操作记录
+- 本地模型上运行 Claude Code/Codex 时拦截敏感文件读取与高危命令
+- 对生产环境操作类命令设置为需人工确认
+- 审计编码 agent 的动作决策记录
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Rampart 面向在本地模型上运行的编码 agent：agent 读取文件、执
 
 ## 证据(README 行号)
 
-> L3: **Guardrails for AI agents running on local models.**
-> L14: checks each action the agent reports before it runs and answers **deny**, **ask** or **allow**,
-> L40: agent on your model through Ollama. It works the same for `codex` and
+> L12: A coding agent on a local model reads files, runs commands and calls the
+> L41: `opencode` and `pi`. To use llama.cpp or LM Studio with Claude Code or Codex, add
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `00761b729368` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `830c98da801b` · [字段定义](../../DATASET.md)*

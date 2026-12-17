@@ -2,9 +2,9 @@
 
 ⭐ 544 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/HELPMEEADICE/BANDORI-PET-REV) · 个人维护 · 中文 README
 
-**面向 BanG Dream! 粉丝的 Live2D 桌面宠物，含 LLM 角色扮演**
+**给 BanG Dream! 粉丝的 Live2D 桌面宠物，带 LLM 角色扮演对话**
 
-基于 Live2D Cubism SDK 与 PySide6 的开源桌面宠物，收录 51+ 位 BanG Dream! 角色、305+ 套服装，Rust + wgpu 原生渲染支持动作、表情、物理与口型。AI 部分：接入大语言模型的角色扮演（每角色专属 System Prompt、好感度记忆系统、多后端切换、搜索引擎增强）、Qwen3TTS 语音合成与口型同步、faster-whisper 本地语音输入、MCP + Computer Use 工具调用。需自行下载约 900MB 模型包；提供 Windows/Linux/macOS 安装包与源码构建两条路径。
+基于 Live2D Cubism SDK 与 PySide6 的开源桌面宠物，支持 51+ 位 BanG Dream! 角色、305+ 套服装，另有 VRM 3D 与像素小人形态。AI 部分：LLM 角色扮演（每角色专属 System Prompt）、好感度记忆系统、屏幕感知主动搭话、TTS（Qwen3TTS）与 ASR（faster-whisper 本地后端或 OpenAI-compatible 服务）、MCP + Computer Use 工具扩展。安装需 Python 3.10+ 与 Rust 构建原生后端，模型包（约 900MB zstd 或 4GB 7z）需单独下载。代码 GPLv3，角色资源版权归原作者，禁商用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 51+ 角色、305+ 服装，支持多角色同屏显示
-- LLM 角色扮演 + 好感度/记忆系统，角色回复随关系变化
-- Qwen3TTS 语音合成 + Live2D 口型同步，内置 63 位角色参考音频
-- MCP 协议扩展文件系统操作、鼠标键盘操控等工具能力
+- LLM 角色扮演 + 好感度/记忆系统，回复随互动变化
+- TTS 语音合成（内置 63 位角色参考音频）与 faster-whisper 本地 ASR 语音输入
+- MCP + Computer Use：文件系统、鼠标键盘、浏览器等工具调用
+- 多 LLM 后端切换 + Bing/Google 搜索增强，支持屏幕截图感知搭话
 
 ## 适用场景
 
-- 把 BanG Dream! 角色放在桌面上陪伴并与之聊天
-- 通过语音与角色对话（TTS 朗读 + ASR 输入）
-- 让角色通过 MCP 调用本地工具代为操作电脑
-- 接收 QQ/微信/Telegram 等机器人转发的消息与角色互动
+- 把 BanG Dream! 角色放在桌面上陪伴并对话
+- 通过角色扮演宠物进行语音交流（合成+识别）
+- 让宠物角色调用本地工具帮忙操作电脑
+- 整合包式多角色同屏桌面小剧场
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音合成` `语音识别` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L21: BandoriPet 是一个基于 Live2D Cubism SDK 和 PySide6 的开源桌面宠物项目，支持 **51+ 位** BanG Dream! 角色、**305+ 套**服装，让你的桌面一秒变成 CiRCLE 排练
 > L31: - 💬 **LLM 角色扮演 + 好感度记忆系统** — 接入大语言模型，每个角色都有专属 System Prompt，支持中日英多语言 + 动作标签。交互越多角色越了解你，好感度影响情绪和回复风格，支持人设方案保存/切换。
+> L43: - 🤖 **MCP + Computer Use 支持** — 通过 MCP 协议集成文件系统操作、浏览器控制等 AI Agent 扩展能力，让角色拥有"手"和"眼睛"。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bbe7a5a5e857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5b2f94fcec94` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
 
-**面向消费级 RTX 3090 的长上下文开源模型推理引擎**
+**在消费级 Ampere/Ada GPU 上以原生上下文窗口服务开源模型的推理引擎**
 
-基于 vLLM 的分支，针对 NVIDIA Ampere 与 Ada 架构 GPU 调优，在 1-4 张 RTX 3090 上以 262K（最高 1M）上下文服务十个开源模型，统一暴露 OpenAI 兼容 API，支持视觉、推理与工具调用。机制上通过将嵌入表放至主机内存扩大 KV cache、在 Ampere 上以自研内核启用 FP8 KV cache、默认开启投机解码，并提供 KV RAM 缓存与 Swarm 模式。通过 git clone 与 setup.sh 一键安装，不写入系统目录。
+面向在 NVIDIA RTX 3090 等消费级显卡上部署开源大模型的人群：基于 vLLM 之上提供自有的量化配方与检查点、DFlash2/MTP 投机解码、主机内存中的 KV 缓存、按 GPU 布局给出实测配置的启动器。多个模型经由单一 OpenAI 兼容 API 提供服务，支持视觉、推理与工具调用。限制：仅支持 Linux x86-64、需 R580 以上驱动，硬件组合以 RTX 3090 多卡测试为主。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- vLLM 分支，面向 Ampere/Ada 消费级 GPU 的预调优配置
-- 嵌入表驻留主机内存以扩展 KV cache，支持最长 1M 上下文
-- Ampere 上 FP8 KV cache（无原生 FP8 的卡用自研内核）
-- 默认投机解码（DFlash2/MTP）与 KV RAM 缓存、Swarm 模式
+- 单条 OpenAI 兼容 API 服务多个开源模型，含视觉、推理与工具调用
+- 嵌入表存放于主机内存，同显存下扩大 KV 缓存与上下文长度
+- 默认开启投机解码（Qwen4 系 DFlash2，Flash-Next/27B 系 MTP）
+- 启动器按 GPU 数量给出实测配置，./setup.sh 一条命令安装并启动
 
 ## 适用场景
 
-- 在多张 RTX 3090 上本地部署长上下文开源模型
-- 为 Agent 应用提供带工具调用与视觉能力的 OpenAI 兼容 API
-- 多路并发对话场景下复用 KV 缓存加速后续轮次
+- 在多张 RTX 3090 上本地部署开源模型并长上下文推理
+- 为本地 agent 应用提供 OpenAI 兼容的推理后端
+- 按已有 GPU 数量选择合适的模型与并行布局
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L12: Merlin is a vLLM fork tuned for NVIDIA Ampere and Ada GPUs. It serves ten open
-> L14: and tool calling. One install, one command, pre-tuned profiles for the GPUs it finds.
-> L86: - **One command:** `merlin serve <model>` picks the layout for your GPUs.
+> L12: Merlin is a serving engine for open models on NVIDIA Ampere and Ada GPUs, at native context windows with large KV p
+> L14: OpenAI-compatible API, with vision, reasoning and tool calling. It is built on vLLM,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b190b1d3465f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a586a34c2a14` · [字段定义](../../DATASET.md)*

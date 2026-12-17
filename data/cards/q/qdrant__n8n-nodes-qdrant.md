@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
 
-**n8n 官方 Qdrant 节点：在工作流中操作向量数据库**
+**在 n8n 工作流中操作 Qdrant 向量数据库的官方节点**
 
-Qdrant 官方维护的 n8n 社区节点，用于在 n8n 工作流中连接并操作 Qdrant 向量数据库实例。支持 Collection（创建/更新/删除/查询集合）、Point（upsert/检索/批量更新/滚动/计数）、Vector（更新/删除向量）、Search（相似度查询、批量查询、分组、距离矩阵）与 Payload（设置/覆盖/删除/索引/统计）五类操作。通过 REST URL 与可选 API Key 配置凭证，兼容 Qdrant 1.14.0 及以上版本。安装遵循 n8n 社区节点文档。
+Qdrant 官方发布的 n8n 社区节点，用于在工作流中通过 REST API 对接 Qdrant 向量搜索引擎。操作覆盖集合管理（创建/更新/删除/存在性检查）、点的读写（upsert、批量更新、计数、滚动遍历）、向量更新与删除、相似度搜索（单次/批量/分组/距离矩阵）以及 Payload 的设置、覆盖、索引与统计。使用前需配置 Qdrant 实例的 REST URL，鉴权时可选填 API Key。安装遵循 n8n 社区节点文档。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@ Qdrant 官方维护的 n8n 社区节点，用于在 n8n 工作流中连接并操
 
 ## 能力要点
 
-- 覆盖集合、点、向量、检索、Payload 五类共 30 余项操作
-- 官方 n8n 节点，由 Qdrant 维护
-- 通过 REST URL 与可选 API Key 连接 Qdrant 实例，兼容 1.14.0+
+- 提供集合、点、向量、Payload 四类共 20 余种操作
+- 支持批量向量搜索、分组搜索与距离矩阵计算
+- 通过 REST URL 与可选 API Key 配置凭据
 
 ## 适用场景
 
-- 在 n8n 工作流中读写 Qdrant 向量库实现检索
-- 对 Qdrant 集合与数据进行批量管理与索引操作
-- 把向量相似度搜索纳入自动化流程
+- 在 n8n 工作流中存取和管理向量数据
+- 将向量相似度搜索嵌入自动化流程
+- 批量维护 Qdrant 集合与 Payload 索引
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`工作流自动化` `向量数据库` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `853ce43db954` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e3fe8fada473` · [字段定义](../../DATASET.md)*

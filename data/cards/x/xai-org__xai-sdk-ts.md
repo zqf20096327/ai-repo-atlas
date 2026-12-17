@@ -2,9 +2,9 @@
 
 ⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
 
-**TypeScript 开发者接入 xAI API 的官方 SDK**
+**TypeScript 官方 SDK：让开发者从 TS 代码调用 Grok API**
 
-面向 TypeScript/Node.js 开发者的官方 SDK，基于 REST API 提供带类型的 ESM 客户端，无运行时依赖。覆盖 Responses API、流式输出、结构化输出（支持 Zod/Valibot/ArkType 等 Standard Schema 校验）、函数工具调用、图像输入、图像与视频生成、文件上传、批处理、语音合成与转录、多轮对话（含 toInput/compact 压缩）以及用量与 HTTP 元数据访问。默认阻止浏览器端使用以保护 API key。要求 Node.js 22.13+、ESM 项目。
+xAI 官方的 TypeScript SDK，基于 REST API 提供带类型的 ESM 客户端，无运行时依赖。覆盖 Responses API、流式输出、结构化输出（支持 Zod/Valibot/ArkType 等 Standard Schema 校验）、function tools、图像输入、图像与视频生成、文件上传、批处理、语音合成与转录、多轮对话及用量与 HTTP 元数据访问。要求 Node.js 22.13+ 与 API key，默认阻止浏览器/Worker 使用以保护密钥。当前处于早期开发阶段，1.0 前接口可能变动。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 流式事件（text/reasoning/json/tool_call 等）与流式结构化输出
-- toJson() 支持标准模式校验器一步校验与类型化
-- 函数工具调用循环、服务端工具事件与对话压缩 responses.compact()
-- 图像/视频生成、文件上传、批处理、语音合成与转录
+- 流式输出与流式结构化输出（parsePartialJson 处理半成品 JSON）
+- 函数工具调用循环与并行工具调用控制
+- 多轮对话的 toInput() 传递与 responses.compact() 会话压缩
+- 覆盖图像/视频生成、文件、批处理、语音 API
 
 ## 适用场景
 
-- 在 Node.js 后端接入 Grok 模型生成文本与结构化数据
-- 构建带函数工具调用的 agent 应用
-- 处理图像输入、生成图像视频或调用语音 API
+- 在 Node.js 后端集成 Grok 模型的文本生成与推理能力
+- 用 Zod 等校验器获取带类型的结构化模型输出
+- 构建带 function calling 的 Agent 工具调用循环
+- 实现语音合成、转录与图像生成功能
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4c757274bb3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `42de231a3b6b` · [字段定义](../../DATASET.md)*

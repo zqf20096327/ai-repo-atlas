@@ -2,9 +2,9 @@
 
 ⭐ 75 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/arifszn/slide-wright) · 个人维护
 
-**让编码 agent 从主题生成演示文稿的技能，支持导出 PPT/PDF**
+**用编码 agent 从主题生成演示文稿的技能**
 
-以 SKILL.md 格式分发的 agent 技能：输入主题、笔记或大纲，agent 先设计多个方案并以标题页+内容页两页幻灯片做预览供用户挑选，再生成完整演示文稿。产物为单个自包含 HTML 文件（基于 reveal.js 类引擎），可在浏览器演示、修改、导出为 PowerPoint（文字为可编辑文本框）或 PDF，或部署到 Surge/Vercel/Netlify 等静态主机。支持 Claude Code、Codex、Cursor 等 agent，导出脚本需 Node 18+ 与 Chrome/Edge。
+一个 SKILL.md 格式的 agent 技能：输入主题、笔记或大纲，agent 每次为幻灯片设计新主题，先在浏览器中展示两个样张的多个设计方向供选择，再生成完整演示文稿。产出为单个自包含 HTML 文件（基于 reveal.js），可在浏览器放映、导出为 PowerPoint 或 PDF、部署到静态托管。支持 Claude Code、Codex、Cursor、OpenCode、Gemini CLI 等支持 SKILL.md 的 agent；包含演讲者备注、动画选项与后续修改已有幻灯片的能力。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每次为 deck 定制主题（配色、字体、布局），无模板库
-- 多设计方向的两页真实预览供比较挑选
-- 导出 PPTX/PDF 或部署到静态主机
-- 支持修改任何基于 reveal.js 的已有 deck
+- 每次生成定制主题，无模板库，支持指定品牌色/字体
+- 先生成多个设计方向的同两张样张供挑选
+- 单个自包含 HTML 文件，可导出 PPTX/PDF 或部署到静态托管
+- 可修改任何基于 reveal.js 的既有演示文稿
 
 ## 适用场景
 
-- 用编码 agent 快速生成主题演讲或季度汇报
-- 对比多个设计方向后再产出完整 deck
-- 将 deck 导出为 PowerPoint 或 PDF 分享
+- 用编码 agent 快速从大纲生成汇报或分享用幻灯片
+- 对比多个设计方向后再生成完整 deck
+- 将 HTML 幻灯片导出为 PowerPoint 或 PDF 分发
 
 ## 场景标签
 
- · 领域:演示文稿/办公工具
+ · 领域:办公/内容生成
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7dc95c9ca695` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `56db9868b65c` · [字段定义](../../DATASET.md)*

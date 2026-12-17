@@ -2,9 +2,9 @@
 
 ⭐ 91 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/STARDUSTLC666/dsh-ppt) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的演示文稿生成插件：输出可编辑 PPTX**
+**DSH 插件：从大纲或旧稿生成可编辑 PPTX 与离线放映稿**
 
-以 DeepSeek Harness 插件形式安装的演示文稿引擎，用户通过自然语言把文档、表格、流程图或旧 PPTX 转成 HTML 放映稿与原生可编辑 PPTX。机制上支持提取公司 .pptx 母版直出原生 slideMaster、41 种双端同构矢量图谱、三模资料路由与 SLOP-01..15 自检修复；AI 预审与视觉审查需按需开启，默认不触发额外模型调用。宿主版本要求 >=0.2.2-rc.3。
+DeepSeek Harness（DSH）的演示文稿插件，需 DSH >=0.2.2-rc.3。将 Markdown 大纲、Word、Excel、PDF、保存的 HTML、LaTeX/Beamer 导入后生成演示文稿，提供 24 套主题、41 种版式，支持逐页修改、翻新已有 PPTX 并套用公司母版（提取配色、保存品牌元素到 brand-kit.json）。导出可编辑 PPTX、离线 HTML 放映稿（含提词台、激光笔、画笔）、Word 讲稿、Excel 数据与 Remotion 视频分镜。通过 13 个 ppt_* 工具在对话中调用，另提供 AI 预审、模拟答辩和视觉审查（按需开启）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 1:1 提取公司 .pptx 母版，直出 PowerPoint 母版视图可编辑的 slideMaster
-- 41 种原生可编辑图谱（HTML/SVG 与 PowerPoint 形状双端同构）
-- 24 套主题、20 套范本，SLOP-01..15 落盘前自检修复
-- 企业品牌宪章锁（brand-kit.json）锁定母版、色板、字体与信源黑白名单
+- 导入大纲/Word/Excel/PDF/HTML/LaTeX 生成演示文稿
+- 24 套主题、41 种版式，含瀑布图、桑基图、甘特图等图表
+- 翻新旧 PPTX：保留原配色或套用公司母版，保存品牌配置
+- 导出可编辑 PPTX 与离线 HTML 放映稿（提词台/激光笔/画笔）
 
 ## 适用场景
 
-- 把公司固定模板的汇报材料整理成正式 PPT
-- 从零资料出发做多域调研并生成路演演示文稿
-- 将论文 LaTeX 或周报文档转为组会/复盘幻灯片
-- 演示现场用提词台、激光笔、批注等快捷键辅助演讲
+- 把周报或季度复盘整理成结构化演示文稿
+- 基于公司模板批量翻新旧 PPT 并保留母版
+- 把 LaTeX 论文整理成组会汇报，保留公式
+- 准备需要提词和现场批注的离线放映
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: **拒绝截图贴图与“AI 空盒模板感”**：`dsh-ppt` 是专为 DeepSeek Harness（`>=0.2.2-rc.3`）打造的大师级演示文稿引擎与 16:9 实体胶片灯箱工作台。它支持 **1:1 套用公司固定 `.
-> L87: dsh plugin --profile desktop add dsh-ppt
+> L3: # dsh-ppt · DeepSeek Harness 演示文稿插件
+> L7: 把 Markdown 大纲、Word、Excel、PDF 或保存的 HTML 文件导入 DeepSeek Harness，选主题、逐页修改，再导出 PPTX 或离线 HTML 放映稿。已有 PPTX 可以保留原配色，也可以套用公司母
+> L45: 普通对话只显示技能简介。自动化脚本在新对话中先调用 `skill`，将 `name` 设为 `dsh-ppt`。加载成功后，当前对话即可使用 13 个 `ppt_*` 工具。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `18226dfe6d54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `60e054807346` · [字段定义](../../DATASET.md)*

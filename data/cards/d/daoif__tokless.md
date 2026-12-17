@@ -2,9 +2,9 @@
 
 ⭐ 103 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
-**为 AI 编程 Agent 省减 Token 消耗的 CLI 套件**
+**为 AI 编程 Agent 提供代码骨架提取与 Token 账单审计的 CLI 套件**
 
-纯 Node.js（>=18）零外部依赖的 CLI 套件，挂载到 Antigravity、Claude Code、Codex CLI 等 AI 编程 Agent 宿主。核心机制：毫秒级提取函数/类/类型定义与行号骨架及按符号跨目录切片，减少整文件盲读；离线解析本地会话账单定位高消耗步骤与缓存断层；审计闲置 MCP 与规则开销。README 给出 A/B 对比数据（Token 净省 53.2%）。支持 npx 一键安装或 npm 全局安装后手动配置规则文件。
+纯 Node.js（>=18）、零外部依赖的命令行工具，通过向 AI 编程 Agent 挂载技能与规则文件来减少大文件整读造成的 Token 消耗：提取函数/类/类型定义并生成带行号的代码骨架，支持按符号切片；离线解析本地会话账单定位高消耗步骤与缓存断层；审计项目中的 Lazy/Eager MCP 与常驻规则开销。通过 npx 或 npm 全局安装，自动检测宿主工具目录完成挂载，可一键卸载还原。README 附带一次同仓 A/B 实测数据表。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 零外部依赖 AST 骨架提取与 [L起-L止] 行号切片，支持 JS/TS、Python、Go、Rust、Java 等多种语言
-- 可选 PreToolUse 盲读护栏：对超 800 行无行号盲读返回骨架
-- 0 模型 Token 离线审计本地会话账单，定位 Top 消耗步骤与 Prefix Cache 断层
-- 自动检测并挂载本机 Antigravity / Claude Code / Codex CLI，支持一键卸载还原
+- 毫秒级提取函数/类/宏/类型定义并生成 [L起-L止] 行号骨架
+- 按函数/类方法/章节名在单文件或跨目录切片
+- 零模型 Token 离线审计本地会话账单，定位 Top 5 高消耗步骤
+- 支持 JS/TS、Vue/Svelte、Python、Go、Rust、Java、Kotlin、C/C++、C#、Markdown 解析
 
 ## 适用场景
 
-- AI 编程工具消耗周额度过快时降低上下文读取开销
-- 排查会话账单中最烧钱的步骤与缓存断层
-- 给 Cursor / Windsurf 等非原生宿主手动追加省流规则
+- AI 编程工具反复整读大文件导致 Token 额度消耗过快时做骨架化读取
+- 排查本地会话中哪些步骤和 MCP 服务消耗了最多 Token
+- 为 Cursor/Cline 等非原生宿主手动配置省流规则
 
 ## 场景标签
 
- · 领域:开发工具/AI 编程辅助
+ · 领域:开发工具/LLM 使用成本优化
 
 ## 证据(README 行号)
 
 > L13: `tokless` 是面向主流 AI 编程 Agent（原生一键挂载 **Google Antigravity**、**Claude Code**、**Codex CLI**，通用支持 Cursor / Windsurf / Cl
-> L15: 1. **防盲读省探索（`tokless skeleton` / `tokless slice`）**：IDE 的 `@Codebase` 只管找到文件，不管怎么读；AI 拿到文件名后常把上千行源码整份塞进上下文，在多步循环中引发
-> L17: 3. **查真账捉黑洞（`tokless audit`）**：0 模型 Token 离线解剖本地会话账单，一眼定位最烧钱的 Top 5 步骤、跨模型切换/闲置引起的 Prefix Cache 断层，并自动体检项目规则、MCP 空载
+> L17: 3. **查真账捉黑洞（`tokless audit`）**：0 模型 Token 离线解剖本地会话账单，一眼定位最烧钱的 Top 5 步骤、跨模型切换/闲置引起的 Prefix Cache 断层，并自动体检项目规则与 Lazy 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5766589c3a94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `217daa75dbea` · [字段定义](../../DATASET.md)*

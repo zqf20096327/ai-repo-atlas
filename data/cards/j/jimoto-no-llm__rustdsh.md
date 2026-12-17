@@ -2,9 +2,9 @@
 
 ⭐ 110 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
 
-**本地 LLM agent 推理进程的 Rust 微编排器与启动器**
+**运行 AI agent 的 Rust CLI：连接云 API 或本地 Ollama**
 
-rdsh 以 Rust 实现的微编排器，为本地 LLM agent 管理与隔离推理进程，聚合网页搜索、会话管理、工具/进程隔离、模型路由护栏、凭据处理与插件供给等运维面。通过可替换适配层委托上游 DeepSeek Harness（dsh），非原生子命令原样透传，声称与现有脚本即插即用；模型路由支持 OpenAI 兼容端点与本地推理（Ollama/llama.cpp）。原生工具（token 估算、代码搜索、doctor 诊断）不经 Node.js 直接运行；会话与 agent 运行仍需上游 DSH 运行时。面向使用本地 LLM agent 的开发者。
+rdsh 是面向终端与浏览器的 Rust 编写的 AI agent 启动器：可连接云 API 或下载 Ollama 本地模型，管理 DeepSeek Harness（dsh）的 profiles 与插件，检查会话与共享文件；不装 dsh 时可运行内置 Rust agent。提供 release 安装脚本、cargo install、deb/rpm 包安装，安装器可自动准备缺失的 Node.js/pnpm/DSH 组件。声明为独立社区项目，MIT 许可。
 
 ## 筛选速览
 
@@ -15,32 +15,30 @@ rdsh 以 Rust 实现的微编排器，为本地 LLM agent 管理与隔离推理�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可替换适配层委托上游 dsh，非原子命令 100% 透传
-- 原生 Rust 工具（tokens/prune/search/doctor）无需启动 Node.js
-- 模型路由支持 OpenAI 兼容端点与 Ollama/llama.cpp 本地推理
-- 凭据共享（rdsh auth）只盘点不显示值，复制需显式选择
+- 支持云 API 或 Ollama 本地模型连接，通过 `rdsh setup --web` 配置
+- 管理 DeepSeek Harness profiles 与插件（`rdsh plugins install/update`）
+- 内置 Rust agent，可在终端（native-tui）或浏览器（native-web）运行
+- Protected launch 提供进程隔离与运行时审计校验（仅 Linux x86_64）
 
 ## 适用场景
 
-- 为本地 DeepSeek Harness agent 提供更快启动与进程隔离
-- 在不改动现有脚本的情况下接入 rdsh 启动器
-- 离线快速估算 token、搜索代码、做安装健康诊断
-- 在多个 CLI 之间导入/共享 OAuth 与 API key 凭据
+- 在终端或浏览器中与 AI agent 对话工作
+- 统一管理 dsh profiles、插件与会话
+- 用本地 Ollama 模型替代云 API 进行对话
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: # rdsh — a Rust micro-orchestrator that manages and isolates the inference processes of local LLM agents
-> L18: `rdsh` is a Rust micro-orchestrator for local LLM agents: it bundles the operational surface — web search, session 
-> L20: The delegated harness sits behind a swappable adapter layer; the bundled DeepSeek Harness (`dsh`) adapter delegates
+> L5: `rdsh` is a Rust CLI for running AI agents in a terminal or browser.
+> L6: Use it to connect a cloud API or local Ollama model, manage DeepSeek Harness (`dsh`) profiles and plugins, and inspe
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `63a848195007` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c1735538711c` · [字段定义](../../DATASET.md)*

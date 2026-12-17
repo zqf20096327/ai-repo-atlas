@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
-**可验证的 AI 编码代理框架：以证据账本核验每步声明**
+**给 AI 编码代理装上可验证底座：核验其声称是否属实**
 
-Python 实现的 AI 编码代理运行框架（harness）：模型提出动作，确定性策略决定执行，所有工具调用记为类型化回执，声明须绑定账本事实才能交付；不可验证的工作记为债务或弃权。采用单循环内核与七条不变量，账本含哈希链、可字节级重放。可通过 MCP 双向集成：既能消费其他 MCP 服务器，也作为 MCP 服务器供 Claude Code 等调用，并提供审计其他代理日志的能力。要求 Python 3.10–3.12 与 Node.js 20+，README 标注为研究测试版，不建议生产使用。
+Xenon 是一个面向 AI 编码代理的可验证执行框架（harness）：将代理会话日志的声明与 Git 工作区实际改动对照，输出 matched/contradicted/unverifiable 判定；同时以单循环内核（LoopRuntime + ToolGateway + Finalizer）运行任务，交付前做预检审计、账本记录与哈希链取证，不可验证项标记为 abstain。提供 Audit CLI 与只读 fail-closed 的 MCP 服务器（5 个工具），可注册到 Claude Code 等代理。审计与 MCP 默认检查不调用模型。README 声明为研究 beta，v1.2.0 后未在 SWE-bench 重测，勿用于生产。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 实现的 AI 编码代理运行框架（harness）：模型提出动作�
 
 ## 能力要点
 
-- append-only 证据账本绑定声明与回执，哈希链防篡改、可重放
-- 确定性策略拦截越权写入；git push 等破坏性命令需显式人工批准
-- hollow-answer gate：不可验证的声明标记为弃权，不伪装为通过
-- 双向 MCP：可注册进 Claude Code，也可审计 Claude Code/Codex/DeepSeek 会话日志
+- 将代理日志声明与工作区实测改动对照，输出冲突清单与结构化 JSON 报告
+- 单一 LoopRuntime 内核：账本为唯一事实源，七条不变式，回放字节一致
+- fail-closed 安全策略：写范围契约、一次性授权、git push 需显式人工批准
+- 以 MCP 服务器暴露 xenon_verify/xenon_audit 等 5 个工具，可接入多种代理
 
 ## 适用场景
 
-- 需要每个'完成'声明都有可回放证据的编码任务
-- 审计其他 AI 编码代理的会话日志与工作区差异
-- 作为 MCP 服务器向其他代理提供验证与证据读取工具
+- 审计 Claude Code/Codex/OpenHands 等代理会话日志与实际改动是否一致
+- 作为 MCP 服务器在其他代理回答前核验文件改动
+- 需要可回放、可取证的任务交付与崩溃恢复流程
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14:  The model proposes; it cannot turn an unverified effect into a delivery. Xenon records every tool call as a typed 
-> L43: - **Bidirectional MCP**: Xenon consumes other MCP servers and **runs as one** for Claude Code and friends.
-> L152: Requires **Python 3.10–3.12** and **Node.js 20+** (the interactive UI is a TypeScript front-end; the wheel ships i
+> L12:  Your agent says it's done. Xenon checks.
+> L14: Use **Audit** to compare a session log with Git, or call **MCP** to check file changes before an agent answers.
+> L48: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `da2714060ade` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45ab76201c30` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 101 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护
 
-**三菱 PLC 工程工具：MCP 接入自选模型，生成与校验 Ladder/ST 工程**
+**给三菱PLC工程师用的MCP服务与AI工程工作台**
 
-面向三菱 PLC 工程的工具集，含两个交付物：MCP 服务器（stdio，供 Codex/Claude Desktop/DeepSeek Harness 等 MCP 客户端接入）与打包的 Web 工作台。核心机制是对 GX Works2/3 工程文件做离线解析与对象级编辑（Ladder/ST/FBD/SFC）、基于 version_id 的版本化保存与诊断、确定性语义检查；安装了 GX Works2/3 时可执行本地编译、程序检查、保存与冷重开。描述提到结构化事实图谱与 CPU 感知 RAG（实体/FTS5-BM25/Dense/LSA、RRF）。仅提供 Windows x64 包，内含自带 Python 运行时。
+面向三菱PLC的工程工具包：以MCP stdio服务器接入自有模型，或使用捆绑的Web工作台处理GX Works2/3工程。提供工程对象级读写、Ladder/ST/FBD/SFC的离线解析与编辑、编译诊断、Simulator2/3仿真测试，以及CPU感知的知识检索与确定性语义检查。通过request_key机制支持断线后恢复操作状态，发布包自带Python运行时，无需系统Node.js。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 提供 MCP stdio 服务器与 Web 工作台两种入口，本地模式运行可写工作区
-- 对 .gxw/.gx3 工程离线解析、编辑与检查，无需安装厂商软件
-- 安装 GX Works2/3 后可执行本地编译、程序检查、保存与冷重开并逐项报告结果
-- FX3→FX5、Q/L→iQ-R 的 ST 迁移诊断（依据手册给出建议）
+- MCP stdio服务器提供local/service/standalone三种运行模式
+- 离线解析与编辑 .gxw/.gx3 工程，兼容Ladder/ST/FBD/SFC四种语言
+- lint工具检查六种工控模式并报告写冲突与扫描顺序问题
+- 覆盖GX Works3的21款非安全CPU，含Simulator3多步场景测试
 
 ## 适用场景
 
-- 在 MCP 客户端中让模型读写与生成三菱 PLC 工程
-- 离线编辑现有 .gxw/.gx3 工程并保留未知记录
-- 对旧 CPU 项目的 ST 代码做迁移检查后迁移到 FX5/iQ-R
-- 本地 GX Works 环境中自动化编译、检查与版本保存
+- 让AI通过MCP读写和编辑三菱PLC工程并生成梯形图
+- 对已有GXW/GX3工程做离线语义检查与编译验证
+- 用Simulator2/3做版本回归测试与实时监控
 
 ## 场景标签
 
-`RAG` `代码生成` `代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: GXWorks Agent is an engineering toolkit for Mitsubishi PLCs. Connect your own model over MCP, or use the bundled Web
-> L61: 1. **Import a project:** Drop a `.gxw` file into the Web chat or choose **Import GXW**. In MCP `local` mode, call `
-> L104: GX Works3 uses a dedicated MCP file workflow. Standard Web project creation continues to use GX Works2. Offline in
+> L17: |`GXWorks-Agent-MCP-windows-x64.zip`|Connecting MCP clients such as Codex, Claude Desktop, or DeepSeek Harness|`gxw
+> L44: Launch `GXWorks-Agent-Launcher.exe` from the Full package and select a port. Configure a model under **Settings → M
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `d66deef0e8a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7faa514de24c` · [字段定义](../../DATASET.md)*

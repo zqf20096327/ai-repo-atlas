@@ -2,9 +2,9 @@
 
 ⭐ 178 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 用户的错峰任务队列插件：闲时排任务，谷时自动跑**
+**给 dsh 用户做离峰定时批量执行任务并生成报告的插件**
 
-lowtide 是 DeepSeek Harness (dsh) 的插件，解决白天随手记下的 agent 任务等待与高峰计费问题：任务入队后经人工放行（L1/L2/L3 三档自主级别），在设定的低谷价格时间窗自动执行，次日产出报告供审阅。提供 single/iterative/sampling/review 四种执行策略、按 workspace 划分的沙箱与文件锁、五道 preflight 检查与每日预算限制，宿主侧为 Node.js Cordis 服务，浏览器侧为 React，同一构建产物覆盖桌面与 web。安装需先具备 dsh 与可用的模型接入。
+DeepSeek Harness (dsh) 的插件：用户随时把任务放入队列，经人工放行后在设定的低价时段自动执行，次日查看报告。提供 single/iterative/sampling/review 四种执行策略、三级自治等级（逐任务/批量/全自动）、workspace 沙箱与文件锁、每日预算、价格账本；宿主端为 Node.js，界面端为 React，一次构建同时服务桌面与 Web。运行前提为 Node 22/24 与 pnpm。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ lowtide 是 DeepSeek Harness (dsh) 的插件，解决白天随手记下的 agent
 
 ## 能力要点
 
-- 四种执行策略：single、iterative、sampling（2-5 候选并列）、review（独立会话批判性审查）
-- 三档自主级别：逐任务确认 / 批量放行 / 全自动，所有任务默认需人工放行
-- 五道 preflight 检查（workspace 存在、git HEAD、文件 sha256 锁、时间窗、预算）与沙箱执行
-- 同一构建产物同时服务 dsh 桌面端与 web 端，并提供 API 提交任务
+- 四种执行策略（单次/迭代/采样/评审）与三级自治等级
+- 人工放行机制：任务须由用户确认才能进入运行队列
+- 五道 preflight 门（workspace 存在、git HEAD、文件锁 sha256、时间窗、预算）
+- 168 个单元测试与 10 个端到端测试，CI 覆盖 ubuntu/windows × node 22/24
 
 ## 适用场景
 
-- 下班前排好明天的重构、周报等任务，早上看报告验收
-- 周末全天低谷价批量跑依赖清理、补测试等杂务
-- 在常驻服务器上以全自动模式按计划执行提交的任务
-- 高峰时段想到新任务时一键改为谷时执行并保留草稿
+- 下班前把待办任务排队，离峰时段自动运行，早上看报告
+- 写作用采样策略一次产出多个候选自行挑选
+- 常驻服务器上通过 API 远程提交任务并全自动执行
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: lowtide is a plugin for DeepSeek Harness (dsh). The problem it solves is plain and perfectly natural:
 > L118: **The Cordis microkernel.** dsh runs on the Cordis microkernel plugin ecosystem: every capability is a plugin, and
-> L130: **One-line install (prebuilt):** `dsh plugin --profile web add https://github.com/KelaoHu/dsh-lowtide/releases/lat
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f2ad06d7bfe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c2eef9a35b03` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Whq02/MercuryCLI
 
-⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
 
-**终端原生的 AI 编码 agent 运行环境，含调试与多模型**
+**终端内运行 AI 编码代理的运行环境，管理多提供商模型与会话**
 
-面向开发者在其自有 git 仓库中运行 AI 编码 agent 的终端环境：agent 可读取与修改文件、执行 shell 命令、单步运行测试与调试器并检查结果。支持同时登录 85 个模型供应商并在会话中切换模型，可并行运行多个会话、跨供应商委派 crewmate，会话间通过 handoff 笔记传递上下文。内置 LSP、57 语言 tree-sitter 结构化搜索/改写、DAP 调试、混合 RAG 项目记忆（本地 BGE 嵌入+BM25）与 headless JSON-RPC 自动化接口。发布档自带 Node 与 ripgrep，仅要求单独安装 git。
+Mercury CLI 是一个运行于终端的 AI 编码代理环境，可在用户自己的 git 仓库中读取/编辑文件、执行 shell 命令、运行测试与调试器。用户自选模型提供商与模型并设定代理权限；支持跨提供商的并行会话与 crewmate 委派（基于 git worktree 隔离）、Mneme 混合 RAG 项目记忆（BGE 嵌入 + BM25）、57 语言 tree-sitter 结构化搜索与改写、DAP 调试、无密钥 WebSearch、本地 Whisper 语音输入。安装方式含脚本安装、brew、npm 及 Windows 免安装压缩包；安装脚本按来源做匿名计数。Apache-2.0 许可，附带 TypeScript/Python SDK。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 85 个模型供应商登录与 /model、/localsetup、/llmhost 切换托管
-- LSP 导航、57 语言 tree-sitter 结构化搜索与改写、DAP 调试器
-- Mneme 混合 RAG 项目记忆：本地 BGE 嵌入+BM25+会话 handoff
-- 并行会话、git worktree 隔离的跨供应商 crewmate 委派
+- 24 个模型提供商系列可同时登录，聊天中切换模型
+- 并行会话与跨提供商 crewmate 委派（git worktree + 文件租约）
+- Mneme 混合 RAG 项目记忆：118 MB 本地 BGE 嵌入 + BM25 + 引用追踪
+- 57 语言 AST 搜索改写、LSP 导航与 DAP 调试器步进
 
 ## 适用场景
 
-- 在自己的 git 仓库里让 agent 读写代码、跑测试并调试
-- 同时接入多家模型供应商并在会话中切换模型
-- 用 Ollama/vLLM 等本地推理后端运行编码 agent
-- 通过 headless CLI 与 SDK 把 agent 集成进自动化流程
+- 在自己的 git 仓库中让 AI 代理读改代码、跑测试和调试
+- 同时接入多个模型提供商并在会话中切换
+- 并行开多个会话并把任务委派给不同提供商的代理
+- 通过 headless 命令或 JSON-RPC 把代理接入自动化流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  A terminal-native environment for AI coding agents in your own git repos (macOS, Linux, Windows).
-> L62: - **85 model providers, `/llmhost` and `/localsetup`:** keep all 85 providers signed in at once, 24 provider famili
+> L38: An agent reads and edits files, runs shell commands, steps through tests and debuggers and checks the results. You 
+> L62: - **Model providers, `/llmhost` and `/localsetup`:** keep every provider signed in at once: 24 provider families (O
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c11092597adf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `59dae06896db` · [字段定义](../../DATASET.md)*

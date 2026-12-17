@@ -2,9 +2,9 @@
 
 ⭐ 70 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/wangyuchen5110/opencodeplugginprogram) · [官网](https://github.com/marketplace/actions/skills-doctor) · 个人维护 · 中文 README
 
-**审计 agent skills 隐藏 token 成本的本地 CLI 工具**
+**审计 agent 技能隐藏 token 成本并给出削减计划的本地 CLI 工具**
 
-skills-doctor 测量每个 agent skill 在每步注入系统提示的 token 开销：统计 shadowed 重复、目录冲突、超长描述、失效引用与无效 frontmatter，并给出裁剪计划（保留路由句、优先隐藏冗余 skill）。以 CLI、OpenCode 插件、MCP server 与 GitHub Action 形式提供；plan 为纯计算，无 LLM 调用，100% 本地运行，无遥测。支持从 OpenCode、Claude Code、Grok、Cursor 等多个 skill root 自动发现。
+面向使用 agent skills 的开发者：测量每个技能的 description 在每步注入系统提示造成的 token 开销，检测预算超支、被遮蔽的重复定义、失效引用、无效 frontmatter 等问题，并生成保留路由句、优先隐藏冗余技能的削减计划。单遍运行、结果确定，可在 CI diff。以 CLI、OpenCode 插件（1.x/2.x/Desktop）、MCP 服务器、GitHub Action 四种形态提供；100% 本地运行，无遥测、无账户、无上传，需 Node ≥ 20，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ skills-doctor 测量每个 agent skill 在每步注入系统提示的 token 开�
 
 ## 能力要点
 
-- 量化每步注入的 description token 成本并输出裁剪计划（预算默认 1200 tokens/step）
-- fix 仅将 shadowed 定义移入可逆的归档目录，不改动生效 skill
-- 同一输入产出确定性结果，报告可在 CI 中 diff
-- CLI / OpenCode 插件 / MCP server / GitHub Action 四种使用形态
+- 量化每步技能描述 token 成本并给出削减计划
+- 检测 shadowed 重复、目录冲突、失效引用与无效 frontmatter
+- CLI、OpenCode 插件、MCP 服务器、GitHub Action 多形态运行
+- 100% 本地运行，无遥测，报告确定性可 diff
 
 ## 适用场景
 
-- 在 CI 中检查 skill 预算超标或失效引用并使构建失败
-- 为 OpenCode/Claude Code 等多个 agent 清点 skill 来源与优先级
-- 多个 skill 定义冲突时找出实际生效的那个并归档冗余项
+- 装了大量 agent 技能后想知道每步多花了多少 token
+- 在 CI 中对技能定义做 lint 与预算门禁
+- 清理多个 agent 工具下重复或失效的技能条目
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 工程效率
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L29: `skills-doctor` measures the exact cost, shows which definition actually wins, and gives you a concrete plan to cut
-> L44: |**Update**|sync skills from HTTP catalogs with a lockfile, drift detection and `--prune`|
-> L46: |**Run it**|CLI · OpenCode plugin (1.x/2.x/Desktop) · MCP server · DeepSeek Harness skill|
+> L26: Every agent skill with a `description` is injected into the system prompt on **every single step**. On a real machi
+> L41: |**Find**|token budget, shadowed duplicates, flat/dir collisions, long descriptions, oversized bodies, broken refer
+> L45: |**Run it**|CLI · OpenCode plugin (1.x/2.x/Desktop) · MCP server · DeepSeek Harness skill|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `193bb3dd55c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0d5465d80284` · [字段定义](../../DATASET.md)*

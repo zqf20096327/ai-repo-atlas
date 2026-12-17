@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
-**合成数据与 RL 训练工厂：生成任务、跑 agent、评测并回喂训练**
+**合成数据与 Agent 训练评估的工厂式工作区**
 
-一个合成数据实验场，按八个分区组织：深度研究任务生成、BenchFlow agentic 评测、共享 agent 循环库、搜索工具 HTTP 服务、slime RL 训练配方、LoRA+PEFT SFT 配方、Delulu 编排器与基础设施平台。主干链路为 datagen → eval → RL training，共享 libs/dr_agent。Delulu 是 Discord 机器人，把 Claude Code 任务派发到 Modal 临时沙箱执行，会话状态持久在 Modal Volume 上，机器人本体极轻量、仅需 Python+Docker 宿主。README 详述 Delulu 与 LoRA-Instruct 两个分区的部署步骤。
+该仓库定位为合成数据的 playground：生成深度研究任务（tools/datagen）、通过 agent 运行任务、对轨迹打分，并将信号回灌训练（RL/SFT）。全仓按八个分区组织，覆盖任务生成、BenchFlow 评估、共享 agent 循环库、搜索工具服务、LoRA/RL 训练配方、编排器与基础设施。README 主要展开 Delulu 部分：一个 Discord bot，将 Claude Code 任务派发到 Modal 一次性沙箱执行，会话可跨沙箱续接；bot 本身约 50MB 内存，仅在可运行 Docker 的主机上运行。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 合成任务生成→评测→RL 训练的闭环主干链路
-- Delulu：Discord 机器人派发 Claude Code 到 Modal 临时沙箱，支持 --continue 会话续接
-- OAuth 凭证仅存于 Modal Secret 与 Volume，宿主机不落盘
-- 含 LoRA+PEFT SFT 与 slime RL 两种训练配方
+- 八分区结构：任务生成、评估、agent 循环、工具服务、RL/SFT 训练、编排、基础设施
+- Delulu bot 将 Claude Code 派发到 Modal 一次性沙箱，凭据与会话状态持久化在 Modal Volume
+- 线程内回复通过 claude --continue 自动续接同一会话
+- bot 进程约 50MB 内存，Claude Code 执行全部在沙箱内完成
 
 ## 适用场景
 
-- 搭建深度研究任务的合成数据生成与 agent 评测流水线
-- 通过 Discord 让 Claude Code 在隔离沙箱中执行任务并续接会话
-- 在消费级流程中对开源模型做 LoRA 指令微调实验
+- 在 Discord 中通过 @机器人派发 Claude Code 编码任务并跟踪结果
+- 生成深度研究任务并用于 agent 的 RL/SFT 训练与评估
+- 在低配服务器上托管只需 Python + Docker 的 bot 进程
 
 ## 场景标签
 
-`模型评测` `微调` `强化学习` · 领域:评测与运维
+`编码 Agent` `微调` `强化学习` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: factory for **manufacturing synthetic data to push AI further** — generate tasks,
+> L18: |Task generation|`tools/datagen`|synthetic deep-research task gen|
 > L22: |RL training|`training/rl_deepresearch`|slime RL recipe|
-> L27: The deep-research loop is the spine: `data/datagen` → `eval` → `training/rl_deepresearch`,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `0e67fd2d802f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `06e83e2c0cbe` · [字段定义](../../DATASET.md)*

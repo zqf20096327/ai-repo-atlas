@@ -2,9 +2,9 @@
 
 ⭐ 139 · C# · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/GeiserX/whisper-subs) · [官网](https://geiserx.github.io/whisper-subs/) · 个人维护
 
-**Jellyfin 字幕插件：本地 Whisper 模型为无字幕影片生成字幕**
+**Jellyfin 字幕插件：本地 Whisper 转录生成媒体字幕**
 
-运行在 Jellyfin 内部的插件，扫描媒体库中无字幕的条目，用本地 AI 模型转录音轨生成 .srt 字幕文件，保存在媒体文件旁并即时刷新。默认通过旁置的 akou 服务器运行模型（支持 30 种语言），也可切换为本机 whisper-cli 引擎；英文音轨可译为 24 种欧洲语言（实验性）。支持按需生成请求、夜间批量扫描断点续传、多 worker 分发。Linux 从设置页下载引擎与模型，macOS/Windows 需自行安装 whisper-cli；兼容 Jellyfin 10.11 与 12.1。
+WhisperSubs 是一个 Jellyfin 插件，为媒体库中没有字幕的条目用本地 AI 模型转录音频生成字幕，全部处理留在用户自己的服务器上。字幕按音频语言生成并保存到媒体文件旁，可翻译为英文或从英文音频译出 24 种欧洲语言（实验性）；支持强制字幕、用户点播请求、断点续转、夜间扫描。转录默认经由旁置的 akou 服务器，也可在本机运行 Whisper 引擎或添加远程 worker；GPU 可用（CUDA/Vulkan/ROCm）时使用 GPU。通过 Jellyfin 插件仓库清单安装，兼容 Jellyfin 10.11 与 12.1。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 为无字幕条目在音频原语言生成字幕并即时刷新
-- 支持 CUDA/Vulkan/ROCm GPU 加速
-- 可配置远程 worker 池或托管端点分发转录任务
-- 中断任务从上次时间戳恢复，夜间扫描跳过已检查条目
+- 本地转录生成字幕，媒体不外传第三方云（除非主动配置）
+- 按音频语言生成字幕并可翻译为英文/24 种欧洲语言
+- 转录可分布到自有 worker 或托管端点，支持断点续转
+- Linux 上从设置页下载引擎与模型，GPU 支持 CUDA/Vulkan/ROCm
 
 ## 适用场景
 
-- 家庭媒体服务器自动为缺字幕的影片生成字幕
-- 为外语影片补充英文字幕
-- 对少量外语对白生成强制字幕
+- 给无字幕的本地媒体库自动补齐字幕
+- 家庭服务器上离线转录，媒体文件不出内网
+- 为含少量外语对白的影片生成强制字幕
+- 多语言家庭观影时生成翻译字幕
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L10: **WhisperSubs** is a Jellyfin plugin that writes subtitles for the titles in your library that have none, by transc
 > L21: - The engine and a model download from the settings page on Linux (macOS and Windows servers install `whisper-cli` 
-> L46: A few minutes later the player offers a subtitle track named **WhisperSubs**, and `<title>.<lang>.WhisperSubs.srt` 
+> L22: - One switch swaps the transcription model for Qwen3-ASR 1.7B (experimental), run through CrispASR; detection and E
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b25556fb128d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9cb1fead054d` · [字段定义](../../DATASET.md)*

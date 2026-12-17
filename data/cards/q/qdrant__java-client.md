@@ -4,7 +4,7 @@
 
 **Qdrant 向量数据库的官方 Java 客户端库**
 
-Qdrant 官方维护的 Java 客户端库，通过高层 QdrantClient 封装低层 gRPC 客户端连接 Qdrant 向量搜索引擎，提供集合创建、向量插入、相似度搜索与条件过滤等实用方法，方法均返回 ListenableFuture；支持 TLS 与 API key 认证配置，实现 AutoCloseable。要求 Java 8 及以上，通过 Maven/SBT/Gradle 依赖引入，面向在 Java 应用中接入 Qdrant 的开发者。
+Qdrant 官方提供的 Java 客户端库，封装 gRPC 交互并提供工具方法与构造重载。支持创建客户端（含 TLS 证书验证与 API key 认证）、集合管理（创建集合、设置向量维度与距离度量）、向量插入、相似向量搜索及带过滤条件的搜索，方法返回 ListenableFuture，实现 AutoCloseable。要求 Java 8 及以上，通过 Maven/Gradle/SBT 引入依赖使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Qdrant 官方维护的 Java 客户端库，通过高层 QdrantClient 封装低�
 
 ## 能力要点
 
-- 高层客户端封装低层 gRPC 通道与 Qdrant 交互
-- 集合创建、向量插入、相似度搜索、条件过滤等方法
-- 支持 TLS 证书校验与 API key 认证
-- 方法返回 ListenableFuture，客户端实现 AutoCloseable
+- 官方 Java 客户端，基于底层 gRPC 通信并封装高层接口
+- 支持 TLS 与 API key 认证的客户端配置
+- 支持集合创建、向量插入、相似搜索与条件过滤搜索
+- 提供 Maven/Gradle/SBT 三种依赖引入方式
 
 ## 适用场景
 
-- 在 Java 应用中连接并操作 Qdrant 向量数据库
-- 构建带过滤条件的向量相似度检索
-- 以异步方式执行向量入库与查询
+- 在 Java 应用中接入 Qdrant 进行向量存储与检索
+- 构建语义搜索或相似度匹配服务
+- 管理向量集合并执行带过滤条件的查询
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Qdrant 官方维护的 Java 客户端库，通过高层 QdrantClient 封装低�
 
 ## 证据(README 行号)
 
-> L6:  Java library for the Qdrant vector search engine.
+> L14: # Qdrant Java Client
 > L16: Java client library with handy utility methods and overloads for interfacing with Qdrant.
+> L68: Internally, the high-level client uses a low-level gRPC client to interact with
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `c33b47ed0451` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0770c9f809c8` · [字段定义](../../DATASET.md)*

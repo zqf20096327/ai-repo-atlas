@@ -2,9 +2,9 @@
 
 ⭐ 70 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
 
-**让 AI agent 检查并驱动 Unreal 编辑器的 MCP 插件**
+**把 Unreal 编辑器接入 MCP AI 代理的游戏开发工具**
 
-由 C++ 编辑器插件、.NET sidecar（unreal-mcp-bridge）与 unreal-mcp-cli 组成的 MCP 接入层：AI agent 通过 MCP 协议经云端 ai-game.dev 或本地 gamedev-mcp-server 连接 Unreal Editor，可生成/编译 C++ 与 Blueprint、用 RQL 查改 actor 与资产、执行编辑器 Python、截图自查。要求 UE 5.5–5.8 与 C++ 项目（Fab 预编译版除外），Windows/macOS 有发布测试，Linux x64 仅有构建。支持本地 token 认证与云中继两种模式。
+由 C++ 编辑器插件、.NET sidecar（unreal-mcp-bridge）与 unreal-mcp-cli 组成，通过 MCP 协议把 Unreal Editor 连接给 AI 代理：代理可用自然语言生成/编译 C++、编辑 Blueprint、用 RQL 查询修改 actor 与资产、截屏自查、运行编辑器 Python、操作 Fab。支持云中继（ai-game.dev）或本地自托管 gamedev-mcp-server 两种模式，本地模式可离线运行并支持 token 认证。要求 Unreal Engine 5.5–5.9 Preview 与 C++ 项目，插件随项目编译；CLI 需 Node.js 22.14+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- C++/Blueprint 的编写与编译循环，结构化错误回传给 agent 修复
-- RQL 数据层查改 actor、资产与关卡，配套 rql-schema 与技能文件生成
-- viewport/相机截图供 agent 检查结果，可运行编辑器 Python
-- 云端 ai-game.dev 与本地自托管 MCP server 双模式，CLI 一键配置 agent
+- C++ 与 Blueprint 的生成、编辑、编译闭环，编译诊断带 file/line/severity 回传给代理
+- RQL 数据层统一查询与修改 actor/资产/关卡，自有评测显示工具调用与 token 消耗更少
+- 云（ai-game.dev）与本地自托管 gamedev-mcp-server 双模式，本地可离线与 air-gapped 运行
+- 插件可从任意 plugin 扩展工具、prompts 与 resources，另支持运行时驱动游戏
 
 ## 适用场景
 
-- 用自然语言让 agent 搭建关卡、生成并编译 C++ 类
-- 让 agent 编辑 Blueprint 并自动修复编译错误
-- 离线/内网环境下本地驱动 Unreal 编辑器做 CI 或私有项目开发
+- 让 AI 代理在 Unreal 项目中生成类、修编译错误、搭关卡
+- 用自然语言批量查询/修改场景资产并截屏验证
+- 离线或内网环境下本地运行 MCP 服务器驱动编辑器
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: Unreal MCP — let Claude, Cursor, Copilot or any MCP agent inspect and drive the Unreal Editor
 > L20: **Unreal MCP** (AI Game Developer for Unreal) connects any MCP-aware AI agent to the **Unreal Editor**. Ask in plai
-> L39: ✅ **Cloud or local** — `ai-game.dev` out of the box, or a self-hosted `gamedev-mcp-server`
+> L22:  An AI agent talks MCP to the server; the server relays over SignalR to the unreal-mcp-bridge sidecar, which reache
+> L26: **Status:** latest release (plugin, sidecar and CLI share one version) · Unreal Engine 5.5–5.9 Preview · sidecar bu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b2530fdd821e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2932ce7bb5b0` · [字段定义](../../DATASET.md)*

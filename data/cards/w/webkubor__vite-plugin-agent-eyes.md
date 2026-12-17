@@ -4,7 +4,7 @@
 
 **给 AI agent 提供网站运行时遥测的 Vite 调试插件**
 
-以 Vite 插件形式接入开发环境，为 AI agent 生成结构化的运行时日志、错误信息、API 与代理层日志、页面截图，并在网页右下角提供人类可视化面板。核心机制包括：agentProxy() 记录本地开发中 Set-Cookie/Cookie 代理链路并修正常见 Domain/Secure/SameSite 问题；提交前 Guard 检查设计 token 硬编码与环境文件分叉；截图仅在 CDP 找到唯一匹配项目与路由的页面时生成。运行时日志、面板与截图仅在 dev 环境生效。
+以 Vite 插件形式在 dev 环境采集结构化运行时日志、错误信息、API 与路由记录及页面截图，供 AI agent 读取排查；附带可视化网页面板、CDP 截图（需唯一匹配项目与路由）、agentProxy() 本地 cookie 链路修正，以及提交前 Guard 检查（design token 硬编码、i18n 语言包 key、真实浏览器视觉门禁）。仅 dev 生效，支持 Vite 4–8 与 React/Vue/Svelte/Solid。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 结构化错误、API、交互与代理层日志供 agent 读取
-- agentProxy() 记录并修复本地 HTTP 开发的 cookie 属性问题
-- 按项目与路由匹配标签页的截图（需浏览器开放 CDP）
-- 提交前 Guard 拦截环境文件分叉与硬编码颜色
+- 结构化错误/API/代理日志供 agent 直接读取
+- 按项目与路由唯一匹配的 CDP 页面截图
+- 提交前拦截硬编码颜色、i18n key 缺失
+- 视觉门禁双驱动渲染级拦截，可选串联 vlm ui-review 复核
 
 ## 适用场景
 
-- 让 agent 在本地开发中直接读取结构化日志排查错误
-- 调试本地开发代理链路上的 401/Cookie 问题
-- 提交前检查设计 token 硬编码与环境变量一致性
+- 让 AI agent 依据本地 errors.log 与结构化日志排查前端问题
+- 调试本地开发环境的 cookie/代理链路 401 问题
+- 提交前自动拦截硬编码颜色与语言包缺译
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/前端构建工具链
 
 ## 证据(README 行号)
 
 > L5:  让 AI agent 看见正在运行的网站。运行时错误、接口、路由和页面截图落成可读线索；人打开网页就能看见可视化面板。
-> L46: 启动 `vite dev`，终端会显示项目概况，网页右下角会出现 **Agent Eyes**。已有 Vite 代理想查 cookie 和代理请求时，可以把 target 包成 `agentProxy()`；基础接入不需要代理配置
+> L28: |复现错误后翻散落的 console 和网络请求|结构化错误、API、交互与代理层日志留给 agent 自己读|
+> L33: ## 一分钟接入
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cc83a95e3c65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d14ed2d2a55d` · [字段定义](../../DATASET.md)*

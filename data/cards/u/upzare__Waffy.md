@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
 
-**面向浏览器用户的 AI 助手扩展：摘要、写作、研究与自动化**
+**Chrome 浏览器 AI 助手扩展：网页总结、写作与自动化**
 
-Waffy 是一款 Apache 2.0 许可的开源 Chrome/Chromium 浏览器扩展，提供网页摘要与聊天、跨标签研究、页面内草拟改写、偏好记忆、可复用 Agent Skills（SKILL.md 导入）、MCP 服务器工具调用，以及基于截图定位元素的任务自动化。模型接入支持浏览器内置 AI、本地服务器（Ollama/LM Studio）或自带 API key 的云厂商，并按 Base/Search/Research/Planning/Execution 等阶段分别配置模型。可从 Chrome Web Store 安装或用 Bun 从源码构建；默认开启匿名使用统计，可在设置中关闭。
+面向 Chrome 及兼容 Chromium 浏览器的开源 AI 助手扩展：提供网页摘要与多标签页研究、页面内文本起草与改写、浏览器自动化（基于截图定位元素执行点击/输入/切标签）、可复用 Agent Skills（导入 SKILL.md）以及 MCP 服务器工具调用。安装时内置一个本地 ARM64 Debian 虚拟机（/computer 模式），可运行命令、共享文件夹。模型来源支持浏览器内置 AI、本地服务器（Ollama/LM Studio）或自备 API key 的云服务商；聊天、计划、执行等阶段可分别配置模型。隐私部分声明密钥与记忆本地存储，默认开启匿名使用统计。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Waffy 是一款 Apache 2.0 许可的开源 Chrome/Chromium 浏览器扩展，提
 
 ## 能力要点
 
-- 支持 SKILL.md 格式的可复用 Agent Skills 导入与调用
-- 内置 MCP 客户端，可接入 Streamable HTTP 端点（None/Bearer/OAuth 认证）
-- 七个阶段分别配置模型，本地端点与云厂商均可
-- 自动化任务通过截图定位页面元素执行点击、输入、滚动等操作
+- 支持 Chat/Automate/Computer 三种模式（/chat、/automate、/computer 切换）
+- 内置 MCP 客户端，可接入 Streamable HTTP 端点并调用其工具
+- 自动化按阶段（Chat/Planning/Execution/Output 等）分别配置模型
+- 内置本地 ARM64 Debian 虚拟机与离线记忆嵌入模型 all-MiniLM-L6-v2
 
 ## 适用场景
 
-- 总结当前网页并对多个打开的标签页做跨页研究
-- 在页面输入框中直接草拟回复、修正语法、调整语气
-- 通过 /automate 让助手代填表单、点击流程、切换标签
-- 接入 MCP 服务器在聊天中查询文档或更新其他应用记录
+- 总结当前页面或跨多个打开的标签页做资料研究
+- 在页面输入框中直接让 AI 起草或改写回复
+- 让 AI 自动填写表单、走完多步网页流程
+- 在浏览器内的虚拟机里让 AI 克隆仓库、装依赖、跑测试
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `AI 写作` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: **Waffy** is a free, open-source AI browser assistant for Chrome and compatible Chromium browsers. Use it to summari
-> L74: ## Supported providers
-> L160: Yes. The extension is free under Apache 2.0. Cloud providers may charge for API usage.
+> L91: ## Supported providers
+> L60: Waffy plans the task and uses screenshots to locate page elements. It can click, type, drag, scroll, choose dropdow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `291e33f4cdef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cb91acf8c423` · [字段定义](../../DATASET.md)*

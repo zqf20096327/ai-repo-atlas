@@ -2,9 +2,9 @@
 
 ⭐ 134 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/willdady/platypus) · [官网](https://platypus.chat) · 组织维护
 
-**给团队在自有基础设施上自托管全天候运行的多租户 AI Agent 平台**
+**自托管 AI Agent 平台：团队在自有设施运行全天候 Agent**
 
-开源全栈 AI Agent 平台：用户自带模型（托管、代理或本地硬件），平台提供 Agent 编排（模型、指令、工具、可复用 Skills、子 Agent）、MCP 数据源连接、A2A 协议对外暴露端点、隔离沙箱、记忆提取注入、看板、Artifacts、定时/事件触发器和 Webhook 通知。按组织/工作区做多租户隔离，Blueprint 可一步搭建新团队工作区。MIT 许可，通过 Docker Compose 脚本一键部署，需 Linux/macOS（Windows 用 WSL）加 Docker；无 SSO/OIDC/SAML，登录为邮箱密码。
+开源全栈应用（TypeScript monorepo，MIT 许可），用于构建会推理、调用工具、在服务端持续运行的 AI Agent。用户自带模型（托管、代理或本地硬件），平台提供 Agent/Skill/子 Agent 体系、内置工具集、MCP 连接、A2A 端点、每工作区隔离的沙箱、后台记忆抽取、看板、Artifacts、触发器与多租户边界。通过 Docker 安装脚本或 clone 部署，需 Linux/macOS/WSL 与 Docker Compose v2；登录仅邮箱密码，无 SSO。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Agent 定义一次，含模型/指令/工具/Skills/子 Agent，按需委托
-- 触发器按 cron、一次性或工作区事件在服务端持续运行 Agent
-- MCP 与 A2A 协议支持，插件 SDK 可扩展工具/沙箱/搜索后端
-- Provider 无关：OpenAI、Anthropic、Google、Bedrock、OpenRouter 及 Ollama/vLLM/OpenAI 兼容端点
+- Agents/Skills/子 Agent：一次配置模型与工具，按需加载技能并委托
+- MCP 一级支持与 A2A 端点：每个客户端令牌，对话保留为普通 Chat
+- Triggers 按 cron、一次性或工作区事件在服务端运行 Agent
+- 插件 SDK 在不 fork 前提下扩展工具集、沙箱与搜索后端
 
 ## 适用场景
 
-- 团队在内部基础设施上部署 AI Agent，数据不出内网
-- 让 Agent 定时或按看板事件自动执行任务并产出通知/Webhook
-- 为外部 Agent 或聊天平台通过 A2A 协议开放自有 Agent
+- 内网数据不出基础设施的团队 Agent 部署
+- 让 Agent 定时或响应看板事件持续工作
+- 通过 A2A 协议把 Agent 暴露给外部代理与聊天平台
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Platypus is an open-source, full-stack application for building AI Agents that reason, use tools, and keep working 
-> L42: - **🌐 Provider Agnostic:** Powered by the Vercel AI SDK — OpenAI, Anthropic, Google, Bedrock, and OpenRouter, plus 
+> L44: - **🌐 Provider Agnostic:** Powered by the Vercel AI SDK — OpenAI, Anthropic, Google, Bedrock, and OpenRouter, plus 
+> L85: - **`apps/frontend`**: A responsive web interface built with Next.js, ShadCN, and Tailwind. It uses the AI SDK for 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2487bebec7bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eff173225d94` · [字段定义](../../DATASET.md)*

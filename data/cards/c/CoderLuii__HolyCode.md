@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyCode) · [官网](https://holycode.cloud) · 个人维护
 
-**预装 OpenCode 与 50+ 开发工具的 AI 编码容器工作站**
+**预装 OpenCode 与开发工具链的 AI 编码工作区容器镜像**
 
-将 OpenCode（AI 编码 agent）及其完整运行环境打包进一个 Docker 容器：内置 50+ 开发工具、两个语言运行时、沙箱化 headless 浏览器栈（Chromium+Xvfb）、进程守护与 bind mount 状态持久化，跨机器重建后恢复会话与配置。支持 10+ 模型提供商（可配 API key 或 Claude 订阅认证），可选启用 Paperclip agent 看板（端口 3100）管理多 agent 任务。提供 amd64/arm64 镜像、docker compose 快速启动及托管云版本。
+将 OpenCode（带 Web UI 的 AI 编码 agent）封装进一个 Docker 容器，开箱即含 50+ 开发工具、两种语言运行时、沙箱化 headless 浏览器栈（Chromium + Xvfb）、进程守护，以及可选的 Paperclip agent 看板（3100 端口）。所有配置、会话、MCP 设置通过 bind mount 持久化于容器外，重建或迁移后状态可恢复。支持 Claude 订阅认证插件（无需单独 API key）。提供 amd64/arm64 镜像与托管版 HolyCode Cloud；Chromium 有版本与安全加固要求。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 单容器集成 OpenCode、50+ 开发工具与沙箱 headless 浏览器
-- bind mount 持久化会话/配置/MCP/插件，跨机器与重建可恢复
-- Claude Auth 插件复用现有 Claude Max/Pro 订阅，无需单独 API key
-- 可选 Paperclip agent 看板，管理 OpenCode-backed workers
+- 单容器封装 OpenCode + 50+ 开发工具 + headless 浏览器栈
+- bind mount 持久化设置、会话与插件，跨机器迁移状态
+- 10+ AI provider 接入，含 Claude 订阅认证插件
+- 可选 Paperclip agent 看板管理多 worker
 
 ## 适用场景
 
-- 快速在任意服务器上获得开箱即用的 AI 编码环境
-- 多台机器间保持一致的开发环境与会话状态
-- 通过 agent 看板并行管理多个编码任务
+- 在任意机器上 docker compose up 一键恢复完整 AI 编码环境
+- 通过浏览器 Web UI 使用 AI 编码 agent 写代码
+- 用 Paperclip 看板管理多个 OpenCode 后台的 agent 任务
+- 在 arm64 服务器上部署 AI 编码工作区
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4dd7e934e4ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `73e95cadb78f` · [字段定义](../../DATASET.md)*

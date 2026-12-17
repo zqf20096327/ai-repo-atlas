@@ -2,9 +2,9 @@
 
 ⭐ 70 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
 
-**让 Claude/Cursor 等助手用自然语言搭建 TouchDesigner 节点网络的 MCP server**
+**给 TouchDesigner 用户的 MCP 服务器，用自然语言生成节点网络**
 
-一个面向 TouchDesigner 的 Model Context Protocol 服务器：用户向 MCP 兼容的 AI 助手（Claude Desktop、Claude Code、Codex、Cursor）描述视觉效果，AI 通过内嵌的 629 个操作符与 68 个 Python 类参考知识库生成节点网络，经 create→verify→preview 循环自检并返回预览图。提供 509 个工具，覆盖音频响应、生成艺术、粒子、3D、反馈等系统，支持 OSC/MIDI/DMX/NDI 外部控制；通过运行在 TouchDesigner 内的 bridge（端口 9980）实际驱动节点创建，bridge 可执行任意 Python，需注意网络安全配置。
+tdmcp 是面向 TouchDesigner 的 Model Context Protocol 服务器，由三部分组成：MCP 服务器（Node 程序，提供 514 个工具与内嵌的 629 个 operator、68 个 Python 类的知识库）、运行在 TouchDesigner 内部的 bridge（监听 9980 端口，实际创建/连接/检查/预览节点）以及用户的 AI 助手。工作流程为 create→verify→preview 循环，生成的网络自动排布为左到右布局。安装方式包括 Claude Desktop 的 .mcpb 一键扩展与 git clone 源码构建（Node 22+）。面向艺术家/音乐人与开发者两类读者提供文档。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 内嵌 629 个操作符、68 个 Python 类的 TouchDesigner 知识库
-- create→verify→preview 循环，AI 自检并预览生成的网络
-- 509 个工具，含 OSC/MIDI/DMX/NDI 外部 IO 与控制面板生成
-- 可选本地 Creative RAG（Ollama）供 AI 检索灵感素材
+- 内嵌 629 个 operator、68 个 Python 类的 TouchDesigner 参考知识库
+- 514 个工具，含 create_feedback_network/create_audio_reactive 等一键生成器
+- bridge 在 TouchDesigner 内真实创建节点并以缩略图预览，create→verify→preview 自检循环
+- 支持 OSC/MIDI/DMX/NDI 外部 IO 与控制面板、预设
 
 ## 适用场景
 
-- 用自然语言生成音频响应、粒子、反馈隧道等实时视觉网络
-- 艺术家无需手写节点即可快速搭建可玩的可视化系统
-- 开发者通过 CLI 与 REST API 自动化 TouchDesigner 工程
+- 用自然语言让 AI 搭建音频反应、生成艺术、粒子或反馈类节点网络
+- 为视觉演出实时调节控制面板旋钮并映射到 MIDI/DMX 控制器
+- 让 AI 检查并修复 TouchDesigner 网络中的错误
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: **tdmcp is a Model Context Protocol (MCP) server
-> L60: 2. **The tdmcp server** — a small Node program that gives the AI a set of
+> L12: **tdmcp is a Model Context Protocol (MCP) server
+> L28: - **Real execution** — a small **bridge** running inside TouchDesigner that
+> L62: 2. **The tdmcp server** — a small Node program that gives the AI a set of
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4e665efb96da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `09e00fe33523` · [字段定义](../../DATASET.md)*

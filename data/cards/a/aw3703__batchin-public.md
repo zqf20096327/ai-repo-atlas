@@ -1,10 +1,10 @@
 # aw3703/batchin-public
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 组织维护 · 中文 README
 
-**面向 AI Agent 的推理网关与可验证控制面，降低尾延迟与故障**
+**面向 agent 开发者的可验证开源模型 API 网关**
 
-BatchIn 定位为 AI 推理控制面/网关：通过双路对冲分发在 P90 TTFT 超阈值时并发竞速主路由与备用集群，提供流式输出指纹审计的防伪造检查器、零额外 token 的截断 JSON AST 自动修复，以及基于 Ed25519 签名并锚定 Base Sepolia L2 的执行回执（VaaS）。支持 HTTP 402 微支付与 ERC-8004 结算。兼容 OpenAI SDK/Vercel AI SDK 调用，提供 FastMCP 工具接入 Cursor 与 Claude Desktop，Docker Compose 本地部署，Apache 2.0 许可。
+BatchIn 是一个以开源前沿模型为主的 USD 计费 API 网关，同时兼容 OpenAI（/v1/chat/completions、/v1/responses）与 Anthropic（/v1/messages）双协议，供使用 Claude Code、Cursor 等 coding agent 的开发者通过改 BASE_URL 方式接入。每次计费执行生成 Ed25519 签名的 VaaS 回执，可经网页或 vaas-sdk 离线验证；另含 AltData 物理世界基准（v0.2-dev 预览）。monorepo 提供 TS/Python SDK、Vercel AI SDK provider、MCP server、CLI 与回执验证包，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@ BatchIn 定位为 AI 推理控制面/网关：通过双路对冲分发在 P90 TT
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Hedged Dual-Dispatch 双路竞速路由与 504 超时治理
-- 零额外 token 的流式 JSON AST 自动修复
-- Ed25519 签名回执锚定 Base Sepolia L2 的可验证审计（VaaS）
-- OpenAI SDK 兼容 drop-in 与 FastMCP 工具接入
+- OpenAI 与 Anthropic 双协议兼容，改环境变量即可接入，无需改 SDK
+- 每次计费执行生成 Ed25519 签名的 VaaS 执行回执，可离线验证
+- monorepo 提供 TS/Python SDK、Vercel AI SDK provider、MCP server 与 CLI
+- AltData 物理世界基准套件用于检测静默量化与模型降级
 
 ## 适用场景
 
-- 给自主 Agent 集群提供低尾延迟的多模型路由
-- 对上游供应商输出做防伪造/降级审计
-- 需要可验证执行回执的企业 AI 审计场景
+- 给 Claude Code/Cursor 等 agent 工具换一个统一计费的模型网关
+- 需要为每次模型调用获取可验证签名的执行回执
+- 通过一套 API 同时访问多家开源前沿模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: ### High-Availability AI Inference Control Plane, Hedged Multi-Model Gateway & Verifiable Agent Infrastructure.
-> L30: **BatchIn** solves this through a unified, evidence-driven control plane:
+> L22: Coding agents (**Claude Code**, **Cline**, **Roo Code**, **Cursor**, **OpenHands**) burn millions of tokens on long
+> L26: - **Verifiable AI as a Service (VaaS)**: Every billable execution emits a cryptographically signed **RFC 8032 Ed255
+> L75: |Vercel AI SDK Provider|`packages/ai-sdk`|Drop-in provider for Vercel AI SDK|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `63d3fd12c66b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8a1597a0262f` · [字段定义](../../DATASET.md)*

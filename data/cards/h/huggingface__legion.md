@@ -2,9 +2,9 @@
 
 ⭐ 144 · Python · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
-**在容器中运行协作 agent 团队，执行 Harbor 任务并汇报进度**
+**多 agent 协同集群编排器：在容器中运行协作 agent 团队**
 
-Legion 是一个多 agent 协作编排 CLI：在 Harbor 任务上运行多角色 agent 团队，每个 agent 在各自容器中工作，通过消息板共享发现并使用共享服务；控制器负责启动 agent、维持会话、跟踪状态与健康度，并汇报进度与模型用量。可在笔记本、Hugging Face Jobs 或 Slurm 上运行；模型接入支持 Hugging Face Inference Providers 或自备 OpenAI 兼容端点；每个角色可运行 Pi、Codex、Claude Code 或 Antigravity 等 harness；工具以 Python 函数形式添加。项目处于早期阶段，CLI、spec 格式与 API 可能无弃用期直接破坏性变更，建议固定 commit。
+Legion 在 Harbor 任务上运行协作式 agent 集群：每个 agent 在独立容器中运行，通过消息板共享发现、使用共享服务；控制器负责启动 agent、维护会话、报告进度与模型用量。可从笔记本、Hugging Face Jobs 或 Slurm 运行，模型接入 HF Inference Providers 或 OpenAI 兼容端点，工具以 Python 函数形式添加，每个角色运行 Pi、Codex、Claude Code 或 Antigravity 等 harness。需 Python 3.12+、uv、Git，任务容器依赖 Rootless Podman 或 Docker Compose。README 声明项目处于早期阶段，CLI 与 API 可能在无弃用期的情况下破坏性变更。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Legion 是一个多 agent 协作编排 CLI：在 Harbor 任务上运行多角色
 
 ## 能力要点
 
-- 多 agent 容器化协作，含消息板与共享服务机制
-- 支持本地、Hugging Face Jobs 与 Slurm 三种执行方式
-- 通过 spec 配置模型端点、任务、agent 数量与指令
-- 以 Python 函数添加自定义工具并打包注入 agent
+- 每个 agent 运行在独立容器中，通过消息板共享发现
+- 支持笔记本、Hugging Face Jobs、Slurm 三种运行方式
+- 工具以 Python 函数添加，经 spec 配置 agent 数量、模型端点与角色
+- 支持导出运行结果，在 Harbor viewer 浏览 prompt 与轨迹
 
 ## 适用场景
 
-- 在 45 个 AgentEscapeBench 房间上做串行/并行/团队评估
-- 多 agent 通过共享仓库协作构建 Python 聊天机器人
-- 将 Harbor 任务发布为 HF 数据集并直接编入团队 spec
-- 用 Slurm 集群 profile 批量执行带矩阵覆盖的 sweep
+- 让多个 agent 分角色协作完成共享仓库中的编程任务
+- 在 Slurm 集群或 HF Jobs 上批量运行 agent 评测试验
+- 自建 Harbor 任务数据集并按 spec 选择任务运行集群
 
 ## 场景标签
 
@@ -38,7 +37,7 @@ Legion 是一个多 agent 协作编排 CLI：在 Harbor 任务上运行多角色
 
 ## 证据(README 行号)
 
-> L5: Run collaborating teams of agents on Harbor tasks. Each agent works in its own
+> L5: Run collaborating swarms of agents on Harbor tasks. Each agent works in its own
 > L21: Legion coordinates Harbor agent trials, task environments, inference, and shared resources; the controller tracks s
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `89102247ed57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b9801ac4d867` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 127 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
 
-**可启动 USB 上的离线隐私 AI 桌面系统**
+**可启动 Debian 12 live USB：本地离线运行 Ollama + Open WebUI 的隐私 AI 桌面**
 
-基于 Debian 12 live-build 构建的完整可启动 live USB 操作系统，内置 Ollama 本地推理（默认预置 llama3.2:1b 模型）与 Open WebUI 聊天界面，用户无需网络即可在任意 x86_64/ARM64 主机上运行本地 AI 助手。系统集成 MAC 伪装、UFW 防火墙、Tor 可选路由，全内存运行、不挂载宿主硬盘，关机即清除全部状态。ISO 镜像 8–9 GB，v0.1.0 尚未发布预构建镜像，需从源码用 Docker 构建。
+基于 Debian 12 live-build 构建的整套可启动 live USB 操作系统：内置 Ollama（仅 CPU 推理，GPU 库被剥离）与 Open WebUI 聊天界面，预置 llama3.2:1b 模型实现首启离线可用；附带 Sway 桌面、Firefox ESR、MAC 随机化、UFW 防火墙与可选 Tor。默认易失运行，写入仅存于 RAM，不挂载宿主硬盘，关机即清空；可选 LUKS2 加密持久化在 v0.1.0 中未包含。预构建 ISO 暂不可下载，需通过 Dockerfile.build 从源码构建（每镜像 8-10 GB）。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 USB 启动的完整桌面系统，运行完全在内存中，宿主硬盘不被挂载
-- 内置 Ollama 本地推理与 Open WebUI 聊天界面，支持任意 GGUF 兼容模型
-- 隐私加固：MAC 伪装、UFW 防火墙、Tor 透明代理（可选）
-- 附带 whisper.cpp、Electrum 钱包、GnuPG/LUKS 加密等工具
+- 通过 Ollama 本地运行任意 GGUF 兼容模型（Llama 3.1/Mistral/Phi-3/Gemma/Qwen/DeepSeek 等），无云依赖
+- 易失设计：状态存于 RAM，关机清除，宿主硬盘默认不挂载，可选 toram 全内存运行
+- 隐私层：MAC 欺骗、UFW 入站拒绝、Wi-Fi MAC 随机化、Tor 透明代理（opt-in）
+- 内置 whisper.cpp、Electrum 离线钱包、GnuPG/LUKS 等工具集
 
 ## 适用场景
 
-- 在不可信的公用电脑上临时使用本地 AI 而不留痕迹
-- 完全离线环境下进行 LLM 对话
-- 对云 AI 服务数据收集有顾虑的隐私敏感场景
-- 需要可携带、即插即用的 AI 工作站
+- 在公用或借用电脑上通过 USB 启动私有离线 AI 助手，不留痕迹
+- 无网络环境下进行本地 LLM 对话
+- 需要 MAC 随机化与 Tor 路由的匿名上网与 AI 使用环境
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L64: PAI is a **bootable live USB operating system** built on Debian 12 that gives you a private, portable AI workstatio
-> L66: - **An offline AI assistant** running locally via Ollama — no cloud, no API keys, no data leaving your machine
-> L200: The AI runs **entirely on-device** using Ollama. No tokens, no API keys, no cloud dependencies.
+> L3: PAI is a bootable Debian 12 live USB operating system that runs Ollama and Open WebUI locally, so you can chat with 
+> L65: - **An offline AI assistant** running locally via Ollama: no cloud, no API keys, no data leaving your machine
+> L199: The AI runs **entirely on-device** using Ollama. No tokens, no API keys, no cloud dependencies.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `db80de38b7aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `598f7c9a3cbc` · [字段定义](../../DATASET.md)*

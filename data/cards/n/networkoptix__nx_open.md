@@ -2,9 +2,9 @@
 
 ⭐ 85 · C++ · 推送 2026-12-16 · [GitHub](https://github.com/networkoptix/nx_open) · [官网](https://networkoptix.com) · 组织维护
 
-**Nx 视频管理平台桌面客户端的开源组件，可自行构建 VMS 桌面端**
+**给 Powered-by-Nx VMS 开发者的开源组件与桌面客户端源码库**
 
-Network Optix 开源的 Meta Platform 组件仓库，包含用于构建 Powered-by-Nx 产品（含 Nx Witness VMS）的源码与规格说明。当前可构建的主要组件是 VMS 桌面客户端，另含可独立使用的 Nx Kit 库。以 MPL 2.0 许可（另有说明的文件除外）。通过 CMake/Ninja/Conan 工具链在 Windows/Linux/macOS 上从源码构建，支持交叉编译与自定义品牌包；客户端只能连接到源码不公开的兼容 VMS Server，兼容性仅在同一 commit 的发布版本间保证。
+Network Optix Meta 平台的开源组件仓库，包含用于构建所有 Powered-by-Nx 产品（含 Nx Witness VMS）的源码与规范；当前可从本仓库构建的主要组件是 VMS Desktop Client，另有可独立使用的 Nx Kit 库。README 覆盖 Windows/Linux/macOS 的构建环境搭建、CMake 构建脚本用法、可执行文件签名、运行方式，以及与 VMS Server 的版本兼容规则；VMS Server 源码未公开，客户端需连接公开发布的兼容 Server。采用 MPL 2.0 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Network Optix 开源的 Meta Platform 组件仓库，包含用于构建 Powered-
 
 ## 能力要点
 
-- 提供 VMS 桌面客户端完整源码，支持 Windows/Linux/macOS 构建与 ARM 交叉编译
-- Nx Kit 库（artifacts/nx_kit/）可独立使用
-- 支持通过 Customization Package 自定义客户端品牌
-- 支持可执行文件签名（Windows）与自动更新机制说明
+- 提供 VMS Desktop Client 的完整构建流程（build.sh/build.bat 脚本 + CMake）
+- 支持 Windows/Linux/macOS 三平台及 ARM 交叉编译
+- 通过 Customization Package 定制客户端品牌
+- 内含可独立使用的 Nx Kit 库
 
 ## 适用场景
 
-- 从源码构建并定制 Nx VMS 桌面客户端
-- 基于 Nx Kit 库开发独立组件
-- 为自有品牌生成定制化 VMS 客户端
+- 从源码构建和定制 Nx VMS 桌面客户端
+- 基于开源组件开发 Powered-by-Nx 产品
+- 为 VMS 客户端做品牌定制与二进制签名
 
 ## 场景标签
 
- · 领域:视频监控/视频管理平台
+ · 领域:视频监控管理平台
 
 ## 证据(README 行号)
 
 > L7: This repository `nx_open` contains **Network Optix Meta Platform open-source components** - the
+> L8: source code and specifications which are used to build all Powered-by-Nx products including Nx
 > L11: Currently, the main VMS component which can be built from this repository is the Desktop Client.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c57249fd9ae5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `fee9b77dc7ae` · [字段定义](../../DATASET.md)*

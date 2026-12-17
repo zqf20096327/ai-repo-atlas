@@ -2,15 +2,15 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
 
-**99 工具的 KiCad 9/10 MCP 服务器与内置 AI 聊天插件，服务 PCB/原理图设计**
+**让 AI Agent 直接操作 KiCad 的 99 工具 MCP 服务与内置聊天面板**
 
-面向 KiCad 9/10 的 MCP 工具集（99 个工具）与可停靠在 PCB/原理图编辑器内的 AI Chat 插件。通过 KiCad IPC API（kicad-python）与 kicad-cli 实现实时在 RAM 中的非破坏性编辑，覆盖布局、布线、差分对、铜皮铺铜、GND 缝合、平面规划（Plan Mode floorplanning）、数据表优先的 MCU 引脚交换与 Cursor 风格的逐条 Accept/Reject 审阅。支持接入 Claude Code、Cursor、OpenAI Codex、Antigravity 等 MCP 客户端，也可独立使用 MCP 服务器。要求 KiCad 9.0/10.0 与 Python 3.10+。
+面向 PCB 与原理图设计的 MCP 工具集：通过 KiCad 9/10 IPC API 提供 99 个工具，覆盖布局、布线、差分对调谐、铺铜、原理图编辑、DRC/ERC 检查与数据手册约束提取，可接入 Claude Code、Cursor、OpenAI Codex 等 MCP 客户端，也可作为 KiCad 内置停靠 AI Chat 面板使用，带逐变更 Accept/Reject 审查与快照回滚。所有编辑在 KiCad RAM 中进行，不直接覆写磁盘文件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 99 个 MCP 工具，纯 KiCad IPC API，零 pcbnew/SWIG 依赖
-- 内置可停靠 AI Chat 面板，PCB 与原理图编辑器自动停靠
-- Plan Mode 整板平面规划与可行性检查
-- Cursor 风格 Accept/Reject 审阅与原理图分阶段写入
-- 可选 Rust A* 与 Dubins 差分对自动布线（KiCadRoutingTools，--with-router 自动安装）
+- 99 个 MCP 工具覆盖布局/布线/铺铜/原理图/审查流程
+- 纯 IPC API 运行（--mcp-only 无 SWIG/pcbnew 依赖）
+- 逐变更 Accept/Reject 审查与原子快照回滚
+- 自动抓取组件数据手册并提取引脚约束
 
 ## 适用场景
 
-- 在 KiCad 中用自然语言驱动的 AI 助手完成布局布线等 PCB 编辑操作
-- 通过 Plan Mode 生成整板平面规划并在执行前审阅
-- 多通道电路铜皮复制与差分对等长绕线
-- 引脚交换与数据表约束自动同步
+- 在 KiCad 中用对话方式移动元件并自动重布线
+- 多通道电路的铜线克隆复制
+- MCU 引脚交换前按数据手册约束核对
+- 整板 floorplan 规划与分阶段执行
 
 ## 场景标签
 
- · 领域:EDA/硬件设计
+ · 领域:EDA/硬件设计工具
 
 ## 证据(README 行号)
 
 > L3: **A 99-tool KiCad 9/10 MCP Engineering Harness + Native Docked `AI Chat` Plugin for PCB & Schematic Editors.**
-> L5: Plug KiCad directly into **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, or any MCP-compatible AI wo
+> L100: You can use the 99-tool MCP server directly inside any MCP client — with or without the docked KiCad plugin.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `75a50ec0285d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `059500809d48` · [字段定义](../../DATASET.md)*

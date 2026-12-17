@@ -2,9 +2,9 @@
 
 ⭐ 75 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
-**为 coding agent 配的调度领班：一句目标拆并行任务线并汇总**
+**为编码 agent 提供目标拆分、并行任务线与可恢复运行记录的编排 CLI**
 
-同一引擎提供 teamlead CLI、MCP 工具与 DeepSeek Harness 插件三种形态：读取工作目录后把目标拆成可并行的子任务，调用本机已登录的 agent 命令（默认 claude，可选 codex/opencode 或自定义命令）执行，进度与产物落盘到 ~/.teamlead/state，进程被杀后可 resume 续跑，结束按工作目录校验产物并合并报告。经 npx 一条命令可接入 Codex/Claude Code 并写入自动调度规则；子 agent 仅支持一层委派，token 用量只能从 claude 与 opencode 的输出读到。
+以 CLI、MCP 服务器和 DeepSeek Harness 插件三种形态分发的编排引擎：读取工作目录后将一个目标拆分为可并行的子任务，调用用户已安装并登录的 agent CLI（默认 claude，可选 codex/opencode，或经 --agent-command 接入任意满足 stdin/stdout 约定的命令）执行，监控每条任务线并在失败时保留原因，最终合并为一份报告。状态落盘于 ~/.teamlead/state，进程被杀死后可从记录的计划继续。要求 Node ≥ 22.15，零运行时依赖，不存储任何密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 目标拆解为并行子任务，默认最多四条同时跑
-- 状态落盘支持断点续跑（status/resume/report/cancel/list）
-- CLI、MCP 六工具与 Claude Code 插件三种接入形态
-- 产物按工作目录校验，找不到即报错
+- 一个目标拆分为并行子任务线并合并为单一报告
+- 状态落盘，进程中断后可 resume 从同一计划继续
+- 内置 claude/codex/opencode 后端，--agent-command 接入任意 agent 命令
+- 同一引擎以 CLI、MCP 服务器（6 个工具）和 Claude Code 插件形式提供
 
 ## 适用场景
 
-- 把一个目标拆给多个 coding agent 会话并行完成
-- 宿主重启后从原计划恢复未完成的任务线
-- 给 Codex/Claude Code 配置保守的自动派活规则
+- 把一个目标分派给多个编码 agent 会话并行执行
+- 宿主重启或进程被杀后从磁盘状态恢复运行
+- 通过 MCP 让 Codex/Claude Code 宿主按自动派发规则调用编排能力
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: 给 Codex、Claude Code 等 coding agent 配一个团队领班：一句目标，拆成并行任务线，跑完验收产物、断点续跑，最后合并成一份报告。
-> L7: 同一个引擎提供 `teamlead` 命令行、MCP 工具和 DeepSeek Harness 插件。你的 agent 负责理解和调用，teamlead 负责调度、执行和留下可恢复的运行记录。
-> L43: 2. 用你机器上已经装好、已经登录的 agent 命令跑子任务（默认 `claude`，也可以 `--backend codex` 或 `--backend opencode`）。
+> L5: A team lead for Codex, Claude Code and other coding agents: one goal becomes parallel task lines, verified artifacts
+> L7: The same engine ships as the `teamlead` CLI, an MCP server and a DeepSeek Harness plugin. Your agent understands and
+> L44: 1. It reads the working directory and splits the goal into subtasks that can run at the same time.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1e7c880205c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0e738bb2087d` · [字段定义](../../DATASET.md)*

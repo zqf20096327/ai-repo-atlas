@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
 
-**给个人用户的开源桌面 AI 助手与 CLI，提供对话、任务执行与本地模型运行**
+**开源桌面 AI Agent 与 CLI：对话完成任务并支持本地模型运行**
 
-同时提供 Electron 桌面 GUI 与独立 CLI 的开源 AI Agent：以对话完成搜索、文件处理、代码任务与实时语音。默认模型 Step 5 Preview 由 Brain 路由托管，本地可安装 llama.cpp GGUF 格式的 Qwen3.8-27B Coder390（Q2/Q3 两档，按显存推荐并做 SHA-256 校验）。CLI 可输出 JSON/JSONL，作为 Codex/Claude 等工具的无头 worker，支持 MCP、会话搜索与手机续聊。安装为一行 npm 命令或桌面安装包，本地模型对显存/统一内存有明确容量门槛。
+同时提供 Electron 桌面 GUI 与独立 CLI 的开源 AI Agent：通过对话完成搜索、文件处理、代码任务与实时语音，CLI 可输出 JSON/JSONL 作为其他 Agent 或 CI 的无头 worker。默认模型为 Step 5 Preview（Brain 路由），支持绑定 OpenAI 兼容端点，并提供基于 llama.cpp GGUF 的本地模型 Coder390 Q2/Q3 档位，按显存/统一内存分档校验安装。CLI 经 npm 一行命令安装，Linux 提供 Debian 包与 AppImage。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 桌面 GUI 与 CLI 共享模型与工具能力，CLI 可作为其他 Agent/CI 的无头 worker
-- 本地模型 Coder390 Q2/Q3 按 16GB/24GB 显存分档，内置 Q4 MTP，SHA-256 校验
-- 实时语音对话（StepAudio 2.5 Realtime）与长期记忆
-- 一个 --agent 把任务派给 Codex/Claude Code/Qwen/Kimi 等，统一输出 Fleet JSONL
+- GUI 与 CLI 共享模型与工具执行，CLI 支持 --json/JSONL 无头调用
+- 本地 llama.cpp GGUF 模型 Q2/Q3 分档，按显存/统一内存校验安装门槛
+- 可派发任务给 Codex / Claude Code / Qwen / Kimi 等 worker 并统一输出 Fleet JSONL
+- 实时语音（StepAudio 2.5 Realtime）与长期记忆、会话管理
 
 ## 适用场景
 
-- 用对话完成搜索、文件处理、编码等日常任务
-- 在终端把 Lynn 作为其他 Agent 或 CI 的无头 worker
-- 在满足显存条件的设备上本地运行代码模型
-- 通过 MCP 扫码接入 Kimi 数据源与实时语音对话
+- 桌面端通过对话处理文件、代码与搜索任务
+- 把 CLI 作为后台 worker 供其他 Agent 或 CI 调用
+- 在满足显存条件的本机运行 GGUF 代码模型
+- 多 Agent 协作时统一安全边界与 JSONL 输出
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `语音 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  开源桌面 AI 助手 · 聊天与任务进度一目了然 · 实时语音 · 长期记忆
 > L22: Lynn 是同时提供桌面 GUI 与独立 CLI 的开源 AI Agent：用对话完成搜索、文件处理、代码任务和实时语音，也可以作为其他 Agent 或 CI 的无头 worker。**当前 GUI / CLI 均为 V0.87.
-> L79: 桌面端管理对话、文件、任务进度与改动确认；CLI 提供终端交互、代码任务和无头 worker。两者共享默认模型与工具执行能力。CLI 可输出机器可读的 JSON / JSONL，供终端、CI 或其他 Agent 调用，无需把桌面窗
+> L33: |本地文本与代码任务|**Qwen3.8-27B Coder390 EfficientThink**|设置中明确选择、安装、启动 llama.cpp Q2 / Q3|
+> L85: Lynn CLI 提供终端 TUI、Markdown 渲染、流式输出、工具调用和长任务续跑，既可交互使用，也可作为其他智能体和 CI 的无头 worker。**一行命令安装 V0.87.7，不用克隆仓库或自行编译。**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `93efd6a2f165` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dadd846674d9` · [字段定义](../../DATASET.md)*

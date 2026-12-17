@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mandarwagh9/openeyes) · [官网](https://www.openeyes.cc/) · 个人维护
 
-**边缘设备机器人视觉框架：实时检测/跟踪/深度/跟随**
+**面向边缘设备的开源机器人视觉框架，实时检测跟踪跟随人**
 
-面向 NVIDIA Jetson、树莓派 5 + AI HAT、Intel NPU、Hailo-8 等边缘平台的机器人视觉框架。流水线为 Camera→Detection→Tracking→Depth→Control，集成了 YOLOv10n 目标检测（TensorRT 优化）、MediaPipe 人脸/手势/姿态、MiDaS/Depth Anything 深度估计、ByteTrack 跟踪与自主跟人，通过 DeepStream 实现 GPU 加速（Jetson Orin Nano 上全流水线 15-35 FPS）。提供 ROS2 集成（10+ 话题）与 Docker 部署，支持 Python 从源码安装运行。
+OpenEyes 是面向边缘设备的机器人视觉框架，覆盖摄像头输入到检测、跟踪、深度估计、控制输出的完整管线。默认使用 YOLOv10n + TensorRT 做目标检测，集成 MediaPipe 的人脸/手势/姿态模型、MiDaS 与 Depth Anything 深度模型、ByteTrack 跟踪，并支持 DeepStream 硬件加速管线、ROS2 十余个话题发布与 Docker 部署。README 以 Jetson Orin Nano 为主目标，另支持树莓派 AI HAT、Intel NPU 与 Hailo 平台，附性能基准与 CLI 参数。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- YOLOv10n + TensorRT 目标检测与 ByteTrack 跟踪流水线
-- DeepStream GPU 加速流水线（Orin Nano 上 30-40 FPS）
-- 四类边缘平台支持：Jetson/树莓派 AI HAT/Intel NPU/Hailo
-- ROS2 集成 10+ 话题与 Docker 部署
+- 检测/人脸/手势/姿态/深度/跟踪/跟随的完整视觉管线
+- DeepStream + TensorRT 硬件加速管线（README 称 Jetson 上 30-40 FPS）
+- ROS2 集成，发布 10+ 个视觉话题
+- Docker 容器化部署与 Jetson 性能优化脚本
 
 ## 适用场景
 
-- 边缘机器人上的实时人体检测与自主跟随
-- 通过 ROS2 话题向机器人控制系统输出视觉感知结果
-- 在 Jetson/树莓派等低功耗设备上部署多模型视觉流水线
+- 给机器人加上实时人体检测与跟踪能力
+- 在 Jetson/树莓派等边缘设备上运行视觉管线
+- 通过 ROS2 话题向机器人系统提供检测结果与深度信息
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: OpenEyes is an open-source robot vision framework for edge devices. It runs on **NVIDIA Jetson**, **Raspberry Pi + 
-> L33: |🔍 **Object Detection**|YOLOv10n with TensorRT (80+ classes)|
-> L39: |🚶 **Person Following**|Autonomous person tracking|
+> L13: OpenEyes is an open-source robot vision framework for edge devices. It runs on **NVIDIA Jetson**, **Raspberry Pi + 
+> L18: Camera → Detection → Tracking → Depth → Control
+> L39: |📡 **ROS2**|Full integration with 10+ topics|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `a45c66a34e3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `406205a32494` · [字段定义](../../DATASET.md)*

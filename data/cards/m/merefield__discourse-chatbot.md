@@ -2,9 +2,9 @@
 
 ⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
-**Discourse 论坛的 RAG 聊天机器人插件，覆盖主题、聊天与客服**
+**为 Discourse 论坛提供带 RAG 问答的 AI 聊天插件**
 
-以 Discourse 插件形式安装的 AI 聊天机器人：支持在主题帖、私信、聊天频道与聊天线程中对话，可基于本地论坛内容（嵌入向量+语义搜索）生成有依据的客服回答，也可调用 Wikipedia、新闻、Google 搜索、行情数据、数学计算等工具。通过 OpenAI 兼容端点接入 OpenAI、Anthropic、Google Gemini、xAI 及 Azure/代理服务，按信任级别配置工具白名单与访问配额。本地论坛搜索依赖 PostgreSQL pgvector 扩展，嵌入种子任务在大站点上可能持续数天；语义搜索不做逐请求权限校验，隐私依赖 benchmark_user 或 categories 策略控制。
+以 Discourse 插件形式安装，为论坛的 Topics、私信、Chat 频道与 Chat threads 提供可对话的 AI bot，可基于站内内容（Posts 与 Topic 标题的向量索引）做客户支持问答。通过各模型的 OpenAI 兼容端点接入四家提供商及代理/Azure 连接；按信任等级配置工具白名单与配额，内置搜索论坛、Wikipedia、新闻、图片生成/编辑、vision、数学求值等工具；嵌入索引依赖 PostgreSQL 的 pgvector 扩展。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于论坛内容的本地语义搜索（pgvector，1536 维嵌入契约）
-- 通过 OpenAI 兼容 API 支持 OpenAI/Anthropic/Google Gemini/xAI 及 Azure、代理连接
-- 按信任级别配置工具白名单与配额系统
-- 支持视觉问答、图像生成/编辑与 OpenAI PDF 输入
+- 站内内容 RAG：对 Posts 与 Topic 标题建立嵌入索引，语义搜索与 Discourse 关键词搜索可混合
+- 支持 Topics/私信/Chat 频道/Chat threads 多种对话入口与 @提及触发
+- 按信任等级的工具白名单与配额系统管理访问
+- 提供 vision 工具与图像生成/编辑工具，支持 OpenAI PDF 输入设置
 
 ## 适用场景
 
-- 在 Discourse 社区为用户提供基于站内内容的客服问答
-- 在聊天频道或私信中部署社区 AI 机器人
-- 按成员信任级别或付费情况分配机器人使用额度
+- 在 Discourse 论坛中让 bot 基于社区内容回答客户支持问题
+- 让会员在 Chat 频道或帖子中 @提及 bot 进行问答
+- 按信任等级或付费会员差异化分配 bot 使用配额
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1b4dab1d96cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9b06a0cca5e0` · [字段定义](../../DATASET.md)*

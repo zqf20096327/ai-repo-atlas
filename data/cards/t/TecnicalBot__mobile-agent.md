@@ -2,9 +2,9 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/TecnicalBot/mobile-agent) · [官网](https://mobileagent.technicalbot.in/) · 个人维护
 
-**在手机上本地运行的开源 AI agent 应用**
+**完全在 Android 手机本地运行的移动端 AI Agent 应用**
 
-面向 Android 设备的开源 AI agent 应用，完全在手机端运行、无需外部服务器。功能包括设备端离线模型、MCP 支持、技能系统、持久记忆、多模态输入、语音转文字、直接访问手机内部存储，以及生成不依赖外部视频模型的应用并安装到主屏幕。可通过 npx mabridge 桥接连接主机侧的多种 CLI harness（OpenCode、Claude、Gemini CLI 等），经 LAN 扫码配对或 Cloudflare 隧道远程接入。应用经 GitHub Releases 以 APK 分发，需授予 Android 权限。
+面向移动设备的开源 AI Agent，以 Android APK 形式分发，全部计算在本机完成，无需外部服务器。功能包括 MCP 支持、技能系统、持久记忆、多模态、语音转文字、直接访问手机内部存储（按 Android 权限管控）、社区插件，以及可在主屏安装的 Agent 生成应用。宣称无需视频生成模型即可生成/编辑视频，并支持完全离线运行的端侧模型。通过 npx mabridge 可连接桌面端 host harness，并经 Cloudflare 隧道远程暴露桥接。采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 完全端侧运行，无外部服务器，支持离线设备端模型
-- 通过 npx mabridge 桥接连通十余种主机侧 CLI harness，扫码一键配对
-- MCP 支持、技能系统与持久记忆
-- 直接访问手机内部存储，按 Android 权限控制访问
+- 完全端侧运行，无需外部服务器，支持离线端侧模型
+- MCP 协议支持与技能系统、持久记忆
+- 直接访问手机内部存储，按 Android 权限管控
+- 通过 npx mabridge 桥接多种桌面 host harness
 
 ## 适用场景
 
-- 在 Android 手机上运行本地 AI agent 助手
-- 将主机上的 Claude/Gemini CLI 等 harness 桥接到手机使用
-- 不联网环境下使用离线端侧模型完成任务
+- 在手机上离线运行个人 AI 助手
+- 让 Agent 直接读写手机本地文件并生成应用
+- 通过语音输入与多模态方式与 Agent 交互
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Mobile Agent is an open-source AI agent built specifically for mobile devices that runs entirely on your phone.
-> L14: - Runs completely on-device
+> L11: - Connects with OpenCode, Antigravity, Claude, Codex, Gemini CLI, Qwen Code, Kimi Code, GitHub Copilot, Goose, Curs
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `0da8e3d243f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b1bad0d4d5af` · [字段定义](../../DATASET.md)*

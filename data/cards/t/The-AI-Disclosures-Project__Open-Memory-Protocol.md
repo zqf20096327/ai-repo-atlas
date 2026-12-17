@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
-**面向 AI agent 的开放记忆互操作协议（规范仓库）**
+**AI agent 记忆互操作开放协议：让记忆跨系统可迁移**
 
-Open Memory Protocol Initiative 维护 OMP 工作规范：定义在不同 AI 系统间传输与转换 agent 记忆的开放协议，目标是共享、可互操作的记忆层。仓库内容为规范文档（SPEC.md、runtime v0.1 草案）、各家提交的提案（Letta、IBM、Cognee 等）、原型代码与治理文档，由 AI Disclosures Project 托管、IBM 与 Mozilla 共同召集。当前处于 1.0 之前阶段，尚无参考实现，首个目标是 coding-agent harness。许可为规范文档 CC BY 4.0。
+由 AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议计划，目标是定义一个最薄的传输与转换层，使 agent 记忆可在不同 AI 系统之间搬运，共享存储后端、所有权模型与内部架构留给实现方。仓库内容为工作规范（v0.6）、各方提案（Letta、IBM、Cognee 等）、原型代码与治理文档；Pre-1.0 阶段尚无参考实现，首个目标场景是 coding-agent harness。规范采用 CC BY 4.0 许可，贡献需 DCO 签署，决策由技术指导组按惰性共识与投票规则进行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Open Memory Protocol Initiative 维护 OMP 工作规范：定义在不同 AI 系
 
 ## 能力要点
 
-- 开放协议定义 agent 记忆的交换与来源（provenance）格式
-- 收录 Letta、IBM、Cognee 等 7 份提案与多份背景调研文档
-- 提供 Cloudflare 网关示例、Python loader/validator 等原型
-- 由技术指导委员会治理，贡献需 DCO 签署
+- 开放协议规范（v0.6），用于在 AI 系统间传输与转换记忆
+- 收录 Letta、IBM、Cognee、Block 等多方提案与先行调研文档
+- 提供 Cloudflare gateway、Python loader/validator 等原型
+- IBM、Mozilla 共同召集，ElevenLabs 等为创始伙伴
 
 ## 适用场景
 
-- 为 coding-agent 之间迁移有状态 agent 的记忆数据
-- 企业更换记忆提供商时避免重新摄取派生记忆对象
-- 为记忆类开源项目寻找共享的对象模型与交换格式
+- 将有状态 agent 从一个 coding harness 迁移到另一个
+- 企业更换记忆供应商时不需重新摄取派生记忆对象
+- 为开源记忆项目提供共享对象模型与交换格式
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Open Memory Protocol Initiative 维护 OMP 工作规范：定义在不同 AI 系
 
 ## 证据(README 行号)
 
-> L31: The Open Memory Protocol Initiative (OMPI) is building the Open Memory Protocol (OMP), an open protocol to *transpo
-> L35: Pre-1.0, no reference implementation yet. First target: coding-agent harnesses.
-> L75: The coding-agent harnesses surveyed (Claude Code, Codex, goose, OpenClaw, Letta Code, and others) all implement mem
+> L22: The Open Memory Protocol Initiative (OMPI) is building the Open Memory Protocol (OMP), an open protocol to *transpo
+> L66: The coding-agent harnesses surveyed (Claude Code, Codex, goose, OpenClaw, Letta Code, and others) all implement mem
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `23258ca0ed14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `350e9bb0aae8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 139 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sib-swiss/sparql-llm) · [官网](https://chat.expasy.org) · 组织维护
 
-**为开发者提升 LLM 生成 SPARQL 查询能力的工具包与 MCP 服务器**
+**帮助 LLM 生成 SPARQL 查询的聊天系统、MCP 服务器与 Python 组件库**
 
-面向需要查询 SPARQL 知识图谱的用户与开发者：提供部署于 expasy.org/chat 的聊天 Web 服务、暴露检索/校验/执行工具的 MCP 服务器，以及可复用的 pip 包。核心机制包括从端点元数据（VoID、SPARQL 示例）构建向量索引的 RAG、对联邦 SPARQL 查询的自动解析与校验。要求目标 SPARQL 端点包含 VoID 元数据；另附多个 UniProt、Bgee 等 SIB 生物数据资源的交互式 widget 工具。
+由 SIB 维护的项目，提供三部分：部署于 expasy.org/chat 的聊天 Web 服务、暴露工具的 MCP 服务器、以 sparql-llm 名称发布的 pip 可复用组件。通过从 SPARQL endpoint 提取元数据构建 RAG，并对生成的联邦 SPARQL 查询做 VoID 校验。要求目标 endpoint 以 VoID 提供查询示例等元数据。MCP 服务器提供文档检索、类模式检索、查询执行及多个生物数据交互式查看工具（UniProt、Bgee、OMA、SwissLipids、Cellosaurus 等）。需 Python >=3.11。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- MCP 服务器提供检索示例/类模式与执行 SPARQL 查询的工具
-- 基于端点 VoID 元数据的 RAG 与联邦 SPARQL 查询自动校验
-- 可容器化部署的聊天系统（Web UI + API + 内嵌向量库）
-- pip 包形式的多类元数据加载器，兼容 LangChain 也可独立使用
+- 从 SPARQL endpoint 提取元数据的加载器，输出 JSON 可接入自定义向量库
+- 针对 VoID 描述自动解析并校验联邦 SPARQL 查询
+- MCP 服务器提供检索、查询执行与多个交互式生物数据查看工具
+- pip 包 sparql-llm，支持 uvx 启动 stdio 服务器
 
 ## 适用场景
 
-- 为机构的多个 SPARQL 端点部署自然语言查询聊天服务
-- 在支持 MCP 的客户端中接入 SIB 生物数据查询工具
-- 用 pip 包在自己的 LLM 流水线中加入 SPARQL 示例检索与查询校验
+- 让支持 MCP 的客户端直接查询 SIB 生物数据库的 SPARQL endpoint
+- 为一组 SPARQL endpoint 部署知识图谱问答聊天服务
+- 为 SPARQL 生成流程集成元数据加载与查询校验组件
 
 ## 场景标签
 
-`知识图谱` `RAG` `聊天机器人` · 领域:对话与助手
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: This project provides tools to enhance the capabilities of Large Language Models (LLMs) in generating SPARQL queries
-> L10: - a **MCP server** exposing tools at **chat.expasy.org/mcp**
+> L11: - **reusable components** published as the **`sparql-llm`** pip package
 > L30: - **MCP server** with tools to help LLM write SPARQL queries for a set of endpoints
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `4d08f6c7fd99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `915a764aadc0` · [字段定义](../../DATASET.md)*

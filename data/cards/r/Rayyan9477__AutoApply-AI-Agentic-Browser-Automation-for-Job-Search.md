@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search) · 个人维护
 
-**面向求职者的 AI 副驾：找职位、评分简历、生成定制申请材料**
+**AI 求职助手：发现职位、ATS 打分并定制简历与求职信**
 
-多租户 FastAPI+React 应用（v1 邀请制）：通过 Exa 语义搜索查找真实职位，用 ATS 引擎按关键词/经验/教育多因子对简历评分，再以 LLM 针对职位描述定制简历与求职信并渲染为 PDF/DOCX，通过状态机流水线跟踪每份申请。浏览器自动投递（browser-use+Playwright）已构建并测试但在 v1 关闭，用户需自行提交；招聘板抓取与会话导入同样默认禁用。部署于 AWS，含每用户 $2、平台 $50 的月度 LLM 预算上限，超限返回 HTTP 402。
+多租户求职应用：通过 Exa 语义搜索或手动录入发现职位，用 spaCy 驱动的 ATS 引擎给简历与职位打分，调用 AWS Bedrock 生成针对职位的简历与求职信（PDF/DOCX），以状态机管理申请流程并经 WebSocket 推送进度。v1 为邀请制，用户手动提交申请；浏览器自动投递引擎已构建但默认关闭，职位板爬取与会话导入在服务端禁用。部署以 Docker Compose 为主要路径，依赖 AWS Bedrock 凭证，LLM 用量设有用户与平台级月度上限。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Exa 语义职位搜索（去重、每日配额）与手动粘贴添加职位
-- ATS 多因子简历评分与 LLM 定制简历/求职信导出 PDF/DOCX
-- 申请流水线状态机、漏斗分析、WebSocket 实时更新
-- 每用户与平台级 LLM 预算控制及自评估 harness
+- ATS 多因子简历评分与关键词提取（spaCy en_core_web_sm）
+- 基于 AWS Bedrock 的简历/求职信定制，渲染 PDF 与 DOCX
+- 带状态机的申请流水线，WebSocket 实时进度与 Redis pub/sub
+- LLM 用户/平台级月度支出上限（超限返回 HTTP 402）
 
 ## 适用场景
 
-- 批量发现与自身背景匹配的职位并按 ATS 分数筛选
+- 集中管理多个职位的申请进度与状态
 - 针对具体职位描述生成定制简历和求职信
-- 集中跟踪所有投递从 pending 到 offer 的进展
-- 控制每月 LLM 调用花费不超过预算
+- 查看申请漏斗指标与 LLM 花费统计
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L10: AutoApply AI is a multi-tenant **AI job-search copilot**. It finds real postings (Exa semantic search), scores your
-> L22: - **Resume and cover-letter tailoring:** LLM tailoring against a job description, rendered to PDF and DOCX from tem
-> L61: - **AI Engine:** AWS Bedrock via LiteLLM (default `bedrock/us.anthropic.claude-sonnet-4-6`), Bedrock Mantle OpenAI-
+> L3: AutoApply AI is a multi-tenant AI job-search copilot. It discovers job postings through Exa semantic search or manua
+> L19: - **Resume and cover-letter tailoring:** LLM tailoring against a job description, rendered to PDF (WeasyPrint) and 
+> L43: The backend is a FastAPI (Python 3.11) application with async SQLAlchemy 2.0, Pydantic v2, Alembic migrations (head
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b1fb9199c265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `da90ea813826` · [字段定义](../../DATASET.md)*

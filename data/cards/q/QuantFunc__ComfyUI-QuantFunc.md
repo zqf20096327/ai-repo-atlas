@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
 
-**为 ComfyUI 提供量化加速的扩散模型推理引擎插件**
+**ComfyUI 的 C++/CUDA 量化扩散推理引擎插件**
 
-以 C++/CUDA 实现的 ComfyUI 自定义节点插件，为 MiniMax-H3、LTX-2.5、Krea-2、Qwen-Image-2.1 四个扩散模型家族提供量化推理：支持自研 INT4 及官方 INT8 ConvRot、A8W4、NVFP4 检查点，格式由 .safetensors 元数据自动检测。通过 pinned_memory 异步块流式降低显存占用（README 称 6 GB+ GPU 可运行），支持 LoRA、缓存与权重就地复用；官方格式检查点离线运行无需 API key。安装方式为克隆到 ComfyUI/custom_nodes 后重启，插件按 OS/CUDA/GPU 自动装载原生引擎。
+面向 ComfyUI 的原生 C++/CUDA 扩散模型推理引擎，以替换 loader 节点的插件形式接入，覆盖 13 个模型家族并附带 38 个工作流；支持 QuantFunc INT4 及官方 INT8/A8W4/NVFP4 权重直接加载，内置 QuantFuncFastVAE 加速 12 类 VAE 并带 PyTorch 回退。README 声称最低 6 GB+ 显存可运行、零 Python 模型依赖、启动时零后台网络调用与遥测。安装方式包括源码与二进制包，需 CUDA 12/13 与 SM75-SM120 GPU。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 QuantFunc INT4 与官方 INT8 ConvRot / A8W4 / NVFP4 检查点，零转换加载
-- pinned_memory 流式加载，README 称 33B MiniMax-H3 可 100% GPU 驻留于 13.8–14.6 GiB
-- 格式由 .safetensors 元数据自动检测，提供 Drop-in ComfyUI 节点接入原生文本编码器/VAE/采样器
-- 覆盖 Turing SM75 至 Blackwell SM120 四代 GPU 架构，离线运行零遥测
+- 原生 C++/CUDA 推理引擎，零 Python 模型依赖
+- 覆盖 13 个模型家族，1 个 loader 节点替换即接入
+- 支持 QuantFunc INT4 与官方 INT8/A8W4/NVFP4 权重直接运行
+- QuantFuncFastVAE 单下拉框加速 12/13 家族 VAE，带透明 PyTorch 回退
 
 ## 适用场景
 
-- 在显存有限的 GPU 上运行大参数量扩散模型
-- 为 ComfyUI 图像/视频生成工作流替换量化加载节点
-- 在无网络环境下使用官方量化检查点离线生成
+- 低显存 GPU（6 GB+）上运行大型视频/图像扩散模型
+- 为 ComfyUI 现有工作流加速生成推理
+- 离线环境下加载官方量化权重进行图像/视频生成
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L21: # ComfyUI-QuantFunc
-> L25: Native C++/CUDA ComfyUI plugin for **QuantFunc** — **the fastest diffusion model inference engine** for **MiniMax-H
-> L29: - **Drop-in ComfyUI nodes:** Native loaders for all 4 families (incl. LTX-2.5 quantized connectors & `QuantFuncVide
+> L25: # ComfyUI-QuantFunc
+> L29: Native C++/CUDA diffusion inference engine for ComfyUI — **zero Python model dependencies**, full **SM75 / SM86 / S
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c8b1aeed64ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e04310dea8be` · [字段定义](../../DATASET.md)*

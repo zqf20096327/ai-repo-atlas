@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/N0b1e6/Ncode) · 个人维护 · 中文 README
 
-**授权渗透测试 agent：人机协同门控、证据闭环的单机安全工具**
+**授权渗透测试 agent：人机协同、强门禁、证据闭环**
 
-单机运行的授权渗透测试 agent，构建在 pi 之上编进单个二进制。用户给出目标与授权边界，主代理登记资产台账、派发一次性 worker 执行并落库，巡检续派出洞即止；授权扩项与最终验收由渗透人员决定。门禁 fail-closed（gov.cn/edu.cn/.mil 永久拒绝），findings 带验证细节，toolcall 全量审计入库并可经 WebUI 按资产回放。知识库支持 rg 全文检索，report 从 db 确定性生成。仅限已获书面授权的渗透测试使用。
+单机运行的授权渗透测试 agent：用户给出目标与授权边界（scope.json），主代理登记资产台账、原子派发一次性 worker 执行并落库，巡检续派直到出洞。调度与执行分离，结论带验证证据，全量 toolcall 审计可回溯；gov.cn/edu.cn/.mil 硬底线永久拒绝，fail-closed 门禁由代码强制。构建在 pi 之上编译为单二进制，知识库、门禁、审计与本机 WebUI 内置；授权扩项与最终验收始终由人决定。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 调度与执行分离：资产台账 + 一次性 worker 派发 + 巡检续派
-- 门禁 fail-closed：硬底线与 blocked（含 CIDR）代码强制拒绝
-- 证据闭环：findings 带验证细节，toolcall 全量审计可回溯
-- 双后端 worker：默认 claude（Agent SDK），可切 pi 原生工具链省 token
+- 主代理登记资产台账并派发一次性 worker，巡检续派至出洞
+- 强门禁：硬底线与 blocked（含 CIDR）永久拒绝，越界尝试全审计
+- 双记忆：ncode.db 存资产/成果/审计，brief 跨 worker 传承
+- worker 轮次采用工具调用预算制（默认 200 次+10 次宽限）
 
 ## 适用场景
 
-- 在书面授权范围内执行自动化渗透测试并留存审计证据
-- 团队按 scope.json 管控进攻边界与越界尝试
-- 从测试结果确定性生成资产概览与 findings 报告
+- 已获书面授权的渗透测试项目中自动化探测与验证
+- 红队场景下按授权边界执行并留存全量调用审计
+- 从资产台账确定性生成渗透测试报告
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: **授权渗透测试 agent —— 人机协同、强门禁、证据闭环。**
 > L17: Ncode 是单机运行的授权渗透测试 agent：你给出目标与授权边界，主代理登记资产台账、按台账派发一次性 worker 执行并落库，巡检续派直到出洞即止。它不是无人全自动流水线——授权扩项、进攻节奏与最终验收始终由渗透人员决定
-> L68: - **worker 后端**：`claude` 默认（Claude Code Agent SDK，能力强；凭据 env > 项目配置 > pi 派生）；`pi --mode rpc` 省 token、用原生工具链
+> L76: - **worker 后端**：`claude` 默认（Claude Code Agent SDK，能力强；凭据 env > 项目配置 > pi 派生）；`pi --mode rpc` 省 token、用原生工具链
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `fd2d95c53509` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c62c3d82ebb3` · [字段定义](../../DATASET.md)*

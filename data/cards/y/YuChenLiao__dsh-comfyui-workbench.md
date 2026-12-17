@@ -2,9 +2,9 @@
 
 ⭐ 77 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
 
-**给 DSH 宿主的 ComfyUI 工作台插件：工作流可被模型调用**
+**让 AI Agent 直接驱动 ComfyUI 的 MCP server 与工作台**
 
-以 DSH 插件形式装载，包含十二个独立可开关的组件：资产库、工作流管理、素材库（个人素材/外观图鉴/衣装/姿势/角色）、标签库、ComfyUI 终端五个面板，以及 comfyui_run、comfyui_rerun、comfyui_compose、danbooru_lookup 等十余个模型可调用工具。把本机 ComfyUI 工作流暴露给宿主模型，管理哪些工作流对模型可用；内置 99372 条 Danbooru 本地标签索引（含中文名），支持自动拉起 ComfyUI 进程与空闲回收。安装依赖 dsh 宿主与本机 ComfyUI 服务。
+提供三种接入方式：面向 Claude Code/Cursor/Codex/VS Code 等 MCP 客户端的独立 MCP server（15 个工具、进度通知与取消）、作为 DSH 插件的可视化工作台（6 个面板：素材库、工作流管理、标签库、云端配置、ComfyUI 终端等）、以及纯 Node 的核心 SDK。从 ComfyUI API/UI JSON 或 PNG 自动推断工作流输入输出模式，支持参数网格批量扫描、latent 预览、一键变体重跑，并在本地 GPU 与 Comfy Cloud/RunningHub 云后端间热切换。中文文档齐全，含 99,372 条双语 Danbooru 标签库与姿态/服装/角色素材包（仅元数据，图片按需代理）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 把本机 ComfyUI 工作流注册为模型可调用工具（run/batch/rerun/compose）
-- 99372 条 Danbooru 标签本地 2-gram 索引，单次查询约 1ms，可联网兜底
-- 五大顶层面板：资产库、工作流管理、素材库、标签库、ComfyUI 终端
-- 十二个组件可逐条开关，服务可自动拉起与空闲回收
+- 任意 JSON/PNG 工作流的自动 IO 推断，检测 prompt、模型、尺寸与图像/掩码槽位
+- MCP server 提供 15 个标准工具、notifications/progress 与 AbortSignal 取消
+- 本地 ComfyUI 与 Comfy Cloud/RunningHub/自定义代理多后端热切换
+- comfyui_run_batch 参数网格与基于 sidecar 元数据的一键 rerun 变体
 
 ## 适用场景
 
-- 在 DSH 对话中让模型直接调用本机 ComfyUI 工作流出图
-- 把名字自动转成 Danbooru tag 以补全提示词
-- 统一管理生图资产与素材库，无需另装生图前端
+- 让 IDE 中的 AI 编程助手代为生成与迭代 ComfyUI 图像
+- 在无 GPU 环境下通过云后端运行 ComfyUI 工作流
+- 批量扫参出图并追溯每次输出的工作流与种子元数据
+- 管理带双语 Danbooru 标签与姿态素材的图像生成素材库
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: 给 DSH 的 ComfyUI 工作台：**把本机的 ComfyUI 工作流交给模型调用**，并管理"哪些工作流对模型可用"。
-> L29: |`comfyui-workbench:generate`|工具|`comfyui_workflow`、`comfyui_run`、`comfyui_run_batch`、`comfyui_rerun`、`comfyui_runs
-> L62: |`baseUrl`|ComfyUI 地址，默认 `http://127.0.0.1:8188`|
+> L12: Let any AI Agent (**Claude Code / Cursor / Codex / VS Code / Antigravity / DSH**) drive **ComfyUI** directly — with
+> L22: Works standalone with zero DSH dependency via **comfyui-workbench-mcp** (15 standard MCP tools, `notifications/prog
+> L49: Embed workflow IO inference, resilient run/abort/timeout state management, material search, and unified `WorkbenchD
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b2e1aa41d33b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `557924b6619d` · [字段定义](../../DATASET.md)*

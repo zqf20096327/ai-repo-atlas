@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · EUPL-1.2 · 推送 2026-12-15 · [GitHub](https://github.com/certeu/vigilo) · 组织维护
 
-**面向自有应用的 AI 智能体安全评估平台，出具证据支撑的报告**
+**面向安全人员的 AI 驱动应用安全评估平台，出具带证据的报告**
 
-由 CERT-EU 构建的多用户 Web 平台（API、worker、UI），用 AI 智能体对自有应用做安全评估并提供证据。两种模式：白盒模式接收源码仓库（上传或 GitLab），经 survey/plan/investigate/prove/review/patch/report 流水线产出经验证的补丁分支；灰盒模式只需应用地址与登录方式，由推理智能体按观察-假设-验证循环自主测试。智能体通过 append-only findings ledger 协调，方法学存于 Markdown playbook，每条发现附带可复现证据、独立复测、严重性依据与修复/重测步骤，并为防御者生成 ModSecurity/nginx/Apache 规则。
+由 CERT-EU 构建的多用户 Web 平台（API、worker、UI），对自有应用做 AI 代理安全评估。白盒模式接收仓库（上传或 GitLab），经 Survey/Plan/Investigate/Prove/Review/Patch/Report 七阶段流水线，产出经验证的补丁分支；灰盒模式仅需应用地址与登录方式，由推理代理按 observe→understand→hypothesise→act→analyse→verify 循环自主测试。代理经 append-only findings ledger 协调，方法论以 Markdown playbook 形式加载。报告含证据、严重性依据、修复建议、ModSecurity/nginx/Apache 规则与覆盖盲区。标注为实验性软件，结果需人工复核。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 白盒模式产出每个发现对应的经验证修复分支，可推送为 GitLab merge request
-- 灰盒模式由推理智能体在授权范围内自主探索，引擎层强制执行 scope 与 IP 策略
-- 每条发现附可复现证据、独立复测、分类与重测步骤，报告明确标注覆盖盲区
-- 方法学以 12 个 Markdown playbook 形式组织，运行可中断恢复
+- 白盒模式七阶段流水线：每个确认漏洞生成一条经验证的修复分支
+- 灰盒模式仅凭地址与测试账号自主评估运行中的应用与网络段
+- findings ledger 协调代理；结论须引用真实存在的证据
+- 报告附 ModSecurity/nginx/Apache 防御规则与覆盖盲区说明
 
 ## 适用场景
 
-- 对自己负责的 Web 应用、API 或网段做安全评估
-- 无源码的第三方或遗留系统通过灰盒模式评估
-- 为防御方生成 WAF、Web 服务器与检测规则
+- 对自己负责的应用做白盒代码安全审查并获取可合并的补丁
+- 没有源码的厂商产品或遗留系统做灰盒安全评估
+- 对运维的网络段做主机、服务与 TLS 配置盘点
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **AI-driven security assessment of your own applications, built by security people for
 > L14: Vigilo is built by **CERT-EU**. It runs as a multi-user web platform (API, worker and
-> L112: Grey-box is not a scanner with a fixed checklist. One reasoning agent works through
+> L111: (dedicated test accounts, or a session). Autonomous agents then work through it the way
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `7b4ed8796616` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `daedd0e672aa` · [字段定义](../../DATASET.md)*

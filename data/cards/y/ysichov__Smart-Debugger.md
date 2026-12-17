@@ -2,9 +2,9 @@
 
 ⭐ 69 · ABAP · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
-**SAP GUI ABAP 调试器脚本：记录每步变量变更并支持回退调试**
+**给 SAP ABAP 开发者的记录式调试器，支持回放与 AI 助手**
 
-运行于 SAP GUI New Debugger 的调试脚本，打开多窗口工作区一次性展示当前程序的全部变量、结构、内表与对象实例，并在运行时记录每一步与每次变量变更，支持向后步进回溯已执行的代码。提供变量层级树、多内表 ALV 窗口、双向 watchpoint、覆盖率标注、Mermaid 调用图与控制流图（需可选 abapMermaid）。左右面板含 AI 助手按钮，需另行配置；核心调试功能不依赖 AI。安装方式为直接粘贴单文件脚本或经 abapGit 安装。
+一个 SAP GUI New Debugger 的调试脚本（Project ARIADNA），打开多窗口工作区同时显示当前程序的全部变量、结构、内表与对象实例，并记录每一步及每次变量变更，从而可向回步进、搜索历史值、追踪取值来源（Derivation/Formula）、重放 SELECT、在调用图上回放整次运行。不修改被检代码，单文件粘贴即用，abapGit 安装为可选。AI 部分通过 MCP 脚本让外部 AI 助手驱动调试器并读取录制，支持导出全部录制给外部 LLM。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 记录每步变量变更，支持 Backward 模式单步回退
-- 双击变量即建 watchpoint，可向前/向后跳转到停止条件
-- 内表快照以增量加全量快照方式存储以控制内存
-- 粘贴单个自包含脚本即可运行，无需向系统传输对象
+- 记录每步与每次变量变更，支持 Step back 与历史滑块回放
+- Derivation/Formula 追踪值来源链，Search 定位字段何时变为某值
+- MCP 脚本（Z_SMART_DEBUGGER_MCP）让 AI 助手驱动调试器并读取录制
+- 整段录制可导出为文本，供外部 LLM 或工单使用
 
 ## 适用场景
 
-- 分析深层嵌套结构与多张内表的取值变化
-- 调试时多走了一行，需要回退查看之前的变量值
-- 排查某变量值在何时被哪个调用链写入
-- 查看已执行分支的覆盖率与调用流程图
+- 调试 ABAP 时同时查看多个内表与深层结构
+- 步过一行后回退查看之前的变量值，不必重启事务
+- 让 AI 助手运行报表并基于录制解释结果差异
 
 ## 场景标签
 
- · 领域:开发工具/调试器
+ · 领域:开发工具/调试
 
 ## 证据(README 行号)
 
-> L10: Smart Debugger is a **debugger script** for the SAP GUI New Debugger. It opens its own multi-window
-> L84: |**Left**|AI panel — hidden until the `AI` button is pressed|
-> L137: |`AI Run`, `AI Log`|See AI assistant. Hidden when no AI configuration is present|
+> L8: Smart Debugger is a **debugger script** for the SAP GUI New Debugger. It opens its own multi-window
+> L12: where it came from. An AI assistant can drive the same recorder over MCP.
+> L30: |**MCP**|A second script, `Z_SMART_DEBUGGER_MCP`, lets an AI assistant step the debugger and read the recording|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d93104a27199` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `da47c61ba56a` · [字段定义](../../DATASET.md)*

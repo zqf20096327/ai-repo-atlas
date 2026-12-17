@@ -2,9 +2,9 @@
 
 ⭐ 68 · Rust · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/getsigit/sigit) · [官网](https://zed.dev/acp/agent/sigit) · 组织维护
 
-**在本地设备上运行推理的模块化编码 Agent**
+**在本地设备运行推理的模块化编程 Agent**
 
-siGit Code 是一个在本机运行的编码 Agent，默认通过 Onde Inference 设备端推理 SDK 在本地执行模型推理，也可选用云端托管服务；启动无需 API key。提供三种使用方式：编辑器内通过 Agent Client Protocol 接入（sigit --acp）、终端全屏对话 UI、以及脚本/CI 中的 headless 模式（JSONL 事件与退出码）。分发覆盖 crates.io、npm、PyPI、Homebrew、NuGet、winget、Scoop、deb/rpm 等渠道，另有桌面与移动应用（当前其推理走云服务）。核心为 Apache-2.0，云服务为付费托管产品。
+siGit Code 是一个运行于用户机器上的编程 Agent，默认通过 Onde Inference 端侧推理 SDK 在本地执行模型推理，也可选择使用 siGit Code Cloud。无需 API key 即可启动，兼容任何支持 Agent Client Protocol 的编辑器。提供编辑器接入（sigit --acp）、终端全屏聊天界面（sigit）与脚本/CI 无头模式（sigit run，输出 JSONL 事件与退出码）三种使用方式。核心为 Apache-2.0 开源，Cloud 与 Factory 为托管付费侧。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ siGit Code 是一个在本机运行的编码 Agent，默认通过 Onde Inference
 
 ## 能力要点
 
-- 默认在设备端运行推理，无需 API key 即可启动
-- 支持任何实现 Agent Client Protocol 的编辑器（Zed、VS Code、JetBrains 等）
-- headless 模式输出 JSONL 事件与退出码，可用于脚本与 CI
-- 命令行、桌面与移动应用多渠道分发
+- 默认端侧推理，无需 API key 即可启动
+- 兼容任何支持 Agent Client Protocol 的编辑器（Zed/Xcode/VS Code/JetBrains 有设置指南）
+- 支持终端聊天 UI、编辑器 ACP 接入、脚本/CI 无头 JSONL 模式
+- 通过 cargo/brew/npm 等多渠道分发，含桌面与移动应用
 
 ## 适用场景
 
-- 在编辑器内通过 ACP 接入本地推理的编码 Agent
-- 在终端用对话方式完成代码修改任务
-- 在 CI 流水线中以 headless 模式运行 Agent 任务
+- 在本地设备上运行编程 Agent 而不依赖云端 API key
+- 在 Zed、VS Code 或 JetBrains 等 ACP 编辑器中接入 Agent
+- 在 CI 脚本中以无头模式执行提示并读取 JSONL 结果
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L6:  A modular on-device inference coding agent. Core component of siGit Factory.
 > L23: siGit Code runs on your machine and works in any codebase. Inference runs on-device by default through the Onde Inf
-> L64: - **In your editor.** Any ACP client starts `sigit --acp`. See ACP support.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `102a6d4f207c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `412a435c8e98` · [字段定义](../../DATASET.md)*

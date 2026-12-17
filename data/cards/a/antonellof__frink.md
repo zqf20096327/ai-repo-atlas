@@ -2,9 +2,9 @@
 
 ⭐ 75 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
-**纯 Rust 实现的 GGUF 本地推理引擎，含 OpenAI 兼容服务器**
+**纯 Rust 实现的 GGUF 推理引擎，CPU/Metal/CUDA 运行本地模型**
 
-以 Rust 从头实现 GGUF 加载、量化内核、注意力与专家路由，不绑定或封装 llama.cpp/ggml；提供单二进制 CLI（download/bench/quantize/imatrix 等）与兼容 OpenAI、Anthropic、Responses API 的服务器，支持连续批处理、投机解码、MoE GPU 路由、嵌入与重排序。提供 macOS arm64 与 Linux x86_64 预编译包、crates.io 安装与 Docker 镜像。README 公布与 llama.cpp 的逐项性能对比数据，CUDA 路径在部分模型上慢于对手并列为路线图事项。
+Frink 读取 GGUF 权重，在 CPU、Apple Metal 或 CUDA 上运行稠密与 MoE 模型，不绑定 llama.cpp 也不封装 ggml：加载器、量化内核、注意力与专家路由均为 Rust 实现。提供 OpenAI 兼容服务器及 Anthropic/Responses API、GBNF/JSON schema 结构化输出、投机解码、嵌入与重排序。命令与 llama.cpp 拼写一致，`frink parity` 逐 token 比对数值。安装脚本目前仅提供 macOS arm64 与 Linux x86_64 预编译；CUDA 性能低于 llama.cpp，已列入 roadmap。
 
 ## 筛选速览
 
@@ -14,27 +14,26 @@
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 实现 GGUF 推理，支持 CPU、Apple Metal、CUDA 及早期 Vulkan 后端
-- OpenAI/Anthropic/Responses API 兼容服务器，支持分页 KV 共享、模型热切换与可恢复流
-- GBNF/JSON schema 结构化输出与 12 种工具调用格式解析
-- frink parity 对照 libllama 做逐 token/logit 数值校验，覆盖 107 种架构
+- 纯 Rust 实现 GGUF 推理：加载器、量化内核、注意力与专家路由自带
+- OpenAI/Anthropic/Responses 兼容服务器，支持连续批处理与 KV 共享
+- 支持 K-quants、IQ、MXFP4 等量化格式及 MoE 的 GPU 路由
+- `frink parity` 对 libllama 做 token/logit/贪心解码比对
 
 ## 适用场景
 
-- 在本地 Mac/Linux 硬件上运行 GGUF 模型推理
-- 用兼容 OpenAI 的本地服务器替代远端 API 接入客户端
-- 作为 Rust 库（frink-inference）在应用中嵌入 GGUF 解码能力
-- 对同一 GGUF 文件做与 llama.cpp 的数值一致性与性能对比
+- 在 Mac（Metal）或 NVIDIA 机器上本地运行 GGUF 模型推理
+- 用 OpenAI 兼容 API 为 agent 应用提供本地模型服务
+- 替代工具链做量化（quantize/imatrix）与基准测试
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `8bfafc72679a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8e5148b8a6a9` · [字段定义](../../DATASET.md)*

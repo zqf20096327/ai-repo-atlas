@@ -2,9 +2,9 @@
 
 ⭐ 89 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 个人维护
 
-**面向日本麻将玩家的实时局势分析与出牌建议助手**
+**日本麻将在线对局的实时 AI 局势分析与出牌建议助手**
 
-基于 Electron + React + Rust 推理引擎的立直麻将 AI 助手，通过内置浏览器或 MITM 代理模式截取雀魂对局数据，实时提供手牌分析与 AI 出牌建议，支持四人与三人麻将及修罗之战模式。内置 4p/3p 模型并支持 MJOT 在线推理，HUD 半透明叠加显示于游戏画面。提供 Releases 安装包，也可从源码构建（需 Node.js 24、npm 与 Rust 工具链）。声明仅供教育研究用途，使用第三方辅助工具可能导致账号封禁。
+基于 Electron + React + Rust 推理引擎的立直麻将辅助桌面应用，为在线麻将游戏提供实时手牌分析、AI 出牌建议、立直后推演与吃碰杠操作提示。支持四人/三人麻将与修罗之戦模式，提供内置浏览器模式（默认）与 MITM 外部代理模式两种数据接入方式。通过 Releases 下载各平台安装包运行，Windows/macOS/Linux 均有构建；也可按源码构建指南自行编译，需 Node.js 24 与 Rust 1.88+。README 明确声明仅供教育与研究用途，使用第三方辅助工具可能违反游戏服务条款，风险自担。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 实时手牌分析与 AI 出牌建议，支持立直后 Lookahead 推荐
-- 内置浏览器与 MITM 外部代理两种工作模式
-- Rust 原生推理引擎经 Node-API 集成
-- HUD 半透明叠加显示，支持中/日/英多语言
+- 实时手牌分析与 AI 出牌建议，含立直后最优出牌推演
+- Rust 原生推理引擎经 Node-API 集成，内置 4p/3p 模型并支持 MJOT 在线推理
+- 内置浏览器模式（Electron 专属 Chromium 实例，零配置）与 MITM 外部代理模式
+- 界面支持简体中文/繁体中文/日语/英语四种语言
 
 ## 适用场景
 
-- 在雀魂对局中获得实时出牌建议辅助练习
-- 研究立直麻将 AI 的决策模型与牌效率
-- 用 mock 模式检查 HUD 推荐展示效果
+- 在雀魂对局中获得实时出牌建议与局面分析
+- 以 MITM 代理方式配合系统浏览器或 Steam 客户端对局使用
+- 通过 dev:mock 模式离线查看推荐结果形态与状态指示
 
 ## 场景标签
 
-`AI 助手` `推理引擎` · 领域:对话与助手
+ · 领域:游戏/AI 辅助工具
 
 ## 证据(README 行号)
 
 > L34: It is an AI-powered assistant designed for Japanese Mahjong (Riichi Mahjong), aimed at providing real-time situatio
-> L39: - **Ultimate Inference Performance**: Deeply integrate with the high-speed Rust inference engine, providing full-sp
 > L57:  - Real-time hand analysis and AI discard recommendations
+> L63: - 🤖 **AI Models**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0f8314428fc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b2932454caa5` · [字段定义](../../DATASET.md)*

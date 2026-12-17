@@ -2,9 +2,9 @@
 
 ⭐ 134 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Chleba/ollamaMQ) · 个人维护
 
-**为多用户多后端 LLM API 提供排队调度与负载均衡的代理**
+**多用户共享 Ollama/LM Studio 后端的公平排队代理与 TUI 监控**
 
-用 Rust 编写的异步消息队列调度器与负载均衡器，部署在多个 Ollama、LM Studio 或 vLLM 风格后端之前：按用户（X-User-ID 头）维护 FIFO 队列，用公平分享轮询调度加最少连接策略向后端并行分发请求，并按模型名称做路由。提供实时 TUI 仪表盘查看后端健康、队列深度与吞吐，支持从 TUI 或管理 API 加载/卸载后端模型，聚合多个后端的模型列表，并兼容 OpenAI 端点。需 Rust 与 Ollama 环境，可经 Cargo、源码或 Docker 运行。
+用 Rust 编写的异步消息队列调度器与负载均衡器，部署在一或多个 Ollama/LM Studio 等后端之前：按用户（X-User-ID 头）维护 FIFO 队列，用 fair-share 轮询与最少连接策略向多个后端并行分发请求；按模型名做确定性路由，仅将请求发往已列出该模型且 API 类型兼容的后端。附带实时 TUI 与 Web 仪表盘、每 10 秒健康检查、5xx 退避冷却、模型加载/卸载控制，以及合并去重的模型列表端点。以 cargo、源码构建或 Docker 镜像分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按用户公平分享调度：评分每 5 分钟减半，防止单一用户占满后端
-- 模型感知路由：请求只发往列出该模型且已加载的后端
-- 聚合 /api/tags 与 /v1/models，合并去重所有兼容后端的模型列表
-- 实时 TUI 仪表盘与管理 API 支持后端模型加载/卸载
+- per-user fair-share 队列与最少连接+轮询调度
+- 模型感知路由：区分 Ollama /api/* 与 OpenAI /v1/* 后端并按已加载状态选择
+- 10 秒并发健康探测、5xx 指数冷却重排与不可满足请求的 503 快速失败
+- TUI/Web 双仪表盘，支持从界面加载/卸载后端模型
 
 ## 适用场景
 
-- 多个用户共用一批本地 Ollama/LM Studio 后端时排队与公平分配
-- 把多个后端聚合为一个 OpenAI 兼容入口供客户端接入
-- 通过仪表盘监控后端健康与队列状态并远程加载/卸载模型
+- 团队多人共享少数本地 LLM 后端时避免互相抢占
+- 把 Ollama 与 LM Studio 混合后端统一到一个入口端点
+- 需要查看队列深度、后端健康与吞吐的实时监控
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: `ollamaMQ` is a high-performance, asynchronous message queue dispatcher and load balancer designed to sit in front o
-> L21: - **Per-User Queuing**: Each user (identified by the `X-User-ID` header) has their own FIFO queue, capped at 100 wa
-> L27: - **OpenAI Compatibility**: Supports standard OpenAI-compatible endpoints.
+> L11: - **Multi-Backend Load Balancing**: Distribute requests across multiple Ollama or LM Studio instances using a **Lea
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6273f41ea52d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ffca3503193e` · [字段定义](../../DATASET.md)*

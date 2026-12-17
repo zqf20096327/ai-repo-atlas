@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 组织维护
 
-**自托管知识库：人写文档，AI agent 经 MCP 读取检索**
+**给个人与 AI agent 用的自托管知识库：编辑、检索、MCP 接入**
 
-DocsMint 是一个可自托管的文档知识库工作区：用富文本/Markdown 编写并按文件夹、分类、标签组织文档，检索结合关键词、语义、容错与图关系，文档编辑后后台自动刷新索引。对外通过 MCP（stdio 桥与 Streamable HTTP，24 个工具）、REST、TypeScript SDK 与 CLI 让 agent 搜索、读取和更新同一份知识；凭据支持全局与按类别 scope 的 key。部署方式为 Docker Compose（含 PostgreSQL、Redis、SeaweedFS、Caddy），或使用托管的 DocsMint Cloud（Free 档含每月 200 次 MCP 调用限制）。
+DocsMint 是一个文档知识库工作区：用富文本编辑器或 Markdown 组织笔记与项目文档，支持文件夹/分类/标签管理；检索层结合关键词、语义、容错与图关系做混合搜索，文档修改后后台自动刷新索引。通过 MCP（24 工具、HTTP 与 stdio 桥）、REST、TypeScript SDK 与 CLI 让 agent 读写同一知识库，类别级 key 控制 read/edit/write 权限。提供 DocsMint Cloud 托管或 Docker 自托管两种运行方式，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ DocsMint 是一个可自托管的文档知识库工作区：用富文本/Markdow
 
 ## 能力要点
 
-- MCP 服务器提供 24 工具/2 提示/3 资源，另有 REST、SDK 与 CLI 四种接入方式
-- 混合检索：关键词+语义+拼写容错+图关系，支持跨语言
-- 文档编辑与元数据变更后台自动刷新检索索引
-- 类别级 read/edit/write 权限控制 agent 可访问范围
+- 混合检索：关键词、语义、拼写容错与跨语言图关系
+- MCP 接入：自托管桥暴露 24 工具、2 prompts、3 resources，另有托管 HTTP 端点
+- 类别级凭证授予明确的 read/edit/write 权限
+- Docker Compose 一键部署，可搭配 OpenRouter 或本地 Ollama
 
 ## 适用场景
 
-- 搭建个人或团队的文档/笔记知识库
-- 让自己的 AI agent 通过 MCP 搜索和更新文档
-- 内网环境用 Docker 自托管整套检索服务
+- 自托管个人/团队知识库并用 Markdown 管理项目文档
+- 让编码 agent 通过 MCP 检索和更新项目知识
+- 本地部署并配合 Ollama 做不依赖云 API 的文档检索
+- 给外部 CLI/应用开放受限范围的知识库 API
 
 ## 场景标签
 
-`知识库管理` `RAG` · 领域:知识与检索
+`知识库管理` `语义搜索` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Write and organize notes, guides, and project documentation in one workspace.
-> L7: agents access to the same documents through MCP, REST, the SDK, or CLI.
+> L3: **Turn your documents into knowledge you and your AI agents can use.**
 > L64: **Self-hosted alternative:** run DocsMint with Docker, create an API
+> L80: - **Keep agents close to the source.** Let your tools search, read, and update
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4bed14aeaaf1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae3bac638a40` · [字段定义](../../DATASET.md)*

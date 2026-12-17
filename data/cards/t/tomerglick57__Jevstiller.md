@@ -2,15 +2,15 @@
 
 ⭐ 94 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
 
-**给重复调用 Jev 分类接口的服务，在本地蒸馏出替代小模型**
+**把重复的分类调用蒸馏成本地小模型的 Jev 兼容代理**
 
-一个位于业务服务与 Jev 分类 API 之间的代理层：先用 Jev 的答案及其完整概率分布在线训练一个小型本地模型（冻结句向量编码器 + 分类头），以 Clopper–Pearson 有限样本界在用户设定的 disagreement 预算内选定路由阈值，确信的请求本地以 ~15 ms 返回 Jev 格式答案，不确定、新分布与 2% 审计流量继续转发 Jev；审计超预算时自动回退全部转发。通过 pip 或 Docker 安装，Python 3.10+，CPU 即可运行，附管理 CLI、Prometheus 指标与 Kubernetes 清单。README 明确指出与 Jev 的一致不等于准确。
+部署在服务与 Jev API 之间的代理/库：先转发全部请求，从 Jev 返回的概率分布中在线训练本地学生模型（冻结句向量编码器 + 分类头），用 Clopper–Pearson 有限样本界校准路由阈值，保证与 Jev 的一致率在用户设定的预算内；不确定输入与 2% 审计流量继续转发 Jev，审计越界则自动回退。以 pip 包与 Docker 镜像提供，带 admin CLI、Prometheus 指标、Kubernetes manifest；README 声明一致率不等于准确率。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从 Jev 答案与概率分布在线蒸馏本地学生模型，无需预先标注数据
-- 以 Clopper–Pearson 精确界保证与 Jev 的一致率落在用户设定预算内，并永久审计、违约自动回退
-- 以 drop-in 代理运行：服务端只需改 BASE_URL，本地答案带 x-jevstiller-source 标头
-- 提供 Prometheus /metrics、admin CLI、TOML 配置、Docker 镜像与 Kubernetes 清单
+- 从 Jev 的完整概率分布在线训练本地学生模型，自动训练/影子测试/晋升
+- Clopper–Pearson 有限样本界校准阈值，2% 永久审计通道，越界自动回退 Jev
+- Drop-in 代理模式：服务不改代码，仅改 TYPESAFE_BASE_URL；本答案延迟约 15–16 ms
+- 未就绪或未理解的请求原样转发（Score 问题、其他端点）
 
 ## 适用场景
 
-- 把高频重复的分类调用（意图路由、是/否判断）部分下沉到本地以降低延迟
-- 无外网出口的内网机器上继续使用 Jev 风格的分类答案
-- 按预算可核查地复现外部分类 API 的行为
-- 通过 admin API 监控审计一致率与本地命中率
+- 把重复调用 Jev 的分类工作负载搬到本地硬件，减少 API 调用
+- 无外网出口的内网环境运行分类服务
+- 毫秒级延迟预算的 agent 循环或 classify-then-act 流水线
+- 不想让每次分类依赖单一外部 API 与其速率限制
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L15: Put Jevstiller in front of a repeated Jev classification call. At first every request still goes to Jev. From Jev's
-> L17:  Your services call Jevstiller instead of Jev. Most requests are answered by the local model in about 16 ms; the un
-> L147:  A request goes to the router. Confident, in-distribution input is answered by the local student; uncertain, novel
+> L103: Operations: a TOML config, an admin API and CLI (`jevstiller admin ...`), Prometheus `/metrics`, `/readyz`, JSON l
+> L109: - **stuntd** is the closest project. It is also a local Jev-compatible proxy that learns a head per question (on t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1d3ddf1b17db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6cc32f05a776` · [字段定义](../../DATASET.md)*

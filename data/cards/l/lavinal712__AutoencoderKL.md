@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
 
-**面向研究者的 AutoencoderKL（VAE）训练与评测工具包**
+**为研究者提供训练、微调与评测自编码器的 PyTorch Lightning 工具包**
 
-基于 PyTorch Lightning 的训练脚本集合，用于训练和微调 Stable Diffusion VAE 与 FLUX VAE，并支持 VQ-VAE、VQGAN 等量化模型（VQ/RVQ/FSQ/LFQ）。评测环节用 torchmetrics 计算 rFID、PSNR、SSIM、LPIPS 等重建指标，提供多 GPU 评测脚本、ImageNet 默认数据集及 HuggingFace 权重加载。训练通过 configs 目录中的配置文件驱动，README 附学习率、判别器启用时机等训练建议。面向需要自行修改与扩展代码的研究场景。
+基于 PyTorch Lightning 的自编码器训练工具包，支持训练与微调 Stable Diffusion、FLUX、Qwen-Image、HunyuanImage、Wan、CogVideoX 等使用的图像与视频自编码器，含 VQ-VAE/VQGAN 及 VQ/RVQ/FSQ/LFQ 量化方法。通过 YAML 配置文件定义模型、数据与训练设置，模块化组合编码器、解码器、正则器、损失与指标；集成 Hugging Face Diffusers 加载预训练模型并导出微调结果；用 PSNR/SSIM/LPIPS/rFID/rFVD 评测重建质量，附训练配方指南。面向做扩散模型研究的开发者与科研人员。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 支持 Stable Diffusion VAE 与 FLUX VAE 的训练与微调
-- 支持 VQ/RVQ/FSQ/LFQ 四种量化的 VQ-VAE 与 VQGAN 训练
-- rFID/PSNR/SSIM/LPIPS 重建质量评测，含多 GPU 评测脚本
-- 提供 ImageNet 上的基准评测结果表
+- 训练/微调 SD、FLUX、Qwen-Image、Wan、CogVideoX 等使用的图像与视频自编码器
+- 支持 VQ、RVQ、FSQ、LFQ 量化方法的 VQ-VAE/VQGAN 训练
+- YAML 配置驱动的模块化组件组合（编码器/解码器/正则器/损失/指标）
+- PSNR、SSIM、LPIPS、rFID、rFVD 重建质量评测与训练指南
 
 ## 适用场景
 
-- 为自己的数据集训练或微调 Stable Diffusion 的 VAE
-- 训练 VQ-VAE/VQGAN 等量化自编码器模型
-- 对多个 VAE 权重在 ImageNet 上做重建质量基准评测
-- 将训练好的 Lightning 模型转换为 diffusers 格式
+- 为 Stable Diffusion 或 FLUX 训练/微调 VAE
+- 实验不同向量量化方法训练 VQGAN
+- 多 GPU 从头训练图像自编码器并评测重建质量
 
 ## 场景标签
 
-`模型评测` `微调` · 领域:评测与运维
+`微调` `模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L9: There are many great training scripts for VAE on Github. However, some repositories are not maintained and some are 
-> L11: - Support training and finetuning both Stable Diffusion VAE and FLUX VAE.
-> L13: - Support evaluating reconstruction quality with rFID, PSNR, SSIM, and LPIPS.
+> L9: There are many great scripts for training VAE on Github. However, some repositories are no longer actively maintaine
+> L13: - Train and fine-tune a variety of image and video autoencoders, including those used in Stable Diffusion, FLUX, Qw
+> L37: AutoencoderKL uses YAML configuration files to define models, datasets, and training settings. You can start with o
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7778eabbc0ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1440366fdbd1` · [字段定义](../../DATASET.md)*

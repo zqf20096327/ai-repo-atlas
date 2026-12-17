@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/SMJAI/open-memory-protocol) · 个人维护
 
-**跨工具共享 AI 记忆的开放协议与参考服务器**
+**跨工具可移植的 AI 记忆开放协议及参考服务器**
 
-供应商中立的规范，定义 AI 工具如何存储、检索与共享用户记忆：包含 Memory Object 模式、记忆类型（episodic/semantic/procedural）、REST API、认证与导入导出。同时提供可用 Docker 一条命令运行的自托管参考服务器、TypeScript/Python SDK 计划，以及面向 Claude（MCP）、OpenAI、Cursor 等工具的适配器。通过 OMP Bridge 浏览器扩展可在 ChatGPT、Claude.ai、Gemini、Perplexity 网页版间保存与交接对话记忆。面向希望打通多个 AI 工具记忆的开发者与用户。
+OMP 是关于 AI 工具如何存储、检索与共享用户记忆的厂商中立规范，包含内存对象模式（情景/语义/程序性三类）、REST API（CRUD 与语义搜索）、认证与可移植的导出/导入格式。项目同时提供可自托管的参考服务器（Node.js 22+，支持 npx 与 Docker 一键运行）、官方托管实例、浏览器扩展（OMP Bridge）与 CLI。通过 MCP 适配器接入 Claude Desktop/Claude Code，通过注入 .cursorrules、copilot-instructions、AGENTS.md 等方式接入 Cursor、Copilot、Codex CLI，并支持跨工具会话交接。服务器可配置 Anthropic 或 OpenAI key 启用记忆抽取与压缩。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 定义 Memory Object/记忆类型/REST API/认证/导入导出的规范
-- 自托管参考服务器（npx omp-server 或 Docker 单命令运行）
-- Claude（MCP）、Claude Code、Cursor、Copilot、Codex CLI 等适配器
-- OMP Bridge 浏览器扩展支持跨网页 AI 工具对话交接
+- 规范+参考服务器+适配器的完整组合，自托管一行 Docker 命令即可运行
+- 提供公开托管服务器与移动端 PWA，无需安装即可试用
+- 适配器覆盖 Claude (MCP)、Cursor、GitHub Copilot、Codex CLI 及任意 AI CLI
+- 记忆导出/导入采用可移植 JSON 格式，支持跨服务器迁移
 
 ## 适用场景
 
-- 让 Claude 记住的偏好可被 Cursor 或自建 agent 读取
-- 在不同 AI 工具间自动延续同一对话上下文
-- 自托管服务器集中管理并自主掌控 AI 记忆数据
+- 让 Claude 与自建 agent 共享同一份用户记忆
+- 在 ChatGPT 与 Claude Code 之间自动交接对话上下文
+- 自托管记忆服务器，避免记忆数据留在厂商数据库中
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L29: **Open Memory Protocol** is a vendor-neutral specification for how AI tools store, retrieve, and share memory about
-> L32: - **A specification** — a precise definition of memory objects, storage format, and HTTP API
-> L33: - **A reference server** — self-hostable, open-source, runs in Docker in one command
+> L33: **Open Memory Protocol** is a vendor-neutral specification for how AI tools store, retrieve, and share memory about
+> L37: - **A reference server** — self-hostable, open-source, runs in Docker in one command
+> L39: - **A set of adapters** — plug-ins for Claude (MCP), OpenAI, Cursor, and more
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `eba9eed0433b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8ba7c7601ac4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
-**面向 GPU 机器的 LLM 推理裸金属操作系统**
+**直接启动并经 HTTP 提供 LLM 推理的裸金属操作系统**
 
-用 Rust 编写的以模型为管理对象的操作系统：无进程、无用户态、无文件系统，内核直接从 ring 0 驱动 GPU，通过 HTTP/SSE 提供模型服务。以对象组统一管理权重、KV 缓存、专家与 GPU 程序，用 Images/Instances 与 Steps 替代进程与调度器抽象，全机共享 VRAM/RAM 预算，空闲模型可停驻并在请求到达时唤醒。GPU 需通过裸金属或 KVM/VFIO 直通提供；训练模块处于开发中。
+用 Rust 编写的面向模型的操作系统：无进程、无用户空间、无文件系统，内核以 ring 0 直接驱动 GPU，管理权重、KV 缓存、专家与 GPU 程序等对象，替代通用 OS 的分页/进程/调度器/套接字/文件等抽象。机器启动后即以 HTTP/SSE 提供推理服务，支持单卡多模型与显存共享预算；训练部分对象已就位但前反向 Step 仍在开发。需 Python 3.11+、预置权重与 KVM/VFIO 环境，支持 RTX 5090 等 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内核直接在 ring 0 驱动 GPU，沿 NIC→TCP→HTTP→tokenizer→GPU launch 单核流水线处理请求
-- 以 Images/Instances/Steps 替代进程与调度器，权重经 DMA 在磁盘/RAM/VRAM 间放置
-- 全机统一 VRAM/RAM 预算，支持多模型共享一张 GPU 与空闲模型停驻/唤醒
-- README 给出与 llama.cpp、SGLang、vLLM 的基准数据及 job ID 收据
+- 内核 ring 0 直接驱动 GPU，复用 cuBLAS/SGLang 等生产二进制的 GPU kernel
+- 以对象组/镜像/实例/Step 替代分页、进程、调度器、文件等 OS 抽象
+- HTTP/SSE 服务，支持 JSON 与 SSE 流式补全及就绪探针
+- OS 级显存预算：模型按需求借用显存，空闲模型驻留 RAM 可 1.19 秒恢复
 
 ## 适用场景
 
-- 在单卡 GPU 机器上以裸金属或 KVM 直通方式直接启动模型服务
-- 在一块 GPU 上同时服务多个模型并按需分配显存
-- 需要低冷启动延迟、模型可停驻唤醒的服务场景
+- 在 GPU 裸金属或 GPU 直通的 KVM 虚拟机上直接提供模型推理服务
+- 在单张 32GB 卡上同时服务多个模型并共享显存
+- 对冷启动时间敏感的模型服务场景
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 > L3:  A bare-metal operating system for LLM inference and training.
 > L10: unchanged from production binaries (cuBLAS, Strata, SGLang), and answers
 > L11: HTTP/SSE requests with tokenization, batching and GPU launch all on one core.
-> L135: - **Inference** serves complete HTTP/SSE requests for every model above, one
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f9e75dcc77ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `911ff1f79a1e` · [字段定义](../../DATASET.md)*

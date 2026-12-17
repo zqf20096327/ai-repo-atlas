@@ -1,10 +1,10 @@
 # Bredrumb/TomoriBot
 
-⭐ 71 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://docs.tomoribot.app) · 个人维护 · 中文 README
+⭐ 71 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://docs.tomoribot.app) · 个人维护
 
-**自托管 Discord 个人 AI 助手：记忆、多人格、工具调用**
+**可自托管的多角色 Discord AI 助手机器人**
 
-开源的 Discord 个人 AI 助手与角色扮演系统，受 SillyTavern 与 Clyde 启发。功能包括持久跨频道记忆、可导出/导入的人格卡（支持转换 SillyTavern 卡片）、网页搜索、定时任务、图像/视频/语音生成、MCP 服务器连接、斜命令配置界面。支持云端 API 与本地模型，可完全本地化部署（本地 LLM、ComfyUI、本地语音模型、加密数据库）。提供公共邀请 bot 或自行搭建两种使用方式，需 Bun v1.4.5+、PostgreSQL 或 Docker 及 Discord bot token。
+面向 Discord 服务器的个人 AI 助手与角色扮演系统，受 SillyTavern 与 Clyde 启发。功能包括持久记忆、可创建/导出的多 Persona（兼容 SillyTavern 卡片导入）、网页搜索、定时任务提醒、图像/视频/语音生成、MCP 服务器连接，以及通过斜杠命令在不离开 Discord 的情况下完成配置与权限管理。支持云端 API 或本地模型，可完全本地部署（本地 LLM、ComfyUI、本地语音模型与加密数据库）。提供公共邀请实例或自托管两种使用方式，许可证为 AGPLv3。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 多人格系统：人格可创建、导出分享，支持转换 SillyTavern 角色卡
-- 持久记忆与跨频道/服务器上下文保持
-- 完全本地部署路径：本地 LLM + ComfyUI + 本地语音/搜索模型
-- 斜命令与交互菜单在 Discord 内完成全部配置，支持连接 MCP 服务器
+- 多 Persona 支持与 SillyTavern 卡片导入转换
+- 跨频道/服务器的持久记忆与工具调用（搜索、提醒、生成）
+- 支持 API 云端模型与本地 LLM/ComfyUI/本地语音模型的全本地部署
+- 斜杠命令与交互菜单完成配置，可连接 MCP 服务器
 
 ## 适用场景
 
-- 给 Discord 服务器加一个有人格、能记住成员对话的 AI 伙伴
-- 在 Discord 里做角色扮演或多人格互动
-- 自托管一个不依赖云服务的本地 AI 助手
-- 配置定时提醒、网页搜索、语音/图像生成等工具能力
+- 在 Discord 服务器中运行自定义性格的 AI 助手或角色扮演伙伴
+- 希望数据完全留在本地的自托管部署
+- 为不同成员配置各自独立记忆与人格
 
 ## 场景标签
 
-`AI 助手` `图像生成` `语音合成` · 领域:对话与助手
+`AI 助手` `聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: A self-hosted and customizable personal AI assistant/role-playing system for Discord with memory, multiple personas,
-> L34: TomoriBot is a free and open-source personal AI assistant and role-playing system for Discord, inspired by SillyTav
 > L52:  TomoriBot can run itself and its encrypted database on your own PC, with a local LLM for conversations, ComfyUI fo
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9424237d2927` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `39b130ccb6d6` · [字段定义](../../DATASET.md)*

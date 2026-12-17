@@ -2,9 +2,9 @@
 
 ⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
 
-**给 CLI 编码 agent 的可视化人机决策管道：JSON 进、改后 JSON 出**
+**给 CLI 编码 Agent 提供可视化人工审核层的管道工具**
 
-Go 编写的 3MB 单二进制 Unix 管道工具：从 stdin 读取 JSON，弹出系统原生 WebView 窗口，人通过拖拽、编辑、排序、跳过步骤做可视化决策，修改后的 JSON 写回 stdout，agent 继续执行。内置 token 阈值过滤（默认 3000），短内容直接透传不弹窗。支持 plan 与 graph 两种视图，diff/table 等在路线图中。面向配合 Codex CLI、Claude Code、Gemini CLI、Cursor 等 agent 使用，通过技能目录或项目配置文件接入。UI 支持 7 种语言。macOS 经 CI 验证，Linux/Windows 未测试。
+AVC 是一个 Go 编写的命令行管道工具：读取 AI Agent 输出的 JSON（执行计划、依赖图），弹出原生 WebView 窗口让人工审核（拖拽排序、编辑标签、跳过步骤），确认后将修改后的 JSON 输出到 stdout，本身不执行任何步骤。内置 token 阈值过滤（默认 3000，短内容直通），提供 SKILL.md 一键安装到 codex/claude/gemini/copilot 的技能目录，UI 支持 7 种语言。macOS 提供 Homebrew 预编译包，也可用 Go 从源码构建；Linux/Windows 尚未经 CI 验证。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ Go 编写的 3MB 单二进制 Unix 管道工具：从 stdin 读取 JSON，弹出
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- stdin JSON → 原生 WebView 交互 → stdout 修改后 JSON 的管道模式
-- token 阈值过滤：短内容透传，超 3000 token 才弹窗
-- plan/graph 视图就绪，支持拖拽排序、编辑、跳过、增删步骤
-- agent 无关：提供 Claude Code / Codex / Gemini / Cursor 的技能与配置接入方式
+- stdin JSON 进、人工交互审核、stdout 修改后 JSON 出的 Unix 管道模式
+- SKILL.md 安装方式自动探测已装 Agent（~/.claude、~/.codex 等）
+- token 阈值智能过滤：短内容直通不弹窗
+- 单二进制、零依赖，使用系统原生 WebView
 
 ## 适用场景
 
-- 让 agent 生成的多步执行计划经人工可视化确认后再执行
-- 在终端管道中人工审阅并修改 agent 输出的架构图或迁移方案
-- 为多种 CLI 编码 agent 统一挂一个人工决策 UI
+- 让 AI Agent 在执行数据库迁移等计划前先经人工确认
+- 审核 Agent 生成的服务依赖图并调整拓扑
+- CLI 工作流中替代纯文本阅读 JSON 计划
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 交互
+ · 领域:开发者工具/AI Agent 工作流
 
 ## 证据(README 行号)
 
-> L223: ## Using AVC with AI Agents
-> L227: ### ⭐ Method 1: Install as a Skill (Recommended)
+> L185: AVC is **agent-agnostic** — it works with any AI coding agent that can execute shell commands.
+> L254: |**Agent is CPU, AVC is Display**|Agents do the thinking. AVC does the showing.|
+> L256: |**Unix Philosophy**|stdin in, stdout out. Compose with any pipe|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `79484aa281a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `20cb30035827` · [字段定义](../../DATASET.md)*

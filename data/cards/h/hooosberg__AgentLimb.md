@@ -2,9 +2,9 @@
 
 ⭐ 103 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://agentlimb.com/) · 个人维护 · 中文 README
 
-**让任意 MCP agent 控制真实 Chrome 多后台标签的本地桥**
+**让任意 MCP 客户端控制真实 Chrome 多标签页的本地桥**
 
-由 Chrome 扩展与本地 MCP 桥（127.0.0.1）组成的工具，使支持 MCP 的 AI agent 能控制用户已登录的真实 Chrome 浏览器：多 profile 路由、后台多标签并发操作、原生静默文件上传、网络请求与控制台捕获、JS 执行与无障碍树读取。MIT 许可，无云端中继与遥测，零 npm 运行时依赖。授权通过复制连接提示完成，30 分钟窗口内首个连接的 agent 被信任；单控制器串行执行，任务忙碌时拒绝切换。提供侧边栏聊天界面。
+由 Chrome 扩展与本地 MCP host（127.0.0.1）组成的浏览器控制桥：AI 代理经 stdio MCP 发起工具调用，host 经 SSE/POST 与扩展通信，在后台标签组中并发操作多个标签页与多个 Chrome profile，支持原生静默文件上传、网络请求与控制台捕获、无障碍树读取、批量动作（单次最多 20 步）。MIT 许可、零 npm 运行时依赖，仅用 Node 内置模块。授权通过复制连接提示在 30 分钟窗口内完成首次信任。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 复用真实登录态，后台多标签操作不抢占前台焦点
-- upload_file 无 OS 对话框静默上传文件
-- browser_batch 单次调用提交最多 20 个动作
-- 同时连接最多 6 个 MCP host，按客户端分别保存信任
+- 17 个原生工具：JS 执行、网络/控制台捕获、无障碍树读取、批量调用
+- 后台多标签并发与多 Chrome profile 路由，不抢占前台焦点
+- 原生静默文件上传（upload_file），无需系统文件对话框
+- 100% 本地运行，零云中继、零遥测、零 npm 运行时依赖
 
 ## 适用场景
 
-- 让 AI agent 在已登录的浏览器里批量发布内容或填表
-- 需要复用真实 Cookie 与扩展的浏览器自动化
-- 多个 AI 客户端共享同一浏览器但串行控制
+- 让 Claude Code / Cursor 等 MCP 客户端操作我日常登录的 Chrome
+- 批量内容发布与表单填写中的静默多文件上传
+- 多标签页并行自动化任务而不用切换窗口
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: **AgentLimb is a cross-platform, MIT open-source Chrome extension + 100% local MCP bridge (`127.0.0.1`) that lets a
-> L101: |Local host|`host/` `bin/`|MCP stdio server + local HTTP/SSE bridge|
+> L17: **AgentLimb is a cross-platform, MIT open-source Chrome extension + 100% local MCP bridge (`127.0.0.1`) that lets a
+> L21: - **MIT Open Source & 100% Local**: Standard OSI MIT license (safe for personal and commercial use), zero cloud rel
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `89be91060b9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cc9fff13d529` · [字段定义](../../DATASET.md)*

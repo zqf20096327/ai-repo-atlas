@@ -2,9 +2,9 @@
 
 ⭐ 71 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AutomationPanda/gherkin-guidelines-for-ai) · 个人维护
 
-**供 AI 编码代理使用的 Gherkin 场景编写规范文档**
+**供 AI agents/specs 使用的 Gherkin 场景编写指南文件**
 
-一个 Markdown 格式的 Gherkin 场景编写规范文件（gherkin-guidelines.md），供人工阅读学习或作为上下文喂给 AI specs、agents 与 skills，用于生成验收标准与测试用例场景。文档内嵌若干风格选择（Cucumber 兼容语法、kebab-case 文件名、2 空格缩进等）并逐条列出可选替代方案，用户可编辑文件调整。集成方式包括粘贴到对话、作为项目上下文引用、配置为规则或技能等。安装方式为直接复制文件到项目。
+本仓库以单文件 gherkin-guidelines.md 的形式提供编写 Gherkin 场景的规范，内容为 Cucumber 兼容语法下的风格约定（文件命名、缩进、Rule 分组等），并说明可按需编辑选择替代风格。使用方式是人工阅读学习，或作为上下文文件提供给 Claude、Cursor、Codex、Copilot 等 AI coding agents，通过粘贴、规则、技能、context engineering 等方式集成，用于生成验收标准与测试场景。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 提供 Gherkin 场景编写规范的单文件上下文文档
-- 以表格列出内嵌风格选择及其替代方案，可自行编辑
-- 给出 5 种 AI 代理集成方式（粘贴/引用/规则/技能/上下文工程）
-- 语法与 Cucumber 兼容
+- 提供 Cucumber 兼容的 Gherkin 风格约定表，含可编辑的替代选项
+- 支持粘贴上下文、规则、技能/子代理、context engineering 等多种集成方式
+- 覆盖 BDD 自动化、测试规划、探索性测试、验收标准、spec-driven development 五类用法
 
 ## 适用场景
 
-- 让 AI 编码代理按规范生成 Gherkin 场景与验收标准
-- BDD 测试自动化中生成或修改场景并辅助代码评审
-- 在编写用户故事时生成 Gherkin 格式的验收标准
-- 规约驱动开发：从审批后的 feature spec 生成产品与测试代码
+- 让 AI coding agent 按统一规范生成 *.feature 场景文件
+- 为用户故事生成 Gherkin 格式的验收标准
+- 用 Playwright 探索应用后把行为记录为 Gherkin 场景
+- 在 spec-driven 开发流程中从规范生成产品代码与测试代码
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: `gherkin-guidelines.md`
+> L4: provides guidelines for writing _good_ Gherkin scenarios.
 > L6: Feed it as context to AI specs, agents, and skills to generate scenarios for acceptance criteria and test cases.
+> L38: should be treated as a context file for AI coding agents like Claude, Cursor, Codex, or Copilot.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d37705f35fe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ec51395f1e04` · [字段定义](../../DATASET.md)*

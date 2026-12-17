@@ -2,9 +2,9 @@
 
 ⭐ 199 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/ferretgeek/prokbot-plus) · 个人维护 · 中文 README
 
-**自托管 Grok Bot 服务端，用自己选的模型运行官方客户端**
+**自托管 Grok Bot 服务端：用自己的模型跑官方 AI 助手客户端**
 
-把 xAI Grok Bot 的服务端以 Docker 容器形式部署到用户自己的 Linux 服务器上，并给官方客户端打补丁使其连接该服务器；在原版基础上扩展了 Windows/Linux 桌面客户端、自开发 Android App 和网页版，接入 Anthropic Messages、OpenAI Responses、OpenAI Chat 三种模型接口，支持联网搜索、生图、命令执行审批、记忆与定时任务。对话、文件和记忆存储在用户服务器上，遥测与自动更新已关闭。仅限非商业使用，客户端版本固定、需等待项目适配官方新版。
+将 xAI Grok Bot 的服务端以 Docker 容器部署到用户自己的 Linux 服务器，并对官方客户端打补丁使其连接自建服务器。Plus 版新增 Windows/Linux 桌面客户端、自开发 Android App 与网页版，支持 Anthropic Messages、OpenAI Responses、OpenAI Chat 三种模型接口，每个 Bot 可配置主模型与备用模型；提供 doctor/init/up 等一条命令部署工具与 AI 可执行的部署手册。服务器无需显卡，模型走 API；界面、记忆、定时任务沿用原版，遥测与自动更新关闭。非官方项目，仅限非商业使用。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 支持 Anthropic Messages / OpenAI Responses / OpenAI Chat 三种接口，每个 Bot 可单独指定模型与备用模型
-- 多端客户端：Windows/Linux 桌面、自开发 Android App、网页版（配对码登录）
-- Bot 可执行命令、开浏览器、处理文件，执行前弹出操作审批卡片
-- 一条命令部署工具：doctor/init/up/status，附 AI 可照做的部署手册
+- Anthropic/OpenAI 三种模型接口，每个 Bot 单独指定模型与备用模型
+- 多客户端覆盖：Windows、Linux、Android App、网页版配对码登录
+- 一条命令部署运维（doctor/init/up/status/备份）与 AI 可照做的部署手册
+- 对话、文件和记忆存自建服务器，无需显卡
 
 ## 适用场景
 
-- 在家里或自己的服务器上运行 AI 助手，数据不出本地
-- 用自己的模型接口驱动带电脑操作能力的 Bot
-- 在手机、平板、桌面多端访问同一个自托管助手
+- 在自己服务器上运行 AI 助手，数据不经过官方云端
+- 局域网内用自选模型接多端客户端聊天和桌面操作
+- 给官方客户端打补丁接入 Anthropic/OpenAI 格式的模型接口
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L33: Grok Bot 是 xAI 的 AI 助手应用。它的 Bot 除了聊天，还有自己的一台 Linux 电脑，能跑命令、开浏览器、处理文件，有记忆和定时任务。原版只能连官方云端。
 > L35: ProkBot 把服务端用 Docker 搬到你自己的服务器上，再给官方客户端打补丁，让它连你的服务器。**ProkBot Plus** 在此基础上增加了：
 > L38: - **更多模型接口**：Anthropic Messages、OpenAI Responses、OpenAI Chat 三种格式，可以给每个 Bot 指定主模型、思考强度和备用模型；
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `957f9fb87309` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b361357ab00c` · [字段定义](../../DATASET.md)*

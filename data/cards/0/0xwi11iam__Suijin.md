@@ -1,10 +1,10 @@
 # 0xwi11iam/Suijin
 
-⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/0xwi11iam/Suijin) · 个人维护
+⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/0xwi11iam/Suijin) · 个人维护 · 中文 README
 
-**给漏洞赏金猎人与 CTF 选手的自主 Web 渗透测试 agent 框架**
+**面向漏洞赏金猎人与 CTF 选手的自主 Web 渗透测试 AI Agent 框架**
 
-基于 LangGraph 的自主红队/Web 渗透测试框架：对指定目标执行侦察、利用、后渗透与报告生成，发现需运行 POC 并匹配目标派生标记后才计为确认，证据做内容寻址防篡改。支持多 agent 蜂群协作、会话发现、一次性沙箱容器运行、跨任务记忆与死账本去重；带操作员控制台可暂停、转向、接管任意 agent。面向漏洞赏金猎人、渗透团队、CTF 选手与安全研究者，内置含 22 个 flag 的本地靶场实验室。
+Suijin 是一个开源的全自主红队/Web 应用渗透测试框架，基于 LangGraph 构建。用户指定目标后，系统进行侦察、拆分任务车道并并行生成多个专家 agent（含 IDOR、注入、SSRF 等 9 类漏洞专家），发现须经实际运行 POC 并获得目标返回的标记才被确认为 finding。提供浏览器操作台（chats、swarm、mesh、findings 等页面）、终端 TUI、哈希链审计日志，以及通过 `suijin box` 管理的容器化运行环境（OrbStack/Docker）。开发者标注项目仍在积极开发中。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 确认发现须运行 POC 并匹配唯一目标标记，证据内容寻址防篡改
-- 多 agent 蜂群：协调器分派、会话网格共享死路、跨目标隔离
-- 确定性观察引擎从累积证据检测 IDOR 与访问控制缺陷
-- suijin box 一键构建密封 Linux 容器运行环境
+- 并行 agent swarm：任务车道队列、空闲 agent 自动认领、跨 agent 消息 mesh
+- finding 需 POC 实际运行且目标返回验证标记，证据内容寻址且防篡改
+- 观测引擎从累积 HTTP 证据中确定性检测 IDOR 与访问控制缺口
+- 内置练习靶场（15 个服务、约 100+ 漏洞实例、22 个 flag）供安全演练
 
 ## 适用场景
 
-- 加载赏金计划规则后对 in-scope 目标自动化挖掘并获取已验证发现
-- 授权渗透测试中用多 agent 并行分工覆盖目标面
-- CTF 练习中切换 flag 导向模式刷内置靶场
-- 研究者用链验证测试与基准评分评估 agent 改动效果
+- 对漏洞赏金项目范围内的目标运行自主侦察与验证，产出带证据的 finding
+- 渗透测试团队多 agent 分工测试同一目标并共享已排除路径
+- CTF 练习中切换 profile 以夺旗为目标运行 agent
+- 安全研究者通过链式验证测试为 agent 平台评分
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `网络安全` · 领域:Agent 开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Your team of fully autonomous web app pentesters and red teamers for any situation.
-> L35: You tell it what to test. It maps the product landscape, spawns the right
-> L39: post-exploitation, report — like a pentester who never gets tired,
+> L45: You point it at a target. It maps the landscape, splits the work into
+> L209: Suijin is two programs and a contract between them: a Python backend
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `288917552fa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `61e7bb623677` · [字段定义](../../DATASET.md)*

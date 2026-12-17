@@ -2,15 +2,15 @@
 
 ⭐ 91 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/.github) · [官网](https://ultralytics.com) · 组织维护
 
-**Ultralytics 组织级 GitHub 社区健康文件与模板仓库**
+**Ultralytics 组织级社区资源库：模板、工作流与贡献规范**
 
-该仓库存放 Ultralytics 组织范围内的 GitHub 社区健康文件：Issue 模板、Pull Request 模板、贡献指南、GitHub Actions 工作流以及公开的组织主页配置，用于在各 Ultralytics 项目间标准化社区协作流程。面向 Ultralytics 团队成员（作为新仓库默认模板）和社区贡献者（提交 Issue/PR 前查阅指南）。仓库本身不含模型代码，内容以 AGPL-3.0 发布。
+Ultralytics 组织的 .github 特殊仓库，集中存放跨项目共享的资源：GitHub Actions 工作流、Issue 与 PR 模板、贡献指南，用于标准化组织内所有项目及社区协作流程。供 Ultralytics 团队成员作为新仓库默认配置，也供社区贡献者提交前查阅。本身不含模型代码，服务对象是围绕 YOLO 等 AI 项目的协作者；内容以 AGPL-3.0 许可发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,23 +20,23 @@
 
 ## 能力要点
 
-- 提供 Issue 与 Pull Request 结构化模板
-- 组织级共享的 GitHub Actions 工作流
-- 统一的贡献指南，覆盖全部 Ultralytics 项目
+- 组织级 Issue/PR 模板与贡献指南共享机制
+- GitHub Actions 自动化工作流
+- AGPL-3.0 许可发布
 
 ## 适用场景
 
-- 向 Ultralytics 各项目提交 Issue 或 PR 时使用对应模板
-- Ultralytics 团队成员为新仓库套用默认社区健康文件
-- 了解 Ultralytics 组织的社区协作规范
+- 为 Ultralytics 相关项目贡献 issue 或 PR 前查看规范
+- 了解 Ultralytics 组织的协作流程与社区渠道
 
 ## 场景标签
 
- · 领域:开源社区治理/AI 组织基础设施
+ · 领域:开发者工具/社区协作
 
 ## 证据(README 行号)
 
 > L14: The `.github` repository is a special GitHub feature that helps standardize interactions across all Ultralytics pro
+> L16: - **GitHub Actions Workflows**: Automated sequences that enhance our development and deployment cycles. These workf
 > L17: - **Issue Templates**: Structured templates designed to improve the clarity and completeness of issue reports. This
 
 ## 星数曲线
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `ca80eda42bf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0cd561d2882f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/anhermon/awesome-agent-observability) · [官网](https://anhermon.dev/awesome-agent-observability/) · 个人维护
 
-**面向 agent 工程师的 LLM 可观测性与评测工具策展清单**
+**LLM 与 AI Agent 可观测性/评测工具的策展清单**
 
-一份收录 LLM 与 AI agent 可观测性、追踪与评测工具的策展清单，覆盖 OpenTelemetry GenAI 语义约定、追踪平台、coding-agent 遥测、评测框架、agent/harness 基准、MCP 服务器测试与 guardrails。条目按收录标准筛选（活跃、维护中、至少 8 周历史），多数条目经本地模型或 mock 后端实际运行验证，命令与输出存于 evidence/ 目录，并设有每周自动复查仓库存续的作业。
+面向构建或运行 AI Agent 的工程师，收录追踪、评测、LLM-as-judge、护栏、OpenTelemetry GenAI、MCP 测试等工具、标准与基准。条目按标准与插桩、追踪平台、trace 后端、编码 Agent 遥测等板块组织，含对比表与可运行的 Recipes；收录有准入门槛（存活、维护、至少 8 周历史），新增条目经动手运行验证，命令与输出存于 evidence/，并有每周任务复查仓库状态。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 条目经本地运行验证，命令与输出存于 evidence/
-- 每周作业自动复查各仓库是否存续、未归档、有近期提交
-- 对比表逐项核实各追踪平台的自托管与 OTel GenAI 约定支持
-- 提供 LiteLLM 网关追踪等可直接复用的 Recipes
+- 覆盖 OTel GenAI 语义约定、追踪平台、评测框架、Agent 基准、MCP 测试与护栏等板块
+- 平台对比表标注许可证、自托管、OTLP 摄入与内置评测，逐项注明证据来源
+- 条目收录前经动手安装运行验证，命令与输出存于 evidence/
+- 每周任务复查各仓库是否存在、是否归档、是否有近期提交
 
 ## 适用场景
 
-- 为自己的 agent 应用挑选追踪与评测工具
-- 给 coding-agent CLI 配置用量与成本遥测
-- 测试 MCP 服务器的合规性与安全性
-- 对应用或 agent 做红队测试时选工具
+- 为 LLM/Agent 应用挑选追踪与可观测性平台
+- 选择 LLM-as-judge 或确定性输出的评测框架
+- 对 MCP 服务器做一致性测试与安全扫描
+- 统计 Claude Code 等编码 Agent CLI 的 token 用量与成本
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` `精选清单` · 领域:评测与运维
+`精选清单` `LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L1: # Awesome Agent Observability Awesome
 > L3: > Tools, standards, and benchmarks for tracing and evaluating AI products (LLM apps, agents, coding-agent harnesses,
 > L5: For engineers who build or run AI agents and need to see what a run did, what it cost, and whether it was right. It 
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3baa407d076e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `98e0902f6c60` · [字段定义](../../DATASET.md)*

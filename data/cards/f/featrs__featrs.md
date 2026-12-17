@@ -2,9 +2,9 @@
 
 ⭐ 77 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
 
-**Rust 特征工程库：基于 Polars 提供预处理转换器**
+**Rust/Python 的 Polars 原生特征工程库**
 
-受 scikit-learn 启发、构建在 Polars 之上的 Rust 特征工程库，所有转换作用于 DataFrame 并保留列名。提供缩放、归一化、类别编码、缺失值填补、多项式/时序特征生成、文本向量化、特征选择与 Pipeline 组合等约 50 个转换器，含按列统计自动选择策略的 AutoScaler/AutoImputer/AutoPipeline，以及输出 schema 报告与数据质量报告。通过 Cargo 依赖引入，MIT 许可。
+受 scikit-learn 启发的特征工程库，同时提供 Rust crate 与 Python 包：所有变换基于 Polars DataFrame 原生执行并保留列名。Python 侧将 50 个 transformer 以 scikit-learn estimator API 暴露，底层为同一套 Rust 代码（PyO3 扩展），Polars 帧经 Arrow C Data Interface 零拷贝跨入 Rust 并释放 GIL。覆盖缩放、编码、插补、分布变换、时间序列/日期特征、文本向量化、特征选择、流式拟合与 Auto* 自动化变换；兼容 Pipeline、ColumnTransformer、cross-validation 与 check_estimator。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 约 50 个转换器覆盖缩放、编码、填补、生成、选择、Pipeline
-- AutoScaler/AutoImputer/AutoPipeline 按列统计自动选择策略
-- Pipeline/ColumnTransformer/FeatureUnion/CachedPipeline 组合机制
-- FeatureNamesOut 与 validate_schema 提供输出列与输入校验
+- 50 个 transformer 经 PyPI 提供，同一 Rust 实现（非 Python 移植）
+- 输入输出支持 Polars/pandas/NumPy，set_output 可切换容器
+- 支持 scikit-learn Pipeline/clone/check_estimator 与 pickling
+- 流式 FitPartial、StreamingPipeline 与 O(1) 内存的 OnlineStatistics
 
 ## 适用场景
 
-- 为 Rust 数据科学流水线做表格特征预处理
-- 对时间序列生成滞后、滚动窗口与差分特征
-- 文本列的词袋/TF-IDF/n-gram 特征提取
-- 自动推断并组装整表预处理 Pipeline
+- 为 Rust 数据流水线做缩放、编码与插补等预处理
+- 在 Python 中用 sklearn Pipeline 组合 Rust 实现的 transformer
+- 对批量数据流做增量 fit 与懒式 transform
+- 生成数据质量报告与推荐预处理方案
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L9: Feature engineering library for Rust, inspired by scikit-learn.
-> L11: Built on Polars — all transformations operate natively on `DataFrame` and preserve column names.
-> L37: |Category|Component|Description|
+> L11: Feature engineering library for Rust and Python, inspired by scikit-learn.
+> L13: Built on Polars — all transformations operate natively on `DataFrame` and preserve column names.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8bc812ed8e48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fe49b75c8758` · [字段定义](../../DATASET.md)*

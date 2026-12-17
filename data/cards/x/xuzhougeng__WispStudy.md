@@ -2,15 +2,15 @@
 
 ⭐ 97 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xuzhougeng/WispStudy) · [官网](https://citebox.app/) · 个人维护 · 中文 README
 
-**本地优先的文献管理与阅读工具，集成 AI 筛选与问答**
+**本地优先的文献管理阅读器：收录筛选文献并问询自己的库**
 
-用 Rust + GPUI 原生绘制的本地文献库：支持从 PubMed、Europe PMC、Crossref、arXiv 保存检索并批量导入，按 DOI/PMID/标题去重，导入 Zotero 记录与 PDF；每个文献库为独立文件夹，无账号无云端。AI 部分：助手逐篇阅读并给出带原文证据的筛选建议，支持对整个库或单篇提问、引用可点击定位到 PDF 页码与高亮句子、写作页分节生成与批注式修改，并记录每段作者与 AI 使用声明。需在设置中配置模型提供商（Claude API、OpenAI 兼容端点或 OpenAI Responses）。当前为 Alpha 阶段。
+用 Rust + GPUI 编写的本地文献管理桌面应用（Windows/macOS/Linux），每个文献库是一个文件夹，无账号无云端。功能覆盖 DOI/PMID/PDF 收录、BibTeX/RIS/EndNote 导入、Zotero 数据库迁移、筛选、引文图谱与笔记。AI 部分：助手按文本证据给出筛选建议、对全库或单篇问答并给出可点击跳转 PDF 定位的引用、翻译、以及分节写作与批注式修改。问答、筛选、翻译等需在设置中配置模型服务端点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地优先：无账号无云端，每个文献库是一个独立文件夹
-- 筛选建议附原文逐字引用证据，收录与否由用户确认
-- 回答中的 [P3 p.5] 引用可点击打开 PDF 对应页并高亮
-- 写作页支持分节写作、批注式修改、CRediT 与 AI 使用声明导出
+- 问答引用可点击跳转 PDF 对应页并高亮原句
+- 筛选建议附逐字引用的原文证据，收录决定由用户确认
+- GPUI 原生绘制，无 WebView/Electron，PDF 由纯 Rust 渲染
+- 本地优先：无账号无云端，文献库为独立可备份文件夹
 
 ## 适用场景
 
-- 批量导入检索结果并让助手辅助筛选文献
-- 对整个文献库提问并溯源到 PDF 原文页码
-- 分节撰写论文并带引用插入文献库中的句子
-- 多人协作维护同一文献库并同步稿件修改
+- 批量导入检索结果后让助手辅助筛选纳入文献
+- 向自己的文献库提问并核验引用出处
+- 分节撰写论文并引用库内文献原句
+- 从 Zotero/EndNote 迁移文献与引文字段
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  A local-first literature library: collect, screen and read papers, and ask your library questions.
-> L32: **🔒 Local-first: the papers are yours.** No account, no cloud. Each library is its own folder under the data direct
-> L34: **🐋 Import broadly first, then let the assistant help you screen.** Save search queries for PubMed, Europe PMC, Cro
+> L36: **💬 Answers carry sources, and the sources open.** Ask the whole library or a single paper. When the material is no
 > L100: Asking, the library wizard, screening, translation and the model's sectioning on the Writing page need a model pro
 
 ## 星数曲线
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `82db0a24cc20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8fb65a9505d5` · [字段定义](../../DATASET.md)*

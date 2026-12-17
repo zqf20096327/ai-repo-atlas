@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
 
-**财报问答的多模态 RAG 研究原型，带数值校验与引用**
+**财报问答研究原型：多模态 RAG 附数值锚定校验**
 
-面向公开财报文档的问答研究原型：摄取管线将 PDF 文本、表格与图表图像索引（视觉 LLM 描述图表），查询管线采用 dense 嵌入与 BM25 的 RRF 混合检索、数值 grounding 护栏与沙箱计算器，回答附来源引用。提供 REST API（FastAPI）与 CLI，多租户分区、SLO 告警与 OpenTelemetry 可观测配置。作者以三层标签标注各功能的实现/评估/部署状态，并在 119 题黄金集上公开测量结果，声明未作为真实部署运行。
+面向公开财报文档的问答研究原型，采用混合检索（dense 嵌入 + BM25 经 RRF 融合）、图表视觉描述入库、数值锚定护栏与沙箱化计算器，答案带引用。在 119 题黄金集上给出离线检索与单模型答案质量的测量结果；摄入全链路、图表抽取精度、延迟与成本未测量。定位为研究原型，未实际部署运行，Helm/Kubernetes 清单仅通过 lint 与 schema 检查。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 混合检索：dense 嵌入 + BM25 经 RRF 融合，黄金集 evidence hit@5 0.71
-- 数值 grounding 护栏：标记回答中上下文不存在的数字，附受限解释器计算器
-- 各模型层（生成/视觉/嵌入/向量库）可插拔，改一条 .env 即切换 provider
-- 摄取前 PII 脱敏（Presidio + CUSIP/ISIN 正则），并提供 119 题黄金集评测脚本
+- 混合检索：dense + BM25 经 RRF 融合，evidence hit@5 0.71（默认分块）
+- 数值锚定护栏：标记答案中上下文未出现的数字
+- 本地 profile 无 API key 运行（Ollama 嵌入与生成模型，约 33 MB）
+- 各模型层（生成/视觉/嵌入/向量库）可插拔，改一行 .env 切换
 
 ## 适用场景
 
-- 对 10-K 等财报文档做带引用来源的事实问答
-- 需要验证回答中数字是否有出处的金融文档检索
-- 作为多 provider 可切换 RAG 架构的参考实现与评测基准
+- 对公开财报做带引用的问答与数字核对
+- 检索财务文档中的表格与图表数据
+- 在本地无 API key 环境跑通完整 RAG 流程
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: > **A research prototype for question answering over financial filings.** Multimodal RAG with
-> L59: |Exact figures like `$23.35B` or `TSLA` miss semantic search|Hybrid RRF: dense embeddings + BM25 keyword fused with
-> L109: *Every model-facing layer (text generation, vision, embeddings, vector store) is independently pluggable. Switch v
+> L58: |Some data appears only in charts|A vision LLM (GPT-4o / Gemini / Qwen2-VL / local vLLM) describes each chart image
+> L117: *Every model-facing layer (text generation, vision, embeddings, vector store) is independently pluggable. Switch v
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `912fb6d4b160` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0bb846938d8d` · [字段定义](../../DATASET.md)*

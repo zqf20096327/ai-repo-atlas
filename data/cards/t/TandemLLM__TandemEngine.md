@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
-**面向 DGX Spark 的本地推理引擎：草拟-自验证解码，OpenAI 兼容 API**
+**在 DGX Spark 上本地运行大模型的推理引擎，提供 OpenAI 兼容 API**
 
-TandemEngine 是 TandemLLM 面向单台 NVIDIA DGX Spark 的推理引擎，通过草稿模型猜测 token、大模型一次批量验证的投机解码机制生成文本，输出文本与普通贪心解码一致；对外暴露 OpenAI 兼容的 /v1/completions 接口。支持 Qwen3.8-27B、LFM2.5-24B-A2B、Nemotron 3.5 系列等多款模型的 NVFP4/EXL3 量化权重，按 profile 通过 use-profile.sh 下载权重（sha256 校验）并启动服务于 8000 端口。聊天应用 TandemApp 为独立部分且处于 beta。
+TandemEngine 是面向单台 NVIDIA DGX Spark 的本地推理引擎，通过投机解码机制运行多个开源模型：小起草器猜测后续 token，大模型一次批量校验，输出的文本与普通贪心解码一致。模型权重以 NVFP4 与多档 EXL3 量化档位提供，配置脚本下载权重并校验 sha256，在 8000 端口启动服务；配套 TandemApp 提供聊天界面，处于 beta。每个发布附带基准报告，可用一条命令为自有 GPU 生成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TandemEngine 是 TandemLLM 面向单台 NVIDIA DGX Spark 的推理引擎，通�
 
 ## 能力要点
 
-- 草拟-批量验证的投机解码，输出与贪心解码一致（ulp 例外有文档说明）
-- OpenAI 兼容 /v1/completions 接口，单请求与并发基准随版本发布
-- 多模型 NVFP4/EXL3 量化 profile，含 KL 与速度表，权重 sha256 校验下载
-- 每个版本附基准报告页，可用一条命令为自己的 GPU 复现
+- 投机解码：起草器猜 token、大模型单次批量校验，错误猜测不影响输出
+- 支持 NVFP4 与六档 EXL3 量化档位，附 KL 对 BF16 数值表
+- OpenAI 兼容 /v1/completions 接口，权重下载自动校验 sha256
+- 每个发布附带基准报告，一条命令可为自有 GPU 复现
 
 ## 适用场景
 
-- 在 DGX Spark 上本地运行 27B–122B 级量化模型
-- 需要 OpenAI 兼容接口接入本地推理服务
-- 为编辑/补全等任务获得更快的贪心解码吞吐
+- 在 DGX Spark 上自托管运行 Qwen、Nemotron 等开源模型
+- 通过 OpenAI 兼容 API 在本地接入现有应用
+- 按显存与质量需求选择不同量化档位部署
+- 生成自有硬件上的解码速度基准报告
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ TandemEngine 是 TandemLLM 面向单台 NVIDIA DGX Spark 的推理引擎，通�
 
 > L22: TandemEngine is TandemLLM's inference engine for one NVIDIA DGX Spark; the app (chat, models, fleet) is TandemApp. 
 > L28: TandemLLM is a working name, and it says how the engine works. Small drafters guess the next tokens, and the big mo
-> L24: We measure the engine's speed on raw `/v1/completions`, one request and 8 at once, with the chat layer out of the w
+> L38: Every file below is public on Hugging Face. The Setup Guide, or `ops/use-profile.sh <profile>` from a shell, downlo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8a10bd8b8a79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `29149d07daae` · [字段定义](../../DATASET.md)*

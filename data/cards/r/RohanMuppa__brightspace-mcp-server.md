@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
 
-**让学生用自然语言查询 Brightspace 课程信息的 MCP 服务器**
+**面向学生的 Brightspace 只读 MCP 服务器：让 AI 查课程、作业与成绩**
 
-连接 D2L Brightspace 教学平台的 MCP 服务器，向支持 MCP 的 AI 应用暴露只读工具：课程列表、成绩、截止日期、公告、讨论、课件文件、视频转录等 34 个工具，另含教师/TA 查看提交的文件夹类工具。登录凭据存于系统密码库，首次提问触发 OAuth 类登录，部分学校提供自动登录旗标。需要 Node.js 22+，通过 npx 运行或 setup 命令配置；仅读取，不提交、编辑或删除平台内容。
+以 MCP 服务器形式接入 D2L Brightspace 的只读工具集，提供 30 余个工具覆盖课程列表、成绩、截止日期、公告、讨论、课程内容搜索、视频转录、文件下载与作业提交/反馈（教师端）等读取操作，明确不做提交、编辑或删除。凭密码登录，凭据存于系统密码库；支持增量同步整门课程到本地文件夹。以 npm 包分发，需 Node.js 22+，可由支持 MCP 的 AI 应用自动安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 34 个只读 MCP 工具，覆盖成绩、截止日期、公告、课件、讨论、视频转录
-- 支持 Claude Desktop、Claude Code、Cursor、ChatGPT Desktop、Windsurf 等任意 MCP 客户端
-- 密码存于系统密码库，不落盘为文件
-- CLI 支持整课下载（增量同步）与 doctor 自检
+- 30+ 只读工具：课程、成绩、截止日期、公告、讨论、课程搜索、视频转录
+- 整门课程增量下载到本地（仅取新增/变更文件）
+- 截止日期导出为 Apple/Google/Outlook 日历文件
+- 凭据存系统密码库，对 Brightspace 仅只读
 
 ## 适用场景
 
-- 用一句话查询本周截止日期和各科成绩
-- 让 AI 搜索课件、大纲和讲课视频转录
-- 把整门课程文件下载到本地文件夹
-- 教师/TA 通过对话查看学生提交与反馈
+- 让 AI 助手汇总近 7 天各课程的截止任务
+- 根据当前成绩和评分规则分析期末需要多少分
+- 把课程讲义、幻灯片与视频转录做成复习材料
+- 把未完成的作业截止日期加入日历提醒
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+ · 领域:教育/LLM 工具集成
 
 ## 证据(README 行号)
 
-> L17: It works with Claude Desktop, Claude Code, Cursor, ChatGPT Desktop, Windsurf, and any app that supports MCP (a stan
-> L80: Your AI picks the right tool. You never call them yourself. Every argument is in docs/reference/tools.md.
+> L7: Ask your AI about your classes. It reads Brightspace for you. Never open Brightspace to hunt for a due date again.
+> L19: It works with Claude Desktop, Claude Code, Cursor, ChatGPT Desktop, Windsurf, and any app that supports MCP (a stan
+> L84: Your AI picks the right tool. You never call them yourself. Every argument is in docs/reference/tools.md.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9d2c0fb63374` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3585a59d71aa` · [字段定义](../../DATASET.md)*

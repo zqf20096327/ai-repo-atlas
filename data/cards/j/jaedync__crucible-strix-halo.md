@@ -2,9 +2,9 @@
 
 ⭐ 86 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
-**在 AMD Strix Halo 上运行 EXL3/FP8 模型的推理引擎**
+**面向 AMD Strix Halo 的本地 EXL3 推理引擎，提供 OpenAI/Anthropic API**
 
-面向 AMD Strix Halo（Ryzen AI Max+ 395, gfx1151）单机硬件的 LLM 推理引擎，提供 EXL3 与 FP8 量化模型的推理服务，支持投机解码（Flash-Next 为位精确）、分层内存与 SSD 会话缓存、最长 1M 上下文，并暴露 OpenAI 兼容 API。安装方式为一键脚本或源码编译（约 16 分钟），内置 `./crucible` 管理安装、检查、服务与回滚。README 注明其为研究软件，仅针对单一 GPU 架构，非生产服务。
+运行在 AMD Ryzen AI Max+ 395（gfx1151）上的本地 LLM 推理引擎：Rust 二进制加载 C++20/HIP 编写的 EXL3 模型插件，支持精确投机解码（MTP/DFlash2）与内存/SSD 分层 KV 缓存，对外暴露 OpenAI Chat/Responses 与 Anthropic Messages API，含流式、工具、视觉、LoRA 与最多 16 路会话；附 Kiln 多模型仪表盘/网关。需 96–128 GB 统一内存、ROCm 10.2 与 Linux x86_64，README 自述为研究软件，仅面向单一 GPU 架构。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 针对 gfx1151 的自定义 C++20 ROCm/HIP 内核，支持 EXL3 与 FP8
-- 精确投机解码（Flash-Next 位精确；Qwen4 贪心 32/32）
-- 分层内存/SSD 会话缓存，重启后多轮对话快速恢复
-- OpenAI 兼容 API，支持流式、工具调用、reasoning effort 与视觉，最多 8 会话
+- 支持 OpenAI Chat/Responses 与 Anthropic Messages API（流式、工具、--vision、--lora）
+- 精确投机解码（MTP/DFlash2），目标模型逐一验证草稿 token
+- 内存/SSD 分层 KV 缓存，跨重启恢复多轮会话
+- Kiln 多模型仪表盘与网关，服务监听 127.0.0.1 且支持密钥保护
 
 ## 适用场景
 
-- 在 128GB 统一内存的 Ryzen AI Max+ 395 上本地运行大型量化模型
-- 本地部署 OpenAI 兼容接口供客户端调用
-- 多会话长上下文（262K-1M token）本地推理服务
+- 在 Strix Halo APU 上本地运行 EXL3 量化大模型并通过 API 访问
+- 用本地推理服务替代云端 API 做多路并发对话
+- 利用分层 KV 缓存快速恢复长上下文多轮会话
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: An inference engine for EXL3 and FP8 models on AMD Strix Halo (Ryzen AI Max+ 395, 128 GB).
-> L110: - Custom C++20 ROCm/HIP kernels for EXL3 and FP8.
-> L113: - OpenAI-compatible API with streaming, tool calls, reasoning effort, and vision, up to 8 sessions.
+> L3: A native C++/HIP and Rust EXL3 inference engine for AMD Strix Halo (`gfx1151`).
+> L4: It serves OpenAI and Anthropic APIs with exact speculative decoding and a tiered memory/SSD KV cache.
+> L47: - **Hardware:** AMD Ryzen AI Max+ 395 (Radeon 8060S, `gfx1151`). Use 96 or 128 GB as shown above.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `2b58765c2b6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e2b542527aca` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/zjmdong/studypal) · 个人维护 · 中文 README
 
-**看纸面指尖指向的多模态 AI 学习辅导应用**
+**看纸面手指位置、语音提问给步骤提示的多模态 AI 学习伙伴**
 
-StudyPal 是面向学生作业辅导的桌面应用：摄像头检测纸面并展平透视，追踪指尖停留 1.5 秒定位具体步骤，配合离线唤醒词语音提问，由配置的模型服务生成针对该步骤的口头提示而非完整答案。视觉（YOLO+OpenCV）与语音唤醒/断句检测在本地离线运行，聊天/ASR/TTS 端点可配置。仅提供 Windows x64 与 macOS Apple Silicon 安装包，需自带 API key；未签名安装包需手动放行 SmartScreen。
+面向纸笔学习的桌面应用：摄像头检测纸面并透视校正，追踪指尖，按住某一步 1.5 秒后语音提问，获得针对该步骤的简短口播提示而非完整答案。唤醒词与语音端点检测离线运行，数学公式以 KaTeX 渲染并按教学口吻朗读；内置长期记忆板记录薄弱点与学习偏好，支持照片/PDF 读取、项目分组与本地数据库存储。仅问题所需内容发送至模型服务，摄像头与麦克风数据在本机处理。提供 macOS（Apple Silicon）与 Windows 安装包，可从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ StudyPal 是面向学生作业辅导的桌面应用：摄像头检测纸面并�
 
 ## 能力要点
 
-- 指尖停留 1.5 秒定位纸面步骤并语音提问
-- 唤醒词与语音端点检测离线运行于本地
-- 答案以 KaTeX 渲染并按教学口吻朗读公式
-- 可配置任意 OpenAI 兼容 chat/转写/语音端点（含 localhost）
+- 指尖指向纸面步骤 + 语音提问，输出针对性提示而非完整答案
+- 离线唤醒词（可自定义训练）与语音端点检测
+- 长期记忆板记录卡点与学习偏好，可编辑导出
+- KaTeX 公式渲染与教师口吻的语音朗读
 
 ## 适用场景
 
-- 写作业卡在某一步时指着纸面语音求提示
-- 没有摄像头时上传题目照片或 PDF 以文字提问
-- 中英双语界面下练习数学题的逐步辅导
+- 写作业卡在某一步时口头提问获取提示
+- 把整份 PDF 讲义或照片交给 AI 逐页讲解
+- 按科目组织学习项目并追踪自己的薄弱环节
 
 ## 场景标签
 
-`语音 Agent` `多模态` `目标检测` · 领域:对话与助手
+`语音 Agent` `多模态` `语音识别` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A nonintrusive multi-modal AI tutor that looks at the paper you are working on.
-> L68: Capture and inference run in a separate native process of the same Rust binary, so a camera or driver hiccup never 
-> L120: - [x] Configurable chat / ASR / TTS endpoints, with presets for DeepSeek, Zhipu, SiliconFlow, Bailian and Doubao s
+> L27: Most AI homework helpers want you to type the whole problem or photograph the page and wait for a full solution. St
+> L91: 3. Open **Settings → API** and enter your API key (or set the `DEEPSEEK_API_KEY` user environment variable), then c
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ec1220ec87ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `512c105b8da3` · [字段定义](../../DATASET.md)*

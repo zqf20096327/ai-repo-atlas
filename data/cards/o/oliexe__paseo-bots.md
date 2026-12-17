@@ -1,10 +1,10 @@
 # oliexe/paseo-bots
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护 · 中文 README
 
-**Paseo 的个人 AI 机器人插件：配置指令、模型、记忆与定时任务**
+**Paseo 平台的机器人插件：可配置指令/模型/记忆的常驻 AI 协作者**
 
-为 Paseo 应用提供的机器人插件：用户为每个机器人配置指令、模型提供商、头像、审批模式，机器人通过 MEMORY.md 与每日日志维护记忆，支持带时区的 cron 例程与 webhook 触发、多机器人团队协作（Chief of Staff 分派任务）、从 GitHub 与 Claude Code/Cursor 导入技能与 MCP 服务器，以及接入 Composio 目录的应用（Gmail、Slack、Notion）。运行于标准 Paseo 应用，无需自定义构建，宿主需 Paseo 0.16.0+ 且已配置 agent 提供商。
+面向 Paseo 主机环境的插件，安装后在应用内提供五个可交互的 AI 机器人：每个机器人可配置指令、提供商与模型、审批模式，维护自己的 MEMORY.md 记忆与每日聊天日志；支持 cron/间隔/webhook 定时例程、由 Chief of Staff 分派任务的机器人团队、按机器人启用的技能库与 MCP 服务器、Composio 目录中的应用连接（Gmail/Slack/Notion 等）。机器人聊天运行在后台工作区。要求主机与客户端运行 Paseo 0.18.0 以上并已配置 agent provider；例程运行需主机 PATH 中有 paseo CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 每个机器人维护 MEMORY.md 记忆与每日聊天日志
-- Cron/固定间隔/webhook 例程，支持运行历史与中断控制
-- 机器人团队由 Chief of Staff 分派任务，支持 ask_bot 委派
-- 内置像素/现代/轨道头像生成器，无需图像服务或 API key
+- 每个机器人独立的 MEMORY.md 记忆、每日日志与 /learn 技能沉淀机制
+- cron/间隔/一次性/webhook 四类例程调度，含运行历史与暂停管理
+- 带 Chief of Staff 分派机制的机器人团队，支持团队文件导入导出
+- 从 GitHub 导入技能、从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器
 
 ## 适用场景
 
-- 用不同角色的机器人处理邮件分拣、研究等例行任务
-- 定时执行带时区的自动化例程并汇总结果到指定聊天
-- 让机器人之间互相委派任务并在团队中协作
+- 在 Paseo 里给不同任务各配一个带专属指令和记忆的机器人
+- 用 cron 例程定时让机器人执行研究或邮件分拣类任务
+- 把多个机器人组队，由 lead 拆解并分派请求
 
 ## 场景标签
 
-`聊天机器人` `工作流自动化` `多智能体` · 领域:Agent 开发
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
-> L11: |**Bots**|Instructions, provider and model, host, approval mode and an avatar. Start blank or from a role such as E
-> L13: |**Routines**|Cron schedules with time zones, fixed intervals, one-time runs and local webhooks. Manage run history
+> L40: Requires Paseo **0.18.0 or later** on the host and connected clients, with plugins enabled and an agent provider co
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0cdb6fb8fc2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `738bff5e3078` · [字段定义](../../DATASET.md)*

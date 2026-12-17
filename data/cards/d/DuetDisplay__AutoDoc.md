@@ -1,10 +1,10 @@
 # DuetDisplay/AutoDoc
 
-⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/DuetDisplay/AutoDoc) · [官网](https://getautodoc.com/) · 组织维护
+⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/DuetDisplay/AutoDoc) · [官网](https://getautodoc.com/) · 组织维护 · 中文 README
 
-**本地运行的会议记录应用：转录、笔记、屏幕录制回放**
+**macOS/Windows 本地运行的会议记录应用：转录、笔记与时间戳回放**
 
-面向 macOS 与 Windows 的开源会议笔记应用：录制屏幕、麦克风与系统音频，在设备上完成转录、生成可编辑的摘要笔记，并支持点击时间戳回放对应视频片段。通过本地 Ollama 实例运行笔记与 Ask AI 模型，无需账号或 API key。内置会议自动检测、日历联动、全文搜索与 AES-256 加密存储。硬件要求为 Apple Silicon 或 x64 Windows、8 GB 内存起步；低配机器仅支持英文并使用更小的笔记模型，Ask AI 仅在可 GPU 加速的机器上出现。采用 AGPL v3 许可。
+AutoDoc 是一款开源、本地优先的会议笔记应用，录制屏幕与会议音频，生成可编辑笔记，点击笔记时间戳可回放对应时刻。转录、笔记生成与跨会议 Ask AI 均在本机运行，无需账号或 API key。转录基于 MLX（macOS）或 Parakeet（Windows），笔记通过其托管的本地 Ollama 实例生成。支持多轨道录制、27 种会议语言、AES-256-GCM 加密存储、日历自动录制与全文检索。Apple Silicon 与 Windows x64 提供安装包，低配机器仅支持英文并使用更小的笔记模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 设备端转录与本地 Ollama 笔记生成，无需账号或 API key
-- 点击笔记时间戳回放对应录屏时刻，支持多轨音频（Me/Them 标注）
-- 支持 27 种会议语言，导出 PDF/Word/Markdown，全量 AES-256-GCM 加密
-- 连接 Google/Microsoft 日历，按事件自动录制 Zoom/Meet/Teams/Webex/Slack 会议
+- 屏幕、麦克风、系统音频多轨录制，点击时间戳回放对应时刻
+- 本机转录与笔记生成，经 AutoDoc 托管的本地 Ollama 实例运行
+- 检测 Zoom/Meet/Teams/Webex/Slack 会议并可按日历事件自动录制
+- AES-256-GCM 加密存储录音、转录与笔记，导出 PDF/Word/Markdown
 
 ## 适用场景
 
-- 本地保存会议录音并生成可编辑笔记与摘要
-- 回看会议中某个结论对应的录屏片段
-- 在无云 API 的环境下跨会议提问并检索记录
+- 会议后获得可编辑的总结笔记并回放关键片段
+- 在离线或不出网的设备上处理会议录音
+- 跨多场会议用 Ask AI 检索并提问
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bea3bc44f932` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `53258896ee7b` · [字段定义](../../DATASET.md)*

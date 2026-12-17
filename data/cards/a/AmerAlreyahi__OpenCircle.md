@@ -2,15 +2,15 @@
 
 ⭐ 82 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
-**Windows/Linux 桌面圈选工具：圈屏搜索、屏幕翻译、截图标注**
+**Windows/Linux 屏幕圈选搜索、离线翻译与截图标注工具**
 
-Rust 编写的 Windows/Linux 原生程序，将圈选搜索（跳转 Google Lens/搜索）、屏幕文字读取（OCR）、整屏原位翻译（离线模型，面向游戏画面适配）、向 AI 提问、截图标注与录屏录音集成在若干快捷键后。翻译与文字读取可完全离线运行；搜索与 AI 默认在用户浏览器打开，也可配置 API key 在应用内对话。MIT 许可，无账号与遥测。安装方式为 Releases 下载或 Linux 一键脚本。
+Rust 编写的 Windows/Linux 原生程序，把圈选搜索、屏幕文字读取（OCR）、整屏就地翻译、AI 问答和截图标注/录屏集中到几组快捷键。翻译默认在本地离线运行（含一次性模型下载），搜索与 AI Mode 在用户自己的浏览器中打开，本地聊天可接入多家模型服务或本地运行时；MIT 许可，无账号、无遥测，安装包与 AppImage/deb/rpm 分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Rust 编写的 Windows/Linux 原生程序，将圈选搜索（跳转 Google Lens
 
 ## 能力要点
 
-- 整屏原位翻译，离线运行，针对游戏菜单/HUD 做排版适配，支持每游戏术语表
-- 圈选后可选搜索/复制文字/翻译/问 AI，未选择前不发送任何内容
-- 截图标注工具：形状、马赛克/隐藏、Pin、长截图拼接、步骤图，另含 Studio 编辑器与录屏录音
-- 支持 OpenRouter/OpenAI/Anthropic/Gemini/Groq/Mistral/DeepSeek/xAI/Ollama/LM Studio 或自建服务
+- 圈选/框选屏幕任意内容后选择搜索、复制文本、翻译或问 AI
+- 整屏就地翻译面向游戏界面，离线运行（51 个直译模型）
+- 截图标注工具栏：形状、步骤卡、Hide/Redact、长截图拼接、录屏录音
+- 本地 AI 聊天支持多家服务商密钥及本地 Ollama/LM Studio
 
 ## 适用场景
 
-- 游戏中整屏翻译外文菜单与任务文本
-- 圈选屏幕任意内容直接跳转搜索引擎或向 AI 提问
-- 截图并标注、打码后粘贴分享
-- 离线读取并复制屏幕上无法选中的文字
+- 游戏画面中文字的整屏就地翻译与角色名词汇表管理
+- 圈选屏幕内容直接发起 Google Lens 搜索或向 AI 提问
+- 截取屏幕区域并标注、遮挡敏感文字后分享
+- 从屏幕上直接选取和复制无法选中的文本
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Rust 编写的 Windows/Linux 原生程序，将圈选搜索（跳转 Google Lens
 
 ## 证据(README 行号)
 
-> L5:  Circle to Search for Windows and Linux. Free and open source.
-> L9: OpenCircle is one small native program for Windows and Linux that puts search,
-> L109: - **Ask AI about your selection.** No key needed: the question and the circled picture
+> L51: - **Translate in place, built for games.** Press `Alt+Shift+T` to translate the
+> L116: - **Ask AI about your selection.** No key needed: the question and the circled picture
+> L119:  Mistral, DeepSeek, xAI, a local Ollama or LM Studio, or your own server, each
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1f35163734b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `16c3596da2ce` · [字段定义](../../DATASET.md)*

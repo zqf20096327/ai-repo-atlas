@@ -2,44 +2,44 @@
 
 ⭐ 86 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
 
-**为 Windows AI 开发者聚合免编译预编译 Python 轮子链接**
+**Windows AI 开发者的预编译 wheel 链接聚合仓库**
 
-面向 Windows 平台用户的预编译 Python wheel 链接聚合仓库：通过 GitHub Actions 定期自动抓取 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Triton、bitsandbytes 等库的社区预编译资源，按 Python/PyTorch/CUDA 版本与 CXX11 ABI 分类表格化展示，提供 pip 直链安装命令与 ABI 检测脚本。作者说明其定位为个人学习项目，灵感来自 wildminder/AI-windows-whl；轮子本身来自多个社区贡献者，非本仓库编译。
+以 README 表格形式集中整理 Windows 平台可用的预编译 Python wheel 下载直链，覆盖 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Nunchaku、Triton、bitsandbytes 等库，按 Python/PyTorch/CUDA 版本与 CXX11 ABI 标注分类。通过 GitHub Actions 定期自动抓取更新链接，多源聚合社区贡献者的预编译资源，用户按环境匹配后用 pip 直链安装，免去本地编译。项目自述为个人学习性质，PyTorch 部分仍建议走官方渠道。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- GitHub Actions 自动抓取并更新 wheel 链接，按版本/CXX11 ABI 结构化分类
-- 收录 PyTorch、Flash Attention、xformers、SageAttention、Nunchaku、Triton 等多库的 Windows 轮子索引
-- 提供 CXX11 ABI 检测代码与选择指南
-- pip 直链安装方式，无需本地编译
+- GitHub Actions 自动抓取更新 wheel 链接
+- 按 Python/PyTorch/CUDA 版本与 CXX11 ABI 结构化分类
+- 聚合 Wildminder、lldacing、mjun0812、Kijai 等多个社区预编译来源
+- 提供 CXX11 ABI 检测代码与 wheel 选择指南
 
 ## 适用场景
 
-- 在 Windows 上为 ComfyUI/Stable Diffusion 环境找匹配的预编译扩展轮子
-- 按 Python/PyTorch/CUDA 版本组合查找可用的 wheel 下载链接
-- 排查 PyTorch 与扩展库的 CXX11 ABI 匹配问题
+- 在 Windows 上为 ComfyUI/Stable Diffusion 环境安装 flash-attention 等扩展
+- 按本地 Python 与 CUDA 版本快速找到匹配的预编译 wheel
+- 避免在 Windows 上自行编译 AI 扩展库
 
 ## 场景标签
 
- · 领域:开发工具/依赖分发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L41: 本项目作为一个**学习和实践的项目**，在延续 wildminder AI-windows-whl 优秀理念的基础上，尝试通过以下方式提供一些补充：
+> L5:  面向 Windows 平台的 AI 预编译 Python 轮子合集
 > L43: - 🤖 **自动化更新**：通过 GitHub Actions 定期自动抓取和更新 wheel 链接
-> L45: - 📖 **结构化呈现**：按版本和依赖关系分类展示，便于查找
+> L44: - 📊 **多源聚合**：整合来自不同社区贡献者的预编译资源
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `118429fb8bdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6d468dec54fe` · [字段定义](../../DATASET.md)*

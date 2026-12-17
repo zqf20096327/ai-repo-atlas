@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AMRITO-KUNDU/llmscribe) · [官网](https://llmscribe.vercel.app) · 个人维护
 
-**为 AI coding agent 提供跨平台结构化文件系统操作的 MCP 服务器**
+**给 AI 编码 agent 的统一文件系统操作层：读、搜、改一体**
 
-LLMScribe 将 ls/find/grep/cat 等面向人的 shell 操作替换为 14 个结构化文件系统操作，输出统一 JSON，在 Linux/macOS/Windows 上行为一致。以 MCP 服务器、CLI 和 Python 库三种形态从同一核心提供，支持任意 MCP 客户端。本地运行、无网络访问、默认遮蔽密钥，写入经路径守卫与原子操作保护。核心包仅依赖 pathspec，MCP 服务器与框架适配器为可选 extras。
+LLMScribe 以 MCP 服务器、CLI 和 Python 库三种形态提供同一套 14 个结构化文件操作（树形映射、字面搜索、按行读取、依赖追踪、Git diff、原子写入等），输出统一 JSON，跨 Linux/macOS/Windows 行为一致。面向需要以结构化方式读取和修改代码仓库的 AI 编码 agent 与其使用者。路径防护阻止越界访问，写入原子化，默认掩蔽密钥，本地运行无网络访问。核心包仅依赖 pathspec，MCP 服务器与框架适配器为可选 extras。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LLMScribe 将 ls/find/grep/cat 等面向人的 shell 操作替换为 14 个结�
 
 ## 能力要点
 
-- 14 个操作覆盖 map/search/read/依赖追踪/diff/写入，三端形态一致
-- 确定性 JSON 输出，本地运行、无遥测、无账号
-- 路径守卫与原子写入，编辑为精确字符串替换
-- 可选适配器接入 LangChain、LlamaIndex、PydanticAI、smolagents
+- 14 个结构化操作在 MCP/CLI/Python 三种形态下行为一致，输出统一 JSON
+- 双向依赖追踪支持 Python、JS/TS、Java、Go、Rust、C/C++
+- 路径防护与原子写入，默认掩蔽 API 密钥等敏感信息
+- 提供 LangChain、LlamaIndex、PydanticAI、smolagents 适配器
 
 ## 适用场景
 
-- 让 MCP 客户端中的 agent 结构化读取与修改代码库
-- 控制大仓库场景下进入上下文窗口的内容量
-- 在 CI 或脚本中用 CLI 以 JSON 形式检索项目信息
+- 让 Claude Code 或 Cursor 等 agent 结构化探索和修改代码仓库
+- 控制 agent 的上下文窗口用量，只读取需要的文件片段
+- 在脚本或 Python 程序中以 JSON 形式批量读取与分析项目文件
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: **The filesystem layer for AI agents.**
-> L18: An agent uses LLMScribe to read a project, search it, trace its dependencies and change it — with the same operatio
-> L22: Works with any MCP client — Claude Code, Cursor, VS Code, Zed and the rest — plus `pip install` and a desktop app f
+> L17: **The filesystem layer for AI agents.**
+> L19: An agent uses LLMScribe to read a project, search it, trace its dependencies and change it — with the same operatio
+> L21: No AI, no embeddings, no ranking, no network access, no account. Apache-2.0.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `36ea70f1aa4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `85923ab4bc55` · [字段定义](../../DATASET.md)*

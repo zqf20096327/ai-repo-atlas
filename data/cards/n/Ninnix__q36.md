@@ -2,9 +2,9 @@
 
 ⭐ 104 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
-**面向 Vulkan/Metal 的特定 Qwen 模型本地推理引擎**
+**本地推理引擎：在 Vulkan/Metal 设备运行特定 Qwen 模型**
 
-QuarkStar 是一个自包含、针对特定模型的本地推理引擎，支持 Qwen3.8-27B、Qwen3.6-35B-A3B 等 5 个指定模型的 GGUF 文件，提供模型专属的 Vulkan 与 Metal 图执行器，附带 CLI 多轮对话、内置工具的编码 Agent、OpenAI/Anthropic 兼容 API 服务器与能力评测工具。构建方式为源码 make（Linux Vulkan / Apple Silicon Metal），不支持 Windows。项目自述处于 alpha 质量阶段，变更快速，模型可能随更优权重出现而被移除。
+QuarkStar 是一个自包含、模型专用的本地推理引擎，主要面向 Qwen4-35B-A3B，也运行 Qwen3.8-27B、Qwen3.6-35B-A3B 与 Inkling Mini 2，使用项目自带的 GGUF 权重。提供 Vulkan（Linux，主要在 AMD BC-250 上调优）与 Metal（Apple Silicon M1+）两条原生图执行路径，以及 CPU 参考运行时。随附交互式 CLI、内置文件/搜索/shell/网络工具的原生 coding agent、兼容 OpenAI/Anthropic API 的 HTTP 服务器与能力回归测试器，支持 SSD 流式加载、MTP 投机解码与视觉输入（仅 Vulkan）。需从源码构建，Windows 暂非构建目标，作者声明处于 alpha 质量阶段。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ QuarkStar 是一个自包含、针对特定模型的本地推理引擎，支持 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 提供 Vulkan（Linux）与 Metal（Apple Silicon M1+）两个原生 GPU 后端及 CPU 参考运行时
-- q36-server 暴露 OpenAI 兼容 chat/Responses API 与 Anthropic 兼容 Messages API
-- q36-agent 内置文件、搜索、shell、进程、web 工具的编码 Agent
-- 提供 q36-eval 嵌入式能力回归测试与模型下载校验脚本
+- 模型专用 Vulkan/Metal 图执行器，CPU 作为参考运行时
+- 原生 coding agent 内置文件、搜索、shell、进程、网络工具，支持会话保存与恢复
+- 服务器暴露 OpenAI 兼容与 Anthropic 兼容 API，支持流式与磁盘 KV 检查点
+- 支持 SSD 流式加载、MTP 投机解码与 --vision 图像输入
 
 ## 适用场景
 
-- 在 BC-250 或 Apple Silicon 上本地运行特定 Qwen 模型
-- 通过 OpenAI/Anthropic 兼容 API 接入已有客户端或 UI
-- 用内置编码 Agent 在本地执行文件与代码修改任务
-- 对支持的 GGUF 模型做能力回归评测
+- 在 150 美元的 BC-250 或 16GB Mac 上本地运行 35B 级模型
+- 本地运行自带 coding agent 检查测试并修复失败
+- 通过兼容 API 的本地服务器接入既有客户端或 UI
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` `模型评测` · 领域:编码与开发
+`推理引擎` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
-> L256: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
-> L202: `q36-agent` runs inference directly, without a separate HTTP server. It keeps
+> L3: **QuarkStar** is a small native inference engine for **Qwen4-35B-A3B**.
+> L8: The main paths are model-specific Vulkan and Metal graph executors with
+> L9: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
+> L264: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7e891d24f737` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bb36f85bddea` · [字段定义](../../DATASET.md)*

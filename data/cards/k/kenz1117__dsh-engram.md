@@ -4,7 +4,7 @@
 
 **DeepSeek Harness 编码 agent 的本地跨会话长期记忆插件**
 
-面向 DeepSeek Harness 的纯本地 SQLite 长期记忆插件，一条 dsh plugin 命令安装即用，零外部服务、零 API Key、零 Docker。提供 23 个窄参数 engram_* 工具覆盖保存/检索/事实链/时间线/审计/导出/蒸馏/复习；混合检索由 FTS5 与本地 WASM 嵌入模型 RRF 融合，嵌入下载失败自动降级纯关键词。包含证据门（engram_assess 代码强制三条件）、来源三级溯源审计、SM-2 间隔重复复习、摄取脱敏与提示注入防护，配九视图 Web 管理面板（中英俄文）。
+基于纯本地 SQLite 的 DeepSeek Harness 插件，为编码 agent 提供跨会话长期记忆：23 个窄参数 engram_* 工具覆盖保存/检索/事实链/审计/导出/复习全流程，采用记忆宫殿信息架构（房间#桩位坐标、固定巡游路线）组织记忆，混合检索用 FTS5 与本地嵌入向量 RRF 融合，嵌入引擎为随包 WASM、模型离线推理，检索失败降级纯关键词。带证据门（engram_assess 代码强制判定）、SM-2 间隔重复、Web 管理面板（中英俄文）。零外部服务、零 API Key、零 Docker，一条命令安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 23 个窄参数工具覆盖记忆保存/检索/审计/复习全生命周期
-- FTS5 + 本地向量 RRF 混合检索，嵌入离线运行、失败降级纯关键词
-- 证据门：代码强制「声称充足+有效证据+nextStrategy=answer」三条件
-- SM-2 间隔重复复习与来源会话/轮次/seq 三级溯源审计
+- 23 个窄参数工具覆盖记忆保存、检索、审计、导出与复习全生命周期
+- 混合检索：FTS5（中文 2-gram）+ 本地向量 RRF 融合，嵌入离线运行，失败自动降级关键词
+- 证据门机制：代码强制「声称充足+有效证据+nextStrategy=answer」三者齐备才判充足
+- SM-2 间隔重复复习与来源三级溯源审计（会话/轮次/seq）
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住我的项目约定和个人偏好
-- 本地离线环境下为 agent 提供长期记忆，不依赖外部服务
-- 入库前自动脱敏 API key 和身份证号等敏感信息
-- 用管理面板审计、导出和维护 agent 的记忆库
+- 让编码 agent 在多次会话间记住项目约定与个人偏好
+- 本地环境（无外部服务、无 API Key）下运行 agent 记忆
+- 用间隔重复与证据门约束 agent 检索与作答流程
+- 把 agent 记忆导出为 Obsidian/Logseq 友好的 Markdown 知识库
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6: 纯本地 SQLite 的跨会话长期记忆： 零外部服务 · 零 API Key · 零 Docker ，一条命令装完即用。
+> L1: dsh-engram · 记忆宫殿 — DeepSeek Harness 跨会话长期记忆插件（位置当索引 · 固定路线定顺序 · 骨架长期复用 · 标记独一无二）
+> L5:  Local-first long-term memory for your coding agent.
 > L7: 23 个窄参数工具 · 混合检索（FTS5 + 本地向量 RRF）· 证据门 · 全链路审计 · SM-2 间隔重复复习 · 面板中英俄文。
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7672d428f5d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d3a8405cfd52` · [字段定义](../../DATASET.md)*

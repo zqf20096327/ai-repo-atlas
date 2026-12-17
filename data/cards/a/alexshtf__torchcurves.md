@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
 
-**给 PyTorch 开发者提供可微参数曲线层，构建连续嵌入、形状受限模型或 KAN**
+**PyTorch 可微参数曲线库：为特征构建可学习曲线层**
 
-一个 PyTorch 库，提供向量化、可微分的参数曲线层（B-Spline 与 Legendre 基），系数可学习；通过 Y = curves(X) 将批量标量映射为其特征曲线上的点。支持自定义 autograd、Clenshaw/Cox-DeBoor 数值算法、多种无界域输入映射（rational/arctan/clamp）与 Legendre 梯度检查点。要求 Python 3.12+ 与 PyTorch 2.9+，面向需要曲线参数化的模型构建者，附文档站点、示例笔记本、基准测试与引用条目。
+提供向量化、可微分的参数曲线层（B-Spline 与 Legendre 基），每个数值特征对应一条带可学习系数的曲线，一次前向调用把批量标量映射到各自曲线上。通过自定义 autograd 保证梯度回传，内部用 Clenshaw 递推与 Cox-De Boor 算法求数值。支持输入映射将无界域压缩到紧区间，Legendre 曲线可用梯度检查点节省显存。典型用途包括连续嵌入、单调函数建模和 Kolmogorov-Arnold 网络。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- B-Spline 与 Legendre 两种参数基，系数可学习且可外部生成
-- 自定义 autograd 函数保证梯度正确回传，向量化批量计算
-- 多种 input_map 处理无界域，支持自定义映射函数
-- Legendre 曲线支持 checkpoint_segments 换计算省内存
+- 支持 B-Spline 与 Legendre 两种基参数化的可微曲线层
+- 自定义 autograd 与向量化运算，支持批量多曲线求值
+- 内置 rational/arctan/clamp 等 input_map 处理无界输入
+- Legendre 曲线提供 checkpoint_segments 显存/算力折衷选项
 
 ## 适用场景
 
-- 给数值特征构建连续嵌入并接入下游网络
-- 广告竞价中建模单调递增的胜率函数
-- 构建基于 B 样条或 Legendre 多项式的 KAN 网络
+- 给数值特征构建可学习的连续嵌入层
+- 用单调 B-spline 系数建模广告竞价胜率等单调关系
+- 用 B-spline 或 Legendre 基搭建 KAN 网络
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9618a14f2243` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dc544d25a15e` · [字段定义](../../DATASET.md)*

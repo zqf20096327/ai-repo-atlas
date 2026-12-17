@@ -1,10 +1,10 @@
 # PotionUI/PotionUI
 
-⭐ 75 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/PotionUI/PotionUI) · [官网](https://potionui.com) · 组织维护
+⭐ 75 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/PotionUI/PotionUI) · [官网](https://potionui.com) · 个人维护
 
-**自托管多用户图像/视频/音乐生成工作室，跑在自己的 GPU 上**
+**自托管多用户 AI 生成工作室：单 GPU 上生成图像/视频/音乐**
 
-自托管生成应用：在本地 NVIDIA GPU 上运行 SDXL、Flux、Wan、LTX、Qwen-Image、MiniMax、YuE2 等模型生成图像、视频与音乐。面向把生成服务交给团队/家庭多人共用的场景：每个用户有自己的登录、预设与限额，管理面板覆盖用户、分组、后端与备份。界面为表单而非节点图，支持 ComfyUI 工作流导入为预设、MCP 客户端驱动（写操作需批准）、以及无 GPU 时 dispatch 到远程 worker。平台为 Linux/Windows x86_64，处于 beta 阶段。
+在自有 NVIDIA GPU 上运行的开源自托管应用，提供图像、视频与音乐的生成和编辑，支持 SDXL、Flux、Wan、LTX、Qwen-Image、MiniMax、YuE2、TRELLIS.2 等模型家族。面向需要把生成能力分享给团队或家庭的用户：每个成员拥有独立登录、预设与用量限制，并提供管理面板、历史库、Video Director 分段编排与提示词工具。不内置节点图编辑器；模型权重不随分发，按需下载并受各自许可约束。当前为 Beta 0.4.0，提供 Linux/Windows 源码脚本与 Docker 两种部署途径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多用户登录、分组与每用户预设和模型访问控制
-- 表单式界面，ComfyUI 工作流可导入为预设
-- 每用户 MCP token，Claude Desktop 等 MCP 客户端可驱动实例
-- 模型权重不随软件分发，按需下载且各受其自身许可约束
+- 单机承载图像/视频/音乐/3D 多类模型，多用户账户与每用户限制
+- 通过 MCP 令牌让 Claude Desktop 等 MCP 客户端驱动实例，写操作需人工批准
+- Video Director 以分段链式镜头组合视频，替代单一长提示
+- ComfyUI 工作流可导入为预设表单
 
 ## 适用场景
 
-- 团队或家庭共用一台 GPU 集中生成图像/视频/音乐
-- 通过 Claude Desktop 或 MCP 客户端程序化驱动生成流程
-- 导入既有 ComfyUI 工作流并转为表单预设
+- 给团队或家庭成员各自账号，共享一台 GPU 的生成能力
+- 在本地生成图像、视频与音乐并统一管理历史与预设
+- 通过 MCP 客户端以对话方式操作自己的生成实例
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L46: PotionUI is a self-hosted app for generating images, video and music with your own GPU, built to be shared: every p
 > L21: Run Krea-2, Anima, SDXL, Flux, Wan, LTX, Qwen-Image, MiniMax and YuE2 on one box — then give your team, your househ
-> L100: No model weights ship with PotionUI. Models download at your request, each under its own license. See Models and l
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d8bfe2b45ee0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `27bb74cc24bc` · [字段定义](../../DATASET.md)*

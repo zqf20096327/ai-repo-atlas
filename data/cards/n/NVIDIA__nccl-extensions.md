@@ -2,9 +2,9 @@
 
 ⭐ 87 · Cuda · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
 
-**基于 NCCL 的 AI 通信模式库：加速 MoE 与 RL 张量通信**
+**为 AI 训练工作负载提供基于 NCCL 的通信原语库**
 
-NVIDIA 维护的通信模式仓库，构建于 NCCL 设备与主机 API 之上，含三个子库：MoE token 路由的 dispatch/combine 原语（nccl_ep）、两组 GPU 进程间单次零拷贝张量重分片的实验库（nccl_m2n）、N 维张量实验集合通信（nccl_nd），并提供 Python 绑定包 nccl-extensions。面向分布式训练/推理开发者。可按 CUDA 大版本安装预编译 wheel，也可源码构建；运行需匹配的 CUDA 工具链（含 nvcc）与 NCCL ≥ 2.32.3，旧版 NCCL 在启动时被拒绝。
+NVIDIA 维护的基于 NCCL 设备与主机 API 的通信模式仓库，面向 AI 场景加速张量通信：MoE token 路由的 Expert Parallelism 原语（nccl_ep）、两组 GPU 进程间零拷贝张量重分片（nccl_m2n）、N 维集合通信（nccl_nd）以及在节点失效时保持进展的容错集合通信并附带 torch.distributed 后端（nccl_ft）。提供 Python 绑定包 nccl-extensions，支持 PyPI 预编译 wheel 与源码 make 构建，运行需匹配 CUDA 主版本的 toolkit 与 NCCL 2.32.3+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 维护的通信模式仓库，构建于 NCCL 设备与主机 API 之上�
 
 ## 能力要点
 
-- nccl_ep：MoE token 路由的 dispatch/combine 通信原语（Device API，LSA/GIN 操作）
-- nccl_m2n：trainer 与 inference 进程组之间单次零拷贝张量重分片
-- Python 包提供 nccl.ep / nccl.m2n 包装，支持 CUDA 12/13 extras
-- 支持 x86-64 与 aarch64、CPython 3.10–3.14 的预编译 wheel
+- MoE token 路由的 dispatch/combine 原语，基于 NCCL Device API
+- mesh-to-mesh 单次零拷贝张量重分片（训练/推理进程组之间）
+- 容错集合通信：timeout、active-rank mask，节点失败不挂起
+- 提供 nccl.ep / nccl.m2n Python 绑定与 ft_nccl torch 后端
 
 ## 适用场景
 
-- 加速 MoE 训练中的 token shuffle 通信
-- 训练与推理进程组之间高效重分片张量
-- 分布式 RL 权重 rollout 场景的通信加速
+- MoE 训练中的 token shuffle 通信加速
+- 训练与推理进程组之间的张量重分片（rollout）
+- 大规模分布式训练中需要容错集合通信的场景
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ NVIDIA 维护的通信模式仓库，构建于 NCCL 设备与主机 API 之上�
 ## 证据(README 行号)
 
 > L3: NCCL Extensions is a repository of communication patterns for AI use cases,
-> L14: Optimized dispatch and combine primitives for Mixture-of-Experts (MoE) token
-> L26: Python package (`nccl-extensions`) providing Pythonic wrappers for `nccl_ep`
+> L4: built on top of NCCL device and host APIs. It speeds up tensor communication
+> L39: ### `python/` — Python bindings
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `43bb72ac1a21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5f1319bf0fac` · [字段定义](../../DATASET.md)*

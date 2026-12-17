@@ -2,9 +2,9 @@
 
 ⭐ 88 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolov8) · [官网](https://platform.ultralytics.com/ultralytics/yolov8) · 组织维护
 
-**YOLOv8 模型的发现页：检测、分割、分类、姿态、OBB 与跟踪**
+**面向视觉任务用户的 YOLOv8 快速入门与发现页**
 
-Ultralytics YOLOv8 官方 Python 包的轻量发现页：支持目标检测、实例分割、图像分类、姿态估计、旋转框检测与目标跟踪，以 Python 和 CLI 工作流运行，提供 pip 安装与 yolo 命令行预测示例。本仓库不含正式实现，代码、发布与 issue 均维护在 ultralytics/ultralytics 仓库。各规模模型权重（n/s/m/l/x）在首次使用时自动下载，支持导出 TensorRT、ONNX、CoreML、TFLite 等格式，采用 AGPL-3.0 与企业双许可。
+该仓库是 YOLOv8 的轻量发现页，规范实现维护于 ultralytics/ultralytics。YOLOv8 通过 ultralytics Python 包提供目标检测、实例分割、图像分类、姿态估计、旋转框检测与跟踪六类任务，支持 Python 与 CLI 两种工作流，模型权重在首次使用时自动从 Ultralytics assets 发布版下载。README 给出 pip 安装、CLI 与 Python 用法示例、模型列表及 TensorRT/ONNX/CoreML/TFLite 导出格式说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Ultralytics YOLOv8 官方 Python 包的轻量发现页：支持目标检测、�
 
 ## 能力要点
 
-- 单一框架覆盖检测、分割、分类、姿态估计、旋转框检测与跟踪六类任务
-- Python 与 CLI 两种使用方式，pip 一行安装
-- n/s/m/l/x 五档模型权重首次使用自动下载
-- 支持导出 TensorRT、ONNX、CoreML、TFLite 等格式
+- 六类视觉任务：检测、实例分割、分类、姿态估计、旋转框检测、跟踪
+- Python 与 CLI 双工作流，CLI 单命令即可预测
+- 提供 n/s/m/l/x 五档模型权重，训练/验证/预测/导出全支持
+- 支持导出到 TensorRT、ONNX、CoreML、TFLite 等格式
 
 ## 适用场景
 
-- 训练或微调目标检测、分割、姿态估计等视觉模型
-- 用 CLI 快速对图片执行预训练模型推理
-- 将模型导出为部署格式接入生产环境
+- 对图像做目标检测或实例分割
+- 训练自定义检测/分类/姿态模型并导出部署格式
+- 在边缘设备上运行视觉模型推理
 
 ## 场景标签
 
-`目标检测` `微调` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L17: through the official Ultralytics YOLO package. It supports object
-> L18: detection, instance segmentation, image classification, pose estimation, oriented object detection, and tracking in
-> L61: yolo predict model=yolov8n.pt source="https://ultralytics.com/images/bus.jpg"
+> L21: This repository is a lightweight discovery page for YOLOv8. The canonical implementation, package releases, model
+> L75: YOLOv8 models are available for detection, segmentation, classification, pose estimation, and oriented object detec
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4337ad9d872f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5ceaf505e0cd` · [字段定义](../../DATASET.md)*

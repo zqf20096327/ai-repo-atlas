@@ -2,9 +2,9 @@
 
 ⭐ 91 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
 
-**为 vLLM 提供 Intel GPU (XPU) 上的推理加速内核库**
+**为 vLLM 提供 Intel GPU 上加速 LLM 推理的自定义内核**
 
-vLLM 项目组件：为 Intel GPU (XPU) 后端提供自定义 Torch op 与内核实现（RMS norm、flash attention、MoE TopK、FP8/MxFP4 量化 GEMM 等），使用 SYCL/DPC++ 编写并借助 oneDNN。导入时通过 PyTorch 自定义 op 注册机制挂入 dispatcher，vLLM 在 Intel GPU 上运行时自动调度，无需改动 vLLM 代码；安装最新 vLLM XPU 版会自动拉取该包作为依赖。
+vLLM 项目的一个组件，为 Intel GPU（XPU）后端提供自定义 Torch 算子实现，覆盖归一化、激活、注意力（含 Flash attention 变体）、KV Cache、位置编码、MoE、LoRA、FP8/MxFP4 量化与分组 GEMM 等运算。内核以 SYCL/DPC++ 编写并使用 oneDNN；按 PyTorch 自定义算子注册机制，启动时 import 即完成算子注册，vLLM 在 Intel GPU 上运行时自动调度。安装 PyPI 包或从源码构建，要求 Python 3.12、PyTorch xpu 版与 Intel OMIX 工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM 项目组件：为 Intel GPU (XPU) 后端提供自定义 Torch op 与内核
 
 ## 能力要点
 
-- 提供归一化、激活、attention、KV cache、MoE、LoRA、量化等类别内核
-- SYCL/DPC++ 编写，基于 oneDNN 深度学习原语
-- PyTorch custom op 注册，vLLM 启动导入即自动调度
-- 默认针对 Llama、Qwen、DeepSeek 常见模型编译，可自定义内核配置
+- 提供 RMS norm、Flash attention、RoPE、MoE TopK、分组 GEMM 等多类算子的 XPU 实现
+- 支持 FP8 与 MxFP4 量化及 GEMM
+- 通过 PyTorch 自定义算子注册自动调度，无需修改 vLLM 代码
+- 提供 Docker 容器与裸机两种源码构建路径
 
 ## 适用场景
 
-- 在 Intel GPU 硬件上运行 vLLM 进行高吞吐 LLM 推理
-- 为 vLLM XPU 后端定制内核编译预设
-- 对单个内核运行基准测试与测试套件
+- 在 Intel GPU 硬件上运行 vLLM 做 LLM 推理
+- 为 XPU 后端定制或补充缺失的内核配置
+- 对单个内核运行基准测试脚本评估性能
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ vLLM 项目组件：为 Intel GPU (XPU) 后端提供自定义 Torch op 与内核
 ## 证据(README 行号)
 
 > L3: A vLLM component that provides optimized custom kernels for Intel GPUs (XPU) to accelerate LLM inference.
-> L11: Kernels are written in SYCL/DPC++ and leverage oneDNN for deep learning primitives. The library follows the PyTorch
+> L9: vLLM defines and implements many custom Torch ops and kernels. This repository provides custom implementations for t
 > L41: vLLM calls `import vllm_xpu_kernels._C` at startup, which registers all custom ops into the PyTorch dispatcher. Fro
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8f8106d739c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b2afffecfe2` · [字段定义](../../DATASET.md)*

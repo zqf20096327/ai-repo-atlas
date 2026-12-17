@@ -2,17 +2,17 @@
 
 ⭐ 110 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
-**为 AI Agent 提供的无界面像素画编辑与动画工作室**
+**供终端与编码 Agent 使用的像素画与动画制作工具**
 
-Atelier 是一个离线、无图形界面的像素画编辑器，支持分层 sprite 与动画制作、像素检查，并导出 PNG、spritesheet、GIF、APNG 与 TrueType 像素字体。可通过 shell 直接使用，或经 MCP 连接 Claude Code、Codex 等 agent，两种接口暴露相同工具集；也支持 Cursor 等 MCP 客户端、Docker 与 HTTP 服务方式运行。文档格式带版本号，编辑以 journal 记录并原子提交；recipe 以 JSON 行记录构建调用，在 CI 中按字节复现示例动画。声明代码 100% 由 AI 编写且未经逐行人工审查。
+Atelier 是一个以命令行为主的像素画与动画工作室：通过纯文本 recipe 描述精灵图与多图层多帧动画，提交到 Git 后可离线逐层重放构建；支持导出 GIF 与 aseprite 分层文件，浏览器端提供 Remix 示例（改调色板、隐藏图层、调节时序）。安装脚本会自动连接检测到的编码 Agent，也可通过 MCP 接入编辑器让 Agent 修改画面，并支持监听文件变化、生成调色板变体与纹理图集打包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@ Atelier 是一个离线、无图形界面的像素画编辑器，支持分层 sp
 
 ## 能力要点
 
-- 导出 PNG、spritesheet、GIF、APNG 与 TrueType 像素字体
-- 通过 MCP 连接 Claude Code、Codex 等 agent，CLI 与 agent 接口共享同一工具集
-- recipe 为 JSON 行调用日志，CI 逐字节复现示例动画
-- 安装脚本可自动向已装 agent 注册绘图工具与技能指南
+- 纯文本 recipe 提交 Git，可离线逐层重放构建
+- 通过 MCP 连接编码 Agent，由 Agent 修改画面
+- 导出 GIF 与可编辑的 aseprite 分层文件
+- 监听文件变化、生成调色板变体、打包纹理图集
 
 ## 适用场景
 
-- 让 Claude Code 或 Codex 等 agent 直接绘制游戏 sprite 与动画
-- 在终端用命令行创建像素画项目
-- 游戏开发中生成 spritesheet 与像素字体
+- 在终端或让编码 Agent 代为生成与修改像素精灵图
+- 为游戏项目制作调色板变体并打包纹理图集
+- 将 GIF 与 recipe 分享给他人进行 Remix
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: Atelier is an offline, headless pixel-art editor for command-line tools and AI agents. Create layered sprites and an
-> L5: Use it directly from a shell, or connect an agent such as Claude Code or Codex through MCP (Model Context Protocol).
-> L115: **100% of this code was written by AI.** Atelier began as an experiment in whether agents, using only tool calls, 
+> L40: The installer checks the archive, updates your PATH and connects detected agents. Set `ATELIER_NO_MODIFY_PATH=1` or
+> L56: - **Pair with an agent.** Connect your editor over MCP and run `atelier preview train --watch`. Ask the agent to tu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `46abfdff5805` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e7f6d7cd7e4` · [字段定义](../../DATASET.md)*

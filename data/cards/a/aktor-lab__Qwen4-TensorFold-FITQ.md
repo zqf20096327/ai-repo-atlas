@@ -1,10 +1,10 @@
 # aktor-lab/Qwen4-TensorFold-FITQ
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · [官网](https://aktorlab.com) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · [官网](https://aktorlab.com) · 个人维护
 
-**Qwen4-35B FITQ 量化权重与 TensorFold 服务化实测配方**
+**在 TensorFold 上运行 Qwen4 FITQ 量化模型的服务配方与配置集**
 
-收录 Qwen4-35B-A3B 的 FITQ（trellis）量化包与配套推测解码 drafter，按 bpw 分为多档，提供各档相对 BF16 的 KL/top-1/PPL 评测数据、在 RTX PRO 6000/5090 与 DGX Spark 上的吞吐实测及服务器凭据回链。给出按显存选档建议、必需的模型文件夹结构、校验方法与 Quick start：从源码构建固定提交的 TensorFold 引擎（Zig + CUDA 13.x）。部分 bpw 档位尚未发布。
+提供 Qwen/Qwen4-35B-A3B 的 FITQ（trellis）量化包（3.00–6.00 bpw）及配套的 TensorFold 固定版本服务配置，包含 FITQ-6 DFlash2 投机草稿器。安装脚本自动检测 Blackwell GPU、构建引擎并用 SHA-256 校验权重；start.sh 启动 OpenAI 兼容服务器，支持 FP8 KV cache、256K 上下文、prefix caching 与原生 vision。针对 RTX PRO 6000、DGX Spark、RTX 5090 等 NVIDIA Blackwell（sm_120/sm_121）及 Apple Silicon 提供预设，附验证脚本生成 receipt。需 Zig 0.17.0 + CUDA 13.x 构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 4 档 bpw 量化包，附 SHA-256 与评测凭据回链
-- RTX PRO 6000 / RTX 5090 / DGX Spark GB10 分卡实测吞吐数据
-- FITQ-6 DFlash2 推测解码 drafter，输出与 plain greedy 逐 token 一致
-- 按显存（24/32/96/128 GB）选档对照表与必需文件清单
+- 五个 r4096 FITQ 量化包（3.00–6.00 bpw），直接从 Hugging Face 加载
+- OpenAI 兼容服务器，FP8 KV cache、最高 262,144 上下文、原生 vision
+- ./tools/verify.sh 生成 receipt.json 结构化验证结果
+- ENGINE_PIN.json/AGENTS.md 提供供编码 agent 使用的机器可读配置
 
 ## 适用场景
 
-- 在 Blackwell 显卡或 DGX Spark 上本地部署 Qwen4-35B-A3B
-- 按显存容量选择合适的量化档位
-- 需要推测解码加速且保持逐 token 一致输出的推理部署
-- 查阅带凭据的量化精度与吞吐基准数据
+- 在 Blackwell GPU 本地部署 Qwen4-35B-A3B 量化版推理服务
+- 按显卡显存档位选择量化包与预设启动参数
+- 用 verify 脚本核对本地推理服务的输出与基准一致性
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Verified FITQ (trellis) quantizations of `Qwen/Qwen4-35B-A3B` for NVIDIA Blackwell, served by TensorFold with an o
-> L131: # 1. Engine (pinned): Zig 0.17.0 + CUDA 13.x. Run the build line for your card.
-> L133: git clone -b qwen4-fitq https://github.com/aktor-lab/TensorFold && cd TensorFold && git checkout 76055ac6e318e0d63
+> L14: Verified **FITQ (trellis) quantizations** (`3.00` to `6.00 bpw`) of **`Qwen/Qwen4-35B-A3B`**, served by pinned **`a
+> L16: By equal co-authors **Lasse (`Maxrio9` / @lasse_ai)** and **Niklas Lenz (`Nipale-ai` / @niklaslenz_ai)**. Out of th
+> L24: ./scripts/install.sh                  # detects Blackwell GPU, builds pinned TensorFold 3accfe344 + libtfgrammar.so
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0161212cd680` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `64f19e98814f` · [字段定义](../../DATASET.md)*

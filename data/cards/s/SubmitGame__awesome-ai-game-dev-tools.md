@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**AI 游戏开发与游戏逆向/mod 工具的策展清单**
+**游戏开发与逆向混编 AI 工具清单（142 个活跃条目）**
 
-一份 awesome 类策展清单，收录 143 个活跃（100+ 星且近一年有推送）的 AI 游戏开发工具仓库，数据取自 GitHub API 并每日刷新。内容分两大板块：一是对自有的游戏进行反编译、重混与 mashup 的工具与教程（AI 逆向工程、decomp/recomp 项目、agent 驱动的 mod 制作、AI 替换资产）；二是编码 agent、agent 技能与接入 Unity/Godot/Unreal/Blender 的 MCP 服务器。附网站带标签筛选，数据存于 tools.json。
+面向游戏开发者的 AI 工具聚合清单，收录 142 个活跃开源仓库（要求 100+ stars 且近一年有提交），覆盖反编译与逆向、agent 驱动的游戏 mod、跨游戏混编、AI 资产生成，以及接入 Unity/Godot/Unreal/Blender 的编码 agent 与 MCP 服务器。条目含 star 数与最近提交日期，数据存于 data/tools.json，经 GitHub API 每日刷新，并提供网站按标签筛选浏览。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 143 个活跃工具，星数来自 GitHub API 且每日刷新
-- 覆盖游戏反编译、AI 逆向工程、agent mod 制作与 mashup 资源
-- 收录接入 Unity、Godot、Unreal、Blender 的 MCP 服务器
-- 配有分类教程、指南与视频讲解（含手动挑选的解说资源）
+- 142 个活跃工具条目，60 个非活跃条目，每日经 GitHub API 刷新 star 数据
+- 覆盖反编译/逆向、agent mod、混编、AI 资产替换、agent 与 MCP 服务器等类别
+- 附带人工挑选的教程视频与指南，含播放量与日期数据
+- 数据存于 data/tools.json，提供网站标签筛选浏览
 
 ## 适用场景
 
-- 想用 AI agent 对自己拥有的游戏做反编译或 mod
-- 为 Unity/Godot/Unreal 项目查找可接入的 MCP 工具
-- 寻找 AI 逆向工程的学习教程和演示案例
+- 为游戏项目挑选接入 Unity/Godot/Unreal 的 MCP 服务器或编码 agent
+- 查找对已拥有游戏做反编译、逆向和 mod 的 AI 工具与教程
+- 寻找游戏资产超分与重制工具
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Awesome AI Game Dev Tools
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **143 active tools** · 61 inactive · updated 2026-12-07 · browse with tag filters on the **website** · data in `data
+> L7: **142 active tools** · 60 inactive · updated 2026-12-15 · browse with tag filters on the **website** · data in `data
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f9a4ee7e5043` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `169ed582b9fe` · [字段定义](../../DATASET.md)*

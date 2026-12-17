@@ -2,9 +2,9 @@
 
 ⭐ 92 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
 
-**面向 AI/ML 负载调度系统的 Kubernetes 测试与优化工具包**
+**面向开发者的 Kubernetes 上 AI/ML 调度系统测试与优化工具包**
 
-Knavigator 用于在 Kubernetes 集群上分析、测试、对比和优化调度系统，聚焦 AI/ML 工作负载，覆盖测试、故障排查、基准测试、混沌工程、性能分析与优化。它通过 Kubernetes API 管理任务与操作对象，可用 KWOK 创建虚拟节点开展大规模实验；以命令行、HTTP 服务器或 Go 包三种方式运行，按顺序执行 YAML 工作流，任一任务失败即整次测试判定失败。
+Knavigator 通过 Kubernetes API 与集群交互，对 AI/ML 工作负载的调度系统进行分析、测试、基准评测与优化，覆盖故障排查、混沌工程、性能分析等需求。借助 KWOK 创建虚拟节点，可在无需真实工作负载的情况下开展大规模实验；运行结果记录 pod 时间线、等待时间、GPU 利用率与碎片化、按作业规模与账户的公平性等指标，写入 results.json 并可选推送至 Pushgateway。支持命令行执行 workflow 文件、HTTP 服务接收 workflow 或作为 Go 包嵌入，任务顺序执行、任一失败即整体判定失败。从源码用 Go 构建，另提供容器镜像与 Helm charts。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Knavigator 用于在 Kubernetes 集群上分析、测试、对比和优化调度
 
 ## 能力要点
 
-- 以 CLI、HTTP 服务器或 Go 包三种方式运行工作流
-- 借助 KWOK 虚拟节点支持大规模低开销实验
-- Helm 图表部署虚拟节点与 node-resource-exporter
-- 采集调度性能与资源利用率指标并配合 Prometheus 展示
+- 利用 KWOK 虚拟节点支持大规模实验而无需真实工作负载
+- 记录调度结果指标：pod 时间线、GPU 利用率与碎片化、公平性
+- 三种运行方式：CLI workflow、HTTP 服务器、Go 包
+- 提供 scheduler conformance 测试与 SubmitTrace 作业轨迹回放
 
 ## 适用场景
 
-- 对 Kubernetes 上的 AI/ML 批处理调度器做基准测试
-- 在不运行真实负载的情况下模拟大规模集群实验
-- 对调度系统进行混沌工程与故障排查
+- 对 Kubernetes 上 AI/ML 批处理调度器做基准评测与对比
+- 用虚拟节点低成本开展大规模调度混沌工程实验
+- 回放种子/CSV 作业轨迹测试调度系统表现
+- 验证各调度器支持哪些工作负载
 
 ## 场景标签
 
- · 领域:云原生基础设施/调度测试
+ · 领域:AI/ML 基础设施/调度测试工具
 
 ## 证据(README 行号)
 
 > L10: Knavigator is a project designed to analyze, optimize, and compare scheduling systems, with a focus on AI/ML worklo
-> L14: Knavigator interfaces with Kubernetes clusters to manage tasks such as manipulating Kubernetes objects as well as e
-> L27: - **Scheduling Framework**: cloud-native job scheduling system for batch, HPC, AI/ML, and similar applications in a
+> L20: With `-results <dir>`, Knavigator also records how a run went: pod timelines, wait times, GPU utilization and fragm
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7d1b95d467b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `d5bf508117e1` · [字段定义](../../DATASET.md)*

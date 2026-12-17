@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
-**在单卡 RTX 5090/RTX PRO 6000/M 系 Mac 上以 262K 上下文本地推理代码 LLM**
+**面向 RTX 5090/RTX PRO 6000/Colab G4/Apple Silicon 的本地 LLM 推理引擎**
 
-开源 LLM 推理引擎与部署栈，从 TensorFold fork 而来，围绕单权重模型 Inkling-2-Mini-Derisked（17.6B/5.4B 激活 NVFP4 MoE）提供 262,144 上下文推理；机制包括 DFlash2 + Suffix-Lookup 混合投机解码、KV 缓存与持久化 NVMe 缓存、dunno-proxy 代理层（默认最小模式与可选共识模式），暴露 OpenAI 兼容端点。模型从 Hugging Face 单独下载；CUDA 侧经 Docker 容器部署，macOS 侧原生构建；README 另报告 SWE-bench 与本地编码评测结果。
+开源推理引擎与部署栈，fork 自 TensorFold，通过推理时工程（解码、KV 长程记忆、投机执行、服务优化）在单卡或 Apple Silicon 上本地运行代码模型，无需微调或 LoRA。默认单权重 Inkling-2-Mini-Derisked（17.6B/5.4B 激活 NVFP4 MoE，262K 上下文，DFlash2 投机解码），Apple Silicon 另支持 Qwen4-35B-A3B-NVFP4 等模型。内置 dunno_proxy 代理，文档给出 SWE-bench Pro V2 与 pi20-bench 复现命令。硬件限定 CUDA SM120、Colab G4 与 Metal 4。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- DFlash2 + Suffix-Lookup 混合投机解码与 KV 缓存/持久化 NVMe 缓存
-- dunno-proxy 代理层：默认最小模式，可切换 4 层 Quorum-2 共识模式
-- 默认 0 B SSD 写入，262K 全上下文推理
-- 多模型 Apple Silicon Metal 支持（Qwen4-35B-A3B-NVFP4、Cyber-Frost-35B-NVFP4）
+- 单权重 Inkling-2-Mini-Derisked（17.6B/5.4B 激活 NVFP4 MoE，262,144-token 上下文）
+- DFlash2 + Suffix-Lookup 混合投机解码，默认 0 B 推理 SSD 写入
+- 支持 CUDA SM120、Colab G4 与 Apple Silicon Metal 4 多平台
+- 附 dunno_proxy（210K 上下文压缩、共识模式等配置）
 
 ## 适用场景
 
-- 在没有云 API 的本机 GPU 上跑 262K 上下文的代码模型
-- 给 Claude Code/Codex/OpenHands 等客户端接一个本地 OpenAI 兼容端点
-- 在 Colab G4 或 Apple Silicon 上复现 README 的编码评测
+- 在单张 RTX 5090 或 RTX PRO 6000 上本地跑 262K 上下文的代码模型
+- 在 Apple Silicon Mac 上通过 Metal 4 运行多个 NVFP4 模型
+- 用 Google Colab G4 复现其基准测试流程
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **DUNNO Engine** (**Release `1.0.0`** — see `VERSIONING.md`) is an open-source inference engine and deployment stack
-> L44: ## Quick Start — Pick Your Platform
-> L125: Point **Claude Code**, **Pi**, **Codex**, **mini-swe-agent**, **OpenHands**, or `curl` at your Proxy Mode endpoint
+> L7: **DUNNO Engine** (**Release `1.0.2`** — see `VERSIONING.md`) is an open-source inference engine and deployment stack
+> L11: > - **TensorFold** by **Ash Hart** (@ashhart · @ashxhart) and the TensorFold contributors — CUDA SM120 base via **J
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `0bc7533e9b88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `07d81295895b` · [字段定义](../../DATASET.md)*

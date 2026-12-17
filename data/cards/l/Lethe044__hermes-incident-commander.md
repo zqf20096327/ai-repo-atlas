@@ -2,15 +2,15 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · [官网](https://lethe044.github.io/hermes-incident-commander/) · 个人维护
 
-**自主 SRE 代理：检测、诊断并自愈生产事故**
+**Linux 主机/容器事故看门狗：检测故障并用 Claude 生成诊断与告警**
 
-构建于 NousResearch 的 Hermes Agent 之上的自主 SRE 代理，周期性轮询主机指标（CPU/内存/磁盘）与 HTTP/TCP/TLS/DNS/进程检查，生成事故诊断报告并支持自动修复；另提供独立 watchdog 模式，仅需 Anthropic API key 即可在 Linux 主机运行。带通知路由（Slack/Teams/PagerDuty/webhook）、安静时段与维护窗口、抖动检测、Prometheus 指标导出、Grafana 面板、离线仪表盘、SQLite 事故索引与定期摘要。提供 PyPI 包、Docker 镜像与 systemd 一键安装脚本。
+面向 Linux 主机与容器的 observe-first 事件看门狗：轮询 CPU/内存/文件系统/systemd 服务/HTTP-TLS-DNS 检查与 cgroup 容器指标，检测到异常后调用 Claude 生成含严重度、类别、根因与建议动作的诊断（无 API key 或 API 不可用时回退到规则诊断），并经 Slack/Discord/Teams/PagerDuty/webhook 按严重度路由告警。自动修复默认关闭且限于白名单，支持 --dry-run；事件写入 Markdown 报告与 SQLite 索引，导出 Prometheus 指标。模型不获得 shell 访问。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 检测→诊断→自愈的事故闭环，并提供事后学习机制
-- 独立 watchdog 模式仅需 Anthropic API key，无需安装 Hermes
-- 通知路由、安静时段、事故风暴限流与 P0 重提醒
-- Prometheus 指标导出、Grafana 面板与离线事故仪表盘
+- Claude 分诊生成严重度/类别/根因/建议动作，无 key 时规则回退
+- 磁盘写满预测（如 /var 约 9 小时后满）与可学习阈值
+- 自动修复默认关闭、限 allow-list，--dry-run 预演
+- 事件 Markdown 报告 + SQLite 全文检索 + Prometheus/Grafana 仪表盘
 
 ## 适用场景
 
-- 让代理自动值守生产主机并降低人工响应时间
-- 为 Kubernetes 集群按节点部署 watchdog 做指标巡检
-- 把 P0 事故路由到 PagerDuty、常规事故发到 Slack/Teams
-- 定期生成事故趋势摘要用于周会复盘
+- 深夜告警时自动获得书面根因诊断而非仅阈值红线
+- 给 systemd 服务、证书过期、磁盘空间设置无人值守监控
+- 在白名单约束下对故障做安全的自动化初步处置
+- 为 on-call 团队提供事件历史、周报与恢复时长统计
 
 ## 场景标签
 
- · 领域:DevOps/运维自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: > **An autonomous SRE agent that detects, diagnoses, and heals production infrastructure - then learns from every i
-> L14: watchdog** that runs on any real Linux host with nothing but an Anthropic API key -
-> L49: - ☸️ **Kubernetes DaemonSet** - `deploy/kubernetes/`:
+> L16:  An observe-first incident watchdog for Linux hosts and containers.
+> L50: - Rule-based fallback when there's no API key or the API is down
+> L51: - Auto-remediation is **off by default** and limited to an allow-list
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `87aef5a9b7f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dc6ae78a884b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
 
-**面向大模型的开源权重压缩格式与量化转换工具链**
+**开源权重压缩格式与量化转换工具，面向 LLM 推理部署者**
 
-FITQ 定义了一种面向稠密与 MoE 大模型的开放权重压缩格式：单个 .fitq 文件设计为可在 GPU 与统一内存加速器上运行，仓库内含格式规范、C99 参考解码器、Python 读取器、一致性测试向量，以及开源转换器（fitq Python 包 + 多架构 CUDA trellis 编码器），支持将 Hugging Face 稠密/MoE 模型量化为 .fitq 检查点，附带自校准、KL 评测与推理草稿器生成等 CLI 命令。当前推理内核仅在 NVIDIA Ampere 上完成硬件测试，Apple Silicon 为实验性，AMD/Intel/CPU 后端尚未实现。
+FITQ 定义了一个开放、引擎无关的模型权重压缩格式（.fitq），配套格式规范（CC BY 4.0）、C99 参考解码器、Python 读取器、一致性测试向量，以及 Apache-2.0 的 fitq Python 包，提供多架构 CUDA/Metal/ROCm trellis 编码器，将 HuggingFace 稠密与 MoE 模型量化为 .fitq 文件。包含量化规划、自校准、KL 评测与验证子命令。当前多数推理后端尚未实现或未经硬件调优，推理内核首发于 TensorFold。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ FITQ 定义了一种面向稠密与 MoE 大模型的开放权重压缩格式：�
 
 ## 能力要点
 
-- 无查找表分支解包（约 0.97 ops/weight @3-bit），直接输出 INT8 供矩阵单元计算
-- 逐层细粒度混合精度（2.0–6.0 bpw，t2–t6 七种 trellis 码型 + plain8/int8row/exact）
-- 自校验模型文件夹：SHA-256 摘要、签名与 config/tokenizer/LICENSE 完整性检查
-- fitq CLI 提供 plan/quantize/self-calib/eval/eval-compare/drafter/verify 全流程
+- 开放的 .fitq 权重格式规范 v1（CC BY 4.0）与 C99 参考解码器、19/19 测试向量通过
+- fitq Python 包提供 plan/quantize/self-calib/eval/verify 等子命令，支持 HuggingFace 稠密与 MoE 模型
+- CUDA（sm_80+）、Apple Metal、AMD ROCm Wave32 三种转换器后端
+- 2.0–6.0 bpw 七种 trellis 码型混合精度，逐层与逐专家位宽分配
 
 ## 适用场景
 
-- 将 Hugging Face 稠密或 MoE 模型量化到低比特权重以缩减体积
-- 对量化结果做前向/反向 KL 与成对统计评测
-- 在 NVIDIA Ampere 及更新 GPU 上部署量化后的大模型推理
+- 把 HuggingFace 稠密或 MoE 模型量化为低比特权重以减小体积
+- 对量化后的模型做 KL 散度评测与基线对比
+- 为自己的推理引擎实现 .fitq 解码器并验证一致性
 
 ## 场景标签
 
-`模型量化` `模型评测` `推理引擎` · 领域:评测与运维
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `67e9fbd1a1dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a544c9e090d1` · [字段定义](../../DATASET.md)*

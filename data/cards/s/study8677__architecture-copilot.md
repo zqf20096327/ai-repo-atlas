@@ -2,15 +2,15 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
 
-**给 Claude Code/Cursor/Codex 用的架构引导 skill：写码前想清楚架构**
+**给 AI 编程工具用的架构引导 skill，先想清楚再写代码**
 
-以 SKILL.md 提示词形式分发的『架构副驾』skill，装入 Claude Code / Cursor / OpenAI Codex 等工具后，通过八阶段（0-7）的持续深度提问引导用户在设计前厘清业务范围、规模估算、质量属性取舍与关键决策，最终收敛出架构图、数据模型、ADR 决策记录、瓶颈预警与演进路线；也支持对已有仓库先读代码与配置再输出有证据的架构判断。方法论改编自 awesome-architecture，附评测语料、结构检查脚本与 CI 验证。分发形态为文件复制，需宿主 AI 编程工具配合运行。
+一组放置于 Claude Code / Cursor / OpenAI Codex 的 skill 文件（SKILL.md、.mdc 规则、AGENTS.md），在开新项目时通过「灵魂六问」「八步设计法」等固定引导流程持续提问，收敛输出架构全景图、数据模型、ADR、瓶颈预警与演进路线；对已有仓库则先读取代码与配置，输出证据表与改进建议。仓库另附四个只用 Python 标准库的离线体检样例及质量检查脚本与 CI。安装方式为把文件复制到对应 skills/rules 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 八阶段引导流程（灵魂六问、信封背面估算、反挑战）
-- 产出架构图、数据模型、ADR、瓶颈预警与演进路线
-- 已有项目先读代码取证，输出『已观察/推断/未知』证据表
-- 同一 skill 覆盖 Claude Code/Cursor/Codex 三种宿主形态
+- 八阶段引导流程（0-7），产出架构图/数据模型/ADR/演进路线
+- 支持 Claude Code、Cursor、OpenAI Codex 三种形态及任意 AI 粘贴提示词
+- 四个离线体检样例只用 Python 标准库，无需 API 密钥
+- 自带评测语料、结构检查脚本与 CI 验证
 
 ## 适用场景
 
-- 开新项目时在写代码前梳理架构并沉淀 ADR
-- 接手陌生仓库时从代码还原架构并获取改进建议
-- 技术债排序与架构演进评审
-- 用自带评测语料校验 skill 行为变化
+- 新项目动工前用持续提问把架构想清楚
+- 接手陌生仓库时从代码还原架构并排序技术债
+- 架构演进评审时生成有证据的改进清单与护栏
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > 一个给 **Claude Code / Cursor / OpenAI Codex** 用的「架构共创 + 真实仓库体检」skill。
-> L24: 它遵循一套固定的引导流程(改编自 awesome-architecture 的「灵魂六问」与「八步设计法」):
-> L65: |**Claude Code**|`skills/architecture-copilot/SKILL.md`|`~/.claude/skills/` 或项目 `.claude/skills/`|
+> L45: 它遵循一套固定的引导流程(改编自 awesome-architecture 的「灵魂六问」与「八步设计法」):
+> L86: |**Claude Code**|`skills/architecture-copilot/SKILL.md`|`~/.claude/skills/` 或项目 `.claude/skills/`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `afe6a9affd55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `90ee1dd982ee` · [字段定义](../../DATASET.md)*

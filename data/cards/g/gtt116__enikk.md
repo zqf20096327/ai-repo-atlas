@@ -2,15 +2,15 @@
 
 ⭐ 79 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
 
-**Windows 电脑操作 Agent：自动操控任意桌面应用，可被 Codex/Claude Code 调用**
+**Windows GUI 计算机操作 Agent，可自跑任务或供外部 Agent 调用**
 
-面向 Windows 桌面的 Computer Use Agent：通过截图捕获→YOLO 检测 UI 元素→OCR 读文本→LLM 决策→执行点击/输入的流程操控任意应用，内置 Agent 与桌面服务两种模式，后者通过 CLI 与 Skill 让 Codex / Claude Code 操作同一台 PC。每次任务后自动提取可复用技能存入持久记忆；多层感知（YOLO+OCR+VLM）减少对视觉模型的调用。提供 Windows 安装包、便携 ZIP 与源码构建，Web Dashboard 全程可视化。声明仅供学习研究，遵守法律与游戏服务条款。
+面向 Windows GUI 应用的计算机使用工具，提供两种模式：Agent 模式由内置 agent 接收用户描述的任务，基于窗口截图、元素检测与 OCR 选择动作执行；Service 模式以桌面服务形式暴露 CLI 与 MCP 接口，使 Codex、Claude Code 等外部 agent 能查找窗口、捕获屏幕、识别文本与 UI 元素并注入鼠标键盘输入。UI 元素检测使用 OmniParser 的 YOLO 权重，中文 OCR 使用 RapidOCR。提供 Windows 安装包、便携 ZIP 与源码构建，README 声明仅供学习研究用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多层感知系统（YOLO + OCR + VLM）降低 AI 调用成本
-- 任务后自动提取可复用技能到持久记忆
-- 通过 QQ 聊天远程下发任务到 PC 执行
-- Web Dashboard 展示截图、检测元素、推理与动作
+- Agent 模式：配置模型后用自然语言描述任务，自动操作目标窗口
+- Service 模式：通过 CLI 与 MCP 向外部 agent 暴露窗口查找、屏幕捕获、OCR/元素识别与输入注入工具
+- 支持复用此前任务学到的技能，并附 Claude Code/Codex 的 Skill 安装流程
+- 可连接 QQ bot 从手机远程下发任务
 
 ## 适用场景
 
-- 让 Agent 自动操作 Windows 上的 GUI 应用完成重复任务
-- 让 Codex / Claude Code 通过 CLI Skill 操控我的电脑
-- 手机通过 QQ 远程给家里 PC 下发任务
-- 点选式配置模型与 IM，无需写代码
+- 让 agent 自动操作 Windows 上任意 GUI 应用的重复性流程
+- 把 Claude Code/Codex 接入本地电脑执行桌面操作任务
+- 通过 QQ bot 在手机上给家中电脑下发任务
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Open-source Windows Computer Use Agent that works for Any App (GUI or CLI) by Any Model (Vision or Text).**
-> L11: Enikk is an AI agent that watches your screen, understands what it sees, and operates any desktop application — aut
-> L13: Use the built-in agent from the dashboard, or keep Enikk running as a desktop service and let Codex / Claude Code o
+> L11: - Agent mode runs tasks with Enikk’s built-in agent.
+> L12: - Service mode exposes desktop tools to external agents and scripts through CLI and MCP.
+> L88: Keep Enikk running so an external agent or script can find and capture windows, recognize text and UI elements, and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9e7d638cadd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f4947c4ba249` · [字段定义](../../DATASET.md)*

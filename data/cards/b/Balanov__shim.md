@@ -2,9 +2,9 @@
 
 ⭐ 87 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
 
-**面向终端用户的本地优先自然语言 AI CLI 工具**
+**面向终端用户的本地优先 AI 命令行工具，统一接入模型、MCP 与技能**
 
-Shim 是一个 Go 编写的本地优先 AI harness，把终端、模型 API、MCP 服务器和 Agent Skills 接到同一条命令行上。用户可用自然语言（英语/俄语离线短语或本地路由模型）生成白名单内的管理命令，变更类命令需确认；也提供完整脚本化 CLI。单一静态二进制、仅用 Go 标准库、无遥测；模型 API key 只从环境变量读取，会话以 JSONL 存储。注意：它本身不是推理引擎，也不含 OS 沙箱。
+用 Go 编写的单二进制 CLI harness：用户通过自然语言或完整 CLI 管理与使用模型、MCP 服务器和 Agent Skills。关键机制包括：本地小模型作为命令路由器，把自然语言翻译进白名单命令且变更操作需确认；原生 OpenAI 兼容与 Anthropic 适配器及多家预设；SKILL.md 惰性加载；默认 ask 权限模式。零运行时依赖，不含 TUI、遥测与模型权重；自称非 OS 沙箱，不可信负载需容器或虚拟机。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ Shim 是一个 Go 编写的本地优先 AI harness，把终端、模型 API、MC
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单一静态二进制，零依赖，无 TUI/守护进程/数据库
-- 自然语言经本地路由模型转成白名单命令，变更操作需确认
-- 支持 MCP（stdio 与 Streamable HTTP）与按需加载的 SKILL.md 技能
-- OpenAI 兼容与 Anthropic 适配器及多种托管/本地服务预设
+- 单一静态二进制，零依赖，仅用 Go 标准库
+- 自然语言经白名单路由为 CLI 命令，变更操作需确认
+- 支持 MCP（stdio 与 Streamable HTTP）与 SKILL.md 技能同会话使用
+- 本地优先：可对接 Ollama、LM Studio、llama.cpp 等本地模型服务
 
 ## 适用场景
 
-- 在终端用一条命令行接入多种模型 API 和本地模型
-- 为模型会话挂载 MCP 服务器与技能文件
-- 离线环境下配合 Ollama 等本地推理服务使用
+- 在终端里用自然语言驱动模型完成编码类任务
+- 本地离线环境下接入自己的模型与 MCP 工具
+- 给多个模型 API 和技能做统一的命令行管理
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: SHIM — any model, any tool, just type. One small adapter between the terminal, models, MCP, Skills and tools.
 > L21: - One command line for models, MCP servers and Agent Skills.
-> L128: “Any model” means any model exposed through a supported HTTP API. GGUF and other local weights run through Ollama,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1363acb93284` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `fc094880baa3` · [字段定义](../../DATASET.md)*

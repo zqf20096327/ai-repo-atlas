@@ -1,10 +1,10 @@
 # guan-ops/Agent-Signal-Bar
 
-⭐ 74 · Swift · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护
+⭐ 74 · Swift · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护 · 中文 README
 
-**给开发者的本地 AI Agent 状态信号灯（macOS）**
+**给 AI Agent 用户的状态信号灯：菜单栏查看运行状态**
 
-将本地 AI Agent 活动转换为菜单栏红绿灯与桌面悬浮信号的 macOS 应用：自动读取本地 Codex 会话日志实现免钩子的活动监控，Claude Code、脚本与自定义 Agent 可通过 hooks、内置 CLI 或 JSON 事件上报状态；权限/阻塞/失败状态优先显示，并提供 Codex 配额、token 用量与成本估算视图。核心监控基于本地日志，无需账号或后端；应用当前为 ad-hoc 签名未经公证。
+本地优先的 macOS 应用，把本机 AI Agent（Codex、Claude Code、自定义脚本）的活动转成菜单栏与桌面悬浮的红黄绿信号灯。核心机制是从已知本地会话日志自动检测 Codex 活动（覆盖 Desktop/CLI/VS Code/Xcode/IDEA），无需 hook；可选 hooks、内置 CLI 或 JSON 事件上报权限请求、失败等状态，且红黄状态优先聚合不被普通事件掩盖。提供配额、token 用量与成本估算视图，17 种货币换算；无账号与后端服务。要求 macOS 14+，当前 GitHub 构建为 ad-hoc 签名、未公证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 免钩子自动监控 Codex（Desktop/CLI/VS Code/Xcode/IDEA）
-- 通过 Claude Code hooks、CLI 与 JSON 事件接入自定义 Agent
-- 红黄绿信号语言，权限/失败状态优先聚合
-- 本地优先，核心监控不需账号或后端
+- 从本地 Codex 会话日志自动检测活动，无需 hook
+- 红/黄状态优先的多会话聚合，权限与失败不被掩盖
+- 内置 CLI 与 JSON 适配器支持自定义 Agent 接入
+- Codex 配额、token 用量与成本估算视图
 
 ## 适用场景
 
-- 不切回终端即可知道 Agent 是否完成或被阻塞
-- 在权限请求或失败时及时介入
-- 查看 Codex 配额、token 用量与成本估算
+- 不切回终端即可知道 Agent 是否完成或卡住
+- 及时收到权限请求与失败的红灯提醒
+- 查看 Codex 用量、配额与成本估算
 
 ## 场景标签
 
- · 领域:开发者工具/AI Agent 监控
+ · 领域:开发者工具/Agent 状态监控
 
 ## 证据(README 行号)
 
+> L5:  Know when your AI agent is working, finished, blocked, or waiting for you—without switching back to the terminal.
 > L23: Agent Signal Bar turns local AI-agent activity into a simple traffic-light language in your macOS menu bar and an o
-> L90: - **Local extension points** through Codex hooks, Claude Code hooks, a generic JSON adapter, and the `agent-signal`
-> L110: ## Integrations
+> L126: - Agent activity is detected from known local Codex logs or local hook, CLI, and JSON state.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `edbbf60ee834` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6c0dcd170eae` · [字段定义](../../DATASET.md)*

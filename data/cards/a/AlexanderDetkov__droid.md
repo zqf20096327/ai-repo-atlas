@@ -2,9 +2,9 @@
 
 ⭐ 112 · Kotlin · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
 
-**在 Android 手机上代你操作各类 App 完成任务的 AI agent**
+**替用户操作 Android 手机应用的 AI agent**
 
-一个运行在 Android 14+ 手机上的开源 AI agent：用户说出需求，它在独立的隐藏屏幕上模拟点按与输入来操作几乎任意 App，跨应用汇集信息并完成任务，结果以小应用形式呈现。支持免账号的免费模型、ChatGPT 账号或 Claude 计划，无需自建服务器，登录凭据留在本地。通过 arm64 APK 安装，免 root 需开启无线调试配对；自带离线语音模型（多语种），构建需 JDK 17 与 Android SDK，GPL 3.0 许可。
+Droid 是一款 Android 应用：在自己的隐藏屏幕上模拟点击与输入，跨多个应用查找信息并完成任务，用户可同时继续使用手机。AI 侧支持三种接入方式：免账号的免费模型、用户自己的 ChatGPT 账号或 Claude 订阅。无需 root 时通过开启无线调试完成配对；语音模型约 600 MB 在 Wi-Fi 下载；无自有服务器，登录凭据留在手机上。安装通过 APK，另可用 Obtainium 自动更新；源码构建需 JDK 17 与 Android SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GUI agent 模式：在独立屏幕上点按与输入，兼容几乎任意 App
-- 多任务并行执行，长按电源键语音发起请求
-- 提供免费模型、ChatGPT 账号或 Claude 计划三种 AI 接入方式
-- 免 root 走无线调试配对，无 Droid 服务器，登录留在手机
+- 在自己屏幕上模拟点按输入，可操作几乎所有应用并并行执行多个任务
+- 支持免费模型（免账号）、ChatGPT 账号或 Claude 计划三种 AI 接入
+- 长按电源键语音唤起，界面与语音输入支持 15 种语言
+- 发布 APK 带固定密钥签名，支持 SHA-256 证书校验
 
 ## 适用场景
 
-- 让 AI 代我跨多个 App 填表、预约、汇总信息
-- 双手占用或收起手机时并行交给它执行任务
-- 不想把账号交给第三方服务器、希望本地可控的用户
+- 让 AI 代为在多个应用间填写表单、办完一件事
+- 不用 root 在自己的 Android 手机上跑 GUI agent
+- 通过 Obtainium 自动跟进新版本
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3:  An AI that uses your apps for you.
+> L5:  Droid is an AI that uses your Android apps for you, on a screen of its own, while you keep using your phone. No pla
 > L17: - **Uses your apps.** It taps and types the way you do, on a screen of its own, so it works with almost any app.
 > L22: - **Your choice of AI.** Free models with no account, your ChatGPT account, or a Claude plan.
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb7936e877f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c352a0cdb2ce` · [字段定义](../../DATASET.md)*

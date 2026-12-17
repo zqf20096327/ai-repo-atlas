@@ -1,10 +1,10 @@
 # nanguoyu/minirun-app
 
-⭐ 75 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护 · 中文 README
+⭐ 75 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护
 
-**在 Mac/iPhone 上运行超出内存的开源大模型**
+**在 Mac/iPhone 上从 SSD 流式运行超大 LLM 的本地应用**
 
-Minirun 是原生 macOS/iOS 应用，通过从外接 NVMe SSD 按层流式读取模型权重——只读取 router 选中的专家——进入固定大小缓冲区，交给 MLX 而不拷贝，使权重远大于设备内存的开源模型可运行；内存占用量由用户预设预算约束，运行时拒绝无法兑现的预算。支持 Mac dmg 安装与 TestFlight 分发，也可 Xcode 从源码构建。限制：需外接 NVMe SSD 与 USB4/雷电线缆，iPhone 需带供电 dock；README 注明解码速度随设备与预算差异显著。
+Minirun 是原生 macOS/iOS 应用，运行权重超出设备内存的开源模型：从外部 NVMe SSD 逐层读取路由器选中的专家权重，交给 MLX 计算后释放，用户预设内存预算且运行时不越界。支持从外部硬盘容器直接流式加载权重，下载前对照 Hugging Face 公布的文件树做摘要校验，提示词与回答不离开设备；提供解码速率、每 token 读取字节数等实时仪表。Mac 提供 dmg 安装包，iPhone/iPad 经 TestFlight 分发，也可用 Xcode 自行构建。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Minirun 是原生 macOS/iOS 应用，通过从外接 NVMe SSD 按层流式读取
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 流式读取 SSD 权重，运行超出设备内存的模型（Kimi K3 2.8T 在 iPhone 16 Pro 上运行）
-- 用户可设定内存预算，运行时拒绝无法兑现的预算
-- 运行前按 Hugging Face 发布树做文件摘要校验，提示与遥测不离开设备
-- 实时仪表显示解码速率、每 token 读取字节与预算占用
+- 逐层流式读取 SSD 上选中的 MoE 专家权重，内存预算由用户设定
+- Kimi K3（1.56 TB）可运行于 iPhone 16 Pro，DeepSeek V4 Flash（167 GB）可运行于 Mac 与手机
+- 容器对照 Hugging Face 文件树校验，数据不离开设备
+- 内置 Instruments 显示解码速率、读取量与预算占用
 
 ## 适用场景
 
-- 在 iPhone 或低内存 Mac 上与超大开源模型对话
-- 本地运行模型，数据不出设备
-- 在外接 SSD 上存放和管理模型容器并校验文件
+- 在内存不足的 Mac 或 iPhone 上对话超大 MoE 模型
+- 把模型权重放在外置 SSD 上随设备携带使用
+- 本地隐私环境下运行开源模型
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L22: Minirun is a native macOS and iOS app that runs open models whose weights are
-> L25: small, fixed set of buffers, hands them to MLX
 > L30: - **Bigger than memory.** Kimi K3 (2.8 T parameters, 1.56 TB on disk) runs on
+> L88: **Mac.** Download Minirun.dmg,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1a6dcb917ba1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `db3fad1aa73f` · [字段定义](../../DATASET.md)*

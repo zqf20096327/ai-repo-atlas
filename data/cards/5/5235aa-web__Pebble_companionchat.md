@@ -2,9 +2,9 @@
 
 ⭐ 105 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/5235aa-web/Pebble_companionchat) · 个人维护 · 中文 README
 
-**本地优先的沉浸式 AI 角色扮演桌面聊天应用**
+**本地优先的 AI 角色扮演/伴侣聊天桌面应用**
 
-基于 Tauri 2 + FastAPI + Vue 3 的桌面/网页 AI 伴侣聊天工作区，支持文本、语音与图像多模态交互。核心机制包括分支式角色扮演、最多 3 名角色的群聊舞台、ASR→LLM→TTS 级联流式语音通话（Silero VAD 打断）、BM25 无嵌入长期记忆检索，以及可对接本地 GGUF（llama.cpp/audio.cpp）或云端 API 的统一 OpenAI 兼容接入。所有对话、角色卡与记忆数据本地存储。Windows 提供免依赖安装包，macOS/Linux 从源码运行。
+基于 FastAPI + Vue 3 + Tauri 2 的桌面与 Web 端 AI 伴侣聊天应用，支持本地 GGUF 模型与云 LLM API。功能包括分支式角色扮演、最多 3 角色群聊舞台、ASR→LLM→TTS 流式语音通话、BM25 免嵌入长期记忆、Live2D 立绘、内置画图工作室，可导入 SillyTavern PNG/JSON/CHARX/.risum 角色卡并互转对话记录。Windows 提供免 Python/Node 的安装包，macOS/Linux 从源码运行；数据与角色卡本地持久化。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 SillyTavern PNG/JSON/CHARX/.risum 角色卡导入与 JSONL 日志迁移
-- 级联流式语音通话：ASR→LLM→TTS 循环，含 Silero VAD 打断与 TTS 口型同步
-- BM25 免向量库的长期记忆提取与检索，token 感知的上下文压缩
-- 可选 Live2D 立绘分解模块（需 PyTorch，其余功能无需）
+- 本地 GGUF（llama.cpp/audio.cpp）与 OpenAI 兼容云 API 双通道
+- ASR→LLM→TTS 级联流式语音通话，含 Silero VAD 打断
+- 免嵌入 BM25 长期记忆，无需向量库或额外模型
+- 导入 SillyTavern PNG/JSON/CHARX/.risum 角色卡与 JSONL 日志
 
 ## 适用场景
 
-- 导入 SillyTavern 角色卡在本地与 AI 角色进行分支式对话
-- 与多角色群聊舞台进行语音通话互动
-- 用本地 GGUF 模型离线运行角色聊天
-- 生成场景插画并集中管理图片画廊
+- 与自定义角色卡进行文字与语音的角色扮演对话
+- 在本地 GPU 上运行 GGUF 模型而不依赖云端
+- 从 SillyTavern 迁移角色卡与聊天记录继续使用
+- 用画图工作室为剧情生成场景插图
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`聊天机器人` `语音 Agent` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Lightweight, multi-sensory immersive AI character chat for local GGUF &amp; cloud models — combining branched rolep
-> L42: **Pebble Companion Chat (`P.C.C`)** is a desktop and web AI companion workspace driven by text, voice, and generate
 > L87: |**LLM Chat**|`llama.cpp` (`llama-server` with GGUF, `mmproj` vision & MTP), Ollama, LM Studio, any local OpenAI-co
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `352d7bc09318` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4438e1dcc2d2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Lawofall/AgentCore) · [官网](https://fashitianxia.xyz) · 个人维护 · 中文 README
 
-**面向大众的多 Agent AI 桌面工作台，支持 Agent 团队协作**
+**给个人用户的多 Agent 协作 AI 工作台**
 
-AgentCore 是一个 Multi-Agent AI 工作台，定位为面向大众的桌面应用（Electron + FastAPI 技术栈），主打多个 Agent 之间的团队协作，区别于单 Agent 子任务派发模式。提供桌面安装包（发布于独立产物仓 AgentCore-releases），也可 clone 源码本地开发。文档为中文，含设计文档索引。许可采用 FSL-1.1-ALv2：可查看、修改与内部自用，但不得作为竞品对外提供或托管，每个版本满两年后转为 Apache 2.0。
+NEXUS 是一个桌面端多 Agent 工作空间：用户只面对一个主 Agent，由其为独立或持续事务自主创建并维护专属 Agent，在后台并行执行任务。取消传统对话列表，左侧栏为主 Agent 加动态 Agents 列表。记忆体系以本地 Markdown 文件落盘（SHARED.md、AGENT.md、memory/*.md），零缓存直读、可编辑。桌面端通过 Electron 直连本地 Python（FastAPI）引擎，可操作工作目录、终端、浏览器、MCP 与本机工具，采用本地优先架构。文档为中文。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@ AgentCore 是一个 Multi-Agent AI 工作台，定位为面向大众的桌面应
 
 ## 能力要点
 
-- 多 Agent 协作模式（区别于单 Agent 子任务派发）
-- 提供桌面安装包（产物仓 AgentCore-releases）
-- 支持 clone 源码本地开发，含设计文档索引
+- 主 Agent 统筹并自主创建/分派专属 Agent 后台并行执行
+- 文件原生记忆体系：SHARED.md / AGENT.md / memory/*.md 本地 Markdown 落盘
+- 桌面端直连本地 Python 引擎，操作终端、浏览器、MCP 与本机工具
+- 本地优先架构，零缓存直读
 
 ## 适用场景
 
-- 用多个 Agent 组成团队协作完成任务的桌面工作台
-- 中文用户本地的多 Agent 工作环境
+- 把独立且持续的事务交给主 Agent 分派的专属 Agent 长期跟进
+- 以本地 Markdown 文件方式查看和编辑 Agent 的上下文与记忆
+- 在桌面端通过 Agent 直接操作本地终端、浏览器与工具
 
 ## 场景标签
 
@@ -35,8 +37,9 @@ AgentCore 是一个 Multi-Agent AI 工作台，定位为面向大众的桌面应
 
 ## 证据(README 行号)
 
-> L3: 面向大众的 **Multi-Agent AI 工作台**——真正的 Agent 团队协作，而非「单 Agent + 子任务派发」。
-> L5: > A multi-agent AI workspace. Docs are **Chinese**.
+> L3: **NEXUS 是一个能自我组织的 AI 工作空间。你只需面对一个主 Agent，由它为每件事创建并维护专属 Agent，自动沉淀上下文、记忆与任务——从此不再管理对话。**
+> L14: - **主 Agent 统筹 + 后台并行**：小问题主 Agent 当场直答；独立/持续事务由主 Agent 自主创建或分派专属 Agent 在后台并行执行。
+> L16: - **本地优先直连执行**：桌面端直连本地 Python 引擎，直接操作全局工作目录、终端、浏览器、MCP 与本机工具。
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 low · 依据 README sha `d5f5e302b901` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e01134c230e7` · [字段定义](../../DATASET.md)*

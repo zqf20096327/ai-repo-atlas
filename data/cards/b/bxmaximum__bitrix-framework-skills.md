@@ -1,10 +1,10 @@
 # bxmaximum/bitrix-framework-skills
 
-⭐ 90 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bxmaximum/bitrix-framework-skills) · [官网](https://t.me/bxmaximum)
+⭐ 90 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bxmaximum/bitrix-framework-skills) · [官网](https://t.me/bxmaximum) · 个人维护
 
-**让 AI 编码代理按 1С-Битрикс D7 规范写代码的 51 个技能包**
+**为 AI 编码代理提供 1С-Битрикс D7 规范的技能集**
 
-由 BXMax 社区维护的 1С-Битрикс D7 技能集，供 Claude Code、Cursor、Codex 等 AI 编码代理加载。包含 51 个覆盖 ORM、控制器、缓存、安全、信息块、商城、Битрикс24 REST 等主题的技能，引导代理使用 D7 API 而非旧式写法（如 CIBlockElement::GetList、$DB->Query）。技能以 SKILL.md 与 rules/*.md 组织，通过 npx skills add 一条命令安装，代理按任务自行打开对应技能。提供 verify-skills.php 脚本核对 PHP 示例与内核源码，示例在 main 26.1100.0 上验证；附带 BXMax 的 Bitrix AI Challenge 基准。
+面向 Claude Code、Codex、Antigravity、Cursor 等 AI 编码代理的 1С-Битрикс 技能集，含 53 个技能，覆盖 ORM、控制器、缓存、安全、信息块、网店、Битрикс24 与服务器环境（BitrixEnv 9、Docker）。目的是让代理按 D7 规范而非旧式 API 编写代码；代理按任务自动打开对应技能。安装方式支持 npx skills 命令或打包为各代理的插件，另提供 AGENTS.md 与技能验证脚本。README 声明其非官方文档。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 51 个技能覆盖 D7 ORM、控制器、缓存、安全、信息块、商城与 Битрикс24
-- 一条 npx 命令安装到 Claude Code/Cursor/Codex 等约 60 种代理
-- verify-skills.php 脚本对内核源码核对类、方法与常量
-- 可接入官方 Битрикс24 REST 文档 MCP 服务器
+- 53 个技能按 SKILL.md 格式组织，含 rules/*.md 细分主题
+- 提供 npx skills CLI 安装与多代理插件包（Claude Code/Codex/Antigravity/Cursor）
+- 附 tools/verify-skills.php 脚本核对示例的 PHP 语法与 API 存在性
+- 附带 Bitrix AI Challenge 基准评测项目链接
 
 ## 适用场景
 
-- 让 AI 代理生成符合 D7 规范的 Битрикс 模块与组件代码
-- 团队统一代理生成的 PHP 代码风格与安全实践
-- 查阅 Битрикс24 REST 技能并接入文档 MCP 服务器
+- 让 AI 代理在 Bitrix 项目中按 D7 规范生成代码
+- 为编码代理配置 ORM、安全、缓存等专题知识
+- 选择性地安装网店或 Битрикс24 REST 相关技能
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Bitrix Framework Skills: скиллы для ИИ-агентов на 1С-Битрикс D7 и Битрикс24
-> L3: Скиллы для Claude Code, Cursor и Codex помогают писать и проверять код на 1С-Битрикс D7. В наборе 51 скилл по ORM, к
+> L3: Скиллы для Claude Code, Codex, Antigravity и Cursor (теперь Grok Build) помогают писать и проверять код на 1С-Битрик
 > L7: Без подсказок нейросеть пишет для Битрикса старым API: `CIBlockElement::GetList`, `$DB->Query` со склейкой SQL, глоб
+> L135: У каждого скилла вход `skills/<name>/SKILL.md`. В больших скиллах подробности лежат в `rules/*.md`, агент открывае
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f2173d72ef6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a4aa758a5694` · [字段定义](../../DATASET.md)*

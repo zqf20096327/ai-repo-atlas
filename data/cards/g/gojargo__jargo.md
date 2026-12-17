@@ -2,9 +2,9 @@
 
 ⭐ 151 · Go · BSD-2-Clause · 推送 2026-12-15 · [GitHub](https://github.com/gojargo/jargo) · [官网](https://gojargo.dev/) · 个人维护
 
-**Go 实时语音 AI agent 框架，Pipecat 的移植**
+**给 Go 开发者的实时语音 AI Agent 框架（Pipecat 的 Go 移植）**
 
-jargo 是用 Go 编写的实时语音 agent 框架，架构移植自 Python 的 Pipecat，保留 frames/processors/pipeline 模型与 RTVI 协议。它提供 WebRTC（Pion）、WebSocket、LiveKit、电话媒体流等传输层，运行 STT → LLM → TTS 流水线或单模型语音到语音 agent，内置 Silero VAD 与 Smart Turn v3（本地 ONNX、嵌入二进制）实现轮次检测与插话打断。默认构建无 cgo；运行插话功能需运行时加载 ONNX Runtime 共享库。作者给出与 Pipecat 的基准对比数据，注明为框架自身开销。
+jargo 是用 Go 构建实时语音 Agent 的框架：音频经 WebRTC/WebSocket/电话/LiveKit 输入，经流式 STT→LLM→TTS 或语音到语音模型处理，支持轮次检测（Silero VAD + Smart Turn，本地 ONNX 内嵌）与打断（barge-in）。宣称 Pipecat 的 Go 移植，保留其 frames/processors/pipeline 模型与 RTVI 协议兼容。纯 Go 无 cgo，运行时 ONNX Runtime 可选（缺失时无 barge-in）。提供 go get 安装、Docker 部署镜像与大量示例。API 仍在变动中。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ jargo 是用 Go 编写的实时语音 agent 框架，架构移植自 Python 的 
 
 ## 能力要点
 
-- 50+ 供应商通过小接口接入，可替换任一 STT/LLM/TTS
-- Silero VAD + Smart Turn v3 本地 ONNX 模型嵌入二进制，支持轮次与打断
-- 默认 cgo-free 构建，单个静态二进制部署
-- 与 Pipecat 兼容：RTVI 协议 2.4.0 及 /api/offer WebRTC 信令
+- 50+ STT/LLM/TTS 供应商经小接口可互换
+- 轮次检测与打断：Silero VAD + Smart Turn v3 内嵌于二进制
+- 纯 Go 无 cgo，单一静态二进制部署
+- 多 worker 可经内存/Redis/Postgres 总线互联，含 OpenTelemetry 追踪与 eval 工具
 
 ## 适用场景
 
-- 用 Go 构建网页端实时语音对话 agent
-- 接入 Twilio/Telnyx 等电话流做呼入呼出语音 bot
-- 从 Pipecat 迁移既有语音 bot 到 Go 部署
-- 本地或云端运行单模型语音到语音 agent
+- 用 Go 构建接电话的语音客服 Agent（Twilio/Telnyx 等）
+- 在浏览器中通过 WebRTC 与语音助手实时对话
+- 把 Pipecat 的 Python 语音机器人迁移到 Go 部署
+- 搭建支持打断的多轮语音交互机器人
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `af65f8c13eed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f10c7175dd5b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 96 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
 
-**Rust 控制平面：治理并行运行的编码 Agent 舰队**
+**并行编码 agent 舰队的 Rust 治理控制平面**
 
-用 Rust 编写的控制平面，为 Claude Code、Codex、Anthropic API 等编码 Agent 提供结构化生命周期管理、策略执行与审查反馈循环。单任务模式经 Docker 容器与出口代理运行一个 Agent，无需服务器；舰队模式提供任务队列、跨 Agent 审查与 Web 仪表盘，需 Postgres 14+ 与 API 令牌。安装提供四平台预编译二进制，也可 cargo 从源码构建（Rust 1.88+，嵌入仪表盘需 Bun）。默认拒绝 root/sudo 环境，网络按 allowlist 收紧。
+面向多 agent 编码工作流的 Rust 控制平面：包装 Claude Code、Codex、Anthropic API 等编码 agent，提供生命周期管理、策略引擎、跨 agent 审查、OpenTelemetry 轨迹与 Web 仪表盘。单任务路径仅需 Docker 与 provider 凭据；舰队模式需 Postgres 14+ 与 API token。沙箱分级（read-only 至 danger-full-access）配合网络白名单代理控制 agent 出网。提供预编译二进制与源码构建两种安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 统一任务/线程/回合生命周期编排多个并行 Agent，适配器接入 Claude Code CLI、Codex CLI 与 Anthropic API
-- 策略引擎与出口 allowlist 代理控制 Agent 网络访问，支持四种沙箱模式
-- 跨 Agent 审查与 OpenTelemetry 执行轨迹观测
-- Console v3 Web 仪表盘提供九个视图展示提交、审批、事件与用量
+- Rust 控制平面统一编排 Claude Code / Codex / Anthropic API 适配器
+- 策略引擎与网络白名单代理约束 agent 出网与权限（4 种沙箱模式）
+- 跨 agent 审查、任务队列、OpenTelemetry 轨迹与 Web 仪表盘
+- 离线 plan demo 无需模型、Docker 或数据库
 
 ## 适用场景
 
-- 在受策略管控的容器沙箱中运行单个编码 Agent 任务
-- 管理跨仓库/分支并行工作的 Agent 舰队并集中审批
-- 通过 OpenTelemetry 轨迹审计 Agent 的执行证据
+- 多个编码 agent 并行处理 issues 与分支时做统一编排
+- 隔离不受信任的 issue 输入并在容器内运行 agent
+- 对 agent 执行过程做策略管控与可观测性审计
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L25: Harness is a Rust-native control plane for that fleet. It wraps AI coding agents (Claude Code, Codex, Anthropic API
-> L234: - **Fleet orchestration** — Run many agents in parallel with a unified task/thread/turn lifecycle; pluggable adapt
+> L197: For parallel agents, task queues, cross-agent review, and the web dashboard,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `588331900257` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `df2c2d7ec4ab` · [字段定义](../../DATASET.md)*

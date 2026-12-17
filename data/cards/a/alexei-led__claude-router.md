@@ -2,9 +2,9 @@
 
 ⭐ 95 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alexei-led/claude-router) · 个人维护
 
-**为 Claude Code 每轮自动选择模型与 effort 的路由插件**
+**为 Claude Code 每轮对话自动选择模型与强度的插件**
 
-以 Claude Code 插件形式运行的模型路由器：每轮提示词先交给可选择的分类器（默认 Jev，也可用 Clef、OpenAI、Valar 或本地 Ollama）评估档位，再结合缓存、上下文、策略等本地规则路由到 micro/low/medium/high 档对应的模型与 effort，路由结果与理由显示在提示框上方。支持 /router 面板开关、档位固定、cost/balanced/quality 模式与思考量关键词；Usage 页按 token 估算相对无路由的成本。README 明示节省与回答质量未经测量，成本为牌价估算。
+以 Claude Code 插件形式运行：每轮提示先由小型分类器评定难度层级（micro/low/medium/high）与活动类型，Router 再按可配置的路由表决定是否切换模型与 effort，并把选择理由显示在提示上方。切换仅在证据充分、上下文匹配且缓存成本可接受时发生，本产品不做代理，请求仍由 Claude Code 发出。分类器可选 Jev（默认）、Clef、OpenAI、Valar 或本地 Ollama 模型；仅所选分类器接收提示文本，发送前对疑似密钥做掩码。费用为列表价估算，项目未提供节省或回答质量的实测结果。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每轮自动分类提示并路由到四档模型/effort，路由原因可见
-- 分类器可选：Jev（默认）、Clef、OpenAI、Valar、本地 Ollama（默认不出本机）
-- /router 面板：档位固定、cost/balanced/quality 模式、决策记录
-- 配 claude-proxy 的 model-proxy 档可在单会话中混用多家原生模型 API
+- 按轮次自动选择模型与 effort 档位，并在提示上方展示决策与理由
+- 分类器可选 Jev/Clef/OpenAI/Valar 或本地 Ollama 模型
+- 路由表每条均可在配置中修改，支持 cost/balanced/quality 模式与逐轮 pin/effort 控制
+- 提供 Usage 面板估算相对无路由的列表价成本
 
 ## 适用场景
 
-- 混合轻重任务的 Claude Code 会话按轮次自动分配模型档位
-- 想让提示词分类留在本机时选择本地 Ollama 分类器
-- 按 cost/balanced/quality 模式调整路由倾向并查看决策依据
+- 让 Claude Code 按任务难度自动分配不同档位模型
+- 避免手动逐条改模型导致的 prompt cache 重建
+- 在对话中查看每轮路由决策与用量估算
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: **For Claude Code users with mixed work: each turn gets a fitting model and effort, picked automatically and shown a
-> L22: You need a Claude Code version at or above `MIN_CLAUDE_CODE` in `lib/config.mjs` (on an older one the router names 
-> L13:   B["2 · Route<br/>Opus 5.5 · xhigh<br/>local rules weigh cache, context, holds, policy"]
+> L6: **A Claude Code plugin that picks a fitting model and effort for each turn, and shows its choice above your prompt.*
+> L23: 1. A small classifier rates the turn: a **tier** (how hard) and an **activity** (what kind of work).
+> L25: 3. Claude Code sends the request itself. Router changes only the model and effort. It is not a proxy.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8546fab11b84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0b9ba0fd8769` · [字段定义](../../DATASET.md)*

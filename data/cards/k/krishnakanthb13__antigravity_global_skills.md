@@ -2,15 +2,15 @@
 
 ⭐ 76 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/krishnakanthb13/antigravity_global_skills) · [官网](https://antigravity.google/docs/skills) · 个人维护
 
-**Antigravity IDE 的 22+ 个 agent 技能集：斜杠命令自动化开发任务**
+**为 Antigravity IDE 提供 22+ 个自动化开发工作流的技能集**
 
-面向 Antigravity IDE 的自定义技能集合，以 SKILL.md（YAML frontmatter 的 markdown 指令集）加工作流映射文件的形式提供，通过斜杠命令、自然语言或显式指令三种方式触发。技能覆盖代码审查、5 步调试协议、UI/UX 设计、安全审计、测试脚手架、版本发布、文档更新等开发任务。安装方式为克隆仓库后将内容复制到 ~/.gemini/antigravity/skills/ 目录。仓库由 create_skill 元技能递归生成其余技能。
+为 Antigravity IDE 收集的一组自定义技能，以 SKILL.md（YAML frontmatter + markdown 指令）形式存放于全局 skills 目录，通过斜杠命令、自然语言或显式指令三种方式触发。覆盖代码审查、调试、UI/UX 设计、安全审计、测试脚手架、发布管理与文档生成等 22+ 个工作流，附带 /create_skill 元技能用于交互式生成新技能并自动生成对应斜杠命令；仓库本身即以该元技能递归生成其余技能。安装方式为 clone 或 ZIP 解压后将内容复制到 Antigravity 全局配置目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 22+ 个技能通过斜杠命令/自然语言/显式指令触发
-- 技能以 SKILL.md markdown 指令集 + 工作流映射实现
-- 涵盖代码审查、调试、安全审计、测试、发布管理等任务类别
-- 提供 create_skill 元技能交互式生成新技能
+- 22+ 个 SKILL.md 格式技能，按策略/开发/设计/测试/文档发布五类组织
+- 三种触发方式：斜杠命令、自然语言、显式指令
+- /create_skill 元技能可交互式构建新技能并生成斜杠命令
+- 仓库自身通过元技能递归生成（自扩展方式）
 
 ## 适用场景
 
-- 在 Antigravity IDE 中用斜杠命令执行标准化代码审查或调试流程
-- 自动化版本发布、发布说明与文档更新
-- 按可复用技能规范团队的开发工作流
+- 在 Antigravity 中一键执行标准化代码审查与安全审计
+- 自动生成单元/回归测试脚手架并运行分析结果
+- 自动化版本号递增、发布说明与宣传素材生成
+- 用元技能快速创建团队自己的自定义工作流技能
 
 ## 场景标签
 
-`工作流自动化` `代码审查` `提示工程` · 领域:Agent 开发
+`工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: This repository contains a collection of custom "skills" for Antigravity, designed to automate common development ta
-> L41: * **/[skill_name]/SKILL.md**: The definition and instructions for a specific skill.
+> L112: * **Skills** are specialized instruction sets stored as markdown files (`SKILL.md`) with YAML frontmatter.
+> L47: ## 🛠️ Available Skills
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f30d3be93ef1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ea84ec76db88` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/1113800942/comfy-h3md-director) · [官网](https://registry.comfy.org/nodes/comfyui-h3md-director) · 个人维护 · 中文 README
 
-**ComfyUI 节点集：用 MiniMax H3 单次生成 2 分钟以上 1080p 长视频**
+**ComfyUI 节点集：单次运行生成 2 分钟以上 1080p MiniMax H3 长视频**
 
-ComfyUI 自定义节点包，围绕 MiniMax H3 模型做长视频生成：在可视化 Director 中规划多镜头，接续镜头经 CCW（Chained Context Windows）在同一时间线上渲染以避免接缝与漂移；支持每镜头 LoRA、参考视频运动复用（depth + SAM3 + Fun ControlNet）、局部重绘数秒片段、磁盘缓存续跑与按 VRAM 自动切分。不包含模型权重，需 ComfyUI 0.43+（无缝长视频需 0.44+），另提供供 Claude Code/Codex/Cursor 等 agent 使用的提示词 skill。
+面向 ComfyUI 用户的 MiniMax H3 长视频生成节点集：以可视化 Director 规划分镜，通过 Chained Context Windows（CCW）把连续镜头在同一条时间线上渲染，消除接缝与色彩漂移；支持分镜多镜头编排、参考视频运动复制（depth + SAM3 + Fun ControlNet）、仅重绘出错片段、按显存自动切分与磁盘缓存断点续跑。不包含 MiniMax H3 权重，模型许可另见 NOTICE.md；提供 prompt skill 供 Claude Code / Codex / Cursor 等 agent 撰写分镜提示词。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ ComfyUI 自定义节点包，围绕 MiniMax H3 模型做长视频生成：在可
 
 ## 能力要点
 
-- CCW 链式上下文窗口：接续镜头单时间线渲染，无接缝、无双重图像
-- redraw/rerun_segments 局部修复：只重渲出错片段或数秒内容，缓存复用
-- 运动复用：参考视频经 depth+SAM3+Fun ControlNet 驱动动作
-- lowres_anchor 抑制长镜头色彩漂移；按 VRAM 自动切分与磁盘缓存
+- CCW 链式上下文窗口：连续镜头单时间线渲染，无接缝、无漂移、无重影
+- 只重绘出错的几秒（redraw / rerun_segments），成品段落走磁盘缓存
+- 运动复制：参考视频驱动动作，外观来自照片；lowres_anchor 抑制长视频色彩漂移
+- 按 VRAM 自动切分、high-res 条带平铺、可选 4B + ClipProj 文本编码器节省 10+ GB
 
 ## 适用场景
 
-- 在 ComfyUI 中生成 2 分钟以上的多镜头 1080p 视频
-- 用参考视频驱动动作、自己的照片决定角色外观
-- 对已生成的长视频做局部片段重绘修复
-- 与锁定歌曲对嘴型的音乐视频制作
+- 在 ComfyUI 里一次运行生成 2-3 分钟 1080p 多镜头故事片
+- 用参考视频把动作迁移到自己的角色照片上
+- 对齐固定歌曲生成对口型的音乐视频长片
+- 只修复长片中出错的几秒而不整段重渲染
 
 ## 场景标签
 
-`视频生成` `图像视频处理` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Long, multi-shot MiniMax H3 video in ComfyUI — **2+ minutes at 1080p in one run**. Plan shots in a visual Director;
-> L35: - **Seamless long video (0.4.0, CCW)**: tick one switch on the Director and continued shots are rendered together o
-> L60: 2. You need a ComfyUI version with MiniMax H3 support (0.43 or newer; **0.44 or newer for Seamless long video**).
+> L38: - **Seamless long video (0.4.0, CCW)**: tick one switch on the Director and continued shots are rendered together o
+> L63: 2. You need a ComfyUI version with MiniMax H3 support (0.43 or newer; **0.44 or newer for Seamless long video**).
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ce6a34087dfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bab6f4a3fda9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/daniel-code/TubeViT) · 个人维护
 
-**TubeViT 视频分类模型的论文非官方 PyTorch 实现**
+**TubeViT 视频分类论文的非官方 PyTorch 复现**
 
-论文 "Rethinking Video ViTs: Sparse Video Tubes for Joint Image and Video Learning" 的非官方实现，基于 torch 1.13.1 与 pytorch-lightning。已实现固定位置嵌入、Multi-Tube 与 Interpolated Kernels，训练与评估流程可运行；Sparse Tube 的 Space To Depth、tubes 配置及推理流程尚未实现。提供 ViT 预训练权重转换脚本，当前训练脚本仅支持 torchvision 的 UCF101 数据集，需自行更换数据集。
+论文《Rethinking Video ViTs: Sparse Video Tubes for Joint Image and Video Learning》的非官方 PyTorch 实现，实现稀疏视频管（sparse tube）构建、3D sincos 位置嵌入与 ViT-B/16 权重膨胀转换。提供 click CLI 覆盖训练（纯视频与图像+视频联合训练）、评估（accuracy/top-5/AUROC/F1/混淆矩阵）与单视频推理全流程。使用 uv 管理依赖，默认以 UCF-101 为训练数据，MIT 许可。
 
 ## 筛选速览
 
@@ -12,32 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 ViT 预训练权重到 TubeViT 的转换脚本
-- 已实现训练与评估流程（pytorch-lightning）
-- Multi-Tube 与 Interpolated Kernels 已实现，Space To Depth 与推理未实现
+- 支持从 torchvision ViT-B/16 预训练权重膨胀生成 TubeViT 权重
+- 训练/评估/推理均为 click CLI 脚本
+- 支持图像+视频联合训练（分离分类头、共享编码器）
+- 支持 bf16-mixed 精度、梯度累积等训练选项
 
 ## 适用场景
 
-- 复现论文中的视频分类训练与评估
-- 研究稀疏视频管（sparse tube）结构在 ViT 中的应用
-- 在 UCF101 或自定义数据集上训练视频分类模型
+- 在 UCF-101 上训练稀疏视频管视频分类模型
+- 对单个视频文件做动作分类推理
+- 复现论文中的联合图像+视频训练实验
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: An unofficial implementation of TubeViT
-> L21: This project is based on `torch==1.13.1` and pytorch-lightning
+> L3: An unofficial PyTorch implementation of TubeViT
+> L17:  - [x] Inference
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `48d12ca67c14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5b6cc9db3ae2` · [字段定义](../../DATASET.md)*

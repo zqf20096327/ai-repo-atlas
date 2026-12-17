@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
-**面向研究者的对比强化学习 PyTorch 实现**
+**面向研究者的对比强化学习 PyTorch 实现库**
 
-基于 Eysenbach 等人 2022 年起系列研究的 PyTorch 实现，将对比学习作为目标条件强化学习训练表征。提供 ContrastiveRLTrainer 训练器，支持折扣条件化的多时间尺度学习、Cayley 参数化正交转移 critic、时间距离正则化等扩展，附 CartPole 与连续控制 LunarLander 快速测试脚本。以 pip 包发布，引用 18 篇相关论文。面向复现该研究方向的研究者。
+实现 Eysenbach 等人 2022 年起的对比强化学习研究路线的 PyTorch 训练库：提供 ContrastiveRLTrainer 训练器，支持多时间尺度 discount conditioning、正交转移 critic（C-Slerp）、时间距离正则化与基于 Gymnasium 存活信号的 safe CRL，附带 cartpole、lunar、公寓导航等训练脚本，可直接用 uv 运行实验，并附 20 余篇相关论文引用。以 pip 包发布，面向复现与跟进该研究线的使用者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 提供 ContrastiveRLTrainer 训练器与多时间尺度折扣条件化
-- 支持正交转移 critic（C-Slerp）与时间距离正则化扩展
-- 提供 CartPole/LunarLander 快速测试脚本
-- 附 18 篇相关研究的 bibtex 引用
+- 提供 ContrastiveRLTrainer 及多个扩展 critic（正交转移/时间正则/安全存活预测）
+- pip 发布 contrastive-rl-pytorch，uv 运行训练脚本
+- 支持多时间尺度 discount conditioning 与连续/离散控制示例
+- 附 20 余篇相关论文的 BibTeX 引用
 
 ## 适用场景
 
-- 复现对比强化学习相关论文的实验
-- 研究 RL 与自监督表征学习的结合
-- 在 CartPole 等控制环境验证目标条件 RL 算法
+- 复现对比强化学习相关论文实验
+- 在 cartpole/lunar 等环境上跑 goal-conditioned RL 基线
+- 研究 RL 与自监督表征统一的机制
 
 ## 场景标签
 
-`强化学习` `科研工具` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L7: This is important not because of contrastive learning, but because it happens to be a special case where the RL and 
 > L21: from contrastive_rl_pytorch import ContrastiveRLTrainer
-> L28: You can condition both the critic and actor on discount factor $\gamma$ to learn across multiple timescales simulta
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dcee33fa5126` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bd83e474ec0e` · [字段定义](../../DATASET.md)*

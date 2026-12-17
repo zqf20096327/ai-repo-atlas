@@ -2,9 +2,9 @@
 
 ⭐ 110 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
 
-**本机离线的网页影片实时双语字幕系统（Chrome 扩展+Python 后端）**
+**网页影音实时双语字幕：本地语音识别加可选离线翻译**
 
-面向浏览器影片观看场景的实时语音识别与双语字幕翻译系统：Chrome 扩展以 tabCapture 擷取分页音讯，经 WebSocket 串流传至本机 Python 后端，用 Silero VAD 流式断句、Sherpa-ONNX 运行的 SenseVoice-Small 做离线语音识别，识别限中/英/日/韩/粤语。翻译引擎按 DeepSeek→Ollama→Google Translate 顺序择一，前两者需自行安装或申请金钥。提供 Windows 一键离线发布包，也可从源码跨平台运行。
+由 Chrome 扩展与 Python 后端组成的实时字幕系统：通过 tabCapture 捕获分页音频，经 Silero VAD 流式断句后交由本机 SenseVoice-Small（Sherpa-ONNX）识别中/英/日/韩/粤语，字幕以双语悬浮窗显示。翻译引擎按 DeepSeek→Ollama→Google Translate 顺序取首个可用者；语音识别 100% 本机执行，配合 Ollama 与「严格离线模式」可完全离线。支持逐字稿 Markdown 自动存档，另提供 Windows 一键运行发布包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 分页音讯独佔擷取，不占用麦克风/喇叭
-- Silero VAD 流式断句 + SenseVoice-Small 本机离线识别
-- 翻译引擎热插拔：DeepSeek 云端 / Ollama 本机 / Google Translate 备援
-- 毛玻璃字幕悬浮窗，可自订字体、拖拽定位
+- 分页音频独占捕获，不占用麦克风且不收环境噪音
+- Silero VAD 即时断句 + SenseVoice 本机识别，约 1-2 秒显示字幕
+- 翻译引擎热插拔：Ollama（Qwen 2.5 3B）/ DeepSeek API / 免费 Google Translate 备援
+- 严格离线模式下语音识别与翻译均不离机
 
 ## 适用场景
 
-- 看外语影片或直播时显示双语实时字幕
-- 线上学习、视讯会议内容的即时文字记录
-- 听障辅助与外语练习
-- 低配电脑上用免费 Google Translate 获得开箱即用字幕
+- 看 YouTube 外语视频时生成双语字幕辅助理解
+- 线上课程与视讯会议的实时字幕记录
+- 为听障人士提供网页影音字幕辅助
+- 无网络或注重隐私环境下离线观看直播字幕
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: Studio0808 LiveCaption 是一套專為瀏覽器影片設計的即時語音識別與雙語字幕翻譯系統。完全在您的本機電腦執行，擁有 100% 的隱私保護與極低延遲的解碼速度。
+> L11: Studio0808 LiveCaption 是一套專為瀏覽器影片設計的即時語音識別與雙語字幕翻譯系統。語音辨識 100% 在您的本機電腦執行，翻譯可依需求選擇全離線本機模型（Ollama）或雲端引擎（DeepSeek／Googl
 > L26:  - 後端利用高效的 **Silero VAD (語音活動檢測)** 進行即時流式監聽與斷句（預設當說話停頓達 0.5 秒時自動切分句子），並在句子結束的瞬間交給 **SenseVoice-Small** 大模型進行高速本機解碼。
-> L44: * **本機離線 AI 語音辨識**：後端搭載 Sherpa-ONNX 架構與阿里巴巴開源的 **SenseVoice-Small** 語音大模型，支援中、英、日、韓、粵語等語音，離線解碼速度極快，準確度高。
+> L29:  - 語音辨識 100% 由本機 **Sherpa-ONNX** 處理，音訊永不上傳。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `471fb5d370dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7397ff7ce23a` · [字段定义](../../DATASET.md)*

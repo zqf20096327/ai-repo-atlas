@@ -2,9 +2,9 @@
 
 ⭐ 165 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
 
-**给 Angular 开发者构建 agent 聊天界面的开源线程层**
+**面向前端开发者的 Angular/React AI 聊天 UI 与线程状态库**
 
-面向 Angular 20–22 的开源 agent 线程层 npm 包：提供聊天界面、持久化线程、人工审批（interrupts）、工具进度、子 agent 与生成式 UI。核心机制是把 LangGraph 或 AG-UI 后端适配为运行时无关的 `Agent` 契约，通过 `provideAgent()`/`injectAgent()` 以 Angular Signals 暴露流式状态，组件与传输层可通过 `MockAgentTransport` 替换以便测试。React 支持为私有源码构建的实验性预览。MIT 许可，无账号、无云端依赖。
+Threadplane 是一组 TypeScript npm 包，为 Angular 20–22 与 React 19 应用提供 agent 聊天界面组件与会话状态层：流式回复、工具调用展示、人工审批/interrupts、持久线程、子代理状态与生成式 UI。后端通过适配器接入 LangGraph 或任何 AG-UI 兼容端点，统一到框架中立的 AgentSession 契约；无后端时可用内置 fake agent 在浏览器中确定性测试。组件通过 Angular Signals 暴露消息、状态、线程切换等接口，生成式 UI 经开发者注册的组件渲染。MIT 许可，无需账号或云服务。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 将 LangGraph / AG-UI 后端适配为运行时无关的 `Agent` 契约
-- 以 Angular Signals 暴露 messages/status/interrupt/toolCalls 等状态
-- 注册表制生成式 UI，渲染限制在自有设计系统组件内
-- 提供无后端 fake agent 用于先行构建与测试 UI
+- 统一 AgentSession 契约：换后端只改 createSession 工厂，组件与模板不变
+- 流式回复、工具调用、人工审批 interrupts、持久线程与子代理展示
+- 生成式 UI 经 provideViews 注册表渲染，限定在自有设计系统内
+- 内置 fake agent 与 MockAgentTransport，无需 API key 即可开发与测试
 
 ## 适用场景
 
-- 为 LangGraph agent 搭建 Angular 聊天与审批界面
-- 接入任意 AG-UI 兼容端点复用同一套聊天组件
-- 在自有设计系统中渲染 agent 生成的界面组件
+- 在 Angular/React 应用中嵌入与 LangGraph agent 对话的聊天界面
+- 接入 AG-UI 兼容后端并复用同一套聊天组件
+- 在无后端、无 LLM 的情况下先构建和测试聊天 UI
+- 在前端展示工具调用进度、人工审批与生成式 UI 组件
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L28: **Threadplane is the open-source thread-plane for Angular agents.** Chat, durable
-> L31: where it is: Threadplane adapts a LangGraph or AG-UI agent into a runtime-neutral
-> L165: The runtime-neutral `Agent` contract is the stability boundary between adapters
+> L7:  Open-source Angular and React AI chat UI for LangGraph and AG-UI.
+> L30: Threadplane streams replies, displays tool calls and collects human approvals
+> L184: Every backend speaks one contract: the `AgentSession` in `@threadplane/core`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `39dbd6d0ea1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1e85ea5f6e56` · [字段定义](../../DATASET.md)*

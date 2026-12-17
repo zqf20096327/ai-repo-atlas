@@ -2,9 +2,9 @@
 
 ⭐ 94 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/agent-manager) · 组织维护
 
-**在私有云端集中管理多个 AI 编码 CLI 会话的工作台**
+**浏览器里集中管理多个 AI 编码 CLI 会话的私有工作台**
 
-以 Hugging Face Docker Space 形式部署的 Web 工作台，用于从浏览器运行并管理 Claude Code、Codex、opencode 等多个编码 agent CLI：并排查看多任务、读取格式化对话或终端、浏览和编辑工作区文件、统一管理可复用 skills、查看 token 用量与费用，并支持定时提示与设备通知。依赖挂载在 /data 的私有存储桶跨重启保留文件与登录状态；应用本身无登录机制，需保持 Space 与存储桶为私有。
+以 Docker Space 形式部署的私有云端管理面板：在浏览器中同时运行 Claude Code、Codex、opencode 等多种编码 agent CLI，按项目分组会话、并排查看对话、打开终端、浏览/编辑工作区文件、管理可复用 skills，并提供 token 用量与费用估算、定时提示与重启后续接对话等机制。依赖 Hugging Face 账号、私有存储桶挂载 /data 持久化，本产品自身无登录系统，需保持 Space 与桶为私有。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从浏览器并排运行与查看多个编码 agent CLI 会话
-- 私有存储桶挂载 /data，跨重启保留文件、登录与对话历史
-- Space 重启后可重启合格会话并恢复对话
-- token 用量、费用估算与配额信息查看（因 provider 而异）
+- 一个浏览器界面并排管理多个编码 agent CLI 会话
+- 会话按项目分组、Overview 视图标记需关注的回复
+- 挂载 /data 私有桶，重启后可恢复文件与会话状态
+- token 用量/费用估算、定时提示与远程 agent 接入
 
 ## 适用场景
 
-- 在一处同时跟进多个编码 agent 任务
-- 关闭浏览器后让 agent 继续运行并换设备接续
-- 团队内集中管理可复用 agent skills 与会话共享
+- 同时跟进多个编码 agent 任务并排查看进度
+- 换设备后接续仍在 Space 后端运行中的会话
+- 统一管理多个 agent 共用的 skills 与登录凭据
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c9cb519e322c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `fca2f5d788f8` · [字段定义](../../DATASET.md)*

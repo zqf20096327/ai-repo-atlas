@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/promptpilot) · 个人维护
 
-**给开发者的提示词版本管理与 A/B 测试 CLI 工具**
+**给开发者做提示词版本管理与 A/B 测试的 CLI 工具**
 
-Python 库与 CLI 工具，面向使用 LLM API 的开发者：以 YAML 文件存储提示词并按版本记录演化（不依赖 Git），支持跨 OpenAI、Claude、Llama、HuggingFace 多供应商运行 A/B 测试，按 token 用量与回答质量比较提示词效果。提供 Python API（单版本对比、多变体、批量测试的 Runner 类），架构支持自定义 provider 与格式化器。要求 Python 3.11+ 与各服务的 API key，通过 pip 从 PyPI 安装，.env 文件配置密钥。
+PromptPilot 提供 AI 提示词的版本管理、A/B 测试与性能度量，以 Python 库和 CLI 两种形式发布。提示词以 YAML 文件存储，支持脱离 Git 的版本保存与历史追踪；A/B 测试按 token 用量与输出质量对比不同提示词版本，支持批量测试多个输入。通过 .env 文件配置各服务商 API key，依赖懒加载缩短启动时间，并提供可扩展的 provider/formatter 架构与 Python API。需要 Python 3.11+ 和所用服务的 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python 库与 CLI 工具，面向使用 LLM API 的开发者：以 YAML 文件�
 
 ## 能力要点
 
-- 提示词 YAML 文件存储与版本记录，无需 Git 依赖
-- 跨 OpenAI/Claude/Llama/HuggingFace 的 A/B 测试，比较 token 用量与输出质量
-- Python API 提供 MultiPromptTestRunner 与 BatchTestRunner
-- 惰性加载依赖以缩短启动时间，支持自定义 provider 扩展
+- 提示词版本管理（YAML 存储，可脱离 Git）
+- 基于 token 用量与输出质量的 A/B 测试与批量测试
+- 多 provider 支持与可扩展 provider/formatter 架构
+- 同时提供 CLI 与 Python API
 
 ## 适用场景
 
-- 我需要跟踪提示词的修改历史并随时回滚
-- 我想比较两个提示词版本在 token 消耗和输出质量上的差异
-- 我想在自己的 Python 工作流中集成提示词批量测试
+- 追踪生产环境中提示词的迭代历史
+- 对比两个提示词版本的 token 开销与回答质量
+- 在自有工作流中通过 Python API 批量测试提示词
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Python 库与 CLI 工具，面向使用 LLM API 的开发者：以 YAML 文件�
 
 ## 证据(README 行号)
 
-> L21: - **A/B testing** to compare prompts based on token usage and response quality
-> L22: - **Multi-provider support** for OpenAI, Claude, Llama, and HuggingFace
+> L5: A fast, lightweight Python library and CLI tool for versioning, testing, and optimizing your AI prompts across multi
+> L22: - **Version control** for your AI prompts, with or without Git
+> L24: - **Multi-provider support** for OpenAI, Claude, Llama, and HuggingFace
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e548c463e212` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `78902a5c81d5` · [字段定义](../../DATASET.md)*

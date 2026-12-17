@@ -2,9 +2,9 @@
 
 ⭐ 76 · Elixir · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
 
-**Elixir/OTP AI agent 运行时：定义 agent、接入模型并运行工具调用循环**
+**给开发者的自托管 AI agent 运行时：定义 agent、接任意模型、跑工具调用循环**
 
-以 Elixir/OTP 实现的 agent 运行时：每段会话一个轻量进程并带监督隔离，通过 OpenAI Chat Completions 协议接入任意兼容端点，运行工具调用循环，并提供目标驱动模式（由独立 reviewer 模型判定完成标准）。对外暴露 Web dashboard、OpenAI 兼容 HTTP、WebSocket、Telegram、WhatsApp、CLI 与编辑器 ACP 等多种入口，支持语音转写与语音回复、计用量 API、技能/插件市场。提供自包含二进制、Docker 镜像与源码运行三种方式；多数 provider 接入尚待社区验证。
+Elixir/OTP 编写的 AI agent 运行时，核心机制为每会话一个轻量进程与监督树崩溃隔离。定义 agent 后通过 OpenAI Chat Completions 协议接入任意兼容模型，运行工具调用循环，支持目标驱动模式（由独立 reviewer 模型调用判定完成标准）。对外暴露多种接口：Phoenix LiveView 仪表盘、OpenAI 兼容 HTTP、WebSocket 流式、Telegram/WhatsApp/Slack 等渠道、CLI 与编辑器 ACP。提供自包含二进制、Docker 镜像与源码运行三种方式，部分 provider 未经验证需社区确认。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每会话一进程 + OTP 监督隔离崩溃
-- OpenAI Chat Completions 协议兼容多端点，零代码切换
-- 目标驱动模式：独立 reviewer 模型判定完成标准
-- 多种入口：dashboard、HTTP/WebSocket、Telegram、WhatsApp、CLI、ACP
+- 每会话一个轻量进程，监督机制隔离单会话崩溃
+- 统一走 OpenAI Chat Completions 协议，兼容端点零代码接入
+- 目标驱动执行：独立 reviewer 模型按成功标准判定，带尝试上限
+- 多种接入面：仪表盘、OpenAI 兼容 HTTP、WebSocket、Telegram/WhatsApp、CLI、编辑器 ACP
 
 ## 适用场景
 
-- 把 ERP 和数据库接到 agent 供团队提问
-- 在 WhatsApp 上跑客服 agent 并按用量向客户计费
-- 通过 Telegram 语音指令驱动 agent 执行任务
-- 用目标+验收标准让 agent 反复尝试直至达成
+- 自托管一个可接本地或云端模型的 agent 服务
+- 把 ERP/数据库接到能回答团队问题的 agent 上
+- 在 WhatsApp 上搭建客服 agent 并按项目计量计费
+- 用目标加成功标准让 agent 自动迭代直到完成
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b53301069e4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bdaab01c65a9` · [字段定义](../../DATASET.md)*

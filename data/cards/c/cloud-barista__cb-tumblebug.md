@@ -2,9 +2,9 @@
 
 ⭐ 82 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · [官网](https://cloud-barista.github.io/cb-tumblebug/) · 组织维护
 
-**多云基础设施统一管理与编排系统**
+**多云基础设施编排系统：统一管理多家云资源并提供自然语言操作接口**
 
-Cloud-Barista 项目的多云基础设施管理系统，通过统一接口在 AWS、Azure、GCP、阿里云等多个云服务商上供给、管理与编排资源。核心机制包括多云编排、资源自动供给、凭据加密管理（OpenBao 密钥管理）、可视化基础设施地图。通过 Docker Compose 启动含 API 服务器、CB-Spider、ETCD、PostgreSQL、Traefik 等组件栈，并提供 MCP Server 以自然语言管理基础设施；另支持 Helm 在 Kubernetes 上部署（Beta）。README 注明项目未达 1.0，功能尚未稳定，不建议贸然用于生产。
+Cloud-Barista 项目下的多云基础设施管理系统，通过 CB-Spider 云 API 控制器对接 AWS、Azure、GCP、阿里巴巴云等，提供资源开通、编排、加密凭据管理（OpenBao）、可视化地图界面与自动化部署推荐。部署方式以 Docker Compose 为主，另提供 Kubernetes Helm chart（Beta）。AI 部分为可选启用的 MCP Server，允许通过 Claude、VS Code 等助手以自然语言操作基础设施。项目未到 1.0，官方声明功能尚不稳定。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Cloud-Barista 项目的多云基础设施管理系统，通过统一接口在 AW
 
 ## 能力要点
 
-- 多云编排：单一平台管理 AWS/Azure/GCP/阿里云等
-- MCP Server 支持通过 Claude、VS Code 等 AI 助手以自然语言管理基础设施
-- 凭据混合加密存储，OpenBao 管理 CSP 凭据
-- Docker Compose 一键启动全组件栈，支持 Helm/Kubernetes 部署（Beta）
+- 统一界面编排 AWS/Azure/GCP/阿里巴巴云等多云资源
+- MCP Server 支持通过 AI 助手以自然语言管理基础设施
+- 跨多云部署 GPU 实例用于 LLM/ML 工作负载的脚本示例
+- 凭据混合加密与 OpenBao 密钥管理
 
 ## 适用场景
 
-- 跨多个云服务商统一供给和管理基础设施
-- 通过 AI 助手用自然语言操作多云资源
-- 跨云部署 GPU 实例运行 AI/ML 工作负载
+- 在多家云服务商之间统一开通和管理基础设施
+- 通过 Claude 或 VS Code 用自然语言执行云资源操作
+- 在多个云上并行部署 GPU 实例运行 LLM
 
 ## 场景标签
 
- · 领域:云计算/多云基础设施管理
+ · 领域:云计算/多云管理
 
 ## 证据(README 行号)
 
 > L23: **CB-Tumblebug (CB-TB)** is an advanced **multi-cloud infrastructure management system** that enables seamless prov
 > L31: - **🤖 AI-Powered Management**: NEW! Control infrastructure using natural language via our MCP Server
 > L66: - Control CB-Tumblebug through AI assistants like Claude and VS Code
+> L67: - Natural language interface for infrastructure provisioning and management using MCP (Model Context Protocol)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `070a758e3f48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b53377639bde` · [字段定义](../../DATASET.md)*

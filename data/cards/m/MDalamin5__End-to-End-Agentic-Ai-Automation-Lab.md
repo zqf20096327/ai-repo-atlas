@@ -2,9 +2,9 @@
 
 ⭐ 107 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MDalamin5/End-to-End-Agentic-Ai-Automation-Lab) · [官网](https://www.linkedin.com/in/mdalamin5/) · 个人维护
 
-**学习者的 Agentic AI 实战代码仓库：覆盖多智能体、RAG 到部署**
+**从 LLM API 调用到多 Agent 生产部署的实战教程仓库**
 
-按模块递进组织的 Agent 工程教程仓库，从 LLM API 基础到多智能体系统与生产部署，包含 28 个编号模块的实战项目与代码示例。内容覆盖 LangGraph（StateGraph、HITL）、AutoGen 多智能体编排、MCP 协议实现、生产级 RAG（Hybrid Search、BM25、LlamaParse）、n8n 自动化流程，以及 Unsloth/LoRA 微调与 vLLM 部署。各模块依赖独立，需按项目文件夹分别安装 requirements.txt 并配置 API 密钥。仓库持续更新，采用 MIT 许可。
+面向 AI 工程学习者的动手实验库：按模块渐进组织 20+ 项目，覆盖 LangGraph（StateGraph、HITL）、AutoGen（多智能体编队）、MCP 工具协议、n8n 自动化、生产级 RAG（混合检索、BM25、LlamaParse）、LoRA/Unsloth 微调与 vLLM 推理部署，并含多个全栈成品（AI 面试官、电商商店、聊天机器人）。README 另附 Agent Harness 概念讲解（Agent = Model + Harness）与 deepagents 示例。依赖逐模块提供，需自配 OpenAI/Anthropic 等 API key。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 28 个编号模块按从基础到部署递进组织
-- 覆盖 LangGraph、AutoGen、MCP、n8n 等多套框架的实战实现
-- 含微调（LoRA/Unsloth）与 vLLM 推理部署流水线
-- 附 Agent Harness 概念讲解与 deepagents 示例代码
+- 20+ 模块化项目覆盖 LangGraph/AutoGen/MCP/RAG/微调部署
+- 包含 AI 原生电商商店等端到端全栈项目（带 122 个测试）
+- Agent Harness 概念教学与 deepagents 实操示例
+- HITL 审批、子代理、记忆管理等生产模式演示
 
 ## 适用场景
 
-- 系统学习 LangGraph 与 AutoGen 的多智能体编排
-- 参考生产级 RAG 与 Guardrails 的实现代码
-- 跟随端到端项目练习微调模型的部署流程
+- 学习 LangGraph 与 AutoGen 的多智能体编排
+- 参考生产级 RAG 检索与重排流水线的实现
+- 跟着项目练手 vLLM 部署与 LoRA 微调全流程
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: Welcome to the **End-to-End Agentic AI Automation Lab**. This repository is a massive, hands-on engineering playboo
-> L98: ## 📂 Repository Modules & Projects
+> L21: Welcome to the **End-to-End Agentic AI Automation Lab**. This repository is a massive, hands-on engineering playboo
+> L114: The lab is structured progressively. Click to expand each module to see the underlying projects:
+> L116:  1️⃣ Foundations & Data Ingestion (Modules 01 - 02)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0161093c3f3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `72c47fceacf2` · [字段定义](../../DATASET.md)*

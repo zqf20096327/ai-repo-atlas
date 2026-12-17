@@ -2,9 +2,9 @@
 
 ⭐ 91 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/dzaczek/phoneborg) · 个人维护
 
-**把闲置安卓手机组建成 LLM 推理集群的工具**
+**把闲置安卓手机/电视盒组成 LLM 推理集群的工具**
 
-PhoneBorg 将多台旧安卓手机与 TV 盒子经 adb 接入 Linux/macOS 宿主机，在每个设备上安装节点代理并运行 llama.cpp 服务 GGUF 模型，对外暴露一个 OpenAI 兼容端点。控制器以单 Go 进程实现网关、注册表、模型目录与调度，支持单机直连、语义路由、并行池、Super Borg 编排、后台任务（jobs/MCP）与跨机 RPC 切层（Big Brain）六种集群模式，具备会话亲和、故障转移、温度规避与模型基准测试，并以 Prometheus/Grafana 输出指标。声明为 proof of concept，API 与指标会变动，v0 部分 API 未鉴权，不可暴露于不可信网络。
+用 Go 编写的概念验证项目：通过 adb 零接触向旧安卓手机与电视盒部署节点代理，每台设备以 llama.cpp 运行 GGUF 模型，对外暴露一个 OpenAI 兼容端点。控制器负责模型放置、请求路由、会话亲和与故障转移，支持单机、池化、Super Borg 多机协作与跨机分层 Big Brain 模式，并输出 Prometheus 指标与 Grafana 面板。v0 部分 API 未做鉴权，README 明确状态为 proof of concept，接口与文件布局可能变更。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ PhoneBorg 将多台旧安卓手机与 TV 盒子经 adb 接入 Linux/macOS 宿主
 
 ## 能力要点
 
-- adb 零接触配置：插入或网络 adb 发现即自动安装代理并自测基准
-- 一个 OpenAI 兼容网关（另含 Ollama API），支持流式、会话亲和与故障转移
-- 六种集群模式：单机、语义路由、并行池、Super Borg、Jobs/MCP、Big Brain 跨机切层
-- pbctl CLI 与 Web 面板管理节点、池、API 密钥与用量；Prometheus/Grafana 可观测
+- adb 零接触配置：插上 USB 或网络 adb 即自动安装代理并加入集群
+- 五种集群模式：单机、语义路由、池并行、Super Borg 分解、Big Brain 分层
+- OpenAI 兼容网关，含流式输出、会话亲和、故障转移与温度感知调度
+- pbctl CLI 与内置 Web 面板管理节点、池、API key 与用量
 
 ## 适用场景
 
-- 把抽屉里的旧手机和 TV 盒子变成可用的小模型推理集群
-- 为并行小任务提供多设备分担的池化推理
-- 用多台手机 RAM 拼合运行超出单机容量的大模型
-- 通过 MCP 把集群作为 agent 的工具接入工作流
+- 把抽屉里的旧手机改造成本地 LLM 推理节点
+- 在家用局域网里给多个应用提供统一 OpenAI 兼容接口
+- 让 agent 通过 MCP 把手机集群当作后台工具调用
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ PhoneBorg 将多台旧安卓手机与 TV 盒子经 adb 接入 Linux/macOS 宿主
 
 ## 证据(README 行号)
 
-> L23: OpenAI-compatible endpoint**. The controller decides which phone serves which
-> L27: PhoneBorg at a glance: API clients and operators call the controller on :18080 (and Ollama apps on :11434). The con
+> L24: llama.cpp. Clients talk to **one
+> L29: PhoneBorg at a glance: API clients and operators call the controller on :18080 (and Ollama apps on :11434). The con
+> L25: OpenAI-compatible endpoint**. The controller decides which phone serves which
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bd63971c7665` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `328245aea29a` · [字段定义](../../DATASET.md)*

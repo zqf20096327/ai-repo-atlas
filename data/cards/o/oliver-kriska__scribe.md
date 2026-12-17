@@ -2,15 +2,15 @@
 
 ⭐ 73 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
 
-**个人知识库 CLI：从 git/编码会话/iMessage 自动提取并由 LLM 编写 wiki**
+**开发者的 LLM 自动维护个人知识库 CLI：从代码与 agent 会话提取经验**
 
-单二进制 Go CLI，持续从 git 仓库、ccrider 索引的编码代理会话（Claude Code、Codex CLI 等）、iMessage 自发书签和本地文件中提取可复用知识，编译成带 wikilink 与 YAML frontmatter 的 markdown wiki。知识库为用户自有的私有 git 仓库，由 cron 定时自动提交与维护。LLM 步骤经统一 provider 块配置，默认 Anthropic Claude，可一行切到本地 Ollama。依赖 qmd 做语义检索，通过写入 CLAUDE.md/AGENTS.md 块让编码代理在回答前查询知识库。
+单二进制 Go CLI，持续从 git 仓库、经 ccrider 索引的编码 agent 会话（Claude Code/Codex CLI 等）、iMessage 自发书签和本地文件中抽取可复用知识，编译成带 wikilink 的 markdown wiki，由 qmd 做语义检索索引，cron 定时自动提交与整理。通过 init 向 Claude Code/Codex/Amp 的配置文件写入检索指令，使 agent 跨会话查询先前决策与方案。LLM 步骤经顶层 llm: 配置解析，默认 Anthropic Claude，可一行切换为本地 Ollama。KB 为用户自有的纯 markdown git 仓库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 git 提交、编码代理会话（经 ccrider FTS5 索引）与 iMessage 书签自动提取知识
-- 一套 cron 任务：自动提交、会话挖掘、冲突消解、别名聚类、每周 Dream 整合
-- LLM 步骤默认 Claude，一行 yaml 切到本地 Ollama 实现 $0 API 成本离线运行
-- 知识库为纯 markdown 的自有 git 仓库，可在 Obsidian/VS Code 中直接使用
+- 从 git 提交、编码 agent 会话（ccrider FTS5 索引）与 iMessage 书签自动抽取知识
+- 向 Claude Code/Codex/Amp 写入配置块，实现跨会话、跨项目的上下文感知
+- 全套 cron 任务：自动提交、会话挖掘、lint、冲突消解、每周 Dream 整合周期
+- llm: 配置一行切换 Anthropic 或本地 Ollama，纯 markdown git 仓库无锁定
 
 ## 适用场景
 
-- 让 Claude Code/Codex 会话跨项目共享既往决策与已否决工具的记录
-- 在项目 B 复用项目 A 已解决的 bug 修复与模式
-- 把发给自己的链接自动收集进可检索的资料库
+- 让编码 agent 记住跨项目的技术决策与已否决的工具选型
+- 自动把调试会话中的根因与修复沉淀为可检索的模式文档
+- 把随手发给自己iMessage 的链接变成可检索的稍后读资料
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: `scribe` is a single-binary CLI that creates and maintains a personal, LLM-written knowledge base. It continuously e
-> L9: Your KB is a private git repo you own. `scribe init` scaffolds it from embedded templates; you pick the KB name, dom
 > L13: **1. Claude Code, Codex CLI *and* Amp become *context-aware* across sessions.** `scribe init` writes a block into `
+> L26: That single prompt turns your KB into working memory for every agent session. Without it, an LLM-written KB is just
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `64e962440b71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `0c182720ea9e` · [字段定义](../../DATASET.md)*

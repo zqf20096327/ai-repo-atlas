@@ -2,9 +2,9 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/trustabl/agent-reliability-analyzer) · [官网](https://www.trustabl.ai/products/) · 组织维护
 
-**给 AI agent 开发者的本地静态扫描器，找出并修复可靠性缺陷**
+**给 AI agent 开发者的本地静态扫描器：定位并修复可靠性缺陷**
 
-以 CLI 形式分发（brew/docker/二进制/npm/PyPI），对 agent 仓库做确定性静态分析：检测模糊的工具描述、缺失的重试与超时、未类型化参数、缺失护栏、超范围工具授权等故障，并可通过 enrich --apply 直接把修复写入源码。扫描完全本地运行，无需账号、网络或 LLM；应用修复则使用用户自己的 Anthropic/OpenAI/Google key。支持 9 个 SDK、7 种语言，输出人类可读/JSON/SARIF 格式，退出码可直接作为 CI 门禁。规则不在二进制内嵌，而是从独立规则仓库拉取并本地缓存。
+以 CLI 形式分发的确定性静态分析工具，扫描 agent 代码库中会导致生产故障的缺口：工具描述含糊、缺少重试与超时处理、参数未标注类型、缺 guardrails、工具权限超出声明等，并通过 enrich --apply 将修复写回源码。扫描在本地运行，不需要网络、密钥或 LLM；应用修复则使用用户自己的 Anthropic/OpenAI/Google key。规则从独立 git 仓库动态解析并本地缓存，二进制不带内嵌规则。支持 9 个 SDK、7 种语言、6 个检测范围，输出 human/JSON/SARIF，CI 退出码可作为流水线门禁。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 确定性静态分析：本地运行，无云扫描、无账号、无代码上传、无 LLM
-- 每个 finding 附带修复，trustabl enrich --apply 直接写回源码
-- 支持 9 个 SDK、7 种语言、6 个检测范围（tool/agent/subagent/skill/slash_command/repo）
-- 规则从独立 git 仓库动态拉取并缓存，与二进制发布解耦
+- 470+ 规则、9 SDK、7 语言、6 检测范围（tool/agent/subagent/skill/slash_command/repo）
+- 扫描完全本地运行：无云端、无账号、无代码上传、不调用 LLM
+- 每条发现附带修复，trustabl enrich --apply 可直接写回源码
+- CI 友好退出码门禁，支持 Docker/Homebrew/Scoop/二进制等多种分发
 
 ## 适用场景
 
-- agent 项目上线前扫描工具描述、超时、护栏等可靠性缺口
-- CI 流水线按严重度阈值拦截不合格的 agent 构建产线
-- 在编辑器内编写 agent 代码时实时查看发现项
+- agent 项目上线前静态扫描可靠性缺口并自动打补丁
+- 在 CI 流水线中按严重度阈值拦截不合格的 agent 构建
+- 审计 Claude Code 子代理与 SKILL.md 的工具权限授予
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L18: **Agent Reliability Analyzer** is Trustabl's open-source, deterministic scanner that finds and fixes agent reliabil
-> L88: **Scanning runs entirely on your machine.** No cloud scanner, no account, no
+> L20: Deterministic static analysis for agent code, across nine SDKs and seven languages.
 > L101: Deepest coverage for **Claude Agent SDK**, **OpenAI Agents SDK**, **Google ADK**,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ddb4e171cf5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7ea07eb01b76` · [字段定义](../../DATASET.md)*

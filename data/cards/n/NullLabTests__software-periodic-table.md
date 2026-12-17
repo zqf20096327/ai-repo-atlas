@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
 
-**给 LLM 编码 agent 的 115 元素软件本体与组合框架**
+**115 个软件元素的有限本体与面向编码 agent 的组合框架**
 
-将常见软件构件形式化为包含 115 个元素的本体（Objects/Properties/Actions/Interfaces/Intelligence/Rules 六族），以 periodic-table.json 为唯一数据源，附带 JSON Schema 与校验器、115 个元素的 TypeScript 参考实现及行为测试。面向编码 agent 提供组合系统提示词与检索式使用模式（载入上下文/向量库或直接注入提示词），并带评测 harness 度量组合保真度。README 明确撤回早期 39% token 节省声明，目前未发布实证测量结果。
+以机器可读 JSON（含 JSON Schema 与校验器）定义 115 个复用软件元素，按 Objects/Properties/Actions/Interfaces/Intelligence/Rules 六族划分并保留 id 区段；配套严格 TypeScript 的参考实现与行为测试、供 agent 选型接线的组合系统提示词与检索模式，以及对比基线的评测 harness。README 明确声明尚未发表实证测量，早期 39% token 节省数字已撤回；评测后端使用 OpenAI Responses API 并兼容 Chat Completions 网关。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 115 个元素、六族结构的机器可读本体（JSON + Schema 校验器）
-- 全部 115 元素有 TypeScript 参考实现与行为测试
-- 面向编码 agent 的组合系统提示词与检索/直接注入两种用法
-- 评测 harness 基于 OpenAI Responses API，支持兼容网关回退
+- 115 个元素的机器可读本体，含 JSON Schema 与 CI 中运行的校验器
+- 115/115 元素均有严格 TypeScript 参考实现并覆盖行为测试
+- 提供检索增强与直接提示词注入两种 agent 使用模式
+- 评测 harness 测量 ground-truth recall 与验收标准，多次采样报告方差
 
 ## 适用场景
 
-- 让编码 agent 从预定义元素库中选取并组装业务功能
-- 为 agent 提供结构化的可用构件描述以减少重复生成
-- 按既定方法学对比组合式与生成式方案的保真度
+- 让编码 agent 从本体中检索并组合软件元素生成功能代码
+- 为 LLM 组合式代码生成研究提供可复现的评测方法
+- 在业务应用开发中复用经校验的元素库而非逐次重新生成
 
 ## 场景标签
 
-`提示工程` `代码生成` `模型评测` · 领域:Agent 开发
+`Agent 框架` `代码生成` `提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: 1. A machine-readable **ontology** of 115 software elements (the Periodic Table), organized into six families, with
-> L168: The ontology (115 elements) is stable. **Every element has a reference
+> L149: Coding agents and LLMs are the primary consumers of this library. Two usage patterns are supported:
+> L162: 4. **Agent-first.** Retrieval, typing, and prompting are first-class concerns. The library is designed to be consu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `acc64180f074` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `96b500ddd9e3` · [字段定义](../../DATASET.md)*

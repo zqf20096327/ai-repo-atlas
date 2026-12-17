@@ -2,44 +2,44 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Feloguarin/ai-fluency) · [官网](https://feloguarin.github.io/ai-fluency/) · 个人维护
 
-**分析本地 AI 编程工具日志，生成使用习惯评估报告**
+**本地分析 AI 编码工具会话日志，生成个人 AI 使用习惯报告**
 
-单个 Python 文件构成的本地分析引擎：读取 Claude Code、Codex、Cursor、Antigravity、Vercel fx 等 AI 编程工具留在本机的会话日志，把工作拆分为任务并统计 8 种习惯的占比，输出 1-5 级水平评估与改进建议的 HTML 报告。全部计算在本机或浏览器标签页内完成，不上传数据、不发网络请求。习惯体系源自 Anthropic 的 4D AI Fluency 框架。不足 20 个样本的习惯不计入评级。
+单文件 Python 工具，读取本机上 Claude Code、Codex、Cursor 等工具已保存的会话日志，将使用记录切分为任务并统计 8 项习惯占比，输出 1-5 级别、习惯明细与下一步改进文本的 HTML 报告。全部处理在本机完成，报告不做网络调用；可选的 Compare 功能需用户同意并经 Google/GitHub 登录后仅上传取整的级别与分数。依赖 Python 3.8+，引擎仅用标准库。习惯框架来自 Anthropic 的 4D AI Fluency 框架。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 读取本机已有 AI 工具日志，生成 1-5 级水平与 8 项习惯报告
-- 单文件 Python 实现，仅用标准库，支持 CLI/浏览器两种运行方式
-- 统计基于完整任务而非单条消息，只计真实验证动作（跑测试/构建）
-- Compare 功能需用户明确同意并经 GitHub 登录，可选参与
+- 读取本机 AI 工具日志生成 1-5 级别与 8 习惯报告，不上传数据
+- 支持 Claude Code、Cowork、Codex、Cursor、Google Antigravity、Vercel fx 六种工具日志
+- 单文件引擎，仅用 Python 标准库
+- 可选 Compare 功能仅上传按 10% 取整的分数，可随时删除
 
 ## 适用场景
 
-- 评估自己使用 AI 编程工具的工作习惯与水平
-- 获得可直接粘贴给 AI 的配置改进建议
-- 本地留存超过 30 天的 Claude Code 会话历史备份
+- 了解自己在 AI 辅助编码中的习惯分布与所处级别
+- 获取可直接粘贴给 AI 的改进设置文本
+- 保留超过 30 天的 Claude Code 会话历史用于长期追踪
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编程工作流分析
+ · 领域:开发者工具/使用分析
 
 ## 证据(README 行号)
 
-> L5: It reads the session history your AI tools already keep on your computer and shows you your
-> L116: 1. **Read.** The engine reads your AI tools' logs. It never changes them.
-> L121: ## Works with
+> L105:     L["Your AI logs<br/>Claude Code, Codex, Cursor,<br/>Cowork, Antigravity, fx"] --> E["AI Fluency engine<br/>(on
+> L111: 1. **Read.** The engine reads your AI tools' logs. It never changes them.
+> L116: ## Works with
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `a0bba9a16109` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bbb6a62fbed0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA/Trustworthy-AI) · 组织维护
 
-**NVIDIA 可信 AI 文档模板与社区工具集合**
+**NVIDIA 可信 AI 治理文档模板与社区工具集合**
 
-NVIDIA 维护的可信 AI（Trustworthy AI）文档仓库：提供 Model Card++、Agent Card、Skill Card、Data Card、System Card 等一系列记录 AI 模型、智能体、数据集与系统透明度、风险与使用限制的模板；包含 ASL（美国手语）数据管线的代码、测试与 notebook、SIGNS 项目的模型卡、治理技能卡生成脚本及 CycloneDX 属性分类文档。各组件分别以 CC0、CC-BY、Apache-2.0 及 NVIDIA 数据许可发布。
+NVIDIA 汇总可信 AI 相关资源的仓库：提供模型透明度文档模板（Model Card++、Agent/Skill/Data/System/Blueprint/Container/Helm Chart Card）、SIGNS 项目模型卡、ASL 手语数据流水线代码与 notebook、治理技能卡生成脚本，以及 CycloneDX 属性分类文档。各组件采用不同许可（CC0-1.0、Apache-2.0、CC-BY-4.0、NVIDIA ASL 数据许可），仓库附贡献指引与入门任务清单。无统一安装流程，以文档与代码目录形式组织。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ NVIDIA 维护的可信 AI（Trustworthy AI）文档仓库：提供 Model Card++�
 
 ## 能力要点
 
-- 覆盖模型/智能体/技能/数据/系统/容器/Helm 图的多类透明度文档模板
-- ASL 数据管线代码、测试与 notebook（Apache-2.0）
-- 治理技能卡生成脚本与 CycloneDX 属性分类文档
+- 提供 Model Card++ 及 Agent/Data/System 等 8 类文档模板
+- 含 ASL 数据流水线代码、测试与 notebook
+- skill-card-generator 生成治理技能卡
+- 逐组件列明许可证与许可文件
 
 ## 适用场景
 
-- 为 AI 模型或系统编写标准化的透明度与风险文档
-- 参与 ASL 数据管线或文档模板的开源贡献
-- 查找 AI 治理相关卡片模板参考
+- 为 AI 模型或数据集撰写透明度与风险文档
+- 参考 ASL 项目的数据流水线实现
+- 为 agent 技能生成治理卡片
 
 ## 场景标签
 
- · 领域:AI 治理/文档
+ · 领域:AI 治理/文档工具
 
 ## 证据(README 行号)
 
 > L9: This repository contains Trustworthy AI documentation templates, example cards, and community tools. Use the table b
 > L13: |Model Card++ Templates/|Templates for documenting AI model transparency, risks, usage, and limitations. See the mo
+> L35: |AI Transparency Card templates — Model Card++ Templates/, Agent Card.md, Skill Card.md, Data Card.md, System Card.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5ad6c0a226b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae76d40950bf` · [字段定义](../../DATASET.md)*
